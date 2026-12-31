@@ -1549,13 +1549,13 @@ I've got to sit here and wonder objectively and probably will cause trouble. But
 Well, this is there's thirty and one chance of that. And I've listed them all, and I've also kind of leveled the playing field by sometimes I'll have their quotes, and I won't give you the bylines. So you just read the quote, and you wonder, oh, that sounds like a very beautiful statement, like a Buddha or Christ would say, and then you look at the little box and find out it's Adolf Hitler or something.
 
 [02:08:44] Art Bell:  
-Or what if the radical Shiite prophet comes back? You know what they think of us. What are we, the Great Satan, right? So we're the-
+Or what if the radical Shiite prophet comes back? You know what they think of us. What are we, the Great Satan, right? So we're-
 
 [02:08:51] John Hogue:  
-Twelfth Imam.
+Well, the Twelfth Imam, yes.
 
 [02:08:52] Art Bell:  
-Yeah, we're toast.
+We're toast.
 
 [02:08:53] John Hogue:  
 Yeah, but you know, there's all this finger pointing from all of the prophetic traditions. So in Messiahs, I try to look at how they share hopes and expectations of transformation of the world, and also how they share a lot of religious prejudices. And it's going to be quite a controversial book, and it's going to be in four color, fully illustrated with a lot of cutting-edge illustrations.
@@ -2275,10 +2275,10 @@ No wonder I have like three questions. The first one is a two parter. It has to 
 Well, I'm thumbing through the book right now because I have a whole section on medical breakthroughs and science, scientific breakthroughs. Certainly, yes, and it'll be probably through genetic levels of discovery. There's really going to be within a century, most of the diseases of the world could disappear.
 
 [03:09:46] Art Bell:  
-Wow. That doesn't mean we may. Mother
+Wow.
 
-[03:09:48] John Hogue:  
-Nature may not create another thing for us to deal with. That seems to always happen too. We kind of get ahead of it. New things crop up, but yes, cancer is probably within the next 10, 15 years. Cancer, the cure will be there. AIDS, it may not be for a while longer. It may be a while before that's because of the problem with the retroviral virus continuing to change and adapt. So it may be a little while, but it'll eventually be either it'll mutate into a benign form or somebody will cure it.
+[03:09:47] John Hogue:  
+That doesn't mean we may- Mother Nature may not create another thing for us to deal with. That seems to always happen too. We kind of get ahead of it. New things crop up, but yes, cancer is probably within the next 10, 15 years. Cancer, the cure will be there. AIDS, it may not be for a while longer. It may be a while before that's because of the problem with the retroviral virus continuing to change and adapt. So it may be a little while, but it'll eventually be either it'll mutate into a benign form or somebody will cure it.
 
 [03:10:31] Art Bell:  
 John, hold on. And caller, you want to hold on?

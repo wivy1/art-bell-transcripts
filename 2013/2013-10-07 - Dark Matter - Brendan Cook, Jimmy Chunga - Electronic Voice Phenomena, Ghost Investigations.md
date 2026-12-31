@@ -473,10 +473,13 @@ Which is, I mean, all the voices that we brought tonight, none of them are from
 From the spirit box.
 
 [00:43:13] Brendan Cook:  
-This is what Chunga was talking about before. Jimmy was talking about before that. You know, we'll save that for later because it's almost a whole show on its own.
+This is what Chunga was talking about before. Jimmy was talking about before that. You know, we'll save that for later because-
+
+[00:43:22] Jimmy Chunga:  
+It's almost a whole show on its own.
 
 [00:43:24] Brendan Cook:  
-Yeah,
+Yeah, it's-
 
 [00:43:24] Art Bell:  
 Call him Jimmy. I mean, saying Chunga. Chunga sounds like somebody you bring with you when you want to collect on a loan that you've been having trouble with, you know?
@@ -1448,7 +1451,16 @@ Here it is again. Ah, you know, if I was in an 18-wheeler in the middle of the n
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:37:44] Art Bell:  
-The music just works, doesn't it? Not as long as I'm a ghost. You can see we're talking about EVP, electronic voice phenomena, voices from the other side. Let's face it, smartphones and tablets really are cool, right? They're wonderful, actually, except the audio that comes out of them is marginal at best and mostly terrible. And that's because it's not really possible to make a tiny speaker that sounds really good. They try their best, and they're good for what they are. But look here, you need to get the Senta, Senta. I've got to learn to say that correctly. The Senta Ally speaker, a Bluetooth speaker. Now this is a device that's about 9 inches in length. It's oval cylinder shaped, and it's a speaker. It's very small. It's lightweight. It's one of the best speakers for the human voice and great quality audio for playing your favorite music. That's right, it's great for music. So here's what you do. You receive the Ally when you order it. Yes, you have to pony up $69.95, but when you get it, you hook it up by Bluetooth in about five seconds to your smartphone, and every song that you play on your smartphone comes out of the Senta, which has batteries in it that last for 10 hours, and it sounds like a I don't know Radio City Music Hall presentation. I mean, it's really good. This device is amazing, simply out of this world. So Bluetooth hookup means you can hook it up to anything you want that has Bluetooth, as in your iPad, as in your iPhone, or the equivalent on the other side. Whatever doesn't matter. Includes a an FM radio inside. It has all kinds of inputs and outputs, and it's $69.95. How do you get that kind of technology for that kind of money? I don't know. C. Crane does it though. You can order one. Trust me, get one, then everybody you show it to, all your friends will go, I want one. That's simple. You can order now. Operators are sitting around waiting. The number is 800-522-8863. That's 800-522-8863. And if you want to visit them online and actually see it, just go to `ccrane.com`. That's `ccrane.com`. Also available at `amazon.com`. All right, here come my guests again, Brendan Cook and Jimmy Chunga. Welcome back, gentlemen. Thank you.
+The music just works, doesn't it? Not as long as I'm a ghost. You can see we're talking about EVP, electronic voice phenomena, voices from the other side. Let's face it, smartphones and tablets really are cool, right? They're wonderful, actually, except the audio that comes out of them is marginal at best and mostly terrible. And that's because it's not really possible to make a tiny speaker that sounds really good. They try their best, and they're good for what they are. But look here, you need to get the Senta, Senta. I've got to learn to say that correctly. The Senta Ally speaker, a Bluetooth speaker. Now this is a device that's about 9 inches in length. It's oval cylinder shaped, and it's a speaker. It's very small. It's lightweight. It's one of the best speakers for the human voice and great quality audio for playing your favorite music. That's right, it's great for music. So here's what you do. You receive the Ally when you order it. Yes, you have to pony up $69.95, but when you get it, you hook it up by Bluetooth in about five seconds to your smartphone, and every song that you play on your smartphone comes out of the Senta, which has batteries in it that last for 10 hours, and it sounds like a I don't know Radio City Music Hall presentation. I mean, it's really good. This device is amazing, simply out of this world. So Bluetooth hookup means you can hook it up to anything you want that has Bluetooth, as in your iPad, as in your iPhone, or the equivalent on the other side. Whatever doesn't matter. Includes a an FM radio inside. It has all kinds of inputs and outputs, and it's $69.95. How do you get that kind of technology for that kind of money? I don't know. C. Crane does it though. You can order one. Trust me, get one, then everybody you show it to, all your friends will go, I want one. That's simple. You can order now. Operators are sitting around waiting. The number is 800-522-8863. That's 800-522-8863. And if you want to visit them online and actually see it, just go to `ccrane.com`. That's `ccrane.com`. Also available at `amazon.com`. All right, here come my guests again, Brendan Cook and Jimmy Chunga.
+
+[01:40:35] Brendan Cook:  
+Hello?
+
+[01:40:35] Art Bell:  
+Welcome back, gentlemen.
+
+[01:40:36] Brendan Cook:  
+Thank you.
 
 [01:40:37] Art Bell:  
 We've got a lot of territory to cover, and I think we're up to number six, right?
@@ -1670,7 +1682,13 @@ You know what? I'm split too. I don't know. Is that a laugh or is that a cry or 
 Yeah, it's young. I mean, you can tell just from the tonnage. I mean, it's a young young child.
 
 [01:49:48] Art Bell:  
-And you sure can hear the wind. Here it comes once more. Listen very carefully, folks. You tell me, all you moms out there, you tell me what is this? I'm reminding you. I warned you at the beginning of this program. I warned you; these things were going to be disturbing, and they are. I, I really have the hardest time, guys, believing that the God that we all-I don't know-think of you know everybody thinks of some kind of well, except for one guy I know. Everybody else thinks of a God who wouldn't allow a child.
+And you sure can hear the wind.
+
+[01:49:51] Brendan Cook:  
+Yeah.
+
+[01:49:51] Art Bell:  
+Here it comes once more. Listen very carefully, folks. You tell me, all you moms out there, you tell me what is this? I'm reminding you. I warned you at the beginning of this program. I warned you; these things were going to be disturbing, and they are. I, I really have the hardest time, guys, believing that the God that we all-I don't know-think of you know everybody thinks of some kind of well, except for one guy I know. Everybody else thinks of a God who wouldn't allow a child.
 
 [01:50:44] Art Bell:  
 I don't know. I don't know.
@@ -2732,7 +2750,16 @@ cathedral-like, you know.
 Yeah, but you know that implies, though, that it was actual audio, that it was actually reverberating off the walls,
 
 [02:52:12] Caller 1 (Eddie):  
-And also, Art, the recorders they record the same frequency that the human ears can hear. It's 20 hertz to 20,000 megahertz or 20 megahertz, so the human ear can hear that, and so the recorders can hear that as well. Yeah,
+And also, Art, the recorders they record the same frequency that the human ears can hear. It's 20 hertz to 20,000 megahertz or 20 megahertz, so the human ear can hear that, and-
+
+[02:52:25] Art Bell:  
+20,000 hertz.
+
+[02:52:25] Caller 1 (Eddie):  
+So the recorders can hear that as well.
+
+[02:52:27] Art Bell:  
+Yeah.
 
 [02:52:27] Brendan Cook:  
 That's the point. It's how do you explain it?
@@ -2777,10 +2804,10 @@ Yeah, yeah. That's how I've been listening to him, Art, and with the fidelity th
 Yeah. And I think a lot of that has to do with, I mean, the difference in what we're using, I mean, how we're recording stuff.
 
 [02:53:48] Jimmy Chunga:  
-The ones that were played later were there were more traditional analog recordings in the later EVPs that you heard. The ones that we played first were some of the newer, more digital ones.
+The ones that were played later were there were more traditional analog recordings in the later EVPs that you heard. The ones that we played first were some of the newer, more digital ones. But again, that offers no explanation whatsoever.
 
-[02:54:00] Caller 1 (Eddie):  
-But again, that offers no explanation whatsoever. So, do you guys believe that that you the digital is better than the analog as far as recording EVPs, or have you noticed a difference, especially with the audio artifacts and things, especially with the digital stuff?
+[02:54:02] Caller 1 (Eddie):  
+So, do you guys believe that that you the digital is better than the analog as far as recording EVPs, or have you noticed a difference, especially with the audio artifacts and things, especially with the digital stuff?
 
 [02:54:17] Jimmy Chunga:  
 Let me tell you this: I know people that will drop hundreds of dollars on really top-end digital recorders, and it's been our experience that you know the traditional cassette tapes and lower-end digital recorders tend to work better simply because they don't filter out as much white noise, so it allows us to kind of to differentiate a little bit easier, but again, that doesn't mean that the higher end stuff isn't going to pick things up. We use a very expensive condenser mic, and we get you know lots of data from it. So again, we can't really point to one thing that works better than another. They're just kind of different.
@@ -3142,10 +3169,16 @@ Well, I've got a question for you. If you got a response, would you want it?
 Yes and no.
 
 [03:12:06] Art Bell:  
-I figured that might be.
+I figured that might be the case.
 
 [03:12:07] Brendan Cook:  
-So I would say no. If your answer is yes and no, that pretty much means no.
+So I would say no.
+
+[03:12:09] Caller 8:  
+Okay.
+
+[03:12:09] Brendan Cook:  
+If your answer is yes and no, that pretty much means no.
 
 [03:12:14] Art Bell:  
 Yeah, you really ought to think about what you want before you go get it.
@@ -3253,7 +3286,13 @@ Hi. Would that be me?
 It would.
 
 [03:15:59] Caller 11:  
-Oh, great. Yeah, I just wanted to ask the guys while they were doing recording to DVDs, if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and one time it was like I was at work and I'm outside, and it was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But oh yeah, it was a presence.
+Oh, great. Yeah, I just wanted to ask the guys while they were doing recordings of EVPs, if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and one time it was like I was at work and I'm outside, and it was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But-
+
+[03:16:39] Jimmy Chunga:  
+Oh yeah.
+
+[03:16:40] Caller 11:  
+It was a presence.
 
 [03:16:41] Brendan Cook:  
 Well, and here's the thing, like that's the difference I think between Chunga and I is I am the last person that will feel something. I have felt something twice, and that's pretty much it. I have had something pretty much scratch slash slap me, and then the boy episode that we played tonight. Other than that, I don't feel anything. Something could beat me on the head, and I would not feel a thing. Whereas
@@ -3289,7 +3328,10 @@ Okay, gotcha. Hold it right there. We've got a final break and then more questio
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:22:29] Art Bell:  
-It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come. Sure.
+It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come.
+
+[03:22:45] Jimmy Chunga:  
+Sure. Sure.
 
 [03:22:47] Art Bell:  
 Dark Matter, you're on the air.
@@ -3318,11 +3360,17 @@ Yeah.
 [03:24:34] Art Bell:  
 To me, even though the content of the EVPs is subjective, you know, there's nothing subjective in my point from my point of view about what we're hearing. I know what it is. Truck Twenty Eighty Six says people are so desperate to believe in something, we'll just grasp onto anything and hold on to it as the absolute truth. In other words, you've got a real skeptic there.
 
-[03:24:58] Art Bell:  
-But I, you know, I'd say after listening to all this, if you're still skeptical, then you weren't listening. Yeah.
+[03:24:58] Jimmy Chunga:  
+Mm-hmm.
 
-[03:25:06] Art Bell:  
-Hello there, you're on the air, Dark Matter with GIS.
+[03:24:59] Art Bell:  
+But I, you know, I'd say after listening to all this, if you're still skeptical, then you weren't listening.
+
+[03:25:04] Jimmy Chunga:  
+Go try it.
+
+[03:25:05] Art Bell:  
+Yeah. Hello there, you're on the air, Dark Matter with GIS.
 
 [03:25:11] Caller 14:  
 Hello, Art.

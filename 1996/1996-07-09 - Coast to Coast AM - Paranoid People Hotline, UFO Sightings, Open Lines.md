@@ -1954,7 +1954,7 @@ Yes, it was.
 And then the part about the physicist with the anti anti gravity material. That too was cool. And you know, I've been fascinated with anti-gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
 
 [01:26:07] Art Bell:  
-You have an anti-grav.
+You have an anti-grav machine?
 
 [01:26:09] Caller 25:  
 It's only on paper. It's only on paper. But I'll tell you how it works. And if you ever talk to
@@ -1963,13 +1963,13 @@ It's only on paper. It's only on paper. But I'll tell you how it works. And if y
 Wait now, now, now! Don't tell us yet.
 
 [01:26:16] Caller 25:  
-No,
+No, it's okay.
 
 [01:26:16] Art Bell:  
 I've got one quick question for you before we're going to break here at the top of the hour.
 
 [01:26:20] Caller 25:  
-Yep.
+Yes.
 
 [01:26:20] Art Bell:  
 If the face on the moon were sticking its tongue out on Mars, how would you interpret that?
@@ -3777,7 +3777,7 @@ No, it isn't. No, no, absolutely not. This, this is a Mister Putnam out here in 
 George, yes.
 
 [02:25:46] Caller 44 (Dick):  
-Oh my God! I mean, the stuff that she reveals on that, you know, on the videos. I got the video film off.
+Oh my God! I mean, the stuff that she reveals on that, you know, on the video. I got the video film also.
 
 [02:25:51] Art Bell:  
 Does she say Clinton's a killer?
@@ -3834,10 +3834,10 @@ I, they didn't post it in the post office or anything, right?
 I beg your pardon.
 
 [02:27:03] Art Bell:  
-They didn't put it in the post office.
+They didn't put it in the post office, price on her head or anything.
 
 [02:27:04] Caller 44 (Dick):  
-No. Price on her head or anything. No, but she was told by some police official that she'd best get out of Arkansas.
+No. No, but she was told by some police official that she'd best get out of Arkansas.
 
 [02:27:09] Art Bell:  
 Well, they're telling me I'd better get out of Pahrump, you know.

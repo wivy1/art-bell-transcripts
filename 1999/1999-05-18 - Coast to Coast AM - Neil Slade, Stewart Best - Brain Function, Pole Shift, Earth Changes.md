@@ -2032,13 +2032,13 @@ Yeah, but in any case, in order to move the Earth at all, you're still talking a
 Well, even well, that's what you get though, and that even mainstream science now says that these polar shifts have occurred.
 
 [02:10:51] Caller 3:  
-Oh, I believe the polar shifts of well magnetic polar shifts. I believe that's occurred because I've seen magnetic maps of the Earth, and there are bits and pieces when there's a great concentration of northern, I guess, north pole magnetism at the northern pole of the Earth, and
+Oh, I believe the polar shifts of well magnetic polar shifts. I believe that's occurred because I've seen magnetic maps of the Earth, and there are bits and pieces when there's a great concentration of northern, I guess, north pole magnetism at the northern pole of the Earth, and-
 
 [02:11:09] Art Bell:  
-It's moving around. By the way,
+And it's moving around, by the way.
 
 [02:11:11] Caller 3:  
-yeah, and it's splotchy right around the equator. It shifts, and it does. You know, I've seen documented evidence that this thing that the magnetic poles will shift.
+Yeah, and it's splotchy right around the equator. It shifts, and it does. You know, I've seen documented evidence that this thing that the magnetic poles will shift.
 
 [02:11:19] Art Bell:  
 Well, one of the most popular theories now is that the magnetic field essentially goes to zero, and that there is then some sort of sun flare, and I think you would agree that with no magnetic field, a flare or a ejecta could have some pretty serious consequences for us.

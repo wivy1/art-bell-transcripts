@@ -830,13 +830,19 @@ It would be very similar to what happened with the meteor that killed the dinosa
 I just don't know how you could have, and of course ultimately you didn't. You said you began to have nightmares about it. Were you having nightmares about these scenarios?
 
 [01:09:29] Bonnie Ramthun:  
-I was, but not the massive scenarios. Because very shortly after we started doing war gaming, we began to realize that that sort of conflict was becoming less and less of a potential because not only were we bringing our nuclear weapons, our nuclear bombs down in levels, but also the Soviet Union was also. It was so interesting. One of the first war games we played was blue, which is our forces. Our forces.
+I was, but not the massive scenarios. Because very shortly after we started doing war gaming, we began to realize that that sort of conflict was becoming less and less of a potential because not only were we bringing our nuclear weapons, our nuclear bombs down in levels, but also the Soviet Union was also. It was so interesting, Art. One of the first war games we played was blue, which is our forces.
+
+[01:09:57] Art Bell:  
+Blue?
+
+[01:09:58] Bonnie Ramthun:  
+Our forces.
 
 [01:09:59] Art Bell:  
-Oh yes.
+Oh yes, uh-huh.
 
 [01:10:00] Bonnie Ramthun:  
-Uh-huh. We played several missile defense war games where we did not have any blue assets in the field. Essentially, we would play as though we had no nuclear weapons. Well, the first time we played blue, we had been playing for a year, basically shooting down incoming weapons, but not doing anything in return. So we played this war game, and I don't know who it was, China or the Soviet Union, sent over a very small-scale attack, and we're all getting ready to do the usual. You know, we shoot down the small-scale attack. We call them up on the phone and say, "Let's talk. You know, we don't need to end the world here." And all of a sudden, all these lights started going over the United States, and we looked, and all the missiles were coming out of all the silos all across the United States.
+We played several missile defense war games where we did not have any blue assets in the field. Essentially, we would play as though we had no nuclear weapons. Well, the first time we played blue, we had been playing for a year, basically shooting down incoming weapons, but not doing anything in return. So we played this war game, and I don't know who it was, China or the Soviet Union, sent over a very small-scale attack, and we're all getting ready to do the usual. You know, we shoot down the small-scale attack. We call them up on the phone and say, "Let's talk. You know, we don't need to end the world here." And all of a sudden, all these lights started going over the United States, and we looked, and all the missiles were coming out of all the silos all across the United States.
 
 [01:10:41] Art Bell:  
 Firing back.
@@ -1757,7 +1763,13 @@ Yeah.
 That only a presidential directive could be. That a presidential directive had to be signed in order to shoot down an airliner.
 
 [01:56:41] Art Bell:  
-Isn't that? Isn't it was in effect on 9/11?
+Isn't that-
+
+[01:56:41] Bonnie Ramthun:  
+Which was in effect on-
+
+[01:56:42] Art Bell:  
+Isn't- Yeah, it was in effect on 9/11?
 
 [01:56:45] Bonnie Ramthun:  
 Yeah. It is no longer in effect. Bush rescinded the order.
@@ -2066,13 +2078,25 @@ I had some CIA guys brief me occasionally, me and the members of my team.
 Really?
 
 [02:14:28] Bonnie Ramthun:  
-And oh yeah, we had the CIA in there, and I would love to think of the CIA as being tall, good-looking guys, but they were real boobs. I'm sorry. Boobs. And that's just the word I have to use for them. I didn't like them. They were arrogant. They had this attitude that they knew everything, and I just didn't like those guys at all. But they were neither tall, good-looking, nor particularly intelligent.
+And oh yeah, we had the CIA in there, and I would love to think of the CIA as being tall, good-looking guys, but they were real boobs. I'm sorry.
+
+[02:14:40] Art Bell:  
+Boobs?
+
+[02:14:41] Bonnie Ramthun:  
+I- And that's just the word I have to use for them. I didn't like them. They were arrogant. They had this attitude that they knew everything, and I just didn't like those guys at all. But they were neither tall, good-looking, nor particularly intelligent.
 
 [02:14:55] Caller 2 (Bob):  
-The guys we dealt with were always tall, cavemen, and they when every they communicated, they got face to face with each other and they whispered to each other. Did you guys do this that same thing too?
+Oh, the guys we dealt with were always tall and came in, and they- whenever they communicated, they got face to face with each other and they whispered to each other. Did you guys do this that same thing too?
 
 [02:15:05] Bonnie Ramthun:  
-Nope, that didn't happen to me. The CIA is a big organization, you know, big time guys.
+Nope, that didn't happen to me. But the CIA's a big organization, you know.
+
+[02:15:08] Caller 2 (Bob):  
+Yeah.
+
+[02:15:08] Bonnie Ramthun:  
+Big time guys.
 
 [02:15:09] Art Bell:  
 So you would characterize them as arrogant boobs.
@@ -2930,7 +2954,7 @@ It goes right back into play. Although I think we're looking at a World War II s
 Let's try and squeeze one more in. West of the Rockies, you're on the air with Bonnie Ramthun. Hi.
 
 [02:46:27] Caller 12 (Ramadan):  
-Just me.
+This me?
 
 [02:46:28] Art Bell:  
 That's you.

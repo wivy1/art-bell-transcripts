@@ -1166,10 +1166,22 @@ Did it have a relationship to that doctor?
 Okay, hold on a sec, Linda. Go ahead.
 
 [01:47:53] Linda S. Godfrey:  
-Were you saying did it have a relationship to that doctor? I wasn't quite sure. Were you saying that the doctor transformed into this, or it was just outside when the doctor was driving home, or
+Were you saying did it have a relationship to that doctor? I wasn't quite sure. Were you saying that the doctor transformed into this, or it was just outside when the doctor was driving home, or-
 
 [01:48:04] Caller 7:  
-It was, yeah, it was just outside when he was coming in. This guy came in late at the evening because he was like an emergency room doctor and he worked late, and I had been staying up a little bit later. I guess this was close to midnight, maybe around that time, but I never expected anything. I just thought, well, there he comes. But the way the car drove into where the lights came into my yard, see, and I did not see any hands or arms, but I did see it move its body, and it had huge shoulder. I've never seen anything like that in my life, and it had to be at least maybe six foot tall, maybe, but its back was so large when it turned its head. Now I want you to know, I thought all that stuff was a joke, and I never believed in anything like werewolves because I grew up. I'm an older lady, and I watched all those horror films years ago, and I just thought that type stuff was a joke. But when I saw that, that freaked me out so much. Like I say, I had.
+It was, yeah, it was just outside when he was coming in. This guy
+
+[01:48:09] Linda S. Godfrey:  
+Oh.
+
+[01:48:09] Caller 7:  
+Came in late at the evening because he was like an emergency room doctor,
+
+[01:48:14] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:48:14] Caller 7:  
+And he worked late, and I had been staying up a little bit later. I guess this was close to midnight, maybe around that time, but I never expected anything. I just thought, well, there he comes. But the way the car drove into where the lights came into my yard, see, and I did not see any hands or arms, but I did see it move its body, and it had huge shoulder. I've never seen anything like that in my life, and it had to be at least maybe six foot tall, maybe, but its back was so large when it turned its head. Now I want you to know, I thought all that stuff was a joke, and I never believed in anything like werewolves because I grew up. I'm an older lady, and I watched all those horror films years ago, and I just thought that type stuff was a joke. But when I saw that, that freaked me out so much. Like I say, I had.
 
 [01:49:15] Art Bell:  
 Well, that's where the jokes stop. When you actually have an experience like that, the jokes stop, and you become different. Yeah,

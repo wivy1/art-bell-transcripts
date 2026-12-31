@@ -1539,7 +1539,13 @@ Is there.
 Is there.
 
 [01:57:09] Art Bell:  
-I'm sitting here looking at this animated GIF, and that this is one that's freaking me out because you can see, clearly see the stars moving as the stars would in a star field. You can see the sun staying stationary relative to the SOHO satellite, which it ought to, completely stable. And this damn thing is going back and forth. Impossible.
+I'm sitting here looking at this animated GIF, and that this is one that's freaking me out because you can see, clearly see the stars moving as the stars would in a star field.
+
+[01:57:20] Robert Ghost Wolf:  
+Correct.
+
+[01:57:20] Art Bell:  
+You can see the sun staying stationary relative to the SOHO satellite, which it ought to, completely stable. And this damn thing is going back and forth. Impossible.
 
 [01:57:33] Robert Ghost Wolf:  
 And again, you know what I have? What we put up here is like the pinhead of all the archives that we have observing this. I'm talking about we have footage of this thing where you can actually see it go from one field side to the other side.

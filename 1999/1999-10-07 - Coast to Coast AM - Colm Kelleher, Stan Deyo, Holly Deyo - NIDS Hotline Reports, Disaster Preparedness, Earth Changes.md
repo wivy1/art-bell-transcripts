@@ -299,10 +299,10 @@ Right, and right now from the hotline data, which we just started a couple of we
 Wow!
 
 [00:28:12] Colm Kelleher:  
-And so we've been really pushing it because it's time intensive. Because
+And so we've been really pushing it because it's time intensive. Because obviously-
 
-[00:28:19] Art Bell:  
-I'll bet, I'll bet you're pretty busy with that many cases.
+[00:28:18] Art Bell:  
+I'll bet. I'll bet, I'll bet you're pretty busy with that many cases.
 
 [00:28:22] Colm Kelleher:  
 Yes, and the next step is to bring quite a few of them to closure because if there's only a single eyewitness, you can fairly well eliminate the chances of it being corroborated, unless you know from a hotline or coming in on the hotline, another one comes in by random chance. Then you have a way of corroborating it. But usually, if there's only a single eyewitness, that's pretty well the end of the case, unless there is physical evidence.
@@ -608,7 +608,25 @@ Something else has happened in the last month. I've been watching it off the nor
 Yes, of course.
 
 [00:58:30] Stan Deyo:  
-Just before that hit, a week before that hit, I saw something similar to what I've been seeing now then for three or four weeks off the coast of the United States and up slightly higher, I guess, closer toward the eastern Canadian border. But it's a blue circle, almost perfect, of cooling in the ocean there, and it doesn't move at all in the Atlantic, in the North Atlantic. In fact, people who study this, who grab the OTIS charts off the Navy like we do, go look up there for the last month. I think yeah, at least the last month, we've made a movie of it to see if it drifted. You know, we animated it, and this sucker just sits there like a sinkhole, sucking heat out of the ocean, which was overheated, and you know it's not something that I would think would be natural. You know, you start to wonder if someone's not trying to pump the heat out artificially with something like HAARP.
+Just before that hit, a week before that hit, I saw something similar to what I've been seeing now then for three or four weeks off the coast of the United States and up slightly higher, I guess, closer toward the eastern Canadian border. But it's a blue circle, almost perfect, of cooling in the ocean there, and it doesn't move at all.
+
+[00:58:55] Art Bell:  
+In the Atlantic.
+
+[00:58:57] Stan Deyo:  
+In the Northwest Atlantic.
+
+[00:58:58] Art Bell:  
+North Atlantic. Uh-huh.
+
+[00:59:00] Stan Deyo:  
+In fact, people who study this, who grab the OTIS charts off the Navy like we do,
+
+[00:59:05] Art Bell:  
+Uh-huh.
+
+[00:59:05] Stan Deyo:  
+go look up there for the last month. I think yeah, at least the last month, we've made a movie of it to see if it drifted. You know, we animated it, and this sucker just sits there like a sinkhole, sucking heat out of the ocean, which was overheated, and you know it's not something that I would think would be natural. You know, you start to wonder if someone's not trying to pump the heat out artificially with something like HAARP.
 
 [00:59:26] Art Bell:  
 Well, that's really something to hear. You say how large is this circle? Roughly,
@@ -2138,8 +2156,11 @@ Does it kind of make your eyebrow raise, or is it just me?
 [02:42:23] Art Bell:  
 No, it's not just you.
 
-[02:42:25] Caller 8 (Dave):  
+[02:42:24] Stan Deyo:  
 Uh-huh.
+
+[02:42:25] Caller 8 (Dave):  
+That's all.
 
 [02:42:26] Art Bell:  
 We all feel that way, and I am concerned about it. We all should be concerned about it. Our troops are to protect our country, not so much from its own citizens as other nations that would do us harm. And so when you start to see them in our own streets, I think your eyebrow ought to raise. East of the Rockies, you're on the air with Stan and Holly. Hi.

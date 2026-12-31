@@ -45,10 +45,10 @@ That was Superman's paper.
 That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, 70-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September 3rd, 1970, at seven o'h three, the CBS affiliate down there called perfect vote percentages of 250 candidates, and they were 100% correct. And then 20 minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
 
 [00:08:07] Art Bell:  
-And
+Mm-hmm.
 
 [00:08:08] James Collier:  
-They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and so the day after the election, we went to the TV stations and we got the on-air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
+And they were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and so the day after the election, we went to the TV stations and we got the on-air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
 
 [00:09:03] Art Bell:  
 Yes.
@@ -125,10 +125,10 @@ Right.
 And the ABC affiliate there was WPLG Channel Ten. Stands for Philip L. Graham, the late husband of Katharine Graham, who owns the Washington Post and Post-Newsweek.
 
 [00:13:09] Art Bell:  
-And
+Mm-hmm. Mm-hmm.
 
 [00:13:10] James Collier:  
-This will later, as we'll get into this story, lead on to Watergate. But anyway, it ran a movie, and again in 1972, it ran a movie, tacitly admitting that they knew what was going on but didn't want to participate, which is criminal for a news organization to do that. And I knew all the guys up there, and they admitted it.
+And this will later, as we'll get into this story, lead on to Watergate. But anyway, it ran a movie, and again in 1972, it ran a movie, tacitly admitting that they knew what was going on but didn't want to participate, which is criminal for a news organization to do that. And I knew all the guys up there, and they admitted it.
 
 [00:13:30] Art Bell:  
 Well, I still don't understand what you're saying went on. In other words, I understand you're saying that the reporting was inaccurate.
@@ -591,10 +591,10 @@ So, well, the implication of what you're suggesting is that both parties, on beh
 Yeah, but the ones who are doing it is the media. The note, the newspaper in the town is they all you know have these editorial boards where they endorse the candidates and all that. Those guys are the big, the publisher. You know the guys, the country club set. They're the ones. The election supervisors just do what they're told. But the power is the media and the television station owners. It's a handful of people in each venue, and nobody can go complain to them because they're the media. Who are you going to complain to?
 
 [00:37:17] Art Bell:  
-Well, I'm not sure now that I'm following you. I certainly follow the vote fraud part of it that you've talked about. But what do you mean? Someone's
+Well, I'm not sure now that I'm following you. I certainly follow the vote fraud part of it that you've talked about. But what do you mean?
 
 [00:37:26] James Collier:  
-Out there saying who's doing it.
+Yeah, but someone's out there saying, "Who's doing it?"
 
 [00:37:29] Art Bell:  
 So
@@ -960,10 +960,10 @@ Oh, sure.
 And the Sequoia voting machine they're making, it when it was tested in both Pennsylvania and Texas, the expert who was a Ph.D. who certified it or did the certification test a guy by the name of Dr. Ian Shamos? He states in his account of the testing, the procedure that he did, and the report on it, he states right in there that you can program these voting machines right from the front panel where you vote. Now he says, now normally that wouldn't be a problem because most people aren't sophisticated enough to know how to reprogram the machine to change the votes around. But that's exactly how the people who set up the voting machines determine it has rows and columns of buttons where the names of the candidates are. That's how they program the machine so that which button stands for which candidate. Well, if you can program the machine from the front panel,
 
 [00:59:59] Art Bell:  
-I've got you. So I assume you could change
+I've got you. So I assume-
 
 [01:00:00] Caller 1 (Tom):  
-It around.
+You could change it around.
 
 [01:00:01] Art Bell:  
 Yeah, I assume you've been down raising hell with the city council about that.
@@ -2106,16 +2106,22 @@ Oh, were you?
 And Jackie Winchester, the election supervisor, calls in, and and I said, and I call her a liar over the phone to the public because she says, I said Jackie, when the ballots come in, do they go up a back stairs? Now listen to me, people around America, with computer ballots, they're always brought up a back step. That's part of the procedure, up a back elevator where you can't follow them.
 
 [01:32:33] Caller 14:  
-Right.
+Right. Well-
 
 [01:32:33] James Collier:  
-They're not done in public. Well, we hand
+They're not done in public. The counting is-
 
 [01:32:35] Caller 14:  
-Them in at a little opening in a warehouse.
+Well, we hand them in at a little opening in a warehouse.
 
 [01:32:37] James Collier:  
-Right. Or they're on a back street in Downey, California. The the the anyway, Jackie, I said, do you put header cards in front of the deck of cards before you read it in that ballot multiplexer? And she says, yes. Well, header cards tell the computer how to read the deck, the cards that come after. Right. And so that's across America. you people will videotape that header cards being put in front of your vote cards, and those header cards' only purpose is to tell it how to read what comes next.
+Right. Or they're hidden away-
+
+[01:32:39] Caller 14:  
+On a back street.
+
+[01:32:40] James Collier:  
+In Downey, California. The the the anyway, Jackie, I said, do you put header cards in front of the deck of cards before you read it in that ballot multiplexer? And she says, yes. Well, header cards tell the computer how to read the deck, the cards that come after. Right. And so that's across America. you people will videotape that header cards being put in front of your vote cards, and those header cards' only purpose is to tell it how to read what comes next.
 
 [01:33:10] Art Bell:  
 All right, all right, ma'am. Thank you. I don't know how to react to what I'm hearing. It's disturbing. It's upsetting. I hope to hell it's not true, and I hope a bunch of people go out and follow the election process this next election. And I suspect they will. West of the Rockies, you're on the air with James Collier. Hi.
@@ -4365,17 +4371,35 @@ You know, it'd really be a kick if OJ didn't do it and the real, real people who
 [03:07:02] Caller 43:  
 That would be that would be the that would be yeah yeah that would be the best story ever ever told. One of the best.
 
-[03:07:10] Art Bell:  
-Actually, I shall. I'm open
+[03:07:11] Art Bell:  
+Actually, I shall-
 
 [03:07:12] Caller 43:  
-For that.
+I'm open for that.
 
 [03:07:13] Art Bell:  
-I'm open. Never, I will never, never forget that trial. I watched almost every minute.
+I will never-
 
-[03:07:18] Caller 43:  
-So did I. So did I. All right, my friend. I don't want to take up too much of your time. Thank you very much, and I really enjoy listening to you. That's that's no kidding.
+[03:07:13] Caller 43:  
+I'm open to just-
+
+[03:07:14] Art Bell:  
+I will never, never forget that trial. I watched almost every minute.
+
+[03:07:17] Caller 43:  
+So did I.
+
+[03:07:18] Art Bell:  
+Yeah.
+
+[03:07:19] Caller 43:  
+So did I. Well-
+
+[03:07:20] Art Bell:  
+All right, my friend.
+
+[03:07:20] Caller 43:  
+I don't want to take up too much of your time. Thank you very much, and I really enjoy listening to you. That's that's no kidding.
 
 [03:07:25] Art Bell:  
 All right, this thing on OJ is this something you saw at State Line?

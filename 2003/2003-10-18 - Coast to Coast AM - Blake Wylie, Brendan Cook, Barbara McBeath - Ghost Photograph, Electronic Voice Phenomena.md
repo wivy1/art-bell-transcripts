@@ -446,7 +446,7 @@ They hover, huh?
 Yes, I just have a little bounce to them, and they'll stay there.
 
 [00:58:05] Art Bell:  
-Oh,
+Uh-huh.
 
 [00:58:06] Barbara McBeath:  
 Come up close to us. Sometimes the infrared light will drown them out. You can't tell where they go, but they'll get so close to you, you can't follow them because of the infrared drowning them out.

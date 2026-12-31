@@ -293,10 +293,16 @@ You know what?
 Technology has been. You know, my sources tell me that technology is better he discovered and it's been in use now for 30, 40 years.
 
 [00:38:51] Art Bell:  
-Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney! Who built the pyramids? Well, the Egyptian built pyramids, and he will demonstrate how that was done. But then, when you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
+Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney!" Who built the pyramids? Well, the Egyptian built pyramids, and he will demonstrate how that was done. But then, when you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, "Ah, but Art, that is the great mystery, isn't it? We we have no idea how they did it."
 
 [00:39:19] Gordon-Michael Scallion:  
-He is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
+Well, he is a- he is a politician.
+
+[00:39:21] Art Bell:  
+Yes.
+
+[00:39:21] Gordon-Michael Scallion:  
+And I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
 
 [00:40:01] Art Bell:  
 That's right.
@@ -1147,10 +1153,10 @@ Name's Donna.
 Hi, Donna.
 
 [02:10:50] Caller 1 (Donna):  
-He mentions a couple of things. If it's possible, I would like to know more about. If he can share it, one changes in maps is if anything hazy or fuzzy. That further, he could say about that. And I was also interested that he said people look a little different when this is all over. That's
+He mentions a couple of things. If it's possible, I would like to know more about. If he can share it, one changes in maps is if anything hazy or fuzzy. That further, he could say about that. And I was also interested that he said people look a little different when this is all over.
 
 [02:11:13] Art Bell:  
-Right. All right. Well, let's see if we can press on that. You have a map. I have it out in my hot tub room. It covers a whole wall. It's beautiful. It's a future map of the world. And is there anything that, since the publication of that map, Gordon, if you were to redo today, you would change?
+That's right. All right. Well, let's see if we can press him on that. You have a map. I have it out in my hot tub room. It covers a whole wall. It's beautiful. It's a future map of the world. And is there anything that, since the publication of that map, Gordon, if you were to redo today, you would change?
 
 [02:11:34] Gordon-Michael Scallion:  
 No, it's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever it was.
@@ -1384,10 +1390,10 @@ Stay with us in 57 minutes. The New Year's moment in the Mountain Time Zone. For
 I've celebration to take the nation into the 21st century. Thousands crowded onto the mall to enjoy music like that and to ooh and ahh a huge fireworks display. I'm Sam Litzinger, CBS News.
 
 [02:30:32] Dean DeVore:  
-I'm Dean DeVore with the exclusive AccuWeather forecast. Partly to mostly cloudy overnight with a low 37. For New Year's Day it won't be as mild with times of clouds and sunshine. The high 59. Patchy clouds Saturday night. The
+I'm Dean DeVore with the exclusive AccuWeather forecast. Partly to mostly cloudy overnight with a low 37. For New Year's Day it won't be as mild with times of clouds and sunshine. The high 59. Patchy clouds Saturday night, the low-
 
-[02:31:18] Art Bell:  
-Now. Happy New Year, all across the middle U.S. The millennium is here. Good morning. I'm Art Bell, and this is Coast to Coast AM, and there's a big, big party going on out there. Let me tell you.
+[02:31:17] Art Bell:  
+It's in the middle part of the country now. Happy New Year, all across the middle U.S. The millennium is here. Good morning. I'm Art Bell, and this is Coast to Coast AM, and there's a big, big party going on out there. Let me tell you.
 
 [02:31:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2907,13 +2913,13 @@ Yeah, we're just about ready.
 About 20 minutes.
 
 [03:44:33] Evelyn Paglini:  
-To bring in the year of the dragon. The
+To bring in the year of the dragon.
 
 [03:44:36] Art Bell:  
-Is that what it's going to be? The year of the dragon?
+The y- Is that what it's going to be? The year of the dragon?
 
-[03:44:39] Evelyn Paglini:  
-Yes, it's the year of the dragon. And you know what, Artie? Because it's got a double zero, I'm looking at it as snake eyes. I think we better strap ourselves in and get ready for a very bumpy ride.
+[03:44:38] Evelyn Paglini:  
+Yes. Yes, it's the year of the dragon. And you know what, Artie? Because it's got a double zero, I'm looking at it as snake eyes. I think we better strap ourselves in and get ready for a very bumpy ride.
 
 [03:44:53] Art Bell:  
 I'm going to put that down actually as a prediction.
@@ -7473,10 +7479,10 @@ Hi.
 Boy, now there's a name, Deadman Lake.
 
 [06:14:52] Caller 59 (Ron):  
-Yeah, well, you know, I sent you a video a couple years ago. I don't know if you remember getting it. I fly a skull and crossbone flag out in
+Yeah, well, you know, I sent you a video a couple years ago. I don't know if you remember getting it. I fly a skull and crossbone flag out in front.
 
 [06:15:00] Art Bell:  
-Out in front. I do that too. I do it in the back, but I occasionally fly it. I think we've got the French flag up there right now.
+I do that too. I do it in the back, but I occasionally fly it. I think we've got the French flag up there right now.
 
 [06:15:06] Caller 59 (Ron):  
 You don't remember me sending you that video, then?

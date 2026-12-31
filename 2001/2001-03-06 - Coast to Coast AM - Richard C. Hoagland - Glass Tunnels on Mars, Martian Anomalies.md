@@ -850,7 +850,7 @@ And you would modularize it. You would use nuclear power, and there is a whole b
 Right.
 
 [00:43:45] Richard C. Hoagland:  
-And you, I mean, all of this has been quietly being dripped out over the websites and MSNBC, and-
+And you, I mean, all of this has been quietly being dripped out over the websites and MSNBC and network-
 
 [00:43:51] Art Bell:  
 So we could do it. We could do it.
@@ -859,7 +859,7 @@ So we could do it. We could do it.
 So we, no, it's only money. It's only money.
 
 [00:43:55] Art Bell:  
-Well, it's only money. How much money do you imagine? Just guess.
+Well, it's only money. How much money do you imagine? Just a guess.
 
 [00:43:58] Richard C. Hoagland:  
 Well, given that we have the surpluses we're projecting, and given we have a trillion contingency, the NASA number 10 years ago was $500 billion, half a trillion,

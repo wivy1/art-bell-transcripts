@@ -599,7 +599,13 @@ He's not a Christian. He's a technocrat who goes to the Vatican for a certain re
 Would you expect a statement from the pope?
 
 [00:49:45] Malachi Martin:  
-No. No. Oh, he might make a reference every Wednesday, as you know, when he's a tour in good shape. He gives a little sermonette from the window, from one of the windows on the fourth floor of his apartment in the Apostolic Palace, out to the crowd. There always is a crowd on Wednesday to listen to him. He may make some general reference, which people will pick up on as a reference to this calamity. Because, believe you me, Art, ecclesiastically, papally, this is a disaster. There's no doubt about it, and this is a sign of the times. I mean,
+No.
+
+[00:49:46] Art Bell:  
+No.
+
+[00:49:47] Malachi Martin:  
+Oh, he might make a reference every Wednesday, as you know, when he's at all in good shape. He gives a little sermonette from the window, from one of the windows on the fourth floor of his apartment in the Apostolic Palace, out to the crowd. There always is a crowd on Wednesday to listen to him. He may make some general reference, which people will pick up on as a reference to this calamity. Because, believe you me, Art, ecclesiastically, papally, this is a disaster. There's no doubt about it, and this is a sign of the times. I mean,
 
 [00:50:27] Art Bell:  
 Are we to know? Will we know, Father Martin, when the Antichrist is with us?
@@ -2531,7 +2537,19 @@ Father. Couple one, two questions. One from the past, and one from the present.
 Yes.
 
 [02:25:11] Caller 14:  
-During the time St. Paul was talking about, people were talking about the end times, and people were selling all their property and giving everything away. And he said that's very bad. You should stand up right now.
+During the time St. Paul was talking about, people were talking about the end times,
+
+[02:25:17] Malachi Martin:  
+Yes, they were.
+
+[02:25:17] Caller 14:  
+And people were selling all their property and giving everything away. And he said that's very bad. You should-
+
+[02:25:21] Malachi Martin:  
+Uh-huh.
+
+[02:25:21] Caller 14:  
+Stand up right now.
 
 [02:25:23] Malachi Martin:  
 That's right.

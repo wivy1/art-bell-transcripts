@@ -1502,7 +1502,25 @@ Well, I'm sure you're also familiar with other research that's been carried out 
 Yes.
 
 [02:04:38] Sam Parnia:  
-But again, like any other thing, if we identify those areas of the brain, it doesn't tell us whether an experience is real or not. It's simply a chemical that goes across the brain. It's a bit like if you were to imagine you had a satellite, and you were able to watch. I don't know if you've seen, but you know, in Egypt in the olden days, because the River Nile is such an important source of water for that country. In the olden days, what they used to do was to just develop little waterways that would come out and branch out of the
+But again, like any other thing, if we identify those areas of the brain, it doesn't tell us whether an experience
+
+[02:04:45] Art Bell:  
+That's right.
+
+[02:04:45] Sam Parnia:  
+Is real or not.
+
+[02:04:46] Art Bell:  
+Abs-
+
+[02:04:46] Sam Parnia:  
+It's simply a chemical that goes across the brain. It's a bit like if you were to imagine you had a satellite, and you were able to watch. I don't know if you've seen, but you know, in Egypt in the olden days, because the River Nile is such an important source of water for that country.
+
+[02:05:04] Art Bell:  
+Mm-hmm.
+
+[02:05:05] Sam Parnia:  
+In the olden days, what they used to do was to just develop little waterways that would come out and branch out of the
 
 [02:05:10] Art Bell:  
 Yes

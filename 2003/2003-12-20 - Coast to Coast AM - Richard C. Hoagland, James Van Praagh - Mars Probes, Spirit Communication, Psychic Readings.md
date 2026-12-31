@@ -1106,10 +1106,16 @@ You bet.
 We're putting onto them, right? Like you just said, you know, they feel, they see, whatever. Those are things we understand, but maybe they're much more expanded than we are, much more advanced than we are. Their perceptions probably are probably much more than we have. I think that they're incredible healers and they're incredible teachers of unconditional love. They love everyone unconditionally.
 
 [00:57:59] Art Bell:  
-But you can get messages from them after their
+But you can get messages from them after they're
 
 [00:58:02] James Van Praagh:  
-You bet, because they're energy. Energy cannot be killed. Energy cannot die.
+You bet.
+
+[00:58:03] Art Bell:  
+Dead.
+
+[00:58:03] James Van Praagh:  
+Because they're energy. Energy cannot be killed. Energy cannot die.
 
 [00:58:06] Art Bell:  
 And so, how do these messages manifest themselves versus a human communication?
@@ -1430,16 +1436,40 @@ There are others like yourself. Many, I think, perhaps many.
 Yeah.
 
 [01:19:14] Art Bell:  
-But I mean, the big public names that everybody would know is there much of a difference between mediums? I mean, if there is something to this, then you would think that the mediums that are
+But I mean, the big public names that everybody would know is there much of a difference between mediums? I mean, if there is something to this,
+
+[01:19:23] James Van Praagh:  
+Sure.
+
+[01:19:23] Art Bell:  
+Then you would think that the mediums that are
 
 [01:19:25] James Van Praagh:  
-Oh sure
+Oh, sure.
 
 [01:19:25] Art Bell:  
-Legitimate would be experiencing you know very much the same sort of thing.
+Legitimate would be experiencing, you know,
+
+[01:19:28] James Van Praagh:  
+Sure.
+
+[01:19:28] Art Bell:  
+Very much the same sort of thing.
 
 [01:19:30] James Van Praagh:  
-You have to remember that a medium, you know, is a human being as well, and that just because someone is a medium does not mean that they're spiritually evolved. They're also very physical. There are mediums out there right now, very popular mediums, who are out there who I know who are very on a low level of, if you will, doing the work, not doing the work for the right reason, doing it for other monetary gain or other things, no, notoriety. Oh sure, no, oh sure, and it's disgusting. But you know, there are those that are out there doing that, and I tell people all the time: just because someone's in the spotlight, just because they have a TV show, just because they're popular in the, you know, in the time, and does not mean that they have all the answers to the universe. I don't know everything. Every, you know, what person must do, they have to be discerning. They have to investigate. They've got to be skeptical to a degree. They've got to analyze. They've got to understand. And I say to people, if what someone is telling you, or you're seeing on television, or in the movies, or whatever it is, in radio even, if it resonates with your truth, and it's for you, if it doesn't resonate with you, even with a book, if it doesn't resonate with you, throw it out. That's the way I would do it.
+You have to remember that a medium, you know, is a human being as well, and that just because someone is a medium does not mean that they're spiritually evolved. They're also very physical. There are mediums out there right now, very popular mediums, who are out there who I know who are very on a low level of, if you will, doing the work, not doing the work for the right reason, doing it for other monetary gain or other things.
+
+[01:19:52] Art Bell:  
+No.
+
+[01:19:52] James Van Praagh:  
+Notoriety. Oh, sure.
+
+[01:19:54] Art Bell:  
+No.
+
+[01:19:54] James Van Praagh:  
+Oh, sure, and it's disgusting. But you know, there are those that are out there doing that, and I tell people all the time: just because someone's in the spotlight, just because they have a TV show, just because they're popular in the, you know, in the time, and does not mean that they have all the answers to the universe. I don't know everything. Every, you know, what person must do, they have to be discerning. They have to investigate. They've got to be skeptical to a degree. They've got to analyze. They've got to understand. And I say to people, if what someone is telling you, or you're seeing on television, or in the movies, or whatever it is, in radio even, if it resonates with your truth, and it's for you, if it doesn't resonate with you, even with a book, if it doesn't resonate with you, throw it out. That's the way I would do it.
 
 [01:20:39] Art Bell:  
 Well, I think that's probably the way most people do it.
@@ -1472,7 +1502,7 @@ Fully licensed psychic, guaranteed to know what the future holds.
 Yeah, yeah, yeah. I'm very leery, very skeptical. There are some people that you know. I'm not naming names. There are people out there that I know that are on television that are have an ability, but they don't have any bit of compassion with the work they do, or compassion for the people they're working for, and just that's the way they are. That's just the way they are.
 
 [01:22:28] Art Bell:  
-So then you admit there's a high percentage of people in the psychic world who perhaps what's wrong?
+So then you admit there's a high percentage of people in the psychic world who perhaps- What's the right word?
 
 [01:22:37] James Van Praagh:  
 I think well they have ability, but maybe they don't use it correctly, or maybe the motivation is different. Maybe the that's maybe the best way to put it. The motivation might be a little different, and you know what? That's different for each person. You know, everyone. You know, it depends. What's your motivation? Why are you doing this work? Are you doing it to be of service to someone? And do you do this work? It's a service and to help people. Because my belief is, when I started doing this work 20 years ago, I you know made no money on it. I didn't have you know I didn't think about making money from this. The reason I made money was my books did well. That's it. But I didn't go to this work saying I'm going to make money because you can't do it that way. That's not the motivation behind it. But there are people I know in the field whose that's their motivation, and I'll have nothing to do with those people because that's just wrong. As far as I'm concerned, my opinion.
@@ -2423,7 +2453,13 @@ And they call them orbs, and but on the other hand, if you saw a face of a relat
 Oh yeah, I've seen them.
 
 [02:16:20] Art Bell:  
-Be very different. All right, east of the Rockies, you are on the air with James Van Praagh. Hello.
+Be very different.
+
+[02:16:20] James Van Praagh:  
+Oh yeah, definitely.
+
+[02:16:21] Art Bell:  
+All right, east of the Rockies, you are on the air with James Van Praagh. Hello.
 
 [02:16:25] Caller 3 (Josh):  
 Hi, this is Josh calling from Milwaukee, Wisconsin.
@@ -2537,10 +2573,10 @@ A lot of reports. I mean, from nurses and doctors and
 Or visions of loved ones coming to their bed,
 
 [02:21:01] Art Bell:  
-And they are so hesitant to talk about it, James. But when you can really get a nurse or somebody, you know, into a conversation about this, and really somehow they get past their fear of talking about it, they'll tell you about people talking to others just before they die. And I guess physicians probably try to write it off as I don't know delusionary protectionism from the brain with you know firing
+And they are so hesitant to talk about it, James. But when you can really get a nurse or somebody, you know, into a conversation about this, and really somehow they get past their fear of talking about it, they'll tell you about people talking to others just before they die. And I guess physicians probably try to write it off as I don't know delusionary protectionism from the brain with, you know, whatever.
 
 [02:21:28] James Van Praagh:  
-Off neurons and all that.
+Firing off neurons and all that.
 
 [02:21:30] Art Bell:  
 That's right, protective actions by the brain.
@@ -3004,8 +3040,8 @@ Okay, Art, I could kiss you. Number one for asking a question that has been plag
 [02:42:44] James Van Praagh:  
 How can you communicate with?
 
-[02:42:45] Caller 12 (Paula):  
-Contact that soul?
+[02:42:44] Caller 12 (Paula):  
+Can you still contact that soul?
 
 [02:42:46] Art Bell:  
 Exactly.
@@ -3107,7 +3143,10 @@ Hi.
 Great honor to talk to both of you.
 
 [02:47:48] Art Bell:  
-Well, thank you. Thank you.
+Well, thank you.
+
+[02:47:48] James Van Praagh:  
+Thank you.
 
 [02:47:48] Caller 15 (Sharon):  
 My name is Sharon. I'm calling from South Texas. What I wanted to know is, my son, when he was very young, would talk, I guess, to spirits in the corner.
@@ -3116,10 +3155,10 @@ My name is Sharon. I'm calling from South Texas. What I wanted to know is, my so
 Sure.
 
 [02:47:57] Caller 15 (Sharon):  
-Is there a way to help children develop
+Is there a way to help children develop your spirituality?
 
 [02:47:59] James Van Praagh:  
-Your spirits? My new book, Looking Beyond, will help children. There are games. There are ways of doing it, and things you can message. You can do it to children. Encourage them. Don't negate them because it's very real to them. And just ask them to ask the spirit. What do you look like? Where are you from? Ask questions. Write them down. Write the answers down. And my book talks all about that. Looking Beyond.
+You bet. My new book, Looking Beyond, will help children. There are games. There are ways of doing it, and things you can message. You can do it to children. Encourage them. Don't negate them because it's very real to them. And just ask them to ask the spirit. What do you look like? Where are you from? Ask questions. Write them down. Write the answers down. And my book talks all about that. Looking Beyond.
 
 [02:48:18] Caller 15 (Sharon):  
 Great.

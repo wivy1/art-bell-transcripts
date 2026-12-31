@@ -206,10 +206,10 @@ So it's the public.
 Yeah, I think so. Well, the scientists too, but also in the meantime, after those things that we were talking about before, the details in the face began to come out more, and so that's one reason I think the face is one of the two major objects.
 
 [00:21:06] Art Bell:  
-Does the face actually have a better chance, statistically, scientifically, right now, of proving unambiguously, perhaps, that these objects are not natural? Since
+Does the face actually have a better chance, statistically, scientifically, right now, of proving unambiguously, perhaps, that these objects are not natural?
 
 [00:21:17] Stanley V. McDaniel:  
-We can't get the mound configuration within the narrow field of view, the face would be a very important object. If the camera happened to range across the city, we would get several mounds in the camera's eye, and with that degree of resolution, we might actually be able to see what their structure is, and that could possibly help also. But with regard to changing position here, NASA has been changing. My, you were asking me about what made me concerned about the people being not quite honest or seeming strange with their arguments, and I was-
+Since we can't get the mound configuration within the narrow field of view, the face would be a very important object. If the camera happened to range across the city, we would get several mounds in the camera's eye, and with that degree of resolution, we might actually be able to see what their structure is, and that could possibly help also. But with regard to changing position here, NASA has been changing. My, you were asking me about what made me concerned about the people being not quite honest or seeming strange with their arguments, and I was-
 
 [00:22:04] Art Bell:  
 Yes.

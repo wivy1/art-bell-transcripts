@@ -509,7 +509,13 @@ All right. But non-zero. It's not zero. So you just want to make sure you take e
 Going back for a moment to the concept of solar power coming to Earth. Okay, let's assume for a second that the beam is safe. In other words, if the satellite begins to move or something untoward occurs, it virtually goes off or is spread out in a very not dangerous way. Does that include, for example, an aircraft crossing the path of the beam or a bird flying through the path of the beam?
 
 [01:11:46] John C. Mankins:  
-Right, and the I think it's probably a three tiered answer. On the one hand, you'd probably design the system so that the normal beam at full strength, was too weak to directly harm an aircraft. So you design it to be weak enough so that it wouldn't harm an aircraft. Secondly, you design the system so that if it if there was a problem, it would shut off, which we talked about before. And lastly, you'd probably have an exclusion zone above it, so you just wouldn't normally allow aircraft to ever fly through the beam. And so you go belt and suspenders and several buttons as well, just to try to assure that there wouldn't be any hazard.
+Right, and the I think it's probably a three tiered answer. On the one hand, you'd probably design the system so that the normal beam at full strength, was too weak to directly harm an aircraft. So you design it to be weak enough so that it wouldn't harm an aircraft. Secondly, you design the system so that if it if there was a problem, it would shut off, which we talked about before. And lastly, you'd probably have an exclusion zone above it, so you just wouldn't normally allow aircraft to ever fly through the beam.
+
+[01:12:23] Art Bell:  
+Mm-hmm.
+
+[01:12:24] John C. Mankins:  
+And so you go belt and suspenders and several buttons as well, just to try to assure that there wouldn't be any hazard.
 
 [01:12:32] Art Bell:  
 And the poor little winged things.
@@ -746,7 +752,19 @@ Well, maybe 5 miles, maybe 10 miles. It kind of depends on how many G's you can 
 That's incredible. I have just now I'm just now sort of considering this. I've never heard anybody mention it before. A catapult that would virtually be your first stage, which would mean if you could do it would mean how much difference in fuel costs and per pound to orbit?
 
 [01:33:30] John C. Mankins:  
-That well the way you would the way you the trick here is that gets you that start and that buys you pounds and you don't actually put the pounds into cutting the fuel. What you do is you put those extra pounds into increasing the engineering margin, the robustness in all your vehicle systems. So, for example, the space shuttle main engines, they operate at 100 or 105% of rated thrust every time the space shuttle takes off. They have no operational margin. Jet aircraft engines operate with the operational margin of a factor of two or three. So they never. It's like if you drive your automobile in first gear at 100 miles an hour, you redline it and you burn up the engine.
+That well the way you would the way you the trick here is that gets you that start and that buys you pounds and you don't actually put the pounds into cutting the fuel. What you do is you put those extra pounds into increasing the engineering margin, the robustness in all your vehicle systems.
+
+[01:33:48] Art Bell:  
+Mm-hmm.
+
+[01:33:48] John C. Mankins:  
+So, for example, the space shuttle main engines, they operate at 100 or 105% of rated thrust every time the space shuttle takes off.
+
+[01:33:57] Art Bell:  
+Right.
+
+[01:33:57] John C. Mankins:  
+They have no operational margin. Jet aircraft engines operate with the operational margin of a factor of two or three. So they never. It's like if you drive your automobile in first gear at 100 miles an hour, you redline it and you burn up the engine.
 
 [01:34:12] Art Bell:  
 That's right.

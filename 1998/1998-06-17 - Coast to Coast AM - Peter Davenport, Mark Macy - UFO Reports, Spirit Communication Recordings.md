@@ -1046,16 +1046,28 @@ Yeah. Was there static? Just pure static before and following this?
 Yeah, just like you heard. I always tune to the all my radios are tuned to frequencies where there are no voices coming through.
 
 [01:15:50] Art Bell:  
-Huh. And if I'm judging correctly, that was either AM or shortwave. Let's see, that would have been
+Huh. And if I'm judging correctly, that was either AM or shortwave.
 
-[01:16:03] Mark Macy:  
-It was around channel three on the TV. So I've got. Oh, that was on multi-band radios.
+[01:15:59] Mark Macy:  
+Let's see, that would have been- It was around channel three on the TV. So I've got a-
+
+[01:16:06] Art Bell:  
+Oh, that was on-
+
+[01:16:06] Mark Macy:  
+I've got multi-band radios.
 
 [01:16:07] Art Bell:  
-Oh, okay. So it's in the television frequencies.
+Oh, okay.
 
-[01:16:09] Mark Macy:  
+[01:16:08] Mark Macy:  
+So it's in the television frequencies.
+
+[01:16:09] Art Bell:  
 In the TV frequencies.
+
+[01:16:10] Mark Macy:  
+VHF.
 
 [01:16:11] Art Bell:  
 VHF. Oh, that would make sense. All right. Mark, hold on. Fascinating. That one will be with me for a while. Time just passes here. Here too. I'm Art Bell, and this is Coast to Coast AM.

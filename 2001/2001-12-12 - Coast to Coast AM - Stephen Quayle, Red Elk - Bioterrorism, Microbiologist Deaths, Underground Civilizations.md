@@ -95,7 +95,13 @@ Oh my God! You're saying they've. You're sure about this? Huh?
 I'm quoting Ken Alibek. He was the head of the biological weapons development for the Soviet Union, Biopreparat. And listen to this: just a small amount of Ebola, especially the Marburg variety, released like into the subways of New York, Boston, or Washington, would literally result in hundreds of thousands of death within days. We're talking about a very fast act. We're talking three to five days.
 
 [00:10:04] Art Bell:  
-All right, this is a phase two kind of thing, isn't it? In other words, phase two. Phase two, because phase one, of course, was the World Trade Center and the Pentagon. Phase two would be what you're talking about now. Phase three, from their point of view, the complete destruction of America.
+All right, this is a phase two kind of thing, isn't it? In other words-
+
+[00:10:07] Stephen Quayle:  
+This is phase two.
+
+[00:10:08] Art Bell:  
+Phase two, because phase one, of course, was the World Trade Center and the Pentagon. Phase two would be what you're talking about now. Phase three, from their point of view, the complete destruction of America.
 
 [00:10:20] Stephen Quayle:  
 And the phase three, as it's being basically bannered about in most mainstream newspapers and magazines around the world, not just the United States, the world press giving more coverage to this than our local press is. Basically, the pre-positioned nuclear weapons backpack and the Cold War leftovers. Meaning.
@@ -1331,7 +1337,13 @@ You understand, Red Elk, that some people in the audience are going to think you
 Oh shoot, they think I'm crazy anyway. So what the heck, you know, let them be. I'm telling them how to prove it for themselves. Just don't stand up on top of that thing and dig it out. Dig out those sticks, because if the bottom that's holding those very by the way very very old roots no landing has roots no loggers pull up trees. They cut them, and all the other thing, with the exception of the roots, and maybe two major little logs, everything else could be hand carried out by one to two or three men go out into the woods, pick it up, bring it here. We'll push it into this pile and cover the hole, cover the cover that's on the hole to hide that.
 
 [01:32:26] Art Bell:  
-Should these holes be covered? Is what's below so alien and evil as far as they come up and down in their strange, different way? Anyway, what I'm asking though is, should these holes, all of them, everywhere, be sealed forever? Would it be a safer world?
+Should these holes be covered? Is what's below so alien and evil as far as we're-
+
+[01:32:33] Red Elk:  
+They come up and down in their strange, different way anyway.
+
+[01:32:37] Art Bell:  
+What I'm asking though is, should these holes, all of them, everywhere, be sealed forever? Would it be a safer world?
 
 [01:32:44] Red Elk:  
 Pardon me, no, oh no, no, huh? It'd just be safer for somebody from falling into it. On the same road, Red Elk Road, I got a call. Ladies in town, her daughter was going home, who lives on Manastash, and got freaked out by three beings that were roughly five foot two, that had black, well, you know, kind of a cape, but with that thing over, you know, like the old old guys, those friars, you know, they had that little hood to go over the top.
@@ -1400,13 +1412,7 @@ Yes,
 Like a star in their sky.
 
 [01:37:53] Red Elk:  
-Right, right.
-
-[01:37:54] Art Bell:  
-So our
-
-[01:37:56] Red Elk:  
-Our gods from this surface, they went to the next surface and they prepared cities. They planted. They made the false sun. That I don't. It's not atomic. I can't understand what it is because it lasts forever. But you know, I can see this thing.
+Right, right. So our, our gods from this surface, they went to the next surface and they prepared cities. They planted. They made the false sun. That I don't. It's not atomic. I can't understand what it is because it lasts forever. But you know, I can see this thing.
 
 [01:38:15] Art Bell:  
 Oh, there's a whole world down there, then.
@@ -1607,13 +1613,13 @@ Can you have seen this with your own eyes?
 I have, sir. This is one reason that I thought, okay, all right, there's no accidents. I will go on, Mr. Bell, and I tell the people, I tell your listeners, and my brother, I tell my friends, I tell you too. You are so capable. You have every ability, and even the good book, the black book, the Bible, it says so in both Old and New Testament. It says ye are as gods, little g, not big. You can do anything you want. It talks about moving mountains. Look at what the pale one did, the pale teacher Christ. You know he rose people from the dead. He did many, many miracles. We can do the same thing. He said follow me, not just sit there and talk about it. Do it, and it's all taught right there in that same Bible. How he did it, he taught how to do it. In my 41 years of training, sir, I had to go to Bible college, a non-denominational Bible college. I had to spend eight and a half years in the black side to learn the enemy. This was all part of my training. And even at Bible college, non-denominational, many, many different denomination teachers, from preachers who were teachers there, they didn't even get that training. The actual how to do this, how to walk through a wall, how to know that somebody's under a tree many, many miles away when you're standing in one spot. This is all our ability, and instead we're too dang lazy, and we go and we work our rear ends off to pay the electric bill, the gas bill, get a new car, keep up to the Joneses, keep our family fed. My gosh, I have walked in rain for ten and a half hours, freezing rain where you could see your breath, and I was walking around in a white shirt. I was working in the hot fields.
 
 [01:59:06] Art Bell:  
-Listen, listen. I'm sorry to interrupt, but we are at the top of the hour, so okay.
+Listen, listen. I'm sorry to interrupt, but we are at the top of the hour, so hold on.
 
-[01:59:11] Red Elk:  
-But
+[01:59:10] Red Elk:  
+Okay, but, but let's-
 
 [01:59:11] Art Bell:  
-But let's. I'd like to take some calls when we get back. Can you do that?
+I'd like to take some calls when we get back. Can you do that?
 
 [01:59:15] Red Elk:  
 Yes, sir.
@@ -1904,19 +1910,31 @@ One line caller, Mr. Bell. I was on the Laura Lee show about three and a half ye
 Yes.
 
 [02:08:59] Red Elk:  
-And I had people call in as this station, and they flew. Now, why don't you put that out onto the air? One more call.
+And I had people call in as this station, and they flew. Now, why don't you put that out onto the air? One line caller.
 
 [02:09:11] Art Bell:  
-We're about to do that. You were just going to tell everybody how to do this. Yeah, yeah. Well, that's fine. Well, go right ahead and tell them.
+Well, we're about to do that. You were just going to tell everybody how to do this.
+
+[02:09:14] Red Elk:  
+Yeah, yeah. Well, that's fine, but I-
+
+[02:09:15] Art Bell:  
+Well, go right ahead and tell them.
 
 [02:09:17] Red Elk:  
-I'll do so now, but I'd still say open up a line. You'll find out there's others.
+I'll do so now, but I'd still say open up a line. You'll find out there's others that-
 
 [02:09:21] Art Bell:  
-My lines are all jammed. I'll see what I can do. I mean, we'll no, no, not tonight, not tonight. We'll know tomorrow, the next night. You know, as time goes on, okay.
+My lines are all jammed. I'll see what I can do. I mean, we'll-
+
+[02:09:25] Red Elk:  
+No, no, not tonight, not tonight.
+
+[02:09:26] Art Bell:  
+We'll know tomorrow, the next night. You know, as time goes on. Believe me, we'll know.
 
 [02:09:28] Red Elk:  
-All right. What you do is, as I actually went out and I bought a big one of these 13-foot round trampolines because you can get hurt as you're learning. But or if you got an old beater couch, that's how I learned off an old beater couch, and this is-it's so simple. It's impossible to believe.
+Okay, all right. What you do is, as I actually went out and I bought a big one of these 13-foot round trampolines because you can get hurt as you're learning. But or if you got an old beater couch, that's how I learned off an old beater couch, and this is-it's so simple. It's impossible to believe.
 
 [02:09:55] Art Bell:  
 Well, Red Elk.
@@ -2429,19 +2447,25 @@ No, I've never met him.
 I was going to ask you on the prophecy of the Indians of North America, such as the return chief that Arvol Looking Horse is speaking of, and the Hopi, who the American government, very few people know, have gone to the Hopi to find out how to grow corn without water because they know a drought is coming. We're watching now. I watch the weather now, and we have no winter yet in the Midwest here, and it's December, and we're still in jackets at 40-degree weather. And with the Earth changes going on, when you mention the flip of the Earth, I just understood that it's going to be a year of no winter, and that's going to be the sign. But I don't think it's going to be 25 years. Do you believe this, Red Elk?
 
 [02:30:34] Red Elk:  
-Honey, I said I'm stretching it at 25.
+Honey, I said-
+
+[02:30:34] Caller 5:  
+I think it'll be sooner.
+
+[02:30:35] Red Elk:  
+I said I'm stretching it at 25 years.
 
 [02:30:37] Caller 5:  
 Well, you're just giving the long route.
 
 [02:30:40] Red Elk:  
-Oh yes, yes, I'm making my bet.
+Oh yes, yes, I'm hedging my bet.
 
 [02:30:43] Art Bell:  
 Well, never feel obligated to be optimistic on the show, Red Elk.
 
 [02:30:49] Red Elk:  
-With that year, twelve thousand, it's a good year. What up?
+With that year, twelve thousand, it's a good year. Watch out.
 
 [02:30:53] Caller 5:  
 Yes, it is. God bless you, Red Elk. Art, if you're ever going to have Arvol Looking Horse on again, please do. I haven't heard him for about I think you had him on about two, three years ago.
@@ -2573,7 +2597,13 @@ That was Pamela Stonebrooke, by the way.
 Yeah, I've been listening to you about six years, and I just I get him, you know.
 
 [02:34:54] Art Bell:  
-That goes back a ways. Right, Red Elk.
+That goes back a ways.
+
+[02:34:56] Caller 7 (Rick):  
+Right.
+
+[02:34:56] Art Bell:  
+Red Elk?
 
 [02:34:57] Red Elk:  
 Yes, I- he's very muffled to me. Could you?

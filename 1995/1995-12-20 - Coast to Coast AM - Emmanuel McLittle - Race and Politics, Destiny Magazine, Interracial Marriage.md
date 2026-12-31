@@ -353,10 +353,16 @@ It is that I am naturally different in terms of my skin tone than you are.
 So what?
 
 [00:36:26] Emmanuel McLittle:  
-What do you mean? So what? I said. I say again. So what? I think it's a wonderful thing to have that difference.
+What do you mean, so what?
+
+[00:36:29] Art Bell:  
+I said, I say again, so what?
+
+[00:36:31] Emmanuel McLittle:  
+I think it's a wonderful thing to have that difference.
 
 [00:36:33] Art Bell:  
-Well, it is
+Well, it's, it is wonderful.
 
 [00:36:34] Emmanuel McLittle:  
 Wonderful. There ought not to be any difference.
@@ -701,7 +707,7 @@ Yes.
 Then he transcended to a nationalistic view, quite like yourself. Even though you're very educated, you still aspires to these nationalistic views. And as I researched and studied more and found out what Islam had to offer, I started to look at situations surrounding race. And in the Quran, it says God created man in the different nations and colors and tribes, so that they may come to know one another, not so that they may despise one another.
 
 [00:58:09] Emmanuel McLittle:  
-This this guy who loves beautiful color,
+This, this God who loves beautiful color-
 
 [00:58:12] Caller 1:  
 Okay? But but I hear me what I'm saying, okay? America, in its attempt with man governing man, in its attempt identifies people based on color identification.
@@ -1240,19 +1246,31 @@ How are you, sir?
 Beautiful country up there, isn't it?
 
 [01:20:57] Caller 4:  
-It's gorgeous. Yeah. I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful.
+It's gorgeous.
+
+[01:20:58] Emmanuel McLittle:  
+Yes.
+
+[01:20:58] Caller 4:  
+I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful.
 
 [01:21:03] Emmanuel McLittle:  
 Near the, near the, near the Grants Pass, Medford area.
 
 [01:21:06] Caller 4:  
-Uh huh. Southern. Yes. Yes, it's beautiful down there.
+Uh huh. Southern. Yes.
+
+[01:21:07] Emmanuel McLittle:  
+Yes.
+
+[01:21:07] Caller 4:  
+Yes, it's beautiful down there.
 
 [01:21:09] Emmanuel McLittle:  
-Yes,
+Yes, it is.
 
 [01:21:10] Caller 4:  
-It is. I have a question, sir. I respect everything you've done, and I commend you for making something of yourself. My question is, I am involved in an interracial marriage. My husband is 45. I'm 37 and Caucasian.
+I have a question, sir. I respect everything you've done, and I commend you for making something of yourself. My question is, I am involved in an interracial marriage. My husband is 45. I'm 37 and Caucasian.
 
 [01:21:27] Emmanuel McLittle:  
 Yeah.
@@ -1378,16 +1396,40 @@ Thank you, sir. Thank you.
 You're welcome. So there are differences, and to some degree, Emmanuel, I find you also overreactive to some of this. You know, overreacting to somebody.
 
 [01:26:02] Emmanuel McLittle:  
-How so? How so? Overreactive. I simply see what I see, and I say what I see, and that's fine. And I'm not a nice guy. I say what I see. I'm a real free thinker. I hope to make friends with Art Bell, but I'm going to say exactly what I see coming out of Art Bell. Well, just as I would, the guy that I stand in back of in the grocery store, I'll probably be a little more friendly.
+How so? How so? Overreactive. I simply see what I see, and I say what I see.
+
+[01:26:11] Art Bell:  
+And that's fine.
+
+[01:26:11] Emmanuel McLittle:  
+And I'm not a nice guy. I say what I see. I'm a real free thinker. I hope to make friends with Art Bell, but I'm going to say exactly what I see coming out of Art Bell.
+
+[01:26:23] Art Bell:  
+Well, that-
+
+[01:26:24] Emmanuel McLittle:  
+Just as I would, the guy that I stand in back of in the grocery store, I'll probably be a little more friendly.
 
 [01:26:30] Art Bell:  
-All right, well, Emmanuel, we're.
+All right, well, look, Emmanuel, we're-
 
-[01:26:32] Emmanuel McLittle:  
-I detect some.
+[01:26:31] Emmanuel McLittle:  
+But I, I detect, I detect some-
 
 [01:26:33] Art Bell:  
-Emmanuel, not right here. Emmanuel, Emmanuel, Emmanuel, we've got a break. It's the top. Yeah, we have no choice on that one. It's the clock coming, and it's relentless. So we'll be right back.
+Emmanuel.
+
+[01:26:33] Emmanuel McLittle:  
+Something not right here.
+
+[01:26:34] Art Bell:  
+Emmanuel, Emmanuel, Emmanuel, we've got a break. It's the top-
+
+[01:26:38] Emmanuel McLittle:  
+Okay.
+
+[01:26:38] Art Bell:  
+Yeah, we have no choice on that one. It's the clock coming, and it's relentless. So we'll be right back.
 
 [01:28:29] Art Bell:  
 My guest Emmanuel McLittle, publisher editor of Destiny Magazine, grew up in Detroit, lives now in Oregon. Does not believe in mixed marriages. Thinks there's something inherently wrong with them. Does not want reparations, money nor land for blacks. Describes himself as a free thinker, and it has produced quite a conversation, and it's going to continue in just a moment.
@@ -2266,13 +2308,16 @@ Majority of black people.
 All right, we'll hold it there. He called you. Are you an extremist, Emmanuel?
 
 [02:19:35] Emmanuel McLittle:  
-I don't think so. Common sense owns what I think.
-
-[02:19:40] Art Bell:  
-Truth.
+I don't think so. Common sense owns what I think. Truth.
 
 [02:19:42] Art Bell:  
-All right. West of the Rockies. You're on the air with Emmanuel McLittle. Hello. Hello. Where are you?
+All right. West of the Rockies. You're on the air with Emmanuel McLittle. Hello.
+
+[02:19:48] Caller 13:  
+Hello.
+
+[02:19:49] Art Bell:  
+Where are you?
 
 [02:19:50] Caller 13:  
 St. Paul, Minnesota.
@@ -2311,7 +2356,13 @@ Speaking about the apparent fixation.
 Yeah, it is part of the story. Well, look, I'm not fixated on it. I, if necessary, Emmanuel, I would be glad to reread for you, word for word, your own words in your own bio, which stresses where you came from. Is that accurate?
 
 [02:20:57] Emmanuel McLittle:  
-No, I don't see a stress in it at all. Okay, the bio is four or five pages, and you might be reading a line or two that mentions where I currently live.
+No, I don't see a stress in it at all.
+
+[02:20:59] Art Bell:  
+Okay.
+
+[02:20:59] Emmanuel McLittle:  
+The bio is four or five pages, and you might be reading a line or two that mentions where I currently live.
 
 [02:21:06] Art Bell:  
 Well,
@@ -2653,7 +2704,10 @@ I think there's a way to look at the conflict and understanding. I think Emmanue
 Well,
 
 [02:36:03] Caller 17 (Ed):  
-And a number of the callers have tried to point this out. I think the emphasis on the racial aspect is really sort of taken away from you know the message that he has. And what I'd do is I'd like to ask a question of Emmanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
+And a number of the callers have tried to point this out. I think the emphasis on the racial aspect is really sort of taken away from you know the message that he has. And what I'd do is I'd like to ask a question of Emmanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is, is-
+
+[02:36:28] Emmanuel McLittle:  
+Didn't help, didn't help us-
 
 [02:36:29] Art Bell:  
 Wait a minute, sir. You asked him how he felt. Let him answer.

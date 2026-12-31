@@ -50,7 +50,13 @@ Right.
 So, I mean, here it was covered by Pravda, right?
 
 [00:07:06] Steven M. Greer:  
-Correct. It was covered, Pravda, Chinese news agency. Well, those. By the way, we've been meeting with the embassies of a number of foreign governments who have been receiving us extremely favorably.
+Correct. It was covered, Pravda, Chinese news agency.
+
+[00:07:10] Art Bell:  
+Well, those are-
+
+[00:07:10] Steven M. Greer:  
+And by the way, we've been meeting with the embassies of a number of foreign governments who have been receiving us extremely favorably.
 
 [00:07:15] Art Bell:  
 Right. But my point is, the BBC in England, Pravda in Russia, top of the line, right? And good for CNN. I'm glad they covered it. I saw what they covered, but shame on the major networks here. I mean, if the major networks in London and Moscow, for God's sakes, are going to cover it, then what about our majors?
@@ -131,10 +137,10 @@ Oh my!
 Yes, sir. Now here's the deal: there are most of the people, 99 plus percent of everyone in the government, in the military, the CIA, even the NSA, they don't know about this subject. They don't have access to it. It's that compartmented, and our leaders are also denied. Clinton was routinely denied information on this, and this is why I had to end up briefing his first CIA director, James Woolsey. What this means is that we, the people, have to correct a very serious malady, illness in our body politic. And you know, a wonderful and heroic man of our leader of our country, President Eisenhower, had warned us about this, and no one paid any attention. You know, and he said- I'm quoting. I hate to read the people, but this is in the front of my book. But I just love this quote. President Eisenhower, January of '61, said, "In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex. The potential for the disastrous rise of misplaced power exists and will persist. We must never let the weight of this combination endanger our liberties or democratic processes. We should take nothing for granted. Only an alert and knowledgeable citizenry can compel the proper meshing of the huge industrial and military machinery of defense with our peaceful methods and goals, so that security and liberty may prosper together."
 
 [00:20:49] Art Bell:  
-President
+And so-
 
 [00:20:50] Steven M. Greer:  
-Dwight Eisenhower.
+President Dwight Eisenhower.
 
 [00:20:51] Art Bell:  
 And so we were warned. Doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Steven Greer is my guest. And when we get back, I think we'll ask whether, gee, shouldn't the press approach the current director of the Defense Intelligence Agency and ask him about that statement? We'll be right back.
@@ -167,13 +173,25 @@ That's right.
 So now, so what I said to have said to people is that one of the dangers of secrecy, and this is where Dr. Rosin, who was Wernher von Braun's assistant, who is coming forward, is saying this: that Wernher von Braun, on his deathbed, begged her to do everything she could to keep us from turning this relationship into a military one, and to keep the weapons out of space because we're sharing space with other life forms. We can prove that now, and we go down that dangerous path too far. We may have some unpleasant surprises on our horizon. So I think that it's very important that people begin to contact their members of Congress.
 
 [00:25:51] Art Bell:  
-Oh, we'll get to that shortly, and
+Oh, we'll get to that shortly.
+
+[00:25:52] Steven M. Greer:  
+And-
+
+[00:25:52] Art Bell:  
+I- one-
 
 [00:25:53] Steven M. Greer:  
-And make it make a difference.
+And make a difference here. Yes.
 
 [00:25:55] Art Bell:  
-One more question, sure, and that is, who do you think would have had the authority to order the president of the United States not to be told about this?
+One more question.
+
+[00:25:56] Steven M. Greer:  
+Sure.
+
+[00:25:56] Art Bell:  
+And that is, who do you think would have had the authority to order the president of the United States not to be told about this?
 
 [00:26:08] Steven M. Greer:  
 Well, you have to understand, and I'm sure you do know this, Art, but for your listeners, the fact is there has evolved since the Eisenhower era a permanent bureaucracy of compartmented, super secret military intelligence, and most importantly, corporate and private institutions dealing with this issue. And the president is told as much or as little as they deem he will keep secret. Now, in the case of Bill Clinton, a close friend of his who's very much supportive of what we're doing, who used to live at the White House, by the way, very good friends with Bill and Hillary Clinton, and a good friend of mine, said to me that they knew he wouldn't keep this secret, so they didn't tell him anything. And you know, and what's interesting, if someone will go along with the game, they'll tell him. You know, when I met with Lord Hill-Norton, who is head of the Ministry of Defense and a five-star admiral, he I was sitting in his living room and he turned to me. Here is this old admiral, a five-star sea lord, of the Ministry of Defense, and he turns to me. He says, "Well, Doctor Greer, why didn't they ever tell me?" And I said, "Well, let me ask you a question, sir. Would if you had known about this and you knew that the solution to the world's poverty, to energy, to pollution, to a whole new civilization was being suppressed in a black box, would you have stood for it?" He said, "Not at all." I said, "That's why they didn't tell you. They knew you were a stand-up guy who wouldn't put up with this chicanery, and so they decided rather than letting you know and then having to eliminate you if you started talking, they just keep you in the dark." And he looked at me. He says, "Well, that's it because they did a psychological profile on me, figured out that I wouldn't go along with the game plan." So, that is the sine qua non. That is really the determinative factor, and whether or not someone is told or not, it doesn't really matter if you're the president or the CIA director, the National Security Advisor, or the Chairman of the Joint Chiefs of Staff. I think whether you know about this on a deep level or not is precisely in step with whether their profile of you is that you would keep it secret. And in the case of many of these leaders, their inclination was not to. Jack Kennedy, for example, told one of our military witnesses that while he knew of the subject, he had no control over it. He didn't know why.
@@ -224,7 +242,7 @@ Oh yeah, my dad fought in World War II and the Pacific, and people's lives hung 
 Really?
 
 [00:34:27] Steven M. Greer:  
-Now it's been rumored for years. This is a man who was in the crypto center with a top secret crypto clearance. Who has come forward? He has a full career also the Air Force. This is explosive testimony.
+Now it's been rumored for years. This is a man who was in the crypto center with a top secret crypto clearance, who's come forward. He is a full career officer of the Air Force. This is explosive testimony.
 
 [00:34:37] Art Bell:  
 Yes, it is.
@@ -611,7 +629,19 @@ Yeah, most doctors are out buying condos and stocks and bonds and building McMan
 But you know, my wife is one of these people. She was known as Saint M when she was in the Caribbean and in the Peace Corps, and our view is, look, we've been fairly fortunate. We're kind of getting by. We're not doing well by modern standards, but we're doing well by our standards. And our standards is that are we serving the needs of humanity, and what are we doing to leave something for our children and our children's children's children? I'm part Cherokee Indian. My dad was half Cherokee, and their saying was, everything you do should be looking at seven generations beyond you. And I feel that it's time for us to become mature as a civilization, and to do that, we're going to have to come together and make some of these hard decisions and work together for a new world. So that's what we're trying to do, and it has been. I mean, you know, you've talked to my wife, Art, and it's she's here by my side. But you know, this is something none of us asked for. Someone asked me the other day, "Oh, isn't this wonderful?" I said, for ten cents, I would take this and give it to anyone who wanted to take it on. Quite frankly, I'm over it. But you don't. This is the pearl of great price. You don't throw this one back. This is an important issue, and so the people who understand that, whether they're military witnesses, corporate contractors, like Dr. Rosin, my wife, other people, are saying, hey, you know, we need to do something. But there has been a lot of sacrifice. But you know, I think that's okay. I mean, that's how things go forward, and I don't regret any of it.
 
 [01:17:09] Art Bell:  
-Doctor, if we achieved open hearings in Congress, it would be a big deal. The networks no longer able to ignore it. Nobody able to ignore it. Right. We'd bring witnesses of the magnitude that you have forth, and what do you think would happen?
+Doctor, if we achieved open hearings in Congress, it would be a big deal. The networks no longer able to ignore it. Nobody able to ignore it.
+
+[01:17:20] Steven M. Greer:  
+Right.
+
+[01:17:20] Art Bell:  
+We'd bring witnesses of the magnitude that you have forth, and
+
+[01:17:25] Steven M. Greer:  
+Right.
+
+[01:17:25] Art Bell:  
+what do you think would happen?
 
 [01:17:27] Steven M. Greer:  
 I think what would happen is that people would go, "Oh, well, we always thought this was going on," and the ones who didn't, or who are agnostic about it, would say, "Well, this is real," and the world wouldn't come to a stop. The people would say, "Gee, let's see how we can go forward." And one of the things I keep saying to all these congressmen I'm meeting with and senators, I've been having face to faces with some of those powerful leaders of our country. I say, "Look, we're not looking for a pound of flesh for anything that's happened in the past. We're looking at the future, and we're saying the past is the past. Let's close that chapter. Let's start another one. Let's forgive whatever has happened, and let's do the right thing for our children and our children's children's children." And you know that's resonating with people. And I think that what we would see is people going, well, let's begin to deal with this as a society openly. Let's make diplomatic contact, which he said he's been trying to do for a decade.
@@ -722,16 +752,22 @@ We are the Battle Born State.
 That's right.
 
 [01:28:55] Caller 1:  
-But you know, the problem, the real problem I see, Art. I have been when we were doing this. We used to go to every city meeting and every county meeting, everything that was in there. And the only time that anybody would ever show up is if they was going to lose something,
+But you know, the problem, the real problem I see, Art. I have been when we were doing this. We used to go to every city meeting and every county meeting, everything that was in there. And the only time that anybody would ever show up
+
+[01:29:12] Art Bell:  
+Mm-hmm.
+
+[01:29:13] Caller 1:  
+is if they was going to lose something.
 
 [01:29:15] Art Bell:  
 Yeah, I know.
 
 [01:29:16] Caller 1:  
-The rest of the time, total embezzlement.
+The rest of the time, it's total ambivalence.
 
-[01:29:19] Art Bell:  
-That's right. When it threatens your pocketbook or your lifestyle or whatever, I know.
+[01:29:17] Art Bell:  
+When it threatens your pocketbook. That's right. When it threatens your pocketbook or your lifestyle or whatever, I know.
 
 [01:29:24] Caller 1:  
 And the sad thing of it is, if people would only realize, there are so many other things out there.

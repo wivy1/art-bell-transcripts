@@ -1180,16 +1180,16 @@ Rebecca from Arkansas. All right.
 Yes, sir. This is the first time I've called. I've been listening to you for a few months now, and I enjoy your program. I think the very best one was last week when Willie Nelson was on. I thoroughly enjoyed that.
 
 [01:15:52] Art Bell:  
-Well, I run the gamut,
+Well, I run the gamut.
 
 [01:15:54] Caller 16 (Rebecca):  
-And I enjoy that. Thank you.
+And I enjoy that.
 
 [01:15:56] Art Bell:  
-Many different kinds of things.
+Thank you.
 
-[01:15:58] Caller 16 (Rebecca):  
-I have two comments about the heart and lung transplant. I watched that tonight on 20/20.
+[01:15:56] Caller 16 (Rebecca):  
+Many different kinds of things. I have two comments about the heart and lung transplant. I watched that tonight on 20/20.
 
 [01:16:04] Art Bell:  
 And your impressions were?
@@ -1756,7 +1756,13 @@ I specialize in.
 I just want to share you some of my findings, if I may. Okay, first of all, I did a my crew and I did a thorough investigation on David John Oates' findings.
 
 [01:45:05] Art Bell:  
-Oh yes, on reverse speech. Yes,
+Oh yes, on reverse speech.
+
+[01:45:06] Caller 21 (Ken):  
+Reverse speech.
+
+[01:45:07] Art Bell:  
+Yes. Mm-hmm.
 
 [01:45:08] Caller 21 (Ken):  
 And I did for about six months, and some other people did as almost for as much as about a year, and I could tell you as a fact we thoroughly tested every everything every conceivable test, and I could verify beyond a shadow of a doubt that everything that David John Oates is saying is true, everything that he says it's it's a thorough test.
@@ -2245,10 +2251,16 @@ Not necessarily.
 Well, I said they're supposed to.
 
 [02:09:59] Caller 27 (Juanita):  
-It depends on if the person signed an organ donor card and whatnot. Nah, nah, nah. And there's things that can be given.
+It depends on if the person signed an organ donor card and whatnot.
+
+[02:10:06] Art Bell:  
+Nah, uh-uh. Uh-uh.
+
+[02:10:08] Caller 27 (Juanita):  
+And there's things that can be given.
 
 [02:10:11] Art Bell:  
-Uh huh. That you can't sign a card says you can take my parts before I'm dead.
+Uh-uh. That you can't sign a card says you can take my parts before I'm dead.
 
 [02:10:15] Caller 27 (Juanita):  
 Well,
@@ -2263,10 +2275,16 @@ There's different ways of determining death.
 Well, now you're onto it, and it may have been that, according to the piece I saw, they have been a little hurried, shall we say, in some cases, in declaring clinical death in order to harvest absolutely fresh parts?
 
 [02:10:37] Caller 27 (Juanita):  
-That could be true, but if the brain-if-if only the brain stem is functioning, there's no way of the life returning. And in those cases, they-they normally, you know, there's no heart or anything else going. It's only kept kept going artificially. And I think we've always used for heart death, heart and breath breathing death, rather than brain death for organ transplants.
+That could be true, but if the brain-if-if only the brain stem is functioning, there's no way of the life returning. And in those cases, they-they normally, you know, there's no heart or anything else going. It's only kept kept going artificially. And I think we've always used for heart death, heart and breath breathing death, rather than brain death
+
+[02:11:10] Art Bell:  
+We're getting in-
+
+[02:11:10] Caller 27 (Juanita):  
+For organ transplants.
 
 [02:11:12] Art Bell:  
-We're getting into some pretty areas.
+We're getting into some pretty dicey areas.
 
 [02:11:17] Caller 27 (Juanita):  
 Yeah, I've heard several stories, but they were in like the Sun and things like that, of people who had transplants and like some lady all of a sudden liking cigars and things like that.
@@ -2368,7 +2386,13 @@ No, you wouldn't. All right, all right. Well, I hear you. Thank you very much fo
 You know what you're listening to here, don't you? This is a group called Cusco, and I'm in tight with Cusco, and I can tell you That beginning in July, I'm going to be able to begin playing the third part of the trilogy called Return to Native America. And I can't begin to tell you how excited I am and how I can't wait to do it. It's absolutely killing me. I know a lot more than I can say. Anyway, park that in the back of your head. The third part of the trilogy, the important one I've been waiting for, is now. I just I can't talk anymore about it. But I can tell you that much. It's on the way. All right. I have on my website now the second photograph, a worldwide exclusive of the alleged interview with an interview interrogation of an alien creature at Area 51. It was sent to me this afternoon and placed on the website about an hour prior to broadcast time tonight. It is a remarkable photograph, and here is a fax: “Art, I have printed that photo on your website and have looked at it as carefully as possible under gross magnification. The size of the alien's cranium is amazing. This is not the configuration that one would see in a human. Of course, the eyes are not only large, but note the significant symmetrical light reflex, the dot-like shine in each eye in response to the photo lighting source. The doctor, in quotes, appears to be demonstrating features of the mouth. If you look at the posture of both his hands and their position, it has a truly professional feel, in quotes, as well. If we could see the physician's face, particularly his eyes, I think we could get even more information. I don't know for sure, Art. Given the limitations of this photo, but it looks real to me. Wow, what a picture!” Yes, I know. And next week, Saturday-more, actually, Saturday at midnight Pacific. Victor, using a voice-changing device, is going to be here, and we're going to find out as much as we can. So we are actually privy now to two worldwide exclusives. One, of course, being the photograph that we have up there for you to look at now, and the other being the opportunity, even with a voice changer, to question Victor about what really happened in that interrogation room, about details, it's going to be absolutely fascinating, and I appreciate the opportunity to be doing this. And I'm trying to put together in my head exactly how I want to do it. I will treat Victor as I do all my guests, and I will allow Victor to tell his story as he wishes to tell it, and then you may be the judge of the veracity of what you hear. But I'm looking forward to that opportunity. West of the Rockies, you're on the air. Good morning.
 
 [02:19:27] Caller 28:  
-Yeah, Art. Hello. This partial birth abortion stuff.
+Yeah, Art.
+
+[02:19:28] Art Bell:  
+Hello.
+
+[02:19:28] Caller 28:  
+You know this partial birth abortion stuff?
 
 [02:19:30] Art Bell:  
 Yeah.
@@ -3981,10 +4005,10 @@ Yeah. Wonder how he gets it in.
 I don't know. He sprays it. Maybe he snorts it.
 
 [03:15:42] Caller 42 (Fred):  
-Oh man, that'd be painful.
+Oh man, that'd be painful. Red tube, huh?
 
-[03:15:43] Art Bell:  
-Red tube. Well, it. Yes, it would. It certainly would. Thank you, sir.
+[03:15:46] Art Bell:  
+Well, it- Yes, it would. It certainly would. Thank you, sir.
 
 [03:15:50] Caller 42 (Fred):  
 All right.

@@ -3416,8 +3416,8 @@ Well, that's almost inevitable. Well, yeah, like every day, so.
 [02:50:09] Caller 52:  
 Right, and within 30 days after that attack, we're going to find Bin Laden.
 
-[02:50:17] Art Bell:  
-I'm going to put down. We find Bin Laden.
+[02:50:16] Art Bell:  
+Okay, so I'm going to put down, "We find Bin Laden."
 
 [02:50:19] Caller 52:  
 That'll work.

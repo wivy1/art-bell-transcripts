@@ -667,7 +667,7 @@ Aha.
 That caused the upper portside dorsal section of where the hull blends into the wing to shatter and disintegrate, causing the internal fluids of the vehicle to start to spray out, sucking at least two of the seven flight crew members out at altitude. But because the thing had multiple mode drives and had force fields, as it fell out of the sky, it put up these force fields. These force fields caused its weight to go to zero, but its mass to go to infinity. When it hit the ground, it hit with the force of a bulldozer, a Caterpillar bulldozer falling from 30,000 feet, causing a big gouge in the ground. And yet, four men were able to pull it out of the cliff the next day. Men who were MPs under the direction of atom bomb security agents, known as the United States Army Counterintelligence Corps.
 
 [00:59:17] Art Bell:  
-Mm-hmm. That's- I had never heard of the you know about the weather conditions previously, nor that kind of detail about why the craft crashed. That's really-
+Mm-hmm. That's- I had never heard of the you know about the weather conditions previously, nor that kind of detail about why the craft crashed. That's really interesting.
 
 [00:59:29] William Louis McDonald:  
 Well. That's my composite, but every Roswell researcher that you know personally will tell you that there were storms that night. Nobody disagrees with that. Not Stanton. Not Kevin Randle. Not any of them.

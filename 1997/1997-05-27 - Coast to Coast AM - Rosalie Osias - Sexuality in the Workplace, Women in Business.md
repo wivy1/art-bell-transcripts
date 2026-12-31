@@ -1831,7 +1831,7 @@ Look, you know something? You could.
 One of the free gifts of giving something that you're never planning on doing.
 
 [02:12:57] Rosalie Osias:  
-You know, let me give you-
+You know, let me give you an exa-
 
 [02:12:58] Caller 13 (Cindy):  
 Going to dinner with your CEO is completely inappropriate.

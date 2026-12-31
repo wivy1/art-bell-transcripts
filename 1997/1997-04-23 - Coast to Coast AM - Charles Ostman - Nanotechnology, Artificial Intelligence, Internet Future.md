@@ -101,10 +101,22 @@ And as a matter of fact, we if you want to look at social economic system paradi
 Doesn't that drive us toward a single consciousness, though, that will make us to use Star Trekism Borg like?
 
 [00:12:09] Charles Ostman:  
-In a sense, that is one of the possible options, and that's why this is a test. Every time the human species, and I think this has happened many times, many other worlds throughout the known universe. I think this was a very common rote series of processes that any organism would go through, intelligent organism. So here we climb this ladder, as we get to these rungs which are ever more closely spaced. By the way, the risk gain ratio, volume of that rung, provides us the potential of traumatic failure or the potential of spectacular growth, and each one has to increment larger than the one before. I mean, we've already survived global warfare, global nuclear warfare. The coin is still being flipped as to whether or not we suppress the biosphere's capacity to support life beyond what it is now, and I think you know the bet is still off on that one. But racing at the longest is the essence that we have the potential of utilizing this experiential conveyance engine as a method as a methodology for enhancing one's educational potential. And let me see if I can communicate what I'm trying to say here. I first saw the most compelling version of virtual reality quite a few years ago, not with goggles and gloves and trying to shoot at something like you've seen in an arcade. No, that's stupid as well. What I saw was the following: a friend of mine who unfortunately passed away, his dream was to capture the great archaeological sites throughout the world, especially ones which are trapped in politically difficult circumstances, like Al-Abbas in Iraq or Angkor Wat in Cambodia. Sure, and or many of the sites that are now crumbling away because of an explosion of pollution. That sort of thing. The point is that by capturing these things and making these very elaborate virtual models, you can then not only preserve them, but allow the community around the world to visit the same site and have the same experience. But more importantly, the efficiency by which that experience is conveyed cannot be matched by any other medium. And here's the first: I went to Brazil as part of a international virtual reality consortium demonstration. This was about five, six years ago, actually, and Harry was on stage in downtown Rio, this fellow had dragged along his ever-innovative supercomputer, this huge, enormous box. He was sitting down in this place with what we call a lead helmet, and we had people coming up on stage from all walks of life, all genders, young kids, old folks, people who drove cars for a living, college professors, Indians, many of whom didn't speak English at all. They could put on that helmet, and suddenly they were inside a 5,000-year-old African city called Buhen, which at that time was the capital of the Nubian Empire, which is now the Sudan. In other words, unless you were a professional archaeologist to go to some obscure library and find the right book and read about it, you would never even know this place existed, let alone have a sense for who these people were, the culture, the spectacular beauty of the buildings, and the complexity of the sociology and so on. And yet, you've got all of that stuff almost instantaneously in a matter of seconds.
+In a sense, that is one of the possible options, and that's why this is a test. Every time the human species, and I think this has happened many times, many other worlds throughout the known universe. I think this was a very common rote series of processes that any organism would go through, intelligent organism. So here we climb this ladder, as we get to these rungs which are ever more closely spaced. By the way, the risk gain ratio, volume of that rung, provides us the potential of traumatic failure or the potential of spectacular growth, and each one has to increment larger than the one before. I mean, we've already survived global warfare, global nuclear warfare. The coin is still being flipped as to whether or not we suppress the biosphere's capacity to support life beyond what it is now, and I think you know the bet is still off on that one. But racing at the longest is the essence that we have the potential of utilizing this experiential conveyance engine as a method as a methodology for enhancing one's educational potential. And let me see if I can communicate what I'm trying to say here. I first saw the most compelling version of virtual reality quite a few years ago, not with goggles and gloves and trying to shoot at something like you've seen in an arcade. No, that's stupid as well. What I saw was the following: a friend of mine who unfortunately passed away, his dream was to capture the great archaeological sites throughout the world, especially ones which are trapped in politically difficult circumstances, like Al-Abbas in Iraq or Angkor Wat in Cambodia.
+
+[00:13:38] Art Bell:  
+Sure.
+
+[00:13:38] Charles Ostman:  
+And/or many of the sites that are now crumbling away because of an explosion of pollution. That sort of thing. The point is that by capturing these things and making these very elaborate virtual models, you can then not only preserve them, but allow the community around the world to visit the same site and have the same experience. But more importantly, the efficiency by which that experience is conveyed cannot be matched by any other medium. And here's the first: I went to Brazil as part of a international virtual reality consortium demonstration. This was about five, six years ago, actually, and Harry was on stage in downtown Rio, this fellow had dragged along his ever-innovative supercomputer, this huge, enormous box. He was sitting down in this place with what we call a lead helmet, and we had people coming up on stage from all walks of life, all genders, young kids, old folks, people who drove cars for a living, college professors, Indians, many of whom didn't speak English at all. They could put on that helmet, and suddenly they were inside a 5,000-year-old African city called Buhen, which at that time was the capital of the Nubian Empire, which is now the Sudan. In other words, unless you were a professional archaeologist to go to some obscure library and find the right book and read about it, you would never even know this place existed, let alone have a sense for who these people were, the culture, the spectacular beauty of the buildings, and the complexity of the sociology and so on. And yet, you've got all of that stuff almost instantaneously in a matter of seconds.
 
 [00:15:02] Art Bell:  
-You you see it, you hear it, you feel it.
+You-
+
+[00:15:02] Charles Ostman:  
+Got it.
+
+[00:15:03] Art Bell:  
+You see it, you hear it, you feel it.
 
 [00:15:05] Charles Ostman:  
 Right. You sense it, you experience it.
@@ -820,13 +832,19 @@ Right. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribos
 So then, for example, you might suggest nanotechnology developed eventually could reverse or stop the aging process.
 
 [01:13:18] Charles Ostman:  
-That is exactly what I'm saying. And talk about a sociopolitical, philosophical, spiritual dilemma. How do you solve for X on that one? And even if you were not to get that far, even were just to say, okay, all known diseases go away because now if you can target a cell, you see the first half of the process is wonderful. It's a precise mechanism for delivering something to a cell that can go inside of it and then manipulate its internal chemistry. It's only the second half, where the virus is forced to create more viral components at the expense of the host cell, that all bets are off and the organism dies eventually. Fine. Well, there are those bioethicists out there who look at the virus as a machine component of sorts, and if one were to go as far as being able to engineer viral-like devices, which can perform the essential equivalent of intracellular corrective chemistry. Yes, that's a lock and a key, but as I said earlier, every new run on this ladder carries with it a magnified, a larger risk versus gain ratio, volume you might say. In this particular example, if we got this far, we could either buy life and happiness, or eradicate life as we know it to be. Why? Viruses tend to be kind of fragile. They mutate rather readily. They mutate extremely often. As a matter of fact, mutational velocity is the inverse of organism complexity. Therefore, since the virus is the simplest thing that exists, really, in terms of its total molecular structure and so on, it's the thing that will be like most xenomorphic in its activities. how it interprets its surrounding environment, and if we hatch a plethora of these things, a couple of them get out of hand.
+That is exactly what I'm saying. And talk about a sociopolitical, philosophical, spiritual dilemma. How do you solve for X on that one? And even if you were not to get that far, even were just to say, okay, all known diseases go away because now if you can target a cell, you see the first half of the process is wonderful. It's a precise mechanism for delivering something to a cell that can go inside of it and then manipulate its internal chemistry. It's only the second half, where the virus is forced to create more viral components at the expense of the host cell, that all bets are off and the organism dies eventually. Fine. Well, there are those bioethicists out there who look at the virus as a machine component of sorts, and if one were to go as far as being able to engineer viral-like devices, which can perform the essential equivalent of intracellular corrective chemistry.
+
+[01:14:14] Art Bell:  
+Mm-hmm.
+
+[01:14:14] Charles Ostman:  
+Yes, that's a lock and a key, but as I said earlier, every new rung on this ladder carries with it a magnified, a larger risk versus gain ratio, volume you might say. In this particular example, if we got this far, we could either buy life and happiness, or eradicate life as we know it to be. Why? Viruses tend to be kind of fragile. They mutate rather readily. They mutate extremely often. As a matter of fact, mutational velocity is the inverse of organism complexity. Therefore, since the virus is the simplest thing that exists, really, in terms of its total molecular structure and so on, it's the thing that will be like most xenomorphic in its activities. how it interprets its surrounding environment, and if we hatch a plethora of these things, a couple of them get out of hand.
 
 [01:15:07] Art Bell:  
 That's all it would take.
 
 [01:15:08] Charles Ostman:  
-That's all it would take. It would, you know, we might have to scour the surface clean as ever. We're back at ground zero. So these are the kinds of pathways that I believe other worlds have stumbled into the wrong fork, the decision tree, if you will. You know, they get to node number such and such, and they pick the wrong node. Well, okay, we are nothing more than an experiment. We are nothing more than a bunch of protein molecules that got together, and after Blinzer's got this far.
+That's all it would take. It would, you know, we might as well scour the surface clean and start over. We're back to ground zero. So these are the kinds of pathways that I believe other worlds have stumbled into the wrong fork, the decision tree, if you will. You know, they get to node number such and such, and they pick the wrong node. Well, okay, we are nothing more than an experiment. We are nothing more than a bunch of protein molecules that got together, and after Blinzer's got this far.
 
 [01:15:34] Art Bell:  
 You're making us sound very tenuous, actually.
@@ -2233,7 +2251,13 @@ Well, and I'm not suggesting you're wrong about that. And to the caller's credit
 Controls.
 
 [02:27:03] Charles Ostman:  
-Absolutely correct. And I'm saying, I'm with you on that one. I would very much like to support that way of thinking. All right. Can we protect the autonomy of the net long enough to maintain it? That's a question mark.
+Absolutely correct. And I'm saying, I'm with you on that one. I would very much like to support that way of thinking.
+
+[02:27:10] Art Bell:  
+All ri-
+
+[02:27:10] Charles Ostman:  
+Can we protect the autonomy of the net long enough to maintain it? That's a question mark.
 
 [02:27:15] Art Bell:  
 Well, I think we may be past the point of no return. I hope we are. First-time caller line, you're on the air with Charles Ostman. Hi. Hi,
@@ -2785,13 +2809,31 @@ And I've noticed the last few months that ever since I first heard the term the 
 Oh my yes.
 
 [02:49:50] Caller 20 (Don):  
-I wonder how quickly someone would say, no, it's wrong, it's bad. Speaking of nanotechnology, if they were faced with some kind of deathly illness, you know something that could kill them, and maybe they've lost an arm or something.
+I wonder how quickly someone would say, no, it's wrong, it's bad. Speaking of nanotechnology, if they were faced with some kind of deathly illness, you know something that could kill them, and maybe they've lost an arm or something to that effect.
 
 [02:50:10] Charles Ostman:  
-Sorry, what you're trying to say is it's very easy to armchair and say, okay, because of these high moral standards, you have to obey laws. But for me personally, well, I want that arm. You know, obviously.
+Sure, I mean, what you're trying to say is it's very easy to armchair and say, okay, because of these high moral
+
+[02:50:15] Art Bell:  
+Yeah.
+
+[02:50:15] Charles Ostman:  
+Standards, you have to obey law X. But for me personally, well, I want that arm. You know, obviously.
 
 [02:50:21] Art Bell:  
-Well, let me give you a very good example. There was a public service announcement that was running not very long ago, folks. That said, and I'm going to have to paraphrase it, but it was a guy who needed a heart transplant, and he was discussing. So I bet you heard this. He was discussing with his doctor about the heart transplant, and he said, "Oh, just doc one thing. I don't want a heart from a Jew. I don't want a heart from a black guy. I don't want a heart from an American native. You know, it's got to be white guy's heart." And the doc said, "Well, then you're going to die." And he immediately did a little rethinking on the subject. Right. So there you are. Anyway, Charles, onward. Sure. A wild card line. You're on the air with Charles Ostman. Hello.
+Well, let me give you a very good example. There was a public service announcement that was running not very long ago, folks. That said, and I'm going to have to paraphrase it, but it was a guy who needed a heart transplant, and he was discussing. So I bet you heard this. He was discussing with his doctor about the heart transplant, and he said, "Oh, just doc one thing. I don't want a heart from a Jew. I don't want a heart from a black guy. I don't want a heart from an American native. You know, it's got to be white guy's heart." And the doc said, "Well, then you're going to die." And he immediately did a little rethinking on the subject.
+
+[02:51:02] Charles Ostman:  
+Right, right.
+
+[02:51:03] Art Bell:  
+So there you are. Anyway, Charles, onward.
+
+[02:51:06] Charles Ostman:  
+Sure.
+
+[02:51:06] Art Bell:  
+A wild card line. You're on the air with Charles Ostman. Hello.
 
 [02:51:09] Caller 21 (Ken):  
 Hi, Art. This is Ken, the trucker from Las Vegas.
@@ -3199,10 +3241,19 @@ Just a big coincidence,
 Right? But at least in my world, from the stuff that I'm aware of, that I can theorize and draw charts and graphs, this I can prove because of these theorems. This is the world I'm from, and it just it is interesting that they do coincide. I must admit, I hear these things and go, Well, is there a macro pattern to all this?
 
 [03:12:48] Caller 26 (Chris):  
-Well, you know, as it is, I think people are bombarded with so much information these days that it's hard for people to process it all. Yes, and that's what I was talking about. It's very overwhelming.
+Well, you know, as it is, I think people are bombarded with so much information these days that it's hard for people to process it all.
+
+[03:12:58] Art Bell:  
+Yes.
+
+[03:12:58] Charles Ostman:  
+And that's what I was talking about in hour-
+
+[03:12:59] Caller 26 (Chris):  
+It's just very overwhelming.
 
 [03:13:00] Charles Ostman:  
-Well, this is what I was talking about. Hour number three about the concept of synthetic functions becoming a common resource, a strategically necessary resource, because the volume and complexity of knowledge processing will go beyond human capacity. That's precisely why we'll be drawn into a human internet.
+Well, this is what I was talking about in hour number three about the concept of synthetic functions becoming a common resource, a strategically necessary resource, because the volume and complexity of knowledge processing will go beyond human capacity. That's precisely why we'll be drawn into a human internet.
 
 [03:13:20] Art Bell:  
 Well, in a lot of technical fields, Charles, that has already occurred.

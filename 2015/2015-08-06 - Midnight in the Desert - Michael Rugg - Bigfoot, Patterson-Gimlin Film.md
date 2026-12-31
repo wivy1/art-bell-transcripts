@@ -1744,13 +1744,13 @@ Midnight in the Desert is a wild trip across the day's divisor. Get your ticket 
 Michael Rugg is my guest. He's co-founder of the Bigfoot Discovery Project and curator of the museum up in the Santa Cruz Mountains, Bigfoot Museum. He's got a number of items on display there. You can see some of them up on `artbell.com` right now. So welcome back, Mike. It's really good to have you. And I guess you're hoping, Mike, that in your lifetime, what remains of your lifetime, you get to see an actual Bigfoot, right?
 
 [02:02:34] Michael Rugg:  
-Oh yeah, absolutely. That's well, you know, we talk about the bullet list. For me, the bullet list number one is to see this thing established.
+Oh yeah, absolutely. That's well, you know, we talk about the bullet list. For me, the bullet list number one is to see this thing established now.
 
 [02:02:44] Art Bell:  
 You said bullet, bullet, bullet. Actually, it's bucket list.
 
 [02:02:47] Michael Rugg:  
-Excuse that.
+Well, yeah, excuse that.
 
 [02:02:48] Art Bell:  
 Bullet list. See, that makes me think you've got bullets and guns on your mind.

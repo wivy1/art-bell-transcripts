@@ -925,13 +925,13 @@ So the critical moment came. The doctor said, "All right, we'll try it. We're go
 Yeah, we'll put shunts in there. Remember, they put those shunts in there so it would drain.
 
 [01:10:20] Art Bell:  
-Yeah, we've got the pictures. That's what I said on the website. People want to go up there right now. Just it's the first item, Dannion's photographs in the gallery. Click on that and scroll down, and then click on the photographs, and you'll see actually the bags with the blood that was coming from these shunts that were put in his head. And
+Yeah, we've got the pictures. That's what I said on the website. People want to go up there right now. Just it's the first item, Dannion's photographs in the gallery. Click on that and scroll down, and then click on the photographs, and you'll see actually the bags with the blood that was coming from these shunts that were put in his head. And nobod-
 
 [01:10:41] Dannion Brinkley:  
 These are true stories, everybody.
 
 [01:10:43] Art Bell:  
-Oh, yeah. These are true stories.
+Oh, yeah. They're true, all right.
 
 [01:10:43] Dannion Brinkley:  
 These true stories that we're telling, I write about in Saved by the Light and At Peace in the Light, and what I'm trying to do with the CIA and what I care about the people on Art Bell. These are true stories. Happens to a guy not from India. Happens to a guy from South Carolina who you're talking to this morning. That what we're talking about is who we all are, Art. What's happening to me doesn't make me unique. Somehow, I'm stupid enough to put myself in a place where I have to learn it the hard way. And second, I have ability to remember what happened to me.

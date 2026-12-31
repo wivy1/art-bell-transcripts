@@ -657,7 +657,19 @@ Yes, they do.
 So, without minimizing or without exaggerating, you're telling me that what's in the third secret is more horrible than what I just read. Which,
 
 [01:13:08] Malachi Martin:  
-Oh yes, it is, because what you have just read, essentially, it is the onslaught of natural powers. Sure, Satan is walking, etc., like that amongst men, and blah blah blah. Passa ti parata. But essentially, it is as if nature revolted against the human race. That's essentially what through all these terrible catastrophes and chastisements. And that's not the essence of the third secret, and not the frightening one. Oof. Yeah, yeah. It does boggle the imagination.
+Oh yes, it is, because what you have just read, essentially, it is the onslaught of natural powers. Sure, Satan is walking, etc., like that amongst men, and blah blah blah. Passa ti parata. But essentially, it is as if nature revolted against the human race. That's essentially what through all these terrible catastrophes and chastisements. And that's not the essence of the third secret, and not the frightening one.
+
+[01:13:43] Art Bell:  
+Oof.
+
+[01:13:44] Malachi Martin:  
+Yeah, yeah.
+
+[01:13:45] Art Bell:  
+Um.
+
+[01:13:46] Malachi Martin:  
+It does beggar the imagination.
 
 [01:13:50] Art Bell:  
 Well, again, in a sense, it would be such a shock that I understand that you have grave reservations about it. But if it would, in effect, right the church.
@@ -1032,7 +1044,13 @@ Hi, Bob.
 Hi. Listen, first of all, I want to thank Father Malachi Martin for appearing and it's on his show again.
 
 [01:46:33] Malachi Martin:  
-Thank God, Bill, for that, Bob. Yeah, really. Is the Creator?
+Well, thank Art Bell for that, Bob.
+
+[01:46:35] Caller 3 (Bob):  
+Yeah, I really- you know, there are a lot of people-
+
+[01:46:36] Malachi Martin:  
+He's the creator.
 
 [01:46:39] Caller 3 (Bob):  
 Yeah, there are a lot of people I know that are out there that do appreciate you, even though there might be maybe a lot that don't. But I'm one of the ones that really do, and I've been I listening to the show has been great. Right. Anyway, what is your website first of all because I want maybe email you?
@@ -1182,7 +1200,13 @@ One of the priests whom you finally entered the story into suffered irreparable 
 That's right.
 
 [01:53:08] Caller 4 (Michael):  
-Have you ever? I mean, I know you're 77 and you're still alive, but have you ever come that close to having something like that? He got his ailment because of a mistake he had had. Have you ever come across a situation where you had Michael making a mistake and
+Have you ever? I mean, I know you're 77 and you're still alive, but have you ever come that close to having something like that? He got his ailment because of a mistake he had had. Have you ever come across a situation where you had-
+
+[01:53:22] Malachi Martin:  
+Michael-
+
+[01:53:22] Caller 4 (Michael):  
+Somehow making a mistake and-
 
 [01:53:24] Malachi Martin:  
 Yes, I'll tell you something, Michael. In general, you never come back from an exorcism the same man.
@@ -1224,7 +1248,7 @@ I may not. I have no inclination at all, Art and Michael, to do it at all. As I 
 Well, we think you are.
 
 [01:55:03] Malachi Martin:  
-Very kind of you are for a poor old guy like me.
+Very kind of you, Art, for a poor old guy like me.
 
 [01:55:06] Art Bell:  
 First-time caller line, you're on the air with Father Malachi Martin. Hi.
@@ -1344,10 +1368,10 @@ Well, I have quotes here from Roman Catholics themselves that say otherwise.
 No, no, no, no, no. The Pope was going right back to Clement, Pope Clement, who knew Peter, and going up to Gregory in the sixth century and onwards. There was always this claim and acknowledged by the Orthodox Greeks and the Russians until the until 500 years later. But it's the old old quarrel. It's the old old quarrel,
 
 [01:59:57] Art Bell:  
-Father. In view of the state of the church and the Vatican and the cardinals and bishops that we now know, when the Lord takes this Pope, what do you expect will occur with regard to succession? The next
+Father. In view of the state of the church and the Vatican and the cardinals and bishops that we now know, when the Lord takes this Pope, what do you expect will occur with regard to succession? The next Pope?
 
 [02:00:13] Malachi Martin:  
-Much trouble, ah, much trouble. The prime candidates at the present moment, we all know them because for the last year and a half, certainly the most frequent word in people's minds and in thoughts in Rome is conclave, the election of the next Pope. And the prime candidates, we now know, there are three or four of them, they do not look very, very promising as regards what is needed to pull this organization together? You must. What do I mean? Pulling together to get something going, which is really evangelical, which is really forceful in the field of morality and religious teaching, and which has the power of God behind it.
+Much trouble, Art, much trouble. The prime candidates at the present moment, we all know them because for the last year and a half, certainly the most frequent word in people's minds and in thoughts in Rome is conclave, the election of the next Pope. And the prime candidates, we now know, there are three or four of them, they do not look very, very promising as regards what is needed to pull this organization together? You must. What do I mean? Pulling together to get something going, which is really evangelical, which is really forceful in the field of morality and religious teaching, and which has the power of God behind it.
 
 [02:01:08] Art Bell:  
 Father, by now a lot of people are going to want Windswept House. And before we leave this hour, I would like you to give the address out again.
@@ -1430,11 +1454,8 @@ No, no, no, don't be sorry at all. I wish to God you hadn't got to push.
 [02:06:14] Art Bell:  
 Okay, West of the Rockies, you're on the air with Father Malachi Martin. Good morning.
 
-[02:06:17] Art Bell:  
-Hi, good morning.
-
-[02:06:18] Caller 6 (Joseph):  
-This is Joseph from Hawaii.
+[02:06:17] Caller 6 (Joseph):  
+Hi, good morning. This is Joseph from Hawaii.
 
 [02:06:19] Art Bell:  
 Yes, sir.
@@ -1458,7 +1479,13 @@ No, no, that doesn't give me authority.
 Okay, I'm just a little confused. It seems like I'm not clear on the story, but
 
 [02:07:02] Art Bell:  
-What he's saying, I think, Father, is that if God's original wish was for it to be revealed, then yes, and it was not
+What he's saying, I think, Father, is that if God's original wish was for it to be revealed then-
+
+[02:07:07] Malachi Martin:  
+Yes.
+
+[02:07:08] Art Bell:  
+And it was not-
 
 [02:07:10] Malachi Martin:  
 Yes,
@@ -1569,7 +1596,13 @@ There's nothing about the rosary in the secret.
 But is there any positive step a believing person can do to help, perhaps reduce the suffering of others? Or
 
 [02:11:06] Malachi Martin:  
-Yes, there is. There is, and there's a whole literature on that, John, which you can read, and it's published by various organizations. One is called the Blue Army, another is called Chief. We're escaping for some. There's several books and pamphlets and periodicals and magazines published that that explain how we camp. Yeah, there's lots of instruction on that.
+Yes, there is. There is, and there's a whole literature on that, John, which you can read, and it's published by various organizations. One is called the Blue Army, another is called-
+
+[02:11:18] Art Bell:  
+Mm-hmm.
+
+[02:11:18] Malachi Martin:  
+Gee whiz, it escapes me for the moment. There's several books and pamphlets and periodicals and magazines published that that explain how we camp. Yeah, there's lots of instruction on that.
 
 [02:11:31] Caller 7 (John):  
 The Blue Army is that something I would be able to find in a Christian bookstore, a Catholic bookstore?
@@ -2037,7 +2070,7 @@ Well, that's very understandable, sir. Very understandable. It has not added to 
 Would you say that, in a lot of ways, Father, that the world is better off not knowing? I mean that that almost has to be what the popes have decided that the world is better off not knowing.
 
 [02:30:39] Malachi Martin:  
-Yes, that's what the popes have decided. Against that stands the order, which apparently the Queen of Heaven, as Catholic order, gave to the Pope through the children. Publish it.
+Yes, that's what the popes have decided. Against that stands the order, which apparently the Queen of Heaven, as Catholics call her, gave to the Pope through the children. Publish it.
 
 [02:30:59] Art Bell:  
 Ah, yes.
@@ -2214,16 +2247,28 @@ Go right ahead, son.
 The popes at that time used as their throne chairs made of a stone called porphyry. Porphyry is a very precious stone. They had the Romans had a series of porphyry chairs and thrones made, and they all had a hole in the middle. And he used to use one of these thrones. And they said that it was because he was very effeminate. His name was John. I forget which John-John the First or John the Third or something like that. I just forget momentarily. But he wasn't a woman. No, there was never a Pope Joan, much at all, as a lot of people would like to happen. There was a Protestant historian in the nineteenth century called Harnack, and Harnack had a healthy dislike of the Roman Catholic Church, and he wrote the definitive book about Pope Joan, demolishing the myth. And if anybody would have liked to create or foment the story, it would have been Harnack. But he came to the conclusion that it was a total fabrication.
 
 [02:36:20] Art Bell:  
-Wow! All right.
+Wow! All right. On-
 
-[02:36:23] Malachi Martin:  
-There were lewd art. Sorry, there were lewd stories told about him. The purpose of the hole being to masturbate, etc. I wasn't going to shock your audience with all that details. Yeah.
+[02:36:22] Malachi Martin:  
+There were lewd, Art. Sorry, there were lewd stories told about him. The purpose of the hole being to masturbate, etc. I wasn't going to shock your audience with all that details.
+
+[02:36:34] Art Bell:  
+Whew!
+
+[02:36:35] Malachi Martin:  
+Yeah.
 
 [02:36:35] Art Bell:  
 All right. Wildcard line. You're on the air with Father Malachi Martin. Good morning.
 
 [02:36:38] Caller 16:  
-So let me turn my radio down. Yes, Father.
+So let me turn my radio down.
+
+[02:36:40] Art Bell:  
+Yes, thank you.
+
+[02:36:40] Caller 16:  
+Father?
 
 [02:36:41] Malachi Martin:  
 Yes.

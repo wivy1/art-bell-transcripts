@@ -173,6 +173,9 @@ Now, was the pool full of water?
 [00:16:50] Caller 3:  
 Yeah.
 
+[00:16:51] Art Bell:  
+So-
+
 [00:16:51] Caller 3:  
 It still got water in it.
 
@@ -183,10 +186,7 @@ Uh huh. So whatever it is, hit hard enough to crack the bottom of your pool?
 Right.
 
 [00:16:57] Art Bell:  
-Ooh.
-
-[00:16:59] Art Bell:  
-Now, presumably, a lot of water would have been displaced when such a an event occurred.
+Ooh. Now, presumably, a lot of water would have been displaced when such a an event occurred.
 
 [00:17:07] Caller 3:  
 It's like half full, I guess, half empty, whatever you would say.
@@ -282,10 +282,7 @@ Have you attempted to bring it up?
 No, I don't want to touch it. I think I'll get like, you know, turn into Mothman or some kind of freak.
 
 [00:18:33] Art Bell:  
-Mhm.
-
-[00:18:36] Art Bell:  
-Maybe it'll make you into a regular person.
+Mhm. Maybe it'll make you into a regular person.
 
 [00:18:41] Caller 3:  
 Mm-hmm. Well, I was thinking maybe somebody would buy it or something, but I don't even know if that's what it is yet. Like, who do I call?
@@ -854,6 +851,9 @@ Give me an example.
 [00:37:16] Caller 9 (James):  
 Okay, there's a spot out on Interstate 94 here. It runs for there's pretty much nothing on it, and it'll be this stretch runs about 35 miles.
 
+[00:37:31] Art Bell:  
+Mm-hmm.
+
 [00:37:31] Caller 9 (James):  
 And you'll pass this one point, and the song will be on the radio. And then before you know it, you're 15, 20, 25 miles down the road, and the same song is on the radio.
 
@@ -872,6 +872,9 @@ That thought has. That that. And with our company, we I've talked to other drive
 [00:38:06] Art Bell:  
 There's one other thing you might want to worry about.
 
+[00:38:09] Caller 9 (James):  
+Hmm.
+
 [00:38:09] Art Bell:  
 And that is that during that time that's gone-
 
@@ -882,13 +885,7 @@ Mm-hmm.
 You were asleep.
 
 [00:38:14] Caller 9 (James):  
-No.
-
-[00:38:15] Caller 9 (James):  
-No, no.
-
-[00:38:16] Caller 9 (James):  
-I don't want to entertain that. Believe me, I'm conscious of the song on the radio.
+No. No, no. I don't want to entertain that. Believe me, I'm conscious of the song on the radio.
 
 [00:38:25] Art Bell:  
 Yes.
@@ -1279,10 +1276,7 @@ And up in the sky was, from my point of view, there was-I could see at least six
 What program were you watching at the time?
 
 [00:55:57] Caller 17 (Ron):  
-I don't really have any idea. It wasn't anything to do with this.
-
-[00:56:03] Caller 17 (Ron):  
-This is something that came just totally out of the blue. And but when this happened, there was a feeling, emotions, and all of just like people have talked about with the near-death experiences of just togetherness and oneness, you know, complete love, and it also all of a sudden flashed to my mind and everything that this was a memory. You know, it was like how could I have forgotten this? This was, you know, something I don't know.
+I don't really have any idea. It wasn't anything to do with this. This is something that came just totally out of the blue. And but when this happened, there was a feeling, emotions, and all of just like people have talked about with the near-death experiences of just togetherness and oneness, you know, complete love, and it also all of a sudden flashed to my mind and everything that this was a memory. You know, it was like how could I have forgotten this? This was, you know, something I don't know.
 
 [00:56:39] Art Bell:  
 Well, you might want to contact somebody about regressive hypnotherapy and see if you can nail it down.
@@ -1722,7 +1716,10 @@ Yeah, I'm down in Austin, Texas, listening to my radio.
 Okay, get that radio. Turn it off right away.
 
 [01:30:54] Caller 26:  
-Okay, yes, sir.
+Okay.
+
+[01:30:55] Art Bell:  
+Yes, sir.
 
 [01:30:56] Caller 26:  
 I have been fascinated and intrigued by the most recent chupacabra.
@@ -2880,10 +2877,7 @@ They figure you're dead still, too.
 Well, since I'm well, if I'm not dead, then I'm a member of the Trilateral Commission.
 
 [02:03:10] Caller 40 (Brian):  
-There's some disinformation going out on you, and no one can recognize it.
-
-[02:03:16] Caller 40 (Brian):  
-Keep up the good work.
+There's some disinformation going out on you, and no one can recognize it. Keep up the good work.
 
 [02:03:17] Art Bell:  
 Take care. There, you know, you've got to understand my sense of humor, and obviously a lot of people don't. I think it's a riot myself, and I feed it a little bit by simply not denying it. I mean, you know, why bother? Anybody who's going to call up and seriously ask that, I'm going to tell them, sure. You betcha. I'm going to be at the head of the line when the new world order is instituted. By the way, it'll be overnight. I'll be right there, one of the officers. They promised me an arm band and everything. West of the Rockies, you're on the air. Good morning.
@@ -4705,6 +4699,9 @@ God, I'm so excited. One thing that I have always been wondering. No one ever br
 [02:58:03] Art Bell:  
 Really?
 
+[02:58:04] Caller 64 (Chris):  
+Um-
+
 [02:58:05] Art Bell:  
 Well, I like quarter pounders.
 
@@ -5219,10 +5216,13 @@ Hi, Scott.
 Just went outside and took a look at that fuzzy little Q-tip up in the air. My son has my binoculars hidden. I didn't want to wake him up at 5:30 in the morning, so I have to wait until tomorrow to see it with binoculars.
 
 [03:11:17] Art Bell:  
-But you can see it with a naked eye, can't?
+But you can see it with the naked eye, can't?
 
 [03:11:19] Caller 69 (Scott):  
-Oh yeah, definitely. Oh yeah.
+Oh yeah, definitely.
+
+[03:11:20] Art Bell:  
+Oh yeah.
 
 [03:11:21] Caller 69 (Scott):  
 I got an idea on the chupacabra that nobody's thought of, and I can't believe it.

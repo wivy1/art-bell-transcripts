@@ -111,11 +111,11 @@ Yeah.
 [00:08:30] Caller 1 (Virginia):  
 And he said, "Well, why?" And I said, "Well, we need to get back to the house." And right when I said we have to go, I heard this man's voice clearly. I mean, just like I can hear you now. I heard him say, "No, not yet."
 
-[00:08:50] Art Bell:  
-No, not yet. No, not yet.
+[00:08:48] Art Bell:  
+No, not yet.
 
-[00:08:51] Caller 1 (Virginia):  
-And I thought, "What?" You know, I was like between him and my son, and like I said, I call it being in mommy mode, and I just I went anyway, you know, and I kept thinking, you know, I should run right up there and check this guy, you know, try to help him, but I just I don't know how to explain the feeling that you have as a mother. I did not want my son involved in anything.
+[00:08:50] Caller 1 (Virginia):  
+No, not yet. And I thought, "What?" You know, I was like between him and my son, and like I said, I call it being in mommy mode, and I just I went anyway, you know, and I kept thinking, you know, I should run right up there and check this guy, you know, try to help him, but I just I don't know how to explain the feeling that you have as a mother. I did not want my son involved in anything.
 
 [00:09:25] Art Bell:  
 No, of course not. And so then, what did you do?
@@ -153,13 +153,25 @@ Floating.
 [00:11:56] Caller 1 (Virginia):  
 It's sort of. It's kind of hard to explain.
 
-[00:12:00] Art Bell:  
-When you say materialized, a fully materialized, as in a solid human being, or sort of no, okay, no, I've got it.
+[00:11:57] Art Bell:  
+When you say materialized, a fully materialized, as in a solid human being, or sort of-
 
-[00:12:07] Caller 1 (Virginia):  
+[00:12:02] Caller 1 (Virginia):  
+No.
+
+[00:12:03] Art Bell:  
+Okay.
+
+[00:12:03] Caller 1 (Virginia):  
+No.
+
+[00:12:04] Art Bell:  
+I've got it.
+
+[00:12:05] Caller 1 (Virginia):  
 But very clear though.
 
-[00:12:08] Art Bell:  
+[00:12:06] Art Bell:  
 Yes.
 
 [00:12:09] Caller 1 (Virginia):  
@@ -315,10 +327,16 @@ Yes, like the cats I have. Yeah,
 [00:17:12] Caller 2 (Eric):  
 And she just would she just hated to go in there. She would go in for about a second and just head right back out again. And the one exception to that is every now and then, over the years, she would catch a mouse, and she would take it into the bedroom, and she would kill it there, and she would shake it so vigorously that blood, it's kind of gross, but it would splatter against this one particular wall. It was always in the same place.
 
-[00:17:40] Art Bell:  
-Oh, great! So I'd come home. Mouse blood.
+[00:17:38] Art Bell:  
+Oh, great!
 
-[00:17:43] Caller 2 (Eric):  
+[00:17:39] Caller 2 (Eric):  
+So I'd come home-
+
+[00:17:39] Art Bell:  
+Mouse blood.
+
+[00:17:41] Caller 2 (Eric):  
 Yeah, and I'd come home, and of course I wouldn't be too happy about that.
 
 [00:17:46] Art Bell:  
@@ -1041,8 +1059,14 @@ You're doing fine.
 [00:56:00] Caller 8 (Pat):  
 Yes. And so it left, and I got up to see what the girls were doing, and they were quiet by then. But as I was checking them, there was a terrible pounding on the living room front door, and so I started to go to the front door, and my friend started just sobbing, just saying, "Please don't go to the front door. Don't go. Don't go. It won't do any good." And I was like, "Well, I'm going to go see who's at the door." Well, then the pounding kind of moved around to the garage door.
 
-[00:56:32] Art Bell:  
-You're like every lady who dies in any horror flick I've ever seen. Yeah, sure. Let's go to the basement. Well, let's go open the door. Oh, let's see who's out there with the kitchen knife. Yeah, right. That's right. That's right. So you go to the door, huh?
+[00:56:30] Art Bell:  
+You're like every lady who dies in any horror flick I've ever seen. Yeah, sure. Let's go to the basement. Well, let's go open the door.
+
+[00:56:36] Caller 8 (Pat):  
+Oh, let's go see who's out there with the kitchen knife, right?
+
+[00:56:38] Art Bell:  
+Yeah, right. That's right. That's right. So you go to the door, huh?
 
 [00:56:43] Caller 8 (Pat):  
 Right. So I go. I'm headed for the kitchen to go to the garage door because that's where the pounding was. Well, then the pounding stopped there, and I looked over to my right, and those there were big patio doors looking out at their big backyard, and there was huge, just pounding, just frantic pounding, pounding like the glass would almost break.
@@ -3190,12 +3214,18 @@ Yeah, and my first instinct was just duck.
 Oh, my instinct would be duck and run.
 
 [02:48:49] Caller 29 (Robin):  
-And I just I ducked, and I just I had my head on for a second, and I went, "What was that?"
+And I just I ducked, and I just I had my head on for a second, and I went,
 
 [02:48:54] Art Bell:  
 Yes.
 
-[02:48:55] Caller 29 (Robin):  
+[02:48:54] Caller 29 (Robin):  
+"What? What was that?"
+
+[02:48:56] Art Bell:  
+Yes.
+
+[02:48:57] Caller 29 (Robin):  
 Thinking, I thought I think I probably thought a little more colorful than that, but you know, what was that? Got up, looked around. First thing I did was I spun around and I looked to see is there like any dead moths or anything around. I didn't see any insects, nothing, nothing whatsoever. Then the next thing I saw was I'm like, oh my god, I gotta turn the light off. Maybe the light just like burst or something.
 
 [02:49:13] Art Bell:  
@@ -3922,9 +3952,15 @@ Well, anyways, I actually I somehow talked the person that I was with into when 
 Where you were in the forest of the dead.
 
 [03:25:16] Caller 35:  
-Yeah, basically, yeah. Actually, the police go in there only once a year to get the people that have killed themselves because they get lost themselves. They have to actually mark the trees.
+Yeah, basically, yeah. Actually, the police go in there only once a year
 
-[03:25:25] Art Bell:  
+[03:25:22] Art Bell:  
+Yeah.
+
+[03:25:23] Caller 35:  
+To get the people that have killed themselves because they get lost themselves. They have to actually mark the trees with-
+
+[03:25:29] Art Bell:  
 Yes, I. What this man says is true. It might not seem it, but in Japan, suicide, and so you know, with what we've heard about suicide tonight, what you've told me is no surprise. That would be an intensely haunted area. The people who commit suicide don't really leave, you know.
 
 [03:25:44] Caller 35:  

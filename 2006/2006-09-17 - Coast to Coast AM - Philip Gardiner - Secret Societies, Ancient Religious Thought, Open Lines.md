@@ -439,7 +439,13 @@ So I contacted a few people that I knew. One of them was in the Golden Dawn in S
 I'm listening. I believe you.
 
 [00:48:27] Philip Gardiner:  
-I've got a tap on the shoulder. "Mr. Gardiner." "Yeah, yeah." "Well, come with us." And they led me to this. Get this. This is not no bullshit. They lead me to this black Mercedes car and drive me out of Berlin to discuss this Holy Vehm, which these two were claiming to be quite helping, help it, and we ended up in this cafe, which looked perfectly ordinary on the outside. But when you got inside, I couldn't believe what I was seeing. There was pictures of Hitler and Himmler and Hess, everybody all over the wall, and a bar at the end with these like blonde-haired, blue-eyed guys. And they did everything according to the research that I'd done on the Vehm. They turned their forks inwards on the table, which was a sign of the Holy Vehm. They did everything.
+I've got a tap on the shoulder. "Mr. Gardiner." "Yeah, yeah." "Well, come with us." And they led me to this. Get this. This is not no bullshit. They lead me to this black Mercedes car and drive me out of Berlin to discuss this Holy Vehm, which these two were claiming to be quite helping, help it, and we ended up in this cafe, which looked perfectly ordinary on the outside. But when you got inside, I couldn't believe what I was seeing. There was pictures of Hitler and Himmler and Hess,
+
+[00:48:55] Art Bell:  
+Oh my God.
+
+[00:48:56] Philip Gardiner:  
+Everybody all over the wall, and a bar at the end with these like blonde-haired, blue-eyed guys. And they did everything according to the research that I'd done on the Vehm. They turned their forks inwards on the table, which was a sign of the Holy Vehm. They did everything.
 
 [00:49:12] Art Bell:  
 What actually can you describe to me with the Vehm, the Holy Vehm? What are they all about?
@@ -751,7 +757,13 @@ Oh, anything's possible. They have to do it 13 times a year, though.
 Yeah, that's a good point. So, again, you think it's nothing more than as you described, a bunch of millionaires sort of helping each other out.
 
 [01:21:52] Philip Gardiner:  
-Yeah, I described it before as a quasi kind of Templars, you know.
+Yeah, I mean -
+
+[01:21:52] Art Bell:  
+All right.
+
+[01:21:53] Philip Gardiner:  
+I've described it before as a quasi kind of Templars, you know.
 
 [01:21:58] Art Bell:  
 Yeah. All right. Now on to the Da Vinci Code. I saw that. What was your opinion of the movie?
@@ -1177,7 +1189,7 @@ Not particularly. You -
 Yes, they are. More people -
 
 [01:53:18] Caller 12:  
-Life experience. This - the experiences are totally different. Like you've lived before, okay, and you assume through agreement to change places with someone, and from that experience forward, you realize who you are and who you have been in the past life.
+Talk about life experience. This - the experiences are totally different. Like you've lived before, okay, and you assume through agreement to change places with someone, and from that experience forward, you realize who you are and who you have been in the past life.
 
 [01:53:49] Art Bell:  
 Well, you're losing me a little bit now. You said NDE. Now more people than not have not had NDEs.

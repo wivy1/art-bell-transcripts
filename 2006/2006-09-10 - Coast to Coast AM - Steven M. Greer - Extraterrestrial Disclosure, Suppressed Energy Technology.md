@@ -857,14 +857,14 @@ Actually, that's right. I've heard the very same thing. Is there anything to tha
 [02:31:00] Steven M. Greer:  
 I have heard that. I don't know it for certain. What I have heard, in addition to what I've shared so far, is that because the lunar orbiter, which was mapping the moon prior to the lunar module landing with Neil Armstrong on it, that they anticipated that it was likely that they might encounter these extraterrestrial vehicles that were fully visible, and this is why the film footage, some of what was shot, I believe, was shot in a studio or somewhere on Earth, and then was put in to sequence when it became clear that they were not going to be alone as they emerged from the lunar module. So many people have said, "Well, you know, there's some hoaxing of that footage that was shown to the world. It doesn't add up. There's some technical problems with it, and that means we didn't go to the moon." I don't think that's true at all. I'm quite certain we went. I just think that the story of what happened when we went was concealed.
 
-[02:31:57] Art Bell:  
-Okay, international line, you're on the air with Dr. Steven Greer. Hello.
+[02:31:56] Art Bell:  
+Huh. Incredible. Okay, international line, you're on the air with Dr. Steven Greer. Hello.
 
 [02:32:01] Caller 16 (Steven):  
-Hi there. My name is Steven from Edmonton, Canada.
+Hi there. My name is Steven from Edmonton, Canada. Hello?
 
 [02:32:04] Art Bell:  
-Hello, yes, sir.
+Yes, sir.
 
 [02:32:05] Caller 16 (Steven):  
 First-time caller, long, long-time listener. I love your show, Art. Oh, unbelievable. Okay, I got a theory, I guess, in my little head. You guys, that ties into a lot of stuff that they're saying. You know about the Mayan calendar, 2012, and the time of enlightenment, as some people say. Could it be possible that at that time, for some reason, this all explodes and everybody knows and that there is life out there and they can't deny it and nobody can hide it? So the reason why it changed or they stopped at that time is because we have to do a new date, saying from this on, this time on, it's a new millennium, new site, new - we're moving ahead to a new time, as it were.

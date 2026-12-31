@@ -2089,7 +2089,13 @@ No.
 No.
 
 [02:26:29] Art Bell:  
-No, I wouldn't. Neither would I. But there apparently are people of means and plenty of intent who do.
+No, I wouldn't.
+
+[02:26:30] Tess Gerritsen:  
+Neither would I, but-
+
+[02:26:31] Art Bell:  
+But there apparently are people of means and plenty of intent who do.
 
 [02:26:36] Tess Gerritsen:  
 Exactly, and I think that that is a misguided use of cloning technology.
@@ -2098,7 +2104,7 @@ Exactly, and I think that that is a misguided use of cloning technology.
 You don't really doubt it, though, do you? I mean, now.
 
 [02:26:44] Tess Gerritsen:  
-No, I don't doubt it.
+No, I don't doubt it. If you have money, you-
 
 [02:26:45] Art Bell:  
 You could have your cat or your dog cloned for, I don't know, $50,000, whatever the current going price is.

@@ -2235,19 +2235,22 @@ Maybe you had a cat before.
 I may well have been a cat.
 
 [02:39:47] Caller 13 (Robert):  
-You like cats a lot? The guy who was on, the doctor, I can't remember his name, but he had birds. Maybe he was a bird. That's
+See, you like cats a lot. And the guy who was on, the doctor, I can't remember his name, but he had birds. Maybe he was a bird.
 
 [02:39:54] Art Bell:  
-Doctor Semkiw. All right. Yeah. Thank you very much.
+That's Doctor Semkiw. All right.
+
+[02:39:55] Caller 13 (Robert):  
+Yeah.
+
+[02:39:56] Art Bell:  
+Thank you very much.
 
 [02:39:56] Caller 13 (Robert):  
 Okay, Art.
 
 [02:39:57] Art Bell:  
-Take care. Yeah, yeah.
-
-[02:39:59] Art Bell:  
-You know, it's possible. Anything's possible. But again, I tend to agree with the doctor, and I think that we progress. And if it indeed is a progression, it may be egotistically human to imagine that we're at the top of the present food chain. But you know, I think we are. It's a fairly safe conclusion based on what we know with regard to the planet. What's on the planet right now? Not that we know everything. And yes, who knows about dolphins? But generally, we seem to be the top of it all, and that doesn't mean that we're that far progressed in our present position as human beings. But I would think that it doesn't go the other way. That's just conjecture, but it's mine, and apparently the doctor's as well. First-time caller line, you're on the air. Hi.
+Take care. Yeah, yeah. You know, it's possible. Anything's possible. But again, I tend to agree with the doctor, and I think that we progress. And if it indeed is a progression, it may be egotistically human to imagine that we're at the top of the present food chain. But you know, I think we are. It's a fairly safe conclusion based on what we know with regard to the planet. What's on the planet right now? Not that we know everything. And yes, who knows about dolphins? But generally, we seem to be the top of it all, and that doesn't mean that we're that far progressed in our present position as human beings. But I would think that it doesn't go the other way. That's just conjecture, but it's mine, and apparently the doctor's as well. First-time caller line, you're on the air. Hi.
 
 [02:40:51] Caller 14:  
 Yeah. Hello.

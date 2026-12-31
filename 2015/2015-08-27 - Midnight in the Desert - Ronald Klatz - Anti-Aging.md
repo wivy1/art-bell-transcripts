@@ -458,13 +458,19 @@ These people are following an anti-aging lifestyle. They're getting the best pre
 All right, I believe you. I believe you.
 
 [00:34:30] Ronald Klatz:  
-So, in answer to the gentleman's question, you know that in you know in
+Okay, so, in answer to the gentleman's question, you know that in you know in
 
 [00:34:35] Art Bell:  
 Are we on course?
 
 [00:34:36] Ronald Klatz:  
-Yes, we are. We're on course, and we're on course at a much faster trajectory than anyone thought was possible.
+Yes, we are. We're on course.
+
+[00:34:38] Art Bell:  
+All right.
+
+[00:34:38] Ronald Klatz:  
+And we're on course at a much faster trajectory than anyone thought was possible.
 
 [00:34:44] Art Bell:  
 All right, I'll buy it all. I will ask this: to get in on anti-aging medicines and therapy, it's expensive, right? Let's not kid anybody; it's expensive.

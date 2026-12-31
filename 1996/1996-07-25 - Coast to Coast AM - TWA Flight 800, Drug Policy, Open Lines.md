@@ -918,13 +918,16 @@ Yeah, I can't wait to see pictures from that.
 So they're all over the place. The big question is, what are they? I mean, what can form patterns like this? We know it's not human beings. Doug and Dave did a few of them. These these are not. Certainly, Stonehenge is an example of one not done by humans. No question about it. So then, what is it?
 
 [00:52:57] Caller 10 (Joe):  
-I have a feeling they're something of unembodied beings, and the it ununembodied beings.
+I have a feeling they're something of unembodied beings, and they- it-
+
+[00:53:06] Art Bell:  
+Unembodied beings?
 
 [00:53:09] Caller 10 (Joe):  
-Yeah, beings of light. Light. Well,
+Yeah, beings of light. Like-
 
 [00:53:16] Art Bell:  
-Then, what what is what are the crop circles then represent? I mean, are they? What are these beings trying to say?
+Well then, what is- what are the crop circles then represent? I mean, are they? What are these beings trying to say?
 
 [00:53:21] Caller 10 (Joe):  
 Well, I theorize. See, do you know what fractals are?
@@ -2083,13 +2086,19 @@ Good morning.
 How are you?
 
 [01:44:15] Caller 24:  
-Hi, let me turn the radio.
+Fine, let me turn the radio down.
 
 [01:44:16] Art Bell:  
 That's good. Good caller.
 
 [01:44:18] Caller 24:  
-Okay. Yes. Hey, RT from Franklin, Tennessee.
+Okay.
+
+[01:44:19] Art Bell:  
+Yes.
+
+[01:44:19] Caller 24:  
+Hey, RT from Franklin, Tennessee.
 
 [01:44:21] Art Bell:  
 Ah, yes, sir.
@@ -2317,10 +2326,10 @@ So you're talking about people who are innocent.
 No, I'm just talking about a guy. The police have arrested him, and he's charged with murder.
 
 [01:51:33] Caller 27 (Troy):  
-I'm talking about people who are convicted of
+I'm talking about people who are convicted of murder.
 
 [01:51:35] Art Bell:  
-Murder. Convicted of murder. Right. So you would allow them to have a trial.
+Convicted of murder. All right. So you would allow them to have a trial.
 
 [01:51:39] Caller 27 (Troy):  
 After the trial, and they're convicted, sentenced.
@@ -2329,10 +2338,22 @@ After the trial, and they're convicted, sentenced.
 No appeals.
 
 [01:51:46] Caller 27 (Troy):  
-After everything's done, if they're if they're guilty of murder,
+After everything's-
+
+[01:51:46] Art Bell:  
+Troy, Troy.
+
+[01:51:47] Caller 27 (Troy):  
+Said and done, if they're-
+
+[01:51:48] Art Bell:  
+Troy, Troy.
+
+[01:51:48] Caller 27 (Troy):  
+If they're guilty of murder, they should be killed.
 
 [01:51:49] Art Bell:  
-Yes, Troy. Troy, any appeals? No appeals. Hello.
+Yes, Troy. Troy, any appeals? No appeals? Hello?
 
 [01:51:57] Caller 27 (Troy):  
 Yes.

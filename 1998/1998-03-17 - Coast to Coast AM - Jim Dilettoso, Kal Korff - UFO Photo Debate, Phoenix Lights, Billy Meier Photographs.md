@@ -74,7 +74,7 @@ The pictures that we tested by taking them to many different in the late '70s an
 Now, what do you mean by penetrated?
 
 [00:10:08] Jim Dilettoso:  
-Well, you know, we're talking about 1978, '79, '80, and the state of the art of image processing at that time was such that the tools that are commonly available in everyone from Art Bell to facilities today was generally out of reach. We had of ways, as I think back on it, generally I can't believe sometimes that we actually got in some of the places that we did.
+Well, you know, we're talking about 1978, '79, '80, and the state of the art of image processing at that time was such that the tools that are commonly available in everyone from Art Bell to facilities today was generally out of reach. We had a variety of ways, as I think back on it, generally I can't believe sometimes that we actually got in some of the places that we did.
 
 [00:10:41] Art Bell:  
 But all right. Anyway, again, cutting to the chase, you then found them, and the experts found them to be legit. Now you have no evidence of a hoax.
@@ -107,7 +107,13 @@ Yes.
 There are photographs in the modern era. And some of the photographs in the modern era, I am genuinely suspect.
 
 [00:11:20] Art Bell:  
-And what we're debating the older photographs. Would you still sort of stand by in saying that you see no evidence of hoax?
+And what we're debating, we're debating the older photographs.
+
+[00:11:24] Jim Dilettoso:  
+Yes.
+
+[00:11:24] Art Bell:  
+Would you still sort of stand by in saying that you see no evidence of hoax?
 
 [00:11:29] Jim Dilettoso:  
 That's correct.
@@ -1781,7 +1787,13 @@ No, because as I said before, I'm at a phone where I can be on this show.
 Okay, well, we all understand that. So go ahead and read them, Jim, and then Kal can say, "Look, those are my words, or they're not my words."
 
 [02:02:10] Jim Dilettoso:  
-Well, forgive me for reading Kal Korff's is go ahead and read the denotation.
+Well, forgive me for reading Kal Korff's words, but that is-
+
+[02:02:17] Art Bell:  
+Go ahead and read.
+
+[02:02:18] Jim Dilettoso:  
+The denotation.
 
 [02:02:19] Art Bell:  
 Yeah, go ahead.
@@ -2213,7 +2225,19 @@ But Jim, these statements are from 1981. They're not the '70s, okay? And another
 Yeah, I was surprised by that when at an SPIE Society of Photo Optical Instrumentation Engineers, we ran into people. Wendelle and I ran into people we had seen at JPL in the hotel lounge, and they introduced me as Dr. Dilettoso, and it was oh darn.
 
 [02:23:36] Kal Korff:  
-Okay, but Jim, on March 12, 1994, day before my birthday, again, you said it again on Don Ecker's show.
+Okay, but Jim, on March 12,
+
+[02:23:37] Jim Dilettoso:  
+Here we go.
+
+[02:23:38] Kal Korff:  
+1994, day before my birthday, again,
+
+[02:23:41] Jim Dilettoso:  
+No.
+
+[02:23:41] Kal Korff:  
+You said it again on Don Ecker's show.
 
 [02:23:43] Jim Dilettoso:  
 Well, I didn't say it. I
@@ -2606,7 +2630,13 @@ Well, I should apologize, but with a soft shoe, when Wendell Stevens came to me 
 Reaching apparently the wrong decision.
 
 [02:40:17] Jim Dilettoso:  
-Well, if I reached the wrong decision, I apologize for that. But I stated in the first two sentences of that letter from my former employer judgment, whether it was a judgment of that day or three years earlier, the judgment was still the same. That we had tested these images at that facility on our own time, without restriction or without endorsement from the letterhead therein.
+Well, if I reached the wrong decision, I apologize for that. But I stated in the first two sentences of that letter from my former employer
+
+[02:40:29] Art Bell:  
+Mm-hmm.
+
+[02:40:30] Jim Dilettoso:  
+That this judgment, whether it was a judgment of that day or three years earlier, the judgment was still the same. That we had tested these images at that facility on our own time, without restriction or without endorsement from the letterhead therein.
 
 [02:40:56] Art Bell:  
 Yeah, but you used that letter. You used that letterhead.

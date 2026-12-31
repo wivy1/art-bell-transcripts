@@ -1346,10 +1346,10 @@ Right.
 You know, Clinton brokered the deal in '94.
 
 [01:50:53] Art Bell:  
-Right. Okay. So your point overall point is
+Right. Okay. So your point, overall point, is?
 
 [01:50:56] Caller 10:  
-My point is is that is that if you remove any form of, let's say, he's a Christian, he's a Muslim, he's whatever, it's still we are facing on a consistent basis at the point where we're being anesthetized with this every week, where we're seeing these kinds of atrocities.
+My- My point is, is that if you remove any form of, let's say, he's a Christian, he's a Muslim, he's whatever, it's still we are facing on a consistent basis at the point where we're being anesthetized with this every week, where we're seeing these kinds of atrocities.
 
 [01:51:17] Art Bell:  
 Well, I will give you that, sir. But I'm telling you right now, this is the beginning of a new level. Something. Well, the New York cop I thought made a very good point. He said the American people are going to have to get used to a level of security that they can't even imagine, and we're not going to take to it well. And I agree with them; we're not going to take to it well at all. And yet, I'm not sure what the alternative is, so I'm leaving it up to all of you. Just taking calls. You've seen what's you know occurred. You probably have your own view of what's going on, and Dale's been waiting a long time on Skype. Dale, hi.

@@ -290,13 +290,19 @@ On the you know on the repeat.
 Oh no, no, indeed not.
 
 [00:29:17] Caller 4 (Kelly):  
-Oh, she has a very lovely voice, and my wife said
+Oh, she has a very lovely voice, and my wife said-
 
 [00:29:20] Art Bell:  
 She has a lovely name as well, which is Lisa.
 
+[00:29:24] Caller 4 (Kelly):  
+Oh!
+
+[00:29:25] Art Bell:  
+All right?
+
 [00:29:25] Caller 4 (Kelly):  
-Oh. All right. Okay. Well, thanks, Art.
+Okay. Well, thanks, Art.
 
 [00:29:26] Art Bell:  
 Now you can attach a voice to the name. It is Lisa. East of the Rockies, you're on the air. Good morning.

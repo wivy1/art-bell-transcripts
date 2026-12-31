@@ -632,7 +632,19 @@ Well, I have these. I have the most stringent conditions of supervised release i
 Not so much as a VIC-20,
 
 [00:57:47] Kevin Mitnick:  
-Not a VIC-20, not a personal organizer, nothing. Maybe not even a watch that has a computer built into it that would have extra functionality. A cable television that has the ability to hook up to the internet. And get this, is any device that could act as a computer or that can access a computer. Now I have these, I mean, broad conditions where I can't really possess devices of technology, but it's all subject to the discretion of the probation department. So the probation department, when they feel that it's okay, they can allow me to possess or use any of those devices. Like for example, I have a cellular phone now, and I've had one for over a year.
+Not a VIC-20, not a personal organizer.
+
+[00:57:50] Art Bell:  
+Nothing.
+
+[00:57:51] Kevin Mitnick:  
+Maybe not even a watch that has a computer built into it that
+
+[00:57:54] Art Bell:  
+No.
+
+[00:57:55] Kevin Mitnick:  
+Would have extra functionality. A cable television that has the ability to hook up to the internet. And get this, is any device that could act as a computer or that can access a computer. Now I have these, I mean, broad conditions where I can't really possess devices of technology, but it's all subject to the discretion of the probation department. So the probation department, when they feel that it's okay, they can allow me to possess or use any of those devices. Like for example, I have a cellular phone now, and I've had one for over a year.
 
 [00:58:29] Art Bell:  
 They let you have a cell phone.

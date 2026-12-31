@@ -218,7 +218,7 @@ Please do.
 Okay.
 
 [00:14:01] Caller 2:  
-And do something about getting on the air in Arizona because I tan all the way from Phoenix into like Barstow. I don't get to pick you up.
+And do something about getting on the air in Arizona because I-10 all the way from Phoenix into like Barstow. I don't get to pick you up.
 
 [00:14:10] Art Bell:  
 You're kidding.
@@ -266,7 +266,7 @@ Oh, I will, especially now that you've got so many more stations coming up, it's
 In excess of 500 and building. Actually, we're chasing Rush right now, and whether or not we make it is really immaterial to me. Going in excess of 500 affiliates nationwide really is some kind of record for a long form radio show, and I'm very, very, very proud of that. East of the Rockies, you're on the air. Good morning.
 
 [00:15:15] Caller 3 (Rich):  
-Hi, how are you?
+Hi, Art, how are you?
 
 [00:15:16] Art Bell:  
 I'm okay, sir. Where are you?
@@ -344,7 +344,7 @@ Hello.
 Yes. Hi. You're on the air.
 
 [00:17:42] Caller 5:  
-Is it Art?
+Is this Art?
 
 [00:17:43] Art Bell:  
 Yes, and you're on the air.
@@ -362,13 +362,19 @@ All right. Good to hear from you.
 Turn your radio off, sir. And actually, I'm hearing from you.
 
 [00:17:55] Caller 5:  
-It's off. I'm on a. Those handheld phones.
+It's off. I'm on a-
+
+[00:17:58] Art Bell:  
+So-
+
+[00:17:58] Caller 5:  
+One of those handheld phones.
 
 [00:17:59] Art Bell:  
 I can tell.
 
 [00:17:59] Caller 5:  
-It's the best one. I've got a.
+It's not the best one. I've got a-
 
 [00:18:01] Art Bell:  
 Anyway, sir, go ahead.
@@ -1826,7 +1832,7 @@ And you can see here several different versions. There's real dark ones, then th
 If this is moisture being represented,
 
 [01:27:17] Richard C. Hoagland:  
-That's what we.
+That's what we thought.
 
 [01:27:18] Art Bell:  
 And it does look like it's going downhill, folks. Take a look for yourself.
@@ -2171,10 +2177,10 @@ All right.
 When the moon is over any part of the Earth that has an ocean, there's a bulge of water pulled up toward the moon by the moon's gravity.
 
 [01:41:24] Art Bell:  
-Right. All right.
+Right.
 
-[01:41:26] Richard C. Hoagland:  
-The Earth is also rotating.
+[01:41:25] Richard C. Hoagland:  
+All right. The Earth is also rotating.
 
 [01:41:28] Art Bell:  
 Right.
@@ -3629,7 +3635,7 @@ It's clustered in one little area.
 Right.
 
 [02:35:17] Richard C. Hoagland:  
-Like a tidal mark.
+Like a tidal Mars.
 
 [02:35:18] Art Bell:  
 It absolutely is. Yes, take a look at it, folks. It's true.
