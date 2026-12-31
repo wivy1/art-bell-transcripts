@@ -2686,7 +2686,7 @@ It's a good question. An intention, to me, is an imprint from the domain of spir
 And I hope you are able to stay around for a long time, Professor.
 
 [02:34:38] William A. Tiller:  
-I'm planning on. I just started the fourth quarter, and I'm planning on at least two overtimes.
+I'm planning on - I just started the fourth quarter, and I'm planning on at least two overtimes.
 
 [02:34:47] Art Bell:  
 What you've done is absolutely mind-boggling. It underscores so many other things we've talked about on this program, and I don't know. It seems like yourself and some of these others ought to get together in some grand consciousness forum and share your ideas and work.

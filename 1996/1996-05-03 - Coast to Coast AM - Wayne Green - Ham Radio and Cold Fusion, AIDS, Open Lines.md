@@ -410,7 +410,7 @@ Well, as a matter of fact, the leaders of some countries are hams. For example, 
 Yes, I don't think you're going to be able to name very many others. By the way, I know King Hussein quite well. Have operated his ham station from his palace.
 
 [00:37:38] Art Bell:  
-Barry Goldwater, he's not a leader of a nation, but he's
+Barry Goldwater, he's not a leader of a nation, but he's a
 
 [00:37:42] Wayne Green:  
 Right
@@ -422,7 +422,7 @@ Big figure.
 Oh, we have some pretty good names in amateur radio. Yes, Barry Goldwater, and golly, he's been a good friend of mine for oh, 30, 40 years now.
 
 [00:37:54] Art Bell:  
-Barry Goldwater had a very famous conversation with a with with a certain general named LeMay. You heard about that?
+Barry Goldwater had a very famous conversation with a with with a certain general named LeMay. Have you heard about that?
 
 [00:38:05] Wayne Green:  
 No, I haven't. But of course, I knew General LeMay quite well.
