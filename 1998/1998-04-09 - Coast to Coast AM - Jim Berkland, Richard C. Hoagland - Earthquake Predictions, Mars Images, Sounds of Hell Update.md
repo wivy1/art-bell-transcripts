@@ -89,7 +89,7 @@ He says, "I don't know anything about it. I'll look into it and call you back."
 Right.
 
 [00:09:29] Jim Berkland:  
-About two hours later, close to infuriated, he called me back. Richard Hoagland is not a member of NASA. He's never been a member of NASA, and he's trying to come in through the side door. It turns out that the retired NASA people had invited him to speak in one of the buildings at NASA at Mount
+About two hours later, close to infuriated, he called me back. Richard Hoagland is not a member of NASA. He's never been a member of NASA, and he's trying to come in through the side door. It turns out that the retired NASA people had invited him to speak in one of the buildings at NASA at Mountain View.
 
 [00:09:45] Art Bell:  
 I see,
@@ -308,10 +308,22 @@ strips of resolution, and then all of a sudden they get Cydonia.
 Yep. Eighteen-minute gaps. What happened to all the Roswell records from the 1947 to 1960? Oh, we've trashed them.
 
 [00:25:08] Art Bell:  
-Yeah. Oh, yeah. Absolutely missing. You know. What happened to all of the?
+Yeah. Oh,
+
+[00:25:08] Jim Berkland:  
+Yeah.
+
+[00:25:08] Art Bell:  
+Yeah. Absolutely missing in action.
+
+[00:25:11] Jim Berkland:  
+What happened to all of the
+
+[00:25:12] Art Bell:  
+And Steven Schiff,
 
 [00:25:13] Jim Berkland:  
-And Steven Schiff,
+Gulf War syndrome-
 
 [00:25:14] Art Bell:  
 Congressman Schiff, the man who subpoenaed all those records through the GAO investigation,

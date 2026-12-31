@@ -541,8 +541,8 @@ Mm-hmm.
 [00:52:00] Art Bell:  
 Right, I believe that.
 
-[00:52:02] Albert Taylor:  
-Very much so.
+[00:52:01] Albert Taylor:  
+Mm-hmm. Very much so.
 
 [00:52:04] Art Bell:  
 Okay.
@@ -948,10 +948,16 @@ Do you ever crash?
 I have gone through the ground. Oh yeah. I have gone. I have gone into caves and mountains, and the cave ended, and I had to pass through the wall of the cave to exit on the other side. In the early days when I thought when I would fly over like say, leap off of a building and try to fly to the next building top. While flying, I would think, "Oh God, I hope I don't fall." And with that very thought, I have plummeted to the earth. But never have I been injured. I have hit the ground. They say if you hit the ground, you die. Well, I have hit the ground, and I have bounced across the ground. I have bounced off the ground. I have gone through the ground.
 
 [01:22:15] Art Bell:  
-That's like a Road Runner cartoon. You know where they go zooming off the mountain? They look down. Their feet could do about a million miles an hour. They realize they're out there in the middle of nowhere. Then they fall.
+That's like a Road Runner cartoon. You know where they go zooming off the mountain?
+
+[01:22:19] Albert Taylor:  
+Mm-hmm.
+
+[01:22:19] Art Bell:  
+They look down. Their feet could do about a million miles an hour. They realize they're out there in the middle of nowhere. Then they fall.
 
 [01:22:25] Albert Taylor:  
-Exactly.
+Mm-hmm. Exactly.
 
 [01:22:25] Art Bell:  
 Kind of like that, huh?
@@ -1200,7 +1206,7 @@ I've had people find lost keys. Yeah, definitely. You could do a lot of things. 
 Okay.
 
 [01:41:25] Albert Taylor:  
-And these people that have done this and I have is you wake up in the morning with an idea of what where this thing is, or you wake up in the morning with a problem that you've been mulling over all for days, instantly solved, and you wonder how come you didn't think of it before?
+And these people that have done this and I have is you wake up in the morning with an idea of what where this thing is, or you wake up in the morning with a problem that you've been milling over all - for days, instantly solved, and you wonder how come you didn't think of it before?
 
 [01:41:42] Art Bell:  
 Yeah.

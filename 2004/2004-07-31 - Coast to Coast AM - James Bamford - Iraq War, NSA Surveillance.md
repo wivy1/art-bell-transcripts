@@ -440,10 +440,22 @@ Yeah.
 I'm a pilot, and I have a lot of pilot friends and air traffic controller friends, and one of my air traffic controller friends saw this airplane on final coming into land, and he wasn't in any contact with it. He thought, well, maybe they got a radio failure, so he kept clearing it to land, only to realize it was Venus.
 
 [00:31:12] Art Bell:  
-He was trying to give Venus landing instructions. Yeah.
+He was trying to give Venus landing instructions?
 
-[00:31:15] Caller 5:  
-He thought it was an airliner, you know, 4 or 5 miles out with all its lights on. Oh well. Venus can be extremely bright. It's the second brightest natural object in the night sky.
+[00:31:16] Caller 5:  
+Yeah. He thought it was an airliner, you know, 4 or 5 miles out with all its lights on.
+
+[00:31:23] Art Bell:  
+Oh well.
+
+[00:31:23] Caller 5:  
+But I mean, Venus can be extremely bright. It's the-
+
+[00:31:26] Art Bell:  
+Yeah.
+
+[00:31:26] Caller 5:  
+Second brightest natural object in the night sky.
 
 [00:31:28] Art Bell:  
 Yeah, it surely is. Well, there's no question about it. It's very bright. Thank you. But again, it's still nothing more than a bright pinpoint of light. Is the best way you could describe it. Now, I suppose if you had very blurry vision, it could perhaps bloom out a little bit. But something the size of a softball. Come on now. International line, you are on the air. Where are you calling from, please?

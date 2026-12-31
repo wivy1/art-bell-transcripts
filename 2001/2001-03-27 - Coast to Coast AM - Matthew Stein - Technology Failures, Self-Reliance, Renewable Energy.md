@@ -1133,7 +1133,7 @@ One is that people tend to be in awe of someone like myself that receives some i
 What do you call it?
 
 [01:36:19] Matthew Stein:  
-My guides and God. Even though you know, I was born and raised Jewish. I'm really a mystical Christian at this point in my life. So, but I don't really have blinders on. I'm not you know I read different spiritual writings from all over the planet. But what I'm saying is that when I asked kind of my intuitive guidance for what you know is there anything special they wanted me to say on the show, the answer I got was that this guidance is available to everyone. There is no special favored people in God's eyes. That basically, that what it says like in the Bible: "Ask and you'll receive; knock, and it should be opened unto you." That kind of thing.
+My guides and God. Even though you know, I was born and raised Jewish. I'm really a mystical Christian at this point in my life. So, but I don't really have blinders on. I'm not you know I read different spiritual writings from all over the planet. But what I'm saying is that when I asked kind of my intuitional guidance for what you know is there anything special they wanted me to say on the show, the answer I got was that this guidance is available to everyone. There is no special favored people in God's eyes. That basically, that what it says like in the Bible: "Ask and you'll receive; knock, and it should be opened unto you." That kind of thing.
 
 [01:37:01] Art Bell:  
 Yeah,
@@ -1565,7 +1565,7 @@ Oh, this is a big argument. I mean, some people say it's deregulation. Others sa
 I don't claim to know the answer to that, but I do know that we're basically reached the halfway point in our consumption of global resources of oil, and half of what we've done in the last 150 years has been consumed in the last 30 years, so we're consuming at an increasing rate, which means that the second half of the world oil isn't going to last nearly as long as it took to take the first half.
 
 [02:00:55] Caller 9:  
-Gotcha. I'm kind of curious in your book that do you give? I know you say you give preparations, but do you also give ideas of regionally, like what types of foods and things of that nature you may be able to find and identify with and prevent to like maybe mishappen and grab a wrong type of food. I know you were talking earlier about the barks and things like that off the tree in your local area.
+Gotcha. I'm kind of curious in your book that do you give? I know you say you give preparations, but do you also give ideas of regionally, like what types of foods and things of that nature you may be able to find and identify with and prevent to like maybe mishap and grab a wrong type of food. I know you were talking earlier about the barks and things like that off the tree in your local area.
 
 [02:01:19] Matthew Stein:  
 No, it's not just my local area. It does talk about which trees in general across the country. Now, certainly, I'm not talking about South America or Africa, but I'm giving a lot of general information that's good for anywhere in this country.
@@ -2855,22 +2855,40 @@ This is about an earthquake.
 Oh.
 
 [02:43:29] Caller 21:  
-I was inside a building. This is weird. It was like a movie almost. I was inside a building and it was just rocking, and it just got really bad. The earthquake was just huge, and then it was like a movie. It just stopped. Then all of a sudden, I'm in this, I don't know, like a, not a ship, but some kind of capsule. But we're underwater. Isn't that weird?
+I was inside a building. This is weird. It was like a movie almost. I was inside a building and it was just rocking, and it just got really bad. The earthquake was just huge, and then it was like a movie. It just stopped. Then all of a sudden, I'm in this, I don't know, like a, not a ship, but some kind of capsule.
+
+[02:43:50] Art Bell:  
+Mm.
+
+[02:43:50] Caller 21:  
+But we're underwater.
+
+[02:43:51] Art Bell:  
+Mm-hmm.
+
+[02:43:52] Caller 21:  
+Isn't that weird?
 
 [02:43:53] Art Bell:  
 Where do you live?
 
 [02:43:54] Caller 21:  
-I live in San Juan Capistrano.
+I live in San Joaquin Valley.
 
 [02:43:56] Art Bell:  
 That's not weird at all.
 
 [02:43:57] Caller 21:  
-I know. I mean, I'm having this dream, and I wake up, and I'm like dizzy, almost from the feeling the earthquake in my dream, and I know it's not real, but.
+I know. I mean, I'm having this dream, and I wake up, and I'm like dizzy, almost from the feeling the earthquake in my dream, and I know it's not real, but-
 
 [02:44:05] Art Bell:  
-But somehow, when it occurs, you're in a capsule.
+But somehow-
+
+[02:44:05] Caller 21:  
+I just kind of-
+
+[02:44:06] Art Bell:  
+When it occurs, you're in a capsule.
 
 [02:44:07] Caller 21:  
 I'm in a capsule, and it's going through water, and that's the only way you can get from. In my dream, it was like the only place to get from one place to another. It was in water.

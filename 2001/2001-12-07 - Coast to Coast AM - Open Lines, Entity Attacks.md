@@ -1105,7 +1105,13 @@ Hello.
 Hi there. I was calling because a friend of mine actually told me to listen to the station. I never listened to your show, and I'm sorry for that. But I was listening, and a lot of these things that are happening to other people have been happening to me since I was two, and I'm 32 now.
 
 [01:04:35] Art Bell:  
-Right, so in other words, all that time, yeah, 30 years.
+Right, so in other words, all that time?
+
+[01:04:39] Caller 11:  
+Yeah, pretty much.
+
+[01:04:39] Art Bell:  
+30 years?
 
 [01:04:40] Caller 11:  
 Pretty much every night.
@@ -1114,7 +1120,13 @@ Pretty much every night.
 Every night, what happens?
 
 [01:04:44] Caller 11:  
-They don't. They don't get violent every night. They come to me every night. There's two in particular.
+Yeah. They don't. They don't get violent every night.
+
+[01:04:46] Art Bell:  
+They?
+
+[01:04:46] Caller 11:  
+They come to me every night. There's two in particular.
 
 [01:04:50] Art Bell:  
 Two.

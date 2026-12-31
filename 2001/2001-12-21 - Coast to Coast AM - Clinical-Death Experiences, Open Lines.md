@@ -889,7 +889,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Well, this program seems to be headed toward being a clinical death program. That's the way it's going to be, then so be it. That's fine by me. So, I suppose if you have a story of that nature, you can try and get through on any line. It is generally open lines Friday night, Saturday morning.
 
 [01:35:40] Art Bell:  
-Oh, now this is serious. I'm getting confirmation all over the place. Brent in Memphis, Karen in L.A., and a million others are saying the whale problem. Indeed, it seems the Navy did discern the causal death of whales sonar caused trauma. So apparently, some whales that beached and killed themselves, the Navy now has concluded, did that because of their sonar. Huh? They're going to have to rethink that policy very quickly and not make such a decision ever again. Well, they were warned. They surely were warned by an awful lot of people, including the Greenpeace folks, that this was going to happen. And I have this really strong feeling that we ought not be killing whales. Probably a very bad idea. Remember the Star Trek episode, right? Killing whales, not good. Okay, back on the air again with that horrible echo. So you go ahead with your story, please, and tell us what happened.
+Oh, now this is serious. I'm getting confirmation all over the place. Brent in Memphis, Karen in L.A., and a million others are saying the whale problem. Indeed, it seems the Navy did discern the causal death of whales sonar caused trauma. So apparently, some whales that beached and killed themselves, the Navy now has concluded, did that because of their sonar. Huh? They're going to have to rethink that policy very quickly and not make such a decision ever again. Well, they were warned. They surely were warned by an awful lot of people, including the Greenpeace folks, that this was going to happen. And I have this really strong feeling that we ought not be killing whales. Probably a very bad idea. Remember the Star Trek episode, right? Killing whales, not good. Okay, you're back on the air again with that horrible echo. So you go ahead with your story, please, and tell us what happened.
 
 [01:36:51] Caller 10:  
 I'm on a portable phone.
@@ -1174,10 +1174,10 @@ About three hours ago, I was working at the computer, and it sounded like a frei
 Right, right.
 
 [01:50:32] Caller 13:  
-And I looked out the window, and the winds had calmed, and the dogs were going nuts. And I had something like this happen before, and it centered. I use wood heat is is my main heat source, and it centered in the chimney when it finally rattled all of the windows in the house, and it ended up coming down the chimney and dispersing in my fireplace. Just oh, just
+And I looked out the window, and the winds had calmed, and the dogs were going nuts. And I had something like this happen before, and it centered. I use wood heat is is my main heat source, and it centered in the chimney when it finally rattled all of the windows in the house, and it ended up coming down the chimney and dispersing in my fireplace. Just the sound.
 
 [01:50:53] Art Bell:  
-Smoke.
+Holy smokes.
 
 [01:50:54] Caller 13:  
 Yeah, yeah, it was creepy. So tonight it sounds like a freight train comes running through the house, and the house- and the dogs are freaking out. And I thought, "Well, maybe the wind died down right after it did that." So I blew it off.
@@ -1198,7 +1198,7 @@ No, I'm not kidding, Art. She did it. And she put on her best play growl, play b
 Yep.
 
 [01:51:37] Caller 13:  
-And I couldn't make anything out about it. And then I realized last night as I was laying in bed reading, I had- The only thing that I can call it is a shadow orb, and it flew right at my face. And I mean, it was profound. I dropped the book I was reading. The dog jumped about a foot. And well, maybe I nodded off or something. You know, I mean, you try to find ways to explain things when you live alone, and there's no one else there to witness these things. You know.
+And I couldn't make anything out about it. And then I realized last night as I was laying in bed reading, I had- The only thing that I can call it is a shadow orb, and it flew right at my face. And I mean, it was profound. I dropped the book I was reading. The dog jumped about a foot. And, um, thought, "Well, maybe I nodded off or something." You know, I mean, you try to find ways to explain things when you live alone, and there's no one else there to witness these things. You know.
 
 [01:52:11] Art Bell:  
 Yeah. How are you handling this living there alone? I mean, how can you even handle this happening?
@@ -1438,10 +1438,10 @@ And heard someone say, "There she is," and I was in shock and vomiting and etc. 
 You're not the first person to say that. That you know, given a choice, you would not have come back.
 
 [02:13:06] Caller 14 (Lisa):  
-Right. It was. It was. It was unbelievable. And I'm a happy girl. I'm one of those. You know, just not. You know, I've been. I really enjoy life, and it wasn't that I was depressed at the time or going through tough. You know. Well,
+Right. It was. It was. It was unbelievable. And I'm a happy girl. I'm one of those. You know, just not. You know, I've been. I really enjoy life, and it wasn't that I was depressed at the time or going through tough, you know, things.
 
 [02:13:19] Art Bell:  
-How do you think this has affected your life since?
+Well, how do you think this has affected your life since?
 
 [02:13:24] Caller 14 (Lisa):  
 Well, a deep appreciation, and I can't explain it, but it's like an all knowing that there's definitely something greater.
@@ -1765,7 +1765,7 @@ But I heard it say, "Diana, go to your son." And at that instant, as soon as it 
 Right.
 
 [02:23:44] Caller 16 (Diana):  
-They had me on like a gurney, and I guess they were getting ready to wheel me because they were all working on my child. He had been born a blue baby from holding back, and they saved him. They brought him out of it, but they were over there the fluid from his lungs because he was drowned when he was born from me holding back so long, and you know I set up because I didn't know then that I had been dead. You know, I just thought, wow, that's pretty much it.
+They had me on like a gurney, and I guess they were getting ready to wheel me because they were all working on my child. He had been born a blue baby from holding back, and they saved him. They brought him out of it, but they were over there sucking the fluid from his lungs because he was drowned when he was born from me holding back so long, and you know I set up because I didn't know then that I had been dead. You know, I just thought, wow, that's pretty much it.
 
 [02:24:17] Art Bell:  
 Did they happen to tell you how long clinically you had been dead?
@@ -2038,7 +2038,7 @@ Huh. Huh. Well, you know, there's a couple of ways to look at this. One is that 
 Right.
 
 [02:48:39] Art Bell:  
-Medication may disturb your brain to cause you to you know hear something false, know, medication may also open some doors that allow you to hear something you wouldn't hear otherwise. Same deal for sleep deprivation or disturbed sleeping patterns. In other words, if your sleeping is very disturbed, you can imagine that you would just have a lot of dreams and vivid stuff. Or you can also imagine that it simply opens doors because you're spending more time in the twilight zone of sleep where these weird things occur.
+Medication may disturb your brain to cause you to, you know, hear something false, or, you know, medication may also open some doors that allow you to hear something you wouldn't hear otherwise. Same deal for sleep deprivation or disturbed sleeping patterns. In other words, if your sleeping is very disturbed, you can imagine that you would just have a lot of dreams and vivid stuff. Or you can also imagine that it simply opens doors because you're spending more time in the twilight zone of sleep where these weird things occur.
 
 [02:49:12] Caller 19 (Raymond):  
 Yes, sir.

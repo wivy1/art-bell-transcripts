@@ -706,13 +706,13 @@ This is going to be the biggest thing in history, and it's going to affect not o
 And I'm not sure that we could stand it. The you know the Brookings report, of course, said the scientists would be one of the more difficult groups to deal with this, and a lot of them couldn't and wouldn't. It would destroy a lot of their paradigms.
 
 [00:30:01] Robert O. Dean:  
-They'd go bananas. And I think the Brookings report was a very nice piece of work.
+They'd go bananas. And I think the Brookings report was a very nice piece of work. And I think-
 
-[00:30:08] Art Bell:  
-So do I. And I'm not convinced that it's still not as true today as it was then.
+[00:30:07] Art Bell:  
+I'm- So do I. So do I. And I'm not convinced that it's still not as true today as it was then.
 
 [00:30:13] Robert O. Dean:  
-Well, to some degree, you're probably right. I know that there will be people out there who will not be able to deal with this. But I also have a deep-rooted feeling that the average human being out there, the average American citizen, is not only brighter than their government thinks, I think they're more stable than their government thinks.
+Well, Art, to some degree, you're probably right. I know that there will be people out there who will not be able to deal with this. But I also have a deep-rooted feeling that the average human being out there, the average American citizen, is not only brighter than their government thinks, I think they're more stable than their government thinks.
 
 [00:30:33] Art Bell:  
 Really? You remember the riots in L.A.?
@@ -739,10 +739,16 @@ In the case of extraterrestrial sudden presence, what percentage of the people d
 That's difficult to say. I really don't know.
 
 [00:30:55] Art Bell:  
-Ah, just make a stab at the percentage of people who would be negatively affected.
+Ah, just make a stab at it.
 
-[00:31:01] Robert O. Dean:  
-Yes, sir. I think probably 25%.
+[00:30:58] Robert O. Dean:  
+The percentage of people who would be negatively affected?
+
+[00:31:01] Art Bell:  
+Yes, sir.
+
+[00:31:02] Robert O. Dean:  
+I think probably 25%.
 
 [00:31:05] Art Bell:  
 I rest my case. I mean, even from a FEMA perspective, if you look at the percentage of people who rioted in L.A. and the effect that had,
@@ -1909,7 +1915,13 @@ Exactly.
 That's right. People ask that all the time, and I, you know what? I come up with about the same answer. Well, maybe somebody wants me to be.
 
 [01:38:02] Robert O. Dean:  
-Listen, I'm a realist. I spent a lot of years in the army, and I've been places I should never have been, and all that stuff. I'm sure they could shut me in a minute if they wanted to.
+Listen, I'm a realist. I spent a lot of years in the army, and I've been places I should never have been, and all that stuff.
+
+[01:38:08] Art Bell:  
+I'm sure.
+
+[01:38:09] Robert O. Dean:  
+They could shut me in a minute if they wanted to, Art.
 
 [01:38:12] Art Bell:  
 No question about it.

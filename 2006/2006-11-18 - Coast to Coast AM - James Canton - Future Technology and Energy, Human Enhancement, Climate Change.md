@@ -1039,13 +1039,31 @@ Well, that we've always had that.
 Well, especially now with the nuclear crisis that we've got going on, and I really don't see my future going any further than you know 20 years, you know.
 
 [02:15:46] Art Bell:  
-And by that you mean you don't see the world's future going more than another 20 years? Is that correct, or just your own personal future?
+And by that you mean you don't see the world's future going more than another 20 years? Is that correct?
+
+[02:15:51] Caller 13 (Matt):  
+Right.
+
+[02:15:51] Art Bell:  
+Or just your own personal future?
 
 [02:15:54] Caller 13 (Matt):  
 Right. Well, no, no, both.
 
 [02:15:58] Art Bell:  
-Both. Okay. Well, I certainly, I hope you're wrong. I hope that's incorrect. Well, ahead, man. Hold on a sec. Man has always carried signs around saying the end is near, or this is it, and quoted the Bible. And of course, eventually, I guess the Bible will be correct, and there will be an end. But we all hope that our children will have a better life than we had. I don't know that that's going to be true anymore. Do you remember a few elections ago when I think it was Ronald Reagan who won by suggesting that everybody review their lifestyle and ask themselves if they were better off now than they were four years ago? Remember that? I thought that was a catchy little phrase. It certainly worked very well at the time. But if you ask yourself that question now, right now, are you better off than you were four, eight, or ten years ago? What is your answer? What is your answer? Are you better off? Do you have a better lifestyle? Are you getting more and working less? I'm not sure how you define a good lifestyle, but I would think it's perhaps greater riches, more comfort with less work. In the United States, people are working their tail ends off. They tend not to take vacations as Europeans do so much. They're very, very hard workers, and do they have a better lifestyle? Is it easier to buy that first house? Is it easier to feed your family than it was four or eight years ago, or is it tougher? So, when you ask yourself that question, if the answer is no, it's much harder to feed my family. It's much harder to secure my home and all the rest of it. Then, what is another 10 or 20 years going to bring? If you can articulate that, then I guess that makes you a futurist.
+Both.
+
+[02:16:00] Caller 13 (Matt):  
+Now, I think-
+
+[02:16:00] Art Bell:  
+Okay. Well, I certainly, I hope you're wrong. I hope that's incorrect.
+
+[02:16:04] Caller 13 (Matt):  
+Well, I had-
+
+[02:16:04] Art Bell:  
+Man- hold on a sec. Man has always carried signs around saying the end is near, or this is it, and quoted the Bible. And of course, eventually, I guess the Bible will be correct, and there will be an end. But we all hope that our children will have a better life than we had. I don't know that that's going to be true anymore. Do you remember a few elections ago when I think it was Ronald Reagan who won by suggesting that everybody review their lifestyle and ask themselves if they were better off now than they were four years ago? Remember that? I thought that was a catchy little phrase. It certainly worked very well at the time. But if you ask yourself that question now, right now, are you better off than you were four, eight, or ten years ago? What is your answer? What is your answer? Are you better off? Do you have a better lifestyle? Are you getting more and working less? I'm not sure how you define a good lifestyle, but I would think it's perhaps greater riches, more comfort with less work. In the United States, people are working their tail ends off. They tend not to take vacations as Europeans do so much. They're very, very hard workers, and do they have a better lifestyle? Is it easier to buy that first house? Is it easier to feed your family than it was four or eight years ago, or is it tougher? So, when you ask yourself that question, if the answer is no, it's much harder to feed my family. It's much harder to secure my home and all the rest of it. Then, what is another 10 or 20 years going to bring? If you can articulate that, then I guess that makes you a futurist.
 
 Indeed, Sean in Toronto, Canada says, "Cremation will be mandatory." It's going to be because of the future zombie threat, not cemetery overcrowd. And you know, it's interesting, Sean, that you would Fast Blast that to me. I just finished watching yet another zombie movie last night, and I can't recall the name of it. But it was like the Night of the Living Dead, and I've noticed there have been more and more of those movies lately, and I guess they're particularly cool because nobody can say much to you about mindless violence when you're killing the already dead. Nobody minds killing the already dead, and of course you have to make it a headshot because. And I was wondering about that. What difference does it make if you're a zombie? What difference does it make whether you're shot in the head or not? But it seems to be the only way you can kill a zombie in the movies, anyway, is a direct headshot. And maybe one of you will think of the name of this movie. It had this machine in it, whose chief job was to protect this enclave of rich people. But the zombies, of course, broke through all the barriers, and for the most part, until the very end, ate the rich people. Anyway, I've noticed that mindless violence in zombie movies is perfectly all right. It doesn't matter. You can see people munching on other people. You can see endless number of people shot and mowed down by machine guns because they're already dead. Killing the already dead seems to be an okay thing to do.
 

@@ -62,16 +62,22 @@ Whitley, say hi. Okay, Whitley's actually. Whitley, say hi to Peter.
 Yeah, hi, Peter.
 
 [00:07:53] Peter Davenport:  
-Good evening, Whitley.
+Good evening, Whitley. How are you?
 
 [00:07:54] Whitley Strieber:  
-How are you? Good to be on with you again.
+Good to be on with you again.
 
 [00:07:55] Peter Davenport:  
-Good. Yes, this is a. It's déjà vu.
+Good to- Yes, this is a. It's déjà vu.
 
 [00:07:57] Art Bell:  
-Yeah, well, it's very exciting. Last Friday night, and I think you've got some remarkable things to tell us again tonight.
+Yeah, well, it was very exciting-
+
+[00:07:58] Peter Davenport:  
+And I'm delighted-
+
+[00:07:58] Art Bell:  
+Last Friday night, and I think you've got some remarkable things to tell us again tonight.
 
 [00:08:02] Peter Davenport:  
 Well, it's gotten even more interesting, and I'm absolutely delighted to be back this soon because a lot of water has crossed the dam since our first report from up here on Friday night. And a lot of emails.
@@ -943,8 +949,20 @@ No.
 [01:26:23] Jamie Eagers:  
 Sounded silly on the tape.
 
-[01:26:23] Marla Hendricks:  
-Yeah, and that's what I started to say. That's what the kicker is. A month later, a month after that, I always video my children's athletic activities. While basketball was coming up, and I hadn't watched the volleyball tape from state, and so I thought, well, gosh, I better you know get to the end of that volleyball so that I can start the basketball. And I hooked it up to my big screen TV and started playing it, and this rainbow cloud appeared on my videotape.
+[01:26:24] Marla Hendricks:  
+Yeah.
+
+[01:26:24] Jamie Eagers:  
+Uh-uh.
+
+[01:26:25] Marla Hendricks:  
+Well, and that's the thing.
+
+[01:26:25] Art Bell:  
+Now, now-
+
+[01:26:26] Marla Hendricks:  
+That's what I started to say. That's what the kicker is. A month later, a month after that, I always video my children's athletic activities. While basketball was coming up, and I hadn't watched the volleyball tape from state, and so I thought, well, gosh, I better you know get to the end of that volleyball so that I can start the basketball. And I hooked it up to my big screen TV and started playing it, and this rainbow cloud appeared on my videotape.
 
 [01:26:56] Art Bell:  
 Oh my! So in other words, you videotaped during the missing time.
@@ -1460,7 +1478,13 @@ Right.
 His name is Dr. Kenneth Ring.
 
 [02:05:59] Art Bell:  
-Oh yes. I know the name.
+Oh yes.
+
+[02:06:00] Dr. Roger Leir:  
+Yes.
+
+[02:06:00] Art Bell:  
+I know the name.
 
 [02:06:01] Dr. Roger Leir:  
 Yes.

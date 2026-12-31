@@ -164,19 +164,31 @@ All right. Well, Linda, I want to thank you and remind you that it's almost 15 w
 Well, I promise when I get back I will get something to you. I promise that.
 
 [00:37:55] Art Bell:  
-In case she didn't tell you down there at Nexus, there is a photograph of Linda Moulton Howe as Miss Idaho. Something you might want to get and demand down there. Somebody's blushing. And that's right. And publish in Nexus.
+In case she didn't tell you down there at Nexus, there is a photograph of Linda Howe as Miss Idaho. Something you might want to get and demand down there.
 
-[00:38:12] Stanton Friedman:  
+[00:38:06] Duncan Roads:  
+Somebody's blushing.
+
+[00:38:07] Art Bell:  
+And that's right. And publish in Nexus.
+
+[00:38:12] Duncan Roads:  
 Sounds like cover material.
 
 [00:38:15] Art Bell:  
-Thank you both.
+That's right. All right, thank you both.
 
-[00:38:17] Linda Moulton Howe:  
+[00:38:17] Duncan Roads:  
 Thank you.
 
+[00:38:17] Art Bell:  
+And
+
+[00:38:18] Linda Moulton Howe:  
+Thanks.
+
 [00:38:18] Art Bell:  
-And good afternoon or evening to you, whatever it is.
+Good afternoon or evening to you, whatever it is.
 
 [00:38:21] Linda Moulton Howe:  
 It's noon here, and I know it's night there where you are and where Stan is. And my best to you both.
@@ -284,7 +296,13 @@ I talked to the major's son here on the air. I interviewed him extensively, and 
 Like nothing he has ever seen before or since.
 
 [00:54:31] Art Bell:  
-He said he put his fingers across them and could feel the raised or indented. I forget what he said. Embossed, embossed. Yeah, that's right. And so there's all of that still firsthand, alive testimony, and it just seems indisputable. Do what? Do you expect any further? Is it going to be another 50 years, or is there going to be some final release of information? What's the best hope that somebody else or more people come forward?
+He said he put his fingers across them and could feel the raised or indented. I forget what he said.
+
+[00:54:38] Stanton Friedman:  
+Yeah, embossed in some way or another.
+
+[00:54:39] Art Bell:  
+Embossed. Yeah, that's right. And so there's all of that still firsthand, alive testimony, and it just seems indisputable. Do what? Do you expect any further? Is it going to be another 50 years, or is there going to be some final release of information? What's the best hope that somebody else or more people come forward?
 
 [00:55:02] Stanton Friedman:  
 Well, there's several best hopes. One of them is certainly that somebody who has a piece of wreckage. There's the story of a pilot named Pappy Henderson who was at the base, who was an outstanding pilot during World War Two, and who in 1981, after reading an article in a tabloid about crash sites, the first book Bill Moore and I did the research, Charles Berlitz wrote the book, came out in 1980, and that led to tabloid stories and so forth. And when Pappy saw that, and he's called Pappy, his hair turned white during the war, which is not surprising, even though he was fairly young. Happened to a lot of people. Anyway, he was an outstanding pilot. He flew all the VIPs and all the equipment out to Kwajalein for the nuclear test operation Crossroads in 1946. I've seen the paperwork on this. Anyway, Pappy in 1981 told his wife that he had always wanted to tell her, but it was classified. But now it was in the newspapers, so it must not be that he flew some of that wreckage to Wright Field, and he was aware of the bodies. Well, I had his wife Sappho Henderson on the Unsolved Mysteries program in 1989. I'd located her and they used her. After the program had turned out, Pappy also told an old-time friend, at least 15 years, a dentist about this back in '78. On his honor as a former naval officer, not to talk about it. And much more interestingly, in 1979, he'd actually handed him a piece of the wreckage to the back. Unfortunately, now if Pappy had a piece, and you remember the proclivity of World War II veterans, GI's picked up whatever they could.
@@ -530,7 +548,13 @@ Well, electromagnetic fields, and it is possible that you make it continuously, 
 Well, obviously matter-antimatter would have application as an incredible energy source, you know, peaceful use. But do you have any doubt at all? And because we both know there's billions into these black projects, and you know damn well they're working on this, that they would develop this for peaceful use, or whether the first application that they would seek with their billions would be a matter-antimatter bomb.
 
 [01:19:15] Stanton Friedman:  
-Well, my own feeling is we got so many H bombs already. Is it worth doing? In other words, now on the other hand, for a propulsion system, for a weapons delivery system. Yes, yes. Then that gets rather exciting because you don't take a lot of fuel, and it doesn't take a lot of mass, and maybe you can get from here to there in no time flat. I can see where weapons delivery is really the crucial problem because we have defenses, we have radar, we have special radar, we have missiles to attack the missiles, you know that kind of thing. So if you could have a super special weapons delivery system, there's no question in my mind that you'd go for that. A lot more quickly than the bomb itself. Our bombs are good enough. Getting them to where we want them to go is getting more difficult as the radar better, you know, and we have had a constant tension between action and reaction, between weapon and defense, and sometimes one wins, sometimes the other wins. One of the objections I had to the Roswell initiative, where demanding the government release not just about Roswell all its information, but about all aspects of ufology, is that what if we have developed a new means of detecting something in the atmosphere? Two years ago, should that be released? I don't think so. So it may be that we're in the middle of matter-antimatter and a whole bunch of other things you can think about.
+Well, my own feeling is we got so many H bombs already. Is it worth doing? In other words, now on the other hand, for a propulsion system, for a weapons delivery system.
+
+[01:19:32] Art Bell:  
+Yes, yes.
+
+[01:19:34] Stanton Friedman:  
+Then that gets rather exciting because you don't take a lot of fuel, and it doesn't take a lot of mass, and maybe you can get from here to there in no time flat. I can see where weapons delivery is really the crucial problem because we have defenses, we have radar, we have special radar, we have missiles to attack the missiles, you know that kind of thing. So if you could have a super special weapons delivery system, there's no question in my mind that you'd go for that. A lot more quickly than the bomb itself. Our bombs are good enough. Getting them to where we want them to go is getting more difficult as the radar better, you know, and we have had a constant tension between action and reaction, between weapon and defense, and sometimes one wins, sometimes the other wins. One of the objections I had to the Roswell initiative, where demanding the government release not just about Roswell all its information, but about all aspects of ufology, is that what if we have developed a new means of detecting something in the atmosphere? Two years ago, should that be released? I don't think so. So it may be that we're in the middle of matter-antimatter and a whole bunch of other things you can think about.
 
 [01:20:55] Art Bell:  
 All right, I'm going to think of one right now. Have you seen the STS-48 video?
@@ -539,13 +563,13 @@ All right, I'm going to think of one right now. Have you seen the STS-48 video?
 I've seen a quick look at it, and I'm mystified, like everybody else is mystified. And as you know, one of the key questions is how far away is the stuff, and are we testing some kind of an anti Star Wars, if you will, system to cover a whole bunch of?
 
 [01:21:20] Art Bell:  
-Sure, look that way.
+Sure looked that way.
 
 [01:21:21] Stanton Friedman:  
 Yeah, it does.
 
-[01:21:21] Art Bell:  
-And I must tell you that Richard C. Hoagland came to visit me within the last week, and Stanton, he brought with him STS-50 video that I think nobody's seen. And I must tell you, the STS-50 video makes the 48 video look like kindergarten stuff. So I will have that to show you as well.
+[01:21:22] Art Bell:  
+And I must tell you that Richard Hoagland came to visit me within the last week, and Stanton, he brought with him STS-50 video that I think nobody's seen. And I must tell you, the STS-50 video makes the 48 video look like kindergarten stuff. So I will have that to show you as well.
 
 [01:21:45] Stanton Friedman:  
 Okay. I think we got to go out west.
@@ -641,10 +665,16 @@ Oh yes.
 And so I think that something is happening. Now I'm not going to link it with the millennium is not significant in the Jewish calendar. It isn't the millennium in the Chinese calendar. It isn't the millennium. You know, 2,000 years, okay, but that's not what it is in all these other calendars. But certainly there are periods in even just the last 1,000 years know the number of sunspots, which do affect weather down here, had changed drastically over a short period of time. Something may well be going on, and we don't fully understand it. Partly because if it's an unusual event, meaning maybe it happens only every 100 years, let's say, or 500 years, you haven't been around a long time to have anything to compare it to. You know, we don't have a history of measurements that can say, hey, when this happens, then this happens.
 
 [01:30:31] Art Bell:  
-That's fair. We don't know. All right,
+That's fair.
+
+[01:30:31] Stanton Friedman:  
+We don't know.
+
+[01:30:32] Art Bell:  
+Mm-hmm. All right.
 
 [01:30:33] Stanton Friedman:  
-I'm concerned.
+So I'm concerned.
 
 [01:30:34] Art Bell:  
 All right, one more item, and then to the phones we go. This is sort of an impertinent, impertinent question, but I see its value. So brace yourself. All right. Both Linda Moulton Howe and Stanton Friedman have at various times been funded by the Bigelow Group.
@@ -752,7 +782,13 @@ You sure did. Hi, Stanton.
 Hi, Fritz.
 
 [01:38:47] Caller 1 (Fritz):  
-Stanton, you're a researcher that is highly respected worldwide. Of course, that means everybody knows that you are. Means a lot. But even Stanton, you has to leap yet over a few hurdles. And believe I get, yes, Stan, honestly, and whenever I get a chance to talk to you like this radio program, of course the Billy Meier contact case comes up, and you a scientific defense shotguns me usually, or you make comments about it negative. Now I told you on numerous occasions that the Billy Meier case is not over yet, and that's recorded, and that the Pleiadian contact case phase two will sooner or later emerge. Well, phase two is now in full swing. That's known as the Miami contact case. Now, Stan, are you a scientist enough to face that?
+Stanton, you're a researcher that is highly respected worldwide. Of course, that means everybody knows that you are. Means a lot. But even Stanton, you has to leap yet over a few hurdles. And whenever I get-
+
+[01:39:00] Stanton Friedman:  
+Only a few?
+
+[01:39:01] Caller 1 (Fritz):  
+Yes, Stan, honestly, and whenever I get a chance to talk to you like this radio program, of course the Billy Meier contact case comes up, and you a scientific defense shotguns me usually, or you make comments about it negative. Now I told you on numerous occasions that the Billy Meier case is not over yet, and that's recorded, and that the Pleiadian contact case phase two will sooner or later emerge. Well, phase two is now in full swing. That's known as the Miami contact case. Now, Stan, are you a scientist enough to face that?
 
 [01:39:39] Art Bell:  
 Oh well, I'll jump in here and let I'll let you answer that, but I think the Miami contact case has a hell of a lot less credibility going for it in the interviews I've done and what I've been able to think about regarding what I've heard than the Billy Meier case did. But Stanton, what's your view?
@@ -845,16 +881,19 @@ All right, back to the phones, east of the Rockies. You're on the air with Stant
 I'm in New York.
 
 [01:47:36] Art Bell:  
-In New York.
+In New York. All right.
 
-[01:47:37] Caller 2:  
-All right. Hi, Stanton.
+[01:47:37] Stanton Friedman:  
+Ah!
+
+[01:47:40] Caller 2:  
+Hi, Stanton.
 
 [01:47:41] Stanton Friedman:  
-Hi. How you doing?
+Hi.
 
-[01:47:42] Caller 2:  
-I have a question.
+[01:47:41] Caller 2:  
+How you doing? I have a question.
 
 [01:47:43] Stanton Friedman:  
 Sure.

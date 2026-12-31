@@ -206,7 +206,13 @@ One would think, or is it possible? I mean, is it possible that a demon can grab
 Yeah, so it does. They would have to lose the purpose that God had for them in their life, and so it is something that seemed to be a good that has taken hold of them, and the more it takes hold of them, and the more it keeps them away from doing what God wants them to do, and so all of a sudden their life turns to be meaningless, and they kind of get into despair, and there's nowhere else to turn, and then there's a hatred of themselves, and you know that turns to hatred toward others, and so it is the very process a demon, a devil uses to get us into a hell, you know, away from God so much that all of a sudden there doesn't seem to be anything else out there except what he suggests. Now, but yeah, the person has to be brought to that point before they would do something like that.
 
 [00:35:58] Art Bell:  
-So that's a process you're describing. It's not instant. It's a process.
+So that's a process-
+
+[00:35:59] Michael Maginot:  
+Well, you never-
+
+[00:36:00] Art Bell:  
+You're describing. It's not instant. It's a process.
 
 [00:36:02] Michael Maginot:  
 No, it's a long yeah. So that just didn't happen overnight. It's not like, you know, we get to be tempted. Oh, we'll go to the school and take our gun and shoot everyone.
@@ -719,7 +725,13 @@ Oh yes.
 She made a huge sign of the cross on both blinds. Now there was only one vertical thing, but the horizontal portion of that cross wasn't showing. And so I felt it, you know, and it was oily, you know. So and she said at times, yeah, even though that was done like six weeks before, you know, she said it dry. You know, she put it on for you know one time, and then and that was the only time. But at times, you know, it would dry up. But at other times, it would kind of, you know, liquefy.
 
 [01:31:04] Art Bell:  
-That's yeah.
+That's-
+
+[01:31:04] Michael Maginot:  
+Um.
+
+[01:31:05] Art Bell:  
+Yeah.
 
 [01:31:05] Michael Maginot:  
 So
@@ -854,16 +866,22 @@ And as it turned out, once I took care of Latoya, it also cleared from the child
 I see. So through the boyfriend to Latoya to the children during this exorcism, that you-
 
 [01:42:13] Michael Maginot:  
-No, actually, I never did the boyfriend. The boyfriend.
+Well, no, actually, I never did the boyfriend. The boyfriend-
 
 [01:42:15] Art Bell:  
-No, I understand. But I'm tracing
+Oh, no, I understand. But I'm tracing-
+
+[01:42:18] Michael Maginot:  
+Oh, well-
+
+[01:42:19] Art Bell:  
+How-
 
 [01:42:19] Michael Maginot:  
 Oh, tracing. Okay.
 
-[01:42:19] Art Bell:  
-How this happened. You did the detective work. So from the boyfriend to Latoya and then on to the children is the way it was working. Once you got it out of Latoya, did you meet anything during this exorcism? Can you describe it in any way, or are you prohibited from doing that?
+[01:42:20] Art Bell:  
+Yeah, how this happened. You did the detective work. So from the boyfriend to Latoya and then on to the children is the way it was working. Once you got it out of Latoya, did you meet anything during this exorcism? Can you describe it in any way, or are you prohibited from doing that?
 
 [01:42:44] Michael Maginot:  
 Some things I'm prohibited, but the first exorcist. First of all, what the exorcists from Indy and Chicago recommended is that I do a minor exorcism first, which is basically the rite without the bishop's permission. And if that works, great. If not, then you have to do get the bishop's permission. So it's always good to try it once.
@@ -1082,7 +1100,7 @@ Yeah, so the children were still experiencing, you know, these things in their w
 Even there,
 
 [02:02:23] Michael Maginot:  
-We knew the and she didn't manifest those, and so we decided to go to the Latin exorcism and the old rite. Let's just try that, and so when we did that one,
+So we knew the- And she didn't manifest those, and so we decided to go to the Latin exorcism and the old rite. Let's just try that, and so when we did that one,
 
 [02:02:40] Art Bell:  
 This was on the child. This was, excuse me, on the child or children?
@@ -1360,7 +1378,7 @@ Yes.
 I want to thank you for being on the program. It has been incredible to hear this story unwind. Just absolutely incredible. Thank you.
 
 [02:27:07] Michael Maginot:  
-You're welcome, Sure, Art. Thank you.
+Yeah. You're welcome. Sure, Art. Thank you.
 
 [02:27:09] Art Bell:  
 Good night, Father. Wow. You just heard a story of possession and exorcism-the real thing. Okay. That one got to me. Tomorrow we will do open lines of some description. I don't know what it's going to be. I'll pray on it. Good night, everybody.

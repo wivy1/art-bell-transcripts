@@ -1529,13 +1529,13 @@ I agree that it would be a little different. The analogy is not exact. But now l
 Well, I'm not going to. I'm not going to even try to justify. I'm just going to tell you about supply and demand.
 
 [01:56:37] Ronald Munson:  
-The mistake I believe would be that we would have someone who would be basically a human being who would not be treated as a human being, and it doesn't really matter that the person would be happy being that. I mean, some people are quite happy because they are ignorant of possibilities, and we can exploit those possibilities. But we consider it wrong to take advantage of ignorance. So too, I think it would be wrong to create subhumans, even if they were happy in their work and they were completely devoted to us, because we would have done what was not necessary. We, instead of guaranteeing them an equal life, a life equal to ours, we would have created them in a way in which they were definitely not equal.
+The mistake I believe would be that we would have someone who would be basically a human being who would not be treated as a human being, and it doesn't really matter that the person would be happy being that. I mean, some people are quite happy because they are ignorant of possibilities, and we can exploit those possibilities. But we consider it wrong to take advantage of ignorance. So too, I think it would be wrong to create subhumans, even if they were happy in their work and they were completely devoted to us, because we would have done what was not necessary. We, instead of guaranteeing them an equal life, a life equal to ours, we would have created them in a way in which they were definitely not equal to us.
 
 [01:57:29] Art Bell:  
-Not equal, you bet.
+Not equal, you bet. Not equal.
 
-[01:57:30] Ronald Munson:  
-Not equal, absolutely. And that, I think, is where the mistake lies. It's not treating human beings as if having inherent worth.
+[01:57:31] Ronald Munson:  
+Absolutely. And that, I think, is where the mistake lies. It's not treating human beings as if having inherent worth.
 
 [01:57:39] Art Bell:  
 I'm not exactly sure that it's the same argument as taking somebody who is inherently equal, given the opportunity, and not allowing them to be equal by law or social pressure or whatever. That's one argument. But another is actually having a creature that is not equal. Period. Truly, scientifically verifiably not equal. They're little different arguments.

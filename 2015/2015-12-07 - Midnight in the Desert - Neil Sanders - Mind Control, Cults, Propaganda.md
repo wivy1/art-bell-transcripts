@@ -406,10 +406,22 @@ It was a little on the nose. It seemed a bit obvious to me. It seemed like a sli
 Yeah, just a bit. I saw it that way.
 
 [00:38:03] Neil Sanders:  
-It's one of those things, really, isn't it? Because regard, I mean, this is what it's all about. This is what this fear is about. This is, in my view, I think to a degree, this is what the proliferation and the constant advertising Of ISIS is. I mean, you know, that they've committed despicable acts. There's nothing that's going to take.
+It's one of those things, really, isn't it? Because regard, I mean, this is what it's all about. This is what this fear is about. This is, in my view, I think to a degree, this is what the proliferation and the constant advertising Of ISIS is. I mean, you know, that they've committed despicable acts.
+
+[00:38:22] Art Bell:  
+Well-
+
+[00:38:22] Neil Sanders:  
+There's nothing that's going to take away from that.
 
 [00:38:24] Art Bell:  
-Here, here's what I want to ask about Neil. Their propaganda mainly consists of pretty horrible things. I mean, showing people getting their heads cut off, burning pilots alive, shooting people in the back of the head as they're lined up kneeling on the ground. That's a lot of their propaganda, Neil. And I'm wondering how that translates in people's brains to oh boy, I want a piece that.
+Okay. Here, here's what I want to ask about, Neil.
+
+[00:38:27] Neil Sanders:  
+Mm.
+
+[00:38:27] Art Bell:  
+Their propaganda mainly consists of pretty horrible things. I mean, showing people getting their heads cut off, burning pilots alive, shooting people in the back of the head as they're lined up kneeling on the ground. That's a lot of their propaganda, Neil. And I'm wondering how that translates in people's brains to oh boy, I want a piece that.
 
 [00:38:52] Neil Sanders:  
 I know. Well, I mean, it's very, very strange, isn't it? But
@@ -625,7 +637,13 @@ Wipe their mind?
 Grievous do you want to get? I mean, in what sense are you going to change these people's ideology?
 
 [00:58:51] Art Bell:  
-In the same sense, in the same sense, Neil, that they're getting convinced to kill. There's got to be a way to convince them that killing is not as a good solution. Lead to anything productive.
+In the same sense, in the same sense, Neil, that they're getting convinced to kill.
+
+[00:58:56] Neil Sanders:  
+Mm-hmm.
+
+[00:58:56] Art Bell:  
+There's got to be a way to convince them that killing is not as a good solution. Lead to anything productive.
 
 [00:59:03] Neil Sanders:  
 Well, first you'd have to understand their ideology and what they want to achieve from it. Again, this is the thing. You can't just say you couldn't go up to these people and say what you're doing is wrong. Stop it, because they don't think it's wrong.
@@ -657,11 +675,11 @@ This, but this is the problem. Again, that's the point because people have so ve
 [01:01:12] Art Bell:  
 Well, now you're working on it a little bit here,
 
-[01:01:15] Neil Sanders:  
+[01:01:13] Neil Sanders:  
 There's a certain amount of Wahhabist religion attached to it as well.
 
 [01:01:16] Art Bell:  
-Right. Okay. So now you're working on it at least a little bit. That's what I wanted to hear. Where mind control can be used from that side to take an ideology that is quite calm and quite peaceful, and pick from it individuals and radicalise them,
+Right. Right. Okay. So now you're working on it at least a little bit. That's what I wanted to hear. Where mind control can be used from that side to take an ideology that is quite calm and quite peaceful, and pick from it individuals and radicalise them,
 
 [01:01:34] Neil Sanders:  
 Yeah.
@@ -685,7 +703,13 @@ Do you think this is out in left field that there is any subliminal messages goi
 No, not really, because I don't think there's any need to do that. Because again, it's based on more sort of tried and tested methods of disaffected people being sold an ideology, being sold a way out of their dismal lives, for want of a better expression. So I don't think there's any need for subliminals. Interestingly, Harvard has proved that subliminals do work, mostly if they're negative. There was an experiment where people were told to complete a computer program, and unbeknownst to them, subliminal words were flashed up. Some were positive, like joyous, happy, handsome. Some were negative, like decrepit, old, diseased, that sort of thing. And it was discovered that if you flashed up the negative subliminals, the people found it incredibly difficult to actually get motivated and complete their task.
 
 [01:03:33] Art Bell:  
-As yes, as I listen to you, I detect. I don't want to say a sympathy for ISIS. I think what I want to say is
+Huh. As-
+
+[01:03:36] Neil Sanders:  
+Strange, eh?
+
+[01:03:37] Art Bell:  
+Yes, as I listen to you, I detect. I don't want to say a sympathy for ISIS. I think what I want to say is
 
 [01:03:50] Neil Sanders:  
 No, no, no, not at all. I have an understanding of-
@@ -1315,10 +1339,22 @@ Right? Right. And one other last thing that I want to bring up that I think is v
 Ran better, ran better when it was the mob.
 
 [02:00:24] Caller 3 (Mark):  
-Yeah, well, but when you go see a show like that, or you go see gymnastics, you know, everybody wins. And I think that George Carlin had a routine in the '70s when they were starting to amp up football, and football is very divisive. And he was talking about the difference between baseball. You go home when you score, and it's like gridiron, and all this. I think in some ways it's been proven that the NFL is used as a means, a fertile ground to market war. There's no question about the military. What the military?
+Yeah, well, but when you go see a show like that, or you go see gymnastics, you know, everybody wins. And I think that George Carlin had a routine in the '70s when they were starting to amp up football, and football is very divisive. And he was talking about the difference between baseball. You go home when you score, and it's like gridiron, and all this. I think in some ways it's been proven that the NFL is used as a means, a fertile ground to market war. There's no question about that.
+
+[02:00:59] Art Bell:  
+What? What? What?
+
+[02:01:00] Caller 3 (Mark):  
+The military-
+
+[02:01:01] Art Bell:  
+What?
+
+[02:01:02] Caller 3 (Mark):  
+The military pays-
 
 [02:01:02] Art Bell:  
-The NFL is used to market war.
+The NFL is used to market war?
 
 [02:01:07] Caller 3 (Mark):  
 Yeah,
@@ -1338,8 +1374,8 @@ I see that.
 [02:01:26] Art Bell:  
 Baseball games do the same thing. Baseball games, you know, we have the national anthem there too. That's overt.
 
-[02:01:33] Caller 3 (Mark):  
-One thing. Okay, the last thing I'm going to say about this is that basically, when you are when you're addicted to something, especially like excitement, especially like a football game or intense competition or even gladiators, probably in the past.
+[02:01:32] Caller 3 (Mark):  
+But the- one thing. Okay, the last thing I'm going to say about this is that basically, when you are when you're addicted to something, especially like excitement, especially like a football game or intense competition or even gladiators, probably in the past.
 
 [02:01:48] Art Bell:  
 Yes.
@@ -1493,7 +1529,7 @@ Anyways, you know this experiment you have hiring a forum poster on an Art Bell 
 Boy, I disagree completely. And my producer did a great job. I think she's utterly superior. I think, in fact, I'll go beyond that. I think we've had better shows in this incarnation of the show, a large degree of it due to the production staff, Heather, than we've had in any show I've done in any year past. How about that?
 
 [02:14:54] Caller 5:  
-Okay. Okay, I'll take that. I just want to know. I just mean. I really just trying to understand the difference between because to me, mind control is a very specific and exists a very specific.
+Okay. Okay, I'll take that. I just want to know. I just mean. I really just trying to understand the difference between because to me, mind control is a very specific, and it exists, a very specific, unique thing.
 
 [02:15:06] Art Bell:  
 Oh no, it's not very specific. Unless you're talking about, you know, the people got fed LSD and programs of that sort. Mind control is not very specific at all. In fact, it's how would you put it, Neil? It's actually

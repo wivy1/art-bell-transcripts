@@ -974,13 +974,13 @@ Yeah, R Y S K I N from Northwestern. He's a professor of chemistry. He knows the
 And you know him, right?
 
 [01:49:33] Peter Ward:  
-I've never spoken with him.
+I've never spoken with- I've emailed with him
 
-[01:49:34] Art Bell:  
+[01:49:35] Art Bell:  
 Oh.
 
-[01:49:34] Peter Ward:  
-I've emailed with him many times, but I've never -
+[01:49:35] Peter Ward:  
+Many times, but I've never pers-
 
 [01:49:36] Art Bell:  
 I was hoping I could enlist you.
@@ -1262,10 +1262,22 @@ But I just heard the caller earlier about the biofuels. I actually am good frien
 Yeah, bad, bad, bad.
 
 [02:16:51] Caller 15 (Morgan):  
-Methane and sugar they go methane way. That's not the bio way. Bio is through different kinds of renewable energy that's less polluting than any petroleum. I guess the figure in the newspapers and even off-roading diesel trucks. So you know, do you think your car is going to be slow? You can have an off-road diesel truck that'll kick ass. They actually say it lubricates better than regular diesel, and is 78% less pollutant. Also, the fact that the Earth needs 70%-the top scientists in the world are saying this. Earth needs 70% of what we are right now to keep our CO2 gases at this level. We need to quit by 70%. The number one pollutant factor is motor vehicles. I've heard.
+Methane and sugar they go methane way. That's not the bio way. Bio is through different kinds of renewable energy that's less polluting than any petroleum. I guess the figure in the newspapers and even off-roading diesel trucks. So you know, do you think your car is going to be slow? You can have an off-road diesel truck that'll kick ass. They actually say it lubricates better than regular diesel, and is 78% less pollutant. Also, the fact that the Earth needs 70%-the top scientists in the world are saying this. Earth needs 70% of what we are right now to keep our CO2 gases at this level. We need to quit by 70%.
+
+[02:17:44] Art Bell:  
+Okay.
+
+[02:17:44] Caller 15 (Morgan):  
+The number one pollutant factor is motor vehicles, I've heard.
 
 [02:17:49] Art Bell:  
-Okay, let's let the - Morgan, hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
+Okay, let's let the -
+
+[02:17:49] Caller 15 (Morgan):  
+If we all switch to biodiesel right away-
+
+[02:17:51] Art Bell:  
+Morgan, hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
 
 [02:17:56] Peter Ward:  
 Well, there's certainly an awful lot of motor vehicles putting a tremendous amount of pollutants in, but don't forget that an awful lot of energy comes from coal-fired plants as well. And we in the United States are thought to be the are called the Saudi Arabia of coal. As oil gets more expensive, once again we start looking back at coal plants, and these are tremendously hard on the environment. It's funny; I just got an email in that said, "Ask me who did I vote for in the last presidential elections." That's all.
@@ -1301,7 +1313,7 @@ Hi, this is Ratman from Hoagie Land.
 Ratman, there's an interesting name. Okay, Ratman.
 
 [02:21:07] Caller 16 (Ratman):  
-Mr. Ward and Mr. Bell.
+Mr. Ward and Mr. Bell. All of what-
 
 [02:21:09] Art Bell:  
 That's Professor Ward.
@@ -1456,11 +1468,14 @@ And I'm really interested in what Peter has to say. I have a question and a requ
 [02:36:57] Peter Ward:  
 Yeah, great question. We're calculating now how much would it take to kill things off, and in two weeks, actually, the first bits of equipment are showing up at my lab. We're going to start trying to grow seedlings in various amounts of lower oxygen, higher CO2, and hydrogen sulfide, and find out exactly. We're going to test these ideas. That's what science does, and maybe it's all wet. The lethal limit of hydrogen sulfide is 200 parts per million. It's a hideous death for humans. It happens in West Texas quite a bit in areas where petroleum is being taken out of the earth, and especially natural gas, there can be hydrogen sulfide releases. And there's four stages of hydrogen sulfide death. We were at a scientific conference and had to see pictures of these. You don't want to go there; it's pretty nasty, awful stuff. So, you do what you can. Great question.
 
+[02:37:51] Caller 23 (Carlton):  
+Thank you. And Art-
+
 [02:37:51] Art Bell:  
 Okay, caller, we're almost out of time here. So, go ahead.
 
 [02:37:53] Caller 23 (Carlton):  
-The cry for help. I need. I'm blind and I can't get your podcast because I'm having trouble with the program that you all offer to download. I can't open it in my Windows. Is there anybody I can talk to? I'm not very good with emails. I need to speak to people.
+The cry for help. I mean, I'm blind and I can't get your podcast because I'm having trouble with the program that you all offer to download. I can't open it in my Windows. Is there anybody I can talk to? I'm not very good with emails. I need to speak to people.
 
 [02:38:15] Art Bell:  
 Yeah, I understand. I'm not sure about that one. Perhaps somebody at the network can help you out. That's - you're in a tough position to be sure. Professor, we're just about out of time. So, is there sort of any final, I don't know, final word you'd like to leave us with?

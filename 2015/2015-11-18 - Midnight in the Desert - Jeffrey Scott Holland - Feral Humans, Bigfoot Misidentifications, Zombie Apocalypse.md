@@ -86,10 +86,16 @@ Right.
 All right. When we originally did the interview, there had been a movie that had recently come out about an actual feral girl. Remember the name of that?
 
 [00:11:28] Jeffrey Scott Holland:  
-I don't. And was that about Kamala the Wolf Girl?
+I don't. And was that about Kamala the Wolf Girl, or-
 
 [00:11:31] Art Bell:  
-No, no, no. I'm going to find it. I'm going to find it. I've got to know. But there was, in fact, I think in real life, an actual feral woman discovered, and they had to teach her to talk.
+No, no.
+
+[00:11:33] Jeffrey Scott Holland:  
+No.
+
+[00:11:33] Art Bell:  
+No. I'm going to find it. I'm going to find it. I've got to know. But there was, in fact, I think in real life, an actual feral woman discovered, and they had to teach her to talk.
 
 [00:11:53] Jeffrey Scott Holland:  
 Right. That sounds like Kamala the Wolf Girl, which is what they called her. But there's multiple.
@@ -1153,15 +1159,15 @@ What he's saying is it's plausible.
 Weaponized rabies. You know, in this day and age, it's hard to say something like this could not happen. I hate to even begin to think to believe that it really could happen, but apparently the answer is it could. All right, let's go to the phones, Las Vegas, Nevada. Hello, you're on the air with Jeffrey.
 
 [01:24:34] Caller 7 (David):  
-Oh, hi. This is David, the economist, and hey, nice to talk to you again, Art. The thing I was struck with most about this is there's a lot worse things coming down the pipe when it comes to
+Oh, hi. This is David, the economist, and hey, nice to talk to you again, Art. The thing I was struck with most about this is there's a lot worse things coming down the pike when it comes to-
 
 [01:24:48] Art Bell:  
 Than zombies?
 
 [01:24:50] Caller 7 (David):  
-Yes.
+Yes. Uh-huh.
 
-[01:24:51] Art Bell:  
+[01:24:52] Art Bell:  
 Like what?
 
 [01:24:53] Caller 7 (David):  
@@ -1693,7 +1699,13 @@ So you're saying that our own government is creating zombies with microwaves.
 Yeah, because they want to test it. Because when you got a million people getting out of hand, they need some way to control everybody. So what they're doing is see all these things are spraying up in the sky. These chemtrail things. Well, that's getting into your body. And when they flip the switch with these microwaves, when everything goes to hell, they can.
 
 [01:43:50] Art Bell:  
-Okay, so now let me get this straight. You're saying that it's a combination of what's coming from the chemtrails, and then that's setting you up for the microwave switch, and then you essentially become a zombie.
+Okay, so now let me get this straight. You're saying that it's a combination of what's coming from the chemtrails, and then-
+
+[01:43:57] Caller 12:  
+Right.
+
+[01:43:58] Art Bell:  
+That's setting you up for the microwave switch, and then you essentially become a zombie.
 
 [01:44:04] Caller 12:  
 Well, you can become a zombie. They could stay depending on the signal that they send you through these microwaves through your little iPhones there and your Android phones and these Wi-Fi things are sticking on them smart meters.
@@ -1755,8 +1767,8 @@ It's a- it's what they did in Uganda when they went over there and they sent all
 [01:45:44] Art Bell:  
 Crimson Mist. I've got to write that down.
 
-[01:45:48] Caller 12:  
-Mist. You gotta watch out for them shapeshifters, Art. I'm telling you, man. We don't like peanut butter.
+[01:45:47] Caller 12:  
+Crimson Mist. And you gotta watch out for them shapeshifters, Art. I'm telling you, man. We don't like peanut butter.
 
 [01:45:57] Art Bell:  
 Goodbye. Ah. Ah, let's. Well, we can still move here.

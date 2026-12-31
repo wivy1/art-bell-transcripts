@@ -194,7 +194,13 @@ Did any of your superior officers talk with any of you privately, off the record
 Well, we were all sure that because the commander also witnessed it, we're sure that it was something we had never seen, and it was a craft of some type or an object of some type that was being self-propelled. But no, nobody ever asked about it. Nobody ever mentioned it, and the word was that that was that, and that was the end of the story.
 
 [00:17:03] Linda Moulton Howe (recording):  
-Meaning that it was just, quote-unquote, "space debris."
+Meaning that it was just,
+
+[00:17:06] Sergio Arellano (recording):  
+Space debris.
+
+[00:17:06] Linda Moulton Howe (recording):  
+Quote-unquote, "space debris."
 
 [00:17:08] Sergio Arellano (recording):  
 Yes, that it was space debris, and that's the end of the story. And after that, nobody really mentioned it because, you know, being in the military, you keep on harping on something, then, you know, all of a sudden doors start closing on you.
@@ -203,7 +209,7 @@ Yes, that it was space debris, and that's the end of the story. And after that, 
 Well, you knew, all of you- and that's a lot of guys, that was at least 1,500, 1,600 right there at Mannheim- that this was some kind of a cover-up, right?
 
 [00:17:33] Sergio Arellano (recording):  
-Well, we knew exactly that was it, and we talked about it all that night because everybody sort of hangs around. There's only one bowling alley, one NCO club there, one PX, one commissary. So, you know, everybody was talking about it, and you know how silly that was by saying that it was basically when in fact we all saw it.
+Well, we knew exactly that was it, and we talked about it all that night because everybody sort of hangs around. There's only one bowling alley, one NCO club there, one PX, one commissary. So, you know, everybody was talking about it, and you know how silly that was by saying that it was space debris when in fact we all saw it.
 
 [00:17:56] Linda Moulton Howe:  
 Sergio Arellano hopes that someone else stationed at Mannheim, Germany, in the spring of 1986, will hear this broadcast, look at his drawing at `earthfiles.com` in the Real X-Files section and come forward to add their recollections of this very strange helmet-shaped craft and those white, whatever they were, lights that went in and out. And if so, please contact me, Linda Moulton Howe, H-O-W-E, at my email EarthFiles at `earthfiles.com` or fax 215-491-9842. Again, EarthFiles at `earthfiles.com` or fax 215-491-9842. And Art, there may have been a couple of thousand people in Mannheim who saw it that day. But as he just explained, if the military stands in front of you and says, "You didn't see it," then that's what they lived with for a long time. And Sergio said, "I've been out for a long time," and he said, "You live with these things." And I wanted you to know.
@@ -359,7 +365,13 @@ Comes up to him, sticks a mic in his face, and says, "Doctor, how do you feel?"
 Uh-huh.
 
 [00:29:00] Richard C. Hoagland:  
-"Fine." "Well, what are your plans?" Well, I- because they've done this whole big build-up, you know, between Atlanta and Chile, that the doctor's going to get on- you know, he's going to rest, and he's going to get on a commercial flight and go to the hospital and have this terrible thing taken care of. And Tuchman says, "What are you going to do?" He says, "I don't know. Got no plans." And then the guy says, "But how do you feel? You've just come from Antarctica." He says, "I don't even want to talk about it now." And he walked away. He blows Gary Tuchman off. He doesn't use the opportunity on global television to thank the people, all the hundreds, if not thousands, of people who contributed their part to making his rescue in the middle of the Arctic night successful. Well, there's a risk, life and limb.
+"Fine." "Well, what are your plans?" Well, I- because they've done this whole big build-up, you know, between Atlanta and Chile, that the doctor's going to get on- you know, he's going to rest, and he's going to get on a commercial flight and go to the hospital and have this terrible thing taken care of. And Tuchman says, "What are you going to do?" He says, "I don't know. Got no plans." And then the guy says, "But how do you feel? You've just come from Antarctica." He says, "I don't even want to talk about it now." And he walked away. He blows Gary Tuchman off. He doesn't use the opportunity on global television to thank the people, all the hundreds, if not thousands, of people who contributed their part to making his rescue in the middle of the Arctic night successful.
+
+[00:29:40] Art Bell:  
+Well, there's a reason to think-
+
+[00:29:40] Richard C. Hoagland:  
+Who risked life and limb.
 
 [00:29:41] Art Bell:  
 Yeah, I've got a source down at the Antarctic, or a source of a source who says he didn't want to go. They had to drag his butt out of there.
@@ -557,10 +569,16 @@ Because maybe he suspects they're there now, and that's the reason. Now that's m
 Yeah, absolutely.
 
 [00:39:05] Richard C. Hoagland:  
-And he is the first high-level- I mean, this is not a- you know, he's not Kent. You know, we've got his JPL email address. He is the director of this project.
+And he is the first high-level- I mean, this is not a- you know, he's not Kent. You know, we've got his JPL email address.
+
+[00:39:13] Art Bell:  
+I hope it's not Kent.
+
+[00:39:13] Richard C. Hoagland:  
+He is the director of this project.
 
 [00:39:15] Art Bell:  
-Yeah, so you know for sure who-
+Yeah, so you know for sure who he is.
 
 [00:39:16] Richard C. Hoagland:  
 We know absolutely that Frank Carsey is in communication with us, and he has been very friendly and collegial, which is another surprising thing. I mean, you know, the JPL wisdom on us is not exactly- you know, they burn me in effigy in the halls at midnight.

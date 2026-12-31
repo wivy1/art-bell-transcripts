@@ -1236,7 +1236,19 @@ Yeah, I don't have much admiration for them, especially after what happened in B
 Well, don't forget those are a mix of people. But you know, if we have another five hours, I'll tell you the history of Chechnya. But bottom line is the Chechens were an independent country, and Russia screwed them, so they had to fight for what they could fight for.
 
 [02:08:43] Caller 9:  
-Yeah, but those poor kids that had to suffer, you know, it's horrible. But thank you much.
+Yeah, but those poor kids that had to suffer, you know.
+
+[02:08:45] Robert Young Pelton:  
+Yeah.
+
+[02:08:45] Caller 9:  
+It's horrible. But-
+
+[02:08:46] Art Bell:  
+Always.
+
+[02:08:46] Caller 9:  
+Thank you much.
 
 [02:08:47] Art Bell:  
 All right, thank you very much, caller, and take care. West of the Rockies, you're on the air with Robert Young Pelton. Hi.
@@ -1482,7 +1494,7 @@ Oh yes. Have you been to China recently?
 Never been to China. Never wanted to go.
 
 [02:31:51] Art Bell:  
-Oh, no kidding.
+Oh, rea- no kidding. All right.
 
 [02:31:53] Robert Young Pelton:  
 Well, I'm saving that for when I'm old and senile, and I can.
@@ -1551,10 +1563,10 @@ Were you ever, Robert, at a point where you could have been drawn in instead of 
 Yes, but I have to stop myself because as soon as I pick up a gun and I start joining a cause, I can no longer be of service to people because then I'm just a partisan.
 
 [02:38:41] Art Bell:  
-Indeed. All right. Listen, buddy. Thank you very, very much for being here.
+Indeed. All right. Listen, buddy. Thank you very, very much for being here. It was-
 
 [02:38:45] Robert Young Pelton:  
-It was my pleasure to finally talk to you and be on show with you.
+No, my pleasure, Art, to finally talk to you and be on show with you.
 
 [02:38:49] Art Bell:  
 Extremely educational for me, and I'm sure for many out there. You take care, and we'll do it again one day.

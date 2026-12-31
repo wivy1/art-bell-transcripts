@@ -152,7 +152,7 @@ Yeah, I mean, I was just in my car, and then all of a sudden, everything went de
 Well, security guards have always been grist for the monster mill, and I suppose aliens can snap them up with impunity as well. So I don't know what to tell you. What do you think might have happened to you during that hour?
 
 [00:23:32] Caller 4 (Eric):  
-I don't know. My supervisor came up and he looked around, never saw me, and then left again, still trying to get hold of me through my Nextel.
+I don't know. My supervisor came up and he looked around, never saw me, and then left again, still trying to get hold of me through my Nextel. And...
 
 [00:23:46] Art Bell:  
 Did you keep your job?
@@ -227,7 +227,7 @@ Yes.
 And I had a question for those Swedish scientists that stimulated part of that lady's brain. How come they didn't even consider the option of maybe she's actually seeing shadow people?
 
 [00:25:54] Art Bell:  
-Well, I don't know. The Swedish scientist is not here. He's only on paper. That was a story I read, sir.
+Well, I don't know. The Swedish scientist is not here. He's only on paper. That was a story I read, sir. I...
 
 [00:26:00] Caller 5 (Mike):  
 I do have some comments about shadow people.
@@ -236,7 +236,7 @@ I do have some comments about shadow people.
 Yes.
 
 [00:26:03] Caller 5 (Mike):  
-I've been bothered by them all my life, and you guys have put the name to them. But I just knew them as the powers that run in lights. And lately, I've found out that they exist. They're inorganic beings who feed off our emotions, and you know this is what everybody, why they're close to people. They're actually like huge lumps, very heavy. You know, Carlos Castaneda mentions them in his books.
+I've been bothered by them all my life, and you guys have put the name to them. But I just knew them as the powers that run men's lives. And lately, I've found out that they exist. They're inorganic beings who feed off our emotions, and you know this is what everybody, why they're close to people. They're actually like huge lumps, very heavy. You know, Carlos Castaneda mentions them in his books.
 
 [00:26:36] Art Bell:  
 Are you sure it's not the TPJ part of your brain over there on the left part of you know left side?
@@ -1197,7 +1197,13 @@ Hello.
 Yes. A quick question: If it's possible to opt out of this earthly plane, then it should also be possible to opt out of the whole being. You know, to escape the cycle of births and deaths completely and gain just pure oblivion, which you're calling the big sad void, if that's what you want,
 
 [02:31:35] Jon Klimo:  
-I question whether you can totally opt out of everything as you say. I think you get out of the karmic or the reincarnational wheel a cycle by reaching what's called enlightenment, or actually, you know, no longer needing to incarnate or go through this trial and error, soul slow growth learning, because you sort of arrived. But that's not going into oblivion. That's going into maybe connection to the kind of God consciousness, or having arrived and then really being a bodhisattva or a helper to others in the flesh or out of the flesh. And I think that's what we're all bound for eventually, evolutionarily. But to opt out of everything and just say I don't want reincarnation, I don't want anything. I want to choose that. That's a form. That's a form of maybe meta or ultimate suicide. That I don't want any more chances. I don't. I want. I want to opt out of everything. Everything. Everything. And I don't think you can. I don't think you can do that if you're kind of part of God in human form, in the flesh or out of the flesh, whether you have that option, because you - how c- you know, God isn't going to kill itself or part of itself or allow that to happen to its own offspring, so to speak.
+I question whether you can...
+
+[02:31:36] Art Bell:  
+Hmm.
+
+[02:31:36] Jon Klimo:  
+Totally opt out of everything as you say. I think you get out of the karmic or the reincarnational wheel a cycle by reaching what's called enlightenment, or actually, you know, no longer needing to incarnate or go through this trial and error, soul slow growth learning, because you sort of arrived. But that's not going into oblivion. That's going into maybe connection to the kind of God consciousness, or having arrived and then really being a bodhisattva or a helper to others in the flesh or out of the flesh. And I think that's what we're all bound for eventually, evolutionarily. But to opt out of everything and just say I don't want reincarnation, I don't want anything. I want to choose that. That's a form. That's a form of maybe meta or ultimate suicide. That I don't want any more chances. I don't. I want. I want to opt out of everything. Everything. Everything. And I don't think you can. I don't think you can do that if you're kind of part of God in human form, in the flesh or out of the flesh, whether you have that option, because you - how c- you know, God isn't going to kill itself or part of itself or allow that to happen to its own offspring, so to speak.
 
 [02:32:41] Caller 16:  
 Oh, thanks.

@@ -926,12 +926,15 @@ Yes, I'm Bruce from Turlock, Salinas, California. First, Art. Congratulations to
 Thank you.
 
 [02:08:57] Caller 1 (Bruce):  
-Second, he's going to have a little bit of trouble golfing in thirty foot of snow. Okay,
+Second, he's going to have a little bit of trouble golfing in thirty foot of snow. Okay, point-
 
-[02:09:06] Dale Brown:  
-Just just three weeks ago we had 2 inches of snow up here.
+[02:09:05] Dale Brown:  
+We had snow just three weeks ago. We had 2 inches of snow up here.
 
-[02:09:09] Dale Brown:  
+[02:09:10] Caller 1 (Bruce):  
+Point-
+
+[02:09:11] Dale Brown:  
 Crazy.
 
 [02:09:13] Caller 1 (Bruce):  
@@ -1064,19 +1067,31 @@ Well, I disagree with the million. with the million people first of all, but but
 Killed or injured.
 
 [02:29:19] Dale Brown:  
-Yeah, first of all, first of all, we were in conflict with Iraq. Conflict. I mean, Saddam Hussein was a sworn enemy of the United States.
+Yeah, first of all, first of all, we were in conflict with Iraq. They were-
 
-[02:29:30] Caller 4 (Will):  
-Many, many nations have bad guys as their leaders, including ours.
+[02:29:25] Caller 4 (Will):  
+In conflict?
+
+[02:29:26] Dale Brown:  
+I mean, Saddam Hussein was a sworn enemy
+
+[02:29:27] Caller 4 (Will):  
+A bad guy.
+
+[02:29:29] Dale Brown:  
+of the United States.
+
+[02:29:29] Caller 4 (Will):  
+Right. Many, many nations have bad guys as their leaders, including ours.
 
 [02:29:35] Dale Brown:  
 Yes, but but but to but after nine eleven, after the after we recognized after nine eleven, that the enemy was radical Islam, and we realized that the enemy wasn't necessarily in Iraq, but to but the enemy that we were facing was a pan-national enemy.
 
 [02:30:03] Caller 4 (Will):  
-Let's just focus on that.
+Let's just focus on nine eleven for a minute.
 
 [02:30:04] Dale Brown:  
-It was being supported by Wait a minute. Now it was an enemy being supported by nations that were.
+It was being supported by- Now wait a minute, now. It was an enemy being supported by nations that were.
 
 [02:30:12] Caller 4 (Will):  
 But not Iraq.
@@ -1088,13 +1103,43 @@ Right, right, not Iraq, but Saudi Arabia, countries that.
 Why didn't we invade Saudi Arabia then?
 
 [02:30:20] Dale Brown:  
-Well, I mean, for obvious reasons, because we were because Saudi Arabia is a major supplier of oil for the United States, and we couldn't go after them. I mean, and that's realistic. I mean, everybody has to recognize and realize that that we couldn't we we couldn't invade we couldn't we couldn't take down the government of Saudi Arabia because we get 40% of our Middle East oil from Saudi Arabia. That I mean that's the reality of the situation. I mean we couldn't we couldn't take down we couldn't take down Bahrain. We couldn't take down the United Arab Emirates, even though that they were supporting elements of Al Qaeda. I mean we were enemies with Saddam Hussein. Iraq was an enemy of the United States. They did support terrorism. They may not have been supporters of Al Qaeda, but they were supporters of terrorism. And so, that we had a no-fly zone. We had jets flying every day over two-thirds of Iraq. I mean, so there was a thorn in the side of the United States for over 10 years after the 1991 war.
+Well, I mean,
+
+[02:30:21] Caller 4 (Will):  
+That would've made sense.
+
+[02:30:21] Dale Brown:  
+for obvious reasons, because we were- because Saudi Arabia is a major supplier of oil
+
+[02:30:26] Caller 4 (Will):  
+Yeah.
+
+[02:30:26] Dale Brown:  
+for the United States,
+
+[02:30:27] Caller 4 (Will):  
+Yeah.
+
+[02:30:28] Dale Brown:  
+and we couldn't go after them. I mean, and that's realistic. I mean, everybody has to recognize and realize that that we couldn't we we couldn't invade we couldn't we couldn't take down the government of
+
+[02:30:46] Art Bell:  
+Saudi Arabia. That's right.
+
+[02:30:46] Dale Brown:  
+Saudi Arabia because we get 40% of our Middle East oil from Saudi Arabia. That I mean that's the reality of the situation. I mean we couldn't we couldn't take down we couldn't take down Bahrain. We couldn't take down the United Arab Emirates, even though that they were supporting elements of Al Qaeda. I mean we were enemies with Saddam Hussein. Iraq was an enemy of the United States. They did support terrorism. They may not have been supporters of Al Qaeda, but they were supporters of terrorism. And so, that we had a no-fly zone. We had jets flying every day over two-thirds of Iraq. I mean, so there was a thorn in the side of the United States for over 10 years after the 1991 war.
 
 [02:31:41] Art Bell:  
-And being absolutely honest, we needed a military strategic location like Iraq. We needed it,
+And being absolutely honest, we needed a military strategic location like Iraq.
+
+[02:31:47] Dale Brown:  
+Right.
+
+[02:31:47] Art Bell:  
+We needed it.
 
 [02:31:48] Dale Brown:  
-And we needed bases where we didn't have to rely on political to political problems to be able to operate. Even Saudi Arabia was a problem. I mean, as as an offshoot of Al Qaeda of its effect against to the Saudi regime, we realized that we couldn't rely on Saudi Arabia to support the United States. Even after 9/11, we couldn't rely on allies like Saudi Arabia to support the United States going after Al Qaeda because Al Qaeda was such a threat against the monarchy in Saudi Arabia. We have to have bases in the Middle East where we didn't have to worry about political problems like with Saudi Arabia. We have to have a presence in the Middle East that we didn't that we wouldn't have to worry about other external problems like that. Iraq was the perfect solution. There- so there's only one reason why we have 2,000 tanks and armored vehicles in Iraq. I mean, not just to take Baghdad, not just to bring down Saddam Hussein,
+We needed- and we needed bases where we didn't have to rely on political to political problems to be able to operate. Even Saudi Arabia was a problem. I mean, as as an offshoot of Al Qaeda of its effect against to the Saudi regime, we realized that we couldn't rely on Saudi Arabia to support the United States. Even after 9/11, we couldn't rely on allies like Saudi Arabia to support the United States going after Al Qaeda because Al Qaeda was such a threat against the monarchy in Saudi Arabia. We have to have bases in the Middle East where we didn't have to worry about political problems like with Saudi Arabia. We have to have a presence in the Middle East that we didn't that we wouldn't have to worry about other external problems like that. Iraq was the perfect solution. There- so there's only one reason why we have 2,000 tanks and armored vehicles in Iraq. I mean, not just to take Baghdad, not just to bring down Saddam Hussein,
 
 [02:33:08] Art Bell:  
 You bet.

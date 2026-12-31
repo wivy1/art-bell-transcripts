@@ -1245,7 +1245,13 @@ That's not a true statement.
 That is-
 
 [01:19:18] Art Bell:  
-It is not. Well, there were a majority who were out for a function, but there were ATF that were in that building, sir.
+It is not.
+
+[01:19:19] Caller 17 (Brett):  
+Well, I-
+
+[01:19:20] Art Bell:  
+There were a majority who were out for a function, but there were ATF that were in that building, sir.
 
 [01:19:26] Caller 17 (Brett):  
 Yeah, and they lied about where they were too, because their stories never checked out.
@@ -1620,7 +1626,13 @@ Sure.
 I heard you mentioned something about it last night.
 
 [01:32:28] Art Bell:  
-I asked Wayne Green about it, and he seemed to be generally in favor of gun control.
+I asked Wayne Green about it.
+
+[01:32:30] Caller 21 (Kim):  
+Uh-huh.
+
+[01:32:30] Art Bell:  
+And he seemed to be generally in favor of gun control.
 
 [01:32:34] Caller 21 (Kim):  
 And I guess I'm kind of just the opposite.
@@ -1677,13 +1689,19 @@ Well, and did you hear about the? It's a county. I can't remember where it is ex
 Kennesaw, in Georgia, where you have to have a gun, right?
 
 [01:34:20] Caller 21 (Kim):  
-Exactly. Yeah, and their crime rate-
+Exactly.
+
+[01:34:21] Art Bell:  
+Uh-huh.
+
+[01:34:21] Caller 21 (Kim):  
+Yeah, and their crime rate went-
 
 [01:34:23] Art Bell:  
 Way low.
 
 [01:34:24] Caller 21 (Kim):  
-Down.
+Down. So-
 
 [01:34:24] Art Bell:  
 Okay. Thank you. The rate is also way low in areas that allow, with some training, concealed permits. It's undeniable. You know, I think conversations about gun control are almost not worth having. Almost not worth having, and that's an almost because there are so many people pressing for it. So it forces the issue. But I mean, to me, it's a no-brainer. It's a no-brainer. You've got a right to have a gun to protect yourself against somebody who would use that kind of force against you. I believe very strongly in that, and the only time it's worth arguing is when you have some complete mental midget come and try to argue something else. East of the Rockies, you're on the air. Hello.
@@ -3733,7 +3751,13 @@ But they had them all out in the desk there. You know, pictures of them working.
 Pictures, yes. Well-
 
 [03:09:10] Caller 46 (Wally):  
-And they had the little antenna going out onto the roof and just a thin wire-
+And they had the little antenna going out onto the roof-
+
+[03:09:14] Art Bell:  
+That's cool.
+
+[03:09:14] Caller 46 (Wally):  
+And just a thin wire-
 
 [03:09:14] Art Bell:  
 Picking up the free power, right?
@@ -3742,7 +3766,13 @@ Picking up the free power, right?
 That's right.
 
 [03:09:17] Art Bell:  
-Cool. And I want to see it.
+Uh-huh. Cool.
+
+[03:09:18] Caller 46 (Wally):  
+And-
+
+[03:09:18] Art Bell:  
+I want to see it.
 
 [03:09:19] Caller 46 (Wally):  
 Yeah. Well, I sent you that with the picture.

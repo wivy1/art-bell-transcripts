@@ -316,7 +316,7 @@ Well, let's finish that and then let's not forget to come back to it because I r
 Okay. All right. Well, where I was at was that the interesting part, and I totally understand why people question the notebook. Some of the stuff that Jim's talked about. I mean, it didn't come out. The notebook itself. The first time I heard of it was I think right around 2000. That would have been the 20-year anniversary, and he did a Sci Fi piece with Bryant Gumbel, and the notebook came out. The glyphs came out. Okay, then 10 years after that, when we were getting ready to do the 30th anniversary, the code showed up. But here's something that you can't discredit. Okay, in 1986, a remote view was done by Lyn Buchanan, and Ed Dames was the facilitator of it. Okay, and there was other there was follow-up remote views done afterwards too. What he, the report that was released by the CIA, when I say CIA was declassified in a bunch of documents, but this was found within these documents. A lot of what he talks about in that remote view in 1986, way before Penniston talked about any of this, or even some of the stuff that I talked about hadn't come out. I hadn't gone public yet either. He confirms it in the remote view. Now, how is that possible? He actually-
 
 [00:33:11] Art Bell:  
-When you say confirms it, what kind of detail?
+When you say confirmed it, what kind of detail?
 
 [00:33:14] John Burroughs:  
 What he remember he actually saw an object or a craft. He actually could go around it. He saw the glyphs, the raised things. He touched the glyphs. There was appeared to be some kind of like communications that would happen between the glyphs and him. The actual object itself, how it felt, the smoothness. What Penniston describes after you know years later, smooth, black, and everything else. Now this was a remote view that was done, you know, by Lyn Buchanan way before any of this stuff was on the public domain.
@@ -622,7 +622,13 @@ Well, no, she didn't report to McCain. I'll tell you how McCain found out about 
 Yes,
 
 [00:51:54] John Burroughs:  
-And there were no medical records to support my issue either. Okay, McCain's office goes nuts on this. They go, we've got more than enough evidence to show you he was in. They went as far as going to AFRC on this. AFRC told them I wasn't in. We got an email from them saying I couldn't have been in. I wasn't in. Well, I actually got around this by going to retirements because I was retired, and I talked to a girl on the phone and I said, well, I'm calling to confirm I'm not retired. When I explained the whole thing to her, she got into my files and got some stuff out that got back to McCain's office, and finally, finally, after almost two months of going back and forth, they grudgingly then changed my DD Form 214 back to the fact that I joined the service.
+And there were no medical records to support my issue either. Okay, McCain's office goes nuts on this. They go, we've got more than enough evidence to show you he was in.
+
+[00:52:06] Art Bell:  
+Right.
+
+[00:52:06] John Burroughs:  
+They went as far as going to AFRPC on this. AFRPC told them I wasn't in. We got an email from them saying I couldn't have been in. I wasn't in. Well, I actually got around this by going to retirements because I was retired, and I talked to a girl on the phone and I said, well, I'm calling to confirm I'm not retired. When I explained the whole thing to her, she got into my files and got some stuff out that got back to McCain's office, and finally, finally, after almost two months of going back and forth, they grudgingly then changed my DD Form 214 back to the fact that I joined the service.
 
 [00:52:40] Art Bell:  
 Good Lord, with or without an explanation?
@@ -1071,7 +1077,13 @@ I would, I honestly couldn't give you an answer on that. What I believe the blac
 All right, Lewis on Skype. You're on the air with my guest, right?
 
 [01:31:33] Caller 2 (Lewis):  
-Airman Burroughs. Thank you, Mister Bell. If I can, I'll ask two questions. I think I'm going to just focus on a current rumor that I've heard, and I want to either quash it so that it doesn't grow, or say what you will. On a show on Dark Matter Radio Network, another guest claimed that Sergeant Penniston made a deal to get his medical records, and in turn, he would shut up. Does that sound plausible to you?
+Airman Burroughs. Thank you, Mister Bell.
+
+[01:31:35] Art Bell:  
+Mm-hmm.
+
+[01:31:35] Caller 2 (Lewis):  
+If I can, I'll ask two questions. I think I'm going to just focus on a current rumor that I've heard, and I want to either quash it so that it doesn't grow, or say what you will. On a show on Dark Matter Radio Network, another guest claimed that Sergeant Penniston made a deal to get his medical records, and in turn, he would shut up. Does that sound plausible to you?
 
 [01:32:01] John Burroughs:  
 Well, that I can tell you. That's- I'm glad you brought that up. Okay.

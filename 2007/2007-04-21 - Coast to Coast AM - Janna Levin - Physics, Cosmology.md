@@ -70,7 +70,7 @@ Yeah, my name is Paul, 710 KEEL, Shreveport, Louisiana. The absolute top conspir
 Are you sure you know how they think at all?
 
 [00:17:11] Caller 3 (Paul):  
-Well, I've been trying to you know, do research and trying to really understand how they think, and I'm totally convinced it's like they justify what they do. They want to bring us utopia, you see, and they would argue that governments cannot bring us utopia, that only elite men can, because governments all they want to do is get reelected, and the masses can't do anything. So they feel it's like Moonraker, you know, it's like they feel like they have to bring utopia that no one can do it except them. So that's how they justify taxing the people, and that's where your tax money goes. By the way, it's not the government.
+Well, I've been trying to you know, do research and trying to really understand how they think, and I'm totally convinced it's like they justify what they do. They want to bring us utopia, you see, and they would argue that governments cannot bring us utopia, that only elite men can, because governments all they want to do is get reelected, and the masses can't do anything. So they feel it's like Moonraker, you know, it's like they feel like they have to bring utopia that no one can do it except them. So that's how they justify taxing the people, and that's where your tax money goes. By the way, it's not the government. It's the-
 
 [00:17:56] Art Bell:  
 Closest thing we have, the closest thing we have to utopia in the world right now is well, where are you, sir?
@@ -277,10 +277,10 @@ Well, I haven't spoken to him since the show. What about it?
 Well, like anything from Bugs or any new developments there.
 
 [00:35:15] Art Bell:  
-I have had no requests to put them together, and I've been kind of holding my breath, wondering if Todd Standing would want to be in touch with Bugs. But so far,
+I have had no requests to put them together, and I've been kind of holding my breath, wondering if Todd Standing would want to be in touch with Bugs. But so far, uh-uh.
 
 [00:35:26] Caller 10 (Steve):  
-Huh. Okay, and his videos are not available. Is that right?
+Okay, and his videos are not available. Is that right?
 
 [00:35:30] Art Bell:  
 Ah, you're talking about Todd.
@@ -379,7 +379,13 @@ Well, I, you know, to some degree, Seth has his own agenda. In other words, he r
 No, we don't. And it seems to me like the new acronym, I think, for SETI would be simulated extraterrestrial investigation.
 
 [00:39:12] Art Bell:  
-Huh? Because simulated, huh?
+Huh?
+
+[00:39:13] Caller 12:  
+Because-
+
+[00:39:13] Art Bell:  
+Simulated, huh?
 
 [00:39:14] Caller 12:  
 If you think about it,
@@ -892,10 +898,10 @@ Well, though I can understand if you decided, for whatever reason, that there wa
 Yeah. Well, by materialistic in that sense, I don't mean valuing material goods. Because Turing had-
 
 [01:47:09] Art Bell:  
-Yeah.
+No, no.
 
 [01:47:10] Janna Levin:  
-But as a materialist, yeah, I understand the sense in which you mean it. But just to clarify, Turing was a very stoic person. He didn't value possessions. He was very kind and very moral and sort of honest, forthright person. But yes, I think that if you don't turn to things out of nature, you're more able to make discoveries about nature. I guess that's all I'm saying. I mean, I don't project on people what they should or should not believe about what's beyond nature. But if I did that, if I came to a mystery and said, "Oh, look, this is beyond nature," I wouldn't be a scientist because I wouldn't be able to make discoveries. If Einstein came up and said, "Oh, the apple falling from a tree, that spooky action at a distance," but maybe that's just beyond nature. We would have none of our discoveries, and we would continue every time we came to a gap in our knowledge and give up, throw our arms up. But that's not how the history of science has progressed. And I find it so exciting to always, when you come to that great mystery and that great void, to believe that it can be understood through nature and to make that progress and to thereby feel connected to the cosmos as a whole by making these discoveries.
+Yeah, but as a materialist, yeah, I understand the sense in which you mean it. But just to clarify, Turing was a very stoic person. He didn't value possessions. He was very kind and very moral and sort of honest, forthright person. But yes, I think that if you don't turn to things out of nature, you're more able to make discoveries about nature. I guess that's all I'm saying. I mean, I don't project on people what they should or should not believe about what's beyond nature. But if I did that, if I came to a mystery and said, "Oh, look, this is beyond nature," I wouldn't be a scientist because I wouldn't be able to make discoveries. If Einstein came up and said, "Oh, the apple falling from a tree, that spooky action at a distance," but maybe that's just beyond nature. We would have none of our discoveries, and we would continue every time we came to a gap in our knowledge and give up, throw our arms up. But that's not how the history of science has progressed. And I find it so exciting to always, when you come to that great mystery and that great void, to believe that it can be understood through nature and to make that progress and to thereby feel connected to the cosmos as a whole by making these discoveries.
 
 [01:48:26] Art Bell:  
 If you, doctor, came toward the end of your life and somebody had indeed stumbled into artificial intelligence, or perhaps not, but had come up with a solution, for example, to take the essence of what you are, everything in your brain, and download it to a machine that would allow you to continue your mental existence. Would you? Would you do that to ensure your continuation?
@@ -943,22 +949,22 @@ It was I turned 17 that summer, and two months later, I went to college. So I wa
 That's absolutely amazing.
 
 [01:52:37] Janna Levin:  
-Yeah, and yeah, I just went to college. It was crazy. It was very exciting. And so instead of becoming like a totally unmanageable teenager in my parents' home, I instead felt very grateful for this opportunity. And I was living in New York. It was very fun and very exciting. So I had a lot of outlets, and I felt really, really kind of privileged.
+Yeah, and yeah, I just went to college. It was crazy. It was very exciting. And so instead of becoming like a totally unmanageable teenager in my parents' home, I instead felt very grateful for this opportunity. And I was living in New York. It was very fun and very exciting. So I had a lot of outlets, and I felt really, really kind of privileged to have that chance.
 
 [01:53:01] Art Bell:  
 Were you not happy in high school? Were you bored?
 
 [01:53:06] Janna Levin:  
-You know, it's it'd be kind of you know I could say oh it was all beneath me. It wasn't even so much like that. Nothing like that. It was just that I guess we were moving a lot and we'd switch schools and I guess there was nothing that was really that urgent for me to finish at the time in high school. I mean I it's not as though I'd taken all the classes. I had no physics and no math when I started college. I had never taken physics and I thought physicists built bombs and I thought physicists memorized equations and I had a very negative impression of what science was all about, which to me now is just hilarious looking back. You know, karmically I was somehow destined because of that bad attitude to become a physicist and I was interested in philosophy and I was going to come and be interested in art and philosophy. And I
+You know, it's it'd be kind of you know I could say oh it was all beneath me. It wasn't even so much like that. Nothing like that. It was just that I guess we were moving a lot and we'd switch schools and I guess there was nothing that was really that urgent for me to finish at the time in high school. I mean I it's not as though I'd taken all the classes. I had no physics and no math when I started college. I had never taken physics and I thought physicists built bombs and I thought physicists memorized equations and I had a very negative impression of what science was all about, which to me now is just hilarious looking back. You know, karmically I was somehow destined because of that bad attitude to become a physicist and I was interested in philosophy and I was going to come and be interested in art and philosophy. And I was so-
 
 [01:53:52] Art Bell:  
 Well, what in the world? What in the world sent you in this direction?
 
 [01:53:55] Janna Levin:  
-Yeah,
+Yeah, it was really-
 
 [01:53:56] Art Bell:  
-It must have been a moment.
+There must have been a moment.
 
 [01:53:57] Janna Levin:  
 It was nearly halfway through college before I realized that I wanted to do this, it was like a complete shift. But I was studying philosophy, and I felt that while the questions were deep and important and interesting, that there was so much argumentation that I didn't know who to believe, and I didn't like this idea that I had to believe somebody. And I noticed that when people talked about science, when they talked about what Albert Einstein did, when they talked about quantum theory, that it wasn't open for argument anymore. You could sit down and do the calculation yourself, and you could prove for yourself what they had proved for themselves. So it wasn't a matter of taking someone's word for it anymore. And I thought that was incredibly powerful and incredibly exciting that I could ask deep philosophical, meaningful questions, but I could actually answer them with these unambiguous tools and get real answers-answers that I could believe in, and that I could change my opinion on the basis of observations-and all of this was very exciting to me. And so I made this very radical shift into astronomy and physics.
@@ -982,10 +988,10 @@ Perhaps we can, if we want to be around long enough to answer some of the questi
 Yeah, as I said, he was really diagnosed with paranoid schizophrenia. I mean, he didn't have hallucinations, purple elephants, or anything like that. He, you know, sensed kind of logical. I'm not sure if I would call them hallucinations exactly, but paranoid fantasies. You know, they were they weren't totally outrageous, but they weren't true either. And he was a severe hypochondriac, and used to keep incredible detailed diaries about his bodily functions, and was always terrified something was going to happen to him. And that the coal in his apartment, when he lived in Europe, was poisoning him, which actually it might have been. But and then later, when he lived here in this country, he also had very strange behavior, wearing layers and layers of clothes in the heat and the cold. You know, but in the heat, and he fell prey to these delusions that the government was trying to poison his food. And his wife, who was eight years his senior, used to really nurse him back to health over and over again, and spoon feed him food. He was several times in his life dangerously emaciated, but when she fell ill, there was really nobody to help him. And when she became incapacitated physically, he really spiraled out of control, and he died of self-starvation.
 
 [02:00:14] Art Bell:  
-Right, tragic. And
+Right, tragic. And Turing-
 
 [02:00:15] Janna Levin:  
-And Turing unbelievable story. This is also why, even though the book that I wrote is fiction, I stick very close to fact because the most incredible and strange elements in this story are true, and you can't make that stuff up.
+It's an unbelievable story. This is also why, even though the book that I wrote is fiction, I stick very close to fact because the most incredible and strange elements in this story are true, and you can't make that stuff up.
 
 [02:00:29] Art Bell:  
 And Turing and the poison apple.
@@ -1166,7 +1172,13 @@ Well, Einstein did believe in the Big Bang theory because by the Big Bang theory
 But therein lies. I go back to the start of my argument when you referenced the people who won the Nobel Prize. The Nobel Prize that they proved this about the Big Bang theory is based on other assumed assumptions that we have taken for granted and say, "Yep, okay." Some scientists said this. We're able to say two plus two. So yeah, everybody's going to agree with that. The scientific community is, but it still goes back to the fact that there are 12 million.
 
 [02:27:07] Janna Levin:  
-Listen, can I just interrupt you for a second? I'm not sure what you're saying, but they believe it because it's a theory. I might have a theory of electromagnetism and radiation and light, and yet it's really not about my theory. If I walk into a room and I turn on the switch, I have a measurement and experience that the room is full of light. It either is or it isn't. And so these are observations of light, of simple electromagnetic radiation. Is they're not difficult or abstract or surreal. They're really just like pointing a telescope in the sky and seeing something. It's not about my theory whether or not I'm seeing something out there. My detectors are picking up electromagnetic radiation. We are seeing things out there. We are seeing galaxies out there. We're seeing them expand, et cetera, et cetera, et cetera. So this-it's true that our theories shape how we interpret that data. But we simply are living in a bath of radiation that's very cool that matches our predictions for what the Big Bang should be leaving today to incredible accuracy. And not only that, but this radiation is exactly the same in every direction that we look, to 1 part in 100,000. It's an absolutely stunning observation. It is not like anything else we've ever seen before, and that's why the Nobel Prize keeps being doled out for this discovery because it's so incredibly impressive.
+I'm- Listen, can I just interrupt you for a second?
+
+[02:27:09] Caller 17 (Kish):  
+Okay.
+
+[02:27:09] Janna Levin:  
+I'm not sure what you're saying by 'they believe it because it's a theory.' I might have a theory of electromagnetism and radiation and light, and yet it's really not about my theory. If I walk into a room and I turn on the switch, I have a measurement and experience that the room is full of light. It either is or it isn't. And so these are observations of light, of simple electromagnetic radiation. Is they're not difficult or abstract or surreal. They're really just like pointing a telescope in the sky and seeing something. It's not about my theory whether or not I'm seeing something out there. My detectors are picking up electromagnetic radiation. We are seeing things out there. We are seeing galaxies out there. We're seeing them expand, et cetera, et cetera, et cetera. So this-it's true that our theories shape how we interpret that data. But we simply are living in a bath of radiation that's very cool that matches our predictions for what the Big Bang should be leaving today to incredible accuracy. And not only that, but this radiation is exactly the same in every direction that we look, to 1 part in 100,000. It's an absolutely stunning observation. It is not like anything else we've ever seen before, and that's why the Nobel Prize keeps being doled out for this discovery because it's so incredibly impressive.
 
 [02:28:18] Caller 17 (Kish):  
 Like I said, I had no intention of being disrespectful. It's been a fascinating show. I've loved listening to you. I agree with one caller. You have a wonderful laugh. But I think the most valuable thing that Einstein left us was the single quote where he said, "Science without religion is lame, and religion without science is blind." 100 years ago, no scientist, no scientist would have thought of advancing a theory that they that did not have biblical or theological backing. Now I'm not I'm playing devil's advocate here.
@@ -1208,7 +1220,7 @@ Here's your chance to be incredulous. Bear with me a few moments to the fantasti
 Wow.
 
 [02:32:18] Caller 18 (Tommy):  
-This is sort of like a beam that goes from here to there, like a laser beam, and they enter this field, and drift a few feet, turn it off, and they're there. No elapsed time involved between going from here to Aldabra or wherever and back. And I'd like your comments on the feasibility of that.
+This is sort of like a beam that goes from here to there, like a laser beam, and they enter this field, and drift a few feet, turn it off, and they're there. No elapsed time involved between going from here to Aldebaran or wherever and back. And I'd like your comments on the feasibility of that.
 
 [02:32:41] Janna Levin:  
 Well, Art, do you have comments on the feasibility of that?

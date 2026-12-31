@@ -76,7 +76,7 @@ If there's a problem in the market, this is on you know who's watch.
 Yeah, but it's the freshman Republicans who are restricting the monetary policy, just like Herbert Hoover did.
 
 [00:31:23] Art Bell:  
-No! Oh, please. Oh, please. Oh, oh, please. I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the
+No! Oh, please. Oh, please. Oh, oh, please. I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the air.
 
 [00:32:15] Caller 2 (Jack):  
 Yes, Jack in Charleston, South Carolina.
@@ -616,10 +616,7 @@ I just wanted to call and tell you I think your program is one of the greatest. 
 Well, if anything will keep a security guard awake all night long, it'd be something like this.
 
 [01:00:32] Caller 10 (Ray):  
-Oh, it's, it's funny.
-
-[01:00:33] Caller 10 (Ray):  
-I really enjoy your program.
+Oh, it's funny. I really enjoy your program.
 
 [01:00:36] Art Bell:  
 Well, look-
@@ -3868,7 +3865,19 @@ So then, what possible difference does it make who he picks?
 Well, that's true. Yeah, but I just kind of thought that might be something people might look at with the age of Gore, and I don't think Clinton will be around that long after if he does win.
 
 [03:09:11] Art Bell:  
-Would you vote or not vote for Clinton based on anything that that Mister Two by Four has done? No, no, of course not. Okay, well you answered your own question then. Thank you. They'll make a deal, big deal, out of it at the convention because they don't have any drama, and they've got to have some drama, so they're going to make a big deal out of that. But it's not a big deal. Vice presidents simply are not that meaningful one way or the other. And when it comes down to it, nobody, nobody votes for the vice president, and I'm not even sure how much help, or I guess you can hurt yourself. I think the rule in picking a vice president is try not to pick somebody who will hurt you. But it's very unlikely, very unlikely, they will help you.
+Would you vote or not vote for Clinton based on anything that that Mister Two by Four has done?
+
+[03:09:19] Caller 48 (Mike):  
+No.
+
+[03:09:20] Art Bell:  
+No, of course not.
+
+[03:09:20] Caller 48 (Mike):  
+No.
+
+[03:09:20] Art Bell:  
+Okay, well you answered your own question then. Thank you. They'll make a deal, big deal, out of it at the convention because they don't have any drama, and they've got to have some drama, so they're going to make a big deal out of that. But it's not a big deal. Vice presidents simply are not that meaningful one way or the other. And when it comes down to it, nobody, nobody votes for the vice president, and I'm not even sure how much help, or I guess you can hurt yourself. I think the rule in picking a vice president is try not to pick somebody who will hurt you. But it's very unlikely, very unlikely, they will help you.
 
 [03:11:30] Art Bell:  
 Wildcard line, you're on the air.
@@ -3952,13 +3961,19 @@ Well, it all depends. I mean, you understand that the smarter the person is, the
 In other words, that's your opinion, and that's fine. You can have yours. Don't tell me what mine must be.
 
 [03:13:17] Caller 49:  
-No, I'm not telling you what your opinion must be. But you also have to understand that more Intelligent human beings are able to pick up easier able to assemble patterns from other people and other observations they make.
+No, I'm not telling you what your opinion must be. But you also have to understand that more Intelligent human beings are able to pick up easier able to assemble patterns from other people and other-
+
+[03:13:29] Art Bell:  
+Well, but-
+
+[03:13:29] Caller 49:  
+And other observations they make.
 
 [03:13:31] Art Bell:  
 All right.
 
 [03:13:31] Caller 49:  
-Therefore, they can easily detect lies and truths.
+Therefore, they can easily detect lies and truths. Okay?
 
 [03:13:34] Art Bell:  
 Okay.

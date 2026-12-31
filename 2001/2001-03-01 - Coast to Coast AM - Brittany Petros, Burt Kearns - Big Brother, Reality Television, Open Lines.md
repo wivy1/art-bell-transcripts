@@ -760,7 +760,13 @@ Breaking the seal, yeah, which was a sort of a code phrase.
 Yes.
 
 [00:36:20] Art Bell:  
-Anyway, yeah. Believe me, I saw it all, Britt. What about the crisis? Now you referred to the attitudes of the houseguest to Big Brother, and you're right. And eventually, it built up that there became so much resentment against Big Brother. They thought you were being set up in a zillion different ways, and George talked you all into walking out.
+Anyway, yeah. Believe me, I saw it all, Britt.
+
+[00:36:24] Brittany Petros:  
+Oh, dear.
+
+[00:36:25] Art Bell:  
+What about the crisis? Now you referred to the attitudes of the houseguest to Big Brother, and you're right. And eventually, it built up that there became so much resentment against Big Brother. They thought you were being set up in a zillion different ways, and George talked you all into walking out.
 
 [00:36:44] Brittany Petros:  
 Yeah, I was gone by this time.
@@ -1261,7 +1267,13 @@ I worried about it when I worked for the so-called mainstream news, because, and
 What about people's privacy? Now I know that you've got to get the story, and I know there's a lot of paparazzi running around out there and getting in people's faces, and sometimes getting their nose broken for the effort. How much of that sort of thing have you seen? You know, go get the go get me a good picture, and I don't care what you've got to do, just get it.
 
 [01:12:05] Burt Kearns:  
-That was the name of the game in the heyday of reality television when there were 10 shows competing for the same story, a lot of money being thrown around to get those stories. Yes, it was no holds barred, and sometimes it did get ugly. Witnesses in criminal cases would be harassed. Witnesses in criminal cases would be paid. Going back to the William Kennedy Smith case, the star witness in the case sold her story to A Current Affair for $40,000, and her testimony proved to be worthless. Her testimony was thrown out of court, and the defendant was found not guilty.
+That was the name of the game in the heyday of reality television when there were 10 shows competing for the same story, a lot of money being thrown around to get those stories. Yes, it was no holds barred, and sometimes it did get ugly. Witnesses in criminal cases-
+
+[01:12:25] Art Bell:  
+Uh-huh.
+
+[01:12:26] Burt Kearns:  
+Would be harassed. Witnesses in criminal cases would be paid. Going back to the William Kennedy Smith case, the star witness in the case sold her story to A Current Affair for $40,000, and her testimony proved to be worthless. Her testimony was thrown out of court, and the defendant was found not guilty.
 
 [01:12:46] Art Bell:  
 Yeah.

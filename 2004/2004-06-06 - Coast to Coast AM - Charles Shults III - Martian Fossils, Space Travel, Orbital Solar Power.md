@@ -1854,7 +1854,13 @@ Pretty small.
 Pretty small, yes, and that can be very dense, and that's because you want all the energy you can in a small area for your heat exchanger on the ground. The transmission of an infrared laser beam would be used to directly heat your generator, and so that's why it would be that way. The higher density, the higher your temperature.
 
 [02:28:29] Art Bell:  
-Would something that a beam with that small a footprint, that small on the ground, be realistic in terms of control of the spacecraft? What we can do today, for example, I know we control spacecraft within windows, right?
+Would something that a beam with that small a footprint, that small on the ground, be realistic in terms of control of the spacecraft? What we can do today, for example-
+
+[02:28:43] Charles Shults III:  
+Actually, it would.
+
+[02:28:43] Art Bell:  
+I know we control spacecraft within windows, right?
 
 [02:28:47] Charles Shults III:  
 That's correct,

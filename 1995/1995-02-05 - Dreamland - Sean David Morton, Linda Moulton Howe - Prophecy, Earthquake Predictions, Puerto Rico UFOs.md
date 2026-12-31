@@ -371,7 +371,13 @@ Yes.
 At Edwards Air Force Base and at Moffett Field.
 
 [00:38:55] Art Bell:  
-Yes, but is that not to monitor ELF activity prior to an earthquake, as opposed to cause it the causative fact. Look, we're at the top of the hour, so we'll have to pick this up a next hour. Okay, Sean. All right, stay right where you are, and we will try and get lines open in this next half hour. We'll also find out how it is you cause earthquakes. We'll be right back.
+Yes, but is that not to monitor ELF activity prior to an earthquake, as opposed to cause it the causative fact. Look, we're at the top of the hour, so we'll have to pick this up next hour. Okay, Sean?
+
+[00:39:08] Sean David Morton:  
+Okay.
+
+[00:39:09] Art Bell:  
+All right, stay right where you are, and we will try and get lines open in this next half hour. We'll also find out how it is you cause earthquakes. We'll be right back.
 
 [00:39:28] Art Bell:  
 KMJ Radio 580 in Fresno, the big one in Fresno, to the Dreamland Network. Good to finally get on in Fresno. Very good to be on. We're talking with Sean David Morton, and he'll be back and talk with us more in just a moment. We'll find out how.
@@ -430,7 +436,13 @@ Quite a charge. All right, I want to get to the phones, but briefly, I've got a 
 "Dear Art, I just heard on the local news, KITV Channel 4, Honolulu, that there have been multiple sightings on Oahu of mysterious lights. Last night, between 10 and 12 midnight, no, make that 10 in the morning and 12 p.m., two bright objects were seen and videotaped by several people. These objects had lights coming from the bottom, shooting down over the water. This part did not show up on tape. Regards, Bill in Hawaii." So there's some sighting stuff going on now in Hawaii.
 
 [00:46:22] Sean David Morton:  
-All right, sorry. One of the interesting things about UFO phenomenon is that UFO phenomenon will almost always increase exponentially directly before some sort of major natural catastrophe, there does seem to be a link between not only the sightings of UFOs but also religious apparitions. In this country, the Virgin Mary; in Egypt, she's sometimes seen as Isis; in India, she's seen as Durga Mata, the Earth Mother. There, these sort of psychic phenomena and this kind of UFO activity usually always occurs in mass, anywhere between 2 years to 30 days before some sort of massive earth change, a war, or a major natural catastrophe.
+Well, one of the-
+
+[00:46:23] Art Bell:  
+All right.
+
+[00:46:24] Sean David Morton:  
+Sorry. One of the interesting things about UFO phenomenon is that UFO phenomenon will almost always increase exponentially directly before some sort of major natural catastrophe, there does seem to be a link between not only the sightings of UFOs but also religious apparitions. In this country, the Virgin Mary; in Egypt, she's sometimes seen as Isis; in India, she's seen as Durga Mata, the Earth Mother. There, these sort of psychic phenomena and this kind of UFO activity usually always occurs in mass, anywhere between 2 years to 30 days before some sort of massive earth change, a war, or a major natural catastrophe.
 
 [00:47:02] Art Bell:  
 All right, here we go on the phones. East of the Rockies, you're on the air with Sean David Morton. Hi. Hello there.
@@ -786,10 +798,7 @@ I would appreciate it. Many of my guests have talked of it, Linda. We will speak
 All right, and thanks.
 
 [01:11:08] Art Bell:  
-Thank you, Linda. Good night. That's Linda Moulton Howe, of course, and from Philadelphia. She is normally with us at the beginning of the broadcast. Now, I think it would be interesting to get a reaction.
-
-[01:11:19] Art Bell:  
-Let's go back to Sean Morton. Sean, are you there?
+Thank you, Linda. Good night. That's Linda Moulton Howe, of course, and from Philadelphia. She is normally with us at the beginning of the broadcast. Now, I think it would be interesting to get a reaction. Let's go back to Sean Morton. Sean, are you there?
 
 [01:11:21] Sean David Morton:  
 Yes, I am.

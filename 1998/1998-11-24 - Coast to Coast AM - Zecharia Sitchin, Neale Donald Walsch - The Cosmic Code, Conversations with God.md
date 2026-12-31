@@ -1246,10 +1246,10 @@ Steve, can I make a comment real fast?
 Sure.
 
 [02:32:11] Art Bell:  
-Yeah, it's going to have to be fast because we're about out of time.
+Yeah, it's going to have to be fast because we're about out of time here.
 
 [02:32:13] Neale Donald Walsch:  
-I just want to say that I hope the heck I'm not a false prophet, but I can tell you this: if all I did was renew your faith in the God of your understanding, then bless you and bless me.
+Steve, I just want to say that I hope the heck I'm not a false prophet, but I can tell you this: if all I did was renew your faith in the God of your understanding, then bless you and bless me.
 
 [02:32:22] Art Bell:  
 Neale Donald Walsch, thank you so much for being here. I wish you- I guess I don't have to wish you luck with your books. You're having great luck. What I will wish you is a nice, restful vacation in Sedona.
@@ -1406,7 +1406,7 @@ Okay.
 I know he's listening, and I wanted-
 
 [02:48:44] Art Bell:  
-All right, turn your radio off.
+All right, turn your radio off, please.
 
 [02:48:46] Caller 14 (Carrie):  
 Okay, hold on a second.
@@ -1451,7 +1451,13 @@ Yes, very.
 He's big wherever he is.
 
 [02:49:18] Caller 14 (Carrie):  
-Mm-hmm. You know how people are always telling you you need to initiate something?
+Mm-hmm.
+
+[02:49:19] Art Bell:  
+Mm-hmm.
+
+[02:49:20] Caller 14 (Carrie):  
+You know how people are always telling you you need to initiate something?
 
 [02:49:24] Art Bell:  
 Yes.

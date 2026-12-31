@@ -456,7 +456,7 @@ That's neat. Another question for you: Why do you choose to live in Pahrump, Nev
 All right, I'll take that one on the air. The desert is a very special kind of place, and you either generally love it or hate it. There are people who come back and visit from you know the northeast part of the country, the cities, and they come out here and they go, "Oh my God, look at the desolation." I look at the desert and I see the beauty. I see all of the living things that are in the desert, and it's prolific. Believe me, we have so many living things constantly skirting across the landscape. The desert is just a very special kind of place. Dry air, hot temperatures, yes, but just a very special place. Pahrump, Nevada, by the way, once again, home of Susan Meckley. Previous home, I guess, of Susan Meckley. Actually, she's now approaching Hawaii safely, I hope. But she actually is from Pahrump, Nevada. So I don't know. Love of the desert is the answer to your question. And why do I love the desert? Not sure. There are people who pay enormous amounts of money to live within a mile or two of the ocean, whichever one we're talking about, or water, one way or the other. And I wonder about these people, because of course I don't agree. I'm a desert dweller. Wildcard line, you're on the air. Good morning.
 
 [00:39:31] Caller 8:  
-Yes. Hey. Hi. Thanks for taking my call.
+Yes. Hey. Hi, Art. Thanks for taking my call.
 
 [00:39:33] Art Bell:  
 Sure.
@@ -726,7 +726,13 @@ And then I'm trying to picture what was here before that magic instant. Was ther
 Yes, that's actually part of current thinking that when you get back to the most basic form of the universe, the earliest moments, if you will, the very notion of space and the very notion of time, in fact, which even makes it hard to talk about this regime, has ceased to have meaning. It's as if we enter a realm that's spaceless and timeless, and only when this region or this realm evolves to a form that's close to what we are familiar with, do the ideas of space and time even emerge. So it's even hard to dream up language that used to describe this realm because we are so embedded in our language ideas of space and time. I mean, the notion of before, the notion of a moment-that's temporal. That has to do with time. But if these ideas are correct, we'll have to excise those ideas and find new language and new mathematics to describe the realm from which our universe emerged in the earliest moment,
 
 [01:00:06] Art Bell:  
-And even time itself, in a way other than the ability to measure it, we don't even know if it's a real thing. Yeah, is it a real thing, Professor?
+And even time itself, in a way other than the ability to measure it, we don't even know if it's a real thing.
+
+[01:00:15] Brian Greene:  
+Yeah.
+
+[01:00:15] Art Bell:  
+Is it a real thing, Professor?
 
 [01:00:17] Brian Greene:  
 Well, I think it is. I think time is real. There are people who have argued that time is just an illusion. What I think is a more appropriate description is there are features of time that we think are fundamental based on our everyday lives that are illusory. For instance, the idea that time kind of flows from one second to the next to the next. That notion of the flowing of time,
@@ -870,13 +876,25 @@ Can you describe in what way the rules vary at that level?
 The most important way in which they vary is we are used in everyday life to if you carry out an experiment, you throw a baseball through the air. If you know enough about the motion of the baseball, you can predict with absolute certainty where the baseball will land. And this is what we have thought about physics from the time of Newton. But when you go into the micro world, you learn that the laws are not like that. The best you can ever do, according to quantum physics, is predict the probability, the probability that things will turn out one way or another. It is absolutely impossible, according to quantum physics, to be able to predict with absolute certainty the outcomes of experiments in the micro world. And that is a very, very different framework, a probabilistic framework for how things are.
 
 [01:16:59] Art Bell:  
-Well, you've sort of lost me. I think when you get to the quantum world, you can't predict anything. And I'm still thinking of throwing the baseball, right?
+Well, you've sort of lost me. I think when you get to the quantum world, you can't predict anything. And I'm still thinking-
+
+[01:17:06] Brian Greene:  
+Well, you can predict-
+
+[01:17:06] Art Bell:  
+Of throwing the baseball, right?
 
 [01:17:08] Brian Greene:  
 Say it again.
 
 [01:17:09] Art Bell:  
-I'm still thinking of throwing the baseball, right? And in what different way that would happen in the quantum world,
+I'm still thinking of throwing the baseball, right?
+
+[01:17:11] Brian Greene:  
+Yeah.
+
+[01:17:11] Art Bell:  
+And in what different way that would happen in the quantum world,
 
 [01:17:15] Brian Greene:  
 Well, imagine you throw an electron instead of a baseball.
@@ -1362,10 +1380,16 @@ Oh, we absolutely are, and the way you've just set it up is really perfect. Assu
 But of course, in Star Trek, there is constant intervention. But that's a -
 
 [01:56:48] Art Bell:  
-Well, you're right, but there is the rule, even though they break it all the time. There is that rule.
+Well, you're right, but there is the rule.
+
+[01:56:51] Brian Greene:  
+Yeah.
+
+[01:56:51] Art Bell:  
+Even though they break it all the time. There is that rule. And-
 
 [01:56:55] Brian Greene:  
-And I can certainly imagine that that would be the case, and I could imagine that one day in the far future, when we do reach the stars ourselves, we probably will have some sort of guidelines and how to interact. Should we find other beings in place as well? So it's quite natural.
+Yeah, I can certainly imagine that that would be the case, and I could imagine that one day in the far future, when we do reach the stars ourselves, we probably will have some sort of guidelines and how to interact. Should we find other beings in place as well? So it's quite natural.
 
 [01:57:13] Art Bell:  
 And certainly not to tamper with civilizations that could be totally turned on their ear. I mean, if you went to a civilization and gave them atomic weapons too early, they could easily destroy themselves. I mean, all sorts of terrible things could. So one could imagine that a race thousands of years ahead of us might be observing us without direct interaction. Again, making the case for these strange things that we see flying. At any rate, I had to try. So there you are. Listen, string theory. This is yet another really, really hard thing for people to digest. String theory is the suggestion there are more than just three dimensions that we are able to observe. Many other dimensions. Maybe 11. Maybe more. Is there any way you can lay this out for us in a way that we can understand?
@@ -1440,7 +1464,7 @@ Right.
 And by 2007 or 2008, that machine should be ready. It is not going to be as powerful as the one that we were trying to build in Texas, but nevertheless, it will be more powerful than any in existence, and we hope to learn a lot from it.
 
 [02:05:22] Art Bell:  
-I worry that the United States, in so many areas of science, this being one of them, another being stem cell research and some other areas, I don't know. We've just either fallen behind because we're unwilling to spend the money, or fallen behind because of moral principles of some sort or another. And other countries seem to be racing forward, and I wonder if we're at a kind of a junction point where we're about to get past.
+I worry that the United States, in so many areas of science, this being one of them, another being stem cell research and some other areas, I don't know. We've just either fallen behind because we're unwilling to spend the money, or fallen behind because of moral principles of some sort or another. And other countries seem to be racing forward, and I wonder if we're at a kind of a junction point where we're about to get passed.
 
 [02:05:50] Brian Greene:  
 Well, I think it's a real worry because to remain part of the world conversation on these cutting-edge ideas of physics, you have to dedicate resources to it, and we have found in the last few years is that resources, rather than being added, have been subtracted, have been cut. Funding has been cut for a lot of cutting-edge research.
@@ -1542,7 +1566,13 @@ Collisions. But again, these particles have very tiny amount of mass, so in prac
 So, we're pretty sure then that there are not scattered about the galaxy masses of antimatter that could conceivably, you know, I think back to things.
 
 [02:15:38] Brian Greene:  
-It's a good question though, because conceivably there could be, but the reason why we suspect there aren't because we don't see the kinds of releases of energy that would occur if those antimatter planets, if you will, came into contact with a matter.
+Yeah, it's a good question though, because conceivably there could be.
+
+[02:15:41] Art Bell:  
+You know.
+
+[02:15:41] Brian Greene:  
+But the reason why we suspect there aren't because we don't see the kinds of releases of energy that would occur if those antimatter planets, if you will, came into contact with a matter.
 
 [02:15:51] Art Bell:  
 Well, maybe less than a planet, and more than a pebble. I was thinking, for example, of Tunguska, which was such an interesting explosion. You know, it flattened forests and all that, but didn't leave this big hole in the ground or anything. And I just got to wondering whether there could be an antimatter mass that would suddenly, you know, come in contact with our massive world, with the resulting kaboom.

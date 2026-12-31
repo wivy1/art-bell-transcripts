@@ -745,7 +745,13 @@ I know the martial artist who taught those guys. I worked with him years and yea
 Wow.
 
 [01:04:47] Loyd Auerbach:  
-Now, does that really happen? Well, according to Guy Savelli, who is the person, and other martial artists, it's real. I mean, there are people who've said that it's real, and Guy had years ago sent me photographs of what happened. He had to show these army guys that he could do this, and so he sent me pictures of the gut, unfortunately, of an opened up goat that had messed up internal structure because he apparently did that, I've also seen video footage of some army guys he taught, special forces guys he taught, who basically slap a watermelon, they crack it open, it's completely mush inside, which is the same concept. Yeah,
+Now, does that really happen? Well, according to Guy Savelli, who is the person, and other martial artists, it's real. I mean, there are people who've said that it's real, and Guy had years ago sent me photographs of what happened. He had to show these army guys that he could do this, and so he sent me pictures of the gut, unfortunately, of an opened up goat that had messed up internal structure because he apparently did that, I've also seen video footage of some army guys he taught, special forces guys he taught, who basically slap a watermelon, they crack it open, it's completely mush inside, which is-
+
+[01:05:26] Art Bell:  
+Right.
+
+[01:05:26] Loyd Auerbach:  
+The same concept. Yeah,
 
 [01:05:29] Art Bell:  
 So if you were to get a slap in the head, you'd be mush.
@@ -1672,7 +1678,13 @@ Really, really.
 Yeah. There's a wonderful medium I met and have started working with who comes over to the United States every so often for vacation from Ireland. A woman named Sandra O'Hara. She's in Dublin and she works by Skype. She's mind-blowingly good. I mean, she hasn't gone through the certification program just because she's in Ireland, but she's really, really good and very compassionate. Most of these people, you know, when you talk to most of the mediums that are certified for either organization, you would not know that these were psychics or mediums unless they happen to mention it, they're very normal, down-to-earth people, and that's very contrary to what you see on TV. These they come across as normal, average people for the most part. Now there are exceptions who are you know extraordinary personalities. Theresa Caputo, the Long Island medium, actually is certified by the Forever Family Foundation. She's a character, but then I know a lot of people from Queens who are just like her. So
 
 [02:19:10] Art Bell:  
-Yes, indeed. All right, so there are filters, there are ways, and of course, when you're grieving, I guess it's pretty tough to stop and do this kind of research before finding whoever it is you're going to find. But it sounds like an awfully good idea. All right, I've got some questions for you. For example, I have this computer where I get these questions. Can Loyd please further explain the reasoning behind why someone who does not want to get better in health, you know, not can't be healed or helped by psychoanalysis or any other method?
+Yes, indeed. All right, so there are filters, there are ways, and of course, when you're grieving, I guess it's pretty tough to stop and do this kind of research before finding whoever it is you're going to find. But it sounds like an awfully good idea. All right, I've got some questions for you. For example, I have this computer where I get these questions. Can Loyd please further explain the reasoning behind why someone who does not want to get better in health, you know, not can't be healed or helped by psychokinesis-
+
+[02:19:44] Loyd Auerbach:  
+Yeah.
+
+[02:19:45] Art Bell:  
+Or any other method?
 
 [02:19:48] Loyd Auerbach:  
 Well, you know that's a really good question, and actually, it relates partly to a number to the mind body connection, which is you know a lot of people in medicine say it doesn't really they don't really think about that that much, and yet they will prescribe a placebo, which effectively is a mind body relation medicine if you want to call it that. We have probably a greater effect on our own bodies than a healer ever could. We are we're good at making our bodies feel bad. You know, psychosomatic illnesses are illnesses caused by stress or by psychology of the person, but they are physiological changes. They're actual physical illnesses.
@@ -2119,13 +2131,25 @@ Yes. Hello, Art. I'm listening on my old black and white television tonight.
 You're wait a minute. Wait a minute.
 
 [02:51:16] Caller 7 (Kevin):  
-Remember
+Remember-
+
+[02:51:17] Art Bell:  
+How would you-
+
+[02:51:17] Caller 7 (Kevin):  
+Remember-
 
 [02:51:17] Art Bell:  
 How would you be listening to us on black and white television?
 
 [02:51:20] Caller 7 (Kevin):  
-Well, the professor suggested that our bodies are like old bad televisions. Okay. Evan was kind enough to let me ask two questions. I might slip in a third if I'm really good. First question: Are we maybe, and I say we, those of us who honor and believe in the subject matter you're talking about, professor, are we maybe shooting ourselves in the foot with phrases like paranormal and supernatural? Drop the super, drop the para.
+Well, the professor suggested that our bodies are like old bad televisions.
+
+[02:51:27] Art Bell:  
+Okay.
+
+[02:51:28] Caller 7 (Kevin):  
+Evan was kind enough to let me ask two questions. I might slip in a third if I'm really good. First question: Are we maybe, and I say we, those of us who honor and believe in the subject matter you're talking about, professor, are we maybe shooting ourselves in the foot with phrases like paranormal and supernatural? Drop the super, drop the para.
 
 [02:51:49] Loyd Auerbach:  
 Yeah,

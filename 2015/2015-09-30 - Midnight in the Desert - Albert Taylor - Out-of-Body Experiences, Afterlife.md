@@ -792,7 +792,13 @@ Yeah, but they don't. That's the thing that that we think that we go get go thro
 No,
 
 [01:06:54] Albert Taylor:  
-No one gets locked away. You may that may be part of your panoramic past life experience because you know you've heard people say my whole life flashed before me and you hear about people talking about they experience all the emotions that they've impressed on people through their lives. So you may go through that. You may see the light. You may have an encounter with a higher being and have a past. You know, but that's not the end. You still exist and you. So I was shocked when I had an encounter on to more than two occasions with my deceased aunt, which I didn't expect. I didn't know that's where they were. I had no idea, but it happened on more than one occasion, and it was profound. It wasn't just like, oh, by the way, no. It affected me emotionally because I'd never communicated with a person in that sense, in that way. You know, like now we're talking, but in that sense, you not only communicate mentally, but you feel the emotion that that person. You share emotions, so whatever I'm feeling, I can. My aunt could feel, and whatever she was feeling, I could feel, and that's the part that profoundly affected me.
+No one gets locked away. You may that may be part of your panoramic past life experience because you know you've heard people say my whole life flashed before me and you hear about people talking about they experience all the emotions that they've impressed on people through their lives. So you may go through that. You may see the light. You may have an encounter with a higher being.
+
+[01:07:16] Art Bell:  
+Really?
+
+[01:07:16] Albert Taylor:  
+May have a past. You know, but that's not the end. You still exist and you. So I was shocked when I had an encounter on to more than two occasions with my deceased aunt, which I didn't expect. I didn't know that's where they were. I had no idea, but it happened on more than one occasion, and it was profound. It wasn't just like, oh, by the way, no. It affected me emotionally because I'd never communicated with a person in that sense, in that way. You know, like now we're talking, but in that sense, you not only communicate mentally, but you feel the emotion that that person. You share emotions, so whatever I'm feeling, I can. My aunt could feel, and whatever she was feeling, I could feel, and that's the part that profoundly affected me.
 
 [01:08:09] Art Bell:  
 Holy smokes, Doctor! You're taking a leap that I've heard nobody ever take. I've never heard of it.
@@ -1216,7 +1222,13 @@ Hi, and hi, Doctor Taylor. I wanted to tell you about my out-of-body experience 
 Okay, well, I really appreciate the call, and I'm jealous.
 
 [01:45:38] Albert Taylor:  
-You know, I've heard children talk about their near-death experience, and they talk about a meeting on the other side. Relatives, a grandfather who had passed away before they were even born. So him encountering someone he knew, but he had no conscious physical memory of them, is quite common. I have had a friend who suffered a horrible asthma attack and was rushed to the hospital. And during the process, when he was being placed on the gurney, all of a sudden he realized he had taken his last breath, and the pain in his chest was so intense. And all of a sudden there was a pop, and the pain was gone. And then the next thing he knew, he was standing outside of this with this crowd of people who were looking at this guy on a gurney, and he thought to himself, "What are you doing taking care of him? You should be taking care of me." But then he said, "Beings came up behind him, and this guy is not a spiritual person, or religious by no means." And he said, "These beings came up behind him, and he said he knew them, but he couldn't think of who they were. And there was one particular one that was brilliant and wise, and seemed like a parent type of figure. And that person said, 'You can go back if you want to, but you can't stay.'" And he thought about it for a minute, and then he realized because of his child, his son, he wanted to return. And with that thought, all of a sudden he was back in his physical body, and the pain had returned. And they rushed him in to stabilize him. He called me the next day and told me this. And when I was shocked to hear this because I know this guy, I've known him since I was a kid. And he said to me, he kept saying, "But I didn't know." And I said, "Well, what didn't you know?" And he said, "I didn't know that somebody cared and they were there for me. I didn't know." It changed his life. He has never ever been the same.
+You know, I've heard children talk about their near-death experience, and they talk about a meeting on the other side. Relatives, a grandfather who had passed away before they were even born. So him encountering someone he knew, but he had no conscious physical memory of them, is quite common. I have had a friend who suffered a horrible asthma attack and was rushed to the hospital.
+
+[01:46:08] Art Bell:  
+Oh, yes.
+
+[01:46:10] Albert Taylor:  
+And during the process, when he was being placed on the gurney, all of a sudden he realized he had taken his last breath, and the pain in his chest was so intense. And all of a sudden there was a pop, and the pain was gone. And then the next thing he knew, he was standing outside of this with this crowd of people who were looking at this guy on a gurney, and he thought to himself, "What are you doing taking care of him? You should be taking care of me." But then he said, "Beings came up behind him, and this guy is not a spiritual person, or religious by no means." And he said, "These beings came up behind him, and he said he knew them, but he couldn't think of who they were. And there was one particular one that was brilliant and wise, and seemed like a parent type of figure. And that person said, 'You can go back if you want to, but you can't stay.'" And he thought about it for a minute, and then he realized because of his child, his son, he wanted to return. And with that thought, all of a sudden he was back in his physical body, and the pain had returned. And they rushed him in to stabilize him. He called me the next day and told me this. And when I was shocked to hear this because I know this guy, I've known him since I was a kid. And he said to me, he kept saying, "But I didn't know." And I said, "Well, what didn't you know?" And he said, "I didn't know that somebody cared and they were there for me. I didn't know." It changed his life. He has never ever been the same.
 
 [01:47:38] Art Bell:  
 I bet. All right, let us try Chicago. I think you're on the air.
@@ -1339,10 +1351,28 @@ All right. Well, then maybe, maybe you were like the guy thrown out of the saloo
 I had skipped across the lake like a rock.
 
 [01:57:53] Albert Taylor:  
-No, you know, the thing with any drug that's able to sedate you, alcohol or anything, there are some in its initial stages that if it relaxes you, that's one of the keys to having an experience. But in if you add more to it can go lead to the point where it becomes an inhibitor and actually keep you from achieving a conscious level.
+No, you know, the thing with any drug that's able to sedate you, alcohol or anything, there are some in its initial stages that if it relaxes you, that's one of the keys to having an experience. But in if you add more to it can go lead to the point where it becomes an inhibitor and actually keep you from achieving a conscious level. So I-
 
 [01:58:21] Art Bell:  
-So, Doctor Taylor, I'm I've got to ask you about drugs like DMT, some of these really heavy-duty drugs that cause those kinds of experiences. What do you know of anything?
+Doctor Taylor, I'm- I've got to ask you about drugs like DMT,
+
+[01:58:26] Albert Taylor:  
+Mm-hmm.
+
+[01:58:26] Art Bell:  
+Some of these really heavy-duty drugs that
+
+[01:58:29] Albert Taylor:  
+Right.
+
+[01:58:29] Art Bell:  
+Cause
+
+[01:58:30] Albert Taylor:  
+Like a-
+
+[01:58:30] Art Bell:  
+Those kinds of experiences. What do you know, if anything?
 
 [01:58:32] Albert Taylor:  
 Like ayahuasca?

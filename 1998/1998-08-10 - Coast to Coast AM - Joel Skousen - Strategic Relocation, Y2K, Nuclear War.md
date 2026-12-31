@@ -233,7 +233,13 @@ They'll never talk about Russia. Russia is benign. It's our ally. There's nothin
 But that is true. I mean that to some degree is accurate.
 
 [00:23:29] Joel Skousen:  
-Absolutely, there is some. There,
+Absolutely.
+
+[00:23:30] Art Bell:  
+There-
+
+[00:23:30] Joel Skousen:  
+There is some.
 
 [00:23:31] Art Bell:  
 There, there. Look, they haven't paid some of their soldiers in three months.
@@ -311,13 +317,13 @@ As your listeners might not understand, it takes at least 20 minutes for missile
 Well, that of course doesn't even count the Russian nuclear submarine.
 
 [00:27:30] Joel Skousen:  
-No, no, that's right. But land-based missiles were their mega punches.
+No, no, that's right. But land-based missiles, where their mega punch is.
 
 [00:27:33] Art Bell:  
-20 minutes, yeah.
+About 20 minutes, yeah.
 
 [00:27:34] Joel Skousen:  
-The mega punches in the land-based missiles there.
+The mega punch is in the land-based missiles there.
 
 [00:27:37] Art Bell:  
 Yeah.
@@ -845,16 +851,28 @@ It is. It needs to make sure that it reads up into the range of 300 plus rads pe
 If you're getting 300 rads an hour, you're a dead person real quick.
 
 [01:07:08] Joel Skousen:  
-That's right. You know, death occurs from slowly from 3 to 500, and very rapidly from 500 to 1,000, and over 1,000 just a few.
+That's right. You know, death occurs from slowly from 3 to 500, and very rapidly from 500 to 1,000, and over 1,000 it's just a matter of-
 
 [01:07:16] Art Bell:  
-Yeah, but use that per hour. I mean, if you're sitting in 300 rads for say 6 hours, or 12 hours, or 24, one day,
+Yeah, but you said per hour. I mean, if you're sitting in 300 rems for say 6 hours, or 12 hours,
+
+[01:07:23] Joel Skousen:  
+Yeah.
+
+[01:07:23] Art Bell:  
+Or 24, one day,
 
 [01:07:25] Joel Skousen:  
 You'll be dead.
 
-[01:07:25] Art Bell:  
-You'll be dead. Yeah. Period. All right. West of the Rockies, you're on the air with Joel Skousen. Hi. Hello. Going, going, gone. East of the Rockies, you're on the air with Joel Skousen. Hello. Okay, we've got somebody with a radio. Going, going, gone. Wildcard line, you're on the air with Joel Skousen. Hi.
+[01:07:26] Art Bell:  
+You'll be dead.
+
+[01:07:26] Joel Skousen:  
+Yeah.
+
+[01:07:27] Art Bell:  
+Period. All right. West of the Rockies, you're on the air with Joel Skousen. Hi. Hello. Going, going, gone. East of the Rockies, you're on the air with Joel Skousen. Hello. Okay, we've got somebody with a radio. Going, going, gone. Wildcard line, you're on the air with Joel Skousen. Hi.
 
 [01:07:47] Caller 3 (Frank):  
 Hey, Art. Pleasure to talk to you. Frank from Marietta. This whole Y2K thing really intrigues me, and what I'd like to ask the guest is, what's going to happen to our military and our intelligence community during that the first two weeks?
@@ -1765,7 +1783,7 @@ Well, certainly there have been enough UFOs visiting in mass that if they had re
 [02:10:31] Art Bell:  
 All right, it would have happened by now. In other words, all right. I'm Art Bell. This is Coast to Coast AM.
 
-[02:10:40] Ross Mitchell (recording):  
+[02:10:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:10:56] Art Bell:  
@@ -2075,7 +2093,7 @@ Well, it'd be a pleasure, Art. I think that we really need to undo this misnomer
 All right, Joel. Thank you. What can I do but say thank you very much for particularly for hanging in here, coming on short notice, and staying so long, Joel. Thank you.
 
 [02:27:22] Joel Skousen:  
-My pleasure. All right. Good night.
+My pleasure, Art. Good night.
 
-[02:27:28] Art Bell:  
+[02:27:24] Art Bell:  
 Good night. Okay. Well, it happens all the time. I do shows that scare the hell out of me, and I don't scare that easily because I do a lot of scary shows. If you would like a copy of the program tonight, another prudent move, you can get it by calling 1-800-917-4278. That's 1-800-917-4278. I want to thank you all for being here this night. We'll be back tomorrow night, same time, same station, and all of that. For now, from the high desert. Good night.

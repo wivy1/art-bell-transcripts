@@ -695,10 +695,28 @@ For example, there is this breakup. I mean, it's within the video. I can't. I ca
 It well, first of all, it rises and about the first third, and then it goes to white, the and then we don't know why that is, and then back to the gray contrail, and then it looks like it kind of edges over, and after that you can't really tell what it's doing until you see things coming down. Are you talking about it on the 747 coming down?
 
 [00:54:29] Art Bell:  
-Well, I'm talking about the whole video itself. During the video, you see, what's the right word? It almost looks like digital breakup in a little what I blocks.
+Well, I'm talking about the whole video itself. During the video, you see, what's the right word? It almost looks like digital breakup in a little- how would I-
+
+[00:54:44] William Birnes:  
+Well, what the cameraman is-
+
+[00:54:44] Art Bell:  
+Blocks.
 
 [00:54:45] William Birnes:  
-Cameraman is doing is he's trying to adjust his lens, and this is a 96 video. So what you're seeing is this depixelation. The image is breaking up as the cameraman tries to figure out what he's looking at and why this object is coming up out of the water. So it's close, it's back, it's close, it's back.
+What the cameraman is doing is he's trying to adjust his lens, and this is a 96
+
+[00:54:50] Art Bell:  
+Right.
+
+[00:54:50] William Birnes:  
+Video.
+
+[00:54:51] Art Bell:  
+Right.
+
+[00:54:51] William Birnes:  
+So what you're seeing is this depixelation. The image is breaking up as the cameraman tries to figure out what he's looking at and why this object is coming up out of the water. So it's close, it's back, it's close, it's back.
 
 [00:55:05] Art Bell:  
 Okay.
@@ -1283,7 +1301,7 @@ Yep. You know, years ago when that happened, there were people. I'm located dire
 Well, once again, sir, have you seen the video up there now?
 
 [01:27:27] Caller 5:  
-I haven't seen. I've seen the video years ago.
+I haven't seen- I've seen the video years ago that show-
 
 [01:27:30] Art Bell:  
 No, you haven't seen this video years ago.
@@ -1424,10 +1442,10 @@ So for what it's worth, we've got two people claiming they're both experts. One 
 Well, who do you trust, Art?
 
 [01:38:03] Art Bell:  
-I don't know anymore.
+I don't know anymore who I trust.
 
 [01:38:04] Caller 8:  
-Okay, I'll send you my Vita tomorrow.
+Okay, I'll tell you what. I'll send you my Vita tomorrow.
 
 [01:38:08] Art Bell:  
 Okay, well do that.
@@ -1544,10 +1562,16 @@ Yes.
 Do you think that because the government allows discussions and talk shows about conspiracies, that people are less likely to give them a second thought? Do you think people just like living in denial of certain things?
 
 [01:42:36] Art Bell:  
-What a good, what a really good question. Actually, it's yeah, that's an excellent question.
+What a good-
 
-[01:42:40] William Birnes:  
-I think that there's a psychological reason behind it, and the psychological reason is that there is a framework of reality that people share, and that framework changes from, let's just say, community to community. And things outside that framework tend to get marginalized. And so, when you talk about various conspiracies, nine eleven, JFK, UFOs, Roswell, when you talk about them, you have to figure out where in the scheme of things that conspiracy fits in terms of a frame of reference, and the frame of reference changes. So, people with respect to Flight 800 and that shootdown didn't really grok or understand the magnitude of this, because the media just turned away. Now they either turned away willfully, because of access journalism, or they turned away because they couldn't even comprehend the fact that the government could do something of this magnitude. I think it's the former and not the latter. But that's the reason that conspiracies sometimes work.
+[01:42:37] William Birnes:  
+No, I-
+
+[01:42:37] Art Bell:  
+What a really good question. Actually, it's a good question.
+
+[01:42:39] William Birnes:  
+Yeah, that's an excellent question. I think that there's a psychological reason behind it, and the psychological reason is that there is a framework of reality that people share, and that framework changes from, let's just say, community to community. And things outside that framework tend to get marginalized. And so, when you talk about various conspiracies, nine eleven, JFK, UFOs, Roswell, when you talk about them, you have to figure out where in the scheme of things that conspiracy fits in terms of a frame of reference, and the frame of reference changes. So, people with respect to Flight 800 and that shootdown didn't really grok or understand the magnitude of this, because the media just turned away. Now they either turned away willfully, because of access journalism, or they turned away because they couldn't even comprehend the fact that the government could do something of this magnitude. I think it's the former and not the latter. But that's the reason that conspiracies sometimes work.
 
 [01:43:51] Jim Sanders:  
 Let me jump in here real quick, because in 2004, I got a hold of a major work that DOD was doing in the 2004-2005 timeframe. It was a study and a paper on how to handle the internet news services that seem to be taking over from the traditional news services, and because there were literally dozens to hundreds of them, they were coming up with a program. In terms of they had to be credible, and it says they had to destroy the credibility of their opponents.

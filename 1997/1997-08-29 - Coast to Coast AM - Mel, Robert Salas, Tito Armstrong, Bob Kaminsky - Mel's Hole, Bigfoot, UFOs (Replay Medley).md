@@ -1180,8 +1180,8 @@ Mm-hmm. You know, you were talking earlier. Art was talking earlier about the he
 [00:33:14] Art Bell:  
 Well, I was speculating. You know, I saw the movie with Pat Boone about Journey to the Center of the Earth. It's supposed to get hot when you go down, right?
 
-[00:33:23] Caller 9:  
-Yeah, and also, what about the magnetism? You know, that's a factor to consider also.
+[00:33:22] Caller 9:  
+Mm-hmm. Yeah, and also, what about the magnetism? You know, that's a factor to consider also.
 
 [00:33:29] Art Bell:  
 The magnetism?
@@ -1190,10 +1190,22 @@ The magnetism?
 Yes.
 
 [00:33:31] Art Bell:  
-You're off into a territory that I can't answer. Mel, are you gonna? You're gonna contact your wife? Works for a university, a local university. Have they? I mean, did she tell them about this? And if so, what did they say?
+You're off into a territory that I can't answer. Mel, are you gonna- You're gonna contact- Your wife works for a university, huh?
+
+[00:33:38] Mel Waters:  
+Yeah. A local university.
+
+[00:33:40] Art Bell:  
+Have they- I mean, did she tell them about this? And if so, what did they say?
 
 [00:33:45] Mel Waters:  
-Well, the people she talks to, because I nag her about it occasionally, say you don't. They're telling her you don't have a hole that deep, you know.
+Well, the people she talks to, because I nag her about it occasionally, say-
+
+[00:33:49] Art Bell:  
+Sure.
+
+[00:33:49] Mel Waters:  
+You don't- They're telling her you don't have a hole that deep, you know.
 
 [00:33:52] Art Bell:  
 So, in other words, they don't believe her.
@@ -1601,7 +1613,7 @@ I'm waving at him. No radio. No radio. No radio. He don't know that.
 Well, if I were you, I'd turn it on.
 
 [01:02:56] Caller 12 (Jimmy Joe):  
-Folks are listening to Art Bell because everybody listens to Art Bell.
+I hope these folks are listening to Art Bell because everybody listens to Art Bell.
 
 [01:03:00] Art Bell:  
 Well, maybe if you're making a bad calculation because if they're not listening, you're going to be shot down.

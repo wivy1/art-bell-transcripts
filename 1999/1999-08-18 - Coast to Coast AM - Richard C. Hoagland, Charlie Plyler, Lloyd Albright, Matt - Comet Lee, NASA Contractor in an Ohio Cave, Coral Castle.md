@@ -253,7 +253,13 @@ Who's a computer expert, meaning he can get into the system.
 Yep, yep.
 
 [00:25:01] Richard C. Hoagland:  
-He goes from Florida across the Appalachians. He's a smart guy. He loads up his cabin. He tries to take his family with him, and they won't go. Now this is where I think we're getting into interesting areas of plausible deniability and cover stories.
+He goes from Florida across the Appalachians. He's a smart guy. He loads up his cabin. He tries to take his family with him...
+
+[00:25:09] Art Bell:  
+Mm-hmm.
+
+[00:25:09] Richard C. Hoagland:  
+And they won't go. Now this is where I think we're getting into interesting areas of plausible deniability and cover stories.
 
 [00:25:15] Art Bell:  
 Family wouldn't go?
@@ -1369,13 +1375,19 @@ Aha! Aha!
 It isn't exactly correct. Other influences may change it.
 
 [01:18:25] Richard C. Hoagland:  
-Huh.
+Aha.
 
 [01:18:27] Art Bell:  
 Why are you going "aha"? What does that mean, Richard?
 
 [01:18:29] Richard C. Hoagland:  
-That's just a model of a ship. I don't know whether, Charlie, you were listening earlier, but I've been thinking for months, ever since I stumbled across this stuff way back last fall when you were looking at these ultra low signals, that we're not looking at natural objects. We're looking at the engine noise, the electronic interfere, you know, the kind of ignition noise, only in the very low frequency regime of big, powerful electrogravitic engines that would be needed to move a big mass in space from one point to another without rockets. And we see NASA video of this stuff. We've got two sets of video of things that do this, and they move discontinuously. They appear to appear and then disappear, which would indicate that they can jump across a reasonable amount of space. Which would result in, if you're looking at a standing wave model, you know, resonating the ionosphere and the magnetosphere of the Earth, that you were getting a discontinuous distance change, not a natural object.
+Because that's just a model of a ship. I don't know whether, Charlie, you were listening earlier, but I've been thinking for months, ever since I stumbled across this stuff way back last fall when you were looking at these ultra low signals, that we're not looking at natural objects. We're looking at the engine noise, the electronic interfere, you know, the kind of ignition noise...
+
+[01:18:46] Art Bell:  
+Mm-hmm.
+
+[01:18:47] Richard C. Hoagland:  
+Only in the very low frequency regime of big, powerful electrogravitic engines that would be needed to move a big mass in space from one point to another without rockets. And we see NASA video of this stuff. We've got two sets of video of things that do this, and they move discontinuously. They appear to appear and then disappear, which would indicate that they can jump across a reasonable amount of space. Which would result in, if you're looking at a standing wave model, you know, resonating the ionosphere and the magnetosphere of the Earth, that you were getting a discontinuous distance change, not a natural object.
 
 [01:19:30] Art Bell:  
 I forget where are you located?

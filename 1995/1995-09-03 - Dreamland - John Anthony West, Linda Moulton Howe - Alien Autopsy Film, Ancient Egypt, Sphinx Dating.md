@@ -135,13 +135,7 @@ I know that in at Wright-Patterson Air Force had, and I have to assume it's stil
 Do you remember what he said?
 
 [00:17:06] Barry Goldwater (recording):  
-I can't repeat it.
-
-[00:17:08] Mike Murphy (recording):  
-He said,
-
-[00:17:09] Barry Goldwater (recording):  
-"Don't ever ask me that again, and don't ever talk about it to anybody. I don't want to hear you ever mention it." Now I, I can't - I won't sit here and say I believe in UFOs, but I can tell you this: there's about 2 billion planets in this universe that we know about. How many other universes are there? We don't know. Nobody can tell me that this is the only planet of 2 billion on which there are living things like people.
+I can't repeat it. He said, "Don't ever ask me that again, and don't ever talk about it to anybody. I don't want to hear you ever mention it." Now I, I can't - I won't sit here and say I believe in UFOs, but I can tell you this: there's about 2 billion planets in this universe that we know about. How many other universes are there? We don't know. Nobody can tell me that this is the only planet of 2 billion on which there are living things like people.
 
 [00:17:54] Art Bell:  
 All right, well there you've got it. In the words of Barry Goldwater, no more an urban legend. Now you know he said it. Imagine that as a response to a U.S. senator from a U.S. Air Force general. Imagine that.
@@ -317,10 +311,10 @@ Well. Yes, yes, yes. But if it contained that kind of information, John, I don't
 You know, I don't know. It depends. You see, a lot of people say this because you.
 
 [00:38:41] Unknown Speaker 1:  
-How does this stuff work?
+How does this stuff work? And it was on the leading edge of technology for that particular period of time. As a nineteen-
 
-[00:38:41] John Anthony West:  
-And it was on the leading edge of technology for that particular period of time. As a language, I mean, if you know the things the way I do, you know. I mean, it's not as though it's there in public view. For example, you can shut down the pyramid, which in fact has been done periods of time over the last few years, for months at a time, not let anybody in, and do all kinds of stuff in secret, and God knows what they'd ever find because that they could conceal. The Sphinx, not so easy. I mean, if they've got a team out there and they're going to drill holes, they're in public view of the whole wide world, including all of my pals, the camel drivers and the guards and people around. And you know, it's not a big deal to drill a hole and stick a fiber optic camera in there. No, but then to think that if they were doing anything secretly, there's a good chance that that maybe we find out. Otherwise, yeah, otherwise they might well not tell anybody.
+[00:38:49] John Anthony West:  
+I mean, if you know the Sphinx the way I do, you know. I mean, it's not as though it's there in public view. For example, you can shut down the pyramid, which in fact has been done periods of time over the last few years, for months at a time, not let anybody in, and do all kinds of stuff in secret, and God knows what they'd ever find because that they could conceal. The Sphinx, not so easy. I mean, if they've got a team out there and they're going to drill holes, they're in public view of the whole wide world, including all of my pals, the camel drivers and the guards and people around. And you know, it's not a big deal to drill a hole and stick a fiber optic camera in there. No, but then to think that if they were doing anything secretly, there's a good chance that that maybe we find out. Otherwise, yeah, otherwise they might well not tell anybody.
 
 [00:39:37] Art Bell:  
 Sure. Well, I mean, if it was information that was basically telling us we're going down the same end road that others have gone down previously, very quickly headed that way, there would be a very strong, strong force which would not want to change direction radically, but continue down the same profitable road we're on right now for those who are making the great profit. Hold on one moment, John, and I'll be back with you in just one moment. This is Dreamland.
@@ -381,7 +375,13 @@ However, from a totally other point of view, there's some very interesting work 
 Would it be your view that these talents, psychic talents, are long forgotten or now developing?
 
 [00:51:07] John Anthony West:  
-Maybe both. Certainly we don't, as a general rule, have them. But there's lots of anthropological work about the you know the older and more so-called to use the word in quotes, I wouldn't use it that way, 'primitive' - the civilizations and the societies and the tribes the aborigines and the bushmen of Africa and so on they seem to have these capacities still and I mean to them it's nothing very special they just have them we've lost them maybe we're in the process of regaining reconnecting yeah well it looks that way in other words a lot of this stuff hard to judge I mean now everybody you know, everyone you know, your local friendly neighborhood channeler is summoning up beings and the Pleiades and stuff like that. Now I'm. I mean, I don't know how to take that with a grain of salt, or how you know. I just don't know. It's not.
+Maybe both. Certainly we don't, as a general rule, have them. But there's lots of anthropological work about the you know the older and more so-called to use the word in quotes, I wouldn't use it that way, 'primitive' - the civilizations and the societies and the tribes the aborigines and the bushmen of Africa and so on they seem to have these capacities still and I mean to them it's nothing very special they just have them. We've lost them. Maybe we're in the process of-
+
+[00:51:39] Art Bell:  
+Regaining?
+
+[00:51:40] John Anthony West:  
+Of reconnecting. Yeah, well, it looks that way. In other words, a lot of this stuff hard to judge I mean now everybody you know, everyone you know, your local friendly neighborhood channeler is summoning up beings and the Pleiades and stuff like that. Now I'm. I mean, I don't know how to take that with a grain of salt, or how you know. I just don't know. It's not.
 
 [00:51:58] Art Bell:  
 I do. I'm a little iffy on channeling, John. Let-
@@ -503,7 +503,13 @@ Hard to say. And look, the more I mean, if you asked me that question 10 years a
 All right, from Mike in Seattle, please ask your guest to comment on the city of thieves. These people live near the pyramids, make a living, make a living by grave robbing and hacking statues to pieces and selling them about the world.
 
 [00:56:56] John Anthony West:  
-Ah, no, that's not the pyramid. I think the I think what you're probably talking about is the city of Thebes. If I'm, there's a little village called Gourna or Qurna, which is near the Valley of the Kings in Luxor, which is the other side of the Thebes, T-A-T-B-E-S, is the ancient Greek name for what now Luxor.
+Ah, no, that's not the pyramid. I think the I think what you're probably talking about is the city of Thebes. If I'm, there's a little village called Gourna or Qurna, which is near the Valley of the Kings in Luxor, which is the other side of the Thebes, T-H-E-B-E-S-
+
+[00:57:15] Art Bell:  
+Ah.
+
+[00:57:15] John Anthony West:  
+is the ancient Greek name for what now Luxor.
 
 And if that's what they're talking about, yes, those guys, over the course of the 20th century, had access to. They built their houses over the court over old tombs and foraging about, came up with all kinds of, they had you know secret passageways and they found old tombs that in fact, the Egyptologists hadn't discovered them. Basically, back then, Egyptology was just grave robbing. Anyway, and so they were chopping bits and things off and selling them on the antiquities market and so on. If that's what you're talking about, the city of Thebes. That's the little village of Qurna near the Valley of the Kings.
 
@@ -515,8 +521,11 @@ Now to John Anthony West. Here is a fax, John. 'Art. Some studiers of Egypt clai
 [00:59:07] John Anthony West:  
 Okay. Yes. Very familiar with the prophecies. I must say it's the sort of thing that's kind of hard to disprove because you can jiggle around the numbers and come up with all sorts of things. My gut sense of the whole business is that I cannot for the life of me imagine why the ancient Egyptians should be interested in foretelling World War One or World War Two or who wins the Super Bowl.
 
-[00:59:34] John Anthony West:  
-You know what about the Buddhists and India and China and all the rest of it? It simply doesn't seem you know what about Egyptian history? They don't seem to have the birth of Muhammad in there or the you know or the British conquest of Egypt. It just it seems to me a very Eurocentric way of looking at the pyramid to do something that I don't think the pyramid was designed to do, but as I said, I'm willing enough to be proved wrong. But by jiggling around with those passages, it really is one of those instances where you can make the numbers do anything you want, and at the same time, the numbers are very significant in the pyramid.
+[00:59:35] Art Bell:  
+Hmm.
+
+[00:59:36] John Anthony West:  
+You know, what about the Buddhists and India and China and all the rest of it? It simply doesn't seem you know what about Egyptian history? They don't seem to have the birth of Muhammad in there or the you know or the British conquest of Egypt. It just it seems to me a very Eurocentric way of looking at the pyramid to do something that I don't think the pyramid was designed to do, but as I said, I'm willing enough to be proved wrong. But by jiggling around with those passages, it really is one of those instances where you can make the numbers do anything you want, and at the same time, the numbers are very significant in the pyramid.
 
 [01:00:15] Art Bell:  
 Yes, well, that's what I was going to ask, John. What very simply, what were the pyramids designed to do?
@@ -536,7 +545,19 @@ I know myself. Well, can I just?
 Yes, you may.
 
 [01:01:41] John Anthony West:  
-I mean, you know, I lead trips to Egypt all the time. Yes, mostly my living comes out of leading trips to Egypt, and we always do a meditation session in the King's Chamber of the Great Pyramid. Yes, and there are very few people who come out of that unmoved. And I've been in there on a number of occasions with people who were deeply skeptical and didn't want to know, and they were moved too. In other words, they were not prepared. You know, lots of people go in there expecting something brilliant, and then they get something brilliant or unusual and just a self-fulfilling prophecy. If you get people in there who are determined not to experience anything, and they come out shaken and moved. Well, that's something else altogether.
+I mean, you know, I lead trips to Egypt all the time.
+
+[01:01:44] Art Bell:  
+Yes.
+
+[01:01:44] John Anthony West:  
+Mostly my living comes out of leading trips to Egypt, and we always do a meditation session in the King's Chamber of the Great Pyramid.
+
+[01:01:53] Art Bell:  
+Yes.
+
+[01:01:53] John Anthony West:  
+And there are very few people who come out of that unmoved. And I've been in there on a number of occasions with people who were deeply skeptical and didn't want to know, and they were moved too. In other words, they were not prepared. You know, lots of people go in there expecting something brilliant, and then they get something brilliant or unusual and just a self-fulfilling prophecy. If you get people in there who are determined not to experience anything, and they come out shaken and moved. Well, that's something else altogether.
 
 So, so I think that the purpose of the pyramids is when the Egyptians talk about, you know, the pharaoh. That question that came at me just before of going in a spaceship to the stars. Well, I don't think it's a spaceship so much, a physical spaceship. I really do believe that the pyramids are designed in order to give us access to these higher consciousness, spiritual states symbolized by the stars.
 
@@ -705,16 +726,19 @@ Mmm. I don't know who he's talking about there. That says one, it wasn't faced w
 Well, I just wondered if you had any information on that. I guess the assumption was that it was at one time some form of radio, for lack of a better word, radio transmitter.
 
 [01:13:38] John Anthony West:  
-Hard to say. Certainly, it was once. I mean, it had a you know perfect coating of limestone. The top of it may well have had you know gold, you know gold or silver or crystal. Some people think. Nobody knows. There's no evidence.
-
-[01:13:53] John Anthony West:  
-It's gone.
+Hard to say. Certainly, it was once. I mean, it had a you know perfect coating of limestone. The top of it may well have had you know gold, you know gold or silver or crystal. Some people think. Nobody knows. There's no evidence. It's gone.
 
 [01:13:53] Art Bell:  
 How about a broader definition as conductor of some sort of energy?
 
 [01:13:56] John Anthony West:  
-Yeah, that that you know as I said, I mean it is in my understanding, it's hard to imagine, particularly when you're inside the thing. I mean, it doesn't feel like a temple and it doesn't feel like a tomb. It feels like a an absolutely fabulous technological instrument of some sort that has a tremendous emotional impact. You see, if you go inside any of our technology, it's pretty impressive, but it doesn't move you. And you get inside the pyramid, and you feel like you're in the inside of a symphony. It's very difficult to describe, but everybody has this sense. So, yes, it's an instrument transmitter, a transducer, a condenser receiver. What a receiver! Who knows?
+Yeah, that that you know as I said, I mean it is in my understanding, it's hard to imagine, particularly when you're inside the thing. I mean, it doesn't feel like a temple and it doesn't feel like a tomb. It feels like a an absolutely fabulous technological instrument of some sort that has a tremendous emotional impact. You see, if you go inside any of our technology, it's pretty impressive, but it doesn't move you. And you get inside the pyramid, and you feel like you're in the inside of a symphony. It's very difficult to describe, but everybody has this sense. So, yes, it's an instrument. Transmitter, a transducer, a condenser-
+
+[01:14:39] Art Bell:  
+Receiver?
+
+[01:14:40] John Anthony West:  
+What, a receiver? Who knows?
 
 But it has this profound effect. And when you go into that King's Chamber or any of the other chambers and go quiet and get into a meditative state. You can't do it when there's a whole bunch of people around. It's like listening to Bach when you're in the middle of the Super Bowl. When you go in there and you really listen, you get hit with something inexplicable, and almost everybody gets hit. I think the only way you don't get hit is if you're dead inside. If you're really dead, you probably do get hit. I think that's how what they were used for. But so yes, they're instruments, whether or not they're you know in the sense of our radio transmitter or something like that. Who knows? But they certainly served some kind of incredible technological function that we don't really understand. That we're just beginning to understand.
 
@@ -770,8 +794,12 @@ Well, I'm glad you asked that question because I didn't want to inject it into t
 I understand.
 
 [01:19:07] John Anthony West:  
-However, yeah, sure, of course they're available. Best way to do it is there's an 800 number which is 800-508-0558. That's 800-508-0558, and ask for operator A, and then they know where the call comes from. Right.
+However, yeah, sure, of course they're available. Best way to do it is there's an 800 number which is 800-508-0558. That's 800-508-0558, and ask for operator A, and then they know where the call comes from.
 
+[01:19:28] Art Bell:  
+Right.
+
+[01:19:28] John Anthony West:  
 And there you can get either of my books: "The Serpent in the Sky," which is symbolist Egypt, everything that we've been talking about; The Case for Astrology, which is all of the evidence that says there really is something to it; and the video, of course, which is the thing I won the Emmy for with Charlton Heston, and this is the expanded version, which is an hour and a half, which has a lot of the much more speculative stuff that we couldn't get on network television. That has the Mars stuff with Richard Hoagland and Edgar Cayce stuff, and a lot of things that aren't that weren't on the one-hour show. And then, if you want information about my trip, say that's what you want, and they'll put you on to where you get the trip information.
 
 [01:20:09] Art Bell:  
@@ -784,10 +812,22 @@ Videotape is, I think I'm not sure. It's either $24.95 or $29.95.
 All right.
 
 [01:20:19] John Anthony West:  
-I'm not sure. One or the other. What's the buzz?
+I'm not sure.
+
+[01:20:20] Art Bell:  
+They can find out.
+
+[01:20:20] John Anthony West:  
+One or the other, plus the postage.
 
 [01:20:21] Art Bell:  
-They can find out. 1-800, 1-800-508-0558. Operator A as in alpha.
+They can find out. 1-800-
+
+[01:20:23] John Anthony West:  
+Yeah.
+
+[01:20:23] Art Bell:  
+1-800-508-0558. Operator A as in alpha.
 
 [01:20:31] John Anthony West:  
 Thank you.

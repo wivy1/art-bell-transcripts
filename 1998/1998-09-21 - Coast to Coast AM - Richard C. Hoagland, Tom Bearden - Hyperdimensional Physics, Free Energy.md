@@ -173,7 +173,7 @@ Well, here's a good analogy, Tom. Before we split the atom, we theorized, we did
 That's correct. As a matter of fact, Campbell, you know, in the old magazine today is called Analog. It was called Astounding Science Fiction then. During the war, he just checked out some physics books and he put together a little article about how to build an atomic bomb. Startled the entire Manhattan Project because he was right on, except he didn't know what the critical mass of uranium was.
 
 [00:13:45] Art Bell:  
-Well, all I'm trying to get to here is if we can forecast the splitting of an atom mathematically, then we can forecast Richard's hyperdimensional physics and what they're going to mean to us mathematically as well. And that's really what's saying, I think.
+Well, all I'm trying to get to here is if we can forecast the splitting of an atom mathematically, then we can forecast Richard's hyperdimensional physics and what they're going to mean to us mathematically as well. And that's really what you're saying, I think.
 
 [00:14:00] Tom Bearden:  
 Yes, and in particle physics particularly, you have to keep adding dimensions because you can't get all the crazy particles in that keep coming out of the experiments unless you do open up the model. You can't just stay in a fixed small number of dimensions. About the least you can get away with is about 11, and I think now it's up higher than that.
@@ -870,6 +870,9 @@ Need to define these waves.
 [00:54:58] Art Bell:  
 I interviewed the top-rank military defector from the Soviet Union, the biggest, highest-ranking defector in the history of defections from the Soviet Union, and he said there is - in fact, he named the program - that there is a program the Russians have been working on for some time now, involving waves of the kind you're talking about that produce seismic events on Earth, seismic weapons.
 
+[00:55:32] Richard C. Hoagland:  
+And weather modification.
+
 [00:55:32] Tom Bearden:  
 Oh, they've had those for years.
 
@@ -878,6 +881,9 @@ I'm sorry?
 
 [00:55:35] Tom Bearden:  
 They've had those for years.
+
+[00:55:35] Richard C. Hoagland:  
+And weather modification.
 
 [00:55:36] Art Bell:  
 Okay, you're both doubling here, one at a time, Tom.
@@ -1342,10 +1348,16 @@ I know.
 One little satellite for a couple of days.
 
 [01:19:15] Art Bell:  
-I know. I know. Oh no, you're exactly correct. But they would then have to reveal publicly. I would think. No, you're saying they wouldn't. They would just-
+I know. I know. Oh no, you're exactly correct. But they would then have to reveal publicly, I would think, or-
+
+[01:19:22] Richard C. Hoagland:  
+No, they wouldn't.
+
+[01:19:23] Art Bell:  
+No, you're saying they wouldn't. They would just do it.
 
 [01:19:24] Richard C. Hoagland:  
-What will happen is it just won't be a spectacular.
+No. What will happen is it just won't be a spectacular.
 
 [01:19:26] Art Bell:  
 All right. Well, then how do they explain to the astounded astronomers in '98 or '99, why it didn't happen?
@@ -2143,10 +2155,10 @@ And this question kind of leads into another one. What kind of, you know, magnit
 There is a series of papers that I'm going to link on our website. I didn't have time tonight because I had to go searching for them, and they originally came through a physicist who I worked with at SRI International, Lambert Dolphin, who has very carefully collected these anomalies and has put them on a site that we're going to link to. And what they've been doing, some of the physicists, including some folks in Australia, have been doing is taking reports going all the way back to Bradley and Rømer back in the 1600s, when the speed of light was first measured by noting the anomalies in the eclipses of Jupiter's moons. When Jupiter is on the far side of the Sun from the Earth, light takes longer to get here than it does when we're on the same side. And the calculation of when the eclipses should occur went out of phase. In other words, it was obvious that the light was not moving at an infinite speed, but at some finite speed, and also the first measurements of the speed of light were done with telescopic observations of the eclipses of the satellites of Jupiter. Well, when you go back to the 1600s and look at all the experiments up to the present, and apply a statistical analysis, it turns out that the speed of light has gone up and down in a semi-periodic fashion, like a sine wave, but with more complicated structure over the last several hundred years, several dozens of times by a few percent, and this is absolutely predicted by the hyperdimensional model, particularly the latter part of the paper, which is on my website, due to the phasings of the planets and their changes in the scalar potential of the overall solar system, the permeability and the permittivity of the vacuum.
 
 [02:17:13] Caller 2 (Brian):  
-Okay, let's say that we're experiencing changes in the speed of light or observing changes that-
+Okay, let's say that we're experiencing changes in the speed of light or observing changes in the speed of light.
 
 [02:17:18] Richard C. Hoagland:  
-Are currently from 1987 forward is when John Anderson is finding these anomalies in the tracking of these spacecraft. Remember, they were moving outward. The Pioneer started back in the early '70s, '73 Pioneer 10 was launched, and it's only since '87 that the anomalies have been showing up, which indicates it's not a permanent problem with the theory. It's a time-variable problem, which is part of what the HD model predicts.
+That are currently from 1987 forward is when John Anderson is finding these anomalies in the tracking of these spacecraft. Remember, they were moving outward. The Pioneer started back in the early '70s, '73 Pioneer 10 was launched, and it's only since '87 that the anomalies have been showing up, which indicates it's not a permanent problem with the theory. It's a time-variable problem, which is part of what the HD model predicts.
 
 [02:17:43] Caller 2 (Brian):  
 Okay, so how does that apply to Einstein's theory where E equals mc squared? I mean, even a small change in the speed of light is going to make either huge changes in the energy total of the universe or huge changes in the mass total of the universe.

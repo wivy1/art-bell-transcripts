@@ -803,7 +803,13 @@ So they have to come up with an excuse. So they came up with this fuel cell. I m
 They did. It's true.
 
 [00:29:19] Richard C. Hoagland:  
-The reason is they know this thing's not going to hit till tomorrow, and they wanted to get as much experiment time in as they could. And they went to the hype of having TV.
+The reason is they know this thing's not going to hit till tomorrow,
+
+[00:29:22] Art Bell:  
+Well, they claim-
+
+[00:29:23] Richard C. Hoagland:  
+and they wanted to get as much experiment time in as they could. And they went to the hype of having TV.
 
 [00:29:28] Art Bell:  
 Yeah, but Richard, they were claiming that there was a slow erosion in the fuel cell, and if it reached X number of millivolts-

@@ -787,10 +787,22 @@ Oh, I know.
 Which then operates the vortex. But my prediction was that there would be a massive earthquake in the 7.0 range within a 60-mile radius of San Francisco the last two weeks of October of 1989, and that was one of my first major hits. And since then, since writing a manuscript for a conference back in 1992, September 17th, called The Millennium Factor, and it was actually in that manuscript that I did everything from predict not only Clinton's election but Ross Perot reentering the presidential race, the exact percentage that Ross Perot would get.
 
 [00:47:26] Art Bell:  
-Oh, I know you did. You hit all that on the nose.
+Oh, I know you did. You hit all that on the nose. I know.
 
 [00:47:28] Sean David Morton:  
-The percentage that Clinton would win by, and also interestingly enough, and this was something that was just that I really just freaked out about just in the last week and a half or so was that one of the things that I kept seeing, and this had directly to do with Osama bin Laden as being what I call one of the what one of the I guess you could call antichrist figures that were coming up in the future, and this face that I kept seeing around the turn of the century that was responsible for all this terror in the United States, and was the leader of a terrorist network all around the world, and this face was so clear to me that I worked with a friend of mine, Steve Hills, who lived up the street from me in Hermosa Beach, who actually worked as a police artist, and we actually came up with a sketch of this face: the large eyes, the sort of large lips, what looks like what looked like an indentation on the side of the face.
+And the percentage that Clinton would win by,
+
+[00:47:29] Art Bell:  
+I know.
+
+[00:47:30] Sean David Morton:  
+And also,
+
+[00:47:30] Art Bell:  
+I know.
+
+[00:47:31] Sean David Morton:  
+Interestingly enough, and this was something that was just that I really just freaked out about just in the last week and a half or so was that one of the things that I kept seeing, and this had directly to do with Osama bin Laden as being what I call one of the what one of the I guess you could call antichrist figures that were coming up in the future, and this face that I kept seeing around the turn of the century that was responsible for all this terror in the United States, and was the leader of a terrorist network all around the world, and this face was so clear to me that I worked with a friend of mine, Steve Hills, who lived up the street from me in Hermosa Beach, who actually worked as a police artist, and we actually came up with a sketch of this face: the large eyes, the sort of large lips, what looks like what looked like an indentation on the side of the face.
 
 [00:48:23] Art Bell:  
 Right.
@@ -850,7 +862,7 @@ I'm not sure. I you know there's parts of this that I don't even understand myse
 I know, but that's got to be something that you wonder about, Sean. If there's an energy, then you the chief question number one is where is it coming from? What is causing Sean's hand to go? Oh my God! Look at this.
 
 [00:52:33] Sean David Morton:  
-Well, I tune into the planet itself, and I do a lot of daily meditations that are directly connected to the core of the planet as a source of energy and as a source of I guess you could say light and heat on a spiritual level. And I guess it's just that sensitivity to the planet. And then when I run my hands over the maps, and then that energy comes up. The way that I've been able to do it is that I just I try to break it down. I've it's one of the things that I teach in my classes that I try to show people that everybody has this ability, and it's just a matter of focusing that ability, sort of putting the blinders on, if you will, and focusing that ability into trying to get specific information, so whenever I feel running my hands over the maps, whenever I feel this, I'll focus on it. And focusing on it sometimes comes in the terms of, let's say, for example, if I feel what feels like earthquake activity, I'll feel a rumbling deep within the earth, and then I'll go maybe December, January, February, March, and then that energy will rise, and there'll be an event window, if you will, literally a plateau, what I call an event horizon, of a period of time. It's usually anywhere between 10 days to two weeks or so, where you then have a event horizon for that particular event, and then the energy then slopes down the other.
+Well, I tune into the planet itself, and I do a lot of daily meditations that are directly connected to the core of the planet as a source of energy and as a source of I guess you could say light and heat on a spiritual level. And I guess it's just that sensitivity to the planet. And then when I run my hands over the maps, and then that energy comes up. The way that I've been able to do it is that I just I try to break it down. I've it's one of the things that I teach in my classes that I try to show people that everybody has this ability, and it's just a matter of focusing that ability, sort of putting the blinders on, if you will, and focusing that ability into trying to get specific information, so whenever I feel running my hands over the maps, whenever I feel this, I'll focus on it. And focusing on it sometimes comes in the terms of, let's say, for example, if I feel what feels like earthquake activity, I'll feel a rumbling deep within the earth, and then I'll go maybe December, January, February, March, and then that energy will rise, and there'll be an event window, if you will, literally a plateau, what I call an event horizon, of a period of time. It's usually anywhere between 10 days to two weeks or so, where you then have a event horizon for that particular event, and then the energy then slopes down the other side.
 
 [00:53:55] Art Bell:  
 Why is there a window? In other words, I know that for psychics, for remote viewers, timelines are the most single difficult thing to nail down exactly. So you come up with a window. How do you do that?
@@ -1399,7 +1411,7 @@ Right.
 Well, right now, the propaganda is saying that you know, after the last tape was released and Osama was talking about, joking about you know, some of the hijackers not even knowing what they were doing until they got blown up when they hit the buildings and that sort of thing. It looked like the absolute smoking gun in the news I began to get might be propaganda. Was that even the Muslim world was pretty well disgusted with Bin Laden, and so how do you get from there to a war? You know, a war between religions, really.
 
 [01:33:21] Sean David Morton:  
-I just know that it happens. The only other thing that I can think of would be.
+I just know that it happens. The only other thing that I can think of would be possibly-
 
 [01:33:25] Art Bell:  
 But that would mean he'd win the propaganda war somehow, or that he is winning it, and we're being fed a bunch of crap.
@@ -1577,7 +1589,13 @@ And I think it's not. Once you have one, I think it's then going to be. Well, no
 Yes.
 
 [01:46:37] Sean David Morton:  
-I still think there's three, two specific things here. First off, in regards to the Nasdaq, the specific date you guys need to watch for the Nasdaq, and this is actually an astrological reading in the markets. Usually, what I do is that on specific dates, I can predict where the market's going to be. Right. There's an Elliott wave curve that's used. There's also an astrological charting of it that I use. But also, you can also use remote viewing, specifically the remote viewing classes that I teach, to predict the outcome of certain stocks on a particular day or in a particular month as to whether or not the stocks are going to be high, very high, low, or very low. You can also use it with gold and silver as well. The Nasdaq specifically is going to flounder a bit, and then there's going to be these remarkable new, these huge new fluxes in communications technologies that are specifically going to come in June of 2002. And I see it a little earlier, but I see it. I'll just say June between April, May, and June of 2002. Here's the biggest thing that I think is the most remarkable about this: Saturn, which is the planet that rules large companies, corporations, institutions, governments. That even though we've got what's called a Saturn-Pluto opposition, which is what fractures governments, attacks on governments, terrorist attacks, individual attacks on government. But in 2002, Saturn moves into the third house and the third house is ruled by Gemini and we talked a little bit about Gemini and how Gemini I feel has changed from going from the twins to now being represented as the Stargate and you can even look at it as the World Trade Center towers representing the twin towers what we call the it's called the lower mind but it's not really the lower mind it just means the rational mind you can say how that concept has now been blown to now the next phase being the Stargate and what's happening is that in 2002 when Saturn moves into the third house of the Nasdaq and this is all the way up through about 2005 Gemini the twins this is going to open a Stargate of information. This is going to be informational systems that will increase brain power. We're talking about a
+I still think there's three, two specific things here. First off, in regards to the Nasdaq, the specific date you guys need to watch for the Nasdaq, and this is actually an astrological reading in the markets. Usually, what I do is that on specific dates, I can predict where the market's going to be.
+
+[01:46:59] Art Bell:  
+Right.
+
+[01:46:59] Sean David Morton:  
+There's an Elliott wave curve that's used. There's also an astrological charting of it that I use. But also, you can also use remote viewing, specifically the remote viewing classes that I teach, to predict the outcome of certain stocks on a particular day or in a particular month as to whether or not the stocks are going to be high, very high, low, or very low. You can also use it with gold and silver as well. The Nasdaq specifically is going to flounder a bit, and then there's going to be these remarkable new, these huge new fluxes in communications technologies that are specifically going to come in June of 2002. And I see it a little earlier, but I see it. I'll just say June between April, May, and June of 2002. Here's the biggest thing that I think is the most remarkable about this: Saturn, which is the planet that rules large companies, corporations, institutions, governments. That even though we've got what's called a Saturn-Pluto opposition, which is what fractures governments, attacks on governments, terrorist attacks, individual attacks on government. But in 2002, Saturn moves into the third house and the third house is ruled by Gemini and we talked a little bit about Gemini and how Gemini I feel has changed from going from the twins to now being represented as the Stargate and you can even look at it as the World Trade Center towers representing the twin towers what we call the it's called the lower mind but it's not really the lower mind it just means the rational mind you can say how that concept has now been blown to now the next phase being the Stargate and what's happening is that in 2002 when Saturn moves into the third house of the Nasdaq and this is all the way up through about 2005 Gemini the twins this is going to open a Stargate of information. This is going to be informational systems that will increase brain power. We're talking about a
 
 [01:48:50] Art Bell:  
 Basic change in humanity.
@@ -2132,7 +2150,7 @@ Not your particular one, the one in Oregon that I'm calling through right now.
 I suppose you could try that.
 
 [02:29:01] Caller 16:  
-You have some kind of a phone number or an address.
+Do you have some kind of a phone number or an address?
 
 [02:29:03] Art Bell:  
 You know what? I'm not sure they're taking it either. I mean, I, this has been ruined. So I'm sorry, ma'am.

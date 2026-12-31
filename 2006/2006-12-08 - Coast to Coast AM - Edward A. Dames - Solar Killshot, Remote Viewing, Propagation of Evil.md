@@ -313,10 +313,16 @@ All right, look, you're going to be on your way to Ukraine shortly. This is obvi
 You can get me on the air just about any time. I have to be discreet and circumspect about the area and the contact there. I told you I'm. I'm probably looking at somebody like James Cameron actually filming the event because I'm not credible enough in terms of being a wild card out there. This has to get a people like Cameron are. I mean, they've got a lot of respect and they know they're good filmmakers and they're believable. I have that stigma attached to me the you know the mystique of intelligence and that never will go away. You need somebody out there that can report this to a wide number of people.
 
 [00:39:45] Art Bell:  
-Anybody who's ever been in secret government programs does have that stigma, and I can tell just from you know what I read here on the Fast Blast. They don't. It's funny people what people will say behind your back, Ed, versus what they will say to you in person. I open the lines and it's oh hi Ed, how you doing? But the you know the computer Fast Blast I get are saying oh get that jerk off the air that kind of thing. You know the angry ones. They'll never have the guts to say that to you. They pick you right
+Anybody who's ever been in secret government programs does have that stigma, and I can tell just from you know what I read here on the Fast Blast. They don't. It's funny people what people will say behind your back, Ed, versus what they will say to you in person. I open the lines and it's oh hi Ed, how you doing? But the you know the computer Fast Blast I get are saying oh get that jerk off the air that kind of thing.
+
+[00:40:10] Edward A. Dames:  
+Uh-huh. Uh-huh.
+
+[00:40:12] Art Bell:  
+You know, the angry ones. They'll never have the guts to say that to you in person.
 
 [00:40:15] Edward A. Dames:  
-Off my back and I can see right through them. So it's not you know it's all rock and roll to me.
+It rolls right off my back and I can see right through them. So it's not you know it's all rock and roll to me.
 
 [00:40:20] Art Bell:  
 What's kept you on the air all this time is your consistency, the consistency in what you say, and now of course events that are manifesting right in front of our eyes. Ed, we'll talk to you from Ukraine, buddy. Thank you for being on the air tonight at the last moment.
@@ -414,7 +420,13 @@ It was stripped of its planetary status, and this was again like within weeks of
 Oh, by the way, sir, if Pluto is no longer a planet, what is it?
 
 [00:54:57] Caller 2 (Leo):  
-I don't know, and I don't know if that has to do with the collective consciousness thing. You know, if people not thinking about it as a planet anymore, would that have something to do with you know with and and the fact that it's aligning with the galactic center? Would the collective conscious vibration have something? Would it interfere with the effect that it's supposed to have or not? And I was also curious to know if you were aware of the fact that in and I'm not sure that this is true or not. I just read about it that in 1971, NASA discovered that in the ionosphere, and that's another thing you were talking about with Ed. In the ionosphere of the planet, it's surrounded by a thick 10 hertz layer of frequency, which is the same frequency that the human mind operates in the alpha wave.
+I don't know, and I don't know if that has to do with the collective consciousness thing. You know, if people not thinking about it as a planet anymore, would that have something to do with you know with and and the fact that it's aligning with the galactic center? Would the collective conscious vibration have something? Would it interfere with the effect that it's supposed to have or not? And I was also curious to know if you were aware of the fact that in and I'm not sure that this is true or not. I just read about it that in 1971, NASA discovered that in the ionosphere, and that's another thing you were talking about with Ed. In the ionosphere of the planet, it's surrounded by a thick 10 hertz layer of frequency, which is the same frequency that the human-
+
+[00:55:48] Art Bell:  
+Schumann.
+
+[00:55:48] Caller 2 (Leo):  
+The human mind operates in the alpha wave.
 
 [00:55:52] Art Bell:  
 And also very close. Thank you to the Schumann resonance frequency, of course. I don't know. All of that is pretty much above my pay grade, so I wouldn't even begin to try to answer it. But it is certainly interesting. Something is clearly changing in terms of our behavior. Something is changing, and I've been alive long enough to really see it. Now, I guess not all of you see it, and there may be many. Well, there are many of you who never knew anything else other than the kind of random violence headlines we see today. But clearly, there was a day when not all of this was going on. I'll try and get some of these statistics for you, and I hope I hope that the paper I printed out the other day didn't get tossed. I didn't really mean to put it on the air, but since the subject has come up, they actually listed the countries of the world, the major countries of the world, by a happiness quotient. In other words, how the people, what the people reported. Are you happy? Are you reasonably happy? Are you content? Are you sad? Are you devastated? How do you feel? Oh, make that wild card line, David in Montana. You're on the air.
@@ -833,7 +845,13 @@ Merry Christmas, Art.
 Very same to you, Ray.
 
 [01:33:15] Caller 11 (Ray):  
-Listening on the sky with my striped orange cat Max, and I had told you about the 19 miracles. Told you two of 19 miracles. I'm somewhat of a psychic and a amateur scientist, and I have a theory about matter. It has to do with polarization that might explain the human condition gone awry, as well as what Ed Dames was saying about dark matter and and the gravity coming close, you know, gravity waves. Yes. Okay. Well, if you the typical analogy is an hourglass. If you consider sand falling through an hourglass, or the infinity sign, but also in the antimatter realm, it falls back through. It changes into antimatter and falls back through. So I have to say that the universe is composed of 75% dark matter, and there's some small percentage, like 12% or something, of dark energy. And there's only something like 12% of or 7% of visible matter in the universe, and 12% of visible energy in the universe. And what it is is not dark matter; it's antimatter, and the scientists say that when matter comes in contact with antimatter, it annihilates. Actually, when the Big Bang took place, it went out in both directions. It went out in antimatter and matter, and the two are tied together, kind of like two loops of a string. You know, like the infinity sign. And so, out there in, in like say when one star comes closer to another, it in each star's mass is increased. It's kind of like you remember the experiment in 1942 where the when they were beginning to build a you know the nuclear tests, and they had two model trains, and each one having part of the critical mass. When they came close to each other, they... the critical mass began to glow.
+Listening on the sky with my striped orange cat Max, and I had told you about the 19 miracles. Told you two of 19 miracles. I'm somewhat of a psychic and a amateur scientist, and I have a theory about matter. It has to do with polarization that might explain the human condition gone awry, as well as what Ed Dames was saying about dark matter and and the gravity coming close, you know, gravity waves.
+
+[01:33:49] Art Bell:  
+Yes.
+
+[01:33:49] Caller 11 (Ray):  
+And- Okay. Well, if you- the typical analogy is an hourglass. If you consider sand falling through an hourglass, or the infinity sign, but also in the antimatter realm, it falls back through. It changes into antimatter and falls back through. So I have to say that the universe is composed of 75% dark matter, and there's some small percentage, like 12% or something, of dark energy. And there's only something like 12% of or 7% of visible matter in the universe, and 12% of visible energy in the universe. And what it is is not dark matter; it's antimatter, and the scientists say that when matter comes in contact with antimatter, it annihilates. Actually, when the Big Bang took place, it went out in both directions. It went out in antimatter and matter, and the two are tied together, kind of like two loops of a string. You know, like the infinity sign. And so, out there in, in like say when one star comes closer to another, it in each star's mass is increased. It's kind of like you remember the experiment in 1942 where the when they were beginning to build a you know the nuclear tests, and they had two model trains, and each one having part of the critical mass. When they came close to each other, they... the critical mass began to glow.
 
 [01:35:14] Art Bell:  
 That's correct.
@@ -969,7 +987,13 @@ Oh, great. To touch on your, I guess your subject of matter, but you know, evil 
 It's not limited. It's not limited, Shane, to the United States at all. And I think propagating is really a good word. Propagating is a good way to think of it. It is propagating, almost like a radio or a television wave.
 
 [01:53:36] Caller 16 (Shane):  
-Of course, of course. And but I really want to talk about sound waves. Okay, I know. I want to pick your brain about sound technology and you know why our guests don't. I guess elaborate on you know.
+Of course, of course. And but I really want to talk about sound waves. And-
+
+[01:53:42] Art Bell:  
+Okay.
+
+[01:53:42] Caller 16 (Shane):  
+I know. I want to pick your brain about sound technology and you know why our guests don't. I guess elaborate on you know.
 
 [01:53:58] Art Bell:  
 No, I don't know what is it. You what is it specifically you're asking about?
@@ -1065,13 +1089,31 @@ You see, in comparison, the cumulative human sacrifice of children in the Middle
 Okay, well, I have some sympathy with what you're saying. It seems to me that once you've created a life, it's life. I don't know how you get around that. I just don't know. I can't figure a way around that. I've considered this issue, and of course, it's torn society apart. The issue of abortion, and I think that I'm pretty well settled in my mind, anyway, for what, and that's not worth much. But I've settled in my own mind that when you create a life, something I recently did, you've created a life. There's a heartbeat there. Airyn is just at the end of her first trimester, and gosh, you can hear the heartbeat even externally. How do you get away from saying that's a life? How how do you get away? You just can't get away from it. There's just no reasonable argument that that's not a life. There's a little heart beating in there. There are little limbs and teeth and fingers and arms and legs, and it's a human being, and it's forming, and it's in there, and its heart is beating. And how do you get a how? How do you get around that? I don't. Now I know that legally, I guess they found ways around it, but I'm not at all in concert with them. To me, it is a life. Simple as that. It is a life. Again, in Mexico, Ted, you're on the air.
 
 [02:06:25] Caller 20 (Ted):  
-Hey, I can't agree with you more with what you just said there. I was just lucky enough to see the ultrasound of my own little guy not too long ago, and yeah, it's a life. No, there's
+Hey, I can't agree with you more with what you just said there. I was just lucky enough to see the ultrasound of my own little guy not too long ago, and yeah, it's a life.
+
+[02:06:35] Art Bell:  
+It's a life!
+
+[02:06:36] Caller 20 (Ted):  
+Yeah.
 
 [02:06:36] Art Bell:  
-No there's no way around it. It's a life. You make all kinds of legal arguments and crap.
+No, there's no other- there's no way around it. It's a life.
+
+[02:06:38] Caller 20 (Ted):  
+Yeah.
+
+[02:06:38] Art Bell:  
+You got- you make all kinds of legal arguments and crap.
 
 [02:06:40] Caller 20 (Ted):  
-Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to throw out a little bit of you know from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
+Sure.
+
+[02:06:40] Art Bell:  
+It's a life.
+
+[02:06:41] Caller 20 (Ted):  
+You can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to throw out a little bit of you know from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
 
 [02:07:52] Art Bell:  
 No, no, I'm not anticipating anything particular.
@@ -1203,7 +1245,19 @@ Oh, sorry. Well, I don't know. I just well, I mean, things. I mean, everybody's 
 That's it's a that's a simplification, but I think you're right on the money. I think he's right on the money. I think the antithesis of all of this is love, and maybe there just is not as much love as there used to be. Maybe a lot of the unloved, the neglected, the TV children of the world. Maybe we're just reaping the harvest of what we planted some years ago. I don't know. It certainly is an interesting topic, though, isn't it? East of the Rockies, Darrell, you're on the air.
 
 [02:23:51] Caller 25 (Darrell):  
-I'd like to say first of all, good morning, because I'm from New York and our time zone difference. Okay, and I was recently about a month ago. I was listening to a talk show host that was affiliated with you years ago, whom always gives you kudos. And on her show, she had a guest, a caller that called in, and claimed many things about the government. And one of the things he claimed that the government can control weather, and it made me very curious.
+I'd like to say first of all, good morning, because I'm from New York.
+
+[02:23:56] Art Bell:  
+Mm-hmm. Good morning.
+
+[02:23:56] Caller 25 (Darrell):  
+And our time zone difference.
+
+[02:23:59] Art Bell:  
+Mm-hmm.
+
+[02:23:59] Caller 25 (Darrell):  
+Okay, and I was recently about a month ago. I was listening to a talk show host that was affiliated with you years ago, whom always gives you kudos. And on her show, she had a guest, a caller that called in, and claimed many things about the government. And one of the things he claimed that the government can control weather, and it made me very curious.
 
 [02:24:26] Art Bell:  
 Well, if that's true, I'm very angry at them. We've had a typhoon every week here lately, and so I'm angry at them.

@@ -943,7 +943,7 @@ Really?
 They know exactly where to go and what to do.
 
 [01:15:07] Art Bell:  
-So you're telling me, inject the stem cells minus anything, any instruction to them.
+So you're telling me, inject the stem cells minus anything, any instruction to them? In other words, you-
 
 [01:15:13] Ronald Klatz:  
 Minus instructions. They know what they're doing. They find their way to the heart tissue.
