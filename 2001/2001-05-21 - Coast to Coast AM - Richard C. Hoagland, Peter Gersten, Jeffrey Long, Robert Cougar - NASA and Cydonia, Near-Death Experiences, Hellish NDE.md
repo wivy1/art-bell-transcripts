@@ -206,10 +206,10 @@ Yes,
 That there is a. He says they. Let's see, where are we here?
 
 [00:13:25] Peter Gersten:  
-Apologize for the delay.
+They apologized for the delay.
 
 [00:13:26] Richard C. Hoagland:  
-These data are released and available for interpretation by the FACETS members. They were so recently acquired from the MGS that there may have appeared to have been a delay in their release, but this is not the case. When an image is acquired of Mars, it must be relayed to Earth by a specific process and then reconstructed on the ground before it can be posted on a public website.
+Yeah. These data are released and available for interpretation by the FACETS members. They were so recently acquired from the MGS that there may have appeared to have been a delay in their release, but this is not the case. When an image is acquired of Mars, it must be relayed to Earth by a specific process and then reconstructed on the ground before it can be posted on a public website.
 
 [00:13:51] Art Bell:  
 Right.
@@ -584,7 +584,7 @@ They'll go-
 Of artificial structures on Mars.
 
 [00:34:48] Art Bell:  
-They'll go do it.
+They'll go- they'll go do it.
 
 [00:34:49] Richard C. Hoagland:  
 They will go do it. I mean, this is an amazing letter, barring the fact that we can't find the central feature of the letter.

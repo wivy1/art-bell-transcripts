@@ -377,7 +377,7 @@ Okay, folks. So that you might understand the strength of what we're talking abo
 Some kind of nanotubes, no.
 
 [00:52:04] Art Bell:  
-Or some kind of nano.
+Or some kind of nanotubes.
 
 [00:52:05] Bart Kosko:  
 Right, because the other part of the research is to move away from carbon nanotubes and look at non-organic tubes, but something like that, just as Arthur Clarke postulated in his book *The Fountains of Paradise*, I believe it was 30 years ago.
@@ -413,10 +413,10 @@ So strong that you can't even estimate it.
 Well, I don't know about that, but I mean, in the sense of extrapolating all the way out to a space elevator, that's beyond what my pocket calculator can do right now.
 
 [00:54:44] Art Bell:  
-Or what about weight as compared to a traditional, very strong metal like woven steel or whatever? I don't know. Would it be? Would it?
+Or what about weight as compared to a traditional, very strong metal like woven steel or whatever? I don't know. Would it be? Would it be?
 
 [00:54:54] Bart Kosko:  
-Yes, very light.
+Very, yes, very light.
 
 [00:54:55] Art Bell:  
 It'd be very light.
@@ -707,13 +707,13 @@ Yes.
 Why shouldn't you have your own clone if you wanted? I haven't heard a good counter argument to that, and it's real tough to see why two parents who can't conceive or who just lost a child.
 
 [01:17:21] Art Bell:  
-Well, the arguments, of course, are the horrors, the possibility that people would be cloned and you know hung by strings in midair.
+Well, the arguments, of course, are the horrors, the possibility that people would be cloned and you know hung by strings in midair, nourished-
 
-[01:17:30] Bart Kosko:  
-Well, as I said, through little
+[01:17:31] Bart Kosko:  
+Well, as I said, if-
 
 [01:17:32] Art Bell:  
-Tubes.
+Through little tubes so that when-
 
 [01:17:33] Bart Kosko:  
 Exactly. If you create a black market, as we used to have, for example, in abortion in this country, you get a lot of medical students practicing it, get a lot of bad science done and not good information. You're going to have a lot more of that kind of thing, and the kind of countries that will be taking the lead will not be those like the U.S. would be as ethical and as carefully regulated. If you rationally regulated this, if you had to go get a doctor's approval in effect or team of doctors before you have that clone child, I think we can avoid the Frankenstein problem.
@@ -761,7 +761,7 @@ Well, that's right. They knew damn well it wouldn't work out. So he's willing to
 That looked like a poll driven.
 
 [01:20:58] Art Bell:  
-Yeah, that's right. That's right, that's right. He had to make the attempt. So, what do you think will gay marriage ultimately be proven constitutional and spread across America?
+Yeah, that's right. That's right. He had to make the attempt. So, what do you think will gay marriage ultimately be proven constitutional and spread across America?
 
 [01:21:08] Bart Kosko:  
 You know, remember, I think the answer is an easy yes. I think it'll go beyond that, Art. I think when you look at Justice Scalia's argument, saying last year about the Texas case of a law against sodomy, which was overturned.
@@ -1472,10 +1472,10 @@ It is. I think technically, I mean, maybe it's an efficient way to bring all the
 Well, well, yeah, but the whole idea was forced information coordination, right between the you know the alphabet agencies,
 
 [02:27:48] Bart Kosko:  
-Or improve it at any rate.
+Or improve it at any rate. We're all in favor of-
 
 [02:27:50] Art Bell:  
-We're all well, or forced. I mean, if there was a czar and he really had power, then he could probably somehow force the sharing of information that would certainly enrich our ability to avoid another 9/11.
+Well, or forced. I mean, if there was a czar and he really had power, then he could probably somehow force the sharing of information that would certainly enrich our ability to avoid another 9/11.
 
 [02:28:04] Bart Kosko:  
 Maybe that's so, Art. But given the large collection, I think there's fifteen plus of secret agencies-
@@ -1646,10 +1646,10 @@ Well, first off, I think we'll have operating systems running on nano computers.
 How much honest investigation have you done, Professor, into the paranormal?
 
 [02:42:30] Bart Kosko:  
-You know, Art. When I was in high school, I thought it might exist, and I tried to derive an inverse cube law for it. I'd experiment with a fellow student, and beyond that, as a statistician, I've looked at some studies, and I never saw a good, statistically significant finding for it. So beyond that, very little. Okay.
+You know, Art. When I was in high school, I thought it might exist, and I tried to derive an inverse cube law for it. I'd experiment with a fellow student, and beyond that, as a statistician, I've looked at some studies, and I never saw a good, statistically significant finding for it. So beyond that, very little.
 
 [02:42:51] Art Bell:  
-Wildcard line, you're on the air with Professor Bart Kosko. Hello.
+Mm-hmm. Okay. Wildcard line, you're on the air with Professor Bart Kosko. Hello.
 
 [02:42:55] Caller 12:  
 Hi there, Professor.
@@ -1658,7 +1658,7 @@ Hi there, Professor.
 Hi.
 
 [02:42:57] Caller 12:  
-Back to the cloning part at the beginning of the show there, and you've made connotations about it being the religious side's fault for not being able to do it here in the states. Now look at the track record for cloning animals. Yeah, they can do it, but they're not living very long in a lot of cases. Is that what we want to see happen to little babies or what?
+Getting back to the cloning part at the beginning of the show there, and you've made connotations about it being the religious side's fault for not being able to do it here in the states. Now look at the track record for cloning animals. Yeah, they can do it, but they're not living very long in a lot of cases. Is that what we want to see happen to little babies or what?
 
 [02:43:17] Bart Kosko:  
 What about the track record for cloning oranges or apples? All the fruit you eat is cloned.
@@ -1685,13 +1685,13 @@ Also, parts and body parts and things like that.
 Well, let's see. Then you step over the cliff.
 
 [02:44:18] Bart Kosko:  
-Well, if you got your arm mangled, Art, in a car wreck, you might very well want to clone just that arm and have it, in effect, grown back. And well, most people would agree with that.
+Well, if you got your arm mangled, Art, in a car wreck, you might very well want to clone just that arm and have it, in effect, grown back and nano-stitched on.
 
-[02:44:26] Art Bell:  
-Oh, most people agree with that. If you could grow an arm all by itself.
+[02:44:25] Art Bell:  
+Well, most people would agree with that. Oh, most people agree with that. If you could grow an arm all by itself.
 
 [02:44:29] Bart Kosko:  
-That's prohibited. That's what's proposed to be outlawed.
+But that's prohibited. That's what's proposed to be outlawed.
 
 [02:44:31] Art Bell:  
 Well, oh, I didn't know that. I thought they were just outlawing the cloning of full human beings.

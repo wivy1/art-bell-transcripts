@@ -797,10 +797,16 @@ No, man. Something happened, and suddenly I got touched. I felt like I got hit b
 You sure that you just like didn't bang your head on as you were getting out of the truck or something?
 
 [00:25:52] Caller 4:  
-No, no. I mean, I made sure that that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And what I started to see into the future was this: I didn't see so much of the doom and gloom. What I started to see was was the things that that the natural changes we're going through a tremendous rate of change right now, and it includes all of us. But most importantly, what I saw in a flash, in an instance, he is one. What I saw, what I saw was a better place to be.
+No, no. I mean, I made sure that that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And what I started to see into the future was this: I didn't see so much of the doom and gloom. What I started to see was was the things that that the natural changes we're going through a tremendous rate of change right now, and it includes all of us. But most importantly, what I saw in a flash, in an instance, I saw-
+
+[00:26:28] Art Bell:  
+He is one.
+
+[00:26:29] Caller 4:  
+What I saw, what I saw was a better place to be. In other wo-
 
 [00:26:36] Art Bell:  
-In other words, how far ahead is that? Because right now the signs, I mean, the canaries are dropping like flies. Here,
+How far ahead is that? Because right now the signs, I mean, the canaries are dropping like flies. Here,
 
 [00:26:41] Caller 4:  
 Yeah, I realize the canaries are dropping like flies. I realize that we've got global warming and there's chunks of ice, like you know, melting and breaking.
@@ -869,10 +875,10 @@ What?
 How do you know? Because that would be the criticism. I mean, especially with what you said.
 
 [00:27:55] Caller 4:  
-Well, I'll tell you exactly how I know. First of all, it was a warm feeling, and it was the feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, so to speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was state of the future?
+Well, I'll tell you exactly how I know. First of all, it was a warm feeling, and it was the feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, so to speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was the state of the future. And when I-
 
 [00:28:32] Art Bell:  
-And what rose? What you saw was a rosy future. All right, I've got it. So, trucking into the future. Guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.
+Was ros- What you saw was a rosy future. All right, I've got it. So, trucking into the future. Guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.
 
 [00:29:02] Caller 5:  
 Yeah. Hi, Art.
@@ -971,10 +977,16 @@ Well, yeah.
 Okay.
 
 [00:31:09] Caller 5:  
-Well, there was one that I went to where Martin Luther King didn't exist. Malcolm X didn't. These would be radical. Very,
+Well, there was one that I went to where Martin Luther King didn't exist.
 
-[00:31:20] Art Bell:  
-Very different. Very different then.
+[00:31:17] Art Bell:  
+Oh.
+
+[00:31:17] Caller 5:  
+Malcolm X didn't become a radical.
+
+[00:31:19] Art Bell:  
+These would be very, very different. Very different then.
 
 [00:31:22] Caller 5:  
 Right. So the civil rights movement didn't happen.
@@ -1205,7 +1217,13 @@ Well, you know, you know what's interesting. The only way I can answer that ques
 That was a good answer. That was almost like the guy from NASA. All right, you know, Doctor, there is probably nothing I'm more interested in, and I'm not even sure why, than time travel. It has always been a core, a really, really core fascination for me. If we could travel in time, you know, you know, I had a remote viewer on the other night, Ed Dames, who suggested that there has been intervention here on this planet. That the intervention has been done by those things that we know as UFOs, but not manned by aliens. He said, interestingly, rather manned by men, not exactly humans as we know them now, but humans from the future who have reached back to try and fix the balance of power by sabotaging a couple of programs that would have upset the balance of power and keeping us from destroying ourselves, if time travel ever does become a reality, and I know probably you can argue, gosh, it already is, Art, and we'll get to that part. But would something like that-that kind of manipulation-do you think the nature of time would allow that sort of manipulation?
 
 [00:42:22] David Anderson:  
-I think the answer is is it absolutely yes. I mean, there is nothing within our first, with nothing within our laws of mathematics and physics that would preclude that from being a possibility. And also, you look at the evidence in not only our legend but our legends and folklore are filled with stories about UFO sightings and contacts with aliens from other worlds.
+I think the answer is is it absolutely yes. I mean, there is nothing within our first, with nothing within our laws of mathematics and physics that would preclude that from being a possibility.
+
+[00:42:31] Art Bell:  
+Mm.
+
+[00:42:32] David Anderson:  
+And also, you look at the evidence in not only our legend but our legends and folklore are filled with stories about UFO sightings and contacts with aliens from other worlds.
 
 [00:42:41] Art Bell:  
 Yes,
@@ -1823,10 +1841,10 @@ I take it because acceleration is easier than the reverse. That you would accele
 Yes.
 
 [01:34:03] Art Bell:  
-Oh, get that girl.
+Holy mackerel!
 
-[01:34:05] David Anderson:  
-You know, actually, accelerating time rates in our tech-not just when you talk about high-speed rockets, ships to the future. It always is time travel to the future is easy. Accelerating a time rate is easy for us. The only limitation we have is the amount of power that we're putting in. It's so high that again, when we accelerate time rates too much, the upper limit. We can go. We can go. We can accelerate time rates inside the field as fast as we want. But at 300%, there's enough energy that it's going to kill any living organism inside of it. At 200%, 250%.
+[01:34:04] David Anderson:  
+Exactly. Yes. You know, actually, accelerating time rates in our tech-not just when you talk about high-speed rockets, ships to the future. It always is time travel to the future is easy. Accelerating a time rate is easy for us. The only limitation we have is the amount of power that we're putting in. It's so high that again, when we accelerate time rates too much, the upper limit. We can go. We can go. We can accelerate time rates inside the field as fast as we want. But at 300%, there's enough energy that it's going to kill any living organism inside of it. At 200%, 250%.
 
 [01:34:37] Art Bell:  
 Now, do you think, since you're constantly working on ways to refine this and therefore use less energy, do you think that ahead there's going to be a way to use less energy, achieving greater effect or more time dilation?
@@ -1994,7 +2012,7 @@ Okay, fine, but you're not ruling out what I just said.
 I am not ruling out what you just said. There's no matter of fact. If any of us, it's kind of for us. It's the holy grail of space time physics to be able to actually jump into a field and-
 
 [01:45:45] Art Bell:  
-Doctor. Okay, doctor. If I were to do that, and now we'll enter the realm of speculation, specifying that having specified that, if I sat in this chair in the field and I went three years into the future, what would you see in the chair after I left?
+Okay, doctor. Okay, doctor. If I were to do that, and now we'll enter the realm of speculation, specifying that having specified that, if I sat in this chair in the field and I went three years into the future, what would you see in the chair after I left?
 
 [01:46:06] David Anderson:  
 What would what would be seen in the chair after you left? At that rate, when you went went into the field, this I'm talking purely optical now. I'm not talking about moving into a parallel universe or anything like that. Purely optical. If we accelerated that time rate field, we would see the field become black, and essentially you disappear. You we wouldn't be able to see you. The field would have a very opaque appearance.
@@ -2740,7 +2758,7 @@ I'm 13.
 All right. First question is: Why are you up at this hour?
 
 [02:29:54] Caller 14:  
-Because I've been wanting to talk about the about moon about the moon thing and but since that subject's over.
+Well, because I've been wanting to talk about the about moon about the moon thing and but since that subject's over.
 
 [02:30:03] Art Bell:  
 No, it's not. We're going to do a final hour of open lines. We'll talk about that and time travel.

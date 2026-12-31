@@ -128,7 +128,13 @@ I went through it, and then I said, okay, you know, first time I videotaped rods
 Right?
 
 [00:14:45] Jose Escamilla:  
-And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird. I was shooting at 1/2,000 shutter setting, which was the highest shutter setting available on cameras at that time. And it wasn't until I went back and started looking at the footage frame by frame that I saw insects passing by, and you could see the legs, the antennae, and the wings flapping. You could see the birds, and then these things that were blurring. They were elongated things flying. Now it was a high shutter setting. Now maybe, perhaps, we were filming things that are going so fast that even at the high shutter setting,
+And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird.
+
+[00:14:49] Art Bell:  
+Uh-huh.
+
+[00:14:49] Jose Escamilla:  
+I was shooting at 1/2,000 shutter setting, which was the highest shutter setting available on cameras at that time. And it wasn't until I went back and started looking at the footage frame by frame that I saw insects passing by, and you could see the legs, the antennae, and the wings flapping. You could see the birds, and then these things that were blurring. They were elongated things flying. Now it was a high shutter setting. Now maybe, perhaps, we were filming things that are going so fast that even at the high shutter setting,
 
 [00:15:19] Art Bell:  
 Yes, exactly, the same artifact became present.
@@ -1430,7 +1436,13 @@ Yes.
 But trained trained trained very carefully to think in a certain way, they would dismiss any oddity of the pattern. They wouldn't be concerned with that. They'd be concerned with patching it up. I mean,
 
 [02:24:02] David Jacobs:  
-They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And so they're unaware that what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what abductees present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might be too encrusted with scar scar tissue to release the an egg, and this causes obviously awful problems in a person's life, and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
+They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And so they're unaware that what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what abductees present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might be too encrusted with scar scar tissue to release the an egg, and this causes obviously awful problems in a person's life, and doctors will say, you know, I've never seen scarring like this before. It's just amazing.
+
+[02:25:11] Art Bell:  
+David-
+
+[02:25:11] David Jacobs:  
+Not knowing that many other doctors have all seen the same scarring and also done the same thing.
 
 [02:25:15] Art Bell:  
 Another thing with medical professionals, they know, and so do police departments, that rapes are incredibly underreported. They they more of them occur than they even hear about. I refer now to the police, for example, medical professionals. People just don't report rapes. Do you think that abductions probably fall into the same category that an awful lot of time somebody is either going to doubt their own sanity or their the social pressure is going to keep them from reporting it that they're incredibly underreported?

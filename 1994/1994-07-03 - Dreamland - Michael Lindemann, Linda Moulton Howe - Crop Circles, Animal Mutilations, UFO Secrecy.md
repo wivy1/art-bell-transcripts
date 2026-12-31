@@ -1301,22 +1301,25 @@ Thing. The declaration. My phone might be bugged, by the way, because of that. I
 No problem.
 
 [01:45:43] Caller 10:  
-All right.
-
-[01:45:44] Caller 10:  
-I told the person about it that has to write to you. He needs to know if he has to tell you what he saw.
+All right. I told the person about it that has to write to you. He needs to know if he has to tell you what he saw.
 
 [01:45:49] Michael Lindemann:  
-No, he doesn't have to tell me anything. He just asked for the declaration. Just ask for the declaration.
+No, he doesn't have to tell me anything.
+
+[01:45:50] Caller 10:  
+He just asked for the declaration?
+
+[01:45:51] Michael Lindemann:  
+Just ask for the declaration.
 
 [01:45:52] Art Bell:  
-Send a self -
+That's all. Send a self -
 
 [01:45:53] Michael Lindemann:  
 He can tell me if he wants to, but I don't - He doesn't have to tell me anything.
 
 [01:45:54] Art Bell:  
-Send a self-addressed stamped envelope, and that's all you need to do, ma'am.
+Send a self-addressed stamped envelope, and that's all you need do, ma'am.
 
 [01:45:57] Caller 10:  
 Okay. Then the second thing I needed to tell is there was a woman from - I've had a long time trying to get through to you. There's a woman from Portland that saw some circles in the land. And I don't know if I can get her phone number or if I can just report that on the phone here.
@@ -1338,7 +1341,13 @@ Now we also have to say that we now know from the English experience that some c
 Now that testing has not been done, to my knowledge, on the Oregon material. But Linda mentioned earlier that she's trying to get some samples. It would be important to find that out.
 
 [01:47:57] Art Bell:  
-That's right. I'm sure it's on the way. On the toll-free line, you're on the air with Michael Lindemann. Good evening.
+I'm sure. That's right. I'm sure it's on the way. On the -
+
+[01:47:59] Michael Lindemann:  
+Right.
+
+[01:47:59] Art Bell:  
+Toll-free line, you're on the air with Michael Lindemann. Good evening.
 
 [01:48:01] Caller 11 (Mike):  
 Art, how you doing?
@@ -1807,10 +1816,16 @@ Yes, you did.
 I wish you were on more in this genre every night instead of more toward the political thing. But that's - well.
 
 [02:11:46] Art Bell:  
-Now wait a minute. You just complained about lack of coverage, and I just told you we covered it, and now you're saying you want this.
+Now wait a minute. You just complained about lack of coverage, and I just told you -
+
+[02:11:50] Caller 21:  
+Yeah, but -
+
+[02:11:50] Art Bell:  
+We, we covered it, and now you're saying you want this, not that.
 
 [02:11:52] Caller 21:  
-I'm not saying you - no, you shouldn't have covered it. The media should have.
+I'm not saying that you - no, you shouldn't have covered it. The media should have.
 
 [02:11:56] Art Bell:  
 I see. Anyway, do you have a question?

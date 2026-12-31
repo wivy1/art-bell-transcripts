@@ -620,10 +620,16 @@ All you're basically doing, although I don't want to oversimplify it, is shrinki
 That's right,
 
 [01:25:42] Douglas Mulhall:  
-And that's a real problem because you have to put them on these panels and mount them on roofs, and there's costs of infrastructure and everything else. We're talking about solar cells that are 1,000 times thinner than the cells that exist today, and therefore can be just put on to, for example, the road surface.
+And that's a real problem because you have to put them on these panels and mount them on roofs, and there's costs of infrastructure and everything else. We're talking about solar cells that are 1,000 times thinner than the cells that exist today, and therefore can be just put on to, for example,
+
+[01:26:02] Art Bell:  
+I get- No.
+
+[01:26:02] Douglas Mulhall:  
+The road, the road surface.
 
 [01:26:03] Art Bell:  
-I get that picture: a roads, houses, whatever you would paint, it wouldn't matter. What I don't understand is where are the two wires that emerge from some point in that in the totality of that structure, that carry the current that does the job you want it to do.
+I get that picture: roads, houses, whatever you would paint, it wouldn't matter. What I don't understand is where are the two wires that emerge from some point in that in the totality of that structure, that carry the current that does the job you want it to do.
 
 [01:26:18] Douglas Mulhall:  
 Theoretically, you could have thousands of wires coming out, and the computer network that is embedded in the cells would determine which direction the current goes.
@@ -692,7 +698,13 @@ Maybe and maybe not.
 Maybe as that aspect progresses, we finally become so integrated with machines that we are machines.
 
 [01:37:03] Douglas Mulhall:  
-Well, also you have to start talking about what is the definition of a species, because I'll give you an example. When some of these machines start to use DNA replication to create replicas of themselves,
+Well, also you have to start talking about what is the definition of a species, because I'll give you an example. When some of these machines start to use DNA replication to
+
+[01:37:14] Art Bell:  
+Uh-huh.
+
+[01:37:14] Douglas Mulhall:  
+Create replicas of themselves,
 
 [01:37:15] Art Bell:  
 Yes,
@@ -833,7 +845,13 @@ In the story, it says the idea for this elevator, which is really a narrow ribbo
 Yes,
 
 [01:55:38] Art Bell:  
-Is the work of Brad Edwards. Carbon nanotube. Used to work as a scientist for Los Alamos.
+Is the work of Brad Edwards.
+
+[01:55:40] Douglas Mulhall:  
+Carbon nanotube.
+
+[01:55:41] Art Bell:  
+Used to work as a scientist for Los Alamos.
 
 [01:55:44] Douglas Mulhall:  
 Now, so that's option A. Is you can then you can bring thousands of tons of materials up from the equator into geosynchronous orbit and shoot them out into space, so that they can be our eyes to search in ways that we couldn't even conceive now because of the cost of launching so many vehicles out into the distant solar system, where we have trouble launching one or two a year.
@@ -899,7 +917,7 @@ Yes.
 But since then, there's been a whole league of scientific discoveries that, in some ways, support what the World Wildlife Federation report is saying. There's no question about there. There is this risk, but alongside that, we need to consider
 
 [02:01:20] Art Bell:  
-Alongside the risk. The document.
+Alongside the risk, the documented risk,
 
 [02:01:22] Douglas Mulhall:  
 Alongside the risk,
@@ -1115,7 +1133,13 @@ So that these paths will move along parallelly, and I can't overemphasize that e
 Well, one of the right questions would be, in your view, if Al Qaeda had in their hands something that should they release it would kill all the Caucasians in the world, would they release it?
 
 [02:26:52] Douglas Mulhall:  
-Release it. Or.
+Release it.
+
+[02:26:52] Art Bell:  
+Mm.
+
+[02:26:53] Douglas Mulhall:  
+Or would-
 
 [02:26:53] Art Bell:  
 Would you think they'd release it?
@@ -1397,10 +1421,13 @@ And I grew up with reading science fiction and watching science fiction programs
 All right, well, it's kind of like where's my robot? Yeah, I know the Sony, but in other words, some of these things they're incredible, they're amazing to imagine, as this caller just said. But do you really, really believe they will manifest as you hope?
 
 [02:50:40] Douglas Mulhall:  
-Art, one of the main points I make in the book is this collision of futures that we face. Nothing is certain, and that is really the conclusion that I have come to is that it's it is dangerous to predict the future. You can certainly prognosticate and you can make suppositions about it, but to say that one future or the other is going to take place is very dangerous. And I think that there's just as equal a possibility that due to cultural limitations or climate changes or other natural occurrences, we may not reach this point.
+Art, one of the main points I make in the book is this collision of futures that we face. Nothing is certain, and that is really the conclusion that I have come to is that it's it is dangerous to predict the future. You can certainly prognosticate and you can make suppositions about it, but to say that one future or the other is going to take place is very dangerous. And I think that there's just as equal a possibility that due to cultural limitations or climate changes or other natural occurrences,
 
-[02:51:19] Douglas Mulhall:  
-It is definitely a race that we're in right now.
+[02:51:16] Art Bell:  
+Mm-hmm.
+
+[02:51:16] Douglas Mulhall:  
+We may not reach this point. It is definitely a race that we're in right now.
 
 [02:51:22] Art Bell:  
 Yes.

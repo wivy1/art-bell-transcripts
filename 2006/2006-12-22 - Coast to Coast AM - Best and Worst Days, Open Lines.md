@@ -123,7 +123,7 @@ You know,
 Yeah, definitely worse ways worse ways to go than that. I always thought of the best ways you could go. One would be immediately after one of the best sexual experiences of your life, and a number of people do go that way. I don't know about other good ways to go, but there are no doubt many of them out there. Wonder if I should save this little piece of my tongue and put it under the pillow and have the expectation of pesos in the morning. All right, we're going to a worse day. Wild card line number four. You have achieved the air, Robert, in Burbank. Hi.
 
 [00:26:28] Caller 3 (Robert):  
-Hi. This I think this may top. You're gluing your lips together.
+Hi. This I think this may top your gluing your lips together.
 
 [00:26:32] Art Bell:  
 No. No, but it's right. It's right up there.
@@ -685,7 +685,7 @@ Right, I've had an odd dream even since then where him and I went shopping, and 
 I couldn't agree more, Terry. I think that there is more to us than just a short physical existence in this life, and I guess that's a conclusion that I've come to after all the years of doing this program. You simply can't do a show like this without beginning to form some conclusions based on mountains of evidence. Now, not all of it reliable, and yes, a lot of what you hear on this show is pure speculation or even in the category of BS. But a lot of it isn't. A lot of it is absolutely true. From person after person after person, not just the guests, but the people that call this program. So I have become convinced, not through any organized religion, not through any wise teaching or anything like that, but through the experience of doing this program over the years, that this physical existence that we lead is not all there is. There is indeed something else, and indeed I believe that our consciousness goes on for whatever that's worth. And that may not be too much to any of you that have not come to the same conclusion. Security guard Mel it is, in Flint, Michigan. Hi.
 
 [01:26:04] Caller 6 (Mel):  
-Hi, Art. Sorry about bailing out on you. I had.
+Hi, Art. Sorry about bailing out on you. I had an unexpected-
 
 [01:26:09] Art Bell:  
 That's right. You're back.
@@ -743,13 +743,10 @@ And and then then he says to me, he looks at me, dumbfounded, and he says, "I ca
 Right.
 
 [01:30:21] Caller 6 (Mel):  
-And I couldn't believe it. And I did have a nice three months off and rest, and went back to work. And I'm back at work. And one day, my boss says to me, he says, "A guy outside wants to talk to you." And I walked out, and it was an ambulance driver sitting there. And they come through all the time, and sometimes stop and have coffee at our garage. And he looked at me; he turned white as a ghost. I said, "What's wrong with you?" He said, "I'm the guy that picked you up dead and took you to the hospital." He said, "You was alive."
-
-[01:30:49] Art Bell:  
-I don't believe it.
+And I couldn't believe it. And I did have a nice three months off and rest, and went back to work. And I'm back at work. And one day, my boss says to me, he says, "A guy outside wants to talk to you." And I walked out, and it was an ambulance driver sitting there. And they come through all the time, and sometimes stop and have coffee at our garage. And he looked at me; he turned white as a ghost. I said, "What's wrong with you?" He said, "I'm the guy that picked you up dead and took you to the hospital." He said, "You was alive. I don't believe it."
 
 [01:30:51] Art Bell:  
-That's absolutely an astounding story, and it kind of puts an exclamation point on what I just said. We are not just the physical beings that we are at the moment. Those of you listening to me, we are much more than that. There's more to us than all of that, and these are the stories that prove it. And over the 20 plus years that I've been doing, you know, the national show right now, I've proven it to myself. And I wonder how many of the rest of you who are long-term listeners could say the same thing. Listening to this program, listening to the people call in with stories like that, and the voice that talked to this man and told him that he would be all right. Individually, they might not mean much. Collectively, they mean everything. Okay, well, let's move to Jim in Lakewood, Ohio. You're on the air, Jim.
+Huh. That's absolutely an astounding story, and it kind of puts an exclamation point on what I just said. We are not just the physical beings that we are at the moment. Those of you listening to me, we are much more than that. There's more to us than all of that, and these are the stories that prove it. And over the 20 plus years that I've been doing, you know, the national show right now, I've proven it to myself. And I wonder how many of the rest of you who are long-term listeners could say the same thing. Listening to this program, listening to the people call in with stories like that, and the voice that talked to this man and told him that he would be all right. Individually, they might not mean much. Collectively, they mean everything. Okay, well, let's move to Jim in Lakewood, Ohio. You're on the air, Jim.
 
 [01:31:45] Caller 15 (Jim):  
 Yeah, hi, Art. Boy, I had a bad day 14 years ago. I stupidly mixed alcohol with a Valium-type drug, and I fell asleep while driving. And I crashed my car into a house that was close to my home, and my entire car went inside the living room of the house through some French windows. And my car kept on trying to go. It blew out the tires. All four tires were blown out. And I was trying to. I didn't know this because I had a severe concussion, and so the amnesia kicked in, and da da da. But I was driving my car like I was still driving while I was in this guy's living room, and he had incredibly nice wood floors. I found out later that I wrecked, but he had. I was driving like in his house. I'm driving like I'm still driving on the street, and I'm smoke was coming, billowing out and everything, and he had to come over and turn the keys off so that I wouldn't make any more smoke in the house, and then because of the wheels burning and all the smoke and everything like that, the guy he turned everything off, but it's really weird that a cop came later, and my car was so buried into this house that the drapes came down on my car. The drapes came down where I went into the house, and the cop that came later said, "Oh, they must have taken Jim's car to the tow yard or something." I was still in the house; my entire car was in the house. I mean, I had a-
@@ -830,13 +827,13 @@ Back when I was 18 years old, I was friends with a news anchor who had relocated
 Oh my god!
 
 [01:42:59] Caller 17 (Sean):  
-Because this is only the tip of the iceberg. So I get off at that. It gets art. It gets so much worse.
+Because this is only the tip of the iceberg. So I get off at that. It gets-Art, it gets so much worse.
 
 [01:43:07] Art Bell:  
 Something. Okay, well, I don't know if I want to hear about how much worse this gets.
 
-[01:43:12] Caller 17 (Sean):  
-That's as disgusting as it gets. The rest is just hilarious. I have to share this. I have to lighten it up because there's a lot of sad stories. I feel bad for these people, but I just we need to make it funny here.
+[01:43:11] Caller 17 (Sean):  
+No, no, no, no, no, no, no, no. That's as disgusting as it gets. The rest is just hilarious. I have to share this. I have to lighten it up because there's a lot of sad stories. I feel bad for these people, but I just we need to make it funny here.
 
 [01:43:22] Art Bell:  
 Okay.
@@ -856,7 +853,7 @@ So this girl I have the crush on has to pick me up.
 Oh my god!
 
 [01:44:26] Caller 17 (Sean):  
-Her AAA card to get my car back down to Portland, and she had to see what had happened about an hour earlier.
+Use her AAA card to get my car back down to Portland, and she had to see what had happened about an hour earlier.
 
 [01:44:37] Art Bell:  
 I think I would have kept on driving. I don't know what I would have done
@@ -1141,10 +1138,10 @@ Yeah. Did you quit smoking after that?
 Actually, I'm smoking right now while I'm talking to you.
 
 [02:06:36] Art Bell:  
-Well, my advice is my advice, John, is to quit while you're still young. And I'm doing my darnest, but I'm not doing as well as I wish I could. What I really need to do is to throw them down. I mean, I'm really down to about three or four a day, except when I'm on the air. And I should just throw them down and be absolutely done with it. And I know that in every fiber in my body. Kind of like the experiences that we're hearing about tonight. You know, the people who are having these worst days, and they sort of felt it. They sort of knew it, but they kind of ignored it. And it'll get you. Wildcard line, Jeremy and Mississippi, you're on the air.
+Well, my advice is my advice, John, is to quit while you're still young. And I'm doing my darnest, but I'm not doing as well as I wish I could. What I really need to do is to throw them down. I mean, I'm really down to about three or four a day, except when I'm on the air. And I should just throw them down and be absolutely done with it. And I know that in every fiber in my body. Kind of like the experiences that we're hearing about tonight. You know, the people who are having these worst days, and they sort of felt it. They sort of knew it, but they kind of ignored it. And it'll get you. Wildcard line, Jeremy in Mississippi, you're on the air.
 
 [02:07:21] Caller 24 (Jeremy):  
-Hey, Art, how you doing? Dylan, Art,
+Hey, Art, how you doing? Hello, Art?
 
 [02:07:25] Art Bell:  
 I'm fine.

@@ -222,10 +222,16 @@ Well, no, actually, it's not the first time. I just happened to get through on t
 Oh no, dear. That's a violation of all that is sacred.
 
 [00:32:42] Caller 4:  
-Oh, well, you'll have to forgive me, Mr. Bell.
+Oh, well -
+
+[00:32:43] Art Bell:  
+This is, this is -
+
+[00:32:44] Caller 4:  
+You'll have to forgive me, Mr. Bell.
 
 [00:32:45] Art Bell:  
-I can't.
+No, no, I can't. This -
 
 [00:32:46] Caller 4:  
 I have so much stuff. I got.
@@ -1188,7 +1194,7 @@ There's a big. You mentioned the FDA. There's a big controversy now about whethe
 My view is that the FDA really slows down these innovations. And what we're not giving enough weight is what is the cost of delaying life-saving treatments? If you have a drug that could really reduce heart attacks, and the FDA, because it's getting all this pressure to be careful, delays it an extra year, two years, three years, how many people are going to die as a result of that? But that seems to get no political pressure because people have been dying from these diseases, you know, for a long time, and nobody blames the FDA for dying from a disease. Whereas, you know, a few people die of a drug that's approved, and you know, and then there's congressional hearings and all kinds of political fallout. So they're in tremendous pressure not to approve things, and if they don't approve something, nobody gives them a hard time for failing to approve something. You know, God forbid they approve something, and then some people die. You know, a few people die in gene therapy trials, and there are congressional hearings, and all the research was stopped for six months. I mean, how many - you could make a strong case that hundreds of thousands of people ultimately will die as a result of that delay. But you can't name them because it's a very diffuse phenomenon. So, in my view, we need to balance the cost of delay, and nothing is risk-free. And God knows these diseases, like heart disease and cancer, which we're gaining the tools to make you know progress against, are not free of risk. I mean, you know, millions of people die each year across the world and from these diseases.
 
 [01:44:01] Art Bell:  
-True.
+True, and -
 
 [01:44:02] Ray Kurzweil:  
 I'm distressed at the you know this pressure for the FDA to slow things down. I mean, they're going to react like a bureaucracy and just slow everything down, and that's going to ultimately you know extend human suffering.
@@ -1599,7 +1605,13 @@ And he does it again, and again, and again, and there's stories over and over ag
 And your point being?
 
 [02:19:12] Caller 13:  
-The point being that what do you want from your kids? You want your kids to better themselves. You want them to be better than you are. And I mean, not to say we should go out and become gods, but people have a problem saying that that's what you're doing. You're playing God. You're trying to create life. You're trying to -
+The point being that what do you want from your kids? You want your kids to better themselves. You want them to be better than you are. And I mean, not to say we should go out and become gods, but people have a problem saying that that's what you're doing. You're playing God. You're trying to create life.
+
+[02:19:28] Art Bell:  
+Yeah.
+
+[02:19:29] Caller 13:  
+You're trying to -
 
 [02:19:29] Art Bell:  
 Yeah.

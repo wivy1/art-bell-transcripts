@@ -884,7 +884,19 @@ I recall the incident. I recall the time. I recall everything about it, includin
 Yeah, there were a lot of rumors, a lot of partial information circulating. I frankly have no idea what happened there.
 
 [01:38:06] Art Bell:  
-All right, I'm going to jump subjects. Joy in Santa Cruz is right. She, you know, I get these computer messages through the wormhole, she says. "Wait, what? Clinton's injured knee was caused by the Phoenix Lights while he was in Florida. Please ask Peter to explain this. I'm totally confused." I remember we broke off at that point. Never explained it. Yes, yes.
+All right, I'm going to jump subjects. Joy in Santa Cruz is right. She, you know, I get these computer messages through the wormhole, she says. "Wait, what? Clinton's injured knee was caused by the Phoenix Lights while he was in Florida. Please ask Peter to explain this. I'm totally confused."
+
+[01:38:25] Peter Davenport:  
+Yeah.
+
+[01:38:26] Art Bell:  
+I remember we broke off at that point. Never explained it.
+
+[01:38:29] Peter Davenport:  
+Yes.
+
+[01:38:29] Art Bell:  
+Yes.
 
 [01:38:30] Peter Davenport:  
 I left our audience hanging at the break, and I apologize for that. But let me put the pieces together in the order in which I see them.
@@ -1070,10 +1082,7 @@ And today's politics reflects exactly that. All right, well, hold tight. When we
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [02:01:19] Art Bell:  
-By the way, for the person on the wormhole, yes, Hawaii and Alaska can call MITD51. We lump them in with North America, so no problem. MITD51. In fact, let me give out the numbers generally. We are going to. It's very unusual for Peter to take questions or comments. So if you would like to say something, it's area code 952-225-5278. We're not taking sighting reports tonight. Once again, unless there's something obviously really going nuts out there, this is more of a. Peter said some amazingly profound things tonight. In fact, probably the most profound, in my opinion, of his career. So again, the public number 952-225-5278. Here is Peter. It's been an amazing night, Peter, with you. It really has.
-
-[02:02:17] Art Bell:  
-Here comes a caller from, I think, Atlanta. Atlanta, hello.
+By the way, for the person on the wormhole, yes, Hawaii and Alaska can call MITD51. We lump them in with North America, so no problem. MITD51. In fact, let me give out the numbers generally. We are going to. It's very unusual for Peter to take questions or comments. So if you would like to say something, it's area code 952-225-5278. We're not taking sighting reports tonight. Once again, unless there's something obviously really going nuts out there, this is more of a. Peter said some amazingly profound things tonight. In fact, probably the most profound, in my opinion, of his career. So again, the public number 952-225-5278. Here is Peter. It's been an amazing night, Peter, with you. It really has. Here comes a caller from, I think, Atlanta. Atlanta, hello.
 
 [02:02:24] Caller 1:  
 Yes. Good evening, Art. Good evening, Peter.
@@ -1235,7 +1244,13 @@ I think the latter are. I think they're physical beings like us. They build tool
 Okay. Hello there. You're on the air with Peter Davenport.
 
 [02:14:13] Caller 4:  
-Hi, Art. Thank you for taking my call. And hi, Peter. Thank you for a very riveting episode today. I just have one quick question, and I'm wondering if you've looked into any possible connection through the growth spurt in technology during the space race with a possible contact event, because it just seems suspicious that humanity could progress so quickly within such a short period of time.
+Hi, Art. Thank you for taking my call. And hi, Peter. Thank you for a very riveting episode tonight. I just have one quick question,
+
+[02:14:18] Peter Davenport:  
+You bet.
+
+[02:14:19] Caller 4:  
+And I'm wondering if you've looked into any possible connection through the growth spurt in technology during the space race with a possible contact event, because it just seems suspicious that humanity could progress so quickly within such a short period of time.
 
 [02:14:36] Art Bell:  
 Actually, very, very, very good question. In view of what Peter's said already, how about it, Peter?
@@ -1307,7 +1322,13 @@ Yeah, I think you're right, Art, and I'm very concerned about what's going on. W
 Many times. Thank you, my friend.
 
 [02:18:46] Peter Davenport:  
-Thank you very much. It's been a great pleasure, Art. I really appreciate it.
+Thank you very much. It's been a great pleasure, Art.
+
+[02:18:48] Art Bell:  
+Have a-
+
+[02:18:48] Peter Davenport:  
+I really appreciate it.
 
 [02:18:50] Art Bell:  
 I do too. Good night, Peter.

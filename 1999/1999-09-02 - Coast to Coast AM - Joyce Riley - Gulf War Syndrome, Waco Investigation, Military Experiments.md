@@ -188,7 +188,7 @@ Okay, one last thing here.
 Yes.
 
 [00:28:49] Caller 2 (Tim):  
-The movie The Matrix. The.
+The movie The Matrix. The - you seen it?
 
 [00:28:52] Art Bell:  
 I just saw the movie.
@@ -471,13 +471,13 @@ Cornell Law, and it's 1520A.
 Yes, and so they have now almost made it even easier to experiment by the DoD or one of their contractors, and we're in the same situation, only worse. So it is now up to us because if they are allowed to experiment upon us without our consent, then we have given them carte blanche to use us. We have been sitting at the table braiding the rope, and it is now time that we take off the shackles and say, "How dare you?" Just like Gulliver's Travels and the Lilliputians, we have allowed one strand at a time to tie us down, and this is how we're breaking those strands. And the American public, every one of you out there, if you are not doing something actively to fight this, then you are participating in it. There is - silence is consent.
 
 [01:05:01] Art Bell:  
-I mean, everything is being done. For example, with respect to Donna, so that all benefits will not be given, that they will not admit anything. Records are disappearing. All of this kind of thing happening is just not kind of thing that a nation that I came to, that I grew up in, is not the kind of thing we did. Past tense, huh? Not the kind of thing we did before. At least I don't think we did. But anyway, listen, Joyce. We've got a lot of things to cover now. You've got something new, some new variant of some horrid little parasite. What can you tell me about?
+I mean, everything is being done. For example, with respect to Donna, so that all benefits will not be given, that they will not admit anything. Records are disappearing. All of this kind of thing happening is just not kind of thing that a nation that I came to, that I grew up in, is not the kind of thing we did. Past tense, huh? Not the kind of thing we did before. At least I don't think we did. But anyway, listen, Joyce. We've got a lot of things to cover now. You've got something new, some new variant of some horrid little parasite. What can you tell me about this?
 
 [01:05:40] Joyce Riley:  
 Okay, do we have just to the top of the hour to cover this?
 
 [01:05:42] Art Bell:  
-Yeah.
+Yeah. Mm-hmm.
 
 [01:05:43] Joyce Riley:  
 Okay, what we have now among Gulf War veterans is a parasite that is inflicting these Gulf War veterans in a tragic way. It comes out of the skin. Now this is going to sound so horrific, but I must tell you, and I must preface it by saying, the biological experiments that were transacted during the Gulf War, are now becoming full force. These Gulf War veterans, and I have now talked to four of them, are now having sores that come upon their skin, and out of that skin it bleeds, and a worm eats its way through to the surface of the skin. When that happens, there is pain, there is biting pain, and then the worm usually stays alive for about an hour and then dies. These records are all missing from the VA. I have been to the VA personally myself to find records, and these records are all being sanitized.
@@ -1071,10 +1071,10 @@ And also, we had a special Oklahoma County grand jury that looked into a lot of 
 Well, I'll tell you, I don't automatically buy into any conspiracy. It's not the first thing that you jump to believe, or a reasonable person would jump to believe. But that doesn't mean there are not conspiracies. And as you can see now in the press, sir, we're now being told that at Waco, gee whiz, a lot of things were used that they said weren't used. And how many years have gone by? Now the subpoenas are flying, and all of a sudden it's a big deal again. So,
 
 [02:04:46] Caller 5 (Mark):  
-Oh, I'm not.
+Oh, I'm not doubting that -
 
 [02:04:46] Art Bell:  
-I mean, how do you digest that?
+I mean, how do you digest that? I mean -
 
 [02:04:48] Caller 5 (Mark):  
 I'm not doubting that there's disinformation. I'm just saying that it doesn't do anybody any good to counter disinformation from the government with misinformation from the civilians.
@@ -1524,7 +1524,7 @@ I also wanted to ask Art something. Art, do you remember right after the Oklahom
 Oh yes, I recall.
 
 [02:31:17] Caller 12:  
-Yeah,
+Yeah, did -
 
 [02:31:17] Art Bell:  
 People said a lot of things.
@@ -1800,7 +1800,13 @@ Wait.
 Well, first of all, my dear, you cannot use that kind of language.
 
 [02:51:57] Caller 19:  
-I apologize. Okay. You know what?
+I apologize. Okay.
+
+[02:51:58] Art Bell:  
+You know that -
+
+[02:51:59] Caller 19:  
+You know what?
 
 [02:52:00] Art Bell:  
 Yes, what?

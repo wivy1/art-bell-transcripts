@@ -139,7 +139,7 @@ It was just a few blocks down the street, and when I was in Oklahoma City, of co
 All right, Ken, what do you think? First of all, did you have in that collection photographs that are now not available from NASA?
 
 [00:11:51] Ken Johnston:  
-Well, from what I understand from the photographic experts, the prints that I have and the negatives and film strips that I have. these were made off of the first generation, the originals, and that the data that they're able to extract from it, and things that we can see in those, is so far so appeared anything they've been able to get from other repositories. That I guess the answer is yes. There's a lot of things in there that you can see that you wouldn't ordinarily be able to find on material that you'd get from other sources.
+Well, from what I understand from the photographic experts, the prints that I have and the negatives and film strips that I have. these were made off of the first generation, the originals, and that the data that they're able to extract from it, and things that we can see in those, is so far superior to anything they've been able to get from other repositories. That I guess the answer is yes. There's a lot of things in there that you can see that you wouldn't ordinarily be able to find on material that you'd get from other sources.
 
 [00:12:24] Art Bell:  
 All right. Well, you're the photographic person, so I'll ask you a hard question.

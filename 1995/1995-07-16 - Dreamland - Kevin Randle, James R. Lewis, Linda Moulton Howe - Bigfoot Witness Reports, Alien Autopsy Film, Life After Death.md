@@ -345,11 +345,8 @@ Yes, correct.
 [00:21:36] Art Bell:  
 All right, Dr. Lewis. I don't have a great bio on you, so before we get started, I've got information about you, but not about how you got from there to here. Can you give us a thumbnail sketch?
 
-[00:21:50] James R. Lewis:  
-Okay.
-
 [00:21:52] James R. Lewis:  
-Well, when I finished school back in the late '80s, I went to graduate school in religious studies at the University of North Carolina. There weren't a great number of teaching, yet regular university teaching jobs, and I just kind of found myself drifting into to writing. And I was very fortunate; I got hooked up with a reference book company that allowed me to write very interesting encyclopedias, and I've written a series.
+Okay, well, when I finished school back in the late '80s, I went to graduate school in religious studies at the University of North Carolina. There weren't a great number of teaching, yet regular university teaching jobs, and I just kind of found myself drifting into to writing. And I was very fortunate; I got hooked up with a reference book company that allowed me to write very interesting encyclopedias, and I've written a series.
 
 I've done one on dreams. I've done one on astrology, and this one on afterlife. And in the fall, I have one coming out on angels. And
 
@@ -434,7 +431,13 @@ Same problem channeling.
 Yes, and but I think if you look at what the association of past life therapies and research, I think that's what they're called. The evidence they produce is that most most of the people who they regress turn out to be you know just Joe the farmer or barmaid or somebody, and their evidence is a lot more more convincing to me than a lot of the flashier kinds of things, and I think that I mean I guess I tend to believe in reincarnation and-
 
 [00:26:58] Art Bell:  
-Okay, then my question stands. Or then you agree with me. People say conscious will that we continue. To me, a continuation, and maybe it's just not enough enough depth of understanding on my part, but a continuation would entail a continuation of conscious awareness as we now understand it, and that doesn't seem to fit into the reincarnation philosophy.
+Okay, then my question stands. Or then you agree with me. People say conscious- well, that we continue.
+
+[00:27:07] James R. Lewis:  
+Yeah.
+
+[00:27:07] Art Bell:  
+To me, a continuation, and maybe it's just not enough enough depth of understanding on my part, but a continuation would entail a continuation of conscious awareness as we now understand it, and that doesn't seem to fit into the reincarnation philosophy.
 
 [00:27:25] James R. Lewis:  
 Well, just because we forget, I mean, if I were to ask you, you know, if I were to say exactly one year ago, Art, what were you doing? Where were you?
@@ -727,17 +730,21 @@ Gosh, I'm trying. I don't believe. I believe that there was some sort of agreeme
 That's right.
 
 [00:47:00] James R. Lewis:  
-That he was to send to her, and so after he passed on, his wife went to all these various mediums and psychics, and again, if I remember correctly, none of them were able to satisfy her that they were in communication with her husband, as of yet, right?
+That he was to send to her, and so after he passed on, his wife went to all these various mediums and psychics, and again, if I remember correctly, none of them were able to satisfy her that they were in communication with her husband.
 
-So, but that that was the kind of experiment that a lot of spiritualists were interested in. There was, particularly the British, were very interested in trying to prove existence of life after death, and they made all kinds of agreements. Like after I die, whoever dies first, the other will try to do it, and will convince them by saying, "Let's this, that, and the other," and- And I don't know. I mean, I mean, they went on and did all kinds of experiments, and it just kind of seems like that movement just kind of faded out.
+[00:47:17] Art Bell:  
+As of yet.
 
-There were so many hoaxes involving mediums that it kind of as clouded it all up?
+[00:47:18] James R. Lewis:  
+Right. So, but that that was the kind of experiment that a lot of spiritualists were interested in. There was, particularly the British, were very interested in trying to prove existence of life after death, and they made all kinds of agreements. Like after I die, whoever dies first, the other will try to do it, and will convince them by saying, "Let's this, that, and the other," and- And I don't know. I mean, I mean, they went on and did all kinds of experiments, and it just kind of seems like that movement just kind of faded out.
 
-[00:48:00] Art Bell:  
-Yes.
+There were so many hoaxes involving mediums that it kind of, uh, as a-
+
+[00:47:59] Art Bell:  
+Clouded it all up?
 
 [00:48:00] James R. Lewis:  
-That it made the general public look skeptically on all mediums, mediums, even the ones who were at least attempting to be serious.
+Yes, that it made the general public look skeptically on all mediums, mediums, even the ones who were at least attempting to be serious.
 
 [00:48:12] Art Bell:  
 I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.
@@ -813,7 +820,25 @@ Fascinating, Doctor. Hold on just one moment. We'll be right back to you. My gue
 Back briefly to the subject of UFOs. Don't forget, we have the five most incredible still photographs of the alleged Roswell autopsy that you've ever seen. They're on our bulletin board. It's open 24 hours a day, up to 28 baud rate at the telephone numbers area code 702-727-1709. 702-727-1709. It is not the only source of information, though. UFO Facts is another. It is a it's a newsletter which is just absolutely packed with the kind of info all of you I know are looking for. Hard data on UFO sightings, encounters, abductions, everything that's going on as it goes on. Gleaning information from all around the country and the world, UFO Facts newsletter is put together by a staff of very professional journalists, and sent to you every month, so you know what's going on. The phone number, free to call, free phone number. Anyway, 1-800-830-9830.
 
 [00:55:01] Art Bell:  
-Back now to Doctor Lewis. Doctor Lewis, let me ask you. We're moving through a lot of territory here before we get phone lines open. Thank you. Is there magic? Is there magic? Is there magic? As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
+Back now to Doctor Lewis. Doctor Lewis, let me ask you. We're moving through a lot of territory here before we get phone lines open.
+
+[00:55:09] James R. Lewis:  
+Thank you.
+
+[00:55:10] Art Bell:  
+Is there magic?
+
+[00:55:12] James R. Lewis:  
+Is there magic?
+
+[00:55:13] Art Bell:  
+Is there magic?
+
+[00:55:16] James R. Lewis:  
+Um-
+
+[00:55:18] Art Bell:  
+As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
 
 [00:55:38] James R. Lewis:  
 Well, to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in every major religious tradition in the world. And
@@ -913,7 +938,13 @@ All right.
 New kind of law.
 
 [01:02:42] Art Bell:  
-I do want you to promote your books. Now, you have just written a book on angels, and I here's a kind of a weird thing, doctor, that I'll pass on to you. A lot of people that have been researching UFOs, researching the spirit world, suddenly for some reason have turned angels, and angels are suddenly all the rage. Yeah, all the rage. What's going on with angels?
+I do want you to promote your books. Now, you have just written a book on angels, and I here's a kind of a weird thing, doctor, that I'll pass on to you. A lot of people that have been researching UFOs, researching the spirit world, suddenly for some reason have turned angels, and angels are suddenly all the rage.
+
+[01:03:04] James R. Lewis:  
+Yeah.
+
+[01:03:05] Art Bell:  
+All the rage. What's going on with angels?
 
 [01:03:11] James R. Lewis:  
 Well, it depends on the perspective you want to take on that. I mean, I think that most religious people have always believed that there were angels, but they haven't they hadn't really stressed them. I mean, if you look through the Bible, there are constant references to angels.
@@ -1040,7 +1071,19 @@ I have a question. How do people get possessed? I mean, are they open to it in s
 Okay, it's a good question. I mean, can she put on some metal helmet or something and not not be possessed? Or even more to the point, would an irrational fear of being possessed possibly be more likely to lead to it?
 
 [01:10:00] James R. Lewis:  
-I think what I have seen in the among contemporary psychologists who give possession some degree of serious attention, what they say is that the people who are most likely to be possessed are people who are very negative, who you know, right off from the get go, don't feel very positive about this life, or people who are involved in some other kind of escapism like drugs, in some ways they have already taken a step back from this life, and that that allows a space, so to speak, a vacuum, right, for another spirit, entity, soul, whatever, to step into that vacuum.
+I think what I have seen in the among contemporary psychologists who give possession some degree of serious attention, what they say is that the people who are most likely to be possessed are people who are very negative, who you know, right off from the get go, don't feel very positive about this life, or people who are involved in some other kind of escapism like drugs, in some ways they have already taken a step back from this life, and that that allows a space, so to speak.
+
+[01:10:40] Art Bell:  
+A vacuum.
+
+[01:10:41] James R. Lewis:  
+Right.
+
+[01:10:42] Art Bell:  
+That's g-
+
+[01:10:42] James R. Lewis:  
+For another spirit, entity, soul, whatever, to step into that vacuum.
 
 [01:10:49] Art Bell:  
 You know what? That might sell better than just say no. Doctor, stay right there. We'll be right back to you. You're listening to Dreamland. I'm Art Bell.
@@ -1534,10 +1577,10 @@ Okay, and I think you need to be a little bit kinder to the people calling into 
 Well, you think I'm mean?
 
 [01:39:34] Caller 11 (Bob):  
-Well, a little bit. I mean, I've heard you hang up on some people. Should we?
+Well, a little bit. I mean, I've heard you hang up on some people. You should at least, you know, like-
 
 [01:39:38] Art Bell:  
-You know, like, yeah. There are certain rules, Bob, to the show. No, no radios on in the background, that sort of thing. And I do adhere strictly to those rules. Do you have a question?
+Yeah, there are certain rules, Bob, to the show. No, no radios on in the background, that sort of thing. And I do adhere strictly to those rules. Do you have a question?
 
 [01:39:49] Caller 11 (Bob):  
 No, I just wanted to tell you now, be a little bit nicer.
@@ -1578,7 +1621,7 @@ People who that like woman who called in before and talked about
 Okay, well, I'm sorry. I have to move on. On the first-time caller line, you're on the air with Doctor Lewis.
 
 [01:40:55] Caller 13:  
-Hi, are Doctor Lewis?
+Hi, Art. Doctor Lewis?
 
 [01:40:56] Art Bell:  
 Very quickly, ma'am.

@@ -425,10 +425,10 @@ Specifically for the HAARP project.
 Specifically for the HAARP project, he was awarded three patents.
 
 [00:32:15] Art Bell:  
-Three patents.
+Three patents. One of which-
 
 [00:32:15] William Thomas:  
-One of the first position on August 11th, '87.
+The first was issued on August 11th, '87.
 
 [00:32:18] Art Bell:  
 Yes, sir.
@@ -643,10 +643,10 @@ And I'd like to say hi to William.
 Hello.
 
 [00:55:15] Caller 1:  
-Two years to get on.
+It took me two years to get on here.
 
 [00:55:17] Art Bell:  
-You're going to have to yell at us on your.
+You're going to have to yell at us, hon. You're not-
 
 [00:55:19] Caller 1:  
 This is the perfect night to call you. We about August last year. I think somebody called in to tell us that the China dust that fell on Portland it was really hazy and smoggy for three days, and after that, there were a lot of people started getting very sick, and I started to feel like I had pneumonia. And ever since that point, about the middle of September, I couldn't breathe. So, I am now on steroids for several months now with these new antibiotics. They can't figure out what's wrong with me, and they finally got a nebulizer, which is an albuterol pipe that I have to have with me at my house. But the other thing is about the gel. About the last it was August, also last year, Yakima had called in to one of the stations here in Portland and said that there was this gel all over this area of the town, and it was all over everywhere. And they said, well, the next day you know what it was. And then the next day they said, "Well, authorities said that it was lawn additive, and everybody just accepted that." But the pictures you saw on TV were firemen scraping it up off the streets and the sidewalks and wiping it off cars, and that made me want to pull out a video that I taped from Old Strange Universe about the city up there in Washington near the coast that also had that gel all over town, and the woman's three cats died, everybody was getting sick, and then the sheriff wanted to know what was going on. They called the Air Force base up there, and they said, "Well, we've been experimenting off the coast. It could be blown up jellyfish." This is what they said.
@@ -829,10 +829,10 @@ I was talking to people 8 years ago about this spraying on the military, and I c
 What else did the pilot tell you while his laundry was washing?
 
 [01:05:22] Caller 4 (Rob):  
-Well, basically, he said that they did this all the time to check the different spray patterns of you know toxins over an area that they wanted to do a chemical spray that they would be able to see through all the people that got sick and went into the hospitals and you know doctors and stuff, and they could see the spray pattern in an area. Well, you know, this really got my interest up in all this, and the HAARP stuff came out, and I started studying about frequency and color, and I've been doing that for a long time, and I've come to the conclusion that HAARP is just basically a frequency play, and what they can do is not only through the mind control aspects of the HAARP project, but also through the different virals that they've been able to study and the multiple frequency patterns off of these viruses, they can put them right in the rain clouds and rain down on people. And then their immunization system, if it isn't up to par, they just catch whatever it is that they put on these frequencies. And I know it because I've been watching it go on for a long time. I mean, and believe it or not, I don't know. I know, Art, you've had a long, long time talking about if they can do time travel or not. But Preston Nichols in the Montauk Project is tied right into this HAARP thing. I mean, just like handling.
+Well, basically, he said that they did this all the time to check the different spray patterns of you know toxins over an area that they wanted to do a chemical spray that they would be able to see through all the people that got sick and went into the hospitals and you know doctors and stuff, and they could see the spray pattern in an area. Well, you know, this really got my interest up in all this, and the HAARP stuff came out, and I started studying about frequency and color, and I've been doing that for a long time, and I've come to the conclusion that HAARP is just basically a frequency play, and what they can do is not only through the mind control aspects of the HAARP project, but also through the different virals that they've been able to study and the multiple frequency patterns off of these viruses, they can put them right in the rain clouds and rain down on people. And then their immunization system, if it isn't up to par, they just catch whatever it is that they put on these frequencies. And I know it because I've been watching it go on for a long time. I mean, and believe it or not, I don't know. I know, Art, you've had a long, long time talking about if they can do time travel or not. But Preston Nichols in the Montauk Project is tied right into this HAARP thing. I mean, just like hand in glove.
 
 [01:06:39] Art Bell:  
-I know it's all Tesla related as well. Here's an interesting question because it stamps a little bit of what we're talking about. It causes you to have to repeat something, but it's, Art, I'm very interested in hearing more about the HAARP patents, whether it's weather control reference and its weather control reference. If you get this while your guest is still on, would you please ask him to elaborate on this? He mentioned a date, but does he have, in fact, a patent number?
+Oh, I know. I know. It's all Tesla related as well. Here's an interesting question because it stamps a little bit of what we're talking about. It causes you to have to repeat something, but it's, Art, I'm very interested in hearing more about the HAARP patents, whether it's weather control reference and its weather control reference. If you get this while your guest is still on, would you please ask him to elaborate on this? He mentioned a date, but does he have, in fact, a patent number?
 
 [01:07:10] William Thomas:  
 Patent number?
@@ -1096,7 +1096,7 @@ Almost immediately, that is within a day or two, pets are immediately affected. 
 Caller.
 
 [01:30:57] Caller 9 (Mike):  
-Oh wow. You know, Art, I remember here a couple years ago. I think maybe Wednesday or Thursday. Ah, you were talking to somebody who was saying that. And scientists going around to old burial sites from around the First World War, looking for strains of Spanish influenza.
+Oh wow. You know, Art, I remember here a couple of your shows ago. I think maybe Wednesday or Thursday. Ah, you were talking to somebody who was saying that. And scientists going around to old burial sites from around the First World War, looking for strains of Spanish influenza.
 
 [01:31:15] Art Bell:  
 That's correct.
@@ -1371,7 +1371,13 @@ Zach, do you have any local print news reports of the hospitals filling up or th
 I'm sure I do somewhere because my parents recycle newspapers. I'm sure we have.
 
 [01:59:46] Art Bell:  
-We have multiple reports actually of hospital emergency rooms filling up with something that the hospitals didn't understand. They called it the flu, but it wasn't quite the flu.
+We have multiple reports, actually-
+
+[01:59:48] Caller 14 (Zach):  
+Yeah.
+
+[01:59:48] Art Bell:  
+Of hospital emergency rooms filling up with something that the hospitals didn't understand. They called it the flu, but it wasn't quite the flu.
 
 [01:59:56] William Thomas:  
 Exactly.
@@ -1392,7 +1398,7 @@ Right. They were. They were so full. They didn't have room for them. Like to acc
 Yep. All right. Thank you very much, caller. Wildcard line, you're on the air with William Thomas.
 
 [02:00:22] Caller 15 (Victor):  
-How you doing, with the HAARP?
+How you doing this evening, Art?
 
 [02:00:23] Art Bell:  
 Well, I don't know. It depends on how you mean the nature of the question. What's on your mind?

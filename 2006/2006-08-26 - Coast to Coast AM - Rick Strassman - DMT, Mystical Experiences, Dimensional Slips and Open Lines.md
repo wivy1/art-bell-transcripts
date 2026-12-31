@@ -35,7 +35,7 @@ How do you feel tonight? And I'm looking at the National Hurricane Center, and d
 Well, I - we're prepared. I mean, we always have. I'm almost 30 years old, and this will probably be hurricane number 20 for me in my lifetime. So you know, I am accustomed to dealing with them coming at us. And after actually after Katrina, you know, I kind of know where the water level is. I know where sea level is, and I know where a foot above sea level is in the inner city.
 
 [00:18:39] Art Bell:  
-A foot above sea level.
+Mm-hmm. A foot above sea level.
 
 [00:18:41] Caller 1 (Eric):  
 So in the event of a levee breach, I know how deep it could get. Basically.
@@ -711,10 +711,10 @@ All right. That's all right.
 But here's my thinking about it: If someone is so advanced that they've already figured out anti-gravity to be able to visit the Earth, then they're not using radio waves or anything remotely resembling radio waves to communicate with. Because if I tried to call you and using radio waves, it would take 20 billion years for a radio wave to go across the universe, and 20 billion years for it to come back. Well, if they figured out anti-gravity, then they're communicating with gravity waves, and somebody has -
 
 [01:08:21] Art Bell:  
-Right. Well, let me just stop you and correct you a little bit. It would be about, by current estimates, 15 billion years to get to the edge of the universe at the speed of light. So you're talking about light years, and they just recently corrected themselves. Who's "they"? The scientists involved, indicating that the universe is about 15. It was earlier thought to have been about 13 billion years old. Last week, or was it the previous week? They said, "Oops, no, it's actually about 15 billion years old." But he's absolutely correct. It would take radio traveling at the speed of light entirely 15 billion years to get to what we now regard as the edge of the universe. I wonder if they can miss it by 2 billion years. How really far out or closer than they believe it to be? It really is. I just wonder about that. To have that kind of error margin would indicate to me that it could be a whole lot closer or a whole lot farther away than they know. And I guess I'll leave it at that. West of the Rockies, you're on the air.
+Right. Well, let me just stop you and correct you a little bit. It would be about, by current estimates, 15 billion years to get to the edge of the universe at the speed of light. So you're talking about light years, and they just recently corrected themselves. Who's "they"? The scientists involved, indicating that the universe is about 15. It was earlier thought to have been about 13 billion years old. Last week, or was it the previous week? They said, "Oops, no, it's actually about 15 billion years old." But he's absolutely correct. It would take radio traveling at the speed of light entirely 15 billion years to get to what we now regard as the edge of the universe. I wonder if they can miss it by 2 billion years. How really far out or closer than they believe it to be? It really is. I just wonder about that. To have that kind of error margin would indicate to me that it could be a whole lot closer or a whole lot farther away than they know. And I guess I'll leave it at that. West of the Rockies, you're on the air. Hi.
 
 [01:09:27] Caller 10 (Mark):  
-Hi, Art. This is Mark at Fallon, Nevada.
+Art, this is Mark at Fallon, Nevada.
 
 [01:09:30] Art Bell:  
 Yes, sir.
@@ -786,13 +786,25 @@ Kind of gray blues, something like that.
 Yeah.
 
 [01:14:28] Caller 11 (Steve):  
-There were couples. It could be a man and a woman, but there were female and men. It could be two men. I just couldn't believe what I was seeing. I said, "What?"
+There were couples. It could be a man and a woman, but there were female and men. It could be two men. I just couldn't believe what I was seeing. I said, "What's going on?"
 
 [01:14:37] Art Bell:  
-All right, so you went from an area. Describe the area that you had been in. You were on a bench, you say, and what was the gas station? Must have been there close by or what?
+All right, so you went from an area. Describe the area that you had been in. You were on a bench, you say, and -
+
+[01:14:45] Caller 11 (Steve):  
+Well -
+
+[01:14:45] Art Bell:  
+What was it? The gas station must have been there close by or what?
 
 [01:14:48] Caller 11 (Steve):  
-That's that sort of thing. Just stopped to get some water or whatever it was at that time and sat down, and then boom! I was just like I'm saying, I couldn't believe what I was seeing, and you know that's why I was interested. And when you said slipped into another dimension, because I think this qualifies for that, because I was in the same space, but I was in their dimension. And I at the time I was more nervous about it, like I was intruding, and you know I was going to be found out. But -
+Yeah. That's that sort of thing. Just stopped to get some water or whatever it was at that time and sat down, and then boom! I was just like I'm saying, I couldn't believe what I was seeing, and you know that's why I was interested. And when you said slipped into another dimension, because I think this qualifies for that.
+
+[01:15:03] Art Bell:  
+Yes.
+
+[01:15:04] Caller 11 (Steve):  
+Because I was in the same space, but I was in their dimension. And I at the time I was more nervous about it, like I was intruding, and you know I was going to be found out. But -
 
 [01:15:15] Art Bell:  
 No, no, no, this absolutely qualifies. It's exactly what I was talking about. Do you recall the kind of dress people were in? Was it normal contemporary dress or what?

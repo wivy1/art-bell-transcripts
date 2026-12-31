@@ -227,19 +227,25 @@ Yeah, yeah. I mean, if there's only one case of demonic possession in my entire 
 Are there degrees of possession?
 
 [00:22:44] Jack Ashcraft:  
-Yes. Well, not necessarily possession, but demonic activity, influence over the individual, everything starting from diabolic temptation. In other words, a temptation to do things that goes beyond normal temptations. That becomes consuming, something you just can't avoid anymore. It's in your every thought,
+Yes. Well, not necessarily possession, but demonic activity, influence over the individual, everything starting from diabolic temptation. In other words, a temptation to do things that goes beyond normal temptations. That becomes consuming, something you just can't avoid anymore. It's in your every thought, and-
 
-[00:23:09] Art Bell:  
+[00:23:13] Art Bell:  
 Like drugs, alcohol, women?
 
 [00:23:17] Jack Ashcraft:  
 Yes, any of those things.
 
 [00:23:18] Art Bell:  
-All those.
+All those. Yes.
 
 [00:23:19] Jack Ashcraft:  
-Yes, those are all hooks, enticements to deeper demonic influence, and that generally leads to obsession. You know, you're obsessed with a particular level or area of sinful activity, self-destructive activity, and the next step beyond that, well, would be oppression. First, I would say oppression is first precedes obsession. Oppression is the best way to think about that is you've read the story of Job and how Job was attacked in sacred scripture and Satan took away everything from him, his children, his wife, you know, everything.
+Those are all hooks, enticements to deeper demonic influence, and that generally leads to obsession. You know, you're obsessed with a particular level or area of sinful activity, self-destructive activity, and the next step beyond that, well, would be oppression. First, I would say oppression is first precedes obsession. Oppression is the best way to think about that is you've read the story of Job and how Job was attacked in sacred scripture and Satan took away everything from him, his children, his wife,
+
+[00:24:07] Art Bell:  
+Yes, yes, yes.
+
+[00:24:07] Jack Ashcraft:  
+his fam- you know, everything.
 
 [00:24:09] Art Bell:  
 Yes,
@@ -535,13 +541,25 @@ No, not at all. And the thing is that because you do it because you love it, you
 Money. I surely hope that's true. Yes, and it is. I mean, it's true of me. I just hope that it's true. I mean, if money comes to you anyway, I hope it doesn't doom you.
 
 [00:59:29] Jack Ashcraft:  
-Well, unfortunately, it's not true of many in the ministry. I mean, televangelists for a lot of. I mean, come on. There's all the evidence we need.
+Well, unfortunately, it's not true of many in the ministry. I mean, televangelists for a lot of. I mean, come on.
+
+[00:59:39] Art Bell:  
+Oh, yeah.
+
+[00:59:39] Jack Ashcraft:  
+There's all the evidence we need.
 
 [00:59:41] Art Bell:  
 Oh, you're right about that, boy, have I-
 
 [00:59:44] Jack Ashcraft:  
-You actually had one on your show once that.
+You actually-
+
+[00:59:45] Art Bell:  
+Oof.
+
+[00:59:45] Jack Ashcraft:  
+You actually had one on your show once that-
 
 [00:59:50] Art Bell:  
 I'm sure I have. I've had just about everybody. So.
@@ -839,6 +857,12 @@ Ah,
 And what they do is they ignore the psychological, they ignore the environmental, and as a result, they cause more damage, like they did in this case. Just think, though. I mean, the best thing we could say about this case was that the girl was suffering from some form of depression, as I understand it.
 
 [01:29:30] Art Bell:  
+Okay, let me-
+
+[01:29:31] Jack Ashcraft:  
+But just think-
+
+[01:29:31] Art Bell:  
 Let me reword my question. What was the most frightening case that you've dealt with that was real?
 
 [01:29:41] Jack Ashcraft:  

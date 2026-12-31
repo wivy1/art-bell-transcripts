@@ -607,7 +607,13 @@ It's always-
 Yes and no.
 
 [00:36:31] Caller 14:  
-This president, that's the evil one, you know. But very quietly, he was the first one to get four contracts. I just thought that was interesting.
+This president, that's the evil one, you know. But very quietly, he was the first one to get four contracts.
+
+[00:36:39] Art Bell:  
+Hmm.
+
+[00:36:39] Caller 14:  
+I just thought that was interesting.
 
 [00:36:40] Art Bell:  
 I wonder if he had anything to do with Gaddafi saying, "I give up all my nuclear ambitions"?
@@ -769,7 +775,13 @@ And I could see red embers flying up, and then I get off the path and-
 Could you, at any moment, smell your skin burning?
 
 [00:46:09] Claude Swanson:  
-No, I didn't smell my skin burning, but my feet did feel funny on the bottom after the last two steps, and I got one small blister as a result. But I was one of about 10 people out of 1,000 that got a small blister.
+No, I didn't smell my skin burning, but my feet did feel funny on the bottom after the last two steps, and I got one small blister as a result. But that-
+
+[00:46:18] Art Bell:  
+I see.
+
+[00:46:18] Claude Swanson:  
+I was one of about 10 people out of 1,000 that got a small blister.
 
 [00:46:21] Art Bell:  
 Well, so you were probably more left-brained than the majority.
@@ -1561,7 +1573,13 @@ Well, so you had expectation.
 Well, yeah. Except I also know that I'm not a very good subject, so yes. If nothing had happened, I wouldn't be surprised.
 
 [01:38:11] Art Bell:  
-Yeah, but the real crux of the question here is: was it so powerful and so obviously external?
+Yeah, but the real crux of the question here is-
+
+[01:38:13] Claude Swanson:  
+Right.
+
+[01:38:14] Art Bell:  
+Was it so powerful and so obviously external?
 
 [01:38:18] Claude Swanson:  
 It was, yeah. It was unusual. It was unusual. Both the two or three of the feelings that happened were unusual. Also, Michael read to me the testimony of people who have received this type of energy, and the symptoms they were describing were the same as what I described: the quietness and the prickly and several different things.
@@ -2074,13 +2092,19 @@ Correct. Yeah, they were-
 At all?
 
 [02:07:15] Claude Swanson:  
-They were cells, I think. Not yeah.
+They were ce-
+
+[02:07:15] Art Bell:  
+They-
+
+[02:07:15] Claude Swanson:  
+They were cells, I think. Not- yeah.
 
 [02:07:17] Art Bell:  
-Cell or whatever cells.
+Cell or whatever, cells.
 
 [02:07:18] Claude Swanson:  
-Yeah, not exposed at all. They were in a separate, sealed glass container.
+Yeah, yeah, not exposed at all. They were in a separate, sealed glass container.
 
 [02:07:24] Art Bell:  
 And the first one was then poisoned.

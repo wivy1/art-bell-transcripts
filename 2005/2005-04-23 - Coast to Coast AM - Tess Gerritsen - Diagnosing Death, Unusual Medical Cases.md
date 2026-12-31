@@ -860,7 +860,13 @@ Yes.
 Is there in a normal situation where the body isn't cooled, or I don't know, drugs aren't involved? Why would how could they make that mistake?
 
 [01:01:02] Tess Gerritsen:  
-Well, especially with children, you know, children. It's hard. A drown kids who've drowned in cold water they can look perfectly dead, and they can have stopped breathing. But very often, you can revive a child who has who was drowned in cold water if they haven't been under you know underwater for too long. So those kids can be mistaken for dead.
+Well, especially with children, you know, children, it's hard. Kids who've drowned-
+
+[01:01:08] Art Bell:  
+Yes.
+
+[01:01:08] Tess Gerritsen:  
+Who've been in cold water, they can look perfectly dead, and they can have stopped breathing. But very often, you can revive a child who has who was drowned in cold water if they haven't been under you know underwater for too long. So those kids can be mistaken for dead.
 
 [01:01:24] Art Bell:  
 I have heard stories of people awakening. This has got to be a giant horror. It would be for me. For example, of getting bypass heart bypass surgery, and waking up in the middle of it.

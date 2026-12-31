@@ -1469,7 +1469,13 @@ Well, you know, the Jews are still waiting for the Messiah to come the first tim
 Right.
 
 [02:23:31] Patrick Heron:  
-But all that was prophesied too.
+But all-
+
+[02:23:32] Caller 13:  
+I think it's-
+
+[02:23:32] Patrick Heron:  
+That was prophesied too.
 
 [02:23:34] Caller 13:  
 Yeah, I think it's very amazing. So-
@@ -1553,13 +1559,13 @@ Yeah, but you have to realize that there is great truth in people that were in o
 But, caller-
 
 [02:30:51] Caller 15 (Bruce):  
-In order to avert that which you are -
+In order to avert that which you- which you are-
 
 [02:30:54] Art Bell:  
 Caller! Caller!
 
 [02:30:54] Caller 15 (Bruce):  
-Go ahead.
+Go ahead. Yeah.
 
 [02:30:55] Art Bell:  
 Don't you see the impossibility, though, of what you're saying?
@@ -1817,13 +1823,13 @@ That leads me to my second question. There are so many contradictions in the Bib
 Well, you know, it's up to whether you believe in the Messiah in Jesus or not, and I would have to disagree with you. I don't think there's any contradictions in the Bible from Genesis to Revelation.
 
 [02:47:16] Caller 18 (Leah):  
-You don't think anyone's rewritten it throughout the ages? Anyone's messed with it at all?
+You don't think anyone's rewritten it throughout the ages? Anyone's- anyone's messed with it at all?
 
 [02:47:20] Art Bell:  
 You think that word-
 
 [02:47:21] Patrick Heron:  
-They're just translations, caller. That's all.
+They're just- they're just translations, caller. That's all.
 
 [02:47:23] Art Bell:  
 And that word has simply come through absolutely untouched?
@@ -1833,6 +1839,9 @@ Oh, there are, but they're just simply translations. You come back to the origin
 
 [02:47:51] Caller 18 (Leah):  
 What about the Dead Sea Scrolls and the Gnostic Gospels? Do you totally discount those?
+
+[02:47:55] Patrick Heron:  
+Pardon?
 
 [02:47:57] Art Bell:  
 Repeat it, caller.

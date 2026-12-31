@@ -76,13 +76,25 @@ This is I'm Michael. I'm calling from Phoenix, listening to 550 KFYI.
 Yes, sir.
 
 [00:26:07] Caller 2 (Michael):  
-And I'm calling about the hormone thing. I've been aware for years that I remember an article long ago talking about just shampoos. Have some female hormones in them, and they were even saying then, talking about these young girls, how young girls seem to be developing faster, sooner than we remember.
+And I'm calling about the hormone thing. I've been aware for years that I remember an article long ago talking about just shampoos. Have some female hormones in them, and they were even saying then, talking about these young girls, how young girls seem to be developing faster,
+
+[00:26:28] Art Bell:  
+Yeah, but-
+
+[00:26:28] Caller 2 (Michael):  
+Sooner than we remember.
 
 [00:26:29] Art Bell:  
-Yeah, but we don't want young boys developing into young girls. Well,
+Yeah, but we don't want young boys developing into young girls, and-
 
 [00:26:32] Caller 2 (Michael):  
-Now that's true. That's what this article is. Now there have been a lot of mutations lately. I remember just recently there was a story, I believe it was UPI or whatever. George read it, talking about a in India, a fella had raised peacocks and he had a pehen, his prize pehen.
+Well, now that's true, and one of the things-
+
+[00:26:34] Art Bell:  
+That's what this article is-
+
+[00:26:35] Caller 2 (Michael):  
+Now there are- have been a lot of mutations lately. I remember just recently there was a story, I believe it was UPI or whatever. George read it, talking about a in India, a fella had raised peacocks and he had a peahen, his prize peahen.
 
 [00:26:54] Art Bell:  
 I read that story. Yes, I know.
@@ -1213,10 +1225,16 @@ You know,
 But it's anyway. The fact of the matter-
 
 [01:40:09] Art Bell:  
-You weren't screwing with the clouds behind my house earlier. No, no, no, no.
+You weren't screwing with the clouds behind my house earlier?
 
-[01:40:13] Zeph Daniel:  
-No, no. I. Anyway, that was just one kind of incident.
+[01:40:12] Zeph Daniel:  
+No.
+
+[01:40:13] Art Bell:  
+No, no, no.
+
+[01:40:14] Zeph Daniel:  
+No, I- no, I, um, anyway, that was just one kind of incident.
 
 [01:40:19] Art Bell:  
 Maybe you know something about. I mean, you obviously tell me you know something about the nature of the soul. I've always been curious about reincarnation, Zeph. Are souls recycled?
@@ -1780,7 +1798,7 @@ That's right, and that's also biblical about this time we're in, and the dreams 
 All right. I have a friend, a very close friend of mine, Zeph, a fellow named Dannion Brinkley, and he was struck by lightning, and because of that lightning strike, he gained a power that over the years has begun to fade. But when it was at its peak, which was immediately following the trauma, when he was recovered enough to begin experiencing the things that he experienced, I know for a fact that he had powers. He could visualize things. He could write down. If you had an enemy, he could draw a picture of the enemy's house and car and that person. And oh my God, he was Dannion was really one strange cat for quite a while. And that was a trauma, the trauma of a lightning bolt being virtually electrocuted, fried alive.
 
 [02:18:28] Zeph Daniel:  
-Well, he was. When you see in the spirit, you see ahead of what comes in the flag in the physical.
+Well, he was. When you see in the spirit, you see ahead of what comes in the fla- in the physical.
 
 [02:18:33] Art Bell:  
 Your trauma was early in life and ritualistic abuse.
@@ -1915,16 +1933,28 @@ Okay. First off, I just want to make a short statement. Zeph is absolutely corre
 Man, you're batting a thousand here, Zeph.
 
 [02:26:22] Caller 14:  
-And the thing is, is that this material world is just the material world. It is the spiritual or soul that he's talking about. That is what's real.
+And the thing is, is that this material world is just the material world. It is the spiritual or soul that he's talking about. That is, that is-
+
+[02:26:34] Art Bell:  
+Yeah.
+
+[02:26:34] Caller 14:  
+What's real.
 
 [02:26:35] Art Bell:  
-Yeah. Okay.
+Yeah. Okay. Turn-
 
 [02:26:35] Caller 14:  
-Okay. Turn your my question.
+Okay.
+
+[02:26:36] Art Bell:  
+Turn your radi-
+
+[02:26:36] Caller 14:  
+My question-
 
 [02:26:37] Art Bell:  
-Wait, wait.
+Turn- hey, wait, wait.
 
 [02:26:38] Caller 14:  
 Okay.
@@ -1936,7 +1966,7 @@ Wait. Turn your radio off.
 Okay. Go turn it off.
 
 [02:26:42] Art Bell:  
-The first rule. Okay. First rule of talk to him is turn off your radio.
+The first rule. First rule of talkdom is turn off your radio.
 
 [02:26:49] Caller 14:  
 There it is. It's off.
@@ -1966,10 +1996,16 @@ Oh, I'm always serious about this sort of thing. Yes, they got a ringing they co
 Oh my God! And I was told in this dream because I was shown the moon and I was shown two halves of it. Now I don't know what this means, but I was told in the dream that the moon is split up in equal lateral eclipses. Whatever that means.
 
 [02:28:08] Art Bell:  
-All right. Well, dream stuff again. So more more people with the dreams. Well, yeah, the dreams. Everybody dreams.
+All right. Well, dream stuff again. So more more people with the dreams. Well-
+
+[02:28:13] Zeph Daniel:  
+Yeah, the dreams are-
+
+[02:28:14] Art Bell:  
+Yeah, everybody, everybody dreams.
 
 [02:28:16] Zeph Daniel:  
-Right.
+Right, but-
 
 [02:28:17] Art Bell:  
 All right. We all dream. We know that. So how do we separate the dream dreams from the kind of dreams you were talking about?
@@ -2317,10 +2353,16 @@ Zeph, did you feel like what?
 It made me. It made. It was just like a animal terror. It was just like terror. Like there was something that totally didn't resonate with me.
 
 [02:46:03] Art Bell:  
-Like a prime primal terror. That's witchcraft.
+Like a prime- primal terror.
+
+[02:46:06] Zeph Daniel:  
+That's witchcraft.
+
+[02:46:06] Caller 18:  
+Exactly.
 
 [02:46:07] Zeph Daniel:  
-That's a form. Someone may have put some bad, you know, something bad on you. You know, it sounds like someone threw some witchcraft on you, some negative.
+That's a form- Someone may have put some bad, you know, something bad on you. You know, it sounds like someone threw some witchcraft on you, some negative.
 
 [02:46:15] Art Bell:  
 Well, you know, I don't know about all you've said tonight, Zeph, but I do know that I've talked to a witch, and here on the air, and she has confirmed in graphic, horrific detail that this kind of ritualistic torture and ritualistic even killing of children does go on more than the average American citizen would even dare dream about.

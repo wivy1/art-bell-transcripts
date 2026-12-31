@@ -1619,7 +1619,7 @@ Although, Art, you just mentioned about the ethics, maybe it is unethical to hea
 I think it's always ethical to pray for somebody's health.
 
 [02:49:18] Caller 14:  
-Got a point. My second very quick question: When you mentioned about the ice cream cone and past net image, or it could be a negative image, it made me think: Is this the principle on which supposed voodoo and curses would be enacted, or is that something that would also have to have both parties' permission, as the sexual exchange did?
+Got a point. My second very quick question: When you mentioned about the ice cream cone and passing that image, or it could be a negative image, it made me think: Is this the principle on which supposed voodoo and curses would be enacted, or is that something that would also have to have both parties' permission, as the sexual exchange did?
 
 [02:49:40] Russell Targ:  
 That's actually not known. That's a good question. In the voodoo hexing, generally the person who is the victim of the hex also believes that that will be very deleterious to him. Yes, that's an astute question, and I think to damage a person greatly, in a certain sense, requires their cooperation.

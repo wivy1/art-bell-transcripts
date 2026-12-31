@@ -1581,7 +1581,7 @@ And your neo geo people kind of equates to the new earth people, are the NEP, N-
 As we shall. Thank you so very much. Listen, we are one with it all, and as Joe makes this discovery, going down the path he goes. Next week, I'm going to have a guest that really has already been down the same path. He's Arvol Looking Horse. Arvol Looking Horse is the spiritual leader of three large Indian nations, including the Lakota. He's a very serious man, and that'll be next Wednesday night, Thursday morning. I really, truly suggest you try and tune in. Oh, hey, guess who I heard from earlier today? I got an email from George Carlin. Now, George Carlin had been on the air with Imus in the morning on the TV part of the show. I guess I didn't get to see it, and the subject of Art Bell came up, and George said he listened from time to time, and so I mentioned that on the program last night, and I got an email from George today saying, "Hi there, yep, I do listen." Hi, George, "And I would love to come on and do an hour or so with you, but I'm doing an HBO special right now involved in the middle of that, and when that's over, let's do an interview." So we're gonna have George Carlin on. That'd be a lot of fun, a whole lot of fun. So I thought that was kind of neat. I got an email from George Carlin, and I heck, I've listened to George. I told him in a return email since the seven deadly words were first uttered. That was a long time ago. That's most of my adult life. East of the Rockies, you're on the air. Hi.
 
 [02:56:44] Caller 6 (Paul):  
-Hi. Good morning, Art.
+Hi. Good morning, Art. This is -
 
 [02:56:46] Art Bell:  
 And to you as well.
@@ -1590,7 +1590,7 @@ And to you as well.
 Paul calling from the shores of Lake Ontario in Toronto, Canada.
 
 [02:56:52] Art Bell:  
-Where?
+Where? Where?
 
 [02:56:53] Caller 6 (Paul):  
 Everybody is coping well with the snow.

@@ -1817,7 +1817,13 @@ The universe is a tough place to live. It's a tough place to survive, and if you
 And if you do well, maybe it is possible. But if you did that, then you'd have a bunch of very compliant, going nowhere kind of creatures. It's that very aggression.
 
 [01:53:23] David Darling:  
-Yeah. Right. Yeah. Exactly. And the kind of creature that's going to colonize the galaxy and is going to explore between the stars is going to have that sort of pushiness about it. That sort of you know ambition. Yeah.
+Yeah.
+
+[01:53:24] Art Bell:  
+Right?
+
+[01:53:24] David Darling:  
+Yeah. Exactly. And the kind of creature that's going to colonize the galaxy and is going to explore between the stars is going to have that sort of pushiness about it. That sort of you know ambition. Yeah.
 
 [01:53:37] Art Bell:  
 So it's a possibility. When they land, they'll be all like New Yorkers.
@@ -2735,11 +2741,11 @@ At the moment, South America.
 [02:46:26] Caller 21:  
 South America?
 
-[02:46:27] David Darling:  
+[02:46:27] Art Bell:  
 Yes.
 
 [02:46:28] Caller 21:  
-And another question. did we Did how should I say? Did the world change after Roswell? Like the technology and all that.
+And another question. Did we- did- how should I say it? Did the world change after Roswell? Like the technology and all that. Did the wor-
 
 [02:46:37] Art Bell:  
 Actually, that's a pretty good one. There are a number of people, many of them I've interviewed. Colonel Corso comes to mind, Professor. Colonel Corso was a very credible person who was a colonel who claimed that he was given technology essentially from the Roswell crash, and that he integrated this technology into the private sector through government programs, and that's how many of today's modern inventions came to be. Modern inventions, you know, he siphoned this technology off. Now, I personally believed the man, or that he believed what he was saying. I guess I should put it that way. That he was giving this technology to private industry. You and indeed, about that time, technology started leaping forward.

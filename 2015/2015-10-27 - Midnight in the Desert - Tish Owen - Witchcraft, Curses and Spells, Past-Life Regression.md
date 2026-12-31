@@ -594,7 +594,7 @@ Why would I be willing to try and make them die? I just karmically, I just can't
 Because it's way harder to prove in court, Tish.
 
 [00:37:23] Tish Owen:  
-Well, there is that. Oh, there is that. Oh, all right. You may have started something terrible tonight.
+Well, there is that. Oh, there is that. Oh, Art, you may have started something terrible tonight.
 
 [00:37:30] Art Bell:  
 So then, there's this karmic thing to look out for. In other words, what you do comes back three times, or ten times, or whatever. What is it? Three?
@@ -1456,6 +1456,9 @@ I didn't. You called me.
 [01:21:28] Caller 1 (Wolfman):  
 Oh, that's right. Okay, I put a spell on to get on the show.
 
+[01:21:33] Art Bell:  
+Okay.
+
 [01:21:33] Tish Owen:  
 There you go.
 
@@ -1466,10 +1469,10 @@ I used a spell to get on the show.
 Okay, yeah, got that.
 
 [01:21:38] Caller 1 (Wolfman):  
-But it worked.
+And it worked.
 
 [01:21:39] Tish Owen:  
-But it worked, obviously, because here you are.
+Well, it- but it worked, obviously, because here you are.
 
 [01:21:41] Caller 1 (Wolfman):  
 It worked. Yeah, it did. I just had a coven meeting before the show, and I told them about your show. And I told them it was going to be on witchcraft tonight, and I didn't even know it was going to be on witchcraft. I was just guessing, and it worked. By the way, I was the guy who came up with Midnight in the Graveyard.
@@ -1868,13 +1871,13 @@ Give him a big kiss for me, please.
 All right.
 
 [01:35:35] Caller 4 (Joy):  
-I will. I will. I mean.
+I will. I will. I mean-
 
 [01:35:37] Art Bell:  
-All right, we've got to move on.
+All right, we've got to move on, but-
 
-[01:35:39] Caller 4 (Joy):  
-He said he wanted you to say hello. He wanted to say hello to you.
+[01:35:37] Caller 4 (Joy):  
+Okay. And he said he wanted you to say hello. He wanted to say hello to you.
 
 [01:35:44] Art Bell:  
 Okay.
@@ -2204,13 +2207,25 @@ Oh yeah, yeah, yeah.
 Well, that's you falling back in your body, is what she's saying.
 
 [01:51:26] Tish Owen:  
-Right.
+Right. Right.
 
-[01:51:26] Art Bell:  
+[01:51:26] Caller 8 (Josh):  
 Oh, okay.
 
 [01:51:27] Tish Owen:  
-And it wakes you up, and you're like, "Oh my gosh! Okay, what just happened?"
+Falling back in. And it wakes you up, and you're like, "Oh my gosh!"
+
+[01:51:28] Caller 8 (Josh):  
+See, I'm learning all about this now.
+
+[01:51:30] Tish Owen:  
+"Okay."
+
+[01:51:30] Caller 8 (Josh):  
+Okay.
+
+[01:51:31] Tish Owen:  
+"What just happened?"
 
 [01:51:33] Art Bell:  
 That's very interesting. I didn't know that. Thank you very much, caller.
@@ -2960,23 +2975,44 @@ And she's just been obsessed with my life. And I didn't realize until oh maybe t
 [02:21:09] Tish Owen:  
 So really, really quick, really quick. Can I say what to do?
 
-[02:21:13] Art Bell:  
-But really quick.
+[02:21:13] Caller 17:  
+But she's a witch.
+
+[02:21:13] Tish Owen:  
+Really quick.
 
 [02:21:14] Caller 17:  
-Okay,
+Okay.
 
 [02:21:15] Art Bell:  
-Now listen.
+Okay, now listen.
 
 [02:21:16] Tish Owen:  
-Really quick, a little bottle.
+Really quick.
+
+[02:21:17] Caller 17:  
+Okay.
+
+[02:21:18] Tish Owen:  
+A little bottle.
 
 [02:21:18] Caller 17:  
-To protect her,
+To protect her.
 
 [02:21:19] Tish Owen:  
-Put her name on it. Put seven pinches of salt, seven cloves. Fill it up with water and put it in the freezer.
+Put her-
+
+[02:21:19] Caller 17:  
+Uh-huh.
+
+[02:21:19] Tish Owen:  
+Put her name on it. Put seven pinches of salt, seven cloves. Fill it up with water.
+
+[02:21:24] Caller 17:  
+Seven pinches of salt.
+
+[02:21:25] Tish Owen:  
+Put it in the freezer.
 
 [02:21:26] Art Bell:  
 You're talking. You can't listen and talk at the same time.

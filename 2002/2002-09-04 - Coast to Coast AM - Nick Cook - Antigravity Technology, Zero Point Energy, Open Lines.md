@@ -509,7 +509,13 @@ Yeah. We. What happened was we got hold of. I was doing a feature article for th
 Boeing.
 
 [01:06:37] Nick Cook:  
-And I made a few inquiries, and lo and behold, in the usual kind of you know skulky kind of journalistic paparazzi type. Yeah, kind of a brown envelope arrives through the doorstep.
+And I made a few inquiries, and lo and behold, in the usual kind of you know skulky kind of journalistic tradition.
+
+[01:06:45] Art Bell:  
+Paparazzi type.
+
+[01:06:47] Nick Cook:  
+Yeah, kind of a brown envelope arrives through the doorstep.
 
 [01:06:51] Art Bell:  
 Yeah.
@@ -563,10 +569,28 @@ Well, this is the absolutely the point, and we know that Boeing's not alone. I k
 More worryingly, into the wrong hands, other hands than theirs.
 
 [01:14:11] Nick Cook:  
-Well, and that may be part of the problem here, which is that if these technologies, such as they are, or these ideas are as radical as some people believe them to be, then maybe there is a very good reason why people would want to downplay these ideas because they could proliferate. They could proliferate into the hands of people we don't like them. Yes, you know, to have this kind of stuff.
+Well, and that may be part of the problem here, which is that if these technologies, such as they are, or these ideas are as radical as some people believe them to be, then maybe there is a very good reason why people would want to downplay these ideas because they could proliferate.
 
-[01:14:38] Art Bell:  
-Ah, all right. Now you have written a book called The Hunt for Zero Point. Zero point. Zero point. There's a relationship between the anti-gravity technology that we're talking about right now, probably somewhere, and zero point. There's a lot of people out there who don't know what this zero point energy is, and so since you wrote a book about this, maybe you could give us sort of like a 101 on what zero-point is. It's kind of to a lot of people it's like magic, you know. It's something from nothing. It's something from energy from nowhere, or is it energy from everywhere? In other words, what is- what the hell is zero-point?
+[01:14:30] Art Bell:  
+Oh, yeah.
+
+[01:14:31] Nick Cook:  
+They could proliferate into the hands of people we don't
+
+[01:14:34] Art Bell:  
+Like.
+
+[01:14:34] Nick Cook:  
+Want them to,
+
+[01:14:35] Art Bell:  
+Yes.
+
+[01:14:35] Nick Cook:  
+You know, to have this kind of stuff.
+
+[01:14:37] Art Bell:  
+Uh-huh. Ah, all right. Now you have written a book called The Hunt for Zero Point. Zero point. Zero point. There's a relationship between the anti-gravity technology that we're talking about right now, probably somewhere, and zero point. There's a lot of people out there who don't know what this zero point energy is, and so since you wrote a book about this, maybe you could give us sort of like a 101 on what zero-point is. It's kind of to a lot of people it's like magic, you know. It's something from nothing. It's something from energy from nowhere, or is it energy from everywhere? In other words, what is- what the hell is zero-point?
 
 [01:15:19] Nick Cook:  
 Well, the zero-point field is has been proven to exist. In 1948, there was a Dutch physicist who postulated that everything around us, the air that we breathe, space, our bodies, are filled with a sea of energy, that electromagnetic energy that pops in and out of existence relentlessly and infinitely, but on an almost undetectable scale, but it is there, and he theorized it back then. His name was Hendrik Casimir, and then much more recently, a test proving Casimir's theory showed that indeed this energy is out there and it exists. Now, there are two things here. One is that we may be able to tap into that energy and produce machines that produce energy from nothing. You can imagine some people have postulated, but-
@@ -752,7 +776,13 @@ Well, damn, Nick. You know, a lot of those scientists, actually, the cream of th
 Well, that's the interesting thing, Art, and the question is, did the Americans get hold of this technology? And if they did, what did they decide to do with it? Now there is a school of thought that they did get the technology or some of it, brought it back, but didn't understand it, and simply kind of boxed it away into a kind of metaphorical warehouse, much like the one we see at the end of Raiders of the Lost Ark.
 
 [01:35:33] Art Bell:  
-Okay, well, yeah, but put it on the shelf. Yeah, the Russians also got some of those scientists, not as many as we did, but they got some, and they probably got hints of the same thing, right?
+Yeah, okay, well, yeah, but the-
+
+[01:35:34] Nick Cook:  
+And just put it on the shelf.
+
+[01:35:35] Art Bell:  
+Yeah, the Russians also got some of those scientists, not as many as we did, but they got some, and they probably got hints of the same thing, right?
 
 [01:35:43] Nick Cook:  
 Right, and the Russians have, interestingly, a much more a history of much more kind of open-minded research in the kind of the far-out science field, and it's quite possible that the Russians took this on as well. So you know there are a number of permutations and possibilities here. What we do know is that after a gap of some years, and at the end of the war, Schauberger was warned by American forces in Europe, intelligence agents, not to pursue his research. They called it atomic research, I guess, because they had no other word for it.
@@ -779,10 +809,16 @@ Right. That's right. And he was brought over in the mid-1950s by a guy who inter
 Well, you know, let me ask about this now. Here in the U.S., believe it or not, and this seems so strange to me, a lot of the best stories we get that are printed are ignored in the United States press almost entirely, and yet I get them from the BBC and from other foreign sources, but especially from the BBC stories that are, I think the right word is suppressed here, and I can't understand that, Nick, because I know that there in Great Britain where you are, you've got even more strict stringent laws about secrecy, and that if we've got the First Amendment. You don't, not in the form that we have it here. And if you start talking about secrets, they can throw your butt in jail there, right?
 
 [01:40:40] Nick Cook:  
-Well, yes, they can. Yes, then you know I know the guidelines because I'm a defence journalist. So I know you know what I can and cannot say. How will put me in jail?
+Well, yes, they can. Yes, then you know I know the guidelines because I'm a defence journalist. So I know you know what I can and cannot say
+
+[01:40:50] Art Bell:  
+How- how f-
+
+[01:40:50] Nick Cook:  
+That will put me in jail.
 
 [01:40:51] Art Bell:  
-Yeah. How fine a line is that, Nick?
+Yeah. Yeah. How fine a line is that, Nick?
 
 [01:40:54] Nick Cook:  
 Well, it is quite a fine line. But you know the guidance that I get is that if I put if I write anything which puts servicemen, service women's lives in danger,
@@ -1078,7 +1114,13 @@ First-time callers, area code 775-727-1222.
 City again.
 
 [02:18:21] Art Bell:  
-Yeah, right. Well, very. There's little less chance of that occurring, but I think that your first question is worth pursuing. And that is as he first outlined. I mean, what do you think?
+Yeah, right. Well, very. There's little less chance of that occurring, but I think that your first question is worth pursuing. And-
+
+[02:18:31] Nick Cook:  
+Well-
+
+[02:18:32] Art Bell:  
+And that is as he first outlined. I mean, what do you think?
 
 [02:18:40] Nick Cook:  
 Yeah, I mean, it is a concern. There is a great deal of proliferation out there. When you get disaffected, say Russian scientists who've been working in the nuclear field, maybe the odd disaffected Russian military commander who does not have much money, and you put him in contact with someone who does have an immense amount of money and who has a malicious intent, then there is cause for concern. The one thing that I would say, which is a source of consolation to me, I remember going to visit Los Alamos National Laboratories about eight or so years ago, and I was immensely impressed with the intelligence community in place there, who do nothing, or part of this community does nothing but monitor the passage and movement of nuclear materials, and you know one has to hope, and it is a hope that these guys are on top of much of that traffic. Of course, we are concerned when we see what happened at 9/11 because that was an incident that did get through our intelligence network.

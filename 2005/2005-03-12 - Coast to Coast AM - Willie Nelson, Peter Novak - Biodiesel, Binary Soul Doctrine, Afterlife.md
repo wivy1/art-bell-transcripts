@@ -1402,7 +1402,7 @@ We have a choice. We have a choice. We can listen to this, or we can ignore it a
 It's the part that has free will, right?
 
 [01:57:23] Peter Novak:  
-Right.
+Right. Right.
 
 [01:57:23] Art Bell:  
 Okay. So -
@@ -1552,10 +1552,16 @@ And I think that their internal, their internal experience is that they are in h
 But I'm trying to hold out some hope here. Do some of these minds slip through to what we conventionally think of as heaven, or do you think not? In other words,
 
 [02:06:20] Peter Novak:  
-Absolutely, I do.
+Yes, absolutely, I do.
 
 [02:06:21] Art Bell:  
-Oh, you do? You do?
+Oh, oh, you do?
+
+[02:06:22] Peter Novak:  
+Um -
+
+[02:06:23] Art Bell:  
+You do?
 
 [02:06:23] Peter Novak:  
 I think that there is such a thing as heaven. Actually, I think that there are two different kinds of heaven. I think that there is a heaven for a separated mind, and then there is a totally different kind of a thing for the person whose mind does not divide apart.
@@ -1978,7 +1984,7 @@ Is it? Okay.
 Okay, I think that the two halves of the soul-the conscious and the unconscious, the left brain and the right brain-they really reflect the two political parties in America today.
 
 [02:28:50] Art Bell:  
-Really?
+Uh-huh. Really?
 
 [02:28:50] Peter Novak:  
 The conscious mind. The conscious mind is very objective. It's very impersonal. It believes in its own free will, its own independence, its own autonomy, its own ability to work for itself. The conscious mind believes itself to be a whole unto itself, and that's because the conscious mind, the left brain mind, recognizes details.
@@ -2074,7 +2080,13 @@ At any rate-
 He didn't tell anything about my previous life.
 
 [02:32:07] Art Bell:  
-All right, so you said this man thinks that what happened to him was, you know, punishment probably is the wrong word to use, but consequence is that a better word? Consequence, Peter?
+All right, so you said this man thinks that what happened to him was, you know, punishment probably is the wrong word to use, but -
+
+[02:32:19] Peter Novak:  
+Consequence.
+
+[02:32:20] Art Bell:  
+Consequence? Is that a better word? Consequence, Peter?
 
 [02:32:25] Peter Novak:  
 I think so.

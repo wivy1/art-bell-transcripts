@@ -2697,7 +2697,13 @@ Do you-
 Well, basically it fits like basically all the current quantum physics theories and stuff like that. But-
 
 [01:32:00] Caller 13 (Dave):  
-Have you explored any other possibilities? So maybe the bending of light waves or something to describe like
+Have you explored any other possibilities? Such as-
+
+[01:32:03] Mike Marcum:  
+Um.
+
+[01:32:04] Caller 13 (Dave):  
+Maybe the bending of light waves or something to describe why-
 
 [01:32:07] Mike Marcum:  
 Well, yeah, that's what I was thinking too. I mean, like, similar to what the Philadelphia Experiment people set out to do, but they ended up messing up time. That's why I was considering that possibility too. Like I said last time I was on the show, maybe I made a really intense magnetic field intense enough to bend light.

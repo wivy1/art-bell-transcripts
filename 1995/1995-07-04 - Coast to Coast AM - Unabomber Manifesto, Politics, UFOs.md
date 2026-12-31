@@ -416,10 +416,10 @@ I mean, you've got to be kidding!
 No, sir, I'm not. I wish I were.
 
 [00:48:46] Art Bell:  
-You know, I wonder if they'll want to change the name of the day eventually to International Day, maybe. How about that Independence Day, International Day? That day sort of kind rolls right off tongue, same way there. Independence Day, International Day.
+You know, I wonder if they'll want to change the name of the day eventually to International Day, maybe. How about that Independence Day, International Day? That day sort of kind rolls right off tongue, same way there, doesn't it? Independence Day, International Day.
 
 [00:49:02] Caller 5 (Sam):  
-I'd like to make an apology. I've had trouble connecting to your BBS, and I heard you make a statement the other day about it might be your comm software.
+Mm-hmm. I'd like to make an apology. I've had trouble connecting to your BBS, and I heard you make a statement the other day about it might be your comm software.
 
 [00:49:11] Art Bell:  
 Yes.
@@ -1801,7 +1801,13 @@ Well, you can call the phone company.
 Well, I call local lines, and I don't have that problem.
 
 [02:35:08] Art Bell:  
-Well, naturally not. You're going all the way across the country. It depends. I'll tell you how it is. It's the luck of the Irish. In other words, one time you dial, you'll get a clean line. Another time, you'll get a noisy line, and you can go and raise hell with the phone company if you want to, but you might as well go bash your head against the wall, if you want to know the truth.
+Well, naturally not. You're going all the way across the country. It depends. I'll tell you how it is. It's the luck of the Irish. In other words, one time you dial, you'll get a clean line.
+
+[02:35:17] Caller 23 (Larry):  
+Uh-huh.
+
+[02:35:17] Art Bell:  
+Another time, you'll get a noisy line, and you can go and raise hell with the phone company if you want to, but you might as well go bash your head against the wall, if you want to know the truth.
 
 [02:35:26] Caller 23 (Larry):  
 Yeah, they'll just tell me to get a data line.

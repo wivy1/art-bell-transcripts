@@ -672,7 +672,7 @@ He called the Pentagon, right?
 Yes, and they gave him instructions: don't develop it. Well, he advised them, and it was in the photo shop, and it was being developed. They ordered him to not print any, to go capture the negatives, put them in a courier pouch, and the guy would show up, somebody would take it from him. Well, they shot right over to the photo lab and looked at the negatives.
 
 [02:09:05] Steven M. Greer:  
-Right, he told me that also. Yes.
+Right, he told me that also. Yes. Yeah.
 
 [02:09:07] Caller 9 (Jerry):  
 Yes. So I want your listening audience and everybody to know that this was a true thing that he - I think he even may have mentioned it in his book.
@@ -690,7 +690,13 @@ Right, and I think the part of this that most people don't realize is that years
 Okay, wild card line number four in this case from Ohio. I think you're on the air with Doctor Steven Greer.
 
 [02:11:03] Caller 10 (Brian):  
-Yes, I am. Hello. Are you started screening your calls now since you've been in the Philippines?
+Yes, I am.
+
+[02:11:05] Steven M. Greer:  
+Hello.
+
+[02:11:06] Caller 10 (Brian):  
+Art, you started screening your calls now since you've been in the Philippines?
 
 [02:11:11] Art Bell:  
 Yes, that's absolutely true. Actually, I'm not screening them. They're screening them in California for me because it's the only way it can be done.
@@ -738,7 +744,13 @@ I don't know. You know, that's not my intent. My intent is simply to share the t
 All right, West of the Rockies, you're on the air with Dr. Steven Greer. Hi.
 
 [02:16:35] Caller 11:  
-Yes. Good evening, Art, and Dr. Greer. Pleasure to speak with you. And I have a comment and two questions, if I can fit them both in. Quickly, the comment is: in the Bible in the New Testament, Jesus speaks of the fact that he has flocks or folds that are not of this world. He also says that his father has many mansions, and there have been general interpretations of that to mean that there are other civilizations contained, many rooms contained within, say, one planet, so to speak. At any rate, it seems that the argument or the idea that you mentioned, Dr. Greer. I've heard you mention it before in previous programs. That a main or the main impediment to actually disclosing what is going on in our skies and on the planet, as far as the craft and the people or the creatures that are within them and their activities, it must, in my mind, it provoked my thought to think that actually this is probably what they're trying to cover up or don't want to divulge because it's actually a project of theirs, according to you, and they're being biological entities that are created by the U.S. government or agencies thereof, and that they actually have the technology to fly a craft, which seem to have an anti-gravity aspect as far as propulsion, if they want to keep that a secret as a government project, that's certainly par for the course, as we all know. I want to really thank you, Dr. Greer, for your courageous work on behalf of us all, because I know you do this for humanity as a whole, and it's very courageous of you to step out. And I'm also wondering what this transnational government that you've spoken of may have as a name. I haven't read your book yet, but I'm going to order it here immediately.
+Yes. Good evening, Art, and Dr. Greer. Pleasure to speak with you. And I have a comment and two questions, if I can fit them both in. Quickly, the comment is: in the Bible in the New Testament, Jesus speaks of the fact that he has flocks or folds that are not of this world. He also says that his father has many mansions, and there have been general interpretations of that to mean that there are other civilizations contained, many rooms contained within, say, one planet, so to speak. At any rate, it seems that the argument or the idea that you mentioned, Dr. Greer. I've heard you mention it before in previous programs. That a main or the main impediment to actually disclosing what is going on in our skies and on the planet, as far as the craft and the people or the creatures that are within them and their activities, it must, in my mind, it provoked my thought to think that actually this is probably what they're trying to cover up or don't want to divulge because it's actually a project of theirs, according to you, and they're being biological entities that are created by the U.S. government or agencies thereof, and that they actually have the technology to fly a craft, which seem to have an anti-gravity aspect as far as propulsion, if they want to keep that a secret as a government project, that's certainly par for the course, as we all know. I want to really thank you, Dr. Greer, for your courageous work on behalf of us all, because I know you do this for humanity as a whole, and it's very
+
+[02:18:17] Steven M. Greer:  
+You're welcome.
+
+[02:18:17] Caller 11:  
+courageous of you to step out. And I'm also wondering what this transnational government that you've spoken of may have as a name. I haven't read your book yet, but I'm going to order it here immediately.
 
 [02:18:29] Steven M. Greer:  
 Well, it's a good question. I in the old days it was reported was called MJ-12, that was more U.S. based. Years later, during the early Clinton years, I had a source tell me it was PI40, and no one knew what those initials stood for. Today, I'm not sure what they are calling themselves. Although, in the Disclosure book, which was the book that has the about 600 pages of interviews with these top secret witnesses that you can get at `disclosureproject.org`, we have some documents. One of which is from Nellis Air Force Base. It's a secret document, not declassified. It was given to me through some channels, and it actually has the project code names and code numbers as of the early 1990s. I recommend anyone interested who wants to dig into this take a look at that. It's a very interesting document.
@@ -759,10 +771,10 @@ We actually have been doing pretty well, I would say, thus far. So let's keep go
 Good morning, Art and Doctor Greer, another physician here who has very interesting listening to you because it seems like our explosions in consciousness happen parallels in our lives in much the same way.
 
 [02:20:58] Steven M. Greer:  
-Intro.
+Intr- oh, yeah, good.
 
-[02:20:58] Caller 12 (Robert):  
-Yeah, good. And so, what I basically would like to do is just really encourage your work. I've had the privilege of reading some of your work, and definitely it seems right on. My question tonight would be: Have you found or worked with anything that would go further than just into the genetic activation of our DNA and our transformation of our genetic code as we go through? I think Art Bell very well in his book called it The Quickening. Is it? Have you got any commentary about that?
+[02:20:59] Caller 12 (Robert):  
+And so, what I basically would like to do is just really encourage your work. I've had the privilege of reading some of your work, and definitely it seems right on. My question tonight would be: Have you found or worked with anything that would go further than just into the genetic activation of our DNA and our transformation of our genetic code as we go through? I think Art Bell very well in his book called it The Quickening. Is it? Have you got any commentary about that?
 
 [02:21:37] Steven M. Greer:  
 Well, nothing specific beyond that, except that it's quite clear if you go back in many years in history, all the way back to caveman era, there have been carbon dated caveman drawings found in France, for example, of things that look like ET craft with ETs outside of it.
@@ -936,10 +948,10 @@ I have heard that. I certainly don't have any reason to confirm that that is an 
 Okay, I think we can get one more in. Wild card line. You're on the air with Dr. Steven Greer.
 
 [02:37:07] Caller 19 (Mike):  
-Yes, sir. My name is Mike. I'm calling from Wisconsin, and you opened the show with an email from a young lady, and I felt at the time that Dr. Greer dismissed them out of hand. And I'm going to give an analysis that
+Yes, sir. My name is Mike. I'm calling from Wisconsin, and you opened the show with an email from a young lady, and I felt at the time that Dr. Greer dismissed them out of hand. And I'm going to give an analogy here.
 
 [02:37:27] Steven M. Greer:  
-I answered as many of the points.
+I didn't dismiss it. I answered as many of the points.
 
 [02:37:29] Art Bell:  
 Yeah, actually, I thought, sir, I thought we kind of went down the line and point by point.

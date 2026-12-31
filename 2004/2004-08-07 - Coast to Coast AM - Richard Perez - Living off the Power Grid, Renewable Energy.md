@@ -529,7 +529,13 @@ I wish a real American would step up and grab the reins and take this country in
 And do you think that will be either one of these men?
 
 [00:34:16] Caller 9:  
-Not really. No. We have a porous border. You know, if these people are going to come through this country, I believe that we need to teach them English, and they need to become Americans, as other generations of immigrants have come to this country and became Americans.
+Not really.
+
+[00:34:17] Art Bell:  
+No.
+
+[00:34:18] Caller 9:  
+We have a porous border. You know, if these people are going to come through this country, I believe that we need to teach them English, and they need to become Americans, as other generations of immigrants have come to this country and became Americans.
 
 [00:34:30] Art Bell:  
 Well, nevertheless, the sad but true fact is that that is going to be your only realistic choice. There may be others running, but I mean, realistically, we both know that not a third party is going to win. It's going to be President Bush or John Kerry. So you've got to make that choice. And faced with that, how do you think you'll choose?
@@ -1716,13 +1722,13 @@ Because when you stomp on this thing to get onto the freeway, yes. The engine go
 All right,
 
 [01:42:48] Richard Perez:  
-Passes at freeway speeds. You got it. The thing is so darn quiet that you got to be careful not to get speeding tickets in it. It's and you know, and it's a $20,000 brand-new car. All right, I had to stand in line for six months to get this thing. I ordered it six months later. It finally got delivered.
+Passes at freeway speeds. You got it. The thing is so darn quiet that you got to be careful not to get speeding tickets in it. It's and you know, and it's a $20,000 brand-new car. All right, I had to stand in line for six months to get this thing. I ordered it. Six months later, it finally got delivered.
 
 [01:43:09] Art Bell:  
 No kidding.
 
 [01:43:10] Richard Perez:  
-Ordered so far.
+They're back-ordered so far.
 
 [01:43:11] Art Bell:  
 No, no kidding. So I mean, you really think then these people who are issuing these reports are nuts? They're wrong. They're just flat wrong.
@@ -2618,8 +2624,26 @@ It is cheaper than solar. As a matter of fact, the major new capacity that utili
 [02:44:58] Art Bell:  
 Okay, but the maintenance. I mean, you said it yourself. The call the callers had it. I too admit it. I'm waiting on the newest, latest, greatest model. The question is, are we approaching a point where a person can go buy a wind generator, put it up, and forget it, like they can solar panels?
 
+[02:45:16] Richard Perez:  
+Solar panel?
+
+[02:45:17] Art Bell:  
+Yeah.
+
 [02:45:17] Richard Perez:  
-Yeah, yeah, no, we're not going to do that. I mean, solar panels. You stick them out in the sun. They're going to be they're warranted for 25 years these days. Yeah, and they're going to be producing energy probably for 50 to 100 years. You know, there's nothing that is as supremely reliable as a solar panel. I'm sorry, that's just the way it is.
+No.
+
+[02:45:18] Art Bell:  
+Yeah. No, uh-huh.
+
+[02:45:18] Richard Perez:  
+We're not going to do that. I mean, solar panels. You stick them out in the sun. They're warranted for 25 years these days.
+
+[02:45:26] Art Bell:  
+Yeah.
+
+[02:45:26] Richard Perez:  
+And they're going to be producing energy probably for 50 to 100 years. You know, there's nothing that is as supremely reliable as a solar panel. I'm sorry, that's just the way it is.
 
 [02:45:37] Art Bell:  
 Okay, well, I'll let you know the latest. I'm going to do that pretty soon. Wildcard line, you're on the air with Richard Perez. Hello.

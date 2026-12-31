@@ -376,10 +376,10 @@ Well, I, you know, I had seen SAM ones, and they were pretty old logs, telephone
 All right, Major, where were you specifically in the air on this Black Hawk when you saw this? Where were you?
 
 [00:52:09] Fred Meyer:  
-All right, I was 200 feet in the air on the northeast end of a runway that faces southwest. So I was looking right straight down the runway and over the extended centerline of the runway, right at this streak of light. It was right in front of me. It was at a good distance, somewhere between 10 and 15 miles, and probably I had estimated at the time somewhere around 10,000 feet. Although it's very difficult to estimate altitude at that distance. And the streak of light lasted for three to five seconds. Then it stopped for somewhere around a second, and then immediately to my left, at the end of what would have been the trajectory of that same streak of light, and at that speed, in other words, so that I made a conclusion that what I saw had come from the streak of light. Although the streak of light had stopped, then just about a second later, further to the left and on approximately the same line, I saw an explosion, high-velocity explosion, looked for all the world to me like ordnance,
+All right, I was 200 feet in the air on the northeast end of a runway that faces southwest. So I was looking right straight down the runway and over the extended centerline of the runway, right at this streak of light. It was right in front of me. It was at a good distance, somewhere between 10 and 15 miles, and probably I had estimated at the time somewhere around 10,000 feet. Although it's very difficult to estimate altitude at that distance. And the streak of light lasted for three to five seconds. Then it stopped for somewhere around a second, and then immediately to my left, at the end of what would have been the trajectory of that same streak of light, and at that speed, in other words, so that I made a conclusion that what I saw had come from the streak of light. Although the streak of light had stopped, then just about a second later, further to the left and on approximately the same line, I saw an explosion, high-velocity explosion, looked for all the world to me like ordnance, like a warhead.
 
 [00:53:30] Art Bell:  
-Like warhead, like a warhead. In other words, this would not have been the main body explosion of the fuel tank of Flight 800. This would have been a sharp ordnance-type explosion.
+Ordnance. Like a warhead. In other words, this would not have been the main body explosion of the fuel tank of Flight 800. This would have been a sharp ordnance-type explosion.
 
 [00:53:44] Fred Meyer:  
 That's exactly correct.
@@ -504,7 +504,13 @@ Very clear, Major. I want to thank you, Bill. Do you have anything else that we'
 No, there's one. There's one point about that bright white light. Fred is not the only one that saw that, and that is a characteristic of high-velocity fragment penetration of aluminum. I'll give you a brilliant white flash, like a almost like a flash bulb. It's one of the collateral things that can happen with a warhead detonation.
 
 [01:06:29] Art Bell:  
-Warhead. All right, Major. I want to thank you for being with us this evening, and I wish you luck, my friend. Thank you. Take care. All right. That is Major Fred Meyer. We'll now turn our attention to Richard Goss. Richard Goss again owns a business on Long Island. He is a witness to this event as well. Are you there, Richard?
+Warhead. All right, Major. I want to thank you for being with us this evening, and I wish you luck, my friend.
+
+[01:06:38] Fred Meyer:  
+Thank you.
+
+[01:06:39] Art Bell:  
+Take care. All right. That is Major Fred Meyer. We'll now turn our attention to Richard Goss. Richard Goss again owns a business on Long Island. He is a witness to this event as well. Are you there, Richard?
 
 [01:06:57] Richard Goss:  
 Yes, sir.
@@ -704,10 +710,16 @@ All right, I want you to understand who you're about to hear. William S. Donalds
 Well, thanks, Art. You know, this whole thing is kind of like eating an elephant. It's a pretty big program, and but the only way you can do it is sort of one bite at a time. And I've got some things that that when I tell your audience, you know, it's going to be tough for them to believe it. But I want to say up front, I'm doing this as a matter of honor. I don't want to make a nickel out of this, and I don't plan to.
 
 [01:26:02] Art Bell:  
-Yeah, I haven't written a book. They're not doing a movie. Nothing like that, huh?
+You haven't written a book. They're not doing a movie.
 
-[01:26:07] William S. Donaldson:  
-That's not the program. What? Let me explain how I got what started this.
+[01:26:04] William S. Donaldson:  
+No.
+
+[01:26:05] Art Bell:  
+Nothing like that, huh?
+
+[01:26:05] William S. Donaldson:  
+No. I mean, that's not the program. What- let me explain how I got- what started this.
 
 [01:26:12] Art Bell:  
 Yes, please.

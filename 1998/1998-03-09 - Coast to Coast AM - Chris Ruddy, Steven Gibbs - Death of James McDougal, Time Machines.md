@@ -1139,10 +1139,16 @@ Well, I sold the unit to a man down in Australia.
 Yes.
 
 [01:03:37] Steven Gibbs:  
-I don't know if this makes a really good example or not, but he had bought something like oh, must have been twenty thirty crystals from me, and now there was an editor of this one magazine. I'm not going to mention the name because that could get me into a lawsuit. But anyhow, he sent he purchased one of my machines. This man in Australia, yeah. And he called this guy up, who was the editor of this one UFO magazine, and told him, you know, I really got something here. You know, I got one of Gibbs's time machines, and I've been traveling, I've been getting some really serious time warps. And he says, "well, gee whiz, I'd like to see that thing in person." And so he so this guy over in Australia sets a date where they can meet each other in person, and but anyhow, the other man who was over in England, no wait, no, he was over in Australia too, where the other man was positioned. He said, well, let's arrange a date. You know, three or four weeks from now, we'll try to meet each other. And but he says you'll have to call me up to let me know where I can meet you. Meaning,
+I don't know if this makes a really good example or not, but he had bought something like oh, must have been twenty thirty crystals from me, and now there was an editor of this one magazine. I'm not going to mention the name because that could get me into a lawsuit. But anyhow, he sent he purchased one of my machines. This man in Australia, yeah. And he called this guy up, who was the editor of this one UFO magazine, and told him, you know, I really got something here. You know, I got one of Gibbs's time machines, and I've been traveling, I've been getting some really serious time warps. And he says, "well, gee whiz, I'd like to see that thing in person." And so he so this guy over in Australia sets a date where they can meet each other in person, and but anyhow, the other man who was over in England, no wait, no, he was over in Australia too, where the other man was positioned. He said, well, let's arrange a date. You know, three or four weeks from now, we'll try to meet each other. And but he says you'll have to call me up to let me know where I can meet you.
 
 [01:05:01] Art Bell:  
-No, no, wait a minute. Let me understand. Meaning, these you've got two guys. One's got a machine.
+Meaning-
+
+[01:05:01] Steven Gibbs:  
+So he waited, you know-
+
+[01:05:01] Art Bell:  
+Meaning- no, no, no, wait a minute. Let me understand. Meaning, these- you've got two guys. One's got a machine.
 
 [01:05:06] Steven Gibbs:  
 Yeah,
@@ -1271,13 +1277,25 @@ Well, I kind of have a hunch they were probably FBI, but yeah, they really got a
 A cool story. Now, did you give them? Were you forced to give them a machine, or did they confiscate it? Or
 
 [01:09:55] Steven Gibbs:  
-No, no, they asked me for a machine. They wanted to show Warner Brothers as to what type of you know research I was doing. They were thinking they were they had convinced me and a bunch of other my friends who were with me that they needed the machine to help them make a motion picture.
+No, no, they asked me for a machine. They wanted to show Warner Brothers as to what type of you know research I was doing. They were thinking they were they had convinced me and a bunch of other my friends who were with me that they needed the machine-
+
+[01:10:12] Art Bell:  
+Yeah.
+
+[01:10:12] Steven Gibbs:  
+To help them make a motion picture.
 
 [01:10:16] Art Bell:  
 I see. So they bought it.
 
 [01:10:17] Steven Gibbs:  
-No, they didn't buy it. I just gave it to them.
+No, they didn't buy it.
+
+[01:10:19] Art Bell:  
+They didn't buy it.
+
+[01:10:19] Steven Gibbs:  
+I just gave it to them.
 
 [01:10:20] Art Bell:  
 You did this on spec, thinking oh there's a movie in this.
@@ -1334,7 +1352,13 @@ Three or four hundred, and you have personally hand constructed each one of thes
 Yes, correct.
 
 [01:12:28] Art Bell:  
-How have your sales mainly come aside from the time you were on my program? Was it word of mouth? Or do you advertise? Time travel catalog somewhere, or how does this work?
+How have your sales mainly come aside from the time you were on my program? Was it word of mouth?
+
+[01:12:36] Steven Gibbs:  
+Um-
+
+[01:12:37] Art Bell:  
+Or do you advertise? Time travel catalog somewhere, or how does this work?
 
 [01:12:40] Steven Gibbs:  
 No, it was kind of strange. A friend of mine in Omaha kind of mentioned. Mentioned about Art Bell. She said you got to get on the Art Bell show.
@@ -2246,10 +2270,10 @@ Oh hi. When you're time traveling, you're beyond time and space by what electrom
 Well, yeah, you're in touch with the creators. What you when you pass through that zero vector, you see, you're actually you know passing through a realm that
 
 [01:58:28] Caller 7:  
-You become all knowing.
+You become all knowing?
 
 [01:58:30] Steven Gibbs:  
-Sense, you do. You're given whatever the Lord allows you to have in connection with the machine.
+Well, in a sense, you do. You're given whatever the Lord allows you to have in connection with the machine.
 
 [01:58:37] Caller 7:  
 But wouldn't you become one with the Lord, because you would be omnipresent, and eternal, immortal, when you're beyond time and space?

@@ -140,16 +140,22 @@ Yes, if you're a guest.
 Oh, if I'm a guest, okay. So, where do I email to you?
 
 [00:25:56] Art Bell:  
-Well, `artbell@mindspring.com`, `artbell@aol.com`. Take your choice. Okay. But when you do email, make sure you send proof.
+Well, `artbell@mindspring.com`, `artbell@aol.com`. Take your choice.
+
+[00:26:03] Caller 4 (John):  
+Okay.
+
+[00:26:04] Art Bell:  
+But when you do email, make sure you send proof.
 
 [00:26:07] Caller 4 (John):  
 Oh well, I don't have any.
 
 [00:26:09] Art Bell:  
-Oh no. No proof.
+Oh no. No proof?
 
 [00:26:11] Caller 4 (John):  
-What do you mean by proof, anyway?
+I mean, what do you mean by proof, anyway?
 
 [00:26:13] Art Bell:  
 Well, I'm you know actual proof. For example, somebody has cancer, and it's a diagnosis that is fatal. They're going to die. But you, John, have aimed your healing powers at them, and now the new MRI shows absolutely no tumor or cancer where there previously was. That would be proof.
@@ -752,7 +758,13 @@ Yeah, that's true. But I don't know why we make the automatic assumption that th
 I was in a store the other day, and I talked to a fellow who worked for U.S. Space Command. I won't identify him or specifically where he worked, but they have a kind of an electronic fence that's up, and through this fence passes all of these orbiting objects, and they, I guess they categorize everything right down to nuts and bolts that are in orbit around Earth. You sort of know about that, right?
 
 [01:11:35] Seth Shostak:  
-Well, well, sure. I mean, to the extent that I that anybody can know about it, I know what size objects they're monitoring, at least down to what size. Yes, it's like the size of a golf ball, typically.
+Well, well, sure. I mean, to the extent that I that anybody can know about it, I know what size objects they're monitoring, at least down to what size. Yes.
+
+[01:11:44] Art Bell:  
+Mm-hmm.
+
+[01:11:44] Seth Shostak:  
+It's, you know, like the size of a golf ball, typically.
 
 [01:11:47] Art Bell:  
 There were a number of objects that this fellow was monitoring, and one of them was very large, like larger than 99 square meters. It was pretty big. And he made some inquiries about it and got immediate attention, Seth, and was told not to ask about that anymore.
@@ -764,7 +776,19 @@ Mm-hmm.
 So, one could presume there's - I don't know - maybe U.S. government or Russian or who knows what kind of objects that are up there that we don't want categorized. We don't want noticed at all.
 
 [01:12:24] Seth Shostak:  
-Yes, well, that's for sure. But of course, that's understandable. The military, and all you have to do is talk to anybody in the Air Force about this, and they'll tell you. Yeah, they'll tell you.
+Yes, well, that's for sure. But of course, that's understandable. The military-
+
+[01:12:29] Art Bell:  
+Mm-hmm.
+
+[01:12:30] Seth Shostak:  
+And all you have to do is talk to anybody in the Air Force about this, and they'll tell you.
+
+[01:12:34] Art Bell:  
+There you are.
+
+[01:12:35] Seth Shostak:  
+Yeah, they'll tell you.
 
 [01:12:36] Art Bell:  
 There you are. I would think that these things, whatever they are, would be probably transmitting signals.
@@ -833,6 +857,9 @@ Right.
 You know about the Doppler shift. So for you know for five minutes they're sort of coming toward you, so the frequency is a little higher, and then for the next five minutes they're sort of moving away from you, so the frequency goes a little bit lower. So they go, you know, just like a car passing you on the highway, and so that's a very obvious signature of something that's wheeling overhead and not ET because ET is going to be far away.
 
 [01:16:27] Art Bell:  
+Hmm.
+
+[01:16:27] Seth Shostak:  
 It's not so hard.
 
 [01:16:29] Art Bell:  
@@ -920,10 +947,16 @@ Well, obviously, if I could, then you know we would be doing this experiment a l
 Yes, we would.
 
 [01:24:14] Seth Shostak:  
-Now, I have to say, Art, I get emails almost every.
+Now, I have to say, Art, I get emails almost every-
 
 [01:24:19] Art Bell:  
-Oh, well, of course. I'm sure you do.
+Oh.
+
+[01:24:19] Seth Shostak:  
+Well, of course, but almost-
+
+[01:24:20] Art Bell:  
+I'm sure you do.
 
 [01:24:21] Seth Shostak:  
 I do actually, but almost every day I get emails from somebody who's interested in this question of whether we're being visited, and either they have something to tell me or they have pictures to send me.
@@ -1184,7 +1217,13 @@ Till it gets there.
 Minus thirty, yeah, for it to get there, and you know, and then another 22,000 years before their answer gets back to us. So, you know, to think that this is dangerous, I think, is somewhat hyperbole. I don't think it was dangerous, but there was the objection of the Astronomer Royal of Britain. I think that's probably what you're thinking of there.
 
 [01:43:06] Art Bell:  
-I am. And is there? Does that make sense to you? In other words, does the objection make sense that we would transmit into space, perhaps in a more massive manner and more widely, attempting to alert somebody to our presence? Well, is that a bad idea?
+I am. And is there? Does that make sense to you? In other words, does the objection make sense that we would transmit into space, perhaps in a more massive manner and more widely, attempting to alert somebody to our presence?
+
+[01:43:26] Seth Shostak:  
+Well-
+
+[01:43:26] Art Bell:  
+Is that a bad idea?
 
 [01:43:27] Seth Shostak:  
 Yeah, I don't personally. I don't think so, but there are people within the SETI community who will differ with me. There is, in fact, is this has been the subject of a big discussion for the last couple of years in the only international SETI group. There's something called the International Academy of Astronautics. That's a very prestigious group of mostly rocket scientists, actually people who build rockets, people who are you know astronauts, people involved with the whole space program. But it's an international organization, and they have a SETI group, a permanent study group. It's called, and actually, I'm the chair of that permanent study group, and so we get together every year. You know, it's an international meeting, and there are some protocols about transmitting, not just about receiving, and they don't have the force of law. These are just you know, if you will, suggestions, and there is debate. There has been debate about, you know, should you proscribe transmitting? Should you tell people no? You can't take your backyard dish, put a transmitter on it, and aim it at Zeta Reticuli and send your personal philosophies into space because that might be dangerous. There are people who think that that might be the case. I'm not one of them, but there are people who are.
@@ -1205,10 +1244,10 @@ Couple of thousand watts,
 1,500.
 
 [01:45:05] Seth Shostak:  
-Okay, but they do not say you can't aim your antenna at Zeta Reticuli, for example. They don't say that, so I'm not sure who's going to get on your.
+Okay, but they do not say you can't aim your antenna at Zeta Reticuli, for example. They don't say that, so I'm not sure who's going to get on your tail.
 
 [01:45:14] Art Bell:  
-No, they don't say that. But if you were transmitting somewhere in the microwave region and you really were transmitting into space, inevitably you'd collide with somebody's satellite. You'd be on the input frequency of somebody's satellite somewhere, and you'd end up getting in trouble. I bet you.
+No, they don't. They don't say that. But if you were transmitting somewhere in the microwave region and you really were transmitting into space, inevitably you'd collide with somebody's satellite. You'd be on the input frequency of somebody's satellite somewhere, and you'd end up getting in trouble. I bet you.
 
 [01:45:33] Seth Shostak:  
 Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe 10 feet across. It's maybe 15 feet across. It's not 1,000 feet across. So, and then you put your 1,500-watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.

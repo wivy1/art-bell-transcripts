@@ -536,7 +536,19 @@ Yeah.
 Any reactions?
 
 [00:48:14] Ron Morehead:  
-I have heard, I've heard that sound actually, and I've heard other sounds very similar to it. It's hard to say what it represents. If you can't see the source occasionally or see some evidence of the source, you don't really know. Sounds like maybe one is, I believe some of those screams back and forth are maybe a mother looking for its young or a male looking for a mate or that may have been just trying to induce the dogs. I heard barking too. I've heard them up at our area screaming out at a distance for, and you'd hear a bunch of coyotes off in the distance.
+I have heard, I've heard that sound actually, and-
+
+[00:48:17] Art Bell:  
+There you go.
+
+[00:48:18] Ron Morehead:  
+I've heard other sounds very similar to it. It's, it's-
+
+[00:48:20] Scott Nelson:  
+Yep.
+
+[00:48:21] Ron Morehead:  
+It's hard to say what it, what it represents. If you can't see the source occasionally or see some evidence of the source, you don't really know. Sounds like maybe one is, I believe some of those screams back and forth are maybe a mother looking for its young or a male looking for a mate or that may have been just trying to induce the dogs. I heard barking too. I've heard them up at our area screaming out at a distance for, and you'd hear a bunch of coyotes off in the distance.
 
 [00:48:56] Art Bell:  
 Yes.
@@ -785,10 +797,10 @@ Oh,
 We've had lights following us around. We've had I've seen a control light come down, which I don't know if it well it was unidentified to me, but it was controlled, big blue light come down close to our camp and just get lost behind the trees. There's been sounds that we don't quite know how to interpret. There was a time when we were in our shelter, we heard what we thought our camp was being torn apart. Metallic sounds, like the cans and everything we packed in on our mules, were just being tossed around everywhere. We had barrels up there being banged on. We look out there, thinking we're going to see a mess, and nothing's been disturbed. I mean, nothing has changed. And how does that compute? It's either mass hypnosis, or you're hearing into another dimension that you don't see. Something, I guess you can call it paranormal, because that certainly wasn't normal. And there's been in the daytime, you hear a big tuning fork sound, like there's a huge spaceship over your head, but you're not seeing anything, but you hear it, and it's just things like that happen. We've heard clicking noises, we don't know what to make of. Follow us around, and yeah, I think there's something different going on with these things, and I've got my ideas. I've been all over the world studying these things, and down in Peru mostly, and that's where it really put me over the edge because I found some things that are not human down there, and UFOs are commonplace in Central and South America.
 
 [01:02:38] Art Bell:  
-All right, for Scott-
+All right, for, for Scott-
 
 [01:02:41] Scott Nelson:  
-Yes,
+Mm-hmm. Yes,
 
 [01:02:42] Art Bell:  
 Scott, what is this that, in your mind, after all your study, absolutely makes this a language? But what parts of it say this is a language?
@@ -1501,7 +1513,13 @@ Nice to talk to you again, Ron. We've actually met a few times. I worked with th
 Oh boy.
 
 [01:51:49] Caller 2 (Max):  
-What do you suppose happened to that family group that was in there? Are you still getting, you know, reoccurring things happen? I know there's been. If I understand correctly, that the area is still undeveloped and pretty remote. But I never heard what the follow-up over the years has been with that group that was in there.
+What do you suppose happened to that family group that was in there? Are you still getting, you know, reoccurring things happen? I know there's been. If I understand correctly, that the area is still undeveloped and-
+
+[01:52:02] Art Bell:  
+Right.
+
+[01:52:03] Caller 2 (Max):  
+Pretty remote. But I never heard what the follow-up over the years has been with that, with that group that was in there.
 
 [01:52:09] Ron Morehead:  
 Yeah, I think it's the same group. I was there in 2011, which was my last trip. I've been unable to get in there since then, just because of a fire, the road being closed off, or something. But the actual area is still there and still intact. That was my last encounter I had. I don't know if it's the same family group. I tend to think it is because there were young ones involved in the '70s, and I don't know how old these things live to be, but they seem to recognize me or want to, for some reason or another, show themselves-not show themselves physically-but they'll let me know they're there, and they certainly let me know they were there in 2011. Scott Nelson and I had been up there three times that summer for week each time, trying to capture more vocalizations, and a few little things happened. But after he left to go back to work, I went up there by myself, which is really not a smart thing to do-you get hurt a lot of ways. But one of them came around and made a big wood knock right outside this little tent I'd set up, and I heard some chatter going on, and then it started walking around. And basically, it was daylight when they first made themselves known, but I didn't see anything. I just heard it right there, like a forty-four Magnum going off right outside my tent. And anyway, that was 2011. I think it's the same family group, but again, who knows?
@@ -1753,7 +1771,7 @@ I have a question though, specifically for you, Art, and it's about Bugs. I know
 I wouldn't comment one way or the other.
 
 [02:06:45] Caller 5:  
-Okay, I kind of assume so. I just wondered if you would-
+Okay, I kind of assume so. I just, I just wondered if you would-
 
 [02:06:47] Art Bell:  
 I'm sorry. I, look-

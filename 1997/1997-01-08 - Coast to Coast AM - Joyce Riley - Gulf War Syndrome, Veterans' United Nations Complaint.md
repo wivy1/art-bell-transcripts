@@ -1029,10 +1029,10 @@ I'm using your words.
 Okay, an unequilibrium balance, a line that is no longer through the 12 and the 6, but backsliding like a clock, okay?
 
 [01:41:43] Art Bell:  
-You know, I don't know what the hell you're talking about. I have no idea what you're talking about.
+You know, I don't know what the hell you're talking about. I have no idea what you're talking about, sir.
 
 [01:41:45] Caller 10:  
-When we got Clinton, we got to slow down. We got to take things a little slower. Bush and all the Republicans and everybody would have just gone so fast and so forward that we would have overlooked this. Then Saddam Hussein come along and let the fires burn in Kuwait for 48 days and nights, which made the unequilibrium balance even get worse. So now Mother Nature is vomiting during five days of a full moon, and everybody's wondering why all these disruptions are in the life universe. This was a crime against humanity. If we would have continued to go Republican, we probably would be in worse shape than we are now. Because we were able to go Democratic and take things slower, catch our breath, and look around a little bit, which is still the unequilibrium balance is again being overseen.
+Okay, when we got Clinton, we got to slow down. We got to take things a little slower. Bush and all the Republicans and everybody would have just gone so fast and so forward that we would have overlooked this. Then Saddam Hussein come along and let the fires burn in Kuwait for 48 days and nights, which made the unequilibrium balance even get worse. So now Mother Nature is vomiting during five days of a full moon, and everybody's wondering why all these disruptions are in the life universe. This was a crime against humanity. If we would have continued to go Republican, we probably would be in worse shape than we are now. Because we were able to go Democratic and take things slower, catch our breath, and look around a little bit, which is still the unequilibrium balance is again being overseen.
 
 [01:42:25] Art Bell:  
 Sir?

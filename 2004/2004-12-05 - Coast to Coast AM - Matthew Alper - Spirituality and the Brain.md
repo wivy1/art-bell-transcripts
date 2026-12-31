@@ -2519,7 +2519,13 @@ Let's say okay, and I believe you do. But hypothetically, let's say you were bor
 Right.
 
 [02:45:37] Matthew Alper:  
-And let's say you were raised in a family that there was no Yahweh because there was no one who spoke of such things, but instead there was Zeus. You'd be telling, wouldn't? Do you believe that right now you'd be speaking with the same conviction of Zeus about Zeus?
+And let's say you were raised in a family that there was no Yahweh because there was no one who spoke of such things, but instead there was Zeus. You'd be telling, wouldn't? Do you believe that right now you'd be speaking with the same conviction of Zeus?
+
+[02:45:50] Caller 14 (Anne):  
+No.
+
+[02:45:51] Matthew Alper:  
+About Zeus?
 
 [02:45:52] Caller 14 (Anne):  
 No.

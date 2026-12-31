@@ -107,7 +107,13 @@ No, no.
 Strongly encourage everybody to yeah, do something completely different, just pure science there.
 
 [00:15:23] Art Bell:  
-Right. Okay. So let me ask you before we proceed: Are you aware on the down low, without giving me names or places or anything else, of anybody else who has flatlined intentionally?
+Right.
+
+[00:15:24] Jeffrey Long:  
+Okay.
+
+[00:15:25] Art Bell:  
+So let me ask you before we proceed: Are you aware on the down low, without giving me names or places or anything else, of anybody else who has flatlined intentionally?
 
 [00:15:42] Jeffrey Long:  
 And had it studied, that's a great question because I hear from people all over the world, to the best of my knowledge, that's not been reported. Not in my-
@@ -322,7 +328,13 @@ All right, can I? I'm sorry, I don't mean to keep stopping you, but I'm curious.
 Certainly, yeah, that's a great question. Those born totally blind don't know vision, so the one I'm thinking about that I interviewed is Vicki, is her name, and her age, 22. She had a severe auto accident, and she was being driven home from a singing engagement. She was a professional singer and had a bad auto accident by a intoxicated driver, but for the first time in her life that she saw herself, her consciousness was above her body in the emergency room, and she saw a body on the gurney down below. And it literally didn't register; she didn't understand who it was. And here's where it gets interesting: she didn't even know what she was seeing. Vision was so new to her until she correlated her sense of touch of her long hair, and interestingly, the pattern on a ring that her father had given her. Only when she correlated what she was seeing with vision for the first time in her life, with those prior sensory awarenesses, then she realized that was her. What's also interesting is that vision was so unfamiliar to Vicki that she was terrified. I mean, just this was outside of anything that she thought could ever happen to her, and it was very frightening. With Vicki, this is interesting. Many near-death experiencers describe vision that's 360-degree, and that's technically a two-dimensional term. It's actually spherical. They simultaneously see, register, interpret, and understand visual things above them, below them, right, left, forward, and backward all simultaneously. Now that was Vicki, the blind from birth lady's experience, and in fact, even talking with her at length, she simply cannot understand why all the rest of us living our earthly life have, if you will, pie shaped visions. Why we don't see spherically? Because from her life experience, that's all there is, and she just I mean I think she literally I think thought I was kidding when I told her we had a narrow field of vision.
 
 [00:52:39] Art Bell:  
-That is absolutely astounding. Do other NDE- yes, do other NDE experiencers with sight report the same 360-degree vista?
+That is absolutely astounding. Do other NDE-
+
+[00:52:43] Jeffrey Long:  
+It really is.
+
+[00:52:44] Art Bell:  
+Yes, do other NDE experiencers with sight report the same 360-degree vista?
 
 [00:52:52] Jeffrey Long:  
 Oh, it's uncommon, but I have dozens and dozens of them altogether. That's not at all rare, Art, and again, it's that same kind of 360-degree vision. I mean, it's literally you have to put yourself in their shoes. It's like our regular pie shaped fields. You can sort of assimilate everything going on in front of you because you can see it. But imagine these people with spherical vision. They're just as you're understanding and aware of what's in front of you. They're understanding and aware of what's behind them, left, right, up, down-all crystal clear, perfect vision, and all understanding it just as we would vision that lies in front of us. And that's of course typically not during the out-of-body experience. This is much more commonly, in fact, almost uniformly observed when they're in these unearthly realms. But this is just one of the myriad of examples from near-death experiences. Sensory awareness is typically vastly different from what we know during our earthly life. And you can imagine-I mean, how often have you had a dream where you had spherical vision? Well, if you're like me, never. So this is just one more example of how people are having content during their near-death experiences that is absolutely, literally unimaginable to the near-death experiencer until they absolutely had the experience and experienced it firsthand.
@@ -451,10 +463,19 @@ So you're not worried, Doctor-
 Area where we came from.
 
 [01:10:08] Art Bell:  
-That when you get to the pearly gates, they're going to say, "Aha, Doctor Long, wrong floor. You want to punch sub-level 94?" Just
+That when you get to the pearly gates, they're going to say, "Aha, Doctor Long, wrong floor. You want to punch sub-level 94?" Just-
 
 [01:10:20] Jeffrey Long:  
-No, I think the universe is ruled by love. We're okay.
+No, I-
+
+[01:10:21] Art Bell:  
+Messing with you.
+
+[01:10:21] Jeffrey Long:  
+Think the universe is ruled by love. We're okay.
+
+[01:10:24] Art Bell:  
+Yeah, all right.
 
 [01:10:25] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. The crowded field of competitors for the Republican presidential nomination has shrunk by one. Wisconsin Governor Scott Walker suspended his campaign Monday. Walker, who failed to catch on in the early jockeying for the top GOP prize, told a news conference that he felt he could better lead by stepping aside. Walker urged others to quit as well, saying it was necessary to clear the field so someone can emerge to take down front-runner Donald Trump. Scientists at the U.S. Geological Survey Hawaiian Volcano Observatory have elevated the volcano alert for Mauna Loa from normal to advisory on a color scale that essentially means moving from green to yellow. The change indicates that the volcano is showing signs of unrest that are above known background levels, but it does not mean that a Mauna Loa eruption is imminent or certain. According to the USGS, they say over the past year they've been locating on average about 150 earthquakes per month. Normally, fewer than 40 earthquakes a month are reported. They say it's possible that the increased level of activity at Mauna Loa could continue for many months or years without leading to an eruption. But they also say it's possible that the current unrest could be a precursor to the next eruption of Mauna Loa. Mauna Loa's most recent eruption, which began on March 25, 1984, and lasted just over three weeks, was preceded by up to three years of increased earthquake activity. Still, compared to pre-1984 activity, the energy released by recent quakes remains comparatively-

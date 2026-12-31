@@ -1794,10 +1794,10 @@ Actually, I don't think you have anything to gain by anything you're doing.
 Exactly. And you know, and then again, like I said before, we invite them to go out and try it for themselves. And we have had people write in who say that you know this is all fake, and then go try it, and write back and say, "Oh, I was wrong."
 
 [01:59:19] Art Bell:  
-Yeah, I've had lots of those. What should people do? Fine, go to a cemetery, for example, and do you attempt? Should they attempt? Take the tape recorder along, and then do you begin talking to the graves, talking to the area, talking to the air?
+Yeah, I've had lots of those. What should people do? Fine, go to a cemetery, for example, and do you attempt? Should they attempt? Take the tape recorder along, and then do you begin talking to the graves, talking to the area, talking to the air? Do you- do you try to-
 
 [01:59:36] Barbara McBeath:  
-I talk to the air.
+I- I talk to the air.
 
 [01:59:38] Art Bell:  
 You just talk to the air.
@@ -2037,10 +2037,10 @@ Right.
 But that very end part is.
 
 [02:14:52] Art Bell:  
-It comes over her voice. A lot of people can have a hard time explaining that one.
+It comes over her voice. A lot of people can have a hard time explaining that one. Oh my God!
 
-[02:14:59] Barbara McBeath:  
-God! And I was really hoping that whatever children were there would interact with this rhyme.
+[02:15:03] Barbara McBeath:  
+And I was really hoping that whatever children were there would interact with this rhyme.
 
 [02:15:10] Art Bell:  
 How frequently do these voices overlap your voices? In other words, in the middle of either asking a question or trying to elicit a response, or speaking to the air, whatever you do, the voice comes in on top of your voice.
@@ -2312,6 +2312,9 @@ That might have been it. I guess he started the whole research.
 [02:28:39] Art Bell:  
 Is he the father of EVP?
 
+[02:28:41] Caller 2:  
+Right.
+
 [02:28:41] Brendan Cook:  
 To a point, yes. He's the one that really brought it out to people.
 
@@ -2511,13 +2514,19 @@ If we travel to an area, and you know, take it from there. We seek out places th
 All right. Well, northeast is a good one, huh, sir?
 
 [02:35:27] Caller 5 (Don):  
-Oh yeah, that was quite a place up there. I've been up in the little byways up there and just seen these just deserted, just abandoned cemeteries up there, and I've gotten out and read some of the stones and you know from back in the sixteen seventeen hundreds, and it's just amazing. Like, you know, who were these people?
+Oh yeah, that was quite a place up there. I've been up in the little byways up there and just seen these just deserted, just abandoned cemeteries up there, and I've gotten out and read some of the stones and you know from back in the sixteen seventeen hundreds, and it's just amazing. Like, you know, who were these people? You know?
 
 [02:35:45] Barbara McBeath:  
-You know, you should take a tape recorder with you next time.
+Mm-hmm.
+
+[02:35:46] Art Bell:  
+It's-
+
+[02:35:46] Barbara McBeath:  
+You should take a tape recorder with you next time.
 
 [02:35:48] Caller 5 (Don):  
-Now, does it take a special kind of microphone to record this, or is it just a regular standard tape recorder?
+Yeah. Now, does it take a special kind of microphone to record this, or is it just a regular standard tape recorder?
 
 [02:35:56] Art Bell:  
 Yeah, good question. Why don't you tell them what the optimal equipment is, you two, that you have found? What is it?

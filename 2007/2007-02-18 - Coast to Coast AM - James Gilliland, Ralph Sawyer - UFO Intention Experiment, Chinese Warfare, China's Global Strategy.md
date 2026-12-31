@@ -1185,7 +1185,13 @@ I have a haunted toaster in my place.
 A toaster, yeah?
 
 [02:09:12] Caller 22:  
-Yes. It's a 45-year-old toaster handed down to my mom from a relative. And it's a toaster that comes on with even when it's unplugged, it will heat up. The knobs will turn slowly. You know the heating knobs on the front.
+Yes. It's a 45-year-old toaster
+
+[02:09:15] Art Bell:  
+Uh-huh.
+
+[02:09:16] Caller 22:  
+Handed down to my mom from a relative. And it's a toaster that comes on with even when it's unplugged, it will heat up. The knobs will turn slowly. You know the heating knobs on the front.
 
 [02:09:27] Art Bell:  
 Oh, that's weird.

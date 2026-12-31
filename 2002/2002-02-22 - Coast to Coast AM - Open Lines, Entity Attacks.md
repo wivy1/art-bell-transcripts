@@ -64,13 +64,25 @@ Yes.
 On my legs, and as soon as she touched my body, she jumped up in the air, spun around, and just and disappeared in my chest. And at that very moment, I woke up.
 
 [00:21:57] Art Bell:  
-Wait, what? Disappeared into your chest? Is that what you said? Disappeared into your chest?
+Wait, whoa. Disappeared into your chest?
+
+[00:22:02] Caller 1:  
+Yes.
+
+[00:22:02] Art Bell:  
+Is that what you said? Disappeared into your chest?
 
 [00:22:05] Caller 1:  
 Yes.
 
 [00:22:06] Art Bell:  
-Oh my God! All right, all right. Okay. So now you've got this 16-year-old girl inside of you, huh?
+Oh my God! All right, all right.
+
+[00:22:08] Caller 1:  
+Okay.
+
+[00:22:08] Art Bell:  
+So now you've got this 16-year-old girl inside of you, huh?
 
 [00:22:12] Caller 1:  
 Well, I don't think it was really a 16-year-old girl, but it-it she jumped up, spun around.
@@ -1198,10 +1210,16 @@ Yeah. Where are you?
 I'm in Los Angeles.
 
 [01:10:55] Art Bell:  
-Los Angeles. Great, KFI, of course.
+Los Angeles. All right, KFI, of course.
 
-[01:10:58] Caller 12:  
-Great. I'd like to share a story with you about teenage experience when I was living up in Maine.
+[01:10:57] Caller 12:  
+Yeah. Great. I'd like to share a story with you about teenage experience when I-
+
+[01:11:01] Art Bell:  
+Yes.
+
+[01:11:01] Caller 12:  
+Was living up in Maine.
 
 [01:11:02] Art Bell:  
 Please.
@@ -1213,7 +1231,7 @@ Actually, I was living up in Maine, and I was in bed one night, and I was awaken
 And you know, I kind of wonder if the covers are actually a protective force. They might be.
 
 [01:11:31] Caller 12:  
-You know, it was weird, Art, but this force followed me out to California too. And you know, it happened. I also had a waterbed also, but this force, the same bed, was you know a couple times I moved out here and
+You know what? It was weird, Art, but this force followed me out to California too. And you know, it happened. I also had a waterbed also, but this force, the same bed, was you know a couple times I moved out here and
 
 [01:11:44] Art Bell:  
 Maybe it came in the bed.
@@ -2122,7 +2140,7 @@ Oh yes.
 I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to 45 milliseconds, so I just had to dial and dial, and it finally got through to you. It took me 34 minutes.
 
 [01:44:42] Art Bell:  
-All right. I appreciate your.
+All right. I appreciate your making it.
 
 [01:44:43] Caller 21 (Michael):  
 I gave away my secret.

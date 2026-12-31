@@ -197,7 +197,7 @@ And another thing too, in our physical bodies, we are so it is hard to imagine n
 Well, we all want to know what it's like, I guess, after you die. And one thing I've noticed is, of the EVPs that we play, if the person was old when they died, it's an old voice. If the person was female, it's a female voice. If the person was a child, God help them. There are so many of those; it's worrisome. Then you get a child's voice. So the implication is that you are on the other side or in that middle area. What you were when you died here,
 
 [00:32:44] Brendan Cook:  
-Exactly.
+Exactly. And-
 
 [00:32:45] Barbara McBeath:  
 But you know, I've got to bring up. There have been documented cases where a person that has died has been witnessed by many different people in different stages of that person's life.
@@ -983,13 +983,16 @@ We do, and the reason we do, I mean, yeah, you don't have to go to a cemetery, b
 And I have found over the years, places associated with the dead most likely will have some kind of activity,
 
 [01:16:11] Art Bell:  
-Indicating that the spirits remain near what used to be their physical bodies. Troubling,
+Indicating that the spirits remain near what used to be their physical bodies. Troubling.
 
 [01:16:19] Barbara McBeath:  
 Not necessarily.
 
+[01:16:19] Art Bell:  
+Very.
+
 [01:16:20] Barbara McBeath:  
-That's why, but
+That's why, but-
 
 [01:16:22] Brendan Cook:  
 Well, and my theory on that is, I think it's also emotion. You know, think about how much emotion is at a cemetery. Loved ones keep coming back to the grave, crying, thinking about their loved one. And the loved one may come back just to see. You know, I mean, their family members are going to be going back to the cemetery, so maybe they come back to see if their family's there.
@@ -1001,16 +1004,25 @@ That's a positive thought, I guess. I worry that they just remain near what used
 Okay. Yeah. On this one.
 
 [01:17:20] Art Bell:  
-Oh my God, that was not just a child, but that was a very, very, very small. That was a baby,
+Oh my God, that was not just a child, but that was a-
+
+[01:17:25] Barbara McBeath:  
+That's-
+
+[01:17:25] Art Bell:  
+very, very, very small. That was a baby.
+
+[01:17:29] Brendan Cook:  
+Right.
 
 [01:17:29] Barbara McBeath:  
-Right?
+Yeah.
 
 [01:17:30] Brendan Cook:  
-Yeah, yeah. And believe me, I really do not like that one.
+Yeah. And believe me, I really do not like that one.
 
 [01:17:36] Art Bell:  
-I don't.
+I don't like that one either.
 
 [01:17:36] Barbara McBeath:  
 I mean, there was no talking. I mean, we. I think Brendan had set his recorder down in that cemetery, and we were walking around. You, we weren't even talking there.
@@ -1459,8 +1471,8 @@ Hi.
 [01:48:21] Art Bell:  
 At the end, the voice at the end sounds like a woman's voice, and it sounds like "that was funny" or "that was funky." I can't. I can't quite make it out.
 
-[01:48:32] Unknown Speaker 23:  
-I can't either.
+[01:48:34] Barbara McBeath:  
+I couldn't either.
 
 [01:48:37] Art Bell:  
 But at that point, the radio was off, if not broken. In previous EVPs that you've presented to us, you've never had a radio with you, and it surprises me that you had one this time. What was up with that?
@@ -2039,7 +2051,13 @@ Well, I'll take it a step further. Of those that say things like "get out" or th
 Oh yeah, we were back after these clips were recorded. We were back there, what, a month later.
 
 [02:32:40] Barbara McBeath:  
-Mm-hmm. That does. I mean, it's obvious, and sometimes just like what took place here with the banging and that going on, it's obvious that something isn't happy with us being there. But you don't-
+Mm-hmm. That does. I mean, it's obvious, and sometimes just like what took place here with the banging and that going on, it's obvious that something isn't happy with us being there.
+
+[02:32:57] Art Bell:  
+Mm-hmm.
+
+[02:32:58] Barbara McBeath:  
+But, um-
 
 [02:33:00] Art Bell:  
 You don't take the hint.

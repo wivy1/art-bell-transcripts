@@ -517,13 +517,19 @@ Well, I'll tell you. No, I no, I don't go along to these things anymore whatsoev
 A bunker, okay.
 
 [00:54:31] Philip Gardiner:  
-A bunker. It's a good word for it, isn't it? A bunker. So we went down into this bunker, and inside this huge hall was looking very much like a Freemasonic hall. And
+A bunker. It's a good word for it, isn't it? A bunker. So we went down into this bunker, and inside this huge hall was looking very much like a Freemasonic hall. And at the far end -
 
 [00:54:40] Art Bell:  
 Were you referring to a bomb shelter?
 
 [00:54:42] Philip Gardiner:  
-Yeah, yeah. It looks very much like a bomb shelter in the back garden.
+Yeah, yeah.
+
+[00:54:43] Art Bell:  
+Uh-huh.
+
+[00:54:43] Philip Gardiner:  
+It looks very much like a bomb shelter in the back garden.
 
 [00:54:46] Art Bell:  
 Okay.
@@ -913,10 +919,16 @@ Yeah, there's actually for the Gnosis that's just come out. There's a DVD that's
 Okay. Have you yourself, Philip, come to the conclusion that there is no religion, you know, organized religion presently on Earth that is specifically correct? That there probably is a God, as your jury suggested, looking at the evidence, or some sort of overall organization or intelligence behind our being, but no specific religion. Has that come to be your personal belief?
 
 [01:30:48] Philip Gardiner:  
-Do you know what? I don't really - belief. Belief is a word that I really am strongly against because it means to believe. So the only thing I really believe in is my wife and my kids. And I have opinions, so that can alter according to evidence, just like you. You know, I'm I go to the scientist and say, "What do you think?" And so my opinion at the moment is I don't think that any of the religions that I know about on this planet are right. No, I don't believe that at all. Or I don't. I'm not of the opinion that any of them are correct at all.
+Do you know what? I don't really - belief. Belief is a word that I really am strongly against because it means to believe. So the only thing I really believe in is my wife and my kids. And I have opinions, so that can alter according to evidence, just like you. You know, I'm I go to the scientist and say, "What do you think?" And so my opinion at the moment is I don't think that any of the religions that I know about on this planet are right. No, I don't believe that at all. Or I don't. I'm not of the opinion that any of them are correct at all, no.
+
+[01:31:20] Art Bell:  
+Mm-hmm.
+
+[01:31:21] Philip Gardiner:  
+No.
 
 [01:31:21] Art Bell:  
-No. Okay. So can you say you've gone to scientists? So what scientists have you gone to, and what have they said?
+Okay. So can you - you say you've gone to scientists? So what scientists have you gone to, and what have they said?
 
 [01:31:31] Philip Gardiner:  
 Well, we went to scientists for the Serpent Grail, a few in America. I can't remember the names, and I do apologise. This is very late for me, and I've been travelling 24 hours to get to California as well. But I can't remember the names of the people. But it's all in the Serpent Grail. We outline what the science is.
@@ -1759,7 +1771,13 @@ Oh my God! I didn't think that something like that could cause that kind of phys
 Oh yeah, because of the organs in the body associated with the chakras. You know, you get an old old car, and you work on it, and you get all the cylinders going, and you know how it purrs and everything, and you're very happy. Well, when all these chakras get to purring, you're there. But to keep them in line, keep them all working, that's the goal.
 
 [02:33:41] Art Bell:  
-I see. So you can throw a chakra like a rod. Okay, I've got it. I guess I never heard of a physical reaction of that sort, but I guess you can have it. Let's stay in Florida with Jack. Jack, hello.
+I see. So you can throw a chakra like a rod.
+
+[02:33:43] Caller 23 (Diane):  
+Oh yeah.
+
+[02:33:44] Art Bell:  
+Okay, I've got it. I guess I never heard of a physical reaction of that sort, but I guess you can have it. Let's stay in Florida with Jack. Jack, hello.
 
 [02:33:53] Caller 24 (Jack):  
 Hello. I'd like to share an experience that I was blessed to have back in 1972 when my spiritual teacher Kirpal Singh came to America. I was in an audience of about 800 people in Fort Lauderdale in a hotel. He came onto the stage. He looked right at me. Thin beams of light left his eyes and entered mine. Then the next thing that happened was my spirit started to leave my body. It was half out of my body, half in. I went into a mild ecstasy, and then something opened in my chest, and I felt liquid love flow throughout my body, and it was an infinite power of love, and whoever I looked at, or whatever I looked at, I loved totally with every fiber of my being. I looked at a woman that I normally hated, because she'd been very vicious to my mother, and I loved her completely with every fiber of my being.

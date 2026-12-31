@@ -238,7 +238,7 @@ I believe it was four or five. I know there were three of the research chasers w
 What did they do wrong, if anything, the ones that got killed?
 
 [00:38:48] Warren Faidley:  
-You know nobody knows for sure. And if they do you know they don't they're not saying anything. You know there was rumors that there was a camera rolling at the time, and I don't know if it matters or not. You know the road was wet. The tornado expanded rapidly. I think there's any number of people that could have been in trouble in that area. I know the Weather Channel vehicle was hit, as we discussed before, because the tornado expanded and is just gigantic monster in just record time.
+You know nobody knows for sure. And if they do you know they don't they're not saying anything. You know there was rumors that there was a camera rolling at the time, and I don't know if it matters or not. You know the road was wet. The tornado expanded rapidly. I think there's any number of people that could have been in trouble in that area. I know the Weather Channel vehicle was hit, as we discussed before, because the tornado expanded and is just gigantic monster in just record time. And-
 
 [00:39:16] Art Bell:  
 So was that it, or did it actually take a jog? The story I heard at the time was it jogged suddenly.
@@ -316,7 +316,7 @@ No, chasers don't do that. You know, it's the chasers were going to be out there
 All right, let's take a moment and just stop talking about this aspect of it. We'll come back to it and give people your best advice, and that is when you're going to have a you know it's forecasted now fairly accurately, I believe, Warren, when we're going to have a bad day. If you live in Oklahoma or somewhere out in the plains, they know ahead of time. In fact, I believe, Dr. Forbes has taken to creating the Tor:Con scale, which is the likelihood of a tornado but being within what, 50 miles of you or something like that on a scale of 1 to 5, is it, or something like that?
 
 [00:51:07] Warren Faidley:  
-Yeah,
+Yeah, I'm not a big-
 
 [00:51:07] Art Bell:  
 No, no, it's 1 to 10.
@@ -382,10 +382,10 @@ Oh, sure.
 So we have speculated for years about weather control, and I've often wondered, Warren, if it might be possible if something is out going across the plains, even a big tornado. If it might not be possible, if it was headed toward a city, to do something to that tornado, I don't know whether you could detonate something big and either disperse it or change its path or control it in some way. I'm sure you've wondered and thought about weather control. Is anything like that possible?
 
 [00:57:38] Warren Faidley:  
-Not with the technology we have today. There's nothing you can do to you know tornado. The storms, the supercells that spawn them are very, very large storms that are large. You know, systems. The tornado is actually very, very small part portion of that storm, and the actual circulation that the mesocyclone, which is the rotating part, the core of the storm that's actually producing the tornado in most cases, is a very large. You know, covers a very large area within side the storms. So you would have to disrupt that, or you would have to have some kind of vehicle very close to the tornado to figure out. And people have talked about using laser beams, and trust me, these are some of the messages I get that just crack me up. I mean, laser beams and. You know, building there was gentleman a few I think about a year ago proposed building a wall around Oklahoma City to try to stop the circulation. None of these things are really you know maybe Donald
+Not with the technology we have today. There's nothing you can do to you know tornado. The storms, the supercells that spawn them are very, very large storms that are large. You know, systems. The tornado is actually very, very small part portion of that storm, and the actual circulation that the mesocyclone, which is the rotating part, the core of the storm that's actually producing the tornado in most cases, is a very large. You know, covers a very large area within side the storms. So you would have to disrupt that, or you would have to have some kind of vehicle very close to the tornado to figure out. And people have talked about using laser beams, and trust me, these are some of the messages I get that just crack me up. I mean, laser beams and. You know, building there was gentleman a few I think about a year ago proposed building a wall around Oklahoma City to try to stop the circulation. None of these things are really you know maybe Donald Trump-
 
 [00:58:32] Art Bell:  
-Only good if you could get Texas to pay for it.
+Only good if you could get Texas, Texas to pay for it.
 
 [00:58:36] Warren Faidley:  
 Well, yeah, there you go. Oh boy, hope he's not listening. He'll be after me tomorrow. But yeah, all these things it would take a lot of energy. I mean, just the physics of it to overcome something like that. You know, you would have to have something that we simply don't have the technology. I think if it's ever going to happen, it would be something where they figure out a way to actually reduce the strength of the overall storm and probably prevent it from producing a tornado. Would probably be you know difficult in itself, but that would probably be a more logical approach.
@@ -674,13 +674,13 @@ Okay.
 Well, we're right by a refinery, and everybody tells me that the heat from the refinery is actually warming the air to push the tornadoes away, and I don't know if that's true or they're just screwing with me because I used to live in- I was born and raised in San Diego, and this-
 
 [01:31:03] Art Bell:  
-I'm curious. Who's telling you this? Wait, wait, wait.
+I'm curious. Who- Wait, wait, wait.
 
 [01:31:06] Caller 4:  
 Whole area.
 
-[01:31:07] Art Bell:  
-Wait, who's telling you this? Is it the people who work there?
+[01:31:06] Art Bell:  
+Who- Wait, wait, who's telling you this? Is it the people who work there?
 
 [01:31:10] Caller 4:  
 My husband. No, my husband's family. They say, "oh well, the heat is heating up the atmosphere, and it's less likely we'll get hit with something big because the heat will push the cold air away from this area."

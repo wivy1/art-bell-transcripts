@@ -52,10 +52,10 @@ It was.
 Well, listen, I don't think too many children are born with a whole lot of hair. Some of them have some hair, but we'll do an intensive, quick search looking for the, you know, the terrible three sixes. And if we find them, we'll take immediate action. Christ! Oh, for goodness' sakes! What next? West of the Rockies next. You're on the air. Hi.
 
 [00:19:50] Caller 2 (Marlon Moore):  
-How you doing? My name is Marlon Moore. I'm on Interstate 80 here, and I wanted to tell you that I listened to the show last night and found it quite intriguing. And it made me think that, you know, there was an aspect of the business part of that proposal that he was doing that I don't think he really fully appreciates, and that is the camera aspect. I mean, I would.
+How you doing? My name is Marlon Moore. I'm on Interstate 80 here, and I wanted to tell you that I listened to the show last night and found it quite intriguing. And it made me think that, you know, there was an aspect of the business part of that proposal that he was doing that I don't think he really fully appreciates, and that is the camera aspect. I mean, I would-
 
 [00:20:13] Art Bell:  
-Well, I did ask about it. Tell you what, we've got a break coming up. You hold it right there, and I'll come back to you after the break. All right?
+All right, I'll tell you what- Well, I did ask about it. Tell you what, we've got a break coming up. You hold it right there, and I'll come back to you after the break. All right?
 
 [00:20:19] Caller 2 (Marlon Moore):  
 Thanks. Thank you.
@@ -256,7 +256,13 @@ Of I'm sorry, of seeing what?
 Seeing Los Angeles, California.
 
 [00:34:30] Art Bell:  
-Seeing L.A. Okay, let me see what I can do about describing that for you. It was the traffic in Los Angeles, while somewhat more orderly. We hit L.A. Friday night at drive time, you know, four, five, six o'clock in that area. We were down on the 15, getting on the 10, and it was as you would imagine. L.A. would be at about that time of night, and so the roads were better. The driving order was more slightly better. Other than that, and the fact that we didn't have well, in Manila you have people walking across the street. You have people on bicycles. You have people in jeepneys which stop unexpectedly. You have every manner of creature and person crossing the road, running, crawling, otherwise obstructing traffic. Other than that, there were great similarities between LA traffic and Manila traffic. You know, I actually got to the point where I was driving in Manila traffic just before I came back here. I finally had worked up the cojones to drive in some Manila traffic. I was getting pretty pretty cocky, and the first many months I was just scared to death. Wouldn't have a thing to do with it, even after I got a car. Still wouldn't have a thing to do with it. I would take taxis virtually everywhere and let them take the risks, but I finally figured out the odds of I could be as crazy as they could be.
+Seeing L.A.
+
+[00:34:33] Caller 7 (Donnie):  
+Yeah.
+
+[00:34:34] Art Bell:  
+Okay, let me see what I can do about describing that for you. It was the traffic in Los Angeles, while somewhat more orderly. We hit L.A. Friday night at drive time, you know, four, five, six o'clock in that area. We were down on the 15, getting on the 10, and it was as you would imagine. L.A. would be at about that time of night, and so the roads were better. The driving order was more slightly better. Other than that, and the fact that we didn't have well, in Manila you have people walking across the street. You have people on bicycles. You have people in jeepneys which stop unexpectedly. You have every manner of creature and person crossing the road, running, crawling, otherwise obstructing traffic. Other than that, there were great similarities between LA traffic and Manila traffic. You know, I actually got to the point where I was driving in Manila traffic just before I came back here. I finally had worked up the cojones to drive in some Manila traffic. I was getting pretty pretty cocky, and the first many months I was just scared to death. Wouldn't have a thing to do with it, even after I got a car. Still wouldn't have a thing to do with it. I would take taxis virtually everywhere and let them take the risks, but I finally figured out the odds of I could be as crazy as they could be.
 
 Now one of the things in Manila that you have to very quickly realize this will give you some sense of how different it is. You know what we regard as stop signs here, right? Stop, the big red stop signs. They're exactly the same in Manila. Exactly. The only difference is you don't stop at a stop sign in Manila, and if you do, you're going to get rear-ended. So that was one of the first things that I found it very difficult to assimilate: not stopping at a stop sign. You just go sailing right through it, and if you don't, you're going to get rear-ended. So that was the beginning of the difference, and there's a big difference. But what did she think of LA traffic? She thought otherwise. Other than it was more orderly, the streets were better. It was still a mess. We were in stop-and-go traffic, and anywhere you go in LA, five to six to seven o'clock in the evening, on the ten, you're crawling, just about the same speed you do in Manila. First-time caller line, you're on the air.
 
@@ -411,7 +417,7 @@ And-
 I'm with you there. And so you believe that - I once heard, Maurice, somebody describe God as a lonely entity who, in order to propagate himself, in essence blew himself up, which was the Big Bang.
 
 [00:52:43] Maurice Cotterell:  
-He converted himself. He didn't necessarily. I don't think the scriptures don't suggest he was lonely. The scriptures suggest that God is good. God is love, and therefore the only thing better than God is more love. Sorry, the only thing better than love is more God, which is more love, and that God couldn't grow spontaneously and indigenously, and therefore he created a mechanism for more growth because more God is more good, which is more love, which makes sense. I don't think he's lonely because he's not. You know, his energy.
+He converted himself. He didn't necessarily. I don't think the scriptures don't suggest he was lonely. The scriptures suggest that God is good. God is love, and therefore the only thing better than God is more love. Sorry, the only thing better than love is more God, which is more love, and that God couldn't grow spontaneously and indigenously, and therefore he created a mechanism for more growth because more God is more good, which is more love, which makes sense. I don't think he's lonely because he's not. You know, his energy. God is elec-
 
 [00:53:18] Art Bell:  
 That was just an analogy, really. I mean, just in order to propagate. In other words, I'm almost sticking with you on your theory here. In order to propagate himself, he had to do what he did, which in essence was converting his energy to all that now is.
@@ -423,10 +429,10 @@ That is absolutely correct.
 Okay, I can kind of buy into that. So you're just answering the question about why we live. We are God.
 
 [00:53:43] Maurice Cotterell:  
-We are God. We are - well, the soul inside is God. The body is the devil because the body is part of the physical universe. So we are half God and half devil, and we live for 70 years. If our voltage goes up, we go back to God because we can escape the Earth's gravity and the Earth's magnetic field. If our voltage goes down because we hate people, and it diminishes because we're not at peace, then when the body decays and dies, and it can no longer hold on to the soul, the soul will migrate to another set of cells which are beginning to divide and multiply, another organic piece of matter. Now, if the voltage has gone down, it could come back to the developing.
+We are God. We are - well, the soul inside is God. The body is the devil because the body is part of the physical universe. So we are half God and half devil, and we live for 70 years. If our voltage goes up, we go back to God because we can escape the Earth's gravity and the Earth's magnetic field. If our voltage goes down because we hate people, and it diminishes because we're not at peace, then when the body decays and dies, and it can no longer hold on to the soul, the soul will migrate to another set of cells which are beginning to divide and multiply, another organic piece of matter. Now, if the voltage has gone down, it could come back to the developing fe-
 
 [00:54:25] Art Bell:  
-I'm sorry to interrupt, Maurice, but you just went right past something. You said if our voltage goes up, we die and we essentially go to heaven. But if our voltage goes down, then it seems to me you just said that we reincarnate.
+Wait, just- I'm sorry to interrupt, Maurice, but you just went right past something. You said if our voltage goes up, we die and we essentially go to heaven. But if our voltage goes down, then it seems to me you just said that we reincarnate.
 
 [00:54:40] Maurice Cotterell:  
 That's exactly right. Now, the Mayas of Central America. Maya means illusion. It comes from an ancient Sanskrit word. They were one of the first civilizations to suggest that everything we see around us is illusion. And what they were trying to tell us by that, for example, if you hold a flower in your hand, it appears to be a flower. It feels like a flower. It smells like a flower. But the fact is, in two weeks' time, the biological voltage of the plant will decay as the plant rots and dies. The soul voltage, which is attracted to that living organic material, will then release. So the soul of the flower will leave the flower and become perhaps a worm or a bird. So when we see human beings, we think we see a human being, but that's illusion. What we see is God. God is in everybody, but whether or not we subsist as God and progress up the spiritual chain depends on our own performance on Earth.
@@ -570,10 +576,10 @@ Because if you didn't, what happens is with reincarnation, the first will be las
 Boy, have you given me a lot to think about, Maurice. Hold tight, we're at a break point. He really has given us a lot to think about, and there's so much more ahead from the High Desert, the Great American Southwest. I'm Art Bell. There really are countries where they turn back time. Good morning, everybody. Maurice Cotterell is here. He's here from all the way from Ireland, by the way, and a lot of what he's saying really does resonate and make sense to me. The voltages that he talks about, whether they're literal or they're metaphoric, either way, I kind of buy into it. Why we live, why we die, why we were designed to die, and a whole lot more. Coming up in a moment. Once again, Maurice Cotterell, all the way from Ireland. Maurice, there are some people objecting to the absolute assurance of your presentation. In other words, without any hard scientific evidence, which, of course, I realize we're not going to manage to get, you do seem awfully sure of yourself, and I want to add that what you're saying makes sense to me. It's just that how do you prove it?
 
 [01:18:58] Maurice Cotterell:  
-Well, the scientific evidence is there in a way, Art. If you look at my books, for example, as I mentioned earlier, The Supergods, or The Tutankhamun Prophecies, or The Lost Tomb of Viracocha, or The Terracotta Warriors, or the Jesus, King Arthur and the Journey of the Grail, you will see that the ancient civilizations encoded all of this knowledge using pictures. And when we decode these pictures, you can see for yourself that these people were geniuses, far far cleverer than we are today. Now, have a look at the pictures. Have a look at the pictures on my website, and you'll see for yourself that these people were geniuses. And all,
+Well, the scientific evidence is there in a way, Art. If you look at my books, for example, as I mentioned earlier, The Supergods, or The Tutankhamun Prophecies, or The Lost Tomb of Viracocha, or The Terracotta Warriors, or the Jesus, King Arthur and the Journey of the Grail, you will see that the ancient civilizations encoded all of this knowledge using pictures. And when we decode these pictures, you can see for yourself that these people were geniuses, far far cleverer than we are today. Now, have a look at the pictures. Have a look at the pictures on my website, and you'll see for yourself that these people were geniuses. And that-
 
 [01:19:39] Art Bell:  
-But if they're that smart, if they really knew the truth then, then what about the process? What happened to the process of evolution? In other words, you're in essence saying we become spiritually dumber through all this evolution.
+Well, if- But if they're that smart, if they really knew the truth then, then what about the process? What happened to the process of evolution? In other words, you're in essence saying we become spiritually dumber through all this evolution.
 
 [01:19:55] Maurice Cotterell:  
 We don't become spiritually dumber. Some people have a lower voltage and have more lifetimes than others. Some people are able to increase their voltage and escape from this prison camp earlier. It's as simple as that.
@@ -744,7 +750,7 @@ The evidence is in the books for everybody to read, and you would be convinced o
 Yes, yes. But I'd like to be convinced as I could be here in this conversation.
 
 [01:29:03] Maurice Cotterell:  
-I can convince you, but it takes time, Art. You know.
+I can convince you, but it takes time, Art. You know, if you give me-
 
 [01:29:07] Art Bell:  
 Well, have at it. This is long form talk radio. Do your best.

@@ -676,7 +676,7 @@ But -
 At that point.
 
 [00:55:36] Joseph A. Resnick:  
-Yeah, that -
+Yeah, at that - at this point.
 
 [00:55:37] Art Bell:  
 And probably now not at all.
@@ -2319,11 +2319,23 @@ When you're on the right side of the fence, you wouldn't want to be an adversary
 [02:17:46] Joseph A. Resnick:  
 No, no, I, you definitely don't want to be on the wrong side of this.
 
-[02:17:51] Art Bell:  
-Well, see now, see, it's just it's things like that make it sound like a weapon. You know, like being on the wrong side of a fifty-caliber machine gun. You don't decide on that either, and for the same reasons, right?
+[02:17:50] Art Bell:  
+Mm-hmm. Well, see now, see, it's just it's things like that make it sound like a weapon. You know,
+
+[02:17:59] Joseph A. Resnick:  
+Art, you know -
+
+[02:18:00] Art Bell:  
+That's like being on the wrong side of a fifty-caliber machine gun. You don't decide on that either, and for the same reasons, right?
 
 [02:18:07] Joseph A. Resnick:  
-Well, you know, Art, you know, let me get philosophical here, if I may.
+Well -
+
+[02:18:08] Art Bell:  
+Well.
+
+[02:18:08] Joseph A. Resnick:  
+You know, Art, you know, let me get philosophical here, if I may.
 
 [02:18:11] Art Bell:  
 Okay, sure, why not?

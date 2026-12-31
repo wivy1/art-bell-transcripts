@@ -287,10 +287,10 @@ Well, you know what the alternative is.
 Well, let's just, let's just stick with data. Let's just stick with what we have without drawing conclusions. And at the moment, what you're suggesting is physical structure of some sort that looks very transparent and even old and ratty. That's kind of an assumption. How do we know it's old and ratty? That didn't quite fit here. At least it's dense or not too dense. It transmits light. Apparently, you're trying to say that if we run into it with a spacecraft or with our bodies, we don't notice it, but light comes through it.
 
 [00:28:58] Richard C. Hoagland:  
-No, I didn't say that. No, what I said was that it has to be of very low density so that the odds against running into it were very low. Otherwise, you guys wouldn't have survived.
+No, I didn't say that. No, what I said was that it has to be of very low density so that the odds against running into it were very low. Otherwise, you guys wouldn't have survived. But you did not physically contact any of it.
 
 [00:29:09] Edgar Mitchell:  
-That was you started to sound like molecular about molecular density of very low molecular density, which means that it's more gas-like gaseous than it is filled, firm structure.
+In other words, you started to sound like molecular about molecular density of very low molecular density, which means that it's more gas-like gaseous than it is filled, firm structure.
 
 [00:29:23] Richard C. Hoagland:  
 No, no, no! You're not listening what I'm saying. I'm saying that it's physical hard glass.
@@ -305,10 +305,10 @@ But that that if you did a number density, so many grams per cubic mile, there's
 Uh huh.
 
 [00:29:53] Richard C. Hoagland:  
-And the question: Are you
+And the question-
 
 [00:29:54] Edgar Mitchell:  
-Assuming that we have that pre-knowledge? What you're describing is far more commensurate or close to the density of a molecular gas than it is to a physical hard structure. You're getting down to densities here that have to be very, very thin.
+Are you assuming that we have that pre-knowledge? What you're describing is far more commensurate or close to the density of a molecular gas than it is to a physical hard structure. You're getting down to densities here that have to be very, very thin.
 
 [00:30:14] Richard C. Hoagland:  
 All right, I will. I will. I will agree with you in principle. Although I would argue that that if I come back to New York City in 10,000 years, you know we're living right next to it tonight, and it's pretty solid-steel, concrete, glass, whatever-and it's been eroded by all the forces of the earth, you know, wind, oxygen, and oxidation, and stuff like that. You can have some pretty solid structures now that, if you come back in 10,000 years, will be almost non-existent just because of physical forces. If we're looking on the moon, the only erosive force on the moon that we understand is micrometeorite sandblasting. If you have a structure and it's made of glass and you erode it from sandblasting over literally millions of years or even longer, and it's in a total vacuum where there isn't a trace of air and the only operative force is the hypervelocity shrapnel from each impact, what does the remaining structure look like and how thin can it get and still maintain a configuration? I'm almost thinking of something that has the consistency of cigarette ash, where if you touch it, it will fall down. If you physically get close enough to touch some of this stuff, but that in the absence of physically touching it, it would stand there as an optical ghost of what it used to be, and would interact with light like we're seeing on these images. It's a stunning picture of something so fragile that it cannot survive much shaking.
@@ -383,10 +383,10 @@ Beg pardon?
 Let me stop you there. The two pieces of data I can absolutely attest to tonight: the single frame photo AS14-66-9301, which you have. All right, that's the single Hasselblad showing you putting up the camera underneath some of this stuff, looking north, and then the mosaic we have that Shepard took, which has another frame of you taken a few seconds later, which are two separate pictures. We see an optical parallax. We see a physical movement of this stuff west of you on the horizon between the two pictures. Shepard stepped back. He took one. He took that picture right at the base of the ladder. Then he stepped back a few feet and began this mosaic. The stuff on the horizon physically moves relative to you between these two pictures.
 
 [00:37:00] Art Bell:  
-All right,
+All right, gentlemen.
 
 [00:37:00] Richard C. Hoagland:  
-Gentlemen, indicating it's miles and miles and miles beyond you to the north.
+Indicating it's miles and miles and miles beyond you to the north.
 
 [00:37:04] Art Bell:  
 Richard and Doctor, hold on. We've got a break here. We're at the top of the hour, so we'll pick it up at that point when we come back. We will also talk about what can and cannot be said by those people who went to the moon. We'll get into that topic. Very interesting. Upcoming. Richard C. Hoagland, Doctor Mitchell, back in a few. These two gentlemen and gentlemen, it's all yours once again.
@@ -497,10 +497,10 @@ Really misleading when you are pushing it in this direction. Consistency is one 
 Limit. I said it's consistent with.
 
 [00:48:35] Edgar Mitchell:  
-Okay, let's go on to something else because we're.
+Okay, let's go on to something else because we're- much more to talk about.
 
 [00:48:38] Richard C. Hoagland:  
-All right, let me let me raise a talk. Let me raise a third point. All right. Back in the 1960s, beginning in '66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him?
+All right, let me raise a- let me raise a third point. All right. Back in the 1960s, beginning in '66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him?
 
 [00:48:54] Edgar Mitchell:  
 I don't remember the name, no.

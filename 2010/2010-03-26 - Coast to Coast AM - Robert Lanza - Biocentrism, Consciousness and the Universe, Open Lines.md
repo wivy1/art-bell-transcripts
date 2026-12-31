@@ -190,10 +190,10 @@ Do we get there when we discover the theory of everything?
 Well, I think yes. I think the theory of everything, right now, the way physics or science conceives of it, is as you know they want to put together some mathematical equations that explain the various forces of nature, and that's all great. But what a real theory of everything should do is actually not to say you know here's an equation you can write an equation down. It doesn't mean anything unless it explains something very real. And once we truly do know how the world is constructed, how it all operates, yes, I think that at that point, you know, there's going to be a lot, you know, that we're going to be able to do. That'll be quite amazing.
 
 [00:32:30] Art Bell:  
-I would love to be able to travel to the past. I would just simply love it, and it's been, I guess, a dream all my life. And you think that one day that will be possible? Is it going to take some sort of discovery in physics, some sort of machine to assist in that, or do you think that it can be done in consciousness? Well, with consciousness?
+I would love to be able to travel to the past. I would just simply love it, and it's been, I guess, a dream all my life. And you think that one day that will be possible? Is it going to take some sort of discovery in physics, some sort of machine to assist in that, or do you think that it can be done in consciousness? With consciousness?
 
 [00:32:56] Robert Lanza:  
-Right, yeah. So first of all, I, you know, I doubt we could ever do anything using a machine because I think that I think you're thinking you probably need to think more along the lines. Actually, Christopher Reeves was in a movie called Somewhere in Time.
+Well, it- Right, yeah. So first of all, I, you know, I doubt we could ever do anything using a machine because I think that I think you're thinking you probably need to think more along the lines. Actually, Christopher Reeves was in a movie called Somewhere in Time.
 
 [00:33:10] Art Bell:  
 I was just about to mention that movie.
@@ -303,13 +303,16 @@ Yeah, that's a lot of information, and this is exactly why you know physicists a
 So would there or would there not be consciousness involved in the Big Bang? I almost said creation, but I'll say the Big Bang.
 
 [00:59:11] Robert Lanza:  
-So again the whole yeah the whole thing again is when you think about the Big Bang, it's really no different than looking at the moon or looking at your chair. Again, without an observer, not a single particle, whether it was in the Big Bang or in your chair, whether it's part of the moon or your kitchen, has any definite properties. So until they're observed, they exist only in what we call probability waves, or they're only the potential. So again, as in you know the two-hole experiment, which again goes to the core of this whole issue, is that those particles basically will not go through one hole or the other until you look at them, and until you do that, they could be.
+So again the whole yeah the whole thing again is when you think about the Big Bang, it's really no different than looking at the moon or looking at your chair. Again, without an observer, not a single particle, whether it was in the Big Bang or in your chair, whether it's part of the moon or your kitchen, has any definite properties. So until they're observed, they exist only in what we call probability waves, or they're only the potential. So again, as in you know the two-hole experiment, which again goes to the core of this whole issue, is that those particles basically will not go through one hole or the other until you look at them, and-
+
+[00:59:56] Art Bell:  
+All right.
+
+[00:59:56] Robert Lanza:  
+Until you do that, they could be-
 
 [00:59:58] Art Bell:  
-Doctor, hold it right there. I'm sorry, we're at a break. But there was no-
-
-[01:00:02] Art Bell:  
-Prior to the Big Bang, there was no mass, right? So let me think about that. I'm Art Bell. Heartaches and headaches. That's what you'll get from trying to think about what we're talking about tonight. My guest has been compared to Einstein, Robert Lanza, Doctor Robert Lanza, and he is a pioneer in stem cell research. I'm going to ask him about that. We'll get to that. But if I think along the lines of what Doctor Lanza is saying, and I consider the Big Bang, the Big Bang prior to the Big Bang, there was. We'll see if he agrees. No mass, so there was no gravity, and there was no time because time is a construct, according to Dr. Lanza, in our own minds, right? So, Big Bang, no mass, no gravity. My question would be, if that is so, and I bet he agrees, perhaps not with this part. Then how did the Big Bang happen without conscious direction or without consciousness being involved? Because at that time there was nobody, well, none of us anyway, to observe, right? So there must have been consciousness involved with the Big Bang. Certainly wouldn't be our consciousness, would it? Dr. Robert Lanza, back in a moment.
+Doctor, hold it right there. I'm sorry, we're at a break. There- but there was no- prior to the Big Bang, there was no mass, right? So let me think about that. I'm Art Bell. Heartaches and headaches. That's what you'll get from trying to think about what we're talking about tonight. My guest has been compared to Einstein, Robert Lanza, Doctor Robert Lanza, and he is a pioneer in stem cell research. I'm going to ask him about that. We'll get to that. But if I think along the lines of what Doctor Lanza is saying, and I consider the Big Bang, the Big Bang prior to the Big Bang, there was. We'll see if he agrees. No mass, so there was no gravity, and there was no time because time is a construct, according to Dr. Lanza, in our own minds, right? So, Big Bang, no mass, no gravity. My question would be, if that is so, and I bet he agrees, perhaps not with this part. Then how did the Big Bang happen without conscious direction or without consciousness being involved? Because at that time there was nobody, well, none of us anyway, to observe, right? So there must have been consciousness involved with the Big Bang. Certainly wouldn't be our consciousness, would it? Dr. Robert Lanza, back in a moment.
 
 [01:01:29] Art Bell:  
 Well, all right, let's try it out. So, Doctor, the Big Bang. Prior to that, no mass, hence no gravity. And I guess my question would be, how did the Big Bang happen without consciousness of some sort being involved?
@@ -318,13 +321,25 @@ Well, all right, let's try it out. So, Doctor, the Big Bang. Prior to that, no m
 Well, I think well part of the problem here is that we're thinking in terms of the old paradigm, and we know the world just isn't out there, independent of the observer. So again, that indeed is consciousness. So that when you think about whether you know it's the early part of the universe or even earlier, all the way back to the Big Bang, that is basically what you would see if, in fact, you were there. So, in fact, if you were the observer, you could actually trace back your, you know, you talking to me right now, all the way back theoretically to the moment where the logic is that actually comes to an end. So if you think about right now, you're a human being. You're made up of the carbon molecules. Again, those some of those molecules were made, you know, along the way, you know, during the evolution of the Milky Way and other earlier stages, and then right just after the Big Bang. Actually, as you go back in time, actually the atoms start to then the components that actually made up atoms were formed. So the electrons and the nuclei they were formed. Then you can go back even further to you know there are different particles inside those particles that, in theory, go all the way back, and then just before that, when you come to the bottom of that whole the backwards in evolution, you come to the point of where the logic starts. So it's basically, basically an extrapolation of our own existence of our spatial temporal things. So again, it's like that round globe we were talking about. You have the globe, and in theory, you could go to Antarctica, but you know until you don't know whether you can really get there, and so you know you probably could never go back to the Big Bang. It's only theoretical. So, but that is in theory what you would see. But so if there is no observer, there is no reality and nothing. So before the Big Bang is meaningless. It has no meaning because, in fact, at that point, you're basically you've gone to the bottom, just like-
 
 [01:03:51] Art Bell:  
-Right. But the Big Bang has meaning, and without anybody to observe it,
+Right. But the Big Bang has meaning, and-
+
+[01:03:56] Robert Lanza:  
+Yeah.
+
+[01:03:56] Art Bell:  
+Without anybody to observe it,
 
 [01:04:00] Robert Lanza:  
-It- there would be nothing. Which-
+It- there would be nothing. Which is-
 
 [01:04:01] Art Bell:  
-Dot, dot, dot, there would be nothing. So how did it even in fact occur without a conscious direction?
+Dot, dot, dot, there would be nothing. So-
+
+[01:04:04] Robert Lanza:  
+Nothing.
+
+[01:04:04] Art Bell:  
+How did it even in fact occur without a conscious direction?
 
 [01:04:09] Robert Lanza:  
 And you're exactly it. And if there's nothing, then there was nothing there to observe it. And so you're getting into this sort of circular words. Our languages and our science are very primitive tools. So what happens is that in physics they say that everything exists in this probability state, and it's not until you observe it that anything, at any point in the universe or any place in the universe, could exist, and that applies in whether it's just after the instant of the Big Bang, if you want to talk about it that way, or in the future or the present, or whether it's on the moon or here on Earth, everything, even according to even the experiments in the micro world, they're probability states, and not until the observer is involved, and again, that's because reality is a process that involves our consciousness. They're not there, but anything that is is part of that spatial temporal logic, indeed, would only exist, you know, obviously through the process of consciousness. I know this is-
@@ -576,7 +591,7 @@ And I was curious what it feels like because I was being electrocuted. I made a 
 Well, there is a world out there, and that's just one example of things that are completely unexplained. And you know, today's science just takes them and shoves them into a corner and you know says, "We- well, we don't get that stuff and since we don't get it and it doesn't fit into any of our paradigms, we're just going to leave it there and we'll sort of look at it later someday when we can understand it."
 
 [01:36:12] Caller 2 (Bob):  
-Right, right, exactly. And you know, it's really strange because I really think there's something to this ET stuff because I think a lot of humans are learning this from something else. Because I used to have dreams when I was a little kid, like five years old of some weird looking being going in my room. I'd be terrified and run its face right in front of my face and its eyes were in my eyes and go it just go like this: "Relax, don't be scared. Relax, don't be scared." And when I was five years old I used to do this to my pets. I learned it from whatever this thing is. I'd get my cat and I'd put my head up to it and I could actually make the cat fall asleep by what this being or whatever was doing to me when I was small, and it's really, really bizarre. But there is something to this ET thing because I don't know if people's children, if you have a child and it's like four or five years old and puts its face real close to its pet, it learned that from something. And I could actually just looking into an animal's eyes, I could put it to sleep. And there's part of the government, you know, James was involved in part of the remote influencing program where they're trying to you know harm people, which is sort of demented. And it's it that's that sort of sick when people actually go inside someone's body and harm them. That's sort of mental, but it is really true that I've done some weird things. I actually moved a solid object. I couldn't believe it when I was in twenties. When you're really strong and healthy in your twenties, your psychic abilities are really, really strong. I could go into a room. I could change the temperature in a room by meditating and turn the whole room and humid. It would almost the ceiling would be wet with water from-
+Right, right, exactly. And you know, it's really strange because I really think there's something to this ET stuff because I think a lot of humans are learning this from something else. Because I used to have dreams when I was a little kid, like five years old of some weird looking being going in my room. I'd be terrified and run its face right in front of my face and its eyes were in my eyes and go it just go like this: "Relax, don't be scared. Relax, don't be scared." And when I was five years old I used to do this to my pets. I learned it from whatever this thing is. I'd get my cat and I'd put my head up to it and I could actually make the cat fall asleep by what this being or whatever was doing to me when I was small, and it's really, really bizarre. But there is something to this ET thing because I don't know if people's children, if you have a child and it's like four or five years old and puts its face real close to its pet, it learned that from something. And I could actually just looking into an animal's eyes, I could put it to sleep. And there's part of the government, you know, James was involved in part of the remote influencing program where they're trying to you know harm people, which is sort of demented. And it's it that's that sort of sick when people actually go inside someone's body and harm them. That's sort of mental, but it is really true that I've done some weird things. I actually moved a solid object. I couldn't believe it when I was in twenties. When you're really strong and healthy in your twenties, your psychic abilities are really, really strong. I could go into a room. I could change the temperature in a room by meditating and turn the whole room and humid. It would almost the ceiling would be wet with water from just meditating.
 
 [01:37:45] Art Bell:  
 All right, listen. We're coming up on a break, so I'm going to have to go. But changing the temperature in a room, I'd be very, very interested in seeing that done. If I were a little closer, I might suggest that I would like to see you do it. And ETs, I've got a word or two about ETs. Remembering something Seth Shostak said to me. We'll be right back.
@@ -693,13 +708,31 @@ That's a terrifying thought.
 For me too. But just can't we wait till these next few years come into existence. It's going to be so exciting. And my last thing is, I want to say, how is your beautiful bride? We don't get to hear much about her.
 
 [01:49:39] Art Bell:  
-She is just wonderful. She couldn't be better. She takes the opportunity when I'm on the air. It is after. You've got to remember, it's afternoon here. Hi. To go to the mall.
+She is just wonderful. She couldn't be better. She takes the opportunity when I'm on the air. It is after- you've got to remember, it's afternoon here.
 
-[01:49:50] Caller 4:  
+[01:49:48] Caller 4:  
+Right.
+
+[01:49:49] Art Bell:  
+To go to the mall.
+
+[01:49:49] Caller 4:  
+Go shopping?
+
+[01:49:50] Art Bell:  
 That's right.
 
+[01:49:50] Caller 4:  
+Yeah.
+
 [01:49:51] Art Bell:  
-That's exactly where she goes shopping. And my young youngest, you know, three-year-old. She wants. She decided she wants a yellow dress today. So they're off buying a yellow dress.
+That's exactly where she goes shopping.
+
+[01:49:53] Caller 4:  
+Go, girl!
+
+[01:49:54] Art Bell:  
+And my young youngest, you know, three-year-old. She wants. She decided she wants a yellow dress today. So they're off buying a yellow dress.
 
 [01:50:05] Caller 4:  
 Oh, it's awesome! I have a three-year-old granddaughter, so I've been going along with you as you've been going along, and it's so exciting to hear about the family. And thank goodness she came along and I know it's all meant to be. And so, thank you so much. It's so awesome to hear your voice and to have you with us again and I've been with you since, I think, the beginning. I got my nurse's license in Vegas. I think I heard you on the phone in 1973 talking about bodies found at you know in the desert and so we go back a long way. We were in the war together, Art. You just didn't know.
@@ -1123,10 +1156,7 @@ The Coming Global Superstorm.
 Yeah, I read that back in the early '90s, or excuse me, in the early 2000s, and, you know, it explained to me a lot about why the woolly mammoths are encased in ice 5,000 years ago and other such quandaries. I wondering what you think about this climate survey having all these scandals with the information being doctored, so to speak.
 
 [02:24:53] Art Bell:  
-Okay, all right. Yes, he's referring, of course, to the infamous now emails. I think that once again there is some basis in truth to the fact that some of the numbers were fudged. However, there is simply no question about the fact that the climate is changing. Now, the argument, as always, is about how much of a percentage is due to man's hand and how much is due to natural cyclical changes in the global climate. And I remain convinced, despite the emails, that it's a scientific certainty that we are having some effect on the climate. By us, I mean man. So I don't know. I don't know what to say about that. It's a shame that that occurred. Do I think that it means that the whole global warming thing is a scam? No, I don't. I understand why those who always thought that jumped on this as hard as they did, but I don't think it changes the basic science. I truly don't. So if that answers your question, fine. If not, we can take it up in the future and talk more about it.
-
-[02:26:05] Art Bell:  
-East of the Rockies? No, that'd be west of the Rockies. I'm sorry, you're on the air.
+Okay, all right. Yes, he's referring, of course, to the infamous now emails. I think that once again there is some basis in truth to the fact that some of the numbers were fudged. However, there is simply no question about the fact that the climate is changing. Now, the argument, as always, is about how much of a percentage is due to man's hand and how much is due to natural cyclical changes in the global climate. And I remain convinced, despite the emails, that it's a scientific certainty that we are having some effect on the climate. By us, I mean man. So I don't know. I don't know what to say about that. It's a shame that that occurred. Do I think that it means that the whole global warming thing is a scam? No, I don't. I understand why those who always thought that jumped on this as hard as they did, but I don't think it changes the basic science. I truly don't. So if that answers your question, fine. If not, we can take it up in the future and talk more about it. East of the Rockies? No, that'd be west of the Rockies. I'm sorry, you're on the air.
 
 [02:26:10] Caller 16 (Downtown Dave):  
 Hello, Art. This is Downtown Dave. I used to call you quite a bit from Anchorage, Alaska, but now I live in Washington. Art, I just want to tell you how much I miss you and how much I appreciated you over the years. You're like an old friend.

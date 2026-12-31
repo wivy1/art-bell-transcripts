@@ -811,7 +811,7 @@ I don't think they'd choose mine. Maybe yours.
 I doubt that.
 
 [00:48:42] Caller 10:  
-No,
+No, I-
 
 [00:48:42] Art Bell:  
 I'm not cute.
@@ -3679,10 +3679,16 @@ And big bone, almost like yeah, almost like a linebacker, you know,
 Yeah,
 
 [02:32:28] Caller 37 (Kathy):  
-And have nothing in common. Guys who hardly have nothing,
+And have nothing in common.
+
+[02:32:29] Art Bell:  
+It's like guys who hardly-
+
+[02:32:30] Caller 37 (Kathy):  
+I have nothing-
 
 [02:32:30] Art Bell:  
-Like they don't have necks.
+It's like they don't have necks.
 
 [02:32:32] Caller 37 (Kathy):  
 I have nothing in common with this guy.
@@ -3703,13 +3709,25 @@ And around his waist, he has a six shooter, and then he grabs a hold of the six 
 He shoots at you?
 
 [02:33:55] Caller 37 (Kathy):  
-Art, he was blowing this thing. He forget about it. I took off. I ran out the back door, and, Art, I must have run four to six blocks. I never looked back. The next, I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, "Did everybody get out of there?" And she says, "Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
+Art, he was blowing this thing. He forget about it. I took off. I ran out the back door.
+
+[02:34:01] Art Bell:  
+Oh, yeah. Oh, yeah.
+
+[02:34:02] Caller 37 (Kathy):  
+And, Art, I must have run four to six blocks. I never looked back. The next-
+
+[02:34:10] Art Bell:  
+Oh, Kathy.
+
+[02:34:10] Caller 37 (Kathy):  
+I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, "Did everybody get out of there?" And she says, "Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
 
 [02:34:32] Art Bell:  
-You know what? This really isn't funny. Unbelievable.
+You know what? This really isn't funny.
 
-[02:34:34] Caller 37 (Kathy):  
-It wasn't funny, Art. I was crying.
+[02:34:33] Caller 37 (Kathy):  
+Art, it's unbelievable. It wasn't funny, Art. I was crying.
 
 [02:34:36] Art Bell:  
 Of course,
@@ -4108,7 +4126,13 @@ Okay. Well, anyway, we did the shoot, you know, all day long, and it was pretty 
 Mm-hmm.
 
 [02:57:06] Caller 41 (Kaya):  
-So we ended up going to this place in L.A. called the Mousetrap, and a bunch of other places. And then we broke off into couples. And I ended up going back to the hotel where I was staying with the guy, the owner's son. He went to his room and I was going to go to my room. He actually walked me to my room and then asked if I wanted to come up to his room.
+So we ended up going to this place in L.A. called the Mousetrap, and a bunch of other places. And then we broke off into couples. And I ended up going back to the hotel where I was staying with the guy, the owner's son.
+
+[02:57:27] Art Bell:  
+Right.
+
+[02:57:28] Caller 41 (Kaya):  
+So he went to his room and I was going to go to my room. He actually walked me to my room and then asked if I wanted to come up to his room.
 
 [02:57:40] Art Bell:  
 Right.

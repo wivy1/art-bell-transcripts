@@ -752,7 +752,7 @@ Okay. All right. Well, let's move on a little bit. I want to. I played a reversa
 Well, but of all the others, a lot of them were about serious matters. They just faded away. I'm not suggesting that they weren't. I don't mean. I just all I can tell you is I'll do my best to help them get to the bottom of it,
 
 [00:40:31] Art Bell:  
-Boy, you can hear the dog wagon all the way there.
+Boy, you can hear the dog wagging all the way there.
 
 [00:40:33] David John Oates:  
 Yeah, really. This reversal says, "Hell with the earth, see desert answers." And see, a lot of people have suggested that that is what this literally means is that he, in order to avert attention from this whole thing, he's going to go into Iraq. And people were saying this on the air,

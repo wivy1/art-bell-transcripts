@@ -179,13 +179,13 @@ But Bin Laden, though.
 Oh yes.
 
 [00:31:04] Caller 3:  
-And the war. I got to say that.
+And the war. I got to say that I-
 
 [00:31:06] Art Bell:  
 You notice? Do you notice the subtle, different way they're beginning to talk about this now?
 
 [00:31:10] Caller 3:  
-Yeah.
+Yeah. Yeah.
 
 [00:31:11] Art Bell:  
 At first, we wanted him dead or alive, head on a stick, and I still do. And now it's sort of like, well, we've minimized him.

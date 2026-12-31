@@ -2414,10 +2414,22 @@ Oh, absolutely.
 Even Dynamo Jack said.
 
 [02:46:52] Neil Slade:  
-I got to side with it. You got me on that one, and I mean, from the horse's mouth, he said you can use it to kill or to heal.
+I got to side with it. You got me on that one, and I mean, from the horse's mouth, he said you can use it to kill -
+
+[02:46:59] Art Bell:  
+Yeah.
+
+[02:46:59] Neil Slade:  
+Or to heal.
 
 [02:47:00] Art Bell:  
-That's right. That's right.
+That's right.
+
+[02:47:00] Neil Slade:  
+It's your choice.
+
+[02:47:01] Art Bell:  
+That's right.
 
 [02:47:01] Neil Slade:  
 So, yeah, I'm a convert.
@@ -2756,7 +2768,7 @@ And I wondered if you, if any of the others reporting had ever experienced thing
 Oh, I get that frequently. What is common is that this type of peak experience, and it was a pleasurable, intense sounds like you know just very unusual transcendence type of experience for you. Is that correct?
 
 [03:07:21] Caller 14:  
-Yes, yes, much so, and I would say the idea of being kind of held there and well something wanting me to look at I kind of you know I always wondered what those little girls in Fatima, Portugal, were experiencing, and that there was some other force that was working on them. Well, so yeah, I think it had a real spiritual content for me, also.
+Yes, yes, much so, and I would say the idea of being kind of held there and well something wanting me to look at this, that I kind of, you know, I always wondered what those little girls in Fatima, Portugal, were experiencing, and that there was some other force that was working on them. Well, so yeah, I think it had a real spiritual content for me, also.
 
 [03:07:43] Neil Slade:  
 Well, the commonality is is this, and I mentioned this earlier in the program that the effects are cumulative, and they happen after you've been doing it. You sort of like build up an energy reserve, and at a certain point you have this, you burst through. We call this the frontal lobe's transcendence, or big bang, or you know pre-popper experience. What's common is is it's cumulative. It happens after you practice the clicking for a long time, but also that it happens when you least expect it. It's not something that you plan. It in a way, it's it happens when you're not planning it, and you never know when it's going to happen. And you know, when I tell people, they can expect something like this between two weeks and three years of doing the clicking exercise, and it's a life changing experience. I one analogy I say is that it's like going the speed. You feel like the energy of a diesel train is moving through your brain and body at 100 miles an hour, but pleasurable so, or it's like when, you know, Christopher Columbus or Magellan or someone-they're on the ocean for what seems like an eternity, and they're waiting to fall off the ocean any minute. And all of a sudden, somebody else, land ho! It's that kind of experience, and it's what happens when you practice brain self-control, and it's more predictable than 20 years of meditation, and it's a it's more of a direct route to this cosmic experience that I was referring to earlier. And you're one guy who is showing that I'm not full of baloney.

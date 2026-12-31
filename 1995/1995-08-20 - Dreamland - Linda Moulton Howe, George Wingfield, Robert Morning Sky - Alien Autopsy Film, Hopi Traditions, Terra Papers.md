@@ -45,25 +45,28 @@ Meaning that there were depressions for six finger pads, two and two, so there w
 That's correct. Yes, there were two handprints, and these were six-fingered hands. Beyond the fingertips were what appeared to be buttons, which there were two rows of buttons in semicircular arcs beyond the fingertips, and there were a number of grooves. This is an odd-looking device, I must say.
 
 [00:05:22] Linda Moulton Howe:  
-George, George,
+And the hieroglyphics were on something like the I-beam...
 
-[00:05:23] Art Bell:  
-Excuse me, Linda, Linda, Linda, and George.
+[00:05:22] Art Bell:  
+George, George, I- excuse me, Linda, Linda, Linda and George.
 
 [00:05:27] Linda Moulton Howe:  
-Talked about?
+Heard talked about?
+
+[00:05:27] Art Bell:  
+Lin-
 
 [00:05:28] George Wingfield:  
 Yes, there was definitely something which looked like an I-beam. It was of that sort of section, and there was sort of quite a wide band of hieroglyphics on that.
 
 [00:05:38] Art Bell:  
-All right, Linda, and
+All right, Linda, and-
 
-[00:05:39] Linda Moulton Howe:  
-In terms of this autopsy footage,
+[00:05:38] Linda Moulton Howe:  
+And in terms of this autopsy footage,
 
 [00:05:40] Art Bell:  
-I can't hear you.
+I can't hear 'em.
 
 [00:05:42] Linda Moulton Howe:  
 You said this was now a clearer presentation of some of this footage. Was there anything about this now that struck you as being particularly impressive to you as being the autopsy of something that was not human?
@@ -337,7 +340,7 @@ I find man arrogant, even in the description a moment ago of the Santilli tapes 
 If I can explain, in the Hopi world, there are figures that are called kachinas. We believe that they represent the essence, the soul, the spirit of everything that which is around us. When they appear, for example, in the mesas or in the villages, they appear just as you and I do, as human beings with a slightly different face, a slightly different head.
 
 [00:38:04] Art Bell:  
-All right, Robert. I am Robert. I've got to interrupt. When we come back, I am going to read you what you are going to consider to be an extremely egotistical fax, and I want you to respond to it. So relax a few moments. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and this from the High Desert is Dreamland.
+All right, Robert. I am- Robert, I've got to interrupt. When we come back, I am going to read you what you are going to consider to be an extremely egotistical fax, and I want you to respond to it. So relax a few moments. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and this from the High Desert is Dreamland.
 
 [00:38:35] Unknown Speaker 1:  
 This is Talk 102, WTAZ, Morton-Peoria.
@@ -727,13 +730,19 @@ Oh, I don't know. I don't. I don't have it. It was just, you know, this was on t
 And they're saying it's just bigger than something that hasn't been detected that far away before.
 
 [01:33:43] Art Bell:  
-Well, let's say it's only a tenth the size that they're worried it might be. It would still be gigantic. And let's say that it misses the Earth, but heads toward the Earth's path. It may come close enough to the Sun, so that it will be the astronomical event of you know of all time.
+Well, let's say it's only a tenth the size that they're worried it might be. It would still be gigantic. And let's say that it misses the Earth, but heads toward the Earth's path. It may come close enough to the Sun, so that it will be the astronomical-
+
+[01:34:03] Caller 6:  
+Event.
+
+[01:34:03] Art Bell:  
+Event of, you know, of all time.
 
 [01:34:06] Caller 6:  
 Yeah, we'll do it.
 
 [01:34:08] Art Bell:  
-Maybe it's Gordon Michael's second son.
+Maybe it's Gordon Michael's second sun.
 
 [01:34:12] Caller 6:  
 Time to sell a comet. Comet bills.
@@ -783,16 +792,13 @@ Because can our society have degenerated to that point? Thankfully and hopefully
 True. It makes you wonder about ABC, or makes me wonder about ABC.
 
 [01:36:01] Art Bell:  
-Okay,
+Huh.
 
-[01:36:04] Caller 7:  
-Really, that's all I had. Thank you.
+[01:36:03] Caller 7:  
+Oh, okay. Really, that's all I had. Thank you.
 
 [01:36:05] Art Bell:  
-All right, thank you very much. And
-
-[01:36:08] Art Bell:  
-I don't know. I still kind of lean toward it being true. And you just can't imagine Brinkley would have reported that. Robert, here comes yet another caller. You're on the air, east of the Rockies. Where are you calling from, please?
+All right, thank you very much. And I don't know. I still kind of lean toward it being true. And you just can't imagine Brinkley would have reported that. Robert, here comes yet another caller. You're on the air, east of the Rockies. Where are you calling from, please?
 
 [01:36:31] Caller 8 (Mike):  
 Yes, this is Mike from Lexington, Kentucky.

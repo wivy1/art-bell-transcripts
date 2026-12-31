@@ -463,16 +463,34 @@ Well, it makes perfectly good sense if you think about it. Let's just simplify i
 Right.
 
 [00:55:02] Albert Taylor:  
-Okay. They're not going to tell everybody the other natives that they found this incredible thing. They're going to figure out how to use it, how to make more of them, and then they're going to use it to sustain or take some type of control over their little piece of the island. I think that's what we would do, and I think that's what we have done is we're trying to maintain national security and control.
+Okay. They're not going to tell everybody the other natives that they found this incredible thing. They're going to figure out how to use it, how to make more of them, and then they're going to use it to sustain or take some type of control over their little piece of the island.
+
+[00:55:17] Art Bell:  
+Hmm.
+
+[00:55:17] Albert Taylor:  
+I think that's what we would do, and I think that's what we have done is we're trying to maintain national security and control.
 
 [00:55:23] Art Bell:  
-And so you're really then you are saying that our little piece of the island, in this case the United States, if it possessed this kind of technology, would be back engineering like crazy.
+And so you're really then you are saying that our little piece of the island, in this case the United States,
+
+[00:55:29] Albert Taylor:  
+Mm-hmm.
+
+[00:55:30] Art Bell:  
+If it possessed this kind of technology, would be back engineering like crazy.
 
 [00:55:34] Albert Taylor:  
 Oh, yeah, definitely.
 
 [00:55:35] Art Bell:  
-Would be doing all kinds of things with the technology, but sure as hell not telling the population nor the world about it.
+Would be doing all kinds of things with the technology, but sure as hell not telling the population nor the
+
+[00:55:41] Albert Taylor:  
+Right.
+
+[00:55:41] Art Bell:  
+World about it.
 
 [00:55:42] Albert Taylor:  
 Right. Because when you tell the American citizens, you are also telling the enemies of this country and people who would do us wrong. So you can't let everybody know. Unfortunately, once you let it out there, loose lips sink ships. I mean, it's been around for a long time. We know that. So that's why, if it's out there, it's not necessarily because we are the threat. Even though they may want to squelch some kind of panic, because I don't know how people react to extraterrestrial.

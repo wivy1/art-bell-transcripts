@@ -74,16 +74,28 @@ No kidding.
 Yeah, I lived in Potter County.
 
 [00:05:09] Art Bell:  
-We actually went about 50 miles radius from the base. Of course, you know Amarillo is very flat.
+We actually went about 50 miles radius from the base. Of course, you know Amarillo is very-
+
+[00:05:14] Caller 1 (Dave):  
+Oh yeah.
+
+[00:05:14] Art Bell:  
+Flat.
 
 [00:05:15] Caller 1 (Dave):  
 Yes, it is.
 
 [00:05:15] Art Bell:  
-You were born bald. Yeah, that's a fact. All right, my friend.
+And, uh, it's-
+
+[00:05:16] Caller 1 (Dave):  
+You roll a bowling ball.
+
+[00:05:17] Art Bell:  
+Yeah, that's a fact. All right, my friend. Thank you so very-
 
 [00:05:21] Caller 1 (Dave):  
-Thank you so much. Can I ask you one more question, please?
+Can I ask you one more question, please?
 
 [00:05:23] Art Bell:  
 Sure, sure.

@@ -520,7 +520,7 @@ Because of all of the stories, of all of the things that happened. It was the th
 Sure.
 
 [00:51:16] Stephen Simon:  
-And Barnet's wife Sandy and my fiancée Catherine were saying to us, "Guys, you know, you have to think of a different definition of success because you guys have a metaphysical film company. It can't just be about money." And they were totally right, and that's exactly what we were thinking. And then along came this wonderful story. We get a phone call from the distributor, one of the distributors of the film in the Midwest, that there is a man in Milwaukee, and he has certainly allowed me now to use his name, a man named Chuck Weber, who had a daughter, a 17-year-old daughter who was had terminal cancer, and she was dying literally within days. And she had seen the trailer for the film and really wanted to see the film, but was too ill to get out. And very quickly, and PolyGram was fantastic about it. We got a cassette made, and those of you who knew anything about piracy and stuff like that know that studios are terrified of doing this. But everyone was so touched by this.
+And Barnet's wife Sandy and my fiancée Catherine were saying to us, "Guys, you know, you have to think of a different definition of success because you guys have a metaphysical film company. It can't just be about money." And they were totally right, and that's exactly what we were thinking. And then along came this wonderful story. We get a phone call from the distributor, one of the distributors of the film in the Midwest, that there is a man in Milwaukee, and he has certainly allowed me now to use his name, a man named Chuck Weber, who had a daughter, a 17-year-old daughter who was had terminal cancer, and she was dying literally within days. And she had seen the trailer for the film and really wanted to see the film, but was too ill to get out. And very quickly, and PolyGram was fantastic about it. We got a cassette made, and those of you who knew anything about piracy and stuff like that know that studios are terrified of doing this. But everyone was so touched by this, they-
 
 [00:52:10] Art Bell:  
 How they put them under guard?
@@ -1297,7 +1297,13 @@ Hey, greetings, Art. This is Mark Diorio calling from a very hot Mamaroneck, New
 Oh, Mamaroneck, New York. My fiancée is and her whole family are from Buffalo, so I'm very conscious of that. And actually, our 89-year-old grandmother is probably still listening in Buffalo at the very wee hours of the morning. So, hi, Grandma.
 
 [01:47:59] Caller 7 (Mark Diorio):  
-Well, I hope she has some air conditioning. Yeah, I'm usually not on the phone at this time of night because I chat on IRC about Art's show and listen at this time. But my ISP is down tonight because of the heat, so it's a chance to call.
+Well, I hope she has some air conditioning.
+
+[01:48:01] Stephen Simon:  
+Yeah, well, we do too.
+
+[01:48:01] Caller 7 (Mark Diorio):  
+I usually- I'm usually not on the phone at this time of night because I chat on IRC about Art's show and listen at this time. But my ISP is down tonight because of the heat, so it's a chance to call.
 
 [01:48:15] Art Bell:  
 By the way, I was in my own IRC chat room yesterday.
@@ -2146,10 +2152,10 @@ It has been wonderful, wonderful having you on the air.
 Oh, it's been a lot of fun.
 
 [02:40:10] Art Bell:  
-And I'm- You've got a great constitution to be able to handle it for this many hours.
+And I'm- You've got a great constitution to be able to handle it for this many hours. So-
 
 [02:40:15] Stephen Simon:  
-Oh, it's well. Listen, you make it very easy. And just personally, between the two of us, thank you for the music.
+Oh, it's a- well, listen, you make it very easy. And just personally, between the two of us, thank you for the music.
 
 [02:40:21] Art Bell:  
 Oh, you're very welcome.

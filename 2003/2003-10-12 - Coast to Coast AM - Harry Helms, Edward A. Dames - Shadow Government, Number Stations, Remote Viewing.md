@@ -1787,7 +1787,7 @@ So I remember, I recall you're saying that at some point, the Earth's inhabitant
 No, that's not what I said. I said that they'd need to be underground for actually a short period of time, for perhaps a couple of weeks or more.
 
 [02:05:11] Art Bell:  
-Well, that's
+Well, that's a lot.
 
 [02:05:11] Edward A. Dames:  
 Until the winds die down.
@@ -1796,7 +1796,7 @@ Until the winds die down.
 Yes.
 
 [02:05:14] Edward A. Dames:  
-But you don't have to move on the ground. You just need a shelter from these extreme high winds.
+But they- you don't have to move on the ground. You just need a shelter from these extreme high winds.
 
 [02:05:18] Art Bell:  
 Well, if you're going to need to be underground for two weeks, Ed, that's a fairly serious amount of preparation you're going to have to do.

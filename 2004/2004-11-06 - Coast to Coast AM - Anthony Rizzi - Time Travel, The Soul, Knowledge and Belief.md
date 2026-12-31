@@ -299,7 +299,19 @@ Well, you're on the air, sir.
 Well, I'm listening to the radio. Well, thank you very much.
 
 [00:38:45] Art Bell:  
-Turn your radio off because there is a delay and that will confuse you. Now, so what's up?
+Turn your radio off.
+
+[00:38:46] Caller 8:  
+Okay.
+
+[00:38:46] Art Bell:  
+Because there is a delay and that will confuse you.
+
+[00:38:47] Caller 8:  
+I appreciate it.
+
+[00:38:48] Art Bell:  
+Now, so what's up?
 
 [00:38:50] Caller 8:  
 Well, I'd just like to maybe touch base with the theory of MKULTRA and who's running Washington, you know, and you know who's fiddling with the computers on the voting system, that kind of thing. There seems to be a lot of evidence that hopefully will be surfacing in the not too distant future.
@@ -341,7 +353,13 @@ I see. Well, I guess we have no way of knowing about the up and up of an electio
 Yes. So this is Cyclops, Arlington, Texas.
 
 [00:40:56] Art Bell:  
-Cyclops. Do you have one eye?
+Cyclops.
+
+[00:40:57] Caller 9 (Cyclops):  
+Yeah.
+
+[00:40:57] Art Bell:  
+Do you have one eye?
 
 [00:40:59] Caller 9 (Cyclops):  
 Yeah. How'd you know?
@@ -1703,7 +1721,13 @@ Yeah, you know, I think that the… I'm not quite sure how you're arguing there,
 Well, for example, on black holes, I have a little different theory about a black hole than the prominent way that current scientists would look at it. The way I see a black hole is simply the gravitational pull inside the black hole is so strong that it's not that the light can't really escape; it's that the light goes in orbit around the black hole. It can't escape because it's the light is actually in orbit, just like a satellite would be in orbit, and it-
 
 [02:18:06] Anthony Rizzi:  
-Actually, there are you know there is orbits for light, and that you do that there are plotted in sort of standard general relativity introductory texts where you do have orbits, and the orbits, though, tend to- you know, to get in a perfectly circular orbit you could do it, but sooner or later something's going to perturb you and you're going to get out of the orbit and you're going to decay and fall in, which is the same thing that happens to massive bodies.
+Actually, there are you know there is orbits for light, and that you do that there are plotted in sort of standard general relativity introductory texts where you do have orbits.
+
+[02:18:17] Art Bell:  
+Hmm.
+
+[02:18:17] Anthony Rizzi:  
+And the orbits, though, tend to- you know, to get in a perfectly circular orbit you could do it, but sooner or later something's going to perturb you and you're going to get out of the orbit and you're going to decay and fall in, which is the same thing that happens to massive bodies.
 
 [02:18:31] Art Bell:  
 So eventually it falls in.
@@ -2029,7 +2053,10 @@ Hi. It's a pleasure to speak with you, Doctor Rizzi and Art Bell.
 [02:41:35] Art Bell:  
 Thank you.
 
-[02:41:35] Caller 18:  
+[02:41:36] Anthony Rizzi:  
+Thank you.
+
+[02:41:36] Caller 18:  
 I have two quick questions. The first deals with non-local activity and entangled particles. I'm a little bit confused as to some of the things you said. It's my understanding that non-local activity has been proven in the sense that even back in the '80s, like with the Alain Aspect experiments, where twin particles or twin photons were created, shot out a few meters of pipe. Polarizer would alter one, and the other one would be measured, and the other one would be observed to be altered immediately at the same time. And in a sense, more recently with quantum computing, just a rudimentary read of, you know, New Scientist talks about how they've actually trapped entangled particles, and manipulation of one particle affects the other. So my first question is, are you suggesting that this is a too literal of an interpretation of something that's more mathematical?
 
 [02:42:38] Anthony Rizzi:  

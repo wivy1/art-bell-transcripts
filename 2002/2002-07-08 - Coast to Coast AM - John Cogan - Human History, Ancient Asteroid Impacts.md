@@ -929,7 +929,13 @@ That's right, and that's why they do-they're so deadly because they're going so 
 Okay, what do you think happened?
 
 [01:23:55] John Cogan:  
-Oh man, that impact was probably just as good as the one 10,500 years ago, it affected the whole world in many ways. Volcanism it probably shifted the crust of the Earth a little bit. It might have caused it to tilt a little bit. That's what wiped out all the woolly mammoths. They were picked up and moved right up toward the pole, 1,500 miles, and they froze instantly. And they're still there, and we can eat them today, showing how fast they were moved. It had to be a catastrophe that was quick.
+Oh man, that impact was probably just as good as the one 10,500 years ago, it affected the whole world in many ways. Volcanism it probably shifted the crust of the Earth a little bit.
+
+[01:24:09] Art Bell:  
+Yep.
+
+[01:24:10] John Cogan:  
+It might have caused it to tilt a little bit. That's what wiped out all the woolly mammoths. They were picked up and moved right up toward the pole, 1,500 miles, and they froze instantly. And they're still there, and we can eat them today, showing how fast they were moved. It had to be a catastrophe that was quick.
 
 [01:24:33] Art Bell:  
 I'm told that if we had warning of something, you know, 6 miles in diameter, something of that size or larger, that we wouldn't be able to do anything about it anyway. We might be able to do something about a relatively small object, but something that size, modern man, even with all our space shuttles and rocketry and the rest of it, and even the hydrogen bomb we have, none of it would save us if something was on the way. Do you believe that to be?
@@ -998,7 +1004,13 @@ Their world was.
 It really was. It ended once when the Sahara dried up. Then it ended a second time when the asteroid hit, and they remember that. Some of them saw the asteroid and all that sort of stuff, so they remember it, and their legends pass on the event to us.
 
 [01:32:20] Art Bell:  
-Well, that would be interesting. There's my next question: What in legend, aside from pure science, what in legend? There ought to be some remnants, right, of man's memory of this drastic occurrence, etched in caves or something under water, maybe that sunk, or you know, evidence that that event occurred. That would be a major thing that man would knock into stone if he had to, right?
+Well, that would be interesting.
+
+[01:32:21] John Cogan:  
+And then it really did-
+
+[01:32:22] Art Bell:  
+Oh, there's my next question: What in legend, aside from pure science, what in legend? There ought to be some remnants, right, of man's memory of this drastic occurrence, etched in caves or something under water, maybe that sunk, or you know, evidence that that event occurred. That would be a major thing that man would knock into stone if he had to, right?
 
 [01:32:43] John Cogan:  
 Oh, that's right, and he did too. Oh, yeah, cultural evidence of the asteroid is everywhere. For instance, just start with the most obvious one: Noah's story in the Bible, the flood.
@@ -1177,8 +1189,8 @@ Oh yeah.
 [01:40:29] John Cogan:  
 And now it's a fine habitat for some of these obnoxious insects like that and so on. Now Alaska has clean air, as opposed to Southern California, and I would expect if global warming was caused by human beings, that Southern California would have more evidence of global warming than Alaska, which is a lot cleaner. But it seems like it's the other way around. Alaska has experienced tremendous warming, and it's evident in the glaciers that are shrinking, and it's evident in the obnoxious insects that are showing up.
 
-[01:41:04] Art Bell:  
-That's because the ice in that part of Alaska that you're talking about is very tenuous. Anyway, in other words, it exists at a very small temperature margin, and you just fool with it by a degree or a portion of a degree or a few degrees, whatever science says. It doesn't take much. And instead of ice, you have no ice.
+[01:41:03] Art Bell:  
+Well, that's because the ice in that part of Alaska that you're talking about is very tenuous. Anyway, in other words, it exists at a very small temperature margin, and you just fool with it by a degree or a portion of a degree or a few degrees, whatever science says. It doesn't take much. And instead of ice, you have no ice.
 
 [01:41:25] John Cogan:  
 Yes,

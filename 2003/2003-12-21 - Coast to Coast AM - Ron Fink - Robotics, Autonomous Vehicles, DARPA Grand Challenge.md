@@ -191,7 +191,7 @@ Yeah.
 On the circumference.
 
 [00:09:13] Art Bell:  
-Yeah, it could be tiles.
+Yeah, they could be heat tiles.
 
 [00:09:14] Caller 1 (Thomas):  
 Seen heat tiles.
@@ -1326,7 +1326,7 @@ Now, the operating system, for example, is a lower level than the user interface
 So if this vehicle had a large gun on the front of it, let's say, okay, it was a military vehicle, probably right.
 
 [00:57:31] Ron Fink:  
-Well, we're hoping to obviously do more peaceful uses, like if-
+Well, we're hoping to obviously do more peaceful uses, like if we sell any of-
 
 [00:57:36] Art Bell:  
 Oh, you don't really have any illusions about DARPA, do you? And you know what they're doing.
@@ -2604,10 +2604,16 @@ No.
 It would definitely know whether or not you could handle that corner at 120, and decide whether or not to let the car continue. You always have the option, I'm sure, of disengaging it, since you own the car. But in our case, we don't equate a speed limit as a limit of safety.
 
 [01:52:09] Art Bell:  
-Oh, so we're not. That's interesting.
+Oh.
+
+[01:52:11] Ron Fink:  
+So we're not-
+
+[01:52:11] Art Bell:  
+Well, that's interesting. That's interesting.
 
 [01:52:13] Ron Fink:  
-We're not. Our job is not to enforce.
+We're not. Our job is not to enforce the law.
 
 [01:52:15] Art Bell:  
 You're not the speed police. All right, for you.
@@ -3348,7 +3354,13 @@ Because it would always take the fastest, most direct route,
 And it would also, because it's in communications with other vehicles, it would know which routes are clogged and not moving, and would be able to choose alternates.
 
 [02:27:43] Art Bell:  
-And all of this in the drive to create an autonomous vehicle, do you think that it would be widely, quickly, you know, with great excitement accepted? In other words, the one big worry you see I had was that it would kind of take the fun out of driving, and frankly, a lot of people just love to drive, and it is fun. A lot of times, it's a blast, and it wouldn't take that away.
+And all of this in the drive to create an autonomous vehicle.
+
+[02:27:48] Ron Fink:  
+Yes.
+
+[02:27:49] Art Bell:  
+Do you think that it would be widely, quickly, you know, with great excitement accepted? In other words, the one big worry you see I had was that it would kind of take the fun out of driving, and frankly, a lot of people just love to drive, and it is fun. A lot of times, it's a blast, and it wouldn't take that away.
 
 [02:28:11] Ron Fink:  
 Yeah, I don't see that taking away the fun of driving. I think it would take away the drudgery of driving. There are times when, if I have to obey the speed limit and I have to go through the construction zones between Los Angeles, or Barstow, and Las Vegas, which seems to be perpetually under construction.

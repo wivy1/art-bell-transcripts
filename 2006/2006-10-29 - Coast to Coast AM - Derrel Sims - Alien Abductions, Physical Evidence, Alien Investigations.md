@@ -114,10 +114,10 @@ Absolutely, absolutely.
 And ghostology, what kind of church?
 
 [00:27:08] Caller 3:  
-It was a Baptist church, actually. I continued on into ghostology. It was the natural progression for me. Simultaneously, I began listening to your show, and so in my studies, what I found out, number one, there's always patterns, and I look for patterns in the scriptures. It constantly speaks about being happy. There's consequences to not being happy, and one of those consequences, I believe, is when you're constantly down. I guess countenance is down, depressed. It opens your life up to demonic oppression. If you study the stories on humans spontaneous human combustion, you'll usually see there's drinking involved, or some, or usually depression of some kind. And you could be
+It was a Baptist church, actually. I continued on into ghostology. It was the natural progression for me. Simultaneously, I began listening to your show, and so in my studies, what I found out, number one, there's always patterns, and I look for patterns in the scriptures. It constantly speaks about being happy. There's consequences to not being happy, and one of those consequences, I believe, is when you're constantly down. I guess countenance is down, depressed. It opens your life up to demonic oppression. If you study the stories on humans spontaneous human combustion, you'll usually see there's drinking involved, or some, or usually depression of some kind. And I believe this opens the door.
 
 [00:28:03] Art Bell:  
-You could become so depressed you would burst into flames?
+You mean you could be- you could become so depressed you would burst into flames?
 
 [00:28:08] Caller 3:  
 Well, there's something would take over your body, some form of spirit. One thing that's often said is complaints of sulfur. And with the EP or EVPs last night,
@@ -144,7 +144,13 @@ Hello, Art. How are you today?
 I'm fine, Michael.
 
 [00:30:28] Caller 4 (Michael):  
-Yes, I would like quickly. This is the first time I'm calling. All these years I've been listening, and all these years I've thought of all the long drawn-out speeches, the long intellectually stimulating answers I'm going to have, and this is what it comes down to: two points quickly. On free trade, there is no such thing as free trade with Mexico. Secondly, I could put the bed, find the spontaneous combustion. You know what that is? People are hot. And with that said, thank you very much.
+Yes, I would like quickly. This is the first time I'm calling. All these years I've been listening, and all these years I've thought of all the long drawn-out speeches, the long intellectually stimulating answers I'm going to have, and this is what it comes down to: two points quickly. On free trade, there is no such thing as free trade with Mexico. Secondly, I could put the bed, find the spontaneous combustion. You know what that is?
+
+[00:30:55] Art Bell:  
+What?
+
+[00:30:55] Caller 4 (Michael):  
+People are hot. And with that said, thank you very much.
 
 [00:30:58] Art Bell:  
 That was it. After all those years, it boils down to that: people are hot. Some people are hot, some not. Let's go to Canada, west of the Rockies, to be sure. But in Canada, you're on the air, Jim.
@@ -186,7 +192,7 @@ Well, if you have the money to do it in either country, you're obviously better 
 All right, all right, all right, Jim. Thank you. Look, I am certainly against the corruption at any level, whether it's local corruption, state corruption, national corruption, whatever it is. Corruption is an evil that has got to go. But that is not to say that all big business is corrupt, and that's where I think a lot of the people who call themselves anti-globalists go wrong. They make the automatic assumption that all large business is evil. It's not. It's simply not. It's like anything else. Some would be corrupt and evil, I suppose, and some not. So it's not a black and white issue. And I suppose you know I'll get emails and they'll say power corrupts, and more times than not, perhaps it does, but not always. So not always does big mean bad. We are headed toward a global economy, whether we like it or not. Now I hope we can get there without a lot of corruption and a lot of dirty dealing, but without question, that's where we're headed. I think I've said this before in the beginning. People traded with their neighbors. Then they began trading from little towns to little towns. Then they began trading in the U.S. as an example from state to state, and then countries began trading, and now in today's world we're in a situation where you've got the European Community trading pretty much as a bloc, certainly monetarily together as a bloc. You've got Asia over here where I am beginning to form China going berserk, even the Philippines where I am beginning to get up off its knees and start to move economically, and of course Japan, Korea, and Asia in general going crazy, and the Americas have got to do the same thing. So it's headed in this direction whether we like it or not, whether we can shape the ethics of how we arrive at the other end is a very good question. However, wildcard line three, you are on the air. Chris in Pittsburgh.
 
 [00:36:09] Caller 6 (Chris):  
-Hey, Art, thanks for having me on the show. I'm a big fan of yours, so I've always been listening to your show even as a kid. So, quick question for you, though. I've been doing kind of research on my own a little bit about John Titor, and all the evidence, the research I've been finding is kind of old. Do you know if there's been any developments in kind of that field, or do you think
+Hey, Art, thanks for having me on the show. I'm a big fan of yours, so I've always been listening to your show even as a kid. So, quick question for you, though. I've been doing kind of research on my own a little bit about John Titor, and all the evidence, the research I've been finding is kind of old. Do you know if there's been any developments in kind of that field, or do you think it's-
 
 [00:36:27] Art Bell:  
 I have heard nothing at all lately about Titor. So, actually, I saw a rumor that there might be a movie about Titor's exploits, but that's the only thing I've heard in a long time now. Otherwise, I've not heard any new information at all.
@@ -391,10 +397,10 @@ Yes, yes, I know him very well. And one of them came here to Houston visit me, a
 Why don't you tell me why they did what they did?
 
 [01:03:54] Derrel Sims:  
-What was told to me by the ringleader of it was that they had this idea that they wanted to, in theory, wanted to exploit their UFO contact. They felt like that's what needed to happen, and so they went to Gulf Breeze and they went AWOL. Of course, to me as a former military person, I have a totally different view of that. You, for whatever reason, couldn't handle it. You wanted out, and the way you wanted out is to start a UFO story. And he said, "Well, then why didn't they prosecute us?" And I said, "You actually think that any intelligence agency is actually going to prosecute you for studying UFOs if you go AWOL on them? They won't touch you with a stick. I mean, they don't want to be near you. I mean, that would be like that would be to your credibility, not theirs."
+What was told to me by the ringleader of it was that they had this idea that they wanted to, in theory, wanted to exploit their UFO contact. They felt like that's what needed to happen, and so they went to Gulf Breeze and they went AWOL. Of course, to me as a former military person, I have a totally different view of that. You, for whatever reason, couldn't handle it. You wanted out, and the way you wanted out is to start a UFO story. And he said, "Well, then why didn't they prosecute us?" And I said, "You actually think that any intelligence agency is actually going to prosecute you for studying UFOs if you go AWOL on them? They won't touch you with a stick. I mean, they don't want to be near you. I mean, that would be like that would be to your credibility, not theirs." So they're simply-
 
 [01:04:49] Art Bell:  
-So they're no, but why not just prosecute them for being AWOL?
+No, but why not just prosecute them for being AWOL?
 
 [01:04:52] Derrel Sims:  
 And anyway, they went to. He said, I said, well, what did you do? He said, well, went to Gulf Breeze, and I said, then what? And he says, we had a friend of ours come down, and I won't mention his name, but it's. He said he got together with us, and he said we pulled out a, and I had this. There was must have been 50 people present when this statement was made. I mean, I was floored when I heard the story. He says we pulled out a Ouija board and started asking questions about UFOs, and that's how we got all our information.
@@ -685,10 +691,10 @@ So you have something you cannot tell me about?
 Not over the phone, No, I'd need to do that in person.
 
 [01:35:22] Art Bell:  
-Why?
+Why? I mean, without- you-
 
 [01:35:22] Derrel Sims:  
-I mean, without my, it's not a violation because it doesn't have anything to do with my intelligence background. It doesn't have anything to do with that. It's just there are some cases that two in particular that we have found that are so remarkable that if in fact they are true as they seem to be, because that it takes the money then to exploit these, and I don't mind spending the money on it even my own. Is but at this point I'm tapped out, so I've got to sell us. So if you have anyone in that audience that has the interest in medical facility over half built and want it for less than half price. I am. I guarantee I'll give anybody in your audience $30,000 if they're if they know anyone that has the money wants to buy that building.
+It's not a violation- it's not a violation of my- it's not a violation because it doesn't have anything to do with my intelligence background. It doesn't have anything to do with that. It's just there are some cases that two in particular that we have found that are so remarkable that if in fact they are true as they seem to be, because that it takes the money then to exploit these, and I don't mind spending the money on it even my own. Is but at this point I'm tapped out, so I've got to sell us. So if you have anyone in that audience that has the interest in medical facility over half built and want it for less than half price. I am. I guarantee I'll give anybody in your audience $30,000 if they're if they know anyone that has the money wants to buy that building.
 
 [01:36:12] Art Bell:  
 Mm-hmm.
@@ -1077,7 +1083,13 @@ I know that there is something going on.
 Yes, sir.
 
 [02:16:34] Caller 12 (Stephen):  
-And I want to be a part of finding out what happened to me and what has happened to millions of people. So I will. I can get to you through the Coast to Coast. And my name is Stephen from Guadalajara.
+And I want to be a part of finding out what happened to me
+
+[02:16:39] Derrel Sims:  
+Amen.
+
+[02:16:40] Caller 12 (Stephen):  
+And what has happened to millions of people. So I will. I can get to you through the Coast to Coast. And my name is Stephen from Guadalajara.
 
 [02:16:51] Art Bell:  
 All right, I'm sure he'll be watching for your email, Stephen.
@@ -1104,7 +1116,13 @@ Hi.
 We don't have a lot of time here before the break, so I might have to hold you over. Go ahead.
 
 [02:17:35] Caller 13 (Paula):  
-Okay. We've had three experiences happen to us. My husband, when he's in the military up in Virginia, we lived across the base, just across the street, and he was taken. And then all of a sudden, a baby I was carrying just disappeared. And then they showed up at our house down south in the middle of the night. Two of them showed up in the house, scared me half to death, and I must have scared them because all of a sudden, I mean, I was just-I just laid down, and I thought maybe one of the kids was behind me or something, you know, because I felt like somebody was behind me. I turn, I roll over, and there are these two figures standing in the doorway, and the hall lights on behind them, and I started screaming for my husband to wake up. And all of a sudden, I turned back towards them, and the whole room lit up like it was daylight. And all of a sudden, they were gone, and then they show up here. One day,
+Okay. We've had three experiences happen to us. My husband, when he's in the military up in Virginia, we lived across the base, just across the street, and he was taken. And then all of a sudden, a baby I was carrying just disappeared. And then they showed up at our house down south in the middle of the night. Two of them showed up in the house, scared me half to death, and I must have scared them because all of a sudden, I mean, I was just-I just laid down, and I thought maybe one of the kids was behind me or something, you know, because I felt like somebody was behind me. I turn, I roll over, and there are these two figures standing in the doorway, and the hall lights on behind them, and I started screaming for my husband to wake up. And all of a sudden, I turned back towards them, and the whole room lit up like it was daylight. And all of a sudden, they were gone.
+
+[02:18:23] Derrel Sims:  
+Mm-hmm.
+
+[02:18:24] Caller 13 (Paula):  
+And then they show up here. One day,
 
 [02:18:25] Art Bell:  
 All right, Paula, hold tight. Paula? Paula, Paula, Paula, Paula, hold tight. We'll be right back. This is Coast.
