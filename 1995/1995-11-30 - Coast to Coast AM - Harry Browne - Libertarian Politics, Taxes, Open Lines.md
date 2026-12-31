@@ -1975,7 +1975,7 @@ That was fantastic.
 Well, of course, things like that are very funny when you look back at them, sir. But at the time they happen, it's not funny at all. Oh, you know,
 
 [02:51:24] Caller 21 (Bud):  
-I would have been. Oh, I'll tell you, I have no word for it.
+I would have been. Oh, I'll tell you, I have no words for it.
 
 [02:51:29] Art Bell:  
 Well, there is a word for it. We can't use it.

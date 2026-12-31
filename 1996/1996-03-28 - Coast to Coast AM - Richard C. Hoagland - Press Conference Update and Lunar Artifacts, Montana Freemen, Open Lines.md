@@ -1642,7 +1642,13 @@ Now let's
 I'm not defending any bullying, and I don't know about it.
 
 [01:48:25] Art Bell:  
-Okay, well, you said give us specific. So let's have them. What specifically have these men been doing?
+Okay, well, you said give us specifics. So let's-
+
+[01:48:27] Caller 11 (Richard):  
+Yeah, please.
+
+[01:48:27] Art Bell:  
+Let's have them. What specifically have these men been doing?
 
 [01:48:32] Caller 12:  
 Okay, you want me to say?

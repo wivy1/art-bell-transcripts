@@ -2151,7 +2151,19 @@ Right.
 Excellent.
 
 [02:30:37] Caller 29:  
-I just wanted to about the bathroom issue. I have an observation. Why women take longer than men?
+I just wanted to, um, about the bathroom issue.
+
+[02:30:41] Art Bell:  
+Ah.
+
+[02:30:41] Caller 29:  
+I just have an observation.
+
+[02:30:44] Art Bell:  
+What-
+
+[02:30:44] Caller 29:  
+Why women take longer than men.
 
 [02:30:45] Art Bell:  
 Well, okay. I mean, we know about the clothing part. Now, give us something beyond that.

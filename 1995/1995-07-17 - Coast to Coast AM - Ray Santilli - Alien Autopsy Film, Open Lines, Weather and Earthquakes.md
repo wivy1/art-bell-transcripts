@@ -3238,7 +3238,13 @@ Well, give them a call and ask them nicely to carry it.
 Well, I did last night, and they said that that's what they receive, so...
 
 [02:52:37] Art Bell:  
-I don't. I don't understand. Would you turn your radio off, please?
+I-
+
+[02:52:37] Caller 40 (Kip):  
+I don't, I don't-
+
+[02:52:38] Art Bell:  
+I don't, I don't understand. Would you turn your radio off, please?
 
 [02:52:40] Caller 40 (Kip):  
 Oh, yeah. Hold on one second.

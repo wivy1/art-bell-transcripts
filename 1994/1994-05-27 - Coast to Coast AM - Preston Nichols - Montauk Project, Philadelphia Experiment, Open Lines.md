@@ -1340,7 +1340,13 @@ All right, to answer the man's first question,
 Age regression.
 
 [01:01:54] Preston Nichols:  
-Age, not age, age, a g e. Right. We're talking of.
+Age, not age, age, A-G-E.
+
+[01:01:57] Art Bell:  
+Right.
+
+[01:01:57] Preston Nichols:  
+Are we talking of.
 
 [01:01:58] Art Bell:  
 Right.
@@ -2901,10 +2907,7 @@ Good morning, Art.
 Good morning.
 
 [02:17:33] Caller 31:  
-I don't know whether I'm listening to you live because I here on Klamath Falls. I think I think you are live.
-
-[02:17:41] Caller 31:  
-You're talking about China.
+I don't know whether I'm listening to you live because I here on Klamath Falls. But I think you are live. You're talking about China?
 
 [02:17:41] Art Bell:  
 Yeah.
