@@ -79,17 +79,23 @@ Techniques are perfected only with the passage of time. The quality of the voice
 [00:27:10] Raymond Cass (recording):  
 Hello, we're still here. We're packing up now to go back to Bridlington. And if there's someone here who is with us,
 
-[00:27:10] Unknown Speaker 3 (recording):  
+[00:27:19] Unknown Speaker 3 (recording):  
 Der einzige Diebstahl, den man begrüßt. Der einzige Diebstahl, den man begrüßt. Der einzige Diebstahl, den man begrüßt.
 
 [00:27:32] George Meek (recording):  
-You'll agree that is a little easier to make out. I personally became involved in EVP research in 1971.
+You'll agree that is a little easier to make out.
+
+[00:27:36] Art Bell:  
+Not me.
+
+[00:27:36] George Meek (recording):  
+I personally became involved in EVP research in 1971.
 
 [00:27:40] Art Bell:  
 Stay tuned, though.
 
 [00:27:41] George Meek (recording):  
-He was an electronic engineer and an inventor with more than 80 patents to his credit, he and I opened a small laboratory in Philadelphia. By 1975, we had become convinced that an apparatus far more sophisticated than what I found then being used in Europe would be necessary. We also decided that it was desirable to obtain help from the other side-that is, the active collaboration of someone who had died and who wanted to work with us in achieving two-way communication. That was easier said than done. About this time, we met William, an electronic technician who had well-developed clairvoyant and clairaudient capabilities. In other words, he had the ability to see and hear persons in other dimensions. With his help, we made contact with a man who, dead for five years, had been a medical doctor on our plane of life. Doc Nick, as we came to call him, had, fortunately, also been a ham radio operator. He suggested that instead of the so-called white noise traditionally used by EVP researchers, we should use certain audio frequencies. These would serve as an energy source against which the sounds produced by Doc Nick's vocal cords in his astral body could be played. Remember the electro biochemical diagram on pages 13 and 14 of the Magic of Living Forever booklet that shows the astral body, he said the result would be that our ears and a tape recorder would pick up his voice. This suggestion sounded plausible to us because we'd observed that all EVP voices had the steel energy from radio frequencies, spoken or sung words, music, or natural or artificially created white noise, and so forth. After some experimentation, we had the great thrill on October 27, 1977, of hearing Doc Nick's first words, just barely coming through the quite loud mixture of tones we had provided as a starting point. To you, hearing it for the first time, this short exchange may be almost as difficult to understand as the EVP voice samples given earlier. Here's the exchange.
+He was an electronic engineer and an inventor with more than 80 patents to his credit, he and I opened a small laboratory in Philadelphia. By 1975, we had become convinced that an apparatus far more sophisticated than what I found then being used in Europe would be necessary. We also decided that it was desirable to obtain help from the other side-that is, the active collaboration of someone who had died and who wanted to work with us in achieving two-way communication. That was easier said than done. About this time, we met William, an electronic technician who had well-developed clairvoyant and clairaudient capabilities. In other words, he had the ability to see and hear persons in other dimensions. With his help, we made contact with a man who, dead for five years, had been a medical doctor on our plane of life. Doc Nick, as we came to call him, had, fortunately, also been a ham radio operator. He suggested that instead of the so-called white noise traditionally used by EVP researchers, we should use certain audio frequencies. These would serve as an energy source against which the sounds produced by Doc Nick's vocal cords in his astral body could be played. Remember the electro biochemical diagram on pages 13 and 14 of the Magic of Living Forever booklet that shows the astral body, he said the result would be that our ears and a tape recorder would pick up his voice. This suggestion sounded plausible to us because we'd observed that all EVP voices had to steal energy from radio frequencies, spoken or sung words, music, or natural or artificially created white noise, and so forth. After some experimentation, we had the great thrill on October 27, 1977, of hearing Doc Nick's first words, just barely coming through the quite loud mixture of tones we had provided as a starting point. To you, hearing it for the first time, this short exchange may be almost as difficult to understand as the EVP voice samples given earlier. Here's the exchange.
 
 [00:30:29] Art Bell:  
 Stay tuned, everybody. Still very hard to understand. These are the very early experiments you're hearing, so stay tuned. Actually, almost an annoying tone, huh? The idea of providing a tone, a frequency, for the other side to modulate-that's what you're hearing. But still, the good stuff lies ahead. I know, very difficult to understand. Tempted to skip ahead, but I really want you to hear all of this.
@@ -128,15 +134,15 @@ Did you change it, William?
 Yes, I did, Doctor.
 
 [00:36:50] Dr. Mueller (recording):  
-Very well. ... One, two, three, four, five, six, seven, eight, nine, ten. Now change that frequency again, William.
+Very well. Now I'm back about three feet. Now I'm back about three feet. Now I'm going to give you a count of ten. One, two, three, four, five, six, seven, eight, nine, ten. Now change that frequency again, William.
 
 [00:37:08] William O'Neil (recording):  
 Very well, Doctor.
 
 [00:37:09] Dr. Mueller (recording):  
-One, one, one, one, two, three, four, five.
+One, one, one, one, two, three, four, five. I think that's somewhat better, William. Play that back, if you will.
 
-[00:37:22] George Meek (recording):  
+[00:37:17] George Meek (recording):  
 Well, Mary's little lamb certainly is adding to its claim to immortality. But since one of the first rules of science is that of replication, nothing could be more gratifying than to have Doctor Mueller's conversation confirmed that we have at last established meaningful instrumental communication with a person who has shed his physical body. Now, thanks to Dr. Mueller's contributions to the new communication systems, we want to share a remarkable conversation with another communicator. What makes it remarkable is that he says he died 151 years ago. Fred Ingstrom, which is how he identifies himself, says he lived in a rural area in Virginia and died in 1830. Our check of the scanty birth records of that place and time has not yet confirmed his existence then. But as you learned in the magic of living forever, serial time, as we know it, does not exist in the world of the spirit. When you listen to this next conversation, observe that this quality of Fred Ingstrom's voice, while still robot-like, is vastly better than that of Doc Nick's voice at the time of our first breakthrough.
 
 [00:38:31] William O'Neil (recording):  
@@ -152,10 +158,16 @@ Yes?
 Did you understand me, Bill?
 
 [00:38:51] William O'Neil (recording):  
-Yeah, I understood you. Now let me make a little change here, okay?
+Yeah, I understood you.
+
+[00:38:51] Fred Ingstrom (recording):  
+Yeah.
+
+[00:38:52] William O'Neil (recording):  
+Now let me make a little change here, okay?
 
 [00:38:55] Fred Ingstrom (recording):  
-Okay, okay, yeah. ... Oh, boy!
+Okay, okay, yeah. Okay, go ahead, Bill. Oh, boy!
 
 [00:39:03] William O'Neil (recording):  
 What a blast!
