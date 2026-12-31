@@ -2354,7 +2354,16 @@ Right. Well, you see, it's because of the because of induct, because of the resi
 Right.
 
 [01:59:11] Caller 4:  
-See, when you have a super, like, like they did make a room temperature superconductor, had to do with the fullerene, a buckyball, what they call it, C60 carbon-60. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor. Therefore, no resist. Therefore, you can create. Well, let me let me tell you. Ever insulating circuits.
+See, when you have a super, like, like they did make a room temperature superconductor, had to do with the fullerene, a buckyball, what they call it, C60 carbon-60. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor.
+
+[01:59:34] Art Bell:  
+Uh-huh.
+
+[01:59:34] Caller 4:  
+Therefore, no resist- Therefore, you can create- Well, let me tell you-
+
+[01:59:40] Wayne Green:  
+Ever oscillating circuits.
 
 [01:59:41] Art Bell:  
 Yeah.
@@ -2645,16 +2654,28 @@ My name is Joy. It's a great show, you guys. Your laughter is just wonderful. Yo
 Thank you.
 
 [02:12:09] Caller 5 (Joy):  
-I wish I could afford to buy it, but maybe someday. One day, I'll-
+I wish I could afford to buy it, but maybe someday.
+
+[02:12:12] Art Bell:  
+One day.
+
+[02:12:12] Caller 5 (Joy):  
+And, um-
 
 [02:12:12] Wayne Green:  
-Read my book and make money.
+Well, read my book and make money.
 
 [02:12:14] Art Bell:  
-Yeah,
+Yeah.
 
 [02:12:15] Caller 5 (Joy):  
-I would like to. Yeah, I'm in a town of 2,000 people, and I do senior and disabled client care, and that flux is really bad. So I got dropped down to $107 a month right now, but and I've also seen three UFO sightings. That's for you, Art, and Wayne. I am in the process. I'm going to have my teeth. I'm going to get false teeth, and I do have a lot of lead, so I know that's going to improve my health. But I've been diagnosed with chronic candida. Are you familiar with candida?
+I would like to.
+
+[02:12:15] Wayne Green:  
+Read-
+
+[02:12:16] Caller 5 (Joy):  
+Yeah, I'm in a town of 2,000 people, and I do senior and disabled client care, and that flux is really bad. So I got dropped down to $107 a month right now, but and I've also seen three UFO sightings. That's for you, Art, and Wayne. I am in the process. I'm going to have my teeth. I'm going to get false teeth, and I do have a lot of lead, so I know that's going to improve my health. But I've been diagnosed with chronic candida. Are you familiar with candida?
 
 [02:12:47] Wayne Green:  
 Yep, you bet.
@@ -2692,8 +2713,26 @@ And this is by Doctor Peter D'Adamo.
 [02:13:31] Caller 5 (Joy):  
 Okay, is that the same one that talks about your blood type?
 
+[02:13:34] Wayne Green:  
+Uh-
+
+[02:13:34] Caller 5 (Joy):  
+By any chance?
+
 [02:13:35] Wayne Green:  
-Yes. Very good. It talks about this. This gives diet for type O, for type A, type B, and type AB.
+Yes.
+
+[02:13:36] Caller 5 (Joy):  
+Very good.
+
+[02:13:36] Wayne Green:  
+It talks about this. This gives diet for type O,
+
+[02:13:40] Caller 5 (Joy):  
+Mm-hmm.
+
+[02:13:40] Wayne Green:  
+For type A, type B, and type AB.
 
 [02:13:42] Art Bell:  
 No kidding. All right. Well, send away for his free list.

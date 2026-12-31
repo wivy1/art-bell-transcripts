@@ -1121,16 +1121,22 @@ All right. Well, I appreciate that. Have you done any looking into this whole qu
 Not to any great extent, but I do know what you're talking about, and I do know that there are certain energy, certain there is an energy thing. We are again back to what I was saying about how we're just now scratching the surface of some scientific knowledge and things that seem to be just magical to us, or we will probably understand more fully in a few hundred years. But this thing about energy, you always hear. You know, I remember the hippies are always going, "Oh, it's the vibes, man, it's the vibrations." Well, you know, they really were onto something because we're finding out that the human brain and human nervous system operates at certain frequencies, and that you can manipulate it by using certain frequencies, and we should have known this all along. Because all you got to do is go in a dance club, and if the music's really pounding, I mean, it can either get you up, or if they're playing some blues, they can kind of bring you down. And we're beginning to understand this now, and so there is something to this vibratory and vibration thing. It can impact upon us, and there are certain areas. There's a there are certain areas, particularly around military installations and security installations, where the atmosphere is just kind of palpable. You can just tell that there's a lot of negative energy there, a lot of very heavy energy going on, and I think it's because so many people there are concerned with security and they're fearful and they're know borderline paranoid. They're so concerned with it that they think everybody's out to get them.
 
 [01:57:50] Art Bell:  
-First-time caller line, you're on the air with Jim Marrs. Hi,
+Mm-hmm. First-time caller line, you're on the air with Jim Marrs. Hi.
 
 [01:57:53] Caller 13:  
-Hi, Art, hi, Jim. Listen, I got a story that happened to me that I'd really like to tell you what happened. I was working upstate New York and as a security guard, and hello,
+Hi, Art, hi, Jim. Listen, I got a story that happened to me that I'd really like to tell you what happened. I was working upstate New York and as a security guard, and... Hello?
 
 [01:58:06] Art Bell:  
+Yeah.
+
+[01:58:06] Jim Marrs:  
 Yeah, I'm listening.
 
-[01:58:09] Caller 13:  
-And I saw sort of one night these lights coming down. It was like 3:30 in the morning. These lights, and I went over to see what happened, and there was this thing, big round thing down there. And I spoke to these people that came out. Now these weren't human beings. I promise you, they were not human. Okay, and I was they look like they? I don't know. I don't even remember exactly. Was like in a state of shock, and I was talking to them. I was not talking to them in English, and was a language I never heard of before. And I was just able to understand what they were saying. I, I, I really-it was like a shocking thing that happened to me. And you know, they were telling me that they're not from this universe, even. They're not even from you know, from anything that we even see. We ever heard of before, and they would, you know. And I asked them, you know, what does this mean? You know, where you from? What? And they said that they're basically going around from planet to planet. And they said that in any universe that we ever heard of, that there's no living things. So like all these things on Mars and whatever, from what they were telling me, is not true. I don't know for sure if they were on Mars or anything. I don't know exactly, you know. But from what they told me, I mean, what do you say to all this?
+[01:58:07] Art Bell:  
+We're listening.
+
+[01:58:07] Caller 13:  
+Yeah, I'm sorry. And I saw sort of one night these lights coming down. It was like 3:30 in the morning. These lights, and I went over to see what happened, and there was this thing, big round thing down there. And I spoke to these people that came out. Now these weren't human beings. I promise you, they were not human. Okay, and I was they look like they? I don't know. I don't even remember exactly. Was like in a state of shock, and I was talking to them. I was not talking to them in English, and was a language I never heard of before. And I was just able to understand what they were saying. I, I, I really-it was like a shocking thing that happened to me. And you know, they were telling me that they're not from this universe, even. They're not even from you know, from anything that we even see. We ever heard of before, and they would, you know. And I asked them, you know, what does this mean? You know, where you from? What? And they said that they're basically going around from planet to planet. And they said that in any universe that we ever heard of, that there's no living things. So like all these things on Mars and whatever, from what they were telling me, is not true. I don't know for sure if they were on Mars or anything. I don't know exactly, you know. But from what they told me, I mean, what do you say to all this?
 
 [01:59:15] Jim Marrs:  
 Wait a minute. Let me get this straight. They told you there was no other life.
