@@ -1252,8 +1252,8 @@ Yeah, he sounds a little wound up. I think it's those homoerotic tendencies he h
 [01:34:53] Art Bell:  
 Yeah. You know, J.C., this caller makes a good point.
 
-[01:34:56] J.C.:  
-To say that to me, it would figure someone from Los Angeles, the pornography capital of the world, where your police, your own police, are selling pornography in Japan Town. It figures.
+[01:34:54] J.C.:  
+Sir! You would dare to say that to me? It would figure someone from Los Angeles, the pornography capital of the world, where your police, your own police, are selling pornography in Japan Town. It figures.
 
 [01:35:08] Art Bell:  
 Oh, you heard that last call? You know-

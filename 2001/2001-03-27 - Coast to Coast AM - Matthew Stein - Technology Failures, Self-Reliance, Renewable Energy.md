@@ -2945,7 +2945,7 @@ Yeah, I don't know. I'd like to. What's her name? Joyce Riley.
 Yes.
 
 [02:45:40] Caller 22 (Tim):  
-I'd like to hear what she has to say about.
+I'd like to hear what she has to say about this now-
 
 [02:45:42] Art Bell:  
 Well, you can bet. You can bet she'll have something to say.
@@ -2954,7 +2954,13 @@ Well, you can bet. You can bet she'll have something to say.
 Yeah. Well, thanks a lot. I love your show.
 
 [02:45:47] Art Bell:  
-Okay. Thank you, and take care. Yeah, it wouldn't surprise me. West of the Rockies, you're on the air.
+Okay. Thank you, and take care.
+
+[02:45:48] Caller 22 (Tim):  
+You have a good night.
+
+[02:45:48] Art Bell:  
+Yeah, it wouldn't surprise me. West of the Rockies, you're on the air.
 
 [02:45:52] Caller 23:  
 Hey, Art.

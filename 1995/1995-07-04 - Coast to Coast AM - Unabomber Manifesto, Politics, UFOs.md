@@ -166,22 +166,28 @@ I don't know. I would have went for the light.
 [00:38:42] Art Bell:  
 All right, thanks for the story, sir. There are those who think that this is hell on earth. You know that this is hell. Things can only get better from here. It's sort of a kind of an attitude, but oh well.
 
-On the West of the Rockies line, you're on the air. Our bell, Jerry in Sacramento.
+On the West of the Rockies line, you're on the air.
 
-[00:39:03] Caller 3 (Jerry):  
+[00:39:02] Caller 3 (Jerry):  
+Art Bell, Jerry in Sacramento.
+
+[00:39:03] Art Bell:  
 Hello.
 
-[00:39:04] Art Bell:  
-Good morning.
+[00:39:04] Caller 3 (Jerry):  
+Hi. Good morning. I found a little cat yesterday, and you know, it kind of reminded me of your experience. I got like 20 cans of salmon.
 
-[00:39:05] Caller 3 (Jerry):  
-I found a little cat yesterday, and you know, it kind of reminded me of your experience. I got like 20 cans of salmon. Put it on the back porch. I don't want animals in the house.
+[00:39:16] Art Bell:  
+Twen-
+
+[00:39:16] Caller 3 (Jerry):  
+And I put him on the back porch. I don't want animals in the house.
 
 [00:39:18] Art Bell:  
 You put how many cans?
 
 [00:39:20] Caller 3 (Jerry):  
-I've got 20 cans of salmon, chum salmon.
+I've got 20 cans of salmon, chum salmon. This little cat-
 
 [00:39:23] Art Bell:  
 You put 20, 20 cans of salmon on the back porch?
@@ -190,15 +196,19 @@ You put 20, 20 cans of salmon on the back porch?
 No, they're in the storage room.
 
 [00:39:30] Art Bell:  
-Oh, I see.
+Oh, I see. Uh-huh.
 
 [00:39:30] Caller 3 (Jerry):  
-And they were giving it to me, and the kids were throwing this small kitten around, you know, and throwing it around.
+And they were given to me, and the kids were throwing this small kitten around, you know, and-
 
-Yeah, they were throwing it around, so I went and got him. And-
+[00:39:36] Art Bell:  
+Throwing it around?
+
+[00:39:37] Caller 3 (Jerry):  
+Yeah, they were throwing it around, so I went out and got him. And-
 
 [00:39:40] Art Bell:  
-I saw a kid throw a cat.
+If I saw a kid throw a cat-
 
 [00:39:44] Caller 3 (Jerry):  
 And so I put him on the back - you know, when the animals in the house because you know they shed and everything else. And cats have a way of, you know, marking their, you know, their territory.
@@ -299,7 +309,19 @@ Well, you know, the - oh, the dad.
 Uh-huh.
 
 [00:45:57] Caller 4 (Nomad):  
-Well, he, you know, he didn't really want to go and get an abortion. He, he kind of - he was shocked, shocked with it. Shock. You know, I mean, it was this you know sweet little angel, and all of a sudden she comes up to him and says, "Dad, I'm pregnant."
+Well, he, you know, he didn't really want to go and get an abortion. He, he kind of - he was shocked, shocked with it.
+
+[00:46:03] Art Bell:  
+Shock-
+
+[00:46:03] Caller 4 (Nomad):  
+You know, I mean, it was this, you know, sweet little angel.
+
+[00:46:07] Art Bell:  
+Uh-huh.
+
+[00:46:07] Caller 4 (Nomad):  
+And all of a sudden she comes up to him and says, "Dad, I'm pregnant."
 
 [00:46:11] Art Bell:  
 Uh-huh.
@@ -317,7 +339,13 @@ Oh, oh, oh, okay. Well, he, you know, is taking responsibility for it. Kind of h
 Well, I mean, what, what does that mean? Does that mean he wants to have the child, or he's going to provide the 30 bucks?
 
 [00:46:40] Caller 4 (Nomad):  
-Well, no, he wants to have the child. He doesn't want to, you know, he doesn't want to get an abortion. That's absolutely out of the picture.
+Well, no, he wants to have the child. He doesn't want to, you know, he doesn't want her to get an abortion.
+
+[00:46:45] Art Bell:  
+I see.
+
+[00:46:45] Caller 4 (Nomad):  
+That's absolutely out of the picture.
 
 [00:46:47] Art Bell:  
 I see.
@@ -397,10 +425,10 @@ I'd like to make an apology. I've had trouble connecting to your BBS, and I hear
 Yes.
 
 [00:49:12] Caller 5 (Sam):  
-And I said to myself, "Ah, he's full of it." Well, I tried, and I can connect.
+And I said to myself, "Ah, he's full of it." Well, I tried, now I can connect.
 
-[00:49:17] Art Bell:  
-Well, see, there you are. All right. Well, thank you very much. I appreciate that. A lot of people think I'm full of it, sir. And to some degree, I probably am. West of the Rockies, you're on the air. Hello.
+[00:49:15] Art Bell:  
+All right. A lot of- Well, see, there you are. All right. Well, thank you very much. I appreciate that. A lot of people think I'm full of it, sir. And to some degree, I probably am. West of the Rockies, you're on the air. Hello.
 
 [00:49:27] Caller 6 (Shannon):  
 Hi, Art.
@@ -805,10 +833,10 @@ Yeah, well, I have a goofy little laugh that sometimes squeezes out of me that y
 Confession is good for the soul.
 
 [01:17:53] Caller 11 (Kevin):  
-Yeah, I was. I had a question about. You said you were talking about mice that you usually like to try to catch them and let them go, and I have a mouse. Well, I don't. No,
+Yeah, I was. I had a question about. You said you were talking about mice that you usually like to try to catch them and let them go, and I have a mouse in my-
 
 [01:18:06] Art Bell:  
-I. I don't look. If there's a mouse in the house, and that's happened twice, my big 17-pound cat chases the mouse around.
+Well, I don't. No, I don't. Look, if there's a mouse in the house, and that's happened twice, my big 17-pound cat chases the mouse around.
 
 [01:18:14] Caller 11 (Kevin):  
 Yeah.
@@ -820,7 +848,13 @@ And licks it.
 Yep.
 
 [01:18:17] Art Bell:  
-You know, and then makes it run and chases it again and licks it some more. Doesn't want to eat it or kill it. Just licks it and plays with it. And so I let him catch the mouse.
+You know, and then makes it run and chases it again and licks it some more. Doesn't want to eat it or kill it. Just licks it and plays with it.
+
+[01:18:24] Caller 11 (Kevin):  
+Probably terrifies it a bit.
+
+[01:18:24] Art Bell:  
+And so I let him catch the mouse.
 
 [01:18:27] Caller 11 (Kevin):  
 Yeah.
@@ -1076,16 +1110,16 @@ Yes, sir.
 Oh, you know, Apollo 13. I saw that this weekend.
 
 [01:40:28] Art Bell:  
-Everybody did, and I, was it?
+Everybody did, and I haven't. How was it?
 
 [01:40:31] Caller 15 (Pete):  
-It's great movie.
+Oh, it's great movie.
 
 [01:40:32] Art Bell:  
-That's what everyone said.
+That's what everyone's saying.
 
 [01:40:33] Caller 15 (Pete):  
-You know, you know what?
+And you know, you know what?
 
 [01:40:34] Art Bell:  
 What?
@@ -1552,13 +1586,13 @@ So you were beginning.
 If I ruled the world, for example,
 
 [02:14:53] Art Bell:  
-Yeah, that's right. You were. You were. If you ruled the world, I have a feeling that old, sickly people, you know, wouldn't be old and sickly very long,
+Yeah, that's right. You were. You were. If you ruled the world, I have a feeling that old, sickly people, you know, wouldn't be old and sickly very long.
 
 [02:15:02] Caller 20:  
-Right?
+Right. That's right.
 
 [02:15:03] Art Bell:  
-That's right. That's what I thought. All right. Well, thank you very much for the call. But somehow your solution is pretty distasteful. I mean, yeah, sure. You know, I had somebody like this yesterday who called. You know, basically, the old people ought to be put away. The sickly people ought to be put away. The genetic misfits ought to be eliminated from reproducing. We should consider those who are a drag on society. You know, we're talking chamber here, right? Time to report to the chamber. Your time's up. We've decided you're not really useful anymore. You're lollygagging around all day. Time for the gas. I don't know. I don't know, folks. First-time caller line. You're on the air.
+But that's what I thought. All right. Well, thank you very much for the call. But somehow your solution is pretty distasteful. I mean, yeah, sure. You know, I had somebody like this yesterday who called. You know, basically, the old people ought to be put away. The sickly people ought to be put away. The genetic misfits ought to be eliminated from reproducing. We should consider those who are a drag on society. You know, we're talking chamber here, right? Time to report to the chamber. Your time's up. We've decided you're not really useful anymore. You're lollygagging around all day. Time for the gas. I don't know. I don't know, folks. First-time caller line. You're on the air.
 
 [02:16:10] Caller 21 (Richard):  
 Hello, Art.
@@ -1906,16 +1940,28 @@ I mean, it's like he almost complained about the military-industrial complex, hu
 Well, that's a that was a problem too. That problem, by the way, was brought up by a Republican named Eisenhower.
 
 [02:47:22] Art Bell:  
-He said, "Beware of."
+He said, "Beware of-" Uh-huh.
 
 [02:47:24] Caller 25 (Charlie Liberal):  
-So I have no problem with that, but again, it shows you where conservatism is going. They basically want no controls on business whatsoever, as far as pollution, as far as I think if you look at-
+Yeah. So I have no problem with that, but again, it shows you where conservatism is going. They basically-
+
+[02:47:29] Art Bell:  
+It does?
+
+[02:47:29] Caller 25 (Charlie Liberal):  
+Want no controls on business-
+
+[02:47:30] Art Bell:  
+Really?
+
+[02:47:31] Caller 25 (Charlie Liberal):  
+Whatsoever, as far as pollution, as far as I think if you look at-
 
 [02:47:34] Art Bell:  
 Well, do you think the Unabomber, since you mentioned it, do you think the Unabomber is a conservative, Charlie, or a liberal?
 
 [02:47:40] Caller 25 (Charlie Liberal):  
-No, I think he's a very far right. I think he's a very far left liberal. Interesting thing.
+No, I think he's a very far right. I think he's a very far left liberal. Interesting thing, if you look at-
 
 [02:47:45] Art Bell:  
 Oh wait, wait a minute! Hold it! Hold it! You said you think he is a very far left liberal.
@@ -2966,7 +3012,13 @@ Okay, bye-bye.
 You take care. Yeah, I'm looking forward to that. I'm sure they'll go tearing around this house. A 17-pound cat, however many pounds my cat weighs, you know when it runs real fast, sounds like a galloping horse. It's really incredible. First-time caller line, you're on the air.
 
 [03:47:00] Caller 36:  
-Yes, Eric. Regarding your guest on Sunday about past life regression.
+Yes, Art.
+
+[03:47:01] Art Bell:  
+Hello.
+
+[03:47:01] Caller 36:  
+Regarding your guest on Sunday about past life regression.
 
 [03:47:05] Art Bell:  
 Yes.

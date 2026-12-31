@@ -212,7 +212,25 @@ Oh yes, you will.
 No, I wouldn't.
 
 [00:30:23] Art Bell:  
-Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat.
+Yes, you will.
+
+[00:30:24] Ramona Bell:  
+Veto power! Veto power!
+
+[00:30:25] Art Bell:  
+There's nothing unsafe about that.
+
+[00:30:26] Ramona Bell:  
+Veto power! Why-
+
+[00:30:28] Art Bell:  
+Go aw- close the door.
+
+[00:30:29] Ramona Bell:  
+Veto power!
+
+[00:30:30] Art Bell:  
+A double- veto power, my- a double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat.
 
 [00:31:06] Ramona Bell:  
 No meat.

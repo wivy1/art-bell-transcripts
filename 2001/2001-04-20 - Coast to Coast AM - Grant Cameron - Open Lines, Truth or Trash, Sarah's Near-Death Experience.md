@@ -3392,10 +3392,28 @@ But we were just standing there, look at each other, and in just utter shock. Th
 No, I can't.
 
 [02:50:03] Caller 33 (Deek Richards):  
-Can you imagine that?
+You imagine them guys?
 
-[02:50:05] Art Bell:  
-No, I can't. No, those guys should still be out there though, and alive, probably.
+[02:50:04] Art Bell:  
+No, no, I can't.
+
+[02:50:06] Caller 33 (Deek Richards):  
+No!
+
+[02:50:06] Art Bell:  
+Those guys should-
+
+[02:50:07] Caller 33 (Deek Richards):  
+And-
+
+[02:50:07] Art Bell:  
+Still be out-
+
+[02:50:08] Caller 33 (Deek Richards):  
+We wer-
+
+[02:50:08] Art Bell:  
+There though, and alive, probably.
 
 [02:50:10] Caller 33 (Deek Richards):  
 We weren't even playing cards. We weren't doing nothing. This was incredible. I mean-

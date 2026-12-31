@@ -112,10 +112,10 @@ Okay.
 And so we just got out, and like I said, it's the Pacific Northwest, Washington State is a beautiful evergreen area that has lots of trails and old logging trails, and that's essentially what this was. We had been there many times before, casually walking, casually, occasionally seeing some wildlife. Early in the day, when we started walking, we saw some deer, and this was common, you know. And you could take your dog off the leash and let her run, and she could have a ball.
 
 [00:19:39] Art Bell:  
-I know, and the northwest is gorgeous, doctor. It's just a gorgeous place to live. And when the weather is nice and it's not raining, then and particularly in August. I mean, you're you know, August 15, middle of August, must have been really-
+I know, and the northwest is gorgeous, doctor. It's just a gorgeous place to live. And when the weather is nice and it's not raining, then and particularly in August. I mean, you're you know, August 15, middle of August, must have been really ni-
 
 [00:19:55] Jonathan Reed:  
-October 15th.
+October, October 15th.
 
 [00:19:57] Art Bell:  
 Oh, October.

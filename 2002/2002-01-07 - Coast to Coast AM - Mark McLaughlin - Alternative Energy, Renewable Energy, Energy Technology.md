@@ -1286,10 +1286,22 @@ You know, you know-
 So that means-
 
 [01:19:08] Mark McLaughlin:  
-But you pay a surcharge on your fuel bills and your energy bills, and part of that money goes towards the utilities, public awareness campaigns, and things of that nature. See, I think it's the wrong. I mean, it's the nuts and bolts of the of a capitalist society to look it economically.
+But you pay a surcharge on your fuel bills and your energy bills, and part of that money goes towards the utilities, public awareness campaigns, and things of that nature.
+
+[01:19:22] Art Bell:  
+Mm.
+
+[01:19:23] Mark McLaughlin:  
+See, I think it's the wrong- I mean, it's the nuts and bolts of the of a capitalist society to look at it economically.
 
 [01:19:30] Art Bell:  
-That is how I'm trying to look at it, and if it doesn't make an economic sense for them to do that, I mean, applaud them for doing it and so forth. But it's not going to be widespread. So-
+That is how I'm trying to look at it.
+
+[01:19:32] Mark McLaughlin:  
+Yeah.
+
+[01:19:32] Art Bell:  
+And if it doesn't make an economic sense for them to do that, I mean, applaud them for doing it and so forth. But it's not going to be widespread. So-
 
 [01:19:39] Mark McLaughlin:  
 Right.

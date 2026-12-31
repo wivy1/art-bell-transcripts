@@ -1954,7 +1954,13 @@ Am I going to see your toe somehow touching the ground?
 It is a very, very good illusion. It is a perfect illusion, but it's all about the psychological setup. There's like I'd say 80% of it is about what is said to the individual who's about to see it prior to doing it.
 
 [01:49:08] Art Bell:  
-Ah no, see, I can't buy that because I no, no, but sir, I looked at this photograph with nobody telling me.
+Ah no, see, I can't buy that because I-
+
+[01:49:10] Caller 24 (Kurt):  
+No, but no, but-
+
+[01:49:11] Art Bell:  
+But I- but sir, I looked at this photograph with nobody telling me.
 
 [01:49:14] Caller 24 (Kurt):  
 Correct, yes, yes, yes. You are correct regarding that photo. You are correct, but that is because that photo again was coming from a rigged situation. And again,

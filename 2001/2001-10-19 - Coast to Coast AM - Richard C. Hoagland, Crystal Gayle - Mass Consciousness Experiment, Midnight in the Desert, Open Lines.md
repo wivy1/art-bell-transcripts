@@ -886,10 +886,16 @@ Sure.
 About 30, I don't know, long time ago. I got reading into some Tibetan type of mysticism, and I decided to try it. And I said, I want it to work, so I want to concentrate on this, on somebody, and get them to do what I want them to do.
 
 [01:18:18] Art Bell:  
-Yes,
+Yes, and?
 
 [01:18:19] Caller 9:  
-And so what I did was I concentrated on this guy who had nothing to do with me. And I mean, he would ignore me and that type of thing.
+So what I did was I concentrated on this guy who had nothing to do with me.
+
+[01:18:24] Art Bell:  
+And?
+
+[01:18:24] Caller 9:  
+I mean, he would ignore me and that type of thing.
 
 [01:18:27] Art Bell:  
 Okay.

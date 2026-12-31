@@ -359,7 +359,13 @@ I understand.
 No, you want them to form a place on the map that you want it to be, like in the middle of the wheat fields.
 
 [00:34:51] Art Bell:  
-Yeah, yeah. But see, with my luck, and here's just to illustrate what I'm worried about with doing these things. You'd make a tornado. Well, I'm not so worried about making tornado. No, we'd probably make the crop circle all right. But with our luck, it would be in downtown Houston. You know, it would cut through concrete or something. I just, and I know that's getting out there on the edge and being silly, but I really am not sure what the consequences.
+Yeah, yeah. But see, with my luck, and here's just to illustrate what I'm worried about with doing these experi-
+
+[00:34:57] Caller 6:  
+You'd make a tornado.
+
+[00:34:59] Art Bell:  
+Well, I'm not so worried about making tornado. No, we'd probably make the crop circle all right. But with our luck, it would be in downtown Houston. You know, it would cut through concrete or something. I just, and I know that's getting out there on the edge and being silly, but I really am not sure what the consequences.
 
 [00:35:17] Caller 6:  
 Yeah, you're afraid that your listening audience might actually be able to form that.

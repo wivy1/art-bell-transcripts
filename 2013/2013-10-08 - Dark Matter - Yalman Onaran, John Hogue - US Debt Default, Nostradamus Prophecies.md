@@ -1336,7 +1336,25 @@ Okay, the first thing is we don't live in a democracy. We will confront the fact
 If it's not democracy, I'm sorry, John. If it's not democracy, how can we get beyond it? Huh?
 
 [02:34:42] John Hogue:  
-I'm, I'm, yeah, I know, I know. You want it quick, but you guys keep asking profound questions. You're going to have to have a little patience. So there's nobody out there. But you're making profound. Wait a minute. You're making a profound talk. If you keep talking, I can't. I know that. Go through the process.
+I'm, I'm, yeah, I know, I know. You want it quick, but you guys keep asking profound questions. You're going to have to have a little patience. So there's nobody out there.
+
+[02:34:53] Art Bell:  
+But you're making profound-
+
+[02:34:53] John Hogue:  
+I'm getting there.
+
+[02:34:54] Art Bell:  
+Wait a minute. You're making a profound-
+
+[02:34:55] John Hogue:  
+I can't talk if you keep talking. I can't-
+
+[02:34:57] Art Bell:  
+I know that.
+
+[02:34:58] John Hogue:  
+I can't go through the process.
 
 [02:34:59] Art Bell:  
 I know, John, but you destroyed your own premise by saying what's beyond democracy, and then you said we don't have democracy.
