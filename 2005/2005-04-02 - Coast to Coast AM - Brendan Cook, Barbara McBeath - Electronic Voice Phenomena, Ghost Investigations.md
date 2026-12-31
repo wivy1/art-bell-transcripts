@@ -282,7 +282,7 @@ Well, toward that end, you know, we live in a unique day and age, as you know, w
 Huh.
 
 [00:38:23] Art Bell:  
-And I guess I look, I have regarding whether it could be a fake. I look to the people themselves more than anything else, and these people aren't trying to make any profit off, you know, from what they're doing.
+And I guess I look - I have - regarding whether it could be a fake. I look to the people themselves more than anything else, and these people aren't trying to make any profit off, you know, from what they're doing.
 
 [00:38:36] Caller 5:  
 I could, I can understand that, but I mean -

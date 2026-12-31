@@ -884,7 +884,7 @@ Apparently so. I'm shocked, surprised, and you always had the theory that I sort
 Well, it's true. I mean, to be honest, the theory sounded so good. I mean, it sounded like it should work. I mean, that's how it should be done. But this has just completely turned it around for us.
 
 [00:54:47] Art Bell:  
-Does that mean that how much difference? I mean, we're about to hear obviously the difference, but in terms of quality and being able to dig the audio from the noise for something that we can air here, how much difference is there?
+Does that mean that- How much difference? I mean, we're about to hear obviously the difference, but in terms of quality and being able to dig the audio from the noise for something that we can air here, how much difference is there?
 
 [00:55:01] Brendan Cook:  
 I believe there's quite a bit of difference, and I think that's simply because I work with the voices so much, getting them ready for this.
