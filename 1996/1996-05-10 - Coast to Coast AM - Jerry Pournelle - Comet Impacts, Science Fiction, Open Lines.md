@@ -1172,7 +1172,7 @@ And Gene Shoemaker is the right guy to ask about comets and that sort of events.
 All right, Doctor. West of the Rockies, you're on the air with Doctor Jerry Pournelle. Good evening.
 
 [01:14:32] Caller 6:  
-Hi, Art. I'd like to ask the doctor what he thinks of Dean Koontz.
+Hi, Art. I'd like to ask the doctor what he thinks of Dean R. Koontz.
 
 [01:14:39] Art Bell:  
 Oh, where are you by the way?
