@@ -779,9 +779,6 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:08:15] Art Bell:  
 It is, and we're about to get into it. That is to say, the actual recordings, the new ones, that have been received since the last appearance of the GIS, represented by Brendan Cook and Barbara McBeath. Some incredibly disturbing, in some cases, stuff. So, we'll start off easy, and then, incredibly, they've gone to a mental hospital, or I guess what was a mental hospital. We'll get that whole story coming up. Stay right there.
 
-[01:08:44] Unknown Speaker 3:  
-Good
-
 [01:09:02] Art Bell:  
 Once again, Barbara McBeath and Brendan Cook. We'll try and switch around the first credits here a little bit. All right, guys, a couple of more questions from the audience. Cameron in Richmond, Virginia says, "Hi, Art. Question for your guests: If multiple identical sound recorders were set up in parallel, two or more, do they usually both receive the EVP, or does it inevitably occur on only one?"
 
@@ -959,19 +956,19 @@ And it just cracked me up the way he does this and the way he says that.
 [01:17:10] Art Bell:  
 All right. Well, here it comes, folks.
 
-[01:17:12] Unknown Speaker 4 (recording):  
+[01:17:12] Unknown Speaker 3 (recording):  
 This was the other. This was the main guy, Dr. Edward Woodruff. Wife,
 
-[01:17:19] Unknown Speaker 5 (recording):  
+[01:17:19] Unknown Speaker 4 (recording):  
 Very feisty. Very feisty. Very feisty.
 
 [01:17:28] Art Bell:  
 Okay, so there's no question. I heard that very clearly, very feisty. No question about it. We'll do this one more time for those who are listening, and I know that people are listening very carefully. So we're going to do this again. And the pre-dialog was, this was yeah, this was the main guy, Dr. Edward Woodruff, and his wife, and that's where the human voices stop in this case, and the voice that you're going to hear is going to say, very feisty. Listen.
 
-[01:18:00] Unknown Speaker 4 (recording):  
+[01:18:00] Unknown Speaker 3 (recording):  
 This was, yeah, this was the main guy, Dr. Edward Woodruff. Wife.
 
-[01:18:08] Unknown Speaker 5 (recording):  
+[01:18:08] Unknown Speaker 4 (recording):  
 Very feisty. Very feisty. Very feisty.
 
 [01:18:19] Art Bell:  
@@ -1064,19 +1061,19 @@ It's interesting. This lady, you can hear almost an English accent. I mean, it's
 [01:22:25] Art Bell:  
 Really? Okay, here it comes.
 
-[01:22:27] Unknown Speaker 6 (recording):  
+[01:22:27] Unknown Speaker 5 (recording):  
 That one place I have not been to, Northern California. I would not mind that at all.
 
-[01:22:32] Unknown Speaker 7 (recording):  
+[01:22:32] Unknown Speaker 6 (recording):  
 This room. This room. This room.
 
 [01:22:42] Art Bell:  
 All right. I could quite yes, an English accent. I think that's right. I hope that I'm not falling victim to suggestion. In other words, Brendan and Barbara are telling us what we're going to hear. Now, this is done in the interest of time, but there is always the possibility of suggestion of the you know that they're telling me I'm going to hear a woman's voice that it's going to seem like it has an English accent. But if we were to do it any other way, it would we just would never get through all of these. Nor if I keep talking all the time. Here it is one more time.
 
-[01:23:20] Unknown Speaker 6 (recording):  
+[01:23:20] Unknown Speaker 5 (recording):  
 I said one place I have not been to Northern California. I would not mind that at all.
 
-[01:23:27] Unknown Speaker 7 (recording):  
+[01:23:27] Unknown Speaker 6 (recording):  
 Let's go. Let's go. Let's go.
 
 [01:23:35] Art Bell:  
@@ -1145,13 +1142,13 @@ Ha ha! Alrighty.
 [01:26:15] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:26:22] Unknown Speaker 8 (recording):  
+[01:26:22] Unknown Speaker 7 (recording):  
 Why can't they shut up?
 
 [01:26:27] Art Bell:  
 Ha ha! I heard it.
 
-[01:26:28] Unknown Speaker 8 (recording):  
+[01:26:28] Unknown Speaker 7 (recording):  
 Why can't they shut up? Why can't they shut up?
 
 [01:26:34] Art Bell:  
@@ -1160,7 +1157,7 @@ Oh, that one was great. A little, a little attitude there.
 [01:26:38] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:26:47] Unknown Speaker 8 (recording):  
+[01:26:47] Unknown Speaker 7 (recording):  
 Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [01:26:53] Art Bell:  
@@ -1181,7 +1178,7 @@ This piece of bumper music fits in so well with so much of what I do, including 
 [01:30:24] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:30:32] Unknown Speaker 8 (recording):  
+[01:30:32] Unknown Speaker 7 (recording):  
 Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [01:30:43] Art Bell:  
@@ -1250,7 +1247,7 @@ Did you hear about that girl in Texas? That Walmart girl.
 [01:33:20] Roger McBeath (recording):  
 Yeah.
 
-[01:33:24] Unknown Speaker 9 (recording):  
+[01:33:24] Unknown Speaker 8 (recording):  
 Yeah.
 
 [01:33:27] Art Bell:  
@@ -1427,13 +1424,13 @@ Let me go? Okay, here we go.
 [01:42:10] Barbara McBeath (recording):  
 We were out for a long time.
 
-[01:42:13] Unknown Speaker 10 (recording):  
+[01:42:13] Unknown Speaker 9 (recording):  
 Let me go.
 
 [01:42:14] Art Bell:  
 Oh yeah.
 
-[01:42:16] Unknown Speaker 10 (recording):  
+[01:42:16] Unknown Speaker 9 (recording):  
 Let me go. Let me go.
 
 [01:42:21] Art Bell:  
@@ -1442,7 +1439,7 @@ That's very clear. Let me go is very clear, and the implications of it are a lit
 [01:42:31] Barbara McBeath (recording):  
 We were out for a long time.
 
-[01:42:34] Unknown Speaker 10 (recording):  
+[01:42:34] Unknown Speaker 9 (recording):  
 Let me go. Let me go. Let me go.
 
 [01:42:41] Art Bell:  
@@ -1886,16 +1883,16 @@ Then this voice was recorded. It says, "He's been cut open."
 [02:18:40] Art Bell:  
 He's been cut open. All right.
 
-[02:18:44] Unknown Speaker 11 (recording):  
+[02:18:44] Unknown Speaker 10 (recording):  
 You're in the bank right now. You're in customer service.
 
-[02:18:49] Unknown Speaker 12 (recording):  
+[02:18:49] Unknown Speaker 11 (recording):  
 You didn't grab anything.
 
-[02:18:53] Unknown Speaker 12 (recording):  
+[02:18:53] Unknown Speaker 11 (recording):  
 You didn't grab anything.
 
-[02:18:56] Unknown Speaker 12 (recording):  
+[02:18:56] Unknown Speaker 11 (recording):  
 You didn't grab anything.
 
 [02:18:57] Art Bell:  
@@ -1913,16 +1910,16 @@ No, it's a woman's voice. "He's been cut open."
 [02:19:08] Art Bell:  
 Let's—one more time.
 
-[02:19:09] Unknown Speaker 11 (recording):  
+[02:19:09] Unknown Speaker 10 (recording):  
 You're in the bank right now. You're in customer service.
 
-[02:19:15] Unknown Speaker 12 (recording):  
+[02:19:15] Unknown Speaker 11 (recording):  
 You didn't grab anything.
 
-[02:19:19] Unknown Speaker 12 (recording):  
+[02:19:19] Unknown Speaker 11 (recording):  
 You didn't grab anything.
 
-[02:19:22] Unknown Speaker 12 (recording):  
+[02:19:22] Unknown Speaker 11 (recording):  
 You didn't grab anything.
 
 [02:19:24] Art Bell:  
@@ -2039,28 +2036,28 @@ Oh, again! All right.
 [02:24:04] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:08] Unknown Speaker 13 (recording):  
+[02:24:08] Unknown Speaker 12 (recording):  
 Be careful.
 
-[02:24:11] Unknown Speaker 13 (recording):  
+[02:24:11] Unknown Speaker 12 (recording):  
 Be careful.
 
-[02:24:15] Unknown Speaker 13 (recording):  
+[02:24:15] Unknown Speaker 12 (recording):  
 Be careful.
 
-[02:24:19] Unknown Speaker 14:  
+[02:24:19] Unknown Speaker 13:  
 Again.
 
 [02:24:21] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:23] Unknown Speaker 13 (recording):  
+[02:24:23] Unknown Speaker 12 (recording):  
 Be careful.
 
-[02:24:27] Unknown Speaker 13 (recording):  
+[02:24:27] Unknown Speaker 12 (recording):  
 Be careful.
 
-[02:24:32] Unknown Speaker 13 (recording):  
+[02:24:32] Unknown Speaker 12 (recording):  
 Be careful.
 
 [02:24:34] Art Bell:  
@@ -2120,7 +2117,7 @@ All right. Oh, really? Okay. Here we go.
 [02:26:28] Brendan Cook (recording):  
 Hey, Lee? Lee?
 
-[02:26:36] Unknown Speaker 15 (recording):  
+[02:26:36] Unknown Speaker 14 (recording):  
 Wait.
 
 [02:26:44] Art Bell:  
@@ -2177,7 +2174,7 @@ You think that'll be all right?
 [02:28:34] Brendan Cook (recording):  
 Yep.
 
-[02:28:36] Unknown Speaker 16 (recording):  
+[02:28:36] Unknown Speaker 15 (recording):  
 Walls. Walls. Walls.
 
 [02:28:46] Art Bell:  
@@ -2243,7 +2240,7 @@ Hello.
 [02:30:16] Brendan Cook (recording):  
 Okay.
 
-[02:30:17] Unknown Speaker 17 (recording):  
+[02:30:17] Unknown Speaker 16 (recording):  
 I was working.
 
 [02:30:18] Art Bell:  
@@ -2255,10 +2252,10 @@ Thank you.
 [02:30:21] Art Bell:  
 Uh-huh.
 
-[02:30:22] Unknown Speaker 17 (recording):  
+[02:30:22] Unknown Speaker 16 (recording):  
 I was working.
 
-[02:30:25] Unknown Speaker 17 (recording):  
+[02:30:25] Unknown Speaker 16 (recording):  
 I was working.
 
 [02:30:29] Art Bell:  
@@ -2285,13 +2282,13 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 17 (recording):  
+[02:30:43] Unknown Speaker 16 (recording):  
 I was working.
 
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
-[02:30:48] Unknown Speaker 17 (recording):  
+[02:30:48] Unknown Speaker 16 (recording):  
 I was working. I was working.
 
 [02:30:54] Art Bell:  
@@ -2699,16 +2696,16 @@ Hello.
 [02:48:06] Brendan Cook (recording):  
 Okay.
 
-[02:48:08] Unknown Speaker 17 (recording):  
+[02:48:08] Unknown Speaker 16 (recording):  
 I was working.
 
 [02:48:09] Brendan Cook (recording):  
 Thank you.
 
-[02:48:13] Unknown Speaker 17 (recording):  
+[02:48:13] Unknown Speaker 16 (recording):  
 I was working.
 
-[02:48:16] Unknown Speaker 17 (recording):  
+[02:48:16] Unknown Speaker 16 (recording):  
 I was working.
 
 [02:48:18] Caller 12 (Laurie):  
