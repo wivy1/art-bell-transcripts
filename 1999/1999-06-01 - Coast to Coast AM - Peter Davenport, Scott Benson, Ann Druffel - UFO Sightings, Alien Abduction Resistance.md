@@ -831,10 +831,10 @@ I would think they have strong psychic aspects. Yes, they seem to come from some
 Right.
 
 [01:00:14] Ann Druffel:  
-It's not the same as hypnosis, but it is. It does start with some kind of light trance or sleeping. While sleeping, the person is unaware of what is going on around them, and that is why the creatures break through the sleeping state because they can catch the person unawares. But sometimes the abductions start when the person is watching television and in this light hypnotic trance that television
+It's not the same as hypnosis, but it is. It does start with some kind of light trance or sleeping. While sleeping, the person is unaware of what is going on around them, and that is why the creatures break through the sleeping state because they can catch the person unawares. But sometimes the abductions start when the person is watching television and in this light hypnotic trance that television induces.
 
-[01:00:45] Art Bell:  
-Puts you in, that's right.
+[01:00:46] Art Bell:  
+Gives- puts you in, that's right.
 
 [01:00:48] Ann Druffel:  
 Or road hypnosis, driving along a lonely road in a very light trance, although you might not know that you are.
@@ -1773,7 +1773,13 @@ So if they didn't want to stay with us, which I wouldn't see why they would want
 Then poof.
 
 [01:46:25] Ann Druffel:  
-They would simply go back to their own hidden plane or dimension.
+They would simply go back to their own hidden plane
+
+[01:46:29] Art Bell:  
+Hmm.
+
+[01:46:29] Ann Druffel:  
+Or dimension.
 
 [01:46:29] Art Bell:  
 Oh no, that makes sense. That's good answer. East of the Rockies, you're on the air with Ann Druffel and Art Bell. Good morning.

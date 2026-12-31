@@ -1551,7 +1551,13 @@ Yeah,
 I mean, in other words, by the time we create time travel, some of these things would be seen back then because we caused it to occur. Jason,
 
 [02:52:46] Jason Martell:  
-Well, a lot of the theories too around some of the descriptions of you know the Greys, as an example, it's some people hypothesize that on our evolutionary track of going into space, we'd use less of our limbs and more of our cerebral, and so we might actually evolve into a state of looking like a gray, and so that's why they're coming back and messing with us is because that's us in the future, just thousands and thousands of years evolved into a space race. Not sure about that, but I do think it's an interesting idea to look at it from the idea that yes, time travel. I do believe is something that we have access to now. So why wouldn't we have also gone back into the past and flown around and done stuff? And yeah, I mean if that's the case, it makes sense that ancient man very accurately was depicting us using conveyances of flight with some type of time travel device slapped on the wing or something. You know,
+Well, a lot of the theories too around some of the descriptions of you know the Greys, as an example, it's some people hypothesize that on our evolutionary track of going into space, we'd use less of our limbs and more of our cerebral, and so we might actually evolve into a state of looking like a gray, and so that's why they're coming back and messing with us is because that's us in the future, just thousands and thousands of years evolved into a space race. Not sure about that, but I do think it's an interesting idea to look at it from the idea that yes, time travel. I do believe is something that we have access to now. So why wouldn't we have also gone back into the past and flown around and done stuff? And yeah, I mean if that's the case, it makes sense that ancient man very accurately was depicting us using conveyances of flight with-
+
+[02:53:40] Art Bell:  
+Mm-hmm.
+
+[02:53:40] Jason Martell:  
+Some type of time travel device slapped on the wing or something. You know,
 
 [02:53:44] Art Bell:  
 Could be. Brandon in Canada.
@@ -1560,10 +1566,22 @@ Could be. Brandon in Canada.
 Hello?
 
 [02:53:50] Art Bell:  
-Brandon. Hello.
+Brandon.
+
+[02:53:50] Caller 15 (Brandon):  
+Hello?
+
+[02:53:50] Art Bell:  
+Hello.
 
 [02:53:52] Caller 15 (Brandon):  
-Okay, I never heard you say my name. I was listening about your talk in the Bible, and are you aware that the Bible talks about in Revelations the asteroids, or yeah, the asteroids that are going to be the weight of a man coming down, the powers of the heavens being shaken numerous times in the New Testament, frightful sights in the heavens, another flood coming.
+Okay, I never heard you say my name. I was-
+
+[02:53:54] Art Bell:  
+I did.
+
+[02:53:55] Caller 15 (Brandon):  
+I was listening about your talk on the Bible, and are you aware that the Bible talks about in Revelations the asteroids, or yeah, the asteroids that are going to be the weight of a man coming down, the powers of the heavens being shaken numerous times in the New Testament, frightful sights in the heavens, another flood coming.
 
 [02:54:20] Art Bell:  
 Well, that would be the return of X.

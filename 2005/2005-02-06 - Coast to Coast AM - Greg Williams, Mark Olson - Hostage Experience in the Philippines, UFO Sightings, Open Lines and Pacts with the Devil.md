@@ -1350,7 +1350,13 @@ I was paralyzed. I could not move. I wasn't short of breath, but I couldn't. I c
 You think he was dead?
 
 [01:37:14] Caller 5 (Debbie):  
-I believe he was dead. Yes, I'm sure he was dead. And then all of a sudden, he shook in his bed, shook very violently, just like almost like an earthquake had affected that bed. It just shook very violently. He sat straight up and grabbed my right hand, the one that was on his chest.
+I believe he was dead. Yes, I'm sure he was dead. And then all of a sudden, he shook in his bed, shook very violently, just like almost like an earthquake had affected that bed. It just shook very violently.
+
+[01:37:29] Art Bell:  
+Great.
+
+[01:37:29] Caller 5 (Debbie):  
+He sat straight up and grabbed my right hand, the one that was on his chest.
 
 [01:37:32] Art Bell:  
 Wonderful.
@@ -2229,10 +2235,16 @@ Yeah, it's a very good question. Thank you for the story. Apparently, a lot goin
 Yeah, hi. Remember that lady that was that nurse was talking about the older, about the gentleman that wasn't breathing.
 
 [02:23:38] Art Bell:  
-I believe the lady who put her hand on his chest. You mean -
+I believe the lady who put her hand on his chest. You mean that one?
 
 [02:23:41] Caller 13:  
-Yes, yes, yes. I was on medication about two years ago, and it was for back pain. Now I was going up the stairs, and I fell down. And my wife came downstairs. She looked at me. She put her hand on my chest. I wasn't breathing. I turned purple, and then when she put her hand on my heart, she says my heart wasn't beating. The neighbor next door ran over. When he picked me up, I started breathing again. This was a matter of four minutes.
+Yes.
+
+[02:23:42] Art Bell:  
+Yes.
+
+[02:23:42] Caller 13:  
+Yes. I was on medication about two years ago, and it was for back pain. Now I was going up the stairs, and I fell down. And my wife came downstairs. She looked at me. She put her hand on my chest. I wasn't breathing. I turned purple, and then when she put her hand on my heart, she says my heart wasn't beating. The neighbor next door ran over. When he picked me up, I started breathing again. This was a matter of four minutes.
 
 [02:24:11] Art Bell:  
 Four minutes.

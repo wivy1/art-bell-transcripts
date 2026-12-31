@@ -188,10 +188,19 @@ Oh yes.
 Where he does these target sites, and I recommend every I recommend anybody who's interested in this stuff to go to his website and to try his targets. It's very interesting what you come up with. Rob and I were surprised that we got a number of hits. You know, just without even once your mind has something to direct itself to, it's remarkably easy to pick up something.
 
 [00:13:17] Rob MacGregor:  
-Yeah, it's amazing that he can give you these numbers, and they you can go to relate, start getting images just on this number, and that other people are doing the same numbers and getting images that they may not be exactly the same thing, but having but
+Yeah, it's amazing that he can give you these numbers, and they you can go to relate, start getting images just on this number, and that other people are doing the same numbers and getting images that they may not be exactly the same thing, but having-
 
 [00:13:36] Art Bell:  
-Very close, right? Very close. All right, you two. Listen, hold on. We are at the top of the dreams book from fantasies to nightmares. What do your dreams mean? How to remember them? How they affect your everyday life? By Trish and Rob MacGregor. And turning to page 13, it says you spend about a third of your life asleep. That means in a lifespan of 75 years, you sleep the equivalent of 25 years. And yet, not until fairly recently did science understand what happens during sleep, and so it is a really important topic. A third of our lives, right?
+But very close.
+
+[00:13:37] Trish MacGregor:  
+Right.
+
+[00:13:37] Rob MacGregor:  
+Right, very close, and-
+
+[00:13:38] Art Bell:  
+All right, you two. Listen, hold on. We are at the top of the dreams book from fantasies to nightmares. What do your dreams mean? How to remember them? How they affect your everyday life? By Trish and Rob MacGregor. And turning to page 13, it says you spend about a third of your life asleep. That means in a lifespan of 75 years, you sleep the equivalent of 25 years. And yet, not until fairly recently did science understand what happens during sleep, and so it is a really important topic. A third of our lives, right?
 
 [00:14:18] Trish MacGregor:  
 That's it.
@@ -212,10 +221,22 @@ I was listening to the MacGregors talk about out-of-body experiences, and I thin
 Wow.
 
 [00:15:32] Caller 2:  
-And I was cutting the grass, and everything looked kind of fuzzy. It looked like there was some sort of a darkness over the area, but yet I could still see the sun and stuff like that. I kept on mowing the yard. I finished it up about 20 minutes later, and as soon as I left the area where I was at, everything was like boom, back to normal, and the sound of the mower picked up. I heard all the animals and everything again, and I kind of felt disoriented after I came out of the area where I was at. And when I got down to my friend, where he was at, at the other house mowing, I asked him if he had anything funny happen to him or if he saw anything funny happen to him, and he said no, he didn't. And he asked me what was wrong, and I said I just had the strangest experience while I was cutting this one lady's yard, and I've asked a couple of people about it, and one person told me I might have had something like an interdimension thing happen to me. And that's a
+And I was cutting the grass, and everything looked kind of fuzzy. It looked like there was some sort of a darkness over the area, but yet I could still see the sun and stuff like that. I kept on mowing the yard. I finished it up about 20 minutes later, and as soon as I left the area where I was at, everything was like boom, back to normal, and the sound of the mower picked up. I heard all the animals and everything again, and I kind of felt disoriented after I came out of the area where I was at. And when I got down to my friend, where he was at, at the other house mowing, I asked him if he had anything funny happen to him or if he saw anything funny happen to him, and he said no, he didn't. And he asked me what was wrong, and I said I just had the strangest experience while I was cutting this one lady's yard, and I've asked a couple of people about it, and one person told me I might have had something like an interdimension thing happen to me. And-
 
-[00:16:29] Art Bell:  
-That's really something. I've never heard of anything quite like that. What about you two?
+[00:16:28] Art Bell:  
+Whew! That's a- that's-
+
+[00:16:30] Trish MacGregor:  
+Huh.
+
+[00:16:30] Art Bell:  
+Really something. I've never heard of anything quite-
+
+[00:16:33] Caller 2:  
+Yeah.
+
+[00:16:33] Art Bell:  
+Like that. What about you two?
 
 [00:16:35] Rob MacGregor:  
 Well, that is what I thought as you were describing it. That it sounded like it was almost like you were at a vortex or a an interdimensional portal experience.
@@ -668,10 +689,16 @@ There's a-
 This brings us, Rob, to that thing we were talking about before, where you, where sometimes, quite often, I think, events in your waking life are things you can interpret like you might a dream.
 
 [00:36:57] Rob MacGregor:  
-In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it reminded me of
+In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it-
+
+[00:37:42] Art Bell:  
+Wow.
+
+[00:37:43] Rob MacGregor:  
+Reminded me of-
 
 [00:37:44] Trish MacGregor:  
-We had an experience similar to this. Right for about four months, one we had these like shelves in our closet, and the shelves would periodically fall. I mean, it was like a big crash in the middle of the night.
+We had an experience similar to this, Art. For about four months, one we had these like shelves in our closet, and the shelves would periodically fall. I mean, it was like a big crash in the middle of the night.
 
 [00:37:56] Art Bell:  
 Right.

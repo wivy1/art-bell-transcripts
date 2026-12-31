@@ -266,7 +266,13 @@ If this were if he were I mean if you were he or if you wanted to drop off the f
 How frequently are ethics an issue in remote viewing? In other words, how many time, what percentage of the time when people or companies, individuals come to you and they want you to do a job, how many times does it appear to be an ethical problem to you?
 
 [00:31:10] Ed Dames:  
-It's an increasingly greater question. It was a non problem in the in when we were a military team. Our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is. You're trying to
+It's an increasingly greater question. It was a non problem in the in when we were a military team. Our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is.
+
+[00:32:11] Art Bell:  
+You're trying to-
+
+[00:32:11] Ed Dames:  
+But we-
 
 [00:32:11] Art Bell:  
 You're trying to prove this to the public, and that's why you're doing these high-profile things.
@@ -778,10 +784,10 @@ Yeah, do delineate when you're taking over here and sort of speculating.
 That's okay. Let me speculate now. Let's say that Earth is a garden. Let's say that as far as man is concerned, the gardener harvests souls, just like you harvest a crop. When you harvest a crop, all of the green stuff goes back into the ground. And you harvest something and you take it away. You're the finer part of it. If the garden is being destroyed or is weed choked, a point may be reached where you till the garden under.
 
 [01:12:24] Art Bell:  
-That's right. Or you
+That's right.
 
 [01:12:25] Ed Dames:  
-Let it go fallow.
+Or you let it go fallow.
 
 [01:12:26] Art Bell:  
 That's right.

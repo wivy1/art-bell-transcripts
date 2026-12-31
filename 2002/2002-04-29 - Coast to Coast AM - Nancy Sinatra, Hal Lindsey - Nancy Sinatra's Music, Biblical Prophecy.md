@@ -962,7 +962,7 @@ Yeah, getting right into the Genesis account. I think that nothing good can ever
 With fire.
 
 [01:43:42] Hal Lindsey:  
-He shouldn't. Yes, absolutely.
+He shouldn't. Yes, absolutely. With fire.
 
 [01:43:44] Art Bell:  
 Well, before they created Dolly, they had a lot of monsters.

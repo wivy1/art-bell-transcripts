@@ -1946,7 +1946,13 @@ I believe Ed is correct in that a mother and child have to present themselves. I
 Ed?
 
 [02:06:04] Edward A. Dames:  
-No, because that would vitiate the meaning. It's just a simple meaning. It's just a simple act that means we understand, you know what the base what the baseline is, the start point. The love between the bond between the mother and child is the basis for humanity, and I mean humanity. We're becoming inhuman, and that's all.
+No.
+
+[02:06:05] Caller 15:  
+Why?
+
+[02:06:05] Edward A. Dames:  
+Because that would vitiate the meaning. It's just a simple meaning. It's just a simple act that means we understand, you know what the base what the baseline is, the start point. The love between the bond between the mother and child is the basis for humanity, and I mean humanity. We're becoming inhuman, and that's all.
 
 [02:06:27] Caller 15:  
 But you seem to be having a problem getting a woman to be willing to do this.

@@ -2027,10 +2027,10 @@ Some people claim Macintosh is a computer.
 Yeah.
 
 [01:54:58] Art Bell:  
-Anyway, that's what you were focusing into. Yeah,
+Anyway, that's what you were focusing into.
 
-[01:55:00] Caller 19 (John):  
-Yeah, yeah. Well, anyway, you know, it was very tedious to go frame by frame. I filmed about two hours of this into this blank screen.
+[01:54:59] Caller 19 (John):  
+Yeah, yeah, yeah. Well, anyway, you know, it was very tedious to go frame by frame. I filmed about two hours of this into this blank screen.
 
 [01:55:07] Art Bell:  
 Yes.

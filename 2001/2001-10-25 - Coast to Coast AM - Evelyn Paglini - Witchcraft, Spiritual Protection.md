@@ -446,10 +446,10 @@ Randy here in Bakersfield, California, just over the hill.
 Yes, Randy.
 
 [00:29:16] Caller 8 (Randy):  
-Hey, I got something that's kind of curious. I think everybody's kind of looking outside the box on this anthrax thing. You know, it's kind of curious if somebody's dumping a letter inside the old blue boxes and the doors go flying. And if it's weapon grade anthrax, you would think it would fly around. Next Joe comes along and puts his letter in, or the little kids that like to run to the boxes. How come nobody's showing up with any symptoms out there in the old rural New Jersey or you know down here in Florida? And if the person's doing weapon grade anthrax, well, I think clearly
+Hey, I got something that's kind of curious. I think everybody's kind of looking outside the box on this anthrax thing. You know, it's kind of curious if somebody's dumping a letter inside the old blue boxes and the doors go flying. And if it's weapon grade anthrax, you would think it would fly around. Next Joe comes along and puts his letter in, or the little kids that like to run to the boxes. How come nobody's showing up with any symptoms out there in the old rural New Jersey or you know down here in Florida? And if the person's doing weapon grade anthrax-
 
 [00:29:45] Art Bell:  
-Because they're being sent to specific targets in New York and Washington, mostly the media, and media in Florida. I mean, the pattern now is obvious. They decided to infect the media and politicians.
+Well, I think clearly because they're being sent to specific targets in New York and Washington, mostly the media, and media in Florida. I mean, the pattern now is obvious. They decided to infect the media and politicians.
 
 [00:30:00] Caller 8 (Randy):  
 But the mailman's got to carry it, right?
@@ -569,10 +569,16 @@ Sorry.
 I am glad to talk to you again. I talked to you last in February 2000. Do you remember talking to me?
 
 [00:34:42] Art Bell:  
-I seem to remember your voice.
+I seem to recall your voice.
 
-[00:34:44] Caller 11:  
-Yes. Yes, I'm in New York. Right. You know, I tell that because I want your listeners to know. I like that call from the man who wants this country to repatriate illegals, and I like the commercial I heard about parents keeping their kids from using drugs.
+[00:34:42] Caller 11:  
+We talked about- Yes. Yes, I'm in New York.
+
+[00:34:46] Art Bell:  
+Right.
+
+[00:34:46] Caller 11:  
+You know, I tell that because I want your listeners to know. I like that call from the man who wants this country to repatriate illegals, and I like the commercial I heard about parents keeping their kids from using drugs.
 
 [00:35:03] Art Bell:  
 Yes. Well, well, you know, again, we should have been deporting illegals all along. They're illegals.
@@ -620,10 +626,10 @@ Oh, look. Bin Laden approached Bin Laden. I think wants to be Saudi Arabia's kin
 He didn't say, "I want your job."
 
 [00:36:32] Caller 11:  
-No, no, no.
+No, no, no. Bin Laden said-
 
-[00:36:33] Art Bell:  
-Bin Laden said, "Bad form with a king."
+[00:36:34] Art Bell:  
+Bad form with a king.
 
 [00:36:36] Caller 11:  
 Bin Laden said, "I know many veterans of the war in Afghanistan. Let me use my connections, and I'll bring an Afghan force here in case the Iraqi army turns on our country." Predictably, the king told Bin Laden to get lost.
@@ -926,16 +932,28 @@ You know, Ramona.
 Of course,
 
 [00:54:24] Art Bell:  
-And it's really funny. I mean, you know, there are circles and things outside, and reporters come over to the house sometimes. Now, when I let them in, it's very occasionally, and they always say, "Wow, what's that?" And I say, "Oh, you know, just a garden." Well, that's a very unusual garden. That's right. Now, so these things really work. They really
+And it's really funny. I mean, you know, there are circles and things outside, and reporters come over to the house sometimes. Now, when I let them in, it's very occasionally, and they always say, "Wow, what's that?" And I say, "Oh, you know, just a garden." Well, that's a very unusual garden.
+
+[00:54:41] Evelyn Paglini:  
+That's right. Now, one other way-
+
+[00:54:44] Art Bell:  
+So these things really work. They really-
 
 [00:54:48] Evelyn Paglini:  
-Oh, they really
+Oh, they really work.
 
 [00:54:48] Art Bell:  
 They really do protect.
 
 [00:54:49] Evelyn Paglini:  
-Oh yes. Now, if you want to release this feeling of helplessness, this feeling of want to get back at the atrocity that was committed, then there is a candle that is called a jumbo double action reverse.
+Oh yes.
+
+[00:54:50] Art Bell:  
+Mm-hmm.
+
+[00:54:50] Evelyn Paglini:  
+Now, if you want to release this feeling of helplessness, this feeling of want to get back at the atrocity that was committed, then there is a candle that is called a jumbo double action reverse.
 
 [00:55:08] Art Bell:  
 A jumbo double action reverse.
@@ -1832,7 +1850,7 @@ All right, thank you, Art. Thank you so much, Doctor Evelyn.
 Thank you. Ciao. Wildcard line, you're on the air. Hello.
 
 [01:39:48] Caller 13 (Joe):  
-Hello, Mr. Bell.
+Hello, Mr. Art Bell?
 
 [01:39:49] Art Bell:  
 That's true.
@@ -2159,7 +2177,13 @@ Okay, first of all, they can put out the call by using a white image candle for 
 Okay, so.
 
 [01:56:25] Evelyn Paglini:  
-So does the wearing of the concentrating on and the use of a white image candle, your visualization, and the wearing of the color
+So does the wearing of the concentrating on and the use of a white image candle,
+
+[01:56:30] Art Bell:  
+Mm-hmm.
+
+[01:56:30] Evelyn Paglini:  
+Your visualization, and the wearing of the color
 
 [01:56:33] Art Bell:  
 That in a white negligee
@@ -2171,10 +2195,10 @@ Or lavender.
 Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [01:56:42] Caller 19:  
-Or black negligee.
+Or black negligee. Anyway-
 
 [01:56:43] Art Bell:  
-Anyway, there you go.
+There you go.
 
 [01:56:44] Caller 19:  
 I'm sorry. Good morning, Evelyn. A caller, I have two questions. A caller called a little while ago, and you were discussing the dog star with him. I was wondering if you could kind of bring it down to maybe my mundane level. I didn't understand the whole thing. Could you tell us what the importance and the meaning of it is? And my second question is, the September 11th tragedy. Do you think that there was something more about it? Because we hear about this people going through these strange emotions, and a lot of people are saying, "Well, that's just post-traumatic stress disorder. It's very normal." Do you think that that attack was something much, much more than that? And have we entered into what maybe some people call the quickening or the tribulation? Is this the final act? How far do you think these events will lead?

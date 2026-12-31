@@ -1067,10 +1067,22 @@ Question for you, Linda. If you virtually cook a wheat with a microwave. Does it
 Yes, he has.
 
 [01:48:54] Art Bell:  
-Does he
+Does. Oh.
 
 [01:48:54] Linda Moulton Howe:  
-Not only has he worked with this in the lab. He has now developed a patent using energy system to accelerate growth rate.
+He has. Not only has he worked with this in the lab. He has now developed a patent using energy system
+
+[01:49:04] Art Bell:  
+Ah, ah.
+
+[01:49:05] Linda Moulton Howe:  
+To accelerate
+
+[01:49:06] Art Bell:  
+They grow.
+
+[01:49:06] Linda Moulton Howe:  
+Growth rate.
 
 [01:49:07] Art Bell:  
 Linda, is there any way in the world, and I'm sure there've been a lot of tests with regard to this, that anybody with boards and chains can produce this effect, no matter how they hop and jump and move around? Is there any even one time evidence that these kind of things have occurred with people with boards and chains?

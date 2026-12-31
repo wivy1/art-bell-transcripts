@@ -557,7 +557,13 @@ And one day, Evelyn, somebody sent this very old doll, and it was, you know, a c
 I would have too.
 
 [00:53:47] Art Bell:  
-And she said, "oh!" And I watched her. She ran into the kitchen. She got all the salt that we had in the house, and she took this doll, lock, stock, box, and barrel, out Dempsey Dumpster we've got out there, threw it in, and proceeded to use all of our house salt and covered this doll in salt.
+And she said, "Uh-oh!" And I watched her. She ran into the kitchen. She got all the salt-
+
+[00:53:55] Evelyn Paglini:  
+Mm-hmm.
+
+[00:53:56] Art Bell:  
+That we had in the house, and she took this doll, lock, stock, box, and barrel, out to the Dipsy Dumpster we've got out there, threw it in, and proceeded to use all of our house salt and covered this doll in salt.
 
 [00:54:10] Evelyn Paglini:  
 That's correct.

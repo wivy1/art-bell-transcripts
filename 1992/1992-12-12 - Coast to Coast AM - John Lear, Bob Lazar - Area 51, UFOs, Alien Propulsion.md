@@ -2543,10 +2543,10 @@ He was.
 Uh-huh.
 
 [03:24:58] Caller 25:  
-I was wondering if either Mr. Lear or Lazard would know anything about that and why it was never, you know, seemingly just quashed.
+I was wondering if either Mr. Lear or Lazar, Lazard would know anything about that and why it was never, you know, seemingly just quashed.
 
 [03:25:08] Art Bell:  
-It's Lazar, and he's now gone. But John, do you have any comments on that? In other words, more output than input?
+Uh-huh. It's Lazar, and he's now gone. But John, do you have any comments on that? In other words, more output than input?
 
 [03:25:14] John Lear:  
 No, it's just- I don't have any comment. But it's one of the things I like hanging around Bob, is he gets to the bottom and he tells you immediately whether it's BS or not.

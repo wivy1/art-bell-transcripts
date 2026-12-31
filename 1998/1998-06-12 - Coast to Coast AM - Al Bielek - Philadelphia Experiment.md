@@ -413,7 +413,7 @@ Coils, by the way, were of Tesla's special design. He loved conical coils, and t
 Well, look, any high school student will do the experiment where they wind insulated wire around a metal bar and apply voltage to it, and of course you have an electromagnet. But what you're talking about was at a far, my God, six feet high, and cooled that way. Yeah, they get hot. They get hot. Even the small ones you experiment with get very, very hot. So, so they would be water cooled. That would make sense as well.
 
 [00:22:53] Al Bielek:  
-It was an air wound coil, my dad. There was no core except an air core.
+It was an air wound coil, I might add. There was no core except an air core.
 
 [00:22:59] Art Bell:  
 Wow. All right. I think I'm beginning to get the picture. Now that we finally have established communication, just sit tight, Al. We'll be back after the top of the hour. Okay.
@@ -485,7 +485,13 @@ Yes.
 And he thought it would be biologically a safe thing to do.
 
 [00:26:04] Al Bielek:  
-He was not concerned about the biological aspects at first. He was only concerned about the most efficient way to achieve the results, and he decided to drop the analog approach and go to a digital or pulsed approach, in which the power into the coils, for example, as well as into the antenna system, was pulsed to about a 10% duty cycle pulse-
+He was not concerned about the biological aspects at first. He was only concerned about the most efficient way to achieve the results, and he decided to drop the analog approach and go to a digital or pulsed approach.
+
+[00:26:18] Art Bell:  
+Pulse.
+
+[00:26:19] Al Bielek:  
+In which the power into the coils, for example, as well as into the antenna system, was pulsed to about a 10% duty cycle pulse-
 
 [00:26:29] Art Bell:  
 Oh my God!
@@ -647,7 +653,13 @@ That is correct.
 Which means somebody put pressure on him.
 
 [00:35:39] Al Bielek:  
-Oh yes, a lot of pressure was put on him by the Navy Department. And he went ahead with the first test. First test in terms of the hardware was very successful. Ship was physically, that is, I should say, optically invisible, radar invisible, because by '43 we had concern about radar. The Germans had broken radar systems, and they were attempting to defeat the German radar, pick up our ships going across Atlantic. Of course, and it was radar invisible. It was optically invisible. This was determined from the carrier deck. Now this was appropriate distance.
+Oh yes, a lot of pressure was put on him by the Navy Department. And he went ahead with the first test. First test in terms of the hardware was very successful. Ship was physically, that is, I should say, optically invisible, radar invisible, because by '43 we had concern about radar. The Germans had very good radar systems, and they were attempting to defeat the German radar pickup of our ships going across the Atlantic.
+
+[00:36:05] Art Bell:  
+Of course.
+
+[00:36:06] Al Bielek:  
+And, you know, it was radar invisible. It was optically invisible. This was determined from the carrier deck. Now this was appropriate distance.
 
 [00:36:14] Art Bell:  
 Now this was with 30 personnel on board, or was this with only you in the control?
@@ -695,13 +707,13 @@ They went away to the hospital and to the Navy's medical facilities. And then of
 Another test crew, of course.
 
 [00:37:54] Al Bielek:  
-Yeah. At that point, von Neumann became very worried.
+Yeah. At that point, von Neumann became very worried. He realized
 
 [00:37:56] Art Bell:  
 More volunteers.
 
 [00:37:57] Al Bielek:  
-Serious problem.
+he had a serious problem.
 
 [00:37:58] Art Bell:  
 Did anybody track what happened to these men prior to the next experiment? Did von Neumann track what happened to these men?
@@ -1211,7 +1223,13 @@ And of course the Navy had quite a problem suppressing this. It became classifie
 No kidding. Now, it was a disaster, a biological disaster.
 
 [01:13:51] Al Bielek:  
-It was a disaster of most many proportions.
+It was a
+
+[01:13:52] Art Bell:  
+So-
+
+[01:13:52] Al Bielek:  
+disaster of many proportions.
 
 [01:13:53] Art Bell:  
 So did they, ostensibly at that time, shut the research down, shut the project down, classify the whole thing, and stop? Or did not stop the research?
@@ -1688,7 +1706,7 @@ Yes. Hi, Eric. This Roger from Chicago.
 Hi, Roger. How's Chicago this morning?
 
 [01:39:41] Caller 10 (Roger):  
-Oh, it's all right. The Bulls didn't do it, but anyways, I was wondering in relation to Al Bielek, you know, to both the West and South epidemics, how they had come back over the years.
+Oh, it's all right. The Bulls didn't do it, but anyways, I was wondering in relation to Al Bielek, you know, tuberculosis epidemics, how they had come back over the years.
 
 [01:39:57] Art Bell:  
 Yes, we have one. We have one coming back right now, actually.
@@ -2789,10 +2807,16 @@ Retirement pension.
 That's right.
 
 [02:29:20] Peter Davenport:  
-And consequently, they can be leaned on. Of course, let me be fair with those people in the military. They are under civilian control. They can do nothing that they are not allowed by their superior officer to do or say. We all understand that, but I think it is unfortunate. Is the most polite thing I can say, and that in a democracy, the military can be in a position where they deny the civilians. Yeah,
+And consequently, they can be leaned on. Of course, let me be fair with those people in the military. They are under civilian control. They can do nothing that they are not allowed by their superior officer to do or say. We all understand that, but I think it is unfortunate. Is the most polite thing I can say, and that in a democracy, the military can be in a position where they deny the civilians
 
 [02:29:52] Art Bell:  
-Military. The military is under civilian control constitutionally, but when you're in the Air Force, you are under the control of if you are enlisted, your first sergeant, and you're a commanding officer, and a whole lot of people above that before you would ever think about civilian control. So if somebody tells you to shut your mouth, you know somebody like your commander, you shut your mouth.
+Yeah, mil-
+
+[02:29:52] Peter Davenport:  
+...pay their salaries.
+
+[02:29:53] Art Bell:  
+The military is under civilian control constitutionally, but when you're in the Air Force, you are under the control of if you are enlisted, your first sergeant, and you're a commanding officer, and a whole lot of people above that before you would ever think about civilian control. So if somebody tells you to shut your mouth, you know somebody like your commander, you shut your mouth.
 
 [02:30:16] Peter Davenport:  
 That's right.
@@ -2852,10 +2876,16 @@ And I wish they would because you do good work.
 We are indebted to those many, many people who have sent small checks to us that have made a big difference.
 
 [02:32:22] Art Bell:  
-Yeah, buck or two, five bucks, whatever you can afford, folks. To Peter Davenport or to I guess they'd make it out what the UFO National UFO Reporting Center National UFO Reporting Center and the address is
+Yeah, buck or two, five bucks, whatever you can afford, folks. To Peter Davenport or to- no, I guess they'd make it out, what, to the UFO Reporting Center?
+
+[02:32:32] Peter Davenport:  
+To the National UFO Reporting Center.
+
+[02:32:34] Art Bell:  
+National UFO Reporting Center. And the address is?
 
 [02:32:37] Peter Davenport:  
-P.O. Box 45623, University Station, Seattle, Washington, and the zip code is 98145. And we are terribly indebted to those people who support us. We're sending out packets to those people who've contributed a little something to us.
+Is P.O. Box 45623, University Station, Seattle, Washington, and the zip code is 98145. And we are terribly indebted to those people who support us. We're sending out packets to those people who've contributed a little something to us.
 
 [02:32:57] Art Bell:  
 What's the zip code again, please?

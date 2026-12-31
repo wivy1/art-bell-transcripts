@@ -673,10 +673,10 @@ Well, you know, some of the general officers and the very high level civilians t
 Well, all I'm saying is there had to be support at some level for it to have lasted that long,
 
 [01:12:46] Edward A. Dames:  
-There was. I mean, Colonel John Alexander, who lives there, mutual friend of ours. He was a big supporter, and and
+There was. I mean, Colonel John Alexander, who lives there, mutual friend of ours. He was a big supporter, and-
 
 [01:12:52] Art Bell:  
-Still is, by the way.
+And still is, by the way.
 
 [01:12:54] Edward A. Dames:  
 Yes.

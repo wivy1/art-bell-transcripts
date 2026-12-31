@@ -542,7 +542,13 @@ The information I have tonight that I can talk about is that the reason the bill
 Yes.
 
 [00:29:48] Richard C. Hoagland:  
-And people went to Thomas Register and actually read all of it, including the definitions section.
+And people went to Thomas Register and actually read all of it, including the definitions
+
+[00:29:52] Art Bell:  
+Yes.
+
+[00:29:52] Richard C. Hoagland:  
+section.
 
 [00:29:53] Art Bell:  
 Yes.
@@ -985,13 +991,7 @@ Yes, as a residential, as a resort, actually with permanent homes there.
 So it just wouldn't grow there.
 
 [00:58:03] Edward Tenner:  
-It would grow there, but they couldn't use the trees.
-
-[00:58:06] Art Bell:  
-They couldn't
-
-[00:58:07] Edward Tenner:  
-Use them as timber.
+It would grow there, but they couldn't use the trees. They couldn't use them as timber.
 
 [00:58:08] Art Bell:  
 I see.
@@ -1114,7 +1114,7 @@ Yeah, it kept me alive.
 Oh, anything else, sir?
 
 [01:13:25] Caller 2 (Mark):  
-Well, just you know, besides God bless America and all that kind of stuff. I mean, you know, I'm pretty tuned, Art. I'm getting ready to shut off. You know.
+Well, just you know, besides God bless America and all that kind of stuff. I mean, you know, I'm pretty tuned, Art. I'm getting ready to shut-eye, you know.
 
 [01:13:36] Art Bell:  
 No, I don't.
@@ -1589,7 +1589,13 @@ Well, sodium aluminum silicates in the head. You see, remember Richard C. Hoagla
 So then you apparently effectively die. Only you don't. You go into some a very deep coma, so deep that people think you're dead.
 
 [01:33:50] Caller 7 (Dan):  
-Well, President Bush had it for a moment, and so did Janet Reno. And coming up in April, several hundred million people are going to die or go into zombie head, and we're going to have to have way to sort them out.
+Well, President Bush had it for a moment, and so did Janet Reno.
+
+[01:33:54] Art Bell:  
+Uh-huh.
+
+[01:33:55] Caller 7 (Dan):  
+And coming up in April, several hundred million people are going to die or go into zombie head, and we're going to have to have way to sort them out.
 
 [01:34:06] Art Bell:  
 Why in April?
@@ -2021,7 +2027,13 @@ Hey, I'm actually a first-time caller, but
 That's quite all right.
 
 [01:52:59] Caller 13:  
-I just got a couple comments to make. So I don't want to call.
+I just got a couple comments to make.
+
+[01:53:02] Art Bell:  
+Sounds-
+
+[01:53:02] Caller 13:  
+I don't want to call-
 
 [01:53:03] Art Bell:  
 Sounds like I'm hearing gurgling water.
@@ -2051,7 +2063,13 @@ Okay. Hey, I just got a comment to make to you. I don't want to call myself a sk
 Well, what is it you're confused about?
 
 [01:53:47] Caller 13:  
-Well, I've slept in some of the most desolate rest stops on earth. I've been to pretty much a good number of countries. And I ain't seen nothing.
+Well, I've slept in some of the most desolate rest stops on earth. I've been to pretty much a good number of countries.
+
+[01:53:56] Art Bell:  
+Mm-hmm.
+
+[01:53:57] Caller 13:  
+And I ain't seen nothing.
 
 [01:53:59] Art Bell:  
 I ain't seen nothing,
@@ -2515,7 +2533,19 @@ Yes, this is Olin in Culver City, California.
 Yes, Olin.
 
 [02:11:06] Caller 19 (Olin):  
-Yes, Mel Waters said that he helps three men with AIDS in Australia by giving them the North Nevada Indian herbal medicine for colds and flu, that an army doctor used to stop the fine swine flu epidemic of 1918.
+Yes, Mel Waters said that he helps three men with AIDS in Australia by giving them the North Nevada Indian herbal medicine for
+
+[02:11:14] Art Bell:  
+Mm-hmm.
+
+[02:11:14] Caller 19 (Olin):  
+colds and flu,
+
+[02:11:15] Art Bell:  
+Yes.
+
+[02:11:16] Caller 19 (Olin):  
+that an army doctor used to stop the fine swine flu epidemic of 1918.
 
 [02:11:21] Art Bell:  
 Yes, sir.
@@ -2622,10 +2652,7 @@ All right. Well, I understand perfectly what you're saying, and if you think abo
 Talking to somebody earlier today about music and music absolutely keys memories in your mind, memories that haven't been around for a long time. You'll hear a specific piece of music and boom, it's like time travel. You're right back there. I wonder what does that. All of a sudden, you're back there. The people that were around you, what you were doing, your environment, it all comes back like a scent returned. You know, it's really odd, isn't it? Anyway, I'm Art Bell, and this is the home of odd, Coast to Coast AM. Stay right there, we're in open lines.
 
 [02:18:49] Art Bell:  
-And now back into the dark of night we go.
-
-[02:18:52] Art Bell:  
-First-time caller line, you're on the air. Good morning.
+And now back into the dark of night we go. First-time caller line, you're on the air. Good morning.
 
 [02:18:55] Caller 21:  
 Good morning, Art.

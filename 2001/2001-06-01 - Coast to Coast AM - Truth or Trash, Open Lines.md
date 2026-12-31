@@ -448,10 +448,22 @@ Yes.
 And I found something very strange happened.
 
 [00:33:41] Art Bell:  
-Let me give you a little drop. That's the storm. That kind of storm.
+Let me give you a little drama.
+
+[00:33:43] Caller 9:  
+I saw-
+
+[00:33:45] Art Bell:  
+That's the storm.
 
 [00:33:46] Caller 9:  
-Anyway, and I saw this face in the sky. It was very, very weird. It looked. I,
+That kind of storm.
+
+[00:33:47] Art Bell:  
+Anyway.
+
+[00:33:48] Caller 9:  
+And I saw this face in the sky. It was very, very weird. It looked. I,
 
 [00:33:53] Art Bell:  
 I, you know, this is already a paranormal story.
@@ -1378,7 +1390,7 @@ Well, a pop, he just falls back on the ground, halfway knocked out. Looks like h
 Yeah.
 
 [01:03:31] Caller 23 (Clifford):  
-Well, mama said, "Well, mom's makes some. Me and my two little man, my brother, we kind of nervous and scared. We don't what think. My mama said makes us kind of calm and like, well, heck, if Everett ain't got him, ain't nothing I can do to get him. So she walks on over there, and that's the big old black object, eating it, dying, and saying nothing, and everything. She leans over, look at Daddy, and Daddy, he's coming. She coming to thought couldn't come in too, and he looks up at Mama, and his first words come out of his mouth is, "Did we get him?" Well, you know what he hit, Art? It was a stump. It was about a six or seven foot stump. It was knocked him out just about cold. And my Mama and Daddy, we, my Mama hit him on the ground.
+Well, Mama said- well, Mom makes some- me and my two little- me and my brother, we kind of nervous and scared. We don't know what to think. But my mama said- makes this kind of comment like, "Well, heck, if Everett ain't got him, ain't nothing I can do to get him." So she walks on over there, and that's the big old black object, eating it, dying, and saying nothing, and everything. She leans over, look at Daddy, and Daddy, he's coming. She coming to thought couldn't come in too, and he looks up at Mama, and his first words come out of his mouth is, "Did we get him?" Well, you know what he hit, Art? It was a stump. It was about a six or seven foot stump. It was knocked him out just about cold. And my Mama and Daddy, we, my Mama hit him on the ground.
 
 [01:04:22] Art Bell:  
 Hold on, just hold on, please. Without submitting that to a jury, I'm just going to guess, and I'm going to say, I'm going to say, truth.
@@ -2647,7 +2659,13 @@ And?
 And I say, possibly truth. Can you please hold me over, though?
 
 [01:41:29] Art Bell:  
-No, I can't. How much? No, can't do it. West of the Rockies, you're on the air. I registered that as truth. We're two and two now. The deciding vote is here on the West of the Rockies line. Was the face-off story truth or trash?
+No, I can't.
+
+[01:41:31] Caller 52 (Brian):  
+Come on.
+
+[01:41:32] Art Bell:  
+No, can't do it. West of the Rockies, you're on the air. I registered that as truth. We're two and two now. The deciding vote is here on the West of the Rockies line. Was the face-off story truth or trash?
 
 [01:41:41] Caller 53:  
 Third time on your jury, it's trash.
@@ -4657,7 +4675,7 @@ Oh,
 Couldn't fly all the way back to Japan.
 
 [02:49:56] Caller 88:  
-And he comes back for the tor of Pearl Harbor, and they take him by the white building.
+And he comes back for the tour of Pearl Harbor, and they take him by the white building.
 
 [02:50:01] Art Bell:  
 Yes.

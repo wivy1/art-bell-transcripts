@@ -597,7 +597,13 @@ Was it when you were in review? Was it judgmental?
 Only judgmental in the sense that I judged myself. There was no one looking over my shoulder. There was no God being there. There was no one there helping. It was just me dealing with the things that
 
 [00:46:07] Art Bell:  
-You had done, and that's pretty hard. That can be very harsh.
+You had done, and that's pretty hard.
+
+[00:46:08] Joseph McMoneagle:  
+I had done.
+
+[00:46:09] Art Bell:  
+That can be very harsh.
 
 [00:46:10] Joseph McMoneagle:  
 That's the hardest. Believe me, that's the hardest kind of judgment.

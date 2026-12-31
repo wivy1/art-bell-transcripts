@@ -872,10 +872,10 @@ And only you can answer that. I mean, did that save you?
 No, I actually, as I've grown and been with, you know, thousands of people thinking about suicide, I didn't get very close.
 
 [01:00:07] Art Bell:  
-Okay, so so
+Okay, so that-
 
 [01:00:09] Patch Adams:  
-That I don't know. I woke up really quickly and made a decision to never have another bad day, and I'm 38 years into it,
+And I don't know. I woke up really quickly and made a decision to never have another bad day, and I'm 38 years into it,
 
 [01:00:24] Art Bell:  
 Still succeeding.
@@ -2621,7 +2621,13 @@ All right. You're really drifting now.
 Okay, all right.
 
 [02:43:08] Art Bell:  
-See, I don't mean to sound like I wanted you to. I wanted you to make a crushingly good point fairly quickly.
+See, I-
+
+[02:43:09] Caller 20 (Barbara Carroll):  
+I don't mean to sound like I'm drifting.
+
+[02:43:10] Art Bell:  
+I wanted you to make a crushingly good point fairly quickly.
 
 [02:43:14] Caller 20 (Barbara Carroll):  
 All right.
