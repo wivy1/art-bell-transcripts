@@ -1724,7 +1724,7 @@ Well, you know what? That's really good, considering how much trouble you guys h
 Yes, St. Thomas is still recovering from Hurricane Marilyn.
 
 [01:44:03] Art Bell:  
-Yes, indeed. So, in other words, no shaking that you felt.
+Yes, indeed. So, in other words, no shaking that you felt?
 
 [01:44:08] Caller 14:  
 Not any that I felt.
