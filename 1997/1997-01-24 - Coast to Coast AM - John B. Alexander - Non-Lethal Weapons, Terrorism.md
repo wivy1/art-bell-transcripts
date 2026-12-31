@@ -868,7 +868,13 @@ Will in Monroe, Louisiana.
 Yes, sir.
 
 [01:36:23] Caller 3 (Will):  
-Quick, quick recap on you's talking about lasers and things like that. I think the main problem with that is one still is cost, packaging, and then of course you would need a large platform, and then the reliability factor, and of course the countermeasures. But what what I kind of leading into some of the other is what are the possibilities of some sort of electronic system that could induce temporary sickness, change weather patterns, to create you know headaches, disorientations, things like that, i.e., HAARP program.
+Quick, quick recap on you's talking about lasers and things like that. I think the main problem with that is one still is cost, packaging, and then of course you would need a large platform, and then the reliability factor, and of course the countermeasures. But what what I kind of leading into some of the other is what are the possibilities of some sort of electronic system that could induce temporary sickness, change weather patterns, to create you know headaches, disorientations, things like that.
+
+[01:36:54] Art Bell:  
+Mm-hmm.
+
+[01:36:55] Caller 3 (Will):  
+I.e., HAARP program.
 
 [01:36:55] Art Bell:  
 All right, HAARP, Doctor, is there any way that you know of that the weather can be controlled?
@@ -1117,19 +1123,31 @@ That's correct, and I think that's one of the big issues. As I said, I know Ed. 
 Mm-hmm. All right. East of the Rockies, you're on the air with Doctor John Alexander. Hello. Where are you, please?
 
 [02:05:16] Caller 7 (Will):  
-Ah, good morning.
-
-[02:05:17] Art Bell:  
-Will.
-
-[02:05:18] Caller 7 (Will):  
-WTDY, Madison, Wisconsin.
+Ah, good morning. Will, WTDY, Madison, Wisconsin.
 
 [02:05:20] Art Bell:  
 Yes, sir.
 
 [02:05:21] Caller 7 (Will):  
-I wish to place a question concerning the effect of some forms of energy put out by either the sun or possibly man via, for example, HAARP on the Earth's extremely hot interior magma. To make my question understandable, I need to succinctly point out that the sun now is in a sunspot minimum. However, it is again starting into its next sunspot increase portion of its 22-year cycle. And on January 6, a very violent storm with all its energy blew full force accidentally right straight towards Earth.
+I wish to place a question concerning the effect of some forms of energy put out by either the sun or possibly man via, for example, HAARP on the Earth's extremely hot interior magma. To make my question understandable, I need to succinctly point out that the sun now is in a sunspot minimum. However, it is again starting into its next sunspot increase portion
+
+[02:05:49] Art Bell:  
+That's correct.
+
+[02:05:49] Caller 7 (Will):  
+Of its 22-year cycle.
+
+[02:05:51] Art Bell:  
+Right.
+
+[02:05:51] Caller 7 (Will):  
+And on January 6, a very violent storm with all its energy blew full force
+
+[02:05:55] Art Bell:  
+Uh, Will-
+
+[02:05:56] Caller 7 (Will):  
+Accidentally right straight towards Earth.
 
 [02:05:57] Art Bell:  
 Will
@@ -2415,19 +2433,25 @@ This is Will again in Monroe, Louisiana.
 Yes, Will.
 
 [03:19:18] Caller 25 (Will):  
-Interesting show tonight. Very, very excellent. Just want to make a couple of quick comments about the doctor. First of all, he asked how they could be a cover up. I'm a real down to earth guy, Art. I have a military background, communications. Worked. I'm an engineering technician. Worked with lasers, all forms of different forms of electronics. What about the skunk works? That was a pretty good cover-up.
+Interesting show tonight. Very, very excellent. Just want to make a couple of quick comments about the doctor. First of all,
+
+[03:19:25] Art Bell:  
+Right.
+
+[03:19:26] Caller 25 (Will):  
+He asked how they could be a cover up. I'm a real down to earth guy, Art. I have a military background, communications. Worked. I'm an engineering technician. Worked with lasers, all forms of different forms of electronics. What about the skunk works? That was a pretty good cover-up.
 
 [03:19:42] Art Bell:  
 Well,
 
 [03:19:43] Caller 25 (Will):  
-Secondly, I'm on doctor's side. It's great. I think he's a good American, and I'm on his side. I don't believe there is a conspiracy, but you know, you have to look at what he did and say he was very honest, very open, but he did he did kind of skirt around a little bit.
+Secondly, I'm on doctor's side. It's great. I think he's a good American, and I'm on his side. I don't believe there is a conspiracy, but you know, you have to look at what he didn't say. He was very honest, very open, but he did he did kind of skirt around a little bit.
 
 [03:20:03] Art Bell:  
 Oh, I, I, I agree.
 
-[03:20:04] Caller 25 (Will):  
-Very professional.
+[03:20:03] Caller 25 (Will):  
+But that's great. He's, uh, very professional.
 
 [03:20:05] Art Bell:  
 I agree, but look, somebody in, uh, thank you, in his position, as Ed Dames said, he obviously has knowledge of very highly classified projects. The government does have a right to keep secrets, so there are things he could say, and there are things he could not say. Operational details, that sort of thing, technical specific capabilities, and some projects that I'm sure, and mechanisms that exist that he can't talk about. But you know, if he could, he said, our reaction would be, well, oh yeah, I knew that, or I suspected that. So I do respect that. I understand there are things that people like the doctor cannot talk about. Obviously, there are. Ah, west of the Rockies, you're on the air. Hi,
