@@ -461,7 +461,7 @@ And nocturnal. Nocturnal, which most primates that are nocturnal have rather lar
 Now I'm curious. You're a cryptozoologist, one of the most famous. When I say a chupacabra is ugly, what representations I have seen of it?
 
 [00:32:09] Loren Coleman:  
-Yeah, I don't. I get any animals are ugly.
+Yeah, I don't think any animals are ugly.
 
 [00:32:11] Art Bell:  
 I had a feeling you might feel that way. So even a chupacabra at its fangiest worst, really is a thing to behold for you.
