@@ -2066,7 +2066,7 @@ Hand, rather.
 Yeah, I'm just saying that this body appears to have six fingers, but you'd have to put an X-ray machine on it to know for sure, because it appears to have been mummified in leather. Anyway, 35 years ago, I got about 35 feet away from two Sasquatch.
 
 [01:23:16] Art Bell:  
-You did.
+You did?
 
 [01:23:17] Caller 17:  
 Yes, and it was much like the same fella that called before and said that he thought it was a bear. It was the night, moonlit night, the clouds breaking in and out, and snow on the ground. And I was walking down a back country road up in northern California, and I just looked to the left, and I the first thought was, my God, a bear, and it's standing up. And I went, was going to run, but if you ever been so scared, you just do a half step and then don't run and keep stepping.
