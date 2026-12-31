@@ -452,7 +452,7 @@ That's right.
 And depending on the density and the packing and that sort of thing, it is quite possible for seismic waves to then travel right to the opposite end of the Earth, and that is quite a fascinating revelation.
 
 [00:41:28] Art Bell:  
-It certainly is. That's you were going to say something else. We have a slight delay, of course, from here to South Africa, so we're going to step on your shoulder from time to time.
+It certainly is. That's you were going to say something else. We have a slight delay, of course, from here to South Africa, so we're going to step on each other from time to time.
 
 [00:41:38] Jan Lamprecht:  
 What I wanted to say was, and when I saw that there was an answer to something that was theoretically impossible, and you know the first person who saw a lot of this was Dr. Van Flandern. I sent a copy of my book to him, and he browsed through it because he's a very busy man, and he said to me, the most important thing in your book is your seismology, and that is the thing that I always wanted as a result of my book. I actually wanted somebody who was a geologist or a geophysicist or a seismologist to just take that little model, take that idea, and theoretically match up the real data that we have with that model. Now, I of course did quite a few exercises of my own, and a friend of mine wrote a program to model some of my ideas, and we used that on that web page that I called Visual Seismology, comparing Hollow Earth and Solid Earth. And we took that thing and we played with it to show that theoretically that kind of thing can work.
