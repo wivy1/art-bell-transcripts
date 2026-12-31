@@ -233,27 +233,27 @@ Okay, yeah. Oh, boy, that'll be fine. Oh, boy. Oh, boy, that's right, you mentio
 About eight years.
 
 [00:41:07] Fred Ingstrom (recording):  
-Oh, well—how old are you, Bill?
+Oh, well. Oh, uh, I haven't yet asked you how old you are. How old are you, Bill?
 
 [00:41:15] William O'Neil (recording):  
 I'm 63.
 
 [00:41:16] Fred Ingstrom (recording):  
-Oh, boy. And I thought maybe you were in your 20s.
+Oh, boy. And, uh, I thought you were maybe in your 20s. Sound like, uh, sound like ... 20.
 
 [00:41:24] William O'Neil (recording):  
 Well, mentally, I feel like I'm in my 20s, but when I shave, my mirror says, "Who are you fooling, old man?"
 
 [00:41:35] Fred Ingstrom (recording):  
-Yeah, I know what you mean. ... Well, I'll tell you what ... okay?
+Yeah, I know what you mean. ... You know ... Well, I'll tell you what ... Oh, boy ... later, okay?
 
-[00:41:46] William O'Neil (recording):  
+[00:41:48] William O'Neil (recording):  
 Yeah, it's okay, Fred. Good night.
 
 [00:41:50] Fred Ingstrom (recording):  
 Good night.
 
-[00:42:00] George Meek (recording):  
+[00:41:52] George Meek (recording):  
 The following examples of Dr. Mueller's voice are taken from many hours of two-way conversations with him, some of which lasted for half an hour or more. These tapes represent the present limited capability of the electromagnetic etheric device we call Spiricom, a word coined by taking portions of the two words spirit and communication. This particular device is called Spiricom Mark Four.
 
 [00:42:23] Art Bell:  
