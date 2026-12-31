@@ -1368,7 +1368,7 @@ You know, but here, you know, back in the older parts of the United States, wher
 You know, a number of houses that are not taken care of. I remember going through parts of Kansas that were the most depressing sight I ever saw. As you pointed out, stores boarded up, towns virtually dead. Just startling, depressing. Yes, I found it.
 
 [02:20:21] James Howard Kunstler:  
-And these, you know, many of these towns 30 years ago were vibrant towns with local economies. They manufactured things, and the local retail economies mostly functioned on a you know local and regional basis. We had local bakeries and local creameries and wholesalers of goods that were manufactured in the United States, and you know we had a comprehensive economy. We're moving into something quite different now. After you know a long period of sort of shock.
+And these, you know, many of these towns 30 years ago were vibrant towns with local economies. They manufactured things, and the local retail economies mostly functioned on a you know local and regional basis. We had local bakeries and local creameries and wholesalers of goods that were manufactured in the United States, and you know we had a comprehensive economy. We're moving into something quite different now after, you know, a long period of sort of shock.
 
 [02:20:54] Art Bell:  
 All right, I want to go to the phones. Allow the audience to ask some questions. First-time caller line, you're on the air with James Kunstler.

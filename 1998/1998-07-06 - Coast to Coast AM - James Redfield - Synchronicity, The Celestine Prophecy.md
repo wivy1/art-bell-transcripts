@@ -2297,7 +2297,7 @@ Well,
 I'll see what I can do.
 
 [02:44:59] Caller 25:  
-I listen the best of Sunday.
+I listened to the best of Sunday.
 
 [02:45:03] Art Bell:  
 Yes.
