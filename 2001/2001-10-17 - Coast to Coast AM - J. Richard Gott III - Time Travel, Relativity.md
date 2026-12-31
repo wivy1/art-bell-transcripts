@@ -1990,7 +1990,7 @@ Yeah, they're working that one up to room temperature now. You know, it's gettin
 Sure.
 
 [02:16:28] Art Bell:  
-And but even going back to what I said earlier, Professor, even there at your university at Princeton, they're doing work with random number generators. Have you looked into that? What they're doing?
+And but even going back to what I said earlier, Professor, even there at your university at Princeton, they're doing work with random number generators. Have you looked into that, what they're doing?
 
 [02:16:38] J. Richard Gott III:  
 I have not.
