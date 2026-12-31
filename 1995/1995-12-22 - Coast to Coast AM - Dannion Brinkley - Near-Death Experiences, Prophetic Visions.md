@@ -246,10 +246,7 @@ Oh, we do.
 I know. I mean, these are great sponsors. I've written down every one of these numbers, and I will be calling them.
 
 [00:23:22] Art Bell:  
-Yeah, thank you. At any rate, you were, you were in an ambulance.
-
-[00:23:28] Art Bell:  
-You were dead.
+Yeah, thank you. At any rate, you were, you were in an ambulance. You were dead.
 
 [00:23:29] Dannion Brinkley:  
 Well, that's exactly. You know, when you realize that the impact-28 minutes, no pulse, no respiration, no heartbeat-that's dead. And what's this? Not only that, completely paralyzed for six days, partially paralyzed for seven months. It took me two years to learn to walk and feed myself, and I lost more than 60 pounds in the course of it. It wasn't just like some guy getting struck by lightning, and all of a sudden, you know, he's dead for a few minutes, and they bring him back.
@@ -477,10 +474,7 @@ And you would know how would be triggered because you would have a series of ear
 Gordon said that he saw millions of people coming from California to my state, Nevada, and others. He saw a mass movement of refugees.
 
 [00:51:11] Dannion Brinkley:  
-There should be even more than that. I mean, it will be millions and millions. I mean, see, listen, remember this. Remember this, Art. In our spiritual context, when an earthquake takes takes 20,000 people and they're gone from the face of the earth in this earthquake, it's like Mardi Gras on the spiritual side. They don't care how you got back. They glad you home.
-
-[00:51:41] Dannion Brinkley:  
-Listen to me now.
+There should be even more than that. I mean, it will be millions and millions. I mean, see, listen, remember this. Remember this, Art. In our spiritual context, when an earthquake takes takes 20,000 people and they're gone from the face of the earth in this earthquake, it's like Mardi Gras on the spiritual side. They don't care how you got back. They glad you home. So listen to me now.
 
 [00:51:43] Art Bell:  
 No, I am listening.
@@ -746,10 +740,16 @@ I'm sorry.
 No, no. Let's take a few. Let's let a few people ask you questions. East of the Rockies, someplace or another. You're on the air with Dannion Brinkley. Where are you calling from?
 
 [01:23:28] Caller 1 (Mike):  
-From Minneapolis.
+From Minneapolis, Art.
 
 [01:23:29] Art Bell:  
-Minneapolis. Yes. Yes.
+Minneapolis. All right.
+
+[01:23:29] Caller 1 (Mike):  
+Yes.
+
+[01:23:30] Art Bell:  
+Yes.
 
 [01:23:30] Caller 1 (Mike):  
 KSTP.
@@ -758,9 +758,9 @@ KSTP.
 Yes, sir.
 
 [01:23:32] Caller 1 (Mike):  
-Thank you so much, Dannion.
+Thank you so much, Dannion. I-
 
-[01:23:34] Art Bell:  
+[01:23:34] Dannion Brinkley:  
 Your name?
 
 [01:23:35] Caller 1 (Mike):  
@@ -916,7 +916,7 @@ But they always slip in-
 [01:30:33] Caller 2 (Paul):  
 Particle physics.
 
-[01:30:35] Art Bell:  
+[01:30:35] Dannion Brinkley:  
 Yes.
 
 [01:30:36] Caller 2 (Paul):  
@@ -1433,7 +1433,7 @@ Oh, yeah.
 East of the Rockies. You're on the air with Dannion Brinkley. Hello.
 
 [02:06:24] Caller 8 (Pete):  
-Hey, how you doing? This is Pete from Hudot.
+Hey, how you doing, Art? This is Pete from Hudot.
 
 [02:06:27] Dannion Brinkley:  
 Hudot down in. What? Michaeline and In Light Time.

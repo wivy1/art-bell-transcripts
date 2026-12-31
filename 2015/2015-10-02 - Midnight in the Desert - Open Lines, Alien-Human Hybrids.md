@@ -426,7 +426,7 @@ Awful. All right, sir. Thank you for the call, and good luck.
 Thank you, Art. I appreciate talking to you so much.
 
 [00:32:08] Art Bell:  
-Yeah. Take care. That's a sad story. That's a really sad story. I'm not sure I can go on picturing him night after night after- Cody, hello there. You're on the air on Skype.
+Right. Yeah. Take care. That's a sad story. That's a really sad story. I'm not sure I can go on picturing him night after night after- Cody, hello there. You're on the air on Skype.
 
 [00:32:23] Caller 8 (Cody):  
 Oh hi.
@@ -1083,7 +1083,13 @@ No, it turned out I was shooting intergalactic blanks.
 Intergalactic blanks. All right, sir. You could not have done a better job. Thank you for that call. Married to an alien, and I don't even. I'm not going to repeat the rest of it. That was truly uber, wasn't it? Let's give Michael a try on Skype. Hello, Michael.
 
 [00:54:16] Caller 13 (Mike Gingrich):  
-Hello. How are you doing? Can you hear me?
+Hello.
+
+[00:54:17] Art Bell:  
+How are you doing?
+
+[00:54:19] Caller 13 (Mike Gingrich):  
+Can you hear me?
 
 [00:54:20] Art Bell:  
 I hear you fine. Michael, do you have any comment on the concept of intergalactic blanks?
@@ -2412,7 +2418,19 @@ Yes. Thanks for taking my call. The reason I'm calling, I'm a long-time listener
 Oh, night terrors are terrible.
 
 [01:49:04] Caller 28 (Sylvia):  
-They are. They're horrible. My husband sleeps with one eye open. Believe me, he's still not used to them. Anyhow, one in particular-I had to have been seven or eight years old, you know, second grade, and something was in my bed with me. The only way to explain it is it was slimy and had a form. It was at the end of my bed where my feet would go, and every time my feet would touch it, I would start hollering. And finally, my dad came and he took whatever was inside my bed and threw it away in my trash can. And to this day, I have no idea what it was.
+They are. They're horrible. My husband sleeps with one eye open. Believe me.
+
+[01:49:09] Art Bell:  
+I do.
+
+[01:49:09] Caller 28 (Sylvia):  
+He's still not used to them. Anyhow, one in particular-I had to have been seven or eight years old, you know, second grade, and something was in my bed with me. The only way to explain it is it was slimy and had a form. It was at the end of my bed where my feet would go, and-
+
+[01:49:32] Art Bell:  
+Yes.
+
+[01:49:32] Caller 28 (Sylvia):  
+Every time my feet would touch it, I would start hollering. And finally, my dad came and he took whatever was inside my bed and threw it away in my trash can. And to this day, I have no idea what it was.
 
 [01:49:45] Art Bell:  
 Okay, so this was not part of a night terror. This was the real McCoy.
@@ -2823,7 +2841,13 @@ Really?
 I was. I'm calling in because I have a story about getting kicked out of the astral plane.
 
 [02:06:10] Art Bell:  
-Really? Were you out of body at the time?
+Really? Were you-
+
+[02:06:12] Caller 34 (Jesse):  
+Yeah.
+
+[02:06:12] Art Bell:  
+Out of body at the time?
 
 [02:06:14] Caller 34 (Jesse):  
 Yes, I was. When I was in high school, my last two years of high school, I really started getting into doing like astral projection.
@@ -2832,7 +2856,13 @@ Yes, I was. When I was in high school, my last two years of high school, I reall
 I mean, I can understand getting kicked out of high school. I can understand getting kicked out of a lot of things, but the astral plane. My goodness, what did you do?
 
 [02:06:30] Caller 34 (Jesse):  
-Well, I would. I went to this place, and I was just called it the cathedral because it was a cathedral.
+Well, I would. I went to this place, and I was just called it the cathedral.
+
+[02:06:36] Art Bell:  
+Okay.
+
+[02:06:36] Caller 34 (Jesse):  
+Because it was a cathedral.
 
 [02:06:38] Art Bell:  
 Right.

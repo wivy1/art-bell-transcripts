@@ -1150,7 +1150,7 @@ Right. And well, we're out in the middle of the ocean. It's bound to get boring.
 Well, ships are as likely a place as any for a haunting, maybe more likely than most.
 
 [01:01:17] Caller 13:  
-Well, yeah, I was also in the Forrestal, and we had like you know there was a big fire on there, and we had well over 100 and some people get killed.
+Well, yeah, I was also on the Forrestal, and we had like you know there was a big fire on there, and we had well over 100 and some people get killed.
 
 [01:01:26] Art Bell:  
 I recall.
@@ -1162,13 +1162,25 @@ And but the thing was is that we closed the door, and after looking around, and 
 Of course.
 
 [01:01:46] Caller 13:  
-And I ran out one, you know, I went out to the front part of our signal shack, and went out another access door. My other signalman, he went out the other access door. We found not a soul, and let me, you know, we had a, we were supposed to have a what we call a sleeping midwatch.
+And I ran out one, you know, I went out to the front part of our signal shack, and went out another access door. My other signalman, he went out the other access door. We found not a soul, and-
+
+[01:02:00] Art Bell:  
+Hmm.
+
+[01:02:01] Caller 13:  
+Let me, you know, we had a, we were supposed to have a what we call a sleeping midwatch.
 
 [01:02:06] Art Bell:  
 In other words, you came back at it from both directions to catch whoever it was.
 
 [01:02:10] Caller 13:  
-Right, you know, and the only way, if there would have been someone up there, they would have. The only way they would have been able to get off of the bridge without being seen was to jump off of the bridge, and that would have, you know, that was like about a 20-foot drop.
+Right, you know.
+
+[01:02:10] Art Bell:  
+There's nobody there.
+
+[01:02:11] Caller 13:  
+And the only way, if there would have been someone up there, they would have. The only way they would have been able to get off of the bridge without being seen was to jump off of the bridge, and that would have, you know, that was like about a 20-foot drop.
 
 [01:02:26] Art Bell:  
 I've got you. So it was something, but you don't know what.
@@ -1776,10 +1788,10 @@ Yes, it will.
 That'll put you on your knees. There's no question about it.
 
 [01:32:05] Caller 18 (Curtis):  
-And after I collected myself a little bit, I went back and looked around the kitchen again, and nothing else was disturbed. I cleaned up the mess. I told my wife about it, and you know she didn't know what to make of it. And the cut on my cheek seemed to take forever to heal, like it was close to a month. Now I've cut myself shaving before, and it never took that long to heal.
+And after I collected myself a little bit, I went back and looked around the kitchen again, and nothing else was disturbed. I cleaned up the mess. I told my wife about it, and you know she didn't know what to make of it. And the cut on my cheek seemed to take forever to heal, like it was close to a month. Now I've cut myself shaving before, and it never took that long to heal, you know.
 
 [01:32:33] Art Bell:  
-Yeah, right. What do you think? What do you think happened? Do you have any idea?
+Right. What do you think? What do you think happened? Do you have any idea?
 
 [01:32:38] Caller 18 (Curtis):  
 Well, my own personal thought is that there was a spirit that did this. For some reason or other, was upset with us being at that house.
@@ -2157,7 +2169,7 @@ No comment, sir. I appreciate the call. Well, I don't know that I would have las
 
 Hi, Art. I've got a true story for you and your listeners. When I was in high school, I met this nice family from overseas who bought a home in our neighborhood, as time went by, they became my friends. Subsequently, they offered to let me actually stay with them rent-free, if I would help them fix up another home. I thought it would be fun, and with the approval of my parents, I did that. What followed was sometimes wonderful, and at other times a truly awful horror. I believe I was somehow warned to leave by a force that bothered everyone but me. I felt protected by something, and I think it may have been my deceased brother, who passed a few years earlier. As I tried to tell members of the family the things I saw, I was met with deaf ears.
 
-Finally, one night, I talked one member of the family into playing some Scrabble with me. When we finished playing Scrabble, I left the board on the floor, and the tiles just muddled about on top. I awoke to find the Scrabble board with words so ugly I can't even say them, let alone tell them to you. Needless to say, cuss words. When I called up a member of the family to see, they just shrugged their shoulders. As they were walking out of the room, my stereo went crazy. The channels began changing wildly. The family members seemed to be oblivious to this.
+Finally, one night, I talked one member of the family into playing some Scrabble with me. When we finished playing Scrabble, I left the board on the floor, and the tiles just muscled about on top. I awoke to find the Scrabble board with words so ugly I can't even say them, let alone tell them to you. Needless to say, cuss words. When I called up a member of the family to see, they just shrugged their shoulders. As they were walking out of the room, my stereo went crazy. The channels began changing wildly. The family members seemed to be oblivious to this.
 
 I moved. Later, I found out there were some real abuses going on. That the man was sent out of the Philippines for abuses he committed against his first wife and children. Thus he moved to the U.S. and I believe that is why there was such evil in that house. That's from Ann in New Mexico, east of the Rockies. You're on the air.
 
@@ -2442,7 +2454,17 @@ Oh yes.
 [02:02:19] Caller 26 (Johnny):  
 And my dad was working the night shift. He was a deputy sheriff in San Diego.
 
-And we'd been in this house about a week now. And I had fallen. It was the middle of the summer. I had fallen asleep in the living room watching TV. And I would say about somewhere around one, two o'clock in the morning, something came by me and whist by my shoulder and kind of woke me up out of a dead sleep. And when I lifted the covers off my head to see what was there, there was nothing, nothing there at all. But whatever was next to me or what had woken me up had scared me so bad to the point that I was like paralyzed. I couldn't move at all, and all I could think of was trying to get back. I was 11 years old at the time, trying to get back to where my mom's bedroom was at the time. I couldn't move at all. I was just frightened. I felt an eerie presence around me, and within about five minutes of me being woken up, the light in my mom's bedroom had went on, and my brother Jerry was in sleeping with my mom back in the back bedroom,
+[02:02:24] Art Bell:  
+Mm-hmm.
+
+[02:02:24] Caller 26 (Johnny):  
+And we'd been in this house about a week now. And I had fallen. It was the middle of the summer. I had fallen asleep in the living room watching TV. And I would say about somewhere around one, two o'clock in the morning, something came by me and whisked by my shoulder and kind of woke me up out of a dead sleep. And when I lifted the covers off my head to see what was there, there was nothing, nothing there at all.
+
+[02:02:53] Art Bell:  
+Hmm.
+
+[02:02:54] Caller 26 (Johnny):  
+But whatever was next to me or what had woken me up had scared me so bad to the point that I was like paralyzed. I couldn't move at all, and all I could think of was trying to get back. I was 11 years old at the time, trying to get back to where my mom's bedroom was at the time. I couldn't move at all. I was just frightened. I felt an eerie presence around me, and within about five minutes of me being woken up, the light in my mom's bedroom had went on, and my brother Jerry was in sleeping with my mom back in the back bedroom,
 
 [02:03:34] Art Bell:  
 Right.

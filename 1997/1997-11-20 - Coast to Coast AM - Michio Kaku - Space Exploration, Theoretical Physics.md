@@ -518,7 +518,13 @@ We have again for the listeners who didn't hear it before. Nikolai Kardashev was
 Okay, that's a number one.
 
 [00:51:00] Michio Kaku:  
-That's a number one. Now sooner or later a type one civilization exhausts the energy of a planet, and therefore they have to go to the star. Now that means that they simply grab pieces of sun material and they put it into their gas tank. So this is not just getting a suntan on a beach from the sun. When Junior wants to borrow the starship, Junior says, "Dad, can I borrow the starship?" And Dad says, "Yeah, just put a few white dwarf stars inside the gas tank, and off you go." So they have stellar energy. They control the output of a star. They can play with stars. A type three civilization has exhausted the power of a star, and they now go to galactic systems. Okay, they have many, many star clusters that they get their energy from, and that's called a Type Three civilization. Okay, now we've looked for these civilizations in space. A Type Two civilization, for example, is immortal. Nothing known to science can destroy a Type Two civilization. So once one forms in the galaxy,
+That's a number one. Now sooner or later a type one civilization exhausts the energy of a planet, and therefore they have to go to the star. Now that means that they simply grab pieces of sun material and they put it into their gas tank. So this is not just getting a suntan on a beach from the sun.
+
+[00:51:20] Art Bell:  
+Mm-hmm.
+
+[00:51:20] Michio Kaku:  
+When Junior wants to borrow the starship, Junior says, "Dad, can I borrow the starship?" And Dad says, "Yeah, just put a few white dwarf stars inside the gas tank, and off you go." So they have stellar energy. They control the output of a star. They can play with stars. A type three civilization has exhausted the power of a star, and they now go to galactic systems. Okay, they have many, many star clusters that they get their energy from, and that's called a Type Three civilization. Okay, now we've looked for these civilizations in space. A Type Two civilization, for example, is immortal. Nothing known to science can destroy a Type Two civilization. So once one forms in the galaxy,
 
 [00:52:05] Art Bell:  
 The civilization is immortal, or those within it are, or both.

@@ -930,10 +930,16 @@ Thanks for asking. Some people do that. It's called age regression.
 Yes.
 
 [00:59:01] Gregory Paxson:  
-When I first started doing regression, I did a variation on that. But I'm impatient, and I don't want to get into people's childhood issues right off the bat. So what I do is simply give suggestions that people kind of go with me into a cave and then into a tunnel of light and back into a past life. And when I say they're there.
+When I first started doing regression, I did a variation on that. But I'm impatient, and I don't want to get into people's childhood issues right off the bat. So what I do is simply give suggestions that people kind of go with me into a cave and then into a tunnel of light and back into a past life. And when I say they're there, they're there.
 
 [00:59:21] Art Bell:  
-Oh my! It can be done that quickly, or is that
+Oh my! It can be done that quickly,
+
+[00:59:23] Gregory Paxson:  
+And my instruction-
+
+[00:59:25] Art Bell:  
+Or is that-
 
 [00:59:25] Gregory Paxson:  
 I'm sorry?
@@ -941,8 +947,8 @@ I'm sorry?
 [00:59:25] Art Bell:  
 I say it can be done that quickly, or is that something you work up to after you've had them under several times?
 
-[00:59:31] Gregory Paxson:  
-No, no, first session.
+[00:59:30] Gregory Paxson:  
+Well, no, no, first session.
 
 [00:59:33] Art Bell:  
 Wow!
@@ -1182,7 +1188,19 @@ No, if I just keep asking questions, they will work their way through it.
 Okay, and tell me where the danger is. In other words, if they're very, very upset and you, in some way, don't act in the right way, what could happen?
 
 [01:11:38] Gregory Paxson:  
-They can get stuck in it. Or, truly, yeah, they can finish the session and go around feeling uncon, you know, quite upset for days or longer.
+They can get stuck in it.
+
+[01:11:41] Art Bell:  
+Oh?
+
+[01:11:42] Gregory Paxson:  
+Um.
+
+[01:11:44] Art Bell:  
+Truly?
+
+[01:11:45] Gregory Paxson:  
+Yeah, they can finish the session and go around feeling uncon, you know, quite upset for days or longer. So-
 
 [01:11:54] Art Bell:  
 But it would eventually wear off.

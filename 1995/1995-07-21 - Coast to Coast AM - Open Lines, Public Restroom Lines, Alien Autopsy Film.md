@@ -1566,7 +1566,7 @@ Well, look. I am allowing, and I do understand that women have clothing that men
 East of the Rockies, you're on the air.
 
 [02:11:04] Caller 22:  
-Hi,
+Hi, Art.
 
 [02:11:05] Art Bell:  
 Hello.
@@ -1841,10 +1841,10 @@ Yes.
 Is it's the safest way for us to go to the bathroom. We know that we are safe if we're together in a group.
 
 [02:19:00] Art Bell:  
-Why-
+Why would you-
 
 [02:19:01] Caller 25:  
-Would you? If you're one alone, some bad guy might grab you and hurt you.
+If you're one alone, some bad guy might grab you and hurt you.
 
 [02:19:03] Art Bell:  
 On the way to the bathroom.
@@ -2797,7 +2797,13 @@ All right, sir. Thank you. Decatur, Alabama. Decatur, Alabama. Wonder what it's 
 Wildcard line two. You're on the air.
 
 [03:06:02] Caller 39 (Brian):  
-Hi, Art. How's it going? This is Brian in Woodside, California.
+Hi, Art. How's it going?
+
+[03:06:04] Art Bell:  
+Okay.
+
+[03:06:04] Caller 39 (Brian):  
+This is Brian in Woodside, California.
 
 [03:06:06] Art Bell:  
 All right.

@@ -318,19 +318,31 @@ So then, if you were the law enforcement officer in charge of dealing with the F
 Well, it depends on what they actually did. If they actually really did threaten someone's life, that's breaking a law.
 
 [00:32:57] Art Bell:  
-Well, that's true. And if they actually
+Well, that's true. What about their-
 
-[00:32:58] Caller 4 (Bill):  
-Broke a law, then they should be arrested.
+[00:32:57] Caller 4 (Bill):  
+Yeah, and if they actually broke a law, then they should be arrested.
 
 [00:33:00] Art Bell:  
-Okay, I there is that allegation or that charge actually, and there is evidence that may have occurred.
+Okay, I- there is that allegation
+
+[00:33:03] Caller 4 (Bill):  
+Right.
+
+[00:33:03] Art Bell:  
+Or that charge actually, and there is evidence that may have occurred.
 
 [00:33:07] Caller 4 (Bill):  
 Right.
 
 [00:33:07] Art Bell:  
-But let us discuss the other aspects of what they're doing: throwing away driver's licenses,
+But let us discuss the other aspects of what they're doing:
+
+[00:33:10] Caller 4 (Bill):  
+Mm-hmm.
+
+[00:33:10] Art Bell:  
+Throwing away driver's licenses,
 
 [00:33:13] Caller 4 (Bill):  
 Right?
@@ -963,10 +975,10 @@ No.
 No, it's kind of been putting some stress on the family.
 
 [01:13:54] Art Bell:  
-Well, when I said wonderful, I meant from our informational point of view. I see
+Well, when I said wonderful, I meant from our informational point of view.
 
-[01:13:57] Caller 13:  
-What you're getting at.
+[01:13:56] Caller 13:  
+Yeah, I see what you're getting at.
 
 [01:13:58] Art Bell:  
 Yeah. What exactly is your take on what they're doing?
@@ -1277,14 +1289,17 @@ Am I?
 [01:35:11] Caller 18 (Wayne):  
 Yes.
 
-[01:35:12] Caller 18 (Wayne):  
-Okay. Taxation is not a legitimate for income tax. Is not a legitimate taxation.
+[01:35:12] Art Bell:  
+Okay.
+
+[01:35:13] Caller 18 (Wayne):  
+Taxation is not a legitimate- for income tax is not a legitimate taxation.
 
 [01:35:19] Art Bell:  
-It's not a
+It's not, huh?
 
 [01:35:20] Caller 18 (Wayne):  
-Income tax. Income was not defined when the tax act was passed as earned income. It was on investments. It's been turned around.
+Income tax- income was not defined when the tax act was passed as earned income. It was on investments. It's been turned around.
 
 [01:35:31] Art Bell:  
 So you're saying there it is not legitimate that they would tax any income you make.
@@ -2270,25 +2285,43 @@ I'm sorry. Could you repeat that?
 You're saying that that's bad, and you can't do that, and that anyone that does that is a criminal. Correct?
 
 [02:15:45] Caller 25 (Jim):  
-I wouldn't say a criminal. I would say that if they, if there's absolutely no chance that any value will ever get to the other side, the other person. Yeah, I think that's wrong. Whether criminal, criminals, you know, I think it's wrong.
+I wouldn't say a criminal. I would say that if they, if there's absolutely no chance that any value will ever get to the other side, the other person.
+
+[02:15:56] Caller 24 (Bob):  
+Uh-huh. Yeah?
+
+[02:15:58] Caller 25 (Jim):  
+Yeah, I think that's wrong.
+
+[02:15:58] Caller 24 (Bob):  
+Well, I got a newsflash for you.
+
+[02:15:59] Caller 25 (Jim):  
+Whether criminal, criminals, you know, I think it's wrong.
 
 [02:16:02] Caller 24 (Bob):  
-Well,
+Well, fine. I've got a huge newsflash for you.
 
-[02:16:02] Caller 25 (Jim):  
-Fine. Morally wrong, ethically wrong, criminal. I don't know.
+[02:16:03] Caller 25 (Jim):  
+Morally wrong, ethically wrong, criminal. I don't know.
 
 [02:16:06] Caller 24 (Bob):  
-Excuse me. I've got a huge newsflash for you. You take out your wallet. You take out the scrip that you hold in your hand, and that's
+Excuse me. I've got a huge newsflash for you. You take out your wallet. You take out the scrip that you hold in your hand, and that's exactly-
 
 [02:16:12] Caller 25 (Jim):  
-Exactly.
+I'm a CPA, by the way.
 
 [02:16:13] Caller 24 (Bob):  
-Hold on! Hold on! Let me finish here. That's the exact same model that they're using, and that's why the government is doing it. It's not that they're choosing their money. Excuse me. Did you know that they just raided the Civil Rights Task Force for these commercial liens because judges have been upholding
+Hold on! Hold on! Let me finish here. That's the exact same model that they're using, and that's why the government is doing it. As a matter of fact, did you know-
+
+[02:16:19] Caller 25 (Jim):  
+They're choosing their own money.
+
+[02:16:20] Caller 24 (Bob):  
+Excuse me. Did you know that they just raided the Civil Rights Task Force for these commercial liens because judges have been upholding them!
 
 [02:16:30] Caller 25 (Jim):  
-Liens? The the Freemen's lien.
+Whose liens? The Freemen's liens?
 
 [02:16:33] Caller 24 (Bob):  
 What you call common citizens have been doing these commercial liens, exactly what's happening up in Montana, and the judges that you support, that you like, have been upholding these commercial liens.

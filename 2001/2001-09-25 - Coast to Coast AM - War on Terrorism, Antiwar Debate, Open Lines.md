@@ -3026,10 +3026,10 @@ Make more people want to do it.
 Would you propose that we just sit back and let them hit us as many times as they want until they get tired of it?
 
 [02:03:42] Caller 24 (Tim):  
-No, I say we put up our defenses a little, but we got to start initiating some peace talks. We got to start peace talks
+No, I say we put up our defenses a little, but we got to start initiating some peace talks. We got to start initiating-
 
 [02:03:48] Caller 25 (Brad):  
-With who? Nobody's even taking responsibility for this.
+Peace talks with who? Nobody's even taking responsibility for this.
 
 [02:03:52] Caller 24 (Tim):  
 Well, then who the hell are we going to bomb?
@@ -3581,10 +3581,10 @@ I guess we will soon.
 But we will find out soon. And the other sad factor took place where, on our own local television show, they had followed some recruiters who went on campus area and to ask the young people, the young men, a few of them, what they thought about it.
 
 [02:27:16] Art Bell:  
-And
+Mm-hmm.
 
 [02:27:17] Caller 29:  
-Their final analysis was after talking to several of them,
+And their final analysis was after talking to several of them,
 
 [02:27:21] Art Bell:  
 Yes.

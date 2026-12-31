@@ -209,7 +209,13 @@ That's right,
 Like Roy Neary did in the movie, and our feeling, our kind of motto at Dark Skies is, "Don't get on the ship," because we just don't think it's where you want to be, and we base this on the you know the literature that's in the movement right now that would imply to me anyway that if you know whatever the reality of what's going on, it's it would seem that these visitors or whatever we want to call them are at the very least supremely indifferent to what we're up to. So we think that prudence would indicate that you treat them with a certain amount of hands off status.
 
 [00:18:28] Art Bell:  
-Well, you said you believe they are not friendly little guys. Sure, based on
+Well, you said you believe they are not friendly little guys.
+
+[00:18:31] Bryce Zabel:  
+Sure.
+
+[00:18:32] Art Bell:  
+Based on?
 
 [00:18:33] Bryce Zabel:  
 Well, I when I say I believe, I don't know that they're you know Dark Skies takes its own interpretation, and we'll I'm sure get into it later tonight about you know my feeling about Dark Skies being entertainment first, I'm not personally sure whether this interaction is of a completely hostile nature, but I don't think that it's of a benevolent bringing us into the cosmic universe kind of nature either. So that's really where I come down on a personal level.
@@ -1940,10 +1946,10 @@ Okay, yes, I believe he said in the first episode that he was appointed by Presi
 Right.
 
 [01:49:27] Caller 15 (Al):  
-And in the second episode, he's taking orders from from yes,
+And in the second episode, he's taking orders from Truman.
 
 [01:49:31] Bryce Zabel:  
-You've there's an explanation for that, but it may not be good enough to satisfy anybody. I mean, let me tell you what happened. Your caller is referring to the argument between Frank Bach and John Loengard in the pilot, where Loengard says, "Who appointed you, God?"
+Yes. You've- There's an explanation for that, but it may not be good enough to satisfy anybody. I mean, let me tell you what happened. Your caller is referring to the argument between Frank Bach and John Loengard in the pilot, where Loengard says, "Who appointed you, God?"
 
 [01:49:48] Art Bell:  
 Yes,
@@ -2396,10 +2402,10 @@ Yes, this one, though, I'm told, was bright enough to turn night to day.
 Well, this wasn't quite like that, but
 
 [02:11:40] Art Bell:  
-And I'm missing.
+And I missed it.
 
 [02:11:41] Caller 21 (John):  
-Every since I saw it, we've been seeing black helicopters. A lot of them. I don't know if they're coming from Fort Campbell or what, but I'll tell you what-those things are a nuisance.
+Ever since I saw it, we've been seeing black helicopters. A lot of them. I don't know if they're coming from Fort Campbell or what, but I'll tell you what-those things are a nuisance.
 
 [02:11:50] Art Bell:  
 Well, they are a nuisance.
@@ -2531,13 +2537,19 @@ Well, this is Mike from Aurora, Oregon.
 Yes, sir.
 
 [02:16:58] Caller 24 (Mike):  
-I have a comment. I'm reverse speech. I know that it works in Spanish, and I did on my tape. Well,
+I have a comment on reverse speech. I know that it works in Spanish, and I did on my tape. One of my friends-
 
 [02:17:09] Art Bell:  
-Sir, if it works, it should work in every language.
+Well, sir, if it works, it should work in every language. If-
 
 [02:17:12] Caller 24 (Mike):  
-Yeah, but he was talking in Spanish, and I played backwards, and he was talking in English. So he was probably talking in English.
+Yeah.
+
+[02:17:13] Art Bell:  
+If-
+
+[02:17:13] Caller 24 (Mike):  
+But he was talking in Spanish, and I played backwards, and he was talking in English. So he was probably talking in English.
 
 [02:17:21] Art Bell:  
 Really?

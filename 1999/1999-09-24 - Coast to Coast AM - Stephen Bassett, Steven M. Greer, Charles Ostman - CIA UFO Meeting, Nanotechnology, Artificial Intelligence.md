@@ -913,7 +913,7 @@ I agree 1,000%.
 Do you, and then go after everybody, and before you know it, in just a matter of a month or two, every human being on the face of the planet could be dead, belly up.
 
 [01:27:51] Charles Ostman:  
-Art, please let me say, I agree with you. This is why I'm willing to even go on air and talk about in the first place. I have the same trepidations. I people talk about the Y2K of the computer world, having all these problems. Yes, it'll be painful economically. There will probably be some local pockets of unrest. There might even be some political, military actions, and so on. But that's a drop in the bucket. That is a bump in the road compared to a biological Y2K, which is kind of what you just described. And I think that we're way, way, way short of really under. Biology is a very complex system. It is something which we're still only beginning to really get a grasp on. And I've talked to some of the best in the business. I've seen their labs. I've read their papers. I talked to other people who are vastly more qualified than myself, who specialize in these arenas, and they will tell you privately that, well, we're still researching and we're still doing models, and there's a lot to be learned from this. That's why, when you asked earlier, why can't we use a baculovirus to treat AIDS? This is why I would be very, very hesitant to start spewing these things out in mass until we have plenty of time to really isolate and neutralize the potential for a mutagen being accidentally spawned. Now, let me give you an alternative, if I may. There's another way to approach this problem. We're only talking about one extremely tiny, sorry for the pun, aspect of nanobiology. First of all, I coined the term nanobiology myself in one of my articles years ago, just because I had no better way to describe the process as a mechanical way to invent new proteomic systems. Then I went to this conference in San Diego about two and a half years ago. This was the Molecular Nanotechnology: Novel and Biological Approaches conference, and there I met Dr. Stephen Lee, who is the director of Monsanto Chemicals' nanobiological systems development group.
+Art, please let me say, I agree with you. This is why I'm willing to even go on air and talk about in the first place. I have the same trepidations. I people talk about the Y2K of the computer world, having all these problems. Yes, it'll be painful economically. There will probably be some local pockets of unrest. There might even be some political, military actions, and so on. But that's a drop in the bucket. That is a bump in the road compared to a biological Y2K, which is kind of what you just described. And I think that we're way, way, way short of really under. Biology is a very complex system. It is something which we're still only beginning to really get a grasp on. And I've talked to some of the best in the business. I've seen their labs. I've read their papers. I talked to other people who are vastly more qualified than myself, who specialize in these arenas, and they will tell you privately that, well, we're still researching and we're still doing models, and there's a lot to be learned from this. That's why, when you asked earlier, why can't we use a baculovirus to treat AIDS? This is why I would be very, very hesitant to start spewing these things out in mass until we have plenty of time to really isolate and neutralize the potential for a mutagen being accidentally spawned. Now, let me give you an alternative, if I may. There's another way to approach this problem. We're only talking about one extremely tiny, sorry for the pun, aspect of nanobiology. First of all, I coined the term nanobiology myself in one of my articles years ago, just because I had no better way to describe the process as a mechanical way to invent new proteinomic systems. Then I went to this conference in San Diego about two and a half years ago. This was the Molecular Nanotechnology: Novel and Biological Approaches conference, and there I met Dr. Stephen Lee, who is the director of Monsanto Chemicals' nanobiological systems development group.
 
 [01:29:39] Art Bell:  
 They have a group like that, huh?
@@ -1164,13 +1164,25 @@ And it has hurt us in a certain range of functionalities that I sometimes agree 
 Is the atomic bomb already passé? Is it?
 
 [01:52:42] Charles Ostman:  
-Yeah, I totally think it is. Now, here's the only exception in terms of warfare being a profitable enterprise, and this is where a lot of my economic studies in the past goes. Because it used to be, up until maybe the turn of the century, and I think World War II is like the last cutoff point. Really, it was seen that a way to effectively magnify one's prowess in the world, in the global marketplace, for better choice of words, your worth, your valuation, your currency, your presence in the world, your ability to establish worth and sort of yield to other entities' acquiescence to their powers, as it were, was really dictated by physical commodities. You had land, you had a population base, raw materials, you had shipping, and all that kind of thing to sort of say, here's our presence, here's what we're worth. In today's world, it's obviously very different. It's much more virtual. It's much more interconnected. It has a lot more to do with telecommunications than physical things. But aside from all that, there's a certain cutoff point where, in times past, you could stage a war, invent some kind of a cause, wrap around some kind of ideology, whatever, sell to the population base, and turn into some kind of cause celebre, which would then justify the war in question. The end result being that we get to get a bunch of new stuff and make our economy more robust.
+Yeah, I totally think it is. Now, here's the only exception in terms of warfare being a profitable enterprise, and this is where a lot of my economic studies in the past goes. Because it used to be, up until maybe the turn of the century, and I think World War II is like the last cutoff point. Really, it was seen that a way to effectively magnify one's prowess in the world, in the global marketplace, for better choice of words, your worth, your valuation, your currency, your presence in the world, your ability to establish worth and sort of yield to other entities' acquiescence to their powers, as it were, was really dictated by physical commodities. You had land, you had a population base, raw materials, you had shipping, and all that kind of thing to sort of say, here's our presence, here's what we're worth. In today's world, it's obviously very different. It's much more virtual. It's much more interconnected. It has a lot more to do with telecommunications than physical things. But aside from all that, there's a certain cutoff point where, in times past, you could stage a war, invent some kind of a cause,
+
+[01:53:45] Art Bell:  
+Right.
+
+[01:53:45] Charles Ostman:  
+Wrap around some kind of ideology, whatever, sell to the population base, and turn into some kind of cause celebre, which would then justify the war in question. The end result being that we get to get a bunch of new stuff and make our economy more robust.
 
 [01:53:55] Art Bell:  
 Yep.
 
 [01:53:56] Charles Ostman:  
-That just doesn't work anymore. No. This does not pay off, and especially when you bring nuclear into the picture, it's a complete write-off. Now, when the neutron bomb came around the corner, a lot of people felt very threatened by this because I thought this would reopen the Pandora's box.
+That just doesn't work anymore.
+
+[01:53:59] Art Bell:  
+No.
+
+[01:53:59] Charles Ostman:  
+It just does not pay off, and especially when you bring nuclear into the picture, it's a complete write-off. Now, when the neutron bomb came around the corner, a lot of people felt very threatened by this because I thought this would reopen the Pandora's box.
 
 [01:54:12] Art Bell:  
 Buildings okay, but people dead.
@@ -1424,7 +1436,7 @@ Now, there's a lot of this already going on. Is it hidden away? Yes. Obv- there'
 So you dig a piece of lead, put it in the machine, punch the buttons, and out comes a bar of gold.
 
 [02:14:20] Charles Ostman:  
-Well, some substance that represents X amount of gold from the source material started with. What I'm trying to lead up to is is a paradigm that says at a certain threshold, molecules as they're assembled becomes doable, and at that point, also breaking apart atoms and reassembly also becomes doable. But is there an economic model that could actually support this process in some kind of mass production fashion?
+Well, some substance that represents X amount of gold from the source material started with. What I'm trying to lead up to is is a paradigm that says at a certain threshold, molecules as they're assembled becomes doable, and at that point, also breaking apart atoms and reassembling them also becomes doable. But is there an economic model that could actually support this process in some kind of mass production fashion?
 
 [02:14:46] Art Bell:  
 Not that I can imagine at the moment.

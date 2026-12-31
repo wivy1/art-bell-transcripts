@@ -212,13 +212,25 @@ Well, in Saskatchewan, southern Saskatchewan, the from what I heard from a news 
 Interesting. So dinosaurs once roamed Canadian lands.
 
 [00:31:16] Caller 1 (Darren):  
-Yep. All right. All over the world, I guess.
+Yep.
+
+[00:31:17] Art Bell:  
+All right.
+
+[00:31:17] Caller 1 (Darren):  
+All over the world, I guess.
 
 [00:31:18] Art Bell:  
 I appreciate the call, sir. Thank you very much. Interesting dinosaur leavings. West of the Rockies, you're on the air. Good morning.
 
 [00:31:27] Caller 2 (Fritz):  
-Hello, dear.
+Hello there.
+
+[00:31:28] Art Bell:  
+Hi.
+
+[00:31:28] Caller 2 (Fritz):  
+Fritz.
 
 [00:31:29] Art Bell:  
 Hi, Fritz. How are you?
@@ -725,13 +737,13 @@ Yes.
 Could it be Viagra at work?
 
 [00:45:31] Art Bell:  
-Oh, cat.
+Oh, Kathy.
 
 [00:45:32] Caller 10 (Kathy):  
-Have a nice night, Art. Love you so.
+Have a nice night, Art. Love your show.
 
 [00:45:34] Art Bell:  
-Give. Viagra at work. Viagra at- My God, you people do have a sense of humor, don't you? We'll be right back, probably. So
+Goodb- Viagra at work. Viagra at- My God, you people do have a sense of humor, don't you? We'll be right back, probably. So
 
 [00:48:16] Unknown Speaker 3 (recording):  
 The top stories now from KOMO, News Talk 1000. KOMO, Seattle's news, traffic and weather station.
@@ -1223,10 +1235,22 @@ About 20 feet vertical antenna. We're fine.
 You can, but I can tell you can increase the efficiency of that incredibly if you're out somewhere in the country where you can get a lot of wire up.
 
 [01:32:34] Mark Macy:  
-Yeah, unfortunately, we'd have to string along a fence near a lake and. Closest. It would be too difficult here, but I. We thought of that possibility: a long horizontal antenna along the ground. Absolutely. Uh huh. Yeah, that's what we were thinking about. But the maker of this VLF converter told us you can also get a small desktop loop antenna that works.
+Yeah, unfortunately, we'd have to string along a fence near a lake and. Closest. It would be too difficult here, but I. We thought of that possibility: a long horizontal antenna along the ground.
+
+[01:32:46] Art Bell:  
+Absolutely.
+
+[01:32:46] Mark Macy:  
+Uh-huh.
+
+[01:32:47] Art Bell:  
+Mm-hmm.
+
+[01:32:47] Mark Macy:  
+Yeah, that's what we were thinking about. But the maker of this VLF converter told us you can also get a small desktop loop antenna that works just as well.
 
 [01:32:54] Art Bell:  
-Yes, well, I don't know about just as well, but it would work. Yes, a loop antenna at that frequency, tuned to that frequency, would in fact work. Yes, indeed.
+Yes, you can. Well, I don't know about just as well, but it would work. Yes, a loop antenna at that frequency, tuned to that frequency, would in fact work. Yes, indeed.
 
 [01:33:03] Mark Macy:  
 We've tried a vertical antenna outside, which seems to be working pretty well. It's having the desired effects, and so what we did, he suggested, we hook it up to the antenna and then also take the output of the converter and put that into the input of the shortwave radio.
@@ -1259,7 +1283,16 @@ Okay.
 I'd love to hear that.
 
 [01:34:25] Mark Macy:  
-All right. This is a higher being who tells us he's never been in a physical body, has no gender, and when some people listen to it, they think it sounds like a woman. Some people think it sounds like a fellow, and but it's a really beautiful voice as far as I'm concerned. It's just a very ethereal kind of voice. Okay, I'll play the first part of the message. Came on a telephone answering machine. All right.
+All right. This is a higher being who tells us he's never been in a physical body, has no gender, and when some people listen to it, they think it sounds like a woman. Some people think it sounds like a fellow, and but it's a really beautiful voice as far as I'm concerned. It's just a very ethereal kind of voice.
+
+[01:34:44] Art Bell:  
+Okay.
+
+[01:34:44] Mark Macy:  
+I'll play the first part of the message. Came on a telephone answering machine.
+
+[01:34:49] Art Bell:  
+All right.
 
 [01:34:52] Unknown Speaker 5 (recording):  
 Decades of thousands of earthly years, beings interested in human species meet to decide on the continuation of the.
@@ -1931,7 +1964,13 @@ Yeah, exactly. Yeah, very few people. I mean, there's only maybe four, five peop
 My pleasure too. Thank you very much. Hey, I want to mention also about what Art was saying. Getting back to Earth here, you know.
 
 [02:37:53] Art Bell:  
-Look, I've got to break in for a second, folks. Caller, thank you very much. That was a very, very good contribution. Mark, I'm going to hold you over another hour. This is just too interesting. Okay. Okay. Can you afford to spend the time?
+Look, I've got to break in for a second, folks. Caller, thank you very much. That was a very, very good contribution. Mark, I'm going to hold you over another hour. This is just too interesting.
+
+[02:38:03] Mark Macy:  
+Okay.
+
+[02:38:04] Art Bell:  
+Okay? Can you afford to spend the time?
 
 [02:38:06] Mark Macy:  
 I'm excited. I love it. The subject is very dear to my heart.
@@ -2171,13 +2210,19 @@ The way I, the way I've concluded it to be, from their perspective on the other 
 All right, wildcard line. You're on the air with Mark Macy. Hi.
 
 [03:01:31] Caller 13 (Michael):  
-Yes, hello. Good morning, Mark. This is Michael from Philadelphia.
+Yes, hello. Good morning, Art. This is Michael from Philadelphia.
 
 [03:01:34] Art Bell:  
 Yes, Michael. Hi.
 
 [03:01:36] Caller 13 (Michael):  
-Yes, hello, Mark. All right. What do you think, Mark? What do you think of James Van Praagh? And are you in contact with him? And I'll hang up for the answer.
+Yes, hello, Mark.
+
+[03:01:37] Mark Macy:  
+Hi. Hello, Michael.
+
+[03:01:37] Caller 13 (Michael):  
+What do you think, Mark? What do you think of James Van Praagh? And are you in contact with him? And I'll hang up for the answer.
 
 [03:01:44] Art Bell:  
 Oh, that's an awfully good question. I've had James Van Praagh on. He's been on with Larry King and many others, and he speaks to those who have passed. What's your take on Van Praagh?
@@ -3032,13 +3077,19 @@ But anyway, I was listening, and the one question I would have liked to have ask
 That would have been an awfully good question.
 
 [04:04:07] Caller 24 (Samantha):  
-Yes, and I couldn't ask him.
+Yes, and I couldn't get through.
 
 [04:04:08] Art Bell:  
-Well, as I said, I will have Mark Macy on again. Macy,
+Well, as I said, I will have Mark Macy on again. Depend-
 
 [04:04:11] Caller 24 (Samantha):  
-Well, maybe then I'll get through, and I could ask for somebody perhaps would ask in the interim.
+Excellent.
+
+[04:04:12] Art Bell:  
+Depend on-
+
+[04:04:12] Caller 24 (Samantha):  
+Well, maybe then I'll get through, and I could ask, or somebody perhaps would ask in the interim.
 
 [04:04:16] Art Bell:  
 Indeed, boy, you've got a neat accent.
@@ -3047,13 +3098,13 @@ Indeed, boy, you've got a neat accent.
 I do after 22 years.
 
 [04:04:21] Art Bell:  
-You have to work at holding on to it.
+You have to work at holding on to it?
 
 [04:04:24] Caller 24 (Samantha):  
-No,
+Not at all.
 
 [04:04:25] Art Bell:  
-Most of all.
+Not at all.
 
 [04:04:26] Caller 24 (Samantha):  
 No.
@@ -3326,13 +3377,19 @@ You too.
 All right. I did I did a four, was it a three and a half hour? Let's see, eleven to. I did a four and a half hour interview earlier today with Newsweek magazine. Newsweek magazine was here. Was really neat, and wouldn't you know? Right in the middle of the interview, I think I said this in the first hour. It's really amazing. I heard a helicopter, and we all ran outside together. Actually, I ran out first, and I said, "Oh boy, you better get over here quick!" And here comes the biggest black helicopter you've ever seen in your life. I mean, this was one big, mean-looking black helicopter. And the gentleman from Newsweek stood there, and his mouth kind of dropped open. He said, "Well, I wouldn't have believed it unless I'd seen it. This sucker was not more than about 200 feet, just racing across the valley out toward Area 51 at about 200 feet. It was pretty awesome. West of the Rockies, you're on the air. Hello,
 
 [04:18:33] Caller 28 (Bob):  
-Hello, Art, Bob, calling from South Snohomish County. We're glad to have you back on KSRO.
+Hello, Art. Bob calling from South Sonoma County.
+
+[04:18:36] Art Bell:  
+Hi-
+
+[04:18:36] Caller 28 (Bob):  
+We're glad to have you back on KSRO.
 
 [04:18:38] Art Bell:  
-Yes, sir.
+Yes, sir. Glad to be there.
 
 [04:18:39] Caller 28 (Bob):  
-Glad to be there. I'm really, really happy to have you. I talked to you just before Christmas, and you were had just hooked up with New York, and you were leaving us, and I'm really glad to have you back. I was kind of striking a ABC on everything, but your program is really good to have you back. A lot of people here really happy about it. Anyways, one thing I wanted, a couple things I want to talk about. Programs lately have been outrageous, but I picked up some information some time back from somebody in LA who I trust, who knew a paramedic in the San Fernando Valley, and the paramedic related to that person that they were told to cancel vacations and stuff like that for two weeks prior to the Northridge earthquake. And I remember what the general said regarding the energy test.
+I'm glad- I'm really, really happy to have you. I talked to you just before Christmas, and you were had just hooked up with New York, and you were leaving us, and I'm really glad to have you back. I was kind of striking a ABC on everything, but your program is really good to have you back. A lot of people here really happy about it. Anyways, one thing I wanted, a couple things I want to talk about. Programs lately have been outrageous, but I picked up some information some time back from somebody in LA who I trust, who knew a paramedic in the San Fernando Valley, and the paramedic related to that person that they were told to cancel vacations and stuff like that for two weeks prior to the Northridge earthquake. And I remember what the general said regarding the energy test.
 
 [04:19:28] Art Bell:  
 Wait a minute, before you leave that, do you remember?

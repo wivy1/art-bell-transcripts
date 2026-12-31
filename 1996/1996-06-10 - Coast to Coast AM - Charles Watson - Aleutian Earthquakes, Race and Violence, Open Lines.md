@@ -1549,9 +1549,9 @@ Even a skinhead.
 I'm a white separatist.
 
 [01:26:25] Art Bell:  
-Well, now wait a minute. Now you moved away from that one pretty quick. Either you are a white supremacist, which means you believe the white race is supreme.
+Well, now wait a minute. Now you moved away from that one pretty quick. Either you are a white supremacist, which means you believe the white race is supreme, superior.
 
-[01:26:35] Caller 12 (Jeff):  
+[01:26:37] Caller 12 (Jeff):  
 Well, I feel if I move myself away from all non-whites, then who do I have to be superior over? So therefore, I'm a white separatist.
 
 [01:26:44] Art Bell:  
@@ -2181,10 +2181,10 @@ I want to talk to you for a second about cyber snobbery. That's what I call it. 
 
 It's kind of like with amateur radio. We get people involved in ham radio by getting one of the early licenses, a no-code license or a novice license or something that is relatively easy to get in the beginning and easy to use and doesn't require you to be a rocket scientist to participate and so it brings people into the hobby just the way AOL and some of the other services bring people into cyberspace and then they move on from there 
 
-but why is this why is there this great rivalry and a very nasty one at that in the cyber world right now I call it cyber snobbery and there's hatred that spews from these people whatever it is they're on is the right thing and everything else is wrong and or if not evil it's an interesting phenomenon, cyber snobbery. I'm going to call it. West of the Rockeries, Rockeries, Rockies. You're on there. Hi.
+but why is this why is there this great rivalry and a very nasty one at that in the cyber world right now I call it cyber snobbery and there's hatred that spews from these people whatever it is they're on is the right thing and everything else is wrong and or if not evil it's an interesting phenomenon, cyber snobbery. I'm going to call it. West of the Rockeries, Rockeries, Rockies. You're on the air. Hi.
 
 [02:00:03] Caller 20 (Aaron):  
-Hey, Art. It's Aaron from Melrose, California.
+Hey, Art. It's Aaron from Elk Grove, California.
 
 [02:00:05] Art Bell:  
 Yes, sir.
@@ -2193,9 +2193,15 @@ Yes, sir.
 Yeah, I got to tell you that boy is it ever much more pleasurable to listen to the show than to try to get through and talk.
 
 [02:00:12] Art Bell:  
-Well, I'm sure that's true. I appreciate you're trying to get.
+Well, I'm sure that's true.
 
 [02:00:15] Caller 20 (Aaron):  
+Yeah.
+
+[02:00:15] Art Bell:  
+I appreciate you're trying to get through.
+
+[02:00:16] Caller 20 (Aaron):  
 And it's become a horrible obsession for me, and I have to find out what's going on with Hale-Bopp. For some reason, I haven't heard anywhere except for on your show about it.
 
 [02:00:27] Art Bell:  

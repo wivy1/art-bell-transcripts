@@ -493,7 +493,25 @@ Wow.
 I mean, here it is. Here's all 260 pages filled out and ready. So-
 
 [00:47:04] Art Bell (recording):  
-I know you're pursuing exactly what you were told to pursue. I remember one day being with you, Dan, in a quiet moment. We were talking about some of your IRS difficulties, and one of the funniest things I think I ever heard you say was, you know, you said, "Well, what the hell are they going to do to me? Kill me? I mean, kill me? I'll tell the IRS I welcome death."
+I know you're pursuing exactly what you were told to pursue.
+
+[00:47:07] Dannion Brinkley (recording):  
+Yeah.
+
+[00:47:07] Art Bell (recording):  
+I remember one day being with you, Dan, in a quiet moment. We were talking about some of your IRS difficulties, and one of the funniest things I think I ever heard you say was, you know, you said, "Well, what the hell are they going to do to me?
+
+[00:47:22] Dannion Brinkley (recording):  
+Kill me?
+
+[00:47:22] Art Bell (recording):  
+I mean, kill me?" I w-
+
+[00:47:23] Dannion Brinkley (recording):  
+Big deal.
+
+[00:47:24] Art Bell (recording):  
+You- I'll tell the IRS, "I welcome death."
 
 [00:47:27] Dannion Brinkley (recording):  
 Yeah, but I'm not. Don't be afraid.

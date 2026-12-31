@@ -2378,10 +2378,19 @@ And he put two or three birds. I think it was three birds actually in the contra
 Were you the only other one there?
 
 [02:12:02] Caller 22:  
-No, my wife was there. My wife was there.
+No, my wife was there.
+
+[02:12:03] Art Bell:  
+Your wife was there.
 
 [02:12:04] Caller 22:  
-And actually, another couple was there.
+And actually,
+
+[02:12:04] Art Bell:  
+All right.
+
+[02:12:05] Caller 22:  
+Another couple was there.
 
 [02:12:06] Art Bell:  
 Okay, okay. Yeah, you put birds in.
@@ -2389,14 +2398,26 @@ Okay, okay. Yeah, you put birds in.
 [02:12:08] Caller 22:  
 And he started up a generator, and it made a horrific noise, and it was like a lightning bolt. It was something that I can't even describe. I couldn't even see for about 10 seconds after it, after it illuminated the in the corner of the backyard.
 
+[02:12:26] Art Bell:  
+Uh-huh.
+
 [02:12:28] Caller 22:  
-Huh. And I thought it was a trick. I thought it was a magic trick, and I laughed. I thought this is fantastic. He's a magician.
+And I thought it was a trick. I thought it was a magic trick, and I laughed. I thought this is fantastic. He's a magician.
 
 [02:12:37] Art Bell:  
-Right. And probably what I think too.
+Right.
+
+[02:12:37] Caller 22:  
+And-
+
+[02:12:38] Art Bell:  
+Probably what I think too.
 
 [02:12:39] Caller 22:  
-Well, about 10 minutes later, he said, "No, watch it. It'll return." And with almost the same energy, not quite as much, it did return. There was a flash, and the birds were back.
+Well, about 10 minutes later, he said, "No, watch it. It'll return." And with almost the same energy, not quite as much, it did return. There was a flash, and-
+
+[02:12:54] Art Bell:  
+The birds were back.
 
 [02:12:55] Caller 22:  
 The birds were back, and I thought it was absolutely ridiculous.
@@ -2405,13 +2426,13 @@ The birds were back, and I thought it was absolutely ridiculous.
 Was this a regular physician kind of doctor? I mean, an internist or you know something or another normal, or was he?
 
 [02:13:07] Caller 22:  
-He was in he was in physics, I believe.
+He was in physics, I believe. Some kind of doctorate.
 
 [02:13:12] Art Bell:  
-Ah, that kind of doctor. Okay, all right, all right. Now
+Ah, that kind of doctorate. Okay, all right, all right.
 
 [02:13:16] Caller 22:  
-He takes the dog, his own personal dog,
+Now he takes the dog, his own personal dog,
 
 [02:13:18] Art Bell:  
 Uh huh,
@@ -2420,15 +2441,21 @@ Uh huh,
 And he does this. Now to try to speed up the story, I know you're on a time frame.
 
 [02:13:23] Art Bell:  
-No, no, let's take this as an-
+No, no, let's take this as it unfolds.
 
 [02:13:25] Caller 22:  
 I'm just nervous. I never really spoke about this.
 
 [02:13:28] Art Bell:  
-I understand. Go for it.
+I understand. No, go right ahead.
 
 [02:13:29] Caller 22:  
+And-
+
+[02:13:30] Art Bell:  
+Let it unfold.
+
+[02:13:30] Caller 22:  
 Actually, it's quite scary because I'll get to the point in a minute. He put the dog into this booth type thing,
 
 [02:13:42] Art Bell:  

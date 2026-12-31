@@ -797,10 +797,22 @@ All right, a time traveler. Yeah. He just said, "Here's a machine. Welcome to th
 Well, he came from Earth's future. He has a real mysterious origin. I don't dare mention his name on the air because, well, I don't know. His counterpart could be listening. He has a double that is on the verge of succeeding in traveling through time and repeating the same events that he repeated at an earlier stage. And I know where his counterpart is living at right now. But the last I've heard, the guy who sent me this schematic is now living somewhere in Maine.
 
 [00:47:36] Art Bell:  
-In Maine. Yeah. In a different time, or who knows?
+In Maine.
 
-[00:47:42] Steven Gibbs:  
-It. All right. I don't know. The guy sort of scares me because nobody knows where the guy came from. I mean, where he lives. He appears from out of nowhere. He contacts people from out of nowhere, and then he just disappears in the thin air.
+[00:47:37] Steven Gibbs:  
+Yeah.
+
+[00:47:38] Art Bell:  
+In a different time, or-
+
+[00:47:41] Steven Gibbs:  
+Who knows? It-
+
+[00:47:43] Art Bell:  
+All right.
+
+[00:47:44] Steven Gibbs:  
+I don't know. The guy sort of scares me because nobody knows where the guy came from. I mean, where he lives. He appears from out of nowhere. He contacts people from out of nowhere, and then he just disappears in the thin air.
 
 [00:48:00] Art Bell:  
 Right. You've got a third switch at the bottom.

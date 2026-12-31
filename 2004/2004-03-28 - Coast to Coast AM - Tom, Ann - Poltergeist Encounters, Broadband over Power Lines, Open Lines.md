@@ -557,7 +557,7 @@ No, I can't. I can't. It was just a very sudden beginning, and it's totally baff
 You've got a lot of ham gear there. You've got a lot of computers, obviously, and all the rest of you know. Any effect on any of the electronics, Tom?
 
 [00:26:15] Tom:  
-No, no, not at all. But I am going to be measuring electromagnetic effects here shortly.
+No, no, not at all. Not at all. But I am going to be measuring electromagnetic effects here shortly.
 
 [00:26:23] Art Bell:  
 That sounds like a good idea.
@@ -1604,7 +1604,13 @@ Yeah, but that's quite a large sign.
 Correct.
 
 [01:32:04] Art Bell:  
-That something was there. That that much blood. I mean, right. How much blood would you have estimated that to be?
+That something was there. That that much blood. I mean-
+
+[01:32:07] Caller 10 (Aaron):  
+Right.
+
+[01:32:07] Art Bell:  
+How much blood would you have estimated that to be?
 
 [01:32:10] Caller 10 (Aaron):  
 Well, like I said, it was about 4 inches long and about 5 inches wide and about an inch thick.
@@ -2497,7 +2503,13 @@ All right, this is Marty from the Rocky Mountains.
 Right.
 
 [02:07:20] Caller 20 (Marty):  
-And you've been doing a lot of talk about this spiritual stuff going on at night, and people say they've had experiences with sexual kind of things, that sort of thing, and you've also talked about shadow people.
+And you've been doing a lot of talk about this spiritual stuff going on at night, and people say they've had experiences with sexual kind of things, that sort of thing.
+
+[02:07:35] Art Bell:  
+Yes.
+
+[02:07:35] Caller 20 (Marty):  
+And you've also talked about shadow people.
 
 [02:07:37] Art Bell:  
 Yes, but wait, have you had some sort of paranormal sexual kind of?

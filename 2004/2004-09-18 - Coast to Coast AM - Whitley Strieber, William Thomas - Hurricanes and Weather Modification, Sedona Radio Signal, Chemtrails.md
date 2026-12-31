@@ -125,10 +125,10 @@ Well, you know, I think everybody agrees we're having increased violence, increa
 Yeah, and it'll be interesting to see what happens to Hurricane Karl, which Jeanne is kind of disintegrating because of the fact that it's come up against a pressure system that's blown out, continental pressure system's blown out to sea. I think that we're quite lucky with this cold weather that's coming that we've had, because I think that's going to slow, they're going to stop this hurricane season in its tracks. I would be surprised to see if Karl gets to the continental United States at all. I think it's going to go out into the Atlantic and dissipate as it goes north. I hope, because I mean, after all, that's a K, and you know, that's getting down there in terms of hurricanes, considering that they're named in alphabetical order.
 
 [00:14:29] Art Bell:  
-That's right. So it's been a pretty bizarre season, and you think
+That's right. So it's been a pretty bizarre season, and you think that it's-
 
 [00:14:34] Whitley Strieber:  
-Very bizarre,
+Very bizarre.
 
 [00:14:35] Art Bell:  
 And you believe it's due to this temperature variation between the two.

@@ -698,13 +698,19 @@ It well, first of all, it rises and about the first third, and then it goes to w
 Well, I'm talking about the whole video itself. During the video, you see, what's the right word? It almost looks like digital breakup in a little what I blocks.
 
 [00:54:45] William Birnes:  
-Cameraman is doing is he's trying to adjust his lens, and this is a 96 video. So what you're seeing is this depixelation. The image is breaking up as the cameraman tries to figure out what he's looking at and why this object is coming up out of the water. So it's close, it's back, it's close, it's back, and he's shooting in low light. So the camera is
+Cameraman is doing is he's trying to adjust his lens, and this is a 96 video. So what you're seeing is this depixelation. The image is breaking up as the cameraman tries to figure out what he's looking at and why this object is coming up out of the water. So it's close, it's back, it's close, it's back.
+
+[00:55:05] Art Bell:  
+Okay.
+
+[00:55:05] William Birnes:  
+And he's shooting in low light. So the camera is
 
 [00:55:09] Art Bell:  
 Struggling,
 
 [00:55:10] William Birnes:  
-Very badly.
+Very badly to capture this-
 
 [00:55:12] Art Bell:  
 Okay, there is a pix- you know, it pixelizes. Those are-

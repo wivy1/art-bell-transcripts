@@ -695,10 +695,10 @@ You know, we didn't even get that much. I heard it on the way in, and they said 
 Okay, that's what happened. That's what happened.
 
 [00:35:15] Caller 11:  
-Okay. And
+Okay.
 
 [00:35:16] Art Bell:  
-The Iraqi said we missed. We missed.
+And the Iraqis said we missed. We missed.
 
 [00:35:20] Caller 11:  
 Okay.
@@ -2795,10 +2795,16 @@ would it possibly compromise his ability to function in the reptilian manner, wh
 No, I don't think so. You know, look at World War II. You know, the people who won the war were the ones who were better organized, better cooperative, had a better view of
 
 [02:55:37] Art Bell:  
-It's true
+It's true.
 
 [02:55:38] Neil Slade:  
-Of helping people. The good guys won, okay. The people who were more thinking about the other person, who were more loving, they had to go in and fight like hell, but they did it in a manner that was to help elevate mankind. And so they were better reptiles, as it were. They were able to beat the lesser functioning reptile.
+Of helping people.
+
+[02:55:39] Art Bell:  
+True.
+
+[02:55:40] Neil Slade:  
+The good guys won, okay. The people who were more thinking about the other person, who were more loving, they had to go in and fight like hell, but they did it in a manner that was to help elevate mankind. And so they were better reptiles, as it were. They were able to beat the lesser functioning reptile.
 
 [02:56:05] Art Bell:  
 Oh, good analogy, very good. First-time caller line, you're on the air with Neil Slade. Hi.

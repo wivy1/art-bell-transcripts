@@ -559,13 +559,25 @@ Yeah, well, we're going to classify it as a rumor until we get more confirmation
 Okay, great.
 
 [00:34:12] Art Bell:  
-All right. Why would they do that? Why would they bring people diagnosed with anthrax, and they're not even really certain of that? Colorado. Yeah, sure. Let's get some of the chickens. They've now slaughtered about three-quarters of a million chickens in Hong Kong. That's a lot. They're about halfway there. That's quite a bloodbath. And maybe it won't stop this anyhow. Species jumping viruses. East of the Rockies, you're on the air. Hi. Oh, hello there. Oh, turn your radio off, sir.
+All right. Why would they do that? Why would they bring people diagnosed with anthrax, and they're not even really certain of that? Colorado. Yeah, sure. Let's get some of the chickens. They've now slaughtered about three-quarters of a million chickens in Hong Kong. That's a lot. They're about halfway there. That's quite a bloodbath. And maybe it won't stop this anyhow. Species jumping viruses. East of the Rockies, you're on the air. Hi.
+
+[00:34:54] Caller 9:  
+Oh.
+
+[00:34:55] Art Bell:  
+Hello there. Oh, turn your radio off, sir.
 
 [00:34:57] Caller 9:  
 Okay. Oh, just a second.
 
 [00:34:58] Art Bell:  
-Very important. You got to do that right away, otherwise you'll be you'll sound confused to the audience because you'll be hearing yourself, you know, six or seven career saving seconds later. Yes, you're on the air, sir.
+Very important. You got to do that right away, otherwise you'll be you'll sound confused to the audience because you'll be hearing yourself, you know, six or seven-
+
+[00:35:06] Caller 9:  
+Yeah.
+
+[00:35:06] Art Bell:  
+Career-saving seconds later. Yes, you're on the air, sir.
 
 [00:35:09] Caller 9:  
 Oh, wow.
@@ -577,7 +589,13 @@ Where are you?
 I'm from South Carolina.
 
 [00:35:12] Art Bell:  
-South Carolina. Yeah. Okay.
+South Carolina.
+
+[00:35:13] Caller 9:  
+Yeah.
+
+[00:35:13] Art Bell:  
+Okay.
 
 [00:35:14] Caller 9:  
 And it's second time I've ever heard your show. It's the first time calling.

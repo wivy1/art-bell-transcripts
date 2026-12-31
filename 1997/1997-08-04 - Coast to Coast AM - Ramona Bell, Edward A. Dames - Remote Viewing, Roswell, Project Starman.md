@@ -902,7 +902,7 @@ Well, I will say this: a lot of the audience will not recall or wasn't part of t
 That would be a lot of fun for us, and it'd be as well as lucrative. But one thing I must mention is, with regard to numbers, we technical remote viewing cannot discern numbers; it's one of our limitations. Nor can we discern the spoken word. We can extract all the ideas that are associated with a person talking, but we cannot discern the act the words themselves.
 
 [01:31:09] Art Bell:  
-All right, let's say he did this. Then I'm fishing here, but say he took a picture of the Eiffel Tower and put it in a safe with a third party that you both agreed to. Would that be?
+All right, let's say he did this. Then I'm fishing here, but say he took a picture of the Eiffel Tower and put it in a safe with a third party that you both agreed to. Would that be the kind-
 
 [01:31:23] Ed Dames:  
 Oh, yeah, that's perfect. That's what we do. In fact, we teach our beginning students to do that kind of thing in the tapes. So it's pretty easy for us to do that.
@@ -1724,13 +1724,25 @@ So if I'm hearing this correctly, I'm not sure I am. You're saying this is an ef
 That's the Antichrist. When we run that term as a topic, we get sort of a field effect that exists everywhere. But when we run, when we attack the topical term called the false prophet, we get a physical. I'll call it a person for now, a physical person, and an individual. It's really an entity that's masquerading as a person. And this, if remote viewing does nothing else except track and identify and maintain track of this false prophet, then it's a composite goal because this is a scary thing, and we're working on that now to see where it is in time and when it will manifest itself here in physical form.
 
 [02:30:54] Art Bell:  
-We haven't hit the fourth thing yet, but I've already got a.
+We haven't hit the fourth thing yet, but I've already got a question I want-
 
 [02:30:55] Ed Dames:  
 That's the fourth thing.
 
 [02:30:57] Art Bell:  
-What is? All right, I've got a question I want to ask. How locked in stone are the events that we're talking about? Have you yet determined whether there are various timelines and various possibilities for the future, or at some point do things become locked in, or Ed, are things always locked in?
+Oh, it is. All right.
+
+[02:30:58] Ed Dames:  
+The false proph-
+
+[02:30:58] Art Bell:  
+I've got a question I want to ask.
+
+[02:30:59] Ed Dames:  
+Mm-hmm.
+
+[02:31:02] Art Bell:  
+How locked in stone are the events that we're talking about? Have you yet determined whether there are various timelines and various possibilities for the future, or at some point do things become locked in, or Ed, are things always locked in?
 
 [02:31:18] Ed Dames:  
 The potentials are multivariate. There are potentials to do any number of things, but the actual routes that we take, those are the real timelines. There aren't any alternative timelines necessarily. There are alternative futures, roads that we can take, but when you have a large momentum, a whole lot of inertia that's built up, and the direction is predictable. Let me give you an example. I've used this before. Geophysical events like earthquakes and volcanoes; those are really easy things to predict. It's almost a done deal, fait accompli. But individual participation in events is not a given.
@@ -1745,7 +1757,7 @@ Collectively, like wars and things like that.
 Yes,
 
 [02:32:09] Ed Dames:  
-Those are easy to predict, unfortunately,
+Those are pretty, pretty easy to predict, unfortunately,
 
 [02:32:13] Art Bell:  
 And not so easy to avoid.
@@ -2564,7 +2576,7 @@ Really?
 Yeah. And I've had some very interesting results. I've been trying to win the lottery, of course.
 
 [03:06:32] Art Bell:  
-Lots of good.
+Well, that's a good prac-
 
 [03:06:33] Caller 18:  
 Well, I mean that's the first thing you do, right?

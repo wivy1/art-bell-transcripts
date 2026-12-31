@@ -1515,7 +1515,7 @@ I've known that since the early '80s, and yet tonight was the first time I've th
 And this will happen in '06?
 
 [01:04:16] Caller 25 (Elizabeth):  
-I'm not sure of that, but I feel like.
+I'm not sure of that, but I feel like this was the night to call.
 
 [01:04:18] Art Bell:  
 Well, now, now, wait a minute. We're, yes, but we're making predictions for '06. So, you know, I'll be reading this next year, saying British prince becomes king. Well, it didn't happen. Bonk.
@@ -1998,7 +1998,13 @@ Oh, totally.
 Okay. Now I see a 13 or 14 year old boy. I think he's 13 now. He'll be 14 when you meet him. I know. I see a Native American Indian kid. That is to say, I see yourself and Ramona, the lovely Mrs. Bell, falling completely in love with this kid. And if not adoption, I'm thinking certainly a mentor nurturing relationship between the three of you. I also see a bestseller. You're working on it. Come on. All right. Any questions?
 
 [01:26:59] Art Bell:  
-No, no questions. Thank you very much, and I appreciate it. So he thinks we will adopt or take under our wings some Native American child. All right, that was number 99. Rounding it off to 100 will be the Wildcard line. Hi, Florida. No, I had to bleep that out. You're only allowed to give your first name.
+No, no questions. Thank you very much, and I appreciate it. So he thinks we will adopt or take under our wings some Native American child. All right, that was number 99. Rounding it off to 100 will be the Wildcard line. Hi-
+
+[01:27:18] Caller 36 (Rick):  
+Florida.
+
+[01:27:18] Art Bell:  
+No, I had to bleep that out. You're only allowed to give your first name.
 
 [01:27:22] Caller 36 (Rick):  
 Okay. All right. Thanks.
@@ -2010,7 +2016,19 @@ Okay. So your first name?
 I'm going to make a prediction.
 
 [01:27:27] Art Bell:  
-Hold on. Do it. Do it again because it got bleeped out. Your name is Rick, and you're calling from where?
+No, hold on.
+
+[01:27:27] Caller 36 (Rick):  
+Okay.
+
+[01:27:28] Art Bell:  
+Do it. Do it again because it got bleeped out. Your name is Rick.
+
+[01:27:31] Caller 36 (Rick):  
+Right.
+
+[01:27:31] Art Bell:  
+And you're calling from where?
 
 [01:27:32] Caller 36 (Rick):  
 Fort Myers, Florida.

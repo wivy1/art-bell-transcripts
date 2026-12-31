@@ -432,7 +432,7 @@ What about the types of animals? Is there one type of animal more than another t
 It runs a pretty good gauntlet, but the majority, by far, involve primarily cattle and horses. More cattle than anything, but there've been pigs, there've been cows, steers of all types, dogs, cat, rabbit, deer.
 
 [00:46:14] Art Bell:  
-Would you think, on balance, that the incidences of this altogether are on the increase, on the decrease, or do you see a constant, fairly constant number of
+Would you think, on balance, that the incidences of this altogether are on the increase, on the decrease, or do you see a constant, fairly constant number of them?
 
 [00:46:30] John Altshuler:  
 Well, there was a pretty substantial increase at various periods in the last 20 years, and I would say now that it's actually about a year and a half ago there was a marked increase, and then it kind of dropped off a little bit, and I think it's picking up again.

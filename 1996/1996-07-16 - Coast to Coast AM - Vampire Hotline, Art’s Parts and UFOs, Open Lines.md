@@ -1273,10 +1273,10 @@ They're not consciously satanic. No, has nothing to do with devil worship. It ne
 Yeah,
 
 [01:26:59] Caller 15:  
-You're in great danger. Yeah, this is
+You're in great danger. Yeah, this is how I started.
 
-[01:27:02] Art Bell:  
-After after listening to you, I feel in great danger. Listen, I've got to go. Thank you very much for the call. I appreciate it. Well, there you go. We'll be right back.
+[01:27:01] Art Bell:  
+Well, after listening to you, I feel in great danger. Listen, hon, I've got to go. Thank you very much for the call. I appreciate it. Well, there you go. We'll be right back.
 
 [01:28:40] Art Bell:  
 The stock market yesterday very nearly sucking the vital juices from many investors. The day before, definitely doing so. Volatile. Boris Yeltsin, looking like his vital juices are not exactly at a high point. Vice President says they are, but you've got to wonder about his vital juices altogether. Everybody else, the reporters who saw Yeltsin, think that he looks kind of pale, perhaps drained. Actually, heart trouble. Otherwise, there is not a lot in the news. Bob Dole, I guess. Everybody's wondering about his vital juices. Otherwise, believe it or not, we have for the last couple of hours been talking vampires. I was asked yesterday to reread a fax I had received from somebody who was on the internet-a vampire fax-which I did. Then somebody faxed me and said, "Open a vampire line," and you know me. So I opened a vampire line. I just finished talking to a nurse who admitted she was a vampire for five years. She drank blood, and she had a ready supply of blood, and she also took it from people who volunteered to give it. So we've been talking about the nature of vampires a little bit. It's been actually very interesting. Right now, my wife is entertaining those with the guts to go up into America Online's chat room. She's up using my name. That's how you'll know it's Ramona because she's using my logon, Art Bell. And if you want to go in and say hello, you may do so. Simply go on America Online, hit keyword up there, and type in Art Bell, and you'll go to this little area where you'll see my photograph, and then check on the Grassy Knoll. Just check or click on Grassy Knoll, and you'll be in that chat room, and there she will be. So I've got two things. Oh yes, in the Nashville story, I want to find out about that. Doggone it! Where's my Nashville story? Darn it! There is a story that apparently ran on the Nashville News tonight about a man, a man who swears he was attacked by an alien. It actually ripped up part of his porch and bit his dog. And so, would somebody from Nashville please give me a call and tell me if this is true or baloney? He says it's really true and swears he will take a lie detector test. So an attack in Nashville, maybe. so. How about it, Nashville? Only Nashville, please. East of the Rockies. If anybody knows anything about this story, please call now. 1-800-825-5033. Everybody else, hold off. Hold off. Nashville only at 1-800-825-5033. Reminding you, we return your radio to normal talk tomorrow night. Harry Browne, the Libertarian candidate, will be here. And by the way, thank you for all the faxes regarding vampirism, as it relates in your opinion to politicians and attorneys and ex-wives. But I choose not to read them. One politician, Harry Browne, will be here tomorrow night, and we will interview him. He is Libertarian Party's candidate for the presidency. Then on Friday, Courtney Brown, a professor from Emory University, doing a lot of work with remote viewing, is going to be here. His target: Mars. He'll tell you about Mars and more. Now to my vampire line. You are on the air.
@@ -2284,16 +2284,40 @@ Okay.
 It seems to be such a split in different kinds of vampires you're getting on your vampire line. I was thinking you should have one of your debates, debate between two vampires: one that thinks they need blood, the other that doesn't think they need blood, or the vampire that thinks it's good versus the vampire that thinks it's evil.
 
 [02:10:08] Art Bell:  
-Well, you know, I don't think any of them have said good. If I've divined anything so far, there's been a couple
+Well, you know, I don't think any of them have said good. If I've divined anything so far-
 
-[02:10:14] Caller 27:  
-That said that it's not evil,
+[02:10:13] Caller 27:  
+There's been a couple that've said that it's not evil, though.
 
 [02:10:15] Art Bell:  
-Though. Well, yeah, they said what there is no good and evil. So I'm not sure that would set up to be a debate. I thought it was a good answer. Really, there is no good and evil. Once you've moved across that threshold, there is just what you do. No good, no evil. They just do it. Did that make sense to you?
+Well, yeah, they said what? There is no good and evil.
+
+[02:10:18] Caller 27:  
+Mm-hmm.
+
+[02:10:19] Art Bell:  
+So I'm not sure that would set up to be a debate. I thought it was a good answer. Really, there is no good and evil. Once you've moved across that threshold, there is just what you do. No good, no evil. They just do it.
+
+[02:10:35] Caller 27:  
+Hmm.
+
+[02:10:36] Art Bell:  
+Did that-
+
+[02:10:36] Caller 27:  
+All right, just an idea.
+
+[02:10:37] Art Bell:  
+Did that make sense-
 
 [02:10:38] Caller 27:  
-Yeah, it made sense.
+Yeah.
+
+[02:10:38] Art Bell:  
+To you?
+
+[02:10:38] Caller 27:  
+Yeah, it made sense to me.
 
 [02:10:39] Art Bell:  
 It did to me too. All right, well, we're gonna break here at the top of the hour, and then maybe we'll do some more of this. Here it comes, 'cause I need it.
@@ -2821,7 +2845,7 @@ No, this was like a while ago, not tonight.
 Oh.
 
 [02:25:14] Caller 34 (Chris):  
-Yeah, I've decided that I'm. called a while ago, and I was born in England, and I was shot on a ship, and they did like some weird voodoo stuff on me, and I guess I'm a vampire, but I'm actually I'd like to give your
+Yeah, I've decided that I'm- I called a while ago, and I was born in England, and I was shot on a ship, and they did like some weird voodoo stuff on me, and I guess I'm a vampire, but, um, actually I'd like to give your-
 
 [02:25:33] Art Bell:  
 You sound a little young.
@@ -2830,10 +2854,10 @@ You sound a little young.
 Yeah, I'm 19.
 
 [02:25:35] Art Bell:  
-19
+19.
 
 [02:25:36] Caller 34 (Chris):  
-Chronologically.
+Well, chronologically.
 
 [02:25:38] Art Bell:  
 Oh well, in every way, you sound to be 19.
@@ -3265,16 +3289,22 @@ And I got over it, but it took a long time. But I never quite felt as good as I 
 So, did you ever go out and?
 
 [02:44:48] Caller 38:  
-Ah no no no uh huh.
+Ah, no, no, no, uh-uh.
 
 [02:44:51] Art Bell:  
-So you kicked the habit. I
+So you kicked the habit, or-
 
 [02:44:52] Caller 38:  
-Ordered my steaks rare and noticed I felt somewhat better, you know, but not really like the transfusion. Okay, it still didn't dawn on me why. Because I talked.
+I ordered my steaks rare and noticed I felt somewhat better, you know, but not really like the transfusion. Okay, it still didn't dawn on me why. Because I talked-
 
 [02:45:06] Art Bell:  
-Well, what I'm asking you now is, in all that time to your present age, have you ever revisited the same feeling that you had?
+Well, what I'm-
+
+[02:45:06] Caller 38:  
+I talked to a friend-
+
+[02:45:07] Art Bell:  
+What I'm asking you now is, in all that time to your present age, have you ever revisited the same feeling that you had?
 
 [02:45:20] Caller 38:  
 I sometimes miss the feeling that I got with the transfusion. Yes, I, you know, began to slowly but surely realize. Well, that must be a vampire, and it was not a blood mismatch like I had been talked into believing it was because I wouldn't have felt so great after I had it.

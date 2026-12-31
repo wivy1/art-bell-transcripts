@@ -896,10 +896,16 @@ No.
 Okay. It is part of the Indian Vedic tradition. It's the most ancient legends and myths coming out of India after the invasion of the Aryans down and who pushed the original Tamalis down to their little islands off India like Sri Lanka. The Vedas talk about wars with flying machines, vimanas. They talk about wars with incredible weapons of blinding flashes, a thousand times brighter than the sun, where the soldiers then rushed to the river to wash their armor and their implements.
 
 [00:39:06] Art Bell:  
-May I ask you a quick question, Richard? Really important, I think. What is your best knowledge about how many nuclear weapons India and Pakistan have, and what megatonnage and delivery systems? In other words, how capable are they? Well, they're
+May I ask you a quick question, Richard? Really important, I think. What is your best knowledge about how many nuclear weapons India and Pakistan have, and what megatonnage and delivery systems? In other words, how capable are they? Do you know?
 
 [00:39:22] Richard C. Hoagland:  
-Dirty bombs. They're equivalent to Hiroshima, Nagasaki. They're about 20 kilotons.
+Well, they're-
+
+[00:39:22] Art Bell:  
+Do you know?
+
+[00:39:22] Richard C. Hoagland:  
+They're dirty bombs. They're equivalent to Hiroshima and Nagasaki. They're about 20 kilotons.
 
 [00:39:27] Art Bell:  
 Okay.

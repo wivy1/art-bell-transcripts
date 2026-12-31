@@ -2000,7 +2000,13 @@ No, you're right. And in your home, you don't have to go through all that stuff.
 Well, well, I, I think you know. Well, these all these law enforcement agents are saying, you know, well, we're trained, you know, to make sure they've got a. I just want people to realize you're not thinking about that.
 
 [02:20:31] Alexander Jason:  
+No.
+
+[02:20:31] Caller 13 (Rick):  
 That's the last thing in your mind.
+
+[02:20:33] Alexander Jason:  
+No.
 
 [02:20:33] Caller 13 (Rick):  
 I'm not going to ask the guy, gee, are you just here to steal the family jewels?
@@ -2009,10 +2015,22 @@ I'm not going to ask the guy, gee, are you just here to steal the family jewels?
 Yeah.
 
 [02:20:37] Caller 13 (Rick):  
-Or, or do you mean to hurt us
+Or, or-
+
+[02:20:38] Alexander Jason:  
+No.
+
+[02:20:38] Caller 13 (Rick):  
+Do you mean to hurt us?
 
 [02:20:39] Alexander Jason:  
-In your home? It's a different story. You're justified generally in doing something like that. But let me explain something. There's jury instructions. Every state has them. If you find them in the library, you can look this kind of stuff up. They're very specific.
+In your home,
+
+[02:20:40] Caller 13 (Rick):  
+He's going down.
+
+[02:20:40] Alexander Jason:  
+It's a different story. You're justified generally in doing something like that. But let me explain something. There's jury instructions. Every state has them. If you find them in the library, you can look this kind of stuff up. They're very specific.
 
 [02:20:50] Art Bell:  
 Yeah, you were going to read one as a matter of fact.

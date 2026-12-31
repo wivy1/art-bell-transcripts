@@ -67,7 +67,7 @@ Yeah.
 [00:03:48] Louis Turi:  
 And the next day, my mother called me asking me if my brother was all right. So officially, he already he talked to my mother the next day. It's incredible.
 
-And now, trust me, it's been pretty silent for a few years. But now, finally, the rest of the family and you know believes me now finally because he-
+And now, trust me, it's been pretty silent for a few years. But now, finally, the rest of the family and you know believes me now finally because he told everybody.
 
 [00:04:08] Art Bell:  
 Will will he will he talk about it now?

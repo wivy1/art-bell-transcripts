@@ -113,13 +113,13 @@ Absolutely, people change their attitudes and start helping one another. No one 
 Yeah, but no, I said something realistic.
 
 [00:15:50] Caller 3 (Joe):  
-Yeah, people change their attitudes.
+Yeah, people change their attitudes and-
 
 [00:15:53] Art Bell:  
 I was being facetious, Joe.
 
 [00:15:54] Caller 3 (Joe):  
-Okay, okay, but yeah, we have to really change our outlook in life and start getting the economy back, and start taking care of our own people in this country.
+Okay. Okay, okay, but yeah, we have to really change our outlook in life and start getting the economy back, and start taking care of our own people in this country.
 
 [00:16:04] Art Bell:  
 The only thing that'll take is trust. Money, money will do what money does. Yeah, it will invest if it trusts. The trouble is, right now, it doesn't trust our businesses.
@@ -532,14 +532,14 @@ Then how can we talk about it?
 [00:35:58] Caller 9:  
 There are some things that he doesn't that were recorded, but by the Mayan people.
 
-[00:36:03] Art Bell:  
-Sir,
+[00:36:02] Art Bell:  
+Yeah, but if he- Sir?
 
 [00:36:04] Caller 9:  
 Yeah.
 
 [00:36:04] Art Bell:  
-How can we talk about it if we don't know what it is?
+How can we talk about it if we don't know what it is he said?
 
 [00:36:07] Caller 9:  
 Well, because the thing is that there's a lot of things about the Mayan culture that are not explained in the even in the Book of Mormon, and that are like, for instance, the Mayan calendar. Where did that come from?

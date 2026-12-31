@@ -763,7 +763,7 @@ It makes no sense to me either. I can't imagine anything great enough, or large 
 But there must be that reason. I mean, there really must be.
 
 [01:24:55] Charles Shults III:  
-Yeah, there must be something. There obviously has to be a reason for them to make the choices they do. And as to what it is, once again, I can't even begin to speculate what it might be. There are all kinds of wild thoughts and rumors about it. And of course, you had Edgar Mitchell on, Doctor Mitchell from Apollo 14 on the fourth, and he basically stated
+Yeah, there must be something. There obviously has to be a reason for them to make the choices they do. And as to what it is, once again, I can't even begin to speculate what it might be. There are all kinds of wild thoughts and rumors about it. And of course, you had Edgar Mitchell on, Doctor Mitchell from Apollo 14 on the fourth, and he basically stated-
 
 [01:25:17] Art Bell:  
 That was George.
@@ -772,10 +772,16 @@ That was George.
 Yes, that was George interviewing him.
 
 [01:25:20] Art Bell:  
-That's quite right.
+That's quite all right.
+
+[01:25:20] Charles Shults III:  
+And-
+
+[01:25:21] Art Bell:  
+Yes.
 
 [01:25:21] Charles Shults III:  
-Yes, he basically said more or less that the government had alien hardware stashed somewhere. If you really listen to what he said, he didn't say it in so many words, but by implication, and that's a very unusual thing to hear somebody of that background say.
+He basically said more or less that the government had alien hardware stashed somewhere. If you really listen to what he said, he didn't say it in so many words, but by implication, and that's a very unusual thing to hear somebody of that background say.
 
 [01:25:35] Art Bell:  
 Well, one of the men who walked upon the moon is saying that, and the astronauts are saying a lot more too if you listen very carefully. Even Neil Armstrong has said things intended to get the real thinkers out there energized and really thinking. From the high desert, in the midst of the darkness, I'm Art Bell.

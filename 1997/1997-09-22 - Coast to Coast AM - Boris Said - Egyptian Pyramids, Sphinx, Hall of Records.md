@@ -1631,7 +1631,13 @@ Well, yeah, that would be Ussher's chronology. But I'm just saying the Institute
 Well, or some something catastrophic came along. Boris, here's a good question for you. Somebody faxed and said, "Look, I don't think there was any previous civilization, and the reason I don't believe that is because there is no garbage. There's no there's nothing left. Where are all the artifacts of this ancient civilization? Their modes of transportation, their buildings, whatever they might have had that was magnificent or large. Where is it?"
 
 [02:16:23] Boris Said:  
-Well, maybe it's deeper. We've only scratched the surface. Don't forget, there is a fossil of a sea urchin on the back of the Sphinx that was under seawater millions of years ago. Who knows how deep the stuff is buried? I mean, that's our that's Mark Lehner's argument. Show me a potsherd. Show me one shred of an ancient civilization. But that's because we assume that ancient civilizations left that kind of garbage because that's what we leave.
+Well, maybe it's deeper. We've only scratched the surface. Don't forget, there is a fossil of a sea urchin on the back of the Sphinx that was under seawater millions of years ago. Who knows how deep the stuff is buried? I mean, that's our that's Mark Lehner's argument. Show me a potsherd. Show me one shred of an ancient civilization. But-
+
+[02:16:46] Art Bell:  
+Mm.
+
+[02:16:46] Boris Said:  
+That's because we assume that ancient civilizations left that kind of garbage because that's what we leave.
 
 [02:16:51] Art Bell:  
 You say there's a sea urchin.
