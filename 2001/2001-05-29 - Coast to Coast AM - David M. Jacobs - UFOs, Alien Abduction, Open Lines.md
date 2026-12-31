@@ -59,7 +59,7 @@ Well, I say absolutely insane things, and you know, obviously, for an academic t
 What do you think you said in The Threat that's insane?
 
 [00:12:13] David M. Jacobs:  
-Well, I mean, unfortunately, most abduction researchers have to say this eventually. But you know, this is a deal where which is reproductively oriented, and there's a sort of a sexual component to it at times, and what I'm saying in this book is that women are being used as hosts for hybrid babies, and you know, what I'm.
+Well, I mean, unfortunately, most abduction researchers have to say this eventually. But you know, this is a deal where which is reproductively oriented, and there's a sort of a sexual component to it at times, and what I'm saying in this book is that women are being used as hosts for hybrid babies, and you know, what I'm saying-
 
 [00:12:36] Art Bell:  
 But that is what we hear from the abductees. So why would it be insane to say that?
@@ -143,10 +143,13 @@ Sure.
 Do you think that these hybrids are there or among us?
 
 [00:19:59] David M. Jacobs:  
-I think that they are there. However, I'm wavering on that.
+I think that they are there. However-
 
 [00:20:01] Art Bell:  
 All right, all right, hold that thought.
+
+[00:20:02] David M. Jacobs:  
+I'm wavering on that.
 
 [00:20:03] Art Bell:  
 All right, hold. I understand. Hold that thought. It's a living thing we're talking about. It's Coast to Coast AM.
@@ -299,7 +302,7 @@ Right. There's a certain logic that's built in here that in all sort of inexorab
 Yeah.
 
 [00:34:24] David M. Jacobs:  
-And I used to say, oh no no no, there's no evidence for that. There's no evidence for that at all. And but now I've been hearing reports from people saying that they used to know a person and they think that this person was a hybrid and of course my first answer is well yeah yeah yeah, but then they would go ahead and begin to describe various traits of this person and the oddities of it. I think, God, I don't know. Maybe he's onto something here, you know. And so and I've heard so many of these stories that I'm thinking, well, I've moved to the position of I don't know as opposed to no, I don't think so. That's the best I can do. But I can't say absolutely not anymore. I'm not. I heard too many stories.
+And I used to say, oh no no no, there's no evidence for that. There's no evidence for that at all. And but now I've been hearing reports from people saying that they used to know a person and they think that this person was a hybrid and of course my first answer is well yeah yeah yeah, but then they would go ahead and begin to describe various traits of this person and the oddities of it. I think, God, I don't know. Maybe he's onto something here, you know. And so and I've heard so many of these stories that I'm thinking, well, I've moved to the position of I don't know as opposed to no, I don't think so. That's the best I can do. But I can't say absolutely not anymore. I'm not- I've heard too many stories. However-
 
 [00:35:06] Art Bell:  
 Well, whether they're there or here would depend on what the ultimate motivation is. And if you would think that if you believe it to be what you just suggested, that is a complete integration.
@@ -1592,13 +1595,13 @@ Apparently, we all are.
 What has been suggested to me by these friendlies, I call them friendlies, the star people, is they tell me to concentrate on the color blue. There's a universal color blue that stops the bad ones. The ones I've encountered are the grays, the blues, and reptilians. The reptilians are the worst. I was terrorized, but I've learned to deal with this and to turn some of this stuff into positive things in terms of what they've told me and showed me regarding technologies that I have turned into issued patents, and some of the stuff is pretty important things that our military uses. So, I mean, it's been quite an experience in my life, and I'm always worried about appearing to be normal. I once did a study of normalcy and found that in the United States, normal the normal male spends 20 minutes approximately every Saturday morning cleaning doggy doo out of his yard. So, guess what I did? I got a dog, and guess what I do every Saturday morning?
 
 [02:20:14] Art Bell:  
-You clean up dog.
+You clean up dog poop.
 
 [02:20:14] Caller 7 (Joe):  
-I go for the paper and I take the dog out, so the neighbors think I'm normal.
+I go for the paper and I take the dog out, so the neighbors think I'm normal. Okay, now, okay.
 
-[02:20:19] Art Bell:  
-Okay. Okay. That's great.
+[02:20:21] Art Bell:  
+That's great.
 
 [02:20:22] Caller 7 (Joe):  
 And they all think I'm normal.
@@ -1793,7 +1796,7 @@ You know, when I read Sitchin, I got that the Anunnaki were more reptilian becau
 That's right.
 
 [02:26:12] Caller 9:  
-Yeah, Enki was like a cobra, serpent, the Anunnaki were very emotional beings. They weren't non-emotional like these beings that he's talking about. So I think he is talking about the insect types. And so I thought I would put that in. And also, this is kind of a comforting thing. They're always talking about pole shifts, and everybody's really concerned about the cataclysm coming up. If there is a pole shift, maybe there won't be one because if there was going to be a pole shift, these beings are so intelligent they would surely know that. If they want to occupy the Earth, maybe we could just forget about the pole shift.
+Yeah, Enki was like a cobra, serpent and the snake, and the Anunnaki were very emotional beings. They weren't non-emotional like these beings that he's talking about. So I think he is talking about the insect types. And so I thought I would put that in. And also, this is kind of a comforting thing. They're always talking about pole shifts, and everybody's really concerned about the cataclysm coming up. If there is a pole shift, maybe there won't be one because if there was going to be a pole shift, these beings are so intelligent they would surely know that. If they want to occupy the Earth, maybe we could just forget about the pole shift.
 
 [02:26:43] Art Bell:  
 Well, yeah, well, yeah, exactly. In other words, if the Earth is going to be occupied, if in fact we're in the middle of an invasion right now, which is something to contemplate, something to think about. If we're in the middle of an invasion right now, then what is this whole pole shift stuff? All we know is a lot of us know that something is coming. Something is pending. That we can feel something pending. Now, it may not be a pole shift at all. It may not be a cataclysmic event with the environment, much as they seem quite likely right now. Maybe it's what Doctor Jacobs has been talking about. First-time caller line, you're on the air. Hello.
@@ -2114,10 +2117,10 @@ I'll just start at the beginning. It started. I started remembering this like ab
 Remembering?
 
 [02:39:44] Caller 13 (Lynn):  
-Remembering a potential abduction, but all the it was a series of events that happened to me when I was 18. I lived in Northern California. I was going to school actually in Chico, and I had my first sighting when I was 18.
+Remembering a potential abduction, but all the it was a series of events that happened to me when I was 18. I lived in Northern California. I was going to school actually in Chico, and I had my first sighting when I was 18. Now, this was in '76.
 
-[02:40:00] Art Bell:  
-This was in '76, right?
+[02:40:01] Art Bell:  
+Right.
 
 [02:40:02] Caller 13 (Lynn):  
 And I'm a little nervous, and it was you know your typical bright light that did the maneuvers that were impossible, and then just sped off.
@@ -2135,7 +2138,13 @@ Oh.
 Oh, two hours. You know, of missing time, and but right before that happened, we had We it looked like a floating city. That's all I can describe. It had little windows and it looked like little stairways above this field. We did a mile check, and you know it was late at night. So we thought, well, maybe it's the grain field, but it looked awfully strange. It had a strange blue glow to it, and then we went off on our trip. Now it was odd because you know it was a three-hour trip. Should have you know it took us six hours, so that was a little strange. But we didn't question it because we just you know don't and came back through. And sure enough, there was nothing there at that same. The nothing there.
 
 [02:41:12] Art Bell:  
-I wonder what most people do with missing time. Do they do that? In other words, you go, hey, where did that three hours go? And then you think about it for a while. But what can you do? So you just eventually sort of,
+I wonder what most people do with missing time. Do they do that? In other words, you go-
+
+[02:41:17] Caller 13 (Lynn):  
+You kind of go, you kind of-
+
+[02:41:17] Art Bell:  
+Hey, where did that three hours go? And then you think about it for a while. But what can you do? So you just eventually sort of,
 
 [02:41:24] Caller 13 (Lynn):  
 Yeah,
@@ -2210,10 +2219,10 @@ Pardon me.
 I was asking if this was Mrs. Hoagland.
 
 [02:43:53] Caller 13 (Lynn):  
-No, this is actually.
+No, this is actually-
 
-[02:43:54] Art Bell:  
-When you start talking about dots, you know.
+[02:43:53] Art Bell:  
+You know, when you start talking about dots, you know.
 
 [02:43:57] Caller 13 (Lynn):  
 Oh, dots. Well.

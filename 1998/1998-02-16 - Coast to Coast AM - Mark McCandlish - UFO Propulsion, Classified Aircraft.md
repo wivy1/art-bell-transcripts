@@ -821,7 +821,7 @@ Straight up and out. If you wanted to, yes.
 Good Lord, when do you think you might get around actually beginning construction of something like this?
 
 [01:24:26] Mark McCandlish:  
-Well, it could be sooner than you think. I've got a friend who's involved in, shall we say, some very, very big real estate deals, and he's in the process of putting together a multi million dollar deal for an and it looks as though I may actually be able to piggyback a research and development grant right off of that particular transaction.
+Well, it could be sooner than you think. I've got a friend who's involved in, shall we say, some very, very big real estate deals, and he's in the process of putting together a multi million dollar deal for an agency, and it looks as though I may actually be able to piggyback a research and development grant right off of that particular transaction.
 
 [01:24:55] Art Bell:  
 How much money and time do you need to do it?
@@ -1232,10 +1232,25 @@ Okay, that's fine.
 I thought Mark would enjoy this. A friend of mine is a pilot. He flies the Aurora, and I thought I'd tell you a few things about it that are fascinating. Number one, it goes about 26,000 miles an hour.
 
 [02:10:27] Mark McCandlish:  
+Mm-hmm.
+
+[02:10:27] Caller 5:  
+He can be-
+
+[02:10:27] Mark McCandlish:  
 About Mach 17, right?
 
 [02:10:28] Caller 5:  
-He can yeah, on the planet in less than 30 minutes. It takes off in less than 150 feet, goes straight up. You count to fifteen, and it's over 100,000 feet. They. He also asked me. I gave him some information. They've already had over twenty ground crew killed from touching the airplane when it came back before it was apparently grounded out. It's it runs on extremely high electrical energy, and when it takes off, it's practically silent. I haven't seen it, but a lot of my friends have told me about it.
+He can, yeah, he can be anywhere on the planet in less than 30 minutes.
+
+[02:10:32] Art Bell:  
+Wow.
+
+[02:10:32] Mark McCandlish:  
+Mm-hmm.
+
+[02:10:33] Caller 5:  
+It takes off in less than 150 feet, goes straight up. You count to fifteen, and it's over 100,000 feet. They. He also asked me. I gave him some information. They've already had over twenty ground crew killed from touching the airplane when it came back before it was apparently grounded out. It's it runs on extremely high electrical energy, and when it takes off, it's practically silent. I haven't seen it, but a lot of my friends have told me about it.
 
 [02:11:11] Mark McCandlish:  
 And actually, this doesn't sound like the Aurora. This actually sounds like some sort of an anti-gravity or electrostatic propulsion system.

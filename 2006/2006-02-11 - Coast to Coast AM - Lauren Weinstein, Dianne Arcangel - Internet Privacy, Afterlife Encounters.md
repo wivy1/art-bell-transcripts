@@ -1022,7 +1022,7 @@ It does happen.
 And can you imagine the reasons for that? In other words, that perhaps the person is unable to contact their loved one directly, or that person is not receptive enough for that to occur, or what do you imagine, Dianne?
 
 [01:12:09] Dianne Arcangel:  
-Now, there are a number of reasons, and one is, as you just said, maybe the person is not receptive. It could be that the person is in the throes of grief, simply too much to be open to something like that. It could be, let's say, saying that there is survival, that consciousness survives, that the personality survives. It could be that that personality believes it may be too much that his or her loved one here on earth is grieving too much. It would be overwhelming if the apparition came in, the personality came in.
+I'll tell you, there are a number of reasons, and one is, as you just said, maybe the person is not receptive. It could be that the person is in the throes of grief, simply too much to be open to something like that. It could be, let's say, saying that there is survival, that consciousness survives, that the personality survives. It could be that that personality believes it may be too much that his or her loved one here on earth is grieving too much. It would be overwhelming if the apparition came in, the personality came in.
 
 [01:12:44] Art Bell:  
 Boy, I'll tell you, Dianne. I can underscore that one for you. I've been in this grief process now a little bit over a month, and I've never felt anything like it in my whole life. It's actually, it's not just mental; it's physical. My God, physical things happen to you when you grieve really hard. I mean, your vision will blur. Weird things happen to you in this process. It of course, the mind has great control over the body. We all know that, and believe me, in a situation like that, kind of serious grieving, your mind or something imposes physical problems on you as a result of it losing weight, just all kinds of things.
@@ -2118,7 +2118,7 @@ Right. Study the two differences, and you will see that somewhere along the way 
 Yeah, there would seem to be. All right, give me. You know, we're running out of time. Give me your website again, please.
 
 [02:26:14] Dianne Arcangel:  
-`afterlife-encounters.com`, or else just plain `afterlifeencounters.com` with no dash.
+All right. `afterlife-encounters.com`, or else just plain `afterlifeencounters.com` with no dash.
 
 [02:26:25] Art Bell:  
 Good enough. Expect a great deal of mail.

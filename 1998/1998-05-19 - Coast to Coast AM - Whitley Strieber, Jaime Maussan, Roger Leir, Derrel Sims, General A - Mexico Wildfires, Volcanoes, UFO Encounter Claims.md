@@ -114,10 +114,19 @@ I mean, because that's-
 I don't think it's enough.
 
 [00:14:08] Whitley Strieber:  
-That's one person for every 2,000 fires. It looks like.
+That's one person for every 2,000 fires, it looks like.
+
+[00:14:08] Jaime Maussan:  
+I think we-
 
 [00:14:12] Art Bell:  
-All right, let me get in here for just one moment, Jaime. We hear about- First of all, our press, our American press, has almost not touched this story. They are just beginning to tell it a little bit. Some of our Weather Channel is telling a little bit about it, but for some reason, they are very much under-reporting this story. And then there is more. We understand
+All right.
+
+[00:14:12] Jaime Maussan:  
+Yeah, we-
+
+[00:14:13] Art Bell:  
+Let me get in here for just one moment, Jaime. We hear about- First of all, our press, our American press, has almost not touched this story. They are just beginning to tell it a little bit. Some of our Weather Channel is telling a little bit about it, but for some reason, they are very much under-reporting this story. And then there is more. We understand
 
 [00:14:35] Whitley Strieber:  
 Yes.
@@ -927,10 +936,7 @@ Apparently, it hit the hill,
 And it just blacked out, and it was over just that quick.
 
 [01:41:22] Art Bell:  
-It just blacked out.
-
-[01:41:24] Art Bell:  
-Doctor Leir, are you there?
+It just blacked out. Doctor Leir, are you there?
 
 [01:41:25] Roger Leir:  
 Yes, I am.
@@ -1124,7 +1130,7 @@ All right, Doctor Leir, Derrel, anything else we need to get in?
 [01:59:38] Derrel Sims:  
 Only the only other thing that I'd like to reiterate, if I've missed this at all, is when we first saw the object on that day, coming across the mountainscape. There, it looked like to me. After we begin to discuss this a bit, I said, you know, Roger, this to me, it doesn't look like meteorite because it's not functioning like one. It doesn't make any sense the way this is happening. I've seen plenty of meteorites. I lived in New Mexico and for years. I mean, it was very clear skies there, and I said, "It's." I said, for lack of a better illustration, I said it looks like something re-entering the atmosphere. How a fire would come around it if it were too hot, and I said that's what it looks like to me. And I was just I said either way, you know, it's going to cause a fire when it lands. There's no question about it. There's a lot of grass up there, so apparently this thing, according to the general and the other witnesses, landed in a rocky area where there was not a grass area, in other words, it was a control landing. Whatever it was,
 
-[02:00:48] Art Bell:  
+[02:00:48] General A:  
 That's right.
 
 [02:00:49] Roger Leir:  

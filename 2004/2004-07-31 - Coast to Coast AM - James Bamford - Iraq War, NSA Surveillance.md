@@ -1238,7 +1238,13 @@ The war itself.
 No, no, not at all. And what I'm saying is that the planners of the war originally planned this war for Israel. Israel rejected the idea, and these officials decided to go ahead on their own with this war.
 
 [01:54:14] Art Bell:  
-Well, that okay. That would mean that we would have our own motivations, and they surely have to go far beyond the fact that there were some hit people out on, you know, the president's family. It has to go beyond that, obviously. So, so where's it really going, James? The oil. I mean, let's talk about where you know what people talk. Is it oil?
+Well, that okay. That would mean that we would have our own motivations, and they surely have to go far beyond the fact that there were some hit people out on, you know, the president's family. It has to go beyond that, obviously.
+
+[01:54:28] James Bamford:  
+That's right, yeah.
+
+[01:54:29] Art Bell:  
+So, so where's it really going, James? The oil. I mean, let's talk about where you know what people talk. Is it oil?
 
 [01:54:36] James Bamford:  
 I'm not one of the people who feel that the war was for oil. I hadn't seen much real indication of that beforehand. The two major reasons was, like I said, in 1996, they had planned a similar overthrow of Saddam Hussein, and the reason was to help Israel make a nicer neighborhood, get rid of some of the.
@@ -1832,10 +1838,16 @@ Well, of course there is, and they record billions of things-literally billions 
 Well, that's the problem. I think you put your finger on the problem facing the National Security Agency in the war against terrorism. It performed its job a lot more efficiently when it was focused simply on the Soviet Union during the Cold War and trying to go after terrorists, it's a far more difficult job. You can't use a Cray one computer to try to decrypt some word code like that that somebody just makes up. So, if you intercept a phone call and it says something like "Uncle Harry's birthday's next week," I mean, what does that mean? And that's the problem NSA faces: is that some of these things nobody knows what they mean. They're sort of these handmade codes, and that was what the problem was prior to September 11th. On September 10th, NSA intercepted two messages. One of them was something like "the game begins tomorrow," and something else was similar to that. It intercepted those calls on September 10th, but it didn't even translate them until September 12th.
 
 [02:47:23] Art Bell:  
-And at that point, obviously, they would have great meaning and impact. But that's hindsight is 20/20, and but
+And at that point, obviously, they would have great meaning and impact. But that's hindsight is 20/20, and-
 
 [02:47:30] James Bamford:  
-Even then, you wouldn't have known that you know planes are going to hit the World Trade Center and the Pentagon.
+But even then, you wouldn't have known that, you know, planes are going to hit the World Trade Center-
+
+[02:47:33] Art Bell:  
+Right.
+
+[02:47:33] James Bamford:  
+And the Pentagon.
 
 [02:47:34] Art Bell:  
 Right, exactly right. Only after the fact does it go, oh gee. International line, you're on the air with James Bamford. Hello.

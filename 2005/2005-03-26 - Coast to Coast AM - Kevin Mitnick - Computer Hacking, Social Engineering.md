@@ -1310,7 +1310,7 @@ And be into the corporate network. So you could follow these steps through.
 Is there
 
 [01:37:08] Kevin Mitnick:  
-How dangerous it is.
+And see how dangerous it is.
 
 [01:37:10] Art Bell:  
 Is there any way to be safe?
@@ -1346,7 +1346,7 @@ Yeah and I've been doing this a short time because remember I had these restrict
 Oh, that's right. They wouldn't let you anywhere near a computer.
 
 [01:37:54] Kevin Mitnick:  
-Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the government played me up as such a threat you know that I could start a world war by whistling into a telephone that scared the you know the
+Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the government played me up as such a threat you know that I could start a world war by whistling into a telephone, that scared the, you know, the bejesus out of the court.
 
 [01:38:12] Art Bell:  
 I can almost hear what the prosecutor was saying. Judge, this man is so dangerous; he cannot be let near a seven-transistor radio, or the entire national defense could be at risk.
@@ -1628,22 +1628,22 @@ And how I used to do it was just simply call the zero operator, pretend I was th
 Yeah.
 
 [01:57:12] Kevin Mitnick:  
-Right? So he brought... He brings into class one day this, like, lock, you know, these old phone locks that you put in the number one.
+Right? So he brought... He brings into class one day this, like, lock, you know, these old phone locks that you put in the number one on dial phones.
 
 [01:57:18] Art Bell:  
-I remember, and you couldn't dial. Couldn't
+I remember, and you couldn't dial, right?
 
 [01:57:20] Kevin Mitnick:  
-Dial,
+Couldn't dial, right?
 
 [01:57:20] Art Bell:  
-Right?
+Yeah.
 
 [01:57:21] Kevin Mitnick:  
 So I go, and he was announcing it to the class like he's come up with the solution, so we can't call into SC and play games.
 
 [01:57:27] Art Bell:  
-And I know exactly what you clicked your way in.
+And I know exactly what - you clicked your way in, right?
 
 [01:57:30] Kevin Mitnick:  
 I clicked my way in, right? And I remember the teacher's face went as white as a ghost because you know it's it totally embarrassed him when I was able just to pulse out the number on the switch hook and make the same phone call anyway.

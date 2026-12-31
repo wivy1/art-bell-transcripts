@@ -465,10 +465,22 @@ Hi. How you doing?
 Okay, trying to keep up on events as they continue to occur. All right, so I've got a sort of an overarching question for you, Kevin, and that is this: We had Roswell, we had a number of things that have happened since, and I tried this out on Linda, and she gave me a different answer. But it seems to me that in the years since the '50s, the number of UFO reports has been trailing off. Now, I could be way off about that and wrong, but I mean we have a world that carries high-resolution cameras around on its hip or in its pocketbook now, and you would think that the number of pictures of UFOs, if they really are hovering around out there, would be drastically increasing, or perhaps the number of UFOs hanging around out there actually isn't what it was. What's your view?
 
 [00:48:06] Kevin D. Randle:  
-You know, Karl Pflock and I talked about this a number of years ago, and what we looked at was the number of robust cases, like that you got in the late 1940s, 1950s, into the '60s, up to about 1973 when they had the big occupant sighting wave in November of 1973, and then it trails off from that point just as you say, and it's just not the same kind of robust sightings. You still get the lights in the sky, you still get some of that stuff, but you just don't get the numbers. And we wondered if it wouldn't be like a college expedition into an area where you found something interesting, an archaeological find. You've gone in there. You've gathered all your data, and now you're back home analyzing it, preparing for your next expedition. And we wondered if it wasn't something like that. The problem I have with the availability of cameras is it is so easy in today's world to fake a good UFO video, and it's very difficult to tell whether it's faked or not. And that's the problem I have with the UFO videos today. There's so many of them. I had a friend Russ Estes who made a number of years ago made a UFO tape, a UFO sighting, a digital sighting, and he made the UFO look really, really hokey because he didn't want to find it on the internet at some point.
+You know, Karl Pflock and I talked about this a number of years ago, and what we looked at was the number of robust cases-
+
+[00:48:13] Art Bell:  
+Mm.
+
+[00:48:13] Kevin D. Randle:  
+Like that you got in the late 1940s, 1950s, into the '60s, up to about 1973 when they had the big occupant sighting wave in November of 1973, and then it trails off from that point just as you say, and it's just not the same kind of robust sightings. You still get the lights in the sky, you still get some of that stuff, but you just don't get the numbers. And we wondered if it wouldn't be like a college expedition into an area where you found something interesting, an archaeological find. You've gone in there. You've gathered all your data, and now you're back home analyzing it, preparing for your next expedition. And we wondered if it wasn't something like that. The problem I have with the availability of cameras is it is so easy in today's world to fake a good UFO video, and it's very difficult to tell whether it's faked or not. And that's the problem I have with the UFO videos today. There's so many of them. I had a friend Russ Estes who made a number of years ago made a UFO tape, a UFO sighting, a digital sighting, and he made the UFO look really, really hokey because he didn't want to find it on the internet at some point.
 
 [00:49:32] Art Bell:  
-You're telling. Wait a minute. Wait a minute. You're telling me. Wait a minute. Hold it. You're telling me he faked-
+You're telling- Wait a minute. Wait a minute. You're telling me-
+
+[00:49:34] Kevin D. Randle:  
+But-
+
+[00:49:34] Art Bell:  
+Wait a minute. Hold it. You're telling me he faked-
 
 [00:49:37] Kevin D. Randle:  
 Well, but he did it. He did it on purpose to demonstrate how simple it was to fake a really good one. And he made the UFO hokey, so you could tell it was fake. But he, you know, he showed it coming across the sky. He made the comments that you would make. Oh my God, what can that be? And that sort of thing. But he made it in such a way that it was clear that it was faked. The point being simply that in today's environment, with the computer equipment that's available to practically everybody, that you know, a 10-year-old kid could make a very convincing UFO video. The other thing that I noticed in my research, was that about 99% of the UFO pictures were taken by teenage boys, and 99% of those are faked. And we have seen a lot of the great pictures from the '50s and '60s. The people who took them have come out and said, "Yeah, I faked that." The one exception is the Lubbock lights from 1952 or 1951, taken by Carl Hart Jr. I was on it, part of the Roswell investigation in Lubbock in 1995, and I picked up the phone book and looked up Carl Hart just on a lark, and he had a phone number, so I called him to see what he had to say. And he said, I mean, here's a guy who is now in his sixties? If he was going to admit that he had faked it, now was the time to do it. But he said, "I still don't know what I photographed." You know, I don't. He wasn't sure it was alien. He wasn't sure it was extraterrestrial. He was just puzzled about what he had photographed. He didn't know what it was, but he did not fake it. So there's the exception to the rule. He was 19 when he made the photographs, and you know, like I said, I talked to him in the mid 1990s. So he was a much older gentleman, and a lot of the people, the teenagers, the young men who faked the UFO photographs, would come forward and said, "Yeah, I faked those."
@@ -901,7 +913,7 @@ Okay, but you're not telling me anything new. I was aware of what they've got an
 Oh, yeah, I did. I did not believe those graphs really coincided with each other. The question is: Does he believe this oblate spheroid possibility, or is it nothing but misconjecture and disinformation?
 
 [01:35:40] Art Bell:  
-Okay. In other words, Kevin, do you think there is really something there, or do you think they're just you know?
+Okay. In other words, Kevin, do you think there is really something there, or do you think they're just, you know, guess-
 
 [01:35:49] Kevin D. Randle:  
 I think there's something there, and I think it's interesting that the one of the conclusions being drawn is that it's an artificial construct, and that's an exciting possibility. Can it be something natural that we haven't observed in other parts of the galaxy? Absolutely, but I think the most exciting prospect is that it's something artificial. I think that's an exciting possibility, and you know I'm looking forward to them determining exactly what they're seeing there, and if it is suggestive of an alien intelligence.

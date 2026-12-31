@@ -314,7 +314,7 @@ Okay. He's he was up in a field. Okay. Taking care of this guy who was making ad
 Making adobe bricks. Okay.
 
 [00:15:32] Caller 2 (Amelia):  
-Okay. And we were in this field. We came up, and the field was empty. So we were coming back from the field, and this bright light came up. Okay. And that was it. I couldn't. Okay, after that, the only thing I remember is the guy who was making the double feels. I mean, the tow truck came up and brought me back home.
+Okay. And we were in this field. We came up, and the field was empty. So we were coming back from the field, and this bright light came up. Okay. And that was it. I couldn't. Okay, after that, the only thing I remember is the guy who was making the adobe field, I mean, the adobe bricks, came up and brought me back home.
 
 [00:15:56] Art Bell:  
 And took you home?
@@ -1691,7 +1691,13 @@ But they exist. These witnesses exist. Believe me, I run into people all the tim
 But they're all isolated. They're kind of individualized, and they don't have a venue. And why should they mess up their life when probably it won't do any good?
 
 [02:48:34] Caller 3 (Rick):  
-Just one more question. In the people you've talked to, are there any UFO ET related events that you've been told about that have happened in recent times? You alone all the stuff that's happened in you know Roswell and all that like that's happened in the last few years.
+Just one more question. In the people you've talked to, are there any UFO ET related events that you've been told about that have happened in recent times? You know, let alone-
+
+[02:48:46] Stephen Bassett:  
+You mean-
+
+[02:48:46] Caller 3 (Rick):  
+All the stuff that's happened in, you know, Roswell and all that, like that's happened in the last few years that are-
 
 [02:48:49] Art Bell:  
 Contemporary evidence, in other words.
@@ -2237,13 +2243,25 @@ Yeah, you know, you touched on a very important thing. The conspiratorial view o
 And the cost of an open one, a completely open one, could be high too. It's like if everybody was suddenly forced to tell the absolute truth, we'd have bodies littering the streets.
 
 [03:19:25] Stephen Bassett:  
-Yeah, but you see, Art, that's a tautology, because one of the reasons that sudden truth would be damaging is because we're 50 years alive.
+Yeah, but you see, Art, that's a tautology, because one of the reasons that sudden truth would be damaging is because we're 50 years of lies.
 
 [03:19:31] Art Bell:  
-You got it. That's but what I'm saying is, a sudden absolute truth might be also difficult.
+You got it. That's but what I'm saying is, a sudden absolute truth-
+
+[03:19:36] Stephen Bassett:  
+Yeah, de-
+
+[03:19:36] Art Bell:  
+Might be also difficult.
 
 [03:19:37] Stephen Bassett:  
-Decompression. Well, but let's face it ain't sudden. I mean, we've been nipping at this thing for so long, and it's been pretty gradual by and large. It just seems to be accelerating now. Remember, ET still the number one most popular movie in the world.
+Decompression. Not- Well, but-
+
+[03:19:39] Art Bell:  
+Yeah, yeah.
+
+[03:19:39] Stephen Bassett:  
+Let's face it ain't sudden. I mean, we've been nipping at this thing for so long, and it's been pretty gradual by and large. It just seems to be accelerating now. Remember, ET still the number one most popular movie in the world.
 
 [03:19:52] Art Bell:  
 East of the Rockies. You're on the air with Stephen and Art. Hi.

@@ -236,13 +236,25 @@ This is a good story about this quail.
 Yeah.
 
 [00:16:05] Amarillo Slim:  
-So anyway, that night where we went up, we had adjoining suites, and about 2 o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for 30 days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there, farmer, and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I loped down at the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here." Now the light really come on.
+So anyway, that night where we went up, we had adjoining suites, and about 2 o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for 30 days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there, farmer, and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I loped down at the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here."
+
+[00:17:36] Art Bell:  
+Now I see.
+
+[00:17:37] Amarillo Slim:  
+The light-
+
+[00:17:38] Art Bell:  
+Oh, yeah.
+
+[00:17:39] Amarillo Slim:  
+The light really come on.
 
 [00:17:41] Art Bell:  
 So apparently, you can eat a quail every other day.
 
-[00:17:45] Amarillo Slim:  
-Oh, I'd let one of them eat it for about three days, and then go to a dark movie or something, and come out. He'd eat them for three or four days.
+[00:17:44] Amarillo Slim:  
+Oh, no, I'd let one of them eat it for about three days, and then go to a dark movie or something, and come out. He'd eat them for three or four days.
 
 [00:17:53] Art Bell:  
 Now see, that's pretty close to a swindle.
@@ -1163,7 +1175,7 @@ That was enough. That's like taking a match and throwing it on gasoline. What wa
 Oh, it was pretty widespread.
 
 [01:19:14] Art Bell:  
-Yeah,
+Yeah, I bet.
 
 [01:19:14] Bob Lazar:  
 It went all over the place. You know, I had seen because they interrupt. Well, I don't know if they interrupted it, but it was in the middle of the 5 o'clock news.
@@ -2077,11 +2089,23 @@ And so, to take the John Lear test, you've got to take what he says as gospel, i
 [02:13:01] Bob Lazar:  
 Well, yeah, I come up with the same answer without that, but I mean, I truly hope everything John Lear believes isn't true. But
 
-[02:13:10] Art Bell:  
-Me too. Oh, me too.
+[02:13:12] Art Bell:  
+Me too.
 
 [02:13:13] Bob Lazar:  
-Believe me, I have been proven wrong before about many other things. So who knows?
+Yeah.
+
+[02:13:13] Art Bell:  
+Oh, me too.
+
+[02:13:14] Bob Lazar:  
+You know.
+
+[02:13:15] Art Bell:  
+Believe me.
+
+[02:13:15] Bob Lazar:  
+But I have been proven wrong before about many other things. So who knows?
 
 [02:13:17] Art Bell:  
 All right, you ready?

@@ -1402,7 +1402,13 @@ Yes, it started out as a dream.
 Oh.
 
 [01:25:34] Caller 6 (Katie):  
-And I woke up, and I sat up, and I was like, "Oh goodness!" And I felt something on my feet, and I was like, "I happened to look down there, and it was actually really there, grabbing my feet, and I felt it trying to pull me, and I started kicking." And I was just like, "Leave in the name of Jesus! Leave in the name of Jesus!" Because that's what my mama told me to always do if I ever encountered anything.
+And I woke up, and I sat up, and I was like, "Oh goodness!" And I felt something on my feet, and I was like, "I happened to look down there, and it was actually really there, grabbing my feet, and I felt it trying to pull me, and I started kicking." And I was just like, "Leave in the name of Jesus! Leave in the name of Jesus!" Because that's what my mama told me to always do if I ever -
+
+[01:25:56] Art Bell:  
+Sure.
+
+[01:25:56] Caller 6 (Katie):  
+Encountered anything.
 
 [01:25:57] Art Bell:  
 Sure.
@@ -1414,7 +1420,7 @@ It left. I was like, "Ooh, Jesus,
 Okay, when -
 
 [01:26:02] Caller 6 (Katie):  
-Help me."
+Gots to help me."
 
 [01:26:02] Art Bell:  
 Yes, when you looked down and you say you saw it, what did you see? Hands, or I mean, a whole what?

@@ -610,7 +610,13 @@ There's a very simple answer to that.
 Oh.
 
 [01:02:15] Michael Drosnin:  
-And I can't tell you it is the reason because I don't know who did it or even why. I'm assuming a benevolent reason to help us, reaching across time to help us. But I can give you the logical answer. What good would it have done, desert nomads and sheepherders, 3,000 years ago, to be told that now we might face the ultimate horror, a nuclear world war? They wouldn't have understood the meaning of the concept, nor could they have done anything about it.
+And I can't tell you it is the reason because I don't know who did it or even why. I'm assuming a benevolent reason to help us, reaching across time to help us.
+
+[01:02:28] Art Bell:  
+Mm-hmm.
+
+[01:02:28] Michael Drosnin:  
+But I can give you the logical answer. What good would it have done, desert nomads and sheepherders, 3,000 years ago, to be told that now we might face the ultimate horror, a nuclear world war? They wouldn't have understood the meaning of the concept, nor could they have done anything about it.
 
 [01:02:56] Art Bell:  
 That's true.
@@ -884,7 +890,13 @@ They decided that they did not want to find the truth about themselves. The CIA,
 So, do you name these people?
 
 [01:36:06] Michael Drosnin:  
-I could, but I won't, because my arrangement, in the end, when I did track down the burglars, was very simple. I told them I was going to write a book. It was either going to be a book about the break-in and about them, or it was going to be a book about Howard Hughes. But if it was going to be a book about Howard, then I needed those secret papers.
+I could, but I won't.
+
+[01:36:07] Art Bell:  
+All right. All right.
+
+[01:36:08] Michael Drosnin:  
+Because my arrangement, in the end, when I did track down the burglars, was very simple. I told them I was going to write a book. It was either going to be a book about the break-in and about them, or it was going to be a book about Howard Hughes. But if it was going to be a book about Howard, then I needed those secret papers.
 
 [01:36:35] Art Bell:  
 Right. Here's something I don't get, though, Michael. These giant powers that we just talked about-the presidency, the CIA, all the rest of them. How could they be comfortable not reaching out and touching those burglars? Because they could not know the intent of the burglars with regard to the information they held. So, how could they simply dismiss the investigation and rely on the good intentions of the burglars, who now had information that could ruin their lives?
@@ -932,7 +944,7 @@ Oh no, the opposite. Do you understand? They would- They had committed a crime. 
 Very much so.
 
 [01:38:59] Michael Drosnin:  
-They, however, did not instantly agree to do what I wanted, which was to give me the papers so that I could write a book about Howard. That took another six months after I found them.
+They, however, did not instantly agree to do what I wanted, which was to write - to give me the papers so that I could write a book about Howard. That took another six months after I found them.
 
 [01:39:14] Art Bell:  
 Meetings, I imagine, meetings with them, telephone calls.
@@ -1619,7 +1631,13 @@ Yes, but in a different way. In the beginning, he was pursuing his dreams, his p
 So sad.
 
 [02:14:58] Michael Drosnin:  
-He was. First he lived the American dream, and then the nightmare, and always with the same intensity, always driven. When he was young and heroic, when he was old, and you'd have to say, what would you call him? The troll under the bridge. Okay, he remained as driven, and as determined, and as visionary in his own way. It's just that his visions changed. Let us put it this way: when he decided to bribe presidents of United States to stop the nuclear tests in his backyard, he understood the real danger of nuclear testing underground. When everyone else stopped worrying about it because the mushroom clouds had disappeared, and Howard understood, wait, it's going to contaminate the groundwater. It's nuclear rays. Well, we can't stop them. They're going to spread. This is dangerous. I don't care what the government says.
+He was. First he lived the American dream, and then the nightmare, and always with the same intensity, always driven. When he was young and heroic, when he was old, and you'd have to say, what would you call him? The troll under the bridge. Okay, he remained as driven, and as determined, and as visionary in his own way. It's just that his visions changed. Let us put it this way: when he decided to bribe presidents of United States to stop the nuclear tests in his backyard, he understood the real danger of nuclear testing underground. When everyone else stopped worrying about it because the mushroom clouds had disappeared.
+
+[02:16:07] Art Bell:  
+Yeah.
+
+[02:16:08] Michael Drosnin:  
+And Howard understood, wait, it's going to contaminate the groundwater. It's nuclear rays. Well, we can't stop them. They're going to spread. This is dangerous. I don't care what the government says.
 
 [02:16:27] Art Bell:  
 I wonder how bad it got.

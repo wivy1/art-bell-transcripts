@@ -511,7 +511,7 @@ Yeah, and I was just kind of I don't know I'm just not really I don't know if ou
 Well, okay, thank you very much. What you said makes some sense, a lot of sense, actually. But what is particularly intriguing here is that we're dealing with a woman in her fifties who suddenly developed the cravings of a teenage boy. Boy, I mean, you could not find a bigger difference to talk about. To point out the prospect of this possibility being true. So, what does this mean if true? Could it just have been some sort of hallucination or a subliminal Suggestion made to her psychologically. Sure, it could have been, or there could be really something to it. They apparently thought there was. West of the Rockies, you're on the air. Hi.
 
 [00:39:11] Caller 7 (Marcus):  
-Good morning or evening, Art. This is Marcus in Portland. You're a pistol back in Bayan.
+Good morning or evening, Art. This is Marcus in Portland, your pistol-packing pagan.
 
 [00:39:15] Art Bell:  
 Yes, sir.
@@ -523,7 +523,13 @@ How are you doing?
 Fine.
 
 [00:39:17] Caller 7 (Marcus):  
-Good. Comment really quickly about last night's show. I found Richard Hoagland so good it was painful to listen to. I could only take it in small doses. Concerning your reservation, though, about a moral inability to jump the hurdle and go to the conclusion that the government or people in the government be capable of murder. If we have a federal government, which presidential administration after administration has, as Joyce Riley indicated, been willing to sacrifice the lives and welfare of 600,000 Gulf War veterans.
+Good. Comment really quickly about last night's show.
+
+[00:39:21] Art Bell:  
+Yes, sir.
+
+[00:39:21] Caller 7 (Marcus):  
+I found Richard Hoagland so good it was painful to listen to. I could only take it in small doses. Concerning your reservation, though, about a moral inability to jump the hurdle and go to the conclusion that the government or people in the government be capable of murder. If we have a federal government, which presidential administration after administration has, as Joyce Riley indicated, been willing to sacrifice the lives and welfare of 600,000 Gulf War veterans.
 
 [00:39:51] Art Bell:  
 Well, stop for a second. Let's talk about. I mean, they apologized today. Our president did for Tuskegee.

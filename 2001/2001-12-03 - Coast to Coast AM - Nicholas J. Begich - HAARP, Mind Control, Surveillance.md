@@ -338,13 +338,25 @@ And so do we. And I think maybe we. I'm hoping. What I'm hoping this is all abou
 Oh God, we should be doing the windmill thing and solar panels and all the rest of it. We should have been doing it for a long time. Absolutely,
 
 [00:27:02] Caller 7 (Gary):  
-That would be true security. Back to IT, though. I must say, I was a bit disappointed. I was kind of what I expected, but I mean, it didn't even have a hydrogen power source. No, it didn't even, you know, it.
+That would be true security. Back to IT, though. I must say, I was a bit disappointed. I was- it was kind of what I expected, but I mean, it didn't even have a hydrogen power source.
+
+[00:27:11] Art Bell:  
+No.
+
+[00:27:12] Caller 7 (Gary):  
+It didn't even, you know, it di-
 
 [00:27:13] Art Bell:  
 Yeah, I'm with you. I'm kind of disappointed. I'm not exactly surprised because I thought it was going to be just a little twist on the iBOT thing, which is what it is.
 
 [00:27:21] Caller 7 (Gary):  
-Yeah, but I'd rather, you know, for that kind of money, 3,000 bucks. And I've heard the initial one's going to be 8,000 to the industries, and they're hoping to get it to 3,000. Right. Doesn't even have tungsten mags on it, for God's sake. I'd rather have a motorcycle for 3,000 bucks. You know.
+Yeah, but I'd rather, you know, for that kind of money, 3,000 bucks. And I've heard the initial one's going to be 8,000 to the industries, and they're hoping to get it to 3,000.
+
+[00:27:29] Art Bell:  
+Right.
+
+[00:27:29] Caller 7 (Gary):  
+Doesn't even have tungsten mags on it, for God's sake. I'd rather have a motorcycle for 3,000 bucks. You know.
 
 [00:27:34] Art Bell:  
 Yeah, I don't know that it justifies the hype that came before it.
@@ -1053,10 +1065,10 @@ Yeah, I think that's correct because one of the things when you look at, for ins
 That's right.
 
 [01:21:22] Nicholas J. Begich:  
-A lot of strange things can happen with power grids and sensitive electronics. But the idea of being able to deliberately do this and then perhaps having not just effects on machines but also effects on human beings. In fact, there was a Chinese report that came out some months ago that was released by the Central Intelligence Agency before all of this nonsense arose with just the whole approach to terrorism. When they were still releasing data, one of the things that came out was a Chinese sort of initiative in new technologies along these same lines. Some targeting just hardware, some human beings that, or the modern software, and then some combination of each. And energy weapons really are the essence of not just surveillance technology, but deliberate replacements for ordnance with a specific idea in mind. And one of those comes out, you know, again in earlier press reports on these kinds of issues. One of the things that came up with the whole development of what are called non-lethal technologies shows up with a quote. This is from a paper called "Nonlethal Technology and Air Power: A Winning Combination for Strategic Paralysis" by Air Chronicles, written in, I guess, was '97. And what it says is, if we use nonlethal technology to achieve paralysis, eliminate unintentional killing, and erase signs of visible destruction, then perhaps in some situations we can rid the news of sensationalism without a riveting story to tell the media. Media will may be silenced. Unquote. That's pretty disturbing when you think of the motivation behind some of this. Huh?
+A lot of strange things can happen with power grids and sensitive electronics. But the idea of being able to deliberately do this and then perhaps having not just effects on machines but also effects on human beings. In fact, there was a Chinese report that came out some months ago that was released by the Central Intelligence Agency before all of this nonsense arose with just the whole approach to terrorism. When they were still releasing data, one of the things that came out was a Chinese sort of initiative in new technologies along these same lines. Some targeting just hardware, some human beings that, or the modern software, and then some combination of each. And energy weapons really are the essence of not just surveillance technology, but deliberate replacements for ordnance with a specific idea in mind. And one of those comes out, you know, again in earlier press reports on these kinds of issues. One of the things that came up with the whole development of what are called non-lethal technologies shows up with a quote. This is from a paper called "Nonlethal Technology and Air Power: A Winning Combination for Strategic Paralysis" by Air Chronicles, written in, I guess, was '97. And what it says is, if we use nonlethal technology to achieve paralysis, eliminate unintentional killing, and erase signs of visible destruction, then perhaps in some situations we can rid the news of sensationalism without a riveting story to tell the media. Media will may be silenced. Unquote. That's pretty disturbing when you think of the motivation behind some of this stuff.
 
 [01:23:01] Art Bell:  
-That's yeah, that's disturbing. All right.
+That's- yeah, that's disturbing all right.
 
 [01:23:04] Nicholas J. Begich:  
 I mean, just the whole idea of creating sort of neat killing events that don't create the clutter of destruction. I mean, that's basically what it's saying. This idea that we can somehow kill politely, I suppose, is what's denoted there. That and that disturbs me. I think more than anything. I mean, when we wrote Earth Rising: The Revolution, it was written as a warning for exactly the circumstances we find ourselves in today. The idea that fear and panic has gripped the country, gripped the globe in a way where people are running to what they think is safety. When in fact, if we give up all of these things, if we sort of set them aside and accept this sort of big brother mentality, then maybe these guys really did win.
@@ -1086,7 +1098,7 @@ And fear masks it as well. Both of those cause you to make completely irrational
 Right. And this is again why I think writers and researchers who have taken these subjects on have tried to take them on in an environment of calm rather than an environment of uncertainty. And that's, you know, when you look at the rush through legislation, you know, one of the big things was this anti-terrorism bill, which I guess they renamed the Patriot bill, and you know the thing about it is, you know, there was a big call for sunset provisions so that it would be relooked at in 2004, I believe, or 2005. The problem was, even with the sunset provisions in the bill, there were a number of sections excluded from those sunset provisions. You know, those excluded sections are important for maintaining at least the level of civil liberties we once enjoyed in the.
 
 [01:25:58] Art Bell:  
-Okay, what remember to stay good and close to the phone for me. What specifically in that bill do you feel like we ought to be most concerned about?
+Well, okay, what- remember to stay good and close to the phone for me. What specifically in that bill do you feel like we ought to be most concerned about?
 
 [01:26:06] Nicholas J. Begich:  
 The authority to share grand jury information. This is information before there's an indictment, before there's a sense of guilt. The procedures for disclosure of information are not sunsetted under this provision. The employment of translators, that's understandable. Designation of judges and new courts. The idea and scope of subpoenas for records of electronic communications aren't sunsetted in this. Some clarifications as to scope are really unclear. The authority for delaying notice of the execution of a warrant is not sunsetted under this provision, and now the delays can be as long as 90 days. Modification of authorities relating to the use of pen registers and traps and trace devices. This is using new technologies for electronic communications. The idea of single jurisdiction search warrants for terrorism, that's probably understandable. Trade sanctions. That's probably understandable. But the assistance to law enforcement agencies is ill-defined, and probably the biggest, most glaring is any ongoing investigation. But that's not well-defined. So does that mean every group that we tag or name in the course of the next four years that we say are now open to investigation, they're not going to sunset it under this provision, which could be every single organization under the sun that might be slightly
@@ -1319,10 +1331,10 @@ Not yet.
 Okay, so it's Earth Rising. Earth Rising is available now in bookstores and `Amazon.com` and so forth. Right?
 
 [01:51:48] Nicholas J. Begich:  
-Absolutely. In fact, that particular title, every single subject we've covered tonight, was covered in that two years ago, and all of these subjects now are certainly making the mainstream. And have all right.
+Absolutely. In fact, that particular title, every single subject we've covered tonight, was covered in that two years ago, and all of these subjects now are certainly making the mainstream, and have-
 
 [01:51:59] Art Bell:  
-Well, we'll say more about that in a moment. Willing to take some calls?
+All right. Well, we'll say more about that in a moment. Willing to take some calls?
 
 [01:52:03] Nicholas J. Begich:  
 Absolutely.
@@ -1472,7 +1484,7 @@ Right? All of these EM fields as they interact with human beings, along with all
 Remarkable. You're right about the power failure. East of the Rockies, you're on the air with Dr. Nick Begich. Hello.
 
 [02:05:33] Caller 15:  
-Good evening, Mr. Dr. Begich.
+Good evening, Art, Mr.- or Dr. Begich.
 
 [02:05:36] Art Bell:  
 Yes, sir.
@@ -1493,13 +1505,25 @@ Ionosphere.
 Okay. Yeah. Well, off the ionosphere. We're looking at a bounce as it came back off that. Basically, it was affected at what a thousand times more.
 
 [02:06:14] Nicholas J. Begich:  
-What it was is striking the upper limits of the ionosphere and lower limits of the magnetosphere. Stanford research showed that you could actually create a VLF signal amplification by about a thousand times tapping.
+What it was is striking the upper limits of the ionosphere and lower limits of the magnetosphere. Stanford
+
+[02:06:20] Caller 15:  
+Okay.
+
+[02:06:20] Nicholas J. Begich:  
+Research showed that you could actually create a VLF signal amplification by about a thousand times tapping.
 
 [02:06:26] Caller 15:  
 Okay, so you're looking at a trillion watts.
 
 [02:06:29] Nicholas J. Begich:  
-Huge potential, absolutely. And here's the other consideration, and that goes along with the sort of the way in which HAARP is intended to be used, is by sending energy through the magnetic lines of force as wave guides. Going normally. That energy is going from the South Pole to the North Pole, but as wave guides, this energy can sort of corkscrew its way around those magnetic lines of force, working their way to the South Pole, creating the over the horizon effects and certain applications for missile shields. Particularly, that was what was envisioned.
+Huge potential, absolutely.
+
+[02:06:31] Art Bell:  
+Yeah.
+
+[02:06:32] Nicholas J. Begich:  
+And here's the other consideration, and that goes along with the sort of the way in which HAARP is intended to be used, is by sending energy through the magnetic lines of force as wave guides. Going normally. That energy is going from the South Pole to the North Pole, but as wave guides, this energy can sort of corkscrew its way around those magnetic lines of force, working their way to the South Pole, creating the over the horizon effects and certain applications for missile shields. Particularly, that was what was envisioned.
 
 [02:07:04] Caller 15:  
 Okay, when you're talking at that type of wattage, what are we talking about when it comes back off of the ionosphere back towards Earth?

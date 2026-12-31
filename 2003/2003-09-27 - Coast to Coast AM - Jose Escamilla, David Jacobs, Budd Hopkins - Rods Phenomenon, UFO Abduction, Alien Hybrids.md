@@ -247,11 +247,17 @@ This song is English, French, and African. It's pretty unusual stuff, and obviou
 [00:23:45] Art Bell:  
 You know, there is so much odd stuff going on in our world that I feel a tremendous responsibility to report to you, and I think that's how the whole show began, the whole program began. the things that the regular networks will not report to you. They just won't talk about it. And if they do, as Jose has suggested, they'll leave the meat out or whatever. It's rare enough they get to report on them at all, and then when they do, why they leave out perhaps the most important parts. And so that's what this is all about. We explore areas of the paranormal. However, when something comes along that legitimately challenges something we have been, you know, presented and perhaps believed to be true. Certainly, it seemed that way with regard to rods. It looked like another species of life coexisting with us. That's not a trivial matter. So I had Jose on a lot of times to talk about it and to coexist with some other form of life and to barely know about it except for the turn of a lens or something, but if then there's something wrong with it, there's a responsibility on our part. I feel to discuss that as well. That's why Jose is here. Jose, welcome back again. I just want to hit it one more time, and maybe you can explain it to me.
 
-[00:25:05] Jose Escamilla:  
-If they,
+[00:25:03] Jose Escamilla:  
+Well, it's very, you know-
+
+[00:25:04] Art Bell:  
+No, no, well, let me
+
+[00:25:06] Jose Escamilla:  
+Okay, go ahead.
 
 [00:25:06] Art Bell:  
-You know, let me get it out. And that is that while I understand they're different shutter speeds, what I do not, what I cannot grasp, is the fact that these are rods. In other words, as unlikely a shape as rods are likely to have, they are very individualistic and pretty wild. But God, Jose, these are not blurred insects. These are well, I guess they are blurred insects. They're blurred insects. But I mean, they're also rods in right down to the most minute detail. That's pretty hard to get past.
+Get it out. And that is that while I understand they're different shutter speeds, what I do not, what I cannot grasp, is the fact that these are rods. In other words, as unlikely a shape as rods are likely to have, they are very individualistic and pretty wild. But God, Jose, these are not blurred insects. These are well, I guess they are blurred insects. They're blurred insects. But I mean, they're also rods in right down to the most minute detail. That's pretty hard to get past.
 
 [00:25:44] Jose Escamilla:  
 Yeah, but you know, I've got footage of from you know NASA shuttle footage of rods in space. Unless there's insects up there, unless NASA's cameras are capturing.
@@ -1919,10 +1925,10 @@ That's... that's-
 And we look, we look for what the saints in the past have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
 
 [02:47:35] Art Bell:  
-So in the end, though, it's just
+Mm. So in the end, though, it's just
 
 [02:47:36] Caller 2 (Mary):  
-I've read Budd Hopkins and David Jacobs' works,
+Well, I've read Budd Hopkins and David Jacobs' works,
 
 [02:47:39] Art Bell:  
 And so you've just got to keep the faith, is what you've got to do through all of this, is what you conclude, right?

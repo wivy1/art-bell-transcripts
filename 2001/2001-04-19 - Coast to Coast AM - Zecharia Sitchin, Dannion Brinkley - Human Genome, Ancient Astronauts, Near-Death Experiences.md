@@ -140,7 +140,13 @@ Now, if the difference between us and chimpanzees is caused by bacteria, then yo
 Well, some would say, perhaps, Zecharia, that those bacteria were directed by the hand of God.
 
 [00:12:54] Zecharia Sitchin:  
-Okay, okay. So now we get to what I really want to- I don't know if it's shocking or not, but here it is. On April 8, which is, what, about 11 days ago, the New York Times carried an article on its front page, headlined "Evolutionists Battle New Theory on Creation." And the article said that the so-called creationists, who, you know, disagree with pure evolution, are up to some new tricks. First of all, they are not those Bible Belt guys, because they are all scientists. And what they say is, well, yes, there was evolution, but at some point, somebody interfered, and this whoever, the intelligent designer, right?
+Okay, okay. So now we get to what I really want to- I don't know if it's shocking or not, but here it is. On April 8, which is, what, about 11 days ago, the New York Times carried an article on its front page, headlined "Evolutionists Battle New Theory on Creation." And the article said that the so-called creationists, who, you know, disagree with pure evolution, are up to some new tricks. First of all, they are not those Bible Belt guys, because they are all scientists. And what they say is, well, yes, there was evolution, but at some point, somebody interfered, and this whoever, the intelligent designer.
+
+[00:14:02] Art Bell:  
+The intelligent designer.
+
+[00:14:04] Zecharia Sitchin:  
+Right.
 
 [00:14:04] Art Bell:  
 Uh huh.
@@ -2051,7 +2057,19 @@ To communicate with the other side.
 Yeah, it'll do it. It was in the vision. It'll do it.
 
 [02:12:53] Art Bell:  
-Do you- the toughest things with visions, with remote viewing, with prophecy of the Scallion kind, with all of them, it's timelines. That's the toughest part of it. Not that it's going to happen, but when will it happen? Seems to be the toughest of all.
+Do you- the toughest things with visions, with remote viewing, with prophecy of the Scallion kind, with Ed Dame-
+
+[02:13:02] Dannion Brinkley:  
+Yeah.
+
+[02:13:03] Art Bell:  
+All of them, it's timelines. That's the toughest part of it. Not that it's going to happen, but when will it happen?
+
+[02:13:10] Dannion Brinkley:  
+Yeah.
+
+[02:13:10] Art Bell:  
+Seems to be the toughest of all.
 
 [02:13:12] Dannion Brinkley:  
 Well, because we have so much free will and we have movement and we are really powerful. We collectively as a consciousness, you know. But the spiritual beings that we all are down here, we have power. We can affect things and change and shift things. But you know, mine is watching. It's been pretty tight, Art. You know, I missed them, but it was only my ability to interpret it in 1975 because it only happened once.
@@ -3271,8 +3289,8 @@ It comes from Canada, and they want to know in Canada. You know, there's a terri
 [03:03:50] Dannion Brinkley:  
 We had better be very careful about Quebec. I believe that Canada will hold together, but there is an opportunity in the next two years. You know, it was only one vote that kept Quebec from seceding.
 
-[03:04:02] Art Bell:  
-That's what I said. It's going to be by the skin of its teeth.
+[03:04:01] Art Bell:  
+Yep. It's going to be- That's what I said. It's going to be by the skin of its teeth.
 
 [03:04:04] Dannion Brinkley:  
 But what we better pay attention to is Canada is the true melting pot of the Northern Hemisphere, and these divisions are very, very possible to come into existence. But I believe because Canada is the melting pot and it's showing its growth from the Chinese influx in the B.C. to the way Quebec sees itself as a monetary power even into the eastern- in Toronto, in that area, these are three complete different sections. There's English and American. I mean, English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebecs and of the-

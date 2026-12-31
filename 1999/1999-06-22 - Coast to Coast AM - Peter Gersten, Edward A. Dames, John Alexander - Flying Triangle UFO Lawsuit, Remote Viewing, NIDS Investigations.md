@@ -1790,7 +1790,7 @@ It is, and boy, what a surprise I've got coming for you. Stay right there. Never
 No, thank you. Hi, Ed.
 
 [02:01:22] Art Bell:  
-You've been apparently listening. You're going to have to yell at us a little, John, even though it's the middle of the night. You're not too strong. Anyway, sent me a quick, simple little fax that kind of really surprised me. You said mother and children, two, were there, and they left because of perceived danger to them. We're talking about this unidentified hotspot, right?
+You've been apparently listening. You're going to have to yell at us a little, John, even though it's the middle of the night. You're not too strong. Anyway, you sent me a quick, simple little fax that kind of really surprised me. You said mother and children, two, were there, and they left because of perceived danger to them. We're talking about this unidentified hotspot, right?
 
 [02:01:51] John Alexander:  
 That's correct.
@@ -2093,7 +2093,13 @@ Thank you.
 All right, you did do it this- All right now.
 
 [02:21:20] Edward A. Dames:  
-One thing I wanted, vis-a-vis the solar flare and the weather, Art, was that there's yet one other danger that escapes people rather than just high winds and parched earth and those kinds of things, and that is there's a lot of radioactive waste storage sites around the world, and there are tornadoes appearing, for instance, in North America, in places where tornadoes have not appeared before. They're wandering over into areas where we haven't seen tornadoes before.
+One thing I wanted to, vis-a-vis the solar flare-
+
+[02:21:23] Art Bell:  
+Yes.
+
+[02:21:23] Edward A. Dames:  
+And the weather, Art, was that there's yet one other danger that escapes people rather than just high winds and parched earth and those kinds of things, and that is there's a lot of radioactive waste storage sites around the world, and there are tornadoes appearing, for instance, in North America, in places where tornadoes have not appeared before. They're wandering over into areas where we haven't seen tornadoes before.
 
 [02:21:53] Art Bell:  
 Right.

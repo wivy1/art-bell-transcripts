@@ -1841,13 +1841,19 @@ Well, if that happened, we would proceed with that person.
 Okay. Oh, so in other words, you monitor the results.
 
 [01:18:28] Marilyn Schlitz:  
-Sure, and we have a hall of fame where the people who do best in terms of the overall-
+Sure, sure, and we have a hall of fame where the people who do best in terms of the overall-
 
 [01:18:35] Art Bell:  
 Like a video game, you have a hall of fame.
 
 [01:18:37] Marilyn Schlitz:  
-Sorta, yeah. I mean, it's an attempt to really try and engage people in a way that's current and that's exciting and interesting, and also that has the potential to learn, because we're interested in the possibility of training these capacities.
+Sorta, yeah.
+
+[01:18:38] Art Bell:  
+I see.
+
+[01:18:38] Marilyn Schlitz:  
+I mean, it's an attempt to really try and engage people in a way that's current and that's exciting and interesting, and also that has the potential to learn, because we're interested in the possibility of training these capacities.
 
 [01:18:52] Art Bell:  
 So in other words, it's a way of finding that diamond in the rough out there.
@@ -3095,7 +3101,13 @@ Yes.
 And you know, they ran in the hospital and everything. And a while later, when I bumped into him, he was real nice to me. It was really weird. I mean, it's like I felt like I had a connection at one point that I just thought about it. I said something's going to happen to wake this guy up, and it just happened like that. I don't know if that you know if that is any ability at all. I don't know if it's just something I just have in me or something.
 
 [02:44:45] Art Bell:  
-Do you think, doctor? Do you feel guilty about it?
+Do you-
+
+[02:44:45] Caller 16 (Greg):  
+Think, doctor?
+
+[02:44:46] Art Bell:  
+Do you feel guilty about it?
 
 [02:44:47] Caller 16 (Greg):  
 Yeah, I felt real guilty about it. I was like, I couldn't believe I actually hurt the guy thinking about it.

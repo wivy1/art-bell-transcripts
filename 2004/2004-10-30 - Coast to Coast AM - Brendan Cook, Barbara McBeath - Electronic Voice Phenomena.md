@@ -105,13 +105,25 @@ Now who's in the background making all the noise?
 Somebody's objecting to me using her phone.
 
 [00:16:40] Art Bell:  
-I'll tell you what. I'm going to have to break away from this because I can't let. Yeah, I know.
+I'll tell you what. I'm going to have to break away from this because I can't let that kind-
+
+[00:16:44] Caller 2 (New World Leader):  
+Yeah, I know.
+
+[00:16:44] Art Bell:  
+I can't-
 
 [00:16:45] Caller 2 (New World Leader):  
 Sorry about that, Art.
 
-[00:16:46] Art Bell:  
-Yeah, I'm all right. I want to get out. I'm out of here because I can't let that language on the air. There was somebody in the background that was objecting to her use of the phone in an unairable manner. Put it that way. West of the Rockies, you're on the air. Hello.
+[00:16:45] Art Bell:  
+I can't- Yeah, I'm all right.
+
+[00:16:46] Caller 2 (New World Leader):  
+I want to get-
+
+[00:16:47] Art Bell:  
+I'm out of here because I can't let that language on the air. There was somebody in the background that was objecting to her use of the phone in a unairable manner. Put it that way. West of the Rockies, you're on the air. Hello.
 
 [00:17:07] Caller 3:  
 Hello.

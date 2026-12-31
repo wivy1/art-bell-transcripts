@@ -481,7 +481,7 @@ Yes.
 That's a soul catcher.
 
 [00:47:42] Michael Lynch:  
-Or soul catcher. We call them collectors because they have to use some form of intimidation keep these souls together, and they don't really capture them. They just-
+Or soul catcher. We call them collectors because they have to use some form of intimidation to keep these souls together, and they don't really capture them. They just keep them.
 
 [00:47:57] Art Bell:  
 Holy mackerel. Hold on.
@@ -1526,7 +1526,7 @@ Yeah, let's just say infinity. Yeah. So so when you start looking at that and th
 But you're throwing around a lot of phrases that I don't understand. Genetic matrix.
 
 [02:05:36] Michael Lynch:  
-Yeah, no, I hate to say that we're back in the Cold War, but there is a Russian scientist, a Russian biophysicist, who's talking about molecular biology, and he's talking about the DNA and how it resonates, and that they think in Russia now that by using certain DNA frequencies, they can cure genetic-
+Yeah, no, I hate to say that we're back in the Cold War, but there is a Russian scientist, a Russian biophysicist, who's talking about molecular biology, and he's talking about the DNA and how it resonates, and that they think in Russia now that by using certain DNA frequencies, they can cure genetic information-
 
 [02:06:00] Art Bell:  
 Wait a minute! What's a DNA frequency?

@@ -713,10 +713,34 @@ Well, Art, it's very, very hard, of course, to know exactly how an alien would t
 Yeah.
 
 [01:10:50] Budd Hopkins:  
-When we use the word alien, we-I don't mean in a pejorative sense. I just mean they're not us. You know, my use of alien was when I'm in Mexico. I'm an alien. You know, it doesn't say anything about where I come from or what I am. Right. Right. So we, but they are different. They are not us. And so, how their minds work and what their ultimate goals are, we do not know. But it would certainly seem, in terms of the effects that these events have had, and that's the Phoenix Lights, just as an example, showing up over a city. If in fact this is a legitimate UFO sighting, I don't. I know there's this recent theory about where the flare business. But at any rate,
+When we use the word alien, we-I don't mean in a pejorative sense. I just mean they're not us. You know, my use of alien was when I'm in Mexico. I'm an alien. You know, it doesn't say anything about where I come from or what I am.
+
+[01:11:02] Art Bell:  
+Right. Right.
+
+[01:11:03] Budd Hopkins:  
+So we, but they are different. They are not us. And so, how their minds work and what their ultimate goals are, we do not know. But it would certainly seem, in terms of the effects that these events have had, and that's the Phoenix Lights, just as an example, showing up over a city. If in fact this is a legitimate UFO sighting, I don't- I know there's this recent theory about-
+
+[01:11:27] Art Bell:  
+Flares?
+
+[01:11:27] Budd Hopkins:  
+The flare business. But at any rate,
 
 [01:11:30] Art Bell:  
-I don't think so, Budd. Yeah, I agree. 106-minute event. I know flares last five minutes.
+I don't think so, Budd.
+
+[01:11:31] Budd Hopkins:  
+Yeah, I agree.
+
+[01:11:31] Art Bell:  
+It was a 106-minute event.
+
+[01:11:34] Budd Hopkins:  
+I know.
+
+[01:11:34] Art Bell:  
+Flares last five minutes.
 
 [01:11:36] Budd Hopkins:  
 Those are remarkable flares. But the point is that it would seem as if doing this over a major city is again a kind of deliberate attempt to attract attention.
@@ -878,7 +902,7 @@ Our house.
 Yeah, to clean the house. We don't really know.
 
 [01:30:40] Art Bell:  
-Well, I was going to say, Budd, that I'm sure the black men at thought they were getting good care too.
+Well, I was going to say, Budd, that I'm sure the black men at Tuskegee thought they were getting good care too.
 
 [01:30:46] Budd Hopkins:  
 Yeah, yeah, oh yeah. Well, we exactly that was one of the most horrendous episodes that I can think of in American medical history. But really horrible to think about. But the point is inescapable. It's inescapable that what they are doing is causing great harm to the abductees psychologically.
@@ -952,7 +976,7 @@ Yeah.
 [01:36:02] Art Bell:  
 What do you say to those folks?
 
-[01:36:07] Budd Hopkins:  
+[01:36:04] Budd Hopkins:  
 Well, I could just say that if they talk to somebody who had the experience, they probably wouldn't feel that way. Now, this is an interesting thing. I've had. This is a very subtle point, but I've had people say, "Well, even though I was terrified and I went through the, you know, the mill with these experiences, and I've had some physical aftereffects that were unpleasant, et cetera, still, in some level, my horizons have been expanded. That's unmistakable. I have a new sense of the universe that's very different than that that I had before these experiences, and so forth. So, on some level, it's had positive aspects, which, of course, I think, quite true lot of people, but I have never met a single abductee who, when I asked him, "Would you want your child to go through this?" Ever said yes.
 
 [01:36:53] Art Bell:  
@@ -1130,10 +1154,10 @@ That's correct.
 Have stayed by this story for 22 years. Now, one knows that whatever little bits of money were made out of the film and the book, which I'm sure were minuscule, everyone thinks there's huge amounts of money floating around. There isn't, but the point is, whatever small amount of money that may have been handed to some of the crew members, which would be minuscule amounts, I mean, maybe a few hundred dollars, just as a courtesy thing, as anyone would have done. Any one of those people could have gone to you know Inside Edition or hard copy or one of the tabloid shows and made a mint by exposing this if this were a hoax.
 
 [01:46:09] Art Bell:  
-I had a very difficult time getting them on the air. They really didn't want it. They don't want to.
+I had a very difficult time getting them on the air. They really didn't want to talk about it.
 
-[01:46:14] Budd Hopkins:  
-No, they're and these guys, they're just plain normal, nice guys. And for 22 years, they have walked the plank. They have done every kind of polygraph. They've been looked into, and yet they have been vilified, vilified, and I think it's absolutely shameful what's been done.
+[01:46:13] Budd Hopkins:  
+They don't want to. No, they're- and these guys, they're just plain normal, nice guys. And for 22 years, they have walked the plank. They have done every kind of polygraph. They've been looked into, and yet they have been vilified, vilified, and I think it's absolutely shameful what's been done.
 
 [01:46:37] Art Bell:  
 So do I. So do I, and it's just happens to everybody who comes forward with a story, and yet even in the face of that, people are still coming forward.
@@ -1181,13 +1205,31 @@ Does she still have those experiences with them?
 No. She, I have to say, she did have one experience with Richard, an abduction experience that occurred after the time frame of the book. They were abducted again, and it's quite a strange experience. I have a tape recording from Richard dealing with that very briefly, but Linda is the kind of person who doesn't really want to explore her experiences. She wishes it would stop. She doesn't like what's happened. It's created a lot of havoc within her family, with her children, and so I have a feeling that she might downplay certain recollections when she talks to me.
 
 [01:49:02] Caller 3:  
-Well, I read in your Intruders, and I think that it was Kathy Jordan that wrote the book afterwards. Abducted.
+Well, I read in your Intruders-
 
-[01:49:12] Budd Hopkins:  
+[01:49:05] Budd Hopkins:  
+Uh-huh.
+
+[01:49:06] Caller 3:  
+And I think that it was Kathy Jordan that wrote the book afterwards.
+
+[01:49:11] Budd Hopkins:  
+Uh-huh.
+
+[01:49:12] Caller 3:  
+Abducted.
+
+[01:49:13] Budd Hopkins:  
 Yes.
 
-[01:49:13] Caller 3:  
-I'm always curious. Are you still in touch with some of these people to still go through their experiences?
+[01:49:14] Caller 3:  
+I'm always curious. Are you still in touch with some of these people-
+
+[01:49:18] Budd Hopkins:  
+Oh, absolutely.
+
+[01:49:19] Caller 3:  
+To still go through their experiences?
 
 [01:49:21] Budd Hopkins:  
 Absolutely. I have a huge network. I've worked with now over 600 people one on one. Abductees that I've dealt with. This is over the past 20-some years, and I am in touch frequently with some of the abductees. I try to chat with them whenever I can. It's a huge number of people. Of course, I don't get keep in touch with 600.
@@ -1226,7 +1268,13 @@ People want to drop me a note about their experiences, and I have a network of p
 All right, Wildcard Line, you're on the air with Budd Hopkins. Hello.
 
 [01:52:21] Caller 4:  
-Hello, Art. How are you doing this evening? Hi, Budd.
+Hello, Art. How are you doing this evening?
+
+[01:52:23] Art Bell:  
+Fine.
+
+[01:52:23] Caller 4:  
+Hi, Budd.
 
 [01:52:24] Budd Hopkins:  
 Hi there.

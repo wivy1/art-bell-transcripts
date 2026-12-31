@@ -176,10 +176,7 @@ Yeah, you know, I look. I've got the report. There was a 6.6 earthquake earlier 
 Yeah, exactly, exactly. They've been basically the local reports have been now and then we get these the Down Island stations that will say something like Montserrat is going off and you know they'll give their little updates, but it's been kind of pretty consistent. And I tell you, Jost Van Dyke, Tortola, and St. John are just a, I mean, a couple miles away, and I couldn't even see them yesterday and today.
 
 [00:28:13] Art Bell:  
-Wow!
-
-[00:28:14] Art Bell:  
-Wow!
+Wow! Wow!
 
 [00:28:14] Caller 4 (Steve):  
 And a couple ships have come up from Down Island, and they're just covered with ash. They said it's just completely bad. They don't even go out on deck when they go past the island.
@@ -2171,19 +2168,25 @@ Well, what happened was that when I finished the first expedition in 1991 with t
 You actually got up in a helicopter to photograph the Sphinx, didn't you?
 
 [01:57:09] Caroline Davies:  
-Yeah, that was a great adventure too because that was the oldest helicopter that the military had, and I think it's the first helicopter the Russians ever made. So it was really old and big and jagged, you know, and it was pretty hazardous. They they there was I could have been given a harness that somebody else had who wasn't leaning. I was leaning out of the back of the helicopter, and there was a liaison person going from me to the.
+Yeah, that was a great adventure too because that was the oldest helicopter that the military had, and I think it's the first helicopter the Russians ever made. So it was really old and big and jagged, you know, and it was pretty hazardous. They they there was I could have been given a harness that somebody else had who wasn't leaning. I was leaning out of the back of the helicopter, and there was a liaison person going from me to the pilot.
 
 [01:57:36] Art Bell:  
-I too flew from Saint Petersburg, Russia, into Moscow on an Aeroflot aircraft, and Russian aircraft are, well, let's say it's for those who are interested in experiencing life,
+I too flew from Saint Petersburg, Russia, into Moscow on an Aeroflot aircraft.
+
+[01:57:42] Caroline Davies:  
+Mm-hmm.
+
+[01:57:42] Art Bell:  
+And Russian aircraft are, well, let's say it's for those who are interested in experiencing life,
 
 [01:57:52] Caroline Davies:  
 Life's adventures.
 
 [01:57:53] Art Bell:  
-Yeah,
+Yeah, that's right.
 
 [01:57:53] Caroline Davies:  
-That's right. I'm so grateful for it, but that's what you know. When we're talking about fear, you know, we do live in a planet full of fear. We're taught fear from the very, very beginning. And I, as I was saying, I'm just blessed. I mean, every moment that I spent in those dark hours waiting for the light in the temples, there was never an ounce of fear, but just pure joy that I had the privilege to be able to experience that. I mean, to be there by yourself.
+I'm so grateful for it, but that's what you know. When we're talking about fear, you know, we do live in a planet full of fear. We're taught fear from the very, very beginning. And I, as I was saying, I'm just blessed. I mean, every moment that I spent in those dark hours waiting for the light in the temples, there was never an ounce of fear, but just pure joy that I had the privilege to be able to experience that. I mean, to be there by yourself.
 
 [01:58:19] Art Bell:  
 Oh, I understand.
@@ -2734,6 +2737,9 @@ Sure is.
 [02:27:44] Caller 32 (Paul):  
 It's really nice to talk to you. Thanks a lot, Art.
 
+[02:27:46] Caroline Davies:  
+Thank you, too.
+
 [02:27:46] Art Bell:  
 Thank you, sir. And have a good morning. East of the Rockies. You're on the air with Caroline Davies. Hi.
 
@@ -2978,7 +2984,13 @@ Vaguely, yes. Why?
 Well, the you're all many of your callers are basically sort of hitting around basically what the much of the tenets of the Nation of Islam talks about.
 
 [02:35:21] Art Bell:  
-Well, since you are familiar with the teachings, how would somebody with your belief system look at the monuments at Giza?
+Well-
+
+[02:35:22] Caller 38:  
+I think-
+
+[02:35:23] Art Bell:  
+Since you are familiar with the teachings, how would somebody with your belief system look at the monuments at Giza?
 
 [02:35:31] Caller 38:  
 Well, we're taught in the Nation of Islam that the age of man is a lot older than 6,000 years or 10,000 years. That men that human beings go back trillions of years, and so this all ties in with I guess the discoveries of Richard Hoagland and Graham Hancock.
@@ -3038,7 +3050,7 @@ That's just my personal belief.
 Right? And I also my other question is, what do you think the significance is of the pyramid with the eye on the back of the $1 bill? Does that have any relation to what you're talking about?
 
 [02:37:43] Caroline Davies:  
-It has a personal relationship with me, which I've spoken a little bit about throughout this. But also, it has you know quite a mystical perspective as well. When you think of it being on our dollar note, the Masons, then the all-seeing eye with you know ancient ancient races called the Watchers that have been referred to.
+It has a personal relationship with me, which I've spoken a little bit about throughout this. But also, it has you know quite a mystical perspective as well. When you think of it being on our dollar note, the Masons, then the all-seeing eye with you know ancient ancient races called the Watchers that have been referred to in-
 
 [02:38:03] Art Bell:  
 The Watchers.

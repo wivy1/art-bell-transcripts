@@ -153,7 +153,13 @@ Yeah, no ifs, ands, or buts. You know, "What do you want us to do?" "Die."
 Die. Yeah, die.
 
 [00:13:44] Michio Kaku:  
-Right. Well, that's a Type III civilization that could roam across different sectors of the galaxy, and they can treat Type II civilizations as, you know, lunch, basically. That's what the Borg is all about. You know, if you watch Star Trek: Voyager, what, Five of Nine?
+Right. Well, that's a Type III civilization that could roam across different sectors of the galaxy, and they can treat Type II civilizations as, you know, lunch, basically.
+
+[00:13:52] Art Bell:  
+Uh-huh.
+
+[00:13:53] Michio Kaku:  
+That's what the Borg is all about. You know, if you watch Star Trek: Voyager, what, Five of Nine?
 
 [00:13:58] Art Bell:  
 I do it religiously.
@@ -393,7 +399,13 @@ It is, and music, of course, is itself mathematical, is it not?
 That's right. In fact, the Pythagoreans, 2,000 years ago, were Greeks who believed that well, they figured out the laws of harmony. They thought that the universe must obey these laws of harmony.
 
 [00:34:35] Art Bell:  
-Well, let me take you out, way out on a limb, into metaphysics, almost. Okay. Are you aware of the work that the Monroe Institute does?
+Well, let me take you out, way out on a limb, into metaphysics, almost.
+
+[00:34:41] Michio Kaku:  
+Okay.
+
+[00:34:41] Art Bell:  
+Are you aware of the work that the Monroe Institute does?
 
 [00:34:46] Michio Kaku:  
 No, but go on.
@@ -837,7 +849,13 @@ And what will begin?
 Well, this is a wild card. We may have to go to a new generation of computers: optical computers that compute on laser beams, quantum dots that compute on individual electrons, DNA computers that compute on DNA molecules, protein computers, and the ultimate computer is the quantum computer, which does not yet exist. But you know, in the year 2020, you may see a homeless person with a tin cup selling pencils that look suspiciously like Bill Gates, because the age of silicon- The laws of physics say the age of silicon must end, just like the age of vacuum tubes ended. So Moore's Law may begin to break down in 20 years.
 
 [01:13:38] Art Bell:  
-All right. What about consciousness, intelligence? In other words, as we get faster, as storage increases, at some point, is it possible? I'm asking you very godlike questions, but is it not possible that a computer will attain what we know to be consciousness, self-awareness?
+All right. What about consciousness, intelligence? In other words, as we get faster, as storage increases,
+
+[01:13:49] Michio Kaku:  
+Right.
+
+[01:13:50] Art Bell:  
+At some point, is it possible? I'm asking you very godlike questions, but is it not possible that a computer will attain what we know to be consciousness, self-awareness?
 
 [01:14:05] Michio Kaku:  
 Okay. Well, in my book, Visions, I have a whole chapter on the next 50 years of computers. In fact, the next 100 years of computers. Now, our brain computes at about 500 trillion bytes per second. As you listen to this radio station, your brain is computing at 500 trillion bytes per second. The next time your boss, by the way, thinks that you're not performing that well, you tell your boss you're calculating at 500 trillion bytes per second. Now it turns out that by Moore's Law, you can calculate when our PCs will hit that speed.
@@ -1448,10 +1466,10 @@ The water went three places. One of it went into space because Mars is just a li
 Yes.
 
 [01:56:06] Michio Kaku:  
-It's a little bit bigger than the moon. Its gravity is not really enough to have a thick atmosphere, so a lot of it drifted into space. The other water went to the polar ice caps, and some of the water went underground with these flood plains and riverbeds into the soil, where it froze as permafrost. That's why the Martian soil is quite soggy, because there is ice underneath the surface.
+It's a little bit bigger than the moon. Its gravity is not really enough to have a thick atmosphere, so a lot of it drifted into space. The other water went to the polar ice caps, and some of the water went underground with these flood plains and riverbeds into the soil, where it froze as permafrost. That's why the Martian soil is quite soggy, because there is ice underneath the surface of Mars.
 
 [01:56:30] Art Bell:  
-Was this due to an eventuated change or a cataclysmic event?
+Was this due to an eventuated change or a cataclysmic event, in your opinion?
 
 [01:56:36] Michio Kaku:  
 It probably took place over 1 billion years. The atmosphere slowly drifted into space, and water, as you know, will boil as the pressure drops. When I was a kid, we used to have Christmas ornaments with a bubble boiling water on the Christmas tree.
@@ -1541,10 +1559,16 @@ Machine would slow down. Time itself slows down as you speed. So if you were to 
 Well, then let us talk for a second, considering the impossibility of that travel, about IBM's recent interesting experiments with, believe it or not, science fiction stuff, folks. Teleportation, right?
 
 [02:06:16] Michio Kaku:  
-Well, yes and no. I think the media reports went a little bit too far. We're not going to be able to beam Scotty with this device. We're only talking about individual photons, tiny little packets of light. A photon is a packet of light.
+Well, yes and no. I think the media reports went a little bit too far. We're not going to be able to beam Scotty with this device. We're only talking about individual photons, tiny little packets of light.
+
+[02:06:28] Art Bell:  
+Right.
+
+[02:06:28] Michio Kaku:  
+A photon is a packet of light, basically.
 
 [02:06:29] Art Bell:  
-Basically. Right. But it's still moving it through space here to there.
+Right. But it's still moving it through space here to there.
 
 [02:06:33] Michio Kaku:  
 Well, net information cannot travel faster than light. In other words, you cannot send Morse code faster than the speed of light. This is called the EPR effect. Einstein, Rosen, Podolsky were the first one to point this out, and in fact, Einstein proposed this in order to smash the quantum theory. He didn't like the quantum theory at all. It's based on waves and probability, so he postulated this teleportation effect to disprove the quantum theory. Well, Einstein was wrong. You can actually show that a certain form of information can travel faster than light, but usable information like Morse code cannot be sent faster than light. So you cannot read tomorrow's stock exchange notices. You cannot talk to the other end of the galaxy. That's still not possible. The way to do it is through wormholes. Wormholes are perhaps the only way in which you can break the light barrier, because you're simply folding space.
@@ -1580,7 +1604,13 @@ Right.
 They would have the energy that they could play with. For us, it is impossible. We are Type Zero. We cannot manipulate the electron shells of an atom, we cannot move in hyperspace.
 
 [02:10:12] Art Bell:  
-No, but might there not be occasional ripples in dimensions? Is what I guess I'm asking. And could it be that somebody on good old Type Zero here observes something that occurs from another a vibrational level?
+No, but might there not be occasional ripples in dimensions? Is what I guess I'm asking. And could it be that somebody on good old Type Zero here
+
+[02:10:23] Michio Kaku:  
+Mm-hmm.
+
+[02:10:24] Art Bell:  
+Observes something that occurs from another vibrational level?
 
 [02:10:30] Michio Kaku:  
 Well, if that anomaly already exists, or if it's created by a higher intelligence, that's possible. But it's not going to be for us.

@@ -152,10 +152,16 @@ Yeah, he is very unaffected.
 Yes, that I took him to be exactly at his word.
 
 [00:08:26] Art Bell:  
-I mean, you know, telling a good-looking lady, a blackjack dealer, a story like this-it ranks right up there beyond "What's your sign?" That's for sure.
+I mean, you know, telling a good-looking lady, a blackjack dealer, a story like this-
+
+[00:08:31] Caller 1 (Paulette):  
+And he had-
+
+[00:08:32] Art Bell:  
+It ranks right up there beyond "What's your sign?" That's for sure.
 
 [00:08:35] Caller 1 (Paulette):  
-Well, I'm sorry, but I have.
+Well, I'm sorry, but I have been.
 
 [00:08:36] Art Bell:  
 So he took you out into the middle of no doubt Area 51 or near it or something.
@@ -833,7 +839,19 @@ No, it was on for a very short time. The ratings were incredible.
 Oh, I mean, what happened? Did the secretary know that?
 
 [00:45:56] Chuck Barris:  
-Well, the women's organizations around the country rose up and other organizations, and that was about the time when we were really bait for everybody. And that's part of the reason that messed me up, you know, because then that show went off the air, and I realized I kind of overstepped that area myself.
+Well, the women's organizations around the country-
+
+[00:46:00] Art Bell:  
+Oh.
+
+[00:46:00] Chuck Barris:  
+Rose up-
+
+[00:46:01] Art Bell:  
+Oh.
+
+[00:46:01] Chuck Barris:  
+And other organizations, and that was about the time when we were really bait for everybody. And that's part of the reason that messed me up, you know, because then that show went off the air, and I realized I kind of overstepped that area myself.
 
 [00:46:16] Art Bell:  
 You really think so?
@@ -1067,13 +1085,19 @@ We always sent a chaperone, and then on many occasions, it was-
 That- there must be a lot of stories with that alone.
 
 [00:57:06] Chuck Barris:  
-Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I go chaperone a trip to Pamplona and watch the bulls run. You know, or go off to here or go off to there.
+Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I go chaperone a trip to Pamplona and watch the bulls run, you know.
+
+[00:57:21] Art Bell:  
+Really?
+
+[00:57:22] Chuck Barris:  
+Or go off to here or go off to there.
 
 [00:57:24] Art Bell:  
-Go off to here or there,
+Go off to here or there, yeah.
 
 [00:57:25] Chuck Barris:  
-Yeah. So it was a perfect. You know, I it was easy for me to do that. So I did travel a lot, and so did everybody in the company. But they were kids.
+So it was a perfect- You know, I it was easy for me to do that. So I did travel a lot, and so did everybody in the company. But they were kids.
 
 [00:57:38] Art Bell:  
 Do you think that the see how can I phrase this the anger that you felt, you know, with what you were going through, enabled you to do the other kind of work? I mean, I can imagine that. I can imagine an inner seething anger that could suddenly manifest itself in some way.

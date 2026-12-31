@@ -428,7 +428,31 @@ All right. Well, explain to me what you're getting. You say you have a compass w
 Well, I went to Australia and to do permaculture and to observe the Earth grids. And I was at Byron Bay and Nimbin and the that area, which is very permaculturey. And the compass points up in the Southern Hemisphere in Bali and in New Zealand. It points up to the north. Now, the needle always, well, not always, but usually goes toward the north, and that's what the science says. And since the '50s, they've been saying the magnetic waves go from the south to the north pole, and that was intuited by Kristian Birkeland a century ago. When Einstein came out with the relativity theory, and he said somewhere in there that after that, that gravity bends light. Well, Birkeland proved it with his model, and he was ignored. But Einstein was, you know, honored and revered. But it took him decades to kind of prove it.
 
 [00:54:25] Art Bell:  
-Let me get this straight: when you're in the southern hemisphere, which I guess I am here in the Philippines, if I had a three, not sufficiently, huh?
+Okay, let me get this straight. When you're in the southern hemisphere-
+
+[00:54:28] Micheal Sunanda:  
+Mm.
+
+[00:54:28] Art Bell:  
+Which I guess I am here-
+
+[00:54:29] Micheal Sunanda:  
+Yeah.
+
+[00:54:30] Art Bell:  
+In the Philippines-
+
+[00:54:31] Micheal Sunanda:  
+Mm, no, no, no, no.
+
+[00:54:31] Art Bell:  
+If I had a three-
+
+[00:54:32] Micheal Sunanda:  
+No.
+
+[00:54:33] Art Bell:  
+Not sufficiently, huh?
 
 [00:54:34] Micheal Sunanda:  
 No, no, you're a few hundred miles north.
@@ -896,7 +920,13 @@ Yes, thanks for all the years there, Art. I appreciate it, and I don't mean to s
 All right, Micheal, has it affected you personally, and do you see any solution?
 
 [01:49:32] Micheal Sunanda:  
-Yeah, well, actually, in the '70s, I started living extremely simple, and in the '80s, I started camping out all the time, and I moved to Hawaii so I could live outside and live on the land. And I've lived in many different families, and communes, and so on. So I've had a lot of experience in growing food, living simple, camping out all the time, a bicycle all the time. Now I am right now outside in the backyard of my friend's house, sitting on the ground. So I really love nature, and I'm devoted to this, and it's a spiritual path for me. I do chi kung every day, and it's affected my family. But I've lived in many different families, and we're just constantly learning how to do it more simple, more like we make kefir out of raw goat's milk, raw cow's milk, and we're I've gone back to eating meat, although I was a vegetarian for 20 years, and then I went to India and things reversed. So I'm into reversing patterns and reversing my belief systems. As I don't have absolute beliefs about these things that I'm learning about.
+Yeah, well, actually, in the '70s, I started living extremely simple, and in the '80s, I started camping out all the time, and I moved to Hawaii so I could live outside and live on the land. And I've lived in many different families, and communes, and so on. So I've had a lot of experience in growing food, living simple, camping out all the time, a bicycle all the time. Now I am right now outside in the backyard of my friend's house, sitting on the ground. So I really love nature, and I'm devoted to this, and it's a spiritual path for me. I do chi kung every day, and-
+
+[01:50:09] Art Bell:  
+Mm-hmm.
+
+[01:50:10] Micheal Sunanda:  
+It's affected my family. But I've lived in many different families, and we're just constantly learning how to do it more simple, more like we make kefir out of raw goat's milk, raw cow's milk, and we're I've gone back to eating meat, although I was a vegetarian for 20 years, and then I went to India and things reversed. So I'm into reversing patterns and reversing my belief systems. As I don't have absolute beliefs about these things that I'm learning about.
 
 [01:50:38] Art Bell:  
 Yeah, that's kind of what I get from listening to you, Micheal. It seems as though you've taken a great deal of what you've heard here on Coast to Coast from various guests and sort of synthesized it. And what you're bringing us today is kind of a it seems like kind of a belief system or your intuitive feeling based on a lot of what you've heard on Coast. Is that fair?

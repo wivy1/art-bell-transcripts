@@ -241,7 +241,7 @@ Yes,
 By all means. I appreciate the call. Thank you. It's really not funny. It's but it is so outrageous that it is funny. Ah, boy, first-time caller line. You're on the air. Good morning.
 
 [00:25:55] Caller 3 (Karen):  
-Hi. Good morning, Art. Karen in San Francisco. You really do sound different on the phone.
+Oh, hi. Good morning, Art. Karen in San Francisco. You really do sound different on the phone.
 
 [00:26:00] Art Bell:  
 That's what everybody says, Karen.
@@ -1888,7 +1888,7 @@ That works for me.
 All right, let's see what's out there then. First-time caller line, you're on the air with Ed Pankau. Hi.
 
 [02:03:32] Caller 6:  
-Hello, Art. Hello, Ed.
+Hello, Art. Hello, Ed. Terri-
 
 [02:03:33] Art Bell:  
 Boy, I can barely hear you, sir. You're gonna have to yell.
@@ -2622,8 +2622,8 @@ Good morning, both Art and Ed.
 [02:50:05] Art Bell:  
 Where are you, ma'am?
 
-[02:50:06] Caller 16:  
-I am in Texas.
+[02:50:05] Caller 16:  
+This- I am in Texas.
 
 [02:50:07] Art Bell:  
 Okay.
@@ -2905,13 +2905,22 @@ Yeah, I really felt that way. I mean, I- Somebody unnamed sat down with me and t
 Let me tell you something about that, Art. Our banks send their money out of the country. Our banks send your money out of the country on the weekends to gain interest on days that they don't get interest in the U.S.
 
 [03:03:32] Art Bell:  
-I- Yes, I know that's true, and my feelings are very provincial, I know.
+I- Yes, I know that's true, and-
+
+[03:03:35] Edmund Pankau:  
+And-
+
+[03:03:36] Art Bell:  
+I- my feelings are very provincial, I know.
 
 [03:03:39] Edmund Pankau:  
-Yeah. They have no compunction-
+Yeah.
 
 [03:03:39] Caller 19 (Lone Gunman):  
 I think you're letting the bureaucrats define your patriotism.
+
+[03:03:40] Edmund Pankau:  
+They have no compunction-
 
 [03:03:44] Art Bell:  
 Well, I'm 54 years old, and I guess I'm out of what is now the old school and so that I may have to learn a lesson. I don't know. I just- I felt that way. I just somehow-

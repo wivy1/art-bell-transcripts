@@ -665,7 +665,13 @@ All kinds of things I can't even pronounce.
 I don't even know what that stuff is that you did pronounce.
 
 [01:04:35] William Thomas:  
-It's nasty stuff. And it's been going on since the 1950s, Art. And yesterday in England, the Ministry of Defense had to come clean and admit, in the '60s and '70s, and since the '80s, that government has been spraying germs which mimic bioweapons agents such as anthrax over heavily populated parts of the country, resulting in pneumonia and lung infections. Sound familiar? Has particularly affected the elderly and the children. This is on British news. This is on the BBC.
+It's nasty stuff. And it's been going on since the 1950s, Art. And yesterday in England, the Ministry of Defense had to come clean and admit, in the '60s and '70s, and since the '80s, that government has been spraying germs which mimic bio-war agents such as anthrax over heavily populated parts of the country,
+
+[01:05:00] Art Bell:  
+What the hell?
+
+[01:05:00] William Thomas:  
+Resulting in pneumonia and lung infections. Sound familiar? That has particularly affected the elderly and the children. This is on British news. This is on the BBC.
 
 [01:05:12] Art Bell:  
 On the BBC. Look, if half of what you're saying is true, William, where's NBC, CBS, ABC, CNN on this story? Where are they?

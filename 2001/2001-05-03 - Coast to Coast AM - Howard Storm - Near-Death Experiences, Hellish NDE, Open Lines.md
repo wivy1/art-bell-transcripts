@@ -314,7 +314,7 @@ Hello, Art. This is Roger. Listen to you via the internet.
 Yes, sir.
 
 [00:39:47] Caller 6 (Roger):  
-I don't know if it was when you were sick, but are you going to have the head of the FCC on?
+I don't know if it was when you were sick, but are you going to have the head of the FCC on? Or did you-
 
 [00:39:51] Art Bell:  
 Ah, that's Riley Hollingsworth, and yeah, we are going to have him on. He simply begged off for a period of time so that he could kind of get the lay of the land with the new commissioner coming in.
@@ -2135,7 +2135,7 @@ Thank you.
 All right. Thank you. Wildcard line, you're on the air. Hello.
 
 [02:43:29] Caller 19 (Dave):  
-Oh hey, this is Dave. San Jose.
+Oh hey, Art, this is Dave. San Jose.
 
 [02:43:30] Art Bell:  
 Hello, Dave.
@@ -2519,10 +2519,10 @@ My comment is that the story that Reverend Storm told was very similar to that s
 Yes, it's as though she got to look into a couple of areas that he might have described.
 
 [02:56:46] Caller 23 (Tawasi):  
-Right, only he was more like victimized.
+Right, only he was more like victimized, where-
 
 [02:56:49] Art Bell:  
-That's right.
+That's right. That's right.
 
 [02:56:50] Caller 23 (Tawasi):  
 My question, though, is this: you, I know, have invested in renewable energy, and I was curious with the scaling back of funding for renewable energy, if you felt like it was a worthwhile investment for yourself, because George W. thinks that oil and nukes will be a better solution for us.
@@ -3119,7 +3119,13 @@ Well, it would probably sustain very severe winds. I have two wind generators on
 Oh, that's good. I was just thinking-
 
 [03:19:41] Art Bell:  
-Do you understand that? In other words, there's a spring arrangement on the entire motor. It's really nothing more than a motor. It's a stator, a generator, and the whole thing tilts backwards. And of course, as it tilts backwards to protect itself, it stops catching as much of the wind. And in severe enough winds, it'll literally tilt 90 degrees.
+Do you understand that? In other words, there's a spring arrangement on the entire motor. It's really nothing more than a motor. It's a stator, a generator, and-
+
+[03:19:50] Caller 32 (Steve):  
+No, no.
+
+[03:19:51] Art Bell:  
+And the whole thing tilts backwards. And of course, as it tilts backwards to protect itself, it stops catching as much of the wind. And in severe enough winds, it'll literally tilt 90 degrees.
 
 [03:20:02] Caller 32 (Steve):  
 I see. I was thinking that the weather might get so bad that things like that might just become useless or just get destroyed. You know, if the wind gets 100 miles an hour.

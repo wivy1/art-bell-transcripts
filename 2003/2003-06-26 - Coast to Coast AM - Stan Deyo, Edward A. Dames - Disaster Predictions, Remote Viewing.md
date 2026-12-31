@@ -253,7 +253,19 @@ I've seen a pic. I've seen a stone carving of what we think is the Stargate. It 
 You really think something of that sort could be used to construct a virtual Stargate?
 
 [00:31:44] Stan Deyo:  
-Well, as I say, not to other star systems, but right here in our local area, but to a higher energy density, like I think the esoterists call it planes of existence, but it's what Einstein called it was concentric shells of existence, share the same space but at different frequencies, so our matter passes between each other with the breathing and exhaling of it, you know, inhaling, exhaling of the planet if you wish, that growing and condensing, and that's fairly hard to explain.
+Well, as I say, not to other star systems, but right here in our local area, but to a higher energy density, like I think the esoterists call it planes of existence, but it's what Einstein called it was concentric shells of existence.
+
+[00:31:59] Art Bell:  
+Huh.
+
+[00:32:00] Stan Deyo:  
+Share the same space but at different frequencies, so our matter passes between each other
+
+[00:32:04] Art Bell:  
+Right.
+
+[00:32:04] Stan Deyo:  
+With the breathing and exhaling of it, you know, inhaling, exhaling of the planet if you wish, that growing and condensing, and that's fairly hard to explain.
 
 [00:32:12] Art Bell:  
 Do you do you have any? conceptual idea in your mind of what one might step through to on the other side, if one really could pass through one of these gates?
@@ -805,10 +817,10 @@ One of the- and-
 But what I'm saying is, puts a bad taste in people's mouths when it goes bad. That's all you ever hear about. I'm assuming that even remote viewing was responsible for some of the CIA successes that we never heard about, and you probably can't talk about now.
 
 [01:18:58] Edward A. Dames:  
-Those I can't. There weren't that many. There were a couple, though. But one of them really, really made me angry, very, very angry, as a personally, because we was at the height of the military unit's success rate, when morale was high, everything was going right, and CIA came to us and tasked us with finding a mole within their ranks.
+Those I can't. There weren't that many. There were a couple, though. But one of them really, really made me angry, very, very angry, as a pers- personally, because we was at the height of the military unit's success rate, when morale was high, everything was going right, and CIA came to us and tasked us with finding a mole within their ranks.
 
 [01:19:23] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:19:24] Edward A. Dames:  
 And I assumed that when we found this person, I won't mention gender, when we found this person, that the person would be sent to prison. When we found the person,

@@ -532,22 +532,25 @@ She lived on the bottom floor, and it just it was just unbelievably loud. I said
 Sure.
 
 [00:24:46] Caller 5:  
-The manager, we finally got a hold of. This was 1 o'clock in the morning. We went inside, and she said, "What is the problem up here? I don't understand this." And I said, "Well, the loud thumping." And she says, "Well, no one's lived in here for about six weeks. This is where Colonel Wilson died." Oh. And I, yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
+The manager, we finally got a hold of. This was 1 o'clock in the morning. We went inside, and she said, "What is the problem up here? I don't understand this." And I said, "Well, the loud thumping." And she says, "Well, no one's lived in here for about six weeks. This is where Colonel Wilson died."
+
+[00:25:04] Art Bell:  
+Oh.
+
+[00:25:05] Caller 5:  
+And I- yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
 
 [00:25:16] Art Bell:  
 So you were standing about where it would have come from?
 
 [00:25:18] Caller 5:  
-Right.
-
-[00:25:19] Caller 5:  
-And I also stepped it off from the empty condominium to the point where the noise would have come from.
+Right. And I also stepped it off from the empty condominium to the point where the noise would have come from.
 
 [00:25:28] Art Bell:  
 Yes.
 
 [00:25:28] Caller 5:  
-And she put her and manager put her hands on either side of her face and said, "Oh my God, that's exactly where his head was laying when we got him when we found him."
+And she put her- and the manager put her hands on either side of her face and said, "Oh my God, that's exactly where his head was laying when we got him when we found him."
 
 [00:25:38] Art Bell:  
 Another human head story. Oh my God!
@@ -2206,7 +2209,7 @@ Oh, hello.
 Hi.
 
 [01:44:25] Caller 22 (Mike):  
-Hi. How are you?
+Art, hi. How are you?
 
 [01:44:26] Art Bell:  
 Ah, fine. What is your first name, and where are you?
@@ -2383,7 +2386,7 @@ No, I know. I hear that from so many people.
 Yeah, I don't know what it is. But my scariest story is when a ghost yelled at me.
 
 [01:51:45] Art Bell:  
-Yelled at me. Yelled at you.
+Yelled at you.
 
 [01:51:46] Caller 24 (Debbie):  
 Yes, and a friend of mine, an ex-roommate, who is a chiropractor, and his name happens to also be Art, invited me over to this 100-year-old house that he wanted me to see because he knows that I love antiques, and this house is in the Sellwood district of Portland, where I'm originally from. And this house was really a weird house. That the base of the house scooped out like a skirt, and all of the archways in the house were in the shape of huge skeleton keyholes. It was really a weird house.
@@ -3277,7 +3280,13 @@ Yes.
 I looked. I seen him. I looked away. At that time, it hit me, like, whoa, no. I look back, and he's gone. Of course. But the way I tie these two stories together is that just seeing what I have seen of there's been many other incidents where I've seen ghosts and different things happen. Tying it all together is giving me a great peace in knowing that there is some sort of afterlife. There is some sort of spiritual life.
 
 [02:33:53] Art Bell:  
-That does seem to be the net effect of having seen these things. It kind of ties things together for you. Thank you. Thank you. West of the Rockies, you're on the air. We don't have a lot of time. Hi.
+That does seem to be the net effect of having seen these things. It kind of ties things together for you. Thank you.
+
+[02:34:00] Caller 33 (Brian):  
+Yeah.
+
+[02:34:00] Art Bell:  
+Thank you. West of the Rockies, you're on the air. We don't have a lot of time. Hi.
 
 [02:34:04] Caller 34 (Jeremy):  
 Hi. Good morning, Art.
@@ -3298,7 +3307,7 @@ Hi. This happened to a friend of mine in 1987 in Victoria.
 All right.
 
 [02:34:15] Caller 34 (Jeremy):  
-You see, she had moved into one of those beautiful old Victorian mansions there, and you know how the houses are divided up into suites.
+B.C. She had moved into one of those beautiful old Victorian mansions there, and you know how the houses are divided up into suites.
 
 [02:34:24] Art Bell:  
 I do.

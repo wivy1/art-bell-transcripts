@@ -359,11 +359,11 @@ But that's only the beginning of the pictographic story because that image has m
 
 Now that star, Venus, in the texts, in the mythological traditions, has a story to it. Let me just tell you what that story is, and we have to sort of fumble our way into this first because it is such a big subject, and it involves appearances or forms in the sky that we do not see today, and we have to sort of remember each step that we're reinterpreting ideas, we're reinterpreting language in terms of the literal meanings that these words had for the ancients. But that star in the center of the ancient sun god, pictographically, it has in the mythical traditions a story. That sun god dies. When he dies, the golden age ends. This is true in ancient Mesopotamia and Egypt and throughout Mesoamerica.
 
-[00:44:26] Dave Talbott:  
-He dies.
+[00:44:27] Art Bell:  
+He dies. So you say-
 
-[00:44:28] Dave Talbott:  
-So you say when he dies, that star pictographically in the center of the sun becomes a flaming serpent or dragon, which is the ancient hieroglyph around the world, together with maybe four or five other hieroglyphs that are very prominent for the comet. The birth of the comet Venus is synchronous with, in the global mythological tradition, the death of the ancient sun god, who is Saturn. 
+[00:44:27] Dave Talbott:  
+When he dies, when he dies, that star pictographically in the center of the sun becomes a flaming serpent or dragon, which is the ancient hieroglyph around the world, together with maybe four or five other hieroglyphs that are very prominent for the comet. The birth of the comet Venus is synchronous with, in the global mythological tradition, the death of the ancient sun god, who is Saturn. 
 
 Now, whatever else one may think about these ideas, and you have to just gradually draw them out. It's a universal tradition, and it has not been previously detected by scholars. The reason it has not been previously detected by scholars is that they have tended to work in specialized realms, and when they have seen such anomalies as the name for the word translated, or let's say the name for the sun, meaning actually the planet Saturn, they think they're dealing with a local anomaly.
 
@@ -727,10 +727,7 @@ In other words, what you're saying is-
 Cometary tail.
 
 [01:13:04] Art Bell:  
-Uh huh.
-
-[01:13:05] Art Bell:  
-All right. What you're saying is you don't buy that, and that's where you differ with him. Is that about right?
+Uh huh. All right. What you're saying is you don't buy that, and that's where you differ with him. Is that about right?
 
 [01:13:09] Dave Talbott:  
 Yeah, I've not been convinced of that. Let's put it this way.
@@ -843,6 +840,9 @@ All right, there's a lot of it going on today too. On the toll-free line, you're
 
 [01:17:55] Caller 10 (Eugene):  
 Hello. Good evening. This is Eugene speaking from Soquel, Northern California.
+
+[01:17:59] Art Bell:  
+Yes, sir.
 
 [01:17:59] Dave Talbott:  
 Good evening.

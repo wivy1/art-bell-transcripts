@@ -17,7 +17,7 @@ Reach Art Bell in the Kingdom of Nye, west of the Rockies, dial 1-800-618-8255. 
 That it is. Good morning, everybody. Great to be here. Anyway, that's why I wasn't here last night. Again, I want to thank our local Nye County Sheriff's Department. And by the way, there is a law here, even in Nevada. We're not California. We're Nevada. But if somebody were to walk up, a police officer were to walk up to an individual who made such threat on paper, and they were to affirm that threat. That person definitely, definitely would be arrested here. And I know in California where they've had a number of tragedies occur, but apparently in Oklahoma there is a very different kind of something going on. I have no idea, but it's one screwed up mess that favors the person who is potentially going to commit the crime, and actually snubs their nose at the potential victim of the crime to the degree they won't even let you know where that person is. So it's the damnedest thing I ever saw, and yes, I'm pretty angry about it. Anyway, we've got a lot to do tonight, so in a moment we shall begin. All right, here we go. We've got a lot going on tonight at the top of the hour. Peter Hadfield will be my guest from Tokyo, Japan, and he's written a book called "60 Seconds That Will Change the World." 60 Seconds That Will Change the World. Intriguing. From Tokyo, he called. We'll call him, and that, that by the way, is what he's talking about when he named his book Tokyo, Japan. So we're going to interview him from Tokyo. In the meantime, there's something, something, folks, going on in the skies over, I think, Missouri. Let's see, is that right, Missouri? I think so. Reading here. Actually, doesn't say. Well, you you know who, you know who the guy is that I've got on the line, don't you? He's Peter Davenport from the National UFO Reporting Center, and was it Missouri, Peter?
 
 [00:22:05] Peter Davenport:  
-It was indeed, our Columbia, Missouri,
+It was indeed, Art. Columbia, Missouri.
 
 [00:22:07] Art Bell:  
 The Show Me State. So I guess they got shown.
@@ -805,7 +805,10 @@ We live anyway in a very strange time where weather patterns appear to be changi
 [01:22:36] Peter Hadfield:  
 They were worried about it because the Japanese were very late in catching up to this Y2K problem. One of the problems is here: we have a different dating system in Japan. The dates run according to the year of the emperor's reign. So actually, we are in year 11, Heisei 11, which is the 11th year of the emperor's current reign. And I was born, for example, in Showa 29, the 29th year of Emperor Hirohito's reign. And a lot of lawmakers, you know, the people that supposedly run this country and are supposed to know these things, said, "Well, we handled the transition from Showa to Heisei when the old emperor died, so it shouldn't be a problem, you know, handling this transition into the year 2000. They really don't have much of an idea. But Japan, late in the day, caught up to it, and earlier this year, late last year, earlier this year, they really started tackling the problem. They believe they've got it under control, but there is no, as I've mentioned before, no sort of tradition of openness as there is in the US. So it's difficult to know. I can tell you that the trains are planning to stop running just before midnight and pull into the nearest station just in case there is a problem.
 
-[01:23:45] Peter Hadfield:  
+[01:23:45] Art Bell:  
+Oh.
+
+[01:23:46] Peter Hadfield:  
 The airlines are not flying, and they're taking all kinds of...
 
 [01:23:49] Art Bell:  
@@ -842,10 +845,7 @@ I will be. I don't want to take your audience away from you, but if anyone is li
 10 o'clock in the morning. So we're going to get to see this thing swing around the world. I guess it begins somewhere in the Marshall Islands or something out in the middle of Pacific.
 
 [01:25:45] Peter Hadfield:  
-Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the first big cities to be hit. Sydney, of course, will be an hour ahead of us.
-
-[01:25:59] Peter Hadfield:  
-But then Tokyo will be next, and it'll be very interesting to see, you know, what happens here. I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.
+Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the first big cities to be hit. Sydney, of course, will be an hour ahead of us. But then Tokyo will be next, and it'll be very interesting to see, you know, what happens here. I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.
 
 [01:26:27] Art Bell:  
 Well, let me try and understand something. Although they use dates, as you suggested, by the length of the last emperor's reign or whatever, actually their PCs aren't any different than ours, really, are they? In other words, they still keep dates in PCs the way we do.
@@ -854,10 +854,10 @@ Well, let me try and understand something. Although they use dates, as you sugge
 That's right, absolutely. They do, and in fact, up until a few years ago, NEC, which is the largest computer company here, had a real lock on the market, had its own software system, and it was not compatible with PCs in the States. They've come around now to making that compatible. So virtually they're indistinguishable. I actually run off a Japanese computer because it's useful for me because you can print out Japanese writing on it. But it's yeah, they're now lock in step with the U.S. system.
 
 [01:27:16] Art Bell:  
-That's absolutely fascinating. You can print katakana or kanji or. Well,
+That's absolutely fascinating. You can print katakana or kanji or-
 
 [01:27:21] Peter Hadfield:  
-They've got three different types. They've got hiragana and katakana, which is the easier ones, the syllabaries, and then the kanji, which is the import from China, which is the more difficult one. And by I am by no means an expert, but you can't get by in this country without you know at least recognizing about 500 characters.
+Well, they've got three different types. They've got hiragana and katakana, which is the easier ones, the syllabaries, and then the kanji, which is the import from China, which is the more difficult one. And by I am by no means an expert, but you can't get by in this country without you know at least recognizing about 500 characters.
 
 [01:27:41] Art Bell:  
 That's right. That's right. I remember I learned out of necessity because I would have starved to death and had a burst bladder had I not begun to learn. All right, I want to put you on the line with a couple of people from this country.
@@ -1000,16 +1000,22 @@ Yes, I am.
 And my question is: Is there a fault line in California that could trigger an earthquake in Japan while also having an earthquake in California?
 
 [01:45:20] Art Bell:  
-Well, I think the answer to that, and Peter is the former geologist, and I think once a geologist, always one. But
+Well, I think the answer to that, and Peter is the former geologist, and I think once a geologist, always one. But-
 
 [01:45:28] Peter Hadfield:  
-Riding a bicycle.
+Like riding a bicycle.
 
 [01:45:30] Art Bell:  
-Yeah, that's right. But they don't really directly trigger each other. And yet, Peter, we watch the Ring of Fire. I played that song earlier, and it does seem as though it travels around in a circle. You know, we yeah.
+Yeah, that's right. But they don't really directly trigger each other. And yet, Peter, we watch the Ring of Fire.
+
+[01:45:37] Peter Hadfield:  
+Mm.
+
+[01:45:37] Art Bell:  
+I played that song earlier, and it does seem as though it travels around in a circle. You know, we see-
 
 [01:45:43] Peter Hadfield:  
-Let me put put a few minds at rest on this. There is a certain linkage now. One of the interesting things, if you look at the Turkish earthquakes, for example, they have noted the way that the earthquakes have been travelling westwards along this particular fault, and you can see, you know, that they are closely linked. And the same thing happens here in Japan, where we have the east coast. One earthquake, which basically shifts a part of the earth crust, earth crust forward, will then put stress on the next fault zone, and then that will break, and then that will put stress on the next one. We're talking a period of years here, perhaps, as one earthquake triggers another. And of course, as I mentioned earlier, the possibility that a major earthquake in Suruga Bay could then trigger earthquakes beneath Tokyo. Now this is a well-established theory. This is not just people whistling in the wind. They've made correlations between this. Now the problem is where you get so far away as Japan and California are, that relationship gets so diluted that it really doesn't work. There is a ring of fire, basically because we have one very large crust called the Pacific Ocean crust, which is taking up most of the Pacific Ocean plate. Sorry, Pacific Ocean area. And yeah, you know, parts of northeast Japan are on this boundary just as California is. But I have to say that because they're so far apart, there isn't the same sort of stress effect as you get when you've got neighbouring fault zones.
+Yeah, let me put a few minds at rest on this. There is a certain linkage now. One of the interesting things, if you look at the Turkish earthquakes, for example, they have noted the way that the earthquakes have been travelling westwards along this particular fault, and you can see, you know, that they are closely linked. And the same thing happens here in Japan, where we have the east coast. One earthquake, which basically shifts a part of the earth crust, earth crust forward, will then put stress on the next fault zone, and then that will break, and then that will put stress on the next one. We're talking a period of years here, perhaps, as one earthquake triggers another. And of course, as I mentioned earlier, the possibility that a major earthquake in Suruga Bay could then trigger earthquakes beneath Tokyo. Now this is a well-established theory. This is not just people whistling in the wind. They've made correlations between this. Now the problem is where you get so far away as Japan and California are, that relationship gets so diluted that it really doesn't work. There is a ring of fire, basically because we have one very large crust called the Pacific Ocean crust, which is taking up most of the Pacific Ocean plate. Sorry, Pacific Ocean area. And yeah, you know, parts of northeast Japan are on this boundary just as California is. But I have to say that because they're so far apart, there isn't the same sort of stress effect as you get when you've got neighbouring fault zones.
 
 [01:47:19] Art Bell:  
 Well, I've got a...
@@ -1186,7 +1192,7 @@ And this is before anything started, sir. The people that they first fired tear 
 Oh, I believe you.
 
 [02:11:40] Caller 5:  
-I'm telling you that the WTO came to this town, and they have talked about on our news stations about the right of the WTO to have free speech. Excuse me, but the WTO are they're not citizens of this country? Our
+I'm telling you that the WTO came to this town, and they have talked about on our news stations about the right of the WTO to have free speech. Excuse me, but the WTO are- they're not citizens of this country. Our Constitution was suspended downtown.
 
 [02:11:53] Art Bell:  
 Well, now hold it, hold it, slow up, slow up. Wait a minute, slow up. Visitors to this country, you may or may not be aware, do enjoy the same rights basically that we do, and that includes free speech. Actually,
@@ -1372,13 +1378,19 @@ But in any event, I think he said very soon there's going to be a flyby, and I w
 Whether that was prior to Phoenix?
 
 [02:22:14] Caller 6 (Bruce):  
-Phoenix, oh, was there be a big flyby that happened?
+Phoenix, oh-
+
+[02:22:15] Art Bell:  
+Yeah.
+
+[02:22:15] Caller 6 (Bruce):  
+Was there be a big flyby that happened?
 
 [02:22:17] Art Bell:  
-No, there was a flyby. Oh,
+No, there was a flyby that happened.
 
 [02:22:19] Caller 6 (Bruce):  
-Okay, all right. Well, anyway, I don't know. Was that supposed to be it?
+Oh, okay, all right. Well, anyway, I don't know. Was that supposed to be it?
 
 [02:22:23] Art Bell:  
 Well, I don't know. I can sit here and speculate along with you, and I would say that it could be. I would call what happened in Phoenix a flyby. Wouldn't you? At least a flyby. West of the Rockies, you're on the air. Hi. I think we lost him. Hello. Now we lost him. Too bad. East of the Rockies, you're on the air. Good morning.
@@ -1546,16 +1558,16 @@ Yes, and there was a circle of people around me. Mine isn't quite as dramatic as
 So he wouldn't even talk to you about it.
 
 [02:32:04] Caller 9:  
-He wouldn't discuss it with me. So then I went out to the front desk and asked the nurse about it, and she was quite shaken, and she said, she said, you know, people have the wildest dreams when they're under anesthesia,
+He wouldn't discuss it with me. So then I went out to the front desk and asked the nurse about it, and she was quite shaken, and she said, she said, you know, people have the wildest dreams when they're under anesthesia.
 
 [02:32:15] Art Bell:  
-So
+Uh-huh.
 
 [02:32:17] Caller 9:  
-I never did find out what happened. But
+So I never did find out what happened, but as I say-
 
 [02:32:19] Art Bell:  
-Well, I can understand why that story would resonate with you, and I very much appreciate your call. Can you imagine waking up during surgery? God, what a horror!  Stay right there. Because I think we'll be right back. You never know for sure, but I bet we are.
+Well then, I can understand why that story would resonate with you, and I very much appreciate your call. Can you imagine waking up during surgery? God, what a horror!  Stay right there. Because I think we'll be right back. You never know for sure, but I bet we are.
 
 [02:35:32] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1603,7 +1615,10 @@ Well, listen, Seattle is one of the most beautiful cities in the world.
 It is.
 
 [02:40:06] Art Bell:  
-Period. I mean, that's it. Seattle is simply beautiful. And great place to live.
+Period. I mean, that's it. Seattle is simply beautiful. And-
+
+[02:40:11] Caller 10 (Debbie):  
+Great place to live.
 
 [02:40:12] Art Bell:  
 It's getting a really bad rap in the press right now, so.
@@ -2145,16 +2160,13 @@ Philadelphia.
 It's been a long time since you had Robert Wood or Ryan Wood on the show concerning the new MJ12 documents.
 
 [03:06:34] Art Bell:  
-That's true. You know, they have gone to ground. I mean,
-
-[03:06:38] Art Bell:  
-I have not heard one word about them. I'm kind of really glad you brought them up. That was a major program,
+That's true. You know, they have gone to ground. I mean, I have not heard one word about them. I'm kind of really glad you brought them up. That was a major program, and-
 
 [03:06:44] Caller 20:  
-I spoke with Ryan Wood recently. Yeah,
+I spoke with Ryan Wood recently.
 
 [03:06:46] Art Bell:  
-And
+Yeah, and?
 
 [03:06:47] Caller 20:  
 They have uncovered well Tim Cooper through Mr. Tim Cooper, they've uncovered approximately 339 pages of watermarked onion skin documents, which they are currently involved in dating to determine whether or not they are legitimate. However, it appears that they are 40 to 45 year old documents. And there's an amazing coincidence that I've noticed in connection with the MJ12s. Most people would probably be surprised to know that the man who was listed as MJ1, the head of the group, was also a member of the original board of governors of the NICAP UFO organization.

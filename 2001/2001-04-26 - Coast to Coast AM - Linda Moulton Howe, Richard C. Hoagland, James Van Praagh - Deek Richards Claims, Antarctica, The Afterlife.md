@@ -347,7 +347,19 @@ The plane landed. Get this: the plane lands. I mean, this has been an arduous, b
 Life-threatening.
 
 [00:28:39] Richard C. Hoagland:  
-Yeah, I mean, everything you can imagine. The world is focused on this guy. He gets out of the plane. He's got a shoulder bag on. He's got a cap on. He's walking, sauntering along. He meets with some Raytheon guys. Then my old friend Gary Tuchman, who works for CNN, comes up to him, sticks a mic in his face, and says, "Doctor, how do you feel?" "Fine." "Well, what are your plans?" Well, because they've done this whole big build-up, you know, between Atlanta and Chile, that the doctor's going to get on- you know, he's going to rest, and he's going to get on a commercial flight and go to the hospital and have this terrible thing taken care of. And Tuchman says, "What are you going to do?" He says, "I don't know. Got no plans." And then the guy says, "But how do you feel? You've just come from Antarctica." He says, "I don't even want to talk about it now." And he walked away. He blows Gary Tuchman off. He doesn't use the opportunity on global television to thank the people, all the hundreds, if not thousands, of people who contributed their part to making his rescue in the middle of the Arctic night successful. Well, there's a risk, life and limb.
+Yeah, I mean, everything you can imagine. The world is focused on this guy. He gets out of the plane. He's got a shoulder bag on. He's got a cap on. He's walking, sauntering along. He meets with some Raytheon guys. Then my old friend Gary Tuchman, who works for CNN-
+
+[00:28:55] Art Bell:  
+Yes.
+
+[00:28:55] Richard C. Hoagland:  
+Comes up to him, sticks a mic in his face, and says, "Doctor, how do you feel?"
+
+[00:28:59] Art Bell:  
+Uh-huh.
+
+[00:29:00] Richard C. Hoagland:  
+"Fine." "Well, what are your plans?" Well, I- because they've done this whole big build-up, you know, between Atlanta and Chile, that the doctor's going to get on- you know, he's going to rest, and he's going to get on a commercial flight and go to the hospital and have this terrible thing taken care of. And Tuchman says, "What are you going to do?" He says, "I don't know. Got no plans." And then the guy says, "But how do you feel? You've just come from Antarctica." He says, "I don't even want to talk about it now." And he walked away. He blows Gary Tuchman off. He doesn't use the opportunity on global television to thank the people, all the hundreds, if not thousands, of people who contributed their part to making his rescue in the middle of the Arctic night successful. Well, there's a risk, life and limb.
 
 [00:29:41] Art Bell:  
 Yeah, I've got a source down at the Antarctic, or a source of a source who says he didn't want to go. They had to drag his butt out of there.

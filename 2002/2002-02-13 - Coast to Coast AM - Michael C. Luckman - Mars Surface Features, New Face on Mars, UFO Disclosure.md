@@ -2267,7 +2267,7 @@ And I would have to disagree with that. I am a Christian, I don't disbelieve any
 No, I understand the reluctance. Believe me, I do, Michael.
 
 [02:14:03] Michael C. Luckman:  
-Yeah, well, you know, I mean, there are all degrees of belief, religious belief, and for example, Father Balducci of the Vatican has come down, you know, very much on the side of Zecharia Sitchin, very open to the concept of the beings coming down here, perhaps from the tenth planet.
+Yeah, well, you know, I mean, there are all degrees of belief, religious belief, and for example, Father Balducci of the Vatican has come down, you know, very much on the side of Zecharia Sitchin, very open to the concept of the beings coming down here, perhaps from the tenth planet or Planet X.
 
 [02:14:28] Art Bell:  
 Well, that is true. Are you aware of Father Balducci's statements?
@@ -2561,10 +2561,22 @@ Yeah, I mean, my- it would seem that it would appear that it's related to the en
 I should have said really chemtrails. That's what everybody calls them.
 
 [02:25:00] Michael C. Luckman:  
-Yeah, yeah, I can tell you that New York. I mean, I have the skies have been absolutely covered at times with what looks like you know giant chalk markings of chemtrails all over the.
+Yeah, yeah, I can tell you that New York. I mean, I have the skies have been absolutely covered at times with what looks like you know giant chalk markings of chemtrails all over the-
 
 [02:25:14] Art Bell:  
-Something's going on. Something's going on, and I do agree it's an effort to change something. I think there's something going on with chemtrails, and I think there's something going on with HAARP, and I'm not sure which one is working on the weather, and which one might be working on, perhaps some effort to cool the planet or something like that. I have
+Something's going on.
+
+[02:25:15] Michael C. Luckman:  
+All over the sky.
+
+[02:25:16] Art Bell:  
+Something's going on, and I do-
+
+[02:25:17] Michael C. Luckman:  
+No question about it.
+
+[02:25:18] Art Bell:  
+I do agree it's an effort to change something. I think there's something going on with chemtrails, and I think there's something going on with HAARP, and I'm not sure which one is working on the weather, and which one might be working on, perhaps some effort to cool the planet or something like that. I have
 
 [02:25:35] Michael C. Luckman:  
 Right.

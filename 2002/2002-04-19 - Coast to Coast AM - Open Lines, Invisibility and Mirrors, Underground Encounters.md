@@ -395,7 +395,7 @@ After the fact of that, like years after that, I've been trying that in the mirr
 Okay, I appreciate the story. Thank you. All right. Well, now, oh my. So, other than the pot part, you know, which is going to disqualify that story for a lot of people I know, and I appreciate his truthfulness. I don't think pot generally puts on shows for you in mirrors, but you never know; people's metabolism is different, so a lot of people are going to scratch that one off, toss it straight into at least the gray box, and say, "No, because of the pot." Nevertheless, very, very, very, very interesting. Wildcard line, you're on the air. Good morning.
 
 [00:37:14] Caller 6 (Roger):  
-Yes, Howard.
+Yes, Art.
 
 [00:37:15] Art Bell:  
 Hi.
@@ -407,7 +407,7 @@ Yes, this is Roger in Phoenix.
 Yes, sir.
 
 [00:37:17] Caller 6 (Roger):  
-I've been having a certain experience. I let me finish my remarks by saying I think this is happening to more and more people as the shadow people are happening, but I believe that this becoming quite a commonplace experience. I was in a store just recently, two days ago. In fact, I was trying to get the clerk's attention, and I could not get the clerk's attention.
+I've been having a certain experience. I- let me preface my remarks by saying I think this is happening to more and more people as the shadow people are happening, but I believe that this becoming quite a commonplace experience. I was in a store just recently, two days ago. In fact, I was trying to get the clerk's attention, and I could not get the clerk's attention.
 
 [00:37:41] Art Bell:  
 You mean like you weren't even there?
@@ -3484,7 +3484,7 @@ When you initially move it. But this, had no type of cockpit or no type of windo
 Was it aerodynamic in the sense that we understand
 
 [03:17:39] Caller 31 (Mark):  
-It was aerodynamic in the sense that it was triangular and it was if the nose was flat, it did have a aerodynamic shape. It not only went up, I would describe as a porpoise head. If you go from the snout to the porpoise, it had the same pattern on the bottom. It was almost a perfect symmetric piece of metal with marking around the edge, and it was a just a triangular shape. But no glass, nothing that would appear to be a hatch or a cockpit of any type.
+It was aerodynamic in the sense that it was triangular and it was if the nose was flat, it did have a aerodynamic shape. It not only went up, I would describe as a porpoise head. If you go from the snout of the porpoise, it had the same pattern on the bottom. It was almost a perfect symmetric piece of metal with marking around the edge, and it was a just a triangular shape. But no glass, nothing that would appear to be a hatch or a cockpit of any type.
 
 [03:18:13] Art Bell:  
 Wow!

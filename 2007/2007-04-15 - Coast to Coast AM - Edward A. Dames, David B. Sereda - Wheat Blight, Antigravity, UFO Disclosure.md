@@ -34,13 +34,25 @@ Well, we identified the problem in '97, and Ug99 was identified in that year, 19
 That is what you said, and it is a mutation.
 
 [00:05:06] Edward A. Dames:  
-Well, it's a mutation of a sister blight of a sister fungus. My best guess at the time was Claviceps, but it's Puccinia, and the mutation is particularly virulent because this variant of this particular species of fungi produces five spores, or five different spores. And now, the way it contaminates other wheat is to actually physical contact. That's the way most blight contaminates other wheat. The spores are transmitted by animals or the wind or something else like that, but or water in some cases. But one of the spores, one of the spores named the uredinium spore. This particular spore is extremely adapted for being carried at high altitudes on the wind. And what surprised me about this particular spore was its absolute survivability in a UV environment and ultraviolet environment. Usually, ultraviolet light will denature spores. Let me give you a good example: anthrax. As a former biological warfare defense case officer, I can tell you lots about bacterial and viral agents. And anthrax spores, after about 30 minutes in the sunlight, destroyed.
+Well, it's a mutation of a sister blight of a sister fungus. My best guess at the time was Claviceps, but it's Puccinia, and the mutation is particularly virulent because this variant of this particular species of fungi produces five spores, or five different spores. And now, the way it contaminates other wheat is to actually physical contact. That's the way most blight contaminates other wheat. The spores are transmitted by animals or the wind or something else like that, but or water in some cases. But one of the spores, one of the spores named the uredinium spore. This particular spore is extremely adapted for being carried at high altitudes on the wind. And what surprised me about this particular spore was its absolute survivability in a UV environment and ultraviolet environment. Usually, ultraviolet light will denature spores. Let me give you a good example: anthrax. As a former biological warfare defense case officer, I can tell you lots about bacterial and viral agents. And anthrax spores, after about 30 minutes in the sunlight, they're-
 
-[00:06:29] Art Bell:  
-Right.
+[00:06:28] Art Bell:  
+Destroyed, right?
 
 [00:06:29] Edward A. Dames:  
-They're destroyed. But these particular, this the Ug99. This particular spore, one of five, is not destroyed at all. Not only can it be carried for days and weeks on at high altitudes, but it overwinters. It can survive a winter, and it is now turning up in the Caribbean. So it's been identified in the Caribbean now. That's also close. Very close, and it will jump over, and then move up into Texas. Now, a couple of years ago, blight has affected the soybean crops in the United States, and most of the fungicide that is produced is used to keep soybeans alive and marketable. There isn't enough fungicide for both soybean blight to maintain crops and a wheat blight too. So something's got to give, and it will. What I mean by that is famines of biblical proportions in the lesser developed countries, starting with Africa.
+They're destroyed. But these particular, this the Ug99. This particular spore, one of five, is not destroyed at all. Not only can it be carried for days and weeks on at high altitudes, but it overwinters. It can survive a winter, and it is now turning up in the Caribbean. So it's been identified in the Caribbean now.
+
+[00:06:49] Art Bell:  
+Oh.
+
+[00:06:50] Edward A. Dames:  
+Now, what I said-
+
+[00:06:50] Art Bell:  
+That's awful close.
+
+[00:06:52] Edward A. Dames:  
+Very close, and it will jump over, and then move up into Texas. Now, a couple of years ago, blight has affected the soybean crops in the United States, and most of the fungicide that is produced is used to keep soybeans alive and marketable. There isn't enough fungicide for both soybean blight to maintain crops and a wheat blight too. So something's got to give, and it will. What I mean by that is famines of biblical proportions in the lesser developed countries, starting with Africa.
 
 [00:07:29] Art Bell:  
 Now, your response to the email when I think it was forwarded to you by my producer was just something you said. Well, it's very dire ahead, or something like that.
@@ -203,10 +215,28 @@ The speed with which global warming, as such, seems to be consuming the ice and 
 Correct. In fact, I'm based upon RV work, and it's complex. I'm leaning toward the hypothesis that man has very little effect on global warming. That it is the sun, the interaction between the sun and Earth's atmosphere, if not its core, magnetic core, that is causing this very rapid change in the environment, geophysically speaking.
 
 [00:30:52] Art Bell:  
-To me, it never is. It's never mattered that much, Ed. It's happening. I don't think there can be any dispute about that. You can look at pictures of the North Pole, you know, 30 or 40 years ago. Look at them now, and about half of it appears to be gone. So there's no more argument. It's happening now. Why it's happening, I don't know. You could say the hand of man. I had a scientist on last night, a very well, well-credentialed scientist, and she described it all. She believes that man's hand is responsible for at least 50% of the warming that's going on, at least half of it. But you know, in the end, Ed, it really doesn't matter because it's my personal belief that we're not going to do anything about it anyway. So it's an academic argument.
+To me, it never is. It's never mattered that much, Ed. It's happening. I don't think there can be any dispute about that. You can look at pictures of the North Pole, you know, 30 or 40 years ago. Look at them now, and about half of it appears to be gone. So there's no more argument. It's happening now. Why it's happening, I don't know. You could say the hand of man. I had a scientist on last night, a very well, well-credentialed scientist, and she described it all. She believes that man's hand is responsible for at least 50% of the warming that's going on, at least half of it. But you know, in the end, Ed, it really doesn't matter because it's my personal belief that we're not going to do anything about it anyway. So-
+
+[00:31:37] Edward A. Dames:  
+I agree.
+
+[00:31:38] Art Bell:  
+It's an academic argument.
 
 [00:31:39] Edward A. Dames:  
-Well, we share the same belief, and it's. Yeah, I feel the same way. I mentioned that, and even if we could do something about it, we don't have the. We're not unified enough as a race to be able to execute any plan.
+Well, we share the same belief, and it's. Yeah, I feel the same way.
+
+[00:31:46] Art Bell:  
+Mm-hmm.
+
+[00:31:46] Edward A. Dames:  
+I mentioned that. And even if-
+
+[00:31:47] Art Bell:  
+How much longer-
+
+[00:31:48] Edward A. Dames:  
+We could do something about it, we don't have the. We're not unified enough as a race to be able to execute any plan.
 
 [00:31:56] Art Bell:  
 No, we don't have the political will in this country, and I can understand why other countries don't as well. If you're a China, let's say, with all the people they've got in that country, and you're just beginning an industrial revolution, which they are, they're not about to stop cold in their tracks and say, "Sure, we'll join in," and will join in with who? We're not doing it. In other words, they're going to continue on the track they're on, and nothing's going to stop them.
@@ -272,7 +302,13 @@ They can go to my website at `learnrv.com`. That's where I teach, and I teach fo
 Okay, let's see if I've got it all straight. `learnrv.com`. That's easy, or a toll free number 866-607-8439. Correct?
 
 [00:35:48] Edward A. Dames:  
-Correct. Next man and woman, 24 hours a day.
+Correct. Correct.
+
+[00:35:48] Art Bell:  
+Okay.
+
+[00:35:48] Edward A. Dames:  
+And that's manned and womanned 24 hours a day.
 
 [00:35:51] Art Bell:  
 Oh, is it really?
@@ -281,7 +317,13 @@ Oh, is it really?
 Yeah, I have a pretty, I have a very efficient marketing group that allows me to be free to guide my team on the projects and frees me up from all of the admin stuff, and that's nice.
 
 [00:36:04] Art Bell:  
-All right, Ed. Listen, I can't thank you enough for coming on tonight. Seriously, I really appreciate it. That one hit me. It just hit me right between the eyes. Thank you, Ed.
+All right, Ed. Listen, I can't thank you enough for coming on tonight. Seriously, I really appreciate it.
+
+[00:36:09] Edward A. Dames:  
+The pleasure's mine, always, Art.
+
+[00:36:09] Art Bell:  
+That one hit me. It just hit me right between the eyes. Thank you, Ed.
 
 [00:36:14] Edward A. Dames:  
 Okay, my pleasure. Goodbye.
@@ -409,10 +451,22 @@ I'm seeming to recall that they did, in fact, discover 115, but that it was not 
 It is not a stable element, but according to Lazar, it is stable. But what Boyd Bushman tells me, they've now developed elements that are far beyond 115, and they do start to stabilize up there, just like Bob Lazar predicted. But 115, at least our version of it, is not stable. No, it exists for a fraction of a second.
 
 [00:53:49] Art Bell:  
-Well, by the way, that 115, I learned in an interview not very long ago, is still in somebody's possession.
+Well, by the way, that 115, I learned in an interview not very long ago-
+
+[00:53:54] David B. Sereda:  
+Mm-hmm.
+
+[00:53:54] Art Bell:  
+Is still in somebody's possession.
 
 [00:53:58] David B. Sereda:  
-It is. It is. And what Lazar first said, and I really believe Lazar's story is true, in that he did have access and he did have close contact with these you know reverse engineered alien craft, and we'll get into the proof of that later. But his interpretation of what they're doing with 115 initially was that to produce a lot of gravity, if you want to fight gravity, if you want to actually fight it and counter it, you have to have a lot of mass energy equivalent because mass, gravity, and energy are equivalent E equals mc squared. Right, energy is equal to mass times the speed of light squared, and mass and gravity are in the same kind of a relationship. So what Boyd Bushman says to me is that's not correct. We're not taught. There are. He said there are a lot of scientists that are producing a lot of mass energy formulas to produce a lot of gravity to fight gravity, and to move things around. And he said that's not what we're talking about at all. He's talking about the discovery, a radically new discovery of an additional four forces. Now we have five forces that we know: gravity, magnetism, electromagnetism, which is light waves and radio waves and television, the strong nuclear force which binds atoms together, which holds everything together, and then the weak force, which is the underlying force. And we have five senses, which is kind of interesting. We have the five physical senses, and we think of the sixth sense being an extension or an extension beyond the known senses. Boyd points out that the sixth force is not a force that's repelling gravity or fighting it. It's free of gravity, and they call that the expansion force in the universe, which is already identified. That's the force that's causing the galaxies to drift apart or the universe to expand, and it's actually stronger than gravity. So, if you can enter that sixth force as an actual material spacecraft, you become free of gravity and inertia, which means you can do high-speed turns. There's no g forces on high-speed turns. Gravity has no effect on you, and once you reach that place, the energy that it takes to go the speed of light and beyond is tiny, insignificant amounts of energy. So the whole emphasis, and I've been saying this all along, is, it's not. You don't want to fight inertia. Inertia is both a body in motion and the tendency of a body in motion to exist. I mean, resist acceleration. Which is, for example, when you stick your head out the window of a car doing 90 miles an hour, your head blows back, right? So the wind, the air has mass and it's pushing on you. It's producing what pilots call drag. So you can only go so fast through the air mass. And then you get when you get out of air mass, you get into space, and you think, Wow, now that I'm in space, I can go any speed I want. Well, that's actually not true. Space is full of mass, and in fact, you're pushing through a fabric. And the faster you go, if you could even get to one tenth the speed of light, which is 67 million miles an hour, or 186,282 miles per second. Now, if you could go that fast, and all of a sudden there's an asteroid right in front of you, and you got to turn right to avoid a collision, the g-forces on the turn are going to kill you.
+It is. It is. And what Lazar first said, and I really believe Lazar's story is true, in that he did have access and he did have close contact with these you know reverse engineered alien craft, and we'll get into the proof of that later. But his interpretation of what they're doing with 115 initially was that to produce a lot of gravity, if you want to fight gravity, if you want to actually fight it and counter it, you have to have a lot of mass energy equivalent because mass, gravity, and energy are equivalent E equals mc squared.
+
+[00:54:32] Art Bell:  
+Right.
+
+[00:54:32] David B. Sereda:  
+Energy is equal to mass times the speed of light squared, and mass and gravity are in the same kind of a relationship. So what Boyd Bushman says to me is that's not correct. We're not taught. There are. He said there are a lot of scientists that are producing a lot of mass energy formulas to produce a lot of gravity to fight gravity, and to move things around. And he said that's not what we're talking about at all. He's talking about the discovery, a radically new discovery of an additional four forces. Now we have five forces that we know: gravity, magnetism, electromagnetism, which is light waves and radio waves and television, the strong nuclear force which binds atoms together, which holds everything together, and then the weak force, which is the underlying force. And we have five senses, which is kind of interesting. We have the five physical senses, and we think of the sixth sense being an extension or an extension beyond the known senses. Boyd points out that the sixth force is not a force that's repelling gravity or fighting it. It's free of gravity, and they call that the expansion force in the universe, which is already identified. That's the force that's causing the galaxies to drift apart or the universe to expand, and it's actually stronger than gravity. So, if you can enter that sixth force as an actual material spacecraft, you become free of gravity and inertia, which means you can do high-speed turns. There's no g forces on high-speed turns. Gravity has no effect on you, and once you reach that place, the energy that it takes to go the speed of light and beyond is tiny, insignificant amounts of energy. So the whole emphasis, and I've been saying this all along, is, it's not. You don't want to fight inertia. Inertia is both a body in motion and the tendency of a body in motion to exist. I mean, resist acceleration. Which is, for example, when you stick your head out the window of a car doing 90 miles an hour, your head blows back, right? So the wind, the air has mass and it's pushing on you. It's producing what pilots call drag. So you can only go so fast through the air mass. And then you get when you get out of air mass, you get into space, and you think, Wow, now that I'm in space, I can go any speed I want. Well, that's actually not true. Space is full of mass, and in fact, you're pushing through a fabric. And the faster you go, if you could even get to one tenth the speed of light, which is 67 million miles an hour, or 186,282 miles per second. Now, if you could go that fast, and all of a sudden there's an asteroid right in front of you, and you got to turn right to avoid a collision, the g-forces on the turn are going to kill you.
 
 [00:57:10] Art Bell:  
 All right, this resistance in space that you're talking about, David, is this what the scientists or the physicists are calling dark matter?
@@ -708,7 +762,19 @@ Oh yeah, no, they left at the same time. I mean, there's no way a guy like Boyd 
 And then, how much difference, just out of curiosity, between when they hit the ground?
 
 [01:30:25] David B. Sereda:  
-I didn't get that information. I actually you know was very curious of that information myself because you know 59 feet is not very far, but neither is the Leaning Tower of Pisa very high. So now what's important next is what he shows me next consecutively in the interview is this nuclear-powered, amplified version of that experiment being lowered by this huge crane into the belly of a classified aircraft. So that now what happens is, if you apply more energy in the opposing fields, you're going to cancel out more of gravity. Right. You see, so that's what they were. That's what they started doing. That was the beginning of canceling out gravity. Was using nuclear propulsion. Now let's look what happens because Betty Cash, the Betty Cash case in Texas, this woman Betty Cash and her son and her mother, they see these army helicopters chasing a flying saucer, what we call a UFO, that is blazing red hot and glowing like the sun, and this thing is kind of wobbling along, and where is it happening? It's happening in Texas, and that is exactly where Lockheed's headquarters is. In fact, Lockheed, when I was there just about a month ago, in the newspaper, you know, in the you know the local newspaper, they were showing how much money all the different defense contractors got in the last year, and I think Lockheed was around 27 billion. They were the cream of the crop. They were way beyond Boeing, and of course, Lockheed Skunk Works is where all the black projects are done. So, what he's showing me is that if you amplify this effect, I mean, two $5,000 magnets may only cancel out who knows 10% or 20% of gravity. I don't know the exact amount, and I can get that information. But if you amplify that, then it starts to get more and more interesting. If you can cancel out 50% and then 100%, then once you cancel out 100% of gravity and inertia, tiny thrusters of energy, ion thrusters, electric ion thrusters, will send you thousands of miles an hour.
+I didn't get that information. I actually you know was very curious of that information myself because you know 59 feet is not very far, but neither is the Leaning Tower of Pisa very high. So now what's important next is what he shows me next consecutively in the interview is this nuclear-powered, amplified version of that experiment being lowered by this huge crane into the belly of a classified aircraft.
+
+[01:30:52] Art Bell:  
+Mm-hmm.
+
+[01:30:52] David B. Sereda:  
+So that now what happens is, if you apply more energy in the opposing fields, you're going to cancel out more of gravity, you know.
+
+[01:31:01] Art Bell:  
+Right.
+
+[01:31:01] David B. Sereda:  
+You see, so that's what they were. That's what they started doing. That was the beginning of canceling out gravity. Was using nuclear propulsion. Now let's look what happens because Betty Cash, the Betty Cash case in Texas, this woman Betty Cash and her son and her mother, they see these army helicopters chasing a flying saucer, what we call a UFO, that is blazing red hot and glowing like the sun, and this thing is kind of wobbling along, and where is it happening? It's happening in Texas, and that is exactly where Lockheed's headquarters is. In fact, Lockheed, when I was there just about a month ago, in the newspaper, you know, in the you know the local newspaper, they were showing how much money all the different defense contractors got in the last year, and I think Lockheed was around 27 billion. They were the cream of the crop. They were way beyond Boeing, and of course, Lockheed Skunk Works is where all the black projects are done. So, what he's showing me is that if you amplify this effect, I mean, two $5,000 magnets may only cancel out who knows 10% or 20% of gravity. I don't know the exact amount, and I can get that information. But if you amplify that, then it starts to get more and more interesting. If you can cancel out 50% and then 100%, then once you cancel out 100% of gravity and inertia, tiny thrusters of energy, ion thrusters, electric ion thrusters, will send you thousands of miles an hour.
 
 [01:32:30] Art Bell:  
 Sure, you'd be able to go to orbit without even breaking a sweat.
@@ -925,7 +991,13 @@ It's not that. You say here. You say here. You've heard that there's a plan unde
 Well, they'll never release all of it. When you consider the bell curve, they will. They're not going to give us. As I asked Boyd this at the very end, I didn't get to say this yet, but I said, "Could we get to Andromeda, 2.2 million light years away from here?" And that's the name of my film on the seventh or eighth or ninth force. And he said, "Absolutely." There was no question in his mind at the end. Absolutely, and for a man with his background to state that, not you know, not modestly, absolutely, is remarkable. And when you consider that, if we're already, as Ben Rich states, you know, we already have the technology to go to the stars, not the planets, but the stars, then anti-gravity is just the tip of the iceberg. It's enough to transform humanity and save the planet. Yes, but it's not the whole enchilada. I mean, there's a lot more, and I don't believe they're going to give us all that yet.
 
 [01:57:21] Art Bell:  
-Yeah, but it'll do for now. Kimberly, yeah, Kimberly in Portland, Oregon, you're on with David.
+Yeah, but it'll do for now.
+
+[01:57:22] David B. Sereda:  
+It'll do for now.
+
+[01:57:22] Art Bell:  
+Kimberly, yeah, Kimberly in Portland, Oregon, you're on with David.
 
 [01:57:26] Caller 4 (Kimberly):  
 Hi, David. My question is specifically about the difference between alien craft and the craft that we've manufactured. You said a while back that Mr. Bushman specified that you know there are their crafts and then there are our crafts. And I actually had a sighting of a triangle craft, and they seem to be a little less prevalent, but maybe increasing here recently. But I'm wondering, did he specify anything about, you know, triangle crafts in general, or about the difference that generally the alien crafts tend to be a certain shape, or do you know anything about that in particular?
@@ -971,13 +1043,13 @@ How are you guys? I will say just on that last point, I can't imagine if it's th
 Yeah, the exhaust plume detection.
 
 [02:03:43] Caller 5 (Mark):  
-Radiation based, really wild, digital sort of exhaust plume and then decoding on the other end, so you can you know secretly download the information while you know the U-2's flying or whatever, which was fascinating stuff. I can't believe some of this stuff is out there. When you start reading this material, I don't know why it wouldn't be kept black. But in any case, yeah, it's all in the U.S. Patent Office.
+Radiation based, really wild, digital sort of exhaust plume and then decoding on the other end, so you can you know secretly download the information while you know the U-2's flying or whatever, which was fascinating stuff. I can't believe some of this stuff is out there. When you start reading this material, I don't know why it wouldn't be kept black. But in any case-
 
-[02:04:02] David B. Sereda:  
-What's great about this guy is he's got a paper trail.
+[02:04:01] David B. Sereda:  
+Yeah, it's all in the U.S. Patent Office. What's great about this guy is he's got a paper trail, you know.
 
 [02:04:05] Caller 5 (Mark):  
-You know, you'll be as fascinating stuff online. I will say there's some other material now, some other interviews, but I'll be interested to see if what you have will hopefully be a more heavily or significantly weighted object than the coil that's shown in the levitation videos and so forth. You know, have you? Question number one would be: Is there a why aren't you guys putting together some type of experiment? You know, it sounds like Tesla, Ed Leedskalnin, all this related stuff, you know, but on a larger scale, why don't aren't you guys putting together maybe some more significantly weighted objects to show that on? Number-
+Yeah. He has fascinating stuff online. I will say there's some other material now, some other interviews, but I'll be interested to see if what you have will hopefully be a more heavily or significantly weighted object than the coil that's shown in the levitation videos and so forth. You know, have you? Question number one would be: Is there a why aren't you guys putting together some type of experiment? You know, it sounds like Tesla, Ed Leedskalnin, all this related stuff, you know, but on a larger scale, why don't aren't you guys putting together maybe some more significantly weighted objects to show that on? Number-
 
 [02:04:37] David B. Sereda:  
 Well, that's where this all goes next. I mean-
@@ -992,7 +1064,13 @@ The knowledge is there. I also have-
 I assume that's- I'm sorry, let me cut you off. I know, I know, there's not a lot of time. I assume that you know that's what goes on at all of our bases and why, which leads to my second question or point, which would be a different answer to the question of why the general public wouldn't be made privy to this so-called anti-gravity, this type of information. I mean, the few who really pull the strings, you know, according to the significant information that's been out there that any of us can read, you know, would consider it the ultimate state secret and would want the U.S. adversaries to have at least a delay in terms of the time that they get it, just like happened with the Manhattan Project.
 
 [02:05:12] David B. Sereda:  
-Well, let's you know, because that those are great questions. I mean, I used to be a small defense contractor. I was president of HiEnergy Microdevices, bomb detection, and the way things work with the military is when you get a contract, if it's useful for the military, they do an acquisition. The Under Secretary of Defense for Acquisition and Technology puts out a call for proposals to either build or deliver existing technology. Now, if there's no need for an acquisition in their department, then they won't, you know, they won't deliver it. There are many things that are developed by the military that are ready for corporations to come in and take over. That's how things happen in our world. A lot of our best technologies came out of the military, and so that's what I think is happening here. I think there's enough information here, like I said, to cancel out a percentage of gravity for motor vehicles and so forth, that we can save a lot, an awful lot of energy on a national level. Now, as far as full, you know, I mean, heavier objects. I mean, you just have to think of these are nuclear-powered aircraft that are flying at 60,000 feet in the 1950s that he's disclosing. So you can't even imagine what we have today if we were doing that successfully in the '50s. So yes, they have it, but typically the next step is you know defense contractors. If they leak out a little bit of technology, corporations step in, private investors come in. I'm going to be doing some tests. They're very interested in my designs that I actually have developed over the years. I think I found a way to recycle the radio photons that you know normally they're just throwing away you know to produce this anti-gravity effect. I mean John Hutchison's Tesla coils that he's using essentially take electricity energy and they run it through Tesla coils and it turns into radio waves and it produces the effect. But where do all the radio waves go? You see they're scattering into space. Now if you can capture those and I found a way to magnify and compress them and recycle them, then you don't need to keep dumping in tons and tons of energy to produce lift. The system gets self perpetuating and much more efficient. And that is an idea. I don't know if they've thought of that. And I have exact designs on how that actually happens. So I don't think I don't know if we've gotten beyond nuclear using nuclear sources for very high energy formulas to produce lift. I think that there's a way to do it for a lot less energy because one of the things Boyd said is in the Roswell craft when they examined it is there was no evidence for any power source or electricity or requirements or light bulbs. Right. That's amazing.
+Well, let's you know, because that those are great questions. I mean, I used to be a small defense contractor. I was president of HiEnergy Microdevices, bomb detection, and the way things work with the military is when you get a contract, if it's useful for the military, they do an acquisition. The Under Secretary of Defense for Acquisition and Technology puts out a call for proposals to either build or deliver existing technology. Now, if there's no need for an acquisition in their department, then they won't, you know, they won't deliver it. There are many things that are developed by the military that are ready for corporations to come in and take over. That's how things happen in our world. A lot of our best technologies came out of the military, and so that's what I think is happening here. I think there's enough information here, like I said, to cancel out a percentage of gravity for motor vehicles and so forth, that we can save a lot, an awful lot of energy on a national level. Now, as far as full, you know, I mean, heavier objects. I mean, you just have to think of these are nuclear-powered aircraft that are flying at 60,000 feet in the 1950s that he's disclosing. So you can't even imagine what we have today if we were doing that successfully in the '50s. So yes, they have it, but typically the next step is you know defense contractors. If they leak out a little bit of technology, corporations step in, private investors come in. I'm going to be doing some tests. They're very interested in my designs that I actually have developed over the years. I think I found a way to recycle the radio photons that you know normally they're just throwing away you know to produce this anti-gravity effect. I mean John Hutchison's Tesla coils that he's using essentially take electricity energy and they run it through Tesla coils and it turns into radio waves and it produces the effect. But where do all the radio waves go? You see they're scattering into space. Now if you can capture those and I found a way to magnify and compress them and recycle them, then you don't need to keep dumping in tons and tons of energy to produce lift. The system gets self perpetuating and much more efficient. And that is an idea. I don't know if they've thought of that. And I have exact designs on how that actually happens. So I don't think I don't know if we've gotten beyond nuclear using nuclear sources for very high energy formulas to produce lift. I think that there's a way to do it for a lot less energy because one of the things Boyd said is in the Roswell craft when they examined it is there was no evidence for any power source or electricity or requirements or light bulbs.
+
+[02:07:52] Art Bell:  
+Right.
+
+[02:07:53] David B. Sereda:  
+That's amazing.
 
 [02:07:54] Art Bell:  
 Okay, let's go to Danny in Reno, Nevada. You're on with David.
@@ -1061,7 +1139,13 @@ Yeah, I've heard of the case of the J-Rod. It's another one of these witnesses a
 Right. Okay, I've just only ever heard of you know one or two on Roswell on that day.
 
 [02:13:06] David B. Sereda:  
-No, no, there's lots of there's three. There's one in the Plains of San Agustin. There's the ones at Roswell, and then there's the one in what's it called, Socorro, New Mexico. Socorro, yeah. Yeah, there's three crash sites. So it's possible there are numerous saucers that went down.
+No, no, there's lots of there's three. There's one in the Plains of San Agustin. There's the ones at Roswell, and then there's the one in what's it called, Socorro, New Mexico.
+
+[02:13:18] Art Bell:  
+Socorro, yeah.
+
+[02:13:19] David B. Sereda:  
+Yeah, there's three crash sites. So it's possible there are numerous saucers that went down.
 
 [02:13:26] Art Bell:  
 Okay, Andrew in Richland, Washington. You're on with David Sereda.

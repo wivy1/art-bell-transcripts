@@ -95,7 +95,7 @@ Wait a minute! You said this projector out there isn't really a projector.
 Right. It isn't a projector in the sense that I described it 2 years ago. With more research, it is like a teleportation device, but it does more than that. It this Bigfoot phenomenon. It is a real creature. It is a real Gigantopithecus or whatever you want to call whatever lived in North America a while back. It's real, and it really is a representative of that particular species, a 10-foot-tall sort of an ape man. So what I was interested in is where is this thing picking this particular Gigantopithecus up and transporting it into real time temporarily because it goes away. I mean, the tracks disappear, and you never get to see one of these things. And no-
 
 [00:09:05] Art Bell:  
-It actually has what I think most of the people listening to this program would call paranormal aspects to it. It either disappears or it does something that you know, earth trudging creatures simply wouldn't do. Is so. There's an aspect of what we would call paranormal.
+It actually has what I think most of the people listening to this program would call paranormal aspects to it. It either disappears or it does something that you know, earth trudging creatures simply wouldn't do. Is- so there's an aspect of what we would call the paranormal.
 
 [00:09:23] Edward A. Dames:  
 Agreed, agreed, and to use contemporary vernacular, but this thing. What I wanted to know next was where is this teleportation device picking up this creature and transporting it from? And it turns out nowhere. That the thing is canned, actually canned as well as chupacabra, the device itself somehow cans the essence of the creature and projects it. That's why it looks so lost when it's on the ground.
@@ -983,10 +983,22 @@ I - well, not for me.
 Not for you.
 
 [01:08:54] Richard Tarnas:  
-No, for the rest of the world. We both came out of Harvard, and I watched what happened to him at Harvard, and he suffered, you know, basically a kind of star court.
+No, but for-
 
-[01:09:04] Art Bell:  
-Oh, he did.
+[01:08:55] Art Bell:  
+For the rest of the world.
+
+[01:08:56] Richard Tarnas:  
+Remember, we both came out of Harvard.
+
+[01:08:58] Art Bell:  
+Yes.
+
+[01:08:58] Richard Tarnas:  
+And I watched what happened to him at Harvard, and he suffered, you know, basically a kind of star court.
+
+[01:09:03] Art Bell:  
+He did. Oh, he did.
 
 [01:09:05] Richard Tarnas:  
 And in order to, I think, you know, when he began his work, he used the phrase, "This is an authentic -" That is when he began his work with the abductees.
@@ -1544,7 +1556,7 @@ That's right.
 And having heard the ensuing conversation, I wonder then. I induction would suggest that you were brought up a Catholic, not necessarily, but that's what one might.
 
 [01:57:57] Richard Tarnas:  
-No, I definitely. I came from a Catholic family as the eldest of eight children, and I was Catholic right through high school and my education. So then, when I went to Harvard in 1968, that was probably the beginning of a more ecumenical, let's say, approach to life. But when I still have a great deal of regard for, at the same time, is a great deal of criticism of the Catholic Church and Christianity.
+No, I definitely. I came from a Catholic family as the eldest of eight children, and I was Catholic right through high school and my education. So then, when I went to Harvard in 1968, that was probably the beginning of a more ecumenical, let's say, approach to life. But when I still have a great deal of regard for, at the same time, is a great deal of criticism of the Catholic Church and Christianity. It's-
 
 [01:58:28] Art Bell:  
 Well, I thought the eight sounded kind of Catholic.
@@ -1877,7 +1889,7 @@ To see the numbers, yes. On the international line, you're on the air with Richa
 Hi there. Thank you very much for taking my call.
 
 [02:17:06] Art Bell:  
-Yes, I had to say Dr. Tarnas. I don't know. Anyway, go ahead.
+Guess I ought to say Dr. Tarnas. I don't know. Anyway, go ahead.
 
 [02:17:09] Caller 7:  
 I was wondering how comfortable Dr. Tarnas feels with the yogic ideas that a single human consciousness has more than one level, particularly in terms of subtle bodies, subtle bodies such as the astral, and perhaps higher.
@@ -1955,7 +1967,7 @@ Well, I want to be cautiously optimistic, simply because I feel that a certain a
 Oh boy, did your politics just come out and bite?
 
 [02:20:56] Caller 8 (Sandra):  
-But don't you think, as the people, the citizens, that we can use that Pluto energy also to kind of work with that administration, work with it as putting it kindly?
+But don't you think, as the people, the citizens, that we can use that Pluto energy also to kind of work with that administration? "Work with" is putting it kindly.
 
 [02:21:05] Richard Tarnas:  
 Yeah, absolutely. And we sometimes have to remind ourselves that if you go back to the '60s, even though we recall it with as having you know all this emancipatory energy moving towards freedom and rebellion and so forth, the presidents that were elected then were Lyndon Johnson and Richard Nixon. Richard Nixon in 1968 at the you know climax of the counterculture. So the I think you're right to bring up the fact that there can be a difference between who's elected president or where the administrative power is versus where many individuals and even a very large part of the mass consciousness can move in contrast.

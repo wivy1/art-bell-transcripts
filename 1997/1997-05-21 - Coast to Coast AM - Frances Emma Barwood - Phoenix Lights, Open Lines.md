@@ -992,7 +992,7 @@ I would be delighted to.
 She can use the support. It really, it does take a lot, a lot to come forward on something like this. Let me ask you this, Frances: If you had a chance to go back and keep your mouth shut now and not say anything, would you, or would you have? Would you do again the same thing?
 
 [01:08:58] Frances Emma Barwood:  
-I'd do the same thing. One of the other things that I asked about that got me in a lot of trouble too was when I first discovered that they had those metallic strips and dollars,
+I'd do the same thing. One of the other things that I asked about that got me in a lot of trouble too was when I first discovered that they had those metallic strips in dollars?
 
 [01:09:08] Art Bell:  
 Yes,
@@ -2500,10 +2500,22 @@ I missed your show last night. The first couple hours, I have a question and a c
 She well, she's in Eastern Canada, and she acquired her own information through investigation. And I take it you know generally what the subject was.
 
 [02:34:21] Caller 23 (Kathy):  
-I caught an article a few days ago in a weekly paper here about you know cannibalism, and so I thought maybe that's what you basically were talking about.
+I caught an article a few days ago in a weekly paper here
+
+[02:34:24] Art Bell:  
+Uh-huh.
+
+[02:34:24] Caller 23 (Kathy):  
+About, you know, cannibalism, and so I thought maybe that's what you basically were talking about.
 
 [02:34:30] Art Bell:  
-It was called her book is called Food Pets Die For. Rendering. Rendering, and basically it suggests that that pets are used as pet food.
+It was called- her book is called Food Pets Die For.
+
+[02:34:35] Caller 23 (Kathy):  
+Rendering.
+
+[02:34:36] Art Bell:  
+Rendering, and basically it suggests that that pets are used as pet food.
 
 [02:34:48] Caller 23 (Kathy):  
 Yeah.
@@ -2620,10 +2632,16 @@ Gets away with what?
 Gets away with adultery and the good old boys club.
 
 [02:41:32] Caller 25 (J.C.):  
-This is burning hell. This is how this is how the whole New World Order. What this is all about is breaking down our military with immoral, evil people.
+This is burning hell. This is how this is how the whole New World Order.
+
+[02:41:36] Art Bell:  
+Well, at least you're consistent.
+
+[02:41:36] Caller 25 (J.C.):  
+What this is all about is breaking down our military with immoral, evil people.
 
 [02:41:41] Art Bell:  
-Not least, you're consistent there.
+Well, at least you're consistent there.
 
 [02:41:42] Caller 25 (J.C.):  
 Well, she she.
@@ -2641,10 +2659,16 @@ You shoot cats?
 They go squawling out of there at a million miles an hour. It's the funniest thing I've ever seen in my life.
 
 [02:42:03] Art Bell:  
-Praise the Lord and pass the pellets, huh? Well,
+Praise the Lord and pass the pellets, huh?
 
 [02:42:05] Caller 25 (J.C.):  
-When they're the devil's when they're the devil's animals, it's okay to eviscerate and destroy them. The devil's animals. And in yours, you you you and your your guests have just been more subversive, and you're getting you're getting way you're getting crazier than I've even thought that you could be.
+Well, they're- when they're the devil's- when they're the devil's animals, it's okay to eviscerate and destroy them.
+
+[02:42:11] Art Bell:  
+The devil's animals.
+
+[02:42:13] Caller 25 (J.C.):  
+And in yours, you you you and your your guests have just been more subversive, and you're getting you're getting way you're getting crazier than I've even thought that you could be.
 
 [02:42:22] Art Bell:  
 You really do love me, don't you?
@@ -2728,13 +2752,19 @@ You know what? You've seen too much Star Trek.
 You're my kind of guy.
 
 [02:44:18] Caller 25 (J.C.):  
-You've seen way too much Star Trek, and you're probably smoking reefer, and you're just you're out of your mind with all this craziness, and you're just really going over the edge. Over the edge. You just can't seem to contain yourself anymore.
+You've seen way too much Star Trek, and you're probably smoking reefer, and you're just you're out of your mind with all this craziness, and you're just really going over the edge.
 
-[02:44:32] Art Bell:  
-Can't. I can't. I'm uncontained, JC. Well,
+[02:44:27] Art Bell:  
+Over the edge.
+
+[02:44:28] Caller 25 (J.C.):  
+You just can't seem to contain yourself anymore.
+
+[02:44:31] Art Bell:  
+I can't. I can't. I'm uncontained, JC.
 
 [02:44:33] Caller 25 (J.C.):  
-I just want to know why you won't talk straight conversation with me.
+Well, I just want to know why you won't talk straight conversation with me.
 
 [02:44:37] Art Bell:  
 Because you don't do it.
@@ -3359,16 +3389,22 @@ An owl.
 Oh, you're kidding!
 
 [03:14:09] Caller 31:  
-I couldn't believe it, and I kind of kept on trying to meditate, but I couldn't meditate because I started giggling, and I was so because they won't come here that they're not here that much in town. And it was the most beautiful owl. And I went to the window, and I just looked at it, and it just stayed there. It didn't move or anything. Well, about three or four weeks ago, on your show, it surprised me because someone on your radio state on your on the I don't remember who it was popped up about owls.
+I couldn't believe it, and I kind of kept on trying to meditate, but I couldn't meditate because I started giggling, and I was so because they won't come here that they're not here that much in town. And it was the most beautiful owl. And I went to the window, and I just looked at it, and it just stayed there. It didn't move or anything. Well, about three or four weeks ago, on your show, it surprised me because someone on your radio state on your on the I don't remember who it was
+
+[03:14:47] Art Bell:  
+Mm-hmm.
+
+[03:14:47] Caller 31:  
+Popped up about owls.
 
 [03:14:49] Art Bell:  
 Owls, yes.
 
 [03:14:50] Caller 31:  
-And I thought, are they?
+And I thought, oy vey, I don't believe it!
 
-[03:14:51] Art Bell:  
-I don't believe it. Well,
+[03:14:53] Art Bell:  
+Well,
 
 [03:14:55] Caller 31:  
 I was really surprised, and that's the first thing I wanted to tell you.

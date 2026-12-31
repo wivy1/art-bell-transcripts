@@ -532,7 +532,7 @@ Where's the evidence that Al Qaeda did it?
 Well, I think there's a ton of evidence.
 
 [00:38:17] Caller 9:  
-They even entered a plane. Did you ever see any film that showed them entering a plane?
+Where's the film to show they even entered a plane? Did you ever see any film that showed them entering a plane? No.
 
 [00:38:22] Art Bell:  
 No, and I have not reviewed. That would be something the FBI would do would review, be review all of those films. I think they have the names of the hijackers that were involved.
@@ -1333,7 +1333,13 @@ All right, so there are two parts to our mind, the binary mind, if you will. One
 Thank you.
 
 [01:53:42] Art Bell:  
-That trick thing is going to bother me until I die, and then definitely afterward. If there's some kind of choice, it's going to drive me nuts. And I hate to hear that there's any substance apparently to it. All right, so our mind divides, right? And is there any modern eyewitness kind of testimony about this, about soul division? Anything? Anybody who's come back and talked about the division of the mind?
+That trick thing is going to bother me until I die, and then definitely afterward. If there's some kind of choice, it's going to drive me nuts. And I hate to hear that there's any substance apparently to it. All right, so our mind divides.
+
+[01:54:01] Peter Novak:  
+Right.
+
+[01:54:01] Art Bell:  
+And is there any modern eyewitness kind of testimony about this, about soul division? Anything? Anybody who's come back and talked about the division of the mind?
 
 [01:54:15] Peter Novak:  
 Actually, there have been a few. I was actually surprised to discover that there were eyewitnesses to this in the modern age. When I had written my first book, I was going purely on circumstantial evidence. I didn't realize that there was actually eyewitness evidence supporting this. I have since discovered that there are a number of near-death experience subjects who have reported having their minds splitting apart after they die. Now, some of these subjects they say they will report that they saw themselves splitting in two. They saw another part of themselves separating, going off in another direction. But there are other reports of near-death experiences where they would actually describe where when their minds divided apart that they would experience or subjectively being in both halves at the same time, but separating and looking at each other. Very strange.

@@ -1910,7 +1910,13 @@ I understand that.
 Yeah, and you know, you talk a lot about actually cause and effect and a person's karma and setting up their next lifetimes. Because when you're looking at that movie you're talking about of your life, it's kind of setting up how you're going to be reborn back into the next lifetime. This is what I believe.
 
 [02:30:52] Dannion Brinkley:  
-Well, you see, I believe a lot of because I listen to people, Brian, and just the people who talk about it, and I listen to them and what they say, and all of a sudden I realize that there's a lot more to this world and who we are as spiritual beings, our options that come to this world. Now, I myself don't believe a lot of the karmic relationship of the Eastern philosophy of reincarnation, but I believe, as a personal place, this is Dannion Brinkley, that it makes more sense than any other theory I've heard before now that we choose to come here and are chosen to come here. That I know, we come prepared. We breathe in for ourselves and out for spirituality.
+Well, you see, I believe a lot of because I listen to people, Brian, and just the people who talk about it, and I listen to them and what they say, and all of a sudden I realize that there's a lot more to this world and who we are as spiritual beings, our options that come to this world. Now, I myself don't believe a lot of the karmic relationship of the Eastern philosophy of reincarnation, but I believe, as a personal place, this is Dannion Brinkley, that it makes more sense than any other theory I've heard before now
+
+[02:31:31] Caller 8 (Dick):  
+Yeah.
+
+[02:31:31] Dannion Brinkley:  
+That we choose to come here and are chosen to come here. That I know. We come per breath. We breathe in for ourselves and out for spirituality.
 
 [02:31:40] Caller 8 (Dick):  
 Well, if we've chosen to come here, then why don't you think that we've already been here before?

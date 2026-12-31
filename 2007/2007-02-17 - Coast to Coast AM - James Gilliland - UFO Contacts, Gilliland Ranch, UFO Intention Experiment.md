@@ -1278,16 +1278,13 @@ If you speak an extraterrestrial language, say something.
 All right, I will, and I want your listeners to concentrate on this because every time I do it, everybody sees something different. But I'll do it now.
 
 [02:05:43] Art Bell:  
-Proceed.
-
-[02:05:44] Caller 10 (Solomon):  
-Proceed.
+Proceed. Proceed.
 
 [02:05:45] Caller 10 (Solomon):  
 Kemeke mbekopose seche te kemeke mbekasaa chia nebekopose septiye kumakasa seche seche kemeke kopoko pose nchintiye kapaswa hasan chete teche pe kama katosh te hele kope to mokomba pasaa chia. Have you ever heard that before?
 
-[02:06:00] Art Bell:  
-I have not, Solomon, and I am duly impressed. Have you, James, heard anything like that ever before?
+[02:06:07] Art Bell:  
+Wow! I have not, Solomon, and I am duly impressed. Have you, James, heard anything like that ever before?
 
 [02:06:16] James Gilliland:  
 You know, actually, I hate to admit it, but I have.
@@ -1296,7 +1293,7 @@ You know, actually, I hate to admit it, but I have.
 You have?
 
 [02:06:21] James Gilliland:  
-I try to stay grounded with all this, but I have words like that coming into my head. I have no idea what they mean, but they come with a feeling. And while he was speaking, I was getting some chills down my.
+I try to stay grounded with all this, but I have words like that coming into my head. I have no idea what they mean, but they come with a feeling. And while he was speaking, I was getting some chills down my back.
 
 [02:06:34] Art Bell:  
 Yeah, I have no idea. You know, I that was out of the blue. I decided to ask him to say something, and you know, obviously, he was prepared, and it came out sounding not like any language I know, but sounding very specific and wow!
@@ -1606,7 +1603,13 @@ But Brooks Agnew, Doctor Agnew, also was here, and he had a very similar experie
 Wow!
 
 [02:29:24] James Gilliland:  
-And there's an incredible transference of consciousness and energy, and after the experience, I had full memory of much of my past, you know, past lives, and some of them weren't even on this planet, and so you know, it completely changed my life when I had the experience.
+And there's an incredible transference of consciousness and energy, and after the experience, I had full memory of much of my past, you know, past lives, and
+
+[02:29:37] Caller 17 (Tracy):  
+Oh!
+
+[02:29:37] James Gilliland:  
+Some of them weren't even on this planet, and so you know, it completely changed my life when I had the experience.
 
 [02:29:44] Caller 17 (Tracy):  
 What do you think that's saying when I dream it, but I didn't have the physical experience like you? Because I've never even heard of that.
@@ -1689,7 +1692,7 @@ All right, first-time caller line, Joe in Florida.
 [02:35:31] Caller 20 (Joe):  
 Hi, Art. Hi, James. Great show. Long-time listener. I got a quick story. When I was nine years old, I was residing in St. Clair Shores, Michigan, and my mother called me home from my friend's house, and it was about five six in the evening. And as I was walking in the front of the house, I heard a humming noise-a deep, low hum.
 
-[02:35:50] Art Bell:  
+[02:35:50] James Gilliland:  
 Mm-hmm.
 
 [02:35:50] Caller 20 (Joe):  

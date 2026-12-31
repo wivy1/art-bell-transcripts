@@ -444,20 +444,20 @@ Except you. All right, hold on, John, hold it right there. You've got to see thi
 
 Back now to John Hutchison, and John, it says here that your effect has been very well documented and seen many times by credentialed scientists and engineers. Now, if a credentialed scientist or engineer were to actually witness what I'm seeing on videotape,
 
-[00:18:26] Art Bell:  
-I'd be
+[00:18:25] John Hutchison:  
+Mm-hmm.
 
-[00:18:30] Art Bell:  
-I'd be real curious what they'd have to say.
+[00:18:26] Art Bell:  
+Uh, I'd be real curious what they'd have to say.
 
 [00:18:33] John Hutchison:  
 Oh, they get very excited. They get extremely excited.
 
 [00:18:37] Art Bell:  
-And right, and
+And right, and-
 
 [00:18:39] John Hutchison:  
-Yeah,
+I mean, yeah.
 
 [00:18:40] Art Bell:  
 And and and say what? I mean, surely they're scientific minds.
@@ -2177,7 +2177,13 @@ Okay.
 Did George inform you that he got some results, or?
 
 [01:34:07] Art Bell:  
-Well, he's already gone. But oh, I'm sorry. But so you were anyway aware of that experiment using microwave?
+Well, he's already gone, but-
+
+[01:34:09] John Hutchison:  
+Oh, I'm sorry.
+
+[01:34:10] Art Bell:  
+But so you were anyway aware of that experiment using microwave?
 
 [01:34:15] John Hutchison:  
 Yeah, yeah.
@@ -2492,7 +2498,7 @@ Well, that's what the doctors. But I had a friend who was sensitive enough to ac
 Really?
 
 [01:47:08] John Hutchison:  
-Yeah. What I did was take a diode, put it on a voltmeter,
+Yeah. What I did was take a diode, put it on a volt-ohm meter,
 
 [01:47:12] Art Bell:  
 Right,

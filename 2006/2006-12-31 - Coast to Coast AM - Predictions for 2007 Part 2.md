@@ -934,7 +934,7 @@ Affecting the poles, the magnetic force field of the Earth,
 But but that would also then affect biological life.
 
 [00:56:21] Caller 19 (Jason):  
-Plants also, yeah, they won't be able to tell which way is north, and it will confuse them, and they'll stress them out, and they'll die off. Also,
+Plants also, yeah, they won't be able to tell which way is north, and it'll confuse them, and it'll stress them out, and they'll die off also.
 
 [00:56:30] Art Bell:  
 Well, I think at this point we can expect almost anything from the sun. We're at the dead bottom of the solar cycle, and weird things are happening.

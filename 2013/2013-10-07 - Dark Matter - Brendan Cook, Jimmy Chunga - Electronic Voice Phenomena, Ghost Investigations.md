@@ -1892,7 +1892,7 @@ Uh-oh.
 Oh, very clear. I heard a squelch break. So obviously, yeah, you were messing with the radio or somebody, but that's not where this voice came from. Very clearly, it is not where this voice came from.
 
 [01:59:01] Brendan Cook:  
-Yeah, no, I did not. When I said I was in that house, I did not hear that at the time. I heard the radio messing up, and at one point, I heard it's almost like the spirit box thing again. That where we talked about it, and you know, we heard
+Yeah, no, I did not. When I said I was in that house, I did not hear that at the time. I heard the radio messing up, and at one point, I heard it's almost like the spirit box thing again. That where we talked about it, and you know, we heard different voices.
 
 [01:59:15] Art Bell:  
 Yeah, but you don't find these until hours and hours and hours, if not days later.
@@ -2333,13 +2333,13 @@ She knows you're alone. She knows you're alone. She knows you're alone.
 You're alone. Yeah, that's right. She knows you're alone. When I was young, we lived in a place called Blue Ridge Summit, Pennsylvania, or Maryland, depending on how you want to look at it. The state line and the Mason-Dixon ran right through the middle of our house, and it was a big old house with 35 rooms, seven bathrooms, and secret passageways that were used for the slaves that were escaping. It was part of the whole train that allowed slaves to make their way north, and we had secret passages all over that house. It would have been such a wonderful place for you all to go and do some recording.
 
 [02:22:34] Jimmy Chunga:  
-I'm salivating. Yeah, it's like
+I'm salivating.
 
 [02:22:36] Brendan Cook:  
-Now we're kind of jealous.
+Yeah, yeah, it's like now we're kind of jealous, so-
 
 [02:22:38] Art Bell:  
-So yeah, she knows you're alone. Okay, I'm going to do it once more so everybody gets it straight. Here it is.
+Yeah, she knows you're alone. Okay, I'm going to do it once more so everybody gets it straight. Here it is.
 
 [02:22:49] Brendan Cook (recording):  
 Are you by yourself? How big are you?
@@ -2657,7 +2657,13 @@ He broke my neck. He broke my neck. He broke my neck.
 Very, very clear. He broke my neck. Now, do you know if there was some kind of crime?
 
 [02:43:26] Brendan Cook:  
-Yeah. Yeah, oh yeah, there was absolutely a crime in that building. There was-I mean, this place, like Jimmy, it's-I mean, it's everything from a stock exchange building and stock livestock to, sure, you know, mental institution. There was a double homicide. There were suicides, and we found out one of the homicides was a guy breaking a woman's neck. So this, you could almost consider this contemporary information because we didn't know that at the time.
+Yeah. Yeah, oh yeah, there was absolutely a crime in that building. There was-I mean, this place, like Jimmy, it's-I mean, it's everything from a stock exchange building and stock livestock to-
+
+[02:43:42] Art Bell:  
+Sure.
+
+[02:43:43] Brendan Cook:  
+You know, mental institution. There was a double homicide. There were suicides, and we found out one of the homicides was a guy breaking a woman's neck. So this, you could almost consider this contemporary information because we didn't know that at the time.
 
 [02:44:06] Art Bell:  
 Ah.
@@ -3106,10 +3112,10 @@ Got it. All right. So I think number two is on the ID. Well, yes. Clearly, they 
 Well, yeah, yeah, and we've identified family members that know who again. I think it was voice number three. No, actually, I think it was voice number five that we played the answering machine recording.
 
 [03:09:13] Art Bell:  
-Right,
+Right, right.
 
 [03:09:14] Brendan Cook:  
-Right. And people identified that as
+And people identified that as
 
 [03:09:16] Art Bell:  
 Okay. All right, and what about the temperature? What about temperature change?
@@ -3424,7 +3430,13 @@ Well, I think it's good, too.
 I think it's good to kind of walk that line, you know. You, in order to be willing to believe, you've also got to be willing to not believe, you know. You've got to get that kind of that barometer, like right there in the middle.
 
 [03:26:24] Brendan Cook:  
-Exactly, and I mean, you know, I know that better than anybody because I've been doing this for how long, and I'm still not sure I believe how long.
+Exactly, and I mean, you know, I know that better than anybody because-
+
+[03:26:28] Jimmy Chunga:  
+Yeah.
+
+[03:26:29] Brendan Cook:  
+I've been doing this for how long, and I'm still not sure I believe how-
 
 [03:26:32] Jimmy Chunga:  
 Well, your barometer's more towards I don't believe, but yeah,

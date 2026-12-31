@@ -604,10 +604,16 @@ Absolutely, I mean, it's accentuated by the internet because of two things. Basi
 Right.
 
 [00:57:13] Neil Sanders:  
-Two, you've got an audience. Even though you're on your own, you've got an audience of peers that you don't want to be. You don't want to come across as a punk, do you? Like, do you know what I mean? And you've got to impress these people. Or psychologically, it's a very, very strange thing. Some like trolling somebody or putting a negative comment on the internet. To do it, you just go ah done. You never think about it again. But the person that's receiving that has to read that and take it in and stuff like that. And it's like a sort of missile that's been launched into their private world. Like a drive-by heckling almost-and then you're sort of left with all that wave of indignation and nowhere to get it. The internet itself, when it when you come to things like that, is terrible because basically all it does is build narcissism-a sort of strange smiling depression where you've got these narcissists who are feeling inadequate because of the conversations that they're having and everybody else basically hyping up their existence, you know, using the best photographs and such like that. And this is the point, but again, it preys on people's insecurities.
+Two, you've got an audience. Even though you're on your own, you've got an audience of peers that you don't want to be. You don't want to come across as a punk, do you? Like, do you know what I mean? And you've got to impress these people. Or psychologically, it's a very, very strange thing. Some like trolling somebody or putting a negative comment on the internet. To do it, you just go ah done. You never think about it again. But the person that's receiving that has to read that and take it in and stuff like that. And it's like a sort of missile that's been launched into their private world. Like a drive-by heckling almost-and then you're sort of left with all that wave of indignation and nowhere to get it. The internet itself, when it when you come to things like that, is terrible because basically all it does is build narcissism-a sort of strange smiling depression where you've got these narcissists who are feeling inadequate because of the conversations that they're having and everybody else basically hyping up their existence, you know, using the best photographs and such like that. And-
+
+[00:58:17] Art Bell:  
+Okay, well, Neil.
+
+[00:58:17] Neil Sanders:  
+This is fine, but again, it preys on people's insecurities.
 
 [00:58:19] Art Bell:  
-All this said, all this said, and what's going on in the internet again from a mind control perspective or a propaganda perspective, if you want to look at it that way, how do we combat what they're doing? There has got to be a mind control solution for what they're doing.
+Yeah. All this said, all this said, and what's going on in the internet again from a mind control perspective or a propaganda perspective, if you want to look at it that way, how do we combat what they're doing? There has got to be a mind control solution for what they're doing.
 
 [00:58:40] Neil Sanders:  
 Well, I mean, there's lots. I mean, you could wipe their mind. I mean, how
@@ -1469,7 +1475,7 @@ Yeah, that last caller you had talking about unity participation, thread. It sou
 I'm sorry. The last what?
 
 [02:13:51] Caller 5:  
-He sounded like he was the last to be picked in PE. It sounds like
+He sounded like he was the last to be picked in PE. It sounds like he was calling from his-
 
 [02:13:57] Art Bell:  
 No comment.

@@ -2293,7 +2293,13 @@ So a reporter like Bernstein or Woodward or whoever, you're looking for somebody
 Yeah, I'd give them all the clues. In less than six months, they could blow the lid off the cosmic Watergate.
 
 [02:53:17] Art Bell:  
-Okay, buddy. I want to thank you for being here, and it's always a pleasure. Stanton Friedman. Good night.
+Okay, buddy. I want to thank you for being here, and-
+
+[02:53:20] Stanton Friedman:  
+My pleasure.
+
+[02:53:20] Art Bell:  
+It's always a pleasure. Stanton Friedman. Good night.
 
 [02:53:22] Stanton Friedman:  
 Good night.

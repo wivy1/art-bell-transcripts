@@ -343,7 +343,13 @@ Okay. Well, listen, hon, you're on my international line.
 I know. I called the wrong number. Am I going to get in trouble?
 
 [00:30:40] Art Bell:  
-No, you can't. You're not going to get in trouble. No, you're not going to get in trouble. But you're also unfortunately going to have to call the right number. I'm sorry, but that is for people outside the country, and I'm not exactly sure how you even got in on that line. To be honest, east of the Rockies, you're on the air.
+No, you can't. You're not going to get in trouble.
+
+[00:30:41] Caller 9 (Shanelle Monroe):  
+I couldn't figure out what number to write down.
+
+[00:30:43] Art Bell:  
+No, you're not going to get in trouble. But you're also unfortunately going to have to call the right number. I'm sorry, but that is for people outside the country, and I'm not exactly sure how you even got in on that line. To be honest, east of the Rockies, you're on the air.
 
 [00:30:57] Caller 10 (Paul):  
 Hello, Art. How are you doing tonight?
@@ -1335,7 +1341,13 @@ Well, happy birthday.
 Thank you. Thank you. Is there a way to defeat an enemy? Let's say an enemy has an image of me, and they're sticking nails in it. How do I defeat it?
 
 [01:56:41] Evelyn Paglini:  
-Well, I'll tell you. If you cannot get okay an object of theirs, meaning you know something that belongs to them or a picture of them, then what you must do to defeat them is to do a psychic self-defense or cleansing of yourself, meaning you're going to remove that which has been placed upon you, and like a mirror or a boomerang, you're going to send it back to the sender.
+Well, I'll tell you. If you cannot get
+
+[01:56:45] Caller 13 (Barbara):  
+Mm-hmm.
+
+[01:56:45] Evelyn Paglini:  
+Okay, an object of theirs, meaning you know something that belongs to them or a picture of them, then what you must do to defeat them is to do a psychic self-defense or cleansing of yourself, meaning you're going to remove that which has been placed upon you, and like a mirror or a boomerang, you're going to send it back to the sender.
 
 [01:57:08] Caller 13 (Barbara):  
 Okay.
@@ -1386,7 +1398,13 @@ Hi.
 That's good. My question is kind of a general question, but how do you just view movies and motion pictures and Hollywood's portrayal of magic to actual magic?
 
 [01:58:34] Evelyn Paglini:  
-Well, I'll tell you, lately, okay, and I'll say some of the television shows and some of the movies are giving more precise information. There is an awful lot to magic that people do not recognize, and so I think they're tablespooning it. Now, yes, there are times that they exaggerate, but believe me, there is more than meets the eye out there.
+Well, I'll tell you,
+
+[01:58:36] Art Bell:  
+Yes.
+
+[01:58:36] Evelyn Paglini:  
+Lately, okay, and I'll say some of the television shows and some of the movies are giving more precise information. There is an awful lot to magic that people do not recognize, and so I think they're tablespooning it. Now, yes, there are times that they exaggerate, but believe me, there is more than meets the eye out there.
 
 [01:59:02] Art Bell:  
 Evelyn, have you ever been asked to consult for television or motion picture?
@@ -1419,16 +1437,28 @@ Well, if it was the real Grim Reaper, that is the person who is either giving yo
 Huh.
 
 [02:00:26] Evelyn Paglini:  
-If you felt real drained of energy, okay, after he removed his hands from your shoulder, then what he was doing was marking you. In other words, you're a sensitive, and so therefore you probably get an awful lot of intuition and premonitions of things to come.
+If you felt real drained of energy, okay, after he removed his hands from your shoulder, then what he was doing was marking you. In other words, you're a sensitive, and so therefore
+
+[02:00:40] Caller 15 (Billy):  
+Yeah.
+
+[02:00:40] Evelyn Paglini:  
+You probably get an awful lot of intuition and premonitions of things to come.
 
 [02:00:46] Caller 15 (Billy):  
-Yes,
+Yes.
 
 [02:00:46] Evelyn Paglini:  
-That's why you're marked, honey. In other words, that's one that they will watch you. They will watch your development. You're a very sensitive person. I would certainly start keeping a journal.
+Uh-huh. That's why you're marked, honey. In other words, that's one that they will watch you. They will watch your development. You're a very sensitive person. I would certainly start keeping a journal.
 
 [02:00:58] Caller 15 (Billy):  
-Okay, I've seen lots of ghosts and stuff, you know, too.
+Okay.
+
+[02:00:58] Art Bell:  
+I wonder-
+
+[02:00:59] Caller 15 (Billy):  
+Yeah, I've seen lots of ghosts and stuff, you know, too.
 
 [02:01:03] Art Bell:  
 Okay, well there you are. You just confirmed what she said. I wonder, Evelyn, how many people? I mean, that lady, for example, said, "Look, the Grim Reaper grabbed me." Well, something grabbed her, and you know, she kind of put together. I think it was a Grim Reaper, but it could have been anything, right?
@@ -1785,7 +1815,13 @@ Actually, I think that it is.
 Oh
 
 [02:21:25] Art Bell:  
-In the West, for example, August and September would be very dry, very dry months if it's hot and it's going to be hot.
+In the West, for example,
+
+[02:21:27] Caller 24 (Stephanie):  
+Okay.
+
+[02:21:27] Art Bell:  
+August and September would be very dry, very dry months if it's hot and it's going to be hot.
 
 [02:21:32] Caller 24 (Stephanie):  
 Okay, well-

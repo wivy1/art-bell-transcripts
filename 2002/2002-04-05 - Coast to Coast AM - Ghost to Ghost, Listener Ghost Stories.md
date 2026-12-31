@@ -475,7 +475,13 @@ I had several on the job, but actually, the one I was going to talk about was wh
 Fire away.
 
 [00:48:20] Caller 3:  
-I'm not going to waste time or anything, but when I was a child, I was about six or seven years, and it was right after an experience that I had two years prior with a miracle with the religious person. Okay. Okay. And we had moved into this new house, and everything that happened in this house was really odd. I remember every Halloween, every really evil thing that went on-I remember. I don't remember Christmas or anything. Nice in the house.
+I'm not going to waste time or anything, but when I was a child, I was about six or seven years, and it was right after an experience that I had two years prior with a miracle with the religious person. Okay?
+
+[00:48:37] Art Bell:  
+Okay.
+
+[00:48:38] Caller 3:  
+And we had moved into this new house, and everything that happened in this house was really odd. I remember every Halloween, every really evil thing that went on-I remember. I don't remember Christmas or anything. Nice in the house.
 
 [00:48:55] Art Bell:  
 Give me any specific. We don't have a lot of time.
@@ -487,7 +493,13 @@ Well, make a long story short. I just went to bed and I'd laid down. I was about
 Oh yes.
 
 [00:49:20] Caller 3:  
-Except the weird thing about this one was it wasn't a hazy glow or anything like that. It actually-it was. I call it a demon, but I had laid down. Well, not even closed my eyes.
+Except the weird thing about this one was it wasn't a hazy glow or anything like that. It actually-it was. I call it a demon, but I had laid down.
+
+[00:49:31] Art Bell:  
+Well-
+
+[00:49:31] Caller 3:  
+I had not even closed my eyes.
 
 [00:49:33] Art Bell:  
 Could you actually describe what it looked?
@@ -499,7 +511,13 @@ Oh, absolutely.
 What absolutely? And then do it.
 
 [00:49:36] Caller 3:  
-What had happened was it stepped in my door. It was.
+What had happened was it stepped in my door.
+
+[00:49:37] Art Bell:  
+What-
+
+[00:49:38] Caller 3:  
+It was-
 
 [00:49:39] Art Bell:  
 Tell me what it looked like.
@@ -514,16 +532,22 @@ Oh, brother.
 And it was a demonic look. It had hair. When I first saw Cujo, it had muddy, bloody, matted, just like Cujo had after he attacked all the people. And when it walked in, I smelled the odor of what I call pure death. If I ever smelled it again, I'd probably get sick. It walked into my room. It looked at me, and it had fangs on the front of the on the bottom jaw that went straight up.
 
 [00:50:12] Art Bell:  
-You're a police officer.
+You're a police officer. You know what-
 
 [00:50:13] Caller 3:  
-You know it absolutely.
+Yes, absolutely.
 
 [00:50:14] Art Bell:  
 You know what death smells like, though.
 
 [00:50:15] Caller 3:  
-Oh, absolutely, absolutely. And but I, you know, I hadn't smelled that at six or seven years old, but and I've not smelled anything like it since. But and the top things went straight down, had long fingernails, and it came in and looked at me, and walked toward my bed. And the only thing I could think of to do was cover my eyes and start praying, and which I did. And it leaned over me and was.
+Oh, absolutely, absolutely.
+
+[00:50:17] Art Bell:  
+Yeah.
+
+[00:50:18] Caller 3:  
+And, but I, you know, I hadn't smelled that at six or seven years old, but and I've not smelled anything like it since. But and the top fangs went straight down, had long fingernails, and it came in and looked at me, and walked toward my bed. And the only thing I could think of to do was cover my eyes and start praying, and which I did. And it leaned over me and was.
 
 [00:50:40] Art Bell:  
 Officer, hold it right there. We're at the top of the hour.
@@ -679,7 +703,13 @@ Hey, how you doing, Art?
 All right, sir.
 
 [01:13:22] Caller 5 (Joe):  
-This is Joe, and I'm in Harrisburg, Oregon. Yes, can you hear me on KPNW?
+This is Joe, and I'm in Harrisburg, Oregon.
+
+[01:13:25] Art Bell:  
+Yes.
+
+[01:13:26] Caller 5 (Joe):  
+Listening to you on KPNW.
 
 [01:13:27] Art Bell:  
 Yes, sir.
@@ -691,10 +721,16 @@ I have a ghost attack story, actually.
 Oh.
 
 [01:13:31] Caller 5 (Joe):  
-Before I lived in Harrisburg, I lived in a little town called Cottage Grove, and there's a lot of mines in that area. Old, like mines.
+Before I lived in Harrisburg, I lived in a little town called Cottage Grove, and there's a lot of mines in that area. Old, like mines. You know, mining and stuff.
 
 [01:13:38] Art Bell:  
-That's kind of Cottage Grove, Oregon. Yeah. Yeah. Okay.
+That's Cottage Grove, Oregon?
+
+[01:13:40] Caller 5 (Joe):  
+Yeah.
+
+[01:13:41] Art Bell:  
+Yeah, okay.
 
 [01:13:42] Caller 5 (Joe):  
 You know what that is?
@@ -853,7 +889,7 @@ Oh, hi. Okay. I'm an over road truck driver, and I get you on a I got an FM radi
 Right.
 
 [01:18:09] Caller 6:  
-And anyway, I came with my husband, so we're coast to coast.
+And anyway, I team with my husband, so we're coast to coast.
 
 [01:18:14] Art Bell:  
 Where? What part of the world are you in now?
@@ -2056,13 +2092,19 @@ To reach Art Bell in the Kingdom of Nye from Washington. Dial one eight seven tw
 Now, normally the island of Guam runs us since you know such a different times on they Guam runs us on a time delay basis, but today, tonight, this evening in Guam, actually, they're running us live, and they're doing so because they have a particularly haunted island. I now understand why they wanted to run this show live. Obviously, based on the phone calls we've got, and so I'm holding the first-time caller line open for only people calling from Guam. It'll cost you, but I'll get you on right away. The number is area code 775-727-1222. Only if you're on Guam now. PJ from Texas asks Blasny. Everybody in Guam is mentioning these. Duendes. D-U-E-N-D-E-S. Duendes. He says is the Latin word for elf or troll or fairy. Duendes. Isn't that interesting? Everybody who's been calling from Guam has been mentioning that name. I was wondering what it was. It has a Latin meaning. So, in a moment, we get back to it. There's a ghost manifestation. I'm particularly interested in that. Attacks, that sort of thing. Stay right where you are. Don't move. If you dare, turn the lights down a little bit. Other than that, don't move. Would you like to lose weight? And listen to me. Because I know how you can do it. It's Ultimate Slim, and it darn well works. It's a fat burner. You know what fat burners are, right? They're things that absolutely get your metabolic rate going faster, and so as a result, you know, I mean, everything's going faster, and so you're burning away fat, even if you're relatively sedentary, around a lot like I do doing the talk show. You're going to lose weight. Number two, it gets rid of your water weight right away, so you see the inches disappear. You're immediately encouraged, and then better, even better than that, it reduces your appetite, even sugar cravings. And so you're not dying to go get something to eat. You're having an easy time of it, and you are losing weight. How it works, and it works. Now include it with your order, $30 value Ultimate Slim PM. Ultimate Slim during the day, Ultimate Slim PM when you go to bed at night. It keeps your metabolic rate high, and you burn fat while you sleep. So if you'd like to give it a try, here's number: 1-800-557-4627. That's 1-800-557-4627. You will lose weight. Now, here's one more little item for you, and it's a cleaning product. We've never had a cleaning product really on the air before that I know. Certainly, I've never advertised one. That's a great one to have on. It's called Grease Lightning, and it's the only cleaning product that you need to own. It will clean everything you have. If you're already a Grease Lightning fan, then I don't know, tell your friends. But if you've never tried Grease Lightning, listen to me. It will everything you've got. You can buy one thing, bring it home. That's it. Clean everything: kitchens, bathrooms, tubs, tile, patio furniture, and so much more. It's not abrasive. It will just-it's the most magical thing you've ever seen in your whole life. It will literally clean everything. So go to the store. That's where you're going to find it. I don't have a phone number for you. It's everywhere across the U.S. Just go to the store, find Grease Lightning, or buy that first. If I'm wrong, you can always go buy that whole array of other stuff you would buy to you know do your normal spring cleaning. That's my recommendation. Go to the store, get Grease Lightning, and then once you do, you'll realize you don't have to bother with any of the rest because that will get the job done. Whatever the job is, it's called Greased Lightning. And back into the night we go. Even on the island of Guam, where we're being carried live at the moment, it's now night has fallen. I'm sure. Wildcard line, you're on the air. Hello.
 
 [03:01:54] Caller 18:  
-Good morning, how are you doing?
+Good morning, Art. How you doing?
 
 [03:01:56] Art Bell:  
-I'm all right. You're out there in a truck somewhere.
+I'm all right. You're out there in a truck somewhere, eh?
 
 [03:01:58] Caller 18:  
-Yes, I am. I'm here in, let's say, the Midwest. We'll call it Southern Illinois by now. All right, do away where I'm at.
+Yes, I am. I'm here in, let's say, the Midwest. We'll call it Southern Illinois so I don't have to
+
+[03:02:04] Art Bell:  
+All right, sir.
+
+[03:02:04] Caller 18:  
+Give away where I'm at.
 
 [03:02:05] Art Bell:  
 All right, go ahead.
@@ -2188,7 +2230,13 @@ You know, all I can say is, if you come to Guam, you'll understand why it become
 Okay. What has happened to you?
 
 [03:07:42] Caller 19:  
-A variety of things. That's what I was going to ask you. I'm doing this. My wife begged me to call you. Okay. Give me some of my stories. I mean, I've had. I could pass a phone around in my room, and just every single family member could tell you a different thing that happened to them. I had different things. One of the most noticeable ones was I was living with my sister and my then fiance in an apartment, and this is in the more, but urban part of Guam, and we had something in the house, and it ended up it would leave bruises on my wife. My sister had seen it actually appear to her.
+A variety of things. That's what I was going to ask you. I'm doing this. My wife begged me to call you.
+
+[03:07:48] Art Bell:  
+Okay.
+
+[03:07:48] Caller 19:  
+Give me some of my stories. I mean, I've had. I could pass a phone around in my room, and just every single family member could tell you a different thing that happened to them. I had different things. One of the most noticeable ones was I was living with my sister and my then fiance in an apartment, and this is in the more, but urban part of Guam, and we had something in the house, and it ended up it would leave bruises on my wife. My sister had seen it actually appear to her.
 
 [03:08:19] Art Bell:  
 It would leave bruises on your wife. Now, right?
@@ -2374,7 +2422,13 @@ With the exception of the fact that we're holding open the first-time caller lin
 Guy from Motel Six does a good modem connecting sound for a human. This is interesting. From Nia, young lady named Nia in Phoenix, Arizona, who says my Native American tribe have the duendes too. We call them little people. They do the same things. Back to the lady we were talking to before the break and your daughter? What has happened to your daughter, ma'am? I mean, if she was raped, attacked, what did you report this? How did you handle it?
 
 [03:28:38] Caller 21 (Kay):  
-Well, I took her to a doctor. It's not a physical. She says she feels it. You know, she says he holds her down. She can't scream. She can't move. Right. She feels it, but there's not a physical type of.
+Well, I took her to a doctor. It's not a physical. She says she feels it. You know, she says he holds her down. She can't scream. She can't move.
+
+[03:28:49] Art Bell:  
+Right.
+
+[03:28:49] Caller 21 (Kay):  
+She feels it, but there's not a physical type of.
 
 [03:28:53] Art Bell:  
 In other words, the doctor couldn't find.
@@ -2566,7 +2620,19 @@ And, well, we're raised on Guam to respect the taotaomonas. Those are our ancien
 Well, I'd like to ask one question, if I might. The island is a fairly small island. How much of your island is covered by tropical forest?
 
 [03:37:28] Caller 24:  
-The entire island is almost yes. Okay. Yeah, it's a. We have a lot of built-up population around here. We call little villages, but yeah, there is a lot of ancient area that still is untouched beaches, pristine property that isn't touched. Got. So the Americans who come to Guam love to go back into these untouched places for tours, and unfortunately, this one lady was loud and boisterous and just was walking through there like nothing. And the next day, she woke up covered in bruises at the bottoms of her legs, and we tried to match it with. They were like fingerprints. Someone was trying to grab her from behind as she walked through, and from the calf, from her ankles up to her calf, up her thighs, were these dark, dark bruises of fingerprints.
+The entire island is almost, yes.
+
+[03:37:31] Art Bell:  
+Okay.
+
+[03:37:32] Caller 24:  
+Yeah, it's a- We have a lot of built-up population around here. We call little villages, but yeah, there is a lot of ancient area that still is untouched beaches, pristine property that isn't touched.
+
+[03:37:46] Art Bell:  
+Gotcha.
+
+[03:37:46] Caller 24:  
+So the Americans who come to Guam love to go back into these untouched places for tours, and unfortunately, this one lady was loud and boisterous and just was walking through there like nothing. And the next day, she woke up covered in bruises at the bottoms of her legs, and we tried to match it with. They were like fingerprints. Someone was trying to grab her from behind as she walked through, and from the calf, from her ankles up to her calf, up her thighs, were these dark, dark bruises of fingerprints.
 
 [03:38:20] Art Bell:  
 Oh my!

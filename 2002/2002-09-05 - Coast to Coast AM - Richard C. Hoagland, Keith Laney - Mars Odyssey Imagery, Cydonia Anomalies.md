@@ -1813,11 +1813,8 @@ Okay. So.
 [01:08:07] Art Bell:  
 That's an easy call. It's either real or it's not.
 
-[01:08:09] Art Bell:  
-All right.
-
-[01:08:10] Richard C. Hoagland:  
-So we have to somehow decide, based on the source of where Keith Laney got this, which was from the official THEMIS website, right?
+[01:08:09] Richard C. Hoagland:  
+All right. So we have to somehow decide, based on the source of where Keith Laney got this, which was from the official THEMIS website, right?
 
 [01:08:19] Keith Laney:  
 Sir, it was.
@@ -2516,7 +2513,7 @@ And -
 But will not come on air and charge this. Will not defend his position.
 
 [01:35:29] Art Bell:  
-And somebody calling himself that, or somebody in that chat room, hears that it's just a big problem, Richard.
+And somebody calling himself that, or somebody in that chat room, here's the- that's just a big problem, Richard.
 
 [01:35:36] Keith Laney:  
 Mm-hmm.
@@ -2524,8 +2521,11 @@ Mm-hmm.
 [01:35:36] Art Bell:  
 It's a big problem. You there's just no way you know who's for sure who's on the other side of that keyboard.
 
+[01:35:42] Richard C. Hoagland:  
+That's not true.
+
 [01:35:42] Keith Laney:  
-That's not all. That politics aside, are I got this image from the THEMIS website on July the 25th at 10:27.
+All that politics aside, Art, I got this image from the THEMIS website on July the 25th at 10:27.
 
 [01:35:52] Art Bell:  
 Or, or you got redirected to a new- another website.
@@ -3902,7 +3902,19 @@ And telling us everything. All right, thank you. Thanks, Keith.
 Right, right. Thank you.
 
 [02:36:35] Art Bell:  
-So there goes Keith. Now, I just want to take a couple of calls, Richard, and just like get a little reaction from the audience. That's all. All right. Let's try it. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
+So there goes Keith. Now, I just want to take a couple of calls, Richard, and just like get a little-
+
+[02:36:40] Richard C. Hoagland:  
+Sure.
+
+[02:36:40] Art Bell:  
+Reaction from the audience. That's all.
+
+[02:36:42] Richard C. Hoagland:  
+Well-
+
+[02:36:42] Art Bell:  
+All right. Let's try it. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [02:36:48] Caller 2 (Steve):  
 Hi, Art. Hi, Richard. How are you guys doing?

@@ -368,7 +368,7 @@ Wood dust.
 Wood dust.
 
 [00:12:28] Mel Waters:  
-Wood dust.
+Wood dust. There- it's like-
 
 [00:12:28] Art Bell:  
 So in other words, his cabin disintegrated.
@@ -1207,10 +1207,10 @@ It scared us so badly that we essentially signed treaties to stop doing it. That
 Well, it was getting close to developing a doomsday machine. I mean, there's a point that's reached to where the things that you're making are nonsensical because if they get loose, you yourself don't have defenses against it.
 
 [01:01:20] Art Bell:  
-Well, if you've got some hungry Russian scientists, Ed, and you get them to Iraq and you begin to help them lead the high life for a while, and you want them to develop something really awful. Presumably, they would have the expertise to do that, and no compunction
+Well, if you've got some hungry Russian scientists, Ed, and you get them to Iraq and you begin to help them lead the high life for a while, and you want them to develop something really awful. Presumably, they would have the expertise to do that.
 
 [01:01:41] Edward A. Dames:  
-Not to debrief many Russian defectors from.
+And no compunction not to. I debriefed many Russian defectors from a biological warfare program.
 
 [01:01:45] Art Bell:  
 I mean, is this about what we're? I mean, is this really? I've been trying to figure out, Ed. No one's told me exactly why we're about to go to war. If they've got something of this magnitude, then I understand why we're about to go to war. If that's true, then why don't they tell us?
@@ -1681,16 +1681,22 @@ Yeah. So you'll be. In other words, this is the road you're now pursuing. Contac
 That's almost 80%. We. I'm still. I stopped teaching professional courses. I'm only teaching workshops now, once a month, again for the next three months: Portland, Albuquerque, and Seattle.
 
 [01:32:24] Art Bell:  
-Yeah, it's interesting. I got an email from one of your students who said, "Boy, you're hard on your students." He said, "But he said, you know, he deserved it. That you picked up a paper and made a disparaging comment about some of his work." He said, "You're a tough taskmaster," but he had good things to say. You know, he was at one of your workshops.
+Yeah, it's interesting. I got an email from one of your students who said, "Boy, you're hard on your students." He said, "But he said, you know, he deserved it. That you picked up a paper and made a disparaging comment about some of his work." He said, "You're a tough taskmaster," but he had good things to say. You know, he was at one of your-
+
+[01:32:44] Edward A. Dames:  
+Workshops.
 
 [01:32:45] Art Bell:  
-Yes.
+Yes. Yeah.
 
 [01:32:45] Edward A. Dames:  
 Yeah, not a professional course.
 
+[01:32:47] Art Bell:  
+Yeah.
+
 [01:32:47] Edward A. Dames:  
-The workshops. I'm just as tough in the workshops as I am. I mean, I can't teach you how to run with the big dogs in the workshops, but I sure as heck am going to make sure that you don't leave until you get the skills down. Because if my students in the workshops fail, it's my fault, not theirs. I'm a bad teacher. I'm going to make sure they represent, you know, the skill they can leave with the skills.
+The workshops, I'm just as tough in the workshops as I am. I mean, I can't teach you how to run with the big dogs in the workshops, but I sure as heck am going to make sure that you don't leave until you get the skills down. Because if my students in the workshops fail, it's my fault, not theirs. I'm a bad teacher. I'm going to make sure they represent, you know, the skill they can leave with the skills.
 
 [01:33:08] Art Bell:  
 Very interesting.
@@ -2827,10 +2833,22 @@ Yeah, satellites have to know where to look.
 Yeah, well, we can point them right there. I'm saying there's an engine and that part of a wing. The rest has fallen off into the-
 
 [02:40:47] Art Bell:  
-But basically, you didn't go there, or you didn't do it because financing for that fell through. But you still maintain you know exactly where.
+But basically, you didn't go there, or you didn't do it because financing for that fell through.
+
+[02:40:51] Edward A. Dames:  
+Correct.
+
+[02:40:52] Art Bell:  
+But you still maintain you know exactly where.
 
 [02:40:54] Edward A. Dames:  
-Absolutely, and yeah, that's where a thousand. The engine, one of the engines for that Electra, for her Electra, is right still on the reef to the west side of Kuria Atoll in the country of Kiribati, which is now- two more years of global warming will be completely underwater except for two islands.
+Absolutely.
+
+[02:40:55] Art Bell:  
+And that's where-
+
+[02:40:55] Edward A. Dames:  
+It's right, yeah. It's within a thous- The engine, one of the engines for that Electra, for her Electra, is right still on the reef to the west side of Kuria Atoll in the country of Kiribati, which is now- two more years of global warming will be completely underwater except for two islands.
 
 [02:41:13] Art Bell:  
 So somebody better get to it.

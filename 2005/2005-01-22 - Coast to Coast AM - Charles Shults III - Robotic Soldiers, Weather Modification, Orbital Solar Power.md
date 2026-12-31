@@ -569,10 +569,22 @@ Yes.
 I like the changes of the seasons. You know, it's not the same thing all the time. But -
 
 [00:39:05] Art Bell:  
-I do like them to change, but they don't have to become radical.
+I do like them to change.
+
+[00:39:07] Caller 8 (Jim):  
+Yeah.
+
+[00:39:07] Art Bell:  
+But they don't have to become radical.
 
 [00:39:09] Caller 8 (Jim):  
-Well, they are getting radical. We used to, you know, April used to be the nicest month of the year here, and it doesn't really get spring anymore now until about the end of May. But -
+Well, they are getting radical. We used to, you know, April used to be the nicest day - month of the year here, and it doesn't really get spring anymore now until about the end of May.
+
+[00:39:20] Art Bell:  
+Hmm.
+
+[00:39:20] Caller 8 (Jim):  
+But -
 
 [00:39:21] Art Bell:  
 Funny, a lot of people say.
@@ -1814,13 +1826,13 @@ That's right. The air directly over it would be one hundredth, one just 1% of on
 Boy, that's not much. So there's not a lot of -
 
 [01:57:42] Charles Shults III:  
-Almost undetectable.
+It's almost undetectable.
 
 [01:57:43] Art Bell:  
-There's almost no loss to speak of, then.
+There's almost no loss to speak of, then. There is some -
 
 [01:57:46] Charles Shults III:  
-There is some loss, but the loss ends up as heat in the wires, heat in your conversion system, that sort of thing.
+There is some loss, but the loss ends up as heat in the wires, heat in your conversion system, that sort of thing. It really -
 
 [01:57:51] Art Bell:  
 So those people that would march up and down with signs saying you're causing global warming would be wrong.
@@ -2405,10 +2417,10 @@ Ah, yeah. My name is Bevin. I'm calling from currently Van Horn, Texas.
 Van Horn, Texas. All right.
 
 [02:28:56] Caller 16 (Bevin):  
-Actually, well, maybe I missed it, but I never heard anybody mention how the electric company feels about this alternative.
+Actually, well, maybe I missed it, but I never heard anybody mention how the electric company feels about this alternative power.
 
 [02:29:04] Art Bell:  
-Well, no, that's what a superb question, Sir Charles. What about
+Well, no, that's a - what a superb question. Sir Charles, what about -
 
 [02:29:09] Charles Shults III:  
 Actually, they feel pretty - I'll tell you why. Electric companies would not have to maintain generating stations if they were buying the utility power from the grid where we broadcast it in. We would sell it at one rate to the electric company, and they would charge a different rate to the customers because they maintain the lines and distribution system. So, as far as they're concerned, this is no different from them buying power from another utility over the grid today.
@@ -2495,7 +2507,19 @@ But one of the most important and interesting things that I found relates to a m
 Wow. All right, and how do we profit or where do we profit, or you know, from what we've learned? How does this information all help us?
 
 [02:37:35] Charles Shults III:  
-Well, I doubt seriously there's ever going to be any sort of monetary profit, but knowledge-wise, what we've learned is the forces of erosion appear to be identical no matter what planet you're on, as long as there's some sort of a fluid, whether it's water or methane or whatever it might be. Whatever erodes rocks and minerals will work there, and all it takes is a little bit of energy. An interesting thing is about the geothermal aspect. You know, Io, the moon of Jupiter with the volcanoes, is heated by geothermal energy. Jupiter's gravity flexes it due to tides. The same process apparently is occurring with Titan, and Saturn's gravitational pull is flexing it through tidal force and heating its interior, so that water might be the volcanic fluid on Titan.
+Well, I doubt seriously there's ever going to be any sort of monetary profit, but knowledge-wise, what we've learned is the forces of erosion appear to be identical no matter what planet you're on, as long as there's some sort of a fluid, whether it's water or methane or whatever it might be. Whatever erodes rocks and minerals will work there.
+
+[02:37:54] Art Bell:  
+Mm-hmm.
+
+[02:37:54] Charles Shults III:  
+And all it takes is a little bit of energy.
+
+[02:37:56] Art Bell:  
+All right.
+
+[02:37:56] Charles Shults III:  
+An interesting thing is about the geothermal aspect. You know, Io, the moon of Jupiter with the volcanoes, is heated by geothermal energy. Jupiter's gravity flexes it due to tides. The same process apparently is occurring with Titan, and Saturn's gravitational pull is flexing it through tidal force and heating its interior, so that water might be the volcanic fluid on Titan.
 
 [02:38:19] Art Bell:  
 Huh, that's incredible. That's really incredible. Back for a second to the usefulness of methane on Earth as a power source.

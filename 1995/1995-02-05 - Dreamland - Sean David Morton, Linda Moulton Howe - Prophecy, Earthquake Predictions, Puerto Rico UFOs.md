@@ -146,9 +146,21 @@ It has a very large skull. It has no ears. In other words, slits or apertures on
 
 And the case was interesting because it was supposedly a young man who was in the military who was actually hiking in the woods outside of the capital city of Puerto Rico. And according to the story, and it's actually funny the way it's told. He claims that a group of these beings actually came out from underground from a cave. In other words, a group of about 20 of these things knocked him down and were dragging him through the woods, dragging him towards this cave, this underground passage. He apparently woke up during the middle of the abduction, managed to grab onto a tree, pull the branch off the tree, and then turned around and whacked one of these things in the head, and managed to fight off the rest of them. And apparently they ran back underground.
 
-Now he then takes his body, puts it in carton or a drum of formaldehyde at his home, and then over the next two weeks or so had claims that he had to defend his home with a shotgun. That these beings were trying to actually break back into his house and try to get this creature back. And so the body then went from hand to hand, being passed to different neighbors, and eventually supposedly now is in the hands of a Puerto Rican police officer down there.
+Now he then takes this body, puts it in a carton or a drum of formahol at his home.
 
-And the goal here is, and this is why I'm interested to hear what Linda Moulton Howe has to say if she's been down here. The goal is that myself and another gentleman named Michael Hesemann, we're going to go down, get in contact with the people that we knew that had possession of this thing, try to get a piece or a slice of skin or bone from this creature to see if we could have the RNA DNA analyzed both here in the United States and also in Germany, and see what it is. See if
+[00:16:34] Art Bell:  
+Mm.
+
+[00:16:35] Sean David Morton:  
+And then over the next two weeks or so had claims that he had to defend his home with a shotgun. That these beings were trying to actually break back into his house and try to get this creature back. And so the body then went from hand to hand, being passed to different neighbors, and eventually supposedly now is in the hands of a Puerto Rican police officer down there.
+
+And the goal here is, and this is why I'm interested to hear what Linda Moulton Howe has to say if she's been down here. The goal is that myself and another gentleman named Michael Hesemann, we're going to go down, get in contact with the people that we knew that had possession of this thing, try to get a piece or a slice of skin or bone from this creature to see if we could have the RNA DNA analyzed both here in the United States-
+
+[00:17:23] Art Bell:  
+Sure.
+
+[00:17:23] Sean David Morton:  
+And also in Germany, and see what it is. See if
 
 [00:17:26] Art Bell:  
 How good is the photograph?

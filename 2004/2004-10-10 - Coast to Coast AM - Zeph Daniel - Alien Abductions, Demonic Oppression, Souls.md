@@ -337,7 +337,7 @@ Well, I know, but it always that's all it takes is a small segment of wild women
 Well, that's true. All it takes is a small segment of nutty men in the White House too, doesn't it?
 
 [00:38:04] Art Bell:  
-Uh huh. Yeah. Well, I hear these words and I get a chill when you say something like that. See, maybe there is something that women know. Have you noticed your wife or your girlfriend whispering to other women things that are meant only for the ear of another inheritor of the world? Wildcard line, you're on the air. Hello.
+Uh huh. Yeah. Well, I hear these words and I get a chill when you say something like that. See, maybe there is something that women know. Have you noticed your wife or your girlfriend whispering to other women things that are meant only for the ear of another inheritor of the world? Hmm. Wildcard line, you're on the air. Hello.
 
 [00:38:32] Caller 9:  
 Hello.
@@ -346,7 +346,7 @@ Hello.
 Hi.
 
 [00:38:34] Caller 9:  
-Hi. I'm gonna. I've got a.
+Hi. I've got a- I've got a-
 
 [00:38:36] Art Bell:  
 It's another world leader for me here.
@@ -664,7 +664,7 @@ Because of seeing the involvement of people that are have been duplicitous, let'
 So your criticism then of organized religion is just what that it allows these Satanists to get together in some horrible charade.
 
 [00:57:03] Zeph Daniel:  
-Let's just say that I yeah, and I've been you know hurt in those environments, and I've seen other people hurt in that same way, and I'm like, why is this going on here? This should be a place of worship, a place of a sanctuary, a safe place, a good place. And
+Let's just say that I yeah, and I've been you know hurt in those environments, and I've seen other people hurt in that same way, and I'm like, why is this going on here? This should be a place of worship, a place of a sanctuary, a safe place, a good place. And, um, you know-
 
 [00:57:23] Art Bell:  
 I've talked to Satanists, Zeph, who say, look, I don't know how to put this except bluntly, you know, they say that they want, I guess they think that this life is it, and they want everything they can get out of this life because that's what they want, and they think Satanism, the dark side, can get these things for them in this life, and it should be told: is that possible or not? And if it really is possible, then you can understand the temptation that leads them there.
@@ -1105,10 +1105,10 @@ And it was. Well, now that
 And then after that, everyone sort of backed off.
 
 [01:36:02] Art Bell:  
-I would be included in that bunch. You really, really,
+I would be included in that bunch. You really, really-
 
 [01:36:05] Zeph Daniel:  
-But I don't feel like I don't know how it happened.
+And I di- but I don't feel like- I don't know how it happened.
 
 [01:36:08] Art Bell:  
 That's no, but that's on somehow. That's on the record somewhere.
@@ -1378,7 +1378,7 @@ Right. Okay, and that's very important because I really don't believe that's the
 They might spend a little time as a pig.
 
 [01:55:06] Zeph Daniel:  
-But who knows where they're going to go? But for my particular soul track, it's not there. I have a real intense need to go to eternity, so that's where I want to go. I don't want to go into more various incarnations or various whatever it is out there that the soul will continue to go through it. So that's been my
+But who knows where they're going to go? But for my particular soul track, it's not there. I have a real intense need to go to eternity, so that's where I want to go. I don't want to go into more various incarnations or various whatever it is out there that the soul will continue to go through it. So that's been my instruction.
 
 [01:55:26] Art Bell:  
 Zeph, Zeph, Zeph. What if you're wrong?
@@ -1474,7 +1474,7 @@ Are there just a bunch of husks down in Dulce? They're not actually people Peopl
 Empty containers.
 
 [02:00:47] Zeph Daniel:  
-Empty containers now, and that was the work that we've been doing. And I had been involved in something similar to that earlier.
+Empty containers now, and that was the work that we've been doing. And I had been involved in something similar to that earlier. Anyway.
 
 [02:00:56] Art Bell:  
 Are you aware of whether our government is intermixed and mingled in all of this in some way?

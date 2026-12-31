@@ -268,7 +268,7 @@ I burnt my toast this morning. The Quickening is upon us.
 You burnt your toast?
 
 [00:21:39] Caller 5:  
-Yeah, and the quicken-that's surely that's a sign that the quickening is upon us. I mean,
+Yeah, and the quicken-that's surely that's a sign that the quickening is upon us. I mean, didn't it -
 
 [00:21:43] Art Bell:  
 No, that's a sign the quickening is upon you.
@@ -1657,10 +1657,16 @@ Absolutely.
 Thank you very much. There's a man who claims he has created an anti-gravity craft at scale - a scale model. Wow. Cool. I, you know, I have a feeling that people are doing these things. That's really excellent. I've had a feeling that there are people out there privately experimenting, and you just never really know what you might run into. Isn't it odd that I happened to talk to Madman earlier? Madman was working on a interdimensional or time machine. He's not sure which, and he almost fried himself alive. I talked to his parole officer. It's a whole big story. You really ought to call and order the Madman interview and hear it. It is a remarkable interview. And during the interview, his parole officer called, and you see, he stole these transformers - borrowed these transformers, actually stole, and had to do a little time for that. But he was prepared to move from the scale model, which he had developed, of this machine, to a full working model, which he was going to walk through. So I was glad to hear from him earlier tonight. Anyway, we'll be right back.
 
 [01:46:04] Art Bell:  
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hi.
 
 [01:46:07] Caller 21:  
-Hi, hi. Hello there. I was listening to. I guess it may have been "Nightline" a while ago, and they were talking about this man that they call him the Unabomber. I guess
+Hi.
+
+[01:46:08] Art Bell:  
+Hello there.
+
+[01:46:09] Caller 21:  
+I was listening to - I guess it may have been "Nightline" a while ago, and they were talking about this man that they call him the Unabomber. I guess
 
 [01:46:21] Art Bell:  
 That's right.

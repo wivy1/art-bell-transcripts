@@ -527,10 +527,16 @@ Yep. Sadly.
 And I can't remember the specific picture, but I am telling you, Linda, somewhere in the array of 9/11 pictures, photographs that were taken and video, there was a picture, and there was scale for the picture, so you could tell some kind of gigantic bird or winged creature of some sort was in one of these photographs. And if you didn't see it, if nobody called your attention to it, I can't because I don't have it right now. But I know it's out there somewhere. Somebody will send it to me or something, and it brings up the whole subject. At any rate, of these gigantic winged whatevers.
 
 [01:00:53] Linda S. Godfrey:  
-Mm-hmm. Yeah, and I remember seeing that at some point, but it's been a very long time, you know. So I'd be reluctant to talk about that one thing, but you do get this recurring theme of winged things being thought of as harbingers of doom, of some type or another, you know. And of course, the classic would be Mothman in Point Pleasant, Virginia, which began to be seen around this community, and then the Silver Bridge goes down, and all these people are drowned and killed. Before it, I've had a sighting of what some people call the Batsquatch. These bat-winged, twenty wings, twenty-foot wingspan, bat-winged things with furry humanoids in the center. That it occurred three days before a drowning, an unexplained drowning of university student in La Crosse, Wisconsin. I don't think all of them are, but it does seem that there are quite a few that that have this harbinger of doom or prophecy.
+Mm-hmm. Yeah, and I remember seeing that at some point, but it's been a very long time, you know. So I'd be reluctant to talk about that one thing, but you do get this recurring theme of winged things being thought of as harbingers of doom, of some type or another, you know. And of course, the classic would be Mothman in Point Pleasant, Virginia, which began to be seen around this community, and then the Silver Bridge goes down, and all these people are drowned and killed. Before it, I've had a sighting of what some people call the Batsquatch. These bat-winged, twenty wings, twenty-foot wingspan, bat-winged things with furry humanoids in the center.
+
+[01:01:37] Art Bell:  
+Mm.
+
+[01:01:38] Linda S. Godfrey:  
+That it occurred three days before a drowning, an unexplained drowning of university student in La Crosse, Wisconsin. I don't think all of them are, but it does seem that there are quite a few that that have this harbinger of doom or prophecy.
 
 [01:01:58] Art Bell:  
-Something not big with talons grabs you. It's not a harbinger. It is doom.
+Something that big with talons grabs you. It's not a harbinger. It is doom.
 
 [01:02:04] Linda S. Godfrey:  
 Yeah, yeah. You would not want to be grabbed. No.

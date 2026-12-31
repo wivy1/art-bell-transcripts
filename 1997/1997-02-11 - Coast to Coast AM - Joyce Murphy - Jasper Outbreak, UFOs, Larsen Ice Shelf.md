@@ -1788,13 +1788,13 @@ Hi, Art. How are you?
 Well, reasonably well.
 
 [01:35:46] Caller 13:  
-Boy, if that guy had any patriotism in his party, he'd tell us what was going on.
+Boy, if that guy had any patriotism in his heart, he'd tell us what was going on.
 
 [01:35:49] Art Bell:  
-Yeah, I know the whole thing. I found a little suspicious. Anyway.
+Yeah, I know. The whole thing I found a little suspicious. Anyway.
 
 [01:35:53] Caller 13:  
-Anyway, listen. I want to clear up a couple of things for you down here in Orange County.
+Yeah. Anyway, listen. I want to clear up a couple of things for you down here in Orange County.
 
 [01:35:57] Art Bell:  
 All right.
@@ -2699,7 +2699,7 @@ Carroll County.
 And yeah, but the implication of what he said is that because somebody doesn't like the government, they're going to do something to a bunch of school children on playground.
 
 [02:14:07] Caller 28:  
-No, you just don't like your children passing out for no unknown reason, especially with rashes and bruises and no answers.
+No, you just don't like your children passing out for no unknown reason, especially with rashes and bruises and no answer.
 
 [02:14:15] Art Bell:  
 Well, nobody would like that. I appreciate the call, sir. But see, there's two ways that people tend to look at this. One is the government did it. The other is somebody out of their minds did it as some sort of protest. Either way, both of them would be out of their minds, as far as I'm concerned. Absolutely out of their minds. How do our children get into the middle of this? Is that what it was in Oklahoma City when they bombed the Murrah building? How do you redress government wrongs by killing children? Twisted minds out there, west of the Rockies, you're on the air. Hi.

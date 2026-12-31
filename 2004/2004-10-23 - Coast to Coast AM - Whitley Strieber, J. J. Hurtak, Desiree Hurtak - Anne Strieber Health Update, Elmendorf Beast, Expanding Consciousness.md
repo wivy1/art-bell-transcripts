@@ -903,7 +903,7 @@ Who was willing to go to bat and give a testimonial to the United Nations and to
 Well, if these messages are being delivered to certain world leaders, what's being done? I mean, how successful has that been? I mean, one might look around at the world right now, and suggest the environment is going to hell in a handbasket pretty quickly. That what I've called the quickening is accelerating, indeed, on schedule, if not ahead of schedule, and it just doesn't seem to be going too well.
 
 [01:45:35] J. J. Hurtak:  
-Yeah. Well, the leaders that I've talked to have been overwhelmed. I'm not saying this in a an applied sense of respecting those in authority, but when you are hit with a bucket of cement in the face-that there is something not only more advanced scientifically, but also has the ability to probe the mind and actually supercharge the DNA within the human body on multiple levels of sound. You're suddenly in a situation of being in a tight box. If you admit that they exist, then you lose sovereignty of your command structure.
+Yeah. Well, the leaders that I've talked to have been overwhelmed. I'm not saying this in a polite sense of respecting those in authority, but when you are hit with a bucket of cement in the face-that there is something not only more advanced scientifically, but also has the ability to probe the mind and actually supercharge the DNA within the human body on multiple levels of sound. You're suddenly in a situation of being in a tight box. If you admit that they exist, then you lose sovereignty of your command structure.
 
 [01:46:10] Art Bell:  
 That's true.
