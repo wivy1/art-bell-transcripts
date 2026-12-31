@@ -1385,7 +1385,7 @@ The seventh day, God rested. On the eighth day, humanity has to wake up and see 
 Oh yeah.
 
 [01:37:22] Barbara Marx Hubbard:  
-But not responsible out of hubris or separation. Responsible in alignment with the deeper process of creation, or with God?
+But not responsible out of hubris or separation. Responsible in alignment with the deeper process of creation, or with God.
 
 [01:37:31] Caller 9:  
 Well, we have to get rid of our egos and great self-esteems.

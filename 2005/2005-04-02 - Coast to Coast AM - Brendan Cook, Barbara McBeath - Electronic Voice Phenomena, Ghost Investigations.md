@@ -1476,7 +1476,7 @@ They do become attached then to places.
 And environments. You know, there's cases where they become attached to things or people, even.
 
 [01:45:52] Art Bell:  
-Well, we all do. As people, we certainly become attached to the places we live in. Even I, you know, I for cats, they are. This is their universe. This is their world. They're inside cats, and it is their world. It is such a strong imprint on their little cat brains that when they get outside the house, they don't like it. They want to get back into what they're comfortable with, what they recognize. And if indeed we survive death, I would imagine we'd be no different.
+Well, we all do. As people, we certainly become attached to the places we live in. Even I, you know, I have four cats. They are - this is their universe. This is their world. They're inside cats, and it is their world. It is such a strong imprint on their little cat brains that when they get outside the house, they don't like it. They want to get back into what they're comfortable with, what they recognize. And if indeed we survive death, I would imagine we'd be no different.
 
 [01:46:23] Barbara McBeath:  
 That's correct. You, I think that a lot of times ghosts tend to be linked and haunt a location that they were linked to in life.
