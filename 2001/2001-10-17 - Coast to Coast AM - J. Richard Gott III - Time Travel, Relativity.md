@@ -1648,7 +1648,7 @@ Well, again, one of the things that we've discovered is that, again, the total e
 Slowing down, right?
 
 [01:55:05] J. Richard Gott III:  
-And also the expansion rate has been slowing down because the galaxies are all pulling on each other and slowing the mutual gravity.
+And also the expansion rate has been slowing down because the galaxies are all pulling on each other and slowing the gravity.
 
 [01:55:14] Art Bell:  
 Well, but see, professor, there's two great theories about that. Others say, no, no, no, the universe is not only expanding but it's speeding up.
@@ -1693,7 +1693,7 @@ So do you believe then that eventually we'll be lonely here? In other words, all
 Yes.
 
 [01:58:41] Art Bell:  
-Yet that's yes.
+That's a yes?
 
 [01:58:42] J. Richard Gott III:  
 Yes. In fact, the galaxies around us that are in the local group, like Andromeda galaxy, which is actually coming back toward us, it's all gravitationally bound. So eventually,
