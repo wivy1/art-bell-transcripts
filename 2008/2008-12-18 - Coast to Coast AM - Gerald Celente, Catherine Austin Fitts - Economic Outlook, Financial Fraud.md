@@ -1117,8 +1117,8 @@ I heard some companies in Europe have begun policy of paying their CEOs bonuses 
 [02:12:00] Catherine Austin Fitts:  
 Well, that's. I think it was Credit Suisse just announced that they're planning.
 
-[02:12:05] Art Bell:  
-That's right.
+[02:12:04] Art Bell:  
+That's it. That's right.
 
 [02:12:05] Catherine Austin Fitts:  
 Right, and it's kind of scary because it means that any old employee can take the toxic assets and mark them, basically mark them down and sell them quickly, which could mark to market the whole market. So it's you kind of shake your head and say, "What's that about?"

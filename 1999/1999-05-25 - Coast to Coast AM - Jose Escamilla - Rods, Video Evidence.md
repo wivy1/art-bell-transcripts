@@ -1437,6 +1437,9 @@ Hey, how you doing?
 [01:25:50] Caller 8 (Robert):  
 Art Bell. Yeah, I've been following you for a while. Escamilla, there. All the stuff. I really admire all the work you've done so far.
 
+[01:25:55] Jose Escamilla:  
+Thank -
+
 [01:25:55] Art Bell:  
 Have you seen the video?
 

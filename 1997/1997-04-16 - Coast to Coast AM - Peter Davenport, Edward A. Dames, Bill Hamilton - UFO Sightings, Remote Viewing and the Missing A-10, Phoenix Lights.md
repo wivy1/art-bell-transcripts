@@ -2386,16 +2386,22 @@ Let me get my radio turned off here.
 Yes, please.
 
 [02:31:14] Caller 26 (Andy):  
-This is Andy in Oklahoma City, and today I saw more of these mysterious black helicopters. I'm not one of the black helicopter cultists or anything, but I've seen some activity. You know, have Tinker Air Force Base right near here. They have a lot of AWACS coming in and out of there. Well,
+This is Andy in Oklahoma City, and today I saw more of these mysterious black helicopters. I'm not one of the black helicopter cultists or anything, but I've seen some activity. You know, have Tinker Air Force Base right near here. They have a lot of AWACS coming in and out of there.
 
 [02:31:38] Art Bell:  
-There are a lot of black helicopters.
+Well, there are a lot of black helicopters. I mean-
 
-[02:31:40] Caller 26 (Andy):  
-I mean, well, I well, okay, well, they seem mysterious to me, and there's been a lot of mid-flight. Wait, wait, wait. Why?
+[02:31:41] Caller 26 (Andy):  
+Well, I- well, okay, well, they seem mysterious to me, and there's been-
+
+[02:31:45] Art Bell:  
+Why?
+
+[02:31:45] Caller 26 (Andy):  
+A lot of low fly-
 
 [02:31:47] Art Bell:  
-Because they're black.
+Wait, wait, wait. Why? Because they're black?
 
 [02:31:48] Caller 26 (Andy):  
 Yeah, and they have no markings.

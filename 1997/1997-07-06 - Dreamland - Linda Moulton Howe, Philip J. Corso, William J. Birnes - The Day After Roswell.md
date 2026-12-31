@@ -875,7 +875,7 @@ Germany and the other family. And lately a friend of mine, a scientist, met with
 Project Horizon, and that went on for how many years?
 
 [01:47:21] Philip J. Corso:  
-Well, they killed it on us in about 1961. The Department of Defense just said nothing to no implication of even forget it.
+Well, they killed it on us in about 1961. The Department of Defense just said, "Nothing doing. No appropriation, nothing. Forget it."
 
 [01:47:28] Art Bell:  
 Could it have continued, Colonel, without your knowledge?

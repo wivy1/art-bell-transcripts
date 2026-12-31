@@ -1253,7 +1253,16 @@ The whole country was just a hotbed of sightings.
 Yes,
 
 [02:32:44] Caller 17 (Chuck):  
-And the sighting that I saw was something just riding a laser beam right down to the ground, and I was very close to it, and it spooked. It was this was at night, and it spooked animals out of the field. And until you've actually seen something like that, you know, you just, you know, you think people are kind of crazy. Talk about
+And the sighting that I saw was something just riding a laser beam right down to the ground, and I was very close to it, and it spooked. It was this was at night, and it spooked animals out of the field. And until you've actually seen something like that, you know, you just, you know, you think people are kind of goo-
+
+[02:33:09] Art Bell:  
+Crazy.
+
+[02:33:09] Caller 17 (Chuck):  
+When they talk about stuff.
+
+[02:33:09] Derrel Sims:  
+Well, of course. Of course. Absolutely.
 
 [02:33:10] Art Bell:  
 Absolutely true. It's absolutely true. Of course, I've had my own experiences, sightings. That is to say, I have no way of knowing whether it was actually alien craft I saw, but there's no question about what I did see. I could draw you a picture. I've had pictures drawn of it. So once you've had the experience, it's not so easy to call people crazy. That's for sure. Let's go to West Virginia on the first-time caller line, Jim. You're on with Derrel Sims. Hi.

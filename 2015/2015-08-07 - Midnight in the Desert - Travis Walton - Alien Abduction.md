@@ -207,10 +207,16 @@ Okay.
 I was scared too, but I was trying not to show it. So you know, the closer I got, the slower I went, and I could hear this sound that it was making. It was a bizarre combination of highs and lows, and
 
 [00:16:56] Art Bell:  
-Highs and lows. You mean a pitch high, pitch low?
+Highs and lows. You mean-
+
+[00:16:58] Travis Walton:  
+Yeah.
+
+[00:16:59] Art Bell:  
+Pitched high, pitched low?
 
 [00:17:00] Travis Walton:  
-Cyclic sort of a sound, and then a throbbing, real below-bass sort of sound. It was really complex. I gave a talk to an engineering school, and they were very interested in the types of sound that I was hearing, because it would give clues about what might be driving this thing. But the closer I got, the scarier I got, and so when I got right up to it, I mean, I was awestruck too. You know, later on.
+A high-pitched cyclic sort of a sound, and then a throbbing, real below-bass sort of sound. It was really complex. I gave a talk to an engineering school, and they were very interested in the types of sound that I was hearing, because it would give clues about what might be driving this thing. But the closer I got, the scarier I got, and so when I got right up to it, I mean, I was awestruck too. You know, later on.
 
 [00:17:31] Art Bell:  
 Well, let me stop you and ask you first of all. It's not your average person, Travis, that would get out of the truck and try to run under something like this. The average person would do what the guys in the truck did after you know something happened to you. They would take off like a bat out of hell. You know, I mean, that's scary. So, can you remember in your mind what caused you to get out of the truck and try to get under this thing?

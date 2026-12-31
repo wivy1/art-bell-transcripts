@@ -1366,13 +1366,19 @@ I would say that I don't know a whole lot about the Quran.
 And that's the problem. That's the catch-22, right there. You see, I studied your Bible.
 
 [02:17:39] Michael Dimond:  
-No, no, actually it isn't because your Quran, you would admit, says that Jesus Christ is a prophet. The problem for you, the problem for you, is that Jesus Christ is God and made the claim of being God. So therefore, he's not just a prophet. He is the prophet par excellence, but he is also God Almighty. That's what he claimed, and that's what he is. So,
+No, no, actually it isn't because your Quran, you would admit, says that Jesus Christ is a prophet. The problem for you, the problem for you, is that Jesus Christ is God and made the claim of being God. So therefore, he's not just a prophet. He is the prophet par excellence, but he is also God Almighty. That's what he claimed, and that's what he is. So -
 
-[02:18:04] Art Bell:  
-All right, let all this.
+[02:18:04] Caller 21 (Ali):  
+Sir. Sir.
+
+[02:18:05] Michael Dimond:  
+That's - I - yeah.
+
+[02:18:06] Art Bell:  
+All right, let Ali say something.
 
 [02:18:06] Caller 21 (Ali):  
-Let me point one thing.
+Let me point one thing, sir.
 
 [02:18:08] Art Bell:  
 Go ahead.

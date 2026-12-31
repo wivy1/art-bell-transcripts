@@ -231,7 +231,13 @@ I think this is about the sixth sighting that I've had since 1954.
 Doctor Leir?
 
 [00:28:15] Roger Leir:  
-This would be my third sighting. Yes, sir. Mentioned before the other two, I just kind of got the idea that these may have been craft that had something to do with man. These other things, I have no explanation for whatsoever, and I much doubt if they're from this neighborhood.
+This would be my third sighting.
+
+[00:28:17] Art Bell:  
+Your third.
+
+[00:28:17] Roger Leir:  
+As I mentioned before, the other two, I just kind of got the idea that these may have been craft that had something to do with man. These other things, I have no explanation for whatsoever, and I much doubt if they're from this neighborhood.
 
 [00:28:34] Art Bell:  
 Well, whatever they are, they're all over our skies, and they're not that hard to see. And so, if people want to spend a little time out looking, they will eventually see one. It requires actually going out there to look, though.

@@ -1390,13 +1390,13 @@ I recall, sir, that the big complaint from the left at the time was that my God,
 But what that was, we were sending something like 2,000 TOW missiles to trade for hostages, which is basically opening up a market in American hostages, basically saying
 
 [01:59:20] Art Bell:  
-So. If we send TOW missiles, more
+So if we send TOW missiles -
 
-[01:59:22] Caller 23 (Jack):  
-Americans,
+[01:59:21] Caller 23 (Jack):  
+Kidnap some more Americans and we'll give you some more weapons.
 
-[01:59:22] Art Bell:  
-Or we send yeah, but or if we send arms or whatever it is we do that we send through Iran, for whatever reason, the complaint would be the same that it's a terrorist nation, and you know damn well whatever arms they want, they keep.
+[01:59:23] Art Bell:  
+Or we send - yeah, but, or if we send arms or whatever it is we do that we send through Iran, for whatever reason, the complaint would be the same that it's a terrorist nation, and you know damn well whatever arms they want, they keep.
 
 [01:59:38] Caller 23 (Jack):  
 But look, I said the main thing was,
@@ -1435,10 +1435,10 @@ No, we sent them TOW missiles to get hostages, which endangered Americans. They 
 And and you don't think someday we may end up fighting Iran?
 
 [02:00:31] Caller 23 (Jack):  
-We may,
+We may, but -
 
 [02:00:32] Art Bell:  
-But and you don't think they might end up using some of the weapons we just sent over there, President Clinton is said to have sent over there, against our own men?
+And you don't think they might end up using some of the weapons we just sent over there, President Clinton is said to have sent over there, against our own men?
 
 [02:00:39] Caller 23 (Jack):  
 You don't know what weapons they got. It may have been smaller arms. It wasn't TOW missiles.

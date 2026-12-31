@@ -4002,16 +4002,19 @@ All right, ninety six point three behind bars. Thanks.
 Okay. Bye.
 
 [02:58:01] Art Bell:  
-Bye. Well, wild card line, you're on the air with Mr. Fidget.
+Bye. Well, wild card line, you're on the air with Mr. Fidget. Hello.
 
-[02:58:08] Caller 23:  
-Hello. Oh, Mr. Fidget's still there?
+[02:58:09] Caller 23:  
+Oh, Mr. Fidget's still there?
 
 [02:58:10] Mr. Fidget:  
-Yeah.
+Yes, sir.
+
+[02:58:10] Art Bell:  
+Yeah. Yeah.
 
 [02:58:11] Caller 23:  
-Yeah. Oh, I thought there was some kind of plot going on. My radio station cut away an hour early. I figured, ah, catch him on a, catch him on the internet, and they're playing Major Ed Dames all over again. Just kick that off.
+Oh, I thought there was some kind of plot going on. My radio station cut away an hour early. I figured, ah, catch him on a, catch him on the internet, and they're playing Major Ed Dames all over again. Just kick that off.
 
 [02:58:24] Art Bell:  
 That's impossible.
@@ -4095,16 +4098,10 @@ Hang on.
 It's been a slack night on that, Art. Most people had it off already, huh?
 
 [02:59:52] Caller 24 (Zach):  
-Well, yeah. Hello.
+Well, hello there.
 
-[02:59:53] Art Bell:  
-It's been pretty good.
-
-[02:59:53] Caller 24 (Zach):  
-Yeah.
-
-[02:59:54] Art Bell:  
-Hi.
+[02:59:52] Art Bell:  
+Yeah, it's been good. Been pretty good, yeah. Hi.
 
 [02:59:54] Caller 24 (Zach):  
 Hi. Okay. Yeah. My name is Zach. I'm calling y'all out of Dallas.

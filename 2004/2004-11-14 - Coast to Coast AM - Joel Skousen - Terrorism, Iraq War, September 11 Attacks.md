@@ -1495,10 +1495,10 @@ It's on a website called GulfLINK, G-U-L-F-L-I-N-K dot O-S-D dot mil.
 Dot what?
 
 [02:00:57] Caller 14 (Jim):  
-Mil, M-I-L for military.
+Mil, M-I-L for military. So
 
 [02:00:59] Art Bell:  
-So
+Okay.
 
 [02:01:00] Caller 14 (Jim):  
 O-S-D part is for Office of Secretary of Defense.
@@ -1765,10 +1765,10 @@ Did you know that, caller?
 Yes. Yeah, and there's the lawn was in great condition. There's just no evidence of that type of wreckage. The engines are pretty tough, and they're not just going to go through a 16- to 20-foot hole. I can guarantee you that. So it's just a problem.
 
 [02:16:58] Joel Skousen:  
-Yeah, there really is-
+Yeah, there really is a problem.
 
 [02:16:59] Caller 17:  
-A real basic problem to the whole thing, and that's the main question I'd like to see answered.
+Real basic problem to the whole thing, and that's the main question I'd like to see answered.
 
 [02:17:04] Art Bell:  
 Okay.
@@ -1810,7 +1810,7 @@ So I don't know why, if we're talking about evidence, we're in completely differ
 Well, we're in different universes because I cannot grasp that everything, and it would have had to have been almost everything, was preordained, preplanned by our own government or with the cooperation of our government. Either way, like being not a little pregnant, Joel, it adds up to the same thing. The government murdered its own people, is what you're saying.
 
 [02:19:14] Joel Skousen:  
-Well, the
+Well, the- you know, the-
 
 [02:19:15] Art Bell:  
 And if you can find out a different way to say it than that, go ahead.

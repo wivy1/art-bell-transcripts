@@ -1182,17 +1182,35 @@ In determining whether or not there's global warming.
 [02:24:45] Art Bell:  
 All right, stay there.
 
+[02:24:45] Caller 15 (Steve):  
+And if you-
+
+[02:24:46] Art Bell:  
+Don't- No, no, don't go away. That's-
+
 [02:24:46] Caller 15 (Steve):  
-No, no, no, don't move that.
+And if you- Wait, one more point.
 
 [02:24:48] Art Bell:  
 Okay.
 
-[02:24:49] Caller 15 (Steve):  
-And if you still insist that it's man-made global warming, how do you explain NASA reporting for the last 10 years all of the outer planets are also in global warming?
+[02:24:48] Caller 15 (Steve):  
+One more point. And if you still insist that it's man-made global warming, how do you explain NASA reporting for the last 10 years all of the outer planets are also in global warming?
 
 [02:24:59] Art Bell:  
-Okay. Well, wait a minute. No, no, no. Hold on. Don't go away. All those changes you referred to at the NOAA stations as a result of asphalt and all the rest of it. Who did that?
+Okay. Well, wait a minute now.
+
+[02:25:00] Caller 15 (Steve):  
+I'll listen on the air.
+
+[02:25:01] Art Bell:  
+No, no, no. Hold on. Don't go away yet.
+
+[02:25:02] Caller 15 (Steve):  
+Oh, go ahead. Go ahead.
+
+[02:25:03] Art Bell:  
+All those changes you referred to at the NOAA stations as a result of asphalt and all the rest of it. Who did that?
 
 [02:25:10] Caller 15 (Steve):  
 Right. NOAA reported it here about two weeks ago. The local radio stations have been carrying the report.

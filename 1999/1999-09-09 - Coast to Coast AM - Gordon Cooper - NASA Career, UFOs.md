@@ -1150,8 +1150,11 @@ Okay, did- of course it never made Project Blue Book then.
 [01:15:16] Art Bell:  
 Not as far as I know.
 
+[01:15:18] Caller 5:  
+Yeah, is there a-
+
 [01:15:18] Gordon Cooper:  
-Yeah, it didn't make Project Blue Book either.
+No, that one didn't make Project Blue Book either.
 
 [01:15:21] Caller 5:  
 Yeah, is there any way you could access it through Freedom of Information now, do you think, or-
