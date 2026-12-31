@@ -2683,7 +2683,7 @@ Exactly. Well, not just that, but you know, they talk about Vimana aircraft. The
 Well, let's cut to the chase. How do you think that those large stones were moved?
 
 [02:18:35] Caller 23 (Dennis):  
-I think that they had a method, possibly sound or whatever. There's a myth of an Irish druid who had a flying machine. He had a battle with another druid. It crashed. And even yourself, you interviewed one night a fellow from Eastern Canada, I believe, who was building a stone flying saucer that he said he was getting. That he had gotten the.
+I think that they had a method, possibly sound or whatever. There's a myth of an Irish druid who had a flying machine. He had a battle with another druid. It crashed. And even yourself, you interviewed one night a fellow from Eastern Canada, I believe, who was building a stone flying saucer that he said he was getting, that he had gotten the...
 
 [02:19:04] Art Bell:  
 I did.
