@@ -3231,7 +3231,7 @@ And
 Enough of them, anyway.
 
 [03:19:41] Caller 48 (Robert):  
-Well, I know my wife would, because she already looked at him and said she wouldn't believe it if they came up, walked up to him, bit her.
+Well, I know my wife would, because she already looked at him and said she wouldn't believe it if they came up, walked up to her and bit her.
 
 [03:19:46] Art Bell:  
 Really?

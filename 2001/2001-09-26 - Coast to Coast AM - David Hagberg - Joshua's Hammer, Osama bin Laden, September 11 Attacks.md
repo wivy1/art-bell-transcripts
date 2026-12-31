@@ -870,7 +870,13 @@ I'm not laughing because I think it's funny. I'm laughing, you know, out of iron
 Not only that, but in this case, it's a double problem because you know we don't look like they do. We don't have the same religion they have. We don't understand how they live and what they think about.
 
 [01:16:28] David Hagberg:  
-That goes back to what's called human intelligence, and it's during the Carter administration and a lot of subsequent presidents since him. Said that the United States, we're the guiding light, the shining beacon of morality, or I don't know morality, but of way people are supposed to live and act in the world, and that means that the CIA and our and FBI and that are not going to deal with the murderers and the rapists and the drug dealers of that world. We're just we're going to use our satellites to electronic eavesdropping to give us intelligence. The fact of the matter is, you don't get enough intelligence that way. And the guys who belong to these terrorist organizations are the druggies and the rapists and the murderers. And if you want human intelligence, human, it's called, then you have to deal with these people. Well, we haven't, and that's why we have this big hole in our intelligence. We have to, which means what you do is for money. CIA calls it mice. People defect for what's called mice: M-I-C-E: money, ideology, conscience, or ego. And we'll catch them one way or another. Usually money, sometimes ideology. Some we'll prove to them that
+That goes back to what's called human intelligence, and it's during the Carter administration and a lot of subsequent presidents since him. Said that the United States, we're the guiding light, the shining beacon of morality, or I don't know morality, but of way people are supposed to live and act in the world, and that means that the CIA and our and FBI and that are not going to deal with the murderers and the rapists and the drug dealers of that world. We're just we're going to use our satellites to electronic eavesdropping to give us intelligence. The fact of the matter is, you don't get enough intelligence that way. And the guys who belong to these terrorist organizations are the druggies and the rapists and the murderers. And if you want human intelligence, human, it's called, then you have to deal with these people. Well, we haven't, and that's why we have this big hole in our intelligence. We have to, which means what you do is for money. CIA calls it mice. People defect for what's called mice: M-I-C-E: money, ideology, conscience, or ego.
+
+[01:17:32] Art Bell:  
+Mm-hmm.
+
+[01:17:33] David Hagberg:  
+And we'll catch them one way or another. Usually money, sometimes ideology. Some we'll prove to them that
 
 [01:17:38] Art Bell:  
 In that order?
@@ -1125,13 +1131,19 @@ Oh, you would think that.
 Whether he is rational enough to understand this, he's smart enough to understand. No, I don't know whether he's rational enough or whether he's dropped into a depth of some sort of believing his own self-aggrandizement. But I'm gonna-I want to throw one more thing at you, Art, to think about, and this is something else. I wish you had finished this book because I hate telling you some of this stuff. But what happens if we got Osama bin Laden, who's motivated, who finds out, who discovers that he's dying?
 
 [01:38:38] Art Bell:  
-Uh huh. Well, then one
+Uh huh. Well, then-
 
 [01:38:40] David Hagberg:  
-Last hurrah,
+One last hurrah.
 
 [01:38:41] Art Bell:  
-One last. Sure, you've got not a thing to worry about. Oh well, I have come to that part of the book actually.
+Then you-
+
+[01:38:41] David Hagberg:  
+One last-
+
+[01:38:42] Art Bell:  
+Sure, you've got not a thing to worry about. Oh well, I have come to that part of the book actually.
 
 [01:38:48] David Hagberg:  
 Okay, good. All right,
@@ -1958,15 +1970,24 @@ In Queensland, the east coast and Gold Coast, actually.
 All right. Well, let's try David's question and ask you what time and day it is there.
 
 [02:40:47] Caller 15:  
-Yeah, it's actually. We look at the clock. 6:40 in the evening. So you're about
+Yeah, it's actually- let me look at the clock. 6:40 in the evening.
 
 [02:40:54] David Hagberg:  
-Almost 12 hours out.
+So you're about almost 12 hours out, yeah.
 
-[02:40:55] Art Bell:  
-Yeah. Well, but on what day?
+[02:40:54] Caller 15:  
+Thursday evening.
+
+[02:40:56] Art Bell:  
+Well, but-
 
 [02:40:57] Caller 15:  
+Yes.
+
+[02:40:57] Art Bell:  
+On what day?
+
+[02:40:58] Caller 15:  
 It's actually Thursday evening.
 
 [02:41:01] Art Bell:  

@@ -572,7 +572,13 @@ And this person perceived that this galactic council or some higher order was wa
 Well, well, I'm not sure. I want to omit that.
 
 [00:54:48] Courtney Brown:  
-Well, they're coming. They're more accurate as they're coming. All right. I'm on page 11, and it's a 40-page session, so I want to make sure I cover the most important stuff.
+Well, they're coming. They're more accurate as they're coming.
+
+[00:54:51] Art Bell:  
+All right.
+
+[00:54:52] Courtney Brown:  
+I'm on page 11, and it's a 40-page session, so I want to make sure I cover the most important stuff.
 
 [00:54:58] Art Bell:  
 All right.

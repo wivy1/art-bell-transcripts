@@ -314,7 +314,13 @@ I mean, if I could participate in the debate against George Bush and John Kerry,
 Absolutely.
 
 [00:26:39] Michael Badnarik:  
-Rather than allow me to be happy, unsettled, yeah, whether rather give me that little Christmas present, they would probably cancel the debates. However, we would also be happy with the publicity of that. You know, I would be walking around proudly bragging that George Bush and John Kerry were afraid of me.
+Rather than allow me to-
+
+[00:26:42] Art Bell:  
+Be happy.
+
+[00:26:42] Michael Badnarik:  
+Unsettled, yeah, whether rather give me that little Christmas present, they would probably cancel the debates. However, we would also be happy with the publicity of that. You know, I would be walking around proudly bragging that George Bush and John Kerry were afraid of me.
 
 [00:27:01] Art Bell:  
 Oh well, you might get that. I mean, if they actually are forced into either, you know, including you or canceling the debate, and they have to cancel the debate, oh, oh, then you'd get plenty of press, wouldn't you?
@@ -533,7 +539,13 @@ Well, I hope it sells well. It's out now, Amazon, those kind of places.
 `amazon.com`. You can go and look for Good to Be King.
 
 [00:42:48] Art Bell:  
-Okay. All right. It has been a pleasure having you on. I'm sorry we're out of time, as my Canadian friends would say. Out of time. Yeah, out of time. Michael, thank you.
+Okay. All right. It has been a pleasure having you on. I'm sorry we're out of time, as my Canadian friends would say. And this-
+
+[00:42:56] Michael Badnarik:  
+Out of time?
+
+[00:42:57] Art Bell:  
+Yeah, out of time. Michael, thank you.
 
 [00:42:59] Michael Badnarik:  
 Thank you so much for having me on.
@@ -751,10 +763,16 @@ Is it a nuclear? I mean, could it be something like a nuclear strike, a terroris
 I'm not sure. I just see the house coming down. That's all. What I'm saying here is that there are so many things happening at once. It's difficult. It's not that difficult to go in piecemeal, and break out all the things that are happening. But the big picture is that the great nothing is looming. The curtain is falling on this age. This great purge that I've been talking about. This kill shot. It's right. It's right here in front of us now. We can't see it because it's so close. Like the blind men and the elephant. You're standing right next to the elephant. You can't see the elephant because the elephant's so close. All these things, this confluence of events, are right here.
 
 [01:01:58] Art Bell:  
-All right. Stop at kill shot. Let's get that one out of the way. This is one of your most notorious statements. This kill shot thing. You have done this through remote viewing. You have determined that the sun has already predicted the you predicted the prediction is I guess a bad word huh you what should I say you saw or what should I say when I'm referring to.
+All right. Stop at kill shot. Let's get that one out of the way. This is one of your most notorious statements. This kill shot thing. You have done this through remote viewing. You have determined that the sun has already predicted the you predicted the prediction is I guess a bad word huh you what should I say you saw or what should I say when I'm referring to this?
 
 [01:02:28] Ed Dames:  
-You can use the word remote viewed Remote viewing is through a lens darkly, albeit very accurately, darkly. But we used it. We used the term remote viewed.
+You can use the word remote viewed.
+
+[01:02:32] Art Bell:  
+You-
+
+[01:02:32] Ed Dames:  
+Remote viewing is through a lens darkly, albeit very accurately, darkly. But we used it. We used the term remote viewed.
 
 [01:02:40] Art Bell:  
 Okay, I'm giving you credit. You absolutely successfully remote viewed the shot across the bow, so-called. We got that tremendous, incredible, unheard of spewing from the sun, which you confirmed was what you said would happen. That would be the shot across the bow. The next event would be the main event, so to speak, a series of kill shots, flares from the sun, so serious they threaten the life of the Earth on the Earth. Yes?
@@ -1834,19 +1852,13 @@ Well, okay, yeah, 2005. But in terms of earthquakes, the only work we've done, p
 So you mean you said it? They taped it, but they didn't air it.
 
 [02:21:04] Ed Dames:  
-Correct.
-
-[02:21:05] Art Bell:  
-Correct.
-
-[02:21:07] Ed Dames:  
-I'm telling you that now.
+Correct. Correct. I'm telling you that now.
 
 [02:21:08] Art Bell:  
-Yes, that's very interesting. That's really interesting. Well-
+Yes, that's very interesting. That's really interesting.
 
 [02:21:11] Ed Dames:  
-You know, think about the consequences.
+Well, you know, think about the consequences.
 
 [02:21:13] Art Bell:  
 All right. I can't let you get away tonight without at least asking you, in behalf of all my Northwest friends, about Mount St. Helens. It's gurgling and popping and spewing and earthquaking and looking very unstable. Anything to tell the people up there by St. Helens?
@@ -1990,16 +2002,28 @@ Message the message is being promulgated too, and that's what these-that's what 
 Oh yes.
 
 [02:27:11] Ed Dames:  
-And by the way, he said he in the book to paraphrase him, he thinks that in order to understand what he calls the visitors, it's going to take the intellectual rigor of the scientist and the insight of the mystic or something like that. Yeah, that's called remote viewing. But Whitley Strieber said when he was catatonic, you have no right to do this to me. I remember. Remember, we do.
+And by the way, he said he in the book to paraphrase him, he thinks that in order to understand what he calls the visitors, it's going to take the intellectual rigor of the scientist and the insight of the mystic or something like that. Yeah, that's called remote viewing. But Whitley Strieber said when he was catatonic, you have no right to do this to me. And they said-
+
+[02:27:31] Art Bell:  
+I remember, yes.
+
+[02:27:32] Ed Dames:  
+Remember? We do.
 
 [02:27:32] Art Bell:  
-Yes, old show, of course.
+Yes, oh sure, of course.
 
 [02:27:34] Ed Dames:  
 We do.
 
 [02:27:34] Art Bell:  
-No, I've been Whitley's friend for a long time, and I can tell you, man, privately, he is no different than he is publicly. Whatever happened to Whitley? Something really happened. That man was sincerely, absolutely traumatized by what happened to him.
+No, I-
+
+[02:27:35] Ed Dames:  
+You know?
+
+[02:27:35] Art Bell:  
+I've been Whitley's friend for a long time, and I can tell you, man, privately, he is no different than he is publicly. Whatever happened to Whitley? Something really happened. That man was sincerely, absolutely traumatized by what happened to him.
 
 [02:27:56] Ed Dames:  
 Well, if something comes back and says to you, we do. Our logic, our paradigm says they either have to be caretakers, guardians, or maybe progenitors. But you know, that's a higher intelligence.
@@ -2170,7 +2194,7 @@ Yeah.
 I don't know. I'm a man of faith. I'm you know, big supporter of Jesus of Nazareth and prayer and all that. But I still like to have my back covered. I like to be in an area where there's a lot of fresh water. I don't like carrying weapons, so I don't know what to tell you. I don't know. I don't know the answer to that question.
 
 [02:42:00] Art Bell:  
-So it may not depend. Not it. It may not matter how you live.
+So it may not depend on- It may not matter how you live.
 
 [02:42:05] Ed Dames:  
 It may not. Indeed, I think it matters how personally. I think it matters how you lived, because this planet is a breeding ground for souls, and souls are being harvested from this planet continuously. It's a garden. The garden's going to lay fallow for a while, but-

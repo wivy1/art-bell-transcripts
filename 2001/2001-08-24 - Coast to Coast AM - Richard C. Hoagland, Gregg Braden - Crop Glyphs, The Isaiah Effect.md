@@ -383,7 +383,7 @@ In terms of sizes?
 Well, and how truly intricate it is.
 
 [00:13:27] Richard C. Hoagland:  
-Very intricate. He said the lay was pristine. Nothing is broken. There were no muddy footprints, no broken stalks. The classic evidence, and the Levengood stuff will come later. You know, people looking at nodes.
+Very intricate. He said the lay was pristine. Nothing is broken. There were no muddy footprints, no broken stalks. The classic evidence, and the Levengood stuff will come later. You know, people looking at nodes and all that.
 
 [00:13:39] Art Bell:  
 Doctor Levengood, who will look at this, and normally what they see is something that approximates microwave that has done it.

@@ -679,10 +679,22 @@ Well, the issue for me really was the fact that the material would not dissipate
 Any physical effects?
 
 [01:10:08] Mark Porter:  
-I have at times. I can't say directly in effect as a result of the spraying, but I've noticed over the last few years that tired, sometimes a sore throat that doesn't seem to go away but lingers for months at a time. And you know, I talk to people who certainly seem to be having illnesses that are prolonged and aren't going away. I'm not going to say there's a direct correlation there, but certainly there appears to be something. There may be,
+I have at times. I can't say directly in effect as a result of the spraying, but I've noticed over the last few years that tired, sometimes a sore throat that doesn't seem to go away but lingers for months at a time. And you know, I talk to people who certainly seem to be having illnesses that are prolonged and aren't going away.
 
-[01:10:39] Art Bell:  
-There may be. Certainly, there's something weird happening in our skies. All right, so there it must have been one day when you saw a particular pattern or something, obviously more than usual, motivated you to make a phone call. What happened that day?
+[01:10:33] Art Bell:  
+Mm-hmm.
+
+[01:10:33] Mark Porter:  
+I'm not going to say there's a direct correlation there, but certainly there appears to be something going on.
+
+[01:10:38] Art Bell:  
+There may be. There may be.
+
+[01:10:40] Mark Porter:  
+Mm.
+
+[01:10:40] Art Bell:  
+Certainly, there's something weird happening in our skies. All right, so there it must have been one day when you saw a particular pattern or something, obviously more than usual, motivated you to make a phone call. What happened that day?
 
 [01:10:53] Mark Porter:  
 Well, that's exactly it. I'm aware of the basic formations and patterns that they make, but this particular day it was so excessive, it was extremely excessive, and I found it so disturbing that I knew I had to make a call. I'd made calls before and had been essentially brushed off. I was told that there was actually nothing in the sky flying over areas I would get on a payphone or whatever, call them up, and they'd say, well, there is no plane planes that we're aware of that are flying in that area, so I was always brushed off in the past. But this day, I just felt that, you know, I'll make another call, because all of those particular formations were present in the sky this day, and I could see as many as three planes at one time making formations, all within a short distance of one another, and they were just flying around up there, moving back and forth and doing their thing. And I thought, you know, this is so obscene, this is so disgusting and disturbing that I have a responsibility to make a call here and let's just see if something will happen. And so I spoke with one gentleman, can't recall his name, but I began to describe the situation to him, and he wasn't surprised. He essentially indicated that they were aware of it, but they didn't know what it was, and I described one of the planes that that was flying, and he indicated to me that what I was describing was a military aircraft. It was a large white plane with a red marking on the tail, and I wasn't able to see any other markings on the plane, but the red on the tail was very evident. And he mentioned that he thought that was military, but he suggested that I speak with someone else, and so he forwarded the gentleman who left the message on my answering machine to me. And so I spoke with him and essentially described exactly what I was observing, what I was seeing, and the fact that I was very disturbed by this, and I thought that there was a responsibility for some investigation into it. And so he told me that he would get back to me in short order, and in fact he did. And so he called back. I was not home at the time, but left a message on my answering machine.

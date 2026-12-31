@@ -518,10 +518,10 @@ I know. I know. You watch. The day will come when they will be giving regular UV
 Well,
 
 [00:35:43] Art Bell:  
-And before you know it, they're going to be eating Ed Dames' survival.
+And before you know it, they're going to be eating Ed Dames' survival stuff.
 
 [00:35:46] Caller 5:  
-Well, it causes like it's extremely serious. Like another, and that's partly why I think it's, you know, we have alternate energy sources, and we've had alternate energy sources for over 100 years. It's amazing that I get to talk to you because a lot of people are familiar with these things, like Tesla, came up with free energy 100 years ago.
+Well, it causes cancer. Like it's extremely serious. Like another, and that's partly why I think it's, you know, we have alternate energy sources, and we've had alternate energy sources for over 100 years. It's amazing that I get to talk to you because a lot of people are familiar with these things, like Tesla, came up with free energy 100 years ago.
 
 [00:36:06] Art Bell:  
 We have fuel cells. Listen, listen.
@@ -2762,10 +2762,10 @@ Well, it's like you said, Art. Earlier, we had talked a little bit about this, a
 Oh, I've seen that too. That's a whole other area, and I have been a real advocate of, I guess, what I call telepathy with animals. But I think there is no question about it. I have three cats. I'm a cat person, and I absolutely can communicate with my cats. I mean, I can go to my cat. I've got a wild cat, feral cat, and this feral cat myself over the last two years since I trapped it have become very close. And I'm telling you right now, I can go up to that cat, and I can project irritation, and that cat will get up and man, it's gone. Or I can go up and project pure love, and the cat will lie down, start purring by itself, turn over, and give me its belly. Now, I can do that.
 
 [03:03:50] Dale Graff:  
-Yeah, in fact, it was an experiment down at the Parapsychology Foundation, conducted with J.B. Rhine's lab many years ago by Keith Harary, where he was able the movement of a cat and verify through statistical methods, this was in a laboratory setting.
+Yeah, in fact, it was an experiment down at the Parapsychology Foundation, conducted with J.B. Rhine's lab many years ago by Keith Harary, where he was able to influence the movement of a cat and verify through statistical methods, this was in a laboratory setting.
 
 [03:04:09] Art Bell:  
-There's one other little thing. 20/20 did an incredible segment, an absolutely incredible, an in-depth investigation, proving, and I mean proving, with blind tests. They would go to this person's home, and they would film the house pet, the dog, in most cases, and they would have the person start home early, come home early at a totally random time, and the dog would begin acting in a very I don't want to say irritated, but anticipatory manner, going to the door, jumping up and down, barking. That dog knew when their owner started home. They proved that.
+Mm-hmm. There's one other little thing. 20/20 did an incredible segment, an absolutely incredible, an in-depth investigation, proving, and I mean proving, with blind tests. They would go to this person's home, and they would film the house pet, the dog, in most cases, and they would have the person start home early, come home early at a totally random time, and the dog would begin acting in a very I don't want to say irritated, but anticipatory manner, going to the door, jumping up and down, barking. That dog knew when their owner started home. They proved that.
 
 [03:04:57] Dale Graff:  
 Oh yes, and this goes back to what you had mentioned earlier, and we talked about the first sense. You know, we're certainly not going to be that held up on ourselves to think that animals don't have some type of sensing of this nature too.
@@ -2990,13 +2990,31 @@ Oh yes.
 So there was a lot of naivety going on. So a lot of that might have been just exploratory without knowing what the purpose was.
 
 [03:19:28] Art Bell:  
-Yes. Let me run this by you. We have touched briefly this morning on remote influencing. Yeah.
+Yes. Let me run this by you. We have touched briefly this morning on remote influencing. Now-
 
 [03:19:33] Dale Graff:  
-See, I don't call that. Stargate never did that.
+Yeah, but see, I don't call that. Stargate never did that.
 
 [03:19:36] Art Bell:  
-I no, I understand. Okay. I'm with you all the way. This is a sort of a speculative question. Okay. Right. If remote influencing was possible, you and I both know damn well they would be doing it or trying to do it, and when I say they, I mean the DIA, the CIA, the Alphabet agencies. Somebody, if this was possible, they would be trying to do it.
+I-no, I understand.
+
+[03:19:38] Dale Graff:  
+Okay.
+
+[03:19:38] Art Bell:  
+I'm with you all the way.
+
+[03:19:40] Dale Graff:  
+Okay.
+
+[03:19:40] Art Bell:  
+This is a sort of a speculative question, all right?
+
+[03:19:42] Dale Graff:  
+Okay, right. Gotcha.
+
+[03:19:43] Art Bell:  
+If remote influencing was possible, you and I both know damn well they would be doing it or trying to do it, and when I say they, I mean the DIA, the CIA, the Alphabet agencies. Somebody, if this was possible, they would be trying to do it.
 
 [03:20:03] Dale Graff:  
 I would have my doubts. There's so much going on right now with human use and all that. You know, again, even without my opinion, I think the remote influencing potential of adversely affecting someone, whether friend or foe, is just

@@ -290,10 +290,16 @@ Well, I got a suggestion.
 Is it really good? I've got it on tape, and I'm ready to
 
 [00:36:24] Caller 3 (Jason):  
-Rent. Rent that.
+Rent. Rent that. And-
 
 [00:36:25] Art Bell:  
-I've got it. I've got it. I just haven't watched it.
+I've got it. I've got it.
+
+[00:36:26] Caller 3 (Jason):  
+Oh.
+
+[00:36:26] Art Bell:  
+I just haven't watched it yet.
 
 [00:36:27] Caller 3 (Jason):  
 Definitely, go home and watch it.
@@ -812,10 +818,10 @@ I don't know what the point there.
 That they well, in other words, are you absolutely certain? Can you be absolutely certain that it all is literal? That all of it has been specifically recorded, perfectly recorded, or are there some plurals that are singular and some singular that ended up plural in the original recording?
 
 [01:16:42] Michael Heiser:  
-Okay, well I'm operating with the same database
+Okay, well I'm operating with the same database that Sitchin is.
 
 [01:16:45] Art Bell:  
-That Sitchin is, yeah,
+That Sitchin is, yeah.
 
 [01:16:46] Michael Heiser:  
 Or at least he should be,
@@ -2333,7 +2339,7 @@ Well, I feel like they're chosen a lot of times for sensationalism purposes. And
 You think it's very non-sensational?
 
 [03:05:16] Caller 18:  
-Well, I mean, of course, Wiccan is always going to be a sensational. But she doesn't
+Well, I mean, of course, Wiccan is always going to be a sensational. But she doesn't so much-
 
 [03:05:21] Art Bell:  
 To the Christian community. Believe me,

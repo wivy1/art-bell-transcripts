@@ -2053,10 +2053,10 @@ Oh, I well, I think one can. I think that a person we're trying to establish in 
 For all we know, it affects the sender. It does, you know, kind of like some weapons the military is developing right now. They have these new weapons that they can't figure out how to use because it affects the guy who pulls the trigger.
 
 [02:50:53] Bill Sweet:  
-That's right. That's right. There's a lot of weird things going on. I know a guy who makes speakers for stereos, and he made a real strong cone, and he got a knock on the door one day from the government. They said, "We like what you're doing. Once you come work for us, they're making sound weapons."
+That's right. That's right. There's a lot of weird things going on. I know a guy who makes speakers for stereos, and he made a real strong cone, and he got a knock on the door one day from the government. They said, "We like what you're doing. Why don't you come work for us?" They're making sound weapons. A lot of weird stuff going on.
 
 [02:51:08] Art Bell:  
-A lot of weird stuff going on. East of the Rockies, you're on the air with Bill Sweet. Good morning.
+Oh, gee. East of the Rockies, you're on the air with Bill Sweet. Good morning.
 
 [02:51:13] Caller 20:  
 How are you doing, gentlemen?

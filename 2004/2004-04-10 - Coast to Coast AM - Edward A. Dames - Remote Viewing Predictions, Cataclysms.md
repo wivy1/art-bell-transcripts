@@ -79,8 +79,8 @@ Maybe a little better than Russia and China.
 [00:26:52] Caller 1:  
 Well, I don't know. I'm not making a judgment call on it. All I'm simply saying is that the Arabs, they are they have not been a warlike people. Their religion is not a warlike people. And how do you respond?
 
-[00:27:07] Art Bell:  
-Whoa, whoa, whoa, whoa!
+[00:27:05] Art Bell:  
+Sir, lookit, lookit, wait a minute now. Whoa, whoa, whoa, whoa, whoa!
 
 [00:27:09] Caller 1:  
 How does someone respond?
@@ -125,13 +125,25 @@ One, I'm a veteran combat medic from Nam.
 Well, hey, brother.
 
 [00:28:51] Caller 2:  
-And yeah. And the thing is, the other day I heard our Secretary of State refer to this cleric as Madi. Now, there's another pronunciation for that, and it's called Mahdi. Now the thing is, is another great general went up against the Mahdi. His name was Gordon. Gordon of Khartoum, and the problem is that this cleric is considered by Muslims to be the Mahdi. We got a lot bigger problems than we think we do. It's not just Iraq.
+And yeah. And the thing is, the other day I heard our Secretary of State refer to this cleric as Madi. Now, there's another pronunciation for that, and it's called Mahdi. Now the thing is, is another great general went up against the Mahdi. His name was Gordon. Gordon of Khartoum, and the problem is that this cleric is considered by Muslims to be the Mahdi.
+
+[00:29:23] Art Bell:  
+Mm-hmm.
+
+[00:29:24] Caller 2:  
+We got a lot bigger problems than we think we do. It's not just Iraq.
 
 [00:29:27] Art Bell:  
-Oh, we have very large now
+Oh, we have very large-
 
-[00:29:30] Caller 2:  
-Number problems above all of it.
+[00:29:29] Caller 2:  
+Now, number-
+
+[00:29:30] Art Bell:  
+Problems.
+
+[00:29:31] Caller 2:  
+Above all of it.
 
 [00:29:33] Art Bell:  
 Yeah.
@@ -140,19 +152,25 @@ Yeah.
 Our troops are there. We'll settle how they got there later.
 
 [00:29:38] Art Bell:  
-Yeah, I'm with you. It's now a done.
+Yeah, I'm with you. It's now a done- it's a done deal.
 
 [00:29:41] Caller 2:  
 You know, we got Quinctilius Varus in the White House. You can look that one up.
 
 [00:29:45] Art Bell:  
-Yeah.
+Yeah, well, anyway-
 
 [00:29:46] Caller 2:  
-Well, anyway, we're the one that lost in the German forest.
+Uh-
+
+[00:29:47] Art Bell:  
+Anyway, we-
+
+[00:29:47] Caller 2:  
+He's the one that lost in the German forest, and-
 
 [00:29:50] Art Bell:  
-Yeah, but anyway, sir. Fact is, we're there. So what now?
+Yeah, but anyway, sir, we're- fact is, we're there. So what now?
 
 [00:29:53] Caller 2:  
 Oh yeah.
@@ -185,10 +203,10 @@ Hi, Art Bell.
 Hello.
 
 [00:31:27] Caller 3:  
-It's nice to talk to you again, and I'm glad that you got over your back problems. I was just diagnosed with. It's called
+It's nice to talk to you again, and I'm glad that you got over your back problems. I was just diagnosed with degen-
 
 [00:31:33] Art Bell:  
-Losing weight.
+It's called losing weight.
 
 [00:31:35] Caller 3:  
 Oh yeah, degenerative disc disease. But my question for you, I would have emailed, but I don't have a computer. But you used to play a song by Loreena McKennitt as bumper music, and it used to be a theme song for a show series that was on a short time. Do you remember what the title of that might have been?
@@ -1700,16 +1718,22 @@ Yeah, hi, Art.
 Hi.
 
 [02:15:51] Caller 9:  
-I had a question. Now, he was talking about Revelation, and the Bible Code doesn't mention anything about this, but it says tribulation starts 2005, and then there's a possible chance for peace in 2005 with Arafat, Sharon, and a possible nuclear holocaust in 2006. Now, if the Bible Code
+I had a question. Now, he was talking about Revelation, and the Bible Code doesn't mention anything about this, but it says tribulation starts 2005, and then there's a possible chance for peace in 2005 with Arafat, Sharon, and a possible nuclear holocaust in 2006. Now, if, you know-
 
 [02:16:10] Art Bell:  
-Says all of that, huh?
+So the Bible Code says all of that, huh?
 
 [02:16:11] Caller 9:  
-Yeah.
+Yeah. And, uh-
 
-[02:16:11] Edward A. Dames:  
-I'm not talking about possibilities, huh? I'm not talking about possibilities.
+[02:16:12] Edward A. Dames:  
+I'm not talking about possibilities.
+
+[02:16:14] Caller 9:  
+Huh?
+
+[02:16:15] Edward A. Dames:  
+I'm not talking about possibilities.
 
 [02:16:17] Caller 9:  
 Well, this is.
@@ -1835,7 +1859,13 @@ Hello, Mitch.
 Hello, I'm listening on 810 on my C. Crane Sangean.
 
 [02:21:06] Art Bell:  
-Where did and do a plug?
+Way to-
+
+[02:21:07] Caller 10 (Mitch):  
+And-
+
+[02:21:07] Art Bell:  
+Do a plug.
 
 [02:21:08] Caller 10 (Mitch):  
 Okay, and I was remote viewing. I sent you an email. I saw the sun eject a plume at about 33 degrees as I was looking at it from the left, from the bottom of the sun, just out from the bottom of the sun, 33 degrees. The Earth swept through it, and we were peppered because the plume had dense parts and less dense, and we were peppered for quite a while. It looked like Asia and Europe and the Soviet Union got hit first, and we kind of spun into it. And I realized, because we were moving through the plume, that the thing was like peppering. And you were talking about the Bible. The Bible says that the earth will reel to and fro like a drunkard, and the earth will be moved exceedingly.
@@ -1934,7 +1964,13 @@ Good morning.
 Good morning.
 
 [02:27:54] Caller 12:  
-I'll take my answer off the air. All right. I had a dream also, a little bit more rational. It was a Saturday morning in the dream, early about 7:30. I was looking due east from Winnipeg.
+I'll take my answer off the air.
+
+[02:27:55] Art Bell:  
+All right.
+
+[02:27:55] Caller 12:  
+I had a dream also, a little bit more rational. It was a Saturday morning in the dream, early about 7:30. I was looking due east from Winnipeg.
 
 [02:28:05] Art Bell:  
 Yes.
@@ -2021,7 +2057,7 @@ How long? How long ago do you have that dream?
 About two months ago.
 
 [02:33:57] Art Bell:  
-About two months ago.
+About two months ago. Ed?
 
 [02:33:59] Caller 13 (Jimmy):  
 Hit the crap out of me.
@@ -2138,7 +2174,13 @@ No, no, I wouldn't look at that either. The way I would handle it would be to lo
 All right, international line, you're on the air with Major Ed Dames. Hi.
 
 [02:39:40] Caller 17 (Brent):  
-Hello, Art and Major Ed Dames. Hi, it's Brent calling from Winnipeg.
+Hello, Art and Major Ed Dames.
+
+[02:39:42] Art Bell:  
+Hi.
+
+[02:39:42] Caller 17 (Brent):  
+It's Brent calling from Winnipeg.
 
 [02:39:44] Art Bell:  
 Yes, sir.

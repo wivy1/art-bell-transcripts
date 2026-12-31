@@ -1436,7 +1436,7 @@ Yeah. Hi, Jim. I can't wait to read your book. Hey, you know, I've been stuck in
 Uh-huh.
 
 [02:21:31] Caller 18:  
-And in fact, I was contacted this past April, and I really believe that I'll probably be contacted again this coming April too. But this past April, saw the triangle-shaped craft with the rounded edges.
+And in fact, I was contacted this past April, and I really believe that I'll probably be contacted again this coming April too. But this past April, I actually saw the triangle-shaped craft with the rounded edges.
 
 [02:21:49] Art Bell:  
 Uh-huh.

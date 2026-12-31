@@ -481,13 +481,13 @@ Oh, I do. No, I do. I do. I do. And I was. I wanted to talk to a witch.
 Ah.
 
 [00:28:19] Art Bell:  
-A broom riding. I said a broom riding. Broom
+A broom riding. I said a broom riding-
 
-[00:28:22] Malachi Martin:  
-Riding witch.
+[00:28:21] Malachi Martin:  
+A broom-riding witch.
 
 [00:28:22] Art Bell:  
-Yeah, you're. You know the real McCoy witch.
+Yeah, you're- you know, the real McCoy, a real witch.
 
 [00:28:24] Malachi Martin:  
 Yes, yes.
@@ -589,7 +589,7 @@ Boy, it's a scary world we live in. God, you know, I sort of half expected you t
 Well,
 
 [00:33:22] Art Bell:  
-But that is what says.
+But that isn't what you said.
 
 [00:33:24] Malachi Martin:  
 As to who finally ends up in hell, Art, that is something reserved to God. We don't know, and she, the mother, may have thought she may quite sure about it. She may not have had because the final decision is not hers; it's God's.
@@ -1090,7 +1090,7 @@ In the dioceses of the USA and in Canada, my God, and we're not finished yet. St
 You don't agree with that, do you?
 
 [01:07:44] Malachi Martin:  
-Well, I'll tell you something, Archie, and I can only speak from point of view of experience. I was a chaplain to the U.S. Air Force in Turkey, and I remember we used to go to the radar domes. That was back in the good old days of the Cold War.
+Well, I'll tell you something, Art, and I can only speak from point of view of experience. I was a chaplain to the U.S. Air Force in Turkey, and I remember we used to go to the radar domes. That was back in the good old days of the Cold War.
 
 [01:08:01] Art Bell:  
 Oh yes.
@@ -1192,7 +1192,7 @@ That's right.
 I would have thought your position would have been that there are no past lives.
 
 [01:13:48] Malachi Martin:  
-Well, no, I didn't mean past lives. I meant what has happened since you, princess. You're forty-five. They don't know what happened to you.
+Well, no, I didn't mean past lives. I meant what has happened since you- for instance, you're forty-five. They will know what happened to you.
 
 [01:13:55] Art Bell:  
 Oh, I see.
@@ -1480,7 +1480,7 @@ Oh boy. Oh boy. Oh boy.
 Yeah. You know, you see statistics today indicating that crime, violent crime, is down, but the very nature of crime has utterly changed. At one time, Father, when one person would take the life of another, there usually was a reason. Man catches a wife in bed with somebody else.
 
 [01:27:03] Malachi Martin:  
-All robbery,
+Or robbery,
 
 [01:27:04] Art Bell:  
 Bad business deal, robbery, whatever. But there was a motive. Today's crime, though maybe less, is totally indecipherable.
@@ -1723,7 +1723,7 @@ Okay,
 Do.
 
 [01:35:41] Art Bell:  
-But you really should accept responsibility as guardian of your own.
+But you, sir, really should accept responsibility as guardian of your own.
 
 [01:35:46] Caller 3:  
 I've had it up to now. Is there an address that I can get?
@@ -2473,16 +2473,28 @@ Yes, it does.
 Okay.
 
 [01:58:24] Art Bell:  
-Yeah, obviously that's an apartment address. It goes right to.
+Yeah, obviously that's an apartment address. It goes right to him.
 
 [01:58:26] Malachi Martin:  
-Tell me your first name, so I will identify
+Yes.
+
+[01:58:26] Caller 8 (Daphne):  
+Thank you.
+
+[01:58:27] Malachi Martin:  
+Tell me your first name, so I will identify it.
 
 [01:58:30] Caller 8 (Daphne):  
 On the envelope?
 
 [01:58:31] Malachi Martin:  
-No. It's in the letter. My first name.
+No. Just-
+
+[01:58:32] Caller 8 (Daphne):  
+Just in the letter?
+
+[01:58:33] Malachi Martin:  
+Now tell me.
 
 [01:58:35] Caller 8 (Daphne):  
 Daphne.
@@ -2569,13 +2581,22 @@ I see.
 Anyway.
 
 [02:01:25] Caller 9:  
-Okay, and a question for your guest. Okay, I tell people that go seem to go crazy and just shoot people for no reason. You know, like just recently somebody shot a bunch of kids at the Paducah, Kentucky.
+Okay, and a question for your guest. Okay, I tell people that people that go- seem to go crazy and just shoot people for no reason. You know,
+
+[02:01:39] Malachi Martin:  
+Uh-huh.
+
+[02:01:39] Caller 9:  
+Like just recently somebody shot a bunch of kids at the-
 
 [02:01:44] Art Bell:  
 Paducah, Kentucky.
 
-[02:01:46] Caller 9:  
-Right. And I tell them, well, you know, there's no real reason for this. These people must be possessed. You're probably the only person I could talk to that would agree with me. Do you think that at least a percentage of these people are actually possessed or obsessed, or is it just normal human evil?
+[02:01:45] Malachi Martin:  
+Paducah, Kentucky.
+
+[02:01:45] Caller 9:  
+Right. Right. And I tell them, well, you know, there's no real reason for this. These people must be possessed. You're probably the only person I could talk to that would agree with me. Do you think that at least a percentage of these people are actually possessed or obsessed, or is it just normal human evil?
 
 [02:02:07] Malachi Martin:  
 No, no, no. I'm convinced that in a case like the Paducah, it's a demonic origin.

@@ -308,10 +308,22 @@ But anyway, come on now, hit me square on with an honest answer to my question. 
 What I would do is apologize to the Iraqi people for what we did to them during the Gulf War, because hundreds of thousands of Iraqis were murdered, civilians.
 
 [00:27:46] Art Bell:  
-That was actually that was what I would do. That was a war, though, right? I mean, that was a war.
+That was- Actually, that was-
+
+[00:27:48] Caller 2:  
+That's what I would do.
+
+[00:27:49] Art Bell:  
+That was a war, though, right? I mean, that was a war.
 
 [00:27:52] Caller 2:  
-We had no right. We had no right to get ourselves involved in it.
+We had no right.
+
+[00:27:53] Art Bell:  
+People-
+
+[00:27:54] Caller 2:  
+We had no right to get ourselves involved in it.
 
 [00:27:56] Art Bell:  
 You don't think so? In other words, even though that they had taken over Kuwait by force and they were massing to go into Saudi Arabia and they were going to go romping across the Middle East, no reason to get involved.
@@ -704,7 +716,7 @@ Okay.
 I am.
 
 [00:43:58] Art Bell:  
-You are in Bakersfield, aren't you?
+Oh, you are in Bakersfield. All right.
 
 [00:43:59] Dallas Thompson:  
 Yes, correct.
@@ -4034,7 +4046,7 @@ And I was wondering if you believe there are any present day in Hollow Earth, or
 I don't know if we need quite that graphic a description, sir.
 
 [02:21:57] Dallas Thompson:  
-Yeah, well, there are giants, and they do live in caverns and caves, and in the hollow geode portion. There, that is a fact. As far as forty foot tall, that's I like I said, I don't claim you know the exact heights, but I would say you know good twelve twenty feet taller, more is a possibility.
+Yeah, well, there are giants, and they do live in caverns and caves, and in the hollow geode portion. There, that is a fact. As far as forty foot tall, that's I like I said, I don't claim you know the exact heights, but I would say you know good twelve twenty feet tall or more is a possibility.
 
 [02:22:14] Art Bell:  
 So you are prepared to meet creatures of this magnitude.
@@ -4049,7 +4061,13 @@ Well, aren't you worried they will accelerate you like pow, zoom to the moon?
 It's a possibility, but like I said, I've already had contact with these tribes. You know, it's not the first time.
 
 [02:22:40] Art Bell:  
-Okay, first-time caller line. You are now on the air with Dallas Thompson. Hello. Turn your radio off, please. Turn it off. Got to turn it off. All right. Yes, you're on the air.
+Okay, first-time caller line. You are now on the air with Dallas Thompson. Hello. Turn your radio off, please. Turn it off. Got to turn it off.
+
+[02:22:49] Caller 14 (David):  
+Hello?
+
+[02:22:50] Art Bell:  
+All right. Yes, you're on the air.
 
 [02:22:53] Caller 14 (David):  
 Okay.
@@ -4078,8 +4096,11 @@ Fire away.
 [02:23:05] Caller 14 (David):  
 I wanted to know to what extent he thought that the things he's talking about may have inspired Edgar Rice Burroughs' Pellucidar series about the inside of the Earth.
 
+[02:23:16] Art Bell:  
+Ah.
+
 [02:23:16] Dallas Thompson:  
-Ah, I think there's cosmic consciousness that we can all tap, and it's a frequency and vibration that is floating about. And I have managed to tap it, and it flows through me. And a lot of artists and poem writers and novelists have tapped the same frequency and vibration, and that's where genius or greatness can inspire millions and people. Absolutely, and I think that he just tapped pretty much the almost the same exact source I have.
+I think there's cosmic consciousness that we can all tap, and it's a frequency and vibration that is floating about. And I have managed to tap it, and it flows through me. And a lot of artists and poem writers and novelists have tapped the same frequency and vibration, and that's where genius or greatness can inspire millions and people. Absolutely, and I think that he just tapped pretty much the almost the same exact source I have.
 
 [02:23:48] Caller 14 (David):  
 Okay, so you don't think that Burroughs got this from somewhere else? You think that was it was his own notion?

@@ -903,7 +903,7 @@ Rocks come falling. You got a hole. Everybody knows you're on the moon. You get 
 No, not if it's a small hole and the dome is huge. It's about a volume thing. It would take years for air to leak out of any normal sized holes on a volumous scale.
 
 [00:50:13] Art Bell:  
-Trying to be humorous.
+I was trying to be humorous.
 
 [00:50:14] Richard C. Hoagland:  
 Okay, so you got plenty of time to get the robots up there and fix it. The key thing is, I want you to go now to image number 3.

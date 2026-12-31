@@ -701,10 +701,22 @@ Are you in danger for telling this story?
 Yes, I met with a representative of the Executive Office of the President as my investigation was evolving in the early twenty zeros. I met with a man; his he was not identified by name, but by his job classification. I met him at the abandoned parking lot of the Wolf Creek Pass Ski Lodge, north of Pagosa Springs, Colorado, right near the Continental Divide. It was June of 2003. There was no snow on the ground, hence no skiers. So we had a private outdoor place to talk that couldn't have been recorded. And he told me the following. He said, "Andrew, we don't know why you abandoned your career when you were potentially emerging as a prominent environmental lawyer. We're kind of mystified as to why you're obsessed now with your childhood time travel experiences. But we want you to know the following: that Project Pegasus existed, that you were part of it, that you're not losing your mind. You were legitimately part of it. It was a bona fide project, and that it involved the development of different time travel technologies. But we also want you to know, in terms of what's relevant today and for the future, that the Executive Office of the President wants you to know that if you continue to investigate, write about, or talk about the technologies, we cannot guarantee your survival." So, Art, I don't know whether that was a Rumsfeld scripted. Of course, Secretary Rumsfeld was then SecDef; he was Secretary of Defense at that time. He's been the longest-serving Secretary of Defense under Gerald Ford and George W. Bush. I don't know whether that was a Rumsfeld-scripted, Strangelovian warning to me.
 
 [01:32:19] Art Bell:  
-It sounded like a warning to me. Andrew, welcome back. You mentioned something about a quantum bomb
+It sounded like a warning to me. Andrew, welcome back. You mentioned-
+
+[01:32:22] Andrew D. Basiago:  
+Good to be back.
+
+[01:32:23] Art Bell:  
+Something about a quantum bomb-
 
 [01:32:28] Andrew D. Basiago:  
-Shell, yes. It's a shell, yes. It truly is, Art, so I hope you're sitting down.
+Shell, yes.
+
+[01:32:29] Art Bell:  
+It's a shell, yes.
+
+[01:32:31] Andrew D. Basiago:  
+It truly is, Art, so I hope you're sitting down.
 
 [01:32:33] Art Bell:  
 I am, I am.

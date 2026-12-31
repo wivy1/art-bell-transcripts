@@ -1255,7 +1255,13 @@ I agree. You don't hear me arguing about it, but long as we're on that army subj
 That it is.
 
 [01:24:11] Dannion Brinkley:  
-And I would highly recommend that people go to a VA and visit with veterans. I, you know, I'm there all the time, and I see a lot of places that these guys could use someone just to come to see them. And you know, our the new hospice stamp just came out. They just released a hospice recognition stamp, and
+And I would highly recommend that people go to a VA and visit with veterans. I, you know, I'm there all the time, and I see a lot of places that these guys could use someone just to come to see them, and-
+
+[01:24:27] Art Bell:  
+Yep.
+
+[01:24:28] Dannion Brinkley:  
+You know, Art, the new hospice stamp just came out. They just released a hospice recognition stamp, and
 
 [01:24:33] Art Bell:  
 The post office.

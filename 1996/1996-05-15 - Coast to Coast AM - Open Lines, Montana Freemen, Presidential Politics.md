@@ -32,13 +32,13 @@ Hey, I like that that Roseanne Barr thing. That was kind of cool.
 That would be possibly cruel and inhumane.
 
 [00:24:10] Caller 1:  
-I agree. I agree. That might be a little much, actually. But you know what? Somebody, I guess, at Foxton had said something about shutting off the cable TV.
+I agree. I agree. That might be a little much, actually. But you know what? Somebody, I guess, had faxed in and said something about shutting off the cable TV.
 
 [00:24:20] Art Bell:  
 Yes.
 
 [00:24:20] Caller 1:  
-That
+Actually-
 
 [00:24:21] Art Bell:  
 That would make any American wave the white flag and come out.
@@ -622,7 +622,7 @@ Who would be more supportive of SETI?
 Yes.
 
 [00:51:51] Art Bell:  
-I don't know. That's my answer. I don't know. I know it's an interesting question. Who would be more supportive of SETI? Well, with Bill Clinton, if he thinks it would do him good, he would support it. With Bob Dole, I'm not sure. I want to interview Bob Dole. I'm pretty well decided. I want to interview Bob Dole. As you know, I've been sort of wishing for that for the last couple of months. I want to get to know him myself, and I want you to get to know him. There was a bit of a step in that exact direction yesterday, he came across as very human, and maybe, maybe, maybe if Bob Dole comes to the American people and articulates, it's got to be more than just the humanizing of Bob Dole. It's got to be we've got to understand what Bob Dole wants for America, and what kind of president Bob Dole would be. What would he really do when he got to office? And I guess I can know that through the interview of others, but I would very much like to ask him some of these very serious questions. The questions, frankly, that I think most Americans have. Wall Cardline, you're on the air. Good morning.
+I don't know. That's my answer. I don't know. I know it's an interesting question. Who would be more supportive of SETI? Well, with Bill Clinton, if he thinks it would do him good, he would support it. With Bob Dole, I'm not sure. I want to interview Bob Dole. I'm pretty well decided. I want to interview Bob Dole. As you know, I've been sort of wishing for that for the last couple of months. I want to get to know him myself, and I want you to get to know him. There was a bit of a step in that exact direction yesterday, he came across as very human, and maybe, maybe, maybe if Bob Dole comes to the American people and articulates, it's got to be more than just the humanizing of Bob Dole. It's got to be we've got to understand what Bob Dole wants for America, and what kind of president Bob Dole would be. What would he really do when he got to office? And I guess I can know that through the interview of others, but I would very much like to ask him some of these very serious questions. The questions, frankly, that I think most Americans have. Wildcard line, you're on the air. Good morning.
 
 [00:53:21] Caller 12 (Ken):  
 Art, how in the world are you?

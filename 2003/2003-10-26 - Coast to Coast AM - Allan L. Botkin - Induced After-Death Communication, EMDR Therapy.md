@@ -29,10 +29,10 @@ And so I transferred it to CD, and I'm getting ready to play it here. You want t
 Yeah, sure. Well, my friend Marco's wife was hit by a train Halloween of 1989. That's 14 years ago.
 
 [00:12:02] Art Bell:  
-Now that's interesting because it's just in here, my friend's wife that committed suicide.
+Now that's interesting because it's just in here, my friend's wife that committed suicide. It's-
 
 [00:12:12] Caller 1 (Russ):  
-Yeah, she got hit by a train. She-
+Yeah, she got hit by a train. And she-
 
 [00:12:14] Art Bell:  
 Was it suicide or was it-
@@ -41,7 +41,7 @@ Was it suicide or was it-
 Yes, it was suicide.
 
 [00:12:16] Art Bell:  
-It was suicide. All right.
+It was suicide. All right. But-
 
 [00:12:18] Caller 1 (Russ):  
 Witnesses say she pulled in. You know, she was sitting up front, and all the other cars were behind her. And as the train was, you know, coming up, she just nailed it.
@@ -1835,10 +1835,10 @@ Oh yes.
 I haven't seen people doing a radio show, but you know who knows.
 
 [02:14:09] Art Bell:  
-Well, that's right. I mean,
+Well, that's right. I mean-
 
-[02:14:11] Allan L. Botkin:  
-The other thing that consistently comes through is a message, and it's a broad, more philosophical kind of comforting message. But the main message that comes through is is three words, and those are, everything is okay, don't worry, you know, don't be sad, don't feel guilty, you know, you can give up your anger, it's all okay.
+[02:14:10] Allan L. Botkin:  
+You know, the other thing that consistently comes through is a message, and it's a broad, more philosophical kind of comforting message. But the main message that comes through is is three words, and those are, everything is okay, don't worry, you know, don't be sad, don't feel guilty, you know, you can give up your anger, it's all okay.
 
 [02:14:34] Art Bell:  
 Everything's okay.

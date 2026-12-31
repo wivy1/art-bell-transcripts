@@ -311,7 +311,13 @@ That's right. Look, just look at the location of those three ads that you mentio
 That's right.
 
 [00:27:09] Art Bell:  
-Nineteen point five each one of them. Right. I don't know. So what else are we to say about this? Actually.
+Nineteen point five each one of them.
+
+[00:27:11] Peter Gersten:  
+Right.
+
+[00:27:12] Art Bell:  
+I don't know. So what else are we to say about this? Actually.
 
 [00:27:17] Peter Gersten:  
 Well, I guess nothing until I finally make contact with R.J. Reynolds, or they make contact with me.
@@ -866,7 +872,13 @@ She's she well we call her a she. There's a specific reason for that, but her na
 Yes.
 
 [00:55:15] Steve Grohman:  
-And she'll stand up on her back legs if she gets you know scared and upset and that kind of thing. And yes. Throw a frill out, and she has spit on me twice. It's not black tarie poisonous type of thing, but you know they have to doctor it up for the movies.
+And she'll stand up on her back legs if she gets you know scared and upset and that kind of thing, and-
+
+[00:55:21] Art Bell:  
+Yes.
+
+[00:55:21] Steve Grohman:  
+Throw her frill out, and she has spit on me twice. It's not black tarry poisonous type of thing, but you know they have to doctor it up for the movies.
 
 [00:55:28] Art Bell:  
 Capui.
@@ -1399,14 +1411,23 @@ Yes, I'm in Miami. This is Ed in Miami.
 [01:29:35] Art Bell:  
 Miami, Ed. All right.
 
-[01:29:37] Steve Grohman:  
-Okay.
+[01:29:37] Caller 1 (Ed):  
+Okay. I may seem a bit sporadic. In the King James version, it states that in the beginning, God created the heaven and the earth.
 
-[01:29:38] Caller 1 (Ed):  
-I may seem a bit sporadic. In the King James version, it states that in the beginning, God created heaven and earth. Each of us cannot be gotten through space travel, et cetera, et cetera. But you must be born again. I know I'm a little bit dogmatic by saying this, but do you agree that the New Jerusalem is coming down from heaven to earth?
+[01:29:48] Art Bell:  
+Mm-hmm.
+
+[01:29:49] Caller 1 (Ed):  
+Eternal life cannot be gotten through space travel, et cetera, et cetera. But you must be born again. I know I'm a little bit dogmatic by saying this, but do you agree that the New Jerusalem is coming down from heaven to earth?
 
 [01:30:04] Art Bell:  
-By the way, let me only just stop you long enough to say you are an example of what I've been complaining about on my telephone lines now for days. There's a kind of a crackle with your voice.
+By the way, let me only just stop you long enough to say-
+
+[01:30:06] Caller 1 (Ed):  
+Yes.
+
+[01:30:07] Art Bell:  
+You are an example of what I've been complaining about on my telephone lines now for days. There's a kind of a crackle with your voice.
 
 [01:30:14] Caller 1 (Ed):  
 I'll talk a little bit louder.
@@ -1415,7 +1436,13 @@ I'll talk a little bit louder.
 No, no, no, no. You're loud enough. I'm just trying to point this out to my thick-headed phone company here in Nevada. Anyway, so
 
 [01:30:24] Caller 1 (Ed):  
-Anyway, so you know, we look up in space. It's a wonder, man. And would you agree to mean that you cannot receive eternal life through going in outer space in a spaceship? The New Jerusalem eventually will come down to earth. All right, but not the heavens. There are no heavens. There's one heaven.
+Anyway, so you know, we look up in space. It's a wonderment. And would you agree to mean that you cannot receive eternal life through going in outer space in a spaceship? The New Jerusalem eventually will come down to earth.
+
+[01:30:46] Art Bell:  
+All right.
+
+[01:30:46] Caller 1 (Ed):  
+But not the New- but not the heavens. There are no heavens. There's one heaven.
 
 [01:30:51] Art Bell:  
 All right, all right, Steve.
@@ -2546,7 +2573,13 @@ Where are you in Nevada?
 105 Henderson.
 
 [02:16:20] Art Bell:  
-Henderson. Well, you ought to be able to get 105.1. Although they do have a little dead spot out there.
+Henderson. Well, you ought to be able to get 105.1.
+
+[02:16:23] Caller 12:  
+Well-
+
+[02:16:23] Art Bell:  
+Although they do have a little dead spot out there.
 
 [02:16:25] Caller 12:  
 Yeah. Well, it's hard to get. I can get you on my stereo.
@@ -2666,10 +2699,10 @@ Really?
 And when I listen to Art Bell, there's a thing on the commercial on the radio for a 24-hour cabaret with naked girls.
 
 [02:19:00] Art Bell:  
-You mean on the really?
+You mean on the s- Really?
 
 [02:19:02] Caller 12:  
-Yeah, the commercial.
+Yeah, on the commercial.
 
 [02:19:04] Art Bell:  
 On the station that I'm carried on?
@@ -3485,10 +3518,10 @@ No, I'm.
 Oh no, I see you're.
 
 [02:45:55] Caller 18 (Pamela):  
-Yeah, remember, I'm not supposed to talk about that. It's a secret. Oh, me.
+Yeah, remember, I'm not supposed to talk about that. It's a secret between you and me.
 
 [02:45:58] Art Bell:  
-Oh, oh, oh, oh. Now it hit me who you are.
+Oh, oh, oh, oh, oh. Now it hit me who you are.
 
 [02:46:03] Caller 18 (Pamela):  
 Yeah.
@@ -3536,16 +3569,16 @@ No, it doesn't.
 You told the ladies that it did.
 
 [02:47:21] Art Bell:  
-No, no, no. You didn't. You didn't listen very carefully. Thank you for the call. I never said that. I never said that at all. I said to the ladies that dreaming, all dreams, perhaps even accepting sexual dreams, which you know they're okay. Other dreams are kind of busy, and when you wake up, you feel as though you've worked, you've been through an experience or an adventure, or you've been chased by a monster or whatever. And what I told the girls was that I would rather sleep the little slice of death that was advertised, and then wake up refreshed. That's what I told the girls. I told the girls a lot of things I don't think they expected to hear. But never did I refer to a sex dream as a nightmare. Although I suppose, considering some out there that I could consider, it could become nightmarish. But for the most part, why your head takes you to good places. Welcome to the Rockies. You're on the air.
+No, no, no. You didn't. You didn't listen very carefully. Thank you for the call. I never said that. I never said that at all. I said to the ladies that dreaming, all dreams, perhaps even accepting sexual dreams, which you know they're okay. Other dreams are kind of busy, and when you wake up, you feel as though you've worked, you've been through an experience or an adventure, or you've been chased by a monster or whatever. And what I told the girls was that I would rather sleep the little slice of death that was advertised, and then wake up refreshed. That's what I told the girls. I told the girls a lot of things I don't think they expected to hear. But never did I refer to a sex dream as a nightmare. Although I suppose, considering some out there that I could consider, it could become nightmarish. But for the most part, why your head takes you to good places. West of the Rockies, you're on the air.
 
 [02:48:28] Caller 19:  
-Hi, all.
+Hi, Art.
 
 [02:48:28] Art Bell:  
 Hello.
 
 [02:48:28] Caller 19:  
-From Albuquerque.
+Calling from Albuquerque.
 
 [02:48:29] Art Bell:  
 Yes.

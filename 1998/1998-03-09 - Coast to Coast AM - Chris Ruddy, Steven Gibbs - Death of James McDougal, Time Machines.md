@@ -176,10 +176,10 @@ He had suffered several breakdowns apparently in the course of his life.
 He was how old when he died?
 
 [00:11:28] Chris Ruddy:  
-57. 57.
+57.
 
-[00:11:31] Art Bell:  
-Well, I guess that's in the range, but it's still a little on the young side.
+[00:11:30] Art Bell:  
+57. Well, I guess that's in the range, but it's still a little on the young side.
 
 [00:11:36] Chris Ruddy:  
 But on the other hand, he still is a key government witness. You become vulnerable if there are people that don't like you and you are a key witness. This is why. Take away the personalities here, Jim McDougal, the Clintons, and all of the other intrigue that we know of. In any case, you would do a full autopsy. You would do full toxicology.
@@ -566,10 +566,10 @@ Might be some UFOs.
 Do you have a portable phone or something?
 
 [00:38:28] Steven Gibbs:  
-No, no, I.
+No, no, I-
 
 [00:38:30] Art Bell:  
-I mean, is it Do you have a light on over your phone?
+I mean, is it- Do you have a light on over your phone, or-
 
 [00:38:34] Steven Gibbs:  
 Yeah. Let me turn it off.
@@ -698,13 +698,13 @@ Yeah, that's the indication. That the witness is the indicates that the witness 
 What does witness mean?
 
 [00:43:10] Steven Gibbs:  
-Witness well is the or oh, you know, in order to do a broadcast treatment. Let's say, for example, the
+Witness well is the or oh, you know, in order to do a broadcast treatment. Let's say, for example, the-
 
 [00:43:21] Art Bell:  
-Oh no
+Oh, no, no, no, no.
 
-[00:43:21] Steven Gibbs:  
-No, no, person that needs to be treated lives, you know, like 6 miles away.
+[00:43:22] Steven Gibbs:  
+The person that needs to be treated lives, you know, like 6 miles away.
 
 [00:43:25] Art Bell:  
 Oh, this is for health reasons.
@@ -818,10 +818,16 @@ Okay. Those are basically tuning dials for setting your time travel coordinates 
 Well, let's stick with time. With time, how would you operate the dials? I mean, what-
 
 [00:48:44] Steven Gibbs:  
-Okay, basically... Well, to begin with, you would first place. Okay, let's say, you know, we're just starting out, you know, learning how to operate this device. Okay, first of all, we place the time coils around our head, which would be basically a set of phone cords, which is designed to feed the third eye or the spiritual energy through the third eye region into the unit. Okay, after these time coils are positioned around your forehead, over the third eye region,
+Okay, basically... Well, to begin with, you would first place. Okay, let's say, you know, we're just starting out, you know, learning how to operate this device. Okay, first of all, we place the time coils around our head, which would be basically a set of phone cords, which is designed to feed the third eye or the spiritual energy through the third eye region into the unit. Okay, after these time coils are positioned around your forehead,
+
+[00:49:17] Art Bell:  
+Okay, I-
+
+[00:49:18] Steven Gibbs:  
+Over the third eye region,
 
 [00:49:19] Art Bell:  
-Can imagine that
+Can imagine that.
 
 [00:49:19] Steven Gibbs:  
 You then start operating. Well, you then start turning the top dial.
@@ -1955,7 +1961,13 @@ Yep.
 All right. So you know, in answer to the caller's question, until I have done this myself, how can I make that judgment? I just know that Steven really has been building these, and that I really have talked to people who have used them and claim they work. I brought one on the air a little while ago. So, you know, I would say to people in the listening audience, you ought not judge a book by its cover, and people do that, and it's perhaps a gigantic mistake. Anyway, first-time caller line, you're on the air with Steven Gibbs.
 
 [01:46:00] Caller 2 (Doug):  
-Aloha, Steve. Aloha, Art. Hi there, Doug in Honolulu, Hawaii.
+Aloha, Steve. Aloha, Art.
+
+[01:46:01] Art Bell:  
+Hi there.
+
+[01:46:01] Caller 2 (Doug):  
+This is Doug in Honolulu, Hawaii.
 
 [01:46:02] Art Bell:  
 Yes, sir.
@@ -2009,7 +2021,7 @@ What? They-
 I'm serious. They, they're taken to an affirmatory. The ones who don't accept the biochip either in their right hand or in their forehead, from what I was told, are taken to an affirmatory in the year 2008, where they are literally burnt alive.
 
 [01:49:04] Art Bell:  
-God.
+My God.
 
 [01:49:05] Steven Gibbs:  
 In front of several eyewitnesses. Now this is something that a scientist saw when he went physically to that year, and he actually has a lot of documented evidence to back up that he has made this jump. Now I don't dare mention names because this could definitely get me into trouble. But he was working for some government agency back in World War II, from as close I could tell, but he likes to keep his whereabouts unknown because he's really not from this time period.

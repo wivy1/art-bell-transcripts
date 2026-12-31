@@ -445,12 +445,10 @@ Yeah, it also caused trees to grow in circles around it, and it created this hug
 What exactly was this device?
 
 [00:25:01] Fred Bell:  
-Well, it was a device
+Well, it was a device that-
 
 [00:25:02] Art Bell:  
-That.
-
-Now, this something you built your backyard.
+Now, this something you built in your backyard?
 
 [00:25:04] Fred Bell:  
 Well, yeah, you know, you got to understand now. When you say I built something in the backyard, I used to work and build Saturn rockets, so this, this, I have the technology. I'm, you know, I'm into.
@@ -720,10 +718,22 @@ Huh.
 There was a guy named Eric Powell who was my assistant at that time.
 
 [00:37:28] Art Bell:  
-Huh. Yeah. Anything happened to you? I mean, if trees are growing like pretzels as a result of this, I mean, here you are in the middle of the field.
+Uh-huh.
 
-[00:37:37] Fred Bell:  
-You know, after those experiences, you know, first of all, during this time, we this was in 1982, we had more flooding out here in California. I don't know how it affected the weather or not, but we had this was when Malibu almost slid off into the ocean.
+[00:37:29] Fred Bell:  
+Yeah.
+
+[00:37:30] Art Bell:  
+Has anything happened to you? I mean, if trees are growing like pretzels-
+
+[00:37:34] Fred Bell:  
+Oh, well, that was it.
+
+[00:37:35] Art Bell:  
+As a result of this, I mean, here you are in the middle of the field.
+
+[00:37:36] Fred Bell:  
+Yeah, it cha- You know, after those experiences, you know, first of all, during this time, we this was in 1982, we had more flooding out here in California. I don't know how it affected the weather or not, but we had this was when Malibu almost slid off into the ocean.
 
 [00:37:51] Art Bell:  
 I remember
@@ -942,7 +952,7 @@ Yeah. Well, I became radioactive a few times, and that's how I learned about you
 You became radioactive.
 
 [00:50:52] Fred Bell:  
-Yeah, I was overexposed to radiation several times, and I had I had the proper genetics to be able to. of this, and I was very young when all this was going on, and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
+Yeah, I was overexposed to radiation several times, and I had I had the proper genetics to be able to survive all of this, and I was very young when all this was going on, and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
 
 [00:51:30] Art Bell:  
 What did you do for NASA?
@@ -1032,7 +1042,7 @@ From Philadelphia,
 Yes, right. But what did you think that you were doing in Michigan?
 
 [00:57:27] Fred Bell:  
-I didn't really know. I mean, I was young, and here I'm a young kid. I was a student, you know. The transistor had just been invented, so I was playing with that, and you know, we hadn't wasn't being used practically, so I was just learning stuff. You know, we were in 1954. We were hooking oscilloscopes up to our heads and putting electrodes on our brains and playing with our brain waves. I mean, where's that coming from? In you know, 1954, when I'm just a kid, I don't know where it was. At that time, I didn't know what I was going to be. And later in life, I just knew I had to have my hands into everything. And my dad also is a scientist. He brought the London Bridge over and put it in Havens New City. He invented the alternator.
+I didn't really know. I mean, I was young, and here I'm a young kid. I was a student, you know. The transistor had just been invented, so I was playing with that, and you know, we hadn't wasn't being used practically, so I was just learning stuff. You know, we were in 1954. We were hooking oscilloscopes up to our heads and putting electrodes on our brains and playing with our brain waves. I mean, where's that coming from? In you know, 1954, when I'm just a kid, I don't know where it was. At that time, I didn't know what I was going to be. And later in life, I just knew I had to have my hands into everything. And my dad also is a scientist. He brought the London Bridge over and put it in Havasu City. He invented the alternator on the car.
 
 [00:58:06] Art Bell:  
 Wait a minute! Wait a minute! Your dad did that?
@@ -1713,7 +1723,13 @@ I saw somebody recently who was
 Every relationship we have, every marriage is cosmically incestuous. If you want to look at it that way,
 
 [01:33:13] Caller 7:  
-I've seen an expert in genealogy recently say that there are only 250 families in the European ethnic groups here in America if you trace them back directly.
+I've seen an expert in genealogy recently say that there are only 250 families-
+
+[01:33:17] Art Bell:  
+Yeah, there you go.
+
+[01:33:18] Caller 7:  
+In the European ethnic groups here in America if you trace them back directly.
 
 [01:33:22] Art Bell:  
 All right. Well, there you go. All right. Thank you very much for the call. Usually, I'm able to peg a guest pretty quickly, and I'm not able to peg Dr. Bell so easily. It would be easy for some people, and I'm sure there are some of you out there who say, "Ah, not case, big time. I I don't think that he hit me that way. He rubbed me that way, but he also hit me as somebody who may well know things that we should know. Do you follow me? So I'm not sure. I'm going to have to think about it. Oh, wild card line, you're on the air. Good morning.
@@ -2250,7 +2266,7 @@ All right. Well, wait a minute. How many pages are you?
 It's only it's only two pages and then a paragraph, so it's like on three pages.
 
 [01:57:35] Art Bell:  
-That'd be all right.
+That'd be all right then.
 
 [01:57:36] Caller 12 (J.J.):  
 Yeah, I didn't. I'm probably just not sending it right. Secondly, I wonder if you. I tried to get through while he was on, but I wonder if he knows of the work that Steven Gibbs claims that he's done.
@@ -4113,12 +4129,18 @@ Somersaults and what have you.
 Right. Well, I'm not sure that's totally unusual for a cat, but I understand. Yes.
 
 [03:01:36] Caller 51:  
-Well, you know, and my dogs have too. They've been doing things that normal dogs don't do. You know, normally when animals get out of whack that way, that means that they're feeling things
+Well, you know, and my dogs have too. They've been doing things that normal dogs don't do. You know, normally when animals get out of whack that way, that means that-
 
-[03:01:47] Art Bell:  
-That oh, it's true.
+[03:01:44] Art Bell:  
+Something's coming.
 
-[03:01:48] Caller 51:  
+[03:01:44] Caller 51:  
+They're feeling things that-
+
+[03:01:45] Art Bell:  
+Oh, it's true.
+
+[03:01:46] Caller 51:  
 We normally don't feel. I believe that the Japanese were the ones that came up with this theory about animals sensing a lot more than human beings.
 
 [03:01:57] Art Bell:  
@@ -4635,13 +4657,19 @@ I really don't need it.
 That makes sense.
 
 [03:17:09] Caller 57 (Dwight):  
-And of course, the cell phone here. I'm talking to you on and all that, but I don't listen his name. Is his name Dave Nemo or whatever his name is?
+And of course, the cell phone here I'm talking to you on and all that, but I don't listen to, uh, what's his name? Is his name Dave Nemo or whatever his name is?
 
-[03:17:20] Art Bell:  
+[03:17:18] Art Bell:  
 I don't know.
 
-[03:17:20] Caller 57 (Dwight):  
-Truckers, truckers network, network or whatever.
+[03:17:18] Caller 57 (Dwight):  
+Truckers-
+
+[03:17:20] Art Bell:  
+Truckers Network?
+
+[03:17:21] Caller 57 (Dwight):  
+Network or whatever.
 
 [03:17:24] Art Bell:  
 Yeah.

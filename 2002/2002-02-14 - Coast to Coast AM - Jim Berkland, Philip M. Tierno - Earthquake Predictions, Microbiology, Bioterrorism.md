@@ -904,13 +904,13 @@ These are separate from the chromosomes. This was worked out in Arizona, actuall
 Okay.
 
 [01:10:46] Philip M. Tierno:  
-And they started to break down the genetic makeup of these plasmids. There are two plasmids in an anthrax bacillus. One carries the genes for the toxins, and there are three toxins: protective antigen, lethal factor, and edema factor, and another plasma, a separate plasma, carries the genes for the capsule. By looking at these genes, by looking at the segments, the sequence of the DNA, investigators were able to make an identity. That's all I will say.
+And they started to break down the genetic makeup of these plasmids. There are two plasmids in an anthrax bacillus. One carries the genes for the toxins, and there are three toxins: protective antigen, lethal factor, and edema factor, and another plasma, a separate plasma, carries the genes for the capsule. By looking at these genes, by looking at the segments, the sequence of the DNA, investigators were able to make an identity. And that's all I will say.
 
-[01:11:26] Art Bell:  
-So, in other words, we are
+[01:11:24] Art Bell:  
+Wow. So, in other words, wha-
 
 [01:11:27] Philip M. Tierno:  
-At hand.
+We are at hand.
 
 [01:11:28] Art Bell:  
 So, in other words, Doctor, what you cannot say right now is what you know, and what you know is the specific identity of this strain.

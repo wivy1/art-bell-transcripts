@@ -253,13 +253,13 @@ And it shows an object every bit as bright. Maybe you're a better judge of this 
 It's pretty unmistakable, and I have enough experience. And of course, if you even see the star, you can see the star background there, and it's literally within 10 minutes. The thing was there, and 10 minutes later, it wasn't there, and the separation on the nucleus to that eye, you're talking about a distance there that is probably comparable to the from the Earth to the Moon, or maybe at least half that distance. So that's a,
 
 [00:12:14] Whitley Strieber:  
-And
+And it- this-
 
 [00:12:14] Chuck Shramek:  
-It is a great thing is quite a place on distance
+It's a bright thing and it's quite far away from the comet.
 
-[00:12:17] Whitley Strieber:  
-Scales like that over a period of 10 minutes.
+[00:12:15] Whitley Strieber:  
+There was maneuver on distance scales like that over a period of 10 minutes?
 
 [00:12:20] Chuck Shramek:  
 Yeah, it's amazing.
@@ -415,10 +415,16 @@ This is a real interesting one, and I think it. Here's why I think it may be. ba
 Well, I think clearly, Whitley, we are more approachable than our government is.
 
 [00:22:33] Whitley Strieber:  
-Well, sure. That that the ordinary individual actually has-I've said it many times-from reading all the letters I've gotten, the ordinary person who has this experience, whether they have a good experience or a bad experience, they're more, much more capable of dealing with it than the authorities. The authorities are the ones who are scared. We're not actually. We're much less scared than the. I think that that the average man is far less frightened than the average
+Well, sure. That that the ordinary individual actually has-I've said it many times-from reading all the letters I've gotten, the ordinary person who has this experience, whether they have a good experience or a bad experience, they're more, much more capable of dealing with it than the authorities. The authorities are the ones who are scared. We're not actually. We're much less scared than the. I think that that the average man is far less frightened than the average general.
 
 [00:23:01] Art Bell:  
-General. Well, I think that's right, and you can fold into that the astronomical community based on what we've told the audience tonight, what we know to be true. They're just frightened out of their wits. All right, everybody wants to talk to you. First-time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
+Well, I think that's right, and you can fold into that the astronomical community based on-
+
+[00:23:07] Whitley Strieber:  
+Exactly.
+
+[00:23:07] Art Bell:  
+what we've told the audience tonight, what we know to be true. They're just frightened out of their wits. All right, everybody wants to talk to you. First-time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
 
 [00:23:18] Caller 2 (Meadow Sweet):  
 Hello. My name is Meadow Sweet. Thank you for taking my call.

@@ -620,10 +620,10 @@ Doesn't even have to be war,
 Then we're simply not worthy of inclusion in a larger federation of intelligence that is out there.
 
 [00:39:32] Phillip H. Krapf:  
-At this point, and I think at this point that they said well they said that that they're out of here. I think probably they would continue to monitor us, but I think the efforts to establish diplomatic relations would end until such time as we, if we survived, if we climbed
+At this point, and I think at this point that they said well they said that that they're out of here. I think probably they would continue to monitor us, but I think the efforts to establish diplomatic relations would end until such time as we, if we survived, if we didn't-
 
 [00:39:48] Art Bell:  
-Out of the rubble,
+Climbed out of the rubble.
 
 [00:39:49] Phillip H. Krapf:  
 Yeah, if we didn't incinerate ourselves and we got through this thing and we evolved and we could, you know, start showing that, you know, that we don't have to be hitting each other over the head all the time. If we stop the killing and stop the fighting and start respecting others and show some tolerance, you know, for other religions and races and ethnic groups and other cultures, and because that's that's basically people ask me, you know, what can we do? You know, I'm so sad. I've been crying and crying. I said I know what we can. I know what the answer is, but unfortunately, I can't get anybody to, you know, we can't get anybody to
@@ -707,10 +707,10 @@ Yes.
 And now we've gone and blown it, or we're very close to blowing it, and it could certainly go that way easily, couldn't it?
 
 [00:45:45] Phillip H. Krapf:  
-It could go that way, but you know what? I really do want to emphasize because people are misreading it. They're getting it secondhand, and they're sending me emails. They think that the Verdants have made a prediction that there's going to be a nuclear war. That is
+It could go that way, but you know what? I really do want to emphasize because people are misreading it. They're getting it secondhand, and they're sending me emails. They think that the Verdants have made a prediction that there's going to be a nuclear war. That is not true.
 
 [00:46:01] Art Bell:  
-Not not true. Not true.
+That is not true. Not true.
 
 [00:46:03] Phillip H. Krapf:  
 Not prophecy. They simply said, basically reaffirmed what they were implied before. That look, if you people are going to get involved in this sort of thing, we're gonna we're just gonna pull away.
@@ -719,10 +719,10 @@ Not prophecy. They simply said, basically reaffirmed what they were implied befo
 Do you think that there is any chance that they would conclude that we are not indeed indeed not fit to be in space, deep space, and as we began as we would begin to take steps to go to deep space, after they've made their decision. They would have to physically, in some manner, prevent us from leaving our little contaminated island here.
 
 [00:46:42] Phillip H. Krapf:  
-Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They can do it. They've demonstrated it to me. Well, at least told me how they did it, and it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
+Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They can do it. They've demonstrated it to me. Well, at least told me how they did it, and it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary period.
 
 [00:47:33] Art Bell:  
-Period. Did they suggest to you at any point how common life is everywhere? In other words, is life all over the place? Is it a fairly rare thing? You know what?
+Did they suggest to you at any point how common life is everywhere? In other words, is life all over the place? Is it a fairly rare thing? What?
 
 [00:47:44] Phillip H. Krapf:  
 You know what? We really didn't. I don't remember discussing that with them at all. They did say that they have there are 27,000 member species in their organization.
@@ -845,7 +845,7 @@ Right.
 That the Verdants would say goodbye, see you down the road a few thousand years, or some message like that, or they would just be gone.
 
 [00:55:25] Phillip H. Krapf:  
-I think they would make it. I think they've made it pretty clear that they would. I'm looking for the right word here.
+I think they would make it. I think they've made it pretty clear that they would... Let's see, what's- I'm looking for the right word here.
 
 [00:55:37] Art Bell:  
 Leave?
@@ -1513,7 +1513,7 @@ I work on. I'm basically in the work on the lighting crews out here, and you kno
 I know movies, and I've been on a bunch of sets. There's always a whole lot of trucks, boy, makeup trucks and sound trucks, lighting trucks, and oh my God, where do they get all those trucks?
 
 [01:31:29] Caller 7 (John):  
-Now they there's a lot of places to get them out here. Believe me,
+Well, they- There's a lot of places to get them out here. Believe me.
 
 [01:31:33] Art Bell:  
 Yeah, I'm sure. That would be-
@@ -2298,7 +2298,13 @@ Yes, and.
 And what they're going to do is take out all the ambient air in the top layer of the machine.
 
 [02:07:44] Art Bell:  
-Create a vacuum. Create a vacuum.
+Create a vacuum.
+
+[02:07:44] Caller 18 (Gary):  
+Or of the tower.
+
+[02:07:45] Art Bell:  
+Create a vacuum.
 
 [02:07:46] Caller 18 (Gary):  
 Create a vacuum vortex that one air chamber releases into the next air chamber 51 times until it hits, because air pressure at that altitude is thinner than here on planet Earth. And it's ran through a series of static testing over, on the computer net overseas.
@@ -2706,7 +2712,7 @@ Yeah.
 Relatively low-level pipe bombs in mailboxes. So you tell me, what do you think 700 pounds of dynamite would do?
 
 [02:27:05] Caller 23 (Brandy):  
-Well, I don't know. I just... I didn't know how, you know, like if they were... If some... If you're mining and you use dynamite, how much do you use? You know, in relation to anything else, I have no clue about.
+Well, I don't know. I just... I didn't know how, you know, like if they were... If some... If you're mining and you use dynamite, how much do you use? You know, in relation to anything else, I have no clue about anything like that.
 
 [02:27:17] Art Bell:  
 That was a big, big stock of mining dynamite.

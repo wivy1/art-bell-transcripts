@@ -98,10 +98,10 @@ Well, that's what I thought. And the reason they sent me there was because I'd r
 Of course, then you're learning, of course, from somebody who obviously didn't succeed.
 
 [00:13:30] Merle Haggard:  
-That's right. I was in there beside people who were actual real criminals, and here was this young boy, under 16 years old, in Los Angeles County Jail, listening to these guys talk about how to pass bad checks, how to hotwire cars, and how to break into safes and things of that nature. And I've always been a kind of a guy that I needed a lot of money. I have I've never been able to hold on to money, and I was fortunate that when I came out of prison, you know, jumping ahead with the story, I had a lot of God-given talent with the music, and I came out
+That's right. I was in there beside people who were actual real criminals, and here was this young boy, under 16 years old, in Los Angeles County Jail, listening to these guys talk about how to pass bad checks, how to hotwire cars, and how to break into safes and things of that nature. And I've always been a kind of a guy that I needed a lot of money. I have I've never been able to hold on to money, and I was fortunate that when I came out of prison, you know, jumping ahead with the story, I had a lot of God-given talent with the music, and I came out and-
 
 [00:14:20] Art Bell:  
-And where'd that come from? I mean, you say it came from God, but
+Where'd that come from? I mean, you say it came from God, but
 
 [00:14:23] Merle Haggard:  
 Well, it's from my father. My father was a very talented musically, and my mother was a writer. She was the penmanship champion of the state of Oklahoma when she was 16 years old.
@@ -170,10 +170,10 @@ And I disagree with a lot of things that he has done over the years. I think he 
 Yeah, well, every time a building gets to be about two years old now in Las Vegas, and they implode it and they build a new one. That's how it works now.
 
 [00:19:12] Merle Haggard:  
-I don't have anything against titties, but you know I thought why don't you do that too and leave that like it is. But you know it was something else back when they actually
+I don't have anything against titties, but you know I thought why don't you do that too and leave that like it is. But you know it was something else back when they-
 
 [00:19:24] Art Bell:  
-We're at the bottom of the hour here, so I'm going to take a break, but I want to talk to you about Las Vegas more more than we have done to this point because I remember the way it used to be run, and this was one strange town. But I'll tell you, it was run very efficiently by some very interesting people. This is Coast to Coast AM. Now back to Merle Haggard. Merle, there was a day when Las Vegas was run by the mob.
+Actually, I- we're at the bottom of the hour here, so I'm going to take a break, but I want to talk to you about Las Vegas more more than we have done to this point because I remember the way it used to be run, and this was one strange town. But I'll tell you, it was run very efficiently by some very interesting people. This is Coast to Coast AM. Now back to Merle Haggard. Merle, there was a day when Las Vegas was run by the mob.
 
 [00:20:11] Merle Haggard:  
 That's right.
@@ -848,22 +848,34 @@ From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 All right, I'm going to read a letter that I promised to read here in a moment before we go back to Merle. Tomorrow night Joyce Riley is going to be here with some of the most incredible news, incredible news you've ever heard. The next night is Mark Fuhrman. Remember Mark Fuhrman. And then Friday night, Saturday morning, Albert Taylor, the guy who wrote Soul Traveler, which also, by the way, is about to become a movie. I want to read this letter to you, and I think it's the real McCoy. I'll let you judge for yourself. I have invited this person in the manner he prescribed to get hold of me, I'll tell you more about that. Dear Mister Bell, I've listened to your show with interest over several months now, and was tempted to call in on a few occasions when the subject of Area 51 came up. I was a former employee at this installation with a top secret clearance, and was privy to some rather interesting information and sites. The reason I did not call, however, is because I don't want to simply spring this information on you or your audience without discussing a few things with you first off air. Mister Bell, I have information that I believe would astound you and your listeners. Up until now, I have let fear for my safety and the safety of those around me stop me from going public. Only recently have I realized it really doesn't matter what happens to me. The American people have a right to know the truth about this installation and its true purpose. I have also taken several security precautions to ensure my safety, beginning with this email address. Needless to say, this is not my real name, but it is one generic enough to blend in. I believe the time has come for the American people to know the truth. What puts me in a position to enlighten them? A top security clearance at the installation does. Although I'm no longer an employee of Area 51 as of March, I still hold my clearance because I am still called to work there occasionally. Because of my clearance, I have been privy to a lot of things that most people could only hope to learn about. To tell you the truth, Art, the information I have to share with America will probably not be believed by the masses. It is too fantastic and terrifying. If America only knew what was going on there, they'd be scared to death of their government. Time travel achieved, alien research, psychic research, reverse engineering of alien technology-only the tip of the iceberg. Can you now see why I've chosen to keep quiet? But you see, I feel the time has come for the truth to get out. I guess I kind of have adopted a consequences be damned attitude. But before I present my material, I would like to discuss some things with you. I'd very much like to use your show as a medium to release the information. However, I'm also concerned about my safety and that of my family. There are things we need to discuss. I will include a toll-free number to a pager. You may call it, and I will return the call. I have a secured number from a close friend, and it is virtually untraceable. I will call you back. Leave a voice message of up to 45 seconds when you call with the number to reach you, Mr. Bell. This is not simply an attempt to get on the radio. If that were the case, I would have called in as a normal caller. I really want to get this information to the public. I'm not so bold as to publish a book or put it on a website, as that would surely ensure my demise. But I feel your show is the best forum for what needs to be done. I look forward to hearing from you. Continued success with your show, and I won't give you his name. Actually, I can. Maybe I better not. I really don't know that this is not his name. And at any rate, I left the number and I await a return call. Anyhow, there it is. I think that's the real thing. And there's one other thing I want to share with you, and Merle, and that's this. It just came in, Art. Just a quick fax to let you know that way up here in BC, Canada, we've had the same kind of weather you've had today: thunderstorms, heavy falls of hail the size of golf balls. This was out in the valley near Vancouver. We also had a couple of inches of snow at one point in the BC interior last July. The weather is definitely changing everywhere. No question about it. We had the first 1997 crop circle reports near Raymore, Saskatchewan, on August seven and eleven, one triplet formation and one single circle in weed. Reports are on my website. Thanks again, Paul, director of circles phenomena research in Canada. So yeah, the weather is changing, all right. And Merle, what did you think of that letter from this fellow who claims to be working at Area 51?
 
 [01:25:08] Merle Haggard:  
-Well, you know, odds are it sounds like it might be authentic. He certainly placed his words right way.
+Well, you know, odds are it sounds like it might be authentic. He certainly placed his words-
+
+[01:25:22] Art Bell:  
+Well.
+
+[01:25:23] Merle Haggard:  
+Right way.
 
 [01:25:24] Art Bell:  
-It's what I thought too, and it sounded like that, He was afraid of what was going on out there. That disturbs me. I, you know, I hear. I don't know if you hear them down on your side of the mountain, but every evening, not every evening, but about three or four times a week, at about four, three thirty or four o'clock in the afternoon, we hear these explosions, booms. Do you hear them?
+It's what I thought too.
 
-[01:26:05] Merle Haggard:  
+[01:25:26] Merle Haggard:  
+And it sounded like that he was afraid of what was going on out there. That disturbs me. I, you know, I hear- I don't know if you hear them down on your side of the mountain, but every evening, not every evening, but about three or four times a week, at about four, three thirty or four o'clock in the afternoon, we hear these explosions.
+
+[01:26:03] Art Bell:  
+Booms.
+
+[01:26:04] Merle Haggard:  
+Do you hear them?
+
+[01:26:05] Art Bell:  
 Yeah, yeah. They come across the valley and-
 
-[01:26:09] Art Bell:  
+[01:26:09] Merle Haggard:  
 Are they coming from the direction of Area 51?
 
-[01:26:10] Merle Haggard:  
-They're coming from yeah. I the general direction.
-
-[01:26:12] Art Bell:  
-It's very difficult to pin it down because you'll be sitting here. And all of a sudden the whole house will go kaboom like that.
+[01:26:10] Art Bell:  
+They're coming from- yeah, I- the general direction. It's very difficult to pin it down because you'll be sitting here. And all of a sudden the whole house will go kaboom like that.
 
 [01:26:18] Merle Haggard:  
 You're hearing that too.
@@ -1288,8 +1300,11 @@ All right.
 [01:59:36] Caller 1 (Melissa):  
 And it's an extreme pleasure to speak with you and your guest. It's a wonderful show. I have two questions for Mr. Haggard. The one, the first is, Mr. Haggard, where did you meet your wife?
 
+[01:59:47] Art Bell:  
+Hmm.
+
 [01:59:48] Merle Haggard:  
-She sort of came and met me. She came to a show, and that I was doing, in Lake Shasta.
+She sort of came and met me. She came to a show, and that I was doing, and on Lake Shasta.
 
 [02:00:02] Caller 1 (Melissa):  
 Wow. Well, how long ago was that?
@@ -1619,7 +1634,13 @@ And was able to write about, and we're going to be able to tell about it in a fu
 You mean in the movie about you?
 
 [02:16:34] Merle Haggard:  
-Yeah, there's the period of my life that they're going to. There's a film about it about from about the age of nine to like twenty-two or three when I come out of prison, and I did all of the juvenile joints on the way. You know, over a period of seven years, and there's a lot to tell about the way that they treat kids in this United state, still yet, it's pretty bad.
+Yeah, there's the period of my life that they're going to. There's a film about it about from about the age of nine to like twenty-two or three when I come out of prison, and I did all of the juvenile joints on the way. You know, over a period of seven years, and there's a lot to tell about the way that they treat kids in this coun- in this-
+
+[02:17:12] Art Bell:  
+Yep.
+
+[02:17:13] Merle Haggard:  
+United States, and still yet, it's pretty bad.
 
 [02:17:19] Art Bell:  
 Well, then, here comes part two. Is it not possible then that the present generation X, they call them, they haven't been through a big war. A lot of them are pretty well to do from well to do parents because America's been pretty well to do, and they haven't had the same kinds of strain and pain and trouble that a lot of people from earlier generations certainly have had. And if you don't have that kind of pain and trouble, maybe you can't write the kinds of songs that you've written
@@ -2279,7 +2300,13 @@ Janie Fricke.
 Was Janie Fricke.
 
 [02:53:17] Merle Haggard:  
-Janie Fricke, that came about is kind of an odd way it came about. I came into she had guess she had done a guest shot on a record previous to that song of mine called A Place to Fall Apart, and I came into town and she asked me to do a return guest shot on her record, and it was out among the stars. And I went over to do a couple of lines on it, and they just flipped over what I did, and wound up taking that piece of material away from her, and they did it right before my eyes, and I never forgive him for it. Forgive him for it was so cruel, they took that song away from her and gave it to me, and I'll always be apologizing to her for that. But it was a great piece of material, and they thought it was better for a man to sing it.
+Janie Fricke, that came about is kind of an odd way it came about. I came into she had guess she had done a guest shot on a record previous to that song of mine called A Place to Fall Apart, and I came into town and she asked me to do a return guest shot on her record, and it was out among the stars. And I went over to do a couple of lines on it, and they just flipped over what I did, and wound up taking that piece of material away from her.
+
+[02:53:51] Caller 10 (Bob):  
+I'll be darned.
+
+[02:53:52] Merle Haggard:  
+And they did it right before my eyes, and I never forgive him for it- forgave him for it, because it was so cruel, they took that song away from her and gave it to me, and I'll always be apologizing to her for that. But it was a great piece of material, and they thought it was better for a man to sing it.
 
 [02:54:13] Caller 10 (Bob):  
 Beautiful piece of music, and I that maybe Art gets a chance to listen to it. I think it'll be a one of his favorites to put in his favorite collection.

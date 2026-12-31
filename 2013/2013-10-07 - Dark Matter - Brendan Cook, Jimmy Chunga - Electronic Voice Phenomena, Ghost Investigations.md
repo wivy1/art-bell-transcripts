@@ -791,10 +791,10 @@ What's really
 I'm going to the spirit box right now. I'm doubtful of the spirit box. I'm skeptical.
 
 [01:04:53] Jimmy Chunga:  
-It's one thing when you think you may be getting a radio frequency, but when you have you know the last investigation Brendan and I were on, we were with a reporter from a TV station here that wanted to cover this, and we turned the spirit box on, and the two first words that came out of the spirit box was the C word and the B word and the reporter's name, and you know, you know, there's nobody on the radio that is going to be using profanity and using, you know, especially really hard profanity
+It's one thing when you think you may be getting a radio frequency, but when you have you know the last investigation Brendan and I were on, we were with a reporter from a TV station here that wanted to cover this, and we turned the spirit box on, and the two first words that came out of the spirit box was the C word and the B word and the reporter's name, and you know, you know, there's nobody on the radio that is going to be using profanity and using, you know, especially really hard profanity on the radio.
 
 [01:05:27] Art Bell:  
-On the radio. You don't listen to XM much, huh?
+Boy, you haven't listened to XM much, huh?
 
 [01:05:29] Jimmy Chunga:  
 That's terrestrial radio. You're not going to get that.
@@ -860,10 +860,16 @@ All right, so number two. Now, Brendan, this was the Boston funeral home that we
 Yeah.
 
 [01:07:05] Jimmy Chunga:  
-And you're going to hear Brendan's voice. You're going to hear him, and Brendan's going to say, "Can you guys tell me what you like to do where you are?" Something to that effect. He says, "Can you guys tell me what you like to do, where you are?" asks a question, and again, you're going to go back to the child EVP, which you know stops my heart every time we capture one of these. The child says, "I need you. You need to hide me." Now nobody heard this at the time, obviously. And
+And you're going to hear Brendan's voice. You're going to hear him, and Brendan's going to say, "Can you guys tell me what you like to do where you are?" Something to that effect. He says, "Can you guys tell me what you like to do, where you are?" asks a question, and again, you're going to go back to the child EVP, which you know stops my heart every time we capture one of these. The child says, "I need you. You need to hide me."
+
+[01:07:34] Art Bell:  
+Really?
+
+[01:07:34] Jimmy Chunga:  
+Now nobody heard this at the time, obviously.
 
 [01:07:37] Brendan Cook:  
-Again, this is a funeral home, like in the middle of the night. There's no kids.
+And again, this is a funeral home, like in the middle of the night. There's no kids.
 
 [01:07:44] Art Bell:  
 I hear you. All right, here comes number two.

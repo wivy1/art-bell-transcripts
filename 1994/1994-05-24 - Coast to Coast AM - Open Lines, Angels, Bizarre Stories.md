@@ -3157,13 +3157,19 @@ Oh well, my second question is: Have you ever gotten yourself with that zapper y
 Well, no, I have not yet, because that would be the end of the program for that morning, wouldn't it?
 
 [02:44:42] Caller 35 (Night Panther):  
-Oh, yeah, I think so. So, I'm...
+Oh-
+
+[02:44:42] Art Bell:  
+So I-
+
+[02:44:42] Caller 35 (Night Panther):  
+Yeah, I think so.
 
 [02:44:44] Art Bell:  
-So...
+So I'm-
 
 [02:44:44] Caller 35 (Night Panther):  
-I'm...
+Yeah, those things are pretty powerful.
 
 [02:44:44] Art Bell:  
 I am very careful where I put it with respect to my microphone and the cord leading to the microphone that has the headphones around my head. I mean, that'd be it, wouldn't it?

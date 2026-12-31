@@ -803,7 +803,13 @@ Well, you recall that I spent a lot of time looking into this concept that there
 Sure.
 
 [00:59:31] Edward A. Dames:  
-And I said there's two things that I'm looking at now, and I want to follow up on. One is the strategy that this supernatural entity is attempting to execute, and the other is a project that it has. Now, the strategy I talked about involved at the time a our last show. I said that there are puppets, human puppets that are being manipulated, and that this one particular stratagem involved an assassination team of three individuals that would assassinate a high-ranking Israeli cleric or official. Remember that?
+And I said there's two things that I'm looking at now, and I want to follow up on. One is the strategy that this supernatural entity is attempting to execute, and the other is a project that it has. Now, the strategy I talked about involved at the time a our last show. I said that there are puppets, human puppets that are being manipulated, and that this one particular stratagem involved an assassination team of three individuals that would assassinate a high-ranking Israeli cleric or official.
+
+[01:00:08] Art Bell:  
+Mm.
+
+[01:00:08] Edward A. Dames:  
+You remember that?
 
 [01:00:08] Art Bell:  
 Yes, I do.
@@ -1652,13 +1658,25 @@ Oh, yes.
 And that's all.
 
 [01:53:48] Caller 3 (John):  
-Could you do us all a magnificent favor and do a remote view of it and find out what it is? Because I believe that it might be.
+Could you do us all a magnificent favor and do a remote view of it and find out what it is?
+
+[01:53:55] Edward A. Dames:  
+I need a photo.
+
+[01:53:55] Caller 3 (John):  
+Because I believe that it might be-
 
 [01:53:57] Edward A. Dames:  
 I need a photo and/or a radar image, or something that otherwise it becomes what we call, in my business, a topical search.
 
 [01:54:05] Art Bell:  
-All right. Well, there was a photograph taken by SOHO of this object just before they shut SOHO down. Correct, caller?
+All right. Well, there was-
+
+[01:54:06] Edward A. Dames:  
+We ha-
+
+[01:54:06] Art Bell:  
+There was, Ed, a photograph taken by SOHO of this object just before they shut SOHO down. Correct, caller?
 
 [01:54:16] Caller 3 (John):  
 Yes, and I also believe that it is a remote possibility that it might be Zecharia Sitchin's Nibiru.

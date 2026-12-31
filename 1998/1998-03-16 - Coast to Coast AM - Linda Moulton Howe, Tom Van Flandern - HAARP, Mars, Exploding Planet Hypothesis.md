@@ -158,19 +158,31 @@ I don't have any idea of how that could create any problem. I really don't. The 
 I also talked with HAARP program manager John Heckscher. He is an electrical engineer at the Air Force Research Laboratory, formerly known as the Phillips Lab at Hanscom Air Force Base in Massachusetts, he said that Congress has funded HAARP only in bits and pieces of pork barrel money known as "plus up," ranging annually from $2 million to $11 million. Each year, he's uncertain what funding he will have to keep building the phased array antennas and transmitters, or what experiments can be paid for. Although they have done one ELF underground test, Project HAARP manager John Heckscher.
 
 [00:27:35] John Heckscher (recording):  
-As I say, it's only a quarter built, and we've been working on it 10 years. See, the way the money comes is very-you never, we don't ever know how much money we're going to get correct. In fact, I don't even have '98 money yet. All of it, I've only gotten like a third of it.
+As I say, it's only a quarter built, and we've been working on it 10 years. See, the way the money comes is very-you never, we don't ever know how much money we're going to get.
 
-[00:27:58] Linda Moulton Howe (recording):  
-And who keeps changing and putting in these numbers? Congress, and that's with the unknown as far as you're concerned.
+[00:27:50] Linda Moulton Howe (recording):  
+Each year.
 
-[00:28:06] John Heckscher (recording):  
+[00:27:51] John Heckscher (recording):  
+That's correct. In fact, I don't even have '98 money yet. All of it, I've only gotten like a third of it.
+
+[00:28:00] Linda Moulton Howe (recording):  
+And who keeps changing and putting in these numbers?
+
+[00:28:04] John Heckscher (recording):  
+Congress.
+
+[00:28:05] Linda Moulton Howe (recording):  
+And that's with the unknown as far as you're concerned.
+
+[00:28:09] John Heckscher (recording):  
 Well, we know where it comes from. It comes out of the Senate Appropriations Committee. But you see, that's everybody votes on that. All senators. I mean, you know, it's not one- One senator may put it in, but another senator from another state will put something else in. So you know that's how politics works. You vote for this, I'll vote for that. And when it's fully constructed, will cover about 10 acres.
 
 [00:28:38] Linda Moulton Howe (recording):  
 And when do you think it'll be done?
 
 [00:28:40] John Heckscher (recording):  
-At the rate we are being funded, like Congress, I will have retired.
+At the rate we're being funded by Congress, I will have retired.
 
 [00:28:48] Linda Moulton Howe (recording):  
 Well, if it is one quarter done after 10 years, it will be about 40 years.
@@ -179,10 +191,10 @@ Well, if it is one quarter done after 10 years, it will be about 40 years.
 That's right.
 
 [00:28:51] Linda Moulton Howe (recording):  
-Okay. Well, then going back to June of 1997 and before, how were you doing research toward this goal of being able to find underground tunnel structures and shelters? You put some ELF modulation
+Okay. Well, then going back to June of 1997 and before, how were you doing research toward this goal of being able to find underground tunnel structures and shelters?
 
-[00:29:11] John Heckscher (recording):  
-On the radio waves that you're sending up, and the ionosphere essentially demodulates frequencies, which in this case was ELF. Okay, now we have a very, very, very, very weak ELF signal. But we have the advantage that we know when it was generated. So we can use a very sophisticated receiver on the ground called a correlation receiver. And what it does, it integrates the noise out and builds the signal up, so we can see that we have a signal, even though it's very, very, very weak.
+[00:29:10] John Heckscher (recording):  
+You put some ELF modulation on the radio waves that you're sending up, and the ionosphere essentially demodulates frequencies, which in this case was ELF. Okay, now we have a very, very, very, very weak ELF signal. But we have the advantage that we know when it was generated. So we can use a very sophisticated receiver on the ground called a correlation receiver. And what it does, it integrates the noise out and builds the signal up, so we can see that we have a signal, even though it's very, very, very weak.
 
 [00:29:58] Linda Moulton Howe (recording):  
 Mhm.
@@ -1399,8 +1411,14 @@ All right, I'm sorry. I have a rather thought-provoking question to ask. I'd lik
 [02:29:23] Tom Van Flandern:  
 The answer to that is yes. But of course, you'd have to be 65 million light years away in order to look back 65 million years, because that's how far light would travel in that amount of time.
 
+[02:29:40] Art Bell:  
+And you'd have to have a very good telescope.
+
+[02:29:42] Caller 5:  
+Yeah, but-
+
 [02:29:42] Tom Van Flandern:  
-And in fact, with our technology, as best we know it, the answer would be no. Because by the time light had traveled that distance, you wouldn't have enough resolving power left to be able to see anything as small as dinosaurs, or even or the Earth, for that matter. But perhaps a very advanced species could solve that problem in some way.
+Yeah, and in fact, with our technology, as best we know it, the answer would be no. Because by the time light had traveled that distance, you wouldn't have enough resolving power left to be able to see anything as small as dinosaurs, or even or the Earth, for that matter. But perhaps a very advanced species could solve that problem in some way.
 
 [02:30:06] Caller 5:  
 What is your belief about time?
@@ -1497,12 +1515,21 @@ Should something of that magnitude occur, would the world's communication at jeo
 I'd have to say yes. Even though these are very, very small meteorites, there are so many of them and they're moving so fast that they can damage satellites. And I would say some of the unshielded satellites have a certainly a higher, much higher than normal probability of suffering some damage during a storm that intense.
 
 [02:39:27] Art Bell:  
-I depend very heavily on satellites to be here. Actually, several of them. And if any one of them were to go Ku band or C band, I would be I'd be gone.
+I depend very heavily on satellites to be here. Actually, several of them. And if any one of them were to go Ku band or C band-
 
-[02:39:39] Art Bell:  
-Well, I'm going to bear that in mind.
+[02:39:37] Tom Van Flandern:  
+Mm-hmm.
+
+[02:39:37] Art Bell:  
+I would be, I'd be gone.
 
 [02:39:41] Tom Van Flandern:  
+Well, the-
+
+[02:39:41] Art Bell:  
+So I'm going to bear that in mind.
+
+[02:39:43] Tom Van Flandern:  
 Space is so large, fortunately, that the probability of any one of them suffering an impact is not great, but collectively the probability of one of them suffering an impact at the time of a storm is much greater than it would be at any other time.
 
 [02:40:01] Art Bell:  
@@ -2064,19 +2091,25 @@ All right.
 My grandpa used to always tell me, Carlo, if a man comes up behind you and pulls your tail, and says you got a tail, and you turn around and you don't see no tail, well then you don't have to believe him. But when two and three and four and five people come up behind you and pull your tail and say you got a tail, America, we got a tail.
 
 [03:00:35] Art Bell:  
-Carlo, is that correct, Carlo? Carl, Carl, Carl, Carl. Do you have a tail? I mean, all you've got to do. All I'm asking is one photograph of Carl with his tail, and I'll buy into the whole scenario.
+Carlo, is that correct, Carlo?
+
+[03:00:36] Caller 11 (Carl):  
+Carl.
+
+[03:00:37] Art Bell:  
+Carl. Carl. Carl, do you have a tail? I mean, all you've got to do. All I'm asking is one photograph of Carl with his tail, and I'll buy into the whole scenario.
 
 [03:00:50] Caller 11 (Carl):  
 Art, how many more women do you need to come out of the woodwork? Because a few.
 
 [03:00:55] Art Bell:  
-No, look, look again. Let me say this again clearly. I'm with you. I happen to believe that it's true, but what we're talking about here are apples
+No, look, look again. Let me say this again clearly. I'm with you. I happen to believe that it's true, but what we're talking about here are, uh-
 
 [03:01:08] Caller 11 (Carl):  
-and oranges, and
+Apples and oranges, and you're gonna compare this to the McKinney case.
 
 [03:01:09] Art Bell:  
-you've got to compare it to the McKinney case. No, no, no, no. You've got to prove it if you want to impeach a president or embarrass him. Let me correct that. Not because I don't think he can be embarrassed into it, but if you want to force him to resign, you've got to come up with a crime, a legally, an indictable crime, an impeachable crime.
+No, no, no, no. You've got to prove it if you want to impeach a president or embarrass him. Let me correct that. Not because I don't think he can be embarrassed into it, but if you want to force him to resign, you've got to come up with a crime, a legally, an indictable crime, an impeachable crime.
 
 [03:01:34] Caller 11 (Carl):  
 Also.
@@ -2163,16 +2196,22 @@ Well, yes,
 misuses that would be immoral.
 
 [03:05:35] Art Bell:  
-Most uses, there are only there are more immoral uses of it than there are moral ones. Okay. That I've been able to list.
+Most uses, there are only there are more immoral uses of it than there are moral ones.
+
+[03:05:44] Caller 12:  
+Okay.
+
+[03:05:45] Art Bell:  
+That I've been able to list.
 
 [03:05:45] Caller 12:  
 I tell you what, I really enjoyed your guest tonight.
 
 [03:05:48] Art Bell:  
-I'm fit. And
+I'm fit.
 
 [03:05:49] Caller 12:  
-I just have one question.
+And I just have one question.
 
 [03:05:52] Art Bell:  
 Sure.
@@ -2193,7 +2232,13 @@ Well, I, I don't really either. I've got to be honest with you. Something smalle
 Okay.
 
 [03:06:29] Art Bell:  
-I mean, it's. Yeah, I, I would just assume. I would, and I don't mean this in any derogatory way, but I would just assume believe that God said, "Let there be light." It's every bit as good as the Big Bang, in my opinion. Something smaller and quirkier than everything.
+I mean, it's. Yeah, I, I would just as soon. I would, and I don't mean this in any derogatory way-
+
+[03:06:37] Caller 12:  
+Uh-huh.
+
+[03:06:37] Art Bell:  
+But I would just as soon believe that God said, "Let there be light." It's every bit as good as the Big Bang, in my opinion. Something smaller than a quark and then everything.
 
 [03:06:46] Caller 12:  
 Yeah, that one.

@@ -272,7 +272,19 @@ Did she try to eat the cat too?
 No, no. Although given an opportunity, I'm sure it would have been tasty.
 
 [00:34:09] Caller 3:  
-They like to play with the cat. They play pretty rough with them. Another thing I called to just kind of throw at you. I'm a fundamental Baptist, and you, when you start talking about these UFOs and all this supposedly space aliens and all this kind of crap, it's supposed to shake us up and make us wonder about our religion and everything. I sure you already does. It's not supposed to, but it bothers me one bit. I wish we would have total disclosure.
+They like to play with the cat. They play pretty rough with them. Another thing I called to just kind of throw at you. I'm a fundamental Baptist, and you, when you start talking about these UFOs and all this supposedly space aliens and all this kind of crap,
+
+[00:34:23] Art Bell:  
+Yes.
+
+[00:34:23] Caller 3:  
+it's supposed to shake us up and make us wonder about our religion and everything. I assure you, Art, it doesn't.
+
+[00:34:28] Art Bell:  
+It's not supposed to, but it does.
+
+[00:34:30] Caller 3:  
+It doesn't bother me one bit. I wish they would have total disclosure.
 
 [00:34:33] Art Bell:  
 Well, that's cool. I'm glad you feel that way, but I must tell you, many of your brethren do not share your view.
@@ -292,8 +304,14 @@ Well, of course, I'm throwing out the worst-case scenario for you.
 [00:35:29] Caller 3:  
 Well, I want to say this to you: our Bible talks about a flock that He has that we know not of. Those are almost exact words, and I think God has hidden things from us that we don't know. We don't need to know.
 
-[00:35:42] Art Bell:  
-It does say that this flock was created by God. Well, right.
+[00:35:41] Art Bell:  
+Yeah, but, sir, it does say that this flock was created by God.
+
+[00:35:46] Caller 3:  
+Well,
+
+[00:35:47] Art Bell:  
+Right?
 
 [00:35:47] Caller 3:  
 I'll deal with it if that's what happens. But right now, it doesn't concern me too much.
@@ -2075,7 +2093,13 @@ And I think I see all these beautiful Russian women. How come they were hiding t
 Oh, yeah, that's a darnedest thing, isn't it? You're right about that too. East of the Rockies, you're on the air with Gerald Celente. Hello.
 
 [02:21:45] Caller 9:  
-Hello, hi. Yeah, about the Catholic Church, I disagree with your guest.
+Hello.
+
+[02:21:46] Art Bell:  
+Hi.
+
+[02:21:47] Caller 9:  
+Yeah, about the Catholic Church, I disagree with your guest.
 
 [02:21:49] Art Bell:  
 Okay,
@@ -2290,14 +2314,23 @@ All right, here's that member of the Armed Services again. I thought we had to f
 [02:33:19] Gerald Celente:  
 Well, let's look at the suicide rate.
 
-[02:33:20] Art Bell:  
+[02:33:19] Caller 11:  
+No, not at all.
+
+[02:33:21] Art Bell:  
 Well, let's let him finish.
 
 [02:33:22] Gerald Celente:  
-Oh, I'm sorry.
+Oh, I'm sorry. I thought you-
 
 [02:33:23] Art Bell:  
-Yeah, caller, caller. I didn't know. Caller.
+Yeah, caller, caller.
+
+[02:33:24] Gerald Celente:  
+I didn't know.
+
+[02:33:25] Art Bell:  
+Caller.
 
 [02:33:25] Caller 11:  
 Yeah, I guess one of the other things I was just looking something up, and some of the things I have here with me, I actually have my laptop up and running, and I'm looking at one of the things that might disprove your guest's theory.
@@ -2408,7 +2441,13 @@ Silver has more of an industrial use, and now, for instance, look what's happeni
 Yeah, well, no, he's right about that. Although silver, I think, has taken a almost well, not commensurate rise, but it's risen as well.
 
 [02:38:37] Gerald Celente:  
-Right, and then we're saying you know it's good, but you know we like gold. Okay, great. Because of the reasons that I just said.
+Right, and then we're saying you know it's good, but you know we like gold.
+
+[02:38:41] Caller 12 (Bill):  
+Okay, great.
+
+[02:38:42] Gerald Celente:  
+Because of the reasons that I just said.
 
 [02:38:44] Art Bell:  
 Okay, well there you are, and I understand exactly what you're saying about gold. Wildcard line, you're on the air with Gerald Celente. Hello.
@@ -2441,10 +2480,16 @@ I'm not sure that's a trend that Gerald's been watching. You know, time machine 
 Look, hey, anything's possible. But I'll tell you what I am looking a lot at, and I think it's this is you know there are things that can change the future. First of all, I don't look to politicians. I look to people. When people change, everything will change. And when people start acting differently, then you know it will be an idea whose time has come. And the other kind of wild card thing that could really change things around is an alternative energy.
 
 [02:40:29] Art Bell:  
-Well, I was about to say it. You can't exactly. One great wild card is science, right? And science could suddenly
+Well, I was about to say it. You can't exactly. One great wild card is science, right?
 
-[02:40:36] Gerald Celente:  
-Energy could be the one that does that.
+[02:40:34] Gerald Celente:  
+Exactly.
+
+[02:40:34] Art Bell:  
+And science could suddenly-
+
+[02:40:35] Gerald Celente:  
+An alternative energy could be the one that does that.
 
 [02:40:37] Art Bell:  
 As a matter of fact, Gerald, it has a habit of happening when we're at our greatest moment of need. Somebody figures out how to split the atom.
@@ -2642,13 +2687,31 @@ Okay. Art.
 I don't know what happened to this guy. I guess he's gone. East of the Rockies, you're on the air with Gerald Celente. Hello.
 
 [02:47:00] Caller 18:  
-Hi, Art, and Gerald. Hi. Gerald, as I see the situation, we got all these people pouring in from overseas-the Asians, Mexicans, and so forth-and I'm just wondering now when we have an economic breakdown, which I'm sure we will have, we're going to have all these people from all over the world, and they're not going to have any jobs. Now, that's not going to be a revolution. Well, it's not going to be civil strife.
+Hi, Art, and Gerald.
 
-[02:47:26] Gerald Celente:  
+[02:47:02] Art Bell:  
+Hi.
+
+[02:47:03] Caller 18:  
+Gerald, as I see the situation, we got all these people pouring in from overseas-the Asians, Mexicans, and so forth-and I'm just wondering now when we have an economic breakdown, which I'm sure we will have, we're going to have all these people from all over the world, and they're not going to have any jobs. Now, that's not going to be a revolution?
+
+[02:47:25] Gerald Celente:  
+Well,
+
+[02:47:25] Caller 18:  
+That's not going to be civil strife?
+
+[02:47:27] Gerald Celente:  
 It's going to be civil strife, and you're right. You know, they're not going to have any jobs. And by the way, you know, let's understand when we're having all this cheap help coming in. You know, you have like the you know the biggest companies in the United States supporting this, and now they're going to be here, and there's going to be problems, there's going to be civil strife, but I don't see a revolution.
 
 [02:47:52] Caller 18:  
-Well, when there's no more police force, that's going to be bad enough. That'll be real bad. All right.
+Well, when there's no more police force, that's going to be bad enough.
+
+[02:47:56] Gerald Celente:  
+Yeah, that'll be real bad.
+
+[02:47:58] Caller 18:  
+All right.
 
 [02:47:59] Art Bell:  
 All right. Thank you. There is the question of immigration, Gerald. What do you think about it, and what should be done, or what could be done?

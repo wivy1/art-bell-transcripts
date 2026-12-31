@@ -38,13 +38,13 @@ Can you remember what he actually said he had found?
 Well, you know, I don't want to put words in his mouth, but I think he said that this was part of a flying saucer or something to that effect. At that time, I really wasn't quite sure what a flying saucer was, but I certainly later found out what the connotation was.
 
 [00:03:54] Art Bell:  
-Well, at 12 years old, the I guess the phrase "flying saucer" would at least get your attention. Oh
+Well, at 12 years old, the I guess the phrase "flying saucer" would at least get your attention.
 
 [00:04:00] Jesse Marcel Jr.:  
-Yeah,
+Oh yeah, yeah.
 
 [00:04:01] Art Bell:  
-Yeah. So you went obviously bounded out of bed. I'm sure. Were you in bed at that point?
+So you went obviously bounded out of bed. I'm sure. Were you in bed at that point?
 
 [00:04:06] Jesse Marcel Jr.:  
 Oh yeah, it must have been one or two o'clock in the morning, and certainly very late. I've been asleep for several hours.
@@ -218,10 +218,16 @@ Not.
 Not.
 
 [00:12:39] Art Bell:  
-Okay, so that's a for sure thing. That's easy to remember. Yeah,
+Okay, so that's a for sure thing. That's-
+
+[00:12:40] Jesse Marcel Jr.:  
+Yeah.
+
+[00:12:40] Art Bell:  
+Easy to remember. That-
 
 [00:12:41] Jesse Marcel Jr.:  
-That's the thing that really brings home that boy, they're trying to do something here.
+Yeah, that's the thing that really brings home that boy, they're trying to do something here.
 
 [00:12:45] Art Bell:  
 Okay. Well, you know, I think about a year ago. It was a year ago. The Air Force finally came out and said, "Well, we did lie. It wasn't a balloon. It was a balloon, but a different kind of balloon-a very special balloon to try and detect Soviet nuclear testing." And can you imagine that being a possibility?
@@ -234,6 +240,9 @@ Okay. In the years that passed until your father died, did you have conversation
 
 [00:13:31] Jesse Marcel Jr.:  
 We had off and on talks about this. I knew that he'd gone to Roswell a few times to be interviewed, and people begrudgingly he didn't really seek any attention to this thing. But people came to him, and I remember one of the last times I talked to him on the telephone about this. That he'd just come back from Roswell and was out at the crash site, or supposedly out at the crash site. And I asked him, well, jokingly, was there any of that debris out there? And he said, oh no, no, they vacuumed all that up. So obviously there was no scrap of it left.
+
+[00:14:07] Art Bell:  
+Hmm.
 
 [00:14:08] Jesse Marcel Jr.:  
 And I did try to confirm that we saw the same things. We remember the same thing, and I, I said, what was the color of the writing on that on that beam? And he said, oh, it was a violet purple, and that's exactly what I recall too. So we recall the same type of physical characteristic.
@@ -754,6 +763,9 @@ Regret you know because I'm having to take the heat now that he took for so long
 [00:39:50] Art Bell:  
 That's right, that's right.
 
+[00:39:52] Jesse Marcel Jr.:  
+And-
+
 [00:39:52] Art Bell:  
 And poor old you, you were just 12 years old.
 
@@ -879,6 +891,9 @@ And so, how did they determine he moved the stones?
 
 [01:00:15] Caller 2 (Jason):  
 They cannot be moved at this day. They're so heavy; no mechanical device can lift them at this day.
+
+[01:00:23] Art Bell:  
+Hmm.
 
 [01:00:23] Caller 2 (Jason):  
 Yet they are in really nice, coordinated, like clockwork positions where people that are only like 20 or 40 pounds, little kids can push them and they'll turn. You have to see it for yourself. It's called something Garden in Florida.
@@ -1375,10 +1390,7 @@ Okay. Jennifer, can you turn it down?
 Jennifer, thank you.
 
 [01:18:01] Caller 9 (Nathan):  
-Yeah, Jennifer, thank you.
-
-[01:18:04] Caller 9 (Nathan):  
-Okay.
+Yeah, Jennifer, thank you. Okay.
 
 [01:18:05] Art Bell:  
 There were some tones, an auto dialer that broke into the middle of a conversation after 2.5 hours, and Began to auto dial a certain number. We traced that number, or I should say, determined what that number was, and it yields a very strange tone, indeed. So something was in the middle of our line after 2.5 hours of the line being open between Whitley Strieber and myself.
@@ -2259,13 +2271,28 @@ What?
 It's like half the metaphysical type thing and half scientific. You know what I mean?
 
 [01:55:19] Art Bell:  
-Well, it's a metaphysical discipline, with I guess a metaphysical experience with a scientific discipline applied to it, and yeah,
+Well, it's a metaphysical discipline, with I guess a metaphysical experience with a scientific discipline applied to it, and-
 
 [01:55:30] Caller 18:  
-I thought that made it really attractive to me. Yeah, because you know, I think people go really overboard on that new age thing sometimes.
+Yeah. I thought-
+
+[01:55:31] Art Bell:  
+So it-
+
+[01:55:31] Caller 18:  
+That made it really attractive to me.
+
+[01:55:32] Art Bell:  
+Yeah.
+
+[01:55:32] Caller 18:  
+Because you know, I think people go really overboard on that new age thing sometimes.
+
+[01:55:38] Art Bell:  
+Um.
 
 [01:55:38] Caller 18:  
-You're kind of out there.
+They're kind of out there.
 
 [01:55:39] Art Bell:  
 Well, sometimes.
@@ -2398,6 +2425,9 @@ Right.
 
 [02:00:59] Caller 20 (Jeff):  
 And I said I copied the program. And this gentleman originally built this place, and he got mugged in his place, and he moved it 30 miles. And the interviews they did with people that truck driver, he rented a truck, and had the driver go around the corner, come back in a few minutes, and got a load of these big rocks, and they moved them 30 miles.
+
+[02:01:22] Art Bell:  
+Hmm.
 
 [02:01:23] Caller 20 (Jeff):  
 And he wrote a book called Magnetic Current. Never was published. You know, never never sold. But there is a television show on that Coral Castle. Shows some home films of him.

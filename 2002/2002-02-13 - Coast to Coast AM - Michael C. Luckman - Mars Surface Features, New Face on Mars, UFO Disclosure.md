@@ -500,13 +500,25 @@ Really?
 The truck driver was the last guy.
 
 [00:34:19] Art Bell:  
-Yeah, he was. But I mean, you have no idea what we're talking about.
+Yeah, he was. But I mean,
+
+[00:34:21] Caller 7 (Bob):  
+Yeah.
+
+[00:34:21] Art Bell:  
+You have no idea what we're talking about?
 
 [00:34:23] Caller 7 (Bob):  
-Yeah, you're going to talk about the face of Mars earlier.
+Yeah, you're going to talk about the face of Mars earlier. I'm just playing with you.
 
-[00:34:26] Art Bell:  
-I'm just playing with you. Well, that's what I'm going to be talking about. But you didn't hear the part about the massive comet headed directly for Earth on Saturday.
+[00:34:27] Art Bell:  
+Well, that's what I'm going to be talking about. But you-
+
+[00:34:29] Caller 7 (Bob):  
+Yeah.
+
+[00:34:29] Art Bell:  
+You didn't hear the part about the massive comet headed directly for Earth on Saturday.
 
 [00:34:35] Caller 7 (Bob):  
 Oh, really?
@@ -1554,13 +1566,13 @@ That who didn't wish the aliens or
 Yes. In other words, what the why what would be the motivation for their action in this case?
 
 [01:36:11] Michael C. Luckman:  
-I don't know. Of course, they've always shown a you know they've always shown an interest in our nuclear weapons storage areas. UFOs have been you know on record being and nuclear storage around nuclear storage weapons areas, even launch
+I don't know. Of course, they've always shown a you know they've always shown an interest in our nuclear weapons storage areas. UFOs have been you know on record being and nuclear storage around nuclear storage weapons areas.
 
 [01:36:25] Art Bell:  
-Launch areas.
+Even launch, launch areas.
 
-[01:36:26] Michael C. Luckman:  
-Yeah, and there've been cases. There have been other cases where there have been changes of instrumentation. So this you know follows that pattern.
+[01:36:25] Michael C. Luckman:  
+There've been- Yeah, and there've been cases. There have been other cases where there have been changes of instrumentation. So this you know follows that pattern.
 
 [01:36:35] Art Bell:  
 All right. Ah, do you really think that one way or the other, what happened there in New York, where you are, impacted ufology in any way, and the whole extraterrestrial issue in any way at all?
@@ -1896,7 +1908,7 @@ Yeah,
 You could still dismiss it as tricks of light and shadow, looking at enough area, all that. But the idea of getting two faces
 
 [01:52:54] Art Bell:  
-Right next
+Right next to each other.
 
 [01:52:55] Richard C. Hoagland:  
 That are right next to each other, that are composite artistic creation, where we have examples here on Earth in the Mesoamerican tradition,
@@ -2330,7 +2342,7 @@ Well-
 Intelligent life from another planet, or are there for?
 
 [02:18:09] Art Bell:  
-Well, at the very least, if we have an encounter, it might be a fifty-fifty proposition. I mean, they could end up meeting as well, or they could end up, you know, with us. As you remember the cookbook episode, right? Of Twilight Zone?
+Well, at the very least, if we have an encounter, it might be a fifty-fifty proposition. I mean, they could end up meaning us well, or they could end up, you know, with us as- You remember the cookbook episode, right? Of Twilight Zone?
 
 [02:18:23] Michael C. Luckman:  
 Well, Art, but you know, they really, I mean-
@@ -2498,16 +2510,22 @@ And put a garage up there.
 Gone back and you know, gotten on the moon. Also, do you think contrails have anything to do with Star Wars in terms of electromagnetic fields with metallic particles in the atmosphere acting as a possible plasma attractor? I'll take my answer off the air. Thanks.
 
 [02:24:36] Art Bell:  
-All right. Well, I don't. That's a lot to. Yeah, I'll try and plow through here. But you know, the contrail controversy is worth asking you about. You following that at all?
+All right. Well, I don't- That's a lot to-
+
+[02:24:39] Michael C. Luckman:  
+Yeah, I'll-
+
+[02:24:39] Art Bell:  
+Try and plow through here. But you know, the contrail controversy is worth asking you about. You following that at all?
 
 [02:24:43] Michael C. Luckman:  
 Yes, I have been.
 
 [02:24:44] Art Bell:  
-You have any on it?
+You have any opinions on it?
 
 [02:24:46] Michael C. Luckman:  
-Yeah, I mean, my would seeing that it would appear that it's related to the environmental problems and trying to stave off some of those environmental problems.
+Yeah, I mean, my- it would seem that it would appear that it's related to the environmental problems and trying to stave off some of those environmental problems.
 
 [02:24:58] Art Bell:  
 I should have said really chemtrails. That's what everybody calls them.

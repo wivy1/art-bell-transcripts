@@ -1556,13 +1556,13 @@ Yeah, got a question about a dream I've had more than once, probably over a peri
 More than likely, this is what it is, especially if you see yourself in period clothes, clothes that are not necessarily from that you would be.
 
 [02:34:49] Caller 9:  
-Well, the people sitting in the room were wearing clothes of the period, but like I said, I didn't
+Well, the people sitting in the room were wearing clothes of the period, but like I said, it's like-
 
-[02:34:53] Pat Fregia:  
-See yourself.
+[02:34:54] Pat Fregia:  
+You didn't see yourself.
 
 [02:34:55] Caller 9:  
-I didn't see myself. I was me in the dream, like
+I didn't see myself. I was me in the dream, like I am-
 
 [02:34:57] Pat Fregia:  
 Usually, when there are period clothes involved, and usually when it's that kind of a period dream, and which if this is true, you jumped back rather quickly without much thought or analysis.

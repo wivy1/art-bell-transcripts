@@ -332,10 +332,10 @@ About 10 feet, 8 or 10 feet.
 Okay. A better question would be: if they're going somewhere, why would they bother to dig a little room?
 
 [00:31:46] Tom Danley:  
-Well, you're right,
+Well, you're right, right.
 
-[00:31:49] Richard C. Hoagland:  
-Right. And then it went back to this narrow, what, 4 foot?
+[00:31:50] Richard C. Hoagland:  
+And then it went back to this narrow, what, 4 foot?
 
 [00:31:52] Art Bell:  
 I can only imagine that as they dug, they reached a point where they thought something would be adjacent to their dig and began to enlarge the area. Is that a logical conclusion?
@@ -713,10 +713,10 @@ All right. Well, so far, from a layman's point of view, and any of you are welco
 That's partially partly correct. What apparently is going on is that we're being shown red rocks. But if you start looking at the photographs on the NASA website, which of course now after Phoenix, I've had extensive time to go onto the web, download, look at meticulously, you find some astonishing weirdness in the way this data is being laid out. Most of the people out there tonight who have computers may have started with these little handheld scanners. You probably had one yourself, Art, before we had the big flatbed.
 
 [00:59:48] Art Bell:  
-No, I went straight to a flatbed. Went to a flatbed.
+No, I went straight to a flatbed.
 
 [00:59:50] Richard C. Hoagland:  
-Well, I started with a handheld scanner, and the handheld scanner was nice, except that if you wanted to scan large sections of print or pages or whatever, you had to have a program that would stitch the scans together.
+Went to a flatbed. Well, I started with a handheld scanner, and the handheld scanner was nice, except that if you wanted to scan large sections of print or pages or whatever, you had to have a program that would stitch the scans together.
 
 [01:00:06] Art Bell:  
 Which is exactly what NASA is doing with these 360-degree panoramas. You can tell they're stitched, and you can.
@@ -992,7 +992,7 @@ Which is 505-771-0820.
 Better say it again.
 
 [01:21:44] Richard C. Hoagland:  
-Zero five, seven seven one, zero eight two zero.
+Five oh five, seven seven one, zero eight two zero.
 
 [01:21:51] Art Bell:  
 All right, Richard, I would think at this time those with computers ought to be headed toward my website and then yours, to take a look. And we will be back with all three of these gentlemen as we continue to discuss what's going on on Mars. I'm Art Bell and this is CBC.
@@ -1039,11 +1039,20 @@ Yeah, this is a very reasonable question, and let me ask: Is it not true? Does a
 [01:25:38] Ken Johnston:  
 I don't have that. I'm sure it should be available though.
 
+[01:25:41] Art Bell:  
+VHF, UHF, somewhere in that range, probably.
+
 [01:25:43] Richard C. Hoagland:  
-VHF, UHF, somewhere in that range. It's in the UHF, and it's on the website.
+It's in the UHF, and it's on the website.
 
 [01:25:45] Art Bell:  
-All right, all right, fine. All right. So in other words, we're dealing with a frequency that is line of sight.
+All right, all right, fine.
+
+[01:25:45] Richard C. Hoagland:  
+On the Pathfinder website.
+
+[01:25:46] Art Bell:  
+All right. So in other words, we're dealing with a frequency that is line of sight.
 
 [01:25:50] Ken Johnston:  
 That's correct. And the other thing is, it
@@ -1136,10 +1145,16 @@ We have a similar alignment here on some of these ancient sites on Earth.
 That's right. Do you agree though with his assessment with regard to Mars?
 
 [01:32:06] Ken Johnston:  
-Well, I just heard it for the first time, Art, and I haven't run the numbers, but
+Well, I just heard it for the first time, Art, and I haven't run the numbers, but if things can line up-
 
-[01:32:10] Richard C. Hoagland:  
-If Ron Nicks and I lined up this afternoon. All right. This is a moving story. I mean, we're literally doing preliminary data analysis and discussion as we are finding some of this stuff. Obviously, we will corroborate this with better numbers and more accurate measurements. But what we're looking at now is the fact that we're not just looking at random hills, and Ron will address this in great detail. But we're looking at what appears to be what's sticking up out of this floodplain, which was built before the floods, which raises the question: How old are the floods? Art, NASA claims this floodplain is half a billion years old.
+[01:32:11] Richard C. Hoagland:  
+Ron Nicks and I developed this this afternoon.
+
+[01:32:13] Art Bell:  
+All right.
+
+[01:32:13] Richard C. Hoagland:  
+So this is a moving story. I mean, we're literally doing preliminary data analysis and discussion as we are finding some of this stuff. Obviously, we will corroborate this with better numbers and more accurate measurements. But what we're looking at now is the fact that we're not just looking at random hills, and Ron will address this in great detail. But we're looking at what appears to be what's sticking up out of this floodplain, which was built before the floods, which raises the question: How old are the floods? Art, NASA claims this floodplain is half a billion years old.
 
 [01:32:48] Art Bell:  
 I had heard three and a half billion.
@@ -2363,10 +2378,16 @@ That's right.
 Yes.
 
 [02:36:40] Ron Nicks:  
-So I mean, they're very close together. They've been subjected to the same... if they're the same age or similar ages, they've been subjected to the same catastrophe. And yet, I went through that earlier. Right. If the one on the right is more subdued because it maybe is older, well, then how come it retains so much of the detail that you can see in it? That doesn't make a lot of sense. I mean, if it's older, that would be gone.
+So I mean, they're very close together. They've been subjected to the same... if they're the same age or similar ages, they've been subjected to the same catastrophe. And yet, I went through that earlier. Right. If the one on the right is more subdued because it maybe is older, well, then how come it retains so much of the detail that you can see in it? That doesn't make a lot of sense. I mean, if it's older, that would be gone. So-
 
 [02:37:02] Richard C. Hoagland:  
-All that structure, all those lines, miniations, little cubical rooms, the shadows falling, all that regularity,
+All that structure, all those lines,
+
+[02:37:04] Ron Nicks:  
+Yes.
+
+[02:37:05] Richard C. Hoagland:  
+Lineations, little cubical rooms, the shadows falling, all that regularity,
 
 [02:37:09] Ron Nicks:  
 Scoured off of the right side of that. You know, it just it would be gone if that was older. So that really doesn't fly.
@@ -2633,7 +2654,7 @@ I'm here.
 All right. I have got several messages indicating that the photograph, the high-resolution photograph that you're talking about, the Twin Peaks, are now back on the Pathfinder website on Sol 18-19. You might want to check and find out for yourself. That's what they're saying on the Pathfinder website. So would you take a look?
 
 [02:46:34] Richard C. Hoagland:  
-Okay, I'm not in a position right now to do that. Let me do that the next.
+Okay, I'm not in a position right now to do that. Let me do that at the next break, okay?
 
 [02:46:37] Art Bell:  
 Well, maybe you can have one of your assistants do that.
@@ -2657,7 +2678,7 @@ Say it again and say it right.
 Yes, yes, yes.
 
 [02:47:49] Richard C. Hoagland:  
-They should fax Dan Goldin at 202-358-2810. Two zero two three five one zero. We know you know how to fax.
+They should fax Dan Goldin at 202-358-2810. Two oh two, three five eight, two eight one zero. We know you know how to fax.
 
 [02:48:03] Art Bell:  
 Asking him to do what?
@@ -3307,20 +3328,23 @@ No, no, no, no, no.
 [03:17:25] Caller 12 (Gabriel):  
 Basically, what I said, and I hope this is right. As per Richard C. Hoagland's request, I'm contacting you as a member of the general viewing public with the wish that you would address the issues that Mr. Hoagland raises. I think they're very intriguing. Is that good enough?
 
-[03:17:38] Richard C. Hoagland:  
-Ah, you might mention Ron Nicks.
+[03:17:39] Richard C. Hoagland:  
+Ah, you might mention Ron Nicks and his geological expertise.
 
-[03:17:42] Caller 12 (Gabriel):  
-Ron Nicks?
+[03:17:41] Caller 12 (Gabriel):  
+Ron Nicks? How do you spell his last name?
 
 [03:17:43] Richard C. Hoagland:  
-I just saw his last name. N I C K S.
+N I C K S.
 
 [03:17:44] Caller 12 (Gabriel):  
 N I C K S.
 
+[03:17:46] Richard C. Hoagland:  
+Yep.
+
 [03:17:46] Art Bell:  
-S. Yeah, like Stevie Nicks.
+Yeah, like Stevie Nicks.
 
 [03:17:48] Caller 12 (Gabriel):  
 And is there anything else that I should know or write about or draft?

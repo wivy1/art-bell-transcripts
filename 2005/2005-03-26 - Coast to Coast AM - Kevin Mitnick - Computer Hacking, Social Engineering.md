@@ -2696,13 +2696,13 @@ Yes.
 Well, as long as you're using a site that's using SSL, I mean, it raises the security somewhat. I mean, there are attacks like what I mentioned earlier in the show, called man-in-the-middle attacks, and then there's the issue of who. Well,
 
 [02:44:24] Art Bell:  
-You
+You never- you never-
 
 [02:44:25] Kevin Mitnick:  
-Never imagine the company that you're conducting the transaction is it a reputable company or is this a fly-by-night company of a hacker that simply set up a website that purports to sell products and services and you for a discounted price and you conduct a transaction with it and yet they get your credit card information and it's an illegitimate site.
+Imagine the company that you're conducting the transaction is it a reputable company or is this a fly-by-night company of a hacker that simply set up a website that purports to sell products and services and you for a discounted price and you conduct a transaction with it and yet they get your credit card information and it's an illegitimate site. So-
 
 [02:44:45] Art Bell:  
-So you never explain man-in-the-middle really.
+You never explain man-in-the-middle really.
 
 [02:44:48] Kevin Mitnick:  
 Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you're connecting to your bank, you're really going through my computer, and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.

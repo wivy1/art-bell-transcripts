@@ -1739,7 +1739,13 @@ The president was being urged to come clean. All that. Well, there is a continge
 I hear you.
 
 [02:03:07] Richard C. Hoagland:  
-What we're seeing here, I believe, is a war between the new and the old. Now let me refer you to something that happened on your show just the other night. You had the two NASA representatives, Don Savage and Ray Villard. That's right. You then asked David Oates to run the analysis of their interview in reverse.
+What we're seeing here, I believe, is a war between the new and the old. Now let me refer you to something that happened on your show just the other night. You had the two NASA representatives, Don Savage and Ray Villard on.
+
+[02:03:22] Art Bell:  
+That's right.
+
+[02:03:23] Richard C. Hoagland:  
+You then asked David Oates to run the analysis of their interview in reverse.
 
 [02:03:31] Art Bell:  
 I sent him a high quality tape for that purpose, and he did, and the results were absolutely staggering. Even Mr. Oates, well, he called me. I'll tell you privately, Richard, or here on the air now, that he called me and he said, "Art, these are so amazing, so staggering, that I'm almost afraid to play them on the air." I said, "No, David, let's rock."
@@ -2599,10 +2605,22 @@ Just from you.
 Okay.
 
 [03:06:30] Caller 11:  
-From you. I, you know, it's very interesting that Phoenix would be chosen as a site. Phoenix is very conservative, and people here are not open to things. It's a very conservative city. Yes, it is. And there would be a great deal of fear if something like that were to come down here.
+From you. I, you know, it's very interesting that Phoenix would be chosen as a site. Phoenix is very conservative, and people here are not open to things. It's a very conservative city.
+
+[03:06:43] Art Bell:  
+Yes, it is.
+
+[03:06:44] Caller 11:  
+And there would be a great deal of fear if something like that were to come down here.
 
 [03:06:49] Richard C. Hoagland:  
-Well, I'm not saying it would come down. I'm thinking that it might be brought up. Right. In other words, if Phoenix is on a sedimentary floodplain, about 1,000 feet or 2,000 feet above something very interesting that's 300,000 years old and buried deeply by sedimentation below the current city, and it is still active. In other words, we're talking a technology here that actually could survive several hundred thousand years. That's the nature of hyperdimensional physics, Art.
+Well, I'm not saying it would come down. I'm thinking that it might be brought up.
+
+[03:06:53] Caller 11:  
+Right.
+
+[03:06:53] Richard C. Hoagland:  
+In other words, if Phoenix is on a sedimentary floodplain, about 1,000 feet or 2,000 feet above something very interesting that's 300,000 years old and buried deeply by sedimentation below the current city, and it is still active. In other words, we're talking a technology here that actually could survive several hundred thousand years. That's the nature of hyperdimensional physics, Art.
 
 [03:07:16] Art Bell:  
 Well, you know a lot. You're not kidding, don't you?

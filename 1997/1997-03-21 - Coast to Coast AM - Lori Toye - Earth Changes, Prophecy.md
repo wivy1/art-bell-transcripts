@@ -2255,7 +2255,7 @@ Yeah.
 Well, it's interesting. On the Freedom Star map, I printed up nine ideas, of spiritual insights on or changes to consider. And these are just different perspectives or ideas. And I'll name a few of these.
 
 [02:24:36] Art Bell:  
-Yeah, go ahead.
+Please. Yeah, go ahead.
 
 [02:24:37] Lori Toye:  
 Okay, one of these. One of the teachings is they say since the planet and the humans share the same composition, we are virtually one. You cannot disconnect the two. The second idea is, our world is a thought and feeling hologram created from the many kingdoms-mineral, vegetable, animal, human, etc.-that inhabit it. The Earth is a system. Our body is a system. These systems are interrelated. So the first thing they're doing is to show us the correlation between us and the planet.

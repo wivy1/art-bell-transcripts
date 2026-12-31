@@ -1432,10 +1432,10 @@ Well, you're absolutely right that it should be something that could be discerne
 Really, now that's I know I hadn't heard a word about that,
 
 [02:19:59] Budd Hopkins:  
-But this case is a remarkable case, and it's. But the point is that to get samples from these beings, of course, is what is a difficult job. But the point is that abduction, as it would seem, and as we have understood it up until this point, was something that where the aliens sort of dropped into our world from whatever their world might be, and took some of us from it, and did these various procedures upon them, taking skin samples, sexual cells, and so forth, and then returned them. But what we're now learning is that there seem to be beings who are at least some of the time permanent residents here. I shouldn't say permanent residents, but they're residents of our world at least some of the time, and they have the abilities, for instance, to apparently dematerialize and pass through walls-things that we associate totally with UFO occupants-and
+But this case is a remarkable case, and it's. But the point is that to get samples from these beings, of course, is what is a difficult job. But the point is that abduction, as it would seem, and as we have understood it up until this point, was something that where the aliens sort of dropped into our world from whatever their world might be, and took some of us from it, and did these various procedures upon them, taking skin samples, sexual cells, and so forth, and then returned them. But what we're now learning is that there seem to be beings who are at least some of the time permanent residents here. I shouldn't say permanent residents, but they're residents of our world at least some of the time, and they have the abilities, for instance, to apparently dematerialize and pass through walls-things that we associate totally with UFO occupants-and not with ourselves.
 
 [02:21:06] Art Bell:  
-Some of these are enablers for other abductions.
+And some of these are enablers for other abductions.
 
 [02:21:10] Budd Hopkins:  
 Exactly, and these are some of the most bizarre cases. They're certainly the most bizarre cases that I have ever presented in print, and some of them I've known about for years. But I've lots of material I haven't presented because I have felt that I could present the material that seemed to be acceptable on some level and put the rest of it on the back burner.

@@ -565,7 +565,25 @@ I interviewed his boss, all of whom you know participated in that whole thing, a
 Uh huh. Was anything that partook the that the movie portrayed. Was anything in the movie a little bit more elaborate than what actually had occurred? From
 
 [00:39:06] Art Bell:  
-You know, I really should dig that. I did like a five-hour interview with Travis and company, and there was so much we talked about. Yes, the movie jazzed you know some things out the way a movie does, but the basic story that you saw was pretty basically yes what did occur. Okay, absolutely incredible. Maybe we'll try and get that repeated so you can hear it.
+You know, I really should dig that. I did like a five-hour interview with Travis and company.
+
+[00:39:13] Caller 11:  
+Okay.
+
+[00:39:14] Art Bell:  
+And there was so much we talked about. Yes, the movie jazzed, you know, some things up the way a movie does, but the basic story that you saw was pretty basically yes what did occur.
+
+[00:39:28] Caller 11:  
+Mm-hmm.
+
+[00:39:29] Art Bell:  
+Okay?
+
+[00:39:29] Caller 11:  
+Absolutely incredible.
+
+[00:39:30] Art Bell:  
+Maybe we'll try and get that repeated so you can hear it.
 
 [00:39:33] Caller 11:  
 That'd be wonderful.
@@ -1151,10 +1169,22 @@ I mean, who can count those times? Right now, all of a sudden, now your activity
 Yeah, of course. How effective is it? As a matter of interest, these subliminals, for example, in discouraging shoplifting, they must have some stats by now on how much less shoplifting goes on where there are subliminals versus not.
 
 [01:37:54] Nicholas J. Begich:  
-Well, what their conclusions were in the articles that we quote from were that it was you know it was significant and dramatic effect. They didn't give a precise percentage, but now take into consideration what's already in the public literature about creating specific states of emotion within the human brain from external signals, whether it be modulated sound signals, right, or whether it be flashing lights or strobes, or a combination of sound and light signals, or even signals embedded within radio broadcasts, as an example,
+Well, what their conclusions were in the articles that we quote from were that it was you know it was significant and dramatic effect. They didn't give a precise percentage, but now take into consideration what's already in the public literature about creating specific states of emotion within the human brain from external signals, whether it be modulated sound signals,
+
+[01:38:15] Art Bell:  
+Right.
+
+[01:38:16] Nicholas J. Begich:  
+Or whether it be flashing lights or strobes, or a combination of sound and light signals, or even signals embedded within radio broadcasts, as an example.
 
 [01:38:28] Art Bell:  
-Radio or television. I know many, many years ago, it seems to me at the beginning of television there was some commercial use of subliminals until it became outlawed. Is that correct?
+Radio or TV.
+
+[01:38:30] Nicholas J. Begich:  
+Right.
+
+[01:38:30] Art Bell:  
+I know many, many years ago, it seems to me at the beginning of television there was some commercial use of subliminals until it became outlawed. Is that correct?
 
 [01:38:46] Nicholas J. Begich:  
 That's the story as it goes. But you know, I've yet to track down the laws specific on that issue. And when you look at sort of what's happened since, and this is again what we found in researching some of the laws up here in Alaska on telecommunications, the industry hasn't kept up. The laws haven't kept up. What's illegal to do on a phone line is legal to do on the internet. Again, because of poor definitions within law and technologies that didn't exist when laws were written. When you're talking about subliminals, specific words or phrases embedded on a screen, that effect is known as a 25th frame effect today. Saying that every 25th frame in a movie sequence can create this sort of really deep hypnotic, almost like ability to impress a person. What they did in Russia and was demonstrated on a show on Canadian broadcasting called Undercurrents, February 7th of '99 was a program on mind control, where they actually showed Russian scientists using this, using computer screens, essentially, and suggesting that the same thing could be driven through the internet if somebody had the desire and the interest.

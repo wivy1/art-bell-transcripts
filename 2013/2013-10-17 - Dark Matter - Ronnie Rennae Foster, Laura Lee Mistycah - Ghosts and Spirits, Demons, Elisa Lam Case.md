@@ -91,22 +91,34 @@ Yep. They were going to increase us to two hours, and we were pretty happy about
 Well, good.
 
 [00:14:45] Ronnie Rennae Foster:  
-Yeah, until I think it was Monday, I got a call from their producer, and he.
+Yeah, until I think it was Monday, I got a call from their producer.
+
+[00:14:52] Art Bell:  
+Oh?
+
+[00:14:52] Ronnie Rennae Foster:  
+And he said-
 
 [00:14:53] Art Bell:  
-Who would that be? You.
+Who would that be? You know-
 
 [00:14:55] Ronnie Rennae Foster:  
-Tom.
+Tom. Tommy D.
 
 [00:14:56] Art Bell:  
-Tommy D. Danheiser.
+Danheiser?
 
 [00:14:57] Ronnie Rennae Foster:  
 Yep. Yep.
 
+[00:14:58] Art Bell:  
+Mm-hmm. Okay.
+
+[00:14:59] Ronnie Rennae Foster:  
+We call him Tommy D.
+
 [00:15:01] Art Bell:  
-We call him Tommy D. Tommy, yeah, Tommy called, and what did Tommy say?
+Tommy, yeah, Tommy called, and what did Tommy say?
 
 [00:15:04] Ronnie Rennae Foster:  
 You know, he said that he'd been doing some research on the net, and he had found that we were booked on the Art Bell show.
@@ -1232,7 +1244,7 @@ The indigos, or-
 No, the occupiers who were indigos.
 
 [01:43:19] Laura Lee Mistycah:  
-Well, actually, they are and were very well. They act like they're not, but there was a huge a lot of the things that they did were never covered by the mainstream media, so you didn't.
+Well, actually, they are and were very well. They act like they're not, but there was a huge a lot of the things that they did were never covered by the mainstream media, so you didn't really know what they did.
 
 [01:43:33] Art Bell:  
 But when yes, but when the mainstream media did cover them, inevitably the question was, what are your goals? What is it that you want to achieve with what you're doing? And it was never clearly answered.
@@ -1812,6 +1824,9 @@ That's right.
 
 [02:13:41] Caller 4 (Lance):  
 My question was, I've done a lot of read on this subject, and I'm right on board with what you women talk about and what you say is what things are. And what my curiosity has always been is, someone dies and they've passed on, and it's talked about how you know we have a spirit guide to kind of help us and keep us moving in the direction we should in this life and what have you, and sometimes try to help keep us out of harm's way. So when we a person passes over, I don't understand why they wouldn't want Why they seem to get stuck? And there's not a spirit guide or an angel that would, you know, give you know to give them some advice or guidance to get them where they need to go. How do they? How does? Why would someone want to get stuck here when they have such a limitless place to be able to move on to? That's amazing.
+
+[02:14:37] Art Bell:  
+Mm-hmm.
 
 [02:14:37] Ronnie Rennae Foster:  
 Well, that's a good question. It's not like they want to get stuck. They can't help it because they have so much fear. It's the fear that keeps them down. It's the anger or the resentment or the unresolved issues that keeps them in a lower vibrational state, so they don't get to see the tunnel. So it's not like they have a choice: "Oh, I want to stay in this blue gray place." It's like, "Oh, I don't know where I am. I'm confused." And then we find that a lot of people that die of drug overdoses, they all kind of congregate in the same blue gray place. It's just odd. And people that die of military things, they're congregating in this military type area.
@@ -2521,12 +2536,12 @@ Mind you, I bought the house 21 years ago, and a lady named Hannah, I won't tell
 Well, I don't know what to say either. I here's what I would say. I've got a 6-year-old daughter, and if for one second, the moment the first wave of something is wrong with my daughter came over me, I would be out of that bed and in that other room so quick, your head would spin. I wouldn't wait for the second round, and I recommend you follow the same path next time.
 
 [03:01:54] Ronnie Rennae Foster:  
-Right. The thing is, it could be a couple different things. Sometimes it's an angel that comes to give you that warning, but it's also possible that it is a spirit. It could be the old woman that saw something going on and wanted to warn you. But it's really important to understand that there is no such thing as a good ghost. They may seem kind and benevolent, and old lady like, and whatever, but it's not a good ghost because any time you have a ghost, it changes the electromagnetic field in the area, which can lower the immune system. And also, you have to understand that that ghost is trapped and lost and stuck and can't move on.
+Right. The thing is, it could be a couple different things. Sometimes it's an angel that comes to give you that warning, but it's also possible that it is a spirit. It could be the old woman that saw something going on and wanted to warn you. But it's really important to understand that there is no such thing as a good ghost. They may seem kind and benevolent, and old lady like, and whatever, but it's not a good ghost because any time you have a ghost, it changes the electromagnetic field in the area, which can lower the immune system. And also, you have to understand that that ghost is trapped and lost and stuck and can't move on. And so-
 
 [03:02:40] Art Bell:  
 You have just ruined everything I thought I knew about Casper.
 
-[03:02:43] Ronnie Rennae Foster:  
+[03:02:47] Ronnie Rennae Foster:  
 He's the friendly ghost. I know
 
 [03:02:48] Art Bell:  
@@ -2590,10 +2605,16 @@ Yeah, I guess you have a six-year-old. You would know that.
 That's right, I would.
 
 [03:04:48] Ronnie Rennae Foster:  
-And there might be a lot of children that are stuck that have. I would not. Yeah, well, so
+And there might be a lot of children that are stuck that have-
+
+[03:04:52] Art Bell:  
+I hope not.
+
+[03:04:53] Ronnie Rennae Foster:  
+Yeah, well-
 
 [03:04:55] Laura Lee Mistycah:  
-And maybe they're the spokesperson. Maybe I, you know, that really felt true to me that we are more inclined to help children, and so they're the ones asking for help.
+So, and maybe they're the spokesperson. Maybe I, you know, that really felt true to me that we are more inclined to help children, and so they're the ones asking for help.
 
 [03:05:06] Art Bell:  
 Of course. All right, caller is still on the line. Anything else, sir?

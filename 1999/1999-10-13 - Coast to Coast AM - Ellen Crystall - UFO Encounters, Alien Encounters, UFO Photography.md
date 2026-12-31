@@ -1226,7 +1226,7 @@ So it was hovering.
 It was hovering, and I couldn't.
 
 [01:33:03] Art Bell:  
-What would you say it was made out of? If you were.
+What would you say it was made out of? If you were pressed.
 
 [01:33:05] Ellen Crystall:  
 No, it was metal. There was no question. It was.
@@ -1664,7 +1664,13 @@ Well, I'll explain the scenario. I was. This was the first night in Pine Bush th
 Right. They don't like crowds.
 
 [02:01:25] Ellen Crystall:  
-Well, they like. See, that's a misnomer. They do like crowds, provided they have the control. If it's the right crowd of people, I mean, Pine Bush, there are just like dozens and dozens of multiple witness sightings of close crafts. So they like crowds provided it's extremely controlled for them. You know, where they target a group of people.
+Well, they like. See, that's a misnomer. They do like crowds, provided they have the control. If it's the right crowd of people, I mean, Pine Bush, there are just like dozens and dozens of multiple witness sightings of close crafts. So they like crowds provided it's extremely controlled for them.
+
+[02:01:43] Art Bell:  
+Hmm.
+
+[02:01:43] Ellen Crystall:  
+You know, where they target a group of people.
 
 [02:01:45] Art Bell:  
 Sure.
@@ -1883,16 +1889,31 @@ You mean just generally power, or power over it?
 No, that it had a power that I, that was much greater than I could ever know, and this was not like some kid that you run into, you know. And when I felt that, I said, you know what, just floor it and get out of here. So I hit the accelerator and drove about a mile to a stop sign, and I stopped, and I and then I got mad at myself because I'm thinking,
 
 [02:10:04] Art Bell:  
-What the hell am I out here for? I found it, now I'm running away.
+What the hell am I out here for? I found it.
+
+[02:10:06] Ellen Crystall:  
+Yeah!
+
+[02:10:07] Art Bell:  
+Now I'm running away.
 
 [02:10:08] Ellen Crystall:  
 That's exactly it.
+
+[02:10:09] Art Bell:  
+Well, I knew it. Sure, okay.
 
 [02:10:09] Ellen Crystall:  
 I'm trying to make contact, and all of a sudden I, you know, I hit the gas.
 
 [02:10:14] Art Bell:  
-Yep, well, it's a natural reaction. Though I would have done the same thing.
+Yep. Well-
+
+[02:10:15] Ellen Crystall:  
+And I was-
+
+[02:10:15] Art Bell:  
+It's a natural reaction, though. I would have done the same thing.
 
 [02:10:17] Ellen Crystall:  
 I had to drive to a parking lot and sit there for. I sat there for at least two hours. I could not drive. I was like totally.
@@ -2245,10 +2266,16 @@ You have missing time, is what you're saying.
 No, there are a handful of questionable incidents. Now, yeah, there may be missing time, but I know there are some very specific symptoms that go with abduction, and not all of the symptoms. In fact, I can say almost all of the symptoms are not publicized.
 
 [02:34:20] Art Bell:  
-All right. Then all right. Let's publicize them right now. What are
+All right.
+
+[02:34:20] Ellen Crystall:  
+'Cause all of a sudden everybody has-
+
+[02:34:21] Art Bell:  
+Then all right. Let's publicize them right now. What are-
 
 [02:34:24] Ellen Crystall:  
-No? We're not going to publicize them now.
+No, we're not going to publicize them now.
 
 [02:34:26] Art Bell:  
 No, give me a couple.
@@ -3921,7 +3948,13 @@ All right.
 It's taking me a long time right now.
 
 [04:04:45] Art Bell:  
-All right. Well, you. Okay. Thank you. Take care. East of the Rockies, you're on the air. Hi. Hello.
+All right. Well, you-
+
+[04:04:46] Caller 16:  
+Okay. Thank you.
+
+[04:04:47] Art Bell:  
+Take care. East of the Rockies, you're on the air. Hi. Hello.
 
 [04:04:51] Caller 17 (Joe):  
 Hello.
@@ -4281,13 +4314,13 @@ Yes.
 We had Mulroney. He was good buddies with Reagan.
 
 [04:16:01] Art Bell:  
-Yeah. Well, that's true.
+Yeah. Well, that's true. But you don't have him now.
 
-[04:16:04] Caller 20:  
-But you don't have. Don't have that free trade agreement.
+[04:16:05] Caller 20:  
+No, we had that free trade agreement.
 
 [04:16:06] Art Bell:  
-But you don't have now, do you?
+But you don't have him now, do you?
 
 [04:16:08] Caller 20:  
 What?
@@ -4442,9 +4475,15 @@ Most people who yes, I mean we hear a lot of that, but not from people who admit
 That's why I wanted to get some validity to it because I knew there was someone out there who could say yes, this is true, because everyone who knows me says, "Oh well, yeah, Jan, whatever." There was a falling star. You don't see a falling star goes from one end of the horizon to the other and disappear before the treeline.
 
 [04:33:12] Art Bell:  
-Yep. Nope. It's all true.
+Yep. Nope.
 
-[04:33:15] Caller 22 (Jan):  
+[04:33:14] Caller 22 (Jan):  
+So, and-
+
+[04:33:15] Art Bell:  
+It's all true.
+
+[04:33:16] Caller 22 (Jan):  
 And one more question. This over the bow shots. I remember a long time ago you were speaking about this, and I got in and I asked a really obscure question, and you hung up on me before I could get my real question.
 
 [04:33:27] Art Bell:  
@@ -4694,10 +4733,16 @@ Literally.
 But that's not really what it says.
 
 [04:39:07] Art Bell:  
-Well, I know, but that's what they...
+Well, I know, but that's what they teach you.
 
 [04:39:08] Caller 24:  
-What you have here is perjuration through purgation. Okay. The Bible has been, in essence.
+What you have here is perjuration through purgation.
+
+[04:39:13] Art Bell:  
+Okay.
+
+[04:39:13] Caller 24:  
+The Bible has been, in essence-
 
 [04:39:15] Art Bell:  
 Look, you're preaching to the choir here. I mean, I'm with you. I think that it's a bunch of baloney, and if there is saving to be going on, it's good for everybody. So I'm with you.

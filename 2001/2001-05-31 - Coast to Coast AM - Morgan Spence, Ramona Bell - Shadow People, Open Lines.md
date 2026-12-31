@@ -1646,10 +1646,22 @@ And I can remember. I can remember things happening before I saw shadows.
 Do you mean shadow people or just shadows, or seen from the corner of your eye, or full on, or what are you talking about?
 
 [02:16:22] Caller 7 (Kim):  
-Yeah, from the corner of my eye, as. But you know, I'm an older person than what you talked about of seeing the
+Yeah, from the corner of my eye, as. But you know, I'm an older person than what you talked about of seeing the shadow people.
 
 [02:16:30] Art Bell:  
-Look. That was just my general observation that it's a lot of young people. That's all.
+Look. That was just my general observation
+
+[02:16:33] Caller 7 (Kim):  
+Yeah.
+
+[02:16:33] Art Bell:  
+That it's a lot of
+
+[02:16:34] Caller 7 (Kim):  
+Okay.
+
+[02:16:34] Art Bell:  
+Young people. That's all.
 
 [02:16:35] Caller 7 (Kim):  
 It's just that our family were lucky enough to get a television early. We got a television early '50s.

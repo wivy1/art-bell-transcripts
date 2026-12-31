@@ -62,7 +62,7 @@ I don't know, but I'm really serious when I say that. I think there are areas of
 I've been on cruises to Bermuda and flown to Bermuda, and airlines and cruise ships will not sail through it or fly over it. Did you know that?
 
 [00:16:55] Art Bell:  
-Well, maybe that's why we're not hearing about it anymore. You could. I guess you could suggest it was either one because the Bermuda Triangle moved, or people finally decided to begin avoiding it altogether. Beats me.
+Well, maybe that's why we're not hearing about it anymore. I don't know. You could - I guess you could suggest it was either one because the Bermuda Triangle moved, or people finally decided to begin avoiding it altogether. Beats me.
 
 [00:17:10] Caller 1 (Diane):  
 And I've got another question. Have you ever read the book The Messengers?
@@ -1925,7 +1925,7 @@ Officially, they are not directed during last, I think, six years, but this is f
 Would it be fair? Would it be fair to say that the Cold War is still going on?
 
 [02:49:40] Stanislav Lunev:  
-Cold War in this real sense of this word finished long time ago and not because of Russian Federation government, but because of last and first Soviet president Mikhail Gorbachev. But unofficially, this war still in place and is going on by much more dangerous ways and underground in shadow, because all parts which are participating in this war using their intelligence machines, counterintelligence apparatus, and Russian side using its organized crime connections, trying to restore its power and to find way for future dominance in the world.
+Official Cold War in this real sense of this word finished long time ago and not because of Russian Federation government, but because of last and first Soviet president Mikhail Gorbachev. But unofficially, this war still in place and is going on by much more dangerous ways and underground in shadow, because all parts which are participating in this war using their intelligence machines, counterintelligence apparatus, and Russian side using its organized crime connections, trying to restore its power and to find way for future dominance in the world.
 
 [02:50:35] Art Bell:  
 Stan, I was in the American Air Force, and when the Cold War was, I was in there when during the Vietnam War, during the Cold War. Would you say that when we were in the military, it was safer then than it is now, or is it more dangerous now?

@@ -1172,13 +1172,13 @@ Yeah.
 I don't. I. I'm glad we have done it. This is Art saying that because-
 
 [01:13:33] Keith Rowland:  
-Yeah, we, we had intended all along when we first put the chat room on the page to have it be a registered system. It's just that the ParaChat software was very costly to do that, and we found an alternative one. But it was always intended to do that. I mean, the BBS system went on the website and it was a registered system. You know, if we had a lot of trouble in the ParaChat room, you may not have seen it, but I would say on a daily basis we had people coming in there and being vulgar and attacking people, and that's just something that we don't want in our chat room. And there's plenty of other chat rooms on the internet to go to that you can do that. This one's just not going to be one of them. Now, when you register for the chat room, only I know your name and your email address. You can still go into the chat room. You can you pick whatever alias name you want, whatever nickname you want, and nobody can figure out who you are. In fact, you can't even track down their IP address like you could in ParaChat. So our room is in fact more anonymous than the ParaChat system. Yet I have the ability to kick out any troublemakers, and that's what I want to do. You know, again, you mind your manners. You're welcome to come in there as often as you want. Well,
+Yeah, we, we had intended all along when we first put the chat room on the page to have it be a registered system. It's just that the ParaChat software was very costly to do that, and we found an alternative one. But it was always intended to do that. I mean, the BBS system went on the website and it was a registered system. You know, if we had a lot of trouble in the ParaChat room, you may not have seen it, but I would say on a daily basis we had people coming in there and being vulgar and attacking people, and that's just something that we don't want in our chat room. And there's plenty of other chat rooms on the internet to go to that you can do that. This one's just not going to be one of them. Now, when you register for the chat room, only I know your name and your email address. You can still go into the chat room. You can you pick whatever alias name you want, whatever nickname you want, and nobody can figure out who you are. In fact, you can't even track down their IP address like you could in ParaChat. So our room is in fact more anonymous than the ParaChat system. Yet I have the ability to kick out any troublemakers, and that's what I want to do. You know, again, you mind your manners. You're welcome to come in there as often as you want.
 
 [01:14:41] Caller 14:  
-Unfortunately, while you are sort of separating the wheat from the chaff, as it were, a lot of the wheat went with the chaff, and some people have sort of accused of being a quote unquote fascist in those.
+Well, unfortunately, while you are sort of separating the wheat from the chaff, as it were, a lot of the wheat went with the chaff, and some people have sort of accused of being a quote unquote fascist in those.
 
 [01:14:53] Art Bell:  
-Well, look, they accuse me of being fascist too. That's the way it is. I are certain look. I'm no Howard Stern. I don't want that kind of material on the air, and I don't think that kind of material has to be on the air, for the show to be popular. In fact, I have now proven that, and it's exactly the same in the chat rooms. There can be conversations. It can be hot and lively without using vulgar language, and we intend for it to be a place like that. And you can call it fascism if you want, but as Keith pointed out, you can go to lots of Usenet locations and be as vulgar as you want. But you're not going to be doing it in our chat rooms, right, Keith?
+Well, look, they accuse me of being fascist too. That's the way it is. I- There are cert- Look. I'm no Howard Stern. I don't want that kind of material on the air, and I don't think that kind of material has to be on the air, for the show to be popular. In fact, I have now proven that, and it's exactly the same in the chat rooms. There can be conversations. It can be hot and lively without using vulgar language, and we intend for it to be a place like that. And you can call it fascism if you want, but as Keith pointed out, you can go to lots of Usenet locations and be as vulgar as you want. But you're not going to be doing it in our chat rooms, right, Keith?
 
 [01:15:42] Keith Rowland:  
 That's pretty much it. Now, if I have mistakenly banned someone from the room who was, you know, misrepresented somehow, I would certainly, you know, be listen to any argument and reinstate somebody. Generally, when people use different names and come and impersonate other people, sometimes you mistake people, and so there's a lot of people in there, and so I apologize if somebody got booted out that wasn't worthy of that, but I'll try to make amends where I can.
@@ -1342,11 +1342,17 @@ I would be. I think somebody told me that if you are not touching any keys on th
 [01:19:36] Art Bell:  
 Listen, we're coming to the top of the hour. You really ought to give us 30 more minutes for calls because these people really want to talk to you.
 
-[01:19:43] Caller 17:  
-Okay,
+[01:19:43] Keith Rowland:  
+Okay.
 
 [01:19:44] Art Bell:  
-All right, your call. Let's see if we can do a fast one. West of the Rockies, you're on the air with Keith Rowland. Hi.
+All right, good.
+
+[01:19:44] Keith Rowland:  
+It's your call, sir.
+
+[01:19:45] Art Bell:  
+Now let's see if we can do a fast one. West of the Rockies, you're on the air with Keith Rowland. Hi.
 
 [01:19:49] Caller 18:  
 Hey, I want to ask about the malfunction with the RealAudio server. You touched on it earlier, but I noticed that last November when you were talking about Hale-Bopp, the whole month went away.
@@ -1736,10 +1742,10 @@ Exactly. East of the Rockies, you're on the air with Keith Rowland. Hi.
 Hello, a first-time caller.
 
 [01:35:32] Art Bell:  
-Well,
+Well, hi.
 
 [01:35:33] Caller 29:  
-Have a question about email security.
+And have a question about email security.
 
 [01:35:35] Art Bell:  
 All right, where are you?
@@ -2906,10 +2912,16 @@ But you don't have any trouble remembering the phone number for your tapes or an
 No, I got that right in front of me.
 
 [02:34:35] Caller 52 (Mr. Negative):  
-So I was watching Jim Bohannon on C-SPAN. Why? Do you ever hear him? Jim Bohannon. Jim Bohannon.
+So I was watching Jim Bohannon on C-SPAN.
 
-[02:34:42] Art Bell:  
-Jim Bohannon. I've heard that name.
+[02:34:38] Art Bell:  
+Why?
+
+[02:34:39] Caller 52 (Mr. Negative):  
+Do you ever hear him? Jim Bohannon Show.
+
+[02:34:40] Art Bell:  
+Jim Bohannon. Jim Bohannon. Jim Bohannon. I've heard that name.
 
 [02:34:45] Caller 52 (Mr. Negative):  
 Here he comes on just before you. He's sitting there with a computer right in front of him, and someone calls up and says, "Hey, you had so and so on the show eight weeks ago. Can you give me their phone number?" And he presses a button on his computer, and oh yeah, here it is.
@@ -3167,16 +3179,10 @@ Yes, Susan.
 I was wondering if you might consider `www.hotmail.com`, and that's a free web-based email service that a lot of celebrities, believe it or not, Oprah Winfrey and Charles Grodin and Charlie Rose.
 
 [02:46:13] Art Bell:  
-Sure, sure.
-
-[02:46:14] Caller 57 (Susan):  
-There,
-
-[02:46:14] Art Bell:  
-Yes, of course, there are
+Sure, sure. There are- Yes, of course, there are alternatives.
 
 [02:46:15] Caller 57 (Susan):  
-Hot. Try and take a look at it because you can get. I'm a graphic artist, and I send graphics and photographs to all my friends, and it comes right up on there. You're just going to love it. So just take a peek and see what you say. It's `www.hotmail.com`.
+Try and take a look at it because you can get. I'm a graphic artist, and I send graphics and photographs to all my friends, and it comes right up on there. You're just going to love it. So just take a peek and see what you say. It's `www.hotmail.com`.
 
 [02:46:31] Art Bell:  
 All right, I'll take a look. See, thank you. There are alternatives, and I'm going to be considering them. The reason that I mentioned it to you tonight is because, one, it's probably my last time on the Grassy Knoll here, which is kind of sad for me, and the other is that my email address is going to change, so there may be sort of an email interruptus, and I communicate with many of you out there by email, and so I would say don't send email in the next couple of days. Wait until you hear what my address is going to be. First-time caller line, you're on the air. Hi.
@@ -3236,7 +3242,13 @@ Huh. I know that's why I called you. I've been trying to call you for a long tim
 Well, I agree with you, and I'm not laughing, and I'm not snickering at what you've said. "The appointed time is near" is what he said. Whether you care to take that from a religious point of view, or a secular point of view, or an ecological perspective, or a social perspective, or any of the things discussed in my book, he is exactly correct. And you can say it the way you want to say it, but it all boils down to about the same thing. There be a change on the way, my friend. West of the Rockies, you're on the air.
 
 [02:50:16] Caller 60 (Abe):  
-Yes. Good morning, Art Bell. Hello. This is my first time calling.
+Yes. Good morning, Art Bell.
+
+[02:50:18] Art Bell:  
+Hello.
+
+[02:50:18] Caller 60 (Abe):  
+This is my first time calling.
 
 [02:50:20] Art Bell:  
 Yes.
