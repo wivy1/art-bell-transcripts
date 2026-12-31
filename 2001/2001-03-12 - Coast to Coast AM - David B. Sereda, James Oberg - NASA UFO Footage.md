@@ -1702,7 +1702,7 @@ Go,
 Dear David. I have received your second video and letter dated the 2nd of December, 1999. I find the contents of both videos fascinating. There are several objects which may be small comets, which are the water balls in the videos. Other phenomena regarding the tether being recorded in the videos are not easily explained. Several of us have examined the videos many times. I am very interested in speaking with you on the phone concerning the contents of the videos. This is Lou Frank, who is the principal investigator with the plasma instrumentation on the Galileo mission to Jupiter. Several of our spacecraft that are roaming the solar system right now, Lou Frank is in charge of. He's a brilliant astrophysicist who, many times, which I have read in his data, has had to eliminate the hypothesis that debris are in front of the camera lens, and he does it brilliantly. And he actually eliminates that in his own investigation into these new phenomena that he's discovering.
 
 [02:09:20] Art Bell:  
-Well, all right then, James. If somebody at that level, which spacecraft is he in charge of?
+Well, all right then, James. If somebody at that level... David, which spacecraft is he in charge of?
 
 [02:09:26] David B. Sereda:  
 He's. I'm quoting. He's in charge of the plasma instrumentation on the. Oh no!
