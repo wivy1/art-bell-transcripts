@@ -14,7 +14,13 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 77
 Well, all right. I'm getting word here that maybe tonight's launch or tomorrow morning's launch, however you look at it, is has been put off or is wrong. It says 3:01 is coming Tuesday morning, according to Dean in Bakersfield, California. So we'll keep an eye on that. I'm sure we'll get more messages, but I'll try and keep you informed. Those are quite spectacular to watch if you're somewhere on the West Coast, particularly in the southern part of the U.S. Anything that goes up from Vandenberg that big is really something to see. We'll be right back. Pretty interesting stuff on the front of the `coasttocoastam.com` website right now. There's an article that, and you read the whole thing. It's going to kind of relate to what we're going to talk about tonight. Last month, apparently, the Utah Supreme Court ruled that peyote can be used by non-Native Americans for religious purposes. So, I guess if as long as you're saying that you want to have some sort of religious experience, the way I read this, I mean, let's read it again to be sure. Last month, the Utah Supreme Court ruled that peyote can be used by non-Native Americans for religious purpose. Now, the entire story is there if you want to read it. We're going to be talking to Daniel Pinchbeck tonight about not just peyote, but a lot of mind-expanding drugs. And a lot of people think that's sort of just an artifact of the '60s, and to some degree it is. But there's a lot going on in the modern world, and it'll be a very, very interesting discussion. He's a very bright guy, so that coming up in I don't know, 20 minutes. First-time caller line, you are on the air. Hello.
 
 [00:25:24] Caller 1:  
-Hi, Art. Hi. Interesting story. It's been several years ago, but we did some work at Tonopah Auxiliary Airfield, which is I think it's about 63 miles north, kind of west of Area 51.
+Hi, Art.
+
+[00:25:25] Art Bell:  
+Hi.
+
+[00:25:26] Caller 1:  
+Interesting story. It's been several years ago, but we did some work at Tonopah Auxiliary Airfield, which is I think it's about 63 miles north, kind of west of Area 51.
 
 [00:25:37] Art Bell:  
 Yes.
@@ -371,7 +377,13 @@ Really?
 Yeah, and it's completely legal, at least so far.
 
 [00:37:24] Art Bell:  
-Do you know? Maybe you can answer this question. I mean, I had my ride in the '60s, like everybody else did, I suppose, but have mind-altering drugs. What is their status these days? I mean, I hear a lot of other drugs, you know, ecstasy and all that kind of baloney going on. But what about psychedelics? Are they still commonly used in the U.S. by some sort of subculture or not?
+Do you know? Maybe you can answer this question. I mean, I had my ride in the '60s, like everybody else did, I suppose, but have mind-altering drugs. What is their status these days? I mean, I hear a lot of other drugs, you know, ecstasy and all that kind of baloney going on.
+
+[00:37:43] Caller 5 (Carlisle):  
+Yeah.
+
+[00:37:43] Art Bell:  
+But what about psychedelics? Are they still commonly used in the U.S. by some sort of subculture or not?
 
 [00:37:52] Caller 5 (Carlisle):  
 Yeah, there's. I don't know about the illegal ones because I've steered away from them. But yes, there are. There's plenty of legal ones. There's a huge list of legal hallucinogens. The most effective, I believe, is the one I'm telling you about, Salvia divinorum. But there is a large group of people that is growing larger every year on the internet with small little forums scattered around the world, who are devoted just to this subject. And the thing is, someone wants to look for these groups of people to find out what's going on. They just got to put in a keyword: entheogen, spelled E-N-T-H-E-O-G-E-N.
@@ -1130,7 +1142,7 @@ So we seem to be, you know, so basically the you know what I came to understand 
 Is it going to be a sudden transition, Daniel, or a more- a subtle one?
 
 [01:40:11] Daniel Pinchbeck:  
-I wish I knew that. I mean, I can see the endpoint, the kind of turnaround, and I can see where we are now. But I think that a lot is up to the individuals to, you know, kind of activate their will. You know, it's like I was talking to this New Age woman writer, channeler, and she was saying, "Oh, you know, the prophecy says that there's going to be the Rainbow Nation. We're all going to walk in harmony." And I was like, "You know, and it's all well and good, you know, to say that, but if you're not actually doing something towards that, I think that that's a problem." And even with Terence McKenna, you know, much as I totally adore his writing, I think that he's a genius. There was a sense that, you know, oh, it's just going to happen. You know, this 2012, you know, eschaton, concrescence point is just- it's just going to happen. We don't really have to do anything. It's just you know, it's kind of a passive situation. And I think it's quite the opposite. I think that we're actually already in the prophecy. We're in the transition to the new structure, but it requires individuals willing and doing and awakening to-
+I wish I knew that. I mean, I can see the endpoint, the kind of turnaround, and I can see where we are now. But I think that a lot is up to the individuals to, you know, kind of activate their will. You know, it's like I was talking to this New Age woman writer, channeler, and she was saying, "Oh, you know, the prophecy says that there's going to be the Rainbow Nation. We're all going to walk in harmony." And I was like, "You know, and it's all well and good, you know, to say that, but if you're not actually doing something towards that, I think that that's a problem." And even with Terence McKenna, you know, much as I totally adore his writing, I think that he's a genius. There was a sense that, you know, oh, it's just going to happen. You know, this 2012, you know, eschaton, concrescence point is just- it's just going to happen. We don't really have to do anything. It's just you know, it's kind of a passive situation. And I think it's quite the opposite. I think that we're actually already in the prophecy. We're in the transition to the new structure, but it requires individuals willing and doing and awakening to manifest.
 
 [01:41:18] Art Bell:  
 And where do you see the evidence of this being underway already?

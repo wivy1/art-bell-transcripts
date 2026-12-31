@@ -85,7 +85,7 @@ Now, how do you get to this? You go to my website at `artbell.com`. `artbell.com
 Well, well, well. What are we going to do? To my satisfaction, I'm sure not Princeton's, but believe me, to my satisfaction, we have just proven that millions of minds, hundreds of thousands, millions, whatever the number of the audience that decided to participate last night in this experiment, we have just proven what they can do. Got the proof. Princeton will want repeatability, but I don't have one second of doubt about being able to repeat this. In my mind, you see, we've done it many, many times. My threshold of proof has already been passed. I'm sure Princeton's will take a little more, but we wowed them, all right. This is amazing, absolutely amazing. Go to my website and look at what we did. This really, it really does bear some thought. Well, that's item one. Item two is what an incredible-and maybe it's the exactly-it's just the exact appropriate time to do this. So I just... yeah, I will do it now. So earlier today, as you know, I have always really had a thing for Crystal Gayle, the voice of an angel, waiting for the times to get better. So many songs that you know that I play here on the air. Well, Crystal is performing in Las Vegas, and so she took the time and trouble, bless her heart, to come out and have lunch with Ramona and myself today. Right. It was incredible. What a wonderful time we had. You know who Crystal is? Don't It Make My Brown Eyes Blue. Ready for the Times to Get Better. I've played and played those songs here on the show. Crystal made a record about this program. She made a record about this program. If you listen carefully to the words in the song, and what a song it is, to the song you're about to hear, you'll understand this song is about Coast, and I guess me. And she presented this to me when she came out this afternoon, and it's really excellent. So turn up your radios, will you please? This song, let me tell you, is not available anywhere yet. Crystal just came to sort of present it to me. The pictures of Crystal are also on my website at `artbell.com`, the ones we took today during her visit. But this is such an honor. I mean, it really is an honor. She sang the song for me. Here it is. Listen carefully. This is good stuff.
 
 [00:17:41] Art Bell:  
-Nice guitar, isn't
+Really nice guitar, isn't it?
 
 [00:19:24] Art Bell:  
 Is that something or what? That's Crystal Gayle who was here this afternoon. What an honor! I don't know whether you were able to catch all the words. Maybe I'll play it later again. I don't know if you were able to catch all the words or not, but if you're a close listener, you know exactly what she was saying, precisely what she was saying. So, what a hell of a day for me, I'm telling you, to see the results of what we did last night on a mind-blowing graph. I mean, there it is through two days when we did it. Boom! Up she goes. This will bear a significant amount of conversation about what it is we have done, in my opinion. What we're doing, how we're doing it, the amazement of it. If you don't want to talk about this, then you're not even a thinking person. And I know you are thinking people out there. In fact, we have the proof right here on the graph. My my my my. This is so exciting, so exciting. And then, of course, to get, you know, a visit at your home by one of your favorite singers in all the world, Crystal Gayle. That's that was also a topper. And those photographs are on the website as well. So you've got lots of reasons to go to `artbell.com` right now. I hope we don't take down a server doing this. Because Keith, as I mentioned, is here in Las Vegas. We'll get a good detailed copy of this graph up just as soon as we can. Okay. This would be a good bumper going into the break. One more time for just a second. Here's Crystal Gayle.
@@ -508,7 +508,7 @@ All right. I couldn't believe it. I didn't know this was coming, Crystal. I had 
 Well, we wanted it kept secret, and you know, Mike Loudermilk, who's my guitar player, you know, we got together and started this, and it was just something we wanted to do.
 
 [00:50:29] Art Bell:  
-Well, you know, I have listened to it about 20 times since you were here today, at least 20 times, and I have never heard anything that so well captures the exactly. It captures everything. It captures the place where I live, this strange desert, perfectly. It captures the mood of the show, perfectly. How did all that happen?
+Well, you know, I have listened to it about 20 times since you were here today, at least 20 times, and I have never heard anything that so well captures the exa- Oh, it captures everything. It captures the place where I live, this strange desert, perfectly. It captures the mood of the show, perfectly. How did all that happen?
 
 [00:50:55] Crystal Gayle:  
 Well, from listening, and you know, just being part of it. I mean, you bring in everybody. You bring everybody a part of your show. So I think just feeling the emotion of your show, it all came together.
@@ -1405,7 +1405,13 @@ And but what I'm saying is, even without the proof, I think I am. My opinion is 
 It certainly does. It's exactly what I feel. These are the cautions that I feel about this. But I'm still I'm staggered by it.
 
 [01:45:41] Caller 17:  
-Yeah. The other thing is, last night I was listening. I was involved. Thank you for the opportunity. This is my first time in being involved. I've never heard of you before, like a month ago. I see. There was. I thought I heard on the news report an earthquake in Indonesia.
+Yeah. The other thing is, last night I was listening. I was involved. Thank you for the opportunity. This is my first time in being involved. I've never heard of you before, like a month ago.
+
+[01:45:53] Art Bell:  
+I see.
+
+[01:45:54] Caller 17:  
+Um, there was- I thought I heard on the news report an earthquake in Indonesia.
 
 [01:46:00] Art Bell:  
 I think I heard that too.
@@ -2056,10 +2062,16 @@ Yeah, this is my name's Keith. I'm call from Arizona.
 Hi, Keith.
 
 [02:21:30] Caller 28 (Keith):  
-Hi. About that question you're talking about the nuclear power and everything, Einstein was very concerned about that. He even tried to get Truman not to use the bomb as a weapon.
+Hi. About that question you're talking about the nuclear power and everything, Einstein was very concerned about that.
+
+[02:21:38] Art Bell:  
+Mm.
+
+[02:21:38] Caller 28 (Keith):  
+He even tried to get Truman not to use the bomb as a weapon.
 
 [02:21:41] Art Bell:  
-That's right.
+Mm. That's right.
 
 [02:21:42] Caller 28 (Keith):  
 But anyway, concerning about this experiment you were going on with yesterday, last night.

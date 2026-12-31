@@ -811,8 +811,8 @@ Yeah, basically dirt strips, huh?
 [01:04:05] Caller 12 (Earl):  
 They're little bitty dirt strips that can be 1,000 feet long, and if you take aircraft such as a bi-wing Stearman, a Grumman Ag Cat, a Piper Pawnee, those aircraft are designed and they are so extremely maneuverable. I used to fly under power lines and around trees because you have to drop down into strips. You can fly those type of aircraft so low and so close to the ground that they would never ever be seen by any radar whatsoever.
 
-[01:04:41] Art Bell:  
-That's a good point.
+[01:04:40] Art Bell:  
+Good point. That's a good point.
 
 [01:04:41] Caller 12 (Earl):  
 And you can fly in between buildings. You could come down and go into a city.
@@ -872,10 +872,16 @@ Mm-hmm. Is it possible that terrorists have laboratories hither and yon around t
 Well, we know the Aum Shinrikyo did in Japan, and yes, they're certainly doing everything they can to acquire the capability. Frankly, there are some very, very simple ways of doing it, and I hesitate to even mention them, quite frankly, because they are in the common in common usage.
 
 [01:09:59] Art Bell:  
-No, no, I don't want this to be a how-to. No, exactly. I want this to be a what if.
+No, no, I don't want this to be a how-to.
+
+[01:10:01] Craig O. Thompson:  
+No, exactly. That's-
+
+[01:10:01] Art Bell:  
+No, I want this to be a what-if show.
 
 [01:10:04] Craig O. Thompson:  
-The point is, are they know how to use these items to manufacture them in let's say even a home,
+The point is, Art, they know how to use these items to manufacture them in let's say even a home,
 
 [01:10:12] Art Bell:  
 Even a home? I know that you don't have a crystal ball. Certainly, there are many people saying that if we respond, which we will do shortly, one way or the other, there will be an attack after our response. Do you imagine there might be one even before that? In other words, are we just counting the hours to when there could be another one?
@@ -1862,7 +1868,13 @@ All right. Well, we covered that earlier, but let's go ahead and answer it again
 Well, real quickly, about every six months, you know. But you should be using your stock regularly, particularly if it's not canned. Certainly, the water should be changed even more often.
 
 [02:40:05] Art Bell:  
-Now, you can buy a long term emergency products. You can buy products that have a shelf life of 15 years.
+Now, you can buy a long term emergency products.
+
+[02:40:09] Craig O. Thompson:  
+Yes, you can.
+
+[02:40:09] Art Bell:  
+You can buy products that have a shelf life of 15 years.
 
 [02:40:11] Craig O. Thompson:  
 Actually, you're absolutely right. They're out there. I do not get into commercially endorsing any of those. There's some wonderful products, and certainly they're available on the internet as well as through other suppliers. The Mormons are very, very good, obviously, at doing this. Is and in fact, one of the wonderful things, and I'm not Mormon, but I can tell you that when there is a disaster, their supplies go out the door to help anybody they can.

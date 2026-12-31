@@ -707,7 +707,13 @@ Yeah, there you go.
 Millions and millions of us who have seen these things now.
 
 [00:32:49] Sean:  
-Yeah. Do you? It certainly helps the credibility when you see it yourself.
+Yeah.
+
+[00:32:50] Art Bell:  
+Do you-
+
+[00:32:50] Sean:  
+It certainly helps the credibility when you see it yourself.
 
 [00:32:52] Art Bell:  
 Oh, it certainly does. Do you have a computer?
@@ -728,7 +734,13 @@ That will amaze you, as I'm sure what you saw will amaze you. Does the young lad
 Oh, Ann.
 
 [00:33:19] Art Bell:  
-Ann. Yeah. Does she? I'm sorry, Ann. Does she want to say anything?
+Ann?
+
+[00:33:20] Sean:  
+Yeah.
+
+[00:33:20] Art Bell:  
+Does she- I'm sorry, Ann. Does she want to say anything?
 
 [00:33:23] Sean:  
 Well, I don't. She. I don't know. She doesn't. I don't know if she really has anything to contribute, but her story is basically the same. I don't know if I can get her over here. Hold on a second.
@@ -785,13 +797,13 @@ Okay.
 So, say it.
 
 [00:35:20] Ann:  
-Don pretty much summed it up. I mean, what he saw is exactly what I saw, and our stories are very similar. And I mean, like you said, it came from the southeast and was almost directly above us. It appeared and made a V and went back to the north, northern east, and we saw it emit a little ball or the same color of light from it, and then it disappeared.
+Sean pretty much summed it up. I mean, what he saw is exactly what I saw, and our stories are very similar. And I mean, like you said, it came from the southeast and was almost directly above us. It appeared and made a V and went back to the north, northern east, and we saw it emit a little ball or the same color of light from it, and then it disappeared.
 
 [00:35:45] Art Bell:  
 What do you think you saw, Ann?
 
 [00:35:48] Ann:  
-I don't know. I mean, I have no idea. I mean, like Don, I.
+I don't know. I mean, I have no idea. I mean, like Sean, I-
 
 [00:35:53] Art Bell:  
 Did the incident bother you?
@@ -863,7 +875,7 @@ Well, I hate to say this, but most newsrooms, radio, even television, walk over 
 Yeah, I know it, and we're trying to break them of that habit. There's fascinating stuff that I think is going on right over our heads, and I hope this will help awaken them to the fact that if they just scratch the surface on some of these occasions, they're going to find a very, very interesting story.
 
 [00:37:54] Art Bell:  
-Well, we'll try and make a mitch. All right, the National UFO Reporting Center does not operate on swamp gas; it operates on donations, and they can be sent if you're so kind to P.O. Box 45623. Make it out to the National UFO Reporting Center. Every dollar counts. P.O. Box 45623, University Station, Seattle, Washington, 98145. That's 98145. National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington, 98145. And if you've got something going on right now, they have the magic hotline at area code 206-722-3000. That's only if it's going on right now. 206-722-3000. Peter, thank you. What a wonderful report. That's going to keep the web page busy all night long.
+Well, we'll try and make 'em itch. All right, the National UFO Reporting Center does not operate on swamp gas; it operates on donations, and they can be sent if you're so kind to P.O. Box 45623. Make it out to the National UFO Reporting Center. Every dollar counts. P.O. Box 45623, University Station, Seattle, Washington, 98145. That's 98145. National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington, 98145. And if you've got something going on right now, they have the magic hotline at area code 206-722-3000. That's only if it's going on right now. 206-722-3000. Peter, thank you. What a wonderful report. That's going to keep the web page busy all night long.
 
 [00:38:55] Peter Davenport:  
 I hope so. And thank you, Art. It's been a pleasure to be here tonight.
@@ -1046,7 +1058,19 @@ I agree.
 To because without understanding our planet and the best view of the planets from the outside, without understanding which way it's going, and then without being able to interfere with it, to modify it, to do this terraforming, to actually do engineering on the planet.
 
 [00:55:08] Art Bell:  
-James, hold time a moment. We're going to break here, and we'll be right back.
+James, hold tight a moment.
+
+[00:55:09] James Oberg:  
+Yeah.
+
+[00:55:09] Art Bell:  
+We're going to break here.
+
+[00:55:10] James Oberg:  
+We're in trouble.
+
+[00:55:11] Art Bell:  
+And we'll be right back.
 
 [00:57:45] Art Bell:  
 What an honor! A 22-year veteran of Mission Control, NASA's Mission Control. A couple of years ago, I had a couple of very nice gentlemen on who were NASA public relations people, and that was cool. But this is cooler. He's James Oberg, and he's here to talk about our space program, past, present, and I guess future, whatever future it has, and hopefully a good one. And he'll talk about some of the missions that we have all watched very carefully, because some pretty strange stuff has been going on. That's what's happening tonight. Stay right where you are. James, the thing that brought you to my attention was you write for United Press International, and you wrote a story here just, what, a couple of weeks ago, I guess.
@@ -1085,10 +1109,10 @@ I've heard the phrase about killing the messenger too.
 And that's what happened. That's one of the other reasons people have been leaving, and are the reason that I had been leaving several years ago is that there wasn't a vigorous treatment of contrary opinions. There was, I thought, a movement toward a groupthink of happy talk, where people would have to be enthusiastic and all wish very strongly together, and if necessary, paper over unpleasant realities. And I had information I had suggested this had happened with the Mars probe. Now there's more information that's come out. I think we have a better understanding of what happened there. And I'm ready to modify some of the things that I had reported at his hearing. But it's still a very damning result, is that the information that should have gotten to the management didn't. People who were on these review panels and who have talked to me said that they personally thought there was a zero chance of it working after they discovered some of these design flaws. But that just to keep their managers happy, they said they agreed to say it was a 50% chance of working. They agreed basically to tell the managers that there was a higher chance of working than they believed. And so by the time it got to the top, I think that the NASA folks did think it was going to work, and they were deluded. And I think that's far worse. Lying to the public is one thing. What's the phrase about from Lawrence of Arabia that for that a person is simply a liar who lies to other people is has hidden away the truth, but a person who lies to himself has forgotten where he put it.
 
 [01:03:20] Art Bell:  
-Well, what allowed a culture of that kind to develop in such what had been such an open?
+Well, what allowed a culture of that kind to develop in such- what had been such an open agen-
 
 [01:03:27] James Oberg:  
-Oh, Art, this is a serious problem. It's one that still has to be worked out because we're hearing testimony before Congress by top officials at NASA that maybe they pushed too hard and maybe they just force people they push too hard from the top. I don't. That doesn't. That tells me they still don't get it because management is supposed to push hard. You know that, and they always demand things you don't think you can do.
+Oh, that's- Art, this is a serious problem. It's one that still has to be worked out because we're hearing testimony before Congress by top officials at NASA that maybe they pushed too hard and maybe they just force people they push too hard from the top. I don't. That doesn't. That tells me they still don't get it because management is supposed to push hard. You know that, and they always demand things you don't think you can do.
 
 [01:03:52] Art Bell:  
 Sure.
@@ -1280,13 +1304,13 @@ Plausible deniability.
 Yeah.
 
 [01:27:46] Caller 1 (Philip):  
-Some systems, you know, they use the technique of just planning, pre-planning a PQ die to make up for the errors in the original program.
+Some systems, you know, they use the technique of just planning, pre-planning a P cubed I to make up for the errors in the original program.
 
 [01:27:54] Art Bell:  
-Philip, thank you for joining me. Thank you.
+Philip, thank you for chiming in.
 
 [01:27:57] James Oberg:  
-I hope you can get through my homepage and get in touch if you want.
+Thanks, Phil. Hope you can get through my homepage and get in touch if you want.
 
 [01:28:02] Caller 1 (Philip):  
 Absolutely.
@@ -1691,10 +1715,10 @@ Good morning, Art. This is Bill from West Hartford, Connecticut. I have three im
 Go ahead.
 
 [02:13:21] Caller 3 (Bill):  
-Question number one: East of the face is a crater with a five-sided pyramid on the rim of that crater and a long cliff or wall on the ejecta blanket of that same crater. Question number one: How do you naturally explain these phenomena?
+Question number one: East of the face is a crater with a five-sided pyramid on the rim of that crater and a long cliff or wall on the ejecta blanket of that same crater. Question number one: How do you naturally explain these phenomena? Question num-
 
 [02:13:35] Art Bell:  
-All right, let's stop, James.
+All right, let's stop. James?
 
 [02:13:38] James Oberg:  
 I don't. People look at those. You get people's opinion. I don't have an opinion on that.

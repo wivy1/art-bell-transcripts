@@ -257,10 +257,10 @@ The whole thing crystallizes because in the early days, in fact, when I speak to
 Uh huh.
 
 [00:31:53] Caller 2 (Stephen):  
-And usually their story starts with late at night when I'm sitting at the computer, and
+And usually their story starts with late at night when I'm sitting at the computer, and there they are.
 
-[00:31:58] Art Bell:  
-There they are. Da da.
+[00:31:59] Art Bell:  
+Ta-da.
 
 [00:32:00] Caller 2 (Stephen):  
 And I was just wondering, it reminds me of a timing light on your automobile.
@@ -1385,7 +1385,13 @@ Well, that's a common occurrence. You know, not necessarily for you. You say you
 Really?
 
 [01:46:30] Morgan Spence:  
-Yes, the person will get extremely violent, so violent that they're actually beating the person and hurting them and almost killing them. And then what happens after that is the wife says, "Why are you doing this to me?" And he says, "Well, I'm sorry, I can't help it. I'm not aware I'm doing it. I was asleep." And she doesn't believe him. And then you go back and forth. And then it becomes a question of, well, do we arrest this person because you know he's beating his wife, but then he's sleeping. And it is a very real occurrence. Now, extreme cases like that aren't as common, but they do happen. And it is a sleep disorder. And when you have such a strange sleep habit that is sort of necessitated by your line of work-
+Yes, the person will get extremely violent, so violent that they're actually beating the person and hurting them and almost killing them. And then what happens after that is-
+
+[01:46:42] Art Bell:  
+Yikes.
+
+[01:46:43] Morgan Spence:  
+The wife says, "Why are you doing this to me?" And he says, "Well, I'm sorry, I can't help it. I'm not aware I'm doing it. I was asleep." And she doesn't believe him. And then you go back and forth. And then it becomes a question of, well, do we arrest this person because you know he's beating his wife, but then he's sleeping. And it is a very real occurrence. Now, extreme cases like that aren't as common, but they do happen. And it is a sleep disorder. And when you have such a strange sleep habit that is sort of necessitated by your line of work-
 
 [01:47:17] Art Bell:  
 Yes.
@@ -1673,7 +1679,7 @@ Okay.
 I've experienced these shadows most of my life.
 
 [02:16:11] Art Bell:  
-These.
+These, these what?
 
 [02:16:11] Caller 7 (Kim):  
 And I can remember. I can remember things happening before I saw shadows.
@@ -2174,7 +2180,13 @@ Well, you're blowing me away again. How do you know this to be true?
 Well, I'm out of the military, and I was in the security end before I was forced to retire.
 
 [02:50:36] Art Bell:  
-Okay. And so you had an occasion to watch a lot of those tapes,
+Okay.
+
+[02:50:36] Caller 12 (Don):  
+And, uh-
+
+[02:50:37] Art Bell:  
+So you had an occasion to watch a lot of those tapes.
 
 [02:50:39] Caller 12 (Don):  
 The puzzles, yeah. And I don't know if you've ever spent eight hours at eight hours a night chasing a ghost on alert pad, and all your sensors is telling you it's there, and you can't find it.

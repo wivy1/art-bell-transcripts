@@ -1397,13 +1397,13 @@ Well, it's still a very, very dangerous world. It's more dangerous than it was d
 We do, but they're still digging like crazy, and you've got to wonder, scratch your head about that a little bit. All right, we have also a rash, and I mean a rash, of sightings that began in March, about mid-March. Certainly, the Phoenix sightings were extraordinary. There were no flares, and we seem to be in a period of very, very heightened sightings of all kinds of things crossing our skies that don't make sense. So, as a general question, do you make anything out of that?
 
 [01:33:44] Edward A. Dames:  
-Well, we, the company, still stands by the the our report of the object that broke away from that was affixed to tailbox
+Well, we, the company, still stands by our report of the object that broke away from- that was affixed to-
 
 [01:33:54] Art Bell:  
-Comet,
+Comet Hale-Bopp.
 
-[01:33:56] Edward A. Dames:  
-And we have said that it's either in or out or here. So, but just keep that in mind. It's going to be here if it's not already, and that may be accompanied by something else, observers or whatever.
+[01:33:55] Edward A. Dames:  
+Hale-Bopp comet. And we have said that it's either en route or here. So, but just keep that in mind. It's going to be here if it's not already, and that may be accompanied by something else, observers or whatever.
 
 [01:34:10] Art Bell:  
 All right. In behalf of some people who have ordered your PSI TECH training tapes, I think there was a glitch in the delivery time, and I've had a few messages. So can you update anybody out there on for those who have ordered when they will receive their tapes?
@@ -1736,10 +1736,22 @@ Oh, that's true. And now I know that on that particular night, a very large obje
 Sure. So, to sum up, something very strange is going on at the moment, and it seems to be continuing to do so. And by the way, Bill, I had a whole rash calls. I mean, full half hour before I went on the air tonight, my phones were all lit up. People in the Tucson area reporting tonight seeing objects, lights that they could not identify, moving in ways that lights should not move.
 
 [01:58:29] Bill Hamilton:  
-Well, you know, I had a report that on May 22nd at five o'clock in the morning there was a V-shaped formation of 30 lights seen moving north. Then just received a report earlier tonight that Saturday night there were lights seen in Tucson and jets went up to chase them.
+Well, you know, I had a report that on May 22nd at five o'clock in the morning there was a V-shaped formation of 30 lights seen moving north.
+
+[01:58:40] Art Bell:  
+Huh.
+
+[01:58:41] Bill Hamilton:  
+Then just received a report earlier tonight that Saturday night there were lights seen in Tucson and jets went up to chase them, going west.
 
 [01:58:51] Art Bell:  
-Yeah, that's in your fax. Right. And is that the one where the jets got near and the object went straight up?
+Yeah, that's in your fax.
+
+[01:58:54] Bill Hamilton:  
+Right.
+
+[01:58:55] Art Bell:  
+And is that the one where the jets got near and the object went straight up?
 
 [01:58:59] Bill Hamilton:  
 No, no, that was over here in Phoenix on the 13th. This is more recent.
@@ -2623,7 +2635,13 @@ And I saw Hale-Bopp in the middle of that. That must have been something to beho
 Oh, it's awesome, especially when they're dancing around, you know, in the sky. It's just, it makes you glad to be alive in this time of time, you know.
 
 [02:41:52] Art Bell:  
-I am glad to be alive in this time. Thank you very much for the call. Take care. Take care. And listen, I want to remind everybody that we're going on two cruises, and there are possibilities for you to still come along on both. One in we're going to Alaska, August 23rd. That's Alaska, August 23rd, and then October 1st we're going to Egypt, Israel, the Greek Isles, Rome, we'll just be all over the place. West of the Rockies, you're on the air. Hello,
+I am glad to be alive in this time. Thank you very much for the call.
+
+[02:41:57] Caller 30 (Les):  
+Hey, thanks a lot.
+
+[02:41:58] Art Bell:  
+Take care. And listen, I want to remind everybody that we're going on two cruises, and there are possibilities for you to still come along on both. One in we're going to Alaska, August 23rd. That's Alaska, August 23rd, and then October 1st we're going to Egypt, Israel, the Greek Isles, Rome, we'll just be all over the place. West of the Rockies, you're on the air. Hello,
 
 [02:42:27] Caller 31 (Talking Rock):  
 Art Bell. This is the Talking Rock from Abilmore Heights near San Diego. How you doing?

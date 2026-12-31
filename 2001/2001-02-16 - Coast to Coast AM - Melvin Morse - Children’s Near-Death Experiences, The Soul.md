@@ -812,13 +812,19 @@ Yeah. When you look cross-culturally, let's just take step back from her experie
 Oh yes, and
 
 [00:52:49] Melvin Morse:  
-You know, and we didn't hear any heavens or hells. We heard all kinds of Japanese or religious images and experiences, and I collected.
+You know, and we didn't hear any heavens or hells. We heard all kinds of Japanese religious images and experiences, and I collected 50-
 
 [00:52:58] Art Bell:  
-So okay, but what does that mean? Does that mean that you get what you expect?
+So okay, yeah, but what does that mean? Does that mean that you get what you expect?
 
 [00:53:03] Melvin Morse:  
-Correct. Yeah. Well, let me just finish the thought. You know, we went to. I didn't go to Africa. I collected 50 native African near-death experiences. Yes, they were primarily people walking down paths in the jungle and meeting men dressed in white robes, saying, "What are you doing here?" But you really see this when you look at children, because see, children don't have all these images.
+Correct. Yeah. Well, let me just finish the thought. You know, we went to. I didn't go to Africa. I collected 50 native African near-death experiences.
+
+[00:53:10] Art Bell:  
+Yes.
+
+[00:53:10] Melvin Morse:  
+They were primarily people walking down paths in the jungle and meeting men dressed in white robes, saying, "What are you doing here?" But you really see this when you look at children, because see, children don't have all these images.
 
 [00:53:24] Art Bell:  
 You're right.

@@ -254,7 +254,13 @@ It's an enormous amount of water. I mean, people talk about deforestation, but a
 Yeah, it's remarkable. Well, with all of these scientists telling us all of this really is happening, why aren't - and you're not going to be able to answer this? I'm going to say, why aren't our political leaders listening to the people who know the science? You must wonder about that all the time.
 
 [00:25:06] Noam Mohr:  
-Well, yeah, I can't tell you. I can't. I can't tell you. I can only theorize that main - There's a lot of money putting into disinformation about this, putting funding a few fringe scientists who believe that this is not happening, creating a lot of information for the media that make it seem like this is really a question of debate that people just don't know yet, even though in reality there's a virtual consensus of scientists that agree it's really happening. And if you look where the money is coming from, it's coming from the industries that benefit from this: the auto industries, the oil industries, the coal industries. So, you know, they presumably are having an effect on our politicians, which the scientists are struggling against.
+Well, yeah.
+
+[00:25:07] Art Bell:  
+Yeah, I can tell you do.
+
+[00:25:07] Noam Mohr:  
+And of course I can't, I can't tell you. I can only theorize that main - There's a lot of money putting into disinformation about this, putting funding a few fringe scientists who believe that this is not happening, creating a lot of information for the media that make it seem like this is really a question of debate that people just don't know yet, even though in reality there's a virtual consensus of scientists that agree it's really happening. And if you look where the money is coming from, it's coming from the industries that benefit from this: the auto industries, the oil industries, the coal industries. So, you know, they presumably are having an effect on our politicians, which the scientists are struggling against.
 
 [00:25:52] Art Bell:  
 Well, let's think about that: the automobile industry, agricultural industry, all these different industries, particularly big oil on the one hand, and then you guys, you scientists, on the other hand.
@@ -1094,13 +1100,19 @@ That's right, and people are trying to address those questions, and we should ha
 So you believe there is an alternate way to deal with this nasty spent fuel that has to be, you know.
 
 [01:28:18] Lisa Randall:  
-I mean, one question is to make sure it's spent as possible, to make sure that we really burnt as much of the as possible, so there's as little radiation.
+I mean, one question is to make sure it's as spent as possible, to make sure that we really burnt as much of the as possible, so there's as little radiation.
 
 [01:28:26] Art Bell:  
 So if you were in charge, you would continue nuclear power?
 
 [01:28:30] Lisa Randall:  
-If I was in charge, I would really start a serious research program in various, in just all possible alternative energy sources. You know, people talk about ethanol. People talk about solar power, wind power. I mean, the fact is that just with existing things, we can reduce our carbon dioxide emissions. I see no reason we're not using the ones that exist, and then of course we should be moving forward and trying to find better ones.
+If I was in charge, I would really start a serious research program in various, in just all possible alternative energy sources. You know, people talk about ethanol.
+
+[01:28:40] Art Bell:  
+Kind of a Manha-
+
+[01:28:41] Lisa Randall:  
+People talk about solar power, wind power. I mean, the fact is that just with existing things, we can reduce our carbon dioxide emissions. I see no reason we're not using the ones that exist, and then of course we should be moving forward and trying to find better ones.
 
 [01:28:56] Art Bell:  
 Well, you know, as much as we might criticize a president, I'm not sure that right now the president has a great deal of choice in what he actually does.
@@ -1646,7 +1658,13 @@ And it's not what I do. So I haven't been working on that. But I am paying atten
 No, but I mean clearly. For example, you could, or somebody of your caliber could find a way to begin to harness or tap this dark energy you were talking about, and that would change.
 
 [02:05:50] Lisa Randall:  
-The dark energy isn't going to help us very much. If you think of it in terms of temperature, it's really low. It's not enough energy that's surrounding us in the immediate vicinity to really do anything, so these sources of energy aren't going to be the ones that do it. It's really things that we know about. It's not a magic formula. There really are sources of energy that are around us, and hopefully we can harness them.
+The dark energy isn't going to help us very much. If you think of it in terms of temperature, it's really low. It's not enough energy that's surrounding us in the immediate vicinity to really do anything, so these sources of energy aren't going to be the ones that do it. It's really things that we know about. It's not a magic formula.
+
+[02:06:08] Art Bell:  
+Okay.
+
+[02:06:08] Lisa Randall:  
+There really are sources of energy that are around us, and hopefully we can harness them.
 
 [02:06:12] Art Bell:  
 Okay, west of the Rockies, you're on the air with Professor Randall. Good morning.
@@ -2090,19 +2108,13 @@ This is Charles in Ormond Beach. Now, I've tried to reach the doctor,
 Charles in Ormond Beach.
 
 [02:25:04] Caller 13 (Charles):  
-I tried to reach the doctor by mail one time, and I hope this doesn't sound too presumptuous, but this is an important call, and the reason I'm going to have to defend my credibility first to tell you that I have submitted to the Department of Energy, nationwide and locally in Florida, to Jeb Bush's office, the Director of Energy, the solution, my discovery for the solution of the energy needs for the world.
-
-[02:25:29] Art Bell:  
-Okay.
-
-[02:25:30] Caller 13 (Charles):  
-Now let me go on.
+I tried to reach the doctor by mail one time, and I hope this doesn't sound too presumptuous, but this is an important call, and the reason I'm going to have to defend my credibility first to tell you that I have submitted to the Department of Energy, nationwide and locally in Florida, to Jeb Bush's office, the Director of Energy, the solution, my discovery for the solution of the energy needs for the world. Okay? Now let me go on, tell you-
 
 [02:25:31] Art Bell:  
-All right, you only have a very few seconds on the air, sir.
+Uh-huh. All right, you only have a very few seconds on the air, sir, so-
 
 [02:25:33] Caller 13 (Charles):  
-Sir, good. I just have two questions. I have had a long time interest in the universe, and as the doctor goes on and continues the information, I see she has unanswered questions. I hope it doesn't sound too presumptuous of me, but I would love to leave my address and please send me any questions you have because I do have answers for these questions.
+Ah, good. I just have two questions. I have had a long time interest in the universe, and as the doctor goes on and continues the information, I see she has unanswered questions. I hope it doesn't sound too presumptuous of me, but I would love to leave my address and please send me any questions you have because I do have answers for these questions.
 
 [02:25:54] Art Bell:  
 All right. Well, on that note, what we'll do is allow him - allow you, doctor. Is there a website? If people do have questions for you, is there some way that they can reach you, doctor?

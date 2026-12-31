@@ -89,7 +89,7 @@ Well, we'll have to. We will be challenged to. You know, I often think there are
 I'm a subscriber, John, to this population business in the United States, we have lots of, lots of, lots of America, but we have built in cities. We have concentrated in cities so as be able to provide, you know, services. And already in the cities, it's very clear, John, that we are eating ourselves alive. You know, drive-by shootings, robberies where people used to take money back out of the door, now just shoot the guy for the fun of it. Socially, we appear to be in a sort of state of degeneration, of de-evolution almost.
 
 [00:12:41] John Hogue:  
-Well, it is a the native people to of the world have a pretty clear insight into this in their prophecies. Many Native Americans and Aboriginal peoples of other cultures have told me that they foresee an energy gain in the world, psychic energy, for about 35% for the next 30 years, and that it peaks probably around 2012, around the time of the Mayan calendar reaching the end of its cycle. And what it simply means is that people will have more energy to play with than they've had before, and the choice will be for each individual to use that energy for inner transformation or to hold on to the past. Be either be 35% more in anger and rage, or 35% more repressed, or use that energy to be 35% more aware of themselves and how they relate to their world. So, something that Alvin and Heidi Toffler was talking about in one of their recent books may very well happen. That we had generation gaps begin in the 1960s, but by the 2020s, we may have a humanity gap between human beings that wish to hold on in a position opposed to those human beings who want to create a new humanity and will create it and separate from the other humanity that wishes to hold on unto death, to what they know.
+Well, it is a- The native peoples of the world have a pretty clear insight into this in their prophecies. Many Native Americans and Aboriginal peoples of other cultures have told me that they foresee an energy gain in the world, psychic energy, for about 35% for the next 30 years, and that it peaks probably around 2012, around the time of the Mayan calendar reaching the end of its cycle. And what it simply means is that people will have more energy to play with than they've had before, and the choice will be for each individual to use that energy for inner transformation or to hold on to the past. Be either be 35% more in anger and rage, or 35% more repressed, or use that energy to be 35% more aware of themselves and how they relate to their world. So, something that Alvin and Heidi Toffler was talking about in one of their recent books may very well happen. That we had generation gaps begin in the 1960s, but by the 2020s, we may have a humanity gap between human beings that wish to hold on in a position opposed to those human beings who want to create a new humanity and will create it and separate from the other humanity that wishes to hold on unto death, to what they know.
 
 [00:14:16] Art Bell:  
 One world where there's almost a Mad Max scenario going on, and the other a fenced off, protective, high tech type world.
@@ -272,10 +272,10 @@ What? How? How far would I have to have my head in the sand for 1997? My way of 
 In the Jewish calendar, it is the millennium. It is in the solar calendar a few years off from the millennium. It is a time where I think we will see even more dramatic weather changes. I would not at all be surprised if the mainstream news even gets more daring about accepting the fact that we have a global warming condition coming. At the same time, it is a time which will probably see a push and a pull of people who wish to stay righteously involved with what they believe from the past is true, and at the same time reacting to that or responding to that. More and more people are going to want to shake that off.
 
 [00:38:33] Art Bell:  
-All right. Well, a lot of people in your area, there in Seattle, say global warming.
+All right. Well, a lot of people in your area, there in Seattle, say, "Global warming? Ha ha ha ha! Who are you kidding? It's getting cold."
 
-[00:38:38] John Hogue:  
-Ha ha ha ha! Who are you kidding? It's getting cold. Well, in fact, this is a symptom of global warming.
+[00:38:41] John Hogue:  
+Well, this- Well, in fact, this is a symptom of global warming.
 
 [00:38:45] Art Bell:  
 Yes.
@@ -581,10 +581,13 @@ You know, Adolf Hitler was actually quite a good prophet, even though he was qui
 All right, well, there will be chaos if I don't go back to the phone. So, first-time caller line, you're on the air with John Hogue. Good evening.
 
 [01:03:49] Caller 4:  
-Yes,
+Yes. Hey, John?
+
+[01:03:51] John Hogue:  
+Go ahead.
 
 [01:03:52] Art Bell:  
-Speak up so you're not too loud here. Where are you?
+Yes, speak up, sir. You're not too loud here. Where are you?
 
 [01:03:54] Caller 4:  
 Out here in Antioch, California.
@@ -599,7 +602,10 @@ Hey, I got a question for you. Hey, what would you call Nostradamus, a modern No
 All right. Well, maybe we ought to ask: Is there a modern day equivalent of Nostradamus on Earth and alive now?
 
 [01:04:14] John Hogue:  
-No, not to my knowledge. And also, there are a lot of candidates that I'm looking at. But I usually, with every candidate, say, all right, everybody can claim to be a prophet. Give me six months of predictions, and if you're 75% accurate or over, then will investigate you further. So it takes a little time. I would say the last person that would match that would be Edgar Cayce. And I would say a little more recently, the mystic Osho was quite accurate in his predictions. I mean, he predicted AIDS five, six years before it happened. Many of the things that are happening. A lot of the mystics of the 20th century, like Gurdjieff and Adi Da Santoshi, who used to be known as Free John, actually are quite good prophets. Art.
+No, not to my knowledge. And also, there are a lot of candidates that I'm looking at. But I usually, with every candidate, say, all right, everybody can claim to be a prophet. Give me six months of predictions, and if you're 75% accurate or over, then will investigate you further. So it takes a little time. I would say the last person that would match that would be Edgar Cayce. And I would say a little more recently, the mystic Osho was quite accurate in his predictions. I mean, he predicted AIDS five, six years before it happened. Many of the things that are happening. A lot of the mystics of the 20th century, like Gurdjieff and Adi Da Santoshi, who used to be known as Free John, actually are quite good prophets.
+
+[01:05:00] Caller 4:  
+Art?
 
 [01:05:01] Art Bell:  
 Yes, sir.
@@ -935,10 +941,19 @@ Yes, Nostradamus predicts that in 1999, in the seventh month,
 Yes,
 
 [01:24:52] Caller 13:  
-The Great King of the what is he called? Angoumois. The Mongol, yes, from the skies and Mars shall reign at will. Is this an invasion?
+The Great King of the- what was he called? Angoumois? Or Angoumois, some-
+
+[01:24:56] John Hogue:  
+The Mongol, yes.
+
+[01:24:57] Caller 13:  
+From the skies and Mars shall reign at will. Is this an invasion?
 
 [01:25:01] John Hogue:  
-No. The correct translation is in 1999, seven months, the Great King of Terror will descend from skies and resurrect the Great Mongol, or another way of saying it, the Great Genghis Khan. Before and after Mars rules happily. Mars here is used as an astrological metaphor. He often Nostradamus uses that, and before and after means can mean several things. It's a bit cryptic. Mars has two aspects in predictive astrology. One is war, the other is initiating new adventures. Is the Magus the high priest of transformation? So, it's almost like he's leaving us the either or. Which one do we want to choose? I mean, a lot of people think that the war of the Antichrist that Nostradamus talks about, including I believed it, began in 1973 and would end in 1999. It may very well be that July 1999 is the beginning of the war of the third Antichrist, and it doesn't end until 2026. Ah,
+No. The correct translation is in 1999, seven months, the Great King of Terror will descend from skies and resurrect the Great Mongol, or another way of saying it, the Great Genghis Khan. Before and after Mars rules happily. Mars here is used as an astrological metaphor. He often Nostradamus uses that, and before and after means can mean several things. It's a bit cryptic. Mars has two aspects in predictive astrology. One is war, the other is initiating new adventures. Is the Magus the high priest of transformation? So, it's almost like he's leaving us the either or. Which one do we want to choose? I mean, a lot of people think that the war of the Antichrist that Nostradamus talks about, including I believed it, began in 1973 and would end in 1999. It may very well be that July 1999 is the beginning of the war of the third Antichrist, and it doesn't end until 2026.
+
+[01:26:07] Art Bell:  
+Uh-huh.
 
 [01:26:08] Caller 13:  
 John. After wormwood in the Bible, it talks of locusts with things in their tails coming and pestering man for 42 months. I was wondering if this went along with that prophecy.

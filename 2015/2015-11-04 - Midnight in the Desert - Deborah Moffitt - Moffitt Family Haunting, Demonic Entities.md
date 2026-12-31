@@ -201,7 +201,7 @@ I don't know is a good answer.
 Yeah,
 
 [00:23:20] Art Bell:  
-I don't know-
+I don't know is-
 
 [00:23:21] Deborah Moffitt:  
 You know what? There's so many things about this to this day that I still don't know.
@@ -918,7 +918,7 @@ So we left both houses empty. We found a new place to live. We were it was like 
 All right.
 
 [00:51:11] Deborah Moffitt:  
-And so we were moving very slowly. We you know they put the property on the market and we were moving our possessions very slowly up into the new house. The very last day we were there at the house, my mother-in-law and I were alone. And for us, this is when it really became hostile towards us. Everyone was gone. My mother-in-law and I were in the back bedroom. We were getting the last of her things, and there was one box. And all of a sudden, from the kitchen, we hear like almost like an explosion. We run to the kitchen, and the entity or whatever what happened, all the cupboards had been just ripped off the walls,
+And so we were moving very slowly. We you know they put the property on the market and we were moving our possessions very slowly up into the new house. The very last day we were there at the house, my mother-in-law and I were alone. And for us, this is when it really became hostile towards us. Everyone was gone. My mother-in-law and I were in the back bedroom. We were getting the last of her things, and there was one box. And all of a sudden, from the kitchen, we hear like almost like an explosion. We run to the kitchen, and the entity or whatever what happened, all the cupboards had been just ripped off the walls. Just ripped.
 
 [00:51:48] Art Bell:  
 Off the walls?
@@ -1047,10 +1047,22 @@ All right. I don't mean to be insensitive, but I've got to ask this. You remembe
 Yes,
 
 [00:59:10] Art Bell:  
-Other than being scared, I get that, and who wouldn't be?
+Other than being scared, I get that,
+
+[00:59:11] Deborah Moffitt:  
+Yeah.
+
+[00:59:12] Art Bell:  
+And who wouldn't be?
 
 [00:59:13] Deborah Moffitt:  
-My mother-in-law was an old world Italian lady, as smart as they come, and she was just frightened, but she was sane.
+My mother-in-law was an old world Italian lady, as smart as they come.
+
+[00:59:17] Art Bell:  
+Okay.
+
+[00:59:18] Deborah Moffitt:  
+And she was just frightened, but she was sane.
 
 [00:59:21] Art Bell:  
 Okay,
@@ -2264,10 +2276,16 @@ Hi. This is Joseph. This is a first-time caller. How you doing, Art?
 Very well, Joseph. Thank you for calling. Great to have you.
 
 [02:02:41] Caller 8 (Joseph):  
-Well, yeah, it's great to be on the show, man. I really like it. I was going to ask Debbie though. Did you ever have anybody like a ceremonial magician? Anybody that did things like that that drew pentagrams or anything?
+Well, yeah, it's great to be on the show, man. I really like it. I was going to ask Debbie though. Did you ever have anybody like a ceremonial magician? Anybody that did things like that that drew
+
+[02:02:53] Deborah Moffitt:  
+Yes, we did.
+
+[02:02:53] Caller 8 (Joseph):  
+Pentagrams or anything?
 
 [02:02:55] Deborah Moffitt:  
-Yes, we did. Yes, we had that. They came.
+Yes, we had that. They came.
 
 [02:02:55] Caller 8 (Joseph):  
 Did that work at all?

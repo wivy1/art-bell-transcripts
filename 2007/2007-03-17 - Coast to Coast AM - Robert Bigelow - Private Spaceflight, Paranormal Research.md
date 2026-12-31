@@ -27,8 +27,8 @@ Great to have you. Hey, have you had a chance to go to the website?
 [00:11:19] Robert Bigelow:  
 You know, I'm sitting in a room that's not where my computer is. It's in a different area, and but I generally remember the photos that you took, the positions that you were in, and so I kind of I can remember them.
 
-[00:11:34] Art Bell:  
-They're very, very good photographs, Bob, and we'll sort of go through.
+[00:11:33] Art Bell:  
+Okay. They're very, very good photographs, Bob, and we'll sort of go through them. I-
 
 [00:11:38] Robert Bigelow:  
 Incidentally, we figured a way out to kind of expose the G2, the Genesis II spacecraft, and it still comply with the restraints of ITAR. You know.
@@ -550,7 +550,7 @@ Wow.
 And oh, by the way, half of that budget is spent for the shuttle to maintain the shuttle and the ISS. So that's the-
 
 [00:59:12] Art Bell:  
-Hol-
+Holy smokes.
 
 [00:59:13] Robert Bigelow:  
 Yeah, right. And so, so Bush said, "Go forward and cast your bread on the waters and multiply on your own here, because we're not giving you any new money. You're going to go to the moon, based on the cannibalization of the shuttle and ISS programs after 2010. We're going to you're going to shut them down, you're going to phase them out, and those dollars, that half of the annual budget, you're now going to allocate toward the moon."

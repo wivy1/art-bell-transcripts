@@ -928,7 +928,7 @@ Are you aware of Dr. Pitcairn's Guide to Natural Health for Cats and Dogs? It's 
 Yes.
 
 [00:56:15] Caller 3:  
-You are aware of that one, Ann?
+You are aware of that one, then?
 
 [00:56:16] Ann N. Martin:  
 Yes.
@@ -1956,13 +1956,13 @@ Well, you said that you were worried about, like, if your wife was having a baby
 You're damn right. Okay, so you're saying that's taken care of. If that's taken care of, right? What's the problem?
 
 [01:56:20] Caller 16 (Billy):  
-Well, there shouldn't be one. Then according to your objection to the bill because that's been changed, and AMA because of that change is now supporting it. So President Clinton has.
+Well, there shouldn't be one. Then according to your objection to the bill because that's been changed, and AMA because of that change is now supporting it. So President Clinton has the-
 
 [01:56:30] Art Bell:  
-Then I don't see what the problem is. Then.
+Then I don't see what the problem is then.
 
 [01:56:33] Caller 16 (Billy):  
-And anyway, everybody look forward to the new Mercedes Benz being produced here in Alabama.
+Yeah. And anyway, everybody look forward to the new Mercedes Benz being produced here in Alabama.
 
 [01:56:37] Art Bell:  
 All right, sir. Thank you very much for the call. Take care. Ah, yeah, there should not be a problem as long as that is specifically part of the bill. And it may be that the bill is still too wide or has become too narrow. I really don't know. I just know that. I know the way I feel, and I know the way I think most men would feel. And if that's taken care of, then I don't see what the problem is, and I would like somebody to explain it to me why the threatened veto. West of the Rockies. You're on the air. Hi.

@@ -566,7 +566,13 @@ Well, if it's triggered, these people were saying something like a meteor, burni
 Well, listen here, my friend. Yeah, we're monitoring dreams too. Thank you for the hour of cheer.
 
 [00:42:31] Stan Deyo:  
-Hey, what's a good friend for?
+Hey.
+
+[00:42:31] Art Bell:  
+And-
+
+[00:42:32] Stan Deyo:  
+What's a good friend for, eh?
 
 [00:42:34] Art Bell:  
 Yeah, that's right. We'll have you on again soon, Stan. Good night.
@@ -1538,7 +1544,13 @@ Art?
 Yes.
 
 [02:21:34] Caller 2:  
-Hi. Hi. Glad to have you on. Although George, I've had a chance to talk with George about a week ago regarding Hans Bethe's Nobel Prize lecture in physics, but for Dr. Steinhardt, before the hour, he mentioned something, and I wrote it down. I believe this is a quoted citation. Universe spreads out, and I think he used the word currently. So, in the current cycle, I think the quote is-is this correct, Professor Steinhardt-that the universe spreads out? And is this correct?
+Hi.
+
+[02:21:34] Art Bell:  
+Hi.
+
+[02:21:35] Caller 2:  
+Glad to have you on. Although George, I've had a chance to talk with George about a week ago regarding Hans Bethe's Nobel Prize lecture in physics, but for Dr. Steinhardt, before the hour, he mentioned something, and I wrote it down. I believe this is a quoted citation. Universe spreads out, and I think he used the word currently. So, in the current cycle, I think the quote is-is this correct, Professor Steinhardt-that the universe spreads out? And is this correct?
 
 [02:22:05] Paul J. Steinhardt:  
 So far, yes.

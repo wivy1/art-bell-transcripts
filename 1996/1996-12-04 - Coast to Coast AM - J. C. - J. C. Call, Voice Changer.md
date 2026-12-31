@@ -17,7 +17,7 @@ You have gone over the line. I am
 Way over.
 
 [00:00:08] Caller 1 (J. C.):  
-disgusted with the idea this woman is fornicating with with with who is the devil? It's not. If if if if it's anything, it's a demon coming to her in the middle of the night
+disgusted with- to hear this woman is fornicating with with with who is the devil? It's not. If if if if it's anything, it's a demon coming to her in the middle of the night trying to [unclear] her.
 
 [00:00:19] Art Bell:  
 But it's what she wants. It's what- it's what she wants.

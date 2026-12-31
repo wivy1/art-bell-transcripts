@@ -116,7 +116,7 @@ Really?
 Yeah, I think it's important for people to understand the overall energetic dynamics of what actually triggers magnetic pole reversals, and why this solar activity is happening in the first place.
 
 [00:10:38] Art Bell:  
-Do you generally agree with that statement or disagree? The one-
+Do you generally agree with that statement or disagree? The one I made.
 
 [00:10:41] David Wilcock:  
 I agree with the fact that it is certainly within the realm of possibility, given the higher frequency with which Earth's ionosphere is vibrating, given the appallingly low frequency of gravity in terms of a rating scale of 1 to 10, the strength of gravity is very weak. When we have the combination of high oscillating vibrations, and not to mention that the magnetic poles are moving through what are known as magnetic pole shift corridors, which are historically documented areas where the pole has moved in the past when we've had a magnetic pole shift. So there's no doubt in my mind that there will be a magnetic pole shift. Now whether we're going to have an Earth crustal displacement as per the theories of Charles Hapgood, which were endorsed by Albert Einstein, incidentally, that remains to be seen. I'm not necessarily going to commit to that, but I will definitely say that all of the evidence says that we are going to have a magnetic pole shift.
@@ -3146,7 +3146,13 @@ Let me say why I'm upset about it.
 Why?
 
 [02:39:47] Caller 8:  
-Is I, for the last, oh God, documented 12 years, I have been working with the local city here in Alameda.
+Is I, for the last, oh God, documented 12 years-
+
+[02:39:51] Art Bell:  
+Yes.
+
+[02:39:51] Caller 8:  
+I have been working with the local city here in Alameda.
 
 [02:39:54] Art Bell:  
 Yes.
@@ -3950,7 +3956,13 @@ Anyway, I don't. I've got a couple things I wanted to say. I don't know anything
 Of course.
 
 [03:15:45] Caller 17 (Anthony):  
-I was thinking like the next generation of CC Radio or something.
+I was thinking-
+
+[03:15:46] Art Bell:  
+Yes, and- yes, and-
+
+[03:15:46] Caller 17 (Anthony):  
+Like the next generation of CC Radio or something.
 
 [03:15:48] Art Bell:  
 Well, look, there are shortwave radios you can just plain go out and buy, but for example, in Popular Communications, I really like this magazine. They have projects to build receivers, ground up, to actually build it yourself with your own two little hands.

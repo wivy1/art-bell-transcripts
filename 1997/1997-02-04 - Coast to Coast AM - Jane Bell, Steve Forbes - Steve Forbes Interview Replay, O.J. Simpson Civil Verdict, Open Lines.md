@@ -1232,7 +1232,7 @@ I think he did.
 Oh, absolutely great.
 
 [01:12:42] Art Bell:  
-What about today's civilian?
+What about today's civilian verdict?
 
 [01:12:44] Jane Bell:  
 I was thrilled.
@@ -1463,7 +1463,7 @@ Not cool.
 Okay, but you know, I was just wondering, you know, with free speech and all, it'd be kind of nice to hear what-
 
 [01:17:38] Art Bell:  
-Well, there's free speech, and then there's real trouble, and you can't. It's not like you can't advocate murder, sir, on the air.
+Well, there's free speech, and then there's real trouble, and you can't- It's not like- You can't advocate murder, sir, on the air.
 
 [01:17:46] Caller 19 (Dave):  
 Okay, well, good enough. I appreciate that.
@@ -1705,7 +1705,7 @@ Thank you.
 Thank you, David.
 
 [01:24:00] Caller 23 (David):  
-I'd like to share one more thing about the O.J. trial if I may have been wanting to get off my chest for a while.
+I'd like to share one more thing about the O.J. trial, if I may, I've been wanting to get off my chest for a while.
 
 [01:24:05] Art Bell:  
 All right.
@@ -2940,10 +2940,10 @@ Okay, I'm stopped right here.
 Okay, that's better.
 
 [02:01:49] Caller 44:  
-Okay, I just wanted to.
+Hello? Okay, I just wanted to- A little bit. Excuse me.
 
 [02:01:51] Art Bell:  
-No, no, no, no, no. Not gonna, not gonna watch, sir. Sorry, you'll have to find a better cell. That one wasn't cutting the mustard. West of the Rockies, you're on the air. Hello.
+No, no, no, no, no. Not gonna, not gonna wash, sir. Sorry, you'll have to find a better cell. That one wasn't cutting the mustard. West of the Rockies, you're on the air. Hello.
 
 [02:02:03] Caller 45 (Todd):  
 Hi there. This is Todd, Vancouver, Washington.

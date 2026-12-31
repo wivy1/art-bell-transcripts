@@ -58,16 +58,16 @@ They were there. Wait a minute. They were drilling carrots.
 Yeah, well.
 
 [00:13:28] Art Bell:  
-You mean
+You mean fi-
 
 [00:13:28] Caller 1 (Christian):  
-Sorry, I'm French Canadian, so.
+I'm sorry, I'm French Canadian, so-
 
 [00:13:31] Art Bell:  
-Well,
+Wh- okay.
 
 [00:13:31] Caller 1 (Christian):  
-Okay. When they mine, sometimes they'll take a carrot out. That's how they call it.
+You know, when they mine, sometimes they'll take a carrot out. That's how they call it.
 
 [00:13:35] Art Bell:  
 Oh, okay. A sample, a core sample.
@@ -190,7 +190,7 @@ No, that's when it's up in the kidney. Apparently, this is stuck in the tube, al
 Yank it,
 
 [00:22:14] Stan Deyo:  
-check it out.
+jerk it out.
 
 [00:22:16] Art Bell:  
 Are you awake while they do that?
@@ -1523,7 +1523,13 @@ And I just wanted to say that I kind of agree with what Rocky said earlier to an
 Right. Let me ask you this: since you've been flying for that long, is there any way that you would suggest to us that, over the years that you've been watching contrails and no doubt producing them,
 
 [02:18:19] Caller 8:  
-and really close too? I mean, we're sometimes we pass 2,000 feet underneath another contrail. Sometimes we actually fly through them, and I mean we get so close that as the wings make vortices or horizontal tornadoes, and it just takes that contrail and whips into a tornado, and it's very, very interesting to look at.
+and really close too? I mean, we're sometimes we pass 2,000 feet underneath another contrail.
+
+[02:18:25] Art Bell:  
+Mm-hmm.
+
+[02:18:25] Caller 8:  
+Sometimes we actually fly through them, and I mean we get so close that as the wings make vortices or horizontal tornadoes, and it just takes that contrail and whips into a tornado, and it's very, very interesting to look at.
 
 [02:18:40] Art Bell:  
 Have you noticed any difference at all in the nature of contrails in the years that you've been flying?
@@ -1655,7 +1661,7 @@ East of the Rockies, call toll-free 1-800-825-5033.
 David, we don't take last-
 
 [02:30:16] Caller 10 (David):  
-Okay, I'm sorry. Did you blink that?
+Okay, I'm sorry. Did you bleep that?
 
 [02:30:17] Art Bell:  
 Yes, I did.
@@ -2134,8 +2140,8 @@ Good morning.
 [03:12:33] Caller 16:  
 Got a question to William about pulsing sounds. I live here in Ewa Beach, Hawaii, we're between Iroquois Point and Barbers Point, both naval bases. Just a weird thing, three, four years ago, not this late at night, but a little earlier. But the point was, I heard this like pulsing sound, like a sound. As it higher it got, the more high-pitched the sound got. It sounds nothing like an airplane, jet or propeller, nothing like a helicopter. But it was pretty weird to hear that kind of a sound at night. I couldn't see anything, so I couldn't see if it was an object or plane or whatever. But that, and also wanted to send my condolences from Hawaii to the family in Texas, from the Mark Tuinei football player.
 
-[03:13:31] Art Bell:  
-First-time caller is area code 775-727-1222.
+[03:13:32] Unknown Speaker 1:  
+First-time callers, area code 775-727-1222.
 
 [03:13:37] Caller 16:  
 In Hawaii are concerned and praying for them.

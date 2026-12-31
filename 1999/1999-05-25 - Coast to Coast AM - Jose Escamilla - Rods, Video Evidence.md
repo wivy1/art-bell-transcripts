@@ -78,11 +78,14 @@ You see them in your peripheral vision, don't you?
 [00:07:08] Jose Escamilla:  
 Right in your eye peripheral, or if you've ever seen something that passed in front of your face so fast, and you automatically think it was an insect or a bird, but then when you look in the direction that it traveled, and there's nothing there,
 
-[00:07:20] Jose Escamilla:  
-Or you dismiss it as an artifact of your own eye.
+[00:07:20] Art Bell:  
+Or you dismiss it -
 
-[00:07:23] Art Bell:  
-In other words, we all have seen little weird things that our eyes seem to see, floating things.
+[00:07:20] Jose Escamilla:  
+That was probably a rod.
+
+[00:07:21] Art Bell:  
+Or you dismiss it as an artifact of your own eye. In other words, we all have seen little weird things that our eyes seem to see, floating things.
 
 [00:07:30] Jose Escamilla:  
 Exactly.
@@ -1080,8 +1083,14 @@ Okay, Skyfish. That's S K Y F I S H at `pacbell.net`. P A C B E L L dot net.
 [01:06:57] Art Bell:  
 All right, that's Skyfish at `pacbell.net`, right?
 
-[01:06:59] Jose Escamilla:  
-Right. Maybe we can always tune into the Roswell Rods website and click on there.
+[01:07:03] Jose Escamilla:  
+Right. And you can al-
+
+[01:07:04] Art Bell:  
+Maybe, maybe we -
+
+[01:07:04] Jose Escamilla:  
+You can always tune into the Roswell Rods website and click on there.
 
 [01:07:08] Art Bell:  
 Yeah, I think anybody, even a scientist, a biologist, who would see this video would have to be intrigued enough to pursue this diligently with funding, with a real study to help you out to move to the next level because to expose an entire species of life that is coexisting with us on the planet is a completely non-trivial story. I mean, this is a really, really big story.
@@ -1288,7 +1297,13 @@ All right, all right. Are these things solitary creatures for the most part, or 
 Okay, the only time I've ever heard of them being predatory at all is from a gentleman out of Ohio, and I'm waiting on his footage. Also, he claims to have a shot of two birds that are flying, and they do have a predatory or protective nature.
 
 [01:21:28] Art Bell:  
-All right, the swallow. All right, wildcard line. You're on the air with Jose Escamilla and Art Bell. Hi.
+All right.
+
+[01:21:28] Jose Escamilla:  
+The swallow.
+
+[01:21:29] Art Bell:  
+All right, wildcard line. You're on the air with Jose Escamilla and Art Bell. Hi.
 
 [01:21:32] Caller 6 (Eric):  
 Hi. This is Eric. I'm calling from Eau Claire, Wisconsin.
@@ -1408,7 +1423,13 @@ We get evidence.
 West of the Rockies. You're on the air with Jose Escamilla and Art Bell. Good morning.
 
 [01:25:46] Caller 8 (Robert):  
-Good morning. This is Robert from Los Angeles. Hello, Jose.
+Good morning. This is Robert from Los Angeles.
+
+[01:25:48] Art Bell:  
+How you -
+
+[01:25:48] Caller 8 (Robert):  
+Hello, Jose.
 
 [01:25:49] Jose Escamilla:  
 Hey, how you doing?
@@ -1441,7 +1462,7 @@ I know, but you know, I have to spell it all out because we're looking at all as
 Do you feel - how certain in your mind do you feel that it's a living thing?
 
 [01:27:23] Jose Escamilla:  
-I'm 100,000% on it being a living, breathing -
+I'm 100,000% on it being a living, breathing, three-dimensional thing.
 
 [01:27:28] Art Bell:  
 Well, careful, careful on breathing.
@@ -1594,7 +1615,13 @@ And you know, we have all types of people out there, you know, tuning in. Sperm 
 Yeah, I know. First-time caller line. You're on the air with Jose Escamilla. Hello.
 
 [01:34:18] Caller 10:  
-Hi, Jose. Hello. Jose, you there?
+Hi, Jose. Got a couple of -
+
+[01:34:20] Jose Escamilla:  
+Hello.
+
+[01:34:22] Caller 10:  
+Jose, you there?
 
 [01:34:23] Jose Escamilla:  
 Yes.
@@ -1609,10 +1636,10 @@ Well, we don't. I used to think they went through the earth.
 Okay, it's like you see them hitting the earth.
 
 [01:34:37] Jose Escamilla:  
-It looks like they hit the earth, but maybe they're traveling so fast they just skim the top of the earth and they zip away.
+It looks like they hit the earth, but maybe they're traveling so fast they just skim the top of the earth and they zip away. I mean -
 
-[01:34:45] Caller 10:  
-I mean, it penetrated the fuselage of an airplane.
+[01:34:46] Caller 10:  
+Okay. It penetrated the fuselage of an airplane.
 
 [01:34:50] Jose Escamilla:  
 Well, like I said, the TWA thing kind of scared me. You know, what if they do? But we don't have evidence of that. We don't have an actual shot of one going through a jet or going -

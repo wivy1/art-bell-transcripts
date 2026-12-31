@@ -122,19 +122,22 @@ Well, that may be. I mean, that's as good a guess as any right now until we get.
 Well, I suggest that you try, if it's at all possible, try electron scanning.
 
 [00:18:26] Art Bell:  
-They've already done it,
+They've already done it.
 
 [00:18:28] Caller 2 (Dave):  
-And it didn't come up.
+And it didn't come up-
+
+[00:18:31] Art Bell:  
+No, I-
 
 [00:18:31] Caller 2 (Dave):  
-No, it was different than regular aluminum.
+It was different than regular aluminum?
 
-[00:18:33] Art Bell:  
-No, no.
+[00:18:32] Art Bell:  
+No, no, no.
 
 [00:18:34] Caller 2 (Dave):  
-That's the only thing I can.
+That's the only thing I can think of.
 
 [00:18:35] Art Bell:  
 No, it came up, and I'm not an expert, but it came up nine nine nine nine aluminum, or what they call eleven hundred aluminum, pure aluminum, nothing is you know a thousand or a hundred percent, but it is as close as they can determine.
@@ -430,10 +433,7 @@ So that worries me. I mean, what have I got on my hands here?
 Well, what if it was like metal from another part of the galaxy?
 
 [00:38:50] Art Bell:  
-What if it was?
-
-[00:38:52] Art Bell:  
-What if it was?
+Yeah, what if it was? What if it was?
 
 [00:38:54] Caller 5:  
 Well, with that kind of the difference in weight, you know, you're already testing that it's you know pure aluminum.
@@ -523,22 +523,19 @@ Yeah, I could tell by the sound of your voice.
 Yeah, I mean, people think it's great to get this kind of thing, and it is at first, but it's becoming a serious burden.
 
 [00:58:40] Caller 6 (Charles):  
-Yeah, you got to be careful what you wish for.
-
-[00:58:43] Art Bell:  
-That's right.
+Yeah, you got to be careful what you wish for. You might get it.
 
 [00:58:44] Art Bell:  
-That's exactly right.
+That's right. That's exactly right.
 
 [00:58:48] Caller 6 (Charles):  
-Yeah, yeah,
+Yeah.
 
 [00:58:49] Art Bell:  
-I'm sure that's what a lot of the Palestinians are probably thinking this morning. You know, they wanted to ruin the peace process. Well, now they've got their wish.
+Yeah, I'm sure that's what a lot of the Palestinians are probably thinking this morning. You know, they wanted to ruin the peace process. Well, now they've got their wish.
 
 [00:58:59] Caller 6 (Charles):  
-Yeah. Okay. One, one more thing about that Freemen thing. I don't see how they can call themselves Freeman now that they're, that they're both.
+Yeah. Okay. One, one more thing about that Freemen thing. I don't see how they can call themselves Freemen now that they're, that they're bo- that they can't-
 
 [00:59:09] Art Bell:  
 And this Christian identity thing, white supremacy, and Christian values.
@@ -687,11 +684,8 @@ There's a lot of people out there who would say this is just sort of millennium 
 [01:18:02] Edward A. Dames:  
 I would like. I mean, it's very attractive for all of us to think that, and I'm not here trying to fuel any paranoia. But it's more than millennial madness. I kind of I think that maybe the Bible pinned it down, and that's we're it called it right years ago.
 
-[01:18:27] Art Bell:  
-I've called it.
-
 [01:18:28] Art Bell:  
-You know, I'm just a talk host, Major, and I observe and I watch the news and I dissect the news and pick it apart for what's controversial and interesting. And I've done that for a dozen years, just doing this program alone. And I have come to call it the what I call it the quickening. I know that you've heard me say that, and that's all I can say, that things are changing and rapidly and at a very much accelerating pace. I don't know where it's going. I don't know where it's headed, but you apparently do, and it certainly is a grim outlook. No escape, huh?
+I've called it- you know, I'm just a talk host, Major, and I observe and I watch the news and I dissect the news and pick it apart for what's controversial and interesting. And I've done that for a dozen years, just doing this program alone. And I have come to call it the what I call it the quickening. I know that you've heard me say that, and that's all I can say, that things are changing and rapidly and at a very much accelerating pace. I don't know where it's going. I don't know where it's headed, but you apparently do, and it certainly is a grim outlook. No escape, huh?
 
 [01:19:02] Edward A. Dames:  
 No, there isn't. Doesn't appear to be an escape. We can't evolve as a race unless we survive. So that's one of the reasons. That's a predominant reason why PSI TECH is conducting this environmental study, to attempt at least get survival information out on the streets, because we simply can't evolve as a race unless we survive. And so that's watch watch for despeciation and sterilization. Many, many species will start to die out. Like all the multitude of species of birds that you normally see from season to season, you'll see fewer and fewer species as the years go go by.
@@ -957,10 +951,10 @@ Well, welcome.
 This is Dorothy, formerly of Liberals, now West of the Rockies.
 
 [01:52:22] Art Bell:  
-Yes, ma'am. Oh,
+Yes, ma'am.
 
 [01:52:22] Caller 12 (Dorothy):  
-I've got so much news to tell you. Just came from Florida, and two weeks ago, did you hear about the earthquake they had down there?
+Oh, I've got so much news to tell you. Just came from Florida, and two weeks ago, did you hear about the earthquake they had down there?
 
 [01:52:30] Art Bell:  
 I did not. Florida.
@@ -1312,13 +1306,19 @@ Oh, that was the night...
 Is call...
 
 [02:14:19] Art Bell:  
-Well, okay, okay. So that was the night that they were getting clobbered near Louisville, right?
+Well, okay, that- okay, so that was the night that they were getting clobbered near Louisville, right?
 
 [02:14:24] Caller 16 (Chris):  
 Yes, sir.
 
 [02:14:25] Art Bell:  
-All right. Well, it's understandable. Yeah, it's understandable.
+All right. Well, it's understandable.
+
+[02:14:26] Caller 16 (Chris):  
+Memorial Day.
+
+[02:14:27] Art Bell:  
+Yeah, it's understandable.
 
 [02:14:28] Caller 16 (Chris):  
 So what I would like, if I could, is get that 800 number where I can call CBC and order that show.
@@ -1716,7 +1716,10 @@ All right.
 My name's Dave. Live in Elkhorn out here, between Castroville and Prunedale.
 
 [02:38:18] Art Bell:  
-Oh, a couple of times on seventy-five meters.
+Oh!
+
+[02:38:18] Caller 23 (Dave):  
+Talked to you a couple of times on seventy-five meters.
 
 [02:38:20] Art Bell:  
 I know exactly where you are.
@@ -1811,12 +1814,15 @@ Mm-hmm.
 and don't have any way to express it, could it be that it's sort of a subconscious or subconscious way of expressing this kind of doom that people seem to be aware of?
 
 [02:41:21] Art Bell:  
-Yes, but my reaction to it, even assuming that I believe everything I heard, and I'm sorry to say I do, is not to go mad and put a gun to somebody's head or anything else. It's quite the opposite. No,
+Yes, but my reaction to it, even assuming that I believe everything I heard, and I'm sorry to say I do, is not to go mad and put a gun to somebody's head or anything else. It's quite the opposite.
 
 [02:41:35] Caller 24:  
-But these are little kids that maybe don't really know how to process it and aren't really aware of why they're doing what they're doing.
+No, but these are little kids that maybe don't really know how to process it and aren't really aware of why they're doing-
 
 [02:41:42] Art Bell:  
+What they're doing.
+
+[02:41:42] Caller 24:  
 What they're doing.
 
 [02:41:43] Art Bell:  

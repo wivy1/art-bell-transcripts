@@ -763,7 +763,13 @@ So we're a bit better off there.
 Great. One last question. I got interested in flying through computer simulations. Is there any plan in the future for adding your flight model to a computer simulation like Microsoft Flight Simulator?
 
 [00:46:21] Art Bell:  
-Yes! Good question.
+Yes!
+
+[00:46:22] Paul Moller:  
+Well -
+
+[00:46:22] Art Bell:  
+Good question.
 
 [00:46:23] Paul Moller:  
 Something like that. We've been approached recently by half a dozen companies that would like to do that. We certainly are looking and working with them because we'd like to have such a simulator as a sort of a test or a training session, so to speak, for anybody who's going to be buying one of these.
@@ -1549,7 +1555,13 @@ Yes, Sunshine State.
 Was Miami enriched?
 
 [01:25:01] Caller 10 (Ed):  
-It was sunshine. I have three questions, short questions. First of all, I'd like to know concerning the magnetic field, or not Van Allen, but what effects would the radiation have on your car? And also, I'd like to know -
+It was sunshine. I have three questions, short questions.
+
+[01:25:06] Art Bell:  
+Mm-hmm.
+
+[01:25:07] Caller 10 (Ed):  
+First of all, I'd like to know concerning the magnetic field, or not Van Allen, but what effects would the radiation have on your car? And also, I'd like to know -
 
 [01:25:24] Art Bell:  
 Wait, wait a minute. I'm not clear on that. What effects would radiation have on your car? Well, yes, you get more radiation at say 25,000 feet. That's for sure. But anything to be concerned about, Doctor?

@@ -1178,13 +1178,13 @@ Was this a long time ago, or I mean, years?
 No, no, no, fairly recently.
 
 [01:14:02] Mark McLaughlin:  
-Mm-hmm.
+Mm-hmm. Yeah.
 
 [01:14:03] Art Bell:  
 Yeah, but I don't know where it went.
 
 [01:14:04] Mark McLaughlin:  
-You'll see more and more. The California has a tremendous amount of wind potential because of the gaps in the mountains and the winds, onshore winds. You know, you're going to run into people who don't like the aesthetics of it, and this, that, and the other, but
+Yeah, you'll see more and more. The California has a tremendous amount of wind potential because of the gaps in the mountains and the winds, onshore winds. You know, you're going to run into people who don't like the aesthetics of it, and this, that, and the other, but
 
 [01:14:18] Art Bell:  
 Ecological groups that bitch about the birds, hadn't it?
@@ -1664,10 +1664,22 @@ Oh, I didn't know that.
 Yeah, they have. It's sickening. I my wife and I swear it's because it's too damn good. It lasts too long. It uses too little. The mileage was too good. You know, I have all these conspiracies.
 
 [01:32:58] Mark McLaughlin:  
-Manufacturers can't make enough money off of it because it lasts too long, and then the oil companies don't get your pocket either.
+The manufacturers can't make enough money off of it because it lasts too long,
+
+[01:33:02] Art Bell:  
+Yeah.
+
+[01:33:02] Mark McLaughlin:  
+And then the oil companies don't get your pocket either.
 
 [01:33:05] Art Bell:  
-That's what my wife and I are saying to each other. I mean, why in God's name would they discontinue as good a car as this? But now there are these hybrids coming, and I'm thinking maybe that'll be my next car. When we get back from the break, I want you to try and convince me that it should be my next car. Okay?
+That's what my wife and I are saying to each other.
+
+[01:33:06] Mark McLaughlin:  
+Yeah.
+
+[01:33:06] Art Bell:  
+I mean, why in God's name would they discontinue as good a car as this? But now there are these hybrids coming, and I'm thinking maybe that'll be my next car. When we get back from the break, I want you to try and convince me that it should be my next car. Okay?
 
 [01:33:21] Mark McLaughlin:  
 All right.
@@ -1838,7 +1850,7 @@ I would, yes.
 But I bet you'd ask that question first, wouldn't you?
 
 [01:39:12] Mark McLaughlin:  
-Sure. Of course, I went into it as like in a reporter's mentality at first,
+Sure. Sure. Of course, I went into it as like in a reporter's mentality at first,
 
 [01:39:18] Art Bell:  
 Right?
@@ -2789,7 +2801,13 @@ No, no, he can't. And if he could, he's still not doing something that's necessa
 Right.
 
 [02:25:16] Art Bell:  
-That's exactly right. That's honest. God, that's the key. First-time caller line, you're on the air with Mark McLaughlin. Hello.
+And that's-
+
+[02:25:16] Mark McLaughlin:  
+That's exactly right.
+
+[02:25:17] Art Bell:  
+That's honest to God, that's the key. First-time caller line, you're on the air with Mark McLaughlin. Hello.
 
 [02:25:23] Caller 20:  
 Hi. Wow. I've been dialing for so long.
@@ -2819,10 +2837,22 @@ Well, some people call it stupid.
 They do. It's called exploiting.
 
 [02:26:38] Art Bell:  
-Yeah, they call it stupid. In other words, California says, "Oh, we're not going to do that here, not in our backyard." But they buy it from people who are doing it in their backyard. So the net effect is the same. It's just stupid for California because they have a crisis and end up with 300% more of an electric bill than they had.
+Yeah, they call it stupid. In other words, California says, "Oh, we're not going to do that here, not in our backyard."
 
-[02:26:56] Caller 20:  
-Right. I agree.
+[02:26:43] Mark McLaughlin:  
+Right.
+
+[02:26:43] Art Bell:  
+But they buy it from people who are doing it in their backyard. So the net effect is the same. It's just stupid for California because they have a crisis and end up with 300% more of an electric bill than they had.
+
+[02:26:55] Mark McLaughlin:  
+Mm-hmm.
+
+[02:26:56] Art Bell:  
+Right?
+
+[02:26:56] Mark McLaughlin:  
+I agree.
 
 [02:26:57] Art Bell:  
 Okay. Wildcard line, you're on the air with Mark McLaughlin. Hello.

@@ -172,10 +172,22 @@ In Wisconsin.
 Wisconsin. And what happened? Did it walk away? Did it?
 
 [00:20:56] Caller 2:  
-No, it ran away. When we both we were in bed at the time, and we got up to go get our mother, of course, because we saw the elf. Of course, and neither one of us wanted to stay alone or go alone.
+No, it ran away. When we both- We were in bed at the time.
+
+[00:21:00] Art Bell:  
+Uh-huh.
+
+[00:21:01] Caller 2:  
+And we got up to go get our mother, of course, because we saw the elf.
+
+[00:21:04] Art Bell:  
+Of course.
+
+[00:21:05] Caller 2:  
+And neither one of us wanted to stay alone or go alone, so-
 
 [00:21:07] Art Bell:  
-So did it say anything?
+Did it say anything?
 
 [00:21:09] Caller 2:  
 No, it didn't say anything, but it ran. We had rabbits at the time, and it ran behind a bag of rabbit pellets. That's the last we saw of it.
@@ -205,7 +217,7 @@ All right, all right. Thank you very much. Somebody can fill me in on that, I'm 
 Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:22:47] Art Bell:  
-That's what it is. Well, it shows you what I know. It was not elves that you are supposed to grab if you can. Those are leprechauns. My wife said those are leprechauns, and they of course then may lead you to a pot of gold or goodies or whatever. Elves, she advises me, are not to be trifled with. They're nasty little things, and they probably bite. Elf fight, like a human fight, ask the guys who did the big fight the other day. Can be very serious. Human bite is very serious indeed. We carry a lot of nasty things in our mouths. Did you know that extended talk, real extended time, real talk is a product that has been sort of off the market for about six months and unavailable, and is now finally available again. If you are tired of missing talk shows, this is, I assure you, the answer for you. It is all at once an AM-FM radio and, by the way, a doggone good one too. They have improved the selectivity and the sensitivity in the radio itself. It has all the features one might hope for: timed recording, AC power, or it runs on batteries. Ten memory presets, a built-in microphone, and headphone jack. Now, it also has one incredible feature, and that is a one-quarter speed tape deck. Now, what does that mean? Well, it means you see, recording voice does not require the normal speed. Recording voice can be done at a much slower speed and still render something totally listenable, and that's what this does. Instead of a 90-minute cassette, one side of which you would normally yield 45 minutes record time, from instead you get three hours record time. So, in other words, you can set the timer; it comes on, records for 3 hours, and then automatically goes off. Pretty cool, huh? You know, for recording talk shows in the middle of the night, or if you're a night person in the middle of the day. And when you buy it, you get a free 110 minutes, even longer, high-quality tape. I wonder how long that gives you-hundred and ten minutes. Probably gives you moving on toward four hours on one side. The price delivered to your door is $149.95. That's real talk, and anybody who is into talk radio sure ought to own one of these. Actually, I've been using the one I have on a daily basis now for about a year and a half, at least. Same tape, too. I might add. Just do it over and over and over and over again. The number to call is 1-800-522-8863. 1-800-522-8863. The C. Crane Company. Now, please, you're on the air. Hi.
+That's what it is. Well, it shows you what I know. It was not elves that you are supposed to grab if you can. Those are leprechauns. My wife said those are leprechauns, and they of course then may lead you to a pot of gold or goodies or whatever. Elves, she advises me, are not to be trifled with. They're nasty little things, and they probably bite. And an elf bite, like a human bite - ask the guys who did the big fight the other day - can be very serious. Human bite is very serious indeed. We carry a lot of nasty things in our mouths. Did you know that extended talk, real extended time, real talk is a product that has been sort of off the market for about six months and unavailable, and is now finally available again. If you are tired of missing talk shows, this is, I assure you, the answer for you. It is all at once an AM-FM radio and, by the way, a doggone good one too. They have improved the selectivity and the sensitivity in the radio itself. It has all the features one might hope for: timed recording, AC power, or it runs on batteries. Ten memory presets, a built-in microphone, and headphone jack. Now, it also has one incredible feature, and that is a one-quarter speed tape deck. Now, what does that mean? Well, it means you see, recording voice does not require the normal speed. Recording voice can be done at a much slower speed and still render something totally listenable, and that's what this does. Instead of a 90-minute cassette, one side of which you would normally yield 45 minutes record time, from instead you get three hours record time. So, in other words, you can set the timer; it comes on, records for 3 hours, and then automatically goes off. Pretty cool, huh? You know, for recording talk shows in the middle of the night, or if you're a night person in the middle of the day. And when you buy it, you get a free 110 minutes, even longer, high-quality tape. I wonder how long that gives you-hundred and ten minutes. Probably gives you moving on toward four hours on one side. The price delivered to your door is $149.95. That's real talk, and anybody who is into talk radio sure ought to own one of these. Actually, I've been using the one I have on a daily basis now for about a year and a half, at least. Same tape, too. I might add. Just do it over and over and over and over again. The number to call is 1-800-522-8863. 1-800-522-8863. The C. Crane Company. Now, please, you're on the air. Hi.
 
 [00:26:06] Caller 3:  
 Hey, Art.
@@ -220,7 +232,7 @@ Okay, I got it off. I never thought I'd get through.
 Anyway, go ahead.
 
 [00:26:17] Caller 3:  
-Okay. I've been listening for a while, and I'm here. I was talking about the Roswell, the Roswell stuff, you know.
+Okay. I've been listening for a while, and hear y'all talking about the Roswell, the Roswell stuff, you know.
 
 [00:26:25] Art Bell:  
 Yes.
@@ -277,7 +289,7 @@ They do that.
 Yeah.
 
 [00:28:19] Art Bell:  
-You're on Earth and Mars. All right. Well, when you find a way, send it to me, and you can mail it or you can send it as an attachment in email. However, you're able to get it to me. Seems to me as though I have heard a reference to what he is referring to-that there is some document out there that said, in the opinion of somebody or another, there are flying discs. And that may have been a document from Wright-Patt. I'm not sure, but I've never-I've just heard about it. You know, I haven't seen it. Art, regarding the bungee jumper, has anybody considered that he was trying to commit suicide and make it look like an accident? John in St. Paul. That's a good point. That's a good point. I wonder if he had a big insurance policy, and if so, would it pay off? Yes, because they would regard this as an accident. They would not imagine he was trying to kill himself. Dumb as it may have been, and so it might pay off. Now, of course, if he has no insurance, it would rule that motive out. First-time caller line, you're on the air. Hi.
+Here on Earth and Mars. All right. Well, when you find a way, send it to me, and you can mail it or you can send it as an attachment in email. However, you're able to get it to me. Seems to me as though I have heard a reference to what he is referring to-that there is some document out there that said, in the opinion of somebody or another, there are flying discs. And that may have been a document from Wright-Patt. I'm not sure, but I've never-I've just heard about it. You know, I haven't seen it. Art, regarding the bungee jumper, has anybody considered that he was trying to commit suicide and make it look like an accident? John in St. Paul. That's a good point. That's a good point. I wonder if he had a big insurance policy, and if so, would it pay off? Yes, because they would regard this as an accident. They would not imagine he was trying to kill himself. Dumb as it may have been, and so it might pay off. Now, of course, if he has no insurance, it would rule that motive out. First-time caller line, you're on the air. Hi.
 
 [00:29:37] Caller 4 (Jim):  
 Hey, how you doing, Art? My name's Jim. I'm calling from San Bernardino.
@@ -298,7 +310,7 @@ Wonderful, love that song.
 Yeah, me too.
 
 [00:29:47] Caller 4 (Jim):  
-Great pick. Hey, Art, I was recently back in Austin, Texas, at my brother's house, and there's a I guess a buzz around town back there that there's some sort new type of animal resembling the chupacabra, like a cousin of the chupacabra. Have you by chance had anybody else call in about this particular?
+Great pick. Hey, Art, I was recently back in Austin, Texas, at my brother's house, and there's a I guess a buzz around town back there that there's some sort new type of animal resembling the chupacabra, like a cousin of the chupacabra. Have you by chance had anybody else call in about this particular thing?
 
 [00:30:12] Art Bell:  
 No, no, you're the first. First it's elves, now cousin of the chupacabra.
@@ -343,10 +355,13 @@ I have no idea. I didn't know that snakes spit.
 Well, I guess some snakes do, but I hope I'm pronouncing it right. A chupa seems to be that's the right Chupala Verdega, Art, so-
 
 [00:31:30] Art Bell:  
-Somebody will help us out.
+Something-
 
 [00:31:30] Caller 4 (Jim):  
 I don't know, maybe somebody else will call in about it.
+
+[00:31:31] Art Bell:  
+Somebody will help us out.
 
 [00:31:34] Art Bell:  
 It's been seen, photographed?
@@ -385,10 +400,10 @@ Yes.
 Nice and dry and warm. Say, that big UFO in Georgia last night. I never heard nothing more about it. We tuned CNN.
 
 [00:32:36] Art Bell:  
-Well, then you weren't listening because-
+Well, then you had- you weren't listening because, I-
 
 [00:32:38] Caller 5 (Bernie):  
-I fell asleep.
+Well, I fell asleep.
 
 [00:32:40] Art Bell:  
 Oh, I see. Yes, I came back on that. Apparently, was a false report.

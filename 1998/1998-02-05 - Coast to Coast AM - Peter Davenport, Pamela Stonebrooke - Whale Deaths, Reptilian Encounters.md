@@ -1304,10 +1304,22 @@ Well, mine-mine was similar. I-I really don't want to talk about it. I-I woke up
 You too, by the military.
 
 [01:32:29] Pamela Stonebrooke:  
-But I didn't. I did. I only remembered. I only had sketchy memories of it. I was extremely drugged when I woke up. I had my face was swollen. My front tooth was chipped.
+But I didn't. I did. I only remembered. I only had sketchy memories of it. I was extremely drugged when I woke up. I had-
+
+[01:32:38] Art Bell:  
+So they probably-
+
+[01:32:38] Pamela Stonebrooke:  
+My whole face was swollen. My front tooth was chipped.
 
 [01:32:40] Art Bell:  
-Oh my God! They beat you?
+Oh my God!
+
+[01:32:42] Pamela Stonebrooke:  
+My-
+
+[01:32:43] Art Bell:  
+They beat you?
 
 [01:32:43] Pamela Stonebrooke:  
 Huh?

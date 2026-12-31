@@ -41,8 +41,12 @@ So I stepped out on my front porch, and I looked again. These lights were very s
 I have your good drawing from your letter, and for listeners, you've got a rectangle that has those red and green lights around it. And then, if people could imagine taking a triangle and lying it on its side, that would be what it transformed into. Correct?
 
 [00:08:02] Tina (recording):  
-Yes, ma'am. Exactly. And the thing that amazed me is that I had no fear whatsoever. Neither one of my dogs were concerned about it, and it did not make a sound, nor did it move. Like I said, it went from the Christmas tree lights going clockwise to this solid white light, and changed. Hey, right.
+Yes, ma'am. Exactly. And the thing that amazed me is that I had no fear whatsoever. Neither one of my dogs were concerned about it, and it did not make a sound, nor did it move. Like I said, it went from the Christmas tree lights going clockwise to this solid white light, and changed shape.
 
+[00:08:33] Linda Moulton Howe (recording):  
+Right.
+
+[00:08:34] Tina (recording):  
 And whatever's going on in these mountains, I think they are interested in. I was informed that there is a military base in this area. I do not know the name, but there is an old ammunition dump that supposedly the military is destroying this old ammunition, and there are times that you can hear this, the bang or the boom of exploding ammunition.
 
 But here lately, there have been a lot of movement with helicopters. They have no markings, they have no numbers on them, and they kind of go back and forth across this one mountain range. And there is absolutely no reason for them to be here. One person said they thought they were logging, but all they're doing is trailing this, like a cable, a very long cable. There was a large one and a small one, but not at any time in two months did I see any logs or anything else. So, I'll tell you something that's really strange, Linda, is that after all of a sudden for two solid months, there was a - it's like a Huey, you know, the double-bladed helicopter, the large one,
@@ -315,10 +319,22 @@ Wait a minute, you're going too fast for me. He brought positive, positively cha
 Down to the down to the charged surface.
 
 [00:28:43] Art Bell:  
-In a narrow beam. In a narrow beam. From what?
+In a narrow beam.
+
+[00:28:44] J.W. McGinnis:  
+In a narrow beam.
+
+[00:28:45] Art Bell:  
+From what?
 
 [00:28:46] J.W. McGinnis:  
-From the Earth ionosphere itself. The Earth ionosphere.
+From the Earth's ionosphere itself.
+
+[00:28:48] Art Bell:  
+Okay.
+
+[00:28:48] J.W. McGinnis:  
+The Earth ionosphere.
 
 [00:28:50] Art Bell:  
 Okay, how do you do that? I've got to understand one before I can understand the other.
@@ -1058,6 +1074,12 @@ J.W. McGinnis, Mr. McGinnis, tell us more about what you know about HAARP. It's 
 Well, it's not quite that way.
 
 [01:15:17] Art Bell:  
+I, I-
+
+[01:15:17] J.W. McGinnis:  
+The way it is-
+
+[01:15:18] Art Bell:  
 Somehow you're, you're, you're not very strong. There's not another-
 
 [01:15:20] J.W. McGinnis:  
@@ -1066,8 +1088,8 @@ Yeah, I, I don't know what has happened here.
 [01:15:22] Art Bell:  
 Oh, that's better.
 
-[01:15:23] J.W. McGinnis:  
-Weak.
+[01:15:22] J.W. McGinnis:  
+It's gotten quite weak.
 
 [01:15:23] Art Bell:  
 Oh, that's better.
@@ -1288,7 +1310,13 @@ Venus is easy. I got a guy down the street here says he's from Venus. East of th
 Yes. Good morning, Art. Or evening. Yes, I have a question to ask, gentlemen.
 
 [01:27:14] Art Bell:  
-Oh, that's fine. Where are you?
+Oh, that's fine.
+
+[01:27:14] J.W. McGinnis:  
+Okay.
+
+[01:27:14] Art Bell:  
+Where are you?
 
 [01:27:15] Caller 5 (Ed):  
 I'm in Albuquerque, New Mexico.
@@ -1303,7 +1331,13 @@ My name's Ed.
 Yes, Ed.
 
 [01:27:18] Caller 5 (Ed):  
-And also, I'm an engineer. I'm in the technical. I never could understand why there was so much animosity between the Edison and Tesla. There was just so much hatred and dislike. Well, and I could never understand that.
+And also, I'm an engineer. I'm in the technical. I never could understand why there was so much animosity between the Edison and Tesla. There was just so much hatred and dislike.
+
+[01:27:32] J.W. McGinnis:  
+Well-
+
+[01:27:33] Caller 5 (Ed):  
+And I could never understand that.
 
 [01:27:34] Art Bell:  
 Which apparently is still going on today in some ways. Why all the animosity?
@@ -1339,13 +1373,13 @@ Then Tesla said, "I appreciate you thanking me for improving the dynamos here, b
 Where's my fifty?
 
 [01:30:19] J.W. McGinnis:  
-"Where's the fifty?" And Edison looked at him and said, "You know, the problem with you, Tesla, is you foreigners don't understand American humor. I was only-"
+"Where's the fifty?" And Edison looked at him and said, "You know, the problem with you, Tesla, is you foreigners don't understand American humor. I was only kidding
 
 [01:30:28] Art Bell:  
 Ha, yeah, right.
 
 [01:30:30] J.W. McGinnis:  
-Fifty thousand.
+about the fifty thousand."
 
 [01:30:31] Art Bell:  
 Only kidding, huh?
@@ -1584,13 +1618,7 @@ Well, that's where our planet comes in because the planet itself is one huge cap
 Poetically, you could suggest the planet overfloweth with energy, and when it does, and when it does, it discharges it in ways that we've now verified with the space shuttle.
 
 [01:44:58] J.W. McGinnis:  
-Oh yeah. It's one of the greatest observing pieces of equipment they ever came up with, and it's one thing where I don't mind putting my tax dollar.
-
-[01:45:07] Art Bell:  
-It's
-
-[01:45:07] J.W. McGinnis:  
-It's paid for itself for sure.
+Oh yeah. It's one of the greatest observing pieces of equipment they ever came up with, and it's one thing where I don't mind putting my tax dollar. It's, uh, it's paid for itself for sure.
 
 [01:45:09] Art Bell:  
 All right, east of the Rockies, you're on the air with J.W. McGinnis. Good evening.
@@ -1611,7 +1639,13 @@ And number two, tell us where you're calling from.
 St. Louis, Missouri.
 
 [01:45:22] Art Bell:  
-St. Louis. All right. Go ahead.
+St. Louis. All right.
+
+[01:45:22] Caller 8:  
+Mm-hmm.
+
+[01:45:23] Art Bell:  
+Go ahead.
 
 [01:45:24] Caller 8:  
 Am I talking to him now?

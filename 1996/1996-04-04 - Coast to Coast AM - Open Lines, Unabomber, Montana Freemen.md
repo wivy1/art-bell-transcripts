@@ -305,13 +305,13 @@ I haven't reached that point.
 I'm. I'm not sure I have either. In other words, not, not with a very structured set of beliefs. I have a sort of a loose, personal feeling that there definitely is a creator, but it doesn't go beyond that at the moment.
 
 [00:36:48] Caller 5 (Mike):  
-Yeah, I mentioned when we talked about Richard Holman's theory that it didn't bother me in the least, and I was kind of hoping we'd find some better society that that either created us or sent us here. I'd kind of like to know,
+Yeah, I mentioned when we talked about Richard Hoagland's theories that it didn't bother me in the least, and I was kind of hoping we'd find some better society that that either created us or sent us here. I'd kind of like to know,
 
 [00:37:01] Art Bell:  
-You know,
+Mm-hmm.
 
-[00:37:02] Caller 5 (Mike):  
-If there's somebody who knows a hell of a lot more than we do.
+[00:37:01] Caller 5 (Mike):  
+You know, if there's somebody who knows a hell of a lot more than we do.
 
 [00:37:04] Art Bell:  
 Wouldn't we all?
@@ -827,13 +827,13 @@ But but it brought him back down to earth.
 Something like something like lithium or some sort of class of drug like that.
 
 [01:10:54] Caller 11 (Craig):  
-Something like that,
+Something like that, and-
 
 [01:10:55] Art Bell:  
-And
+Mm-hmm.
 
 [01:10:56] Caller 11 (Craig):  
-I remember his psychiatrist was going on vacation. He was handled by somebody else. His medication ran out, and when his medication ran out, he flipped out again. Took some money out of the bank. He was getting SFI at the time, and dis and disappeared. That was about nine years ago, ten years ago.
+And I remember his psychiatrist was going on vacation. He was handled by somebody else. His medication ran out, and when his medication ran out, he flipped out again. Took some money out of the bank. He was getting SSI at the time, and dis and disappeared. That was about nine years ago, ten years ago.
 
 [01:11:16] Art Bell:  
 All right. Well, I very much listen. I very much appreciate the call, sir. And the I'm not sure what I would do in such a case. I would think that if it's bothering you, you would want to go to the police. But it's not an easy call for anybody. It wouldn't be an easy call for anybody if it was your own flesh and blood. It's easy enough to sit back and consider it academically. If you're actually able to walk in those shoes, I mean, suppose you did what apparently this brother did. Suppose you did that, went up into the attic. You were moving, leaving Chicago for another place, and suddenly ran into a bunch of writings from a relative of yours that might indicate this relative might be a mad bomber. Would you go to the FBI? Would you talk to your family first? Would you try to contact your brother? Would you not go to the authorities? Not an easy choice. No matter how you crack it up, not an easy choice. And I also think again that a good subject of of for discussion here would be in effect what the Unabomber's cry was. It was a cry against technology. And according to what we can see, this man lived the life that he preached. He rode a bicycle, lived in a hand-built cabin, had an outhouse, no running water, no television. I presume no radio, no electricity. Was very intelligent, couple of college degrees, and a total hermit. That's what they know of this man accused of being the, actually not yet accused of being the Unabomber, but thought to be. And the evidence seems pretty heavy. Man is 50 some odd years old, 53 or 54, I forget something like that. West of the Rockies, you're on the air. Hi.
@@ -1060,10 +1060,10 @@ Oh,
 But they used Iran, apparently, according to the story,
 
 [01:33:46] Caller 15 (Charles):  
-To funnel
+As a go-betw-
 
-[01:33:48] Art Bell:  
-The arms. It's astounding.
+[01:33:47] Art Bell:  
+To fun- yeah, to funnel the arms. It's astounding.
 
 [01:33:51] Caller 15 (Charles):  
 Yeah, go figure. Okay, well, this is Charles, KSFO, and I'll be listening.
@@ -1075,7 +1075,7 @@ San Francisco. All right, Charles. Thank you very much for the call. It is it is
 Do you suppose the operation was run from the basement of the White House, folks? Wildcard line, you're on the air. Hello.
 
 [01:36:14] Caller 16:  
-Yeah. Good morning, Eric.
+Yeah. Good morning, Art.
 
 [01:36:15] Art Bell:  
 Good morning.
@@ -1087,7 +1087,7 @@ Yeah, three things I want to do. One comment about your show.
 All right. Would you speak up, good and loud, for us?
 
 [01:36:20] Caller 16:  
-You bet. You want a comment about your show? Want a comment about technology? And then maybe I'll bring the biggest taboo known to mankind.
+You betcha. One comment about your show, one comment about technology, and then maybe I'll break the biggest taboo known to mankind.
 
 [01:36:29] Art Bell:  
 Okay.
@@ -1246,7 +1246,7 @@ Yes.
 The other night there was a stories of the CHP where a couple Caucasians were running into Mexico and were pretty much shot to pieces upon entry into Tijuana.
 
 [01:44:31] Art Bell:  
-Yeah, of course, sir. Somebody sent me a fax yesterday that said, "Hey, Art, just for the mental exercise of it, imagine for a second that a bunch of white guys get in a beat-up old pickup truck, crash through the Mexican border at Tijuana, and proceed to throw things at the Mexican police that would then be chasing them, sideswiping Mexican cars, and so forth. What do you think would happen to them when the policeier caught them?" We will be right back.
+Yeah, of course, sir. Somebody sent me a fax yesterday that said, "Hey, Art, just for the mental exercise of it, imagine for a second that a bunch of white guys get in a beat-up old pickup truck, crash through the Mexican border at Tijuana, and proceed to throw things at the Mexican police that would then be chasing them, sideswiping Mexican cars, and so forth. What do you think would happen to them when the policía caught them?" We will be right back.
 
 [01:45:57] Unknown Speaker 3:  
 There are times that you feel you're part of the scenery.
@@ -1438,10 +1438,10 @@ And and you don't think someday we may end up fighting Iran?
 We may,
 
 [02:00:32] Art Bell:  
-But and you don't think they might end up using some of the weapons we just sent over there? President Clinton is is said to have sent over there. You don't know what weapons they got.
+But and you don't think they might end up using some of the weapons we just sent over there, President Clinton is said to have sent over there, against our own men?
 
-[02:00:40] Caller 23 (Jack):  
-It may have been smaller arms. It wasn't TOW missiles.
+[02:00:39] Caller 23 (Jack):  
+You don't know what weapons they got. It may have been smaller arms. It wasn't TOW missiles.
 
 [02:00:44] Art Bell:  
 Jeez, I'm glad you called. I'm glad you called. Thank you very much, and I'll look forward to some more calls like that, some more enjoyable calls like that.

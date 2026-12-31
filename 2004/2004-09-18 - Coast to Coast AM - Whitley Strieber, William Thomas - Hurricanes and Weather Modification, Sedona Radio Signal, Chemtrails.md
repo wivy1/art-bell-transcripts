@@ -415,7 +415,19 @@ So people can tune in to Dreamland. What time?
 It's on. It starts at three o'clock on Friday Pacific on Saturday afternoons, and each show is available for a month.
 
 [00:42:11] Art Bell:  
-Oh, that's what I was going to ask. And so, anytime they go to the website, they can click in, listen to the last show or two or whatever, and it's a freebie, right?
+Oh, that's what I was going to ask.
+
+[00:42:12] Whitley Strieber:  
+Yeah.
+
+[00:42:12] Art Bell:  
+And so, anytime they go to the website, they can click in, listen to the last show or two or whatever.
+
+[00:42:17] Whitley Strieber:  
+Absolutely.
+
+[00:42:17] Art Bell:  
+And it's a freebie, right?
 
 [00:42:19] Whitley Strieber:  
 It's a freebie, yeah. And my wife Anne has a new show up there called Mysterious Powers. It's getting 40,000 listeners a week, which is sort of about all of the all of our healing powers and kind of psychic powers and stuff. It's a really fun show. And plus, if you subscribe to the website, if you pay, I think it's $11.95 for three months or something, you get all kinds of additional interviews plus the last six months of Dreamland, and it's all downloadable as well.
@@ -2009,13 +2021,19 @@ If there was a killer flu of the 1918 variety, where millions were going to die,
 No. The answer is no for two reasons, Art. One, again, the high altitude. By the time it disperses, it would be very ineffective. I guess one B is that it's not targeted to the individual, and number two, there isn't enough vaccine on planet Earth to fill one of these tankers, let alone a fleet of them. Again, I think most of us would line up for the shots, even those of us opposed to vaccines. But by air, absolutely not. That's not a way to inoculate. Could you spread flu? Probably not, for the same reason it would be attenuated or killed by the UV in the atmosphere and other atmospheric effects. However, I am personally convinced, and the scientists at Wright-Patterson independently said this without prompting, that anything sprayed at high altitude is going to bring down fungus, viruses, and bacteria not usually seen on the terrestrial part of this watery planet that serve as a matrix and bring these critters down that are floating around and reproducing up there that our immune systems don't recognize. And I am convinced that many mystery ailments are caused by these pathogens, these germs being brought down from the upper atmosphere, and they have already mutated.
 
 [02:51:49] Art Bell:  
-All right, my friend. Now, listen to me. Our time is up. There's nothing I can do about that, but I do want to promote your latest. Well, audio offering is.
+All right, my friend. Now, listen to me. Our time is up. There's nothing I can do about that, but I do want to promote your latest, well, audio offering. Is-
 
 [02:51:58] William Thomas:  
 It's an audio book at this point.
 
 [02:52:00] Art Bell:  
-Yeah, because it's so new, it includes info about the last three hurricanes, and it's called the Imperfect Storm, right?
+Yeah, because it's so new, it includes info about the last three hurricanes.
+
+[02:52:05] William Thomas:  
+Yes.
+
+[02:52:05] Art Bell:  
+And it's called the Imperfect Storm, right?
 
 [02:52:08] William Thomas:  
 Yes, that's right.

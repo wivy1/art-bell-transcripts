@@ -424,7 +424,7 @@ May I say something as because I do spiritual healing with Max?
 Yes.
 
 [00:34:12] Star Johnsen-Moser:  
-That what I feel is that Max is programmed with the wisdom of the ancients through sound and light, and that he holds the divine order in there. And so when we can connect the person's energy fields back into the divine pattern, into the divine balance and the divine order, so that the person's energy works balanced and correctly. It then the body has what it needs, has the power of the light to be able to overcome.
+That what I feel is that Max is programmed with the wisdom of the ancients through sound and light, and that he holds the divine order in there. And so when we can connect the person's energy fields back into the divine pattern, into the divine balance and the divine order, so that the person's energy works balanced and correctly. It then the body has what it needs, has the power of the light to be able to overcome disease.
 
 [00:34:50] Art Bell:  
 Okay, these are the things that I hear people who do acupuncture, I hear people who do chiropractic, I hear people who do all these sorts of things say roughly the same things that it puts you back in line or puts you in line with some greater force. Are these all similar things?
@@ -855,11 +855,17 @@ And the public is very quick to dismiss. I mean, if a newscaster at the end of a
 [00:53:36] Star Johnsen-Moser:  
 That's right, and that's not fair.
 
-[00:53:41] JoAnn Parks:  
-It seemed like the time I met him, he wasn't that. I never saw any of that. I thought that mainly Brother Angel was just doing spiritual work. He worked with the light.
+[00:53:39] Art Bell:  
+I-
 
-[00:53:50] Star Johnsen-Moser:  
-He worked with the light, and he was a very great healer. And I saw many wonderful things happen.
+[00:53:39] Star Johnsen-Moser:  
+And the same as with-
+
+[00:53:39] JoAnn Parks:  
+The time that I met him- It seemed like the time I met him, he wasn't that. I never saw any of that. I thought that mainly Brother Angel was just doing spiritual work.
+
+[00:53:48] Star Johnsen-Moser:  
+He worked with the light. He worked with the light, and he was a very great healer. And I saw many wonderful things happen.
 
 [00:53:57] Art Bell:  
 Star, I can't resist. Everybody's always talking about the light. A very good friend of mine is named John Lear. John Lear is the son of Bill Lear, who invented the jet, the eight-track, all the rest of that sort of thing. John Lear once told me that he was told, when you die, don't go to the light. The light is a trick. Go to the darkness. Nothing has ever bugged me as much. And Star, I thought I might throw that one at you.

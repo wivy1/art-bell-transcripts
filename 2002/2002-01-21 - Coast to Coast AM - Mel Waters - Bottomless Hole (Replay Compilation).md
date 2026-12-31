@@ -350,13 +350,19 @@ Well, there may be, but we have not identified specifically where it is.
 Well, there aren't, as far as I can tell, too many big holes like that around, and so at least the people in my neck of the woods are familiar with it, and you know I kind of almost expected to see a small party of people looking at it.
 
 [00:14:03] Art Bell:  
-Well, there may be. Now, I mean, you know, come daylight, there may be. But remember, folks, this is private property. This is Mel's hole. This
+Well, there may be. Now, I mean, you know, come daylight, there may be.
+
+[00:14:07] Mel Waters:  
+Yep.
+
+[00:14:08] Art Bell:  
+But remember, folks, this is private property. This is Mel's hole.
 
 [00:14:12] Mel Waters:  
-It is posted, too.
+This is pri- It is posted, too.
 
 [00:14:13] Art Bell:  
-Oh, it is. All right. Well, there- So, without knowing exactly where it is, I wouldn't look for that to occur. But there is going to be substantial curiosity about it now, Mel.
+Oh, it is. All right. Well, there you are. So, without knowing exactly where it is, I wouldn't look for that to occur. But there is going to be substantial curiosity about it now, Mel.
 
 [00:14:22] Mel Waters:  
 Well, you know, I think I've, you know, let you know as much as I know about it. I certainly want to find out more. I'm mostly curious. I was mostly curious about the depth of it. I mean, how deep is the deepest hole anyone has ever found?
@@ -3614,20 +3620,20 @@ Well, they didn't see it from the hole. They saw the dog out, you know, around t
 [02:19:00] Art Bell:  
 And so then you're telling me the guy threw his dead dog in the hole.
 
-[02:19:04] Mel Waters:  
-Dead dog.
+[02:19:03] Mel Waters:  
+Dead dog. Dead dog in the hole.
 
 [02:19:05] Art Bell:  
 And then the same dog was seen later around.
 
-[02:19:09] Mel Waters:  
+[02:19:08] Mel Waters:  
 That's right. That's right. And in fact, there was one other.
 
 [02:19:12] Art Bell:  
 Well, you know, I always wondered, Mel. You once told me when you died.
 
 [02:19:17] Mel Waters:  
-Yes, yes.
+Yes, yes, that is-
 
 [02:19:18] Art Bell:  
 You wanted to be thrown in the hole.
@@ -4305,13 +4311,19 @@ You have no back teeth.
 None.
 
 [02:42:16] Art Bell:  
-You don't mean like no molars, no wisdom. You're not talking about wisdom teeth. You're talking about
+You don't mean like-
+
+[02:42:17] Mel Waters:  
+No molars, no wisdom teeth.
+
+[02:42:19] Art Bell:  
+You're not talking about wisdom teeth. You're talking about-
 
 [02:42:20] Mel Waters:  
 None. No back teeth. None on top. None on bottom.
 
 [02:42:26] Art Bell:  
-Why the hell? Why would they take your teeth?
+Why the hell? Why would they take your teeth out?
 
 [02:42:27] Mel Waters:  
 I have no idea, Art. The next thing I had, I got in touch with my nephew. I said, look, I'm down here. He gets me a Greyhound ticket to pick up at the bus station over there. Get on the bus.
@@ -4353,7 +4365,7 @@ Boy, you were screwing with somebody you shouldn't have been screwing with.
 Well, you know, I would think that the easy answer would be is that it had something to do with I'm going to get on the air and you know blah blah blah and say this and that.
 
 [02:43:55] Art Bell:  
-In other words, since I had promoted the show,
+In other words, since I had promo'd the show-
 
 [02:43:56] Mel Waters:  
 Yeah, but that's really not it. That I that
@@ -4929,7 +4941,13 @@ Well, okay, I will say this: you wanted to make contact with anyone who saw Mars
 In February of '97.
 
 [03:03:05] Art Bell:  
-I think it was February 21st of 1997. I got a call from my board op during the break here-
+I think it was February 21st of 1997.
+
+[03:03:09] Mel Waters:  
+Mm-hmm.
+
+[03:03:09] Art Bell:  
+I got a call from my board op during the break here-
 
 [03:03:12] Mel Waters:  
 Yes.

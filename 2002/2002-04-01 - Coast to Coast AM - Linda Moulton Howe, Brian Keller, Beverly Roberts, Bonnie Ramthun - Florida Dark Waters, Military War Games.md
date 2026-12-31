@@ -1022,7 +1022,7 @@ Thermobaric bomb. Yeah, very nasty sounding. Why did we test this in Afghanistan
 Right.
 
 [01:17:51] Bonnie Ramthun:  
-However, if you attack a biological facility, you don't want to throw a big deathy bomb on top of it that throws essentially pieces and parts of that facility into the air. What you want to do is you want to incinerate that facility and not disturb it. So you basically burn it out without potentially, let's say, for example, throwing particles into the air which might infect someone several miles away.
+However, if you attack a biological facility, you don't want to throw a big dusty bomb on top of it that throws essentially pieces and parts of that facility into the air. What you want to do is you want to incinerate that facility and not disturb it. So you basically burn it out without potentially, let's say, for example, throwing particles into the air which might infect someone several miles away.
 
 [01:18:19] Art Bell:  
 So the thermobaric bomb might not have been a spiffy idea.
@@ -1487,7 +1487,7 @@ At a distance, you know, obviously it couldn't take a direct hit, but it was bui
 In other words, they felt you would have to after a nuclear attack, you would have to keep playing games.
 
 [01:41:54] Bonnie Ramthun:  
-I'm not sure what.
+I'm not sure what they thought.
 
 [01:41:56] Art Bell:  
 I'm wondering about the reasoning for that.
@@ -1988,7 +1988,7 @@ They certainly have.
 Hold on, Bonnie. We're at the top of the hour. We will open phone shortly. I'm Art Bell. Bonnie Ramthun, who was a war gamer for the Department of Defense, is my guest.
 
 [02:08:23] Art Bell:  
-Good morning, everybody. Bonnie Ramthun, who is a war gamer for the Department of Defense, ours, the big games, is my guest. Headline so far, she admitted to us here that at levels above her security clearance, they war gamed against non-human enemies. I repeat, she told us they war gamed against non-human enemies at a level she couldn't even get to with her security clearance. Think about it. Once again, here's Bonnie Ramthun. Bonnie, again with Saddam, you really expect that within, say, a year, within six months, thermonuclear bombs are going to be going off over there?
+Good morning, everybody. Bonnie Ramthun, who is a war gamer for the Department of Defense, ours, the big games, is my guest. Headline so far, she admitted to us here that at levels above her security clearance, they war gamed against non-human enemies. I repeat, she told us they war gamed against non-human enemies at a level she couldn't even get to with her security clearance. Think about it. Once again, here's Bonnie Ramthun. Bonnie, again with Saddam, you really expect that within, say, a year, within six months, thermobaric bombs are going to be going off over there?
 
 [02:09:19] Bonnie Ramthun:  
 Hopefully, yes.
@@ -2579,7 +2579,7 @@ March 9th, in the front page of the San Francisco Chronicle, there was a article
 Yeah, I took one of those.
 
 [02:31:03] Caller 5:  
-Okay, all right. Oh, I'm so sorry, man. I understand. They do understand to know where the territories are, but the potential, if you look at the article and give it any veracity, and a pretty good, you know, Fred Hutchinson Cancer Center and University of Texas said that 42 to 43% of up to 30 million people vaccinated in that time period would potentially have non-Hodgkin's lymphoma. Now, if that's about 12.9 million people potentially, if that doesn't play into the same scenario from just possibly our own blunder, I don't know what else I wanted. If your guest was-
+Okay, all right. Oh, I'm so sorry, man. I understand. They do understand to know where the territories are, but the potential, if you look at the article and give it any veracity, and a pretty good, you know, Fred Hutchinson Cancer Center and University of Texas said that 42 to 43% of up to 30 million people vaccinated in that time period would potentially have non-Hodgkin's lymphoma. Now, if that's about 12.9 million people potentially, if that doesn't play into the same scenario from just possibly our own blunder, I don't know what else. I wondered if your guest was aware of that.
 
 [02:31:40] Art Bell:  
 All right, well, let me convert that unhappy little scenario to a question, Bonnie. When you play war games, usually you're dealing with intentional acts,
@@ -2777,16 +2777,25 @@ Good morning, Art. How are you?
 I'm all right, sir. Where are you?
 
 [02:38:53] Caller 8:  
-I'm in Omaha. What I'm assuming might be another Ground Zero. Would it be, Bonnie?
+I'm in Omaha.
+
+[02:38:54] Art Bell:  
+Omaha. All right.
+
+[02:38:54] Caller 8:  
+What I'm assuming might be another Ground Zero. Would it be, Bonnie?
+
+[02:38:58] Art Bell:  
+Well, it sure was-
 
 [02:38:58] Bonnie Ramthun:  
-Well, it sure was once.
+Yeah.
 
-[02:38:59] Caller 8:  
-Was it?
+[02:38:59] Art Bell:  
+Once was, at-
 
 [02:38:59] Bonnie Ramthun:  
-Sure was once.
+It sure was once.
 
 [02:39:00] Caller 8:  
 I have a curiosity question. I hope they'll be spilling the beans. But as far as protecting ourselves, did they consider our bodies of water upstream from dams as a potential critical site to protect?

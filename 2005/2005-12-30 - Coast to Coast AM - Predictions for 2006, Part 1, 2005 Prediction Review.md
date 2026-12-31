@@ -2536,10 +2536,10 @@ Okay, my prediction is that sometime during this year, Iran and, like Israel, wi
 That's certainly possible.
 
 [01:45:30] Caller 45 (Chris):  
-In some type of war, and I think the country just started is not with Iran. I think it's. I think they are going to join with another country, such as Russia or Saudi Arabia, and.
+In some type of war, and I think the country just started is not with Iran. I think it's. I think they are going to join with another country, such as Russia or Saudi Arabia, and they'll go at-
 
 [01:45:45] Art Bell:  
-Think all of this? Do you think it would turn into a broader Middle East conflict?
+Do you think all of this- Do you think it would turn into a broader Mideast conflict?
 
 [01:45:49] Caller 45 (Chris):  
 I think it's going to be a more. It's going to be type. It's going to be a more of a war motivated by religious beliefs, of course, and it's going to be all because the Palestinians want the ultimate land of Israel, and the Muslims want them to be off the map.

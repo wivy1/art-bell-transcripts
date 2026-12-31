@@ -440,7 +440,13 @@ Basically, the go- oh, well, go ahead. It's the government set aside its own pro
 Oh my God!
 
 [00:35:39] Jim Sanders:  
-Right, the story that that broke that where the FBI and the Department of Justice and the White House and everybody else figured out, oh, it's this guy. My name. It was. It was in the March 10th, 1997, front page, Riverside Press Enterprise. My when they found my name, where it said James Sanders, just to the left of it was investigative reporter James Sanders. Throughout the entire four years of the case, they refused to acknowledge that they could see those two words, investigative reporter. Yes, and if they couldn't see those two words, then everything they did in seizing all the stuff-the my phone records and FedEx records and everything-that allowed them to find one of my most significant source. Every that would all been illegal, and they'd had to throw it out. But if they simply couldn't see those two words in that newspaper, we even took it into court, and my attorney takes it up to the judge and points us, see, Judge, right there. and the judge. So what? So that's the kind of stuff that we had to deal with, including the purging of the jury of anybody who was smart enough, which doesn't take a lot of brains to figure out that the government may cover up. And the judge intensely interviewed everybody, threw out more than half the juror on her own jury pool on her own because she only wanted jurors who believed that the government couldn't engage in a cover up. She said, "I will not have a jury in my room in which any juror believes that the government is capable of doing such a thing."
+Right, the story that that broke that where the FBI and the Department of Justice and the White House and everybody else figured out, oh, it's this guy. My name. It was. It was in the March 10th, 1997, front page, Riverside Press Enterprise. My when they found my name, where it said James Sanders, just to the left of it was investigative reporter James Sanders. Throughout the entire four years of the case, they refused to acknowledge that they could see those two words, investigative reporter.
+
+[00:36:13] Art Bell:  
+Yes.
+
+[00:36:14] Jim Sanders:  
+And if they couldn't see those two words, then everything they did in seizing all the stuff-the my phone records and FedEx records and everything-that allowed them to find one of my most significant source. Every that would all been illegal, and they'd had to throw it out. But if they simply couldn't see those two words in that newspaper, we even took it into court, and my attorney takes it up to the judge and points us, see, Judge, right there. and the judge. So what? So that's the kind of stuff that we had to deal with, including the purging of the jury of anybody who was smart enough, which doesn't take a lot of brains to figure out that the government may cover up. And the judge intensely interviewed everybody, threw out more than half the juror on her own jury pool on her own because she only wanted jurors who believed that the government couldn't engage in a cover up. She said, "I will not have a jury in my room in which any juror believes that the government is capable of doing such a thing."
 
 [00:37:24] Art Bell:  
 You know, guys. Once I would say that. Hold on a second. I would say there was a day in my life, and I'm pretty old now, 70. There was a day in my life when I never, in a million years, would believe the government was capable of a cover-up. In fact, when the FBI would come out and you know do their little speech as they used to do in the older days about who they just caught, I bought every you know word, hook, line, and sinker. The government, I mean, this was America. There are government. They can't do any wrong. So there was a day like that in America for those of us who were old enough, and that day is not today.
@@ -590,13 +596,22 @@ Jeff says hi. Great show. Sorry if I missed out. Could you please ask your guest
 Well, that's easy. It was an amateur cameraman. We don't yet have his name. I'm working as hard as I can to get it. I'll either have it before the end of the year, or we won't be able to get it.
 
 [00:48:05] Art Bell:  
-All right. So this got pride from the hands of the FBI.
+All right. So this got pried from the hands of the FBI.
 
 [00:48:09] Jim Sanders:  
 Yes.
 
+[00:48:10] Art Bell:  
+Mm-hmm.
+
 [00:48:11] William Birnes:  
-Jim knew where the file was, where this video was located, and basically asking about that file, making a mandatory request for material in that file. That's what pried it out of the FBI's hands.
+Jim knew where the file was,
+
+[00:48:12] Jim Sanders:  
+Yeah, good luck now, you know.
+
+[00:48:13] William Birnes:  
+Where this video was located, and basically asking about that file, making a mandatory request for material in that file. That's what pried it out of the FBI's hands.
 
 [00:48:24] Art Bell:  
 All right.
@@ -800,7 +815,13 @@ Right. And the disc itself stamped on the disc is the word declassified. So this
 Right? And all the code numbers that are required to you know for it being part of the Flight 800 investigation, that code number's on there. The code number for my mandatory request, that number is on there. So that is a legitimate video, and there's just no way for them to wiggle out of that.
 
 [00:59:40] Art Bell:  
-Okay, real quick, Jocko says, Art, did he appeal the conviction? I mean, oh yeah. If true, the judge ought to be disbarred. There's no way to lose that appeal if what he said is true.
+Okay, real quick, Jocko says, Art, did he appeal the conviction? I mean,
+
+[00:59:45] Jim Sanders:  
+Oh yeah.
+
+[00:59:45] Art Bell:  
+If true, the judge ought to be disbarred. There's no way to lose that appeal if what he said is true.
 
 [00:59:52] Jim Sanders:  
 Yeah, it was appealed to the Second Circuit, and amazingly, Judge Sotomayor, before she was in the Supreme Court, Was the only actual member of the Second Circuit there? The other couple retired old guys who were there, and they altered the transcript of the trial.
@@ -1244,10 +1265,16 @@ Okay. Obviously late to the program.
 I caught it from the beginning, but maybe I wasn't listening.
 
 [01:24:41] Art Bell:  
-Okay. Why is it only coming out now? A good question. This was wrestled from the FBI when Bill Birnes and Jim. I'm sorry,
+Okay. Why is it only coming out now? A good question. This was wrestled from the FBI when? Bill Birnes and-
+
+[01:24:51] Jim Sanders:  
+Oh yeah,
+
+[01:24:51] Art Bell:  
+And Jim, I'm sorry.
 
 [01:24:52] Jim Sanders:  
-Years, but it took until April of this year.
+For 19 years, but it took until April of this year.
 
 [01:24:55] Art Bell:  
 Okay, April of this year is when they got it from the FBI caller.
@@ -1283,7 +1310,7 @@ Sorry. Anyway, so I was working as a jet engine assembler a few years before tha
 Right.
 
 [01:26:24] Caller 5:  
-I followed that TWA 800 very closely at the time and wanted to ask Jim if he knew that the senior software designer for the Aegis missile system was in the man was on that plane.
+I followed that TWA 800 very closely at the time and wanted to ask Jim if he knew that the senior software designer for the Aegis missile system was in the manif- was on that plane.
 
 [01:26:41] Jim Sanders:  
 No, I did not know that. If I knew it, I've forgotten. But I don't think I would have forgotten something like that.
@@ -1646,10 +1673,25 @@ Hey, welcome back.
 Thank you.
 
 [01:47:12] Caller 14 (Arjuna):  
-I just want to relay a story that my brother-in-law told me all those years ago when TWA 800 was shot down. Both he and a friend witnessed the flight being shot down by a missile, and they both contacted the FBI. No one ever called them back, and they did this repeatedly. They just didn't seem interested.
+I just want to relay a story that my brother-in-law told me all those years ago when TWA 800 was shot down.
 
-[01:47:30] Art Bell:  
-Gentlemen, that's very common, right? A lot of that went on. Absolutely.
+[01:47:17] Art Bell:  
+Mm-hmm.
+
+[01:47:18] Caller 14 (Arjuna):  
+Both he and a friend witnessed the flight being shot down by a missile, and they both contacted the FBI. No one ever called them back, and they did this repeatedly.
+
+[01:47:28] Art Bell:  
+Yeah. There was a lot of that.
+
+[01:47:29] Caller 14 (Arjuna):  
+They just didn't seem interested.
+
+[01:47:31] Art Bell:  
+Mm-hmm. Gentlemen, that's very common, right? A lot of that went on.
+
+[01:47:36] William Birnes:  
+Absolutely.
 
 [01:47:37] Jim Sanders:  
 Yeah, and when they went, as we said before, when they got an actual, really critical witness report that they couldn't deal with, they just altered it.
@@ -1874,7 +1916,10 @@ They did. They did as well as TWA. But and Jim can take it after this. But Boein
 Gentlemen, you know, other than your video, which is blockbuster stuff, and is going to blow the lid off this, the other thing that I heard that really impressed me tonight was, why didn't they ground the fleet until they knew what the hell happened?
 
 [02:07:09] Jim Sanders:  
-Yeah, exactly. Boeing, they were a powerful company, and still are, of course. And they finally kind of. My interpretation is they kind of finally had it up to here on there, and they growled very loudly to the defense attorneys and to the government. If you knock off this crap, you don't knock off this crap. We are going to have go to court, and we will have a missile defense. And at that point, everybody came to terms. TWA, a very weak company, particularly after the shootdown, they had the goods on the federal government every night. Their number two legal person met with my informant and other people that were TWA within the NTSB investigation, and they tracked the cover-up. They tracked all of the alterations and all you know everything that they were doing. So they had basically a criminal case going against the FBI and the NTSB, but they were too weak to growl and make anything happen. Yeah, all right.
+Yeah, exactly. Boeing, they were a powerful company, and still are, of course. And they finally kind of. My interpretation is they kind of finally had it up to here on there, and they growled very loudly to the defense attorneys and to the government. If you knock off this crap, you don't knock off this crap. We are going to have go to court, and we will have a missile defense. And at that point, everybody came to terms. TWA, a very weak company, particularly after the shootdown, they had the goods on the federal government every night. Their number two legal person met with my informant and other people that were TWA within the NTSB investigation, and they tracked the cover-up. They tracked all of the alterations and all you know everything that they were doing. So they had basically a criminal case going against the FBI and the NTSB, but they were too weak to growl and make anything happen. Yeah.
+
+[02:08:24] Art Bell:  
+All right.
 
 [02:08:24] William Birnes:  
 And they were basically forced out of business. And the other piece of evidence too, which is important, is the actual debris field where the crash material came down. And what Jim found out, again as a crash scene investigator, is that the records of the debris field, the official NTSB records of where the debris was lying on the bottom of the ocean floor, that was altered after the fact to comport with a mechanical causation for the crash. The big thing that comes down first from the aircraft is the number three engine, which, if the center wing tank exploded, the number three engine wouldn't be knocked off the wing. I mean, and they altered those records.
@@ -1889,7 +1934,13 @@ Hello. Great show as always.
 Thank you.
 
 [02:09:22] Caller 18 (Bob):  
-My name is Bob. I'm calling from Lawrence, Massachusetts, and I have a two-part question for your guests, please. Okay. The first part is: Was there any debris of the plane wreckage found at the crash site? And the second part of the question is: If there was, and it could have been analyzed by an independent private science group could it have been determined whether it was a missile or a spock that caused the crash?
+My name is Bob. I'm calling from Lawrence, Massachusetts, and I have a two-part question for your guests, please.
+
+[02:09:30] Art Bell:  
+Okay.
+
+[02:09:30] Caller 18 (Bob):  
+The first part is: Was there any debris of the plane wreckage found at the crash site? And the second part of the question is: If there was, and it could have been analyzed by an independent private science group could it have been determined whether it was a missile or a spark that caused the crash?
 
 [02:09:51] Jim Sanders:  
 Right, that's an easy one. Part of SEAL Team Six was at was in the area that night, and no other divers were allowed into the area for the first 72 hours. I had a Coast Guard source who was at the dock, part of the guard detail. Don't know where the dock was, but when all of these missile parts were brought up and brought in by a Coast Guard cutter, loaded onto trucks and taken off, and this guy said, and I got this from his best friend, not from him directly, that they were lined up. That detail was lined up and told that if any of it began to leak, they were all going to Leavenworth, and their pensions were gone.

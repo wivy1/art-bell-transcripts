@@ -1279,7 +1279,13 @@ Now, let me say this. There are certain ordinances and things like that that wil
 One other thing, I had a Ouija board night.
 
 [01:27:56] Art Bell:  
-All right, sir, I'm sorry, we're not going to have time for that. We did cover Ouija, but David, we're right up at the top of the hour, so hang loose a few moments. We'll be back to you. Okay. This is CBC.
+All right, sir, I'm sorry, we're not going to have time for that. We did cover Ouija, but David, we're right up at the top of the hour, so hang loose a few moments. We'll be back to you.
+
+[01:28:05] David Scott:  
+Okay.
+
+[01:28:06] Art Bell:  
+This is CBC.
 
 To her, with regard to any Dreamland topic, and she's got a documentary called A Strange Harvest back in 1993 that is available for $35. Glimpses of Other Realities, which is a tremendous book with very careful graphic documentation, which costs $45. If you would like to correspond with her or order one of those books, you can write to her, Linda Moulton Howe, H-O-W-E, Post Office Box 538, Huntingdon. That's H-U-N-T-I-N-G-D-O-N, Huntingdon Valley, Pennsylvania, ZIP code 19006. That's Linda Moulton Howe, Post Office Box 538, Huntingdon Valley, Pennsylvania, ZIP code 19006.
 
@@ -1395,10 +1401,34 @@ Therefore, they're programmed.
 I have the same exact problem. On the one hand, you're saying everything is predestined, and they're going to have to learn this lesson. That's the one hand, but the other hand, you're saying there's free choice, and they don't have to do it that way.
 
 [01:40:24] David Scott:  
-No, there is absolutely no predestination at all. You have certain weaknesses, certain characteristics that you're inherently born with. Certain things that you need to learn and understand. Those things may- certain incidences in your life may be permitted to occur in order for you to have a greater understanding or learn a greater lesson. It's not like you come to this Earth and it's already planned out every experience, everything that's going to happen, as though that it was set in motion. And that's astrology. Well,
+No, there is absolutely no predestination at all. You have certain weaknesses, certain characteristics that you're inherently born with. Certain things that you need to learn and understand. Those things may- certain incidences in your life may be permitted to occur in order for you to have a greater understanding or learn a greater lesson. It's not like you come to this Earth and it's already planned out every experience, everything that's going to happen, as though that it was set in motion. And that's astrology.
 
-[01:41:09] Caller 14:  
-How about the chemical imbalance and so forth? Like they've tested if you have a high dosage of testosterone, you know that you do become violent and aggressive, and you know if we're all comprised of chemicals, and I don't believe we're all the same. You know, you have varying degrees from one spectrum to the other. That some people come into this world with violence already imbruted in them.
+[01:41:08] Caller 14:  
+Well, how about the chemical imbalance and so forth? Like they've
+
+[01:41:11] David Scott:  
+Mm-hmm.
+
+[01:41:11] Caller 14:  
+Tested if you have a high dosage of testosterone,
+
+[01:41:14] David Scott:  
+Uh-huh.
+
+[01:41:15] Caller 14:  
+You know that you do become violent and aggressive,
+
+[01:41:18] David Scott:  
+Right.
+
+[01:41:19] Caller 14:  
+And you know if we're all comprised of chemicals, and I don't believe we're all the same. You know, you have varying degrees from one spectrum to the other.
+
+[01:41:28] David Scott:  
+Right.
+
+[01:41:28] Caller 14:  
+That some people come into this world with violence already inbredded in them.
 
 [01:41:32] David Scott:  
 Oh, absolutely. And we're-
@@ -1751,7 +1781,16 @@ Well, not all paths are equal, and that isn't what I said. They all lead to a sp
 However, does that mean everyone who happens to believe in a Buddha or another sort of God- are they going to go to hell because they don't happen to believe in Jesus Christ?
 
 [01:58:05] Caller 21 (Todd):  
-Well, what I believe we're judged on is that which we know. If they've been told of the gospel and they refuse Jesus Christ and believe in the other and exclude Jesus Christ, then yes, they will. If they've heard the truth and denied it. But, but Jesus says, “No one gets to the Father but through me.” And if they haven't heard that, I don't know what the answer is. Well, they'll go to hell or not.
+Well, what I believe we're judged on is that which we know. If they've been told of the gospel and they refuse Jesus Christ and believe in the other and exclude Jesus Christ, then yes, they will. If they've heard the truth and denied it. But, but Jesus says, “No one gets to the Father but through me.” And if they haven't heard that, I don't know what the answer is.
+
+[01:58:29] David Scott:  
+Well-
+
+[01:58:29] Caller 21 (Todd):  
+They'll go to hell or not.
+
+[01:58:30] Art Bell:  
+All right, thank you.
 
 [01:58:30] David Scott:  
 What you're saying is that if a missionary went to China and taught people the gospel of Jesus Christ and they refused to believe that and cling to their own belief system at that moment, then they've had their chance.

@@ -133,10 +133,16 @@ I've watched it obviously countless times throughout the course of my life, and 
 Ken, you know what really bothers me? If we were to get the equivalent of the Patterson film today, and we got it digitally, nobody would believe it. And I say that because we live in a time of CGI that is so good that it can be made to be better than the real thing because they get all the exact angles they want. I saw the recent earthquake film, and do you see that San Andreas?
 
 [00:22:31] Ken Gerhard:  
-No,
+No.
 
 [00:22:32] Art Bell:  
-Oh no, that was the king of CGI. They destroyed California, and it was so real that you know you were sitting on the edge of your seat. I mean, that's how good CGI is. So if we got a modern equivalent to the Patterson film, I think that people would shoot holes in it because it's just so easy now to fake. Not then, but now.
+Oh no.
+
+[00:22:32] Ken Gerhard:  
+Mm-mm. I haven't seen that one yet.
+
+[00:22:32] Art Bell:  
+That was the king of CGI. They destroyed California, and it was so real that you know you were sitting on the edge of your seat. I mean, that's how good CGI is. So if we got a modern equivalent to the Patterson film, I think that people would shoot holes in it because it's just so easy now to fake. Not then, but now.
 
 [00:22:59] Ken Gerhard:  
 Yeah, absolutely. And for that reason, I actually disregard a lot of the photographic evidence, or I should say, I debunk a lot of the photographic evidence that I'm given these days because a lot of it has been manufactured. You know, it is very easy for someone with the skill and the software to devise something like that, but in 1967, that wasn't the case. And you know, Patterson, people that knew Roger Patterson thought he was a stand. You know, he was a bit of a character, but he was a very simple man. And I you know, I honestly don't think that he had the resources and the mind to conceive of a hoax that brilliant. And you know, furthermore, Art, there have been physical anthropologists that have studied that film and much smarter than I am, and experts in biomechanics who've studied it and have determined that the figure in the film is moving in a very non-human fashion. Its mode of locomotion, although it is bipedal, is very different from a human's, and it actually corresponds exactly with what you would have to have to propel a bipedal hominid that weighs several hundred pounds through those forests.
@@ -536,8 +542,14 @@ Nothing like the travel gnome.
 [01:24:44] Ken Gerhard:  
 No, not at all. Completely different.
 
-[01:24:47] Art Bell:  
-Okay. First-time caller line. You're on the air with Ken. Hi. Hello. First-time caller line. This is your big chance. Going once, going twice, gone. Hi, Winter Haven, Florida. You are on the air.
+[01:24:48] Art Bell:  
+All right. Yeah, okay.
+
+[01:24:50] Ken Gerhard:  
+I think-
+
+[01:24:50] Art Bell:  
+First-time caller line. You're on the air with Ken. Hi. Hello. First-time caller line. This is your big chance. Going once, going twice, gone. Hi, Winter Haven, Florida. You are on the air.
 
 [01:25:07] Caller 2:  
 Hey, Art, how are you tonight?
@@ -603,7 +615,7 @@ Well, so again, he had a .22 with him. Is that what you said?
 Yes, he was going squirrel hunting.
 
 [01:31:41] Art Bell:  
-Got it.
+Got it. Got it.
 
 [01:31:42] Caller 3 (Paul):  
 And he only had a single shot .22.
@@ -612,7 +624,13 @@ And he only had a single shot .22.
 Right.
 
 [01:31:45] Caller 3 (Paul):  
-He didn't have a hard rifle, and he told me this story from the time I was a kid. Going out into the woods, I go out walking with him, and it bothered him so bad if a hawk or an eagle circled overhead, it would trouble him. He said, "You know, I really hate that," because he thought this thing was going to carry him off. He felt like it had that kind of power, and he described it as having bat-like wings folded around it and approximately the height of a man. He had 20/15 vision. The other thing I wanted to tell you is, I was in Point Pleasant, the very first of the year 1970, because they had another flare-up of the Mothman type sightings.
+He didn't have a hard rifle.
+
+[01:31:46] Art Bell:  
+Right.
+
+[01:31:47] Caller 3 (Paul):  
+And he told me this story from the time I was a kid. Going out into the woods, I go out walking with him, and it bothered him so bad if a hawk or an eagle circled overhead, it would trouble him. He said, "You know, I really hate that," because he thought this thing was going to carry him off. He felt like it had that kind of power, and he described it as having bat-like wings folded around it and approximately the height of a man. He had 20/15 vision. The other thing I wanted to tell you is, I was in Point Pleasant, the very first of the year 1970, because they had another flare-up of the Mothman type sightings.
 
 [01:32:39] Art Bell:  
 Yeah, it's interesting. They seem to come in groups, don't they?
@@ -620,11 +638,11 @@ Yeah, it's interesting. They seem to come in groups, don't they?
 [01:32:46] Caller 3 (Paul):  
 Well, yes, they do.
 
-[01:32:50] Art Bell:  
-But Ken, you know, with so many sightings like this, you must have some insight into are these transdimensional or are they some prehistoric carryover we just haven't cornered?
+[01:32:46] Ken Gerhard:  
+Yeah, that does seem to be the pattern. Mm-hmm.
 
-[01:33:05] Caller 3 (Paul):  
-It's a big Earth.
+[01:32:50] Caller 3 (Paul):  
+But Ken, you know, with so many sightings like this, you must have some insight into are these transdimensional or are they some prehistoric carryover we just haven't cornered? It's a big Earth.
 
 [01:33:06] Art Bell:  
 It is, Ken. It's a fair question. I know you can't really answer it, but do you have any clues?

@@ -2242,7 +2242,7 @@ Never.
 There's been a lot, you know. I give my own blood to myself.
 
 [02:09:02] Art Bell:  
-Yeah,
+Yeah. Smart.
 
 [02:09:02] Caller 27 (Juanita):  
 There's a lot of people that won't take other people's blood, and what are the Jehovah Witnesses and a couple other religions?
@@ -2377,25 +2377,25 @@ I probably wouldn't.
 You wouldn't?
 
 [02:13:22] Caller 27 (Juanita):  
-No, although I do know that porcine valves are you know the closest.
+No, although I do know that porcine valves are, you know, the closest thing-
 
 [02:13:26] Art Bell:  
 Yeah, we're talking about an entire pig heart here.
 
 [02:13:29] Caller 27 (Juanita):  
-I don't. Well, the pig heart.
+I don't- Well, the pig heart-
 
 [02:13:32] Art Bell:  
 Is that a yes or no?
 
 [02:13:33] Caller 27 (Juanita):  
-To R, so.
+That's the closest to ours, so-
 
 [02:13:35] Art Bell:  
 So maybe.
 
 [02:13:35] Caller 27 (Juanita):  
-No, I don't think I would.
+No, I don't think I would. I think I'd rather die.
 
 [02:13:36] Art Bell:  
 No, you wouldn't. All right, all right. Well, I hear you. Thank you very much for the call. We got a break here at the bottom of the hour. I'm Art Bell.
@@ -2604,7 +2604,7 @@ On that, I'll stick now. I would like to be.
 All right, all right, sir.
 
 [02:26:15] Caller 29 (Amos):  
-I would like to offer to be on the program some night.
+I would like to offer to be on the program some night when you have calls.
 
 [02:26:17] Art Bell:  
 Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's 1 in 1,000, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
