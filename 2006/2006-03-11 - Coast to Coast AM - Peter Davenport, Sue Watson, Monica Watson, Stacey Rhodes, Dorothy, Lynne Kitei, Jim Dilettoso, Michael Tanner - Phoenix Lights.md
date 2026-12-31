@@ -794,7 +794,7 @@ No, I'm in Tucson, Arizona.
 Tucson. Okay. We've got a little crackle on the line from there.
 
 [00:50:29] Sue Watson:  
-Yeah, we're trying to get rid of it here.
+Yeah, we were trying to get rid of it here.
 
 [00:50:32] Art Bell:  
 I see. All right. Well, let us begin then, Peter. Why don't you do the interview? Sue, you're first.
