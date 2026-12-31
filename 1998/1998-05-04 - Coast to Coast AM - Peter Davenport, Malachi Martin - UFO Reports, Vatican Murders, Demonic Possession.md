@@ -101,13 +101,13 @@ Well, the only way I can answer that question without sort of sensationalism, Ar
 750%?
 
 [00:09:33] Malachi Martin:  
-About 750, judging by figures, and this is in the northeast corner of America, the tri-state area essentially, although takes in outlying areas too. But then the types of possession we have now: the two phenomena are very interesting. We have the phenomenon of the twenty-something or thirty-something that comes and says, "Look, Father, I want to such and such a job, or I want to get this particular woman. I want to make this marriage.
+About 750, judging by figures, and this is in the northeast corner of America, the tri-state area essentially, although takes in outlying areas too. But then the types of possession we have now: the two phenomena are very interesting. We have the phenomenon of the twenty-something or thirty-something that comes and says, "Look, Father, I wanted such and such a job, or I wanted to get this particular woman. I want to make this marriage.
 
 [00:10:03] Art Bell:  
 Yes,
 
 [00:10:03] Malachi Martin:  
-I want this money, and I made a pact with Satan, with the devil, and I got it, and now he won't let go of me." This didn't occur before, in my experience, that in the limited experience I had. And secondly, then there's the-
+I wanted this money, and I made a pact with Satan, with the devil, and I got it, and now he won't let go of me." This didn't occur before, in my experience, that in the limited experience I had. And secondly, then there's the-
 
 [00:10:22] Art Bell:  
 This is how recent this phenomenon? How recent?
@@ -410,7 +410,7 @@ They of course put him in the Vatican prison, which they have, and they call in 
 And then they are turned over to Italian authority.
 
 [00:33:25] Malachi Martin:  
-Yes, normal evil, normal values.
+Yes, they are. Normal evil, normal values.
 
 [00:33:30] Art Bell:  
 Normal evil?
@@ -539,7 +539,7 @@ Only under certain conditions.
 Help me understand what conditions those would be. In other words,
 
 [00:44:58] Malachi Martin:  
-This he must state explicitly as follows. Put it in my language. I paraphrase it, but accurately. What I'm about to tell you is something I say as the successor of Peter, and I say it with the authority of Christ as his vicar on earth to be held by all the faithful as a matter of profound, divine, Roman Catholic faith. He must say that now. John Paul II has never said that about anything, even about the ordination of men and women.
+The conditions are this: he must state explicitly as follows. Put it in my language. I paraphrase it, but accurately. What I'm about to tell you is something I say as the successor of Peter, and I say it with the authority of Christ as his vicar on earth to be held by all the faithful as a matter of profound, divine, Roman Catholic faith. He must say that now. John Paul II has never said that about anything, even about the ordination of men and women.
 
 [00:45:36] Art Bell:  
 So then he can do that on the one hand, though he hasn't done it, and on the other can sit down with a voodoo priest.
@@ -710,7 +710,7 @@ Please, if you can, tell us who are the advisers that's in quotes that recommend
 That's right. That's right. He, you see, the Pope has a theological commission of his own. 30 men usually. Some of them are not Catholic. Some of them don't even believe in God. What? Some of them certainly, you know, leave much to be desired because the practice of Catholicism, as such, and then there's that that factor number one. Number two, in the immediate entourage of the Pope, if you look at the people he frequents with daily, there is no shining light that you say, "Gosh, that's a holy man. That's an observant man. That's somebody you can look to for principles, Catholic principles." There is nobody like that. Anybody like that who had power has had his wings shorn. Well shorn off him, and I remember talking to one of them recently, face to face. And he said, "Look, as a cardinal, what can I do? I have been stripped of all power." I said, "Eminence, you can die. You can give testimony with your blood." At which he was mute.
 
 [00:58:32] Art Bell:  
-No, certainly was. What do you see for the future of the papacy? This man is frail. I don't know how long he will be with us. If there are hands manipulating what's occurring behind the scenes, what do you think comes next?
+I'm certain he was. What do you see for the future of the papacy? This man is frail. I don't know how long he will be with us. If there are hands manipulating what's occurring behind the scenes, what do you think comes next?
 
 [00:58:52] Malachi Martin:  
 Well, I can have lurid thoughts, or I can have sort of passive pacifist thoughts. I know that he himself intends to, if that has any valency at all, he intends to live past the Y2K moment.
@@ -779,13 +779,13 @@ Sure, and not merely about the Y2K aspect.
 And that's exactly right. And there may be, I'm beginning to discern good cause to be worried about it.
 
 [01:02:19] Malachi Martin:  
-There is, there is, there is very good cause to be concerned about it. Art, I'll tell you, it is now what the fourth or the fifth, isn't it?
+There is, there is, there is very good cause to be concerned about it. Art, I'll tell you, it is now what the fourth or the fifth, isn't it? Of May.
 
-[01:02:29] Art Bell:  
-It's now the fifth most time zone.
+[01:02:30] Art Bell:  
+It's now the fifth, most time zones, yeah.
 
-[01:02:34] Malachi Martin:  
-1998, and it's on your show. If I'm alive, I'll be then seventy-nine, and well, and we are talking. It will be a totally changed international scene and a very changed USA. And I'm willing to make a modest bet of $5 with you on that, about a very serious matter. And it will be the end of the papacy as we know it, and of the institutional organization as we know it. There will be an underground church, which there exists already.
+[01:02:32] Malachi Martin:  
+Fifth of May, 1998, and it's on your show. If I'm alive, I'll be then seventy-nine, and well, and we are talking. It will be a totally changed international scene and a very changed USA. And I'm willing to make a modest bet of $5 with you on that, about a very serious matter. And it will be the end of the papacy as we know it, and of the institutional organization as we know it. There will be an underground church, which there exists already.
 
 [01:03:25] Art Bell:  
 Most endings are the beginning of something else.
@@ -1214,7 +1214,13 @@ Hello. Where are you?
 This is Zip from Juneau, and I have two quick questions for your guest.
 
 [01:30:22] Art Bell:  
-Oh, Juneau, Alaska, the wet capital of Alaska. Yes, sir.
+Oh, Juneau, Alaska, the wet-
+
+[01:30:24] Caller 2 (Zip):  
+Yes.
+
+[01:30:24] Art Bell:  
+The wet capital of Alaska. Yes, sir.
 
 [01:30:26] Caller 2 (Zip):  
 It does rain here quite a bit.
@@ -1223,7 +1229,7 @@ It does rain here quite a bit.
 Well, rain, rain. We're all. By the way, we're 79% water, and the rest is love. So it all runs down water.
 
 [01:30:35] Caller 2 (Zip):  
-Well, I'm not going to call to talk about Bible or beliefs. I know where you stand on that, and I've accepted Christ in my heart. And I know when I die, I know where I'm going. So what I wanted to ask you, sir, was: Have you ever considered that UFOs might be the mythology of the 20th century? Sees how each civilization, when it's reached pinnacle before it fell, it always had created its belief system around its technology. And since our God is our technology, wouldn't it be, you know, just sane to assume that we would create gods and its messengers and the image of technology?
+Well, I'm not going to call to talk about Bible or beliefs. I know where you stand on that, and I've accepted Christ in my heart. And I know when I die, I know where I'm going. So what I wanted to ask you, sir, was: Have you ever considered that UFOs might be the mythology of the 20th century? Seems how each civilization, when it's reached its pinnacle before it fell, it always had created its belief system around its technology. And since our God is our technology, wouldn't it be, you know, just sane to assume that we would create gods and its messengers and the image of technology?
 
 [01:31:10] Malachi Martin:  
 Yes, yes. Yes, I have thought of it as that, but in that I put the Star Trek series, you know, and a lot of the science fiction, that it is the created mythology based on our technological advances. Yes, as a mythology, but jeepers creepers, pardon my language, Art. What a poor mythology compared to Greek and Roman and Indian mythology, you know, the richness of that mythology, the lessons for human beings, even in the myths of the Greek gods and legends. There are such lessons about human moral behaviour and human behaviour as such, but in Star Trek or in such productions, it's sort of a dry dust mythology that has none of the old moralizing, and I love the word moralizing, and I love moralizing tales. It has none of that, and therefore I haven't got much attraction to. But I agree with you; it is a mythology created by our technology.
@@ -2037,6 +2043,9 @@ All right. East of the Rockies, you're on the air with Father Malachi Martin. He
 
 [02:06:36] Caller 11:  
 Hello. Good morning.
+
+[02:06:37] Malachi Martin:  
+Morning.
 
 [02:06:37] Art Bell:  
 Good morning, sir. Where are you?

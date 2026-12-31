@@ -20,7 +20,13 @@ Hi, Art. Very pleased and happy to be on your network.
 Happy to have you. I, as I said at the beginning of the program, I was close by or not that far away when Three Mile Island occurred, and my memory of it is anger. I remember being angry about what was reported as the whole thing came down, and then later the slowly leaking reality of what had happened and the real danger. Now, I guess all I can say is Scott, tell us what you know.
 
 [00:08:52] Scott Portzline:  
-Well, you had every right to be angry during the first day of the accident, which was Wednesday, March 28, 1979. The utility GPU and Metropolitan Edison were constantly downplaying the incident, saying it's just an incident, a very minor thing. Meanwhile, the reactor was highly out of control. In fact, it was out of control for approximately 12 hours, and they had no idea of how they were going to get it under control or the condition exactly of the fuel, which was melting. In fact, fuel melted twice. So the press releases and conferences that started that morning were a pack of lies. And to some degree, the public relations people for GPU knew that they were lying. See, I had every right to be angry. In fact, the press over the next 48 hours, became so upset with GPU that they would literally go on the radio and television in this area, saying, "Here's what the company is saying, and here's something different that the Nuclear Regulatory Commission is saying. You decide which is best for you."
+Well, you had every right to be angry during the first day of the accident, which was Wednesday, March 28, 1979. The utility GPU and Metropolitan Edison were constantly downplaying the incident, saying it's just an incident, a very minor thing. Meanwhile, the reactor was highly out of control. In fact, it was out of control for approximately 12 hours, and they had no idea of how they were going to get it under control or the condition exactly of the fuel, which was melting. In fact, fuel melted twice. So the press releases and conferences that started that morning were a pack of lies. And to some degree, the public relations people for GPU knew that they were lying.
+
+[00:09:41] Art Bell:  
+Mm-hmm.
+
+[00:09:41] Scott Portzline:  
+So you had every right to be angry. In fact, the press over the next 48 hours, became so upset with GPU that they would literally go on the radio and television in this area, saying, "Here's what the company is saying, and here's something different that the Nuclear Regulatory Commission is saying. You decide which is best for you."
 
 [00:10:02] Art Bell:  
 Yes. Can you tell us before we get into motivation or whether it might have been sabotage or whatever? Can you give us a chronology of what actually happened at Three Mile Island? Technically, what occurred?
@@ -65,7 +71,7 @@ Okay. All right. So then, where was the danger? It should have, in an hour and a
 Right. Well, they lost the ability to feed it emergency feed water, and the reason that happened was emergency feed water valves were closed. They still don't know why those valves were closed. In fact, they still don't know for sure why the condensing polisher system failed, which led to the turbine trip and so forth.
 
 [00:13:25] Art Bell:  
-Right. So the valves that should put emergency cooling water in. We're close, and they couldn't get any cooling water to it, so the scram sequence was now blown completely, and this reactor was beginning to do what? Get hotter and hotter and hotter. What?
+Right. So the valves that should've put emergency cooling water in were closed, so they couldn't get any cooling water to it, so the scram sequence was now blown completely, and this reactor was beginning to do what? Get hotter and hotter and hotter. What?
 
 [00:13:44] Scott Portzline:  
 Yes, very rapidly. The pressure goes up, the temperature goes up. You're losing your cooling out the top, so you're having steam voids appearing in the system and through the piping, and now you can't even pump water because you have voids where there's steam. You can't pump steam, and you can't pump vacuum, and you can't pump air.
@@ -709,6 +715,9 @@ Because now that kind of depends which way the wind's blowing at any given momen
 [01:07:32] Scott Portzline:  
 Well, in actuality, we are all downwind of some hazard or another, whether it's a toxic waste site or a nuclear plant. The Nuclear Regulatory Commission, for years, has dismissed our need for potassium. I think it's called potassium iodide, and that would prohibit the uptake of radioactive iodine into our thyroid gland.
 
+[01:07:56] Art Bell:  
+Mm.
+
 [01:07:56] Scott Portzline:  
 That's the only thing that you can do to protect yourself besides running away from the direction of the release.
 
@@ -728,10 +737,7 @@ Exactly.
 All right.
 
 [01:09:33] Scott Portzline:  
-We need to contact our legislators, state and federal legislators. We, our inspector, he is my senator, and he's quite a bit involved with terrorism and the abuse of power with the FBI. Yet I sat in his office and had to basically threaten to expose their lack of concern in handling the documents I was giving them with exposure to national news media, and that was the only way they were even willing to listen to what I had to say. But it still went in one ear and out the other. So it's very difficult. That's why I'm going to the public. The public needs to do the work now and contact their legislators and let people know that this is a vital matter
-
-[01:10:16] Scott Portzline:  
-Of national security.
+We need to contact our legislators, state and federal legislators. We, our inspector, he is my senator, and he's quite a bit involved with terrorism and the abuse of power with the FBI. Yet I sat in his office and had to basically threaten to expose their lack of concern in handling the documents I was giving them with exposure to national news media, and that was the only way they were even willing to listen to what I had to say. But it still went in one ear and out the other. So it's very difficult. That's why I'm going to the public. The public needs to do the work now and contact their legislators and let people know that this is a vital matter of national security.
 
 [01:10:18] Art Bell:  
 Well, it absolutely is, and I want to remind everybody in the audience right now: If you go to my website, we've got a link to Scott's, and he's got some very chilling photographs up there of nuclear power plants and of a gate that's open about half the day. Just wait till you see some of those photographs. And back to the lines, I guess. West of the Rockies, you're on the air with Scott Portzline. Hi.
@@ -1199,10 +1205,10 @@ Is still employed at Three Mile Island.
 He was employed there wearing his ankle bracelet while the court saw fit to keep him away from people. The plant said you can keep working here. Absolutely, the fitness for duty programs are ineffective to some degree.
 
 [01:35:12] Art Bell:  
-Just listen to some degree.
+Just listen to "some degree." How-
 
 [01:35:15] Scott Portzline:  
-They do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel in 40 days, exactly 40 days after the Three Mile Island accident. Reactor operators at Surrey, Virginia, sabotage new fuel assemblies by dumping something like draino into the water.
+Well, they do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel in 40 days, exactly 40 days after the Three Mile Island accident. Reactor operators at Surrey, Virginia, sabotage new fuel assemblies by dumping something like draino into the water.
 
 [01:35:40] Art Bell:  
 Great.
@@ -1238,7 +1244,13 @@ Yes, and so what my suggestion is that they are using the secondhand smoke concl
 Bamboozled. All right, thank you.
 
 [01:37:39] Scott Portzline:  
-Your caller offers a great deal of insight there, Art. Yeah, it may not just be a simple conspiracy, but the timing does reflect the fact that there's been a great deal of radiation released around the world with the atmospheric bomb testing going back into the '40s. Which had to be stopped. That's how serious it was. You know, the military can get away with a lot of things. So when they make the military change their procedures, it had to be serious. When they used to do testing, the Rochester, New York Kodak plant actually had film destroyed from fallout, at least on one occasion that I know of.
+Your caller offers a great deal of insight there, Art.
+
+[01:37:42] Art Bell:  
+Yeah.
+
+[01:37:42] Scott Portzline:  
+And it may not just be a simple conspiracy, but the timing does reflect the fact that there's been a great deal of radiation released around the world with the atmospheric bomb testing going back into the '40s. Which had to be stopped. That's how serious it was. You know, the military can get away with a lot of things. So when they make the military change their procedures, it had to be serious. When they used to do testing, the Rochester, New York Kodak plant actually had film destroyed from fallout, at least on one occasion that I know of.
 
 [01:38:14] Art Bell:  
 Film destroyed from
@@ -1469,7 +1481,7 @@ I don't know too much about it.
 Well, I just was informed over summer that not too long ago there was some kind of explosion there, some hydrogen explosion.
 
 [01:47:04] Scott Portzline:  
-Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cask. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. But what that does indicate is, if you have a commando style attack, and let's say they're doing it through stealth, someone could use a small charge to gain access to some of the locked doors, and they could blow the door open. Navy SEAL team, and this was brought up at one of the hearings, could render these locked doors useless within 15 seconds. But the NRC has recently seen fit to do away with the locked door requirements, and now players can leave their doors unlocked if they wish to.
+Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cask. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. But what that does indicate is, if you have a commando style attack, and let's say they're doing it through stealth, someone could use a small charge to gain access to some of the locked doors, and they could blow the door open. Navy SEAL team, and this was brought up at one of the hearings, could render these locked doors useless within 15 seconds. But the NRC has recently seen fit to do away with the locked door requirements, and now plants can leave their doors unlocked if they wish to.
 
 [01:48:30] Art Bell:  
 Why- We seem to be going in reverse. Why is it?

@@ -254,7 +254,25 @@ But I mean, we're talking about scientists who are supposed to be dedicated to t
 I would characterize it, I will characterize it as utter fraud. And in fact, the fraud magnifies itself as every year goes by. For the following reason, in the beginning, they thought, well, we can get away with this, or a lower echelon person perhaps thought, look, my boss doesn't want to see these results looking positive, so I'll make them look the way we all know they are, namely, they can't possibly be anything here, so let's just wash it away. You have to understand, these people did not believe they had a positive result; they believed that they just had a result that looked sort of positive, but it didn't matter anyway, so why not fudge it? Okay, that's what they thought.
 
 [00:37:48] Art Bell:  
-Why not fudge it? Why not fudge it, Doctor? I mean, you heard me at the bottom of the hour. We've got palls of dirty air hanging above our cities. Right, we're burning fossil fuels that have a limit. It's not an infinite resource. It's a finite resource.
+Why not fudge it? Why not fudge it, Doctor? I mean, you heard me at the bottom of the hour. We've got palls of dirty air
+
+[00:37:55] Eugene Mallove:  
+Right.
+
+[00:37:55] Art Bell:  
+Hanging above our
+
+[00:37:56] Eugene Mallove:  
+Right.
+
+[00:37:56] Art Bell:  
+Cities.
+
+[00:37:57] Eugene Mallove:  
+Right.
+
+[00:37:58] Art Bell:  
+We're burning fossil fuels that have a limit. It's not an infinite resource. It's a finite resource.
 
 [00:38:06] Eugene Mallove:  
 Exactly.
@@ -782,7 +800,16 @@ Greetings, Art, and the doctor from the internet.
 Where are you, sir?
 
 [01:23:27] Caller 1:  
-I'm in cyberspace. Okay. All right. I turn. I'm on your website, and when you do get a chance, tell us exactly where that link is. The Need More Energy seems to go to health food, not to the doctor's site.
+I'm in cyberspace.
+
+[01:23:29] Eugene Mallove:  
+Okay.
+
+[01:23:29] Art Bell:  
+All right. Turn-
+
+[01:23:30] Caller 1:  
+I'm on your website, and when you do get a chance, tell us exactly where that link is. The Need More Energy seems to go to health food, not to the doctor's site.
 
 [01:23:38] Art Bell:  
 If you would please turn your audio down.
@@ -1415,7 +1442,13 @@ All right. Well, if there were a crack team, if there were a crack team and the 
 Wow.
 
 [02:05:35] Eugene Mallove:  
-Without question. Okay. I have zero question about that. Okay. Based on what we know now, if you're talking about the practicalities of how is little company A dealing with this and investments and licenses and all this other business,
+Without question. Okay. I have zero question about that.
+
+[02:05:38] Art Bell:  
+Okay.
+
+[02:05:38] Eugene Mallove:  
+Based on what we know. Now, if you're talking about the practicalities of how is little company A dealing with this and investments and licenses and all this other business,
 
 [02:05:51] Art Bell:  
 Yes,
@@ -1463,10 +1496,34 @@ The following heating season. Well, I'm no. I'm optimistic. I'm not saying we're
 Okay, that would be a very big step. All right, caller. Does that answer your question?
 
 [02:08:28] Caller 7 (Richard):  
-Yes. One more a comment, I guess. I think if you put a tax on it, one year at a time. I don't know. I don't want to be taxed at all. Frankly, the free energy,
+Yes. One more a comment, I guess. I think if you put a tax on it, one year at a time-
 
-[02:08:37] Eugene Mallove:  
-This free freedom that we're to have-it's kind of like the free information that we have. We now have virtually free information, correct? Despite the fact that we have small charges for web access.
+[02:08:33] Eugene Mallove:  
+I don't know.
+
+[02:08:34] Caller 7 (Richard):  
+To-
+
+[02:08:34] Eugene Mallove:  
+I don't want to be taxed at all.
+
+[02:08:35] Caller 7 (Richard):  
+Yeah, I know, but I'm afraid that-
+
+[02:08:36] Eugene Mallove:  
+Frankly, the free energy, this free freedom
+
+[02:08:38] Caller 7 (Richard):  
+I know.
+
+[02:08:38] Eugene Mallove:  
+That we're going to have-
+
+[02:08:39] Caller 7 (Richard):  
+But-
+
+[02:08:39] Eugene Mallove:  
+It's kind of like the free information that we have. We now have virtually free information, correct? Despite the fact that we have small charges for web access.
 
 [02:08:47] Art Bell:  
 Oh, yeah, but they're busily trying to figure out ways to tax it, and they're talking about a per-bit tax over modems.
@@ -1514,10 +1571,16 @@ We have the very, very real opportunity to eliminate that inexorable climb of th
 Well, it's somewhat academic anyway, since it is my understanding that in about 40 years we will exhaust present supplies of readily available petroleum.
 
 [02:11:33] Eugene Mallove:  
-That's generally agreed, but you know, there's some new theories about even that. You know, there's a deep earth gas theory of Tommy Gold of Cornell, and there's some evidence for it that states the following: the Earth may be saturated with primordial methane. Okay, and Gold has been right about many things in the past. He's a very brilliant man. So, in theory, there might be an almost inexhaustible source of methane. And he even goes further. He says that oil is not really biogenic. It didn't come exclusively from fossil decay. Right. It was produced within the Earth.
+That's generally agreed, but you know, there's some new theories about even that. You know, there's a deep earth gas theory of Tommy Gold of Cornell, and there's some evidence for it that states the following: the Earth may be saturated with primordial methane. Okay, and Gold has been right about many things in the past. He's a very brilliant man. So, in theory, there might be an almost inexhaustible source of methane. And he even goes further. He says that oil is not really biogenic. It didn't come exclusively from fossil decay.
+
+[02:12:09] Art Bell:  
+Right.
+
+[02:12:09] Eugene Mallove:  
+It was produced within the Earth.
 
 [02:12:11] Art Bell:  
-Right.
+All right.
 
 [02:12:11] Eugene Mallove:  
 So, in some sense, that might not be true. But certainly, we all have to agree: as the population of the Earth expands, we cannot realistically continue to burn fossil fuels. You can just see it in the cities. Numerous tens of thousands of deaths every year occur. We believe due to small particulates in the atmosphere.
@@ -2291,7 +2354,13 @@ Well, I was hoping to help you out a little bit. I've been listening to your sho
 What ideas, sir?
 
 [02:54:24] Caller 21:  
-Well, for example, you take an idea like space people. Space people? Well, space machines, spaceships, space people. You see, when they get challenged, the idea that there has never really been, in any kind of diggings, we've got diggings of bringing men up from millions of years ago or whatever. In all the archaeological studies, with all these spacecrafts,
+Well, for example, you take an idea like space people.
+
+[02:54:29] Art Bell:  
+Space people?
+
+[02:54:29] Caller 21:  
+Well, space machines, spaceships, space people. You see, when they get challenged, the idea that there has never really been, in any kind of diggings, we've got diggings of bringing men up from millions of years ago or whatever. In all the archaeological studies, with all these spacecrafts,
 
 [02:54:46] Art Bell:  
 Yes,
@@ -2312,13 +2381,19 @@ Well, how do you know we don't? You say that on display, we don't. That's true i
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:56:03] Art Bell:  
-To the phones west of the Rockies, you're high.
+To the phones. West of the Rockies, you're- Hi.
 
-[02:56:05] Caller 22 (Morris the Cat):  
-Hey, how's it going, sir?
+[02:56:06] Caller 22 (Morris the Cat):  
+Hey, how's it going, Art?
 
-[02:56:08] Art Bell:  
-It's going, sir. Turn it off, actually, all the way off.
+[02:56:07] Art Bell:  
+It's going, sir.
+
+[02:56:08] Caller 22 (Morris the Cat):  
+Let me turn this down here real quick.
+
+[02:56:10] Art Bell:  
+Turn it off, actually, all the way off.
 
 [02:56:12] Caller 22 (Morris the Cat):  
 What?

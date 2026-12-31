@@ -92,13 +92,19 @@ And the security level or the level of military preparedness that may have been 
 Are you talking about the DEFCON level?
 
 [00:06:17] Peter Davenport:  
-The DEFCON level, the defense condition. It is our belief that
+The DEFCON level, the defense condition. It is our belief, and we have-
 
 [00:06:22] Art Bell:  
-All right, all right, that's where I want to stop you. Okay, we're going to hang up the audience here. Stay right where you are, Peter Davenport. The was simultaneously going on at Cheyenne Mountain and elsewhere. We'll ask in a moment. Or and how to see them is stuck with a Ryder truck in the state of Virginia with a bad tire in the middle of a snowstorm, and he called us on a cellular phone. So there you have it. Mark Smith will not be with us this evening. He will be tending to his bad back, trying to get his vehicle out of the snow in Virginia, and we will schedule him for a future Dreamland. Just thought you'd want to know. In the meantime, go to my website and take a look at the link I've got up there. If you jump over to that, you'll see what human auras really look like, courtesy of whoever put that website up. It is a superb example of human auras. That's at `www.artbell.com`, and it's there right now. Go take a look. In the meantime, Peter Davenport is here, and I guess to keep the train of continuity on track, we will pick up with the whole Phoenix business. Now, March 13th, something gigantic was over the city of Phoenix. 2 million people below. Something really, really big. It wasn't flares, and apparently there was more than just that going on at that moment. What else was happening, Peter? Cheyenne Mountain? What's going on?
+All right, all right, that's where I want to stop you.
+
+[00:06:24] Peter Davenport:  
+Okay.
+
+[00:06:25] Art Bell:  
+We're going to hang up the audience here. Stay right where you are, Peter Davenport. The was simultaneously going on at Cheyenne Mountain and elsewhere. We'll ask in a moment. Or and how to see them is stuck with a Ryder truck in the state of Virginia with a bad tire in the middle of a snowstorm, and he called us on a cellular phone. So there you have it. Mark Smith will not be with us this evening. He will be tending to his bad back, trying to get his vehicle out of the snow in Virginia, and we will schedule him for a future Dreamland. Just thought you'd want to know. In the meantime, go to my website and take a look at the link I've got up there. If you jump over to that, you'll see what human auras really look like, courtesy of whoever put that website up. It is a superb example of human auras. That's at `www.artbell.com`, and it's there right now. Go take a look. In the meantime, Peter Davenport is here, and I guess to keep the train of continuity on track, we will pick up with the whole Phoenix business. Now, March 13th, something gigantic was over the city of Phoenix. 2 million people below. Something really, really big. It wasn't flares, and apparently there was more than just that going on at that moment. What else was happening, Peter? Cheyenne Mountain? What's going on?
 
 [00:08:15] Peter Davenport:  
-Yeah. Well, I should get my disclaimers in first. Are all of what I'm about to say may be the product of pure coincidence? We don't know. It's an angle that we have been working on quietly for the last six or eight months, ever since that massive sighting over Phoenix on the 13th of March. But there are four things that happened that night. Whether they're related or not, we're still trying to put the pieces together. But this is how we look at the situation. Of course, the major sighting over Phoenix, in my opinion, it was the most massive, most dramatic sighting in the history of modern ufology.
+Yeah. Well, I should get my disclaimers in first, Art. All of what I'm about to say may be the product of pure coincidence. We don't know. It's an angle that we have been working on quietly for the last six or eight months, ever since that massive sighting over Phoenix on the 13th of March. But there are four things that happened that night. Whether they're related or not, we're still trying to put the pieces together. But this is how we look at the situation. Of course, the major sighting over Phoenix, in my opinion, it was the most massive, most dramatic sighting in the history of modern ufology.
 
 [00:08:50] Art Bell:  
 Sure.
@@ -260,10 +266,16 @@ The number in Seattle of the hotline is area code 206-722-3000, and they can con
 All right, and we'll get that on again later. If everybody will get a pencil and a paper ready, Peter. In the meantime, something occurred in Maine just a few days ago, and we have just enough time to get that on.
 
 [00:21:47] Peter Davenport:  
-Yeah, this was an interaction between a young gal and with her brother, with something up over Standish, Maine. Let me just play the tape, and then if we have time left over, we can talk about it. Sure, here we go.
+Yeah, this was an interaction between a young gal and with her brother, with something up over Standish, Maine. Let me just play the tape, and then if we have time left over, we can talk about it.
 
-[00:22:01] Unknown Speaker 2 (recording):  
-We break in, and my brother saw something that he thought was an airplane, and he said he thinks that's an airplane. And I said I don't know, I can't see it. And then we got there, like it wasn't too high up in there. It looked like maybe three telephone poles up in there, and it wasn't moving. So I pulled over, put my hazards on, and looked up above me, and there was it was almost it looked like it was almost shaped like a square, like a diamond, but with a very vague, like maybe octagon thing around it.
+[00:21:59] Art Bell:  
+Sure, go ahead.
+
+[00:21:59] Peter Davenport:  
+Here we go.
+
+[00:22:06] Unknown Speaker 2 (recording):  
+And my brother saw something that he thought was an airplane, and he said he thinks that's an airplane. And I said I don't know, I can't see it. And then we got there, like it wasn't too high up in there. It looked like maybe three telephone poles up in there, and it wasn't moving. So I pulled over, put my hazards on, and looked up above me, and there was it was almost it looked like it was almost shaped like a square, like a diamond, but with a very vague, like maybe octagon thing around it.
 
 [00:22:36] Peter Davenport (recording):  
 Mm-hmm.
@@ -376,10 +388,10 @@ One center. This tape is made from the unaltered master tape. The date 3-8-94. T
 Have you heard anything about these lights that are flickering up here in the, what is it, the east-southeast area? It's like a group. It's there. It looks like a string of Christmas lights that's way up in the sky. And we wondered if you'd heard anything about it.
 
 [00:27:26] Unknown Speaker 4 (recording):  
-No, it's fine.
+Not a thing.
 
 [00:27:27] Holly Graves (recording):  
-Wow, you might not have had somebody take a look. It's different. I've never seen anything like it. The air was like, you didn't get used to it at all. I don't know. It's strange. But it's right out east southeast, just way up, and it's just like a circle of a lot of different lights. And it's different than any airplane.
+Wow, you might ought to have somebody take a look. It's different. I've never seen anything like it. The air was like, you didn't get used to it at all. I don't know. It's strange. But it's right out east southeast, just way up, and it's just like a circle of a lot of different lights. And it's different than any airplane.
 
 [00:27:49] Unknown Speaker 4 (recording):  
 Your address, please.
@@ -562,13 +574,16 @@ Yeah, we've got them checking it out. They say it's something to do with radio t
 It has something to do with what?
 
 [00:32:08] Unknown Speaker 4 (recording):  
-Radio towers down in the area. They're in the air.
+Radio towers down in the area.
+
+[00:32:11] Unknown Speaker 8 (recording):  
+They're in the air.
 
 [00:32:12] Unknown Speaker 7 (recording):  
 Why don't you tell them what you saw?
 
 [00:32:15] Unknown Speaker 8 (recording):  
-Okay, that was at a real high hill.
+Okay, I was at a real high hill.
 
 [00:32:17] Unknown Speaker 4 (recording):  
 Mhm.
@@ -1313,7 +1328,13 @@ Okay.
 What'd you see?
 
 [01:09:45] Unknown Speaker 28 (recording):  
-Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city. We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
+Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city.
+
+[01:09:59] Peter Davenport (recording):  
+Uh-huh.
+
+[01:10:00] Unknown Speaker 28 (recording):  
+We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
 [01:10:35] Peter Davenport (recording):  
 Uh huh.
@@ -1331,7 +1352,13 @@ I descended through 9,500 feet, and I was looking at it, and it was above us. Cl
 Mm hmm.
 
 [01:11:14] Unknown Speaker 28 (recording):  
-Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball, and then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
+Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball.
+
+[01:12:04] Peter Davenport (recording):  
+Uh-huh.
+
+[01:12:05] Unknown Speaker 28 (recording):  
+And then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
 
 [01:12:29] Art Bell:  
 A fluorescent swirl.
@@ -1621,7 +1648,37 @@ Okay. It kind of it felt like that, but only it wasn't something. I may seem a l
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
 [01:31:11] Unknown Speaker 30 (recording):  
-Well, what freaks me out was after that happened, after I felt something pass through the truck and move my body, I reached up and I turned my ignition key and nothing of it. Didn't break. It didn't anything. The truck was on me, and all it was stopped up. Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it. And I couldn't move my hand. I went to turn the key, and I couldn't move my hand. I wasn't scared or anything at the time. I was perfectly calm.
+Well, what freaks me out was after that happened, after I felt something pass through the truck, I couldn't move my body.
+
+[01:31:19] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:31:20] Unknown Speaker 30 (recording):  
+I went to turn my ignition. The first thing I thought was, "Oh man, my truck stalled," you know? And I- Or, first I reached up and I turned my ignition key and nothing happened.
+
+[01:31:30] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:31:31] Unknown Speaker 30 (recording):  
+I mean, it didn't click, it didn't anything. The truck was on the hill. It was stopped dead.
+
+[01:31:34] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:31:35] Unknown Speaker 30 (recording):  
+Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it.
+
+[01:31:45] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:31:47] Unknown Speaker 30 (recording):  
+And I couldn't move my hand. I went to turn the key, and I couldn't move my hand.
+
+[01:31:51] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:31:53] Unknown Speaker 30 (recording):  
+I wasn't scared or anything at the time. I was perfectly calm.
 
 [01:31:56] Peter Davenport (recording):  
 Yeah.

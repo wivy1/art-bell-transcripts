@@ -262,13 +262,13 @@ Okay.
 Do you have a feeling? Are you aware of the 911 call that my brother made?
 
 [00:26:24] Edward A. Dames:  
-I'm aware of the information. It's important for you to understand that when my company prosecutes or executes a mission like this, we go into the problem with no preconceived notions whatsoever. Right,
+I'm aware of the information. It's important for you to understand that when my company prosecutes or executes a mission like this, we go into the problem with no preconceived notions whatsoever.
 
 [00:26:38] Kathy Kramer:  
-I understand.
+Right, I understand.
 
 [00:26:39] Edward A. Dames:  
-So, although we may have ideas ourselves, for instance, I really believe that TWA 800 was subject to a bomb attack. But when we remove a few, it was a broken piece of the aircraft. When we go into a problem like this, I actually thought, just intuitively, that your brother may have been just taken off and went into hiding somewhere, as people do occasionally.
+So, although we may have ideas ourselves, for instance, I really believe that TWA 800 was subject to a bomb attack. But when we remote viewed it, it was a broken piece of the aircraft. When we go into a problem like this, I actually thought, just intuitively, that your brother may have been just taken off and went into hiding somewhere, as people do occasionally.
 
 [00:27:04] Art Bell:  
 Yep.
@@ -334,10 +334,22 @@ In in in a in a logical way, it does. But the last you know, each response we ge
 Well, let's get back to the basics. The basics are that that your brother was involved in a relationship. He knew the people he knew. He knew the people that were in the van with him, and one of those people pulled the trigger on him in his own car, transported the body to Montana. That is what we stand. My company stands by. We have other information, but the information will have to pass to you as and and law enforcement officials privately.
 
 [00:32:02] Art Bell:  
-All right, Ed. How should the chronology of that go? In other words, should you speak first with law enforcement or concurrently with Kathy and law enforcement concurrently? Concurrently. When will your company or you be ready to do that?
+All right, Ed. How should the chronology of that go? In other words, should you speak first with law enforcement or concurrently with Kathy-
+
+[00:32:12] Edward A. Dames:  
+Concurrently.
+
+[00:32:12] Art Bell:  
+And law enforcement concurrently?
+
+[00:32:14] Edward A. Dames:  
+Concurrently.
+
+[00:32:15] Art Bell:  
+When will your company or you be ready to do that?
 
 [00:32:19] Edward A. Dames:  
-We have some information that we could pass to Kathy post taste. We'd like to get an investigation going. There's information that would be that could start this rolling, and I think we'll start with Ventura County or something like that. But it's really, I think it's Kathy's call. It's Kathy's call what to do with the information and whether or not to pursue it and whether or not to trust PSI TECH those kinds of things.
+We have some information that we could pass to Kathy posthaste. We'd like to get an investigation going. There's information that would be that could start this rolling, and I think we'll start with Ventura County or something like that. But it's really, I think it's Kathy's call. It's Kathy's call what to do with the information and whether or not to pursue it and whether or not to trust PSI TECH those kinds of things.
 
 [00:32:49] Art Bell:  
 Kathy.
@@ -553,10 +565,22 @@ That's correct.
 This object will, in effect, burn up, or disintegrate in the atmosphere, but not so totally that it will not deliver to the Earth a plant pathogen, which will begin killing all green things, starting in Africa and spreading. Is that about correct?
 
 [00:52:13] Edward A. Dames:  
-That's correct. Spreading rapidly. All right. Now, luckily, yes, that's the kind of thing I mean that I that I'm. That's bigger than an earthquake. And by the way, we can do earthquakes and geophysical events. We we and we really can't.
+That's correct. Spreading rapidly.
+
+[00:52:17] Art Bell:  
+Um, all right.
+
+[00:52:19] Edward A. Dames:  
+Now, luckily, yes, that's the kind of thing I mean that I that I'm. That's bigger than an earthquake. And by the way, we can do earthquakes and geophysical events. We- and we really can. And-
 
 [00:52:30] Art Bell:  
-Okay, but but let me stop you and ask you. Everybody pounds on me, and I know on you on the website and all the rest of it for timelines. What is your best guess with regard to when we will begin to observe the first effects in Africa?
+Okay, but let me stop you and ask you.
+
+[00:52:32] Edward A. Dames:  
+Mm-hmm.
+
+[00:52:33] Art Bell:  
+Everybody pounds on me, and I know on you on the website and all the rest of it for timelines. What is your best guess with regard to when we will begin to observe the first effects in Africa?
 
 [00:52:47] Edward A. Dames:  
 The we know that we're facing the beginning of a global economic collapse because of disease, not just plant diseases, in summer of next year. So we expect to see dying plants by this time summer.
@@ -1117,7 +1141,13 @@ Well, it'll be '98, where we will no longer be training in Beverly Hills office 
 So wherever you are, you'll be on the web.
 
 [01:50:51] Edward A. Dames:  
-I'll be I'll be on the web and on this phone, probably talking to you. All right. AM waves propagate.
+I'll be on the web and on this phone, probably talking to you-
+
+[01:50:55] Art Bell:  
+All right.
+
+[01:50:55] Edward A. Dames:  
+As long as AM waves propagate.
 
 [01:50:57] Art Bell:  
 All right. This may be too political, but it is an obvious question: if the world is going to face the kind of food shortages that you're talking about, and soon, then there are considerations with regard to Red China, what used to be the Soviet Union, all the remaining nuclear weapons. One good reason to have a big war, Ed, has always been, other than religion, food. And what will happen geopolitically, do you think, once this catastrophe begins to unfold?
@@ -1267,10 +1297,16 @@ I'm familiar with rumors and and conspiracies surrounding the word Montauk and t
 Huh. Okay. Well, supposedly, I've been to a couple of his seminars, and he claims to be one of the remote viewers that was used out there. He states that the space-time continuum disruption that occurred in 43 and 83 at the Montauk Experiment is what allowed a gateway for ETs to be able to come to Earth.
 
 [02:03:41] Art Bell:  
-All right. Anything to that, or is that part of the rumor, conspiracy stuff? It
+All right. Anything to that, or is that part of the rumor, conspiracy stuff, Ed?
 
 [02:03:45] Edward A. Dames:  
-Ho hum. It's what can I say? Is it what can how can I comment on something like that?
+Ho hum.
+
+[02:03:48] Art Bell:  
+Ho hum.
+
+[02:03:48] Edward A. Dames:  
+It's- what can I say? Is it what can how can I comment on something like that?
 
 [02:03:54] Art Bell:  
 Have you ever looked at the Philadelphia Experiment?
@@ -1540,7 +1576,13 @@ All right, go ahead.
 I'm wondering if you are in the act of remote viewing, and your body is disturbed, can you be separated or lose your consciousness?
 
 [02:16:12] Edward A. Dames:  
-No, you're thinking of altered states. Okay. In remote, in using technical remote viewing, you're extremely alert. It's very much like working a math problem. Think of that. It's it might be a little difficult for someone to get your attention. They may have to call your name twice. But you'd have to do the same thing if you're working a math problem or engrossed in a book. Very high attention.
+No, you're thinking of altered states.
+
+[02:16:16] Caller 6 (Bill):  
+Okay.
+
+[02:16:17] Edward A. Dames:  
+In remote, in using technical remote viewing, you're extremely alert. It's very much like working a math problem. Think of that. It's it might be a little difficult for someone to get your attention. They may have to call your name twice. But you'd have to do the same thing if you're working a math problem or engrossed in a book. Very high attention.
 
 [02:16:37] Caller 6 (Bill):  
 Okay, I got one other thing. I'm reading a book now called Meditative States in Tibetan Buddhism, and it talks about formless absorption. And if you can hone that discipline, would that help me in your discipline?
@@ -2496,7 +2538,7 @@ Hey, Charles from Portland.
 Hi, Charles.
 
 [03:10:26] Caller 20 (Charles):  
-Graduate.
+PSI TECH graduate.
 
 [03:10:27] Art Bell:  
 Yes, sir.

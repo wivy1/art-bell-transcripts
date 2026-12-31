@@ -1201,7 +1201,31 @@ All right, we're going to go into a pretty rough area here for a moment, and I d
 Yes, I am.
 
 [01:32:17] Art Bell:  
-All right. Here's a fax from somebody that I want to read, and then I want to follow it. "Dear Art, please ask Mr. Taylor if, in his travels, he's observed or gained knowledge of things relating to what I call Art Bell calls the quickening." We've had a lot of people on this program in the past talk about earth changes, disastrous things that are yet to come, and that there may be a future of rather immediate disruption. Al, some pretty awful things coming. And you said it was the single warning that you give people if you travel to the future, you may see some something you don't like at all, right? And that would be disturbing. And so since you have done this so carefully, what can you, if you can, tell us about what is to come?
+All right. Here's a fax from somebody that I want to read, and then I want to follow it. "Dear Art, please ask Mr. Taylor if, in his travels, he's observed or gained knowledge of things relating to what I call Art Bell calls the quickening." We've had a lot of people on this program in the past talk about earth changes, disastrous things that are yet to come, and that there may be a future of rather immediate disruption. Al, some pretty awful things coming. And you said it was the single warning that you give people if you travel to the future,
+
+[01:32:57] Albert Taylor:  
+Mm-hmm.
+
+[01:32:58] Art Bell:  
+You may see something you don't like at all.
+
+[01:33:00] Albert Taylor:  
+Right.
+
+[01:33:01] Art Bell:  
+And that
+
+[01:33:01] Albert Taylor:  
+Right.
+
+[01:33:02] Art Bell:  
+Would be disturbing. And-
+
+[01:33:03] Albert Taylor:  
+Yeah.
+
+[01:33:03] Art Bell:  
+And so since you have done this so carefully, what can you, if you can, tell us about what is to come?
 
 [01:33:13] Albert Taylor:  
 See that that I haven't done as far as what I did see had to do with my life. And, you know, I belong to the International Association of Near-Death Studies, like I mentioned before, which is IANDS. And if you've read a lot of books by the people Betty Eadie, Kimberly Clark Sharp, Hushy Hanta, and a few other people, you'll read that a lot of people have near death and then come back psychic. And the out-of-body experiences I've had aren't quite like that. But see, what I notice is that a lot of these people dwell on doom and gloom, and they predict all these catastrophes and things like that. And me personally, I don't see any reason to tell a person that horrible things are going to happen unless you can do something about it. I'm not into predicting doom and gloom. I do say that we need to
@@ -1492,10 +1516,10 @@ Yeah.
 Yeah, that makes sense. But you apparently don't need it.
 
 [01:48:36] Albert Taylor:  
-No, you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
+No, you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that odd. So that-
 
 [01:49:18] Art Bell:  
-Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
+Is this- You know, normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
 
 [01:49:38] Albert Taylor:  
 Oh yeah, definitely, definitely. My mother did it. She's at 74 years old. She did it and had a wonderful experience with her guardian angel. That's what she calls it, and she's still very, very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until 4 years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say 99% of the time you will have a wonderful eye-opening experience.
@@ -1504,16 +1528,46 @@ Oh yeah, definitely, definitely. My mother did it. She's at 74 years old. She di
 Will it begin the moment you consciously say, "All right, I'm gonna, I'm gonna go with it. I'm, I, I want to come up and I want to go out of my body." Is that when it will begin, or is there a further period of kind of panicked, hard breathe, paralyzed state you've got to go through before it begins?
 
 [01:50:35] Albert Taylor:  
-Well, with practice, you can reduce that time period of that paralysis down to almost nothing. But it takes a little bit of practice. Some people are. I don't want to use the word gifted, but some people are more capable of transitioning that little period of time. I'd say that with a little bit of practice, you may not even feel the paralysis at all. You you your body may drift off to sleep, and you may start rising out of body right away. That happens to me now, where I virtually don't feel the paralysis at all. All right. Let me give this advice to whoever
+Well, with practice, you can reduce that time period of that paralysis down to almost nothing. But it takes a little bit of practice. Some people are. I don't want to use the word gifted, but some people are more capable of transitioning that little period of time. I'd say that with a little bit of practice, you may not even feel the paralysis at all. You you your body may drift off to sleep, and you may start rising out of body right away. That happens to me now, where I virtually don't feel the paralysis at all.
+
+[01:51:06] Art Bell:  
+All right.
+
+[01:51:06] Albert Taylor:  
+And let me give this advice to whoever
 
 [01:51:08] Art Bell:  
-Hold the advice. Hold the advice. Hold the advice. We're at the top of the hour. We'll be right back.
+Hold the advice.
+
+[01:51:09] Albert Taylor:  
+Just doesn't want to experience-
+
+[01:51:10] Art Bell:  
+Hold the advice. Hold the advice. We're at the
+
+[01:51:12] Albert Taylor:  
+Okay.
+
+[01:51:12] Art Bell:  
+Top of the hour. We'll be right back.
 
 [02:00:42] Art Bell:  
 Good morning, everybody. Good to be here. Great to be here, in fact. And we have a special show underway. In answer to nights and nights and nights of questions from my audience about sleep paralysis, I have found Albert Taylor. He has written a book called Soul Traveler. From a very early age, he had death-like night paralysis, sleep paralysis. This is a man who worked on the Stealth F-117 project. A man who worked on SDI, a scientist. A man who began to research what was happening to him from childhood, and now has found that it was the key is the key To what's called OBE or out of body travel, spirit travel, whatever you want to call it, an interesting background, a fascinating man, a fascinating topic. Many, many of you experiencing it. We're going to go to the lines. We've done two hours of setup. If you're just joining the show, you'll have to kind of hang in there with us, and we'll get back to Albert Taylor in a moment.
 
 [02:04:23] Art Bell:  
-If you would like to see more about Albert Taylor and about soul travel, and about his book Soul Traveler, you can go to my website, and we've got an immediate link to jump over to his. If you are a computer type, simply go up to my website at `www.artbell.com`. `www.artbell.com`. If you would like to get Mr. Taylor's book, you are not an easy guy to get hold of, and I really have been trying very very hard to find somebody of your caliber to talk on the subject. It's not easy, and I was sort of panicked over the last few days getting all these calls. And I'm not an expert in this area. You are, and I've already learned a very great deal. Let's take some calls and see what people have to say. All right. Great. Okay, east of the Rockies, you're on the air with Al Taylor. Where are you calling from, please?
+If you would like to see more about Albert Taylor and about soul travel, and about his book Soul Traveler, you can go to my website, and we've got an immediate link to jump over to his. If you are a computer type, simply go up to my website at `www.artbell.com`. `www.artbell.com`. If you would like to get Mr. Taylor's book, you are not an easy guy to get hold of, and I really have been trying very very hard to find somebody of your caliber to talk on the subject. It's not easy, and I was sort of panicked over the last few days getting all these calls. And I'm not an expert in this area. You are, and I've already learned a very great deal. Let's take-
+
+[02:05:10] Albert Taylor:  
+Excellent.
+
+[02:05:10] Art Bell:  
+Let's take some calls and see what people have to say. All right?
+
+[02:05:13] Albert Taylor:  
+Great.
+
+[02:05:14] Art Bell:  
+Okay, east of the Rockies, you're on the air with Al Taylor. Where are you calling from, please?
 
 [02:05:17] Caller 1 (Kim):  
 Hi, I'm Kim. I'm from Minneapolis.
@@ -1552,7 +1606,25 @@ It's so terrifying. You know, I mean, I my whole life I've been so interested in
 Well, what I can say is to quote someone very famous: "The only thing you have to fear is fear itself."
 
 [02:07:13] Art Bell:  
-Yeah, I agree. I agree with this young lady. I'm scared to death of it. And how do you get over that hump? How do you? You know, it's easy to sit here and just talk about, but boy, when that moment comes, it's a terrifying thing. And
+Yeah, I agree. I agree with this young lady. I'm scared to death of it. And
+
+[02:07:18] Albert Taylor:  
+Mm-hmm.
+
+[02:07:19] Art Bell:  
+How do you get over that hump? How do you- You know, it's easy to sit here and just
+
+[02:07:23] Albert Taylor:  
+Right.
+
+[02:07:24] Art Bell:  
+Talk about, but boy, when that moment comes, it's a
+
+[02:07:26] Albert Taylor:  
+Well-
+
+[02:07:26] Art Bell:  
+Terrifying thing. And-
 
 [02:07:27] Albert Taylor:  
 I like to tell my little kitten story for those of you who are cat lovers out there, it's just like this. It's like when you bring a cat home from the pound or something like that, and you let it loose in your house, and it runs around your house, and it finally gets very used to being indoors. But one day you have to go out to the curb to wait for the UPS man, and you leave the door open, and you go out there to the curb. You know, cats how curious they are. They're going to come to the door, and they're going to look out the door and think, "Wow, this is a whole new world out there. I didn't know anything about." But when the UPS man drives up, the rumbling of the truck is going to frighten the cat because it's not familiar with it. It's going to run back in, but eventually it's going to come right back to the door and look outside and realize, "Well, there's no threat now. Nothing's hurt me." And it's going to step out onto the porch, and eventually it's going to step out into the shrubbery near the door, and after a few days of doing this, the cat is going to be down the street, and you won't be able to find it. And that's exactly what we do. The more and more I would come to the door, I sometimes I'd hear the rumbling, sometimes I'd see something, and I panic and run back in. But then I'd realize nothing happened to me, so I'd go further and further, and the further I would go, the more I would understand, and the more confidence I would build, so allowed me to even go even further. So just take it a little bit at a time. You don't have to run into it. And if you feel fear, it's perfectly normal because it's fear of the unknown. But realize that you are safe. Nothing is going to happen to you. You're not going to die. You're not going to be tortured by some demonic beings. You are okay. It's okay.
@@ -2401,13 +2473,25 @@ All right, in that case, let's have you stick around. The phones are going absol
 This is kind of some nice traveling music, isn't it? Astral travel, travel on the astral plane. Soul Traveler is the name of my guest. Guest book, Al Taylor, and he'll be back in a moment.
 
 [03:03:34] Art Bell:  
-Well, we're going to play a little hardball here, Al. All right. Here is the fax. I'll just read it to you as is: "Art, while your guest is very interesting, relating his experiences on OBE or about OBE, I feel he is not telling us about the dark side of this. When you have an OBE, your soul leaves your body. There are disembodied souls that are either lost or evil, and if you're not careful or don't know how to protect yourself, they will try to occupy your body while you are traveling. Please have Al tell us about this, John, in Eagle River, Alaska."
+Well, we're going to play a little hardball here, Al.
+
+[03:03:38] Albert Taylor:  
+All right.
+
+[03:03:39] Art Bell:  
+Here's a fax. I'll just read it to you as is.
+
+[03:03:41] Albert Taylor:  
+Okay.
+
+[03:03:42] Art Bell:  
+"Art, while your guest is very interesting, relating his experiences on OBE or about OBE, I feel he is not telling us about the dark side of this. When you have an OBE, your soul leaves your body. There are disembodied souls that are either lost or evil, and if you're not careful or don't know how to protect yourself, they will try to occupy your body while you are traveling. Please have Al tell us about this, John, in Eagle River, Alaska."
 
 [03:04:14] Albert Taylor:  
-Interesting. You know, I've heard that, but to me, seeing that I have done it so many times-I mean, not just once, not just twice, not even just fifty times-so many times, and none of those things, negative things, have happened. I can only share with someone some experience that I've had, and I haven't had anyone try to take my body. I would say this though, that all spirits you meet aren't forthright and all-knowing and angelic. Of course, they're going to have their human personalities and traits, and they may try to play games with you or something like that. But you got to realize that you're no more defenseless. I mean, you're basically the same as they are, and you break up that. Let's try this.
+Interesting. You know, I've heard that, but to me, seeing that I have done it so many times-I mean, not just once, not just twice, not even just fifty times-so many times, and none of those things, negative things, have happened. I can only share with someone some experience that I've had, and I haven't had anyone try to take my body. I would say this though, that all spirits you meet aren't forthright and all-knowing and angelic. Of course, they're going to have their human personalities and traits, and they may try to play games with you or something like that. But you got to realize that you're no more defenseless. I mean, you're basically the same as they are, and if you wake up to that fact-
 
-[03:05:02] Art Bell:  
-Let's try this. Aside from somebody occupying your body like a burglar sneaking in when you're not home, can there be any harm done to you in the astral plane? In other words, let's say that you're traveling about, and good old Saddam Hussein happens to be traveling about. Comical example, or not so? And can you meet somebody with evil intent?
+[03:05:01] Art Bell:  
+Let's try this. Let's try this. Aside from somebody occupying your body like a burglar sneaking in when you're not home, can there be any harm done to you in the astral plane? In other words, let's say that you're traveling about, and good old Saddam Hussein happens to be traveling about. Comical example, or not so? And can you meet somebody with evil intent?
 
 [03:05:26] Albert Taylor:  
 I would say you could meet evil. You know that you can use that word. I would say that maybe with intent that wasn't in your own best interest. But you have an up on them. The thing that they, if especially if it's a deceased person or spirit, you can always return to the physical. They can't, and you're not that defenseless. If you really understand who and what you are, and who and what they are, you realize that you're very much on equal ground.
@@ -3214,7 +3298,31 @@ Okay, does that make sense to you, Al?
 Yes, yes. You got. Yeah, it's important to stay grounded. You can't just abandon all, all, all thing, all responsibility, and focus on just astral travel or having OBE experiences. It's definitely important to stay grounded because first of all, you have to live and exist in the physical world.
 
 [03:42:26] Art Bell:  
-Right. So it's not the be all and end all. It's simply an explanation. Right. Of something that is real. I mean, we've been hearing from these people all night long, so it's obviously real.
+Right. So it's not the be all and end all. It's
+
+[03:42:28] Albert Taylor:  
+Right.
+
+[03:42:28] Art Bell:  
+Simply an explanation
+
+[03:42:31] Albert Taylor:  
+Right.
+
+[03:42:31] Art Bell:  
+Of something that is real. I mean, I-
+
+[03:42:34] Albert Taylor:  
+Exactly.
+
+[03:42:34] Art Bell:  
+We've been hearing from these people all night long, so it's
+
+[03:42:36] Albert Taylor:  
+Exactly.
+
+[03:42:37] Art Bell:  
+Obviously real.
 
 [03:42:38] Albert Taylor:  
 Exactly.

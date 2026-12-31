@@ -731,16 +731,22 @@ Yep, you too. Thank you. Coming up next is PSI TECH's Major Ed Dames. And finall
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:43:44] Art Bell:  
-It is, and I am now going to issue my standard warning. The material straight ahead in this program is going to be extremely disturbing to some people. We are going to have Ed Dames, PSI TECH's Major Ed Dames, who was actually part of our own government's remote viewer program, and we will endeavor to give you the one and one short version of what remote viewing is here shortly. But we did the U.S. taxpayers. Fact, they did a whole Nightline show about it. Spent millions of dollars over many years on remote viewing. Major Dames was in that program. A remote viewing is able to, and I hope I don't misrepresent this, but look at an object or occurrence anywhere in the world through space and time, into the future, into the past, or look at present situations. Obviously, the military used it for very pragmatic reasons, intelligence work. They used it during the Iraq War, and on and on and on and on. Well, Major Dames has now retired and began a company called PSI TECH, and we'll try and give you an idea of remote viewing, of what it's all about here in a moment. As I said, but there is no doubt about the fact that what you are going to hear tonight is going to be extremely disturbing to some people. And if you have children in the room, act like a parent and get them out. If in fact this kind of information disturbs you get out of the room. Go turn off the radio. Go listen to music, whatever. I don't know. I just serve up that warning because inevitably I'm castigated for presenting this kind of information, and so if you're the kind of person who is disturbed by it, consider yourself to have been warned. Having said that, coming up in a moment, PSI TECH's Major Ed Dames. Well, okay. Now comes Major Ed Dames. Let me tell you a little bit about him. All right. In 1967 through '74, he was U.S. Army, enlisted, airborne infantry, Army Security, that kind of stuff. In '78, he went to ROTC, graduated as a distinguished military graduate, University of California, Berkeley. In '79 through '82, he was with the Second Armored Cavalry Regiment, Nuremberg, Germany, tactical electronics warfare officer. In 1982 through '84, he was U.S. Army Intelligence and Security Command Systems Exploitation Department, a targeting officer. In '84 through '88, he was with the Defense Intelligence Agency (DIA), a director of scientific technical intelligence, training officer, and operations officer. And then '88 through '91, Headquarters Department of the Army's Special Operations. '91, retired from the U.S. Army in the rank of major. His educational background is '74 through '77, UC Berkeley, biophysics. '78, a BA in Chinese, San Francisco State University. Born in Hackensack, New Jersey, in 1949. His home is in Beverly Hills, California, but that's only for one more month. His interests include physical fitness, martial arts, human potential, frontier sciences, religion, fluent in Chinese Mandarin. That certainly may come in handy. Now, as I said earlier, our government for many years spent a lot of money on remote viewing. Ed Dames has taken it to the private sector. Ed Dames, of all the things he's said on this program, the one most disconcerting concerning thing has to do with something that he calls the discontinuity. Now, what does that mean? Well, there is a year past which remote viewers cannot see, or it's kind of like a barrier, at least for a period of years, and they simply have been unable to see what's there until now. Now, a lot of people have speculated the discontinuity might be some sort of pole shift. It might be. What else did we hear? I had a bunch of faxes here about what it might be. People had guessed quite a few things: electromagnetic shift. Going through some faxes, other people have thought a religious event of some sort. You heard somebody mention a cross, and that people would refuse to write their name past a certain year, and so forth and so on. So a lot of people have a lot of guesses, and the guessing, I guess, is about to end. As is the dry weather here; rain is on the way as the El Nino continues to build. San Francisco getting a downpour right now, and I guess it's going to be raining here by tomorrow. Here from Beverly Hills, California, one of the last times we'll be able to introduce him this way is Major Ed Dames. Major, welcome. Good evening.
+It is, and I am now going to issue my standard warning. The material straight ahead in this program is going to be extremely disturbing to some people. We are going to have Ed Dames, PSI TECH's Major Ed Dames, who was actually part of our own government's remote viewer program, and we will endeavor to give you the one and one short version of what remote viewing is here shortly. But we did the U.S. taxpayers. Fact, they did a whole Nightline show about it. Spent millions of dollars over many years on remote viewing. Major Dames was in that program. A remote viewing is able to, and I hope I don't misrepresent this, but look at an object or occurrence anywhere in the world through space and time, into the future, into the past, or look at present situations. Obviously, the military used it for very pragmatic reasons, intelligence work. They used it during the Iraq War, and on and on and on and on. Well, Major Dames has now retired and began a company called PSI TECH, and we'll try and give you an idea of remote viewing, of what it's all about here in a moment. As I said, but there is no doubt about the fact that what you are going to hear tonight is going to be extremely disturbing to some people. And if you have children in the room, act like a parent and get them out. If in fact this kind of information disturbs you get out of the room. Go turn off the radio. Go listen to music, whatever. I don't know. I just serve up that warning because inevitably I'm castigated for presenting this kind of information, and so if you're the kind of person who is disturbed by it, consider yourself to have been warned. Having said that, coming up in a moment, PSI TECH's Major Ed Dames. Well, okay. Now comes Major Ed Dames. Let me tell you a little bit about him. All right. In 1967 through '74, he was U.S. Army, enlisted, airborne infantry, Army Security, that kind of stuff. In '78, he went to ROTC, graduated as a distinguished military graduate, University of California, Berkeley. In '79 through '82, he was with the Second Armored Cavalry Regiment, Nuremberg, Germany, tactical electronics warfare officer. In 1982 through '84, he was U.S. Army Intelligence and Security Command Systems Exploitation Department, a targeting officer. In '84 through '88, he was with the Defense Intelligence Agency (DIA), a director of scientific technical intelligence, training officer, and operations officer. And then '88 through '91, Headquarters Department of the Army's Special Operations. '91, retired from the U.S. Army in the rank of major. His educational background is '74 through '77, UC Berkeley, biophysics. '78, a BA in Chinese, San Francisco State University. Born in Hackensack, New Jersey, in 1949. His home is in Beverly Hills, California, but that's only for one more month. His interests include physical fitness, martial arts, human potential, frontier sciences, religion, fluent in Chinese Mandarin. That certainly may come in handy. Now, as I said earlier, our government for many years spent a lot of money on remote viewing. Ed Dames has taken it to the private sector. Ed Dames, of all the things he's said on this program, the one most disconcerting concerning thing has to do with something that he calls the discontinuity. Now, what does that mean? Well, there is a year past which remote viewers cannot see, or it's kind of like a barrier, at least for a period of years, and they simply have been unable to see what's there until now. Now, a lot of people have speculated the discontinuity might be some sort of pole shift. It might be. What else did we hear? I had a bunch of faxes here about what it might be. People had guessed quite a few things: electromagnetic shift. Going through some faxes, other people have thought a religious event of some sort. You heard somebody mention a cross, and that people would refuse to write their name past a certain year, and so forth and so on. So a lot of people have a lot of guesses, and the guessing, I guess, is about to end. As is the dry weather here; rain is on the way as the El Nino continues to build. San Francisco getting a downpour right now, and I guess it's going to be raining here by tomorrow. Here from Beverly Hills, California, one of the last times we'll be able to introduce him this way is Major Ed Dames. Major, welcome.
 
-[00:49:26] Edward A. Dames:  
+[00:49:24] Edward A. Dames:  
+Good evening, Art.
+
+[00:49:24] Art Bell:  
 Good evening. How are you?
 
-[00:49:26] Art Bell:  
-I'm fine.
+[00:49:26] Edward A. Dames:  
+I'm fine. I would. I have missed your program for quite a number of nights, except for last night. I caught most of that, and it dealt with the topic-
 
-[00:49:27] Edward A. Dames:  
-I would. I have missed for quite a number of nights, except for last night. I caught most of that, and it dealt with the TWA. Yeah, TWA 800, and the topic of perhaps a missile attack.
+[00:49:38] Art Bell:  
+TWA.
+
+[00:49:39] Edward A. Dames:  
+Yeah, TWA 800, and the topic of perhaps a missile attack.
 
 [00:49:43] Art Bell:  
 That's right, and I know that you, of course, disagree with that and have reached other conclusions. We'll get to that, Ed. But listen, we've got a lot of new listeners out there, and they have no idea what remote viewing is. And so, just the short version, if you would. You spent years in the military doing it. Now, years as a civilian, and so tell people what remote viewing really is.
@@ -1307,7 +1313,7 @@ Yes.
 And we finally nailed it down. We cross-checked and double-checked our work, and that's why I'm here tonight to tell you that you know we've got it. We know what we're dealing with now, and we know how to protect yourself. We're pretty sure how to protect people if they choose to protect themselves.
 
 [01:35:11] Art Bell:  
-How widespread will the be? Have you confirmed that it is a complete global event?
+How widespread will the effects be? Have you confirmed that it is a complete global event?
 
 [01:35:20] Edward A. Dames:  
 We don't have 100% certainty on that, but we know it's pretty much global. I can't give you, I can't firmly commit that it's the entire Earth, but it appears to be our my best judgment at this juncture that it appears to affect the entire surface of the Earth.
@@ -1532,7 +1538,7 @@ Ah, because I think that this particular event, there are very few X-rays that h
 All right, how about the first event? Would a house protect one? In other words, if you're indoors, would that be sufficient protection for the first event? Do you think?
 
 [01:58:21] Edward A. Dames:  
-Or I don't know. I just don't know. I know that we'll feel it. I know that it'll be an experience that everybody will unequivocally understand, but I just can't give you the physical parameters of it.
+Art, I don't know. I just don't know. I know that we'll feel it. I know that it'll be an experience that everybody will unequivocally understand, but I just can't give you the physical parameters of it.
 
 [01:58:36] Art Bell:  
 Right. All right. Here's another one then for you, Ed. When this occurs, I think it is true that the side of the Earth facing the Sun when it is struck is the one that is affected. Now, obviously, it could atmospherically, I suppose, affect the entire planet. But generally, the whoosh boom of these particles slamming into the Earth would affect the side facing the Sun when the particles arrive.
@@ -1748,7 +1754,7 @@ No, not at all. I'm looking to build one for myself here. What we're looking at,
 Yes.
 
 [02:20:40] Caller 9 (Dan):  
-And it gone through some pretty extensive training with radiation and EMP pulse and things like this.
+And it gone through some pretty extensive training with radiation and EMF pulse and things like this.
 
 [02:20:48] Art Bell:  
 Right.
@@ -2516,7 +2522,13 @@ Morning, guys. How are you?
 Okay, where are you, sir?
 
 [03:12:31] Caller 23:  
-I'm in San Diego on my way to Temecula. Okay. I'm losing my cell site real quickly, Major. Whatever happened with the Philip Taylor Kramer case? And have you ever remote viewed Bigfoot?
+I'm in San Diego on my way to Temecula.
+
+[03:12:33] Art Bell:  
+Okay.
+
+[03:12:34] Caller 23:  
+I'm losing my cell site real quickly, Major. Whatever happened with the Philip Taylor Kramer case? And have you ever remote viewed Bigfoot?
 
 [03:12:41] Art Bell:  
 All right, Philip Taylor Kramer.

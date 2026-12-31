@@ -32,7 +32,7 @@ We're looking forward to it. And David John Oates always does a great presentati
 Oh yes, and I understand that he's going to have reversals on the last call that Kent made.
 
 [00:05:58] Tim Cannon:  
-Yes, we had dinner with him earlier. He's been working on a feverish.
+Yes, we had dinner with him earlier. He's been working on it feverishly.
 
 [00:06:01] Art Bell:  
 Yeah, I haven't heard those myself. I'd like to hear those myself. All right, Tim. As always, wonderful. Thank you for the great job you're doing.
@@ -143,7 +143,13 @@ He's blown away. He says unequivocal. And what we're doing now is making inroads
 Good.
 
 [00:21:58] Richard C. Hoagland:  
-And showing them this data. And one of the key things we need to do is we need to reach John Holliman, because Holliman posted on the web last week a very important communiqué from Dan Goldin, the administrator of NASA. Right. Remember, NASA is only supposed to give us three shots at Cydonia, and that's it. Malin has said, "Ah, three's enough. You don't need any more." The spacecraft is going to be in this particular orbit for the next five months, from now through September. I think that's five. All right, maybe I'm losing count. Anyway, from now through September, this spacecraft every nine days will pass over Cydonia. So our request to John Holliman, get your faxes ready, is that he call in Goldin and basically make him live up to his promise, which is that he would continue taking pictures of Cydonia until everyone was satisfied. May I see a show of hands as to who is not yet satisfied?
+And showing them this data. And one of the key things we need to do is we need to reach John Holliman, because Holliman posted on the web last week a very important communiqué from Dan Goldin, the administrator of NASA.
+
+[00:22:12] Art Bell:  
+Right.
+
+[00:22:13] Richard C. Hoagland:  
+Remember, NASA is only supposed to give us three shots at Cydonia, and that's it. Malin has said, "Ah, three's enough. You don't need any more." The spacecraft is going to be in this particular orbit for the next five months, from now through September. I think that's five. All right, maybe I'm losing count. Anyway, from now through September, this spacecraft every nine days will pass over Cydonia. So our request to John Holliman, get your faxes ready, is that he call in Goldin and basically make him live up to his promise, which is that he would continue taking pictures of Cydonia until everyone was satisfied. May I see a show of hands as to who is not yet satisfied?
 
 [00:23:00] Art Bell:  
 Well, especially with regard to the first picture and the missing on the sec a third picture.
@@ -365,7 +371,13 @@ Well, thanks.
 And you are now back in the continental U.S.
 
 [00:36:23] Edward A. Dames:  
-I am. I was away for in the Pacific for about three weeks, and actually working in support of part time. Part of that time in support of Project Starman, which is a PSI TECH project. In fact, at one juncture, about a week and a half ago, I was reconnoitering a position in island to and place equipment to support Project Starman. Right. As I've explained before, it deals with contact. And the side of a cliff that I was on gave way, and down I went. And in the middle of this rock slide, as I was grabbing rock, moving rock, sort of going with the flow, it looked like curtains for Doctor Doom because there was a very high precipice ahead. The only thing I could think of was that I was going to die without my Art Bell wristwatch on. That is actually what occurred to me as I just before I reached this precipice.
+I am. I was away for in the Pacific for about three weeks, and actually working in support of part time. Part of that time in support of Project Starman, which is a PSI TECH project. In fact, at one juncture, about a week and a half ago, I was reconnoitering a position in island to emplace equipment to support Project Starman.
+
+[00:36:50] Art Bell:  
+Right.
+
+[00:36:50] Edward A. Dames:  
+As I've explained before, it deals with contact. And the side of a cliff that I was on gave way, and down I went. And in the middle of this rock slide, as I was grabbing rock, moving rock, sort of going with the flow, it looked like curtains for Doctor Doom because there was a very high precipice ahead. The only thing I could think of was that I was going to die without my Art Bell wristwatch on. That is actually what occurred to me as I just before I reached this precipice.
 
 [00:37:19] Art Bell:  
 Oh no!
@@ -419,7 +431,13 @@ Okay. About 1982, there was a breakthrough discovery in a laboratory on the U.S.
 Wow!
 
 [00:39:42] Edward A. Dames:  
-So that was indeed a breakthrough. Prior to that breakthrough, the military was using a team of psychics. These were gifted individuals in an attempt to gain some additional information against very intractable intelligence problems. That was a hit and miss type of a project. It was to a certain degree workable, but nothing like what we have today in terms of technical remote viewing and psychic. All right. I stepped down from a very celestial level of intelligence at the Office of Secretary of Defense, where I was a targeting officer. I chose what intelligence targets this nation would go up against. What kind of missiles foreign countries had?
+So that was indeed a breakthrough. Prior to that breakthrough, the military was using a team of psychics. These were gifted individuals in an attempt to gain some additional information against very intractable intelligence problems. That was a hit and miss type of a project. It was to a certain degree workable, but nothing like what we have today in terms of technical remote viewing and PSI TECH.
+
+[00:40:09] Art Bell:  
+Okay. All right.
+
+[00:40:11] Edward A. Dames:  
+I stepped down from a very celestial level of intelligence at the Office of Secretary of Defense, where I was a targeting officer. I chose what intelligence targets this nation would go up against. What kind of missiles foreign countries had?
 
 [00:40:27] Art Bell:  
 Ed, did you actually make the choices yourself, or did that come fr- I would think a lot of that would have come from on high.
@@ -575,13 +593,19 @@ Art, you remember we did not know at PSI TECH we did not know the contents of th
 Yes, I recall.
 
 [00:58:29] Edward A. Dames:  
-We did. We knew it organic. We knew that it would eventuate in killing plants, but we did not know if we were dealing with a virus, bacteria, fungi, mycoplasma. We had no idea.
+We did. We knew it was organic. We knew that it would eventuate in killing plants, but we did not know if we were dealing with a virus, bacteria, fungi, mycoplasma. We had no idea.
 
 [00:58:41] Art Bell:  
 So now you know it's fungus.
 
 [00:58:44] Edward A. Dames:  
-Now we know it's a fungus, but it's a new genus of fungus. It's probably it's some type of a super blight. And again, we'll work some more on it, but we may be overcome by events because I think this is going to go through certain plant communities like stuff through a goose, beginning in Africa. And again, because it was disseminated so high, it was very high in the atmosphere. We think at least 20,000 feet where we're detecting some of these spores. Then the trade winds will quickly carry this in a matter of oh weeks to the Caribbean and Latin America, so we're dealing with a new genus of fungi, and we may actually just see it occur before PSI TECH finishes any more work on ident on identifying its characteristics. All right. Now, now fungi produce many fungi, many species of fungi produce mycotoxins, and those are poisonous to people. So if you eat, if one ingests an infected plant infected by a fungi that produces mycotoxins, then people and cattle, for instance, will become very ill. So it's you know damned if you do, damned if you don't type of situation with an infected plant. So this is a very serious thing. Whoever you know, whoever sent this special delivery package, engineered it. Quite it was quite an ingenious a thing in terms of a military weapon.
+Now we know it's a fungus, but it's a new genus of fungus. It's probably it's some type of a super blight. And again, we'll work some more on it, but we may be overcome by events because I think this is going to go through certain plant communities like stuff through a goose, beginning in Africa. And again, because it was disseminated so high, it was very high in the atmosphere. We think at least 20,000 feet where we're detecting some of these spores. Then the trade winds will quickly carry this in a matter of oh weeks to the Caribbean and Latin America, so we're dealing with a new genus of fungi, and we may actually just see it occur before PSI TECH finishes any more work on ident on identifying its characteristics.
+
+[00:59:34] Art Bell:  
+All right. Um-
+
+[00:59:35] Edward A. Dames:  
+Now, now fungi produce many fungi, many species of fungi produce mycotoxins, and those are poisonous to people. So if you eat, if one ingests an infected plant infected by a fungi that produces mycotoxins, then people and cattle, for instance, will become very ill. So it's you know damned if you do, damned if you don't type of situation with an infected plant. So this is a very serious thing. Whoever you know, whoever sent this special delivery package, engineered it. Quite it was quite an ingenious a thing in terms of a military weapon.
 
 [01:00:18] Art Bell:  
 Do you think that our scientists, when the effects begin to set in, will understand where this came from, or will they simply suggest that it, you know, is a new product of nature?
@@ -833,7 +857,19 @@ Actually, I got it at the White House. I used to go over to the old Executive Of
 We've got them. STS-50, as a matter of fact. If you look at the footage from STS-50, you can see one of these weapons being used.
 
 [01:20:58] Edward A. Dames:  
-Well, I can't comment on those things, as you might guess, but you know, railguns and all that kind of sexy stuff. But not ours. The other guys, and because of the various ways and some of the things that I would brief at the White House were very scary and to the staffers. For instance, how nations might consider using gangrene toxin and incorporated into benign bacteria that like tiny time capsules could be turned on at a distant time, and you would or as I mentioned before. In fact, you know, there was a program that we did here on, and I mentioned that cobra venom be incorporated genetically into certain benign bacteria that are found in the human gut. Oh, somebody used that to write a book. I thought it was very interesting. Oh, great! A lot of line directors out there-they're getting some good info out here. So you'll see lots of substance here in Hollywood. All right, that's how I got Doctor Doom.
+Well, I can't comment on those things, as you might guess, but you know, railguns and all that kind of sexy stuff. But not ours. The other guys, and because of the various ways and some of the things that I would brief at the White House were very scary and to the staffers. For instance, how nations might consider using gangrene toxin and incorporated into benign bacteria that like tiny time capsules could be turned on at a distant time, and you would or as I mentioned before. In fact, you know, there was a program that we did here on, and I mentioned that cobra venom be incorporated genetically into certain benign bacteria that are found in the human gut. Oh, somebody used that to write a book. I thought it was very interesting. Oh, great! A lot of line directors out there-they're getting some good info out here. So you'll see lots of substance here in Hollywood.
+
+[01:22:06] Art Bell:  
+Whew!
+
+[01:22:07] Edward A. Dames:  
+Um.
+
+[01:22:08] Art Bell:  
+All right. Um, I w-
+
+[01:22:09] Edward A. Dames:  
+That's how I got Doctor Doom.
 
 [01:22:10] Art Bell:  
 That's how you were. So actually, it was a White House staffer that conferred that upon you.
@@ -1061,7 +1097,31 @@ Yeah, this is way out there though.
 Something waking up.
 
 [01:38:26] Edward A. Dames:  
-As you know, we've actually it's been 15 years since Richard C. Hoagland I think has published his book. That's right. And it's been 15 years of remote viewing. First, as the military team, I used to slip these targets. As the training officer, I used to slip these targets to our military remote viewers and myself to take a look at Mars because we were curious and they were great advanced training projects. That was the how I could legitimize looking at something that was a personal interest taxpayers' dollars. Thank you. And so it's been 15 years of looking at what Mr. Hoagland was interested in. Yes. And we did. And over that period of time, this decade and a half, all of our remote viewers, both coordinate remote viewers in the beginning and technical remote viewers in PSI TECH. I founded the company in 1989 and developed technical remote viewing about 8 years later. And the reason I say that is because TRV is an extremely accurate tool, and CRV was loose. Sometimes we were on target, and other times we were loosely on target. That's not the with technical remote viewing. Our viewers were always attracted to one aspect of in the Cydonia region, not the so-called face or the D and M pyramid or these or the other names that Richard C. Hoagland gave to various structures and others did, but something that in popular literature has come to be known as the tetrahedron. If you look at photographs of the Cydonia region, you'll see a large crater, a large crater, and in some of Hoagland's books and photos that he has in his book, you will see a very skinny, thin pyramid, pyramidal object, or as NASA chooses to call, a non-fractal image, perched on the lip of this crater. This particular feature has been termed the tetrahedron. Interestingly, when one remote views the Cydonia region, just as a generic topical search using that remote viewing search term, all of the remote viewers go to that particular feature. Now, if one were to remote, if one were to take a photograph of the region and circle, let's say, the D and M pyramid or the wall or the face, yes, that would constrain unconscious to give us details about that particular feature. But if we look at the whole region, we home in. Our unconscious goes to what turns out to be the most unique thing. Novelty acts as a stimulus to consciousness. By the way, experimental psychologists are well aware of that. Unconscious is the same. We go to this particular pyramid. Now, on the outside of this pyramid, which turns out to be an artificial structure, I say artificial. It's man-made. I use that term loosely, but it's man-made. It's created by a civilization that I've talked about before, the original Martian race, long gone. But inside this particular hollow structure, there is something moving. Now, something mechanical. In fact, it is electromechanical.
+As you know, we've actually it's been 15 years since Richard C. Hoagland I think has published his book.
+
+[01:38:35] Art Bell:  
+That's right.
+
+[01:38:36] Edward A. Dames:  
+And it's been 15 years of remote viewing. First, as the military team, I used to slip these targets. As the training officer, I used to slip these targets to our military remote viewers and myself to take a look at Mars because we were curious and they were great advanced training projects. That was the how I could legitimize looking at something that was of personal interest to me,
+
+[01:39:00] Art Bell:  
+Mm-hmm.
+
+[01:39:00] Edward A. Dames:  
+Using taxpayers' dollars.
+
+[01:39:02] Art Bell:  
+Hmm. Thank you.
+
+[01:39:03] Edward A. Dames:  
+And so it's been 15 years of looking at what Mr. Hoagland was interested in.
+
+[01:39:11] Art Bell:  
+Yes.
+
+[01:39:11] Edward A. Dames:  
+And we did. And over that period of time, this decade and a half, all of our remote viewers, both coordinate remote viewers in the beginning and technical remote viewers in PSI TECH. I founded the company in 1989 and developed technical remote viewing about 8 years later. And the reason I say that is because TRV is an extremely accurate tool, and CRV was loose. Sometimes we were on target, and other times we were loosely on target. That's not the with technical remote viewing. Our viewers were always attracted to one aspect of in the Cydonia region, not the so-called face or the D and M pyramid or these or the other names that Richard C. Hoagland gave to various structures and others did, but something that in popular literature has come to be known as the tetrahedron. If you look at photographs of the Cydonia region, you'll see a large crater, a large crater, and in some of Hoagland's books and photos that he has in his book, you will see a very skinny, thin pyramid, pyramidal object, or as NASA chooses to call, a non-fractal image, perched on the lip of this crater. This particular feature has been termed the tetrahedron. Interestingly, when one remote views the Cydonia region, just as a generic topical search using that remote viewing search term, all of the remote viewers go to that particular feature. Now, if one were to remote, if one were to take a photograph of the region and circle, let's say, the D and M pyramid or the wall or the face, yes, that would constrain unconscious to give us details about that particular feature. But if we look at the whole region, we home in. Our unconscious goes to what turns out to be the most unique thing. Novelty acts as a stimulus to consciousness. By the way, experimental psychologists are well aware of that. Unconscious is the same. We go to this particular pyramid. Now, on the outside of this pyramid, which turns out to be an artificial structure, I say artificial. It's man-made. I use that term loosely, but it's man-made. It's created by a civilization that I've talked about before, the original Martian race, long gone. But inside this particular hollow structure, there is something moving. Now, something mechanical. In fact, it is electromechanical.
 
 [01:42:02] Art Bell:  
 Oh my!
@@ -1574,7 +1634,13 @@ Thank you.
 And everybody, get up there. I'm telling you, go to my website before the weekend is out. `www.artbell.com`. Scroll down to the name Richard C. Hoagland. Click on it, and just take a look at the first three photographs. And if that doesn't cause you to sit down and paradigm think, then you're blind. And I've argued, you know, with Richard in the past. The quality of the images we have, I just haven't been able to make out the same thing he has. I have respected the geologists, the astronomers, who have said these are going to show things that are obviously not natural. I've respected those points of view, and I do now. But I couldn't see it tonight. Tonight, for the first time, I looked at them, and I guarantee you, I said something I could not repeat on the air. You better go take a look.  Well, this is a really exciting night, really exciting, and we're about to allow you to ask Ed Dames any question that you can imagine. Ed, are you ready?
 
 [02:20:25] Edward A. Dames:  
-All ready. All right. One point, Art. The I did. I did see the photo. I just ran back from another office. All the way to the right of the large area photo.
+All ready.
+
+[02:20:26] Art Bell:  
+All right.
+
+[02:20:26] Edward A. Dames:  
+One point, Art. The I did. I did see the photo. I just ran back from another office. All the way to the right of the large area photo.
 
 [02:20:35] Art Bell:  
 Yes, sir.
@@ -1961,7 +2027,13 @@ Yeah, I mean, will it be an urban area like Seoul, or against a military target 
 Fair question, Ed. Can you be specific?
 
 [02:49:20] Edward A. Dames:  
-No, we have not. We do not know. And as far as I'm concerned, I mean, just a guesstimate, the kind of that they have on their well, let's use an earlier missile for instance, the No Dong 2. It has no guidance system. It's just throw it downrange, sort of like a V-2 missile. It's a ballistic missile. Yeah, V-2 rocket in World War II. The later models, the Chinese versions, do have guidance systems that are halfway decent, but still, I think they're just going to sling this thing downrange.
+No, we have not. We do not know. And as far as I'm concerned, I mean, just a guesstimate, the kind of that they have on their well, let's use an earlier missile for instance, the No Dong 2. It has no guidance system. It's just throw it downrange, sort of like a V-2 missile, and-
+
+[02:49:42] Art Bell:  
+It's a ballistic missile.
+
+[02:49:43] Edward A. Dames:  
+Yeah, V-2 rocket in World War II. The later models, the Chinese versions, do have guidance systems that are halfway decent, but still, I think they're just going to sling this thing downrange.
 
 [02:49:57] Art Bell:  
 Well, you would think that if the Koreans wanted South Korea for the food, for the material assets that they could seize the spoils of war, if you will, they wouldn't want to poison that which they wanted.
@@ -2591,10 +2663,28 @@ Nine zero two one two.
 I'd like to wish Richard C. Hoagland a happy birthday.
 
 [03:16:34] Art Bell:  
-Oh well, he I think he's getting he's going to have a real good birthday. Yeah, yes. Ed, it has been a pleasure as always, and we will stay in touch. And when the time is appropriate, we I hope we'll do another program. Okay, take care, my friend.
+Oh well, he I think he's getting he's going to have a real good birthday, actually.
+
+[03:16:39] Edward A. Dames:  
+Yeah, he is.
+
+[03:16:40] Art Bell:  
+Ed, it has been a pleasure as always, and we will stay in touch. And when the time is appropriate, we I hope we'll do another program.
+
+[03:16:48] Edward A. Dames:  
+Okay, Art.
+
+[03:16:49] Art Bell:  
+Take care, my friend.
+
+[03:16:50] Edward A. Dames:  
+It's a deal.
+
+[03:16:50] Art Bell:  
+Take care.
 
 [03:16:51] Edward A. Dames:  
-Take care. Okay, you too.
+Okay, you too.
 
 [03:16:51] Art Bell:  
 That's Ed Dames, folks, and it's never, never, never, never a boring program when Ed is around. If you would like a copy of this program, it is obviously a four-hour program, and you can get a copy of it or any program we do with a guest, generally, by calling 1-800-917-4278. That's 1-800-917-4278. And you can mark this day as the day that the debate about Mars began to turn the corner big time. Because again, I'll say this: no matter what you do, this weekend, whatever else you do, you make it up to my website. Get to a library, get to a friend's computer, do whatever you've got to do to get to my website. Scroll down to the guest area. You will see a list of guest names. Ed Dames will be one of them, Major Dames, and another will be Richard C. Hoagland. When you get to the Richard C. Hoagland name, click on it. Go over there and look at the photographs that are marked as new. Those new photographs are ones that were taken earlier yesterday by the spacecraft we now have circling Mars. They are the most remarkable, unambiguous, shocking, paradigm-churning photographs that I have ever seen in my whole life, and I would think even the skeptics are going to have to imagine one of two things: either they're going to have to imagine they were wrong and admit it, because they're obviously artificial objects, or they're going to have to level the charge that somebody cooked them up with Photoshop, which of course is not going to stand because I'm already getting messages from people who say they're able to duplicate what Richard C. Hoagland has done. So if you think you're able to take the shock before the weekend ends, get to my website and take a look. See, it's `www.artbell`, that's a-r-t-b-e-l-l, lowercase, dot com. My, what a night! See you with Whitley Strieber on Dreamland Sunday, or back here Monday night, Tuesday morning. Good night, all.
