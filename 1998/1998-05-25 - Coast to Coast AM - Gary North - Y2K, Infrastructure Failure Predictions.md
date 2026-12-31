@@ -1241,13 +1241,13 @@ San Diego's pretty good size.
 Yeah, I'm in a small city in San Diego, and I don't know what to do. I talk to my family that does have money. They do have jobs. My aunt works for a big company that makes a lot of money in computers, and you know, you talk to her about, oh, don't worry about blah blah blah. She's bragging about money she's making out. It's going to be gone. Then what are they going to do? What am I going to do? Because nobody that does have money right now that could set up something ahead of time. Don't listen to me, you know.
 
 [01:37:34] Gary North:  
-I-
+Yeah, I-
 
 [01:37:35] Caller 5:  
-They don't listen to me either.
+Like, I'm the dumb, small, poor one.
 
-[01:37:37] Gary North:  
-They don't listen to me either, so don't feel bad.
+[01:37:35] Gary North:  
+They don't listen to me either. They don't listen to me either, so don't feel bad.
 
 [01:37:40] Caller 5:  
 Well, what is this? Where can I? I mean, get more information if I want to. You know, I don't have internet anymore and stuff like that. I do have a computer, which has bothered me because I'm not knowledge in the computer thing. And okay, I don't know what's going to happen. I think now going in and turning the clock back.

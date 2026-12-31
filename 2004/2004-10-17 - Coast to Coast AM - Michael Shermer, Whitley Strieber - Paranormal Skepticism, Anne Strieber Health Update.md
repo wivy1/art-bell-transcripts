@@ -2299,7 +2299,13 @@ Oh, good morning, Mr. Art Bell.
 Hi there.
 
 [02:19:06] Caller 15 (Tony):  
-Yes, this is Tony. I'm calling just outside of Statesville, North Carolina. I'm a truck driver.
+Sir?
+
+[02:19:06] Art Bell:  
+Yes. Oh, just spiffy.
+
+[02:19:07] Caller 15 (Tony):  
+This is Tony. I'm calling just outside of Statesville, North Carolina. I'm a truck driver.
 
 [02:19:11] Art Bell:  
 Okay.

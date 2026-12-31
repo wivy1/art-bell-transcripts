@@ -1598,7 +1598,19 @@ Little bits and pieces about the chupacabra.
 Now wait a minute! Now I heard that. Was that near Nashville?
 
 [02:04:48] Caller 14 (Chuck):  
-Yeah, it was in the Orlinda community. Yes, yes, just outside of Springfield. Yes, yes, and we investigated that before the MUFON organization showed up.
+Yeah, it was in the Orlinda community.
+
+[02:04:50] Art Bell:  
+Yes, yes, yes.
+
+[02:04:51] Caller 14 (Chuck):  
+Just outside of Springfield, Tennessee.
+
+[02:04:52] Art Bell:  
+Yes. Yes, and what-
+
+[02:04:53] Caller 14 (Chuck):  
+We investigated that before the MUFON organization showed up.
 
 [02:04:57] Art Bell:  
 And what did you find?

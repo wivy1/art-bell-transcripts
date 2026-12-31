@@ -2863,7 +2863,7 @@ We also lost-
 I had to purchase a new hard drive and everything else.
 
 [03:06:10] Jonathan Reed:  
-All right. We also lost pictures off of the website. Now something to note here: this website is independently run and owned, not by Robert or myself.
+Art, we also lost pictures off of the website. Now something to note here: this website is independently run and owned, not by Robert or myself.
 
 [03:06:22] Art Bell:  
 Right.

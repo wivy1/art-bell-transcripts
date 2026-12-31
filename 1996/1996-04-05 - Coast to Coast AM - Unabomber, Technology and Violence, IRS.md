@@ -3730,7 +3730,13 @@ Older than the 14th century.
 That's not good news.
 
 [03:14:08] Caller 56 (Diana):  
-But my question is, why was there a nuclear explosion in the 14th century?
+But my question is, why was there a nuclear explosion-
+
+[03:14:11] Art Bell:  
+In the 14th century.
+
+[03:14:12] Caller 56 (Diana):  
+In the 14th century?
 
 [03:14:13] Art Bell:  
 It's a very good question. Maybe it was caused by a close the close passage of a comet.

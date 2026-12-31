@@ -1318,7 +1318,13 @@ And not realizing I didn't know anything about stuff like that. But now that I'v
 Was that the first time you had gained consciousness during transit?
 
 [02:36:42] Jim Sparks:  
-Yeah, and it's happened quite a few times afterwards, I've seen this huge giant ship that looked like they're they're collecting hard, they're collecting every seed, they're collecting every plant, they're collecting every animal, they're collecting. Sounds a little ominous to me. Again, that's I don't. It's another thing.
+Yeah, and it's happened quite a few times afterwards, I've seen this huge giant ship that looked like they're they're collecting hard, they're collecting every seed, they're collecting every plant, they're collecting every animal, they're collecting semen.
+
+[02:36:58] Art Bell:  
+Sounds a little ominous to me.
+
+[02:36:58] Jim Sparks:  
+They're collecting ova, and- I mean, again, that's- I don't- It's another thing.
 
 [02:37:04] Art Bell:  
 That doesn't sound like they think we're going to succeed.

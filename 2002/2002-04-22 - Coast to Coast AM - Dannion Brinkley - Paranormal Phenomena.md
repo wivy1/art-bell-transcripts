@@ -1617,7 +1617,13 @@ So these were obviously 12 separate beings.
 Separate and so so magnificent. It was I can remember the taste of being humbled, Art, the humbling awe of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
 
 [01:37:34] Art Bell:  
-Now, remember, folks, this is where you go when you make the wrong choice. So watch yourself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are.
+Now, remember, folks, this is where you go when you make the wrong choice. So-
+
+[01:37:38] Dannion Brinkley:  
+Watch yourself.
+
+[01:37:41] Art Bell:  
+Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are.
 
 [01:37:44] Dannion Brinkley:  
 No, not forgiving myself was the wrong choice.

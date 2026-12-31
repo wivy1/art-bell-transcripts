@@ -2507,13 +2507,16 @@ Come on. We got to get to the bottom line here.
 The question is: is
 
 [02:06:49] Art Bell:  
-Yes?
+Yes? Yes, yes. The question.
 
-[02:06:50] Caller 6:  
-Yes, yes. The question. The question is, I've God forgot. Oh my God! Okay, listen.
+[02:06:51] Caller 6:  
+The question is, I forgot.
+
+[02:06:55] Art Bell:  
+Oh my God!
 
 [02:06:56] Pamela Stonebrooke:  
-Just deal with the experiences. Just know it's happening and stay open. That's all you need to do, and don't judge, don't criticize.
+That's okay. Listen, just deal with the experiences. Just know it's happening and stay open. That's all you need to do, and don't judge, don't criticize.
 
 [02:07:03] Art Bell:  
 What he was trying to say, he's got a human wife, he's got a human child, and he forgot his question.

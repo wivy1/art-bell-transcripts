@@ -1933,13 +1933,25 @@ Okay, we went into this house, and it was, if you've seen the Blair Witch Projec
 Yes, I saw that.
 
 [02:39:34] Caller 16 (Melody):  
-And it was very spooky going in. You just your skin crawled.
+And it was very spooky going in. You just- your skin crawled. Your hair stood on end.
 
-[02:39:37] Art Bell:  
-Your hair stood on end. Hawaiians say chicken skin.
+[02:39:39] Art Bell:  
+Hawaiians say chicken skin.
 
 [02:39:41] Caller 16 (Melody):  
-Oh, worse, worse, porcupine skin. So we walked into the bedroom, and sure enough, there was a mural, and this boy had painted all the graves to the family shut as they each died, and it was kind of-
+Oh, worse, worse.
+
+[02:39:43] Art Bell:  
+Okay.
+
+[02:39:43] Caller 16 (Melody):  
+Porcupine skin.
+
+[02:39:44] Art Bell:  
+Okay.
+
+[02:39:45] Caller 16 (Melody):  
+So we walked into the bedroom, and sure enough, there was a mural, and this boy had painted all the graves to the family shut as they each died, and it was kind of-
 
 [02:39:56] Art Bell:  
 Oh, brother. That's creepy.
