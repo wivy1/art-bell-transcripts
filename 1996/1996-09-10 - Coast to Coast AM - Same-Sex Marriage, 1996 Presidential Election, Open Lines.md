@@ -453,8 +453,11 @@ Well, I'm glad you did.
 [00:45:15] Caller 6 (Marianne):  
 Thanks. I really want to ask you to reconsider your position on same gender marriages.
 
+[00:45:21] Art Bell:  
+Well-
+
 [00:45:21] Caller 6 (Marianne):  
-Well, I know this is a big issue, and I've written to you, emailed you about gay issues before, you know, but in my mind, there's no difference between. I remember a couple months ago, God called you, called you up, and just really was abusive about the fact that you have an interracial marriage.
+And I know this is a big issue, and I've written to you, emailed you about gay issues before, you know, but in my mind, there's no difference between. I remember a couple months ago, God called you, called you up, and just really was abusive about the fact that you have an interracial marriage.
 
 [00:45:43] Art Bell:  
 Mm-hmm.
@@ -1081,13 +1084,13 @@ Anyway, David Letterman's top ten tonight was Ross Perot's campaign slogans, one
 Oh, jeez.
 
 [01:18:52] Caller 15:  
-Perot, he's crazy for America. He's half Doles' age and half Clinton's weight. he's he can put the deficit on his gold card. he, this one go. Now,
+Perot, he's crazy for America. He's half Doles' age and half Clinton's weight. He can put the deficit on his gold card. He- how'd this one go?
 
 [01:19:10] Art Bell:  
-Now look. When you've got material like this, you've got to have delivery.
+Now, now look. When you've got material like this, you've got to have delivery.
 
 [01:19:13] Caller 15:  
-Oh, dizzy! Listen, no, I am no a letterman. Oh, he's small enough to fit through the White House dog door.
+Oh, dizzy! Listen, no, I am no Letterman. Oh, he's small enough to fit through the White House dog door.
 
 [01:19:20] Art Bell:  
 Oh my God.
@@ -2668,13 +2671,13 @@ Okay. What is it?
 It has to do with sexuality. Could you define straight marriage without defining sexuality?
 
 [03:05:38] Art Bell:  
-Well, where is sexuality defined in the Constitution?
+Well, where is sexuality defined in the Constitution? Because-
 
 [03:05:42] Caller 33:  
-Because not, but it would open up a whole can of worms as far as yeah, but but sir,
+It's not, but it would open up a whole can of worms as far as marrying your brother would be concerned.
 
-[03:05:47] Art Bell:  
-Sir, sir, the only the only thing the the Supreme Court or any other court, High Court, considers is the constitutional question with regard to a law.
+[03:05:46] Art Bell:  
+Yeah, but there- yeah, but sir, sir, sir, the only thing the Supreme Court or any other court, High Court, considers is the constitutional question with regard to a law.
 
 [03:05:58] Caller 33:  
 Exactly. But you can't define a homosexuality without using a definition of sexuality. But you can with straight relationships.

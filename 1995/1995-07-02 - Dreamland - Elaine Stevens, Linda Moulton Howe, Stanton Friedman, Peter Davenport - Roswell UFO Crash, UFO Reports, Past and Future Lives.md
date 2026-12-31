@@ -298,7 +298,25 @@ Elaine, first of all, you may want to comment before we get into anything else o
 Which is very interesting to me. A lot of the people that I have worked with in hypnosis, in either doing a past life regression session with them. In one instance, I was doing what I call a hair of self session, where the person was seeking guidance from within themselves. And in many, many cases, people will spontaneously remember contact that they've had, either earlier in this life or, strangely enough, even in past lives.
 
 [00:28:52] Art Bell:  
-All right. Well, I'm really curious about that. How do you bump into that? In other words, I assume that normally when you do hypnotherapy, you're doing it for rather mundane reasons, you know, to help them quit smoking or to lose weight or something like that. Happens. Right. How do you suddenly either bump into somebody's past life or, even more interestingly, some sort of contact with ETs?
+All right. Well, I'm really curious about that. How do you bump into that? In other words, I assume that normally when you do hypnotherapy,
+
+[00:29:00] Elaine Stevens:  
+Mm-hmm.
+
+[00:29:01] Art Bell:  
+You're doing it for rather mundane reasons, you know, to help them quit smoking or to lose
+
+[00:29:06] Elaine Stevens:  
+Right.
+
+[00:29:06] Art Bell:  
+Weight or something like that. Happens.
+
+[00:29:08] Elaine Stevens:  
+Right.
+
+[00:29:09] Art Bell:  
+How do you suddenly either bump into somebody's past life or, even more interestingly, some sort of contact with ETs?
 
 [00:29:17] Elaine Stevens:  
 Well, what happens is I work at very deep intuitive levels with people and teach self-hypnosis and guide clients into memories of past lives specifically on purpose to help them understand the present.
@@ -409,7 +427,10 @@ North American Trading has done a very wise thing. You see, not very long ago, w
 [00:38:45] Art Bell:  
 Back now to Elaine. I can't remember the name of the movie, Elaine, but there have been a lot of movies about a mind control making people do things they don't want to do. Now you said somebody doesn't want to be hypnotized or they're uncomfortable. They just open their eyes.
 
-[00:39:03] Art Bell:  
+[00:39:04] Elaine Stevens:  
+Mm-hmm.
+
+[00:39:04] Art Bell:  
 But could a skilled hypnotherapist convince somebody? For example, I'm going to give you an example.
 
 [00:39:13] Elaine Stevens:  
@@ -625,7 +646,7 @@ Yes, I think I've done probably thousands of regressions at this point, and in e
 And first off, our culture is frightened to death of death. We fear death as though we're not going to- if we get scared enough, we won't have to do it.
 
 [00:50:38] Art Bell:  
-Well, it's because we think it's terminal. Another word,
+Well, it's because we think it's terminal. In other words,
 
 [00:50:40] Elaine Stevens:  
 Exactly
@@ -688,18 +709,21 @@ I have guided thousands of people through their death, and that is not what will
 What does-
 
 [00:52:48] Elaine Stevens:  
-I know that.
+And I know that.
 
 [00:52:49] Art Bell:  
 As best you know, Elaine.
 
+[00:52:51] Elaine Stevens:  
+Uh-huh.
+
 [00:52:51] Art Bell:  
-Huh. What does happen when you die? When that final breath leaves your body?
+What does happen when you die? When that final breath leaves your body?
 
 [00:52:55] Elaine Stevens:  
-Mm
+Mm-hmm.
 
-[00:52:55] Art Bell:  
+[00:52:56] Art Bell:  
 What happens to you?
 
 [00:52:57] Elaine Stevens:  
@@ -835,10 +859,16 @@ Oh yes, and a great deal of work like that is done.
 Have you ever seen? I'll tell you what. Let's hold that question. We'll be right back to Elaine Stevens, and we're sort of off track right now, but it is a very interesting track, and we'll be taking telephone calls shortly. Stay right where you are.
 
 [00:59:06] Art Bell:  
-Elaine, before the bottom of the hour, what's the best actual evidence? In other words, have you ever asked anybody about a past life? Once you get into it, and you're talking to somebody, or about getting memories of somebody who lived in a prior life. There ought to be things you can nail down, descriptions of places or things that Elaine can then go investigate and say, "Well, yes, by God, it's true." Yeah.
+Elaine, before the bottom of the hour, what's the best actual evidence? In other words, have you ever asked anybody about a past life? Once you get into it, and you're talking to somebody, or about getting memories of somebody who lived in a prior life. There ought to be things you can nail down, descriptions of places or things that Elaine can then go investigate
 
-[00:59:35] Elaine Stevens:  
-When I first started doing past life regressions, Art, I spent more time at the library than I did in my office. I would do regressions, and I would think, "How in heaven's name could they know that, or is that accurate?" And I would run off to the library, and I would get the encyclopedias or whatever reference sort of books I needed.
+[00:59:31] Elaine Stevens:  
+Yes.
+
+[00:59:31] Art Bell:  
+And say, "Well, yes, by God, it's true."
+
+[00:59:34] Elaine Stevens:  
+Yeah. When I first started doing past life regressions, Art, I spent more time at the library than I did in my office. I would do regressions, and I would think, "How in heaven's name could they know that, or is that accurate?" And I would run off to the library, and I would get the encyclopedias or whatever reference sort of books I needed.
 
 [00:59:55] Art Bell:  
 I bet.
@@ -1386,11 +1416,23 @@ Elaine, the way I understand or seem to equate what is going on, seems like we'r
 
 And then, when we live the present, the conscious, we are in turmoil and do not know things that I do have. I wish I could sidebar with you. I'd love to tell you who I am or have been told, and where we could explore this.
 
-[01:28:27] Art Bell:  
-Well, we could do that. Not over the air. We could do that without the court reporter, perhaps.
+[01:28:26] Art Bell:  
+Well, we could do that.
 
-[01:28:29] Caller 4:  
-Right. Well, anyway, does all this take this lightly, Art?
+[01:28:27] Caller 4:  
+Not over the air.
+
+[01:28:28] Art Bell:  
+We could do that without the court reporter, perhaps.
+
+[01:28:31] Caller 4:  
+I don't take this-
+
+[01:28:31] Art Bell:  
+All right. Well, anyway, does all this-
+
+[01:28:32] Caller 4:  
+I don't take this lightly, Art, if I had to call you.
 
 [01:28:33] Art Bell:  
 I understand. Does this come, sir? Does this come to a point? Do you have a question for her?
@@ -1658,7 +1700,13 @@ It's kind of like when your son or daughter begins asking you how high is the sk
 Hi. How are you doing?
 
 [01:39:03] Art Bell:  
-Fine. Where are? Where?
+Fine. Where are-
+
+[01:39:04] Caller 6:  
+Art-
+
+[01:39:04] Art Bell:  
+Where-
 
 [01:39:04] Caller 6:  
 St. Louis, Missouri.
@@ -1666,10 +1714,13 @@ St. Louis, Missouri.
 [01:39:05] Art Bell:  
 All right.
 
-[01:39:06] Caller 6:  
-Or I think the movie might have been talking about earlier was Manchurian Candidate. Thank you.
+[01:39:07] Caller 6:  
+Art, I think the movie you might have been talking about earlier was Manchurian Candidate.
 
-[01:39:11] Elaine Stevens:  
+[01:39:11] Art Bell:  
+Thank you.
+
+[01:39:12] Elaine Stevens:  
 That's it. I remember that.
 
 [01:39:13] Caller 6:  
@@ -1840,8 +1891,17 @@ That would be a wise thing to do, or getting, of course, a copy of my book, whic
 [01:49:37] Art Bell:  
 Well, you know that's true, Elaine. But again, I say we discussed it earlier in the program.
 
-[01:49:43] Art Bell:  
-You know, you said it can't be like throwing a switch off. You know, you die, boom, that's it, blackness. But in a way, it is. You may survive in the sense that you live on in others' minds who are living. You have offspring; they survive you, and it may be that your soul contributes to your next life in some esoteric way. But you're not conscious as I understand consciousness right now, you and I are sitting here talking. We're conscious. We know what's going on around us. In that sense, in the next life, you're telling me, on the one hand, we are conscious, but on the other, we're not.
+[01:49:43] Elaine Stevens:  
+Mm-hmm.
+
+[01:49:44] Art Bell:  
+You know, you said it can't be like throwing a switch off. You know, you die, boom, that's it, blackness.
+
+[01:49:49] Elaine Stevens:  
+Right.
+
+[01:49:50] Art Bell:  
+But in a way, it is. You may survive in the sense that you live on in others' minds who are living. You have offspring; they survive you, and it may be that your soul contributes to your next life in some esoteric way. But you're not conscious as I understand consciousness right now, you and I are sitting here talking. We're conscious. We know what's going on around us. In that sense, in the next life, you're telling me, on the one hand, we are conscious, but on the other, we're not.
 
 [01:50:27] Elaine Stevens:  
 Well,
@@ -1910,7 +1970,10 @@ In other words, like a giant tree.
 [01:53:08] Caller 7 (Bob):  
 Now, the thing that I want to get make you know, are we reincarnating memories?
 
-[01:53:13] Caller 7 (Bob):  
+[01:53:14] Art Bell:  
+Uh-huh.
+
+[01:53:14] Caller 7 (Bob):  
 And I believe personally, I believe that we have to be very careful in that area because we might bring something back into this life we might not want to deal with.
 
 [01:53:24] Art Bell:  

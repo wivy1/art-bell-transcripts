@@ -1093,10 +1093,13 @@ Yes. Good morning, gentlemen.
 Hi.
 
 [02:01:57] Caller 6:  
-Your conversation a few minutes ago very interesting. I'm a public school teacher, so I have to disagree a little bit with your ugly American concept. But I was calling about the remote viewing. Every time I hear this discussed, and you seem to be the expert here, I'm not really sure what we're talking about. But the word "naturals" comes up. You know what those are?
+Your conversation a few minutes ago very interesting. I'm a public school teacher, so I have to disagree a little bit with your ugly American concept. But I was calling about the remote viewing. Every time I hear this discussed, and you seem to be the expert here, I'm not really sure what we're talking about. But the word "naturals" comes up. Do you know what those are?
+
+[02:02:20] John B. Alexander:  
+Sure.
 
 [02:02:20] Art Bell:  
-Sure. Sure. Oh, go ahead, Doctor.
+Sure. Oh, go ahead, Doctor.
 
 [02:02:22] John B. Alexander:  
 Well, two types of things. A natural remote viewer, a guy like Joe McMoneagle, who had come into the program, who had experiences, and just it indicates somebody whom with whom you don't have to start with basic training and teaching them how to do it. What Ed Dames talks about and what evolved for a while in the program was something that Ingo Swann developed, where they set up a very sophisticated and hardcore training program, wherein you could take somebody who is not a natural and teach them how to acquire these skills. So the natural is somebody who just does it on their own. There's quite a controversy inside the community as to whether naturals or trained people were better, and I'll let that argument rage.
@@ -1324,10 +1327,10 @@ All right. Are you stonewalling, Doctor?
 I frankly, I broke up a bit.
 
 [02:23:41] Art Bell:  
-All right.
+All right. Well, th-
 
 [02:23:41] John B. Alexander:  
-Well, I did hear. Let me answer at least as I understood it, because I heard him talk about the Lyda device, which was brought out back in the bad old days of the Cold War, and looked at it and did look like it had some capabilities. That was used in the Soviet Union as a, I believe, part of a medical therapy. Actually, people were sitting in front of it and they saw low-level effects. I frankly, I think that's Ross Adey who is the one who did the work on that, and I have not heard any more on it in almost a decade.
+I did hear. Let me answer at least as I understood it, because I heard him talk about the Lyda device, which was brought out back in the bad old days of the Cold War, and looked at it and did look like it had some capabilities. That was used in the Soviet Union as a, I believe, part of a medical therapy. Actually, people were sitting in front of it and they saw low-level effects. I frankly, I think that's Ross Adey who is the one who did the work on that, and I have not heard any more on it in almost a decade.
 
 [02:24:29] Art Bell:  
 All right, and then he suggested that you were stonewalling about HAARP, and that had you had told me the real stuff during the break.
@@ -1387,13 +1390,19 @@ Got a question for you. I heard the doctor talking about the Council on Foreign 
 Right.
 
 [02:27:30] Caller 11:  
-And I realize that that's not something you typically get into on your show. But a question that I've had for a number of years. I heard my grandfather talking about the CFR and all this stuff. This is back in the early '60s. And a question I have is, where does that stuff come from? That ideology of a one-world government.
+And I realize that that's not something you typically get into on your show. But a question that I've had for a number of years. I heard my grandfather talking about the CFR and all this stuff. This is back in the early '60s. And a question I have is, where does that stuff come from? That
+
+[02:27:47] Art Bell:  
+All r-
+
+[02:27:47] Caller 11:  
+Ideology of a one-world government.
 
 [02:27:48] Art Bell:  
 All right. All right. All right. All right. All right. We are going to a break now. So the good doctor and I will secretly pass information back and forth during the break about CFR, and then come back and talk about it. Doctor, stand by. We'll be right back to you.
 
 [02:29:49] Art Bell:  
-Good morning, everybody. I was figured give people what they want. Anyway, welcome back, and once again, we'll be back to Doctor John Alexander, and I guess a further word or two about the Council on Foreign Relations. I really don't know what more can be said on the air, anyway.
+Good morning, everybody. I always figured, give people what they want. Anyway, welcome back, and once again, we'll be back to Doctor John Alexander, and I guess a further word or two about the Council on Foreign Relations. I really don't know what more can be said on the air, anyway.
 
 Back now to my guest, Dr. John Alexander. Doctor, is there anything at all, additionally, that you want to say about the Council on Foreign Relations? They have an intense, abiding curiosity about it.
 
@@ -1620,7 +1629,7 @@ Yeah. Tom actually got that from me, and as a matter of fact, the first raid in 
 And presumably, if that was a weapon of choice, you wouldn't have pilots subject to epileptic seizure.
 
 [02:43:37] John B. Alexander:  
-No, you know what. And the problem with epilepsy is once triggered, is it's likely to continue. You have later episodes.
+No, you don't want- And the problem with epilepsy is once triggered, is it's likely to continue. You have later episodes.
 
 [02:43:44] Art Bell:  
 I see. First-
@@ -2271,13 +2280,13 @@ Great. Okay, now I have another thing.
 And I, by the way, I make no representations about this whatsoever.
 
 [03:16:13] Caller 23 (Sandy):  
-That's cool.
+That's cool. I know.
 
 [03:16:14] Art Bell:  
-I know. You have to understand that.
+You have to understand that. I mean, this is all Steven Gibbs' thing.
 
 [03:16:15] Caller 23 (Sandy):  
-Oh yeah, I've been looking for a lockbox. Yeah.
+Oh yeah, I've been listening to you for a long time. Yeah.
 
 [03:16:18] Art Bell:  
 But you know it's real because I've got a copy of it.
@@ -2403,7 +2412,13 @@ And I have a tip for.
 Okay.
 
 [03:18:29] Caller 24 (Robert):  
-Okay. If you put a 120 tape in the Reel-Talk, guess what? It drags. Yeah, they do not recommend it, but let me tell you this, Art: If you put it in a conventional tape player and fast wind it, okay, fast forward once, rewind, fast forward, rewind. Guess what?
+Okay. If you put a 120 tape in the Reel-Talk, guess what? It drags.
+
+[03:18:36] Art Bell:  
+Yeah, they do not recommend it.
+
+[03:18:38] Caller 24 (Robert):  
+But let me tell you this, Art: If you put it in a conventional tape player and fast wind it, okay, fast forward once, rewind, fast forward, rewind. Guess what? Fast wind-
 
 [03:18:53] Art Bell:  
 It loosens up and then it plays okay?

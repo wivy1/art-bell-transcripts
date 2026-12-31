@@ -804,8 +804,17 @@ Hi. I wanted to ask your guest if he knows the air date of the Sightings program
 [01:03:30] Art Bell:  
 That's a good question.
 
+[01:03:31] Caller 3 (Jack):  
+And also-
+
 [01:03:31] Michael Cremo:  
-Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired. I usually check. It's already been on the air.
+Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired.
+
+[01:03:41] Caller 3 (Jack):  
+I usually check-
+
+[01:03:41] Michael Cremo:  
+But it's already been on the air.
 
 [01:03:44] Art Bell:  
 All right. It's already been on the air.
@@ -1154,7 +1163,19 @@ On the wildcard line, you're on the air with Michael Cremo. Hi.
 Hi there, Mr. Cremo. You mentioned technology, or we were talking about technology just a couple minutes ago. Do you have any detailed information, or any kind of information about what different kinds of technologies were used by man in his more advanced stage as he was planted on the planet?
 
 [01:24:16] Michael Cremo:  
-From the reports that you get from many ancient writings, it would appear they had some very advanced technologies. Right. From the ancient Sanskrit writings of India, you find what are called vimanas or spaceships of various kinds. Right. We've actually got reports in from coal mines of polished stone walls being found in coal mines two miles deep underneath the ground.
+From the reports that you get from many ancient writings, it would appear they had some very advanced technologies.
+
+[01:24:26] Caller 10:  
+Right.
+
+[01:24:26] Michael Cremo:  
+From the ancient Sanskrit writings of India, you find what are called vimanas or spaceships of various kinds.
+
+[01:24:35] Caller 10:  
+Right.
+
+[01:24:37] Michael Cremo:  
+We've actually got reports in from coal mines of polished stone walls being found in coal mines two miles deep underneath the ground.
 
 So, from varieties of sources, whether we're talking about archaeology or ancient writings, it would appear that civilizations in the very, very distant past may have had technologies superior to those of today, even.
 
@@ -1186,7 +1207,13 @@ Could you give me a couple of examples of where you think they may have interfer
 Oh, if you look at the whole history of the human race, you'll see many accounts of divine interventions. Practically, the origin of every religion on this planet is attributed to some kind of intervention from some extraterrestrial source.
 
 [01:27:28] Art Bell:  
-All right. Well, then here's a hell of a question for you, Michael. Okay. If everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with, as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
+All right. Well, then here's a hell of a question for you, Michael.
+
+[01:27:32] Michael Cremo:  
+Okay.
+
+[01:27:32] Art Bell:  
+If everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with, as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
 
 [01:28:08] Michael Cremo:  
 It's a very good question, Art. Yes, and I think this is something that comes up all of the time. I think there's something pretty much of a cosmic paranoia when we're confronted either with the type of event that you've described or the fears of what different kinds of alien beings might do,

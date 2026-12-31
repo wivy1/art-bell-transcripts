@@ -82,7 +82,7 @@ It was different.
 In what way?
 
 [00:07:28] Lori Toye:  
-It was. had full consciousness. I don't know if you've had this experience or not, but I've had this. It doesn't happen a lot, but it does happen.
+It was- I had full consciousness. I don't know if you've had this experience or not, but I've had this. It doesn't happen a lot, but it does happen.
 
 [00:07:40] Art Bell:  
 Well, wait a minute. Were you asleep at night when you had this dream, or was this a daytime occurrence?
@@ -291,6 +291,9 @@ And the foreword of this, written by this beautiful author David Kloss, and he t
 
 And they would never interpret their prophecies or make a final analysis of the prophecies until they had been interpreted three times.
 
+[00:21:23] Art Bell:  
+Mm-hmm.
+
 [00:21:24] Lori Toye:  
 And the first time they looked at them, they looked at them literally, which is what I had been doing, and I feel a lot of people that that's where they're putting the focus of their attention.
 
@@ -322,7 +325,13 @@ Hi. All right. So a meteor, a meteor is going to hit Nevada.
 Yeah, you know, I was going through some notes here, Art. I didn't want you to feel too left out, but you know, in 1947, in China, over 10,000 meteorites bombarded the Sikhote-Alin Range there. So it has happened before.
 
 [00:24:32] Art Bell:  
-Well, yes, but China is more or less still, still there. Still there. Nevada will not be.
+Well, yes, but China is more or less still, still there. Nevad-
+
+[00:24:37] Lori Toye:  
+Still there.
+
+[00:24:38] Art Bell:  
+Nevada will not be.
 
 [00:24:39] Lori Toye:  
 Still there. Also, there's a huge crater up in northern Quebec, Canada, two and a half miles in diameter, where the world's largest meteorite struck the Earth.
@@ -526,6 +535,9 @@ Yes.
 
 [00:37:21] Lori Toye:  
 And for listeners out there, we'll talk about that later in more detail so you understand what we're talking about. But that that represents the ideal, the ideal of perfection, of what we can hold in the best and highest good. The mystic message there, it is the message of choice.
+
+[00:37:45] Art Bell:  
+Huh.
 
 [00:37:45] Lori Toye:  
 So that is what I-that is where I have arrived after six years of study with this and working with people, mailing maps out, talking on phones, traveling all over the United States with this. I have arrived at this very simple place: our choices will make the difference and determine the outcome. We can circumvent the cataclysm and disaster if we'll just simply love.
@@ -996,6 +1008,9 @@ Now that's the literal, but I want to explain some things that we haven't had a 
 
 On the human body, there are seven centers known as chakras, and those are places on the body where we take in energy and release energy. And a lot of there's a lot more information out about chakras, and later on, when my husband Len Toye is on the air, he'll talk extensively about chakras and what they mean.
 
+[01:04:37] Art Bell:  
+Uh-huh.
+
 [01:04:37] Lori Toye:  
 But since the planet and we are virtually one, in fact, this is kind of interesting. When NASA sent astronauts up during the beginning age of exploring space, they would measure their human aura, and that's the electromagnetic field around us at eight hertz. And eight hertz is would be like a measurement of the vibration.
 
@@ -1139,7 +1154,7 @@ Everything's got to go into a little box, Lori.
 That's right. That's right, and that's just control. That's just because this type of material shows shows a world totally out of control.
 
 [01:14:09] Art Bell:  
-Well, I would wager to say that most prophets throughout time have been thought by many be nutcases, no doubt about it. On our first, do the wild thing. It's 702-727-1295. Yes, but sir, I don't want you to use your last name when you come on this program. You only use your first name. Your first name is Dick. Where are you calling from?
+Well, I would wager to say that most prophets throughout time have been thought by many to be nutcases, no doubt about it. On our first, do the wild thing. It's 702-727-1295. Yes, but sir, I don't want you to use your last name when you come on this program. You only use your first name. Your first name is Dick. Where are you calling from?
 
 [01:14:32] Caller 8 (Dick):  
 Wenatchee, W E N A T C H E E, in the state of Washington.
@@ -1196,7 +1211,7 @@ It's a natural function, and we limit it by our labels, and like I said before, 
 All right, well, let us try another one of them here on our toll-free line. You're on the air with Lori Toye.
 
 [01:17:39] Caller 9:  
-Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and perish?
+Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if I was right. You sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and perish?
 
 [01:17:59] Art Bell:  
 I'd say probably more like drowning looking at the map, but we'll ask Lori about it. Thank you. Lori, Nevada is to be ground zero for a meteor strike, a giant one, isn't it?
@@ -1746,13 +1761,19 @@ All right, sir, I'm going to disconnect. Thank you very much for the call.
 What's happened here in our office, which is interesting, is we, like I said, we get thousands of letters and thousands of calls of people who've had the same experience.
 
 [01:43:28] Art Bell:  
-How does the word about this get around, Lori? Aside from the lessons,
+How does the word about this get around, Lori? Aside from the lectures-
 
 [01:43:31] Lori Toye:  
 It's all word of mouth.
 
 [01:43:31] Art Bell:  
-All word of mouth. Well, that's yeah, that's the way I found you.
+All word of mouth. Well, that's-
+
+[01:43:32] Lori Toye:  
+Yeah, you know-
+
+[01:43:32] Art Bell:  
+Yeah, that's the way I found you.
 
 [01:43:34] Lori Toye:  
 Yeah, we don't really have the funds to do a lot of advertising. We're not a really wealthy organization. We're very much just a service organization, and so we just really rely on word of mouth.
@@ -1862,7 +1883,13 @@ Well, well,
 Okay. I think, in terms of the information that I have received, that we're looking at something in the summer in up in the Pacific Northwest, some sort of earthquake activity.
 
 [01:49:02] Art Bell:  
-Oh, this summer. This summer. This summer.
+Oh, this summer? Coming-
+
+[01:49:03] Lori Toye:  
+This summer.
+
+[01:49:03] Art Bell:  
+Coming this summer.
 
 [01:49:04] Lori Toye:  
 But I want to talk about something that's very important. Collective consciousness can change those things, and in fact, we've proven that.
@@ -2339,10 +2366,7 @@ You can either write to us at PO Box 2511, Payson, Arizona. The zip code is 8554
 Okay, there's actually somebody at that number right now, isn't there?
 
 [02:11:49] Lenard Toye:  
-Absolutely, there is.
-
-[02:11:50] Lenard Toye:  
-And usually nine to five Arizona time because the people in Arizona do not change their time.
+Absolutely, there is. And usually nine to five Arizona time because the people in Arizona do not change their time.
 
 [02:11:57] Art Bell:  
 Right. They're stubborn.
@@ -2357,7 +2381,13 @@ Yeah, I'm just kidding.
 As far as believing,
 
 [02:12:05] Art Bell:  
-All right, sir, we're way out of time. I'm well. You've got to accept that we're out of time, and I've got to go. But I appreciate your being on the program and Lori's being on the program.
+All right, sir, we're way out of time.
+
+[02:12:06] Lenard Toye:  
+I accept it.
+
+[02:12:07] Art Bell:  
+I'm- Well, you've got to accept that we're out of time, and I've got to go. But I appreciate your being on the program and Lori's being on the program.
 
 [02:12:14] Lenard Toye:  
 Art, thank you very much.

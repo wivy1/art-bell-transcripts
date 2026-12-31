@@ -63,6 +63,9 @@ I take it you're also going to be chasing after the whole Santilli thing.
 [00:08:35] Linda Moulton Howe:  
 Absolutely, and in just a few minutes, I'm going to have a very interesting piece relating to this whole issue of what a non-human being might look like.
 
+[00:08:44] Art Bell:  
+Mm.
+
 [00:08:44] Linda Moulton Howe:  
 But I wanted to bring you all up to date on a new formation here in the United States. Last Sunday in the Press Democrat newspaper of Santa Rosa, California, the front page carried a color photograph of an odd symbol in a horse pasture, and the headline, quote, "Triangular mystery on Santa Rosa Hill." Unquote. I called and talked to the owners of the pasture, who do not want to talk publicly yet, but they confirmed a very surprising fact. The 150-foot-long formation of an equilateral triangle with a circle at each corner that's very reminiscent of one of England's most famous formations at Barbury Castle in 1991. This formation in California actually emerged on Easter weekend in April, and yet no one reported anything until this newspaper report last Sunday. Four months later, a relative who lives on this horse ranch said that he was awakened by a very bright flash of light the night before he and his family discovered the triangle and circles on the hillside. The wife of the owner of this horse pasture told me that the family discussed it and they decided they would do nothing. They would not erase it. They wouldn't report it. They just left it alone.
 
@@ -236,6 +239,9 @@ Well, I take it when you moved into your trailer and you began to establish you 
 
 [00:23:15] Glenn Campbell:  
 Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only 20 miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+
+[00:23:39] Art Bell:  
+Mm-hmm.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
@@ -921,7 +927,7 @@ Hi. I'm calling from KSFO in San Francisco.
 Yes, sir.
 
 [01:10:51] Caller 2:  
-About three years ago, I went out and videotaped a thing. It's a little early, and it was a meeting with put on by Norio Hayakawa, and Gary Schultz. Bill Cooper showed up. John Lear showed up. Bob Lazar showed up. And then a group of us went out and hiked up to, I guess it was Freedom Ridge. It was about 5, maybe 10 miles away.
+About three years ago, I went out and videotaped a thing at the Little A'Le'Inn. It was a meeting with put on by Norio Hayakawa, and Gary Schultz. Bill Cooper showed up. John Lear showed up. Bob Lazar showed up. And then a group of us went out and hiked up to, I guess it was Freedom Ridge. It was about 5, maybe 10 miles away.
 
 [01:11:13] Glenn Campbell:  
 Yeah, that was White Sides at the time. That was before Freedom Ridge was discovered.
@@ -1002,10 +1008,10 @@ Hi. Where are you?
 This is Scott in Denver.
 
 [01:16:45] Art Bell:  
-Okay, Scott. You're going to have to speak up. You're a little weak. Okay.
+Okay, Scott. You're going to have to speak up. You're a little weak.
 
 [01:16:48] Caller 3 (Scott):  
-How's that?
+Oh, okay. How's that?
 
 [01:16:49] Art Bell:  
 Better. Go ahead.
@@ -1020,9 +1026,19 @@ There's sightings everywhere in the West. The whole question is, how do you dist
 Yeah. Well, just you know, similar to what Area 51, you know, people are seeing there.
 
 [01:17:10] Glenn Campbell:  
-Well, like Art Bell's sighting, you see, hear that popping up every now and then a triangular craft like in Belgium. Tonopah, I've not heard of anything specifically recently.
+Well, like Art Bell's sighting, you see, hear that popping up every now and then a triangular craft like in Belgium.
 
-Okay. Now the Tonopah the town and Tonopah the base are two different things. There is another semi-secret base, not not much unlike Groom Lake, near the town of Tonopah. It's called the Tonopah Test Range, and that's also been a place for the testing of top secret aircraft. There's speculation about what must be going on there. Many of the same aircraft that would be tested at Groom would also be tested there. Plenty of rumors, but no substantial facts.
+[01:17:19] Caller 3 (Scott):  
+Mm-hmm.
+
+[01:17:19] Glenn Campbell:  
+Tonopah, I've not heard of anything specifically recently.
+
+[01:17:23] Caller 3 (Scott):  
+Okay.
+
+[01:17:25] Glenn Campbell:  
+Now the Tonopah the town and Tonopah the base are two different things. There is another semi-secret base, not not much unlike Groom Lake, near the town of Tonopah. It's called the Tonopah Test Range, and that's also been a place for the testing of top secret aircraft. There's speculation about what must be going on there. Many of the same aircraft that would be tested at Groom would also be tested there. Plenty of rumors, but no substantial facts.
 
 [01:17:53] Art Bell:  
 All right, west of the Rockies, you're on the air with Glenn Campbell. Hi.
@@ -1031,7 +1047,13 @@ All right, west of the Rockies, you're on the air with Glenn Campbell. Hi.
 Hi, this is Brendan from Scottsdale, Arizona.
 
 [01:17:59] Art Bell:  
-Okay, turn your radio off, Brendan. Okay. And go ahead.
+Okay, turn your radio off, Brendan.
+
+[01:18:01] Caller 4 (Brendan):  
+Okay.
+
+[01:18:02] Art Bell:  
+And go ahead.
 
 [01:18:03] Caller 4 (Brendan):  
 I'm, believe it or not, I'm working on the S-4 UFO as we speak, and I'm kind of curious as far as I almost, I really don't want to question.
@@ -1299,7 +1321,13 @@ Bob.
 Okay, Bob. What's your question?
 
 [01:26:33] Caller 9 (Bob):  
-Well, it's kind of a question. You may have talked about it, but there was a book that came out, the Philadelphia Experiment, and in it they talked about a physicist or a researcher named Brown. And evidently he had developed- Pardon?
+Well, it's kind of a question. You may have talked about it, but there was a book that came out, the Philadelphia Experiment, and in it they talked about a physicist or a researcher named Brown. And evidently he had developed-
+
+[01:26:48] Glenn Campbell:  
+Townsend Brown.
+
+[01:26:50] Caller 9 (Bob):  
+Pardon?
 
 [01:26:51] Glenn Campbell:  
 Townsend Brown.
@@ -1374,7 +1402,13 @@ That I've also heard. All right, hold on for a second, Glenn. Fascinating area. 
 Campbell, hi. Hello there. No, I'm sorry, you're not. Hold on for just a second. Let me redo this. Now, west of the Rockies, you're on the air with Glenn Campbell.
 
 [01:30:13] Caller 10:  
-Yes, Glenn. Hi. You said any question? Are you married? No, I'm just kidding. I think you're par excellence because right off the top, you said your job was to gather information and disseminate it so that we could hold them accountable and responsible. My question is, yeah, do you have any knowledge of about 8 or 10 years ago on a local show they had a call from a fellow who had worked in the government and said they were doing some experimentations on crossbreeding of animals and humans?
+Yes, Glenn.
+
+[01:30:14] Glenn Campbell:  
+Hi.
+
+[01:30:15] Caller 10:  
+You said any question? Are you married? No, I'm just kidding. I think you're par excellence because right off the top, you said your job was to gather information and disseminate it so that we could hold them accountable and responsible. My question is, yeah, do you have any knowledge of about 8 or 10 years ago on a local show they had a call from a fellow who had worked in the government and said they were doing some experimentations on crossbreeding of animals and humans?
 
 [01:30:50] Art Bell:  
 Ooh, that's a weird one.
@@ -1602,7 +1636,7 @@ There is an, you know, strictly from a scientific standpoint, there is an evil e
 [01:41:37] Art Bell:  
 All right, and what is -
 
-[01:41:38] Caller 15 (the Professor):  
+[01:41:38] Glenn Campbell:  
 Sounds like Satan to me.
 
 [01:41:39] Art Bell:  
@@ -1796,7 +1830,19 @@ All right, which is $19, which then that includes shipping and handling.
 That's correct.
 
 [01:47:18] Art Bell:  
-All right, the address for that or the free catalog, catalog. All right, is
+All right, the address for that or the free-
+
+[01:47:22] Glenn Campbell:  
+Catalog.
+
+[01:47:23] Art Bell:  
+Catalog. All right,
+
+[01:47:24] Glenn Campbell:  
+Yes.
+
+[01:47:24] Art Bell:  
+Is-
 
 [01:47:24] Glenn Campbell:  
 Publications relating to Area 51. Just drop me a line at Area 51 Research Center in Rachel, Nevada, 89001. All you really have to remember is that ZIP code 89001, and I'll send you the catalog.
@@ -1810,10 +1856,22 @@ Yes, I'm calling from Columbia, Missouri. I'm a 16-year-old science student here
 The first, the crop circles. I just heard them mentioned. The producers of the crop circles have already come forth. There's a bunch of punk teenagers. I mean, me personally, I believe in UFOs and other intelligence, but I think this is one topic that needs to be put to rest.
 
 [01:48:19] Glenn Campbell:  
-Well, this is already way out of my field because I just don't deal with crop circles.
+Well, this is already way out of my field because-
+
+[01:48:21] Art Bell:  
+Right. That's in-
+
+[01:48:22] Glenn Campbell:  
+I just don't deal with crop circles.
 
 [01:48:23] Art Bell:  
-That's in Linda Moulton Howe's field, and when we have her as a guest, you're welcome to call, sir. Okay. She would have some strong opposite arguments, but that's not the time for the question. What else do you have?
+That's in Linda Howe's field, and when we have her as a guest, you're welcome to call, sir.
+
+[01:48:27] Caller 18:  
+Okay.
+
+[01:48:28] Art Bell:  
+She would have some strong opposite arguments, but that's not the time for the question. What else do you have?
 
 [01:48:32] Caller 18:  
 Oh, these the sightings. I think the reason there are more sightings now, people aren't afraid to come out. It's more of a open area, and -
