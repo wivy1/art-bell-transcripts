@@ -2321,7 +2321,7 @@ Okay, because if they roamed on the upper Earth, then they would be seen and not
 Well. What is the difference if I were to be able to see right now between a regular human skull or even an ancient skull and the skulls you're talking about?
 
 [01:37:03] Dallas Thompson:  
-They have a longer, I would say, bigger heads, longer, say, brain. It's a bigger brain.
+They have a longer, I would say, bigger heads, a longer, I would say, brain. It's a bigger brain.
 
 [01:37:12] Art Bell:  
 And where did you come upon these skulls?

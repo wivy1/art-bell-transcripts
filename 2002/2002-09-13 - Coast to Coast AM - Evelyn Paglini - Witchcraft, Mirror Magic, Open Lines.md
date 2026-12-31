@@ -848,7 +848,7 @@ I mean, I listen to somebody like you talking about alternate dimensions and rea
 Well, science is catching up, but you know the traditions of all cultures have known this for thousands of years.
 
 [01:08:18] Art Bell:  
-Yeah, but when the scientists finally get all the way caught up, aren't they instead of using their machines, perhaps will they attain? Do you think the ability to do what you're doing now with some kind of machine?
+Yeah, but when the scientists finally get all the way caught up, aren't they instead of using their machines, perhaps will they attain, do you think, the ability to do what you're doing now with some kind of machine?
 
 [01:08:30] Evelyn Paglini:  
 Yes, yes, they will, but there will not be the spirituality. There will not be the balance and the foundation, and I'd be worried about it.
