@@ -1157,7 +1157,7 @@ Well, again, you're dealing with vast numbers. I doubt if that alone would be en
 So you're saying it is possible to escape responsibility for having written something or published something on a website entirely, and the authorities are just stumped.
 
 [01:37:39] Lauren Weinstein:  
-There has never been in the history of the world. I challenge anyone to come up with an example of any technology that's ever existed that allows for one to many communications of the kind that the internet presents today. And it's the old genie out of the bottle. You can't get the genie back in. And there are the technology is so powerful that the ways it can be used and the way things can be encrypted and obscured and hidden means that the world has changed. We talk about the world changing after 9/11. The world has also changed because of the internet. And as you point out, a lot of those changes are wondrous,
+There has never been in the history of the world - I challenge anyone to come up with an example of any technology that's ever existed that allows for one to many communications of the kind that the internet presents today. And it's the old genie out of the bottle. You can't get the genie back in. And there are the technology is so powerful that the ways it can be used and the way things can be encrypted and obscured and hidden means that the world has changed. We talk about the world changing after 9/11. The world has also changed because of the internet. And as you point out, a lot of those changes are wondrous,
 
 [01:38:20] Art Bell:  
 Yes.
