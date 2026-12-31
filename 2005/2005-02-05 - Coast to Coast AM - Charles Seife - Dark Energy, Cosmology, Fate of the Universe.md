@@ -1338,7 +1338,7 @@ And that evidence being?
 That evidence being the very nature of quantum mechanics itself-that you have some very bizarre behavior of particles that are very small, that are in the quantum realm. They can do things like superposition, where it can be in two places at the same time.
 
 [01:42:47] Art Bell:  
-At the same time. That seems so. That's like trying to get your mind around infinity. One object being in two places at the same time, folks. That's what we're talking about. They've proven this, right? Done it?
+At the same time. That seems so - that's like trying to get your mind around infinity. One object being in two places at the same time, folks. That's what we're talking about. They've proven this, right? Done it?
 
 [01:42:59] Charles Seife:  
 They've observed it. They've - in NIST in Colorado, I believe, a number of years ago, they took a single atom and put it in two places at the same time.
