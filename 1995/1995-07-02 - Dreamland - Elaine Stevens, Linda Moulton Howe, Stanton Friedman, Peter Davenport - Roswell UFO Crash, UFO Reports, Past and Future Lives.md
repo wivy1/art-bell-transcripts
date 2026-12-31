@@ -212,7 +212,31 @@ Let me play just a brief report we took on the 15th of March this year. This com
 All right. Now from Peter Davenport.
 
 [00:24:38] Unknown Speaker 2 (recording):  
-This was at 11:27. Uh huh. And we were heading approximately 250 degrees on- we were heading westbound on Route 123, approaching Chain Bridge Road in McLean, Virginia. Uh huh. And we saw this real bright object. We first noticed it about 35 degrees above the horizon. Okay. And it went all the way to the horizon. Mm hmm. It was white, and it looked like to us it had like a little greenish tint.
+This was at 11:27.
+
+[00:24:40] Unknown Speaker 3 (recording):  
+Uh huh.
+
+[00:24:41] Unknown Speaker 2 (recording):  
+And we were heading approximately 250 degrees on- we were heading westbound on Route 123, approaching Chain Bridge Road in McLean, Virginia.
+
+[00:24:52] Unknown Speaker 3 (recording):  
+Uh huh.
+
+[00:24:53] Unknown Speaker 2 (recording):  
+And we saw this real bright object. We first noticed it about 35 degrees above the horizon.
+
+[00:24:59] Unknown Speaker 3 (recording):  
+Okay.
+
+[00:25:00] Unknown Speaker 2 (recording):  
+And it went all the way to the horizon.
+
+[00:25:02] Unknown Speaker 3 (recording):  
+Mm hmm.
+
+[00:25:03] Unknown Speaker 2 (recording):  
+It was white, and it looked like to us it had like a little greenish tint.
 
 [00:25:09] Peter Davenport:  
 That report goes on for about 20 minutes, but-
@@ -1149,7 +1173,7 @@ All right. Well, that that absolutely makes sense and brings out another questio
 
 Don't forget, you've got to order this newsletter by midnight to get the next issue. It's 1-800-917-4278. Don't blow that off. 1-800-917-4278. We'll be right back.
 
-[01:15:49] Unknown Speaker 3:  
+[01:15:49] Unknown Speaker 4:  
 Talk 102.
 
 [01:15:52] Bob Tebow (recording):  
@@ -1166,7 +1190,7 @@ You might not lose weight if you snack after exercising, but the act of exercisi
 
 Dr. Calles says in those who did not exercise, the amount of fat burn fell significantly, while expenditure of carbohydrates rose. Those who exercised burned more fat and their carbohydrate expenditure fell. This may help explain why some people seemed to be able to eat a lot without gaining weight. It also supports the idea that exercise alone can help people lose weight. To Your Health, brought to you by Proctor Hospital, proud to be one of Peoria's three fine hospitals. I'm Lyle Dean.
 
-[01:17:54] Unknown Speaker 4:  
+[01:17:54] Unknown Speaker 5:  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [01:18:05] Jan Johnson:  
@@ -1180,7 +1204,7 @@ You can never bring back the vegetation. For instance, the saguaros, as we menti
 
 In a Los Angeles suburb, police say a postal worker with an otherwise spotless record gunned down his supervisor overnight. Officers say the suspect clubbed his boss in the head at a mail processing center, and then pulled a pistol out of a paper bag when the boss turned him in. Co-workers wrestled him down until police arrived. I'm Jan Johnson.
 
-[01:19:30] Unknown Speaker 5:  
+[01:19:30] Unknown Speaker 6:  
 Ed Dorchuk.
 
 [01:19:42] Ross Mitchell (recording):  
@@ -1738,16 +1762,16 @@ But what would be the point? You know.
 [01:42:19] Art Bell:  
 Well, well, all right. We'll have to pick up on that when we come back, which we will do in just a moment.
 
-[01:42:39] Unknown Speaker 3 (recording):  
+[01:42:39] Unknown Speaker 4 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
-[01:42:47] Unknown Speaker 6 (recording):  
+[01:42:47] Unknown Speaker 7 (recording):  
 The G. Gordon Liddy Show, only on Talk 102.
 
-[01:42:50] Unknown Speaker 7 (recording):  
+[01:42:50] Unknown Speaker 8 (recording):  
 The Ohio Radio Commission has a device, as you can probably hear, which any time any of us has a sexual thought, such as right now, I'm looking out the window and I've just seen a, and it works that way. It's just automatic, and the the the more intense are why the more this goes. So throughout the-
 
-[01:43:14] Unknown Speaker 8:  
+[01:43:14] Unknown Speaker 9:  
 Call.
 
 [01:43:21] Ross Mitchell (recording):  
