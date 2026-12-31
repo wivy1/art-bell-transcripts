@@ -814,7 +814,10 @@ I certainly will.
 [01:11:52] Art Bell:  
 By the way, my address is Art Bell, Post Office Box 4755. Post Office Box 4755, Pahrump, P-A-H-R-U-M-P, Pahrump, Nevada. Don't laugh. ZIP code 89041-4755.
 
-You're listening to Dreamland on the CBC Radio Network. For Central Illinois, this is Talk Radio 102 FM.
+You're listening to Dreamland on the CBC Radio Network.
+
+[01:12:17] Unknown Speaker 8:  
+For Central Illinois, this is Talk Radio 102 FM.
 
 [01:12:27] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -1102,7 +1105,7 @@ We've never built anything that big, Art. We have no idea how. And the thing, if
 [01:33:44] Art Bell:  
 And all right, stand by. We'll come back to you right after the break at the top of the hour and try to get to more calls this next hour. My guest, Michael Lindemann. You're listening to Dreamland on the CBC Radio Network.
 
-[01:33:57] Unknown Speaker 8:  
+[01:33:57] Unknown Speaker 9:  
 What you think during our local talk radio programming? Call Star 102. All right, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
 [01:34:11] Ross Mitchell (recording):  
@@ -1529,7 +1532,7 @@ I would believe that because it certainly would fit the one sighting that I've h
 
 We will also give you the address again. Get a pencil for the Roswell Declaration when we come back. So get a pencil and a piece of paper and get ready. This is the CBC Radio Network and Dreamland.
 
-[01:55:49] Unknown Speaker 9 (recording):  
+[01:55:49] Unknown Speaker 10 (recording):  
 You're listening to Dreamland on Talk Radio 102 FM.
 
 [01:55:58] Ross Mitchell (recording):  
