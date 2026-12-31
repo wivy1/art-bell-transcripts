@@ -1353,7 +1353,7 @@ For example, the tracking of you and linking it up with the products that you bu
 Just can't be done, huh?
 
 [02:16:35] Caller 13:  
-No, it's actually being done today without RFID. Anytime you go into a supermarket and you use your club card to get that discount, it's being done with the barcode in combination with your card. As far as using RFID in the retail commercial world, the advantage to the retailer is, when example using a smart shelf, they will not be able to tell which person is pulling things off of the shelf. They want to know information such as how many times is a product being taken off the shelf, looked at, and put on before it is purchased. How long is a product sitting on the shelf before it is purchased. That will allow them to decide: should I continue to carry that product line? Should I improve it? Should I improve the advertising?
+No, it's actually being done today without RFID. Anytime you go into a supermarket and you use your club card to get that discount, it's being done with the barcode in combination with your card. As far as using RFID in the retail commercial world, the advantage to the retailer is, when example using a smart shelf, they will not be able to tell which person is pulling things off of the shelf. They want to know information such as how many times is a product being taken off the shelf, looked at, and put on before it is purchased? How long is a product sitting on the shelf before it is purchased? That will allow them to decide: should I continue to carry that product line? Should I improve it? Should I improve the advertising?
 
 [02:17:25] Art Bell:  
 All right. So you're pro RFID. I mean, you see its advantages and no downside, basically, right?

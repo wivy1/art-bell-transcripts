@@ -558,7 +558,7 @@ But can there be a link without entanglement? That many physicists would say no.
 Yes. Well, I mean, you know, there are people in the physics community who argue that since everything was created at the big bang, that since they were entangled at the beginning, they must everything must still be entangled, and so you know, I don't. I don't know. That doesn't really get me very far yet. So I don't really focus so much on that. I just think of it as linkage, because I don't know whether it's entanglement. I think it may be, and certainly, people who are far more knowledgeable about the quantum mechanics of entanglement than myself believe that. But I'll just settle for linkage at the moment. I think the evidence is compelling and overwhelming that all consciousness is interlinked and interdependent.
 
 [01:19:17] Art Bell:  
-Well, how confident? And you sound very, very confident. Are you in the research that you've done to this point?
+Well, how confident, and you sound very, very confident, are you in the research that you've done to this point?
 
 [01:19:28] Stephan A. Schwartz:  
 I'm very confident in the research that I've done, I mean, I've subjected this, I've sent this out to people all over the world and asked them to tear it apart, and I mean, I've had people make attempts at that, but they have never been able to take it on. I think there needs to be more research. I think we're just at the you know the beginnings of it. I don't want to leave people with the idea that we have all the answers. We don't actually. We don't even have all the questions. I mean, part of the problem with this is knowing what questions to ask.
