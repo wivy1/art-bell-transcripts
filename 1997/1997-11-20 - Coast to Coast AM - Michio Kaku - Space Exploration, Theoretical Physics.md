@@ -1493,7 +1493,7 @@ That's right. It's like winding the mainspring of an alarm clock.
 Yes.
 
 [02:39:18] Michio Kaku:  
-When the earth when the sun rotates, the magnetic field does not. It's almost like cranking up an alarm clock. The spring gets tighter and tighter and tighter. The spring being the magnetic lines of force around the sun.
+When the earth when the sun rotates, the magnetic field does not. So it's like cranking up an alarm clock. The spring gets tighter and tighter and tighter. The spring being the magnetic lines of force around the sun.
 
 [02:39:32] Art Bell:  
 Right.
