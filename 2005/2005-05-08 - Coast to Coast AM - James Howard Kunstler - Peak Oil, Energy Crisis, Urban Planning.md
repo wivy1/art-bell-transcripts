@@ -1575,7 +1575,7 @@ But the problem isn't the technology. The problem is the energy that the technol
 Are you truly convinced, James, that there will not be some technological breakthrough in the area of energy? I mean, that is a possibility. Even
 
 [02:41:59] James Howard Kunstler:  
-Well, I would put it differently. Although I've said that more or less, what I am saying is that even if some miracle occurs and we discover some source of energy that we hadn't known about before, or some way of using the things that we've got that we didn't know about before, there will still be this period of hardship and turbulence that we're going to go through. That I call the long emergency. So I see the period itself as being really quite unavoidable. But I wouldn't completely foreclose the idea that the human race will discover some other way of running things.
+Well, I would put it differently, although I've said that more or less. What I am saying is that even if some miracle occurs and we discover some source of energy that we hadn't known about before, or some way of using the things that we've got that we didn't know about before, there will still be this period of hardship and turbulence that we're going to go through that I call the long emergency. So I see the period itself as being really quite unavoidable. But I wouldn't completely foreclose the idea that the human race will discover some other way of running things.
 
 [02:42:36] James Howard Kunstler:  
 It may be.
