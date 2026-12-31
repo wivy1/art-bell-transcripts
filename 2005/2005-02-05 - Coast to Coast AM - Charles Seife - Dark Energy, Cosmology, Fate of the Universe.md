@@ -1341,7 +1341,7 @@ That evidence being the very nature of quantum mechanics itself-that you have so
 At the same time. That seems so. That's like trying to get your mind around infinity. One object being in two places at the same time, folks. That's what we're talking about. They've proven this, right? Done it?
 
 [01:42:59] Charles Seife:  
-They've observed it. They've in NIST in Colorado, I believe, a number of years ago. They took a single atom and put it in two places at the same time.
+They've observed it. They've - in NIST in Colorado, I believe, a number of years ago, they took a single atom and put it in two places at the same time.
 
 [01:43:08] Art Bell:  
 IBM did something with light or something. I can't recall.
