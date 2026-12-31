@@ -133,7 +133,7 @@ Cast some kind of horrible spell on your husband.
 No, but he,
 
 [00:25:08] Art Bell:  
-God, woman.
+My God, woman.
 
 [00:25:09] Caller 2:  
 No, I wouldn't do that.
@@ -1213,16 +1213,16 @@ Hello, Art. This is Alex in Seattle.
 Hello, Alex.
 
 [01:16:36] Caller 16 (Alex):  
-Hi. Well, I hate to continue with the bad news, but it's
+Hi. Well, I hate to continue with the bad news, but-
 
 [01:16:40] Art Bell:  
-All right.
+It's all right.
 
 [01:16:40] Caller 16 (Alex):  
 I guess I'll keep with the tone here.
 
 [01:16:42] Art Bell:  
-Bad news central here.
+This is bad news central here.
 
 [01:16:44] Caller 16 (Alex):  
 Yeah. I had a rather interesting progression of experiences that I came to a conclusion about two days ago. It began earlier this year. I flew up to Anchorage on a business trip, and I was exhausted from the trip, and you know, it's a long flight. And got to the hotel, you know, dropped the bag, and just flopped down on the bed. Within two minutes, I had is like a one-second flash of a nuclear explosion, and it just startled me because I never had anything happen like that before. You know, I'd had you know dreams and you know things about 9/11. I'm not going to get into that, but you know, I just thought, well, that's really strange. And you know, I kind of got and looked around, and you know, and I just okay, put that on the bulletin board. And so anyway, that was back in around February, and I dabble in astrology. It's one of my hobbies, and sometimes when I'm working on certain aspects of this, I'll see things. You know, it's almost like a divination, I guess you'd say.
@@ -1456,13 +1456,19 @@ Mexico is going to have what? An earthquake?
 An earth event, and I'm not sure what it is. I just see FEMA going in force to take care of a bunch of people that no longer have homes.
 
 [01:28:59] Art Bell:  
-Ah, is that to be a-
+Ah, is that Mex-
 
 [01:29:01] Caller 18:  
-Hurricane, volcano, earthquake?
+Could be a hurricane, volcano, earthquake. I-
 
 [01:29:03] Art Bell:  
-Oh, I see. Okay, Mexico, a large earth event. How soon?
+Oh, I see. Okay, Mexico's a-
+
+[01:29:04] Caller 18:  
+A large earth event.
+
+[01:29:06] Art Bell:  
+How soon?
 
 [01:29:07] Caller 18:  
 Ah, very soon. Within two, three months. I have some other ones too. I can email them to you.
@@ -1804,7 +1810,7 @@ Yeah, you got it.
 Okay, thank you.
 
 [01:45:22] Art Bell:  
-Thank you. East of the Rockies, you're on the air. Hi.
+Okay, thank you. East of the Rockies, you're on the air. Hi.
 
 [01:45:25] Caller 24 (John):  
 Oh, Mr. Bell.
@@ -2020,7 +2026,7 @@ Really?
 Yes.
 
 [01:53:57] Art Bell:  
-He looks so active lately, speeches and
+He looks so active lately, giving speeches and-
 
 [01:54:01] Caller 27 (Marnie):  
 I'll tell you what he did a short segment yesterday on the mainstream news.
@@ -2149,7 +2155,7 @@ Great. My prediction actually came as a revelation.
 As well, revelations definitely qualify.
 
 [01:57:12] Caller 29:  
-It's about the prophecy of the Bible. I believe that in the year 2006, June 6, 2006, will mark the day of the Antichrist's coming, and that
+It's about the prophecy of the Bible. I believe that in the year 2006, June 6, 2006, will mark the day of the Antichrist's coming, and that the-
 
 [01:57:26] Art Bell:  
 You mean he's born then, or he just he comes?

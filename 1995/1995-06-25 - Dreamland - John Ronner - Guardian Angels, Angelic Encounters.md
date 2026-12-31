@@ -836,7 +836,13 @@ How do you respond to that, John? Basically, he's saying the Bible says don't do
 Well, I think some of the biblical writers were of that opinion, and but the ancients had had different opinions about that both ways. Contact. First of all, there are some people who are troubled by the idea that you might want to try to summon the dead. I think Saul got into trouble in the Old Testament for what was it? Going to the witch of Endor to conjure the judge Samuel, and then he was rebuked by Samuel as a result. That may be as much because Saul defied the witch of Endor.
 
 [01:19:36] Caller 4:  
-I'll give a quick statement because I know you're limited on time. You're talking about intuitive. Yeah, I've led my life that way, and sometimes even take it for granted as something that I seem to have either learned or acquired early in life. I ride motorcycle, so you got to be very conscious. But I take it in every form of life activity. I would be on the road, and I think, no, I'm not going to pass this vehicle. No, I'm not going to change lanes. It was just like a mental game or a gut feeling, I guess, for lack of better words. And sure enough, had I have done what most people or you commonly see people do, or maybe done yourself, yes, there would have been an oncoming obstruction of some form or another in the road.
+I'll give a quick statement because I know you're limited on time. You're talking about intuitive.
+
+[01:19:41] Art Bell:  
+Yeah.
+
+[01:19:41] Caller 4:  
+I've led my life that way, and sometimes even take it for granted as something that I seem to have either learned or acquired early in life. I ride motorcycle, so you got to be very conscious. But I take it in every form of life activity. I would be on the road, and I think, no, I'm not going to pass this vehicle. No, I'm not going to change lanes. It was just like a mental game or a gut feeling, I guess, for lack of better words. And sure enough, had I have done what most people or you commonly see people do, or maybe done yourself, yes, there would have been an oncoming obstruction of some form or another in the road.
 
 Another, a quick story here. I probably shouldn't mention the person's name because they're no longer living to defend what I'm saying. So you just have to take it at face value. This happened many years ago with a famous short man, black entertainer.
 
@@ -919,7 +925,13 @@ Alpine works, and it's guaranteed. It's absolutely guaranteed or your money back
 John, here's one for you. A missionary deep in the South American jungle had been trying for some time to convert a local tribe to Christ. No success. The chief finally had enough of these trespassers and brought a full division of warriors down on the missionary and his family. They spent the night in prayer, ready for deliverance or death. Unexpectedly, the warriors just left without harming them in any way. Later, when on more friendly terms, the missionary asked why he didn't attack, the chief said that he was outnumbered by his army. The missionary was puzzled, but the chief assured him the hut was surrounded by an army in bright white robes holding flaming swords. Have you heard that one?
 
 [01:27:10] John Ronner:  
-Yeah, there's a whole class of stories are just like that. I think Billy Graham in his particular book was talking about John G. Paton in the Pacific Ocean's New Hebrides island chain had a similar experience like that. Very often missionaries have reported that they were under duress or whatever, and that when attacked by hostile forces in their area, they received angelic help that was not visible to them, but what they found out later was visible to the attackers. Yeah, that's that's. There's a whole class of stories just like that.
+Yeah, there's a whole class of stories are just like that. I think Billy Graham in his particular book was talking about John G. Paton in the Pacific Ocean's New Hebrides island chain had a similar experience like that. Very often missionaries have reported that they were under duress or whatever, and that when attacked by hostile forces in their area, they received angelic help that was not visible to them, but what they found out later was visible to the attackers.
+
+[01:27:43] Art Bell:  
+Hmm.
+
+[01:27:44] John Ronner:  
+Yeah, that's- There's a whole class of stories just like that.
 
 [01:27:47] Art Bell:  
 East of the Rockies, you're on the air with John Ronner. Where are you calling from, please?
@@ -1082,7 +1094,13 @@ Well, I'm sorry.
 I was just thinking you two gentlemen could conduct a grand experiment. Art Bell, you have a tremendous audience, and if you could ask them all to meditate on an improvement of a certain kind that could be verifiable, and Mister Parr could help you with that.
 
 [01:39:02] Art Bell:  
-John Ronner. All right, he's talking about an experiment. Have you ever thought of doing that, John? I've done that. For example, I have taken a little object. I forgot. I think it was a pen, and balanced it on my table, knowing I've got millions of people out there. I said, "Come on, everybody, let's push this pen over." Stupid pen sat right there. Is it like that with angels? I mean,
+John Ronner.
+
+[01:39:04] Caller 9 (George):  
+Yeah.
+
+[01:39:04] Art Bell:  
+All right, he's talking about an experiment. Have you ever thought of doing that, John? I've done that. For example, I have taken a little object. I forgot. I think it was a pen, and balanced it on my table, knowing I've got millions of people out there. I said, "Come on, everybody, let's push this pen over." Stupid pen sat right there. Is it like that with angels? I mean,
 
 [01:39:29] John Ronner:  
 Well, first of all, we were talking about whether an experiment has been performed, and you could say that an experiment of sorts of that ilk is already underway, and that's the mass meditation that generally occurs around the Christmas season every year for world peace and world stability.
@@ -1114,7 +1132,13 @@ Very angry with a particular angel for taking her brother away from her. I looke
 Yes, that was quite a story. In the accident, I was unclear about whether anybody else was hurt when the son was killed.
 
 [01:43:05] Art Bell:  
-Well, they don't say the extent of the injuries of the sister. She apparently was okay, I guess, because she was by the bedside of the brother for several days. Yeah, I'm not. Listen, John. Before you get started,
+Well, they don't say the extent of the injuries of the sister. She apparently was okay, I guess, because she was by the bedside of the brother for several days.
+
+[01:43:17] John Ronner:  
+Yeah, I'm not-
+
+[01:43:18] Art Bell:  
+Listen, John. Before you get started,
 
 [01:43:20] John Ronner:  
 Sure.
@@ -1178,9 +1202,21 @@ Yeah.
 It's a trick, according to people.
 
 [01:47:22] Art Bell:  
-It's true, sir. Thank you. Let me relate this, John. An old friend of mine who is a UFO buff, almost the granddaddy of UFO investigation in this country, John Lear, the son of Bill Lear, who you know the Lear Jet guy, once said that it had been said to him, and he passed on to me, and it has driven me crazy ever since. He said, "Don't go to the light; it's a trick. Go to the darkness." I have never been bothered so much by a statement in all my life. You know, it seems so easy. Light is good; darkness is bad. Yeah, it's a trick. Go to the darkness. Any comments?
+It's true, sir. Thank you. Let me relate this, John. An old friend of mine who is a UFO buff, almost the granddaddy of UFO investigation in this country, John Lear, the son of Bill Lear, who you know the Lear Jet guy, once said that it had been said to him, and he passed on to me, and it has driven me crazy ever since. He said, "Don't go to the light; it's a trick. Go to the darkness." I have never been bothered so much by a statement in all my life. You know, it seems so easy. Light is good; darkness is bad.
+
+[01:48:04] John Ronner:  
+Yeah.
+
+[01:48:04] Art Bell:  
+It's a trick. Go to the darkness.
 
 [01:48:07] John Ronner:  
+Well-
+
+[01:48:07] Art Bell:  
+Any comments?
+
+[01:48:08] John Ronner:  
 Well, some people out there have misgivings about the being of light. They feel like it's the devil in disguise tricking them. And there is there are some mentionings. I think a lot of this comes from some of the New Testament writers mentioned that I think perhaps it was Paul, certainly one of the New Testament writers mentioned that the devil can disguise himself as an angel of light, and I think that's caused a lot of fear and trepidation out there.
 
 But I also like to point out that one of the most famous appearances of a being of light in the history of our Christian culture was the appearance of a being of light to Paul of Tarsus, the number two man in Christianity, when he was on the road to Damascus to persecute the Christian community there. He was you know knocked off his mule, blinded for three days, according to the Book of Acts, and later interpreted the experience as being Jesus after his death appearing to him and asking him why he was persecuting him.
@@ -1346,8 +1382,8 @@ Those who say it's a bunch of baloney are liable to experience that reality for 
 [01:57:17] John Ronner:  
 If they begin to open their minds, I think it will start coming into their lives. But as long as their minds are closed, I think it will stay away from them. Yeah.
 
-[01:57:25] Art Bell:  
-All right, maybe one more first-time caller line. You're on the air with John Ronner.
+[01:57:24] Art Bell:  
+Hmm. All right, maybe one more first-time caller line. You're on the air with John Ronner.
 
 [01:57:29] Caller 14 (Sanaka):  
 Art, hi. This is Sanaka in Norman, Oklahoma. I'm really glad to get through to you. I know you've been running short on time, and I'll try and be as quick as I can. I'd like to, if I can, hang on. I'd like to give you my phone number because I've been monitoring your show for about a year. Here, I'm a college student. I'm 22, and having a really good time living life, enjoying the quickening. I very much agree with your description of it in that term.

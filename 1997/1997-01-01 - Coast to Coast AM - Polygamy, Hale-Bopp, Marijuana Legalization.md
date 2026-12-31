@@ -3352,10 +3352,10 @@ Way down on the southern border, and that'll fill in a little hole here.
 I see.
 
 [02:08:36] Caller 42 (Kansas Core Conservative):  
-And they're going to carry you clear up to six o'clock in the morning, and then maybe repeat the first hour, they said.
+And they're going to carry you clear up to six o'clock in the morning, and then maybe repeat the first hour, they said. So.
 
 [02:08:41] Art Bell:  
-So. Now that's cool.
+Now that's cool.
 
 [02:08:42] Caller 42 (Kansas Core Conservative):  
 Yeah, we won't have to strain to hear you. Anyhow, I since I haven't been able to hear you, I don't know if you plowed this ground or not, but you were talking about polygamy.

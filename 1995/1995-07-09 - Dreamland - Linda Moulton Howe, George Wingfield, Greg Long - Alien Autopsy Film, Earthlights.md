@@ -185,6 +185,9 @@ All right. Well, one of the things I think that George Wingfield and I would lik
 
 George Wingfield, who is with me, has talked with Ray Santilli, who purchased this film, about the photographer, and I think it's worth our hearing some comments.
 
+[00:23:02] Art Bell:  
+All right.
+
 [00:23:02] Linda Moulton Howe:  
 George.
 

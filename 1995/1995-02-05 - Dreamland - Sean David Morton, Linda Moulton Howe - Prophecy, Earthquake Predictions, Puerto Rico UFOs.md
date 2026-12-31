@@ -945,7 +945,7 @@ You have something interesting astrologically happening this year as well. You h
 Well, while we're on the subject, a bunch of European researchers have just said that the whole 12 signs of the zodiac thing is all wrong. There aren't 12. There are 13. They added one, and they also rearranged the dates so that most of us fall into new categories. Had you heard that news?
 
 [01:24:10] Sean David Morton:  
-I had heard of it, but I mean there are there've always been two separate astrological systems. One we called sidereal, and the other one we called tropical. The sidereal system was the system that was specifically used by Hindu-Buddhist astrologers, which was based on the true positions of the stars. That so the true positions of the stars are actually 23 degrees off where we use our regular astrology. Like for example, your what sign are you, Art?
+I had heard of it, but I mean there are there've always been two separate astrological systems. One we called sidereal, and the other one we called tropical. The sidereal system was the system that was specifically used by Hindu Vedic astrologers, which was based on the true positions of the stars. That so the true positions of the stars are actually 23 degrees off where we use our regular astrology. Like for example, your what sign are you, Art?
 
 [01:24:38] Art Bell:  
 I'm a Gemini.

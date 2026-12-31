@@ -89,10 +89,10 @@ In other words, this guest, whoever it was, said it meant something.
 Yeah, how about the individual that you could go and turn them on and off as you just walk by them?
 
 [00:13:55] Art Bell:  
-I'm afraid that I missed the program, so I'm just not. There's no way I can help you. No,
+I'm afraid that I missed the program, so I'm just not. There's no way I can help you. I-
 
 [00:14:02] Caller 1 (Jeremy):  
-It was with you.
+No, it was with you.
 
 [00:14:03] Art Bell:  
 Well, I don't remember it. I must have missed it anyway. I've over the years here, I've had a lot of people who claim that they turn them on and off. There's supposed to be some kind of conventional, real explanation for that, but maybe you're just weird.
@@ -776,10 +776,10 @@ Mm-hmm. All right, let's go back to the exorcism that you did do. Was there were
 Well, actually, it was pretty boring. I read the ritual, and Someone who was very close to Malachi brought a statue of Saint Michael, the archangel, which I blessed. Which probably had more to do with the subsequent aspect of the story, because I met the individual three years later, and they said that it was very successful.
 
 [00:46:57] Art Bell:  
-Well, I'm sure Father Malachi knew what he was doing. Oh,
+Well, I'm sure Father Malachi knew what he was doing.
 
 [00:47:01] Rama P. Coomaraswamy:  
-That he did.
+Oh, that he did.
 
 [00:47:02] Art Bell:  
 Have you done other exorcisms? Have you ever been involved in an exorcism like some of the ones that Father Martin described?
@@ -1556,9 +1556,21 @@ Certainly, there are. Certainly, that's a strong possibility. I wouldn't want to
 I wouldn't want you to. So, obviously, it's more than a possibility, and obviously, you would be capable of naming names, yes?
 
 [01:36:38] Rama P. Coomaraswamy:  
-Well, I think one could, but I would, and I would not. Thank you. Legal reasons not to put my neck in the noose.
+Well, I think one could, but I would, and I would not.
 
-[01:36:44] Art Bell:  
+[01:36:43] Art Bell:  
+Thank you.
+
+[01:36:43] Rama P. Coomaraswamy:  
+Legal reasons not to-
+
+[01:36:45] Art Bell:  
+I would-
+
+[01:36:45] Rama P. Coomaraswamy:  
+Put my neck in the noose.
+
+[01:36:46] Art Bell:  
 Good for you. Wildcard line, you're on the air with Father Coomaraswamy.
 
 [01:36:52] Caller 12:  
@@ -1649,10 +1661,10 @@ I wondered what comments he had on that.
 Well, I think that that's a good point.
 
 [01:41:18] Art Bell:  
-Is it a good point? In other words, if there was love in the traditional way that we understand love, you know, which itself is an intangible, but there wasn't sexual consummation, you're saying then you would think of it, it it would not be evil. Well,
+Is it a good point? In other words, if there was love in the traditional way that we understand love, you know, which itself is an intangible, but there wasn't sexual consummation, you're saying then you would think of it, it it would not be evil?
 
 [01:41:38] Rama P. Coomaraswamy:  
-Certainly a man can love a man, just as a father can love a child, or two two friends can love each other without bringing the sexual side into it, and I think that that would be perfectly legitimate. I had a tremendous love for Malachi. There was nothing sexual about it.
+Well, certainly a man can love a man, just as a father can love a child, or two two friends can love each other without bringing the sexual side into it, and I think that that would be perfectly legitimate. I had a tremendous love for Malachi. There was nothing sexual about it.
 
 [01:41:59] Art Bell:  
 Okay. Mm-hmm. Okay. Well, again, love of course is somewhat intangible. West of the Rockies, you're on the air with Father Coomaraswamy. Hi.
@@ -2077,11 +2089,20 @@ Better.
 [02:01:36] Caller 20:  
 Okay. I'm not even going to try to say his name. It's quite difficult for you, so I might as well hang it up.
 
-[02:01:42] Art Bell:  
-Don't try. Don't try. Just rock him.
+[02:01:42] Rama P. Coomaraswamy:  
+Don't try.
 
-[02:01:44] Caller 20:  
-Oh, well, I'll call him Father. Father. Okay. The question I have to ask is concerning the term Father, and I'm sure that he's probably addressed this question before, when the Scripture talks about how when Jesus said, "Call no man upon this earth Father, for you have but one Father, and that is God," and "Call no man upon this earth Rabbi, for that means teacher, for you have but one teacher, and that's Jesus Christ." Okay, you follow me so far?
+[02:01:43] Art Bell:  
+Don't try. Just rock him.
+
+[02:01:45] Caller 20:  
+Oh, well, I'll call him-
+
+[02:01:47] Art Bell:  
+Father.
+
+[02:01:48] Caller 20:  
+Father. Okay. The question I have to ask is concerning the term Father, and I'm sure that he's probably addressed this question before, when the Scripture talks about how when Jesus said, "Call no man upon this earth Father, for you have but one Father, and that is God," and "Call no man upon this earth Rabbi, for that means teacher, for you have but one teacher, and that's Jesus Christ." Okay, you follow me so far?
 
 [02:02:19] Rama P. Coomaraswamy:  
 Yes.
@@ -2159,7 +2180,10 @@ And the second thing is with Father Swami there, he says the church is against r
 Born again?
 
 [02:05:02] Caller 21 (Patrick):  
-Reincarnated means to come back in the flesh,
+Reincarnated means to come back in the flesh.
+
+[02:05:06] Art Bell:  
+Mm-hmm.
 
 [02:05:06] Caller 21 (Patrick):  
 And we know that Jesus is due back in the flesh. In fact, the sign is that He is already here. The first time Jesus came, the blood of the infants showed that He was already here, getting ready to restore me. That's right in the New American Bible in Matthew 2:16.
@@ -2177,10 +2201,10 @@ So you agreed with him then that while no man shall know the moment or something
 Right. I agree with him.
 
 [02:05:37] Art Bell:  
-You do. Do you?
+You do. Do you ha-
 
 [02:05:39] Rama P. Coomaraswamy:  
-No, I don't think anybody knows the year. I think if I understood his statement, no man knows the day or the time of the year.
+No, no, I don't think anybody knows the year. I think if I understood his statement, no man knows the day or the time of the year.
 
 [02:05:47] Art Bell:  
 Oh no, he said no man knows the day or the time, but they might know the year.

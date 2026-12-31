@@ -1282,10 +1282,22 @@ Oh.
 Its mouth was full of them, and I could see its tongue, and I could see it breathing, and it just kept getting closer to my face, its face closer to my face, and it got to within very slowly, within about 4 inches of my face, and I couldn't stand it anymore. I had to do something, even though it hadn't made an aggressive move towards me.
 
 [01:19:08] Art Bell:  
-Well, that's what I call aggressive. It's 4 inches from you. Is really in your space.
+Well, that's what I call aggressive. It's-
 
-[01:19:13] Caller 12:  
-It was in my face, and it was so real. So I turned to my friend. Finally, I was able to move out of sheer panic, and I turned to see if he was witnessing this thing too. And he was just riveted to me, and he said, "What is wrong with you? You're white as a sheet." And I knew he hadn't seen it, so I turned back again, and it was gone. And you know, later I realized what it was. And you're going to just think this is just so bizarre. It was. It was a silver baboon.
+[01:19:11] Caller 12:  
+It-
+
+[01:19:11] Art Bell:  
+4 inches from you is really in your space.
+
+[01:19:12] Caller 12:  
+Right. It was in my face, and-
+
+[01:19:15] Art Bell:  
+Oh!
+
+[01:19:15] Caller 12:  
+It was so real. So I turned to my friend. Finally, I was able to move out of sheer panic, and I turned to see if he was witnessing this thing too. And he was just riveted to me, and he said, "What is wrong with you? You're white as a sheet." And I knew he hadn't seen it, so I turned back again, and it was gone. And you know, later I realized what it was. And you're going to just think this is just so bizarre. It was. It was a silver baboon.
 
 [01:19:47] Art Bell:  
 A silver baboon.

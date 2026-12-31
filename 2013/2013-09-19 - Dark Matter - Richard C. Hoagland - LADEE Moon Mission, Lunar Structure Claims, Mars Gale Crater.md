@@ -1680,7 +1680,13 @@ I'm here.
 Okay, so I'm with you on that part, and I guess what I want to ask you now is, in your mind, is Brookings no longer viable?
 
 [01:40:30] Richard C. Hoagland:  
-Well, I've always thought you know when I say always I mean you know you and I haven't it's like Rip Van Winkle. You know I was listening to you the other night and it was like I had woken up from a 10-year sleep, and there was Art and there were guests and there was good conversation. And it's like you're in the groove. You are really in the groove and I love talking with you. I don't know why people think I'm angry. I'm passionate because I'm tired of being lied to.
+Well, I've always thought you know when I say always I mean you know you and I haven't it's like Rip Van Winkle. You know I was listening to you the other night and it was like I had woken up from a 10-year sleep, and there was Art and there were guests and there was good conversation, and-
+
+[01:40:44] Art Bell:  
+Yes. Yes.
+
+[01:40:46] Richard C. Hoagland:  
+It's like you're in the groove. You are really in the groove and I love talking with you. I don't know why people think I'm angry. I'm passionate because I'm tired of being lied to.
 
 [01:40:57] Art Bell:  
 Right. I'm passionate too and that's all it is. It's talk.

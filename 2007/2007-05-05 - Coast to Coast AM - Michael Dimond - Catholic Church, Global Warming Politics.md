@@ -180,7 +180,13 @@ Well, some of it's coming right by our door. Fortunately, we've just had some he
 My God, that place was! I saw the pictures on CNN. Virtually gone.
 
 [00:25:14] Caller 4 (Jeff):  
-95% of the city is what they're saying now. Yeah, it's about 1,800 people. There was a place called the world's deepest hand-dug well, and all the thing. And they had a 1,000-pound meteorite, and they say it's somewhere underneath all the stuff,
+95% of the city is what they're saying now.
+
+[00:25:17] Art Bell:  
+Yeah.
+
+[00:25:18] Caller 4 (Jeff):  
+It's about 1,800 people. There was a place called the world's deepest hand-dug well, and all the thing. And they had a 1,000-pound meteorite, and they say it's somewhere underneath all the stuff,
 
 [00:25:30] Art Bell:  
 I have not seen any reports yet on the F rating of that tornado, which was said to be about a mile wide. Have you?
@@ -623,11 +629,17 @@ Brother, do you believe in the traditional hell, fire, brimstone that kind of he
 [01:09:15] Michael Dimond:  
 Eternal hell, fire? Our Lord talks about how fire will be there and that it's never ending, and that's why, as you're pointing out about Father Malachi Martin, it's the third secret talking about the worst thing that you could ever imagine. The worst thing that could happen to anyone is that they lose their soul, and so if you have a church that claims to be the true church that people are going to and they think they're receiving the sacraments, they think that they're pleasing to God by going to this church and they're giving them phony sacraments, a phony faith, a counterfeit faith, and that these people, if they continue to follow these heretical teachings that are contrary to what the official teachings of the Catholic Church are. They will lose their souls. So that's the worst thing that could happen to someone is that they lose their souls.
 
-[01:10:01] Art Bell:  
-Of course,
+[01:10:00] Art Bell:  
+Mm-hmm. Of course.
 
 [01:10:01] Michael Dimond:  
-Their soul. So that's where our Lord says that what does it profit a man if he gains the whole world and yet suffers the loss of his soul?
+Their soul.
+
+[01:10:03] Art Bell:  
+Sure.
+
+[01:10:03] Michael Dimond:  
+That's where our Lord says that what does it profit a man if he gains the whole world and yet suffers the loss of his soul?
 
 [01:10:08] Art Bell:  
 Of course.
@@ -859,7 +871,7 @@ Okay, if you were in a position to do something, if you were the Pope, if you we
 Well, you would have to get these people to sign a document as to what they believe. Do they believe in the Catholic faith and all the dogmas of the Catholic faith? The Church teaches that you have to believe in certain teachings to be a Catholic. And so, and if you don't believe in all these dogmas and teachings of the Catholic faith, you are not a Catholic. That's what the Church teaches. That's what the Popes have taught. They said, in certain situations, if you don't believe this, you know, he who denies this, let him be anathema.
 
 [01:42:44] Art Bell:  
-Right, Richard in Indiana, you're on with Brother Dimond.
+Mm-hmm. All right, Richard in Indiana, you're on with Brother Dimond.
 
 [01:42:50] Caller 12 (Richard):  
 Hey, no, no, I just had a question for you. You know, Isaac Newton believed in his time that Catholicism was dogmated then as well. And his, but due to you know hypocrisy laws in his time, he wasn't able to speak about his beliefs. But the law also made him an ordained priest. That was part of you know one of the things in order for him to hold his scholarly position in the scientific community, he had to be an ordained priest. But one of my questions to you is, do you feel the same way as it was then, prior to now, in the second one, as you did in the first, as he did in the first?
@@ -1108,22 +1120,34 @@ No, it's a historical fact that there was a church started, the Catholic Church,
 Okay. To Warren in Boston, Massachusetts.
 
 [02:06:25] Caller 19 (Warren):  
-Hi, Art. I'm glad I got through on the line, Mr. Dimond. I've been sitting here listening for the last hour, and you do sound a very intelligent man. Yeah, you sound very versed in the scriptures that you've been quoting quite often. What do you think about the scripture that states that no man comes to the Father but through the Son? And at the last caller that was on the air, he was saying that you were putting your faith in a church, the Catholic Church, and this doctrine. And there have been many, many aspects of the Catholic doctrine that have taken away from scriptures. They've taken away and they've added. They've been able to mislead a lot of their followers over the centuries. I think basically due to the fact that their followers weren't versed in reading the Bible and the scriptures for themselves. They put their faith and trust in men, in priests, in the Pope. Well, you know, as an example, praying to saints. There's no in the Bible that says for us to pray to saints. There's no in the Bible that says for us to go to confession to priests,
+Hi, Art. I'm glad I got through on the line, Mr. Dimond. I've been sitting here listening for the last hour, and you do sound a very intelligent man. Yeah, you sound very versed in the scriptures that you've been quoting quite often. What do you think about the scripture that states that no man comes to the Father but through the Son? And at the last caller that was on the air, he was saying that you were putting your faith in a church, the Catholic Church, and this doctrine. And there have been many, many aspects of the Catholic doctrine that have taken away from scriptures. They've taken away and they've added. They've been able to mislead a lot of their followers over the centuries. I think basically due to the fact that their followers weren't versed in reading the Bible and the scriptures for themselves. They put their faith and trust in men, in priests, in the Pope.
+
+[02:07:21] Michael Dimond:  
+Well,
+
+[02:07:21] Caller 19 (Warren):  
+You know, as an example, praying to saints. There's no in the Bible that says for us to pray to saints. There's no in the Bible that says for us to go to confession to priests,
 
 [02:07:31] Michael Dimond:  
 No, no, it does.
 
 [02:07:33] Caller 19 (Warren):  
-They have no power to intercede.
+They have no power,
 
 [02:07:34] Michael Dimond:  
 In John 20,
 
-[02:07:36] Caller 19 (Warren):  
-Can I say this, please? They have no power to intercede on our behalf for our salvation. Jesus Christ is the only person that has that power. And
+[02:07:35] Caller 19 (Warren):  
+Okay, to intercede. Can I say this, please? They have no power to intercede on our behalf for our salvation. Jesus Christ is the only person that has that power. And
 
 [02:07:45] Michael Dimond:  
-Well, you know, the Bible says that the prayer of a just man availeth much. The word prayer means to beg, to ask for help.
+Well,
+
+[02:07:45] Caller 19 (Warren):  
+You know,
+
+[02:07:45] Michael Dimond:  
+The Bible says that the prayer of a just man availeth much. The word prayer means to beg, to ask for help.
 
 [02:07:52] Caller 19 (Warren):  
 Okay.
@@ -1630,7 +1654,13 @@ But you don't. You said- I asked you what religion you believe in. You said you 
 I believe in monotheism. If you'd like to know the fact, in a spirituality that I hold personally with a God that I study in a philosophical and spiritual manner.
 
 [02:32:27] Michael Dimond:  
-Well, Jesus Christ came and he worked miracles. He proved his divinity, and he said it's necessary to do certain things to believe in him to be saved.
+Well, Jesus Christ came and he worked miracles. He proved his divinity, and he said it's necessary to do certain things
+
+[02:32:35] Caller 24 (John):  
+According to gospels,
+
+[02:32:35] Michael Dimond:  
+To believe in him to be saved.
 
 [02:32:37] Caller 24 (John):  
 According to gospels written, edited, re-edited,
@@ -1638,11 +1668,11 @@ According to gospels written, edited, re-edited,
 [02:32:40] Michael Dimond:  
 No, that's
 
-[02:32:40] Caller 24 (John):  
+[02:32:41] Caller 24 (John):  
 Handpicked by men.
 
-[02:32:43] Michael Dimond:  
-No, you're dead wrong.
+[02:32:42] Michael Dimond:  
+No. No. No, you're dead wrong.
 
 [02:32:44] Caller 24 (John):  
 Decades and hundreds of years later.

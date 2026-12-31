@@ -399,7 +399,13 @@ Well, I was thinking more of a ghost experience I had, but
 No, that's not going to work. How can a jury judge that?
 
 [00:19:08] Caller 13 (James):  
-Yeah, no, I agree. I agree. So I can bow out.
+Yeah, no, I agree.
+
+[00:19:09] Art Bell:  
+Yeah.
+
+[00:19:10] Caller 13 (James):  
+I agree. So I can bow out.
 
 [00:19:11] Art Bell:  
 All right. Thank you very much. I appreciate your candor. I wish I had a gavel. I've got my nicotine lozenges, but they don't carry very much authority. Okay, let's go to Wayne. Let's see if Wayne has a story. Wayne, hello, Wayne, going once. Wayne, you have no audio. Hello, Wayne, too bad. Let's go to Shane. Perhaps Shane, unlike Wayne, has audio. Hello, Shane.
@@ -2145,7 +2151,7 @@ And I think, Lewis, you're there.
 Yeah, I'm here. Hey, Art.
 
 [01:14:42] Art Bell:  
-We've got a new member. I think Diane. Is that correct?
+And we've got a new member. I think Diane. Is that correct?
 
 [01:14:46] Caller 31 (Diane):  
 Yes, and I am from the Talking Art Bell Midnight in the Desert Facebook group.
@@ -2994,7 +3000,7 @@ Hey, Art. How's it going?
 It's going well. Do you have a story?
 
 [01:42:09] Caller 42 (Scott):  
-Hello, jury. I've got a nice story for you.
+Hello. Hello, juror, jury. I've got a nice story for you.
 
 [01:42:11] Caller 21 (Sharon):  
 Hello, Scott.

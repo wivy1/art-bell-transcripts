@@ -29,7 +29,7 @@ Oh yes.
 Is that the kind of event that you have described in the bio you sent to me? Do you think that was a staged event in Phoenix? And by the way, the lights are back.
 
 [00:03:27] Norio Hayakawa:  
-Yes, I heard about it, Art, a little bit. But basically, my hypothesis is that what appeared over the skies of Arizona in March could have been part of a new high, highly developed result of this new generation of amazing stealth technology, a new generation of stealth technology equipped aircraft that could be equipped with close and working on, and they are still working on at Area 51, even right now.
+Yes, I heard about it, Art, a little bit. But basically, my hypothesis is that what appeared over the skies of Arizona in March could have been part of a new series of high, highly developed result of this new generation of amazing stealth technology, a new generation of stealth technology equipped aircraft that could be equipped with close and working on, and they are still working on at Area 51, even right now.
 
 [00:04:12] Art Bell:  
 Okay, here's something that I don't understand. If it is a stealth aircraft of some sort, then why parade it over an American? Why would you do that?

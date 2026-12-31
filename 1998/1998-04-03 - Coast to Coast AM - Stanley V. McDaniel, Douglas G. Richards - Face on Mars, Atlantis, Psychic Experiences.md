@@ -248,13 +248,25 @@ When did you see this change take place? Can you put a date to it or a close dat
 Yes, we had been, in fact, Doctor Horace Crater, our the president of the Society for Planetary SETI Research, had been writing to Wesley Huntress. Actually, wrote to Daniel Goldin, but our letters were intercepted and sent to Wes Huntress, the assistant administrator, for something like five or six months. We sent about a letter a month to him asking for a meeting to give our data to them because we felt it might change their plans, and we were constantly rebuffed, and then all of a sudden, Dr. Pilcher, who replaced Jürgen Rahe as the director of Solar System Studies, and is in a temporary appointment right now, said, "Okay, come on in and talk to us." Well, not long after that, in fact, it's just been fairly recently, Wes Huntress has quit NASA. I don't know if there's any meaning behind that, but I think that the administration is moving in a better and more open direction. So, I think that's the period in which this change took place.
 
 [00:26:49] Art Bell:  
-Linda Moulton Howe did an interview with Dr. Malin.
+Linda Moulton Howe did an interview with Dr. Malin. In-
 
 [00:26:52] Stanley V. McDaniel:  
 Pardon?
 
 [00:26:53] Art Bell:  
-Linda Moulton Howe, on my oh yes, yes, did an interview with Dr. Malin, in which he suggested that even the odds of being able to image the face successfully were just astronomical. That it was a little tiny thing on a big planet with, and that it just could hardly we could hardly expect to be lucky enough to get it. You obviously don't feel that way.
+Linda Moulton Howe, on my pro-
+
+[00:26:54] Stanley V. McDaniel:  
+Oh yes, yes. Uh-huh.
+
+[00:26:55] Art Bell:  
+Did an interview with Dr. Malin,
+
+[00:26:56] Stanley V. McDaniel:  
+Yeah.
+
+[00:26:56] Art Bell:  
+In which he suggested that even the odds of being able to image the face successfully were just astronomical. That it was a little tiny thing on a big planet with, and that it just could hardly we could hardly expect to be lucky enough to get it. You obviously don't feel that way.
 
 [00:27:17] Stanley V. McDaniel:  
 No, and neither does Glenn Cunningham. He estimated the odds now at 30 to 50% for each of three tries. So when you add together three tries and those odds, you get a fairly good chance. Dr. Malin may have been speaking of the mapping mission, and during the mapping mission, there will be a tighter situation because they won't be able to tilt the camera to point it. In other words, now we have this bonus period of time where they're not bound by the mapping mission constraints, and they can actually use what are called reaction wheels on the spacecraft to swing it around and actually point over toward the face. The only impediment now is navigation, knowing exactly where they are.
@@ -1238,10 +1250,16 @@ All right, Wildcard Line, you're on the air with Dr. Richards. Good morning. Whe
 Is this me?
 
 [02:28:17] Art Bell:  
-Only you know that for sure,
+Only you know that for sure, but it sounds like you.
 
-[02:28:18] Caller 2 (Richard):  
-But it sounds like you. Right, this is Richard in St. Charles, listening to you on KTRS in St. Louis.
+[02:28:19] Caller 2 (Richard):  
+Right. Must be me.
+
+[02:28:20] Art Bell:  
+Where-
+
+[02:28:20] Caller 2 (Richard):  
+All right, this is Richard in St. Charles, listening to you on KTRS in St. Louis.
 
 [02:28:25] Art Bell:  
 St. Charles, Missouri.
@@ -1850,7 +1868,13 @@ Well, I think it's all relative because I think that as I talk to other people a
 Right.
 
 [03:05:53] Caller 8:  
-And but because I always got
+And-
+
+[03:05:54] Art Bell:  
+But, you know, I-
+
+[03:05:54] Caller 8:  
+Because I always got-
 
 [03:05:55] Art Bell:  
 Look, I really think this is fine. Don't worry about yourself. Would you rather live your life as a rock, coming and going to work with nothing more in life than just whatever there is, you know, waiting for Friday? Or would you like to imagine there is more to our life that we are spiritual people, and there's a lot more than we understand going on?

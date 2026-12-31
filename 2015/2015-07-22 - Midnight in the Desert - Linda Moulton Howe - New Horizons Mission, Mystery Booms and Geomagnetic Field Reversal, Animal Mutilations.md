@@ -174,10 +174,10 @@ What could be around the heat in that ocean in the southern pole of Enceladus, a
 Oh, the lights! Yes.
 
 [00:38:47] Linda Moulton Howe:  
-Well, whatever they are, bright
+Well, whatever they are, bright spots.
 
 [00:38:49] Art Bell:  
-Whatever.
+Yeah, whatever.
 
 [00:38:50] Linda Moulton Howe:  
 Bright spots, 55-mile-diameter crater, 6 miles of these bright spots. It's still a mystery, and this week the Dawn spacecraft started going down. It's a spiraling orbit, and it will continue now until about the 1st of August. And it is going to go down to 932 miles above the surface.
@@ -798,7 +798,10 @@ Hello.
 Hello. Hello. Go ahead. Speak. Hello on Skype. Going once. Going twice. I guess they're frozen. Gone. Oak Harbor, Washington. You're on with Linda. It's Midnight. Hi.
 
 [02:30:00] Caller 8:  
-Hi. Hello.
+Hi.
+
+[02:30:02] Linda Moulton Howe:  
+Hello.
 
 [02:30:03] Art Bell:  
 Hello.
@@ -810,7 +813,13 @@ Hi, welcome back into my home, Art Bell.
 Thank you.
 
 [02:30:08] Caller 8:  
-I have a question for you, Linda. You know, I'm on the West Coast. I'm actually on one of the San Juan Islands off of Washington's coast.
+I have a question for you, Linda. You know-
+
+[02:30:12] Linda Moulton Howe:  
+Yes.
+
+[02:30:13] Caller 8:  
+I'm on the West Coast. I'm actually on one of the San Juan Islands off of Washington's coast.
 
 [02:30:20] Linda Moulton Howe:  
 Right.

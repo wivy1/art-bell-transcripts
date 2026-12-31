@@ -900,7 +900,7 @@ But I would like to say this: you talked earlier about Schrödinger's cat. You t
 Michael, I think to be fair, Michael, to the people at Princeton, I don't think that they're making any absolute statements about what it is.
 
 [02:10:54] Caller 7 (Michael):  
-Well, no, I'm not saying that they are making. I'm just saying that our discussions on the radio do not try to account for this. Now, Hugh Ross has begun assembling a group of scientists, and the reason I bring in Ravi Zacharias is because at Ivy League universities, at Oxford, at Cambridge, at all of the great universities of the Western world, he is without question, without question, the most fascinating, the most in demand, the most powerful apologist, who is combining both science and religion in a way that is so effective that the rest of the world just doesn't know how to deal with him. So-
+Well, no, I'm not saying that they are making. I'm just saying that our discussions on the radio do not try to account for this. Now, Hugh Ross has begun assembling a group of scientists, and the reason I bring in Ravi Zacharias is because at Ivy League universities, at Oxford, at Cambridge, at all of the great universities of the Western world, he is without question, without question, the most fascinating, the most in demand, the most powerful apologist, who is combining both science and religion in a way that is so effective that the rest of the world just doesn't know how to deal with him. So what I'm saying is-
 
 [02:11:46] Art Bell:  
 Okay, well, listen, Michael, I'm with you. I wouldn't. I don't think I'm going to try and argue with faith, and I'm certain that Charles isn't. Are you, Charles?

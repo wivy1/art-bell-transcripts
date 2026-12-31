@@ -14,7 +14,13 @@ I don't know. I don't know. A dear art. I don't know if anyone else has suggeste
 60 Minutes did a very troubling piece on Iraq and the UN sanctions against Iraq. What are they accomplishing? Well, apparently not much. If the goal is to punish Saddam, then not much. He's got you know a brand new yacht. He's doing fine. Not doing fine. The children of Iraq-they're starving. 500,000 dead so far. They've got no antibiotics, no hospital supplies. half a million dead Iraqi children. So they interviewed Madeleine Albright, who virtually admitted Saddam is not being hurt, but she puts up a pretty good argument. She says, "Look, my job-I'm a humanitarian. I don't like seeing this happen, but she says my job is to see to it that our troops don't have to go re-fight the Gulf War. And without these sanctions, they fear Saddam would divert materials and money from oil into war-making materials, and he probably would. So it's a hard call. 500,000 dead children. That's a hard call, folks. But I don't want our guys to have to go re-fight that war either. What would you do? What is right? What is wrong? Is the moral? There's no question. Morally, it's rough. But it's a lot rougher to have to send 500,000 U.S. G.I.s over to you know fight some new war with Saddam. You tell me what you think. This one will get you. I've just got this. Fire authorities in California. Now this purports to be from NOAA, an investigation, safety board investigation. I don't know if it's true, but it's horrible. Fire authorities in California found a corpse in a burnt-out section of forest while assessing the damage done by a forest fire. The deceased male was dressed in a full wetsuit, complete with a dive tank, flippers, and face mask. A post-mortem examination revealed the person died not from burns, but from massive internal injuries. Dental records provided a positive identification. Get this: investigators then set about determining how a fully clad diver could end up in the middle of a forest fire. It was revealed that on the day of the fire, the person went for a diving trip off the coast, about 20 kilometers away from the forest. The firefighters, seeking to control the fire as quickly as possible, called in a fleet of helicopters. You got it, with very large buckets. The buckets were dropped into the ocean for rapid filling, then flown to the forest fire and emptied. You guessed it. One minute our diver was making like flipper in the Pacific, the next he was doing a breaststroke in a fire bucket, 300 meters, a thousand feet in the air. Apparently he extinguished exactly 1.78 meters, or five feet ten inches, of that fire. That's incredible, isn't it? Bunch of new good disaster movies coming out. Tornadoes. Have you seen Twister? Well, I have not yet. I saw a local weatherman. I think it was in Las Vegas. No, it wasn't. It was. It was on CNN, and the weather guy said he had gone to see it, and he was sorry. I never saw him say why, but it sure looks like a neat movie. Tornado chasers. I did that, so I'm going to have to see it. I'm very much looking forward to it. If any of you have yet seen Twister, I would like a little review. Should I go to the movie, or should I await pay per view and so forth? The nature of disaster movies in America is changing. It used to be ships. Remember, airplane movies. Now we get natural disasters, alien invasions, that sort of thing. From the city of Industry, a pregnant woman was stabbed during a restaurant parking lot robbery. Get this: the night before Mother's Day, forcing doctors to perform an emergency cesarean. Maria Correa, 20, and her baby girl were in critical condition. Police looking for the assailants. Two robbers walked up to her, and a companion demanded money. The companion handed over a wallet, and she surrendered her purse. Sheriff spokesman said that she was stabbed in the stomach as soon as she gave her purse. So there you are. It's the way robberies are conducted these days. You know, you somebody goes into a Seven Eleven, they rob the store. Used to be they'd back out, wouldn't kill anybody, take the money and run. Today they kill the clerk just as an afterthought. It looks like that occurred here as well. I've got a ton of information about the goat sucker, the chupacabra. It has been flooding in, and so I'll try and get some of that. We're going to do a little bit of open line talk radio here in a moment, and I want to give you phone numbers so you can come along. First time callers, area code 702-727-1222. The wildcard lines, area 702-727-1295. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. If you're outside the country, get the AT&T USA direct access number, and then dial 800-893-0903 internationally, or get the AT&T operator and have her dial 800-893-0903.
 
 [00:21:17] Art Bell:  
-Morning, everybody. I think what I'm going to do is I'm going to do the replay. Now let me think about that. Let me think about that. Maybe we'll do it at midnight. I don't know. Anyway, and I'm talking about the replay of the Linda Moulton Howe report on the articles that I have. Anyway, check this out, folks, and then it's off to the phones. The following article, published in the May 13th Houston Chronicle, entitled "Saved by a Skin," a Texas man's quick action after he was bitten by a coral snake probably saved his life. According to medical officials, the man was walking with his brother along U.S. 281 near Encino on Friday when he bent over and felt in the grass for signs of water. He was looking for water. Well, he felt something bite his right hand. Thought it might have been an insect bite. When he saw an eight-inch coral snake, he grabbed it and killed it. He grabbed the snake and bit its head off. He then skinned it and used the skin of the snake as a tourniquet. Passerby drove him to the hospital, where anti-venom was rushed in from Gladys Porter Zoo in Brownsville. Hospital officials said he will probably make a full recovery. Is that incredible or what? What people can do when they want to live. West of the Rockies, you're on the air. Good morning. Good morning. Yes, sir.
+Morning, everybody. I think what I'm going to do is I'm going to do the replay. Now let me think about that. Let me think about that. Maybe we'll do it at midnight. I don't know. Anyway, and I'm talking about the replay of the Linda Moulton Howe report on the articles that I have. Anyway, check this out, folks, and then it's off to the phones. The following article, published in the May 13th Houston Chronicle, entitled "Saved by a Skin," a Texas man's quick action after he was bitten by a coral snake probably saved his life. According to medical officials, the man was walking with his brother along U.S. 281 near Encino on Friday when he bent over and felt in the grass for signs of water. He was looking for water. Well, he felt something bite his right hand. Thought it might have been an insect bite. When he saw an eight-inch coral snake, he grabbed it and killed it. He grabbed the snake and bit its head off. He then skinned it and used the skin of the snake as a tourniquet. Passerby drove him to the hospital, where anti-venom was rushed in from Gladys Porter Zoo in Brownsville. Hospital officials said he will probably make a full recovery. Is that incredible or what? What people can do when they want to live. West of the Rockies, you're on the air. Good morning.
+
+[00:23:00] Caller 1:  
+Good morning.
+
+[00:23:01] Art Bell:  
+Yes, sir.
 
 [00:23:02] Caller 1:  
 Yeah, you were talking about the election and people not paying attention to it and
@@ -662,10 +668,16 @@ Hello.
 Yes.
 
 [00:56:30] Caller 16 (Chris):  
-Yes, I'd like to talk about the issue of the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
+Yes, I'd like to talk about the issue of the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to-
 
 [00:57:07] Art Bell:  
-Well, slow down. Slow down. Yeah, yeah, yeah. Slow down. The system kind of sucks, and we need to create a whole new system. What do you have in mind?
+Well, slow down.
+
+[00:57:08] Caller 16 (Chris):  
+Create a whole-
+
+[00:57:09] Art Bell:  
+Slow, slow, yeah, yeah, yeah. Slow down. The system kind of sucks, and we need to create a whole new system. What do you have in mind?
 
 [00:57:16] Caller 16 (Chris):  
 Unfortunately, I don't have the right. I don't. I don't have the right ideas to change it. But I think that's a lot of why people are are kind of
@@ -953,10 +965,10 @@ Yeah, I just wish that people would, you know, morally recognize that we can boo
 Yes.
 
 [01:10:50] Caller 22 (James):  
-I would like to know if this, if this chupacabra, if it's like such a horrible, vicious beast, if the animals' rights activists would protect it. So. If there's any animals'
+I would like to know if this, if this chupacabra, if it's like such a horrible, vicious beast, if the animals' rights activists would protect it. So. If there's any animals' rights act-
 
 [01:11:05] Art Bell:  
-Rights. The answer is absolutely yes. In other words, if they found one chupacabra, just one chupacabra, you can depend on the fact that whatever it is would be put immediately on the endangered species list, wouldn't it? I'm sure that would be the case. I'm sure it would, but they can't do that until they can identify it as a specific species. So the minute they get one, oh yes, you know it's going to be on that list. East of the Rockies, you're on the air. Hi.
+Are the- The answer is absolutely yes. In other words, if they found one chupacabra, just one chupacabra, you can depend on the fact that whatever it is would be put immediately on the endangered species list, wouldn't it? I'm sure that would be the case. I'm sure it would, but they can't do that until they can identify it as a specific species. So the minute they get one, oh yes, you know it's going to be on that list. East of the Rockies, you're on the air. Hi.
 
 [01:12:01] Caller 23:  
 Hello?
@@ -1091,7 +1103,7 @@ Yeah, so I turned it the wrong way. I have an idea about where the chupacabra ca
 Okay.
 
 [01:18:32] Caller 26:  
-And that's the it's coming after comet to avenge attacking comets attack on the devil's mouthpiece.
+And that's the- It's coming after Comet to avenge attacking- Comet's attack on the devil's mouthpiece.
 
 [01:18:43] Art Bell:  
 I hope not.
@@ -1382,7 +1394,13 @@ Yes.
 And I saw the photos in a, you know, video format, and they're very, very convincing.
 
 [01:45:22] Art Bell:  
-They are. If it is explained to you now, when people go up on the internet and they simply download photographs, they don't know what they're seeing, and many times it's pixelish, and if there's nobody there to explain, as there was in that presentation, then they go, "I don't know what the hell I'm seeing." Mm-hmm. And and so it is important that you get the explanation that goes with the photographs, which you don't get, but we make them available anyway.
+They are. If it is explained to you now, when people go up on the internet and they simply download photographs, they don't know what they're seeing, and many times it's pixelish, and if there's nobody there to explain, as there was in that presentation, then they go, "I don't know what the hell I'm seeing."
+
+[01:45:43] Caller 29 (Steve):  
+Mm-hmm.
+
+[01:45:43] Art Bell:  
+And so it is important that you get the explanation that goes with the photographs, which you don't get, but we make them available anyway.
 
 [01:45:51] Caller 29 (Steve):  
 Well, I really appreciate that too, Art.
@@ -2029,10 +2047,10 @@ Hi.
 Hello.
 
 [02:13:16] Caller 42:  
-Hello.
+Hello. Art Bell?
 
 [02:13:17] Art Bell:  
-Isabel. Yes, that's me.
+Hel- Yes, that's me.
 
 [02:13:19] Caller 42:  
 Oh hi. Listen, I was calling about Gordon-Michael Scallion's new map.
@@ -2287,13 +2305,25 @@ Right. An entire society that believes that.
 It's true. That is true. It just it. I was just very when I heard that, and then I remember that movie.
 
 [02:27:22] Art Bell:  
-It's kind of like it's one of those things where you simply cannot please all the people all the time. I have learned that, and I live with it. No matter what I do with interviews when I interview somebody, there's critics out there. Well, you did this wrong. You did that wrong. You should have done this. Should have done that. If I bring Hoagland and Mitchell together, they say, "Oh, it's all set up." Oh.
+It's kind of like it's one of those things where you simply cannot please all the people all the time. I have learned that, and I live with it. No matter what I do with interviews when I interview somebody, there's critics out there. Well, you did this wrong. You did that wrong. You should have done this. Should have done that. If I bring Hoagland and Mitchell together, they say, "Oh, it's all set up." You know.
 
 [02:27:43] Caller 47 (Chris):  
-I don't believe that.
+Oh, I don't believe that.
 
 [02:27:44] Art Bell:  
-Well, a lot of people do. So it doesn't matter what you do or what the debate is about. If it's controversial, there will be people who will think it's all a big setup.
+Well, a lot of people do.
+
+[02:27:46] Caller 47 (Chris):  
+That's-
+
+[02:27:46] Art Bell:  
+So it doesn't matter what you do-
+
+[02:27:48] Caller 47 (Chris):  
+Mm.
+
+[02:27:48] Art Bell:  
+Or what the debate is about. If it's controversial, there will be people who will think it's all a big setup.
 
 [02:27:55] Caller 47 (Chris):  
 Yeah.

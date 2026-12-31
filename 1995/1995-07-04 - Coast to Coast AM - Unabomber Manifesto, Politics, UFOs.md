@@ -1714,10 +1714,28 @@ On the radio, right?
 So that that did come through, huh?
 
 [02:33:55] Caller 22 (Barb):  
-Oh yes, very well. She just sounds so sweet, and she's rubbing up against the cage. Did you put your finger finger in there?
+Oh yes, very well. She just sounds so sweet.
+
+[02:33:59] Art Bell:  
+Yeah, yeah.
+
+[02:33:59] Caller 22 (Barb):  
+And she's rubbing up against the cage. Did you put your finger in there and try... pet her?
 
 [02:34:02] Art Bell:  
-No, no, no, no. I haven't done that yet. You know, I mean, after all, he or she, whatever, has been living under the house, and who knows? So to the vet early in the morning, 8 o'clock, and then, and then we'll see.
+No, no, no, no. I haven't done that yet.
+
+[02:34:06] Caller 22 (Barb):  
+Oh.
+
+[02:34:06] Art Bell:  
+You know, I mean, after all, he or she, whatever,
+
+[02:34:09] Caller 22 (Barb):  
+Yeah.
+
+[02:34:09] Art Bell:  
+has been living under the house, and who knows? So to the vet early in the morning, 8 o'clock, and then, and then we'll see.
 
 [02:34:16] Caller 22 (Barb):  
 Okay. I'll be listening tomorrow night to find out.
@@ -1858,7 +1876,7 @@ Yep. And I wanted to talk to you about ghosts.
 All right.
 
 [02:36:39] Caller 24 (Chris):  
-I have two cats of my own, Spunky and Shiba, and I got Shiba under some kind of similar circumstances last winter when we had that blizzard weather, someone just dumped her out at my mom and dad's house, and they live out in the country. And
+I have two cats of my own, Spunky and Shiba, and I got Shiba under some kind of similar circumstances last winter when we had that blizzard weather, someone just dumped her out at my mom and dad's house, and they live out in the country. And sh-
 
 [02:36:54] Art Bell:  
 In a blizzard?
@@ -1867,13 +1885,13 @@ In a blizzard?
 Yes.
 
 [02:36:56] Art Bell:  
-Now that's that's really cold. Turn your radio off for me, dear.
+Now that's really cold. Turn your radio off for me, dear.
 
-[02:37:00] Caller 24 (Chris):  
-Oh,
+[02:37:01] Caller 24 (Chris):  
+Okay.
 
-[02:37:00] Art Bell:  
-Would please? Dumping a cat in a blizzard. That's, that's - and I don't mean to be funny - it's really a cold thing to do.
+[02:37:01] Art Bell:  
+If you would, please. Dumping a cat in a blizzard. That's, that's - and I don't mean to be funny - it's really a cold thing to do.
 
 [02:37:07] Caller 24 (Chris):  
 Yes, it is. And she was smart enough to get up on the wood that my mom and dad have on the porch and look in their kitchen window, and she was like, "Take me."
@@ -2144,10 +2162,10 @@ The next day, after the UFO sighting, there was a 4.3 earthquake about 30 miles 
 Well, sir, there have been a lot of earthquakes lately.
 
 [03:09:09] Caller 27:  
-And George Michael Scallion, he says that.
+And George Michael Scallion, he says that something-
 
 [03:09:11] Art Bell:  
-Gordon, Gordon, Gordon, Michael Scallion.
+Gord- Gordon. Gordon-Michael Scallion.
 
 [03:09:13] Caller 27:  
 Gordon-Michael Scallion says that something should happen by December.
@@ -2654,16 +2672,25 @@ You can't prove otherwise until they say something.
 There you go.
 
 [03:35:52] Caller 32:  
-But and
+But-
 
 [03:35:53] Art Bell:  
-Even then it won't matter. I mean, today I guarantee I could Open Lines and I could find lots of people who would swear that the whole thing on the moon was a fraud.
+And even then it won't matter. I mean, today I guarantee I could open lines and I could find lots of people who would swear that the whole thing on the moon was a fraud.
 
 [03:36:02] Caller 32:  
 Yes, sir. I agree with you.
 
-[03:36:03] Caller 32:  
-So on KFOR, they had a on channel four in Oklahoma City.
+[03:36:04] Art Bell:  
+So.
+
+[03:36:05] Caller 32:  
+On KFOR,
+
+[03:36:06] Art Bell:  
+Right.
+
+[03:36:06] Caller 32:  
+they had a- on channel four in Oklahoma City.
 
 [03:36:09] Art Bell:  
 Right.
@@ -2726,7 +2753,7 @@ M D from Kentucky.
 Hey, Dave.
 
 [03:39:34] Caller 33 (Dave):  
-You were just speaking about Oklahoma City about a month ago. We heard a story out of Oklahoma City that a radio- a TV station, Channel Four there, done an interview with John Doe No. 2. Whatever became of that?
+You were just speaking about Oklahoma City. About a month ago we heard a story out of Oklahoma City that a radio- a TV station, Channel Four there, done an interview with John Doe No. 2. Whatever became of that?
 
 [03:39:51] Art Bell:  
 Well, they didn't do an interview with him. What they did was they were investigating somebody they thought might be John Doe No. 2. They never did an interview with him.
@@ -2900,22 +2927,58 @@ I know, but the cat's name is Spirit.
 Well...
 
 [03:43:38] Caller 34 (Jackie):  
-Trust me,
+Trust me.
 
 [03:43:39] Art Bell:  
-No, no, no. It's
+No, no, no, it isn't.
 
 [03:43:40] Caller 34 (Jackie):  
-Right. I'm a past master at naming animals.
+It's right. I'm a past master at naming animals.
 
 [03:43:43] Art Bell:  
-Well, maybe you are, but it's Ghost. It's going to be. It'll be Spirit. It's easier too. Ghost.
+Well, maybe you are, but it's Ghost.
+
+[03:43:46] Caller 34 (Jackie):  
+It's going to be- it'll be Spirit. It's easier too.
+
+[03:43:50] Art Bell:  
+Ghost.
 
 [03:43:51] Caller 34 (Jackie):  
 Animals come better to S sounding words.
 
 [03:43:54] Art Bell:  
-They do. huh. S-sounding words. huh. Spirit. Well. Okay, you know, I mean, what can I say to you? You you could say that. I'll get. I'll tell you what.
+They do?
+
+[03:43:55] Caller 34 (Jackie):  
+Uh-huh.
+
+[03:43:57] Art Bell:  
+S-sounding words?
+
+[03:43:58] Caller 34 (Jackie):  
+Uh-huh.
+
+[03:43:59] Art Bell:  
+Spirit.
+
+[03:43:59] Caller 34 (Jackie):  
+They do.
+
+[03:44:01] Art Bell:  
+Well.
+
+[03:44:02] Caller 34 (Jackie):  
+Mm, yeah.
+
+[03:44:02] Art Bell:  
+Okay, you know, I mean, what can I say to you?
+
+[03:44:06] Caller 34 (Jackie):  
+You could say that-
+
+[03:44:08] Art Bell:  
+I'll get- I'll tell you what.
 
 [03:44:09] Caller 34 (Jackie):  
 You could try your spirit.
@@ -3034,13 +3097,13 @@ That they experience a similar knowledge about the person who they're talking ab
 
 Now she was alive 40 years before this black child was born, and exist coexisted at the same 10 years she lived, and then 10 years later she is defining how this murder happened.
 
-Now, it seems to me that she acquired this knowledge by other reasons than some kind of you know previous lives or something like that. There's another case where
+Now, it seems to me that she acquired this knowledge by other reasons than some kind of you know previous lives or something like that. There's another case where-
 
 [03:48:07] Art Bell:  
 Could be, sir. Who knows?
 
 [03:48:08] Caller 36:  
-Yeah, I know. There's another case where a guy was thrown in prison because he had in a dream what happened to this person who had been killed in this town, and he was put in jail because he knew too many details. So the police put him in jail.
+Yeah, I know, but there's another case where a guy was thrown in prison because he had in a dream what happened to this person who had been killed in this town, and he was put in jail because he knew too many details. So the police put him in jail.
 
 [03:48:23] Art Bell:  
 I think I recall hearing about that case.

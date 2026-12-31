@@ -739,7 +739,13 @@ And I think that that of course is one of the scariest ideas is that maybe the b
 Okay, but what about right after you've expired? I mean, let's say you have a heart attack and your heart stops, or whatever other manner of death, but your head is okay and your brain is still there. My question is, how quickly would all functions that are associated with any kind of consciousness? How quickly would they cease? Immediately? Two minutes? 30 seconds?
 
 [01:04:23] Tess Gerritsen:  
-I would. I would guess no no longer than two minutes. Probably more like 15 seconds, because you think about. I mean, just think about if somebody was to choke you, yes. How quickly do you lose consciousness? That happens within 20 seconds.
+I would. I would guess no no longer than two minutes. Probably more like 15 seconds, because you think about. I mean, just think about if somebody was to choke you,
+
+[01:04:33] Art Bell:  
+Yes.
+
+[01:04:33] Tess Gerritsen:  
+How quickly do you lose consciousness? That happens within 20 seconds.
 
 [01:04:36] Art Bell:  
 Yes.
@@ -901,7 +907,7 @@ Oh, okay, all right, attempts. Yeah, if they're successful, they believe me. The
 Yes, yes. But my question is this: Are there and have there been through the centuries? Do you believe quiet attempts to revive the - let's call them the long dead?
 
 [01:13:10] Tess Gerritsen:  
-No, I think once, unless you're going to count Jesus and Lazarus, but I just don't think that anybody really has felt that it was possible. I now, the recently dead, they have done. I mean that this is like really the whole basis for resuscitation, where we come up with the science of resuscitation. You know, way back in the 1500s, really midwives were already using mouth to mouth on newborns. Mouth to mouth resuscitation goes back quite a ways, probably you know even before the 1500s. And I think what everybody got interested in was in the 1700s when galvanism came into play. This was a something started off by Luigi Galvani, who found out that you could apply electrical currents to a frog's leg and make it twitch and look like it was alive. And so people thought, oh well, if you can make a frog's leg come back with electricity, maybe you can make the whole body come back. They didn't understand brain death at that.
+No, I think once, unless you're going to count Jesus and Lazarus, but I just don't think that anybody really has felt that it was possible. I now, the recently dead, they have done. I mean that this is like really the whole basis for resuscitation, where we come up with the science of resuscitation. You know, way back in the 1500s, really midwives were already using mouth to mouth on newborns. Mouth to mouth resuscitation goes back quite a ways, probably you know even before the 1500s. And I think what everybody got interested in was in the 1700s when galvanism came into play. This was a something started off by Luigi Galvani, who found out that you could apply electrical currents to a frog's leg and make it twitch and look like it was alive. And so people thought, oh well, if you can make a frog's leg come back with electricity, maybe you can make the whole body come back. They didn't understand brain death at that point.
 
 [01:14:10] Art Bell:  
 The inspiration for Frankenstein, no doubt.
@@ -949,10 +955,10 @@ And she couldn't explain. She just says they smell like death. I there was a roo
 Yes.
 
 [01:17:10] Tess Gerritsen:  
-And the reason was the room was haunted, according to the nurses. Again and again, they would have patients who were in that room who would wake up, would call, you know, ring the call button, and say, "Who is that person standing over my bed?" And the person that they would see would be a man in a hospital gown. That was a ghost. And I never saw the ghost. I kept going in there looking for the ghost, never saw it. But it was still -
+And the reason was the room was haunted, according to the nurses. Again and again, they would have patients who were in that room who would wake up, would call, you know, ring the call button, and say, "Who is that person standing over my bed?" And the person that they would see would be a man in a hospital gown. That was a ghost. And I never saw the ghost. I kept going in there looking for the ghost, never saw it. But it was so common.
 
 [01:17:35] Art Bell:  
-When you have experiences like that, with the one you just described with the nurse, how can you not, how can you not, be spiritual to some degree? In other words, have enough doubts that you're not just an agnostic, but kind of a spiritual person. It almost sounds as though you are, in some ways. I mean, you tell these stories, and it has to have affected you.
+Still, when you have experiences like that, with the one you just described with the nurse, how can you not, how can you not, be spiritual to some degree? In other words, have enough doubts that you're not just an agnostic, but kind of a spiritual person. It almost sounds as though you are, in some ways. I mean, you tell these stories, and it has to have affected you.
 
 [01:17:58] Tess Gerritsen:  
 I'm curious. I and then I'm agnostic about spirit - about ghost stories as well. Is you know I'm waiting to see one myself. I'm open-minded enough to know that you know there are things out there we can't - we cannot explain, and that the idea of the haunted room in which patients again and again seem to have experienced the same thing.
@@ -2011,7 +2017,13 @@ You know, it just it depends on if you live in a large city where you're going t
 Yeah, the healthcare workers, it seems to me, would be the first to go.
 
 [02:23:01] Tess Gerritsen:  
-The nurses, yes, definitely, they were dying very quickly.
+The nurses, yes, definitely.
+
+[02:23:03] Art Bell:  
+Or the second.
+
+[02:23:03] Tess Gerritsen:  
+They were dying very quickly.
 
 [02:23:04] Art Bell:  
 The second, anyway.

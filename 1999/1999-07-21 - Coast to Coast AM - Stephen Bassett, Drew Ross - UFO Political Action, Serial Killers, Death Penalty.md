@@ -467,10 +467,22 @@ Yeah. Well, I think that it's interesting because we maybe that explains the fac
 Sure it is, because there's no way to anticipate it or know about it. So it is naturally a bigger fear. A brief comment from you about sociopaths.
 
 [00:57:58] Drew Ross:  
-Sociopath, the synonyms are antisocial personality disorder and psychopathy. Essentially, mean all the same thing. And we're talking about people who have a disregard for other people. They generally have a repetitive pattern of not taking responsibility for their actions, criminal activity, often generally starting in childhood, and not taking responsibility in terms of relationships, in terms of childcare, in terms of jobs, and a repetitive criminal activity. Very controversial issue in the intersection of mental health and the law because it is technically a psychiatric diagnosis that's in the book of diagnosing.
+Sociopath, the synonyms are antisocial personality disorder and psychopathy. Essentially, mean all the same thing. And we're talking about people who have a disregard for other people. They generally have a repetitive pattern of not taking responsibility for their actions, criminal activity, often generally starting in childhood, and not taking responsibility in terms of relationships, in terms of childcare, in terms of jobs, and a repetitive criminal activity. Very controversial issue in the intersection of mental health and the law because it is technically a psychiatric diagnosis that's in the-
+
+[00:58:41] Art Bell:  
+Mm.
+
+[00:58:41] Drew Ross:  
+In the book of diagnostic-
 
 [00:58:42] Art Bell:  
-But you see what I'm driving at here is, in the venue of what you presented to me, where does the sociopath fit in that picture? In those pictures?
+Yeah, but you see what I'm driving at here is-
+
+[00:58:45] Drew Ross:  
+Right.
+
+[00:58:45] Art Bell:  
+In the venue of what you presented to me, where does the sociopath fit in that picture? In those pictures?
 
 [00:58:53] Drew Ross:  
 They are going to be the toughest part or one of the toughest parts of any system, and certainly the system I'm talking about because the most effective ones of those, the ones that are very bright and very cunning, will try to learn that system and fake it out if all possible.

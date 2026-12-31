@@ -226,8 +226,8 @@ And he survived, and the guilt and the sadness for him were completely overwhelm
 [00:27:16] George Noory:  
 Sobbing, crying, everything that goes with him.
 
-[00:27:20] Allan Botkin:  
-Yeah, just and the guilt was extremely intense. We I went ahead and he agreed to the IADC procedure, and immediately these three people came to him.
+[00:27:17] Allan Botkin:  
+Sobbing, crying, yeah, just and the guilt was extremely intense. We I went ahead and he agreed to the IADC procedure, and immediately these three people came to him.
 
 [00:27:43] George Noory:  
 And what do you do, sit him down, put him on a cot? How's that arranged?
@@ -323,7 +323,13 @@ There is something very convincing about the experience.
 Could you say, at this point, in your opinion, that there could be a communication with the other side?
 
 [00:35:51] Allan Botkin:  
-Well, certainly there could be. I don't like to take a stand either way. Really, like I'm no,
+Well, certainly there could be. I don't like to take a stand either way, really, like-
+
+[00:35:57] George Noory:  
+I'm no-
+
+[00:35:58] Allan Botkin:  
+Like you-
 
 [00:35:58] George Noory:  
 I'm trying to squeeze it out of you.
@@ -385,10 +391,10 @@ You know when I got into broadcasting a very long, long time ago, I told myself 
 Welcome back to Coast to Coast. My guest is Dr. Allan Botkin. Allan, are you the first who has unraveled this type of procedure?
 
 [00:45:06] Allan Botkin:  
-Well, I'm the first to induce after death communications with the use of EMDR, as far as I know. But I am not the first to induce after death communications. Dr. Raymond Moody, who most of your listeners have probably heard of, who's really been a leader in the field, was actually the first. In his book Reunions, he describes his psychomanteum, which is a room with indirect lighting and a system of mirrors, which is apparently conducive for a person to have an ADC experience. He reports a 50% success rate with highly motivated volunteers. The way he does this is he spends much of the day with a subject reflecting on the life of the deceased, and then after that the subject sits in the psychomanteum, and in many cases, like I said, 50% of the time they experience some kind of connection with the deceased. So Raymond Moody really led the way on this. Now I have to tell you, you know, I have such admiration for Dr. Moody. When his book Life After Life first came out in the '70s, where he reported on near-death experiences. I had a hard time buying the whole thing, being a trained skeptic myself. He made the point though that people generally aren't going to tell you about their near-death experiences unless you ask, because they learn right away that when they start talking about their experience, other people tend to see them as some kind of yeah,
+Well, I'm the first to induce after death communications with the use of EMDR, as far as I know. But I am not the first to induce after death communications. Dr. Raymond Moody, who most of your listeners have probably heard of, who's really been a leader in the field, was actually the first. In his book Reunions, he describes his psychomanteum, which is a room with indirect lighting and a system of mirrors, which is apparently conducive for a person to have an ADC experience. He reports a 50% success rate with highly motivated volunteers. The way he does this is he spends much of the day with a subject reflecting on the life of the deceased, and then after that the subject sits in the psychomanteum, and in many cases, like I said, 50% of the time they experience some kind of connection with the deceased. So Raymond Moody really led the way on this. Now I have to tell you, you know, I have such admiration for Dr. Moody. When his book Life After Life first came out in the '70s, where he reported on near-death experiences. I had a hard time buying the whole thing, being a trained skeptic myself. He made the point though that people generally aren't going to tell you about their near-death experiences unless you ask, because they learn right away that when they start talking about their experience, other people tend to see them as some kind of-
 
 [00:46:56] George Noory:  
-They start to shy away from them a little bit.
+Yeah, they start to shy away from them a little bit.
 
 [00:46:58] Allan Botkin:  
 Yeah, and you know they see the experience as some as a result of some kind of temporary insanity or something like that. But so people generally don't share. But since Dr. Moody made that point, I've talked to many, many people and I've encouraged them to share their stories with me, and I've heard hundreds, probably over 1,000, beautiful NDE stories at this time. Now, then, when Raymond Moody came out with his book Reunions in 1993, I believe it was. I, to be honest with you, I thought Raymond Moody snapped that he went over the edge.
@@ -493,10 +499,16 @@ Well, generally, I have a client say what he or she would want to say to the dec
 Right.
 
 [00:57:25] Allan Botkin:  
-But what generally happens then is, once the client has identified whatever the issues are, and then we do the induction, what generally happens is they experience the deceased as directly addressing whatever issues the survivor brings to the experience.
+But what generally happens then is, once the client has identified whatever the issues are, and then we do the induction, what generally happens is they experience the deceased as directly addressing whatever issues the survivor brings to the experience. So-
 
 [00:57:44] George Noory:  
-Are you
+Are you-
+
+[00:57:45] Allan Botkin:  
+So I set it up.
+
+[00:57:45] George Noory:  
+Go ahead.
 
 [00:57:46] Allan Botkin:  
 So I set it up, but generally, I want them to just be open and responsive to not go in and start asking questions. We really need to clear the mind for the experience to work. We want to quiet things.
@@ -772,13 +784,19 @@ Yes.
 Certainly, it would if these are real experiences. First of all, then this certainly would suggest that dogs go to heaven too, and that dogs have souls. And even if you get go back to the biophysics theories about the emission of light, which carries information about us, all living systems emit this information into the sort of timeless, spaceless realm, and it would make consistency. It would make sense to me that all living things have a soul in some kind of way, if the biophysics theory is true.
 
 [01:28:58] George Noory:  
-All right. Let's go.
+All right. Let's go to some of the phones.
 
 [01:28:59] Allan Botkin:  
-Some people have asked me, "well, what about mosquitoes?" Well, I don't know.
+Now people have asked me, "Well, what about mosquitoes?" Well, I don't know.
 
 [01:29:03] George Noory:  
-No, there's a chain. I think of probably so of intelligence. I think that has something to do with it. East of the Rockies, you are on Coast to Coast with my guest, Dr. Allan Botkin. Go ahead.
+No, there's a chain, I think, of-
+
+[01:29:06] Allan Botkin:  
+Probably so.
+
+[01:29:07] George Noory:  
+Of intelligence. I think that has something to do with it. East of the Rockies, you are on Coast to Coast with my guest, Dr. Allan Botkin. Go ahead.
 
 [01:29:15] Caller 1 (Michael):  
 Yes, my name is Michael. I'm calling from Norfolk, Virginia.
@@ -1105,7 +1123,16 @@ The suggestion is that investigate people who have passed on, but have informati
 Well, but keep in mind that this whole exercise is not to prove whether there's life after death. It's to get the griefer to stop grieving.
 
 [01:51:50] Caller 6:  
-Oh, sure, but I think that it would be very valuable to everyone if there could be some definite demonstration of its validity. All right. So now my second question.
+Oh, sure, but I think that it would be very valuable to everyone if there could be some definite demonstration of its validity.
+
+[01:52:01] George Noory:  
+All right, so you-
+
+[01:52:01] Caller 6:  
+And now my second question.
+
+[01:52:03] George Noory:  
+You're some-
 
 [01:52:04] Allan Botkin:  
 I think that's an excellent point, and you're right, George, in saying that primarily and most importantly, this is for helping people get through the pain of their grief. But if you read the Guggenheims' book, "Hello from Heaven," they have a number of examples in there where survivors did get specific information that proved to be true.
@@ -1318,16 +1345,19 @@ Wow, that's just really neat.
 It is.
 
 [02:01:43] Caller 11:  
-I think this is great.
+I think that it's great you're doing this.
 
-[02:01:46] George Noory:  
-You're doing this. I did too. Thanks for the call.
+[02:01:47] George Noory:  
+I do too.
 
-[02:01:48] Caller 11:  
-Thank you.
+[02:01:47] Caller 11:  
+Pretty awesome.
 
-[02:01:50] Allan Botkin:  
-It's made my life very exciting, to say the least.
+[02:01:48] George Noory:  
+Thanks for the call.
+
+[02:01:48] Allan Botkin:  
+Thank you. Thank you. It's made my life very exciting, to say the least.
 
 [02:01:53] George Noory:  
 Let's go out to east of the Rockies in Michigan. You're on Coast to Coast. Hello.
@@ -1375,7 +1405,7 @@ It was just the way the sun was. Like I could actually feel the warmth, and it j
 Well, like you were saying, Allan, you do get those kinds of inducements even with animals. Some animals, apparently.
 
 [02:03:29] Allan Botkin:  
-Yeah, we've had some success with dogs, and only one time did we did a cat show up in an ADC. But I believe what's your experience here, or what your caller is reporting is true ADC, from what I can tell.
+Yeah, we've had some success with dogs, and only one time did we did a cat show up in an ADC. But I believe what your experiencer, or what your caller is reporting is a true ADC, from what I can tell.
 
 [02:03:49] George Noory:  
 To the millions of people who are listening to you right now, some of them who have lost loved ones and can't get over it, can't seem to stop the grieving. What would you tell them?

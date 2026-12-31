@@ -209,7 +209,13 @@ That's it.
 Oh boy! All right. Lots of people would like to talk with you too, so here we go. First-time caller line. You're on the air with the MacGregors. Hi.
 
 [00:14:27] Caller 2:  
-Well, hello, Art. I'd like to say hello to the MacGregors as well. Hello. And I enjoy listening to Art's show. I've listened to it for quite a few years.
+Well, hello, Art. I'd like to say hello to the MacGregors as well.
+
+[00:14:30] Rob MacGregor:  
+Hello.
+
+[00:14:31] Caller 2:  
+And I enjoy listening to Art's show. I've listened to it for quite a few years.
 
 [00:14:36] Art Bell:  
 Thank you.
@@ -341,13 +347,16 @@ I know such people.
 This was my first experience with anybody who was bipolar, but who was also very psychic, and it was kind of, it was in a way, it was pathetic that this kid spent. I mean, as a kid, he spent so many years trying to understand who and what he was. So yes, in answer to that young man's that man's question, I think that's very true.
 
 [00:20:02] Art Bell:  
-All right, but
+All right. East-
 
 [00:20:02] Rob MacGregor:  
-Those people are not necessarily not usually not very happy people either.
+But those people are not necessarily- not usually- not very happy people either.
+
+[00:20:06] Trish MacGregor:  
+Yeah.
 
 [00:20:06] Art Bell:  
-Yeah, right. East of the Rockies, you're on the air with the MacGregors. Hello.
+Right. East of the Rockies, you're on the air with the MacGregors. Hello.
 
 [00:20:10] Caller 4:  
 Hi, I'm calling to suggest to listeners how to use lucid dreams to remember past lives, which I successfully do. And the way it works is, I fall asleep listening to the radio and hear the radio in my sleep, in my dreams. So I pick a commercial that I hear sometimes, and I practice thinking every time I hear that commercial, I will wonder if I'm dreaming. And to test this is when I hear the commercial, I cover my ear canals with my thumbs. If I still hear the commercial, I know I'm dreaming. Then I remember past lives by controlling my lucid dreams. And another method to have lucid dreams, which
@@ -506,13 +515,46 @@ Well, I'm calling from Florida.
 Okay.
 
 [00:29:47] Caller 6:  
-Okay. I'm an attorney, and the dream that I have is that I'm constantly back either in law school or college or high school, and I don't, and I'm missing a class, and I can't graduate. Yeah, and it, I mean, it keeps hitting me over and over and over again. It's very frustrating. I wake up, of course, and you know, I breathe a sigh of relief while I did everything I had to do.
+Okay. I'm an attorney, and the dream that I have is that I'm constantly back either in law school or college or high school, and I don't, and I'm missing a class.
 
-[00:30:11] Art Bell:  
-Right, that will interpret.
+[00:29:59] Trish MacGregor:  
+Oh, yeah.
+
+[00:29:59] Caller 6:  
+And I can't graduate.
+
+[00:30:01] Rob MacGregor:  
+Yeah.
+
+[00:30:01] Caller 6:  
+And it, I mean, it keeps hitting me over and over and over again. It's very frustrating. I wake up, of course, and-
+
+[00:30:07] Rob MacGregor:  
+Right.
+
+[00:30:08] Caller 6:  
+You know, I breathe a sigh of relief while I did everything I had to do.
+
+[00:30:11] Rob MacGregor:  
+Right. That's-
+
+[00:30:12] Caller 6:  
+So, interpret.
 
 [00:30:13] Rob MacGregor:  
-That's a very, very common. That's one of the very common dream themes, and that's called the college dream. And you're taking an exam without studying, or you realize, or you haven't gone to class at all. And basically, it's related to a sense of not being prepared about something in your life. If you look at the time of that dream, you may have something coming up where you're concerned that you really weren't quite ready for this. Okay. Does that sound right?
+That's a very, very common. That's one of the very common dream themes, and that's called the college dream. And it's-
+
+[00:30:21] Art Bell:  
+Really?
+
+[00:30:21] Rob MacGregor:  
+You're taking an exam without studying, or you realize, or you haven't gone to class at all. And basically, it's related to a sense of not being prepared about something in your life. If you look at the time of that dream, you may have something coming up where you're concerned that you really weren't quite ready for this.
+
+[00:30:44] Caller 6:  
+Okay.
+
+[00:30:45] Art Bell:  
+Does that sound right?
 
 [00:30:48] Caller 6:  
 I don't know if it's so much as not being prepared for the dream. It's always the same thing that I wake up and I'm missing something. I'm missing a class.
@@ -791,7 +833,13 @@ Yeah.
 Right. It could be that in a past life you had such a child or you were such a child, and you were unable to find, you know, the nourishment that you needed, either physical, emotional, spiritual, whatever, and that's the dream that is, you know, that's the memory that stuck with you.
 
 [00:41:21] Rob MacGregor:  
-So I have another interpretation to present. As we said, there's always different possibilities, and I think this could be a part of yourself that is undeveloped that you dispossessed, right, and that you your subconscious, your unconscious mind is keeps bringing up again maybe a talent that went undeveloped in your life and that you always wanted to pursue something that you were blocked from doing, and it's recurring in the image of a child.
+So I have another interpretation to present. As we said, there's always different possibilities, and I think this could be a part of yourself that is undeveloped that you-
+
+[00:41:32] Trish MacGregor:  
+Dispossessed.
+
+[00:41:33] Rob MacGregor:  
+Right, and that you, your subconscious, your unconscious mind is keeps bringing up again maybe a talent that went undeveloped in your life and that you always wanted to pursue something that you were blocked from doing, and it's recurring in the image of a child.
 
 [00:41:53] Art Bell:  
 Oh, that's remarkable. West of the Rockies, you're on the air with the MacGregors. Hello.

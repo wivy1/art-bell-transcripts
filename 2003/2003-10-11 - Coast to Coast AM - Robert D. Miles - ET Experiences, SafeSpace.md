@@ -94,7 +94,13 @@ No, that's the funny part. It just appears, and we don't know for sure if it is 
 Well, I'm going to be extremely interested, of course, in the results of the testing. Any idea when you might get it back?
 
 [00:29:02] Caller 1 (Brent):  
-No, I haven't actually taken it anywhere yet. I did email someone at Oregon Health Sciences to see if they could point me in the right direction as to who could do some testing on it.
+No, I haven't actually taken it anywhere yet. I did email someone at Oregon Health Sciences to see if they could point me in the right direction.
+
+[00:29:11] Art Bell:  
+Hmm.
+
+[00:29:11] Caller 1 (Brent):  
+As to who could do some testing on it.
 
 [00:29:13] Art Bell:  
 You married?
@@ -103,7 +109,7 @@ You married?
 Yes.
 
 [00:29:14] Art Bell:  
-Have children?
+Uh-huh. Have children?
 
 [00:29:16] Caller 1 (Brent):  
 Yes.
@@ -918,7 +924,13 @@ Like *The Matrix*.
 Yeah, and you know I was there. I think James Redfield in *The Celestine Prophecy* describes different kinds of experiences, and people do describe these things. So I don't think my experience is unique to you know to the planet. So...
 
 [01:12:43] Art Bell:  
-So far it's pretty unique to me. So let's get on with this. You went to the counter.
+So far it's pretty unique to me. So let's get on with this.
+
+[01:12:48] Robert D. Miles:  
+Okay.
+
+[01:12:48] Art Bell:  
+You went to the counter.
 
 [01:12:49] Robert D. Miles:  
 I went to the counter and I asked and I did what I was told to do. I asked for a ticket on the Jupiter flight.
@@ -1635,7 +1647,7 @@ Yeah, I can appreciate those kind of comments, and I'm quite prepared for it, Ar
 Well, all right, the briefing now. So, forget. I guess you can't forget, but there's federation politics. There they are. What does Earth have to do with all of this? Everything is under control. Where, where is Earth headed with all of this? And did they show you our future, our past, our present predicament? I mean, what's the deal?
 
 [01:50:36] Robert D. Miles:  
-Yeah. Not only did they show me the past, they showed us the possible future. And I think this is the important thing: is that we can change the future. We have.
+Yeah. Not only did they show me the past, they showed us the possible future. And I think this is the important thing: is that we can change the future. We have free will.
 
 [01:50:46] Art Bell:  
 What was what was the possible future, Robert?

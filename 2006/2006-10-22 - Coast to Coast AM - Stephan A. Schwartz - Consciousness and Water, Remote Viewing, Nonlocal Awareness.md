@@ -120,7 +120,7 @@ Hi, Art.
 Hi.
 
 [00:26:48] Caller 3 (Zach):  
-How you doing? This is Zach from Martinsville, Virginia.
+How you doing? This is Zach from Madison Heights, Virginia.
 
 [00:26:52] Art Bell:  
 Yes.

@@ -1582,7 +1582,7 @@ That's about all I had.
 All right, sir. Thank you. As good an idea as any. First-time caller line, you're on the air. Hi.
 
 [01:38:26] Caller 21 (Dave):  
-Hi, Eric.
+Hi, Art.
 
 [01:38:28] Art Bell:  
 Hello.
@@ -4202,7 +4202,13 @@ That's a long way.
 That's true, but anyway, the subtitle of this book is "Search for the Million Megaton Menace That Threatens Life on Earth." And this guy worked for NASA on the detection and looking for these things and how to deal with them.
 
 [03:13:53] Art Bell:  
-I see. Well, listen, the threat from comets and asteroids, particularly asteroids. Asteroids are really worse. Comets are generally thought to be dirty snowballs. However, asteroids are large, dark hunks of rock, generally thought to be rocks, basically rocks made up of who knows what, but rocks, hard. And if a large asteroid hit Earth, that would be not good. That is going to be the subject of a movie coming up in February. I'm sure you've seen the promos. First-time caller line, you're on the air. Hello, hello, hello.
+I see. Well, listen, the threat from comets and asteroids, particularly asteroids. Asteroids are really worse. Comets are generally thought to be dirty snowballs. However, asteroids are large, dark hunks of rock, generally thought to be rocks, basically rocks made up of who knows what, but rocks, hard. And if a large asteroid hit Earth, that would be not good. That is going to be the subject of a movie coming up in February. I'm sure you've seen the promos. First-time caller line, you're on the air. Hello.
+
+[03:14:38] Caller 57:  
+Hello?
+
+[03:14:39] Art Bell:  
+Hello.
 
 [03:14:39] Caller 57:  
 Oh, I can't believe I'm on the air.

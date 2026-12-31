@@ -417,7 +417,7 @@ So, so my neighborhood was basically destroyed by HUD fraud and narcotics traffi
 And after many, many years of sort of working at HUD and researching it and trying to figure out what was going on, and how to stop- how to turn things around, what I discovered is that oftentimes you would see places where, you know, say a group of soccer moms had gotten together and started to back narcotics trafficking out of the neighborhood, and before you know it, what happens is it turns out that the local narcotics trade is financing James Bond, you know, is financing Tony Soprano, who's financing James Bond, and the next thing you know, I mean, I don't know if you know the story of Linda Ives in Mena, Arkansas, but the next thing you know, you know, you've got black helicopters, you know, versus the soccer moms, and so, well, you know, if you look at all the financial fraud in the country, it finances one community at a time.
 
 [00:52:11] Art Bell:  
-We're going to get to financial fraud shortly. There's a you know, Madoff is just incredible. Well, let's get to it. Let's get to it. Something we haven't talked about yet. How can that happen? How can one man operate in the manner he did? Well, can it be? I mean, $50 billion. Can it be one man?
+We're going to get to financial fraud shortly. There's a you know, Madoff is just incredible. Well, let's get to it. Let's get to Madoff. Something we haven't talked about yet. How can that happen? How can one man operate in the manner he did? Well, can it be? I mean, $50 billion. Can it be one man?
 
 [00:52:33] Catherine Austin Fitts:  
 No, it can't be because I, you know, I've started a series of small businesses and run small businesses, and you know, and run large businesses and government agencies. And what I will tell you is, in a small business, when you're the founder and running it, it's hard to run one set of books, and you certainly can't do it in a secretive manner because if you look at what it takes to just run one set of books for a simple business, there are all sorts of people who have to get into it. So you have bookkeepers, you have tax preparers, you have auditors. If you have a brokerage business, which is highly regulated, then you have all sorts of regulators who get involved. If you have an investment advisory business, even more complicated, more regulators getting involved. So it's- Art, this is something that's hard to do with a simple business with one set of books.
@@ -721,7 +721,7 @@ They got to Madoff because he made them money.
 Well, yeah, but know and trust friends of Madoff, friends of friends, and then it's my understanding that he would occasionally just turn somebody down, you know, for the headline.
 
 [01:28:23] Catherine Austin Fitts:  
-Well, I you know
+Well, I, you know, I-
 
 [01:28:25] Art Bell:  
 I hate to do this to you, but I mean really-
@@ -950,7 +950,7 @@ Yeah,
 It's not a place to be.
 
 [01:46:59] Art Bell:  
-So you don't understand. With you're saying that the average person cannot possibly understand the game.
+So you don't understand the- with- you're saying that the average person cannot possibly understand the game.
 
 [01:47:04] Catherine Austin Fitts:  
 Well,
@@ -976,7 +976,7 @@ At the same time, the debt bubble, Art, is global. And this, you know, this sort
 Now, what we do have is we have economies which have gone through a pump and dump cycle in the '90s. So we have Russia, we have Eastern Europe, we have countries in Latin America, and they seem to have developed some bottom-up. What can I say? Some immunity bottom-up, and I think there's a lot from those countries and those cultures that we can learn, because it appears that the pump and dump is moving this way. So I think there are pockets, but we're in very unknown territory, and the question is, as things look worse and worse from the centralized economy, can the bottom-up develop, connect, and grow, and that's the question.
 
 [01:52:27] Art Bell:  
-Boy, this is scary stuff. We're really in an area that is, I mean, we've just never been here before. There's really nothing in our financial history as a nation that serves as a model for what's happening right now.
+Boy, this is scary stuff. We're really in an area that is, I mean, we've just never been here before. There's really nothing in our financial history as a nation that serves as a model for what's happening right now. Is there?
 
 [01:52:43] Catherine Austin Fitts:  
 I totally disagree.
@@ -1035,7 +1035,13 @@ No, I love the questions that Coast to Coast listeners come up with.
 All right, all right, here they come. Let's see, Dan in Louisville, Kentucky. Good morning. You're on the air with Catherine Austin Fitts.
 
 [02:01:23] Caller 1 (Dan):  
-Oh, good morning, Art Bell and Catherine Austin Fitts. That's an honor. Good morning. Oh, my name is Dan.
+Oh, good morning, Art Bell and Catherine Austin Fitts. That's an honor to-
+
+[02:01:27] Catherine Austin Fitts:  
+Hi, Dan.
+
+[02:01:29] Caller 1 (Dan):  
+Good morning. Oh, my name is Dan.
 
 [02:01:32] Art Bell:  
 Right.

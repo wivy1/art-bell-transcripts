@@ -472,7 +472,7 @@ I would think this would be a terrible time to travel, and I have quite a few fr
 So whatever the risk is here, it's much greater elsewhere.
 
 [00:54:44] Charles Ostman:  
-Absolutely so, and I think for us as humans here in this country, the kind of economic penalty might be say 9 to 12 months out. Then it might get pretty severe indeed.
+Absolutely so, and I think for us as humans here in this country, the kind of economic pain we'll feel might be say 9 to 12 months out. Then it might get pretty severe indeed.
 
 [00:54:54] Art Bell:  
 Our computers right now aren't all that bright. I'm considering my own website right now, which has great servers, but you know, despite the fact that they're Pentium gazillion, whatever it is, they don't know that I'm live tonight. It says repeat up there, right?
@@ -619,7 +619,7 @@ Yes, precisely so. In fact, at the at UCLA there's actually a department of evol
 Well, you already are. I don't know what you mean by a systems approach.
 
 [01:06:05] Charles Ostman:  
-Well, because if one utilizes different kinds of computational elements that really almost behave like organs, for instance, let me give an example. There's a person by the name of Steve Grand, one of the real practitioners of artificial life as a business, as a deliverable, and he actually produced a product called Creatures. Now it's kind of a fun thing; it's just something for kids to have fun with. But it's actually much more sophisticated than what the average person might realize.
+Well, because if one utilizes different kinds of computational elements that really almost behave like organs, for instance, let me give an example. There's a person by the name of Stephen Grand, one of the real practitioners of artificial life as a business, as a deliverable, and he actually produced a product called Creatures. Now it's kind of a fun thing; it's just something for kids to have fun with. But it's actually much more sophisticated than what the average person might realize.
 
 [01:06:29] Art Bell:  
 In what way?
@@ -1744,7 +1744,25 @@ Completely changes the ecology, et cetera. Okay, fine. So all these things added
 Yes.
 
 [02:29:08] Charles Ostman:  
-Back then, the bioweapon devices that were being brewed up were essentially either artillery shells or airborne bombs that were designed to stay in air for a certain length of time. They would use parachutes or fins and so forth to delay their trajectories, so they could have a certain cone of radiance, have a dispersal pattern over x area for x time, and so on.
+Back then, the biowarfare devices that were being brewed up were essentially either artillery shells or airborne bombs-
+
+[02:29:18] Art Bell:  
+Right.
+
+[02:29:18] Charles Ostman:  
+That were designed to stay in air for a certain length of time.
+
+[02:29:22] Art Bell:  
+Right.
+
+[02:29:22] Charles Ostman:  
+They would use parachutes or fins and so forth to delay their trajectories-
+
+[02:29:26] Art Bell:  
+Sure.
+
+[02:29:27] Charles Ostman:  
+So they could have a certain cone of radiance, have a dispersal pattern over x area for x time, and so on.
 
 [02:29:30] Art Bell:  
 Yep.

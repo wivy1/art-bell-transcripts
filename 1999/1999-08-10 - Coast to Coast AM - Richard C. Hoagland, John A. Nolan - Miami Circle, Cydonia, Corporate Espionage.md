@@ -1070,7 +1070,7 @@ Ah, that's right.
 You know there were lots of places that Mr. Clinton has learned some lessons, and I think that the absence of the ticker tape parades for anybody who recently participated in the issue in Kosovo. I mean they fired Clark effectively. Not openly, but he's certainly not being treated as the great hero that Schwarzkopf and others were. There were wholesale failures throughout the system for several years, and it may very well have been that at some point somebody got to Mr. Clinton and said, "You know, we've been screwing the pooch pretty badly here, and let's stop doing this, and we need to have better eyes and ears, and let's build this back up again. But we don't have to advertise that we screwed the pooch. All we have to do is go out and tell people, add to your staff."
 
 [01:13:21] Art Bell:  
-There were also recent reports of massive amounts of information walking out of Los Alamos and other national high national security areas to the Chinese and so forth and so on. Any comment on that?
+There were also recent reports of massive amounts of information walking out of Los Alamos and other national secur- high national security areas to the Chinese and so forth and so on. Any comment on that?
 
 [01:13:38] John A. Nolan:  
 Oh, absolutely. Yes, the losses were considerable. All you've got to do is read the Christopher Cox report, as I'm sure Art you've already done.
@@ -1466,7 +1466,7 @@ Right.
 Then you have to understand who the other guys are, who are looking at you, who are your competitors, who are your direct competitors, who are your emerging competitors, and etc. Once you've got an idea of who they are, then you can begin to isolate on the kinds of things that they will do to get the information about you. Some companies only go on the basis of what they read in the media, so those would be librarian function intelligence organizations. Okay, then there are others that have got full service intelligence organizations where they go after people as well as they might do overhead photography of your facility, you name it. Okay.
 
 [01:52:49] Art Bell:  
-Well, I've talked to Bob. He's shopped all the time.
+Well, I've talked to Bob. He's shopped all the time. When he-
 
 [01:52:51] John A. Nolan:  
 Oh, I'm sure he is.
@@ -1697,7 +1697,13 @@ Yeah, and most people. I mean, if you want to know the most dangerous trash can 
 In it goes.
 
 [02:13:06] John A. Nolan:  
-She'll throw those into the trash can because they don't look pretty, not because the information on them isn't of any value.
+She'll throw those into the trash can because they don't look pretty,
+
+[02:13:10] Art Bell:  
+Yeah.
+
+[02:13:10] John A. Nolan:  
+not because the information on them isn't of any value.
 
 [02:13:11] Art Bell:  
 I understand.

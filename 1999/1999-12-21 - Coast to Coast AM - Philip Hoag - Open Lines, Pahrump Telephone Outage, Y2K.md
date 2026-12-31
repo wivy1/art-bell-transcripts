@@ -137,7 +137,13 @@ Oh, I could kick myself! Oh, tell her thank you very much. Tell her I'll be walk
 Ah ha ha!
 
 [00:09:48] Caller 1:  
-I'll be doggone done. I thought you know, one time I walked up there, and I said, well, I'm not even going to hitch because you know who knows what's going to pick me up. So I says, here comes the car and it stops. I said, well, should I or not? To myself, I'm talking. I always talk to myself. Anyway, it was a woman. She says, "Can I give you a lift?" Sure.
+I'll be doggone done. I thought you know, one time I walked up there, and I said, well, I'm not even going to hitchhike because you know who knows what's going to pick me up. So I says, here comes the car and it stops. I said, well, should I or not? To myself, I'm talking. I always talk to myself.
+
+[00:10:03] Art Bell:  
+Right.
+
+[00:10:03] Caller 1:  
+Anyway, it was a woman. She says, "Can I give you a lift?" Sure.
 
 [00:10:08] Art Bell:  
 Well, you would know it would be her because she's kind of Asian looking. She's part Filipino.
@@ -503,7 +509,7 @@ Yeah, this is Dave. I'm about 5 miles north of you right now.
 Okay. Hey, Dave. How are you doing in the wind?
 
 [00:23:45] Caller 5 (Dave):  
-Well, pretty good. You know, out here I've seen the wind blow for three days straight. I've seen it hold a piece of carpet up on a tannery fence for three days straight.
+Well, pretty good. You know, out here I've seen the wind blow for three days straight. I've seen it hold a piece of carpet up on a chain-link fence for three days straight.
 
 [00:23:54] Art Bell:  
 You talking about these last three days?

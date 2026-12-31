@@ -776,7 +776,7 @@ They were quite shocked.
 The producers, the camera people, and all the rest of it-they've got two locations under simultaneous surveillance, and they just must rock back and go, "Oh my God!"
 
 [01:00:57] Ed Dames:  
-They were nonplussed to say the least, because people really don't know how powerful this tool is until they actually see it. And I want- I would not do that television show unless I was promised that the viewing audience would see how much work it is to remote view. I did not want the viewing on the television viewing audience to be left with the idea that this was a layback, relax, close your eyes, and tell me what you see soundbite thing.
+They were nonplussed to say the least, Art, because people really don't know how powerful this tool is until they actually see it. And I want- I would not do that television show unless I was promised that the viewing audience would see how much work it is to remote view. I did not want the viewing on the television viewing audience to be left with the idea that this was a layback, relax, close your eyes, and tell me what you see soundbite thing.
 
 [01:01:21] Art Bell:  
 No, it's not that.
@@ -2038,7 +2038,7 @@ Gave me pause.
 Sometimes bliss is ignorance. This is one of those times. In other words, that veil is there for a reason. We don't want to know what these ghosts, what these shadows of ghosts. We don't really want to know what they are because we won't like it.
 
 [02:37:24] Ed Dames:  
-It gave me pause. Sometimes when you know, often when you hear somebody talk or say something, it goes to your head and you cogitate and intellectualize and ratiocinate and think about it. But this time it didn't go to my head. It went somewhere else and was, maybe she's got something.
+It gave me pause. Sometimes when you know, often when you hear somebody talk or say something, it goes to your head and you cogitate and intellectualize and ratiocinate and think about it. But this time it didn't go to my head. It went somewhere else and was, hmm, maybe she's got something.
 
 [02:37:41] Art Bell:  
 Huh. Karen, in Arizona, wants to ask you what you know about the Antichrist. Some of which you already told us. Is he among us now? Again, it's a sort of a timeline question, but it would be one that you would imagine a remote viewer could answer.

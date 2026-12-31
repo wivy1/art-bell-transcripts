@@ -1537,7 +1537,7 @@ Sir.
 I'm not using a VPN now. So,
 
 [01:30:32] Art Bell:  
-Okay, sir.
+Okay, sir. What-
 
 [01:30:32] Caller 17 (Tom):  
 For some reason-
@@ -2470,10 +2470,10 @@ Oh, Art, I hope you overcome it.
 It's got me, sir. I'm serious about that. Actually, it does. I mean, I am hooked on my iPhone. I hate to admit it, but I'm as hooked on it as any drug that you'd get hooked on.
 
 [02:15:28] Caller 26 (David):  
-It can be overcome, Art. Let me tell you, it can be overcome. It's hard, and
+It can be overcome, Art. Let me tell you, it can be overcome. It's hard.
 
 [02:15:33] Art Bell:  
-Life can go on.
+And life can go on.
 
 [02:15:34] Caller 26 (David):  
 You just got to disconnect from it and find something else that catches your interest. And might I suggest? You know, I heard you say that ham radio has become more and more like CB radio has.

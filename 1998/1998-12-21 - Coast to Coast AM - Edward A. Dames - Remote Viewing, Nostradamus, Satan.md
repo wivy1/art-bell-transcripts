@@ -970,7 +970,7 @@ That's a very good self-assessment, Art.
 Yeah, I mean, it's a job I do. But I know there are a zillion people out there who do want to do it. They want that ability, and you do have tapes that will teach them how to do it. And so, how do they get those tapes, and what do they consist of?
 
 [01:06:44] Edward A. Dames:  
-Okay, the module one is a single tape, and that is suitable to allow people to know that this is real. They can remote view for themselves gross geographical features. This is that their unconscious can do this in spite of themselves. In fact, even children can be taught to do it using module one.
+Okay, the module one is a single tape, and that is suitable to allow people to know that this is real. They can remote view for themselves gross geographical features. This is that their unconscious can do this in spite of themselves. In fact, even children can be taught to do it using module one. But-
 
 [01:07:01] Art Bell:  
 It's relatively inexpensive, folks. By the way, and it's kind of tape you watch, and you will know right then and there whether you want to move on or not. Yeah, the module one is how much?
@@ -1422,8 +1422,14 @@ That could be your body reacting to imagination, or it could be the real thing.
 [01:29:56] Caller 4 (Terrible Tim):  
 He knows you're coming in this forum alone, but have you talked to Father Martin about this idea at all, or maybe ran it through someone?
 
+[01:30:05] Edward A. Dames:  
+No, I haven't.
+
 [01:30:06] Art Bell:  
 Nobody can talk to Father Martin right now.
+
+[01:30:08] Edward A. Dames:  
+Mm-hmm.
 
 [01:30:08] Caller 4 (Terrible Tim):  
 Someone in the cloth? Oh, oh, is that right?
@@ -1525,7 +1531,7 @@ Yeah,
 They were monks. They were monks.
 
 [01:34:16] Caller 5 (Andy):  
-Yeah, I was hoping you could elaborate on that, but first let me just get out with it. When I was probably about 12, I saw an entity in my neighbor's house late at- middle of night, and walked to the kitchen, and this robed being was sitting on the kitchen counter, who, as soon as I turned the corner, looked at me, smiled, and waved. Okay, and you know, and that was only the second apparitions I'd seen. When I was seven, I saw these light beings sitting on the end of my bed, looking, smiling adoringly at me.
+Yeah, I was hoping you could elaborate on that, but first let me just get out what I- When I was probably about 12, I saw an entity in my neighbor's house late at- middle of night, and walked to the kitchen, and this robed being was sitting on the kitchen counter, who, as soon as I turned the corner, looked at me, smiled, and waved. Okay, and you know, and that was only the second apparitions I'd seen. When I was seven, I saw these light beings sitting on the end of my bed, looking, smiling adoringly at me.
 
 [01:34:54] Art Bell:  
 All right.
@@ -1570,7 +1576,7 @@ Yes, all right. Well, if you felt kind of not all that powerful a spiritual bein
 Well, it's not because of ego. If it were, that would be my undoing, that certainly would be my undoing, as anyone can imagine when you're dealing with, that would be the greatest leverage that an entity like that could have.
 
 [01:37:41] Art Bell:  
-I agree with you, but as powerful a spiritual being as you may be, if you lock horns, pun intended, I suppose. God, Ed, you know I'm not a great judge of these things, but hold on, we're at the top of another round. I'm not a great judge of these things, but you lock horns with that one, and if I had money to put down on a contest, I don't know that it would be on Ed, even with a great big number spread.
+I agree with you, but as powerful a spiritual being as you may be, if you lock horns, pun intended, I suppose. God, Ed, you know I'm not a great judge of these things, but hold on, we're at the top of another hour. I'm not a great judge of these things, but you lock horns with that one, and if I had money to put down on a contest, I don't know that it would be on Ed, even with a great big number spread.
 
 [01:38:57] Art Bell:  
 Back now to PSI TECH's Major Ed Dames, the guy who's about to open the door. Ed, a lot of people want to talk to you, of course. I've got, for example, in front of me, I've got another case that you probably don't want to mention on the air right now that you had sent me. First name Stephanie.
@@ -1606,7 +1612,13 @@ Art, we run it. It's not the remote viewing that's only the difficulty. It's our
 Things that the law would frown upon.
 
 [01:41:39] Edward A. Dames:  
-That's correct. That's correct.
+That's correct.
+
+[01:41:40] Art Bell:  
+Uh-huh.
+
+[01:41:41] Edward A. Dames:  
+That's correct.
 
 [01:41:41] Art Bell:  
 Okay. First-time caller line. You're on the air with Major Ed Dames. Hi.

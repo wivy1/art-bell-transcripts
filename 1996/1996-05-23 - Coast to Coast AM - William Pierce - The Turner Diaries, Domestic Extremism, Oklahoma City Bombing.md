@@ -179,7 +179,7 @@ Do you think that such a race war is likely, unlikely, probable, improbable? You
 Well, I believe we have a race war going on at a low level right now. This the crime situation in this country has been, to a growing extent, a war of the black underclass against the white majority, and I see this situation is continuing to get worse. Now I don't believe that in the 1990s we will see an open shooting, organized shooting war between the blacks and whites, and I don't know in detail how this conflict will develop in the future. All I could see back in the 1970s was that this conflict would grow, that it would intensify, and in fact I believe it has.
 
 [00:22:27] Art Bell:  
-If you look at the of genetics, or is it not true that racial mixture produces a stronger genetic component?
+If you look at the science of genetics, or is it not true that racial mixture produces a stronger genetic component?
 
 [00:22:40] William Pierce:  
 Now, one cannot one cannot make a blanket statement like that. You have to have a certain degree of homogeneity in order to have be able to say that this is strain A and this is strain B and compare them at all.
@@ -295,7 +295,13 @@ Now, again, asking you, would you, in other words, your personal preference? Wou
 Well, I've always been a peaceful man. I've been sort of a scholar, a tinkerer, a nature lover. I've never really been a warrior, except you know I went to military school when I was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:34:55] Art Bell:  
-But while you suggest that about yourself, you're saying you will not practice what you in essence preach. That we must become. Hold on a second. That we must become participants in change.
+But while you suggest that about yourself, you're saying you will not practice what you in essence preach, that we must become-
+
+[00:35:03] William Pierce:  
+Well, I'm not- No, hold on a second. The Turner-
+
+[00:35:05] Art Bell:  
+That we must become participants in change.
 
 [00:35:08] William Pierce:  
 The Turner Diaries is not a book of advocacy. It's not a book which says this is the way the future should be. It's a book which says this is the way the future will be.
@@ -369,7 +375,19 @@ They were reporting that other unexploded bombs had been found in the building.
 I recall that, yes.
 
 [00:42:35] William Pierce:  
-And so that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves, to serve as a pretext for cracking down on the militias and for outlawing fire. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
+And so that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves,
+
+[00:43:08] Art Bell:  
+Mm-hmm.
+
+[00:43:08] William Pierce:  
+to serve as a pretext for cracking down on the militias
+
+[00:43:12] Art Bell:  
+Mm-hmm.
+
+[00:43:12] William Pierce:  
+and for outlawing firearm- I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
 
 [00:43:25] Art Bell:  
 Oh, I don't know. Any large event like that gets conspiracy theories wound into conspiracy theories. I've heard them all, you know.
@@ -629,7 +647,7 @@ Yeah, sort of like Southern California today. And so there was a pacification pr
 Would who for what offense in that book would one be hung?
 
 [01:02:49] William Pierce:  
-Well, there were people who were hung for having betrayed their race. I remember a specific example of a who was hanged because he had participated in a program which provided lower cost housing to racially mixed couples, for example, and the revolutionaries regarded him as an advocate of this program, which they regarded as racially destructive, and so he was hanged not only as part of the pacification program, but as an example to the rest of the population.
+Well, there were people who were hung for having betrayed their race. I remember a specific example of a realtor who was hanged because he had participated in a program which provided lower cost housing to racially mixed couples, for example, and the revolutionaries regarded him as an advocate of this program, which they regarded as racially destructive, and so he was hanged not only as part of the pacification program, but as an example to the rest of the population.
 
 [01:03:34] Art Bell:  
 Doctor, what would you say to a happily married interracial couple?

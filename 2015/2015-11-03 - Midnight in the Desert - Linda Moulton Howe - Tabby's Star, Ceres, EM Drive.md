@@ -721,7 +721,7 @@ Where are you?
 I'm calling you from a very drizzly London at the moment.
 
 [02:05:42] Art Bell:  
-I can hear rain falling.
+I can hear rain falling. Is that-
 
 [02:05:45] Caller 2 (Daniel):  
 You can. That's my umbrella. Just a quick one.
@@ -730,7 +730,13 @@ You can. That's my umbrella. Just a quick one.
 Very quick.
 
 [02:05:50] Caller 2 (Daniel):  
-Guys. Very quick. If you're first time listener, subscribe. Also, Linda, I'm a great lover of the WhatDoTheyKnow website, the UK's Freedom of Information.
+Guys. Very quick. If you're first time listener, subscribe. Also, Linda-
+
+[02:05:56] Linda Moulton Howe:  
+Yes.
+
+[02:05:57] Caller 2 (Daniel):  
+I'm a great lover of the WhatDoTheyKnow website, the UK's Freedom of Information.
 
 [02:06:04] Art Bell:  
 Very quick, come on.
@@ -742,7 +748,13 @@ They're yep. Just regarding Rendlesham Forest, what you kind of expecting to see
 Well-
 
 [02:06:17] Art Bell:  
-All right, all right. Hold on, hold on till after the break, Linda. Hold on. We're at a break. I have no choice. This is where we have to break.
+All right, all right. Hold on, hold on till after the break, Linda. Hold on. We're at a break.
+
+[02:06:20] Linda Moulton Howe:  
+Okay.
+
+[02:06:21] Art Bell:  
+I have no choice. This is where we have to break.
 
 [02:06:24] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. According to NASA's Jet Propulsion Laboratory, astronomers have discovered a giant gathering of galaxies in a very remote part of the universe, thanks to NASA's Spitzer Space Telescope and Wide Field Infrared Survey Explorer. The galaxy cluster, which is located 8.5 billion light years away, is the most massive structure yet found at such great distances. Galaxy clusters are gravitationally bound groups of thousands of galaxies, which themselves each contain hundreds of billions of stars. The clusters grow larger over time as they acquire new members. How did these clusters evolve over time, and what did they look like billions of years ago? To answer these questions, astronomers look back in time to our youthful universe. Because light takes time to reach us, we can see very distant objects as they were in the past. For example, we are seeing the newfound galaxy cluster called Massive Overdense Object or MOO J1142+1527 as it existed 8.5 billion years ago, long before the Earth formed. As light from remote galaxies makes its way over to us, it becomes stretched to longer infrared wavelengths by the expansion of space.

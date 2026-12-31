@@ -919,7 +919,7 @@ Yep.
 And I created, and I'm still a jackass, but not quite as bad because, the system of judgment is, if God couldn't come today and God sent me, then in the world I'm now living in, what difference did God make?
 
 [01:02:03] Art Bell:  
-Now you're a jackass doing a lot of good works as well.
+Now you're a jackass doing a lot of good works is what you are.
 
 [01:02:06] Dannion Brinkley:  
 Absolutely. That's. I mean, that's the true key. But I didn't turn into a messiah or a prophet and or any of that. I had to relearn and look at religions from every aspect. I had to explore. I had to start reading people like Ruth Montgomery and books of that period, 1975, to try to understand this. That's how I got involved and interested in so many other things as I was trying to understand it.
@@ -931,7 +931,7 @@ Okay, this is moving away a little bit, but I have to ask you about this. I prom
 I'd have to say that.
 
 [01:02:59] Art Bell:  
-Now, if you think about that, remember A Christmas Carol that in-
+Now, if you think about that, remember A Christmas Carol that in fact-
 
 [01:03:02] Dannion Brinkley:  
 When Dickens wrote it as a.
@@ -2678,10 +2678,16 @@ Yeah, see, that's exactly what I've been telling them in sort of a less elegant 
 But see, listen, guys, hospice doesn't. You don't have to tell them there's an afterlife. You can tell them that you don't know. They need to process the end of their life. They need somebody to listen. They need to go back through a lot of things. It doesn't just require being able to tell person there's a life after death. It requires that there's a quality of their life right then, and that you've come to bear witness to that fact so that they can process. A lot of people who are just by themselves and they're lying in a hospital bed or in a VA, they got no one except to keep boiling that stuff over in their minds. You walk in and you just sit down and let them talk. You'll be amazed at what you learn, and you'll be amazed at what that person got to process something that you could just think about. I don't. I have a lot of hospice friends who I never bring up the afterlife. I never even bring it up because I'm not trying to push anything on anybody. I want that person to know that the dignity of their life and who they are is appreciated, and that's what you know. We train volunteers, we train people how to handle every type of situation, and so you know when to shut up, or you know when to bring up something, or when not to. I mean, this is we one of our parts of our training is how to be a good listener, and it doesn't, you know, the quality and the dignity of that person's life means something, and they have somebody to help them in it. And maybe, you know, a lot of times you hear about what they wish they had done, and if they could live their life over. And there are questions that you can ask that that person really gets to review their life, and you never talk about it. You can just say, "Look, I don't know if there's a life after death. I just want you to be able to tell me your life story."
 
 [02:54:56] Art Bell:  
-Yeah, but I would want to be able to say that, Dan. I would want to be able to say that I have knowledge. That's the kind of comfort you can really give to somebody. You've been there and back. I haven't. This caller-
+Yeah, but I would want to be able to say that, Dan. I would want to be able to say that I have knowledge. That's the kind of comfort you can really give to somebody. You've been there and back. I haven't.
+
+[02:55:08] Dannion Brinkley:  
+Yeah.
+
+[02:55:09] Art Bell:  
+This caller-
 
 [02:55:09] Dannion Brinkley:  
-Does not like to think about-
+More times than I like to think about.
 
 [02:55:10] Art Bell:  
 Yeah, and this caller hasn't, and so you've got to shift your perspective a little to understand the hesitancy that we would feel in that kind of situation, not being able to give the kind of assurance that you can give. Tough, it's tough.

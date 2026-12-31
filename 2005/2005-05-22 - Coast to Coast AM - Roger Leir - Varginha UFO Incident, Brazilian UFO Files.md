@@ -346,7 +346,13 @@ Hi. Hello.
 Hi.
 
 [00:28:44] Caller 6:  
-Hi. You know, I was calling. I just heard this guy talking about this gravity thing he had, but I had a question. And I actually called last week as well, and I didn't get on. But I wanted to talk to Art about the Gravity Hill phenomenon across the country. I mean, I went to one of these the other day, and I don't understand why it works. And so I looked on the internet and I found some other places, you know, all around the country where they have the same phenomenon, or of where your car pushes itself up a hill, or in this case, somebody told me a bottle would do it as well. And I don't know what you know. I don't have any idea what it's all about or how.
+Hi. You know, I was calling. I just heard this guy talking about this gravity thing he had.
+
+[00:28:49] Art Bell:  
+That's right.
+
+[00:28:49] Caller 6:  
+But I had a question. And I actually called last week as well, and I didn't get on. But I wanted to talk to Art about the Gravity Hill phenomenon across the country. I mean, I went to one of these the other day, and I don't understand why it works. And so I looked on the internet and I found some other places, you know, all around the country where they have the same phenomenon, or of where your car pushes itself up a hill, or in this case, somebody told me a bottle would do it as well. And I don't know what you know. I don't have any idea what it's all about or how.
 
 [00:29:23] Art Bell:  
 Nor do I. Perhaps it is related to what happens out here near me in Death Valley. Have you ever heard of the rocks that quite clearly roll themselves across big rocks, roll themselves across the very bottom of Death Valley?

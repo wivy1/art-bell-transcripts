@@ -725,7 +725,19 @@ Correct. So we've got three. We've got three molten cores that we don't have a s
 The other day,
 
 [01:25:36] Paul Gunter:  
-Friday. But the potential is there for another, and that was a moderate earthquake. It there was no damage, but we were on pins and needles. But the if we get another nine, for example, reactor unit four, not only did the explosion remove the roof, but the building is leaning. It damaged the walls, the support structure for this elevated storage pond with 400 tons of nuclear waste, and it's leaning. And they've been and Tokyo Electric Power Company's gone in there and they've engineered, you know, a shoring up operation, but the underpinnings of this incredible amount of nuclear waste is damaged, and there's no patchwork that's going to remove the risk of that building collapsing, and all of that nuclear waste then falling out onto the ground, catching fire, burning in an open atmospheric pool of radioactive material that becomes that prohibits any further human activity on that site, and then you begin a cascading of a deterioration that then involves potentially all six units and that common storage pond. And this is the scenario that Prime Minister Naoto Kan saw in the early days, where he set into motion the planning process for evacuating 35 million people from Tokyo. It was being contemplated.
+Friday. But the potential is there for another, and that was a moderate earthquake. It there was no damage, but we were on pins and needles. But the if we get another nine, for example, reactor unit four, not only did the explosion remove the roof, but the building is leaning. It damaged the walls, the support structure for this elevated storage pond with 400-
+
+[01:26:08] Art Bell:  
+Right.
+
+[01:26:08] Paul Gunter:  
+Tons of nuclear waste,
+
+[01:26:11] Art Bell:  
+Right.
+
+[01:26:11] Paul Gunter:  
+And it's leaning. And they've been and Tokyo Electric Power Company's gone in there and they've engineered, you know, a shoring up operation, but the underpinnings of this incredible amount of nuclear waste is damaged, and there's no patchwork that's going to remove the risk of that building collapsing, and all of that nuclear waste then falling out onto the ground, catching fire, burning in an open atmospheric pool of radioactive material that becomes that prohibits any further human activity on that site, and then you begin a cascading of a deterioration that then involves potentially all six units and that common storage pond. And this is the scenario that Prime Minister Naoto Kan saw in the early days, where he set into motion the planning process for evacuating 35 million people from Tokyo. It was being contemplated.
 
 [01:27:31] Art Bell:  
 Yes, if that hits the ground and these rods are exposed and they're burning, what does that mean for Japan? And what does that mean for the world?
@@ -997,7 +1009,13 @@ I you know the focus these are all desperate moves. The focus right now has to b
 Okay, it's my understanding, this process already has begun. I think around November 8th, they said it was going to begin. Are you aware of whether it actually has started?
 
 [02:09:27] Paul Gunter:  
-It's scheduled to begin in November. We know that there are some dry casks that survived the earthquake and the tsunami. These are clearly temporary in themselves. You know, I mean, you can put nuclear waste that's cooled after three, four years, five years, you can put it into what looks like a thermos, and then you get the air out of the thermos, and you inert it with helium. Helium is a very effective heat transfer, so the hot nuclear waste then can transmit its heat through the helium to the thermos wall, and then that sits inside of a concrete cask that naturally ventilates, and so that's passive cooling. And you can seal these things. Unfortunately, we're seeing seals on these casks start to degrade after 10 years. Even this is
+It's scheduled to begin in November. We know that there are some dry casks that survived the earthquake and the tsunami. These are clearly temporary in themselves. You know, I mean, you can put nuclear waste that's cooled after three, four years, five years, you can put it into what looks like a thermos, and then you get the air out of the thermos, and you inert it with helium. Helium is a very effective heat transfer, so the hot nuclear waste then can transmit its heat through the helium to the thermos wall, and then that sits inside of a concrete cask that naturally ventilates, and so that's passive cooling. And you can seal these things. Unfortunately, we're seeing seals on these casks start to degrade after 10 years even.
+
+[02:10:32] Art Bell:  
+Wow.
+
+[02:10:33] Paul Gunter:  
+This is stuff-
 
 [02:10:34] Art Bell:  
 All right. Well, in a sense, it's already begun. TEPCO's got a 273-ton mobile crane right now above the building. Right.
@@ -1051,7 +1069,13 @@ I would be most concerned. I'm sure that you have that you live close enough to 
 Oh, we've had a few shakers, not many. I do recall one 7.3 some years ago, but yes, there are small earthquakes. So you're saying we're not a geologically stable place?
 
 [02:15:04] Paul Gunter:  
-You're crisscrossed. The Yucca Mountain site, where they're talking about anywhere from 70,000 to 120,000 tons of high-level nuclear waste, and even then, that is not necessarily capped. But there are technical considerations because this stuff's going to be super hot. It's going to heat up the rock body itself. It could set up convection currents that draws water to the repository. It also, but you know, the main thing are you know, like the Ghost Dance fault there that runs right through where they would put all this nuclear waste is evidenced, as many of these other earthquake faults are evidenced to have volcanic ash in the fault line, and so volcanic ash has already come through there over the geology of the site. Yucca Mountain is surrounded by young volcanoes. We know this: the Lathrop Wells cinder cones. Some of they're so young that erosion hasn't really had that big effect on them. So you're talking about putting hundreds of tons of timeless biological hazard into a seismologically and volcanically active area, 90 miles from Las Vegas. You couldn't write a better science fiction story than that. Who's behind that kind of devious planning?
+You're crisscrossed. The Yucca Mountain site, where they're talking about anywhere from 70,000 to 120,000 tons of high-level nuclear waste,
+
+[02:15:17] Art Bell:  
+Right.
+
+[02:15:17] Paul Gunter:  
+And even then, that is not necessarily capped. But there are technical considerations because this stuff's going to be super hot. It's going to heat up the rock body itself. It could set up convection currents that draws water to the repository. It also, but you know, the main thing are you know, like the Ghost Dance fault there that runs right through where they would put all this nuclear waste is evidenced, as many of these other earthquake faults are evidenced to have volcanic ash in the fault line, and so volcanic ash has already come through there over the geology of the site. Yucca Mountain is surrounded by young volcanoes. We know this: the Lathrop Wells cinder cones. Some of they're so young that erosion hasn't really had that big effect on them. So you're talking about putting hundreds of tons of timeless biological hazard into a seismologically and volcanically active area, 90 miles from Las Vegas. You couldn't write a better science fiction story than that. Who's behind that kind of devious planning?
 
 [02:16:53] Art Bell:  
 Not friends of Nevada. Listen, how long would we have to keep that stuff safe?
@@ -1119,8 +1143,8 @@ I think not, right?
 [02:21:22] Paul Gunter:  
 Nor into the you know, nor into the far far future. But it's not volume that we're concerned about; it's about concentrating that mass and that radioactivity that, and to keep it away from water, for example, and you've got so you've got the you know the Colorado River, you know is part of the aquifer system there.
 
-[02:21:59] Art Bell:  
-Yes, in fact, here in Pahrump we drink our water from a well. We've got a pretty good sized aquifer underneath our feet here, and it's a natural worry, Paul, that anything put in Yucca Mountain while they say it can't reach the aquifer, they say all kinds of things, Paul.
+[02:21:58] Art Bell:  
+Mm-hmm. Yes, in fact, here in Pahrump we drink our water from a well. We've got a pretty good sized aquifer underneath our feet here, and it's a natural worry, Paul, that anything put in Yucca Mountain while they say it can't reach the aquifer, they say all kinds of things, Paul.
 
 [02:22:19] Paul Gunter:  
 We have the studies show that you know they've got a borehole into Yucca Mountain already. It's you know I don't I think it's about $90 billion. I'm you know it's some incredible figure of you know that has they've got a hole there and in that hole in deep down in that Table Mesa they have evidenced rainwater from the surface at the repository depth and the reason they know it's rainwater is because it has radioactive chlorine that came in the rain from the Pacific weapons tests and it's so rainwater is already in evidence at the repository depths for Yucca Mountain. I mean that is, and you know, let me just say that if this were a process of scientific integrity, you would not start out with one site. That is a political mugging that is occurring.
@@ -1323,8 +1347,11 @@ I'm an environmental activist.
 [02:43:04] Caller 8 (Mike):  
 Okay, you're a what?
 
+[02:43:06] Art Bell:  
+Environmental activist.
+
 [02:43:06] Paul Gunter:  
-Environmental activist. I'm an activist. I'm. I come at this from 35 years of dealing with the nuclear industry. When they wanted to build two large reactors on a sensitive salt marsh estuary, I basically said, along with a growing community, that we have a role in making decisions for our future and for our children's children's children's future.
+I am- I'm an activist. I'm. I come at this from 35 years of dealing with the nuclear industry. When they wanted to build two large reactors on a sensitive salt marsh estuary, I basically said, along with a growing community, that we have a role in making decisions for our future and for our children's children's children's future.
 
 [02:43:35] Art Bell:  
 Prior to joining Beyond Nuclear, he served 16 years as the director of the Reactor Watchdog Project for Nuclear Information and Resource Service, an environmental activist, indeed. So, there you go. What's your question?
@@ -1468,7 +1495,13 @@ Yep. So I mean, it's really scary that Fort Calhoun, that was built over geologi
 All right, let's review this now. I wasn't aware of it. You may have been, Paul, but I certainly wasn't. You're saying there are dams upstream that if those dams, if one of those dams let go, they could face a wall of 50 feet of water. Is that correct?
 
 [02:59:01] Paul Gunter:  
-An inland tsunami. And if that was associated with, you know, an earthquake that caused not only power disruption but the dam to break, you've got the same scenario, you know, loss of offsite power and a huge wall of water that takes out the emergency power. It's just you know so you know the industry likes to paint the U.S. industry likes to paint that disaster over there as completely remote and so extreme that you don't need to worry about it here. Won't happen. But we've got the identical technology. I mean, we were I was monitoring the Cooper nuclear power plant during a major flood in the 1990s, I'm trying to recall if it was '93, but there was a major flood. That plant looked like a boat dock out in the with floodwaters. There were dikes breaking all around it, and there was water coming in through the floor drains into the nuclear reactor. And the water, even according to the NRC's own records, which didn't come out for a couple of years after the floodwaters receded, but the water levels were encroaching upon electrical circuits in the Cooper Nuclear Power Plant. We had I think it's around a couple two years ago the Fort Calhoun nuclear power plant was inundated by flood and the they surrounded the plant with a rubber berm that then failed when a backhoe tore it open and the floodwaters went right to the walls of that plant I can tell you today that Fort Calhoun there and he's your caller is correct that the U.S. Nuclear Regulatory Commission and Omaha Public Power District are under the gun to get this plant back online, but they know that a lot of the electrical circuitry in that was installed below grade at that plant was never qualified to be submerged, and you know these are the kinds of shortcuts, you know, subordinating financial concerns or you know basically prioritizing financial concerns and subordinating public health concerns to get these plants back online.
+An inland tsunami. And if that was associated with, you know, an earthquake that caused not only power disruption but the dam to break, you've got the same scenario, you know, loss of offsite power and a huge wall of water that takes out the emergency power. It's just you know so you know the industry likes to paint the U.S. industry likes to paint that disaster over there as completely remote and so extreme that you don't need to worry about it here. Won't happen.
+
+[02:59:46] Art Bell:  
+Mm. Nonsense.
+
+[02:59:47] Paul Gunter:  
+But we've got the identical technology. I mean, we were I was monitoring the Cooper nuclear power plant during a major flood in the 1990s, I'm trying to recall if it was '93, but there was a major flood. That plant looked like a boat dock out in the with floodwaters. There were dikes breaking all around it, and there was water coming in through the floor drains into the nuclear reactor. And the water, even according to the NRC's own records, which didn't come out for a couple of years after the floodwaters receded, but the water levels were encroaching upon electrical circuits in the Cooper Nuclear Power Plant. We had I think it's around a couple two years ago the Fort Calhoun nuclear power plant was inundated by flood and the they surrounded the plant with a rubber berm that then failed when a backhoe tore it open and the floodwaters went right to the walls of that plant I can tell you today that Fort Calhoun there and he's your caller is correct that the U.S. Nuclear Regulatory Commission and Omaha Public Power District are under the gun to get this plant back online, but they know that a lot of the electrical circuitry in that was installed below grade at that plant was never qualified to be submerged, and you know these are the kinds of shortcuts, you know, subordinating financial concerns or you know basically prioritizing financial concerns and subordinating public health concerns to get these plants back online.
 
 [03:02:07] Caller 10 (Brian):  
 If I can just add one more thing.
@@ -1645,10 +1678,10 @@ Oh. I will. I wait with bated breath.
 Bated breath, perhaps slightly polluted, but bated. All right, Tom in Virginia, you are on the air.
 
 [03:17:53] Caller 16 (Tom):  
-Ah, good to talk to you again.
+Art, good to talk to you again. Thank you.
 
-[03:17:55] Art Bell:  
-Thank you very much.
+[03:17:56] Art Bell:  
+You're very wel-
 
 [03:17:56] Caller 16 (Tom):  
 Hey, how much is a Geiger counter radiation detector cost? I think we should all have one for when we open up a can of tuna.

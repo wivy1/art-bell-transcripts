@@ -557,10 +557,10 @@ Yeah, there's a number of theories there, but you know, more recently, in fact, 
 Yes.
 
 [00:30:13] James McCanney:  
-Yes, we've had incredible changes in weather, and the weather-related institutions, NOAA and the downline into our local weather stations, they're completely at odds as to how to explain this. Minnesota, here we had a tornado that ran over 100 miles on the ground and destroyed city after city with a mile wide.
+Yes, we've had incredible changes in weather, and the weather-related institutions, NOAA and the downline into our local weather stations, they're completely at odds as to how to explain this. Minnesota, here we had a tornado that ran over 100 miles on the ground and destroyed city after city, was a mile wide.
 
 [00:30:36] Art Bell:  
-We could spend the rest of the night talking about how the weather has changed. Yeah, there's no question about it. You're saying
+Oh, look, we could spend the rest of the night talking about how the weather has changed. Yeah, there's no question about it. You're saying
 
 [00:30:41] James McCanney:  
 This is a direct effect, and what we've discovered is exactly what is causing these storms, including hurricanes.
@@ -1241,13 +1241,19 @@ I knew it wasn't because I saw many pictures of the comet.
 Came in and before they shut down the Hubble, you could see the companion whipping around the nucleus.
 
 [00:56:26] Art Bell:  
-That's true.
+That's true. You saw-
 
-[00:56:26] Whitley Strieber:  
-You saw. In other words, you could have taken two photographs in a very brief period of time, one of which would show it and one of which wouldn't.
+[00:56:27] Whitley Strieber:  
+In other words, you could have taken two photographs in a very brief period of time, one of which would show it and one of which wouldn't.
 
 [00:56:32] Earl Crockett:  
-From two different the other end of two different telescopes.
+From two different-
+
+[00:56:32] James McCanney:  
+Now, the other interesting thing here-
+
+[00:56:33] Earl Crockett:  
+Two different telescopes.
 
 [00:56:35] James McCanney:  
 Earl, Earl, let me break in here for just a minute. And one of the very interesting things is in celestial mechanics, if you have an orbiting object and you can determine the period, is exactly what we're saying here. You've taken successive pictures.
@@ -1457,7 +1463,7 @@ Yeah. How do you support it?
 You need to read the paper. It's three.
 
 [01:04:28] Art Bell:  
-Well, give us
+Well, give us the gist of it.
 
 [01:04:28] Earl Crockett:  
 Four long pages, and it and it's an analysis of the images and what was said by Tholen about the images.

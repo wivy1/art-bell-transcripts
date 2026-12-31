@@ -851,7 +851,19 @@ Yes, definitely. I think when you have a case where a perfectly normal person su
 Yes.
 
 [01:12:58] Robert Bruce:  
-And she went and saw her son, and she walked out of there, and she said, "That is not my son. My son does not have a green face and red eyes. Thank you very much." But a couple of days later, or the next day, that man reverted to normal and was left to face the consequences of what had happened. And no amount of talking will get you out of that one.
+And she went and saw her son, and she walked out of there, and she said, "That is not my son."
+
+[01:13:04] Art Bell:  
+Not my son.
+
+[01:13:04] Robert Bruce:  
+"My son does not have a green face and red eyes. Thank you very much."
+
+[01:13:09] Art Bell:  
+Huh.
+
+[01:13:10] Robert Bruce:  
+But a couple of days later, or the next day, that man reverted to normal and was left to face the consequences of what had happened. And no amount of talking will get you out of that one.
 
 [01:13:19] Art Bell:  
 I take it in Australia you do not have the death penalty, do you?
@@ -959,7 +971,7 @@ Yes, there are certain indicators. One of them is a lump in my mouth, which over
 That's right.
 
 [01:17:52] Robert Bruce:  
-The Devil's mark. Now, my work has shown that when a significant evil entity attaches to somebody; it causes a physical manifestation, usually some kind of skin blemish. Now, and the most significant of these are the hard, gristly lumps. The during the witch hunts, the primary method of identification was they would search the body for this stigmata diabolis mark. And according to them, you had to be able to push a needle into it, and it would neither hurt the person and it wouldn't bleed. So, it had to be a gristly type lump for that to occur. Now, if that was found, you were nipped; there was no defence. But if they didn't find anything, you were released. And there are several cases on record where people have been released after a physical examination during the witch trials.
+The Devil's mark. Now, my work has shown that when a significant evil entity attaches to somebody; it causes a physical manifestation, usually some kind of skin blemish. Now, and the most significant of these are the hard, gristly lumps. The during the witch hunts, the primary method of identification was they would search the body for this stigmata diabolis mark. And according to them, you had to be able to push a needle into it, and it would neither hurt the person and it wouldn't bleed. So, it had to be a gristly type lump for that to occur. Now, if that was found, you were nicked; there was no defence. But if they didn't find anything, you were released. And there are several cases on record where people have been released after a physical examination during the witch trials.
 
 [01:18:42] Art Bell:  
 Well, what? How many innocent people during the witch trials were burned, or executed, or killed?

@@ -122,7 +122,7 @@ And we brought this guy in for an interview. Well, it turned out the guy was ver
 Huh.
 
 [00:09:34] Caller 1:  
-Very intelligent sounding fellow. Very well dressed. You know, just an adventurer. And the upshot of that was that Popsicle, I think, or it may have been Coca Cola, picked him up for an advertising campaign for some time. I mean, he used to appear at fairs and you know different events. And they, I remember when they came into the states, they said, "Well, how did you get down? You know, once you got up there, right?" And he had himself a pocketful of I think it was BBs or I don't know what you call them, ball bearings, and a slingshot, which the guy in the lawn furniture had a BB gun.
+Very intelligent sounding fellow. Very well dressed. You know, just an adventurer. And the upshot of that was that Pepsi-Cola, I think, or it may have been Coca-Cola, picked him up for an advertising campaign for some time. I mean, he used to appear at fairs and you know different events. And they, I remember when they came into the states, they said, "Well, how did you get down? You know, once you got up there, right?" And he had himself a pocketful of I think it was BBs or I don't know what you call them, ball bearings, and a slingshot, which the guy in the lawn furniture had a BB gun.
 
 [00:10:16] Art Bell:  
 That's right. Well, either one would work.
@@ -233,10 +233,10 @@ Why don't you
 Flat five?
 
 [00:14:13] Art Bell:  
-Well, why don't you try KDWN, for example, in Las Vegas? Why don't you try 720?
+Well, why don't you try KDWN, for example, in Las Vegas? Why don't you try-
 
-[00:14:21] Caller 2:  
-I don't get them.
+[00:14:20] Caller 2:  
+720. I don't get them. I have you-
 
 [00:14:22] Art Bell:  
 How about 770 from Albuquerque? That should certainly work.
@@ -2954,16 +2954,40 @@ Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of t
 Learning a little bit more about Mars. You know, you really want to take a look at the photograph that Richard has up there. The last one. Real photograph of Mars as it is today. I think you'd be very surprised to see the blue, the atmosphere. Looks like our blue sky. It's a real photograph, recent photograph taken of Mars. It's really cool. A lot of blue up there. More blue than anybody would have expected.
 
 [02:02:18] Art Bell:  
-All right, once again back to Richard C. Hoagland in New Mexico, and Richard, I think you've made a pretty convincing case that the water is under those two areas. What I guess I want to know is, what does that really mean for us? Does that mean that a manned base on Mars is feasible?
+All right, once again back to Richard C. Hoagland in New Mexico, and Richard, I think you've made a pretty convincing case that the water is under those two areas. What I guess I want to know is, what does that really mean for us? Does that mean that a manned base on Mars is feasible? Is that-
 
 [02:02:34] Richard C. Hoagland:  
-Oh, trivial, trivial. Because if there's that much water, we're talking a lot of water, residual water.
+Oh, trivial, trivial. Because if there's-
+
+[02:02:36] Art Bell:  
+Trivial?
+
+[02:02:36] Richard C. Hoagland:  
+That much water,
+
+[02:02:37] Art Bell:  
+Yeah.
+
+[02:02:37] Richard C. Hoagland:  
+We're talking a lot of water,
+
+[02:02:38] Art Bell:  
+Yes.
+
+[02:02:38] Richard C. Hoagland:  
+Residual water.
 
 [02:02:39] Art Bell:  
 Right.
 
 [02:02:40] Richard C. Hoagland:  
-Then everything that Robert Zubrin and the others that want to go Mars Direct and the fast and cheap and not the NASA $400 to $500 billion mission, but their $30 billion maybe, yes, is totally, totally doable. That's the first fallout of this model. And let me tell you why this danger is so dark. I mean, the deeper we get into the model, pun intended, deeper tidal model.
+Then everything that Robert Zubrin and the others that want to go Mars Direct and the fast and cheap and not the NASA $400 to $500 billion mission, but their $30 billion maybe,
+
+[02:02:52] Art Bell:  
+Yes.
+
+[02:02:52] Richard C. Hoagland:  
+Is totally, totally doable. That's the first fallout of this model. And let me tell you why this danger is so dark. I mean, the deeper we get into the model, pun intended, deeper tidal model.
 
 [02:03:04] Art Bell:  
 Yes.

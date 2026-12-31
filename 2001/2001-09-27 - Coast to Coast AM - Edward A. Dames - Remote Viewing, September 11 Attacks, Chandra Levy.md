@@ -974,10 +974,16 @@ Well, most of the things you just named are thought, I think, by science to be t
 This is what I am calling the Killshot, Art. I am saying that there, what appears to be an event on the sun, whether it's a mega flare or something that collapses the Earth's magnetic field. I don't. I'm not a geophysicist, and even if I were, I don't know if there's any precedent, at least in the last in recorded history, for this kind of event in memory.
 
 [01:12:03] Art Bell:  
-All right, so you're placing this event now in the center of some sort of large ground war. Is that correct?
+All right, so you're placing this event now in the center of some sort of large ground war.
+
+[01:12:10] Edward A. Dames:  
+I am.
+
+[01:12:10] Art Bell:  
+Is that correct?
 
 [01:12:11] Edward A. Dames:  
-I am. I and I'll stick my neck out on this one and say it looks like this ground war that's about to come. Now this is going to be a long protracted one, and all of us know that. But there is a point where everybody's priority changes, and this is this event that I'm talking about a global event with global consequences.
+I am. Mm-hmm. I- and I'll stick my neck out on this one and say it looks like this ground war that's about to come. Now this is going to be a long protracted one, and all of us know that. But there is a point where everybody's priority changes, and this is this event that I'm talking about a global event with global consequences.
 
 [01:12:34] Art Bell:  
 Well, I certainly began to think about it as I viewed the current action on Sun. It brought all that to mind.
@@ -1103,7 +1109,7 @@ It is. I didn't say it was evil. I said well, it is. It is connected with what t
 Well, couldn't you loosely call that evil?
 
 [01:18:59] Edward A. Dames:  
-I'm not going to make. I'm up.
+I'm not going to make- I'm- I'm not gonna judge.
 
 [01:19:01] Art Bell:  
 I have really no problem doing it, although I don't really.

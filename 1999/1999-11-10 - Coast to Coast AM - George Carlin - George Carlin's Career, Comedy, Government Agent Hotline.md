@@ -2920,7 +2920,7 @@ So, I had a brief history with the NSA, and I was assigned to a detachment calle
 Griffith Force One?
 
 [02:54:59] Caller 14:  
-Yes. There's a there's two of these units, and there's northern, south, and I served in the northern northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
+Yes. There's two of these units, and there's north and south, and I served in the northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
 
 [02:55:35] Art Bell:  
 Well, I know

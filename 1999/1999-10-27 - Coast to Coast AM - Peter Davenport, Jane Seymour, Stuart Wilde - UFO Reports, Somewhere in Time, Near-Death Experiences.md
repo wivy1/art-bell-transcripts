@@ -419,10 +419,16 @@ I've done radio now for a decade, but that's like it's like falling off. You kno
 It's much harder and faster work than doing features. It's because you have to come up with the same quality and material in 18 days as opposed to two or three months. So I think when people come and watch us do it, they have no idea how hard and how fast everybody works on a television movie.
 
 [00:41:05] Art Bell (recording):  
-That's right. I interviewed Chris Carter last night, and he said he went and started one of his own series. And when he went in, he said, "You know, I'm paying you all much too much." And when he left, he said, "I'm not paying you anywhere nearly enough."
+That's right. I interviewed Chris Carter last night, and he said he went and starred in one of his own series. And when he went in, he said, "You know, I'm paying you all much too much." And when he left, he said, "I'm not paying you anywhere nearly enough."
 
 [00:41:20] Jane Seymour (recording):  
-Right. It's amazing, amazing how hard the work is. We just James and I also just finished a wonderful movie that I think you and I think everyone who loved Somewhere in Time will love, and it's called Enslavement, the true life story of Fanny Kemble. And we just had a test screening for it in its very rough form on Monday, and it scored extraordinarily high. So I think there's a chance that it will be put out now as a feature film.
+Right.
+
+[00:41:21] Art Bell (recording):  
+So-
+
+[00:41:21] Jane Seymour (recording):  
+It's amazing, amazing how hard the work is. We just James and I also just finished a wonderful movie that I think you and I think everyone who loved Somewhere in Time will love, and it's called Enslavement, the true life story of Fanny Kemble. And we just had a test screening for it in its very rough form on Monday, and it scored extraordinarily high. So I think there's a chance that it will be put out now as a feature film.
 
 [00:41:44] Art Bell (recording):  
 I'll look for it when-
@@ -1223,7 +1229,7 @@ Yes, yes,
 Way too obvious. That must mean that you know when I say something's coming, I'm not even sure what it is, but it must be getting closer with the number of sightings we're having. I mean I've never in my years seen anything like we're having right now.
 
 [01:45:43] Stuart Wilde:  
-No, I mean it's hundreds of thousands. I mean, it's probably millions per annum. And I was at a fire in Ireland. It was like late at night, and there was a group of seminar participants, and I was taking them on a journey through Ireland. And we were just we had this bonfire out at night, and we were kind of just meditating, and we were in trance, and then we were talking, and we were hanging out. And this UFO came over us, like very, very high up. I mean, many you know maybe 100,000 feet up or whatever. And he was doing all these sort of gyroscopic acrobatic moves in the sky, and he'd hovered over us for like 40 minutes.
+No, I mean it's hundreds of thousands. I mean, it's probably millions per annum. And I was at a fire in Ireland. It was like late at night, and there was a group of seminar participants, and I was taking them on a journey through Ireland. And we were just we had this bonfire out at night, and we were kind of just meditating, and we were in trance, and then we were talking, and we were hanging out. And this UFO came over us, like very, very high up. I mean, many you know maybe 100,000 feet up or whatever. And it was doing all these sort of gyroscopic acrobatic moves in the sky, and it hovered over us for like 40 minutes.
 
 [01:46:21] Art Bell:  
 Wow.
@@ -2063,7 +2069,13 @@ Well, I've got them right here on my computer, but.
 Oh, okay. Waiting to be then.
 
 [02:43:17] Caller 7 (Mike):  
-Yeah, right. So, what my question is on the pyramids, primarily this one. I would like a follow-up also on the spirits, if it's all right. My father was a mason and gave me what he thought were secrets of masonry, and that was that the pyramids represent a lot of biblical correctness. For instance, there's 144,000 stones in the pyramids, and that these 144,000 stones represent the 144,000 lives that we go through, and that each stone compares to our DNA, and that it, as each life is sealed, the ram, the memories of that life then become raw and become a part of you. Once you have completed your pyramid, then you ascend to the celestial kingdom. He further stated that each corner of the pyramid represents one of the four archangels: Jesus, Michael, Satan, and Lucifer. And on each side, each corner, of course, you have the two sides of everyone. You've got the Christ, the Antichrist, the Lucifer, the Anti-Lucifer.
+Yeah, right. So, what my question is on the pyramids, primarily this one. I would like a follow-up also on the spirits, if it's all right. My father was a mason and gave me what he thought were secrets of masonry, and that was that the pyramids represent a lot of biblical correctness. For instance, there's 144,000 stones in the pyramids, and that these 144,000 stones represent the 144,000 lives that we go through, and that each stone compares to our DNA, and that it, as each life is sealed, the RAM, the memories of that life then become ROM and become a part of you.
+
+[02:44:19] Art Bell:  
+Hmm.
+
+[02:44:20] Caller 7 (Mike):  
+Once you have completed your pyramid, then you ascend to the celestial kingdom. He further stated that each corner of the pyramid represents one of the four archangels: Jesus, Michael, Satan, and Lucifer. And on each side, each corner, of course, you have the two sides of everyone. You've got the Christ, the Antichrist, the Lucifer, the Anti-Lucifer.
 
 [02:44:54] Art Bell:  
 Without going too much further, Stuart, does this sound like Masonic secret stuff to you?

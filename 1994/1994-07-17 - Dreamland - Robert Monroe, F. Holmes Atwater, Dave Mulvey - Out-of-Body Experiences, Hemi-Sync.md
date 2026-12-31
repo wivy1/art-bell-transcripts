@@ -946,10 +946,22 @@ I read his book, both of his books, in fact. I read Journeys Out of the Body and
 Yeah. Mm-hmm.
 
 [01:16:10] Caller 4:  
-And you, in before you do this, you end up going to this garage, and after that, you wonder why you ended up there instead of visiting this one person. And later, you visit this area, and you find out that there were these power primaries near the garage.
+And you, in before you do this, you end up going to this garage, and after that, you wonder why you ended up there instead of visiting this one person. And later, you visit this area, and you find out that there were these power primaries
+
+[01:16:32] Robert Monroe:  
+Yes, yes.
+
+[01:16:32] Caller 4:  
+Near-
+
+[01:16:33] Robert Monroe:  
+Mm-hmm.
+
+[01:16:33] Caller 4:  
+Near the garage.
 
 [01:16:34] Robert Monroe:  
-Well, the thing is, go ahead.
+Well, the thing is that- go ahead.
 
 [01:16:36] Caller 4:  
 And suppose and you said they had a fairly high voltage.
@@ -1089,7 +1101,19 @@ This is Dave in Spokane, Art.
 Yes, hi, Dave.
 
 [01:21:47] Caller 7 (Dave):  
-Again, well, I said when we were talking with Mr. Hoagland that my expertise wasn't in that area; it was more in this area, and here we are. It's good to know that you're not alone. Yeah, it's good to know that I'm not a kook because I've been doing this. I'm 50, I've been doing this since I was about five. Yeah, and the entire gamut. I've probably got a million things I could say to you.
+Again, well, I said when we were talking with Mr. Hoagland that my expertise wasn't in that area; it was more in this area, and here we are. It's good to know that you're not alone. Yeah, it's good
+
+[01:22:00] Robert Monroe:  
+It helps, doesn't it?
+
+[01:22:01] Caller 7 (Dave):  
+To know that I'm not a kook because I've been doing this. I'm 50, I've been doing this since I was about five.
+
+[01:22:06] Robert Monroe:  
+Yeah.
+
+[01:22:06] Caller 7 (Dave):  
+And the entire gamut. I've probably got a million things I could say to you.
 
 [01:22:12] Robert Monroe:  
 Well, what I would like you to do if you've gone that far, or anyone else going that far, by all means, drop us a note. We would like to. We would indeed like to hear about it.
@@ -1098,7 +1122,13 @@ Well, what I would like you to do if you've gone that far, or anyone else going 
 Well, I certainly would,
 
 [01:22:22] Robert Monroe:  
-And we would certainly appreciate it. And write to our staff psychologist, Darlene Miller, and all you have to do is Route 1, Box 175, Faber, Virginia 22938. Route 1, Box 175, Faber. F-A-B as in boy-E-R, Virginia 22938. F-A-B-E-R.
+And we would certainly appreciate it. And write to our staff psychologist, Darlene Miller, and all you have to do is Route 1, Box 175, Faber, Virginia 22938. Route 1, Box 175, Faber. F-A-B as in boy-E-R, Virginia 22938.
+
+[01:22:56] Caller 7 (Dave):  
+F-A-B-E-R?
+
+[01:22:57] Robert Monroe:  
+Yeah.
 
 [01:22:57] Art Bell:  
 Faber. Faber. I would say Faber.
@@ -1108,6 +1138,9 @@ It's Faber, yeah, but they like in Virginia they call it Faber.
 
 [01:23:02] Caller 7 (Dave):  
 Okay, I have one question for you.
+
+[01:23:03] Robert Monroe:  
+Yeah.
 
 [01:23:03] Art Bell:  
 Very very quickly.

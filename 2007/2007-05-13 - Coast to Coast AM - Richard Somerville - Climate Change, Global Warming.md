@@ -196,16 +196,34 @@ Well, you know, think about it. The oil companies and the pharmaceutical compani
 Well, I know, but you can still criticize, and you can still make noises like that-that First Amendment thing, you know.
 
 [00:27:50] Caller 6:  
-Yeah, well, that's true. But it should be interesting to see that. You know, I've been doing a lot of research about pharmaceutical companies. It's funny-they actually have so much money. I used to actually, you know, Jay Leno. He used to deal with a business that I used to deal with. We used to refuel his jet and stuff, and I used to talk to him a lot. And he actually goes out. These pharmaceutical companies have so much money that they actually hire him for one night for $125,000 to sit in a basement and tell jokes while they ignore him. Now, I'll tell you, that's a lot of fun.
+Yeah, well, that's true. But it should be interesting to see that. You know, I've been doing a lot of research about pharmaceutical companies. It's funny-they actually have so much money. I used to actually, you know, Jay Leno. He used to deal with a business that I used to deal with. We used to refuel his jet and stuff, and I used to talk to him a lot. And he actually goes out. These pharmaceutical companies have so much money that they actually hire him for one night for $125,000 to sit in a basement and tell jokes while they ignore him. Now, I'll tell you, that's a lot of-
 
 [00:28:20] Art Bell:  
 Now that's sick.
 
 [00:28:22] Caller 6:  
-That's a lot of money. Yes, sir. They just get okay. Let's get Jay Leno and just have him tell some jokes and ignore him. But you know, it makes $125,000 a night just for that on the weekends when he's not doing his regular job.
+That's a lot of money.
+
+[00:28:24] Art Bell:  
+Yes, sir, it is.
+
+[00:28:24] Caller 6:  
+You know, they just- what? They just get- okay, let's get Jay Leno and just have him tell some jokes and ignore him. But you know, it makes $125,000 a night just for that on the weekends
+
+[00:28:31] Art Bell:  
+Yeah, yeah, yeah.
+
+[00:28:31] Caller 6:  
+When he's not doing his regular job.
 
 [00:28:33] Art Bell:  
-That's fantastic. But that's a lot of aspirin, brother.
+Uh-huh.
+
+[00:28:34] Caller 6:  
+That's fantastic. But he's-
+
+[00:28:35] Art Bell:  
+That's a lot of aspirin, brother.
 
 [00:28:37] Caller 6:  
 Yeah.
@@ -382,7 +400,7 @@ I put it on the radio.
 No, no, no.
 
 [00:34:36] Caller 10 (Brian):  
-This is month of my life.
+Had the busiest month of my life.
 
 [00:34:38] Art Bell:  
 Oh, okay.
@@ -952,10 +970,10 @@ Okay.
 Well, I'm a meteorologist too, and I'd like to say first of all that I'm a skeptic too, in the sense that all scientists are skeptical. You know, we are not depending on received wisdom. We want to see proof. We want to see data. So I encourage skepticism, and I somehow regret that the people who disagree with the mainstream have managed to capture this wonderful term skeptic. But with that aside, you're right. The convective and latent heat transport important part of the balance. But when you add a small amount of carbon dioxide to the existing climate system, what you do is you disrupt that balance, and what you're essentially doing-I'm talking one meteorologist to another now. So, Art, with your permission, I'll get a little bit technical.
 
 [02:15:11] Art Bell:  
-No.
+No, go ahead.
 
 [02:15:11] Richard Somerville:  
-Good. What you're additionally doing now is raising the effective altitude from which the Earth emits, because seen from space, more energy will be coming from the atmosphere, less directly from the surface, and at higher levels, it's colder because in the troposphere, the temperature decreases with height. So the world warms to make that balance come back into balance again. And right now, we're a little bit out of balance, and that warming is going on. So the latent and convective terms are not markedly increased on a global basis, not markedly changed by a small increment, but the ability of the Earth to trap infrared radiation is increased. So the theory, the models, and the measurements agree on that. You know we're seeing those changes when we look at the emitted radiation from space.
+What you're- what you're additionally doing now is raising the effective altitude from which the Earth emits, because seen from space, more energy will be coming from the atmosphere, less directly from the surface, and at higher levels, it's colder because in the troposphere, the temperature decreases with height. So the world warms to make that balance come back into balance again. And right now, we're a little bit out of balance, and that warming is going on. So the latent and convective terms are not markedly increased on a global basis, not markedly changed by a small increment, but the ability of the Earth to trap infrared radiation is increased. So the theory, the models, and the measurements agree on that. You know we're seeing those changes when we look at the emitted radiation from space.
 
 [02:15:56] Art Bell:  
 All right, Professor, hold tight right there, and Chuck, I'm going to hold you through the break if you're able to hold. Are you?

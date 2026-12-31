@@ -180,7 +180,7 @@ Well, it was on the north end of the house. See, we were on the south side.
 Right.
 
 [00:14:53] Brixon Price:  
-And it was moving from west to east, and it came through the trees, and there were trees blocking the view, you know, from the light, and the shadows were moving very intensely around everything. And then once it got over the big pine trees, it opened up and just lit everything up. And all of our little quaking aspens, the shadows were very intense, and you could watch them move. You know, if you take flashlight and beam it on anything, and move the flashlight, you know, the shadow.
+And it was moving from west to east, and it came through the trees, and there were trees blocking the view, you know, from the light, and the shadows were moving very intensely around everything. And then once it got over the big pine trees, it opened up and just lit everything up. And all of our little quaking aspens, the shadows were very intense, and you could watch them move. You know, if you take flashlight and beam it on anything, and move the flashlight, you know, the shadow moves around.
 
 [00:15:25] Art Bell:  
 Well, if the shadows were moving, then that would have given you a sense of how fast whatever it was above you was moving.
@@ -498,7 +498,7 @@ Ever see anything like that when you were flying?
 Never. I have seen objects. I've seen a lot of phenomenon in my 26 years of flying, and I've seen similar objects way from zillion miles away, high altitude, and very far distance.
 
 [00:29:46] Art Bell:  
-Oh, and of those objects that you saw during the years you flew, how many did you report officially?
+Owen, of those objects that you saw during the years you flew, how many did you report officially?
 
 [00:29:53] Owen Mitchell:  
 None. I didn't report any.
@@ -1548,7 +1548,13 @@ Yes.
 Which is something they've been doing since the 1960s, and a more recent technique-
 
 [01:43:17] Art Bell:  
-In other words, the number of neutrinos being observed now does not serve up satisfaction to currently a conventional wisdom in physics, correct?
+In other words, the number of neutrinos being observed now
+
+[01:43:21] Roy A. Tucker:  
+Mm-hmm.
+
+[01:43:21] Art Bell:  
+Does not serve up satisfaction to currently a conventional wisdom in physics, correct?
 
 [01:43:31] Roy A. Tucker:  
 Yeah, they were very puzzled because initially there were too few neutrinos being observed. These neutrinos are produced by these nuclear reactions at the center of the sun, and there was very speculation about, gee, perhaps the sun's in a quiescent period where it's not really producing much energy now, or something like that. And there's a lot of speculation now that perhaps there's a because of our imprecise knowledge of the neutrino, they used to be thought to be totally massless particles, and they recently find out that there is indeed, apparently, a very tiny rest mass. So our understanding of the neutrino is not perfect, and they're speculating that in the time that it takes these neutrinos to fly from sun and arrive at the Earth, they may be changing from one type of neutrino to the other, and we've just been looking at the wrong kind. And that seems to be look. There's a very close examination of that hypothesis right now.
@@ -2292,7 +2298,13 @@ Yeah.
 And this was, I think, it was actually lead, a big heavy hunk of lead, and there was a lot of concern that that was going to come down, you know, maybe hit something. Fortunately, the chances of something like that hitting in a populated area is fairly small. You can sort of figure, you know, what fraction of the Earth's surface is occupied by populated areas, and it's just, you know, just a few percent or so. More than likely, an uncontrolled reentry is going to occur in the ocean. That the ocean covers three-quarters of the Earth, just about.
 
 [02:29:54] Art Bell:  
-So the yonder with that. All right, here's a tough one for you, or maybe it's easy, Roy. It's my understanding right now that we spend about $3 million a year studying near-Earth asteroids. In other words, aside from the amateurs out there who might spot something, we don't spend- hell, 3 million is not much money.
+So the odds are with that. All right, here's a tough one for you, or maybe it's easy, Roy.
+
+[02:30:00] Roy A. Tucker:  
+Okay.
+
+[02:30:01] Art Bell:  
+It's my understanding right now that we spend about $3 million a year studying near-Earth asteroids. In other words, aside from the amateurs out there who might spot something, we don't spend- hell, 3 million is not much money.
 
 [02:30:19] Roy A. Tucker:  
 Yeah, I'm not sure what the current budget is. It's probably about on that order. And there's been a lot of discussion in Congress recently about giving NASA more bucks to dispense to try and learn more about near-Earth objects.

@@ -110,7 +110,7 @@ Thing really was. I call it accident because I do not believe until now that hap
 Yes.
 
 [00:09:41] Zahi Hawass:  
-And this is why the thing that we from this massacre, really, that the Egyptians, all of them, are against tourists completely. Now,
+And this is why the thing that we learned from this massacre, really, that the Egyptians, all of them, are against terrorists completely. Now,
 
 [00:09:54] Art Bell:  
 Again, I ask, how much has it hurt the tourist industry?
@@ -470,10 +470,10 @@ Yes.
 Therefore, they took one stone and they began to say that we found something. They should come to ask me. I met Larry Hunter. I said, Larry, I did not find anything. We are cleaning the five rooms.
 
 [00:33:07] Art Bell:  
-There were many bags full of stones that people took photographs of.
+There were many bags full of stones that people took photographs of. I have those photographs.
 
 [00:33:13] Zahi Hawass:  
-I have those photographs. What's wrong with that? The five rooms was full of stones. Then I cleaned them. Then we were able to undertook to draw the inscriptions inside the five rooms. And therefore, we had to clean them. If you clean them, you have to take the stones down. Then the workmen were transporting the stones out of the pyramid. But anyone wanted to try to, I mean, for the last months, many people entered. I give them permission. Let's go and look and see.
+Yes. What's wrong with that? The five rooms was full of stone. Then I cleaned them. Then we were able to undertook to draw the inscriptions inside the five rooms. And therefore, we had to clean them. If you clean them, you have to take the stones down. Then the workmen were transporting the stones out of the pyramid. But anyone wanted to try to, I mean, for the last months, many people entered. I give them permission. Let's go and look and see.
 
 [00:33:43] Art Bell:  
 I have, doctor, one of those stones that somebody gave me, and

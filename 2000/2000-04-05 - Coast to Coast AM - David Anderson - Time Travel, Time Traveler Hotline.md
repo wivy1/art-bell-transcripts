@@ -1952,7 +1952,13 @@ The ability to go back and view events that happened in the past or events that 
 Yeah, I can imagine that certainly would come before a physical transference.
 
 [01:49:53] David Anderson:  
-And a lot of people bring that up, Art, because that's their way of addressing the issue that you know if it's the issue of the butterfly's wing. What happens if you went back to the days of the dinosaur and you stepped on a butterfly? Well, that butterfly didn't flap its wings the next minute and create a breeze that created a storm and the whole history of the earth was destroyed. And by remote, by only having viewing capability, you could never interact, and therefore
+And a lot of people bring that up, Art, because that's their way of addressing the issue that you know if it's the issue of the butterfly's wing. What happens if you went back to the days of the dinosaur and you stepped on a butterfly? Well, that butterfly didn't flap its wings the next minute and create a breeze that created a storm and the whole history of the earth was-
+
+[01:50:11] Art Bell:  
+That's right, yes.
+
+[01:50:11] David Anderson:  
+Destroyed. And by remote, by only having viewing capability, you could never interact, and therefore
 
 [01:50:16] Art Bell:  
 That seems very radical to me. I would think that Occam's razor would suggest that such a small occurrence would not have such a large effect.

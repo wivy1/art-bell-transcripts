@@ -1201,11 +1201,9 @@ Is it not the case, James, that this group is virtually entirely made up of main
 Yes, it is. Many are, you know, from institutions, universities, and that, you know, working with industry and with the government. So, yeah, it is a very mainstream group.
 
 [02:25:36] Stephen Bassett:  
-Some of them have worked for NASA in the past.
+Some of them have worked for NASA in the past, correct?
 
 [02:25:38] James Erjavec:  
-Correct.
-
 That is correct.
 
 [02:25:39] Stephen Bassett:  
@@ -1413,11 +1411,11 @@ But are you all getting the invitations from some of the other bodies that are i
 [02:46:33] James Erjavec:  
 We're spurned. Don't mention this stuff. I mean, you know, AGU is is one thing to do some of this, but if you were to try to get things, I would imagine science, nature, yeah, we'd be spurned. We'd be spurned on that stuff.
 
-[02:46:48] Art Bell:  
-It's amazing.
+[02:46:48] Stephen Bassett:  
+It's amazing-
 
 [02:46:48] James Erjavec:  
-Very selective about what kinds of things that they want to see, and I find that to be not really science because science should be everything. And if you've got some credible evidence and some line of reasoning that goes behind it, then why can't it be peer reviewed and you know possibly accepted in a journal like that?
+They're very selective about what kinds of things that they want to see, and I find that to be not really science because science should be everything. And if you've got some credible evidence and some line of reasoning that goes behind it, then why can't it be peer reviewed and you know possibly accepted in a journal like that?
 
 [02:47:09] Stephen Bassett:  
 $64,000 question, and the American people, you know, need to remember that they're paying every single penny of every single dime spent by their space agency, and you know, not to mention huge numbers of government programs that are supporting space from the other military agencies. It's a vast sum of money, and when extraordinary things like this come along, these agencies look at you like you're nuts.
@@ -1483,10 +1481,10 @@ I would suspect the same.
 Okay. Now let me. Your question was, you know, why is all this continuing? And let me offer this, Steve. Let's say that you wanted to start a business, so you went down and made a business loan, and you borrowed a lot of money, and you start a business, and it started to build, and you borrowed more money, and then you borrowed some more money to try to keep it going, and then it really wasn't getting off the ground, so you borrowed some more money, and in the end, you never really turned a profit. It didn't really quite work like you wanted it to. Who in that scenario made money? The guy that loans you all that money, right?
 
 [02:55:17] Art Bell:  
-If you pay it back, it.
+If you pay it back.
 
 [02:55:19] Jim Marrs:  
-But you were because you begin paying on it right away, and you're paying on it as you go. Of course, if you go broke and you default, but let's say that you're an honorable person, you continue to pay your debts, and even though, and my point then is that the people we have to look beyond the scientists and beyond the administrators. We have to look to the people who really are controlling and running this country. And I think there's a very good reason that this country is now in what $8 trillion in debt, you know, because there are people who make money off of debt.
+It- but you were, because you begin paying on it right away, and you're paying on it as you go. Of course, if you go broke and you default, but let's say that you're an honorable person, you continue to pay your debts, and even though, and my point then is that the people we have to look beyond the scientists and beyond the administrators. We have to look to the people who really are controlling and running this country. And I think there's a very good reason that this country is now in what $8 trillion in debt, you know, because there are people who make money off of debt.
 
 [02:55:57] Art Bell:  
 Well, that's how the whole nation runs.
@@ -1533,14 +1531,20 @@ Right? And there has certainly been a spate of I don't know what you want to cal
 [03:02:10] Art Bell:  
 Hoaxes, you call it hoaxes.
 
-[03:02:10] Jim Marrs:  
-Just hoaxes and garbage and stuff. I will throw one interesting thing in here, though, having to do with the MJ-12 papers that you all talked about earlier, but particularly with Joe Firmage, and I was one of these, by the way, who more than a year ago I've been in touch with Doctor Wood and Ryan Wood now for several years.
+[03:02:11] Jim Marrs:  
+Yeah, just hoaxes and garbage and stuff. I will throw one interesting thing in here, though, having to do with the MJ-12 papers that you all talked about earlier, but particularly with Joe Firmage, and I was one of these, by the way, who more than a year ago I've been in touch with Doctor Wood and Ryan Wood now for several years.
 
 [03:02:30] Art Bell:  
-So you also signed the
+So you also signed the non-
 
 [03:02:31] Jim Marrs:  
-Oh yeah I signed a non disclosure and the thing is I did that consciously and I did that in an honest manner because they are still have been trying to get these things number one verified and then number two out to the public and I didn't want to do anything that would interfere with that process.
+Oh yeah, I signed a-
+
+[03:02:32] Art Bell:  
+Oh, okay.
+
+[03:02:33] Jim Marrs:  
+I signed a nondisclosure, and the thing is I did that consciously and I did that in an honest manner because they are still have been trying to get these things number one verified and then number two out to the public and I didn't want to do anything that would interfere with that process.
 
 But one of the documents that they have offered up and that I'm not positive this because I haven't seen all this on the website, but I know it's in the accumulated papers that they put out is signed by John F. Kennedy and it's dated November 12, 1963. Well, of course that's getting into my bailiwick a little bit, so I took a particular interest in that. It's crossed out up at the top in kind of a little T-shaped thing, which to me looks exactly like the letterhead that says the White House, Washington, that is on so many other documents.
 

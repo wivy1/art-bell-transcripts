@@ -103,10 +103,16 @@ Well, there's a very interesting parallel with what happened immediately after J
 Yeah.
 
 [00:13:21] Richard C. Hoagland:  
-It just reappeared in the UPI archives a few days ago as a bona fide story of Kennedy in complete control of the aircraft seconds before it plunged out of the sky, raising interesting questions in that area. So it's not unprecedented that the wire services will kind of mislay provocative stories for a while until somebody figures out what the spin should be.
+It just reappeared in the UPI archives a few days ago as a bona fide story of Kennedy in complete control of the aircraft seconds before it plunged out of the sky, raising interesting questions in that area. So it's not unprecedented that the wire services will kind of mislay provocative stories for a while until somebody figures out what the
+
+[00:13:46] Art Bell:  
+Yeah.
+
+[00:13:46] Richard C. Hoagland:  
+Spin should be.
 
 [00:13:47] Art Bell:  
-Well, so maybe this is -
+Well, so maybe this is mislaid - been mislaid.
 
 [00:13:48] Richard C. Hoagland:  
 As we go through the morning hours. You're going to see that the spin on this is very serious, very interesting.
@@ -190,10 +196,10 @@ Well, now I think Vince Foster was found in the park, wasn't he?
 Yeah, but it's a roadside rest. It's one of those turnoffs off that highway as you go down.
 
 [00:17:11] Art Bell:  
-Well, you know, I'm not sure we can connect all this.
+Well, you know, I'm not sure we can connect all this. Now, the Hubble scientist -
 
 [00:17:13] Richard C. Hoagland:  
-No, no, I'm just saying what caught my attention in terms of a pattern. Then a few years later, a couple three years ago, when Pathfinder was about to land on Mars, one of the new computer programmers at the NASA Ames Research Center in California
+No, no, I'm just saying this is what caught my attention in terms of a pattern. Then a few years later, a couple three years ago, when Pathfinder was about to land on Mars, one of the new computer programmers at the NASA Ames Research Center in California
 
 [00:17:30] Art Bell:  
 Yeah.
@@ -871,10 +877,16 @@ Well, it's not far out. It's just untested. It's a pretty neat idea, actually. I
 To be Doppler shift
 
 [00:58:54] Richard C. Hoagland:  
-To be a Doppler shift from an object approaching that's decelerating. Alrighty.
+To be a Doppler shift from an object approaching that's decelerating.
 
-[00:58:59] Art Bell:  
-So if the interpretation that he's giving to it is accurate, then the Doppler shift would indicate deceleration of the sort that I just described.
+[00:58:58] Art Bell:  
+Alrighty. So if the interpretation that he's giving to it is accurate,
+
+[00:59:05] Richard C. Hoagland:  
+Accurate.
+
+[00:59:05] Art Bell:  
+Then the Doppler shift would indicate deceleration of the sort that I just described.
 
 [00:59:11] Richard C. Hoagland:  
 Right. Now, let me start with decelerations. The difference between natural objects and artificial objects is artificial objects can decelerate and accelerate and natural objects don't. They are in orbits. They are in Newtonian trajectory orbits. That's how we can do these orbits.
@@ -1723,7 +1735,7 @@ Really, really, I know it's really strange. Matt?
 Yep.
 
 [01:38:07] Art Bell:  
-Matt. Go ahead and add whatever else you want to add now.
+Matt. Go ahead and add whatever else you want to add now. Please.
 
 [01:38:10] Matt:  
 Well, I think it all adds up to his hysteria, but I think he has some really interesting points regarding the Cassini, and I don't I honestly don't know how they all relate. But
@@ -2584,9 +2596,33 @@ Yeah,
 I mean, it doesn't jive what we've got from the newspapers, what the sheriff said, and what he just said to us, it just doesn't all work.
 
 [02:20:17] Caller 1:  
-No, no, definitely not. I mean, I couldn't imagine what's gone on in states in the last you know few months that any sheriff in their right mind, who had someone detained who seemed that distraught or that confused if that's what they thought that they would let them walk
+No, no, definitely not. I mean, I couldn't imagine what's gone on in states in the last you know few months that any sheriff in their right mind, who had someone detained who seemed that distraught
 
-[02:20:35] Richard C. Hoagland:  
+[02:20:32] Art Bell:  
+Yep.
+
+[02:20:32] Caller 1:  
+Or that confused
+
+[02:20:33] Art Bell:  
+Yeah.
+
+[02:20:33] Caller 1:  
+If that's what they thought,
+
+[02:20:34] Art Bell:  
+Yeah.
+
+[02:20:34] Caller 1:  
+That they would let them walk.
+
+[02:20:35] Art Bell:  
+Yeah.
+
+[02:20:36] Richard C. Hoagland:  
+With the guns.
+
+[02:20:36] Caller 1:  
 With the guns.
 
 [02:20:37] Art Bell:  

@@ -408,7 +408,19 @@ I mean, there's what they would do is oftentimes during the Cold War intercept S
 All right. So who was actually scrambled? Who got where?
 
 [01:14:20] Ben Chertoff:  
-Well, what they did was North Am- I'm sorry. Northeast Air Defense Sector NORAD is divided into smaller segments, but Northeast Air Defense Sector, which is up in, I believe it's up in New York, upstate New York. New York. I'm sorry. Boston Air Traffic Control, Boston Center, called NEADS and said, "We've got a problem. You guys should scramble flights." So they scrambled. But the problem is standard operating procedure for NORAD, and this is still the case today. When you scramble a jet, the pilots are told to take off, and they're not given a location. They're told to get to the air, vector it out to a holding pattern, usually offshore, to keep them outside of the domestic traffic patterns because you remember that civilian airspace is extremely crowded, and of course, air traffic control has sovereignty over. I mean, civilian air traffic control has sovereignty over all of the civilian airspace, so they would be vectored usually offshore to kind of hang there and then told where to go. Now, at that point, they had had advance warning on one plane, and that was the plane that I believe it was the plane that hit the North Tower. They New York Air Traffic Control finally spotted United Airlines Flight 175, which is the plane that hit the South Tower. By this point, no, I'm sorry, I mixed that up slightly. No, they were informed that Flight 11 was hijacked, and then there was. I mean, you have to understand that as a civilian air traffic controller, having never had a situation like this before, it was very confusing, and there was.
+Well, what they did was North Am- I'm sorry. Northeast Air Defense Sector NORAD is divided into smaller segments, but Northeast Air Defense Sector, which is up in, I believe it's up in New York, upstate New York. New York. I'm sorry. Boston Air Traffic Control, Boston Center, called NEADS and said, "We've got a problem. You guys should scramble flights." So they scrambled. But the problem is standard operating procedure for NORAD, and this is still the case today. When you scramble a jet, the pilots are told to take off, and they're not given a location. They're told to get to the air.
+
+[01:15:00] Art Bell:  
+Right.
+
+[01:15:00] Ben Chertoff:  
+They're vectored out to a holding pattern, usually offshore,
+
+[01:15:03] Art Bell:  
+Right.
+
+[01:15:03] Ben Chertoff:  
+To keep them outside of the domestic traffic patterns because you remember that civilian airspace is extremely crowded, and of course, air traffic control has sovereignty over. I mean, civilian air traffic control has sovereignty over all of the civilian airspace, so they would be vectored usually offshore to kind of hang there and then told where to go. Now, at that point, they had had advance warning on one plane, and that was the plane that I believe it was the plane that hit the North Tower. They New York Air Traffic Control finally spotted United Airlines Flight 175, which is the plane that hit the South Tower. By this point, no, I'm sorry, I mixed that up slightly. No, they were informed that Flight 11 was hijacked, and then there was. I mean, you have to understand that as a civilian air traffic controller, having never had a situation like this before, it was very confusing, and there was.
 
 [01:16:05] Art Bell:  
 Sure was. I heard there was a great deal of confusion.

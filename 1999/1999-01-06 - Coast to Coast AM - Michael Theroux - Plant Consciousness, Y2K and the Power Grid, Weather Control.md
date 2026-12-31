@@ -653,13 +653,13 @@ Yeah, great to have you. Probably should have had you a long time ago. What actu
 Okay. Well, Robert Stephens had contacted me some time ago, I believe it was in late November, and he started talking about all the things that everybody knows that you know he's been talking about, and some of them sounded quite interesting. And at one point, I said, "You know, how come you don't have a website?" And he said he didn't have the time. And I said I'd be willing to put up a website for him.
 
 [00:44:18] Art Bell:  
-You are a webmaster, then.
+Mm-hmm. You are a webmaster, then.
 
 [00:44:21] Michael Theroux:  
 Yes, I am.
 
 [00:44:23] Art Bell:  
-Well, I'm Millennium Master. Glad.
+Okay. Well, I'm Millennium Master. Glad.
 
 [00:44:26] Michael Theroux:  
 Well, I put up the website for him, and you know, we put up a number of things on that website that he wanted me to put up there. There's several things that I didn't put up there because I didn't feel they were appropriate, but in any case, after his show with you, I believe that was December 30th. Many people started to wonder, well, what's up with this guy?
@@ -728,7 +728,13 @@ I really don't know. Occasionally, one of the you know big TV channels runs the 
 Huh. All right. How much do you know? First of all, is it in- prop- Is it not proper to talk about consciousness when you're referring to plants? I mean, that seems kind of a stretch. Consciousness, my God, that implies to me awareness of self. Yes?
 
 [00:51:35] Michael Theroux:  
-Well, yeah, you know, plants are very interesting in that respect. When you use the term consciousness, you know, there's a lot more involved than just simple reactions on a chart recorder. When you hook, you know, for instance, when you go through the experiment and you hook the plant up to the electronics and look at what's happening with the plant on the chart recorder, there's a lot of electrical explanations for that. But when you give the plant a certain stimulus or you give a plant some kind of emotion or something like that and see the reactions that it has at certain times, I mean, what else can you say is going on with that plant? I mean, we did about a four-year study with basically what we were doing was recreating Cleve Backster's original experiments from the '60s, and you know what he did was he was a polygraph specialist and he had you know at one point decided well what if I hook a plant up to my polygraph and see what happens and then he went on from there. Well, we recreated a lot of those experiments to see you know if there was anything to it and
+Well, yeah, you know, plants are very interesting in that respect. When you use the term consciousness, you know, there's a lot more involved than just simple reactions on a chart recorder. When you hook, you know, for instance, when you go through the experiment and you hook the plant up to the electronics and look at what's happening with the plant on the chart recorder, there's a lot of electrical explanations for that. But when you give the plant a certain stimulus or you give a plant some kind of emotion or something like that and see the reactions that it has at certain times, I mean, what else can you say is going on with that plant? I mean, we did about a four-year study with basically what we were doing was recreating Cleve Backster's original experiments from the '60s, and you know what he did was he was a polygraph specialist and he had you know at one point decided well what if I hook a plant up to my polygraph and see what happens?
+
+[00:52:40] Art Bell:  
+Sure.
+
+[00:52:40] Michael Theroux:  
+And then he went on from there. Well, we recreated a lot of those experiments to see you know if there was anything to it and
 
 [00:52:46] Art Bell:  
 And you found what?
@@ -1235,7 +1241,13 @@ Right?
 And you compare that with the Stevenson box data or the weather collecting data surface temperature data, you see a very different picture. And that picture is the satellite data is showing not a heating trend at all. And of course, the surface temperature data is.
 
 [01:30:20] Art Bell:  
-All right. Well then, let me throw you a little bit of a curve. I have a good friend in Australia, Stan Deyo. I bet you've heard him.
+All right. Well then, let me throw you a little bit of a curve.
+
+[01:30:23] Michael Theroux:  
+Okay.
+
+[01:30:23] Art Bell:  
+I have a good friend in Australia, Stan Deyo. I bet you've heard him.
 
 [01:30:27] Michael Theroux:  
 Oh, certainly.

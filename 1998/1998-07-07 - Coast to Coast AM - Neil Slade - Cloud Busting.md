@@ -2264,7 +2264,7 @@ Now, according to the plan ahead of time, she was supposed to be lying down in b
 So not just remote viewing, but remote healing.
 
 [02:29:03] Neil Slade:  
-The remote viewing almost was. There was a side thing that happened as a. She didn't go there to remote view. It wasn't for entertainment or just for the help.
+The remote viewing almost was. There was a side thing that happened as a. She didn't go there to remote view. It wasn't for entertainment or just for the hell of it.
 
 [02:29:11] Art Bell:  
 No, I understand.
@@ -2891,7 +2891,19 @@ So we have to just to function on a daily basis, we have to filter out this info
 Oh yes.
 
 [02:59:40] Neil Slade:  
-You start to perceive non physical entities. You pers you have telepathies that happen. You suddenly have amazing realizations. You see God in the coffee cup that you're drinking out of. And so you get when you take these kinds of tryptamine-type drugs it allows more energy to the frontal lobes. We see cat what's called cascading. You can take PET scans and you can see it's like waves of energy going into the frontal lobes, and so that's what's happening when you take these drugs. But you have to be careful. Here's the problem with the hallucinogens. It's sort of like soaking up the fire in the brain. It's like turning your radio on full blast. Okay, if you can keep your amygdala clips forward, all that energy will go to your frontal lobes, and you'll be at one with the universe and you'll have a good trip. However, sometimes the experience is so intense or it's so new to someone they don't know how to deal with it, and it becomes frightening. And you click that extra energy back into your reptile brain, and then you have a bummer trip.
+You start to perceive non physical entities. You pers you have telepathies that happen. You suddenly have amazing realizations. You see God in the coffee cup that you're drinking out of. And so you get when you take these kinds of tryptamine-type drugs it allows more energy to the frontal lobes. We see cat what's called cascading. You can take PET scans and you can see it's like waves of energy going into the frontal lobes, and so that's what's happening when you-
+
+[03:00:17] Art Bell:  
+I see.
+
+[03:00:17] Neil Slade:  
+When you take these drugs. But you have to be careful. Here's the problem with the hallucinogens. It's sort of like stoking up the fire in the brain.
+
+[03:00:26] Art Bell:  
+Mm-hmm.
+
+[03:00:26] Neil Slade:  
+It's like turning your radio on full blast. Okay, if you can keep your amygdala clicked forward, all that energy will go to your frontal lobes, and you'll be at one with the universe and you'll have a good trip. However, sometimes the experience is so intense or it's so new to someone they don't know how to deal with it, and it becomes frightening. And you click that extra energy back into your reptile brain, and then you have a bummer trip.
 
 [03:00:55] Art Bell:  
 Yep.
@@ -2945,10 +2957,10 @@ And for about six months after that, all sorts of out-of-body experiences.
 Mm-hmm.
 
 [03:01:57] Caller 21 (Elizabeth):  
-I could look out the window. This on this particular one happened once. I looked out the window and like a blacked out. I saw people, and I could actually hear what they were saying. But it wasn't like it was like through my mind. And I jumped out of my body when I was sleeping to turn off my radio. Lots of things happened. Could my switches have got like stuck open for a while? All right.
+I could look out the window. This on this particular one happened once. I looked out the window and like a block down I saw people, and I could actually hear what they were saying. But it wasn't like it was like through my mind. And I jumped out of my body when I was sleeping to turn off my radio. Lots of things happened. Could my switches have got like stuck open for a while?
 
 [03:02:12] Art Bell:  
-Oh, that's a beautiful question, and I'll back it up by adding: people who have had near-death experiences have also, for periods of time after them, acquired very serious psychic powers. When there's physical trauma, Neil, are these people suddenly is something occurring in their brains that's throwing the switch?
+All right. Oh, that's a beautiful question, and I'll back it up by adding: people who have had near-death experiences have also, for periods of time after them, acquired very serious psychic powers. When there's physical trauma, Neil, are these people suddenly is something occurring in their brains that's throwing the switch?
 
 [03:02:35] Neil Slade:  
 It sounds like that. No, I'm not a neurosurgeon, and I can't be any more specific than I've been. But when we're talking, you know, the way that we looked at all these paranormal activities at the Brain Lab, and the way I've come to look at them is, we're not talking about philosophy; we're talking about actual electrochemical pathways, and these are physical things.

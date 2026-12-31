@@ -2291,7 +2291,13 @@ My God.
 You know, how do you explain that? I mean,
 
 [02:21:27] Malachi Martin:  
-Well, you don't. There's a thing called evil. There's a thing called evil in this world, and evil runs rampant in certain families, and the suffering and the pain and the horrible experiences trust on the weak and the helpless. It has only served always to drive me into the arms of my Lord, Jesus, and God. I know it exists, and I want to escape it, and I hope never to indulge in it or fall into it. And I hope to cure people practicing it, but that it's there is a fact of life. That's the world. There is a long story behind that, a long, long cosmic story, which you know probably as well as I could explain it. But it's the existence of evil.
+Well, you don't. There's a thing called evil.
+
+[02:21:30] Caller 11 (Keith):  
+Mm-hmm.
+
+[02:21:31] Malachi Martin:  
+There's a thing called evil in this world, and evil runs rampant in certain families, and the suffering and the pain and the horrible experiences thrust on the weak and the helpless. It has only served always to drive me into the arms of my Lord, Jesus, and God. I know it exists, and I want to escape it, and I hope never to indulge in it or fall into it. And I hope to cure people practicing it, but that it's there is a fact of life. That's the world. There is a long story behind that, a long, long cosmic story, which you know probably as well as I could explain it. But it's the existence of evil.
 
 [02:22:23] Caller 11 (Keith):  
 Well, I know, but I mean, you know, it's just somehow you say, Who's looking out for these children? I mean, they can't help themselves. They didn't seem to deserve that.

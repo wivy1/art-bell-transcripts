@@ -698,14 +698,20 @@ All right, let's do it. On the wild card line, you're on the air with Michael Li
 Hello, Linda. This is Fritz from Phoenix.
 
 [01:07:08] Art Bell:  
-Fritz from Phoenix.
+Fritz from Phoenix. And -
 
 [01:07:09] Caller 1 (Fritz):  
 Gentlemen, the questions come up constantly. Why are they here? What? Why? What's the reason why there are so many sightings over the 46, 47 years? Obviously, it's the cosmic connection.
 
 Now, Michael, you have nothing to lose. You have no credentials to use. You have a good reputation. But I must say this: if you - the UFO community actually has no leadership. There's no guidance, no coordination, no clearinghouse. In short, it's staggering around like the four blind men and the elephant.
 
-Now the E.T.s over the last 40 years have used various kinds of conditioning processes, but mankind keeps refusing their calling cards. All right, media is to blame.
+Now the E.T.s over the last 40 years have used various kinds of conditioning processes, but mankind keeps refusing their calling cards.
+
+[01:07:48] Art Bell:  
+All right.
+
+[01:07:48] Caller 1 (Fritz):  
+Media is to blame.
 
 [01:07:49] Art Bell:  
 Fritz, I want you to listen carefully on the air because this, and I promise, this is not a setup.
@@ -769,8 +775,14 @@ Mr. Lindemann, I have a question for you. Could you briefly tell me what is, sin
 
 And also, would either one of you be interested in receiving photos from the newspapers, not only the Oregonian, but there's several community newspapers of Forest Grove in of the of the field, the circles.
 
-[01:11:08] Michael Lindemann:  
-Oh, yes, absolutely. I would very much - I would like to receive anything you've got on the crop circle activity up there. I would be very grateful. Did you get my, my -
+[01:11:08] Art Bell:  
+Oh, yes, absolutely.
+
+[01:11:09] Caller 2 (Bill):  
+Okay.
+
+[01:11:10] Michael Lindemann:  
+I would very much - I would like to receive anything you've got on the crop circle activity up there. I would be very grateful. Did you get my, my -
 
 [01:11:16] Caller 2 (Bill):  
 Yeah, can I put that in with when I send for the Declaration?
@@ -800,7 +812,7 @@ Michael, we're at the bottom of the hour, so what I would like you to do is just
 I certainly will.
 
 [01:11:52] Art Bell:  
-By the way, my address is Art Bell, Post Office Box 4755. Post Office Box 4755, Pahrump, P-A-H-R-U-M-P, Pahrump, Nevada. ZIP code 89041-4755.
+By the way, my address is Art Bell, Post Office Box 4755. Post Office Box 4755, Pahrump, P-A-H-R-U-M-P, Pahrump, Nevada. Don't laugh. ZIP code 89041-4755.
 
 You're listening to Dreamland on the CBC Radio Network. For Central Illinois, this is Talk Radio 102 FM.
 
@@ -822,7 +834,7 @@ All right, are you ready for more?
 Yes, I am. I want to make a quick comment before you pick up the phone there. The gentleman who called about red mercury. One of my friends is standing by here, listening to the program, and said, "Don't you remember about the red mercury business that was basically has to do with the possible proliferation of illicit nuclear materials out of the former Soviet Union or the satellite Soviet states?"
 
 [01:14:05] Art Bell:  
-All,
+Oh.
 
 [01:14:06] Michael Lindemann:  
 And I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the real details of the red mercury problem.
@@ -880,7 +892,13 @@ All right, on the first-time caller line, you're on the air with Michael Lindema
 Hello.
 
 [01:19:49] Art Bell:  
-Hi, yes, ma'am. You're on the air. Turn your radio off and tell us where you're calling from. Turn your radio off.
+Hi, yes, ma'am. You're on the air. Turn your radio off and tell us where you're calling from.
+
+[01:19:54] Caller 3:  
+Um.
+
+[01:19:56] Art Bell:  
+Turn your radio off.
 
 [01:19:57] Caller 3:  
 Hawthorne, Nevada.
@@ -1376,7 +1394,13 @@ Right. What is it?
 Well -
 
 [01:49:43] Michael Lindemann:  
-I mean, that's a rhetorical question. The question is not - well, they know it's there, but now the question is, what is it?
+I mean, that's a rhetorical question. The question is not -
+
+[01:49:45] Caller 11 (Mike):  
+Well -
+
+[01:49:45] Michael Lindemann:  
+They know it's there, but now the question is, what is it?
 
 [01:49:47] Caller 11 (Mike):  
 Yeah. The biggest piece of evidence is the dermal ridges.
@@ -1754,7 +1778,7 @@ Well, goodness gracious, I finally got on.
 Yes, where are you?
 
 [02:11:08] Caller 21:  
-That push pre-dial.
+That push redial.
 
 [02:11:09] Art Bell:  
 Where are you, sir?

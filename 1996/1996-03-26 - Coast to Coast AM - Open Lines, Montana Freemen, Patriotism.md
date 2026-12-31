@@ -363,7 +363,7 @@ Well, they will not. They will not allow any service to them. In other words, la
 Well, that's as I say, I'm not anywhere near as extreme as they are. I think they should handle those things by voting and in courts of law, etc.
 
 [00:33:55] Art Bell:  
-All right, thank you very much for the call. And and they are in effect declaring Justus, Montana, J U S T U S, I believe they spell it, to be a sovereign place. To be a sovereign place. And so I thought we should discuss the real details of this case, and whether you two feel they are too extreme. How you would deal with them if you were in charge of having to deal with them, what you would do, what should be done, and how we avoid a catastrophic collision here. Anything could happen here. They could peacefully give up, find it out in court, on the one side, or there could be other militias that will head in to help them out, ostensibly, make stand, make a stand against the federal government. Or there could be another Waco. As we discussed, the Branch Davidians and what they believed in, and why they took their stand and what they did, so we can now discuss the Freemen and what they stand for, and whether we support what they're doing or whether they are over the edge. Now, west of the Rockies, you're on the air. Hello.
+All right, thank you very much for the call. And and they are in effect declaring Justus, Montana, J U S T U S, I believe they spell it, to be a sovereign place. To be a sovereign place. And so I thought we should discuss the real details of this case, and whether you two feel they are too extreme. How you would deal with them if you were in charge of having to deal with them, what you would do, what should be done, and how we avoid a catastrophic collision here. Anything could happen here. They could peacefully give up, fight it out in court, on the one side, or there could be other militias that will head in to help them out, ostensibly, make stand, make a stand against the federal government. Or there could be another Waco. As we discussed, the Branch Davidians and what they believed in, and why they took their stand and what they did, so we can now discuss the Freemen and what they stand for, and whether we support what they're doing or whether they are over the edge. Now, west of the Rockies, you're on the air. Hello.
 
 [00:35:50] Caller 5 (Ed):  
 Hey, Art. Hi. This is Ed out of Phoenix.
@@ -2546,7 +2546,13 @@ No, no, that isn't the way it works. I'm doing a. I'm not saying this is the way
 I know you are.
 
 [02:21:18] Caller 24 (Bob):  
-And no, it's not. I cut off. Whatever. I'm not trying to zing you. I'm trying to educate the public here because Art has brought out something really that that hurts him too. Here's the key.
+And no, it's not to hurt you or whatever.
+
+[02:21:20] Caller 25 (Jim):  
+I stepped off.
+
+[02:21:22] Caller 24 (Bob):  
+I'm not trying to zing you. I'm trying to educate the public here because Art has brought out something really that that hurts him too. Here's the key.
 
 [02:21:29] Caller 25 (Jim):  
 Who's going to pay for Iraq, man?

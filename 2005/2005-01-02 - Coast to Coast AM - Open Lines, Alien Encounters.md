@@ -2753,10 +2753,10 @@ Might be caused by chemtrails, which are spraying aluminum and barium on farmlan
 Well, a lot of things might be, but why do you think that might be?
 
 [02:28:38] Caller 24 (Olin):  
-Well, you interviewed William Thomas in Canada.
+Well, you interviewed William Thomas in Canada on-
 
 [02:28:41] Art Bell:  
-Well, yeah, we know that contrails exist, and we to some degree we know the makeup of them. But I mean, why do you connect it to mad cow disease necessarily?
+Well, yeah, we know that chemtrails exist, and we to some degree we know the makeup of them. But I mean, why do you connect it to mad cow disease necessarily?
 
 [02:28:48] Caller 24 (Olin):  
 One week before you interviewed William Thomas in Canada, George Noory interviewed Mark Purdey in Great Britain, and that was on September 7, 2004. And Purdey said mad cow disease is caused by barium and aluminum poisoning.

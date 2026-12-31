@@ -176,7 +176,25 @@ It is. And-
 Well, yeah, I know, but how do you know this isn't the? I know I looked there, and yet the second time I went back, it was there. You're thinking you manifested it back in that place, right?
 
 [00:33:46] Caller 3:  
-Yeah. Well, see, I step on the places on the floor, or I manage to look there, and you know the people who put it there. It's not me. They swear they did it, and it's like I don't know if you've seen the movie Dark City, but well, okay, I'm not spoiling the movie for you because I tell you three sentences in. It's called tuning. You kind of manipulate matter the way you would like it to be, and I have even had items that have changed, and nobody notices it but me. And I've seen. I haven't seen the Philadelphia experiment, but I'm familiar with it, and I believe time travel is possible, but I don't know if my mind is going beyond linear time, and I'm putting them where they are, or I'm controlling people's minds from the future or from the past. But they're rather large items, like you know chairs, you know pieces of furniture that maybe stowed away, that sort of thing.
+Yeah. Well, see, I step on the places on the floor, or I manage to look there, and you know the people who put it there. It's not me. They swear they did it, and it's like I don't know if you've seen the movie Dark City.
+
+[00:34:04] Art Bell:  
+Mm-mm.
+
+[00:34:04] Caller 3:  
+But well, okay, I'm not spoiling the movie for you because they tell you three seconds in. It's called tuning. You kind of manipulate matter the way you would like it to be.
+
+[00:34:16] Art Bell:  
+Hmm.
+
+[00:34:16] Caller 3:  
+And I have even had items that have changed, and nobody notices it but me. And I've seen. I haven't seen the Philadelphia experiment, but I'm familiar with it.
+
+[00:34:30] Art Bell:  
+Mm-hmm.
+
+[00:34:30] Caller 3:  
+And I believe time travel is possible, but I don't know if my mind is going beyond linear time, and I'm putting them where they are, or I'm controlling people's minds from the future or from the past. But they're rather large items, like you know chairs, you know pieces of furniture that maybe stowed away, that sort of thing.
 
 [00:34:56] Art Bell:  
 Well, it sounds like you're chewing over your own problem pretty well. I'm not sure exactly what to tell you. That's quite a talent, though.
@@ -523,7 +541,13 @@ And you wanted to go through an anti-aging program, he would take some blood and
 Yeah.
 
 [00:57:32] Ronald Klatz:  
-And he's going to take your blood. He's going to look for levels of oxidative products within your blood or antioxidant free radical moieties that occur when your body burns oxygen for energy. He's going to look at the DNA within your cells and see if they're unraveling prematurely because some people's DNA is not quite as hearty as other people's.
+And he's going to take your blood. He's going to look for levels of oxidative products within your blood or antioxidant free radical moieties that occur when your body burns oxygen for energy.
+
+[00:57:44] Art Bell:  
+Hmm.
+
+[00:57:45] Ronald Klatz:  
+He's going to look at the DNA within your cells and see if they're unraveling prematurely because some people's DNA is not quite as hearty as other people's.
 
 [00:57:53] Art Bell:  
 You mean people's DNA unravels?
@@ -532,7 +556,13 @@ You mean people's DNA unravels?
 Yeah, DNA starts to fall apart as you get older, which is not a good thing because that sets you up for what you and I think of as aging.
 
 [00:58:03] Art Bell:  
-Well, okay, okay. And this whole process is-is this whole process kicked off by these telomeres that I hear about?
+Well, okay.
+
+[00:58:04] Ronald Klatz:  
+Okay.
+
+[00:58:05] Art Bell:  
+And this whole process is-is this whole process kicked off by these telomeres that I hear about?
 
 [00:58:10] Ronald Klatz:  
 Well, telomeres are one part of the equation.
@@ -1633,13 +1663,25 @@ Yes.
 Obviously, you know, you can't have a continuing, you know, present rate of population, anything even close to it, if people are virtually immortal or even lived hundreds of years. It would change. It would have to change everything, right?
 
 [01:57:43] Ronald Klatz:  
-Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last 50 years, 100 years at the most. We are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
+Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last 50 years, 100 years at the most. We are evolving, and in the Western world, our population rate is actually zero popula- is actually negative population growth.
+
+[01:58:23] Art Bell:  
+Hmm.
+
+[01:58:24] Ronald Klatz:  
+The only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7.
 
 [01:58:46] Art Bell:  
-Immigration is the way things are going with immigration. We might as well set up a DMV in Tijuana. The way it's going.
+So immigration is the way things are going with immigration. We might as well set up a DMV in Tijuana. The way it's going.
 
 [01:58:51] Ronald Klatz:  
-Well, you're right, but that's another issue. But the point is, is that living longer doesn't necessarily lead to overpopulation because when people live long, prodigious lifespans, they have less children because in the Western world, the more children you have, the lower your socioeconomic status and the less available monies you have to spend on yourself and your enjoyment and your pleasure. In the first world, in the third world countries, the more children you have because it's still an agrarian society, you need kids to work the farm or to go out and make money or to you know a lot of children die during child childbirth and during childhood. You need a lot of kids and a big family just to keep bread on and food on the table.
+Well, you're right, but that's another issue.
+
+[01:58:54] Art Bell:  
+It is.
+
+[01:58:54] Ronald Klatz:  
+But the point is, is that living longer doesn't necessarily lead to overpopulation because when people live long, prodigious lifespans, they have less children because in the Western world, the more children you have, the lower your socioeconomic status and the less available monies you have to spend on yourself and your enjoyment and your pleasure. In the first world, in the third world countries, the more children you have because it's still an agrarian society, you need kids to work the farm or to go out and make money or to you know a lot of children die during child childbirth and during childhood. You need a lot of kids and a big family just to keep bread on and food on the table.
 
 [01:59:36] Art Bell:  
 Nevertheless, doctor, at this point in this country, for example, where the growth is so low, as you point out, it's still voluntary. Now, if you got to virtual immortality, there'd have to be laws against procreation.

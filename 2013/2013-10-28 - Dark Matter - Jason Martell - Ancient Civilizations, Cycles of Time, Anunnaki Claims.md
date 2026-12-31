@@ -1335,7 +1335,13 @@ They're like that, that device that they found in the sea out there that was so 
 Actually, ISON will be the closest approach to the sun, I believe, in November. I think that's correct. At the end of November is what I've heard. Now I know that comets have a pretty significant impact on the sun, and a lot of people believe that comets have a very significant relationship to our sun. And frequently, when there's a comet around, you see an awful lot of activity on the sun. And I would like to point out that right now we have lots of activity on the sun. Any comments, Jason?
 
 [02:34:57] Jason Martell:  
-Well, I you know I think it's very interesting that comets in ancient times were always a precursor to some event or a change. And you know, there's also the idea that any large body moving through our solar system, whether it be a Planet X or anything, those gravitational forces are at effect, so that there could be debris following any large object. So that you know, if we were to start seeing a influxion of a lot of comets, maybe that's a precursor to something else. You know, headed this way.
+Well, I you know I think it's very interesting that comets in ancient times were always a precursor to some event or a change. And you know, there's also the idea that any large body moving through our solar system, whether it be a Planet X or anything, those gravitational forces are at effect, so that there could be debris following any large object.
+
+[02:35:20] Art Bell:  
+Mm-hmm.
+
+[02:35:20] Jason Martell:  
+So that you know, if we were to start seeing a influxion of a lot of comets, maybe that's a precursor to something else. You know, headed this way.
 
 [02:35:30] Art Bell:  
 Okay, hold it right there. Our number is 855-REAL-UFO. Our guest is Jason Martell, and we're talking about ancient astronauts. I'm Art Bell, and it's Dark Matter. Remember, we've got Skype available for you. So if you want to call us on Skype from anywhere, actually, we'll just open it for all. But I'd love to hear from you out of the country. If you're actually out of the country, be a blast to have you get through, or within the country, I guess too. The way to dial is `art.bell51`. That's my Skype name, `art.bell51`. Jason Martell is my guest, and back to the lines we go. Let's go here, California, and Mike. Hi.

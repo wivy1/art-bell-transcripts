@@ -373,7 +373,7 @@ I'm well aware of where you are, and yes, I'm aware of what's been going on. You
 And I somewhere I have a picture of it. The cuts were like a laser. I mean, no blood, no nothing. They it took the off my calf. It took the over the nose and on the cheek, the hide, and then where the udder would be.
 
 [00:38:01] Art Bell:  
-If you have any way to scan that photograph and send it to me, I would really like that.
+Boy. If you have any way to scan that photograph and send it to me, I would really like that.
 
 [00:38:07] Caller 6 (Morris):  
 Okay, what where would I send it to?

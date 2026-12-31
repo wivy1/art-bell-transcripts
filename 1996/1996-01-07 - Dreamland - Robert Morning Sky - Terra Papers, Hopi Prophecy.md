@@ -113,7 +113,13 @@ Again, almost as if exposed to some kind of heat.
 Yeah, I would say so, and it's like with the tongue yesterday. It was kind of, it was at the base of the teeth where it had been cut off, just like if you'd followed its mouth around and cut it off.
 
 [00:10:28] Linda Moulton Howe (recording):  
-Huh. And it was dark you find that the fact that the coyotes have not attacked this carcass is unusual?
+Huh.
+
+[00:10:29] Tim Howard (recording):  
+And it was dark colored.
+
+[00:10:31] Linda Moulton Howe (recording):  
+Um, do you find that the fact that the coyotes have not attacked this carcass is unusual?
 
 [00:10:37] Tim Howard (recording):  
 Yeah, I'd say there's something wrong with the carcass if the coyotes won't eat it.
@@ -346,7 +352,10 @@ Well, I'm going to stick my neck out and suggest that should the data that I hav
 [00:36:30] Art Bell:  
 I wonder how Zecharia Sitchin would pronounce it.
 
-[00:36:35] Art Bell:  
+[00:36:34] Robert Morning Sky:  
+Um-
+
+[00:36:36] Art Bell:  
 All right, listen, Robert. We're at the top of the hour, so you can take a rest and think about that one, and we'll be right back to you. Robert Morning Sky is my guest, and he is a Native American of the Hopi Indian Nation. He speaks, though, for himself and very well indeed. There is much more to come on Dreamland. I'm Art Bell. We'll be right back.
 
 [00:38:50] Unknown Speaker 1:  
@@ -425,7 +434,13 @@ Absolutely.
 What bothers me, or affects me, or makes me think more than anything else that there is something to all this is not just my own observation as a talk show host of what I'm calling the quickening, but I've interviewed Sitchin and I've interviewed Gordon Michael. I've interviewed actually just about all of the big prophets and soothsayers of our time, and it's not any individual one of them that affects me, but it is collectively their message, which, along with your message and all the rest of the others, almost all say the same thing. They may come at it from different perspectives: one with visions, one with this or that. You with your ancient knowledge, or knowledge that is ancient, I suppose. I should say, all of it collectively points toward the same next few years. So, I guess I would ask you: Is it possible? Do you think we're all experiencing collective millennium madness, or is it really coming?
 
 [00:49:25] Robert Morning Sky:  
-No, I think that it's absolutely going to make its appearance in the next few years, the changes. I mean, certainly, if we look at the earthquake phenomena, the numbers of the quakes, the intensities has increased. Just it's geometric and its number.
+No, I think that it's absolutely going to make its appearance in the next few years, the changes. I mean, certainly, if we look at the earthquake phenomena, the numbers of the quakes, the intensities has increased.
+
+[00:49:39] Art Bell:  
+I know.
+
+[00:49:39] Robert Morning Sky:  
+Just, it's geometric in its number.
 
 [00:49:42] Art Bell:  
 I know.
@@ -749,13 +764,13 @@ Well, thank you very much, sir, for the opportunity. One, let me plug Art Bell a
 I- I'm honored. I'm very, very honored.
 
 [01:19:17] Robert Morning Sky:  
-I will for again the rest of this year for me until February 1st. I have *The Terra Papers*, which is the essentially the summation of the research on the history of mankind, the hidden history of mankind. We are releasing next week in Los Angeles the report on Hale-Bopp and the Santilli Glass, the decipherment. People who would be interested in reaching us in my retirement phase, I hope to be able, should the interest be there, to take people on vision quests and to take them on expeditions into the canyons to show them some of the data that we use to put out our books. They can reach me at. I have a phone number area code 602-996-6324, and our fax number is area code 602-953-0129. And I invite those who live in Los Angeles, my last appearance will in Los Angeles area next weekend. In Seattle, I'll be there the last weekend in January. And then my very very final appearance, I intend to powwow and dance madly. Will be in Austin, Texas, the second weekend of February. And
+I will for again the rest of this year for me until February 1st. I have *The Terra Papers*, which is the essentially the summation of the research on the history of mankind, the hidden history of mankind. We are releasing next week in Los Angeles the report on Hale-Bopp and the Santilli glyphs, the decipherment. People who would be interested in reaching us in my retirement phase, I hope to be able, should the interest be there, to take people on vision quests and to take them on expeditions into the canyons to show them some of the data that we use to put out our books. They can reach me at. I have a phone number area code 602-996-6324, and our fax number is area code 602-953-0129. And I invite those who live in Los Angeles, my last appearance will in Los Angeles area next weekend. In Seattle, I'll be there the last weekend in January. And then my very very final appearance, I intend to powwow and dance madly. Will be in Austin, Texas, the second weekend of February. And
 
 [01:20:34] Art Bell:  
-Well, you are heard in all of the areas you just spoke of.
+Well, you are heard in all of the areas you just spoke of, so-
 
 [01:20:37] Robert Morning Sky:  
-So oh well, good. Well, I invite everybody to come out and dance with me, and hopefully we make some sense with the lectures and workshops. And we will toast Art Bell when we do this.
+Oh, well, good. Well, I invite everybody to come out and dance with me, and hopefully we make some sense with the lectures and workshops. And we will toast Art Bell when we do this.
 
 [01:20:48] Art Bell:  
 Robert, thank you. You're more than kind. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
@@ -815,7 +830,7 @@ Well, absolutely. You know, Art Bell continues to amaze me because he has antici
 Ah yes.
 
 [01:24:48] Robert Morning Sky:  
-And I know this is going to sound, but at the end of January, my appearance in Seattle, I have invited Busty Taylor, who will be flying in from England. We will be presenting a two-day workshop, and we're going to compare the petroglyphs with crop circles, and we will compare them to the Santilli hieroglyphs on that alien autopsy tape. So, Art, you've done it again. You've anticipated precisely what we want to do at the end of the month in Seattle. So, should anyone be interested in a comparison of petroglyphs, crop circles, and the Santilli hieroglyphs, if they can at all do it, we will be there in Seattle at the end of January doing just that.
+And I know this is going to sound odd, but at the end of January, my appearance in Seattle, I have invited Busty Taylor, who will be flying in from England. We will be presenting a two-day workshop, and we're going to compare the petroglyphs with crop circles, and we will compare them to the Santilli hieroglyphs on that alien autopsy tape. So, Art, you've done it again. You've anticipated precisely what we want to do at the end of the month in Seattle. So, should anyone be interested in a comparison of petroglyphs, crop circles, and the Santilli hieroglyphs, if they can at all do it, we will be there in Seattle at the end of January doing just that.
 
 [01:25:28] Art Bell:  
 Very good. East of the Rockies, Your turn with Robert Morning Sky. Hello.
@@ -857,19 +872,16 @@ Can you give me the short version of what Robert Morning Sky believes an angel i
 Very good question. There were essentially figures who assisted the star beings who colonized the solar system and planet Earth. Zecharia Sitchin refers to them as the Nephilim, the Anunnaki. The term "angel" is actually derived from two root words: Enki and El. Enki is Prince Ea; he is essentially the star being who created mankind, and El simply means the Lord. The angels or the angels were those who assisted mankind, who helped in the development, education, and becoming more human. And so, yes, I do believe in them, but not quite in the fashion that is being portrayed. They are absolutely accurate, and I believe they exist today. I think there are star beings who continue to motivate and assist mankind in achieving a different spirituality, a different level of consciousness.
 
 [01:27:26] Art Bell:  
-All right. And by the way, for everybody out there, I have the most remarkable, remarkable photograph of what is clearly an angel that you've ever seen in your whole life. And I want to make something very clear because I have received a couple of messages to the contrary. I we have a I shouldn't say I. There is a fellow across town, retired FBI fellow, who has put up a bulletin board and is kindly carrying for us the files and photographs that we collect that are unusual that I would like to be able to share with all of you. There is no charge to go on that bulletin board one time each day and download a photograph. I urge you, if you have a computer, to go and download a photograph called angel.gif. That's angel.gif, and you can do it at the bulletin board. And I'll repeat this one more time, so I hope it's clear to all. You absolutely can go on there, member or not, free of charge, one time per day. You want to upgrade your status from there? It's fine. It'll cost you some bucks, a few bucks, not very many. But one time per day, it is free. F R E E, free. The number to call to get into the bulletin board is area code 702-727-1709, 702 area code, 727-1709. And we're going to be talking more about that photograph. So if you can lay your hands on it, by all means, do so. And our phone lines west of the Rockies. You're on the air.
+All right. And by the way, for everybody out there, I have the most remarkable, remarkable photograph of what is clearly an angel that you've ever seen in your whole life. And I want to make something very clear because I have received a couple of messages to the contrary. I we have a I shouldn't say I. There is a fellow across town, retired FBI fellow, who has put up a bulletin board and is kindly carrying for us the files and photographs that we collect that are unusual that I would like to be able to share with all of you. There is no charge to go on that bulletin board one time each day and download a photograph. I urge you, if you have a computer, to go and download a photograph called angel.gif. That's angel.gif, and you can do it at the bulletin board. And I'll repeat this one more time, so I hope it's clear to all. You absolutely can go on there, member or not, free of charge, one time per day. You want to upgrade your status from there? It's fine. It'll cost you some bucks, a few bucks, not very many. But one time per day, it is free. F R E E, free. The number to call to get into the bulletin board is area code 702-727-1709, 702 area code, 727-1709. And we're going to be talking more about that photograph. So if you can lay your hands on it, by all means, do so. And our phone lines west of the Rockies. You're on the air. Hi.
 
 [01:29:18] Caller 8 (Todd):  
-Hi.
+Hi. Hey, Arbert- Art and Robert, sorry.
 
-[01:29:18] Robert Morning Sky:  
-Hi.
-
-[01:29:19] Caller 8 (Todd):  
-Hi, Robert, Art, and Robert.
+[01:29:21] Art Bell:  
+Yes, yes.
 
 [01:29:22] Robert Morning Sky:  
-Yes, yes. Good evening, sir.
+Good evening, sir.
 
 [01:29:23] Caller 8 (Todd):  
 This is Todd in Bellevue, Washington.
@@ -1230,7 +1242,7 @@ Howdy, Robert. This is Dennis.
 Good evening, sir.
 
 [01:47:36] Caller 17 (Dennis):  
-Dennis in Medford. I had a quick question for you on basically arts. The quickening. Is there any in the Hopi histories of the Earth and its poles changing axis?
+Dennis in Medford. I had a quick question for you on basically Art's "the quickening." Is there any in the Hopi histories of the Earth and its poles changing axis?
 
 [01:47:51] Art Bell:  
 Ah, yes.
@@ -1269,10 +1281,10 @@ Thank you. Where are you?
 Calling from St. Louis. Listen to KSD.
 
 [01:49:24] Art Bell:  
-Yes.
+Oh, yes.
 
 [01:49:24] Caller 19:  
-Could you get Carlos Casanova on, please?
+And could you get Carlos Castaneda on, please?
 
 [01:49:28] Art Bell:  
 We could try. Do you have any question for my present guest?

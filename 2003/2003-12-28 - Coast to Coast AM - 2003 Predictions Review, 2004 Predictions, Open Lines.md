@@ -1320,8 +1320,14 @@ Ah, you're quite right about that.
 [00:58:36] Caller 15 (Kevin):  
 It's been a lot longer than three weeks.
 
-[00:58:38] Art Bell:  
-It certainly has. And start making plans again. Thank you very much. Yes, the sun calmed down after a, I mean, truly out of control period of time for our sun, and baby, it was out of control. In terms of where we were in the 11-year cycle, for us to be getting those super flares was frightening. That's the word, frightening. It actually frightened me. It was way out of control. We had stuff they couldn't even measure that was beginning to happen. Now, could it rear its ugly head again? Yes, at any moment. Did it in the three-week time period Ed Dames talked about? Talked about? No, it did not. First-time caller line, you're on the air. Hi.
+[00:58:37] Art Bell:  
+He did indeed. It certainly has. Thank-
+
+[00:58:39] Caller 15 (Kevin):  
+And start making plans again.
+
+[00:58:40] Art Bell:  
+Thank you very much. Yes, the sun calmed down after a, I mean, truly out of control period of time for our sun, and baby, it was out of control. In terms of where we were in the 11-year cycle, for us to be getting those super flares was frightening. That's the word, frightening. It actually frightened me. It was way out of control. We had stuff they couldn't even measure that was beginning to happen. Now, could it rear its ugly head again? Yes, at any moment. Did it in the three-week time period Ed Dames talked about? Talked about? No, it did not. First-time caller line, you're on the air. Hi.
 
 [00:59:21] Caller 16 (Rod):  
 Hi, I. Hi. It's an honor to speak to you.
@@ -3076,10 +3082,10 @@ Yes.
 Well, I just want to say I am very grateful for you having me on.
 
 [02:13:18] Art Bell:  
-Well, thank you. All right, we're going to have to do it again because we don't take last name. So your name is.
+Well, thank you. All right, we're going to have to do it again because we don't take last names. So your name is-
 
 [02:13:30] Caller 38 (Matt):  
-Oh, okay. I'm sorry about that.
+Oh, okay. I'm sorry about that. My name's Matt.
 
 [02:13:31] Art Bell:  
 No, that's cool. Your name is Matt, and you're calling from
@@ -3616,13 +3622,19 @@ So it's the corporations' fault?
 Yeah, I think it's the greed, and I think it's the way we're exploiting people, and the environment, and the way we exploit animals and treat them like objects, and the fact that we don't really have much compassion in this world.
 
 [02:39:11] Art Bell:  
-You don't think much of us, do you?
+You don't think much of us, do you? I mean, I-
 
 [02:39:13] Caller 44 (Rick):  
-I do. I think that we're capable of going beyond that.
+Well, no, I do. I think that we're capable of going beyond that.
 
 [02:39:15] Art Bell:  
-I have my worries, too, about us, but I don't think we're that bad. I mean, actually, no, now listen to me. Have you done any traveling?
+I have my worries, too, about us, but I don't think we're that bad.
+
+[02:39:20] Caller 44 (Rick):  
+Oh-
+
+[02:39:20] Art Bell:  
+I mean, actually, no, now listen to me. Have you done any traveling?
 
 [02:39:24] Caller 44 (Rick):  
 Yes, a lot.

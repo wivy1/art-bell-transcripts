@@ -887,10 +887,10 @@ But couldn't the effect be so very much larger than that? Not just that you were
 Well, you know, there's something called- Okay, you're bringing this- I'd like to deal with this a little bit later on when we have more time to develop it. There's something called paragression, and paragression is sort of like the TV show Sliders, where I've actually had patients of mine, and I've done this myself. They've gone into parallel universes where you know Hitler won World War II and the British beat the Americans in the Revolutionary War. You know, those parallel universes do exist out there. So you see what I'm saying? You see how different they are? Same people, different results.
 
 [00:49:28] Art Bell:  
-Actually, universe where Hitler won?
+Actually, a universe where Hitler won?
 
 [00:49:31] Bruce Goldberg:  
-Yeah, I'll tell you what happened though. Just to make it simple, it wasn't real cruel. Hitler won World War II because we didn't go in there until we were isolationists. Until all the way, we just refused to go in. Hitler wins World War II, France and Britain surrender. Yada yada. At the same time, 30 years later, in 1975, the Earth gets hit by an asteroid, and there ain't no human life. So Hitler didn't enjoy it very long.
+Yeah, I'll tell you what happened though. Just to make it simple, it wasn't real cool. Hitler won World War II because we didn't go in there until we were isolationists. Until all the way, we just refused to go in. Hitler wins World War II, France and Britain surrender. Yada yada. At the same time, 30 years later, in 1975, the Earth gets hit by an asteroid, and there ain't no human life. So Hitler didn't enjoy it very long.
 
 [00:49:53] Art Bell:  
 That's a real fascinating.

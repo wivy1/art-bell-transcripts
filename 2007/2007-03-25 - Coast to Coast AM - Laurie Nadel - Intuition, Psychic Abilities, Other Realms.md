@@ -493,10 +493,16 @@ A good remote viewer can be highly reliable when trained. However, my co-author 
 Did you actually go into a sensory deprivation chamber yourself?
 
 [00:50:29] Laurie Nadel:  
-Yes, I did.
+Yes. Yes, I did.
 
 [00:50:29] Art Bell:  
-Oh no, okay. I'd very much like to hear about that.
+Oh, no ki- I'd
+
+[00:50:30] Laurie Nadel:  
+Yeah.
+
+[00:50:30] Art Bell:  
+Very much like to hear about that.
 
 [00:50:31] Laurie Nadel:  
 And the person who was running the experiment was, and the program was Michael Honorton, excuse me. And it was very interesting because Judy was in another room and she was transmitting, or she was actually sending the impressions of the image, and I was receiving, and I was receiving sounds, and it's the sounds that I kept hearing were these kind of whooshing sounds, like the wind. And what I was drawing were lines that were wavy and kind of staticky, and then some circles. And when the image was presented, it turned out to be a woman's head with hair that was kind of standing straight up on end, as though the wind had kind of blown it. I had also done a couple of remote viewing exercises with Jeffrey Mishlove, who is the president of the Intuition Network and the dean of consciousness studies at one of the universities out in California. I'm blocking the name right now, blanking on the name.
@@ -1060,10 +1066,22 @@ Right. So before you, so you're not shocked.
 Well, that's a fascinating question. When I had my near-death experience, I didn't see a priest or a rabbi or even a Native American medicine man. I saw a Chinese or a Tibetan healer or priest who was a -
 
 [02:10:33] Art Bell:  
-Yes, but you've done a lot of study in that area,
+Yes, but you've done a lot of
+
+[02:10:35] Laurie Nadel:  
+Right.
+
+[02:10:35] Art Bell:  
+Study in that
+
+[02:10:35] Laurie Nadel:  
+Right.
+
+[02:10:35] Art Bell:  
+Area.
 
 [02:10:36] Laurie Nadel:  
-Right? And I did have an angel appear to me, and I don't have any particular background that would cause me to expect an angel. I can't really you know I can't really say if I can quote the author of The Tibetan Book of Living and Dying: The only thing we do know about the afterlife is that it lasts a lot longer than this one does.
+Right. And I did have an angel appear to me, and I don't have any particular background that would cause me to expect an angel. I can't really you know I can't really say if I can quote the author of The Tibetan Book of Living and Dying: The only thing we do know about the afterlife is that it lasts a lot longer than this one does.
 
 [02:11:00] Art Bell:  
 Okay, Kim in Las Vegas, Nevada. You're on with Dr. Nadel. Good morning.
@@ -1111,10 +1129,10 @@ Yeah.
 Well, that's a decision. Yeah, that's a behavioral decision, and maybe you thought you were trying to prove something or break a spell, and
 
 [02:15:47] Caller 17 (Greg):  
-Don't mess with those feelings anymore.
+Oh, I- I don't mess with those feelings anymore.
 
 [02:15:50] Laurie Nadel:  
-And maybe your intuition was trying to protect you, as it usually is. Very often, you know, we'll talk ourselves out of something intuitive because we, you know, we think it's like we have Mister Spock in our head saying that's not logical and that's not rational and don't listen to that and don't do that. And then we always look back later and say, you know, something was telling me something, and I wish I'd paid attention and I hadn't married that person or bought that stock or gone on that vacation. You know, you always kind of remember the times that you wish you had paid attention. You just ask your toes, and they'll tell you.
+Right. And maybe your intuition was trying to protect you, as it usually is. Very often, you know, we'll talk ourselves out of something intuitive because we, you know, we think it's like we have Mister Spock in our head saying that's not logical and that's not rational and don't listen to that and don't do that. And then we always look back later and say, you know, something was telling me something, and I wish I'd paid attention and I hadn't married that person or bought that stock or gone on that vacation. You know, you always kind of remember the times that you wish you had paid attention. You just ask your toes, and they'll tell you.
 
 [02:16:26] Art Bell:  
 Well said. All right, to Jimmy in Austin, Texas. You're on with Dr. Nadel. Hi.
@@ -1242,13 +1260,31 @@ Well, I'll tell you, my-
 What happened-
 
 [02:31:45] Art Bell:  
-Ma'am, mine only occurred one time. Now, if yours has occurred that many times, I would think at some point you would listen to yourself so well that you would just stop the car and prevent anything from occurring. You know,
+Ma'am, mine only occurred one time. Now, if yours has occurred that many times, I would think at some point you would listen to yourself so well that you would just
+
+[02:31:54] Caller 21 (Dale):  
+I do.
+
+[02:31:55] Art Bell:  
+Stop the car
+
+[02:31:55] Caller 21 (Dale):  
+I do.
+
+[02:31:57] Art Bell:  
+And prevent anything from occurring. You know,
 
 [02:32:00] Caller 21 (Dale):  
 Thing of it is, is every time it happened, I wasn't driving. Now, at the last time it happened, I was with a girlfriend traveling, and I told her, "Get over to the side of the road." She wouldn't do it, and we almost got hit head on. This on the oncoming traffic, long line of traffic. This little sports car got impatient and pulled out and was, you know, just going like a bat out of hell.
 
 [02:32:24] Art Bell:  
-Okay, I'm going to have to. We're short on time. I'm going to have to leave you and thank you. But so there you go. If I were to have a series of these, believe me, by the second one, if not the third, probably the second, I would learn to just stop the car, or if somebody else is driving, tell them to stop the car. I'm out of here, doctor.
+Mm-hmm. Okay, I'm going to have to-
+
+[02:32:25] Caller 21 (Dale):  
+And, and of course-
+
+[02:32:26] Art Bell:  
+We're short on time. I'm going to have to leave you and thank you. But so there you go. If I were to have a series of these, believe me, by the second one, if not the third, probably the second, I would learn to just stop the car, or if somebody else is driving, tell them to stop the car. I'm out of here, doctor.
 
 [02:32:45] Laurie Nadel:  
 I would agree with you. I would do exactly the same thing.

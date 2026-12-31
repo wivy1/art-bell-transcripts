@@ -1696,8 +1696,8 @@ I understand,
 [02:06:03] Caller 9:  
 And that's just my first, you know, just first observation.
 
-[02:06:06] Art Bell:  
-I understand.
+[02:06:05] Art Bell:  
+First blush, yeah. I understand.
 
 [02:06:07] Caller 9:  
 There's also an interesting. It seems that there's a something on the wall there, a splash mark, not really graffiti. On I see, yeah, see the same color values as the.
@@ -2959,8 +2959,8 @@ Well, according to my last caller, God would only come back to an air conditione
 [02:58:53] Caller 25:  
 With a flush toilet and suntan oil.
 
-[02:58:56] Art Bell:  
-That's right.
+[02:58:55] Art Bell:  
+Yeah, flush toilet. That's right. That's right.
 
 [02:58:57] Caller 25:  
 But you know, I have to admit that you know I'd like to believe that we can just be open minded to this concept. I mean, it's a possibility. You know, for years I was raised in black churches where we had a picture of a Caucasian Jesus on there, and you know, I mean, that's what I had an image of God as being Caucasian. I can't rule it out, but by the same token, would not pass up the idea that a Messiah could be black or Asian or Hispanic or what have you, you know, until and hopefully you and Richard will have the opportunity to go and look into this a little bit. I'd be really thrilled about some images here.

@@ -1760,7 +1760,13 @@ I think that's going to be the cheaper, safer, more satisfying route for people:
 Well, yeah, but the problem with that is you are then literally creating an alternate reality because it is a reality, and so we're almost up to The Matrix here in a way.
 
 [01:48:36] Mark Pesce:  
-Absolutely, I think there's going to be a point 20 years from now or so when the difference between the synthetic world and the physical world is going to have blurred completely. Now, for the kids who are growing up with these kinds of video games, they're not going to have an issue with it. They've been used to it all of their lives. For us, it's going to be a little bit more disorienting because we're never going to know what really real is. It's going to make a difference for us.
+Absolutely, I think there's going to be a point 20 years from now or so
+
+[01:48:41] Art Bell:  
+Yes.
+
+[01:48:41] Mark Pesce:  
+When the difference between the synthetic world and the physical world is going to have blurred completely. Now, for the kids who are growing up with these kinds of video games, they're not going to have an issue with it. They've been used to it all of their lives. For us, it's going to be a little bit more disorienting because we're never going to know what really real is. It's going to make a difference for us, and it's not going to make a difference for them.
 
 [01:49:01] Art Bell:  
 But wouldn't that be fatally dangerous for mankind in the sense that people would be able to create their own realities and, in every sense of the word, reality, an alternate reality, and to hell with this world in every way? Just why not live in this idyllic created reality?
@@ -2009,7 +2015,13 @@ And yet, it's almost here.
 When will we see the first examples of- you know, I have a lot of people talk about free energy all the time, and I say, "Give me a toy, at least just a little toy. Prove to me you've got an over-unity device. A little toy will do." And I never get one. When might we see the first little nanotechnological toy?
 
 [02:09:43] Mark Pesce:  
-Probably within about five to seven years, you're going to see artificial blood. Artificial blood is a small sphere that's made out of diamond. One of the things that we'll get as sort of low-hanging fruit from nanotechnology is very inexpensive sheets of diamond, because it's simply a regular lattice of carbon atoms. If you can make that into a sphere, fill it with very high-pressure oxygen, and then have a small motor on it that spits out the oxygen at a regular level, you can use that as artificial blood.
+Probably within about five to seven years, you're going to see artificial blood. Artificial blood is a small sphere that's made out of diamond. One of the things that we'll get as sort of low-hanging fruit from nanotechnology is very inexpensive sheets of diamond, because it's simply a regular lattice of carbon atoms. If you can make that into a sphere, fill it with very high-pressure oxygen, and then have a small motor on it that spits out the oxygen at a regular level,
+
+[02:10:10] Art Bell:  
+Right.
+
+[02:10:10] Mark Pesce:  
+You can use that as artificial blood.
 
 [02:10:13] Art Bell:  
 Wow.
@@ -2138,13 +2150,13 @@ Just a note on the weather changes. You know, we're feeling it up here.
 Yeah, it's obvious everywhere. Anyway, do you have a question?
 
 [02:22:14] Caller 1 (Rob):  
-My question was in terms of, like, nanotechnology and, I don't know, using- Mark talked about the- Mark, you talked about the crystal ball and using that to have, you know, whatever the experience, like video game type experiences, and you talk about the hologram room using nanotechnology. How much energy would a, like, hologram room like that use?
+My question was in terms of, like, nanotechnology and, I don't know, using- Mark talked about the- Mark, you talked about the crystal ball and using that to have, you know, whatever the experience, like video game type experiences, and you talk about the hologram room using nanotechnology. How much energy would a, like, hologram room like that use? Or-
 
 [02:22:43] Art Bell:  
-Well, that's a really, really, really good question.
+Well, that's a really, really, really good question. The energy consumption-
 
 [02:22:47] Caller 1 (Rob):  
-The energy, would it be similar to, like, Los Angeles, or would it be more like, you know, Nintendo or what?
+Would it be similar to, like, Los Angeles, or would it be more like, you know, Nintendo or what?
 
 [02:22:53] Art Bell:  
 Yeah, how much power consumption would you imagine being used in something to create eventually a holodeck, let's say?
@@ -3242,7 +3254,13 @@ Australia.
 And basically, I've just got a comment, something that I think is pretty good. First, I want to say hi to Mark Drax in IRC. My comment is, you're talking before about the possible deployments of nanoprobes. Maybe if you think about it, some chemtrails are just that.
 
 [03:40:59] Art Bell:  
-Deployment of nanoprobes. Well, it could be, and there might be some applications where it would be sprayed. There are a lot of people who believe that we are being sprayed with one thing or another, Mark. That's what they mean by chemtrails. Would, again, would that be an effective way to disperse some early forms of nanotechnology?
+Um-
+
+[03:40:59] Caller 19:  
+Deployment of nanoprobes.
+
+[03:41:00] Art Bell:  
+Well, it could be, and there might be some applications where it would be sprayed. There are a lot of people who believe that we are being sprayed with one thing or another, Mark. That's what they mean by chemtrails. Would, again, would that be an effective way to disperse some early forms of nanotechnology?
 
 [03:41:20] Mark Pesce:  
 If you're looking to disperse things into the environment that would be protective,

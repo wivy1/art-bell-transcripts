@@ -1896,7 +1896,7 @@ Michael, I'm going to have to take that out. We have one pretty important rule.
 Okay, don't hang up on me, please.
 
 [03:03:16] Art Bell:  
-No, I'm not hanging up on you. I'm just saying we have an important rule on the show. You can only use your first name.
+No, I'm not hanging up on you. I'm just saying we have an important rule on the show. You can only use your first name, not your last name.
 
 [03:03:21] Caller 18 (Michael):  
 Okay, it's Michael from Philadelphia in the Flame Thrower Talk Radio 1210.

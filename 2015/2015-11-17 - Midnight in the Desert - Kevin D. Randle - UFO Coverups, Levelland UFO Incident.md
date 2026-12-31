@@ -193,7 +193,13 @@ So that you couldn't blame the thump on me.
 Okay. All right. So anyway, he believes that we are essentially being integrated, if you will, and that eventually we'll be more or less replaced.
 
 [00:18:09] Kevin D. Randle:  
-Yes, I've read his books, and looked at his theories, and they're interesting, but it's yeah I'm not sure that the evidence completely supports that conclusion. You know, there's some interesting evidence, and as you mentioned in the introduction, I think I'm the first one to report the aliens being inside a house, and this was the Pat Roach abduction that took place in 1973. I reported it in Saga's UFO Report in 1976, mentioning the aliens inside the house, and then the family or members of the family are moved outside to the ship for their examinations, that sort of thing. So we see that sort of thing going on. And I know Betty Hill talked about. I think she said at one point she thought there were a lot of little Betty Hills running around out in space, which would be suggesting of some sort of genetic experimentation taking place.
+Yes, I've read his books, and looked at his theories, and they're interesting, but it's yeah I'm not sure that the evidence completely supports that conclusion. You know, there's some interesting evidence, and as you mentioned in the introduction, I think I'm the first one to report the aliens being inside a house, and this was the Pat Roach abduction that took place in 1973. I reported it in Saga's UFO Report in 1976, mentioning the aliens inside the house, and then the family or members of the family are moved outside to the ship for their examinations, that sort of thing. So we see that sort of thing going on. And I know Betty Hill talked about. I think she said at one point she thought there were a lot of little Betty Hills running around out in space, which would be suggestive of
+
+[00:19:02] Art Bell:  
+Right.
+
+[00:19:03] Kevin D. Randle:  
+Some sort of genetic experimentation taking place.
 
 [00:19:06] Art Bell:  
 Yes, well, most, Kevin, of our abductions do seem to involve some sort of reproductive something or another going on. In other words, they take sperm samples, they take eggs, they do all kinds of things. I even got an email here recently from a nurse, Kevin, in which she documents. I'm hearing that again. Whatever it is, I don't know what that could be. At any rate, she documents a missing fetus, Kevin.

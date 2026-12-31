@@ -218,7 +218,7 @@ You take care.
 Take care. That's basically what we're going to be talking about tonight with somebody who has been there, done that. You know, much like the scientists who created the nuclear bomb, many of them had second thoughts, and when they realized the consequences of their creation, they changed, and many of them petitioned presidents not to go forward, not to drop the bomb, not to continue research into this area. Like we ever really stop anything. So, yeah, this whole thing makes me very nervous, and that's why the professor is going to be on tonight. East of the Rockies, you're on the air. Hello.
 
 [00:30:29] Caller 3:  
-Good morning, Doc.
+Good morning, Art.
 
 [00:30:30] Art Bell:  
 Good morning, sir.

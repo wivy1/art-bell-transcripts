@@ -141,7 +141,7 @@ Called “Call Me Up in Dreamland.”
 No.
 
 [00:29:40] Caller 2 (Jack):  
-Oh. And about life on Mars, hard.
+Oh. And about life on Mars, Art.
 
 [00:29:43] Art Bell:  
 Yes, hard, but maybe possible. A little dry, desert-like.
