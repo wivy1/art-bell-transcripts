@@ -26,7 +26,7 @@ Yeah, that's very interesting, and I'm delighted to have an opportunity to be ad
 Okay, what is the photograph?
 
 [00:07:11] Peter Davenport:  
-A very interesting photograph that has mystified me for six years, Art. I have ruminated and mused on that thing for six years. It's the only evidence I believe I have that brings the U.S. government, more particularly the U.S. military, together with cetaceans. But there are other more subtle things in that photograph. I believe that may be taking place, and I throw it out to you, to and to our listeners to see if somebody can explain to me some of the mysteries that, to my eye anyway, appear in that photograph. It is a very, very interesting thing. Although on the face of it, it's very simple. You've seen it. All it is is a short-finned pilot whale being dumped out of a U.S. Air Force UH-60 Black Hawk helicopter.
+A very interesting photograph that has mystified me for six years, Art. I have ruminated and mused on that thing for six years. It's the only evidence I believe I have that brings the U.S. government, more specifically the U.S. military, together with cetaceans. But there are other more subtle things in that photograph. I believe that may be taking place, and I throw it out to you, to and to our listeners to see if somebody can explain to me some of the mysteries that, to my eye anyway, appear in that photograph. It is a very, very interesting thing. Although on the face of it, it's very simple. You've seen it. All it is is a short-finned pilot whale being dumped out of a U.S. Air Force UH-60 Black Hawk helicopter.
 
 [00:08:06] Art Bell:  
 A whale being dumped out of a helicopter, a Black Hawk,

@@ -950,7 +950,13 @@ She didn't have a computer, so she went to her friend's computer, and so she wen
 Right.
 
 [01:48:26] Michael Maginot:  
-And then get back on the website, you know, on the internet, back onto the website, find the web page, and again she went down and looked for the description. And when she went to look at the name again, the second time it went out. Now this time her friend says, "You're not putting your demons in my computer. Time to go home." And you know, and then that friend had like a headache for two weeks, and wouldn't speak to her at all. Had nothing to do with her. I said, "Oh, okay. So maybe what we could do is like give me the name of that website. What I could do is print it up the list, and then you point out the name, and it won't be able to mess it up."
+And then get back on the website, you know, on the internet, back onto the website, find the web page, and again she went down and looked for the description. And when she went to look at the name again, the second time it went out. Now this time her friend says, "You're not putting your demons in my computer. Time to go home." And you know, and then that friend had like a headache for two weeks, and wouldn't speak to her at all. Had nothing to do with her. I said, "Oh, okay. So maybe what we could do is like give me the name of that website. What I could do is print it up the list, and then you point out the name."
+
+[01:49:09] Art Bell:  
+Right.
+
+[01:49:09] Michael Maginot:  
+"And then it won't be able to mess it up."
 
 [01:49:11] Art Bell:  
 There you go.

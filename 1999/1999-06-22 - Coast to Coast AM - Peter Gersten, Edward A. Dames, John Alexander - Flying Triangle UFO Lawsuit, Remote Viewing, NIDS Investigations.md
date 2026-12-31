@@ -1829,7 +1829,7 @@ And there are some that I believe Colm did not talk to that got very, very close
 The moral question.
 
 [02:03:55] John Alexander:  
-Oh yeah, it's not easy to do. Now we have them, you know, what Ed has talked about, you know, doing things without traditional instrumentation, i.e. meditators and people who are sensitive, but to actually ask somebody to do that is a real dilemma, and certainly it is for Bob.
+Oh yeah, it's not easy to do. Now we have done, you know, what Ed has talked about, you know, doing things without traditional instrumentation, i.e. meditators and people who are sensitive, but to actually ask somebody to do that is a real dilemma, and certainly it is for Bob.
 
 [02:04:20] Art Bell:  
 I understand that, and I understand why Bob would be hesitant if it went wrong. Aside from whatever legal problems there might be, you'd never forgive yourself.

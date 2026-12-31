@@ -1420,10 +1420,22 @@ Maybe on Roswell, it finally came out, and the government continues to lie about
 Right?
 
 [01:20:42] Stanton Friedman:  
-Or are you coming covering up artifacts, technology, the here and the now, a real part of what's happening on this planet? And those are two very different areas. And remember, something that gets neglected. We've been talking about radio telescopes, but in terms of observing flying saucers, the best observing equipment produces data that's born classified. The radar networks, defense radar networks, the NRO satellites, the NSA listening posts. I've talked to former NSA guys, National Security Agency, and they told me there were signals, stored things that they picked up, discussions by foreign governments of UFOs all over the place. That we don't hear about.
+Or are you coming covering up artifacts, technology, the here and the now, a real part of what's happening on this planet? And those are two very different areas. And remember, something that gets neglected. We've been talking about radio telescopes, but in terms of observing flying saucers, the best observing equipment produces data that's born classified. The radar networks, defense radar networks, the NRO satellites, the NSA listening posts. I've talked to former NSA guys, National Security Agency, and they told me there were signals, stored things that they picked up, discussions by foreign governments of UFOs all over the place.
+
+[01:21:28] H. Paul Shuch:  
+Well, let's try this-
+
+[01:21:28] Stanton Friedman:  
+That data we don't hear about.
 
 [01:21:30] H. Paul Shuch:  
-Stan, let's try this unfrustrated. We don't have to go that far to find evidence of extraterrestrial visitation. I am willing to stipulate, without hesitation, that Earth has been visited by extraterrestrial life forms. In fact, we are their descendants.
+Stan, let's try this on for size, then.
+
+[01:21:32] Art Bell:  
+All right.
+
+[01:21:32] H. Paul Shuch:  
+We don't have to go that far to find evidence of extraterrestrial visitation. I am willing to stipulate, without hesitation, that Earth has been visited by extraterrestrial life forms. In fact, we are their descendants.
 
 [01:21:43] Art Bell:  
 Holy mackerel! All right, hold on. Such agreement, I never imagined. Such a stipulation, I never imagined. And yet there it was, from a SETI League guy.

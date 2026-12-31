@@ -410,7 +410,7 @@ Oh yes.
 And look at the cows before it rains. Sometimes there's a storm approaching. Storm. They will lie down in the ground. The animals know. They are very aware. Or when someone walks into a room who doesn't have whatever we want to call bad vibration, bad energy, the animal will walk away or go near their master to protect them. It often happens.
 
 [00:27:48] Art Bell:  
-Well, there's not a lot of difference between the animals, and I mean we are animals as well. The only difference is we have conditioned ourselves out of hearing all of this or feeling all of this. But I bet some like yourself, and some people can, in effect, begin to feel these things. The animals feel if you train yourself to, can't you?
+Well, there's not a lot of difference between the animals, and I mean we are animals as well. The only difference is we have conditioned ourselves out of hearing all of this or feeling all of this. But I bet some like yourself, and some people can, in effect, begin to feel these things the animals feel if you train yourself to, can't you?
 
 [00:28:10] James Van Praagh:  
 You bet, you bet. If you become more aware of the inner world instead of the outer world, when I teach my classes, I always tell people to go into the inner world, the inner you, that you which was very real when you were a child, that unfortunately around the age of six or seven closed down, because you and you become more sensitized. If you can train yourself, becoming more sensitized and knowing yourself better, then you can feel these things and know things. Become very wise with the human condition.
@@ -957,7 +957,7 @@ I've done it for 12 years, and I haven't had one of those experiences yet.
 Have you heard of people who have?
 
 [01:08:08] James Van Praagh:  
-No, I haven't. But I must say, you like attracts like. I'd have to know what these people's backgrounds were before they went passed over, and also what their conditions were when they died, and what their makeup was.
+No, I haven't. But I must say, you like attracts like. I'd have to know what these people's backgrounds were before they went passed over, and also what their conditions were when they died, and what their makeup was, you know?
 
 [01:08:21] Art Bell:  
 All right, here's another one for you. Uh, please-
@@ -2043,7 +2043,13 @@ All right.
 Well, two years ago, it's a pretty big emotional connection. My father was killed in a car accident. He was on his way.
 
 [01:47:44] James Van Praagh:  
-You know what? Don't tell me details like that, because that's what I'd like to bring in for you if you want to contact him. But thank you. Somebody died that way, but otherwise, just that's what we need to say. And then I would like to, you know, see if he can come up with anything. You know what I'm saying?
+You know what? Don't tell me details like that, because that's what I'd like to bring in for you if you want to contact him. But thank you. Somebody died that way, but otherwise, just that's what we need to say. And then I would like to, you know, see if he can come up with anything.
+
+[01:47:54] Caller 5 (Darcy):  
+Okay.
+
+[01:47:54] James Van Praagh:  
+You know what I'm saying?
 
 [01:47:55] Caller 5 (Darcy):  
 Yeah.
@@ -2277,13 +2283,25 @@ Yes. Hold on. You were also- What? Hold on. I'm talking to you. He talks very fa
 Yeah.
 
 [01:51:31] James Van Praagh:  
-Understand? Sitting at a table with crossword puzzles. Okay, because he keeps mentioning crossword puzzles. Because he said he likes to choose his words correctly, and that's how he's putting it. Okay. He is still around you very much, and the boy, and I don't right. He's telling me something about naming your son after him, or was a middle name, or something, or was there a thought about naming him?
+Understand? Sitting at a table with crossword puzzles. Okay, because he keeps mentioning crossword puzzles. Because he said he likes to choose his words correctly, and that's how he's putting it. Okay. He is still around you very much, and the boy, and I don't- Right. He's telling me something about naming your son
+
+[01:51:48] Caller 5 (Darcy):  
+Yeah.
+
+[01:51:49] James Van Praagh:  
+after him, or was a middle name, or something, or was there a thought about naming him?
 
 [01:51:53] Caller 5 (Darcy):  
 There was certainly the thought.
 
 [01:51:54] James Van Praagh:  
-Okay, that didn't happen, but there was a thought about naming him and the middle name or something. He's telling me. And do you who has two houses or building another house or talk about changing a house? Did you want to build your own house or was there someone building built their own house? Who has the wooden house?
+Okay.
+
+[01:51:55] Caller 5 (Darcy):  
+That didn't happen, but-
+
+[01:51:56] James Van Praagh:  
+But there was a thought about naming him and the middle name or something. He's telling me. And do you who has two houses or building another house or talk about changing a house? Did you want to build your own house or was there someone building built their own house? Who has the wooden house?
 
 [01:52:13] Caller 5 (Darcy):  
 That's not hitting with me.
@@ -2307,10 +2325,10 @@ We'll keep it, please. I don't know if he built that wooden house. He showed me.
 All right. The question was always the connection between my son and him, and you know there was well you know now my dad is actually my son, but you know.
 
 [01:52:33] James Van Praagh:  
-No, not at all. I wouldn't be in contact.
+No, not at all. I wouldn't be able to contact him.
 
 [01:52:35] Caller 5 (Darcy):  
-Well, now my son just has a special spirit guide, you know that kind of.
+And then there was- well, now my son just has a special spirit guide, you know that kind of.
 
 [01:52:39] James Van Praagh:  
 Yeah, your dad's there a lot with him, a lot, a lot. Okay. And how old is your son, Mike? Around two or something?
@@ -3354,10 +3372,22 @@ Oh.
 Loves you very, very much. You're married, aren't you?
 
 [02:18:29] Caller 12 (Roberta):  
-Well, divorced. Separated. I'm in the process of getting divorced.
+Well-
+
+[02:18:29] James Van Praagh:  
+Divorced?
+
+[02:18:30] Caller 12 (Roberta):  
+Separated. I'm in the process of getting divorced.
 
 [02:18:32] James Van Praagh:  
-Uh huh. There's another marriage for you, and your father's helping you with this other marriage.
+Uh huh. There's another marriage for you.
+
+[02:18:35] Caller 12 (Roberta):  
+There is?
+
+[02:18:35] James Van Praagh:  
+And your father's helping you with this other marriage.
 
 [02:18:37] Caller 12 (Roberta):  
 Oh.
@@ -3369,7 +3399,25 @@ You had to learn more about yourself, who you were.
 Uh huh.
 
 [02:18:40] James Van Praagh:  
-And you did, you see, and then the marriage broke up because you've grown, yeah, and you're going to meet another man, and the initials, the first part of the alphabet, like A to D, like I don't know, the David or in the B's, between A to D, and your dad is giving me a very strong indication he's helping you and looking out. He also showed me a boat. I don't know what the boat means. Who went sailing, or was there a boat that he liked, or something?
+And you did, you see, and then the marriage broke up because you've grown.
+
+[02:18:45] Caller 12 (Roberta):  
+Yeah.
+
+[02:18:45] James Van Praagh:  
+And you're going to meet another man, and the initials, the first part of the alphabet, like A to D, like I don't know, the David or in the B's,
+
+[02:18:51] Caller 12 (Roberta):  
+Uh-huh.
+
+[02:18:52] James Van Praagh:  
+between A to D, and your dad is giving me a very strong indication he's helping you and looking out.
+
+[02:18:57] Caller 12 (Roberta):  
+Uh-huh.
+
+[02:18:57] James Van Praagh:  
+He also showed me a boat. I don't know what the boat means. Who went sailing, or was there a boat that he liked, or something?
 
 [02:19:02] Caller 12 (Roberta):  
 Yeah, he was in the navy, and before he passed away, I was going to take him fishing.
@@ -3591,10 +3639,10 @@ Pardon?
 You hung a picture of him up?
 
 [02:22:50] Caller 13 (Barbara):  
-No, I have.
+No, I have pictures.
 
 [02:22:51] James Van Praagh:  
-Picture of him sitting up somewhere.
+You have a picture of him sitting up somewhere?
 
 [02:22:53] Caller 13 (Barbara):  
 I do have pictures of him.

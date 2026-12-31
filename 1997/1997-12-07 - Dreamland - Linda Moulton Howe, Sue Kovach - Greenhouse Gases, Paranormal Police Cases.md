@@ -152,7 +152,13 @@ Well, I've been a freelance journalist for about 10 years.
 10 years, all right. Doing no mainstream work.
 
 [00:22:12] Sue Kovach:  
-Right, newspapers, magazines, and also TV producing for shows like Inside Edition, and American Journal, and America's Most Wanted. So I had come across a lot of cops over the years, and reporters and cops get to be friends.
+Right, newspapers, magazines, and also TV producing,
+
+[00:22:16] Art Bell:  
+Okay.
+
+[00:22:16] Sue Kovach:  
+For shows like Inside Edition, and American Journal, and America's Most Wanted. So I had come across a lot of cops over the years, and reporters and cops get to be friends.
 
 [00:22:26] Art Bell:  
 They do.
@@ -392,7 +398,13 @@ And he stood there and just watched this thing, and was very curious about it. A
 Wow, bad.
 
 [00:36:04] Sue Kovach:  
-It was still beside him, but it seemed if he sped up, it did.
+It was still beside him,
+
+[00:36:05] Art Bell:  
+Oh.
+
+[00:36:06] Sue Kovach:  
+But it seemed if he sped up, it did.
 
 [00:36:08] Art Bell:  
 Bad, bad.
@@ -890,13 +902,13 @@ Well, that's a doozy.
 Wow, they've never found the rounds.
 
 [01:06:43] Caller 2:  
-Never found the round. Now I found the casing that jumped out of my gun.
+Never found the round. Now I found the casings that jumped out of my gun.
 
 [01:06:46] Art Bell:  
 But not the rounds.
 
 [01:06:47] Caller 2:  
-Never, ever the slugs.
+But never, ever the slugs.
 
 [01:06:48] Art Bell:  
 Slugs, yeah. Holy mackerel.
@@ -1184,10 +1196,10 @@ I asked the little girl. I says, "You don't feel any pain?" She goes, "No." I sa
 Wow, that's amazing.
 
 [01:25:09] Caller 5:  
-Those are, you know, there's a couple of things I want to talk about. That's one of them because it's documented. I remember taking the pictures.
+Those are, you know, there's a couple of things I want to talk about. That's one of them because it's documented. I remember taking the pictures of the marks.
 
 [01:25:14] Sue Kovach:  
-That's the one I have.
+That's similar to one I have.
 
 [01:25:16] Caller 5:  
 What's that?
@@ -1457,7 +1469,13 @@ I worked with law enforcement. I was law enforcement patrol officer for three ye
 Okay.
 
 [01:36:20] Caller 7:  
-And in my first year, what had happened was it was a it was like an August night. I was working the eleven to seven shift. And what I'll do is I'll put you in a setting first. What it is, it was an Indian reservation that I worked on. Okay. Right. And this reservation is surrounded by a river. Basically, it's a it's an island. And in the middle of this town, there's an inlet to where the river comes in. It's like a little pond, and of course the town surrounds the pond. And what I was doing is just patrolling the island doing my regular routine shift. And it was about probably quarter four in the morning, and it was a foggy morning. But what had happened was I was driving along, and I had seen this lady coming up from the pond. Basically, what it is, there was an old abandoned house down on the pond, which was quite a few abandoned houses, you know, bordering the pond. But this lady was coming up from the pond, and my first instinct was, you know, I've seen an older person like that that early in the morning. I thought maybe she was, I don't know, lost, or maybe she was off on her medication. You know, it was hard to tell. So I had stopped my cruiser and called into dispatch and told them that, you know, there was an elderly lady here. I was gonna, you know, talk to her and see if she had a problem. So I had stopped my car and pulled it over, and I can remember her coming up to me. Basically, she was dressed all in white. Her hair was white and her skin was white, but it wasn't really skin. I mean, it was foggy at the time, but I mean, I could clearly make it out that it was a person. But she was just like she had worked at a hospital, basically all in white, and I do not remember her feet. And basically, what it was is she was floating up to the cruiser, because I don't remember her bothering like a normal person would walk, but she was basically floating, you know. But at the time, I wasn't thinking of that. I was just thinking she was an elderly lady that needed help, you know, at that time in the morning. So I had stopped. So I had stopped the cruiser, and basically put the car in park, and she was coming up to the car, and I took my eyes off her for a split second while I put the car in park, and she vanished on me. So at that point, I knew that I had finally, I had seen, I guess, what they call an apparition. You know, and I was a little disturbed at the time. So I had went back into the PD and talked to the dispatch and told dispatch what I had seen because I had never seen anything like that before. And basically, as I was new on the island, so I really didn't know about this. But there was a legend that goes with this lady that I had seen, and they call her the. I really don't know if I'm pronouncing the Indian name correctly, but they call the Squagalu's lady or the Squagamos lady. And as the legend goes, is if you can look at her in the eye because she had been seen in years past by many different people, and that legend goes if you can stare her in the eye to make a wish, and she'll grant it. But I never got that far, and I never did get the chance to look at her in the eye. So
+And in my first year, what had happened was it was a it was like an August night. I was working the eleven to seven shift. And what I'll do is I'll put you in a setting first. What it is, it was an Indian reservation that I worked on. Okay.
+
+[01:36:36] Art Bell:  
+Right.
+
+[01:36:37] Caller 7:  
+And this reservation is surrounded by a river. Basically, it's a it's an island. And in the middle of this town, there's an inlet to where the river comes in. It's like a little pond, and of course the town surrounds the pond. And what I was doing is just patrolling the island doing my regular routine shift. And it was about probably quarter four in the morning, and it was a foggy morning. But what had happened was I was driving along, and I had seen this lady coming up from the pond. Basically, what it is, there was an old abandoned house down on the pond, which was quite a few abandoned houses, you know, bordering the pond. But this lady was coming up from the pond, and my first instinct was, you know, I've seen an older person like that that early in the morning. I thought maybe she was, I don't know, lost, or maybe she was off on her medication. You know, it was hard to tell. So I had stopped my cruiser and called into dispatch and told them that, you know, there was an elderly lady here. I was gonna, you know, talk to her and see if she had a problem. So I had stopped my car and pulled it over, and I can remember her coming up to me. Basically, she was dressed all in white. Her hair was white and her skin was white, but it wasn't really skin. I mean, it was foggy at the time, but I mean, I could clearly make it out that it was a person. But she was just like she had worked at a hospital, basically all in white, and I do not remember her feet. And basically, what it was is she was floating up to the cruiser, because I don't remember her bobbing like a normal person would walk, but she was basically floating, you know. But at the time, I wasn't thinking of that. I was just thinking she was an elderly lady that needed help, you know, at that time in the morning. So I had stopped. So I had stopped the cruiser, and basically put the car in park, and she was coming up to the car, and I took my eyes off her for a split second while I put the car in park, and she vanished on me. So at that point, I knew that I had finally, I had seen, I guess, what they call an apparition. You know, and I was a little disturbed at the time. So I had went back into the PD and talked to the dispatch and told dispatch what I had seen because I had never seen anything like that before. And basically, as I was new on the island, so I really didn't know about this. But there was a legend that goes with this lady that I had seen, and they call her the. I really don't know if I'm pronouncing the Indian name correctly, but they call the Squagalu's lady or the Squagamos lady. And as the legend goes, is if you can look at her in the eye because she had been seen in years past by many different people, and that legend goes if you can stare her in the eye to make a wish, and she'll grant it. But I never got that far, and I never did get the chance to look at her in the eye. So
 
 [01:40:02] Sue Kovach:  
 Now her I'd like to see.
@@ -1550,7 +1568,7 @@ I'm aware of that, yes.
 But I had not come across any that involved a police officer.
 
 [01:45:10] Art Bell:  
-Well, this chupacabra, so-called, apparently began in Puerto Rico, and then, to my understanding, spread to South America and on up. And as you have pointed out, there have been a couple of report, several reports in Florida. Really weird stuff, and I have no idea what it is. Linda Moulton Howe has investigated this. The guy gave the report at the beginning of the program extensively, but she, of course, went down with a translator. Actually went to Puerto Rico and got some firsthand testimony. Pretty freaky stuff. East of the Rockies, you're on the air with Sue Kovach and Art Bell. Hi. Hello. No, guess not. Wildcard line, you're on the air with Sue Kovach and Art Bell. Hi.
+Well, this chupacabra, so-called, apparently began in Puerto Rico, and then, to my understanding, spread to South America and on up. And as you have pointed out, there have been a couple of report, several reports in Florida. Really weird stuff, and I have no idea what it is. Linda Moulton Howe has investigated this, the gal gave the report at the beginning of the program, extensively, but she, of course, went down with a translator. Actually went to Puerto Rico and got some firsthand testimony. Pretty freaky stuff. East of the Rockies, you're on the air with Sue Kovach and Art Bell. Hi. Hello. No, guess not. Wildcard line, you're on the air with Sue Kovach and Art Bell. Hi.
 
 [01:45:54] Caller 9 (Dave):  
 Hello.

@@ -55,6 +55,9 @@ All right, Jeremy. And where are you?
 [00:13:06] Caller 1 (Jeremy):  
 I'm on the west coast of Canada.
 
+[00:13:09] Art Bell:  
+Mmm.
+
 [00:13:10] Caller 1 (Jeremy):  
 I have a question in relation to history.
 
@@ -173,10 +176,10 @@ Well, you know, you see, as I read that story, I kind of identified with it. I m
 Well, you know, what was so funny to me is, as you're reading this, I picked out about three people that I knew that would do that.
 
 [00:15:46] Art Bell:  
-Oh yeah,
+Oh yeah. Yeah.
 
 [00:15:47] Caller 2:  
-Yeah, and it justified why they did it.
+You know, and then justify why they did it.
 
 [00:15:49] Art Bell:  
 Oh yeah, absolutely. It's just you know another experience in life.
@@ -281,10 +284,19 @@ Well, do you- do you recall the, well, I don't want to say debate, but discussio
 Well, my cat just opened the door. He is so smart, Art. You know, I don't like cats, but I'm listening to you all those years about cats. I've got a cat that can open doors. He can close doors. He'll sit down and give you his paw, and he'll talk to you.
 
 [00:22:52] Art Bell:  
+And you-
+
+[00:22:52] Caller 5:  
+It's amaz-
+
+[00:22:52] Art Bell:  
 And you still don't like cats?
 
 [00:22:54] Caller 5:  
 I love them now.
+
+[00:22:55] Art Bell:  
+Uh-huh.
 
 [00:22:56] Caller 5:  
 This one, this little guy, changed my attitude a lot.
@@ -378,6 +390,9 @@ Kind of noise, yes.
 
 [00:27:45] Caller 7:  
 Oh my God, you know, and it wouldn't stop. I thought, "Is it a rusty door? Is it? You know, I mean, what is this?"
+
+[00:27:51] Art Bell:  
+Mm-hmm.
 
 [00:27:51] Caller 7:  
 I look out and there's this goose.
@@ -1601,10 +1616,13 @@ Well, because the church has never had women priests, and even the Blessed Mothe
 Well, at the expense of repetitiveness, why?
 
 [01:38:39] Rama P. Coomaraswamy:  
-Why? Because,
+Why?
+
+[01:38:41] Art Bell:  
+Mm-hmm.
 
 [01:38:41] Rama P. Coomaraswamy:  
-In a sense, there is a hierarchy in spiritual matters, and while God Himself, in Himself, may not have any sexual characteristics as such, certainly in His son, our Lord Jesus Christ, he is male, and he is the ideal priest. If you like, he's the priest of priests.
+Because, in a sense, there is a hierarchy in spiritual matters, and while God Himself, in Himself, may not have any sexual characteristics as such, certainly in His son, our Lord Jesus Christ, he is male, and he is the ideal priest. If you like, he's the priest of priests.
 
 [01:39:11] Art Bell:  
 Right.
@@ -1727,7 +1745,10 @@ Many times women are much more saintly than men.
 Saintly.
 
 [01:47:40] Rama P. Coomaraswamy:  
-But because the priesthood depends upon trying our best to be Christlike, it does involve maleness.
+But because the priesthood depends upon trying our best to be Christlike, it does involve-
+
+[01:47:53] Art Bell:  
+Maleness.
 
 [01:47:54] Rama P. Coomaraswamy:  
 The male.
@@ -1859,7 +1880,16 @@ did not involve connecting up the spinal cord.
 Right.
 
 [01:51:23] Rama P. Coomaraswamy:  
-And if you take Reeve for instance, poor man, yeah, it would be the connecting up of the spinal cord, which would have returned him to a functional state.
+And if you take Reeve for instance, poor man-
+
+[01:51:28] Caller 15 (Michael):  
+Yeah.
+
+[01:51:30] Rama P. Coomaraswamy:  
+it would be the connecting up of the spinal cord, which would have returned him to a functional state.
+
+[01:51:39] Caller 15 (Michael):  
+Uh-huh.
 
 [01:51:40] Art Bell:  
 But he still seemed to have a soul.
@@ -2045,10 +2075,7 @@ And my question is for the father: Is what kind of evil does he think is present
 Well, I don't know that I can label a kind of evil. Certainly, there is evil in the church today because you should judge the tree by its fruits. But when you say what kind of evil, that's a hard question because there's so many kinds. Not everybody in the post-conciliar church is to the same degree involved in evil. Some more, some less. So it's a very difficult question to answer in terms of what kind of evil,
 
 [02:00:45] Art Bell:  
-The whole area is difficult because there's this silly free will thing, and I don't know how you delineate between free will and external evil influence.
-
-[02:01:00] Art Bell:  
-How do you?
+The whole area is difficult because there's this silly free will thing, and I don't know how you delineate between free will and external evil influence. How do you-
 
 [02:01:00] Rama P. Coomaraswamy:  
 That's also true.

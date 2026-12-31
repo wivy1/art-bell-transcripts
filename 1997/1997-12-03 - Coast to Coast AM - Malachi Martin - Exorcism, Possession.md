@@ -158,7 +158,7 @@ Yeah, I'm sure you have.
 So I was, it was an amazing.
 
 [00:07:55] Malachi Martin:  
-You couldn't do it. It means it's rather difficult. You are a master of words.
+If you couldn't do it, it means it's rather difficult. You are a master of words.
 
 [00:08:00] Art Bell:  
 There really are some things that words there are not words for.
@@ -1486,7 +1486,7 @@ I have always wondered the same thing, Art. I have no answer to it at all. I hav
 I've never heard of it. Oh, I've heard of a banshee.
 
 [01:24:58] Malachi Martin:  
-Exist certain families, certain old Celtic families still existing in Ireland. When a prominent member is dying or dead, this woman is heard crying, and it's too frequent a happening to deny it. We don't know what. I had a very, very irate uncle on my mother's side who was a who became an atheist by the way, and when I brought this up to him, he said, "No, that's the female hare in heat." But it's too established the fact that there are families and there's this peculiar wailing and ululating, as they say in Gaelic, at the death of a member.
+Exist certain families, certain old Celtic families still existing in Ireland. When a prominent member is dying or dead, this woman is heard crying, and it's too frequent a happening to deny it. We don't know what. I had a very, very irate uncle on my mother's side who was a who became an atheist by the way, and when I brought this up to him, he said, "No, that's the female hare in heat." But it wasn't. It's too established the fact that there are families and there's this peculiar wailing and ululating, as they say in Gaelic, at the death of a member.
 
 [01:25:39] Art Bell:  
 Tell you a pretty strange story, Father. In Miami, it broke the day before yesterday. A woman dressed entirely in black, with no identification whatsoever, yes, fell from the sky. The authorities have checked with airlines, with flight plans that have been filed, blah blah blah. No identification on the woman. They have no idea who she is. She literally fell from the sky, hit a picket fence, was cut in two.
@@ -1807,10 +1807,16 @@ Slow down. 217 East
 Apartment 2A as in Apple.
 
 [01:36:53] Art Bell:  
-Oh yeah.
+Wait a minute here.
 
 [01:36:54] Malachi Martin:  
-Then I download all my messages, my email, continuously. I don't answer them all because sometimes they exceed 300 a week.
+Then I download all my messages, my email,
+
+[01:37:01] Art Bell:  
+Right.
+
+[01:37:02] Malachi Martin:  
+Continuously. I don't answer them all because sometimes they exceed 300 a week.
 
 [01:37:07] Art Bell:  
 I understand.
@@ -2125,19 +2131,13 @@ That's right.
 And Kevin, listening to KEX in Portland, wants to know what does a close friend of the Pope buy him for Christmas?
 
 [01:47:28] Malachi Martin:  
-Well, if he really knows him, and he knows he shaves, does he use an electric razor?
-
-[01:47:35] Art Bell:  
-It's as simple as that.
-
-[01:47:38] Malachi Martin:  
-Or slippers, bedroom slippers,
+Well, if he really knows him, and he knows he shaves, does he use an electric razor? It's as simple as that. Or slippers, bedroom slippers.
 
 [01:47:42] Art Bell:  
-Or if he uses T-shirts,
+Uh-huh.
 
-[01:47:42] Malachi Martin:  
-One Pope did, oh, mind you, use T-shirts, valued cotton, Egyptian cotton T-shirts, things like that.
+[01:47:43] Malachi Martin:  
+Or if he uses T-shirts. One Pope did, oh, mind you, use T-shirts and valued cotton, Egyptian cotton T-shirts, things like that.
 
 [01:47:57] Art Bell:  
 I see.
@@ -2830,10 +2830,10 @@ He did have some amazing formulas that those that he came up with
 Utterly amazing, and it was a gift. There's no doubt about it. Now look, I knew a few people in Ireland, the old Ireland I was born in the 1920s and '30s, who had extraordinary gifts too of curing, healing by touch, and who also could tell you what's going to happen to you on the morrow. These gifts, and I've met them in days past of the world I have lived in, but never so much in my youth in Ireland when life was much simpler. These gifts exist. There's no doubt. Edgar Cayce is an outstanding example of extraordinary psychic gifts.
 
 [02:10:28] Caller 11 (Tom):  
-Definitely great gifts from God,
+Definitely great gifts from God, I would say.
 
 [02:10:31] Malachi Martin:  
-Obviously. Yeah, obviously, anything good comes from God.
+Yeah, obviously, anything good comes from God.
 
 [02:10:34] Caller 11 (Tom):  
 Okay, I have one more question, if I could.

@@ -1819,7 +1819,13 @@ I must be in a funeral home.
 Yes.
 
 [01:35:42] Caller 14:  
-I said, "I didn't come to view the body, but if it'll make you feel better, I will." Says, "I need to get some information out of you, and maybe do I need to do that?" You know, it's the first time I've really been in one. Yeah. And he says, "Well, he's got this. He's older. He's got this British accent. He says, "No, you don't have to view the body." Well, good because I really don't want to. So we're talking. I said, "Do you do you know the address of this place?" And he says, "The address?" I said, "Yeah, you know, like blah blah blah blah, thirty fourth Street." He says, "Well," I said, "Well, maybe we could look it up in the phone book. Do you have a phone book?" And he says, "Phone book? You like that? Like what?" Oh, you don't have a phone book? Right? You've got to have a phone book. Where's your phone? Well, he he still acts like he doesn't know what I'm talking about. So I decide, well, maybe he's drunk.
+I said, "I didn't come to view the body, but if it'll make you feel better, I will." Says, "I need to get some information out of you, and maybe do I need to do that?" You know, it's the first time I've really been in one. Yeah. And he says, "Well, he's got this. He's older. He's got this British accent. He says, "No, you don't have to view the body." Well, good because I really don't want to. So we're talking. I said, "Do you do you know the address of this place?" And he says, "The address?" I said, "Yeah, you know, like blah blah blah blah, thirty fourth Street." He says, "Well," I said, "Well, maybe we could look it up in the phone book. Do you have a phone book?" And he says, "Phone book? You like that? Like what?" Oh, you don't have a phone book? Right? You've got to have a phone book. Where's your phone? Well, he he still acts like he doesn't know what I'm talking about. So-
+
+[01:36:35] Art Bell:  
+Yeah.
+
+[01:36:35] Caller 14:  
+I decide, well, maybe he's drunk.
 
 [01:36:37] Art Bell:  
 Like you're from another planet, or-
@@ -2191,13 +2197,16 @@ Fly down.
 Yeah, and nearly miss my nose. It was a Visine bottle, and it. I thought the people who had rented the upstairs loft to were still were home when I went up there. There was nobody there. There's only one way up.
 
 [01:49:12] Art Bell:  
-So, what have you done?
-
-[01:49:14] Art Bell:  
-I mean, are you still?
+So, what have you done? I mean, are you still-
 
 [01:49:17] Caller 16:  
-No, no, no, no. I've moved out of that place. And the computer. The computer's in storage. All I have is the printout of what what I have. Right now. And we-
+No, no, no, no. I've moved out of that place.
+
+[01:49:19] Art Bell:  
+And the computer?
+
+[01:49:20] Caller 16:  
+The computer's in storage. All I have is the printout of what what I have. Right now. And we-
 
 [01:49:29] Art Bell:  
 You know, the sequel to what you just told me would be, you die.

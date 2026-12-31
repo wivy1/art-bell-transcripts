@@ -1071,14 +1071,29 @@ Sure.
 [01:12:38] Caller 8 (Gary):  
 I was wondering your book and Betty Eadie's book were so similar in certain ways with the beings of light and the box of knowledge and stuff, how many other people do you know through you know association that have the near-death experiences that seen that same stuff?
 
-[01:12:58] Dannion Brinkley:  
-Yes, impression. Hundreds, hundreds.
+[01:12:58] Art Bell:  
+Yes, good question.
 
-[01:12:59] Caller 8 (Gary):  
+[01:12:58] Dannion Brinkley:  
+Hundreds.
+
+[01:12:59] Art Bell:  
+Hundreds?
+
+[01:13:00] Dannion Brinkley:  
+Hundreds.
+
+[01:13:00] Caller 8 (Gary):  
 Was it really?
 
 [01:13:01] Dannion Brinkley:  
-I am not nothing exceptional, Gary. Okay, I have when that first happened to me because it was so long ago, you know. And but there I have come across people, you know. I've researched this for 22 years and looked at it, and I've been in 10 countries and talked to more than 600 people. I've been a hospice volunteer for 19 years and been with 160 people and more than 250 people in various stages of leaving this world. The commonalities and the things of, like, I've heard the center program that I was talking about earlier.
+I am not nothing exceptional, Gary.
+
+[01:13:04] Caller 8 (Gary):  
+Okay.
+
+[01:13:04] Dannion Brinkley:  
+I mean, I have- when that first happened to me because it was so long ago, you know. And but there I have come across people, you know. I've researched this for 22 years and looked at it, and I've been in 10 countries and talked to more than 600 people. I've been a hospice volunteer for 19 years and been with 160 people and more than 250 people in various stages of leaving this world. The commonalities and the things of, like, I've heard the center program that I was talking about earlier.
 
 [01:13:35] Caller 8 (Gary):  
 Yes,

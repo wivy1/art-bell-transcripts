@@ -1673,7 +1673,13 @@ New Delhi.
 That's right.
 
 [02:26:52] Caller 15 (James):  
-And there was a very very brief.
+And-
+
+[02:26:54] Art Bell:  
+There was a-
+
+[02:26:54] Caller 15 (James):  
+The very, very brief-
 
 [02:26:56] Art Bell:  
 There was oh no, there was a defector.

@@ -272,10 +272,22 @@ Okay.
 I'm going to have to say that what you sent me in a fax had nothing to do with reverse speech, at least according to the fax. What you said is that you have.
 
 [00:18:23] Richard C. Hoagland:  
-Well, if you look at the bottom of the second page, in fact, it does. That's what tipped me off. The top of my NSA sources who confirmed what is.
+Well, if you look at the bottom of the second page, in fact, it does. That's what tipped me off to talk to my NSA sources
+
+[00:18:28] Art Bell:  
+Right, but, but, but-
+
+[00:18:28] Richard C. Hoagland:  
+Who confirmed what is-
 
 [00:18:30] Art Bell:  
-Okay, that's what I want to get to. Okay. You've got NSA sources.
+Okay, that's what I want to get to.
+
+[00:18:32] Richard C. Hoagland:  
+Okay.
+
+[00:18:32] Art Bell:  
+You've got NSA sources.
 
 [00:18:34] Richard C. Hoagland:  
 Yes.
@@ -287,7 +299,19 @@ That say what?
 All right. They say that today's Korean missile test was not a test, but in fact it was a failed attempt to take out a Japanese nuclear reactor, and for some reason the shot two shots, not one missile, but two failed.
 
 [00:18:52] Art Bell:  
-It was two missiles. Now at first I heard it was a single stage missile. They reported that came down in between Korea and Japan. Then the latter reports that no, it was a two-stage missile. On stage one went in between Korea and Japan, and stage two went over Japanese airspace and into the drink.
+It was two missiles?
+
+[00:18:53] Richard C. Hoagland:  
+It was two miss-
+
+[00:18:53] Art Bell:  
+Now at first I heard it was a single stage missile. They reported that came down in between Korea and Japan.
+
+[00:19:01] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:19:01] Art Bell:  
+Then the latter reports that no, it was a two-stage missile. Stage one went in between Korea and Japan, and stage two went over Japanese airspace and into the drink.
 
 [00:19:14] Richard C. Hoagland:  
 Well, I mean, look, if you haven't declared war against Japan, does it make any sense that you're going to fire a missile that you know is going to go over? I mean, your Cuba, Florida analogy was very appropriate.
@@ -728,7 +752,7 @@ It's just a matter of choice. I have only there's only two projects, big project
 Starman, I know about.
 
 [00:51:01] Ed Dames:  
-Starman is there, and that's our biggest and our most important book. You know, we've gone on to locate Amelia Earhart's Lockheed Electra wreckage.
+Starman is there, and that's our biggest and our most important. But, you know, we've gone on to locate Amelia Earhart's Lockheed Electra wreckage.
 
 [00:51:11] Art Bell:  
 Oh yeah, tell everybody about that. This is so much lighter.
@@ -1444,7 +1468,7 @@ My question is, earlier in the program, Mr. Dames said that there would be a war
 No, I don't have any specific information about that.
 
 [01:32:35] Caller 5:  
-Okay, sir.
+Okay, well-
 
 [01:32:37] Art Bell:  
 Answer straight out. In other words, you see a war, and I pressed you a little, and you said Eastern Europe. Now that covers a lot of bases.
@@ -1669,10 +1693,10 @@ Yeah, okay. And so what I said is, well, maybe we move it out to sea or stall it
 I think our minds are so fallible. I know that mine is. That I don't trust it, Art. I just don't trust it. I mean I trust my heart to some degree, but these puny minds that we have they make a whole lot of mistakes.
 
 [01:44:31] Art Bell:  
-Yeah, yeah, yeah. First-time caller line. You're on the air with Major Ed Dames and Art Bell.
+Yeah, yeah, yeah. First-time caller line. You're on the air with Major Ed Dames and Art Bell. Hello.
 
 [01:44:38] Caller 9 (Paula):  
-Hello. Let me turn my radio down real quick.
+Let me turn my radio down real quick.
 
 [01:44:39] Art Bell:  
 Yep. Do that.
@@ -1684,7 +1708,7 @@ Hi, Art.
 Yes.
 
 [01:44:42] Caller 9 (Paula):  
-Paula from Hawaii.
+This is Paula from Hawaii.
 
 [01:44:43] Art Bell:  
 Hi, Paula. How are the islands?
@@ -1786,7 +1810,13 @@ Yeah.
 Well, Frederick Lenz had a seizure the night that he died. The seizure caused him to gasp for air. He started choking, and he could not breathe. And he bolted for the door to get some fresh air. And that's when he had the accident, falling into the water. He was conditioned to have a seizure for two reasons. He had the night that he had the seizure. He was not abusing any substances whatsoever, but he had in the past a history of substance abuse, which set him up for this evening that he died. In fact, there was a flashing light. We did not investigate whether it was a television screen or a large overhead New Age type of light. But this flashing caused a seizure. It actually catalyzed the seizure.
 
 [01:52:27] Art Bell:  
-Actually, flashing can cause epileptic fits, I believe, and in children, particularly
+Actually, flashing can cause epileptic fits, I believe, and they proved that in Japan.
+
+[01:52:31] Ed Dames:  
+Well, it can cause in children, particularly.
+
+[01:52:33] Art Bell:  
+Yeah.
 
 [01:52:35] Ed Dames:  
 After children reach a certain age, that generally stops, and the frequency of that kind of seizure goes way down, unless you have some damage, and substance abuse can do that.
@@ -2292,7 +2322,13 @@ Absolutely correct. Yes, and held very tightly by popes who will not let it go. 
 Yes, yeah. In fact, I talked with him on your show once.
 
 [02:10:33] Art Bell:  
-Yes, that's right. Who, in fact, has had a light stroke, and we continue to get reports that he's holding his own. That's all I can tell everybody. I'm sorry. I wish I knew more. I don't. They're holding all the information very close to their chest back there. You want to know something? Father Martin knows the third secret of Fatima, and he said- I'll tell you what he said, Ed. He said, "If you can imagine the worst, it's worse than that." That's what he said.
+Yes, that's right. Who, in fact, has had a light stroke, and we continue to get reports that he's holding his own. That's all I can tell everybody. I'm sorry. I wish I knew more. I don't. They're holding all the information very close to their chest back there.
+
+[02:10:47] Ed Dames:  
+You want to know something?
+
+[02:10:48] Art Bell:  
+Father Martin knows the third secret of Fatima, and he said- I'll tell you what he said, Ed. He said, "If you can imagine the worst, it's worse than that." That's what he said.
 
 [02:11:01] Ed Dames:  
 Now, do you think it's a complex of things or just a single thing?

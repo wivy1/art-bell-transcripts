@@ -794,10 +794,10 @@ Yeah, and I think it's what is actually telling us that there is a meteor coming
 Well, now that I don't know, where is it going to land?
 
 [00:40:43] Caller 12:  
-In the city of seven hills, on
+In the city of seven hills, on Rome?
 
 [00:40:45] Art Bell:  
-Rome. Rome, it's going to hit Rome.
+Rome, it's going to hit Rome.
 
 [00:40:47] Caller 12:  
 That's what I believe it's saying.

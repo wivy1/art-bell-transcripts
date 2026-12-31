@@ -29,7 +29,13 @@ Stay good and close to the phone for me.
 What's that?
 
 [00:09:30] Art Bell:  
-That's better. There we go. Okay, so that was the mental preparation and physical. But I mean, did you? How did you go about documenting the fact that you were going to do this? Who was watching you? Who was anything over you?
+That's better.
+
+[00:09:31] Vincent Lords:  
+There we go.
+
+[00:09:31] Art Bell:  
+Okay, so that was the mental preparation and physical. But I mean, did you? How did you go about documenting the fact that you were going to do this? Who was watching you? Who was anything over you?
 
 [00:09:45] Vincent Lords:  
 Gentleman by the name of Doctor Silkeni was my mentor through this, to assist me in this, making the coffin, the preparations, the.
@@ -1424,10 +1430,10 @@ Well, that figures. I mean, those who interpret literally and take every word to
 Well, I don't expect everyone to accept this. It will for the people that newly find this out. It'll affect them emotionally, mentally, spiritually, such that after they know, after they learn it, it will take at least a few weeks or a few months for them to absorb it completely and accept it wholeheartedly. Simply because it'll change their ideas of how they look at everything and everybody. It really just it pulls the rug out right out from underneath what you feel is.
 
 [01:31:08] Art Bell:  
-It would if you believed it were true.
+It would if you believed it were true. It sure would.
 
-[01:31:10] Mark Hazlewood:  
-It sure would. Yeah, if you reach that level of clarity, if you look at the subject close enough, that's what that's the process. I know what happened to me when I first developed the clarity. It took quite a while before you know I turned around and in a way embraced it and accepted it. It just changes so many things in your mind and life.
+[01:31:12] Mark Hazlewood:  
+Yeah, if you reach that level of clarity, if you look at the subject close enough, that's what that's the process. I know what happened to me when I first developed the clarity. It took quite a while before you know I turned around and in a way embraced it and accepted it. It just changes so many things in your mind and life.
 
 [01:31:35] Art Bell:  
 Mark, maybe it's my mission in life ultimately to talk this baby in, and maybe that's what I'm here for.
@@ -2366,7 +2372,19 @@ Well, I don't think that Planet X is the only message of its kind out there by a
 You would not be one to build a dome home?
 
 [02:32:24] Art Bell:  
-No, no, I don't think so. I absolutely love it where I am. It's been great to me, and if it's going to be an ocean for a while, then I'll go with the fishes.
+No. Uh-uh.
+
+[02:32:25] Mark Hazlewood:  
+No?
+
+[02:32:26] Art Bell:  
+Nope, I don't think so. I absolutely
+
+[02:32:28] Mark Hazlewood:  
+Well-
+
+[02:32:28] Art Bell:  
+love it where I am. It's been great to me, and if it's going to be an ocean for a while, then I'll go with the fishes.
 
 [02:32:39] Mark Hazlewood:  
 You know, my father, he would not make a decision based on anything I've done. In fact, even before I read this book, he decided he was probably more than likely going to move up into a rural area, maybe in Wyoming, Montana, and I believe now he's made his decision to do that, and it wasn't based on you know anything that I've written, but he wants to build a log cabin. He doesn't care about no.

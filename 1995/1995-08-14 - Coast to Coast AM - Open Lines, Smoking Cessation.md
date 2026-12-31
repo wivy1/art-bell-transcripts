@@ -154,19 +154,28 @@ Right.
 And I've been to Hiroshima, and what people just don't understand is that the H-bomb ended up giving the Japanese a way out-a very honorable way out, which is very important to them in their culture.
 
 [00:26:44] Art Bell:  
-Remember, it was the A-bomb.
+Remember, it was the A-bomb, not the H-bomb.
 
 [00:26:45] Caller 2 (Sean):  
-Sorry, the H-bomb.
+All right, I'm sorry, the H-bomb.
+
+[00:26:47] Art Bell:  
+Uh-huh.
 
 [00:26:47] Caller 2 (Sean):  
-Huh. Yeah, the A-bomb gave them a way out.
+Or- yeah, the A-bomb.
 
-[00:26:50] Art Bell:  
-Yes.
+[00:26:49] Art Bell:  
+Gave them a way out. Yes.
 
 [00:26:50] Caller 2 (Sean):  
-And another point I'd like to make, as far as kids and drugs, a lot of kids are being sent to school with Ritalin, which is a drug, and being told that, you know, they have to change their mood because their teachers can't handle them, and this is education.
+And-
+
+[00:26:51] Art Bell:  
+Sure.
+
+[00:26:51] Caller 2 (Sean):  
+Another point I'd like to make, as far as kids and drugs, a lot of kids are being sent to school with Ritalin, which is a drug, and being told that, you know, they have to change their mood because their teachers can't handle them, and this is education.
 
 [00:27:08] Art Bell:  
 Yeah, but in some cases, sir, it is true. Ritalin is not all the bad drug that it's made out to be, and it helps a lot of children that otherwise would be not manageable to be manageable.
@@ -1561,10 +1570,10 @@ And I have tried probably every different way there is to quit smoking, and I ha
 Right.
 
 [01:29:13] Caller 22 (Heidi):  
-And you begin to- you follow the directions. It's really important because you can.
+And you begin to- you follow the directions. It's really important because you can, like-
 
 [01:29:19] Art Bell:  
-I've tried it. I should-
+I've tried it. I should tell you.
 
 [01:29:20] Caller 22 (Heidi):  
 You tried it?
@@ -1774,13 +1783,13 @@ But this is not- This is. I think it's funny because the guys like to say, you k
 All right, well, thank you very much for the call, and I don't have anything against Shannon Faulkner. I just- I guess I'm sorry to see some of the traditional all-male bastions fall. That's all. And I have no joy really in seeing her fail, or seeing her get in trouble or anything else. But what's the matter with having some places that are all male or all female? And they've got plenty of those. And do you see guys crashing into those schools trying to get in? No, you don't. East of the Rockies, you're on the air.
 
 [01:36:38] Caller 24:  
-Hey, good morning, Mr. Bell.
+Hi, good morning, Mr. Bell.
 
 [01:36:39] Art Bell:  
 Hi there.
 
 [01:36:40] Caller 24:  
-Hey, I've been listening to you for quite a bit, and I've heard that you're interested in UFOs and that type of phenomenon.
+Say, I've been listening to you for quite a bit, and I've heard that you're interested in UFOs and that type of phenomenon.
 
 [01:36:50] Art Bell:  
 I am.

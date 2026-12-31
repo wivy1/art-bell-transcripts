@@ -1956,7 +1956,13 @@ Well, yeah, I think it's unlikely to begin with. You know, asteroids have all so
 All it takes is a little bug.
 
 [03:04:19] Seth Shostak:  
-Yeah. Well, yeah, but it has to be a little bug that knows enough about your biology to do something to it. Remember, all the things that attack you we've co-evolved with all the illnesses that we get here, right, all the infections and so on, we've been sharing this planet for three and a half, four billion years with all these life forms. So when you get a cold, it's bad for you, but it's good for the virus that produces the cold because it makes more of itself, and that's its day job, right? So, you know, so we have this mutual evolution in which we've coevolved with all these things. Whereas something coming from another world, it doesn't know anything about our biology, so it's not entirely clear that it's likely that it would become a pathogen. You know, it might be a poison, but a pathogen, something that can actually attack your I don't know your body somehow. It needs to know something about your body, otherwise, it's not likely to be you know able to do that. Nevertheless-
+Yeah. Well, yeah, but it has to be a little bug that knows enough about your biology to do something to it. Remember, all the things that attack you we've co-evolved with all the illnesses that we get here,
+
+[03:04:32] Art Bell:  
+Mm-hmm.
+
+[03:04:32] Seth Shostak:  
+Right, all the infections and so forth, we've been sharing this planet for three and a half, four billion years with all these life forms. So when you get a cold, it's bad for you, but it's good for the virus that produces the cold because it makes more of itself, and that's its day job, right? So, you know, so we have this mutual evolution in which we've coevolved with all these things. Whereas something coming from another world, it doesn't know anything about our biology, so it's not entirely clear that it's likely that it would become a pathogen. You know, it might be a poison, but a pathogen, something that can actually attack your I don't know your body somehow. It needs to know something about your body, otherwise, it's not likely to be you know able to do that. Nevertheless-
 
 [03:05:13] Art Bell:  
 Well, aren't there a lot of viruses that adapt almost immediately? What are they, chimeras?

@@ -635,6 +635,12 @@ I think that's a superb idea. Do you think this administration, as I asked the l
 I think the international ought to stay out of it. I think it's the Iraqi people. I think it's something that's just due, and they ought to be the ones that that has to say what to do with them.
 
 [00:32:24] Art Bell:  
+All right.
+
+[00:32:25] Caller 13:  
+Yeah.
+
+[00:32:25] Art Bell:  
 All right, all right. Thank you. Listen, I hope that some people of substance are listening this morning and listening to this random sample of opinion because it's very strong. It's obvious to me the American people would like to see him tried in his own land by his own people for the crimes he committed against them. So, are you listening out there? You're on the air, Coast to Coast AM with Art Bell. Where are you calling from?
 
 [00:32:52] Caller 14:  

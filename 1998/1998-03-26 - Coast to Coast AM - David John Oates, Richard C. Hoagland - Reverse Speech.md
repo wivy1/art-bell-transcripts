@@ -2011,10 +2011,10 @@ Yeah, I'm with you
 At very different levels of the agency.
 
 [01:40:46] Art Bell:  
-No, I'm with you.
+No, I'm with you. That's the thing that got-
 
 [01:40:47] Richard C. Hoagland:  
-That's the thing we've got. It's the Gestalt. And when you say certain, no, I am not certain. Please do not interpret my enthusiasm for this as certainty. What it is is apprehension that we're going to be given the shaft once again. Because if anything, what this is revealing is that the Doctor Malin, who's you know, talking to Linda in forward speech about numbers and orbits and you know miss distances, is not the same Malin who secretly is worshipping a goddess and thinks he's going to go meet the father in the light when he flies over the face of Cydonia.
+You know, in other words, it's, it's the Gestalt. And when you say certain, no, I am not certain. Please do not interpret my enthusiasm for this as certainty. What it is is apprehension that we're going to be given the shaft once again. Because if anything, what this is revealing is that the Doctor Malin, who's you know, talking to Linda in forward speech about numbers and orbits and you know miss distances, is not the same Malin who secretly is worshipping a goddess and thinks he's going to go meet the father in the light when he flies over the face of Cydonia.
 
 [01:41:19] Art Bell:  
 Okay.
@@ -3345,7 +3345,7 @@ It was, but it was very powerful. It was really good, really good. I stayed up a
 Well, all right then. Good. Give me your impressions.
 
 [02:40:22] Caller 9 (Chuck):  
-Well, I think that when the interpretation, I like the interpretation of the way he interprets it and the different spin that he puts on it. I know sometimes you can't. I don't know. He takes it off in a different direction sometimes, and I just look like maybe not.
+Well, I think that when the interpretation, I like the interpretation of the way he interprets it and the different spin that he puts on it. I know sometimes you can't. I don't know. He takes it off in a different direction sometimes, and I just look like, maybe, maybe not.
 
 [02:40:46] Art Bell:  
 Yeah. Okay.

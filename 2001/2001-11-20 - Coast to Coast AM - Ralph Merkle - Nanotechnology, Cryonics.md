@@ -156,8 +156,8 @@ But now you believe it to be a fact, right? Genesis, what you read in Genesis, t
 [00:18:05] Caller 2:  
 No, if they can prove that man you know predates our current views, it doesn't refute Genesis. It just shows that we haven't fully, you know, uncoded Genesis and fully interpreted it.
 
-[00:18:17] Art Bell:  
-I see. So we haven't quite read it right.
+[00:18:16] Art Bell:  
+I see. I see. So we haven't quite read it right.
 
 [00:18:19] Caller 2:  
 True. Yeah.
@@ -436,7 +436,19 @@ I knew it.
 Because who was in charge of Iron Chef? William Shatner. William Shatner was on the Iron Chef.
 
 [00:26:23] Art Bell:  
-J.C. J.C. J.C. Goodbye. J.C. Goodbye. J.C. You're fading away. You're fading away. You're going. You're gone. That would be my limit of J.C. for tonight. First-time caller line. You're on the air. Hello.
+J.C.
+
+[00:26:23] Caller 3 (J.C.):  
+That's what I'm talking about!
+
+[00:26:24] Art Bell:  
+J.C.
+
+[00:26:25] Caller 3 (J.C.):  
+I'm talking about them glorifying food over the work of the Lord!
+
+[00:26:26] Art Bell:  
+J.C., goodbye. Goodbye. J.C. You're fading away. You're fading away. You're going. You're gone. That would be my limit of J.C. for tonight. First-time caller line. You're on the air. Hello.
 
 [00:26:42] Caller 4 (Valerie):  
 Hello. I'm just giggling. I can't help it.
@@ -1297,7 +1309,13 @@ Buy you a little time, yes, but three weeks-that would be a bit of a stretch.
 But that really could come to pass. In other words, your system, your brain, and all parts of your body would continue to get oxygen, even though your heart had stopped. So, basic bodily functions would continue.
 
 [01:26:27] Ralph Merkle:  
-Exactly. You buy time. You buy enough time to get to the emergency room. You buy enough time for the doctor to examine you, to look at you, to see what was going on, to fix up whatever the problem was.
+Exactly. You buy time. You buy enough time to get to the emergency room. You buy enough time for the doctor to examine you,
+
+[01:26:34] Art Bell:  
+Oh, that's incredible.
+
+[01:26:34] Ralph Merkle:  
+To look at you, to see what was going on, to fix up whatever the problem was.
 
 [01:26:39] Art Bell:  
 Wow.
@@ -1843,13 +1861,19 @@ Alcor has, for many years, used glycerol, which is antifreeze, basically, and in
 Really?
 
 [01:56:03] Ralph Merkle:  
-Yes. I mean, that really was the problem.
+Yes.
+
+[01:56:03] Art Bell:  
+I mean, that really was the problem.
+
+[01:56:05] Ralph Merkle:  
+Very good.
 
 [01:56:05] Art Bell:  
-So, in other words, people frozen today have a much better shot than people frozen over the last.
+So, in other words, people frozen today have a much better shot than people frozen over the last ten-
 
 [01:56:10] Ralph Merkle:  
-There's lively debate about that because, of course, we don't know, in some ultimate sense, if you want to. Well, think of it this way: What are the correct clinical trials to evaluate cryonics? I mean, if you were to sit down and say, "Okay, let's do this by the book," and the answer, of course, is you would select some subjects, you would freeze them, you would wait 100 years for this advanced future technology, this advanced medical capability we've been talking about, and then you would see if that technology could reverse the damage. Now, the correct answer to "Does cryonics work?" is to say the clinical trials are in progress. Come back in a century, and we'll give you a reliable answer. It's quite literally the case that what we have to do is decide whether we want to be part of the experimental group or the control group. That's the decision we have to make, and we have to make it before we finish the clinical trials. So, it might be that indeed future medical technology is able to reverse extensive damage, or it might be that you have to be much more careful. We don't know at this point in time.
+Now, there's lively debate about that because, of course, we don't know, in some ultimate sense, if you want to. Well, think of it this way: What are the correct clinical trials to evaluate cryonics? I mean, if you were to sit down and say, "Okay, let's do this by the book," and the answer, of course, is you would select some subjects, you would freeze them, you would wait 100 years for this advanced future technology, this advanced medical capability we've been talking about, and then you would see if that technology could reverse the damage. Now, the correct answer to "Does cryonics work?" is to say the clinical trials are in progress. Come back in a century, and we'll give you a reliable answer. It's quite literally the case that what we have to do is decide whether we want to be part of the experimental group or the control group. That's the decision we have to make, and we have to make it before we finish the clinical trials. So, it might be that indeed future medical technology is able to reverse extensive damage, or it might be that you have to be much more careful. We don't know at this point in time.
 
 [01:57:30] Art Bell:  
 But if you're considering doing this and you're signed up, I'm sure you would err on the side of being much more careful.
@@ -2338,7 +2362,13 @@ Oh yeah, that's good.
 Well, as long as there's some specific thing you can describe, basically you can have advice that says, "Hey, I don't want to be thawed out until we've reached the moons of Jupiter or we've made it to Alpha Centauri or whatever." And pretty obviously, you could have some leave some instructions that say these are your wishes and that that's what you'd prefer to do. I personally am a little hesitant to try and second guess things too much, so I might not go for that kind of thing. But it's certainly possible to do.
 
 [02:26:08] Caller 15 (Larry):  
-Also, go ahead. Is there any other known famous people that have allowed their identity to be revealed that are frozen. Besides that famous movie mogul from the '60s, that the rumor always says the one who made cartoons.
+Also-
+
+[02:26:09] Art Bell:  
+Go ahead.
+
+[02:26:10] Caller 15 (Larry):  
+Is there any other known famous people that have allowed their identity to be revealed that are frozen. Besides that famous movie mogul from the '60s, that the rumor always says the one who made cartoons.
 
 [02:26:24] Ralph Merkle:  
 Oh well, actually, normally I don't comment on who is and is not frozen. But in the case of Walt Disney, I think it's appropriate to say that, as far as anyone in the cryonics community can tell, he wasn't frozen.

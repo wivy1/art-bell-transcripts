@@ -212,10 +212,16 @@ Yeah. Well, they call those megatons. The kilotons means 1,000 tons. So 15 kilot
 Just a little bit of trivia, if there is such thing in this subject, I believe that we accidentally dropped two nuclear weapons on North Carolina.
 
 [00:32:12] Steven Starr:  
-Yes, there was an accident a B-52
+Mm-hmm.
+
+[00:32:13] Art Bell:  
+And-
+
+[00:32:13] Steven Starr:  
+Yes, there was an accident. A B-52
 
 [00:32:15] Art Bell:  
-Yeah
+Yes.
 
 [00:32:16] Steven Starr:  
 Had a what the end result was they back then they carried these multi megaton gravity bombs and a couple of them got loose and went down they have what they call permissive action links they're basically a safety device that are built into each weapon at least the United States has.
@@ -1328,10 +1334,10 @@ Yeah, if people remember what the Constitution is,
 Barely, barely, and that you know that's what tonight's show is all about.
 
 [02:11:32] Steven Starr:  
-Systematically destroyed.
+Yeah, it's been systematically destroyed, unfortunately.
 
 [02:11:34] Art Bell:  
-Yeah, fortunately, people don't remember the Constitution. They don't remember what really could happen, you know, with these weapons, and that's why we're doing what we're doing tonight.
+Yeah. People don't remember the Constitution. They don't remember what really could happen, you know, with these weapons, and that's why we're doing what we're doing tonight.
 
 [02:11:45] Steven Starr:  
 Right. Well, the Constitution is really was designed to protect the people from the government, and so we seem to have lost that protection.
@@ -1496,10 +1502,10 @@ Thank you.
 Yeah, I just wanted to say, with I assume that all of these generals and such, and all of these government aides that are all in charge of this nuclear football and all this nuclear ordinance, I would assume generally that they're part of the old guard from the fifty, sixty, seventies, and so I wanted to ask: with spending over $1 trillion to redo the nuclear arsenal, is this one of the biggest retirement sort of pension scandals we've ever seen since the F-22 scandal with Lockheed Martin, professor?
 
 [02:26:27] Steven Starr:  
-Well, I think that's an interesting way to look at it, you know. But the point is that it's a you know Eisenhower warned about the military-industrial complex back in the 1950s. He
+Well, I think that's an interesting way to look at it, you know. But the point is that it's a you know Eisenhower warned about the military-industrial complex back in the 1950s.
 
 [02:26:38] Art Bell:  
-Sure did,
+He sure did.
 
 [02:26:39] Steven Starr:  
 And you know this is what we see. It's well and alive and thriving. You know, I thought when you were asking your question, you were going to ask if whether or not these generals and all these people were aware of the information that I've been talking about. And I want to say emphatically that as far as I can tell, they're not. I've had a couple. I worked at the United Nations and testified, working with Switzerland, New Zealand, and Chile at a number in Geneva and New York about the effects of nuclear weapons. And I was able to question a couple of times representatives. The best example was when there was a joint presentation of the U.S. and Russia made a joint presentation in 2010 at the Non-Proliferation Treaty Review Conference about the New START Treaty. And I had a pass, so I got in and I sat down. And they didn't know who the hell I was. I was, I think, I sat with France Picard in front of me, so they took my question, and I'm sure they didn't like it. But they had the chief negotiators of START from the U.S. and Russia there. It was Rose Gottemoeller and Anatoly Antonov. And so I asked both of them. I said, "Are you aware of the recent studies that predict that the detonation of just a fraction of your strategic nuclear weapons would create like a global nuclear famine that caused most people on the planet to starve?" And they both said, "Oh no, we're not familiar with those."

@@ -885,10 +885,22 @@ Weather change. Well, you know, I can't really understand it because I was liste
 That the seas are warming up.
 
 [01:07:15] Caller 11 (Dwayne):  
-Yeah, that's a fact.
+Yeah, and that's a fact, he said.
 
 [01:07:16] Art Bell:  
-Well, they are changing temperature. Yeah, they are indeed changing. You might want to read this article so that you might fully understand what it would mean.
+Well, they are-
+
+[01:07:16] Caller 11 (Dwayne):  
+And I've heard that before.
+
+[01:07:17] Art Bell:  
+Changing temperature. Yeah, they are-
+
+[01:07:19] Caller 11 (Dwayne):  
+Now-
+
+[01:07:19] Art Bell:  
+Indeed changing. You might want to read this article so that you might fully understand what it would mean.
 
 [01:07:23] Caller 11 (Dwayne):  
 That could be, but how can it be? I say the seas are the majority of the Earth, as far as you know, as far as materials concerned on the earth, I mean the seas are a lot much bigger than the landmass.
@@ -3218,7 +3230,13 @@ And then let the rest of Europe freeze like a giant popsicle.
 I don't see it. Well, I don't think that the United States would allow everybody from the European continent to come over.
 
 [02:50:13] Art Bell:  
-I doubt that too. Although certainly to some degree we would have to open our borders, and you think we'd do it by committee, kind of like in *Big Bang*. Oh, jeez, pretty terrible. Do you? Well, okay, you are the last one to get a shot at this. This is a big bombshell kind of article. Do you think the American media will pick up on this and we'll see big stories later in the day today? It'll just flash around the world, or do you think it'll be buried like some old newspaper?
+I doubt that too. Although certainly to some degree we would have to open our borders, and you think we'd do it by committee, kind of like-
+
+[02:50:22] Caller 41 (Brennan):  
+Yeah.
+
+[02:50:22] Art Bell:  
+In *Deep Impact*. Oh, jeez, pretty terrible. Do you? Well, okay, you are the last one to get a shot at this. This is a big bombshell kind of article. Do you think the American media will pick up on this and we'll see big stories later in the day today? It'll just flash around the world, or do you think it'll be buried like some old newspaper?
 
 [02:50:45] Caller 41 (Brennan):  
 I don't think it's going to be released anytime soon.

@@ -593,10 +593,16 @@ Bipedal. I mean, these are for all the world Homo sapiens skeletons, but just ve
 Where are these being found?
 
 [00:49:47] Brad Steiger:  
-All over Southwest America, and Southwest California, Texas. In Texas, they found a cave that looked like it was a nursery for, and there a number of skeletal remains of giant females. And as I say, it happened to be naturally steam heat coming in there.
+All over. Southwest, American Southwest, California, Texas. In Texas, they found a cave that looked like it was a nursery for, and there a number of skeletal remains of giant females. And as I say, it happened to be naturally steam heat coming in there.
 
 [00:50:08] Art Bell:  
-But steam just isn't going to mix. In other words, these skeletal remains and footprints and all the rest of it, you're suggesting go back as much as say 250 million years, and maybe even that's only the beginning. So, you know, Christ was here what a couple thousand plus a few years ago, and that's thousand. You're talking about 250 million years. This wasn't just before Christ and Adam and Eve.
+Wait, but see,
+
+[00:50:08] Brad Steiger:  
+And it is-
+
+[00:50:08] Art Bell:  
+This just isn't going to mix. In other words, these skeletal remains and footprints and all the rest of it, you're suggesting go back as much as say 250 million years, and maybe even that's only the beginning. So, you know, Christ was here what a couple thousand plus a few years ago, and that's thousand. You're talking about 250 million years. This wasn't just before Christ and Adam and Eve.
 
 [00:50:31] Brad Steiger:  
 No, no. The footprints to and strata indicative of 250 million years. Those are the giant footprints that have been found. The skeletal remains seem to be much more recent, probably you know 100,000 or so years ago.

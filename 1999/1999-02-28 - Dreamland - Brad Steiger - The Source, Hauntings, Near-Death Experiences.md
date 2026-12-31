@@ -354,22 +354,10 @@ Oh my!
 She also saw things that really forced her to accept the unseen world. She had, as I did, growing up, a very religious, evangelical background. She married me with the understanding that I was going to be a minister and she would be the choir director. Well, I accepted another type of ministry, and she could never quite come to terms with that. But after living here, she realized that there was a much broader, more things on heaven and earth than I dreamt of in our philosophy.
 
 [00:48:44] Art Bell:  
-That's absolutely astounding. When she would get locked out, would she attempt to blame somebody else? Because you would think that would be the first. You'd reach out for the more logical explanation first. One of the kids came in, somebody snuck in and locked her out.
+That's absolutely astounding. When she would get locked out, would she attempt to blame somebody else? Because you would think that would be the first. You'd reach out for the more logical explanation first. One of the kids came in, somebody snuck in and locked her out or something, and-
 
 [00:48:59] Brad Steiger:  
-Well, except they were at school.
-
-[00:49:00] Art Bell:  
-They were at school.
-
-[00:49:01] Brad Steiger:  
-She would be home alone.
-
-[00:49:03] Art Bell:  
-She'd always be home alone,
-
-[00:49:04] Brad Steiger:  
-And of course there could be no explanation because someone would have to come to this door. This is an old house, you know. You had the big old keys. Someone would have to come to that door and turn the lock before she could be locked.
+Well, except they were at school. They were at school. She would be home alone. She'd always be home alone, and of course there could be no explanation because someone would have to come to this door. This is an old house, you know. You had the big old keys. Someone would have to come to that door and turn the lock before she could be locked.
 
 [00:49:16] Art Bell:  
 Of course. So do you think grandfather was trying to convince her or was upset with her?
@@ -708,7 +696,13 @@ And then your choice to become a transformed person and change your future. You 
 Well, then, here's my puzzlement. You've had a near-death experience. Sarah had one. Dan's had one. Dannion. I've never had one.
 
 [01:33:35] Brad Steiger:  
-But you were you served as the means that Sarah's experience, my experience, Dannion's experience, others' experiences are being shared. Once again, my friend, you're the conduit, and you don't have to have a near-death experience because you are now a part of Sarah's experience and my experience and Dannion's experience. You are a part of that. You just said it will never leave you. That was why Sarah told the story. That was why, because as I said, it now becomes a part of all of us. It becomes part of the common experience of everyone who heard her story.
+But you-
+
+[01:33:35] Art Bell:  
+So-
+
+[01:33:36] Brad Steiger:  
+Were- you served as the means that Sarah's experience, my experience, Dannion's experience, others' experiences are being shared. Once again, my friend, you're the conduit, and you don't have to have a near-death experience because you are now a part of Sarah's experience and my experience and Dannion's experience. You are a part of that. You just said it will never leave you. That was why Sarah told the story. That was why, because as I said, it now becomes a part of all of us. It becomes part of the common experience of everyone who heard her story.
 
 [01:34:17] Art Bell:  
 Well, I guess then, let me not ask about myself because I'll accept what you just said, or for that matter, my listeners. But what about the millions and millions of people out there who, believe it or not, don't listen to this program. Don't get exposed to this kind of material. Don't have NDEs. Never have the opportunity to see what could be or might be. Live their life, and just pass away. They have never had the same opportunity for corrective action, mid course correction, that somebody who's had an NDE has.
@@ -997,10 +991,10 @@ Yeah, this is Todd calling from Denver. How you doing, Brad?
 Hi, Todd.
 
 [02:09:43] Caller 2 (Todd):  
-Long time no hear. We've spoke before. Oh,
+Long time no hear. We've spoke before. Wha-
 
-[02:09:47] Art Bell:  
-I think we just lost you. He's on a cellular phone and kind of in and out. Are you there, caller? You're cutting out on us. Move a little bit. Good advice with a cellular phone. Move about a foot or two, and I think we've lost him, Brad.
+[02:09:49] Art Bell:  
+Uh-oh. I think we just lost you. He's on a cellular phone and kind of in and out. Are you there, caller? You're cutting out on us. Move a little bit. Good advice with a cellular phone. Move about a foot or two, and I think we've lost him, Brad.
 
 [02:10:05] Brad Steiger:  
 Oh, that's a shame.
@@ -1147,10 +1141,10 @@ Oh yeah. What I'm saying is, some of the- I mean, this is a regular hospital, bu
 I understand.
 
 [02:17:53] Caller 4 (Jim):  
-And what happens is, these employees will be walking around because I used to work up there. I'm a truck driver now, but I used to work up there. And they'd be standing in a group of people talking about, you know, a bed moved, and then he got up out of bed and told the demon to put his bed back where it was and cast him out in the name of Jesus. You know, I just find that hard to fathom, unless these people have been using drugs and stuff, like you were saying before. Yeah.
+And what happens is, these employees will be walking around because I used to work up there. I'm a truck driver now, but I used to work up there. And they'd be standing in a group of people talking about, you know, a bed moved, and then he got up out of bed and told the demon to put his bed back where it was and cast him out in the name of Jesus. You know, I just find that hard to fathom, unless these people have been using drugs and stuff, like you were saying before.
 
 [02:18:21] Brad Steiger:  
-Well, I think you're right to question it, but a number of very prominent psychiatrists very recently have begun to take demonic possession very, very seriously.
+Yeah, well, I think you're right to question it, but a number of very prominent psychiatrists very recently have begun to take demonic possession very, very seriously.
 
 [02:18:31] Art Bell:  
 I know, I know, and I still, in darker moments, wonder how many people might be locked up in mental wards who are seeing something real, Brad. That's sort of hell on earth, and pretty horrifying to
@@ -1438,13 +1432,25 @@ Yes,
 What we were just talking about.
 
 [02:38:13] Brad Steiger:  
-Yes, it certainly is. I think, gee, I'm sorry he got off. I wanted to ask a couple more questions. I think, you know, I'll give kind of an obvious answer that something is trying to get through at this particular time, and he's going to have to start recording. He's going to have to have like a dream diary beside the bed. He's going to have to write down his immediate impression if he's heard any word that is distinguishable or anything he may have been dreaming or thinking.
+Yes, it certainly is. I think, gee, I'm sorry he got off. I wanted to ask a couple more questions. I think, you know, I'll give kind of an obvious answer that something is trying to get through at this particular time, and he's going to have to start recording. He's going to have to have like a dream diary beside the bed. He's going to have to write down his immediate impression-
+
+[02:38:39] Art Bell:  
+Mm-hmm.
+
+[02:38:40] Brad Steiger:  
+If he's heard any word that is distinguishable or anything he may have been dreaming or thinking-
 
 [02:38:46] Art Bell:  
-Impressions. He wakes up.
+Impress-
 
-[02:38:47] Brad Steiger:  
-Impressions. Whatever. Whatever. There's obviously a pattern, and I would say here again, it's probably his guide trying to get through.
+[02:38:46] Brad Steiger:  
+When he wakes up.
+
+[02:38:47] Art Bell:  
+Impressions, whatever.
+
+[02:38:48] Brad Steiger:  
+Whatever. There's obviously a pattern, and I would say here again, it's probably his guide trying to get through.
 
 [02:38:55] Art Bell:  
 I'd also have a recorder handy.
@@ -1522,16 +1528,16 @@ But I can't stop thinking about it. You know what I mean?
 Oh, I know, and I think it's a beautiful experience.
 
 [02:41:22] Caller 7 (John):  
-Yeah, I've always gone.
+Yeah.
 
-[02:41:23] Brad Steiger:  
-To me, Jesus gave the promise that He would always be with us.
+[02:41:22] Brad Steiger:  
+See, I've always gone- to me, Jesus gave the promise that He would always be with us.
 
 [02:41:28] Caller 7 (John):  
-Huh.
+Uh-huh.
 
 [02:41:29] Brad Steiger:  
-And so I think there's you know, and people are, as I was reared, oh, you can't talk to Jesus. But then why do we say, come, Lord Jesus? I guess when we sit down to say grace. No, I think that Jesus, in some way, is accessible to each of us.
+And so I think there's you know, and people are, as I was reared, oh, you can't talk to Jesus. But then why do we say, "Come, Lord Jesus, be our guest," when we sit down to say grace? No, I think that Jesus, in some way, is accessible to each of us.
 
 [02:41:43] Art Bell:  
 And if we get suddenly involved in something that seems demonic, we certainly call on His name quickly enough to be rid of whatever this is.

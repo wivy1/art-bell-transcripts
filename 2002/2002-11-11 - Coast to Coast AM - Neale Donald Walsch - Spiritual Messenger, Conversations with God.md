@@ -117,13 +117,13 @@ They transmute into human form, human appearance. I suggest my companion, the ot
 Why do you think you're dreaming this?
 
 [00:20:00] Caller 1:  
-Well, I think it just shows that I'm ambivalent toward- You see, there's a different attitude. They're fearful, and I'm trying to cooperate with them. But I think it shows that I'm basically ambivalent towards ETs.
+Well, I think it just shows that I'm ambivalent toward- You see, there's a different attitude. They're fearful, and I'm trying to cooperate with them. But I think it shows that I'm basically ambivalent toward ETs.
 
 [00:20:12] George Noory:  
 How do you know?
 
-[00:20:13] Caller 1:  
-How they do cooperation?
+[00:20:12] Caller 1:  
+Go from hostility to cooperation.
 
 [00:20:13] George Noory:  
 How do you know? Why do you think this is a dream? What if it's really happening to you?
@@ -207,10 +207,22 @@ Welcome.
 Hi, this is Mark in the San Fernando Valley.
 
 [00:35:25] George Noory:  
-Oh, sure. Hi, Mark. Still part of L.A. After the ballot. Yes.
+Oh, sure. Hi, Mark.
+
+[00:35:26] Caller 3 (Mark):  
+Still part of L.A. after the ballot.
+
+[00:35:28] George Noory:  
+Yes, it is.
 
 [00:35:30] Caller 3 (Mark):  
-It is. But I thought I would share a little of my own experience with God, whom I've described in the past as not only His or Her own being, but as also the ultimate split personality. I believe that God speaks through every voice, and I think the clearest means of communication is the events and situations that occur in our day-to-day lives, with the results and lessons. So I think when would that there is such thing as morality, just from our day-to-day struggles.
+But I thought I would share a little of my own experience with God,
+
+[00:35:34] George Noory:  
+All right.
+
+[00:35:34] Caller 3 (Mark):  
+Whom I've described in the past as not only His or Her own being, but as also the ultimate split personality. I believe that God speaks through every voice, and I think the clearest means of communication is the events and situations that occur in our day-to-day lives, with the results and lessons. So I think one would, um, indi- one would deduce that there is such thing as morality, just from our day-to-day struggles.
 
 [00:36:07] George Noory:  
 Of course.
@@ -310,7 +322,7 @@ Yeah, I want to say about 17 to 20 feet tall.
 You might have been right in the middle of a tornado.
 
 [00:40:59] Caller 4 (Rick):  
-No, I was watching the news when I walked when I went to the house. I was looking. All it was a storm just blew in so fast that I'm just I just couldn't believe it. I just I grabbed my son. My only thought, my mind at that time, was to get me and my son into the house because I started. I mean, it was hailing out a little. Wasn't one.
+No, I was watching the news when I walked when I went to the house. I was looking. All it was a storm just blew in so fast that I'm just I just couldn't believe it. I just I grabbed my son. My only thought, my mind at that time, was to get me and my son into the house because I started. I mean, it was hailing out a little. Wasn't much.
 
 [00:41:21] George Noory:  
 I've heard stories, Rick, that people have been picked up and dropped off in certain places. Some of them miraculously still alive.
@@ -826,11 +838,13 @@ And of course it wouldn't. And the more that's kind of like trying to catch smok
 
 I couldn't do it, and it just I felt like I was pushing it away from you.
 
+So finally, I just dropped it, and I thought, "Well, whatever." Okay, I knew it was too good to be true.
+
 [01:42:49] George Noory:  
 Yeah.
 
 [01:42:50] Neale Donald Walsch:  
-So finally, I just dropped it, and I thought, "Well, whatever." Okay, I knew it was too good to be true. I couldn't go on, and so much for that. And I threw my notes into the left-hand drawer of my desk, and I forgot it. And went on with my bumbling life. And then, about six or five and a half months later-a good long time when you're having this experience once or twice a week-and then now, about six months later or so, I'm awakened with that same old feeling at 4:22 in the morning, and I wake up.
+It couldn't go on, and so much for that. And I threw my notes into the left-hand drawer of my desk, and I forgot it. And went on with my bumbling life. And then, about six or five and a half months later-a good long time when you're having this experience once or twice a week-and then now, about six months later or so, I'm awakened with that same old feeling at 4:22 in the morning, and I wake up.
 
 Oh my God, it's there! And I race, literally, just jump out of bed and race to my den and get out my yellow legal pad, and I start and I start with a question, and I get an answer to the question, and only later on-this was one of the most chilling moments of my life-about an hour and a half later, that was kind of a relatively short session. When it was just felt complete and over, I added the pages I had written to those I had put in my left-hand desk drawer five and a half months earlier, and it was a seamless match.
 

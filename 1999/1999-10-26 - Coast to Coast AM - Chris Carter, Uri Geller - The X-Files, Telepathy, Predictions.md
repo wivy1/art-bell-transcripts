@@ -652,7 +652,7 @@ Oh, absolutely. As a matter of fact, Art, years ago in 1972, in a way, I started
 Oh.
 
 [00:59:15] Uri Geller:  
-Very few people know that. But you know, I was taken straight into Stanford Research Institute, and that's where it all started. It was funded by the American Defense Department.
+Mm-hmm. Very few people know that. But you know, I was taken straight into Stanford Research Institute, and that's where it all started. It was funded by the American Defense Department.
 
 [00:59:25] Art Bell:  
 That's right. Now, I have interviewed quite a number of remote viewers.
@@ -1525,10 +1525,10 @@ And you know very well, Art, that there are experiments, scientific experiments,
 It works.
 
 [01:49:04] Uri Geller:  
-It works.
+It works. That person-
 
 [01:49:05] Art Bell:  
-And they're proving scientifically. You're absolutely right.
+And they're proving it scientifically. You're absolutely right.
 
 [01:49:08] Uri Geller:  
 Yeah.
@@ -1540,7 +1540,13 @@ In control groups. Now-
 In control groups.
 
 [01:49:10] Art Bell:  
-They're doing some other work too at Princeton that involves the mind affecting random number generators, and they are proving that it can be done. And I have done it, Uri. I've got a I've got the program.
+They're doing some other work too at Princeton that involves the mind affecting random number generators.
+
+[01:49:16] Uri Geller:  
+Exactly.
+
+[01:49:17] Art Bell:  
+And they are proving that it can be done. And I have done it, Uri. I've got a pro- I've got the program.
 
 [01:49:22] Uri Geller:  
 I believe you. I mean, Professor Jahn for 11 years, and this is Princeton University. We're not talking about a small parapsychological Association. Here, this is a mega university, a prestigious conservative place. I've been a professor for 11 years, not for one month, because I was tested at Stanford for just maybe six months.
@@ -2083,25 +2089,31 @@ Hello.
 Yes. Hi.
 
 [02:23:58] Caller 8 (Janice):  
-Hi. Hello. Uri.
+Hi. Hello, Ar- Hello, Uri.
 
 [02:24:01] Uri Geller:  
 Hi, hi.
 
-[02:24:01] Caller 8 (Janice):  
+[02:24:02] Caller 8 (Janice):  
+Very nice-
+
+[02:24:02] Uri Geller:  
 How are you?
 
-[02:24:03] Uri Geller:  
-Oh, very good. And what's your name?
+[02:24:03] Caller 8 (Janice):  
+Oh, very good.
+
+[02:24:04] Uri Geller:  
+And what's your name?
 
 [02:24:04] Caller 8 (Janice):  
-My name is Janice. I'm from Anaheim,
+Very good to speak to you. My name is Janice. I'm from Anaheim,
 
 [02:24:08] Uri Geller:  
-Anaheim,
+Okay.
 
-[02:24:09] Caller 8 (Janice):  
-California.
+[02:24:08] Caller 8 (Janice):  
+Anaheim, California.
 
 [02:24:09] Uri Geller:  
 Yes.

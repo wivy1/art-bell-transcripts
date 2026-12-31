@@ -1934,7 +1934,13 @@ Hello, Chris. You're going to have to yell at us. You're not too loud.
 Okay, sorry about that.
 
 [02:36:06] Art Bell:  
-That's better. Yep, much better.
+That's better.
+
+[02:36:06] Caller 9 (Chris):  
+That better?
+
+[02:36:06] Art Bell:  
+Yep, much better.
 
 [02:36:07] Caller 9 (Chris):  
 Okay, I was just wanting to make a comment. I have never seen a shadow person in my life, and well, I remember back when I was younger, almost playing some sort of imaginary game with myself, imagining another like world of people that nobody could see, but they could come out at night and well, let's just say do all the things that we do, but no one knows that they're doing them, and that's all I wanted to say.
@@ -2006,7 +2012,13 @@ Right. And the truth is, you know, we some scientists said they were surprised t
 Oh, that's quite right. That they expected this great complexity that they appeared to be disappointed.
 
 [02:40:43] Morgan Spence:  
-Exactly, but that's only because we dream and fantasise that we're much more complicated than we are. Exactly, because that's our experience of ourselves. I'm sure the worm would be surprised to know that we have more complex genes than they do, because they probably seem much more advanced to themselves than we do, if assuming they have a consciousness. And of course, we decided long ago that something needs to have some sort of brain in order to have consciousness. I don't know that that's true. Perhaps that there are other aspects of beings and even plants that that don't have brains, but clearly they do have central nervous systems. I mean, that's how they're able. How a Venus flytrap is able to.
+Exactly, but that's only because we dream and fantasise that we're much more complicated than we are.
+
+[02:40:49] Art Bell:  
+Than we are.
+
+[02:40:51] Morgan Spence:  
+Exactly, because that's our experience of ourselves. I'm sure the worm would be surprised to know that we have more complex genes than they do, because they probably seem much more advanced to themselves than we do, if assuming they have a consciousness. And of course, we decided long ago that something needs to have some sort of brain in order to have consciousness. I don't know that that's true. Perhaps that there are other aspects of beings and even plants that that don't have brains, but clearly they do have central nervous systems. I mean, that's how they're able. How a Venus flytrap is able to.
 
 [02:41:24] Art Bell:  
 Oh, I'm sure you've heard about the-

@@ -124,8 +124,20 @@ All right, Kal, you've called it a blatant hoax. How is it a hoax?
 [00:11:34] Kal Korff:  
 Well, the difference between Jim Dilettoso's investigation and mine is that I've gone over to Switzerland to the actual locations, a lot of which are mislabeled, by the way. And I show you the real locations in the book. And in order to do a thorough photo analysis, you have to visit the location and take measurements where the photos were taken. If you don't do that, then keep in mind that there were no original negatives that were examined, and Jim Dilettoso and no one else can. You just can't analyze a photo scientifically and say it's real if you have no original negatives.
 
-[00:12:11] Jim Dilettoso:  
-All right, Kal. I don't agree with that. All right, Kal. I believe it is a position.
+[00:12:10] Art Bell:  
+All right, Kal.
+
+[00:12:11] Kal Korff:  
+It's not scientifically possible.
+
+[00:12:12] Jim Dilettoso:  
+I don't agree with that.
+
+[00:12:13] Art Bell:  
+All right, Kal.
+
+[00:12:13] Jim Dilettoso:  
+But I don't believe it is a position.
 
 [00:12:15] Art Bell:  
 Very quickly, Kal. Is there any way looking at the older set of photographs that Jim is talking about, without the negatives, without going over there, can you still examine them and declare them, in your opinion, to be a hoax? And if so, how?
@@ -1943,13 +1955,31 @@ Art, do you think that I have court records here when I don't even have copies o
 I mean, these are extremely serious allegations.
 
 [02:07:58] Kal Korff:  
-These are, Art. Why don't? Why doesn't Jim read what or take a note about it? Why doesn't he prove?
+Art, let-
+
+[02:07:58] Art Bell:  
+These are-
+
+[02:07:59] Kal Korff:  
+Art?
+
+[02:07:59] Art Bell:  
+Yes.
+
+[02:07:59] Kal Korff:  
+Why don't- Why doesn't Jim read what Ortega wrote about him?
+
+[02:08:02] Jim Dilettoso:  
+More importantly, isn't it also true-
+
+[02:08:04] Kal Korff:  
+Why doesn't he produce the case?
 
 [02:08:05] Art Bell:  
 Hold it, hold it. You can't hold it, hold it, hold it, hold it, hold it. Both of you. I can't hear both of you at once.
 
 [02:08:10] Kal Korff:  
-Can I finish my words?
+Can I finish my point?
 
 [02:08:12] Art Bell:  
 Yes, Kal.

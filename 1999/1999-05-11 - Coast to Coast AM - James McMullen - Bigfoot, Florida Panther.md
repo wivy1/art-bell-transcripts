@@ -412,10 +412,10 @@ Coming at the top of the hour is James McMullen. James has been tracking Bigfoot
 Hey, Mister Bell, a question from New York City, Curtis Sliwa.
 
 [00:21:49] Art Bell:  
-All right. Oh, is this actually Curtis asking, or Curtis?
+All right. Oh, is this actually Curtis asking, or Curtis's-
 
 [00:21:52] Caller 7 (Tommy):  
-This is Tommy.
+No, this is Tommy.
 
 [00:21:52] Art Bell:  
 Oh, so it's Curtis's guy, Tommy, asking.
@@ -610,7 +610,13 @@ Yes.
 Would you be interested in possibly knowing when the next one's going to come along?
 
 [00:27:20] Art Bell:  
-Yes, I would, and I'd also be interested in knowing how you know. Oh, you have your radio on, don't you?
+Yes, I would, and I'd also be interested in knowing how you know.
+
+[00:27:25] Caller 11 (Paul):  
+Because-
+
+[00:27:25] Art Bell:  
+Oh, you have your radio on, don't you?
 
 [00:27:28] Caller 11 (Paul):  
 No, sir. I'm in a truck stop.
@@ -1000,7 +1006,13 @@ You know, I can approach that. I've never really been a hunter my whole life,
 Right.
 
 [00:48:34] James McMullen:  
-But there's something unique about, as far as the hunter mind goes, there's something unique about getting the last animal and having the pelt hanging on the wall, or having the tail and ears, the claws of the Florida panther - the last one - and he feels then he's extremely important because he got the last one.
+But there's something unique about, as far as the hunter mind goes, there's something unique about getting the last animal and having the pelt hanging on the wall, or having the tail and ears, the claws
+
+[00:48:54] Art Bell:  
+Boy.
+
+[00:48:54] James McMullen:  
+Of the Florida panther - the last one - and he feels then he's extremely important because he got the last one.
 
 [00:49:01] Art Bell:  
 You know. Let me show you how opposite I view it. Somebody like that to me is evil incarnate. In other words, to kill the last of a species is so evil, such a great sin that I would expect that when I went up to the pearly gates to be immediately rejected and put on the down elevator.
@@ -1009,7 +1021,13 @@ You know. Let me show you how opposite I view it. Somebody like that to me is ev
 Absolutely.
 
 [00:49:23] Art Bell:  
-That's how seriously I would view that. And so I can't even get into anybody's head who would - I'll tell you it takes all kinds, I guess, to make up the world, huh?
+That's how serious I-
+
+[00:49:25] James McMullen:  
+Absolutely.
+
+[00:49:25] Art Bell:  
+Seriously I would view that. And so I can't even get into anybody's head who would - but I'll tell you it takes all kinds, I guess, to make up the world, huh?
 
 [00:49:34] James McMullen:  
 Well, I attempted to do that once, and I tried to write an article for a wildlife magazine down here in Florida on just what we're talking here. And I'll be completely honest with you, I couldn't do it, and I turned down the assignment. Wasn't much money involved. That wasn't the point. I just couldn't do it. Couldn't do it. I could not. I did not want to get into his mind and to make it an effective story article.

@@ -2401,14 +2401,20 @@ Well, I think you're stretching the point too far. I think you're overreaching t
 [01:43:40] Caller 21 (Lauren):  
 I'm overreaching the boundaries by suggesting-
 
+[01:43:41] Caller 20 (Dirk):  
+I think- I think- yes.
+
+[01:43:43] Caller 21 (Lauren):  
+By suggesting that-
+
 [01:43:43] Caller 20 (Dirk):  
 I think a lot of people are overreaching the boundaries.
 
 [01:43:45] Art Bell:  
-All right, listen to you. Hold it, hold it, Dirk, Dirk, Dirk, Dirk. Hold on, one at a time. Try and do it one at a time, gentlemen.
+All right, listen, you two. Hold it, hold it, Dirk, Dirk, Dirk, Dirk. Hold on, one at a time. Try and do it one at a time, gentlemen.
 
 [01:43:51] Caller 21 (Lauren):  
-Okay, you say I'm overstepping the boundaries by suggesting what several other people, including a commission about six months, two years ago, suggested that the United States could be subject to a terrorist nuclear attack. How about okay, Dirk? Well, I'll even withdraw that nuclear question. Let's say there's a biological attack on the United States, and let's say you're dying of anthrax. You still going to be worrying about abortion, Dirk? That's still going to be the thing that's topmost on your mind, there.
+Okay, you say I'm overstating the boundaries by suggesting what several other people, including a commission about six months, two years ago, suggested that the United States could be subject to a terrorist nuclear attack. How about okay, Dirk? Well, I'll even withdraw that nuclear question. Let's say there's a biological attack on the United States, and let's say you're dying of anthrax. You still going to be worrying about abortion, Dirk? That's still going to be the thing that's topmost on your mind, there.
 
 [01:44:20] Caller 20 (Dirk):  
 No, I don't suppose at that point I probably would be.
@@ -2510,7 +2516,13 @@ I think you need to-
 Ground opened up and swallowed them up.
 
 [01:46:06] Caller 21 (Lauren):  
-Dirk, that was Korah. I think you need to become a lot more. I think you need to get a little more familiar with your Bible, Dirk.
+Dirk, that was Korah. I think you need to become a lot more-
+
+[01:46:07] Caller 20 (Dirk):  
+It's called-
+
+[01:46:08] Caller 21 (Lauren):  
+I think you need to get a little more familiar with your Bible, Dirk.
 
 [01:46:10] Art Bell:  
 By the way, for both of you, these people who love us in Kabul, demonstrators in Kabul at this hour, according to CNN, angered by prospects of a U.S. attack, have just set fire to the U.S. embassy in Kabul.

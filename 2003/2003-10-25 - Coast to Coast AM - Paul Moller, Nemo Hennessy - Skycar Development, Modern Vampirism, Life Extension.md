@@ -514,8 +514,8 @@ Have you really spent that hundreds of millions of?
 [00:52:33] Paul Moller:  
 I've spent it over a period, of course, of a long time. So that's in today's dollars. We've actually spent about $75 million. But remember, we started spending back in the '60s.
 
-[00:52:44] Art Bell:  
-Still.
+[00:52:43] Art Bell:  
+Still. Still.
 
 [00:52:44] Paul Moller:  
 So if you had to replace what we've done, it's probably somewhere between two and three hundred million.

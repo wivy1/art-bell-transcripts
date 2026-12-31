@@ -1328,13 +1328,28 @@ Of course, it is. It's very complex. Oh, don't misunderstand me. I'm not critici
 Well, back to your drawing. Do you think that an actual alien transistor would have screws in these rectangular blocks?
 
 [02:11:54] Jack Shulman:  
-No, no, no, no. They were not screws. They're not screws. What are they? Those are depictions of, in fact, what may very well have been surface clamping that was intended to keep the device from separating. You see, the problem is it's a flat drawing that we're dealing with, and what it is, in fact, is like a surface clamping that has a ridging on it to hold it, and it's been drawn in a particular way that our artist may have made it look like screws, but in fact, it was sort of clamping the objects in place, not screws.
+No, no, no, no. They were not screws. They're not screws.
+
+[02:11:58] Linda Moulton Howe:  
+What are they?
+
+[02:11:59] Jack Shulman:  
+Those are- those are- those are depictions of, in fact, what may very well have been surface clamping that was intended to keep the device from separating. You see, the problem is it's a flat drawing that we're dealing with, and what it is, in fact, is like a surface clamping that has a ridging on it to hold it, and it's been drawn in a particular way that our artist may have made it look like screws, but in fact, it was sort of clamping the objects in place, not screws.
 
 [02:12:28] Art Bell:  
 Okay, that's what Linda may have meant when she said some misunderstandings on the-
 
+[02:12:29] Linda Moulton Howe:  
+Okay.
+
 [02:12:32] Jack Shulman:  
-Sure. Yeah. Oh no, I understand with Linda. I well understand why you're drawing the conclusions you are. We have faced every one of these issues a hundred times in the last oh, perhaps a hundred times a month in the last six months.
+Sure. Yeah. Oh no, I-
+
+[02:12:33] Linda Moulton Howe:  
+Well, and-
+
+[02:12:34] Jack Shulman:  
+I understand with Linda. I well understand why you're drawing the conclusions you are. We have faced every one of these issues a hundred times in the last oh, perhaps a hundred times a month in the last six months.
 
 [02:12:42] Linda Moulton Howe:  
 Okay, but how would you reconcile such a radical difference between rectangular blocks and the actual filed patent, which has this triangular configuration?

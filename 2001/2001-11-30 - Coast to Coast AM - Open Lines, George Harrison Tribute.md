@@ -289,7 +289,13 @@ That's what I've been hoping. And you know, if indeed it is, of course, I think 
 Yeah, well, that would be something if it was that. I wish it was that, sir, but I don't for a second think it is. You know they're doing some interesting experiments with anti-gravity, and they've had some success. You know with these spinning things that are opposite each other, and there's been some pretty interesting reports. But I don't think that it has matured quietly into a personal anti-gravity transport vehicle. But my God, I hope that in my lifetime I get to have one. Wouldn't that be fun? Just floating. Nothing, no propulsion in particular needed. You would just float. Oh, that would be so much fun. West of the Rockies, you're on the air.
 
 [00:30:39] Caller 7:  
-Hi, Art. Hi. I was. I didn't get to hear your whole show when you were asking people about the cloning,
+Hi, Art.
+
+[00:30:40] Art Bell:  
+Hi.
+
+[00:30:41] Caller 7:  
+I was- I didn't get to hear your whole show when you were asking people about the cloning,
 
 [00:30:49] Art Bell:  
 Yes,
@@ -2182,7 +2188,13 @@ Just that usually there's no real solid proof for it. That's the problem. I unde
 This is Art Bell?
 
 [01:59:52] Art Bell:  
-Yes. Turn, turn. No, no, no. Turn your radio off.
+Yes. Turn, turn, turn-
+
+[01:59:53] Caller 29:  
+Hey, Art, got a question.
+
+[01:59:55] Art Bell:  
+No, no, no. Turn your radio off.
 
 [01:59:57] Caller 29:  
 Oh, geez, sorry about that. Hold on a second.

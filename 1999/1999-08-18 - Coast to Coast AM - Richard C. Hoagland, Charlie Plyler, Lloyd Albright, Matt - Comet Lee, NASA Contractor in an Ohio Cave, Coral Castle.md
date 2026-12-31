@@ -220,7 +220,7 @@ Yeah, he just took off.
 He loads up his car and he goes to. Now here's where things get really interesting. When Michael talked to Landon Smith, the sheriff.
 
 [00:18:18] Art Bell:  
-Michael Bara, you're talking about?
+Michael Bara, you're talking about? Yes.
 
 [00:18:19] Richard C. Hoagland:  
 Mike Bara, right.
@@ -487,7 +487,7 @@ They will be recorded on thousands, if not tens of thousands, of individual vide
 So do we know that to be true?
 
 [00:34:15] Richard C. Hoagland:  
-We're just got a guy who just emailed you from Hawaii.
+You just got a guy who just emailed you from Hawaii.
 
 [00:34:19] Art Bell:  
 No, you're right. Here is one. Okay.
@@ -1108,10 +1108,10 @@ I'm listening. To me, this man sounded very confused.
 I agree,
 
 [01:10:11] Richard C. Hoagland:  
-And he was tired,
+And he was completely -
 
 [01:10:13] Art Bell:  
-No doubt tired, and
+Tired. No doubt tired, and
 
 [01:10:15] Richard C. Hoagland:  
 He completely digressed the conversation into the Cassini, you know, situation.
@@ -1420,7 +1420,7 @@ Oh, and that's why you called me. Yes, I sent that email just before the show to
 Oh,
 
 [01:19:48] Art Bell:  
-Because your one of your story is sort of one of several that are interesting and confusing at the same time. That seem to be very synchronous. In, are you aware, Charlie, of what they saw when the sun - the moon went in front of the sun in totality in Turkey?
+Because your story is sort of one of several that are interesting and confusing at the same time. That seem to be very synchronous. In, are you aware, Charlie, of what they saw when the sun - the moon went in front of the sun in totality in Turkey?
 
 [01:20:08] Charlie Plyler:  
 Yes, I am. I've been following that quite closely. Quite curious, also.

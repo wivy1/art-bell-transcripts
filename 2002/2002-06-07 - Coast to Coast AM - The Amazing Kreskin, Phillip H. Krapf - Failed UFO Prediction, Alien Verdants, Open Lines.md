@@ -29,13 +29,37 @@ No, let me let me finish.
 Yeah. Mm-hmm.
 
 [00:07:41] Art Bell:  
-A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what.
+A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program.
+
+[00:07:55] The Amazing Kreskin:  
+That's right.
+
+[00:07:56] Art Bell:  
+And then in an update, you essentially repeated the same thing.
+
+[00:08:00] The Amazing Kreskin:  
+Right, Art.
+
+[00:08:01] Art Bell:  
+Right?
+
+[00:08:01] The Amazing Kreskin:  
+Right.
+
+[00:08:02] Art Bell:  
+Okay. Now let's shift to what happened.
 
 [00:08:04] The Amazing Kreskin:  
 How long did you have the camera out?
 
 [00:08:07] Art Bell:  
-Oh, we had the camera until, gee whiz, past midnight. But anyway, let's continue. I I monitored. You know, I did an hour talking to people who were actually there who had cell phones,
+Oh, we had the camera until, gee whiz, past midnight.
+
+[00:08:11] The Amazing Kreskin:  
+Yeah.
+
+[00:08:11] Art Bell:  
+But anyway, let's continue. I I monitored. You know, I did an hour talking to people who were actually there who had cell phones,
 
 [00:08:18] The Amazing Kreskin:  
 Right?
@@ -680,10 +704,10 @@ Ah, good morning, everybody. How are you? My guest right now is Phillip Krapf, a
 Oh, thanks, Art.
 
 [00:43:18] Art Bell:  
-So you know, just so there are going to be some people out there that tonight, because of the new new affiliates and whatever, are hearing you for the first time. Give us a real quick version of the original contact with Phil Krapf, the retired L.A. Times newspaper guy, huh? What happened? Just the real quick one.
+So you know, just so there are going to be some people out there that tonight, because of the new new affiliates and whatever, are hearing you for the first time. Give us a real quick version of the original contact with Phil Krapf, the retired L.A. Times newspaper guy, huh? What hap- Just the real quick 101.
 
 [00:43:38] Phillip H. Krapf:  
-A real short version.
+Real short version.
 
 [00:43:38] Art Bell:  
 Sure.
@@ -1999,10 +2023,16 @@ Non—non-locality is pretty complicated, and but here it is in a nutshell. Okay
 Uh-huh. Sounds almost like how they described the Matrix in the movie.
 
 [01:52:52] Art Bell:  
-Yeah, yeah, kind of. Well, even deeper and bigger than the Matrix.
+Yeah, yeah, kind of. Well, even deeper and bigger-
 
 [01:52:55] Caller 14 (Matt):  
-Yeah, it's actually real. It's not a
+Yeah.
+
+[01:52:55] Art Bell:  
+Than the Matrix.
+
+[01:52:56] Caller 14 (Matt):  
+Yeah, it's actually real. It's not a thing implanted.
 
 [01:52:58] Art Bell:  
 Yes. It's actually real.

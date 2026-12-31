@@ -2219,7 +2219,7 @@ Right, right. Well, when we first seen what it was, we seen the eyes. It was bas
 Wow.
 
 [01:33:59] Caller 14 (Bugs):  
-We back in 1973, we did this basically professionally because we were hunting coots, bobcats, coons, that sort of thing, because they were bringing a lot of money.
+We back in 1973, we did this basically professionally because we were hunting coyotes, bobcats, coons, that sort of thing, because they were bringing a lot of money.
 
 [01:34:10] Art Bell:  
 I've got you.

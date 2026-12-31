@@ -1100,13 +1100,13 @@ A lot of control. Now, what was the discovery? What we found was that if medium 
 Random.
 
 [01:45:11] Gary E. Schwartz:  
-However, when we independently each used the information that medium two had received when she was attempting to communicate with the other side, quotes, our accuracy was 100%. 100%.
+However, when we independently each used the information that medium two had received when she was attempting to communicate with the other side, quotes, our accuracy was 100%.
 
 [01:45:25] Art Bell:  
 100%.
 
 [01:45:26] Gary E. Schwartz:  
-Which meant what? It meant that given the number of pictures and the people that were and the you know the number of pictures and the number of people that the there was a complete match. Now let me tell you why this is really interesting. Why this is really interesting is because it makes life very complicated. You see, first of all, media the medium was very good at getting the picture of the living medium herself. In fact, the easiest picture for medium two to guess-not guess, but get information about-was the picture of medium one. And very interesting. So, for example, when we asked her to try to contact, you know, go to medium one's house, so to speak, and see what she could get, she was able to describe that house virtually to a T. Now, I know that you've had Joe McMoneagle on your program.
+100%. Which meant what? It meant that given the number of pictures and the people that were and the you know the number of pictures and the number of people that the there was a complete match. Now let me tell you why this is really interesting. Why this is really interesting is because it makes life very complicated. You see, first of all, media the medium was very good at getting the picture of the living medium herself. In fact, the easiest picture for medium two to guess-not guess, but get information about-was the picture of medium one. And very interesting. So, for example, when we asked her to try to contact, you know, go to medium one's house, so to speak, and see what she could get, she was able to describe that house virtually to a T. Now, I know that you've had Joe McMoneagle on your program.
 
 [01:46:23] Art Bell:  
 I have.
@@ -1217,7 +1217,13 @@ Well, they may be afraid that they're not dealing with scientists so much as deb
 Exactly.
 
 [01:53:49] Art Bell:  
-Yeah, I understand. Exactly, I understand.
+Yeah, I understand.
+
+[01:53:51] Gary E. Schwartz:  
+Exactly.
+
+[01:53:52] Art Bell:  
+I understand.
 
 [01:53:52] Gary E. Schwartz:  
 That's one of the reasons we use the metaphor of a Michael Jordan in the mediumship world. I mean, for example, imagine that you want to be able to see whether Michael Jordan is a superstar. So you bring him into your laboratory basketball court. You say, "Okay, Michael, we want to study, see how good you are." However, you're not allowed to jump. I mean, you know, if you take away some of what makes him great, he's just-he's not going to appear like a star,
@@ -1706,10 +1712,16 @@ Does any of your research give weight to or take weight away from the concept of
 Well, it's very interesting, in the simple way, of course, it provides justification for reincarnation because it says, of course, that your consciousness does continue, and then the question is, can it quote come back? However, what the Living Energy Universe idea?
 
 [02:24:29] Art Bell:  
-Oh yeah. By the way, before we get too far further down the line, your book I want to plug your book. It's The Living Energy Universe, and it virtually explains all of this. And how do people get it? Is it in bookstores? Amazon.
+Oh yeah. By the way, before we get too far further down the line, your book I want to plug your book. It's The Living Energy Universe, and it virtually explains all of this. And how do people get it? Is it in bookstores? `Amazon.com`?
 
 [02:24:47] Gary E. Schwartz:  
-It's in bookstores. The easiest way is to get it from `Amazon.com` or Barnes and Noble's. You know the website. The website.
+It's in bookstores. The easiest way is to get it from `Amazon.com` or Barnes and Noble's. You know, the-
+
+[02:24:53] Art Bell:  
+Website.
+
+[02:24:54] Gary E. Schwartz:  
+The website.
 
 [02:24:54] Art Bell:  
 I know they're all going to go broke doing that. They're giving 30% discounts up there,
@@ -2039,7 +2051,19 @@ How are you?
 Quite well.
 
 [02:50:25] Caller 5 (Paul):  
-Well, I agree with you pretty much about the universe being interconnected, but there's one thing that's independent, and that is what decision the human brain will make. No one can really predict what they're going to do.
+Well, I agree with you pretty much about the universe being interconnected,
+
+[02:50:30] Gary E. Schwartz:  
+Mm-hmm.
+
+[02:50:31] Caller 5 (Paul):  
+But there's one thing that's independent, and that is
+
+[02:50:34] Gary E. Schwartz:  
+What's that?
+
+[02:50:35] Caller 5 (Paul):  
+What decision the human brain will make. No one can really predict what they're going to do.
 
 [02:50:44] Art Bell:  
 How do you know that?
@@ -2338,7 +2362,10 @@ But part of what we're taught also is that you're not supposed to call upon them
 [03:08:03] Gary E. Schwartz:  
 Right.
 
-[03:08:03] Caller 8 (Gary):  
+[03:08:03] Art Bell:  
+Hmm.
+
+[03:08:04] Caller 8 (Gary):  
 And I was wondering if anything like that has come out in your mediumship, where you've interrupted, in a sense, what they've wanted to do, or they've been annoyed that they've been contacted.
 
 [03:08:16] Art Bell:  

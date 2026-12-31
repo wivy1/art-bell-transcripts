@@ -769,19 +769,19 @@ But anyway, when the third or fourth time we'd called a priest over the years, o
 Right.
 
 [01:14:27] Caller 7:  
-And my dad came down the stairs, and I was standing in the doorway watching. The priest was apologizing, saying, "Sorry, you know, I'm going to have to send somebody else because whatever is there, I can feel it. It's quite bad." And he goes, "I, I, I can't, I can't handle this," and he left.
-
-[01:14:45] Art Bell:  
-He was scared.
-
-[01:14:45] Caller 7:  
-He didn't want to come in.
+And my dad came down the stairs, and I was standing in the doorway watching. The priest was apologizing, saying, "Sorry, you know, I'm going to have to send somebody else because whatever is there, I can feel it. It's quite bad." And he goes, "I, I, I can't, I can't handle this," and he left. He was scared. He didn't want to come in.
 
 [01:14:47] Art Bell:  
-Now that's really bad. I mean, the priest arrives to do something for the house, and it's so bad that he leaves. He left.
+Now that's really bad. I mean-
 
-[01:14:55] Caller 7:  
-So we had this other guy. He sent him out, and he was so he felt very bad. He was apologizing a lot, and he even phoned back a few times to apologize. He felt really bad about leaving us there.
+[01:14:49] Caller 7:  
+Yeah.
+
+[01:14:49] Art Bell:  
+The priest arrives to do something for the house, and it's so bad that he leaves? Awful.
+
+[01:14:53] Caller 7:  
+He left. So we had this other guy. He sent him out, and he was so he felt very bad. He was apologizing a lot, and he even phoned back a few times to apologize. He felt really bad about leaving us there.
 
 [01:15:07] Art Bell:  
 I understand. It's kind of like a doctor getting up and walking away from some guy who's bleeding on the street, you know?

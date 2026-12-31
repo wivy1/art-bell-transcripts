@@ -284,7 +284,13 @@ Yeah. How intense is the activity in Iran?
 Well, there's a lot of activity, and for example, we've counted over 30 stories in the various parts of the world press, including the Iranian press, about various UFO events in Iran just since December. And for example, possible UFO crash in Iran on twelve reported 12 January 2007. Preliminary reports of a possible huge explosion in the Iranian desert on Thursday, not followed up in the general media. By the way, I will say this about Unknown Country. My website, it's the I think it's one of the best places in the world to get UFO news. They are very good. These young people who work for us at finding these stories.
 
 [00:31:54] Art Bell:  
-I agree with you. We have people who can read what's on your website, wouldn't we?
+I agree with you.
+
+[00:31:55] Whitley Strieber:  
+We have people who can read-
+
+[00:31:56] Art Bell:  
+I use a lot of what's on your website, Whitley.
 
 [00:31:58] Whitley Strieber:  
 Yeah, we have people who read Farsi. They read the news on Iranian websites and so forth. And so now, fast forward to March of 2007. Another crash. This is associated with a with now. Now, first of all, this was seen. This was seen dropping out of the sky during the day with a smoke trail behind it. And the Iranian news service said that meteors do not smoke. This is not true. Meteors often leave smoke trails.
@@ -338,10 +344,22 @@ I really hadn't thought about how they would react. That's interesting.
 Well, I don't know how they would react. I don't know what kind of people they are, what kind of culture they have. I know a fair amount about Iran because, while I certainly don't put their names up on our website, we do have correspondents in Iran from on Unknown Country who write us all the time, and they're very Western people. They're very oriented toward the West, and they're trapped because what happened after the Mullahs took over, they very intelligently took the existing intelligence service of the Shah and transformed it into something like the Stasi or the Gestapo or the KGB, and you can't even whisper in Iran now without it being heard all the way up to the top, if necessary. And the result is this is a country of people who don't really want it to be the way it is. Who've been captured. They're more like people behind the Iron Curtain were during the Cold War. We always think of the Iranians, oh, they all want this, but the actual truth is that the number of people who are fundamentalists and who are on Ahmadinejad's side are not. It's not large, and that's reflected in their elections.
 
 [00:38:07] Art Bell:  
-But hasn't it always been true of governments that would own the world? I mean, a majority has not necessarily been with them, but a lot have gone along to get along.
+But hasn't it always been true of governments that would own the world? I mean-
+
+[00:38:13] Whitley Strieber:  
+Oh-
+
+[00:38:13] Art Bell:  
+A majority has not necessarily been with them, but a lot have gone along to get along.
 
 [00:38:17] Whitley Strieber:  
-Have been gone along to get along because they were forced to. Like the Nazis, never won a majority until they could control the elections, and they got in because Hindenburg basically got old and weak and let Hitler in. The and in the case of the Iranians, there was such a an explosion against the Shah. The intellectuals, middle class, the educated sort of pro Western middle class thought they could control what was happening, and it just ran totally away from them, totally.
+Have been gone along to get along because they were forced to. Like the Nazis, never won a majority-
+
+[00:38:23] Art Bell:  
+Exactly.
+
+[00:38:24] Whitley Strieber:  
+Until they could control the elections, and they got in because Hindenburg basically got old and weak and let Hitler in. The and in the case of the Iranians, there was such a an explosion against the Shah. The intellectuals, middle class, the educated sort of pro Western middle class thought they could control what was happening, and it just ran totally away from them, totally.
 
 [00:38:52] Art Bell:  
 If Iran obtains a bomb, if they don't already have one, is it your view that the minority will find a way to use it against us?
@@ -375,7 +393,7 @@ Hey, everybody, coming up in a moment, Nick Pope. That's going to be very, very 
 
 Nick Pope, coming up in a moment. Nick Pope used to run the British government's UFO project. That's no trivial matter. The British government's UFO project at the Ministry of Defence. Initially skeptical himself, his investigation of newly reported UFO incidents and access to government files on the whole subject soon convinced him that the phenomena raised important national security issues. Very important because the one thing governments have said specifically ours is whatever they are, they're not a threat to national security. Right? Important national security issues, especially when the witnesses were military pilots or where UFOs were tracked on radar, Nick also looked into other mysteries such as alien abductions and, of course, crop circles. He now continues his research in a private capacity and is recognized as a leading authority on UFOs and the unexplained. He's done work, extensive media work, lectured all around the world, and has acted as a consultant on several TV documentaries. In a moment, Nick Pope.
 
-Oh, I've got to remember this just before Nick Pope. Listen, folks, next weekend I will not be here. I'm going to be in Los Angeles, accepting an award, a lifetime achievement award from Radio & Records. It's a high honor, and so I thought I would take the weekend off. That'll occur on Saturday and Sunday, well, the same goes, and I'm not kidding. I think I'll go to Disneyland and take care uninsured Disneyland.
+Oh, I've got to remember this just before Nick Pope. Listen, folks, next weekend I will not be here. I'm going to be in Los Angeles, accepting an award, a lifetime achievement award from Radio & Records. It's a high honor, and so I thought I would take the weekend off. That'll occur on Saturday and Sunday, well, as the saying goes, and I'm not kidding. I think I'll go to Disneyland and take Airyn and show her Disneyland.
 
 [00:44:25] Art Bell:  
 All right, all the way to Great Britain and Nick Pope. Nick, welcome back to the program.
@@ -417,10 +435,16 @@ Yes, it's in a sense it's a story of triumph and tragedy. The triumph, I think, 
 Well, that's way outside the box, right? How did they actually conduct the study?
 
 [00:52:08] Nick Pope:  
-Well, this is where we get to the tragedy because it was completely mishandled. What they tried to do, which I suppose is a good start, is they tried to get in touch with some of the people who claim to be remote viewers. And as with many classified studies of this nature, it just started out on the internet with a search through various websites of organizations and individuals who claim a track record in this. Now, of course, details of exactly who those people are have been withheld. This, doctor.
+Well, this is where we get to the tragedy because it was completely mishandled. What they tried to do, which I suppose is a good start, is they tried to get in touch with some of the people who claim to be remote viewers. And as with many classified studies of this nature, it just started out on the internet with a search through various websites of organizations and individuals who claim a track record in this. Now, of course, details of exactly who those people are have been withheld. This document-
 
 [00:52:46] Art Bell:  
-That's all right. I think I probably know who they are. Well, it's interesting, Nick, because a lot of these people have made claims. You know, they track their website responses, and they've made claims that a lot of intelligence agencies are constantly on their sites. Apparently, true.
+That's all right. I think I probably know who they are. And you know-
+
+[00:52:49] Nick Pope:  
+Well, I think-
+
+[00:52:50] Art Bell:  
+It's interesting, Nick, because a lot of these people have made claims. You know, they track their website responses, and they've made claims that a lot of intelligence agencies are constantly on their sites. Apparently, true.
 
 [00:53:02] Nick Pope:  
 Well, yeah. In this case, I think it was true. So that's very interesting. And yes, I'm. I think we can all speculate about some of those individuals and who they are. Now, it will be very interesting. Large parts of this classified document, and when I say classified, Secret UK Eyes Only was the original classification. So that is it's really pretty much as high as you can get without getting into top secret.
@@ -832,13 +856,25 @@ Yes, indeed.
 Oh no, I hadn't heard about this one.
 
 [01:58:32] Nick Pope:  
-Nor had I until yesterday. But apparently, it's somebody put it up on UFO UpDates yesterday, and apparently there's a link to a website where there's an audio tape. So, needless to say, I haven't listened to that yet. There's all sorts of it's what we talked about earlier. We didn't have to verify this information very carefully. There are so many hoaxes doing it. But-
+Nor had I until yesterday. But apparently, it's somebody put it up on UFO UpDates yesterday, and apparently there's a link to a website where there's an audio tape. So, needless to say, I haven't listened to that yet. There's all sorts of it's what we talked about earlier. We didn't have to verify this information very carefully. There are so many hoaxes-
+
+[01:58:57] Art Bell:  
+Right.
+
+[01:58:58] Nick Pope:  
+Doing the rounds.
 
 [01:58:58] Art Bell:  
-British, supposedly British aircraft and American aircraft.
+But British, supposedly British aircraft and American aircraft-
 
 [01:59:02] Nick Pope:  
-And pardon me, my understanding is that it was actually American aircraft, but exercising in Britain. And but as I say, this story literally just breaking news, and I throw it in only to give an example of the sort of high-profile incident. You said that there was a flap, and I really, I was agreeing and saying, yeah, these sorts of interesting high-profile incidents do seem to come around pretty frequently.
+No-
+
+[01:59:03] Art Bell:  
+And-
+
+[01:59:04] Nick Pope:  
+Pardon me, my understanding is that it was actually American aircraft, but exercising in Britain. And but as I say, this story literally just breaking news, and I throw it in only to give an example of the sort of high-profile incident. You said that there was a flap, and I really, I was agreeing and saying, yeah, these sorts of interesting high-profile incidents do seem to come around pretty frequently.
 
 [01:59:31] Art Bell:  
 Do you have any further details on it since it's breaking?
@@ -892,7 +928,7 @@ Yeah, Art. After all these years, I finally got through to you.
 Uh huh.
 
 [02:03:08] Caller 1 (Doug):  
-I got lucky. And my question for Mr. Pope is: You know, with all of the satellites we have orbiting the planet, and wouldn't they be the first line of detection? And the Navy, whether it's American or British Navy, would be the second line, and the Air Force would be the third line. By that time, it's too dark late because the darn thing's already here.
+I got lucky. And my question for Mr. Pope is: You know, with all of the satellites we have orbiting the planet, and wouldn't they be the first line of detection? And the Navy, whether it's American or British Navy, would be the second line, and the Air Force would be the third line. By that time, it's too darn late because the darn thing's already here.
 
 [02:03:27] Nick Pope:  
 That's a very good question. Yes, I mean, I think the point is that generally speaking, our satellites aren't deliberately configured to look for UFOs. They're doing other things. But I think what we're facing here, I believe, is possibly a situation where the UFOs, whatever they are, are one step ahead of the game, as they always seem to have been. When we started tracking them on radar, suddenly some of the most interesting cases then involved UFOs that didn't show up on radar at all. Now there are suggestions that some UFOs and their sudden disappearance may be due to the sort of optical invisibility that some scientists are beginning to speculate about in our own technology. So I think you're quite right about the sort of layered nature of our defences, but those defences are not necessarily configured or able to cope with the technology of the UFOs, which is in some way able, it seems, to mask itself from any detection technology that we might care to use.
@@ -907,10 +943,10 @@ Well, I agree with you, and I think it's almost self evident that if we're deali
 I certainly hope you're right. It's hard to know when an invader would invade, in other words, they may be watching our technological progress, along with our social progress and or lack of it. And who knows what might trigger a decision to put a stop to what they see as suicidal behavior, Nick?
 
 [02:06:19] Nick Pope:  
-Well, well, indeed, it's interesting that the modern UFO era, if you take it as beginning with Kenneth Arnold and then with Roswell, is 1947, just a couple of years after the use in anger of atomic weapons. I think what might conceivably make us dangerous is the combination of nuclear technology and interstellar travel, so it's at the point where we look as if we're going to develop faster-than-light travel that might actually take us to other star systems. That's probably the real danger point. In terms of we'd better hope that we've modified our own behavior and that we don't pose a threat because-
+Well, well, indeed, it's interesting that the modern UFO era, if you take it as beginning with Kenneth Arnold and then with Roswell, is 1947, just a couple of years after the use in anger of atomic weapons. I think what might conceivably make us dangerous is the combination of nuclear technology and interstellar travel, so it's at the point where we look as if we're going to develop faster-than-light travel that might actually take us to other star systems. That's probably the real danger point. In terms of we'd better hope that we've modified our own behavior and that we don't pose a threat because that's the point.
 
 [02:07:05] Art Bell:  
-That's the point. I mentioned in the I'm sorry, Nick. I mentioned in the first hour were a couple of incidents. Now I'm sure you're aware of these, but UFOs hovered over some U.S. missile silos and deactivated the missile silos. There's also a quite a responsible true story that some UFOs hovered over a Russian facility and started them counting down to launch. In fact, they ripped that console apart in Russia. The story goes, and never found a thing wrong. But that would seem to be sending a message.
+Well, interestingly, I mentioned in the- I'm sorry, Nick. I mentioned in the first hour were a couple of incidents. Now I'm sure you're aware of these, but UFOs hovered over some U.S. missile silos and deactivated the missile silos. There's also a quite a responsible true story that some UFOs hovered over a Russian facility and started them counting down to launch. In fact, they ripped that console apart in Russia. The story goes, and never found a thing wrong. But that would seem to be sending a message.
 
 [02:07:43] Nick Pope:  
 It could well be, or it could well be that, of course, nuclear technology is amongst the most advanced technology that we've developed, and therefore, again, self-evidently, if UFOs are studying us, you would expect that they would look at the most advanced technology that we have. So it doesn't surprise me that nuclear facilities, military bases, are the sorts of places that they would look at. But yes, I think there is a point where you have to say, well, at the moment we pose a threat to ourselves, our own fellow humans, other species, the planet itself, through all sorts of issues, not least climate change. The real danger point I always think is as I say when we perhaps carry the potential to export that danger to others, other civilisations. So when we develop interstellar travel, we had better hope that we have curbed our more suicidal and homicidal tendencies.

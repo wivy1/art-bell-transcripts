@@ -970,10 +970,22 @@ Right, and I said, now let's just think about this for a minute. We're talking, 
 Right.
 
 [01:02:42] Philip Hoag:  
-Power that air conditioner. I said, are you prepared to buy a fuel tank that big? I mean, I could get you the 80 kW diesel generator. I said, but let's be realistic. So, what I get into in a lot of education with people is we have to start looking at power conservation. Whenever we start looking at making our own power, we have to start looking at conservation. We have to start seeing what can we do without that runs on electricity?
+Power that air conditioner. I said, are you prepared to buy a fuel tank that big? I mean, I could get you the 80 kW diesel generator. I said, but let's be realistic. So, what I get into in a lot of education with people is we have to start looking at power conservation. Whenever we start looking at making our own power, we have to start looking at conservation.
+
+[01:03:07] Art Bell:  
+Mm-hmm.
+
+[01:03:07] Philip Hoag:  
+You have to start seeing what can we do without that runs on electricity?
 
 [01:03:11] Art Bell:  
-Well, you have to become realistic, right? And becoming really, it's a pretty frightening process when you realize what it actually takes to power the average home, either with air conditioning or with heat requirements or whatever. There's a lot of power.
+Well, you have to become realistic. And-
+
+[01:03:14] Philip Hoag:  
+Right.
+
+[01:03:15] Art Bell:  
+And becoming real- it's a pretty frightening process when you realize what it actually takes to power the average home, either with air conditioning or with heat requirements or whatever. There's a lot of power.
 
 [01:03:28] Philip Hoag:  
 And hey, Art, can I interject something here?

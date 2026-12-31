@@ -2358,7 +2358,7 @@ Right. Thirteen hundred hours.
 Well, okay, that would be 1 o'clock in the afternoon.
 
 [04:19:45] Caller 27:  
-Okay, 1 o'clock. Okay. So what happened was this little thing happened again, same time, same smell. Everything was almost the same. So at this time, I'm like, this is not, you know, a dream. So I told my mother, and they thought it was not. My sister comes over that night with her boyfriend, as a policeman, and they sat there, and all of a sudden, ten after eleven, it came through again. Only the light bulb. Now, you had people call about light bulbs.
+Okay, 1 o'clock. Okay. So what happened was this little thing happened again, same time, same smell. Everything was almost the same. So at this time, I'm like, this is not, you know, a dream. So I told my mother, and they thought I was nuts. My sister comes over that night with her boyfriend, as a policeman, and they sat there, and all of a sudden, ten after eleven, it came through again. Only the light bulb. Now, you had people call about light bulbs.
 
 [04:20:13] Art Bell:  
 Yes.
@@ -2370,7 +2370,13 @@ What happened was it flashed, but the bulb didn't break. The filament split in h
 Sure.
 
 [04:20:24] Caller 27:  
-Replace the light bulb. Next night, same exact same light bulb. And when I went into the kitchen, I'm a nervous wreck. I'm ready to move. There's this little book on my counter. It's called The Mechanic's Chocolate Shop. I'm thumbing through it. It's from 1932. Never saw it. Where'd it go?
+Replace the light bulb. Next night, same exact same light bulb. And when I went into the kitchen, I'm a nervous wreck. I'm ready to move. There's this little book on my counter. It's called The Mechanic's Chocolate Shop. I'm thumbing through it. It's 1932.
+
+[04:20:40] Art Bell:  
+Yeah.
+
+[04:20:40] Caller 27:  
+Never saw it. Swear to God.
 
 [04:20:41] Art Bell:  
 Yes.
@@ -2613,7 +2619,7 @@ And so he had a heart attack, and we were in the room CPR on him. After about 45
 Oh my!
 
 [04:47:08] Caller 30:  
-You could see him mouthing the words. If you could read lips a little bit, you could see him mouthing the words like, "What's the matter with you all? Why are you all crying?" It's like he didn't know he was dead, and you could clearly see he was still in that ghostly, see-through kind of image. He was still wearing the clothes that he was still laying in their bed in. So that makes you start thinking about ghost clothing.
+You could see him mouthing the words. If you could read lips a little bit, you could see him mouthing the words like, "What's the matter with you all? Why are you all crying?" It's like he didn't know he was dead, and you could clearly see he was still in that ghostly, see-through kind of image. He was still wearing the clothes that he was still laying in there dead in. So that makes you start thinking about ghost clothing.
 
 [04:47:31] Art Bell:  
 How could you handle that?

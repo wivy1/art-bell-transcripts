@@ -121,13 +121,25 @@ Yeah, there, and that was some time ago now. That was a
 Oh long time ago, yeah,
 
 [00:19:15] David Jacobs:  
-Yeah. And every once in a while, a major event will happen, like the UFO sighted in Chicago at the airport at the what's the name of the airport?
+Yeah. And every once in a while, a major event will happen, like the UFO sighted in Chicago at the airport at-
+
+[00:19:27] Art Bell:  
+Mm-hmm.
+
+[00:19:28] David Jacobs:  
+What's the name of the airport?
 
 [00:19:30] Art Bell:  
 O'Hare.
 
 [00:19:31] David Jacobs:  
-At O'Hare Airport, or the sighting in Stephenville, Texas, that sometimes will make the news, but it's it really is the exception that proves the rule. It's I mean it just it's an awful situation. People don't people have very few places to report it except for some UFO organizations, the United States government, the Air Force, or whatever will not accept UFO reports from the public.
+At O'Hare Airport, or the sighting in Stephenville, Texas,
+
+[00:19:37] Art Bell:  
+Yep.
+
+[00:19:37] David Jacobs:  
+That sometimes will make the news, but it's it really is the exception that proves the rule. It's I mean it just it's an awful situation. People don't people have very few places to report it except for some UFO organizations, the United States government, the Air Force, or whatever will not accept UFO reports from the public.
 
 [00:19:59] Art Bell:  
 That's right.
@@ -785,7 +797,13 @@ All right. Thank you for the call.
 There's actually a reason to think that that has logic to it, and that is that about the workforce situation, the population is exploding.
 
 [01:35:53] Art Bell:  
-Oh, it is. You're right about that. Seven billion, doctor. Hold on, we're short break. Short break. National number, 952-225-5278. You tell me, folks, is this a better way to take over a planet? Or do you expect large saucers, death rays, exploding cities, that kind of thing? I think this is the way you would do it. I wonder when the change is coming.
+Oh, it is.
+
+[01:35:54] David Jacobs:  
+And-
+
+[01:35:54] Art Bell:  
+You're right about that. Seven billion, doctor. Hold on, we're short break. Short break. National number, 952-225-5278. You tell me, folks, is this a better way to take over a planet? Or do you expect large saucers, death rays, exploding cities, that kind of thing? I think this is the way you would do it. I wonder when the change is coming.
 
 [01:36:24] Art Bell:  
 And I've got to get Ross back to work. Sorry about that. First-time caller line, we've got it, and it is area code 775-285-5800. If you've never called the show, feel free, 775-285-5800. Or the Roswell entrance, that's area code 575-208-7787. Again, 575-208-7787. Skype, of course, at MITD51 for North America and MITD55 for the rest of the world.
@@ -959,7 +977,13 @@ Yes, I have. I don't know if they're really questions, but maybe just discussion
 Okay.
 
 [01:47:25] Caller 5:  
-I have two of them here, and the first one is it's a real scary thought. If they can control our minds and everything already, who is to say that there's no way in fighting these aliens, these beings?
+I have two of them here, and the first one is it's a real scary thought. If they can control our minds and everything already,
+
+[01:47:33] Art Bell:  
+Mm-hmm.
+
+[01:47:34] Caller 5:  
+Who is to say that there's no way in fighting these aliens, these beings? We're doomed.
 
 [01:47:39] Art Bell:  
 Well, wait a minute. That's a good question. Is there any way to fight this at all, Doctor?
@@ -1318,13 +1342,25 @@ And consequently, it's not a one-stop event. It's a series of events that affect
 Just one quick question, Doctor. All the people out there listening right now, do you think that any of them are abductees? And if so, listening to you now, do you think they realize it? Do you think they know they're abductees? Do you think they know they're part of this bigger plan? And
 
 [02:13:17] David Jacobs:  
-Well, knowing you're an abductee is big enough for most people. And what happens that what happens is they'll read something and they'll realize, oh my God, this is me. This has been happening to me. Now I understand it.
+Well, knowing you're an abductee is big enough for most people. And what happens that what happens is they'll read something and they'll realize, oh my God, this is me. This has been happening to me.
+
+[02:13:31] Art Bell:  
+Yeah.
+
+[02:13:32] David Jacobs:  
+Now I understand it.
 
 [02:13:33] Art Bell:  
 Right.
 
 [02:13:34] David Jacobs:  
-Or they'll see a picture. Or when Whitley Strieber came out with his book Communion, which had a sort of a picture of a gray alien, although it was not what gray aliens look like, but it was close enough.
+Or they'll see a picture. Or when Whitley Strieber came out with his book Communion,
+
+[02:13:38] Art Bell:  
+Mm-hmm.
+
+[02:13:38] David Jacobs:  
+Which had a sort of a picture of a gray alien, although it was not what gray aliens look like, but it was close enough.
 
 [02:13:45] Art Bell:  
 Close enough.

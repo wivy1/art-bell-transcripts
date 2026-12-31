@@ -2117,13 +2117,19 @@ Oh, I like that question a lot. You know, I think that's a very good question. I
 Obviously, do you think there is a chance that funding, serious funding for such a study, could be forthcoming?
 
 [02:19:25] Jeffrey Long:  
-That would be wonderful. If at this point our plans do not involve applying for grants or any source of funding. This is something that we are doing because we are personally interested. We have very busy professional practices.
+That would be wonderful. If at this point our plans do not involve applying for grants or any source of funding. This is something that we are doing because we are personally interested.
+
+[02:19:36] Art Bell:  
+Mm-hmm.
+
+[02:19:36] Jeffrey Long:  
+We have very busy professional practices.
 
 [02:19:39] Art Bell:  
 I understand.
 
 [02:19:40] Jeffrey Long:  
-In spite of all that, the issue of the near-death experience is important enough to us that we're simply willing to spend a lot of time and carry this out.
+And yet in spite of all that, the issue of the near-death experience is important enough to us that we're simply willing to spend a lot of time and carry this out.
 
 [02:19:49] Art Bell:  
 Doctor, do you think that doctors, that physicians like yourself, spend a lot of time considering whether there is an afterlife because they're dealing with life and death every day? Do they spend a lot of time in consideration of that, or how do they personally, how do most physicians personally handle it?

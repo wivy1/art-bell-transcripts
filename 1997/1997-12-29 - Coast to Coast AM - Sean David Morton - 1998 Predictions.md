@@ -20,7 +20,13 @@ Oh, great! Yeah, this is Vince in Chicago, Art.
 Yes, Vince.
 
 [00:14:06] Caller 1 (Vince):  
-I'd like to elaborate a little on the house of cards that Major Ed Dames talked about in Asian markets, financial markets.
+I'd like to elaborate a little on the house of cards that Major Ed Dames talked about in Asian markets.
+
+[00:14:14] Art Bell:  
+Oh, yeah.
+
+[00:14:14] Caller 1 (Vince):  
+Financial markets.
 
 [00:14:15] Art Bell:  
 All right.
@@ -29,7 +35,7 @@ All right.
 Well, my prediction is that 1998, the financial house of cards hits America, and a lot of people that have bought into the into all the good prosperity.
 
 [00:14:29] Art Bell:  
-Well, no, wait a minute. The financial house of cards has already hit America. If you're talking about the impact of Asia on America, that's already history.
+Well, okay, now wait a minute. The financial house of cards has already hit America. If you're talking about the impact of Asia on America, that's already history.
 
 [00:14:40] Caller 1 (Vince):  
 But it really hasn't affected our stock market yet.
@@ -1787,7 +1793,7 @@ All right, we have been toying with, I think, trying to provoke a new conflict w
 The first part of '98 is actually going to be very, very tame. There seems to be a protection once again around the United States, and remember, it's that pattern, that cycle that I was talking about, that 7-year cycle, where at the end of September, October of 1998, that's going to be the end of the 7-year cycle. Then we go into a seven-year war cycle. Directly after that, so from '98, '99, 2000, 2001, 2002, '03, '04, '05, all the way up through 2005. It's nothing but wars everywhere. We've had a relatively enforced period of peace, and this is because I think, for all the bad things you can say about Clinton, I think the you know the only good thing about him is he doesn't. You know, I mean, he's. I don't know if it's a good thing or not, but obviously he's at odds with the military and seems to be a bit of a pacifist. But you know, I think that there's going to be relative enforced peace. I think Iraq is going to back down. Iraq has been made out to be the big bad guy in the world international scene when they have obeyed every restriction that the United Nations has placed upon them, they're already doing business with Russia, with Germany, with France. We're getting no support in Europe whatsoever, and the only thing we want to do is keep Iraq off the world oil market because we let them back on the market, the price of gas will drop, you know, almost by half. So we have to come up with some excuse to keep the Iraqis off. However, as part of this, you are going to see a part of the confrontations. Even though Iraq is going to back down, is going to involve an anthrax attack, a terrorist attack of anthrax.
 
 [02:25:18] Art Bell:  
-Here we go.
+All right, here we go.
 
 [02:26:08] Sean David Morton:  
 Anthrax is something that anybody can make. Some, you know, an idiot in a lab with $5,000 can make anthrax.
@@ -2617,8 +2623,8 @@ In Milwaukee, Wisconsin.
 [03:11:44] Sean David Morton:  
 I, to tell you the truth, I didn't get that far. I tell you what, all these people are calling about Wisconsin. I guarantee you, in the next if you guys want to get the newsletter, the next issue of the newsletter, I will talk about Wisconsin. The only time I've ever been to Wisconsin, actually, is we were out in we were in Wisconsin doing some UFO investigation out there because there was a huge wave in Elmwood, Wisconsin, a few years back.
 
-[03:12:11] Art Bell:  
-Yes,
+[03:12:10] Art Bell:  
+Oh, yes. Yes.
 
 [03:12:11] Sean David Morton:  
 And you know continues to be a lot of UFO activity out there. The only long-range thing that I've got to say about Wisconsin is that the you've got an area of the Great Lakes that not so much this year, but I think next year it's getting considerably colder in that entire area, and at some point in the very near future, within the next couple of years, the Great Lakes become one large inland sea and they begin to freeze over. I mean, it's about two years ago it rained so much that the Great Lakes became this inland sea and then froze, but you'll literally have a period of time where we'll be able to take like ice catamarans all the way across the Great Lakes and...

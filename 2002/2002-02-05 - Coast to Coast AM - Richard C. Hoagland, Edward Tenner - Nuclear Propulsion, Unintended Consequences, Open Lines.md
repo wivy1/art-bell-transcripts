@@ -1934,7 +1934,13 @@ I well, I appreciate it, sir. I know it's true. There really are people like thi
 Hi, Art.
 
 [01:49:26] Art Bell:  
-Hello. Where are you, sir?
+Hello. Where-
+
+[01:49:27] Caller 12 (Bob):  
+Hey, um-
+
+[01:49:27] Art Bell:  
+Where are you, sir?
 
 [01:49:28] Caller 12 (Bob):  
 From Kansas.
@@ -2284,10 +2290,10 @@ Kind of like when animals attack, except electricity.
 Pretty much, it's what we come from, and you know, we've mutilated and abused in the sense of, you know, it's now serving our own desires and whatnot. In the sense that might not be the best thing for the entire globe, the whole and all that crap.
 
 [02:01:28] Art Bell:  
-Well, there certainly is a school of thought out there that says there was a prior civilization that operated in a very different way. They had some sort of technology, but nothing related to that which we have right now. But they still got things done that we cannot duplicate now.
+Well, there certainly is a school of thought out there that says there was a prior civilization that operated in a very different way. They had some sort of technology, but nothing related to that which we have right now. But they still got things done that we cannot duplicate now, so-
 
 [02:01:46] Caller 15:  
-So interesting.
+Interesting.
 
 [02:01:47] Art Bell:  
 Yep, yep, yep.

@@ -188,7 +188,7 @@ Right.
 Those kinds of qualifications. 10 to 20 people in four months compare notes and describe if it existed in North America on the North American continent, the location or locations of special atomic demolition munitions, very accurately.
 
 [00:25:53] Art Bell:  
-All right. You made some predictions, long ago, Ed, about the weather. The weather on the West Coast. The weather actually nationwide, if not worldwide. I hear from Alaskans it's warm. I hear from Canadians it's warm. The West Coast is being buried. We see pictures every day now of cars and homes underwater. Storms are relentless. El Nino, they said, was not building. Now El Nino, it continues to grow stronger. They're telling us, and my God, we've been getting ravaged. Ed, was that something that you saw for 1998? And if so, what lies ahead?
+All right. You made some predictions, long ago, Ed, about the weather. The weather on the West Coast. The weather actually nationwide, if not worldwide. I hear from Alaskans it's warm. I hear from Canadians it's warm. The West Coast is being buried. We see pictures every day now of cars and homes underwater. The storms are relentless. El Nino, they said, was not building. Now El Nino, it continues to grow stronger. They're telling us, and my God, we've been getting ravaged. Ed, was that something that you saw for 1998? And if so, what lies ahead?
 
 [00:26:34] Ed Dames:  
 About two years ago, we were talking about that-that that we were going to become ravaged by weather. But the reason that we were most concerned in PSI TECH was because of food crops in North America that we've stated time and time again, including on your program, are that the vicissitudes of weather, these drastic weather conditions would eventuate in not being able to grow crops the way that we have traditionally grown them. We're not going to be able to make it through a season without a crop being damaged or completely destroyed. In many places in North America, that's going to lead immediately to increase in food prices. But it has to foster the growth of new ways and techniques to raise food in North America, and we've got to do that.
@@ -215,10 +215,10 @@ And but again, the food the problem is with food are in the future and right aro
 Well, I just finished a wonderful bout with the flu myself, the worst I've ever had in my life, as a matter of fact, Ed. And nationwide right now, the hospital rooms are packed, emergency rooms are overflowing, beds are not available for elective surgery. I've never seen anything like it. And then I got a story the other day, Ed, that said they just recovered the 1918 strain of flu from a cadaver in Alaska that had been frozen. So now they've got a sample of that flu.
 
 [00:29:15] Ed Dames:  
-Aware of that. Yes, almost the whole town was wiped out by that. By that, 21 million people, including
+I'm aware of that. Yes, almost the whole town was wiped out by that. By that, 21 million people, I think, glob-
 
 [00:29:22] Art Bell:  
-21 million people. That's exactly right. Remarkable. And also, every single night lately, Ed, every night on this program, I've been reporting on dying marine life, dolphins, whales that have been beaching themselves for no apparent reason. It's really, really weird. I mean, these mammals just driving themselves on beaches, destroying themselves. Why?
+21 million peo- That's exactly right. Remarkable. And also, every single night lately, Ed, every night on this program, I've been reporting on dying marine life, dolphins, whales that have been beaching themselves for no apparent reason. It's really, really weird. I mean, these mammals just driving themselves on beaches, destroying themselves. Why?
 
 [00:29:51] Ed Dames:  
 Well, as cetacea, the dolphins, whales, porpoises, they, of course, they have a follow the leader syndrome genetically. They're programmed to follow a leader, and sometimes they'll beach themselves that way, as many people know. Other times, ear infections, inner ear infections will drive them ashore. In this case, I don't know what. As remote viewers, a very quite a simple thing for people who have been trained using PSI TECH's training modules, the home training course, to do would be to take a specific incident, not the whole topic, but the specific incident, one incident of dolphins beaching themselves or whales beaching themselves, and remote view the cause of that and see where that takes them. Where would the pattern of information be? Would it be inside the body of the animal, or would it be with unconscious the collective unconscious take them to the water itself, where they would sketch and draw microorganisms, those kind of things? Or would it be electromagnetic, perhaps acoustic? Maybe the U.S. Navy hypothetically is testing a device that is acoustically very powerful and damaged the hearing of the animals. Who knows? But we would know as remote viewers quite easily.
@@ -1511,7 +1511,13 @@ Oh, okay. I guess it was about two years ago.
 That's right.
 
 [02:20:17] Ed Dames:  
-In that case, it was not alien in nature. If you remember, I explained that as a little girl, the subject had fallen down and actually sniffed, inhaled a feather, a bird feather, and it worked its way up into her sinus cavity. And wow! Did I explain that to you?
+In that case, it was not alien in nature. If you remember, I explained that as a little girl, the subject had fallen down and actually sniffed, inhaled a feather, a bird feather, and it worked its way up into her sinus cavity, and-
+
+[02:20:40] Art Bell:  
+Wow!
+
+[02:20:41] Ed Dames:  
+Do you- Did I explain that to you?
 
 [02:20:42] Art Bell:  
 I don't think so.
@@ -1961,7 +1967,7 @@ Now the conspiracy theorists want to believe that, but it was not.
 Let's go back to the first questions. Your education prior to the military.
 
 [02:48:33] Ed Dames:  
-University of California, Berkeley. I was a distinguished military graduate at Berkeley's ROTC program, and I majored in Chinese and biophysics. I speak fluent Chinese. Ego has cost me more problems in my life than any other single aspect of my physical existence. I continue to this day to make serious judgment calls, and I'm not kidding. That is why remote viewing it grows in importance to me because when I remote view, the data is 100% trustworthy. And but if I try to second guess or suss out, for instance, if I were to try to assess someone that I meet on the street, their personality, I am always wrong. I every single time. If I remote view them, I've got I can nail down every aspect of them and where they're coming from, the most significant events in their life, their modus and get it right, but I just can't I have not been able to effectively outside of facts scientific facts I have not been able to effectively suss out the rest of life. So my mind and my ego fail me; they get in the way. That's why remote viewing is so important.
+University of California, Berkeley. I was a distinguished military graduate at Berkeley's ROTC program, and I majored in Chinese and biophysics. I speak fluent Chinese. Ego has cost me more problems in my life than any other single aspect of my physical existence. I continue to this day to make serious judgment calls, and I'm not kidding. That is why remote viewing it grows in importance to me because when I remote view, the data is 100% trustworthy. And but if I try to second guess or suss out, for instance, if I were to try to assess someone that I meet on the street, their personality, I am always wrong. I every single time. If I remote view them, I've got I can nail down every aspect of them and where they're coming from, the most significant events in their life, their modus operandis and get it right, but I just can't I have not been able to effectively outside of facts scientific facts I have not been able to effectively suss out the rest of life. So my mind and my ego fail me; they get in the way. That's why remote viewing is so important.
 
 [02:49:53] Art Bell:  
 Yeah, I understand that. East of the Rockies, you're on the air with Major Ed Dames. Hi.

@@ -748,7 +748,13 @@ How much of what you know can you not talk about percentage wise?
 At least that's between 25-50%.
 
 [00:54:46] Art Bell:  
-That's a lot. That's a whole lot, up to half of what you know. You can't talk about.
+That's a lot.
+
+[00:54:47] Ray Alden:  
+I cannot-
+
+[00:54:48] Art Bell:  
+That's a whole lot. Up to half of what you know, you can't talk about.
 
 [00:54:51] Ray Alden:  
 That's true, but let me say one other thing, and that is, I do not have any secret clearances from the government, so I'm not privy to any information about any secret projects that the government might be working on that are not available to the general public. So, nothing that I say tonight is intended to communicate any existing capabilities of or limitations of capabilities, or future capabilities or limitations of capabilities. The U.S. Department of Defense, the U.S. Army, Navy, Marine Corps, Special Forces.

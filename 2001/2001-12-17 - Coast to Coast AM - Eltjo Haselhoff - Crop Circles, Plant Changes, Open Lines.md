@@ -89,10 +89,22 @@ I want to know what you think about what happened in Cleveland yesterday.
 Cleveland. Now, where did you say you're calling from?
 
 [00:26:57] Caller 2 (Brandy):  
-I'm from East Tennessee, but I grew up in
+I'm from East Tennessee, but I-
+
+[00:26:59] Art Bell:  
+East Tennessee.
+
+[00:26:59] Caller 2 (Brandy):  
+I grew up in Ohio.
 
 [00:27:00] Art Bell:  
-Yeah. Okay. I just wanted to see. I wanted to see, you know, why I- where you were coming from in the- in this question. Well, now, I didn't see the game, and of course, I'm really sorry I didn't see the game. But here's what I understand, and you tell me if I've got this wrong.
+Yeah. Okay. I just wanted to see. I wanted to see, you know-
+
+[00:27:04] Caller 2 (Brandy):  
+Why I care?
+
+[00:27:04] Art Bell:  
+Where you were coming from in the- in this question. Well, now, I didn't see the game, and of course, I'm really sorry I didn't see the game. But here's what I understand, and you tell me if I've got this wrong.
 
 [00:27:16] Caller 2 (Brandy):  
 Okay.
@@ -1601,7 +1613,7 @@ effect that seems to be the camera effect seems to be because of the time dilati
 Uh huh. Good question. Only digital stuff and cameras, or what, Professor?
 
 [02:47:16] Eltjo Haselhoff:  
-Both digital and mechanical, actually.
+No, it's both digital and mechanical, actually.
 
 [02:47:18] Art Bell:  
 Oh my!

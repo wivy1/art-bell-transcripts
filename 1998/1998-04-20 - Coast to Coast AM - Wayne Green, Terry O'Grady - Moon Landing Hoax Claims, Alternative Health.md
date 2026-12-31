@@ -308,7 +308,7 @@ But they got it with the moon's horizon there.
 Mm-hmm.
 
 [00:16:25] Art Bell:  
-Earthrise.
+Earthrise, as it were.
 
 [00:16:27] Wayne Green:  
 That's not difficult to do. They have that on the movie Destination Moon, which was you know what 10 years or 15 years earlier.
@@ -1518,7 +1518,13 @@ Countless.
 And you know, I talked to Michael Wolf here several times, and boy, does he have a. In the latest issue of Nexus, they have an interview with him, and of course, he's been high up in the government, and he's been abducted all his life.
 
 [01:07:24] Art Bell:  
-Well, I know. Okay. So here we have. I've interviewed Travis Walton. I've interviewed countless people who claim abduction, but that's still not my experience. And I'm not calling them liars. Well, because quite obviously they believe. I mean, people have had lie detector tests. They certainly believe what they're saying.
+Well, I know. Okay. So here we have. I've interviewed Travis Walton. I've interviewed countless people who claim-
+
+[01:07:33] Wayne Green:  
+Right.
+
+[01:07:33] Art Bell:  
+Abduction, but that's still not my experience. And I'm not calling them liars. Well, because quite obviously they believe. I mean, people have had lie detector tests. They certainly believe what they're saying.
 
 [01:07:46] Wayne Green:  
 Now wait, do you believe that the Earth goes around the Sun?

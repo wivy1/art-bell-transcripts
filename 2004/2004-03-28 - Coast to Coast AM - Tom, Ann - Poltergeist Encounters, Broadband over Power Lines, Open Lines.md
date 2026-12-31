@@ -842,7 +842,13 @@ But I left during the day, so I wasn't too concerned. Well, when I left, there w
 Been there, yeah.
 
 [00:53:54] Caller 3 (Steve):  
-Yeah. So I pulled in this restaurant parking lot and sat there, kind of waited out, I guess, and it wasn't going to go nowhere. So I took off, and I'm going down Imperial Highway, and it was, you know, you're doing like 20, 30 miles an hour. There weren't too many cars on the road, but I was following one, kind of following his taillights, and then he pushed on his brake lights, and I noticed that there was a red light on, the stoplight. So I'm sitting there, and I noticed a little movement in the rearview mirror, and then I looked over suddenly to my left, and there was a guy standing there, and he had a blue bandana around his face, and he looked at me, and I was, oh boy.
+Yeah.
+
+[00:53:55] Art Bell:  
+I know.
+
+[00:53:55] Caller 3 (Steve):  
+So I pulled in this restaurant parking lot and sat there, going to kind of wait it out, I guess, and it wasn't going to go nowhere. So I took off, and I'm going down Imperial Highway, and it was, you know, you're doing like 20, 30 miles an hour. There weren't too many cars on the road, but I was following one, kind of following his taillights, and then he pushed on his brake lights, and I noticed that there was a red light on, the stoplight. So I'm sitting there, and I noticed a little movement in the rearview mirror, and then I looked over suddenly to my left, and there was a guy standing there, and he had a blue bandana around his face, and he looked at me, and I was, oh boy.
 
 [00:54:41] Art Bell:  
 You mean like a highway robber?

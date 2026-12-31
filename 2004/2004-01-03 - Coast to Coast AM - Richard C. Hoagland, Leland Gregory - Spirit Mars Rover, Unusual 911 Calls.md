@@ -413,10 +413,10 @@ All right, Richard, we're going to wrap it here. If anything occurs, I mean, any
 I will be here.
 
 [00:19:20] Art Bell:  
-And if there's any giant surprise, I mean, you know, I'm here tomorrow night too. So, all right,
+And if there's any giant surprise, I mean, you know, I'm here tomorrow night too. So, all right, buddy.
 
 [00:19:25] Richard C. Hoagland:  
-By tomorrow night we should have some amazing images.
+Well, by tomorrow night we should have some amazing images.
 
 [00:19:27] Art Bell:  
 Well, exactly. All right, buddy, thank you.
@@ -518,10 +518,10 @@ Of the dark side of the moon, where there were bases of UFOs, and if in fact tha
 Well, I've got to admit, I really have a hard time with this duality thing. This secret government with the secret space program versus the public space program, and all of that. I've always had a hard time with that. I tend to believe what seems simplest, and you know what seems simplest is we're doing the best we can.
 
 [00:25:43] Caller 2 (Kim):  
-Well, I grant you that, and I also have been a you know agreed with that. It's this evening I heard some things that made me question my own sanity, but it's hard to think that we'd be lied to that much. Nevertheless, there's certainly a lot going on that nobody's talking about. There, there has to be.
+Well, I grant you that, and I also have been a you know agreed with that. It's this evening I heard some things that made me question my own sanity, but it's hard to think that we'd be lied to that much. Nevertheless, there's certainly a lot going on that nobody's talking about. There, there has to be a lot going on.
 
 [00:26:01] Art Bell:  
-I'm with you. It's thank you very much. It's really hard for me to absorb and deal with the fact that we've been lied to again and again and again, and so deeply. Now that just may be the prejudice of somebody who was born in '45 and grew up during the years when the FBI said it, baby, you could take it to the bank, and when government officials said things, you automatically believed them. Now I know to many that sounds stupid and foolish, but that is generally the way it was then. We've come a long way, baby, and not necessarily in a good direction. I mean, we have arrived in a place today where as many people doubt anything said by a high government official as just buy it automatically. Maybe even more. East of the Rockies, you're on the air. Hello.
+Yeah, I'm with you. It's- thank you very much. It's really hard for me to absorb and deal with the fact that we've been lied to again and again and again, and so deeply. Now that just may be the prejudice of somebody who was born in '45 and grew up during the years when the FBI said it, baby, you could take it to the bank, and when government officials said things, you automatically believed them. Now I know to many that sounds stupid and foolish, but that is generally the way it was then. We've come a long way, baby, and not necessarily in a good direction. I mean, we have arrived in a place today where as many people doubt anything said by a high government official as just buy it automatically. Maybe even more. East of the Rockies, you're on the air. Hello.
 
 [00:26:51] Caller 3:  
 Hello? Hello?
@@ -770,7 +770,7 @@ Right, which was-
 Yeah, okay.
 
 [00:33:52] Caller 5:  
-According to my experience, work history-
+According to my, you know, experience, work history of dig-
 
 [00:33:55] Art Bell:  
 How interesting! I wonder. Any idea what they were looking for?
@@ -3980,10 +3980,13 @@ Yeah. Well, I mean, when you go to the website at `realwacky.com`, there's two d
 Okay. All right. While we're here, we've got to do the one, the gagged guy.
 
 [02:16:58] Leland Gregory:  
-Okay.
+Okay. That is track three.
 
-[02:16:59] Leland Gregory:  
-That is track three on Real Wacky, on Wacky Nine One One.
+[02:17:03] Art Bell:  
+Track three.
+
+[02:17:03] Leland Gregory:  
+On Real Wack- on Wacky Nine One One.
 
 [02:17:05] Art Bell:  
 All right. Now this is one that when I first heard this one, I was in danger of not being able to continue the program. I was really in danger of not being able to continue the program, and I this is a definite stub your toe kind of audio that we're going to play here. This is real. This is a guy. I'm going to tell you ahead of time, so otherwise it would take a little while to figure it out. He's calling 911 because he's had a why? I guess a robber or somebody broke in and bound him and gagged him.

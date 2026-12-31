@@ -307,7 +307,7 @@ A more effective way than whatever they're using at the moment?
 Well, I don't know what they're doing now, but I think this would be effective.
 
 [00:32:41] Art Bell:  
-Yeah, I do.
+Yeah, I don't either.
 
 [00:32:41] Caller 5 (Archie):  
 Take, let them all see this. Slaughter a pig, and dip a box of bullets in the pig's blood, and open a new box of clean bullets. Have two soldiers there, each one with a gun, and give the prisoners their choice of being shot with the one that was contaminated with pig blood, or shot with the clean one, and the more they talk, the better their chances of being shot with the clean bullet would be.
@@ -442,7 +442,13 @@ Getting ready for these Olympics.
 All right.
 
 [00:37:58] Caller 8 (Norm):  
-Well, we got all kinds of security all over the place.
+Well, we got all kinds of
+
+[00:38:01] Art Bell:  
+Security?
+
+[00:38:01] Caller 8 (Norm):  
+security all over the place.
 
 [00:38:04] Art Bell:  
 Mm-hmm.

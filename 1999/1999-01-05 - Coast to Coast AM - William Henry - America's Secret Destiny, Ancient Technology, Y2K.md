@@ -1068,7 +1068,19 @@ A feminine-oriented civilization.
 Yeah.
 
 [01:17:12] Art Bell:  
-If we can do this without mythology, if we can stick to what we think happened, and you're doing that now, that would be great. A feminine-oriented civilization. Civilization.
+If we can do this without mythology, if we can stick to what we think happened, and you're doing that now,
+
+[01:17:20] William Henry:  
+Mm-hmm.
+
+[01:17:20] Art Bell:  
+That would be great. A feminine-oriented-
+
+[01:17:24] William Henry:  
+Civilization.
+
+[01:17:24] Art Bell:  
+Civilization.
 
 [01:17:25] William Henry:  
 The picture that emerges is that she releases 11 satellites before her destruction, which begin to sound something out of the order of the vehicles that were featured in Independence Day. These massive transgalactic vehicles,
@@ -1077,7 +1089,13 @@ The picture that emerges is that she releases 11 satellites before her destructi
 Ships, yes,
 
 [01:17:38] William Henry:  
-Ships, the arks. Let's call them arks.
+Ships.
+
+[01:17:39] Art Bell:  
+Yes.
+
+[01:17:39] William Henry:  
+The arks. Let's call them arks.
 
 [01:17:41] Art Bell:  
 Arks. That's good.
@@ -2421,10 +2439,10 @@ Not even close.
 You just said it so people have a reference, a starting point. That's all you did.
 
 [02:40:43] William Henry:  
-Yeah, and yeah,
+Yeah, and yeah, and I didn't do-
 
 [02:40:45] Art Bell:  
-And so the caller's complaint really is justified.
+And so the caller's complaint really is justified, in a sense.
 
 [02:40:48] William Henry:  
 It's justified, and it's not done to mislead. It's meant to introduce the conversation because there is a tremendous amount of confusion.
@@ -2508,10 +2526,10 @@ The ancient mysteries.
 Yeah, I mean,
 
 [02:42:36] Caller 14 (Kevin):  
-What we're basically referred to as the mystery religions. That I guess about the last of the real ones was probably Mithraism, but so that's sort of what you would, right?
+What we're basically referred to as the mystery religions. That I guess about the last of the real ones was probably Mithraism, but so that's sort of what you would-
 
 [02:42:46] William Henry:  
-And then also it was the alchemists that really picked up this story. It went underground when the patriarchy emerged, and that you know is usually traced back to the origins of Christianity, where this story, where the idea that we have not one but two souls within us, and one of them is feminine, was basically erased from much of the stories that you're going to get in the Bible and elsewhere. And it was done as a control mechanism to keep people focused on God as a male entity rather than as a female entity, or perhaps a male-female combined.
+Right. And then also it was the alchemists that really picked up this story. It went underground when the patriarchy emerged, and that you know is usually traced back to the origins of Christianity, where this story, where the idea that we have not one but two souls within us, and one of them is feminine, was basically erased from much of the stories that you're going to get in the Bible and elsewhere. And it was done as a control mechanism to keep people focused on God as a male entity rather than as a female entity, or perhaps a male-female combined.
 
 [02:43:17] Caller 14 (Kevin):  
 Okay, and what's your basis for that statement that it was, or what's your evidence that that religion was created for that purpose, or that element was introduced for that purpose?

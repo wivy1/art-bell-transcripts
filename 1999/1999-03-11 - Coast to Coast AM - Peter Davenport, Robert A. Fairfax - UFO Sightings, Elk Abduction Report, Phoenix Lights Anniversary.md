@@ -675,11 +675,20 @@ They were willing to talk to us in a special fashion. I will say, these people r
 [00:50:48] Art Bell:  
 Were you taping?
 
-[00:50:50] Peter Davenport:  
-We did tape. Yes, yes, we did.
+[00:50:50] Robert A. Fairfax:  
+We did tape, yes.
+
+[00:50:51] Peter Davenport:  
+Yes, we did.
 
 [00:50:52] Art Bell:  
-You did tape, but obviously, for obvious reasons, we can't put that on the air.
+You did tape. But-
+
+[00:50:54] Robert A. Fairfax:  
+We-
+
+[00:50:54] Art Bell:  
+Obviously, for obvious reasons, we can't put that on the air.
 
 [00:50:58] Robert A. Fairfax:  
 Right.
@@ -688,7 +697,7 @@ Right.
 Yep. They don't want to.
 
 [00:51:00] Robert A. Fairfax:  
-We do look for certain signs and things that we know are common, but most witnesses don't know about. And one of them was that the craft wobbled. It wobbled before it picked the creature up. It wobbled afterwards, and it wobbled in an interesting fashion. It oscillated around all points of the compass like a wave motion traveling around the circumference, which is typical of reports that we get with video, for instance. It's a very strange and peculiar type of movement.
+Now we do look for certain signs and things that we know are common, but most witnesses don't know about. And one of them was that the craft wobbled. It wobbled before it picked the creature up. It wobbled afterwards, and it wobbled in an interesting fashion. It oscillated around all points of the compass like a wave motion traveling around the circumference, which is typical of reports that we get with video, for instance. It's a very strange and peculiar type of movement.
 
 [00:51:36] Art Bell:  
 All right, question. You remember the video, the now famous or infamous? I'm not sure which it is. Mexico City video of the wobbling UFO that goes behind the buildings, right? Like that,
@@ -757,12 +766,12 @@ No doubts.
 No doubts.
 
 [00:54:54] Peter Davenport:  
-No doubt worth mentioning in my case either. These people are sincere, intelligent, eloquent people who were unsettled by what they allegedly had seen. They had no particular desire. We had to round them up. It took some effort to get them rounded up over the course of the day to meet with us. They're responsible enough individuals that they recognize the value of this information. They did meet with us. It was a very matter of fact, factual interview.
+No doubt worth mentioning in my case either. These people are sincere, intelligent, eloquent people who were unsettled by what they allegedly had seen. They had no particular desire. We had to round them up. It took some effort to get them rounded up over the course of the day to meet with us. They're responsible enough individuals that they recognize the value of this information. They did meet with us. It was a very matter of fact, factual interview. Yeah.
 
-[00:55:25] Art Bell:  
-Yeah. And again, the craft itself was barely larger than the elk. Is that so? So it wasn't that big.
+[00:55:26] Art Bell:  
+And again, the craft itself was barely larger than the elk. Is that so? So it wasn't that big.
 
-[00:55:33] Peter Davenport:  
+[00:55:33] Robert A. Fairfax:  
 No.
 
 [00:55:35] Art Bell:  

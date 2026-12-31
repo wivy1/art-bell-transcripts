@@ -1575,7 +1575,13 @@ Hi, Art. I wanted to just say something because right before the break, it sound
 Well, I'm trying to envision. You see, I'm looking at this politically. If we stop drawing oil from the ground, if we dismantle the hydroelectric plants and take down the dams and let everything revert to the way it was, guess what? We're going to revert to the way it was as well, because without all of that, the lights don't shine, the computers don't compute, and you know it's just I don't see a way out of that one.
 
 [01:54:08] Michael Horn:  
-Do any of us really doubt that if tomorrow suddenly the last drop of oil was being extracted, that the major big power companies wouldn't have put all of their dollars? Yeah, I mean they'd find some way. And what these people are apparently saying to Meier is because we're going to get now into the meat of the matter for you in terms of what's called Contact 251, where the prophecies for these times.
+Do any of us really doubt that if tomorrow suddenly the last drop of oil was being extracted, that the major big power companies wouldn't have put all of their resources?
+
+[01:54:19] Art Bell:  
+Together.
+
+[01:54:20] Michael Horn:  
+Yeah, I mean they'd find some way. And what these people are apparently saying to Meier is because we're going to get now into the meat of the matter for you in terms of what's called Contact 251, where the prophecies for these times.
 
 [01:54:32] Art Bell:  
 That's what I want.
@@ -1647,7 +1653,7 @@ And not only that, where it leads in terms of a hybrid warrior, part pig, human 
 Sure.
 
 [02:03:15] Michael Horn:  
-There are signals of a looming third world war that they say we must heed, and some of them will be clear, some of them we may even be perceiving. There would be a hoarding of weapons, a stockpiling of weapons worldwide, and this will all come after there had been difficult economic times that are being rectified. There will be a new and very extremely destructive weapon that would be built and that would play a part in this war. But here, one of the signposts they talk about the death of four heads of state who will die within seven days from each other. Now, within two years of those events, a world war would erupt. If we have not forestalled, if we have not changed the course, and we're not through with how this plays out, the war would begin with conventional weaponry, and then it would go nuclear, chemical, and biological. Now, at this point, I will insert something because anybody that goes and looks at James Deardorff's site will find a document there that Meier was a co-discoverer of in 1963 in Jerusalem. It was translated in part by 1970. In it, I will just tell you, from 2,000 years ago, a war fought with nuclear, chemical, biological weapons is described, not allegorically, but literally. I'll jump away from that and let you think about it. They talk about this war starting in November of a specific year, after five years of intensive effort are spent to reach the goal. It proceeded by all these years of you know unspecified preparations and armament and what.
+There are signals of a looming third world war that they say we must heed, and some of them will be clear, some of them we may even be perceiving. There would be a hoarding of weapons, a stockpiling of weapons worldwide, and this will all come after there had been difficult economic times that are being rectified. There will be a new and very extremely destructive weapon that would be built and that would play a part in this war. But here, one of the signposts they talk about the death of four heads of state who will die within seven days from each other. Now, within two years of those events, a world war would erupt. If we have not forestalled, if we have not changed the course, and we're not through with how this plays out, the war would begin with conventional weaponry, and then it would go nuclear, chemical, and biological. Now, at this point, I will insert something because anybody that goes and looks at James Deardorff's site will find a document there that Meier was a co-discoverer of in 1963 in Jerusalem. It was translated in part by 1970. In it, I will just tell you, from 2,000 years ago, a war fought with nuclear, chemical, biological weapons is described, not allegorically, but literally. I'll jump away from that and let you think about it. They talk about this war starting in November of a specific year, after five years of intensive effort are spent to reach the goal. It proceeded by all these years of you know unspecified preparations and armament and what have-
 
 [02:04:54] Art Bell:  
 Does it specify where this war begins?

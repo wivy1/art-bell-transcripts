@@ -1136,7 +1136,13 @@ But in Germany, for example, this is used in very large scale signal and systems
 All right. So in other words, instead of a zero or a one, two absolutely defined states, you're talking about sometimes a 0.5, a 0.4, a 0.7, even gradients in between those.
 
 [00:52:36] Bart Kosko:  
-Right. For example, if we had an air conditioner that had a rule in it of the form, "If the air is cool, then set the motor speed to slow." Well, anytime you take an air measurement, it's cool to some degree, and that's always changing. Every measurement is an exception to some degree of the rule, and so this is smoothly mapping those partially cool measurements into smoothly changing control outputs. Instead of something being all or none, black or white, exactly cool within the range, say, of 65 degrees Fahrenheit to 70 degrees Fahrenheit, it smooths out the rough edges. And by then, combining lots of knowledge like that, it's very easy to represent mathematically and in a computer. And by the way, these computers are digital computers. That's what's neat about this. We use binary logic to capture gray reasoning. We can boost the machine IQ of gadgets, and now you know. Ultimately, we talked about what we mentioned World War III, all the way up to smart weapons and so forth.
+Right. For example, if we had an air conditioner that had a rule in it of the form, "If the air is cool, then set the motor speed to slow." Well, anytime you take an air measurement, it's cool to some degree, and that's always changing. Every measurement is an exception to some degree of the rule, and so this is smoothly mapping those partially cool measurements into smoothly changing control outputs. Instead of something being all or none, black or white, exactly cool within the range, say, of 65 degrees Fahrenheit to 70 degrees Fahrenheit, it smooths out the rough edges. And by then, combining lots of knowledge like that, it's very easy to represent mathematically and in a computer. And by the way, these computers are digital computers. That's what's neat about this. We use-
+
+[00:53:15] Art Bell:  
+Mm-hmm.
+
+[00:53:15] Bart Kosko:  
+Binary logic to capture gray reasoning. We can boost the machine IQ of gadgets, and now you know. Ultimately, we talked about World War- you mentioned World War III, all the way up to smart weapons and so forth.
 
 [00:53:27] Art Bell:  
 You know, I read an article from the BBC the other day that stated it may be a bit premature, but it said the first biological computer was born the other day, and they claimed to be using leeches, you know, the leeches, lousy little leeches, to compute. And they showed this jar full of leeches. It's a disgusting thing to think about, but are they on to something with that direction of development with biological?
@@ -2285,7 +2291,7 @@ Well, I assume if you didn't do the operation right. But again, we are mechanica
 All right, wouldn't? Thank you, caller. Wouldn't a snapshot of our future, that future which you imagine, include traditional reproduction virtually disappearing?
 
 [02:14:49] Bart Kosko:  
-I don't know, Art. I think a lot of people would still want to continue to do it the old-fashioned way. I think there'll be a complication. I do think what will be different, though, is there'll be a lot of people walking around that don't look like people today. They will have so manipulated their genome that they may be merged. They may have multiple organs, sense organs, or others, and that's all within the realm of genomic possibility. Just as we understand the principles of genomes today, so it's not- The crucial thing is this. Someone 100 years ago projecting ahead would have imagined very fast horse-drawn buggies on freeways. You know, it just didn't work out that way.
+I don't know, Art. I think a lot of people would still want to continue to do it the old-fashioned way. I think there'll be a complicated mix. I do think what will be different, though, is there'll be a lot of people walking around that don't look like people today. They will have so manipulated their genome that they may be merged. They may have multiple organs, sense organs, or others, and that's all within the realm of genomic possibility. Just as we understand the principles of genomes today, so it's not- The crucial thing is this. Someone 100 years ago projecting ahead would have imagined very fast horse-drawn buggies on freeways. You know, it just didn't work out that way.
 
 [02:15:23] Art Bell:  
 But professor, maybe we can't draw the analogy because the times will be different. But not much has changed in mankind's reign so far, and we've had wars over differences far smaller than the ones you just described.
@@ -2660,7 +2666,7 @@ Cryonically.
 Revived? I'm sorry, I'm never going to get that right. Cryonically frozen and then 100, 200 years from now, revived and whatever was wrong is now fixed. You're either uploaded or your body is now perpetually healthy. They've managed to do something about immortality.
 
 [02:43:15] Bart Kosko:  
-Yeah, several things.
+Yeah, several things. First-
 
 [02:43:16] Art Bell:  
 Whatever.

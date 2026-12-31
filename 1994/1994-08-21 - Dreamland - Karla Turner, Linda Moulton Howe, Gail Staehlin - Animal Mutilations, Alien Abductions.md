@@ -304,7 +304,7 @@ He was having a number of physical symptoms, including numbness in the leg where
 So you decided then you were going to sort of teach him some process of self-hypnosis to try and relieve some of this?
 
 [00:19:48] Karla Turner:  
-Strictly, just what my therapist had taught me, and I had only been to him twice, so this wasn't like I was any adept at it. Nor did I explore anything further than just learning to relax the symptoms I was having.
+Strictly, just what my therapist had taught me, and I had only been to him twice, so this wasn't like I was any adept at it. Nor did I explore anything further than just wanting to relax the symptoms I was having.
 
 [00:19:59] Art Bell:  
 All right, Doctor Turner, hold on just a moment. We'll come right back to you. We're at the bottom of the hour. This is Dreamland on the CBC Radio Network. I'm Art Bell, and it sounds like there's a lot more of this story and her follow-up research to hear. Stay right there.

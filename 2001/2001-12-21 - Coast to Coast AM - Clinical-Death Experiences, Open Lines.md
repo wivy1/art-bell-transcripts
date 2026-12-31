@@ -718,10 +718,10 @@ And apparently she, when this was all happening, she, like your other caller, wa
 Yes.
 
 [01:17:34] Caller 8 (Jessica):  
-She was like, I'm not dead, and she could kind of see what was transpiring, and that really.
+She was like, I'm not dead, and she could kind of see what was transpiring, and got really frantic.
 
 [01:17:40] Art Bell:  
-Even stars, did she even see herself put into a body bag?
+Even saw hers- did she even see herself put into a body bag?
 
 [01:17:42] Caller 8 (Jessica):  
 That part, I honestly am not sure.
@@ -2478,13 +2478,13 @@ Yes. Okay. Forgot radio.
 Listen, yeah, we are on radio, but I understand the experience justifies the word. It's just that we have these regulations about that sort of thing.
 
 [03:22:34] Caller 24 (John):  
-Okay, and I lay down on the couch, head. I turned my face to the wall, and I said, I put my trust in God. I knew something was happening. I didn't know what. Well, this is very hard to explain because there doesn't seem to be a definite sequence to it. Except I was laying there. I felt like my as I said the word God, I felt like my tongue was going to just fall out of my mouth. Right. I all, and then I felt this. I heard him. I think I heard him yelling to his wife, and then that's all I remember. And I felt this. This I can't. I don't know exactly how to describe it. It was like an energy going up through my body and felt like my head was going to blow off. And later I found out what that was. He gave me a shot of adrenaline. But at that,
+Okay, and I lay down on the couch, head. I turned my face to the wall, and I said, I put my trust in God. I knew something was happening. I didn't know what. Well, this is very hard to explain because there doesn't seem to be a definite sequence to it. Except I was laying there. I felt like my as I said the word God, I felt like my tongue was going to just fall out of my mouth. Right. I all, and then I felt this. I heard him. I think I heard him yelling to his wife, and then that's all I remember. And I felt this. This I can't. I don't know exactly how to describe it. It was like an energy going up through my body and felt like my head was going to blow off. And later I found out what that was. He gave me a shot of adrenaline. But at that moment, I didn't-
 
 [03:23:26] Art Bell:  
 Oh, that's interesting, and that's what a shot of adrenaline feels like, huh?
 
 [03:23:29] Caller 24 (John):  
-It was going just like that loud and loud. I thought I grabbed my. I just remember grabbing my throat, and that's all I remember. I went into this blackness, like a velvety dark. It looked like a curtain coming down. And just and then I was somewhere. Don't know where I was. Didn't see my body. I just was somewhere, and it was like a meeting of some kind. They were saying, "It's not your time. You have to go back."
+It was going just like that, louder and louder. I thought I grabbed my. I just remember grabbing my throat, and that's all I remember. I went into this blackness, like a velvety dark. It looked like a curtain coming down. And just and then I was somewhere. Don't know where I was. Didn't see my body. I just was somewhere, and it was like a meeting of some kind. They were saying, "It's not your time. You have to go back."
 
 [03:23:57] Art Bell:  
 You actually remember something saying that to you, or why?
@@ -2496,7 +2496,7 @@ Just heard it, like I just heard it. It's not your time. You have to go back, an
 Right.
 
 [03:24:29] Caller 24 (John):  
-God. Oh God, you're beautiful, and I just kept repeating this. Oh God, beautiful, and it was just oh, it was incredible. I just kept saying, "Oh God,"
+God. Oh God, you're beautiful, and I just kept repeating this. Oh God, beautiful, and it was just oh, it was incredible. I just kept saying, "Oh God, you're beautiful."
 
 [03:24:40] Art Bell:  
 As though there are no real words,
@@ -2786,11 +2786,17 @@ Yes and my mother kept bringing my cowboy boots and my cowboy hats and all my st
 [03:44:36] Art Bell:  
 Yes of course do you remember any of that?
 
-[03:44:41] Caller 26 (Jeff):  
-Vaguely
+[03:44:39] Caller 26 (Jeff):  
+Um, vaguely.
 
-[03:44:41] Art Bell:  
-All right anyway continue. And there were three of you?
+[03:44:40] Art Bell:  
+Vaguely. All right, anyway, continue.
+
+[03:44:43] Caller 26 (Jeff):  
+And so-
+
+[03:44:43] Art Bell:  
+And there were three of you?
 
 [03:44:45] Caller 26 (Jeff):  
 Yeah there was three of me and like the good me was on the headboard of the bed and then all of a sudden this the room went dark and then it went know, I could see it again. I could see the little guy down at the foot of the bed poking his head up.

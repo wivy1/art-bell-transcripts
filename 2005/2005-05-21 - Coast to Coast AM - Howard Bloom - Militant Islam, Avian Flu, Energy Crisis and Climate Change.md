@@ -616,7 +616,7 @@ It's got an almost three-dimensional effect.
 A kind of a three-dimensional effect, and they sent me a machine that actually phases music. Billy sent that to me, so really a good guy.
 
 [00:49:17] Howard Bloom:  
-Yeah, he's terrific. Have you ever heard? I know we're going way off a tangent here, but have you ever heard Hugo Zuccarelli's holographic sound?
+Yeah, he's terrific. Have you ever heard? I know we're going way off a tangent here, but have you ever heard Hugo Zuccarelli's holophonic sound?
 
 [00:49:24] Art Bell:  
 I have not.
@@ -1524,7 +1524,7 @@ This is Carl from Washington DC.
 Yes.
 
 [02:15:52] Howard Bloom:  
-Carl, how are you?
+Hi, Carl, how are you?
 
 [02:15:53] Caller 11 (Carl):  
 Yeah, there's a growing number of people out there. I don't know if you heard this yourself, that say that the only way to have peace in the world is to get rid of all religion.
@@ -1722,7 +1722,7 @@ Art. Hi.
 Fine, sir.
 
 [02:28:35] Caller 16:  
-Coming from calling from South Florida, actually Southeast Florida.
+Coming fro- calling from South Florida, actually Southeast Florida.
 
 [02:28:40] Art Bell:  
 Yes, sir.
@@ -1803,7 +1803,7 @@ Yes, yes.
 Okay. There is zero question. You know that the Pakistani commander, and I don't have his name, but the one who piloted the crew that took the first submarine from Cherbourg Harbor over to Karachi, and then whose crew was involved in building the second one in Karachi, said in no uncertain terms that those submarines were built for second strike nuclear capability.
 
 [02:37:14] Caller 17:  
-Well, I mean, I have a book right here, and I mean, I'm not, you know,
+Well, I mean, I have a book right here, and I mean, I'm not, you know, big deal here.
 
 [02:37:17] Howard Bloom:  
 What book is that? You may have a book that I don't have.
@@ -1812,7 +1812,7 @@ What book is that? You may have a book that I don't have.
 Which book, sir?
 
 [02:37:20] Caller 17:  
-This is Submarines of the World Illustrated Directory by David Miller.
+This is Submarines of the World Illustrated Directory of, by David Miller.
 
 [02:37:25] Howard Bloom:  
 Yeah.
@@ -1962,7 +1962,13 @@ You're very welcome.
 I just wanted to say to Howard, I am truly saddened by his remarks regarding global warming and species extinction. It is an established scientific consensus that global warming is occurring, and my question on that subject would be: Do you suggest that we wait till our coastal cities are flooded and tropical diseases have spread beyond their historic regions, and there's just the general devastation occurring to the population? And secondly, regarding-
 
 [02:43:36] Art Bell:  
-Well, one thing at a time. Let him respond, Howard.
+Well, one thing at a time.
+
+[02:43:37] Caller 20:  
+Okay, I'm sorry.
+
+[02:43:38] Art Bell:  
+Let him respond. Howard?
 
 [02:43:39] Howard Bloom:  
 Okay, I agree with you. There is a vast scientific consensus on global warming. However, no matter what we do, no matter how many Kyoto treaties we sign, the fact is that the carbon dioxide level on this planet has sometimes been 200 times what it is today. By one estimate, 10,000 times what it is today. And no matter how many Kyoto treaties we sign, and no matter how good we are about not pouring carbon dioxide into the atmosphere, one of these days, one way or the other, these sea coasts of ours are going to change, and they are going to change dramatically, and that's where we should be focusing our attention.
@@ -1976,8 +1982,11 @@ Is it your position, Howard, that it doesn't matter how much we put in because, 
 [02:44:40] Howard Bloom:  
 Well, it's not my position, but again, if you go back to how we both feel about oil and the fact that we have to get away from oil, the fact is that every technology that I favor gets us away from the hydrocarbon emissions that we're talking about.
 
+[02:44:56] Caller 20:  
+Mm-hmm.
+
 [02:44:57] Art Bell:  
-Caller,
+Caller?
 
 [02:44:58] Caller 20:  
 And regarding the species extinction issue, whether there have been six or 143 periods of species extinction, it is an irrefutable fact that over the last 50 years, 300,000 species of plant and animal have become extinct, and it's estimated 3 to 30,000 species become extinct every year as a consequence of mankind. And my goodness, do we want to live in a biological wasteland?

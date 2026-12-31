@@ -158,7 +158,13 @@ Yes, sir. So it really doesn't affect the general public at large. It's just how
 Oh no, it does affect the general public. Now you're right; it doesn't affect mortgage rates very quickly, but and I don't know what to tell you about that. I know mortgage rates remain high and don't fall in sync with what Mr. Greenspan does. I can't explain that.
 
 [00:15:06] Caller 3:  
-Yes, sir. Well, perhaps maybe some of the listeners can comment on that because I'm kind of confused with that as well. I mean, they're blasting it all over, you know, the radio as well as the TV, and you know, like so many other people in this country, I'm an entrepreneur trying to make a living myself, and it doesn't do me a darn bit of good, and I don't know anybody else that it does any good. I'll listen offline.
+Yes, sir. Well, perhaps maybe some of the listeners can comment on that because I'm kind of confused with that as well. I mean, they're blasting it all over, you know, the radio as well as the TV, and you know, like so many other people in this country, I'm an entrepreneur trying to make a living myself, and it doesn't do me a darn bit of good, and I don't know anybody else that it does any good.
+
+[00:15:25] Art Bell:  
+Mm-hmm.
+
+[00:15:25] Caller 3:  
+I'll listen offline.
 
 [00:15:27] Art Bell:  
 All right. Interest rates will eventually follow, not right on down to that rate, but they will eventually follow in taking a dip. And because they have fallen, more people are buying homes. Look at the new home rate and the sales rate for used homes. It's you know through the roof, which is pretty good. East of the Rockies, you are on the air. Good morning.

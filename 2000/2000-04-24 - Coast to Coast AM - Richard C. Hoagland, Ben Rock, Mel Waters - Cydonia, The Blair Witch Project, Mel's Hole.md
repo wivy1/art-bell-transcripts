@@ -479,7 +479,7 @@ Oh, I got down exactly at the point that I'd given up putting line in there, and
 80,000 feet.
 
 [00:20:04] Mel Waters:  
-Zero. And I don't know, that translates to like, what, 15 miles' worth of line?
+Eight zero. And I don't know, that translates to like, what, 15 miles' worth of line?
 
 [00:20:10] Art Bell:  
 Oh my God.
@@ -980,7 +980,19 @@ Well, as a matter of fact, you told- Oh no, did you tell me you were going to Au
 Yes.
 
 [00:37:28] Art Bell:  
-Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it in perpetuity. In perpetuity, in other words, forever or for your life, anyway.
+Yeah, you told me that they had made you an offer for the land-
+
+[00:37:31] Mel Waters:  
+Yeah.
+
+[00:37:31] Art Bell:  
+Essentially, which was going to be, if I recall correctly, leasing it-
+
+[00:37:35] Mel Waters:  
+In perpetuity.
+
+[00:37:36] Art Bell:  
+In perpetuity, in other words, forever or for your life, anyway.
 
 [00:37:40] Mel Waters:  
 That's exactly.
@@ -1613,7 +1625,7 @@ It was from what I could tell, and I'm not a big gun man, but it was a German P3
 Yeah, you might have really had something on your hands there, and you gave it to the guy.
 
 [00:57:48] Mel Waters:  
-Well, again, I'm not a you know I'm not a gun person. I figure it might be worth something. I don't know. It didn't make me.
+Yeah. Well, again, I'm not a, you know, I'm not a gun person. I figure it might be worth something. I don't know. It didn't make any difference.
 
 [00:57:53] Art Bell:  
 Why do you think getting hold of him now would be meaningful?
@@ -1979,10 +1991,10 @@ Dot com.
 Well, you're going to get a lot of email, Mel, because a lot.
 
 [01:09:21] Mel Waters:  
-Well, I want, I really want to. I want to know if something, if that priest will contact me.
+Well, I want, I really want to. I want to know if something, if that priest will contact me. I want anyone that knows-
 
 [01:09:33] Art Bell:  
-I want anyone that knows any of the people from back then that had to do with you and the hole.
+Any of the people from back then that had to do with you and the hole.
 
 [01:09:37] Mel Waters:  
 That's right. The Hungarian man. I'm very, very, very anxious to get hold of, and I do believe he would get in touch with me.
