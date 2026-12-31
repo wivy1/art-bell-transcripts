@@ -2243,7 +2243,13 @@ Rickover.
 Rickover. I'm sorry.
 
 [02:02:08] Howard Weinstein:  
-Yes. Number one, as I told Art earlier in the program, I thought Crimson Tide. I mean, I'm not judging the style in which it was made, but it was not accurate, as far as I can tell, and I think it was a poorly done. But you have to remember, I was an attack boat sailor. This was a strictly - this movie took place on board a boomer, where they launched missiles. But I still thought it was not very accurate. As far as Admiral Rickover is concerned, I never had any personal contact with Admiral Rickover, as had some other people that I knew. But I will tell you that if it had not been for Admiral Rickover, our submarine service would not be the fine service that it is today.
+Yes.
+
+[02:02:10] Caller 11 (Joe):  
+Because-
+
+[02:02:10] Howard Weinstein:  
+Number one, as I told Art earlier in the program, I thought Crimson Tide. I mean, I'm not judging the style in which it was made, but it was not accurate, as far as I can tell, and I think it was a poorly done. But you have to remember, I was an attack boat sailor. This was a strictly - this movie took place on board a boomer, where they launched missiles. But I still thought it was not very accurate. As far as Admiral Rickover is concerned, I never had any personal contact with Admiral Rickover, as had some other people that I knew. But I will tell you that if it had not been for Admiral Rickover, our submarine service would not be the fine service that it is today.
 
 [02:02:55] Caller 11 (Joe):  
 He built the fleet. There's no doubt about it.
@@ -2330,10 +2336,10 @@ I know it's not exactly the analogy doesn't quite work out between you know usin
 You're correct, and dolphins have been used for years.
 
 [02:05:27] Caller 12:  
-Oh,
+Oh, they have been?
 
 [02:05:27] Howard Weinstein:  
-They have by the Navy to plant mines on ships.
+By the Navy to plant mines on ships.
 
 [02:05:32] Caller 12:  
 Oh, okay, I didn't know that.
@@ -2813,7 +2819,7 @@ Four.
 Oh yeah. That was, Art, for a submarine to follow a surface vessel in that manner to get directly astern of her and slightly behind her.
 
 [02:27:59] Caller 17 (Garrison):  
-What I heard they did was got right underneath this. I don't know. I mean, I don't know what the tactics are.
+What I heard they did was got right underneath us. I don't know. I mean, I don't know what the tactics are.
 
 [02:28:04] Howard Weinstein:  
 That's possible, but very dangerous. The maneuver was usually directly astern of the ship and slightly behind her. Anyway, but in that position, it's difficult to really hear anything because you've got the ship's screws, you know, right in your sonar dome, right in front of you.
@@ -3473,10 +3479,13 @@ The 649?
 She was actually the day that I got aboard her was the last day that she was a spec op boat.
 
 [03:02:27] Howard Weinstein:  
-Okay,
+Okay.
+
+[03:02:27] Caller 27 (Mark):  
+But-
 
 [03:02:27] Art Bell:  
-I don't know what that
+I don't know what that-
 
 [03:02:28] Howard Weinstein:  
 Special operation, Art.
@@ -3563,7 +3572,13 @@ Yeah, I've always been a sci-fi buff. I don't really know much about submarines,
 The Abyss was an interesting film. I think it was technically accurate in the way it was done. Obviously, the sea monster-I don't know that we have those. Who knows? You can't question anything on the Art Bell program.
 
 [03:08:19] Art Bell:  
-What about the scenes where they were very, very deep, and they actually - you recall one person died, correct? And was resuscitated. Very cold water. Very short time. Possible though, huh?
+What about the scenes where they were very, very deep, and they actually - you recall one person died.
+
+[03:08:31] Howard Weinstein:  
+Correct.
+
+[03:08:32] Art Bell:  
+And was resuscitated. Very cold water. Very short time. Possible though, huh?
 
 [03:08:39] Howard Weinstein:  
 Possible, yes. And what was the other question?
