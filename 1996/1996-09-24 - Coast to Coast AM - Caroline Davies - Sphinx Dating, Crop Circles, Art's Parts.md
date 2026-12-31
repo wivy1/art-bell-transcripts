@@ -3053,13 +3053,13 @@ I have to complete. I'm in post-production now for my British project, which mea
 A lot of people have recently been talking to me about that. The sites, the pyramids, in fact, in South America, and even some Native American monuments. Do they relate in some way?
 
 [02:40:03] Caroline Davies:  
-I think that they do. That goes back to my original inspiration of doing this work. That somehow we have a common denominator, and we're just not aware of it.
+I think that they do. That goes back to my original inspiration of doing this work, that somehow we have a common denominator, and we're just not aware of it.
 
 [02:40:14] Art Bell:  
 Just it hasn't hit us yet.
 
 [02:40:15] Caroline Davies:  
-Not yet. But people like Richard C. Hoagland and John West and you know Graham Hancock, all those guys are doing great work, and I think that they are part of the bigger picture. Where we'll all bring a little piece to the whole, and we'll get the answer, you know, sooner or later.
+Not yet. But people like Richard C. Hoagland and John West and you know Graham Hancock, all those guys are doing great work, and I think that they are part of the bigger picture where we'll all bring a little piece to the whole, and we'll get the answer, you know, sooner or later.
 
 [02:40:30] Art Bell:  
 Sooner or later, I sure do hope in my lifetime.
