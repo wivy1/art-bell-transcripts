@@ -165,13 +165,25 @@ Yes, we'll get to that. You've got plenty of time. As a matter of fact, I got a 
 Okay.
 
 [00:15:21] Ray Crowe:  
-Anyways, there's an awful lot of people like Peter Byrne. Peter Byrne used to be a tiger hunter way back down when, but he reversed around and has become a strict conservationist. He's just returned recently from Nepal, where he's been working on a wildlife reserve, and I had a hint that he was chasing down people who were poisoning tigers and such, but he doesn't want to see one of these things harmed in any way, shape, or form. That's the reason the dart approach. Many other people have thought of tranquilizing them in the past, but that could be very well very dangerous
+Anyways, there's an awful lot of people like Peter Byrne. Peter Byrne used to be a tiger hunter way back down when, but he reversed around and has become a strict conservationist. He's just returned recently from Nepal, where he's been working on a wildlife reserve, and I had a hint that he was chasing down people who were poisoning tigers and such, but he doesn't want to see one of these things harmed in any way, shape, or form. That's the reason the dart approach. Many other people have thought of tranquilizing them in the past.
 
-[00:15:59] Art Bell:  
-Also. Well, tranquilizers, I think, have to take into account the mass, weight, size of the animal. Exactly,
+[00:15:57] Art Bell:  
+Sure.
+
+[00:15:57] Ray Crowe:  
+But that could be very well very dangerous also.
+
+[00:16:00] Art Bell:  
+Well, tranquilizers, I think, have to take into account the mass, weight, size of the animal.
 
 [00:16:06] Ray Crowe:  
-And if you're wrong, then the animal could very well die, or could get pretty pissed at getting darted and chase you. I don't know if I can say that on the radio or not. Ah, you too. Too late, anyways. But it could come right after you too. So we tell everybody, you know, just when you see something like that, photograph it, look at everything you can, try to communicate if you can. Oddly enough, these things are incredibly curious. I have many, many reports. As a matter of fact, this my first story. I was told by this old fellow up in Carson, Washington. Datus Perry is his name. That if you take a stick and you rap it on a stump or a tree and make a knocking noise, and you do it in a pattern like three raps and pause, and two raps and pause, you get an answer. And so I spent all day wandering around the woods, feeling like a fool doing this one day. But all of a sudden, I got an answer, and it just floored me. I was just really shocked. And I've mentioned this to several other people since then, and they've had the same results. Quite a few people, as a matter of fact. And I found that there was a society at one time in California, the Bay Area group, where they've done the same thing, and they'd even written a paper on it. A fellow had made a big drum-like thing and taken it up into the woods and banged it around and had replies. Something to do with the curiosity of the things, or maybe it's some communication thing that they recognize themselves and use. We just don't really know.
+Exactly. And if you're wrong, then the animal could very well die, or could get pretty pissed at getting darted and chase you. I don't know if I can say that on the radio or not.
+
+[00:16:14] Art Bell:  
+Ah, you can, yeah.
+
+[00:16:15] Ray Crowe:  
+Too late, anyways. But it could come right after you too. So we tell everybody, you know, just when you see something like that, photograph it, look at everything you can, try to communicate if you can. Oddly enough, these things are incredibly curious. I have many, many reports. As a matter of fact, this my first story. I was told by this old fellow up in Carson, Washington. Datus Perry is his name. That if you take a stick and you rap it on a stump or a tree and make a knocking noise, and you do it in a pattern like three raps and pause, and two raps and pause, you get an answer. And so I spent all day wandering around the woods, feeling like a fool doing this one day. But all of a sudden, I got an answer, and it just floored me. I was just really shocked. And I've mentioned this to several other people since then, and they've had the same results. Quite a few people, as a matter of fact. And I found that there was a society at one time in California, the Bay Area group, where they've done the same thing, and they'd even written a paper on it. A fellow had made a big drum-like thing and taken it up into the woods and banged it around and had replies. Something to do with the curiosity of the things, or maybe it's some communication thing that they recognize themselves and use. We just don't really know.
 
 [00:17:32] Art Bell:  
 All right. Well, what about this? What you alluded to the fact that Bigfoot might be human. What exactly do you think Bigfoot is?
@@ -477,9 +489,15 @@ Yes, exactly. Uh huh. And make some notes. Time of day. What the weather was. Ho
 One other quick thing. I had multiple reports that Dan Rather on his nightly newscast on CBS the other night, twice, once at the beginning of the program, once at the end, made a statement that Bigfoot was being added to the endangered species list. Had you heard that?
 
 [00:41:50] Ray Crowe:  
-I've heard this, and I've heard that Dan Rather said that, and I've talked to several people about it. And so far, the best I can get is until they prove it exists, they can't put it on the endangered species list, but you know there might have somebody else have might have done it anyways. I don't really know. We haven't substantiated that.
+I've heard this, and I've heard that Dan Rather said that, and I've talked to several people about it. And so far, the best I can get is until they prove it exists, they can't put it on the endangered species list, but you know there might have somebody else have might have done it anyways. I don't really know.
 
-[00:42:07] Art Bell:  
+[00:42:06] Art Bell:  
+Would you-
+
+[00:42:06] Ray Crowe:  
+We haven't substantiated that at all.
+
+[00:42:08] Art Bell:  
 Would you say that there is enough proof of the existence of Bigfoot, even just by tales and photos and some moving video, to justify if you could do it? Would you put Bigfoot on endangered species list?
 
 [00:42:25] Ray Crowe:  
@@ -652,10 +670,22 @@ That's a beautiful song.
 Certainly is.
 
 [01:19:07] Caller 3:  
-Yeah. The thing you were saying earlier about AIDS, I think, as far as your compassionate heart to people that are sick, I think it's, I think it's, you're really on the right track. But I wonder if you're aware that in the scientific community, there's really no consensus about even what causes AIDS. This whole thing about the HIV virus being the cause of AIDS, and so therefore we're worried about every little variation. Well, it is certainly.
+Yeah. The thing you were saying earlier about AIDS, I think, as far as your compassionate heart to people that are sick, I think it's, I think it's, you're really on the right track. But I wonder if you're aware that in the scientific community, there's really no consensus about even what causes AIDS. This whole thing about the HIV virus being the cause of AIDS, and so therefore we're worried about every little variation.
+
+[01:19:36] Art Bell:  
+Well, it is certainly-
+
+[01:19:37] Caller 3:  
+It's very dubious.
 
 [01:19:37] Art Bell:  
-Sir, pause for a second. It is very. It is in question. There is controversy. I've had guests on the air here say HIV could no more cause AIDS than man and moon. There's not enough of it, and all the rest of it. Doctor Duesberg, I had on, but the fact of the matter is that when all is said and done, the people who die and contract the opportunistic diseases that finally do them in have the HIV virus present.
+Sir, pause for a second. It is very-
+
+[01:19:39] Caller 3:  
+Yeah.
+
+[01:19:39] Art Bell:  
+It is in question. There is controversy. I've had guests on the air here say HIV could no more cause AIDS than man and moon. There's not enough of it, and all the rest of it. Doctor Duesberg, I had on, but the fact of the matter is that when all is said and done, the people who die and contract the opportunistic diseases that finally do them in have the HIV virus present.
 
 [01:20:05] Caller 3:  
 Not all of them.
@@ -872,7 +902,13 @@ Yes.
 And I found some interesting correlations with a group of books that I've been reading. It's a four-part collection of channeled work.
 
 [01:37:03] Art Bell:  
-Well, that makes me suspicious of it right away. If there's one area of all this that I think smells to me, it's this whole channeling baloney. And I'm sorry, but I do. I think it's baloney. My own sister used to channel, and I still think it's baloney.
+Well, that makes me suspicious of it right away.
+
+[01:37:05] Caller 6 (Peter):  
+Yes, I know.
+
+[01:37:05] Art Bell:  
+If there's one area- If there's one area of all this that I think smells to me, it's this whole channeling baloney. And I'm sorry, but I do. I think it's baloney. My own sister used to channel, and I still think it's baloney.
 
 [01:37:21] Caller 6 (Peter):  
 Well, you're welcome to your opinion.
@@ -1110,7 +1146,25 @@ Yeah, I know you guys in the Mountain States are different.
 Right, and he did defend himself quite well, I thought. However, it seemed to be a little, a little too little, too late.
 
 [01:54:43] Art Bell:  
-Well, look, first of all, it is not surprising that Larry Pratt, who heads up an organization that concentrates on nothing but Second Amendment protections, who's probably you know he's been on this show speaking, he's been on a million other radio shows, he goes to all kinds of conventions and gun shows and things like that and speaks to people about Second Amendment. To be able to tie him into Aryan Nations, tie him into the Ku Klux Klan by saying they were in the audience, that's a little much for me. I mean, who the hell? There's Aryan Nation people listening to me right now, all over Idaho. I'm heard, and people, no doubt, in the Ku Klux Klan. Well, does that mean I sympathize with them because they're in my audience?
+Well, look, first of all, it is not surprising that Larry Pratt, who heads up an organization that concentrates on nothing but Second Amendment protections, who's probably you know he's been on this show speaking, he's been on a million other radio shows, he goes to all kinds of conventions and gun shows and things like that and speaks to people about Second Amendment. To be able to tie him into Aryan Nations, tie him into the Ku Klux Klan by saying they were in the audience,
+
+[01:55:14] Caller 10 (Tim):  
+Mm-hmm.
+
+[01:55:15] Art Bell:  
+That's a little much for me. I mean, who the hell? There's Aryan Nation people listening to me right now.
+
+[01:55:22] Caller 10 (Tim):  
+Of course.
+
+[01:55:22] Art Bell:  
+All over Idaho I'm heard.
+
+[01:55:24] Caller 10 (Tim):  
+Of course.
+
+[01:55:24] Art Bell:  
+And people, no doubt, in the Ku Klux Klan. Well, does that mean I sympathize with them because they're in my audience?
 
 [01:55:30] Caller 10 (Tim):  
 Exactly, and he also made the point that the government-I mean, the Constitution provides for militias in the event of the nation needing it.
@@ -1260,7 +1314,7 @@ He was brilliant.
 He was.
 
 [02:01:08] Art Bell:  
-Absolutely brilliant. Relaxed. The rest of them were either nervous or dour, like Dole, or not on his game, like Buchanan. Boy, he was way off his game. Didn't do himself a bit of good at a critical moment. God, you know, the New Hampshire primary was Tuesday. He hurt himself.
+Absolutely brilliant. Relaxed. The rest of them were either nervous or dour, like Dole, or not on his game, like Buchanan. Boy, he was way off his game. Didn't do himself a bit of good at a critical moment. God, you know, the New Hampshire primary is Tuesday. He hurt himself.
 
 [02:01:26] Caller 12 (Alan):  
 Yeah. Well, this all came about today, and I think it just rattled him. He wasn't expecting it. I don't find it to be a big deal.
@@ -1754,10 +1808,16 @@ And nobody really has a whole lot to offer to it, but they're tearing it apart. 
 Well, I think it's horrendously sad.
 
 [02:26:11] Caller 19 (Dave):  
-It is. It's really a sad day in this world when when terroristic, I
+It is. It's really a sad day in this world when terroristic-
 
 [02:26:17] Art Bell:  
-Predicted terrorism to come to this country, and but you know I didn't think it'd be from within.
+I predicted terrorism to come to this country.
+
+[02:26:21] Caller 19 (Dave):  
+Yeah.
+
+[02:26:21] Art Bell:  
+And I- but you know I didn't think it'd be from within.
 
 [02:26:23] Caller 19 (Dave):  
 I didn't think it would have you know jeopardized the people who are behind this aren't thinking of much. I don't say a whole lot for people with that kind of vengeance in their minds. They don't belong in this world.
@@ -2162,7 +2222,7 @@ In April.
 Yes, that's correct.
 
 [02:45:16] Caller 24 (Jim):  
-In fact, I was standing outside of my pigeon loft with a little water I was changing, and I got to see it, which was quite an interesting experience.
+In fact, I was standing outside of my pigeon loft with the water I was changing, and I got to see it, which was quite an interesting experience.
 
 [02:45:25] Art Bell:  
 I bet.

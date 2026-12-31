@@ -1429,10 +1429,10 @@ Well, I'd say anything that is unknown, frightening, terrifying, that type of th
 I like the idea of flying around.
 
 [01:46:35] Albert Taylor:  
-It's fun.
+It's fun. I mean-
 
 [01:46:36] Art Bell:  
-I mean, I like that a lot.
+I like that a lot.
 
 [01:46:37] Albert Taylor:  
 Like I said, you're so enthusiastic about the capability of flying. You're not thinking about the material stuff, like going to spy on Russia to see what kind of secret documents they have in their files, or going to sneak into somebody's bedroom to see what they're doing. You're not thinking about that at all. You could, if you really want to focus on that, but because you're so enthusiastic about flying, it's like buying a new car. You're going to drive the car all over the place. You're not going to want to stop and go shopping. You're going to want to drive because you're so enthusiastic about having the new car.

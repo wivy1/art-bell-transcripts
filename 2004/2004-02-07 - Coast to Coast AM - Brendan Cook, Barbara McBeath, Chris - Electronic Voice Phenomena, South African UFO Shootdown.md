@@ -23,10 +23,10 @@ I wanted to just confirm, you know, with the audience and with you that you did,
 Yes, I did.
 
 [00:03:47] Art Bell:  
-You did. And
+You did.
 
 [00:03:48] Bruce:  
-Art, I really don't have anything to say. I'll just let you know. You talk to the brigadier, but I do want to thank you and Art. I mean you and George for your service as fellow service men. I was in Vietnam, and all of us appreciate what you guys do.
+And Art, I really don't have anything to say. I'll just let you know. You talk to the brigadier, but I do want to thank you and Art. I mean you and George for your service as fellow service men. I was in Vietnam, and all of us appreciate what you guys do.
 
 [00:04:06] Art Bell:  
 Well, thank you.
@@ -134,10 +134,10 @@ So the next thing happened is I was called up and told that there was a thing. I
 So you had you just happened to sort of have duty or pick it up.
 
 [00:07:59] Chris:  
-I had to pick it up.
+I had to pick it up, yes.
 
 [00:08:00] Art Bell:  
-Yes. Gotcha. Gotcha. Okay, officer on duty.
+Gotcha. Gotcha. Okay, officer on duty.
 
 [00:08:02] Chris:  
 I was the officer on duty.
@@ -584,13 +584,19 @@ And so we moved it about 800 miles back to Pretoria to the secret base I talked 
 Yes, sir.
 
 [00:30:26] Chris:  
-And there it stayed for three days. Then I was out in where was I? I was out in Mpumalanga, another place looking for a terrorist. I was assigned to look for a terrorist, and I was called back to Pretoria. And the general turned around and said, "You have an assignment." I said, "No, I can't do this assignment. Please, sir, general, get somebody else to do it because my service time is almost over, and I have to return back to my normal civil duties as an engineer." And he said, "No, you need to do it. You found this thing. You need to take care of it. I don't want anything else more to do with it." I said, "What do you want me to do with this thing?" And he said, "It's not ours. We got to give it back where it came from." And he said, "Plane is waiting for you at Ysterplaat. You have to go there. The plane there, there, there. The C, the aircraft cab. We had Hercules over there." The Hercules C-130.
+And there it stayed for three days. Then I was out in where was I? I was out in Mpumalanga, another place looking for a terrorist. I was assigned to look for a terrorist, and I was called back to Pretoria. And the general turned around and said, "You have an assignment." I said, "No, I can't do this assignment. Please, sir, general, get somebody else to do it because my service time is almost over, and I have to return back to my normal civil duties as an engineer." And he said, "No, you need to do it. You found this thing. You need to take care of it. I don't want anything else more to do with it." I said, "What do you want me to do with this thing?" And he said, "It's not ours. We got to give it back where it came from." And he said, "Plane is waiting for you at Ysterplaat. You have to go there. The plane there, there, there. The C, the aircraft cab. We had Herculeses over there, and so-"
 
 [00:31:35] Art Bell:  
-Yeah, the C-130 was
+The Hercules C-130.
 
-[00:31:39] Chris:  
-Ready, fueled up, and ready to go. And the object is already loaded. And he said to me, "You got to take it to the U.S."
+[00:31:37] Chris:  
+Yeah, the C-31-
+
+[00:31:38] Art Bell:  
+So-
+
+[00:31:38] Chris:  
+Was ready, fueled up, and ready to go. And the object is already loaded. And he said to me, "You got to take it to the U.S."
 
 [00:31:44] Art Bell:  
 To the U.S.?
@@ -785,7 +791,7 @@ So even though you're in this country. The reach of the South African government
 Yes, in such a way. I don't live in houses or anything like that. I live in. I'm on. I don't sleep in one place one night longer than I have.
 
 [00:40:47] Art Bell:  
-God. I suppose one of your life's biggest regrets now is the shootdown of that craft.
+My God. I suppose one of your life's biggest regrets now is the shootdown of that craft.
 
 [00:40:54] Chris:  
 I think so because in many ways, if Bob Lazar, if I wish I could talk to him, you know, I think that the what I saw on television is unfair. I have also reasons to. I have a lot of other speakers I can talk about, but I don't think it would be a wise thing to do. But Bob Lazar, they're saying that Bob Lazar never was in Area 51, and how can it be when he explains the same thing which I know of? It doesn't, you know.
@@ -1136,10 +1142,19 @@ I think the closest thing we've heard is reference to the light.
 Yeah.
 
 [01:01:10] Barbara McBeath:  
-You know, come enjoy the light, or I'm in the light, or the light.
+You know, come enjoy the light, or-
 
-[01:01:22] Art Bell:  
-Yes, of course, the light. The light mentioned by so many who have had NDEs, right?
+[01:01:16] Brendan Cook:  
+I'm near the light.
+
+[01:01:16] Barbara McBeath:  
+I'm in the light, or-
+
+[01:01:17] Brendan Cook:  
+Yeah.
+
+[01:01:20] Art Bell:  
+The light. Yes, of course, the light. The light mentioned by so many who have had NDEs, right?
 
 [01:01:27] Barbara McBeath:  
 Yes, and we've you know recorded voices that refer to the light.
@@ -1214,7 +1229,7 @@ Want to time travel? Go back to past shows on Streamlink. Sign up online at `coa
 It is weekend version. Good morning, everybody, or at least the majority of you, at any rate. I am Art Bell. In a moment, we're going to take a trip, actually, to the other side. The voices you're about to hear, indeed, come from the other side. The other side of what? Well, I don't know. Present consciousness. These programs take a particularly heavy toll on the truck drivers out there, driving through the very dark night to deliver the goods and services we need across this country. And I do understand that. Hearing these voices wafting their way through the ether in the middle of the night is a little unnerving. By the way, you two, Michael in Dinuba, California says, "Hey, Mr. Bell, I'm 17 years old tomorrow. You know, and I've listened to you for four years. I never thought that I'd go through something that your callers talk about on the show. Two days ago, I left a recorder on my bed to see what would happen. Sure enough, I got an EVP. It simply said, 'Dream on, kid.'" Ha ha ha. Maybe there's all right. The set and setting. Where are these recordings? The first group that we're going to hear. Where were they done?
 
 [01:07:48] Barbara McBeath:  
-They were done in various cemeteries. The first about the first five. Private residences, prisons.
+They were done in various cemeteries. The first about the first five. Private residences, prisons, mausoleums.
 
 [01:08:01] Art Bell:  
 Oh, this is a mausoleum. Oh, so we get the great grand tour tonight, huh?
@@ -3046,6 +3061,9 @@ Just fine.
 [02:45:02] Caller 4:  
 Pleasure to talk to you, my friend, Brendan and Barbara. I've got a question for you. I understand you're from Utah.
 
+[02:45:09] Barbara McBeath:  
+Yes.
+
 [02:45:09] Brendan Cook:  
 That's correct.
 
@@ -3058,11 +3076,26 @@ We're actually we're from Ogden.
 [02:45:15] Caller 4:  
 Is that right? Because I'm calling from Ogden, Utah, right now myself.
 
+[02:45:18] Brendan Cook:  
+Are you?
+
 [02:45:18] Barbara McBeath:  
 You might be down the street from where we are.
 
 [02:45:21] Caller 4:  
-Actually, I'm up on Harrison. I'm up on Washington Boulevard, North Washington. I've actually got a question for you. I used to work in the old hotel. I don't know if I can disclose the name, but I used to work in the old hotel on 25th Street. Okay. You know what I'm talking about?
+Actually, I'm up on Harrison. I'm up on Washington Boulevard, North Washington. I've actually got a question for you. I used to work in the old hotel. I don't know if I can disclose the name, but I used to work in the old hotel on 25th Street.
+
+[02:45:32] Brendan Cook:  
+Okay.
+
+[02:45:32] Barbara McBeath:  
+Uh-huh.
+
+[02:45:33] Caller 4:  
+You know what I'm talking about?
+
+[02:45:34] Brendan Cook:  
+Yes, yes.
 
 [02:45:34] Barbara McBeath:  
 Yes, we've done many investigations there.

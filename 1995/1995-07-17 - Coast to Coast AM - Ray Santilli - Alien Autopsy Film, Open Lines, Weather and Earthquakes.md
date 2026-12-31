@@ -2796,10 +2796,22 @@ Ooh, well you're taking all the right steps then. That's for sure.
 Well, we've tried our best to keep it out the tabloids. We've tried to keep a lid on the story as much as possible, and you know we are in control of every frame, every slide, every piece of footage that's out there. So hopefully over the next few weeks we can get where we want to be with the film. You know, before we release it to the public.
 
 [02:34:19] Art Bell:  
-Well, in a way, I guess the stills that got out were unauthorized. By
+Well, in a way, I guess the stills that got out were unauthorized by you.
 
 [02:34:23] Ray Santilli:  
-They were unauthorized. They were stolen and scanned off the TV in France in most instances, and then winged-they winged their way around the world on our wonderful internet.
+They were unauthorized. They were stolen and scanned off the TV
+
+[02:34:27] Art Bell:  
+And-
+
+[02:34:27] Ray Santilli:  
+In France,
+
+[02:34:28] Art Bell:  
+Yeah, sure.
+
+[02:34:28] Ray Santilli:  
+In most instances, and then winged-they winged their way around the world on our wonderful internet.
 
 [02:34:32] Art Bell:  
 Internet, yes, of course. And so the lucky people with computers get a look. But I guess all told, Ray, it's not that bad because they're a wonderful tease for what's really coming.
@@ -2930,13 +2942,25 @@ You've got more information than any of us have got. I mean, I don't think that 
 All right.
 
 [02:39:20] Caller 35:  
-I'm just saying that it appears that he's wearing some.
+I'm just saying that it appears that he's wearing some sort of-
 
-[02:39:22] Ray Santilli:  
-Yeah. I mean, I really have no answer to that. And
+[02:39:23] Ray Santilli:  
+Yeah.
+
+[02:39:23] Art Bell:  
+Yeah, it's-
+
+[02:39:23] Ray Santilli:  
+I mean, I really have no answer to that. And-
 
 [02:39:25] Art Bell:  
-It's a very good point. I don't see how you could determine the material either.
+It's a very good point.
+
+[02:39:27] Ray Santilli:  
+Yeah.
+
+[02:39:27] Art Bell:  
+I don't see how you could determine the material either.
 
 [02:39:29] Ray Santilli:  
 Yeah. I mean, that's an incredible observation. And you know, if you have noticed something that we haven't, then you know that's very interesting.
@@ -3137,10 +3161,10 @@ My... What do you... Say one protocol.
 ZMODEM?
 
 [02:50:37] Caller 39 (Sue):  
-I think something, yeah, or
+I think something, yeah, or X.
 
 [02:50:41] Art Bell:  
-X. XMODEM?
+XMODEM?
 
 [02:50:41] Caller 39 (Sue):  
 I think.
@@ -3313,9 +3337,15 @@ Okay.
 And so yes, call them.
 
 [02:55:33] Caller 41:  
-Alrighty. Well, thank you very much. Art, enjoy your program.
+Alrighty. Well, thank you very much, Art.
 
-[02:55:36] Art Bell:  
+[02:55:35] Art Bell:  
+Thank you.
+
+[02:55:36] Caller 41:  
+And I enjoy your program.
+
+[02:55:37] Art Bell:  
 Take care, sir. By all means. Why do you suppose they want to delay the hearings? Is it so? Well, it's an obvious answer, isn't it? So they could do something with the content. You would hate to think something like that would happen, but why would C-SPAN, which exists to allow the American public to see what's going on in Congress, not broadcast live one of the items of great interest to the American public? Good question. First-time caller line, you're on the air.
 
 [02:56:16] Caller 42 (Steve):  
@@ -3394,10 +3424,10 @@ No, sir.
 Apparently, the nanny. This is one I heard a long time ago. The nanny had - was first discovered Vince Foster in the car in the White House parking lot, and she proceeded to phone Arkansas.
 
 [02:57:53] Art Bell:  
-Okay, I know nothing of that. Obviously, that out of the
+Okay, I know nothing of that. Obviously, that-
 
-[02:57:56] Caller 42 (Steve):  
-Michael Reagan show. But anyway, he was saying today what he's saying now is that they do have a document that says the Secret Service had seen they found him in the car with the gun, and that the people that are being interviewed, the witnesses right now that are going up there, are Secret Service agents.
+[02:57:57] Caller 42 (Steve):  
+Out of the Michael Reagan show. But anyway, he was saying today what he's saying now is that they do have a document that says the Secret Service had seen they found him in the car with the gun, and that the people that are being interviewed, the witnesses right now that are going up there, are Secret Service agents.
 
 [02:58:14] Art Bell:  
 Well, it's going to blow everything sky high if that's true.
@@ -3514,10 +3544,16 @@ Yeah, it was great.
 Excellent.
 
 [03:05:36] Caller 44:  
-I appreciate the fact that you got him on. What I was really calling about, though, is yesterday you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal.
+I appreciate the fact that you got him on. What I was really calling about, though, is yesterday you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal or not.
 
 [03:05:54] Art Bell:  
-Oh, that was actually Friday night, Saturday morning, and that show repeated yesterday.
+Oh, that was actually Friday night, Saturday morning, and that show-
+
+[03:05:57] Caller 44:  
+Was that Fri-? Oh, okay. I just-
+
+[03:05:58] Art Bell:  
+That show repeated yesterday.
 
 [03:05:59] Caller 44:  
 Yeah, it was a repeat yesterday.
@@ -3796,17 +3832,17 @@ Exactly right. So I can only assume from their fear that there's going to be a b
 [03:22:39] Caller 49 (Mitch):  
 I believe you've correctly analyzed the situation, Art.
 
-[03:22:44] Art Bell:  
-Well, we'll see, and soon, you know, the hearings begin tomorrow.
+[03:22:43] Art Bell:  
+Hmm. Well, we'll see, and soon, you know, the hearings begin tomorrow.
 
 [03:22:49] Caller 49 (Mitch):  
 Yeah, and I'm also upset that they're not going to be televising those I think, as regards your the question from your earlier caller about calling C-SPAN, that this is not going to do any good because the House and the Senate both are the ultimate arbiters of the coverage.
 
-[03:23:06] Art Bell:  
-Well, the
+[03:23:07] Art Bell:  
+Well-
 
 [03:23:07] Caller 49 (Mitch):  
-Leadership.
+The leadership.
 
 [03:23:07] Art Bell:  
 I know, but you know they're elected, right?

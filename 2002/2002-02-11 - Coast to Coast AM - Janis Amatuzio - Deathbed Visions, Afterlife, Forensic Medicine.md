@@ -113,7 +113,19 @@ How old are you?
 I'm 27.
 
 [00:23:17] Art Bell:  
-27\. Well, I'm a good bit older than you are, and it scares me. And normally, I would say it's probably just my age showing. No. No. No. All right. I appreciate the call.
+27\. Well, I'm a good bit older than you are, and it scares me. And normally, I would say it's probably just my age showing, but-
+
+[00:23:22] Caller 1 (Brandy):  
+No.
+
+[00:23:23] Art Bell:  
+No, huh?
+
+[00:23:24] Caller 1 (Brandy):  
+No.
+
+[00:23:25] Art Bell:  
+All right. Appreciate the call.
 
 [00:23:26] Caller 1 (Brandy):  
 Thank you.
@@ -493,13 +505,13 @@ Well, that's the truth. And you know, when I started this, it was long before ma
 Yeah, you can. I guess you can tell. What can you tell about a person? I mean, aside from, you know, the criminal aspect of how they might have been died or murdered or something. Just in a normal autopsy, what kind of things can you are revealed to you about the way that person lived?
 
 [00:44:45] Janis Amatuzio:  
-Well, you know, we start with the outer surfaces of the body, and everything we do says something about ourselves. Everything we do is a decision. For example, what type of clothes we wear, whether we choose to drink while we drive, whether we choose to have a tattoo, I can remember a case I did where a man actually had a wonderful tattoo right on his belly button and said "oil here," and he was a mechanic.
+Well, you know, we start with the outer surfaces of the body, and everything we do says something about ourselves. Everything we do is a decision. For example, what type of clothes we wear, whether we choose to drink while we drive, whether we choose to have a tattoo, I can remember a case I did where a man actually had a wonderful tattoo right on his belly button and said "oil here," and he was a mechanic, you know?
 
-[00:45:11] Art Bell:  
-You know, you're kidding.
+[00:45:12] Art Bell:  
+You're kidding.
 
 [00:45:12] Janis Amatuzio:  
-No, but you know, you really can tell something about his sense of humor.
+No! I mean, you know, you really can tell something about his sense of humor.
 
 [00:45:17] Art Bell:  
 Oil here.
@@ -697,10 +709,16 @@ You know, I chose that because it really shows my belief that our loved ones are
 All right, stay good and close to the phone for me, and remind, not remind me because I haven't read the book yet. Sort of give us all a little idea of what began to convince you.
 
 [01:01:13] Janis Amatuzio:  
-May I tell you a couple of the stories that I have heard? Please, that's really what started me on this track.
+May I tell you a couple of the stories that I have heard?
+
+[01:01:18] Art Bell:  
+Please.
+
+[01:01:18] Janis Amatuzio:  
+That's really what started me on this track.
 
 [01:01:21] Art Bell:  
-Please,
+Please.
 
 [01:01:24] Janis Amatuzio:  
 Our office investigates deaths, and back in 1995, I had a case that was really one of those that really stood out in my mind. It was the death of a 22-year-old man. He was on his way home from a softball game. It was about 1 o'clock in the morning. It was in the summer. He was on unfamiliar dark roads. He evidently ignored a stop sign, and he collided with the side of a semi-bum truck. He was driving a mid-sized car, and unfortunately, his car was wedged beneath that truck bed. The driver of the truck was rattled, but he wasn't badly hurt, and he called 911. Paramedics arrived. They found this young man, Greg. He had no pulse, no respirations, and they pronounced him dead. Right. My investigator got to the scene and noted the severe head injuries and did what is according to our protocol. He got the circumstances, did the scene investigation with the state patrol, informed the mother of his of Greg's death and sent the body in for an autopsy. The autopsy was performed by one of my colleagues. Now, the mother, who is a nurse, called several weeks later. She had a couple of questions about the report, and me being the coroner, I called her back and had the chart in front of me, and she had a number of questions, and really regarding the extent of the injuries, and so I went through those with her. She asked that question that is always so hard to answer. She said, "Did he suffer?" And I was able to tell her that from the extent of his injuries, I was quite certain he would have lost consciousness immediately and died shortly thereafter, and that he could not have survived his injuries. And she started to cry. She said, "Oh, I miss him so." And he was so full of energy. And she paused for a minute and she said, "Doctor, may I tell you something?" And these are such intimate, intimate conversations. And I said, "Go ahead." And she said, "You know, I have two boys, Greg and another son, and when they were young and I was working, I hired a babysitter, and her name was Sheila. And she was with us for a number of years until the boys got a little bit older, and then we drifted apart." She says I've not talked to Sheila for five years. After Greg's death, she said I received a card from her. She's now out in California, so she said I called her, and she said what I heard I cannot explain. Sheila told me that on the night of Greg's death, she was awakened at two or three in the morning by what she can only describe as an inaudible voice, and the voice said, "Hey, Sheila," and she awakened, and Greg was standing next to her bed.
@@ -948,7 +966,13 @@ I just had my webmaster put up an article that's sort of been with me for years 
 Well, nothing is coming to mind that I could answer scientifically.
 
 [01:25:59] Art Bell:  
-I thought not. I'm dragging you down paths here that. Yes. I know.
+I thought not. I'm dragging you down paths here that-
+
+[01:26:02] Janis Amatuzio:  
+Yes, yes.
+
+[01:26:03] Art Bell:  
+I know.
 
 [01:26:04] Janis Amatuzio:  
 Kicking and screaming, I might add.
@@ -990,7 +1014,7 @@ Wow.
 And he said I gotta tell you. He said I could hear everybody's thoughts. He said there was even one nurse that was really irritated that all of this had happened because she had a hot date right after work.
 
 [01:31:35] Art Bell:  
-Oh, I hear. See, that's the same thing I went through with Pam. She could, in infinite detail, describe what people were thinking and doing with tools, and medical instruments, and what was moved around, and what was said during his hour when she was dead. There simply is no. I mean, this is not anecdotal stuff.
+Oh, I hear. See, that's the same thing I went through with Pam. She could, in infinite detail, describe what people were thinking and doing with tools, and medical instruments, and what was moved around, and what was said during this hour when she was dead. There simply is no. I mean, this is not anecdotal stuff.
 
 [01:31:57] Janis Amatuzio:  
 No, no.
@@ -1468,7 +1492,16 @@ I don't think it did, and that's one of the problems with it because this was ye
 Well, I suppose if you didn't want to quit your way of life, caller, you could say to yourself it was the drugs, and just plow right back into your life.
 
 [02:10:52] Caller 8 (David):  
-Yeah, but I think he realized that it was more than the drugs because the way he told it too, you know, I recount this story, but he said what I'm telling you right now is a millionth of what it actually felt like. It's just you know words cannot describe the pure just terror and isolation of it. So almost the same things that drugs do to individuals as isolate them and all. Yeah.
+Yeah, but I think he realized that it was more than the drugs because the way he told it too, you know, I recount this story, but he said what I'm telling you right now is a millionth of what it actually felt like. It's just you know words cannot describe the pure just terror and isolation of it. So-
+
+[02:11:14] Janis Amatuzio:  
+Almost the same things that drugs do to individuals is isolate them and all.
+
+[02:11:18] Caller 8 (David):  
+Yeah.
+
+[02:11:18] Janis Amatuzio:  
+Hmm.
 
 [02:11:20] Art Bell:  
 All right, caller. Thank you very much.
@@ -1629,7 +1662,13 @@ Oh yes, yes. I'm I am going to write a second book on these experiences, and it'
 All right, here we go. East of the Rockies. You're on the air with Dr. Janis Amatuzio. Hello.
 
 [02:21:45] Caller 10 (Bill):  
-Yes. Hi, Art. Hi, Doctor Janis. Yes. Hi. As a skeptic myself and an atheist on religious matters, of course I'm just as scared of death as Art Bell is, and most people too, because I think death logically, rationally, is non-existence. But of course, ultimately, it's the unknown. The fear of the unknown, and everybody, or most everybody, is frightened of the unknown. But we must look at this from a scientific point of view, using the scientific method. And I have a little theory, a little hypothesis, I should say, better word than a theory, as to where we could both have it both ways, meaning there still could be an existence after death. Say the mind. I would not use the word soul. That's a religiously loaded word. But let's say the mind, which is the thinking, feeling, emotions, and memory of the person, maybe could exist once the body dies, without there being a god, without there being a creator.
+Yes. Hi, Art. Hi, Doctor Janis.
+
+[02:21:47] Janis Amatuzio:  
+Yeah.
+
+[02:21:47] Caller 10 (Bill):  
+Hi. As a skeptic myself and an atheist on religious matters, of course I'm just as scared of death as Art Bell is, and most people too, because I think death logically, rationally, is non-existence. But of course, ultimately, it's the unknown. The fear of the unknown, and everybody, or most everybody, is frightened of the unknown. But we must look at this from a scientific point of view, using the scientific method. And I have a little theory, a little hypothesis, I should say, better word than a theory, as to where we could both have it both ways, meaning there still could be an existence after death. Say the mind. I would not use the word soul. That's a religiously loaded word. But let's say the mind, which is the thinking, feeling, emotions, and memory of the person, maybe could exist once the body dies, without there being a god, without there being a creator.
 
 If you'll bear with me, I'll say it briefly, and then you can comment on this. Let's say the mind is some kind of energy. We know there are matter and energy, two basic forms of things in our cosmos. If the mind is energy, if you want to use the term, I suppose I don't know if it's valid, but intelligent energy. Assuming that makes some kind of sense. So that if energy which cannot be created or destroyed, therefore once the brain and the body dies, the mind which is energy does not destroy. Let's say and keeps existing after the body dies. But also the mind, which is energy, does not have to be created. Therefore, you don't need a god, certainly not a biblical god, to create the mind or the body or the brain for that matter. So my point is simply, what do you think of the possibility or the concept? Looking at it from as scientific as we can, from the year 2002 science that we have now, medical science, that maybe the mind or consciousness-which I like instead of the word soul-I'm saying again-could exist after the body dies, and maybe we always existed, but we don't remember. Maybe we always existed and will always continue to exist, but we just don't remember, except maybe unconsciously.
 
@@ -1805,12 +1844,12 @@ Hi, Art. Hi, Doctor. This is James from Phoenix. Art, you're just asking how oft
 Holy smokes!
 
 [02:33:58] Caller 13 (James):  
-And yeah, and so 11 hours, I was. I had to hover out of my body. It hurt so bad I couldn't stand it, and I could sense the whole room full of. Well, anyway, I could sense the whole room full of. Entities, people sitting beside you know, as in intensive care, people sitting all around everybody, but and they were more. Astral than physical. Well, anyway, I didn't have time to concentrate on that around me because every time the machines, the EKGs and the EEGs went flat, I had to wait a while. And then once they started getting nervous, I had to twitch my toe, and it just pulled me right back in my body. The pain was so intense, and I had to do that for. Finally, the doctor found out what it was. He, they shipped up some medication from Tucson, some anti-venom, at the medical labs they were experimenting with. First one didn't work, so they had to use the other one. Just go to blood, but I could finally get back into my body. And the doctor came in and shook my hand, and that really put me back in intense pain. He said he, I made his day because he was just farting around on the computer and figured it out, and it made his day.
+And yeah, and so 11 hours, I was. I had to hover out of my body. It hurt so bad I couldn't stand it, and I could sense the whole room full of. Well, anyway, I could sense the whole room full of. Entities, people sitting beside you know, as in intensive care, people sitting all around everybody, but and they were more. Astral than physical. Well, anyway, I didn't have time to concentrate on that around me because every time the machines, the EKGs and the EEGs went flat, I had to wait a while. And then once they started getting nervous, I had to twitch my toe, and it just pulled me right back in my body. The pain was so intense, and I had to do that for. Finally, the doctor found out what it was. He, they shipped up some medication from Tucson, some anti-venom, at the medical labs they were experimenting with. First one didn't work, so they had to use the other one. Just goat's blood, but I could finally get back into my body. And the doctor came in and shook my hand, and that really put me back in intense pain. He said he, I made his day because he was just farting around on the computer and figured it out, and it made his day.
 
 [02:35:17] Art Bell:  
 That is an incredible story.
 
-[02:35:19] Caller 13 (James):  
+[02:35:19] Janis Amatuzio:  
 That really is incredible.
 
 [02:35:22] Art Bell:  

@@ -65,10 +65,7 @@ Even if you ask him, "What day is it?" Could you tell me?
 This is knowledge. This is knowledge that will come to you when you come to me. How about that?
 
 [00:16:46] Caller 1:  
-Yes.
-
-[00:16:48] Caller 1:  
-As far as that tax, how are they going to tell? For instance, a friend of mine recently got a male, got a female, just platonic relationship roommate. How are they going to tell whether they're a couple?
+Yes. As far as that tax, how are they going to tell? For instance, a friend of mine recently got a male, got a female, just platonic relationship roommate. How are they going to tell whether they're a couple?
 
 [00:17:01] Art Bell:  
 Cameras.
@@ -904,16 +901,22 @@ Okay, Stan, is it possible to develop as an individual or as a young child throu
 Yeah.
 
 [01:08:11] Caller 11 (Bob):  
-And about 25 years ago, I. was given an image, if you will, of a seven-level theory of everything, if you will. By that, I'm saying it deals with energy as substantive. It takes and develops a wave. The waves interact to form a harmonic matrix at level three. The matrix units interact at level four to form particles. The particles then, of course, on up the up on on up the ladder. Now, the individual waves at level two, created at level four, if you will, actually form the basis for the conditions of each of the four fundamental forces. all right, and the development of particles from there. When I heard Art, when I heard your reporting on the bismuth, one of the things that I have been working on in in night was the use of a magnetic field, stationary magnetic field, one moving and one stationary, being able to block one magnetic field with the other. In other words, if you had two north poles, you know, and one in motion coming up to it, by blocking the field in a compression mode, and as with an engine, and then releasing the block, then you would be able to generate power. right, comments,
+And about 25 years ago, I. was given an image, if you will, of a seven-level theory of everything, if you will. By that, I'm saying it deals with energy as substantive. It takes and develops a wave. The waves interact to form a harmonic matrix at level three. The matrix units interact at level four to form particles. The particles then, of course, on up the up on on up the ladder. Now, the individual waves at level two, created at level four, if you will, actually form the basis for the conditions of each of the four fundamental forces. all right, and the development of particles from there. When I heard Art, when I heard your reporting on the bismuth, one of the things that I have been working on in in night was the use of a magnetic field, stationary magnetic field, one moving and one stationary, being able to block one magnetic field with the other. In other words, if you had two north poles, you know, and one in motion coming up to it, by blocking the field in a compression mode, and as with an engine, and then releasing the block, then you would be able to generate power.
 
-[01:09:46] Art Bell:  
-Stan.
+[01:09:45] Art Bell:  
+All right. Comments, Stan?
 
 [01:09:47] Stan Deyo:  
-Ah, well, to begin with, what you-the first question-I think was something to do with your ability to have remote viewing from childhood using hypnosis, a form of it.
+Ah, well, to begin with, what you-the first question-I think was something to do with your ability to have remote viewing from childhood using hypnosis-
+
+[01:09:57] Art Bell:  
+Yes.
+
+[01:09:57] Stan Deyo:  
+Or a form of it.
 
 [01:09:58] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:09:59] Stan Deyo:  
 Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably 90 degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from the universe that we're in, a lot more effects and new techniques that we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
@@ -2153,8 +2156,11 @@ Of course, I know, La Chupacabra.
 [02:06:10] Caller 29:  
 But I'll send that fax over to you. And one thing I want to mention: we they were talking on the our local station, WFTL, about some of the information not being released about the airline crash, as not to cause panic at the Olympics.
 
-[02:06:25] Caller 29:  
-Well, do you give any thoughts?
+[02:06:25] Art Bell:  
+Well-
+
+[02:06:26] Caller 29:  
+Do you give any thought to that?
 
 [02:06:27] Art Bell:  
 I can imagine that any information that it was indeed terrorism, you bet it would cause panic. Now, whether they would hold it back or not, I don't know. I know the families are really angry. I mean, they're really angry. They kept their mouth shut. They were in a hotel. Is there a problem there on your end, sir?
@@ -3356,11 +3362,14 @@ With the radar anomalies that they said they had beforehand.
 [02:50:52] Art Bell:  
 Right.
 
+[02:50:53] Caller 47:  
+Um-
+
 [02:50:54] Art Bell:  
-Now they deny those. By the way.
+Now they deny those, by the way.
 
 [02:50:56] Caller 47:  
-They deny those.
+They deny those?
 
 [02:50:57] Art Bell:  
 That's the latest I've heard. What you know, it's minute to minute.
@@ -4232,14 +4241,23 @@ Missouri.
 [03:13:53] Art Bell:  
 Missouri.
 
+[03:13:54] Caller 55:  
+Mm-hmm.
+
 [03:13:54] Art Bell:  
 All right. So you both feel about the same way about this?
 
 [03:13:57] Caller 56 (Annie):  
-Yeah, actually, that's why I called because I was under the impression that she was trying to say that the theory of not evolution, but the how does that go again? The might not the might the survival of the fittest was more
+Yeah, actually, that's why I called because I was under the impression that she was trying to say that the theory of not evolution, but the how does that go again? The might not the might the survival of the fittest was-
+
+[03:14:12] Art Bell:  
+Yep.
+
+[03:14:12] Caller 56 (Annie):  
+More-
 
 [03:14:13] Art Bell:  
-Yep
+Yep.
 
 [03:14:13] Caller 56 (Annie):  
 Had nothing really to do with military. That's what I thought she was trying to say. In that, you had turned it around to make it seem that it was a military theory. I might be mistaken.

@@ -506,7 +506,7 @@ Yes.
 That there's people that they need to contact or work they need to do in those areas that would be most helpful for this time, because they always say with prophecy that the time is now, that we're in the times of changes now. So the things that we do today will create the world that we live in tomorrow. So you never know where your kindness and your service might really make a difference.
 
 [00:43:16] Art Bell:  
-Well, let me put it to you this way, Lori. My audience will testify for me for years and years and years. I have been talking on the air about an asteroid impact, speculating about it, talking about it. I have even gone so far as to say, I would go outside and talk it in. You know, is this thing?
+Well, let me put it to you this way, Lori. My audience will testify for me for years and years and years. I have been talking on the air about an asteroid impact, speculating about it, talking about it. I have even gone so far as to say, I would go outside and talk it in. You know, as this thing came down.
 
 [00:43:39] Lori Toye:  
 I remember that.
@@ -878,7 +878,13 @@ So the question is, is there a vortex in Ketchikan?
 Well, a friend of mine told me that just yesterday that there's a vortex here.
 
 [01:20:47] Lori Toye:  
-Well, there are vortices all over the planet. There are small ones. There's large ones. There are old ones. There are new ones, and they're all of varying degrees and different sizes. But these types of vortices that we're talking about are much, much larger. They're almost 200 miles across. But there is one in Alaska. It's on the world map, and it's part. It crosses over from Alaska into Canada.
+Well,
+
+[01:20:47] Caller 2 (Art):  
+in Ketchikan.
+
+[01:20:48] Lori Toye:  
+there are vortexes all over the planet. There are small ones. There's large ones. There are old ones. There are new ones, and they're all of varying degrees and different sizes. But these types of vortices that we're talking about are much, much larger. They're almost 200 miles across. But there is one in Alaska. It's on the world map, and it's part. It crosses over from Alaska into Canada.
 
 [01:21:15] Art Bell:  
 All right.
@@ -1427,7 +1433,19 @@ Yes.
 Do you remember much about the first visitation or dream per se? As when you were you know, when you were visited, what happened? I mean, did do you remember much about it? Like as far as what besides what they were wearing, how bright it was, what it looked like.
 
 [01:50:51] Lori Toye:  
-One thing that I do remember was a sense of sort of floating, and viewing this thing almost as if I was above it. That was one thing that I do remember as an impression of it, and I also remember them showing me quite a few details. Because of the time I was living in Idaho, they showed me first the details along what is the Columbia River. I'm sure you're not familiar with that, but people living that area are. And then it sort of zoomed, zoomed out, and then showed me the overall map.
+One thing that I do remember was a sense of sort of floating,
+
+[01:50:56] Caller 8 (James):  
+Was that-
+
+[01:50:56] Lori Toye:  
+and viewing this thing almost as if I was above it.
+
+[01:51:00] Caller 8 (James):  
+Uh-huh.
+
+[01:51:01] Lori Toye:  
+That was one thing that I do remember as an impression of it, and I also remember them showing me quite a few details. Because of the time I was living in Idaho, they showed me first the details along what is the Columbia River. I'm sure you're not familiar with that, but people living that area are. And then it sort of zoomed, zoomed out, and then showed me the overall map.
 
 [01:51:28] Caller 8 (James):  
 I'm sorry, Lori. I meant the actual personages.
@@ -1448,13 +1466,13 @@ Yeah, the white robes exactly.
 Yes.
 
 [01:51:38] Caller 8 (James):  
-What kind of white robes? Was it brilliant? Was it what? Was it
+What kind of white robes? Was it brilliant? Was it what? Was it what?
 
 [01:51:41] Lori Toye:  
 Extremely, and a sense of total love and acceptance and nonjudgment.
 
-[01:51:49] Caller 8 (James):  
-Let me read something to you. Let me see what you think.
+[01:51:48] Caller 8 (James):  
+Good, good. Let me read something to you. Let me see what you think.
 
 [01:51:51] Lori Toye:  
 Okay.
@@ -2213,7 +2231,7 @@ And give my best regards to Ramona.
 I shall. Thank you very much. And on my international line, you are on the air. Good morning.
 
 [02:53:19] Caller 18 (Mark):  
-G'day. This is Mark in Melbourne. How you doing, mate?
+G'day. This is Mark in Melbourne, Art. How you doing, mate?
 
 [02:53:22] Art Bell:  
 Hi, Mark. Glad to have you.
@@ -2441,7 +2459,13 @@ But the thing is, if you feel okay about where you are,
 I do.
 
 [03:01:32] Caller 21:  
-It could be that you're simply resolved to making a transition on some level, or perhaps you know that you're going to be making a business trip when that asteroid hits and you're going to be somewhere else on some level. But the point is, you have a place of peace in your heart about it. So you know, when someone says, "Well, where is there a safe place?" If someone is not, and I'm not a quote Christian, I'm pretty much a little bit of everything, just a spiritual person, and I believe that if you are unsettled in your heart and living in fear, it doesn't matter if you're seen in the middle of a quote vortex that's supposed to be a safe area. I believe it's totally where you are in your heart.
+It could be that you're simply resolved to making a transition on some level, or perhaps you know that you're going to be making a business trip when that asteroid hits and you're going to be somewhere else on some level. But the point is, you have a place of peace in your heart about it.
+
+[03:01:52] Art Bell:  
+I do.
+
+[03:01:52] Caller 21:  
+So you know, when someone says, "Well, where is there a safe place?" If someone is not, and I'm not a quote Christian, I'm pretty much a little bit of everything, just a spiritual person, and I believe that if you are unsettled in your heart and living in fear, it doesn't matter if you're seen in the middle of a quote vortex that's supposed to be a safe area. I believe it's totally where you are in your heart.
 
 [03:02:19] Art Bell:  
 Well, I agree with that completely, and you can imagine a million different scenarios. And I am comfortable with the fact that we are ground zero here, and that I am meant to live through this, or live to this, might be a more appropriate way to put it. And I am not discomforted at the thought of being here. On the other hand, if I had a month's notice, I might run like hell. Who knows?
@@ -2506,8 +2530,8 @@ And
 [03:03:52] Art Bell:  
 Hey, hey, wait! Send me the newspaper article.
 
-[03:03:56] Caller 22 (Anne):  
-And then on Friday night during your program tonight, there was another attack from another cat, and it attacked a baby. And the owners said that they were going to have it destroyed. And I couldn't believe it. And I was thinking, I was wondering how Miss Giza is, and how calm it is, and the other cats. Are your cats?
+[03:03:55] Caller 22 (Anne):  
+Okay. And then on Friday night during your program tonight, there was another attack from another cat, and it attacked a baby. And the owners said that they were going to have it destroyed. And I couldn't believe it. And I was thinking, I was wondering how Miss Giza is, and how calm it is, and the other cats. Are your cats?
 
 [03:04:15] Art Bell:  
 Well, you know what I've noticed lately? I've noticed my cats looking at each other, in kind of a cynically knowing manner.

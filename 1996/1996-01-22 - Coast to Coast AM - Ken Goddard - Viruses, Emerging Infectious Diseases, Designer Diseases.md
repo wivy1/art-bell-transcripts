@@ -549,7 +549,7 @@ I used to play soccer there in high school and in tournaments.
 Okay, where are you going with this?
 
 [00:18:59] Caller 6 (Jeff):  
-Well, where I'm going with this is that at one point I was in Eastern Oregon, Northeastern Oregon, and I had a strange experience that isn't worth talking about. It takes too long. But back to this.
+Well, where I'm going with this is that at one point I was in Eastern Oregon, Northeastern Oregon, and I had a strange experience that isn't worth talking about. It takes too long. But back to this idea-
 
 [00:19:13] Art Bell:  
 All right, sir. Thank you very much for the call. I'm not sure he was kind of wandering around there. First-time caller line. You're on the air with Ken Goddard. Hello. Goodbye. East of the Rockies. You're on the air with Ken Goddard. Good morning.
@@ -1077,7 +1077,13 @@ Sure, this is fun.
 All right. Well, there's more fun then ahead for you. A copy of the Seattle Times, Thursday, January 18th, and it is entitled under the sports section, Fish and Wildlife. It says, and I'm quoting the headline: "Deadly virus sweeps through sheep herds." A deadly flu virus that nearly wiped out a herd of southeastern Washington bighorn sheep two months ago, has now spread to the treatment facility, and now other herds roaming the breaks. The virus, called the, oh no, pasteurellosis or something, is infecting and causing pneumonia in sheep at the treatment center in Caldwell, Idaho. They've recovered seventy-four sheep; thirty-five have died thus far of it. And so, there it is, right in the middle of your field. Ken, have you heard of this?
 
 [00:37:27] Ken Goddard:  
-Yeah, I have. Something that folks may not be aware of is that we have a laboratory specifically designed to deal with these types of disease vectors. It's the Madison Health Lab in Madison, Wisconsin, that was a part of the Fish and Wildlife Service and is now a part of the National Biological Service. They go after these things much the way we go after our crime scenes, trying to figure out what's happening, trying to contain, control. They have one heck of a job.
+Yeah, I have. Something that folks may not be aware of is that we have a laboratory specifically designed to deal with these types of disease vectors. It's the Madison Health Lab in Madison, Wisconsin, that was a part of the Fish and Wildlife Service and is now a part of the National Biological Service.
+
+[00:37:47] Art Bell:  
+Uh huh.
+
+[00:37:47] Ken Goddard:  
+They go after these things much the way we go after our crime scenes, trying to figure out what's happening, trying to contain, control. They have one heck of a job.
 
 [00:37:58] Art Bell:  
 Contain and control.
@@ -1182,7 +1188,13 @@ Maybe, maybe. Yeah. All right. Here's another one. "Art, great show. If your gue
 If everything is true, how do we define true?
 
 [00:40:54] Art Bell:  
-All right. Let us say that you go to the site of an animal cattle mutilation, and there is no human explanation, or even, let's say, more to the point, you find that there is an extra human explanation.
+All right. Let us say that you go to the site of an animal, a cattle mutilation.
+
+[00:40:58] Ken Goddard:  
+Uh huh.
+
+[00:40:59] Art Bell:  
+And there is no human explanation, or even, let's say, more to the point, you find that there is an extra human explanation.
 
 [00:41:09] Ken Goddard:  
 Uh huh.
@@ -1666,7 +1678,13 @@ Well, I- let me add an added part to this whole thing, which-
 Remembering you've got to live in Oregon.
 
 [01:07:10] Ken Goddard:  
-Oh yeah, that's sure. They know how to find me here. There's an interesting twist to all that, which is the barred owl. The barred owl is a bigger, faster, stronger owl, sort of a turbo owl, if you will. And if we do nothing, absolutely nothing as humans, the barred owl is probably going to drive the spotted owl to extinction by mating with it and creating hybrids, or just simply driving out the territory. So one of the interesting questions should we be out there as federal wildlife law enforcement officers, our shotguns shooting every barred owl we can to protect one endangered species and thereby create another one?
+Oh yeah, that's sure. They know how to find me here. There's an interesting twist to all that, which is the barred owl. The barred owl is a bigger, faster, stronger owl, sort of a turbo owl, if you will. And if we do nothing, absolutely nothing as humans, the barred owl is probably going to drive the spotted owl to extinction-
+
+[01:07:31] Art Bell:  
+No kidding.
+
+[01:07:32] Ken Goddard:  
+Either by mating with it and creating hybrids, or just simply driving out the territory. So one of the interesting questions should we be out there as federal wildlife law enforcement officers, our shotguns shooting every barred owl we can to protect one endangered species and thereby create another one?
 
 [01:07:52] Art Bell:  
 Ah, well, actually, there is a little politician in you, isn't there?

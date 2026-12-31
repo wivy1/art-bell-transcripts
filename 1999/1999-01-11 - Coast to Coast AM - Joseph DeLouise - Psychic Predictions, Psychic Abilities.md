@@ -2272,10 +2272,28 @@ And I even had to use my mind powers to get on this line. Usually, months I've t
 Oh yeah, that's coming back full circle to where we were, Joseph. In other words, sometimes you said yourself that you have done PK. You did it with dice in Vegas.
 
 [02:20:39] Joseph DeLouise:  
-Right, and that's healing too. You can do healing as well. You can do healing, psychic kinesis, energy,
+Right, and that's healing too. You can do healing as PK,
+
+[02:20:42] Art Bell:  
+You can do healing.
+
+[02:20:42] Joseph DeLouise:  
+Psychic kinesis, energy.
 
 [02:20:44] Art Bell:  
-Psychokinetic. All right, fine, but why then should you not imagine that sometimes these things that you see that are going to happen, a ground to ground near- fired near the White House, a volcano erupting, are you sure that you're not causing these things?
+Psychokine- All right, fine, but why then should you not imagine that sometimes these things that you see that are going to happen, a ground to ground near- fired near the White House,
+
+[02:20:57] Joseph DeLouise:  
+Right, right.
+
+[02:20:57] Art Bell:  
+A volcano erupting,
+
+[02:20:59] Joseph DeLouise:  
+Right.
+
+[02:20:59] Art Bell:  
+Are you sure that you're not causing these things?
 
 [02:21:03] Joseph DeLouise:  
 I'm positive that I'm not causing it. I mean, I've gone through this so many times with people. You know, people calling me up, Joseph, you're causing these things. Oh, I'm saying, okay, so I make a prediction, nothing happens. What is proof? Proof's nothing. Or should I get on the phone? You know, when I predicted the Indianapolis plane crash, I was on television. I made a prediction. I predicted how many people would be on and what time of the day. Three weeks later, two planes crashed in Indianapolis. That never happened. So I caused it. Oh, that's pretty good. Next thing I'll be doing is walking across water.

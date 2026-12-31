@@ -1375,7 +1375,7 @@ Both or all of the above.
 Plus, once you were on deck, Al, were you at that point not being, or were you being subjected to the same sort of biologically disruptive field?
 
 [01:27:30] Al Bielek:  
-Oh yes. As soon as we left the control room, we were subjected to the same.
+Oh yes. As soon as we left the control room, we were subjected to the same field.
 
 [01:27:33] Art Bell:  
 So all this damn stuff-the equipment, the rotating RF fields-and all of it was still going.

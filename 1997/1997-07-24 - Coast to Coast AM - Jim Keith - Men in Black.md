@@ -455,7 +455,10 @@ Well, I am convinced, Jim, that children, in their innocence, before they have b
 Right, and you know that cuts back into my to my thesis about that we manifest our own reality in the sense that kids often have a number of imaginary playmates. I mean, this is you know this is very, very common, and it may be that this isn't delusion, but as we grow older, as we solidify, we exclude these other beings, and it's simply us from then on out. It may be that we are simply changing in terms of our approach and cutting out a lot of the messages and a lot of the beings that are truly around us.
 
 [00:46:39] Art Bell:  
-You've got it, all right, Jim. Good cutoff points. Stay right there, men in black. There's more to come. I'm Art Bell, and this is CBC. From Russell in Kansas City, "Art, you seem troubled by this men in black stuff. Nobody seems to have trouble talking about men in white. We call them angels, I believe. So if we believe in angels, does it not follow that there should be men in black?" Is that a proper attitude, Jim?
+You've got it, all right, Jim. Good cutoff points. Stay right there, men in black. There's more to come. I'm Art Bell, and this is CBC.
+
+[00:46:48] Art Bell:  
+From Russell in Kansas City, "Art, you seem troubled by this men in black stuff. Nobody seems to have trouble talking about men in white. We call them angels, I believe. So if we believe in angels, does it not follow that there should be men in black?" Is that a proper attitude, Jim?
 
 [00:47:08] Jim Keith:  
 You know, I saw a I'm just reminded of this. I saw a show. It was like I don't know that something soap hour back in 1955 or something. This was in very early days TV, and it was about a man in white and a man in black who came to this small town and circulated amongst the people, and the rumor mills got going and so forth. And the man in black was characterized as being a devil or an evil man, and so forth. And they finally ended up running the man in black out of town, at which time the man in white made it clear what his purposes was or were, which was that he in fact was the evil controller, and that a fashion statement doesn't necessarily always indicate a person's orientation.

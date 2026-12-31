@@ -2787,7 +2787,7 @@ And that was all.
 That's how I'd act, too. I appreciate your call. Thank you. West of the Rockies, you're on the air with Doctor Albert Taylor. Good morning.
 
 [02:17:14] Caller 16:  
-Good morning, Dr. Taylor.
+Good morning, Art. Dr. Taylor.
 
 [02:17:16] Albert Taylor:  
 Good morning.
@@ -2894,10 +2894,10 @@ Again, again, again.
 877-728-2736. And you can get an autographed book and videotape, and it's a new audiotape. The audiotape and videotape are only a month old.
 
 [02:22:49] Art Bell:  
-Oh,
+Oh, you should have said-
 
 [02:22:50] Albert Taylor:  
-You should really current.
+Really current.
 
 [02:22:51] Art Bell:  
 Should have said that a long time ago. No, I know it got into me, aren't? 877-728-2736. Autograph book, tapes, video, and audio book.

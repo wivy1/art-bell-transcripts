@@ -3530,10 +3530,16 @@ Well, I tell you what, I'm not used to being a merchant or salesman. I'm a scien
 I understand. I understand.
 
 [03:04:54] David Adair:  
-So people think I'm out to make money. I don't even talk about it.
+So people think I'm out to make money. I don't even talk about it, actually.
 
 [03:04:58] Art Bell:  
-Yeah, I can see that. I had to be pulled from you like a bad tooth. All right, east of the Rockies, you're on the air with David Adair and Art Bell. Hello.
+All right. Yeah, I can see that. I had to be pulled from you like a-
+
+[03:05:01] David Adair:  
+Yeah.
+
+[03:05:01] Art Bell:  
+Like a bad tooth. All right, east of the Rockies, you're on the air with David Adair and Art Bell. Hello.
 
 [03:05:08] Caller 19:  
 Good morning, David and Art.

@@ -331,10 +331,16 @@ You did or didn't?
 I did not hear anything. It's just silence.
 
 [00:18:49] Art Bell:  
-Oh man, that's not cool. That's not cool. You're supposed to be getting program audio when you're on hold.
+Oh man, that's not cool. That's not cool.
+
+[00:18:51] Caller 4 (Mike):  
+No.
+
+[00:18:51] Art Bell:  
+You're supposed to be getting program audio when you're on hold.
 
 [00:18:55] Caller 4 (Mike):  
-Sure was. There's none at all.
+Sure wasn't. There's none at all.
 
 [00:18:57] Art Bell:  
 Okay, that's. Thank you for informing me.
@@ -480,17 +486,29 @@ How old are you now?
 [00:28:37] Caller 5 (Lewis):  
 I'm 38.
 
-[00:28:38] Art Bell:  
-38\. 38.
+[00:28:39] Art Bell:  
+38\.
+
+[00:28:39] Caller 5 (Lewis):  
+Old.
+
+[00:28:40] Art Bell:  
+38\.
 
 [00:28:40] Caller 5 (Lewis):  
-Yes, I'm old now.
+Yes, I'm old now. So this was a long-
 
-[00:28:41] Art Bell:  
-Still getting women? Are you still getting women?
+[00:28:42] Art Bell:  
+Still getting w- Are you still getting women?
 
 [00:28:45] Caller 5 (Lewis):  
-I mean, surprisingly, yes. They just keep throwing themselves at me. It just never stops.
+I mean, surprisingly, yes. They just keep throwing themselves at me.
+
+[00:28:50] Art Bell:  
+Okay.
+
+[00:28:50] Caller 5 (Lewis):  
+It just never stops.
 
 [00:28:51] Art Bell:  
 I get it.
@@ -1973,19 +1991,31 @@ Oh well.
 Okay, now let me help you. See, I might be able to help you, and then I can help everybody. So what you do is you go up to Tools. You see Tools.
 
 [01:19:17] Caller 21 (Cameron):  
-Well, I tested this when I used the
+Well, I tested this when I used the call thing.
 
 [01:19:20] Art Bell:  
-Actually. You know what? You're sounding a little better now.
+Actually, you're s- You know what? You're sounding a little better now.
 
 [01:19:23] Caller 21 (Cameron):  
-There, fix the volume. That's usually what it is with this.
+There, fix the volume.
+
+[01:19:24] Art Bell:  
+Yeah.
+
+[01:19:24] Caller 21 (Cameron):  
+That's usually what it is with this.
 
 [01:19:25] Art Bell:  
 Okay. All right. Good. Go ahead.
 
 [01:19:27] Caller 21 (Cameron):  
-First time or a long time listener, first-time caller. No, just kidding. Everybody hates that. I was. I'm up in northern Idaho, and we're surrounded by fires.
+First time- er, long-time listener, first-time caller. No, just kidding.
+
+[01:19:31] Art Bell:  
+Oh.
+
+[01:19:32] Caller 21 (Cameron):  
+Everybody hates that. I was. I'm up in northern Idaho, and we're surrounded by fires.
 
 [01:19:40] Art Bell:  
 Yes, I know. Believe me, even here in the desert. By the way, we are our whole sky is full of smoke. I mean, it is awful. There is so much smoke from the fires here.
@@ -2003,16 +2033,22 @@ Yeah, about 105 years ago today. It was actually on the 20th and 21st. There's a
 Yeah, it's bad, bad, bad, bad.
 
 [01:20:25] Caller 21 (Cameron):  
-Yeah, a couple of things. First things. If there's any firefighters, I was thinking about writing something. If you have any creepy stories about weird things you've seen in the fires, I've kind of wondered if you have any stories. And another thing, you're enamelled with or enamoured with time travel, aren't you? Are
+Yeah, a couple of things. First things. If there's any firefighters, I was thinking about writing something. If you have any creepy stories about weird things you've seen in the fires, I've kind of wondered if you have any stories. And another thing, you're enamelled with or enamoured with time travel, aren't you, Art?
 
 [01:20:44] Art Bell:  
 I am, yes.
 
 [01:20:47] Caller 21 (Cameron):  
-Are you into animated things? So long as they're actually pretty entertaining and kind of serious, not like Simpsons, but
+Are you into animated things? So long as they're actually pretty entertaining and kind of serious, not like Simpsons, but-
 
 [01:20:54] Art Bell:  
-Yeah, I guess so. Why? You want to send me something?
+Yeah, I guess so.
+
+[01:20:54] Caller 21 (Cameron):  
+Serious shows.
+
+[01:20:55] Art Bell:  
+Why? You want to send me something?
 
 [01:20:57] Caller 21 (Cameron):  
 Well, I was wondering if you've heard of a show called Steins;Gate that kind of plays off of the John Titor thing.
@@ -2633,7 +2669,13 @@ You. You say that, Art, but it's not.
 I do. I do.
 
 [01:44:34] Caller 29 (James):  
-And I'll tell you why. I know.
+And-
+
+[01:44:34] Art Bell:  
+All right.
+
+[01:44:34] Caller 29 (James):  
+And I'll tell you why I know.
 
 [01:44:35] Art Bell:  
 Well, we'll find out at the end, right?
@@ -3382,7 +3424,13 @@ And then it was kind of like gentle, whatever it was, was gently pushing my face
 Oh my god! You know, I really have to ask. I mean, how does anybody sleep in a bed that something is patting, and then their face is touched, and then you are going to try to tell me you went back to sleep?
 
 [02:11:58] Caller 36:  
-No, well, yeah, I tried. Well, I thought, you know, it's funny. I was half asleep. My girlfriend, a friend of mine, was in that. We had two double beds, and she was in there, and she had some strange experiences that night as well. And I was, in being half asleep, I was just thinking, well, maybe if I ignore it, it'll go away. And it didn't. It was just it bothered both of us all night.
+No, well, yeah, I tried. Well, I thought, you know, it's funny. I was half asleep. My girlfriend, a friend of mine, was in that. We had two double beds, and she was in there, and she had some strange experiences that night as well. And I was, in being half asleep, I was just thinking, well, maybe if I ignore it, it'll go away.
+
+[02:12:16] Art Bell:  
+Mm-hmm.
+
+[02:12:18] Caller 36:  
+And it didn't. It was just it bothered both of us all night.
 
 [02:12:22] Art Bell:  
 Just sounds like a place I'd like to stay. Gee.

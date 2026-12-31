@@ -107,10 +107,10 @@ Ah yes, let's talk about that. There is a obviously with the use of fossil fuels
 Well, well, the camp I'm in is the camp that suggests that we're into it already and that we have been burning enough oil to create this situation. And there are non-linear changes like El Nino, and that could precipitate diseases and a number of other, you know, just terrible things. And so, to my way of thinking, we have to stop using oil. And of course, that's going to get rid of an addiction that we have to oil. We're going to have to change our ways.
 
 [00:14:40] Art Bell:  
-Well, we've got to heat our homes. We've got to drive our cars. Our commerce depends on oil. I mean, when there was a little bit of a squeeze back in the '70s, our economy went into a tailspin. I remember interest rates approaching 20, 21%, whatever it was. It was horrible. So you're right. We are addicted to oil. We must have oil, or else. Now, yes,
+Well, we've got to heat our homes. We've got to drive our cars. Our commerce depends on oil. I mean, when there was a little bit of a squeeze back in the '70s, our economy went into a tailspin. I remember interest rates approaching 20, 21%, whatever it was. It was horrible. So you're right. We are addicted to oil. We must have oil, or else. Now-
 
 [00:15:07] Brian O'Leary:  
-And we need alternatives. And free energy, I think, is the answer. Free energy is a concept whose time is coming. It's like the Wright brothers have already flown, but we haven't yet seen commercial applications. But it's a concept that has to do with the energy that's abundant in the universe. It's all around us. It's very abundant, and we're just beginning to find out ways of using that.
+Yes. And we need alternatives. And free energy, I think, is the answer. Free energy is a concept whose time is coming. It's like the Wright brothers have already flown, but we haven't yet seen commercial applications. But it's a concept that has to do with the energy that's abundant in the universe. It's all around us. It's very abundant, and we're just beginning to find out ways of using that.
 
 [00:15:43] Art Bell:  
 All right, you're speaking somewhat in generalities. Give me a specific of some sort of free energy source that we could very shortly develop, or we could move toward production with right now. Is there anything out there?
@@ -629,7 +629,7 @@ Yeah. Well, ironically, I got a chart about three weeks ago in the mail from my 
 You mean yesterday?
 
 [00:54:08] Caller 8:  
-Yeah, for you to get in and-
+Yeah, for you to get in and get some of the better stocks.
 
 [00:54:10] Art Bell:  
 Hey, look, 20/20 hindsight and all that stuff.
@@ -1235,10 +1235,10 @@ Okay, now the thing is that they're very anti-Christ. Now I don't have to defend
 Well, he was not indestructible. We destroyed him.
 
 [01:32:07] Caller 18:  
-Anti-Christ? He rose,
+Anti-Christ?
 
-[01:32:09] Art Bell:  
-Certainly.
+[01:32:08] Art Bell:  
+He rose, certainly.
 
 [01:32:09] Caller 18:  
 Yeah, God raised him from the dead.
@@ -1901,16 +1901,10 @@ In being able to, for example, even produce milliwatts?
 Well, when the design was optimized and taken from the microscopic scale to the nanotechnology level, its output would increase, and I expect an ultimate design limit of 100 watts per square centimeter room temperature. When you have the, you could get 50 billion diodes in a square centimeter, and I expect a billionth of a watt each.
 
 [02:31:56] Art Bell:  
-I can imagine such a thing might be possible.
-
-[02:32:01] Caller 28 (Charles):  
-I,
-
-[02:32:02] Art Bell:  
-I think though that what you have just said is that nanotechnology has got to make some advances before the practical application of what you're suggesting you can do would be possible. Yes.
+I can imagine such a thing might be possible. I think though that what you have just said is that nanotechnology has got to make some advances before the practical application of what you're suggesting you can do would be possible. Yes.
 
 [02:32:14] Caller 28 (Charles):  
-Kind of, except it's a basic design where you just would have pores, and if you could pour the fill the pores with the parts of the diodes and have a common. It's hard to call it a cathode or anode because both polarities in a sense. But you split up the diode and put them in the pores, and if somebody would pay attention to it, it could be done for.
+Well, kind of, except it's a basic design where you just would have pores, and if you could pour the fill the pores with the parts of the diodes and have a common. It's hard to call it a cathode or anode because both polarities in a sense. But you split up the diode and put them in the pores, and if somebody would pay attention to it, it could be done for.
 
 [02:32:36] Art Bell:  
 It sounds to me like you need to approach some major manufacturer of semiconductors with your idea.
@@ -2222,10 +2216,10 @@ Those who denounce and renounce the word of the New Revelation, who stand agains
 It's people like you. It's people like you who give God a bad name.
 
 [02:49:04] Caller 31 (JC):  
-Wrong. It's people like you who give America a bad name. What right do you have to put Satanism on the air, remote controllers and remote viewers? I have been trying for months to get through.
+Wrong. It's people like you who give America a bad name. What right do you have to put Satanists on the air, remote controllers and remote viewers? I have been trying for months to get through.
 
 [02:49:13] Art Bell:  
-Hey, you know what? That Satanism, that Satanism that I had on the air, you know what? She sounds like a kitten compared to you.
+Hey, you know what? That Satanist, that Satanist that I had on the air, you know what? She sounds like a kitten compared to you.
 
 [02:49:20] Caller 31 (JC):  
 Wrong, wrong. She's a cougar cat demon witch. But at least she has, at least she has the tenacity to come forward and show her face as my enemy.
@@ -2642,7 +2636,7 @@ Wondered if you did that.
 Yeah, I do occasionally. You know, I do. And inevitably, J.C. has been dialing until his little godly-driven fingers are raw, and he has not gotten through.
 
 [03:13:45] Caller 36 (NX601):  
-They're godly-driven, but I have my theory.
+He claims they're godly-driven, but I have my serious doubts about that.
 
 [03:13:47] Art Bell:  
 Well, yeah, that's right. Anyway, when he calls me privately, after the show or before the show, he's exactly, exactly,

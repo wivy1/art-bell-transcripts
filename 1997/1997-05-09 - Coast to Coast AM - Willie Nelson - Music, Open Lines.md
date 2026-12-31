@@ -346,7 +346,13 @@ That I'm sure that's happened. Just because he was lied to and he couldn't belie
 Yeah. So somebody lines out some coke for him, and away he goes. You know, and that's that.
 
 [00:27:03] Willie Nelson:  
-Yeah, and I really believe it's wrong for a parent to stand there with a cigarette in your hand and a drink of you know whiskey in your hand and tell kids to put that joint down. You know, I mean, there's something. I mean, there's people dying all over the world from cigarettes and alcohol, and nobody yet has ever died or from smoking pot.
+Yeah, and I really believe it's wrong for a parent to stand there with a cigarette in your hand and a drink of, you know, shot of whiskey in your hand and tell kids to put that joint down. You know, I mean, there's something. I mean, there's people dying all over the world from cigarettes and alcohol.
+
+[00:27:20] Art Bell:  
+That's right.
+
+[00:27:20] Willie Nelson:  
+And nobody yet has ever died, or- from smoking pot.
 
 [00:27:26] Art Bell:  
 I believe that actually is accurate. That really is accurate. Nobody's died.
@@ -1557,7 +1563,7 @@ Where are you, sir?
 I'm in San Francisco.
 
 [01:15:40] Art Bell:  
-Okay.
+Okay. Any ques-
 
 [01:15:40] Caller 11:  
 Oh, Art.
@@ -2218,7 +2224,7 @@ And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face
 Thank you.
 
 [01:43:24] Caller 20 (Gary):  
-Even if you don't like Willie Nelson, you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
+Even if you don't like Willie Nelson, you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want you to know- want to know, I- one of my guys I like a lot who has a lot of respect to you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
 Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
@@ -2257,10 +2263,10 @@ Okay.
 Okay. Two things. First, one is a request, and the other is a comment.
 
 [01:45:02] Art Bell:  
-Right. This
+All right.
 
 [01:45:03] Caller 21:  
-Sunday's Mother's Day, and my mother is a tremendous fan of Mr. Nelson, and I was wondering if he would be willing to give her an audio autograph.
+This Sunday's Mother's Day, and my mother is a tremendous fan of Mr. Nelson, and I was wondering if he would be willing to give her an audio autograph.
 
 [01:45:14] Art Bell:  
 All right. What's your mother's name?
@@ -2410,7 +2416,7 @@ I've heard of those and I've seen them, but I'm not sure what the benefit is for
 Well, he was kidding about that.
 
 [01:51:03] Willie Nelson:  
-Oh,
+Oh, I'm sorry.
 
 [01:51:04] Art Bell:  
 He was kidding about that. But I mean, you know, the question about the crop circles really is interesting. It's like somebody's trying to tell us something, unfortunately, somewhat cryptically. And there have been some amazing examples, like Stonehenge in England, with 191 circles joined together, some looking like DNA strands, and all these strange things going on that we simply don't understand. But right in the middle of farmers' fields.
@@ -2848,10 +2854,7 @@ All right, east—
 On Island Records.
 
 [02:02:02] Art Bell:  
-Island Records.
-
-[02:02:03] Art Bell:  
-Whoops, would have been West of the Rockies. You're on the air with Willie Nelson. Hi.
+Island Records. E- whoops, would have been West of the Rockies. You're on the air with Willie Nelson. Hi.
 
 [02:02:06] Caller 28:  
 Yes. Good morning, Trey. Good morning, Willie. And

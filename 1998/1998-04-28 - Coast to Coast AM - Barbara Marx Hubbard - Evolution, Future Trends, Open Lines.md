@@ -773,7 +773,13 @@ Right now, back to Barbara Marx Hubbard. We'll have to, I'm afraid, interrupt he
 With who?
 
 [01:01:25] Art Bell:  
-Ed Dames. With that? He is a. You know what remote viewing is, Barbara?
+Ed Dames.
+
+[01:01:26] Barbara Marx Hubbard:  
+Who's that?
+
+[01:01:27] Art Bell:  
+He's- He is a- You know what remote viewing is, Barbara?
 
 [01:01:31] Barbara Marx Hubbard:  
 Yes.
@@ -1139,7 +1145,10 @@ I'm in Kalispell, Montana. Well, actually, out of town in a cabin in the mountai
 Wow. Okay.
 
 [01:23:45] Caller 4:  
-Barbara, first I wanted to say my heart really felt very warm happiness for the first time ever in my life, and I'm 55 to hear someone speak and say aloud publicly the things you have, and they are true. We can travel consciously out in the universe if we dare to question, if we dare to ask for the knowledge, it'll be given. If we dare to experience, somebody gave me a bumper sticker about seven years ago up in the mountains, and it said, "Excuse me, my karma just overran your dogma." I don't mean it to be sarcastic, but the divisions, as you said, I was raised very, very strict orthodox, and there was more hatred expressed everywhere I've lived in this country over religious differences, over disputations, which is ridiculous because we're no lower than the highest, and we're no higher than the lowest, because we can be either with one thought. I agree with you.
+Barbara, first I wanted to say my heart really felt very warm happiness for the first time ever in my life, and I'm 55 to hear someone speak and say aloud publicly the things you have, and they are true. We can travel consciously out in the universe if we dare to question, if we dare to ask for the knowledge, it'll be given. If we dare to experience, somebody gave me a bumper sticker about seven years ago up in the mountains, and it said, "Excuse me, my karma just overran your dogma." I don't mean it to be sarcastic, but the divisions, as you said, I was raised very, very strict orthodox, and there was more hatred expressed everywhere I've lived in this country over religious differences, over disputations, which is ridiculous because we're no lower than the highest, and we're no higher than the lowest, because we can be either with one thought.
+
+[01:24:50] Barbara Marx Hubbard:  
+I agree with you.
 
 [01:24:52] Art Bell:  
 All right, we appreciate your call. Thank you very much. Wildcard line, you're on the air with Barbara Marx Hubbard. Where are you? Hello there.
@@ -1169,13 +1178,13 @@ Yes. Barbara. Thank you. You're one of the spirits that's touching my heart. Con
 Well, an awful lot of Native Americans are building casinos as fast as they can.
 
 [01:26:03] Caller 5:  
-That has nothing to do with the Earth.
+That has nothing to do with the Earth. Has nothing to do-
 
 [01:26:06] Art Bell:  
-No, it has to do with it.
+No, it has to do with-
 
-[01:26:10] Caller 5:  
-They're simply individuals, Art. Consider this: a warrior becomes a hunter looking for flowers, and if that can be a reality for the minds of humanity, then I do believe we still have a chance. I don't want to give in totally to the devastation that mankind has caused. I think that we do have alternatives that we haven't explored yet.
+[01:26:07] Caller 5:  
+They're all- They're simply individuals, Art. Consider this: a warrior becomes a hunter looking for flowers, and if that can be a reality for the minds of humanity, then I do believe we still have a chance. I don't want to give in totally to the devastation that mankind has caused. I think that we do have alternatives that we haven't explored yet.
 
 [01:26:38] Art Bell:  
 Well, then you surely agree with Barbara. And frankly, I'm happy to hear an optimist on the air, and I'm glad you're here, Barbara. I don't know that I agree with you, but I'm very pleased to have you here.
@@ -1400,13 +1409,13 @@ Because that blocks our empathy levels.
 Exactly.
 
 [01:37:39] Caller 9:  
-By the way, I have-I am working on a device that can create matter out of supposedly anti-matter. I won't go into it at any depth.
+By the way, I have-I am working on a device that can create matter out of supposedly anti-matter. I won't go into it at any depth right now.
 
 [01:37:49] Art Bell:  
-Well, call me. You call me back about that one.
+Well, call me. You call me back about that one. We'll talk.
 
 [01:37:51] Caller 9:  
-We'll send you a fax, and I'll send you one too, young lady.
+I'm gonna send you a fax, and I'll send you one too, young lady.
 
 [01:37:53] Barbara Marx Hubbard:  
 Thank you.
@@ -1453,8 +1462,8 @@ Well, I just don't believe that that we. You mentioned we would get away from th
 [01:39:24] Barbara Marx Hubbard:  
 I said eventually. Yeah, you know, we already are. We're building. You can get new parts. You can get a pacemaker.
 
-[01:39:30] Caller 10:  
-Yeah, that's man. That's man's doing. But
+[01:39:29] Caller 10:  
+Well, yeah, that's man. That's man's doing. But
 
 [01:39:32] Barbara Marx Hubbard:  
 Well, that's what I'm saying.
@@ -1706,7 +1715,13 @@ I hear you.
 More bureaucracy at work.
 
 [01:58:21] Art Bell:  
-I absolutely hear you. Suicide. Goodbye. Have a great night. Yeah, you too. See you later. Suicide. West of the Rockies, you're on the air. Hi.
+I absolutely hear you. Sewage-cide. Goodbye.
+
+[01:58:27] Caller 13:  
+Hey, you have a great night.
+
+[01:58:28] Art Bell:  
+Yeah, you too. See you later. Sewage-cide. West of the Rockies, you're on the air. Hi.
 
 [01:58:32] Caller 14 (Sam):  
 Yeah, my name's Sam.
@@ -1829,10 +1844,10 @@ Well, I don't see why they would need to do that, since the Seattle area here ha
 Well, maybe somebody in Seattle can clue us in.
 
 [02:01:24] Caller 14 (Sam):  
-I don't know. I was just calling to see if anybody out there would have any ideas. I've just been kind of curious. All right.
+I don't know. I was just calling to see if anybody out there would have any ideas. I've just been kind of curious.
 
-[02:01:32] Art Bell:  
-All right. Well, let's see what they say. I wonder what they would do with Seattle. If our military had complete control of Seattle, what would they do? They'd probably turn the Space Needle into a military weapon. Well, listen. I want to take a moment out as we close out the show. This hour in New York City, to once again say thank you to everybody in New York City for making Coast to Coast AM in one book. We call it a book, a survey period. One survey period. Coast to Coast AM, number one in the Big Apple. WAB- My childhood. I worshipped that radio station when I was a child. Now I'm on it, and now I'm number one. So thank you, New Yorkers, and actually, people in the western half of the entire country, because that's about where you can hear WABC. This is Coast to Coast AM. I'm Art Bell. Stay right where you are.
+[02:01:31] Art Bell:  
+All right. All right. Well, let's see what they say. I wonder what they would do with Seattle. If our military had complete control of Seattle, what would they do? They'd probably turn the Space Needle into a military weapon. Well, listen. I want to take a moment out as we close out the show. This hour in New York City, to once again say thank you to everybody in New York City for making Coast to Coast AM in one book. We call it a book, a survey period. One survey period. Coast to Coast AM, number one in the Big Apple. WAB- My childhood. I worshipped that radio station when I was a child. Now I'm on it, and now I'm number one. So thank you, New Yorkers, and actually, people in the western half of the entire country, because that's about where you can hear WABC. This is Coast to Coast AM. I'm Art Bell. Stay right where you are.
 
 [02:15:00] Caller 15 (Brian):  
 All my paranoia buttons running. I always get very nervous when I call you. I'm Brian. I hung up on you last week.

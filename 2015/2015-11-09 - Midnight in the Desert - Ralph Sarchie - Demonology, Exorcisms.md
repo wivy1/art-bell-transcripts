@@ -854,7 +854,13 @@ I don't recall his name, but he had a UFO had crashed, and he was in the army, a
 I'm sorry. I'm sorry. I guess I, without a name, I don't recall it offhand. Go ahead with your question for Ralph.
 
 [01:25:55] Caller 2:  
-All right. Hello, Ralph. Hello. I was just curious. I was curious to know how one would know if they were being influenced by a demon and not.
+All right. Hello, Ralph.
+
+[01:25:58] Ralph Sarchie:  
+Hello.
+
+[01:25:58] Caller 2:  
+I was just curious. I was curious to know how one would know if they were being influenced by a demon and not.
 
 [01:26:08] Art Bell:  
 Okay. At the beginning, in other words, how would they know if the influence was there, Ralph?
@@ -1061,7 +1067,13 @@ Well, there is a certain type of demon that will attack through the intellect, a
 Right,
 
 [01:39:25] Ralph Sarchie:  
-And that was actually the key to the exorcism being successful. Until he realized that that demon would not be expelled because I needed the intent and the free will of that person to expel it in order to be effective.
+And that was actually the key to the exorcism being successful. Until he realized that that demon would not be expelled because I needed the intent and the free will of that person to expel it-
+
+[01:39:37] Art Bell:  
+Gotcha.
+
+[01:39:37] Ralph Sarchie:  
+In order to be effective.
 
 [01:39:39] Art Bell:  
 Got the second question concerns exorcism itself. Are there other ways to do it, or is exorcism by far and away the most effective?
@@ -1121,7 +1133,13 @@ Well, they could tear me to pieces. I don't care. I'd rather have God love me th
 First-time caller line in Tucson. Hi.
 
 [01:42:35] Caller 7:  
-Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
+Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that?
+
+[01:44:12] Ralph Sarchie:  
+Well-
+
+[01:44:12] Caller 7:  
+My ministry has been superficialism. I'm sorry. Go ahead.
 
 [01:44:17] Ralph Sarchie:  
 He's using methods to that that human weakness. You know when you focus on a certain sound, you try to sleep, you can't do it. My suggestion to you would be, if you haven't done already, is to offer this suffering that you're going through right now, because it's keeping you from getting close to Jesus. Offer the suffering up to the Blessed Mother to give to her Son to use in any manner that he wants. And when you turn a suffering from the devil into a grace, he flees from that. Can't stay around that.
@@ -1346,7 +1364,13 @@ Father Martin said a couple of things. You know, we had Ralph a relationship bot
 I know you did,
 
 [01:59:25] Art Bell:  
-And he did say some things to me that I just can't talk about. That I. Okay. All right. Let's go to Little Rock, Arkansas. Hello there.
+And he did say some things to me that I just can't talk about. That I-
+
+[01:59:30] Ralph Sarchie:  
+I know.
+
+[01:59:31] Art Bell:  
+Okay. All right. Let's go to Little Rock, Arkansas. Hello there.
 
 [01:59:36] Caller 12:  
 Hello, Art.
@@ -1358,10 +1382,19 @@ Yes.
 Oh, hang on.
 
 [01:59:41] Art Bell:  
-Oh, hang on.
+Oh, hang on?
 
-[01:59:42] Caller 12:  
-Hang on, Art. I'm sorry. I'm sorry. That's okay. I had my speaker phone on, and I forgot to put it up to my ear when I turned the speaker off.
+[01:59:43] Ralph Sarchie:  
+Hang on, Art.
+
+[01:59:45] Caller 12:  
+I'm sorry. I'm sorry.
+
+[01:59:46] Ralph Sarchie:  
+That's okay.
+
+[01:59:47] Caller 12:  
+I had my speaker phone on, and I forgot to put it up to my ear when I turned the speaker off.
 
 [01:59:51] Art Bell:  
 I see.
@@ -1706,10 +1739,10 @@ You mean like a sacrifice?
 Well, just offerings that would be given.
 
 [02:17:56] Ralph Sarchie:  
-Well, it's the gift taking. The gift that a person would be giving the devil is the soul, because it doesn't belong to him. Right, belongs to God, so it would be a gift.
+Well, it's the gift taking. The gift that a person would be giving the devil is the soul, because it doesn't belong to him. It belongs to God, so it would be a gift.
 
-[02:18:09] Caller 17:  
-But that's impossible to take someone. But that's impossible to take someone's soul if they're a child.
+[02:18:06] Caller 17:  
+Right, but that's impossible to take from someone. But that's impossible to take someone's soul if they're a child of God, right?
 
 [02:18:12] Ralph Sarchie:  
 You cannot take somebody else's soul and give it away. No, you cannot. It's it belongs to God and it belongs to the person, right?
@@ -1838,13 +1871,28 @@ Yeah, I think so. All right, we're so short on time here, Ralph. Do you have any
 No, I think I'm all talked out. Art, unless you have something to ask me?
 
 [02:23:16] Art Bell:  
-No, I've got tons of calls. I mean, so many.
-
-[02:23:18] Art Bell:  
-You're on the air with Ralph Sarchie. Hi.
+No, I've got tons of calls. I mean, so many. You're on the air with Ralph Sarchie. Hi.
 
 [02:23:21] Caller 20 (Midnight Rider Joe):  
-Hi, Midnight Rider Joe here for Art and Ralph. Yes. Hi. I'm wondering if all the demons that you've encountered have been are they Catholic demons? Are all demons responsive to the your Catholicism?
+Hi, Midnight Rider Joe here-
+
+[02:23:23] Art Bell:  
+Hey.
+
+[02:23:23] Caller 20 (Midnight Rider Joe):  
+For Art and Ralph.
+
+[02:23:24] Art Bell:  
+Yes.
+
+[02:23:24] Caller 20 (Midnight Rider Joe):  
+Hey.
+
+[02:23:26] Ralph Sarchie:  
+Hi.
+
+[02:23:26] Caller 20 (Midnight Rider Joe):  
+I'm wondering if all the demons that you've encountered have been are they Catholic demons? Are all demons responsive to the your Catholicism?
 
 [02:23:36] Art Bell:  
 Catholic demons, oh, Ralph.
@@ -1880,10 +1928,13 @@ The ghost of Ronald Reagan.
 Well, this is the ghost of Ronald Reagan, and as a matter of fact, I was listening, and earlier you said this woman began speaking a foreign language she didn't understand. I concluded from this information that if Hillary Clinton should suddenly begin to speak the truth, we'd know she's possessed, since honesty's a language that is completely foreign to her.
 
 [02:25:00] Art Bell:  
-You know, God bless you for ending the show on a really, really high note like that.
+You know, God bless you for ending the show on a really, really high note like that. Ralph, it-
 
-[02:25:07] Art Bell:  
-Ralph, absolutely love it. It's been a pleasure. It's been a pleasure having you on, buddy.
+[02:25:07] Ralph Sarchie:  
+Absolutely love it.
+
+[02:25:08] Art Bell:  
+It's been a pleasure having you on, buddy.
 
 [02:25:12] Ralph Sarchie:  
 Thank you very much.

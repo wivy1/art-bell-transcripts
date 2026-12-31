@@ -2451,13 +2451,13 @@ Yes.
 He was also on Forty Eight Hours. You know, that's a tough one because spiritually, I don't believe we're supposed to do that. But I understand what the government is doing. They're trying to protect the masses from someone they feel is incurable. So I understand that. I don't know. I couldn't criticize it unless I could come up with a better solution.
 
 [02:14:37] Art Bell:  
-So what do you end up telling somebody like that before they go get the shot that says? Oh God!
+So what do you end up telling somebody like that before they go get the shot that sends them off?
 
-[02:14:44] Albert Taylor:  
-Alright, the question that I did.
+[02:14:45] Albert Taylor:  
+Oh God! Art, the questions that I get-
 
 [02:14:46] Art Bell:  
-Do you tell them that they're going to a life review? Do you tell them they're going to a vibrational state that may be lower and that that they can, you know.
+I mean, you did- Do you tell them that they're going to a life review? Do you tell them they're going to a vibrational state that may be lower and that that they can, you know.
 
 [02:14:56] Albert Taylor:  
 Well, one of the things I don't tell them unless they start asking me questions because I really don't want to preach or even give the anybody the impression that I do try to preach my beliefs at all. Generally, I can tell you this: the questions that I get from these people on death row are questions that we should ask each each and every one of us should ask, independent of a crime or something.
@@ -2964,7 +2964,13 @@ You're welcome.
 West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 
 [02:39:14] Caller 8:  
-Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, if you were watching a TV screen, a person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
+Hi, Al. Hi, Art.
+
+[02:39:16] Albert Taylor:  
+Hello.
+
+[02:39:17] Caller 8:  
+Oh, this is great. Gotta make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, if you were watching a TV screen, a person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
 
 [02:40:29] Albert Taylor:  
 Watcher guide, definitely makes sense. Each one of us has this thing that is looking out for our well-being. Kind of like we're the kids playing in the sandbox, and the teacher is standing over the yard, making sure we don't hurt ourselves. Every one of us. I didn't believe it, but everybody who's had these kind of beyond the physical experiences reports a presence or some being of some sort being there.

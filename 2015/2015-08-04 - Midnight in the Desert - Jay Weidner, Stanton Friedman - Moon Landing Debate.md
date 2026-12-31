@@ -595,16 +595,22 @@ Well, it is, and I had a friend. He was a rocket scientist named Bill Wood. I th
 I don't know what to say about that. And certainly I will try. I mean, I've met several astronauts, and I do have difficulty with saying that. Basically, remember, because part of your story now is that they had to be going through hoops here on Earth at a soundstage, right?
 
 [01:02:31] Jay Weidner:  
-No, no, it wouldn't be because of the gold visor conveniently being used. We don't know who those people are in those suits. I mean, we don't know who they are. You can't see them. You can't see their faces. We don't know who they are. And again, why are they using the gold visor? What's the point of that? Except maybe to hide their faces. You know.
+No, no, it wouldn't be because of the gold visor conveniently being used. We don't know who those people are in those suits. I mean, we don't know who they are. You can't see them. You can't see their faces. We don't know who they are. And again, why are they using the gold visor? What's the point of that? Except maybe to hide their faces. You know, I mean, I don't understand.
 
 [01:02:52] Stanton Friedman:  
-Well, gold is a good reflecting material and all that sort of stuff. But yeah,
+Well, gold is a good reflecting material and all that sort of stuff. But-
+
+[01:02:58] Jay Weidner:  
+Yeah.
+
+[01:02:58] Stanton Friedman:  
+I-
 
 [01:02:59] Jay Weidner:  
-Could be true.
+Could be true. I mean, I'm not gonna argue that point.
 
-[01:02:59] Stanton Friedman:  
-I mean, when I'm
+[01:03:00] Stanton Friedman:  
+Well, when I'm-
 
 [01:03:02] Art Bell:  
 Stanton, it sounds like he's beginning to talk you into it.
@@ -702,10 +708,10 @@ So then we didn't go to the moon?
 That's what I'm saying, and also, if we had such craft, why wouldn't we be using it instead of some of our airplanes that are currently, you know, how expensive they are? But all right. Well, I. What I'm trying to say is, it. I don't think that if we had advanced technology, that would be useful in the building of call them bombers as a generic class of craft able to put destruction all over the place. I don't think that we would not do it. You know what bothers me is that the military budget on this planet this year is approximately $1 trillion. That's an awful lot of dough. That tells you something about the people on this planet. And I think if we had the kind of technology that would enable you to build a bunch of fancy vehicles, aircraft in particular, I think we would. And so, you know, there's a disconnect, in other words, between the idea of well, we've got all this technology, but we're not using it or we're hiding it. But I don't,
 
 [01:15:52] Jay Weidner:  
-I don't understand because the military for sure has advanced technologies, aircraft, and things. And the two maxims of the military to win a battle is take the high ground and keep everything secret. And so the U.S. perfecting this kind of technology would thoroughly you know satisfy those two things that you need to have to win a-
+I don't understand because the military for sure has advanced technologies, aircraft, and things. And the two maxims of the military to win a battle is take the high ground and keep everything secret. And so the U.S. perfecting this kind of technology would thoroughly you know satisfy those two things that you need to have to win a battle, a war.
 
 [01:16:19] Stanton Friedman:  
-Why would you keep building the old stuff?
+But why would you keep building the old stuff?
 
 [01:16:22] Jay Weidner:  
 Because you want everybody, you want your enemies to all think that that's what you've got, so that when the time comes and you can strike and you can strike quickly. Surprise and the high ground are the two most valued things in military operations, and this kind of weaponry gives you both of those advantages. But you have to keep it a secret, otherwise you lose your advantage.
@@ -726,13 +732,13 @@ Well, now you're off into different territory. You're off into ufology, and I th
 Well, maybe. All I'm saying is that it's in the military's advantage to keep these things a secret. I think we can all agree on that. How advanced they are, I don't know. If Stanton, you are right-
 
 [01:17:38] Stanton Friedman:  
-I had a career for 14 years, and I have. There are some limits on what secrets you can keep, even though there are plenty of secrets that have been kept. One of them is to cover up the mistakes you make.
+I had a career for 14 years, and I have. There are some limits on what secrets you can keep, even though there are plenty of secrets that have been kept. One of them is to cover up the mistakes you make. I mean, you know. Well, isn't that true?
 
-[01:17:53] Art Bell:  
-Well, isn't that true?
+[01:17:56] Jay Weidner:  
+Yep.
 
 [01:17:56] Stanton Friedman:  
-Yeah. You don't want people to know because whoops, look what we did. Sorry about that, folks. You know, I.
+You don't want people to know because whoops, look what we did. Sorry about that, folks. You know, I.
 
 [01:18:06] Jay Weidner:  
 So, well, what I'm trying to understand, though, is you're saying that Philip Corso is not correct and we didn't have all these.
@@ -1780,10 +1786,13 @@ Well, they do lie to us.
 It wouldn't be the first time.
 
 [02:34:11] Jay Weidner:  
-Yep.
+Yep. It would not be the-
 
 [02:34:11] Stanton Friedman:  
 Hey, look at the Air Force report on Roswell.
+
+[02:34:14] Art Bell:  
+Yeah.
 
 [02:34:15] Jay Weidner:  
 Hey, all the way up until Snowden,

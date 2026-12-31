@@ -161,13 +161,13 @@ Mm-hmm.
 And with the huge pressures of its spinning in the solar system, it has like its own intelligence. Except it's like a very high level intelligence.
 
 [00:28:01] Art Bell:  
-I don't think that's an outrageous theory at all. The American natives, as you know, believe that the Earth is a living thing, and it does stand to reason that something of this mass may have a kind of intelligence that we don't know about, or maybe it's not an intelligence. Maybe it's what we call Mother Nature. And as I've said many times, Mother Nature doesn't get mad or angry; she simply gets even. So when something gets out of kilter on Earth, the forces of nature tend to take a corrective action. Now, there's no anger or emotion involved in that, as there would be with a living human being. There's simply a corrective balance that's sought. Now, that can have quite devastating results. Wildcard line, you're on the air.
+I don't think that's an outrageous theory at all. The American natives, as you know, believe that the Earth is a living thing, and it does stand to reason that something of this mass may have a kind of intelligence that we don't know about, or maybe it's not an intelligence. Maybe it's what we call Mother Nature. And as I've said many times, Mother Nature doesn't get mad or angry; she simply gets even. So when something gets out of kilter on Earth, the forces of nature tend to take a corrective action. Now, there's no anger or emotion involved in that, as there would be with a living human being. There's simply a corrective balance that's sought. Now, that can have quite devastating results. Wildcard line, you're on the air. Hi.
 
-[00:28:53] Caller 5:  
-Hi, Art.
+[00:28:54] Caller 5:  
+Art?
 
 [00:28:56] Art Bell:  
-Yes,
+Yes?
 
 [00:28:56] Caller 5:  
 I can't believe it.
@@ -466,10 +466,10 @@ It's very hot in August, and the guy picks up a couple pieces of metal, takes it
 Are you at liberty to tell us exactly where, or is that something you keep to yourself?
 
 [01:08:54] Ryan S. Wood:  
-That's something I keep to myself. I mean, it's approximately near Devils Hole, you know. If you go in a one, a two, probably a two-mile circle from Devils Hole, but you're on the Nevada side, you, it's there. But
+That's something I keep to myself. I mean, it's approximately near Devils Hole, you know. If you go in a one, a two, probably a two-mile circle from Devils Hole, but you're on the Nevada side, you, it's there. But when you-
 
 [01:09:11] Art Bell:  
-When you narrows it down, all right.
+That pretty well narrows it down, all right.
 
 [01:09:12] Ryan S. Wood:  
 Yeah, it narrows it down. But it's looking for things in the desert was humbling. I've made three trips to that area.

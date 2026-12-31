@@ -421,7 +421,13 @@ That's the American way.
 Yeah, it is.
 
 [00:37:32] Caller 9:  
-All right. It's if you're ever interested in listen, it's seven point seventy four fifteen. I heard it. 7.415 on the dial. Great show. Your show is absolutely the best, and I hope it keeps expanding.
+All right. It's if you're ever interested in listen, it's seven point four-
+
+[00:37:36] Art Bell:  
+Seventy-four fifteen. I heard it.
+
+[00:37:38] Caller 9:  
+7.415 on the dial. Great show. Your show is absolutely the best, and I hope it keeps expanding.
 
 [00:37:44] Art Bell:  
 All right, is that 7415 a legal?
@@ -1270,7 +1276,13 @@ Well, yeah, I was using the woods for my break.
 All right.
 
 [01:19:40] Caller 20:  
-And I walk up to the edge of the woods, and as I'm standing there, I couldn't see into the woods, but I heard a little rustling about 20 feet off. And I didn't think anything of it, and I'm just standing there, and
+And I walk up to the edge of the woods, and as I'm standing there, I couldn't see into the woods, but I heard a little rustling about 20 feet off.
+
+[01:19:48] Art Bell:  
+Mm.
+
+[01:19:48] Caller 20:  
+And I didn't think anything of it, and I'm just standing there, and
 
 [01:19:51] Art Bell:  
 Well, I'll usually put you off a little bit in terms of your business.
@@ -2908,7 +2920,7 @@ Well, what most of us can agree on what's somewhat attractive, but we have a har
 Well, let's go by you. What would you say would be extremely attractive?
 
 [02:38:51] Caller 38 (Mike):  
-Okay, let's see. Blonde hair, blue eyes, stands five feet inches tall in stocking feet, and measurements of 24. No, measurements of 36-22-38.
+Okay, let's see. Blonde hair, blue eyes, stands five feet two inches tall in stocking feet, and measurements of 24. No, measurements of 36-22-38.
 
 [02:39:17] Art Bell:  
 Wow. Wow. Well, I wanted to let you finish that up for that exact reason. Now, ladies and gentlemen, you now have in front of you one of the gigantic probable problems with cloning. The guy was honest. You know he wants to clone babes. Now you just know there's going to be a lot of opposition to this, right? Women have the vote now and everything, and it's just not gonna. It's not gonna go. It's not gonna go. But you can believe that there will be some who will endeavor to do this. As you can create supermen and good soldiers and whatever all else you might create, you can indeed create babes and more people than would admit, as this gentleman just so bravely admitted on the air. More people than not would like to do exactly what he wants done. And you know they're going to do it. You just know they're going to do it. West of the Rockies, you're on the air.

@@ -1121,10 +1121,10 @@ That's exactly what I meant.
 All right. So you don't even know what the numbers are.
 
 [01:17:04] Dale Graff:  
-Oh no no no that would contaminate the whole process. Okay.
+Oh no no no that would contaminate the whole process.
 
 [01:17:08] Art Bell:  
-So you read me the numbers.
+Okay. So you read me the numbers.
 
 [01:17:09] Dale Graff:  
 Correct.

@@ -29,10 +29,10 @@ Now, I've had a million requests to read the Pope's predictions, and here's what
 [00:21:43] Art Bell:  
 Hi, everybody, good to be here. Great to be here. It's a nice, clear, beautiful night in the high desert of Nevada, and I think we're ready. Well, I guess I better. Let me give the official version of the phone numbers. I don't do this frequently enough, and I at least need to do it at the beginning of the program. Write them down, and remember that we don't screen calls. We don't do that. We just pick up the next call. It's kind of scary, but it's fun. It's, you know, live, real live radio, kind of like the way television used to be back when it was fun. So that's the way we do it. Keep ringing till we answer. If the phone company disconnects you, curse them and their relatives forever, and then and then pick up the telephone. Boy, that was abrupt. And then pick up the telephone and try again. Just remember, when you put a curse on the phone company, try to eliminate Art Bell. I mean, if you mention Bell, try to try to leave the Art part out.
 
-East of the Rockies, the number is 1-800-825-5033, 1-800-825-5033. Anywhere out east of the Rockies. All right, here we go. A plunge into the unknown. On the wild card line, you're on the air. Good morning. See? No,
+East of the Rockies, the number is 1-800-825-5033, 1-800-825-5033. Anywhere out east of the Rockies. All right, here we go. A plunge into the unknown. On the wild card line, you're on the air. Good morning. See?
 
 [00:24:10] Caller 1:  
-Art.
+No, Art?
 
 [00:24:10] Art Bell:  
 Well, you are there. Hello there.
@@ -367,10 +367,10 @@ What about Bob Dole?
 Well, I'm pretty far right and I'm pretty religious, but he hasn't fooled me any. As far as I'm concerned, I wouldn't vote for him even if it was only him and Clinton.
 
 [00:39:23] Art Bell:  
-Even if he blasts movies like Natural Born Killers and that kind of thing, that doesn't that that doesn't attract you.
+Even if he blasts movies like Natural Born Killers and that kind of thing, that doesn't attract you?
 
 [00:39:30] Caller 7 (Bob):  
-Not a bit. Not a bit. That's just. I think it's all politics. Got nothing to do with anything. That's like President Clinton blasting talk radio. That was just to make points with somebody. That all the same thing. I think.
+Not a bit. Not a bit. No. That's just- I think it's all politics. Got nothing to do with anything. That's like President Clinton blasting talk radio. That was just to make points with somebody. That all the same thing. I think.
 
 [00:39:45] Art Bell:  
 Trying to trying to nose up a little to Gordon Liddy, huh?
@@ -979,10 +979,10 @@ There's one other thing I wanted to mention. Back when Perot was running for pre
 Right.
 
 [01:12:29] Caller 16 (Craig):  
-Which you know it was a brand new topic. But the thing that got me disenchanted with him was there was some kind of neighborhood that had a real bad drug problem somewhere in Texas, and his he said you know just give me a couple weeks and I'll solve it, and San Ali would you know just block it off and go door to door. And
+Which you know it was a brand new topic. But the thing that got me disenchanted with him was there was some kind of neighborhood that had a real bad drug problem somewhere in Texas, and he said, you know, just give me a couple weeks and I'll solve it, and saying how he would, you know, just block it off and go door to door. And-
 
 [01:12:49] Art Bell:  
-I remember that.
+I remember that, yes.
 
 [01:12:50] Caller 16 (Craig):  
 And that is when I was like, no way. I mean, everything else about him, you know, even though he was kind of quirky and crazy, I liked it. But then the thought of someone just you know of police state in this one little place, but you know things like that can just keep happening, and that's when I was. That's when he lost me.
@@ -2347,7 +2347,13 @@ In Korea, we maintain status quo. Vietnam, we surrendered the whole of Vietnam t
 You think you're out there fighting for communism, huh?
 
 [02:32:43] Caller 38:  
-Do the reading and come to the conclusions you want to, but that's the ones that There are probably some of us out there that have come to that conclusion, aren't?
+Do the reading and come to the conclusions you want to, but that's the ones that-
+
+[02:32:49] Art Bell:  
+That you've come-
+
+[02:32:49] Caller 38:  
+There are probably some of us out there that have come to that conclusion, Art.
 
 [02:32:52] Art Bell:  
 All right. Well, very good. I understand the way you feel. I don't agree with you. And I don't think we're out there fighting for communism. I think right now what we're doing is just plain stupid. I think it probably is connected to internationalism. Ah, not communism. I mean, that's totally failed. Communism's on the way out. Is full capitalism on the way in? No, are we moving toward a more socialist nation? Sure, we are. As what used to be communist is moving to a more capitalist place. I mean, these these are just facts. I don't even think that's disputable. Wild card line, you're on the air. Hi. East of the Rockies, you're on the air. Good morning.
@@ -2552,9 +2558,10 @@ From Frog Press, you don't even get it, do you?
 [02:42:11] Caller 41:  
 Oh yeah, it jumps around. I'm sorry.
 
-[02:42:13] Caller 41:  
-Thank you.
+[02:42:13] Art Bell:  
+Yeah. Thank you.
 
+[02:42:14] Caller 41:  
 Yeah, I enjoy your program.
 
 [02:42:15] Art Bell:  
@@ -3126,7 +3133,13 @@ Well, then, it's not something to be good, is it?
 No, it's not a good thing.
 
 [03:04:12] Art Bell:  
-So, if you'd been taking birth control, you would have never had to make that decision, would you?
+So, if you'd been taking birth con-
+
+[03:04:13] Caller 49:  
+But-
+
+[03:04:14] Art Bell:  
+If you'd been taking birth control, you would have never had to make that decision, would you?
 
 [03:04:19] Caller 49:  
 Yeah, you're right. You're right. But you know, like young people don't want to go in a store, a drugstore, and ask for like contraceptives. You know.
@@ -3319,12 +3332,18 @@ And I don't see how you can quite fault him for doing that, as opposed to lookin
 Mm-hmm.
 
 [03:09:34] Caller 51:  
-And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
+And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleaze for the popular-
 
 [03:10:08] Art Bell:  
+All right.
+
+[03:10:08] Caller 51:  
+Popular consumption.
+
+[03:10:09] Art Bell:  
 All right, sir.
 
-[03:10:09] Caller 51:  
+[03:10:10] Caller 51:  
 That would be interesting to you.
 
 [03:10:11] Art Bell:  

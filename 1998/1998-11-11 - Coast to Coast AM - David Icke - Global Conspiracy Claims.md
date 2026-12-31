@@ -1436,7 +1436,13 @@ No, no, no. They called me Ike.
 They called you Ike?
 
 [02:05:37] David Icke:  
-Yeah, I mean you don't pronounce the C. Actually, funny enough, I had a friend, you know, his name was Bill Shufflebottom, and I said to him once, "Say, have you thought of changing your name?" He said, "Yeah." I said, "I was going to call myself Charlie Shuttlebottom at one time." He said, "But I never got around to it, you know."
+Yeah, I mean you don't pronounce the C. Actually, funny enough, I had a friend, you know, his name was Bill Shufflebottom, and-
+
+[02:05:43] Art Bell:  
+Shuffle-
+
+[02:05:44] David Icke:  
+I said to him- I said to him once, "Say, have you thought of changing your name?" He said, "Yeah." I said, "I was going to call myself Charlie Shuttlebottom at one time." He said, "But I never got around to it, you know."
 
 [02:05:53] Art Bell:  
 Well-

@@ -3685,10 +3685,10 @@ Are you sure it didn't happen somewhere else in Arizona? Denied it, but maybe it
 There's a whole web page about it. It's a servicemen story that's been told for years and years, and it's never actually been true. The car's been a different car over the years. The earliest it's ever been heard of was in '61, '62, and it was with two JATO units. But it's actually a bunk story.
 
 [02:09:50] Art Bell:  
-Well,
+Well, I'm-
 
 [02:09:51] Caller 48 (Uther):  
-I'm and everyone is bought on it, and it's such a great story, though.
+And everyone is bought on it, and it's such a great story, though.
 
 [02:09:54] Art Bell:  
 I'm so sorry it's not true. Really, I am.
@@ -5575,13 +5575,25 @@ You know what? We'll ask. We will ask him about that.
 Yeah, he's got to get his ballistics out because he was quoting bullet sizes that didn't exist in that caliber, and you know, sorts of different. That was the only type of information in his story that was inconsistent with what's real.
 
 [03:21:44] Art Bell:  
-All right. Well, we'll ask him. We'll ask specifically about that.
+All right. Well, we'll-
+
+[03:21:45] Caller 99 (Matt):  
+But-
+
+[03:21:45] Art Bell:  
+We'll ask him. We'll ask specifically about that. But-
 
 [03:21:48] Caller 99 (Matt):  
-But yeah, I'm definitely going to call you when Bugs is on the air. If he's going to accept call, that I'd like to talk to.
+Yeah, I'm definitely going to call you when Bugs is on the air. If he's going to accept call, that I'd like to talk to.
 
 [03:21:52] Art Bell:  
-I probably will. But we'll have a real Bigfoot researcher here, and I want him to hear it. That should be really something.
+I probably will. But we'll have a real Bigfoot researcher here, and I want him to hear it. That should be-
+
+[03:21:57] Caller 99 (Matt):  
+Okay.
+
+[03:21:58] Art Bell:  
+Really something.
 
 [03:21:58] Caller 99 (Matt):  
 Yes. If you can get a hold of Bugs, and he didn't field any questions from the audience because he was freaked out last time. But if he's willing to do it this time, he sent you a map. So

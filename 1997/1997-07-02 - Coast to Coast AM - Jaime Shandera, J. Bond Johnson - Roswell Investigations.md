@@ -2047,8 +2047,11 @@ Thank you.
 [02:57:00] Caller 8 (Jim):  
 I was just curious. What is the? Why is there such a gap until the 8th that they sent out a reconnaissance plane?
 
-[02:57:10] Jaime Shandera:  
-Good question. Six-day gap. See, here's the problem. The remember, during an electrical storm, when this explosion happened, and so the rancher didn't report this, didn't take anything into this to the sheriff's office until the 6th.
+[02:57:10] Art Bell:  
+Good question. Six-day gap.
+
+[02:57:12] Jaime Shandera:  
+See, here's the problem. Remember, during an electrical storm, when this explosion happened, and so the rancher didn't report this, didn't take anything into this to the sheriff's office until the 6th.
 
 [02:57:24] Art Bell:  
 Ah.

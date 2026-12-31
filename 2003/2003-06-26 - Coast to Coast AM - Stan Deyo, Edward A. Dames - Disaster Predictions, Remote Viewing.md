@@ -187,10 +187,10 @@ Holly'd make a good talk show host. We'd have to keep battering away.
 She does.
 
 [00:27:59] Art Bell:  
-So, from right now, beginning right now, through 2020, yeah,
+So, from right now, beginning right now, through 2020?
 
 [00:28:05] Stan Deyo:  
-17 years or so.
+Yeah. 17 years or so.
 
 [00:28:06] Art Bell:  
 The next 17 years.
@@ -442,7 +442,13 @@ Okay, well, I guess it's semantics anyway. But in other words, a consciousness t
 No, no, it is not a power. No, it's just think of it as a field, or a mind field. It's just a field like electromagnetic field. It's out there. You can avail yourself of it if you want, and sort of like a.
 
 [00:48:58] Art Bell:  
-Are you really sure about that, Ed? In other words, I understand that. Well, okay, that was a fast no. I understand that you use this field of dreams, we'll call it, to collect information, or as a conduit to collect information, or as a library to draw it from, or whatever. But really, you haven't explored the nature of it beyond that's fairly specific purpose, have you?
+Are you really sure about that, Ed? In other words, I unders-
+
+[00:49:03] Edward A. Dames:  
+No.
+
+[00:49:03] Art Bell:  
+I understand that. Well, okay, that was a fast no. I understand that you use this field of dreams, we'll call it, to collect information, or as a conduit to collect information, or as a library to draw it from, or whatever. But really, you haven't explored the nature of it beyond that's fairly specific purpose, have you?
 
 [00:49:25] Edward A. Dames:  
 No, it gives me a headache to think about it. You know, I'm a technician. I'm not a theoretician. We leave that to the academicians to do, but we have to have working hypotheses down here where the rubber meets the road. I've been teaching and doing this for 20 years. You can't teach it without having a working hypothesis and a model. Okay, and the model works very, very well, very well indeed. I lately we use the term knowledge mining. We see that a lot, and remote viewing in many ways is the opposite of data mining. The internet remote viewing gives you access to direct knowledge, new patterns of information, new knowledge. Where data mining seeks to screen through tons of data looking for new knowledge, new patterns. So we do it the opposite way.
@@ -727,10 +733,10 @@ Oh yeah, he served this country very well, but Fred Atwater, the first operation
 You're saying these were officially sanctioned.
 
 [01:16:50] Edward A. Dames:  
-Negative.
+Negative. No, no, no.
 
-[01:16:51] Art Bell:  
-No, no, no. Okay, now how did Target Mars come about? Certainly not from our military.
+[01:16:54] Art Bell:  
+Oh, okay, now how did Target Mars come about? Certainly not from our military.
 
 [01:16:57] Edward A. Dames:  
 No, it was Fred Atwater, the first operations officer of the unit, who said, "I wonder what," and then let's see if mind's outside of time and space.
@@ -1560,11 +1566,17 @@ They ain't got nothing on this.
 [02:13:08] Art Bell:  
 You know, you want to test? Do you want to test it?
 
-[02:13:13] Edward A. Dames:  
-Absolutely. I love challenges, and you know that I do.
+[02:13:14] Edward A. Dames:  
+Absolutely.
 
-[02:13:14] Art Bell:  
-Put enough pictures of my antenna up. It's like a baby, you know. Hey, you want to see my antenna? So you might look into why I have this anomalous, incredible voltage on the antenna. It is a genuine mystery.
+[02:13:15] Art Bell:  
+God knows I've put-
+
+[02:13:15] Edward A. Dames:  
+I love challenges, and you know that I do.
+
+[02:13:17] Art Bell:  
+I've put enough pictures of my antenna up. It's like a baby, you know. Hey, you want to see my antenna? So you might look into why I have this anomalous, incredible voltage on the antenna. It is a genuine mystery.
 
 [02:13:29] Edward A. Dames:  
 Oh, I'd be glad to do that.

@@ -7,8 +7,14 @@
 [00:00:17] Art Bell:  
 From the High Desert and the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many prolific time zones, covering so much territory from the Tahitian Hawaiian Islands out west, eastward to the Caribbean and the U.S. Virgin Islands, and maybe a little further, actually, south into South America, north all the way to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and the Intel Corporation. And several people have sent me their little sound logo, which I use. So I'm going to have that imprinted on something that I can play soon. This is Coast to Coast AM, and I'm Art Bell. And coming up shortly, our nation's only a UFO lobbyist, registered lobbyist in Washington, Stephen Bassett, along with Dr. Steven Greer, CSETI's Steven Greer, to tell us what in the world is going on. There's a big flap out there. Ex Director Woolsey, CIA Director Woolsey, has written a letter. In some ways, rebuking-that might not be the right word-changing the characterization of the meeting, the very famous meeting that most of you know about with Dr. Steven Greer, the one in which you'll recall, Dr. Greer said that Director Woolsey had his head in his hands, just astounded at the information. You'll recall. Well, there has been comment now from Woolsey, and this is going to be a news-making interview you're about to hear. So I suggest you all get ready because probably some, a slightly subdued sparks are going to fly. We are going to we're going to do something fairly dramatic tonight in that it's controversy, and I would imagine it's going to generate, as I said, some news. With us, Stephen Bassett, still the only lobbyist in the U.S. registered to represent UFO ET research activist organizations, founder of Paradigm Research Group, executive director of X-PPAC, the Extraterrestrial Phenomena Political Action Committee, the first pack in history targeting the politics of UFO ET phenomena, author of the Paradigm Clock website, and of course, Dr. Steven Greer. He's off on a camping trip at a remote location. He is an emergency room physician, international director of CSETI, of course, the Center for the Study of Extraterrestrial Intelligence. We did a four-hour show here recently, but something has happened since. And oh, by the way, he's also author of the newly published "Extraterrestrial Contact: The Evidence and Implications." That book, brand new. So, gentlemen, welcome to the program.
 
-[00:03:24] Steven M. Greer:  
-Hi, Art. Hi. Nice to be here.
+[00:03:24] Stephen Bassett:  
+Hi, Art.
+
+[00:03:25] Art Bell:  
+Hi.
+
+[00:03:25] Steven M. Greer:  
+Hi. Nice to be here.
 
 [00:03:26] Art Bell:  
 Glad to have you. And Dr. Always glad to have you back. We are here tonight for a number of reasons, but I'd like to do it right off the bat because, Dr. Greer, you have come on this program in the past and described a really incredible and dramatic meeting with now ex director of the CIA Woolsey, and one in which he finally ended up with his head in his hands. I think you described just astounded at what you were laying out for him. And there's been a letter written by Woolsey which suggests that the meeting was not what you say it was.
@@ -176,13 +182,19 @@ This is a significant program. Very quickly after that show, what was supposed t
 But we had Monica Lewinsky.
 
 [00:23:32] Stephen Bassett:  
-Eight days later, the Monica Lewinsky scandal breaks, and we go into a two-year whatever we went through. I don't know what it was, but I'm glad it's over. Okay, fine. But the issue, guess what, didn't go away, right? Because we got a real situation here. It's still there. And what's happened is that whether it's for whatever reason, Admiral Woolsey, who I know and I've watched his activities in Washington, he seems to be a very good man, an honest man. He's been helping the Iranian individuals who are trying to be deported by the INS. He's a man that's more than happy to take on the government for whatever reason, he suddenly thrust this whole thing back in the arena in a way that we can go after it, and we intend to. All right, because the fact is that the that Edgar Mitchell is still here, and they need to be interviewing him now. Colonel Corso has died tragically, but his family is alive. The co-author of his book, The Day After Roswell, is available with additional records that have not been made public, additional videos of Corso that have not been made public. He should be interviewed to death about every word in that book. Yeah,
+Eight days later, the Monica Lewinsky scandal breaks, and we go into a two-year whatever we went through. I don't know what it was, but I'm glad it's over. Okay, fine. But the issue, guess what, didn't go away, right? Because we got a real situation here. It's still there. And what's happened is that whether it's for whatever reason, Admiral Woolsey, who I know and I've watched his activities in Washington, he seems to be a very good man, an honest man. He's been helping the Iranian individuals who are trying to be deported by the INS. He's a man that's more than happy to take on the government for whatever reason, he suddenly thrust this whole thing back in the arena in a way that we can go after it, and we intend to. All right, because the fact is that the that Edgar Mitchell is still here, and they need to be interviewing him now. Colonel Corso has died tragically, but his family is alive. The co-author of his book, The Day After Roswell, is available with additional records that have not been made public, additional videos of Corso that have not been made public. He should be interviewed to death about every word in that book.
 
 [00:24:35] Art Bell:  
-And I should be replaying those interviews on the radio too that I did with him. Well,
+Yeah.
 
-[00:24:39] Stephen Bassett:  
-Hopefully, I sent some links to Keith, including a link to that archive show, and hopefully Keith can get around and get those links up on the front page of the site. But they are they will be at the Paradigm Clock site. They will be at the `x-ppac.org` site, and they're going to be up at CSETI as well. All of this stuff is going to be on these sites. So any one of those three people can go and get up to speed on this. So they didn't do that. Well, they're going to have to do it because the issue is still here. They need to be talking to Anthony Lake. Did you get briefed, Gibbons? Did you get briefed? They need to be talking to the president, or they need to be talking to Joe Lockhart and say, Mister Lockhart, was the president briefed by Laurance Rockefeller?
+[00:24:36] Stephen Bassett:  
+Super.
+
+[00:24:36] Art Bell:  
+And I should be replaying those interviews on the radio too that I did with him.
+
+[00:24:40] Stephen Bassett:  
+Well, hopefully, I sent some links to Keith, including a link to that archive show, and hopefully Keith can get around and get those links up on the front page of the site. But they are they will be at the Paradigm Clock site. They will be at the `x-ppac.org` site, and they're going to be up at CSETI as well. All of this stuff is going to be on these sites. So any one of those three people can go and get up to speed on this. So they didn't do that. Well, they're going to have to do it because the issue is still here. They need to be talking to Anthony Lake. Did you get briefed, Gibbons? Did you get briefed? They need to be talking to the president, or they need to be talking to Joe Lockhart and say, Mister Lockhart, was the president briefed by Laurance Rockefeller?
 
 [00:25:19] Art Bell:  
 Well, and why don't why not just have the press, Stephen, go to Admiral Woolsey and say, Look, did this meeting occur or did it not?
@@ -206,19 +218,16 @@ Well, you said negligent.
 Or they're part of the cover-up. Those are the three choices because they haven't done anything in six years.
 
 [00:26:46] Art Bell:  
-I know.
+I know, but-
 
 [00:26:47] Steven M. Greer:  
-I think it's time for the people to come forward and say we demand action and we demand it now.
-
-[00:26:52] Steven M. Greer:  
-Now, Stephen Bassett has some information he wants to give people about what they can do about this to bring this to a head.
+I think it's time for the people to come forward and say we demand action and we demand it now. Now, Steve Bassett has some information he wants to give people about what they can do about this to bring this to a head.
 
 [00:26:57] Art Bell:  
 All right, you said negligent earlier though.
 
 [00:27:00] Steven M. Greer:  
-Yes, I think there has been negligent.
+Yes, I think there has been negligence.
 
 [00:27:01] Art Bell:  
 All right, thank you, Stephen.
@@ -274,7 +283,19 @@ What are- what are- what- all right, Stephen. What- what do the both of you thin
 I'm sure that Doctor Greer will be happy to attend.
 
 [00:38:27] Steven M. Greer:  
-Sure, I mean if that is ever presented, I'd be happy to do it. And one of the things, one of the issues that also happens in Washington, I want to point out, is that instead of dealing with the problem, they want to attack the messenger. I've simply been, you know, I tell people I'm a country doctor from North Carolina, and you know we've done the best that we can. I am not a public official. I cannot hold a hearing on my own. This has to be done by a representative. But there is this tendency in Washington to divert the substance of the issue and begin to try to either attack people or to try to attack their credibility or to engage in name calling, and that's basically what this letter from Woolsey was trying to do. And I think it's time for the American people to say enough of this nonsense. We want this issue, after 50 years of being lied to, we want this issue resolved.
+Sure, I mean if that is ever presented, I'd be happy to do it. And one of the things, one of the issues that also happens in Washington, I want to point out, is that instead of dealing with the problem, they want to attack the messenger. I've simply been, you know, I tell people I'm a country doctor from North Carolina, and you know we've done the best that we can. I am not a public official. I cannot hold a hearing on my own. This has to be done by a representative. But there is this tendency in Washington to divert the substance of the issue and begin to try to either attack people or to try to attack their credibility
+
+[00:39:05] Art Bell:  
+That's right.
+
+[00:39:05] Steven M. Greer:  
+or to engage in name calling,
+
+[00:39:07] Art Bell:  
+That's right.
+
+[00:39:07] Steven M. Greer:  
+and that's basically what this letter from Woolsey was trying to do. And I think it's time for the American people to say enough of this nonsense. We want this issue, after 50 years of being lied to, we want this issue resolved.
 
 [00:39:18] Art Bell:  
 All right, folks. Show is ending. The White House number is area code 202-456-1111. Final words, very quickly, Stephen Bassett.
@@ -322,7 +343,13 @@ A closed committee.
 Yes, RCP only. It was from 7:30 in the morning till about 9 o'clock at night. Members of Congress. There were quite a variety of people from various major companies, probably some of which I shouldn't name. NASA.
 
 [00:45:56] Art Bell:  
-You don't have to name them, but I would like to know, in essence, what you told them. Okay. Can you tell me that?
+You don't have to name them, but I would like to know, in essence, what you told them.
+
+[00:46:03] Charles Ostman:  
+Okay.
+
+[00:46:04] Art Bell:  
+Or can you tell me that?
 
 [00:46:04] Charles Ostman:  
 Yeah, sure. I felt very privileged. Why they would pick me out of a hat, I honestly don't know. I mean, I'm on the board of several different institutes, and I guess I get fetched up for various reasons. The one thing I spend a tremendous amount of time on is I do, as you had said in the introduction, spend a lot of effort to look at not one or if we made twenty or more different technology vectors simultaneously, and then try to compare that to constantly changing economic trends as well as sociopolitical trends.
@@ -373,10 +400,10 @@ I would say that for all the folks who have been looking at economic system subs
 You've been watching the market lately?
 
 [00:49:43] Charles Ostman:  
-I don't try. For one thing, I do not trade at all. I wouldn't go near the stock market with a ten-foot pole. No,
+I don't try. For one thing, I do not trade at all. I wouldn't go near the stock market with a ten-foot pole.
 
 [00:49:49] Art Bell:  
-I didn't ask that. I said, have you been watching?
+No, I didn't ask that. I said, have you been watching?
 
 [00:49:52] Charles Ostman:  
 Certainly have, and my sense of it is as follows: that what we see right now is a combination of psychology, if I can put it in those terms, and a combination of systems that are operating on top of systems that are operating on top of systems, all of which are supplanted by a what I call a virtual commodity asset-based system, that as we are ever more extended into debt, leveraged upon other debt, which is really leveraged upon not physical material or manufactured goods, but the promise of implied worth, and that's been going for some time, and this has been scaling ever upward. A correction is due anyway, no matter what happens.
@@ -768,17 +795,41 @@ Well, I'm trying to understand why you would want to attach DNA to a chip.
 [01:15:17] Charles Ostman:  
 Okay, so the first question is by attaching the DNA to a chip, I can now what's called hybridization. I can hybridize other components of DNA in whatever sample I wash across that chip surface, which immediately tells me any kind of biological exposure event you had in your blood, any kind of physiological anomaly I'm searching for, any presence of drugs or anything else that might be interesting. I can find out right away precisely about you and only you.
 
-[01:15:45] Art Bell:  
-Yeah, but you know what I see wrong.
+[01:15:46] Art Bell:  
+Yeah, but you know what I see wrong with this whole thing?
 
-[01:15:46] Charles Ostman:  
-I'm not saying it's right or wrong. Let me just continue, please. Okay, so once you have that criteria established, the following things become possible: a, using drugs that have been taken off the market and put them back on the market.
+[01:15:47] Charles Ostman:  
+Well, I'm not saying it's right or wrong. Let me just continue, please.
+
+[01:15:50] Art Bell:  
+Well-
+
+[01:15:51] Charles Ostman:  
+Okay, so once you have that criteria established, the following things become possible: a, using drugs that have been taken off the market and put them back on the market.
 
 [01:16:00] Art Bell:  
 Gotcha.
 
 [01:16:01] Charles Ostman:  
-That is a trillion dollar plus industry overnight because the cost of putting a drug on the market here in this country alone, compliance requirements, eight years, half a dozen more than I've been. You understand what's going on?
+That is a trillion dollar plus industry
+
+[01:16:04] Art Bell:  
+Of course.
+
+[01:16:04] Charles Ostman:  
+overnight
+
+[01:16:05] Art Bell:  
+Of course.
+
+[01:16:05] Charles Ostman:  
+because the cost of putting a drug on the market here in this country alone,
+
+[01:16:08] Art Bell:  
+Right.
+
+[01:16:08] Charles Ostman:  
+compliance requirements, eight years, half a dozen more than I've been. You understand what's going on?
 
 [01:16:11] Art Bell:  
 I know.
@@ -889,16 +940,34 @@ This is exactly
 Why, Charles, a cancer virus.
 
 [01:26:45] Charles Ostman:  
-You have answered the question quite well because when you mentioned the previous part of the program about could we target Saddam Hussein with a smart weapon, and you were thinking in terms of a bomb or a robotic device, a molecule will do just fine. Yeah,
+You have answered the question quite well because when you mentioned the previous part of the program about could we target Saddam Hussein with a smart weapon, and you were thinking in terms
 
-[01:26:56] Art Bell:  
-But see, here's what I'm worried about.
+[01:26:54] Art Bell:  
+Yes.
 
-[01:26:58] Charles Ostman:  
-Oh,
+[01:26:54] Charles Ostman:  
+of a bomb or a robotic device.
+
+[01:26:55] Art Bell:  
+Right.
+
+[01:26:56] Charles Ostman:  
+I said, no, a molecule will do just fine.
+
+[01:26:57] Art Bell:  
+Yeah, but see,
+
+[01:26:57] Charles Ostman:  
+That's what I-
+
+[01:26:58] Art Bell:  
+here's what I'm worried about.
+
+[01:26:59] Charles Ostman:  
+Oh, believe me, I worry too. I worry too.
 
 [01:26:59] Art Bell:  
-I worry too. I worry too. Suppose we have DNA and a chip, and we've got p54, and it's going to only go and it's going to target Saddam Hussein, and it's going to sort of enter his system, however we get it there. And when it gets in there, Saddam Hussein is going to have tumors all over his body, and he's going to drop dead in short order, right?
+Suppose we have DNA and a chip, and we've got p54, and it's going to only go and it's going to target Saddam Hussein, and it's going to sort of enter his system, however we get it there. And when it gets in there, Saddam Hussein is going to have tumors all over his body, and he's going to drop dead in short order, right?
 
 [01:27:19] Charles Ostman:  
 It wouldn't even be tumors; it would be something a little more.
@@ -997,13 +1066,13 @@ Once. But Arthur, to stop, please. I'm only explaining what has happened. I alre
 Right.
 
 [01:34:15] Charles Ostman:  
-They've pushed the agenda to say that now we're actually within a year of literally unraveling the entire human genome. The licensing fees alone for what that intellectual property resource represents is almost off the chart. It is beyond priceless because at that moment in time, you could literally name any price you can imagine. I don't care if you're Amersham Pharmaceuticals, Glaxo Wellcome, You name any of the big players in that arena. Believe me, whatever it is, they'll pay the price because they know right now at this nanosecond they can put into practice pharmacological remedies and a whole series of regimens which will essentially invert the entire medical.
+They've pushed the agenda to say that now we're actually within a year of literally unraveling the entire human genome. The licensing fees alone for what that intellectual property resource represents is almost off the chart. It is beyond priceless because at that moment in time, you could literally name any price you can imagine. I don't care if you're Amersham Pharmaceuticals, Glaxo Wellcome, You name any of the big players in that arena. Believe me, whatever it is, they'll pay the price because they know right now at this nanosecond they can put into practice pharmacological remedies and a whole series of regimens which will essentially invert the entire medical process.
 
 [01:34:55] Art Bell:  
-Okay, I believe. Okay, okay, but you are right.
+Okay, I believe that.
 
-[01:34:59] Charles Ostman:  
-At the exact same nanosecond that occurs, could one define physiological, even psychological markers? That is, behavioral nuances which can be genetically identified and target those. Answer yes. And as a matter of fact, over three years ago, NIH had launched quietly, mind you, a program at the University of Maryland to look for certain psychological or behavior anomalies that could be genetically identified.
+[01:34:56] Charles Ostman:  
+Okay, okay, but you are right. At the exact same nanosecond that occurs, could one define physiological, even psychological markers? That is, behavioral nuances which can be genetically identified and target those. Answer yes. And as a matter of fact, over three years ago, NIH had launched quietly, mind you, a program at the University of Maryland to look for certain psychological or behavior anomalies that could be genetically identified.
 
 [01:35:26] Art Bell:  
 But where's all the black budget money going? It's going into the other areas. Now, they can't expose that, give that, or let that leak out to the private sector. How advanced they are without giving away what they've got.
@@ -1582,7 +1651,19 @@ Yep. Sure.
 Okay. After you butter something on a silicon chip, what is actually measured in the laboratory? Are you just measuring the voltage across the chip?
 
 [02:22:32] Charles Ostman:  
-Okay, that's a very good question, and I'll try to keep it fairly straightforward because it actually is a fairly complex technology, but it comes in several different ways. A company called Nanogen, for instance, they've created, in fact, patented really a whole series of electrically programmable protein chips, and what I mean by this is that you have little tiny electrodes; these are a few microns across, which can be charged with a voltage pattern that will attract proteins, which have been they have ions embedded into them, so they have a certain charge status. When this occurs, the chip can be programmed on the fly to become a sensor, to become a hybridization unit, to perform a whole variety of tasks. But essentially, okay, but let me explain further. When a hybridization event occurs, the way to measure the event could be one of several ways: either a voltage potential changes. There's a company called Molecular Microdevices in Southern California. They actually specialize in producing a type of device. They actually bond rhodium atoms into a sort of a synthetic DNA-like molecule. That, when a hybridization event occurs, that molecule also binds with the process as it hybridizes, and a voltage potential at the pad site where the bonding is changes. So that can be measured. That's one way. Another way is to use fluorescing dyes. The dyes will change color when the hybridization of a particular kind occurs, and this is how companies like Affymetrix, Hyseq, Synteni, and a whole bunch of other companies-they spring out like mushrooms-really can now scan for thousands of genomic hybridization events at the same time.
+Okay, that's a very good question, and I'll try to keep it fairly straightforward because it actually is a fairly complex technology, but it comes in several different ways. A company called Nanogen, for instance, they've created, in fact, patented really a whole series of electrically programmable protein chips, and what I mean by this is that you have little tiny electrodes; these are a few microns across, which can be charged with a voltage pattern that will attract proteins, which have been they have ions embedded into them, so they have a certain charge status. When this occurs, the chip can be programmed on the fly to become a sensor, to become a hybridization unit, to perform a whole variety of tasks. It's-
+
+[02:23:16] Caller 2:  
+But essentially-
+
+[02:23:17] Charles Ostman:  
+Only- okay, but let me explain further.
+
+[02:23:19] Caller 2:  
+Okay.
+
+[02:23:19] Charles Ostman:  
+When a hybridization event occurs, the way to measure the event could be one of several ways: either a voltage potential changes. There's a company called Molecular Microdevices in Southern California. They actually specialize in producing a type of device. They actually bond rhodium atoms into a sort of a synthetic DNA-like molecule. That, when a hybridization event occurs, that molecule also binds with the process as it hybridizes, and a voltage potential at the pad site where the bonding is changes. So that can be measured. That's one way. Another way is to use fluorescing dyes. The dyes will change color when the hybridization of a particular kind occurs, and this is how companies like Affymetrix, Hyseq, Synteni, and a whole bunch of other companies-they spring out like mushrooms-really can now scan for thousands of genomic hybridization events at the same time.
 
 [02:24:14] Art Bell:  
 How to know the mating has occurred?
@@ -1615,10 +1696,16 @@ That's what I can. That's what I have seen. Now, that's not to say that elsewher
 Are you tight enough with what's really going on black project wise in this country to say that safely?
 
 [02:25:57] Charles Ostman:  
-I can only talk about what I have seen, and the only things I have personally seen are under defensive. No,
+I can only talk about what I have seen, and the only things I have personally seen are on the defensive side.
 
 [02:26:03] Art Bell:  
-No, no. I understand, but I'm asking again. Are you close enough? Do you believe this is a general question to the black ops stuff that's going on to be able to safely say what you're saying?
+No, no, no. I understand, but I'm asking again. Are you close enough, do you believe, this is a general question,
+
+[02:26:09] Charles Ostman:  
+Okay.
+
+[02:26:09] Art Bell:  
+To the black ops stuff that's going on to be able to safely say what you're saying?
 
 [02:26:14] Charles Ostman:  
 I think so, but that's just an opinion. I don't want to make it stated fact. I do have one comment to offer, though. I know there's been a lot of concern about contrails. I myself saw them twice.
@@ -2367,10 +2454,10 @@ I am very sarcastic, and I'm also very sarcastic about your anti-capitalistic vi
 Say what?
 
 [03:17:19] Art Bell:  
-Say what? I said I. I said you're on the air. And you're you've got your radio on, so you don't know that you're all confused. Well,
+Say what? I said I. I said you're on the air. And you're you've got your radio on, so you don't know that. You're all confused.
 
 [03:17:28] Caller 13:  
-Yeah, I do, but I'm just listening to Art, and Art's the only one that answers the phone.
+Well, yeah, I do, but I'm just listening to Art, and Art's the only one that answers the phone.
 
 [03:17:33] Art Bell:  
 Yeah, that's right. I'm the one. I'm the only one.

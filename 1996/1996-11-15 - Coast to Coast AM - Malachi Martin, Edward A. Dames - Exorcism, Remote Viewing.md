@@ -155,7 +155,13 @@ On Calvary, and that I know is a hard doctrine, but because Christians believe t
 So that pain, that pain is part of what we are here to experience.
 
 [00:16:14] Malachi Martin:  
-That's right. If I have pain, if I have a toothache, if I have a breech birth with a child, if I lose a child, if I have arthritis, if I get a disease, if it can be and should be used to merge with the sufferings, the meritorious sufferings of Jesus Christ. That's the basic Christian doctrine. For those who are not Christian, I know it's not much consolation, but it still operates on their in their case.
+That's right. If I have pain, if I have a toothache, if I have a breech birth with a child,
+
+[00:16:19] Art Bell:  
+Mm.
+
+[00:16:19] Malachi Martin:  
+if I lose a child, if I have arthritis, if I get a disease, it can be and should be used to merge with the sufferings, the meritorious sufferings of Jesus Christ. That's the basic Christian doctrine. For those who are not Christian, I know it's not much consolation, but it still operates on their in their case.
 
 [00:16:37] Art Bell:  
 Well, I'm afraid it makes sense. Doctors, stand by. We're at the bottom of the hour, and we'll be right back. This is going to be an interesting evening. I'm Art Bell.
@@ -1254,7 +1260,7 @@ May God go with you and give you the grace.
 Ed, my friend, thank you.
 
 [01:23:37] Edward A. Dames:  
-My pleasure, and mine.
+Pleasure's been mine.
 
 [01:23:39] Art Bell:  
 PSI TECH's Ed Dames, and as I said, he has promised to join us once again, and is going to target himself this Hale-Bopp comet headed our way, and we'll see what Ed has to say about it. All right, Doctor Martin.
@@ -1320,7 +1326,7 @@ Well, he may. He may finally sign it and then resign. He may.
 Uh-huh. I see.
 
 [01:29:59] Malachi Martin:  
-And the pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Drapeau funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. We all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
+And the pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Draper funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. We all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
 
 [01:30:51] Art Bell:  
 Well, I would like to get your views on it. And to start with, let me ask you: I have no idea such a document existed. Would it not, in a way, for him to hold on in a way past the point where this document would have taken effect had it been signed? For him to hold on and then sign it at the very end, would that not be, in essence, morally wrong if not sinful?
@@ -1332,7 +1338,7 @@ Well, it would be at least put it like this: because I must have some reverence 
 Reprehensible.
 
 [01:31:26] Malachi Martin:  
-Reprehensible. What grade of immorality? How far, venial or mortal, is something else, and I find it very hard to describe in the person of my pope, but and he is my pope, and I am a priest of his church, and I'm a practicing one. I say mass every morning and all that, the usual priest stuff. Priest stuff. Well, priest behavior, you know. I don't want to make a big thing out of it, but it's very sacred for me. It's my essence, my life. But yes, it would be reprehensible because then he's putting his own personal position in preference to the good of the universal church. If the good of the universal church would be served by his resigning, and that's the crucial decision he has to make. And the book actually ends on that crucial note of doubt in his mind: should he or shouldn't he?
+Reprehensible. What grade of immorality? How far it's venial or mortal is something else, and I find it very hard to describe that in the person of my pope, but and he is my pope, and I am a priest of his church, and I'm a practicing one. I say mass every morning and all that, the usual priest stuff. Priest stuff. Well, priest behavior, you know. I don't want to make a big thing out of it, but it's very sacred for me. It's my essence, my life. But yes, it would be reprehensible because then he's putting his own personal position in preference to the good of the universal church. If the good of the universal church would be served by his resigning, and that's the crucial decision he has to make. And the book actually ends on that crucial note of doubt in his mind: should he or shouldn't he?
 
 [01:32:13] Art Bell:  
 So it it's the book is not an advocacy. Wasn't an advocacy tool for you. You didn't advocate that he should sign us and resign.
@@ -1400,14 +1406,17 @@ Yes,
 [01:35:40] Malachi Martin:  
 That's a human soul, even though it's utterly undeveloped, and you can't interfere with that once that's there. Now, most of the abortifacients, most of the pills abortifacients, they will evacuate that life once started. That's why, to a certain degree, many Catholics practice some form of blockage-the old pessary idea,
 
+[01:36:07] Art Bell:  
+Mm-hmm.
+
 [01:36:07] Malachi Martin:  
 The old condom idea,
 
 [01:36:09] Art Bell:  
-Or rhythm.
+Or the- or rhythm.
 
 [01:36:11] Malachi Martin:  
-Or yeah, well then rhythm is different things. That the Catholics, Catholic, a lot of Catholics today, including the authorities, say it's okay if you follow the rhythm of your body and certain moments when the woman is fertile, you avoid.
+Or th- yeah, well then rhythm is different things. That the Catholics, Catholic, a lot of Catholics today, including the authorities, say it's okay if you follow the rhythm of your body and certain moments when the woman is fertile, you avoid.
 
 [01:36:26] Art Bell:  
 All right, let's back away from that and move back to blockage. All right, how do you look at that?
@@ -2003,7 +2012,7 @@ Yes.
 A person whom I trust, while he was quote out of his body end quote, attempted to enter the secret archives of the Vatican. He said he was repelled by two angels at the archives door and was forced to return to his body. Can you comment on it? Can you tell us who is allowed to enter and read these archives?
 
 [02:11:02] Malachi Martin:  
-The archives are now under the care of a man called the Bibliothecarius, the Papal Librarian or the Vatican Librarian, and it's a position similar to the Librarian of Congress. It's a very honorific job, and it's an earnest job. He actually must sign permission for you to enter the secret archives. And in order to get that permission, you have to have a qualification. Of course, you have to be a historian or a researcher on an authorized mission, and you have to know definitively what you want to get, because there's so much there, and you must know what you're looking for. And you may then get permission to do so. Now, once you get permission, though, it's carte blanche. They give you full facilities and a full easement in your work there. But it's a difficult thing to get. Just right off, you can't get it by simply showing up one day and say, "I'm Stroh, I'm Malachi Martin, I want to enter the secret archives." No, there must be, and usually if it's a priest, he must have a letter from his bishop, or from the rector of the institute which he belongs, the university, an academy, or whatever it is, or a theologian, or a philosopher, or a seminary of some kind or other. In other words, they insist on very closely monitoring the identity of who enters, and it has to be so because there are invaluable things there, and they've had terrible robberies there. People they did trust and came in and they walked away with very valuable manuscripts, you know, and they were eventually caught one way or the other.
+The archives are now under the care of a man called the Bibliothecarius, the Papal Librarian or the Vatican Librarian, and it's a position similar to the Librarian of Congress. It's a very honorific job, and it's an onerous job. He actually must sign permission for you to enter the secret archives. And in order to get that permission, you have to have a qualification. Of course, you have to be a historian or a researcher on an authorized mission, and you have to know definitively what you want to get, because there's so much there, and you must know what you're looking for. And you may then get permission to do so. Now, once you get permission, though, it's carte blanche. They give you full facilities and a full easement in your work there. But it's a difficult thing to get. Just right off, you can't get it by simply showing up one day and say, "I'm Stroh, I'm Malachi Martin, I want to enter the secret archives." No, there must be, and usually if it's a priest, he must have a letter from his bishop, or from the rector of the institute which he belongs, the university, an academy, or whatever it is, or a theologian, or a philosopher, or a seminary of some kind or other. In other words, they insist on very closely monitoring the identity of who enters, and it has to be so because there are invaluable things there, and they've had terrible robberies there. People they did trust and came in and they walked away with very valuable manuscripts, you know, and they were eventually caught one way or the other.
 
 [02:12:32] Art Bell:  
 Oh, you would think that a place you wouldn't want to steal. If there was any place where you wouldn't want to steal, that would be the place.
@@ -2099,7 +2108,13 @@ Yeah, I got the point.
 Got the point?
 
 [02:15:47] Caller 2 (Liza):  
-Yeah, I understand it quite clearly. That, that is very factual. Absolutely. The other question is, my ability to predict, without, you know, personification of predictions,
+Yeah, I understand it quite clearly. That, that is very factual. Absolutely. The other question is, my ability to predict-
+
+[02:15:55] Malachi Martin:  
+Yes.
+
+[02:15:56] Caller 2 (Liza):  
+Without, you know, the personification of predictions,
 
 [02:15:59] Malachi Martin:  
 Yes,
@@ -2671,7 +2686,7 @@ It did.
 All right, caller, I've got to interrupt. We're headed toward the top of the hour here.
 
 [02:28:40] Caller 6:  
-All right, bud, thanks for what-
+All right, bud, thanks a lot.
 
 [02:28:41] Art Bell:  
 All right, thank you, my friend. Doctor, hold on, we've got another hour ahead of us.
@@ -3463,7 +3478,19 @@ and sent into a new form of the catacombs. Now, the Pope was always first among 
 Yes.
 
 [02:48:57] Malachi Martin:  
-But a modified form of papal power is going to come true because of the fact that the political part, the socio-political part of the papacy, is going to be diminished even further. And actually, don't you and I know today it's a liability to be a Catholic?
+But a modified form of papal power is going to come true because of the fact that the political part, the socio-political part of the papacy, is going to be diminished even further.
+
+[02:49:09] Caller 14 (Joan):  
+Mm-hmm.
+
+[02:49:09] Malachi Martin:  
+And actually, don't you and I know
+
+[02:49:11] Caller 14 (Joan):  
+Yeah.
+
+[02:49:11] Malachi Martin:  
+today it's a liability to be a Catholic?
 
 [02:49:13] Caller 14 (Joan):  
 Absolutely, yes.
@@ -3624,7 +3651,7 @@ So-
 And I-
 
 [02:52:24] Art Bell:  
-so it is not there.
+So it is not there, you tell us.
 
 [02:52:25] Malachi Martin:  
 I don't think it is, and the Ark of the Covenant was made of wood anyway, and of course it could always last that amount of time, and it may well be there. There is another legend, or not legend, but a tradition, which says that it was tied up and bound carefully, and then buried beneath the Tiber itself. We don't know. I'll tell you one thing: if God wants us to find the Ark of the Covenant, we will find it.
@@ -3888,7 +3915,7 @@ Yes, sir.
 Yes. Could you speak specifically about the role that the Vatican is going to play in the emerging new world order?
 
 [02:59:32] Malachi Martin:  
-That's a very interesting question. It it take a longer time than we have at our disposal, but the essentials can be said very briefly. The new world order, finally, essentially, and as it is now is and will be increasingly, is a new arrangement of global finances, and it's a new control and direction of the flow of capital and the flow of capital goods. Have you noticed, for instance, that Russia and China have both been invited by the President of the United States, President Clinton, to join the World Trade Organization, and both Russia and China have recently become members of the Bank for International Settlements, which is in Basel, and which is in membership members are always just the heads of their central banks in every big industrial country, and in other words, the world that the Church in Europe, based in Europe and spreader of the world, is going to be involved in an economic and a financial and a monetary fiscal system, where it has very little liberty, and therefore the ancient liberty of the Roman Church to finance itself, to have its own bank, and to have its own funds is going to be severely restricted. Number one, number two, there are laws now. For instance, in the European Union, which is going to unite every nation from Galway Bay to Vladivostok in one union, monetary union as well as political union. Finally, they have laws that are strictly anti-Catholic. For instance, every constituent member of that union must have laws permitting abortion and financing it.
+That's a very interesting question. It it take a longer time than we have at our disposal, but the essentials can be said very briefly. The new world order, finally, essentially, and as it is now is and will be increasingly, is a new arrangement of global finances, and it's a new control and direction of the flow of capital and the flow of capital goods. Have you noticed, for instance, that Russia and China have both been invited by the President of the United States, President Clinton, to join the World Trade Organization, and both Russia and China have recently become members of the Bank for International Settlements, which is in Basel, and which is in membership members are always just the heads of their central banks in every big industrial country, and in other words, the world that the Church in Europe, based in Europe and spread all over the world, is going to be involved in an economic and a financial and a monetary fiscal system, where it has very little liberty, and therefore the ancient liberty of the Roman Church to finance itself, to have its own bank, and to have its own funds is going to be severely restricted. Number one, number two, there are laws now. For instance, in the European Union, which is going to unite every nation from Galway Bay to Vladivostok in one union, monetary union as well as political union. Finally, they have laws that are strictly anti-Catholic. For instance, every constituent member of that union must have laws permitting abortion and financing it.
 
 [03:01:09] Caller 18:  
 I see.

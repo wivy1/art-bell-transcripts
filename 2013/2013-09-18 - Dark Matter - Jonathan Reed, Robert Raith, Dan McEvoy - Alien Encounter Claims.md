@@ -91,13 +91,13 @@ Pardon?
 You're alone, right?
 
 [00:18:48] Jonathan Reed:  
-Yes.
+Yeah.
 
 [00:18:48] Art Bell:  
 Just you and your dog.
 
 [00:18:49] Jonathan Reed:  
-Me and my dog.
+Me, just me and my dog.
 
 [00:18:50] Art Bell:  
 Okay.
@@ -1000,7 +1000,25 @@ I saw that it wasn't my dog. I put it back in the freezer. I went in the house, 
 That's what I would do too. I you know if you really think about it, would you call the police right away? Well, no, maybe not because you just think thought you killed something.
 
 [01:25:22] Jonathan Reed:  
-I was even a little concerned about calling the police because I had killed something, and I didn't know if there was some kind of legality to this that maybe I should pursue through a lawyer first. I mean, my mind was reeling.
+Well, I was even a little concerned about calling the police
+
+[01:25:26] Art Bell:  
+Right.
+
+[01:25:26] Jonathan Reed:  
+Because I-
+
+[01:25:27] Art Bell:  
+Right.
+
+[01:25:28] Jonathan Reed:  
+I had killed something, and I didn't know if there was some kind of legality to this that maybe I should pursue through a lawyer first. I mean,
+
+[01:25:40] Art Bell:  
+Could have- yeah.
+
+[01:25:40] Jonathan Reed:  
+My mind was reeling, Art.
 
 [01:25:42] Art Bell:  
 With you all the way. With you all the way.

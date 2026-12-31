@@ -134,7 +134,13 @@ So yes, it's a tight space in there, and I've now, after two weeks having had th
 In other words, he was suggesting the tumor, the out of control, the cancer, was actually part of your brain. I mean, was that a joke, or does- do the cells actually, when they're there, function as the brain functions in some way? Is that what you say?
 
 [00:10:46] Terence McKenna:  
-Well, apparently so. In other words, these doctors say it had to have been there a year or 18 months, and in that year and 18 months, I've noticed that I- they put- I got some bifocals. I noticed I was a little more forgetful, but I certainly didn't feel like somebody who was at risk for brain seizure.
+Well, apparently so. In other words, these
+
+[00:10:48] Art Bell:  
+Wow.
+
+[00:10:48] Terence McKenna:  
+Doctors say it had to have been there a year or 18 months, and in that year and 18 months, I've noticed that I- they put- I got some bifocals. I noticed I was a little more forgetful, but I certainly didn't feel like somebody who was at risk for brain seizure.
 
 [00:11:11] Art Bell:  
 The seizure itself, Terence, were you- did you just pass out? Were you in convulsions? What happened?
@@ -612,7 +618,13 @@ So, I guess he did. I mean, I've seen all the movies, Armageddon and all the res
 International Astronomical Union, the IAU,
 
 [01:04:36] Art Bell:  
-And you say, "Hey, guys, you're not going to believe what I just found. Here's where. Go look, right? See if you see-" if you-"
+And you say, "Hey, guys, you're not going to believe what I just found. Here's where. Go look, right? See if-"
+
+[01:04:41] Earl Crockett:  
+Yes.
+
+[01:04:41] Art Bell:  
+"See if you-"
 
 [01:04:42] Earl Crockett:  
 Well, yes. And they say that Brian Marsden says, "Yes, sir. We hear from people like you every day. Give us the position and so forth, and then get someone else to confirm that position."
@@ -1296,7 +1308,13 @@ Well, he has.
 Oh well, and what did he say?
 
 [01:57:55] Art Bell:  
-Rather than trying to paraphrase his words, I would like to have him on and let him say what he would like for himself, and I'll do that. Now, listen. You say here, please remember the movie Deep Impact, where the comet was discovered by a star party. Government knew about ELE, which stood for Extinction Level Event, correct?
+Rather than trying to paraphrase his words, I would like to have him on and let him say what he would like for himself, and I'll do that. Now, listen. You say here, please remember the movie Deep Impact, where the comet was discovered by a star party. Government knew about ELE,
+
+[01:58:16] Stewart Best:  
+Mm-hmm.
+
+[01:58:16] Art Bell:  
+Which stood for Extinction Level Event, correct?
 
 [01:58:21] Stewart Best:  
 Right.
@@ -2509,7 +2527,7 @@ Hi. How you doing?
 All right, sir.
 
 [03:20:51] Caller 15:  
-I have actually a couple questions that aren't really specific. One was basically on the Bible being written by aliens or extraterrestrials. Is it possible that it could be written by the time travelers? You know, instead of it being biblical, it could be more historical. And it's just-
+I have actually a couple questions that aren't really specific. One was basically on the Bible being written by aliens or extraterrestrials. Is it possible that it could be written by the time travelers? You know, instead of it being biblical, it could be more historical. And it's just- in reference-
 
 [03:21:09] Art Bell:  
 Well, it depends. If you read the Bible, then there's certainly no indication in it that it's time travelers. I mean, it speaks for itself.

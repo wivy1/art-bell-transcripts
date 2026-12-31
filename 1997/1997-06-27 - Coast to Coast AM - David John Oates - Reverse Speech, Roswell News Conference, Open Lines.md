@@ -5,7 +5,7 @@
 **Topics:** Reverse Speech, Roswell News Conference, Open Lines  
 
 [00:00:30] Art Bell:  
-From the High Desert in the Great American Southwest. I bid you all good evening or good morning across all these many prolific time zones, from the Tijuana Hawaiian Island chains in the west eastward to the Caribbean and the U.S. Virgin Islands. South into South America, north to Santa Country and the poles, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. We're going to venture into the world of reverse speech this morning with David John Oates, and we will get to after a quick review of some NASA reversals, including some new ones you did not hear last time. We'll get to Colonel Haynes, Colonel John Haynes, the Air Force Colonel who gave us what I think is the press conference of the year, explaining the Roswell incident. I wonder if any of the reversals have anything to do with time compression. We'll find out. Anyway, David Oates with us this evening for a period of time, and then no doubt some open lines ahead. And that's kind of what we've got. We'll play it fast and loose. Oh, by the way, I want to welcome a brand new affiliate? It would be KGNB AM, New Braunfels, Texas. Boy, I hope I'm doing that right. New Braunfels, Texas, is what it looks like. They're 1410, 1420. Minor but important differences. 1420 on the dial, 1,000 watts. Of raging Texas power, and so welcome to the network. Welcome to the program. Glad to add yet another Texas station to the network. All right, David Oates. Really, let's see. What can I say about David? David, I would guess, rose from relative obscurity. About, we'll ask David. I think it was about a year ago. I guess our relationship has been going on for about a year. And David has himself a speech impediment. He stutters a little bit, and that more or less led him into a study, naturally, as you can imagine, of language. And in the course of that study of language, he stumbled on a very, very interesting phenomenon called reverse speech. Reverse speech would appear, and I am becoming more convinced the more I listen, would appear to reveal what a person is really thinking. When you play, and now this is a very important part, when you play what they have said forward at the precise same speed in reverse, the problem for the person being reversed is that it reveals their honest thinking, whether they like it or not. And the more emotional they are, the more unguarded they are, the greater the revelations. It's kind of like a truth detector.
+From the High Desert in the Great American Southwest. I bid you all good evening or good morning across all these many prolific time zones, from the Tahitian and Hawaiian Island chains in the west eastward to the Caribbean and the U.S. Virgin Islands. South into South America, north to Santa Country and the poles, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. We're going to venture into the world of reverse speech this morning with David John Oates, and we will get to after a quick review of some NASA reversals, including some new ones you did not hear last time. We'll get to Colonel Haynes, Colonel John Haynes, the Air Force Colonel who gave us what I think is the press conference of the year, explaining the Roswell incident. I wonder if any of the reversals have anything to do with time compression. We'll find out. Anyway, David Oates with us this evening for a period of time, and then no doubt some open lines ahead. And that's kind of what we've got. We'll play it fast and loose. Oh, by the way, I want to welcome a brand new affiliate? It would be KGNB AM, New Braunfels, Texas. Boy, I hope I'm doing that right. New Braunfels, Texas, is what it looks like. They're 1410, 1420. Minor but important differences. 1420 on the dial, 1,000 watts. Of raging Texas power, and so welcome to the network. Welcome to the program. Glad to add yet another Texas station to the network. All right, David Oates. Really, let's see. What can I say about David? David, I would guess, rose from relative obscurity. About, we'll ask David. I think it was about a year ago. I guess our relationship has been going on for about a year. And David has himself a speech impediment. He stutters a little bit, and that more or less led him into a study, naturally, as you can imagine, of language. And in the course of that study of language, he stumbled on a very, very interesting phenomenon called reverse speech. Reverse speech would appear, and I am becoming more convinced the more I listen, would appear to reveal what a person is really thinking. When you play, and now this is a very important part, when you play what they have said forward at the precise same speed in reverse, the problem for the person being reversed is that it reveals their honest thinking, whether they like it or not. And the more emotional they are, the more unguarded they are, the greater the revelations. It's kind of like a truth detector.
 
 Now, we have had a lot of conversations about the validity of reverse speech, and what I want to tell you about is as I have listened to reverse speech again and again and again, I have become convinced of its validity because of its consistency. In other words, you do not get reversals that are not, to use David's good word, congruent. You get consistently reversals that are congruent, whether they reveal the person to be telling the truth or a lie, or simply not knowledgeable on the subject. They are always congruent with the subject being discussed in a forward direction. So I have come personally to become more and more of a believer in the valid nature of reverse speech.
 
@@ -200,7 +200,13 @@ All right, now back to David Oates and the world of reverse speech. David,
 Yes, sir.
 
 [00:25:41] Art Bell:  
-All right, why don't we give them an example of reverse speech? As a matter of fact, the early examples don't even have to be NASA; they can be just a couple of classics. Because inevitably, I have new affiliates. We're gaining them at a rate that is not to be believed, and there are going to be some people out there who have never in their life heard reverse speech. Okay. So a little primer.
+All right, why don't we give them an example of reverse speech? As a matter of fact, the early examples don't even have to be NASA; they can be just a couple of classics. Because inevitably, I have new affiliates. We're gaining them at a rate that is not to be believed, and there are going to be some people out there who have never in their life heard reverse speech.
+
+[00:26:05] David John Oates:  
+Okay.
+
+[00:26:06] Art Bell:  
+So a little primer.
 
 [00:26:07] David John Oates:  
 All right. Well, actually, I'm just moving to step the file on that one. While I'm moving to that, I actually have a fantastic milestone occurred in the history of reverse speech this year. We had our training school approved by the state of California. We've got the official verification down today, and we are now legally and legitimately recognised as a post-secondary educational institution. Mainstream acceptance,
@@ -724,7 +730,19 @@ There you go.
 What I've heard was they did have a couple of situations of, I think, a leak in a coolant system, and
 
 [01:01:29] David John Oates:  
-It's a very amusing reversal. He's trying to downplay it forwards, but in reverse, he says, "Shows this old bucket." Michelle wished us a lot. Michelle wished us a lot. Obviously, it's not in good condition. Michelle wished us a lot.
+It's a very amusing reversal. He's trying to downplay it forwards, but in reverse, he says, "Shows this old bucket."
+
+[01:01:36] Don Savage (reversed recording):  
+Shows this old bucket.
+
+[01:01:38] Don Savage (reversed recording):  
+Shows this old bucket.
+
+[01:01:41] David John Oates:  
+Obviously, it's not in good condition.
+
+[01:01:43] Don Savage (reversed recording):  
+Shows this old bucket.
 
 [01:01:45] Art Bell:  
 Shows this old bucket.
@@ -814,19 +832,64 @@ Why? What shielded vessel? How is it shielded?
 Now, now, once again, though, I mean, here we are talking to guys from NASA. We're talking about space, and we get a reversal like we're riding a shielded vessel. It's totally congruent with the conversation, even if it is a mystery.
 
 [01:09:22] David John Oates:  
-Completely, we're riding a shielded vessel. Now, listen, yeah, the reversal before. I want to point something out before I play the next one. The reversal before says we're involved with Cydonia. Then we say we're riding a shielded vessel. Now, notice the we referencing us. The words that Reverse Speech uses is very very important. Okay, so we, I presume, is NASA. So let's move right along, and we will look at another reversal. Talk about the face on Mars.
+Completely.
+
+[01:09:23] Art Bell:  
+We're riding a shielded vessel.
+
+[01:09:25] David John Oates:  
+Now, listen, yeah, the reversal before. I want to point something out before I play the next one. The reversal before says we're involved with Cydonia.
+
+[01:09:32] Art Bell:  
+Yes.
+
+[01:09:32] David John Oates:  
+Then we say we're riding a shielded vessel.
+
+[01:09:34] Art Bell:  
+Yes.
+
+[01:09:34] David John Oates:  
+Now, notice the we referencing us. The words that Reverse Speech uses is very very important. Okay, so we, I presume, is NASA. So let's move right along, and we will look at another reversal. Talk about the face on Mars.
 
 [01:09:52] Don Savage (recording):  
 And you don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:10:02] David John Oates:  
-And two reversals here. The first one says, "Worst thing are they hiding a fort?" Or worst thing, probably the worst possible case scenario. He's talking forwards that they aren't the best pictures. They can't see it very clearly, and these are obviously questions they are asking themselves. What is there? Is it a fort? Worst thing, are they hiding a fort? I mean, as clear as day. Worst thing, are they hiding a fort? And then the next one says straight along. This next reversal occurred about three seconds later. Does their ships hide with it? Slightly grammatically incorrect. The does, which is unusual in reverse speech. Normally reversals are extremely grammatically correct. Does their ships hide with it?
+And two reversals here. The first one says, "Worst thing are they hiding a fort?" Or worst thing, probably the worst possible case scenario. He's talking forwards that they aren't the best pictures. They can't see it very clearly, and these are obviously questions they are asking themselves. What is there? Is it a fort?
+
+[01:10:22] Don Savage (reversed recording):  
+Worst thing, are they hiding a fort?
+
+[01:10:24] David John Oates:  
+I mean, as clear as day.
+
+[01:10:26] Art Bell:  
+Yeah.
+
+[01:10:26] Don Savage (reversed recording):  
+Worst thing, are they hiding a fort?
+
+[01:10:29] David John Oates:  
+And then the next one says straight along. This next reversal occurred about three seconds later. Does their ships hide with it? Slightly grammatically incorrect. The does, which is unusual in reverse speech. Normally reversals are extremely grammatically correct.
+
+[01:10:45] Don Savage (reversed recording):  
+Does their ships hide with it?
 
 [01:10:46] Art Bell:  
 Oh, that's very clear.
 
 [01:10:48] David John Oates:  
-Yeah, and once more. Does their ships hide with it? Now, interesting. Two questions right next to each other, and it's got you know, it's got that classic questioning tone as well. And I think this is something that he is thinking consciously. You know, are they hiding a fort? I thought, I presume, referring to military installation. And whose ships? What ship?
+Yeah, and once more.
+
+[01:10:49] Don Savage (reversed recording):  
+Does their ships hide with it?
+
+[01:10:51] Art Bell:  
+Does their ships hide with it?
+
+[01:10:53] David John Oates:  
+Now, interesting. Two questions right next to each other, and it's got you know, it's got that classic questioning tone as well. And I think this is something that he is thinking consciously. You know, are they hiding a fort? I thought, I presume, referring to military installation. And whose ships? What ship?
 
 [01:11:12] Art Bell:  
 Well, even the they part of it is shockingly revealing.
@@ -1729,13 +1792,34 @@ Good, that suits me just fine, and you know, and maybe I can actually use that t
 That's coming through loud and clear, my friend.
 
 [01:54:10] David John Oates:  
-Okay, here's a reversal that'll send some chills down people's spines. It's one of those horrible metaphors that I never play, but this one I want to. It's extremely clear. All right. Talking about Groom Lake, Nevada.
+Okay, here's a reversal that'll send some chills down people's spines. It's one of those horrible metaphors that I never play, but this one I want to. It's extremely clear.
+
+[01:54:21] Art Bell:  
+All right.
+
+[01:54:21] David John Oates:  
+Talking about Groom Lake, Nevada.
+
+[01:54:23] Art Bell:  
+Oh yes.
 
 [01:54:23] John Haynes (recording):  
-Oh yes. My taught my daughter asked me the same question. There is a facility in Groom Lake, Nevada. Quite frankly, I have no knowledge or expertise in the matters. I understand there are classified things that go on there, and that's all I have to say about it.
+My daughter asked me the same question. There is a facility in Groom Lake, Nevada. Quite frankly, I have no knowledge or expertise in the matters. I understand there are classified things that go on there, and that's all I have to say about it.
 
 [01:54:39] David John Oates:  
-Yeah. I know. Listen to the reversal. Hear the Lucifer here, the Lucifer yeah. You hear that one?
+Yeah. I know. Listen to the reversal. Hear the Lucifer here.
+
+[01:54:46] John Haynes (reversed recording):  
+Hear the Lucifer here.
+
+[01:54:49] Art Bell:  
+Ooh.
+
+[01:54:49] John Haynes (reversed recording):  
+Hear the Lucifer here.
+
+[01:54:50] David John Oates:  
+You hear that one?
 
 [01:54:51] Art Bell:  
 Oh, too clearly.
@@ -1747,13 +1831,25 @@ Doesn't send chills down your spine.
 Hear the Lucifer here.
 
 [01:54:57] David John Oates:  
-Do it again. The Lucifer
+Do it again.
+
+[01:54:58] John Haynes (reversed recording):  
+Hear the Lucifer here.
+
+[01:55:00] David John Oates:  
+There we go.
 
 [01:55:00] Art Bell:  
-Yeah. There we go. Just give it to us at regular reverse.
+Just give it to us at regular reverse.
 
 [01:55:03] David John Oates:  
-Okay. The Lucifer yeah. And Lucifer is a metaphor in reverse speech.
+Okay.
+
+[01:55:04] John Haynes (reversed recording):  
+Hear the Lucifer here.
+
+[01:55:06] David John Oates:  
+And Lucifer is a metaphor in reverse speech.
 
 [01:55:11] Art Bell:  
 Is it?

@@ -100,10 +100,16 @@ Not at all, but he made it, you know, he made that as if that was a truth, and i
 But you sound like you're upset.
 
 [00:15:29] Caller 2:  
-I am a little bit because he offended some of the audience, and he stated it, you know, an archaeological dishonest, you know,
+I am a little bit because he offended some of the audience, and he stated it, you know, an archaeological dishonest, you know, he was dishonest.
 
 [00:15:35] Art Bell:  
-All right. I sense, sir, you're going to be a perfect person for me to ask a couple of questions. Sure, I understand where you're coming from, but where you're coming from makes me realize you're going to be great for this. There's increasing evidence that everything that we believe to be true about the origins of man may be totally, totally wrong. Even some of what's contained in the Bible about you know when creation occurred and all the rest of it may simply be wrong. And there may have been civilizations millions of years ago. How do you digest that kind of information?
+All right. I sense, sir, you're going to be a perfect person for me to ask a couple of questions.
+
+[00:15:41] Caller 2:  
+Sure.
+
+[00:15:42] Art Bell:  
+I understand where you're coming from, but where you're coming from makes me realize you're going to be great for this. There's increasing evidence that everything that we believe to be true about the origins of man may be totally, totally wrong. Even some of what's contained in the Bible about you know when creation occurred and all the rest of it may simply be wrong. And there may have been civilizations millions of years ago. How do you digest that kind of information?
 
 [00:16:13] Caller 2:  
 Well, first of all, I would examine those evidential claims, and a lot of that's conjecture and theory and speculation. And I deal with facts and archaeological truths and real evidence. You know, so if they can actually provide that evidence, then we'll deal with it at the time.
@@ -175,7 +181,13 @@ Ah, you lied to me. You blew it all sky high. You told me where we came from, an
 Ah, the crack of the thunder and back into the night we go. West of the Rockies, you're on the air. Good morning.
 
 [00:21:05] Caller 3 (J.C.):  
-Yes. First of all, I want to say the disadvised business.
+Yes. First of all, I want to say-
+
+[00:21:07] Art Bell:  
+Oh.
+
+[00:21:07] Caller 3 (J.C.):  
+That this Atlantis, this Atlantis business.
 
 [00:21:09] Art Bell:  
 Yes.
@@ -355,7 +367,13 @@ Well, you ought to know. You've been running around in my bushes all this time. 
 I call your home. Yeah, you've been accusing me of that for years. I don't call your home. I don't know where you are, and I don't care.
 
 [00:25:09] Caller 3 (J.C.):  
-Yes, you do. Actually, you call me up, and you use that silly voice of yours to taunt me. And listen, you're trying to distract me from my message, which is the new revelation and the new commandments, as I've been charged with the Lord's work. And all this time, you insult me. You call me Uncle Fester. Last time, you call me a coward. How dare you? I think we ought to settle this like men with our fists.
+Yes, you do.
+
+[00:25:10] Art Bell:  
+Actually, actually-
+
+[00:25:10] Caller 3 (J.C.):  
+You call me up, and you use that silly voice of yours to taunt me. And listen, you're trying to distract me from my message, which is the new revelation and the new commandments, as I've been charged with the Lord's work. And all this time, you insult me. You call me Uncle Fester. Last time, you call me a coward. How dare you? I think we ought to settle this like men with our fists.
 
 [00:25:28] Art Bell:  
 Really?
@@ -1531,10 +1549,22 @@ I think it's pretty likely we are. Obviously, we have the Death with Dignity Ini
 So, if you had some sort of fatal disease and you had come to that point, would you, since you've already signed up, would you pursue that legally and try to go to court?
 
 [01:38:42] Ralph Merkle:  
-It would depend on the legal circumstances and on the conditions. Obviously, the closer this comes and the more favorable legal conditions, the more likely that one would pursue that. There might be other aspects of it that would argue against it. It's going to be expensive. It's going to require work, and also it requires. Well, when you're terminally ill, sometimes you don't have the stamina to go through that kind of thing. So there are a number of factors. There was a case several years ago, someone who.
+It would depend on the legal circumstances and on the conditions. Obviously, the closer this comes and the more favorable legal conditions, the more likely that one would pursue that. There might be other aspects of it that would argue against it. It's going to be expensive. It's going to require work, and also it requires. Well, when you're terminally ill, sometimes you don't have the stamina-
+
+[01:39:07] Art Bell:  
+That's true.
+
+[01:39:07] Ralph Merkle:  
+To go through that kind of thing. So there are a number of factors. There was a case several years ago, someone who had-
 
 [01:39:12] Art Bell:  
-Doctor, this is fascinating. We're at the bottom of the hour. We'll pick this up right on the other side. All right. Okay. Stay right there. I'm already thinking of him in a sort of a detached way. I'm Art Bell. This is Coast to Coast AM, and you can tell he is absolutely serious. Would you do it, coming back 1,000 years in the future?
+Doctor, this is fascinating. We're at the bottom of the hour. We'll pick this up right on the other side. All right?
+
+[01:39:18] Ralph Merkle:  
+Okay.
+
+[01:39:19] Art Bell:  
+Stay right there. I'm already thinking of him in a sort of a detached way. I'm Art Bell. This is Coast to Coast AM, and you can tell he is absolutely serious. Would you do it, coming back 1,000 years in the future?
 
 [01:39:54] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1981,7 +2011,13 @@ Good, Art, and Doctor. Good evening.
 Good evening.
 
 [02:04:59] Caller 9:  
-Good evening, sir. I a very interesting show. My question is, I just actually a couple of quick ones. First one would be, do we know enough about really inner brain function? I mean, I've always been told all my life that you know humans only use a small percentage of the brain, and if we actually utilized, you know, 70, 80% of our brain function, that we could do incredible things. You know, levitate houses, and you know, I grew up hearing this stuff, and probably heard it on art show. You know, but the question is, I mean, do we truly know enough about inner brain function to make this kind of technology feasible? And you know, I mean, you're talking 70, 80%. You feel the odds that you'll be revived. I'm not a doctor, but I feel that's incredibly optimistic on your part. I mean, you know, what are the odds on this thing?
+Good evening, sir. I a very interesting show. My question is, I just actually a couple of quick ones. First one would be, do we know enough about really inner brain function? I mean, I've always been told all my life that you know humans only use a small percentage of the brain, and if we actually utilized, you know, 70, 80% of our brain function, that we could do incredible things. You know, levitate houses, and you know, I grew up hearing this stuff-
+
+[02:05:31] Art Bell:  
+Mm.
+
+[02:05:32] Caller 9:  
+And probably heard it on Art's show. You know, but the question is, I mean, do we truly know enough about inner brain function to make this kind of technology feasible? And you know, I mean, you're talking 70, 80%. You feel the odds that you'll be revived. I'm not a doctor, but I feel that's incredibly optimistic on your part. I mean, you know, what are the odds on this thing?
 
 [02:05:57] Ralph Merkle:  
 Well, I think that the opinions vary. Obviously, if you go to the established medical community, I think most doctors would say, "Gee, this isn't going to work." I think one of the reasons they'll say that is that most doctors haven't thought about where technology is going to be 100 years from now. And when you sit down and think about what it is that's possible, if you think about the laws of physics and what are feasible within that framework of law, you find there are a lot of things that are possible that we have not done yet. And so the range of possibilities, the range of capabilities we're going to have, is going to be quite remarkable. So we can talk about the details, but basically, there are a lot of people with a lot of different opinions. I think the odds are pretty good. Other thing, other people who are signed up think the odds aren't that good, but it's worth a shot. And then, of course, there are a lot of folks who think that, well, I don't see exactly how it'll work, so they haven't signed up.
@@ -2119,7 +2155,7 @@ I don't think you're going to turn physics on its ear, but certainly you can get
 Well, you can certainly have high efficiency if you're talking about energy conversion devices of a more conventional type. And obviously, if you can build things with very great precision, you can talk about high precision conversion efficiencies.
 
 [02:14:52] Art Bell:  
-There you are. Wildcard line, you're on the air with Dr. Ralph Merkle. Hi.
+Mm-hmm. There you are. Wildcard line, you're on the air with Dr. Ralph Merkle. Hi.
 
 [02:14:57] Caller 12:  
 Yes. Hi, Art. Hi, Art. Welcome back. Hi, Dr. Merkle. Dr. Merkle, I have a question about cryogenics in relation to religion. Because I am a non-believer like yourself, I am an atheist. I'm very much fearful of non-existence, which I feel is logically, rationally, what death is-non-existence. And I would like to continue existing 100 years or 1,000 years from now, if possible. So, my question to you specifically is: Could you give me, the whole audience, the name, address, and phone number of Alcor in detail, so me, as an atheist, once I die-I'm 51 now, by the way-once I die years from now, I can continue existing?
@@ -2362,7 +2398,13 @@ Hello.
 Hello.
 
 [02:32:53] Caller 18:  
-Hi. I have only a concern to. Well, there's a balance for everything, correct, or I may be wrong, but within regards to it falling into the wrong hands, as atomic, nuclear, and anything like any technology, any technological advances through warfare,
+Hi.
+
+[02:32:53] Ralph Merkle:  
+Hi.
+
+[02:32:54] Caller 18:  
+I have only a concern to- Well, there's a balance for everything, correct, or I may be wrong, but within regards to it falling into the wrong hands, as atomic, nuclear, and anything like any technology, any technological advances through warfare,
 
 [02:33:16] Art Bell:  
 Yes,

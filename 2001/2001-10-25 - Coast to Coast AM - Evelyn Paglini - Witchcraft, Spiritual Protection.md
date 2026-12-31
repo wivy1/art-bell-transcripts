@@ -1397,7 +1397,19 @@ Asmodeus, Astaroth, Belial, Benah, Tetragrammaton. I call upon thee to bear witn
 Oh, you know that worked. I actually did feel something that actually worked. Either that or it was suggestive. I can't, no. But yes, I felt it. I felt it.
 
 [01:20:22] Evelyn Paglini:  
-It will build and it longer. It sounded the vibration. You are calling down a cone of power. That was kind of neat. You are calling down forces.
+It will build and it longer-
+
+[01:20:24] Art Bell:  
+Aha!
+
+[01:20:24] Evelyn Paglini:  
+It is sounded, the vibration. You are calling down a cone of power.
+
+[01:20:28] Art Bell:  
+That was kind of neat.
+
+[01:20:29] Evelyn Paglini:  
+You are calling down forces.
 
 [01:20:31] Art Bell:  
 That was kind of neat, Evelyn. I felt that.

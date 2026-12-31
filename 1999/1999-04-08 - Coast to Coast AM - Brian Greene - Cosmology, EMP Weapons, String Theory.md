@@ -818,7 +818,13 @@ Well, I think I have a somewhat more optimistic view of things. I can well under
 If you were to be brutally honest with yourself, would you say the odds are with us or against us?
 
 [01:11:26] Brian Greene:  
-I would say that they're with us, definitely. That's my gut feeling.
+I would say that they're with us, definitely.
+
+[01:11:28] Art Bell:  
+Really?
+
+[01:11:28] Brian Greene:  
+That's my gut feeling.
 
 [01:11:29] Art Bell:  
 You really are an optimist, aren't you?
@@ -983,16 +989,16 @@ Oh yes.
 But I think that there are ways in which one can alert the public to certain kinds of developments as they are going along, and in that way, at least help us avoid the circumstance that you describe, in which the scientists simply are working on the product, and the politicians, the statespeople, are at work at determining exactly what will be done with that product. It's that disjuncture between those who are making it and those who are making the decisions which I think can be dangerous.
 
 [01:25:43] Art Bell:  
-I believe when they actually pushed the button and the first chain reaction occurred on Earth, they- a significant body of your colleagues thought that the entire atmosphere actually might catch on-
+I believe when they actually pushed the button and the first chain reaction occurred on Earth, they- a significant body of your colleagues thought that the entire atmosphere actually might-
 
 [01:25:59] Brian Greene:  
-Fire.
+Catch on fire.
 
 [01:26:00] Art Bell:  
 Catch on fire, virtually be part of the reaction, isn't that right?
 
-[01:26:04] Brian Greene:  
-Absolutely.
+[01:26:03] Brian Greene:  
+Right. Absolutely.
 
 [01:26:04] Art Bell:  
 So, in other words, would have been the end of the world.
@@ -1583,19 +1589,25 @@ That we normally call psychotic.
 That's what you normally call psychotic, but quantum theory says that that's possible. Now I've got to qualify that in saying the number of times you need to walk into the wall before there's a likely chance that this would happen is so enormous that you'd have to walk into the wall every second until the universe would be perhaps a million billion times older than it currently is.
 
 [02:13:02] Art Bell:  
-Well-
+Well, and-
 
 [02:13:03] Brian Greene:  
 Very unlikely.
 
 [02:13:04] Art Bell:  
-Well, it's much more likely you'd be like the squished cartoon character against the wall.
+Yeah.
+
+[02:13:04] Brian Greene:  
+But it's possible.
+
+[02:13:04] Art Bell:  
+Well, it's much more likely you'd be like this squished cartoon character against the wall-
 
 [02:13:08] Brian Greene:  
-That's right.
+That's right. That's far more likely.
 
 [02:13:09] Art Bell:  
-That's far more likely.
+Before you ever went through. Mm-hmm.
 
 [02:13:10] Brian Greene:  
 But the amazing thing is that quantum mechanics says that that outcome, that magical outcome, is possible.
@@ -1735,11 +1747,23 @@ I see. There's another question I had. If you'd bear with me. Art was mentioning
 [02:19:14] Brian Greene:  
 Yeah, I don't have any theories of my own. I have read about some where people who have been thinking about interstellar travel, you know, the possibility of making a spaceship with a new form of propulsion that might be able to get us out to the stars. They've come up with all sorts of wild, imaginative ideas, from using nuclear bombs actually as a propulsion mechanism, to mechanisms which can eat the hydrogen atoms that are in outer space and make use of them as fuel, so that they can replenish themselves.
 
-[02:19:48] Art Bell:  
-Solar sails.
+[02:19:46] Caller 4:  
+Like a solar sail?
 
-[02:19:48] Brian Greene:  
-Solar sails is another. Solar sails is another. So there are all sorts of creative things that scientists have thought of to try and get new propulsion mechanisms to maybe one day allow us to reach the stars. But right now, many of them are just on paper.
+[02:19:47] Brian Greene:  
+Excuse me?
+
+[02:19:48] Art Bell:  
+Solar sails, another possib-
+
+[02:19:49] Brian Greene:  
+Solar sails is another.
+
+[02:19:50] Art Bell:  
+Mm-hmm.
+
+[02:19:51] Brian Greene:  
+So there are all sorts of creative things that scientists have thought of to try and get new propulsion mechanisms to maybe one day allow us to reach the stars. But right now, many of them are just on paper.
 
 [02:20:01] Art Bell:  
 Well, that's where you guys mostly work, isn't it, Doctor? On paper.

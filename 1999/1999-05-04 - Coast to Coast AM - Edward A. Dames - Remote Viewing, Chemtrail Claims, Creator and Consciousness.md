@@ -588,7 +588,7 @@ Oh yes.
 You remember that you asked-
 
 [00:55:01] Art Bell:  
-Thursday night, Friday morning. I did. Yes, Thursday night, Friday morning. I'm going to have Mr. Thomas back on. We're going to talk about it again, because I just, you know, it's something that at first blush, Ed, the average person, and that was me, says, "Oh, what a crock." But the more I'm into this, the more I hear, the more reports I get, the more lab reports that are done, blah blah blah, all the rest of it, the more I'm starting to believe that there is something going on. So now you're telling me you can't comment on it?
+Thursday night, Friday morning. I did. Yes, Thursday night, Friday morning. I'm going to have Mr. Thomas back on. We're going to talk about it again, because I just, you know, it's something that at first blush, Ed, the average person, and that was me, says, "Oh, what a crock." But the more I'm into this, the more I hear, the more reports I get, the more lab reports that are done, blah blah blah, all the rest of it, the more I'm starting to believe that there is something going on. So now you're telling me you can't comment on it? Or one aspect?
 
 [00:55:38] Edward A. Dames:  
 I'm saying there are three aspects of it, and one of those aspects that I- is something that I can't comment too much on. The other two, I can talk about.
@@ -837,10 +837,10 @@ No.
 No? That's right.
 
 [01:16:35] Edward A. Dames:  
-No, it is not. It's a universal mind. In fact, it's a misnomer, Art, for me to say that we all have individual minds because that- what we are finding out in my laboratory, that is not true. There is only one mind, and there are a number of individual-
+No, it is not. It's a universal mind. In fact, it's a misnomer, Art, for me to say that we all have individual minds because that- what we are finding out in my laboratory, that is not true. There is only one mind, and there are a number of individual consciousness-
 
 [01:16:54] Art Bell:  
-But yeah, that sounds synonymous with what I was just saying: a collective, a togetherness, a one giant consciousness.
+So that's- But Ed, that sounds synonymous with what I was just saying: a collective, a togetherness, a one giant consciousness.
 
 [01:17:05] Edward A. Dames:  
 There is a giant mind, and but the idea of collective consciousness is one step below that universal mind. So, for instance, let's get down to some basics.
@@ -1053,7 +1053,7 @@ Well, well, yeah. So that would be, yeah, you're right. Just a situation, then. 
 So I said, your answer is really the right one. You know, yeah, sure. If I were in your shoes, I might imagine the same thing. So, that's what I've noticed that people- It's because you're so controversial. You know, listen. You know, we're in such a blanking mess right now, Ed. Somebody writes, "Art, welcome back." And he says, you know, "When the gods" - plural here - "when the gods want to rid themselves of a civilization, they first drive it crazy." And that would appear to be underway right now. And I could go through the new Ebola outbreak, the war, the mindless, idiotic war we're in, the F5 tornadoes, the- you know, we could- the ozone. I mean, we could just go through a whole laundry list of things, the Columbine massacre, the horrid, horrid thing, kids killing kids, all of it. I put it all together into one thing that I've called the Quickening, as you well know. I wrote a book about it, and we're dead smack in the middle of it right now. Where are we going?
 
 [01:30:43] Edward A. Dames:  
-We're going to hell. We- the darkness is the same thing. It's like I have said before, it's time to start thinking about rebuilding now because it's over. And we've got- when we rebuild, we've got to do it the right way. The American children killing children. That was an unprecedented thing, and it was the impetus before last Christmas that made me stop what I was doing and say, "I need to take a tactical remote viewing look, a study of this to see what is driving that," and that was the threshold that made me turn my attention to this idea of Satan. And actually, PSI TECH has initiated a program to hopefully help counter some of the horror, and I'll talk to you about that momentarily.
+We're going to hell. We- the darkness is descending. It's like I have said before, it's time to start thinking about rebuilding now because it's over. And we've got- when we rebuild, we've got to do it the right way. The American children killing children. That was an unprecedented thing, and it was the impetus before last Christmas that made me stop what I was doing and say, "I need to take a tactical remote viewing look, a study of this to see what is driving that," and that was the threshold that made me turn my attention to this idea of Satan. And actually, PSI TECH has initiated a program to hopefully help counter some of the horror, and I'll talk to you about that momentarily.
 
 [01:31:33] Art Bell:  
 Is that what's going on? In other words, this is- we are experiencing Satan's work, or the- Satan is at the same time an entity and not, right?
@@ -1529,7 +1529,7 @@ You've seen the beginning of it.
 Yeah, the beginning of it. What's- Can you outline the rest of the year?
 
 [02:19:41] Edward A. Dames:  
-No, it's happening too fast for even us, Art. That we can't keep up with it. Although, I think I should reiterate one more time that the so-called Y2K events, those ensembles of things that have been outlined, will primarily be eclipsed by larger things, and people will- the Y2K idea will be a nonperformer.
+No, it's happening too fast for even us, Art. That we can't keep up with it. Although, I think I should reiterate one more time that the so-called Y2K events, those ensembles of things that have been outlined, will primarily be eclipsed by larger things, and people will- the Y2K idea will be a nonperformer, simply because-
 
 [02:20:11] Art Bell:  
 Can you tell, Ed? Can you tell whether the eclipse will be as Y2K occurs or actually prior to it occurring?

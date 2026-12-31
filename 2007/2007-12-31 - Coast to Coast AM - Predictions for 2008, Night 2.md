@@ -1041,7 +1041,13 @@ There's a few that don't make sense, such as like, all of this needs a major ove
 All right, Dave, I've got it.
 
 [00:49:09] Caller 19 (Dave):  
-Into a paradise if we come together, it's great.
+We can turn this into a paradise if we just-
+
+[00:49:11] Art Bell:  
+Got it.
+
+[00:49:11] Caller 19 (Dave):  
+Come together, it's great.
 
 [00:49:12] Art Bell:  
 UFOs, reptilians, 9/11, and probably many other conspiracy theories, all to be proven true in 2008. Well, I must say the story, the government is saying, the telling in Pakistan is appears to be a bunch of bunk, and it looks very much to me as though Benazir Bhutto was shot, and they've got a recent, clear video showing her head going forward, showing what she was wearing coming off. I mean, clearly she was shot, and the government didn't want to tell the story. Why? Because that makes her a martyr, whereas the apparently very small distinction of bumping her head on something interior in the car doesn't. So I've been kind of nauseated watching all of that going on. So you know these conspiracies do occur. First-time caller line, you're on the air. Hi.
@@ -1083,7 +1089,13 @@ Some sort of a virus that cannot be treated by anything.
 Yeah, I'm a little worried that something like that is going to happen, and the reason I'm worried is the amount of population that we have. As you get an overbearing population, Mother Nature, Mother Nature doesn't get angry. Mother Nature gets even, and so to balance the scales, Mother Nature inevitably will come up with something that will thin the herd a bit.
 
 [00:51:36] Caller 20 (Sherry):  
-True. So, kind of on another angle from that, I do not like to take inoculations or anything like flu shots because I'm afraid of that. But maybe I should. So I'm like in the-
+True. So, kind of on another angle from that, I do not like to take inoculations or anything like flu shots because I'm afraid of that.
+
+[00:51:51] Art Bell:  
+Hmm.
+
+[00:51:52] Caller 20 (Sherry):  
+But maybe I should. So I'm like in the-
 
 [00:51:57] Art Bell:  
 Well, did you get all the inoculations when you were young? Did your mom take you and get polio and all that?
@@ -1424,10 +1436,10 @@ Okay. All right. Well, that's prediction number 82.
 Thank you.
 
 [01:05:24] Art Bell:  
-And I appreciate you having made it. Take care, and I hope it comes true. I certainly, in my lifetime, I noticed Arthur C. Clarke. I don't know if any of you have had an opportunity to see it. Sent the world a video message on the occasion of his birthday, and one of the things he said was he would like to see Earth, the people of Earth, be in contact with another civilization, another intelligence in the universe before he dies. And I certainly have the very same wish. I've talked about this a very long time now, and to see that happen would be quite a thing to observe before you pass. East of the Rockies. You're on the air. Hi,
+And I appreciate you having made it. Take care, and I hope it comes true. I certainly, in my lifetime, I noticed Arthur C. Clarke. I don't know if any of you have had an opportunity to see it. Sent the world a video message on the occasion of his birthday, and one of the things he said was he would like to see Earth, the people of Earth, be in contact with another civilization, another intelligence in the universe before he dies. And I certainly have the very same wish. I've talked about this a very long time now, and to see that happen would be quite a thing to observe before you pass. East of the Rockies. You're on the air. Hi.
 
 [01:06:08] Caller 28 (John):  
-Hi, John from the Bronx.
+Hi, Art. John from the Bronx.
 
 [01:06:10] Art Bell:  
 Yes, John.
@@ -1908,7 +1920,13 @@ Okay, not a lot of time, so hit me with your prediction.
 Okay, we are going to have our first woman president this year, and it's going to be Nancy Pelosi.
 
 [01:34:14] Art Bell:  
-Really. Huh. Okay, first woman president, Nancy Pelosi.
+Really?
+
+[01:34:15] Caller 37 (Gary):  
+Mm-hmm.
+
+[01:34:17] Art Bell:  
+Okay, first woman president, Nancy Pelosi.
 
 [01:34:20] Caller 37 (Gary):  
 Yeah, I quit smoking earlier in the year, and I took Chantix.
@@ -2364,7 +2382,13 @@ Hello. All right. See, you messed around too long. We don't have the time. I'll 
 Here I am, the new year now racing toward Alaska, the Hawaiian Islands. That's it, folks. 2008. It's here and it's coming to you quickly. If it's not there yet, so what we're doing is predictions. One more hour of predictions for this year, and we will begin. Interestingly enough, with prediction number 101 in a moment. All right, I tried to squeeze one last prediction in, but the gentleman thought it was not me. Let's see if he's convinced by now. You're back on the air again, sir. If you waited, hello.
 
 [01:56:06] Caller 46 (Rick):  
-It is you, Art. It's Rick in Concord, California. First of all, congratulations on kicking the nicotine. I need to do that.
+It is you, Art. It's Rick in Concord, California.
+
+[01:56:09] Art Bell:  
+Hello.
+
+[01:56:09] Caller 46 (Rick):  
+First of all, congratulations on kicking the nicotine. I need to do that.
 
 [01:56:13] Art Bell:  
 Well, I don't know if I can declare it kicked yet, but you know, at three weeks, I'm feeling really good. I never got past a few hours, much less three weeks. So I'm feeling pretty good. And here I've been on the air for a couple of days and haven't touched one. And
@@ -2702,8 +2726,8 @@ Yes, on the air.
 [02:11:33] Caller 55 (Paulette):  
 Okay, I'm sorry, dear. I didn't realize I was actually going to get through.
 
-[02:11:38] Art Bell:  
-Well, you have to realize it's a good, strong possibility when you're dialing and getting a ring.
+[02:11:37] Art Bell:  
+Uh-huh. Well, you have to realize it's a good, strong possibility when you're dialing and getting a ring.
 
 [02:11:42] Caller 55 (Paulette):  
 I'm sorry.

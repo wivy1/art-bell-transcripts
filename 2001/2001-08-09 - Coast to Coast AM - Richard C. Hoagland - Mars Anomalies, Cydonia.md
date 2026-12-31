@@ -1949,16 +1949,22 @@ They look at the same photographs we are, right?
 That's right. And we've had now geologists. We've had Ron Nicks look at this. We've had a lot of other people look at it. There have been a lot of independent investigators, people like Efrain Palermo and Jill England, who are two people I really want to cite tonight because they did some amazingly good scientific research, which allowed us to create the paper that we published on Enterprise.
 
 [01:29:56] Art Bell:  
-Richard, you can even see in this photograph some of these downhill shadings, which are almost dried up, if you imagine it's water, and at the very bottom, it's darker, as it certainly would be if water, if it was liquid, if pooled under
+Richard, you can even see in this photograph some of these downhill shadings, which are almost dried up, if you imagine it's water, and at the very bottom, it's darker, as it certainly would be if water, if it was liquid-
 
-[01:30:17] Richard C. Hoagland:  
-Gravity, and the bottom has more than the top.
+[01:30:16] Richard C. Hoagland:  
+If it pooled under gravity, and the bottom has more than the top.
 
-[01:30:19] Art Bell:  
-No question about it.
+[01:30:18] Art Bell:  
+No question. No question about it.
 
 [01:30:20] Richard C. Hoagland:  
-Drying slower. Now, notice that there are light ones in between.
+Drying slower.
+
+[01:30:21] Art Bell:  
+Yeah.
+
+[01:30:21] Richard C. Hoagland:  
+Now, notice that there are light ones in between.
 
 [01:30:23] Art Bell:  
 I do, yes.

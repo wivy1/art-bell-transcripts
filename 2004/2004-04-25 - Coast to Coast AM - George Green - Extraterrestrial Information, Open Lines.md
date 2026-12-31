@@ -983,7 +983,19 @@ You haven't published them.
 No, I didn't. Well, I show pictures when I do my lecture of some of the stuff I have taken. But what happened is when I flew back to my, I had a house in Beverly Hills at the time. When I flew back there, I talked to my friends who happened to be the attorneys for the Screen Actors Guild in order to break the contract.
 
 [00:59:21] Art Bell:  
-Did the okay, fine. Did the vehicles that you saw, the saucers? Is that fair? Well, beam ships. Beam ships. Yes, they're saucers. The ones you saw at Billy's were they the same as the one you saw at Edwards?
+Did the okay, fine. Did the vehicles that you saw, the saucers? Is that a fair statement?
+
+[00:59:29] George Green:  
+Well, beam ships. Yeah, beam ships, correct.
+
+[00:59:30] Art Bell:  
+Beam ships. Yes.
+
+[00:59:31] George Green:  
+Mm-hmm.
+
+[00:59:31] Art Bell:  
+They're saucers. The ones you saw at Billy's were they the same as the one you saw at Edwards?
 
 [00:59:38] George Green:  
 They were similar.
@@ -1007,9 +1019,15 @@ I do.
 In broad daylight, and this thing was about 100 yards off. You know, 100 yards away from us, and we were actually playing with it. I says now, my wife and I were looking out, and I kept pointing. I said, "Now look at that."
 
 [01:00:16] Art Bell:  
-George. Wouldn't you think that would create a commotion? I Southern California highways are-
+George. Wouldn't you think that would create a commotion? I-
 
-[01:00:20] George Green:  
+[01:00:19] George Green:  
+Didn't seem to do anything, Art.
+
+[01:00:19] Art Bell:  
+Southern California highways are-
+
+[01:00:21] George Green:  
 Didn't seem to do anything at all. In fact, my little Mercedes, I ran it up to 100 miles an hour on the freeway, which is nothing, and then I'd stop the car, and the disc would stop. And you would think all the traffic was around here would look at us like we were nuts, but nobody seemed to pay any attention to it.
 
 [01:00:37] Art Bell:  

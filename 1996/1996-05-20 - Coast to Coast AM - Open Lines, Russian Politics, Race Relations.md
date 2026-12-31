@@ -547,10 +547,22 @@ Well, look,
 That may be one thing you can, you know, one possibility.
 
 [00:49:22] Art Bell:  
-Anything is possible, sir. Or there might be something else inside, but it would have to be a horrible alloy indeed. cut one of them open, and they said it appeared to be aluminum throughout. If that is, if that's true, and if the center, which I have authorized to be tested one destructive test, tests out to be 100% aluminum as well, then they've got themselves a most serious mystery. Right,
+Anything is possible, sir. Or there might be something else inside, but it would have to be a horrible alloy indeed. They cut one of them open, and they said it appeared to be aluminum throughout. If that is-
+
+[00:49:34] Caller 10:  
+Right.
+
+[00:49:35] Art Bell:  
+If that's true, and if the center, which I have authorized to be tested one destructive test,
+
+[00:49:40] Caller 10:  
+Uh-huh.
+
+[00:49:41] Art Bell:  
+Tests out to be 100% aluminum as well, then they've got themselves a most serious mystery. Because-
 
 [00:49:48] Caller 10:  
-That's why I come up with this theory. Perhaps maybe that could explain it. If maybe a physicist is listening out there, they could better explain that. Another theory, possibly, is that I also know that if you Either take away or attach protons or neutrons or electrons to an element, their atomic structure stays pretty much the same, but there's A Different volume and weight and mass.
+Right, that's why I come up with this theory. Perhaps maybe that could explain it. If maybe a physicist is listening out there, they could better explain that. Another theory, possibly, is that I also know that if you Either take away or attach protons or neutrons or electrons to an element, their atomic structure stays pretty much the same, but there's A Different volume and weight and mass.
 
 [00:50:12] Art Bell:  
 Right,
@@ -1219,10 +1231,10 @@ Yeah.
 If you were a journalist
 
 [01:16:17] Caller 20 (Patrick):  
-And
+Uh-huh.
 
 [01:16:17] Art Bell:  
-You got onto that story,
+And you got onto that story,
 
 [01:16:20] Caller 20 (Patrick):  
 Yeah,
@@ -1240,7 +1252,7 @@ Yes, I am.
 You know, I don't, of course, claim to know for sure one way or the other. But
 
 [01:16:52] Art Bell:  
-Well, before
+Well, before you-
 
 [01:16:53] Caller 20 (Patrick):  
 I, on the other hand, am not.

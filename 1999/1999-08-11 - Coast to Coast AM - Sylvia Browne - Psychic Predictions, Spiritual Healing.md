@@ -932,7 +932,7 @@ Hello.
 Hello.
 
 [01:20:58] Caller 3:  
-Oh, hello. I wonder if Sylvia could comment on the JFK assassination, Martin Luther King, the Ray recently-
+Oh, hello. I wonder if Sylvia could comment on the JFK assassination, Martin Luther King, 'cause Ja- the Ray recently-
 
 [01:21:07] Art Bell:  
 In other words, you want to look back.
@@ -1361,7 +1361,13 @@ A person can be programmed so much, though, that you know that. Let's face it; i
 Sylvia, I always ask guests as we approach this final hour of the program whether they feel like going to bed or whether they have one more hour, and I always leave it in your hands to make that decision.
 
 [01:43:51] Sylvia Browne:  
-No, that's fine. Look, we've come this far. Let's just go.
+No, that's fine.
+
+[01:43:52] Art Bell:  
+You ha- you-
+
+[01:43:52] Sylvia Browne:  
+Look, we've come this far. Let's just go.
 
 [01:43:54] Art Bell:  
 Let's go, huh? All right, let's fit one in then. West of the Rockies, you're on the air with Sylvia Browne. Hi. Hello.
@@ -1493,7 +1499,13 @@ That was during the reign of Constantine.
 That's terrible. I hate that. Anyway, I wanted to know. You talk about the Earth tilting on its axis, and in the book, there's a key in the book 317 that mentions medical astronomy and the axiatonal lines, which are the magnetic grids around the Earth, and I wondered if we all need an alignment to align ourselves with the changing of the tilting of the Earth on its axis.
 
 [01:49:39] Sylvia Browne:  
-Well, I think the alignment really has to do, yeah, like we were talking about. I think it's great to eat right and exercise and everything, but I think we really have to have mind, body, and spirit. So I think that if we really do spiritually align, because after all, we are spirits just inhabiting a vehicle. If we really align ourselves, and it's not that difficult. I think it's very much like, you know, if you read all the theological works, which I've read so many of them, you really get down to very basics, and that's really love God, do good, and then shut up and go home. It really doesn't get that complicated. Keep it simple, stupid. You know, so realign yourself means people say it sounds so easy. No, it isn't always easy to be in a state of loving, hope and positivism. But it takes a lot of work to be there. But I think that's the first step to spirituality, and I think that's the realignment.
+Well, I think the alignment really has to do, yeah, like we were talking about. I think it's great to eat right and exercise and everything, but I think we really have to have mind, body, and spirit. So I think that if we really do spiritually align, because after all, we are spirits just inhabiting a vehicle.
+
+[01:49:58] Caller 9:  
+Correct.
+
+[01:49:58] Sylvia Browne:  
+If we really align ourselves, and it's not that difficult. I think it's very much like, you know, if you read all the theological works, which I've read so many of them, you really get down to very basics, and that's really love God, do good, and then shut up and go home. It really doesn't get that complicated. Keep it simple, stupid. You know, so realign yourself means people say it sounds so easy. No, it isn't always easy to be in a state of loving, hope and positivism. But it takes a lot of work to be there. But I think that's the first step to spirituality, and I think that's the realignment.
 
 [01:50:35] Caller 9:  
 So it's not something physically that you have to go to somebody for to have done?

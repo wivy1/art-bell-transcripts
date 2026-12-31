@@ -1504,10 +1504,7 @@ And I don't know. I'm a fairly new listener. I've only been listening for about 
 Glad you enjoyed it.
 
 [01:44:54] Caller 7 (Tom):  
-It's wonderful.
-
-[01:44:55] Caller 7 (Tom):  
-My question is, I've been listening to you. To- or as Charles, I think, Art, expanded your reality concepts and all of our reality concepts, is that I just wondered: Had he ever thought maybe this is a natural evolvement? That this is- that this has happened before? That would be-
+It's wonderful. My question is, I've been listening to you. To- or as Charles, I think, Art, expanded your reality concepts and all of our reality concepts, is that I just wondered: Had he ever thought maybe this is a natural evolvement? That this is- that this has happened before? That would be-
 
 [01:45:11] Charles Ostman:  
 Yes.
@@ -2986,16 +2983,22 @@ Well, thank you. I'll accept that. Thank you. And I guess no question. Wildcard 
 Well, hi. Good morning, Art.
 
 [02:55:51] Art Bell:  
-Morning,
+Morning.
 
 [02:55:51] Caller 23 (Bob):  
-Bob in Las Vegas.
+This is Bob in Las Vegas.
 
 [02:55:52] Art Bell:  
 Hello, Bob.
 
 [02:55:54] Caller 23 (Bob):  
-Charles, I've been interested in nanotechnology for four or five years now. And the one question that I don't think you've answered yet tonight, and I'm really curious about, is how do you go about manipulating the molecules and the atoms, you know, at that level that you can't see them? What kind of process do you use to put this together?
+Charles, I've been interested in nanotechnology for four or five years now.
+
+[02:55:57] Charles Ostman:  
+Sure.
+
+[02:55:57] Caller 23 (Bob):  
+And the one question that I don't think you've answered yet tonight, and I'm really curious about, is how do you go about manipulating the molecules and the atoms, you know, at that level that you can't see them? What kind of process do you use to put this together?
 
 [02:56:11] Charles Ostman:  
 Okay, now this is a very good question, and I have an answer for you.
@@ -3139,13 +3142,22 @@ We're both tired. We're all tired.
 Yeah.
 
 [03:05:27] Charles Ostman:  
-And again, this is sort of like the obvious question of questions because again, we're not talking about a single thing or a single, you know, like one company made this gadget suddenly changed the world. It's not like that at all. It's the extreme opposite. It's an incredibly diverse plethora of different technologies which converge. Hence, that's why I'm writing the book Agent Convergence, because that's the process I'm trying to describe. And the rate of convergence is an acceleration factor, just like as as harks harks upon the time factor. I hark upon the conversions factor, and the two interdigitate, interact. By the way, the way, but the point is that it's the synergy grid that allows a bunch of different laboratories using 12 different types of technology to like invent a technology matrix that could not have existed even say five years ago. There is no single authority or body. Now, what may come out of this potentially is certain classes of technologies which have unusually far-reaching implications may end up being you know sort of taken over by some you know entity that says we want to now control such. But the way that this is evolving, as I see it, to be the internet is kind of like a model in it's like a training session if you will, or being trained because of the fact they're being charged with internet security essence of the human species, and it is such a decentralized, interconnected series of functionalities that the nano domain is kind of like that as well. In other words, you're not going to see, as in the case of oil, these giant, you know, huge multi-billion-dollar facilities that have to drain oil out of the ground and refine it. No, it's the exact opposite. I could have a nano foundry sitting here in my living room, the size of a shoebox or less.
+And again, this is sort of like the obvious question of questions because again, we're not talking about a single thing or a single, you know, like one company made this gadget suddenly changed the world. It's not like that at all. It's the extreme opposite. It's an incredibly diverse plethora of different technologies which converge. Hence, that's why I'm writing the book Agent Convergence, because that's the process I'm trying to describe. And the rate of convergence is an acceleration factor, just like as as harks harks upon the time factor. I hark upon the conversions factor, and the two interdigitate, interact. By the way, the way, but the point is that it's the synergy grid that allows a bunch of different laboratories using 12 different types of technology to like invent a technology matrix that could not have existed even say five years ago. There is no single authority or body. Now, what may come out of this potentially is certain classes of technologies which have unusually far-reaching implications may end up being you know sort of taken over by some you know entity that says we want to now control such. But the way that this is evolving, as I see it, to be the internet is kind of like a model in it's like a training session, if you will. We're being trained because of the fact we're being drawn into this internet symbiosis with the human species, and it is such a decentralized, interconnected series of functionalities that the nano domain is kind of like that as well. In other words, you're not going to see, as in the case of oil, these giant, you know, huge multi-billion-dollar facilities that have to drain oil out of the ground and refine it. No, it's the exact opposite. I could have a nano foundry sitting here in my living room, the size of a shoebox or less.
 
 [03:07:10] Caller 24:  
 Right.
 
 [03:07:10] Charles Ostman:  
-And there could be endless numbers of them in all different types. Well, well, that's the essence of how I see this being played out.
+And there could be endless numbers of them in all different types.
+
+[03:07:13] Art Bell:  
+Wow.
+
+[03:07:13] Caller 24:  
+Well, just-
+
+[03:07:13] Charles Ostman:  
+Well, that's the essence of how I see this being played out.
 
 [03:07:16] Caller 24:  
 I understand, and that makes sense. And I'll tell you, I and a lot of people that I know stand. I can speak for a lot of people listening right now. We stand very firmly with Art Bell as individuals, but also in step with Art Bell, and if you can prove to us the same thing that you will, you know, respect the rights or respect, you know, humanity and not be above it or below it, we'll stand by you too. Because it's an incredible science, and Art, you're going in the greatest directions.
@@ -3160,19 +3172,28 @@ I'm so glad that the way things are going, and I'm not going to ask you how you'
 All right. Well, thank you, thank you very much for that. East of the Rockies, you're on the air with Charles Ostman. Hi.
 
 [03:07:59] Caller 25 (Tracy):  
-Hello. Hello. This is Tracy from Kansas City.
+Hello.
+
+[03:08:00] Art Bell:  
+Hello.
+
+[03:08:00] Caller 25 (Tracy):  
+This is Tracy from Kansas City.
 
 [03:08:02] Art Bell:  
 Tracy, you're a little hard to hear.
 
-[03:08:04] Caller 25 (Tracy):  
-I'm just going to say it's a little hard to hear this. Is this any better?
+[03:08:03] Charles Ostman:  
+Yeah, just gonna say it's a little hard to hear this.
+
+[03:08:05] Caller 25 (Tracy):  
+Is this any better?
 
 [03:08:06] Charles Ostman:  
-That's better.
+That's better. Yeah, sure.
 
 [03:08:07] Caller 25 (Tracy):  
-Actually, okay. I just have some questions about what kind of safeguards would there be avoid people from using the darker purposes.
+Okay. I just have some questions about what kind of safeguards would there be to avoid people from using the darker purposes.
 
 [03:08:20] Art Bell:  
 All right, that that's like asking. Well, maybe it isn't.

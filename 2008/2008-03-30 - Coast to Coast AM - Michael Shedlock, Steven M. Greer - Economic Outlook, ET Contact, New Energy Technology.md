@@ -110,7 +110,13 @@ No, I don't think it's fair to blame this on NAFTA. One cannot stop globalizatio
 Thank you.
 
 [00:15:34] Michael Shedlock:  
-It has to be that way. What's out of line is I was just reading Vallejo. Am I pronouncing the name right? Vallejo, California. They've got an enormous percentage of the population there working for the local city government, and these people are making. You've got firemen making $200,000, and the top nurse making you know $375,000. That might have been San Diego and not Vallejo for the last one. We've got all of these pension benefits that are promised to city workers. So anyone working for the government gets a sweetheart deal, and of course, all the money that we're blowing in Iraq, and you know all the government nonsensical spending we're doing. That's weakening the dollar, and the average Joe goes to fill up their car at the gas station, and goes to the store to buy things, buy groceries, buy food, try and feed the house. The average guy is worse off now than any time in the last 10, 15 years.
+It has to be that way. What's out of line is I was just reading Vallejo. Am I pronouncing the name right? Vallejo, California.
+
+[00:15:44] Art Bell:  
+Mm-hmm.
+
+[00:15:45] Michael Shedlock:  
+They've got an enormous percentage of the population there working for the local city government, and these people are making. You've got firemen making $200,000, and the top nurse making you know $375,000. That might have been San Diego and not Vallejo for the last one. We've got all of these pension benefits that are promised to city workers. So anyone working for the government gets a sweetheart deal, and of course, all the money that we're blowing in Iraq, and you know all the government nonsensical spending we're doing. That's weakening the dollar, and the average Joe goes to fill up their car at the gas station, and goes to the store to buy things, buy groceries, buy food, try and feed the house. The average guy is worse off now than any time in the last 10, 15 years.
 
 [00:16:49] Art Bell:  
 Boy, I've got to agree with that. And again, where is that going? I mean, we see oil prices now above $100 a barrel, just about every day, I think, and probably headed higher. Are they going to? Do you view? Is it your view they will at some point stabilize or even drop, or are they going to keep going up?

@@ -128,7 +128,13 @@ Right.
 But as for the question, where was the woman during that time that she had no heartbeat and was apparently dead for what we would consider to be practical purposes? Now, that's a good question. I would say that she was still there. She was in a non-functional state, but she was still there. Certainly, when she awakened, she had her memories and her personality, and she was the same person. Now, if you're asking a spiritual question, there, what happened to her soul during that time? I don't know. I don't think anyone can tell you.
 
 [00:19:25] Art Bell:  
-Well, I wonder what that. Of course, it leads into what you're doing, obviously, and questions about the soul and spirituality and all the rest of it. It begins to suggest that if you could preserve the brain, at the very least the brain, or certainly the entire body. I guess it would depend on individual cases, and we'll get into how you decide what is or is not to be preserved. But then you could reanimate it, so to speak, if you have properly preserved it. I think that what you folks are doing would bring a person back. And God, I'm not sure what that says about the spiritual side of things-does somebody go somewhere and then get yanked back, or is it true that there really is nothing beyond? What? Let me try this question. We're in such a sensitive piece of territory here. Right. Could you describe to me the spiritual beliefs of most of the people that you have dealt with?
+Well, I wonder what that. Of course, it leads into what you're doing, obviously, and questions about the soul and spirituality and all the rest of it. It begins to suggest that if you could preserve the brain, at the very least the brain, or certainly the entire body. I guess it would depend on individual cases, and we'll get into how you decide what is or is not to be preserved. But then you could reanimate it, so to speak, if you have properly preserved it. I think that what you folks are doing would bring a person back. And God, I'm not sure what that says about the spiritual side of things-does somebody go somewhere and then get yanked back, or is it true that there really is nothing beyond? What? Let me try this question. We're in such a sensitive piece of territory here.
+
+[00:20:32] Brian Shock:  
+Right.
+
+[00:20:33] Art Bell:  
+Um, could you describe to me the spiritual beliefs of most of the people that you have dealt with?
 
 [00:20:42] Brian Shock:  
 Well, most of the members of Alcor tend not to have strong spiritual beliefs. That's by no means the rule. We do have a number of members who are, as far as I can tell, very devout Christians, very devout Jews, maybe even a few Buddhist in there somewhere, I believe, but for the most part, our people tend to be fairly agnostic. They don't know, and because they don't know, they want to deal with what they can know, what they can observe, the physical world, the physical body, that sort of thing, and physical solutions to the problem of life.
@@ -611,7 +617,19 @@ That is a very sensitive question. I'm not exactly sure what country you'd go to
 That's correct.
 
 [01:10:08] Brian Shock:  
-But I don't know if they would allow this necessarily. Further, I don't know if they would allow us to bring your body back into the country. As you can imagine, transporting people who are considered dead across international internationalized, yes, it can be very difficult.
+But I don't know if they would allow this necessarily. Further, I don't know if they would allow us to bring your body back into the country.
+
+[01:10:18] Art Bell:  
+Mm.
+
+[01:10:18] Brian Shock:  
+As you can imagine, transporting people who are considered dead across-
+
+[01:10:24] Art Bell:  
+International.
+
+[01:10:25] Brian Shock:  
+Lines. International lines, yes, it can be very difficult.
 
 [01:10:28] Art Bell:  
 Have any of your members considered that?
@@ -737,7 +755,13 @@ Right. Well, okay. Here's what the research has done so far. It is possible to t
 Right.
 
 [01:16:58] Brian Shock:  
-However, the freezing point presents a barrier, sort of like the sound barrier used to be, but much more difficult. It really has presented a problem for us. Once something is actually frozen, we just can't bring it back. That's what we're dealing with right now. What we know is that tissue samples can be frozen and revived. Right. Individual cells can be frozen and revived. In fact, it's done with embryos of 16 cells or less all the time, and certainly it's done with sperm samples quite a bit as well. As a matter of fact, that's one of the technologies that that really inspired cryobiological research. I mean, we've been freezing or people have been freezing sperm samples since World War II, practically.
+However, the freezing point presents a barrier, sort of like the sound barrier used to be, but much more difficult. It really has presented a problem for us. Once something is actually frozen, we just can't bring it back. That's what we're dealing with right now. What we know is that tissue samples can be frozen and revived.
+
+[01:17:26] Art Bell:  
+Right.
+
+[01:17:27] Brian Shock:  
+Individual cells can be frozen and revived. In fact, it's done with embryos of 16 cells or less all the time, and certainly it's done with sperm samples quite a bit as well. As a matter of fact, that's one of the technologies that that really inspired cryobiological research. I mean, we've been freezing or people have been freezing sperm samples since World War II, practically.
 
 [01:17:48] Art Bell:  
 That's right, and they've got many frozen, and they've got a lot of court battles going on about them.
@@ -788,7 +812,13 @@ It sure would. Wildcard line, you are on the air with Brian Shock. Hi.
 Hi.
 
 [01:20:29] Art Bell:  
-I can barely hear you, ma'am. Okay. You're going to have to speak up for us. Where are you?
+I can barely hear you, ma'am.
+
+[01:20:31] Caller 2:  
+Okay.
+
+[01:20:31] Art Bell:  
+You're going to have to speak up for us. Where are you?
 
 [01:20:32] Caller 2:  
 I'm in San Diego.
@@ -954,7 +984,31 @@ My name is Nova from Oklahoma.
 Nova from Oklahoma. Okay.
 
 [01:34:04] Caller 4 (Nova):  
-And a little while ago, you asked Brian if any regeneration had been taking place. Yes. And he related sperm, eggs, pieces of tissue, etc., etc., cetera. But the thing is, all of those are taking their life when they're frozen. The sperm is alive; they wouldn't freeze if we're dead or expired. There's a time frame there. The eggs, the tissue, et cetera, they're all alive when they're frozen. The cryogenics is it comes upon death, doesn't it?
+Yeah. And a little while ago, you asked Brian if any regeneration had been taking place.
+
+[01:34:11] Art Bell:  
+Yes.
+
+[01:34:11] Caller 4 (Nova):  
+And he related sperm, eggs, pieces of tissue, etc., etc.
+
+[01:34:14] Art Bell:  
+Right, right.
+
+[01:34:14] Caller 4 (Nova):  
+But the thing is, all of those are taking their life when they're frozen. The sperm is alive; they wouldn't freeze if we're dead or expired. There's a time frame there. The eggs, the tissue, et cetera, they're all alive when they're frozen.
+
+[01:34:30] Brian Shock:  
+Yes.
+
+[01:34:30] Caller 4 (Nova):  
+But the cryogenics, is it-
+
+[01:34:31] Art Bell:  
+That's correct. Yes.
+
+[01:34:32] Caller 4 (Nova):  
+Comes upon death, doesn't it?
 
 [01:34:33] Art Bell:  
 That's correct. But legally, they're bound that way.
@@ -1281,7 +1335,7 @@ But you can reopen them and do something later.
 If they're in liquid nitrogen, ma'am, if you're immersed in liquid nitrogen, you're going to stay cold whether it's open or not.
 
 [01:57:19] Caller 7:  
-Okay. Well, I just know that he said they wanted to do an autopsy on this woman's head, and they didn't want to. Well, I guess they'd have to in freezer, wouldn't they? Well, another thing I wanted to ask is how many employees are there at Alcor?
+Okay. Well, I just know that he said they wanted to do an autopsy on this woman's head, and they didn't want to. Well, I guess they'd have to unfreeze her, wouldn't they? Well, another thing I wanted to ask is how many employees are there at Alcor?
 
 [01:57:32] Art Bell:  
 That's a good question.
@@ -1844,7 +1898,13 @@ Ah, very good question. Who knows how much it will cost to bring somebody back, 
 We've thought about that quite a bit. Obviously, we can't tell you exactly how much it's going to cost. And people, some people speculate, well, it'll be very inexpensive. Other people say it could be incredibly expensive, and we just don't know. But if the money exists to bring people out, if there are funds remaining to do this, then we will do it. If there aren't, then we will wait until we can secure such funds or something can be done,
 
 [02:25:45] Art Bell:  
-or until it becomes financially feasible. Right, right. So, in other words, you could be held for an extra thousand years or something if you do.
+or until it becomes financially feasible.
+
+[02:25:49] Brian Shock:  
+Right. Right.
+
+[02:25:50] Art Bell:  
+So, in other words, you could be held for an extra thousand years or something if you do.
 
 [02:25:55] Brian Shock:  
 I hope not.
@@ -2180,7 +2240,25 @@ None. What guar… What guarantees do you have that if you die of that brain tum
 But what I'm saying is, and that that would fate as fate would have it. Then if I end up with a brain tumor, then then I don't know. To me, it's just it's kind of freakish, Frankensteinish. It's to me, it's it's fooling around with nature. I mean, to me, all things that are composed must decompose. And if these people are brought back, then they're probably just going to be a shell anyway, because once you die, whatever you have, spiritually and all,
 
 [02:43:39] Art Bell:  
-Dear lady, dear lady, again, I reference that sixty minutes piece. The lady who died for 45 minutes had all her blood taken out. Right. She came back. She's still the same person she was. Right. She's not Ms. Frankenstein.
+Dear lady, dear lady, again, I reference that sixty minutes piece. The lady who died for 45 minutes-
+
+[02:43:46] Caller 20 (Chris):  
+Yeah.
+
+[02:43:47] Art Bell:  
+Had all her blood taken out.
+
+[02:43:49] Caller 20 (Chris):  
+Right.
+
+[02:43:49] Art Bell:  
+She came back. She's still the same person she was.
+
+[02:43:52] Caller 20 (Chris):  
+Right.
+
+[02:43:52] Art Bell:  
+She's not Ms. Frankenstein.
 
 [02:43:54] Caller 20 (Chris):  
 But that was some kind of intervention, spirit divine. That science didn't bring her back.
@@ -2822,7 +2900,19 @@ Say someone's in there for 20, 30, 40, 50 years, whatever the timeline may be. A
 Right.
 
 [03:19:36] Caller 30 (Sherry):  
-Has anyone either at your facility or in the field in general considered the idea that first of all, the future shock is going to scare these people? I mean, no matter how prepared you think you are, and you put your books and all your things in storage, everything that was important to you, so you have something of that period, you're not just thrown out naked into the new world. Is there any talk or any plans for, like, counseling for these people to help them re? Oh yes, catch up and get used to things and not get so freaked out. And because that could, I mean,
+Has anyone either at your facility or in the field in general considered the idea that first of all, the future shock is going to scare these people? I mean, no matter how prepared you think you are, and you put your books and all your things in storage, everything that was important to you, so you have something of that period, you're not just thrown out naked into the new world.
+
+[03:20:01] Art Bell:  
+Ah.
+
+[03:20:01] Caller 30 (Sherry):  
+Is there any talk or any plans for, like, counseling for these people to help them re-
+
+[03:20:08] Art Bell:  
+Oh yes. Re-
+
+[03:20:09] Caller 30 (Sherry):  
+Catch up and get used to things and not get so freaked out. And because that could, I mean,
 
 [03:20:14] Brian Shock:  
 Sure, I mean, we could blow their minds. I mean, we did discuss this a little bit. I guess I could also expand upon what I said before by suggesting that the first people to come out of suspension are probably going to be helping the later people to come out of suspension because it seems likely that everyone won't come out at the same time. The sort of scenario we're looking at now, presumably, is the last in will be the first out, simply because our ability to freeze people is improving as time goes on, so people who went in at the beginning may take 100 years to come out, but people who come in 50 years in the future may only be in for a couple years, and so there'll be a progression of people who have been in suspension, and they may choose to help the people that come after them to adapt, and so it's sort of a little ready-made hierarchy of therapists, I guess.

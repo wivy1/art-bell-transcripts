@@ -71,13 +71,19 @@ I have two that are pure, and I have one that's a hybrid, that's a part bred.
 Well, let me begin by asking a full-blown wolf, Teresa, is that an animal that is ever in any sense domestic?
 
 [00:06:08] Teresa Martino:  
-No, and they're not. They're not good pets.
+No. Mm-mm.
 
-[00:06:10] Art Bell:  
-No,
+[00:06:09] Art Bell:  
+Yeah.
+
+[00:06:09] Teresa Martino:  
+And they're not. They're not good pets.
+
+[00:06:11] Art Bell:  
+No.
 
 [00:06:11] Teresa Martino:  
-There. That's the sad part about doing the rescue work. Is people get them as pets and think they'll be able to make good pets, and they just don't. They don't belong in captivity. They belong wild. But the animals that are in captivity now, I just I can't stand to see them put down. So that's why I try and you know keep them and have a place for them.
+They're-that's the sad part about doing the rescue work. Is people get them as pets and think they'll be able to make good pets, and they just don't. They don't belong in captivity. They belong wild. But the animals that are in captivity now, I just I can't stand to see them put down. So that's why I try and you know keep them and have a place for them.
 
 [00:06:31] Art Bell:  
 Teresa, what happens if you get a wolf from the moment it's born and treat it instead as a dog? Can it then be domestic, or is a wild wolf a wild wolf from day one, no matter what you do?
@@ -599,7 +605,13 @@ Idea of the quickening.
 Yes.
 
 [00:34:18] Teresa Martino:  
-People are living so quickly that they don't have time to think about what they're doing. They don't have time to think. Well, how does this affect the environment? How I'm living, and that makes it really hard to stop. And then the other thing that has been interesting going on book tour down in California was people that I had talked to down there. People were very nice to us down there. I actually was born in Northern California, but there, as we get farther and farther removed from the wilderness, people aren't going to know what they're losing, and that's scary. There was a woman at one book reading that said that she had met a man that was afraid to walk barefoot on the grass. Now that's really losing your connection, and that's like getting-that's really scary.
+People are living so quickly that they don't have time to think about what they're doing. They don't have time to think. Well, how does this affect the environment? How I'm living, and that makes it really hard to stop. And then the other thing that has been interesting going on book tour down in California was people that I had talked to down there. People were very nice to us down there. I actually was born in Northern California, but there, as we get farther and farther removed from the wilderness, people aren't going to know what they're losing, and that's scary. There was a woman at one book reading that said that she had met a man that was afraid to walk barefoot on the grass. Now that's really losing your connection.
+
+[00:35:02] Art Bell:  
+Yeah, it is.
+
+[00:35:03] Teresa Martino:  
+And that's like getting-that's really scary.
 
 [00:35:06] Art Bell:  
 I've kind of gone the other way in my adventure with this cat, Teresa. In other words, I'm trying to tame a wild animal.
@@ -1364,7 +1376,13 @@ In Houston, Texas.
 Houston. All right. Good. Go ahead.
 
 [01:16:04] Caller 8 (Robert):  
-The thing is, is that we had this is back in 1968 to about 1975. We had this one highway we called the Highway Six, and when you were driving down there towards I-10 West, and you got off the freeway, and you went down this one one road. It was like a dark road back in 1968, and we were driving and we came across this one corner that my father was telling me that was called the Wolf Corner. Well, we stopped. We he parked his car and he would show us exactly what was out there, and there was everything from about 30 to 35 dead shot wolves hanging upside down on the side of this one fence. Done. And it was dramatic. I mean, I just about fainted. I couldn't believe that there was so many wolves it was like out there in the wilderness, you know, on the side of the city of Houston.
+The thing is, is that we had this is back in 1968 to about 1975. We had this one highway we called the Highway Six, and when you were driving down there towards I-10 West, and you got off the freeway, and you went down this one one road. It was like a dark road back in 1968, and we were driving and we came across this one corner that my father was telling me that was called the Wolf Corner. Well, we stopped. We he parked his car and he would show us exactly what was out there, and there was everything from about 30 to 35 dead shot wolves hanging upside down-
+
+[01:16:59] Teresa Martino:  
+My gosh!
+
+[01:16:59] Caller 8 (Robert):  
+On the side of this one fence. Done. And it was dramatic. I mean, I just about fainted. I couldn't believe that there was so many wolves it was like out there in the wilderness, you know, on the side of the city of Houston.
 
 [01:17:23] Art Bell:  
 Well, maybe.
@@ -2033,7 +2051,7 @@ Yes. Well, I've been on this for about 18 years. I originally went to Egypt in 1
 And they gave you testimony, and we don't want to get anybody killed.
 
 [02:07:18] Larry Hunter:  
-Exactly. Well, I wouldn't use the term "killed" in this sense because Egypt is really, really a very safe country. I've been going in and out of there for 18 years, and I feel that it really is the safest place on earth. Earth, so I don't want to get any of your listeners, and even you at the outset. Whenever you're, I don't know if I can go there. There's nothing that would keep you from going there, and not to be afraid because Egypt does have a real nice system of police networks that that the tourist is the most protected source for that country, if you know what I mean.
+Exactly. Well, I wouldn't use the term "killed" in this sense because Egypt is really, really, Art, a very safe country. I've been going in and out of there for 18 years, and I feel that it really is the safest place on earth. So I don't want to get any of your listeners, and even you at the outset. Whenever you're, I don't know if I can go there. There's nothing that would keep you from going there, and not to be afraid because Egypt does have a real nice system of police networks that that the tourist is the most protected source for that country, if you know what I mean.
 
 [02:07:53] Art Bell:  
 I know what you mean. However, the gravity of what we're about to tell people of what's going on, is going to-
@@ -2573,10 +2591,10 @@ At any rate, Zahi is going to be confronted by this general this morning. And th
 Well, the names are. I'm a little tired here right now.
 
 [02:38:20] Art Bell:  
-They're probably plus about eight or nine hours, so that could actually be occurring nearly as we speak, or have already
+They're probably plus about eight or nine hours, so that could actually be occurring nearly as we speak.
 
-[02:38:27] Larry Hunter:  
-Occurred because when I left there, it was at about 10 o'clock that I talked to the general. Went directly to the airport and got on a plane for 10 hours to New York and then New York to L.A. And then in that time frame, they would have woken up and gone and done their investigation into what we were reporting to them. But on the afternoon of the 25th, we sent three people up there again, and the rocks had been removed, but not before, like I say, we had evidences of those rocks out of those bags and in our hands, and we had them photographed copies up to the police and to the press, and then discovering that they had indeed been removed on the 25th.
+[02:38:25] Larry Hunter:  
+Or have already occurred, because when I left there, it was at about 10 o'clock that I talked to the general. Went directly to the airport and got on a plane for 10 hours to New York and then New York to L.A. And then in that time frame, they would have woken up and gone and done their investigation into what we were reporting to them. But on the afternoon of the 25th, we sent three people up there again, and the rocks had been removed, but not before, like I say, we had evidences of those rocks out of those bags and in our hands, and we had them photographed copies up to the police and to the press, and then discovering that they had indeed been removed on the 25th.
 
 [02:39:06] Art Bell:  
 Well, one thing's for damn sure, they cannot remove the tunnel if it has been dug.
@@ -3023,7 +3041,28 @@ It's conceivable that John Kennedy's vision, part of a Masonic tradition, impell
 Well, I hear the argument, Richard, that what is at Giza belongs to the world. I don't necessarily agree with that argument. I would, in a larger sense, maybe it is true, but in fact, Egypt is a sovereign nation. Now, if Egypt, acting on its own, wanted to do archaeology, I guess they would have that right, and we might sit back and grumble and mumble and say, "Come on, folks, this is of concern to the entire world," and we might have some reason to be doing that. But basically, they're a sovereign nation; they can do what they want. If, however, somebody is acting independently, and our nation, America, is influencing our man, or the way you've described him, Zahi Hawass, to do something secretly for us, then that needs to be exposed, and that's what I think this is all about.
 
 [03:05:57] Richard C. Hoagland:  
-One of the key things here is the relationship Hawass and the ARE, the Cayce Foundation, the Association for Research and Enlightenment. This fall in August, I was scheduled to speak at the ARE conference in Virginia Beach, as was Dr. Hawass, as was Robert Bauval, and several other people. When I talked with John Van Auken a few weeks ago, and he informed me that he did not want me to bring a video crew and to video our presentation, I pulled out. When he informed me that basically he only wanted 270 some people in a small room in Virginia Beach to see what we had figured out, and not the rest of the world or the rest of the audience or the rest of people are interested, I said, John, thank you very kindly, but I'm not going to play. There is some kind of interesting relationship documented between ARE and Dr. Hawass and Mark Lehner and don't leave Mark Lehner out. PhD. Don't leave who out, Larry? Mark Lehner. Well, Mark Lehner is another interesting shadowy figure.
+One of the key things here is the relationship Hawass and the ARE, the Cayce Foundation, the Association for Research and Enlightenment. This fall in August, I was scheduled to speak at the ARE conference in Virginia Beach, as was Dr. Hawass, as was Robert Bauval, and several other people. When I talked with John Van Auken a few weeks ago, and he informed me that he did not want me to bring a video crew and to video our presentation, I pulled out. When he informed me that basically he only wanted 270 some people in a small room in Virginia Beach-
+
+[03:06:35] Art Bell:  
+Uh-huh.
+
+[03:06:36] Richard C. Hoagland:  
+To see what we had figured out, and not the rest of the world or the rest of the audience or the rest of people are interested, I said, John, thank you very kindly, but I'm not going to play. There is some kind of interesting relationship documented between ARE and Dr. Hawass.
+
+[03:06:55] Larry Hunter:  
+And Mark Lehner. And don't leave Mark Lehner out of this.
+
+[03:06:55] Richard C. Hoagland:  
+ARE provided him the resources to get his PhD.
+
+[03:06:59] Art Bell:  
+Don't leave who out, Larry?
+
+[03:07:00] Larry Hunter:  
+Mark Lehner.
+
+[03:07:01] Richard C. Hoagland:  
+Well, Mark Lehner is another interesting shadowy figure.
 
 [03:07:05] Art Bell:  
 That's the shadow of a what?
@@ -3073,8 +3112,14 @@ And Richard, if I can add a little for Art's ear because he did ask it, I would 
 [03:12:31] Art Bell:  
 Larry, I understand the larger argument.
 
-[03:12:33] Larry Hunter:  
-Yeah, I really do. I think that the body is what they're after of Osiris, and I'll go on record with that right now. If that's what you were trying to get out of me before, I said I would like to lay a lot of groundwork first because I have literally hunted the deserts of Egypt, the hills, the farms for the layout of the Orion constellation of which I've finished this trip. I've got the head of Meissa, the star of the Orion constellation. I have the nebulas of Orion M42 and three. I have GPS every one of these by right ascension and declination, correcting Robert Bauval's errors of naming Zaliot, Bellatrix, of which should have been Betelgeuse, shifting everything back out to the correct axes of which he would find with no problem the things that he couldn't find in his book. And he refuses to this day to get with me and let me show him what he misrepresented to the reader at large that purchased his book.
+[03:12:34] Larry Hunter:  
+Yeah.
+
+[03:12:34] Art Bell:  
+I really do.
+
+[03:12:35] Larry Hunter:  
+I think that the body is what they're after of Osiris, and I'll go on record with that right now. If that's what you were trying to get out of me before, I said I would like to lay a lot of groundwork first because I have literally hunted the deserts of Egypt, the hills, the farms for the layout of the Orion constellation of which I've finished this trip. I've got the head of Meissa, the star of the Orion constellation. I have the nebulas of Orion M42 and three. I have GPS every one of these by right ascension and declination, correcting Robert Bauval's errors of naming Zaliot, Bellatrix, of which should have been Betelgeuse, shifting everything back out to the correct axes of which he would find with no problem the things that he couldn't find in his book. And he refuses to this day to get with me and let me show him what he misrepresented to the reader at large that purchased his book.
 
 [03:13:29] Art Bell:  
 All right, Bauval and Hancock been informed of what you two know?
@@ -3114,6 +3159,9 @@ Well, I'm going to give a presentation in Laughlin, Nevada, and around August th
 
 [03:18:52] Art Bell:  
 Sure.
+
+[03:18:53] Larry Hunter:  
+And those things-
 
 [03:18:53] Richard C. Hoagland:  
 In service to it not being too late, Larry is going to be joining us in Phoenix. He doesn't know this, but he's going to be joining us in Phoenix. All right. And he's going to be presenting this evidence, the video, the photographs, the complete story. There's more of the evidence that we haven't had time to provide tonight. For people who want to join us physically, call this information number 602-944-2434. 602-944-2434 And you'll see a lot more than we're going to get up on the website in the next few hours. See the complete story, and you can participate in exploring this link between what they're planning at Giza and what someone seems to be planning in Phoenix, Arizona.

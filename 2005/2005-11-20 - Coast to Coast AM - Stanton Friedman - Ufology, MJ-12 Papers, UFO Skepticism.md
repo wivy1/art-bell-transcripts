@@ -1585,10 +1585,22 @@ Roswell people who were on the ground or other pilots who know about planes disa
 Wow!
 
 [02:15:38] Stanton Friedman:  
-And so I'm looking for those people to get in touch with me. Witness names won't be used without permission, because it's counterproductive for me to do that. But before you go to the wild beyond, you sure ought to tell your story. And as I said before, as General DuBose told me, involved with the Roswell case, what can they do to me now? He said that when he was 86, if he remembers anything more, he'll tell me. And so you know, these people are not young anymore.
+And so I'm looking for those people to get in touch with me. Witness names won't be used without permission, because it's counterproductive for me to do that. But before you go to the wild beyond, you sure ought to tell your story. And as I said before, as General DuBose told me, involved with the Roswell case, what can they do to me now? He said that when he was 86, if he remembers anything more, he'll tell me.
+
+[02:16:09] Art Bell:  
+All right.
+
+[02:16:09] Stanton Friedman:  
+And so, you know, these people are not young anymore.
 
 [02:16:11] Art Bell:  
-Back to abduction. Abductions.
+That's right.
+
+[02:16:11] Stanton Friedman:  
+Okay, back to abduction.
+
+[02:16:12] Art Bell:  
+Abductions.
 
 [02:16:13] Stanton Friedman:  
 Yeah, there is a new book. The author, Doctor Susan Clancy, was on that Peter Jennings special. We could spend the whole program talking about that, but I won't. But there's a write-up on my website at `www.stantonfriedman.com`. She was also in the Larry King special, and she's you know pushing always toward sleep paralysis, totally ignoring as they did on the air the multiple witness cases. You know, like we got a new contagious disease, sleep paralysis, which is pretty silly.

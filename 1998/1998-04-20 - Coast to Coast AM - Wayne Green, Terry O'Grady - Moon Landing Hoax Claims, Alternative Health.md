@@ -179,16 +179,28 @@ I say that I've been convinced of that. Yes.
 How?
 
 [00:12:01] Wayne Green:  
-Well, it started out with René's book, NASA Mooned America, and when that arrived, I said, "Oh boy, here's another kook," because I get a lot of you know really weird stuff coming into me, and I read it, and he made thirty really good solid points in there, and I said, "Golly, I think he must be right," and then I read Bill Kaysing's We Never Went to the Moon, and then I read. What was it?
+Well, it started out with René's book, NASA Mooned America, and when that arrived, I said, "Oh boy, here's another kook," because I get a lot of you know really weird stuff coming into me, and I read it, and he made thirty really good solid points in there, and I said, "Golly, I think he must be right," and then I read Bill Kaysing's We Never Went to the Moon, and then I read- let's see, what was it?
 
 [00:12:33] Art Bell:  
-Well,
+Well, if-
 
 [00:12:33] Wayne Green:  
-Moongate. Brian.
+Moongate.
+
+[00:12:34] Art Bell:  
+Yeah.
+
+[00:12:34] Wayne Green:  
+By Brian.
 
 [00:12:35] Art Bell:  
-Yeah, if we never went to the moon, Wayne, then that's the biggest conspiracy of them all.
+Yeah, if we never went to the moon, Wayne,
+
+[00:12:37] Wayne Green:  
+Mm-hmm.
+
+[00:12:38] Art Bell:  
+Then that's the biggest conspiracy of them all.
 
 [00:12:41] Wayne Green:  
 That is a corker.
@@ -305,7 +317,7 @@ That's not difficult to do. They have that on the movie Destination Moon, which 
 All right, so let's leave that as a question mark. No stars in the photographs. I know that's true.
 
 [00:16:41] Wayne Green:  
-One of the things that you notice when you're watching the looking at the pictures or watching the videos of the moon is that they're kicking up dust, and that they're making footprints in the dust. Now, scientist Fred Whipple of oh, let's see, well anyway of the Smithsonian.
+One of the things that you notice when you're watching the looking at the pictures or watching the videos of the moon is that they're kicking up dust, and that they're making footprints in the dust. Now, scientist Fred Whipple of- oh, let's see, what is it? Well, anyway, of the Smithsonian.
 
 [00:17:05] Art Bell:  
 Yes.
@@ -779,19 +791,19 @@ Oh, sure.
 It was horrid. The second book, The Quickening, that one just came out.
 
 [00:37:12] Wayne Green:  
-And you did a nice job on it.
+And you did a nice job on it, too.
 
 [00:37:14] Art Bell:  
-Just it just came out.
+It just came out. Now-
 
 [00:37:15] Wayne Green:  
-Now I got it here, and you did a nice job.
+I got it here, and you did a nice job.
 
 [00:37:17] Art Bell:  
-Thank you. That's very kind. I'm not even trying to plug the book here. I'm just trying to say you're right. It just you know it just.
+Oh, thank you. That's very kind. I'm not even trying to plug the book here. I'm just trying to say you're right. It just you know it just.
 
 [00:37:24] Wayne Green:  
-Well, many of the things that I write, I just sit down and say an idea comes to me. Know, from who knows where.
+Well, many of the things that I write, I just sit down and say an idea comes to me, you know, from who knows where.
 
 [00:37:31] Art Bell:  
 Yes, but we are creative beings, Wayne. Are we not? Are we really going to sit here and suggest that we are in effect channeling this information, or this information is coming to us from some
@@ -2024,11 +2036,17 @@ Just slow up and ask.
 [01:27:19] Caller 2 (Mike):  
 All right. Has there ever been any two-way contact with extraterrestrials? Any documented cases? I'll hang up for the answer. Thank you. Bye.
 
-[01:27:30] Art Bell:  
-All right.
+[01:27:28] Art Bell:  
+All right. Not by-
 
-[01:27:30] Wayne Green:  
-Not by me. I don't know of any by radio. I don't think they use radio, but we have some fairly good documentation on contacts with ETs by mind and by about the Rodi's tapes system, and there are a number of places around the world where they are doing this and having some amazing results.
+[01:27:29] Wayne Green:  
+I don't-
+
+[01:27:30] Art Bell:  
+Not by me.
+
+[01:27:31] Wayne Green:  
+I don't know of any by radio. I don't think they use radio, but we have some fairly good documentation on contacts with ETs by mind and by about the Rodi's tapes system, and there are a number of places around the world where they are doing this and having some amazing results.
 
 [01:27:56] Art Bell:  
 Again, I was talking to a theoretical physicist the other night, and I talked to people from SETI, and you know even they agree, Wayne, that in the larger picture of any developing civilization, the amount of time that that civilization would use radio and television as a means of communication would be, in a larger scheme of things, the blink of an eye.
@@ -3141,13 +3159,25 @@ I only said that so people might have a reference, because otherwise, what could
 Well, maybe there isn't any beginning. If we have if once we find out that time is just something that we perceive.
 
 [02:11:08] Art Bell:  
-Well, Wayne, you know when time began? Somebody else said this to me. I talked to so many physicists. When there were two objects, when there was only one object, there was no reference to anything.
+Well, Wayne, you know when time began?
+
+[02:11:11] Wayne Green:  
+No.
+
+[02:11:11] Art Bell:  
+Somebody else said this to me. I talked to so many physicists. When there were two objects, when there was only one object, there was no reference to anything.
 
 [02:11:19] Wayne Green:  
 Right.
 
 [02:11:19] Art Bell:  
-When there became two objects or more, there then became a reference that we can call time. Right. Because we can measure the distance between or the speed at which these objects are leaving or headed toward each other or whatever.
+When there became two objects or more, there then became a reference that we can call time.
+
+[02:11:25] Wayne Green:  
+Right.
+
+[02:11:25] Art Bell:  
+Because we can measure the distance between or the speed at which these objects are leaving or headed toward each other or whatever.
 
 [02:11:32] Wayne Green:  
 Yep. Yep. So we can't really conceive of this whole concept of time not existing.

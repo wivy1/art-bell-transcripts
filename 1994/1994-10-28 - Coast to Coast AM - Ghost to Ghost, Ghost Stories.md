@@ -261,10 +261,10 @@ It was, and possibly, you know, what - what do you think your dream was then? Do
 We've analyzed it over the years. I'll speak for my cousin and not bother myself. But my cousin is a very, very, very, very high up in AT&T, and he's a very intelligent man. And we've sat and talked about this. And one proposal we came up with years ago that had something to do with the one thing we could come up with - you know - that the dream happened to me, but everything happened that way. The only thing we could come up with that we could all agree on that the maybe cause of it - it was what's going on in America economically today.
 
 [00:29:02] Art Bell:  
-Economically today, yes,
+Economically today?
 
 [00:29:04] Caller 4:  
-Isn't that strange? It's something like that, but - and I have one more thing, real quick.
+Yes, isn't that strange? It's something like that, but - and I have one more thing, real quick.
 
 [00:29:08] Art Bell:  
 Well, our current economic situation is a little like an axe in the head, sir. We're very short on time, so if it's very quick,
@@ -522,10 +522,10 @@ And about a week later, his father reported that some things were turned around 
 And about a week after that, I was sitting in the living room, and my husband was at his office. And her music box in the corner of the room went on all by itself.
 
 [00:46:43] Art Bell:  
-And-
+Hmm.
 
 [00:46:43] Caller 8:  
-I called him up and really freaked him out. And he sort of had- he kind of abandoned the family in that he was up there every weekend, sitting at the foot of her bed on the floor, writing poetry about her. It was sort of an emotionally incestuous relationship. Well, he began to change a lot.
+And I called him up and really freaked him out. And he sort of had- he kind of abandoned the family in that he was up there every weekend, sitting at the foot of her bed on the floor, writing poetry about her. It was sort of an emotionally incestuous relationship. Well, he began to change a lot.
 
 [00:47:03] Art Bell:  
 Oh.
@@ -554,10 +554,10 @@ All right. I appreciate your story, and I wish you well, ma'am. I don't know wha
 One second, let me get the radio.
 
 [00:48:50] Art Bell:  
-Yes, thank you. Turn them off the moment you get on the air, please. This is actually Coast to Coast AM. Howard,
+Yes, thank you. Turn them off the moment you get on the air, please. This is actually Coast to Coast AM.
 
 [00:48:59] Caller 9 (Dale):  
-How you doing?
+Hey, Art, how you doing?
 
 [00:48:59] Art Bell:  
 I'm fine, sir. Do you have a story for us?
@@ -569,7 +569,7 @@ Yeah, this is Dale from Portland, KEX.
 Yes, Dale.
 
 [00:49:05] Caller 9 (Dale):  
-Yeah, I'm originally from West Virginia, and I had my grandfather tell me a story a long time ago about his great-grandfather had told him a story of- Who always get nervous on here? Okay. But they had bought some like plantation down in Logan County, West Virginia.
+Yeah, I'm originally from West Virginia, and I had my grandfather tell me a story a long time ago about his great-grandfather had told him a story of- Whew, always get nervous on here. Okay. But they had bought some like plantation down in Logan County, West Virginia.
 
 [00:49:23] Art Bell:  
 Mm-hmm.
@@ -880,10 +880,10 @@ Overland Park, Kansas. On a portable telephone.
 Yeah. Sorry about that. I got a really strange story. This happened to me. I'm 22 years old now. I was between 14 and 16 years old. True story. I was in my parents' house, which we had built. You know, nobody lived there before.
 
 [01:02:27] Art Bell:  
-And
+Mm-hmm.
 
 [01:02:28] Caller 13:  
-My parents had gone on a walk for the evening with my brothers and sisters, and I was sitting at home. And I remember it was really lucky. It was a Thursday night because I was watching Simon & Simon. I'm watching TV, and I just got a feeling of disorientation around me. It was really strange.
+And my parents had gone on a walk for the evening with my brothers and sisters, and I was sitting at home. And I remember it was really lucky. It was a Thursday night because I was watching Simon & Simon. I'm watching TV, and I just got a feeling of disorientation around me. It was really strange.
 
 And there's plants hanging above the television set, and I look up, and the thing is distracting me, and it was like a- if you would see, and it's like almost invisible shape going through the plants, okay. Just something- an-
 
@@ -914,6 +914,9 @@ Ooh, that's weird.
 But it was completely white, and just the saw- just a shiny white, and the helmet came down around kind of around his chest, its chest, and there's a white robe hanging down off of the helmet, and that went down almost to the floor. I don't know if it touched the floor, so it was just all it was was a white robe with this helmet, and it was facing different direction.
 
 And as I sat there and stared at it and just could not move, it slowly turned towards me, just pivoting, not- no leg movement or anything, just moving towards me- just not moving towards me, but just turning towards me.
+
+[01:04:49] Art Bell:  
+Hmm.
 
 [01:04:49] Caller 13:  
 And as it faced me, I was just so scared. I just- I closed my eyes and opened my eyes, and it was gone. And now-
@@ -968,25 +971,25 @@ Well, I'm in Denver, Art. I can't listen that late on Sundays here.
 No, I understand. Go right ahead.
 
 [01:09:02] Caller 14:  
-Okay. Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
+Okay. Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, lot of good this does, you know." And then-
 
-[01:09:52] Art Bell:  
-Oh, ye of little faith! Tempted to say. In other words, you tried the Lord's Prayer once, and when the weight was still-
+[01:09:53] Art Bell:  
+Oh, ye of little faith, I'm tempted to say. In other words, you tried the Lord's Prayer once, and when the weight was still there-
 
 [01:09:59] Caller 14:  
-No, I was repeating it over again in my head.
+Well, no, I was repeating it over again in my head.
 
-[01:10:00] Art Bell:  
-Okay.
+[01:10:01] Art Bell:  
+Yeah, okay.
 
 [01:10:02] Caller 14:  
 Then I found myself making a sign of the cross with my arm. This just big, gigantic sign of the cross. And the interesting thing is this: I had the bedroom door closed, and this Labrador, who's passed on, her name was Angel, black Labrador. The door was closed. I didn't make any noise. She just starts barking her head off.
 
 [01:10:22] Art Bell:  
-And
+Hmm.
 
-[01:10:25] Caller 14:  
-I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I thought to myself, well, did they hear Angel barking? Or you know, did they? I just kind of imagined that whatever this was flew over them. But that's the story.
+[01:10:23] Caller 14:  
+And I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I thought to myself, well, did they hear Angel barking? Or you know, did they? I just kind of imagined that whatever this was flew over them. But that's the story.
 
 [01:10:45] Art Bell:  
 All right, sir, I thank you.
@@ -1691,16 +1694,22 @@ From un- nothing was there. The door was shut to the room, and we both looked at
 Well, I mean, what happened? Did somebody turn you over and spank you, or-
 
 [01:57:01] Caller 24 (Aaron):  
-Oh, since you know, our backs were toward the wall. Yeah, I mean, you know, we were looking out the window and all, and since we were pretty little, you know we were able.
+No, since- you know, our backs were toward the wall. Yeah, I mean, you know, we were looking out the window and all, and since we were-
 
-[01:57:10] Art Bell:  
+[01:57:09] Art Bell:  
 I've got it.
 
+[01:57:09] Caller 24 (Aaron):  
+Since we were pretty little, you know, we were able-
+
+[01:57:10] Art Bell:  
+I've got it. Yeah.
+
 [01:57:11] Caller 24 (Aaron):  
-Yeah, on the windowsill.
+Kneel on the windowsill.
 
 [01:57:12] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:57:13] Caller 24 (Aaron):  
 And we both got one swat apiece, you know, and you- and we both could hear it, and we both turned around, you know, almost instantly, and there was nothing there, nothing at all.
@@ -2474,10 +2483,7 @@ And so I immediately called his work, and no, he hadn't been in an accident. The
 Good.
 
 [02:38:04] Caller 36:  
-So that night, you know, I was just on pins and needles. That night, my husband called home, and I was just relieved. You know, you're okay. And I told him what happened, and he said, "Well, both of you are losing it."
-
-[02:38:15] Caller 36:  
-Well, we had gone over to our neighbor's house, and things were really weird going on in the house. I'd be standing at the stove and watch people walk through my living room. I'd be standing at the kitchen sink, and I'd watch people walk through my living room.
+So that night, you know, I was just on pins and needles. That night, my husband called home, and I was just relieved. You know, you're okay. And I told him what happened, and he said, "Well, both of you are losing it." Well, we had gone over to our neighbor's house, and things were really weird going on in the house. I'd be standing at the stove and watch people walk through my living room. I'd be standing at the kitchen sink, and I'd watch people walk through my living room.
 
 [02:38:33] Art Bell:  
 What kind of people? Solid?

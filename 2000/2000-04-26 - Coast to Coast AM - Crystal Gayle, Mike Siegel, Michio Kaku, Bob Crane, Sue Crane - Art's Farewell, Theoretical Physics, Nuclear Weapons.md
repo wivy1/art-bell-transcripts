@@ -169,7 +169,13 @@ It's more than wonderful, and you know what you've created with the audience, an
 The funny thing is, I really don't know. I just, you know, it's been one of those things. It just comes, and it just came. And I still don't dissect it, nor fully even understand it myself. And I was always thinking I probably shouldn't try. And that same thing will happen to you. As time goes on, you will sort of mesh into the consciousness of what's happening. It's an inevitability.
 
 [00:13:11] Mike Siegel:  
-You and I have talked about that off the air, and let me say to your audience that I cannot ever repay the debt of the support that you've given me through this process. We've talked at length about this, and I thank you for that publicly.
+You and I have talked about that off the air, and let me say to your audience that I cannot ever repay the debt of the support that you've given me through this process. We've talked at length about this.
+
+[00:13:22] Art Bell:  
+Oh, yes.
+
+[00:13:22] Mike Siegel:  
+And I thank you for that publicly.
 
 But I agree with you, and I've tried to say to everyone from the people at the Premiere Radio Networks to the audience to Alan Corbeth, the producer, and to everyone else, that this program really has a life of its own. That's what you've, in effect, created with the audience. And I'm not here to change anything. I'm just here to facilitate and allow it to grow by the audience being the driving force of the program.
 
@@ -699,10 +705,10 @@ Right, that's right. Because string theory gives us the possibility of perhaps o
 Well, it'd be good to send some microwave energy before a human through, right?
 
 [01:24:04] Michio Kaku:  
-That's right. I think definitely we should send radio and microwave through the thing before we do. And like I said, with the wandering black holes now being discovered, perhaps one day we might do experiments on some of these wandering black holes. They're only a few thousand light years from the Earth. That's very close to us.
+That's right. I think definitely we should send radio and microwave through the thing before we do. And like I said, with the wandering black holes now being discovered, perhaps one day we might do experiments on some of these wandering black holes. They're only a few thousand light years from the Earth. That's very close to us if you consider that the Milky Way galaxy is so big.
 
 [01:24:23] Art Bell:  
-That is that good? Is that yeah? Is that first of all, black holes weren't supposed to wander. We always imagined them circling, swirling, but in one place. And now they're wandering. If one should wander toward us, Professor, what would happen?
+That's- is that good? Is that- yeah, is that good- first of all, black holes weren't supposed to wander. We always imagined them circling, swirling, but in one place. And now they're wandering. If one should wander toward us, Professor, what would happen?
 
 [01:24:40] Michio Kaku:  
 Well, I think at that point we would have to kiss our bottom goodbye. A black hole, of course, would be sufficient to swallow the Earth and the solar system, and not even burp. It wouldn't even notice the fact that it swallowed up the Earth.
@@ -859,7 +865,7 @@ Oh, this time, of course, when mortals aspire to be gods, and of course, you wou
 Is it really?
 
 [01:36:13] Michio Kaku:  
-You go to any cosmology cosmologist and have a very interesting debate about the multiverse, which is now the dominant theory within what is called quantum cosmology. These are quantum bubbles floating in an ocean of eleven-dimensional hyperspace. And again, this picture is the picture that made the front page of the New York Times last month. It's a startling picture, but it's is totally consistent with the unified field theory or the piece of it that we have.
+You go to any cosmologist and have a very interesting debate about the multiverse, which is now the dominant theory within what is called quantum cosmology. These are quantum bubbles floating in an ocean of eleven-dimensional hyperspace. And again, this picture is the picture that made the front page of the New York Times last month. It's a startling picture, but it's is totally consistent with the unified field theory or the piece of it that we have.
 
 [01:36:41] Art Bell:  
 Well, remember Q?
@@ -1725,13 +1731,7 @@ And in 20 years' time, we'll be sitting here, not feeling thankful, and oil pric
 Sure.
 
 [02:43:32] Michio Kaku:  
-They go back 12 billion years into the past. But then the question is, what lies beyond the quasars? What lies beyond the quasars? Believe it or not, is the Big Bang. The Big Bang.
-
-[02:43:44] Art Bell:  
-Okay.
-
-[02:43:44] Michio Kaku:  
-The Big Bang. Okay. It lies beyond the quasars. Now you can't see it because your eyes are, you know, the eyes of an animal, basically the eyes of an ape, and we cannot see microwaves. Apes cannot, animals cannot see microwave radiation.
+They go back 12 billion years into the past. But then the question is, what lies beyond the quasars? What lies beyond the quasars, believe it or not, is the Big Bang. The Big Bang comes out every night. Okay, it lies beyond the quasars. Now you can't see it because your eyes are, you know, the eyes of an animal, basically the eyes of an ape, and we cannot see microwaves. Apes cannot, animals cannot see microwave radiation.
 
 [02:43:59] Art Bell:  
 Right.

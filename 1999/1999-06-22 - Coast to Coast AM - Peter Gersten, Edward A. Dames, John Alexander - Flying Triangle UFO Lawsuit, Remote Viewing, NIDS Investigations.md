@@ -1067,9 +1067,15 @@ That is involved with this particular site. I don't think there's- I don't think
 Indeed.
 
 [01:05:02] Edward A. Dames:  
-So he may actually be the one to effect or facilitate contact. Now he was in that position with me about oh eight years ago or seven years ago. In fact, I was out on a reconnaissance with him and some other people that I can't mention - brilliant scientists and engineers, some of the best in this country. We were slopping around a very, very slippery, wet, miserable New Mexico night, trying to get in position to observe and overwatch an area near Chaco Canyon, New Mexico, where we had determined via remote viewing, the military team, that there was a hotbed of UFO activity at that time. In fact, I had not had a chance to really spend any time until that night with Jacques Vallée and I kept- I talked to him a lot and I call him Jock.
+So he may actually be the one to effect or facilitate contact. Now he was in that position with me about oh eight years ago or seven years ago. In fact, I was out on a reconnaissance with him and some other people that I can't mention - brilliant scientists and engineers, some of the best in this country. We were slopping around a very, very slippery, wet, miserable New Mexico night, trying to get in position to observe and overwatch an area near Chaco Canyon, New Mexico, where we had determined via remote viewing, the military team, that there was a hotbed of UFO activity at that time. In fact, I had not had a chance to really spend any time until that night with Jacques Vallée and I kept- I talked to him a lot and I called him Jock.
 
 [01:06:05] Art Bell:  
+Can you-
+
+[01:06:05] Edward A. Dames:  
+Jock.
+
+[01:06:06] Art Bell:  
 Can you describe what happened that night?
 
 [01:06:08] Edward A. Dames:  
@@ -1322,10 +1328,10 @@ I think that I'm familiar with the survey. I know the people that conducted it, 
 Well, you said, and it sticks with me. All bets are off in '99. And-
 
 [01:26:08] Edward A. Dames:  
-Well, there these- this system out there is far more aware of what's over the horizon. In fact, they may be the very engineers of what's over the horizon. Who knows? But we're not going to know anything unless we have a tête-à-tête with them. A coffee klatch.
+Well, there these- this system out there is far more aware of what's over the horizon. In fact, they may be the very engineers of what's over the horizon. Who knows? But we're not going to know anything unless we have a tête-à-tête with them. A coffee klatch, as it were.
 
 [01:26:27] Art Bell:  
-When will this occur? Will this occur this year? Will we know something substantial before this year is out?
+Yeah. When will this occur? Will this occur this year? Will we know something substantial before this year is out?
 
 [01:26:34] Edward A. Dames:  
 I am going to provide instructions tonight for the first time. Before I sit down with the people on the scientific advisory board at NIDS, I'm going to provide instructions to them over the air on your show, on how they can effect contact, as far as PSI TECH is concerned.

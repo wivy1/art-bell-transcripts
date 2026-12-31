@@ -29,10 +29,10 @@ And we really had a wonderful time. And I'm happy and proud and humbled to be th
 All right, well, Harry, you're certainly right about one thing. People are fed up with the status quo. They're really fed up, frustrated, angry-even angry is the right word. And the situation is interesting for the Libertarians this year more than more so than normal. The Dole campaign seems to be self-destructing. I will ask you about all of this. The Clinton campaign seems well ahead and roaring along, but not something people are happy about. Ross Perot probably going to get back into it. Probably going to take the nomination of his own party, but not going to get 19% this time. Arguably, so there is a kind of an interesting opening for you and your party this year. Would you agree with that?
 
 [00:11:44] Harry Browne:  
-Oh, no question about it. And it's interesting when you mention that Clinton is so far ahead. Clinton isn't doing anything to be there. That's the amazing part of that. Oh no,
+Oh, no question about it. And it's interesting when you mention that Clinton is so far ahead. Clinton isn't doing anything to be there. That's the amazing part of that.
 
 [00:11:54] Art Bell:  
-That's right.
+Oh no, that's right.
 
 I mean, Bob Dole is doing most of the work here.
 
@@ -207,11 +207,11 @@ Offense. This present administration has such problem. Now, I would like to talk
 [00:40:29] Harry Browne:  
 I think you're absolutely right. I think you have put your finger right on it. That in effect, it is as though they have been crying wolf for so long. They may not be crying wolf. There may be all sorts of things under the surface there in Whitewater and so on. But they picked a scandal that was impossible for the average person to understand. What is so bad about buying a land investment and losing money on it? Sure, that's a mistake, but that's not a crime. Now that isn't what Whitewater is, but that's the only way the average person can see it. And so they wonder why everybody is getting upset about it. It must be a political ploy, part of the Republicans. And now, when you get to something that is more straightforward, like the Filegate thing, it is as you say, too late now to be coming forward and saying that this is something terrible that the public should be aroused about. I think the Republicans make a great mistake in pounding on Clinton's character for two reasons.
 
-[00:41:23] Art Bell:  
-So do
+[00:41:24] Art Bell:  
+So do I.
 
 [00:41:25] Harry Browne:  
-I. Number one is suppose did finally nail him on Whitewater and he resigned and Al Gore took his place and ran for president. They would have to start all over again. Everything that they had done to Clinton would be of no value in running against Gore. And the second thing is that when you talk about character, Bob Dole is skating on very, very thin ice. Here is a man who does exactly the same things Clinton does. He says one thing and means another. He takes a stand on one issue and then reverses it the next day. He goes out in public and says I'm I think regulation is too much and then goes back and votes to put the insurance companies out of business. He says government is too big, and then he goes back and votes for a seven-year budget that's going to make the government bigger every one of those seven years. This is not the issue in this campaign. The issues in this campaign we're going to make the income tax, social security, crime, the other things whereby bringing about really smaller government with specific credible proposals can change people's lives in this country. And if you want to be a part of it, I hope you'll get in touch with us. Just give us a call at 1-800-272-1776, and we'll send you information on the campaign, including information on how you can help get me in the debates. That's 272-1776, and I hope we get a chance as we go along here this evening to talk about the possibilities for the debate.
+Number one is suppose did finally nail him on Whitewater and he resigned and Al Gore took his place and ran for president. They would have to start all over again. Everything that they had done to Clinton would be of no value in running against Gore. And the second thing is that when you talk about character, Bob Dole is skating on very, very thin ice. Here is a man who does exactly the same things Clinton does. He says one thing and means another. He takes a stand on one issue and then reverses it the next day. He goes out in public and says I'm I think regulation is too much and then goes back and votes to put the insurance companies out of business. He says government is too big, and then he goes back and votes for a seven-year budget that's going to make the government bigger every one of those seven years. This is not the issue in this campaign. The issues in this campaign we're going to make the income tax, social security, crime, the other things whereby bringing about really smaller government with specific credible proposals can change people's lives in this country. And if you want to be a part of it, I hope you'll get in touch with us. Just give us a call at 1-800-272-1776, and we'll send you information on the campaign, including information on how you can help get me in the debates. That's 272-1776, and I hope we get a chance as we go along here this evening to talk about the possibilities for the debate.
 
 [00:42:45] Art Bell:  
 Thought that was going to be my next question, but we are at the top of the hour, so I will ask you to hold on. Relax, get a cup of coffee or something, and we're right back to you, Harry. Harry Browne, the Libertarian candidate for the presidency of the United States, is my guest. This may be a real year for the Libertarians. It sounds good, doesn't it? We'll ask more questions. We'll give you an opportunity to do that. Coming up next.
@@ -409,13 +409,13 @@ There is a little bit of dissension on that within the party, but yes, you're es
 That's very principled. The second part of the fact says, if true, this is the kind of idealism which is going to prevent a libertarian from ever being elected. You need money to be elected, lots and lots of it. Why not use the system's money to overthrow it? After Harry is president, then he can work on eliminating federal financing of elections.
 
 [01:11:56] Harry Browne:  
-After I am elected president, I can become an honest man again. Yeah,
+After I am elected president, I can become an honest man again.
 
 [01:12:00] Art Bell:  
-Yeah, that's what he's saying. All right.
+Yeah, yeah, that's what he's saying. All right.
 
 [01:12:03] Harry Browne:  
-Obviously, if I will give up this principle, then you have no way of knowing what other principles I'm going to give up in the quest for some kind of expedient solution. The important thing is you know now that if I will not take the thirty pieces of silver in order to get elected in the first place, then I'm certainly not going to sell out once I'm safely in office. This is the best way I have of proving to you that I mean what I say, and that when I get into office, I'm going to reduce government drastically to a fraction of its present size, and I will stand up to Congress. I will have the will and determination to do what is necessary to make government smaller, something that no president in my lifetime has done. And understand that even if I don't get elected this year, If I get 15% or 20% of the vote, we're going to have the balance of power in America, and we're going to change the face of politics forever. Because the politicians will then know that you have someplace else to go, that they don't have you in their pocket. And if that happens, then they're going to have to shape up to a certain extent. But finally, they will shape up for good when we have a libertarian Congress and a libertarian president. And whatever we accomplish this year lays the groundwork for electing libertarians to Congress in '98 and electing a libertarian president in the year 2000.
+Yes, obviously, if I will give up this principle, then you have no way of knowing what other principles I'm going to give up in the quest for some kind of expedient solution. The important thing is you know now that if I will not take the thirty pieces of silver in order to get elected in the first place, then I'm certainly not going to sell out once I'm safely in office. This is the best way I have of proving to you that I mean what I say, and that when I get into office, I'm going to reduce government drastically to a fraction of its present size, and I will stand up to Congress. I will have the will and determination to do what is necessary to make government smaller, something that no president in my lifetime has done. And understand that even if I don't get elected this year, If I get 15% or 20% of the vote, we're going to have the balance of power in America, and we're going to change the face of politics forever. Because the politicians will then know that you have someplace else to go, that they don't have you in their pocket. And if that happens, then they're going to have to shape up to a certain extent. But finally, they will shape up for good when we have a libertarian Congress and a libertarian president. And whatever we accomplish this year lays the groundwork for electing libertarians to Congress in '98 and electing a libertarian president in the year 2000.
 
 [01:13:16] Art Bell:  
 Okay. Well, here's something I want to ask. I would ask you how you would, if you get in the debates, you would debate the candidates. Now, with reference to Bob Dole, I don't think there'll be a problem. You're very articulate. Bob Dole couldn't even take on Katie Couric, but we have a president, Bill Clinton, who though he is not the favorite of many, is he's almost the monster from the id. Harry, he's the perfect creation of a politician. He really can campaign well. How would you take this guy on?
@@ -505,19 +505,25 @@ No, I don't really think there would be. For one thing, let's just walk through 
 Harry, one of the reasons you right now are being heard on about 278 radio stations nationwide and heard very clearly, and your message is getting out, and it's wonderful. If we didn't have the Federal Communications Commission, it may well be that Harry Browne wouldn't be heard, Art Bell wouldn't be heard, and a lot of other people wouldn't, because there would be anarchy on the broadcast bands, AM and FM, and so forth. What do you say?
 
 [01:25:35] Harry Browne:  
-Well, that's sort of like saying if there were not a Federal Trade Commission, then Sears would invade Montgomery Ward. Sears doesn't stay out of Montgomery Ward stores because of the Federal Trade Commission. It stays out of because we have trespassing laws in this country. And somebody trespasses on your property, you call the police. If somebody trespasses on your airwaves, you call the police. You don't need a federal agency for this. All you need to do is to respect property rights, and property rights are the basis of our common law in this country. And you're applying
+Well, that's sort of like saying if there were not a Federal Trade Commission, then Sears would invade Montgomery Ward. Sears doesn't stay out of Montgomery Ward stores because of the Federal Trade Commission. It stays out of because we have trespassing laws in this country. And somebody trespasses on your property, you call the police. If somebody trespasses on your airwaves, you call the police. You don't need a federal agency for this. All you need to do is to respect property rights, and property rights are the basis of our common law in this country. And-
 
 [01:26:07] Art Bell:  
-This to the public airwaves.
+You're applying this to the public airwaves.
 
 [01:26:10] Harry Browne:  
-Thank you, pardon.
+Beg pardon?
 
-[01:26:10] Art Bell:  
+[01:26:11] Art Bell:  
 The public airwaves.
 
-[01:26:11] Harry Browne:  
-Well, the airwaves are no more public than your property is where your house is all it is is it's not public airways. Well, they are in the sense that it's government-dominated airways where government parcels it out as though government had created these, when in fact these airways exist and they're discovered by private individuals.
+[01:26:12] Harry Browne:  
+Well, the airwaves are no more public than your property is where your house is. All it is is it's not public airwaves.
+
+[01:26:21] Art Bell:  
+Well, they are in the sense that-
+
+[01:26:21] Harry Browne:  
+It's government-dominated airwaves where government parcels it out as though government had created these, when in fact these airwaves exist and they're discovered by private individuals.
 
 [01:26:30] Art Bell:  
 Yes.
@@ -531,8 +537,8 @@ They are parcelled out with the public good in mind, and those who apply and get
 [01:26:46] Harry Browne:  
 As defined by the politicians. And you know who they are.
 
-[01:27:00] Art Bell:  
-Yeah, I do. All right, Harry. Hold on. We're going to come back, and when we do, we will take calls. And believe me, we'll get calls. Every line's been ringing minute one. So Harry Browne, back in a moment.
+[01:26:49] Art Bell:  
+Yeah, I do. All right, Harry. Hold on. We're going to come back, and when we do, we will take calls. And believe me, we'll get calls. Every line's been ringing since minute one. So Harry Browne, back in a moment.
 
 [01:28:27] Art Bell:  
 Good morning, my guest is Libertarian presidential candidate Harry Browne, and we're going to get back to questions and your phone calls coming up in just a very few moments.
@@ -643,10 +649,22 @@ Of course, of course, and I think it entirely proper that the major portions of 
 I think some of these people may have died of old age.
 
 [01:35:20] Art Bell:  
-No, it's just that we don't screen calls, Harry. We just let them ring, and after ringing for I don't know two or three minutes, maybe you as president could do something about that. By the way, the phone company cuts people off. They don't allow them to just eternally ring forever. Yeah, they don't anymore. That changed. Oh,
+No, it's just that we don't screen calls, Harry. We just let them ring, and after ringing for I don't know two or three minutes, maybe you as president could do something about that. By the way, the phone company cuts people off. They don't allow them to just eternally ring-
 
-[01:35:38] Harry Browne:  
-It's obvious we need a law to do something about that.
+[01:35:36] Harry Browne:  
+Ring forever.
+
+[01:35:37] Art Bell:  
+Yeah, they don't-
+
+[01:35:37] Harry Browne:  
+Yeah.
+
+[01:35:38] Art Bell:  
+Anymore. That changed.
+
+[01:35:39] Harry Browne:  
+Oh, it's obvious we need a law to do something about that.
 
 [01:35:41] Art Bell:  
 Wildcard line, you're on the air with Harry Browne. Hi.
@@ -874,10 +892,10 @@ I'm really thrilled to talk to you, and I missed the beginning of the show, so m
 You're right. We did in a way cover it, but go ahead, Harry.
 
 [01:56:27] Harry Browne:  
-Well, Libertarians believe in individual liberty, personal responsibility, and freedom from government on all issues at all times. So we don't say, gee, government's too big over here, but over there we need a law. And the first and important step that we need in this country is to get back to the Constitution and bind the government down by it. And there's nothing in the Constitution that governs personal relationships, personal activity of any kind whatsoever. This is not an area that the federal government should be in. I would obviously veto the Defense of Marriage Act as mere posturing by politicians in order to cater to a certain group of people, even though they know it would not have any effect upon the future of the country. No,
+Well, Libertarians believe in individual liberty, personal responsibility, and freedom from government on all issues at all times. So we don't say, gee, government's too big over here, but over there we need a law. And the first and important step that we need in this country is to get back to the Constitution and bind the government down by it. And there's nothing in the Constitution that governs personal relationships, personal activity of any kind whatsoever. This is not an area that the federal government should be in. I would obviously veto the Defense of Marriage Act as mere posturing by politicians in order to cater to a certain group of people, even though they know it would not have any effect upon the future of the country. They do-
 
 [01:57:12] Art Bell:  
-I absolutely agree. I mean, the last place that our government ought to be is in anybody's bedroom.
+No, I absolutely agree. I mean, the last place that our government ought to be is in anybody's bedroom.
 
 [01:57:17] Harry Browne:  
 Absolutely.
@@ -1545,13 +1563,19 @@ On big business.
 Yes.
 
 [02:53:06] Caller 16 (Dan):  
-I believe that we shouldn't have any businesses at all. We should atomize, atomize the economy, and everybody should be a buyer and everybody should be a seller. Therefore, I don't believe in a consumption tax. I believe in a straight tax where on every transaction, because
+I believe that we shouldn't have any businesses at all. We should atomize, atomize the economy, and everybody should be a buyer and everybody should be a seller. Therefore, I don't believe in a consumption tax. I believe in a straight tax where on every transaction, because-
 
-[02:53:22] Art Bell:  
-Well,
+[02:53:21] Art Bell:  
+Hmm. Well,
 
-[02:53:22] Harry Browne:  
-Well that's interesting. I think I'd like to leave that because it's so far from the realm of possibility right now that we have more immediate concerns that affect us in this election, and one of them is of course getting the government out of our incomes, and that is the primary plank in my campaign platform, which is to repeal the income tax and replace it with nothing, so that everything you make is yours to spend, to save, to give away as you see fit. And I remember what it was I wanted to say to the caller a couple of minutes ago when he said that he didn't agree with me completely on the drug issue. I want always that you keep this in perspective. We're bound to disagree on some things we've covered such a gamut of things here this morning.
+[02:53:23] Harry Browne:  
+Well, that's interesting. I think I'd like to leave that because it's-
+
+[02:53:29] Art Bell:  
+All right.
+
+[02:53:29] Harry Browne:  
+So far from the realm of possibility right now that we have more immediate concerns that affect us in this election, and one of them is of course getting the government out of our incomes, and that is the primary plank in my campaign platform, which is to repeal the income tax and replace it with nothing, so that everything you make is yours to spend, to save, to give away as you see fit. And I remember what it was I wanted to say to the caller a couple of minutes ago when he said that he didn't agree with me completely on the drug issue. I want always that you keep this in perspective. We're bound to disagree on some things we've covered such a gamut of things here this morning.
 
 [02:54:06] Art Bell:  
 Yes.
@@ -1782,10 +1806,16 @@ I'm glad I got into you. They said about that TWA plane wreck. They had a eyewit
 I don't think so.
 
 [03:17:13] Caller 20:  
-It was a 25-year-old plane, you know, and that is true. But I'm you are a libertarian, right? Did I get that right? You said
+It was a 25-year-old plane, you know, and that is true. But I'm- you are a libertarian, right?
+
+[03:17:20] Art Bell:  
+Uh-
+
+[03:17:21] Caller 20:  
+Did I get that right? You said you-
 
 [03:17:22] Art Bell:  
-No. Well, what I no actually
+No, well, what I- no, actually I-
 
 [03:17:24] Caller 20:  
 Registered libertarian.

@@ -602,10 +602,16 @@ That's a kind of a judgment, though, isn't it?
 Not really. A judgment to me is when, like, you are bad, evil. You go to hell. You go to heaven. You go to purgatory. That's judgment.
 
 [00:55:40] Art Bell:  
-Well, but maybe we are in the end required to, in effect, judge ourselves.
+Well, yes, but maybe we are in the end required to, in effect, judge ourselves.
 
 [00:55:44] Bruce Goldberg:  
-Well, you could always say, judge ye not, lest ye be judged. But what I'm saying is that there isn't the idea of somebody, some you know, white-bearded, white-bearded person with a pointing finger, so to speak.
+Well, you could always say, judge ye not, lest ye be judged.
+
+[00:55:48] Art Bell:  
+Hmm.
+
+[00:55:49] Bruce Goldberg:  
+But what I'm saying is that there isn't the idea of somebody, some you know, white-bearded, white-bearded person with a pointing finger, so to speak.
 
 [00:55:56] Art Bell:  
 Yeah.
@@ -678,15 +684,18 @@ Wow!
 And not only that, but it aired to the hour because she was killed, murdered apparently, according to the coroner's report, at approximately 10 p.m. Eastern time, Eastern Standard time, and the movie was aired between 9 and 11 p.m. on May 17th of this year. So it was to the exact moment that she died.
 
 [01:04:04] Art Bell:  
-Okay, I'm curious. What has the reaction to the movie been like? Have you had a lot of people coming forward to you saying, "Oh my God, this is what I need. I need to talk to Dr. Goldberg. I need to get this or that worked out." What's the reaction been?
+Okay, I'm curious. What has the reaction to the movie been like? Have you had a lot of people coming forward to you saying, "Oh my God, this is what I need. I need to talk to Dr. Goldberg. I need to get this or that worked out." What's the reaction been like?
 
 [01:04:19] Bruce Goldberg:  
-Well, the reaction has been unbelievably positive. I mean, I'm even surprised, and I've been a television consultant for 15 years. When you're on the 11 o'clock news nationwide, you're going to get a variety of responses. All right, all right. Now, what I got was I really I don't. My secretary has not logged in any calls of people saying you're a jerk. I hate you. Goodbye. Or you know you're the devil reincarnate. I don't. I haven't gotten those. But most of those people wouldn't call me anyway. But what I've gotten was a vociferous response of very very nice people who of course want the therapy and want the experiences. What's very interesting about this is that this is what I want to talk about now for a few minutes.
+Well, the reaction has been unbelievably positive. I mean, I'm even surprised, and I've been a television consultant for 15 years. When you're on the 11 o'clock news nationwide, you're going to get a variety of responses. All right. Now, what I got was I really I don't. My secretary has not logged in any calls of people saying you're a jerk. I hate you. Goodbye. Or you know you're the devil reincarnate. I don't. I haven't gotten those. But most of those people wouldn't call me anyway. But what I've gotten was a vociferous response of very very nice people who of course want the therapy and want the experiences. What's very interesting about this is that this is what I want to talk about now for a few minutes.
 
 What I said on the news. Now this is a three-minute clip that went nationwide. I know you saw it in Las Vegas.
 
-[01:04:59] Bruce Goldberg:  
-Yes. The what happened was I discussed if you can recall the news clip. I discussed accessing the higher self, the superconscious mind level, perceiving the soul's awareness, perceiving its past and future lives, being able to change your future by empowerment, and what people responded to, as lovely as they were, and was so appreciative. This is one of the reasons why I did it, was that they said, you know, doctor, I've never in my entire life ever watched the eleven o'clock news and talk and had somebody talk about the superconscious mind on the eleven o'clock news, and they just never got it before. I mean, you know, it just never never came, especially from a credible source. And therefore, that was one of the main effects people got. Even those that, of course, many of them had their experiences and came to see me. I'm still getting lots of referrals from that. But what what they said was that we really appreciate you having the guts to go to say that, having that aired, and being willing to take that stand, fearing, you know, knowing that of the potential response. The response was all positive. I mean, and I knew it would be, but the point was that I have a certain cosmic purpose or sub cycle in this life of education, and I do not believe in education by, by shall we say, by eggshellness. I believe in education by confrontation and by doing whatever has to be done.
+[01:04:59] Art Bell:  
+Yes.
+
+[01:05:00] Bruce Goldberg:  
+The- what happened was I discussed if you can recall the news clip. I discussed accessing the higher self, the superconscious mind level, perceiving the soul's awareness, perceiving its past and future lives, being able to change your future by empowerment, and what people responded to, as lovely as they were, and was so appreciative. This is one of the reasons why I did it, was that they said, you know, doctor, I've never in my entire life ever watched the eleven o'clock news and talk and had somebody talk about the superconscious mind on the eleven o'clock news, and they just never got it before. I mean, you know, it just never never came, especially from a credible source. And therefore, that was one of the main effects people got. Even those that, of course, many of them had their experiences and came to see me. I'm still getting lots of referrals from that. But what what they said was that we really appreciate you having the guts to go to say that, having that aired, and being willing to take that stand, fearing, you know, knowing that of the potential response. The response was all positive. I mean, and I knew it would be, but the point was that I have a certain cosmic purpose or sub cycle in this life of education, and I do not believe in education by, by shall we say, by eggshellness. I believe in education by confrontation and by doing whatever has to be done.
 
 And the network was kind enough to they edited, of course, it down, but they left the sound bites in and the key points. So it was a very nice response and very appreciated. Even people who didn't come to see me just called in. I had calls from all over the country. People said, you know, I can't come to Los Angeles to see you, but you know, doctor, keep up the good work, and I'm really glad to hear what you did.
 
@@ -1412,7 +1421,7 @@ That I saw as the highest, and I can't say that I've really seen a big physical 
 See, that that's the point that you say future lives. You really were referring to age progression in this life, I assume.
 
 [01:53:09] Caller 13 (Joyce):  
-No, you had us go into like a future.
+No, you had us go into like a future lifetime.
 
 [01:53:11] Bruce Goldberg:  
 No, I did, but I mean what you're referring to right now. In order to see a change in this life,

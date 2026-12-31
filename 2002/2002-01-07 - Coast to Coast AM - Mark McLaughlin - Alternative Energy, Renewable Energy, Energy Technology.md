@@ -20,7 +20,13 @@ Yes. If I were the devil, first of all, yes. I would deceive everybody's mind.
 You would trick everybody.
 
 [00:19:30] Caller 1:  
-Yes, I would make them believe. What? That everything in the Bible is a lie, and I would make them believe that the Roman Catholics are the only ones in the world that have the truth.
+Yes, I would make them believe-
+
+[00:19:32] Art Bell:  
+What?
+
+[00:19:33] Caller 1:  
+That everything in the Bible is a lie, and I would make them believe that the Roman Catholics are the only ones in the world that have the truth.
 
 [00:19:43] Art Bell:  
 You would.
@@ -365,16 +371,22 @@ Yes.
 One thing I tried to do, I used this feature that's called rub. It's like a smear.
 
 [00:32:18] Art Bell:  
-It's rub. Yes, I know. And
+It's rub. Yes, I know about rub.
 
 [00:32:19] Caller 7 (Ron):  
-And I put it on its lowest setting, you know, like 1%.
+And, and I put it on its lowest setting, you know, like 1%.
 
 [00:32:24] Art Bell:  
-Barely rubbing.
+Barely rubbing, it would be called.
 
 [00:32:25] Caller 7 (Ron):  
-Yeah. And I went over the thing, over the UFO itself.
+Yeah.
+
+[00:32:26] Art Bell:  
+Yeah.
+
+[00:32:26] Caller 7 (Ron):  
+And I went over the thing, over the UFO itself.
 
 [00:32:28] Art Bell:  
 Yes.
@@ -1259,13 +1271,25 @@ I'm just wondering how it makes economic sense for them to do that.
 Oh well, I don't necessarily know that it actually does.
 
 [01:19:06] Art Bell:  
-Ah, yeah. So that means you pay a
+Ah, yeah.
 
-[01:19:09] Mark McLaughlin:  
-Surcharge on your fuel bills and your energy bills, and part of that money goes towards the utilities, public awareness campaigns, and things of that nature. See, I think it's the wrong. I mean, it's the nuts and bolts of the of a capitalist society to look it economically.
+[01:19:07] Mark McLaughlin:  
+You know, you know-
+
+[01:19:08] Art Bell:  
+So that means-
+
+[01:19:08] Mark McLaughlin:  
+But you pay a surcharge on your fuel bills and your energy bills, and part of that money goes towards the utilities, public awareness campaigns, and things of that nature. See, I think it's the wrong. I mean, it's the nuts and bolts of the of a capitalist society to look it economically.
 
 [01:19:30] Art Bell:  
-That is how I'm trying to look at it, and if it doesn't make an economic sense for them to do that, I mean, applaud them for doing it and so forth. But it's not going to be widespread. So right. So this kind of thing isn't going to be financially feasible, or is not financially really feasible, except in a special case like that. Yet, so how's anything going to change?
+That is how I'm trying to look at it, and if it doesn't make an economic sense for them to do that, I mean, applaud them for doing it and so forth. But it's not going to be widespread. So-
+
+[01:19:39] Mark McLaughlin:  
+Right.
+
+[01:19:40] Art Bell:  
+So this kind of thing isn't going to be financially feasible, or is not financially really feasible, except in a special case like that. Yet, so how's anything going to change?
 
 [01:19:52] Mark McLaughlin:  
 And here's one way: you get Congress. All right, I know this is a bad start. You get Congress to mandate that the U.S. government, which is the largest consumer of energy in this country, mandates that they have to buy 20% of their juice from renewable power sources. Once you do that, that means companies are going to start ramping up. This is what they did with the microprocessors and the silicon chips.
@@ -1391,13 +1415,19 @@ Right.
 Yeah, maybe it's not as cheap as it seems that coal is. If you don't consider all the other ramifications, but it doesn't mean it shouldn't be implemented.
 
 [01:24:50] Art Bell:  
-Yeah, I know. I know. I mean,
+Yeah, I know. I know. I'm just-
 
 [01:24:52] Mark McLaughlin:  
-You're playing devil's advocate, and that's fine with.
+I mean, you're playing devil's advocate, and that's fine with-
 
-[01:24:54] Art Bell:  
-Yes, I am. I don't have a problem with that. Well, unfortunately, though, I think in this case, I'm right. In other words, about what'll happen. I'm sorry, but I believe that I'm right. If you could present me with evidence that there was an economic reason to do something other than what we're doing, then we would do it. We would. Otherwise, we're dreaming and hope wishing and hoping.
+[01:24:55] Art Bell:  
+Yes, I am. I'm just-
+
+[01:24:56] Mark McLaughlin:  
+I don't have a problem with that.
+
+[01:24:57] Art Bell:  
+Well, unfortunately, though, I think in this case, I'm right. In other words, about what'll happen. I'm sorry, but I believe that I'm right. If you could present me with evidence that there was an economic reason to do something other than what we're doing, then we would do it. We would. Otherwise, we're dreaming and hope wishing and hoping.
 
 [01:25:20] Mark McLaughlin:  
 Okay, here you go. The world community all comes together, not the U.S., but the world community, and I know this is another pipe dream. The world community comes together, like they did with the Kyoto Protocol.
@@ -2048,19 +2078,31 @@ No. No. But I know some people that I respect highly who believe it's something 
 Well, I do too. I just thought you might have some insight.
 
 [01:49:19] Mark McLaughlin:  
-Yeah. No, I wish I had. You know, all this kind of inside information about all these wonderful things, and in a sense, it's well.
+Yeah. No, I wish I had. You know, all this kind of inside information about all these wonderful things, and in a sense, it's-
 
 [01:49:26] Art Bell:  
-If you did, you'd have to be killed. Oh, I tell you, sure. Oh, you'd have to be killed. Supposed to be immediately with prejudice, so that's why you don't have.
+Well, if you did, you'd have to be killed.
+
+[01:49:28] Mark McLaughlin:  
+Oh, I would tell you, sure.
+
+[01:49:29] Art Bell:  
+Oh, you'd have to be killed. Disposed of immediately with prejudice, so that's why you don't have.
 
 [01:49:34] Mark McLaughlin:  
 Hey, but once I got it out to all your listeners, then it wouldn't matter if you killed me.
 
 [01:49:38] Art Bell:  
-Ah, yes, it would, because then you couldn't go on other shows. Oh well, that could be. People would say, you know, just like
+Ah, yes, it would, because then you couldn't go on other shows.
+
+[01:49:42] Mark McLaughlin:  
+Oh, well, that could be.
+
+[01:49:42] Art Bell:  
+And people would say, you know, just like-
 
 [01:49:45] Mark McLaughlin:  
-I'm not talking about that either.
+Yeah, I'm not talking about that either.
 
 [01:49:46] Art Bell:  
 You would go where the carburetor that gets a thousand miles per gallon went.
@@ -2291,7 +2333,13 @@ Yeah, I. Yeah, you're right. I mean, I wasn't going that far, but you're right.
 All right, east of the Rockies, you're on the air with Mark McLaughlin. Hello.
 
 [02:01:30] Caller 13:  
-Hi, I was wondering why we stay Neanderthal when it comes to energy. I mean, yeah, we need to produce and get the better technologies, but I mean, like I live here in Florida. Why don't we try out wind power with the large windmills like they have over in Germany, Norway? Yeah, and over in Germany for heat at night where it's cold, they have those. I'm sure you've heard of them, Mark. Where it's like bricks and they've got them in a metal heating container. Well, through the night when the factories are shut down, yeah, the straw heats up, and then through the day there's no electric at all except for the factories.
+Hi, I was wondering why we stay Neanderthal when it comes to energy. I mean, yeah, we need to produce and get the better technologies, but I mean, like I live here in Florida. Why don't we try out wind power with the large windmills like they have over in-
+
+[02:01:50] Art Bell:  
+Germany?
+
+[02:01:50] Caller 13:  
+Norway? Yeah, and over in Germany for heat at night where it's cold, they have those. I'm sure you've heard of them, Mark. Where it's like bricks and they've got them in a metal heating container. Well, through the night when the factories are shut down, yeah, the straw heats up, and then through the day there's no electric at all except for the factories.
 
 [02:02:16] Mark McLaughlin:  
 Art'll tell you. He's been telling me all night. It's because you can get cheaper power from fossil fuels in Florida than you can from any other source.
@@ -2933,13 +2981,22 @@ Okay. If you use wind power and solar power to generate, split the water molecul
 Well, then you weren't listening because that's exactly what Mark McLaughlin said about what Mark an hour and a half ago.
 
 [02:32:13] Mark McLaughlin:  
-Yeah, we did talk about that.
+Yeah, we did talk about that. Yes.
 
-[02:32:14] Caller 23:  
-Yes. So, yes. I agree with him then.
+[02:32:16] Art Bell:  
+So, yes.
+
+[02:32:17] Caller 23:  
+I agree with him then.
 
 [02:32:18] Art Bell:  
-Understand, but it's still going to take, and this is what we're re-covering, that he apparently didn't listen to very carefully, a long period of time for it to become financially viable to do and to transfer our society, which is now absolutely dependent on fossil fuels, and will be for our lifetimes. Yes, I agree with you. I mean, it's something people have to understand. East of the Rockies, you're on the air. Hello.
+Understand, but it's still going to take, and this is what we're re-covering, that he apparently didn't listen to very carefully, a long period of time for it to become financially viable to do and to transfer our society, which is now absolutely dependent on fossil fuels, and will be for our lifetimes.
+
+[02:32:35] Mark McLaughlin:  
+Yes, I agree with you.
+
+[02:32:37] Art Bell:  
+I mean, it's something people have to understand. East of the Rockies, you're on the air. Hello.
 
 [02:32:42] Caller 24:  
 You were talking about numbers a little bit ago, and the one time that you mentioned numbers, it sounded like that it might be less time than you talk about the rest of the program. I mean, you said $10,000 would be about what the solar energy would cost, but that ought to be payable within eight years. I would say.

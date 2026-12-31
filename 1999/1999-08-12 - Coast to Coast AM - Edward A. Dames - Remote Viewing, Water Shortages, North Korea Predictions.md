@@ -566,7 +566,19 @@ Oh, we're running about 85% right now.
 You're right. I mean, you're right. That's a diabolical plan. You're right. Also, when you say that, if you have a few nuclear weapons, two or three or even four, the use of them would simply be suicidal. However, a wise political use of them would be to demonstrate your ability to deliver them to a great distance, and then you have
 
 [00:45:03] Edward A. Dames:  
-Without causing war, without attacking a country, international waters. Of course, it's unthinkable that a developed country would do that, knowing what we know today. And yet, five decades ago, we were doing it.
+Without causing war.
+
+[00:45:05] Art Bell:  
+Without caus- That's right, that's right.
+
+[00:45:06] Edward A. Dames:  
+Without attacking a country,
+
+[00:45:08] Art Bell:  
+Absolutely.
+
+[00:45:09] Edward A. Dames:  
+International waters. Of course, it's unthinkable that a developed country would do that, knowing what we know today. And yet, five decades ago, we were doing it.
 
 [00:45:18] Art Bell:  
 We were. It's true.
@@ -1037,13 +1049,31 @@ Yes.
 And we crossed some of the same people. He's the second person that's disappeared out of my life. Another esteemed scientist, a Blair Newman, that a lot of people on the WELL should perk their ears up to that name. There was a lot of speculation regarding his death too. He supposedly committed suicide about four hours after I left him, he said he was in fear of his life, and I had taken some of the technology that we were working on, and he had just bought a dune buggy and was talking about bombing around on the dunes. And then four to eight hours later, he supposedly committed suicide. I had his autopsy report and everything. And then I was working with Taylor Kramer, and two days after I had my last meeting with Taylor, he disappeared. And it looks like I was, and I believe he was to some degree, although I haven't been able to pin it down. The FBI has not been forthcoming with any information for me regarding some of the Asians that are involved with Johnny Chung, John Huang, the technology transfer, a lot of the same things that John Nolan had spoke of, and the 3,000 Chinese front companies. And I know that, Mr. Dames, you had said that there was some nefarious characters involved, and you believed that his death was not just a - what did they determine that he just drove off a cliff and killed himself or something. I don't know.
 
 [01:24:24] Edward A. Dames:  
-It's undetermined. We knew as remote viewers he died in his van in the environs of L.A., but personally, I made the mistake of saying his body was in Montana because the elements that he was involved in had killed someone and buried them in Montana, and I personally slipped onto that. I was dealing with two other missing children at the time, so that was my mistake. But we know he was being blackmailed. That we know, and we have details about that that we don't want to make public because of the request of his family.
+It's undetermined. We knew as remote viewers he died in his van in the environs of L.A., but personally, I made the mistake of saying his body was in Montana because the elements that he was involved in had killed someone and buried them in Montana, and I personally slipped onto that. I was dealing with two other missing children at the time, so that was my mistake. But we know he was being blackmailed. That we know, and we have details about that that we don't want to make public because-
+
+[01:24:55] Caller 2:  
+Well, you're going to-
+
+[01:24:55] Edward A. Dames:  
+Of the request of his family.
 
 [01:24:56] Caller 2:  
 I know you're going to be in China. I have not been able to talk to Kathy Kramer yet. I hope to be able to find her once again.
 
 [01:25:04] Edward A. Dames:  
-Well, that's a sister, but there's also a wife and two children involved too. So sometimes you let a dead horse lie.
+Well, that's a sister, but there's also a wife and two children involved too. So
+
+[01:25:08] Caller 2:  
+Well-
+
+[01:25:08] Edward A. Dames:  
+Sometimes-
+
+[01:25:09] Caller 2:  
+That technology-
+
+[01:25:10] Edward A. Dames:  
+Sometimes you let a dead horse lie.
 
 [01:25:11] Caller 2:  
 That technology, for my information, and this comes out of EE Times May 25th article that China is now heavily involved in using, along with a couple of major American companies that I had referenced out of the Forbes magazine article of May 17th. So while you're over there, I don't know if that gives you.
@@ -2030,7 +2060,13 @@ But that's the only one that I've rolled across.
 Did you ever get to see The Seventh Sign? I think we talked.
 
 [02:09:13] Edward A. Dames:  
-Someone I have not sent a thank you to someone who sent that to me in California. I've still got his name and my email, but I want to say thank you. Somebody did send it. I did get a chance to watch it.
+Someone I have not sent a thank you to someone who sent that to me in California. I've still got his name and my email, but I want to say thank you. Somebody did send it to me,
+
+[02:09:25] Art Bell:  
+You did-
+
+[02:09:25] Edward A. Dames:  
+And I did get a chance to watch it.
 
 [02:09:26] Art Bell:  
 Oh, you have watched it.
@@ -2156,7 +2192,13 @@ And I was watching up in the sky and this triangular object. It had. I mean, I c
 Tonight?
 
 [02:13:42] Caller 17:  
-Tonight, I was seeing. I thought I was seeing things, but it just moved slowly, and it would. It didn't look like airplane lights. They weren't blinking or anything. Just looked like stars. Three stars in a perfect triangle, just moving across the sky.
+Yes.
+
+[02:13:43] Art Bell:  
+Tonight?
+
+[02:13:44] Caller 17:  
+And I thought I was seeing things, but it just moved slowly, and it would. It didn't look like airplane lights. They weren't blinking or anything. Just looked like stars. Three stars in a perfect triangle, just moving across the sky.
 
 [02:13:58] Art Bell:  
 Welcome to the club.
@@ -2234,7 +2276,13 @@ No, you don't. No, you don't.
 I mean, what?
 
 [02:17:15] Edward A. Dames:  
-A real experience, a very real experience. You're actually sharing that particular reality, that pattern of information, and you become part of that event. For instance, your friend, if he had really effectively astral traveled to Cheyenne Mountain,
+A real experience.
+
+[02:17:17] Caller 18 (Gordon):  
+What?
+
+[02:17:17] Edward A. Dames:  
+A very real experience. You're actually sharing that particular reality, that pattern of information, and you become part of that event. For instance, your friend, if he had really effectively astral traveled to Cheyenne Mountain,
 
 [02:17:32] Caller 18 (Gordon):  
 Right,
@@ -2243,22 +2291,28 @@ Right,
 Would become part of that moment in time of Cheyenne Mountain, so that I, as a technical remote viewer, remote viewing Cheyenne Mountain at that specific time, would detect this other presence and be able to track it back to your friend lying in the bed, sitting in the chair, or something else like that, knowing that there's a presence there that is a person who's out of body.
 
 [02:17:55] Caller 18 (Gordon):  
-But there's no detection stuff.
+But there's no detection stuff that-
 
 [02:17:59] Edward A. Dames:  
 No, there is not.
 
 [02:18:00] Caller 18 (Gordon):  
-Where they - those - you astrally project, you won't be detected.
+That where they - those - you astrally project, you won't be detected.
 
 [02:18:03] Edward A. Dames:  
-No, no, there's no. Now another human being who is very, very psychically attuned could know.
+No, no, there's no. Now another human being who is very, very psychically attuned
 
 [02:18:10] Caller 18 (Gordon):  
-Yeah,
+I understand that.
+
+[02:18:10] Edward A. Dames:  
+Could know.
+
+[02:18:11] Caller 18 (Gordon):  
+Yeah, I-
 
 [02:18:11] Edward A. Dames:  
-I could know.
+They could know.
 
 [02:18:12] Caller 18 (Gordon):  
 All right, I'm a yogi and I've had experience with that. I just wondered about you know it's probably just a rumor. Well, I really enjoy your show very much.

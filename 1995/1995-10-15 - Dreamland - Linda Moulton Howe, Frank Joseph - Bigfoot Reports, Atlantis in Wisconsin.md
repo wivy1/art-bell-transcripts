@@ -697,7 +697,13 @@ No,
 But that. What is? Do you happen to know, Frank, Nibiru?
 
 [01:09:54] Frank Joseph:  
-No, no, I have no idea. But to follow up on what you said earlier about the chances of a collision with the Earth, many of your listeners are probably familiar with something called Barringer Crater. It's called Meteor Crater out in the Southwest, and it's about a mile across. It was caused by a meteor, which scientists, by the way, for almost 100 years denied was caused by a meteor, and the date for that was always very, very vague. They thought it would happen maybe 20 or 50 or 100,000 years ago. Well, most recent dating for that, through simple stratigraphy, has shown that that impact, which took place, and you can see visit Meteor Crater now in Barringer, was caused only 2,700 years ago. Now that's not very long time ago.
+No, no, I have no idea. But to follow up on what you said earlier about the chances of a collision with the Earth, many of your listeners are probably familiar with something called Barringer Crater. It's called Meteor Crater out in the Southwest, and it's about a mile across. It was caused by a meteor, which scientists, by the way, for almost 100 years denied was caused by a meteor, and the date for that was always very, very vague. They thought it would happen maybe 20 or 50 or 100,000 years ago. Well, most recent dating for that, through simple stratigraphy, has shown that that impact, which took place, and you can see visit Meteor Crater now in Barringer, was caused only 2,700 years ago. Now
+
+[01:10:35] Art Bell:  
+Ooh.
+
+[01:10:35] Frank Joseph:  
+That's not very long time ago.
 
 [01:10:37] Art Bell:  
 No, it's not.

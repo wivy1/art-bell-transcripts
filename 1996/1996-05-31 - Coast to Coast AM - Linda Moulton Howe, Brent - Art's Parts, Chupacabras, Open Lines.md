@@ -1064,9 +1064,10 @@ Kansas City, Missouri.
 [01:35:53] Art Bell:  
 Yes, sir.
 
-[01:35:54] Art Bell:  
+[01:35:54] Caller 7:  
 Turn the radio down.
 
+[01:35:56] Art Bell:  
 Turn it off, actually.
 
 [01:35:57] Caller 7:  
@@ -1400,7 +1401,19 @@ Who is he referring? Who are you referring to?
 Another talk host named Tom Leykis.
 
 [01:52:14] Caller 14:  
-Oh, he's just a loser who makes fun of Art and all the listeners. Anyways, Linda, regarding if I can move to the chupacabra, I'm sorry to change topics. Is there any relation between the chupacabra and Howard Stern and Baba Booey?
+Yeah, he-
+
+[01:52:14] Linda Moulton Howe:  
+Oh.
+
+[01:52:15] Caller 14:  
+He's just a loser who makes fun of Art and all of us
+
+[01:52:17] Linda Moulton Howe:  
+Oh.
+
+[01:52:17] Caller 14:  
+listeners. Anyways, Linda, regarding if I can move to the chupacabra, I'm sorry to change topics. Is there any relation between the chupacabra and Howard Stern and Baba Booey?
 
 [01:52:30] Art Bell:  
 Yes, there absolutely is. They look a lot alike. West of the Rockies, you're on the air with Linda Moulton Howe.
@@ -1412,10 +1425,10 @@ Hi, Art. My name is Mike, and my request is to. Not too long ago, I heard you ta
 Are you referring to my report?
 
 [01:52:57] Caller 15 (Mike):  
-Yeah, Linda's. Yeah. Yeah,
+Yeah, Linda's. Yeah.
 
 [01:52:58] Linda Moulton Howe:  
-Well, that was in Puerto Rico.
+Yeah, well, that was in Puerto Rico.
 
 [01:53:00] Caller 15 (Mike):  
 In Puerto Rico. What my request was is that would it be possible for you to communicate with someone in the Cousteau Society and maybe communicate with someone in the expedition and interview them live on the radio.
@@ -1676,10 +1689,10 @@ Okay. I'm calling about that chupa-
 Chupacabra.
 
 [02:17:05] Caller 19:  
-Yeah. I had a incident last year. We were camping down by a river on our property, and my family were all sitting around the fire. And all of a sudden, I got this really weird feeling. The hair went up on my back and of my neck, and. Good.
+Yeah. I had a incident last year. We were camping down by a river on our property, and my family were all sitting around the fire. And all of a sudden, I got this really weird feeling. The hair went up on my back and of my neck, and-
 
 [02:17:34] Art Bell:  
-I didn't want to think of you with hair on your back.
+Good. I didn't want to think of you with hair on your back.
 
 [02:17:36] Caller 19:  
 No, and I'm kind of nervous here. Anyhow, I could smell like hair or body. Anyhow,
@@ -2427,13 +2440,13 @@ Okay, and I want to comment about the chupacabra.
 Yes,
 
 [02:56:39] Caller 34 (Mark):  
-You know that thing. It does look real, but I had a I thought the eyeballs on it looked to be kind of dry, and I was wondering. I kind of questioned the truthness of the photo.
+You know that thing. It does look real, but I had a I thought the eyeballs on it looked to be kind of dry, and I was wondering. I kind of questioned the truthness of the photo. Yeah.
 
 [02:56:55] Art Bell:  
 Well, I have no way of verifying or that it is a hoax or real or anything else, sir? It was given to me. I didn't take it.
 
-[02:57:03] Caller 34 (Mark):  
-Okay, thanks a lot.
+[02:57:02] Caller 34 (Mark):  
+Mm-hmm. Okay, thanks a lot.
 
 [02:57:04] Art Bell:  
 You're welcome, sir. Little Rock, Arkansas, President's home, west of the Rockies. You're on the air. Hello.
@@ -2730,19 +2743,25 @@ Hello, Art.
 Hi.
 
 [03:11:38] Caller 41:  
-Whatever happened with Steve from Salt Lake City? Remember the guy that said his kids were up there in the
+Whatever happened with Steve from Salt Lake City? Remember the guy that said his kids were up there in the-
 
 [03:11:46] Art Bell:  
-Right. Right. I've got his number, and we're going to get back in touch with him. So nothing else yet, but we will. He's a trucker, and he's in and out.
+Right.
+
+[03:11:47] Caller 41:  
+In the compound?
+
+[03:11:47] Art Bell:  
+Right. I've got his number, and we're going to get back in touch with him. So nothing else yet, but we will. He's a trucker, and he's in and out.
 
 [03:11:57] Caller 41:  
 Hard to reach.
 
 [03:11:58] Art Bell:  
-Yeah. Okay.
+Yeah. Mm-hmm.
 
-[03:12:00] Caller 41:  
-Another question is, oh boy, on the air. Help me.
+[03:11:59] Caller 41:  
+Okay. Another question is, oh boy, on the air. Help me.
 
 [03:12:10] Art Bell:  
 You've lost it, haven't you?
@@ -2889,7 +2908,7 @@ Yes.
 In Phoenix, listen. You know, when I wrote that email thing to you, I was under a lot of pressure. I want to get this clear. I was being a little sarcastic, and I think about that. I'm one of your biggest admirers, and I hope you still realize that. I'm a sensitive guy. After I do, I was under a lot of pressure because I didn't know how to do it. You know, I'm not computer literate.
 
 [03:18:44] Art Bell:  
-I see. Well, we're all under pressure.
+I see. Well, we're all under pressure, Steve, I-
 
 [03:18:46] Caller 46 (Steve):  
 Let me finish my thought. I've got something else real quick. Yeah, we're all under a lot of pressures, right? Last night, I felt like, whoa, man! After listening to the major,

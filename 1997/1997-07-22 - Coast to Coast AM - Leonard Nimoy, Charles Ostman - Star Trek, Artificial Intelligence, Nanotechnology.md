@@ -365,10 +365,10 @@ Well, I just wanted to thank you for your show, and I know you get a lot of heat
 And hey, look, Heat is my middle name. Thank you very much for the call. Yeah, it is the truth. Yeah, I get in all kinds of trouble all the time. But my attitude is, oh well, I get in trouble because people don't understand my sense of humor. I get in trouble for the subjects I cover. I get in trouble for the way I cover them, and ah, you know, life is short, and I'm going to keep doing it my way. We'll see what happens. First-time caller line, you're on the air. Good morning.
 
 [00:32:12] Caller 2:  
-Yes, Art Bell.
+Yes, Art Bell?
 
 [00:32:13] Art Bell:  
-That would be
+That would be me.
 
 [00:32:16] Caller 2:  
 And I've listened to your show for the last four years, and I really like it because I believe that you're a seeker of the truth, and I really like that about your show. And in the last 27 years, I've had five premonitions, and the first four of them came true.
@@ -647,16 +647,10 @@ No, what I said. What about them?
 I know. It's like.
 
 [00:50:38] Art Bell:  
-No, no, no, no.
-
-[00:50:39] Caller 5 (Colin):  
-No,
-
-[00:50:40] Art Bell:  
-I'm using about.
+No, no, no, no. No, I'm using "about" and I shouldn't be.
 
 [00:50:41] Caller 5 (Colin):  
-I should be. I know these. Okay, okay.
+I know these- Okay, okay.
 
 [00:50:42] Art Bell:  
 Tell me the story.
@@ -1280,10 +1274,10 @@ And we have like those black helicopters, like Apaches or something.
 Right.
 
 [01:16:47] Caller 12:  
-They're flying around our airport, all kinds of stuff. But yeah, we're seeing them like all over the place. They're like menacing. These things are like scaring people. Yeah, but yeah,
+They're flying around our airport, all kinds of stuff. But yeah, we're seeing them like all over the place. They're like menacing. These things are like scaring people. Dogs are hiding under cars and stuff.
 
-[01:16:56] Art Bell:  
-But now wait a minute. Now I've been hearing about this now for years. Black helicopters, and I always ask people, has one yet injured anybody? Has one yet killed anybody? Has one yet strafed or hurt in any way any of the civilian population, have they? No.
+[01:16:55] Art Bell:  
+Yeah, but, yeah, but now wait a minute. Now I've been hearing about this now for years. Black helicopters, and I always ask people, has one yet injured anybody? Has one yet killed anybody? Has one yet strafed or hurt in any way any of the civilian population, have they? No.
 
 [01:17:17] Caller 12:  
 Well, I had a friend who said that one night one came over his car, but I mean, you know, this guy, he's a little wild. But he said it came over his car, yeah, and it like his car just like stuck, like there's a huge solenoid put over it or something, and then all of a sudden there was like a spray came down on his car. It was like it got wet, like it was raining.
@@ -1751,7 +1745,13 @@ Right.
 And I said, yes, that technology is possible. I know how to do it. Here's my way of developing a system that would have that capacity. And turns out somebody else picked up the contract. In fact, turns out they're located in France. I mean, the company that did this work. So in other words, there are already people out there-not perhaps in this country, but in other countries around the world-who are very, very robustly trying to sort of establish it as a matter of policy. Now, as another
 
 [01:53:24] Art Bell:  
-Trying, but eventually, Charles, when the number of neural connections becomes sufficiently large,
+Trying, but eventually, Charles,
+
+[01:53:27] Charles Ostman:  
+Yeah.
+
+[01:53:27] Art Bell:  
+When the number of neural connections becomes sufficiently large,
 
 [01:53:31] Charles Ostman:  
 Yes,
@@ -2093,7 +2093,7 @@ Sure,
 But-
 
 [02:14:41] Caller 14 (Brian):  
-You got it. There's no answer.
+You got it. There's no way I-
 
 [02:14:42] Art Bell:  
 Has it occurred to you that you're in front of a national radio audience?
@@ -2513,10 +2513,10 @@ What the caller you thought he said gay? I could have sworn he said day people, 
 You know what? Maybe you're. Oh gosh, I hope you're right. I could have sworn he said gay.
 
 [02:38:45] Caller 19 (Roger):  
-I think you said gay.
+No, I think you said day, 'cause, you know-
 
 [02:38:47] Art Bell:  
-Day people. Maybe. You know what? That makes sense. I apologize for that call. I bet you're right. Day people.
+Day people. Maybe. You know what? That makes sense. I apologize for that call. I bet you're right. Day people. And here I-
 
 [02:38:53] Caller 19 (Roger):  
 Most of them are day people, though.
@@ -2714,10 +2714,10 @@ Oh, I really love trains. I once got had an opportunity. I rode all the way from
 Canadian Rail.
 
 [02:46:06] Art Bell:  
-Oh, let me tell you, it was one to be
+Oh, let me tell you, it was one-
 
-[02:46:08] Caller 21 (Steve):  
-Fantastic.
+[02:46:07] Caller 21 (Steve):  
+Oh, it's supposed to be fantastic.
 
 [02:46:08] Art Bell:  
 Absolutely, one of the most beautiful trips I've ever taken in my whole life.

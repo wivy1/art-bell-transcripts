@@ -237,8 +237,8 @@ Very hi. It's so nice to talk to you. What a surprise! I didn't think I'd get th
 [00:24:36] Art Bell:  
 That's how it works.
 
-[00:24:38] Caller 5 (Donna):  
-That's how it works. Anyway, I wanted to tell you a really cute bee story, but first of all, I just want to say that I love the bees very much, and I'm very sad that they're kind of going away.
+[00:24:37] Caller 5 (Donna):  
+Anyway. That's how it works. Anyway, I wanted to tell you a really cute bee story, but first of all, I just want to say that I love the bees very much, and I'm very sad that they're kind of going away.
 
 [00:24:49] Art Bell:  
 Mm-hmm.
@@ -361,10 +361,16 @@ Wow.
 Yeah. And one of the great examples they give: 100 femtoseconds, for instance, if you're traveling at the speed of the light, a speed of light, 100 femtoseconds is the time it takes you to cross a human hair. I thought you'd like that.
 
 [00:29:21] Art Bell:  
-That is pretty cool. I don't know why, but it is.
+That is pretty cool.
+
+[00:29:22] Caller 6:  
+Yeah.
+
+[00:29:22] Art Bell:  
+I don't know why, but it is.
 
 [00:29:23] Caller 6:  
-No, no. I mean, it's a sort of you know, like off topic, but like open lines are.
+Yeah. No, no. I mean, it's a sort of you know, like off topic, but like open lines are totally-
 
 [00:29:27] Art Bell:  
 Well, no, that's right. It's open lines. Is this an offshoot of nanotechnology somehow?
@@ -787,7 +793,13 @@ Okay, there is a professor now. I perhaps I should back up a little bit. You're 
 Well, it would just get species protection for them. The first thing, I guess, I have to back up a little bit. The first thing I ever did when I came back with this evidence and I believe the species was real is I went to forestry officers and I went to scientists because I knew I had to keep my research like confidential because people will go out there and kill these animals. They're worth millions. So I went to forestry officers. I went to government legislated bodies, and they will do nothing to assist you. They can't because a forestry officer is like a police officer, and a police officer can't give you a ticket for wearing a seatbelt unless there's a seatbelt law, and that's exactly the way forestry because that's who I ideally would like to do this with. They're forestry officers that have helicopters and thermal gear and the ability to do this, and they will do absolutely nothing to assist me. So once there's government legislated protection for this species, they have to do something because it's now law. And once I can get them behind me, I mean, things will just start flowing like there's no tomorrow. But I want the forestry officers to help me prove these animals exist. And
 
 [00:52:18] Art Bell:  
-Okay, well, let me ask you this: I have not yet seen your video, but if I were to be able to see your video, Todd, would it be conclusive evidence that this really is a creature? Well, I guess no video would be conclusive evidence, but would I come away convinced that I'm looking at a real creature and not a guy in a suit?
+Okay, well, let me ask you this: I have not yet seen your video, but if I were to be able to see your video, Todd,
+
+[00:52:26] Todd Standing:  
+Mm-hmm.
+
+[00:52:26] Art Bell:  
+Would it be conclusive evidence that this really is a creature? Well, I guess no video would be conclusive evidence, but would I come away convinced that I'm looking at a real creature and not a guy in a suit?
 
 [00:52:40] Todd Standing:  
 When you actually, when all the evidence comes out about my video three, which I haven't released yet, yeah, you'll believe because now what's actually happened is there we have this whole scientific body called kinetics, kineticists, who are experts on the physics of motion and what it takes, you know, how many newtons of force it takes to move a certain distance. I had a kineticist analyze my video three, and every time, again, when you watch a video, it's a man in a suit or it's a new species of primate because there's no other animal on the planet besides humans that are truly bipedal. Everything else is a form of quadruped, even gorillas are knuckle walkers. So when you watch this video, just as a layman, you'll look at it and you'll say, okay, that's obviously a bipedal animal. It's running on two feet. Well, this kineticist, when he first saw my information, he said, "Okay, well, I'll analyze this man." When he came back, he said, "That's not a man." And I said, "Well, what do you know?" He said, "Well, because in my analysis, the fastest man on the planet could not have done that in 24 seconds, and I just saw that animal do it in 17 seconds." So he phoned FAVA, who had my video analyzed, and they said, "That's raw footage. There's nothing, no augmentation of any kind." If that's raw footage, if that is a man in a suit, he ran it faster than the fastest man on the planet could have. Therefore, it takes out the whole man in a suit thing, which you would think is very exciting and just great information. But to me, I'm beyond that. Like I'm looking for a new domicile. I'm going to go shoot another video. I'm going to get more physical evidence. I'm going to get protection for the species. I need scientists involved to assist me in different areas of their specialty fields, and I'm just going to keep going forward with this. Video three is significant evidence, and once I get a kineticist to come forward and speak in my documentary, that'll be very significant.
@@ -826,7 +838,7 @@ Absolutely. Well, I can get within 50 yards of one of these animals, absolutely.
 Well, I would think that clear daytime high definition video would be better than anything in the thermal realm you could possibly get, wouldn't it?
 
 [00:57:17] Todd Standing:  
-Absolutely, yes. But I mean, for our own analysis and our own understanding of the species, thermal gear would help us understand what they're doing at night and if they are actually coming around and how they are manipulating and doing things. But the HD would absolutely be, and I wouldn't come back unless I had that. So and I absolutely need that evidence. And I
+Absolutely. But I mean, for our own analysis and our own understanding of the species, thermal gear would help us understand what they're doing at night and if they are actually coming around and how they are manipulating and doing things. But the HD would absolutely be, and I wouldn't come back unless I had that. So and I absolutely need that evidence. And I
 
 [00:57:37] Art Bell:  
 And you absolutely know how to go back and get it.
@@ -1785,6 +1797,9 @@ Yeah, I'm not clear. You were inside or outside?
 
 [02:24:25] Caller 19 (Bill):  
 I was inside, right? And you go up the hill, and I don't know if that's the San Gabriel Mountains or something. It's been a while now, or what? You know, just right at the foothill of the mountains there. I think the Marx Brothers used to own it or something. I checked it out, did some internet research like the next day, and said that there's people that had seen Yetis and stuff up there. But yes, so I woke up and I was making contact with this, and I was inside sleeping on the couch, and it was looking in like it was trying to check out. You know, we are new to the area, so maybe just trying to figure out, you know, what we're doing there. You know, new people in his area there, right? So he just wanted to see what was going on, so he came checked it out, and like I said, I was squinting and I was trying to see it, just terrified. And after about you know 60 seconds, it just walked away, you know. And I was up for the next four or five hours, terrified. You know, I was on the couch, I couldn't get off the couch until my brother woke up in the morning with me, and you know, I'm telling him the story. And my sister said, you know, she's seen lots of weird stuff there, and she has since moved from that house because there's so much kind of weird stuff going on around there. So just kind of that was my encounter. Like I said, it didn't look like a beast of any kind. It looked like a native that was like nine to ten feet tall.
+
+[02:25:37] Todd Standing:  
+Mm-hmm.
 
 [02:25:37] Art Bell:  
 Okay, Bill. I listen. I appreciate the story, Todd. How many reports do you get of these creatures? Certainly, they stay away from civilization for the most part. But occasionally, I suppose they brush up against it, or if something new is built, as was the case there, maybe they check it out. Are there many reports of that?

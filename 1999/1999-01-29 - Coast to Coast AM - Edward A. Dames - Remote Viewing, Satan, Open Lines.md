@@ -1100,7 +1100,13 @@ No. Not for the collective unconscious. For the collective for humanity as a gro
 All right. But there is hope for the individual.
 
 [02:04:16] Edward A. Dames:  
-You as an individual can choose if you're armed with the right information. That's why remote viewing is so important to not participate in that event. See,
+You as an individual can choose if you're armed with the right information. That's why remote viewing is so important to not participate in that event.
+
+[02:04:27] Art Bell:  
+Huh.
+
+[02:04:28] Edward A. Dames:  
+See?
 
 [02:04:30] Art Bell:  
 I-
@@ -1286,7 +1292,7 @@ Yeah, it's the old Appalachian, the poor man's H bomb. It really is. Is It is a 
 Yeah, I know. You know, the United States. It is rumored back channel told Iraq during the last big one that if they used biological weapons or chemical weapons, we would respond with nuclear weapons. But Ed, if a plague began spreading in some major city and quickly began spreading across this nation and the face of the globe, who you going to bomb? Where are you going to aim your ICBMs?
 
 [02:33:31] Edward A. Dames:  
-That's exactly why the devil appears to be sitting on as a pet project a biological warfare facility for just that reason. Because, for instance, if you don't know, then what would be the backlash in Israel of just this assassination if the Israelis were not sure of who masterminded it and carried executed it?
+That's exactly why the devil appears to be sitting on as a pet project a biological warfare facility for just that reason. Because, for instance, if you don't know, then what would be the backlash in Israel of just this assassination if the Israelis were not sure of who masterminded it and carried it- executed it?
 
 [02:33:54] Art Bell:  
 Well, if it was all-
@@ -1666,6 +1672,9 @@ If these- you mentioned these two beings, the devil and the other one?
 [03:26:23] Edward A. Dames:  
 The other one, I don't have a name for.
 
+[03:26:23] Art Bell:  
+Sa- Satan.
+
 [03:26:26] Caller 1:  
 Okay, if they are listening to you right now, what would you say to them?
 
@@ -1694,7 +1703,10 @@ Why would I say nothing?
 Yes, why would you say nothing if you actually could be heard?
 
 [03:26:45] Edward A. Dames:  
-Because I could have no interest and nothing I could say would have an impact, and I have no desire to engage the enemy in discussion. Ah.
+Because I could have no int- there's nothing I could say would have an impact, and I have no desire to engage the enemy in discussion.
+
+[03:26:55] Caller 1:  
+Ah.
 
 [03:26:56] Art Bell:  
 How's that for an answer, and a pretty good one too.
@@ -1802,7 +1814,10 @@ Okay.
 My question is, what about card-carrying Church of Satan members? In your view, no pun intended. Maybe literally. Can they change their minds, or will their souls be lost and extinguished, as you mentioned before? And if they can change their mind, do you feel that Christianity is the only out?
 
 [03:31:34] Art Bell:  
-All right. Well, one at a time.
+All right. Well, one at a time. The fir-
+
+[03:31:35] Caller 3:  
+Okay.
 
 [03:31:35] Edward A. Dames:  
 I don't think that the card-carrying members of the Church of Satan, all of them or most of them, are committing any sin. I don't think they. I realize what they're doing, and if that's the case, then they're really they're not conscious of committing sin. The ones that do, if there's torture of children involved or torture of adults,

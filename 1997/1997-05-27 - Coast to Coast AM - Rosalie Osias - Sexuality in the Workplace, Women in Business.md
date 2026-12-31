@@ -2518,7 +2518,7 @@ You do now, but you had to leave your company to do it. You can't. But I would n
 Sure, we can. We have a lot of money. Sure, we have a lot of money. Don't you understand?
 
 [02:42:29] Caller 19:  
-We have a lot of support system out here for women. People can get-
+We have a lot of support system out here for women. People can get small business loans-
 
 [02:42:33] Rosalie Osias:  
 Oh, support that, but I don't need support system. See, that's the difference between me and you. The women out there still need a support system. I don't need one. I have enough money. I don't need support systems. No one's got to help me out.

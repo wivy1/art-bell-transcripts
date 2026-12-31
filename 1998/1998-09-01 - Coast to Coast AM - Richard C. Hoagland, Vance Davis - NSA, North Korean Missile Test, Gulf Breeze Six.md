@@ -44,10 +44,10 @@ I did, yes.
 And go in and ask about the meeting at the Old Navy stores, and you know, so I kind of agree with this factor. What's the latest on Old Navy? The whole thing struck people as really strange and odd and bizarre, but it's like there was something to it.
 
 [00:02:34] Richard C. Hoagland:  
-Well, when they got into the inner telephone system, they found even stranger things, if you remember. And this was all triggered the night of the Phoenix Lights, March 13 of last year, the same night that President Clinton had something happen to him, you know, 2,000 miles away in Florida. And we have seen not only publicly a series of these commercials, but you remember the Indianapolis 500 when Old Navy entered a car.
+Well, when they got into the inner telephone system, they found even stranger things, if you remember. And this was all triggered the night of the Phoenix Lights, March 13 of last year, the same night that President Clinton had something happen to him, you know, 2,000 miles away in Florida. And we have seen not only publicly a series of these commercials, but you remember the Indianapolis 500 when Old Navy entered a car? You know, a major-
 
-[00:03:01] Art Bell:  
-No, a. You know what I do? I remember seeing the car.
+[00:03:02] Art Bell:  
+You know what? I do. I remember seeing the car and seeing Old-
 
 [00:03:04] Richard C. Hoagland:  
 You remember the number of the car?
@@ -479,10 +479,10 @@ The background that Vance is describing, although you know he had a normal child
 Well, let me give you something, gentlemen, that I learned later from certain officers within the NSA and within the Army. I got a security clearance six weeks into basic training, a top secret security clearance.
 
 [00:22:09] Art Bell:  
-So you must have been picked way back then, is what you're suggesting, right?
+So you must have been picked way back then, is what you're suggesting, really.
 
 [00:22:12] Vance Davis:  
-They're telling me the for that to happen with someone that has no and family that has no security clearances within them. Okay, Art.
+They're telling me, for that to happen with someone that has no- and family that has no security clearances within them. Okay, Art?
 
 [00:22:20] Art Bell:  
 Yes,
@@ -1028,10 +1028,16 @@ That is a very correct assumption and assessment, Art. Art, let me take a stab a
 I know.
 
 [00:50:38] Richard C. Hoagland:  
-This spring, with the help of this audience listening tonight, we got three sets of images, and the lies and the deception and the double dealing on those images would fill ten history books. With people like Van Flandern on the one hand saying it's a billion to one now that they're not natural, you have the official government line: it's all over; it's tricks of light and shadow. End of discussion. And for a lot of people not in the fray, they believe we're right or we're wrong, and they're right. But there are other things going to come. Let me give you my take. All right, you asked a very perceptive question a while ago, and that was if what Vance is discussing tonight is accurate, if there were missiles fired across Tokyo to either you know disinter or to attack a target or hit a nuclear reactor, and someone revealed that information, I'll advance tonight on he and me last night.
+This spring, with the help of this audience listening tonight, we got three sets of images, and the lies and the deception and the double dealing on those images would fill ten history books. With people like Van Flandern on the one hand saying it's a billion to one now that they're not natural, you have the official government line: it's all over; it's tricks of light and shadow. End of discussion. And for a lot of people not in the fray, they believe we're right or we're wrong, and they're right. But there are other things going to come. Let me give you my take. All right, you asked a very perceptive question a while ago, and that was if what Vance is discussing tonight is accurate, if there were missiles fired across Tokyo to either you know disinter or to attack a target or hit a nuclear reactor,
+
+[00:51:31] Art Bell:  
+Mm.
+
+[00:51:31] Richard C. Hoagland:  
+And someone revealed that information, à la Vance tonight, and he and me last night.
 
 [00:51:36] Art Bell:  
-Somebody's in
+Somebody's in deep-
 
 [00:51:37] Richard C. Hoagland:  
 Dames said somebody would be in jail. Let me tell you why that's not happening.
@@ -1082,13 +1088,19 @@ Yep.
 Yep.
 
 [00:53:19] Richard C. Hoagland:  
-So the fact that that did not happen means that the preservation of the secrecy on the internal war supersedes everything on both sides, and it's not just two sides; it's more than two sides. That being the case, I can give you more sources in addition to Vance, who have called us, who we talked to, some with you know voice changers that tell paranoid, who are telling similar stories.
+So the fact that that did not happen means that the preservation of the secrecy on the internal war supersedes everything on both sides, and it's not just two sides; it's more than two sides. That being the case, I can give you more sources in addition to Vance, who have called us, who we talked to, some with you know voice changers, that's how paranoid, who are telling similar stories. And when I said-
 
 [00:53:44] Art Bell:  
-With regard to the Korean incident,
+With regard to the Korean incident?
 
 [00:53:47] Richard C. Hoagland:  
-No, this is earlier. All right. When I said last night to Colonel to Major Dames, it's because these honorable patriotic you know soldiers are now believing they have been sold out, that they have been lied to, that their constitution is in the process of being tattered right in front of their eyes, that the chain of command is disintegrating. I was not whistling Dixie. I was telling it exactly as I perceive it from firsthand sourcing.
+No, no, no, no, this is earlier. All right?
+
+[00:53:48] Art Bell:  
+All right.
+
+[00:53:49] Richard C. Hoagland:  
+When I said last night to Colonel to Major Dames, it's because these honorable patriotic you know soldiers are now believing they have been sold out, that they have been lied to, that their constitution is in the process of being tattered right in front of their eyes, that the chain of command is disintegrating. I was not whistling Dixie. I was telling it exactly as I perceive it from firsthand sourcing.
 
 [00:54:15] Vance Davis:  
 And what the statements that I have had sent to me are of what was said of that talk. Ed Dames confirmed it very much so, because the true power does lie in the hands of the people. The people have the power to change, to request, to enforce.
@@ -1498,7 +1510,13 @@ I thought so.
 Do you have a copy, I believe, Art?
 
 [01:16:19] Art Bell:  
-What we're going to do is put a link up on our web page to Unbroken Promises. You haven't said a word to me. Keith Rowland, my webmaster called and said, "Hey, did he write a book called Unbroken Promises?" I said, "I'll ask." So the answer is you did. So we'll put a link up. Now here's one more fax. Then we're going to phones without fail. Art, I read an article about the Gulf Breeze Six, and in that article, it was mentioned that when they were arrested, a Satanic Bible was found in their possession. Sorry, that's fine. If that's the answer, fine. So the answer is no, huh?
+What we're going to do is put a link up on our web page to Unbroken Promises. You haven't said a word to me. Keith Rowland, my webmaster called and said, "Hey, did he write a book called Unbroken Promises?" I said, "I'll ask." So the answer is you did. So we'll put a link up. Now here's one more fax. Then we're going to phones without fail. Art, I read an article about the Gulf Breeze Six, and in that article, it was mentioned that when they were arrested, a Satanic Bible was found in their possession.
+
+[01:16:59] Vance Davis:  
+I'm sorry.
+
+[01:17:00] Art Bell:  
+That's fine. If that's the answer, fine. So the answer is no, huh?
 
 [01:17:06] Vance Davis:  
 We had, in fact, our one of the reports too from the from people that thought they knew what they were talking about. You got to remember, we're in solitary confinement
@@ -1513,7 +1531,13 @@ and talk to no one that we were there to meet Jesus Christ coming down in a UFO.
 Okay, so the answer straight out is no.
 
 [01:17:24] Vance Davis:  
-No, we did not. Bible. I am a Christian, Art, and I have I stay away from the satanic or the dark side of movement because it builds chaos, it builds fear, it builds doom and gloom. And I believe it's in our power. You had a gentleman, Art. I believe that I love that claims he could move clouds, and you guys did experiments.
+No, we did not.
+
+[01:17:24] Art Bell:  
+You had no Satanic Bible.
+
+[01:17:25] Vance Davis:  
+I am a Christian, Art, and I stay away from the satanic or the dark side of movement because it builds chaos, it builds fear, it builds doom and gloom. And I believe it's in our power. You had a gentleman, Art. I believe that I love that claims he could move clouds, and you guys did experiments.
 
 [01:17:47] Art Bell:  
 Neil Slade, yes,
@@ -2233,16 +2257,22 @@ Well, our fax number at Enterprise is 505-771-0820. In terms of the physics, Tom
 Okay,
 
 [01:42:56] Richard C. Hoagland:  
-There are there's a contact number 360-491-3714. There's a link on our website to the information through your website at `artbell.com`. And I guess I'd like people to keep asking questions. When you see something on CNN, when someone lobs a missile over another country, and our State Department and the Pentagon say ah, it's just a test, don't settle for second best. Ask questions. The one thing that I think we can agree on tonight is that we need more and better questions. These are extremely dangerous times, but as Vance said earlier, I think we have the potential to rise above the times. All right, we do it.
+There are there's a contact number 360-491-3714. There's a link on our website to the information through your website at `artbell.com`. And I guess I'd like people to keep asking questions. When you see something on CNN, when someone lobs a missile over another country, and our State Department and the Pentagon say ah, it's just a test, don't settle for second best. Ask questions. The one thing that I think we can agree on tonight is that we need more and better questions. These are extremely dangerous times, but as Vance said earlier, I think we have the potential to rise above the times.
+
+[01:43:46] Art Bell:  
+All right.
+
+[01:43:46] Richard C. Hoagland:  
+Provided we do it.
 
 [01:43:47] Art Bell:  
 You'll get no argument from me, gentlemen. To both of you, thank you and good night.
 
 [01:43:52] Vance Davis:  
-Good night,
+Good night, Art.
 
-[01:43:52] Art Bell:  
-All right.
+[01:43:52] Richard C. Hoagland:  
+Good night, Art.
 
 [01:43:52] Vance Davis:  
 Thank you very much.

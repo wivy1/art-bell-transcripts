@@ -85,7 +85,13 @@ Now, when I got that letter, it was FedEx. Actually, I said this is the biggest 
 All right, I've really got to ask you. I've got to stop you and ask you. Look, I don't talk to people every day like you, and number two, I definitely don't talk to people every day who briefed a CIA director, Clinton's, I believe, on the kinds of things that you're talking right now about. Right now, I would love to hear what that meeting was like. Can you talk about it? I mean, really?
 
 [00:28:35] Steven Greer:  
-Well, I can, and it was very upsetting, actually, for me. And you know, people who don't know who I am, I'm an emergency and trauma doctor. So, you know, I've gone from one level of trauma to real trauma. I tell people taking care of you know gunshot wounds and head-on collisions and people's heart attacks was so much easier than this stuff. And what I learned, you know, I mean, you know, you have to imagine. You know, I'm a guy in my 30s. I'm working full time, running an emergency department. I have four young kids. I'm shuffling up to Washington doing this, you know, frankly, crazy stuff. And it was very, very stressful, and so one of the most disturbing parts of this meeting, which of course I thought it would be, you know, usually when you're with someone who's a cabinet level person, it's 20 minutes, it's 30 minutes, maybe 45 minutes. This one went for nearly three hours, Art.
+Well, I can, and it was very upsetting, actually, for me. And you know, people who don't know who I am, I'm an emergency and trauma doctor. So, you know, I've gone from one level of trauma to real trauma. I tell people taking care of you know gunshot wounds and head-on collisions and people's heart attacks was so much easier than this stuff. And what I learned, you know, I mean, you know, you have to imagine. You know, I'm a guy in my 30s. I'm working full time, running an emergency department. I have four young kids. I'm shuttling up to Washington doing this, you know, frankly, crazy stuff. And it was very, very stressful, and so one of the most disturbing parts of this meeting, which of course I thought it would be, you know, usually when you're with someone who's a cabinet level person, it's 20 minutes, it's 30 minutes, maybe 45 minutes.
+
+[00:29:30] Art Bell:  
+Right.
+
+[00:29:30] Steven Greer:  
+This went on for nearly three hours, Art.
 
 [00:29:31] Art Bell:  
 Wow.

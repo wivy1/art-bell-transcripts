@@ -248,7 +248,13 @@ Right.
 There's a lot of residue out there right now.
 
 [00:36:27] Robert Morning Sky:  
-The purpose of the agenda. I know you're going to come to a break here in a moment, so I'm going to try and describe it relatively quickly. I'm going to suggest that humankind is part of a grand experiment, not to create a hybrid race in the stars, not to do some of these outrageous stories that I hear, but in looking at books like the Bible and looking like in books like the Koran and so many of these ancient texts, and if you look at some of the old Hopi teachings or the Aborigine teachings, we humankind is an experiment, a grand experiment, and I believe we have been given the tools, we have been given the wisdom, we have been given the opportunity, in essence, to prove ourselves. Now, whether one looks at it in terms of the biblical God who is saying, okay, here is a chance you are being tested as to whether or not you're going to be in heaven, you're going to go to the other place.
+The purpose of the agenda. I know you're going to come to a break here in a moment, so I'm going to try and describe it relatively quickly. I'm going to suggest that humankind is part of a grand experiment, not to create a hybrid race in the stars, not to do some of these outrageous stories that I hear, but in looking at books like the Bible and looking like in books like the Koran and so many of these ancient texts, and if you look at some of the old Hopi teachings or the Aborigine teachings, we humankind is an experiment, a grand experiment, and I believe we have been given the tools, we have been given the wisdom, we have been given the opportunity, in essence, to prove ourselves. Now, whether one looks at it in terms of the biblical God who is saying, okay, here is a chance you are being tested as to whether or not you're going to be in heaven-
+
+[00:37:31] Art Bell:  
+Right.
+
+[00:37:31] Robert Morning Sky:  
+You're going to go to the other place.
 
 [00:37:32] Art Bell:  
 Right.

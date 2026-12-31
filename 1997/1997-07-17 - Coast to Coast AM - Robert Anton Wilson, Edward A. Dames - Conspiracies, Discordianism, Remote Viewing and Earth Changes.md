@@ -344,7 +344,7 @@ Well, I can't begin to hazard how those people's minds work. It's like intellige
 Sure.
 
 [00:32:26] Robert Anton Wilson:  
-And it turned out they were getting some of their guns from the CIA. And I was interviewing Sean MacBride, a leading Irish politician, famous man, won the Nobel Peace Prize. I said, why would the CIA be running guns for Marxist revolutionaries? And he said, when you when you're dealing with intelligence agencies, anything is possible. And when you're dealing with the FOS, anything is possible. I mean, the most far out theory is they were deliberately being absurd so more people would believe in UFOs. Why would they want to do that? I don't know who can pierce the dark mind of government.
+And it turned out they were getting some of their guns from the CIA. And I was interviewing Sean MacBride, a leading Irish politician, famous man, won the Nobel Peace Prize. I said, why would the CIA be running guns for Marxist revolutionaries? And he said, when you when you're dealing with intelligence agencies, anything is possible. And when you're dealing with the Air Force, anything is possible. I mean, the most far out theory is they were deliberately being absurd so more people would believe in UFOs. Why would they want to do that? I don't know who can pierce the dark mind of government.
 
 [00:33:03] Art Bell:  
 Well, that may seem far out, but that was in fact, if you believe the surveys, that was the net effect.
@@ -789,6 +789,12 @@ Well, the Art Bell sidestep.
 
 [00:57:43] Art Bell:  
 Yeah.
+
+[00:57:44] Caller 5 (George):  
+Mm-hmm.
+
+[00:57:45] Art Bell:  
+I d-
 
 [00:57:45] Caller 5 (George):  
 Why don't you let Mister Anton Williams talk about his book?
@@ -2038,10 +2044,10 @@ Well, I'm in Paris, Texas.
 Oh.
 
 [01:58:22] Caller 25:  
-And it was about five. I guess about five forty, five thirty-five. It was overhead. They it covered.
+And it was about five. I guess about five forty, five thirty-five. It was overhead and it covered-
 
 [01:58:30] Art Bell:  
-Oh man!
+Oh man, I-
 
 [01:58:31] Caller 25:  
 First time I'd ever seen it was beautiful.
@@ -2086,25 +2092,25 @@ Well, you have a collector's item. Speaking of collector's items, you promised m
 Did I?
 
 [02:02:26] Ed Dames:  
-You don't have that watch.
+Still don't have that watch.
 
 [02:02:28] Art Bell:  
 Really?
 
 [02:02:28] Ed Dames:  
-So, if you want another copy of Module One, that's in trading, that's going to be involved here.
+So, if you want another copy of Module One, that's some trading that's going to be involved.
 
 [02:02:34] Art Bell:  
-All right. Well, I've got some. I've got some watches squirreled away.
+Involved here. All right. Well, I've got some. I've got some watches squirreled away. I can arrange-
 
 [02:02:37] Ed Dames:  
 Or I want yours.
 
 [02:02:38] Art Bell:  
-All right, I can arrange it.
+All right, I can arrange it. Anyway, the tapes are in the mail, as the saying goes.
 
-[02:02:41] Ed Dames:  
-Anyway, the tapes are in mail. As we had to produce and distribute the tapes ourselves, rather than getting involved in other avenues, and that led to a great delay and a lot of travail on our part, a lot of period of disappointment on the part of many thousands of people, but that's over now. Module one has been mailed. Many people have that module already, and others will have it within 24 hours, 48 hours.
+[02:02:45] Ed Dames:  
+We had to produce and distribute the tapes ourselves, rather than getting involved in other avenues, and that led to a great delay and a lot of travail on our part, a lot of period of disappointment on the part of many thousands of people, but that's over now. Module one has been mailed. Many people have that module already, and others will have it within 24 hours, 48 hours.
 
 [02:03:10] Art Bell:  
 That's good news for a lot of people. It is. All right, and that is a way to you're literally giving away the secrets of the realm. How to remote view?
@@ -2230,10 +2236,16 @@ No, it's not.
 Is there how much chance is there? You're wrong. That I mean that you could be wrong. That something else could develop to change it and alter it, and it wouldn't occur quite the way you're saying.
 
 [02:16:25] Ed Dames:  
-Oh, let's see. I'm willing to bet the bank that I'm right. You know, my reputation's on the line right now with your listeners, and I'm standing by what I'm saying. So that's I'm sticking my neck out, but I'm not because of the confidence factor we have. We check our work a lot when we turn something into a project at Psi Tech. We check it out, we rework it, we double check it, we triple check it, and we stand by our data because it's a time-tested method. So we're looking at 100% likelihood. 100%.
+Oh, let's see. I'm willing to bet the bank that I'm right. You know, my reputation's on the line right now with your listeners, and I'm standing by what I'm saying. So that's I'm sticking my neck out, but I'm not because of the confidence factor we have. We check our work a lot when we turn something into a project at Psi Tech. We check it out, we rework it, we double check it, we triple check it, and we stand by our data because it's a time-tested method. So we're looking at 100% likelihood.
+
+[02:17:10] Art Bell:  
+100%.
+
+[02:17:11] Ed Dames:  
+Mm-hmm.
 
 [02:17:11] Art Bell:  
-Now, with the remote viewing tapes on way to the public, or already there. There are going to be people who, hearing what you're saying about this, are obviously going to target the same thing.
+Now, with the remote viewing tapes on the way to the public, or already there. There are going to be people who, hearing what you're saying about this, are obviously going to target the same thing.
 
 [02:17:24] Ed Dames:  
 They can't do that with module one. Module one is an introductory tape. It just teaches you the beginning flying lesson, so to speak. Module two is a four-tape set, and that's for people who are who seriously want to learn this, because this is not a pill that you take to sit back and it happens to you. It's a skill, and it needs to be learned. You've got to sit down and do it. Now it is exciting.

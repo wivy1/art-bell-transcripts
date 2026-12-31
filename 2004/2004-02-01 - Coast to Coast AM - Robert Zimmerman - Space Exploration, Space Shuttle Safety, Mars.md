@@ -26,13 +26,13 @@ Now, Whitley Strieber was talking about doing some helpful tips, and one of them
 Yes. Well, well, wait, wait. There's a caveat. If you recall, he said that there was a plan for planting trees, but that the discovery was, and the truth was, that they emitted more carbon dioxide than they absorbed, and so ultimately that plan was thought to be not viable.
 
 [00:11:55] Caller 1 (Randall):  
-Well, it seems that the greenhouse gases, the major contributor, is what's being emitted from vehicles, diesels, and cars. So, if that's the case, you had a guest speaker on the ninth day of what was it, September 2003, Gary Pratt. It would be interesting to get him on because he had some new technology covering that. That you had, and he was only on for an hour on that day, and I think it would be very interesting. All right.
+Well, it seems that the greenhouse gases, the major contributor, is what's being emitted from vehicles, diesels, and cars. So, if that's the case, you had a guest speaker on the ninth day of what was it, September 2003, Gary Pratt. It would be interesting to get him on because he had some new technology covering that. That you had, and he was only on for an hour on that day, and I think it would be very interesting to get him back.
 
 [00:12:22] Art Bell:  
-What? What did? Briefly, what did his technology do? That was not an interview that I did.
+All right. What did- briefly, what did his technology do? That was not an interview that I did.
 
 [00:12:28] Caller 1 (Randall):  
-Yeah, that was with George.
+Yeah, that was with George. I'm sorry.
 
 [00:12:29] Art Bell:  
 Right. What did the technology do?
@@ -1718,7 +1718,13 @@ Well, you see, once again, this it's based upon what they learned with Mir. So i
 How could that be efficient for them? For each side to have its own environmental support system. Why is that?
 
 [01:41:00] Robert Zimmerman:  
-You know, there's political reasons why they might do that, and there's political reasons why they might not. In terms of if there was competition between the two nations, then you might actually get more results. When we try to cooperate, we tend to not do anything. That's those are separate issues. But for them, they're very smart. They want to have the ability and the flexibility. If we fall down on the job, which is maybe so, they can pull out and still have their station. And they are thinking about building that station so that it is as independent as possible from Earth, because it's designed with the idea of making it into, of learning how to build those interplanetary spaceships down the road. That's their thinking. So they have closed water, closed oxygen. In other words, the oxygen produced from the urine, so that they can actually provide the air for three guys forever. The water comes from the atmosphere. They pull it out of the atmosphere and they purify it and you drink it. You don't need any other water brought up, which are the two main ingredients. They're doing plant experiments on the station where they're actually growing plants to eat. Now that's on their half of the station. In fact, NASA forbids American astronauts from eating any of those plants because it might screw up their diet.
+You know, there's political reasons why they might do that, and there's political reasons why they might not. In terms of if there was competition between the two nations, then you might actually get more results. When we try to cooperate, we tend to not do anything. That's those are separate issues. But for them, they're very smart. They want to have the ability and the flexibility. If we fall down on the job, which is maybe so, they can pull out and still have their station. And they are thinking about building that station so that it is as independent as possible from Earth, because it's designed with the idea of making it into, of learning how to build those interplanetary spaceships down the road. That's their thinking. So they have closed water, closed oxygen. In other words, the oxygen produced from the urine, so that they can actually provide the air for three guys forever. The water comes from the atmosphere. They pull it out of the atmosphere and they purify it and you drink it. You don't need any other water brought up, which are the two main ingredients. They're doing plant experiments on the station where they're actually growing plants to eat. Now that's on their half of the station. In fact, NASA forbids American astronauts from eating any of those plants
+
+[01:42:09] Art Bell:  
+Why?
+
+[01:42:09] Robert Zimmerman:  
+Because it might screw up their diet.
 
 [01:42:12] Art Bell:  
 What?
@@ -1727,13 +1733,19 @@ What?
 Oh, I could tell you that story.
 
 [01:42:14] Art Bell:  
-Fresh, really?
+Fresh-
 
 [01:42:15] Robert Zimmerman:  
-It's a really incredible story.
+That's really- it's a really incredible story.
+
+[01:42:16] Art Bell:  
+Wait, fresh-
+
+[01:42:16] Robert Zimmerman:  
+The actual research-
 
 [01:42:17] Art Bell:  
-The actual research... Fresh plants.
+Fresh plants?
 
 [01:42:18] Robert Zimmerman:  
 What?
@@ -1901,7 +1913,7 @@ And so he's climbing. They've been already out about four hours, five hours. He 
 Right.
 
 [01:52:55] Robert Zimmerman:  
-So, and plus that he had a video camera and the wires got tangled up. So his partner climbs up to help, and meanwhile the astronaut, the cosmonaut's name was Artsebarsky, he rubs his chin at the base of his faceplate, so he can get like if he tilts his head down, he can kind of like get a little area. His chin clears the window. He can see a little bit, and it takes him about two hours to get him back inside and close the hatch, which is just in time. They really were just about right over there.
+So, and plus that he had a video camera and the wires got tangled up. So his partner climbs up to help, and meanwhile the astronaut, the cosmonaut's name was Artsebarsky, he rubs his chin at the base of his faceplate, so he can get like if he tilts his head down, he can kind of like get a little area. His chin clears the window. He can see a little bit, and it takes him about two hours to get him back inside and close the hatch, which is just in time. They really were just about right out of air.
 
 [01:53:24] Art Bell:  
 Where?
@@ -2297,7 +2309,7 @@ All of that is remarkable. Does it turn into enough dollars to justify what we p
 Well, you know, I actually am not a big fan of the science research going on on ISS. I mean, I am and I'm not. I'm very conflicted. I think the science research is valuable. It's worthwhile, but I think we're missing the main point of the station. And this would be kind of like we go to the moon, but we make believe the Apollo capsule is really just a science laboratory. We're going to grow proteins on it.
 
 [02:19:50] Art Bell:  
-What is it we're-
+What is it we're missing?
 
 [02:19:51] Robert Zimmerman:  
 We're not interested in really landing.
@@ -2340,6 +2352,12 @@ No, absolutely not. In fact, the heart and blood systems, which do get redistrib
 
 [02:22:51] Art Bell:  
 Well, we're downline.
+
+[02:22:51] Robert Zimmerman:  
+For 14 and a half months.
+
+[02:22:52] Art Bell:  
+We're-
 
 [02:22:53] Robert Zimmerman:  
 What happens at 18 months?
@@ -2570,7 +2588,25 @@ No, I actually think that you know, of course. I mean, I the what's the old sayi
 Yeah.
 
 [02:39:25] Robert Zimmerman:  
-I mean, no, I think there's no. This is going to be down the road. It's going to happen, but I think it's a mistake for us to focus on that right now because we really don't even know what it's like to live on a low gravity planet at all. We don't have the engineering at the moment, and I think the people who will solve that problem because they'll have a need to solve it will be the people living on Mars, and they will solve it because it's it is definitely doable. You've got the ingredients on Mars for making the atmosphere you need, and it's just a matter of figuring out how to do that. But you got to live there to figure that out, and we're not at that pace stage yet. No, absolutely. Oh, by the way, your caller mentioned Europa, and I, boy, I would love to get to Europa. Europa could be actually of all the globes in the solar system, planets and moons, Europa actually has maybe the best chance of actually having life because it not only has water, we think it might have liquid water on the inside, and you combine liquid water with energy, and you very conceivably could have life in that internal ocean. This is a great mystery. I mean, Europa has lots of lines, fissures all across its surface, where the ice crust is cracked from orbital mechanics, but in those ridges they see red material coming out, and they don't know what that red material is. And I'm not going to speculate what it is, but it sure is interesting to think what it might be. Because we don't know what comes in from that ocean underneath. We don't even know exactly how much of an ocean there is, but it's likely to be there because tidal forces from Jupiter are probably going to keep the water liquid.
+I mean, no, I think there's no. This is going to be down the road. It's going to happen, but I think it's a mistake for us to focus on that right now because we really don't even know what it's like to live on a low gravity planet at all. We don't have the engineering at the moment, and I think the people who will solve that problem because they'll have a need to solve it will be the people living on Mars, and they will solve it because it's it is definitely doable. You've got the ingredients on Mars for making the atmosphere you need, and it's just a matter of figuring out how to do that. But you got to live there to figure that out, and we're not at that pace stage yet. No, absolutely-
+
+[02:40:01] Art Bell:  
+And by the way-
+
+[02:40:01] Robert Zimmerman:  
+And oh, by the way, your caller mentioned Europa,
+
+[02:40:03] Art Bell:  
+Yeah.
+
+[02:40:03] Robert Zimmerman:  
+And I, boy, I would love to get to Europa.
+
+[02:40:05] Art Bell:  
+I see what you're saying.
+
+[02:40:05] Robert Zimmerman:  
+Europa could be actually of all the globes in the solar system, planets and moons, Europa actually has maybe the best chance of actually having life because it not only has water, we think it might have liquid water on the inside, and you combine liquid water with energy, and you very conceivably could have life in that internal ocean. This is a great mystery. I mean, Europa has lots of lines, fissures all across its surface, where the ice crust is cracked from orbital mechanics, but in those ridges they see red material coming out, and they don't know what that red material is. And I'm not going to speculate what it is, but it sure is interesting to think what it might be. Because we don't know what comes in from that ocean underneath. We don't even know exactly how much of an ocean there is, but it's likely to be there because tidal forces from Jupiter are probably going to keep the water liquid.
 
 [02:41:05] Art Bell:  
 Well, if it's volcanic,

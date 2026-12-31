@@ -3942,16 +3942,22 @@ We dipped the net in, let him do it, but I catch him in case it pulled him. He p
 A three and a quarter inch dolphin?
 
 [02:35:58] Caller 99 (Ben):  
-That's why I'm saying this could be an exclusive. We took it home. I have an aquarium, and we loaded up some buckets that I had in my truck, filled it with seawater. We called up CNN just to find out if this was possible. I called up the marine biologist here in town, and you know they're going to come out today. So
+That's why I'm saying this could be an exclusive. We took it home. I have an aquarium, and we loaded up some buckets that I had in my truck, filled it with seawater. We called up CNN just to find out if this was possible. I called up the marine biologist here in town, and-
+
+[02:36:19] Art Bell:  
+Yeah?
+
+[02:36:20] Caller 99 (Ben):  
+You know they're going to come out today. So-
 
 [02:36:24] Art Bell:  
-you have a three and a quarter inch dolphin alive
+You have a three and a quarter inch dolphin alive?
 
 [02:36:26] Caller 99 (Ben):  
-in an aquarium, an efficient.
+In an aquarium. In a fish aquar-
 
 [02:36:28] Art Bell:  
-No, I think that a dolphin when it's born. I don't know a lot about dolphins, but they're pretty big.
+Now, I think that a dolphin when it's born. I don't know a lot about dolphins, but they're pretty big.
 
 [02:36:33] Caller 99 (Ben):  
 Well, this was part of some school that was all together.

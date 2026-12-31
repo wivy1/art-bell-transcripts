@@ -637,7 +637,19 @@ Okay, you give me the answer.
 All right. If you see the reason that you're a gentle person and you don't know anything about killing varmints, those guys use high-powered rifles with fancy scopes, and they can tell you if the cat even has claws if he rolls over on his back. I mean, that's how you would know if he had a collar on. And what they wanted to do was make a thing in their law.
 
 [00:42:04] Art Bell:  
-But sir, sir, no, no, no, no. You wait. I said the same thing to that other man, and that is not all house cats or pets have collars.
+Yeah, but sir, sir.
+
+[00:42:04] Caller 12:  
+Wait, wait, wait, wait, wait, wait.
+
+[00:42:05] Art Bell:  
+No, no, no, no. You wait. I said the same thing to that other man, and that is-
+
+[00:42:09] Caller 12:  
+Yeah, I know that.
+
+[00:42:10] Art Bell:  
+And that is not all house cats or pets have collars.
 
 [00:42:12] Caller 12:  
 I know. But you didn't let him fit. You didn't listen to what he said.

@@ -35,7 +35,13 @@ Okay,
 I have my own business now.
 
 [00:02:31] Art Bell:  
-You have your own business. All right. Yeah. You want to tell us what kind of business?
+You have your own business. All right.
+
+[00:02:33] Preston Nichols:  
+Yeah.
+
+[00:02:33] Art Bell:  
+You want to tell us what kind of business?
 
 [00:02:35] Preston Nichols:  
 We do electronics manufacturing, small manufacturing, R and D work, testing. We do rebuilding of electronic equipment for the small industries on Long Island here.
@@ -113,13 +119,16 @@ Correct.
 And you know, Doctor John Eric von Neumann definitely did work on it. He himself told me that. And I think Al's idea of what happened on the boat, excuse me, is pretty much correct. Because also I've had the same idea from other witnesses like Duncan Cameron, who was also on the boat with Al.
 
 [00:07:23] Art Bell:  
-All right. So really, you don't have any quarrels with Al.
+All right. So-
+
+[00:07:23] Preston Nichols:  
+I really don't have any quarrels with Al.
 
 [00:07:27] Art Bell:  
 So then you think the story is essentially correct?
 
 [00:07:30] Preston Nichols:  
-Essentially correct. I think he may have missed some items and some of the points.
+It's essentially correct. I think he may have missed some items and some of the points.
 
 [00:07:36] Art Bell:  
 One thing that I've found, as I've interviewed a lot of people who talk about time travel, talk about alien spacecraft and the way space might be warped and the way it might be jumped across, in fact, and the technologies that they're talking about are strikingly similar to the one that Al Bielek told us about.
@@ -595,6 +604,9 @@ In a New York second. Ah, that's true. Do you think that that is some sort of re
 
 [00:31:28] Preston Nichols:  
 I-it is some sort of a data link. What the purpose is, I really don't know, because I have no way of decoding it.
+
+[00:31:34] Art Bell:  
+Uh-huh.
 
 [00:31:36] Preston Nichols:  
 Because I recorded it, wideband recording, video recordings, and handed it to different people, and they tried all the known codes on it, and it doesn't decode. So, some sort of government secret code, most likely.
@@ -1171,6 +1183,9 @@ Is there any way that a person could know that their mind is being controlled?
 [00:55:46] Preston Nichols:  
 I guess if you start doing things out of character, that would be a good sign of it. Also, if you had the monitoring equipment, if you knew what to listen for, if you were educated in radio like you and I are, you could probably pick this up on a radio and notice the very sharp, edgy tones that would appear on your radio.
 
+[00:56:08] Art Bell:  
+Hmm.
+
 [00:56:09] Preston Nichols:  
 I can tune in and listen and hear the stuff.
 
@@ -1283,7 +1298,13 @@ And he said that you would use a picture, and you would put it in between the tw
 This sounds like a radionics device.
 
 [01:01:28] Caller 6:  
-Maybe like I said, the name of the book is "Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, 20-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
+Maybe so. Like I said, the name of the book is "Mind Machines You Can Build."
+
+[01:01:33] Preston Nichols:  
+Right.
+
+[01:01:33] Caller 6:  
+But with this device, they said at long distances they could, like like a you know, 20-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
 
 [01:01:47] Preston Nichols:  
 Yeah, this is typical radionics. Yeah.
@@ -1958,6 +1979,9 @@ All right, all right. Hold on a second. That's a good question. All I can tell y
 [01:21:13] Preston Nichols:  
 Well, we had an interest from the office of Senator Barry Goldwater, quite a few in the middle '80s, and I was told that they could not trace any congressional appropriations for the Montauk Project. Now, I was handed a list of companies here on Long Island that all either reorganized or out of business today.
 
+[01:21:35] Art Bell:  
+Uh-huh.
+
 [01:21:36] Preston Nichols:  
 The interesting thing to note is right after this happened, about six months to a year later, they started what they call core audits. They said they were looking for the $250 toilet seat. Why would they go ask the worker on the floor what are you working on? The only reason they ask the worker on the floor what are you working on is they're looking for hidden projects. Montauk was a hidden project.
 
@@ -2396,10 +2420,7 @@ Machete wounds. Yeah, that's right. So if you want to kill, you're going to find
 Yeah, you know, and it would just create a black market in the United States if they eradicated guns.
 
 [01:55:04] Art Bell:  
-I know. Thank you very much for the call. I'm livid about this last little slice or big slice of gun control.
-
-[01:55:15] Art Bell:  
-You know, you know what got that done? The president who wanted to mollify some of his liberal critics, 'cause he had to go and do the back shuffle on the MFN for China. The White House feared so much criticism that they threw in a gun ban just to quiet the left. Us, this this guy's getting to be too much. This guy's getting to be too much. Wildcard line, you're on the air. Hello.
+I know. Thank you very much for the call. I'm livid about this last little slice or big slice of gun control. You know, you know what got that done? The president who wanted to mollify some of his liberal critics, 'cause he had to go and do the back shuffle on the MFN for China. The White House feared so much criticism that they threw in a gun ban just to quiet the left. Us, this this guy's getting to be too much. This guy's getting to be too much. Wildcard line, you're on the air. Hello.
 
 [01:55:49] Caller 23 (Bronx Brother):  
 Good morning, Art.
@@ -2590,8 +2611,11 @@ That's what I'm afraid of.
 [02:02:41] Art Bell:  
 But it wouldn't surprise me, and I'm afraid the situation in Korea is deteriorating quickly, and I don't know how long Goodtime Bill can keep from a confrontation with regard to Korea. But I think not much longer.
 
+[02:02:56] Caller 26 (Lynn):  
+Uh-huh.
+
 [02:02:57] Art Bell:  
-Huh. Thank you.
+Thank you.
 
 [02:02:57] Caller 26 (Lynn):  
 You're welcome.
@@ -3038,8 +3062,11 @@ What money laundering? You mean? Are you talking? Are you talking about drug mon
 [02:27:16] Caller 33 (Bob):  
 Yes.
 
+[02:27:16] Art Bell:  
+Uh-huh.
+
 [02:27:17] Caller 33 (Bob):  
-Huh. And you know, you think about a ton of cocaine coming out of Haiti every month. That's big bucks.
+And you know, you think about a ton of cocaine coming out of Haiti every month. That's big bucks.
 
 [02:27:22] Art Bell:  
 That's big bucks. Yes.

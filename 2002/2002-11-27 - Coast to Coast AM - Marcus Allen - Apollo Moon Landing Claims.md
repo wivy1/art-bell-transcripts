@@ -671,13 +671,25 @@ And one of the shots, this is a very, very small shot, was as they were getting 
 Well, you probably can't.
 
 [00:54:04] Marcus Allen:  
-Well, exactly. This is the point.
+Well, exactly. This is the point. You c-
 
 [00:54:06] Art Bell:  
-I mean that was Hollywood, though. I mean they had to get the suits on quickly. I mean, otherwise, don't the real suits take a long time to put on? I mean, you don't zip them up, right?
+Well, I mean that was Hollywood, though. I mean they had to get the
+
+[00:54:09] Marcus Allen:  
+Oh, sure.
+
+[00:54:10] Art Bell:  
+Suits on quickly. I mean, otherwise, don't the real suits take a long time to put on? I mean, you don't zip them up, right?
 
 [00:54:15] Marcus Allen:  
-And they do have zippers. They do. Well, most people are familiar with spacesuits by the rather natty white overalls that we see with all the tubes and things attached.
+And they do have zippers.
+
+[00:54:18] Art Bell:  
+They do?
+
+[00:54:19] Marcus Allen:  
+Well, most people are familiar with spacesuits by the rather natty white overalls that we see with all the tubes and things attached.
 
 [00:54:27] Art Bell:  
 But the ones they do spacewalks with, right?
@@ -2755,7 +2767,7 @@ Yes,
 Was this lead foil?
 
 [02:38:08] Art Bell:  
-Yellowne. As far as I knew, for heavy radiation dosage, it's got to be very, very heavy. That was certainly my impression, and so that you would have a weight factor with regard to the, you know,
+Yeah, all right. As far as I knew, for heavy radiation dosage, it's got to be very, very heavy. That was certainly my impression, and so that you would have a weight factor with regard to the, you know,
 
 [02:38:20] Marcus Allen:  
 Yeah, you would certainly have a weight factor. Dr. Bishop also mentioned the cameras. We've not actually talked about the cameras used on the Apollo missions, but maybe this is an opportune moment to do so because I've actually handled one of the Apollo lunar cameras. They're called. It's made by Hasselblad of Sweden. It's the best camera. Well, Hasselblads are the best cameras you can buy today. They were the best cameras you could buy back in the 1960s. They are medium format cameras, and they were constructed basically to the specification NASA requested of Hasselblad. The prime point is they didn't have a viewfinder because you couldn't use a viewfinder with a spacesuit. They didn't have a viewfinder.

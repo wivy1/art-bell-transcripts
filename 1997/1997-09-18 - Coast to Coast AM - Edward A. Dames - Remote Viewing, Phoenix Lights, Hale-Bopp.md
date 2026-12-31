@@ -485,10 +485,10 @@ Yep.
 Now the control tower, the air controllers in the control tower at Phoenix International Airport saw those lights.
 
 [00:51:42] Art Bell:  
-Yes, they did. But
+Yes, they did.
 
 [00:51:42] Edward A. Dames:  
-Had no signature on their radar screen.
+But had no signature on their radar screen.
 
 [00:51:44] Art Bell:  
 That is correct.
@@ -1130,7 +1130,13 @@ I thought it was very odd and unique enough to spark my interest.
 It make a hell of a session.
 
 [01:51:26] Edward A. Dames:  
-Well, it would be a number of sessions. Remember, we double check our work, and we have to stand by. We are a corporation, so we can't afford to. The vultures are always hovering. We can't afford to make mistakes like institutes or centers facilities, those kinds of things.
+Well, it would be a number of sessions. Remember, we double check our work, and we-
+
+[01:51:30] Art Bell:  
+Yes.
+
+[01:51:30] Edward A. Dames:  
+Have to stand by. We are a corporation, so we can't afford to. The vultures are always hovering. We can't afford to make mistakes like institutes or centers facilities, those kinds of things.
 
 [01:51:46] Art Bell:  
 It is true. There are you have a lot of enemies, don't you?
@@ -1793,13 +1799,13 @@ All right, I'll issue my warning again. Some of what is being discussed tonight 
 Hi.
 
 [02:32:47] Art Bell:  
-You sound pretty alert for this time of night yourself.
+You sound pretty alert for this time of night yourself, actually.
 
 [02:32:50] Edward A. Dames:  
-Actually, more sleep than you did.
+I had more sleep than you did.
 
 [02:32:53] Art Bell:  
-It is funny when you're doing something you like. It sort of energizes you somehow, and you get a second or third, or in this case, probably about a fourth win, and it just comes naturally. All right, here we go. First-time caller line. You're on the air with Major Ed Dames. Hi.
+It is funny when you're doing something you like. It sort of energizes you somehow, and you get a second or third, or in this case, probably about a fourth wind, and it just comes naturally. All right, here we go. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:33:08] Caller 14:  
 Hi, how you doing, Art?
@@ -2198,7 +2204,7 @@ First thing I'd like to ask is, where's the nearest place to me that might be su
 Huh?
 
 [02:53:48] Edward A. Dames:  
-Depends on the individuals we find. We hit the search term sanctuary. We get as a technogroup, remote viewing search terms, going up into the collective unconscious, and there is a number of different places on the planet that appear to be fit those criteria. One is a Western, actually Eastern British Columbia. There are a couple places in the Rockies, Switzerland, a few places in Polynesia, and we haven't explored the topic thoroughly. But all these places have one thing in common: they have caves.
+Depends on the individuals we find. We hit the search term sanctuary. We get as a technical remote viewing search term. So we're going up into the collective unconscious, and there is a number of different places on the planet that appear to be fit those criteria. One is a Western, actually Eastern British Columbia. There are a couple places in the Rockies, Switzerland, a few places in Polynesia, and we haven't explored the topic thoroughly. But all these places have one thing in common: they have caves.
 
 [02:54:28] Caller 20:  
 Caves.
@@ -2444,10 +2450,16 @@ No, it isn't. In fact, it's exactly the opposite. At least right now, the way we
 Yes,
 
 [03:03:52] Edward A. Dames:  
-Particularly hunger of all things. If you are hungry, you are not going to be remote viewing because your body is saying feed me, and you need that autonomic response as in stage one when you first grab hold of this thought ball, this pattern of information as it exists as a gestalt or sort of a compressed packet of information that you're going to decompress using remote viewing protocols. If you're hungry, your concentration. This is a highly alert state. Your concentration can't be on the task at hand. So fasting, in terms of TRV techniques, is almost forbidden.
+Particularly hunger of all things. If you are hungry, you are not going to be remote viewing because your body is saying feed me, and you need that autonomic response as in stage one when you first grab hold of this thought ball, this pattern of information as it exists as a gestalt or sort of a compressed packet of information that you're going to decompress using remote viewing protocols. If you're hungry, your concentration. This is a highly alert state. Your concentration can't be on the task at hand. So fasting, in terms of TRV techniques, is almost verboten.
 
 [03:04:33] Art Bell:  
-In terms of health. That really is fascinating.
+Hmm.
+
+[03:04:33] Edward A. Dames:  
+In terms of health-
+
+[03:04:34] Art Bell:  
+That really is fascinating.
 
 [03:04:35] Edward A. Dames:  
 Yeah, it is.

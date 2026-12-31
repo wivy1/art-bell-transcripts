@@ -136,13 +136,34 @@ But there's interesting things. Let me just take one. You want to go climate? Le
 Yes.
 
 [00:15:20] Caller 2:  
-Blah blah blah. But there's various climate. Hold on. There's various climatologists that have said to us, "Hey, the Vikings were gardening on Greenland.
+Blah blah blah. But there's-
+
+[00:15:21] Art Bell:  
+North Pole's melting.
+
+[00:15:21] Caller 2:  
+Various climate- Hold on. There's various climatologists that have said to us, "Hey, the Vikings were gardening-
+
+[00:15:27] Art Bell:  
+Uh-
+
+[00:15:28] Caller 2:  
+On Greenland."
+
+[00:15:29] Art Bell:  
+Now see-
 
 [00:15:29] Caller 2:  
-You know that, don't you?"
+You know that, don't you, Art?
 
 [00:15:30] Art Bell:  
-See, look, sir. Most climatologists now have gone off the bandwagon of trying to unsell this because they can't, because the truth is now in front of us, and so I would urge you. I'll tell you what, buddy. You get out and you talk to some of the people that you respect in climatology these days, and see what kind of opinion you get. See how many dissenters you still find to the obvious fact that our climate is in very, very fast, fast change. East of the Rockies, you're on the air.
+See, look, sir.
+
+[00:15:31] Caller 2:  
+Art, do you know that?
+
+[00:15:32] Art Bell:  
+Most climatologists now have gone off the bandwagon of trying to unsell this because they can't, because the truth is now in front of us, and so I would urge you. I'll tell you what, buddy. You get out and you talk to some of the people that you respect in climatology these days, and see what kind of opinion you get. See how many dissenters you still find to the obvious fact that our climate is in very, very fast, fast change. East of the Rockies, you're on the air.
 
 [00:16:05] Caller 3 (Jeff):  
 Hi. Thank you for taking my call this morning.
@@ -988,7 +1009,7 @@ Are you telling me that you want the people with a mindset that would kill thems
 If it comes rolling off your lips so easily, then how come it can't come rolling off the lips of our president?
 
 [00:38:18] Caller 8 (Robert):  
-Are you going to, Art?
+Are you going to, Art? Are you going to walk?
 
 [00:38:19] Art Bell:  
 It's about oil.
@@ -997,7 +1018,19 @@ It's about oil.
 You're not going to do anything. You want it both ways. It's not. That's not against the war. You're just against Bush.
 
 [00:38:25] Art Bell:  
-No, I'm not against Bush. And you know what else? I'm not even. I'm not even against the war, sir. As a matter of fact, if they'd come out and they'd actually said something like, "Oh, I don't know. Yeah, we need oil. We absolutely have got to have oil in Iraq," but we didn't. Hey, Corporal, look, a nuke, weapon of mass destruction, but we didn't do that. That's to our benefit. Listen again. I want to remind you. After this weekend, I'm going to jump for a brief change of scenery. So I'll be gone for a couple of weekends, and oh oh. While we're on that subject, if you're listening out there, Ms. Producer, how about rerunning one of the early, maybe even the first interview with Colonel Philip Corso? I think that that was one of the more important interviews that I ever did, top ten for sure. And Colonel Corso knew he was at the end of his life, and he told us the story of what he did. You know, he exchanged alien technology. He slowly integrated it into the modern day world. And if you believe Colonel Corso and I tend to, then a lot of things that we have today, we can thank Roswell for. That was an important interview, and I think if you're going to rerun an interview during my change of scenery here, why that'd be certainly one hint, hint, hint to rerun. Coming up now in a moment, Nick Pope. Now, this ought to be good. I mean, he used to run the British government's UFO project at the Ministry of Defence. He was initially skeptical, as I'm sure he should have been, to do this. His investigation of newly reported UFO incidents and access to government files on the subjects soon convinced him that the phenomenon raised very important national security issues. I love that one, especially when the witnesses were military pilots or where UFOs were actually tracked on radar, Nick also looked into other mysteries such as alien abductions, crop circles. So we'll ask about all of this. He now continues his research in a private capacity. is recognized as leading authority, of course, on UFOs and the unexplained. He's done extensive media work, has lectured all around the world, has acted as consultant on several TV documentaries. Now, I've always wondered. The U.S. has always said whatever they are, they're not a threat to national security. And I've always wondered how the U.S. government defines national security. If an object racing at 25,000 miles an hour traverses your atmosphere, and the fastest gun you have will not shoot it down. And the fastest airplane you have can't possibly catch it. Then, how is it that our government or any government defines national security in the first place? So, Nick Pope coming up to answer that question. I'm sure in a moment. So, what it boils down to, I think, is Nick Pope essentially ran the equivalent of Project Blue Book in Great Britain, and as a matter of fact, that's where he is right now. Great Britain, somewhere or another. Where are you, Nick?
+No, I'm not against Bush.
+
+[00:38:26] Caller 8 (Robert):  
+Did Clinton lie to you?
+
+[00:38:27] Art Bell:  
+And you know what else? I'm not even-
+
+[00:38:28] Caller 8 (Robert):  
+Bill Clinton-
+
+[00:38:28] Art Bell:  
+I'm not even against the war, sir. As a matter of fact, if they'd come out and they'd actually said something like, "Oh, I don't know. Yeah, we need oil. We absolutely have got to have oil in Iraq," but we didn't. Hey, Corporal, look, a nuke, weapon of mass destruction, but we didn't do that. That's to our benefit. Listen again. I want to remind you. After this weekend, I'm going to jump for a brief change of scenery. So I'll be gone for a couple of weekends, and oh oh. While we're on that subject, if you're listening out there, Ms. Producer, how about rerunning one of the early, maybe even the first interview with Colonel Philip Corso? I think that that was one of the more important interviews that I ever did, top ten for sure. And Colonel Corso knew he was at the end of his life, and he told us the story of what he did. You know, he exchanged alien technology. He slowly integrated it into the modern day world. And if you believe Colonel Corso and I tend to, then a lot of things that we have today, we can thank Roswell for. That was an important interview, and I think if you're going to rerun an interview during my change of scenery here, why that'd be certainly one hint, hint, hint to rerun. Coming up now in a moment, Nick Pope. Now, this ought to be good. I mean, he used to run the British government's UFO project at the Ministry of Defence. He was initially skeptical, as I'm sure he should have been, to do this. His investigation of newly reported UFO incidents and access to government files on the subjects soon convinced him that the phenomenon raised very important national security issues. I love that one, especially when the witnesses were military pilots or where UFOs were actually tracked on radar, Nick also looked into other mysteries such as alien abductions, crop circles. So we'll ask about all of this. He now continues his research in a private capacity. is recognized as leading authority, of course, on UFOs and the unexplained. He's done extensive media work, has lectured all around the world, has acted as consultant on several TV documentaries. Now, I've always wondered. The U.S. has always said whatever they are, they're not a threat to national security. And I've always wondered how the U.S. government defines national security. If an object racing at 25,000 miles an hour traverses your atmosphere, and the fastest gun you have will not shoot it down. And the fastest airplane you have can't possibly catch it. Then, how is it that our government or any government defines national security in the first place? So, Nick Pope coming up to answer that question. I'm sure in a moment. So, what it boils down to, I think, is Nick Pope essentially ran the equivalent of Project Blue Book in Great Britain, and as a matter of fact, that's where he is right now. Great Britain, somewhere or another. Where are you, Nick?
 
 [00:42:02] Nick Pope:  
 I am indeed. I'm in London, so it's 7:15 in the morning here.
@@ -1174,7 +1207,13 @@ Sure, but going back to your question, I think what I would tell pilots is, gene
 Do nothing.
 
 [00:54:43] Nick Pope:  
-Do nothing because very good. Yeah, the risk is making a violent evasive manoeuvre that's going to actually endanger the aircraft.
+Do nothing because if you-
+
+[00:54:44] Art Bell:  
+Very good.
+
+[00:54:45] Nick Pope:  
+Yeah, the risk is making a violent evasive manoeuvre that's going to actually endanger the aircraft.
 
 [00:54:51] Art Bell:  
 Oh no, you're absolutely right. And from a UFO's point of view, I suppose we must be dangerous because when they get near us, we do violent manoeuvres.
@@ -1977,13 +2016,28 @@ You are an optimist. There are others who write of the other, and you've got to 
 I can't dispute that it's a possibility, and of course, if we were judging by our own pretty dire record, instances of contact between technologically advanced and less technologically advanced civilizations have not played out very well for the underdog.
 
 [01:45:49] Art Bell:  
-Not historically, not on planet Earth.
+Not historically.
+
+[01:45:50] Nick Pope:  
+At the history of-
+
+[01:45:51] Art Bell:  
+Not historically.
+
+[01:45:51] Nick Pope:  
+Of planet Earth.
 
 [01:45:52] Art Bell:  
 Yeah.
 
 [01:45:53] Nick Pope:  
-So we're back to optimism. Let's hope they're better than we are. Morally.
+So-
+
+[01:45:53] Art Bell:  
+Yeah.
+
+[01:45:54] Nick Pope:  
+We're back to optimism. Let's hope they're better than we are. Morally.
 
 [01:45:59] Art Bell:  
 Well, yes. Let's hope. At any rate, eventually you left this official project, and the obvious question is why.
@@ -2445,7 +2499,7 @@ It's a pleasure to be on your show, Art. I've been a long-time listener, first-t
 Yes, sir.
 
 [02:13:23] Caller 13:  
-Listening on the superstation CJOB, and we're glad to have it. Just a question for your guest. Basically, I'm a, I'm like Art has mentioned. I've spotted a couple UFOs up here in Canada. I spent a good deal of time up north, and I saw a documentary a number of months ago, for the second or third time, on orbs that you have tremendous amount of crop circles over in the UK, and there was a number of amateur, I would imagine them to be amateur, photographers up on a hillside. They had a beautiful view of the valley and this huge cornfield. I guess it was perhaps.
+Listening on the superstation CJOB, and we're glad to have it. Just a question for your guest. Basically, I'm a, I'm like Art has mentioned. I've spotted a couple UFOs up here in Canada. I spent a good deal of time up north, and I saw a documentary a number of months ago, for the second or third time, on orbs that you have tremendous amount of crop circles over in the UK, and there was a number of amateur, I would imagine them to be amateur, photographers up on a hillside. They had a beautiful view of the valley and this huge cornfield. I guess it was perhaps, I don't know.
 
 [02:14:04] Art Bell:  
 I'll bet Nick has seen the video, haven't you, Nick?

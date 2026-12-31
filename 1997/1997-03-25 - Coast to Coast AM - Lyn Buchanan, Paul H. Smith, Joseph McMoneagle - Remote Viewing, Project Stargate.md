@@ -155,7 +155,13 @@ Ah.
 And right now I'm at 68.3%.
 
 [00:20:42] Art Bell:  
-As compared to the average Joe's 50%. 50%. All right, gentlemen, hold tight. We're at the bottom of the hour. Three former Stargate Project Stargate remote viewers: Lyn Buchanan, Joe McMoneagle, and Paul Smith. A rare gathering, and right here…
+As compared to the average Joe's-
+
+[00:20:46] Lyn Buchanan:  
+50%.
+
+[00:20:47] Art Bell:  
+50%. All right, gentlemen, hold tight. We're at the bottom of the hour. Three former Stargate Project Stargate remote viewers: Lyn Buchanan, Joe McMoneagle, and Paul Smith. A rare gathering, and right here…
 
 [00:22:37] Art Bell:  
 Three gentlemen, all involved in the U.S. military, in Project Stargate, a remote viewing project that your tax dollars paid for. All three now retired. The project declassified, and they're talking. We'll get right back to them.
@@ -1160,10 +1166,7 @@ Yes, I think it might not be the first time it's happened.
 All right. Look, we talked a little while ago about remote influencing. To the average person, that's really frightening. The ability to influence another's thoughts or actions at a distance. So, an obvious follow-up question to that is: Would there be a defense against an attempt to remotely influence?
 
 [01:47:25] Joseph McMoneagle:  
-This is Joe. Let me...
-
-[01:47:26] Joseph McMoneagle:  
-I had responded to that earlier, and there's an additional comment I can make in that regard. While there is evidence that there probably is a capacity for some form of remote influencing, the problem has been that because of ethical and human use reasons, whenever those experiments are done, you have to inform the person, the target individual, that they're participating in a remote influencing experiment, and as long as those particular rules are in existence, it would be tantamount to impossible to know whether or not remote influencing is actually taking place as a result of unknown targeting, or whether or not, by virtue of the fact, the person knows they're involved in that kind of experiment, they're actually willing, willingly opening themselves to being targeted. So it's an issue that probably won't be answered until someone has come about with an approved protocol that can target individuals without them knowing or unwitting targeting.
+This is Joe. Let me... I had responded to that earlier, and there's an additional comment I can make in that regard. While there is evidence that there probably is a capacity for some form of remote influencing, the problem has been that because of ethical and human use reasons, whenever those experiments are done, you have to inform the person, the target individual, that they're participating in a remote influencing experiment, and as long as those particular rules are in existence, it would be tantamount to impossible to know whether or not remote influencing is actually taking place as a result of unknown targeting, or whether or not, by virtue of the fact, the person knows they're involved in that kind of experiment, they're actually willing, willingly opening themselves to being targeted. So it's an issue that probably won't be answered until someone has come about with an approved protocol that can target individuals without them knowing or unwitting targeting.
 
 [01:48:29] Art Bell:  
 Well, there's a lot of talk going on now about influencing of a different sort by the Chinese with regard to our present administration, and one would have to imagine if there is a Chinese project, and remote influencing is possible, that would have been an obvious, a major project. Would you all agree? Go ahead,
@@ -1889,10 +1892,10 @@ Oh yes, I can. I can see it taught as a part of the psychology, social psycholog
 Well, the only reason I mentioned the religion of science, I've recently read that phrase in some of the readings I've been doing lately, so I just wanted your opinion on it.
 
 [02:38:13] Lyn Buchanan:  
-Yeah, well, I'm sort of confused about the meaning of the phrase itself. Well,
+Yeah, well, I'm sort of confused about the meaning of the phrase itself.
 
 [02:38:18] Caller 5:  
-I think they were. I think it was put in the sense of possibly getting away from institutionalized type of religion and putting it in this category.
+Well, I think they were. I think it was put in the sense of possibly getting away from institutionalized type of religion and putting it in this category.
 
 [02:38:28] Art Bell:  
 All right. Well, you said you had three questions. Anything else?
@@ -2293,13 +2296,13 @@ Oh, yes.
 now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others?
 
 [03:04:57] Art Bell:  
-Well, all right. Let's narrow that down to the first part of your question. The Irish government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?
+Well, all right. Let's narrow that down to the first part of your question. Our government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?
 
 [03:05:25] Lyn Buchanan:  
-I think that some experiments were tried with a medical project that was attempted on you know to see what happens physiologically with remote viewers. As far as I know, the SRI project, and I'm absolutely certain the Fort Meade operational group never did that. The feeling was, and I'm very firm about this, that anything you do to dull your mind is going to dull your results. And
+I think that some experiments were tried with a medical project that was attempted on you know to see what happens physiologically with remote viewers. As far as I know, the SRI project, and I'm absolutely certain the Fort Meade operational group never did that. The feeling was, and I'm very firm about this, that anything you do to dull your mind is going to dull your results. And as far as drugs enhancing-
 
-[03:06:10] Art Bell:  
-Well, I guess some yes, yes, sir. But some would contend, Lyn, that not all drugs dull the mind. Some of them alter its state to a degree. Certainly, there are many drugs that dull the mind or fuzz the mind, but there are some drugs that some would argue alter your state and don't so much fuzz it up but alter it, and so I can see that that would certainly be one area they would want to know about.
+[03:06:11] Art Bell:  
+Well, I guess some- Yes, yes, sir. But some would contend, Lyn, that not all drugs dull the mind. Some of them alter its state to a degree. Certainly, there are many drugs that dull the mind or fuzz the mind, but there are some drugs that some would argue alter your state and don't so much fuzz it up but alter it, and so I can see that that would certainly be one area they would want to know about.
 
 [03:06:39] Lyn Buchanan:  
 Yes, and I think the like I say, I think the medical experiments did some of this, but I know that we didn't. I know that my own preference is, I want to remote view with it being me that does it.
@@ -2560,10 +2563,7 @@ Oh, okay. I was getting that-
 Many possibilities.
 
 [03:19:51] Lyn Buchanan:  
-Right. I think so. I was getting that confused with another science fiction, which has threads dropping from the sky and as plant pathogens killing all the life. There is a science fiction book out to that. I think that we'll find that there are many paths we can go down.
-
-[03:20:17] Lyn Buchanan:  
-And I don't know about alternate universes. As far as I'm concerned, I stick with one, and so that one is the one I'm concerned about. But I think there are many threads. Yes, I think there are many paths we can go down.
+Right. I think so. I was getting that confused with another science fiction, which has threads dropping from the sky and as plant pathogens killing all the life. There is a science fiction book out to that. I think that we'll find that there are many paths we can go down. And I don't know about alternate universes. As far as I'm concerned, I stick with one, and so that one is the one I'm concerned about. But I think there are many threads. Yes, I think there are many paths we can go down.
 
 [03:20:33] Art Bell:  
 I would be utterly remiss if I didn't pop this has to be asked question because nobody else has yet. Carl in Spokane would like to know if you have remote viewed the Kennedy assassination.
@@ -2626,10 +2626,10 @@ Yes,
 I get the impressions that it's going to be happening sometime this spring or fall of this year.
 
 [03:23:58] Art Bell:  
-Damn! I hate that. I, you know, even though you feel the results will be different or more localized, hearing that from you and from Ed Dames is very worrisome. Oh,
+Damn! I hate that. I, you know, even though you feel the results will be different or more localized, hearing that from you and from Ed Dames is very worrisome.
 
-[03:24:08] Lyn Buchanan:  
-It is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
+[03:24:09] Lyn Buchanan:  
+Oh, it is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
 
 [03:24:56] Art Bell:  
 Really?

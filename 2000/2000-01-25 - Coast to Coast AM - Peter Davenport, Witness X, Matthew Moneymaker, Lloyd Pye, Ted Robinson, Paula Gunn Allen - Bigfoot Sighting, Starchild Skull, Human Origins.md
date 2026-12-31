@@ -584,13 +584,16 @@ About 99.99% of them fall into the category of not of having no interdimensional
 All right, all right. That answers the question, Peter.
 
 [00:38:54] Matthew Moneymaker:  
-And see that would that's relevant in that when we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
+And see that would that's relevant in that when we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off. So-
 
-[00:39:19] Art Bell:  
-So the evidence doesn't stack in that direction.
+[00:39:21] Art Bell:  
+Oh.
+
+[00:39:21] Matthew Moneymaker:  
+The evidence doesn't stack in that direction.
 
 [00:39:23] Art Bell:  
-All right, all right, Peter.
+All right. All right, Peter?
 
 [00:39:25] Peter Davenport:  
 Yeah, I'm delighted to have a specialist on tonight in Mr. Moneymaker, because I know very little about Bigfoot. I am interested in the subject, but I've learned a lot from what he's had to say here. But a couple things didn't come out from our witness that I'd like to add, just very briefly here, if I may, in the course of attempting to contact him today, which was a bit of a challenge because he doesn't have a telephone out there in southeastern Washington,
@@ -863,10 +866,13 @@ So she sneaks them back in. She keeps them her whole life. And as she's nearing 
 I'm with you.
 
 [00:58:53] Lloyd Pye:  
-So she asked him to get rid of them. So he found a younger couple that were UFO knowledgeable. Showed the skulls to them, and they felt like that skull looked like it would fit in the head of a gray. And so they said this is this is terrific. This is amazing. And he said, would you like them? And they said yes, absolutely. We will take care of them. And so they took them from him, free and clear. So
+So she asked him to get rid of them. So he found a younger couple that were UFO knowledgeable. Showed the skulls to them, and they felt like that skull looked like it would fit in the head of a gray. And so they said this is this is terrific. This is amazing. And he said, would you like them? And they said yes, absolutely. We will take care of them. And so they took them from him, free and clear.
+
+[00:59:18] Art Bell:  
+Okay.
 
 [00:59:18] Lloyd Pye:  
-They are the couple that contacted me and asked my evaluation of it, what I would do with it, and that's how I ended up with it.
+So they are the couple that contacted me and asked my evaluation of it, what I would do with it, and that's how I ended up with it.
 
 [00:59:25] Art Bell:  
 That's an amazing. That's an amazing story.
@@ -1234,14 +1240,23 @@ I've got you.
 [01:17:46] Lloyd Pye:  
 But what happened was the skull was buried in soil that was very highly acidic, and so it chopped the DNA instead of having nice long strands like the human one had.
 
+[01:17:58] Art Bell:  
+Sure.
+
 [01:17:58] Lloyd Pye:  
-The human was a female. The Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs. Oh, if you look at it under a microscope, it's put together a little bit differently. So it weighs
+The human was a female. The Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs.
+
+[01:18:18] Art Bell:  
+Oh?
+
+[01:18:19] Lloyd Pye:  
+If you look at it under a microscope, it's put together a little bit differently. So it-
 
 [01:18:25] Art Bell:  
-Half of what human
+It weighs half of what human bone?
 
-[01:18:26] Lloyd Pye:  
-Human that skull weighs half of what the human skull weighs, and they're both approximately the same size. So yes, anyone and there are many I've let I've let literally thousands of people hold the two while I was out on the road talking about it, and any number of them could call in and tell you that the most startling thing about it is the difference in the weight. It's like holding a gourd. It's amazing how different it is. So anyway, because of that porosity, the acid in the soil was able to leach into the bone at a level that the geneticists had not dealt with. It also let the oils from the hands of the people that had held it, my own included, leach in a lot farther than they were used to. But nonetheless, what they recovered was much more chopped up than normal by any degree. So all they were able to say is that it was male. The human specific probe that caught in there was amelogenin, which is one of the most basic ones, only a hundred and something base pairs long. But in saying that it was male, it told the geneticist that you had to have an X chromosome and a Y chromosome to create a male, because a female would have been two Xs. So an X chromosome and a Y chromosome, he has to say, in his view, that it's human, even though he can't see anything about the chromosome. He certainly can't see any of its DNA. But as far as he can see, and as far as his knowledge base allows him to say, it's human. The reality of it is he's unable to see down to the level where if this is a hybrid, you would see some differences, and he acknowledges that. So what we need to do, and what he has said in his official report to me, is get diagnostic testing, and so that's what we're hoping to do, hoping to raise the money to do the diagnostic testing, because this thing has the possibility of being literally the greatest find in human history.
+[01:18:27] Lloyd Pye:  
+Weighs half of- That skull weighs half of what the human skull weighs, and they're both approximately the same size. So yes, anyone and there are many I've let I've let literally thousands of people hold the two while I was out on the road talking about it, and any number of them could call in and tell you that the most startling thing about it is the difference in the weight. It's like holding a gourd. It's amazing how different it is. So anyway, because of that porosity, the acid in the soil was able to leach into the bone at a level that the geneticists had not dealt with. It also let the oils from the hands of the people that had held it, my own included, leach in a lot farther than they were used to. But nonetheless, what they recovered was much more chopped up than normal by any degree. So all they were able to say is that it was male. The human specific probe that caught in there was amelogenin, which is one of the most basic ones, only a hundred and something base pairs long. But in saying that it was male, it told the geneticist that you had to have an X chromosome and a Y chromosome to create a male, because a female would have been two Xs. So an X chromosome and a Y chromosome, he has to say, in his view, that it's human, even though he can't see anything about the chromosome. He certainly can't see any of its DNA. But as far as he can see, and as far as his knowledge base allows him to say, it's human. The reality of it is he's unable to see down to the level where if this is a hybrid, you would see some differences, and he acknowledges that. So what we need to do, and what he has said in his official report to me, is get diagnostic testing, and so that's what we're hoping to do, hoping to raise the money to do the diagnostic testing, because this thing has the possibility of being literally the greatest find in human history.
 
 [01:20:28] Art Bell:  
 All right, but question: Is the diagnostic testing going to run into the same problem as the forensic? In other words, not having whole DNA strands to work with, and if so, is that going to affect the outcome?
@@ -1652,7 +1667,7 @@ Well, there's a woman or two women, frequently sisters, and they are laying arou
 Well, you know, this almost sounds like the teenage girl's vision of the charming prince,
 
 [01:59:25] Paula Gunn Allen:  
-Doesn't it, Bob?
+Doesn't it, though?
 
 [01:59:26] Art Bell:  
 Yes.
@@ -1919,13 +1934,19 @@ Yes, yes, because I mean it's like one time I was in a New Age bookstore and the
 I know the book, yes.
 
 [02:19:00] Paula Gunn Allen:  
-Yeah, and I'd been grown up being told that our people came from under the earth, and for some reason, because I've been educated in the Western world, of course, I always had the idea that that might be some kind of metaphor. Until I saw the title of that book, and then it dawned on me they were being absolutely straightforward,
+Yeah, and I'd been grown up being told that our people came from under the earth, and for some reason, because I've been educated in the Western world, of course, I always had the idea that that might be some kind of metaphor. Until I saw the title of that book, and then it dawned on me they were being absolutely straightforward.
 
 [02:19:21] Art Bell:  
-Literal
+Literal about-
 
 [02:19:22] Paula Gunn Allen:  
-About literal. We came from down there, and why we were under there, I don't know, but I do know why we came up. It was time because the earth, you know, had reformed, and so it was time to come back up to the surface. And it was that same kind of sensation when I saw what Lloyd had to offer. It was oh my gosh, there they are! You know, it's like you know it, but because we're Westerners, it's always nice to have a piece of physical evidence. Just I don't know. Somehow it opens things better.
+Literal.
+
+[02:19:23] Art Bell:  
+Mm-hmm.
+
+[02:19:23] Paula Gunn Allen:  
+We came from down there, and why we were under there, I don't know, but I do know why we came up. It was time because the earth, you know, had reformed, and so it was time to come back up to the surface. And it was that same kind of sensation when I saw what Lloyd had to offer. It was oh my gosh, there they are! You know, it's like you know it, but because we're Westerners, it's always nice to have a piece of physical evidence. Just I don't know. Somehow it opens things better.
 
 [02:19:53] Art Bell:  
 Physical evidence makes a whole lot of difference, and you can be sure there are a lot of people right now popping on their computers to go take a look, including a lot of professionals who will render up some sort of opinion. I am sure.
@@ -2069,13 +2090,19 @@ Right?
 To confirm this, you wouldn't mind.
 
 [02:26:47] Lloyd Pye:  
-No, I wouldn't mind. We would certainly have to look at the at who it is, what their motivation is, and make sure that we wouldn't be setting ourselves up for some trouble down the road with that particular, like for example, if John Gotti were to call, you know, from jail and say that he was going to arrange it, we would have to take a second look at that. If you see what I mean, but we would, we would, we are definitely looking for the funding that we need to get it done. We know that's what we need. We know that's what everybody wants. It's what we want. It's what we all want. It's what we
+No, I wouldn't mind. We would certainly have to look at the at who it is, what their motivation is, and make sure that we wouldn't be setting ourselves up for some trouble down the road with that particular, like for example, if John Gotti were to call, you know, from jail and say that he was going to arrange it, we would have to take a second look at that. If you see what I mean, but we would, we would, we are definitely looking for the funding that we need to get it done. We know that's what we need. We know that's what everybody wants. It's what we want. It's what we all want. It's what we always-
 
 [02:27:19] Art Bell:  
-Yeah. But if you so, I mean, so what if it's John Gotti?
+Yeah, but if you- So, I mean, so what if it's John Gotti?
 
 [02:27:23] Lloyd Pye:  
-Well, because again, when you get up 20 grand, let's just say, let's for a moment say that the answer is positive, that this thing turns out or looks to be, or we announce that it is not entirely human. Right now, if we are sponsored by someone who is standing to gain a huge amount of money from this announcement, then suddenly the critics are going to say, "Oh, well, you can't believe that answer because look, this guy's making a fortune because he got the answer he paid for."
+Well, because again, when you come up with these-
+
+[02:27:25] Art Bell:  
+You get the 20 grand, you-
+
+[02:27:26] Lloyd Pye:  
+Let's just say, let's for a moment say that the answer is positive, that this thing turns out or looks to be, or we announce that it is not entirely human. Right now, if we are sponsored by someone who is standing to gain a huge amount of money from this announcement, then suddenly the critics are going to say, "Oh, well, you can't believe that answer because look, this guy's making a fortune because he got the answer he paid for."
 
 [02:27:50] Art Bell:  
 Yeah, but we're talking now about science. We're talking about repeatable, testable science. We're talking about an in-depth genetic examination.
@@ -2353,13 +2380,7 @@ Right? And there's one thing that came up that I've never heard about again. Tha
 Lloyd,
 
 [02:45:12] Lloyd Pye:  
-Well, that he was the god of the Aztecs,
-
-[02:45:15] Caller 2 (John):  
-And
-
-[02:45:17] Lloyd Pye:  
-As far as I know, it was it was the Aztecs, right? Or the-
+Well, that he was the god of the Aztecs, and as far as I know, it was the Aztecs, right? Or the Mayans?
 
 [02:45:19] Caller 2 (John):  
 I believe it was Aztec.

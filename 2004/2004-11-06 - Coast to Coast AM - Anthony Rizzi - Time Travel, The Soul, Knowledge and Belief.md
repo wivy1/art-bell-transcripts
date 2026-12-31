@@ -323,7 +323,7 @@ You're thinking the election was rigged, huh?
 I'm pretty sure that when you've been cooking the pot for so many decades, it wouldn't be hard to do. And I believe that the president's brother has something to do with Diebold, the computer-
 
 [00:39:34] Art Bell:  
-Voting machines.
+Voting machines, yeah.
 
 [00:39:35] Caller 8:  
 Yeah.
@@ -1889,7 +1889,7 @@ I really don't. I think that you know, from what we talked about before, that ou
 Okay, good enough. First-time caller line, you're on the air with Professor Rizzi. Hi.
 
 [02:33:00] Caller 15 (David):  
-Good morning. How are you today?
+Good morning, Art. How are you today?
 
 [02:33:01] Art Bell:  
 Just fine.
@@ -1967,7 +1967,19 @@ I see. So in your view, then you can't construct a contraption or device that wo
 That seems quite clear. In other words-
 
 [02:38:45] Anthony Rizzi:  
-No, I think that you can construct a device as long as it's a device that in the end does what I just said that it slows down time for you, and that you know so traveling in a spaceship near the speed of light does that.
+No, I think that you can construct a device as long as it's a device that in the end does what I just said, that it slows down-
+
+[02:38:52] Art Bell:  
+Mm-hmm.
+
+[02:38:53] Anthony Rizzi:  
+Time for you.
+
+[02:38:54] Art Bell:  
+Mm-hmm.
+
+[02:38:54] Anthony Rizzi:  
+And that, you know, so traveling in a spaceship near the speed of light does that.
 
 [02:38:59] Art Bell:  
 But not the kind of device that he was talking about.

@@ -1565,51 +1565,57 @@ I don't want to get. Don't don't rule me out. I still may be around it in 2006.
 Hey, I hope so. I don't know what I'd do without you.
 
 [02:40:15] Art Bell:  
-I thank you, my friend. Yeah, I might still be around. My attitude about this is to continue to do it for as long as it's fun, and it's a lot of fun, you know. First-time caller line, you're on the air.
+I thank you, my friend. Yeah, I might still be around. My attitude about this is to continue to do it for as long as it's fun, and it's a lot of fun, you know. First-time caller line, you're on the air. Hi.
 
-[02:40:29] Caller 14 (Claudia):  
+[02:40:29] Caller 14 (Claudia Guzman):  
 Hi. My name is Claudia Guzman from Santa Cruz, California.
 
 [02:40:33] Art Bell:  
 From where in California?
 
-[02:40:34] Caller 14 (Claudia):  
+[02:40:34] Caller 14 (Claudia Guzman):  
 Santa Cruz, California.
 
 [02:40:35] Art Bell:  
 Santa Cruz again. Okay.
 
-[02:40:36] Caller 14 (Claudia):  
+[02:40:36] Caller 14 (Claudia Guzman):  
 My question was regarding your first UFO encounter.
 
 [02:40:39] Art Bell:  
-My no, my only one.
+My-
 
-[02:40:41] Caller 14 (Claudia):  
+[02:40:40] Caller 14 (Claudia Guzman):  
+Was that-
+
+[02:40:40] Art Bell:  
+No, my only one.
+
+[02:40:41] Caller 14 (Claudia Guzman):  
 Your only one. Was that when you first began to believe in them, or have you had some belief in them prior to that?
 
 [02:40:48] Art Bell:  
 Well, I've always had an interest in ufology, and I did interviews many years prior to when I saw what I saw. But in the center of your question is, did it change me?
 
-[02:41:02] Caller 14 (Claudia):  
+[02:41:02] Caller 14 (Claudia Guzman):  
 Yes.
 
 [02:41:02] Art Bell:  
 And the answer is absolutely yes. Hell yes.
 
-[02:41:05] Caller 14 (Claudia):  
+[02:41:05] Caller 14 (Claudia Guzman):  
 Yes.
 
 [02:41:06] Art Bell:  
-Sure it did. And had you been with me, you too would have been changed. Believe me. That does not mean that I suddenly embrace little green guys or any other colored guys from anywhere else, but I saw something that I guarantee you, I don't believe we have the technology to do right now. Now maybe we're that far ahead and we're not being told. If that's true, and it was ours, then it's a big story. If it wasn't ours, that's even a bigger story. But either way, what I saw changed me.
+Sure it did. And had you been with me, you too would have been changed. Believe me. That does not mean that I suddenly embrace little green guys or any other colored guys from anywhere else, but I saw something that I guarantee you, I don't believe we have the technology to do right now. Now maybe we're that far ahead and we're not being told. If that's true, and it was ours, then it's a big story. If it wasn't ours, that's even a bigger story. But either way, what I saw changed me. Of course.
 
-[02:41:45] Caller 14 (Claudia):  
-Of course.
+[02:41:45] Caller 14 (Claudia Guzman):  
+Okay.
 
 [02:41:45] Art Bell:  
-Okay. Okay.
+Okay?
 
-[02:41:46] Caller 14 (Claudia):  
+[02:41:46] Caller 14 (Claudia Guzman):  
 Thank you.
 
 [02:41:47] Art Bell:  

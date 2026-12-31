@@ -883,7 +883,13 @@ Yes, sir. Good morning.
 I have two questions, but Mr. Bell, I'd like to say first I heard earlier on the news that scientists have discovered a substance in cats' brains that enable them to when they take catnaps. If you recall, when they wake up, it's instantaneous and they're very alert. They said that this will lead within the next two to three years a sleeping pill for humans without side effects, where when they wake up, they will wake up instantly and alert.
 
 [01:36:30] Art Bell:  
-And we shall call it the catnap pill. Fascinating. All right.
+And we shall call it the catnap pill. Fascinating.
+
+[01:36:35] Caller 2 (Robert):  
+Yes, sir.
+
+[01:36:35] Art Bell:  
+All right.
 
 [01:36:37] Caller 2 (Robert):  
 Yes, sir. Terence, sir.
@@ -1105,13 +1111,25 @@ Nor am I.
 Anyway, I just wanted to tell you up front, I am a professional stand-up comedian, and I guess sort of in the vein of Lenny Bruce. So I do a lot of research, and I've read a lot of your writings, Mr. McKenna, including the Archaic Revival, Invisible Landscape, and also, excuse me, the CD that you have that you did with Space Time Continuum.
 
 [01:51:14] Terence McKenna:  
-Oh yeah, the Alien Dreamtime,
+Oh yeah, the Alien Dreamtime.
+
+[01:51:16] Caller 5:  
+Yeah.
+
+[01:51:16] Terence McKenna:  
+Yeah.
 
 [01:51:17] Caller 5:  
 Which was very fun. And I'm also familiar with Mr. Sheldrake's writings as well. And I would say to the 25% dissenter faxes that you've been receiving, Art, that they are probably saying that because they're not familiar with a lot of what Mr. McKenna is saying.
 
 [01:51:34] Art Bell:  
-Well, and a lot of them never will be. It'll go right past them, and they hear one thing only, and they see devils, and you know that's okay.
+Well, and a lot of them never will be. It'll go right past them, and they hear one thing only, and they see devils, and-
+
+[01:51:41] Caller 5:  
+Right.
+
+[01:51:41] Art Bell:  
+You know that's okay.
 
 [01:51:42] Caller 5:  
 Right. Actually, in relation to what you're saying there, I would say that gentleman who considered Mr. McKenna to be in league with Satan, that the truth does not have an ideological agenda or anything like that whatsoever. My question to you is: You're familiar with the writings of John Lilly?
@@ -1330,10 +1348,16 @@ Oh.
 Resonance is the principle, almost magical, of action at a distance. You know, you can play a certain open note on the cello and the piano 50 feet across the room will sound in the same octave. So resonance, we know it exists. It's a musical phenomenon. But what we need to realize, I think, is that resonance is built into time. Time, in a sense, you could say, a given moment in time is a kind of hologramatic interference pattern of past times, and I consider those past times to be in resonance. So one of the things Art and I haven't discussed tonight about my timewave is that it does allow you to look at a certain period of time and decide what it was in resonance with in the past, and those past epochs that are influencing it, then can their influence can be seen in popular fads, furniture styles, what movies are up, that sort of thing.
 
 [02:05:25] Caller 8:  
-Now with the DMT, you say it's produced in our bodies, and can the DMT molecule in the brain change our electron spin resonance in the molecules in our brain, and can that possibly make our brain act as an antenna that allows us to see all those other things that you're talking about?
+Now with the DMT, you say it's produced in our bodies.
 
-[02:05:49] Terence McKenna:  
-The- well, these are the kinds of ideas that my brother and I were playing with clear back in the early '70s, and the tragedy, one of the tragedies of the repression of psychedelics is not that they were taken out of the hands of the curious public, but that they were made off limits to scientific research. Not that anybody put up a sign, but it was very clearly understood that pharmacologists who specialized in psychedelics could expect to be passed over, not promoted, not given the plum jobs. I could spiel off a dozen questions, very interesting central questions about the mechanism of psychedelics that we could answer with ordinary clinical studies. It's simply that how do you do ordinary clinical studies on substances that the government has made illegal. Well, you don't. It's impossible.
+[02:05:31] Terence McKenna:  
+It is.
+
+[02:05:31] Caller 8:  
+And can the DMT molecule in the brain change our electron spin resonance in the molecules in our brain, and can that possibly make our brain act as an antenna that allows us to see all those other things that you're talking about? The-
+
+[02:05:50] Terence McKenna:  
+Well, these are the kinds of ideas that my brother and I were playing with clear back in the early '70s, and the tragedy, one of the tragedies of the repression of psychedelics is not that they were taken out of the hands of the curious public, but that they were made off limits to scientific research. Not that anybody put up a sign, but it was very clearly understood that pharmacologists who specialized in psychedelics could expect to be passed over, not promoted, not given the plum jobs. I could spiel off a dozen questions, very interesting central questions about the mechanism of psychedelics that we could answer with ordinary clinical studies. It's simply that how do you do ordinary clinical studies on substances that the government has made illegal. Well, you don't. It's impossible.
 
 [02:06:47] Art Bell:  
 Of course, you don't. Wildcard line, you're on the air with Terence McKenna. Hi.

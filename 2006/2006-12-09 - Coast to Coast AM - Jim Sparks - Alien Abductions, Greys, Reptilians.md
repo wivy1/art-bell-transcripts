@@ -265,7 +265,7 @@ We depend on that here, sir.
 Oh well, I actually have to go back to the first call before I state why I'm calling. But with the cat thing about how you can't have, you know, cats like potato chips, you can't just have one. I'd have to actually agree with that. I've about.
 
 [00:34:23] Art Bell:  
-Okay, hope we caught that back there. Let's go to. Let's go to Charlie in Michigan, Charlie, you're on the air. Okay, hope we caught that back there. Hello, Charlie.
+Okay, hope we caught that back there. Let's go to. Let's go to Charlie in Michigan, Charlie, you're on the air. Hello, Charlie.
 
 [00:34:36] Caller 5 (Charlie):  
 Hi.
@@ -274,9 +274,10 @@ Hi.
 Turn your radio off.
 
 [00:34:39] Caller 5 (Charlie):  
-Okay.
+Okay. Get off.
 
-Get off. Off, off.
+[00:34:40] Art Bell:  
+Off, off.
 
 [00:34:41] Caller 5 (Charlie):  
 Oh my God.

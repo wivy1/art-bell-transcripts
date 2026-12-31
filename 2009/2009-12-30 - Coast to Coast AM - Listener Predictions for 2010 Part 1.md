@@ -151,10 +151,10 @@ Hello.
 Hello there.
 
 [00:24:52] Caller 3 (Brian):  
-All right. How are you? Happy New Year.
+Art, how are you? Happy New Year.
 
 [00:24:54] Art Bell:  
-I'm very same to you, sir. Where are you?
+Very same to you, sir. Where are you?
 
 [00:24:56] Caller 3 (Brian):  
 I'm in Los Gatos, California. My name's Brian.
@@ -488,7 +488,13 @@ Hi. Turn your radio off, please.
 Yes, sir.
 
 [00:43:14] Art Bell:  
-Or whoever's in the background there. Okay. What is your first name and where are you?
+Or whoever's
+
+[00:43:14] Caller 10 (Stanley):  
+How about now?
+
+[00:43:15] Art Bell:  
+in the background there. Okay. What is your first name and where are you?
 
 [00:43:19] Caller 10 (Stanley):  
 Stanley. I'm in North Carolina.
@@ -845,10 +851,16 @@ Yeah, but I mean, is it going to be an intelligent species?
 It's going to be something more than just like a one-celled animal. It's going to be something that they just think to themselves, "How did we? You know, how?" You know they're going to say, "Why didn't we find this before?" You know it's not going to be on Galapagos or are you? I mean it's not going to be on the island where it's all isolated. It's just going to be something that comes along and it's going to be a positive, wonderful thing for 2010.
 
 [00:58:02] Art Bell:  
-Okay, that's very interesting. How did a dream?
+Okay, that's very interesting. How did- it came- a dream?
 
 [00:58:07] Caller 16 (Marcia):  
-I had this last year and I couldn't get in. Yes, it just to me it was just one of these things where I just I do a lot of out of body work, but this was one where I was just sitting there and the movies are going on and then I'm thinking to myself, oh my gosh, you know something is going to happen really big, and then I thought that I didn't see a vision, but I just it was in one of my times when I was meditating and I was feeling very serene.
+I had this last year and I couldn't get in.
+
+[00:58:10] Art Bell:  
+Oh.
+
+[00:58:11] Caller 16 (Marcia):  
+Yes, it just to me it was just one of these things where I just I do a lot of out of body work, but this was one where I was just sitting there and the movies are going on and then I'm thinking to myself, oh my gosh, you know something is going to happen really big, and then I thought that I didn't see a vision, but I just it was in one of my times when I was meditating and I was feeling very serene.
 
 [00:58:40] Art Bell:  
 All right, all right, got it. That's number fifteen. A new species will arrive, better than one-celled, but apparently not fully intelligent, not threatening to us. She says it'll be a wonderful event. Predictions for the year 2010. That's what we're up to from Manila in Southeast Asia in the Philippines. I'm Art Bell. We own the night. Hi everybody. I'm Art Bell for George Noory, who is taking the week off. I guess I heard he's taking a week off, and that's nice. You certainly need it when you do this show every night of the week. We're doing predictions for 2010, 2010. Can you believe it? Already 2010. Sarah in Fairbanks, Alaska. Hey, Sarah says, "Hey, Art, I'm going to suggest to the TSA Transportation Agency, right, that they incorporate medical testing into their full body scans. It'd be great to get a mammogram on the way to Mexico. Of course, they'd. You'd probably want to get the results on the return flight. National security slash Obamacare." Not bad, Sarah.
@@ -1246,7 +1258,7 @@ Sterility?
 Yes. Unexplained.
 
 [01:23:44] Art Bell:  
-Trickle. Okay. By the way, you're a perfect example of a cell phone call. In your little...
+Trickle. Okay. By the way, you're a perfect example of a cell phone call. You can hear little...
 
 [01:23:53] Caller 24 (Janessa):  
 What?
@@ -1402,10 +1414,34 @@ Well, yeah, sure. I'm curious why.
 Well, I was stationed at Area 51 when I was in the Air Force, and for eleven and a half years. And I read Admiral Byrd's diary. His one supposedly that was missing, but this one here was the original, and I read it, and I read the message that was given to him by the Aryanians of the Hollow Earth, of the city of Eden, and also when I was back when I was in the Air Force just before I got out, I was up in the Arctic doing on my last mission flying, and between 25 and 30,000 feet above the Arctic Circle.
 
 [01:29:48] Art Bell:  
-What was flying? What kind of?
+What were you flying?
+
+[01:29:48] Caller 27:  
+And-
+
+[01:29:49] Art Bell:  
+What kind of-
 
 [01:29:50] Caller 27:  
-Well, it was a prop aircraft. It was a like a C-119, and so we were flying, and we noticed that our instruments started spinning. And my other airman on the aircraft, they said, "Come look at the out this window. Look at this." I looked out the port side window, and I looked down, and I see an opening in the Arctic Ocean. And we see what looks like, and I hesitate in saying it, but we look like two flying lizards, quite large.
+Well, it was a prop aircraft.
+
+[01:29:54] Art Bell:  
+Mm.
+
+[01:29:55] Caller 27:  
+It was like a C-119.
+
+[01:29:58] Art Bell:  
+Mm-hmm.
+
+[01:29:59] Caller 27:  
+And so we were flying, and we noticed that our instruments started spinning.
+
+[01:30:06] Art Bell:  
+Mm-hmm.
+
+[01:30:06] Caller 27:  
+And my other airman on the aircraft, they said, "Come look at the out this window. See- look at this." I looked out the port side window, and I looked down, and I see an opening in the Arctic Ocean. And we see what looks like, and I hesitate in saying it, but we look like two flying lizards, quite large.
 
 [01:30:29] Art Bell:  
 Excuse me, flying lizards?
@@ -1543,16 +1579,22 @@ All right.
 Thank you. It was 72. Right, 72 virgins. Wild card line, you're on the air. Good morning.
 
 [01:39:20] Caller 31 (Tommy):  
-Yes, this is Tommy.
+Yes, this is Tommy calling from California.
 
 [01:39:21] Art Bell:  
 Hi, Tommy. Okay.
 
 [01:39:26] Caller 31 (Tommy):  
-Am I on the air?
+Am I on the air, Art?
 
 [01:39:27] Art Bell:  
-Oh, you're on the air, Tommy. There's no screener. You're on the air.
+Oh, you're on the air, Tommy. There's no screener.
+
+[01:39:29] Caller 31 (Tommy):  
+Oh.
+
+[01:39:29] Art Bell:  
+You're on the air.
 
 [01:39:30] Caller 31 (Tommy):  
 Okay. Hey, all right. I- oh, it's good. By the way, it's good hearing you again. I really love to listen to you. But what I wanted to predict was in 2010, whatever is supposed to happen by that Mayan calendar in 2012 will happen in 2010 because I truly believe that our calendar runs 2 years behind the Mayan calendar. Let me see, and in essence, next year is actually 2012 by the Mayan calendar. You understand what I'm saying?
@@ -2648,16 +2690,22 @@ How you doing, man? God bless you.
 Thank you. And you too.
 
 [02:27:08] Caller 54 (Mike):  
-Happy New Year to everybody. My prediction is that a man will discover that God is actually a being of light, and he's moving back towards us at the speed of light. And my second prediction is he will.
+Happy New Year to everybody. My prediction is that a man will discover that God is actually a being of light, and he's moving back towards us at the speed of light. And my second prediction is he will-
 
 [02:27:18] Art Bell:  
-One prediction only.
+Ah, ah, ah! One prediction only.
 
 [02:27:21] Caller 54 (Mike):  
 Okay. Well, it's sort of like a two part, but I understand. So the result is he'll send a laser signal back in the direction and tell God what a bad job everybody's doing.
 
 [02:27:31] Art Bell:  
-Okay. Well, God is a being of light, and he will come at us at the speed of a laser, which of course is the speed of light. I don't know. I don't think of God that way. I think of God. Well, it doesn't matter how I think of God. Let's go to the international line. I think is it the international line? No, it's not. Wild card line. You are on the air.
+Okay.
+
+[02:27:32] Caller 54 (Mike):  
+And the reason-
+
+[02:27:32] Art Bell:  
+Well, God is a being of light, and he will come at us at the speed of a laser, which of course is the speed of light. I don't know. I don't think of God that way. I think of God. Well, it doesn't matter how I think of God. Let's go to the international line. I think is it the international line? No, it's not. Wild card line. You are on the air.
 
 [02:27:58] Caller 55 (Rob):  
 Yes, Art, this is Rob in Rockwood, Tennessee.
@@ -2678,13 +2726,25 @@ And got a quick question for you. You still marketing that pizza sauce you had?
 You know, it's really a shame. Pizza Punch was so incredibly popular, and no, it's not. It is not presently being marketed, and we've got about a million people screaming about that, wanting to reorder Pizza Punch and it can't be done right now, so it's in limbo, is the answer.
 
 [02:28:33] Caller 55 (Rob):  
-Okay. Well, anyway, I was asked about it, more than some of it, and my prediction for 2010: there's going to be a massive increase in robberies, stealing, that type of thing in the United States.
+Okay. Well, anyway, I was asked about it, wanting some of it, and my prediction for 2010: there's going to be a massive increase in robberies, stealing, that type of thing in the United States.
 
 [02:28:47] Art Bell:  
-Well, that's a massive increase in crime.
+Well, that's a massive increase
+
+[02:28:47] Caller 55 (Rob):  
+And the law enfor-
+
+[02:28:49] Art Bell:  
+in crime.
 
 [02:28:50] Caller 55 (Rob):  
-Yes, sir. And the law enforcement is going to be trying to Washington to give them grants and more money so they can, you know, hire more officers and everything to take care of it.
+Yes, sir. And the law
+
+[02:28:52] Art Bell:  
+Okay.
+
+[02:28:52] Caller 55 (Rob):  
+enforcement is going to be crying to Washington to give them grants and more money so they can, you know, hire more officers and everything to take care of it. That's my prediction.
 
 [02:29:03] Art Bell:  
 All right. Well, that's certainly. You know, thank you. Fifty-three is your prediction number. It's a possibility because when the economy gets really bad, obviously more people get desperate and turn to crime, so a massive increase in crime in 2010. Hope it does not come true, but it certainly is possible. First-time caller line, you're on the air. Hello.

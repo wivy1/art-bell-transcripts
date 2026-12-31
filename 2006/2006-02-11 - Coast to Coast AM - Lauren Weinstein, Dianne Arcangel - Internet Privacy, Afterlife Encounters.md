@@ -710,7 +710,13 @@ Someone, a man, was trying to rob him. Chased him round and round and round the 
 Right.
 
 [00:50:32] Dianne Arcangel:  
-This is the thing they said. Can you tell us the suspect's name? They said all we know is his nickname was Light. Ah, there was the light shaking overhead in Beverly's chandelier.
+This is the thing they said. Can you tell us the suspect's name? They said all we know is his nickname was Light.
+
+[00:50:41] Art Bell:  
+Huh.
+
+[00:50:42] Dianne Arcangel:  
+Ah, there was the light shaking overhead in Beverly's chandelier.
 
 [00:50:47] Art Bell:  
 Wow, that's just all right. That's very impressive. I'll give you that; it's very impressive. How sure are you of the accuracy of that story?

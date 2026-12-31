@@ -152,10 +152,10 @@ Okay, I would ask why you had no fear, because that's not you know that's an abn
 I had help.
 
 [00:29:00] Art Bell:  
-The beer.
+The beer?
 
 [00:29:01] R. Scott Lemriel:  
-I had help. I began to receive a telepathic conversation from a human male aboard that craft.
+I had help. I began to receive a telepathic conversation from a human male aboard that craft, the pilot.
 
 [00:29:07] Art Bell:  
 All right. Okay.
@@ -476,7 +476,13 @@ So how much of I so many questions. If you go back to the fact that we were seed
 That's correct. How far back does most history you know of, Art, go? 10,000 years, 12,000, maybe 15,000.
 
 [00:48:21] Art Bell:  
-It gets a little foggy even there. Yeah, most people have a hard time getting back. You know, a couple thousand plus years to Jesus, the time of Jesus, and then of course we've all seen movies with the Romans, and I suppose we've imagined cave people and so forth and so on. So that's all. At what point is it all a mess?
+It gets a little foggy even there.
+
+[00:48:23] R. Scott Lemriel:  
+Yeah.
+
+[00:48:23] Art Bell:  
+Most people have a hard time getting back. You know, a couple thousand plus years to Jesus, the time of Jesus, and then of course we've all seen movies with the Romans, and I suppose we've imagined cave people and so forth and so on. So that's all. At what point is it all a mess?
 
 [00:48:42] R. Scott Lemriel:  
 Well, as you know, tyrant Dictatorships and rulerships have come and gone on this planet continuously, as far as what people know of its history, and that isn't it. All the way back to Lemuria and Atlantis, which is Lemuria, 100,000 years ago, the last cyclic polar shift of this planet destroyed it, and so the civilizations were destroyed at different times on this planet, and the planet has had to be reseeded by different groups.
@@ -1142,7 +1148,13 @@ It's the misbehavior of crazy people. You know, the world is full of it.
 They could think that what you're saying is anti-Bible. It could be one of those people.
 
 [01:34:57] Art Bell:  
-Yeah, I know it. I you know I thought all this something I said something.
+Yeah, I know it. I-
+
+[01:34:58] R. Scott Lemriel:  
+You know?
+
+[01:34:58] Art Bell:  
+You know, I thought all this. Something I said, something, I mean-
 
 [01:35:03] R. Scott Lemriel:  
 It's very unlikely. I can tell you right now that whatever that is is not black ops operated from the government.
@@ -1349,7 +1361,7 @@ Well, they like the hot, humid climate.
 Uh huh. There you have it, Trish, in middle of the jungle.
 
 [01:46:26] Caller 1 (Trish):  
-That's very, very interesting subject tonight, and it is the kind of thing that I like to hear, and it keeps me up, and I can't sleep, and I have to listen to it. But anyway, it's really been a good show so far, and thanks for taking my call.
+That's very, very interesting subject tonight, and it is the kind of thing that I like to hear, and it keeps me up, and I can't sleep, and I have to listen to it. But anyway, it's really been a good show so far, and thanks for taking my call, and you take care.
 
 [01:46:42] Art Bell:  
 I'm glad you enjoyed it. Take care. Okay, so yes, deep in the jungles, they are in danger indeed.
@@ -1784,10 +1796,10 @@ Yes,
 Is to help you and other people discover for yourself with how I'm going to share it, if you allow it, how they can directly connect to having that proof for themselves?
 
 [02:09:49] Art Bell:  
-Well, you've got to take me past.
+Well, you've got to take me past-
 
-[02:09:51] R. Scott Lemriel:  
-If I, what you, what would you say? Have me go to the Seres and say, bring a big ship down.
+[02:09:49] R. Scott Lemriel:  
+Doesn't do me any good. If I, would you, what would you say? Have me go to the Seres and say, bring a big ship down.
 
 [02:09:56] Art Bell:  
 Sure,
@@ -1796,7 +1808,13 @@ Sure,
 In Washington.
 
 [02:09:57] Art Bell:  
-Ah, yes, that'd be good. Or okay, show us how you control people, or do something, some anything to help us believe beyond you.
+Ah, yes, that'd be good. Or-
+
+[02:09:59] R. Scott Lemriel:  
+Okay.
+
+[02:09:59] Art Bell:  
+Show us how you control people, or do something, some anything to help us believe beyond you.
 
 [02:10:10] R. Scott Lemriel:  
 Ah, well, that's coming. You'll experience it in your lifetime, that's for sure. So I'm not the one who calls the shots on people being picked up in a crowd and that kind of thing.

@@ -1196,7 +1196,7 @@ Due to refraction of light coming from both inside you at what's called your ass
 Straight-on vision. That's what we'll say. Now I want to read you something. This just came in by fax from- it's from Michael Harns. Let's see, Harsens Island, Michigan. Is it Harsens Island? I guess Michigan. "I had always thought, Art, I could see something moving past my peripheral vision at my parents' home. I thought it was lights from the road, some 600 feet behind the home. At times, I thought I was seeing a misty gray image of an elderly woman. But then one night, my lab, his dog, was laying at my side and began a slow, guttural growl, rising and moving toward the windows. I thought he was looking at himself, you know, as a reflection. His growl became louder and stronger as he would lunge forward and draw back. This went on for about three minutes, as I tried to stop him lunging forward. He got very loud and then made a final lunge and stopped instantly. After stopping, he then went up to the couch. It was to the left of the window, and with a very cautious step, smelled the seat cushion. This blew me away and gave me justification for the things I thought I saw time after time. I've never felt the feeling again. My dog also ceased that behavior. I haven't always had a dog. He was a stray I'd taken in. Most of my visions were pre-pet." So, my question, Thunder, is, are these things that cats, dogs, other animals have been seeing for a long time?
 
 [01:27:08] Thunder Strikes:  
-They have always been aware of their presence. And anyone that has a cat, they don't like cats. And so, generally, the cat will spot them. They don't want to be spotted. In consequence, the minute the cat tunes in, and if you've seen your cat walk across, and all of a sudden it's very obvious he's going on his little route. You know how nonchalant cats can be.
+They have always been aware of their presence. And anyone that has a cat, they don't like cats. And so, generally, the cat will spot them. They don't want to be spotted. And consequently, the minute the cat tunes in, and if you've seen your cat walk across, and all of a sudden it's very obvious he's going on his little route. You know how nonchalant cats can be.
 
 [01:27:30] Art Bell:  
 Oh yes.
@@ -1430,7 +1430,13 @@ It's like they run amok, very much like a cockroach or a rat will.
 So the more we run amok, the more we feed them,
 
 [01:37:31] Thunder Strikes:  
-Correct, and that's why I had to get permission to speak about this. We're reaching the point of the quickening, and the quickening includes the quickening of both good and evil. Now it becomes a real full-out race. If you watch the horse race, you know the jockey always gives them the spurs and the whip and quirt, and they move them right to the finish line that last, you know, quarter length. And that's what we're doing. We're in the last decade, the last 10 years, which is called the quickening. So it's that race to that final point. And that was so completely in the arena of free choice, free will, that they didn't bother to extend the calendar past that point because they said either we will become human beings gathered together in circles of unity, or we will create a civil war in the Americas and a World War III, and who knows where it'll go from there?
+Correct, and that's why I had to get permission to speak about this. We're reaching the point of the quickening, and the quickening includes the quickening of both good and evil. Now it becomes a real full-out race. If you watch the horse race, you know the jockey always gives them the spurs and the whip and quirt, and they move them right to the finish line that last, you know, quarter length. And that's what we're doing. We're in the last decade, the last 10 years, which is called the quickening. So it's that race to that final point.
+
+[01:37:59] Art Bell:  
+Hmm.
+
+[01:37:59] Thunder Strikes:  
+And that was so completely in the arena of free choice, free will, that they didn't bother to extend the calendar past that point because they said either we will become human beings gathered together in circles of unity, or we will create a civil war in the Americas and a World War III, and who knows where it'll go from there?
 
 [01:38:24] Art Bell:  
 Maybe nowhere.
@@ -1442,7 +1448,7 @@ Precisely. And see, that's why I get so adamantly upset at our legislators.
 All right, when you went to the elders to seek permission to talk about this tonight, what was the- in the Supreme Court it would be the dissenting opinion. What was the dissenting side? What- why did they feel perhaps the public shouldn't be told this?
 
 [01:38:49] Thunder Strikes:  
-The two dissenting votes out of the eight were both saying that normally this would have been brought to the forefront in 2004. That the election at that time is a critical turning point as to whether we go really to the dark or to the light horse, and that by putting this out ahead of time, it can be a detrimental effect on those people who live in the prey-victim syndrome world. And there's only two kinds of animals, no matter whether it's a two-legged or four-legged or winged or whatever, and that's predators and prey. The key is that you can be both a malevolent predator, a criminal, or if you're, for example, a law-abiding firearms owner, you can be, you know, a benevolent prey predator. So if a woman is being attacked, raped, and assaulted, that's violence, she shoots a man with a .357 Magnum, or better yet, a .45 Colt. That's force, and force controls violence.
+The two dissenting votes out of the eight were both saying that normally this would have been brought to the forefront in 2004. That the election at that time is a critical turning point as to whether we go really to the dark or to the light horse, and that by putting this out ahead of time, it can be a detrimental effect on those people who live in the prey-victim syndrome world. And there's only two kinds of animals, no matter whether it's a two-legged or four-legged or winged or whatever, and that's predators and prey. The key is that you can be both a malevolent predator, a criminal, or if you're, for example, a law-abiding firearms owner, you can be, you know, a benevolent prey predator. So if a woman is being attacked, raped, and assaulted, that's violence, and she shoots a man with a .357 Magnum, or better yet, a .45 Colt. That's force, and force controls violence.
 
 [01:39:54] Art Bell:  
 Yes.

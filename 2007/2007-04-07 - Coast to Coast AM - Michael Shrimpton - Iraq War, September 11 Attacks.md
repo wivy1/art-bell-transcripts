@@ -392,10 +392,28 @@ Exactly.
 Sense.
 
 [01:17:21] Michael Shrimpton:  
-You've got huge problems with the intelligence community. If the administration had gone public with what it with what you guys knew about Iraq and 9/11, almost certainly the CIA would have been fighting a media war as they fought over the Valerie Plame case, briefing against the administration, making it almost impossible for the administration to get its case out. Practically, it would I think have been very, very difficult. Now I agree with you, Art. It had been me taking the decisions. I'd have said, guys, we go with the Iraq 9/11 link. We've got solid intelligence linking Iraq to 9/11. We've got solid intelligence linking Iraq to Al Qaeda. My advice would have been to declare war on Iraq, making the casus belli Iraq's involvement in 9/11 as early as October 2001. And had we done that, then all of these problems over Iraq would have been avoided. The British and American publics would have been told the truth, and there would have been overwhelming public support for the war.
+You've got huge problems with the intelligence community. If the administration had gone public with what it with what you guys knew about Iraq and 9/11, almost certainly the CIA would have been fighting a media war as they fought over the Valerie Plame case, briefing against the administration, making it almost impossible for the administration to get its case out. Practically, it would I think have been very, very difficult. Now I agree with you, Art. It had been me taking the decisions. I'd have said, guys, we go with the Iraq 9/11 link. We've got solid intelligence linking Iraq to 9/11. We've got solid intelligence linking Iraq to Al Qaeda. My advice would have been to declare war on Iraq, making the casus belli Iraq's involvement in 9/11
+
+[01:18:05] Art Bell:  
+Yes.
+
+[01:18:05] Michael Shrimpton:  
+As early as
+
+[01:18:06] Art Bell:  
+Yes.
+
+[01:18:06] Michael Shrimpton:  
+October 2001. And had we done that, then all of these problems over Iraq would have been avoided. The British and American publics would have been told the truth, and there would have been overwhelming public support for war.
 
 [01:18:20] Art Bell:  
-You've heard. Which is actually very, very, very hard to understand why they did not do so. In fact, the president has actually said that, as far as he knows, there was no connection.
+You bet.
+
+[01:18:21] Michael Shrimpton:  
+Because we were attacked again over Iraq.
+
+[01:18:21] Art Bell:  
+You bet. Which is what makes it so very, very, very hard to understand why they did not do so. In fact, the president has actually said that, as far as he knows, there was no connection.
 
 [01:18:32] Michael Shrimpton:  
 Ah, but what has the president been told? Has the president been told, for example, about the pilots being trained on the 767 simulators? Now, the president is a very good pilot. You didn't fly F-106s unless you were a good pilot. If you're a bad pilot, you didn't survive. Simple as that. They were very hot ships. He understands aviation. He's flown supersonic fighters. He knows aviation. He himself instinctively understood that the guys on 9/11 were trained, and he understood that this could not have been Hollis Cessna at Huffman School of Aviation. The attack on the Pentagon, in particular, required a fairly high degree of piloting skill. That was no easy attack to execute. The attacks on the World Trade Center 1 and 2 required a fairly high degree of flying skill to line up on the target and take those targets down.
@@ -938,7 +956,19 @@ You know, I agree, Maria. There's no doubt that WTC 7 collapsed as a follow-on t
 Michael, you are
 
 [02:34:57] Michael Shrimpton:  
-And you're right. It doesn't. There seems to have been an appreciation that the building was about to collapse, and that's probably why your National Guardsman was yelling out of Dodge. But there wasn't very much warning of its collapse. There was some warning, and people were evacuated from the building, but not much warning.
+And you're right. It doesn't. There seems to have been an appreciation that the building was about to collapse, and
+
+[02:35:02] Art Bell:  
+Mm.
+
+[02:35:02] Michael Shrimpton:  
+That's probably why your National Guardsman was yelling out of Dodge. But there wasn't very much warning of its collapse. There was some warning, and people were evacuated from the building, but
+
+[02:35:11] Art Bell:  
+Michael.
+
+[02:35:11] Michael Shrimpton:  
+Not much warning.
 
 [02:35:12] Art Bell:  
 Michael, you're aware there was a statement made about that building being pulled, right? And you know what that phrase means?

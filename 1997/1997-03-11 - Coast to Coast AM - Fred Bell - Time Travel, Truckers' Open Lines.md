@@ -3526,10 +3526,16 @@ Good evening. My name is Rob Cap from Blythe, California.
 Yes, sir.
 
 [02:38:06] Caller 35 (Rob):  
-Yeah, I have a couple of questions. First of all, I thoroughly enjoyed your show on Hale-Bopp with Doctor Alan Hale.
+Yeah, I have a couple of questions. First of all, I thoroughly enjoyed your show on Hale-Bopp with Doctor Alan Hale, and-
 
 [02:38:12] Art Bell:  
-Yes. Are you a trucker?
+Yes.
+
+[02:38:13] Caller 35 (Rob):  
+And-
+
+[02:38:13] Art Bell:  
+Are you a trucker?
 
 [02:38:14] Caller 35 (Rob):  
 Yes, definitely.
@@ -3538,7 +3544,10 @@ Yes, definitely.
 Oh, you are all right.
 
 [02:38:16] Caller 35 (Rob):  
-But I'm not on duty tonight. Okay.
+But I'm not on duty tonight.
+
+[02:38:17] Art Bell:  
+Okay.
 
 [02:38:19] Caller 35 (Rob):  
 You know, okay. One question is, on Doctor. Oh, have you ever had Doctor. J. Allen Hynek on your show?

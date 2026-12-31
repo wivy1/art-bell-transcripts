@@ -1967,13 +1967,13 @@ Okay. People are really slow on numbers. Yeah, half of them are half asleep righ
 That is live right now, and the price is $28 for the two book set, and people can mention that if they want the pamphlet, they could add, I believe it's $5 for the *Surviving Planet X Passage* pamphlet, and through the eight hundred number. The other way is by mail order, and that's to the address J M C C, just those four letters J M C C, P.O. Box fifty eight five eight, Navarre, N A V A R R E, Minnesota is MN.
 
 [02:33:46] Art Bell:  
-Good thing most people can't spell it,
+Good thing, too. Most people can't spell it.
 
-[02:33:49] James McCanney:  
-Unless you're Native American from Minnesota.
+[02:33:46] James McCanney:  
+Five five- I know. Unless you're Native American from Minnesota.
 
 [02:33:53] Art Bell:  
-Yeah. So, and then the zip code
+Yeah. So, and then the zip code?
 
 [02:33:56] James McCanney:  
 Is five five three nine two.

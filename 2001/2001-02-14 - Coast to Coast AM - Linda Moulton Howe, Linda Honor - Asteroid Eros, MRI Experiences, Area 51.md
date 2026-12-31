@@ -452,7 +452,13 @@ Yeah.
 It's just like a microwave oven, and you can look down a piece of. I work with high-powered microwave in the cable industry for a long time, and you can make a mistake and look down a piece of waveguide, which is really dumb, and you can go blind.
 
 [01:31:06] Caller 1:  
-Oh, and I know people who have worked in the military that have dealt with megawatt radar installations. That if they didn't duck every time the beam went by, they would basically die because of you know instant cooking, basically. But yeah, the point I wanted to make was you know it's possible the physiological you know reactions could be because of that.
+Oh, and I know people who have worked in the military that have dealt with megawatt radar installations. That if they didn't duck every time the beam went by, they would basically die because of, you know, instant, you know, cooking, basically. But-
+
+[01:31:18] Art Bell:  
+Yeah.
+
+[01:31:18] Caller 1:  
+The point I wanted to make was, you know, it's possible the physiological, you know, reactions could be because of that, you know.
 
 [01:31:25] Art Bell:  
 Well, it's possible, but being an RF guy, think about this: the Philadelphia experiment that ostensibly made a ship disappear. Now, what was involved there? Gigantic Tesla electromagnetic fields and rotating RF fields. So, I don't know. I would say either one are possible.
@@ -2570,10 +2576,10 @@ Whoa.
 Just rolls over my hand because I just have my hand kind of open, like I always stick it in there, kind of open, in case he wants to sniff my fingers, you know, like.
 
 [03:27:23] Art Bell:  
-I mean, he hadn't multiplied or something. That wasn't.
+I mean, he hadn't multiplied or something. That wasn't like little-
 
 [03:27:25] Caller 16:  
-I thought. Well, what? And it did it again. And I tried to close my fingers around it to see what it was, but then it just it was gone.
+Well, I thought, well, what? And it did it again. And I tried to close my fingers around it to see what it was, but then it just it was gone.
 
 [03:27:34] Art Bell:  
 Right.
@@ -2627,13 +2633,19 @@ Oh it was oh it's the softest thing in the world. It was the softest little. I t
 So whatever the hell it was, it disappeared.
 
 [03:28:55] Caller 16:  
-It disappeared. As soon as I you know how when you take a bite of cotton candy how it just
+It dis-
+
+[03:28:55] Art Bell:  
+And after it-
+
+[03:28:56] Caller 16:  
+As soon as I- You know how when you take a bite of cotton candy, how it just-
 
 [03:29:00] Art Bell:  
 Yes.
 
 [03:29:00] Caller 16:  
-Well it was like that. As soon as I moved my fingers to get a to sort of.
+Well, it was like that. As soon as I moved my fingers to get a- To sort of-
 
 [03:29:07] Art Bell:  
 Now you're sure this was not your average dust bunny.
@@ -2648,7 +2660,7 @@ No, no.
 It happened more than once.
 
 [03:29:14] Art Bell:  
-This was an intelligent bunny.
+This was an intelligent fuzzy.
 
 [03:29:16] Caller 16:  
 This was a thing that was playing with my bunny.

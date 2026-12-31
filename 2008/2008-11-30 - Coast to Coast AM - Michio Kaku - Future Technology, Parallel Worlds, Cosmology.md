@@ -167,13 +167,13 @@ And then it says he'll retreat to the Crawford compound, which is called the for
 Bill Clinton is the Antichrist. Oh, I think if we could get. Never mind. Let's just keep going. Let's go. Richard, just over the hill from me in Las Vegas. Richard, you're on the air.
 
 [00:36:21] Caller 6 (Richard):  
-I want to wish you the best of all for you and your family for the coming season and Thanksgiving, and I wish you all the best with your kid who is born five days after me of the saint of the year, and it's a pleasure to talk with you. I wanted to talk about this financial crisis.
+I want to wish you the best of all for you and your family for the coming season and Thanksgiving, and I wish you all the best with your kid who is born five days after me of the year, and it's a pleasure to talk with you. I wanted to talk about this financial crisis.
 
 [00:36:45] Art Bell:  
 Yes, please.
 
 [00:36:46] Caller 6 (Richard):  
-Because to me, it just looks like we're one big mouth. Just we're hoards. We're eating up everything, and in 10 or 15 years, this is going to be passed on to our kids, and they're going to have to deal with the Russians and the Chinese in a way that we can't even imagine.
+Because to me, it just looks like we're one big mouth. Just, we're whores. We're eating up everything, and in 10 or 15 years, this is going to be passed on to our kids, and they're going to have to deal with the Russians and the Chinese in a way that we can't even imagine.
 
 [00:37:07] Art Bell:  
 That could be. Everybody is suggesting now. Listen, thank you very much for the call. That with regard to China, it's all a question of whether of how far the growth of China will fall in this next year. In other words, anything they think below about 5 or 6%, and there'll be social unrest in China. That's the prediction. Not saying that's going to be the reality, but that's the prediction. So, how much China will be affected by the current financial crisis is yet to be seen. But the conventional wisdom is anything below about 6% or 5% growth, China has to keep growing. Or they're looking at some pretty serious social unrest. That means people in the streets, tanks, and all the rest of that. Let's go to Farmington, Missouri. I think it is wild card line 4. Hello, you're on the air.
@@ -236,7 +236,13 @@ It's good to be heard. All right, listen. I just got a very interesting, you kno
 Yeah,
 
 [00:42:52] Art Bell:  
-A very interesting fast blast that just came in from Vicky in Muncie, Indiana. She says your discussion of the potential of the dreadful attacks on India ending in a possible nuclear exchange could come true. The surviving gunman, they have this one gunman, admits he is a member of the Wahhabist group linked to Pakistani intelligence, frightening and dangerous. Now, I don't have confirmation of what Vicky is telling me here, but I suspect she's telling me the real thing. And I'm curious, Professor. I know that you had an option to go work on nuclear weapons early in your career and didn't right. But suppose that what do you know about the nuclear capability of India and Pakistan? What if they did begin trading nuclear weapons?
+A very interesting fast blast that just came in from Vicky in Muncie, Indiana. She says your discussion of the potential of the dreadful attacks on India ending in a possible nuclear exchange could come true. The surviving gunman, they have this one gunman, admits he is a member of the Wahhabist group linked to Pakistani intelligence, frightening and dangerous. Now, I don't have confirmation of what Vicky is telling me here, but I suspect she's telling me the real thing. And I'm curious, Professor. I know that you had an option to go work on nuclear weapons early in your career and didn't.
+
+[00:43:31] Michio Kaku:  
+That's right.
+
+[00:43:32] Art Bell:  
+But suppose that-what do you know about the nuclear capability of India and Pakistan? What if they did begin trading nuclear weapons?
 
 [00:43:45] Michio Kaku:  
 Well, I think it would be horrible for several reasons. India has perhaps on the order of maybe 80 atomic bombs, and Pakistan has perhaps on the order maybe about 40 atomic bombs.
@@ -542,7 +548,13 @@ Well, as I see it, there are two competing trends in the world. One trend is tow
 Well, I would hope that we could sit down and reason and talk to them. But basically, they want us to convert or die. And there seems to be so little space to have a conversation with somebody who spouts that you know convert or die.
 
 [01:16:35] Michio Kaku:  
-Yeah, I think it's useless to talk to the terrorists themselves. I think brainwashed themselves to the point where it's there is beyond hope. However, I think it is important to reach out to the billions of people around the world who have an open mind, and especially young people that are very susceptible to all sorts of extremist ideologies, and tell them that this is not the way to go. You know, if you were a Martian coming to Earth 500 years ago, you know, around the time of Columbus, and you were to ask the Martian which civilization would dominate the Earth centuries later, you would say probably the Muslims or probably the Chinese. That's where algebra comes from, because Al means the, you know, algebra, mathematics, optics, science, paper. They came from China and the Muslim world, and the Europeans were bogged down with religious warfare. The Christian Taliban, in some sense, were persecuting people, killing them with their witch trials, and you would say that Europe is the least likely to develop. So what happened 500 years ago? What happened was that first of all, the Chinese assembled one of the greatest fleets ever known to ancient history. One of their boats was even bigger than the Nina, Pinta, Santa Maria put together, and they sent this huge fleet from China to, you know, encounter other civilizations, and there are woodcuts of giraffes being paraded in Beijing. They brought back all sorts of exotic creatures that had never been seen before from Africa. So we know the fleet went to Africa, but then the emperor said, "Is that all? Is that all there is? We're number one." And so after the emperor died, the eunuchs burned the boats. The entire fleet was burned to the ground, and then China turned inward and stagnated for 500 years.
+Yeah, I think it's useless to talk to the terrorists themselves. I think brainwashed themselves to the point where it's there is beyond hope. However, I think it is important to reach out to the billions of people around the world who have an open mind, and especially young people that are very susceptible to all sorts of extremist ideologies, and tell them that this is not the way to go. You know, if you were a Martian coming to Earth 500 years ago, you know, around the time of Columbus, and you were to ask the Martian which civilization would dominate the Earth centuries later, you would say probably the Muslims or probably the Chinese. That's where algebra comes from, because Al means the, you know, algebra, mathematics, optics, science, paper. They came from China and the Muslim world, and the Europeans were bogged down with religious warfare. The Christian Taliban, in some sense, were persecuting people, killing them with their witch trials, and you would say that Europe is the least likely to develop. So what happened 500 years ago? What happened was that first of all, the Chinese assembled one of the greatest fleets ever known to ancient history. One of their boats was even bigger than the Nina, Pinta, Santa Maria put together, and they sent this huge fleet from China to, you know, encounter other civilizations, and there are woodcuts of giraffes being paraded in Beijing. They brought back all sorts of exotic creatures that had never been seen before from Africa. So we know the fleet went to Africa.
+
+[01:18:17] Art Bell:  
+Mm-hmm.
+
+[01:18:18] Michio Kaku:  
+But then the emperor said, "Is that all? Is that all there is? We're number one." And so after the emperor died, the eunuchs burned the boats. The entire fleet was burned to the ground, and then China turned inward and stagnated for 500 years.
 
 [01:18:37] Art Bell:  
 Kind of like what happened after we went to the moon.

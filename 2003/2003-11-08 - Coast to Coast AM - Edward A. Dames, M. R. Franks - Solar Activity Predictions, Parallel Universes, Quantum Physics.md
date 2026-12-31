@@ -107,7 +107,13 @@ Just a very few years ago, if any anybody had ever said anything like Ed Dames s
 I don't know the answer. I know my sister science psychokinesis telekinesis. I'm familiar with some of the aspects, the mechanics, and the dynamics of that, I think you recall my little experiment with your listeners when we slowed down your clock.
 
 [00:24:49] Art Bell:  
-Yeah, I do. As a matter of fact, we won't do that again. Thank you.
+Yeah, I do. As a matter of fact, yeah.
+
+[00:24:51] Edward A. Dames:  
+We won't do that again.
+
+[00:24:52] Art Bell:  
+Thank you.
 
 [00:24:52] Edward A. Dames:  
 We're not going to do that. We're not going to do anybody's pacemaker. But that-that so it-that's real. Now, if you extend that idea to petition and prayer, which is essentially what you're alluding to here,
@@ -1088,7 +1094,13 @@ Oh yes, absolutely, absolutely they did.
 And they asked how it theoretically could would work.
 
 [01:31:06] M. R. Franks:  
-Absolutely, and there is nothing in that movie that's impossible. It starred Dennis Quaid as a fireman who basically lives through a series of deaths. In other words, Schrödinger's cat.
+Absolutely, and there is nothing in that movie that's impossible. It starred Dennis Quaid as a fireman
+
+[01:31:13] Art Bell:  
+Uh-huh.
+
+[01:31:14] M. R. Franks:  
+Who basically lives through a series of deaths. In other words, Schrödinger's cat.
 
 [01:31:24] Art Bell:  
 Yes.
@@ -1178,7 +1190,13 @@ No force.
 No force.
 
 [01:35:27] M. R. Franks:  
-No force. No nothing other than that you're moving into a different reality, in which the photons were emitted in that different polarization.
+No force.
+
+[01:35:28] Art Bell:  
+Huh. No-
+
+[01:35:28] M. R. Franks:  
+No, nothing other than that you're moving into a different reality, in which the photons were emitted in that different polarization.
 
 [01:35:37] Art Bell:  
 Wow.
@@ -1769,10 +1787,16 @@ Yes, sir. You know, it's really an astir revelation there with the parallel exis
 Caller, you're asking if the devil is real, right?
 
 [02:20:24] Caller 2:  
-Infallible. Yeah.
+Infallible.
+
+[02:20:24] Art Bell:  
+Yeah, okay.
+
+[02:20:25] Caller 2:  
+Yeah.
 
 [02:20:25] Art Bell:  
-Okay, professor.
+Yeah, okay, professor.
 
 [02:20:28] M. R. Franks:  
 I'm not going to deny the reality of the devil.
@@ -1943,10 +1967,19 @@ Okay. The point I was trying to make is that given our system of probable realit
 In other words, they're actually precipitating it.
 
 [02:32:54] Caller 5:  
-Well, they're using the natural laws of the way your beliefs work. They're actually using their beliefs to create their own personal experience, their own personal reality, so to speak.
+Well, they're using the natural laws of the way your beliefs work. They're actually using their beliefs to create their own personal experience,
+
+[02:33:02] Art Bell:  
+Uh-huh.
+
+[02:33:02] Caller 5:  
+Their own personal reality, so to speak.
 
 [02:33:04] Art Bell:  
-Professor, and
+Professor?
+
+[02:33:04] Caller 5:  
+And-
 
 [02:33:05] M. R. Franks:  
 Yes, an analogy might be useful here for those who've ridden a bicycle. You're driving down the road and you see a pothole in the road, and you don't want to go into that pothole, so you keep looking at that pothole and you keep looking at that pothole and you keep pedaling. Guess where you're going to go? You're going to go into the pothole because where you focus is where you're going.
@@ -1973,7 +2006,13 @@ Hi, Art. Before I talk to the professor, I'd like to say that there's a differen
 Sure.
 
 [02:34:34] Caller 6:  
-So you know, don't be afraid of that. What I want to ask is, what about infrared film? I've heard that people have taken pictures of empty parking lots and with infrared film, and when they develop it, they see pictures of cars that were parked there years before. Could that help anything like time travel? And what about regular film? Could that, you know, the lighting be?
+So you know, don't be afraid of that. What I want to ask is, what about infrared film? I've heard that people have taken pictures of empty parking lots and with infrared film, and when they develop it, they see pictures of cars that were parked there years before.
+
+[02:34:51] Art Bell:  
+Ah.
+
+[02:34:51] Caller 6:  
+Could that help anything like time travel? And what about regular film? Could that, you know, the lighting be?
 
 [02:34:57] Art Bell:  
 Okay. Well, one question. Your first one was really good, Professor. There are anomalies like the one she just talked about, where…
@@ -2147,7 +2186,7 @@ Hey, something occurs to me. We've been talking around the fact as far as other 
 You wouldn't know if a human being conforms to the Skinnerian model of matter in motion, the Julian Jaynes model of matter in motion, that doesn't acknowledge the consciousness of human beings, or whether that particular human being is inhabited by a conscious mind. But I don't believe that there's just one consciousness. That's solipsism, the solipsism of old. I'm the only one in existence. Well, no, not really. There are others who exist too.
 
 [02:47:48] Caller 10:  
-Well, no, the one consciousness actually exists in everyone at once. From each viewpoint, all these navigation traversals happened at once. But there's really only one.
+Well, no, the one consciousness actually exists in everyone at once. From each viewpoint, all these navigation traversals happened at once. But there's really only one. Because, like, it's-
 
 [02:48:00] M. R. Franks:  
 Well, I have a problem with that because I feel like I'm an individual.
@@ -2156,10 +2195,10 @@ Well, I have a problem with that because I feel like I'm an individual.
 The Borg, sir?
 
 [02:48:06] Caller 10:  
-No, not really. It's sort of though.
+No, not really. It's-
 
-[02:48:10] Art Bell:  
-Sort of that concept.
+[02:48:07] Art Bell:  
+Sort of, though. Sort of that concept.
 
 [02:48:11] M. R. Franks:  
 It's an interesting and fascinating concept, but it somehow doesn't ring true to me. I believe I am a unique individual, and that my consciousness is. Well, we realize there's Carl Jung's collective unconscious, but I believe the collective unconscious can be explained as can all occult phenomena, with the particular gloss I've placed on my book breaks new ground, and the particular gloss I've placed on conventional parallel universes makes everything paranormal, everything miraculous, faith healing, witchcraft-you name it-it all telepathy-it all comes clear with this fairly simple theory, expressed in a fairly short and simple book. And by the way, for those who are interested in looking into the book, don't believe any .com that says they don't have it. They'll have it within a day or two, and just go right ahead on it if you're interested. But you can sure see a sample chapter.

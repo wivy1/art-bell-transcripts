@@ -2153,7 +2153,7 @@ I myself am one of those Republican Protestants of the Mother Nature variation,
 Republican Protestant of the Mother Nature variation. That's a new one.
 
 [02:44:22] Caller 25 (Mike):  
-I think the First Lady has a crush on you, aren't?
+I think the First Lady has a crush on you, Art.
 
 [02:44:28] Art Bell:  
 Goodbye, sir. Thank you for the call. Her remarks are somewhat startling, aren't they? And the president's response, I thought, was very interesting. And he said, in essence, if I disagreed with her, I sure as hell wouldn't say so in public. Now, I didn't hear the president say that. Maybe some of you did. So I would ask you: Was there a big, broad smile on his face when he said that, and a laugh, or did you detect an underlying fear, as though were he to publicly disagree with her, there would be real hell to pay in the private part of the White House that night. West of the Rockies, you're on the air. Hi.

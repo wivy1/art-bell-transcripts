@@ -2378,7 +2378,13 @@ Yes.
 Awareness, and this is what I describe in my book. That awareness is a fundamental attribute of nature, of the matter in nature. That if you start to examine awareness closely, as we in science used to think, that it is a product of our evolved energetic molecules, it turns out you just can't get there from here. That awareness has to be indigenous to nature itself. Now our mentality, our ability to think, to reason, to reflect, to be self-aware-yeah, that's probably due to our evolutionary path. But awareness itself probably is not-at least that's the thesis I put forth.
 
 [02:55:55] Art Bell:  
-Fascinating. So you think we, in all probability, will not actually get to awareness, and if we do, then we're getting toward the core of it all. And I have to wonder if we should even be there.
+Fascinating. So you think we, in all probability, will not actually get to awareness, and if we do, then we're getting toward the core of it all. And
+
+[02:56:05] Edgar Mitchell:  
+I say-
+
+[02:56:05] Art Bell:  
+I have to wonder if we should even be there.
 
 [02:56:07] Edgar Mitchell:  
 Well, I don't know whether we shouldn't be there. I think we have to understand it. But I believe that understanding awareness and volition-awareness and volition go together in my model. They are right at the core of the question. When we understand awareness and volition, we're probably right at central, crucial issue.
@@ -2766,7 +2772,7 @@ Does
 I've got a piece of it right here on my desk. It's very charred core from the heat shield that burns that phenolic block very.
 
 [03:30:32] Art Bell:  
-So without that heat shield, it's crispy critters.
+Right. So without that heat shield, it's crispy critters.
 
 [03:30:35] Edgar Mitchell:  
 Well, what is designed to melt away and carry the heat away? That's the way it's designed, is to ablate or melt, and big globs of it burn off and go streaking by the window on the way back.
