@@ -2050,7 +2050,7 @@ Yes.
 [02:24:25] Caller 12:  
 Is it the fact that they're in tune to like different frequencies or different like EMFs possibly or something like that?
 
-[02:24:31] Lisa Randall:  
+[02:24:31] Art Bell:  
 All right.
 
 [02:24:33] Lisa Randall:  
@@ -2060,7 +2060,13 @@ We don't see branes that way. I mean, branes really are objects, and like I said
 He's already gone.
 
 [02:24:49] Lisa Randall:  
-Okay. Sorry about that. Do you remember?
+Okay. Sorry about that.
+
+[02:24:50] Art Bell:  
+That's-
+
+[02:24:50] Lisa Randall:  
+Do you remember?
 
 [02:24:52] Art Bell:  
 No.

@@ -1281,16 +1281,28 @@ It's like well, I'll give you an example. The guy who wrote Genesis, he when he 
 Well, how do we know what a day meant to God?
 
 [01:56:52] Caller 20 (Charlie Liberal):  
-Well, you can rationalize that all you want. I remember I remember arguing with one guy. He was talking about how this guy I guess fit fit all the animals of the earth on an ark, even though I explained to him that it'd be physically impossible. First of all, to collect all the animals and put them on the ark. And if you go to the San Diego Zoo, for example, you look at all those animals. They don't even represent a small percentage of the animals on the planet. And he was just - he simply said, "Well, God shrunk them down to to size." I said, "Well, you'd have to go all the all over the earth to collect all these animals." He said, "No, God made them all come to one location. Little bitty elephants, little bitty
+Well, you can rationalize that all you want. I remember I remember arguing with one guy. He was talking about how this guy I guess fit fit all the animals of the earth on an ark, even though I explained to him that it'd be physically impossible. First of all, to collect all the animals and put them on the ark. And if you go to the San Diego Zoo, for example, you look at all those animals. They don't even represent a small percentage of the animals on the planet. And he was just - he simply said, "Well, God shrunk them down to to size." I said, "Well, you'd have to go all the all over the earth to collect all these animals." He said, "No, God made them all come to one location."
+
+[01:57:25] Art Bell:  
+Little bitty elephants,
+
+[01:57:25] Caller 20 (Charlie Liberal):  
+So, I mean, you could use that argument for-
 
 [01:57:26] Art Bell:  
-Giraffes, and little bitty dinosaurs.
+Little bitty giraffes, and little bitty dinosaurs.
 
 [01:57:29] Caller 20 (Charlie Liberal):  
 You could use that argument for anything. But the thing is, rather than do that, why not just separate the two? Why combine the two? That's what religious people do. That's wrong. It's like these people calling in saying, "Oh, well."
 
 [01:57:42] Art Bell:  
-Because the two are not always mutually exclusive, Charles. They're simply not. A lot of science supports what religion has said, and vice versa.
+Because the two are not always mutually exclusive, Charles.
+
+[01:57:45] Caller 20 (Charlie Liberal):  
+But when you force-
+
+[01:57:45] Art Bell:  
+They're simply not. A lot of science supports what religion has said, and vice versa.
 
 [01:57:51] Caller 20 (Charlie Liberal):  
 The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a planet that's almost 5 billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.

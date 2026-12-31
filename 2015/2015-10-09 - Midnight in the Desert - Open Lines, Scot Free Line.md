@@ -23,10 +23,7 @@ Now, once you become familiar with Skype, you'll see a little plus sign up there
 So, with that in mind, and a two-drink maximum in mind for calling, here we go. Don't forget about the Scot-Free line. If you got away with something scot-free, whatever it was, we want to hear about it. Area code 575-208-7787, and here we go. Here we go.
 
 [00:20:17] Art Bell:  
-Hi there on Skype, you're on the air. Hello on Skype, you're on the air. Corey, your name is Corey, and if you don't speak in three seconds, I'm moving on. One, two, Corey, three. Sorry, Corey, you lose. We're going to move on to Mike. I you know I hate that. I mean, you pick somebody, you keep them on hold, you wait, and then you try to go to them. And I think I could hear his voice mumbling in the background, and I couldn't go to him. So Mike instead is the one who gets on.
-
-[00:20:51] Art Bell:  
-Mike, hi.
+Hi there on Skype, you're on the air. Hello on Skype, you're on the air. Corey, your name is Corey, and if you don't speak in three seconds, I'm moving on. One, two, Corey, three. Sorry, Corey, you lose. We're going to move on to Mike. I you know I hate that. I mean, you pick somebody, you keep them on hold, you wait, and then you try to go to them. And I think I could hear his voice mumbling in the background, and I couldn't go to him. So Mike instead is the one who gets on. Mike, hi.
 
 [00:20:53] Caller 1 (Mike):  
 How you doing, Art?
@@ -755,13 +752,31 @@ Oh yeah, this has been. This was 2 years ago. But the fact I was so, I had no id
 Well, you know what I think, sir. I think you've been assimilated. I mean, do you find, for example, when you get near a fragrant flower, that you reach down with your nose and you smell it and sort of say, "Boy, that looks good."
 
 [00:51:38] Caller 9:  
-Art, I'm trying. This one, I can tell you this: that the bees, I have. Now, now, hold on second. I have several bees. Okay, what happened was several encounters were made, but they finally lashed out at me, stung me, drove me to the van. I'm driving down the street. They hit me two times in the back of the neck. I'm trying to roll up the window. This was like a scouting party, like a beach landing special ops team.
+Art, I'm trying. This one, I can tell you this: that the bees, I have. Now, now, hold on a second. I have several bees.
+
+[00:51:45] Art Bell:  
+I'm holding.
+
+[00:51:48] Caller 9:  
+Okay, what happened was several encounters were made, but they finally lashed out at me, stung me, drove me to the van. I'm driving down the street. They hit me two times in the back of the neck. I'm trying to roll up the window. This was like a scouting party, like a beach landing special ops team.
 
 [00:52:03] Art Bell:  
-Yeah, was the whole hive.
+Yes.
 
-[00:52:04] Caller 9:  
-Yeah. But everywhere I go, Art, my car. When I drove back up, a hive of bees tried to get into my hood. And then it's as if they tag you in some way chemically. But the overwhelming thing I want to move your audience is this: to have a bee hover in front of you.
+[00:52:03] Caller 9:  
+Wasn't the whole hive.
+
+[00:52:04] Art Bell:  
+Yeah.
+
+[00:52:05] Caller 9:  
+But everywhere I go, Art, my car. When I drove back up, a hive of bees tried to get into my hood. And then it's as if they tag you in some way chemically.
+
+[00:52:14] Art Bell:  
+Hmm.
+
+[00:52:15] Caller 9:  
+But the overwhelming thing I want to move your audience is this: to have a bee hover in front of you.
 
 [00:52:19] Art Bell:  
 Yeah.

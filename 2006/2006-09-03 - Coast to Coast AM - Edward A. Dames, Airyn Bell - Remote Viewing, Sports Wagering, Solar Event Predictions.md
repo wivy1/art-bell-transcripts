@@ -401,7 +401,7 @@ All right. Can I say just one thing before you do that? And that is, I think you
 Well, George asked me to come back on because we my company had done some work on that case. In fact, we turned over our data to the DA's office and the FBI, stating, well, when Karr was arrested, We looked back at our data. I looked at the file and I said, "This is not the guy because the way we were describing this individual who broke into the house, he was much more athletic and muscular than Karr. As albeit has been ten years, but this person was very, very strong, very athletic and strong. And Karr does not fit that profile."
 
 [00:51:20] Art Bell:  
-Good enough. That's a hit. Okay, proceed. I'm sorry.
+Good enough. That's a hit. Okay, Ed, proceed. I'm sorry.
 
 [00:51:24] Edward A. Dames:  
 Okay, now this is a pretty neat thing. It's neat. It's taken a lot of time to do this. I have been working with my partner Brent Miller on numeric techniques. We were attempting to do some code breaking and using the techniques to predict lottery numbers too. Which, as people who go to my teaching website can see the winning lottery ticket, so we think that's pretty neat. Only the daily three tickets we're able to do that. We can teach those techniques, but something happened during the research and development on what we call remote viewing geofix. How to determine exactly where a person, let's say, is on the globe. We could not do that originally. We could we couldn't do it. You could give us the name of a person. We could describe the person's location and their conditions and positions and all of that, but we could not tell you as a group where that person was without at least two weeks' worth of work. And the geofix techniques fix that. We'll talk more about it. But there were spinoffs of this technique. One of the spinoffs that Brent Miller, my partner, was working on was predicting. Was he lives in Las Vegas, and he was saying, "Well, we can use this to predict the outcome of games, football and baseball games, to and wager on them." So he started going off and doing this, and he was so successful he was winning thousands of dollars in parlaying. A parlay is when you take all these long shots and say, "This long shot's going to win. This long shot's going to win. This one's going to win," and you put them together.
@@ -422,7 +422,13 @@ That's true. He was winning a lot of money. So what he did as kind of a reward f
 Oh my God!
 
 [00:55:09] Edward A. Dames:  
-On the same wagering, doing the same thing that Brent taught them to do. So he said, "Would you like to come to Vegas and the whole team do this?" I said, "Yes." So we met in Vegas as a whole team. We sat down and we compared results over a period of a couple days. Made a lot of money. Alex went home with another $60,000, and we said, "okay, this is a success." We're all very happy, except I was unhappy about one thing, and that is about every third wager, 10 or 20% of our teams that we had our combined knowledge said would win lost. Now that's not supposed to happen. For those of you who are familiar with remote viewing, structured remote viewing, you'll know that when more than two or more trained remote viewers have the same corroborating data against the same target in this case, it ought to turn out that way. Then it should be 100% correct. And this time it didn't. So I had to do some research, which I did, and here's what was happening, and I'll tell you what prompted me to do this research in a moment. What was happening with this? Apparently, all events in what we call the future, all events in time, are locked, and that's an uncomfortable idea for me. But in terms of remote viewing, where we know that mind is outside of time and can look down on this broad panoply of events through time space, everything is occurring at once, every single thing, which had made me uncomfortable for many years. But apparently, that is so. The problem is this: it's not that. Let's use baseball as an example, because that's what we were wagering. Baseball games, winning teams. It isn't that those teams that had conflicting data would it isn't that our data was wrong, it isn't that it was a fuzzy set and the outcome was undetermined in some deterministic way in the future. The problem was that the game was determined, but sometimes they were behind some type of an obstacle. Let's use that for lack of a better word that even the best remote viewers could not see around. So there are sort of like dead zones out there that we dead spaces that we can't perceive. It isn't that the game is not known in terms of mind, but something is blocking us from doing that. Whether it's a hardware limitation, in this case, wetware.
+On the same wagering, doing the same thing that Brent taught them to do. So he said, "Would you like to come to Vegas and the whole team do this?" I said, "Yes." So we met in Vegas as a whole team. We sat down and we compared results over a period of a couple days. Made a lot of money. Alex went home with another $60,000, and we said, "okay, this is a success." We're all very happy, except I was unhappy about one thing, and that is about every third wager, 10 or 20% of our teams that we had our combined knowledge said would win lost. Now that's not supposed to happen. For those of you who are familiar with remote viewing, structured remote viewing, you'll know that when more than two or more trained remote viewers have the same corroborating data against the same target in this case,
+
+[00:56:03] Art Bell:  
+It ought to turn out that way. Mm-hmm.
+
+[00:56:05] Edward A. Dames:  
+Then it should be 100% correct. And this time it didn't. So I had to do some research, which I did, and here's what was happening, and I'll tell you what prompted me to do this research in a moment. What was happening with this? Apparently, all events in what we call the future, all events in time, are locked, and that's an uncomfortable idea for me. But in terms of remote viewing, where we know that mind is outside of time and can look down on this broad panoply of events through time space, everything is occurring at once, every single thing, which had made me uncomfortable for many years. But apparently, that is so. The problem is this: it's not that. Let's use baseball as an example, because that's what we were wagering. Baseball games, winning teams. It isn't that those teams that had conflicting data would it isn't that our data was wrong, it isn't that it was a fuzzy set and the outcome was undetermined in some deterministic way in the future. The problem was that the game was determined, but sometimes they were behind some type of an obstacle. Let's use that for lack of a better word that even the best remote viewers could not see around. So there are sort of like dead zones out there that we dead spaces that we can't perceive. It isn't that the game is not known in terms of mind, but something is blocking us from doing that. Whether it's a hardware limitation, in this case, wetware.
 
 [00:57:39] Art Bell:  
 If something was blocking you, then how were you able to make the call at all? In other words, you saw it as Team X winning, and it didn't turn out that way. How were you able to see Team X winning if there was a block there?
@@ -545,13 +551,25 @@ The problem there is paradox notwithstanding, or possible paradox notwithstandin
 All right, you are now able, apparently, to pinpoint people's locations. Now, you know me over the years, Ed. We've done a gazillion interviews together, and so forth and so on. So here I am on the other side of the world. You know that I'm in Manila in the Philippines, but you don't know precisely where I am. Can you take on the job of attempting to figure out exactly where I am in Manila?
 
 [01:12:18] Edward A. Dames:  
-Oh, absolutely. Well, but what we do is we wouldn't go for a moving target. We it takes too long to establish that. So we would go for your residence or you. Let's say we didn't know you and somebody gave us your name. We would go for your workplace and then your residence. And in this case, they're probably the same. So we would target your residence, your primary residence, because
+Oh, absolutely. Well, but what we do is we wouldn't go for a moving target. We it takes too long to establish that. So we would go for your residence or you. Let's say we didn't know you and somebody gave us your name. We would go for your workplace and then your residence. And in this case, they're probably the same. So we would target your residence, your primary residence, because you-
 
 [01:12:41] Art Bell:  
-All right. Well, have at it. I guess I'm saying go ahead and do that. See if you can do it. I believe pretty firmly. I've not announced exactly where I am here in Manila, so
+All right. Well, have at it. I guess I'm saying go ahead and do that. See if you can do it.
+
+[01:12:46] Edward A. Dames:  
+Oh.
+
+[01:12:46] Art Bell:  
+I believe pretty firmly I've not announced exactly where I am
+
+[01:12:49] Edward A. Dames:  
+Really?
+
+[01:12:50] Art Bell:  
+here in Manila, so-
 
 [01:12:51] Edward A. Dames:  
-Okay, that's fun. Just a second, let me make a note so I don't forget. You know, I'm blonde and I'm getting old, so this all time sucks. Resident. Yeah, that would be fun. That would be really fun. See, my team needs a break from all this money making stuff too. So that's a fun project.
+Really? That's- okay, that's fun, Art. Just a second, let me make a note so I don't forget. You know, I'm blonde and I'm getting old, so this Alzheimer's sucks. Residence. Yeah, that would be fun. That would be really fun. See, my team needs a break from all this money making stuff too. So that's a fun project.
 
 [01:13:10] Art Bell:  
 All this nasty money making stuff.
@@ -1193,16 +1211,22 @@ Hi, this is Ratman from Hoagie Land.
 Ratman,
 
 [02:15:05] Caller 13 (Ratman):  
-And I'd like to ask two short questions of Major Dames. The first one would be: Has he encountered any religious prejudices or prescriptions against the teaching of his skills?
+And I'd like to ask two short questions of Major Dames.
+
+[02:15:09] Art Bell:  
+Mm-hmm.
+
+[02:15:10] Caller 13 (Ratman):  
+The first one would be: Has he encountered any religious prejudices or prescriptions against the teaching of his skills?
 
 [02:15:20] Art Bell:  
-Go ahead. Answer that now.
+Oh, I'm sure he has.
 
-[02:15:21] Caller 13 (Ratman):  
-Off the air.
+[02:15:20] Edward A. Dames:  
+Do you want me to answer that now? Or offline?
 
 [02:15:22] Art Bell:  
-No, go ahead.
+Yeah, sure. No, go ahead.
 
 [02:15:25] Edward A. Dames:  
 Yes, in the military unit, it started in the military unit at Catholics, Catholic officers that I recruited for the program, young Catholic officers. They had some because of their catechisms. They had some problems with what they were doing, and on the hand, Mormons did not. So that's all that I could say about that that I know.

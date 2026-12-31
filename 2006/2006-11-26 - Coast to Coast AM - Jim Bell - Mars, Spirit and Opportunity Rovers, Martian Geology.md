@@ -110,10 +110,22 @@ Now it's interesting because I'm not really afraid of death. I realize that the 
 Let's go to west of the Rockies and say hello, Sheila from Arizona.
 
 [00:28:28] Caller 3 (Sheila):  
-Hi, Art. Hi. I when you were talking about entanglement earlier, and you mentioned that one proton would affect another proton at a distance.
+Hi, Art.
+
+[00:28:29] Art Bell:  
+Hi.
+
+[00:28:30] Caller 3 (Sheila):  
+I- when you were talking about entanglement earlier, and-
+
+[00:28:33] Art Bell:  
+Mm-hmm.
+
+[00:28:33] Caller 3 (Sheila):  
+And you mentioned that one proton would affect another proton at a distance.
 
 [00:28:39] Art Bell:  
-In fact, if one proton goes up, the other at any distance, even light years away, goes down to compensate. Yes,
+Mm-hmm. In fact, if one proton goes up, the other at any distance, even light years away, goes down to compensate. Yes,
 
 [00:28:47] Caller 3 (Sheila):  
 But is that just any proton or all protons? Or I don't understand how it—does it choose one proton to affect, or
@@ -1140,7 +1152,13 @@ Okay, I would appreciate some clarification on that. I just wanted to bring that
 It does appear to be a skull. There's no question about that. But again, the human mind really does try and make sense out of nonsense. I mean, you can just sit on Earth on a cloudy day and look at all the faces and shapes you can find in the clouds, or imagine. Our minds just try and make sense of these things. Let's go to New Orleans. First-time caller line. I think it's Shane.
 
 [02:15:31] Caller 9 (Shane):  
-Hi, Mr. Bell, Professor Bell. How are you gentlemen doing tonight?
+How you- Mr. Bell, Professor Bell.
+
+[02:15:33] Art Bell:  
+Yes.
+
+[02:15:34] Caller 9 (Shane):  
+How you gentlemen doing tonight?
 
 [02:15:35] Jim Bell:  
 Hello.
@@ -1180,7 +1198,16 @@ And that's where the skepticism comes from, from doing exactly that experiment. 
 I do not support it. All right, Tiberius in Georgia, you're on the air with Professor Bell. Hi.
 
 [02:18:22] Caller 10 (Tiberius):  
-Hello. Good morning, Professor Bell and Art Bell. Good morning. Yes, Professor, I had a question and a comment. I wanted to know. The first question is on Mars. Did they ever discover? Did y'all ever find a pyramid on there on Mars?
+Hello. Good morning, Professor Bell and Art Bell.
+
+[02:18:25] Art Bell:  
+Hi.
+
+[02:18:25] Jim Bell:  
+Good morning.
+
+[02:18:26] Caller 10 (Tiberius):  
+Yes, Professor, I had a question and a comment. I wanted to know. The first question is on Mars. Did they ever discover? Did y'all ever find a pyramid on there on Mars?
 
 [02:18:43] Jim Bell:  
 We haven't seen anything that looks in any way, you know, artificial, or you know, anything like a pyramid like that? With the rovers, we did find pieces of the rover that fell when the rover was landing. The heat shield, other metal parts that crashed in that area. We drove the rover over to that stuff, but we knew where that came from. That's all stuff that we made and sent. But with the rovers, we haven't seen any evidence for any kind of pyramids or things like that. Some people have speculated that there's some of those kind of things from some pictures from orbit. But as we've been talking about for the past couple of hours, that's sort of in the eye of the beholder.

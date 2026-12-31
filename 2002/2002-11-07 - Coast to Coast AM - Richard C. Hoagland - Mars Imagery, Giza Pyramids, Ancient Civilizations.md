@@ -835,10 +835,16 @@ Right.
 And they came out. A guy named Wilson at the University of California in Berkeley came out in the 1980s with an estimate that all of humankind, all of our lineage, went back to a tiny group of individuals, probably somewhere in Africa, on the order of 250,000 years ago. So you kind of put these dates all together, and what it says to me is that something extraordinary happened in our own history, and that something may be connected to the simultaneity of the something extraordinary that we're seeing in these pictures from Mars.
 
 [00:54:35] Art Bell:  
-Let's say we're looking at cities. Let's say those cities were there 300,000 years ago. All right, fine. If-
+Let's say we're looking at cities. Let's say those cities were there 300,000 years ago.
+
+[00:54:39] Richard C. Hoagland:  
+Yeah. And if-
+
+[00:54:39] Art Bell:  
+All right, fine.
 
 [00:54:40] Richard C. Hoagland:  
-Something terrible happened,
+If something terrible happened,
 
 [00:54:41] Art Bell:  
 Something terrible obviously happened, or they wouldn't be buried, right? Or they wouldn't be buried. So something terrible did happen.
@@ -847,10 +853,10 @@ Something terrible obviously happened, or they wouldn't be buried, right? Or the
 Yep.
 
 [00:54:49] Art Bell:  
-In fact, last night, Richard, I had a theoretical physicist slash astronomer on. Doctor-
+In fact, last night, Richard, I had a theoretical physicist slash astronomer on.
 
 [00:54:55] Richard C. Hoagland:  
-Krauss.
+Doctor Krauss.
 
 [00:54:55] Art Bell:  
 It's entirely possible, you know, that civilizations don't last very long, anyway, any of them. That eventually they all get hit by something, and what you see here on these photographs, if it's real, if these really are cities, then that's what happens. Whatever it is, is buried.
@@ -1291,10 +1297,22 @@ One part of it.
 It was looking at the outyears and the impact of the space program on all facets of our society.
 
 [01:13:18] Art Bell:  
-And one of them would be, one of them -
+And one of them would be-
+
+[01:13:19] Richard C. Hoagland:  
+Economic, social-
+
+[01:13:20] Art Bell:  
+And one of them would be if-
 
 [01:13:21] Richard C. Hoagland:  
-Was extraterrestrial contact with that, with either real beings, with real ruins, or with radio signals.
+One of them was extraterrestrial contact
+
+[01:13:23] Art Bell:  
+Yes.
+
+[01:13:23] Richard C. Hoagland:  
+With that, with either real beings, with real ruins, or with radio signals.
 
 [01:13:29] Art Bell:  
 And Brookings concluded. Can you summarize what they concluded?
@@ -1339,7 +1357,13 @@ Sci Fi Channel is beginning to do a lot of interesting things.
 They're finally getting their chop.
 
 [01:15:32] Art Bell:  
-They're actually going to go and do an archaeological dig at Roswell. At Roswell, yeah,
+They're actually going to go and do an archaeological dig at the-
+
+[01:15:35] Richard C. Hoagland:  
+At Roswell.
+
+[01:15:36] Art Bell:  
+At Roswell, yeah.
 
 [01:15:37] Richard C. Hoagland:  
 Isn't that astonishing?
@@ -1942,10 +1966,16 @@ Oh yeah.
 I've been there.
 
 [01:44:02] Richard C. Hoagland:  
-But we don't know what they were working on. Remember, there's huge hundreds and hundreds and hundreds of mastabas, those kind of coffin-shaped burial chambers all around the pyramid. But they were
+But we don't know what they were working on. Remember, there's huge hundreds and hundreds and hundreds of mastabas, those kind of coffin-shaped burial chambers all around the pyramid.
 
 [01:44:12] Art Bell:  
-They were obviously working on something at Giza. I mean, you can right. Archaeological digs are now digging up gigantic feeding facilities and kitchens, and you know the kind of logistics that would have been required for an enormous working force. Richard, that's pretty strong evidence. Now, who's to say?
+But they were obviously working on something at Giza. I mean, you can-
+
+[01:44:15] Richard C. Hoagland:  
+Yeah. Well, that's right around-
+
+[01:44:15] Art Bell:  
+They're dig- archaeological digs are now digging up gigantic feeding facilities and kitchens, and you know the kind of logistics that would have been required for an enormous working force. Richard, that's pretty strong evidence. Now, who's to say?
 
 [01:44:31] Richard C. Hoagland:  
 Well, it's strong evidence they were building something, but we don't know what. Now they may have been building the Chephren Pyramid and or the Mycerinus Pyramid, which are the two pyramids flanking the Great Pyramid.
@@ -2086,13 +2116,19 @@ Okay, what it would do if it literally was altered by its presence in the hyperd
 Yes,
 
 [01:52:04] Richard C. Hoagland:  
-Known as the pyramid, it becomes a kind of a little mini gate of its own. And one of the things that we know about the hyperdimensional physics is that it changes radioactive decay constants. That radioactive materials are not immutable; they do not have an immutable half-life. The half life can change depending on the physics, depending upon the hyperdimensional environment in which they are, since the pyramid was this massive machine that was literally, you know, connecting itself to hyperspace when it was energized, all the stuff in it, all the limestone, particularly limestone that was part of the piece that Larry brought back, which was from those bags that were brought down from above.
+Known as the pyramid, it becomes a kind of a little mini gate of its own. And one of the things that we know about the hyperdimensional physics is that it changes radioactive decay constants. That radioactive materials are not immutable; they do not have an immutable half-life. The half life can change depending on the physics, depending upon the hyperdimensional environment in which they are, since the pyramid was this massive machine that was literally, you know, connecting itself to hyperspace when it was energized, all the stuff in it, all the limestone, particularly limestone that was part of the piece that Larry brought back, which was from those bags that were brought down from above the King's Chamber.
 
 [01:52:52] Art Bell:  
 Would have been affected. Yes, would have been affected.
 
 [01:52:54] Richard C. Hoagland:  
-Would have been radically affected. And when you bring them close to a radioactive source, what it would do would be to increase the natural radioactive rate, which means the radium. I forget what the half life of radium is, but it's a certain number of atoms per minute. All right, that produce the little glow of the phosphorescent paint.
+Would have been radically affected.
+
+[01:52:55] Art Bell:  
+Mm-hmm.
+
+[01:52:56] Richard C. Hoagland:  
+And when you bring them close to a radioactive source, what it would do would be to increase the natural radioactive rate, which means the radium. I forget what the half life of radium is, but it's a certain number of atoms per minute. All right, that produce the little glow of the phosphorescent paint.
 
 [01:53:16] Art Bell:  
 Yes.
@@ -3463,7 +3499,7 @@ Of course, yes.
 Well, I do agree that twins and clones do have souls. That's that I do agree with. But this is what I'm putting forward to Richard. I read his book and Zecharia Sitchin's The 12th Planet back to back. I'm thinking that your artificial city came from them. Try that one.
 
 [02:41:52] Richard C. Hoagland:  
-You're probably in some variation. You're probably right.
+You're probably in some variation, you're probably right. In other words-
 
 [02:41:56] Caller 15 (Leslie):  
 I agree because-
@@ -3565,13 +3601,25 @@ I have a question. I'm not very technical. I understand that these probes are ta
 That's right, microwaves.
 
 [02:44:23] Caller 16:  
-Microwaves. Why can't you guys come up with something to intercept these so that you get direct pictures before NASA has time to change them up?
+Microwaves. Why can't you guys come up with something to intercept these so that you get direct pictures before NASA
+
+[02:44:30] Art Bell:  
+Boy.
+
+[02:44:30] Caller 16:  
+Has time to change them up?
 
 [02:44:31] Art Bell:  
-Boy, if we ever thought of that in the past,
+Boy-
+
+[02:44:31] Richard C. Hoagland:  
+Well, we-
+
+[02:44:32] Art Bell:  
+Have we ever thought of that in the past. Believe me.
 
 [02:44:34] Richard C. Hoagland:  
-Believe me, we have tried. And actually, we found an old radio telescope down in Georgia that we looked at. It was one of the 1960s dishes in fairly good condition. It could have been, you know, repaired and made to work and all that. And we started looking into the coding problem because what NASA does is they code these signals in a binary language that basically is unbreakable, and the only people that have the key to break the code is NASA. So even if you intercept the signal without the code, you're nowhere.
+We have tried. And actually, we found an old radio telescope down in Georgia that we looked at. It was one of the 1960s dishes in fairly good condition. It could have been, you know, repaired and made to work and all that. And we started looking into the coding problem because what NASA does is they code these signals in a binary language that basically is unbreakable, and the only people that have the key to break the code is NASA. So even if you intercept the signal without the code, you're nowhere.
 
 [02:45:07] Art Bell:  
 Well, why do they have it encoded, Richard?

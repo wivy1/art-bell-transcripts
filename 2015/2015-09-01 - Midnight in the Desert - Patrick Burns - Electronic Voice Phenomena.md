@@ -1455,16 +1455,22 @@ Hmm.
 Do you still have that turned up? Turned.
 
 [01:34:46] Patrick Burns:  
-Didn't change my settings here, so I don't know what's going on.
+Didn't change my settings here, so I don't know-
+
+[01:34:48] Art Bell:  
+Okay.
+
+[01:34:48] Patrick Burns:  
+What's going on.
 
 [01:34:49] Art Bell:  
-All right.
+All right. Anyway-
 
 [01:34:50] Patrick Burns:  
-I'm pulling this pot down a little bit.
+Let me try pulling this pot down a little bit.
 
 [01:34:52] Art Bell:  
-Anyway, let us proceed with the next one.
+Yeah. Anyway, let us proceed with the next one.
 
 [01:34:55] Patrick Burns:  
 Okay. All right. Let me see on our list here. This is a very interesting recording. This was made outside Savannah's Mercer Williams House, and the Mercer House. If any of your listeners are fans of the book and or movie Midnight in the Garden of Good and Evil, Mercer House is where that story was set. The house was owned by a an antiques dealer and house restorationist named Jim Williams, who killed his gay lover in a quarrel back in 1981. But this house is what is one of these serial magnets for tragedy that I refer to. This is a location where over generations a series of tragic deaths have occurred within the house. And while the house sat abandoned for many years, some local youth broke in in the late 1960s. They made their way up to the roof of the house where they were trying to allegedly capture a pigeon. Was their official cause of death reason of being up there? One of the boys, one of the three boys who was up there, fell to his death from the roof of the house, and people have you know suggested that he may have levitated off the roof of the house. There are all sorts of rumors here in town about what really happened to Tommy Downs that day. But you'll hear me talk out loud, and I say out loud to Tommy. I say, Tommy, and you will hear the PX device playing underneath. It says high, and then it says fall, which is interesting because Tommy fell from a height of 40 feet, 40-plus feet. And then I go on, Tommy, do you have a message for us? And you'll hear a very, very breathy, whispery voice at the end of the recording say, "Don't drink."

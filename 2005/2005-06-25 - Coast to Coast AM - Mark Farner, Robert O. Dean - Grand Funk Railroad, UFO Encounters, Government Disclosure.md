@@ -788,7 +788,13 @@ All right, but that referred to traditional national security. If there is such 
 Well, in '47 they created the treaty, but in 1950 they included the extraterrestrial reality because it became apparent, I think, to the British government and to the American government, that in terms of national security for all of the signees of the pact, that the extraterrestrial reality was one of the most sensitive and dangerous areas of all. And they still continued that, and we still share with the Brits, and the Brits share with us and the Australians. Good God, Art! One of our biggest National Security Agency facilities is located smack dab in the middle of Australia, at a place called Pine Gap.
 
 [00:48:07] Art Bell:  
-I have no problem believing that there exists this kind of agreement. No problem whatsoever. Sure, it does. It exists. The question, though, again, is whether a big part of that is extraterrestrial presence. How do you know that to be true?
+I have no problem believing that there exists this kind of agreement.
+
+[00:48:11] Robert O. Dean:  
+Yeah.
+
+[00:48:11] Art Bell:  
+No problem whatsoever. Sure, it does. It exists. The question, though, again, is whether a big part of that is extraterrestrial presence. How do you know that to be true?
 
 [00:48:24] Robert O. Dean:  
 Art, over the years, I've cultivated a lot of contacts and a lot of friends. I was in the military for 27 years, then I worked in FEMA for another 14 years, and I maintained a high security classification through all of those years of government service. And I had access to and coordination and communication with people from all services, all over the country, and all over the world. Art, I've had people come up to me in England when I was speaking at conferences over there.
@@ -805,8 +811,11 @@ COSMIC Top Secret.
 [00:49:22] Robert O. Dean:  
 COSMIC Top Secret.
 
-[00:49:23] Robert O. Dean:  
-Now, it was and still is the highest level of security classification that NATO has.
+[00:49:23] Art Bell:  
+Now-
+
+[00:49:24] Robert O. Dean:  
+It was and still is the highest level of security classification that NATO has.
 
 [00:49:29] Art Bell:  
 All right, that in mind, that gave you access to documents that touched on this kind of thing.
@@ -970,6 +979,9 @@ You were amused?
 [00:57:36] Robert O. Dean:  
 Yeah.
 
+[00:57:37] Art Bell:  
+Um-
+
 [00:57:38] Robert O. Dean:  
 Because John was right on.
 
@@ -977,7 +989,13 @@ Because John was right on.
 Yeah.
 
 [00:57:41] Robert O. Dean:  
-And you reached a conclusion, if I remember, that if everything he had to say was true, then no, you wouldn't let it out either.
+And you reached a conclusion, if I remember, that if everything he had to say was true-
+
+[00:57:46] Art Bell:  
+Then no.
+
+[00:57:46] Robert O. Dean:  
+No, you wouldn't let it out either.
 
 [00:57:48] Art Bell:  
 That's right. That's absolutely correct.
@@ -1970,7 +1988,13 @@ Yeah, I remember that.
 It's like somebody threw a switch.
 
 [01:50:28] Robert O. Dean:  
-Somebody did throw a switch. Somebody said, "Well, let's let that out, and what we'll do is we'll tell the story of flares. The Air Force dropped flares." So they confronted it, and then they covered it up with goo, and everybody believed the Air Force dropping flares. Well, anybody who saw those things, Art, will never accept the flares.
+Somebody did throw a switch.
+
+[01:50:31] Art Bell:  
+You think?
+
+[01:50:31] Robert O. Dean:  
+Somebody said, "Well, let's let that out, and what we'll do is we'll tell the story of flares. The Air Force dropped flares." So they confronted it, and then they covered it up with goo, and everybody believed the Air Force dropping flares. Well, anybody who saw those things, Art, will never accept the flares.
 
 [01:50:53] Art Bell:  
 No.
@@ -2339,7 +2363,7 @@ Oh yes, indeed.
 Really big telescopes.
 
 [02:07:36] Robert O. Dean:  
-They built one here in Arizona. They violated all kinds of laws and built one over there. I was at Mount Graham somewhere.
+They built one here in Arizona. They violated all kinds of laws and built one over there. I- Was it Mount Graham somewhere?
 
 [02:07:42] Art Bell:  
 This is the truth. I don't know about violating laws. I know they went zipping right through what otherwise should have been an impossible pile of paperwork and authorizations to get this telescope where it is. I mean, they just like a hot knife through butter.

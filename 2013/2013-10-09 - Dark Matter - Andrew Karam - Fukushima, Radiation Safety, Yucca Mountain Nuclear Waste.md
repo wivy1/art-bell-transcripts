@@ -1015,7 +1015,13 @@ We stopped doing that during the Carter administration, and the main reason why 
 I'm not quite clear on what you said. What you seem to say was that if other people did it like France and other countries and recycled, that we shouldn't, and the reason would be that it would be less likely that the terrorists would get their hands on.
 
 [01:33:21] Andrew Karam:  
-Yeah, but basically what we were trying to do was to set a good example for the rest of the world, and hoping that if we did everything the way that we considered right, that everybody would say, "Wow, why didn't we think of that?" and that they would just follow us. And what we didn't consider was that the rest of the world might say, "Wow, that's really a pretty stupid idea," and that they would go ahead and do things a different way. So there were just two different ways of looking at it.
+Yeah, but basically what we were trying to do was to set a
+
+[01:33:23] Art Bell:  
+Yeah.
+
+[01:33:23] Andrew Karam:  
+Good example for the rest of the world, and hoping that if we did everything the way that we considered right, that everybody would say, "Wow, why didn't we think of that?" and that they would just follow us. And what we didn't consider was that the rest of the world might say, "Wow, that's really a pretty stupid idea," and that they would go ahead and do things a different way. So there were just two different ways of looking at it.
 
 [01:33:43] Art Bell:  
 Yeah, it's puzzling to me. I just- I guess I don't get the psychology of it yet.
@@ -1159,9 +1165,7 @@ I don't think that would be a really good idea because not only would you be set
 Right.
 
 [01:41:11] Andrew Karam:  
-Yeah. If the what I want.
-
-If it were,
+Yeah. If the- ah, what do I want- if it were-
 
 [01:41:16] Art Bell:  
 Well, I think he was thinking of vaporizing the whole problem.
@@ -1355,10 +1359,16 @@ It does,
 Yeah.
 
 [01:51:10] Art Bell:  
-But transporting it from 50 different places to one place, well, it has its own set of problems.
+But transporting it from 50 different places to one place, well, it has its own set of problems, eh?
 
 [01:51:17] Andrew Karam:  
-Yeah, there's that too. I, as I mentioned before, I grew up in Ohio, and they used to trans or transfer the weapons-grade uranium from the uranium enrichment plant there to wherever it was the next step to make the nuclear weapons, and they did that without any of those shipments getting stolen. You know, we can transport it safely, but obviously nothing is perfect. You know, what we have to do is to try to reduce the risks as much as we can, and then hopefully have enough contingencies built in or well enough trained people to try to cope with the unexpected.
+Yeah, there's that too. I-
+
+[01:51:19] Art Bell:  
+Uh-huh.
+
+[01:51:20] Andrew Karam:  
+As I mentioned before, I grew up in Ohio, and they used to trans or transfer the weapons-grade uranium from the uranium enrichment plant there to wherever it was the next step to make the nuclear weapons, and they did that without any of those shipments getting stolen. You know, we can transport it safely, but obviously nothing is perfect. You know, what we have to do is to try to reduce the risks as much as we can, and then hopefully have enough contingencies built in or well enough trained people to try to cope with the unexpected.
 
 [01:51:54] Art Bell:  
 Okay, Dan in Canada, way up north, you're on the air with Andy. Hi.
@@ -1448,7 +1458,7 @@ Okay, let us go to Wow, Wyoming, Wyoming, and Kenny. Hello.
 Well, hello there. How are you all tonight?
 
 [01:58:11] Art Bell:  
-Very well.
+Very well, thank you.
 
 [01:58:12] Andrew Karam:  
 I'm doing well.
@@ -2033,10 +2043,19 @@ Well, here's a question for you: If you're, say, an artillery guy, and you're fi
 Not from the radiation, and I base this on measurements that I made when I was on. I was in the Naval Reserves for a while, and it was a ship that had depleted uranium munitions, and they just are not that radioactive. But the depleted uranium, uranium is a toxic heavy metal, so you can get uranium poisoning, the same way that you can get lead poisoning, and if you handle it improperly, if it's not properly coated to suppress the uranium, or if you get a lot of dust or stuff like that, then you can actually get skin irritation, or if it gets into your body, it can cause kidney problems.
 
 [02:33:17] Art Bell:  
-I see. All right, hold it right there. We'll take another break. Time does fly when you're having fun. And Dan, you're on the air.
+I see. All right, hold it right there. We'll take another break. Time does fly when you're having fun.
 
-[02:33:25] Caller 20 (Dan):  
-Hi. Hey, Art. I got a question about Fukushima. The TEPCO has admitted that the boron wafers between the fuel cells have been disintegrated. If one of the fuel cells touches the other, they said there could be a chain reaction. Would how? What would that cause? What do you think, Andy?
+[02:33:24] Art Bell:  
+And Dan, you're on the air. Hi.
+
+[02:33:26] Caller 20 (Dan):  
+Hey, Art. Roswells.
+
+[02:33:27] Art Bell:  
+Hey. Thank you.
+
+[02:33:29] Caller 20 (Dan):  
+I got a question about Fukushima. The TEPCO has admitted that the boron wafers between the fuel cells have been disintegrated. If one of the fuel cells touches the other, they said there could be a chain reaction. Would how? What would that cause? What do you think, Andy?
 
 [02:33:50] Art Bell:  
 We were kind of on that earlier, and Andy was suggesting that the geometry might continue to prevent that. But I think there actually have been some-not so much a chain, but you know, release of radiation, sudden release. Andy.

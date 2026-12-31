@@ -801,10 +801,22 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and we're discussing the Billy Meier case with the American representative for Billy Meier, his name is Michael Horn, and so far I must say this is really kind of impressive, particularly if you're hearing the story for the first time. Jumping from the photographic evidence, which is incredible by itself, commented on by people like Michael Malin, to the metallic pieces identified and rendered as something alien, to the sound recordings, and now to the things predicted for our world that apparently came true, the damage to the ozone by atomic testing, the comment by Lawrence Livermore in 1988 that indeed it was happening, that prediction made in '56, and we'll track a lot more of those in a moment.
 
 [01:07:45] Art Bell:  
-Well, all right, Michael, welcome back. Let's stick with this. Oh yeah. Let's stick with this for a moment. And okay, we've got the ozone business.
+Well, all right, Michael, welcome back. Let's stick with this.
+
+[01:07:49] Michael Horn:  
+Oh yeah.
+
+[01:07:49] Art Bell:  
+Let's stick with this for a moment. And okay, we've got the ozone business.
 
 [01:07:53] Michael Horn:  
-Well, that's just the beginning of it. May I just one one little thought over this for all the people that are listening, and I know you reach a worldwide audience, and I want to say this: I want to lay out, as you're inviting me to do, all of this evidence, and there's a bottom line. We're going to get to it, as you say later on. We have a unique opportunity in the United States and in this world to make the kind of a difference that is critical to our world that nobody's had before, and I'm going to get into that later. First, let me try to satisfy the inquisitive minds and the critical minds. We should all be looking at this critically. Here we go. Now, in addition to that connection to A-bomb testing, they also told him that these holes in the ozone were going to allow the penetration of UV, and it was going to kill off microorganisms, and it would lead to disruptions in the food chain and genetic mutations and other long-term negative effects for humans and the planet. Now, that's you know this is remember this is 1975. Well, it turns out that in oops, I lost my place here, but I'm going to get it back. It turns out that in 19 where were we? 92. 17 years later. 17 years later. There's an article that appears, and it actually appeared in the L.A. Times. I'm going to bring that up here.
+Well-
+
+[01:07:53] Art Bell:  
+What-
+
+[01:07:53] Michael Horn:  
+That's just the beginning of it. May I just- one little thought over this for all the people that are listening, and I know you reach a worldwide audience, and I want to say this: I want to lay out, as you're inviting me to do, all of this evidence, and there's a bottom line. We're going to get to it, as you say later on. We have a unique opportunity in the United States and in this world to make the kind of a difference that is critical to our world that nobody's had before, and I'm going to get into that later. First, let me try to satisfy the inquisitive minds and the critical minds. We should all be looking at this critically. Here we go. Now, in addition to that connection to A-bomb testing, they also told him that these holes in the ozone were going to allow the penetration of UV, and it was going to kill off microorganisms, and it would lead to disruptions in the food chain and genetic mutations and other long-term negative effects for humans and the planet. Now, that's you know this is remember this is 1975. Well, it turns out that in oops, I lost my place here, but I'm going to get it back. It turns out that in 19 where were we? 92. 17 years later. 17 years later. There's an article that appears, and it actually appeared in the L.A. Times. I'm going to bring that up here.
 
 [01:09:17] Art Bell:  
 You're having a lot of trouble bringing things up.
@@ -1341,13 +1353,13 @@ I know.
 Or we can find out if it's true, and then what do we do about it? We're hearing about this for a reason. We're not just here to entertain. This isn't an entertainment.
 
 [01:52:26] Art Bell:  
-No, no, no. I understand. All right, I've got people waiting to
+No, no, no. I understand. All right, I've got people waiting to talk to you.
 
 [01:52:30] Michael Horn:  
 Sure, sure.
 
 [01:52:30] Art Bell:  
-I'm going to get them on the air, but just let's be sure we've got all of this now.
+And I'm going to get them on the air, but just let's be sure we've got all of this now.
 
 [01:52:34] Michael Horn:  
 There is something that I'd like to cover first, because as long as we're getting into this unpleasant stuff,
@@ -1412,7 +1424,13 @@ Well, that's why you're on the air, Michael, because this is all very interestin
 [01:58:36] Michael Horn:  
 And that's what I'm saying.
 
-Please, folks, there are other specific little chunk down personal things that each of us can do to actually turn this. We can turn it just by sheer numbers. You know that when somebody writes a letter, for instance, or calls a radio or TV station or a newspaper, whatever, just like when you do that with a political person, that registers in the media as representing a larger number than that individual thing. Imagine if the people tonight that are listening, they don't even have to believe this damn thing, but they want to demand that they find out. Look, there's this thing's going on. Let's find out. Could this be at all true?
+Please, folks, there are other specific little chunk down personal things that each of us can do to actually turn this. We can turn it just by sheer numbers. You know that when somebody writes a letter, for instance, or calls a radio or TV station or a newspaper, whatever, just like when you do that with a political person, that registers in the media as representing a larger number than that individual thing. Imagine if the people tonight that are listening, they don't even have to believe this damn thing, but they want to demand that they find out. Look, there's-
+
+[01:59:09] Art Bell:  
+Yeah.
+
+[01:59:09] Michael Horn:  
+This thing's going on. Let's find out. Could this be at all true?
 
 [01:59:12] Art Bell:  
 All right, I want to take some calls.
@@ -1973,7 +1991,7 @@ They're beyond that. All right, caller, finish it off. Finish it off then. So he
 Okay. Now what I want to know is if they have all this great technical and scientific and medical abilities, why didn't they just try to like regrow Billy's arm?
 
 [02:22:30] Michael Horn:  
-They actually offered him a prosthesis that utilized their kind of android technology, and he said, "Well, no, this is an illogical thing to do because should I suddenly have an arm back that functions so well, not only would people be wondering how this happened and where, but they would engender jealousy and more resentment, and it would be an inequality, and I'd be treated as a special person, and it would only create more grief for me than not having the arm." And that's what he told them. And they said, "Well, that's you're very logical. That's that that's good enough for us."
+They actually offered him a prosthesis that utilized their kind of android technology, and he said, "Well, no, this is an illogical thing to do because should I suddenly have an arm back that functions so well, not only would people be wondering how this happened and where, but they would engender jealousy and more resentment, and it would be an inequality, and I'd be treated as a special person, and it would only create more grief for me than not having the arm." And that's what he told them. And they said, "Well, that's you're very logical. That's good enough for us." He was off-
 
 [02:23:01] Art Bell:  
 That is probably what would occur.
@@ -2156,10 +2174,16 @@ There is my DVD is there on the website, and the two editions of the book, a sof
 You are,
 
 [02:35:53] Michael Horn:  
-And because I have spent 25 years studying and examining and trying to see where the loopholes are, and truly not finding them. Oh, sure, there's controversy, but it's just the accuracy of the information to this point has been so painfully and impeccably accurate that I feel I owe it to myself, my family, and to anybody here at the risk of being. You know, I think there's this guy Jay Joe here thinks I'm an anti-American. Maybe he's the one that's writing you. I'm not. I'm anti-death and destruction for us. And if we find that something is wrong, we must examine. And if it's wrong, we have to change it. There are ways to do that. And at the very end of the show, if I may give a plug for that, I will. But I want to thank anybody that wants to go. You send me an email. You can yell at me, whatever you want. If you want the DVD or the books, they're at my `theyfly.com` website that Art is kind enough to link to. So, look at this stuff for yourself. Not, you know, this is a four-hour introductory course to it, and for many people, it's the first they've heard of it because you've had the courage to put it on. And if anybody's interested, they can find out for themselves. Is this just a big bag of nonsense and the biggest, most impenetrable?
+And because I have spent 25 years studying and examining and trying to see where the loopholes are, and truly not finding them. Oh, sure, there's controversy, but it's just the accuracy of the information to this point has been so painfully and impeccably accurate that I feel I owe it to myself, my family, and to anybody here at the risk of being. You know, I think there's this guy Jay Joe here thinks I'm an anti-American. Maybe he's the one that's writing you. I'm not. I'm anti-death and destruction for us. And if we find that something is wrong, we must examine. And if it's wrong, we have to change it. There are ways to do that. And at the very end of the show, if I may give a plug for that, I will. But I want to thank anybody that wants to go. You send me an email. You can yell at me, whatever you want. If you want the DVD or the books, they're at my `theyfly.com` website that Art is kind enough to link to. So, look at this stuff for yourself. Not, you know, this is a four-hour introductory course to it, and for many people, it's the first they've heard of it because you've had the courage to put it on. And if anybody's interested, they can find out for themselves. Is this just a big bag of nonsense and the biggest, most impenetrable hoax?
 
 [02:37:04] Art Bell:  
-Yeah, that's fair enough. If you're intrigued enough to want to know more, then that's the way. There it is. All right, international line. You're on the air with Michael Horn. Hello.
+Yeah, that's fair enough. If you're intrigued enough to want to know more, then that's the way.
+
+[02:37:08] Michael Horn:  
+There it is.
+
+[02:37:09] Art Bell:  
+All right, international line. You're on the air with Michael Horn. Hello.
 
 [02:37:13] Caller 7 (David):  
 Hello, Art.
@@ -2291,16 +2315,16 @@ No, that's been of course something many people have asked, and in the material,
 Are there any pictures of him and Semjase?
 
 [02:40:58] Michael Horn:  
-No, the pictures that Billy has, there are some photos that will be also again in the new book. They're cut off on the face. It is of one of the E.T.s when they loaned him a handheld laser beam weapon, and she is in a gold metallic suit with a silver bracelet connection to it. Now, when I just spoke to Wendelle Stevens in Laughlin, who was the primary lead investigator in the case, and we talked about the photos, because Meier was told to cut the faces away, they don't want people, you know, focusing on these, you know, and starting to worship ET. They said, okay, you can leave in the arm and the side and the suit. Well, Wendelle went over there because Meier had been loaned on two occasions in 1976 and '77 a handheld laser weapon, ostensibly. There's photos of him with it, and he put holes in a couple of trees with it. Well, when they went to investigate, they figured if this guy's a hoaxer, what he's probably done is taken a welding torch or a drill or something, and we'll be able to detect it. They found that around the holes there was a little bit of char, but the holes were bored clean through and were smooth as glass. They had been penetrated instantaneously at an enormously high temperature. But beyond that, somebody had the brilliant idea. Since one of these trees faced into a forest, they took a string and used it like a plumb line through the hole, and they dragged the string in a straight line through. And they found that every twig and branch that was in that straight line was singed as well by this beam. And they just said, you know, this would be an impossibility for somebody to have hoax this.
+No, the pictures that Billy has, there are some photos that will be also again in the new book. They're cut off on the face. It is of one of the E.T.s when they loaned him a handheld laser beam weapon, and she is in a gold metallic suit with a silver bracelet connection to it. Now, when I just spoke to Wendelle Stevens in Laughlin, who was the primary lead investigator in the case, and we talked about the photos, because Meier was told to cut the faces away, they don't want people, you know, focusing on these, you know, and starting to worship ET. They said, okay, you can leave in the arm and the side and the suit. Well, Wendelle went over there because Meier had been loaned on two occasions in 1976 and '77 a handheld laser weapon, ostensibly. There's photos of him with it, and he put holes in a couple of trees with it. Well, when they went to investigate, they figured if this guy's a hoaxer, what he's probably done is taken a welding torch or a drill or something, and we'll be able to detect it. They found that around the holes there was a little bit of char, but the holes were bored clean through and were smooth as glass. They had been penetrated instantaneously at an enormously high temperature. But beyond that, somebody had the brilliant idea. Since one of these trees faced into a forest, they took a string and used it like a plumb line through the hole, and they dragged the string in a straight line through. And they found that every twig and branch that was in that straight line was singed as well by this beam. And they just said, you know, this would be an impossibility for somebody to have hoaxed this.
 
 [02:42:28] Caller 8:  
-Can I ask you a question about the code now? Sorry.
+Can I ask you a question about the code now? I'm sorry.
 
 [02:42:31] Michael Horn:  
-Sure.
+Go ahead.
 
-[02:42:32] Art Bell:  
-No, go ahead.
+[02:42:31] Art Bell:  
+Sure. No, go ahead.
 
 [02:42:33] Caller 8:  
 Well, I have his 33-page booklet, "Life in the Spiritual and Physical" by Billy Meier.

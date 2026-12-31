@@ -2524,7 +2524,13 @@ All right, we don't have a lot. I've got it. We don't have a lot of time here, A
 Well, if you do not set your intention on what you want to experience, the astral body kind of just does its thing and it goes crazy. You can spin; it'll spin around. It'll bounce you off the walls. It'll do all kinds of things because it's not being guided. I don't know when you're having this exactly, but and if you're flying around or having an out-of-body experience, electrical wires can kind of cause you to have that uncontrolled trapped feeling too.
 
 [02:09:37] Art Bell:  
-So your intercontinental unguided ballistic soul.
+So you're an-
+
+[02:09:37] Albert Taylor:  
+So it just depends.
+
+[02:09:38] Art Bell:  
+Intercontinental unguided ballistic soul.
 
 [02:09:41] Albert Taylor:  
 Yes.

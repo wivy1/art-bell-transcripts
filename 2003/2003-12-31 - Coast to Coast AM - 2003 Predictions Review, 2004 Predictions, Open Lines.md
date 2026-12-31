@@ -37,7 +37,7 @@ I would say John S. McCain.
 Uh huh. So you thought this out.
 
 [00:07:59] Caller 1 (Bob):  
-Mm
+Mm-hmm.
 
 [00:08:01] Art Bell:  
 Now, is this a hope, or did you really cogitate a little bit? And is it a true prediction or a hope?
@@ -490,10 +490,16 @@ Okay, well, you know, if you think your own city is going to be destroyed, sir, 
 Well, yeah. Well, whenever they tell us that a Category 4 or higher is headed this way, I always leave.
 
 [00:25:09] Art Bell:  
-You're always
+You're out of there.
 
 [00:25:10] Caller 6 (Mike):  
-Plenty enough time. You always get plenty enough time to evacuate.
+Always get plenty enough time.
+
+[00:25:11] Art Bell:  
+Yeah.
+
+[00:25:11] Caller 6 (Mike):  
+You always get plenty enough time to evacuate.
 
 [00:25:13] Art Bell:  
 Well, that's true. That's one good thing about hurricanes versus other bad weather phenomena like tornadoes, for example. And they give you almost no warning. The Weather Service does what they can, but in a lot of times there is no warning. A hurricane. You do get it ahead of time, but inevitably there's a whole bunch of people, several categories actually, who don't pay attention. One is the good old boys who say there ain't no hurricane going to drive me out of here. I've been here 50 years, and you know you've heard that, right? And then of course there are the reporters sent down to be in the eye of the hurricane by CNN and now other news networks. Wondered about that for years. You know, guy who draws the short straw goes, or what? Wildcard line, you're on the air. Good morning.
@@ -679,19 +685,37 @@ Well, that's bad. Okay, if it had been the good news, I definitely would have as
 Yeah.
 
 [00:29:48] Art Bell:  
-Boy, that's odd. All kinds. You think California, maybe, sent you know the thing back in the middle of the country, or but New Mexico. All right. Any idea when timeline?
+Boy, that's odd. When you-
+
+[00:29:50] Caller 9:  
+All kinds of-
+
+[00:29:51] Art Bell:  
+You think California, maybe, sent you know the thing back in the middle of the country, or but New Mexico.
+
+[00:29:58] Caller 9:  
+Mm-hmm.
+
+[00:29:59] Art Bell:  
+Hmm. All right. Any idea when? Timeline?
 
 [00:30:03] Caller 9:  
 No.
 
 [00:30:04] Art Bell:  
-Spring.
+No.
 
-[00:30:05] Caller 9:  
-Starting in the spring.
+[00:30:04] Caller 9:  
+Spring. Starting in the spring.
 
 [00:30:06] Art Bell:  
-In the spring. Starting in the spring. You mean?
+In the spring.
+
+[00:30:07] Caller 9:  
+Mm-hmm.
+
+[00:30:07] Art Bell:  
+Starting in the spring. You mean?
 
 [00:30:09] Caller 9:  
 Yeah, I'm talking massive.
@@ -808,7 +832,19 @@ Yeah. That guy that was talking about the president saying the shadow government
 Yes.
 
 [00:33:07] Caller 11 (Hardman):  
-Yeah, Bush was talking about if Washington got hit, there was things in place that would take over. Well, this is about 9/11. But then he was confused about. Yeah, he wasn't talking about the Arab shadow government.
+Yeah, Bush was talking about if Washington got hit, there was things in place that would take over.
+
+[00:33:15] Art Bell:  
+Well-
+
+[00:33:15] Caller 11 (Hardman):  
+I heard that. It was after 9/11.
+
+[00:33:16] Art Bell:  
+Yeah, okay, but then he was confused about-
+
+[00:33:19] Caller 11 (Hardman):  
+Yeah, he wasn't talking about the Art Bell shadow government.
 
 [00:33:23] Art Bell:  
 Yeah, yeah, I hear you. Okay, thank you. Well, of course, he referred to the government that would ensue underground with Vice President and whoever else was alive. That's very different thing than the way we reference what's called the shadow government on this program. And I am quite certain that that caller did indeed mean the shadow government in the very spirit of the way it is spoken here. East of the Rockies, you're on the air. Hello.
@@ -1921,13 +1957,25 @@ I really appreciate it. My, this is Randy from Troy, and my prediction is sort o
 You're saying God is going to call in some way.
 
 [01:18:17] Caller 28 (Randy):  
-Well, God has called our country.
+Well,
+
+[01:18:17] Art Bell:  
+And-
+
+[01:18:18] Caller 28 (Randy):  
+God has called our country.
 
 [01:18:19] Art Bell:  
 Well,
 
 [01:18:20] Caller 28 (Randy):  
-God was institutional, informing our country.
+God was in-
+
+[01:18:21] Art Bell:  
+Well-
+
+[01:18:21] Caller 28 (Randy):  
+Institutional in forming our country.
 
 [01:18:22] Art Bell:  
 Well, we're predicting something here, not reviewing history.
@@ -2125,10 +2173,22 @@ I know all that sounds good, but you know what? You know what, Art? You gotta be
 Yeah.
 
 [01:28:53] Caller 29 (Jude):  
-And it's bad. Well, my health gets better, you know. But I just think.
+And it's bad.
+
+[01:28:55] Art Bell:  
+Well, I-
+
+[01:28:55] Caller 29 (Jude):  
+But I hope it gets better, you know. But I just think that I-
 
 [01:28:58] Art Bell:  
-Have you considered the possibility that maybe it's your work, which would expose you? You know, like a policeman sees the worst of people. I'm sure. I'm sure that a social worker sees the most unfortunate of folks, one way or the other.
+Have you considered the possibility that maybe it's your work, which would expose you? You know, like a policeman sees the worst of people. I'm sure.
+
+[01:29:07] Caller 29 (Jude):  
+Exactly right.
+
+[01:29:08] Art Bell:  
+I'm sure that a social worker sees the most unfortunate of folks, one way or the other.
 
 [01:29:13] Caller 29 (Jude):  
 Absolutely.
@@ -3037,10 +3097,16 @@ Yes. Yeah.
 Yeah, you clearly are.
 
 [02:13:00] Caller 44 (Joel):  
-Yeah, I am. I don't know. I think they, I really feel that they have a really good handle on what's going on. I just really feel that, and I don't believe that. Even though you know, I mean, a lot of people talk.
+Yeah, I am. I don't know. I think they, I really feel that they have a really good handle on what's going on. I just really feel that, and I don't believe that. Even though you know, I mean, a lot of people talk, you know.
 
 [02:13:18] Art Bell:  
-I want to believe that. I yeah. I but see, I don't believe all the way down your road, but I do want to believe. Thank you very much. And by the way, you're recorded as number 89. I want to believe that we've got a handle on it, and as ever so slight evidence of that, I would indicate so far so good tonight. I hope that I'm not slapped in the face with some horrible headline in the morning, but so far so good. We've gone through the Christmas holiday and early into the new year, very early, without incident. There's still you know the Rose Bowl parade, and I guess then the holiday sort of finishes right, and we got through it, which is a good sign, in my opinion. And if Al Qaeda really was stronger, as was suggested by an earlier caller, then I think something else would have happened by now. But I could be horribly wrong. East of the Rockies, you're on the air. Hi.
+I want to believe that. I-
+
+[02:13:20] Caller 44 (Joel):  
+Yeah.
+
+[02:13:20] Art Bell:  
+I- but see, I don't believe all the way down your road, but I do want to believe. Thank you very much. And by the way, you're recorded as number 89. I want to believe that we've got a handle on it, and as ever so slight evidence of that, I would indicate so far so good tonight. I hope that I'm not slapped in the face with some horrible headline in the morning, but so far so good. We've gone through the Christmas holiday and early into the new year, very early, without incident. There's still you know the Rose Bowl parade, and I guess then the holiday sort of finishes right, and we got through it, which is a good sign, in my opinion. And if Al Qaeda really was stronger, as was suggested by an earlier caller, then I think something else would have happened by now. But I could be horribly wrong. East of the Rockies, you're on the air. Hi.
 
 [02:14:27] Caller 45 (Keith):  
 Yes, hello, Art.
@@ -3256,7 +3322,13 @@ Well, boy, that's a heck of a way to liberate a country is crush its citizens hu
 Well, politics is politics.
 
 [02:20:13] Art Bell:  
-Well, that's but that's not politics. That's killing thousands of people, innocent civilians under mud. Yeah, yeah, yeah. That's what it is. I don't think we did that. I hope we didn't do that. And that's liberation of the kind that we usually try not to do. Wildcard line, you're on the air. Hello.
+Well, that's but that's not politics. That's killing thousands of people, innocent civilians under mud.
+
+[02:20:23] Caller 48 (Gary):  
+Yeah.
+
+[02:20:23] Art Bell:  
+Yeah, yeah. That's what it is. I don't think we did that. I hope we didn't do that. And that's liberation of the kind that we usually try not to do. Wildcard line, you're on the air. Hello.
 
 [02:20:36] Caller 49 (David):  
 Hi, Art.

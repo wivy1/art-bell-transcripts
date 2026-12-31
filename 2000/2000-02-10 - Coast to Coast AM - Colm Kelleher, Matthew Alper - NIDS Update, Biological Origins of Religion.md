@@ -1437,10 +1437,22 @@ The first book.
 All right. Here's another one. "Art, your guest is full of it. He simply must not understand or ever heard of biblical prophecy. We're living it every day." Let me twist this around a little bit. Say, ask the obvious. I mean, there is the Bible. There are very ancient, well-documented scrolls that we can read that all indicate the man Jesus was here on Earth. Miracles occurred. This was reasonably well-documented. Yes, I know. Tell a line of people a secret, and it ends up different on the other end. But I mean, after all, there's a fair amount of support for the Bible. How do you deal with that question, Matthew?
 
 [01:51:35] Matthew Alper:  
-Well, that's such an easy one to me. And first of all, when you say the Bible, it's a very presumptuous statement because it's presuming there's only one, and there's hundreds, there's thousands, and they've been around before the New Testament. I mean, there were people believing in a number of gods. There were civilizations created where they went to, you know, temple every day and prayed to a number of gods before there was a belief in a monotheistic god and b a holy Trinity with Jesus as its Messiah. So when we speak of the Bible, that's really just coming from the mindset of somebody who was raised in a Christian household and is convinced that the New Testament is the Bible and there is no other way. However, had that same person who wrote you that email or however or faxed you that letter been switched at birth and inadvertently raised as a Muslim, he'd send you that same fax, except he'd be preaching you the prophets of Muhammad and Allah, and he'd be telling you how can this person not accept the doctrine of Allah? Who is this man? Who is this infidel? So he's just preaching his training, the way he was raised. That's that's religion is the cultural manifestation of the spiritual impulse, just like French is the linguistic you know manifest the cultural manifestation of one's linguistic impulse, or English or German or Russian, the same as you know Judaism, Christianity, Islam, Buddhism,
+Well, that's such an easy one to me. And first of all, when you say the Bible, it's a very presumptuous statement because it's presuming there's only one, and there's hundreds, there's thousands, and they've been around before the New Testament. I mean, there were people believing in a number of gods. There were civilizations created where they went to, you know, temple every day and prayed to a number of gods before there was a belief in a monotheistic god and b a holy Trinity with Jesus as its Messiah. So when we speak of the Bible, that's really just coming from the mindset of somebody who was raised in a Christian household and is convinced that the New Testament is the Bible and there is no other way. However, had that same person who wrote you that email or however or faxed you that letter been switched at birth and inadvertently raised as a Muslim, he'd send you that same fax, except he'd be preaching you the prophets of Muhammad and Allah, and he'd be telling you how can this person not accept the doctrine of Allah? Who is this man? Who is this infidel? So he's just preaching his training, the way he was raised. That's that's religion is the cultural manifestation of the spiritual impulse, just like French is the linguistic you know manifest the cultural manifestation of one's linguistic impulse, or English or German or Russian, the same as you know Judaism, Christianity, Islam, Buddhism, Taoism.
 
 [01:53:17] Art Bell:  
-How would the world, how would Matthew Alper's world, a perfect world, be different if there was no belief in anything beyond? If we all knew that it was dirt time at death, how would the world be different? Would it be a better world?
+How would the world, how would Matthew Alper's world, a perfect world,
+
+[01:53:22] Matthew Alper:  
+Mm-hmm.
+
+[01:53:23] Art Bell:  
+Be different if there was no belief in anything beyond? If we all knew that it was dirt time at death,
+
+[01:53:31] Matthew Alper:  
+Mm-hmm.
+
+[01:53:31] Art Bell:  
+How would the world be different? Would it be a better world?
 
 [01:53:36] Matthew Alper:  
 Well, it's a very powerful question.
@@ -1845,7 +1857,7 @@ You're nobody.
 Okay. And-
 
 [02:16:42] Caller 3:  
-You're just. You are. You are a piece of dust. You're. You know. You're dust because you got nothing.
+You're just a- You are. You are a piece of dust. You're- you know, you're dust because you got nothing.
 
 [02:16:46] Matthew Alper:  
 Thank you. Okay, and-
@@ -2136,7 +2148,7 @@ These are just presumptions you're making until that time, until you provide evi
 If there was no spiritual father looking over us, or something-
 
 [02:29:32] Matthew Alper:  
-All suffer and die? I think we do that anyway.
+We all suffer and die? I think we do that anyway.
 
 [02:29:36] Caller 5:  
 How's it-
@@ -2357,7 +2369,13 @@ And he's making so many assumptions. All of-
 But the answer to that is a pretty good one. It is that there has to be some order, some ethical behavior for the survival of the species.
 
 [02:40:09] Matthew Alper:  
-Right. And in my view, in my paradigm, we're wired for that too. We're a biological animal. We're made in our physiology, and our physiology, fortunately for us, is programmed in order, not anarchy.
+Right.
+
+[02:40:10] Caller 6:  
+I'm-
+
+[02:40:10] Matthew Alper:  
+And in my view, in my paradigm, we're wired for that too. We're a biological animal. We're made in our physiology, and our physiology, fortunately for us, is programmed in order, not anarchy.
 
 [02:40:24] Caller 6:  
 Who has wired-

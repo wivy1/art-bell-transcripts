@@ -1591,7 +1591,7 @@ Oh, what a very, very, very, very good first question.
 Wouldn't you like to give me a simple question in lieu of that one?
 
 [02:16:46] Art Bell:  
-No, that's a really good one.
+No, that's a really good one. Let's
 
 [02:16:47] Peter Davenport:  
 Yeah, it is.
@@ -1630,19 +1630,31 @@ Hello.
 Hello.
 
 [02:19:45] Caller 2:  
-Hi. I have this question for Peter. Yeah, I've worked in defense for quite a long time, and I-
+Hi. I have this question for Peter. Yeah, I've worked in defense for quite a long time, and I was just wondering-
 
 [02:19:52] Peter Davenport:  
-I can barely hear him.
+I can barely hear the guest.
 
 [02:19:52] Art Bell:  
-Yeah, I can barely hear him too. Can you speak up a bit, please? Are you on a cell phone, sir?
+Yeah, I can barely hear him too. You-
+
+[02:19:54] Peter Davenport:  
+Can you speak up a bit, please?
+
+[02:19:55] Art Bell:  
+Are you on a cell phone, sir?
 
 [02:19:57] Caller 2:  
 Yeah, do you hear me now?
 
 [02:19:58] Art Bell:  
-Yeah, go ahead. You've worked in defense for a long time, as in for our government.
+Yeah, go ahead. You've worked in defense for a long time,
+
+[02:20:01] Caller 2:  
+Yeah.
+
+[02:20:01] Art Bell:  
+As in for our government.
 
 [02:20:03] Caller 2:  
 Yes. Yes. I was just wondering. You've been researching UFO for quite some time, UFO phenomena.

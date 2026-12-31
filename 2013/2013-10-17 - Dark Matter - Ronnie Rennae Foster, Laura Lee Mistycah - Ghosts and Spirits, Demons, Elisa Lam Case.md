@@ -1832,10 +1832,22 @@ No, the loony bin.
 The loony bin.
 
 [02:13:10] Art Bell:  
-Yeah, I mean, you're giving this guy advice to tell his daughter to keep quiet. It's good good advice. So, that was a loony bin.
+Yeah, that's right. I mean, you're giving this guy advice-
+
+[02:13:13] Ronnie Rennae Foster:  
+Hey.
+
+[02:13:13] Art Bell:  
+To tell his daughter to keep quiet. It's good advice. So-
+
+[02:13:18] Ronnie Rennae Foster:  
+How have we stayed out of the bin?
+
+[02:13:18] Art Bell:  
+That was rude.
 
 [02:13:21] Ronnie Rennae Foster:  
-Hey, hey, Art, we stayed out of it the same way you stayed out.
+Hey, we- Hey, Art, we stayed out of it the same way you stayed out of it.
 
 [02:13:26] Art Bell:  
 All right, to Texas, Texas, Lance, save us.

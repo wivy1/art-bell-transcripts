@@ -137,13 +137,13 @@ So after two weeks at the end of March, you still don't even know whose calves t
 We don't have a clue. We're nowhere near to resolution of this than we were the day we went out there the first time,
 
 [00:15:02] Linda Moulton Howe (recording):  
-That is odd. And there's been at least a press release from the Humane Agent Office, Oregon, which is yours. And there have been several articles in the newspapers there. And I know that there has been some, at least local television and radio. You would think that out of that somebody who had lost these many-we're talking now about 12 calves, or is it 14? 12.
+That is odd. And there's been at least a press release from the Humane Agent Office, Oregon, which is yours. And there have been several articles in the newspapers there. And I know that there has been some, at least local television and radio. You would think that out of that somebody who had lost these many-we're talking now about 12 calves, or is it 14?
 
 [00:15:30] Kimball Lewis (recording):  
-12 total.
+12.
 
 [00:15:31] Linda Moulton Howe (recording):  
-That somebody would be claiming this.
+12 total. That somebody would be claiming this.
 
 [00:15:35] Kimball Lewis (recording):  
 And these types of cases do generate a lot of public interest for a number of reasons, particularly in an area like this where livestock production is a big activity, and so you know, in the barber's chair in town, or in the you know the schoolroom, or wherever, there's been a lot of discussion amongst people about well, was it this or was it that, and so yeah, certainly this there's no secret that this happened, and all of the ranchers in the area are familiar with it. It's just I think that somebody owned the animals in the region and would have found out by now they were missing and would have contacted us, but that isn't what has occurred.
@@ -665,10 +665,16 @@ Well, your statement just went beyond. What do you mean? We've found evidence of
 Well, did you know that Vince began this whole invest- Vince DiPietro and Greg Molenaar began the whole investigation of the Mars anomalies, the face on Mars, the pyramid near it,
 
 [00:57:29] Art Bell:  
-And Richard C. Hoagland,
+And Richard Hoagland.
 
 [00:57:30] John Brandenburg:  
-And of course Richard C. Hoagland, certainly in Oregon, he organized the independent,
+And of course Richard Hoagland.
+
+[00:57:32] Art Bell:  
+Yes.
+
+[00:57:32] John Brandenburg:  
+And certainly in organ- he was- he organized the independent-
 
 [00:57:36] Art Bell:  
 Pretty early on. So much so, frankly, that I thought at the end of Mission to Mars, it should have said for Richard.
@@ -734,16 +740,22 @@ And ornaments up on the helmet.
 I know,
 
 [01:04:08] John Brandenburg:  
-Two eyes, nose, mouth.
+Two eyes, nose, mouth, everything.
 
 [01:04:09] Art Bell:  
-I know,
+I know. I know.
 
 [01:04:10] John Brandenburg:  
 It's all there.
 
 [01:04:11] Art Bell:  
-I know, all there are. But the problem is that when they released the first photograph, CNN, all the networks ran the photograph and sort of said, "Case closed. Look at this. Nothing but light and shadows, just like NASA said." And that's what everybody bought off on.
+I know.
+
+[01:04:12] John Brandenburg:  
+All there, Art.
+
+[01:04:12] Art Bell:  
+But the problem is that when they released the first photograph, CNN, all the networks ran the photograph and sort of said, "Case closed. Look at this. Nothing but light and shadows, just like NASA said." And that's what everybody bought off on.
 
 [01:04:30] Monica Rix Paxson:  
 It's interesting because it was exactly what happened the first time.
@@ -1142,13 +1154,19 @@ You know, when you hear about changes like this, a lot of times you think that y
 Yes,
 
 [01:31:00] Monica Rix Paxson:  
-Catastrophes. Sort of like the straw that broke the camel's back. You know,
+Catastrophes. Sort of like the straw that-
+
+[01:31:04] Art Bell:  
+Broke the cam- yes.
+
+[01:31:04] Monica Rix Paxson:  
+Broke the camel's back, you know.
 
 [01:31:06] John Brandenburg:  
-That's a catastrophe.
+Right, that's a catastrophe.
 
 [01:31:07] Monica Rix Paxson:  
-It's called a cat. Yeah, the actual technical term it is catastrophe. That's not an exaggeration or a dramatization. There actually is a theory of catastrophe, and what we're describing is the catastrophe theory, and there are several potential scenarios that could come down as a result of an impending catastrophe, the you absolutely nailed it with The Coming Global Superstorm as one of these real, real potential catastrophes that could happen, and we named several others in Dead Mars, Dying Earth.
+It's called a cat- yeah, the actual technical term it is catastrophe. That's not an exaggeration or a dramatization. There actually is a theory of catastrophe, and what we're describing is the catastrophe theory, and there are several potential scenarios that could come down as a result of an impending catastrophe, the you absolutely nailed it with The Coming Global Superstorm as one of these real, real potential catastrophes that could happen, and we named several others in Dead Mars, Dying Earth.
 
 [01:31:48] Art Bell:  
 Well, when I was interviewed on the Today Show, Matt Lauer was scoffing at the concept of a rapid change, that sort of rapid change, and his contention was, as he heard from some scientists he had talked to, that the energy would not be present to allow such a large occurrence. However, that was before a lot of other news broke. For example, about the increased ocean temperatures. Now, as the temperature in the ocean increases, will that not make bigger hurricanes?
@@ -2077,6 +2095,9 @@ Well, Pons and Fleischmann,
 [02:18:16] John Brandenburg:  
 And we could avoid this, we could avoid this tragedy.
 
+[02:18:17] Monica Rix Paxson:  
+One of the-
+
 [02:18:18] Art Bell:  
 Yeah, well, Pons and Fleischmann had take off to Great Britain.
 
@@ -2345,13 +2366,19 @@ Did you know that Mr. Malin had an opportunity to reimage Cydonia at the same an
 That was announced by our people. We discovered that and announced that a week before. We've been doing research on that arc for two years to get the orbital tracks. It was done by Peter Nairn, who's one of the members of the SPSR, and we announced it on a website a week before that.
 
 [02:38:29] Art Bell:  
-So did he click the shutter?
+So did he click the shutter? No?
 
 [02:38:32] Steve Corrick:  
-No, who knows?
+Who knows?
 
 [02:38:33] Art Bell:  
-Ah, well, if he didn't tell us, if he did, you're right. He hasn't told us.
+Ah, well, if he-
+
+[02:38:34] Steve Corrick:  
+He wouldn't tell us.
+
+[02:38:34] Art Bell:  
+If he did, you're right. He hasn't told us.
 
 [02:38:36] Steve Corrick:  
 No, no,
@@ -2549,13 +2576,13 @@ Actually, was also observed by two Russian missions because they flew automated 
 It started out with just a little regional storm in one area of Mars, and our cameras watched it expand and expand, and eventually, it actually covered the entire planet, and it threw dust, I think about 75 miles up into the atmosphere in Mars.
 
 [02:53:06] Steve Corrick:  
-Which kind of fits the scenario that you talk about in your book, Art?
+Which kind of fits the scenario that you talk about in your book, Art,
 
 [02:53:08] Monica Rix Paxson:  
-Mars has a very
+Mars has a very-
 
-[02:53:10] Steve Corrick:  
-What on Earth would be stratospheric mixing all the way down to the surface of the planet.
+[02:53:08] Steve Corrick:  
+Of actually getting strat- what on Earth would be stratospheric mixing all the way down to the surface of the planet.
 
 [02:53:15] Monica Rix Paxson:  
 It has a very thin atmosphere, but it was a vertical storm, much as you describe in The Coming Global Superstorm, where the air drafts were moving up and down, not you know up and down from the surface, not just horizontally. And we so we know that this kind of storm that you describe is really possible because we've seen it on Mars.
@@ -3023,7 +3050,7 @@ All right, thanks a lot.
 All right. Thank you. Bye bye. Bye bye. First-time caller line. You're on the air with Steve and Monica. Not a lot of time here. Hello.
 
 [03:15:07] Caller 1 (Mars Revealer):  
-Yes. How you doing? This is me again. I forgot to answer her question before I got this connected.
+Yes. How you doing? This is me again. I forgot to answer her question before I got disconnected.
 
 [03:15:12] Art Bell:  
 I'm terribly sorry. We only allow one call per show. East of the Rockies. You're on the air with Steve and Monica. Good morning.

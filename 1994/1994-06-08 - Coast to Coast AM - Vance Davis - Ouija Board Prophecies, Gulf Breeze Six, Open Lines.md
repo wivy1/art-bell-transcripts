@@ -1306,6 +1306,9 @@ Hello, Fritz.
 [00:52:37] Caller 2 (Fritz):  
 Vance, you sure shook everybody up in the UFO community because you guys ended up in Gulf Breeze. Of course, as you know, Gulf Breeze is the number one hotspot in UFO sightings in North America.
 
+[00:52:48] Vance Davis:  
+Yes.
+
 [00:52:49] Art Bell:  
 Yeah, it is.
 
@@ -1321,8 +1324,8 @@ Wait a minute. Was there any connection at all, Vance?
 [00:52:53] Vance Davis:  
 We knew about it, but it wasn't purpose. We just went there to visit a couple women that we wanted to come with us.
 
-[00:52:59] Art Bell:  
-All right. Well, there you are, Fritz. No.
+[00:52:58] Art Bell:  
+All right. All right. Well, there you are, Fritz. No.
 
 [00:53:01] Caller 2 (Fritz):  
 Did you, pro UFO, had any one of you had any UFO sightings?
@@ -2291,10 +2294,10 @@ That's the difference.
 Well, the reason I called, I've been trying to get a hold of you for about three weeks or so, and I thought you would probably be interested. I lived through necrotizing fasciitis, October of '92.
 
 [01:29:37] Art Bell:  
-Oh, you're kidding!
+Oh, you're kidding! You-
 
 [01:29:38] Caller 13 (Mike):  
-You lost about about 40 to 45 pounds of fat, muscle, and various things on my whole left side.
+I lost about, oh, about 40 to 45 pounds of fat and muscle and various things on my whole left side.
 
 [01:29:48] Art Bell:  
 What? How? Where to start? Where? How did you get this? Was it a cut? Was it a?
@@ -3465,11 +3468,14 @@ Well, first of all, the Koreans are lying. Okay, they're bluffing. First of all,
 [02:15:16] Art Bell:  
 So what do you do?
 
+[02:15:16] Caller 25 (Charlie Liberal):  
+'Cause even-
+
 [02:15:17] Art Bell:  
 What's he going to do, Charlie?
 
 [02:15:18] Caller 25 (Charlie Liberal):  
-Because well, I think you've got to just tighten the strings on them, and they're going to back down. But but what? But according to your policy, what you would do is let them develop as many nuclear weapons as they want. It's true the United States could destroy them, but in an all-out attack by North Korea, if they were to develop say 30, 40 nuclear weapons, they could destroy Japan, which means and our economy is tightly knitted.
+Because- well, I think you've got to just tighten the strings on them, and they're going to back down. But but what? But according to your policy, what you would do is let them develop as many nuclear weapons as they want. It's true the United States could destroy them, but in an all-out attack by North Korea, if they were to develop say 30, 40 nuclear weapons, they could destroy Japan, which means and our economy is tightly knitted.
 
 [02:15:42] Art Bell:  
 Well, wait a minute. You just said that the threat against Japan was empty.

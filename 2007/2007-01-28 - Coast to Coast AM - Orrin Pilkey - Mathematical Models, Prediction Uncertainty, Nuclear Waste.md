@@ -440,7 +440,7 @@ Okay, great. Hey, the let's see, National Geographic had a show titled "The Womb
 That's what I've got. I've got a high res color three-dimensional picture. If I can snap it off the DVD.
 
 [00:35:17] Caller 9 (David):  
-That's amazing. Technology is so incredible. But you know, one thing I was concerned about, I was worried about that with the ultrasound. What it does is it creates a vibration. That's how you get an image from an echo. I was wondering if that hurts the child since it's in liquid, and that vibration may hurt its ears. I don't know if it could.
+That's amazing. Technology is so incredible. But you know, one thing I was concerned about, I was worried about that with the ultrasound. What it does is it creates a vibration. That's how you get an image from an echo. I was wondering if that hurts the child since it's in liquid, and that vibration may hurt its ears. I don't know if it could hurt it at all.
 
 [00:35:32] Art Bell:  
 I suppose with pregnancy, you worry about everything. In fact, I've noticed that on television, whatever the medicine is, it doesn't matter. They always have a warning at the end. It says, "Not good if you're pregnant or you're going to be pregnant." How anybody can exactly forecast that, I'm not sure. But it's kind of a tag on every medicine there is. And so, if you're pregnant, you pretty much don't want to take anything that can be avoided. Phil in Arizona, welcome. First-time caller.
@@ -1037,7 +1037,7 @@ Doctor, hold tight. We're here at the top of the hour. When I come back, I want 
 Oh, do I ever? In fact, I'm terrified that the yes, you're absolutely right that this will be distorted. It can be distorted, and we can throw the baby out with the bath. But the truth must be known, and we must, you know, we're going up a dead end if we believe these models in their totality. We must recognize their limitations. And of course, I'm a strong believer in global warming and the fact that we are we personally we people are responsible for at least part of it, a significant part of the warming. But yes, when one criticizes something as fundamental as mathematical models in our society, there are - there is a large group out there waiting right now, perhaps listening right now, that are waiting to jump on this and point out, you know, that all these things, you know, throw the baby out with the bath. That all this is wrong. All modeling is wrong, and that's not so. But you are right. It's a hazard of a book like this.
 
 [02:01:08] Art Bell:  
-Do you cover that in the book?
+Mm-hmm. Do you cover that in the book?
 
 [02:01:12] Orrin Pilkey:  
 I don't think we do. I am trying to think. I don't think we say that. I. And we hope we. You know, of course, we hope we made a strong enough case because we that can't happen. I mean, we say ad nauseam that there is a difference. There are good models and there are bad models. There are qualitative and there are quantitative models, and our modeling that we're talking about strictly has to do with major earth surface processes like global warming, like fishing, like, you know, and so on.

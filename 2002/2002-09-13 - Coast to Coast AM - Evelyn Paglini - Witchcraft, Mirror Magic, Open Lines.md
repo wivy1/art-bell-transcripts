@@ -284,7 +284,13 @@ So, what-
 In addition to that, Art-
 
 [00:33:56] Art Bell:  
-Then, okay, sir, then who? Wait a minute, hold on. Listen, I will hang up on you. Warning one.
+Then, okay, sir, then who?
+
+[00:33:57] Caller 5:  
+In-
+
+[00:33:57] Art Bell:  
+Wait a minute, hold on. It's a- Listen, I will hang up on you. Warning one.
 
 [00:34:01] Caller 5:  
 Okay.
@@ -293,10 +299,10 @@ Okay.
 If you don't have a conversation with me-
 
 [00:34:03] Caller 5:  
-Okay.
+Okay. Okay.
 
 [00:34:04] Art Bell:  
-Who do you think blew up the buildings?
+If- Who do you think blew up the buildings?
 
 [00:34:07] Caller 5:  
 Well, we have to go by what the FBI has provided.
@@ -2468,10 +2474,16 @@ I am Caucasian, but I work in a Native American medical clinic. I'm a receptioni
 Okay.
 
 [02:42:30] Caller 15 (Barbara):  
-And my coworker was being stalked by another Native American man. I stepped in, insulted him, and refused to put his calls through to her. He now has decided that I am the barrier between him and eternal bliss with this other woman. He's a member of the Native American smokehouse tradition. I don't know if you're familiar with that.
+And my coworker was being stalked by another Native American man. I stepped in, insulted him, and refused to put his calls through to her. He now has decided that I am the barrier between him and eternal bliss with this other woman. He's a member of the Native American smokehouse tradition.
 
-[02:42:59] Evelyn Paglini:  
-Yes, I am.
+[02:42:57] Evelyn Paglini:  
+Mm-hmm.
+
+[02:42:57] Caller 15 (Barbara):  
+I don't know if you're familiar with that.
+
+[02:42:58] Evelyn Paglini:  
+Mm-hmm. Yes, I am.
 
 [02:43:01] Caller 15 (Barbara):  
 I am not. He told me that he will take me out according to smokehouse tradition. He's placed dog feces on my car. I did go to court. I-

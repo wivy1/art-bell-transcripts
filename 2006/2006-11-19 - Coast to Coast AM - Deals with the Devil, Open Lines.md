@@ -31,7 +31,7 @@ Hey, good. Art, are you there?
 I am.
 
 [00:17:19] Caller 1 (Jim):  
-Yeah, I've got a gimpy phone here. I'm sorry, I might go out. I-
+Yeah, I've got a gimpy phone here. I'm sorry, I might go out.
 
 [00:17:24] Art Bell:  
 I hear you just fine. Go ahead.
@@ -1076,10 +1076,16 @@ I just told him what I was, and then he asked me to explain it, so I explained i
 Okay, those are things you don't do. What do you do?
 
 [01:43:08] Caller 17 (Josie):  
-Just it's just almost like it's like okay, take Christianity, and you know how you thank God for whatever for having no holes in your socks or.
+Just it's just almost like it's like okay, take Christianity, and you know how you thank God for whatever for having no
+
+[01:43:18] Art Bell:  
+Yeah.
+
+[01:43:18] Caller 17 (Josie):  
+holes in your socks or-
 
 [01:43:21] Art Bell:  
-Yeah, sure. Whatever.
+Yeah, sure. Whatever. Mm-hmm.
 
 [01:43:22] Caller 17 (Josie):  
 Yeah, it's basically they believe God is great and He was a creator of man. Well, in a sense, we believe Satan was.
@@ -1256,7 +1262,13 @@ I'm not going to be one of the ones who are tortured. I'm going to be kind of on
 Ah, the devil's assistant.
 
 [01:49:51] Caller 17 (Josie):  
-Right, like you know, he gets those chains.
+Right. It's like, you know,
+
+[01:49:52] Art Bell:  
+One of his chief assistants.
+
+[01:49:53] Caller 17 (Josie):  
+"Hey, go get those chains." "Okay."
 
 [01:49:55] Art Bell:  
 And then, do you think you can have some influence on him with regard to the fate of Wesley?
@@ -1385,7 +1397,13 @@ Yeah. All right. Well, listen. Say hi to Wesley for me, and I wish you all good 
 Okay. Thank you.
 
 [01:53:29] Art Bell:  
-All right. You take care. And obviously that was very real. Now you see you call for things and you get them on this program. There you had it. Couple devoted to the dark side. Speaking of that, let's go all the way to Florida and the first-time caller line. We've got somebody here, Stewart, apparently, who wants to offer his soul for something or another. What's the deal, Stewart?
+All right. You take care. And obviously that was very real. Now you see you call for things and you get them on this program. There you had it. Couple devoted to the dark side. Speaking of that, let's go all the way to Florida and the first-time caller line. We've got somebody here, Stewart, apparently, who wants to offer his soul
+
+[01:53:50] Caller 18 (Stewart):  
+I do.
+
+[01:53:50] Art Bell:  
+for something or another. What's the deal, Stewart?
 
 [01:53:54] Caller 18 (Stewart):  
 Yes, that is correct. And thank you for taking my call, Art.
@@ -1406,7 +1424,7 @@ Well, you mentioned you had you lived in Okinawa at one point.
 Oh yes.
 
 [01:54:09] Caller 18 (Stewart):  
-Okay, I have a friend who was stationed there some time ago, and he swears to me that in typhoons along the beach there, that he's seen some of the local men be able to fly 4 and 5 feet off of the ground, right above the sand there. How often-
+Okay, I have a friend who was stationed there some time ago, and he swears to me that in typhoons along the beach there, that he's seen some of the local men be able to fly 4 and 5 feet off of the ground, right above the sand there. Have you- How often-
 
 [01:54:24] Art Bell:  
 Well, in a big enough typhoon, I can assure you, you can actually run down a hill and you can become airborne. Now, it's not particularly safe practice. I've tried it myself. You can actually become airborne. I used to run down hills during hurricanes in Connecticut, my grandma's house with an umbrella, and I would actually become airborne, but it usually didn't work out very well.
@@ -1928,13 +1946,31 @@ Well, true. I've been thoroughly blessed, if that's what you want to call it.
 Well, let's back up a little bit to the selling the soul part.
 
 [02:19:01] Caller 23 (Karen):  
-All right, I was 21, young and dumb. I was touring the United States in a band, and I got kind of tired of all the manipulation and everything, and I said to myself, "You know, I would do anything to be famous. I'd even, you know, blah, blah, blah."
+All right, I was 21, young and dumb. I was touring the United States in a band, and I got kind of tired of all the manipulation and everything, and I said to myself, "You know, I would do anything to be famous. I'd even,
+
+[02:19:21] Art Bell:  
+Oh.
+
+[02:19:22] Caller 23 (Karen):  
+you know,
+
+[02:19:23] Art Bell:  
+Yeah, sell your soul.
+
+[02:19:23] Caller 23 (Karen):  
+blah, blah, blah." Okay.
 
 [02:19:24] Art Bell:  
-Okay,
+Yeah.
 
 [02:19:25] Caller 23 (Karen):  
-Right. We were at a beautiful club in Dalton, Georgia, I don't even know if I should even say that.
+Right.
+
+[02:19:25] Art Bell:  
+Yeah.
+
+[02:19:27] Caller 23 (Karen):  
+We were at a beautiful club in Dalton, Georgia, I don't even know if I should even say that.
 
 [02:19:33] Art Bell:  
 That's all right.

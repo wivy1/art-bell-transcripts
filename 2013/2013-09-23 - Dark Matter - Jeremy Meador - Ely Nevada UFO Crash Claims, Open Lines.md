@@ -1511,13 +1511,19 @@ Exactly.
 What is your point of view about that, sir? Do you think that that rods are the real McCoy, or do you think they're a lot of people say, for example, they're bugs?
 
 [02:04:17] Caller 5:  
-No, Art. I've seen them a thousand times. I mean, I've had I mean rods and shadow people, but the rods, I see them all the time. The white streaks in front of my eyes. I mean, I see them. I don't know.
+No, Art. I've seen them a thousand times. I mean, I've had I mean rods and shadow people, but the rods, I see them all the time. The white streaks in front of my eyes. I mean, but I actually see them. I don't know. I mean-
 
 [02:04:37] Art Bell:  
-I mean, I think most people. I think most people do not see rods that they're too quick for the eye. We all see a little thing that I think floats across our eye every now and then. If that's what you're talking about, and
+I think most people- I think most people do not see rods that they're too-
+
+[02:04:42] Caller 5:  
+Okay.
+
+[02:04:42] Art Bell:  
+Quick for the eye. We all see a little thing that I think floats across our eye every now and then. If that's what you're talking about.
 
 [02:04:48] Caller 5:  
-Maybe an eye floater, yeah,
+That may be an eye floater, yes.
 
 [02:04:51] Art Bell:  
 Could be. All right. Thank you very much. But what he was really talking about-that's a whole other subject. Rods. Jose Escamilla is a very interesting guy, and he's put together, I think, absolute proof that these rods really do exist. That they are some sort of life form, and they can be photographed. With very high-speed film, and he's got lots and lots of photographs, even video, of rods. There's a particularly impressive one, which occurred in a cave, and these rods were flying all about this cave. It's really amazing. Anyway, listen, we're going to break here. We're in open lines now, and anything you want to talk about is fair game. I'm Art Bell, and this is Dark Matter.

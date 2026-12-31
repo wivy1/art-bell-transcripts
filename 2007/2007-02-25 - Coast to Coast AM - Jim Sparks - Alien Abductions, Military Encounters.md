@@ -495,10 +495,16 @@ Okay.
 Distinguish a little bit of difference from one to another.
 
 [01:12:25] Art Bell:  
-All right, so then obviously it follows that these worker grays were made in the image of, but-
+All right, so then obviously it follows that these worker grays were made in the image of, but not-
 
 [01:12:34] Jim Sparks:  
-Right, you got it.
+Yeah, you got it.
+
+[01:12:35] Art Bell:  
+Right?
+
+[01:12:36] Jim Sparks:  
+You got it.
 
 [01:12:37] Art Bell:  
 Okay,

@@ -59,10 +59,10 @@ That doesn't make sense.
 It doesn't to me either. I was reading the article and I was thinking, now why would they switch to VLF if it's a it's harder to get VLF through the ocean than it is for ELF.
 
 [00:25:33] Art Bell:  
-Very much harder.
+Very much harder. Unless they-
 
 [00:25:35] Caller 1 (Jason):  
-Unless,
+I mean, I'm-
 
 [00:25:36] Art Bell:  
 Unless they've discovered some way to make it easier for VLF to penetrate. That's isn't that interesting.
@@ -241,7 +241,13 @@ That's for sure.
 Rush. No, no, no. Bear with me. Just take a deep breath. Bear with me. Rush says to his audience, appropriately so, that he is biased. He tells them right up front he is biased. So, if you want to listen to some other radio show that's biased in another direction, listen to that, sir.
 
 [00:31:46] Caller 3:  
-Well, he sounds like Major Frank Burns on M\*A\*S\*H. He thinks there's a commie under every bed, practically, like Major Frank Burns.
+Well, he sounds like Major Frank Burns on M\*A\*S\*H. He thinks there's a commie under every bed, practically,
+
+[00:31:51] Art Bell:  
+Oh.
+
+[00:31:51] Caller 3:  
+Like Major Frank Burns.
 
 [00:31:52] Art Bell:  
 Oh.
@@ -256,7 +262,19 @@ Sir. If you don't like it, don't listen.
 Well, yeah, that's an example of propagandizing. He's a good propagandist.
 
 [00:32:01] Art Bell:  
-No propaganda. That's him. Look here now. Listen to me. Listen to me. Propaganda would be information that is not true. That's contained. That contends to be true. To be news, for example, let's say you're listening to a newscast and you get something that's clearly right or left wing to the extreme and crosses the boundary between news and opinion. Then, baby, you're getting propagandized. But if you listen to a talk show host, you're you when you turn on your radio, you're inviting in opinions. Rush doesn't hide that he has a particular point of view. It's a right-wing point of view, and he doesn't mind telling you so. So he's upfront about it. If you don't like that, tune to something else. The truth will come to you when you examine enough outlets, sir. I guarantee it. So spend less time raging about how unhappy you are about Rush and tune into something else. West of the Rockies, you're on the air. Hello.
+No, propaganda, it-
+
+[00:32:03] Caller 3:  
+That's him.
+
+[00:32:04] Art Bell:  
+Look here now.
+
+[00:32:04] Caller 3:  
+Like-
+
+[00:32:05] Art Bell:  
+Listen to me. Listen to me. Propaganda would be information that is not true. That's contained. That contends to be true. To be news, for example, let's say you're listening to a newscast and you get something that's clearly right or left wing to the extreme and crosses the boundary between news and opinion. Then, baby, you're getting propagandized. But if you listen to a talk show host, you're you when you turn on your radio, you're inviting in opinions. Rush doesn't hide that he has a particular point of view. It's a right-wing point of view, and he doesn't mind telling you so. So he's upfront about it. If you don't like that, tune to something else. The truth will come to you when you examine enough outlets, sir. I guarantee it. So spend less time raging about how unhappy you are about Rush and tune into something else. West of the Rockies, you're on the air. Hello.
 
 [00:33:05] Caller 4:  
 Good evening, Art. I hope this cell phone connection is adequate.
@@ -645,10 +663,16 @@ I guess you've heard the latest, by the way, that there was an article, Reuters,
 Well, that's the problem. That's the downside of working with an international, you know, coordination effort like that, and that you’re dealing with a lot of different cultures here. The other problem that came up is that did you understand? Did you realize that the Russian side of the space station is in metric and the American side is in imperial?
 
 [00:55:48] Art Bell:  
-No, I
+No, I didn't.
 
 [00:55:49] Tess Gerritsen:  
-No. So you need two different sets of tools because you know they're using millimeters and we're using inches.
+No. So you need two different sets of tools because, you know,
+
+[00:55:52] Art Bell:  
+Oh, that figures.
+
+[00:55:52] Tess Gerritsen:  
+They're using millimeters and we're using inches.
 
 [00:55:54] Art Bell:  
 Well, now where's the international cooperation there?
@@ -1248,11 +1272,14 @@ Yeah.
 [01:33:58] Tess Gerritsen:  
 But you know, there are some government contracts out there that are, they're getting a lot of money to develop these vaccines.
 
+[01:34:05] Art Bell:  
+Hmm.
+
 [01:34:06] Tess Gerritsen:  
-Something.
+Hmm. Something to think about.
 
 [01:34:06] Art Bell:  
-Well, that's why I go because what do they know? They must know something. I mean, smallpox has been sort of thrown around, tossed around more than just about anything else.
+Well, that's why I go "Hmm," because what do they know? They must know something. I mean, smallpox has been sort of thrown around, tossed around more than just about anything else.
 
 [01:34:17] Tess Gerritsen:  
 Well, that's because it's far scarier than anthrax. Anthrax, you don't spread person to person. Smallpox, you do.
@@ -1883,10 +1910,16 @@ Mm-hmm.
 Apparently, the only species that don't get it are anybody in the bird family. So you're pretty safe eating chicken.
 
 [02:07:10] Art Bell:  
-I, you know, I'm hearing about a lot of creepy things going on. Here's one of them. In China right now, they're starting to think that maybe this bird flu is mixing with something else. I'm not with maybe the latest. They're worried it might be mixing with the latest flu form,
+I, you know, I'm hearing about a lot of creepy things going on. Here's one of them. In China right now, they're starting to think that maybe this bird flu
+
+[02:07:21] Tess Gerritsen:  
+Mm-hmm.
+
+[02:07:21] Art Bell:  
+Is mixing with something else. I'm not with maybe the latest. They're worried it might be mixing with the latest flu form,
 
 [02:07:32] Tess Gerritsen:  
-Oh, recombinating with with you know that would be a disaster. That would truly be a disaster because we already know the bird flu is fatal.
+Oh, recom- yeah, yeah, recombining with- you know, that would be a disaster. That would truly be a disaster because we already know the bird flu is fatal.
 
 [02:07:41] Art Bell:  
 Oh, quite yes.
@@ -2140,8 +2173,11 @@ Yes, ma'am.
 [02:20:28] Tess Gerritsen:  
 Yes, I think that if we are going to be invaded by an extraterrestrial being, I think it's going to be on the microbial level. You know, this is a funny thing. Ever since I was a child, and I continue to have this nightmare-believe it or not-I do have nightmares. My nightmare always has to do with invaders from the sky.
 
+[02:20:47] Art Bell:  
+Really?
+
 [02:20:47] Tess Gerritsen:  
-And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these archaeons that I talk about in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They can probably-
+And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these archaeons that I talk about in Gravity, which are true, true organisms. They're single-celled organisms. They're so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They can probably-
 
 [02:21:11] Art Bell:  
 Archaeons, right? Is that correct? Archaeons?

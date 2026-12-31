@@ -140,7 +140,7 @@ Is that any better?
 Oh, that baby! You see, I do that on the air so that everybody can hear how much better it is, and then they do it. So go ahead.
 
 [00:30:17] John Liebert:  
-All righty. Well, I tell you, I live here in Pullman, and
+All righty. Well, I tell you, I live here in Pahrump, and
 
 [00:30:22] Art Bell:  
 Really,
@@ -368,10 +368,10 @@ Or the police. Believe me, when I was at Ground Zero on nine eleven, I was up th
 Well, that's true. I, you know, do you have any thoughts on other than you know you mentioned military on our streets? A lot of people would object to that. In fact, once you start talking about that, there are going to be a lot of people that say, "Well, look at that-a false flag type deal done so that we can put military on the streets and control every movement of the American people." I guarantee you, there are people dialing to say that right now.
 
 [00:44:13] Caller 4:  
-I understand that. I mean, I. follow like some of the conspiracy theories out there and false flag ideas. You know, I did little studying on 9/11 because I was so close to it. But really, you can see a false flag in anything. Yeah, that's
+I understand that. I mean, I. follow like some of the conspiracy theories out there and false flag ideas. You know, I did little studying on 9/11 because I was so close to it. But really, you can see a false flag in anything.
 
 [00:44:28] Art Bell:  
-Right. You can. And they also think that Sandy Hook was false flag. I get that all the time.
+Yeah, that's right. You can. And they also think that Sandy Hook was false flag. I get that all the time.
 
 [00:44:34] Caller 4:  
 Yeah, yeah. But the thing is, the people getting killed are real.
@@ -428,7 +428,13 @@ Yeah, I'm in Shenzhen, China. Can you hear me well?
 Yes, that's the factory town, right?
 
 [00:48:38] Caller 5 (Joe):  
-Yes, it is. Yes, I'm here. I'm listening to you all the time. I'm so glad you're back in on the air. You're a great man. Thank you. I want to tell you a little story that I had. I a couple of years ago, I was coming back from Poland, and I was sitting next to a man, and he was well dressed, and he wanted to buy me a drink. Well, I know that they usually don't have a lot of money, and then he started to talk. He says, "I'm a lawyer, and I'm from Russia." And he said, "I hope, I wish that we would have guns. Otherwise, these people would have never done this to us." And he was talking about the Communist Party. I was really shocked when he said that to me. But I just wanted to
+Yes, it is. Yes, I'm here. I'm listening to you all the time. I'm so glad you're back in on the air. You're a great man.
+
+[00:48:48] Art Bell:  
+Thank you.
+
+[00:48:49] Caller 5 (Joe):  
+I want to tell you a little story that I had. I a couple of years ago, I was coming back from Poland, and I was sitting next to a man, and he was well dressed, and he wanted to buy me a drink. Well, I know that they usually don't have a lot of money, and then he started to talk. He says, "I'm a lawyer, and I'm from Russia." And he said, "I hope, I wish that we would have guns. Otherwise, these people would have never done this to us." And he was talking about the Communist Party. I was really shocked when he said that to me. But I just wanted to
 
 [00:49:29] Art Bell:  
 Man, I- every single call I've had so far has been, we need guns. I agree, we need guns.
@@ -812,7 +818,7 @@ Right.
 I guess we have that
 
 [01:06:49] Caller 8 (Dutch):  
-Disingenuous instead of lie.
+Disingenuous instead of lie? How about that?
 
 [01:06:50] Art Bell:  
 We have that. We have that as a base that they spin things the way they want them spun.
@@ -1094,12 +1100,18 @@ I think they could handle metal detectors, but if it gets to the degree that it 
 Exactly, and like I say, I use New York as the example because that seventy second Street was the benchmark for me. When I saw them relieving stress by drinking and smoking and increasing their partying, and then going to a ghost town down below, you could see the tension levels were through the roof.
 
 [01:28:04] Art Bell:  
-Look, you're a caller, and you're one of the best callers I've ever had. But I'm going to have to go. Become a regular caller.
+Look, you're a caller, and you're one of the best callers I've ever had. But I'm going to have to go. Become a regular caller. All right?
 
 [01:28:12] Caller 9 (John):  
-I called last night for the first time in a while, so I'm glad I have played you back on the air. I spoke to you during Todd's visit last night. It was very interesting.
+I called last night for the first time in a while, so I'm glad you're back on the air. I had spoke to you during Todd's visit last night. It was very interesting.
 
-[01:28:21] Art Bell:  
+[01:28:20] Art Bell:  
+Yes.
+
+[01:28:21] Caller 9 (John):  
+I enjoyed the eve-
+
+[01:28:22] Art Bell:  
 Thank you, and thank thank you, brother, for calling. I mean that. All right, very quickly, John. Thank you to my producer. John Liebert, MD, PC, is a forensic psychiatrist, and the author of *Suicidal Mass Murderers*, a criminological study of why they kill, *Hearts of Darkness*: Why Kids Are Becoming Mass Murderers, and is a specialist dealing with the homicidally insane terrorist attacks that are going on. And so here he is. If I press the right button, I hope, John, Doctor, welcome to the show.
 
 [01:29:07] John Liebert:  
@@ -1121,7 +1133,13 @@ It's very different than the hundreds of cases that I've been studying and follo
 I don't know that this is an accurate figure, but I heard on CNN earlier today that a out of the last 200 and some odd incidents of the type you just described, almost all of them were committed by single, mentally disturbed people, and so that makes this, of course, very, very rare. Is that a fair statement?
 
 [01:30:30] John Liebert:  
-Yes, with the exception of nine one one, and the Boston bombings, right? Those I believe are a category unto themselves. The Fort Hood shootings, Major Hasan, and I would say that Dylann Roof down in South Carolina is a little bit off the meter too. Not sure about him, but the rest of them, for the most part, including this last guy in Colorado Springs, these people are diagnosable and more likely than not, psychotic.
+Yes, with the exception of nine one one, and the Boston bombings.
+
+[01:30:41] Art Bell:  
+Right.
+
+[01:30:43] John Liebert:  
+Those I believe are a category unto themselves. The Fort Hood shootings, Major Hasan, and I would say that Dylann Roof down in South Carolina is a little bit off the meter too. Not sure about him, but the rest of them, for the most part, including this last guy in Colorado Springs, these people are diagnosable and more likely than not, psychotic.
 
 [01:31:37] Art Bell:  
 So generally, a single crazy person. This was at least two, possibly three. I'm not up on the latest news, but I know that it's-
@@ -1259,16 +1277,16 @@ And of course, again, you have to-
 I mean, I admit we're competitive.
 
 [01:40:20] John Liebert:  
-A lot of this stuff gets screened out. We have a little bit more transparency here, but yeah, I would say that that Japan is is probably I feel safer walking around the streets there, but you got synergy there. Japan, they're a pretty you know, except for the Korean population, which is pretty small. They're all Japanese, you know. I think that what's the North Korean population?
+A lot of this stuff gets screened out. We have a little bit more transparency here, but yeah, I would say that that Japan is is probably I feel safer walking around the streets there, but you got synergy there. Japan, they're a pretty you know, except for the Korean population, which is pretty small. They're all Japanese, you know. I think that what's the North Korean population? They have-
 
 [01:40:55] Art Bell:  
-They have almost entirely North Korean.
+Almost entirely North Korean.
 
 [01:40:58] John Liebert:  
-I know, but that's like 1% of the country. Oh,
+I know, but that's like 1% of the country or something like that.
 
 [01:41:00] Art Bell:  
-You mean in terms of population factor in Japan? Very tiny.
+Oh, you mean in terms of population factor in Japan? Very tiny.
 
 [01:41:07] John Liebert:  
 Yeah, it's very small. Other than that, they're all Japanese and tourists, and so you've got you know, like the Society Islands, you've got symmetry and you know a synergistic population. Our population, for better for worse, is you know I mean it's almost like a national mission today to be diverse. I mean, look what's going on in our university campuses. You can't go onto the University of California campus or Harvard campus and give a lecture on turning back the clock and reducing the diversity on campus. I mean, you get you know you get run off the campus, and so for better or for worse, you know our population is not synergistic. We're moving in the other direction.
@@ -1529,13 +1547,19 @@ I think that sometimes we forget that. The next thing I want to say to Art is, y
 All right. Well, if you get there, sir, ask them about their culture. Ask them how it's working for them. Ask them what they're doing about this kind of problem, or since they probably don't have this kind of problem, ask them why they think we do. Your turn on Skype.
 
 [01:59:18] Caller 13:  
-Good evening, art calling from Canada, and I just want to offer a bit of solidarity to our best neighbors down in the south. They're really sorry that the stuff is going on, and it's a damn tragedy, to be honest. It
+Good evening, Art. Calling from Canada, and I just want to offer a bit of solidarity to our best neighbors down in the south there. Really sorry that the stuff is going on, and it's a damn tragedy, to be honest.
 
 [01:59:31] Art Bell:  
-Sure is.
+It sure is.
 
 [01:59:32] Caller 13:  
-I just wanted to bring a little bit of history on the subject surrounding ISIS.
+I just wanted to bring a little bit of history on the subject
+
+[01:59:36] Art Bell:  
+Okay.
+
+[01:59:37] Caller 13:  
+Surrounding ISIS.
 
 [01:59:38] Art Bell:  
 Yes,

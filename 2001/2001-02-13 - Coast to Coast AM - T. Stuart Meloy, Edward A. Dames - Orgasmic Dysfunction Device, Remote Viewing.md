@@ -1289,7 +1289,7 @@ There's some intervention that has occurred, very, very strange intervention, an
 This would be very highly classified, wouldn't it?
 
 [01:37:06] Ed Dames:  
-At one time, it was extremely highly classified. And I'll skirt one particular issue here in order so I don't get myself thrown in the slammer. So remember the Trident missile program.
+At one time, it was extremely highly classified. Extremely highly classified. And I'll skirt one particular issue here in order so I don't get myself thrown in the slammer. So remember the Trident missile program.
 
 [01:37:21] Art Bell:  
 Sure.
@@ -1967,7 +1967,7 @@ So I can't be accused of you know not being forthright in terms of you know givi
 Okay, all right, we'll leave it there.
 
 [02:39:10] Ed Dames:  
-Now had I never been exposed to those projects and bleeps on them, if I were only to remote view them, then I could talk to you about them.
+Now had I never been exposed to those projects and briefed on them, if I were only to remote view them, then I could talk to you about them.
 
 [02:39:23] Art Bell:  
 Is that a project you could take on from a remote viewing perspective only, or would-
@@ -1985,7 +1985,13 @@ Some of my students-
 Yeah.
 
 [02:39:30] Ed Dames:  
-Some of my students could do it and then talk to you. They could do it because I would have plausible denial. My students could remote view the target and talk to you and say they got this for remote viewing.
+Some of my students could do it and then talk to you. They could do it. Because I would-
+
+[02:39:35] Art Bell:  
+All right.
+
+[02:39:36] Ed Dames:  
+I would have plausible denial. My students could remote view the target and talk to you and say they got this for remote viewing.
 
 [02:39:43] Art Bell:  
 Can I give you a remote viewing target? I would really love to have you go after.
@@ -2741,9 +2747,27 @@ Right.
 Can they actually get control of that psychic ability and begin to manage it?
 
 [03:24:43] Ed Dames:  
-Not without training, Art. Otherwise, we would have used them to support military operations, but it didn't work because the psychic was not able to focus on the target and hold it. And most importantly, right, right, the natural psychic did not know when their imagination was beginning to infiltrate and overlay the data, and that's the most important thing. Didn't know when they lost the target.
+Not without training, Art. Otherwise, we would have used them to support military operations, but it didn't work because the psychic was not able to focus on the target and hold it. And most importantly,
 
-[03:25:06] Caller 6:  
+[03:24:55] Art Bell:  
+Right, right.
+
+[03:24:56] Ed Dames:  
+The natural psychic did not know when their imagination was beginning to infiltrate and overlay the data, and that's
+
+[03:25:03] Art Bell:  
+Sure.
+
+[03:25:03] Ed Dames:  
+The most important thing.
+
+[03:25:04] Art Bell:  
+Yeah, I can understand.
+
+[03:25:04] Ed Dames:  
+They didn't know when they lost the target.
+
+[03:25:06] Art Bell:  
 Yeah, I can understand.
 
 [03:25:07] Ed Dames:  
@@ -2945,7 +2969,7 @@ All right. Well, the answer to that is no, ma'am. But if you know, you never kno
 Hello. How's it going tonight, Art?
 
 [03:31:56] Art Bell:  
-It's going okay. Where are you?
+It's going okay. Where are- Where-
 
 [03:31:57] Caller 11 (Mike):  
 How's it going, Ed? Hey, I had one question. I'm Mike from Yakima.

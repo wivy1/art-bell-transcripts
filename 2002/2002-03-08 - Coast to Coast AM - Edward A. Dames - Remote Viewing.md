@@ -565,16 +565,25 @@ Actually, that that's something really that's that pushes the envelope to as far
 But I mean, just as a general principle to give you. There are a lot of things about even my future right now that I don't want to know.
 
 [00:46:35] Edward A. Dames:  
-That's a good answer.
+That's a good answer, Art.
 
 [00:46:36] Art Bell:  
 That's the truth.
 
+[00:46:36] Edward A. Dames:  
+I accept that.
+
 [00:46:37] Art Bell:  
-The truth.
+It's the truth.
 
 [00:46:38] Edward A. Dames:  
-I accept it. But much of what we do is not future related or predictive. We of course come from an arena where predictive intelligence is so very important, and especially establishing a potential enemy's intent.
+I accept it.
+
+[00:46:39] Art Bell:  
+Now-
+
+[00:46:39] Edward A. Dames:  
+But much of what we do is not future related or predictive. We of course come from an arena where predictive intelligence is so very important, and especially establishing a potential enemy's intent.
 
 [00:46:53] Art Bell:  
 Of course.
@@ -1103,11 +1112,14 @@ So the source was a microbe, and the microbes were in the pipes somewhere in a p
 [01:26:31] Art Bell:  
 Huh.
 
-[01:26:33] Art Bell:  
+[01:26:33] Edward A. Dames:  
 So it was the milk.
 
+[01:26:35] Art Bell:  
+The milk.
+
 [01:26:35] Edward A. Dames:  
-The milk. Yeah, but the milk was tainted not because of the cow itself. Art. It was the pipes in the processing plant were not clean.
+Yeah, but the milk was tainted not because of the cow itself, Art. It was the pipes in the processing plant were not clean.
 
 [01:26:46] Art Bell:  
 And you think this will be found out and?
@@ -2076,7 +2088,7 @@ Glenn Kimball emailed me, very nice email, and asked me if I might want to parti
 Well, I don't either. Ed, is it easy to look back? Is it is easy or easier to look back than it is to look forward, or is it equally easy, or hard?
 
 [02:26:10] Edward A. Dames:  
-It's no, it's not equal. Events that haven't the sort of an event horizon that exists going forward in time for remote viewers, that doesn't exist in the past. If we can effectively use, let's say, a team of six remote viewers to look at an and they describe an event in the future, let's say an explosion somewhere, then that event is usually a fait accompli. It's going to happen. Other otherwise, I would say that things are sometimes fuzzy in the future unless they're very big
+It's no, it's not equal. Events that haven't- There's sort of an event horizon that exists going forward in time for remote viewers, that doesn't exist in the past. If we can effectively use, let's say, a team of six remote viewers to look at an and they describe an event in the future, let's say an explosion somewhere, then that event is usually a fait accompli. It's going to happen. Other otherwise, I would say that things are sometimes fuzzy in the future unless they're very big
 
 [02:26:48] Art Bell:  
 And not as fuzzy in the past.
@@ -2373,10 +2385,19 @@ I don't have time.
 That's what I was afraid of. Number.
 
 [02:37:51] Edward A. Dames:  
-I don't have time. There's too many books out there, and you know, the time that to break away to do something like that from the kinds of things that I do does take a lot of time.
+I don't have time. There's too many books out there, and you know, the time that it- to break away to do something like that from the kinds of things that I do-
+
+[02:38:02] Art Bell:  
+Does take a lot of time, yeah.
 
 [02:38:03] Edward A. Dames:  
-Yeah. Yeah. I mean, I'm not interested. I'm just not interested.
+Yeah, and I mean, I'm not interested.
+
+[02:38:04] Art Bell:  
+All right.
+
+[02:38:04] Edward A. Dames:  
+I'm just not interested.
 
 [02:38:05] Caller 16 (Robert):  
 Could I go to Mel's Holes? Number one, have you well have you thought about especially the second one? And the second thing I'd like to respect that would be the mentioning of the two packages of 1943 FDR

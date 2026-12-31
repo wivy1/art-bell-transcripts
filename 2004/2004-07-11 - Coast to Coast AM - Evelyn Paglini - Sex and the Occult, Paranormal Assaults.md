@@ -69,10 +69,16 @@ I had a cat who is she's about 18 years old now.
 Mm-hmm.
 
 [00:24:36] Caller 1 (Joy):  
-And she recently moved, and she finally went outside a couple of times, and then she just didn't come back one evening, and I was just totally distressed. But she's one of those cats that just always like to be outside at night, so you have to let her out, you know.
+And she recently moved, and she finally went outside a couple of times, and then she just didn't come back one evening, and I was just totally distressed. But she's one of those cats that just always like to be outside at night, so you have to let her out, you know. And-
 
 [00:24:54] Art Bell:  
-And we don't let ours out. Ours are house cats; they're totally. You know, we take them out on the porch and let them sniff the air once in a while. Right. That's it.
+We don't let ours out. Ours are house cats; they're totally. You know, we take them out on the porch and let them sniff the air once in a while, but-
+
+[00:25:02] Caller 1 (Joy):  
+Right.
+
+[00:25:03] Art Bell:  
+That's it.
 
 [00:25:04] Caller 1 (Joy):  
 Well, this is kind of out in the country, and so she's she loves it out there. But anyway, she disappeared, and we waited about four or five days, and finally just decided we had to go find another cat.
@@ -123,7 +129,13 @@ Yeah, it's sort of like setting things up. It's getting people prepared for some
 Do you remember when a certain general a long time ago stepped in front of national television and said, "Well, I'm in charge here at the White House now"?
 
 [00:28:10] Caller 2 (Blair):  
-Oh, sure, that was during the Reagan. Yeah,
+Oh, sure.
+
+[00:28:11] Art Bell:  
+You do, yeah.
+
+[00:28:11] Caller 2 (Blair):  
+That was during the Reagan- Yeah.
 
 [00:28:14] Art Bell:  
 Yeah. Well, you know, you can imagine this sort of thing in a Central American country where, you know, those who run it are shuffled in and out on a somewhat regular basis, and sometimes "out" means all the way out, out of office, out of life, you know, altogether, and administrations change like that. But that's just not something that Americans can even consider, you know, like waking up one morning and seeing some general saying, "Well, I'm in charge here now at the White House. We're going to be running things the military way from now on." Oh boy! East of the Rockies, you're on the air. Hello.
@@ -522,7 +534,13 @@ That's right.
 And it's incredible because it's where we were living was 4.5 hours northwest of Edmonton.
 
 [00:40:57] Art Bell:  
-Look, sir, it's the Midwest weather pattern moving north. Right. That's what's happening.
+Look, sir, it's the Midwest weather pattern moving north.
+
+[00:41:02] Caller 10 (Dave):  
+Right.
+
+[00:41:03] Art Bell:  
+That's what's happening.
 
 [00:41:04] Caller 10 (Dave):  
 Yeah, like I don't think they've ever had one that far north, especially up in that area.
@@ -1095,10 +1113,10 @@ Oh.
 And I have for the last 45 years.
 
 [01:18:33] Art Bell:  
-Well, of course, you've been dead center in the middle of it, but the average citizen doesn't, for the most part, hear a word about this. I mean, unless they're hearing this program tonight, Evelyn, I can guarantee that last little ritual you took us through. Most people haven't heard about it. I guarantee, or at least I.
+Well, of course, you've been dead center in the middle of it, but the average citizen doesn't, for the most part, hear a word about this. I mean, unless they're hearing this program tonight, Evelyn, I can guarantee that last little ritual you took us through. Most people haven't heard about it. I guarantee, or at least I- Maybe I sh-
 
 [01:18:51] Evelyn Paglini:  
-Maybe they don't know the actual ritual unless they're a practitioner, but they know the outcome because it's either them or a loved one that it's been worked upon.
+They don't know the actual ritual unless they're a practitioner, but they know the outcome because it's either them or a loved one that it's been worked upon.
 
 [01:19:03] Art Bell:  
 It mentions in your bio that you're a spiritual warrior. That's one aspect of what you do.
@@ -1791,10 +1809,28 @@ You gave us an example of how you would attract somebody, whether they wanted it
 Again, if I had more information, I could make it more specific.
 
 [01:59:58] Art Bell:  
-All right. Right now, just grab a-
+All right.
+
+[01:59:58] Evelyn Paglini:  
+Right now-
+
+[01:59:59] Art Bell:  
+Just grab a-
 
 [02:00:00] Evelyn Paglini:  
-I'm grabbing. I'm saying it. All right. Right now, what I would say just to lessen it immediately is, I would first of all get some either rose geranium or some rosemary essential oil, some protection oil. They can also use some viper grass and some boldo leaves and some ivy. These are all protectants. They can use, believe it or not, some sea salt. Even saltpeter will do if they can get their hands on some black salt. That would be excellent. If they can get, if depending on their tradition and their belief, some holy water and sprinkle it around the bed. If they can use, what is very good is to take one of the essential oils I mentioned to draw a circle and place a cross in the center, a four quadrant cross, on the headboard of the bed or on the wall behind it. And if they would state out loud and very firmly that there is no evil or negativity that can cross this barrier, and I mean with power and gusto. And then, if they would square off the bed with what I had mentioned, either the sea salt, saltpeter, or black salt, an excellent silver sage would be good. That would do a cleansing of that environment of that area, especially the bedroom, because they're being attacked at night when they are asleep. And so, what you want to do is put up barriers.
+I'm grabbing.
+
+[02:00:00] Art Bell:  
+Yeah.
+
+[02:00:00] Evelyn Paglini:  
+I'm saying it.
+
+[02:00:01] Art Bell:  
+All right.
+
+[02:00:01] Evelyn Paglini:  
+Right now, what I would say just to lessen it immediately is, I would first of all get some either rose geranium or some rosemary essential oil, some protection oil. They can also use some viper grass and some boldo leaves and some ivy. These are all protectants. They can use, believe it or not, some sea salt. Even saltpeter will do if they can get their hands on some black salt. That would be excellent. If they can get, if depending on their tradition and their belief, some holy water and sprinkle it around the bed. If they can use, what is very good is to take one of the essential oils I mentioned to draw a circle and place a cross in the center, a four quadrant cross, on the headboard of the bed or on the wall behind it. And if they would state out loud and very firmly that there is no evil or negativity that can cross this barrier, and I mean with power and gusto. And then, if they would square off the bed with what I had mentioned, either the sea salt, saltpeter, or black salt, an excellent silver sage would be good. That would do a cleansing of that environment of that area, especially the bedroom, because they're being attacked at night when they are asleep. And so, what you want to do is put up barriers.
 
 [02:01:44] Art Bell:  
 Yeah. So this spirit or this whatever it is coming at you, perhaps can't get across this barrier, can't get past this circle. Is it like a physical barrier to a spirit?
@@ -1956,10 +1992,10 @@ Do you think it was the loss of fear, or do you think it was your extreme will? 
 Oh, you betcha! I mean, it was a choice. I you know it was either or sit back and be a victim of this, or you know believe in my faith that I had. You know, listen to Evelyn because she's just amazing. She's absolutely amazing in what she does. She I knew she knew what she was talking about. I knew that if I was going to listen to anybody, I listened to her with this, and this was going to get me through it.
 
 [02:14:12] Art Bell:  
-I'm sure the world is going to think this is a setup, and it totally is.
+I'm sure the world is going to think this is a setup, and it totally isn't. It just-
 
 [02:14:15] Caller 11:  
-You know it. It is there is, and we all know that there's reasons for everything. And for me to get through,
+You know what? It's- There is- And we all know that there's reasons for everything. And for me to get through,
 
 [02:14:21] Art Bell:  
 Yes.
@@ -2220,13 +2256,19 @@ Yes.
 Please let those people know out there, men and women. You did not ask for this. You did not attract this. You did not invite this. You did not will it to come to you. Because see, that's what most of the people out there face when they're trying to explain it to someone else. They say, "Well, you must have invited it."
 
 [02:23:55] Caller 13:  
-Yes, you're.
+Yes, you're right.
 
 [02:23:55] Evelyn Paglini:  
 Or you must have attracted it. Did you?
 
 [02:23:58] Caller 13:  
-No, I no. This is not something I was looking for. No one would. I was just trying to develop myself psychically because I do have some psychic abilities and you're right. I should have been around somebody who knew a lot more and who could have guided me through this and given me some warning and-
+No, I no. This is not something I was looking for. I was just try-
+
+[02:24:01] Evelyn Paglini:  
+No one would.
+
+[02:24:03] Caller 13:  
+I was just trying to develop myself psychically because I do have some psychic abilities and you're right. I should have been around somebody who knew a lot more and who could have guided me through this and given me some warning and-
 
 [02:24:14] Evelyn Paglini:  
 Correct. More guidance and more discipline.
@@ -2457,10 +2499,16 @@ I've been pulled out of my body as well, like the other caller was stating. So t
 Well, again, if it is happening at night, they have to get at you, and if you put up barriers, then you're going to either lessen or completely diffuse that part of it. If they're attacking you elsewhere during the day, then you're going to have to come up with other means.
 
 [02:37:12] Caller 15:  
-Right. Now, well.
+Right. Now, well, it-
 
 [02:37:13] Evelyn Paglini:  
-That's why each case is different. That's why I need to talk to the person because I can't design something for you unless I know all the particulars.
+That's why each case is different. That's why I need to talk to the person.
+
+[02:37:17] Caller 15:  
+Right.
+
+[02:37:17] Evelyn Paglini:  
+Because I can't design something for you unless I know all the particulars.
 
 [02:37:22] Caller 15:  
 I mean, my children have seen the entity during the day.
@@ -2613,7 +2661,13 @@ Yeah, oh yeah,
 The air is knocked out of you. Except you know, I wasn't. She didn't hit me in the stomach. That didn't happen. But I had that feeling, and then the emotional feeling. The best way I can describe it is a shift in polarity in my body throughout my whole body. That's the best way I could describe it. I don't know how else to.
 
 [02:43:28] Art Bell:  
-Well, the punching is coming here. Punch in the stomach is certainly graphic. I had those when I was a kid, and all the air is gone, and you can't take any air in, and it's extremely frightening. And you had that, right?
+Well, the punch in the stomach is-
+
+[02:43:28] Caller 18 (Bob):  
+Communicate that to her.
+
+[02:43:30] Art Bell:  
+Yeah, the punch in the stomach is certainly graphic. I had those when I was a kid, and all the air is gone, and you can't take any air in, and it's extremely frightening. And you had that, right?
 
 [02:43:39] Caller 18 (Bob):  
 So, I mean, I felt this physical and psychic experience that, you know, like I said, this complete shift in polarities. That the only way I can describe it, and I just wanted to ask her if she could make sense out of this experience for me.

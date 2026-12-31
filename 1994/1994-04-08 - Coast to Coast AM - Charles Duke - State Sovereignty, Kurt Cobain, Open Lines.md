@@ -633,16 +633,19 @@ At the point where the federal government says, "Well, okay, we just won't send 
 Well,
 
 [00:59:00] Charles Duke:  
-I think by doing that, the dispute would be settled. I don't think the federal government wants to challenge this anywhere along the way, and so in my
+I think by doing that, the dispute would be settled. I don't think the federal government wants to challenge this anywhere along the way, and so in my view-
 
 [00:59:10] Art Bell:  
-All representative, I don't know what choice they're going to have if they don't stop it with you where it is beginning, then is it not likely to, as you've already pointed out with all the inquiries, spread like wildfire? And then where are those bureaucrats going to be?
+Oh, oh, Representative, I don't know what choice they're going to have if they don't stop it with you where it is beginning, then is it not likely to, as you've already pointed out with all the inquiries, spread like wildfire? And then where are those bureaucrats going to be?
 
 [00:59:26] Charles Duke:  
 Well, that's for them to figure out. I, you know, I really don't care where they are. Most of them are, I consider to be in the federal bully class, and so they're of no consequence. I just don't pay any attention to them.
 
+[00:59:40] Art Bell:  
+Uh-huh.
+
 [00:59:40] Charles Duke:  
-We do. We really don't have to. You see, we have sovereign powers as a state, guaranteed by our United States Constitution. And I'm not willing to say, well, let's just ignore that Tenth Amendment. That's baloney. We have a way of taking that amendment out. If Congress doesn't think it belongs, then let them put a measure out for the states to ratify.
+We do- we really don't have to. You see, we have sovereign powers as a state, guaranteed by our United States Constitution. And I'm not willing to say, well, let's just ignore that Tenth Amendment. That's baloney. We have a way of taking that amendment out. If Congress doesn't think it belongs, then let them put a measure out for the states to ratify.
 
 [01:00:03] Art Bell:  
 All right. What
@@ -694,8 +697,11 @@ Well, you know, I think what I was looking for was a strong message to Congress,
 
 And even though I think a number of states are considering adopting that resolution, I wanted to find a way before we get to that. Let's try to exercise all of our options that we have available to us.
 
+[01:04:48] Art Bell:  
+Hear, hear. Hear-
+
 [01:04:49] Charles Duke:  
-Here, we haven't done everything positive we can do before we just tear the whole darn thing down. And so, you know, I'm I think any reformation of borders by the United States would put us at risk from a number of other countries around the world. And I think that would be a very tenuous time. So I'm trying to find a way.
+We haven't done everything positive we can do before we just tear the whole darn thing down. And so, you know, I'm I think any reformation of borders by the United States would put us at risk from a number of other countries around the world. And I think that would be a very tenuous time. So I'm trying to find a way.
 
 Look, there's nothing wrong with our Constitution. There's really nothing wrong with our system of government. There's a lot wrong with the people that's in it, and there's a lot wrong with the way the power has been distributed around the country. If we can redistribute this and get it on a more normal and what I would consider regular footing, then I think we have a chance of holding this country together and being the dominant country we have a destiny to be.
 
@@ -872,10 +878,10 @@ Yes, but if the federal government began to move in on you, I'm sure that you wo
 Well, you know, she says the buck stops with her, and I'm more than happy to hand it to her. I think she deserves it very much, and I hope she has some comments about this because I think the people are ready to say, Janet Reno, maybe you should read the Constitution before you profess to tell us about it.
 
 [01:18:41] Art Bell:  
-On the wild,
+On the wild-
 
 [01:18:42] Charles Duke:  
-This isn't different. You know, this isn't rocket science, Art.
+This isn't diffi- You know, this isn't rocket science, Art.
 
 [01:18:45] Art Bell:  
 I understand.
@@ -2423,7 +2429,7 @@ But there you go. There is apparently some sort of description of grunge. Well, 
 On the toll-free line, you're on the air. Hello.
 
 [02:35:42] Caller 31 (Bill):  
-All right, Bill in Phoenix. Good evening.
+Art, Bill in Phoenix. Good evening.
 
 [02:35:44] Art Bell:  
 Ah, good evening to you.
@@ -2806,13 +2812,19 @@ Well, we don't.
 I just heard on the news that they say that he left a suicide note.
 
 [02:51:42] Art Bell:  
-Right. Do you think? Do you think it'll be released?
+Right.
+
+[02:51:42] Caller 36 (Damian):  
+And-
+
+[02:51:42] Art Bell:  
+Do you think? Do you think it'll be released?
 
 [02:51:44] Caller 36 (Damian):  
 Well, they said so on the news that they've already released some of what it's on.
 
 [02:51:48] Art Bell:  
-And what? What are the?
+And what? What are the contents?
 
 [02:51:49] Caller 36 (Damian):  
 They said it's mostly him saying how much he loves his wife and his kid.
@@ -3095,10 +3107,10 @@ Oh, Dexter Yard.
 Yeah, you better believe it.
 
 [03:01:27] Art Bell:  
-He's quite a guy.
+He's quite a guy, isn't he?
 
 [03:01:28] Caller 42:  
-My son and he are personal friends are both the same age, and in fact, I repaired some equipment for his fertilizer to fertilize those beautiful carnations.
+In fact, my son and he are personal friends. They're both the same age, and in fact, I repaired some equipment for his fertilizer to fertilize those beautiful carnations.
 
 [03:01:40] Art Bell:  
 Well, it is everything I say it is.

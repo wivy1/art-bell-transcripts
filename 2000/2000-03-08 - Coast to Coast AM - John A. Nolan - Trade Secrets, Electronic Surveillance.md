@@ -1912,6 +1912,9 @@ They'd be knocking on my door, and they've done it plenty of times in the past. 
 [01:42:28] Caller 8 (Dago Dave):  
 Hey, Art.
 
+[01:42:29] John A. Nolan:  
+Ah.
+
 [01:42:29] Art Bell:  
 No, I'm serious about that.
 

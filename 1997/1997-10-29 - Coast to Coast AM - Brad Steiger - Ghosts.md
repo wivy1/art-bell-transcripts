@@ -994,11 +994,17 @@ First-time caller line, you're on the air with Brad Steiger. Good morning.
 [01:39:46] Caller 1 (John):  
 Good morning, Art. Good morning, Brad.
 
+[01:39:47] Art Bell:  
+Where are-
+
+[01:39:47] Brad Steiger:  
+Morning.
+
 [01:39:48] Art Bell:  
 Where are you, sir?
 
 [01:39:48] Caller 1 (John):  
-I'm. This is John, and I'm in Bend, Oregon.
+I'm- This is John, and I'm in Bend, Oregon.
 
 [01:39:51] Art Bell:  
 Okay. Well,
@@ -1334,16 +1340,43 @@ Oh, okay.
 In my near death experience and my first my ministry, so to speak, began in that hospital when the nuns asked me to testify or to help the grieving parents at the deathbed side of their daughter.
 
 [02:03:41] Caller 3:  
-Oh, okay. Because I was kind of wondering because I was, you know, kind of wanting to know a couple things, you know, about biblical things about the abominable church sitting upon seven hills and the-
+Oh, okay. Because I was kind of wondering because I was, you know, kind of wanting to know a couple things, you know, about biblical things about the abominable church sitting upon seven hills and-
+
+[02:03:56] Brad Steiger:  
+Mm-hmm.
+
+[02:03:57] Caller 3:  
+The, uh-
+
+[02:03:59] Art Bell:  
+Must be-
+
+[02:03:59] Caller 3:  
+The man-
 
 [02:03:59] Art Bell:  
 Must be talking about the Vatican, huh?
+
+[02:04:01] Caller 3:  
+Um-
 
 [02:04:02] Brad Steiger:  
 You're talking in the Book of Revelation.
 
 [02:04:04] Caller 3:  
-Yeah, also about the guy with the mark of the beast upon his brow. You know, the Catholic Church in Rome sits upon seven hills.
+Yeah, also about the guy with the mark of the beast upon his-
+
+[02:04:09] Brad Steiger:  
+Mm-hmm.
+
+[02:04:09] Caller 3:  
+Brow, you know,
+
+[02:04:09] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[02:04:10] Caller 3:  
+The Catholic Church in Rome sits upon seven hills.
 
 [02:04:13] Art Bell:  
 Yeah, there you are. Okay, well, I don't know what to say about that. I was at the Vatican here a couple of weeks ago, and it didn't seem too abominable. As a matter of fact, I actually got to see the Pope. It was really incredible.
@@ -1630,8 +1663,8 @@ Yeah.
 [02:15:13] Brad Steiger:  
 Or, oh, oh, um-
 
-[02:15:15] Caller 4 (Jan):  
-Almost like-
+[02:15:16] Caller 4 (Jan):  
+It's almost like-
 
 [02:15:16] Brad Steiger:  
 What's it called? There's a clothing design, or you sometimes see something on Turkey's rugs sometimes. You see paisley, paisley prints where it kind of swirls around.

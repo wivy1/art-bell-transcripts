@@ -2206,10 +2206,10 @@ Yes, sir.
 So not in full waking life. You've never time traveled in waking life.
 
 [02:23:23] Caller 40 (Mike):  
-Well, that's a matter of perspection. But you know, like you said in your previous shows, you know, it's like you know who you are in like another person, another life. You know, you could name everything that happened, and you know, I'm just wondering what else you have to say about that. You know, because
+Well, that's a matter of perspection. But you know, like you said in your previous shows, you know, it's like you know who you are in like another person, another life. You know, you could name everything that happened, and you know, I'm just wondering what else you have to say about that. You know, because I-
 
 [02:23:48] Art Bell:  
-What I have to say, okay, I'm moving on because I'm looking for time travelers who are going to tell me things, not ask me things. You're on the air. This is Dark Matter. Hello.
+What I have to say? Okay, I'm moving on because I'm looking for time travelers who are going to tell me things, not ask me things. You're on the air. This is Dark Matter. Hello.
 
 [02:23:59] Caller 41:  
 Art Bell, Mega Roswells to you. How are you tonight?

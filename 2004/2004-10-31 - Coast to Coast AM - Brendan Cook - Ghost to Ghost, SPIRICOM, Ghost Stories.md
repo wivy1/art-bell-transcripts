@@ -1445,7 +1445,13 @@ Well, I know what it was. I you know you have experience like that, and you star
 Yes.
 
 [02:00:17] Caller 16 (Chris):  
-And it was what they call for a male, it's a succubus or a succubine. For a woman, it's an incubine.
+And it was what they call for a male, it's a succubus or a succubine.
+
+[02:00:23] Art Bell:  
+Yes.
+
+[02:00:23] Caller 16 (Chris):  
+For a woman, it's an incubine.
 
 [02:00:24] Art Bell:  
 Right.

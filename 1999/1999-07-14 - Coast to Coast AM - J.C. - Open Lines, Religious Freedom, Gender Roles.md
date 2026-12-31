@@ -536,7 +536,13 @@ What?
 "You're preaching hate." He said, "You're preaching hate."
 
 [00:15:10] J.C.:  
-I have love. I am not preaching hate to anyone. I'm- Tough love is not hate,
+I have love. I am not preaching hate to anyone. I'm-
+
+[00:15:14] Caller 2 (Mark):  
+Let me-
+
+[00:15:14] J.C.:  
+Tough love is not hate,
 
 [00:15:16] Caller 2 (Mark):  
 Let me explain.
@@ -773,10 +779,22 @@ J.C., have you ever gotten back to the Book of Isaiah? And I paraphrase when it 
 That's the final days of Armageddon, and the days when things will be backwards and everything will be wrong. Women are not to be the rulers. See, women, like I'm trying to say-
 
 [00:20:52] Art Bell:  
-So you're not really into goddesses, are you?
+So you're not really-
+
+[00:20:52] J.C.:  
+See- What?
+
+[00:20:53] Art Bell:  
+You're not really into goddesses, are you?
 
 [00:20:55] J.C.:  
-No. God is a man. God is not a mother.
+No.
+
+[00:20:57] Caller 5:  
+Well-
+
+[00:20:57] J.C.:  
+God is a man. God is not a mother.
 
 [00:20:59] Caller 5:  
 J.C., how about religious freedom? Didn't you know that-
@@ -868,11 +886,17 @@ Do you give up, caller?
 [00:22:52] J.C.:  
 Eve was weak.
 
-[00:22:54] Caller 5:  
-Oh no, not at all.
+[00:22:53] Caller 5:  
+No. Oh no, not at all. I think-
 
 [00:22:55] J.C.:  
-And it's her weakness that got us in trouble. She said, "Come on over here, bite the apple." And when we did, ooh. And you know, I want to say another thing. This rise of femininity has given- And Jerry Falwell pointed out that this Lilith Fair is going across the countryside with a bunch of rampaging lesbians.
+And it's her weakness that got us in trouble. She said, "Come on over here, bite the apple."
+
+[00:23:00] Caller 5:  
+I think there is-
+
+[00:23:01] J.C.:  
+And when we did, ooh. And you know, I want to say another thing. This rise of femininity has given- And Jerry Falwell pointed out that this Lilith Fair is going across the countryside with a bunch of rampaging lesbians.
 
 [00:23:11] Caller 5:  
 Well, I-
@@ -935,10 +959,10 @@ That program.
 Tell him to shut up a second.
 
 [00:24:09] J.C.:  
-That program is so demeaning to families! One of the most demeaning programs ever on television!
+That program is so demeaning to families! One of the most demeaning programs that was ever on television!
 
 [00:24:12] Art Bell:  
-J.C.! J.C., damn it!
+J.C.! J.C.! J.C., damn it!
 
 [00:24:15] Caller 6 (Paula):  
 Anyways, Art, I have some questions for you.

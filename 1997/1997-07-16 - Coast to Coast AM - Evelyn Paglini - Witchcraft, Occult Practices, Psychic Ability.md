@@ -323,7 +323,13 @@ Of course.
 So therefore, it is called sympathetic. We were talking about imitative, was the wax figure that you dress and you put a picture on and make look like the person that you are going to be working on the subject. Sympathetic is that which is in sympathy with the body, and so therefore you want the hair,
 
 [00:31:48] Art Bell:  
-Okay? The first, excuse me, I'm sorry to interrupt, Evelyn. The first, you said you make a representation of that person.
+Okay, the first-
+
+[00:31:49] Evelyn Paglini:  
+Fingernails or unwa-
+
+[00:31:49] Art Bell:  
+Excuse me. I'm sorry. Sorry to interrupt, Evelyn. The first, you said you make a representation of that person.
 
 [00:31:55] Evelyn Paglini:  
 Yes.
@@ -1082,15 +1088,21 @@ All right, here we go.
 Money's power.
 
 [01:48:53] Art Bell:  
-Yeah, it is. You're damn right, it is. First-time caller line. You're on the air with Evelyn Paglini. Hello. Hello.
+Yeah, it is. You're damn right, it is. First-time caller line. You're on the air with Evelyn Paglini. Hello.
 
-[01:49:02] Caller 1:  
+[01:49:01] Caller 1:  
 Hello.
 
 [01:49:02] Art Bell:  
-Yeah. Where are you?
+Hello.
 
 [01:49:03] Caller 1:  
+Yeah.
+
+[01:49:03] Art Bell:  
+Where are you?
+
+[01:49:04] Caller 1:  
 I'm in Madera, California.
 
 [01:49:05] Art Bell:  
@@ -1112,22 +1124,40 @@ There are excellent books out there, and just because you can't find a coven, th
 Evelyn, it's not like you can open the yellow pages under covens, you know.
 
 [01:50:30] Evelyn Paglini:  
-Right, right.
+Right.
+
+[01:50:31] Art Bell:  
+And just find one.
+
+[01:50:31] Evelyn Paglini:  
+Right, but you can-
 
 [01:50:32] Art Bell:  
-How? Just as a matter of curiosity,
+How? Just as a matter of curiosity.
 
-[01:50:34] Evelyn Paglini:  
-Psychology and organizations and paranormal organizations and find them.
+[01:50:33] Evelyn Paglini:  
+Under parapsychology and organizations and paranormal organizations and find them.
 
 [01:50:38] Art Bell:  
-So they are. They are. They can be located. You've just got to know where to look. All right. That young fellow was 16 years of age. Again, referring back to the craft and to many, many stories of poltergeists and unusual activity, things flying through the air, weird stuff going on. It seems like young people, particularly young women, girls, seem to have an aura of power about them. Is there anything to that?
+So they are. They are. They can be located.
+
+[01:50:41] Evelyn Paglini:  
+Yes, they can.
+
+[01:50:41] Art Bell:  
+You've just got to know where to look. All right. That young fellow was 16 years of age. Again, referring back to *The Craft*-
+
+[01:50:47] Evelyn Paglini:  
+Mm-hmm.
+
+[01:50:48] Art Bell:  
+And to many, many stories of poltergeists and unusual activity, things flying through the air, weird stuff going on. It seems like young people, particularly young women, teenage girls, seem to have an aura of power about them. Is there anything to that?
 
 [01:51:08] Evelyn Paglini:  
 Yes, very much so. We are definitely raising our vibration and our consciousness. Latent psychic ability, which all people have, is rising to the surface. Many people have been having precognition. They have been having very intuitive and prophetic dreams, and so therefore our sixth sense or our insight or second sight is rising to the surface by leaps and bounds, and the younger generation is showing it even more profusely.
 
 [01:51:37] Art Bell:  
-A wild card line. You're on the air with Evelyn Paglini, doctor. Actually, welcome to the program. Where are you, please?
+Mm-hmm. A wild card line. You're on the air with Evelyn Paglini, doctor. Actually, welcome to the program. Where are you, please?
 
 [01:51:45] Caller 2:  
 Yes.
@@ -2407,7 +2437,7 @@ That is right. You are sending off. See, the body, the aura, sends off a vibrati
 All right, first-time caller line. You're on the air with Doctor Paglini. Good morning.
 
 [03:14:28] Caller 24:  
-Good morning to you, or good morning, Doctor.
+Good morning to you, Art. Good morning, Doctor.
 
 [03:14:31] Art Bell:  
 Where are you?

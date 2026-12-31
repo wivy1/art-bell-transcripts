@@ -347,10 +347,10 @@ He would have told me if he allowed her to leave. She, I am not evil for one thi
 So you speak personally with God, do you?
 
 [00:30:15] Caller 5 (J.C.):  
-Yes, we there's briefings daily.
+Yes, we- there's briefings daily. Sometimes
 
 [00:30:19] Art Bell:  
-Briefings
+Briefings?
 
 [00:30:19] Caller 5 (J.C.):  
 Up to the minute.
@@ -362,10 +362,10 @@ Really?
 Yes.
 
 [00:30:23] Art Bell:  
-You must have some sort of direct communication.
+You must have some sort of s-
 
-[00:30:24] Caller 5 (J.C.):  
-He reveals to me the new revelation, which like Mr. Falwell refused to accept it, so he's in hell. Pat Robertson's a good guy. I'm working on him, but he's going to go to hell, and so Brother Michael Dimond's going to go to hell. Everybody who doesn't accept my new revelation because I talk directly with the Lord, our God.
+[00:30:23] Caller 5 (J.C.):  
+Well, I- direct communication. He reveals to me the new revelation, which like Mr. Falwell refused to accept it, so he's in hell. Pat Robertson's a good guy. I'm working on him, but he's going to go to hell, and so Brother Michael Dimond's going to go to hell. Everybody who doesn't accept my new revelation because I talk directly with the Lord, our God.
 
 [00:30:47] Art Bell:  
 I'm. You were, you were, you were, hey, J.C., you were really wearing out your fingers trying to get on with Brother Dimond, weren't you?

@@ -1117,10 +1117,22 @@ Kumusta.
 Está bien.
 
 [02:27:38] Caller 6:  
-Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz has any chance of maybe becoming a presidential candidate for the 2016s? Man, candidate, yeah.
+Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz has any chance of maybe becoming a presidential candidate for the 2016s?
+
+[02:27:52] John Hogue:  
+Oh, candidate, yes.
 
 [02:27:53] Art Bell:  
-Third party, but a presidential. Maybe of that third party you talked about.
+Third party.
+
+[02:27:53] John Hogue:  
+Candidate, yes, but a president, no.
+
+[02:27:55] Art Bell:  
+Maybe of that third party you talked about.
+
+[02:27:57] John Hogue:  
+Yeah.
 
 [02:27:57] Caller 6:  
 Right, I just thought with maybe you know some of the stuff he's done lately, and just you know might put him over the top like Obama did in the previous. And then my other question was about Earth changes. Just, I'm not a big believer in global warming. I think I personally think it has more to do with the way the world works to begin with. But I've always been interested in the predictions of Earth changes and leading up to the end days.

@@ -155,10 +155,10 @@ Well, this will help you folks if you have the dish system or Direct TV or RCA, 
 Because the beams are very narrow.
 
 [00:11:45] Art Bell:  
-And this is
+And this is-
 
 [00:11:46] Richard C. Hoagland:  
-High-powered information.
+That's how you communicate high-power information.
 
 [00:11:48] Art Bell:  
 That's right. It's even more critical when you're dealing with something that far away.
@@ -277,9 +277,6 @@ It might be useful to ask him about this.
 [00:18:35] Art Bell:  
 No, indeed. We're at the bottom of the hour, so hold it right there. Richard C. Hoagland is here, and we'll be right back.
 
-[00:18:44] Unknown Speaker 1:  
-In World War II, victory dep-
-
 [00:18:46] Art Bell:  
 NASA Administrator Dan Goldin announced an investigation Tuesday that will examine the space agency's entire Mars program, and could delay upcoming missions. Scientists, again, I'm reading from CBS, presume the spacecraft is on the surface of Mars in a sort of safe mode hibernation. And Richard C. Hoagland just said the fix is in, and obviously, Richard, that's a very provocative statement. People want to know what you mean.
 
@@ -350,10 +347,10 @@ And the high leverage of space technology. I mean, I have worked with people for
 Well, there's another thing I want to ask you about.
 
 [00:26:01] Richard C. Hoagland:  
-And nothing has happened on that.
+And that- and nothing has happened on that.
 
 [00:26:03] Art Bell:  
-Well, exactly. In other words, Congress gave NASA a mandate a long time ago to begin privatizing space, and NASA, with very, very few exceptions, has not fulfilled that mandate at all.
+Well, exactly. In other words, Congress gave NASA a mandate a long time ago to begin privatizing space, and NASA, with very, very few exceptions, has not fulfilled that mandate at all. They-
 
 [00:26:19] Richard C. Hoagland:  
 Not only that, but it has also curtailed and choked off, and censored and sat upon all of the various private efforts, some of which I have been involved with, like Jerry Hudson, who tried to build a private rocket ship to basically take payloads into orbit much cheaper than NASA. NASA is a hundred pound gorilla. It has stifled competition. It does not want anybody to play in its sandbox, and yet it isn't playing in its sandbox, at least in a way that we can appreciate, because there is some kind of internal war. There's some kind of internal thing going on between the left hand and the right hand, and neither group wants us to know that it exists. So the good guys, as I'll call them, they aid and abet the conspiracy. They aid and abet the criminal activity because they don't also want us to realize that there is this incredible dissension within the ranks for control of who is going to own space and who's going to own and have access to the information, the real information.
@@ -1704,7 +1701,7 @@ Unless the bad-
 says we're going to go back now and analyze this, he's whistling up whatever because there's nothing to analyze.
 
 [01:58:26] Caller 3 (Bill):  
-What do you think of the possibility that MPO, the polar lander, flew over Cydonia, got real close-up pictures of the fort, et cetera, et cetera. Landed relatively near Cydonia, sent back the signal via Mars Climate Orbiter, and the bad guys got real super duper close-ups of the fort and everything.
+What do you think of the possibility that MP, um, the polar lander, flew over Cydonia, got real close-up pictures of the fort, et cetera, et cetera. Landed relatively near Cydonia, sent back the signal via Mars Climate Orbiter, and the bad guys got real super duper close-ups of the fort and everything.
 
 [01:58:42] Richard C. Hoagland:  
 Technically, it is feasible. Whether it happened, I mean, I have no way of knowing. But technically, what you are describing could have been done.
@@ -1833,7 +1830,7 @@ You're it.
 Good.
 
 [02:04:15] Caller 4:  
-Yeah, I was off the air for a little while there, so I probably missed some key important details here. But I'd like to fill you guys in on some. I mean, I listen to your show, man. I know about the aliens and whatnot, and I think it's kind of a moot point. But they have the Martian lander, the Martians, you know. I mean, we grabbed all theirs. What else are they going to do? Jeez, I mean, come on. That's just you know like about the easiest thing to think of.
+Yeah, I was off the air for a little while there, so I probably missed some key important details here. But I'd like to fill you guys in on some. I mean, I listen to your show, man. I know about the aliens and whatnot, and I think it's kind of a moot point. But they nabbed the Martian lander, the Martians, you know. I mean, we grabbed all theirs. What else are they going to do? Jeez, I mean, come on. That's just you know like about the easiest thing to think of.
 
 [02:04:40] Richard C. Hoagland:  
 Well, now wait a minute. Let's let's look at this carefully. If that's true-

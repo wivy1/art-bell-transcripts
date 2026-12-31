@@ -1489,11 +1489,32 @@ Otherwise, I'm kind of with you that an active human brain can probably draw fro
 [01:36:52] Melvin Morse:  
 Yeah.
 
+[01:36:53] Art Bell:  
+Uh, and-
+
 [01:36:53] Melvin Morse:  
 Well, like we're talking about with ghosts.
 
 [01:36:54] Art Bell:  
-But what I'm searching for here, Doctor, is consciousness after death. Consciousness after death, and contemporary information that's relayed. Well, it goes a pretty long way toward proving that. So that's the kind of research I would like to see, and I'm sure you would like to be convinced of.
+But what I'm searching
+
+[01:36:55] Melvin Morse:  
+Yeah.
+
+[01:36:55] Art Bell:  
+for here, Doctor, is consciousness after death.
+
+[01:36:58] Melvin Morse:  
+Yeah.
+
+[01:36:58] Art Bell:  
+Consciousness after death, and contemporary information that's relayed. Well, it goes a pretty long way toward proving that. So
+
+[01:37:09] Melvin Morse:  
+Yeah.
+
+[01:37:09] Art Bell:  
+that's the kind of research I would like to see, and I'm sure you would like to be convinced of.
 
 [01:37:14] Melvin Morse:  
 Correct, but that research, to my knowledge, does not exist today. You have people that I think demonstrate that kind of thing, but I don't know. You know, you just always wonder. You know, whereas I think if it could be reliably replicated in a laboratory setting. Now there is one interesting piece of research. I'm sure you're familiar with Dean Radin out of the University of Nevada, Las Vegas.
@@ -1709,7 +1730,13 @@ Not at all, because listen to the end of the story.
 Okay.
 
 [01:51:03] Melvin Morse:  
-So we the house we had bought it from an old woman who had lived there her whole life. So we thought that of course you know she had died and her ghost lived in this house. Yes. Well, it turns out she was still alive, Art. We were haunted, not by a ghost, but we were haunted by the pattern of her life. That you know every day at ten o'clock or every night at ten o'clock she would get out of bed, walk across the floor, open the closet door, put back her slippers, walk back and get back in bed, and we were haunted by a pattern, by a pattern of being. We, but she was still alive.
+So we the house we had bought it from an old woman who had lived there her whole life. So we thought that of course you know she had died and her ghost lived in this house.
+
+[01:51:12] Art Bell:  
+Yes.
+
+[01:51:13] Melvin Morse:  
+Well, it turns out she was still alive, Art. We were haunted, not by a ghost, but we were haunted by the pattern of her life. That you know every day at ten o'clock or every night at ten o'clock she would get out of bed, walk across the floor, open the closet door, put back her slippers, walk back and get back in bed, and we were haunted by a pattern, by a pattern of being. We, but she was still alive.
 
 [01:51:38] Art Bell:  
 Awfully, awfully, awfully good point, doctor. So you were haunted by the imprinted pattern of her life.
@@ -2408,10 +2435,16 @@ I certainly agree with that. I think you know Christian de Duve is a Nobel Prize
 Okay, now I got you locked in, doctor.
 
 [02:27:35] Melvin Morse:  
-Oh no, I agree with that exactly,
+Yeah, but-
 
-[02:27:37] Art Bell:  
-Caller, remember exactly where you are, and doctor, remember how locked in you were, and we'll break here, and come right back and continue this. Both of you hold on. From the high desert, this is Coast to Coast AM and I'm Art Bell.
+[02:27:35] Art Bell:  
+Oh, no, not-
+
+[02:27:36] Melvin Morse:  
+I agree with that.
+
+[02:27:36] Art Bell:  
+Not exactly. Caller, remember exactly where you are, and doctor, remember how locked in you were, and we'll break here, and come right back and continue this. Both of you hold on. From the high desert, this is Coast to Coast AM and I'm Art Bell.
 
 [02:29:07] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2606,13 +2639,16 @@ Yes, and I- the other-
 But, but, but, but by percentage, how many people get to have this experience that we're getting so excited about?
 
 [02:39:29] Caller 8:  
-Well, Art, here's something-
+Well, Art, here's something else I-
 
 [02:39:30] Art Bell:  
 By your own stats, Doc, pretty few.
 
+[02:39:33] Melvin Morse:  
+Well, yeah.
+
 [02:39:34] Caller 8:  
-Here's something else I'd like to point out that I am a Christian and I believe that way. However, near-death experiences is not confined to Christians. Not just Christians come back. I've heard Jews come back. I've heard Blacks come back.
+Art, here's something else I'd like to point out that I am a Christian and I believe that way. However, near-death experiences is not confined to Christians. Not just Christians come back. I've heard Jews come back. I've heard Blacks come back.
 
 [02:39:48] Art Bell:  
 Sure, sure.

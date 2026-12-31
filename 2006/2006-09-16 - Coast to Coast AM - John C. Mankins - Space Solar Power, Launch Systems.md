@@ -98,7 +98,7 @@ I have been touched by an alien.
 Ah, you've been touched by an alien. All right. Well, let's expand on that. How, pray tell, did you get to the position where you were touched by an alien?
 
 [00:29:58] Caller 2:  
-Well, I was in lived in Idyllwild, which is a mile high in the mountain above Palm Springs, for 19 years. And in 2001, between April and May, I was feeling very weak. And I was out on my carport at night, and I was calling on God really hard to help me. And a while later, I heard a shout up the road. It sounded like a woman shouting. And after a little bit longer, some footsteps. Heard footsteps coming down the road. And my friend Brian, who was in the Marine Corps in Vietnam, a Vietnam veteran, he was with me at the time. And we was out enjoying the night out in front of the house, and when she came down the road, and I shined my flashlight on her. It was a woman, and she said, "When I shined my flashlight on her, who's there?" And I turned it off and didn't say nothing. So she said, "Who's there again?" And Brian, the Vietnam veteran, told her, "Well, we live here." And yeah, then I said, "Well, we live here, yep." And she acted like she was gonna go on, but she turned and said, "Could I get a cigarette?" And I'm kind of cheap giving out my cigarettes because it costs so much. But Brian says, "Go ahead, give her one." So I gave
+Well, I was in lived in Idyllwild, which is a mile high in the mountain above Palm Springs, for 19 years. And in 2001, between April and May, I was feeling very weak. And I was out on my carport at night, and I was calling on God really hard to help me. And a while later, I heard a shout up the road. It sounded like a woman shouting. And after a little bit longer, some footsteps. Heard footsteps coming down the road. And my friend Brian, who was in the Marine Corps in Vietnam, a Vietnam veteran, he was with me at the time. And we was out enjoying the night out in front of the house, and when she came down the road, and I shined my flashlight on her. It was a woman, and she said, when I shined my flashlight on her, "Who's there?" And I turned it off and didn't say nothing. So she said, "Who's there?" again. And Brian, the Vietnam veteran, told her, "Well, we live here." And yeah, then I said, "Well, we live here, yep." And she acted like she was gonna go on, but she turned and said, "Could I get a cigarette?" And I'm kind of cheap giving out my cigarettes because it costs so much. But Brian says, "Go ahead, give her one." So I gave
 
 [00:31:26] Art Bell:  
 You want to hear something really stupid?
@@ -443,7 +443,13 @@ Oh, it's true. But it would almost take some kind of a you know one in a trillio
 But okay, well, so did you argue even all that just said you were basically arguing against it, but perhaps not for that reason.
 
 [01:05:49] John C. Mankins:  
-But you should well just because even if it's an infinitesimal risk, that doesn't mean you should take it needlessly. And if you've got really good other options, especially options that could be cheaper, like solar arrays have become much, much cheaper in recent years. Then you should use those other options. They're if they're safer and they're viable and they're also cheaper, then you should use them.
+But you should well just because even if it's an infinitesimal risk,
+
+[01:05:54] Art Bell:  
+Mm.
+
+[01:05:54] John C. Mankins:  
+That doesn't mean you should take it needlessly. And if you've got really good other options, especially options that could be cheaper, like solar arrays have become much, much cheaper in recent years. Then you should use those other options. They're if they're safer and they're viable and they're also cheaper, then you should use them.
 
 [01:06:13] Art Bell:  
 Well, certainly I agree with that, and I think most people do. What- are these deep space examinations of places where we've only got 10% of the light, let's say, so important as to even take that small risk?
@@ -740,7 +746,13 @@ It turns out that you burn about 10 times more fuel to get the first 1,000 feet 
 So you would-I'm trying to imagine what something like this would look like.
 
 [01:32:18] John C. Mankins:  
-Oh, it would look a lot like a very large version of some of these new linear motor roller coaster rides, where you'd have a long stretch and you'd have a track, a carriage that would run on a very large stretch of electromagnetic track, maglev track, like a maglev train, and on it you would have the rocket. And it would-
+Oh, it would look a lot like a very large version of some of these new linear motor roller coaster rides, where you'd have a long stretch and you'd have a track, a carriage that would run on a very large stretch of electromagnetic track, maglev track, like a maglev train,
+
+[01:32:37] Art Bell:  
+Right. Right.
+
+[01:32:38] John C. Mankins:  
+And on it you would have the rocket. And it would accelerate.
 
 [01:32:41] Art Bell:  
 That's absolutely fascinating. So how far would this thing move such a vehicle before the vehicle had to start its own propulsion?
@@ -1288,6 +1300,9 @@ Well, the reason I asked that is you were talking earlier about smaller objects 
 [02:13:58] John C. Mankins:  
 It would depend on whether or not you could get enough power to get a meaningful payload up there. It's a challenge. It's a challenge. The these modular robots that we were talking about earlier, they tend to you know sort of be really successful if it's sort of human size and larger, so like 100 kilograms, 100 pounds to 1,000 pounds, the kinds of light craft that Leik was looking at are much, much smaller.
 
+[02:14:27] Art Bell:  
+Okay. First time -
+
 [02:14:28] John C. Mankins:  
 They're like Mylar balloons. They're a little bit like Mylar balloons that are pushed or accelerated by a beam of light, a laser beam.
 
@@ -1466,7 +1481,13 @@ Hi, Art. Hi, John. This is Jeff calling from North Carolina. My question to you 
 Now, clearly, if the just going to the latter one, since the U.S. has invested tens of billions of dollars in this orbiting research laboratory, it seems somewhat penny-wise and pound-foolish, not to make the modest additional investments that are needed to use the space station to do the kind of research that it's capable of doing. So, obviously, I think that there needs to be an adequate investment in space station-based research. In terms of which kind that I think is going to be most profitable, I think I have to admit that I'm biased. As I said, I'm a physicist. My background is largely in the engineering sciences, not in the in biomedical sciences. So my own tendency is to look for the biggest value to come from the use of the space station as an engineering test facility, as a place where we can go and try out really exciting new technologies with the opportunity to tinker with them, and with a relatively low marginal cost, and to do so very quickly, and to do it in space, the biomedical research I think is going to be good. It's going to be useful and interesting. I don't know whether or not protein crystal growth per se will be that profound on the laboratory.
 
 [02:28:50] Art Bell:  
-Yeah, let me ask you a very I'm sorry, a very loaded question, John. Let's assume that we did not have the International Space Station where it is now; that there was nothing there, and that you, for example, were going in front of a congressional committee, and you were asked to provide good, solid reasoning why we should begin to build the space station at perhaps $100 billion or more cost? Could you justify it? Would you justify it, or would you argue against it?
+Yeah, let me ask you a very I'm sorry, a very loaded question, John.
+
+[02:28:56] John C. Mankins:  
+Mm-hmm.
+
+[02:28:57] Art Bell:  
+Let's assume that we did not have the International Space Station where it is now; that there was nothing there, and that you, for example, were going in front of a congressional committee, and you were asked to provide good, solid reasoning why we should begin to build the space station at perhaps $100 billion or more cost? Could you justify it? Would you justify it, or would you argue against it?
 
 [02:29:27] John C. Mankins:  
 If you were starting from scratch, I would argue for a space station. But I would I personally would probably argue for a space station along more modular lines. So you one in which you would build multiple copies of similar modules, rather than the current architecture from the early '80s. So I would make the argument for a space station. So I don't think I don't but I don't think the cost would need to be as high as it is. It in fact has turned out to be. The line of arguments I would probably make would involve all of the new technologies that I need to demonstrate and to do so cost effectively. Things like electric propulsion and advanced robotics and in space power systems and the fact that I can use the space station as a as an engineering research laboratory and as a test bed for all of these individual experiments. And when I put them all together, the net cost the total cost of the collection of experiments is going to be much, much cheaper than if I had to fly each one individually.
@@ -1583,10 +1604,10 @@ I do.
 And what is on that website?
 
 [02:37:13] John C. Mankins:  
-There's a - and in fact, I had an update to the one that's listed on your - and the question: What the hell did I do?
+There's a - and in fact, I had an update to the one that's listed on your - and the question: What the hell did I do with -
 
 [02:37:22] Art Bell:  
-Our website.
+Our website?
 
 [02:37:23] John C. Mankins:  
 The one that you had listed on your website is a link actually to my consulting site,

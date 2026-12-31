@@ -251,7 +251,13 @@ It didn't notice us.
 It didn't notice you?
 
 [00:28:01] Caller 4:  
-No, it just on with its own business, like we weren't even there. And then, you know, me and my friends, we were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." But then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?
+No, it just-
+
+[00:28:01] Art Bell:  
+Huh.
+
+[00:28:02] Caller 4:  
+On with its own business, like we weren't even there. And then, you know, me and my friends, we were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." But then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?
 
 [00:28:32] Art Bell:  
 Okay, well, again, that's very much like, in some ways, like what I was talking about, what the last caller was talking about. It may well be that there is something in another dimension, and it may not actively be entering our dimension. It may not even know it's here, though. On occasion, when we get these reports of things that are kind of like shadow people, if you want to call them that, when they notice that they have been seen, it scares the hell out of them, and they just take off like bunny rabbits, or and or disappear. So, what these things are, we have no way of knowing. It's just that everybody, so many people, keep seeing them. West of the Rockies, you're on the air.
@@ -347,7 +353,13 @@ Huh?
 That's not PC. So it was horrible, huh?
 
 [00:33:00] Caller 6:  
-It was horrible, and you know what I did? I eventually broke out of being frozen from my sleep paralysis, and I reached out and I grabbed it between my hands, and it felt like when you take two magnets and hold them together, how do you get that pressure thing? That's he felt like between my hands, and I threw it off of me, and she flew up into the corner of the room and sat up there and laughed at me.
+It was horrible, and you know what I did? I eventually broke out of being frozen from my sleep paralysis, and I reached out and I grabbed her between my hands, and it felt like when you take two magnets and hold them together, how do you get that pressure thing?
+
+[00:33:13] Art Bell:  
+Yikes.
+
+[00:33:13] Caller 6:  
+That's he felt like between my hands, and I threw it off of me, and she flew up into the corner of the room and sat up there and laughed at me.
 
 [00:33:22] Art Bell:  
 My God, how do you know all this was not some artifact of your sleep condition? You're, I mean, you're really sure it happened, right?
@@ -910,7 +922,13 @@ Oh, I don't think so. I mean, it's an actual mechanism. It's something that you 
 Almost every scientist that I have the honor to interview doesn't believe in God. How about you?
 
 [01:06:36] Jennifer Ouellette:  
-I call myself an agnostic. I'm a little unusual in that I had a very religious upbringing. I was raised by evangelical Christians, so I actually do, yeah. I actually do have a very extensive knowledge of the Bible, and I have a great deal of respect for people who believe, for people who have faith. I don't confuse it with science. To me, those are two very, very different things. And I finally just had, I think, to get to the point where I could be honest with myself and say, you know, this really isn't real to me the way it is. Say for my parents, it is real to them. I believe it's real to them. For me, it just isn't. And I feel that what's more important is that you be honest with where you stand, and that you don't disparage people who maybe believe differently from you.
+I call myself an agnostic. I'm a little unusual in that I had a very religious upbringing. I was raised by evangelical Christians, so I actually do-
+
+[01:06:44] Art Bell:  
+Wow.
+
+[01:06:45] Jennifer Ouellette:  
+Yeah. I actually do have a very extensive knowledge of the Bible, and I have a great deal of respect for people who believe, for people who have faith. I don't confuse it with science. To me, those are two very, very different things. And I finally just had, I think, to get to the point where I could be honest with myself and say, you know, this really isn't real to me the way it is. Say for my parents, it is real to them. I believe it's real to them. For me, it just isn't. And I feel that what's more important is that you be honest with where you stand, and that you don't disparage people who maybe believe differently from you.
 
 [01:07:21] Art Bell:  
 Oh, not at all, not at all. But with respect to the actual question, the answer is no.
@@ -943,10 +961,16 @@ Okay, is there nothing in your science background that says, well, maybe conscio
 It is, you know, because I mean, if we accept that you know matter is neither created or destroyed, you know, our bodies may die, but something must continue, and I think that's kind of the root at the idea of you know the soul or whatever. I mean, people just have this; it's just impossible for them to conceive of the fact that that animating force doesn't go somewhere. But you're right. I mean, we don't know the first thing about consciousness, really.
 
 [01:10:22] Art Bell:  
-When we go,
+When we go to-
 
 [01:10:23] Jennifer Ouellette:  
-We can't emulate it in the lab. Or you know, our best artificial intelligence doesn't even come close.
+We can't emulate it in the lab. Or you know, our-
+
+[01:10:25] Art Bell:  
+Right.
+
+[01:10:25] Jennifer Ouellette:  
+Best artificial intelligence doesn't even come close.
 
 [01:10:29] Art Bell:  
 You're right, and when we go to an island somewhere or the deepest reaches of some continent where nobody's ever been before, we always find the natives worship something.
@@ -988,7 +1012,13 @@ I'm not sure. I'm not sure I would. I like the body. I like food. You know, I li
 Very well explained. Well, I'm not sure that we're all that far from it. The day may come when you know, with these new computers and all the rest of it, one day we may be able to virtually upload ourselves. And I wonder if everything would go, if our consciousness would, for example, go. I mean, we can copy a computer program, and we get a precise copy. So, wouldn't there come a time when we could virtually copy the brain?
 
 [01:14:43] Jennifer Ouellette:  
-Well, we know so little about the brain that not in my lifetime would be my guess. Although who knows the way computer technology is advancing. But that you know that would you know raise a very important issue. I mean, we talk in genetics about you know the dangers of cloning and you know we've managed to clone sheep and all these various things we haven't yet managed to clone a human but certainly people are worried about that. Pardon?
+Well, we know so little about the brain that not in my lifetime would be my guess. Although who knows the way computer technology is advancing. But that you know that would you know raise a very important issue. I mean, we talk in genetics about you know the dangers of cloning and you know we've managed to clone sheep and all these various things we haven't yet managed to clone a human but certainly people are worried about that.
+
+[01:15:06] Art Bell:  
+Are you sure?
+
+[01:15:08] Jennifer Ouellette:  
+Pardon?
 
 [01:15:09] Art Bell:  
 Are you sure?
@@ -2056,7 +2086,7 @@ I have medical records. Of course, I can't prove to you what I'm hearing. I'm no
 Okay, well, there's with no way to prove what's affecting you. I don't see how you can proceed. In other words, you there's got to be some science that says, right, here's the radiation that's affecting you. We can measure it. We can prove that it's affecting you biologically and move from there. But if you can't prove it, it's just an allegation. There are many people, Jennifer, who feel they're being affected by some sort of energy or some sort of sound, and who knows? Somebody probably is working on it, but proving it, I don't know.
 
 [02:25:48] Jennifer Ouellette:  
-Yeah, proving it is hard. I also know that you know there are certain you know neurological you know phenomenon or disorders or whatever where you know synesthesia and things like that, where people can like taste colors or something like that. I mean, these things can happen, and aural hallucinations are part of that. I mean, you can actually you know, to you it is real. I mean, you really are hearing these things. But whether someone is actually targeting your brain, as Art says, you would need to be able to identify the source and measure it and that sort of thing.
+Yeah, proving it is hard. I also know that you know there are certain you know neurological you know phenomenon or disorders or whatever where you know synesthesia and things like that, where people can like taste colors or something like that. I mean, these things can happen, and aural hallucinations are part of that. I mean, you can actually you know, to you it is real. I mean, you really are hearing these things. But whether someone is actually targeting your brain, again, as Art says, you would need to be able to identify the source and measure it and that sort of thing in order to have a case.
 
 [02:26:19] Art Bell:  
 Some neurological disorders would have you tasting metal.
@@ -2106,8 +2136,14 @@ Yeah, Turkey is correct. I'm here in Ankara.
 [02:27:54] Art Bell:  
 Really?
 
+[02:27:55] Caller 18 (Jim):  
+Yeah.
+
+[02:27:55] Jennifer Ouellette:  
+Wow.
+
 [02:27:56] Caller 18 (Jim):  
-Wow. And well, first off, thank you very much for doing your whole internet program. It's been about two and a half years since I've been able to listen to you.
+And well, first off, thank you very much for doing your whole internet program. It's been about two and a half years since I've been able to listen to you.
 
 [02:28:03] Art Bell:  
 Oh yes, you're in on the free weekend.
