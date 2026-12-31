@@ -1727,16 +1727,28 @@ Yeah, you got to talk right into that phone. That's what they make that mouthpie
 Okay, is it better?
 
 [02:10:10] Art Bell:  
-Oh, yeah, much better.
+Oh,
+
+[02:10:11] Albert Taylor:  
+Yes.
+
+[02:10:11] Art Bell:  
+Much better.
 
 [02:10:12] Caller 3:  
 Okay, I'm a little nervous.
 
-[02:10:13] Art Bell:  
+[02:10:13] Albert Taylor:  
 Oh, that's okay.
 
 [02:10:13] Caller 3:  
-Okay, but I do. Okay, I have been experiencing a certain kind of blowing up, like kind of. I can only describe it inside of my body, and it feels like someone's blowing into a balloon and just kind of blowing it up.
+Okay, but I do-
+
+[02:10:14] Albert Taylor:  
+Me too.
+
+[02:10:15] Caller 3:  
+Okay, I have been experiencing a certain kind of blowing up, like kind of. I can only describe it inside of my body, and it feels like someone's blowing into a balloon and just kind of blowing it up.
 
 [02:10:31] Art Bell:  
 Wow.

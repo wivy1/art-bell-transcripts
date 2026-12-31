@@ -3087,6 +3087,9 @@ So-
 [03:02:26] Mel Waters:  
 Oh gosh, I like that. That's great.
 
+[03:02:29] Art Bell:  
+W-
+
 [03:02:29] Mel Waters:  
 You said 1,600 feet?
 

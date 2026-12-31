@@ -178,7 +178,7 @@ That's correct. I think you serve a useful purpose, and I think that there are g
 Doctor, if these are relatively benign beings, then why are we shooting at their craft?
 
 [00:33:52] Steven M. Greer:  
-You know, I asked back in the early '90s. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, "Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, "It's just that simple. It's that stupid and that arrogant and that simple." And I said, "Are you got to be kidding?" He says, "No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when you're back without the gentleman George-
+You know, I asked back in the early '90s. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, "Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, "It's just that simple. It's that stupid and that arrogant and that simple." And I said, "Are you got to be kidding?" He says, "No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when your back was out. The gentleman George-
 
 [00:34:25] Art Bell:  
 Noory.

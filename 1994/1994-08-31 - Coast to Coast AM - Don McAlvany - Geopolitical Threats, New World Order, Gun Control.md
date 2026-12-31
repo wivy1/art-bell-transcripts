@@ -644,12 +644,18 @@ But what about the massive numbers of people we're talking about now that are no
 [01:12:29] Don McAlvany:  
 Well, I have a whole section in here on urban self-sufficiency and what you need to do as far as being armed in the city. How women should always carry a number ten pepper mace. What you need to do when you're in parking lots. You know, I list about or thirty different things if you can't leave that you need to do. As a matter of fact, twenty-eight to be exact. There's a great book I suggest, "The Urban Survival Handbook" by John "Lofty" Wiseman, who's a former chief survival trainer for the British SAS Special Air Service. And I give a lot of different advice for people if they have to live in the city. It's not the best, but I understand some people just can't move out. They can't afford to move out. They can't even afford to move out 40, 50 miles, 65 miles, like you and I have done. So I've got some. I think some constructive ideas there.
 
-If boy, I tell you what, if you live in the city, and this goes on to another area of self-sufficiency, firearm self-sufficiency is essential. Look at those poor idiots out in Los Angeles. Forgive me if you were not one of those idiots, but who were so ill prepared during the Los Angeles riots, they didn't have enough food to get through a weekend. They didn't have enough gasoline in their car to get out of town. They thought they could go to the local fast food place or the grocery stores, but they were either burned down, shut down. The employees didn't show up for work, and they hovered behind doors with baseball bats as the marauders came down the streets because they weren't armed.
+If boy, I tell you what, if you live in the city, and this goes on to another area of self-sufficiency, firearm self-sufficiency is essential. Look at those poor idiots out in Los Angeles. Forgive me if you were not one of those idiots, but who were so ill prepared during the Los Angeles riots, they didn't have enough food to get through a weekend. They didn't have enough gasoline in their car to get out of town. They thought they could go to the local fast food place or the grocery stores, but they were either burned down, shut down. The employees didn't show up for work.
 
-[01:13:52] Art Bell:  
-The threat of civilization is very tenuous and very thin, isn't it?
+[01:13:35] Art Bell:  
+That's right.
 
-[01:13:56] Don McAlvany:  
+[01:13:35] Don McAlvany:  
+And they hovered behind doors with baseball bats as the marauders came down the streets because they weren't armed. Now-
+
+[01:13:42] Art Bell:  
+The thread of civilization is very tenuous and very thin, isn't it?
+
+[01:13:46] Don McAlvany:  
 Indeed, it is. Indeed, it is.
 
 And and so, firearm self-sufficiency is. I think it's very important for you and I. We live in the country. We may want to hunt. We may want to protect our family. We, you know, as Thomas Jefferson said, you may even need those firearms for protection against tyranny and tyrants one day. But it's even more important if you live in the city and that you know how to use them. And so every family ought to have a minimum of a rifle, a shotgun, and a pistol.
