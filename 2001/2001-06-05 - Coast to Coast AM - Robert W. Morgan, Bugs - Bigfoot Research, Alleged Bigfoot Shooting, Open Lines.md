@@ -753,8 +753,11 @@ Right? So you-
 [00:55:50] Bugs:  
 And we all fired three times.
 
-[00:55:51] Robert W. Morgan:  
-So you guys are all 'Nam vets, right?
+[00:55:52] Art Bell:  
+So you-
+
+[00:55:52] Robert W. Morgan:  
+You guys are all 'Nam vets, right?
 
 [00:55:54] Bugs:  
 Right,

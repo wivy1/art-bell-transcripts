@@ -968,25 +968,43 @@ Remember now, there are limited resources; they don't have that. They don't have
 Maybe disasters like the Titanic planes that go down inexplicably.
 
 [01:56:42] Edward A. Dames:  
-No, I don't know. Penny ante stuff, Art?
+No.
+
+[01:56:42] Art Bell:  
+I don't know. I'm just-
+
+[01:56:42] Edward A. Dames:  
+Penny ante stuff, Art?
 
 [01:56:44] Art Bell:  
-Yeah, I'm just flailing around here. You asked me what I thought, and
+Yeah, I'm just flailing around here. You asked me what I thought, and-
 
-[01:56:48] Edward A. Dames:  
-That's penny ante stuff. No, there's. Aids successes have been war.
+[01:56:47] Edward A. Dames:  
+Yeah. That's penny ante stuff. No, their-
+
+[01:56:49] Art Bell:  
+AIDS.
+
+[01:56:49] Edward A. Dames:  
+Key successes have been war.
 
 [01:56:51] Art Bell:  
-Aids.
+AIDS.
 
 [01:56:52] Edward A. Dames:  
-No. War.
+No.
+
+[01:56:53] Art Bell:  
+War?
+
+[01:56:53] Edward A. Dames:  
+War.
 
 [01:56:54] Art Bell:  
-War. Okay.
+War. Okay, well-
 
 [01:56:55] Edward A. Dames:  
-Well. Because war is an excuse for anything on a mass scale, and there's a reason why war is important to them. Because war eventuates in extreme hatred, the hatred builds momentum, and it seizes, it lingers. The killing, the mass murders, the atrocities, the barbarism-they all lead to hate and lost souls. That war fosters the maximum amount, the maximum number of sinners. It dehumanizes. It snuffs out spirituality. It's far more than materialism does.
+War. Because war is an excuse for anything on a mass scale, and there's a reason why war is important to them. Because war eventuates in extreme hatred, the hatred builds momentum, and it seizes, it lingers. The killing, the mass murders, the atrocities, the barbarism-they all lead to hate and lost souls. That war fosters the maximum amount, the maximum number of sinners. It dehumanizes. It snuffs out spirituality. It's far more than materialism does.
 
 [01:57:28] Art Bell:  
 Okay, let's. It
@@ -1385,10 +1403,16 @@ I sure do.
 Yep, I think so too.
 
 [02:38:33] Art Bell:  
-But Satan, the entity Satan, a lot of people are going to be quite surprised that you said that, that you didn't say that Satan was more of a concept, but Satan is actually
+But Satan, the entity Satan, a lot of people are going to be quite surprised that you said that, that you didn't say that Satan was more of a concept, but Satan is actually-
 
 [02:38:46] Edward A. Dames:  
-An entity that is different than the devil. They are both angels. They are both very, very powerful angels.
+An entity. An entity that is different than the devil.
+
+[02:38:51] Art Bell:  
+Different-
+
+[02:38:51] Edward A. Dames:  
+They are both angels. They are both very, very powerful angels.
 
 [02:38:57] Art Bell:  
 Do they?
@@ -1505,13 +1529,19 @@ The end game is the soul. We're only around for wherever, whatever, however many
 So then, if what you have found of Satan and what can occur to our souls in the path of evil is true, then there really is no hell per se, is there?
 
 [02:56:11] Edward A. Dames:  
-Not in the traditional Christian
+Not in the traditional Christian-
 
 [02:56:14] Art Bell:  
-Sense description? In other words, a conscious torturing of what was this evil soul?
+Sense.
+
+[02:56:16] Edward A. Dames:  
+Description.
+
+[02:56:17] Art Bell:  
+In other words, a conscious torturing of what was this evil soul?
 
 [02:56:25] Edward A. Dames:  
-Well, that's real, but that exists right here on terror here
+Well, that's real, but that exists right here on terra firma.
 
 [02:56:31] Art Bell:  
 Here on Earth.

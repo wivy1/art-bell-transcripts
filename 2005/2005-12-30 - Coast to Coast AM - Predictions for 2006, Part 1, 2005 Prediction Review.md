@@ -508,7 +508,13 @@ I get the word impact, and I see a bullseye, and then I see two sets. I mean, th
 Wait a minute! I have something coming to me here. You still have dial-up for the internet, don't you?
 
 [00:33:49] Caller 10:  
-I'm cutting it off. I'm cutting it off.
+Yeah, I'm cutting it off.
+
+[00:33:51] Art Bell:  
+Yeah.
+
+[00:33:51] Caller 10:  
+I'm cutting it off.
 
 [00:33:53] Art Bell:  
 You ought to you should get high-speed internet.
@@ -3367,7 +3373,7 @@ But it's not only party. It's not Republican versus Democrat. It's the Democrati
 I see.
 
 [02:17:03] Caller 59 (Bruce):  
-The Republicans will be -
+The Republicans will be pretty much bystanders.
 
 [02:17:04] Art Bell:  
 All right, sir. I've got it. I've got it. Number 58. Democrats collapse, and if you think for one second that I believe that that's not a personal bias through and through, start to finish, obvious from the beginning, but nevertheless, I put it down. Hope you're happy. It's a wish, a hope, a dream, and I put it down for you. But it certainly was a near violation of the rules. East of the Rockies, you're on the air.

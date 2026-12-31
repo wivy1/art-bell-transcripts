@@ -161,7 +161,7 @@ Will it? Is it going to be better than the last one on UPN?
 Well, it's going to be. It's called UFOs in Our Skies. Of course, Phoenix will be shown and Mexico, and it's going to be a parade of UFO sightings worldwide over major cities, etc.
 
 [00:26:59] Art Bell:  
-Fritz, you'd be a good one. You ought to go up on my side. Do you have a computer, Fritz?
+Fritz, you'd be a good one. You ought to go up on my s- Do you have a computer, Fritz?
 
 [00:27:02] Caller 3 (Fritz):  
 No, I don't.
@@ -169,8 +169,14 @@ No, I don't.
 [00:27:03] Art Bell:  
 Oh, you don't have a computer?
 
-[00:27:06] Caller 3 (Fritz):  
-Not yet. Oh, I need one.
+[00:27:04] Caller 3 (Fritz):  
+Not yet.
+
+[00:27:05] Art Bell:  
+Oh.
+
+[00:27:05] Caller 3 (Fritz):  
+I need one.
 
 [00:27:06] Art Bell:  
 Well, I would like you to read this Sarah McClendon thing and see if you can pick out for me what apparently made a lot of people angry. I'm really curious about that.
@@ -521,7 +527,13 @@ There are many ways that this test could be, shall we say, skewed. All right.
 How?
 
 [00:52:44] Richard C. Hoagland:  
-Well, starting with pointing, Doctor Malin, who is the principal investigator now on this mission, Mars Surveyor, whose duplicate camera, the one that flew on Satellite Seven, as one of your callers said earlier, on Mars Observer five years ago, disappeared. Doctor Malin's sole prerogative in terms of his contract is to take these pictures. Now he has been telling us for years the extraordinary difficulties because the spacecraft doesn't have a scan platform. The camera cannot literally be pointed. What they're going to have to do to get pictures in this very intensive targeting mode that they now suddenly decided upon is to literally roll the entire spacecraft and point it either left or right, so that as it flies down across the Cydonia region, which is a region as large as the Bay Area up near San Francisco, 25 miles in the long section and maybe 10 miles in the cross section, he will attempt to scan a swath a strip of images across features of interest. And the face, of course, is only one of the features in this region.
+Well, starting with pointing, Doctor Malin, who is the principal investigator now on this mission, Mars Surveyor, whose duplicate camera, the one that flew on Satellite Seven, as one of your callers said earlier, on Mars Observer five years ago, disappeared. Doctor Malin's sole prerogative in terms of his contract is to take these pictures. Now he has been telling us for years the extraordinary difficulties because the spacecraft doesn't have a scan platform.
+
+[00:53:14] Art Bell:  
+Right.
+
+[00:53:14] Richard C. Hoagland:  
+The camera cannot literally be pointed. What they're going to have to do to get pictures in this very intensive targeting mode that they now suddenly decided upon is to literally roll the entire spacecraft and point it either left or right, so that as it flies down across the Cydonia region, which is a region as large as the Bay Area up near San Francisco, 25 miles in the long section and maybe 10 miles in the cross section, he will attempt to scan a swath a strip of images across features of interest. And the face, of course, is only one of the features in this region.
 
 [00:53:54] Art Bell:  
 It comes down precisely as I get my NOAA weather forecast pictures,
@@ -560,13 +572,13 @@ Do you have? Do we have in the private sector the ability to examine the photogr
 To a limited degree, and we'll get into the details of how that could be done. You know, as the evening progresses, before evening is over, probably toward the end of the second hour, because I don't want to do this while we still have New York and we have time for questions. I am going to make a major announcement from the Enterprise Mission. We have a, how should I say, something of a bombshell in terms of how we can test these images, how we can potentially enhance the percentages for an honest test as opposed to a dishonest test. But I want to wait till we do some background for people who have joined us in this search in this story till toward the end of the story before I lay that on everyone privately.
 
 [00:56:09] Art Bell:  
-Which we're not private right now.
+Which, we're not in private right now. We're on the radio.
 
-[00:56:10] Richard C. Hoagland:  
-Yeah, just between you and me, and between our friends.
+[00:56:11] Richard C. Hoagland:  
+Yeah, just between you and me and twenty million of our most intimate friends, yes.
 
-[00:56:13] Art Bell:  
-Yes, just think? In other words, there are two opportunities here. One, if you're right and they have known all along that this is not a natural object, this is an opportunity for them to blow the lid off everything. Disclosure time. Steve Bassett, you know, thinks it's going to happen.
+[00:56:12] Art Bell:  
+Yeah, just between you and- Just between you and me. What do you think? In other words, there are two opportunities here. One, if you're right and they have known all along that this is not a natural object, this is an opportunity for them to blow the lid off everything. Disclosure time. Steve Bassett, you know, thinks it's going to happen.
 
 [00:56:33] Richard C. Hoagland:  
 No, this is Stephen's model, which I do not agree with. I have documented, and I'm going to bring up expert testimony, including people like Stan McDaniel, later in the morning. I have documented, sadly, to my great dissatisfaction and an unpleasant reaction, a chain of lies and deception and malevolence on the part of certain people in NASA to hide the real space program, to hide the real data, going back now to the inception of the NASA program that we all have looked at. Against that backdrop, I do not see politically how they can possibly come clean at this point, because it is such a shattering paradigm shift. Now, in opposition, if I were to take the Devil's Advocate position, yes, I would say that if this represents a major policy change, if as some of our observers and our sources have hinted at that there has been a major rethinking at the highest levels, then I would have to bring up the potential reasons for that shift, and there are a couple of things that have happened in the last year could be a reason for a major reassessment of secrecy on this magnitude. But given the past track record of this agency,
@@ -830,10 +842,10 @@ No.
 Yes. No. Now, but I have never said what Dr. McDaniel said that I just quoted. NASA is about to commit the most egregious crime against science in the history of science.
 
 [01:17:58] Art Bell:  
-Well, that's what reminded me of the Planet of the-
+Well, that's what reminded me of the Planet of the Apes.
 
 [01:18:00] Richard C. Hoagland:  
-Well, what I have said very specifically, what I said at our press conference the morning or two after Mars Observer disappeared five years ago, and what I have consistently said on this show and all others, is that there is a there is an element in NASA that is entrenched, that has been there since the beginning, that has power, resources, is able to manipulate data, manipulate people, give the illusion of honesty and openness, and in fact has been carrying out a duplicitous agenda from the beginning. But that most of NASA, most of the currently dwindling 20,000 employees, of course, at all the NASA centers, are honest. Are honest and clueless as to the hidden agenda.
+Right. Well, what I have said very specifically, what I said at our press conference the morning or two after Mars Observer disappeared five years ago, and what I have consistently said on this show and all others, is that there is a there is an element in NASA that is entrenched, that has been there since the beginning, that has power, resources, is able to manipulate data, manipulate people, give the illusion of honesty and openness, and in fact has been carrying out a duplicitous agenda from the beginning. But that most of NASA, most of the currently dwindling 20,000 employees, of course, at all the NASA centers, are honest. Are honest and clueless as to the hidden agenda.
 
 [01:18:38] Art Bell:  
 But even having said all of that, Richard, if the deceit is coming from the very top, then it's got to be for a reason of that magnitude, and if not, then what?
@@ -995,7 +1007,7 @@ Okay.
 I mean that is absolutely correct. She reported it. It's widely known now. The president wanted to know about those two things.
 
 [01:38:18] Richard C. Hoagland:  
-When you look at the chronology, the thing that disturbs me mightily about the scenario you just laid out, that this would be Bill Clinton's access to history and it would make Lewinsky go away-
+When you look at the chronology, the thing that disturbs me mightily about the scenario you just laid out, that this would be Bill Clinton's access to history and it would make Lewinsky go away and all that.
 
 [01:38:29] Art Bell:  
 No, you laid it out. I just jumped on it.
@@ -2135,10 +2147,10 @@ Yeah, but you're making us not want to believe. Like, just close our minds off. 
 Well, you see, I differ with that. I differ strongly because when you see it, if it isn't honest, if it hasn't been an honest process to where you get to see it, how will you decide whether it's honest?
 
 [02:56:25] Caller 13:  
-Yes, but you
+Yes, but we should- Give us that option.
 
 [02:56:26] Richard C. Hoagland:  
-You will see on television, madam. You will see on television a picture, and NASA will come out and they will say this is a picture of Cydonia. You have no way of knowing whether it's Cydonia or Sheboygan. You haven't been there.
+In other words, you will see on television, madam. You will see on television a picture, and NASA will come out and they will say this is a picture of Cydonia. You have no way of knowing whether it's Cydonia or Sheboygan. You haven't been there.
 
 [02:56:39] Caller 13:  
 I know you haven't either. So let's give it a try.
@@ -2408,7 +2420,7 @@ Yeah, I was just going to say I was listening to your program until I don't know
 Did it sound to you like Richard was leaving God out of the equation?
 
 [03:09:32] Caller 17:  
-Well, beforehand, the beginning, you know, like some of the some sort of New Agey ideas, sort of thing.
+Well, beforehand, the beginning, you know, like some of the some sort of New Age-ish ideas, sort of thing.
 
 [03:09:39] Art Bell:  
 New Agey stuff, huh?
@@ -2599,17 +2611,26 @@ Well, you know what? He didn't break story, but that other reporter, whose name 
 [03:21:06] Art Bell:  
 Sarah McClendon.
 
+[03:21:06] Richard C. Hoagland:  
+Sarah McClendon.
+
 [03:21:07] Caller 19:  
-You know, she's breaking a story there. Oh, that was just getting swept. And if Sir, any other reporter is speaking up on this?
+You know, she's-
+
+[03:21:08] Richard C. Hoagland:  
+But that was an April Fool's joke.
+
+[03:21:09] Caller 19:  
+She's breaking a story there. Oh, that was just getting swept. And if Sir, any other reporter is speaking up on this?
 
 [03:21:14] Art Bell:  
-Yeah, yeah, yeah. Call her, call her, call her. You're absolutely right, Richard. That the press conference part of it was an April Fool's joke. The news release was not a joke.
+Yeah, yeah, yeah. Caller, you're- Caller, caller. You're absolutely right, Richard. That the press conference part of it was an April Fool's joke. The news release was not a joke.
 
 [03:21:23] Caller 19:  
-No, the news release is not a joke. No, I have to know it's for real.
+No, the news release is not a joke. No, I happen to know it's for real. But that's a White House correspondent.
 
-[03:21:27] Richard C. Hoagland:  
-But that's my point. My point is, given the Brookings history, if NASA is really serious about this, they have done no preparation at all of the general public, which contravenes 35 years of thinking we were going to hide under our beds and tear our sheets limb from limb.
+[03:21:26] Richard C. Hoagland:  
+But- My point. My point is, given the Brookings history, if NASA is really serious about this, they have done no preparation at all of the general public, which contravenes 35 years of thinking we were going to hide under our beds and tear our sheets limb from limb.
 
 [03:21:49] Art Bell:  
 Ooh, Richard jumping over on the Brookings side.

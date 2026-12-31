@@ -1193,10 +1193,28 @@ You get to know them pretty well, and you get to know what they can do. And so o
 And it makes sense to me. I mean, I know there are people who have the ability to either call up or communicate with those on the other side. There are some people who really can do that, and then there's a bunch of fakes. So-
 
 [01:36:17] Michael Lynch:  
-Yes, yes, yes. I agree. I agree. I'm right there with you. So I happen to have bumped into one. You know, as serendipity or synchronicity happens, I bumped into one, and she was just kind of you know a natural born. She was naturally born. This was the way she was all of her life. She was a registered nurse. She had become a certified hypnotherapist. She had her own client base and things like this. But she wasn't aggressively seeking clients. So I, after a situation, a period of kind of getting used to each other's methods of operation, we realized very quickly that we had to double up. So if I had one colleague who's a still photography specialist, someone else in the team had to become a specialist in still photography. If someone was a video editor and expert, someone else in the team had to. So we could always back each other up. But when it came to the psychic situation, we only had one, so we had to trust that one. Now I had a-
+Yes, yes, yes. I agree. I agree. I'm right there with you. So I happen to have bumped into one. You know, as serendipity or synchronicity happens, I bumped into one, and she was just kind of you know a natural born. She was naturally born. This was the way she was all of her life. She was a registered nurse. She had become a certified hypnotherapist. She had her own client base and things like this. But she wasn't aggressively seeking clients. So I, after a situation, a period of kind of getting used to each other's methods of operation, we realized very quickly that we had to double up. So if I had one colleague who's a still photography specialist, someone else in the team had to become a specialist in still photography. If someone was a video editor and expert, someone else in the team had to. So we could always back each other up. But when it came to the psychic situation, we only had one, so we had to trust that one. Now I had a physical-
 
 [01:37:29] Art Bell:  
-The proof is in the pudding, of course. So if your psychic can produce information saying, "Look, there's something here," and then you otherwise prove there is something there, pretty good.
+The proof is in the pudding, of course. So if-
+
+[01:37:31] Michael Lynch:  
+Yes.
+
+[01:37:32] Art Bell:  
+Your psychic can produce information saying, "Look, there's something here," and then you-
+
+[01:37:37] Michael Lynch:  
+Right.
+
+[01:37:37] Art Bell:  
+Otherwise prove there is something there-
+
+[01:37:39] Michael Lynch:  
+Yes.
+
+[01:37:39] Art Bell:  
+Pretty good.
 
 [01:37:41] Michael Lynch:  
 That's it. So when we go into a house, then she says there are six entities here, and I have videotaped or taken still photography and have captured four. I know we're in the ballpark. We're in the ballpark. You know what I'm saying? So if she says they've left the house, then we will go outside. And nine times out of ten, we were investigating a school. It's supposed to have been haunted. We get in there, we don't find anything. I'm with another team; they can't find anything, and I just say, "Okay, if they're not inside, they're outside." So we walk outside, and there they are-these orbs are right outside. We're not only getting them on still cameras; we're getting them on video equipment. We walk back in; they follow us back in, and there they are. So, so you know,

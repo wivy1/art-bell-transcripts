@@ -1379,10 +1379,22 @@ Has he ever heard of James P. Hogan, the writer that wrote "Inherit the Stars"?
 No, I haven't.
 
 [02:23:52] Caller 7 (Mike):  
-Okay. He wrote a very that book called "Inherit the Stars." That was all about a planet that's supposedly where the asteroid belt is was once a planet with humans on it, of course, and they became a space-faring race, and they moved in from there. After they blew up their own planet as a war-mongering people, they moved on to Mars and then colonized it. And then, of course, that lost its atmosphere. And then they had scientists or whatever on the moon, our moon, that was actually around their planet in the first place, and it kept moving toward until Earth grabbed it. Anyway, this whole story sounds like basically what you're talking about the aliens saying that they created us way back long, long, long before we were even on the Earth, and that's where we get our the so-called the pyramids and the statues on Easter Island and all the other, you know, the Atlantis story and all these kind of things. It makes more sense than what you're putting out there. Well, then of course, realizing that we're
+Okay. He wrote a very that book called "Inherit the Stars." That was all about a planet that's supposedly where the asteroid belt is was once a planet with humans on it, of course, and they became a space-faring race, and they moved in from there. After they blew up their own planet as a war-mongering people, they moved on to Mars and then colonized it. And then, of course, that lost its atmosphere. And then they had scientists or whatever on the moon, our moon, that was actually around their planet in the first place, and it kept moving toward until Earth grabbed it. Anyway, this whole story sounds like basically what you're talking about the aliens saying that they created us way back long, long, long before we were even on the Earth, and that's where we get our the so-called the pyramids and the statues on Easter Island and all the other, you know, the Atlantis story and all these kind of things. It makes more sense than what you're putting out there.
+
+[02:24:54] John Lear:  
+Well, that-
+
+[02:24:55] Caller 7 (Mike):  
+Of course, realizing that we're-
 
 [02:24:56] Art Bell:  
-Hold on, hold on, caller. Okay, John.
+Hold on, hold on, caller.
+
+[02:24:57] Caller 7 (Mike):  
+Okay.
+
+[02:24:58] Art Bell:  
+John.
 
 [02:24:58] John Lear:  
 That's possible. I wanted to comment on the pyramids. I spent 2 years in living in Cairo, 1981 and 1982, and in those days I was pretty well uninformed. And I remember crawling around the pyramids and looking at the absolutely enormity of them and how closely the stones fit. And that at that time I certainly believed that you know a thousand, a million Egyptians rolled them up on logs up there. And now I look back and I wondered how I could have been so stupid. You think that? I mean, it's just impossible.

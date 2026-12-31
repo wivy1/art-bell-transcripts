@@ -3113,13 +3113,10 @@ Hi, my name's Dorothy, and I'm calling from Philadelphia.
 Okay.
 
 [02:32:55] Caller 13 (Dorothy):  
-And my question is that two years ago I had breast cancer and I've since been cured. But before I was diagnosed, I would have these maybe two or three times experience with a man dressed in black with a big black hat and a black cape, and I thought I was crazy. But one time he was like coming at me, and the other time he was just standing there. But I could not. It would be after waking up, but I could not move. I was like paralyzed. I couldn't talk. And it was very scary. But ever since I you know was diagnosed and then cured, I haven't had any experiences like that. I've always had God in my life, and I feel that you know I'm not really afraid of them because it never hurt me. But you know, is this the same thing that you're talking about with?
+And my question is that two years ago I had breast cancer and I've since been cured. But before I was diagnosed, I would have these maybe two or three times experience with a man dressed in black with a big black hat and a black cape, and I thought I was crazy. But one time he was like coming at me, and the other time he was just standing there. But I could not. It would be after waking up, but I could not move. I was like paralyzed. I couldn't talk. And it was very scary. But ever since I you know was diagnosed and then cured, I haven't had any experiences like that. I've always had God in my life, and I feel that you know I'm not really afraid of them because it never hurt me. But you know, is this the same thing that you're talking about with the-
 
 [02:33:56] Thunder Strikes:  
-You know, this is the third or fourth time. This is one of the-
-
-[02:33:59] Art Bell:  
-Men in Black.
+No, this is the third or fourth time. This is one of the Men in Black.
 
 [02:34:01] Caller 13 (Dorothy):  
 And this is the thing that you can't talk about.
@@ -3127,8 +3124,17 @@ And this is the thing that you can't talk about.
 [02:34:04] Art Bell:  
 Not for the purposes of this program.
 
+[02:34:04] Thunder Strikes:  
+Not on this subject. I-
+
+[02:34:06] Art Bell:  
+Maybe another-
+
 [02:34:07] Thunder Strikes:  
-I don't know. I've had about the Men in Black from my military service, and maybe we'll do a whole another show on the Men in Black.
+I know a whole lot about the Men in Black from my military service, and-
+
+[02:34:10] Art Bell:  
+Maybe we'll do a whole 'nother show on the Men in Black.
 
 [02:34:14] Caller 13 (Dorothy):  
 Okay, and if I could just say one more thing, I think we've scared ourselves a little bit, but if we could just kind of move out, you know, from the shadow people into the light now, and talk about what we can do to stop it.
