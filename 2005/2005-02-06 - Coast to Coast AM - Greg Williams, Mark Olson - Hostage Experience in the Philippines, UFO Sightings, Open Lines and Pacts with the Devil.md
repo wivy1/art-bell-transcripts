@@ -606,7 +606,13 @@ I mean, you really caught this sucker dead on, didn't you?
 Yes, sir.
 
 [00:58:24] Art Bell:  
-Is there all right? Is there anything that you saw? I mean, the tape is self-evident. It's just self-evident, but is there anything that you saw? Boy, that is so convincing. Any, can you give us an idea of how far away this thing was from you?
+Is there - all right. Is there anything that you saw? I mean, the tape is self-evident.
+
+[00:58:29] Mark Olson:  
+Mm-hmm.
+
+[00:58:30] Art Bell:  
+It's just self-evident, but is there anything that you saw? Boy, that is so convincing. Any, can you give us an idea of how far away this thing was from you?
 
 [00:58:38] Mark Olson:  
 I'd say maybe a mile, if that. It was. It just came right over the mountain. The first thing it did was it came from behind the mountain and then went back down behind it again. Then it popped back up, and by that time I was ready with the camcorder, going, "What is that?" And as I videotaped this thing, it went straight up and then went right over my head.
@@ -741,7 +747,13 @@ Well, yeah, it was curiosity, and -
 Somebody says it's something. Says, "I'm Satan," and I mean, it's hard to imagine what you responded to that. I mean, what did you respond? I'm Satan, and you said?
 
 [01:03:29] Caller 2:  
-I said, "Well, I don't want anything to do with you." Oh, and he says, "But I can help you." I said, "Well, yeah, but you know, what do you want?"
+I said, "Well, I don't want anything to do with you."
+
+[01:03:31] Art Bell:  
+Oh.
+
+[01:03:33] Caller 2:  
+And he says, "But I can help you." I said, "Well, yeah, but you know, what do you want?"
 
 [01:03:38] Art Bell:  
 Ha! That's the right question.

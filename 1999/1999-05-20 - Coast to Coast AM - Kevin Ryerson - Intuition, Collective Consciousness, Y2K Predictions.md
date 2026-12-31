@@ -581,10 +581,10 @@ All right. Let me say this, caller.
 Yes.
 
 [01:07:17] Art Bell:  
-Before you go, I hope you're both right. How's that?
+Before you go, I hope you're both right. How's that? All right?
 
 [01:07:21] Caller 1 (David):  
-All right. Excellent.
+Excellent.
 
 [01:07:22] Kevin Ryerson:  
 Big enough world for that.

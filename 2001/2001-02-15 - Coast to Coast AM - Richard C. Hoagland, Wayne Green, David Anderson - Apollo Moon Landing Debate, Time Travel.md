@@ -938,7 +938,7 @@ Well, you know what? I'd like to have Wayne take a look at your point by point r
 Yeah,
 
 [00:41:15] Art Bell:  
-And then the next time I have Wayne on, which will be shortly, I'll ask him about that. And the next,
+And then the next time I have Wayne on, which will be shortly, I'll ask him about that. And the next time I-
 
 [00:41:22] Wayne Green:  
 I'll be glad to look at that.
@@ -1429,8 +1429,8 @@ Especially in view of what Ed Dames had to say, which was fascinating. No matter
 [01:24:20] David Anderson:  
 Our laboratories are located in Long Island, New York.
 
-[01:24:24] Art Bell:  
-Interesting place, actually. A lot of interesting and sometimes worrisome research is being done on Long Island, isn't it?
+[01:24:23] Art Bell:  
+Yeah. Interesting place, actually. A lot of interesting and sometimes worrisome research is being done on Long Island, isn't it?
 
 [01:24:32] David Anderson:  
 Well, yeah. I guess the Brookhaven Labs here sometimes get a lot of attention for different things. But actually, it's a pretty quiet place.
@@ -1565,7 +1565,13 @@ A time when you go across a boundary layer that has a time rate divergent diverg
 Oh my God, really? So in other words, at least visually, on occasion, the clock in the field to the eye disappears.
 
 [01:33:38] David Anderson:  
-That's correct. That's correct. Matter of fact, a lot of people. We started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we changed the time rate in one direction, the actual visible light would be Doppler down as it passed through the field, so the colors would start changing, and then eventually the light signals, the color, the visual optical image of that object passing through the field would be Doppler down so far or up so far that it would actually disappear, and the field would become black.
+That's correct. That's correct. Matter of fact, a lot of people. We started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it-
+
+[01:33:48] Art Bell:  
+Sounds like it, yeah.
+
+[01:33:49] David Anderson:  
+The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we changed the time rate in one direction, the actual visible light would be Doppler down as it passed through the field, so the colors would start changing, and then eventually the light signals, the color, the visual optical image of that object passing through the field would be Doppler down so far or up so far that it would actually disappear, and the field would become black.
 
 [01:34:16] Art Bell:  
 And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this, went, "Oh my God, look at that!" And then the next thing would have been, you would have wanted immediately to know is the object still physically there? Your answer is yes. How did you find that out?
@@ -1819,7 +1825,7 @@ I think eventually it will be seriously possible. I there's no reason why it wou
 Okay, fine, but you're not ruling out what I just said.
 
 [01:52:16] David Anderson:  
-I am not ruling out what you just said. There's no matter of fact. If any of us, it's kind of for us, it's the holy grail of spacetime physics to be able to actually jump into a field and
+I am not ruling out what you just said. There's no matter of fact. If any of us, it's kind of for us, it's the holy grail of spacetime physics to be able to actually jump into a field and speed your way into the future.
 
 [01:52:26] Art Bell:  
 Okay, doctor. Okay, doctor. If I were to do that, and now we'll enter the realm of speculation, specifying that having specified that, if I sat in this chair in the field and I went three years into the future, what would you see in the chair after I left?

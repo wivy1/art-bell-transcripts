@@ -97,7 +97,13 @@ So again, with regard to the nature of the communication. Do you, do you happen 
 That level of detail, I do not know, and all I do know is that it was confirmed as extraterrestrial, and that it was not just an isolated event, but they had a plethora of them, and that they were so numerous that that's when they began to have the external interference with the system that they were using.
 
 [00:16:22] Art Bell:  
-All I can tell you is that when I have the opportunity to interview people from SETI, they sound very sincere when they make the claim that there's really no way the way it's set up because they would need confirmation from other radio telescopes and other people prior to the ability to announcing anything. Right. And I, frankly, I'm like you. I have always questioned very carefully this whole concept that it would immediately be made public. What one would think it would be such a national security issue that there's no way in hell it would be made public. That's always been my position.
+All I can tell you is that when I have the opportunity to interview people from SETI, they sound very sincere when they make the claim that there's really no way the way it's set up because they would need confirmation from other radio telescopes and other people prior to the ability to announcing anything.
+
+[00:16:39] Steven M. Greer:  
+Right.
+
+[00:16:40] Art Bell:  
+And I, frankly, I'm like you. I have always questioned very carefully this whole concept that it would immediately be made public. What one would think it would be such a national security issue that there's no way in hell it would be made public. That's always been my position.
 
 [00:16:57] Steven M. Greer:  
 No, they're not, and there are filters in place, and you have to remember also that even figures like Carl Sagan, you know, one of his best friends is a friend of mine, and it's on our team. And he said that he remembered to the day when Carl Sagan was turned as an asset of this covert group trying to keep this stuff secret, and became sort of an official debunker of all things ufological and what have you. Even though in his early career he said that there was some something to it, and I think that you know the ability for these particular interests to corrupt efforts, whether they be private or governmental, is well documented and is not theoretical. And I think in this case, what I would like to see happen are other scientists who have been in whatever compartmented operation has detected these signals come forward and come forward publicly. Now, I think that would be that's difficult, but I am I'm asking for that, and I know that when I discussed this with the former Minister of Defense in Canada, Paul Hellyer, he also would like to see that happen.
@@ -150,7 +156,19 @@ Well, because in this case, the information about the fact that we have extrater
 Scott from Loveland, Colorado says, "Hey, Art, don't forget extraordinary claims, and this is certainly one of them, require extraordinary evidence. Your guest, you doctor, is giving unsubstantiated evidence by saying so-called names and media cover-ups." Now you, in fact, quoted three separate sources inside the SETI program. This is such news of such magnitude, and I certainly have what's the right word, compassion for those who don't want their careers ruined. But I mean, this is such big news, doctor, that are you sure you don't want to give the names?
 
 [00:28:29] Steven M. Greer:  
-No, I don't. And what I would like to see happen is more people who may have been involved with this, who are not as high profile as these particular gentlemen, who are extremely high profile, come forward and independently corroborate it. You know that's what we did many years ago, and we started calling for people who had been in military and intelligence operations to UFO and extraterrestrial events. And we started out with a few, and then we had a dozen, and then we had 40, and now we have almost 500. So, you know, I see that this could perhaps happen on a smaller scale on this issue. And I don't believe that the SETI project alone is the only entity on the planet. I'm hinting now at some particularly well-funded, very secretive intelligence agencies such as the NRO, that have monitored and received and picked up signals. So, I would like to see people come forward confirming this from diverse agencies, and not just SETI. And would like to see this happen where they are named. And I'm not. It's not my position, quite frankly, to quote out these people. Right. It's not in my interest to do it. I don't behave that way. I will say that I stand by what I have said. And the reason I'm speaking about it now is because we have had not three people, just in this one instance, but three separate instances since the '90s, where this information has been confirmed to me, and so it's very hard for me to believe that those three independent and corroborating sources are making this up, and they're not the kind of people who would, quite frankly, these are very.
+No, I don't. And what I would like to see happen is more people who may have been involved with this, who are not as high profile as these particular gentlemen, who are extremely high profile, come forward and independently corroborate it. You know that's what we did many years ago, and we started calling for people who had been in military and intelligence operations to UFO and extraterrestrial events. And we started out with a few, and then we had a dozen, and then we had 40, and now we have almost 500. So, you know, I see that this could perhaps happen on a smaller scale on this issue. And I don't believe that the SETI project alone is the only entity on the planet. I'm hinting now at some particularly well-funded, very secretive intelligence agencies such as the NRO, that have monitored and received and picked up signals. So, I would like to see people come forward confirming this from diverse agencies, and not just SETI. And would like to see this happen where they are named. And I'm not. It's not my position, quite frankly, to quote out these people. Right. It's not in my interest to do it. I don't behave that way. I will say that I stand by what I have said. And the reason I'm speaking about it now is because we have had not three people, just in this one instance, but three separate instances since the '90s, where this information has been confirmed to me, and so it's very hard for me to believe that those three independent and corroborating sources
+
+[00:30:09] Art Bell:  
+I mean -
+
+[00:30:09] Steven M. Greer:  
+Are making this up, and they're
+
+[00:30:10] Art Bell:  
+I agree.
+
+[00:30:11] Steven M. Greer:  
+Not the kind of people who would, quite frankly. These are very -
 
 [00:30:13] Art Bell:  
 Marlow, Marlow in Irvine, California says, "Dr. Greer, I understand you have some information on the missing Apollo tapes. Can you update us on that situation? Is that true? Do you?"
@@ -302,7 +320,7 @@ Yes, I was just pulling up something from a copy from one of my books. I'm just 
 Absolutely.
 
 [00:49:41] John Hogue:  
-There's another prophecy that deals with angelic beings, that the human realm of angelic offspring will cause his realm to hold in peace and union, war captive halfway inside its enclosure. I don't whatever that means. It's probably
+There's another prophecy that deals with angelic beings, that the human realm of angelic offspring will cause his realm to hold in peace and union, war captive halfway inside its enclosure. Now, I don't know, whatever that means. It's probably -
 
 [00:50:00] Art Bell:  
 John. I'm not sure that human beings are capable of discerning between what we might loosely call angels and extraterrestrials. I'm really not sure we can discern.
@@ -344,10 +362,10 @@ That is the correct, Art. It's a the traditions of prophecy that are most proact
 My God, John, when you look at the headlines today, it almost feels like we're following a script to the end game.
 
 [00:57:07] John Hogue:  
-Yes, we. There's a- it's basically what I call the syndrome of propaganda. It's a concept that's basic in Eastern and Western religions. Probably a misunderstanding in both that looks at the world as either a place you transit through that's an illusion, as the East looks, and then you perfect yourself and liberate yourself from reincarnations, or it's a world as the West generally sees it that's a place of sin and a place that's destined to be destroyed, and we're there to be tested in our single lives and then to be judged. In either case, both sides either aggressively or passively view the world as a like a bus station. You know, we can mess it up because we're going somewhere else. But it may very well be that that's a misunderstanding of both Eastern and Western religions. And I think. Well,
+Yes, we. There's a- it's basically what I call the syndrome of propaganda. It's a concept that's basic in Eastern and Western religions. Probably a misunderstanding in both that looks at the world as either a place you transit through that's an illusion, as the East looks, and then you perfect yourself and liberate yourself from reincarnations, or it's a world as the West generally sees it that's a place of sin and a place that's destined to be destroyed, and we're there to be tested in our single lives and then to be judged. In either case, both sides either aggressively or passively view the world as a like a bus station. You know, we can mess it up because we're going somewhere else. But it may very well be that that's a misunderstanding of both Eastern and Western religions. And I think -
 
 [00:58:04] Art Bell:  
-Maybe that's the way the world will end, John, in a big misunderstanding.
+Well, maybe that's the way the world will end, John, in a big misunderstanding.
 
 [00:58:08] John Hogue:  
 Well, it definitely trying, and there's groups of people very consciously aiming to take their misunderstanding, call it truth, and destroy half the world. But what will happen? And I feel very strongly about this that the 21st century, if these things start happening, people are going to find that they're not being carried up into the sky into clouds. They're not having somebody save them from themselves. When no one comes to save them, they're going to have to grow up and snap out of these childishnesses.
@@ -522,7 +540,13 @@ They won't hit Jerusalem. In fact, Jerusalem's probably one of the safest cities
 That's a good point.
 
 [01:29:37] John Hogue:  
-And but if you're in Tel Aviv or any other city, then yes, it is a dangerous time, a dangerous place to be, a target. But it, and there are the many prophecies in Ezekiel and Daniel that that describe an outcome that looks like fires descending from the skies to burn enemies of Israel like stubble, burnt wheat, and you know, to annihilate entire vast armies of Gog and Magog, which are first entered in the Jewish prophecies and then later added, embellished by Saint John in the Book of Revelation, in the Christian prophecies, certainly looks like in a situation where atomics would be used, and certainly when you see objective the objective fact that there is an arms race going on in the Middle East in a regional way, like the one that happened between America and Russia at the end of the Cold War. When one of the facts that few people understand is that before Russia lit off their first atomic bomb, America had a few hundred of them, and it's how ironic it is that probably America had as many atomic weapons as Israel has now against its own fractious neighbors, and it promote whether people like it or not. If you have them, you promote your enemy and your adversaries to have them too, and it just creates the same syndrome. Prophecy works, and one can predict a lot of prophecy because it is a repetition of past history, and you see once again the arms race beginning. Of course, the Arabs and the Persians want a nuclear bomb, wouldn't you? If somebody had two hundred pointed at America and you had nothing,
+And but if you're in Tel Aviv or any other city, then yes, it is a dangerous time, a dangerous place to be, a target. But it, and there are the many prophecies in Ezekiel and Daniel that that describe an outcome that looks like fires descending from the skies to burn enemies of Israel like stubble, burnt wheat, and you know, to annihilate entire vast armies of Gog and Magog, which are first entered in the Jewish prophecies and then later added, embellished by Saint John in the Book of Revelation, in the Christian prophecies, certainly looks like in a situation where atomics would be used, and certainly when you see objective the objective fact that there is an arms race going on in the Middle East in a regional way, like the one that happened between America and Russia at the end of the Cold War. When one of the facts that few people understand is that before Russia lit off their first atomic bomb, America had a few hundred of them, and it's how ironic it is that probably America had as many atomic weapons as Israel has now against its own fractious neighbors, and it promote whether people like it or not. If you have them, you promote your enemy and your adversaries to have them too, and it just creates the same syndrome. Prophecy works, and one can predict a lot of prophecy because it is a repetition of past history.
+
+[01:31:19] Art Bell:  
+Mm-hmm.
+
+[01:31:20] John Hogue:  
+And you see once again the arms race beginning. Of course, the Arabs and the Persians want a nuclear bomb, wouldn't you? If somebody had two hundred pointed at America and you had nothing,
 
 [01:31:30] Art Bell:  
 Yes, of course.
@@ -882,6 +906,9 @@ Yeah, I can tell you're on a cell phone, but I hear you fine.
 
 [02:15:40] Caller 5:  
 Okay, I'm currently on near Havana, Illinois. I drive a towboat pushing barges on the river.
+
+[02:15:46] Art Bell:  
+Mm-hmm.
 
 [02:15:46] John Hogue:  
 Huh.

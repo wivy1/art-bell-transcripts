@@ -483,10 +483,16 @@ All right?
 I know.
 
 [00:49:15] Richard C. Hoagland:  
-And those cameras and that film required to film nuclear tests a few miles away from a second sun, you know, a megaton, ten megatons, whatever, going off above ground had to run at over a million frames per second. When Hazel O'Leary and President Clinton declassified those nuclear test shots a few months ago, and now you can buy the video. You see the late-night commercials for the incredible home video of all the classified nuclear tests. Charlie Wyckoff was responsible for developing the technology that allowed us to record a nuclear weapon up close and personal.
+And those cameras and that film required to film nuclear tests a few miles away from a second sun, you know, a megaton, ten megatons, whatever, going off above ground had to run at over a million frames per second. When Hazel O'Leary and President Clinton declassified those nuclear test shots a few months ago, and now you can buy the video. You see the late-night commercials for the incredible home video of all the classified nuclear tests. Charlie Wyckoff was responsible for developing the technology that allowed us to record a nuclear weapon
+
+[00:49:58] James Collier:  
+Well, let me ask you-
+
+[00:49:58] Richard C. Hoagland:  
+Up close and personal.
 
 [00:49:59] James Collier:  
-Let me ask you a question.
+Let me ask you a question. Did he-
 
 [00:50:00] Richard C. Hoagland:  
 Well, let me finish my point.
@@ -2569,7 +2575,13 @@ Well, look, this is your opinion that it's phony.
 No, but you can't miss it. You cannot miss it.
 
 [02:35:07] Richard C. Hoagland:  
-I have- Look, we have a team. The Enterprise Mission has a team of experts in a wide variety of disciplines. We have NASA people. We have geology people, we have imaging people, computer people. There's a there's an imaging guy in Los Angeles named John Stevens. He's a very good friend of mine, who I have had dub off from the original Apollo 10 film, the Apollo 14 film, to video in a very complex telecine, which he has literally reinvented, and drove 3,000 miles by himself in a van to sit at Goddard and look at original film and transfer it for this project. And I have looked at hours and hours of this footage, and I do not see the same things in the same way that you do.
+I have- Look, we have a team. The Enterprise Mission has a team of experts in a wide variety of disciplines. We have NASA people. We have geology people, we have imaging people, computer people. There's a there's an imaging guy in Los Angeles named John Stevens. He's a very good friend of mine, who I have had dub off from the original Apollo 10 film, the Apollo 14 film, to video in a very complex telecine, which he has literally reinvented, and drove 3,000 miles by himself in a van to sit at Goddard and look at original film and transfer it for this project. And I have looked at hours and hours and hours of this footage, and I do not see the same things in the same way
+
+[02:35:50] James Collier:  
+Well, when I-
+
+[02:35:50] Richard C. Hoagland:  
+That you do.
 
 [02:35:51] Art Bell:  
 All right, hold it, both of you. Richard, one quick question for you. You worked in network TV. You were with Walter Cronkite. You were actually at the network when all of this occurred. Hypothetically, Richard. Richard, could we have faked it?

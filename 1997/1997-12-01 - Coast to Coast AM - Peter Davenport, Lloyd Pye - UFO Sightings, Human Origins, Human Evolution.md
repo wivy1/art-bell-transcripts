@@ -17,13 +17,13 @@ Good evening, Art.
 What in the world is going on?
 
 [00:08:53] Peter Davenport:  
-Boy, I wish I knew the answer to that question. If I knew the answer to it, I'd either be famous or dead. I'm not sure which. But I am
+Boy, I wish I knew the answer to that question. If I knew the answer to it, I'd either be famous or dead. I'm not sure which. But I am delighted-
 
 [00:09:00] Art Bell:  
-Maybe both, Peter. Perhaps both.
+Maybe both, Peter.
 
 [00:09:01] Peter Davenport:  
-That's right. I'm delighted to have an opportunity to share with our listeners tonight, Art, some of the things that have been going on. Because if they're true, they are very interesting. And we are seeking, frankly, we are seeking more information about a couple of these incidents that some of our listeners tonight may actually have been witness to and didn't quite perhaps understand what they were looking at, or didn't think to report them, or didn't know about us, or one thing or another.
+Yeah. Perhaps both. That's right. I'm delighted to have an opportunity to share with our listeners tonight, Art, some of the things that have been going on. Because if they're true, they are very interesting. And we are seeking, frankly, we are seeking more information about a couple of these incidents that some of our listeners tonight may actually have been witness to and didn't quite perhaps understand what they were looking at, or didn't think to report them, or didn't know about us, or one thing or another.
 
 [00:09:27] Art Bell:  
 Okay.
@@ -1220,7 +1220,13 @@ A male chimpanzee, and put it in a room with Mike Tyson, and it's a fight to the
 Oh yes.
 
 [01:57:20] Lloyd Pye:  
-So it's true. They could not have their slave having that kind of strength because if they get together, it'll be a real problem. So they had to really dummy down the strength and give them essentially their strength, the slave. So we got their body, and but they had to also upgrade the brain considerably. And that's why when you look at those skull patterns that we were talking about a while ago, you see this huge leap, yes, especially in the forehead area, and when the Cro-Magnons come along, they had to give us their brains. But they seem to have, from all we can tell, eidetic memory, which is that they remember everything they see for as long as they live. They have powerful superbrains, and they live a very long time. So they dumbed us down to the extent of putting apparently a genetic partition in our brains to allow us only to access about 10% of what they access fully. Now the way we know that is because of the feats of idiot savants. I think we all saw the movie Rain Man when Dustin Hoffman played the idiot savant brother to Tom Cruise. Sure. What an idiot savant does is in the damage to their normal sense, their normal intellectual they somehow get tears in that partition, that genetic partition that we seem to have in our brains, which allows them to access certain parts of the genius that we all carry around in our heads, whether it be in math, as it was in Dustin Hoffman's case, or music, as the case of others that you've seen, or other intellectual abilities. And so, what we know is that we all have this tremendous wealth of untapped intelligence in our heads that we can't get to. And the reason I think, based on the Sumerian writings and what the Anunnaki said flatly, their goal was is that they put a partition in our brains to keep us from being able to be as smart as them and ever rival them. So to ourselves, we're really smart, we're really cool, we think we're really sharp. We're stupider than dirt. We're slugs to them.
+So-
+
+[01:57:20] Art Bell:  
+It's true.
+
+[01:57:21] Lloyd Pye:  
+They could not have their slave having that kind of strength because if they get together, it'll be a real problem. So they had to really dummy down the strength and give them essentially their strength, the slave. So we got their body, and but they had to also upgrade the brain considerably. And that's why when you look at those skull patterns that we were talking about a while ago, you see this huge leap, yes, especially in the forehead area, and when the Cro-Magnons come along, they had to give us their brains. But they seem to have, from all we can tell, eidetic memory, which is that they remember everything they see for as long as they live. They have powerful superbrains, and they live a very long time. So they dumbed us down to the extent of putting apparently a genetic partition in our brains to allow us only to access about 10% of what they access fully. Now the way we know that is because of the feats of idiot savants. I think we all saw the movie Rain Man when Dustin Hoffman played the idiot savant brother to Tom Cruise. Sure. What an idiot savant does is in the damage to their normal sense, their normal intellectual they somehow get tears in that partition, that genetic partition that we seem to have in our brains, which allows them to access certain parts of the genius that we all carry around in our heads, whether it be in math, as it was in Dustin Hoffman's case, or music, as the case of others that you've seen, or other intellectual abilities. And so, what we know is that we all have this tremendous wealth of untapped intelligence in our heads that we can't get to. And the reason I think, based on the Sumerian writings and what the Anunnaki said flatly, their goal was is that they put a partition in our brains to keep us from being able to be as smart as them and ever rival them. So to ourselves, we're really smart, we're really cool, we think we're really sharp. We're stupider than dirt. We're slugs to them.
 
 [01:59:18] Art Bell:  
 Dumber than dirt.
@@ -1244,7 +1250,13 @@ Absolutely nothing. And let me say this too about that. You know, in the wild, A
 It dies.
 
 [01:59:45] Lloyd Pye:  
-It does. It does not pass the problem on into the gene pool. Now you do get still always egg and sperm disconnects. You get two-headed cows, six-legged goats. You know, that's a sperm egg disconnect. But you do not things that repeat generation after generation after generation in the gene pool. Genetic defects. Guess how many we have? 4,000 and counting. Now, how does that happen, huh? How does that happen to one species out of all the others? It happens because it's an indication that we have been, in fact, genetically altered. Because in the cutting and splicing process that our own genetic engineers do now, they make mistakes. You're dealing with something very, very small, microscopic in size. Sure. And they're going to be accidents. And when there are, if we're doing something, well, we want to be careful that we don't create the monster that'll kill us all. Right. But if they're making a slave and they're not worried. They have enough experience not to be worried about creating the thing that's going to kill everybody. Are they going to worry about it? No. They're just going to keep right on going. They've got a deadline. So, oops, oops, we slipped. Oops, oops, we slipped. Well, they know the numbers as well as we do mathematically. Of those 4,000 genetic disorders and counting, we all, each of us, carry around fifty. I may have 200. You may have ten. We average fifty. So when we marry and have produce offspring, our spouse is going to maybe have one or more of what we share. And if they do, then we our offspring have a one in four chance of expressing the problem. So they knew the math for the slaves that the they were going to express themselves intermittently and at random, and if they didn't care if it was one in a hundred was defective, they didn't care if it was one in ten. They're making slaves. What do they care? Now, what we will be able to do over time is not only drop the partition, but we are right now working to repair those 4,000 flaws. We have a whole body of science dedicated to doing that. Right. So these are some of the proofs that we are indeed genetically engineered. But probably the most convincing one is this: the Sumerians said that the Anunnaki told them that they created us around 250,000 years ago in southern Africa to dig the gold. That's what they wrote four to six thousand years ago. In the late 1970s, our discovered that there is something in our cells called mitochondrial DNA. It's DNA that's outside the nucleus, so it doesn't mix in each pairing. It passes down intact from generation to generation in females. So we can look at the mitochondrial DNA of any female and know when her oldest living ancestor was alive.
+It does. It does not pass the problem on into the gene pool. Now you do get still always egg and sperm disconnects. You get two-headed cows, six-legged goats. You know, that's a sperm egg disconnect. But you do not things that repeat generation after generation after generation in the gene pool. Genetic defects. Guess how many we have? 4,000 and counting. Now, how does that happen, huh? How does that happen to one species out of all the others? It happens because it's an indication that we have been, in fact, genetically altered. Because in the cutting and splicing process that our own genetic engineers do now, they make mistakes. You're dealing with something very, very small, microscopic in size. Sure. And they're going to be accidents. And when there are, if we're doing something, well, we want to be careful that we don't create the monster that'll kill us all. Right. But if they're making a slave and they're not worried. They have enough experience not to be worried about creating the thing that's going to kill everybody. Are they going to worry about it? No. They're just going to keep right on going. They've got a deadline. So, oops, oops, we slipped. Oops, oops, we slipped. Well, they know the numbers as well as we do mathematically. Of those 4,000 genetic disorders and counting, we all, each of us, carry around fifty. I may have 200. You may have ten. We average fifty. So when we marry and have produce offspring, our spouse is going to maybe have one or more of what we share. And if they do, then we our offspring have a one in four chance of expressing the problem. So-
+
+[02:01:23] Art Bell:  
+Correct.
+
+[02:01:24] Lloyd Pye:  
+They knew the math for the slaves. They were going to express themselves intermittently and at random, and if they didn't care if it was one in a hundred was defective, they didn't care if it was one in ten. They're making slaves. What do they care? Now, what we will be able to do over time is not only drop the partition, but we are right now working to repair those 4,000 flaws. We have a whole body of science dedicated to doing that. Right. So these are some of the proofs that we are indeed genetically engineered. But probably the most convincing one is this: the Sumerians said that the Anunnaki told them that they created us around 250,000 years ago in southern Africa to dig the gold. That's what they wrote four to six thousand years ago. In the late 1970s, our discovered that there is something in our cells called mitochondrial DNA. It's DNA that's outside the nucleus, so it doesn't mix in each pairing. It passes down intact from generation to generation in females. So we can look at the mitochondrial DNA of any female and know when her oldest living ancestor was alive.
 
 [02:02:37] Art Bell:  
 All right, here's one possible hole. Ah, when they created us in that manner. All right. Ah, you're suggesting they knew precisely and exactly what they were doing. Ah, and yet here we are, progressing to the point, as I mentioned, where we're going to unravel the human genome, potentially stop aging, stop disease, stop correct anything that that might be wrong. In other words, in essence, becoming the very monsters from their point of view that they were took every caution not to create.
@@ -1442,7 +1454,13 @@ Yes. Okay, which made me feel kind of bad being a human being. My question is th
 All right. Well, that's the ultimate question. All right. What do you conclude, Lloyd, or do you stay away from it entirely?
 
 [02:22:28] Lloyd Pye:  
-No, no. Based on the writings of the Sumerians, which is all I really like to go on, I try to stay away from metaphysics as much as I can. The Anunnaki themselves, these individuals that live on this other planet, they had the concept of a monotheistic great god, like what we say is a god with a capital G. They felt that there was a big god behind them that created them, governing everything that they did, created the universe. Very similar, and in fact, a carbon copy of what we believe now, because we took it from them. They handed it down to us. Initially, we because we were living with them, considered them the Anunnaki gods with a small G. They were our gods on a daily basis. We were serving and dealing with them. When they finally left us and left us in charge of the store, so to speak, the small God concept went away. The small G concept went away, and we it passed down to us their large G concept, and that has become what we believe now.
+No, no. Based on the writings of the Sumerians, which is all I really like to go on, I try to stay away from metaphysics as much as I can. The Anunnaki themselves, these individuals that live on this other planet, they had the concept of a monotheistic great god, like what we say is a god with a capital G.
+
+[02:22:48] Art Bell:  
+Right.
+
+[02:22:48] Lloyd Pye:  
+They felt that there was a big god behind them that created them, governing everything that they did, created the universe. Very similar, and in fact, a carbon copy of what we believe now, because we took it from them. They handed it down to us. Initially, we because we were living with them, considered them the Anunnaki gods with a small G. They were our gods on a daily basis. We were serving and dealing with them. When they finally left us and left us in charge of the store, so to speak, the small God concept went away. The small G concept went away, and we it passed down to us their large G concept, and that has become what we believe now.
 
 [02:23:29] Art Bell:  
 So to sum up, you are suggesting that indeed you believe as they believe that there is a God, Big G, that there is a life and a spirit that extends beyond the physical.
@@ -1556,7 +1574,7 @@ All right, then let me cause you to extend it one speculation notch further.
 Okay.
 
 [02:30:41] Art Bell:  
-If that is the case, what do you imagine they are with their monitoring?
+If that is the case, what do you imagine they are concluding with their monitoring?
 
 [02:30:47] Lloyd Pye:  
 Well, that again we get into an area that nobody can say. I think they're trying to just keep track on what we're doing, keep track of how the gene pool is changing, and who knows what they the plan is when it comes around again. But understand, it won't be here for another 1,400 years. So there is a long time now to them. That's an eye blink. They are virtually immortal relative to us. Again, their lifespans are three hundred to five hundred thousand or more years.
@@ -1643,15 +1661,21 @@ About us, first of all, ironic you should mention mitochondrial DNA because that
 All right, there is a good one, Lloyd.
 
 [02:37:15] Lloyd Pye:  
-Okay. Well, as far as the clay tablets, clay was what they had at hand. If you go to Iraq today, or you, as it's called by Joseph Campbell, that little mud garden where civilization sprang from, mud is the tool that they used to do everything. Clay, meaning the clay. And actually it's stone. It turns into stone. They would fire it into stone, and their tablets will still be around when all of ours are long gone, probably. So they were actually putting it on one of the most impermeable sources that you could have.
+Okay. Well, as far as the clay tablets, clay was what they had at hand. If you go to Iraq today, or you, as it's called by Joseph Campbell, that little mud garden where civilization sprang from, mud is the tool that they used to do everything. Clay, meaning the clay. And actually it's stone. It turns into stone. They would fire it into stone, and their tablets will still be around when all of ours are long gone, probably. So they were actually putting it on one of the most impermeable sources that you could have. So-
 
 [02:37:47] Art Bell:  
-Maybe not so dumb.
+Maybe not so dumb. And you know, it's-
 
 [02:37:49] Lloyd Pye:  
 Not so dumb.
 
 [02:37:50] Art Bell:  
+It's a funny thing.
+
+[02:37:50] Lloyd Pye:  
+Not so dumb at all. Now, as far as the-
+
+[02:37:51] Art Bell:  
 We just recently heard the Department of Defense destroyed a whole bunch of records.
 
 [02:37:56] Lloyd Pye:  
@@ -1997,12 +2021,12 @@ Now again, here I am. Good morning, everybody. Lloyd Pye is my guest. If you hav
 Well, I'm glad to be here. I'm just grateful for the opportunity to talk about these things. I think that they should be more widely disseminated, and I really appreciate that you have a show that allows those of us who are into this to have an opportunity.
 
 [02:57:12] Art Bell:  
-I do. First-time caller line, you're on the air with Lloyd Pye.
+I do. First-time caller line, you're on the air with Lloyd Pye. Hello.
 
 [02:57:17] Caller 18 (Perry DeAngelis):  
-Hello. Is it me?
+This me?
 
-[02:57:17] Art Bell:  
+[02:57:18] Art Bell:  
 Well, only you know that for certain. But yeah, I'd say offhand, it's you.
 
 [02:57:22] Caller 18 (Perry DeAngelis):  
@@ -2369,10 +2393,10 @@ Yes.
 And Planet X. I find this real interesting. How Cydonia would relate to this model where maybe it was just a moon because there's not like mass cities all over Mars. There's just one that you know that we know of, a key city, meaning it could have been a moon from a previous planet. So my question is, do you have any knowledge of this planet actually existing and maybe Earth heading down that same course where we're going to blow and boom, we'll have a moon left of remnants of Earth?
 
 [03:22:51] Lloyd Pye:  
-No, I don't think that. And what I base it on is this: the drawings that we have in some of the cylinder seals of the Anunnaki indicate that the solar system was more or less as we see it now, including Mars. So I don't think Mars is a remnant of anything. I think Mars was there to begin with. It's those cylinder seals are over 4,000 years old, so I think that's pretty much the way it was. This is my own opinion. And as far as us, the Cydonia being a single thing on Mars, it could have easily been. I think an outpost, maybe it could have been an area where they mined there and tapped it out, and that was the only one there. There any number of theories we can throw out to speculate what it's doing there and why things are the way they are. I try. I don't talk about that in my book. I try as best I can to stick with the facts as I understand them and facts that I know and can back up. And I can't really back that up. Although I'm very fascinated with Richard C. Hoagland's work about Mars, and I certainly will be a listener when he's on Friday. But I can't. I wish I could be more specific and more factual and more knowledgeable about this, but I'm just not.
+No, I don't think that. And what I base it on is this: the drawings that we have in some of the cylinder seals of the Anunnaki indicate that the solar system was more or less as we see it now, including Mars. So I don't think Mars is a remnant of anything. I think Mars was there to begin with. It's those cylinder seals are over 4,000 years old, so I think that's pretty much the way it was. This is my own opinion. And as far as us, the Cydonia being a single thing on Mars, it could have easily been. I think an outpost, maybe it could have been an area where they mined there and tapped it out, and that was the only one there. There any number of theories we can throw out to speculate what it's doing there and why things are the way they are. I try. I don't talk about that in my book. I try as best I can to stick with the facts as I understand them and facts that I know and can back up. And I can't really back that up. Although I'm very fascinated with Richard C. Hoagland's work about Mars, and I certainly will be a listener when he's on Friday. But I can't. I wish I could be more specific and more factual and more knowledgeable about this, but I'm just not. So I-
 
-[03:24:01] Art Bell:  
-East of the Rockies, you're on the air with Lloyd Pye. Good morning.
+[03:24:00] Art Bell:  
+Okay. All right. East of the Rockies, you're on the air with Lloyd Pye. Good morning.
 
 [03:24:04] Caller 24:  
 Good morning.
@@ -2386,8 +2410,14 @@ I am 80 miles east of DFW.
 [03:24:09] Art Bell:  
 Dallas, Fort Worth.
 
+[03:24:09] Caller 24:  
+That's correct, sir.
+
+[03:24:10] Art Bell:  
+Okay.
+
 [03:24:11] Caller 24:  
-That's correct. Okay. I, Mr. Pye, I want to congratulate you and say that I really have enjoyed your program. And it's the first time I've heard what you're saying since 1955.
+I, Mr. Pye, I want to congratulate you and say that I really have enjoyed your program. And it's the first time I've heard what you're saying since 1955.
 
 [03:24:23] Lloyd Pye:  
 Oh, really?

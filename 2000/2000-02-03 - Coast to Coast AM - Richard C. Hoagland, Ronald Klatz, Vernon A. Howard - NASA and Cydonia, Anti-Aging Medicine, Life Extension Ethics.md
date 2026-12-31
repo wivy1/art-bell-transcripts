@@ -59,10 +59,22 @@ Oh, on and on, Richard.
 I mean, there's a long list.
 
 [00:05:50] Art Bell:  
-I know.
+I know. How-
 
 [00:05:50] Richard C. Hoagland:  
-Nobody is invited into this party except the people who are spinning behind the scenes in this film.
+Nobody is invited into this party
+
+[00:05:53] Art Bell:  
+I know.
+
+[00:05:53] Richard C. Hoagland:  
+Except the people who are spinning behind the scenes
+
+[00:05:55] Art Bell:  
+I know.
+
+[00:05:56] Richard C. Hoagland:  
+In this film.
 
 [00:05:56] Art Bell:  
 How long ago did you write the Monuments of Mars? What year was that?
@@ -155,10 +167,16 @@ Well, look, I can understand they might make a movie without consulting you. I u
 Well, this is a NASA production. You know, you're seeing not Touchstone, not Disney.
 
 [00:10:29] Art Bell:  
-Yes, but NASA, which held its hands over its eyes for so long and spit and hissed, are the very ones that are going to consult on a movie that, oh my God, is about Cydonia.
+Yes, but NASA, which held its hands over its eyes for so long and spit and hissed, are the very ones that are going to consult on a movie that, oh my God, is about Cydonia?
 
 [00:10:42] Richard C. Hoagland:  
-Look, look, it's obvious what this game is. It is, as I said a few days ago on the show with Steve and Peter and others. This is the year of disclosure. This is the year that we roll out the propaganda red carpet, and we get the official government slash NASA view of what's waiting for us on those Martian sands. And the last people they want in the party are people who will have a different point of view, perhaps a real point of view, because they've been doing the research as opposed to the propaganda we're going to be force fed on the wide screen at the tune of $120 million.
+Look, look, it's obvious what this game is. It is,
+
+[00:10:45] Art Bell:  
+What?
+
+[00:10:45] Richard C. Hoagland:  
+As I said a few days ago on the show with Steve and Peter and others. This is the year of disclosure. This is the year that we roll out the propaganda red carpet, and we get the official government slash NASA view of what's waiting for us on those Martian sands. And the last people they want in the party are people who will have a different point of view, perhaps a real point of view, because they've been doing the research as opposed to the propaganda we're going to be force fed on the wide screen at the tune of $120 million.
 
 [00:11:17] Art Bell:  
 Well, when the people making this great big expensive motion picture went to NASA, and they were consulting with NASA, and they said they were going to make folks a movie on Cydonia, NASA should have to be consistent. Said Cydonia, that's nothing but a trick of light and shadow. Why would you want to do that? We'll take you over here, and you can do the story on the really interesting part of Mars. We know about that because we've got the mapper up there going round, round. We found this really interesting area, and you can do the story about that. But they're doing it about no Cydonia, where the face is.
@@ -632,12 +650,24 @@ Yes.
 If you can accept the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about 20 years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of 25 or 26. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
 
 [00:51:25] Art Bell:  
-Okay, but they were exposed to the elements. They oh, they killed each other. They. I mean, there's a million reasons why they died early.
+Okay, but they were exposed to the elements. They-
+
+[00:51:29] Ronald Klatz:  
+Oh, of course.
+
+[00:51:29] Art Bell:  
+They killed each other. They- I mean, there's a million reasons why they died early.
 
 [00:51:34] Ronald Klatz:  
-Well, and
+Well-
 
 [00:51:34] Art Bell:  
+And all-
+
+[00:51:34] Ronald Klatz:  
+I doubt it. But-
+
+[00:51:35] Art Bell:  
 I guess here's what I'm trying to ask, Doctor. I understand the great advances in the protection of human beings. Maybe an overall word protection from then till now, but when we really start talking about anti-aging, we're talking about oh I don't know genetic research that may turn off a switch and cause cells to begin no longer dying. I think I'm I was told once we begin dying when we're born, you know that at some point shortly thereafter more cells are dying than are being generated at some point anyway.
 
 [00:52:14] Ronald Klatz:  
@@ -923,13 +953,13 @@ All right. When you hear that, Doctor Klatz, knowing the way the science is movi
 I say that Doctor Vernon Howard is absolutely correct. I think what's really exciting, two things I think are very interesting. I'd like to mention right now, anti-aging medicine is serendipity. It's a gift. It was not planned for. It was not supported. The National Institute of Aging, which has a $625 million budget to explore the issues of aging and aging-related disease, by their own admission, spends about $1 million or less on clinical anti-aging research. The advances that we're talking about have come out of collateral fields. They were not planned for. They just kind of spun off of other technologies: research in cancer, diabetes, heart disease, genetic engineering, molecular biology. And we're having. We're sitting on the cusp of a new age that's looming before us-the ageless society-and it's happening in spite of the efforts of government and industry, not because of.
 
 [01:13:43] Art Bell:  
-Imagine how much faster it would go if we were to redirect some of our financial efforts.
+But-
 
-[01:13:49] Ronald Klatz:  
-Well, even faster is the answer. And if you,
+[01:13:43] Ronald Klatz:  
+Imagine how much faster it would go if we were to redirect some of our financial efforts towards-
 
-[01:13:52] Art Bell:  
-I just listened to Doctor Howard, and really, shouldn't you be slowing down?
+[01:13:49] Art Bell:  
+Well, even faster is the answer. And if you lis- I just listened to Doctor Howard, and really, shouldn't you be slowing down?
 
 [01:13:57] Ronald Klatz:  
 No, I don't think so because the benefits of the ageless society are so incredible. I mean, look-I'm a doctor, Art, and I'm pledged to help save life and to fight disease and to prevent, you know, degeneration. And I think that anti-aging is a great thing. I mean, I don't like to. You know, Alzheimer's disease bothers me personally. Parkinson's disease doesn't look too good in my eyes.
@@ -1233,7 +1263,7 @@ Doctor Klatz? Where does it stop?
 [01:35:27] Ronald Klatz:  
 Well, I think it. I think it stops by not starting.
 
-[01:35:30] Art Bell:  
+[01:35:30] Vernon A. Howard:  
 Right.
 
 [01:35:31] Ronald Klatz:  
@@ -1312,7 +1342,7 @@ You're charging nothing.
 No, it's you, Art, and for your people, the price is right. The price is zero.
 
 [01:43:59] Art Bell:  
-Yeah, the price is right.
+Yeah, the price is right. You better get ready.
 
 [01:44:03] Ronald Klatz:  
 Now, if there's anyone out there who would like to help the academy, you know, we're in Chicago and we're looking for donations. We're a 501c3. We're nonprofit, and to do this sort of thing does take money. But you know, so if there's any you know benevolent sorts out there, Howard Hughes types especially who would like to advance the science, I'd love to hear from you. But
@@ -1417,7 +1447,7 @@ Well, not very often, Art. I mean, it's not stopping the research.
 When when you have, I know that you have panels of doctors and you have meetings and seminars on this very thing, and you have people like Doctor Howard there.
 
 [01:49:53] Ronald Klatz:  
-Yes.
+Yes, we do.
 
 [01:49:53] Art Bell:  
 When you all get going, what turns out to be the center of attention? What turns out to be the center of contention?

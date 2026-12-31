@@ -424,10 +424,10 @@ Hi, Art. This is Tammy calling from San Antonio.
 Hey, Tammy.
 
 [00:23:07] Caller 1 (Tammy):  
-Longtime listener, first-time caller, and I'm happy to be able to talk to you tonight. Listen, I wanted to talk to you a little bit about cats because I've I'm in my mid-40s and I've been allergic to cats my whole life. But about two years ago, a kitten showed up at my door and wouldn't go away. And one of my friends told me that I kind of had to feed it or take it to the pound. And you know, and I'm talking about allergies that would have me in the hospital if I went to somebody's house and stayed too long. You know, serious,
+Longtime listener, first-time caller, and I'm happy to be able to talk to you tonight. Listen, I wanted to talk to you a little bit about cats because I've I'm in my mid-40s and I've been allergic to cats my whole life. But about two years ago, a kitten showed up at my door and wouldn't go away. And one of my friends told me that I kind of had to feed it or take it to the pound. And you know, and I'm talking about allergies that would have me in the hospital if I went to somebody's house and stayed too long. You know, if they had a cat.
 
 [00:23:36] Art Bell:  
-Yeah.
+Serious. Yeah.
 
 [00:23:36] Caller 1 (Tammy):  
 Right. And over a period of time, I let him in, and he didn't make me sick. He sleeps on top of me, and I went to the vet to get all the shots, and they told me that all these years I've been probably treated for the dander, but that a lot of people are allergic to cat urine. And this guy would never get used to a litter box, so he goes outside. He goes to the door like the dog and asks to go out. And I thought people ought to know that who've always wanted a cat. But you know, it could be the urine.
@@ -1132,13 +1132,13 @@ I sure do.
 Yeah.
 
 [01:16:24] Dale Brown:  
-It's classic. Yeah that was like that was exactly our jobs. Get- Fly as low as possible. The first bomb I ever dropped from a B-52 was from 80 feet above the ground.
+It's classic. Yeah, that was exactly our jobs. Get- Fly as low as possible. The first bomb I ever dropped from a B-52 was from 80 feet above the ground.
 
 [01:16:35] Art Bell:  
-Oh my God! I can't even imagine
+Oh my God! I can't even imagine wha-
 
-[01:16:38] Dale Brown:  
-Red Flag ranges.
+[01:16:37] Dale Brown:  
+Was at the Red Flag ranges.
 
 [01:16:38] Art Bell:  
 Yeah, I can't even imagine what the ground looks like going by at about what speed?

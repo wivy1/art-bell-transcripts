@@ -83,7 +83,7 @@ That's a lot of something. So, could you take out? Could you remember any items 
 Let me tell you about the 66 bags, and then I'll talk about items.
 
 [00:14:56] Art Bell:  
-All right.
+Good. All right.
 
 [00:14:57] William H. Doleman:  
 The 66 bags. I tried to do a count today. The stuff is actually in under lock and key in a vault in Roswell. That's being paid for by Sci Fi.
@@ -104,7 +104,13 @@ The number is tied to the location that that whatever it is came from, and if mu
 So, in other words, if you found something really startling, you could reference the FS number and go back to that exact spot.
 
 [00:15:32] William H. Doleman:  
-Oh yeah, we can say it came from level 3 of grid 16, which is located at 1850 north, 1963 east. And so we tie it down to a 50-by-50-centimeter area and a 10-centimeter level within that 50-by-50-centimeter area, and so we had 60 FS numbers, and I believe we had something like 24 bags that contained things, and then we have 60 bags that contained soil samples. And what we did, our job out there was basically to look for two things: any debris that was in the debris field that had somehow been missed by the government cleanup,
+Oh yeah, we can say it came from level 3 of grid 16, which is located at 1850 north, 1963 east. And so we tie it down to a 50-by-50-centimeter area and a 10-centimeter level within that 50-by-50-centimeter area.
+
+[00:15:48] Art Bell:  
+Uh-huh.
+
+[00:15:49] William H. Doleman:  
+And so we had 60 FS numbers, and I believe we had something like 24 bags that contained things, and then we have 60 bags that contained soil samples. And what we did, our job out there was basically to look for two things: any debris that was in the debris field that had somehow been missed by the government cleanup,
 
 [00:16:16] Art Bell:  
 Right.
@@ -1418,7 +1424,7 @@ Yeah, and its ballast was the fluid that was also its life support system becaus
 This was the final resting place of the crash itself. In other words, the program suggested that it was actually largely intact.
 
 [01:42:56] William McDonald:  
-Absolutely, there wasn't much debris for the archaeologists to find because, except for a debris plug from the upper left-hand dorsal portion of the vehicle, which occurred over the Corona Ranch, which is now owned by Stuart Vogel,
+Absolutely, there wasn't much debris for the archaeologists to find because, except for a debris plug from the upper left-hand dorsal portion of the vehicle, which occurred over the Corona Ranch, which is now owned by Stuart Bogle,
 
 [01:43:10] Art Bell:  
 Yes.
@@ -1715,7 +1721,7 @@ It's possible, but as my father, who's a top government scientist, retired, and 
 Yeah, but you know, there's a golden BB thing. I mean, in Vietnam, on occasion, you know, some little farmer in the middle of a rice field somewhere with a single rifle would point it at the F-14, and by God, every now and then he'd put a round in just the right place, and one of those Tomcats would come screaming down.
 
 [02:03:05] William McDonald:  
-Sure, they brought down an F-8 Crusader that way.
+That's true. They brought down an F-8 Crusader that way.
 
 [02:03:07] Art Bell:  
 That's right.
@@ -1757,7 +1763,7 @@ Think microprocessors designed three dimensionally to mimic the function, struct
 Bill, hold it right there. We're at the top of the hour, and we'll be right back from the high desert. It's all about Roswell tonight, and for good reason. I'm Art Bell. The saying goes, "Don't touch that dial."
 
 [02:06:56] Art Bell:  
-Unfortunately, in ufology, a lot of times the only way you've known you know sure you've gone too far is when the bullet hits bone. Maybe not the lead bullet, but you know, like the cancer bullets or some kind of bullet hits bone. That's how you know. We've been talking about people who are close to death and dying, and what they've said, and what we know tonight. We're talking about Roswell. Bill McDonald is here, and he'll be right back. Once again, Bill McDonald. As I said, Bill, we've been talking about people close to death and/or dying before he died. I was blessed to have given Colonel Corso, Colonel Philip Corso. I did several really, really incredibly intense interviews with Colonel Corso, and as you know, Colonel Corso was in receipt of a lot of materials that were later then transferred. He said, in fact, by himself, to private industry that made a lot of the things that we regard as very common today, pieces of technology that ended up becoming products that we use every day now, and I, you know, in talking to the colonel for hours, I absolutely positively came away with the feeling this man was telling the dead straight truth, and that's just the way he came across. And that's been my only experience with judging a man and his voice and knowing where he was in his life. He knew he was at the end of his life, yet he knew pretty much he was at the end of his life. And I-
+Unfortunately, in ufology, a lot of times the only way you've known you know sure you've gone too far is when the bullet hits bone. Maybe not the lead bullet, but you know, like the cancer bullets or some kind of bullet hits bone. That's how you know. We've been talking about people who are close to death and dying, and what they've said, and what we know tonight. We're talking about Roswell. Bill McDonald is here, and he'll be right back. Once again, Bill McDonald. As I said, Bill, we've been talking about people close to death and/or dying before he died. I was blessed to have given Colonel Corso, Colonel Philip Corso. I did several really, really incredibly intense interviews with Colonel Corso, and as you know, Colonel Corso was in receipt of a lot of materials that were later then transferred. He said, in fact, by himself, to private industry that made a lot of the things that we regard as very common today, pieces of technology that ended up becoming products that we use every day now, and I, you know, in talking to the colonel for hours, I absolutely positively came away with the feeling this man was telling the dead straight truth, and that's just the way he came across. And that's been my only experience with judging a man and his voice and knowing where he was in his life. He knew he was at the end of his life, yet he knew pretty much he was at the end of his life. And I judged, I-
 
 [02:08:45] William McDonald:  
 Colonel Corso was one of my sources, Art.
@@ -1835,10 +1841,16 @@ That's right.
 And so, Earth-like worlds where you have liquid water and vast mineral deposits and compatible DNA are few and far between, which makes the Earth and other planets like it a highly strategically valuable oasis, and after culling all this information for 11 years through the UFO community, I mean I've been at it since 1992 and 1991. I've come to the conclusion that we're being ranched, and the analogy is exactly like what the old cattle barons of North American Australia were like back in the 1800s. And occasionally you have multiple, you have factions that have multiple species within, and factions that are homogeneous and species specific, they target specific populations, especially in countries where the genetic pool is very mixed, and that they harvest DNA along with boron, beryllium, manganese, and other exotic minerals that they need to replicate their, you know, vehicles which are artificially intelligent and are at an equal capacity on par with the users, which are the organic entities involved, the occupants.
 
 [02:13:03] Art Bell:  
-All right, but what are they harvesting from us?
+All right, but what are they harvesting from us and-
 
 [02:13:06] William McDonald:  
-Raw DNA. You remember the old analogy from Jurassic Park where they took frog DNA to fill in the gaps?
+Raw DNA.
+
+[02:13:08] Art Bell:  
+Raw DNA.
+
+[02:13:08] William McDonald:  
+You remember the old analogy from Jurassic Park where they took frog DNA to fill in the gaps?
 
 [02:13:12] Art Bell:  
 Of course.

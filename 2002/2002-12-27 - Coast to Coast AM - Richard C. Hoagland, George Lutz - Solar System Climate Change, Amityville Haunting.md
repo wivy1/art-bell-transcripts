@@ -419,10 +419,10 @@ I won't say bell.
 Yeah, you know, you found the crow.
 
 [00:25:41] Richard C. Hoagland:  
-If even one is inexplicably bizarre, to the point where it demands more answers, we have done our job. Do you know that that set of images, that infrared image that was released to us under the most bizarre circumstances this summer, has elicited more over-the-top reaction from our enemies probably than anything that we've been involved in since 1998 when you went through something?
+If even one is inexplicably bizarre, to the point where it demands more answers, we have done our job. Do you know that that set of images, that infrared image that was released to us under the most bizarre circumstances this summer, has elicited more over-the-top reaction from our enemies probably than anything that we've been involved in since 1998 when you and I went through some-
 
 [00:26:10] Art Bell:  
-Yeah, I'm not surprised, Richard. That is over. It's way over the top. I mean, it's a damn city. Of course, it elicited a lot of reaction.
+Well, I'm not- Yeah, I'm not surprised, Richard. That is over. It's way over the top. I mean, it's a damn city. Of course, it elicited a lot of reaction.
 
 [00:26:18] Richard C. Hoagland:  
 Well, it should, and oddly enough, I think, in a strange way, and I'm going to move into the next area of this with a segue that I hope you'll appreciate. I think it can potentially begin to help us understand why we are moving hell bent for leather toward war with one nation on this planet. When, as you pointed out a moment ago, there's another nation half a world away, which has got them, is making them, and bragging about them, and throwing out the inspectors.
@@ -497,7 +497,7 @@ That means you're starting Tuesday, right?
 Well, maybe Wednesday.
 
 [00:30:52] Richard C. Hoagland:  
-We should start a museum.
+Maybe we should start a museum.
 
 [00:30:54] Art Bell:  
 Yeah, no kidding.
@@ -2354,10 +2354,16 @@ I haven't. You and I have really never met.
 No, we were on the History Channel special together, and we talked on the phone years ago, but somehow we kept missing each other.
 
 [02:31:53] George Lutz:  
-We were on the Lou Gentile show.
+We were on the Lou Gentile show at the same time.
 
 [02:31:55] Joel Martin:  
-Yes, I was on the Lou Gentile show recently as well. Yes, and as you know, I was the first reporter there that horrible night in November of 1974, and I saw one of the dead bodies, and later was questioned by the DA, and then, you know, became involved with the side of the story that called it a hoax, as you just referred to, and you know, had years and years of listening to Stephen Kaplan debate the Webbers and I'm forgive me, the Warrens about whether it was true or not. And I really have not the same opinion as Stephen Kaplan has that it was a hoax. And I don't believe that at all. What I wanted you to do, I was hopeful, was to clear up some of the questions I had because when I was there the first night in '74, I never thought the story would continue. Then 5 years later, I had that exclusive radio interview with Bill Weber, and he contradicted a lot of what you said, or at least you know raised doubts about it.
+Yes, I was on the Lou Gentile show recently as well.
+
+[02:31:58] George Lutz:  
+Yeah.
+
+[02:31:58] Joel Martin:  
+And as you know, I was the first reporter there that horrible night in November of 1974, and I saw one of the dead bodies, and later was questioned by the DA, and then, you know, became involved with the side of the story that called it a hoax, as you just referred to, and you know, had years and years of listening to Stephen Kaplan debate the Webbers and I'm forgive me, the Warrens about whether it was true or not. And I really have not the same opinion as Stephen Kaplan has that it was a hoax. And I don't believe that at all. What I wanted you to do, I was hopeful, was to clear up some of the questions I had because when I was there the first night in '74, I never thought the story would continue. Then 5 years later, I had that exclusive radio interview with Bill Weber, and he contradicted a lot of what you said, or at least you know raised doubts about it.
 
 [02:32:52] Art Bell:  
 Joel, Joel, Joel, what do you want cleared up?

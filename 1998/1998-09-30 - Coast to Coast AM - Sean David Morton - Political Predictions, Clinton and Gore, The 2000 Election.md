@@ -155,7 +155,7 @@ In your opinion, and what percentage, honestly, of married men do you think chea
 Boy, I don't know. I mean, that's an honest answer. I really don't know.
 
 [00:24:36] Caller 2 (Galana):  
-Could it? I mean, could it be like 85%? Could that really be true? People, you don't even think about.
+Could it? I mean, could it be like 85%? Could that really be true? People you don't even think about, if you find out-
 
 [00:24:44] Art Bell:  
 You mean like, for example, in their entire married life, one cheat would count?
@@ -404,7 +404,13 @@ You know, I mean, that's what they do on TV. They got eight minutes. They've got
 Yeah.
 
 [00:40:59] Art Bell:  
-And so they take an angle they think will be interesting to-
+And so they take an angle they think-
+
+[00:41:01] Caller 5:  
+Yeah.
+
+[00:41:01] Art Bell:  
+Will be interesting to their audience.
 
 [00:41:02] Caller 5:  
 I'm glad you were there.
@@ -1564,10 +1570,16 @@ So they did. The president's demise beginning with the first day you predicted o
 That he would have one year from August 17th before he would be out of office due to health reasons. And I've got a whole list of stuff here. I know people are probably getting bored about it, but I'll give you exact dates of all the things. You know, I've met with my whole staff of people. I've called them on the phone. I've had them verify certain things for me. So I've got a whole list of stuff about what's going to happen with a Gore presidency, what the ramifications are. You know, I had a very, very powerful vision about this. I mean, I literally had in my meditations what I believe to be an angel of the Creator appear and say, "Give me this prophecy," where he talked about the two-headed beast. That of the two-headed beast, one shall be slain by his friends. That he will continue to be popular because of his greed, because of the greed of the people, that the mob will cheer his name. But of the two-headed beast, one shall be slain by his friends; the other shall rule not much longer in disgrace or not at all. And the two-headed beast, of course, is the president and the vice president. We elect two men to be president. The president and the vice president we elect at the same time. That no matter what happens, that even though he's going to continue to be popular with the people, appealing to their greed, their pocketbooks, if you will, that he's done. His fate is written, and that information will eventually come out that will destroy him. But it's still going to be his health. And I don't know. Did you want to get it? Let me finish the country here, and then we'll get into the Clinton stuff because I've got a whole list of Clinton.
 
 [02:21:41] Art Bell:  
-All right. When, as I said, when you speak, people now listen because you've hit so many on the head. Now, you mentioned Omaha earlier, and that brought on a spate of faxes. For God's sakes, don't let him stop now. What about he mentioned Omaha?
+All right. When, as I said, when you speak, people now listen because you've hit so many on the head. Now, you mentioned Omaha earlier, and that brought on a spate of faxes. For God's sakes, don't let him stop now. What about- He mentioned Omaha.
 
 [02:21:56] Sean David Morton:  
-What about Omaha? Let me cover the country as to what I've picked up this time around, and then we'll give the for more detail on this. Let me give the address and the 800 number for the newsletter.
+Okay, let me-
+
+[02:21:56] Art Bell:  
+What about Omaha?
+
+[02:21:57] Sean David Morton:  
+Let me cover the country as to what I've picked up this time around, and then we'll give the for more detail on this. Let me give the address and the 800 number for the newsletter.
 
 [02:22:08] Art Bell:  
 Right.
@@ -1857,13 +1869,25 @@ Well, at least the federal system for that period of time, yes.
 Yeah.
 
 [03:17:13] Sean David Morton:  
-And there's the story that Hillary goes to a psychic. Have you heard this? That Hillary goes to a psychic and the gypsy's looking into the crystal ball and she says, "Oh, I see that your husband dies." And Hillary says, "Really? Do they find me not guilty?" Anyway, as far as that goes, as I said, as far as Clinton goes, again, not much really goes on. There's a lot of hemming and hawing until after the election. There's a record low voter turnout on November 4th. I mean, record numbers of people do not go to the polls, which bodes very, very well for the Republicans. You're also going to start to see women's groups start coming out against Clinton. I'm sort of wondering
+And there's the story that Hillary goes to a psychic. Have you heard this? That Hillary goes to a psychic and the gypsy's looking into the crystal ball and she says, "Oh, I see that your husband dies." And Hillary says, "Really? Do they find me not guilty?" Anyway, as far as that goes, as I said, as far as Clinton goes, again, not much really goes on. There's a lot of hemming and hawing until after the election. There's a record low voter turnout on November 4th. I mean, record numbers of people do not go to the polls, which bodes very, very well for the Republicans. You're also going to start to see women's groups start coming out against Clinton. I'm sort of wondering because-
 
 [03:17:53] Art Bell:  
 When is that going to happen?
 
 [03:17:54] Sean David Morton:  
-That's going to start happening in January. I mean, where are the Gloria Allreds and the Barbara Boxers and the you know, NOW, the National Organization of Women or non-orgasmic whiners as some people call them, where the heck are they? I mean, here we got a president mashing women in the White House, right, left, and center, and they're strangely mute.
+That's going to start happening in January. I mean, where are the Gloria Allreds and the Barbara Boxers and the-
+
+[03:17:58] Art Bell:  
+Oh, absolutely.
+
+[03:18:00] Sean David Morton:  
+And the, you know, NOW, the National Organization of Women or-
+
+[03:18:03] Art Bell:  
+I know.
+
+[03:18:04] Sean David Morton:  
+Non-orgasmic whiners as some people call them, where the heck are they? I mean, here we got a president mashing women in the White House, right, left, and center, and they're strangely mute.
 
 [03:18:14] Art Bell:  
 Non-orgasmic whiners, Sean.
@@ -1949,10 +1973,10 @@ Correct. Because he hasn't. He didn't go after Vince. He when Richard Fiske was 
 Yes.
 
 [03:28:22] Sean David Morton:  
-Fiske was yanked out. Was basically when Fiske either began. There's two theories on this. It's true.
+Fiske was yanked out. Was basically when Fiske either began. There's two theories on this.
 
-[03:28:27] Art Bell:  
-No, it's true.
+[03:28:26] Art Bell:  
+True. It's true. No, it's true.
 
 [03:28:27] Sean David Morton:  
 Yeah, and Starr came in and Starr basically completed the cover-up on Vince Foster, plugged all the holes in the boat, and without Vince Foster, you don't have Whitewater. You can't do Whitewater, and of course, you know everybody that knows anything about Whitewater, you know, committed Arkansas suicide, which is you know, killing yourself with a baseball bat by hitting yourself 40 times in the head,
@@ -2380,13 +2404,25 @@ Good. Where it's going. First, I want to ask you: Would you both of you like a w
 I think Art's pretty well set up, and I'm pretty well set up at the moment. But you know, you can send me some email. I'm at `delphiassociates.com`.
 
 [04:26:15] Art Bell:  
+Yeah-
+
+[04:26:15] Caller 14:  
+All right.
+
+[04:26:15] Art Bell:  
 There you go. We don't really allow otherwise web addresses given out on the air.
 
 [04:26:19] Caller 14:  
 Over the air?
 
 [04:26:20] Art Bell:  
-Yeah, because we've been fooled too many times.
+Yeah.
+
+[04:26:20] Caller 14:  
+Okay.
+
+[04:26:20] Art Bell:  
+Because we've been fooled too many times.
 
 [04:26:23] Caller 14:  
 All right, no problem. I told you I'd like to be on as a guest before, and I'll send you that over the computer.
@@ -2638,7 +2674,7 @@ And Arthur Bell is absolutely out of this world.
 He's a nice man, isn't he?
 
 [04:44:33] Caller 15:  
-The last few years, I've seen him grow. You when one gets older, and you've studied all of your life, and you hear people start to talk and respond to things. I've seen him grow into such an exciting, intelligent.
+The last few years, I've seen him grow. You when one gets older, and you've studied all of your life, and you hear people start to talk and respond to things. I've seen him grow into such an exciting intelligence.
 
 [04:44:47] Sean David Morton:  
 Well, that's also why

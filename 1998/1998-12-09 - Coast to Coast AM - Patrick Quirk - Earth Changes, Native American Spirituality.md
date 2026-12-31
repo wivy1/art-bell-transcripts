@@ -2541,13 +2541,13 @@ That's what I got from.
 You were seeing half the sky as red, correct?
 
 [02:45:15] Caller 22 (Diana):  
-Right.
+Right. It-
 
 [02:45:15] Art Bell:  
 Oh, okay.
 
-[02:45:15] Caller 22 (Diana):  
-It came from the horizon, went up. There was like a halfway line right across the top of the sky.
+[02:45:16] Caller 22 (Diana):  
+Came from the horizon, went up. There was like a halfway line right across the top of the sky.
 
 [02:45:21] Patrick Quirk:  
 Okay, half of the sky was red, and the other half of the sky?

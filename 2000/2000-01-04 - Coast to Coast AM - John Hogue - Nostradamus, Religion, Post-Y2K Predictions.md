@@ -262,10 +262,10 @@ Right. He was at 20,000 and then he climbed to 34,000.
 Well, you're definitely in trouble up there.
 
 [00:30:10] Caller 2:  
-Right. And the last thing they that he reported is he was going to climb to 35,000 to try to see what these aircraft were that were approaching from his right. So he
+Right. And the last thing they that he reported is he was going to climb to 35,000 to try to see what these aircraft were that were approaching from his right.
 
 [00:30:20] Art Bell:  
-But they didn't characterize them as.
+So he- But they didn't characterize them as-
 
 [00:30:23] Caller 2:  
 They never identified what they were anywhere in the report. Even you know there's nowhere in the report that they identify them later as a group of commercial planes or anything like that. They don't say that these high flying jet aircraft. They classify them as high flying jet aircraft.
@@ -1498,10 +1498,10 @@ Sound almost reasonable? Dead Sea- Well, I mean, I have other reasons besides ju
 Well, there's what about the inflections? You know, let's say you're right. Let's say you have. Let's say you have the actual scriptures, but do you have the pauses that Jesus gave? Do you have the moments of silence and the inflections? Without those, dead words can be applied in all kinds of ways. But even then, it's not enough for me.
 
 [02:13:13] Caller 5:  
-That's okay. I've more. But even then, I mean, Jesus didn't speak so that everybody was supposed to be confused all the time. Most of the Bible you don't know that you're assumed to be understood.
+That's okay. I've more. But even then, I mean, Jesus didn't speak so that everybody was supposed to be confused all the time. Most of the Bible was intended to be understood.
 
-[02:13:24] John Hogue:  
-You're assuming that.
+[02:13:22] John Hogue:  
+You don't know that. You're assuming that. You're assuming that.
 
 [02:13:25] Caller 5:  
 I am, and you know what? If it's an assumption. Assumption I have to live with, then I will.
@@ -2072,7 +2072,13 @@ Good evening, John.
 Good evening.
 
 [02:49:05] Caller 11:  
-I'm sorry, I'm going to miss you in New York, Art. I'm a former New Yorker myself, and have a good time when you're there.
+I'm sorry, I'm going to miss you in New York, Art. I'm a former New Yorker myself, and-
+
+[02:49:09] Art Bell:  
+Aw.
+
+[02:49:10] Caller 11:  
+Have a good time when you're there.
 
 [02:49:11] Art Bell:  
 Thank you.

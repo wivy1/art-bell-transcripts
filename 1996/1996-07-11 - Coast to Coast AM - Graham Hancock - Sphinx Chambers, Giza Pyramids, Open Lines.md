@@ -1001,7 +1001,13 @@ Mass awakening, mass awakening. It's an awakening. I do one thing I do. I really
 First-time caller line, you're on the air with Graham Hancock. Hello.
 
 [01:49:44] Caller 11:  
-Hello, Art. Hello, Graham. Hi. Back in the early '80s, I used to watch this television. Can I give the name?
+Hello, Art. Hello, Graham.
+
+[01:49:46] Graham Hancock:  
+Hi.
+
+[01:49:48] Caller 11:  
+Back in the early '80s, I used to watch this television. Can I give the name?
 
 [01:49:53] Art Bell:  
 Oh yes, yes. Where are you, sir?

@@ -193,19 +193,25 @@ What satellite?
 It's a small satellite out there. I launched from a balloon. I told you about it.
 
 [00:31:59] Art Bell:  
-Oh, that's right.
+Oh, that's right. Yeah. What about it?
 
 [00:32:00] Caller 4:  
 The unbelievable one, yeah.
 
 [00:32:02] Art Bell:  
-Yes, well, you know, hardly anybody believed you. I mean, I, you know, I get these computer messages.
+Yes, well, you know, hardly anybody believed you.
+
+[00:32:05] Caller 4:  
+Well, that's cool.
+
+[00:32:05] Art Bell:  
+I mean, I, you know, I get these computer messages.
 
 [00:32:08] Caller 4:  
-Huh?
+Uh-huh.
 
 [00:32:09] Art Bell:  
-And do you have your radio on?
+And do you have your radio on or something like that?
 
 [00:32:11] Caller 4:  
 Oh, yeah, it's in the background. Let me turn it off.

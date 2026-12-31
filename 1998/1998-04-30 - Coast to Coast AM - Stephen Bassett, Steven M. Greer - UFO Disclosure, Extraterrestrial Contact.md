@@ -458,10 +458,10 @@ Well, because it's fun and because it's. See, I'm beginning to get that way myse
 Now you're not being dissuaded by those millions you're starting to pack into the bank, are you, Art?
 
 [00:28:15] Art Bell:  
-No, no.
+No.
 
 [00:28:16] Stephen Bassett:  
-Okay.
+No? Okay. Well, good.
 
 [00:28:17] Art Bell:  
 No. Look, my attitude about money, and it's not millions. My attitude about money is that as long as you have enough to be comfortable, I'm happy. Beyond that, it's all just you know, it's just money stacked somewhere, right? I don't care. I enjoy what I do, and I'm noting that as I get older, I'm more willing to go after things that are very likely to get me in trouble, and I don't care.
@@ -554,10 +554,10 @@ Disclosure
 That the alien presence is here.
 
 [00:37:04] Art Bell:  
-Yeah, it is the moment of disclosure, the real disclosure.
+Yeah, it is the moment of disclosure, right?
 
 [00:37:07] Stephen Bassett:  
-I'm not you know, like archaeology's on the Mars is a major disclosure, but that's not midnight on the clock. Midnight on the clock is a major moment in obviously human history, and it obviously is not quite as negative as nuclear war.
+The real disclosure. I'm not you know, like archaeology's on the Mars is a major disclosure, but that's not midnight on the clock. Midnight on the clock is a major moment in obviously human history, and it obviously is not quite as negative as nuclear war.
 
 [00:37:20] Art Bell:  
 No, but I bet the Monica Lewinsky scandal and all the rest of that moved it away from midnight a little bit.
@@ -1076,13 +1076,13 @@ That's a setback. Of course, you have an option: go get more resources. I think 
 Indeed.
 
 [02:05:38] Stephen Bassett:  
-But I view everything that's going on as important, and they all work together in an integrated fashion. And there are reasons and benefits to each approach, and that ultimately, when it's said and done, it'll never it'll never be really clear as to whether one, in fact, succeeded and the others failed, or whether they all work together to succeed. For instance, the effect of a private disclosure process like he's describing might have much greater chance of success because of all of the government meetings and approaches and lobbying and facts and everything else that went into them, because there was a more receptive audience and they were going they will move quickly enough to to
+But I view everything that's going on as important, and they all work together in an integrated fashion. And there are reasons and benefits to each approach, and that ultimately, when it's said and done, it'll never it'll never be really clear as to whether one, in fact, succeeded and the others failed, or whether they all work together to succeed. For instance, the effect of a private disclosure process like he's describing might have much greater chance of success because of all of the government meetings and approaches and lobbying and facts and everything else that went into them, because there was a more receptive audience and they were gonna- they will move quickly enough to take it over the threshold.
 
 [02:06:17] Art Bell:  
-If if if if it succeeded, Stephen, I think you said it before the break, and the doctor did too, and I agree. If it succeeded, the government would quickly follow on with no choice.
+If it succeeded, Stephen, I think you said it before the break, and the doctor did too, and I agree. If it succeeded, the government would quickly follow on with no choice.
 
 [02:06:27] Stephen Bassett:  
-Yeah, and but there would be a we still have a different effect on the population. I, you know, my, my tact, and I make this very clear on the on my website or the Paradigm Research Group website, Paradigm Clock, is that disclosure is inevitable and imminent. The issue is how is it going to be handled?
+Yeah, and, but there would be a dif- it would still have a different effect on the population. I, you know, my, my tact, and I make this very clear on the on my website or the Paradigm Research Group website, Paradigm Clock, is that disclosure is inevitable and imminent. The issue is how is it going to be handled?
 
 [02:06:47] Art Bell:  
 Correct.
@@ -1553,7 +1553,13 @@ Okay. So-
 That's where I stepped in, and that's-
 
 [02:38:39] Stephen Bassett:  
-That ugliness. That ugliness was lying behind that article, and then it emerged. And then Jim Dilettoso and Korff got together, had the debate. Now let me. Now, now I will address the Dilettoso issue.
+That ugliness. That ugliness was lying behind that article, and then it emerged. And then Jim Dilettoso and Korff got together, had the debate. Now let me-
+
+[02:38:47] Art Bell:  
+Yep.
+
+[02:38:47] Stephen Bassett:  
+Now, now I will address the Dilettoso issue.
 
 [02:38:49] Art Bell:  
 Okay. And so far, all you've said is “Jim had a bad day.” Damn it! It was more than that.

@@ -719,7 +719,13 @@ Yeah, and I ran in, and he said, "I just got to tell you, I just finished your b
 Really?
 
 [00:52:21] Paul Pearsall:  
-About 10 years ago, there was a doctor I don't remember his name who interviewed several several heart transplant surgeons. The only one who remained skeptical, even very negatively, so was Dr. DeBakey, who said, "It’s simply a pump." But you know what surprises me about that, Art?
+About 10 years ago, there was a doctor I don't remember his name who interviewed several several heart transplant surgeons. The only one who remained skeptical, even very negatively, so was Dr. DeBakey,
+
+[00:52:32] Art Bell:  
+Mm-hmm.
+
+[00:52:33] Paul Pearsall:  
+Who said, quote, "It’s simply a pump." But you know what surprised me about that, Art?
 
 [00:52:38] Art Bell:  
 What?
@@ -1996,7 +2002,7 @@ We bypassed it. We lost it for a while. One of the things I learned is how stupi
 Really,
 
 [02:16:51] Paul Pearsall:  
-I have seen, I've held the heart in my hand, I have felt that energy. You ask any transplant surgeon, we - I have set the diseased heart next to the healthy heart that's going to go in the body.
+I have seen, I've held the heart in my hand, I have felt that energy. You ask any transplant surgeon, we - I have sat the diseased heart next to the healthy heart that's going to go in the body.
 
 [02:17:03] Art Bell:  
 Yes,
@@ -2345,7 +2351,7 @@ Yeah, you know, I'm confused. This off the... Well, this is not the main questio
 A bone marrow transplant.
 
 [02:37:32] Caller 3 (Susan):  
-Okay, I got it. But you.
+Okay, I got it. But you still ha-
 
 [02:37:33] Paul Pearsall:  
 At Harper Hospital.

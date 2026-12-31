@@ -1633,7 +1633,13 @@ They have to do that. And I have a rule. I put it on my website. In fact, I end 
 You know, but even if you tell them to get out and they get out, what do they do with it?
 
 [01:44:52] Gary North:  
-Well, I'm just using it as an example, as a peak of the market, any market. I don't care what we're talking about. If a million people are into anything, and you say you better get out of that thing, right? A million of them can't get out unless another million of them show up to get in.
+Well, I'm just using it as an example, as a peak of the market, any market. I don't care what we're talking about. If a million people are into anything, and you say you better get out of that thing.
+
+[01:45:07] Art Bell:  
+Right.
+
+[01:45:08] Gary North:  
+A million of them can't get out unless another million of them show up to get in.
 
 [01:45:12] Art Bell:  
 Right, sure.
@@ -1679,13 +1685,31 @@ So we're by asking the question, you're saying less than worst case scenario, an
 Some power, let's say some power remains.
 
 [01:50:08] Gary North:  
-Some power, some phones, and so forth. The net's a very efficient way to communicate. Email is going to be vital to people, right? Because you can get communications fast digitally to somebody. He can respond rapidly. Email is going to be a tremendously important thing to keep families together.
+Some power, some phones, and so forth. The net's a very efficient way to communicate. Email is going to be vital to people.
+
+[01:50:14] Art Bell:  
+Right.
+
+[01:50:15] Gary North:  
+Because you can get communications fast digitally to somebody. He can respond rapidly. Email is going to be a tremendously important thing to keep families together.
 
 [01:50:25] Art Bell:  
 Is your website Y2K compliant?
 
 [01:50:30] Gary North:  
-My personal opinion is it probably is. I think from what I can see, the internet technology generally has been ahead of the curve. I have not heard any real horror stories on the servers. So I certainly hope that it is. Now the question. Let's get to this one, Art. Let's get to the tough one. Let's say it's still up. Now the question is, how do I pay for- They're billing my credit card every month, right? And they ding that credit card, and I get service because they're able to ding the credit card. Now, it is vital to us. It's that the banking system does stay up, is compliant, doesn't get hit with runs, et cetera, et cetera. That the Japanese banks in one gigantic collapse don't lay 19 Godzillas dead in the middle of Wall Street.
+My personal opinion is it probably is. I think from what I can see, the internet technology generally has been ahead of the curve. I have not heard any real horror stories on the servers. So I certainly hope that it is. Now the question. Let's get to this one, Art. Let's get to the tough one. Let's say it's still up. Now the question is, how do I pay for it? See, they're billing my credit card every month.
+
+[01:51:04] Art Bell:  
+Right.
+
+[01:51:05] Gary North:  
+And they ding that credit card, and I get service because they're able to ding the credit card. Now-
+
+[01:51:10] Art Bell:  
+Correct.
+
+[01:51:11] Gary North:  
+It is vital to us. It's that the banking system does stay up, is compliant, doesn't get hit with runs, et cetera, et cetera. That the Japanese banks in one gigantic collapse don't lay 19 Godzillas dead in the middle of Wall Street.
 
 [01:51:31] Art Bell:  
 Right.
@@ -2050,16 +2074,34 @@ Give me the numbers again. I'm not-
 872-7733.
 
 [02:20:03] Art Bell:  
-33\. Is that a 24-hour number?
+33\.
+
+[02:20:04] Gary North:  
+But I-
+
+[02:20:04] Art Bell:  
+Is that a 24-hour number?
 
 [02:20:06] Gary North:  
-Probably not. I don't really run that end of the company. I just write the thing. If somebody wants it, they can call.
+Probably not. I don't really run that end of the company. I just write the thing.
+
+[02:20:11] Art Bell:  
+I gotcha.
+
+[02:20:11] Gary North:  
+If somebody wants it, they can call.
 
 [02:20:12] Art Bell:  
-All right, it's 1-800-872-7733. I've got it.
+All right, it's 1-800-872-7733.
 
-[02:20:19] Gary North:  
-1-800. 1-800-TRAPPED. But the main thing is on the free one. I feel better about that because then I can communicate with people, tell them what I really think. It's not costing them anything. If they don't like it, they can get rid of it or ignore it. And I prefer to do it that way. Ultimately, what we're doing here, Art, obviously, is to alert a kind of a remnant of the population.
+[02:20:16] Gary North:  
+733\.
+
+[02:20:18] Art Bell:  
+I've got it. All right.
+
+[02:20:18] Gary North:  
+Yeah. 1-800. 1-800-TRAPPED. But the main thing is on the free one. I feel better about that because then I can communicate with people, tell them what I really think. It's not costing them anything. If they don't like it, they can get rid of it or ignore it. And I prefer to do it that way. Ultimately, what we're doing here, Art, obviously, is to alert a kind of a remnant of the population.
 
 [02:20:41] Art Bell:  
 A remnant, right?

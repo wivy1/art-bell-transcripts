@@ -1544,7 +1544,13 @@ Oh, Art, I love this question.
 Good.
 
 [01:21:12] David Anderson:  
-Well, you know, I think the best way to start with that question is to say that probably for about 2,000 years, people have been asking it and have offered many answers, and I don't think I can improve on that. But I think one of the most important things that I always point out is that time is, to many of us, a very strange and curious thing. And one of the tests I'd encourage your listeners to do, if they haven't done it already, walk up to a friend or a family member or a stranger on the street and ask them, "Do you know what time is?" And they'll all nod their head like, "Absolutely, yes, they do," and they're almost sure to answer yes. But when they do, and you ask them to explain it, they'll never have an answer for you. They cannot find the words to explain what time is. And what's interesting is, even as far back as the fourth century, Saint Augustine even said it differently. He said, "What then is time? If no one asks me, I know. If I wish to explain it to one that asks, I know not." And it tells you it's a very deep insight into what the psychology of time really is. I think also sometimes I think maybe after 2,000 years we don't seem to have a good definition for time. Maybe perhaps we don't want to understand it. A lot of times people talk about time with a negative connotation because maybe it's linked to our own mortality.
+Well, you know, I think the best way to start with that question is to say that probably for about 2,000 years, people have been asking it and have offered many answers, and I don't think I can improve on that. But I think one of the most important things that I always point out is that time is, to many of us, a very strange and curious thing. And one of the tests I'd encourage your listeners to do, if they haven't done it already, walk up to a friend or a family member or a stranger on the street and ask them, "Do you know what time is?" And they'll all nod their head like, "Absolutely, yes, they do," and they're almost sure to answer yes. But when they do, and you ask them to explain it, they'll never have an answer for you. They cannot find the words to explain what time is. And what's interesting is, even as far back as the fourth century, Saint Augustine even said it differently. He said, "What then is time? If no one asks me, I know. If I wish to explain it to one that asks, I know not." And it tells you it's a very deep insight into what the psychology of time really is. I think also sometimes I think maybe after 2,000 years we don't seem to have a good definition for time.
+
+[01:22:19] Art Bell:  
+No.
+
+[01:22:19] David Anderson:  
+Maybe perhaps we don't want to understand it. A lot of times people talk about time with a negative connotation because maybe it's linked to our own mortality.
 
 [01:22:27] Art Bell:  
 Sure, it's our enemy ultimately, right?
@@ -1811,7 +1817,7 @@ Well, I'm not sure of that myself. I, in other words, I do have questions. Since
 I don't I don't.
 
 [01:39:58] Art Bell:  
-That's a hard question.
+That's a hard question, huh?
 
 [01:39:59] David Anderson:  
 No no it's a wonderful question. Those are the best kind of questions, Art. Is that I don't feel it's blasphemous. I think the nature of time again and our lack of understanding it is really again just a place where our mind is bumping into its own limitation. I mean we live in a wonderful universe, a wonderful world filled with all kinds of magic, and we just don't see it and we don't understand it all the time. And that doesn't mean pursuing this is a wrong thing to do. Pursuing it with danger or risk to life would be a wrong thing to do. But pursuing time control technology and all the benefits that it's already showing us, and that again we hope to have this in everyday application within the next 5 to 6 years.
@@ -2726,7 +2732,7 @@ Is it possible that they're time travelers from our future?
 Absolutely. It certainly is. And it opens up a whole fascinating area. All right, going back to the phones in a second, but here's another really good one. Stephen says, may have missed it earlier, but what happens to objects that enter or leave the time warp field, or pass through the boundary layer while the apparatus is turned on? For example, what would happen if you fired a shot from a gun of some kind into the field?
 
 [02:47:06] David Anderson:  
-Well, that shot obviously the time rate slows down, and you would see the physical effects of that. Again, remember the window that we're working in. We've accelerated time rates in the field to 300%, and we've decelerated it down to about successfully down to about 13%. And you will see when you put a material object through the field, you'll see the physical effects of it as if it was you know moving faster through time. If you put a living object through the boundary layer, it would be a very bad thing. As a matter of fact, when we start our experiments, we always initiate the field and then put the object in the field before we adjust the time rate divergence. Because this is too.
+Well, that shot obviously the time rate slows down, and you would see the physical effects of that. Again, remember the window that we're working in. We've accelerated time rates in the field to 300%, and we've decelerated it down to about successfully down to about 13%. And you will see when you put a material object through the field, you'll see the physical effects of it as if it was you know moving faster through time. If you put a living object through the boundary layer, it would be a very bad thing. As a matter of fact, when we start our experiments, we always initiate the field and then put the object in the field before we adjust the time rate divergence. Because it's just too dang-
 
 [02:47:50] Art Bell:  
 We were talking earlier about transcription errors. Now, if you were to put a living object through the field an operational field, is that the horrid result that you might get?

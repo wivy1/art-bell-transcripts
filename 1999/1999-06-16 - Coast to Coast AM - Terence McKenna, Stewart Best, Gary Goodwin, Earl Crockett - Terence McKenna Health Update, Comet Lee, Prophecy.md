@@ -1512,7 +1512,13 @@ Well, now what verse is she talking about?
 She's gone. She- I guess that which follows what you read.
 
 [02:13:59] Stewart Best:  
-Okay. We can- we went to the sun, and it says everyone will differ in the interpretation. High prices unguarded. This is Nostradamus. In other words, runaway capitalism is working, and none have prepared. Then there's another verse that says there will appear towards the north, not far from Cancer, the bearded star, and then it gives an indication that the Pope dies during that time.
+Okay. We can- we went to the sun, and it says everyone will differ in the interpretation. High prices unguarded. This is Nostradamus. In other words, runaway capitalism is working,
+
+[02:14:11] Art Bell:  
+Mm.
+
+[02:14:12] Stewart Best:  
+And none have prepared. Then there's another verse that says there will appear towards the north, not far from Cancer, the bearded star, and then it gives an indication that the Pope dies during that time.
 
 [02:14:27] Art Bell:  
 Boy, have you seen the Pope lately?

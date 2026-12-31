@@ -1628,7 +1628,7 @@ I felt it had to happen. I felt again. I. I really did it for my children. I fel
 You'd certainly always be asking yourself.
 
 [02:06:57] Lori Toye:  
-Always.
+Always. Always.
 
 [02:06:58] Art Bell:  
 If you were given that chance. East of the Rockies, you're on the air with Lori Toye. Hi. Hello.
@@ -2126,7 +2126,19 @@ Mm.
 That's for sure. But if you look at weather patterns, El Nino totally aside because people tend to blame everything on El Nino, there are basic, profound weather changes underway right now that have nothing to do with El Nino.
 
 [02:40:12] Caller 16:  
-Well, let me tell you about some of the strange things that have happened here. I know that you were stationed at Wheeler Air Force Base and used to like get out your Volkswagen and chase tornadoes, among other things.
+Well, let me tell you about some of the strange things that have happened here.
+
+[02:40:15] Art Bell:  
+Mm-hmm.
+
+[02:40:16] Caller 16:  
+I know that you were stationed at Amarillo Air Force Base and used to like get out your Volkswagen and chase tornadoes.
+
+[02:40:20] Art Bell:  
+It's true.
+
+[02:40:21] Caller 16:  
+Among other things.
 
 [02:40:23] Art Bell:  
 Yep.

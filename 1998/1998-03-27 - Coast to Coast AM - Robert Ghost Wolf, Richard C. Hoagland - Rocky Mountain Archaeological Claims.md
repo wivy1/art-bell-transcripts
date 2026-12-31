@@ -436,10 +436,10 @@ Because I'm working right now with coming up with the truth about knowledge, eve
 Well, I told you when I called Richard earlier, the website page at that point was secret. I gave him the address. He went and looked at it, and he just went, "Oh my God!" And that's going to be the reaction of many out there.
 
 [00:46:36] Robert Ghost Wolf:  
-Well, why don't we enter the gateway? And when we go in, you'll see a series of photos. If you hit those photos, and I guess I'm going to try to go through them chronologically. In other words, the way that they're laid out on the page. And I'll say beforehand that not all of the photos and all of the evidence that I have is here, and that's deliberate.
+Well, why don't we enter the gateway? And when we go in, you'll see a series of photos. If you hit those photos, and I guess I'm going to try to go through them chronologically. In other words, the way that they're laid out on the page. And I'll say beforehand that not all of the photos and all of the evidence that I have is here, and that's deliberate. I found -
 
 [00:47:00] Art Bell:  
-I found you have more photos than you post.
+In other words, you have more photos than you post.
 
 [00:47:02] Robert Ghost Wolf:  
 Oh, I have more photos, and I have more information.
@@ -1522,7 +1522,13 @@ Okay, and also, can you elaborate a little bit more on the expedition going in t
 All right, that's a good question, Robert.
 
 [02:12:58] Robert Ghost Wolf:  
-The people who let us in, which were two, came armed because of strange things that have been going on in those mountains. As I indicated earlier, there's been a obvious decrease in the population amongst the bighorn sheep, and the deer in that area. There were many, many stories of chupacabras, and so they would not, absolutely not go in there unless they had protection, protection for us, considering that we were going to go in there with our pipes and our sacred pipes and do our ceremony before we went in. And they didn't necessarily understand that. Some of them were just God-fearing cowboys. And he said, "Well, you do what you're going to do, Wolf. We're just going to sit here in case." And they absolutely made sure that we had to leave every day by 3:30, the latest, so that we could get out of where this was and get back to civilization before dark fell. They would not stay there after dark.
+The people who let us in, which were two, came armed because of strange things that have been going on in those mountains. As I indicated earlier, there's been a obvious decrease in the population amongst the bighorn sheep, and the deer in that area. There were many, many stories of chupacabras, and so they would not, absolutely not go in there unless they had protection, protection for us, considering that we were going to go in there with our pipes and our sacred pipes and do our ceremony before we went in. And they didn't necessarily understand that. Some of them were just God-fearing cowboys. And -
+
+[02:13:52] Art Bell:  
+That makes sense.
+
+[02:13:52] Robert Ghost Wolf:  
+They said, "Well, you do what you're going to do, Wolf. We're just going to sit here in case." And they absolutely made sure that we had to leave every day by 3:30, the latest, so that we could get out of where this was and get back to civilization before dark fell. They would not stay there after dark.
 
 [02:14:09] Art Bell:  
 Understood. All right, east of the Rockies, you're on the air with Robert Ghost Wolf. I take it you have seen the photos.
@@ -2401,7 +2407,19 @@ It made it harder for us to put the whole picture together. It's we're now deali
 I know.
 
 [03:04:47] Robert Ghost Wolf:  
-And what we're seeing now is an incredible realization of, you know, something that's getting us beyond the stereotype image of a bunch of guys in loincloths riding on horses, shooting buffaloes. Like that, there was a part of our history where that's where we were. You know, there was a part of the European history where everybody wore, you know, 500 pounds of metal and sat on a horse, and if they fell off, they stayed there for three days.
+And what we're seeing now is an incredible realization of, you know, something that's getting us beyond the stereotype image of a bunch of guys in loincloths riding on horses, shooting buffaloes.
+
+[03:04:57] Art Bell:  
+Hmm.
+
+[03:04:58] Robert Ghost Wolf:  
+Like, there was a part of our history where that's where we were. You know, there was a part of the European history where everybody wore, you know, 500 pounds of metal and sat on a horse, and if they fell off,
+
+[03:05:08] Art Bell:  
+Sure.
+
+[03:05:09] Robert Ghost Wolf:  
+they stayed there for three days.
 
 [03:05:10] Art Bell:  
 That's true.

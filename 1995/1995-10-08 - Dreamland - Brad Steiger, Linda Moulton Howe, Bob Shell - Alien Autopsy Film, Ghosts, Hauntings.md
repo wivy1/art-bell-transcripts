@@ -1227,7 +1227,7 @@ Mm hmm. So definitely-
 [01:20:30] Caller 2 (Larry):  
 Yeah, I know exactly what you're talking about with those-
 
-[01:20:33] Brad Steiger:  
+[01:20:33] Art Bell:  
 Interesting.
 
 [01:20:33] Caller 2 (Larry):  
@@ -1727,8 +1727,8 @@ Hello, Jack.
 [01:44:23] Brad Steiger:  
 Hi, Jack.
 
-[01:44:24] Caller 7 (Jack):  
-Mr. Steiger.
+[01:44:23] Caller 7 (Jack):  
+Hello, Mr. Steiger?
 
 [01:44:25] Brad Steiger:  
 Yes.
@@ -1736,10 +1736,10 @@ Yes.
 [01:44:25] Caller 7 (Jack):  
 I have. I'm wondering if your familiarity with an author by the name of Brandt, B-R-A-N-D-T, Kyle from Berkeley, California, published The War in Heaven, 1989, his own press called S.R. Press. He, like yourself, has a - an attention toward - addresses the importance of attention in manifestation and how it empowers the manifestation.
 
-[01:44:47] Brad Steiger:  
+[01:44:47] Art Bell:  
 Mm-hmm.
 
-[01:44:48] Unknown Speaker 2:  
+[01:44:48] Brad Steiger:  
 Mm-hmm.
 
 [01:44:48] Caller 7 (Jack):  

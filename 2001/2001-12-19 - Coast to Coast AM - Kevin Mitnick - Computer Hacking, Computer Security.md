@@ -83,6 +83,12 @@ No, you can demand it.
 Well, I could.
 
 [00:22:08] Art Bell:  
+You can demand -
+
+[00:22:08] Caller 1 (Pat):  
+My -
+
+[00:22:08] Art Bell:  
 You can demand it, ma'am.
 
 [00:22:10] Caller 1 (Pat):  
@@ -1358,13 +1364,31 @@ You know Packet Storm Security is a big one. There's SecurityFocus. I mean there
 And you almost have to be manic about it, don't you?
 
 [01:54:13] Kevin Mitnick:  
-Well, you know I was kind of tunnel visioned. I was you know I stayed up all night a lot of times.
+Well, you know -
 
-[01:54:18] Art Bell:  
-I bet four or five in the morning.
+[01:54:13] Art Bell:  
+I mean, it's the kind of thing where you -
 
-[01:54:19] Kevin Mitnick:  
-Oh yeah. Had trouble getting up for work the next day because I'd spend so much time on the computer. But I do want to mention one thing. Remember when we were talking about Magic Lantern?
+[01:54:14] Kevin Mitnick:  
+I was kind of tunnel visioned. I was, you know, I -
+
+[01:54:16] Art Bell:  
+Stayed up all night a lot of times, I bet.
+
+[01:54:16] Kevin Mitnick:  
+I spent a - Yeah, four or five in the morning.
+
+[01:54:19] Art Bell:  
+Oh yeah.
+
+[01:54:20] Kevin Mitnick:  
+Yeah. Had trouble getting up for work the next day
+
+[01:54:23] Art Bell:  
+Sure.
+
+[01:54:23] Kevin Mitnick:  
+because I'd spend so much time on the computer. But I do want to mention one thing. Remember when we were talking about Magic Lantern?
 
 [01:54:29] Art Bell:  
 Yes.

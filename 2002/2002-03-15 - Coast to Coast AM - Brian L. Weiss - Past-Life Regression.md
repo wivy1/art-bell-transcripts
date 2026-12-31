@@ -998,7 +998,19 @@ Really?
 Mm-hmm. And this is one of my answers. Try it. Experience it for yourself, and then you'll know because experience is stronger than belief.
 
 [01:25:12] Art Bell:  
-It's kind of scary, though. It's. I mean, the idea of trying it is kind of scary.
+It's kind of scary, though.
+
+[01:25:13] Brian L. Weiss:  
+It's- it's very safe.
+
+[01:25:14] Art Bell:  
+I mean, the idea of trying it is-
+
+[01:25:15] Brian L. Weiss:  
+Yeah.
+
+[01:25:16] Art Bell:  
+Kind of scary.
 
 [01:25:17] Brian L. Weiss:  
 Well, that's what I tell them. You know, if you really are so, and some of them really get emotional about this stuff, if you really want to know more, then try it. Is very safe. There aren't enough therapists. I train therapists at one or two hundred every year to do regression therapy. But it's still the demand is so high. I stop my waiting list at 5,000 people because it's ridiculous. I'd be doing this in my next lifetime.
@@ -1781,7 +1793,13 @@ Well, you're waking up. It's been happened. You didn't even miss a one beat. You
 Yeah, you're in the recovery room.
 
 [02:23:38] Caller 7 (John):  
-You're in the recovery room. They said they give you the injection to put you to sleep, and they say count to five, and you're sitting there physically counting one, two, three, four, and they say, "Mr. Williams, can you hear me?" I said, "Sure, I can hear you standing right." And you look around; you're in a different room, and it's all done. Well, wasn't no - wasn't no dream, wasn't no floating. How come you don't get no floating at that time?
+You're in the recovery room. They said they give you the injection to put you to sleep, and they say count to five, and-
+
+[02:23:45] Art Bell:  
+Mm-hmm.
+
+[02:23:46] Caller 7 (John):  
+And you're sitting there physically counting one, two, three, four, and they say, "Mr. Williams, can you hear me?" I said, "Sure, I can hear you standing right." And you look around; you're in a different room, and it's all done. Well, wasn't no - wasn't no dream, wasn't no floating. How come you don't get no floating at that time?
 
 [02:24:02] Art Bell:  
 All right, that's it's a perfectly fair question. As a matter of fact, the out-of-body experiences, Doctor Weiss, and the casual observations from the ceiling and all that - they're the exception, not the rule. Any idea why?
@@ -2061,8 +2079,8 @@ Hi. Good morning.
 [02:42:24] Art Bell:  
 Good morning.
 
-[02:42:25] Caller 11 (Jamie):  
-I'm Jamie from Spokane, Washington.
+[02:42:24] Caller 11 (Jamie):  
+I'm Jamie. I'm Jamie from Spokane, Washington.
 
 [02:42:27] Art Bell:  
 Okay.

@@ -3305,7 +3305,7 @@ Okay, what we were looking at is a planet.
 Oh, really?
 
 [02:13:05] Unknown Speaker 20 (recording):  
-Yeah, but, ironically, Oh. While everybody else was watching it, a couple of Niles guys had a night vision scope. Some lady who says she lives in Liberty came up to them. They're down here on the Strip.
+Yeah, but ironically, while everybody else was watching it, a couple of Niles guys had a night vision scope. Some lady who says she lives in Liberty came up to them. They're down here on the Strip.
 
 [02:13:17] Unknown Speaker 5 (recording):  
 Okay.
@@ -3431,7 +3431,19 @@ Precisely. Oh, by the way, Kenny, on Confirmation, they showed an officer whose 
 Right. Yes, that was in fact in the and one of the first segments that we heard after he needed time to gather his thoughts, he said.
 
 [02:17:18] Art Bell:  
-Oh, then I've got to go back and listen. This is one of those things that you cannot listen to one time. Right, really got to listen and dissect it.
+Oh.
+
+[02:17:18] Kenny Young:  
+It was prior to that.
+
+[02:17:20] Art Bell:  
+Then I've got to go back and listen. This is one of those things that you cannot listen to one time. You
+
+[02:17:24] Kenny Young:  
+Right, right.
+
+[02:17:24] Art Bell:  
+Really got to listen and dissect it.
 
 [02:17:26] Kenny Young:  
 And in fact, when you hear it again, it's even better.
@@ -3926,16 +3938,10 @@ Not at all. So, and nobody saw anything backtracking. So, it sounds like whateve
 Look, there's no way in hell that what we heard for the most part was people pondering quietly whether they were seeing a star or not twinkling.
 
 [02:35:11] Caller 11:  
-Oh, they were definitely chasing something towards Brookfield.
+Oh, they were definitely chasing something towards Brookfield. That's for certain.
 
 [02:35:13] Art Bell:  
-That's for certain.
-
-[02:35:14] Caller 11:  
-That's for certain.
-
-[02:35:14] Art Bell:  
-Is right.
+Yeah, yeah. "That's for certain" is right.
 
 [02:35:15] Kenny Young:  
 Here's what's interesting too is toward the end of the tape, the officer was observing the jet planes, and he speculated they were from the military base.

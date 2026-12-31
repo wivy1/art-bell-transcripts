@@ -235,10 +235,10 @@ That's right.
 And from the next town is Reston, Virginia.
 
 [00:22:08] Art Bell:  
-I thought you might be-
+I thought you might be close.
 
 [00:22:09] Ted Flynn:  
-Where we're about a whopping five minutes from that.
+And that's where we're about a whopping five minutes from that.
 
 [00:22:12] Art Bell:  
 I see. Well, it would have taken about a whopping five minutes, I suppose, for that awful thing to have reached you, had it been something that infected humans. Boy, that was an awful story.
@@ -573,10 +573,10 @@ But if you take a look, that you know there are angels, there there's there's a 
 Yes.
 
 [00:56:24] Ted Flynn:  
-But generally, what happens immediately? The angel will say, "Fear not." And generally, then there is a period of great peace. Wherever there are angels or some sort of heavenly bodies, there are is great peace, and this is the sign of a spirituality from God,
+But generally, what happens immediately? The angel will say, "Fear not." And generally, then there is a period of great peace. Wherever there are angels or some sort of heavenly bodies, there are is great peace, and this is the sign of a spirituality from God. Peace-
 
 [00:56:44] Art Bell:  
-The real thing,
+The real thing.
 
 [00:56:45] Ted Flynn:  
 Peace and love. That you can, you know, it's not dissension, it's not disunity, it's not anger or fear.
@@ -671,7 +671,7 @@ Hi, Art. Randy in Reno. What a show.
 Glad you're enjoying it.
 
 [01:02:36] Caller 3 (Randy):  
-Great. You know, I talked to you several times and I'm a Christian you know and a pilot all this and so I hardly agree with exactly what Ted said. The only thing that I would slightly disagree with I don't believe there's any secrets in the Bible or any secrets have been revealed anybody I think everything has really been revealed in the Bible itself. But at any rate I wanted to ask him what he thought about again. He said he didn't have much interest in UFOs or much knowledge about them. But I just wondered what he thought about that in regard to the rapture and using the UFOs as an excuse.
+Great. You know, I talked to you several times and I'm a Christian you know and a pilot all this and so I hardly agree with exactly what Ted said. The only thing that I would slightly disagree with I don't believe there's any secrets in the Bible or any secrets have been revealed anybody I think everything has really been revealed in the Bible itself. But at any rate I wanted to ask him what he thought about- again, he said he didn't have much interest in UFOs or much knowledge about them. But I just wondered what he thought about that in regard to the rapture and using the UFOs as an excuse.
 
 [01:03:09] Art Bell:  
 All right, the rapture-another good subject. Ted, does Catholic theology embrace the rapture?
@@ -712,7 +712,7 @@ All right, west of the Rockies, you're on the air with Ted Flynn. Good evening.
 Yes, Richard, calling from Youngstown, WKBN 57 on AM.
 
 [01:05:05] Art Bell:  
-Yes, sir.
+Yes. Yes, sir.
 
 [01:05:06] Caller 4 (Richard):  
 A few questions. I'm a doctoral candidate working on my theology degree, and I just.
@@ -751,7 +751,13 @@ Okay.
 You know, it's one of the most conservative dioceses, actually, in the United States, though.
 
 [01:06:09] Caller 4 (Richard):  
-Okay. What type of theological training do you have? I- Seems like you've read a lot, but have you had any formal training?
+Okay.
+
+[01:06:10] Ted Flynn:  
+Under-
+
+[01:06:10] Caller 4 (Richard):  
+What type of theological training do you have? I- Seems like you've read a lot, but have you had any formal training?
 
 [01:06:14] Ted Flynn:  
 I've read a lot, but actually have no training theologically at all. And frankly, for me personally, I'm really not that interested in it. Personally, I read a lot, but when I look at the scriptures, I kind of see them really as a love letter from heaven to mankind. I don't really look at the philosophical side too much because

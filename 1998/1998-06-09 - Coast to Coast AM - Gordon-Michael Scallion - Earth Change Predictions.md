@@ -44,10 +44,10 @@ I thought I had it just about as perfect as you could. Yeah, yeah, I would say. 
 You would still move your mouth, nothing coming out.
 
 [00:02:11] Gordon-Michael Scallion:  
-Yeah, it was like talking, like watching a silent movie, and I reach for my throat because you know I just thought my passageway may have gotten blocked and I just kept trying to make sounds and I couldn't and for the first few seconds I was you know wasn't too concerned but then I looked at the faces of the clients who were aghast at what was happening and they thought I was having a stroke and so they moved forward you know saying are you all right and I felt no discomfort I wasn't in pain there was just nothing except my voice was simply gone after five minutes I then started getting very nervous and we and
+Yeah, it was like talking, like watching a silent movie, and I reach for my throat because you know I just thought my passageway may have gotten blocked and I just kept trying to make sounds and I couldn't and for the first few seconds I was you know wasn't too concerned but then I looked at the faces of the clients who were aghast at what was happening and they thought I was having a stroke and so they moved forward you know saying are you all right and I felt no discomfort I wasn't in pain there was just nothing except my voice was simply gone after five minutes I then started getting very nervous, and we, um-
 
 [00:03:00] Art Bell:  
-That is, after all, what will kill your speech is a stroke. I don't know what else will do that.
+And that is, after all, what will kill your speech is a stroke. I don't know what else will do that.
 
 [00:03:06] Gordon-Michael Scallion:  
 Well, you know, it's also I was at the age I was in my thirties, and it was in that age period where you began hearing stories of people going through health crises, and I could not relate it to anything. I mean, there was nothing physically going on in my life that would have pointed to this. So we probably, you know, within 15 minutes, we had made calls to the hospital, and the clients just were so nervous, and you know, I started writing little notes and saying, you know, I don't know what's wrong. But I'm going to don't worry about this. I'll get back to you. And they wanted to immediately take me someplace or call an ambulance. And Ransom would not let me do that. I drove myself to the hospital, and they put me inside. Ran some tests.
@@ -304,7 +304,7 @@ That's very accurate. For me, in my visionary process, is that these three scree
 Not as sensitive as a brick.
 
 [00:33:59] Gordon-Michael Scallion:  
-Yeah. And so what happens for me is that three streams come through, and the streams, for example, if I'm looking at an individual, I will see three aspects of some part of that person's life. Let's say it's that person's health. I might see that person very gray, very muted colors. I might see very specific energy colors around certain organs, I then just kind of shift my eyes, and again, it's like looking at a movie. It's like watching three television monitors. I look at the center one, and I kind of see them as they are now. I look move it to the right. I kind of see their probable future. So I've learned that what I'm looking at is the present them, the worst case scenario of them, and the probable outcome. So I might say to that person, "This is what I see, and if you change this, do this, or go see this doctor, do make this change, you'll find that this will occur."
+Yeah. And so what happens for me is that three streams come through, and the streams, for example, if I'm looking at an individual, I will see three aspects of some part of that person's life. Let's say it's that person's health. I might see that person very gray, very muted colors. I might see very specific energy colors around certain organs. If I then just kind of shift my eyes, and again, it's like looking at a movie. It's like watching three television monitors. I look at the center one, and I kind of see them as they are now. I look move it to the right. I kind of see their probable future. So I've learned that what I'm looking at is the present them, the worst case scenario of them, and the probable outcome. So I might say to that person, "This is what I see, and if you change this, do this, or go see this doctor, do make this change, you'll find that this will occur."
 
 [00:35:10] Art Bell:  
 You did that for a long time for people, didn't you?
@@ -322,7 +322,13 @@ It was going to continue to happen. I spent probably more time on those than I d
 Stopped.
 
 [00:37:46] Gordon-Michael Scallion:  
-It just stopped. I was. I had a dream, and the dream said, "You no longer will be doing this." And this voice in my dream, I call it the Moses voice because it never has a face. It just sounds like you know, like Charlton Heston, you know, his kind of voice, and it's like an authority figure in my dreams. And I pay attention to it.
+It just stopped. I was-
+
+[00:37:46] Art Bell:  
+Stopped.
+
+[00:37:47] Gordon-Michael Scallion:  
+I had a dream, and the dream said, "You no longer will be doing this." And this voice in my dream, I call it the Moses voice because it never has a face. It just sounds like you know, like Charlton Heston, you know, his kind of voice, and it's like an authority figure in my dreams. And I pay attention to it.
 
 [00:38:05] Art Bell:  
 It's like it was telling you this phase has ended, and this phase on the program has too. We're at the top of the hour, so relax. We'll be right back to you, Gordon-Michael Scallion is my guest, and there are some rather sharp things ahead in the road. I'm Art Bell. This is Coast to Coast AM. Gordon-Michael Scallion, in the middle of a business meeting, lost his voice. It just flat went away in the middle of a presentation. They took him to the hospital. He had some serious experiences in the hospital. He saw visions. He saw a woman who told him certain things were going to happen within 30 days. They did happen. In successive years, he treated as many as 10,000 people with what he saw and was able to see about these people: medical things, what was wrong with them, what might correct it under some conditions. About two thirds of the time, and then that phase ended. That predictive medical help phase ended, and another phase began. Gordon saw things. The easy way to explain it is three TV screens with three possible futures for an individual or for a continent or, I suppose, the world. And one of these screens would be brighter than the others, or perhaps there would be gradients between them, and the brightest would be the most likely, and so forth. I think you get the idea. At any rate, the phase with helping people personally ended and then what happened, Gordon?
@@ -1155,7 +1161,13 @@ When I began seeing all of this destruction, I started looking ahead in the futu
 Right.
 
 [02:11:35] Gordon-Michael Scallion:  
-A health crisis, a divorce, financial setbacks-these all have to be put in the right perspective. And so I looked in the future, and in my future visions, I observed that there was a whole different-I would have to call it-a race of people, real humans, you know, and very much like us now, except that the pigment of the skin had changed of the differences of the solar connection to the Earth, and so I call them the children of the new race. It's the people who come in. They're the teachers now who are preparing the way for these changes, and they're the people after these changes who become the teachers of our future children. So it's like after the changes, this is the new race of people. They live long two two three hundred years will be very common. Born highly intuitive, able to speak multiple languages, very strong telepathy, and we're already starting to see a lot of these being born. And I do give all the characteristics of it in the book.
+A health crisis, a divorce, financial setbacks-these all have to be put in the right perspective. And so I looked in the future, and in my future visions, I observed that there was a whole different-I would have to call it-a race of people, real humans, you know, and very much like us now, except that the pigment of the skin had changed because of the differences of the solar connection to the Earth.
+
+[02:12:04] Art Bell:  
+Mm-hmm.
+
+[02:12:05] Gordon-Michael Scallion:  
+And so I call them the children of the Blue Ray. It's the people who come in. They're the teachers now who are preparing the way for these changes, and they're the people after these changes who become the teachers of our future children. So it's like after the changes, this is the new race of people. They live long two two three hundred years will be very common. Born highly intuitive, able to speak multiple languages, very strong telepathy, and we're already starting to see a lot of these being born. And I do give all the characteristics of it in the book.
 
 [02:12:46] Art Bell:  
 Okay, Gordon. I see two categories of children now that we have. One appears to be very spiritual and intuitive, and a new type of child. And the other seems to be the exact opposite. You know, you hear about all these school killings and all the rest of it-sort of blank-eyed, soulless little creatures who have had a fortunate upbringing and, for no apparent reason, have simply don't care about their own lives and certainly don't care about the lives of those people around them. So we have two polar opposites, it seems like.

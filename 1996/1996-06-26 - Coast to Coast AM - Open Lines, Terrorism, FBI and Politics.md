@@ -1996,7 +1996,13 @@ Well, he's in charge of security.
 You said you said he took a hit for the president. Now clear implication of that is that it should be on the president's shoulders, but instead, he-your words-took the hit.
 
 [02:00:53] Caller 27 (Monterey Dave):  
-Right. He's the chief of security; the White House is responsible.
+Right. He's the chief of security.
+
+[02:00:55] Art Bell:  
+All right. I-
+
+[02:00:55] Caller 27 (Monterey Dave):  
+Who else is responsible?
 
 [02:00:56] Art Bell:  
 I thank you for the call. I do thank you for the call and the admission that it should be falling on the president's shoulders, but he-quote, quote-you took the hit. Wildcard line, you're on the air.

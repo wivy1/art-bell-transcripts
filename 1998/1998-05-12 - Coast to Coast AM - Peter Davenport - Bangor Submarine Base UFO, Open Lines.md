@@ -263,7 +263,7 @@ I'm calling from Las Vegas.
 Las Vegas? Oh, all right, good.
 
 [00:31:37] Caller 5 (Eric):  
-I used to be part of the main limited area guard in the Marine Corps at the Bangor facility.
+Anyway, I used to be part of the main limited area guard in the Marine Corps at the Bangor facility.
 
 [00:31:43] Art Bell:  
 Oh.
@@ -872,10 +872,10 @@ You saw your son's bed being dragged with him in it.
 Well, he was awake, and he told me about it, and I went into his room and saw that his bed was actually 3 feet from where
 
 [01:11:27] Art Bell:  
-Where it had been
+Where it had been?
 
 [01:11:28] Caller 6 (Sandy):  
-Normally was, and it he had been laying in it. You know, he had gone to bed, been laying there a couple of minutes, and the bed just started sliding across the floor.
+It normally was, and it- he had been laying in it. You know, he had gone to bed, been laying there a couple of minutes, and the bed just started sliding across the floor.
 
 [01:11:36] Art Bell:  
 Oh, oh, Sandy!

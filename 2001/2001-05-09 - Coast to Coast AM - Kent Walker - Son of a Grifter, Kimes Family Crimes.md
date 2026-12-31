@@ -182,16 +182,10 @@ Ask Matthew if he feels he got any credit from that, because I didn't see his na
 Well, I'm giving him a lot of credit.
 
 [00:34:31] Caller 4 (Kathy):  
-Oh, me too.
-
-[00:34:31] Art Bell:  
-But I'm gonna-
-
-[00:34:32] Caller 4 (Kathy):  
-I can't wait till he comes on.
+Oh, me too. But I'm gonna- I can't wait till he comes on. But a whole thing-
 
 [00:34:33] Art Bell:  
-But a whole thing. I've got listen. I've got another article here, too, entitled "Scientists Find Biological Reality Behind Religious Experience." And again, it goes to work and points out a part of the brain where they find activity occurring when you're thinking about things religious. So here we are.
+And then I've got- listen. I've got another article here, too, entitled "Scientists Find Biological Reality Behind Religious Experience." And again, it goes to work and points out a part of the brain where they find activity occurring when you're thinking about things religious. So here we are.
 
 [00:34:55] Caller 4 (Kathy):  
 Well, of all the things for me to be calling you, I never thought I'd be calling you about mold.
@@ -758,7 +752,7 @@ Once again, here's Kent Walker. Kent, how did you get the last name of Walker? S
 Kimes?
 
 [01:06:11] Art Bell:  
-Yes.
+Yes, correct.
 
 [01:06:11] Kent Walker:  
 No, I am a product of Sante's, my mother's second marriage. Kenny is my half brother from his millionaire stepfather, Ken Kimes.
@@ -1160,7 +1154,13 @@ Oh, it'll air on the twentieth.
 Yes.
 
 [01:28:49] Art Bell:  
-Okay, I saw the trailers for it. I wasn't sure if I had missed it yet. Good, I haven't. What's it called?
+Okay, I saw the trailers for it.
+
+[01:28:51] Kent Walker:  
+Right.
+
+[01:28:51] Art Bell:  
+And I wasn't sure if I had missed it yet. Good, I haven't. What's it called?
 
 [01:28:53] Kent Walker:  
 I'm not sure. Like Mother, Like Son, I believe, and then the true story of the Kimeses, and it's got Mary Tyler Moore playing my mother, and Jean Stapleton plays Irene Silverman, and with a cast like that, you're not going to go wrong.
@@ -2222,7 +2222,13 @@ So then, your mom didn't really orchestrate all of it, did she?
 I wrestle with that. You know, I look at my mother's history, and the crimes have always escalated, but they escalated much quicker when Mom and Kenny got hooked up.
 
 [02:39:24] Art Bell:  
-Okay, west of the Rockies, you're on the air with Kent Walker. Good morning. Hello. Whoops, I didn't push the button. There we go. West of the Rockies. Now you're on the air.
+Okay, west of the Rockies, you're on the air with Kent Walker. Good morning. Hello. Whoops, I didn't push the button. There we go. West of the Rockies.
+
+[02:39:33] Caller 11:  
+Good morning, Art.
+
+[02:39:33] Art Bell:  
+Now you're on the air.
 
 [02:39:34] Caller 11:  
 Yes, Art.

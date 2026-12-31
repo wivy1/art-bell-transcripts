@@ -2036,10 +2036,16 @@ Excuse me, did you say you did have one?
 No, I didn't. I haven't had one, so I'm kind of having to go off other testimonies. But so many of these are told with such conviction that they're not. I can't believe they're hoaxes. I don't believe they're hallucinations. I think people are actually telling what they what has really happened.
 
 [02:04:40] Art Bell:  
-I do too. I do too. But I'm not sure that translates to concrete proof.
+I do too.
+
+[02:04:41] David Darling:  
+And-
+
+[02:04:41] Art Bell:  
+I do too. But I'm not sure that translates to concrete proof.
 
 [02:04:45] David Darling:  
-It doesn't. It doesn't. And no, it doesn't. And if we had concrete proof, then you know we wouldn't need religion. But it is such a powerful experience that people have. And why should the brain produce that experience when it's dying? Why should it bother to produce any experience when you know you're only going to live for a few more minutes anyway? It thinks you know.
+No, it doesn't. It doesn't. And no, it doesn't. And if we had concrete proof, then you know we wouldn't need religion. But it is such a powerful experience that people have. And why should the brain produce that experience when it's dying? Why should it bother to produce any experience when you know you're only going to live for a few more minutes anyway? It thinks you know.
 
 [02:05:06] Art Bell:  
 Endorphins. I you know I'm just saying living off with what they say.

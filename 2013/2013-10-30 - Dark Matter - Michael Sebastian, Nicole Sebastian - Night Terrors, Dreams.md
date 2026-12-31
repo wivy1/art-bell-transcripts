@@ -1553,7 +1553,7 @@ That is fascinating because I don't remember it.
 Yeah, well, it's been about 12 years ago for I guess for you, so you had a lot of dreams.
 
 [02:22:33] Art Bell:  
-Even 12 years ago, I think I would remember that. I remember I had one out of body happened in Paris, France while we were on vacation. So I think I would remember that. To be honest with you, I mean that's a big event if you're dreaming virtually every night of being somebody else. No, I'm sorry, I don't recall that. So there you have it. Hello, Jeff. Jeff in Idaho. Turn your radio off, please. Off, Jeff. Off. Turn it off. Ah, there you go. That's better. Hello, Jeff. No, he's not there. So he just called us to play the radio. Really, Dave in Indiana, it's your turn. Hi.
+Even 12 years ago, I think I would remember that. I remember I had one out of body happened in Paris, France while we were on vacation. So I think I would remember that. To be honest with you, I mean that's a big event if you're dreaming virtually every night of being somebody else. No, I'm sorry, I don't recall that. So there you have it. Hello, Jeff. Jeff in Idaho. Turn your radio off, please. Off, Jeff. Off. Turn it off. Ah, there you go. That's better. Hello, Jeff. No, he's not there. So he just called us to play the radio. Brilliant. Dave in Indiana, it's your turn. Hi.
 
 [02:23:22] Caller 5 (Dave):  
 Hey, how you doing, Art?
@@ -2269,7 +2269,13 @@ Dream. Well, you were-I, you know-I'm not a dream expert, but I guess you were c
 Yeah. Well, what about the dreams about having dreams about snakes and wild stuff like that? And I mean, I've had some dreams that so scared I even wake myself up. I know I can wake myself up. You know.
 
 [03:12:32] Art Bell:  
-Well, to me, it means that in the next week or so, you're going to go to bed and you're going to wake up in the middle of the night and you're going to feel all these things crawling around you and over you, and you're going to look down, and you're gonna see about 100 snakes.
+Well, to me, it means that in the next week or so, you're going to go to bed and you're going to wake up in the middle of the night and you're going to feel all these things crawling around you and over you, and you're going to-
+
+[03:12:44] Caller 18 (Buddy):  
+Okay.
+
+[03:12:45] Art Bell:  
+Look down, and you're gonna see about 100 snakes.
 
 [03:12:48] Caller 18 (Buddy):  
 Nah, I ain't never had nothing like that.
@@ -2496,17 +2502,14 @@ Trust me. If anything came through tonight, HU definitely came through. So I wan
 [03:28:08] Nicole Sebastian:  
 Thank you, Art. Have a good one.
 
-[03:28:09] Michael Sebastian:  
-Really enjoyed it, Art. Thanks.
+[03:28:08] Michael Sebastian:  
+Thanks, Art. Really enjoyed it, Art. Thanks.
 
 [03:28:10] Art Bell:  
-You too. Bye.
+You too.
 
 [03:28:11] Nicole Sebastian:  
-Good night.
+Bye-bye.
 
-[03:28:12] Michael Sebastian:  
-Bye. Bye.
-
-[03:28:13] Art Bell:  
-All right. Well, that's it for this night. Tomorrow night, of course, is Spooky Matter. Been waiting for that for a while, and we may call you. Still a chance to get in if you've got a really scary ghost story. Send it to `artbell@artbell.com`, along with a phone number, and we might call you. How's that for a swap? Anyway, we will have an announcement of some description tomorrow night, toward the end of the show. For now, good night from the high desert.
+[03:28:11] Art Bell:  
+Good night. Bye-bye. All right. Well, that's it for this night. Tomorrow night, of course, is Spooky Matter. Been waiting for that for a while, and we may call you. Still a chance to get in if you've got a really scary ghost story. Send it to `artbell@artbell.com`, along with a phone number, and we might call you. How's that for a swap? Anyway, we will have an announcement of some description tomorrow night, toward the end of the show. For now, good night from the high desert.

@@ -1512,7 +1512,7 @@ All right, good. Stay right where you are. That's Alan in Birmingham, Alabama. B
 Welcome back, everybody, to a night of well, she expressed it well. I'm Art Bell, and this is Coast to Coast AM. Back to Birmingham, Alabama, now. Good morning. You're back on the air. Thanks for waiting.
 
 [01:49:45] Caller 24 (Alan):  
-Yeah. All right. Okay. So me and my best friend Lance, it's like you know we always kind of have like sort of like the same dreams and stuff, but we was always wondering how this happened and stuff. So he got hurt while he was in basic training, and he had a convalescent leave, and I was living in Huntsville at the time.
+Yeah. All right. Okay. So me and my best friend Lance, it's like you know we always kind of have like sort of like the same dreams and stuff, but we was always wondering how this happened and stuff. So he got hurt while he was in basic training, and he had a convalescence leave, and I was living in Huntsville at the time.
 
 [01:50:07] Art Bell:  
 Right.

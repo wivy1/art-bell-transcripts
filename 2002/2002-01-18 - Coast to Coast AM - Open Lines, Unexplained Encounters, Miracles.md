@@ -1078,13 +1078,43 @@ Well, I'll make this real brief, but there's one more tale into it.
 Yes.
 
 [01:19:24] Caller 18:  
-We got off the road. We found this really strange place, like it was built in the '40s or '50s or something. Turnstile bathroom and all that, and the people in it looked like they were stilted. There was very little stuff to sell in, you know, like sodas or anything like that. People look like nobody. People,
+We got off the road. We found this really strange place, like it was built in the '40s or '50s or something. Turnstile bathroom and all that,
 
-[01:19:41] Art Bell:  
-No, hold it. People look like they were what?
+[01:19:32] Art Bell:  
+Mm-hmm.
+
+[01:19:32] Caller 18:  
+And the people in it looked like they were stilted. There was very little stuff to sell in, you know, like sodas or anything like that.
+
+[01:19:39] Art Bell:  
+People look like-
+
+[01:19:40] Caller 18:  
+Nobody-
+
+[01:19:40] Art Bell:  
+People- no, hold it. People look like they were what?
 
 [01:19:43] Caller 18:  
-Stilted, you know, like Twilight Zone. You know what I mean? There were some cars. There was some dust. You know, like following us. We on this dirt road, but when we left there, nobody said goodbye. And my cousin said, "I really want to get out of here." She said, "This is just too weird for me." There were about five people around, three or four calls. I want to go back and see if that place is really there. I'm kind of scared too, though.
+Stilted, you know, like Twilight Zone. You know what I mean? There were some cars. There was some dust. You know, like following us.
+
+[01:19:51] Art Bell:  
+Huh.
+
+[01:19:51] Caller 18:  
+We- on this dirt road,
+
+[01:19:53] Art Bell:  
+Yes.
+
+[01:19:53] Caller 18:  
+But when we left there, nobody said goodbye. And my cousin said, "I really want to get out of here." She said, "This is just too weird for me." There were about five people around, three or four calls.
+
+[01:20:03] Art Bell:  
+Yeah.
+
+[01:20:03] Caller 18:  
+I want to go back and see if that place is really there. I'm kind of scared too, though.
 
 [01:20:09] Art Bell:  
 All right, all right. Thank you very much for the call. And there are some pretty strange places out here in the American desert. There really are some pretty strange things have happened out here in the very, very remote desert. And a lot of people have always said, "Well, how come this stuff always happens out there, where there's absolutely nobody?" And well, just because it does. And there is an area between Los Angeles and Las Vegas that you pass through called Baker, California, and there is a strange sort of-I call it the triangle. I just pick that name, you know, the Baker Triangle, so people would understand what I mean. But within a certain range of Baker, in almost any direction, some pretty strange things have happened. I mean, really strange. Wildcard line, you're on the air. Hello.
@@ -1441,7 +1471,13 @@ All the deaf people could hear.
 You just have no idea. I live with it, and my son was born deaf, and he's still with me after all these years. But that's beside the point. What I really wanted to call you to about is, you have some bumper music that just drives me wild, and I don't know what it is, and I can't find out from anybody that I ask. And it's the one where the lady sings "No Control" and "Down the Streets of My Soul."
 
 [01:38:55] Art Bell:  
-Yes, let me see here. What is that? I believe. Let's see if this is the one you're talking about. If it is, then I'll tell you who it is. All right. I can't always do this because I don't always know myself.
+Yes, let me see here. What is that? I believe. Let's see if this is the one you're talking about, and if it is, then I'll tell you who it is.
+
+[01:39:05] Caller 25 (Joycelyn):  
+Okay.
+
+[01:39:05] Art Bell:  
+All right. I can't always do this because I don't always know myself.
 
 [01:39:09] Caller 25 (Joycelyn):  
 I know that's what that's the reason I've hesitated for so long calling you. But that's what everybody tells me to do, so I've done it.

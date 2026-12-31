@@ -197,7 +197,7 @@ Jim, I was at a meeting with Bob Kiviat and Bruce Maccabee 10 days ago in Califo
 If Bruce is willing to get information, all right, all right, hold it, gentlemen. Yeah, let us return for the moment to the testing.
 
 [00:20:46] Jim Dilettoso:  
-Yeah, the testing that was done back then, and I know that you had gone to Ground Saucer Watch and that they had done testing for you. That did their testing, and we didn't find the same results, but it was interesting to me that you were able to find that you were able to find threads of information about inaccuracies in testing at that we had done at U.S. Geological Survey and a variety of places that we published where we went. That you alone were able to find flaws that determined that these were small models because we used, we were interested. We all had spiritual and metaphysical situation where we had evidence of something that gave us even a fraction of a clue about the we were living, but that was terrific, and we should pursue it. So when I read your report, this was we went to those sources and investigated them ourselves, and I just didn't find what you were claiming that you had found, and in fact I found that the non-disclosure agreements that we had, we're not we. Remember, I was second tier. That the Elders and Stevens had had people sign, agreeing that they would not talk to anyone about the fact that we had penetrated their facility. Still talking.
+Yeah, the testing that was done back then, and I know that you had gone to Ground Saucer Watch and that they had done testing for you. That did their testing, and we didn't find the same results, but it was interesting to me that you were able to find that you were able to find threads of information about inaccuracies in testing at that we had done at U.S. Geological Survey and a variety of places that we published where we went. That you alone were able to find flaws that determined that these were small models because we used, we were interested. We all had spiritual and metaphysical situation where we had evidence, evidence of something that gave us even a fraction of a clue about the reason that we were living, that that was terrific, and we should pursue it. So when I read your report, this was we went to those sources and investigated them ourselves, and I just didn't find what you were claiming that you had found, and in fact I found that the non-disclosure agreements that we had, we're not we. Remember, I was second tier. That the Elders and Stevens had had people sign, agreeing that they would not talk to anyone about the fact that we had penetrated their facility. Still talking.
 
 [00:22:20] Kal Korff:  
 Okay, sorry.
@@ -695,10 +695,10 @@ Across how many lines per inch is that?
 Well, I'm not exactly sure. It's you tell me, Jim. You're the expert.
 
 [00:50:31] Jim Dilettoso:  
-Well, the Snappy can go 1024 across the whole screen, but usually S-Video is 400 lines across the whole screen. But a Snappy would have been great. In any case, I just wondered, Kal, if you personally had ever tested any of the pictures, or whether Richard Haines, as you have said in the video, helped you sneak into NASA to test pictures, which he doesn't remember, or Bruce Maccabee, and who I have a high regard for, were the sole basis for your tests,
+Well, the Snappy can go 1024 across the whole screen, but usually S-Video is 400 lines across the whole screen. But a Snappy would have been great. In any case, I just wondered, Kal, if you personally had ever tested any of the pictures, or whether Richard Haines, as you have said in the video, helped you sneak into NASA to test pictures, which he doesn't remember, or Bruce Maccabee, and who I have a high regard for, were the- or GSW were the sole basis for your tests?
 
 [00:51:04] Kal Korff:  
-Jim. If you read the book, you would know that that information is in there, and the answer is no. And again, Maccabee's endorsement is in the book. It begins the chapter that starts analyzing Meier's pictures.
+Jim, if you read the book, you would know that that information is in there, and the answer is no. And again, Maccabee's endorsement is in the book. It begins the chapter that starts analyzing Meier's pictures.
 
 [00:51:18] Jim Dilettoso:  
 He endorses his own formulas, or he endorses your findings by applying his formulas in your own way.
@@ -1331,13 +1331,19 @@ Yeah, I understand that.
 And the reason I now bring it up, and you were absolutely incorrect about that, weren't you?
 
 [01:38:13] Kal Korff:  
-Yes, Art, and I apologize you. And once again, the information that I had been told was wrong.
+Yes, Art, and I apologize to you.
+
+[01:38:15] Art Bell:  
+And you did.
+
+[01:38:15] Kal Korff:  
+And once again, the information that I had been told was wrong.
 
 [01:38:19] Art Bell:  
-Kal, you apologize.
+Kal, Kal, you apologized af-
 
-[01:38:20] Kal Korff:  
-Apologize, because I was wrong. And when I'm wrong, I admit I'm wrong.
+[01:38:19] Kal Korff:  
+Now, the least I can do is apologize because I was wrong. And when I'm wrong, I admit I'm wrong.
 
 [01:38:24] Art Bell:  
 Yes, you apologized after a long, very difficult ordeal with you, in which I threatened to sue you. And I said, you know, you are damaging me, and I threatened to sue you. And you continued for days to say, "No, I've got the documentation." Do you remember that, Kal?
@@ -2264,7 +2270,13 @@ Well, that's a complex situation, you know, and I had no instructions from first
 Jim, I must confess that if that happened to me, I would never even make the claim in the first place, let alone be stumped on how to talk my way out of it several times.
 
 [02:21:27] Jim Dilettoso:  
-Yeah, missing something or or circumstance of the progression of my business, the progression of all their aspects of my life. I have never stated that.
+Yeah, well-
+
+[02:21:27] Kal Korff:  
+Am I missing something, or, or, or what?
+
+[02:21:29] Jim Dilettoso:  
+The circumstance of the progression of my business, the progression of all their aspects of my life. I have never stated that.
 
 [02:21:40] Kal Korff:  
 Well, Jim, it's also in print at the UFO West Expo where they were promoting a lecture of yours that you did several years ago.
@@ -2708,7 +2720,7 @@ I agree with you. And in the incident with you and I, Art, I was wrong and my so
 That's how you make mistakes.
 
 [02:38:56] Kal Korff:  
-Exactly. And if you look at my track record, despite what Jim may tell you know, go ahead and disprove my analysis in the book. If he's got the expertise in the background, then disprove the analysis in the book. If he doesn't even look at it, whether he says it's beneath him or whatever, I mean that that is not how you resolve the issue.
+Exactly. And if you look at my track record, despite what Jim may tell you, you know, go ahead and disprove my analysis in the book. If, if he's got the expertise in the background, then disprove the analysis in the book. If he doesn't even look at it, whether he says it's beneath him or whatever, I mean that that is not how you resolve the issue.
 
 [02:39:15] Art Bell:  
 All right, Kal. With respect to the documents that you talked about, I would suggest that if you don't recall the webmaster, my webmaster's address, do you recall it?
@@ -2741,16 +2753,31 @@ Mm-hmm.
 That this judgment, whether it was a judgment of that day or three years earlier, the judgment was still the same. That we had tested these images at that facility on our own time, without restriction or without endorsement from the letterhead therein.
 
 [02:40:56] Art Bell:  
-Yeah, but you used that letter. You used that letterhead.
+Yeah, but
 
-[02:41:00] Kal Korff:  
-I mean, well, it says here by Jim Dilettoso, director of the Computer Graphics Lab, and that's years after he no longer worked there.
+[02:40:56] Jim Dilettoso:  
+Yeah.
+
+[02:40:57] Art Bell:  
+you used that letter. You used NASA letterhead and-
+
+[02:40:58] Jim Dilettoso:  
+Well, it was difficult. I mean, you know.
+
+[02:41:00] Art Bell:  
+Yeah, but- No.
+
+[02:41:01] Kal Korff:  
+Hey, Art, it says here by Jim Dilettoso, director of the Computer Graphics Lab, and that's years after he no longer worked there.
+
+[02:41:08] Art Bell:  
+Yeah.
 
 [02:41:08] Jim Dilettoso:  
-Yeah, three years. But I had done the testing.
+Three years. But I had done- I had done the testing.
 
 [02:41:09] Kal Korff:  
-So you admit it, Jim. Three years.
+Okay, so you admit it, Jim. Three years.
 
 [02:41:11] Jim Dilettoso:  
 I had done the testing.

@@ -1092,7 +1092,13 @@ Well, a calculation was done 6 years ago and published in Physical Review Letter
 I've got to ask you this question on behalf of another guest that I have from time to time, named Richard C. Hoagland, who talks a great deal about hyperdimensional physics. And he uses the number 19.5 and refers us to 19.5 on any planet or planetary body as a point where there is a particular energy. Does any of that make any sense to you? And I'm not sure I'm presenting it properly to you.
 
 [01:52:26] Michio Kaku:  
-Well, in physics, the magic numbers are 10 and 26. These are the numbers that constantly occur in this unified field theory. It's called superstring theory. It's a theory where we have little vibrating strings that give rise to the quarks, which give rise to the protons, vibrating in ten dimensional hyperspace. In mathematics, these same magic numbers occur over and over again, and they are 10 and 26. That's why the number ten is selected out as the dimension of space and time by the string theory. Okay. By the way, Mr. Hoagland talks about faces on Mars.
+Well, in physics, the magic numbers are 10 and 26. These are the numbers that constantly occur in this unified field theory. It's called superstring theory. It's a theory where we have little vibrating strings that give rise to the quarks, which give rise to the protons, vibrating in ten dimensional hyperspace. In mathematics, these same magic numbers occur over and over again, and they are 10 and 26.
+
+[01:52:52] Art Bell:  
+Mm-hmm.
+
+[01:52:52] Michio Kaku:  
+That's why the number ten is selected out as the dimension of space and time by the string theory. Okay. By the way, Mr. Hoagland talks about faces on Mars.
 
 [01:53:02] Art Bell:  
 Yes.
@@ -1413,7 +1419,19 @@ Oh, Liverpool, New York.
 All right.
 
 [02:24:07] Caller 4:  
-I was wondering about the different space time theories at the micro level, the space time fabrics. Like there's loop theory by I think Ashtekar and Smolin.
+I was wondering about the different space time theories at the micro level, the space time fabrics.
+
+[02:24:13] Michio Kaku:  
+Mm-hmm.
+
+[02:24:14] Caller 4:  
+Like there's loop theory by I think Ashtekar?
+
+[02:24:18] Michio Kaku:  
+Ashtekar and Smolin.
+
+[02:24:18] Caller 4:  
+Ashtekar.
 
 [02:24:19] Michio Kaku:  
 That's right.

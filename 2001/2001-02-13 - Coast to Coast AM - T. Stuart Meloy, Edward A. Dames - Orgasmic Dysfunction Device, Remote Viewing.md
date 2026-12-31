@@ -20,10 +20,10 @@ That's right.
 You're on call.
 
 [00:02:52] T. Stuart Meloy:  
-That's right, but things are quiet right now, so the audience should know.
+That's right, but things are quiet right now.
 
 [00:02:55] Art Bell:  
-Should something catastrophic occur, you'll be gone like that.
+So the audience should know, should something catastrophic occur, you'll be gone like that.
 
 [00:02:59] T. Stuart Meloy:  
 Pretty much.
@@ -248,7 +248,7 @@ Well, the and it was pretty much what I told you as far as the serial stimulatio
 Right.
 
 [00:15:07] T. Stuart Meloy:  
-And in her case, as I said, everybody's a little bit different. In her case, it seemed as if the electrode was just higher than electrically than it was, you know, from the anatomical location.
+And in her case, as I said, everybody's a little bit different. In her case, it seemed as if the electrode was just higher than electrically than it was, you know, from the anatomic location.
 
 [00:15:24] Art Bell:  
 Mm-hmm.
@@ -529,11 +529,23 @@ So. Then you're probably going to be okay to go ahead with this.
 [00:34:35] T. Stuart Meloy:  
 Well, you really run into two categories. Category number one in my mind is somebody with documented orgasmic dysfunction. They've been to their gynecologist. All the treatable causes have been ruled out, and now you're moving forward to treat them in an effort to reduce, or I'm sorry, to return them, or to bring them for the first time up to normal physiologic function. That's what you know. I think of when I think of medicine. That's what we do. There's another category of person who may or may not have a problem. And let's face it, my understanding is that not every man who takes Viagra has impotence.
 
-[00:35:19] Art Bell:  
-Yeah, that's right. I mean, that's how.
+[00:35:20] Art Bell:  
+Mm-hmm.
 
-[00:35:24] T. Stuart Meloy:  
-Let's face it. We're talking about pure pleasure here, right? From an ethical standpoint, you know, what do you do with a patient who arrives on your doorstep with you know cash in hand and says, "I want one of these"?
+[00:35:22] T. Stuart Meloy:  
+Um.
+
+[00:35:24] Art Bell:  
+Yeah, that's right. I mean, that's how-
+
+[00:35:25] T. Stuart Meloy:  
+Yeah.
+
+[00:35:25] Art Bell:  
+Let's face it. We're talking about pure-D pleasure here.
+
+[00:35:28] T. Stuart Meloy:  
+Right. From an ethical standpoint, you know, what do you do with a patient who arrives on your doorstep with you know cash in hand and says, "I want one of these"?
 
 [00:35:38] Art Bell:  
 I can't see why it would be not ethical. I don't see an ethical problem with it.
@@ -2450,10 +2462,16 @@ Richard in Temecula, California, would like to know if you have ever remote view
 Yes.
 
 [03:09:05] Art Bell:  
-Really?
+Really? And?
 
 [03:09:07] Ed Dames:  
-Yes. And Noah's Ark is sealed up with Noah after he died. He was put in his ark. The ark. I don't want to get too much into this because I think I will be. I'll get in trouble with biblical scholars. But Noah is in his ark, and the ark is sealed up in a cave in Jordan, and what today is modern day Jordan.
+Yes.
+
+[03:09:07] Art Bell:  
+And, and?
+
+[03:09:08] Ed Dames:  
+Noah's Ark is sealed up with Noah after he died. He was put in his ark. The ark. I don't want to get too much into this because I think I will be. I'll get in trouble with biblical scholars. But Noah is in his ark, and the ark is sealed up in a cave in Jordan, and what today is modern day Jordan.
 
 [03:09:32] Art Bell:  
 Wow! So it's not on Ararat.

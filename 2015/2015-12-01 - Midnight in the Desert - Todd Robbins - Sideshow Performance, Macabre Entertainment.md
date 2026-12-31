@@ -400,16 +400,28 @@ Yeah, and the irony of is you can still get them here in New York, but they're n
 Well, originally I didn't like the new bulbs because they didn't provide a nice warm light, but of course they've got that solved now. So, yeah, the days of incandescent probably are numbered.
 
 [00:41:00] Todd Robbins:  
-Yeah, I think so. I think so. However, you know, theoretically, you have to be careful with disposing of these because of the mercury content, and thousands and thousands of these are going to our landfills, and question is, you know, someone said, "Well, you know, there's more mercury in the air that comes out of the power plant." We're going, well, okay, but that doesn't discount the fact that these bulbs have mercury in them, and they're going to our landfills, and they're breaking under the pressure of all that trash. And what is that going to do down the road as that starts to seep in? Or is that going to lead to the zombie apocalypse? I don't know. So I don't know.
+Yeah, I think so. I think so. However, you know, theoretically, you have to be careful with disposing of these because of the mercury content, and thousands and thousands of these are going to our landfills, and question is, you know, someone said, "Well, you know, there's more mercury in the air that comes out of the power plant." We're going, well, okay, but that doesn't discount the fact that these bulbs have mercury in them, and they're going to our landfills, and they're breaking under the pressure of all that trash. And what is that going to do down the road as that starts to seep in? Or is that going to lead to the zombie apocalypse? I don't know.
+
+[00:41:42] Art Bell:  
+So-
+
+[00:41:42] Todd Robbins:  
+I don't know.
 
 [00:41:43] Art Bell:  
-So
+So, y-
 
-[00:41:43] Todd Robbins:  
-To bring back the incandescent bulbs,
+[00:41:44] Todd Robbins:  
+So bring back the incandescent bulbs.
 
 [00:41:45] Art Bell:  
-Yeah, you're well unlikely. You're trying to keep the art of the sideshow alive, and that is what you do, and that's got to be pretty tough in this day and age. You've got to almost transfer what you do. I don't know to the internet or how do you do it? How do you do it?
+Yeah, you're- well, unlikely.
+
+[00:41:47] Todd Robbins:  
+Yeah.
+
+[00:41:48] Art Bell:  
+You're trying to keep the art of the sideshow alive, and that is what you do, and that's got to be pretty tough in this day and age. You've got to almost transfer what you do. I don't know to the internet or how do you do it? How do you do it?
 
 [00:42:04] Todd Robbins:  
 The fact is, the sideshow, you know, in its natural habitat, which was in circuses and in carnivals and amusement areas like Coney Island, is all but dead. There is a sideshow out in Coney Island. It's a not-for-profit performing arts group called Coney Island USA. There is the Venice Beach Freak Show, a little wonderful storefront operation in Venice Beach. It was the there was a - It had its own TV reality TV show a while back, but the carnivals aren't carrying sideshows anymore. Circuses no longer have them because the old days, people would spend it was the highlight of their year in the rural areas around the country that when the circus came to town, there'd be the parade in the morning, and they'd all follow it out to the lot. There, they'd watch the tent go up. They'd bring a lunch, and they'd watch them you know feed and exercise the animals, and then they're there, and they need something to do. So there'd be some games, and they'd have a sideshow, which you'd see before the main show, and that would have the guy swallowing the swords, and the fat lady, and the tallest man in the world, the smallest woman, and so on and so forth. Strange, unusual people, and it just was it was something unusual. It was something beyond your everyday life. It was extraordinary, and that's all gone now because you can find this on the Learning Channel any given night is a freak show, and so it comes into your living room now. You don't have to wait for the circus to come to town.
@@ -1322,13 +1334,19 @@ Okay,
 Who had a troupe that performed the Jim Rose Circus Sideshow. They performed the Lollapalooza tour and opened for rock and roll bands. Yeah, but
 
 [01:43:10] Caller 2 (Eric):  
-They did Ozzfest.
+Yeah, I think they did Ozzfest.
 
 [01:43:11] Todd Robbins:  
-Yeah,
+Yeah.
 
 [01:43:12] Caller 2 (Eric):  
-Years ago. There was Ozzfest-
+Years ago.
+
+[01:43:14] Art Bell:  
+Mm-hmm.
+
+[01:43:15] Caller 2 (Eric):  
+There was Ozzfest-
 
 [01:43:15] Todd Robbins:  
 That's where you'll find it-
@@ -1589,9 +1607,18 @@ This is Nisa, from Dino's group, Art Bell Into the Night.
 Welcome to the program.
 
 [01:57:56] Caller 6 (Nisa):  
-I'm really enjoying the show, and Mr. Robbins, I wanted to know. You know, I freak out just swallowing a fish bone, and here you are chewing all these glass bits and whatnot. What happens to your tongue when you're eating? I mean, you know, when we eat, the tongue kind of like mingles with the food and stuff like that, and I just can't wrap my mind around all those bits. How do you not get it shredded?
+I'm really enjoying the show, and Mr. Robbins, I wanted to know. You know, I freak out just swallowing a fish bone, and here you are chewing all these glass bits and whatnot. What happens to your tongue when you're eating? I mean, you know, when we eat, the tongue kind of like mingles with the food and stuff like that,
 
-[01:58:22] Todd Robbins:  
+[01:58:17] Art Bell:  
+Mm-hmm.
+
+[01:58:17] Caller 6 (Nisa):  
+And I just can't wrap my mind around all those bits of gla- How do you not get it shredded?
+
+[01:58:23] Art Bell:  
+Mm.
+
+[01:58:23] Todd Robbins:  
 Well, it you know that's the great thing about it is it's the tongue is very, very rubbery and one little piece of glass can actually get lodged. But the irony of it is that when you have a big pile of glass on your tongue, it kind of holds together in such a way that it doesn't cut up the surface there because there is enough give to it. And then when I drink the water, I wash it all down, and it all flushes very quickly. And so that causes there's no real problem there.
 
 [01:58:59] Caller 6 (Nisa):  

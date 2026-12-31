@@ -1286,21 +1286,36 @@ Roxanne, hello.
 Hi, I also want to plug Art Bell Time Travelers on Facebook, and I want to thank you very much for having Dr. Tyson on.
 
 [02:08:43] Art Bell:  
-You're very welcome. Time Travelers is merely a little club we have that allows you to listen to every program we do. You know, that's thank you, Roxanne.
+You're very welcome. Time Travelers is merely a little club we have that allows you to listen to every program we
+
+[02:08:49] Caller 8 (Roxanne):  
+Right.
+
+[02:08:49] Art Bell:  
+do. You know, that's- thank you, Roxanne.
 
 [02:08:50] Neil deGrasse Tyson:  
 Oh, cool, cool.
 
+[02:08:51] Caller 8 (Roxanne):  
+Yes. Yeah.
+
 [02:08:51] Art Bell:  
 Yeah.
+
+[02:08:52] Neil deGrasse Tyson:  
+Uh-huh. Mm-hmm.
 
 [02:08:52] Caller 8 (Roxanne):  
 Anyway, I do have a question.
 
 [02:08:53] Neil deGrasse Tyson:  
-The elite few, the elite few
+The elite few, the elite few-
 
-[02:08:55] Caller 8 (Roxanne):  
+[02:08:56] Art Bell:  
+That's right.
+
+[02:08:57] Caller 8 (Roxanne):  
 Well, okay. I do have a question I wanted to ask you for many years. Actually, have you ever seen a UFO, a ship, and knew that it wasn't from the Air Force or anyone in the United States?
 
 [02:09:09] Neil deGrasse Tyson:  
@@ -1472,6 +1487,12 @@ Yeah, parallel universe theory.
 Oh, okay, okay. So go on, yes.
 
 [02:16:57] Caller 10:  
+If-
+
+[02:16:58] Neil deGrasse Tyson:  
+Uh-huh. So?
+
+[02:16:58] Caller 10:  
 If you flipped a coin, if you met yourself, you know, if you could fly to another parallel universe and you flipped a coin, like, what would it land at?
 
 [02:17:10] Neil deGrasse Tyson:  
@@ -1523,13 +1544,19 @@ One is, I'm wondering if your guest knows what these small lights that everyone 
 Well, until you got changing direction, I would have said satellites. But changing direction is a problem.
 
 [02:19:38] Caller 11 (Michael):  
-But don't satellites just like orbit with the Earth? Wouldn't they just move along with-
+But don't satellites just like orbit with the Earth? Wouldn't they just move
+
+[02:19:42] Neil deGrasse Tyson:  
+Yeah.
+
+[02:19:42] Caller 11 (Michael):  
+along with us?
 
 [02:19:43] Art Bell:  
-Steadily along? Changing directions?
+Steadily along.
 
 [02:19:44] Neil deGrasse Tyson:  
-No, Art is right. A satellite is a ballistic trajectory in orbit around the Earth. Under no, the satellites have no rocket control or anything. They just orbit. An orbit is a stable thing that requires no fuel to maintain, unless you're very low and the atmosphere is eating up your energy and you have to boost yourself back up.
+Change directions? No, Art is right. A satellite is a ballistic trajectory in orbit around the Earth. Under no, the satellites have no rocket control or anything. They just orbit. An orbit is a stable thing that requires no fuel to maintain, unless you're very low and the atmosphere is eating up your energy and you have to boost yourself back up.
 
 [02:20:06] Art Bell:  
 Right.

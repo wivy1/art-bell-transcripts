@@ -263,10 +263,10 @@ Just a thought. Yes. All right, we're going to have to take a break here at the 
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:40:02] Art Bell:  
-Once again, here I am. My guests are astronomer Dr. Tom Van Flandern and Richard C. Hoagland of the Enterprise Mission. The new Mars photographs, the Cydonia region photographs of the area known as the City, are just in. The raw strips are in. The first enhancements of those raw strips are in, and we have yet to talk about those. However, we have for the last hour, and we will summarize it for you, talked about the face on Mars. Dr. Carlotto has done, Mark Carlotto has done an enhancement of what we thought was irretrievably bad data, and has added it to the original data from the Viking face on Mars. And to summarize for you, Dr. Van Flandern has said, and I quote, "In my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the face mesa, and I have never concluded no room for reasonable doubt about anything in my 35-year scientific career," Doctor Thomas Van Flandern. That is as strong a statement as you can make or get. And it's funny, I just got a fax from somebody who said, "Art, if you don't get to the point, I'm liable to go postal." And I think this person probably has already gone postal and doesn't know it, and has suffered a self-inflicted wound. If statements like the ones heard in the last hour are insufficient for you to get the point, then you probably have shot your point off. Doctor Van Flandern has said collectively, the new image, which by the way you can view by going to my ravaged website, going down to Richard C. Hoagland's name along with Tom Van Flandern, and clicking on the link which will take you to the Enterprise site, you can see the new photographs of the face, the Carlotto images of the face. And Dr. Van Flandern has said collectively there is about a 1 in 1 billion chance that this object is a natural formation. In other words, put another way, it was put there by somebody or some beings long ago, perhaps as long as 3.5 million years ago. And so, my friend, if you don't get the point, then you have not been listening. We will get back to Dr. Van Flandern and Richard C. Hoagland in a moment. Well, all right. Back now to Dr. Tom Van Flandern, who is an astronomer, and Richard C. Hoagland, who is what are you, Richard? An advocate, I guess. Well,
+Once again, here I am. My guests are astronomer Dr. Tom Van Flandern and Richard C. Hoagland of the Enterprise Mission. The new Mars photographs, the Cydonia region photographs of the area known as the City, are just in. The raw strips are in. The first enhancements of those raw strips are in, and we have yet to talk about those. However, we have for the last hour, and we will summarize it for you, talked about the face on Mars. Dr. Carlotto has done, Mark Carlotto has done an enhancement of what we thought was irretrievably bad data, and has added it to the original data from the Viking face on Mars. And to summarize for you, Dr. Van Flandern has said, and I quote, "In my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the face mesa, and I have never concluded no room for reasonable doubt about anything in my 35-year scientific career," Doctor Thomas Van Flandern. That is as strong a statement as you can make or get. And it's funny, I just got a fax from somebody who said, "Art, if you don't get to the point, I'm liable to go postal." And I think this person probably has already gone postal and doesn't know it, and has suffered a self-inflicted wound. If statements like the ones heard in the last hour are insufficient for you to get the point, then you probably have shot your point off. Doctor Van Flandern has said collectively, the new image, which by the way you can view by going to my ravaged website, going down to Richard C. Hoagland's name along with Tom Van Flandern, and clicking on the link which will take you to the Enterprise site, you can see the new photographs of the face, the Carlotto images of the face. And Dr. Van Flandern has said collectively there is about a 1 in 1 billion chance that this object is a natural formation. In other words, put another way, it was put there by somebody or some beings long ago, perhaps as long as 3.5 million years ago. And so, my friend, if you don't get the point, then you have not been listening. We will get back to Dr. Van Flandern and Richard C. Hoagland in a moment. Well, all right. Back now to Dr. Tom Van Flandern, who is an astronomer, and Richard C. Hoagland, who is what are you, Richard? An advocate, I guess.
 
 [00:43:29] Richard C. Hoagland:  
-I'm no, no, I am a generalist, and I was an NASA consultant. I was at the Hayden, and I have been one of the principal investigators on this puzzle almost from the beginning. Although I did dismiss it when I was at JPL 27 years ago, I picked up the cudgels in '83, and I have been pretty consistent that we had to go back and look. And what I realized early on, Tom, and Art, is that this was not a scientific problem. At its heart, this has been an intense political problem. And I really have to hand it to the audience because I don't think without the Art Bell audience, millions of people who express their appreciation for you know consistency and for curiosity and who voice their interest and their avid curiosity in knowing this puzzle, this answer, that we would be sitting here tonight talking about this historic breakthrough, that we literally can now put on the table bona fide evidence that there's about 1 billion to 1 chance that this thing is not natural.
+Well, I'm- No, no, no, I am a generalist, and I was a NASA consultant. I was at the Hayden, and I have been one of the principal investigators on this puzzle almost from the beginning. Although I did dismiss it when I was at JPL 27 years ago, I picked up the cudgels in '83, and I have been pretty consistent that we had to go back and look. And what I realized early on, Tom, and Art, is that this was not a scientific problem. At its heart, this has been an intense political problem. And I really have to hand it to the audience because I don't think without the Art Bell audience, millions of people who express their appreciation for you know consistency and for curiosity and who voice their interest and their avid curiosity in knowing this puzzle, this answer, that we would be sitting here tonight talking about this historic breakthrough, that we literally can now put on the table bona fide evidence that there's about 1 billion to 1 chance that this thing is not natural.
 
 [00:44:30] Art Bell:  
 1 billion to 1, Doctor Van Flandern. If I were a severe critic, I would say something like the following: On a nice cloudy day, oh, you know, I can look up into the clouds and I can see the face of Dick Clark looking down on me, or Mickey Mouse, or whatever. How do you address that kind of critic?
@@ -524,13 +524,28 @@ Like telephone poles on Mars. Well, it's actually my understanding that all the 
 And they're excellent, all of them.
 
 [01:17:51] Art Bell:  
-And only now the two photographs we have of Cydonia have been done at ten twenty four. Dr. Malin reasonably explained this on his website? That's for either one of you.
+And only now the two photographs we have of Cydonia have been done at ten twenty four. Has Dr. Malin reasonably explained this on his website? That's for either one of you.
+
+[01:18:06] Richard C. Hoagland:  
+No.
 
 [01:18:06] Ron Nicks:  
-No, not in my opinion.
+Not in my opinion.
 
 [01:18:08] Richard C. Hoagland:  
-In terms of his response earlier in the week, yes, sir. Why the picture is only ten twenty four? I posted my response, which is a somewhat technical point by point evaluation based on data that we got from Ran, based on data I got from some other sources, based on the known characteristics of the camera, based on the orbit navigation. And the bottom line is, I think Dr. Malin has some things to answer for because his explanation does not hold water, and certainly not for what we got tonight.
+In terms of his response earlier in the week-
+
+[01:18:11] Art Bell:  
+Yes, sir.
+
+[01:18:11] Richard C. Hoagland:  
+On why the picture's only ten twenty four? I posted my response, which is a somewhat technical point by point evaluation based on data that we got from Ran, based on data I got from some other sources, based on the known characteristics of the camera, based on the orbit navigation. And the bottom line is, I think Dr. Malin has some things to answer for because his explanation does not hold water, and certainly-
+
+[01:18:36] Ron Nicks:  
+Can I-
+
+[01:18:36] Richard C. Hoagland:  
+Not for what we got tonight.
 
 [01:18:37] Ron Nicks:  
 Can I interject something?
@@ -827,7 +842,13 @@ Your thing.
 The thing on Mars in the city.
 
 [01:41:26] Art Bell:  
-What? What is the thing? The thing on Mars. The thing on Mars. What is the thing? In other words, what leads you to believe the thing is not natural?
+What? What's the thing?
+
+[01:41:29] Richard C. Hoagland:  
+The thing on Mars.
+
+[01:41:30] Art Bell:  
+The thing on Mars. What is the thing? In other words, what leads you to believe the thing is not natural?
 
 [01:41:38] Richard C. Hoagland:  
 Okay, Ron, you now have a chance to take a look at it.
@@ -1151,7 +1172,13 @@ Actually, it's more like talcum powder blasting now because of the very thin Mar
 Mm-hmm.
 
 [02:07:00] Richard C. Hoagland:  
-And if you throw talcum powder even at 300 miles an hour, which the winds can get up to on Mars, it takes a very long time for little tiny flecks of talcum powder-sized dust to erode to mechanically abrade structure, particularly if the structure is metallic metal. The other possibility is literal chemical erosion, and the primary agent there is water and oxygen. Mars is covered with red stuff. It has been my contention, and again, all this is laid out in pretty exquisite detail, terms of scenarios in the Monuments of Mars. Mars is covered with red stuff. That red stuff is primarily now we know from the Pathfinder data oxidized iron. The question that if Ron was with us, he would obviously concur in is, in order to get vast amounts of powdered oxidized iron flung around the planet, covering everything, you need to have a source of free oxygen to oxidize the iron. Where does the free oxygen come from? Well, mostly oxygen is so you know reactive that it binds itself to things and it does not release itself very easily. So, on Earth we know only one source of copious free oxygen, namely life. Everything we know about Mars now must be recontexted against the possibility that Mars once had an atmosphere like the Earth, it once had a biosphere like the Earth, it once had living organisms, photosynthetic plants or their equivalent that produced free oxygen. Then a catastrophe overwhelmed the planet, and the oxygen rapidly disappeared into the soil, oxidizing everything in sight, corroding structures in a relatively geologically brief period of time. And so, what I will say is, looking at this landscape now in detail, I concur with Tom that it's probably on the order of anywhere between half a million to a few million years old. That's how ancient the stuff is. I think we're looking at.
+And if you throw talcum powder even at 300 miles an hour, which the winds can get up to on Mars, it takes a very long time for little tiny flecks of talcum powder-sized dust to erode to mechanically abrade structure, particularly if the structure is metallic metal. The other possibility is literal chemical erosion, and the primary agent there is water and oxygen. Mars is covered with red stuff. It has been my contention, and again, all this is laid out in pretty exquisite detail, terms of scenarios in the Monuments of Mars. Mars is covered with red stuff. That red stuff is primarily now we know from the Pathfinder data oxidized iron. The question that if Ron was with us, he would obviously concur in is, in order to get vast amounts of powdered oxidized iron flung around the planet, covering everything, you need to have a source of free oxygen to oxidize the iron. Where does the free oxygen come from? Well, mostly oxygen is so you know reactive that it binds itself to things and it does not release itself very easily. So, on Earth we know only one source of copious free oxygen, namely life. Everything we know about Mars now must be recontexted against the possibility that Mars once had an atmosphere like the Earth, it once had a biosphere like the Earth, it once had living organisms, photosynthetic plants or their equivalent that produced free oxygen. Then a catastrophe overwhelmed the planet, and the oxygen rapidly disappeared into the soil, oxidizing everything in sight, corroding structures in a relatively geologically brief period of time. And so, what I will say is, looking at this landscape now in detail, I concur with Tom that it's probably on the order of anywhere between half a million to a few million years old. That's how-
+
+[02:09:03] Art Bell:  
+Hmm.
+
+[02:09:03] Richard C. Hoagland:  
+Ancient the stuff is, I think we're looking at.
 
 [02:09:06] Art Bell:  
 Well, I'm getting a lot of email. I'm getting a lot of faxes. They're just pouring in, and I must say the tone of them has begun to change significantly. Richard, apparently people are now beginning to grasp what we have told them tonight, and the tone, believe me, is very different. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
@@ -1232,7 +1259,13 @@ Well, the there's a whole bunch of other questions, but mainly, am I seeing this
 Well, if it if look, Tom is presuming that the only significant place that this object could ever be, these objects, you know, this complex, was at the equator. I don't exactly buy that. I mean, I think it's incredibly significant where it is now. But let's assume that Tom was right, and there is evidence to indicate that the Martian polar tilt has been reoriented. All right. What I find remarkable is that it starts out in a significant place, it ends up in a significant place. Well, you can't do that just by hitting the planet and having it tip over. In other words, where it wound up, somebody wanted it to wind up, which means either during the event that blew up the world that it orbited, somebody gently tilted it at just the right amount to leave a message, or someone came along later with this hyperdimensional physics and technology and said, "Oh, those guys down there who are refugees from this whole thing are going to want to figure out how they got there. So we'll tilt Mars so they can figure it out."
 
 [02:13:37] Art Bell:  
-All right, this begins to go a little far for me. I'm not the kind of hyper-dimensional guy you would wish me to be. I'm sure. Okay, I found though that Dr. Van Flandern's assessment, aside from his theory regarding the exploding planet, was rock solid, and I think that is the news that comes from this night. That there's no question about it. The man hangs his career on it and says this is not natural.
+All right, this begins to go a little far for me. I'm not the kind of hyper-dimensional guy you would wish me to be, I'm sure.
+
+[02:13:44] Richard C. Hoagland:  
+Okay.
+
+[02:13:45] Art Bell:  
+I found though that Dr. Van Flandern's assessment, aside from his theory regarding the exploding planet, was rock solid, and I think that is the news that comes from this night. That there's no question about it. The man hangs his career on it and says this is not natural.
 
 [02:14:02] Richard C. Hoagland:  
 Well, again, the two are not intimately connected.
@@ -1313,16 +1346,22 @@ And the president actually earlier in the day suggested that he might go to Mars
 That's what he said.
 
 [02:16:53] Art Bell:  
-I would like to see a poll of the American public regarding how much agreement there would be with that proposition. Maybe more than you would imagine.
+I would like to see a poll of the American public regarding how much agreement there would be with that proposition. Maybe more than you would imagine. West of-
 
 [02:17:01] Richard C. Hoagland:  
 That's what he said.
 
 [02:17:02] Art Bell:  
-West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+Yeah. West of- West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:17:09] Caller 3:  
-Yes, yes, Los Angeles, California, folks. Yes, yes. How you doing, Mr. Bell?
+Yes, yes, yes, Los Angeles, California, folks.
+
+[02:17:11] Art Bell:  
+Yes, yes, sir.
+
+[02:17:12] Caller 3:  
+How you doing, Mr. Bell?
 
 [02:17:13] Art Bell:  
 Fine.
@@ -1808,7 +1847,7 @@ Listen to you on KENI.
 Of course. Not a lot of time here, so fire away.
 
 [02:40:39] Caller 11 (Dane):  
-Okay. I've been listening to everything you guys been saying tonight, and it's just all inspiring. I've been a listener for about a year now. There's really some deep stuff going on.
+Okay. I've been listening to everything you guys been saying tonight, and it's just awe-inspiring. I've been a listener for about a year now. There's really some deep stuff going on.
 
 [02:40:48] Art Bell:  
 Yes, sir.
@@ -1826,10 +1865,19 @@ And isn't it extraordinary?
 Yes, it is.
 
 [02:40:56] Richard C. Hoagland:  
-Isn't it about time? You know, I've been looking at this picture, and the more I look at it, guys, the more astonished I am. This one picture we have up on the web. There is amazing structure in buildings here. They're absolutely right. There is absolutely wondrous things down
+Isn't it about time? You know, I've been looking at this picture, and the more I look at it, guys, the more astonished I am. This one picture we have up on the web. There is amazing structure in buildings here. They're absolutely right. There is absolutely wondrous things down there.
 
-[02:41:15] Art Bell:  
-Anything? Anything? Quick, caller.
+[02:41:15] Caller 11 (Dane):  
+Mm-hmm.
+
+[02:41:17] Art Bell:  
+Anything?
+
+[02:41:17] Caller 11 (Dane):  
+Now-
+
+[02:41:18] Art Bell:  
+Anything quick, caller?
 
 [02:41:19] Caller 11 (Dane):  
 One thing I want to say. I was. I had listened to the speech Clinton had gave about race relations, and it just coincides with to me what every everything that's been going on tonight. You know, it's time to go to petty stuff that's going on around here.

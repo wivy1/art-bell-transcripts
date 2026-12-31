@@ -22,7 +22,7 @@ Oh, Mr. Bell, how are you doing, sir?
 I'm just fine.
 
 [00:08:37] Caller 1 (Virgil):  
-All righty then. Well, I'm not really west of the Rockies. That's just the number that showed up on Excel here. My name is Virgil, and I have a little, sort of like a funny Bigfoot story to tell you.
+All righty then. Well, I'm not really west of the Rockies. That's just the number that showed up on XM here. My name is Virgil, and I have a little, sort of like a funny Bigfoot story to tell you.
 
 [00:08:51] Art Bell:  
 All right. Where are you actually, Virgil?
@@ -318,16 +318,13 @@ Hello.
 Yes, turn your radio off, please.
 
 [00:25:33] Caller 9:  
-Right away.
-
-[00:25:35] Caller 9:  
-Got it.
+Right away. Got it.
 
 [00:25:36] Art Bell:  
 Okay.
 
 [00:25:37] Caller 9:  
-Hey.
+Okay.
 
 [00:25:37] Art Bell:  
 Where are you calling from?
@@ -1543,7 +1540,7 @@ Okay. Mark to Mark from Golden, Colorado. You're on with Professor Eberhart.
 [02:07:33] Caller 25 (Mark):  
 Hi, Art. Hi, Doctor.
 
-[02:07:35] Art Bell:  
+[02:07:34] Art Bell:  
 Hi.
 
 [02:07:35] Mark Eberhart:  
