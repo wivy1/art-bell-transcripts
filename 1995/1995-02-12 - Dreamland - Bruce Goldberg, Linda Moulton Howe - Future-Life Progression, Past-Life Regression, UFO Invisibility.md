@@ -1548,7 +1548,7 @@ No.
 Okay.
 
 [01:48:03] Caller 14 (Todd):  
-But what happened was that they, you know, I they come down and sit near where I'm sitting though, and we get into a conversation, and I talked with this woman though, and I asked her if she, you know, I said, what, did she die though? And she says, “No, I haven't died though. I've just been out of the spotlight for some time.”
+But what happened was that they, you know, I they come down and sit near where I'm sitting though, and we get into a conversation, and I talked with this woman though, and I asked her if she, you know, I said, what, didn't she die though? And she says, “No, I haven't died though. I've just been out of the spotlight for some time.”
 
 [01:48:19] Bruce Goldberg:  
 All right, well this person is obviously trying to communicate with you. All right, is there some sort of message that she's trying to impart upon you other than the fact that she's not dead?

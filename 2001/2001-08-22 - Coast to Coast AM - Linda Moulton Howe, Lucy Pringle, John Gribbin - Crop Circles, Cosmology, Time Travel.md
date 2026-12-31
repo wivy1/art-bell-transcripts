@@ -291,7 +291,13 @@ You look for symmetry, and this is what we have in this formation. Of course, I 
 And this was very impressive for me because those irregular irregularities in the ground and in the topography did not cause any distortion or irregularity in the formation itself, which is basically a major problem for architecture, because what they have to do if they make the foundation for a house, they have to create a flat and right angular platform where they can start on, or they have to do very detailed topographical survey of the whole ground to be able to put down a building, and this is similar to because architecture makes the same what crop circles do they bring geometry on a on the ground basically, and so something was able to avoid all these known problems by creating this amazing and the biggest formation we ever had-not the longest, but the biggest we ever had-on such a hard terrain, it is something one really has to experience in the field. You know, this sheer scale, this sheer large scale-it's yeah, mind blowing. And to say it with an experienced human circle maker's word, who was baffled by and just kicked away by this formation, he said with his last words by giving a quote on this formation, he said, "My brain hurts."
 
 [00:38:17] Linda Moulton Howe (recording):  
-This is a guy who has made crop formations. Yeah. Said to you about Milk Hill. This makes my brain hurt.
+This is a guy who has made crop formations.
+
+[00:38:20] Andreas Mueller (recording):  
+Yeah.
+
+[00:38:21] Linda Moulton Howe (recording):  
+Said to you about Milk Hill. This makes my brain hurt.
 
 [00:38:26] Andreas Mueller (recording):  
 Yeah. The basic thing I want to tell is that the night was covered with rain, and people who were first in the formation say that the lay was nice and clean and with no footprints on it, and everybody who knows what it is to walk in a wet field, I mean you know this from England, you it's not possible to avoid that your feet and your shoes get clumpy with tons of earth and with mud, and you spread this all over in the formation, and nothing was there.
@@ -492,7 +498,25 @@ Are you referring to the event horizon of a black hole or a wormhole?
 It's very similar. You have that they affect space and time in a similar sort of way. But that's the other aspect is this idea that you could use a black hole as a gateway to a cosmic subway and travel through it and come out somewhere else. Which of course Carl Sagan described very memorably in his novel and film Contact. That stuff in that science fiction movie is real science in the sense that it could happen according to the laws of physics. But it's a it's as difficult. The analogy I always like to make is you know you go back to someone like Leonardo hundreds of years ago, designing a helicopter, he could never make it fly. We're almost in the stage now where we can design a time machine, but it'll take the technology of hundreds of years in the future to make it work.
 
 [01:01:45] Art Bell:  
-Actually, Contact the movie is one of my favorite movies. I've watched it again and again. That's if you hear the little phone number bumper I've got in the beginning, you will hear "Want to take a ride?" Right. Well, I lifted that right from that movie. Yeah. Believe me. So that movie then, technically, was roughly, hypothetically, accurate.
+Actually, Contact the movie is one of my favorite movies. I've watched it again and again. That's if you hear the little phone number bumper I've got in the beginning, you will hear "Want to take a ride?"
+
+[01:01:57] John Gribbin:  
+Right.
+
+[01:01:58] Art Bell:  
+Well, I lifted that right
+
+[01:01:59] John Gribbin:  
+Mm.
+
+[01:01:59] Art Bell:  
+From that movie.
+
+[01:02:00] John Gribbin:  
+Yeah.
+
+[01:02:00] Art Bell:  
+Believe me. So that movie then, technically, was roughly, hypothetically, accurate.
 
 [01:02:09] John Gribbin:  
 Yes, it was. I mean, there's a wonderful story about this, which if you're a fan of the movie, you probably know. But what happened when Carl Sagan was writing the book was he wanted to use this idea of traveling through this sort of cosmic subway, space machine, if you like, to travel from one part of the universe to another, and he wanted to dress it up properly with some mathematical bits and pieces. And he's a planetary scientist; he didn't know much about the relativity, and he asked a friend of his, Kip Thorne, to work out some mumbo jumbo, you know, not real maths to put in the book to disguise his lack of knowledge. And Kip went away and thought about this for a weekend or so, and he came back and he said, "Well, look, Carl, actually this isn't mumbo jumbo. This is real. I mean, Einstein's equations say you really can travel through these tunnels in space." And then a little bit later, the penny dropped, and I think it was one of the students in Thorne's group who said, "Well, Einstein taught us that space and time are the same thing, and if you can have a tunnel through space, then you can have a tunnel through time as well.” Indeed, and that led to a well, I was going to say an explosion. I mean, it's actually about two dozen people, but it felt like an explosion of interest in the late 1980s, 1990s, in the scientific community.
@@ -1143,10 +1167,16 @@ Well, I think somewhat. I think that might be universal.
 Wait a minute, that's like being a little bit pregnant. There's no somewhat in the sense that there are eyes and a nose and a mouth and then some god awful thing. By the way, did you get a look at that? Does that look like a tongue to you, or a horn, or maybe an extraterrestrial goatee?
 
 [02:03:51] Caller 5:  
-That'd be interesting, but I don't think the grains are hairless.
+That'd be interesting, but I don't think the Grays are hairless.
 
 [02:03:59] Art Bell:  
-All right, but somewhat human is a I guess all right. Are you saying then that it's somewhat human but not fully human?
+All right, but-
+
+[02:04:00] Caller 5:  
+Well-
+
+[02:04:00] Art Bell:  
+But somewhat human is a I guess all right. Are you saying then that it's somewhat human but not fully human?
 
 [02:04:09] Caller 5:  
 No, but I think it's the way of getting people used to the arrival, the watches. I believe they're going to soon reveal themselves to everybody, and this getting everybody used to the idea of this for the you know past 10, 20 years.
@@ -1770,7 +1800,7 @@ I don't actually know how they look up out there, wherever they're at, but you k
 Maybe maybe it's an environmental warning, Tiffany, and they're saying basically, keep up the environmental damage as you're doing now, and you will soon look like this.
 
 [02:37:14] Caller 13 (Tiffany):  
-Maybe nah. I think so. I don't.
+Maybe nah. I think so. I don't think so.
 
 [02:37:18] Art Bell:  
 I have no idea.
@@ -2943,7 +2973,31 @@ He has one already.
 Well, then he's already putting people in the dirt.
 
 [03:23:14] Caller 29:  
-And yeah, I would love to get you two guys together and have a let you two have a conversation. Right. How would I go about it?
+And yeah, I would love to get you two guys together and have a-
+
+[03:23:19] Art Bell:  
+All right.
+
+[03:23:19] Caller 29:  
+Let you two have a
+
+[03:23:20] Art Bell:  
+All right.
+
+[03:23:20] Caller 29:  
+Conversation
+
+[03:23:21] Art Bell:  
+All right.
+
+[03:23:21] Caller 29:  
+On that.
+
+[03:23:21] Art Bell:  
+All right, all right, all right.
+
+[03:23:21] Caller 29:  
+How would I go about doing that?
 
 [03:23:22] Art Bell:  
 You would go about that by emailing me or writing to me or whichever you can accomplish.
@@ -3225,7 +3279,13 @@ And the thing about that is, you would need a small army of people to come in an
 People did not do this.
 
 [03:30:59] Caller 33 (Steve):  
-No, there's no way. I mean, it's just too large. Right. It's too huge for it.
+No, there's no way. I mean, it's just too large.
+
+[03:31:02] Art Bell:  
+Right.
+
+[03:31:03] Caller 33 (Steve):  
+It's too huge for it.
 
 [03:31:04] Art Bell:  
 And I cannot imagine a team of people that could maintain the kind of and also by the way, I don't even know if it was said earlier, but if not, the entire area was examined for any footsteps or signs of human activity, and there was zip zero.

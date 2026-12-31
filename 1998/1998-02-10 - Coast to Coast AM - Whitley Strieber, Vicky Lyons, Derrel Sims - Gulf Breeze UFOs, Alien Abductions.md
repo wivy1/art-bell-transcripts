@@ -2210,7 +2210,7 @@ Hello, Art.
 Yes,
 
 [02:48:02] Caller 8:  
-Mr. Sims. Hello. I, when I was a child, had an experience that I believe was a UFO, the close encounter of the first kind, with my uncle who has since passed on. And since that time, I've seen them numerous times under a variety of different circumstances, and but I haven't had any what I would consider missing time except for that very first time. I can't remember anything immediately before or after that first occurrence that I saw, and I was wondering if there was any way that you could tell for any
+Mr. Sims. Hello. I, when I was a child, had an experience that I believe was a UFO, the close encounter of the first kind, with my uncle who has since passed on. And since that time, I've seen them numerous times under a variety of different circumstances, and but I haven't had any what I would consider missing time except for that very first time. I can't remember anything immediately before or after that first occurrence that I saw, and I was wondering if there was any way that you could tell for any- you know, for certain.
 
 [02:48:45] Derrel Sims:  
 Be glad to help you and answer that question. Here's what you need to do. The very first thing, you ready?
@@ -2285,7 +2285,7 @@ Hi, Art. My name's George, and I'm from Ohio.
 Hello, George.
 
 [02:51:20] Caller 11 (George):  
-And I was abducted when I was five years old. That I remember, I didn't remember, but it was brought up in hypnosis. And again, in 1967, at a military installation in the desert in California. And when we were returned, we reported, or I did. Maybe I was the only one taken. The only figure reported it to my platoon sergeant, and I was informed that he and other people out there had seen these things. That this place was Hunter Liggett Military Reservation in California, the Mojave Desert.
+And I was abducted when I was five years old. That I remember, I didn't remember, but it was brought up in hypnosis. And again, in 1967, at a military installation in the desert in California. And when we were returned, we reported, or I did. Maybe I was the only one taken. The only thing I can figure. Reported it to my platoon sergeant, and I was informed that he and other people out there had seen these things. That this place was Hunter Liggett Military Reservation in California, the Mojave Desert.
 
 [02:51:59] Art Bell:  
 Right.

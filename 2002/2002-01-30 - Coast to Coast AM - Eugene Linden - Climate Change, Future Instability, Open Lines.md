@@ -1021,13 +1021,31 @@ I don't think they understand it in the slightest.
 Oh, you don't.
 
 [01:08:54] Eugene Linden:  
-Now I think there are people in the governments who do understand it, but they have no voice in policy, and I think what we've done about this, and internationally and in the U.S., is absolutely nothing. The you know, in an odd way, we've become more energy efficient. We have become more energy efficient since the '70s, and that's been driven by something as simple as the profit motive. And to me, that speaks volumes about this notion that it's supposed to be so expensive to deal with climate change. We're already using less energy, and we're using less energy because companies make more money if they use less energy. And in the period of the biggest economic growth in the late '90s, we also had a dramatic drop in energy use per capita or per unit of production rather. So we there are some adaptations going on, but they have nothing to do with the threat of climate change. And so we're and with a long-term problem like this, it's by the time you get organized, it's often too late. I mean, I use as an analogy what happened with chlorofluorocarbons or CFCs in the ozone layer, where we began to take action in the late '70s because there was Sherry Rowland and Mario Molina, who both won the Nobel Prize for this, that argued that gee, they may be damaging the ozone layer. And they and all you needed to know back then was would these chemicals stay up there a long time, and would they affect the ozone layer? And they answered both those questions by the end of the '70s. What was interesting is in the early '80s we had a change of government was less interested in these environmental issues. At the same time, the science was still you know uncertain to a degree, even though I think those questions have been answered. Any movement towards moving away from CFCs stopped dead. What happened next was we discovered that the destruction of ozone by these chemicals was far worse than what these guys had imagined. It was much more rapid, and then the ozone hole was discovered in '87, and we took action in
+Now I think there are people in the governments who do understand it, but they have no voice in policy, and I think what we've done about this, and internationally and in the U.S., is absolutely nothing. The you know, in an odd way, we've become more energy efficient. We have become more energy efficient since the '70s, and that's been driven by something as simple as the profit motive. And to me, that speaks volumes about this notion that it's supposed to be so expensive to deal with climate change. We're already using less energy, and we're using less energy because companies make more money if they use less energy. And in the period of the biggest economic growth in the late '90s, we also had a dramatic drop in energy use per capita or per unit of production rather. So we there are some adaptations going on, but they have nothing to do with the threat of climate change. And so we're and with a long-term problem like this, it's by the time you get organized, it's often too late. I mean, I use as an analogy what happened with chlorofluorocarbons or CFCs in the ozone layer, where we began to take action in the late '70s because there was Sherry Rowland and Mario Molina, who both won the Nobel Prize for this, that argued that gee, they may be damaging the ozone layer. And they and all you needed to know back then was would these chemicals stay up there a long time, and would they affect the ozone layer? And they answered both those questions by the end of the '70s. What was interesting is in the early '80s we had a change of government was less interested in these environmental issues. At the same time, the science was still you know uncertain to a degree, even though I think those questions have been answered. Any movement towards moving away from CFCs stopped dead. What happened next was we discovered that the destruction of ozone-
+
+[01:10:57] Art Bell:  
+Was proceeding-
+
+[01:10:58] Eugene Linden:  
+By these chemicals was far worse-
+
+[01:10:59] Art Bell:  
+Mm.
+
+[01:11:00] Eugene Linden:  
+Than what these guys had imagined. It was much more rapid, and then the ozone hole was discovered in '87, and we took action-
+
+[01:11:06] Art Bell:  
+Yes.
+
+[01:11:06] Eugene Linden:  
+In '88.
 
 [01:11:07] Art Bell:  
-'88.
+Right.
 
 [01:11:08] Eugene Linden:  
-Right, and we're stuck with these effects. I mean, for all we know, the thinning of the ozone layer has a lot to do with the disappearance of frogs around the world. It well may it may have something to do with that.
+And we're stuck with these effects. I mean, for all we know, the thinning of the ozone layer has a lot to do with the disappearance of frogs around the world. It well may it may have something to do with that.
 
 [01:11:19] Art Bell:  
 Was big story about a terrible disease killing millions and millions of frogs in Great Britain.

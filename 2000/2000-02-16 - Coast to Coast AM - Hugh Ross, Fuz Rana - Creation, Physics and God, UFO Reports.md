@@ -775,7 +775,7 @@ They'll replace the good creation.
 I have noticed, as many others have, doctors, that during just about every war, every side holds up their work and their God as being on their side in that war to kill others who believe in another God.
 
 [01:31:12] Hugh Ross:  
-Well, that's one of the best pieces of evidence that we have that this benevolent supernatural creator is opposed by a malevolent supernatural being. There is evil in the world, and it's one thing to look at parasites and predators and say, "Well, ideal." It's quite another thing to look at human beings and say this is not only not ideal; it's outright evil. The best evidence for evil in the universe is the way we human beings treat one another, and that tells us that indeed we are living in the good creation, not the perfect creation, and there is evil out there that God needs to conquer, and He's in the process of doing that.
+Well, that's one of the best pieces of evidence that we have that this benevolent supernatural creator is opposed by a malevolent supernatural being. There is evil in the world, and it's one thing to look at parasites and predators and say, "Well, that's not ideal." It's quite another thing to look at human beings and say this is not only not ideal; it's outright evil. The best evidence for evil in the universe is the way we human beings treat one another, and that tells us that indeed we are living in the good creation, not the perfect creation, and there is evil out there that God needs to conquer, and He's in the process of doing that.
 
 [01:31:54] Art Bell:  
 So then, those other gods are evil, or the men who proclaim their names are evil.

@@ -1159,7 +1159,13 @@ Fine. Let's envision the world where magic change has occurred and the rules hav
 Well, the whole world would be my slave race, and I would live in a very big mansion.
 
 [01:41:29] Art Bell:  
-Yeah, well, I didn't ask you about your fantasies. Yeah, wake up here. And so there'd be a new set of rules. With what to make up these rules? I mean, and how would they be?
+Yeah, well, I didn't ask you about your fantasies.
+
+[01:41:32] Matthew Alper:  
+Let me wake up here.
+
+[01:41:33] Art Bell:  
+Yeah, wake up here. And so there'd be a new set of rules. With what to make up these rules? I mean, and how would they be?
 
 [01:41:42] Matthew Alper:  
 I personally, I could never take on the responsibility of saying, "I will represent all of the social sciences," and therefore this is it would have to be based on such a broad-reaching span of tests and controls and research and statistics, which would show us what is the best way, and we have such a thing. In our country because there is separation of church and state. We already have such a thing. It's called the Constitution.
@@ -1669,22 +1675,58 @@ And the end of this story is
 Well that I've never been able to do it since she left for Hong Kong.
 
 [02:20:09] Art Bell:  
-But you did do it. All right, all right, all right, all right, all right. Thank you. Stop there. Stop there. All right, Staro, stop there. So, Matthew.
+But you did do it.
+
+[02:20:10] Caller 9 (Ben):  
+I know I have the experience, but-
+
+[02:20:11] Art Bell:  
+All right, all right, all right, all right, all right. Thank you. Stop there. Stop there. All right, Staro, stop there. So, Matthew.
 
 [02:20:17] Matthew Alper:  
-Okay. Well, first of all, I would say if you do have this ability.
+Okay. Well, first of all, I would say-
+
+[02:20:19] Art Bell:  
+I have-
+
+[02:20:19] Matthew Alper:  
+if you do have this ability-
 
 [02:20:20] Art Bell:  
-No, hold on, Matthew. Hold on. I have interviewed, and the U.S. government had a program for 20 years of remote viewing.
+No, hold on, Matthew. Hold on.
+
+[02:20:21] Matthew Alper:  
+Okay.
+
+[02:20:22] Art Bell:  
+I have interviewed,
+
+[02:20:23] Matthew Alper:  
+Mm-hmm.
+
+[02:20:24] Art Bell:  
+and the U.S. government had a program for 20 years of remote viewing.
 
 [02:20:29] Matthew Alper:  
 Yeah, and they canceled it because they got no results from it.
 
 [02:20:32] Art Bell:  
-Wouldn't you say 20 years would be a while to be at it if you had no results? I don't know.
+Wouldn't you say 20 years would be a while to be at it if you had no results? I don't think that's-
 
 [02:20:36] Matthew Alper:  
-Well, wouldn't you say? Wouldn't you say if they had? Wouldn't you say if they had any results, it would have gone now 30 or 40 years? Well, why would they? Why would they cancel a program like that that would have any results? If there's a chance.
+Well, wouldn't you say? Wouldn't you say if they had-
+
+[02:20:37] Art Bell:  
+That's not the record.
+
+[02:20:38] Matthew Alper:  
+Wouldn't you say if they had any results, it would have gone now 30 or 40 years?
+
+[02:20:43] Art Bell:  
+Well, I'm not-
+
+[02:20:43] Matthew Alper:  
+Why would they? Why would they cancel a program like that that would have any results? If there's a chance that there's one person-
 
 [02:20:48] Art Bell:  
 Why would they continue it for 20 years, Matthew?
@@ -1849,10 +1891,16 @@ From work. No, from work. From work. In other words, they conducted a study in w
 Well, see, you know what? It depends. Again, I'm a skeptic. I'd have to see how this how the experiment was set up. Maybe they turn the cameras on at the point where they decide they're going to start filming the dog to see its response, and maybe the dog reacted where all of a sudden the camera went on, and it was used to the camera going on when the master comes home. So even though it wasn't at a nor ordinary time, you know, it for me, I would just explain it that some sense, smell, sight, sound, or touch was triggered in the dog. No extrasensory perception, because I have yet to see adequate evidence to suggest that such a thing is real. I'm open to the possibility,
 
 [02:33:46] Art Bell:  
-But you're not.
+But you're not, though.
 
 [02:33:47] Matthew Alper:  
-I spent many an hour sitting on my suit with my friends saying, "Pick a number."
+I spent many an hour sitting on my stoop
+
+[02:33:49] Art Bell:  
+But you're not.
+
+[02:33:49] Matthew Alper:  
+with my friends saying, "Pick a number."
 
 [02:33:51] Art Bell:  
 But you're not. It's between you know, being a skeptic is fine, but you're operating with blinders. It's like you've got your head in a different pile of sand, and you won't look over at some of these proofs that are pretty compelling. I mean, scientifically compelling, and I think that you should do that. But we should also go to the phones. East of the Rockies, you're on the air with Matthew Alper. Hi.
@@ -1882,16 +1930,52 @@ And I'd like to ask Matthew. As long as we're talking a scientific fact, we know
 Well, what you've considered an accepted scientific fact, the scientific community, including the American Medical Association, would have a bone to pick with you right there because that's they would not accept such a thing. That was based on, I think originally, Art. You probably know more about this notion because I'm sure that there have been guests of yours who've spoken on the topic.
 
 [02:34:55] Art Bell:  
-Oh, actually, Matthew, I think it was one of my own previous programs. Maybe even with you when I brought forward the study, the actual medical study that did show a weight loss at death, an actual scientific study. It was back in the 1800s. We live in a modern day when it's very politically incorrect to put people, dying people, up on scales. You know, we don't do that. But back when they did, I
+Oh, actually, Matthew, I think it was one of my own previous programs. Maybe even with you when I brought forward the study, the actual medical study that did show a weight loss at death, an actual scientific study. It was back in the 1800s. We live in a modern day when it's very politically incorrect to put people, dying people, up on scales. You know, we don't do that. But back when they did do that.
 
 [02:35:21] Matthew Alper:  
-I do not believe that the reason that the statistics that we have on that are based on one individual from over 150 years ago, as opposed to something that can be validated today, because we don't like weighing dead people. So you have we carve them up and take out their body parts to put into other people. There's no reverence for a dead body.
+I do not believe that the reason that the statistics that we have on that are based on one individual from over 150 years ago, as opposed to something that can be validated today, because we don't like weighing dead people.
+
+[02:35:37] Art Bell:  
+So you, you have-
+
+[02:35:38] Matthew Alper:  
+We carve, we carve them up and take out their body
+
+[02:35:40] Art Bell:  
+Okay.
+
+[02:35:40] Matthew Alper:  
+parts to put into other people.
+
+[02:35:42] Art Bell:  
+But you-
+
+[02:35:42] Matthew Alper:  
+There's no-
+
+[02:35:42] Art Bell:  
+You have-
+
+[02:35:43] Matthew Alper:  
+There's no reverence for a dead body in the scientific community.
 
 [02:35:44] Art Bell:  
-You have though, Matthew, hold on. You have seen that story, right?
+You have though, Matthew, Matthew, hold on. You have, you have seen that story, right?
 
 [02:35:50] Matthew Alper:  
-I know that there was some scientist like in the 1800s who came up with that conclusion, but I've yet to see again the American Medical Association's take on it. I get to see them.
+I know that there was some scientist like in the 1800s who came up
+
+[02:35:55] Art Bell:  
+Okay.
+
+[02:35:55] Matthew Alper:  
+with that
+
+[02:35:56] Art Bell:  
+All right.
+
+[02:35:56] Matthew Alper:  
+conclusion, but I've yet to see again the American Medical Association's take on it. I get to see them.
 
 [02:36:02] Art Bell:  
 All right, the AMA hasn't, you know, endorsed that.
@@ -2035,7 +2119,13 @@ But just because things are here, I also don't make the presumption that there m
 But why don't you well, why don't you allow for the possibility, though, and go back one step from atheist to agnostic? West of the- wildcard line, I'm sorry, you're on the air with Matthew Alper.
 
 [02:44:14] Caller 15 (Rick):  
-Yes. Good evening, guys. Hi, Rick from Calgary, Mr. Alper. Well, you've kind of got me a little bit of a loss here because you use the words belief, believe, faith, proof, science rather extravagantly, and if you've only have your limited amount of field and you're to me, I'm not sure if you're actually an atheist or just a pure skeptic.
+Yes. Good evening, guys.
+
+[02:44:16] Art Bell:  
+Hi.
+
+[02:44:16] Caller 15 (Rick):  
+Rick from Calgary. Mr. Alper. Well, you've kind of got me a little bit of a loss here because you use the words belief, believe, faith, proof, science rather extravagantly, and if you've only have your limited amount of field and you're to me, I'm not sure if you're actually an atheist or just a pure skeptic.
 
 [02:44:39] Art Bell:  
 No, he's an atheist.

@@ -1429,7 +1429,13 @@ All right. You know, at this point. Doctor. I think. Tell me about the witnesses
 Mm-hmm.
 
 [01:54:56] Art Bell:  
-Doctor Harold. Pronounce his last name. Okay, and Dan McEvoy. Is that correct?
+Doctor Harold-
+
+[01:54:57] Jonathan Reed:  
+Chacon.
+
+[01:54:57] Art Bell:  
+Pronounce his last name. Chacon, okay, and Dan McEvoy. Is that correct?
 
 [01:55:01] Jonathan Reed:  
 Let me explain who those people are for your audience that don't know.
@@ -2062,13 +2068,13 @@ It's a pleasure to be with you this night. My guest is Dr. Jonathan Reed, and I 
 Hi, Art. How are you doing? It's great to be back on and your show to be back on here. Something sorely missed.
 
 [02:29:55] Art Bell:  
-Oh, thank you so very much. No, no.
+Oh, thank you so very much.
 
-[02:29:59] Dan McEvoy:  
-Supposed to say Roswells.
+[02:29:57] Dan McEvoy:  
+No, no. I've been-
 
-[02:30:02] Art Bell:  
-All right, as briefly as you're able, Dan, you are a UFO research investigator.
+[02:29:59] Art Bell:  
+Supposed to say Roswells. All right, as briefly as you're able, Dan, you are a UFO research investigator.
 
 [02:30:09] Dan McEvoy:  
 Yes.
@@ -2779,7 +2785,13 @@ Yeah, especially pizza rolls.
 But and he only drank water, only water.
 
 [03:09:35] Art Bell:  
-Okay, that was answered previously, and that caller knew that pizza rolls was a crack. Okay. Yeah, Dark Matter, you're on the air.
+Okay, that was answered previously, and that caller knew that pizza rolls was a crack.
+
+[03:09:40] Jonathan Reed:  
+That's okay.
+
+[03:09:41] Art Bell:  
+You're- Yeah, Dark Matter, you're on the air.
 
 [03:09:43] Caller 12:  
 Hello.
@@ -2851,10 +2863,10 @@ All right, doctor. We've got one more break and one more round of questions, and
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:17:38] Art Bell:  
-Maybe after you've had an experience like Doctor Reed's, you don't fear the Reaper anymore. Good evening, everybody. I am Art Bell, and Doctor Reed is still here. We'll take some more questions with what time we have left. Hello, you're on the air. Dark Matter is listening.
+Maybe after you've had an experience like Doctor Reed's, you don't fear the Reaper anymore. Good evening, everybody. I am Art Bell, and Doctor Reed is still here. We'll take some more questions with what time we have left. Hello, you're on the air. Dark Matter is listening. Hi.
 
-[03:17:58] Caller 15:  
-Hi, Art Bell.
+[03:17:59] Caller 15:  
+Art Bell.
 
 [03:18:00] Art Bell:  
 Yes, sir.
@@ -2869,7 +2881,7 @@ Roswells. Thank you.
 I had recently seen an interview with a doctor. Excuse me, he was a professor of neurology, not a particularly religious man, self-described, and his explanation of when he had a form of meningitis and he thought that he had passed through was strikingly similar to the doctor's explanation of talking to the golden being. And maybe there's a similarity between the two.
 
 [03:18:47] Jonathan Reed:  
-Very much so. Very much so. I believe this is happening to many people all around the world. You know, this life is a precious thing, and I think there's a lot more to it than what we can perceive, what we can actually comprehend. This is something that I think we need to unlearn about our modern times. I think we need to take the blinders off that are politically motivated, that are economically motivated, and get back to the basics of what this life is supposed to be. It's supposed to be lived. It's supposed to be experienced and cherished.
+Very much so. Very much so. I believe this is happening to many people all around the world. You know, this life is a precious thing, and I think there's a lot more to it than what we can perceive, what we can actually comprehend. This is something that I think we need to unlearn about our modern times. I think we need to take the blinders off that are politically motivated, that are economically motivated, and get back to the basics of what this life is supposed to be. It's supposed to be lived. It's supposed to be experienced and cherished. That's what we're-
 
 [03:19:29] Caller 15:  
 Doctor.

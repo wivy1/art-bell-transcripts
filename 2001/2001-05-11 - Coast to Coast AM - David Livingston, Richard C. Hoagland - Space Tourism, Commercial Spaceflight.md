@@ -68,10 +68,10 @@ I'll never forget that.
 Yes, and I really think that he is stretching it to the limit to try to get every information he can. It is not doing anything wrong. It is doing everything right.
 
 [00:24:59] Art Bell:  
-Yes, you're
+Yes, you're absolutely-
 
 [00:25:00] Caller 1:  
-Absolutely get it into the focus and see where it goes. And that's all I want to say.
+Get it into the focus and see where it goes. And that's all I want to say.
 
 [00:25:05] Art Bell:  
 All right. Well, you've said it. Thank you very much. I appreciate it. Yes, the old Navy. God, that was fun. That really was fun. We heard from old Navy store people for the longest time. Remember their little headsets. This goes back a long ways, and their little microphones, and the meetings. That was a riot. The whole thing was a riot. I'll. We'll have to. Maybe I'll get Richard to tell that story. East of the Rockies, you're on the air. Good morning. Hello.
@@ -2159,10 +2159,22 @@ You know, though, Richard, the only thing bigger than NASA and bigger than all o
 No, I don't think it's that.
 
 [02:49:37] Art Bell:  
-Well, I tend to think it is. If it involves energy systems that well,
+Well, I-
+
+[02:49:38] Richard C. Hoagland:  
+Nope, no, nope.
+
+[02:49:38] Art Bell:  
+I tend to think it is. If-
+
+[02:49:40] Richard C. Hoagland:  
+I-
+
+[02:49:40] Art Bell:  
+It involves energy systems that would-
 
 [02:49:42] Richard C. Hoagland:  
-That's one component. I mean, that look
+Well, that's one component. I mean, that- Look, that's a-
 
 [02:49:44] Art Bell:  
 That would be enough.
@@ -2303,10 +2315,16 @@ And why was it a DoD mission?
 I have no idea.
 
 [02:55:25] Richard C. Hoagland:  
-And why didn't Bill Clinton, the night of his State of the Union address, even talk about it?
+And why didn't-
+
+[02:55:26] Art Bell:  
+Department of Defense.
+
+[02:55:26] Richard C. Hoagland:  
+Bill Clinton, the night of his State of the Union address, even talk about it?
 
 [02:55:30] Art Bell:  
-I don't know
+I don't know.
 
 [02:55:31] Richard C. Hoagland:  
 Before a joint session of Congress?

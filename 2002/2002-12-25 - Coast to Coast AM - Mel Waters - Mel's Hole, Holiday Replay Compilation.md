@@ -2042,10 +2042,10 @@ But I want to respect my access, okay?
 What about an experiment, Mel, similar to the one you did in Washington, lowering some sort of line, or better yet, some sort of camera on the end of a line? Or
 
 [01:16:06] Mel Waters:  
-We didn't do that between the Basque and the Native Americans and me. We you know we don't have you know too many nickels to rub together. But I will tell you what we did do. One of the Basque, kind of a wiseacre. He wanted to lower some marijuana into the hole and see if it would improve its stability.
+We didn't do that between the Basque and the Native Americans and me. We you know we don't have you know too many nickels to rub together. But I will tell you what we did do. One of the Basque, kind of a wiseacre. He wanted to lower some marijuana into the hole and see if it would improve its stability. And, you know-
 
-[01:16:34] Art Bell:  
-And so then it would be a pothole, right?
+[01:16:38] Art Bell:  
+So then it would be a pothole, right?
 
 [01:16:40] Mel Waters:  
 Well, I guess it could be that. That I hadn't thought of it that way, but he wanted to do that, and one guy wanted to be lowered into the hole himself.
@@ -3023,7 +3023,13 @@ You know my email address, right?
 Yes, we can do that. And but that's what he left me with, and he said to me that it was very, very, very important, or they told me because they finished the rest of it. Told me this is something I had to have. Now I hadn't told them anything. In fact, outside the fellow in Ellensburg, no one else knew about the dimes and the red envelope. But he found one out there, and he had it for years. I think he had it since the '40s. To be honest with you, late nineteen, you know, forty-three.
 
 [02:00:29] Art Bell:  
-Mel, all I can tell you is we are out of time. This was one hell of a story.
+Mel, all I can tell you is we are out of time. This was-
+
+[02:00:32] Mel Waters:  
+Oh.
+
+[02:00:33] Art Bell:  
+One hell of a story.
 
 [02:00:34] Mel Waters:  
 I'm drenched.
@@ -3842,7 +3848,13 @@ Like a seal into the water.
 Exactly. Yeah. Yeah. Precisely like that. And what I've been told is that the Basque have found a way of communicating with the seal because it comes up regularly now. It's like a regular visitor. And what they did, and I don't know how they decided to do this, but the seal speaks to them through one of their boom boxes. So here you've got the seal. It's sitting there on the flange.
 
 [02:33:33] Art Bell:  
-Mel, do you realize how crazy this sounds?
+Mel, do you realize how crazy-
+
+[02:33:36] Mel Waters:  
+I- well, look.
+
+[02:33:38] Art Bell:  
+This sounds?
 
 [02:33:39] Mel Waters:  
 I was crazy sounding from the first day.

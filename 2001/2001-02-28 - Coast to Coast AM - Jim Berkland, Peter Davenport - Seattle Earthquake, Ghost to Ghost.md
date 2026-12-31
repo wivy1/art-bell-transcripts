@@ -71,10 +71,10 @@ So then, being as close to Seattle as it was, if it had been at 12 miles, they'd
 Uh-huh. Now you may remember about four years ago they had an eight magnitude quake down in Bolivia. It was felt in Toronto, felt in Texas. There never was a South American quake felt in North America before, but it was so deep and it was like 600 miles deep.
 
 [00:04:49] Art Bell:  
-I remember that quake,
+I remember that quake.
 
-[00:04:51] Jim Berkland:  
-And but it didn't do any damage in Bolivia. Yeah, everybody just took a ride.
+[00:04:50] Jim Berkland:  
+Yeah. And but it didn't do any damage in Bolivia. Yeah, everybody just took a ride.
 
 [00:04:57] Art Bell:  
 Well, there sure was a lot of damage in this one, boy. Oh, I'll bet you the people in Seattle really, really are kind of on edge tonight. And if you'll pause one second, I've got one of those people right here, Peter Davenport, well known to most of my listeners, is where else, of course, at the National UFO Reporting Center in Seattle. Morning, Peter.
@@ -167,13 +167,19 @@ Okay.
 All right. Stay right there. Jim Berkland, who was a county geologist for Santa Clara County for 20 years, will remain with us through the half hour. Ghost to Ghost will happen tonight. Bear with us. Yeah, that kind of a night, huh? Good morning. This is Art Bell once again, and here is Jim Berkland again. Jim, the interesting thing that I thought Peter hit on was the emotional aspect of this. Oh yeah, you know the what it actually does to your psyche. The earth moving under your feet is the most out of control feeling I've ever felt. We had a 7.3 here in the desert that really rocked and rolled us. So I know exactly what it feels like.
 
 [00:10:46] Jim Berkland:  
-Oh, the World Series quake of 7.1 is the only quake that ever frightened me. I wasn't too sure the county building was going to withstand it, and I had those same what do you call them Vietnam flash as what do you call those things flashbacks?
+Oh, the World Series quake of 7.1 is the only quake that ever frightened me. I wasn't too sure the county building was going to withstand it, and I had those same what do you call them Vietnam flash as what do you call those things?
 
-[00:11:01] Art Bell:  
+[00:11:00] Art Bell:  
 Flashbacks.
 
 [00:11:01] Jim Berkland:  
-Yeah, yeah, and they last for a long time. But there were also flashes ahead, and you mentioned when you talked to me earlier today about one you had. But here's a couple that I had. This is February 26th from Jeannie and Malti: "Just returned to the vet with Mountain Man, her dog. A clean bill of health. His depression is not related to anything physical. Now I have to clean my birdcages tonight, and I'm dreading it. All of them are cranky and I'm not looking forward to getting bitten. I'm experiencing right ear pain as I post right now and have had strange pains on the top of my head intermittently today. I don't usually get headaches on the top of my head and every time I think it's going to really develop into something, it goes away. I honestly have a feeling something local is brewing." And then the next day, from Georgia, Digital Dave: "The biggest something just hit me that I've ever experienced. It lasted at least 60, maybe 90 seconds, and happened at 04:01 Eastern Standard Time. In all seriousness, I could barely move while it was happening. I'm sending out an alert because if it is a quake, it's a really bad one." And I got about 10 responses to that by other people.
+Flashbacks, yeah.
+
+[00:11:02] Art Bell:  
+Yeah.
+
+[00:11:03] Jim Berkland:  
+Yes, and they last for a long time. But there were also flashes ahead, and you mentioned when you talked to me earlier today about one you had. But here's a couple that I had. This is February 26th from Jeannie and Malti: "Just returned to the vet with Mountain Man, her dog. A clean bill of health. His depression is not related to anything physical. Now I have to clean my birdcages tonight, and I'm dreading it. All of them are cranky and I'm not looking forward to getting bitten. I'm experiencing right ear pain as I post right now and have had strange pains on the top of my head intermittently today. I don't usually get headaches on the top of my head and every time I think it's going to really develop into something, it goes away. I honestly have a feeling something local is brewing." And then the next day, from Georgia, Digital Dave: "The biggest something just hit me that I've ever experienced. It lasted at least 60, maybe 90 seconds, and happened at 04:01 Eastern Standard Time. In all seriousness, I could barely move while it was happening. I'm sending out an alert because if it is a quake, it's a really bad one." And I got about 10 responses to that by other people.
 
 [00:12:05] Art Bell:  
 Now, I have no idea what to attribute this predictive capability to. I don't have the slightest idea, but we are creatures like the ones that run around before earthquakes. You know, the little four legged ones. Electromagnetic. Yeah, we're creatures too. Electrom. That's right. Coming back to that again. I've got something I want you to hear. So just take a listen to this. This was on my show, February 12th of 2001. In other words, well, what the hell's today? Let's see. Today is going into March 1st. And springtime approaches. So this wasn't right on the money, but this was as close as you're going to want to get. This is a caller to my show. This is why we took predictions on the air only. It was a caller to my show, 2/12 of '01. Listen to this.
@@ -1452,10 +1458,10 @@ So you were setting up an entity photographic trap.
 Yes, exactly what I was doing.
 
 [01:31:22] Art Bell:  
-All right,
+All right. And?
 
-[01:31:22] Caller 5 (Bob):  
-And I didn't know whether I'd have to back like this, front like this, but I just wanted to know. So anyway, I waited until my wife had gone out. I took. We had a couple of cats. I put them in the bedroom on the third floor and locked them in. Well, they were five minutes and they were sound asleep. I turned the ultra. I turned the central processor on, which would detect a signal from the ultrasonic on the second floor. And I decided I better not move around the house, so I stayed in the third floor kitchen. It wasn't more than five minutes, then the alarm went off. Well, it was awfully loud, and so I thought, well, you know, I better, you know, the cats are going to, you know, die of this noise. I walked in into the bedroom. I turned the central processor off, so the alarm stopped. And then that's when I heard the crash. There was crashing and banging, scared the life out of me. I thought maybe you know it wasn't picking up, in fact, an entity. It was picking up a burglar, and so I went downstairs, you know, armed to the teeth, with the kitchen knife is all I had. And there's all my gear down the bottom of the steps.
+[01:31:23] Caller 5 (Bob):  
+I didn't know whether I'd have to backlight this, front-light this, but I just wanted to know. So anyway, I waited until my wife had gone out. I took. We had a couple of cats. I put them in the bedroom on the third floor and locked them in. Well, they were five minutes and they were sound asleep. I turned the ultra. I turned the central processor on, which would detect a signal from the ultrasonic on the second floor. And I decided I better not move around the house, so I stayed in the third floor kitchen. It wasn't more than five minutes, then the alarm went off. Well, it was awfully loud, and so I thought, well, you know, I better, you know, the cats are going to, you know, die of this noise. I walked in into the bedroom. I turned the central processor off, so the alarm stopped. And then that's when I heard the crash. There was crashing and banging, scared the life out of me. I thought maybe you know it wasn't picking up, in fact, an entity. It was picking up a burglar, and so I went downstairs, you know, armed to the teeth, with the kitchen knife is all I had. And there's all my gear down the bottom of the steps.
 
 [01:32:28] Art Bell:  
 All your gear?
@@ -2061,10 +2067,10 @@ And kind of going one on one there for a minute, and all of a sudden I had the s
 Were you in fact lifted off the bed?
 
 [02:07:25] Caller 11 (Mark):  
-What happened, Art?
+What happened, Art, is-
 
 [02:07:26] Art Bell:  
-I tell you what, this is a just a great cliffhanger. We're coming to a break, so I'm going to have you hold it right there, okay?
+I tell you what, this is a- just a great cliffhanger. We're coming to a break, so I'm going to have you hold it right there, okay?
 
 [02:07:32] Caller 11 (Mark):  
 Sure.

@@ -2297,10 +2297,13 @@ Oh.
 Sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, I took a gun in the media up there." What a lot of people don't realize, Art, and I think that most most people don't realize is he lives about oh, depending on where the hole is, between 5 and 10 miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
 
 [02:14:53] Mel Waters:  
-It is humongous. The
+It is humongous out there.
+
+[02:14:54] Art Bell:  
+Okay.
 
 [02:14:55] Caller 13 (Scott):  
-Yakima, the Yakima Firing Center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things, very interesting things go on up there. And so, something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a lightning bolt.
+The Yakima F- the Yakima Firing Center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things, very interesting things go on up there. And so, something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a lightning bolt.
 
 [02:15:22] Art Bell:  
 Hey, Mel, do we know how long that hole has actually been there? I mean-

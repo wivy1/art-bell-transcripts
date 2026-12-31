@@ -1520,16 +1520,28 @@ Exactly. All right. Here's one more little item for you. Art the man who died on
 I think they've incorporated that into the movie too.
 
 [02:31:44] Art Bell:  
-Yeah, it may be. Something about
+Yeah, it may be. God, what a- what-
 
-[02:31:47] Mark McCandlish:  
-Dying with dignity, I think.
+[02:31:46] Mark McCandlish:  
+Something about dying with dignity, I think.
 
 [02:31:48] Art Bell:  
-Uh-huh. What a movie that was. First-time caller line. You're on the air with Mark McCandlish. Hello. Hello.
+Uh-huh. What a movie that was.
+
+[02:31:49] Mark McCandlish:  
+Mm-hmm.
+
+[02:31:50] Art Bell:  
+First-time caller line. You're on the air with Mark McCandlish. Hello.
+
+[02:31:55] Caller 11 (Katie):  
+Hello?
+
+[02:31:55] Art Bell:  
+Hello!
 
 [02:31:57] Caller 11 (Katie):  
-Yes.
+Yes, this is Katie.
 
 [02:31:57] Art Bell:  
 I can barely hear you, dear. You're going to have to yell at us.

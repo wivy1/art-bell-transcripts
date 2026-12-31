@@ -836,7 +836,7 @@ Now they were similar to the ones that were the Roswell type. The only thing tha
 Okay, but otherwise similar in appearance.
 
 [00:51:30] George Green:  
-That's right, similar that what you would call the grays or whatever at this point, or the zeta reticulans, or however you view that. Well, anyway, what occurred at that point on? I just the Air Force, you know, put me around a lot of different things. I was cross-trained into nuclear missiles. I was a GAM-77 guidance-that's the Hound Dog nuclear missile technician-and I got out of the Air Force and obviously went to school of mines. And I got in the game of Monopoly in a big way, Art. Anyway,
+That's right, similar that what you would call the grays or whatever at this point, or the zeta reticulans, or however you view that. Well, anyway, what occurred at that point on? I just the Air Force, you know, put me around a lot of different things. I was cross-trained into nuclear missiles. I was a GAM-72nd guidance - that's the Hound Dog nuclear missile - technician, and I got out of the Air Force and obviously went to school of mines. And I got in the game of Monopoly in a big way, Art. Anyway,
 
 [00:52:00] Art Bell:  
 Real estate.

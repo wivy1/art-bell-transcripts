@@ -55,7 +55,13 @@ Oh, Lebanon too. Lebanon too. That
 Well, Libya. You know, I mean, it's a sad thing to say. As a human being, I feel bad even saying it. But to me, I don't know what's going to happen because I feel that we're going to be destroyed.
 
 [00:13:53] Art Bell:  
-You in the making? You think it's a death match?
+You-
+
+[00:13:53] Caller 1 (Mike):  
+It's in the making.
+
+[00:13:54] Art Bell:  
+You think it's a death match?
 
 [00:13:58] Caller 1 (Mike):  
 Yes, I would agree with that. Yes, it is. It's us or them.
@@ -544,13 +550,25 @@ Hello.
 Yes, sir. You're on the air.
 
 [00:33:20] Caller 8:  
-Ah, hi. Ah, that email was hilarious. And I thought it.
+Ah, hi. Ah, that email was hilarious. And I thought I'd quickly-
 
 [00:33:27] Art Bell:  
-Perhaps to some, sir. Yeah, maybe not others.
+Perhaps to some, sir.
+
+[00:33:29] Caller 8:  
+Yeah.
+
+[00:33:30] Art Bell:  
+Maybe not others.
 
 [00:33:31] Caller 8:  
-I thought I'd mention, would you might be interested in? As a friend of mine's got a shadow cat that walks around her house, and she thought it was her own cat.
+I thought I'd mention what you might be interested in is a friend of mine's got a shadow cat that walks around her house.
+
+[00:33:36] Art Bell:  
+Uh-huh.
+
+[00:33:37] Caller 8:  
+And she thought it was her own cat.
 
 [00:33:39] Art Bell:  
 We're not doing that tonight.
@@ -727,7 +745,7 @@ There's the place. Go for it, guys.
 Yeah, we tell them that, and then we tell Israel, look, we're not abandoning you.
 
 [00:40:02] Art Bell:  
-Aren't you worried about the possibility of? Was such a radical thing for us to do? Aren't you worried about Armageddon?
+Aren't you worried about the possibility of- with such a radical thing for us to do, aren't you worried about Armageddon?
 
 [00:40:09] Caller 11 (Derek):  
 No, because no, because the battle of Ezekiel 38 is not Armageddon.
@@ -1204,10 +1222,22 @@ Well, we send our human beings over there, and being retired military myself, th
 Would you wear a satchel charge?
 
 [01:00:37] Caller 17:  
-If that was the only way to bring freedom, and it came down to that,
+If that was the only way to bring freedom, and it came down to that-
 
 [01:00:43] Art Bell:  
-Imagine you would blow up for freedom, if you had to.
+You- so-
+
+[01:00:43] Caller 17:  
+I imagine-
+
+[01:00:44] Art Bell:  
+You would blow up for freedom?
+
+[01:00:47] Caller 17:  
+Well-
+
+[01:00:47] Art Bell:  
+If you had to.
 
 [01:00:48] Caller 17:  
 If I got an airplane, or if I was standing on the lines with a gun in my hand, it comes down to me or them.
@@ -2110,13 +2140,19 @@ These people that we think was Bin Laden and his wife and a kid.
 You think you were on a plane with Bin Laden and his family?
 
 [01:39:54] Caller 28:  
-I sound as crazy as everyone else that calls me. No, but.
+I sound as crazy as everyone else that calls now, but-
 
 [01:39:56] Art Bell:  
 And you were in Fiji.
 
 [01:39:58] Caller 28:  
-We were. It was the plane from Sydney to Fiji, and they were sitting right across from us. And, I mean, you could tell they were very wealthy people. She had all these jewels in her hair clip, and she had.
+We were. It was the plane from Sydney to Fiji.
+
+[01:40:01] Art Bell:  
+Sydney.
+
+[01:40:01] Caller 28:  
+And they were sitting right across from us. And, I mean, you could tell they were very wealthy people. She had all these jewels in her hair clip, and she had.
 
 [01:40:08] Art Bell:  
 Well, now now surely you have seen pictures of Bin Laden. I mean.
@@ -2587,10 +2623,10 @@ Tang.
 Some good clear water, and let them drink it. Show them how good it is, and tell them the next time any anthrax or any give them 48 hours. Anything we can get a bad toenail over here or something, we're going to fly over some not crop dusters, but you know those planes that fight the forest fires in the West Coast loaded with Tang and some of the some of them are going to be loaded laced with freeze dried pig blood, and you know let they're very afraid of.
 
 [01:58:10] Art Bell:  
-Well, how would Tang terrorize? Well, terror,
+Well, how would Tang terrorize?
 
 [01:58:12] Caller 34 (Richard):  
-But we put a pig blood in it. They, this lady had called in to.
+Well, terror- but we put a pig blood in it. They, this lady had called in to.
 
 [01:58:16] Art Bell:  
 You mean Tang and pig blood?
@@ -2926,7 +2962,13 @@ Finally got you.
 Yes, you do.
 
 [02:08:31] Caller 39:  
-I got the butte. All right. Now this is going to appeal to your reptilian and also your, oh, experience in radio.
+I got the beaut.
+
+[02:08:32] Art Bell:  
+All right.
+
+[02:08:33] Caller 39:  
+Now this is going to appeal to your reptilian and also your, oh, experience in radio.
 
 [02:08:39] Art Bell:  
 All right.
@@ -3181,28 +3223,28 @@ Not only that, but every time that Osama and his lieutenants looked up, they wou
 It's a natural, instinctive thing that happens, that occurs, so they wouldn't know that we're doing this.
 
 [02:24:36] Art Bell:  
-Mm-hmm. So you know, and
+Mm-hmm.
 
-[02:24:37] Caller 42 (Terry):  
-I had
+[02:24:36] Caller 42 (Terry):  
+So, you know, and I had-
 
-[02:24:38] Art Bell:  
-I like,
+[02:24:37] Art Bell:  
+Oh, I like it. I like it.
 
 [02:24:39] Caller 42 (Terry):  
-And I had yeah, I had seen on the news that you know they were using flashlights to point out to where you know the they were going to hit the targets. Well, this is kind of in the same general thinking.
+And I had- yeah, I had seen on the news that you know they were using flashlights to point out to where you know the they were going to hit the targets. Well, this is kind of in the same general thinking.
 
 [02:24:50] Art Bell:  
 Well, they use laser designators, yes. They paint a target. God, that's really good. Bats, bats, absolutely wonderful. Thank you very much.
 
 [02:24:58] Caller 42 (Terry):  
-Okay, thank you.
+Okay, thank you for-
 
 [02:24:59] Art Bell:  
 Yeah, see you later.
 
 [02:25:00] Caller 42 (Terry):  
-Right next here.
+Letting us share.
 
 [02:25:01] Art Bell:  
 Right, that's a good one. She really is right about that. Bats would seek out caves, and if you put locator beacons, and we've got plenty of satellites that could tell you where that bat is going, the signal might disappear at that point, but it would be obvious, or at least highly probable, that they went into a cave. God, that's a good idea. First-time caller line, you're on the air. Hi.
@@ -3520,10 +3562,16 @@ And we declare Afghanistan an open country. Then we round up all the illegal imm
 No, no, no, no, no, no.
 
 [02:37:20] Caller 47:  
-Oh, I can't.
+Oh, I can't?
 
 [02:37:21] Art Bell:  
-No. Don't do that. No, no, don't do that. I think I get all of our illegal immigrants there.
+No.
+
+[02:37:22] Caller 47:  
+Don't do that?
+
+[02:37:22] Art Bell:  
+No, no, don't do that. I think I get all of our illegal immigrants there.
 
 [02:37:31] Caller 47:  
 Put them in there. Declare Afghanistan a open country, and this way we destroy their culture, and they don't destroy ours.

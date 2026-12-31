@@ -788,10 +788,10 @@ At that time, it was an RCA CCD camera, VHS, and it shot.
 I had one of those. Okay, I had one of those. Yeah, I know what you were using. All right.
 
 [00:54:48] Jose Escamilla:  
-Yeah, and it shot at a high shutter setting, which is unique in filming these things. At that time, it shot at 1/2,000 shutter setting, which allowed us to, you know, see whether we were filming insects, birds, or rods. And man, it just freaked me out. And it became a phenomenon that, you know, really struck me as being different. I mean, as an editor, I've seen all sorts of insects on film and video, but yeah.
+Yeah, and it shot at a high shutter setting, which is unique in filming these things. At that time, it shot at 1/2,000 shutter setting, which allowed us to, you know, see whether we were filming insects, birds, or rods. And man, it just freaked me out. And it became a phenomenon that, you know, really struck me as being different. I mean, as an editor, I've seen all sorts of insects on film and video, but when I saw this thing, it piqued my curiosity.
 
 [00:55:13] Art Bell:  
-So you saw this in the yeah. You saw it in the viewfinder. Now, if you'd seen it in the finished video and had not noticed it in the viewfinder, you probably would have dismissed it, huh?
+Okay, so you saw this in the- yeah. You saw it in the viewfinder. Now, if you'd seen it in the finished video and had not noticed it in the viewfinder, you probably would have dismissed it, huh?
 
 [00:55:23] Jose Escamilla:  
 Yes. As a matter of fact, at first I said, "Well, yes, just insects." You know, until I slowed the action down and I saw an insect pass by, then I saw a bird pass by, and then I saw one of these things pass by, and I go, wait a minute, that's not an insect; it's something else. And from there on, I started investigating, and I did camera tests to make sure I wasn't, you know, fooling myself before I released anything to the public. And sure enough, it's gotten us to where we are today. We've come up with some incredible footage that exists all over the world. These things are all over.
@@ -2210,10 +2210,10 @@ Yeah, definitely. It's definitely something other than an insect, and these are 
 They are amazing. Just absolutely. I mean, this is stunning evidence that I just I can't imagine how a scientist could dismiss this in any way.
 
 [02:13:12] Jose Escamilla:  
-Well, you know, Art, I went to the Museum of Natural History here in L.A. and showed the footage and you know the evidence that we have to some of the oceanographers and entomologists and biologists there, and they are totally into it. It's just that they said, Jose, our science is we need specimens or a fossil or something that we can really grit our teeth in. It's not. They're not trying to say we're not interested. They're very interested. But you know what the main objective is on their side. You know, is bring us the carcass, man. Then we'll tell you exactly what it is. All right.
+Well, you know, Art, I went to the Museum of Natural History here in L.A. and showed the footage and you know the evidence that we have to some of the oceanographers and entomologists and biologists there, and they are totally into it. It's just that they said, Jose, our science is we need specimens or a fossil or something that we can really grit our teeth in. It's not. They're not trying to say we're not interested. They're very interested. But you know what the main objective is on their side. You know, is bring us the carcass, man. Then we'll tell you exactly what it is.
 
-[02:13:44] Art Bell:  
-Well, how about catching a rod? Now you gave us two examples. One of a twitching rod, which had been sprayed.
+[02:13:43] Art Bell:  
+A rod carcass. All right, well, how about catching a rod? Now you gave us two examples. One of a twitching rod, which had been sprayed.
 
 [02:13:52] Jose Escamilla:  
 Right.
@@ -2249,10 +2249,16 @@ Yeah, it would have to be atypical. It seems to be unusual circumstance. Like yo
 Okay, well, I think it's sharks. They say always have to stay in motion or they die.
 
 [02:15:23] James A. Peters:  
-Yeah, I think it has to do with their nature, their method of propulsion. I think for a rod to hover would be a fairly difficult maneuver for it, and it would be an unusual circumstance for it. Another thing I think is that from some of the eyewitness reports that we've had is that the rods have more than one method of propulsion. I think they have the capability of gulping air into their body and kind of expelling it, you know, under pressure, as kind of a jet motion, like a jet, yeah, like a jet, or an octopus would in the water,
+Yeah, I think it has to do with their nature, their method of propulsion. I think for a rod to hover would be a fairly difficult maneuver for it, and it would be an unusual circumstance for it. Another thing I think is that from some of the eyewitness reports that we've had is that the rods have more than one method of propulsion. I think they have the capability of gulping air into their body and kind of expelling it, you know, under pressure, as kind of a jet motion,
+
+[02:15:49] Art Bell:  
+Like a jet. Yeah, like a jet.
+
+[02:15:50] James A. Peters:  
+Similar to the way a squid or an octopus would in the water.
 
 [02:15:52] Art Bell:  
-Right?
+Right.
 
 [02:15:53] James A. Peters:  
 It's kind of a quick shot, either for acceleration or maybe if they were sitting at rest. For example, if they were, we've got a guy in Trinidad, the island of Trinidad, who said that he has a rod that kind of looked like it wrapped itself around a branch of a tree, a twig of a tree, and resting, not exhibiting any legs or anything like that. And another guy who saw a rod, what appeared to be an ill rod, was the way he describes it. It sounds like something that wasn't healthy.
@@ -2428,14 +2434,20 @@ All right. Well, I'm going to hope that some of the people that we're going to b
 [02:21:43] Caller 6:  
 Hi, Rod Guys. How are you?
 
-[02:21:45] Jose Escamilla:  
+[02:21:45] James A. Peters:  
 Great.
 
+[02:21:46] Jose Escamilla:  
+Hi.
+
 [02:21:46] Caller 6:  
-Hi. Hey, I heard you mention these rods, and you said you had these ancient paintings and these caves in Argentina, I believe it was. The rock paintings, rock carvings,
+Hey, I heard you mention these rods, and you said you had these ancient paintings and these caves in Argentina, I believe it was.
+
+[02:21:54] Jose Escamilla:  
+The rock paintings.
 
 [02:21:55] James A. Peters:  
-They were petroglyphs.
+Rock carvings. They were petroglyphs.
 
 [02:21:56] Caller 6:  
 Right. The rock carvings. I was wondering if you'd come across any written reports throughout history that had confirmed the existence of these rods, because when you said that these had been around for a while, it had sparked a memory of mine. And while reading a book called The Encyclopedia of Hell, I came across an interesting entry. Now, don't mistake the title. This is a book that compiled entries about evil in its various forms throughout history.
@@ -2534,10 +2546,16 @@ Have we ever seen a baby rod?
 Well, they come in various sizes, so maybe we have. You know, there's a lot of things out there that when they're born, whether they hatch or given birth, they're just miniature copies of the adult. So when we see small rods, and we may very well be looking at baby rods.
 
 [02:26:19] Art Bell:  
-Do you ever see what appear to be baby rods flying in formation with, dare I say it, adult rods? Yeah, is there, like, some kind of parenting going on or something?
+Do you ever see what appear to be baby rods flying in formation with, dare I say it, adult rods?
+
+[02:26:28] James A. Peters:  
+Yeah, is there, like, some kind of parenting going on or something?
+
+[02:26:30] Art Bell:  
+Yeah.
 
 [02:26:31] James A. Peters:  
-Yeah, I haven't seen that I can think of off the top of my head. We have seen rods of similar size interacting with each other. I heard Jose mention earlier, like watching dolphins playfully swim, you know, and interacting with each other.
+I haven't seen that I can think of off the top of my head. We have seen rods of similar size interacting with each other. I heard Jose mention earlier, like watching dolphins playfully swim, you know, and interacting with each other.
 
 [02:26:44] Art Bell:  
 Yes.
@@ -2701,14 +2719,23 @@ But I'm just showing you. Just let people know. I mean, we've really looked at i
 [02:38:06] Art Bell:  
 But all of this takes it takes money.
 
-[02:38:08] James A. Peters:  
-Yeah, yeah, and-
+[02:38:08] Jose Escamilla:  
+Yeah.
+
+[02:38:09] James A. Peters:  
+Yeah, and-
 
 [02:38:09] Jose Escamilla:  
-And time.
+And time. Lots of time.
 
 [02:38:10] Art Bell:  
-And time. Yeah, I understand. And horsepower. And time is money too. If you travel,
+And time. Yeah, I understand.
+
+[02:38:11] James A. Peters:  
+And horsepower, you know.
+
+[02:38:12] Art Bell:  
+And time is money too. If you travel,
 
 [02:38:14] James A. Peters:  
 And we've all got our day jobs.
@@ -4187,10 +4214,10 @@ Okay,
 I'd like to see the stuff, man.
 
 [03:27:30] Art Bell:  
-Well, yeah,
+Well-
 
-[03:27:31] Caller 19 (Hollywood Bob):  
-Yeah, we should meet up, and I'll show you. I'm here in the Valley too, as well. So-
+[03:27:30] Caller 19 (Hollywood Bob):  
+Yeah, yeah, we should meet up, and I'll show you. I'm here in the Valley too, as well. So-
 
 [03:27:34] Art Bell:  
 All right, well then there you are. So skyfish at `pacbell.net` will get you guys together.

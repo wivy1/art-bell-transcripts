@@ -2312,16 +2312,16 @@ Yeah.
 He said that's hard.
 
 [01:48:01] Caller 12 (Rich):  
-Exactly, and I was a little worried. And they said, "Well, don't worry. Just they told me to look at these three stars, and to stare at them, and to focus all my energy on them. And of course, I don't remember what stars they are. But I did that, and after a few minutes, nothing
+Exactly, and I was a little worried. And they said, "Well, don't worry. Just they told me to look at these three stars, and to stare at them, and to focus all my energy on them. And of course, I don't remember what stars they are. But I did that, and after a few minutes-
 
 [01:48:17] Art Bell:  
-About clicking your heels three times.
+Nothing about clicking your heels three times?
 
 [01:48:20] Caller 12 (Rich):  
-Yeah, yeah, for the three stars.
+Yeah, yeah, for the three stars. But, uh-
 
-[01:48:22] Art Bell:  
-But anyway, you got home.
+[01:48:23] Art Bell:  
+Anyway, you got home.
 
 [01:48:25] Caller 12 (Rich):  
 Yeah. Well, what happened was when I focused on these three stars, this kind of gateway open, and it was like kind of like a wormhole,

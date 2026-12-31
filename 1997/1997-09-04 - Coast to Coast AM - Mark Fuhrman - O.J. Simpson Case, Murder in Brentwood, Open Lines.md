@@ -275,10 +275,10 @@ Yes, it really is because I spent a year dispatching Monterey Seaside as you kno
 Yeah, I think you have to. I think you have to be somewhat of a, not a chameleon, but you have to adapt. It's almost like it's a metamorphosis. Adapt with you know, growing older in society, getting sicker because you've seen more of it. You realize, one, you keep going out there and trying your hardest and doing good jobs and catching bad guys, and there's five more bad guys for every one that you bring in every year. It just keeps going up and up, and you know you see the real bad part of mankind, and you want to see the good part, so you're in really two extremes. Cops are great guys for parties. They're great guys for vacations. They're great guys to be around. But I think we're trying to see a whole lot of the good in just that two weeks to a month a year we have on vacation time to make up for all the things we see during the rest of the year.
 
 [00:28:54] Art Bell:  
-Well, that
+Well-
 
 [00:28:54] Mark Fuhrman:  
-Takes its toll.
+That takes its toll.
 
 [00:28:55] Art Bell:  
 There's been a change when you first went in '75 and even earlier than that. You know, if a guy was gonna down on his luck or something, he was gonna go knock over a Seven Eleven or a little store. I tell this story a lot because it's true. He'd walk in, stick a gun in the guy's face, say, "Give me your cash." The guy'd give him the cash, shaking, and he'd back out of the store, get in a getaway car, and take off. Today, it doesn't happen quite that way. He goes in with a gun, points it at the guy, demands the cash, gets the cash, and as an afterthought, puts a bullet in the guy's head. Life has cheapened.
@@ -1121,13 +1121,13 @@ This is purely about your opinion as a police officer. I've had a friend who has
 I can hear him.
 
 [02:04:12] Caller 4 (Matt):  
-He's 30 years old, and probably hasn't smoked any pot since he was in college. And he's been pulled over twice in South Dakota by a K-9 highway patrol unit. And the last time he went through there on his way to a concert, the same police officer for the third time, pulled around on the median, followed him for about five miles, drove past him, smiled and waved. My question is: Do you think that the war on drugs has taken such a terrible turn against the casual user, especially about marijuana? I mean, obviously in L.A. you have seen much greater problems in marijuana users, and you know not to put you on the spot personally, but as far as a general societal issue, do you really think that that marijuana use is that great of a danger to society? And I've heard all the stepping stone issues, I'd like to really hear
+He's 30 years old, and probably hasn't smoked any pot since he was in college. And he's been pulled over twice in South Dakota by a K-9 highway patrol unit. And the last time he went through there on his way to a concert, the same police officer for the third time, pulled around on the median, followed him for about five miles, drove past him, smiled and waved. My question is: Do you think that the war on drugs has taken such a terrible turn against the casual user, especially about marijuana? I mean, obviously in L.A. you have seen much greater problems in marijuana users, and you know not to put you on the spot personally, but as far as a general societal issue, do you really think that that marijuana use is that great of a danger to society? And I've heard all the stepping stone issues, so I'd like to really hear-
 
 [02:05:17] Mark Fuhrman:  
-In other words, eliminate the stepping stone. Okay, well,
+In other words, eliminate the stepping stone. Okay, we'll eliminate step-
 
 [02:05:19] Caller 4 (Matt):  
-No, I'm not eliminate the stepping stone. I mean, I'm I started off with alcohol. You know, I was a senior in high school, had a few drinks, and it led me. You know, I wouldn't say it led me, but I ended up smoking marijuana, and I've used LSD, cocaine, a couple times. I've used a lot of things, but I'm 23 now, and if I am going to use drugs, I will smoke marijuana occasionally, and I think I've learned from my experiences to know that the other things are not what they are to be. It might be useful to experience those things, and I'm sure many people around arts generation things like that are probably of the same idea, but do you think that the war against marijuana, in particular, mandatory minimums, especially imposing five-year sentences for someone who is growing 10 plants for what they think is medical use or for personal use, do you think the penalties are excessive? And I you know I the comments you've made so far tonight have been very intelligent and have been quite a striking you know difference from what the media portrayed you as.
+Well, no, I'm not eliminate the stepping stone. I mean, I'm I started off with alcohol. You know, I was a senior in high school, had a few drinks, and it led me. You know, I wouldn't say it led me, but I ended up smoking marijuana, and I've used LSD, cocaine, a couple times. I've used a lot of things, but I'm 23 now, and if I am going to use drugs, I will smoke marijuana occasionally, and I think I've learned from my experiences to know that the other things are not what they are to be. It might be useful to experience those things, and I'm sure many people around arts generation things like that are probably of the same idea, but do you think that the war against marijuana, in particular, mandatory minimums, especially imposing five-year sentences for someone who is growing 10 plants for what they think is medical use or for personal use, do you think the penalties are excessive? And I you know I the comments you've made so far tonight have been very intelligent and have been quite a striking you know difference from what the media portrayed you as.
 
 [02:06:37] Art Bell:  
 Well, that's because this is a different kind of media. Radio is a better place to be.
@@ -1421,10 +1421,16 @@ You know what's interesting is a lot of a lot has been written about me and nobo
 I'm sorry, it's hard to hear you here.
 
 [02:30:50] Mark Fuhrman:  
-Well, the point is, is you have no information, absolutely none. You just have people that want
+Well, the point is, is you have no information, absolutely none. You just-
+
+[02:30:56] Caller 6 (Michael):  
+Okay.
+
+[02:30:56] Mark Fuhrman:  
+Have people that want-
 
 [02:30:57] Caller 6 (Michael):  
-My information. Comes from this interview with these authors. I'm I merely ask you this question.
+My information comes from these- this interview with these authors. I'm I merely ask you this question.
 
 [02:31:03] Art Bell:  
 But they're quoting something that he said in a screenplay.
@@ -2078,10 +2084,16 @@ I'm not prepared to say anything about it yet. You and I have just said enough. 
 The reason I bring this up is before I thought they couldn't touch somebody that was too high profile, but if they can give people cancer,
 
 [03:29:15] Art Bell:  
-Well, I look. All right. I
+Well, I- look. All right. I- all right.
 
 [03:29:17] Caller 12 (Dave):  
-All right. I know. I the right frequencies.
+With a pickup truck-
+
+[03:29:18] Art Bell:  
+Yeah, I know. I- look-
+
+[03:29:19] Caller 12 (Dave):  
+The right frequencies.
 
 [03:29:20] Art Bell:  
 Yeah. All right. Thank you. I look. I'm not prepared to go out where you just went. What I told you is, I am aware of the numbers. I'm aware of the people involved, and I've been looking at this behind the scenes, and will continue to. I need to talk to Dr. Greer. Anyway, I don't really want to talk about this on the air a whole lot more right now. Thank you. Just let me do what I can with this, and when the story and the time is right, if it is, we'll talk about it. From the high desert, this is Coast to Coast AM.

@@ -647,10 +647,10 @@ I think it's Atta
 Atta. You know, the point is that is they're going to local pharmacies to see if Atta did in fact get Cipro. Now the other thing is obviously if he was one of the agents carrying this, he may have been vaccinated. The Russians have a very effective vaccination for anthrax. They've even offered it to us in the last week. Isn't that interesting? We have none, by the way. The only company in America, called BioPort, Michigan, hasn't produced a functional dosage of-
 
 [01:00:37] Art Bell:  
-Well, I thought they were inoculating the military
+Well, I thought they were inoculating the military, that-
 
 [01:00:40] Stephen Quayle:  
-That they were several years ago, but guess what? They had a little bit of hanky-panky. They were given in excess of $100 million and still can't produce one vial of anthrax vaccine, and so now we've got a real problem because they're the-
+They were several years ago, but guess what? They had a little bit of hanky-panky. They were given in excess of $100 million and still can't produce one vial of anthrax vaccine, and so now we've got a real problem because they're the-
 
 [01:00:54] Art Bell:  
 Well, then, what shots were they giving to our military?

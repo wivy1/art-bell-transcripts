@@ -779,13 +779,13 @@ Exactly. Well,
 In a matter of six literal days, we have interrelated systems being created.
 
 [01:07:39] Art Bell:  
-Oh, okay. The as in the Bible,
+Oh, okay. The- as in the Bible, six-
 
 [01:07:41] Carl Edward Baugh:  
-Six. Yeah, as in the Bible, six
+Yeah, as in the Bible.
 
-[01:07:43] Art Bell:  
-Earth days,
+[01:07:42] Art Bell:  
+Six Earth days.
 
 [01:07:44] Carl Edward Baugh:  
 Six literal days. They had to be Earth days because of the interrelationship of all these living systems. For instance, according to evolutionary theory, we have plants appearing about 240 million years ago.

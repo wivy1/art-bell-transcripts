@@ -1388,10 +1388,22 @@ Let me tell you what our society did promise. It did promise that you're not goi
 [01:47:45] Caller 9 (DJ):  
 Then what about the people that do not get those jobs because of the color of their skin that happens to be opposite of that which is favored by affirmative action?
 
-What about those people, right, Charlie? Why don't you want a champion of rights too?
+What about those people's rights, Charlie?
+
+[01:47:56] Caller 8 (Charles):  
+Okay, why don't- Why don't you name one-
+
+[01:47:57] Caller 9 (DJ):  
+You want to champion rights, champion their rights too.
+
+[01:47:58] Caller 8 (Charles):  
+Why don't you- Why don't you-
+
+[01:47:59] Caller 9 (DJ):  
+All men are created equal.
 
 [01:48:00] Caller 8 (Charles):  
-All men are created equal. Why don't you name one segment in American society where the minorities outnumber the white people in that segment? And I'd be glad to address it.
+Why don't you name one segment in American society where the minorities outnumber the white people in that segment? And I'd be glad to address it.
 
 [01:48:12] Caller 9 (DJ):  
 If you look, if you look at someone happens to be less than 50%, does not qualify them for a minority status.
@@ -1848,7 +1860,13 @@ You're absolutely correct. And do you know what? I personally was entertained by
 So you admit that I'm right.
 
 [02:16:36] Art Bell:  
-But oh my God, it was fun. Yeah, oh yeah, absolutely correct, yes.
+But oh my God, it was fun.
+
+[02:16:38] Caller 14:  
+Incred-
+
+[02:16:38] Art Bell:  
+Yeah, oh yeah, absolutely correct, yes.
 
 [02:16:40] Caller 14:  
 Incredible. Hey, one more thing, Art, before I leave you.
@@ -3108,10 +3126,22 @@ Right.
 Yeah.
 
 [03:05:21] Caller 35:  
-Say, listen. I haven't heard you make mention of any title suggestions for your book. I mean,
+Say, listen. I haven't heard you make mention of any title suggestions for your book. I mean, are you-
 
 [03:05:28] Art Bell:  
-Well, you know why? Because I don't want to get that started. Oh, I. I'll run one by you. All right. Okay. That I thought of. What do you think of The Art of Talk?
+Well, you know why? Because I don't want to get that started.
+
+[03:05:30] Caller 35:  
+Oh, I see.
+
+[03:05:31] Art Bell:  
+I'll run one by you. All right?
+
+[03:05:34] Caller 35:  
+Okay.
+
+[03:05:35] Art Bell:  
+That I thought of. What do you think of The Art of Talk?
 
 [03:05:42] Caller 35:  
 That's great.
@@ -3224,7 +3254,13 @@ Hi. Yes, Art. I was wanting to know if I could come in on one thing about the O.
 Sure. Where are you?
 
 [03:10:00] Caller 37:  
-Owensboro, Kentucky. Okay. The thing about it is that I had a problem with is when they had the videographer on there or the photographer on there,
+Owensboro, Kentucky.
+
+[03:10:02] Art Bell:  
+Okay.
+
+[03:10:03] Caller 37:  
+The thing about it is that I had a problem with is when they had the videographer on there or the photographer on there,
 
 [03:10:09] Art Bell:  
 Yes,
@@ -3327,21 +3363,27 @@ I remember there was one guy that got shot in a movie theater down there while I
 Sir, there are always always problems in the Philippines.
 
 [03:13:37] Caller 38 (John):  
-Just wondering about old Art. This first time I tried to call you, I may have got through.
+Just wondering about all that, Art. This first time I tried to call you, and I'm amazed I got through.
 
 [03:13:42] Art Bell:  
-Well, I appreciate the call, sir.
+Well, I appreciate the call, sir. Thank you.
 
 [03:13:44] Caller 38 (John):  
-Thank you. Okay,
+Okay, we'll-
 
 [03:13:45] Art Bell:  
 R-390. Yeah, of course I remember the R-390. Great receiver.
 
-West of the Rockies, you're on the air. Hi,
+West of the Rockies, you're on the air. Hi.
 
 [03:13:52] Caller 39 (Doctor Democrat):  
-Doctor Democrat. Howdy. Good morning, Art.
+Doctor Democrat.
+
+[03:13:53] Art Bell:  
+Howdy.
+
+[03:13:54] Caller 39 (Doctor Democrat):  
+Good morning, Art.
 
 [03:13:54] Art Bell:  
 Good morning. I did get your second photograph, Doc. It is going to be in the book.
@@ -3353,7 +3395,25 @@ Oh, thank you. I imagine everybody will be impressed.
 Oh, me too.
 
 [03:14:04] Caller 39 (Doctor Democrat):  
-But anyhow, on this affirmative action, let's get something straight right away. The Supreme Court did not abolish affirmative affirmative action. Okay. Okay. What they did is said that quotas is wrong, and set-asides are wrong.
+But anyhow, on this affirmative action-
+
+[03:14:07] Art Bell:  
+Yes.
+
+[03:14:08] Caller 39 (Doctor Democrat):  
+Let's get something straight right away. The Supreme Court did not abolish affirmative action. Okay?
+
+[03:14:16] Art Bell:  
+Okay.
+
+[03:14:16] Caller 39 (Doctor Democrat):  
+What they did is said that quotas is wrong-
+
+[03:14:20] Art Bell:  
+Hmm.
+
+[03:14:21] Caller 39 (Doctor Democrat):  
+And set-asides are wrong.
 
 [03:14:22] Art Bell:  
 Mm-hmm.

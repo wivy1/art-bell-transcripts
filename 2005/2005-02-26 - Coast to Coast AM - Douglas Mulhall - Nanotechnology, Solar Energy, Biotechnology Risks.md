@@ -517,7 +517,13 @@ Yes.
 They're talking about okay, weather balloons and
 
 [00:38:17] Art Bell:  
-Project Mogul actually, not weather balloons, but balloon trains that were designed to detect Russian atomic tests.
+Project Mogul, actually. Not-
+
+[00:38:19] Caller 10 (Robert):  
+Yeah.
+
+[00:38:19] Art Bell:  
+Not weather balloons, but balloon trains that were designed to detect Russian atomic tests.
 
 [00:38:26] Caller 10 (Robert):  
 Right, but just before they showed that, they were talking about well, we found this debris on the ground. It looked like tin foil, and we'd hit it with sledgehammers, and it would bounce off.
@@ -840,13 +846,19 @@ For the last 30 years, they have been promising this. The solar energy has said 
 All right, explain to me what we're talking about here. What is it? In what way is nanotechnology applied in the solar field that makes it suddenly feasible?
 
 [01:13:12] Douglas Mulhall:  
-Well, first some background, just so that people can remember this. They may have heard it before. You got 500 times the amount of the total energy consumed in the United States today hits the continental United States every day
+Well, first some background, just so that people can remember this. They may have heard it before. You got 500 times the amount of the total energy consumed in the United States today hits the continental United States every day. So-
 
 [01:13:28] Art Bell:  
 In the form of sun.
 
 [01:13:29] Douglas Mulhall:  
-Yeah. So there's lots of the stuff around, but the problem has always been A, how do you actually get it without blanketing you know the whole of the United States with these inefficient solar cells that we've had until now?
+Yeah.
+
+[01:13:30] Art Bell:  
+Yes.
+
+[01:13:30] Douglas Mulhall:  
+So there's lots of the stuff around, but the problem has always been A, how do you actually get it without blanketing you know the whole of the United States with these inefficient solar cells that we've had until now?
 
 [01:13:41] Art Bell:  
 Right.
@@ -1121,10 +1133,10 @@ These oil companies. Oh, they have a lot of power, Douglas. Lot of power.
 And here's the interesting thing, you know, for years and years there have been accusations leveled against the oil companies and the military, the military-industrial complex, for suppressing solar energy technology. But there've really been some serious technological problems. That
 
 [01:33:14] Art Bell:  
-Would you say it would be fairer to say that the economics of it and the current state of the technology is what has suppressed it, not the oil companies? Because if it really was that good, my God, it would be used. That's all the.
+Would you say it would be fairer to say that the economics of it and the current state of the technology is what has suppressed it, not the oil companies? Because if it really was that good, my God, it would be used. That's all there is to it.
 
 [01:33:26] Douglas Mulhall:  
-You know, they let's put it this way: they haven't rushed to invest in it.
+Well, you know, they- let's put it this way: they haven't rushed to invest in it.
 
 [01:33:30] Art Bell:  
 Yes.

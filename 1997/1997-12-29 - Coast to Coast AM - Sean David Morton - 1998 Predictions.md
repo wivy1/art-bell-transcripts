@@ -1043,7 +1043,7 @@ I don't know.
 You said there were four spots that appeared to be.
 
 [01:22:36] Sean David Morton:  
-These four spots that I'm picking up. One is in right near the corner of Mali and Burkina in Africa, which seems to be. And the only thing I can figure out because I'm getting like a computerized signature is insensitive when I project to these places. And the other one is near Ecuador. It's like Ecuador, Colombia, but there's something else going on also in the heart of Brazil.
+These four spots that I'm picking up. One is in right near the corner of Mali and Burkina in Africa, which seems to be. And the only thing I can figure out because I'm getting like a computerized signature as a sensitive when I project to these places. And the other one is near Ecuador. It's like Ecuador, Colombia, but there's something else going on also in the heart of Brazil.
 
 [01:23:02] Art Bell:  
 Okay, well, all I can imagine is, Sean, that the United States is part of it. That there are weather wars going on that we don't know about, but we are part of right now covertly.
