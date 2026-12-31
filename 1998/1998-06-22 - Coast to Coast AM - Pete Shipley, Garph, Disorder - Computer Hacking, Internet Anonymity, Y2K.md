@@ -1961,7 +1961,7 @@ Yeah, the BIOS. Okay, if you reboot your machine, it might not be able to come b
 PCs, for the most part, are not really sensitive to this sort of thing.
 
 [02:07:04] Art Bell:  
-Well, listen to this. For example, someone just writes, "I've got somebody who faxed here, and I'd like to get you guys to react to this." He says, "The Macintosh computer is much safer on the net than any MS-DOS based computer, including Windows and NT." True.
+Well, listen to this. For example, someone just writes, "I've got somebody who faxed here, and I'd like to get you guys to react to this." He says, "The Macintosh computer is much safer on the net than any MS-DOS based computer, including Windows and NT." True?
 
 [02:07:17] Disorder:  
 Security through obscurity is not security.
