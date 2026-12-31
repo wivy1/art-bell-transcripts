@@ -839,7 +839,7 @@ Ah.
 And all you have to do is walk through the wormhole, and you come out the other end, and you're five years earlier. And so the idea is, if you had stable wormholes, you could, in principle, have a time machine. But as you can see, the problem is we know you cannot have stable wormholes with normal matter and energy. We know it; it's been proved mathematically. There's no doubt. So if you want to do it, you have to come up with some weird, very weird kind of energy, which is not like anything we create on Earth. We don't know.
 
 [01:13:50] Art Bell:  
-Yes, I want to ask you a question. Is the creation? I've heard rumors, Professor, that there are people like yourself working on the actual creation of a black hole, or a -
+Yes, I want to ask you a question. Is the creation- I've heard rumors, Professor, that there are people like yourself working on the actual creation of a black hole, or a -
 
 [01:14:06] Lawrence M. Krauss:  
 Baby universe, or wormhole.

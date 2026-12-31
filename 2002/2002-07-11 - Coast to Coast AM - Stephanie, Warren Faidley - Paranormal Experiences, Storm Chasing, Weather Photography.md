@@ -422,7 +422,7 @@ And this bottomless hole stuff. I mean, how could you? I mean, this was in the c
 Yeah.
 
 [00:18:52] Art Bell:  
-I mean, they opened like a manhole or something.
+I mean, they opened like a manhole or something?
 
 [00:18:53] Caller 1:  
 I don't know. It was like a hole in the street, and then they peeled the road back, and then that's when they realized, like...
