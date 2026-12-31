@@ -218,7 +218,19 @@ And people live on the base of this mountain, and there's a big giant boulder in
 I'm sorry again, please. They called it what?
 
 [00:33:58] Jeremy Meador:  
-Thumper the Rubber Man. Thumper the Rubber Man. I don't know where that name came from, but it was a robotic like creature, robotic being. She said that it was either, it was metallic looking, and she said you could see the reflection of the rocks and the trees and this being's, I guess we could, its torso, its whole body. She said that it had at least one of the arms was a pincher. I told her like Robbie the Robot, and she said, "yeah, kind of like Robbie the Robot." But whatever this thing was, she said it was either walking fast or it was running. But whatever this thing was, it chased all four of these kids off the mountain, and they ran into their house. Whatever this creature was actually pacing around their house, and she said that one. What's that?
+Thumper the Rubber Man. Now-
+
+[00:34:00] Art Bell:  
+Thumper the Rubber Man.
+
+[00:34:00] Jeremy Meador:  
+I don't know where that name came from, but it was a robotic like creature, robotic being. She said that it was either, it was metallic looking, and she said you could see the reflection of the rocks and the trees and this being's, I guess we could, its torso, its whole body. She said that it had at least one of the arms was a pincher. I told her like Robbie the Robot, and she said, "yeah, kind of like Robbie the Robot." But whatever this thing was, she said it was either walking fast or it was running. But whatever this thing was, it chased all four of these kids off the mountain, and they ran into their house. Whatever this creature was actually pacing around their house, and she said that one-
+
+[00:34:44] Art Bell:  
+Wow.
+
+[00:34:45] Jeremy Meador:  
+What's that?
 
 [00:34:46] Art Bell:  
 Now, is this thing large, small?
@@ -1324,14 +1336,32 @@ All right, listen. We're about out of time here. But what did the craft take off
 [01:57:19] Caller 1 (Teresa Freilicher):  
 Well, this is - this is the thing that was amazing. It just lifted straight up without making a sound, and then elevated as if to go up. But while it was with us, right in front of us, it wasn't. It wasn't. We weren't a foot from it. I mean, I could put my arm out and touch it. And it just lifted straight up, and then sort of took off, and as it took off, lights around it started circling, and different colors, and we could see people inside, and we waved goodbye.
 
-[01:58:02] Art Bell:  
-People, people, well, people, as in creatures.
+[01:58:01] Art Bell:  
+People. People.
+
+[01:58:03] Caller 1 (Teresa Freilicher):  
+Well, creatures.
+
+[01:58:04] Art Bell:  
+People as in creatures?
 
 [01:58:06] Caller 1 (Teresa Freilicher):  
-Yeah, not.
+Yeah.
+
+[01:58:06] Art Bell:  
+Not-
+
+[01:58:06] Caller 1 (Teresa Freilicher):  
+And I-
 
 [01:58:07] Art Bell:  
-Wait a minute, wait, wait, wait. Human or non-human, or non-human?
+Not- Wait a minute, wait, wait, wait.
+
+[01:58:09] Caller 1 (Teresa Freilicher):  
+Yeah.
+
+[01:58:09] Art Bell:  
+Human or non- Human or non-human?
 
 [01:58:11] Caller 1 (Teresa Freilicher):  
 They were too far away, but they appeared to be somewhat human. They had heads, necks, shoulders, arms, and the one thing that Mary said was they don't have five fingers. And see, I wasn't looking at the fingers, and we were waving to them, saying goodbye, goodbye, and they waved back to us. The thing that's interesting is, ever since that episode, I've been intuitive. I'm an intuitive.
@@ -1406,10 +1436,22 @@ I don't know what you mean. How do I not dispute what's going on? What do you me
 Oh, oh no, sorry. Like it's between pyramids and all this other stuff. It's this ancient alien thing. Doesn't that make complete sense?
 
 [02:01:53] Art Bell:  
-Only if you put it in context. What are you saying? He's gone. I think he knew what he wanted to say. He just couldn't figure out how to say it. Dark Matter. You're on the air.
+Only if you put it in context. What are you saying? He's gone. I think he knew what he wanted to say. He just couldn't figure out how to say it. Dark Matter. You're on the air. Hi. Hello?
 
-[02:02:07] Caller 4:  
-Hi. I don't know what you mean. How do I not dispute what's going on with Laswell's art, Laswell? One thing about all these different crafts, and there's a lot of different descriptions, but if these aliens can come across hundreds of thousands of light years, couldn't they have the technology to navigate to our atmosphere? Why are they always crashing?
+[02:02:09] Caller 4:  
+Hello.
+
+[02:02:10] Art Bell:  
+Yes.
+
+[02:02:10] Caller 4:  
+Roswells, Art. Roswell.
+
+[02:02:14] Art Bell:  
+Thank you.
+
+[02:02:14] Caller 4:  
+One thing about all these different crafts, and there's a lot of different descriptions, but if these aliens can come across hundreds of thousands of light years, couldn't they have the technology to navigate to our atmosphere? Why are they always crashing?
 
 [02:02:32] Art Bell:  
 It's a very good question, and I guess the answer might be the only ones we get to talk about and see are the ones that have a problem. You know, if they don't have a problem, then they're up and gone.
@@ -1961,10 +2003,10 @@ Hello, just fine, sir. Where are you?
 This is Bill. I'm in the high desert in California.
 
 [02:42:40] Art Bell:  
-Okay, I need to start asking people where they are.
+Okay, I need to start asking people where they are. Okay.
 
 [02:42:42] Caller 14 (Bill):  
-Okay, go ahead. That's where I'm from. Anyhow, I know all about Ely, Nevada. I was responsible for all the electronic systems that went from California to Utah, including that radar site that was on top that mountain, looking down into Ruth.
+Go ahead. That's where I'm from. Anyhow, I know all about Ely, Nevada. I was responsible for all the electronic systems that went from California to Utah, including that radar site that was on top that mountain, looking down into Ruth.
 
 [02:42:56] Art Bell:  
 You're telling me that you know all about Ely.
@@ -1988,13 +2030,13 @@ Yeah, I wasn't there then.
 Okay,
 
 [02:43:42] Caller 14 (Bill):  
-I was. I worked for the military, for the Air Force at Edwards Air Force Base, and so for 20 years I had to go up there at least six times a year and spend a week or two up there because I had 19 sites, microwave sites, including that radar site from Utah back to Edwards, and across Area 51. I had one that looked right down over Area 51. I used to go up there, and after the helicopters let me through, after I finished my work that I had to do. Wait a minute.
+I was. I worked for the military, for the Air Force at Edwards Air Force Base, and so for 20 years I had to go up there at least six times a year and spend a week or two up there because I had 19 sites, microwave sites, including that radar site from Utah back to Edwards, and across Area 51. I had one that looked right down over Area 51. I used to go up there, and after the helicopters let me through, after I finished my work that I had to do, I would sit down and-
 
 [02:44:16] Art Bell:  
-Why did the helicopters let you through?
+Wait a minute, wait- Why did the helicopters let you through?
 
 [02:44:19] Caller 14 (Bill):  
-Because I was authorized. I have a sight on top of the mountain that looks down over Area 51.
+Because I was authorized. I have a site on top of the mountain that looks down over Area 51.
 
 [02:44:24] Art Bell:  
 Well, okay, then you can probably tell me quite a bit about Area 51, right?
@@ -2384,7 +2426,7 @@ All right, well, listen, thank you. Right, thank you very much, and I'll briefly
 Dark Matter, you're on the air.
 
 [03:05:38] Caller 20:  
-Bravo, Zart. How are you tonight?
+Roswells, Art. How are you tonight?
 
 [03:05:41] Art Bell:  
 Okay, kind of enjoying open lines.
@@ -2396,7 +2438,13 @@ Oh, it's very, very good. I have a quick question about that audio clip you play
 Well, pretty old, in the sense that you know Jesse Marcel was on there, the original Marcel, so pretty old. I thought very revealing. I mean, here we have a man who knows aircraft up and down, inside and out. And the man said, "This was not one of our aircraft. You know, this was absolutely out of this world." And what do you say about that?
 
 [03:06:21] Caller 20:  
-Well, well, I just don't know. But I heard Peter Gersten's name, and I actually met him a couple of years ago in Sedona. Sure, Alan Gerson, is this the same Peter Gersten?
+Well, well, I just don't know. But I heard Peter Gersten's name, and I actually met him a couple of years ago in Sedona.
+
+[03:06:27] Art Bell:  
+Sure.
+
+[03:06:27] Caller 20:  
+Peter Alan Gersten. Is this the same Peter Gersten?
 
 [03:06:30] Art Bell:  
 Absolutely.
