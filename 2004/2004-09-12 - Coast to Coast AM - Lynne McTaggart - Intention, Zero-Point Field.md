@@ -487,7 +487,13 @@ Hi. Yeah, I'm calling from Kentucky, and I wanted to ask Art about his personal 
 Okay, what was the image?
 
 [00:31:39] Caller 9:  
-The image is of it's of well, it's of what are claimed to be extraterrestrials. You know, your typical gray aliens in someone's backyard. Really, and you remember? I don't know if you've seen them or not.
+The image is of it's of well, it's of what are claimed to be extraterrestrials. You know, your typical gray aliens in someone's backyard.
+
+[00:31:50] Art Bell:  
+Really?
+
+[00:31:50] Caller 9:  
+And you remember- I don't know if you've seen them or not, but-
 
 [00:31:52] Art Bell:  
 No, I have not seen the images you're talking about yet. But I don't know. I, you know, if photographs in this modern day and age are too easily photoshopped up, so I don't know. As far as my personal belief, that's a very interesting question. Do I believe? Yes, I think I do believe that there is life elsewhere. Do I believe life elsewhere has come here? That's a very different question. But let's step backward. Yes, I believe as how can you not? How can you not? If you go out and observe silently and quietly and spend a little quiet time just looking up at the nighttime sky here in the desert, we have a very good one, with the Milky Way from one side of the sky literally all the way over to the other side of the sky, and you realize all you're seeing are suns, stars, and that we now know there are planets revolving around most, if not all, of the stars out there. Perhaps not all, but most. That would be an uncountable number of planets, and some of them surely would spawn life, life perhaps like ours or not like ours, but life and eventually intelligent life. I mean, the odds are absolutely with it. That's what motivates and continues to motivate the people at SETI, is the fact that when you sit out there and look, it almost has to be, they almost have to be out there. So, my personal belief is certainly in that direction. Now, have they come here? Are they here? That part I have not made up my mind about. Wildcard line, you're on the air. Hi.
@@ -1186,7 +1192,7 @@ How could it not affect us?
 Well, a lot of people don't think it does, but that's been a big big thing. But all of these sorts of things, dreams and how to use dreams more you know more effectively. But we're always looking at the science of all of this and trying to develop that also with exercises. But a lot of people as a result are starting to develop small groups, and we've been encouraging this again on our website where people who believe this and are trying to work on this new paradigm are feel very alone. I'm sure this is one of the great things about your show, Art, is it brings together like minded people all over the country.
 
 [01:59:06] Art Bell:  
-Does
+It does, yes.
 
 [01:59:07] Lynne McTaggart:  
 And we are trying to do that in local places where people are setting up little groups to practice some of this together. You know, groups of eight and ten and twenty in their community, and we are holding conferences, which are educative conferences and workshops and things. And as I said, we have a big conference coming up on in October, on 9th and 10th of October, which brings a lot of experts together who are trying to teach people and hold workshops to help people expand their consciousness and expand their ability in remote viewing, cosmic consciousness, and understanding how to do forecasting through their dreams and you know how to live a more holistic life.
@@ -1213,7 +1219,7 @@ Well, I'm some of the experiments we're working on. We're going to need a bunch 
 That is correct. Yes.
 
 [02:01:21] Lynne McTaggart:  
-Yeah, and I mean, and as you say, it scares you because you think, well, this is some inordinate power that we have to somehow, you know, came and understand more before knowing what to do with it
+Yeah, and I mean, and as you say, it scares you because you think, well, this is some inordinate power that we have to somehow, you know, tame and understand more before knowing what to do with it. So-
 
 [02:01:34] Art Bell:  
 Before tampering around with the big things like hurricanes and that sort of thing. It astounded me. I mean, it just you know doing what I do because I have access to millions of ears. You know, we were able to toy around with that kind of thing, and I think back about the hubris involved in doing that, and I go, oh man, where was I? But I did manage to prove that it really does work. But then where to go from there? And certainly, a talk show host is not the right guy to do it. We need some science, hard science, and hard dollars behind this effort.
@@ -1645,7 +1651,7 @@ Okay, am I supposed to ask my question now?
 Sure.
 
 [02:41:15] Caller 21:  
-Concerned about the propaganda that's being put out through political parties in relation to terror. How is this affecting the consciousness? It certainly isn't helping any.
+I'm concerned about the propaganda that's being put out through political parties in relation to terror. How is this affecting the consciousness? It certainly isn't helping any.
 
 [02:41:33] Art Bell:  
 That's a really good question.

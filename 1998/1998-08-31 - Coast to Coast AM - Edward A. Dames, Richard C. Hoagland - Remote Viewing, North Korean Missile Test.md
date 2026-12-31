@@ -26,7 +26,7 @@ It is, Art.
 Okay. So, what the hell? The market took a deep dive. It's in trouble. Obviously, we're in economic trouble. It may or may not get better tomorrow. Our president is in Russia. Korea is sending missiles over Japan. What the hell, Ed?
 
 [00:03:23] Ed Dames:  
-Well, to us at PSI TECH, this is just data, just information. We know that it's been a year and a half to two years ago that we on your radio program we flat out said in late spring or summer of 1998 there it would be a global economic collapse. It's here.
+Well, to us at PSI TECH, this is just data, just information. You know that it's been a year and a half to two years ago that we on your radio program we flat out said in late spring or summer of 1998 there it would be a global economic collapse. It's here.
 
 [00:03:49] Art Bell:  
 I remember.
@@ -1211,7 +1211,7 @@ If that informant had really done that.
 Uh-huh.
 
 [01:18:46] Art Bell:  
-You're not an economist. I just got the Asia close. Every single Asian country in the entire Pacific is down, except Japan, and the Nikkei is up 261 points, or 1.86%. Every other Asian country, period, is down. I could list them by wound. Would you imagine there was intervention on the part of the Japanese government?
+You're not an economist. I just got the Asia close. Every single Asian country in the entire Pacific is down, except Japan, and the Nikkei is up 261 points, or 1.86%. Every other Asian country, period, is down. I could list them. I won't. Would you imagine there was intervention on the part of the Japanese government?
 
 [01:19:15] Ed Dames:  
 Yes, I think there was. Just like there will be here.
@@ -1426,7 +1426,7 @@ Hi. Is this me?
 Only you know that for certain, but it sounds like you.
 
 [01:32:02] Caller 5:  
-It's nighttime, Mr. Bell.
+It's nice to talk to you, Mr. Bell. Okay.
 
 [01:32:04] Art Bell:  
 Where are you?

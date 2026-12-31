@@ -501,7 +501,7 @@ And yet,
 And Yet,
 
 [00:53:13] Nicholas J. Begich:  
-still carry their own.
+still carry their own. And that-
 
 [00:53:14] Art Bell:  
 And yet, communicate with say submarines at sea. So they're creating modulated EMP pulse,
@@ -581,10 +581,58 @@ Wrong. We, in our research, we point to activities of the CIA with a number of e
 You know, it's a funny thing, Doctor. I recall some early comedies, and I can't recall the name of the show. It doesn't matter. I think it was Barney Miller or something, where people would come running in and claim that the telephone company microwave was causing their brain to go scattered and was affecting them. And you know they were total nutcases. And it's from comedy and science fiction to today's science reality. And this is really, actually, what HAARP truly may be.
 
 [01:00:49] Nicholas J. Begich:  
-That's correct.
+That's correct. And if I can mention how to get this book, I would sure appreciate being able to do that. I think-
 
-[01:00:50] Art Bell:  
-Now the questions I've got coming in by fax are as follows. For example, and these these are really good questions. Would you ask your guest art if there's any way to put together a building, or and this is going to sound crazy, let it be so. Some sort of helmet or some sort of thing that would protect people from this radiation.
+[01:00:55] Art Bell:  
+Of course you can.
+
+[01:00:56] Nicholas J. Begich:  
+The book is available by mail, and I can give you that mailing address. And if you'll get your pens ready, it's to Nick Begich, B-E-G-I-C-H, and we are the Earthpulse Press.
+
+[01:01:11] Art Bell:  
+Hmm.
+
+[01:01:11] Nicholas J. Begich:  
+And it's Post Office Box 201393, Anchorage, Alaska, 99520. Or you can order it by phone, and that number is 907-249-9111.
+
+[01:01:37] Art Bell:  
+All right. You're gonna have to do it all again because people scramble for papers. I'm well familiar with this. What is the name of the press again, please?
+
+[01:01:46] Nicholas J. Begich:  
+It's Earthpulse Press. And that's one word.
+
+[01:01:51] Art Bell:  
+Oh, it's one word?
+
+[01:01:52] Nicholas J. Begich:  
+One word, Earthpulse, and then Press.
+
+[01:01:54] Art Bell:  
+All right.
+
+[01:01:55] Nicholas J. Begich:  
+And it's P.O. Box 201393, Anchorage, Alaska, 99520.
+
+[01:02:12] Art Bell:  
+And the phone number is?
+
+[01:02:13] Nicholas J. Begich:  
+907-249-9111.
+
+[01:02:21] Art Bell:  
+All right, good. And-
+
+[01:02:22] Nicholas J. Begich:  
+And that's- the price with freight is $16.45 anywhere in the U.S.
+
+[01:02:26] Art Bell:  
+Angels Don't Play This HAARP. All right.
+
+[01:02:29] Nicholas J. Begich:  
+That's it.
+
+[01:02:30] Art Bell:  
+Now the questions I've got coming in by fax are as follows. For exam- and these are really good questions. Would you ask your guest, Art, if there's any way to put together a building, or and this is going to sound crazy, let it be so. Some sort of helmet or some sort of thing that would protect people from this radiation.
 
 [01:02:53] Nicholas J. Begich:  
 Yes, actually there is, and I spoke with Dr. Patrick Flanagan, who many of your listeners may be familiar with, and he was one of our technical advisors on the project. I met with him a couple of weeks ago, and this question keeps coming up. And what he has suggested, and I haven't got a parts list, but I'll give you the descriptor as he gave it to me, is if you take a white noise generator, disconnect the wires that go to the sound output of a white noise generator, hook those leads into a power amplifier on the input side of a power amplifier, and then on the output side of that power amplifier. If you connect a insulated wire, say stranded wire, 18 gauge, 16 gauge.
@@ -1060,10 +1108,28 @@ We had no idea what was going on. And then later, we tried re-engaging the autop
 All right, thank you. Now that's pretty serious stuff.
 
 [01:46:49] Nicholas J. Begich:  
-That's exactly the kind of thing that we're talking about. This is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to.
+That's exactly the kind of thing that we're talking about. This is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to do that.
 
 [01:47:22] Art Bell:  
-Yeah, you can. Of course you can. No, we're not done. No, you're not done. We can't leave it here. East of the Rockies. If you've got a quick question for Dr. Nick Begich, you're on the air. Where are you calling from, please?
+Yeah, you can. Of course you can. We're not done. You're not done. We can't leave it here. So we've got plenty of time, but go ahead. Give the- I think probably at this stage, rather than writing, why don't you just give them the phone number where they can order the book and the price?
+
+[01:47:37] Nicholas J. Begich:  
+That's great. And there's a- and if they need the address, it's on the- it's on that system.
+
+[01:47:41] Art Bell:  
+Yeah, there you go.
+
+[01:47:42] Nicholas J. Begich:  
+Okay, the phone number is 907-249-9111, and the price with freight is $16.45. $16.45.
+
+[01:47:56] Art Bell:  
+All right. Is that a 24-hour number?
+
+[01:47:59] Nicholas J. Begich:  
+It's 24 hours, seven days a week. System's always up except for about one hour for maintenance sometime around 2 a.m. Anchorage time.
+
+[01:48:08] Art Bell:  
+Okay, good. East of the Rockies. If you've got a quick question for Dr. Nick Begich, you're on the air. Where are you calling from, please?
 
 [01:48:14] Caller 5 (Dave):  
 This is Dave in Illinois.
@@ -1582,8 +1648,26 @@ All right. Very quickly, Doctor, because we're about out of time.
 [02:25:15] Nicholas J. Begich:  
 Basically, you know, I don't know that the earlier show, but can it disrupt my mental function? A large percentage population. The answer to that is yes.
 
+[02:25:24] Art Bell:  
+All right.
+
+[02:25:25] Nicholas J. Begich:  
+That's it.
+
+[02:25:25] Art Bell:  
+Your book is Angels Don't Play This HAARP, and I want to give you one more chance to plug it. The number to order that book?
+
+[02:25:31] Nicholas J. Begich:  
+To order that book or get the address to order it by mail, it's area code 907-249-9111.
+
+[02:25:43] Art Bell:  
+One more time.
+
+[02:25:45] Nicholas J. Begich:  
+Area code 907-249-9111.
+
 [02:25:50] Art Bell:  
-All right. I want to tell you, it has been enlightening, to say the least. A little frightening, a little hopeful, but and and so I don't know how to feel about it. I guess it's going to go on, whether we want it to or not. That's I guess the way I feel. I mean we might write letters to congressmen or senators, but the bottom line is I'll bet this sucker gets funded, no matter what we do, doctor. So we're going to come back to you at some point as you find out more, which you're doing, I know.
+All right. Well, I want to tell you, it has been enlightening, to say the least. A little frightening, a little hopeful, but and and so I don't know how to feel about it. I guess it's going to go on, whether we want it to or not. That's I guess the way I feel. I mean we might write letters to congressmen or senators, but the bottom line is I'll bet this sucker gets funded, no matter what we do, doctor. So we're going to come back to you at some point as you find out more, which you're doing, I know.
 
 [02:26:21] Nicholas J. Begich:  
 Yes, indeed.
@@ -1721,7 +1805,7 @@ For example, even though they talk about large numbers of megawatts and gigawatt
 Correct.
 
 [02:34:35] Caller 19 (Jim):  
-And similarly, if you look into the amount of energy in the aurora that they're underneath up in Alaska, calculations show that it's something on the order of a megaton per hour. A lot of the alarmists try to, you know, come on.
+And similarly, if you look into the amount of energy in the aurora that they're underneath up in Alaska, calculations show that it's something on the order of a megaton per hour. A lot of the alarmists try to, you know, come on the air.
 
 [02:34:59] Art Bell:  
 Yeah, but it's not. It's not focus, sir. And what they're talking about with respect to HAARP is a new technology that that allows an inverse focusing of RF energy at and to a certain point.
@@ -1997,7 +2081,13 @@ Yes.
 And even George Michael Scallion.
 
 [02:47:30] Art Bell:  
-Gordon Michael. Gordon. Yeah, so my as a matter of fact.
+Gordon Michael, and-
+
+[02:47:31] Caller 23 (Kevin):  
+Gordon, right. I'm sorry.
+
+[02:47:31] Art Bell:  
+Yeah, so am I, as a matter of fact.
 
 [02:47:33] Caller 23 (Kevin):  
 Right, Gordon-Michael Scallion, and actually, for one of my something that I'll tell you is that his predictions of the changes in the are the hurricane season.
@@ -2006,7 +2096,7 @@ Right, Gordon-Michael Scallion, and actually, for one of my something that I'll 
 Yes.
 
 [02:47:45] Caller 23 (Kevin):  
-Very active this year.
+Being very active this year.
 
 [02:47:46] Art Bell:  
 Yes.

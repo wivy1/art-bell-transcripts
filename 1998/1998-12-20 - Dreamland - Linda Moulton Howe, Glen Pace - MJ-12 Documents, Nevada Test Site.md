@@ -179,7 +179,7 @@ And they never would talk about that. And I asked him a couple questions. I said
 Hmm.
 
 [00:19:23] Glen Pace (recording):  
-And he said that they had, you know, something else. He said that it rang a bell to me when I heard Lazar talking the other night. He was talking about some substance that powered this craft that was in the collector or in the power source or whatever, and it was a number.
+And he said that they had, you know, something else. He said that it rang a bell to me when I heard Lazar talking the other night. He was talking about some substance that powered this craft that was in the collector or in the power source or whatever, and it was a number. And, uh-
 
 [00:19:49] Linda Moulton Howe (recording):  
 Element 115.
@@ -282,6 +282,9 @@ Did you ever see any craft on the ground or up close?
 
 [00:23:55] Glen Pace (recording):  
 No. No, because every time we went to Area 51 or those areas, they took us in vans with no windows, and when you got there, you were inside a building, and you got out, and you went and did what the hell you went there for, and they put you back in there, and you left like that.
+
+[00:24:11] Art Bell:  
+Hmm.
 
 [00:24:11] Linda Moulton Howe (recording):  
 Mm-hmm. And-

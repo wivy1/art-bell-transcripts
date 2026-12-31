@@ -156,7 +156,7 @@ We're delighted to be with you all.
 All right. I have been for years, Larry, looking for somebody who knew something about this, and it is not exactly a widely investigated topic, is it?
 
 [00:20:57] Larry Arnold:  
-No, it's not. And what kind of reason that dismissed as something that needs to be studied. Not many people have chosen to look seriously at this alleged phenomenon.
+No, it's not. And that's one reason that it's been so easily dismissed as something that needs to be studied. Not many people have chosen to look seriously at this alleged phenomenon.
 
 [00:21:06] Art Bell:  
 Ooh, alleged?
@@ -374,16 +374,13 @@ I received this from Jamie. This is just one of gazillions that I have, but this
 All right, getting faxes already for Larry with questions, and we'll get to those in a second. If you want to send a fax, it is area code 702-727-8499, 702-727-8499. Item two, we are now on the internet. Two locations. So to get to them, WOAI being the latest in San Antonio, carrying RealAudio and carrying this program. So go to my web page at Art Bell. Actually, it's www.artbell.com, and you can actually hear the program running live. www.artbell.com, and if you don't have the software for it, they will be able to download it to you at that location.
 
 [00:40:35] Art Bell:  
-Now, back to Larry Arnold.
-
-[00:40:37] Art Bell:  
-Larry, are you there?
+Now, back to Larry Arnold. Larry, are you there?
 
 [00:40:39] Larry Arnold:  
-Yes, we are.
+Yes, we are, Art.
 
 [00:40:40] Art Bell:  
-Yes, a couple of questions by fax. Art, could you ask Larry if he's heard or read of the story of the lady who died in Riverside, California, last year, whose body and blood films made the hospital staff sick, and if he did, is there any relationship with SHC?
+Oh, excellent. A couple of questions by fax. Art, could you ask Larry if he's heard or read of the story of the lady who died in Riverside, California, last year, whose body and blood films made the hospital staff sick, and if he did, is there any relationship with SHC?
 
 [00:40:58] Larry Arnold:  
 Yes, we do. We do know about the Hernandez case. Initially, we do not think it's a case of classic spontaneous human combustion. It is very abnormal, and to our knowledge, there is still medical problems being suffered by one of the operating room physicians. And to our knowledge, no one has yet come up with an adequate explanation. There's some interesting speculations that have been bandied about in Fortean Times, for example. It doesn't fit the classic scene of spontaneous human combustion that much. We can say with reasonable confidence, but it's quite anomalous what did happen there.
@@ -428,7 +425,7 @@ Mm-hmm.
 I suppose you might conclude that he was tired of living. But even that's a supposition. Was he a drinker, heavy drinker? Do you know anything about the doctor that would have-
 
 [00:45:07] Larry Arnold:  
-Doctor Bentley? At one time, did drink alcohol. We were told, but about 15 years before his death, he had completely given up that habit. He did smoke a pipe, and initially, the people at the scene said, "Well, he must have dropped a dropped his pipe on his lap." This is this is the explanation that is tendered to get away from our conclusion that Doctor Bentley died of spontaneous human combustion. The disbelievers, the skeptics, the debunkers of SHC say, "Well, Doctor Bentley haphazardly dropped a pipe on his lap." However, as we pointed out earlier, dropping a cigarette or, in this case, a pipe in one's garment is not going to engender a temperature of 3,000 degrees Fahrenheit for 12 hours, which is what is necessary to ash and bone inside a crematorium. And crematorium conditions were clearly not present in Doctor Bentley's bathroom.
+Doctor Bentley at one time did drink alcohol, we were told, but about 15 years before his death, he had completely given up that habit. He did smoke a pipe, and initially, the people at the scene said, "Well, he must have dropped a dropped his pipe on his lap." This is this is the explanation that is tendered to get away from our conclusion that Doctor Bentley died of spontaneous human combustion. The disbelievers, the skeptics, the debunkers of SHC say, "Well, Doctor Bentley haphazardly dropped a pipe on his lap." However, as we pointed out earlier, dropping a cigarette or, in this case, a pipe in one's garment is not going to engender a temperature of 3,000 degrees Fahrenheit for 12 hours, which is what is necessary to ash and bone inside a crematorium. And crematorium conditions were clearly not present in Doctor Bentley's bathroom.
 
 [00:45:49] Art Bell:  
 Well, the whole house, you know, at temperatures that hot, the whole house should have burned down.
@@ -464,16 +461,13 @@ Okay.
 I have, as most smokers will attest, occasionally dropped a cherry in my lap. You know what I mean? The end of the cigarette dropped in my lap or on my pants. I've ruined more than one good pair of pants that way. But I guarantee you, the very second the cherry makes its way through my pants leg and that popping and jumping up and down. Moreover, I would expect that if I was completely dead to the world, had a heart attack, that cherry would burn down through my leg, through my outer flesh, perhaps, and then the moist tissue beneath, and go out. And
 
 [00:48:04] Larry Arnold:  
-We wholly agree with that. That would be our conclusion. That's a very rare thing to happen. So then, how do we come up with cases like Barker family in 1966, Mrs. Maggie Rooney back in 1885, Illinois?
+We wholly agree with that. That would be our conclusion. That's a very rare thing to happen. So then, how do we come up with cases like Doctor Bentley in 1966, Mrs. Patrick Rooney back in nineteen-I'm sorry, 1885, in Seneca, Illinois?
 
 [00:48:17] Art Bell:  
 What can you tell us about that one?
 
-[00:48:18] Art Bell:  
-Oh,
-
-[00:48:20] Larry Arnold:  
-I tell you a lot about Mrs. Rooney. On Christmas Eve, she and her husband were in a farmhouse outside of Seneca, which is about 55 miles southwest of Chicago, Illinois. Everyone was expecting to see the Rooneys the following morning, Christmas Day. Unfortunately, they left to the world a legacy, so to speak. That sounded more like a Halloween horror than the good time jollies of Christmas morning.
+[00:48:19] Larry Arnold:  
+Oh, I can tell you a lot about Mrs. Rooney. On Christmas Eve, she and her husband were in a farmhouse outside of Seneca, which is about 55 miles southwest of Chicago, Illinois. Everyone was expecting to see the Rooneys the following morning, Christmas Day. Unfortunately, they left to the world a legacy, so to speak. That sounded more like a Halloween horror than the good time jollies of Christmas morning.
 
 Both Mr. and Mrs. Rooney died in a blaze in their farmhouse during Christmas Eve night, early Christmas morning. Mr. Rooney, we believe, according to the original newspaper documents that we've been able to acquire, died by asphyxiation. What Mrs. Rooney died of is something quite beyond asphyxiation and a fire. If we may quote from you or to you and your listeners the actual words by a doctor Floyd Clendenen, a physician, I think they'd be instructive because just prior to the last break, you asked us how the medical community responds to these fire scenes.
 
@@ -481,7 +475,7 @@ Both Mr. and Mrs. Rooney died in a blaze in their farmhouse during Christmas Eve
 Sure.
 
 [00:49:19] Larry Arnold:  
-And we stated that either they dismiss SHC outright or they mislabel it. But there is a third response to SHC historically, and that's what Doctor Floyd Clendenen provides. said, upon removing their bodies, we found the skull, the cervical, and half the dorsal vertebrae reduced very nearly to a cinder. Now we're talking about Mrs. Patrick Rooney here, with about six inches of a right penis on it for myself. The rest was reduced to a complete cinder. The other parts, including, were reduced to a very light cinder, having no shape of former body. Now, here's quite marvel by this, because much like Dr. Bentley did almost 100 years later, Mrs. Rooney burned through her kitchen floor into the crawl space beneath, and yet the table went in, you know, directly above the hole to which her body fire auger itself was not burned. Now the doctor said that the skull and the hip bone of Mrs. Rooney were really the only evidence by which it could be said that a human's body had been cremated there. Now, Dr. Clendenen used the word cremated. Now, that's really profoundly interesting historically and in terms of medicine because the crematorium itself had only been invented nine years earlier, and certainly a crematorium was not present in Seneca, Illinois, let alone in the farmhouse of Mr. and Mrs. Patrick Rooney.
+And we stated that either they dismiss SHC outright or they mislabel it. But there is a third response to SHC historically, and that's what Doctor Floyd Clendenen provides. He said, upon removing their bodies, we found the skull, the cervical, and half the dorsal vertebrae reduced very nearly to a cinder. Now he's talking about Mrs. Patrick Rooney here, along with about six inches of a right femur. That's her leg bone. The rest was reduced to a complete cinder. The other parts of body and clothing were reduced to a very light cinder, having no shape of former body. Now, here's quite marvel by this, because much like Dr. Bentley did almost 100 years later, Mrs. Rooney burned through her kitchen floor into the crawl space beneath, and yet the table went in, you know, directly above the hole to which her body fire auger itself was not burned. Now the doctor said that the skull and the hip bone of Mrs. Rooney were really the only evidence by which it could be said that a human's body had been cremated there. Now, Dr. Clendenen used the word cremated. Now, that's really profoundly interesting historically and in terms of medicine because the crematorium itself had only been invented nine years earlier, and certainly a crematorium was not present in Seneca, Illinois, let alone in the farmhouse of Mr. and Mrs. Patrick Rooney.
 
 [00:50:33] Art Bell:  
 Evidence of an accelerant?
@@ -581,10 +575,10 @@ You bet. Let's pick this one. This is one that we happen to like a lot. The date
 Peter was out by himself this time, sitting in his automobile with his hands firmly gripping the steering wheel, waiting for a passing train to go by at the grade crossing. When suddenly, for the second time that day, the interior of his car this time began to fill up with dense, bluish-gray smoke gushing from both of his arms.
 
 [01:04:01] Art Bell:  
-Now
+Hmm.
 
 [01:04:02] Larry Arnold:  
-Peter told us that his shirt sleeves were rolled up, and yet the smoke was billowing from the flesh of his arms themselves.
+Now, Peter told us that his shirt sleeves were rolled up, and yet the smoke was billowing from the flesh of his arms themselves.
 
 [01:04:08] Art Bell:  
 Holy smoke!

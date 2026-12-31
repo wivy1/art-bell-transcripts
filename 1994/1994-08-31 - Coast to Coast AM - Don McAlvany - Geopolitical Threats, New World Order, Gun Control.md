@@ -42,7 +42,13 @@ Might give about 90%.
 Oh my!
 
 [00:04:56] Don McAlvany:  
-Yeah, yeah, I think it's very high. Remember, he outpolled Yeltsin in the last election. He is a radical. He is a nationalist. They say he's a fascist. They compare him with Hitler. Right. But the important thing is, he's a 100% creation of the KGB. Create- the, the KGB created him; they made him, and so he has great power behind him. So whether it's him or another hardliner, as the chaos spreads across Russia, and it will, the hardliners are simply biding their time. They've got the KGB, they've got the Red Army, they've still got most of their arm- Well, they've got more than most of their armaments. They've got more armaments now than they did 5 years ago, intact. And so they're biding their time. 
+Yeah, yeah, I think it's very high. Remember, he outpolled Yeltsin in the last election. He is not- he is a radical. He is a nationalist. They say he's a fascist. They compare him with Hitler.
+
+[00:05:09] Art Bell:  
+That's right.
+
+[00:05:10] Don McAlvany:  
+But the important thing is, he's a 100% creation of the KGB. Create- the, the KGB created him; they made him, and so he has great power behind him. So whether it's him or another hardliner, as the chaos spreads across Russia, and it will, the hardliners are simply biding their time. They've got the KGB, they've got the Red Army, they've still got most of their arm- Well, they've got more than most of their armaments. They've got more armaments now than they did 5 years ago, intact. And so they're biding their time. 
 
 Meanwhile, they're sucking massive amounts of aid out of the West: financial aid, high-tech aid, food aid, et cetera. And the West, under interesting leaders such as Bill Clinton and others, is massively and rapidly disarming. They're letting Russia into the henhouse in Europe. Russia is to be admitted to NATO, which is just absolutely incredible. It's like letting the mafia come into the FBI. And Russia is being admitted to the European Union, and meanwhile, Russia is neutralizing its western flank. What NATO will be neutralized, the American military presence is being dismantled and pulled out of Europe. It's been going on since '88, when the INF Treaty was signed. Our troops are being diminished, and by the end of next year, probably down to 100,000, as from probably 350,000 about four or five years ago.
 
@@ -168,7 +174,7 @@ Sure, let's talk about that too. But you know Bill Clinton is like you could thr
 Or if he broke a bone, he'd be in a cast and out of it healed miraculously the next day.
 
 [00:20:40] Don McAlvany:  
-Indeed, indeed. And so people still insure it. By the way, I'll make a prediction which will make me sound like I'm a total fool. I think there's a better chance, better than 50-50 chance that he will be re-elected in '96. And most people would say, no, no, you don't understand Whitewater, you don't understand the investigation. No-
+Indeed, indeed. And so people sell him short. By the way, I'll make a prediction which will make me sound like I'm a total fool. I think there's a better chance, better than 50-50 chance that he will be re-elected in '96. And most people would say, no, no, you don't understand Whitewater, you don't understand the investigation. No-
 
 [00:20:54] Art Bell:  
 I agree with you.
@@ -201,10 +207,10 @@ Once again, here I am, and I want to tell you everybody. Back to Don McAlvany in
 
 Back now to Don McAlvany. Hi, Don.
 
-[00:23:21] Don McAlvany:  
-Hey, Dean Hart.
+[00:23:28] Don McAlvany:  
+How you doing, Art?
 
-[00:23:22] Art Bell:  
+[00:23:29] Art Bell:  
 Okay, we were talking about the downsizing that's going on, and that's a polite word that might not do justice to the amount of it that's going on right now with Haiti and Cuba. We've got 50 ships and 10,000 GIs absorbed. They tell me we are strained to the limit right now with- regarding, regarding what we've got, sea power in the Caribbean. So I guess that goes toward backing up what you're saying about how far we're downsizing.
 
 [00:23:55] Don McAlvany:  
@@ -212,7 +218,13 @@ Yeah, just imagine if we suddenly were faced with a major buildup in Korea, whic
 
 So they rapidly are disarming. I think it's interesting to note little wars like Desert Storm, like Panama, like Grenada, and now certainly Haiti. You know, why in the world would America want to go into Haiti? I mean, what in the world are we doing? Is there a more incredibly stupid thing in the world than us going in? We're trying to put Aristide back in. He is he is he's a dictator. He's a Marxist-Leninist. His his he was a great supporter of Che Guevara. He is the supporter of Fidel Castro. Why would we send our troops in to overthrow one military dictatorship to put in a communist dictatorship into that country? I mean, what in the world are we trying to do?
 
-When you read George Orwell's "Nineteen Eighty-Four," which is certainly being imposed on America today, a very comparable type type situation. Yeah, that Big Brother constantly had to have his little regional wars that he would send the people out and he would entertain the people with and keep their keep them busy. You know, it was kind of like having a Super Bowl game. You know, three times a year, you have a regional war or whatever. And I'm reminded of that. I mean, it is bizarre. I-
+When you read George Orwell's "Nineteen Eighty-Four," which is certainly being imposed on America today, a very comparable type type situation. Yeah, that Big Brother constantly had to have his little regional wars that he would send the people out and he would entertain-
+
+[00:25:26] Art Bell:  
+Right.
+
+[00:25:27] Don McAlvany:  
+The people with and keep their- keep them busy. You know, it was kind of like having a Super Bowl game. You know, three times a year, you have a regional war or whatever. And I'm reminded of that. I mean, it is bizarre. I-
 
 [00:25:32] Art Bell:  
 Well, isn't the measure, Don, of anything we do like this: where is our national security interest? They had the weakest case I ever heard when they were strangling Haiti economically, producing refugees, and it was weakly suggested that our national security interest was to stop the refugees. Now we're going to go in anyway, and we don't even have the refugee problem anymore.
@@ -236,9 +248,15 @@ Well, one view of the UN is that they have been very, very ineffectual in almost
 [00:28:46] Don McAlvany:  
 Yes and no. I think what you have said is essentially true. From about 1945 until maybe three or four years ago, you know, the genesis of the UN was it was basically put together by leftist globalists. Alger Hiss was our representative. He turned out to be a Soviet spy. He was the Under Secretary of State. So was Harry Dexter White, Under Secretary of Treasury. They put together this thing out in 1945 in San Francisco. Hiss was the Under Secretary General for the Formation Committee. He sets up 66 agencies, staffs them with 500 of his own handpicked people. We find out a few years later he's been a Soviet spy the entire time.
 
-The United Nations was geared to be a vehicle for world government. They set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse. Well, look at look at East River.
+The United Nations was geared to be a vehicle for world government. They set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse.
 
-[00:29:59] Art Bell:  
+[00:30:04] Art Bell:  
+Well, look at- look at-
+
+[00:30:05] Don McAlvany:  
+On the East River.
+
+[00:30:06] Art Bell:  
 Yeah, look at Somalia. I mean, the UN finally got themselves in big trouble in Somalia. They were doing the whole wrong approach. They were with the way they were trying to get things done. Finally, we had a big incident. Clinton had to back away, and even appeared for a time to be angry at what the UN was doing, and sort of threatened to do everything unilaterally.
 
 [00:30:22] Don McAlvany:  
@@ -900,10 +918,16 @@ That's exactly what I've heard. Yes.
 [01:37:41] Don McAlvany:  
 Yeah, but on the other hand, Navy SEALs all over the country. Larry Pratt, head of Gun Owners of America, has talked with a number of Navy SEALs, not all together in different different situations, especially in SEAL Team Six, who have talked about being asked the same question.
 
-So I think we know that the between the National Guard and various areas of the U.S. military, they are preparing preparing to use them in the coming gun confiscation. Obviously, 2,500 ATF agents and even 10,000 FBI agents can't confiscate 200 million firearms from 75 million Americans. So the military, whether it's U.S., UN, National Guard, or some combination of all the above, has to be used. So that communiqué you just got, whether we can confirm it, whether you or you'll know, you'll know in a few weeks if it's true. All right, they're working on that all over the country. All right,
+So I think we know that the between the National Guard and various areas of the U.S. military, they are preparing preparing to use them in the coming gun confiscation. Obviously, 2,500 ATF agents and even 10,000 FBI agents can't confiscate 200 million firearms from 75 million Americans. So the military, whether it's U.S., UN, National Guard, or some combination of all the above, has to be used. So that communiqué you just got, whether we can confirm it, whether you or you'll know, you'll know in a few weeks if it's true.
 
-[01:38:32] Art Bell:  
-Here's a good follow-up question. Or after all this, to ask you this question is good. Would your guest advise faxes somebody staying in the United States or moving offshore somewhere?
+[01:38:26] Art Bell:  
+All right.
+
+[01:38:27] Don McAlvany:  
+They're working on that all over the country.
+
+[01:38:28] Art Bell:  
+All right, here's a good follow-up question. Or after all this, to ask you this question is good. Would your guest advise faxes somebody staying in the United States or moving offshore somewhere?
 
 [01:38:45] Don McAlvany:  
 Okay, that's a real personal thing, and I do believe that one of the things that you need to have in this in the whole upcoming scenario is we all need to listen to God and get His guidance and direction, and you know, for most people, I think staying here in America and supporting our Constitution, our traditional way of life, is going to be the way to go.
@@ -952,7 +976,10 @@ Look, Gulliver traveled through the land of the Lilliputians. Remember, Gulliver
 
 86,000 pages of regulations were passed last year. Tens of thousands of regulations. They filled 86,000 pages of the Federal Register to implement 2,500 new laws that were passed by the Congress. I'm talking in '93, similar amount in '92, probably larger amount this year in '94. And these laws, rules, and regulations carry criminal as well as civil penalties. Based on those regulations, in the last 12 months, 250,000 Americans have had their assets seized.
 
-[01:44:25] Don McAlvany:  
+[01:44:21] Art Bell:  
+Mm-hmm.
+
+[01:44:22] Don McAlvany:  
 And so, what we're seeing is we're like Gulliver. They're just totally wrapping us up and mummifying us. And when it's all over, guess what? We're slaves. We're like the folks who lived in Nazi Germany or in Russia.
 
 [01:44:35] Art Bell:  

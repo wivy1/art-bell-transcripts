@@ -328,19 +328,25 @@ Hi, Art.
 Where are you?
 
 [00:39:27] Caller 5:  
-Calgary, Alberta, KGA. I listen to.
+Calgary, Alberta, KGA I listen to-
 
 [00:39:30] Art Bell:  
-All right,
+All right.
 
 [00:39:30] Caller 5:  
-Spokane.
+Out of Spokane.
 
 [00:39:31] Art Bell:  
 Good, welcome.
 
 [00:39:32] Caller 5:  
-Yeah, it is an interesting talk show you got. You're turning me into an insomniac too, I might add. But I really, in the interior of British Columbia, I pick you up a lot better. That's great. I have a place out there I go to regularly, but I was just going to comment on your conclusions regarding Mr. Clinton's problems and why the American people have ignored the. I have a fairly intensive study of the U.S. situation for my own information.
+Yeah, it is an interesting talk show you got. You're turning me into an insomniac too, I might add. But I really, in the interior of British Columbia, I pick you up a lot better.
+
+[00:39:44] Art Bell:  
+That's great.
+
+[00:39:44] Caller 5:  
+I have a place out there I go to regularly, but I was just going to comment on your conclusions regarding Mr. Clinton's problems and why the American people have ignored the. I have a fairly intensive study of the U.S. situation for my own information.
 
 [00:40:06] Art Bell:  
 All right, and so from outside the U.S., what can you tell us about it?
@@ -2735,7 +2741,7 @@ Trying to tell me that Christ was a middle-of-the-roader, huh?
 Sure, he set up a kingdom.
 
 [02:24:40] Art Bell:  
-All right, sir. Thank you. But it should have been a kingdom, should have been a democracy.
+All right, sir. Thank you. But it should've been- why a kingdom? Should've been a democracy.
 
 Good morning. Are you in Mesa, Arizona? No. See, Mesa only. I'm telling you, Mesa only. At 1-800-618-8255, and I will make you prove you're in Mesa,
 

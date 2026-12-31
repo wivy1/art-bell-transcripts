@@ -613,8 +613,8 @@ you know. But if you ask them for the ones that show very odd things, such as tr
 [01:05:31] Art Bell:  
 You are, you are-
 
-[01:05:32] Jim Marrs:  
-changing course.
+[01:05:31] Jim Marrs:  
+Standing still, changing course.
 
 [01:05:32] Art Bell:  
 Yeah, you're referring, I believe, to STS-48.
@@ -1187,13 +1187,25 @@ It's not even real possible to follow the money. You know, they say follow the m
 You can't follow it. In my book, Alien Agenda, I point out that just last year, the GAO reported that the NRO, which is the National Reconnaissance Office, one of these secret intelligence outfits, lost $12 billion. They just lost it. We don't know where it went. And they, and the New York Times in reporting this said that's due to the intense secrecy, that it's like safe within safe, and they, you know, different offices use different accounting principles, and they just didn't know where the money went.
 
 [01:49:19] Art Bell:  
-Well, how'd you like to be the poor slob who had to go before some sort of senatorial or congressional committee and say, explain how you lost $12 billion?
+Well, how'd you like to be the poor slob who had to go before some sort of senatorial or congressional committee-
+
+[01:49:24] Jim Marrs:  
+Right.
+
+[01:49:24] Art Bell:  
+And say, explain how you lost, lost, key word, $12 billion?
 
 [01:49:29] Jim Marrs:  
-Gee, well, I had it when I came in. It was there one morning, and then it was gone the next.
+Gee, well, I had it when I came in.
+
+[01:49:33] Art Bell:  
+It was there one morning, and then it was gone the next.
+
+[01:49:35] Jim Marrs:  
+Yeah.
 
 [01:49:35] Art Bell:  
-East of the Rockies, you're on the air with Jim Marrs, huh?
+East of the Rockies, you're on the air with Jim Marrs. Hi.
 
 [01:49:38] Caller 4 (Vince):  
 Art, this is Vince from Chicago.
@@ -1640,10 +1652,10 @@ This. That's what I was thinking when this fellow started recounting.
 Yeah, there you go. Have you looked into that at all? Have you looked into the chupacabra?
 
 [02:22:08] Jim Marrs:  
-Yes, that's covered mainly in the agenda.
+Yes, that's covered in Alien Agenda also.
 
 [02:22:10] Art Bell:  
-Also, be darned. Boy, you didn't miss much.
+I'll be darned. Boy, you didn't miss much.
 
 [02:22:12] Jim Marrs:  
 But and here's the thing: it seems to be moving closer to us because it started the chupacabras started off in Puerto Rico, and then were reported in Central America, and then in Mexico, and then just since first this year, I've got I had some news clippings from the Dallas Morning News. There was reports from South Texas of the chupacabra.
@@ -2061,6 +2073,9 @@ That's true.
 
 [02:44:42] Jim Marrs:  
 And that would be like sending if we lived on Mars and we sent a probe to Earth and we landed one one lander in the middle of Antarctica. Is that going to give us an accurate picture of the Earth? I don't think so.
+
+[02:44:57] Caller 13:  
+That's true.
 
 [02:44:58] Art Bell:  
 I asked the two fellows I had from NASA here if we were to orbit a craft around Earth, capable of resolving the same type of imagery that we resolved when we took the picture of the face on Mars, and we pointed the camera luckily at Giza and we saw the pyramids. Would we understand what we were looking at? And there was a long silence, and they said absolutely not.

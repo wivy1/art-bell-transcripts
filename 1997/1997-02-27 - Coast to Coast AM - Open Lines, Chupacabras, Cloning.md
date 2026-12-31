@@ -3358,10 +3358,16 @@ A couple things bother me, such as like stoplights and turning signals. I would 
 It's true, and it's got to stop.
 
 [02:48:04] Caller 68 (Christine):  
-And I would give Art Bell a raise.
+And I would give Art Bell a raise. I don't know how that works.
 
-[02:48:08] Art Bell:  
-All right, all right. Well, we'll make you a dictator. That was all you needed to say right there. Now there's a pretty good project for somebody out there to come up with a marriage test. You'd probably have to have one for men and one for women, and depending on your score, you'd be allowed to get married or not. Boy, there's a lot of people in the sneaker room all of a sudden. Really, something else. So you know, if you're out there and on the net right now, pop over to my website `www.artbell.com` and come into the sneaker room, and you will find me in there. Not saying a lot because I'm on the air, but I'm watching what people are saying. Okay, to my international line, you're on the air. Good morning.
+[02:48:10] Art Bell:  
+All right, all right.
+
+[02:48:12] Caller 68 (Christine):  
+Don't know how that works.
+
+[02:48:13] Art Bell:  
+Well, we'll make you a dictator. That was all you needed to say right there. Now there's a pretty good project for somebody out there to come up with a marriage test. You'd probably have to have one for men and one for women, and depending on your score, you'd be allowed to get married or not. Boy, there's a lot of people in the sneaker room all of a sudden. Really, something else. So you know, if you're out there and on the net right now, pop over to my website `www.artbell.com` and come into the sneaker room, and you will find me in there. Not saying a lot because I'm on the air, but I'm watching what people are saying. Okay, to my international line, you're on the air. Good morning.
 
 [02:49:06] Caller 69:  
 Good morning. I'm calling from Fritid Fuggy Edmonton, Edmonton, Alberta, Canada.
@@ -3598,11 +3604,21 @@ It is because it's hard to imagine when one listens to your voice. In fact, you'
 I know, but this is very interesting. I can be awake and asleep at the same time because you know what? I wake up and I hear myself snore, and I go, Oh my god, listen to that! Listen to you snore.
 
 [02:56:32] Art Bell:  
-That is horrible. Is that?
+That is horrible.
+
+[02:56:33] Caller 71:  
+It is so weird.
+
+[02:56:33] Art Bell:  
+Isn't it? Isn't it-
 
 [02:56:34] Caller 71:  
 Yeah.
 
+[02:56:34] Art Bell:  
+To wake yourself up?
+
+[02:56:35] Caller 71:  
 I can't wake up. I'm like, wake up, stupid! Like you can't stand this. You know, if anybody hears you, you'll be so embarrassed.
 
 [02:56:40] Art Bell:  
@@ -3755,10 +3771,10 @@ Well, actually, you can probably usually sense that when you're in your body. Ev
 Oh, okay. Do you have any way that I can find more information on it?
 
 [03:02:21] Art Bell:  
-None whatsoever.
+None whatsoever. None whatsoever.
 
-[03:02:22] Caller 73 (Chris):  
-I'm not sure whether there's a publication or some sort of thing.
+[03:02:23] Caller 73 (Chris):  
+Yeah, I wasn't sure whether there was a publication or some sort of thing.
 
 [03:02:30] Art Bell:  
 Let me say this about that. I too think that I know the precise instant, and I mean instant, that my son was conceived. I've always thought I knew that. Any of the rest of you have that experience? Talking to parents now. I mean, you just know. It's one of those things that you know. It's like this article from the scientists about intuition. It's in the Washington Post today. If you can probably browse their website and find it, it's about intuition. Scientists actually are beginning to study intuition now, and the article is funny. The title is something like "Scientists Have Hunch Intuitions for Real" or something like that. West of the Rockies, you're on the air. Hello, hello, goodbye. East of the Rockies, you're on the air.

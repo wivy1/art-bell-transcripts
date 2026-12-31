@@ -572,7 +572,7 @@ Kansas City, Missouri.
 Kansas City, yes, sir.
 
 [00:46:36] Caller 1:  
-Yeah, place where the barbecue's hot, but Art Bell's show is hottest.
+Yeah. Yeah, place where the barbecue's hot, but Art Bell's show is hottest.
 
 [00:46:41] Art Bell:  
 That's kind.
@@ -1556,13 +1556,13 @@ Here's, here's what -
 Come on, Charlie, answer that.
 
 [01:52:37] Caller 20 (Charlie Liberal):  
-Well, I'm not saying that the, the, you know, the man -
+Well, I'm not saying that the, the, you know, the man should be taken off the radio.
 
 [01:52:40] Art Bell:  
-Well, what are you saying? What are you saying?
+Well, what are you say- What are you saying then?
 
 [01:52:43] Caller 20 (Charlie Liberal):  
-That's the main thing. Let me give you a rare compliment. You know, it's - sure you distort Bill Clinton's record, and, and sure you're an extremist, and sure sometimes you don't know what you're talking about.
+Here's the main thing. Let me give you a rare compliment. You know, it's - sure you distort Bill Clinton's record, and, and sure you're an extremist, and sure sometimes you don't know what you're talking about.
 
 [01:52:54] Art Bell:  
 Get to the damn compliment. Come on.
@@ -2310,7 +2310,7 @@ That they don't have- we're supposed to have tolerance for everything they want 
 Dear lady, there is no less tolerant group than the liberals. None. They are, they are the closest to fascism. They're closer to fascism on the left than the right ever was.
 
 [02:31:31] Caller 31 (Virginia):  
-Bye.
+All right.
 
 [02:31:32] Art Bell:  
 Thanks for the call.
@@ -2448,13 +2448,31 @@ I really don't think we would have been that much worse off. In fact, I think we
 Mm.
 
 [02:35:06] Caller 33 (Monarchist):  
-Um, but I will say this much: I've listened with some amusement to the discussion of free speech, and I think, quite frankly, that what this country needs is number one, discipline; number two, direction; number three. Some I would I in fact I'm more in favor of tightening down restrictions on speech and expression. And also finally,
+Um, but I will say this much: I've listened with some amusement to the discussion of free speech, and I think, quite frankly, that what this country needs is number one, discipline; number two, direction; number three. Some I would I in fact I'm more in favor of tightening down restrictions on speech-
+
+[02:35:28] Art Bell:  
+Oh.
+
+[02:35:28] Caller 33 (Monarchist):  
+And expression.
+
+[02:35:29] Art Bell:  
+Let's-
+
+[02:35:29] Caller 33 (Monarchist):  
+And also finally-
 
 [02:35:29] Art Bell:  
 Wait, wait, wait, wait, wait, wait. Just don't be rushing past that. I want to know how how would you specifically tighten down on this speech thing? Exactly how? What would you do?
 
 [02:35:40] Caller 33 (Monarchist):  
-Well, first of all, I think that the absolute. I think the first thing that we need to do is organize. For example, the Sheriff Arpaio in Phoenix crackdown on crime would be the first step. In other words, make the streets absolutely safe. Secondly, yes, yes.
+Well, first of all, I think that the absolute. I think the first thing that we need to do is organize. For example, the Sheriff Arpaio in Phoenix crackdown on crime would be the first step. In other words, make the streets absolutely safe. Secondly-
+
+[02:35:54] Art Bell:  
+Oh, yes.
+
+[02:35:55] Caller 33 (Monarchist):  
+Yes?
 
 [02:35:55] Art Bell:  
 What does it have to do with speech?

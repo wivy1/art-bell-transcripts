@@ -86,7 +86,7 @@ Well, you know. I hope it is. I believe it is. I practice it. We you know this i
 No, that's good thing to do, I guess.
 
 [00:13:23] Tish Owen:  
-Well, it's not you know so we're putting the energy.
+Well, it's not, you know, so we're putting the energy into it.
 
 [00:13:25] Art Bell:  
 I was personally hoping you were burning somebody at the stake and skinning somebody alive at the same time on the other side of the room.
@@ -2096,7 +2096,7 @@ Oh, that's my favorite trick to play on people.
 Oh, god. All right. Thank you for the call.
 
 [01:48:00] Caller 7 (Shane):  
-Your show, and thank you very much.
+I love your show, and thank you very much.
 
 [01:48:02] Art Bell:  
 Take care.
@@ -2303,7 +2303,13 @@ Okay,
 So let's back up now to love. It's a biggie, and I would never in a million years deny that. In fact, a bunch of questions on the wormhole that I get here are about love. Art, how is it possible for me to get back my ex-girlfriend, for example? They're asking.
 
 [01:55:19] Tish Owen:  
-Okay, you are when we started at the very beginning of the show. You are dealing with somebody else's free will, And so it's very very difficult. You know, you can do a whole lot of stuff for yourself because it's you and you're working on it. But to try and bend somebody else to where you want them to go is more difficult. And then my question always, always, do you want to live with a person knowing that the only reason they're with you is because you did a spell, and the relationship is false?
+Okay, you are when we started at the very beginning of the show. You are dealing with somebody else's free will.
+
+[01:55:30] Art Bell:  
+Right.
+
+[01:55:30] Tish Owen:  
+And so it's very, very difficult. You know, you can do a whole lot of stuff for yourself because it's you and you're working on it. But to try and bend somebody else to where you want them to go is more difficult. And then my question always, always, do you want to live with a person knowing that the only reason they're with you is because you did a spell, and the relationship is false?
 
 [01:56:00] Art Bell:  
 Tish, a lot of people are going to say, "I don't care,"
@@ -2592,7 +2598,7 @@ Hi. Am I on the phone on the line?
 You are.
 
 [02:07:51] Caller 11:  
-Oh, I want you to know, I'm one of those people that the church people that came up there to see her. I relocated from Sacramento, and I relocated to Phenix City, Alabama, and just across the river is Columbus, Georgia. And there is a movie called The Phenix City Story, and if you actually see this movie, you will see that when it first come on, and it tell you there are more churches there per capita than any place in the country. And I'm going to tell you have these different statuses. In all of these churches, you're going to have people who are educated and people who are not educated, and the people who are well educated and well entrenched in these churches, and every denomination, and they actually practice. And again, when we look at the Bible, you will see that it is good and evil, and it tells you that that area is the Bible Belt?
+Oh, I want you to know, I'm one of those people that the church people that came up there to see her. I relocated from Sacramento, and I relocated to Phenix City, Alabama, and just across the river is Columbus, Georgia. And there is a movie called The Phenix City Story, and if you actually see this movie, you will see that when it first come on, and it tell you there are more churches there per capita than any place in the country. And I'm going to tell you have these different statuses. In all of these churches, you're going to have people who are educated and people who are not educated, and the people who are well educated and well entrenched in these churches, and every, every, every denomination, and they actually practice. And again, when we look at the Bible, you will see that it is good and evil, and it tells you that that area is the Bible Belt?
 
 [02:09:00] Art Bell:  
 It is the Bible Belt. Are you telling us that people in churches are practicing either black magic or witchcraft? Is that what you're saying?

@@ -830,7 +830,13 @@ I think since it stays centered on that frequency too, may be a cumulative effec
 True.
 
 [01:11:09] John Shepherd:  
-So you're not exposed to that same resonance or energy frequency bombarding yourself all the time-it's changing constantly. More like a natural background kind of signal would be.
+So you're not exposed to that same resonation or energy frequency bombarding your cells all the time-it's changing constantly.
+
+[01:11:18] Art Bell:  
+Right.
+
+[01:11:18] John Shepherd:  
+More like a natural background kind of signal would be.
 
 [01:11:22] Art Bell:  
 Wildcard line, you're on the air with John Shepherd, Michigan. Hi.

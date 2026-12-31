@@ -602,13 +602,13 @@ That is correct. And if they have a credit card, they can get the book from the 
 Yeah, you know, I had a piece. I still have a piece, and I don't say where it is either. And I must tell you, I had a lot of testing done on it, and the money for it, Linda Moulton Howe and myself split the costs of getting it tested. I mean, this doesn't it doesn't come from mid air. You've got if you've got a piece like this, you've got to yank the money out of your own pocket to get the testing done, and it's not cheap.
 
 [00:40:12] Roger Leir:  
-Exactly, and that's exactly what I've been doing since I started doing this until I my finances are not so good this morning.
+Exactly, and that's exactly what I've been doing since I started doing this until I- my finances are not so good this morning.
 
 [00:40:21] Art Bell:  
-Yeah, well, there you are.
+Yes, well, there you are.
 
 [00:40:22] Roger Leir:  
-They're kind of bad.
+When I woke up. They're kind of bad.
 
 [00:40:24] Art Bell:  
 Yeah, there you are. So that's the way it's done, folks, and you can help out by ordering some of this material and understand more as well. Anything else on the explosion in China, Whitley?
@@ -617,6 +617,12 @@ Yeah, there you are. So that's the way it's done, folks, and you can help out by
 Not yet. No, it'll be a few days before we get more because we have to go directly to the Chinese news sources, and there's there are language issues and so on and so forth.
 
 [00:40:48] Art Bell:  
+How do you think that-
+
+[00:40:48] Whitley Strieber:  
+We will.
+
+[00:40:49] Art Bell:  
 How do you think the Chinese government will handle this if they really do have something on their hands, as opposed to the way we and others have?
 
 [00:40:56] Whitley Strieber:  
@@ -1471,7 +1477,13 @@ Well, I think that's the initial idea that we're looking for ideas, and there ar
 I've heard that. Yes, that then you'd get a whole lot of-
 
 [01:53:09] James McCanney:  
-Then you get a lot of pieces. You know, and that's probably and they're on uncontrollable paths at that point. So I think the where we're going to end up with all this, my own futuristic projection, is that eventually we're going to detect these things far enough out with the search programs, and we're going to catalog enough of them to where we have say 95% of them cataloged.
+Then you get a lot of pieces.
+
+[01:53:11] Art Bell:  
+Yeah.
+
+[01:53:12] James McCanney:  
+And that's probably- and they're on uncontrollable paths at that point. So I think the where we're going to end up with all this, my own futuristic projection, is that eventually we're going to detect these things far enough out with the search programs, and we're going to catalog enough of them to where we have say 95% of them cataloged.
 
 [01:53:36] Art Bell:  
 Yes.
@@ -1618,7 +1630,16 @@ It's a long time.
 At the time, at the- hang on, just a second, please.
 
 [02:02:37] Art Bell:  
-Okay, no, you go right ahead. Obviously, he's in the middle of being called, and having to do his job.
+Okay, no, you go right ahead. Obviously, he's in the middle of being called, and-
+
+[02:02:44] James McCanney:  
+He's on duty.
+
+[02:02:44] Caller 1:  
+Yeah.
+
+[02:02:45] Art Bell:  
+Having to do his job.
 
 [02:02:46] Caller 1:  
 My sergeant, I got to talk to him for a second. But anyways, he said that it lasted about four minutes, and I didn't believe him at the time. But once you told me that a satellite went dead, it kind of made sense then.
@@ -1777,7 +1798,19 @@ Hey, Art. This is Carl. I'm listening to you on XM Satellite Radio channel 165.
 Yes, sir.
 
 [02:16:28] Caller 2 (Carl):  
-Truck driver, let me give you some air horn. Anyways, y'all were talking about the meteor showers, and I knew by listening to last night's show to be on the lookout for some meteors tonight. I saw one. It did not have any hang time at all. It fell like a stone straight down, and I was just wondering if you could ask your guest, does he have any good stories about buildings being damaged by meteors and why we don't hear more about them and how often that happens?
+Truck driver, let me give you some air horn. Anyways, y'all were talking about the meteor showers, and I knew by listening to last night's show to be on the lookout for some meteors tonight. I saw one. It did not have any hang time at all. It fell like a stone straight down.
+
+[02:16:46] Art Bell:  
+Huh.
+
+[02:16:47] Caller 2 (Carl):  
+And I was just wondering if you could ask your guest, does he have any good stories about buildings being damaged by meteors and why we don't hear more about them and how often that happens?
+
+[02:16:57] Art Bell:  
+And-
+
+[02:16:57] Caller 2 (Carl):  
+And-
 
 [02:16:57] Art Bell:  
 And I'm wondering even how many. Okay, good question. How many even make it to the ground, percentage wise?
@@ -2257,7 +2290,13 @@ Thank you, Professor and Mr. Bell. I've thought of this many times. I think it's
 Well, the asteroid belt is more like a very big donut with the majority of these objects, but they're moving in all types of orbits. They're not. Asteroid belt is kind of a misnomer.
 
 [02:43:46] Art Bell:  
-Well, I guess he was asking if one could somehow break free and
+Well, I guess he was asking if one could somehow break-
+
+[02:43:48] James McCanney:  
+But-
+
+[02:43:48] Art Bell:  
+Free and then-
 
 [02:43:49] James McCanney:  
 Right. But those objects are contained there. Well, for various astronomical reasons. But the point is, there are many errant asteroids that, in fact, are moving around the solar system. And yeah, those errant asteroids from that region could be Earth-crossing and potentially dangerous.

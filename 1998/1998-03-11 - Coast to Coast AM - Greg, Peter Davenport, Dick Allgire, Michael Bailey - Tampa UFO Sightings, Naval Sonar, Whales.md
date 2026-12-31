@@ -26,7 +26,7 @@ It's already begun?
 It's- I'll play it for you. They were blasting it out there today. We watched it and listened to it.
 
 [00:06:46] Art Bell:  
-All right. Is this before we do that? Is this big news? I presume since I sent you out on the ship all day long today, it must be big news in Hawaii.
+All right. Is this- before we do that, is this big news? I presume since they sent you out on a ship all day long today, it must be big news in Hawaii.
 
 [00:06:55] Dick Allgire:  
 This has been news for over a week because protesters have been going out in boats and throwing themselves in the water in the path of the boat. And there have been court cases. And yes, it's a story that we've been following here locally.
@@ -47,7 +47,7 @@ Well, I'll recap real briefly what I saw today.
 Fire away.
 
 [00:07:50] Dick Allgire:  
-265-foot research vessel, about 7 miles off the coast of the Big Island. The boat is called the Cory Chouest. My question is, Navy boats are not Navy boats, gray.
+265-foot research vessel, about 7 miles off the coast of the Big Island. The boat is called the Cory Chouest. My question is, Navy boats- are not Navy boats gray?
 
 [00:08:03] Art Bell:  
 Usually.
@@ -65,7 +65,7 @@ That's passive. Now, directly below the boat, they have a hole in the middle of 
 Oh.
 
 [00:08:53] Dick Allgire:  
-Underwater ceramic speakers, and they put out 195 decibels of frequency sonar waves.
+They're underwater ceramic speakers, and they put out 195 decibels of low-frequency sonar waves.
 
 [00:09:02] Art Bell:  
 My God.
@@ -311,10 +311,10 @@ But that was one of the first reports we received, and he had these things going
 Of course, for good reason, I guess. However, I did have a sonar operator on here, and you're about to say they fired a couple of ICBMs, right?
 
 [00:31:57] Peter Davenport:  
-Perhaps, perhaps.
+Perhaps.
 
 [00:31:58] Art Bell:  
-All right, now so it flares to ICBMs. Now I had a submariner on here, a sonar fellow, who was on a nuclear fast attack sub. He said not a boomer, but he said they would not fire ICBMs from the east to the west over a continental landmass. That is not something you would do.
+Perhaps. All right, now, so it's flares to ICBMs. Now I had a submariner on here, a sonar fellow, who was on a nuclear fast attack sub. He said not a boomer, but he said they would not fire ICBMs from the east to the west over a continental landmass. That is not something you would do.
 
 [00:32:16] Peter Davenport:  
 Yeah, and the direction that these objects were going-if they were ICBMs-the direction that they were going is still unclear to me. For the following reason: yesterday afternoon, a newspaper in Bermuda, halfway across the Atlantic, almost published an article that they had been informed by some source that the U.S. Navy had had a double test firing-two rockets at the same time-of D-5 Trident missiles. These are the heavy missiles that are carried on boomers.
@@ -374,19 +374,34 @@ From the east, they were coming at us, heading in a westerly direction.
 Uh-huh. So can you tell me how much time it took for this object to make its change of direction of flight? The pivot.
 
 [00:35:56] Danny Racine (recording):  
-Hey, the pivot wasn't more than kind of turned and was gone.
+I'd say the pivot wasn't more than a second.
+
+[00:36:00] Peter Davenport (recording):  
+Uh-huh.
+
+[00:36:00] Danny Racine (recording):  
+Just kind of turned and was gone.
 
 [00:36:04] Peter Davenport (recording):  
 Okay.
 
 [00:36:04] Danny Racine (recording):  
-And the second one continued at the same direction, same speed, and that's what kind of freaked me out because it looked like it was something on an angle, you know, at about a thirty degree, and was coming straight at us because they were both moving the same exact speed, direction. One left, left the signatures.
+And the second one continued at the same direction, same speed, and that's what kind of freaked me out because it looked like it was something on an angle, you know, at about a thirty degree, and was coming straight at us because they were both moving the same exact speed, direction.
+
+[00:36:19] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:36:19] Danny Racine (recording):  
+One left, left a signature.
 
 [00:36:22] Peter Davenport (recording):  
 Yeah.
 
 [00:36:22] Danny Racine (recording):  
-And then the other one kept moving, kept moving for about 15 seconds, and that one did the same exact turn and left the same exact-
+And then the other one kept moving, kept moving for about 15 seconds, and that one did the same exact turn and left the same exact- Gone.
+
+[00:36:31] Peter Davenport (recording):  
+Wow.
 
 [00:36:33] Peter Davenport:  
 So he is describing Danny Racine in Vero Beach, Florida.
@@ -1442,7 +1457,7 @@ Thank you.
 Take care. Let's go west of the Rockies. You're on the air with Michael Bailey in Hawaii. Where are you, please?
 
 [02:01:05] Caller 8:  
-In Manti, Washington.
+In Wenatchee, Washington.
 
 [02:01:06] Art Bell:  
 All right.

@@ -445,8 +445,11 @@ I would say that you don't have much to be worried about. Really, be very excite
 [00:39:20] Art Bell:  
 That does not surprise me.
 
+[00:39:22] Lindsey Williams:  
+Yes, the other-
+
 [00:39:22] Art Bell:  
-30%, huh?
+Thirty- 30%, huh?
 
 [00:39:23] Lindsey Williams:  
 Yes. The other day, I was with a medical professional in Mesa, Arizona. They said to me, "Chaplain Williams, have you heard about the new fungus that has emerged in the operating rooms of hospitals?" I said, "No." They said, "Doctors are talking very quietly. They're scared to death. It has spread to a number of operating rooms of hospitals across the country. There is no known disinfectant that will kill it. It is a microbial mutation." and something appeared about this in the Arizona Daily Sun just the other day. It says, "Fungus Emerges as a Major Health Hazard." That was on October the twentieth.
@@ -1044,10 +1047,10 @@ I'd say it's probably a safe bet. On the toll-free line, you're on the air with 
 Hello.
 
 [01:27:52] Art Bell:  
-Hello. Turn your radio off, ma'am. Turn your radio off.
+Hello. Turn your radio off, ma'am. Turn your radio off. Now-
 
 [01:27:56] Caller 6:  
-Okay. This. Okay.
+Okay, just a minute. Okay.
 
 [01:27:58] Art Bell:  
 All right. Where are you calling from?
@@ -1103,7 +1106,13 @@ So he came across the border from Tijuana, and after he finished, he said, "Why 
 All right, I promised heavy listener participation this hour. I better stick up to it. On the toll-free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there. No, you're not there. On the toll free line- make that first-time caller line. You're on with Lindsey Williams. Hi.
 
 [01:32:45] Caller 7:  
-Hello, all right. Hello. Make it through. Been listening to the program.
+Well, hello, Art.
+
+[01:32:47] Art Bell:  
+Hello.
+
+[01:32:47] Caller 7:  
+Make it through. Been listening to the program.
 
 [01:32:51] Art Bell:  
 Where are you?
@@ -1682,10 +1691,16 @@ Well, what I'm saying is,
 Well, you're not saying anything at all of value. I'm going to keep waiting. I know I'm going to give, I'm going to give him another chance. Give us something of value, or I'm going to -
 
 [02:02:05] Caller 16 (Craig):  
-Well, okay. I hear someone calling in from - sending a fax in from Portland. They - what they do is make a reference to the swine flu, which is a reference to the CIA putting a carcinogen in the pigs, so that -
+Well, okay. I hear someone calling in from - sending a fax in from Portland. They - what they do is make a reference to the swine flu, which is a reference to the CIA putting a -
+
+[02:02:19] Art Bell:  
+Oh, God.
+
+[02:02:19] Caller 16 (Craig):  
+Carcinogen in the pigs, so that they -
 
 [02:02:22] Art Bell:  
-Goodbye. Lindsey, that wasn't worth dealing with any further. If you had legitimate criticism, you know we're here to take that, and I allow it because this is an open forum. But that was just so much absolute baloney. I have nowhere. I have no idea where the guy was going.
+Yeah, goodbye. Lindsey, that wasn't worth dealing with any further. If you had legitimate criticism, you know we're here to take that, and I allow it because this is an open forum. But that was just so much absolute baloney. I have nowhere. I have no idea where the guy was going.
 
 [02:02:38] Lindsey Williams:  
 Now, may I give one?

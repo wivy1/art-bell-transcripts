@@ -48,8 +48,8 @@ Yeah, that's right.
 [00:17:34] Caller 1 (Nick):  
 You know what I'm saying?
 
-[00:17:35] Art Bell:  
-Yeah. Yeah. Oh no, Nick, you're absolutely correct. We didn't.
+[00:17:34] Art Bell:  
+Right. Yeah. Yeah. Oh no, Nick, you're absolutely correct. We didn't.
 
 [00:17:39] Caller 1 (Nick):  
 The main thing I wanted to get to, though, was that it's my opinion that until the policymakers, the decision makers, the bankers, all of those people, even the wealthy people, have to feel the effects of their decisions and their actions as most of the rest of America does; it is not going to work. In other words, if they have-
@@ -330,8 +330,8 @@ And I'm following up with the lady who was complaining about the CEO who's made,
 [00:32:50] Art Bell:  
 Okay, well, I know it's a good focus for people's anger. There's no question about it. But again, as I told the lady who called, it's such a fractional, tiny bit of, you know, it's a great place to focus popular anger, but and obviously we have to change it, and we are changing it, but it's not going to make any difference to the bigger picture.
 
-[00:33:13] Caller 5 (David):  
-This has happened with Washington Mutual. It's happened with all of the mortgage banks. There's so much rampant corruption in this country, and it's appalling.
+[00:33:10] Caller 5 (David):  
+Right. Now this happened- This has happened with Washington Mutual. It's happened with all of the mortgage banks. There's so much rampant corruption in this country, and it's appalling.
 
 [00:33:26] Art Bell:  
 Well, you know, I'm not going to disagree with that because I can't. But the bigger question now is, where do you think we're headed?
@@ -968,8 +968,8 @@ So that's yeah, the next shoe to fall.
 [02:15:12] Michael J. Panzner:  
 Yeah, I mean, I don't want to sit here, you know, but in a way, it's all happening at once. It's a long drawn out cycle. But if you're talking about where the sort of inflection points are right now, I think it's probably going to be on the commercial side. I think, especially with banks being their backs against the wall, I think there's going to be this notion that they have to do something now, and they can't do it because of political pressures. They can't really do it with people who have mortgages, so they're going to just nail the commercial side of things. So there's different incentives there, in terms of the second one. Well, you know, I'm aware of the stories. I think there are certainly interests that would want, if you like, this sort of I can't remember kind of a new world order thinking of a unified North America. Again, it goes against the grain of my belief of how things are going to play out. I don't see convergence. I don't see people coming together. I see people pulling apart. And currency unions are essentially the go you know go against the grain of that. And again, I talked earlier about the European Union, the euro. I think the euro is going to break apart, and I think you're going to see us go back to the sort of individual currencies. And I think even here in the U.S., I mean, once the dollar starts to lose faith, you'll find people using local forms of exchange. So
 
-[02:16:38] Art Bell:  
-Different monies, francs money. All right, Michael, hold it right there. We'll be right back.
+[02:16:37] Art Bell:  
+My God. Different monies, francs money. All right, Michael, hold it right there. We'll be right back.
 
 [02:16:43] Art Bell:  
 Good morning, everybody. My guest is Michael J. Panzner. His book, latest book, "When Giants Fall." Something you're going to want to look into. Nearly right away, I suggest you go up to Amazon, order it, and read. We'll be right back.

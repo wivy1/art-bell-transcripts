@@ -441,10 +441,16 @@ Maverick paleo maverick paleoanthropologists. Some of them believe that the chan
 Well, at this point, Bill, you could view this as an evolutionary partial leap within our lifetimes that we're seeing, or you could look at it as de-evolution. Which way are you looking at it?
 
 [01:09:29] William Louis McDonald:  
-Well, I'm seeing it as a little bit of both. It's de-evolution because we are primates, and primates are enormously social animals. The social order within primate kinship groups is how they've managed to survive for between 20 and 30 million years, and now all of a sudden, the key component in the survival of primates and apes and humans is suddenly being de-emphasized, and you can physiologically demonstrate how it's being de-emphasized as you scan the brain with MRIs, and these people are living in many cases, such as the children that are being raised in cages in you know Romania and Czechoslovakia, and Ohio. I mean, you know, the lifestyle is being reduced, the quality of life is being reduced for many of these people. Even as some of the savant types, like my father, were nurtured and given their own special place by industry, captains of industry took people like my father and gave them a special little environment where they could come up with some of the most amazing enhancements in microelectronics and in optical imaging. My dad did a lot of the top secret photo optical imaging and the electronic stuff that went into spy satellites. and And now he's 70 something years old. He's got both types of diabetes. He's having a very hard time, but he's managing to take some of this photo optical research that he did for spy satellites, and he's building gun sights that are going to be sold at both Walmart and straight to the Pentagon.
+Well, I'm seeing it as a little bit of both. It's de-evolution because we are primates, and primates are enormously social animals. The social order within primate kinship groups is how they've managed to survive for between 20 and 30 million years, and now all of a sudden, the key component in the survival of primates and apes and humans is suddenly being de-emphasized, and you can physiologically demonstrate how it's being de-emphasized as you scan the brain with MRIs, and these people are living in many cases, such as the children that are being raised in cages in you know Romania and Czechoslovakia, and Ohio. I mean, you know, the lifestyle is being reduced, the quality of life is being reduced for many of these people. Even as some of the savant types, like my father, were nurtured and given their own special place by industry, captains of industry took people like my father and gave them a special little environment where they could come up with some of the most amazing enhancements in microelectronics and in optical imaging. My dad did a lot of the top secret photo optical imaging-
+
+[01:10:58] Art Bell:  
+I understand.
+
+[01:10:58] William Louis McDonald:  
+And the electronic stuff that went into spy satellites. And now he's 70 something years old. He's got both types of diabetes. He's having a very hard time, but he's managing to take some of this photo optical research that he did for spy satellites, and he's building gun sights that are going to be sold at both Walmart and straight to the Pentagon.
 
 [01:11:18] Art Bell:  
-God, all right. You feel there is some kind of connection between autism and some of the gray alien groups operating?
+My God. All right. You feel there's some kind of connection between autism and some of the gray alien groups operating?
 
 [01:11:26] William Louis McDonald:  
 Well, now let's take a look at this before people go. Oh my God, he just fell off the deep end.
@@ -1033,7 +1039,7 @@ Yeah, hi. I have a question about autism. How is it diagnosed?
 Well, in every family, it's different. But for some families, the baby develops normally and then all of a sudden stops interacting with the parents, stops giving kisses, stops communicating, and acts either catatonic or starts jumping around like a little bug in a jar, and just not interacting or interfacing with the parents. So the parents see a change in the personality, or it's the development just ceases at a certain level, and the child just stops growing in all ways except physically. Parents normally notice there's a problem before the age of two, but then they have to fight with the state they live in. So their initial diagnosis is about two and a half. Then they have to apply for assistance. That takes another six months. Then the kid turns three, so then the whole process has to start all over again. And then finally, you get to your first speech therapy appointment and your first occupational therapy appointment. And if you found a neurophysiologist or a doctor who is qualified to diagnose autism, it speeds it up slightly. But generally, the child is almost four before the child starts to receive the help and the early intervention that the child should have received at the age of two.
 
 [02:18:43] Art Bell:  
-Carla, have you experienced something like this?
+Caller, have you experienced something like this?
 
 [02:18:45] Caller 10:  
 My son, actually, I took him to his pediatrician. You know, when he was younger, and he was like taking his hands, and he would like zone out and take his hands like he was instructing an orchestra.

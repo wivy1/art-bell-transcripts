@@ -198,7 +198,7 @@ Hello, Art. This is James.
 Hey, James.
 
 [00:25:17] Caller 5 (James):  
-Me and my fiance had some questions about draconians. We think.
+Me and my fiance had some questions about draconians. We think that we have one -
 
 [00:25:22] Art Bell:  
 Wait a minute. About you have questions about what?
@@ -904,7 +904,7 @@ We, a shuttle mission being forced to the ground by a meteor shower.
 Right?
 
 [01:33:11] Edward A. Dames:  
-And that has not happened. However, in the same vein, in terms of what I term the kill shot, that's not the term we use in the matrix, a matrix search term. It there we knew that there would be a pre a very large preceding solar flare that I call the shot across the bow, and then two weeks prior to that happening on your show, I said, Hey, this it's coming, it's coming, and then that's when that huge flare happened. You
+And that has not happened. However, in the same vein, in terms of what I term the kill shot, that's not the term we use in the matrix, a matrix search term. It there we knew that there would be a pre a very large preceding solar flare that I call the shot across the bow, and then two weeks prior to that happening on your show, I said, Hey, this it's coming, it's coming, and then that's when that huge flare happened. You asked me -
 
 [01:33:40] Art Bell:  
 It happened indeed, it sure did, and you confirmed that was the shot across the bow. Now, the following event and this event that we're waiting for the shuttle being forced to the ground by a meteor shower is still ahead of us somewhere, right?
@@ -1213,7 +1213,7 @@ Yeah, and that kind of leads into my question, which is, how do you determine if
 I won't call it a parallel universe. What we, in our business, we call an optimum trajectory. Some people are already on their optimum trajectory; they just know they don't need to be a remote viewer to do that. But people who are analytical types like myself, who think we know it all consciously, we don't know anything because we're not dealing with the higher mind. So we turn to the higher mind and we use the search term our name optimum trajectory, and then that tells us, hey, you need to be over here. Need to be doing this because that's your superconscious telling you, and it's your superior mind as opposed to your analytical mind, and it knows what's best for you, and that's how we make the determination as viewers.
 
 [02:01:02] Caller 12 (Melissa):  
-Okay, have you ever had an experience with remote viewing? And I don't know if it's like maybe astral traveling, crossing over into remote viewing, but of going of ever having any contact with anyone or speaking to anyone, I had that happen to me one time, and I both astral travel and remote view, but to where I actually
+Okay, have you ever had an experience with remote viewing? And I don't know if it's like maybe astral traveling, crossing over into remote viewing, but of going of ever having any contact with anyone or speaking to anyone, I had that happen to me one time, and I both astral travel and remote view, but to where I actually went back in time.
 
 [02:01:22] Edward A. Dames:  
 Yes, and that's that those are out-of-body experiences and astral travel, and that's not what we do in our profession. Remote viewing is an information collection skill. It's a skill, and astral travel, out-of-body experiences are very real. But that's not what we're in the business to do. And yes, I have had those experiences, and they're quite wonderful.
@@ -1315,7 +1315,7 @@ Actually, it was 8.0. 8.0.
 Okay, they've downgraded it a bit then.
 
 [02:06:24] Art Bell:  
-No, no, no, no, no, no. That's upgrading, sir. And 8.0's not downgrading. It's upgrading. If you
+No, no, no, no, no, no. That's upgrading, sir. And 8.0's not downgrading. It's upgrading. If you consider it that way.
 
 [02:06:31] Caller 15 (Missing Learjet Tim):  
 Okay, I was just on the IRIS site. That's the worldwide one, and they've got it. They keep changing a bit as the time goes on, but they've got it at a 7.6 now. That's what they're. That's what's on the website.

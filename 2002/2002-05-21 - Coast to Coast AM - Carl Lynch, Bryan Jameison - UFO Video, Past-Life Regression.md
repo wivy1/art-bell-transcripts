@@ -2093,13 +2093,37 @@ Yes, I have.
 Oh.
 
 [01:59:59] Bryan Jameison:  
-And they're a little amazed. They're amazed that they're back here. You know, yeah. I find the Hindu concept, at least my understanding of it. I haven't seen a lot to back that up. Not in my work, anyway. But yes, I forget people that were Hindus in past lives. Well, I forget a few people that were Hindus in this lifetime.
+And they're a little amazed.
+
+[02:00:00] Art Bell:  
+They're amazed.
+
+[02:00:01] Bryan Jameison:  
+That they're back here. You know, yeah. I find the Hindu concept, at least my understanding of it. I haven't seen a lot to back that up. Not in my work, anyway. But yes,
+
+[02:00:15] Art Bell:  
+So-
+
+[02:00:15] Bryan Jameison:  
+I've regressed people that were Hindus in past lives.
+
+[02:00:18] Art Bell:  
+Well, the-
+
+[02:00:19] Bryan Jameison:  
+I've regressed a few people that were Hindus in this lifetime.
 
 [02:00:22] Art Bell:  
-Well, the Hindus wouldn't be the only ones with a shocked expression on their face, right? If there are a lot of Christians, for sure.
+Well, the Hindus wouldn't be the only ones with a shocked expression on their face, right? If-
 
-[02:00:31] Bryan Jameison:  
-There was one poor woman. I mean, she was a she was about 400 years ago. She was a novitiate. She was in a convent.
+[02:00:26] Bryan Jameison:  
+Oh, no.
+
+[02:00:27] Art Bell:  
+There are a lot of Christians.
+
+[02:00:28] Bryan Jameison:  
+For sure. Yeah. There was one poor woman. I mean, she was a she was about 400 years ago. She was a novitiate. She was in a convent.
 
 [02:00:41] Art Bell:  
 Yes,
@@ -2450,7 +2474,7 @@ Probably so.
 Listen, I would think that one of the main things that would be freshest in any prior life would, and certainly, a death. You know, there are what is it, a birth and death and marriage and children, and there are certain real high point spikes in a person's life, and the last big spike would have been their death, and so that would be probably right up front when you begin to explore a person's past life. I mean, you're starting with when it ended, aren't you?
 
 [02:18:52] Bryan Jameison:  
-No, no, no, no, no. What I found is that no, I just jump over that. We go before the death, and quite frankly, the death is usually not the big deal. About 80% of the people I've worked with, their death was caused by just being worn out. They were ready to go. They were tired. They'd done whatever they came in to do, and they were out of here. There was no longer a reason for them to stay in the body, and so the death is not necessarily a big dramatic event. There are those cases where it is. I mean, getting beheaded is not. That's going to leave an impression on you, but we don't pick it up at that point. You go back before the trauma, and then come into it from the other side, before all the defenses were there and all that, and deal with it at that level.
+No, no, no, no, no. What I found is that no, I just jump over that. We go before the death, and quite frankly, the death is usually not the big deal. About 80% of the people I've worked with, their death was caused by just being worn out. They were ready to go. They were tired. They'd done whatever they came in to do, and they were out of here. There was no longer a reason for them to stay in the body, and so the death is not necessarily a big traumatic event. There are those cases where it is. I mean, getting beheaded is not. That's going to leave an impression on you, but we don't pick it up at that point. You go back before the trauma, and then come into it from the other side, before all the defenses were there and all that, and deal with it at that level.
 
 [02:19:37] Art Bell:  
 But that trauma could still be the source of a lot of trouble in the present life. Yes.

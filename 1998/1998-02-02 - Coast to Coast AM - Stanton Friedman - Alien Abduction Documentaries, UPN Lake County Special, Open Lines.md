@@ -329,13 +329,25 @@ Yes, Tim.
 I was just wondering when you might have Stephen King on the program.
 
 [00:28:54] Art Bell:  
-I would love to have Stephen King. Yes, would I? So I can't tell you when. I'm not in contact with.
+I would love to have Stephen King.
+
+[00:28:57] Caller 6 (Tim):  
+Yeah, so would I.
+
+[00:28:59] Art Bell:  
+So I can't tell you when. I'm not in contact with Stephen-
 
 [00:29:01] Caller 6 (Tim):  
-Have you ever had any conversation with him?
+Yeah. Have you ever had any conversation with him?
 
 [00:29:03] Art Bell:  
-I have not. No. No. Nope.
+I have not. No.
+
+[00:29:04] Caller 6 (Tim):  
+No?
+
+[00:29:04] Art Bell:  
+Nope.
 
 [00:29:05] Caller 6 (Tim):  
 Well, that would be a really great show.

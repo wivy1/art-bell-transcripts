@@ -104,13 +104,16 @@ Yep, let me do this at the beginning too. Anybody out there with a tape recorder
 Oh sure, anyone can try it, and you'll get the same thing. You know, it was amazing. I was on the San Diego news this morning talking about all of this, and they had they took some emails in, and we got an email in from an audio engineer who said, well, you know, this stuff is very easy to fake. You can just tweak the sound and you know cut and paste words here and there. And
 
 [00:13:24] Art Bell:  
-Look, I warranty that's not going on. I've reversed myself. I know. I know. It's the exact thing, and anybody who doesn't believe it ought to shut their mouth, save their email and/or fax paper for me, and just try it before you open your mouth.
+Look, I warranty that's not going on. I've reversed myself. I know. I know. It's the exact thing, and anybody who doesn't believe it ought to shut their mouth, save their email and/or fax paper
 
-[00:13:39] Art Bell:  
-Oh, yeah.
+[00:13:37] David John Oates:  
+Yep.
 
-[00:13:40] David John Oates:  
-I can assure you these are straight backwards. I've not touched the tracks at all. If I was to do that, I would have been rejected as a fraud ages ago. You know, you cannot say this is David Oates faking the tracks.
+[00:13:37] Art Bell:  
+For me, and just try it before you open your mouth.
+
+[00:13:39] David John Oates:  
+Oh, yeah. I can assure you these are straight backwards. I've not touched the tracks at all. If I was to do that, I would have been rejected as a fraud ages ago. You know, you cannot say this is David Oates faking the tracks.
 
 [00:13:56] Art Bell:  
 That's right.
@@ -1142,13 +1145,13 @@ Oh, I'd like to hear that.
 One is, "Art, I really think voice reversal is a useful tool, but when used with so much bias, I think you guys lose all your credibility. How come no coverage on the new head of the Gestapo, Ken Starr, Slick Willie detractors? Is this not America? What about equal rights? Tit for tat. John." John, did you really mean tit for tat? I guess he did. So, you know, David, I think I also detect in your voice a bias against Clinton. You don't like Clinton.
 
 [01:03:23] David John Oates:  
-Well, interesting question. You know, I did like Clinton when he first came into office. Sure, I supported him tremendously. I have become to dislike him doing these reversals on him the last month. So,
+Well, interesting question. You know, I did like Clinton when he first came into office. Sure, I supported him tremendously. I have become to dislike him doing these reversals on him the last month. So-
 
-[01:03:40] Art Bell:  
-Well, all right. And here's the other side of it.
+[01:03:39] Art Bell:  
+Okay. Well, all right. And here's the other side of it.
 
 [01:03:41] David John Oates:  
-I admit that.
+Yeah, I admit that.
 
 [01:03:42] Art Bell:  
 The other side of it. "Hi, Art. Listening to David Oates and the Clinton reversals, I am reminded once again of Mark Russell's observation: quote, 'If you have to make up things about this president, you're just not paying attention.' End quote. In this case, David Oates is not making anything up."
@@ -2078,13 +2081,19 @@ Yeah, right.
 Right.
 
 [01:42:48] David John Oates:  
-That's exactly correct, and that's not what happened. I had a lot of trouble with this.
+That's exactly correct, and that's not what happened. I had-
+
+[01:42:51] Art Bell:  
+That's right.
+
+[01:42:51] David John Oates:  
+I had a lot of trouble with this.
 
 [01:42:53] Art Bell:  
 That's right.
 
 [01:42:53] David John Oates:  
-I had a real lot of trouble with it.
+I had a real lot of trouble with it because-
 
 [01:42:55] Art Bell:  
 No, no, no, no. A good demonstration, actually.
@@ -2120,7 +2129,7 @@ And back what she says in a very clear English statement: I'm that person. I'm i
 Not only is it clear as day, but it's got that ethereal little sound to it too.
 
 [01:44:37] David John Oates:  
-Yep. And let's run that whole track backwards, and you'll hear the gibberish first, followed by this very clear phrase right in the middle of the-
+Yep. And let's run that whole track backwards, and you'll hear the gibberish first, followed by this very clear phrase right in the middle of the gibberish.
 
 [01:44:46] Art Bell:  
 All right, so it's the whole thing.
@@ -2128,8 +2137,20 @@ All right, so it's the whole thing.
 [01:44:48] David John Oates:  
 Yep.
 
-[01:44:48] Art Bell:  
-Oh my! All right, so the gibberish, gibberish, gibberish, and then I'm that person, clear as can be.
+[01:44:58] Art Bell:  
+Oh my!
+
+[01:44:59] David John Oates:  
+Okay.
+
+[01:44:59] Art Bell:  
+All right, so the gibberish, gibberish, gibberish, and then I'm that person, clear as
+
+[01:45:03] David John Oates:  
+Yep.
+
+[01:45:03] Art Bell:  
+Can be.
 
 [01:45:04] David John Oates:  
 Yep, exactly correct. Exactly how reverse speech works. This is a, you know what? Actually, here's a reversal that actually describes what reverse speech is. This is actually me. This is back in 1988 when I was really thrust into this. I'd pretty well worked out what it was in, and I'm at a conference and I'm saying, you know, I've suddenly been thrust into this role where I have people coming to me saying, David, I want to know what's going inside my head. Been suddenly thrust into this role where I have people coming to me and saying, David, I want to know what's going on inside my head, and I think, honey, how you complementarity here, contextual relationship. Right at the words where I say all I do is play tapes backwards, there's a reversal on that that says look at that. Then the little bit of gibberish followed by all I am inside. Two statements here. Look at that. A fraction of gibberish. All I am inside.

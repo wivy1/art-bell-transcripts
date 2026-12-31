@@ -137,7 +137,7 @@ Can you imagine a process that could accomplish that?
 Not anything that can be done in matter of a few hours. I just can't envision it. It's taken me weeks to do it, and I mean weeks. I'm boiling bone with lye and then scraping and cleaning and sanding, sawing. Really, not easy to do.
 
 [00:16:17] Art Bell:  
-Yes, doctor. I recall when I was very young, I had a project in school. I decided I was going to get a bird and boil its flesh away and take in its bone structure as a project for school. And I boiled that poor dead bird for so many hours until my mom finally made me stop. So I'm sympathy with that. It's very difficult.
+Yes, doctor. I recall when I was very young, I had a project in school. I decided I was going to get a bird and boil its flesh away and take in its bone structure as a project for school. And I boiled that poor dead bird for so many hours until my mom finally made me stop. So I'm in sympathy with that. It's very difficult.
 
 [00:16:38] John Altshuler:  
 Is and yet we find these animals within a relatively few number of hours perfectly excuse me perfectly alive, then dead with clean bones. That is an enigma.
@@ -218,7 +218,7 @@ No, but there's a piece of a cloud, and he said that each cloud that he was caug
 So, probably not the cults then.
 
 [00:24:08] John Altshuler:  
-Well, you know, there may be a number of cases, but what I'm really trying to come down to is how do you explain those that are not explainable? There are those that are killed by sacrifice. There are those that have been killed by electrocution. There are those animals that have been killed by predators, for sure. There are those animals that die of natural diseases like blight and other infections. There are conditions that occur in cattle. What about those cases where none of these cases?
+Well, you know, there may be a number of cases, but what I'm really trying to come down to is how do you explain those that are not explainable? There are those that are killed by sacrifice. There are those that have been killed by electrocution. There are those animals that have been killed by predators, for sure. There are those animals that die of natural diseases like bloat and other infections. There are conditions that occur in cattle. What about those cases where none of these takes place?
 
 [00:24:41] Art Bell:  
 Yes. I take it then, in the last few years, you are frequently called when one of these comes up. You mentioned going once to Oklahoma. Do you generally get there far after the fact, too much after the fact, to come to good conclusions? Or
@@ -244,10 +244,16 @@ And I asked the doc, as it were, could you tell me how you find this case out af
 
 And I said, Well, would you mind showing me the slides so I could look at them? Because they're fairly typical when you have a volvulus, and you have changes that are pretty indicative of that kind of catastrophic event in the bowel, and his reply to me was not unexpected. Well, we incinerated the animal; we didn't take it. And I said, well, why not? Because in my experience, I always take tissues, always, to try and establish what I see with my eyes in gross examination, to substantiate the gross examination by microscopic evaluation as well.
 
-And his reply to me was, we didn't need to. We saw that the animal died of volvulus, torsion of the bowel, and there was no need to take microscopic tissue or take sections for microscopic evaluation. Now that would surprise me a little bit from a neophyte veterinary pathologist, but it's shock coming from Germany.
+And his reply to me was, we didn't need to. We saw that the animal died of volvulus, torsion of the bowel, and there was no need to take microscopic tissue or take sections for microscopic evaluation. Now that would surprise me a little bit from a neophyte veterinary pathologist, but a shock coming from the chairman of the department.
 
 [00:28:41] Art Bell:  
-When you talk to somebody like that, do you in essence hear an echo of your own self in 1967?
+When you talk to somebody like that-
+
+[00:28:44] John Altshuler:  
+Yes.
+
+[00:28:44] Art Bell:  
+Do you in essence hear an echo of your own self in 1967?
 
 [00:28:52] John Altshuler:  
 Absolutely, unquestionably, absolutely. I think you hit the nail squarely on the head.
@@ -400,7 +406,13 @@ Is this or both of these areas, in your view, the animal mutilations and the hum
 I plan to continue the research, and I. What I really have pointed out earlier is that I am allowing people, the audience, you and others, to reach your own conclusion regarding the relationship between these events and the possibility of unknown factors, including UFO factors. I'm not expressing my own conclusions in this regard. That those are mine, and should not be.
 
 [00:41:57] Art Bell:  
-All right. Yeah. Yeah. Let me try this angle of attack. In the investigations that you've done of animal mutilations, how frequently have there been connected observations or reports of UFO activity?
+All right.
+
+[00:41:58] John Altshuler:  
+Yeah.
+
+[00:41:58] Art Bell:  
+Yeah. Let me try this angle of attack. In the investigations that you've done of animal mutilations, how frequently have there been connected observations or reports of UFO activity?
 
 [00:42:13] John Altshuler:  
 I can't give you percentages, but out of the ones that have been currently unexplained, that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
@@ -527,13 +539,13 @@ And these are not easy, but they're essential, especially when you get into repo
 Well, have the animal carcasses in the cases where there was allegedly it was dropped, are they typically in a condition you would expect a carcass to be in that was dropped from say 5,000 feet?
 
 [00:54:34] John Altshuler:  
-When it's dropped, I assume it's probably left out fairly fully.
+They're not dropped. I assume they're probably let down fairly slowly.
 
 [00:54:37] Art Bell:  
 All right.
 
 [00:54:38] John Altshuler:  
-They're not multi fractured. Their carcasses with bones broken from head to toe. The reports that I'm aware of, and I'm aware of two of them, that the animals have been dropped down, not just plucked, but have been dropped down.
+They're not multi-fractured carcasses with bones broken from head to toe. The reports that I'm aware of, and I'm aware of two of them, that the animals have been dropped down, not just plucked, but have been dropped down.
 
 And in one case that I know during therapy, the witness actually saw killing and torturing of the animal and described it with some emotion in terms of torturing of the animal. And you know, I don't know whether to believe that or not. I see the tape. You know, it's possible. I'm not denying that it could well be true, but I'm not saying that I know for sure it is.
 
@@ -1039,7 +1051,7 @@ No, I don't really. I've heard about these mutilations for years, but has anythi
 All right. Thank you. Well, in a sense, I guess the answer would be yes. We've already commented on some of the scoop marks that have been observed on people who have claimed to be abducted. Is there anything beyond scoop marks that is to be observed, doctor, about human abductions?
 
 [01:29:33] John Altshuler:  
-Yes, there are. I'd like to just have one quick editorial comment on the lady comment. I think one of the questions that that has come to her mind is if mutilations have occurred, do humans have a resulted in human death? Because that's more frequently what one would think of.
+Yes, there are. I'd like to just have one quick editorial comment on the lady comment. I think one of the questions that that has come to her mind is if mutilations have occurred to humans, have they resulted in human death? Because that's more frequently what one would think of.
 
 [01:29:54] Art Bell:  
 Well, have we found any in the middle of fields, doctor?

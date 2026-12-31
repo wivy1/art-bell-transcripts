@@ -1355,13 +1355,7 @@ Discredited.
 Yeah, I was.
 
 [01:28:19] Howard Bloom:  
-And why-
-
-[01:28:19] Art Bell:  
-Why?
-
-[01:28:19] Howard Bloom:  
-And did you wonder why in the world that strange thing had happened?
+And why- and were- did you wonder why in the world that strange thing had happened?
 
 [01:28:23] Art Bell:  
 Are you suggesting that Iran was behind the whole damn thing?
@@ -2475,14 +2469,14 @@ Yes.
 [02:21:31] Caller 16:  
 And you were talking about microwaves and all that. But then again, you know, what good would any of them do if you know hijackers can come in, terrorists can come in, hijack a plane, and go through a building? And one last thing, I want to-
 
+[02:21:43] Howard Bloom:  
+Or go through a nuclear
+
+[02:21:44] Art Bell:  
+All right, How-
+
 [02:21:45] Howard Bloom:  
-Or go through a nuclear power plant or something
-
-[02:21:46] Art Bell:  
-All right, Howard.
-
-[02:21:46] Howard Bloom:  
-Of the sort.
+Power plant or something of the sort.
 
 [02:21:46] Art Bell:  
 Yeah, that's a couple of good questions, really. Some-

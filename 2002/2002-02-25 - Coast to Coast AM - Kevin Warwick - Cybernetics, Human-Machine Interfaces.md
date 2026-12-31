@@ -298,13 +298,13 @@ Yeah, they are enormous. I think on the one hand you get the positives that anyt
 Which would be done, accomplished through a computer interface, right?
 
 [00:23:08] Kevin Warwick:  
-You go.
+You go. We're back to that one again.
 
-[00:23:09] Art Bell:  
-We're back to that one again. Oh, it would be though, right?
+[00:23:11] Art Bell:  
+Oh, it would be though, right?
 
 [00:23:12] Kevin Warwick:  
-Sure, sure, sure.
+Oh yeah, sure, sure, sure.
 
 [00:23:14] Art Bell:  
 In other words, from your chip to the computer to another person's chip.
@@ -1059,7 +1059,10 @@ Okay. Three quick points, and I'll take my answers off the air. Number one, woul
 [01:16:07] Art Bell:  
 Good point.
 
-[01:16:07] Caller 1:  
+[01:16:08] Kevin Warwick:  
+Yep.
+
+[01:16:08] Caller 1:  
 Number two, would each chip would obviously have its own signal? So could other companies buy this, like your email account, and you're constantly getting like pop-ups from other companies, almost commercials in your brain.
 
 [01:16:23] Art Bell:  
@@ -1117,7 +1120,7 @@ Holy mackerel!
 Way to go!
 
 [01:20:39] Art Bell:  
-All right, here we go again. Western Rockies, you are on the air with Professor Warwick. Hello.
+All right, here we go again. West of the Rockies, you are on the air with Professor Warwick. Hello.
 
 [01:20:45] Caller 2:  
 Yeah, I have a quick question. What I was wondering what the professor thought the possibilities would be with a chip hooked up to your nervous system and your brain. The possibilities of eavesdropping by individuals, or even controlling thoughts, or even controlling your actions if it's hooked up to your nervous system, what would be is that possible? Would that be if you were on a network?
@@ -1198,7 +1201,7 @@ Well, maybe we'll have another one in five years' time. I mean, technically, we'
 That's a very good point. First-time caller line, you are on the air with Professor Warwick in Great Britain. Hello.
 
 [01:27:25] Caller 3:  
-Professor Warwick, I felt kind of a shock to actually find out to you. It's an honor.
+Professor Warwick, Art Bell, kind of a shock to actually find out to you. It's an honor.
 
 [01:27:30] Art Bell:  
 Where are you, sir?
@@ -1276,7 +1279,13 @@ I was wondering if the professor intends for his thoughts and experiences to be 
 Yeah. Well, I think it is a two-way process. I mean, what it means. I mean, in my case, it'll be feelings and movements and sensing and that sort of thing. Well, it will be uploadable to the computer for sure. What it means from then on, unless it's downloaded into somebody else, whether it means anything to the computer. But certainly one of the things we want to do is to store sequences of signals associated with particular events. But
 
 [01:34:26] Caller 4:  
-And if those again are readable by other people, I mean, isn't then storeable? Isn't that essentially immortality?
+And if those again are readable by other people, I mean, isn't- and then storable-
+
+[01:34:31] Kevin Warwick:  
+Yeah.
+
+[01:34:32] Caller 4:  
+Isn't that essentially immortality?
 
 [01:34:35] Kevin Warwick:  
 Oh, that's a nice feeling. Yeah, I guess it is. What it actually means, though, I mean, it is storing you electronically in a particular way. What it actually means physically, in any sense, no idea. But you're right, it is. Yeah.
@@ -1325,6 +1334,9 @@ And I have a few questions, actually. First of all, I'm wondering how you think 
 
 [01:37:13] Art Bell:  
 That's a good point.
+
+[01:37:14] Kevin Warwick:  
+Yep.
 
 [01:37:15] Caller 5:  
 Seems like you could also. It just like you wouldn't have schools anymore. You wouldn't need them. You wouldn't. There would be no colleges anymore.
@@ -1381,10 +1393,10 @@ Okay, yeah, I'm in Canada.
 Canada. All right.
 
 [01:40:04] Caller 6:  
-I just have a question for you. I realize what your suggestion is great for humanity and mankind, but my theory being we all know what governments do. What happens when governments absorb this technology, and turn around and start implanting newborn children so they can monitor every move they do? Like we've just lost freedom, and they're going to do it. Don't just listen up here. All right.
+I just have a question for you. I realize what your suggestion is great for humanity and mankind, but my theory being we all know what governments do. What happens when governments absorb this technology, and turn around and start implanting newborn children so they can monitor every move they do? Like we've just lost freedom, and they're going to do it. And I'll just listen off the air. Thank you.
 
-[01:40:32] Art Bell:  
-All right. Yeah. Look, his question really is a good one, and I don't know whether you have been approached by your own government or any other. But as this research continues, it is inevitable, is it not?
+[01:40:31] Art Bell:  
+All right. All right. Yeah. Look, his question really is a good one, and I don't know whether you have been approached by your own government or any other. But as this research continues, it is inevitable, is it not?
 
 [01:40:45] Kevin Warwick:  
 Yeah, I have had a couple of governments contact me more as a fact-finding exercise, I guess. But I suppose looking at the potential and so on, it is difficult with sort of present-day liberties to think of in the Western world, at least, governments imposing the technology on people. But one can imagine that there are some regimes where it's not so much of a problem, I have to say I get lots of emails from people already claiming to be implanted. My guess is that 99% of them are not realistic, but quite a high proportion claim that it's the CIA or something like that, FBI that has implanted them.
@@ -1429,10 +1441,10 @@ Yeah, well, I'm expecting quite a few when the next experiment goes ahead in the
 All right. What is your email address?
 
 [01:44:01] Kevin Warwick:  
-Okay, all baby letters, kw at cyber, c-y-b-e-r, dot r-d-g dot a-c dot u-
+Okay, all baby letters, kw at cyber, c-y-b-e-r, dot r-d-g dot a-c dot u-k.
 
 [01:44:15] Art Bell:  
-I'm going to read this back, folks. That's k-w. Correct me if I'm wrong here.
+Okay, I'm going to read this back, folks. That's k-w. Correct me if I'm wrong here.
 
 [01:44:21] Kevin Warwick:  
 Yep.

@@ -247,7 +247,10 @@ Isn't it kind of like slamming a fly with a hammer?
 [00:29:08] Barry Taff:  
 No, it's like hitting a fly with a howitzer.
 
-[00:29:11] Art Bell:  
+[00:29:10] Art Bell:  
+Howitzer, huh?
+
+[00:29:11] Barry Taff:  
 It's a little more appropriate.
 
 [00:29:13] Art Bell:  
@@ -272,7 +275,7 @@ Oh yeah, we were there.
 Okay.
 
 [00:30:52] Barry Taff:  
-I was there, and we- he bent some keys, and the most impressive thing was not him holding a key and bending it, you know, someone else's key, but stroking the key, putting the key down where he wasn't even near it, and the key kept bending and broke independently of, you know-
+I was there, and we- he bent some keys, and the most impressive thing was not him holding a key and bending it, you know, someone else's key, but stroking the key, putting the key down where he wasn't even near it, and the key kept bending and broke independently of, you know, Geller.
 
 [00:31:06] Art Bell:  
 What? The key broke?
@@ -281,10 +284,10 @@ What? The key broke?
 Broke, snapped, right.
 
 [00:31:09] Art Bell:  
-Snapped. Right.
+Snapped.
 
-[00:31:11] Barry Taff:  
-And that was impressive, and I guess, you know, anything could be faked, but with- he did some other things there, but that impressed me because-
+[00:31:10] Barry Taff:  
+Right. And that was impressive, and I guess, you know, anything could be faked, but with- he did some other things there, but that impressed me because-
 
 [00:31:19] Art Bell:  
 Well, I would take it at UCLA, you would have fairly tight controls. I mean, some I can't imagine a trick that could snap a key.
@@ -771,7 +774,7 @@ Yes, but I think the last I talked to her, I remember she said that nothing had 
 Well, we cover the nation like a great blanket, and just in case she is out there and can get to a fax machine, I would very much appreciate it, Mrs. B, if you're listening, because we have promoted this show. Fax me a phone number, which I will keep to myself, and we will call you. We are at area code. My fax number is area code 702-727-8499. Again, 702-727-8499. It would be interesting to speak with her. All right, doctor. So that is The Entity case, but by no means this is where you shocked me last time. By no means was it necessarily the wildest, was it?
 
 [01:10:55] Barry Taff:  
-No. Up until that time, of course, it was. But since then, we've had cases that dwarf The Entity case. One in particular, which we call the San Pedro case or An Unknown Encounter, as the video is going to be called.
+No. Up until that time, of course, it was. But since then, we've had cases that dwarf The Entity case. One in particular, which we call the San Pedro case or An Unknown Encounter, as the video is going to be called. And-
 
 [01:11:10] Art Bell:  
 Oh. Oh. There's going to be a video.
@@ -1576,7 +1579,19 @@ We only bring that in if a case warrants it.
 I understand. All right, Wildcard Line, you're on the air with Doctor Taff. Hello.
 
 [02:07:06] Caller 2:  
-Hi, Art. Hi, Doctor Taff. This is the genetically submutated human being abandoned from being nonusable from the ETS. Yeah, I believe from various books I've read, Barry, that there's a constant flow of star people of different origins that engage in warfare and simultaneous genetic experiments. 70% of the 77% of the ghost experiences, I think, are due to ET-related experiences.
+Hi, Art.
+
+[02:07:07] Art Bell:  
+Hi.
+
+[02:07:07] Caller 2:  
+Hi, Doctor Taff. This is the genetically submutated human being abandoned from being nonusable from the ETs.
+
+[02:07:13] Barry Taff:  
+Uh-huh.
+
+[02:07:16] Caller 2:  
+Yeah, I believe from various books I've read, Barry, that there's a constant flow of star people of different origins that engage in warfare and simultaneous genetic experiments. 70% of the- 77% of the ghost experiences, I think, are due to ET-related experiences.
 
 [02:07:35] Art Bell:  
 Well, that's what we were discussing earlier: whether there was a relationship, and the doctor apparently feels there is some kind of relationship, or if at least at the level of the energies that are utilized, correct?
@@ -1705,7 +1720,13 @@ Yeah, I remember hearing about that.
 Is there a lot of cases of actually seeing a physical manifestation of yourself?
 
 [02:12:32] Barry Taff:  
-Oh yeah, we had a case in 1992 in the Lincoln Heights area where they were seeing the young child was- the family saw the child when they knew where he was over to the left and they saw him over to the right, and he wasn't even home. They saw him running around. That's a doppelganger.
+Oh yeah, we had a case in 1992 in the Lincoln Heights area where they were seeing the young child was- the family saw the child when they knew where he was over to the left and they saw him over to the right, and he wasn't even home. They saw him running around.
+
+[02:12:48] Caller 6 (Jake):  
+So-
+
+[02:12:48] Barry Taff:  
+And that's a doppelganger.
 
 [02:12:50] Caller 6 (Jake):  
 The one you talked about before was on the phone, right?
@@ -1726,10 +1747,22 @@ Is there ever any interaction with the visual?
 Oh yeah, they sometimes they actually think it's the real child, the real person, and they don't even know it until it disappears on them.
 
 [02:13:15] Caller 6 (Jake):  
-Well, when you were talking about the one where the girl was heard on the phone, you said that they spoke to her and she responded.
+Well, when you were talking about the one where the girl was heard on the phone-
+
+[02:13:18] Barry Taff:  
+Right.
+
+[02:13:19] Caller 6 (Jake):  
+You said that they spoke to her and she responded, or-
 
 [02:13:21] Barry Taff:  
-Yeah, they spoke to her, heard her voice. She talked to them. She knew every little detail about her double.
+Yeah.
+
+[02:13:21] Art Bell:  
+Yeah.
+
+[02:13:21] Barry Taff:  
+They spoke to her, heard her voice. She talked to them. She knew every little detail about her double life.
 
 [02:13:24] Caller 6 (Jake):  
 Is there that kind of interaction with the visual too?

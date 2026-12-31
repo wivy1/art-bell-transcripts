@@ -1222,10 +1222,10 @@ I know I've heard this song with reference to something else.
 I just know it.
 
 [02:14:56] Art Bell:  
-Anyway,
+Anyway, we'll continue with our caller in a moment. Stay right where you are.
 
-[02:14:58] Art Bell:  
-We'll continue with our caller in a moment. Stay right where you are. All right, back now to my caller from Seattle, and sir, no, it's true. Even people who come here to visit this country basically are entitled to the same freedoms that we enjoy as citizens.
+[02:15:07] Art Bell:  
+All right, back now to my caller from Seattle, and sir, no, it's true. Even people who come here to visit this country basically are entitled to the same freedoms that we enjoy as citizens.
 
 [02:15:19] Caller 5:  
 Yeah, I just, to be honest with you, I've honestly never been confronted by people with machine guns, with, and there was no provocation. You know what I'm saying? For them to be standing there like that.

@@ -177,7 +177,7 @@ Okay, sir, you're kind of proving my point. There's nothing good you can say abo
 Yeah, well, it was. I will grant you this: that it was traumatic seeing you know the last of the troops being taken off the roof of the embassy. You know.
 
 [00:15:21] Art Bell:  
-Sure.
+Sure was.
 
 [00:15:21] Caller 1 (Richard):  
 I can still remember that. You know, when we finally pulled out, and the other people yelling, "Take me!" It was that was a sad thing. Yeah, yeah. You know that that was dramatic, very dramatic. But
@@ -237,7 +237,7 @@ Hello.
 My name is John. I live in Oregon.
 
 [00:19:20] Art Bell:  
-Yes, John. Not a lot of time to the bottom of the hour here, so let her.
+Yes, John. Not a lot of time to the bottom of the hour here, so let her rip.
 
 [00:19:23] Caller 3 (John):  
 Well, I have a ghost story for you. Two winters ago, I was working graveyard at a gas station, and I was living with my uncle at the time. And I get a call about one in the morning, and he was like, "Is there someone in your room?" And I said, "No." And he said, "It sounded like someone was thrashing it apart." He didn't have the key, so he wasn't able to get in the room. So I can hear him shouting and, you know, "Hey, who's in there?" And I was totally alone at the gas station, totally freaking out. And he hung up and called the cops, and they busted in there. And there was
@@ -282,7 +282,13 @@ Yeah, yeah, yeah.
 They're just plain wrong. They're just wrong.
 
 [00:23:29] Caller 4 (Ivan):  
-Yeah, they are. I mean, you could clearly see the transformation from the movie Green Berets to scenes from Forrest Gump and other movies like that. And I mean, I'm 17, and I've clearly, I want to be a history major. But yeah, it just makes me mad of the thought of people saying we haven't lost a war.
+Yeah, they are. I mean, you could clearly see the transformation from the movie Green Berets to scenes from Forrest Gump and other movies like that. And I mean, I'm 17, and-
+
+[00:23:43] Art Bell:  
+Uh-huh.
+
+[00:23:43] Caller 4 (Ivan):  
+I've clearly, I want to be a history major. But yeah, it just makes me mad of the thought of people saying we haven't lost a war.
 
 [00:23:53] Art Bell:  
 Well, that's just well, that's just ignorant. We clearly lost the war. You're only 17, huh? Well, enjoy history, and you're going to learn a great deal. I wonder, you know, the whole subject of history is in itself a fascinating topic. As a general rule, the victors in a war, and we are a warrior culture, we are a warrior people. The victors write the history. Now, had, for example, the Nazis won the war, the history of the whole thing would be completely different. The victors inevitably get the honor of writing the history, and so if they want to bend it and shape it a little bit and make it sound much better for the victorious side, that's their option. They won. East of the Rockies, Greg in Ohio, you're on the air.
@@ -420,7 +426,7 @@ Well, I don't know. You know, I kind of deal in fossils and stuff, and we find t
 Yeah, you could be right. I envy you being up there, Fairbanks is well. It's kind of like one of the last frontiers. It is. It is. Is that fair to say?
 
 [00:31:39] Caller 6 (Chuck):  
-It's an incredible place. It's one of the few places where, in Alaska, you can carry a concealed gun without a permit. You can, you know, we don't lock our doors. There's crime here and stuff if you're in the wrong areas. But I can be at a wildlife reserve in five minutes or out hunting or doing things. It's just, but it's just like anywhere. You have to work hard, and I really don't get out to enjoy it as much as I would like to. But I hitchhiked up here as a young man when I was 17 in 1971 from Arizona. I fell in love with it, and I've made my home here as an artist. And there are a lot of opportunities. If you can't make it here, I think you should just shoot yourself. I mean, there's always something for somebody to do if you don't mind working and you like the outdoors and the winters are just incredible because the seasons are changing every day. You know, we're losing.
+It's an incredible place. It's one of the few places where, in Alaska, you can carry a concealed gun without a permit. You can, you know, we don't lock our doors. There's crime here and stuff if you're in the wrong areas. But I can be at a wildlife reserve in five minutes or out hunting or doing things. It's just, but it's just like anywhere. You have to work hard, and I really don't get out to enjoy it as much as I would like to. But I hitchhiked up here as a young man when I was 17 in 1971 from Arizona. I fell in love with it, and I've made my home here as an artist. And there are a lot of opportunities. If you can't make it here, I think you should just shoot yourself. I mean, there's always something for somebody to do if you don't mind working and you like the outdoors and the winters are just incredible because the seasons are changing every day. You know, we're losing daylight.
 
 [00:32:24] Art Bell:  
 They are cold. It is cold in Fairbanks, Chuck.
@@ -709,16 +715,16 @@ Sure.
 I was shocked to see that they would stop and want their picture taken, and then they would sort of welcome you over and
 
 [01:12:52] Art Bell:  
-Yes.
+Oh, yes.
 
 [01:12:52] Robert Young Pelton:  
-And a mess, and
+It's amazing.
 
 [01:12:54] Art Bell:  
-Invite you to a meal usually.
+And invite you to a meal usually.
 
 [01:12:56] Robert Young Pelton:  
-Yeah, interesting.
+Yeah. Interesting place to dine.
 
 [01:12:58] Art Bell:  
 Which you may or may not want to do. All right. Well, before all of this, before you got into all these dangerous travels that you've done, you worked in marketing and you apparently had something to do with the launch of the Macintosh. Now that's something serious. You really did that, huh?
@@ -772,7 +778,13 @@ Well, you know, I've never been bungee jumping. I have no interest in thrill spo
 That's true. Yesterday we were having a sort of a general discussion about a lot of things on the air, and one of the things I said, and I've maintained all my life. Now I was in the Air Force and here in Southeast Asia during the rough time. Anyway, what I said is that I think we would be a very very different country, Robert. If, as a birthright of every American citizen, we would get after the age of 21 a round-trip ticket to some third-world country, somewhere perhaps the country of their choice, but some third-world country, somewhere. If every American had an opportunity to go and see what it was like somewhere else, they would come back with a completely different attitude, and I think America would be a very different place. What do you think?
 
 [01:18:30] Robert Young Pelton:  
-Well, you're hitting on something that's actually more fundamental. In tribal cultures, remember, I did a lot of expeditions and spent a lot of time with what we would call primitive people. There was a thing called walkabout or dream quest that a young man, in order to transition from child to man, yes, to go test himself, whether it was killing a lion to be a Maasai warrior, or whether it was just taking nothing and wandering into the woods, we've lost that, so we don't appreciate what we have. And the whole purpose of this sort of transition was to test yourself and to send you out to learn about the world, to learn about your limitations, and to explore other areas. Our culture really doesn't have that anymore, and that is probably one of the biggest losses we've had. And yes, you're right that we have no excuse not to learn more about this world because before 9/11, I was a freak of nature. I mean, people would say, "Well, why are you going to Afghanistan?" I mean, nobody goes to Afghanistan, and I said, "Because what happens there affects us here," and they'd say, "Yeah, whatever." On 9/12, my website was among the top ten websites in the world, and it blew my mind. But I was the only guy that had information on Osama bin Laden and the Taliban available for people to see and read for free. So I felt what I had to do was important from that point on.
+Well, you're hitting on something that's actually more fundamental. In tribal cultures, remember, I did a lot of expeditions and spent a lot of time with what we would call primitive people. There was a thing called walkabout or dream quest that a young man, in order to transition from child to man-
+
+[01:18:48] Art Bell:  
+Yes.
+
+[01:18:48] Robert Young Pelton:  
+To go test himself, whether it was killing a lion to be a Maasai warrior, or whether it was just taking nothing and wandering into the woods, we've lost that, so we don't appreciate what we have. And the whole purpose of this sort of transition was to test yourself and to send you out to learn about the world, to learn about your limitations, and to explore other areas. Our culture really doesn't have that anymore, and that is probably one of the biggest losses we've had. And yes, you're right that we have no excuse not to learn more about this world because before 9/11, I was a freak of nature. I mean, people would say, "Well, why are you going to Afghanistan?" I mean, nobody goes to Afghanistan, and I said, "Because what happens there affects us here," and they'd say, "Yeah, whatever." On 9/12, my website was among the top ten websites in the world, and it blew my mind. But I was the only guy that had information on Osama bin Laden and the Taliban available for people to see and read for free. So I felt what I had to do was important from that point on.
 
 [01:19:54] Art Bell:  
 Of course, it was. Well, we almost had that once in America. I mean, we had a draft, and so a lot of young men got snapped up and sent off to some third world location many times. But now, of course, you have to volunteer for all that. Robert Young Pelton is my guest. We're at a break point. This is Coast to Coast AM, raging through the nighttime, Robert Young Pelton has been to the most dangerous places in the world. We'll continue talking about that in a few moments. Now, there's a board op who knows how to pick a song. For a moment, you'll know when the bullet hits the bone. How you doing, everybody? Robert Young Pelton is my guest. He's written a number of books, done documentaries, and so forth on dangerous places in the world and how to go be an adventurer and get back and come back alive if you do it. He's a fascinating individual, and we'll get right back to him. I'm Art Bell. This is Coast to Coast AM. By the way, just kind of a side note here. Thank you for all the inquiries about my wife. Her name is Airyn. Technically, it's spelled, however, A I R Y N, and that that name was bestowed upon her by a German priest who decided that if they wanted her name to be Airyn, that was fine. But he was going to spell it the way he wanted to spell it, and he dictated the way it was spelled. So it's A I R Y N, and she's having some spotting in. Let's see, three more, four or five more days. She'll be exactly eight week, eight weeks pregnant. She's having some spotting, but she's back on medication again, and hopefully things will be all right. But we're keeping an extremely close eye on it.
@@ -1299,13 +1311,25 @@ Thank you.
 Your little being, anyway. Good luck, and I will continue to pray. Robert, I think you're very fascinating. I could ask you a lot of questions, but how about? Could you tell me something about the Seychelles?
 
 [02:13:52] Robert Young Pelton:  
-The Seychelles, one of my favorite places.
+The Seychelles.
+
+[02:13:53] Caller 11 (Christina):  
+Right.
+
+[02:13:53] Robert Young Pelton:  
+One of my favorite places.
 
 [02:13:56] Caller 11 (Christina):  
 I want to go there.
 
 [02:13:57] Robert Young Pelton:  
-We'll go. Live. It's a- it's an unusual place, and it's quite expensive. It has beautiful sort of granite topography, and if you see a lot of fashion shoots take there. But if you go to Praslin, it's a place with no cars. A lot of very affluent French people lying half naked, and it's quite nice for a vacation, but there's absolutely nothing dangerous there.
+Well, go.
+
+[02:13:57] Caller 11 (Christina):  
+To live!
+
+[02:13:58] Robert Young Pelton:  
+It's a- it's an unusual place in that it's quite expensive. It has beautiful sort of granite topography, and if you see a lot of fashion shoots take there. But if you go to Praslin, it's a place with no cars. A lot of very affluent French people lying half naked, and it's quite nice for a vacation, but there's absolutely nothing dangerous there.
 
 [02:14:18] Caller 11 (Christina):  
 See, perfect, huh?

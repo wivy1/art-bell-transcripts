@@ -395,7 +395,19 @@ So I think your show has done a lot to curtail some of their, you know, some of 
 What do you think the best guess would be about what they were trying to do? I rather thought the whole weather modification thing was pretty right on.
 
 [00:40:26] Caller 5 (John):  
-I think they want to keep the jet stream, which normally moves down south. I think they want to move it further south so that the Americans get more water. But I think in the process they're going to cause a lot of disruptions with the weather. In other words, if they keep the colder air up north in Canada and keep the air cool by a couple of degrees, let's say, that'll force the jet stream further down south. That way, you'll have a lot more rain in the Midwest. You know, with the meeting of the moist Gulf air, right, cold Canadian air-
+I think they want to keep the jet stream, which normally moves down south. I think they want to move it further south so that the Americans get more water. But I think in the process they're going to cause a lot of disruptions with the weather. In other words, if they keep the colder air up north in Canada and keep the air cool by a couple of degrees, let's say, that'll force the jet stream further down south.
+
+[00:40:53] Art Bell:  
+Right. Right.
+
+[00:40:53] Caller 5 (John):  
+And that way, you'll have a lot more rain in the Midwest. You know, with the meeting of the moist Gulf air,
+
+[00:41:01] Art Bell:  
+Right.
+
+[00:41:01] Caller 5 (John):  
+cold Canadian air-
 
 [00:41:03] Art Bell:  
 Right.
@@ -1595,10 +1607,10 @@ Well, I know, but what you're talking about here, though, is every bit as intere
 Coming from you, that's high praise, and I appreciate that, Art.
 
 [02:14:49] Art Bell:  
-Well, no, it is. I mean, this is absolute reality. So, why is it not as interesting? From I don't. Why do people read about I don't know Preston's Hot Zone, for example, scares the hell out of you,
+Well, no, it is. I mean, this is absolute reality. So, why is it not as interesting? From I don't. Why do people read about I don't know Preston's Hot Zone, for example, scares the hell out of you, right?
 
 [02:15:02] Peter D. Ward:  
-right? Me too. I thought that was a fantastic book.
+Oh, me too. I thought that was a fantastic book.
 
 [02:15:04] Art Bell:  
 So did I. But what I mean is, what you're writing about is just as hot as the zone he wrote about in its own way.
@@ -1610,19 +1622,19 @@ Well, I hope it's true. It's really difficult, for instance, for me to understan
 Oh, me too.
 
 [02:15:22] Peter D. Ward:  
-The current administration hasn't even picked a science advisor. I mean, you just have. We cannot put the genie back in the bottle, and any president is going to have to rely on some really good talent to advise him on scientific matters, I don't think our president has a vast scientific training and background. What do you
+The current administration hasn't even picked a science advisor. I mean, you just have. We cannot put the genie back in the bottle, and any president is going to have to rely on some really good talent to advise him on scientific matters, I don't think our president has a vast scientific training and background, and yet-
 
 [02:15:41] Art Bell:  
-What do you think, Professor, of his decision to really increase the funds available to go drill in ANWR and to get oil and coal as fast as we can? Of course, we do need it in the short term, but at the same time, be slashing the budget for alternative fuel research in half.
+What do you- what do you think, Professor, of his decision to really increase the funds available to go drill in ANWR and to get oil and coal as fast as we can? Of course, we do need it in the short term, but at the same time, be slashing the budget for alternative fuel research in half.
 
 [02:16:04] Peter D. Ward:  
 It really saddens me. I have seen how much conservation conservation can't do everything, but to just simply throw it out is crazy. I've been very impressed by the wind power that's going on in Alberta as well as California, there's a tremendous amount of power that can be done in small scale and locally.
 
 [02:16:27] Art Bell:  
-Yes,
+Yes, I know.
 
 [02:16:27] Peter D. Ward:  
-I know. And to simply throw that out along with solar is so short-sighted,
+And to simply throw that out along with solar is so short-sighted,
 
 [02:16:32] Art Bell:  
 Perhaps fatally short-sighted, I would say. Timothy in Battle Creek asks, "I want to understand here. From my physical sciences professor in college, he suggested that if we were truly in a global warming trend, that we would get colder before we get warmer. Please explain."
@@ -1772,7 +1784,16 @@ Well, I agree with you, and you know, as he said, large animals are disappearing
 Exactly.
 
 [02:24:29] Caller 7:  
-Basically, what we're using them for now, we're planning to use these in coastal waters. Really, even the Navy is trying to dodge that that idea, but and that's where a lot of the whales and mammals are going to be too, and in foreign shores along, and who knows what they're going to be doing out there with a with no oversight, and then you have other countries that are going to jump in too. Like apparently, Britain is going to deploy this in 2006, and then of course maybe China'll jump in. You know who knows? The noise in the ocean will just ratchet up, and it takes only a small change in mammal behavior, and you have an endangered population that becomes an extinct population, and there's just no excuse for it. You're completely correct.
+Basically, what we're using them for now, we're planning to use these in coastal waters. Really, even the Navy is trying to dodge that that idea, but and that's where a lot of the whales and mammals are going to be too, and-
+
+[02:24:39] Art Bell:  
+Precisely.
+
+[02:24:40] Caller 7:  
+in foreign shores along, and who knows what they're going to be doing out there with a with no oversight, and then you have other countries that are going to jump in too. Like apparently, Britain is going to deploy this in 2006, and then of course maybe China'll jump in. You know who knows? The noise in the ocean will just ratchet up, and it takes only a small change in mammal behavior, and you have an endangered population that becomes an extinct population, and there's just no excuse for it.
+
+[02:25:10] Peter D. Ward:  
+You're completely correct.
 
 [02:25:12] Art Bell:  
 All right, thank you very much. Do you have any input, professor, to our military or people who are planning this kind of thing? Are you ever asked to comment, or do they avoid you completely?
@@ -2693,7 +2714,13 @@ That's correct, sir.
 Was that you I saw?
 
 [03:26:56] Peter D. Ward:  
-No, certainly it wasn't me. But it was one of my colleagues, Mike Rampino from a university in New York. And Rampino's point is that 78,000 or 80,000 years ago, there was a gigantic explosion of a volcano around Africa. It's called Mount Toba. A caldera. Yeah, a huge caldera explosion, and that Homo sapiens sapiens, our particular group at that time, was of a very small population size. We hadn't really expanded and taken over the Earth yet. And that the theory is that that explosion created climate change so catastrophic that the population on the African plains dwindled to very low numbers.
+No, certainly it wasn't me. But it was one of my colleagues, Mike Rampino from a university in New York. And Rampino's point is that 78,000 or 80,000 years ago, there was a gigantic explosion of a volcano around Africa. It's called Mount Toba.
+
+[03:27:12] Caller 18 (Glenn):  
+A caldera explosion.
+
+[03:27:14] Peter D. Ward:  
+Yeah, a huge caldera explosion, and that Homo sapiens sapiens, our particular group at that time, was of a very small population size. We hadn't really expanded and taken over the Earth yet. And that the theory is that that explosion created climate change so catastrophic that the population on the African plains dwindled to very low numbers.
 
 [03:27:40] Caller 18 (Glenn):  
 That's very interesting.

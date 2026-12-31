@@ -192,7 +192,7 @@ Wow, really? A joke and then Fukushima-that's quite a combination. But go ahead.
 Well, California conveniently just passed the right to die mercifully law, and that becomes effective on June 9th, which conveniently is about 10 days before Trump becomes the GOP candidate. And so California has some options.
 
 [00:31:21] Art Bell:  
-Are you sure? Are you sure about that?
+Are you- Sir, sir, are you sure about that?
 
 [00:31:25] Caller 3 (Tom):  
 Yes.
@@ -1215,13 +1215,25 @@ And there's some quite good ones on the phone.
 Oh yes.
 
 [01:21:39] Caller 14 (Johnny Webb):  
-But you mentioned Area 6, or you know, part of the Area 51. And my understanding is that's a DARPA Department of Advanced Research Program Agency, and it's a drone base. But what concerns me?
+But you mentioned Area 6, or you know, part of the Area 51. And my understanding is that's a DARPA Department of Advanced Research Program Agency, and it's a drone base. But what concerns me, if it's a drone base-
 
 [01:21:50] Art Bell:  
 Well, why would they put it right in the middle of the air? You know, where we exploded the atomic bombs, did all the testing.
 
 [01:21:57] Caller 14 (Johnny Webb):  
-That's the Trinity area, isn't it? And it was sort of carved up into numbers in a grid reference, and that's how we get, you know, Area 51 and Area 6. It's grid referenced from the Trinity system of, you know, the '40s.
+Well, that's the Trinity area, isn't it? And it was sort of carved up into numbers in a grid reference,
+
+[01:22:02] Art Bell:  
+Yeah, that's right.
+
+[01:22:02] Caller 14 (Johnny Webb):  
+and that's how we get, you know, Area 51 and Area 6.
+
+[01:22:05] Art Bell:  
+Right.
+
+[01:22:06] Caller 14 (Johnny Webb):  
+It's grid referenced from the Trinity system of, you know, the '40s.
 
 [01:22:08] Art Bell:  
 Well, if you were there, would you be a happy drone operator in the middle of Area 6, knowing that you're probably glowing?
@@ -1609,10 +1621,10 @@ Maybe. Thank you. I my back troubles are you can't believe that little device I 
 So I went to my doctor and I said, "How about that? Can I go to the band aid place?" Basically, he sat me down and said, "No, son, your back is." And then he used a word that I can't repeat. Even Donald couldn't repeat it. But messed up. Leave it at that. Hello there, you're on the air.
 
 [01:44:26] Caller 22:  
-Hi, I wanted to talk to you a little bit about Donald Trump. I think that any candidate who can appeal to Bernie Sanders supporters on the one hand, like your earlier caller, and appeal to right wingers in the Republican Party, what that tells me is he doesn't believe in anything. Because if you believe in everything, you don't believe in anything. And if he appeals to that broad,
+Hi, I wanted to talk to you a little bit about Donald Trump. I think that any candidate who can appeal to Bernie Sanders supporters on the one hand, like your earlier caller, and appeal to right wingers in the Republican Party, what that tells me is he doesn't believe in anything. Because if you believe in everything, you don't believe in anything. And if he appeals to that broad-
 
 [01:44:46] Art Bell:  
-Let me tell you what I think there is going on with Donald. All right, I think that he has not talked about a lot of things that he probably should talk about, and I'm talking about details of what he'll do. Because frankly, you know they're accusing him of not being a conservative. He's probably not. He's probably kind of in between, and he doesn't want to reveal that. Frankly, I consider that to be a plus that he's not a pure conservative, and he's definitely not.
+Now wait a minute. Let me tell you what I think there is going on with Donald. All right, I think that he has not talked about a lot of things that he probably should talk about, and I'm talking about details of what he'll do. Because frankly, you know they're accusing him of not being a conservative. He's probably not. He's probably kind of in between, and he doesn't want to reveal that. Frankly, I consider that to be a plus that he's not a pure conservative, and he's definitely not.
 
 [01:45:18] Caller 22:  
 Well, yeah, but people okay, but people oppose the quote unquote establishment, which whatever that is. He's a billionaire, but he's not part of the establishment. I think that's funny. But the establishment's attacked because it lies to voters, tricks them, doesn't deliver on its promises. But yet at the same time, Trump gets praised because he's basically lying and pretending to be conservative. I agree with you. He's not a conservative. I don't think he's seriously thought about political issues his whole life. He's a car salesman who just will say anything to get you to sign on the dotted line. If you look at his political program, insofar as it exists, the only thing he seems to really believe in is building a wall to keep Mexicans out. Other than that, what does he believe in? I mean, he'll say whatever he wants.

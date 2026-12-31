@@ -198,10 +198,10 @@ That's right.
 It's another way of disqualifying you.
 
 [00:25:31] Art Bell:  
-That, that is. Oh, that's exactly right, Doctor. Let's try a few telephone calls. See what's out there. On the toll-free line, you're on the air with Doctor Mack.
+That, that is. Oh, that's exactly right, Doctor. Let's try a few telephone calls. See what's out there. On the toll-free line, you're on the air with Doctor Mack. Hi.
 
 [00:25:40] Caller 1:  
-Hi. Yes, Doctor Doc. You have. I had a list of the doctors that were on that. Information. Default memory board. Some of them were. I worked on Project Pandora, Slammer, and MKULTRA, and some others. I was trying to find it to fax you, or to fax to the station.
+Yes, Doctor, do you have- I have a list of the doctors that were on that information- the false memory board. Some of them were- worked on Project Pandora, Slammer, and MKULTRA, and some others. I was trying to find it to fax you, or to fax to the station.
 
 [00:26:07] Art Bell:  
 All right. Are you wanting a list of researchers, ma'am? Is that it?
@@ -313,7 +313,7 @@ Yeah, I wanted to ask Dr. Mack if there's any similarities between the people th
 [00:32:16] John Mack:  
 Now, that's a very good question, and the fact that there, as far as we can tell, is not- there are- have not been any psychological characteristics found is again one of the pieces of evidence that we're dealing with something that isn't related to the personality or personal background or conflicts of the individuals.
 
-There are people that have had very disrupted, unhappy lives from- or from working-class families, but there are also cases from very wealthy families, professional families where have been very loving, intact families, as in the case of the businessman that I talked about earlier- was the last chapter in my book. There's every type of profession represented, including psychiatrists, diplomats.
+There are people that have had very disrupted, unhappy lives from- or from working-class families, but there are also cases from very wealthy families, professional families where have been very loving, intact families, as in the case of the businessman that I talked about earlier- was the last chapter in my book. There's every type of profession represented, including psychiatrists, diplomats, writers.
 
 [00:33:09] Art Bell:  
 All right, so it's very diverse. What about a mix between male and female? Is there any anything noticeable there?
@@ -574,7 +574,7 @@ Yeah, I'm sure it is. So, what do you say to that?
 Well, I mean, I just don't. I don't know if any such. I'm not familiar with any such conspiracy. I mean, Mr. Rockefeller is somebody that has been interested in human consciousness, human development, a very quite a progressive, unusual thinker. But I don't know if he's been part of any. I know he's interested in the UFO phenomenon, and I, but I don't know if any, is being part of any kind of conspiracy.
 
 [00:54:17] Art Bell:  
-All right, good. On the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not on the first-time caller line. You're on the air with Doctor Mack.
+All right, good. On the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not. On the first-time caller line, you're on the air with Doctor Mack.
 
 [00:54:29] Caller 9:  
 Yes, I have two questions.
@@ -586,7 +586,7 @@ All right, where are you?
 Oregon.
 
 [00:54:33] Art Bell:  
-All right.
+Oregon, all right.
 
 [00:54:34] Caller 9:  
 First of all, anecdotally, there's been talk about implants made by these beings into human abductees, either in their ears or their nose. I was wondering if the doctor has learned anything about that in the studies. And the second question is-
@@ -623,7 +623,7 @@ There are several quite well-known case in Nebraska where several people were ta
 And I answer the two questions together because I think it points to the fact that the phenomenon has a good deal of subtlety. In other words, it doesn't satisfy us in the kind of gross material way we want. And I don't know the reason for that. I think where it's there, there's evidence for it. There's a lot that can't be explained, but it's not as if a you know a fleet of UFOs came down over Washington and just floated up the Congress or something.
 
 [00:58:35] Art Bell:  
-All right, very good. That's a good answer. On the toll-free line, you are on the air with Doctor Mack. Where are you calling from, please? Hello there. No, you are not on the first-time caller line. You are on the air with Doctor Mack. Hello.
+All right, very good. That's a good answer. On the toll-free line, you are on the air with Doctor Mack. Where are you calling from, please? Hello there. No, you're not. On the first-time caller line, you're on the air with Doctor Mack. Hello.
 
 [00:58:48] Caller 10 (Carolyn):  
 Hi there.

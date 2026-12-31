@@ -254,7 +254,7 @@ Oh, okay. I was going to hopefully make it number two for 2002, but three will d
 Yes,
 
 [00:24:21] Caller 3:  
-Core stem. Just like we had in '99, Armageddon, Deep Impact. Well, an asteroid hit us. My prediction for 2002 is that there was that there will be deeper, let's just say conspiracies or information release saying there are threats coming. Be aware, and it's really not going to do anything for the general public other than to make them nervous. And the UFO community will be able to following the signs.
+Core stem. Just like we had in '99, Armageddon, Deep Impact. Will an asteroid hit us? My prediction for 2002 is that there was that there will be deeper, let's just say conspiracies or information release saying there are threats coming. Be aware, and it's really not going to do anything for the general public other than to make them nervous. And the UFO community will be able to following the signs.
 
 [00:24:48] Art Bell:  
 All right.
@@ -512,7 +512,7 @@ His refusal to prosecute Bill and Hillary Clinton on the contaminated blood scan
 Oh. Okay. All right, got you. Thank you very much. I don't know why prosecute them. But anyway, there it is. Bush out of office by midyear. Not a one positive prediction yet. Oh, these are serious predictions. Very, very dire indeed. This is Ed Dames plus stuff. First-time caller line, you are on the air. Hello.
 
 [00:33:05] Caller 8 (Brian):  
-Hello, Art. This is Brian from Lakers listening to you on WABC New York.
+Hello, Art. This is Brian from Lakehurst, listening to you on WABC New York.
 
 [00:33:10] Art Bell:  
 Well, glad to have you, my friend.
@@ -682,10 +682,10 @@ Because my fiance Melissa actually went to the University of Utah, and of course
 So you're going to get married, huh?
 
 [00:43:20] Sean David Morton:  
-Yeah, it looks that way. And actually, we actually met through your show, strangely enough.
+Yeah, it looks that way. And actually, we actually met through your show, strangely enough. So it's-
 
 [00:43:24] Art Bell:  
-So it's met through my program,
+You met through my program?
 
 [00:43:26] Sean David Morton:  
 Absolutely. So I have that to thank you for as well. We she was a listener on the show, and she contacted a friend of mine who was an astrologer that I'd recommended, and the astrologer friend of mine, Stacy Dean, said, "Well, your you know your charts are fairly compatible," and then we actually met at a conference. I think it was December of '98, which was actually here at Caesar's Palace.
@@ -820,13 +820,19 @@ And you know, I said, "Well, here's what's going to happen: you're going to see 
 Well, what is it, Sean? That these people, I mean, what are they suggesting? They would blow your head off for? Are they suggesting that you caused it?
 
 [00:51:11] Sean David Morton:  
-No, because I was wrong about predicting it. They thought because the quake was 10 days later than I thought because I said the quake was going to happen between December 25th and January. Yeah, but
+No, because I was wrong about predicting it. They thought because the quake was-
+
+[00:51:15] Art Bell:  
+Ten days?
+
+[00:51:15] Sean David Morton:  
+Ten days later than I thought because I said the quake was going to happen between December 25th and January 7th.
 
 [00:51:19] Art Bell:  
-Within 10 days is. I mean, I can't imagine them getting that angry over that. You know,
+Yeah, but within 10 days is- I mean, I can't imagine them getting that angry over that.
 
-[00:51:26] Sean David Morton:  
-You know, it's just there's nutty people out there. But anyway, so the idea was that to answer your original question about doing this, what I do is I work with I work directly with maps, and I've been on television a number of times of this where I simply go into a meditative state and I focus on the maps and I run my hands over the maps.
+[00:51:25] Sean David Morton:  
+No. You know, you know, it's just there's nutty people out there. But anyway, so the idea was that to answer your original question about doing this, what I do is I work with I work directly with maps, and I've been on television a number of times of this where I simply go into a meditative state and I focus on the maps and I run my hands over the maps.
 
 [00:51:44] Art Bell:  
 And what is it that you feel with your hands? In other words, when you get to a place where there's going to be a problem, what do you actually describe to me? What you feel?
@@ -865,13 +871,19 @@ If the future of our planet is being determined by those upon it, what they're t
 I couldn't. I couldn't get it on the radio here.
 
 [00:55:17] Art Bell:  
-Okay, go. Well, that's fine. Well, of course you can get it there. 720.
+Okay, go. Well, that's fine. Well, of course you can get it there. 720. It'll eat you up alive.
 
 [00:55:20] Sean David Morton:  
-Well, it wasn't up a lot. I've just got a clock radio actually in here that doesn't. Okay. This fries on the AM dial.
+Well, it wasn't- I've just got a clock radio actually in here that doesn't-
+
+[00:55:24] Art Bell:  
+Okay.
+
+[00:55:24] Sean David Morton:  
+This fries on the AM dial. I'm sorry.
 
 [00:55:26] Art Bell:  
-Sorry. Boy, it must be fried. That's 50,000-watt station. All right. Anyway, in the predictions that I got to take, nine of them were dire, and I mean dire. Talking about nuclear events, nuclear explosions, Nibiru coming back, or news of it, Wormwood, the poisoning of the world, depression in Europe, depression in the U.S., Bush out of office by mid-year. The majority of them, North Pole civilizations out. I mean, pretty dire stuff. Now, I'll grant you, the atmosphere right now here in this country is dire, and a lot's happened, and we see a lot directly ahead. But boy, people are feeling dark.
+Boy, it must be fried. That's 50,000-watt station. All right. Anyway, in the predictions that I got to take, nine of them were dire, and I mean dire. Talking about nuclear events, nuclear explosions, Nibiru coming back, or news of it, Wormwood, the poisoning of the world, depression in Europe, depression in the U.S., Bush out of office by mid-year. The majority of them, North Pole civilizations out. I mean, pretty dire stuff. Now, I'll grant you, the atmosphere right now here in this country is dire, and a lot's happened, and we see a lot directly ahead. But boy, people are feeling dark.
 
 [00:56:11] Sean David Morton:  
 Well, I guess the good news is it's not going to come down that way. You see. This is a difference between understanding the patterns of the way things work, and understanding the unraveling of the nature of time itself, and also having and I think that you probably know this better than anybody else. That there is a I think that there's a great plan that's actually being put into place. I think a lot of that is actually outlined in ancient monuments such as the pyramids in Chichen Itza and the Great Pyramid of Giza. And since my studies of the Great Pyramid since I was very young, and my stepfather took us all to Egypt for about a year or so, and my fascination with the pyramids, it's been the timeline that was actually laid out in the pyramids. I think gives me an idea of the grand picture, and then it's for me to use my very humble abilities and my connections with spirit to you know predict what is you know what is to come on the quintal level as well as the quantum level.
@@ -1291,10 +1303,16 @@ Oh yeah, but if I already know that the prediction is going to happen, where I s
 Right.
 
 [01:27:17] Sean David Morton:  
-And of course, thanks to well, if you remember when Clinton bombed that baby food factory in Afghanistan the same day that Monica Lewinsky and with the Monica missiles as they called it, I remember. And Monica Lewinsky did her
+And of course, thanks to well, if you remember when Clinton bombed that baby food factory in Afghanistan the same day that Monica Lewinsky and with the Monica missiles as they called it-
+
+[01:27:28] Art Bell:  
+I remember.
+
+[01:27:28] Sean David Morton:  
+Same day Monica Lewinsky did her-
 
 [01:27:30] Art Bell:  
-Yes, yes,
+Yes, yes, yeah.
 
 [01:27:30] Sean David Morton:  
 Did her deal. The Pakistanis, one of those cruise missiles went off course, landed in Pakistan, and so now they have one of our most advanced missiles. You know, I made a comment on the show the last time. It's sort of like Roswell, like a UFO falling out of the sky.
@@ -2098,6 +2116,9 @@ Glendale Heights, Illinois.
 [02:28:24] Art Bell:  
 Okay.
 
+[02:28:24] Sean David Morton:  
+Hi.
+
 [02:28:25] Caller 16:  
 Something seems to happen when I get a hold of you, and we lose contact immediately, but many of the things that you feel, I feel, and have felt. And I want to know before I ask Sean the question. You won't take snail mail. I do not have a computer or access to one. And I want to know: can I send mail to your radio station?
 
@@ -2170,7 +2191,13 @@ How do you feel about the Antichrist depiction in Revelation?
 Well, that's a whole other ball of wax because-
 
 [02:33:37] Caller 17:  
-Sorry, you. I heard you mentioned also about the chip implantation, which I emailed Art about a couple weeks ago, right. I also got into my own.
+Sorry, you. I heard you mention also about the chip implantation, which I emailed Art about a couple weeks ago.
+
+[02:33:45] Sean David Morton:  
+Right, the Applied Digital Solutions, the little-
+
+[02:33:45] Caller 17:  
+I also got into my own-
 
 [02:33:47] Sean David Morton:  
 Well, I mean, the mark of the beast. Remember too that there's three things happening here. You have Nero was one of the first Antichrist who did mark the Jews with the triple sixes back around, you know, between 60 and about 80 AD or so. You then have the establishment of the Roman Catholic Church, which is predicted in Daniel as the resurrected, what he talks about is the revived Roman Empire in the city of the seven hills. You then have what appears to be an Antichrist character coming up out of the Book of Revelation that many believe to be whoever is the leader of the European Union. I can tell you there's one guy to watch. There's a guy named Angelo Santelli.

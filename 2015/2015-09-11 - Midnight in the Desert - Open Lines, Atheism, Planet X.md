@@ -1287,13 +1287,19 @@ No.
 You don't want to. Okay, I respect that. Hey, I want to say thank you for all the years of great radio, and I appreciate it.
 
 [00:53:03] Art Bell:  
-Oh, you're very welcome. Good night. Thank you for calling, and take care. No. What happened with the Ouija board was not good. You know, I'll go that far. I'll I'll just say not good. Okay. And I'm going to leave it at that now, and probably forever. Hello on Skype, Art. It just says disconnected seventy six.
+Oh, you're very welcome. Good night. Thank you for calling, and take care. No. What happened with the Ouija board was not good. You know, I'll go that far. I'll I'll just say not good. Okay. And I'm going to leave it at that now, and probably forever. Hello on Skype.
+
+[00:53:26] Caller 14 (Disconnected Seventy Six):  
+Art!
+
+[00:53:27] Art Bell:  
+It just says disconnected seventy six.
 
 [00:53:30] Caller 14 (Disconnected Seventy Six):  
-Right,
+Right, right, that's me.
 
 [00:53:31] Art Bell:  
-Right. Are you disconnected?
+Are you disconnected?
 
 [00:53:33] Caller 14 (Disconnected Seventy Six):  
 It feels that way sometimes.
@@ -1515,13 +1521,13 @@ So it's like an ice mobile
 To breathe.
 
 [01:06:07] Art Bell:  
-It's like a nice rocket,
+Mm-hmm. It's like a-
 
 [01:06:08] Caller 17:  
-Basically a steam puff rocket.
+Yeah, the ice rocket. Basically the steampunk rocket.
 
 [01:06:11] Art Bell:  
-Steam puff rocket, nice mobile. And let me quickly check in and just be sure my atheist is okay. You hanging in there?
+Steam puff rocket, an ice mobile. And let me quickly check in and just be sure my atheist is okay. You hanging in there?
 
 [01:06:20] Caller 15 (Matt):  
 Oh yes, of course, Art. I mean,
@@ -1685,13 +1691,13 @@ And I'm sorry we got cut off. I realize I was right up against a break. A lot of
 Hey, Art.
 
 [01:15:59] Art Bell:  
-Hey. You're back.
+Hey. You're back, back on the air.
 
 [01:16:00] Caller 19 (Nathan):  
-Thanks for having me on the air again.
+Hey, thanks for having me on the air again.
 
 [01:16:02] Art Bell:  
-I'm very welcome.
+You're very welcome.
 
 [01:16:04] Caller 19 (Nathan):  
 It's great to hear your voice. I'm sorry, I get so stoked that you answer the phone, I kind of like draw a blank and.
@@ -1726,10 +1732,28 @@ Right. Right.
 I'm sure he was screaming at the phone.
 
 [01:17:12] Caller 19 (Nathan):  
-Right in pure atheist fury. But you know, Art, I guess what I want to say again is thanks for having me on. But you know, I mean, what's going on right now is scary enough, you know. The refugee crisis, which you know some think is due to, you know, the climate change out there in Syria and the severe droughts they've been having.
+Right in pure atheist fury. But you know, Art, I guess what I want to say again is thanks for having me on. But you know, I mean, what's going on right now is scary enough, you know. The refugee crisis, which you know some think is due to, you know, the climate change out there in Syria
+
+[01:17:33] Art Bell:  
+Climate ch-
+
+[01:17:33] Caller 19 (Nathan):  
+And the severe droughts they've been having.
 
 [01:17:35] Art Bell:  
-Yeah, there's changing climate, all right. There's a lot of black guys cutting off heads. That you know that that'll get you rolling.
+Yeah, there's changing climate, all right. There's a lot of black guys
+
+[01:17:37] Caller 19 (Nathan):  
+Right.
+
+[01:17:37] Art Bell:  
+Cutting off heads. That, you know, that
+
+[01:17:39] Caller 19 (Nathan):  
+Right.
+
+[01:17:39] Art Bell:  
+That'll get you rolling.
 
 [01:17:41] Caller 19 (Nathan):  
 Right. I mean, that kind of stuff is terrifying enough, you know. And we have enough to be. I mean, I don't. I also was interested to hear what the whole Planet X thing is about. Because I mean, I've heard it mentioned, and I mean, to be honest, I haven't given it too.
@@ -2119,19 +2143,31 @@ No, sir. I feel on the defense.
 I don't care. You guys go at it the way you want to go.
 
 [01:29:40] Caller 15 (Matt):  
-Well, where do you want to? Where do you want to take this? Do you want to take it from an intellectual level, or
+Well, where do you want to? Where do you want to take this? Do you want to take it
+
+[01:29:42] Caller 23 (His Holy Eminence Junior):  
+Nathan.
+
+[01:29:42] Caller 15 (Matt):  
+From an intellectual level, or-
 
 [01:29:44] Caller 23 (His Holy Eminence Junior):  
-Go for it, Nathan?
+Go for it. Go for it, Nathan.
 
-[01:29:46] Art Bell:  
-Nathan, stop it.
+[01:29:46] Caller 15 (Matt):  
+Nathan. Stop it. Come on.
 
 [01:29:47] Art Bell:  
 Matt. Matt. His name is Matt.
 
 [01:29:49] Caller 23 (His Holy Eminence Junior):  
-Oh, exactly. Matt.
+Oh, excuse me. I'm sorry.
+
+[01:29:49] Caller 15 (Matt):  
+Exactly.
+
+[01:29:51] Caller 23 (His Holy Eminence Junior):  
+Matt.
 
 [01:29:52] Caller 15 (Matt):  
 Where do you want to take this? Do you want to take it to a level that we can say that the same story of Jesus Christ was told by Horus, Mithra, Krishna, and a lot of other pagan gods, and maybe that's all based on Egyptian, ancient Egyptian allegory, where you can actually talk about constellations in the sky, or what else you want to talk about? What part of actually, what foolish religion are you a part of, Mike?
@@ -3079,13 +3115,25 @@ Okay. What about them?
 Yes, I mean, they. Is it possible that they could be made or by themselves or designed? I mean,
 
 [02:08:17] Art Bell:  
-People had to do it.
+No. People had to do it.
 
 [02:08:19] Caller 31 (Jarek):  
-Exactly. There must be somebody who designed it, who thought about it true and made it true.
+Exactly. There must be somebody who designed it, who thought about it.
+
+[02:08:23] Art Bell:  
+True.
+
+[02:08:23] Caller 31 (Jarek):  
+And made it.
 
 [02:08:24] Art Bell:  
-Yeah, sure.
+True.
+
+[02:08:24] Caller 31 (Jarek):  
+Yeah.
+
+[02:08:25] Art Bell:  
+Sure.
 
 [02:08:25] Caller 31 (Jarek):  
 Now take a look. Take a look at a human being.

@@ -48,7 +48,7 @@ Well, she's up now.
 And what we have done, well, I don't think it's your computer. I think there's something else going on.
 
 [00:02:22] Art Bell:  
-We're well aware of it because
+We're well aware of it.
 
 [00:02:24] Richard C. Hoagland:  
 Because we have gone through all kinds of other sites, including around the world through the back door. We have looked at our own site on a mirror site, you know, Kinsey's Planetary Mystery site in San Francisco.
@@ -312,12 +312,18 @@ You would think America would be the one place you could pursue it with vigor,
 Wouldn't you?
 
 [00:18:38] Art Bell:  
-Yeah, wouldn't you?
+Yeah, wouldn't you? All right.
 
 [00:18:39] Richard C. Hoagland:  
 Anyway, according to Bruce, these two men who had taken him under their wing were basically telling him in the kind of demeanor of a, you know, an avuncular uncle as someone they felt something for and cared about, and were trying to gently steer from having a very hard time and to protect, not a threat. It was more like you know you got to wake up and smell which way the coffee is blowing off the stove, and decide what you really want to do and if you want to make enemies or you want to quietly find a niche where you don't rock the boat.
 
-Now he also tried to get someone named John Wheeler interested in these experiments because of course Wheeler came to fame at Princeton as the inventor of the term black hole. Physicist Wheeler has written a number of books and more papers than you can shake a stick at, relating the geometry of spacetime and the properties of gravity. And of course, Bruce thought in his naive way in those days that conducting experiments which absolutely and resoundingly demonstrate that gravity is not acting the way it should, according to every classical or relativistic experiment that we read about or conduct, might be of interest to people who had some clout in the science field. And instead, he was gently taken aside and said, "Bruce, you really don't want to be asking these questions. This part was 20 years ago."
+Now he also tried to get someone named John Wheeler interested in these experiments because of course Wheeler came to fame at Princeton as the inventor of the term black hole. Physicist Wheeler has written a number of books and more papers than you can shake a stick at, relating the geometry of spacetime and the properties of gravity. And of course, Bruce thought in his naive way in those days that conducting experiments which absolutely and resoundingly demonstrate that gravity is not acting the way it should, according to every classical or relativistic experiment that we read about or conduct, might be of interest to people who had some clout in the science field. And instead, he was gently taken aside and said, "Bruce, you really don't want to be asking these questions."
+
+[00:20:20] Art Bell:  
+All right.
+
+[00:20:20] Richard C. Hoagland:  
+This, Art, was 20 years ago.
 
 [00:20:23] Art Bell:  
 Right. Well, we can imagine a bunch of motivations for that kind of action. I really can. I mean, paradigms, careers, or black projects that are presently underway. That you, you know, science, Richard, as you well know, tends to be a very parallel thing. People developing similar things at similar times. So you can imagine a lot of motivations for suppression.
@@ -366,6 +372,9 @@ Isn't one good example of that the tethered satellite? I saw a lot of after repo
 
 [00:23:43] Richard C. Hoagland:  
 Thank you.
+
+[00:23:44] Art Bell:  
+Uh, and-
 
 [00:23:44] Richard C. Hoagland:  
 We are going to be collecting all those, many of them from NASA's official web pages, and posting them in the physics section of Enterprise. That's why I've been working very hard since we came back from Europe to organize the web because the new part of the equation, Art, which we have not had before, which gives us a fighting chance to actually do something for the so-called common man and woman, who are as uncommon as all get-out, if the truth be known, is the web, is the internet, is this electronic leveling mechanism that if Bucky Fuller were with us, he would call the Great Equalizer.
@@ -526,7 +535,7 @@ Well, the connecting glue here is that Bruce DePalma conducted the first hyperdi
 How then would you transfer that knowledge, or would you dare, to a theory regarding the formation of the circles?
 
 [00:29:40] Richard C. Hoagland:  
-Well, obviously the effect of rotating at 78 rpm a very thin aluminum disc on a record changer is minimal. If you want to really affect space time, bend space, affect gravity, or affect actually the constants, there are much more deliberate and selective ways of doing it with a lot of high-tech gear that we don't yet possess. But in theory, the extrapolation between Bruce's simple rotating system. So of course, what we're going to do on the web art is we're going to get high school kids and grammar school kids all over the country growing lawn grass over rotating systems.
+Well, obviously the effect of rotating at 78 rpm a very thin aluminum disc on a record changer is minimal. If you want to really affect space time, bend space, affect gravity, or affect actually the constants, there are much more deliberate and selective ways of doing it with a lot of high-tech gear that we don't yet possess. But in theory, the extrapolation between Bruce's simple rotating system. So of course, what we're going to do on the web, Art, is we're going to get high school kids and grammar school kids all over the country growing lawn grass over rotating systems.
 
 [00:30:20] Art Bell:  
 Gotcha.
@@ -563,7 +572,13 @@ Uh huh.
 [00:32:26] Art Bell:  
 I did so twice with incredible results, and I would like you when we come back from the break to discuss a little bit about what you think Graham's work and your work have in common or complement each other.
 
-Now he talked extensively about the monuments of Earth. Yeah, and to some degree about the monuments of Mars, and it does seem to me, Richard, there's an undeniable connection, and that undeniably all of this had to be done by somebody not of Earth, or at least not with technology that we presently have.
+Now he talked extensively about the monuments of Earth.
+
+[00:32:51] Richard C. Hoagland:  
+Yeah.
+
+[00:32:51] Art Bell:  
+And to some degree about the monuments of Mars, and it does seem to me, Richard, there's an undeniable connection, and that undeniably all of this had to be done by somebody not of Earth, or at least not with technology that we presently have.
 
 [00:33:15] Richard C. Hoagland:  
 Well, remember the model that we've been talking about now for months and months, which is this dysfunctional family model, which is that the human race is a lot more diverse and interesting, with a much more interesting heritage, a richer heritage, than the last 6,000 years, and that we're kind of like the poor cousins. We're reconnecting with folks who are related, who are family, who simply hang their hat on a different piece of real estate tonight than planet Earth. and that there are people in this government and other governments who have known this for a long time, and for whatever reason have taken it upon themselves to keep the rest of us from figuring this out.
@@ -614,7 +629,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:36:21] Art Bell:  
-This is from my good friend Greg out of KBC. Send me a fax and said, "Gee, you finally found that song you wanted. Now I can't get it out of my head." That's why I hunted it down. These things just happen to you. They start going through your head. You gotta have it. All right, back to Richard C. Hoagland in just a moment. Now to New York City and Richard C. Hoagland, word the web pages are up and operating just fine. Mine is `www.artbell.com`. There is a brand new crop circle as of July 29. We don't have aerial photographs yet, but we will. Three Julia sets combined, 194 circles, more extensive, but very similar to the Stonehenge crop circle that you can see on my webpage.
+This is from my good friend Greg down at KABC. Send me a fax and said, "Gee, you finally found that song you wanted. Now I can't get it out of my head." That's why I hunted it down. These things just happen to you. They start going through your head. You gotta have it. All right, back to Richard C. Hoagland in just a moment. Now to New York City and Richard C. Hoagland, word the web pages are up and operating just fine. Mine is `www.artbell.com`. There is a brand new crop circle as of July 29. We don't have aerial photographs yet, but we will. Three Julia sets combined, 194 circles, more extensive, but very similar to the Stonehenge crop circle that you can see on my webpage.
 
 And we've spent the last hour talking about, actually about things spinning in magnetics and things that might go toward explaining crop circles. Once again, here is Richard C. Hoagland. Richard.
 

@@ -293,13 +293,31 @@ Because they don't know if they didn't know if this object was Russian, alien, C
 No, I know, that makes sense. Of course, yes.
 
 [00:34:31] Caller 1 (Jim):  
-So, never had to sign anything, but the commanding officer came on the closed circuit TV system to address the crew a few days later, which was standard procedure. And I'll never forget this as long as I live. He talks about the operational readiness exercise we had just completed and how we were going back to Norfolk and stand down, and we were going to deploy to the Med in a few months. And then at the very end of his speech, he said, "I would like to remind the crew that certain events that take place aboard a naval major naval combatant vessel are considered classified and not to be discussed with anyone without a need to know." And that was all that was ever said officially of the whole event, as far as I heard. And being, I've always been very patriotic, and having been patriotic, I didn't say a word about the event for years and years. And just recently, though, I've become very interested in the whole UFO phenomenon, and been thinking a lot about it. And I started to tell people these the stories that happened, and like I said before, having working where I was, I didn't want to bring any attention to myself at all, because you know it's a way that you can lose your clearance, lose your job,
+So, never had to sign anything, but the commanding officer came on the closed circuit TV system to address the crew a few days later, which was standard procedure. And I'll never forget this as long as I live. He talks about the operational readiness exercise we had just completed and how we were going back to Norfolk and stand down, and we were going to deploy to the Med in a few months. And then at the very end of his speech, he said, "I would like to remind the crew that certain events that take place aboard a naval major naval combatant vessel are considered classified and not to be discussed with anyone without a need to know." And that was all that was ever said officially of the whole event, as far as I heard. And being, I've always been very patriotic, and having been patriotic, I didn't say a word about the event for years and years. And just recently, though, I've become very interested in the whole UFO phenomenon, and been thinking a lot about it. And I started to tell people these the stories that happened, and like I said before, having working where I was, I didn't want to bring any attention to myself at all, because you know it's a way that you can lose your clearance-
 
 [00:35:48] Art Bell:  
 Of course.
 
 [00:35:48] Caller 1 (Jim):  
-I never wanted to say anything, but now that I'm a strange civilian again, right? You know, I still can't you know talk about some things, but I don't know that much anyway. I just took care of electricity, but anyway, now that I don't have that pressure on the Oscar Drewall. Go ahead and I'll also go ahead and tell some people about this. Maybe I'll contact Dr. Greer.
+Lose your job.
+
+[00:35:49] Art Bell:  
+Of course. And-
+
+[00:35:49] Caller 1 (Jim):  
+I never wanted to say anything, but now that I'm a-
+
+[00:35:52] Art Bell:  
+A strange-
+
+[00:35:52] Caller 1 (Jim):  
+Civilian again, right?
+
+[00:35:54] Art Bell:  
+Mm-hmm.
+
+[00:35:54] Caller 1 (Jim):  
+You know, I still can't you know talk about some things, but I don't know that much anyway. I just took care of electricity, but anyway, now that I don't have that pressure on the Oscar Drewall. Go ahead and I'll also go ahead and tell some people about this. Maybe I'll contact Dr. Greer.
 
 [00:36:09] Art Bell:  
 Well, maybe you ought to contact Dr. Greer, and maybe there are others who, among the 20 or 30, who no doubt are listening and who will now come forward, Jim.
@@ -3033,10 +3051,22 @@ Well, not with me.
 Well, yeah, nationally it is, though.
 
 [02:37:32] Caller 23:  
-Yeah, I mean
+Yeah, but-
 
 [02:37:33] Art Bell:  
-It's down in the twenties. I don't think it ever was, even in the teens. Think about that one. So, so who would we put on Rushmore today if we had the opportunity?
+I mean, it's down in the twenties or something-
+
+[02:37:34] Caller 23:  
+I don't think it ever was.
+
+[02:37:35] Art Bell:  
+Maybe even in the teens.
+
+[02:37:39] Caller 23:  
+Think about that one.
+
+[02:37:40] Art Bell:  
+So, so who would we put on Rushmore today if we had the opportunity?
 
 [02:37:43] Caller 23:  
 Mitch Richmond of Sacramento Kings. If I had my choice.

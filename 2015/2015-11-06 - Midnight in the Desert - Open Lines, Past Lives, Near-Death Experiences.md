@@ -1221,7 +1221,7 @@ Oh yeah, I remember on Millennium. Yeah, that's one of my favorite shows, and I'
 I hate TV. I hate doing TV.
 
 [01:04:19] Caller 17 (Caleb):  
-I'm
+Mm-hmm.
 
 [01:04:20] Art Bell:  
 I'm really serious. It's wild. It's fast. It's hurried. It's constantly redone. It's tough. I'm glad I'm in radio.
@@ -1816,13 +1816,19 @@ And so I know how I died. I died of pneumonia.
 So you,
 
 [01:34:26] Caller 24 (Sheila):  
-I know
+And I know-
 
 [01:34:27] Art Bell:  
 You didn't die of like an angry ex-wife or present wife, actually.
 
 [01:34:32] Caller 24 (Sheila):  
-No, but it's interesting because I went in. I'm a very I'm a writer, so I'm very curious minded, and I went in and did some googling, you know, searching, and I found because I know he died of alcoholism. He was an alcoholic, so I.
+No.
+
+[01:34:33] Art Bell:  
+Oh, okay.
+
+[01:34:34] Caller 24 (Sheila):  
+But it's interesting because I went in. I'm a very I'm a writer, so I'm very curious minded, and I went in and did some googling, you know, searching, and I found because I know he died of alcoholism. He was an alcoholic, so I.
 
 [01:34:53] Art Bell:  
 So you're telling me you googled up your ex life?
@@ -2041,7 +2047,13 @@ Yes,
 Six-speed.
 
 [01:44:30] Caller 28 (Kurt):  
-So cool. Oh, that is pretty. The
+So cool. I bet it's pretty.
+
+[01:44:33] Art Bell:  
+It-
+
+[01:44:33] Caller 28 (Kurt):  
+Um, the-
 
 [01:44:35] Art Bell:  
 Yeah,
@@ -2659,7 +2671,13 @@ To be fair, there you know there aren't that many authorities on the whole idea 
 Yeah, I hope we. I certainly hope you have him on again. I just want to let you know that my wife and I, our favorite thing in bed is to listen to you.
 
 [02:19:10] Art Bell:  
-Just listen to me. Well, your bedtime needs some work, there, my friend. While I'm glad you're listening, I don't know that I'm. I'm glad that I'm your favorite thing. In that, anyway. Hello, you're on the air, Louisville, Kentucky. I think. Yes, yes, yes.
+Just listen to me. Well, your bedtime needs some work, there, my friend. While I'm glad you're listening, I don't know that I'm. I'm glad that I'm your favorite thing. In that, anyway. Hello, you're on the air. Louisville, Kentucky, I think.
+
+[02:19:30] Caller 40:  
+Is this me?
+
+[02:19:31] Art Bell:  
+Yes, yes, yes.
 
 [02:19:33] Caller 40:  
 Yeah, I was just wanting to comment on the megastructure.
@@ -2704,7 +2722,7 @@ Yeah, but mainly you know it's the fact that that much matter couldn't be there 
 Yeah?
 
 [02:22:21] Caller 40:  
-At the very least.
+At the very least, you know, a star itself.
 
 [02:22:22] Art Bell:  
 Be careful about saying couldn't be. Almost anything could be. What we need to do is keep doing the science and find out what really is.

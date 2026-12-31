@@ -119,10 +119,10 @@ Did the chickens have the same holes?
 Yes, they did have it. They did have them in between their wings. They had the they had them in between their wings. The thing is that we can't understand that it's it could be it's very strange that this animal attacks different kinds of animals by bunch by bunch and just all at one time. They collapse 80 or maybe oh they collapse the 79 chickens all at one time. They attacked it. They they they sucked their blood out and they killed them. And nobody knows how that you know. Of course, to catch one chicken, it's very hard. To kill one, and it's very hard. You know, to kill five or six at the same time, it's very hard. But you know, 79 chickens at one time, it's very difficult. And this is why we are still investigating where all these kinds of different people, different part of the island, are calling us and letting us know that they last night they killed their cow, they killed their horse, they killed the four rabbits the other night. Last night they had a out in Carolina. Somebody killed two rabbits. They the other night they killed they killed four chickens.
 
 [00:17:56] Linda Moulton Howe (recording):  
-And they all have...
+And they all have these puncture holes?
 
 [00:17:58] Eddie Deese Conde (recording):  
-These puncture holes. Yes, they did. And they were all domestic animals, and they were in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
+Yes, they did. And they were all domestic animals, and they were in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
 
 [00:18:26] Linda Moulton Howe:  
 Art Eddie Deese Conde says that the number of animals killed in the last two months is estimated now to be several hundred, and it's reminding me and others there in the media world of the famous vampire of Smokey, which terrorized Puerto Rico in the 1970s.
@@ -185,10 +185,13 @@ There would be 18 major quakes, which would be between 7 and 7.9, and so you see
 Yes.
 
 [00:24:53] Moira Timms:  
-You'd see that there's just a labyrinth underneath the ocean depths of trenches and core spreading, tectonic plate ruptures, all of this kind of thing, and it's like a freeway map. So I'm looking at this particular trench here. It's the Kuril Trench. It's a very straight area that goes across the northwest from just above Japan, where Hokkaido is the northern part of the island chain, yes, of course,
+You'd see that there's just a labyrinth underneath the ocean depths of trenches and core spreading, tectonic plate ruptures, all of this kind of thing, and it's like a freeway map. So I'm looking at this particular trench here. It's the Kuril Trench. It's a very straight area that goes across the northwest from just above Japan, where Hokkaido is the northern part of the island chain there,
+
+[00:25:20] Art Bell:  
+Yes, of course. Uh-huh.
 
 [00:25:21] Moira Timms:  
-Huh, to the Kamchatka Peninsula, and then it goes across to Alaska. So this is just slightly northwest of the major area where, as Edgar Cayce said, would be the most turmoil, and you have to watch that area for changes. Well, all part of the scheme of things, and we can't say we're surprised really. Although, you know, the idea of loss of life is always upsetting.
+To the Kamchatka Peninsula, and then it goes across to Alaska. So this is just slightly northwest of the major area where, as Edgar Cayce said, would be the most turmoil, and you have to watch that area for changes. Well, all part of the scheme of things, and we can't say we're surprised really. Although, you know, the idea of loss of life is always upsetting.
 
 [00:25:45] Art Bell:  
 Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my faxers suggested, the beginning of Gordon-Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon-Michael Scallion.
@@ -324,6 +327,9 @@ Do you agree with that?
 
 [00:34:20] Moira Timms:  
 Oh, absolutely, Art. Absolutely. You know what? Logic follows emotion, and like when you're feeling down, or you happen to read the newspaper or the commercial channels, there's any amount of evidence why we're all going to hell. You see, why it's all so terrible, and this is true. This is real stuff. There's no questioning about that. On the other hand, when you're feeling wonderful and you might not read these sources,
+
+[00:34:46] Art Bell:  
+Mm.
 
 [00:34:47] Moira Timms:  
 Or you just appreciate the wonderfulness of the day, or you hear other things that are quite uplifting and inspiring on an entirely different level, then you say, well, there is hope. There is light at the end of the tunnel. And so, what I'm feeling from all of this is, either viewpoint can be justified. It is a fact, however, that because we rely on the news and the newspapers and commercial print media for our information, that news is by definition negative, catastrophic stuff. So you're never going to find how things are improving by reading those sources. You will simply reinforce your fears and your despair.
@@ -554,10 +560,13 @@ All right, Moira.
 I think it might be an attempt, but I think it might be. I think it would be unsuccessful ultimately.
 
 [00:52:39] Art Bell:  
-All right, all right, Moira, hold on. Just currency is going to change. All right.
+All right, all right, Moira, hold on just a mo-
+
+[00:52:41] Art Bell:  
+Currency is going to change. Now ac-
 
 [00:52:44] Moira Timms:  
-Let's preserve the secrets to keep the system going.
+Well, let's preserve the secrets to keep the system going.
 
 [00:52:46] Art Bell:  
 Yes, of course.
@@ -659,7 +668,13 @@ Proposed.
 In fact, if California, Moira, if California falls in the ocean, there's nothing people can do about it.
 
 [01:00:22] Moira Timms:  
-Well, you see, the big picture is that that is part of the overall scenario because what we're coming into with the end of the prophecy cycle is like big time earth changes all over the place. You see, so I do. I just feel that by focusing unduly on every single anomalous thing, it just puts people deep into despair. You know, So it's not that they wouldn't want to know about it, but that is the hard news. It gets in your face and it gets your attention. So I'm presenting soft news here, which is to say, chaos will increase, disorder and crime in the streets will increase. It's the nature of the times, and this is the nature of the challenge. We're coming down the birth canal, as it were. Yes. At the end of this cycle, at the end of the cycle is always the beginning of another one. So it never was comfortable coming down the birth canal. It was just like total chaos, total fright. But it was the beginning of something wonderful and new, and so this is sort of what's going on right now. So the point I want to make before you open it to callers is that at such a time when Intellectual considerations and technology is not going to help us out of these situations. What occurs, according to people like Carl Jung, the psychologist, or Teilhard de Chardin, the Christian philosopher, something happens to the group mind. Archetypes of wholeness emerge from the collective unconsciousness, and you don't have to understand what they mean or even know one when you see one for it to affect the way you think and feel. But there, but what these images are that come out of the mind are sort of unconscious. And primarily, I would just point to what happened when we got into space in 1969. There we were out there. We were looking back at Mother, the planet Earth, our home in the middle of space, and suddenly, you know, you've heard this said before. There were no boundaries, there was no latitude and longitude and geographic boundaries. It was just our planet where we all live, and so that a sphere is the archetypal symbol of the complete whole self. You know, that is a symbol of the center, and the center is the organizing principle, the creative generator of everything that to do with life and happiness and perfection. So when we have such images, and the world tree is another one. You know, the world tree has its roots in the ground and the branches in the heavens. It links heaven and earth, and what you see with what you don't see. That kind of thing. These affect the way we think and are creeping into people's dreams right now. They're showing up in art. There are people all over the planet that are not reported in news, doing ceremony to bring these symbols forth and and just, ex them into the collective consciousness so they can act as mobilizing forces for the way we think and the way we do things. So I just wanted to say, this is what's happening right now as things get more and more intense and as the quickening gets quicker. So there's no place to stand, and that's the nature of chaos. And people really don't have a sense of where they're going. You know, you look at all the urban sprawl. You look at the cancer center cellar, the cancer cell. It's all the same thing. You see, it's growth without restriction. There's no pattern of meaning, and so
+Well, you see, the big picture is that that is part of the overall scenario because what we're coming into with the end of the prophecy cycle is like big time earth changes all over the place. You see, so I do. I just feel that by focusing unduly on every single anomalous thing, it just puts people deep into despair. You know, So it's not that they wouldn't want to know about it, but that is the hard news. It gets in your face and it gets your attention. So I'm presenting soft news here, which is to say, chaos will increase, disorder and crime in the streets will increase. It's the nature of the times, and this is the nature of the challenge. We're coming down the birth canal, as it were.
+
+[01:01:05] Art Bell:  
+Yes.
+
+[01:01:06] Moira Timms:  
+At the end of this cycle, at the end of the cycle is always the beginning of another one. So it never was comfortable coming down the birth canal. It was just like total chaos, total fright. But it was the beginning of something wonderful and new, and so this is sort of what's going on right now. So the point I want to make before you open it to callers is that at such a time when Intellectual considerations and technology is not going to help us out of these situations. What occurs, according to people like Carl Jung, the psychologist, or Teilhard de Chardin, the Christian philosopher, something happens to the group mind. Archetypes of wholeness emerge from the collective unconsciousness, and you don't have to understand what they mean or even know one when you see one for it to affect the way you think and feel. But there, but what these images are that come out of the mind are sort of unconscious. And primarily, I would just point to what happened when we got into space in 1969. There we were out there. We were looking back at Mother, the planet Earth, our home in the middle of space, and suddenly, you know, you've heard this said before. There were no boundaries, there was no latitude and longitude and geographic boundaries. It was just our planet where we all live, and so that a sphere is the archetypal symbol of the complete whole self. You know, that is a symbol of the center, and the center is the organizing principle, the creative generator of everything that to do with life and happiness and perfection. So when we have such images, and the world tree is another one. You know, the world tree has its roots in the ground and the branches in the heavens. It links heaven and earth, and what you see with what you don't see. That kind of thing. These affect the way we think and are creeping into people's dreams right now. They're showing up in art. There are people all over the planet that are not reported in news, doing ceremony to bring these symbols forth and and just, ex them into the collective consciousness so they can act as mobilizing forces for the way we think and the way we do things. So I just wanted to say, this is what's happening right now as things get more and more intense and as the quickening gets quicker. So there's no place to stand, and that's the nature of chaos. And people really don't have a sense of where they're going. You know, you look at all the urban sprawl. You look at the cancer center cellar, the cancer cell. It's all the same thing. You see, it's growth without restriction. There's no pattern of meaning, and so
 
 [01:03:46] Art Bell:  
 Moira,
@@ -698,7 +713,13 @@ Oh, you didn't. No, you didn't. I simply wanted you to understand that many peop
 Yes.
 
 [01:05:10] Art Bell:  
-Okay, good. On the first-time caller line, you're on the air with Moira Timms. Hi. Hello. Hello. Are you there? Guess not. East of the Rockies, you're on the air with Moira Timms. Hi. Well, what am I doing wrong here? Is there anybody there? No, I guess, Moira, I may be doing something wrong here. Let me try one more here. West of the Rockies, you're on the air with Moira Timms. Hello.
+Okay, good. On the first-time caller line, you're on the air with Moira Timms. Hi. Hello.
+
+[01:05:17] Moira Timms:  
+Hello.
+
+[01:05:18] Art Bell:  
+Are you there? Guess not. East of the Rockies, you're on the air with Moira Timms. Hi. Well, what am I doing wrong here? Is there anybody there? No, I guess, Moira, I may be doing something wrong here. Let me try one more here. West of the Rockies, you're on the air with Moira Timms. Hello.
 
 [01:05:38] Caller 1:  
 Hello, Art.
@@ -821,10 +842,7 @@ Lord Jesus, with Christian interpretation, and we could never stop this conversa
 Yes, it would. That's true. All right, Moira and the caller, thank you very much, caller. Moira, hold on. We'll be right back to you. That was clarifying.
 
 [01:10:25] Art Bell:  
-Once before the top of the hour to Moira Timms.
-
-[01:10:28] Art Bell:  
-Moira, I think that you and I look at the same things and see them perhaps somewhat differently. That's what we've got going on here. I look at the earthquakes. I look at the news because I must every single day, and I go by my feelings. You know, my instinctual-we talked about that a little while ago-almost animal-like feelings, and I can't even tell you what it is. I wouldn't even try to put it into words, except to say it's the feeling that something is coming.
+Once before the top of the hour to Moira Timms. Moira, I think that you and I look at the same things and see them perhaps somewhat differently. That's what we've got going on here. I look at the earthquakes. I look at the news because I must every single day, and I go by my feelings. You know, my instinctual-we talked about that a little while ago-almost animal-like feelings, and I can't even tell you what it is. I wouldn't even try to put it into words, except to say it's the feeling that something is coming.
 
 [01:10:58] Moira Timms:  
 Yes.
@@ -848,7 +866,13 @@ Absolutely.
 I would like to say that the way I view prophecy is it's a gift. It's giving us a sneak preview of something that's in the works, and so the purpose of prophecy is to warn us so that if we take notice of it, we have free will and we can take certain constructive action to avert the outcome if it's a negative prophecy. so in that sense, Art. If a negative prophecy is fulfilled, you could say that's the one that failed because we didn't take enough action in the right way to avert whatever the negative outcome was. So I feel a lot of that is what we're dealing with here. It's just we do the best we can given the information that we have from the people in the past who could clearly see the nature of these cycles that repeated, and we all know because at this point we're feeling it as well. Something is coming online that's incredibly exciting and challenging. It's scary at the same time, and so keeping our balance is really what we need to do to see this thing through, and that means taking note of the scientific and the fact in the real world, the earth changes, but also not avoiding spiritual realities or psychological insights that kind of take us into another way of dealing with the same issue. That's it.
 
 [01:12:59] Art Bell:  
-Okay, Moira, do you remember? I've said this to a lot of my guests lately, and really, we're so close to the top of the hour that I'll hold it and we'll do it after the top of the hour. I don't want to get into it because there will not be time for you to respond. Okay. But we'll come back after the top of the hour and we'll explore our differences. Stay right there. Moira Timms is my guest. Her book is Beyond Prophecies and Predictions, and it explores prophecy, prediction, the Bible, kind of meshes it all together, and you'll get more of her take on that, and a bit of what I've got to say after the news coming up next.
+Okay, Moira, do you remember? I've said this to a lot of my guests lately, and really, we're so close to the top of the hour that I'll hold it and we'll do it after the top of the hour. I don't want to get into it because there will not be time for you to respond. But-
+
+[01:13:15] Moira Timms:  
+Okay.
+
+[01:13:15] Art Bell:  
+We'll come back after the top of the hour and we'll explore our differences. Stay right there. Moira Timms is my guest. Her book is Beyond Prophecies and Predictions, and it explores prophecy, prediction, the Bible, kind of meshes it all together, and you'll get more of her take on that, and a bit of what I've got to say after the news coming up next.
 
 [01:13:38] Art Bell:  
 You're listening to the CBC Radio Network from an area near Dreamland, in the High Desert. This is Dreamland.
@@ -1118,7 +1142,10 @@ Mm-hmm.
 I guess next being showing up in Italy in the Vesuvius area, then Mount Pelie, which is near Martinique, and then the West Coast.
 
 [01:27:24] Art Bell:  
-Well, I'm sure you're aware of the new activity in all of the areas that we just talked about, Moira. Hold on, we'll be right back, Bertie. All right, we're working very hard on getting Moira Timms back on the line. Thank you very much, telephone company, for a the lousy connection and then b breaking it when we least expect it. But that too, I'm centered with and used to, it happens all the time. With a little luck, Moira Timms back on Dreamland in just a moment. Stay right there. It is Moira Timms, her book Beyond Prophecies and Predictions, Everyone's Guide to the Coming Changes.
+Well, I'm sure you're aware of the new activity in all of the areas that we just talked about, Moira. Hold on, we'll be right back.
+
+[01:27:31] Art Bell:  
+All right, we're working very hard on getting Moira Timms back on the line. Thank you very much, telephone company, for a the lousy connection and then b breaking it when we least expect it. But that too, I'm centered with and used to, it happens all the time. With a little luck, Moira Timms back on Dreamland in just a moment. Stay right there. It is Moira Timms, her book Beyond Prophecies and Predictions, Everyone's Guide to the Coming Changes.
 
 [01:28:05] Art Bell:  
 And we've got her back on the line once again. Moira, are you there?
@@ -1196,7 +1223,7 @@ Back. I believe it. I believe it was in the last hour. You were talking about th
 Yes.
 
 [01:34:44] Caller 5 (Stephen):  
-I've been very interested in that, and there was a couple of things I was wondering, and I wanted to touch on. First of all, I wanted to know if there was any way, you know, you could tell me how I could follow that. Where would I go to get information on that?
+I've been very interested in that, and there was a couple of things I was wondering, and I wanted to touch on. First of all, I wanted to know if there was any way, you know, you could tell me how I could follow that. Where would I go to get information on that as it unfolds?
 
 [01:35:00] Art Bell:  
 Okay. The answer. Okay. The answer is simple. Listen to my program. It's all here, all the time. And to repeat what Moira said, she talked with Gordon-Michael Scallion in about two days ago, and Moira, you check me if I'm wrong, but he told you that the message was that what will be revealed in Egypt over the next year will cause people to gasp.

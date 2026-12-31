@@ -734,13 +734,13 @@ Hi, this is David in Las Vegas.
 Hello, David.
 
 [00:34:06] Caller 6 (David):  
-Hi, friend of Mad at Midnight's, by the way, for the Midnight Gamblers.
+Hi, friend of Madam Midnight's, by the way, for the Midnight Gambler Show.
 
 [00:34:10] Art Bell:  
 Oh, on KVEG, of course.
 
 [00:34:12] Caller 6 (David):  
-Personal friend of course. I've been listening to you for quite a while, and I have to tell you that I've had a mixed bag of emotions the last week or two.
+Yeah, personal friend of hers. I've been listening to you for quite a while, and I have to tell you that I've had a mixed bag of emotions the last week or two.
 
 [00:34:23] Art Bell:  
 Well, that makes two of us. Don't think I haven't had a mixed bag of emotions too over all this.
@@ -782,7 +782,7 @@ Okay. I'm from Duluth, Minnesota.
 Right.
 
 [00:35:45] Caller 7 (Will):  
-And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability in the light and heavy chains of immunoglobulins. I did this in the '60s, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bopp,
+And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability in the light and heavy chains of immune globulins. I did this in the '60s, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bopp,
 
 [00:36:35] Art Bell:  
 Hale-Bopp? That's Hale-Bopp, sir. B O P P.

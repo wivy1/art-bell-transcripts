@@ -1118,13 +1118,13 @@ Well, I know about the. I went to electronic school, and I know about when they 
 Are things that are horrendously irritating to human beings. Thank you very much for the call. They produce an irritation. These low frequencies produce a great irritation in all humans. Perhaps a less civilized state. That much is pretty well documented scientifically, as a matter of fact. All right, we'll be back in a flash. East of the Rockies, you're on the air. Good morning.
 
 [01:14:16] Caller 17 (Tom):  
-Ah, good morning. Our Tom here in South Bend, Indiana.
+Ah, good morning, Art. Tom here in South Bend, Indiana.
 
 [01:14:19] Art Bell:  
 Hi, Tom.
 
 [01:14:20] Caller 17 (Tom):  
-Do you have your phone number for your newsletter handy?
+Do you have your phone number for your newsletter handy, by any chance?
 
 [01:14:25] Art Bell:  
 Sure, sure.
@@ -1884,7 +1884,13 @@ It is absolutely as good a theory as any other out there, and maybe one with mor
 Mm hmm. They won't let let ideas like that out there. They don't want.
 
 [01:52:53] Art Bell:  
-Well, it's like saying the Earth is round. You know, way back when I really believe that.
+Well, it's like saying the Earth is round.
+
+[01:52:56] Caller 29 (Jeff):  
+Yeah.
+
+[01:52:56] Art Bell:  
+You know, way back when. I really believe that.
 
 [01:52:58] Caller 29 (Jeff):  
 It's just it's people are so afraid of change.
@@ -1938,13 +1944,16 @@ All right. Well, I'll tell you this. I voted for Ross Perot in the last election
 So did I.
 
 [01:54:57] Art Bell:  
-And I'm not exactly sure what I would do this time. It kind of depends on you know Dole and who he picks, and how I see the race shaping up, and who offers a third-party run. If it's Perot, I will look at him. Okay.
+And I'm not exactly sure what I would do this time. It kind of depends on you know Dole and who he picks, and how I see the race shaping up, and who offers a third-party run. If it's Perot, I will look at him.
 
 [01:55:14] Caller 30:  
-So anyway.
+Okay. So anyway.
 
 [01:55:18] Art Bell:  
-But anyway, to me, he's a little iffy. He's iffy.
+But anyway, to me, he's a little iffy.
+
+[01:55:20] Caller 30:  
+He's iffy.
 
 [01:55:21] Art Bell:  
 Yeah.
@@ -2126,10 +2135,7 @@ Stiff.
 Here, stiff. Listen, I was listening last night, and I think that was a night you had your wife on.
 
 [02:03:12] Art Bell:  
-It was,
-
-[02:03:13] Art Bell:  
-Yes,
+It was, yes.
 
 [02:03:13] Caller 33 (Richard):  
 And she sounded very nice.
@@ -2411,7 +2417,10 @@ No.
 You lie. Comets don't change course.
 
 [02:13:08] Caller 36 (Scott):  
-Well, maybe it was the optics or something. The way I was looking at it, it was.
+Well, maybe it was the optics or something. The way I was looking at it, but-
+
+[02:13:10] Art Bell:  
+It was.
 
 [02:13:12] Caller 36 (Scott):  
 Anyway, I have a comment for you on one of your callers called about the Noah's Ark and the in Mount Ararat and the flood and that kind of thing.
@@ -2426,15 +2435,28 @@ I'm a Bible believing Christian.
 Yes, sir.
 
 [02:13:24] Caller 36 (Scott):  
-And I think that there's no inconsistency with there being the possibility of a very advanced civilization prior to
+And I think that there's no inconsistency with there being the possibility of a very advanced civilization prior to the flood-
 
 [02:13:34] Art Bell:  
-That's fine. And most of the people, yeah, look, most of the people calling here like you, but you heard the guy a little while ago.
+Well, that's fine. And most of the people, yeah, look, most of the people who call me are like you.
+
+[02:13:37] Caller 36 (Scott):  
+Uh-huh.
+
+[02:13:38] Art Bell:  
+But you heard the guy a little while ago.
+
+[02:13:39] Caller 36 (Scott):  
+Uh-huh.
 
 [02:13:40] Art Bell:  
-Huh. He was sincere. He was absolutely sincere, and he says it just can't be right.
+He was sincere. He was absolutely sincere, and he says it just can't be.
 
-And there are a lot of people like that, Christians,
+[02:13:46] Caller 36 (Scott):  
+Right.
+
+[02:13:46] Art Bell:  
+And there are a lot of people like that, Christians.
 
 [02:13:49] Caller 36 (Scott):  
 Right? And that's probably due just to a lack of sophistication on some people's part, because there's some good archaeology going on right now where they're discovering things like electromagnetic transmitters and stuff. There are thousands year old, you know, that could that are dating back to a pre-flood civilization. So it's possible. Like if you study the Tower of Babel, I mean, building a towers to the heavens, maybe that was a rocket launcher.
@@ -3134,7 +3156,7 @@ You love America?
 I love all people. I think.
 
 [02:45:11] Art Bell:  
-No, no, no! Don't be afraid to say it.
+No, no, no! Don't be afraid to say it. Just say yes.
 
 [02:45:14] Caller 44 (Dean):  
 Sure, I do. I love America, and I love everything it stands for in its constitutional state.

@@ -1558,13 +1558,16 @@ Have you warned- have you warned people?
 Have you- have you warned people?
 
 [02:05:31] Caller 11:  
-No, because for so long in my life, I'd had these types of dreams that I'd been told as a young child, discount them. That's the devil. It's nothing to worry about. It. You're just seeing things. Been told I was crazy quite a bit. No, I've been told you.
+No, because for so long in my life, I'd had these types of dreams that I'd been told as a young child, discount them. That's the devil. It's nothing to worry about. It. You're just seeing things. Been told I was crazy quite a bit. No, I-
 
-[02:05:45] Zeph Daniel:  
-Well, hey, this is a good call, right?
+[02:05:44] Zeph Daniel:  
+You've been told, you- well, hey, this is a good call, Art.
 
-[02:05:47] Caller 11:  
-Yeah. You know, and you know, I walked around. I've got a wife. I've got kids. I've got a family. I have a job. You know,
+[02:05:47] Art Bell:  
+Yeah.
+
+[02:05:48] Caller 11:  
+You know, and you know, I walked around. I've got a wife. I've got kids. I've got a family. I have a job. You know,
 
 [02:05:54] Art Bell:  
 And by the way, Zeph is married too, right, Zeph?

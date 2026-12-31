@@ -1196,7 +1196,19 @@ Yeah.
 And if there is not some other form of tragedy now, there will be one later. There could be a rock from space that would. I mean, if all of this stuff that they're going to stuff in the ground, doctor, got exposed, either into a water table or got exposed to the air, by accident, what would the likely results be?
 
 [01:41:58] Charles Till:  
-Well, the result would be one that you would- it would vary. Look, I've worked with a lot of radioactivity over the years, and when the let's talk about spent fuel. When the spent fuel first comes out of the reactor, it's very hot indeed, very radioactive. You don't want to be standing by it. But it doesn't take very many weeks before most of that dies away. The very long-lived material is not very radioactive. In other words, in order for it to harm a human, I mean you can stand by it. In fact, you can pick it up in your hands. I've done that in experiments. The very long life stuff has to be ingested, as you would ingest arsenic or something else, heavy metal like that, that would harm you.
+Well, the result would be one that you would- it would vary. Look, I've worked with a lot of radioactivity over the years, and when the let's talk about spent fuel. When the spent fuel first comes out of the reactor, it's very hot indeed, very radioactive. You don't want to be standing by it. But it doesn't take very many weeks before most of that dies away. The very long-lived material is not very radioactive. In other words, in order for it to harm a human, I mean you can stand by it. In fact, you can pick it up in your hands. I've done that
+
+[01:42:47] Art Bell:  
+Mm-hmm.
+
+[01:42:47] Charles Till:  
+in experiments. The very long life stuff has to be ingested, as you would ingest arsenic or something else,
+
+[01:42:57] Art Bell:  
+Mm-hmm.
+
+[01:42:58] Charles Till:  
+heavy metal like that, that would harm you.
 
 [01:43:00] Art Bell:  
 You see, that's why I was asking about water tables.
@@ -1775,7 +1787,19 @@ Such a you know an advancement in science, and but you know we are concerned, an
 Of course.
 
 [02:27:17] Caller 5:  
-And you know, we're very confident, and we're you know, my old aunt was chemical buyer for one of the uranium mines, and she told me that she was very confident herself, right? So you know, we're calm, and you know, like our family has tons of real estate, and you know, we're confident investing in those areas.
+And you know, we're very confident, and we're you know, my old aunt was chemical buyer for one of the uranium mines, and she
+
+[02:27:25] Charles Till:  
+Mm-hmm.
+
+[02:27:26] Caller 5:  
+told me that she was very confident herself, right? So you know, we're calm, and you know, like our family has tons of real estate,
+
+[02:27:32] Charles Till:  
+Mm-hmm.
+
+[02:27:33] Caller 5:  
+And you know, we're confident investing in those areas, and-
 
 [02:27:36] Art Bell:  
 Well, caller, you know, I'd like to say that I'm confident, but I'm admitting that I don't know enough about it to be confident. In other words, even scientifically, I just I'm not aware of enough of it to feel confident, and I think a lot of Americans and Canadians share that point of view simply because they don't understand the process itself, and frankly, they've seen some mistakes made, and that has a way of undermining the confidence of people when they see mistake made. Doctor, how do you react to that?

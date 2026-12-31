@@ -308,7 +308,7 @@ Chamberlain, Saskatchewan.
 Yes.
 
 [00:38:04] Art Bell:  
-I'm out of curiosity, sir. How are you able to get through to our international line?
+Out of curiosity, sir, how are you able to get through to our international line?
 
 [00:38:08] Caller 4:  
 I phone 1-800-CALL-ATT.
@@ -1657,10 +1657,10 @@ Oh yeah.
 I was very tempted. I flew right over the Mekong as I went to Bangkok, and I looked down, and I was debating mentally, you know, whether I wanted to make a quick side trip and go back and see what they now call Ho Chi Minh City. And I didn't then, but I may yet do it. How about you?
 
 [02:16:15] H. Paul Shuch:  
-Well, I've been back to Korea, and that's about as close as I've been to that part of the world. Been back several times to Korea and Japan. I have mixed feelings about going further south, aren't I? I'll be honest with you. Yeah,
+Well, I've been back to Korea, and that's about as close as I've been to that part of the world. Been back several times to Korea and Japan. I have mixed feelings about going further south, Art, I'll be honest with you.
 
 [02:16:27] Art Bell:  
-me too.
+Yeah, me too.
 
 [02:16:28] H. Paul Shuch:  
 By the way, welcome back, welcome home, brother.
@@ -2299,7 +2299,7 @@ Hey, what's going on, Art? This is Ben with KFMJ 99.9 FM in Ketchikan, Alaska, a
 Okay.
 
 [02:58:35] Caller 12 (Ben):  
-Okay. Okay, I'm making sure I still had through there. I got a buzz on it.
+Okay, I was making sure I still had through there. I got a buzz on it.
 
 [02:58:38] Art Bell:  
 No, you're on the air, sir. Go right ahead.
@@ -2383,10 +2383,19 @@ I think I see where you're going, and let me try to anticipate this. I have two 
 Okay, but what he did say was that the 3.8-meter dish, which would yield a certain amount of gain at 3 or 4 gigahertz, would yield considerably less gain down where you want to look.
 
 [03:02:38] H. Paul Shuch:  
-That's true. That you have more gain as you go higher in frequency, but you know, as you go up in frequency, you also have more free space path loss, and they almost exactly cancel. You end up being pretty much invariant of antenna size or a frequency for a given antenna size. When you double the frequency, your antenna gain goes up 6 dB, and your path loss also goes up 6 dB. So you're right back where you started.
+That's true. That you have more gain as you go higher in frequency, but you know, as you go up in frequency, you also have more free space path loss, and they almost exactly cancel.
+
+[03:02:48] Caller 13 (John):  
+Yeah, but I wonder-
+
+[03:02:48] H. Paul Shuch:  
+So you end up being pretty much invariant of antenna size or a frequency for a given antenna size. When you double the frequency, your antenna gain goes up 6 dB, and your path loss also goes up 6 dB. So you're right back where you started.
+
+[03:03:02] Art Bell:  
+Ah.
 
 [03:03:02] Caller 13 (John):  
-Ah, if the sweet point isn't reached someplace in, or you know between 2,000 and 3,000. Given, of course, the accuracy of the dish. You know, if you're going to use a big dish and it's not accurate, and you're going up to 10 gigahertz or so, it's just not going to work.
+I wonder if the sweet point isn't reached someplace in, or you know between 2,000 and 3,000. Given, of course, the accuracy of the dish. You know, if you're going to use a big dish and it's not accurate, and you're going up to 10 gigahertz or so, it's just not going to work.
 
 [03:03:19] H. Paul Shuch:  
 Well, some dishes will work higher in frequency better than others. The answer is you use your dish on whatever frequency it works and hope for the best.
@@ -2398,7 +2407,13 @@ Yeah, but I would kind of go for the up to about 3,000, but maybe 2 to 3 thousan
 Great if you've got the equipment, go for it.
 
 [03:03:35] Caller 13 (John):  
-This is one technical night. Great, really enjoy it, Art.
+This is one technical night. Great.
+
+[03:03:37] Art Bell:  
+Yes, it is.
+
+[03:03:38] Caller 13 (John):  
+Really enjoy it, Art.
 
 [03:03:38] Art Bell:  
 Every now and then I try to do something totally different, and that's what this is. West of the Rockies, you're on the air with Dr. Paul Shuch. Hi.
