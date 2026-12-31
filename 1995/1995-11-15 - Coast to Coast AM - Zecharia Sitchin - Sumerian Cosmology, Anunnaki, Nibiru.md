@@ -208,7 +208,7 @@ I don't think so. I don't think so in universal terms. There is, of course, a un
 Do you subscribe to that?
 
 [00:19:31] Zecharia Sitchin:  
-Based on what I read, because I'm not an astrophysicist, but this, but on what I read, it does make sense.
+Based on what I read, because I'm not an astrophysicist, but based on what I read, it does make sense.
 
 The question is, of course, what made that nucleus explode and thus bring about our present universe? And some of the mysteries in the universe are that earlier discoveries this year showed that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy.
 

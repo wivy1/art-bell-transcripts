@@ -803,7 +803,7 @@ Yeah.
 Why we haven't been back? He said because the American people don't care.
 
 [00:58:13] Jerry Pournelle:  
-I think that's not true. But whether they care enough at again, let me see. Dr. Mitchell comes from NASA and he sees things the NASA way.
+I think that's not true. But whether they care enough at again, let me see. Ed Mitchell comes from NASA and he sees things the NASA way.
 
 [00:58:25] Art Bell:  
 Right.
