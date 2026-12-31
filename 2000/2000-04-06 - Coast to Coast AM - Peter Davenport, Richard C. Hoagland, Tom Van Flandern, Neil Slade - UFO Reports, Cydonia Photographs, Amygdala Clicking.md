@@ -1231,7 +1231,7 @@ Seems to go up under the plateau. You can see the bulge in the plateau where the
 A tunnel. Well, we all know Mars once had water on it. Could that be an artifact of the fact that there was water there, or is this? Is this more strikingly not natural, Professor?
 
 [00:57:05] Tom Van Flandern:  
-Let me give you a quick overview of the whole plateau. There seems to be a notch, almost half rectangular in shape, on the south wall. A very large rectangular-shaped cutout in that wall.
+Let me give you a quick overview of the whole plateau. There seems to be a notch, almost half rectangular in shape, on the south wall, a very large rectangular-shaped cutout in that wall.
 
 [00:57:20] Richard C. Hoagland:  
 This is of the fort.
