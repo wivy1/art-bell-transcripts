@@ -4797,10 +4797,10 @@ Have you ever noticed how the chupacabra looks like a baby dragon?
 Yeah, it does kind of look like a dragon.
 
 [03:25:01] Caller 71 (Mike):  
-It's red eyes and green skin. That's
+It's red eyes and green skin.
 
 [03:25:02] Art Bell:  
-Right.
+That's right.
 
 [03:25:03] Caller 71 (Mike):  
 The fins on the back look like wings. Maybe it's a subspecies. Maybe the Bigfoot Bigfoot, the Nessie, and the Chupacabra are like psychic animals that can travel in between dimensions, and so we can't find them because they can disappear.

@@ -1226,7 +1226,7 @@ Yes.
 We'll address further work on the Mark of the Beast and find out exactly what is defective about this vaccine that will be on the streets in three years.
 
 [01:31:19] Art Bell:  
-Okay, that's just fine. I too would like to see some more fun projects. Although it's kind of, I understand that you do it for diversion, but with-
+Okay, that's just fine. I too would like to see some more fun projects. Although it's kind of, I understand that you do it for diversion, but with what-
 
 [01:31:33] Edward A. Dames:  
 The novelty acts as a stimulus. In experimental psychology, for instance, it's well known that novelty acts as a stimulus, and it's the same in everyday life. In fact, as I mentioned before, there appears to be something out there, either a control system or either the collective unconscious that always ups the ante with regard to so-called abductions and UFO phenomena. For instance, the novelty has to be kept up. Hollywood knows this. It isn't good enough just to see a flying saucer anymore. Nobody would give a flying saucer the time of day in this decade, as it did in the late '40s and '50s.
@@ -2123,7 +2123,7 @@ It's fixed.
 It is an event of such magnitude that, for all intents and purposes, it appears to be fixed. Now, don't get me wrong here. I'm a firm believer in prayer, and I don't think there's anything more powerful in terms of the human-
 
 [02:24:30] Caller 13 (Mark):  
-That's what I was alluding to-
+That's what I was alluding to. Could it possibly be changed?
 
 [02:24:31] Edward A. Dames:  
 Human reality of prayer. But I'm also a practical man. I'm a very practical man, and it is not practical to think that collectively we've got it together enough to stop the war that's about to occur in the Middle East. Those kinds of things, much less a physical, geophysical event or earthquakes, things like that, that's on the horizon. So, I'm pretty much a pessimist along those lines.

@@ -43,8 +43,8 @@ There's certain different techniques and so forth. I didn't get to go all the wa
 [00:19:38] Art Bell:  
 I'm not clear that it's a different thing. In other words, remote viewers are able to, in essence, be in two places at the same time - a quantum jump, if you will - as this is described as quantum teleportation is described to be. But never fear, we'll get an expert in the area to explain it to us.
 
-[00:19:57] Caller 1 (Wade):  
-It sounds like, with the way I understood the psychic teleports, it's actually using your mind to physically alter or different- to make a physical capacity.
+[00:19:54] Caller 1 (Wade):  
+Yeah. It sounds like, with the way I understood the psychic teleports, it's actually using your mind to physically alter or different- to make a physical capacity.
 
 [00:20:10] Art Bell:  
 Well, the way it hit me was to essentially physically be in two places at the same time, but that's not all that different from remote viewing.

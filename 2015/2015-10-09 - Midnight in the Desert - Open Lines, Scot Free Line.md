@@ -329,7 +329,7 @@ Well, Singapore has the same kind of thing, and they caught me with more than 20
 Yeah.
 
 [00:32:48] Caller 4 (James):  
-But I
+But I had
 
 [00:32:49] Art Bell:  
 20 cigarettes. Why are they bothering you about 20 cigarettes?
@@ -2303,7 +2303,7 @@ The same layout, the same everything. So.
 So if it had not worked out for you, I mean, you were piling one bad idea on top of another, really.
 
 [01:59:21] Caller 27 (Melissa):  
-Too much, but
+Pretty much, but
 
 [01:59:24] Art Bell:  
 That was lucky. All right.

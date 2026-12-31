@@ -460,7 +460,13 @@ Yes, this spike is a terrorist attack, Art. And this is what we know about it so
 All right.
 
 [00:31:49] Edward A. Dames:  
-This is a terrorist attack. It is a biological weapon on what appears to be Shea Stadium in New York City. There's a possibility of Yankee Stadium, but our sketches show us more. They look more like Shea Stadium, and it's a very big stadium too. So we're saying the way it looks right now, we have in the month of July a biological warfare attack on Shea Stadium. We know that it's done by three or four individuals who enter the stadium with the biological agents and disseminate them in the stadium. We don't know if they're there when this happens or not. It looks like they're stay-behind boxes, but we're not sure yet. But we do know it's biological. It's not high explosive. It's not missile launched. It's brought into the stadium and it's bio.
+This is a terrorist attack. It is a biological weapon.
+
+[00:31:55] Art Bell:  
+Oh, boy.
+
+[00:31:57] Edward A. Dames:  
+On what appears to be Shea Stadium in New York City. There's a possibility of Yankee Stadium, but our sketches show us more. They look more like Shea Stadium, and it's a very big stadium too. So we're saying the way it looks right now, we have in the month of July a biological warfare attack on Shea Stadium. We know that it's done by three or four individuals who enter the stadium with the biological agents and disseminate them in the stadium. We don't know if they're there when this happens or not. It looks like they're stay-behind boxes, but we're not sure yet. But we do know it's biological. It's not high explosive. It's not missile launched. It's brought into the stadium and it's bio.
 
 [00:32:43] Art Bell:  
 Do you know anything about the nature of the organism?
@@ -787,13 +793,13 @@ I don't even know how to put parameters on the idea of success or failure. But w
 Well, Satan is not here to tell us the straight story, so there are many perils ahead for you, and it may be that what we would view as one of God's successes is instead one of Satan's successes.
 
 [00:54:41] Edward A. Dames:  
-That's exactly correct, and that's my point, Art. We should not second guess this because the ignorance would not be blissful then. We should not engage in second guessing when we're dealing with someone who is - some thing, some entity and forces that are associated with this entity that are so powerful and so devious. We better take a closer look.
+That's exactly correct, and that's my point, Art. We should not second guess this because the ignorance would really be- we would not be blissful then. We should not engage in second guessing when we're dealing with someone who is - some thing, some entity and forces that are associated with this entity that are so powerful and so devious. We better take a closer look.
 
 [00:55:09] Art Bell:  
 What do you- Just offhand, Ed, Just offhand, what do you think Satan's disposition would be if he became aware that you were remote viewing him with an eye toward doing battle with or stopping him in some way from doing what he wanted to do, if he became aware that you were prying, what do you think would happen? Just off the top of your head.
 
 [00:55:43] Edward A. Dames:  
-I think that there are some possibly horrible things ahead. I'm not certain of that, but I am faith. I do have a lot of faith, and I'm going to do this. Whether I mean war is horrible, Art. You and I were both volunteers, you know. Or I don't know if you were a draftee or not, but there's only so many ways to die.
+I think that there are some possibly horrible things ahead. I'm not certain of that, but I am a fai- I do have a lot of faith, and I'm going to do this whether or- I mean, war is horrible, Art. You and I were both volunteers, you know. Or I don't know if you were a draftee or not, but there's only so many ways to die.
 
 [00:56:06] Art Bell:  
 I volunteered.

@@ -367,7 +367,13 @@ Yes.
 What have I done to deserve a life of such continuing struggle? And somebody, just tell me the rules. I promise I'll play. Just tell me the rules here. And with that, I heard in my mind, in my head, a thought, and the thought said, "Neale, do you really want answers to all of these questions, or are you just simply venting?" And I said to myself, I was a bit frightened by this thought because the thought was so loud in my mind that it almost sounded as if someone had whispered that into my right ear.
 
 [00:52:46] Art Bell:  
-Well, I think we all can discern in our own minds our thoughts. In other words, I know when I'm thinking a thought that is, or at least I hope I do, my original thought. Now I have never heard what I consider to be an external voice. Maybe that's because I have never listened, or I have never asked. I don't know, but I think that I would know when I was hearing a true external thought, or maybe that's - maybe I'm wrong. Maybe I wouldn't know. Well, maybe our mental wards across America are filled with people who hear voices. I mean, there would be that criticism, Neale.
+Well, I think we all can discern in our own minds our thoughts. In other words, I know when I'm thinking a thought that is, or at least I hope I do, my original thought. Now I have never heard what I consider to be an external voice. Maybe that's because I have never listened, or I have never asked. I don't know, but I think that I would know when I was hearing a true external thought, or maybe that's - maybe I'm wrong. Maybe I wouldn't know.
+
+[00:53:18] Neale Donald Walsch:  
+Well-
+
+[00:53:18] Art Bell:  
+Maybe our mental wards across America are filled with people who hear voices. I mean, there would be that criticism, Neale.
 
 [00:53:25] Neale Donald Walsch:  
 No question. I wouldn't blame anyone for being skeptical in the extreme when they hear what I have to say. But when I start explaining it, then all of a sudden, more and more people say, "Well, you know, I can relate to that." I say to people, for instance, "Have you never really had a thought just pop into your head out of nowhere, just or been pondering a problem and have the solution just jump into your mind out of no place?" And when I talk to engineers and people, and I have people say to me, "Oh yes, that's happened to me often." I said, "Well, well, well, well, that's what I'm talking about here."
@@ -1343,7 +1349,19 @@ I am in Portland, Oregon.
 Portland, KEX.
 
 [02:44:38] Caller 13:  
-That's correct. Well, Art, it was a very interesting program tonight, and I have just a couple of comments, particularly regarding Neale's opinions and how they relate to biblical philosophy. I think it's very interesting if you take Judeo-Christian philosophy, which states that God is omnipotent and omnipresent, and if you follow that through logically, we would have to come to the conclusion that we are God. His description of heaven as being included as being aware of this common God consciousness and hell, perhaps as living out this individuation, this separateness, I thought was also very interesting. And follows with the Christian-
+That's correct. Well, Art, it was a very interesting program tonight, and I have just a couple of comments, particularly regarding Neale's opinions and how they relate to biblical philosophy. I think it's very interesting if you take Judeo-Christian philosophy, which states that God is omnipotent and omnipresent, and if you follow that through logically, we would have to come to the conclusion that we are God. His description of heaven as being included as being aware of this common God consciousness and hell, perhaps as living out this individuation, this separateness,
+
+[02:45:36] Art Bell:  
+Mm-hmm.
+
+[02:45:36] Caller 13:  
+I thought was also very interesting.
+
+[02:45:38] Art Bell:  
+Mm-hmm.
+
+[02:45:39] Caller 13:  
+And follows with the Christian philosophy.
 
 [02:45:41] Art Bell:  
 Well, if that is an accurate description, then it could be certainly said there's a lot more hell than heaven on earth.

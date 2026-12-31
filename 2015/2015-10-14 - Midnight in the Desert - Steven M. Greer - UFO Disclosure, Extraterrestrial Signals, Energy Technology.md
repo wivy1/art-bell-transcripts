@@ -276,10 +276,10 @@ Okay. And so in a sense, it becomes the inertia, or if you want to look at the m
 All right, let me make a statement, and you can react to it. All right, you and I have known each other many-well, probably 15 years or more, and-
 
 [00:41:56] Steven M. Greer:  
-Longer.
+Longer, yeah.
 
-[00:41:56] Art Bell:  
-Yeah, yeah, maybe longer. So during that time, Doctor, you've been on my show many times, and many times you have said, "Art, this is it. We've really got it." I can't tell you anymore right now, but so and so has developed such and such, and this is really it. And of course, something has always happened, and it hasn't been it.
+[00:41:57] Art Bell:  
+Yeah, maybe longer. So during that time, Doctor, you've been on my show many times, and many times you have said, "Art, this is it. We've really got it." I can't tell you anymore right now, but so and so has developed such and such, and this is really it. And of course, something has always happened, and it hasn't been it.
 
 [00:42:20] Steven M. Greer:  
 Yeah, it's been a disaster, particularly with the technologies. Yeah.

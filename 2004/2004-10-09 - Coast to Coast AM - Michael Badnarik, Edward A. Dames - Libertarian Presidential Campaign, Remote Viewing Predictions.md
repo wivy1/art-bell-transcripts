@@ -2203,13 +2203,19 @@ Earlier in the show, he mentioned that Israel would take out Iran's nuclear weap
 I don't want. I don't want a discourse on the consequences because I would like to use. It would be for me. I would want to use my skills to look at consequences, and I prefer not to do that anyway. Basically, jet aircraft and bunker buster bombs. Soon.
 
 [02:43:11] Art Bell:  
-In today's world, that's just not all that hard to believe.
+In today's world, that's just not all that hard to believe, is it?
 
 [02:43:15] Ed Dames:  
-Well, they've done it before in Iraq.
+Well, they've done it before in Iraq, so-
 
 [02:43:17] Art Bell:  
-Yeah, yeah, that's absolutely right. And they're very proactive in their own defense.
+Yeah, yeah, that's absolutely right.
+
+[02:43:19] Ed Dames:  
+They've had practice. They-
+
+[02:43:20] Art Bell:  
+And they're very proactive in their own defense.
 
 [02:43:23] Ed Dames:  
 And very proficient as well.

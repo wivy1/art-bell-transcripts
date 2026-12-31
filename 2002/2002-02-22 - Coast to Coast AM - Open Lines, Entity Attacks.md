@@ -1393,7 +1393,7 @@ Hello, Art.
 Hi.
 
 [01:18:37] Caller 15:  
-There are many, many different ways to do exorcisms. Last night you were asking what would a Buddhist do. Usually use incense and sound vibrations from Tibetan bowls or gongs.
+There are many, many different ways to do exorcisms. Last night you were asking what would a Buddhist do. Buddhists usually use incense and sound vibrations from Tibetan bowls or gongs.
 
 [01:18:54] Art Bell:  
 Well, my point was really that exorcisms are not just common to Christianity. In other words, exorcisms of apparent necessity are performed all over the world by those of just about every major faith you could name.
@@ -2782,10 +2782,16 @@ Okay.
 And it wasn't like a rainbow. It was almost like you know a gas slick.
 
 [02:05:47] Art Bell:  
-Well, that can happen. Yeah, I follow what you're saying, but the moisture content in the cloud conceivably could produce that prism effect if there was enough moisture content. So.
+Well, that can happen. Yeah, I follow what you're saying, but the moisture content in the cloud conceivably could produce that prism effect if there was enough moisture content. So, I don't know.
 
 [02:06:00] Caller 25:  
-Well, it was pretty strange looking though, because I'd never seen it before, and I've looked at. Well, I always look at the sky.
+Well, it was pretty strange looking though, because I'd never seen it before, and I've looked at -
+
+[02:06:04] Art Bell:  
+Well, I -
+
+[02:06:05] Caller 25:  
+I always look at the sky.
 
 [02:06:06] Art Bell:  
 I hear you, but I okay. I've seen a lot of interesting, very, very interesting, even puzzling things like what she just talked about. I've even seen now. Some freak out. I think I've seen two suns. I actually think that I've seen two suns. Now I'm sure it's an optical conclusion of some sort, but it really has looked like there were two suns at one time. Now it's probably some sort of highly intense reflection on a cloud from the sun itself that causes that effect. But boy, I'll tell you, to the eye, you would swear that you're seeing two suns. First-time caller line. You're on the air.

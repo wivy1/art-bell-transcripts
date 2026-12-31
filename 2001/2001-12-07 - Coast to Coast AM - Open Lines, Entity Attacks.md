@@ -274,10 +274,22 @@ And yanked.
 And yanked.
 
 [00:24:46] Caller 2:  
-I went out off the footboard of my bed, and I went at least my body length and a half, sheets and all, across the room. And actually, hit a wall. I would have gone farther probably, but I didn't hit the wall.
+I went out off the footboard of my bed, and I went at least my body length and a half, sheets and all, across the room. And-
+
+[00:24:57] Art Bell:  
+Holy smokes!
+
+[00:24:58] Caller 2:  
+Actually hit a wall. I would have gone farther probably if I didn't hit the wall.
 
 [00:25:01] Art Bell:  
-Holy mackerel! And landed on the floor.
+Holy mackerel!
+
+[00:25:01] Caller 2:  
+And-
+
+[00:25:02] Art Bell:  
+And landed on the floor?
 
 [00:25:04] Caller 2:  
 Oh yeah, I mean, you know, even when I was a kid, I try to rationalize. You know, maybe it was some muscle contraction or something like that. But I mean, I don't know how I could possibly have done something like that at 11 years old. You know, hurled myself horizontally over the footboard of my bed and across the room. I just, I mean, I can still feel something. You know, I can still you know think back and remember something grabbing my ankles.

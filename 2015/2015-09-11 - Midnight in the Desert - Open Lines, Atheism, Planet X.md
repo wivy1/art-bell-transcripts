@@ -2383,7 +2383,13 @@ I don't. I was in sixth grade. I haven't.
 I understand that. Are you married, lady? Now?
 
 [01:39:10] Caller 24 (Marcy):  
-Oh yes, yes. I'm married, divorced, and single again.
+Oh yes, yes.
+
+[01:39:12] Art Bell:  
+You are.
+
+[01:39:12] Caller 24 (Marcy):  
+I'm married, divorced, and single again.
 
 [01:39:15] Art Bell:  
 Okay. All righty. Well, listen. Thank you. Thank you very much for the story. And I'm not sure what to say beyond that. We still have our poor atheist waiting on the line for somebody of godly substance to come along. Let's let's go to I don't know Rory. How about Rory? Hello. Hello.

@@ -659,7 +659,19 @@ We need to take a practical position to living in a dangerous cosmic environment
 That's exactly where I was going, Graham. I was going to ask you, and this is a really, really critical, very important question. In your view, is mankind now any more or less warlike than we always have been?
 
 [01:25:17] Graham Hancock:  
-I actually think that we are much more warlike than we've always been. I think it's getting worse and worse because the same atavistic, primitive urges that led to those bloody medieval wars with swords and spears are still at play. We still haven't grown up. We're still infantile, and we are now equipped with really dangerous toys, which can cause absolute havoc and chaos in the world. Actually, never mind a comet. You know, we're perfectly capable of wiping ourselves out, of taking this beautiful garden that the universe has given us to play in, and turning it into a hell world. And we're in the process of doing that. And I can't help feeling that there are powers at work which are manipulating us to think in this way, which are pressing our primitive buttons in our, you know, in our deep reptilian brain, and not allowing us to begin to think clearly and openly. If we thought clearly and openly, we wouldn't have a single nuclear weapon on this planet. They're just such deadly, dreadful, dreadful things. But you know, we do. If we thought clearly and openly, we wouldn't be allowing the destruction of the Amazon rainforest. Obviously, our society is just you know a little bit insane, absolutely crazy,
+I actually think that we are much more warlike than we've always been. I think it's getting worse and worse because the same atavistic, primitive urges that led to those bloody medieval wars-
+
+[01:25:33] Art Bell:  
+Mm.
+
+[01:25:34] Graham Hancock:  
+With swords and spears are still at play. We still haven't grown up. We're still infantile, and we are now equipped with really dangerous toys-
+
+[01:25:44] Art Bell:  
+Yes.
+
+[01:25:44] Graham Hancock:  
+Which can cause absolute havoc and chaos in the world. Actually, never mind a comet. You know, we're perfectly capable of wiping ourselves out, of taking this beautiful garden that the universe has given us to play in, and turning it into a hell world. And we're in the process of doing that. And I can't help feeling that there are powers at work which are manipulating us to think in this way, which are pressing our primitive buttons in our, you know, in our deep reptilian brain, and not allowing us to begin to think clearly and openly. If we thought clearly and openly, we wouldn't have a single nuclear weapon on this planet. They're just such deadly, dreadful, dreadful things. But you know, we do. If we thought clearly and openly, we wouldn't be allowing the destruction of the Amazon rainforest. Obviously, our society is just you know a little bit insane, absolutely crazy,
 
 [01:26:40] Art Bell:  
 Mm-hmm.
@@ -1120,7 +1132,13 @@ Definitely, definitely,
 Really?
 
 [02:10:57] Graham Hancock:  
-No doubt about it. Look, not for everyone. You know, we all have different body chemistry. Some people, marijuana doesn't serve at all. Just as there are some, you know, some people that other medicines don't serve. But others, definitely, there is a breakthrough in creativity. I don't think I would have written any of my books of historical mystery if I had not started smoking marijuana at the age of 37.
+No doubt about it. Look, not for everyone. You know, we all have different body chemistry.
+
+[02:11:02] Art Bell:  
+Very true.
+
+[02:11:03] Graham Hancock:  
+Some people, marijuana doesn't serve at all. Just as there are some, you know, some people that other medicines don't serve. But others, definitely, there is a breakthrough in creativity. I don't think I would have written any of my books of historical mystery if I had not started smoking marijuana at the age of 37.
 
 [02:11:21] Art Bell:  
 Really?
@@ -1426,7 +1444,13 @@ Wish to say I’m not your first Australian call. I would have liked to be. I wa
 Hancock.
 
 [02:46:13] Caller 5 (Keelan):  
-Hancock. Hancock. I'm sorry. I'm wondering if Mr. Hancock had any opinions on the unknowns. I can't pronounce it. It's German. Their work with psychedelics during World War II.
+Hancock. Hancock. I'm sorry.
+
+[02:46:14] Art Bell:  
+Yeah.
+
+[02:46:16] Caller 5 (Keelan):  
+I'm wondering if Mr. Hancock had any opinions on the unknowns. I can't pronounce it. It's German. Their work with psychedelics during World War II.
 
 [02:46:25] Graham Hancock:  
 The use of psychedelics by the Germans in World War II. What I can tell you is, psychedelics are powerful agencies. They can be used for good or for ill. All is not sweetness and light in the psychedelic garden. The ancient Aztecs used psychedelics as part of their human sacrifice rituals. The fact that one uses a psychedelic does not automatically mean that one is a good person. It's the intention that is brought to the psychedelic experience that matters. And if very negative and dark intentions are brought to it, then the consequences can be extremely negative and dark. And it wouldn't surprise me if the death cult of the Nazis made use of these substances to enhance their occult powers. That is unfortunately the case with these psychedelic instruments, they are used also in shamanistic cultures. There are healers, curanderos, and there are sorcerers, brujos. What matters is the choices we make and the intention we bring to the experience. If that intention is positive, it is filled with love. It is filled with light. Then so also will be the experience. Anyone?

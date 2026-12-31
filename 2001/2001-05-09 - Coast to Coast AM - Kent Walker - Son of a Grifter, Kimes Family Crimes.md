@@ -1385,7 +1385,7 @@ Right?
 You began to talk about why you thought your brother shouldn't be subjected to the death penalty. What about your mom?
 
 [01:39:03] Kent Walker:  
-You know, I want to come to mom's defense because it's just what's been imbedded to me for the last 38 years. But the way she is, I know she don't need defending. She'll find a way to stall the system. You know, she's 66, 67 now.
+You know, I want to come to mom's defense because it's just what's been inbred to me for the last 38 years. But the way she is, I know she don't need defending. She'll find a way to stall the system. You know, she's 66, 67 now.
 
 [01:39:16] Art Bell:  
 Right.

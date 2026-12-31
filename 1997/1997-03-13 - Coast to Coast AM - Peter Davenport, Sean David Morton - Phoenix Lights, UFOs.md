@@ -151,7 +151,7 @@ That'll be fine.
 Peter, thank you.
 
 [00:20:18] Peter Davenport:  
-Thank you very much.
+Thank you very much, Art.
 
 [00:20:20] Art Bell:  
 That's Peter Davenport at the UFO Reporting Center in Seattle. So as you can see, there is a lot going on within hours of this program, and this program is about to deal with the subject of UFOs.
@@ -1828,7 +1828,7 @@ I don't think it's right away. Once again, I don't see it happening for another 
 Of all the prophecy envisions that you have had, Sean, what would you say is the scariest and most foreboding?
 
 [02:59:00] Sean David Morton:  
-The New Madrid Fault and the destruction of New York City, the the major like an atomic blast over New York City, some sort of chemical weapon sometime around 2002 that was Washington D.C. or actually what's left of Washington D.C. by that time. A lot of it had to do with the plague as well. I mean, that was just something that couldn't be escaped. It was just everywhere.
+The New Madrid Fault and the destruction of New York City, the the major like an atomic blast over New York City, some sort of chemical weapon sometime around 2002 that was - that takes out Washington D.C. or actually what's left of Washington D.C. by that time. A lot of it had to do with the plague as well. I mean, that was just something that couldn't be escaped. It was just everywhere.
 
 [02:59:29] Art Bell:  
 That'll do, Sean. That'll do.

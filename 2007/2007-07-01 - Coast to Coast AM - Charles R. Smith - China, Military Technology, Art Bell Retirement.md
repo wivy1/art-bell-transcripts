@@ -1631,7 +1631,13 @@ A lot of stories like that. You know anything about it, Charles?
 Possible, but I'm actually betting on the AESA technology currently fielded in the F-22, F-18. In essence, super-powered radar system that can be both used for information warfare, meaning you can get into computers and start planting viruses with it by a good distance without ever remoting, you know, actually being connected.
 
 [02:35:26] Art Bell:  
-All right, listen, Charles. We're out of time. We are done. I really appreciate your appearing tonight, and thank you very, very much.
+All right, listen, Charles.
+
+[02:35:26] Charles R. Smith:  
+As well as being used as a weapon.
+
+[02:35:28] Art Bell:  
+We're out of time. We are done. I really appreciate your appearing tonight, and thank you very, very much.
 
 [02:35:35] Charles R. Smith:  
 Thank you, and enjoy your retirement. I know you're going to the Philippines. Enjoy it. I have lots of friends over there.

@@ -1918,7 +1918,7 @@ This has been a very complicated evening.
 Yes.
 
 [02:09:00] Richard C. Hoagland:  
-Ranged across absolute vastness of thought and implication.
+We have ranged across absolute vastness of thought and implication.
 
 [02:09:05] Art Bell:  
 Yes.

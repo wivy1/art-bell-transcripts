@@ -491,7 +491,7 @@ Got it.
 And he had sealed the windows in the room with paint. He had actually covered all the outlets. There was actually no source of air, and even used weatherstripping around the door. So after I set up all the targets, I went outside the room. We closed the room up. We left the room. We went downstairs for quite some time because I wanted to make sure that the targets settled down, since they had been moving when I moved through the room. Got back upstairs. We waited about 15 minutes. At my urging, I told him to start, and within a minute, some of the targets started moving, started turning. And the most bizarre one that I saw, honestly, was the pie tin that was moving around. It wasn't spinning very fast, but it's spinning fast enough with the tinsel hanging straight down instead of trailing behind it as it should with an air current.
 
 [00:43:16] Art Bell:  
-All right. And when you inquired, Martin, and I'm sure you did, how he mentally was approaching this, he told you that it's a visualization process.
+All right. And when you inquired of Martin, and I'm sure you did, how he mentally was approaching this, he told you that it's a visualization process.
 
 [00:43:30] Loyd Auerbach:  
 Yes. In fact, he kept a journal of how he learned to do it a few years before, when he was challenged by another science fiction writer, Harry Stine, to do this. And he spent three weeks doing what we would normally think of doing, which is, you know, yelling at the thing, pushing with our minds, concentrating.

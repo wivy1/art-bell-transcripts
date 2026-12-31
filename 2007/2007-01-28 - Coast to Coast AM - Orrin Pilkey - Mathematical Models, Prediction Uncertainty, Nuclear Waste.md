@@ -482,7 +482,7 @@ That no, that's something I predicted. But yes, that's going to happen too again
 It is, huh?
 
 [00:36:52] Caller 10 (Phil):  
-Yes, that's what they say, and they'll find Saddam bin Laden in South Africa. I really don't know why they say that, but somewhere, that's where he's at. They say it to me all the time.
+Yes, that's what they say, and they'll find Sadda- Osama bin Laden in South Africa. I really don't know why they say that, but somewhere, that's where he's at. They say it to me all the time.
 
 [00:37:04] Art Bell:  
 Alrighty.

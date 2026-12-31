@@ -754,34 +754,40 @@ Well, that's a good point. Doctor Steven Greer, I want to cover that subject. He
 And the internet, unfortunately, there's so many people on the internet that are not qualified to make any kind of pronouncement. You know, you read some of those messages and you wonder how they can actually type in English. But I think Doctor Greer Greer's attempt maybe may have been a tad bit premature. That the news media wasn't ready for that sort of thing, regardless of the list of witnesses that he brought forward. I mean, when you have Jesse Marcel being attacked because his military record does not reflect what he told Bob Pratt some 30 years later, where we're still having to fight those sorts of battles. And I know, of all the people in the debate about Jesse Marcel's record, I'm probably the only one that ever served in Army Aviation. And I know for a fact my record is wrong. That I tell you, I have 41 air medals. I mean, Marcel had five and claimed he had five, and the record showed two. My record shows two, but I can prove the other air medals that just was never an important enough discrepancy for me to bother to correct that sort of thing. And what we're saying is this record that is kept by or created by draftees is somehow a document cast in stone? And what Jess Marcel said some 38 years later to a reporter who may have misunderstood what he said, we don't have the tapes anymore to compare it. Somehow this proves that Jess Marcel is a liar. I mean, here's a man who is exactly who he said he was in 1947, and we're now we're now arguing over trivia from his record.
 
 [01:02:44] Art Bell:  
-Well, it's like settled law, Kevin. In other words, good law, bad law. As long as it's been law long enough, even the U.S. Supreme Court is willing to say it is settled law. It's a concept I've always had a very difficult time with. So a record, you know, going back that many years, God, it's got to be true. Look at this; it was back in forty so so and so. It's got to be true. Let's try the phones here for a second. All right. First-time caller line. You're on the air with Kevin Randle.
+Well, it's like settled law, Kevin. In other words, good law, bad law. As long as it's been law long enough, even the U.S. Supreme Court is willing to say it is settled law. It's a concept I've always had a very difficult time with. So a record, you know, going back that many years, God, it's got to be true. Look at this; it was back in forty so so and so. It's got to be true. Let's try the phones here for a second.
 
-[01:03:09] Caller 1 (Jean):  
+[01:03:06] Kevin Randle:  
+All right.
+
+[01:03:07] Art Bell:  
+First-time caller line. You're on the air with Kevin Randle. Hi.
+
+[01:03:10] Caller 1 (Jean):  
 Hi.
 
-[01:03:12] Art Bell:  
-Hi. Where are you?
+[01:03:11] Art Bell:  
+Where are you?
 
 [01:03:13] Caller 1 (Jean):  
 I'm in California.
 
 [01:03:14] Art Bell:  
-California, okay. And
+California, okay.
 
-[01:03:18] Caller 1 (Jean):  
-My name's Jean. Kevin.
+[01:03:15] Caller 1 (Jean):  
+And my name's Jean. Kevin?
 
 [01:03:18] Kevin Randle:  
 Yes.
 
 [01:03:19] Caller 1 (Jean):  
-I read at least one of your books.
+I read your- at least one of your books.
 
-[01:03:23] Kevin Randle:  
+[01:03:22] Kevin Randle:  
 I appreciate that.
 
-[01:03:24] Caller 1 (Jean):  
-Pardon.
+[01:03:22] Caller 1 (Jean):  
+Read several- Pardon?
 
 [01:03:24] Kevin Randle:  
 I appreciate that.
@@ -1734,10 +1740,10 @@ I that that's when I really don't know. I can see the possibility, and as a big 
 All right. Well, one thing we know there is, is time. We don't understand much of the nature of it. People speculate it could be man's invention that there really is no time other than that which we manage to discern and tick off by planets and planets going around suns and counting the time that we need. Some way to count it all.
 
 [02:03:19] Kevin Randle:  
-And of course Einstein postulated a method of time travel, but it only moves us into the future, not exactly not moving us into the back, the past. Unless of course you go far enough into the future that you end up in the past. And so there's all sorts of speculations that go on out there. A grand
+And of course Einstein postulated a method of time travel, but it only moves us into the future, not exactly not moving us into the back, the past. Unless of course you go far enough into the future that you end up in the past. And so there's all sorts of speculations that go on out there.
 
 [02:03:36] Art Bell:  
-Circle, huh?
+A grand circle, huh?
 
 [02:03:37] Kevin Randle:  
 Yeah, absolutely. That you, if you go far enough in a straight line from the Earth, you'll eventually come back to the Earth.
@@ -1884,7 +1890,7 @@ Yes.
 But if we degenerate into calling each other names, well, you cannot trust Kevin Randle because he writes fiction. For example, first of all, the fact that I have actually written science fiction is completely and totally irrelevant. And why would my day job disqualify me from UFO research when no one else's day job seems to disqualify him. That that is not right, and we do an awful lot of that in the UFO community, calling each other names, and that hurts us. The Air Force in the report in 1995 made a big deal out of the fact that the ufologists couldn't agree on the exact date of the crash. Well, first of all, we don't have the documentation the Air Force has, but second of all, we agreed that it was the first week in July of 1947. So if the Air Force is suggesting that there's this big disagreement over the date and somehow this,
 
 [02:14:43] Art Bell:  
-As if to suggest that if we could just get the date right, why they admit it?
+As if to suggest that if we could just get the date right, why, they'd admit it?
 
 [02:14:47] Kevin Randle:  
 Yeah, exactly. Or that somehow that we've created this big problem for us because there's no agreement on the date. How can they possibly research their files and find anything? Well, geez, we agree on it happening somewhere between the 2nd of July and the 5th of July, the crash taking place. This does not seem to me to present a big, major problem. And if we had access to the files, and the FOIA requests that we filed, then we could answer that question specifically. But the fact we don't agree on the precise date is really irrelevant.

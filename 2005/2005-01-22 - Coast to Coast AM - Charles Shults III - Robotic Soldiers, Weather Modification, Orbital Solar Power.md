@@ -500,7 +500,13 @@ A little better now?
 A little. Anyway, proceed.
 
 [00:36:34] Caller 7 (Jamie):  
-Anyway, yeah, I wanted to make a comment on this Spiricom. First, I wanted to predict. I believe a coast listener is going to put one together this year. And I had an experiment for the rest of the coast listeners. If you could possibly play a minute or two of it on there, that night you're playing at, I don't a long time. You know the little earlobe attached to your face. You take your index finger and you push it over your ear, and just turn the radio up real loud. And you can actually hear what the guy's saying a little bit better. I just -
+Anyway, yeah, I wanted to make a comment on this Spiricom. First, I wanted to predict. I believe a coast listener is going to put one together this year. And I had an experiment for the rest of the coast listeners. If you could possibly play a minute or two of it on there, that night you're playing at, I don't a long time. You know the little earlobe attached to your face. You take your index finger and you push it over your ear.
+
+[00:37:01] Art Bell:  
+Hmm.
+
+[00:37:02] Caller 7 (Jamie):  
+And just turn the radio up real loud. And you can actually hear what the guy's saying a little bit better. I just -
 
 [00:37:11] Art Bell:  
 No kidding.
@@ -650,7 +656,13 @@ Excellent.
 But right now, look at the story. I mean, we're sending 18 armed robots into Iraq. It seems a little ahead of schedule. They say here, let's see, future combat systems currently under development by big defense contractors such as Lockheed Martin and General Dynamics. But we're sending in 18 armed robots right now. That's incredible.
 
 [00:49:02] Charles Shults III:  
-Well, and as you know, we talked about this exact subject on a couple of previous shows as well. And while there's not a lot you can always say in advance, it is expected, and it is a good development because in a lot of ways, it can actually be more humane. And I'll explain exactly why.
+Well, and as you know, we talked about this exact subject on a couple of previous shows as well. And while there's not a lot you can always say in advance, it is expected, and -
+
+[00:49:12] Art Bell:  
+Oh.
+
+[00:49:12] Charles Shults III:  
+It is a good development because in a lot of ways, it can actually be more humane. And I'll explain exactly why.
 
 [00:49:17] Art Bell:  
 You expected this, Sir Charles?

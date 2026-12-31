@@ -1866,10 +1866,22 @@ Ah, thank you. Do you have a question?
 Yes. Dianne.
 
 [02:14:25] Dianne Arcangel:  
-Uh huh. Hi, Bill.
+Uh huh.
+
+[02:14:26] Caller 3 (Bill):  
+I'm original-
+
+[02:14:26] Dianne Arcangel:  
+Hi. Hi, Bill.
 
 [02:14:28] Caller 3 (Bill):  
-Hi, I'm originally from North Carolina, so we don't need an interpreter. I attended Duke University when J.B. Rhine and Louisa Rhine were there. He coined the term ESP.
+Hi, I'm originally from North Carolina, so we don't need an interpreter. I attended Duke University when J.B. Rhine and Louisa Rhine were there. He coined the-
+
+[02:14:37] Dianne Arcangel:  
+Ah!
+
+[02:14:38] Caller 3 (Bill):  
+Coined the term ESP.
 
 [02:14:40] Dianne Arcangel:  
 Yes.

@@ -278,7 +278,13 @@ That's the logical inference.
 Yeah, right.
 
 [00:16:38] Richard C. Hoagland:  
-The problem with that is it ain't happening. The sun is doing exactly, except for the sunspot cycle, which is very, very minor. The sun is radiating exactly as much heat and light as it always has. It's not getting brighter. It's not, you know, being an expanding variable. It's not doing any of the weird stuff that would cause these progressive changes, warming all over the solar system from Earth all the way out to Pluto.
+The problem with that is it ain't happening. The sun is doing exactly, except for the sunspot cycle, which is very, very minor. The sun is radiating exactly as much heat and light as it always has. It's not getting brighter. It's not, you know, being an expanding variable. It's not doing any of the weird stuff that would cause these progressive changes, warming all over the solar system -
+
+[00:17:02] Art Bell:  
+Hmm.
+
+[00:17:02] Richard C. Hoagland:  
+From Earth all the way out to Pluto.
 
 [00:17:04] Art Bell:  
 Well, what other commonality is there, Richard?

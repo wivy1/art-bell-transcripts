@@ -1394,7 +1394,13 @@ That would be it.
 You and I wouldn't be chatting at all right now.
 
 [02:03:30] Douglas Mulhall:  
-That's correct. And what I argue in *Our Molecular Future* is that this that that that the universe doesn't care that much about whether we exist or not.
+That's correct.
+
+[02:03:31] Art Bell:  
+Yeah.
+
+[02:03:31] Douglas Mulhall:  
+And what I argue in *Our Molecular Future* is that this- that the universe doesn't care that much about whether we exist or not.
 
 [02:03:40] Art Bell:  
 Probably not.
@@ -1778,7 +1784,7 @@ With what they're doing with what?
 With overunity and motor generators, they're just doing miracles.
 
 [02:32:32] Art Bell:  
-All right. Well, let's ask Douglas about that. I have great suspicion about what he just said. There have been spectacular claims in this country, Douglas, of overunity devices existing, you know, more output than input, that kind of thing, right? And inevitably, you can't break the black box open. They don't want you to see what they're doing, and so you can't exactly verify it. And I've certainly never seen one example of an over unity? Anything? Is there anything in nanotechnology that promises more out than in? In essence,
+All right. Well, let's ask Douglas about that. I have great suspicion about what he just said. There have been spectacular claims in this country, Douglas, of overunity devices existing, you know, more output than input, that kind of thing, right? And inevitably, you can't break the black box open. They don't want you to see what they're doing, and so you can't exactly verify it. And I've certainly never seen one example of an overunity anything. Is there anything in nanotechnology that promises more out than in, in essence?
 
 [02:33:10] Douglas Mulhall:  
 If I said I knew something about it, I'd be lying. But I can say that one of the possibilities that nanotechnology is giving us and will give us more of is to transmit power from one place to another in vast quantities. And these diamondoid structures that we're talking about are a beautiful example of that. You know, you've got this exponential increase in computing capability because they aren't affected as much by heat. And so these transmission capabilities can give you the illusion of more out than in because you're getting it from somewhere else, and I think that's going to be one of the really important developments is is when you combine computing with energy transmission at very high speeds with very low heat generation.

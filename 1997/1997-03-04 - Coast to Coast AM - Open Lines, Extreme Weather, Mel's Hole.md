@@ -1092,10 +1092,16 @@ This guy called in. His name is Mark McCandlish.
 Oh, from Mark McCandlish. All right, thank you. Yes, we've had Mark on as a guest, but I have never seen a list that would allow you. I talked to Mark about this as a matter of fact. That would allow you to invest in the Aurora. I've heard this from Mark and from others, but I have never heard the government admit anywhere that the Aurora even exists. So I would very much like to see that paper. It may exist. It may. East of the Rockies, you're on the air. Hi.
 
 [00:48:42] Caller 13:  
-Hi, Art. Hey, that song on the radio that guy in North Dakota on I ninety four is listening to is probably that Peter Frampton song. It goes on for like 10 or 15 minutes. That's why we're fifteen twenty miles. And also since you've got so many truckers out there, you should have a trucker cell phone. It's really hard to get you sitting here
+Hi, Art. Hey, that song on the radio that guy in North Dakota on I ninety four is listening to is probably that Peter Frampton song. It goes on for like 10 or 15 minutes.
+
+[00:48:54] Art Bell:  
+Could be.
+
+[00:48:54] Caller 13:  
+That's probably where fifteen, twenty miles went. And also since you've got so many truckers out there, you should have a trucker cell phone line. It's really hard to get you sitting here hitting-
 
 [00:49:05] Art Bell:  
-Hitting. I know, I know, I know. But if you've got a good redial, you can sit there punching that like everybody else.
+I know, I know, I know. But if you've got a good redial, you can sit there punching that like everybody else.
 
 [00:49:13] Caller 13:  
 Yeah, it's true, I suppose. But anyway, we probably listen to that song. Somebody explains it.
@@ -1731,13 +1737,19 @@ Well, it may be there in your town.
 Yeah.
 
 [01:31:05] Art Bell:  
-Now, as you know, we've got a photograph
+Now, as you know, we've got a photograph-
 
-[01:31:07] Caller 26:  
-With you. I've spoken with you before about that.
+[01:31:06] Caller 26:  
+I've spoken with you. I've spoken with you before about that.
 
 [01:31:08] Art Bell:  
-A photograph of this supposed chupacabra on my website now.
+Got a photograph of this
+
+[01:31:09] Caller 26:  
+Yeah.
+
+[01:31:10] Art Bell:  
+supposed chupacabra on my website now.
 
 [01:31:12] Caller 26:  
 Yeah, I just got a printout of that.
@@ -3366,10 +3378,16 @@ Well, sure enough, but
 A little pea-sized brain.
 
 [02:19:22] Caller 45:  
-If you could be that specific, why couldn't you clone a liver
+If you could be that specific, why couldn't you clone a liver or heart?
 
-[02:19:26] Art Bell:  
-Or heart? Well, I asked that very question of my Loyola-I can't say that Loyola University professor the other night-and he said, indeed, one day it may be possible.
+[02:19:28] Art Bell:  
+Well, I asked that very question of my Loyola, Loyola-I can't say that-Loyola University professor the other night,
+
+[02:19:35] Caller 45:  
+Yeah.
+
+[02:19:36] Art Bell:  
+and he said, indeed, one day it may be possible.
 
 [02:19:38] Caller 45:  
 But here's a future ad. Years 2002, the Art Bell, the Art Bell show. Absolutely fresh organs.
@@ -5516,10 +5534,16 @@ Okay. All right. What more do you want?
 Well, no, no. I mean, I agree.
 
 [03:20:16] Art Bell:  
-I'm also associated with the CIA and
+I'm also associated with the CIA-
 
 [03:20:18] Caller 72 (Ron):  
-The FBI and the DEA. If you don't have any information on it, yeah, that's fine. I understand the fact that you're saying that you don't have any information.
+If you don't-
+
+[03:20:19] Art Bell:  
+and the FBI and the DEA.
+
+[03:20:21] Caller 72 (Ron):  
+If you didn't have any information on it, yeah, that's fine. I understand the fact that you're saying that you don't have any information.
 
 [03:20:28] Art Bell:  
 I give up. I I appreciate that. Goodbye. I give up. Get a new phone. East of the Rockies, you're on the air. Hello.

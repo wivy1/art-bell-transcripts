@@ -511,16 +511,28 @@ Well, all right. Well, I put you out there a notch or so. Okay,
 You're not that normal then.
 
 [00:32:50] Sarah:  
-Well, I would consider myself to be a little bit yeah outside of the norm, but in terms of the way I relate to the world, yeah, you know, I hold a job, I pay my taxes. All that stuff.
+Well, I would consider myself to be a little bit yeah outside of the norm, but in terms of the way I relate to the world, yeah, you know, I hold a job, I pay my taxes. All that stuff. You know.
 
 [00:33:02] Art Bell:  
-So here comes this demon, I guess, demon.
+So here comes this-
+
+[00:33:05] Sarah:  
+This creature.
+
+[00:33:05] Art Bell:  
+This demon. Demon, I guess. Demon.
 
 [00:33:07] Sarah:  
 Well, that's the way I look at it. Yeah, it was.
 
 [00:33:09] Art Bell:  
-Oh, there is one more thing I need to ask you, and that is so we can put this in perspective: your religious background.
+Oh, there is one more thing I need to ask you, and that is-
+
+[00:33:11] Sarah:  
+Sure.
+
+[00:33:12] Art Bell:  
+So we can put this in perspective: your religious background.
 
 [00:33:16] Sarah:  
 Oh, I was raised an Episcopalian.

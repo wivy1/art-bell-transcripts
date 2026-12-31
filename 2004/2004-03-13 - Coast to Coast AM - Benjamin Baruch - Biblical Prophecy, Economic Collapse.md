@@ -2911,7 +2911,7 @@ Hi. This is Gwen. I'm calling from South Carolina.
 Hello, Gwen.
 
 [02:44:07] Caller 21 (Gwen):  
-Hi there. I want to say Baruch Habayachem Adonai Eloheinu.
+Hi there. I want to say Baruch haba Hashem Adonai Eloheinu.
 
 [02:44:11] Benjamin Baruch:  
 Hello, Gwen.

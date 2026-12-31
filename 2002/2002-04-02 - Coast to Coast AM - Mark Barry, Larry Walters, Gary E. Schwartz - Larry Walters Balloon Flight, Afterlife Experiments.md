@@ -2300,7 +2300,7 @@ Do you have a right to revise your will and make sure that it's
 After death?
 
 [02:21:35] Gary E. Schwartz:  
-After death, what happens, for example, if you come up with an idea?
+After death. What happens, for example, if you come up with an idea in the afterlife?
 
 [02:21:38] Art Bell:  
 Well, I don't care how good the evidence gets. We're a long way from that one. We're a long way. They won't even let lie detector results in.
@@ -2447,13 +2447,13 @@ That everything is connected virtually in one sense or another to everything els
 Absolutely. The only interesting wrinkle that the Afterlife Experiments book proposes is that if the universe is literally filled with conscious beings, some of whom may have lived on the Earth and other planets, then phenomena like precognition and phenomena like remote viewing and phenomena like healing may actually involve some sort of, if you would, spirit-assisted capabilities. So the whole issue of genius or the whole issue of people who are the Mozarts of the world,
 
 [02:34:10] Art Bell:  
-The Hawkings, yeah, yeah.
+The Hawkings, yeah.
 
 [02:34:12] Gary E. Schwartz:  
-And the Hawkings, that they may actually be receiving information from deceased individuals who have come before us.
+Yeah, and the Hawkings, that they may actually be receiving information from deceased individuals who have come before us.
 
-[02:34:20] Art Bell:  
-In any of your experiments or in any of your discussions with mediums, have you received any information that any of them have contacted what they believe to be a non-human entity, or one that was never human?
+[02:34:19] Art Bell:  
+Huh. In any of your experiments or in any of your discussions with mediums, have you received any information that any of them have contacted what they believe to be a non-human entity, or one that was never human?
 
 [02:34:36] Gary E. Schwartz:  
 Yes.

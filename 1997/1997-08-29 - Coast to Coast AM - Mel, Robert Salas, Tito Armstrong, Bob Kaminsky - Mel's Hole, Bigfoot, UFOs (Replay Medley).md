@@ -1400,7 +1400,7 @@ Oh man, does anybody have any theories about what properties would be in the hol
 Gosh, I'd like to think that this is something like really benign. Like, I mean, cows have gone down there. I mean, I haven't heard any cows coming back, and or at least that you would know. But I don't. Boy,
 
 [00:41:09] Art Bell:  
-Well, it's not the creator. Well, look, we're out of time, Mel. You get the honors from near the hole in Washington State. Tell him
+Well, it's not the creator. Well, look, we're out of time, Mel. You get the honors from near the hole in Washington State. Tell 'em.
 
 [00:41:18] Mel Waters:  
 From the hole. It is good night to everyone from coast to coast.
@@ -3668,10 +3668,10 @@ All right, and there must have been some sort of fence or some sort of something
 There was a perimeter fence.
 
 [02:49:02] Art Bell:  
-Perimeter fence, and so they were calling you from the base or they were
+Perimeter fence, and so they were calling you from the base, or-
 
 [02:49:06] Robert Salas:  
-Calling me from right above me, actually.
+They were calling me from right above me, actually.
 
 [02:49:09] Art Bell:  
 Right. Oh, right above you.
@@ -3920,10 +3920,10 @@ I got a call
 Around the same time period.
 
 [03:05:50] Art Bell:  
-Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons. And he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away. Right, right, right.
+Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons. And he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away.
 
-[03:06:22] Robert Salas:  
-But there's also a missile base in South Dakota, and my understanding is that there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.
+[03:06:20] Robert Salas:  
+Right, right, right. But there's also a missile base in South Dakota, and my understanding is that there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.
 
 [03:06:38] Art Bell:  
 Have you corresponded with your commander at the time or anybody else?

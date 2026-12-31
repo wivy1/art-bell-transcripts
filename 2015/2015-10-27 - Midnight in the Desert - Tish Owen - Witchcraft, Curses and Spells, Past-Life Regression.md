@@ -402,7 +402,13 @@ It's the greatest thing ever.
 So it's like you could tweet somebody to death.
 
 [00:32:23] Tish Owen:  
-I'm sorry, that's the image of that is awesome. I'm sorry, that was great. So and we twittered him to death. It was awful.
+I'm sorry, that's the image of that is awesome. I may have to-
+
+[00:32:28] Art Bell:  
+I'm sorry.
+
+[00:32:29] Tish Owen:  
+That was great. So and we twittered him to death. It was awful.
 
 [00:32:33] Art Bell:  
 Yeah, yeah. There you go. I mean that is more people and more intent. There's no question about it.

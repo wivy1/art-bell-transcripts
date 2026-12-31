@@ -1168,9 +1168,9 @@ No, no, no. I at this point I will understand that you ask these questions, but 
 All right. Can you tell us if your relationship with the people there is still in place?
 
 [01:43:01] Victor:  
-No, I will not specify, and I will not specify whether or not I intend to be going on to Utah. The my profile at Area 51, I think I have succeeded in keeping rather vague my public profile in the statements I've made so far. I've reviewed the tape I made for Rocket several times, trying to imagine how someone might infer from my statements things that I meant to keep secret. And frankly, in that case, I forced them to pre-interview me, and then I nixed a number of questions, and they still asked them. It was semi-theatrical.
+No, I will not specify, and I will not specify whether or not I intend to be going on to Utah. The my profile at Area 51, I think I have succeeded in keeping rather vague my public profile in the statements I've made so far. I've reviewed the tape I made for Rocket several times, trying to imagine how someone might infer from my statements things that I meant to keep secret. And frankly, in that case, I forced them to pre-interview me, and then I nixed a number of questions, and they still asked them. It was a semi-fiasco from-
 
-[01:43:53] Sean David Morton:  
+[01:43:56] Sean David Morton:  
 I think we were just curious as to whether or not you might be able to get into the base again and maybe bring more video out or more information at any point in the future.
 
 [01:44:05] Victor:  
@@ -1216,7 +1216,13 @@ I can't say whether that day will come. I've changed in ways I didn't expect sin
 All right, Victor. Amazing. Sean, anything else you can think of?
 
 [01:50:59] Sean David Morton:  
-I just wanted to compliment Victor on just being very eloquent and doing this very, very well and I mean I had gosh after that I had mundane questions like you know whether or not the we didn't see the creatures the being's hand in the video and whether or not it was either it was tied down or it couldn't
+I just wanted to compliment Victor on just being very eloquent and doing this very, very well and I mean I had gosh after that I had mundane questions like you know whether or not the we didn't see the creature's- the being's hands-
+
+[01:51:16] Victor:  
+Yeah.
+
+[01:51:17] Sean David Morton:  
+In the video and whether or not it was either it was tied down or it couldn't actually lift-
 
 [01:51:20] Victor:  
 No, no, it was not tied down. No, no, the being was weak. The being was heated and was weak, but it was not tied down.

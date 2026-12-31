@@ -2680,10 +2680,10 @@ Hello, Dave.
 [01:56:53] Caller 35 (Dave):  
 I'm just kind of I'm I guess I'd be considered under the generation X, and I'm getting kind of frustrated in this whole place. And I just kind of would like to hear some people reinstate my faith in America. And I don't know all these people I see coming into the United States from Mexico, and I'm kind of jealous. I'd like to switch places with them.
 
-I spent some time in Mexico this past spring, and I don't know it. It seems like such a nice place to be compared to the United States anymore. There's so many regulations and controls they're trying to put over us, and I don't know. I don't want to be frustrated. I like
+I spent some time in Mexico this past spring, and I don't know it. It seems like such a nice place to be compared to the United States anymore. There's so many regulations and controls they're trying to put over us, and I don't know. I don't want to be frustrated. I like this country.
 
 [01:57:37] Art Bell:  
-Would you? Why would you think that Mexico is a paradise of government compared to the United States? It is not. Mexico is one of the most corrupt countries in the world. Mexico is ruled by bribery. You do business by bribery. If you're frustrated here and don't like this, you'd really hate that.
+Why would you- why would you think that Mexico is a paradise of government compared to the United States? It is not. Mexico is one of the most corrupt countries in the world. Mexico is ruled by bribery. You do business by bribery. If you're frustrated here and don't like this, you'd really hate that.
 
 [01:57:57] Caller 35 (Dave):  
 Yeah, I admit I wasn't really into the government when I was down there. Just kind of, I mingled with the local people. I was in Ensenada actually, and it just seemed like a fairly carefree way of life. No one really bothered you. You could just kind of, you could make it if you wanted to, or if not, you could just.
@@ -3461,7 +3461,7 @@ And I have a news blackout. I want to ask you about, and then another news item.
 I hadn't heard about this.
 
 [02:19:12] Caller 43:  
-They touched off. They the federal troops took a whole bunch of tires, put them on fire, gathered up all the people, I guess, screaming and harrum, threw them in the fire. Now it was rumored to me that they were Zulus, and I and
+They touched off. They the federal troops took a whole bunch of tires, put them on fire, gathered up all the people, I guess, screaming in horror, threw them in the fire. Now it was rumored to me that they were Zulus, and I and
 
 [02:19:33] Art Bell:  
 I'm sorry, I haven't heard anything about this.

@@ -551,7 +551,13 @@ I agree.
 Humanistic way, the way we do with small animals.
 
 [00:40:25] Art Bell:  
-Right, big syringe full of morphine. Good night. Whatever you know, sure. I think I agree with that. We have the right to dictate how it goes. There's way too much suffering that goes on. I think I disagree with the young lady in terms of, you know, doctors have said that slow that starvation like that is not as bad as it sounds. Perhaps for a fully conscious person it would be horrible, but for somebody already essentially out, they do say she's in a vegetative state. I, you know, that's arguable, I guess, but I don't think it's that horrible. But personally, I agree with the young lady. I mean, why not dictate the way you're going to go? If you're going to dictate that you don't want to stay in that condition, then one quick shot, whatever. Maybe that's a better way. This way, I don't know. It's easier for everybody, right? If they simply remove the feeding tube, then nobody has to take a positive action. Nobody has to fill a syringe with something and actually step forward and do it. So maybe it makes it easier. Instead of giving something, you simply take something a little extra away, and that ends life. Some world. First-time caller line. You're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
+Right, big syringe full of morphine. Good night.
+
+[00:40:28] Caller 9:  
+Someth-
+
+[00:40:28] Art Bell:  
+Whatever, you know, sure. I think I agree with that. We ought to have the right to dictate how it goes. There's way too much suffering that goes on. I think I disagree with the young lady in terms of, you know, doctors have said that slow that starvation like that is not as bad as it sounds. Perhaps for a fully conscious person it would be horrible, but for somebody already essentially out, they do say she's in a vegetative state. I, you know, that's arguable, I guess, but I don't think it's that horrible. But personally, I agree with the young lady. I mean, why not dictate the way you're going to go? If you're going to dictate that you don't want to stay in that condition, then one quick shot, whatever. Maybe that's a better way. This way, I don't know. It's easier for everybody, right? If they simply remove the feeding tube, then nobody has to take a positive action. Nobody has to fill a syringe with something and actually step forward and do it. So maybe it makes it easier. Instead of giving something, you simply take something a little extra away, and that ends life. Some world. First-time caller line. You're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
 
 [00:41:50] Caller 10:  
 Hi, Art. Let's go to Mars.
@@ -1811,7 +1817,13 @@ I suppose.
 I mean, you didn't bring me on this show to talk about the evolution of my favorite fossil species.
 
 [02:03:09] Art Bell:  
-No, that's right. No, I do want to know whether we'd see it coming. I mean, even a lot of times with the bigger stuff, I've told you this before. We get a sort of a thing in the news that said says something typically like Earth had a close encounter last Wednesday. Well, hey, last Wednesday. I don't know. I never saw any story that said, "Hey, guess what? Earth's about to have a close encounter."
+No, that's right. No, I do want to know whether we'd see it coming. I mean, even a lot of times with the bigger stuff, I've told you this before. We get a sort of a thing in the news that said says something typically like Earth had a close encounter last Wednesday. Well, hey, last Wednesday.
+
+[02:03:29] Peter Ward:  
+There's a lot of that.
+
+[02:03:29] Art Bell:  
+They, you know, I never saw any story that said, "Hey, guess what? Earth's about to have a close encounter."
 
 [02:03:35] Peter Ward:  
 Well, there have been a number of those stories, and they've always turned out to be false.

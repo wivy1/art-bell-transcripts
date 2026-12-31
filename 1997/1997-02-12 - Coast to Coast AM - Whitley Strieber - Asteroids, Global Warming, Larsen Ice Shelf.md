@@ -341,7 +341,7 @@ But you know, I think that most people would become very concerned about themsel
 It's a good point.
 
 [00:29:51] Whitley Strieber:  
-Yeah, absolutely. I don't think you'd see that. I don't think those institutions, like I don't think Las Vegas would continue because there'd be no dealers around. I mean, who would be working under those circumstances? Who would want?
+Yeah, absolutely. I don't think you'd see that. I don't think those institutions, like I don't think Las Vegas would continue because there'd be no dealers around. I mean, who would be working under those circumstances? Who would want- would bother?
 
 [00:30:02] Art Bell:  
 Well, you know, it's funny you say that, Whitley. But as a matter of fact, Las Vegas casinos with floods and earthquakes, and even civil disruption. When there was a giant crowd after the big riots in L.A., there were riots going on as well in Las Vegas. And as the crowds approached downtown Las Vegas, the rioting crowds-trust me, Whitley-people were in there pulling the handles on the machines, and everything went on roughly as normal. It's the one thing that seems to not be disturbed at all. It's strange. It's a strange psychology. At any rate, Whitley, I think it is important to understand. Have you personally come to the conclusion that we are coming into an area of space that is littered, if that's the right word, with more of these giant objects?

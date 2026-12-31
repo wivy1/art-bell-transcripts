@@ -2564,10 +2564,16 @@ And, well, I have a Japanese fighting fish that is a small one. We call him Gigi
 He's a fish with ego. All right.
 
 [01:46:41] Caller 71 (Angel Eyes):  
-Yeah, and well, we put him in, and about two hours later, guess what happened? My the catfish we had just put in decided to suck down the fighting fish for dessert
+Yeah, and well, we put him in, and about two hours later, guess what happened? My- The catfish we had just put in
+
+[01:46:53] Art Bell:  
+Yeah.
+
+[01:46:53] Caller 71 (Angel Eyes):  
+Decided to suck down the fighting fish for dessert or dinner.
 
 [01:46:55] Art Bell:  
-Or dinner. Oh no!
+Oh no!
 
 [01:46:57] Caller 71 (Angel Eyes):  
 Yeah.
@@ -4371,7 +4377,7 @@ Ah, yeah. All right. I want to thank you for the show, and I want to say good ni
 West of the Rockies, your turn. You're on the air.
 
 [02:50:12] Caller 131:  
-Art Bell, the bovine hormone and genetically altered food is far more dangerous than cigarettes. I may have seen the kubra, kubra, or whatever that bird's name is. Large, huge wings, and flying at about the high as a plane coming in to land. Saw his wings against the sky, and they swooped, and he came from the west.
+Art Bell, the bovine hormone and genetically altered food is far more dangerous than cigarettes. I may have seen the kubra, kabra, or whatever that bird's name is. Large, huge wings, and flying at about the high as a plane coming in to land. Saw his wings against the sky, and they swooped, and he came from the west.
 
 [02:50:39] Art Bell:  
 All right. What was the name of that animal again?
@@ -4524,7 +4530,7 @@ No doubt. They always do, don't they? East of the Rockies, you're on the air. He
 Yes. Can you please tell Stan Freberg next time he's on? I've been waiting. I've sent a self-addressed stamped envelope for the report.
 
 [02:54:39] Art Bell:  
-All right. Well, you'll be getting it. That Stanton Friedman you're talking about. First-time caller line. You're on the air.
+All right. Well, you'll be getting it. That's Stanton Friedman you're talking about. First-time caller line. You're on the air.
 
 [02:54:45] Caller 151:  
 Art, it's hard to get to work when you keep asking to chase chupacabras out of your car every morning.

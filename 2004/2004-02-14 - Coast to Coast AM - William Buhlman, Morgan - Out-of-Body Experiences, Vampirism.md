@@ -1107,16 +1107,16 @@ Mm-hmm.
 West of the Rockies, you're on the air with Morgan the Vampire.
 
 [00:31:01] Caller 4 (Kurt):  
-Hey, this is Kurt in Phoenix.
+Hey, this is Kurt in Phoenix. How you doing?
 
 [00:31:04] Art Bell:  
 Hello, hi, Kurt.
 
 [00:31:06] Caller 4 (Kurt):  
-I'm on one of these stupid cell phones.
+I'm on one of these stupid cell phones. Sorry.
 
 [00:31:08] Art Bell:  
-Sorry, it's okay. We'll bear with it.
+It's okay. We'll bear with it.
 
 [00:31:10] Caller 4 (Kurt):  
 All right, Vampire Man, do you believe in God or and or Jesus? And what do you think they think about all this?
@@ -1888,10 +1888,16 @@ Okay.
 They generally way I don't know the exact percentage, but I would say high 90, certainly 95 to 98% of people they are asleep or on the verge of sleep.
 
 [00:57:36] Art Bell:  
-Well, that was my next question. When you say sleep, do you mean the little twilight zone between this world and that? Whatever the sleep.
+Well, that was my next question. When you say sleep, do you mean the little twilight zone between this world and that? Whatever the sleep world is.
 
-[00:57:44] William Buhlman:  
-Generally, that's the case. It's called the hypnagogic state,
+[00:57:43] William Buhlman:  
+Absolutely. Generally, that's the case. It's called the
+
+[00:57:46] Art Bell:  
+Yeah.
+
+[00:57:46] William Buhlman:  
+Hypnagogic state,
 
 [00:57:47] Art Bell:  
 Right?

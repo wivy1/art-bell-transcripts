@@ -623,10 +623,22 @@ Yes, I do. But I mean, there are such rooms,
 And there are rooms that we all can have a temple or a sanctuary or a church. It is a place where you go and you do your spiritual work, whether it is work on yourself or your loved ones or others. And what you do after a while, because you have consecrated and you have cleansed, and you have energized that particular area. It builds up its own vibration and power, so it is again another source of power. Just like when you go to a church constantly and you pray, sure, that is sacred ground. Just like the Indians have a sacred burial ground, it is because of the rituals they have performed and the spirits of their ancestors who stay there and guard it. All the same, not so different. Every culture has their altar, their temple, their sanctuary, their church.
 
 [00:56:57] Art Bell:  
-What is it that the Native American peoples? Is it akin to is there something they do that is akin to the kind of you know is magic the right word is it fair to use the word magic all right natural magic is that what they do?
+What is it that the Native American peoples do? Is it akin- Is there something they do that is akin to the kind of- You know, is magic the right word? Is it fair to use the word magic?
+
+[00:57:12] Evelyn Paglini:  
+Yeah, it's magic. It's natural magic.
+
+[00:57:13] Art Bell:  
+All right. Natural magic.
+
+[00:57:14] Evelyn Paglini:  
+Yes.
+
+[00:57:15] Art Bell:  
+Is that what they do?
 
 [00:57:15] Evelyn Paglini:  
-Use herbs they use they're phenomenal with herbs they're fantastic they use animal spirits they are very, very good at the shape shifting and there are not too many cultures out there that are have that ability they're extremely psychic and very spiritual
+They use herbs. They use- They're phenomenal with herbs they're fantastic they use animal spirits they are very, very good at the shape shifting and there are not too many cultures out there that are have that ability they're extremely psychic and very spiritual
 
 [00:57:38] Art Bell:  
 When you say shape shifting, you mean as in converting oneself, for example, to a wolf?
@@ -929,7 +941,7 @@ Yes, I have several times.
 Is there anything short of what Father Malachi Martin does that can be done to deal with that? Is there, for example, within your craft, something that can be done? What would you do?
 
 [01:34:10] Evelyn Paglini:  
-It is very similar. What you do is you take on that spirit or that entity, and it is a war between the two of you. And what they gain is either they lose the habit of the body that they are inhabiting, or they not only have theirs but they have you. And what you do is you and you go to war. You demand that they release that body and that spirit, and that they go. And it can sometimes be hours and sometimes days before you achieve the desired result in exorcising that spirit or that entity from that person.
+It is very similar. What you do is you take on that spirit or that entity, and it is a war between the two of you. And what they gain is either they lose the habit of the body that they are inhabiting, or they not only have theirs but they have you. And what you do is you go in and you go to war. You demand that they release that body and that spirit, and that they go. And it can sometimes be hours and sometimes days before you achieve the desired result in exorcising that spirit or that entity from that person.
 
 [01:34:52] Art Bell:  
 And as you call for it, you call for it in the name of.
@@ -2020,7 +2032,13 @@ Okay, I have, or possibly, I even hate to even say it. I had three cats. Two wer
 Are you asking whether she finds lost pets?
 
 [02:54:10] Caller 17 (Debbie):  
-Well, no. I'm getting to my point. The point is, I have a the female, the nine-year-old female, has been literally a cling on to me in the last week. I cannot move without her following me. I can't sit down without her jumping on me. I can't lay down without her laying on me. I know that that animals, pets in particular, have a particular sixth sense. I just want to know what this is all about. I just want an answer.
+Well, no. I'm getting to my point.
+
+[02:54:16] Art Bell:  
+Okay.
+
+[02:54:16] Caller 17 (Debbie):  
+The point is, I have a- The female, the nine-year-old female, has been literally a cling on to me in the last week. I cannot move without her following me. I can't sit down without her jumping on me. I can't lay down without her laying on me. I know that that animals, pets in particular, have a particular sixth sense. I just want to know what this is all about. I just want an answer.
 
 [02:54:50] Evelyn Paglini:  
 Well, well, first of all, the cat seems to be reacting to the loss of a loved one, and therefore it is naturally like any other child, would be clinging to its mother or its authority figure, and so that's why it's not leaving you alone. It's very frightened. Also senses the loss.

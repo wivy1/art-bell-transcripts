@@ -2686,9 +2686,15 @@ Very good. I have a tape of well, I just turned CNN, and it is a spaceship makin
 You have what? Please, you have a spaceship making crop circles on tape.
 
 [02:03:29] Caller 37:  
-On tape, yes, I do. And then I also had a government, a U.S. military guy telling us that everything that they were talking about the station not being true,
+On tape, yes, I do. And then I also had a government, a U.S. military guy telling us that everything that they were talking about the station not being true-
 
 [02:03:42] Art Bell:  
+Sir-
+
+[02:03:42] Caller 37:  
+That they were true.
+
+[02:03:44] Art Bell:  
 Sir, would you send me a copy of what you have, please?
 
 [02:03:48] Caller 37:  

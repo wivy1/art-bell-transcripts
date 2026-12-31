@@ -1390,10 +1390,16 @@ So the one point is
 That's why
 
 [02:19:52] Caller 21 (Ali):  
-They're not we are not plotting against the Christianity. The Christianity plotting against themselves. With the
+They're not we are not plotting against the Christianity. The Christianity plotting against themselves. With the-
 
 [02:20:01] Michael Dimond:  
-That's why the high priest said he's committed blasphemy. He claimed to be God.
+That's why the high priest said he's committed blasphemy.
+
+[02:20:04] Caller 21 (Ali):  
+Da Vinci Code.
+
+[02:20:04] Michael Dimond:  
+He claimed to be God.
 
 [02:20:05] Caller 21 (Ali):  
 Have you seen the movie or read the book? Da Vinci Code. We don't do we don't plot against the Christianity, and we don't twist things around and rewriting books and searching for Jesus Christ's grave and digging bones and all that. I mean, it's ridiculous. Leave it alone.
@@ -1681,7 +1687,13 @@ But to truly believe in Jesus Christ, you have to accept all of what He said. Ok
 All right, Brother Dimond, we are way out of time. So one more time, if you would like, go ahead and give your plug.
 
 [02:34:39] Michael Dimond:  
-Sure. The website is mostholyfamilymonastery dot com. That fourth word is M O N A S T E R Y. So it's mostholyfamilymonastery dot com. All the videos you can watch for free online, and you can call us at 1-800-275-1126. That's 1-800-275-1126, and it's a $10 package. Doesn't even include shipping. That includes shipping $10 for these two massive books, three DVDs, 10 programs. It's just a massive amount of information, or you can go to the website `mostholyfamilymonastery.com` and order online.
+Sure. The website is mostholyfamilymonastery dot com. That fourth word is M O N A S T E R Y. So it's mostholyfamilymonastery dot com. All the videos you can watch for free online, and you can call us at 1-800-275-1126. That's 1-800-275-1126, and it's a $10 package. Doesn't even include shipping. That includes shipping $10 for these two massive books, three DVDs, 10 programs. It's just a massive amount of information, or you can go to the website `mostholyfamilymonastery.com` and-
+
+[02:35:19] Art Bell:  
+All right.
+
+[02:35:19] Michael Dimond:  
+Order online.
 
 [02:35:20] Art Bell:  
 Brother Dimond, we're out of time. Thank you for being here, and have a good night.

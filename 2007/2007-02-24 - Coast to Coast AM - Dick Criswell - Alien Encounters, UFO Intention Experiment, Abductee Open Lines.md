@@ -109,10 +109,10 @@ That would be awesome. Now I have one more question. I was wondering if you ever
 Probably not.
 
 [00:17:07] Caller 3:  
-Okay. Yeah, I mean, I figured you guys had your disagreements.
+Okay. Yeah, I mean, I figured you guys had your disagreements. All right. Thanks, Art.
 
 [00:17:09] Art Bell:  
-All right. I've never interviewed Alex, so we don't have disagreements per se, because we have never spoken. However, I know without question what his position is. What I am going to do is I'm going to hold a discussion with all of you on 9/11. That I'm going to do. I'm not going to bring any of the so-called experts on on either side of the question. I'm going to, I guess, kind of do a giant poll and discussion with the audience, and we're going to find out how many people. Now I know that given that opportunity, all of the 9/11 conspiracy groups will gather their forces together and try and flood the lines. But there are millions of people out there, so what we'll have is an open discussion one of these days. I promised it a couple of weeks ago on 9/11. I'm not afraid of it. I just don't. I don't happen to believe it, but I think there are a sufficient number of people out there that do believe in it now to warrant a discussion about it. In terms of having an advocate for either side on the air, I don't. I don't think I'm going to do that. Hi there, on a wild card line, you are on the air.
+I've never interviewed Alex, so we don't have disagreements per se, because we have never spoken. However, I know without question what his position is. What I am going to do is I'm going to hold a discussion with all of you on 9/11. That I'm going to do. I'm not going to bring any of the so-called experts on on either side of the question. I'm going to, I guess, kind of do a giant poll and discussion with the audience, and we're going to find out how many people. Now I know that given that opportunity, all of the 9/11 conspiracy groups will gather their forces together and try and flood the lines. But there are millions of people out there, so what we'll have is an open discussion one of these days. I promised it a couple of weeks ago on 9/11. I'm not afraid of it. I just don't. I don't happen to believe it, but I think there are a sufficient number of people out there that do believe in it now to warrant a discussion about it. In terms of having an advocate for either side on the air, I don't. I don't think I'm going to do that. Hi there, on a wild card line, you are on the air.
 
 [00:18:30] Caller 4 (Walter):  
 Hello, Art. This is Walter. This is Walter from up in Eatonville, Washington.
@@ -572,13 +572,13 @@ We lived on a farm, and I was playing one day in my yard. We had a we had about 
 Right?
 
 [00:48:06] Dick Criswell:  
-And it was an experience that I'd never had, and I couldn't get over the fact that they couldn't talk like we did. It was just like a thought that came in my head, and it was just tremendous. I mean, it was all around.
+And it was an experience that I'd never had, and I couldn't get over the fact that they couldn't talk like we did. It was just like a thought that came in my head, and it was just tremendous. I mean, it was all around me.
 
 [00:48:27] Art Bell:  
-What did they communicate to you?
+All right. What did they communicate to you?
 
 [00:48:29] Dick Criswell:  
-They told me things are like one day you will be our emissary. They told me certain things like we have a universal God. Different things. They told me that there would be circumstances where I would understand clearly, and different things like I would ask them, because I knew that at the age of six that they didn't look like we did. I wanted to know where they lived, and they told me that they came from a star system that I wouldn't understand.
+They told me things, Art, like one day you will be our emissary. They told me certain things like we have a universal God. Different things. They told me that there would be circumstances where I would understand clearly, and different things like I would ask them, because I knew that at the age of six that they didn't look like we did. I wanted to know where they lived, and they told me that they came from a star system that I wouldn't understand.
 
 [00:49:10] Art Bell:  
 Did they have a craft?
@@ -1403,16 +1403,16 @@ Good morning, Art. I'm calling in regards to your guest this evening. I'm an old
 Okay.
 
 [01:37:42] Caller 20:  
-One visit was right after I graduated college. I my parents sent me to my homeland, Italy. My parents are from Italy. I went to go visit relatives there, and while I was touring, as it was, I believe, like I say, I've never revealed this other than to my priest, and he kind of blew it away. But at any rate, these figures, three of them, were similar to what your guest this evening described as a gray object, three and a half feet, four feet tall. It appeared to be tangent. However, you know, I'm not sure. I know what I felt. I saw, but there was no mouth. There was the wraparound eyes. It was the larger than body cranium, and so forth. Anyway,
+One visit was right after I graduated college. I my parents sent me to my homeland, Italy. My parents are from Italy. I went to go visit relatives there, and while I was touring, as it was, I believe, like I say, I've never revealed this other than to my priest, and he kind of blew it away. But at any rate, these figures, three of them, were similar to what your guest this evening described as a gray object, three and a half feet, four feet tall. It appeared to be tangent. However, you know, I'm not sure. I know what I felt. I saw, but there was no mouth. There was the wraparound eyes. It was the larger than body cranium, and so forth. Any rate,
 
 [01:38:54] Art Bell:  
 A typical gray, really.
 
 [01:38:57] Caller 20:  
-A typical gray, you say, huh?
+A typical gray, you say, huh? Okay.
 
 [01:39:00] Art Bell:  
-Okay. That's what I said. Yes.
+That's what I said. Yes.
 
 [01:39:01] Caller 20:  
 Okay. I don't know. Any rate, this.

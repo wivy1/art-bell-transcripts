@@ -554,10 +554,10 @@ Well, when you're in another country, as I am, Evelyn, you watch the exchange ra
 I agree, and that's what I'm picking up. And beside that, you have what I'm going to say. I want to call China a problem, not just with the trade, not just with the currency, but with something that is very secretive and sinister that is being plotted. And so I'm going to say, with all of the wars that are going on, Afghanistan and Iraq, the things I would worry about, the places I would worry about, China, Iran, and then Mexico. I call Mexico the war next door.
 
 [01:09:48] Art Bell:  
-So does NBC. The war next door is the truth, and if you look at what's going on in Mexico right now, God, it's scary. It's the drug cartels, but man, oh man,
+So does NBC. The war next door is the truth, and if you look at what's going on in Mexico right now, God, it's scary. It's the drug cartels, but man, oh man, the border towns.
 
 [01:09:59] Evelyn Paglini:  
-The border towns. So much death. You're going to have so much fighting. So many out and out AK fights, wars, machine guns, the whole nine yards on the borders. I mean, you're going to think you're watching a movie.
+You're going to have death. So much death. You're going to have so much fighting. So many out and out AK fights, wars, machine guns, the whole nine yards on the borders. I mean, you're going to think you're watching a movie.
 
 [01:10:14] Art Bell:  
 Well, one big question is: Is it going to come across the border?

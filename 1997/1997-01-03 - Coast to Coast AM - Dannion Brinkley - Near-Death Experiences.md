@@ -686,10 +686,10 @@ Is he going to make peace with his sworn enemies?
 Well, that's up to all of them. But I'll tell you this: I will be in the middle of it, Art Bell. I will sit in the middle of it, and I will take just who Dannion Brinkley is, and negotiate for all parties in an honest, open way. I've been talking to each of these people, and I can call them on the phone, and they all know me, you know, because we've met cross paths, and they understand my issues. Mine is palliative care. Mine is looking after your mom and dad every day, and how to do it.
 
 [01:20:31] Art Bell:  
-Yeah, listen. While we're on that subject, I've got email here. So…
+Yeah, listen. While we're on that subject, I've got email here. Says-
 
 [01:20:34] Dannion Brinkley:  
-Somebody else wants to talk to him.
+You mean somebody else wants to talk to him?
 
 [01:20:36] Art Bell:  
 Oh, yeah. "Art, I've been trying to reach Mr. Brinkley for a very long time with regard to his centers. I very much need to contact him." Can you give people a way to contact you?

@@ -1841,7 +1841,19 @@ Absolutely catastrophic.
 How many countries in the world get electricity for one hour a day.
 
 [01:41:15] Art Bell:  
-It was catastrophic for a lot of businesses in California. Really, especially. Oh man, it was incredible. Anyway, my question is, what do you know? Is this going to happen again this coming summer? Is this going to be a common occurrence? Or since all the news about all of this has dried up, does that mean it was an aberration and it's not going to happen anymore?
+It was catastrophic for a lot of businesses in California.
+
+[01:41:18] Mark McLaughlin:  
+Well, business especially, yeah.
+
+[01:41:19] Art Bell:  
+It really was. Oh man, it was incredible.
+
+[01:41:20] Mark McLaughlin:  
+Yeah.
+
+[01:41:21] Art Bell:  
+Anyway, my question is, what do you know? Is this going to happen again this coming summer? Is this going to be a common occurrence? Or since all the news about all of this has dried up, does that mean it was an aberration and it's not going to happen anymore?
 
 [01:41:37] Mark McLaughlin:  
 No, but also California was kind of a special case, and I do want to make one minor correction here. As you said, this summer maybe the Vegas blackout was like in July or something. I forget what month that was, but California blackouts for the summer did not come to fruition because a variety of reasons. The two primary.

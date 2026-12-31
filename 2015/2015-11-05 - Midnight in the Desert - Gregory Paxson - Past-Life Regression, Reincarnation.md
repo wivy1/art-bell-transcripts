@@ -1837,7 +1837,19 @@ No.
 Really, really, really.
 
 [01:47:29] Gregory Paxson:  
-However, when Aboriginal cultures, someone who was a Native American might attach his spirit after death to an animal like an elk or a reindeer, and share that experience because the way they hold that, you know, like the Native American tradition of going in spirit to the animal and ask if they would sacrifice their life for the tribe before they shoot them or they kill there is that kind of connection. So that can get confused, and occasionally, human soul after death will attach themselves to an animal. Like a porpoise was one story I remember, for a period of time before they realize they don't belong there and they leave.
+However, when Aboriginal cultures, someone who was a Native American might attach his spirit after death to an animal like an elk or a reindeer, and share that experience because the way they hold that, you know, like the Native American tradition of going in spirit-
+
+[01:47:52] Art Bell:  
+Yes, yes, yes. Sure.
+
+[01:47:53] Gregory Paxson:  
+To the animal and ask if they would sacrifice their life for the tribe before they shoot them-
+
+[01:47:58] Art Bell:  
+Mm-hmm.
+
+[01:47:59] Gregory Paxson:  
+Or they kill them. So there is that kind of connection. So that can get confused, and occasionally, human soul after death will attach themselves to an animal. Like a porpoise was one story I remember, for a period of time before they realize they don't belong there and they leave.
 
 [01:48:16] Art Bell:  
 Okay.

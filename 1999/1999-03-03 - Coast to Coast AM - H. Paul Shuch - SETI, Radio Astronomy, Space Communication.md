@@ -2923,10 +2923,10 @@ Is that possible to receive with a in the normal Ku band spectrum?
 It is, and it's not encrypted. Only it actually is encrypted in the sense that the simple way they transmit would not— It's not in the clear.
 
 [03:24:38] Caller 19 (Steve):  
-I see.
+Oh, I see. I'd love that-
 
 [03:24:39] Art Bell:  
-I love that. It's all digital, so it's not encrypted so that you can't hear it. It's encrypted so that it's high quality.
+It's all digital, so it's not encrypted so that you can't hear it. It's encrypted so that it's high quality.
 
 [03:24:46] Caller 19 (Steve):  
 But so would a D4 TV receiver encrypt this?
@@ -3079,16 +3079,28 @@ That's correct.
 And let's see. I was going to also ask about the SETI@home project.
 
 [03:29:37] H. Paul Shuch:  
-Oh, I'm glad you asked, H.B. There is another SETI program going on right now that's very appealing to people who don't have the radio interest or expertise, and don't want to put up dishes and don't have microwave receivers, but who do have computers. Our friends at the University of California at Berkeley and the University of Washington are in the middle of a project that will make Arecibo radio telescope raw data available on the web. The idea is you download their software, you download a chunk of Arecibo data, and then you become part of a distributed computing network. Your computer, during its idle cycles, can sift through the Arecibo noise looking for coherent patterns. It's got some limitations. It's still under development. They're still having some problems with the software. I know this because I'm one of their beta testers. But it is coming together, and you can find information on the SETI@home project on the SETI League website. Just go to the alphabetical index and click on SETI@home.
+Oh, I'm glad you asked, H.B. There is another SETI program going on right now that's very appealing to people who don't have the radio interest or expertise, and don't want to put up dishes and don't have microwave receivers, but who do have computers. Our friends at the University of California at Berkeley and the University of Washington are in the middle of a project that will make Arecibo radio telescope raw data available on the web. The idea is you download their software, you download a chunk of Arecibo data, and then you become part of a distributed computing network. Your computer, during its idle cycles, can sift through the Arecibo noise looking for coherent patterns. It's got some limitations. It's still under development. They're still having some problems with the software.
+
+[03:30:23] Caller 21 (H.B.):  
+Right.
+
+[03:30:23] H. Paul Shuch:  
+I know this because I'm one of their beta testers.
+
+[03:30:25] Caller 21 (H.B.):  
+Great. Okay.
+
+[03:30:26] H. Paul Shuch:  
+But it is coming together, and you can find information on the SETI@home project on the SETI League website. Just go to the alphabetical index and click on SETI@home.
 
 [03:30:34] Caller 21 (H.B.):  
-Right. Well, that's the main reason I mentioned it is that I want to make sure that other people knew about it because
+Right. Well, that's the main reason I mentioned it is that I want to make sure that other people knew about it because I-
 
 [03:30:38] H. Paul Shuch:  
-I'm really glad you brought it up, H.B.
+Great. I'm really glad you brought it up, H.B.
 
 [03:30:39] Caller 21 (H.B.):  
-I have my name in for a beta tester, but haven't heard anything back from them yet.
+Yeah, I have my name in for a beta tester, but haven't heard anything back from them yet.
 
 [03:30:43] H. Paul Shuch:  
 Well, they already have their hundred, and they wanted to keep it a small group.

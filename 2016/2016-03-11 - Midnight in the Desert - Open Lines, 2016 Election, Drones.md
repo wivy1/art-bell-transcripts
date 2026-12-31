@@ -2241,19 +2241,31 @@ Well, I do. I have yeah. I have sympathy with that point of view. Actually, if a
 This has been some crazy season, and I don't know that I should be admitting that I have enjoyed watching the, I don't know, what do you call it, the strife, the wild. I have enjoyed it. I just admit it. I've really enjoyed it. I am a political person at heart, and I know that probably I'll be crucified for bringing it up on the show and talking about it. But you know I'm old. I don't care. Skype, you're on the air. Hello.
 
 [02:18:36] Caller 30:  
-Hello Ed. I'm on the air.
+Hello, Ed. Am I on the air?
 
 [02:18:39] Art Bell:  
 Did you call me Ed?
 
 [02:18:41] Caller 30:  
-I'm sorry. I meant Art.
+I'm sorry. I meant Art. I apologize.
 
 [02:18:43] Art Bell:  
 Ed's not here.
 
 [02:18:45] Caller 30:  
-No, no, Ed's listening on the other radio. Okay, we're part of the Houston QRP Club. All right, we're all big fans.
+No, no, Ed's listening on the other radio.
+
+[02:18:49] Art Bell:  
+Okay.
+
+[02:18:50] Caller 30:  
+We're part of the Houston QRP Club, all of us.
+
+[02:18:52] Art Bell:  
+All right.
+
+[02:18:53] Caller 30:  
+We're all big fans.
 
 [02:18:53] Art Bell:  
 All right,

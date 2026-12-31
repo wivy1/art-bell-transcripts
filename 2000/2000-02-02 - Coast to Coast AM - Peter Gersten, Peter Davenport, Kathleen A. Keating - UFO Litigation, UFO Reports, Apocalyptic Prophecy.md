@@ -402,6 +402,9 @@ Of course
 [00:25:18] Peter Davenport:  
 The television program that that Hollywood has yet to improve on, in my opinion. But they apparently, John Wayne and James Arness, I believe, according to this story I've heard, used to talk about UFOs up in Alaska, and apparently, James Arness may have seen one or more up there.
 
+[00:25:38] Art Bell:  
+Mm-hmm.
+
 [00:25:38] Peter Davenport:  
 And John Wayne invited him, recommended him as the actor. And I don't know whether James Arness had done any acting to that point, but that was close to the beginning of his very, very successful acting.
 
@@ -1025,10 +1028,7 @@ Yeah, we're in Nebraska in ranch country, and this guy is in a $3,000 Armani sui
 Wasn't Christopher Walken, was it?
 
 [01:03:25] Kathleen A. Keating:  
-No, no, you know this guy's much too good looking for that. No offense, Christopher, but creepy nonetheless.
-
-[01:03:33] Kathleen A. Keating:  
-And then I realized who it was from a picture that I had seen, and to me right then it was like Holy Mary, Mother of God, you know what did I get myself into this time? And I stepped further behind the door and I started to close the door.
+No, no, you know this guy's much too good looking for that. No offense, Christopher, but creepy nonetheless. And then I realized who it was from a picture that I had seen, and to me right then it was like Holy Mary, Mother of God, you know what did I get myself into this time? And I stepped further behind the door and I started to close the door.
 
 [01:03:49] Art Bell:  
 Yes.
@@ -1157,7 +1157,19 @@ She knew exactly who she was dealing with.
 Yeah, yeah. You can feel it, Art. There is just, unfortunately, the package is very attractive, and very alluring. But you can feel that something is definitely wrong.
 
 [01:07:42] Art Bell:  
-You know, it's funny. I never, other than the Christopher Walken series of movies, which I've watched diligently, including Prophecy Three, which is great. You've got to see it when you get a chance. Yeah. I never thought that it was that direct. I always thought it was more subtle. That the deals that people made with the dark side, with the devil, with Antichrist, with all that's dark, were more subtle than that. It's like a private, wishful thing between that person and the dark side, a kind of a deal that gets struck.
+You know, it's funny. I never, other than the Christopher Walken series of movies,
+
+[01:07:47] Kathleen A. Keating:  
+Uh-huh.
+
+[01:07:47] Art Bell:  
+which I've watched diligently, including Prophecy Three, which is great. You've got to see it when you get a chance.
+
+[01:07:52] Kathleen A. Keating:  
+Yeah.
+
+[01:07:54] Art Bell:  
+I never thought that it was that direct. I always thought it was more subtle. That the deals that people made with the dark side, with the devil, with Antichrist, with all that's dark, were more subtle than that. It's like a private, wishful thing between that person and the dark side, a kind of a deal that gets struck.
 
 [01:08:17] Kathleen A. Keating:  
 Secret covenants.
@@ -2012,10 +2024,13 @@ Okay, Kathleen, will there be increasing numbers of people like this with vision
 As we get closer to the warning, more and more people are going to be having these. And the Bible said that our children will dream dreams, and you will see things that will happen. There'll be a lot more prophets, good and bad. But I think what Chris is experiencing is something that is the norm. That he's getting closer and closer to God. He certainly has gifts from God that help the animals and mankind around him. He's very in tune to what's happening, and I think God uses people with these blessings to get the word out. It's sort of like pack your spiritual bags. We're getting ready.
 
 [02:00:38] Art Bell:  
-Yeah.
+Yeah. Tell you something, Kathleen.
 
-[02:00:39] Art Bell:  
-Tell you something, Kathleen. I don't know how many other people will resonate with this, but I think that if I was required to judge myself right now, I would send myself to hell.
+[02:00:41] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:00:41] Art Bell:  
+I don't know how many other people will resonate with this, but I think that if I was required to judge myself right now, I would send myself to hell.
 
 [02:00:54] Kathleen A. Keating:  
 I think most of us would, Art.
@@ -2240,16 +2255,16 @@ Hello. I'd just like to say a couple of things about the references to the Bible
 Yes.
 
 [02:07:24] Caller 5:  
-That the Bible is not open to personal interpretation. The Bible is very specific about what is to come, what's going to happen, and all that. Jimmy Christmas, it it's it says specific things are going to happen, and it's going to happen in a specific order. And it's just not. Oh boy, I don't know how to explain it. It's set
+That the Bible is not open to personal interpretation. The Bible is very specific about what is to come, what's going to happen, and all that. Jimmy Christmas, it it's it says specific things are going to happen, and it's going to happen in a specific order. And it's just not. Oh boy, I don't know how to explain it.
 
 [02:07:50] Kathleen A. Keating:  
-In stone, isn't it?
+It's set in stone, isn't it?
 
 [02:07:52] Caller 5:  
 Yes, it is.
 
 [02:07:52] Kathleen A. Keating:  
-Yeah.
+Yes.
 
 [02:07:53] Caller 5:  
 Like okay, about the pope. There, the pope. I keep up on a lot of things, and also it says Nostradamus says that there's only two more popes after this one. Also, that the pope is going to offer up the antichrist as the real Jesus Christ.
@@ -2365,7 +2380,13 @@ We have to have that discussion. Russia somehow plays a part in the way all this
 It does, and you can go back to Fatima, where it's mentioned in prophecy, and even before that, into the 14, 1500s. Russia is going to be the main problem. It still is the problem. The Cold War is not over. It's a ruse. Gorbachev said so himself in a speech in 1984.
 
 [02:14:41] Art Bell:  
-Well, I believe that. If you look at recent events in Russia and the changing of the guard and what they now believe versus what they said they believed during the supposed end of the Cold War, they're even running a big series on CNN, the Cold War. Right. It was. It's gone. It's over. It's not over, is it?
+Well, I believe that. If you look at recent events in Russia and the changing of the guard and what they now believe versus what they said they believed during the supposed end of the Cold War, they're even running a big series on CNN, the Cold War.
+
+[02:14:57] Kathleen A. Keating:  
+Right.
+
+[02:14:57] Art Bell:  
+And you know, it was. It's gone. It's over. It's not over, is it?
 
 [02:15:03] Kathleen A. Keating:  
 No, it isn't. In Gorbachev's own words, he said that there will be no significant internal change in the Soviet Union. There will be no Glasnost or Perestroika in reality. That's the appearance we want to give. Our purpose, quote Gorbachev says, our purpose is to disarm the Americans and let them fall asleep. We want to accomplish three things. One, we want the Americans to withdraw conventional forces from Europe. Two, we want them to withdraw nuclear forces in Europe. And three, we want the Americans to stop proceeding with the Strategic Defense Initiative.
@@ -2409,10 +2430,13 @@ I'm with you, though, sir. I mean, I'm really with you. I don't understand how s
 Exactly, and the Christian church will hate to hear this, but no organized religion has caused more social or structural damage to the planet than the Christian church. Now, that's not a cheap shot at the church. I don't.
 
 [02:17:54] Art Bell:  
-No, no, no. It's not. Let's get a response. I'm interested, Kathleen.
+No, no, no. It's not. Let's get a response. I'm interested. Kathleen,
 
-[02:17:59] Kathleen A. Keating:  
-He's right,
+[02:17:58] Caller 6 (Andy):  
+Thank you.
+
+[02:17:59] Art Bell:  
+He's right.
 
 [02:18:00] Kathleen A. Keating:  
 Andy is right to a certain extent, and I don't think that God judges these people because they don't hear the gospel. I think that He treats them the way He does everybody else. If you live a good life, you live a good life. But I do think that I think unwittingly, people, missionaries or whatever, some of course out of a sense of duty, no matter what Christian faith it is, is to spread the news of the gospel to all corners of the earth. That that unwitting sense in there is to fulfill prophecy. We're almost driven subconsciously to get the news to the four corners of the earth so that God can come back.
@@ -2427,10 +2451,7 @@ Oh yeah,
 Craft that are absolutely, completely undeniable. Aircraft captains of large 747s have come on my program. Police officers, people of all kinds of high positions, have come on and told what they have seen. And you don't believe? I mean, when you look up at the night sky, in all of creation, if you want to think of it that way, it's reasonable, even probable, that there are others. Why could these not be others? Why are they, of necessity, evil?
 
 [02:19:20] Kathleen A. Keating:  
-I think their very nature appeals to people as being evil. When they see them or have interaction with them, people don't get a good sense from them. And I think that that has spread and permeated into the sense that oh, they must be demons. I mentioned earlier that theologians believe they're demons, and that these spaceships are part of an illusion to keep us from the history of creation, that God stepped into civilization and created Adam and Eve. You're going to see a lot of debunking of creation,
-
-[02:19:52] Kathleen A. Keating:  
-That that perhaps life started on another planet and we were deposited here.
+I think their very nature appeals to people as being evil. When they see them or have interaction with them, people don't get a good sense from them. And I think that that has spread and permeated into the sense that oh, they must be demons. I mentioned earlier that theologians believe they're demons, and that these spaceships are part of an illusion to keep us from the history of creation, that God stepped into civilization and created Adam and Eve. You're going to see a lot of debunking of creation, that perhaps life started on another planet and we were deposited here.
 
 [02:19:58] Art Bell:  
 Yes.
@@ -2841,11 +2862,14 @@ Yes.
 [02:40:43] Kathleen A. Keating:  
 Most theologians believe hell is in the center.
 
+[02:40:46] Art Bell:  
+I know, I know.
+
 [02:40:46] Kathleen A. Keating:  
 And that's where the ships are going. So.
 
-[02:40:50] Art Bell:  
-All right, wild card line, you're on the air. Hello.
+[02:40:48] Art Bell:  
+Mm-hmm. All right, wild card line, you're on the air. Hello.
 
 [02:40:53] Caller 10 (Chris):  
 Hello.
@@ -3096,10 +3120,10 @@ Definitely.
 And it's that serious.
 
 [02:48:25] Kathleen A. Keating:  
-Yes, we are at the final
+Yes, we are at the final cross-
 
 [02:48:27] Caller 12 (Gabriel):  
-Cross. Every little deed, the fallen angel Lucifer knows about everything about a man. He has full aegis, and any little defect that you have, you must pay attention to it. And if you don't, then you know about purgatory. But you have to be awfully, awfully saintly to be there. You can be prayed out by the saints and by others here now, by the church militant. And I just pray to God every day and do my rosary, Kathleen. And, Art, I'll tell you something. You've got a wonderful show, and I think you're thinking about this very sincerely inside your heart. And you ought to look into this.
+Every little deed, the fallen angel Lucifer knows about everything about a man. He has full aegis, and any little defect that you have, you must pay attention to it. And if you don't, then you know about purgatory. But you have to be awfully, awfully saintly to be there. You can be prayed out by the saints and by others here now, by the church militant. And I just pray to God every day and do my rosary, Kathleen. And, Art, I'll tell you something. You've got a wonderful show, and I think you're thinking about this very sincerely inside your heart. And you ought to look into this.
 
 [02:49:17] Art Bell:  
 I think about it all the time, sir.
@@ -3218,14 +3242,17 @@ I do not believe in it. I know that some Jews think that it's in the Bible. I th
 [02:54:11] Caller 14 (William):  
 Well, considering all the near-death experiences, are these people having demonic visions or how would you?
 
-[02:54:15] Kathleen A. Keating:  
-No, that's a really
+[02:54:16] Art Bell:  
+No-
+
+[02:54:16] Kathleen A. Keating:  
+Yes.
 
 [02:54:16] Art Bell:  
-Good question. Actually,
+That's a really good question, actually.
 
-[02:54:17] Kathleen A. Keating:  
-It is possible. I'm not an authority to say yes. That's definitely what it is. But I think that we are under a deception, and some of these near-death experiences may not be accurate.
+[02:54:18] Kathleen A. Keating:  
+It is possible. I'm not an authority to say, "Yes, that's definitely what it is." But I think that we are under a deception, and some of these near-death experiences may not be accurate.
 
 [02:54:29] Caller 14 (William):  
 This is. I feel that now that a lot of the fear people are feeling is the end of the patriarchal age, and a lot of the organized religions are going to be changing, and more of the power of the soul is going to be realized by individuals. I feel the second coming is really going to be a group thing as opposed just to one man coming back like Jesus. I suppose I know it doesn't go with what you're saying, but
@@ -3400,6 +3427,9 @@ That's going to leave an awful lot of people outside the door.
 [03:02:33] Kathleen A. Keating:  
 But, Art, we're all going to be given that opportunity to see. That's why He is the door, so that we have a chance to choose. And it includes the Jews and the Muslims and the atheists. Everybody's going to have, hey, maybe we got it wrong, or let's let's look at what's going to happen here.
 
+[03:02:48] Art Bell:  
+Hmm.
+
 [03:02:49] Kathleen A. Keating:  
 God doesn't want anybody to go to hell, no matter what the denomination is.
 
@@ -3530,10 +3560,13 @@ Hi, my name is Marla, and I'm from Spokane, Washington.
 Welcome.
 
 [03:07:42] Caller 20 (Marla):  
-And I can't believe I'm still up. I'm usually petered out about 1 o'clock. I'm what you would call a traditional Catholic. I've been going to Latin masses since I was a little girl, and I've been hearing about the rain of fire and three days of darkness and all since I was a little girl. And I guess I've always dealt with it as you know, like the big earthquake that's going to come, and it
+And I can't believe I'm still up. I'm usually petered out about 1 o'clock. I'm what you would call a traditional Catholic. I've been going to Latin masses since I was a little girl, and I've been hearing about the rain of fire and three days of darkness and all since I was a little girl. And I guess I've always dealt with it as you know, like the big earthquake that's going to come,
 
-[03:08:04] Caller 20 (Marla):  
-Never quite comes. And so I guess that's why I've been up listening to this. It's like, gee, my mother's been telling me this for years, and it's interesting to Address the alien issue because I've always had a hard time trying to decide. Okay, because it sounds like as I listen to Art Bell as I drive home from work, that they may come to a point real soon that they're going to say, yes, they definitely are aliens.
+[03:08:04] Kathleen A. Keating:  
+Mm-hmm.
+
+[03:08:05] Caller 20 (Marla):  
+and it never quite comes. And so I guess that's why I've been up listening to this. It's like, gee, my mother's been telling me this for years, and it's interesting to Address the alien issue because I've always had a hard time trying to decide. Okay, because it sounds like as I listen to Art Bell as I drive home from work, that they may come to a point real soon that they're going to say, yes, they definitely are aliens.
 
 [03:08:33] Kathleen A. Keating:  
 I think you're going to see that very soon. I think within the year.

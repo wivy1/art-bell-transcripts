@@ -1850,7 +1850,7 @@ Radio Free America.
 Yes, indeed.
 
 [01:47:08] Caller 25:  
-Well, I couldn't believe it. Rush today on his show mentioned Owyhee.
+Well, I couldn't believe it. Rush today on his show mentioned Waco.
 
 [01:47:13] Art Bell:  
 What choice does he have? We're about to have the hearings.

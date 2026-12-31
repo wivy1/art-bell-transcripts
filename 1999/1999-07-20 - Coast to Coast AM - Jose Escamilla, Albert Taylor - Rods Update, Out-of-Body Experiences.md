@@ -1177,7 +1177,7 @@ That's rather strange.
 So how- If they're strange signals you didn't understand, how the hell would you know where they're going?
 
 [01:35:38] Caller 1 (Adam):  
-Well, that's the question. All right. You know, we were talking about sex, soul, space, etc. I know I sound a little spaced out now. I want to get this.
+Well, that's the question, Art. You know, we were talking about sex, soul, space, etc. I know I sound a little spaced out now. I want to get this.
 
 [01:35:50] Art Bell:  
 Yes, you do. Are you spaced out now? You are, aren't you?

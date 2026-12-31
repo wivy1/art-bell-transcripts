@@ -1572,7 +1572,13 @@ It's all about nothing. You know it. I know it.
 An egregious, egregious is the word that Freeh used. Egregious violation of personal privacy.
 
 [02:16:51] Caller 3 (Charlie):  
-Well, I think the thing is is that you know these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes made in the first two years.
+Well, I think the thing is is that you know these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes-
+
+[02:17:00] Art Bell:  
+Mistakes.
+
+[02:17:00] Caller 3 (Charlie):  
+Made in Clinton's first two years.
 
 [02:17:02] Art Bell:  
 Errors.

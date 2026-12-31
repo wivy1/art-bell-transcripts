@@ -38,13 +38,25 @@ Well, they're going to get electricity. This isn't power. Electricity from pluto
 What kind of vehicle are they using? Is it a Saturn IV?
 
 [00:08:31] Karl Grossman:  
-No, it's a
+No, it's-
 
 [00:08:32] Art Bell:  
-Titan IV. Titan IV. The Saturns were from the old Apollo program. Of course, you're right. Yes, of course
+Or a-
+
+[00:08:32] Karl Grossman:  
+It's a Titan IV.
+
+[00:08:32] Art Bell:  
+A Titan IV. Titan IV. I-
+
+[00:08:33] Karl Grossman:  
+Right. The Saturns were from the old Apollo program.
+
+[00:08:35] Art Bell:  
+Yeah, yeah, yeah. Of course you're right. Yes. Titan.
 
 [00:08:37] Karl Grossman:  
-They did that. Building them. In fact, there's some thinking that if they had a bigger rocket like the old Saturn, they might be able to avoid. There's a flyby scheme, which is of the greatest concern on Cassini, but they're going to use a Titan IV, and the Titan IV doesn't have a 100% record of good launches. In fact, in 1993. Vandenberg Air Force Base, there was a launch of a Titan IV, which went haywire 101 seconds after launch, blew a spy satellite system to smithereens. 19 launches of Titan IVs. There's this one very serious accident, so it's about 1 out of 19. About a 5% failure rate. If the Titan IV carrying Cassini blows on October 6, if they go ahead with it with this launch, there is a possibility of some of the plutonium being released, particularly if a hard surface is struck by some of the modules containing the plutonium, and a possibility of a dispersal, thus in the neighboring communities.
+Unfortunately, they're not building them. In fact, there's some thinking that if they had a bigger rocket like the old Saturn, they might be able to avoid. There's a flyby scheme, which is of the greatest concern on Cassini, but they're going to use a Titan IV, and the Titan IV doesn't have a 100% record of good launches. In fact, in 1993. Vandenberg Air Force Base, there was a launch of a Titan IV, which went haywire 101 seconds after launch, blew a spy satellite system to smithereens. 19 launches of Titan IVs. There's this one very serious accident, so it's about 1 out of 19. About a 5% failure rate. If the Titan IV carrying Cassini blows on October 6, if they go ahead with it with this launch, there is a possibility of some of the plutonium being released, particularly if a hard surface is struck by some of the modules containing the plutonium, and a possibility of a dispersal, thus in the neighboring communities.
 
 [00:09:52] Art Bell:  
 How much plutonium oxide 238 will be on it?
@@ -350,7 +362,7 @@ And it's not exactly your mom and pop store. And in fact, two years ago, I was o
 Yes,
 
 [00:45:28] Karl Grossman:  
-And just on the basis of cost. Said, "I mean, this is billions of dollars." And I thought, well, that's the end of Cassini, and it's interesting how the end came over dollars, not safety. Well, but the time I got back to New York two days later, things had changed. I called the full House Appropriations Committee, asked for the staff people who handle reporters, and said, "Well, what's happened now with Cassini?" And the Lapolla said, and I quote this in my book, "The Wrong Stuff." He says, "You wouldn't believe what happened. That that that subcommittee zeroed out Cassini, and well, we landed on by Lockheed Martin, and boom, it was all back. So we know how the Congress of the United States seems to work, and the paperwork seems to be mostly green that repels the Congress. So you have Lockheed Martin. Then you have, or and prior to Lockheed Martin, incidentally, for decades, these RTGs, these plutonium systems, were made by General Electric, and I don't know about them bringing good things to life, but they certainly have impacted very heavily on our political scene for many years, pushing what GE, Westinghouse, the Coke and Pepsi of nuclear power worldwide. The very, very formidable corporations. Then you have the national nuclear laboratories like Los Alamos and Oak Ridge and Brookhaven National Laboratory and so forth. They're all involved in the fabrication of these plutonium systems, and particularly in a post Cold War era, they want to keep busy. I mean, they can't just be building nuclear weapons like they did before. So this other use, nuclear in space, represents things for those government bureaucrats and scientists at these national laboratories get something to do.
+And just on the basis of cost. Said, "I mean, this is billions of dollars." And I thought, well, that's the end of Cassini, and it's interesting how the end came over dollars, not safety. Well, but the time I got back to New York two days later, things had changed. I called the full House Appropriations Committee, asked for the staff people who handle reporters, and said, "Well, what's happened now with Cassini?" And the Lapolla said, and I quote this in my book, "The Wrong Stuff." He says, "You wouldn't believe what happened. That that that subcommittee zeroed out Cassini, and well, we landed on by Lockheed Martin, and boom, it was all back. So we know how the Congress of the United States seems to work, and the paperwork seems to be mostly green that propels the Congress. So you have Lockheed Martin. Then you have, or and prior to Lockheed Martin, incidentally, for decades, these RTGs, these plutonium systems, were made by General Electric, and I don't know about them bringing good things to life, but they certainly have impacted very heavily on our political scene for many years, pushing what GE, Westinghouse, the Coke and Pepsi of nuclear power worldwide. The very, very formidable corporations. Then you have the national nuclear laboratories like Los Alamos and Oak Ridge and Brookhaven National Laboratory and so forth. They're all involved in the fabrication of these plutonium systems, and particularly in a post Cold War era, they want to keep busy. I mean, they can't just be building nuclear weapons like they did before. So this other use, nuclear in space, represents things for those government bureaucrats and scientists at these national laboratories get something to do.
 
 [00:47:20] Art Bell:  
 All right. Well, let me understand how you got to where you are with regard to the information you have. Now, surely you did not get this from the PR guys at NASA.
@@ -2465,10 +2477,16 @@ No.
 Okay. For some reason, we have hum on the line, but we'll put up with it. Marianne, you located this crop circle. You found this crop circle.
 
 [02:26:50] Caller 21 (Marianne Koch):  
-Well, I don't think I was probably the first one to see it, but I was the first one to report it, or that had enough excitement about it and you know, took it forth to hope that other people would see it. I was just driving home from my store, and about seven o'clock in the evening. And I usually spend more time looking around the scenery and the sky and everything than I do the road. And I just looked over and said, "Oh, wow! There's a crop circle." And then realized I'd missed the exit. And then I said, "My God, it really is a crop circle!" I think. And so I was late getting home, so I went on home because I'd missed the exit. And the next morning, I stopped and I got out of my car, and there's road construction going on right in front of the area where this field is, and this heavy equipment's going back and forth. And I'm looking through the dust. I'm looking over, saying, "You know that sprinklers that have made circles. It isn't other anomalies that you've normally seen fields.
+Well, I don't think I was probably the first one to see it, but I was the first one to report it, or that had enough excitement about it and you know, took it forth to hope that other people would see it. I was just driving home from my store, and about seven o'clock in the evening. And I usually spend more time looking around the scenery and the sky and everything than I do the road. And I just looked over and said, "Oh, wow! There's a crop circle." And then realized I'd missed the exit. And then I said, "My God, it really is a crop circle!" I think. And so I was late getting home, so I went on home because I'd missed the exit. And the next morning, I stopped and I got out of my car, and there's road construction going on right in front of the area where this field is, and this heavy equipment's going back and forth. And I'm looking through the dust. I'm looking over, saying, "You know that it isn't sprinklers that have made circles. It isn't other anomalies that you normally see in fields."
 
 [02:27:51] Art Bell:  
-What is this field? What's growing? Wheat field.
+What is this field? What's growing?
+
+[02:27:53] Caller 21 (Marianne Koch):  
+It's wheat.
+
+[02:27:54] Art Bell:  
+Wheat field.
 
 [02:27:54] Caller 21 (Marianne Koch):  
 Yes.
@@ -2753,7 +2771,7 @@ I wouldn't doubt it. You know, the guy's already making money off of it, and it'
 Well, I think that he has named himself Master of the Universe or something, strange like that. And as Master of the Universe, why he is also Realtor of the Universe, and that's a pretty good deal actually. When you think about it, there's also a company that will name a star after you for a certain amount of money. Not that it is official in any way, but they send you a little map of where your star is, and you got a star.
 
 [02:38:12] Caller 22 (Mark):  
-I my goodness, what a sight on real capitalism! Well, I'll let you go. It's been a great show. And from Australia, we want to just say keep up the good work and say hello to all the other Australians that are down here listening to you, including my friend Standeo.
+I my goodness, what a sight on real capitalism! Well, I'll let you go. It's been a great show. And from Australia, we want to just say keep up the good work and say hello to all the other Australians that are down here listening to you, including my friend Stan Deyo.
 
 [02:38:28] Art Bell:  
 Oh yes, and good morning to you, Stan. Thank you very much for the call from down under, where the seasons are different. It is now their winter time there. You imagine that their winter time or summer time? Even though it hasn't quite been the summer it should have been so far, anyway. East of the Rockies, you're on the air. Hi.

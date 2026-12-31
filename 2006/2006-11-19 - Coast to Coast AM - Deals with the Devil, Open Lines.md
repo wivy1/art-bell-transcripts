@@ -549,10 +549,22 @@ Oh,
 At Kadena Air Force Base, yes. And then I turned right around, went back to Okinawa, and went to work for KSBK, which was in Naha, Okinawa. You remember KSBK?
 
 [01:09:59] Caller 12 (Jeff):  
-Yeah, I've listened to that. And Naha, I was based just right out of Naha. Man, boy, just I can imagine how much it's changed since back in
+Yeah, I've listened to that. And Naha, I was based just right out of Naha. Man, boy, just I can imagine how much it's changed since back in those days.
 
 [01:10:13] Art Bell:  
-You would well, of course, you would not recognize it. It went back to Japan, as you well know, and it's now expensive. It's kind of a vacation retreat for the Japanese, and you wouldn't recognize it.
+You wouldn't- well, of course, you would not recognize it. It went back to Japan, as you well know,
+
+[01:10:18] Caller 12 (Jeff):  
+Yeah.
+
+[01:10:18] Art Bell:  
+And it's now expensive. It's kind of a
+
+[01:10:21] Caller 12 (Jeff):  
+Oh.
+
+[01:10:22] Art Bell:  
+Vacation retreat for the Japanese, and you wouldn't recognize it.
 
 [01:10:26] Caller 12 (Jeff):  
 Yeah, you know, back when I was back in Okinawa, back in those days, gasoline back then was like $3.25 a gallon, and I just to buy you know to buy and put gas in your car, I just could not believe it. But then look at it today, you know. I thought there's no way in the United States that the gas would ever get that high, but with this war going on, oh man, Art. The reason I called tonight is that there's been some recent UFO sightings in Northern California. I live up by Red Bluff and Red Bluff, California, and you know they said back in the '60s and '70s there was tons of UFO sightings in this area, and it was in they put a bunch of writing about in the Project Blue Book, and you know, I would very much like to try to find out how I could get all. Can you just go into walk into a library and check that out, or do you have to get on?

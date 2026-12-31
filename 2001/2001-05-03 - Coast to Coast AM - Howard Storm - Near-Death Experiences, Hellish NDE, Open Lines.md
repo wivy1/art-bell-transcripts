@@ -1586,10 +1586,22 @@ Well,
 In other words, if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must have a lot of questions.
 
 [02:20:26] Caller 10 (Howard):  
-Well, the first time it occurred, it was because I kept asking God for it, and I was foolish. Last shouldn't have, but it kept happening anyway. And what occurred, that what happened was that. I don't,
+Well, the first time it occurred, it was because I kept asking God for it, and-
 
-[02:20:40] Art Bell:  
-sir. I don't think it's a good idea to ask God to send you to hell. I mean, that's just probably not a good idea.
+[02:20:32] Art Bell:  
+Well-
+
+[02:20:32] Caller 10 (Howard):  
+Foolishly, I shouldn't have, but it kept happening anyway. And what occurred, that what happened was that during that-
+
+[02:20:39] Art Bell:  
+I don't- Sir, I don't think it's a good idea to ask God to send you to hell. I mean, that's-
+
+[02:20:44] Caller 10 (Howard):  
+No.
+
+[02:20:44] Art Bell:  
+Just probably not a good idea.
 
 [02:20:47] Caller 10 (Howard):  
 After that first time, I knew what a dumb thing it was, and when it kept occurring to me, without me even wanting it or trying it, it became a scary thing because I definitely didn't want to experience it again.

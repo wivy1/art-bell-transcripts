@@ -1949,10 +1949,10 @@ The North Koreans, of course, are definitely afraid of that because most of the 
 That's right.
 
 [02:22:04] Michio Kaku:  
-And so I think that's probably one reason why the Bush administration
+And so I think that's probably one reason why the Bush administration is pushing
 
 [02:22:07] Art Bell:  
-Is developing it
+Is developing, yeah.
 
 [02:22:09] Michio Kaku:  
 For these things specifically to threaten the leadership of North Korea, which is basically underground. So these are third-generation bombs, designer bombs, to be used in outer space as Star Wars, to be used on the ground as neutron bombs, and to be used underground as nuclear earth penetrators and bunker busters.

@@ -779,7 +779,13 @@ So that's what I think. If there is weather manipulation going on, number one, i
 Well, so that you might know they're really thinking about this stuff, Sean. NASA announced a plan they've been mulling over to move the Earth.
 
 [01:55:09] Sean David Morton:  
-It was absurd. There's another whole thing too about what they're actually calling God rockets, and the God rockets would that they would actually nail rockets down to the Earth, quite literally, and let these things go off in order to actually change the rotational pattern of the planet to try to sort of knock it back into kilter. The bottom line of this whole thing being is that the military report concluded, and this was really frightening to look at in these clinical terms, where they said that, and this was 1966. The study was actually conducted between I think '66 and about '69, but their conclusion was is that within that by the year between 2000 and once again in the set of the military report 2011 to 2013, that they were expecting massive disturbances in weather due to the once again electromagnetic fluxes of the poles. That electromagnetic north was going to begin to wander, which is exactly what it's doing. It's actually moving south at about anywhere from 5 to 20 miles a year.
+It was absurd. Yeah, there's another whole thing too about what they're actually calling God rockets, and the God rockets would-
+
+[01:55:16] Art Bell:  
+God rockets?
+
+[01:55:17] Sean David Morton:  
+That they would actually nail rockets down to the Earth, quite literally, and let these things go off in order to actually change the rotational pattern of the planet to try to sort of knock it back into kilter. The bottom line of this whole thing being is that the military report concluded, and this was really frightening to look at in these clinical terms, where they said that, and this was 1966. The study was actually conducted between I think '66 and about '69, but their conclusion was is that within that by the year between 2000 and once again in the set of the military report 2011 to 2013, that they were expecting massive disturbances in weather due to the once again electromagnetic fluxes of the poles. That electromagnetic north was going to begin to wander, which is exactly what it's doing. It's actually moving south at about anywhere from 5 to 20 miles a year.
 
 [01:56:06] Art Bell:  
 We've documented that actually it kind of moves around, and occasionally it takes really big jobs.

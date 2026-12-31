@@ -2702,7 +2702,7 @@ No, it's my turn. I let you talk. You let me talk. When I was in the late '70s, 
 No.
 
 [01:59:46] Caller 9:  
-Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
+Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that cold, you know, cold fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
 
 [02:00:00] Wayne Green:  
 You're wrong.

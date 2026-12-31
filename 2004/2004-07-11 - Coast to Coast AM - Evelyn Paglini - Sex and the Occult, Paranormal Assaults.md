@@ -2283,7 +2283,25 @@ Well, then those things that she took from you the soap, the shampoo, those thin
 Oh yes, very much so. Imitative, sympathetic magic. They had it right there.
 
 [02:27:13] Caller 14:  
-The big problem was is that I had a hard time trying to figure out what on earth happened until I decided just to lay quiet and act as if I wasn't in the room. And sure enough, in the morning, they had slept in the same bed in my roommate's bedroom, and I could hear this conversation whispering, trying to suppress it, and then laughing, cackling actually, cackling, and then my roommate saying, "I can't believe you did that! I can't believe you did it!" Right. And then sure enough, after that progressed, you know, for 30 minutes or whatever, they came out later thinking I was gone, and they talked about the whole situation. And I thought, wow, do I ever need a tape recorder? No one's going to believe this, and they're going to deny it. Wow. He said exactly verbatim what went on, and my roommate kept saying she couldn't believe it, you know, that she did that, and I kept bad vibing the woman to go. I couldn't believe it, and I acted as if I wasn't there, and sure enough, I came out finally when she had gone, talked to my roommate about the situation, and I said, I can't believe this has happened to me. I don't quite understand, but understand, but now that I've heard what's gone on, there's no denying. And I said I would never do anything like this to you or cause any harm to you. I can't believe you've done this to me, or allowed this to happen. And because I spoke from the heart, she broke down right then and there. And then, when she finally gathered her composure, she opened up some of the books that she was quite aware of for years, and showed me various ways of protecting myself, and certain things to wear according to my ethnic background and whatnot. And then later on, she tried to get me involved in her circle. And I remember she had me stay outside for about an hour. Like I went off and went to a cafe when she had some people over from another city, and were doing some sort of a ritual.
+The big problem was is that I had a hard time trying to figure out what on earth happened until I decided just to lay quiet and act as if I wasn't in the room. And sure enough, in the morning, they had slept in the same bed in my roommate's bedroom, and I could hear this conversation whispering, trying to suppress it, and then laughing,
+
+[02:27:36] Art Bell:  
+Mm.
+
+[02:27:37] Caller 14:  
+Cackling, actually.
+
+[02:27:38] Art Bell:  
+Cackling. Mm.
+
+[02:27:38] Caller 14:  
+And then my roommate saying, "I can't believe you did that! I can't believe you did it!"
+
+[02:27:42] Evelyn Paglini:  
+Right.
+
+[02:27:43] Caller 14:  
+And then sure enough, after that progressed, you know, for 30 minutes or whatever, they came out later thinking I was gone, and they talked about the whole situation. And I thought, wow, do I ever need a tape recorder? No one's going to believe this, and they're going to deny it. Wow. He said exactly verbatim what went on, and my roommate kept saying she couldn't believe it, you know, that she did that, and I kept bad vibing the woman to go. I couldn't believe it, and I acted as if I wasn't there, and sure enough, I came out finally when she had gone, talked to my roommate about the situation, and I said, I can't believe this has happened to me. I don't quite understand, but understand, but now that I've heard what's gone on, there's no denying. And I said I would never do anything like this to you or cause any harm to you. I can't believe you've done this to me, or allowed this to happen. And because I spoke from the heart, she broke down right then and there. And then, when she finally gathered her composure, she opened up some of the books that she was quite aware of for years, and showed me various ways of protecting myself, and certain things to wear according to my ethnic background and whatnot. And then later on, she tried to get me involved in her circle. And I remember she had me stay outside for about an hour. Like I went off and went to a cafe when she had some people over from another city, and were doing some sort of a ritual.
 
 [02:29:06] Art Bell:  
 Can you hold on, sir? Sir, sir, sir. Hello. Wait. Stop. Wait. Pause. We're at a break point. Can you hold on?

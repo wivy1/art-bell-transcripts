@@ -3272,7 +3272,7 @@ Now,
 I just
 
 [02:39:13] Art Bell:  
-I am not prepared to go air with it because it would be irresponsible.
+I am not prepared to go to air with it because it would be irresponsible.
 
 [02:39:17] Caller 16:  
 Yeah.
@@ -3749,7 +3749,13 @@ Mhm. It's really sad because I just heard that tape for the first time, and he s
 He was
 
 [02:53:45] Caller 21:  
-Spiritual person, a very kind person.
+Spiritual person,
+
+[02:53:46] Art Bell:  
+He was.
+
+[02:53:47] Caller 21:  
+A very kind person.
 
 [02:53:48] Art Bell:  
 He was.

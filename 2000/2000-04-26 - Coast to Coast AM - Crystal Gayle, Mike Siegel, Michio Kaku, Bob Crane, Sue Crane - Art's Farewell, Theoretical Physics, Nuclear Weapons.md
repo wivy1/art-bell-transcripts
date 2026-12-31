@@ -397,7 +397,13 @@ Right, atoms.
 Right, atoms, and so forth and so on. But you're telling me that the dark matter comprises 90% of all that is, leaving only 10% for the stars and the planets and all of that?
 
 [00:51:21] Michio Kaku:  
-That's right. There is a halo, a gigantic halo that surrounds the Milky Way galaxy, and in fact, all the galaxies that we've measured so far, they all have this gigantic invisible halo that is perhaps 10 times the mass of the galaxy itself. So your chemistry teacher was wrong. The universe is not mainly made out of atoms. Only 10% of the universe that we see is apparently made out of atoms, and what's causing the excitement is that perhaps dark matter will give us a clue to these other universes. These other universes may affect our universe through dark matter. Dark matter may be the attraction that we feel from the presence of other universes out there.
+That's right. There is a halo, a gigantic halo that surrounds the Milky Way galaxy, and in fact, all the galaxies that we've measured so far, they all have this gigantic invisible halo that is perhaps 10 times the mass of the galaxy itself. So your chemistry teacher was wrong. The universe is not mainly made out of atoms. Only 10% of the universe that we see is apparently made out of atoms.
+
+[00:51:48] Art Bell:  
+Wow.
+
+[00:51:48] Michio Kaku:  
+And what's causing the excitement is that perhaps dark matter will give us a clue to these other universes. These other universes may affect our universe through dark matter. Dark matter may be the attraction that we feel from the presence of other universes out there.
 
 [00:52:04] Art Bell:  
 How do we actually prove dark matter is real?
@@ -1277,7 +1283,7 @@ That's right. That's why email was created that way, so that it's broken up and 
 That was the original thinking, Doctor. That was the original thinking.
 
 [02:08:47] Michio Kaku:  
-That was the original thinking, right? That when remember the internet was originally a Pentagon secret plan that we Pentagon mathematicians created. I've been on the internet for I don't know 15 years or so, and it was basically so that scientists could talk to other scientists to rebuild America after World War II.
+That's right. That was the original thinking, right? That when- Remember, the internet was originally a Pentagon secret plan that we physicists and mathematicians created. I've been on the internet for I don't know 15 years or so, and it was basically so that scientists could talk to other scientists to rebuild America after World War III.
 
 [02:09:05] Art Bell:  
 Wow.

@@ -2201,9 +2201,9 @@ All right.
 What had happened was we had been called to do a live investigation with the local Fox affiliate here in Utah, and we had been called to an old military fort called Fort Douglas. And this is kind of interesting because it's a little child's voice, and the lights had just been turned on, but you hear the little child say, "It's dark in here," and this was recorded by GIS member Barry.
 
 [02:10:21] Art Bell:  
-I think I remember this. Here we go. Oh God. That's right. Of all the ones that I've heard, this is the one that I don't like the most. There's no question about it. This is a child's voice, and it's clearly saying, "It's dark in here." Listen. Ah yeah, yeah, yeah. All right, you two, let's go to the phones, and I want the audience to be able to ask some questions of you. All right?
+I think I remember this. Here we go. Oh God. That's right. Of all the ones that I've heard, this is the one that I don't like the most. There's no question about it. This is a child's voice, and it's clearly saying, "It's dark in here." Listen. Ay yi yi. All right, you two, let's go to the phones, and I want the audience to be able to ask some questions of you. All right?
 
-[02:10:56] Brendan Cook:  
+[02:10:56] Barbara McBeath:  
 Okay.
 
 [02:10:56] Art Bell:  

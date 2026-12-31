@@ -389,7 +389,13 @@ Art, do you read it?
 Did I read it? Do you mean yeah? I think I did read some of it actually.
 
 [00:36:42] Caller 7 (Professor):  
-You know, you can pick up any section of this book right now, and find that it parallels many things going on today. It's absolutely amazing. I love the guy.
+You know, you can pick up any section of this book right now, and find that it parallels many things going on today. It's absolutely amazing.
+
+[00:36:50] Art Bell:  
+Mm-hmm.
+
+[00:36:50] Caller 7 (Professor):  
+I love the guy. He's one of my best-
 
 [00:36:51] Art Bell:  
 Well, Stan Deyo is amazing.

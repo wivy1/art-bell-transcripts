@@ -2299,19 +2299,28 @@ RCA going to release one of their Essential series on your sides from back then.
 All right. Last question first.
 
 [01:46:30] Willie Nelson:  
-There is an album called Yesterday's Wine that came out on RCA several years ago. It's just been released on Justice Records, and you know that was good news to me because I didn't think that album really had a good shot back in those years. It was the content was a little bit early, I think, and Justice Records liked it enough to get it and put it out again. So
+There is an album called Yesterday's Wine that came out on RCA several years ago. It's just been released on Justice Records, and you know that was good news to me because I didn't think that album really had a good shot back in those years. It was the content was a little bit early, I think, and Justice Records liked it enough to get it and put it out again. So-
+
+[01:46:55] Caller 22:  
+Is ahead of your time.
 
 [01:46:56] Art Bell:  
-Is ahead of your time. All right. What about this fairness and music licensing? I don't know what that is. Do you, Willie?
+All right. What about this fairness and music licensing? I don't know what that is. Do you, Willie?
 
 [01:47:02] Willie Nelson:  
 Well, I wrote this letter to some folks trying to get that keep that from being as I understand it. What it is? It's law is passed, and there's a lot of songs that I think that would be restricted. You know what I'm talking about?
 
 [01:47:23] Art Bell:  
-No,
+No.
 
 [01:47:24] Willie Nelson:  
-No. Is this the law you're talking about?
+Is this the law-
+
+[01:47:24] Art Bell:  
+No.
+
+[01:47:24] Willie Nelson:  
+Is this the law you're talking about?
 
 [01:47:26] Art Bell:  
 It is, I guess. I mean, what does the law or the proposed law say, or what effect would it have, Willie?

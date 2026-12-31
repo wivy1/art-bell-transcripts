@@ -1414,13 +1414,13 @@ Well, I'm going to say that this is not the area of physics I could claim to be 
 Right.
 
 [01:42:27] Charles Ostman:  
-Doesn't mean there aren't others out there, and in fact, right here at UC Berkeley, every year a bunch of physicists get together. They're the kind of folks that probably would answer this question, and they say, "Well, have we resolved special relativity yet? No, we're getting closer though. We're throwing a dimension at it, so right now they're up to twenty-three or twenty-four spatial dimensions and some number of temporal ones. I don't
+Doesn't mean there aren't others out there, and in fact, right here at UC Berkeley, every year a bunch of physicists get together. They're the kind of folks that probably would answer this question, and they say, "Well, have we resolved special relativity yet? No, we're getting closer though. Well, let's throw another dimension at it." So right now they're up to twenty-three or twenty-four spatial dimensions and some number of temporal ones. I don't-
 
 [01:42:44] Art Bell:  
-Really
+Okay.
 
 [01:42:45] Charles Ostman:  
-Keep track of the percentage, but that's the kind of problem you would solve that way.
+Really keep track of this kind of stuff, but that's the kind of problem you would solve that way.
 
 [01:42:47] Art Bell:  
 Anyway, I feel I owed you that question.
@@ -2110,10 +2110,10 @@ So then it depends on who arrives.
 Yeah, yeah, in a sense it does. And at the same time, it depends on what we can learn within a very short amount of time versus the learning tools that are being allowed to be fed into the public world now. I mean, the school I'm teaching at SF State, they've got this wonderful media lab there, and the guy who runs it is a very nice fellow by the name of Terry Tommy, by the way, technology director there. He and I have a very similar focus on how he wants to use these conveyance tools, you know, 3D interactive environments and verbal and all these wonderful kind of content-based ways of delivering experiential content as a knowledge conveyance process that couldn't be had in real life. You know, he heard me talking. He said, "Wow, you know, like this is me." We just had this sort of instantaneous recognition that this was the value. If enough folks like that are in positions of academic interest, let's say, and they can open the door to enough people that are the movers and shakers that are going to sort of construct the fabric of the virtual terraform, yeah, there is a potential where the benign aspects of this really can be brought to play. I would at least like to be one of the participants on that benign side of the fence. But from the hard, hard, cold reality, as you put it, statistically, are we, you know, above the 50% mark? No, probably not.
 
 [02:13:32] Art Bell:  
-Probably not. But we
+Probably not. Uh-
 
 [02:13:33] Charles Ostman:  
-Still deserve the chance to try.
+But we still deserve the chance to try.
 
 [02:13:35] Art Bell:  
 All right. First-time caller line, you're on the air with Charles Ostman. Hi.
@@ -3271,13 +3271,13 @@ Well, this is what I was talking about in hour number three about the concept of
 Well, in a lot of technical fields, Charles, that has already occurred.
 
 [03:13:24] Charles Ostman:  
-That it has already
+That it has already occurred. That's correct.
 
 [03:13:24] Art Bell:  
-Occurred. There are people who repair things not by understanding how they actually function, but by just pulling out modules and putting in the new module,
+There are people who repair things not by understanding how they actually function, but by just pulling out modules and putting in the new module.
 
 [03:13:32] Charles Ostman:  
-And that's kind of a real minimal way of looking. But you're right; that is that is kind of the first one of that kind.
+Yes. And that's kind of a real minimal way of looking. But you're right; that is that is kind of the first one of that kind.
 
 [03:13:36] Art Bell:  
 Yeah, first-time caller line. You're on the air with Charles Ostman. Hi. Hello. Hello,
@@ -3319,10 +3319,10 @@ I have a question to pose to you. It sounds a couple times you've made a sort of
 No, not so much. The way I heard it, not for taking a stand, but by talking about it.
 
 [03:14:46] Charles Ostman:  
-Exactly. Thank you. That that's
+Exactly. Thank you. That's precisely-
 
-[03:14:47] Art Bell:  
-Precisely. Okay, so then, so then, no, you haven't taken a stand then.
+[03:14:47] Caller 27 (Jamie):  
+Okay, so then, so then, no, he hasn't taken a stand then.
 
 [03:14:50] Charles Ostman:  
 Well, I do have certain what I would call ethical or moral criteria that I think should be rules that everyone would want to abide by. But to the extent that a lot of folks, I mean, for instance, a lot of the folks that I work with or you know run into at various symposiums, like don't know that I write for magazines like Mondo and so forth. And if they did, they'd be horrified. So I really have to kind of play this rather careful, yeah, delicate game where I don't want to lie to anybody. I never want to misrepresent anything, but I might be careful about how I reveal what I'm doing, just because it's the only way I can get access to the world that they are embedded in.

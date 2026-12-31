@@ -707,7 +707,25 @@ Yeah, but I wondered, and I wasn't there, and I trust the remote viewing. So, bu
 Okay.
 
 [01:07:36] Edward A. Dames:  
-And what we were interested in within the first 20 minutes of work is that there was nothing in the air associated with these glowing lights. There was no structure whatsoever around them, and so there went the delta wing aircraft and the extraterrestrial aircraft. Now we did not rule out the idea that it could have been extraterrestrial in nature, for instance, sure, a rip in space time and something shining through or whatever, sure, skies and lumin, or something associated with the military at a distance. So we had to actually go to the origin, and that's quite easy for us to do in our work to look at the source and or the origin of those particular glowing spheres, and that's when we landed, so to speak, on this fixed structure with these five lasers projecting out over the city from the south to the north.
+And what we were interested in within the first 20 minutes of work is that there was nothing in the air associated with these glowing lights. There was no structure whatsoever around them, and so there went the delta wing aircraft and the extraterrestrial aircraft. Now we did not rule out the idea that it could have been extraterrestrial in nature.
+
+[01:08:01] Art Bell:  
+Sure.
+
+[01:08:01] Edward A. Dames:  
+For instance,
+
+[01:08:01] Art Bell:  
+Sure.
+
+[01:08:02] Edward A. Dames:  
+A rip in space time and something shining through or whatever.
+
+[01:08:05] Art Bell:  
+Sure.
+
+[01:08:06] Edward A. Dames:  
+Sky's the limit, or something associated with the military at a distance. So we had to actually go to the origin, and that's quite easy for us to do in our work to look at the source and or the origin of those particular glowing spheres, and that's when we landed, so to speak, on this fixed structure with these five lasers projecting out over the city from the south to the north.
 
 [01:08:30] Art Bell:  
 And this was done as a. Were you able to determine precise motivation as a prank, as a?

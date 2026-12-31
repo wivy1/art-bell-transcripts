@@ -968,7 +968,7 @@ In other words, the lower the number, the more likely.
 Exactly. That's what I had. That's what I assumed over the time that I was receiving these. Another heading would be residual pain levels, which was very, very difficult for me to stomach. And these were actually usually in the mid, like in the forties, thirties, and fifties, somewhere around there. Nerve response. I would receive that. I really didn't exactly know what that meant, but that was my translation of it. And also body normalization factor. And I really didn't exactly know what that meant either, but that was my translation.
 
 [01:05:59] Art Bell:  
-Normalization factor.
+Body normalization factor. Huh.
 
 [01:06:04] Dan Sherman:  
 So anyway, these communications were really, really disturbing for me. You know, I'm a human and I have emotions, I have feelings, and I sense that this was completely wrong, just downright wrong.
@@ -1085,7 +1085,7 @@ Well, he said you're not going to get out at your regular enlistment or your reg
 Which were what?
 
 [01:12:42] Dan Sherman:  
-Well, and again, that's issue that I can't really get into, but it's a way that the military has to get people out. And I went by, I went through it, or I went, I did it through my unclassified chain of command and my classified chain of command. I know that they tried to intercede and stop it, but they couldn't because of the nature of my discharge, why I was getting out. So it was very interesting. It was very tense moments, a very tense couple months where I was back and forth as to whether I was getting out, and it was just like a point of no return.
+Well, and again, that's a legal issue that I can't really get into, but it's a way that the military has to get people out. And I went by, I went through it, or I went, I did it through my unclassified chain of command and my classified chain of command. I know that they tried to intercede and stop it, but they couldn't because of the nature of my discharge, why I was getting out. So it was very interesting. It was very tense moments, a very tense couple months where I was back and forth as to whether I was getting out, and it was just like a point of no return.
 
 [01:13:30] Art Bell:  
 And you can't tell us the nature of your discharge?
@@ -1370,7 +1370,7 @@ Mm
 Ah, so was that true with respect to these messages about abduction?
 
 [01:32:36] Dan Sherman:  
-Yeah, I would receive the preamble, which would include my number and the zip code, so to speak, and then I would, in the abduction scenarios, I would receive times, and I really didn't know what they correlated to the times and dates actually. Also, I would receive longitude, which a couple times I did look up, actually about three times I did look up to see where they were, and then of course I'd get these different categories, you know, potentiality for recall, and all those, and I would receive a number that would precede that number, and not actually precede, but go after that number, or actually after the category, and it would be anywhere between 1 and 100, and that was it. I didn't know what type of, you know, I didn't know if these subjects were being preselected for whatever, you know, I had no idea that that was all hidden or not told to me.
+Yeah, I would receive the preamble, which would include my number and the zip code, so to speak, and then I would, in the abduction scenarios, I would receive times, and I really didn't know what they correlated to the times and dates actually. Also, I would receive a latitude and longitude, which a couple times I did look up, actually about three times I did look up to see where they were, and then of course I'd get these different categories, you know, potentiality for recall, and all those, and I would receive a number that would precede that number, and not actually precede, but go after that number, or actually after the category, and it would be anywhere between 1 and 100, and that was it. I didn't know what type of, you know, I didn't know if these subjects were being preselected for whatever, you know, I had no idea that that was all hidden or not told to me.
 
 [01:33:50] Art Bell:  
 Okay, so in a lot of ways, Dan, in this project, you were actually kind of a low-level operative. In other words, you had an ability through a genetic change that had been accomplished during your mother's abduction, and you happened to be in the military. So they tapped you on the shoulder, but you really weren't in on the full picture of things.
@@ -1466,7 +1466,16 @@ I believe. But over time, you're right. I did think about all that stuff, and bu
 Oh.
 
 [01:37:07] Dan Sherman:  
-So I firmly believe that it was probably because of their manipulation and their doctoring, so to speak, or whatever, that I actually was carried to term. So maybe I could attribute my life to them. I don't know. You know, that's something that is you can't prove, obviously, and you can't you don't know for sure. But you know, the doctors said that I was basically a miracle baby. There was just no way she was going to carry anything to term. Interesting, caller. And indeed, she did have several miscarriages.
+So I firmly believe that it was probably because of their manipulation and their doctoring, so to speak, or whatever, that I actually was carried to term. So maybe I could attribute my life to them. I don't know. You know, that's something that is you can't prove, obviously, and you can't you don't know for sure. But you know, the doctors said that I was basically a miracle baby. There was just no way she was going to carry anything to term.
+
+[01:37:32] Art Bell:  
+Interesting. Caller? Anything else?
+
+[01:37:34] Dan Sherman:  
+And indeed, she did have several miscarriages.
+
+[01:37:36] Art Bell:  
+All right.
 
 [01:37:36] Caller 4 (Scott):  
 Yeah, actually, I just have one more question here. Now, you say that the government contact with aliens using alien technology to control people to be able to contact throughout the world isn't classified, but there's certain other aspects of your story that are classified. No, it seemed like it'd be a lot less of a revelation than that our government is working directly with aliens.
@@ -2696,7 +2705,19 @@ And they said he said yes. They have two different sexes, and then somehow we go
 Sure.
 
 [02:58:54] Dan Sherman:  
-But I did ask him, and then I guess the question, my thought evolved into their lifespan when they died, and I think that's when I discovered it. But again, when I say I got the impression, it's because the intuitive communication is not a you know. It's not word after word after word. Right. It's not linear. It's a very non-linear communication.
+But I did ask him, and then I guess the question, my thought evolved into their lifespan when they died, and I think that's when I discovered it. But again, when I say I got the impression, it's because the intuitive communication is not a, you know -
+
+[02:59:16] Art Bell:  
+A direct question and answer -
+
+[02:59:17] Dan Sherman:  
+Yeah, it's not word after word after word.
+
+[02:59:19] Art Bell:  
+Right.
+
+[02:59:19] Dan Sherman:  
+And it's not linear. It's a very non-linear communication.
 
 [02:59:24] Art Bell:  
 All right, makes sense to me. East of the Rockies, you're on the air with Dan Sherman. Hello.

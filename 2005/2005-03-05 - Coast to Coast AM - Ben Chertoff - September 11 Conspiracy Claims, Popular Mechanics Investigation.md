@@ -264,10 +264,16 @@ So this is the plane that flew into the South Tower. There's plenty of cameras t
 Is that the one you've got in the magazine here?
 
 [01:00:13] Ben Chertoff:  
-Yeah, that's at the opening spread. There's a
+Yeah, that's at the opening-
+
+[01:00:14] Art Bell:  
+Opening.
+
+[01:00:14] Ben Chertoff:  
+Spread. There's a-
 
 [01:00:15] Art Bell:  
-All right.
+All right. All right.
 
 [01:00:16] Ben Chertoff:  
 That black and white photo, which I believe he didn't even know that the second plane was there. He had he was running down the street and had taken the camera and shot it over his head, and then that was a photo that came from it. So we took the original film and the still footage from the original CNN feeds, and we sent them to as many imaging experts as we could, and we found Ronald Greeley, who is at the he's at a space photography laboratory at Arizona State University, and he his area of expertise is taking images from NASA probes and from NASA satellites and identifying on planets from this video footage and from these images based on the light formations and the shadows what is actually on the surface.
@@ -1032,7 +1038,13 @@ That's right. You're absolutely right. It doesn't. But you do acknowledge, unlik
 I don't know.
 
 [02:06:50] Art Bell:  
-Oh, you don't know. Well, then, what about the pieces of the plane, the burning bodies, the whole thing? The eyewitnesses. What about all that?
+Oh, you don't know. Well, then, what about the pieces of the plane, the burning bodies, the whole thing?
+
+[02:06:56] Caller 3 (Mark):  
+I-
+
+[02:06:56] Art Bell:  
+The eyewitnesses. What about all that?
 
 [02:06:58] Caller 3 (Mark):  
 To be honest, I mean, you look at the record of this government. I don't think we can believe anything.

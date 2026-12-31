@@ -281,7 +281,13 @@ We certainly have.
 All right. Well, look. 100 years, 500 years, 1,000 years into the future, 10,000 years, the ethics and morals, as we think of them today, which are undergoing constant change. I mean, look at the last decade. May be very different. Is that also reasonable to conclude?
 
 [00:36:48] Brian Shock:  
-It's a possibility. On the other hand, I tend to think that unless we have something very similar, at least recognizable to the sort of ethics we have these days, probably we won't be reviving cryonics patients. I mean, a society that doesn't value human life and doesn't value individuals to some degree isn't going to bother with us. We'll you know frozen people will just be meat to them, and they probably wouldn't even bother to maintain them. So I can't make a prediction about the future, but I can say that if cryonics patients are revived, chances are it will be in a future with some sort of recognizable ethics.
+It's a possibility. On the other hand, I tend to think that unless we have something very similar, at least recognizable to the sort of ethics we have these days, probably we won't be reviving cryonics patients. I mean, a society that doesn't value human life and doesn't value individuals to some degree-
+
+[00:37:10] Art Bell:  
+Mm-hmm.
+
+[00:37:10] Brian Shock:  
+Isn't going to bother with us. We'll you know frozen people will just be meat to them, and they probably wouldn't even bother to maintain them. So I can't make a prediction about the future, but I can say that if cryonics patients are revived, chances are it will be in a future with some sort of recognizable ethics.
 
 [00:37:27] Art Bell:  
 Mm-hmm. Certainly, though, if you look at the last few decades, our ethics have changed greatly. I mean, in many areas of social behavior and function, our ethics really and our morality has shifted. There's no question about it. Maybe it cyclically sort of shifts back and forth and always maintains a rough center. I have no way of knowing about that sort of thing. Now,

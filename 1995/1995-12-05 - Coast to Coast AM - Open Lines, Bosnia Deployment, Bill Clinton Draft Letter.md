@@ -1657,7 +1657,7 @@ I really wouldn't be surprised if, like, because all the parties involved, someb
 Well, there's going to be trouble.
 
 [01:47:51] Caller 23:  
-Yeah, there's definitely going to be trouble. Wars are in anything but trouble.
+Yeah, there's definitely going to be trouble. Wars aren't anything but trouble.
 
 [01:47:57] Art Bell:  
 Yeah. Yeah, and this war isn't over. I mean, it's like because they initial and we bombed them to initial in Dayton, and then we're going to continue that threat to get them to sign in Paris. We think it's over, but I don't think they think it's over, and that they're the ones that count.

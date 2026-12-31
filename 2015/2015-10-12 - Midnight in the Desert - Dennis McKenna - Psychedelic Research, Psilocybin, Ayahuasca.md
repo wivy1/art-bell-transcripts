@@ -1283,13 +1283,19 @@ Okay, glad to have you. What's up?
 Big-time fan. I have a question for Dennis. I've been experimenting with a number of these substances that you've been speaking about tonight for a little over 15 years, specifically around live music experiences. I'm wondering what kind of insight you could, if you talk to people, what experience you have as to what is going on on some of these stages. Because I've seen the machines, I've seen all kinds of madness. I'm the student of it, and I'm just wondering what your insight is about that scene. Thank you.
 
 [01:53:47] Dennis McKenna:  
-So he's talking about the live music stages and that sort of thing. I mean, there is a, you know, there are, you know, I'm surprised to see this because I didn't really know it, but apparently there is a whole genre of music that is related to DMT, and there is a subculture around this. To be honest, I'm not that involved in this. I mean, I'm kind of outside that, too old, you know. But it is active, and actually, I'd like to plug somebody else's book here, which is just about to come out.
+So he's talking about the live music stages and that sort of thing. I mean, there is a, you know, there are, you know, I'm surprised to see this because I didn't really know it, but apparently there is a whole genre of music that is related to DMT, and there is a subculture around this. To be honest, I'm not that involved in this. I mean, I'm kind of outside that, too old, you know. But it is active, and actually, I'd like to plug somebody else's book here, which is-
+
+[01:54:29] Art Bell:  
+Sure.
+
+[01:54:30] Dennis McKenna:  
+Just about to come out.
 
 [01:54:31] Art Bell:  
 How unusual!
 
 [01:54:32] Dennis McKenna:  
-By a gentleman named Graham St. John, it's called Mystery School in Hyperspace: A Cultural History of DMT. And I read it. I he asked me to write the foreword for it, and I did. And it's a very interesting book. I suggest he get it. It talks about all of these that the kind of movements in art and music and the way that DMT has really influenced our culture. You know, and there's more than you might think. I mean, that's what surprised me. It actually has been around since the '50s, and in the culture, in some ways, and it's having an effect. And now, of course, its effect is accelerating because people are more aware of it. Then there's a lot of interest in it. So it's a great book. Mystery School in Hyperspace. I think it's just about to come out, if not already out.
+It's by a gentleman named Graham St. John, and it's called Mystery School in Hyperspace: A Cultural History of DMT. And I read it. I he asked me to write the foreword for it, and I did. And it's a very interesting book. I suggest he get it. It talks about all of these that the kind of movements in art and music and the way that DMT has really influenced our culture. You know, and there's more than you might think. I mean, that's what surprised me. It actually has been around since the '50s, and in the culture, in some ways, and it's having an effect. And now, of course, its effect is accelerating because people are more aware of it. Then there's a lot of interest in it. So it's a great book. Mystery School in Hyperspace. I think it's just about to come out, if not already out.
 
 [01:55:28] Art Bell:  
 All right. Well, consider it plugged. Yeah. Hi there. You're on the air with Dennis.

@@ -417,10 +417,10 @@ Isn't that the truth?
 Yes. So we may have exactly the kind of leadership that we deserve.
 
 [00:46:08] Caller 6:  
-He's reflecting our state of being, our state of conscience.
+He's reflecting our state of being, our state of consciousness.
 
-[00:46:12] Art Bell:  
-I think so.
+[00:46:11] Art Bell:  
+Yeah, I think so.
 
 [00:46:12] Caller 6:  
 I agree with you. Real quickly, the militia arrests. I mean, if these guys are criminals, then they deserve behind bars. But I think it's just a state of moral outrage of the United States now, such as seeing 92 people at Waco killed the way they were, and Ruby Ridge. I mean, people are just simply outraged, and there was no criminal charges filed. Nobody, nobody was convicted of anything. It remains unpunished, and it's is just it sticks in the craw of people, and they can't get over it. Am I justifying what they're thinking about doing? Not at all, or not at all. The last thing we need is bullets flying in the street. But my goodness, when is someone in the helm going to take responsibility for travesties like that?
@@ -1297,7 +1297,7 @@ So it's like you see, it's like you see the body of the chupacabra in the pictur
 Well, the only best way I can describe it is, but it's a good size of an iguana with little bat wings on it.
 
 [01:25:36] Art Bell:  
-Bat an iguana with well, that sounds like a chuba. All right.
+Bat- an iguana with- well, that sounds like a chupa. All right.
 
 [01:25:40] Caller 18 (Dan):  
 Since I know you've been always talking about the chupacabra anyway.
@@ -3271,10 +3271,10 @@ Yeah.
 I really have a hard time understanding how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
 
 [02:43:19] Art Bell:  
-Maybe that
+Maybe.
 
 [02:43:20] Caller 51:  
-That they have to pick on a little thing. I'm sorry, but if you're gonna do that, you might as well outlaw BMS writing.
+That they have to pick on a little thing. I'm sorry, but if you're gonna do that, you might as well outlaw BMX riding.
 
 [02:43:26] Art Bell:  
 No, I agree with you, sir. Thank you very much for the call. I mean, I picture people hiding behind dipsy dumpsters. You probably see big bush with smoke slowly rising out of it. It's going to be rough in Mesa. Rough, I'm telling you.

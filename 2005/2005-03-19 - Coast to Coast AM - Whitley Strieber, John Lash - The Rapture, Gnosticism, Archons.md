@@ -113,7 +113,25 @@ It sure is.
 If it happened, the chances of these extremists, who would then be the most organized force in the country, taking the country over, are high.
 
 [00:13:52] Art Bell:  
-God, what a thought! I mean, what a thought! Extreme extremism at any extreme, for lack of a better word, scares me. And of course, that's what's going on with those who wish us dead. Right now, we're not converted, therefore we should die. Should we become that extremist in our views, then there surely would be a world war, wouldn't there?
+God, what a thought!
+
+[00:13:53] Whitley Strieber:  
+Yep.
+
+[00:13:53] Art Bell:  
+I mean, what a thought!
+
+[00:13:54] Whitley Strieber:  
+What a thought!
+
+[00:13:55] Art Bell:  
+Extreme- extremism at any extreme, for lack of a better word, scares me. And of course, that's what's going on with those who wish us dead right now. We're not converted,
+
+[00:14:08] Whitley Strieber:  
+That's right.
+
+[00:14:08] Art Bell:  
+Therefore we should die. Should we become that extremist in our views, then there surely would be a world war, wouldn't there?
 
 [00:14:17] Whitley Strieber:  
 Well, you know, Europe is not with us on this. The whole Christian, the whole extreme fundamentalist Christian thing. There are pockets of those people, people with these extraordinary beliefs in Europe and somewhat more in the UK. The reason, though, is that they've been there and done that. Europe suffered from 700 years of religious tyranny. The Templars came to this country. Columbus came to this country. Verrazzano came to this country. Ultimately, the founding fathers came to this country. The Pilgrims came to this country, all to escape from religious tyranny of various kinds.

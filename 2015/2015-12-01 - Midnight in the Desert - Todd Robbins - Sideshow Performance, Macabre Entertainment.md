@@ -1613,10 +1613,19 @@ Again, I was being taught by a guy who showed me. He broke a light bulb. He took
 Why not begin with a little night light? You know,
 
 [01:59:48] Todd Robbins:  
-Yeah, he takes like Christmas tree lights. You know, they're like little, you know, appetizers. Oh man, it was that. It was that, and then a little bit more, a little bit more, a little bit more, a little bit more, until I was up to doing what I'm doing now,
+Yeah, he takes like Christmas tree lights. You know, they're like little, you know, appetizers. Oh man, it was that. It was that, and then a little bit more, a little bit more, a little bit more, a little bit more, until I was up to doing what I'm doing now.
 
-[02:00:01] Caller 6 (Nisa):  
-An appetizer. I'm still cringing, but thank you for the experience. Thanks, Art.
+[02:00:02] Art Bell:  
+An appetizer.
+
+[02:00:03] Caller 6 (Nisa):  
+Oh, okay. I'm still cringing, but
+
+[02:00:06] Art Bell:  
+I know, I know.
+
+[02:00:07] Caller 6 (Nisa):  
+You know, thank you for the experience. Thanks, Art.
 
 [02:00:10] Art Bell:  
 Yeah, you're very welcome.
@@ -1989,10 +1998,10 @@ Yeah, yeah. But the good thing about it is, if as an animal is getting older, yo
 And emulate it,
 
 [02:17:52] Todd Robbins:  
-And emulate it. Yeah,
+And emulate it. Yeah, yeah.
 
 [02:17:54] Art Bell:  
-Yeah. Interesting. So, where are you going to be? You said you're going to be in Las Vegas when?
+Interesting. So, where are you going to be? You said you're going to be in Las Vegas when?
 
 [02:18:02] Todd Robbins:  
 Well, it hasn't been set up. It'll probably be sometime, probably sometime in the summer, early fall. We'll be opening, and it's again the show is called Play Dead, and it's a lot of fun. If people go to my Facebook entertainer page, so Todd Robbins page, there I always post stuff, or my website, which is `toddrobbins.com`, or follow me on Twitter, which is @ToddRobbins. They can find out more information about what I'm doing and where I'm doing it.

@@ -47,10 +47,10 @@ Yeah,
 I wouldn't ask.
 
 [00:23:10] Caller 1:  
-Okay, sir. I didn't mean to approach him. No, that's fine.
+Okay, sir. I didn't mean to broach a sensitive nerve.
 
-[00:23:14] Art Bell:  
-I'm telling. I'm warning you. Be careful what you ask.
+[00:23:13] Art Bell:  
+No, that's fine. I'm telling- I'm warning you. Be careful what you ask.
 
 [00:23:17] Caller 1:  
 I'm telling you, these guys are really tightening it down. It's incredible. That article on the Indians, by the way, I hope you can scan it and get it on your website. But I don't know if that's going to happen.
@@ -125,10 +125,16 @@ Right. I kind of found it hard to believe some of the things he was saying. I sa
 Yes,
 
 [00:25:15] Caller 2:  
-And he the show on that had the phone booth on showed an older man that was out there that did that. No, like an elderly man who who.
+And he the show on that had the phone booth on showed an older man that was out there that did that. You know, like an elderly man who-
 
 [00:25:27] Art Bell:  
-No, this is absolutely going to be the right thing. His website's right on the money. It shows everything. It's all there. You can check his website out. He's real McCoy.
+No, this has got-
+
+[00:25:27] Caller 2:  
+Gray hair and everything.
+
+[00:25:28] Art Bell:  
+This has absolutely got to be the right thing. His website's right on the money. It shows everything. It's all there. You can check his website out. He's real McCoy.
 
 [00:25:38] Caller 2:  
 Okay, what was his website again? Because I'd like to.
@@ -425,7 +431,13 @@ Endlessly. Just a big tape loop.
 That's.
 
 [00:34:18] Art Bell:  
-It's a reality. It's all right. It's amazing that you, as a caller, one of the few callers in all these years, have gotten that.
+It's a reality.
+
+[00:34:19] Caller 6 (Bill):  
+It's not right, though.
+
+[00:34:20] Art Bell:  
+It's amazing that you, as a caller, one of the few callers in all these years, have gotten that.
 
 [00:34:26] Caller 6 (Bill):  
 That's not right, though.
@@ -1181,10 +1193,28 @@ That would be a reasonable conclusion,
 I would think. Yeah. Okie dokie.
 
 [01:10:00] John A. Nolan:  
-What I would suggest even further is that from time to time, when you hear an explanation for how a terrorist activity was prevented, or a a law enforcement breakthrough occurred,
+What I would suggest even further is that from time to time, when you hear an explanation for how a terrorist activity was prevented,
+
+[01:10:21] Art Bell:  
+Yeah.
+
+[01:10:21] John A. Nolan:  
+Or a law enforcement breakthrough occurred,
 
 [01:10:27] Art Bell:  
-Sure. You know, I'll give you all this that all of this is happening and that it is to our benefit as a society.
+Sure. You know, I'll give you all this that all of this is happening
+
+[01:10:30] John A. Nolan:  
+Yep.
+
+[01:10:30] Art Bell:  
+And that it is to our benefit as
+
+[01:10:33] John A. Nolan:  
+Yep. And the-
+
+[01:10:33] Art Bell:  
+A society.
 
 [01:10:34] John A. Nolan:  
 And the important part is that maybe half of the time, you're only given part of the story as to how they uncovered it.
@@ -2411,15 +2441,25 @@ Yeah,
 The retaliation was also political. In other words, he wasn't charged with any criminal thing.
 
 [01:59:41] John A. Nolan:  
-Absolutely not. Right. The retaliation was in the same arena in which it was issued. What he said was horrible.
+Absolutely not.
 
+[01:59:42] Art Bell:  
+Right. The retaliation was in the same arena in which it was issued. What he said was horrible.
+
+[01:59:49] John A. Nolan:  
 Right.
 
 [01:59:49] Art Bell:  
-And so they just came back at him in the same arena. It's not like they called the DA and said, No, no, no,
+And so they just came back at him in the same arena. It's not like they called the DA and said, this is some sort-
 
-[01:59:55] John A. Nolan:  
-Absolutely right. Absolutely right. What I'm suggesting to you, however, is that if it's going to be a thought control thing, as your caller from Texas is talking about, then we're almost partly there. If you really step back and think about it, from what is politically correct, the kinds of things that you are allowed to say publicly now.
+[01:59:54] John A. Nolan:  
+Well, no, no, no. Absolutely right.
+
+[01:59:56] Art Bell:  
+Okay.
+
+[01:59:56] John A. Nolan:  
+Absolutely right. What I'm suggesting to you, however, is that if it's going to be a thought control thing, as your caller from Texas is talking about, then we're almost partly there. If you really step back and think about it, from what is politically correct, the kinds of things that you are allowed to say publicly now.
 
 [02:00:15] Art Bell:  
 Yeah.
@@ -3008,8 +3048,8 @@ Bye.
 [02:23:11] Art Bell:  
 All right, thank you, and take care. West of the Rockies, you're on the air with John A. Nolan. Hi.
 
-[02:23:17] Caller 16:  
-Is a good subject, and it's exactly how psychology is starting to control our thoughts, is what I'm thinking.
+[02:23:14] Caller 16:  
+Hello. Say, confidentiality is a good subject, and it's exactly how psychology is starting to control our thoughts, is what I'm thinking.
 
 [02:23:24] Art Bell:  
 What confidentiality?

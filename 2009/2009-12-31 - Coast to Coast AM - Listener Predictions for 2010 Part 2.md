@@ -831,7 +831,7 @@ Mickey from Mesa, Arizona.
 You, Mickey?
 
 [00:57:52] Caller 17 (Mickey):  
-Yes. Now, my prediction. The trouble is, I have these dreams, and my problem is in really trying to analyze what they mean. So, I will tell you it. I'm out in the sunlight, and myself and neighbors are standing and watching, like spider webs falling out of the sky, landing on the ground. So it looks almost like frost. I'm going to interpret this as meaning the World Wide Web breaks down.
+Yes. Now, my prediction. The trouble is, I have these dreams, and my problem is in really trying to analyze what they mean. So, I will tell you it. I'm out in the sunlight, and myself and neighbors are standing and watching, like spider webs falling out of the sky, landing on the ground. So it looks almost like frost. I am going to interpret this as meaning the World Wide Web breaks down.
 
 [00:58:23] Art Bell:  
 Oh no!
@@ -1264,13 +1264,19 @@ Thank you. Thank you for the pioneer that you are for all of us for all these ye
 Thank you.
 
 [01:26:55] Caller 29 (Mary):  
-Okay, I did what you said. I sat down and got deep into my soul. Oh, forgive me. This is Mary from Murphy, North Carolina, listening to you on 102.3 FM out of Chattanooga, Tennessee.
+Okay, I did what you said. I sat down and got deep into my soul. Oh, forgive me. This is Mary.
+
+[01:27:00] Art Bell:  
+Mm-hmm.
+
+[01:27:01] Caller 29 (Mary):  
+From Murphy, North Carolina, listening to you on 102.3 FM out of Chattanooga, Tennessee.
 
 [01:27:07] Art Bell:  
-That is the way to do it.
+That is the way to do it. Okay.
 
 [01:27:09] Caller 29 (Mary):  
-Okay, thank you, sir. And I got a couple of visions, and you can pick whichever one you want. You're the boss of this.
+Thank you, sir. And I got a couple of visions, and you can pick whichever one you want. You're the boss of this.
 
 [01:27:15] Art Bell:  
 No, no, no, no. Wait, wait, wait, wait. I can't let you present two.
@@ -2062,7 +2068,7 @@ Hey there.
 Happy New Year, and like so many others, you changed my life. I don't know if you changed my life so much, but boy, I found a place to really go along with what I thought all along.
 
 [02:15:38] Art Bell:  
-Awesome. Better get your prediction in before the Chinese invade the Philippines.
+Well, thank you. You better get your prediction in before the Chinese invade the Philippines.
 
 [02:15:43] Caller 47:  
 That's true, and for your sake, I hope they don't. I'm going to switch gears here and go a different direction. I predict that the NFL will be exposed for the fraud it is. That basically, it's all fixed.

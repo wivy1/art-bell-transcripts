@@ -632,16 +632,22 @@ You know, and I just thought, you know, I'm very glad that Americans responded i
 And listen, that occurred to me on, I believe, the second night. I said, now isn't it amazing? Everybody always said everything would go to hell. There'd be martial law. I said, guess what? No martial law. Americans are behaving themselves. Surprise.
 
 [00:37:43] Caller 11:  
-I just want to send a message to those people that are doing that to those victims' family. You know, there's a special legend. How I hope you find it. You know, that that's not in any conceivable way something to do to someone who's already gone through so much.
+I just want to send a message to those people that are doing that to those victims' family. You know, there's a special ledge in hell. I hope you find it. You know, that that's not in any conceivable way something to do to someone who's already gone through so much.
 
 [00:37:58] Art Bell:  
-Well, that's just so far beyond the pale. It's not even believable. I'll take your word for it. But that's I just
+Well, that's just so far beyond the pale. It's not even believable. I'll take your word for it. But that's- I just-
 
 [00:38:06] Caller 11:  
-It's been running on the little tagline underneath. New York officials warn families to beware a scam.
+It's been running on the little tagline underneath.
+
+[00:38:08] Art Bell:  
+Oh, God.
+
+[00:38:08] Caller 11:  
+You know, New York officials warn families to beware a scam.
 
 [00:38:11] Art Bell:  
-That's incredible. I that's just I can't comment. Very much for the call.
+That's incredible. I that's just I can't comment. Thank you very much for the call.
 
 [00:38:16] Caller 11:  
 No problem.

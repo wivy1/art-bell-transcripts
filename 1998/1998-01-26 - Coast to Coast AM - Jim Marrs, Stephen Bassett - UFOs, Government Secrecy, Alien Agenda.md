@@ -860,9 +860,15 @@ Isn't that the truth? Thank you, Art, for injecting a little bit of rationality 
 It's the only way to get perspective. East of the Rockies, you're on the air with Jim Marrs. Good morning.
 
 [01:33:37] Caller 8:  
-Good morning. Calling from Cincinnati. I think you brought up the point that the media is the problem, and the media is really owned by big businesses, owned by those who are in those top ranks.
+Good morning. Calling from Cincinnati. I think you brought up the point that the media is the problem, and the media is really owned by big businesses, owned by
 
-[01:33:49] Jim Marrs:  
+[01:33:48] Jim Marrs:  
+Absolutely.
+
+[01:33:48] Caller 8:  
+Military-industrial complex and-
+
+[01:33:50] Jim Marrs:  
 Absolutely. You've got General Electric, and you've got Westinghouse that owns two of the major networks. You and these are the largest producers of arms in the world. Which you know we don't really like to think about this, but in this country today, 1998, in a world supposedly at general peace, we are the largest arms dealers in the world. In this country, our country. And do you think those people want to? That that do you think they're going to allow those networks to tell you that constantly?
 
 [01:34:21] Caller 8:  
@@ -1037,10 +1043,22 @@ Definitely, most definitely, I would. Sure, I would do that. That's what they're
 Well, but I tell you what, just very recently I saw some footage of those airplanes that take off every morning and evening and take those workers out there and then bring them back. And those planes are still flying, so I would take with a great grain of salt the idea that they've buried Area 51. Area 51, or that it's no longer in operation.
 
 [01:51:03] Caller 11:  
-Okay, thank you for that, Mr. Bell. Yes, you're. I can't get to you online. I'm on AOL, right at the present time. Right. How do I get to your website from AOL?
+Okay, thank you for that. Mr. Bell?
 
-[01:51:13] Art Bell:  
-I don't know. Well, you can get on the web, right?
+[01:51:05] Art Bell:  
+Yes.
+
+[01:51:06] Caller 11:  
+You're- I can't get to you online. I'm on AOL right at the present time.
+
+[01:51:11] Art Bell:  
+Right.
+
+[01:51:11] Caller 11:  
+How do I get to your website from AOL? I don't know.
+
+[01:51:14] Art Bell:  
+Well, you can get on the web, right?
 
 [01:51:16] Caller 11:  
 I'm having a hard time from AOL.
@@ -1055,13 +1073,19 @@ Right.
 All right. When you just click on that, and then you enter `www.artbell.com`.
 
 [01:51:30] Caller 11:  
-I've been doing `artbell.com`. I haven't put in.
+Oh. I've been doing `artbell.com`. I haven't put in-
 
-[01:51:32] Art Bell:  
-Yeah, the World Wide Web, www. Right. All right. Okay. Well,
+[01:51:34] Art Bell:  
+Yeah, the World Wide Web, www.
 
-[01:51:35] Caller 11:  
-I'm new at it. I'm sorry about that.
+[01:51:37] Caller 11:  
+Right.
+
+[01:51:37] Art Bell:  
+All right?
+
+[01:51:38] Caller 11:  
+Okay. Well, I'm new at it. I'm sorry about that.
 
 [01:51:39] Art Bell:  
 Well, congratulations. Good luck. Actually, if you want the whole thing, it's http colon forward slash forward slash `www.artbell.com`. That is the official way to get there.
@@ -1517,7 +1541,13 @@ Now that's the overall alien agenda. If you've been listening to the whole progr
 I do.
 
 [02:29:17] Jim Marrs:  
-Okay, so we can be hard. And obviously, the abduction experience is not a positive thing for everybody. And I think that we do have to be careful. We have to try to maintain a balance between totally ignoring the situation or totally going to the other extreme and saying, "Oh, our space brothers are here to save us." I don't think that's the case. I don't think Art thinks that's the case.
+Okay, so-
+
+[02:29:17] Caller 21 (Jen):  
+'Cause we can be hawkish.
+
+[02:29:18] Jim Marrs:  
+So, and obviously, the abduction experience is not a positive thing for everybody. And I think that we do have to be careful. We have to try to maintain a balance between totally ignoring the situation or totally going to the other extreme and saying, "Oh, our space brothers are here to save us." I don't think that's the case. I don't think Art thinks that's the case.
 
 [02:29:40] Art Bell:  
 No, I don't.
@@ -1642,20 +1672,17 @@ Ramona and I- that's two of us. East of the Rockies, you're on the air with Jim 
 [02:34:15] Caller 23:  
 Yes. Good evening, Art, Mr. Marrs. I applaud your work. What do you say we jumpstart the new paradigm and take an aggressive approach to the alien agenda and initiate a mass communication process and make a mass call? Because as I understand, the prime directive is that they will not interfere, you know, with our free will. So if we were to take a, you know, international-I don't know-work it through the internet or some sort of major PR campaign and initiate some sort of mass communication process, so that
 
-[02:34:48] Jim Marrs:  
-Dialing intergalactic nine one one.
+[02:34:47] Jim Marrs:  
+How about dialing intergalactic nine one one?
 
 [02:34:50] Caller 23:  
 Will you organize it? Let me know when it's going to happen.
 
-[02:34:53] Jim Marrs:  
-I've tried it.
-
-[02:34:54] Art Bell:  
-I've tried it.
+[02:34:53] Art Bell:  
+I've tried it. I've tried it. I've done it.
 
 [02:34:54] Caller 23:  
-I've done it. I suggest March 29th of this year. I was a little premature on my prediction before, Art, as I predicted some sightings over Phoenix. I've looked again, and I'm looking at March 29th as a very opportune moment.
+I suggest March 29th of this year. I was a little premature on my prediction before, Art, as I predicted some sightings over Phoenix. I've looked again, and I'm looking at March 29th as a very opportune moment.
 
 [02:35:09] Art Bell:  
 Dear, about two weeks before the Phoenix sightings of March 13th, we tried that-a communication. I mean, if telepathy is the manner of communication, it is. Then it's entirely reasonable that we would try a mass communication.
@@ -1727,7 +1754,13 @@ All right. So, in what way would it challenge your beliefs?
 Well, it wouldn't challenge my beliefs now. I mean, the way I look at it, if something can be shown to be true, then I just have to accept that, and you know, it's part of the way it is. You know, it's truth, right? But I think what you'll find is that when people's religious beliefs get seriously challenged, it's going to create a lot of tension because you know it comes from a strong psychological need. I mean, that's what religion serves, so you know that's like really important too. It should be understood.
 
 [02:38:21] Jim Marrs:  
-Don't when bad things happen to people, they say, "Well, it must be God's will." It can't just say it's God's will.
+Don't when bad things happen to people, they say, "Well, it must be God's will." Can't they
+
+[02:38:26] Art Bell:  
+That's right.
+
+[02:38:26] Jim Marrs:  
+Just say it's God's will?
 
 [02:38:27] Art Bell:  
 That's it. All right, Jim, we are out of time. I really want to thank you for being here again and sort of breaking us away from the mess in Washington.

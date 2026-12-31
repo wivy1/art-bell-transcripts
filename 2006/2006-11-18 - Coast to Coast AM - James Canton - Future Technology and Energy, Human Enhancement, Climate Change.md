@@ -698,7 +698,13 @@ Well, there you are. And the big question is, of course, can we fight this war o
 [01:42:30] James Canton:  
 Well, you know, I'm not as much I'm not really a fatalist about this. I'm calling in my book for folks to become more aware of this so they can organize more and have their voices heard more. And certainly, in a democracy, this is what we do best. The you know the squeaky wheel gets the oil. I think that what we need to do is one become aware of what all these threats are, and there are a number of them, and then two to decide which of those that we can deal with locally. And you can do a lot locally in terms of supporting you know first responders or simple things in terms of disaster recovery. You know, are you ready wherever you are living in your community to do that? A lot of people just don't want to get involved. They just you know they want to be thinking that all these things are going to be taken care of for them. And at the end of the day, they're not. That's number one.
 
-Number two, I think that there are inevitably. I'm forecasting that people will be trading their certain rights, such as privacy, for more security. Now, I think a certain amount of this is inevitable, and then a certain amount of this is dangerous. Where we go to change the Constitution to give government more power over individuals, we should fight back. About when we go to give corporations rights to invade our privacy and have access to our data to make decisions about us by having private health information, the way we talked about earlier, in terms of you know this fast-moving genomic onslaught of personalized information, we should push back on that. But there's a lot of things like identity theft that are kind of exploding out of control that people seem not able to make much impact on, and I fear there will be more of these kinds of threats coming. That again, you can't stick your head in the sand. You've got to become aware of.
+Number two, I think that there are inevitably. I'm forecasting that people will be trading their certain rights, such as privacy, for more security. Now,
+
+[01:43:37] Art Bell:  
+That's right.
+
+[01:43:37] James Canton:  
+I think a certain amount of this is inevitable, and then a certain amount of this is dangerous. Where we go to change the Constitution to give government more power over individuals, we should fight back. About when we go to give corporations rights to invade our privacy and have access to our data to make decisions about us by having private health information, the way we talked about earlier, in terms of you know this fast-moving genomic onslaught of personalized information, we should push back on that. But there's a lot of things like identity theft that are kind of exploding out of control that people seem not able to make much impact on, and I fear there will be more of these kinds of threats coming. That again, you can't stick your head in the sand. You've got to become aware of.
 
 [01:44:27] Art Bell:  
 Then there are pandemics. Perhaps you'd like to comment on those. We perhaps dodged a bullet with the bird flu thing last year. I don't know that we'll dodge it this year, but inevitably there's this feeling that people have, and I'm one of those people. I guess I'm a professional skeptic, but as we have more and more and more people on Earth, and nobody can deny we're getting that right now, it seems as though eventually nature, if it sees that it's not supportable, that we're not supportable at these present numbers, will figure out a way to thin us out.
@@ -767,13 +773,25 @@ That's true.
 The ability to be able to try to deal with creating prosperity is their way of kind of saying, look, if we can grow the prosperity of this economy, you know, it's growing at 12 to 14% on a GDP. You know, if they can grow that prosperity, they got a better chance at managing healthcare, which is what this is about, right? And keeping people mobile and keeping people in jobs. Their biggest concerns are actually keeping that prosperity moving, so people have jobs and have an enhanced quality.
 
 [01:54:50] Art Bell:  
-Well, I certainly agree with that, but carrying, getting, you know, it does come back to carrying capacity, and carrying capacity is related to how governments lay down the law in terms of how many children we can have, and you know, so most of the world is not going to be able to do what China has attempted to do, and they've been at least partially successful in what they've done, right?
+Well, I certainly agree with that, but carrying, getting, you know, it does come back to carrying capacity, and carrying capacity is related to how governments lay down the law in terms of how many children we can have, and you know, so most of the world is not going to be able to do what China has attempted to do, and they've been at least partially successful
 
-[01:55:20] James Canton:  
-Yeah.
+[01:55:18] James Canton:  
+Absolutely.
+
+[01:55:18] Art Bell:  
+In what they've done, right?
+
+[01:55:19] James Canton:  
+Absolutely, yeah.
 
 [01:55:20] Art Bell:  
-So what about the rest of the world? A lot of the rest of the world is Catholic, and it's just not going to happen.
+So what about the rest of the world?
+
+[01:55:22] James Canton:  
+Well-
+
+[01:55:22] Art Bell:  
+A lot of the rest of the world is Catholic, and it's just not going to happen.
 
 [01:55:25] James Canton:  
 Yeah, and I understand, and that's where governments play a role because you have in India, for instance, you have selective birth control. Okay, so you have boys better than girls, and in a lot of Asia, you have girls not being welcome. So in countries where, I mean, here's the point: you could think about carrying capacity not just as a global challenge, but a regional or national challenge. Okay, so you could have situations where you have a collision of the economics of carrying capacity collide with religion. Okay, and you have some nations that basically abandon, if you will, religion because they have to change their values because one, it's taxing out the carrying capacity, and that could happen.
@@ -1028,7 +1046,7 @@ John.
 Washington. Well, it says Don, but if it's John, so be it.
 
 [02:22:45] Caller 15 (John):  
-I put you down in the queue of quality. Thank you, sir, very much. I'm really surprised that I actually got through. I'll make it as fast as I can. I do have a couple of questions. You've heard of Eagle Rock or Crow's Nest in Washington and in California? I'm sorry,
+I put you down in the queue of quality. Thank you, sir, very much. I'm really surprised that I actually got through. I'll make it as fast as I can. I do have a couple of questions. You've heard of Eagle Rock or Crow's Nest in Washington and in California? I'm sorry. Navy-
 
 [02:23:06] Art Bell:  
 Yes, I have.

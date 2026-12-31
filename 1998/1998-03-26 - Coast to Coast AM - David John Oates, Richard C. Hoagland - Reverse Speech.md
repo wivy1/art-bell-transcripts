@@ -2218,7 +2218,13 @@ All right. Well, Richard, I think we did achieve what we were trying to achieve.
 Well, it's not proven,
 
 [01:50:23] Art Bell:  
-But I'll tell you what, Richard. You and Richard, you and I will do a separate program and we'll attack that soon. All right.
+But I'll tell you what, Richard. You and Richard, you and I will do a separate program and we'll attack that soon.
+
+[01:50:29] Richard C. Hoagland:  
+Okay.
+
+[01:50:29] Art Bell:  
+All right?
 
 [01:50:30] Richard C. Hoagland:  
 All right.

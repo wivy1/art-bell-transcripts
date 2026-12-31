@@ -530,7 +530,13 @@ No. When we have a guest who's only on for one hour, sir, which was the case wit
 All right. I'm very - I was really charged up because I really wanted to challenge Mr. Horn.
 
 [00:41:43] Art Bell:  
-Well, then in that case, you should have been pleased when I, I think, provided him with a very stiff challenge at the bottom of the first hour there.
+Well, then in that case, you should have been pleased when I, I think, provided him with a very stiff challenge at the bottom
+
+[00:41:50] Caller 11:  
+Absolutely.
+
+[00:41:51] Art Bell:  
+Of the first hour there.
 
 [00:41:53] Caller 11:  
 Yes, in yes, in reference to the underground video. Nevertheless, Mr. Bell, I appreciate your time. Thank you.

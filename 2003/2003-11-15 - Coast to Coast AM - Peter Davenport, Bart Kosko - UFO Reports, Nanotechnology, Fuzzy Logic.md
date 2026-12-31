@@ -968,16 +968,16 @@ And yet, when I read your bio, it does seem as though you've had some related ty
 I did indeed. So you asked a general question, but if you asked a real specific one, if there was some kind of ticking clock between disaster and great public necessity, sure we'd all do what we could. But in general, to, for example, go to the government and say, give me some money so I can do some research on this, or to get an increase in salary, I think that would be immoral and dangerous. No, I wouldn't do that.
 
 [01:54:37] Art Bell:  
-This is so. If they came to you and they said, we want you to work on a nano weapon that would eat with a voracious appetite, which would be a horrible, destructive thing. You know this gray goo we talk about, or some variant of it. Perhaps a more specific goo that would just eat a
+This is so. If they came to you and they said, we want you to work on a nano weapon that would eat with a voracious appetite, which would be a horrible, destructive thing. You know this gray goo we talk about, or some variant of it. Perhaps a more specific goo that would just eat-
 
 [01:54:54] Bart Kosko:  
-Smart goo because it eats only certain things and not others.
+A smart goo because it eats only certain things and not others.
 
 [01:54:57] Art Bell:  
 Yeah, exactly. Like a goo that, let's say, eats. Well, I can.
 
 [01:55:02] Bart Kosko:  
-What type of DNA?
+Certain types of DNA-
 
 [01:55:03] Art Bell:  
 No, I was going to say Chinese, but I'm not because of your associations. I, you know, that.

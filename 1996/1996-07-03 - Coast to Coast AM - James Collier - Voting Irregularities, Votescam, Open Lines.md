@@ -220,7 +220,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the Organized Crime Bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper.
+We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in Dade County, the Organized Crime Bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper.
 
 [00:17:43] Art Bell:  
 Hmm.

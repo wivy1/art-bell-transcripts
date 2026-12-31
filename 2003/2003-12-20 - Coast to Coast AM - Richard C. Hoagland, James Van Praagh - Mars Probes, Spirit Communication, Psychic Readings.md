@@ -2639,7 +2639,7 @@ Four-letter word.
 Love.
 
 [02:22:41] James Van Praagh:  
-You got it. And there are many, many aspects of love, and many different circumstances that we learn about different types of love: love of self, love of another, forgiveness, joy, service to one another. So, love is the answer. As simple as that sounds, it's true. And the truth is so simple. Sometimes we get caught up in the we want something so complex, and yet the truth is so simple that we get caught up in the simplicity of it all.
+You got it. And there are many, many aspects of love, and many different circumstances that we learn about different types of love: love of self, love of another, forgiveness, joy, service to one another. So, love is the answer. As simple as that sounds, it's true. And the truth is so simple. Sometimes we get caught up in the compl- You know, we want something so complex, and yet the truth is so simple that we get caught up in the simplicity of it all.
 
 [02:23:05] Art Bell:  
 How do we keep getting stuck with so many Saddam Husseins and their rape rooms and their torture chambers and all the rest of that?

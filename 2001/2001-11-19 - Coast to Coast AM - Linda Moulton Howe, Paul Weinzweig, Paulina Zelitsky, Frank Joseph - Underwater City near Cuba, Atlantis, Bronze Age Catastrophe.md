@@ -1090,8 +1090,14 @@ Linda, is there any way in the world, and I'm sure there've been a lot of tests 
 [01:49:31] Linda Moulton Howe:  
 Let me read from Dr. Levengood's own report: quote, "These pronounced growth differences are never observed under normal conditions. What we are observing here is that seeds from the formation samples that showed reduced seed weights are germinating and growing at faster rates than seeds from the sample sets taken outside the formation, and that microwave energies has to have been involved, not people's feet."
 
-[01:50:06] Art Bell:  
-Well, that throws the whole thing wide open again.
+[01:50:03] Art Bell:  
+Whew. Um, well, that-
+
+[01:50:07] Linda Moulton Howe:  
+And-
+
+[01:50:07] Art Bell:  
+That throws the whole thing wide open again.
 
 [01:50:10] Linda Moulton Howe:  
 Well, there's one more step here.

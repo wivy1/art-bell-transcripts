@@ -3068,7 +3068,13 @@ And the question I have for you, Doctor, how are you doing this evening?
 Hi. Thank you.
 
 [02:43:23] Caller 16 (Greg):  
-Is for a while I've had this. I don't know why I had this ability of like knowing the end of a song without even hearing, I mean, hearing it for the first time, I never heard it my life before. Sometimes I can, sometimes for some reason, I feel like I can read people's minds once in a while when I'm talking to somebody, and so I know what they're going to say. And do mind if I give one real brief, real quick story there, Art, real fast. When I was in high school, I used to have this guy that used to pick on me all the time in high school. And one time we went on a real quick field trip, and we were up in these mountain areas, and I really didn't like this guy too much. And for some reason, I was concentrating. I was thinking to myself, like, I wish something would happen to this guy that would wake him up, that he wouldn't pick on me anymore. Exactly at that same time on that field trip, a rock landed on his head.
+Is for a while I've had this. I don't know why I had this ability of like knowing the end of a song without even hearing, I mean, hearing it for the first time, I never heard it my life before. Sometimes I can, sometimes for some reason, I feel like I can read people's minds once in a while when I'm talking to somebody, and so I know what they're going to say. And do you mind if I give one real brief, real quick story there, Art, real fast?
+
+[02:43:47] Art Bell:  
+Real fast.
+
+[02:43:49] Caller 16 (Greg):  
+When I was in high school, I used to have this guy that used to pick on me all the time in high school. And one time we went on a real quick field trip, and we were up in these mountain areas, and I really didn't like this guy too much. And for some reason, I was concentrating. I was thinking to myself, like, I wish something would happen to this guy that would wake him up, that he wouldn't pick on me anymore. Exactly at that same time on that field trip, a rock landed on his head.
 
 [02:44:14] Art Bell:  
 A rock.

@@ -2098,7 +2098,13 @@ So the beast will take his place on the throne, and Jerry Falwell will have some
 Because the beast will prove his inadequacies as a man of God, and many will come then to the true religion, the religion that will be given to the earth.
 
 [01:51:27] Art Bell:  
-And that is time. And that is,
+And that is?
+
+[01:51:28] Caller 15:  
+Time.
+
+[01:51:29] Art Bell:  
+And that is?
 
 [01:51:31] Caller 15:  
 As you know, in the Old Testament and Hebrew law, many things were changed when Jesus Christ came onto the earth, and that's why he was crucified because of the confusion of the Jewish faith in regards to his message.
@@ -2545,13 +2551,31 @@ And the cruelest creature on the face of the earth.
 That's what the Unabomber said.
 
 [02:03:59] Caller 19:  
-And I really believe we deserve nothing less than total extinction. I really believe that the entire race. Pardon me.
+And I really believe we deserve nothing less than
+
+[02:04:03] Art Bell:  
+Yes.
+
+[02:04:03] Caller 19:  
+Total extinction.
+
+[02:04:04] Art Bell:  
+Really?
+
+[02:04:04] Caller 19:  
+I really believe that.
+
+[02:04:05] Art Bell:  
+The entire race?
+
+[02:04:07] Caller 19:  
+Pardon me?
 
 [02:04:08] Art Bell:  
-The entire human race
+The entire human race? Extinction?
 
-[02:04:10] Caller 19:  
-Extinction. No quarter, no quarter whatsoever. I mean, just
+[02:04:12] Caller 19:  
+No quarter, no quarter whatsoever. I mean, just
 
 [02:04:15] Art Bell:  
 What about?
@@ -2866,10 +2890,10 @@ You know, the grass is always greener. I mean, you've got palm trees.
 No, no.
 
 [02:11:33] Art Bell:  
-You've got sunny days.
+You've got sunny days. You've got-
 
 [02:11:35] Caller 21 (Larry):  
-You're living in Disney World down here. All the tourists come and they're all over the place, and it's
+Like living in Disney World down here. All the tourists come and they're all over the place, and it's
 
 [02:11:41] Art Bell:  
 Rough life, huh?
@@ -3448,10 +3472,10 @@ Well, it's going to happen to everybody, probably all at one time. You know what
 How can you? How can you personally, just as a matter of curiosity, be sure that you are not the one being deceived?
 
 [02:33:21] Caller 26:  
-Well, put this way, Art, I don't believe anything. I don't believe anything. I think a lot of things. I don't believe anything, and you know why? It's because the word "believe," the word " believe," come from the Semitic root word "bel," b e l, and "bel" was the Ugaritic god of deception. Okay, now that's nothing to say about your name. That's with one L, right?
+Well, put this way, Art, I don't believe anything. I don't believe anything. I think a lot of things. I don't believe anything, and you know why? It's because the word "believe," the word " believe," come from the Semitic root word "bel," b e l, and "bel" was the Ugaritic god of deception. Okay, now that's nothing to say about your name. That's all I'm saying.
 
-[02:33:50] Art Bell:  
-That's with one L.
+[02:33:48] Art Bell:  
+That's with one L, right? That's with one L.
 
 [02:33:51] Caller 26:  
 Yeah, well, to right, and to belie to b e l I e is to deceive. If you belie someone, you deceive them. If you believe, you are the victim of the deception. So when you believe, when you say, "What do I believe? What do you believe? What does anybody believe?" Everybody says, "What do you believe?" Well, I don't believe anything, and that's why, because the whole society, the whole all of our concepts are turned completely around. Society sacrifices their children to the Great Lord of Darkness by letting them get mind controlled into this system, by sending them to the state indoctrinated indoctrination centers, school systems that fill them full of their morals and dogma and their lie about what humanity is supposed to be. And the churches. And the churches, because the churches are they're a deception. Because if somebody thinks, "Gee, I need to figure out what God is all about," what do they do? Pick up the phone book and look inside there. Where are you going to go? All these different churches. They say we're the right one. We're the right one, and they're all based on a lie.

@@ -1819,10 +1819,10 @@ Yeah, but I have a the reason that I'm phoning is that I got a serious problem n
 Yes.
 
 [01:52:09] Caller 14 (Don):  
-And and 10 of them were basically Air Force types. They saw you know radar blips, various UFOs, and that kind of thing. And then the eleventh
+And and 10 of them were basically Air Force types. They saw you know radar blips, various UFOs, and that kind of thing. And then the eleventh one-
 
 [01:52:21] Art Bell:  
-One. Yes, we've had the story from Doctor Greer. What is your point?
+Yes, we've had the story from Doctor Greer. What is your point?
 
 [01:52:24] Caller 14 (Don):  
 Well, my point is that 11 of those people were allowed to interview the press, and David Adair was not allowed to interview the press. He's the only one that actually saw the rock.

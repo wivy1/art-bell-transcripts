@@ -1474,7 +1474,13 @@ The obvious
 That making war and having a holy war is a perpetual goal of Islam until at last, all the world has peace.
 
 [01:57:01] Art Bell:  
-Oh well, then, Howard, what's changed? Nothing. Nothing has changed. I mean, here we are, going to be at war again, and it's really going to be-it's going to be about religion again, again.
+Oh well, then, Howard, what's changed? Nothing.
+
+[01:57:07] Howard Bloom:  
+Nothing. We're-
+
+[01:57:07] Art Bell:  
+Nothing's changed. I mean, here we are, going to be at war again, and it's really going to be-it's going to be about religion again, again.
 
 [01:57:13] Howard Bloom:  
 Or beliefs.
@@ -1983,15 +1989,21 @@ We're up against one of the grandest challenges in the history of this planet. W
 All right, Wildcard line, you're on the air with Howard Bloom. Hi.
 
 [02:38:04] Caller 2:  
-Hi. I think that I might be misunderstanding, but an overview of what you're saying is the same as what the left is saying. Let Bin Laden go, and I think you. Wait, but I think you think both sides are equal.
+Hi. I think that I might be misunderstanding, but an overview of what you're saying is the same as what the left is saying. Let Bin Laden go, and I think you-
 
-[02:38:19] Art Bell:  
-Hold it, hold it, hold it.
+[02:38:18] Art Bell:  
+Oh, no, no, no. You-
 
-[02:38:20] Caller 2:  
-Yes,
+[02:38:19] Caller 2:  
+I think- wait, but I think you think both sides are equal.
 
 [02:38:20] Art Bell:  
+Ma'am, ma'am, ma'am. Hold it, hold it, hold it.
+
+[02:38:23] Caller 2:  
+Yes.
+
+[02:38:23] Art Bell:  
 Hold it. I'm not going to allow you to misquote him. He didn't say, "Let Bin Laden go."
 
 [02:38:27] Caller 2:  
@@ -2079,7 +2091,13 @@ We're not like that, and we do have to do our best to give a voice to and empowe
 Intellectually, Howard, I know that you are correct. However, emotionally, believe me, I'd put a bullet between his eyes so fast, you know, cut his head off, serve it up in Washington. But I realize that would do exactly what you're suggesting, and certainly would immediately create a martyr.
 
 [02:44:06] Howard Bloom:  
-Well, it's a war of theater. You implied this earlier. It's a war of theatricals. It is, and we have to pull the drama off in a way that creates, you know, when you're a playwright or a director, you make every move very carefully to create the emotion that you want to generate in your audience. Now our trick is to generate an emotion of discouragement in the Islam in the militant Islamic community, to make them feel as if they're losing, to make them feel as if God has abandoned them, to make them feel as if Allah is on the side of those silent kafirs of theirs, those silent Muslims who believe in pluralism, just as much as you and I do. Now the trick is, how do we do that? Now on Friday night,
+Well, it's a war of theater. You implied this earlier. It's a war of theatricals.
+
+[02:44:15] Art Bell:  
+It is.
+
+[02:44:15] Howard Bloom:  
+And we have to pull the drama off in a way that creates, you know, when you're a playwright or a director, you make every move very carefully to create the emotion that you want to generate in your audience. Now our trick is to generate an emotion of discouragement in the Islam in the militant Islamic community, to make them feel as if they're losing, to make them feel as if God has abandoned them, to make them feel as if Allah is on the side of those silent kafirs of theirs, those silent Muslims who believe in pluralism, just as much as you and I do. Now the trick is, how do we do that? Now on Friday night,
 
 [02:44:52] Art Bell:  
 Maybe we drop leaflets saying all the virgins are gone.
@@ -2094,9 +2112,15 @@ That's good, Howard.
 Oh my God, there weren't seventy virgins here. This is a parched wasteland.
 
 [02:45:17] Art Bell:  
-That's really good. I like that a lot. In fact, there were no women at all. Right, the whole veil thing ruined it for you, and there is somewhere else.
+That's really good. I like that a lot. In fact, there were no women at all.
 
 [02:45:25] Howard Bloom:  
+Right.
+
+[02:45:25] Art Bell:  
+The whole veil thing ruined it for you, and they're somewhere else.
+
+[02:45:28] Howard Bloom:  
 That's right. And I'm stuck in this place forever.
 
 [02:45:28] Art Bell:  
@@ -2361,7 +2385,13 @@ Sharon, intensive research, extremely intensive research, curiosity that won't q
 Oh, you have some fabulous things that you have come up with. Just listening to you tonight has just been amazing. Listening. Yeah, I know. I could. I probably could do it too if I had the things to do it and the willpower to get off my butt and do it. But yeah, it would be wonderful to dig into some of this stuff and all the information you had on the airplanes just fascinated me.
 
 [03:00:42] Howard Bloom:  
-Well, you can. I don't know if I'm allowed to mention my website, yes, yes, my website is `howardbloom.net`, and if you go to `howardbloom.net`, Howard Bloom is all one word, you'll see about 30 different pages that lead you to literally thousands of different sites on the web that are just filled with all kinds of amazements. It's a place to start.
+Well, you can. I don't know if I'm allowed to mention my website.
+
+[03:00:50] Art Bell:  
+Yes. Yes, you are.
+
+[03:00:50] Howard Bloom:  
+But my website is `howardbloom.net`, and if you go to `howardbloom.net`, Howard Bloom is all one word, you'll see about 30 different pages that lead you to literally thousands of different sites on the web that are just filled with all kinds of amazements. It's a place to start.
 
 [03:01:04] Art Bell:  
 Oh, you know, we ought to have a link up to that. Didn't you give us a link?
@@ -2469,10 +2499,16 @@ On these other experiments on the amygdala switch, and switch this forward to th
 Neil Slade's.
 
 [03:04:43] Caller 6:  
-We could change their whole process of thinking, and turn evil into good, and the power of the mind is just an amazing thing. And the one that's in the box is we have the technology, HAARP and other these things that can find caves and tunnels and stuff. And they say you know we don't, but we do, and we know where these caves are and these places here at. We had to just bomb these caves.
+We could change their whole process of thinking, and turn evil into good, and the power of the mind is just an amazing thing. And the one that's in the box is we have the technology, HAARP and other these things that can find caves and tunnels and stuff. And they say you know we don't, but we do, and we know where these caves are and these places here at. We ought to just bomb these caves.
 
-[03:05:10] Art Bell:  
-Yeah, I listen. I agree with you, but that was a question I asked earlier. Can we win, you know, with our technology? And certainly we can use it. But I'm not sure that would constitute a high enough percentage of what's needed to be a victory. Howard,
+[03:05:14] Art Bell:  
+Yeah, I-
+
+[03:05:14] Caller 6:  
+Blow 'em up.
+
+[03:05:15] Art Bell:  
+Listen, I agree with you, but- and that was a question I asked earlier. Can we win, you know, with our technology? And certainly we can use it. But I'm not sure that would constitute a high enough percentage of what's needed to be a victory. Howard,
 
 [03:05:28] Howard Bloom:  
 We have to resurrect an old concept called courage. And courage means the willingness to uphold our lifestyle and continue doing what we're doing and do it even better in the face of the risk of death, in the face of the risk of anthrax, in the face of the risk of bomb attacks coming from we know not what mechanism. I mean, we certainly had no anticipation of the fact that our airliners would turn into flying bombs. We don't know what's next, but it doesn't matter. We've got to live this life richly. We can't abandon our posts, and if our posts are at a radio show for you, Art, at my computer for me, for the people who are calling us at various jobs that support us and without which we couldn't live, every one of us has to stick to our posts and work at it like crazy, and know that if we go down to anthrax or if we go down in a bombing attack, that's the price we're willing to pay in order to preserve this way of life.

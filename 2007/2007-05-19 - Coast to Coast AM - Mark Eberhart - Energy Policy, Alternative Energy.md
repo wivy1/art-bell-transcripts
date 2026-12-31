@@ -839,13 +839,13 @@ Oh, absolutely. You can look at the growth curves. I can't give you exact number
 And how would you propose to change this? And what do you imagine will occur if we don't?
 
 [00:51:35] Mark Eberhart:  
-Well, you know there are two things that are really important in this country, up till the world in general, but particularly to this country. The first is our energy dependency. We are we currently import about half of the oil we use in this country. Now that, by and large, that wouldn't be a problem if it weren't for the fact that it drives the cost of oil up for the rest of the world. But also it accounts for about a third of our balance of trade deficit, and so we're shipping money overseas and a good part of it that is going to our-
+Well, you know there are two things that are really important in this country, up till the world in general, but particularly to this country. The first is our energy dependency. We are we currently import about half of the oil we use in this country. Now that, by and large, that wouldn't be a problem if it weren't for the fact that it drives the cost of oil up for the rest of the world. But also it accounts for about a third of our balance of trade deficit, and so we're shipping money overseas and a good part of it that is going to-
 
 [00:52:19] Art Bell:  
-Enemies.
+Our enemies.
 
 [00:52:20] Mark Eberhart:  
-Those nations in the Middle East that we would, yeah, our enemies. And you know, if there is a tremendous act of terrorism someday, and we want to follow that, we pretty well can. We're paying for that every time we fill up our cars. And then, of course, the other issue is the one that Vice President Gore has brought up that of global warming and global climate change.
+Those nations in the Mideast that we would- Yeah, our enemies. And you know, if there is a tremendous act of terrorism someday, and we want to follow that, we pretty well can. We're paying for that every time we fill up our cars. And then, of course, the other issue is the one that Vice President Gore has brought up that of global warming and global climate change.
 
 [00:52:45] Art Bell:  
 Yes.

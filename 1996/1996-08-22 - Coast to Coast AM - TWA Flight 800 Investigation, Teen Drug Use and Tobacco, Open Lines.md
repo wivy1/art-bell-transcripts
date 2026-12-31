@@ -1273,10 +1273,10 @@ Has that changed?
 Well, now the non-drugers are like, "Well, I have a brand on drug, and I'm trying to help them, and I think they're getting drugged down. They're getting dragged down with them, and you know, with peer pressure or whatever, or or you know, having drug friends there and having none at all, or you know, oh, besides they smoke a joint, and I sit there and don't smoke it or drugs or whatever kind of they do. They sit there and do it, and I don't do it. I still think that they would have more more time and more fun or whatever with friends who didn't do that, and they're sitting there trying to think, well, maybe I can help them. Maybe I can help them. You know, I've seen my other friends go through this. I don't have to do it, but I can help them.
 
 [01:38:45] Art Bell:  
-Yep. All right. I think
+Yep. All right. Well, I
 
 [01:38:46] Caller 17 (Debbie):  
-With you sitting there not doing, allowing them to do it, it makes them feel like doing it even more because you're going to sit there and allow it.
+I think with you sitting there not doing, allowing them to do it, it makes them feel like doing it even more because you're going to sit there and allow it.
 
 [01:38:52] Art Bell:  
 I hear you. All right. Thank you very much. Well, a lot of good people just aren't anymore. They're gone because of drugs.

@@ -926,7 +926,13 @@ Yeah, Ebola. It's called Crimean hemorrhagic fever.
 Oh my God.
 
 [01:31:01] Stephen Quayle:  
-Was basically released on a village in northern Afghanistan. Was it released by the Taliban? I believe it was. Was it designed to show number one, the northern tribes that hey, we've got some pretty serious stuff. It wasn't even given a second look or even a cursory mention in the mainstream. That's a serious event because it's an Ebola Zaire.
+Was basically released on a village in northern Afghanistan. Was it released by the Taliban? I believe it was. Was it designed to show number one, the northern tribes that hey, we've got some pretty serious stuff. It wasn't even given a second look or even a cursory mention in the mainstream. That's a serious event.
+
+[01:31:23] Art Bell:  
+Yes, it is.
+
+[01:31:23] Stephen Quayle:  
+Because even Ebola Zaire-
 
 [01:31:24] Art Bell:  
 Are you sure about this?
@@ -935,7 +941,7 @@ Are you sure about this?
 Yes, I am.
 
 [01:31:27] Art Bell:  
-What is your reference?
+What is your reference for this?
 
 [01:31:28] Stephen Quayle:  
 `Newsmax.com` carried the story, and so the point that I'm trying to make is that this, you know, obviously someone like me who's watching this stuff like a hawk. When I saw that, I said, "Okay, somebody's sending a message. Who was it against?" When you can figure out who it's against, you can figure out who's sending the message. And again, you know, Doctor Weeks, and this is all on `newsmax.com`. He's got Ebola. He's really concerned with the weaponized version of Ebola

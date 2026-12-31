@@ -212,13 +212,19 @@ And when do you think this kind of data will begin to?
 Well, they're going to start within the next week. They're going to, you know, be very careful. They're going to sit on that little lander base till they know everything's working. Then they'll raise up on the legs with the wheels. They'll roll down a ramp, and then they'll start looking at rocks, and they'll start sampling with this amazing set of gadgets they have on this reticulated arm.
 
 [00:12:52] Art Bell:  
-Yeah, now I've heard it's about a week that they.
+Yeah, now I've heard it's about a week that they-
 
 [00:12:54] Richard C. Hoagland:  
-Yeah, it's about a week before
+Yeah, it's about a week before they-
 
 [00:12:55] Art Bell:  
-They before they actually begin to move. So they look around and they identify each rock, and they probably have a committee meeting about what path will be taken.
+Before they actually begin to move. So-
+
+[00:12:57] Richard C. Hoagland:  
+Yeah.
+
+[00:12:57] Art Bell:  
+They look around and they identify each rock, and they probably have a committee meeting about what path will be taken.
 
 [00:13:03] Richard C. Hoagland:  
 Exactly, and they'll have orbiter stuff, orbiter photographs taken looking down. They'll have the descent lander camera that was photographing. In fact, one of the mission managers said a few moments ago, before we came on the air, that they think they can make a movie of the descent from the engineering camera photos that were taken all the way down to landing.
@@ -2474,7 +2480,13 @@ Oh, incredible!
 It's amazing, isn't it, Art?
 
 [01:34:04] Art Bell:  
-Yes. It makes me so glad that I'm not doing that anymore. Right. I mean, what you're hearing, this stuff really does come, folks. I mean, it really does. The actual number by percentage of people that are dysfunctional in one way or another in America is a little frightening.
+Yes. It makes me so glad that I'm not doing that anymore.
+
+[01:34:08] Leland Gregory:  
+Right.
+
+[01:34:09] Art Bell:  
+I mean, what you're hearing, this stuff really does come, folks. I mean, it really does. The actual number by percentage of people that are dysfunctional in one way or another in America is a little frightening.
 
 [01:34:24] Leland Gregory:  
 Very.

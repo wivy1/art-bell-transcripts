@@ -1818,7 +1818,7 @@ Really, not a big percentage of them. We have recorded, you know, some bad langu
 Okay, all right. We don't have a lot of time on the international line from London, England. Nick, you're on the air.
 
 [02:22:36] Caller 13 (Nick):  
-Hiya, it's great to speak to you. I've got a question for Barbara. Does she have any ideas for new devices to record EVPs in the future? Are they investigating any new ideas or following any sort of intuitions they may have about how to go?
+Hi, Art, it's great to speak to you. I've got a question for Barbara. Does she have any ideas for new devices to record EVPs in the future? Are they investigating any new ideas or following any sort of intuitions they may have about how to go?
 
 [02:22:57] Art Bell:  
 Okay, well, of course, Nick. They've made the transition from analog to digital, but beyond that, Barbara, anything else on the horizon?

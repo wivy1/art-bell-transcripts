@@ -399,10 +399,10 @@ We are headed towards the last part of a cycle, and man is going to have to make
 Yeah, there was an old movie called The High and Mighty. I don't know if you're old enough to have ever recalled it.
 
 [00:54:59] Robert Morning Sky:  
-I'm sorry, but
+No, I'm sorry.
 
 [00:55:00] Art Bell:  
-The... it doesn't matter. The contention was, the fact was, that as you crossed the Atlantic Ocean in an airplane, there comes a point, or did then, when a little light would come on on the control panel, indicating you had gone past the point of no return. In other words, no matter what happened, no matter what you did, you do not have enough fuel to return to your base. You must go forward or go down. Now, have we, in your opinion, past the point of no return with regard to the circle you spoke of?
+But the- it doesn't matter. The contention was, the fact was, that as you crossed the Atlantic Ocean in an airplane, there comes a point, or did then, when a little light would come on on the control panel, indicating you had gone past the point of no return. In other words, no matter what happened, no matter what you did, you do not have enough fuel to return to your base. You must go forward or go down. Now, have we, in your opinion, past the point of no return with regard to the circle you spoke of?
 
 [00:55:35] Robert Morning Sky:  
 Oh, absolutely. We're in the final descent stage, and we need to decide where we're going to land this. Using the analogy of an airplane, we have to decide where we're going to land this boy, if we're going to land at all. So I think the point of no return that analogy absolutely is correct.

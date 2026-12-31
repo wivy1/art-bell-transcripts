@@ -317,10 +317,10 @@ That's right. Well, that's their problem, and it is so serious that if they can'
 Well, all right, question-
 
 [00:40:59] Richard C. Hoagland:  
-Should not been flying for two and a half years. It was refurbished.
+Which had not been flying for two and a half years. It was refurbished.
 
 [00:41:00] Art Bell:  
-Question: what's their condition now, do you imagine? In other words, with half of it gone, are they at optimal temperature, or are they compromised already?
+Question. Question. Question. Question: what's their condition now, do you imagine? In other words, with half of it gone, are they at optimal temperature, or are they compromised already?
 
 [00:41:14] Richard C. Hoagland:  
 Well they're already compromised, and it's like what you normally see on like Star Trek, where there's a main problem in engineering, and they shut down everything but environmental controls.
@@ -533,10 +533,10 @@ But in space, nuclear power, as we said a few shows ago, is de rigueur. It's. I 
 Which doesn't properly describe to people what would really happen.
 
 [00:48:18] Richard C. Hoagland:  
-Well, no. You had a catastrophic explosion during launch, and you had a nuclear reactor. The fear is that you would wind up spreading nuclear material over six states, and
+Well, no. You had a catastrophic explosion during launch, and you had a nuclear reactor. The fear is that you would wind up spreading nuclear material over six states, and that-
 
 [00:48:30] Art Bell:  
-That actually it's a pretty safe bet, isn't it?
+Actually it's a pretty safe bet, isn't it?
 
 [00:48:34] Richard C. Hoagland:  
 Depends on how it's built. I mean, we have built things which can survive incredible catastrophes, all right, and keep on ticking. 3,000 Gs, things like that. Fire, you know, 2,000-degree temperatures. During the Apollo flights, they carried not nuclear reactors, but these SNAP devices, these solid-state nuclear RTGs, they're called.
@@ -611,7 +611,7 @@ I'm not either.
 I'm not sure.
 
 [00:50:48] Richard C. Hoagland:  
-After 30 years of marking time and doing almost nothing, when you look at the scope of things we wanted to do,
+After 30 years of marking time and doing almost nothing, when you look at the scope of things we wanted to do back-
 
 [00:50:55] Art Bell:  
 Do we really want to do this? That yeah, good question. Hold on, Richard. We're at the top of the hour already. It is a very good question, one that maybe all of you ought to answer. Try now. That's a good question for all of you. Do you really want? Do you want to go out and spend a lot of money on space? Do you want to go to Mars? Do you want to start moving? Or do you want to stay right here for now and pay attention to home? That's an awfully good question.
@@ -1601,7 +1601,13 @@ I just don't see how they are...
 Not listening, but...
 
 [01:45:23] Art Bell:  
-How can they deny the geometric symmetry here?
+How can they deny the geometric-
+
+[01:45:26] Richard C. Hoagland:  
+Oh, look at this.
+
+[01:45:26] Art Bell:  
+Symmetry here?
 
 [01:45:27] Richard C. Hoagland:  
 Now go down to the third one. Follow the arrow down to the third one. I've done an enlargement. Look at that incredible parallelogram. Look at the crenellations on the right side. Look at the double walls on the left side. Look at the little doorways at the bottom.
@@ -2476,7 +2482,10 @@ Yeah,
 [02:22:46] Richard C. Hoagland:  
 And an agency we're paying $15 billion of our money doesn't see what's there. There's something rotten in not Denmark but right here at home. We've got to change it.
 
-[02:22:55] Richard C. Hoagland:  
+[02:22:56] Art Bell:  
+All right.
+
+[02:22:56] Richard C. Hoagland:  
 We have to change this.
 
 [02:22:57] Art Bell:  
@@ -3704,10 +3713,22 @@ Okay.
 So there will always be hungry people.
 
 [03:46:27] Caller 27 (Brandi):  
-Okay, but then I don't know. I've just there are still so many who are unable who need help. I mean,
+Okay, but then I don't know. I've just-
+
+[03:46:30] Art Bell:  
+So if you-
+
+[03:46:30] Caller 27 (Brandi):  
+There are still so many who are unable who need help. I mean,
 
 [03:46:34] Art Bell:  
-Well then, fine, help them. But I mean, but we're not. But there will always be hungry people.
+Well then, fine, help them. But I mean-
+
+[03:46:36] Caller 27 (Brandi):  
+But we're not!
+
+[03:46:37] Art Bell:  
+But there will always be hungry people.
 
 [03:46:40] Caller 27 (Brandi):  
 But we're not helping them. I mean, how many? I forget what the stat was, but it was this huge percentage of like homeless people are severely mentally ill.
@@ -3776,13 +3797,25 @@ I will, sir.
 All right, thank you. Can't conduct conversations with radios on in the background. All right, thank you.
 
 [03:48:25] Caller 28 (John):  
-Thanks. I think we have to entertain the hypothesis, as fallible human beings, that that might be ET disinformation, despite how true all this information might be. You have to believe it could be. It be lies,
+Thanks. I think we have to entertain the hypothesis, as fallible human beings, that that might be ET disinformation, despite how true all this information might be.
 
-[03:48:38] Art Bell:  
-Sweet little lies.
+[03:48:35] Art Bell:  
+You have to believe it could be.
+
+[03:48:37] Caller 28 (John):  
+Well, you know, it-
+
+[03:48:37] Art Bell:  
+It could be lies, sweet little lies.
 
 [03:48:39] Caller 28 (John):  
-It kind of reminds me of my dad. You know, years ago, developing never-ending make-work projects. You know, like pulling all the weeds in the yard or varnishing the basketball hoop, and you know, I would never finish. I knew I would never finish, and I never really began it. You know,
+It kind of reminds me of my dad. You know, years ago, developing never-ending make-work projects. You know, like pulling all the weeds in the yard or
+
+[03:48:45] Art Bell:  
+Yeah.
+
+[03:48:45] Caller 28 (John):  
+Varnishing the basketball hoop, and you know, I would never finish. I knew I would never finish, and I never really began it. You know,
 
 [03:48:52] Art Bell:  
 He made you varnish the basketball hoop?

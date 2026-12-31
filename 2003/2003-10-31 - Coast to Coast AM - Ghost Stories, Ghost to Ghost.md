@@ -345,17 +345,17 @@ No.
 [00:17:47] Caller 2 (Eric):  
 But anyways, after I'd been in that house for a few years, I started experimenting with OBEs. I'd been listening to your show by then for a while and
 
+[00:17:58] Art Bell:  
+Out-of-body experiences, yeah.
+
+[00:17:59] Caller 2 (Eric):  
+Yes, Albert Taylor. There was a-
+
 [00:18:00] Art Bell:  
-Out-of-body experiences.
+Yeah, oh yes. Yes, he laid out the groundwork for how to do an OBE.
 
-[00:18:02] Caller 2 (Eric):  
-Yes, Albert Taylor.
-
-[00:18:03] Art Bell:  
-Oh yes, yes, he laid out the groundwork for how to do an OBE. Yes,
-
-[00:18:09] Caller 2 (Eric):  
-And actually, I got his books and a few others. I think Bill Buhlman's books.
+[00:18:05] Caller 2 (Eric):  
+Yes. And actually, I got his books and a few others. I think Bill Buhlman's books.
 
 [00:18:14] Art Bell:  
 Yes,

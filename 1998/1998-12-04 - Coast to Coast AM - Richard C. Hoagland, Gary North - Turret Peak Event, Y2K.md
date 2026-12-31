@@ -1835,6 +1835,12 @@ This is Ron, and my question is, I think I might have missed a portion of the pr
 It's actually a very good, straightforward question.
 
 [02:05:55] Gary North:  
+Sure.
+
+[02:05:55] Art Bell:  
+Yeah.
+
+[02:05:56] Gary North:  
 Good question. And the answer to it is, as everybody will give you, it depends on the power grid. And in that field, all the experts say, when pressed, we're just not sure. Now, most of them say we think it'll make it. We're kind of confident, but they say we're not sure, and we have yet to see a successful transition of any power producer to compliance. If it's 50 years back, and let's be reasonable. Let's be real reasonable, folks. Let's just say let's go back to the introduction of the IBM 360. Let's take it back 35 years.
 
 [02:06:34] Art Bell:  

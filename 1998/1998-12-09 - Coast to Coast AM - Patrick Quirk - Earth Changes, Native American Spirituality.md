@@ -610,7 +610,13 @@ Yes. For example, if you want to call it heaven, or if you want to call it home,
 What do you understand about the nature of the other side of death itself, of physical death?
 
 [00:51:28] Patrick Quirk:  
-I've been there twice, Art. There's no pain associated with death. It's- But it's fear associated with it. This, for all practicality and in order to be concise and to be brief, I perceive this life as a part-time job, as opposed to our full-time job after we leave here. However, when you attempt to be gainfully employed in your part-time job as an employee of someone else, not much makes sense, and you know the fewer things that make sense, the more prominent fear becomes in your life. When you use this part-time job as being self-employed, working for yourself, then more things tend to make sense, and with the more things that make sense, understanding is increased and fear is decreased. There's a direct, proportionate relationship between fear and understanding, just as there is between hurt and fear, fear and love.
+I've been there twice, Art. There's no pain associated with death. It's- But it's fear associated with it. This, for all practicality and in order to be concise and to be brief, I perceive this life as a part-time job, as opposed to our full-time job after we leave here. However, when you attempt to be gainfully employed in your part-time job as an employee of someone else, not much makes sense, and you know the fewer things that make sense, the more prominent fear becomes in your life. When you use this part-time job as being self-employed, working for yourself, then more things tend to make sense.
+
+[00:52:21] Art Bell:  
+Mm.
+
+[00:52:21] Patrick Quirk:  
+And with the more things that make sense, understanding is increased and fear is decreased. There's a direct, proportionate relationship between fear and understanding, just as there is between hurt and fear, fear and love.
 
 [00:52:35] Art Bell:  
 So then, would you suggest that an understanding of death itself, or the process of death, physical death, once that understanding is reached, there would not be fear of the changes that are to come, whether you're one of the 1 in 1,000 or not?

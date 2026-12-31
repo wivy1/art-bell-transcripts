@@ -259,8 +259,8 @@ Right. Okay. Yeah. But the CNN producer that had dealt with Rick Price and let h
 [00:26:30] Art Bell:  
 Well, what would you imagine the reaction in Baghdad to be? What would you imagine the reaction in Washington?
 
-[00:26:38] Marshall Barnes:  
-Well, I'm sure loved it. I mean, I'm sure he loved it. But see, the thing that he has to realize is this: just because there was a bunch of protest and some people were saying we shouldn't go to war and all that kind of stuff over this thing, he's got to realize is this: is that the majority of people in that auditorium pretty much want him dead. In other words, the CIA said, "Look, we're going to do a wet operation where we're going to have some guys go in there in the middle of the night and we're going to rig his vehicle so that when he you know goes for a drive the next time the axles go out and he wrecks and gets killed or something.
+[00:26:37] Marshall Barnes:  
+Well, Saddam Hussein, I'm sure, loved it. I mean, I'm sure he loved it. But see, the thing that he has to realize is this: just because there was a bunch of protest and some people were saying we shouldn't go to war and all that kind of stuff over this thing, he's got to realize is this: is that the majority of people in that auditorium pretty much want him dead. In other words, the CIA said, "Look, we're going to do a wet operation where we're going to have some guys go in there in the middle of the night and we're going to rig his vehicle so that when he you know goes for a drive the next time the axles go out and he wrecks and gets killed or something.
 
 [00:27:11] Art Bell:  
 Sure.

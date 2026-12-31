@@ -729,6 +729,12 @@ All right, and that's CAUS, C-A-U-S, no E, C-A-U-S, P.O. Box 20351, Sedona, Ariz
 I hope so, my friend.
 
 [00:38:38] Art Bell:  
+I-
+
+[00:38:38] Peter Gersten:  
+Hope so.
+
+[00:38:39] Art Bell:  
 I just, you know, this- we've got to finally crack it open one way or the other, and your approach to me, at least, seems to be one that is likely to, you know, get a small crack started, something we can get our hand into, and finally get to the truth.
 
 [00:38:55] Peter Gersten:  

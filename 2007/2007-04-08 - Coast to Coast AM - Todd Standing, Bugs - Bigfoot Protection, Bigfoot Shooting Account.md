@@ -670,7 +670,7 @@ No, perhaps if he came to the premiere that actually had the film in Edmonton. B
 So you're telling me there is a relatively clear footage of a Bigfoot on your website in video footage.
 
 [00:42:24] Todd Standing:  
-Absolutely, absolutely. And CTV took it and augmented it and brightened it right up and brought up with they put it through a big Avid program. And what they were trying to disprove me, obviously, and what happened was back muscles came out and they saw an elbow. So you know it's
+Absolutely, absolutely. And CTV took it and augmented it and brightened it right up and brought up with they put it through a big Avid program. And what happ- They were trying to disprove me, obviously, and what happened was back muscles came out and they saw an elbow. So, you know, it's-
 
 [00:42:39] Art Bell:  
 Now I really want to see it. I can't get on. It's all busy.
@@ -1279,13 +1279,13 @@ And you are of the opinion that wisdom enough that they should be just left alon
 Why not? Why not? Why? What is the benefit in discovering and exposing them as being for real?
 
 [01:49:18] Todd Standing:  
-What is the benefit? Because I believe that they are going to need our assistance if they're going to survive. And I believe we have maybe
+What is the benefit? Because I believe that they are going to need our assistance if they're going to survive. And I believe we have a lot to learn from them.
 
 [01:49:24] Caller 14 (Steve):  
-We would need maybe we could learn from them and get their assistance for us to survive. Maybe they're just observing us.
+Maybe we would need- Maybe we could learn from them and get their assistance for us to survive. Maybe they're just observing us as we can-
 
 [01:49:31] Todd Standing:  
-As we can, and you know what, that is absolutely correct. I that is an absolute possibility that we can even, as humanity, we can benefit from their knowledge and their understanding because they have coexisted harmoniously in nature and we have not.
+And you know what? That is absolutely correct. I that is an absolute possibility that we can even, as humanity, we can benefit from their knowledge and their understanding because they have coexisted harmoniously in nature and we have not.
 
 [01:49:45] Caller 14 (Steve):  
 But there's a reason. There's a reason they haven't exposed themselves to us, obviously,

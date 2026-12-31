@@ -2626,7 +2626,13 @@ Come on.
 And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because he would admit things that he would simply say, "I don't know," and that's such a refreshing thing to hear.
 
 [02:18:22] Art Bell:  
-Yeah, I love that. Actually, I love it when people don't know and actually just say, "I don't know." I love it because too many guests. I'm sorry to say, are in the category of whatever you ask them, if they don't know, they'll make it up.
+Yeah, I love that.
+
+[02:18:22] Caller 39 (Joe):  
+On radio.
+
+[02:18:23] Art Bell:  
+Actually, I love it when people don't know and actually just say, "I don't know." I love it because too many guests. I'm sorry to say, are in the category of whatever you ask them, if they don't know, they'll make it up.
 
 [02:18:38] Caller 39 (Joe):  
 Yeah, they bloviate. You know, they're authorities on everything, and you know they pinpoint it. But this guy,

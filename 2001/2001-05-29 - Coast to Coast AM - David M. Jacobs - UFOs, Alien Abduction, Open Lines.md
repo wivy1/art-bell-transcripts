@@ -224,7 +224,13 @@ Absolutely.
 And so
 
 [00:29:06] Art Bell:  
-On that level, but I believe that our government is aware of the kind of information that Doctor Greer's witnesses we're talking about. They have to be. If they're not, then they're dysfunctional or not of any use to us. You know.
+Yeah-
+
+[00:29:06] David M. Jacobs:  
+On that level, I think-
+
+[00:29:07] Art Bell:  
+But I believe that our government is aware of the kind of information that Doctor Greer's witnesses were talking about. They have to be. If they're not, then they're dysfunctional or not of any use to us. You know.
 
 [00:29:18] David M. Jacobs:  
 Well, you know, I hope you're right. I guess my point is that that even if they do, we have never we've never uncovered it, never found it, and it's never the government doing government research has not aided much in our understanding of the phenomenon itself. So we just have to take the bull by the horns and do the research ourselves.

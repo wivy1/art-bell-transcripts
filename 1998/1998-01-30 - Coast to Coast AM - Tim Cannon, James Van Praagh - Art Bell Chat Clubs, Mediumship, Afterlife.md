@@ -1355,7 +1355,7 @@ It is. That was the very first psychic experience I had, and I wasn't frightened
 All right. Here's a blast from a born again.
 
 [01:18:46] James Van Praagh:  
-Okay,
+Oh, good. We love that.
 
 [01:18:47] Art Bell:  
 This guest of yours is a hypocrite and a pagan. His afterlife is spelled out in the Bible. He quoted, "My father's house has many mansions." He is grouped with magicians, astrologers, witches, and other sadly deluded and lied to people. That's I would say this comes straight from a born again.

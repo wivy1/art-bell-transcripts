@@ -815,10 +815,10 @@ Really?
 And they claimed that this entity was actually helping them build this machine. That he was giving them pointers on how to do it.
 
 [00:52:04] Art Bell:  
-No.
+No kidding.
 
 [00:52:05] Brendan Cook:  
-Dr. George Meek had actually gone from that, taken the information he had got from this entity through this machine, and ended up writing a book. I believe it was called "The Ghost of Twenty Eight Megahertz." I think that's what it was called.
+And Dr. George Meek had actually gone from that, taken the information he had got from this entity through this machine, and ended up writing a book. I believe it was called "The Ghost of Twenty Eight Megahertz." I think that's what it was called.
 
 [00:52:19] Art Bell:  
 Twenty-eight megahertz.
@@ -1795,10 +1795,16 @@ Oh, there's a few ways we could do that. First of all, we're not the only ones t
 Quite true.
 
 [01:51:32] Brendan Cook:  
-This has been around, as we mentioned before, for over 60 years. There are groups all over the world who are doing this and getting just as many results as we do. And
+This has been around, as we mentioned before, for over 60 years. There are groups all over the world who are doing this
+
+[01:51:40] Art Bell:  
+Mm-hmm.
+
+[01:51:40] Brendan Cook:  
+And getting just as many results as we do.
 
 [01:51:43] Art Bell:  
-Oh, it's always asked about groups in Germany. When they do it in Germany, do they get, for the most part, German?
+And, oh, it's always asked about groups in Germany. When they do it in Germany, do they get, for the most part, German?
 
 [01:51:51] Brendan Cook:  
 German voices. That's correct. I mean, it seems to be that the people in other countries who do this get the voices of the native tongue. That's. I mean, it's the same way here.

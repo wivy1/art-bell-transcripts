@@ -1239,10 +1239,16 @@ All right, here we go. Our Man in Black is back. Are you there?
 I'm here.
 
 [01:03:50] Art Bell:  
-All right. We're going to have to ask you some rapid-fire questions because we got a time machine guy waiting. All right. Okay. First of all, somebody wants to know what are crop circles.
+All right. We're going to have to ask you some rapid-fire questions because we got a time machine guy waiting. All right?
+
+[01:03:57] Caller 5:  
+Okay.
+
+[01:03:58] Art Bell:  
+First of all, somebody wants to know what are crop circles?
 
 [01:04:03] Caller 5:  
-Crop circles.
+Oh my. Crop circles?
 
 [01:04:04] Art Bell:  
 Yes.
@@ -3908,7 +3914,13 @@ Is there any way you might be able to get it to where I could talk to him? Becau
 You're. So you're kin.
 
 [02:58:29] Caller 27 (James):  
-Yes. He's like my third half cousin. My great great grandfather.
+Yes. He's like my third half cousin.
+
+[02:58:35] Art Bell:  
+Your third half cousin?
+
+[02:58:35] Caller 27 (James):  
+My great great grandfather.
 
 [02:58:37] Art Bell:  
 Well, I'll tell you what you do. Fire me email or a fax or snail mail or something, and give me a number, and be sure and let me know who you are, and I'll do what I can.

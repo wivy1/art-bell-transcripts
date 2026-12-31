@@ -1180,13 +1180,7 @@ Hi, I'm Rachel.
 Hi.
 
 [02:29:38] Caller 19 (Rachel):  
-Hi. I am up here at Landers Inn. I'm cleaning these stones.
-
-[02:29:42] Art Bell:  
-Okay.
-
-[02:29:43] Caller 19 (Rachel):  
-I do believe I am Rachel from Genesis. I found a lamb, and I believe it's a scepter. And I'm I've been cleaning it, other than other stones that I've been cleaning and just picking up with you. Now I've picked up stones with writings on them. Now I have full intention on finishing this. It's a full size. Well, it's a decent sized lamb. My question is, is that I have this feeling that by actually cleaning this ancient world of stone, not just this one, but many other ones that I have gathered, it will make this change that you speak of, sir.
+Hi. I am up here in Landers, and I'm cleaning these stones, okay? I do believe I am Rachel from Genesis. I found a lamb, and I believe it's a scepter. And I'm I've been cleaning it, other than other stones that I've been cleaning and just picking up with you. Now I've picked up stones with writings on them. Now I have full intention on finishing this. It's a full size. Well, it's a decent sized lamb. My question is, is that I have this feeling that by actually cleaning this ancient world of stone, not just this one, but many other ones that I have gathered, it will make this change that you speak of, sir.
 
 [02:30:20] Art Bell:  
 Okay. Well, there's so many people with I don't know with past life memories with thoughts about other things, kind of things we've been talking about, William Henry, and she's another one.

@@ -2078,7 +2078,7 @@ This time it does. It's a very, very controversial. I'll tell you off there. Or 
 All right. Wildcard line. You're on the air with Major Ed Dames. Hi.
 
 [02:39:17] Caller 15 (Ed):  
-Hi, Arthur. This is Ed from Belen, New Mexico.
+Hi, Art. This is Ed from Belen, New Mexico.
 
 [02:39:21] Art Bell:  
 Hello.

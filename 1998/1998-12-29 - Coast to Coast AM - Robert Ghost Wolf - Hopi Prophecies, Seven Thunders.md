@@ -1554,7 +1554,13 @@ And again, you know what I have? What we put up here is like the pinhead of all 
 Now I do see
 
 [01:57:51] Robert Ghost Wolf:  
-It moves up, it moves down. It's obviously navigating.
+It moves up, it moves down. It's-
+
+[01:57:53] Art Bell:  
+Right.
+
+[01:57:53] Robert Ghost Wolf:  
+It's obviously navigating.
 
 [01:57:54] Art Bell:  
 Right, I've got you.
@@ -1563,7 +1569,13 @@ Right, I've got you.
 Or something's navigating.
 
 [01:57:56] Art Bell:  
-Something's navigating. I do see two pixel dropouts, but they're very obvious as pixel dropouts and have nothing to do with this object in the animated GIF.
+Something's navigating.
+
+[01:57:58] Robert Ghost Wolf:  
+Or someone.
+
+[01:57:58] Art Bell:  
+I do see two pixel dropouts, but they're very obvious as pixel dropouts and have nothing to do with this object in the animated GIF.
 
 [01:58:07] Robert Ghost Wolf:  
 Right.

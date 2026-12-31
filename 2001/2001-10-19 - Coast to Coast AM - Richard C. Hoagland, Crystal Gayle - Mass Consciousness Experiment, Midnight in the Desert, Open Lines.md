@@ -232,12 +232,18 @@ It's the second one, sir. It's a giant spike at the top of the hour. You bet.
 Well, my question is, Richard says that they're measuring random noise, and I know this is a form of collective energy that we're
 
 [00:34:20] Art Bell:  
-Random numbers. In other words, a processor, a very fast processor, just generates absolute random noise, a random numbers which can be represented by random noise.
+Random numbers. In other words, a processor, a very fast processor-
+
+[00:34:25] Caller 3 (Duncan):  
+But what are you-
+
+[00:34:26] Art Bell:  
+Just generates absolute random noise, random numbers which can be represented by random noise.
 
 [00:34:32] Caller 3 (Duncan):  
-Okay, so they're generating numbers. See, this is what
+Okay, so they're generating numbers. See, this is what I was-
 
-[00:34:34] Art Bell:  
+[00:34:35] Art Bell:  
 They're just setting the computers loose and saying generate totally random numbers, and then what you're seeing measured there is when there suddenly becomes, for an inexplicable reason, a lack of randomness when things begin to get totally non-random, which is you know virtually impossible, and you see the scale measured in that graph.
 
 [00:34:57] Caller 3 (Duncan):  
@@ -277,10 +283,10 @@ Like a matrix.
 Yeah, that's right. Fed in, fed to Princeton. So is this some kind of amazing thing or what?
 
 [00:35:56] Caller 3 (Duncan):  
-Well, I think you definitely have to do it again to make them amnar a little bit more, to
+Well, I think you definitely have to do it again to make them um and ah a little bit more.
 
 [00:36:02] Art Bell:  
-Please the scientists.
+To please the scientists?
 
 [00:36:03] Caller 3 (Duncan):  
 I don't know how often you want to do. I think one more time should give them a good, good something to think about. Anyway.
@@ -1573,7 +1579,13 @@ Yes.
 Can. Everybody has their own spirit. This is just a theory, okay? But everybody has their own spirit, and when you direct it, everyone's spirit actually goes there to do it.
 
 [01:56:29] Art Bell:  
-Well, you know, I'll tell you, you're right about theories. Everybody has a theory, and that's the Native American. But you know what? The Christian way of thinking about it, the Buddhist way of thinking about it, and even the Muslim way of thinking about it, all of them, I think, are working on the same basic principle.
+Well,
+
+[01:56:30] Caller 20 (Claudia):  
+You know what I'm saying?
+
+[01:56:31] Art Bell:  
+I'll tell you, you're right about theories. Everybody has a theory, and that's the Native American. But you know what? The Christian way of thinking about it, the Buddhist way of thinking about it, and even the Muslim way of thinking about it, all of them, I think, are working on the same basic principle.
 
 [01:56:47] Caller 20 (Claudia):  
 Hey, how about is remote viewing kind of the same way too? Is that who's going to look for like it?

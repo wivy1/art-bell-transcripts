@@ -1655,16 +1655,22 @@ That is my conclusion, and I don't necessarily disagree with how they're handlin
 But if all of this is true, and you're out there spoiling their little secret, then they're not going to regard you well.
 
 [01:43:10] Mark Hazlewood:  
-No, I don't think so because you know it's easy to go after me. I don't hold any weight in the scientific community. I'm simply a musician's son, you know, a 45-year-old crazy grandfather. I mean, it's easy to discount me. Also, they know something for sure, even if they announced it on normal TV day after day, most people wouldn't even take it seriously until they saw it. The majority of the public out there would not even pay attention if it if they shouted it from the street corners day after day. Really, that is the level of our society.
+No, I don't think so because you know it's easy to go after me. I don't hold any weight in the scientific community. I'm simply a musician's son, you know, a 45-year-old crazy grandfather. I mean, it's easy to discount me. Also, they know something for sure, even if they announced it on normal TV day after day, most people wouldn't even take it seriously until they saw it. The majority of the public out there do not- would not even pay attention if it- if they shouted it from the street corners day after day. Really, that is the level of our society. Not the Art Bell audience.
 
-[01:43:46] Art Bell:  
-Not the Art Bell audience. Well, for one thing, the people don't care. For one thing, people have been shouting it from you know streets for quite a while.
+[01:43:47] Art Bell:  
+Well, for one thing-
+
+[01:43:48] Mark Hazlewood:  
+The majority of the people don't care.
+
+[01:43:49] Art Bell:  
+For one thing, people have been shouting it from you know streets for quite a while.
 
 [01:43:54] Mark Hazlewood:  
-Right,
+Right, and who's listening?
 
-[01:43:55] Art Bell:  
-And who's listening? And who's listening? You know, you can see them on the street corners of any big city. Redeem yourself now. It's on the way. Blah blah blah. To anything more specific, you know, yeah. So if anything, that'll just sort of make people dismiss it all the more.
+[01:43:56] Art Bell:  
+And who's listening? You know, you can see them on the street corners of any big city. Redeem yourself now. It's on the way. Blah blah blah. To anything more specific, you know, yeah. So if anything, that'll just sort of make people dismiss it all the more.
 
 [01:44:14] Mark Hazlewood:  
 Well, I kind of believe I fit right into their scenario as far as getting the information out through grassroots. I am certainly a grassroots source. You know, I they want a certain amount of people to know about this.
@@ -1799,10 +1805,19 @@ Zodiac calendar. I'm not familiar with that.
 Yeah, you lost me there too.
 
 [01:50:07] Caller 4:  
-Well, it's one of the oldest. Call me nervous. Okay, I've never been on the air before.
+Well, it's one of the oldest- Oh boy. Call me nervous.
+
+[01:50:16] Art Bell:  
+Okay.
+
+[01:50:17] Caller 4:  
+I've never been on the air before.
 
 [01:50:18] Art Bell:  
 Just relax and tell us what you're trying to say.
+
+[01:50:20] Caller 4:  
+Okay.
 
 [01:50:20] Mark Hazlewood:  
 I can appreciate that. I was on the air for the first time just a few weeks ago.

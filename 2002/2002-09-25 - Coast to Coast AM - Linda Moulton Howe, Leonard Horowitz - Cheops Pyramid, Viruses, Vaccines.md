@@ -545,7 +545,7 @@ Yes. Yes. About now, I think the toll is up to about two dozen. He was the first
 All right, then there's this, Dr. Horowitz. Think about it a little bit. I mean, as outspoken as you are, I can hardly even keep you reined in here at all. If this were true, you'd be a dead man, and you, if you already haven't been killed, then you're on a list.
 
 [01:06:50] Leonard Horowitz:  
-Well, there's no question that I am on a list because I make myself that way, and I'm very, very high profile. I'm in their face consistently, and you know, if it wasn't for the for God and the graces of God and the prayers of tens of not hundreds of thousands of people out there that support the work that we do for humanity and the American people and this great nation, I probably would have been xed out a long time ago.
+Well, there's no question that I am on a list because I make myself that way, and I'm very, very high profile. I'm in their face consistently, and you know, if it wasn't for the for God and the graces of God and the prayers of tens if not hundreds of thousands of people out there that support the work that we do for humanity and the American people and this great nation, I probably would have been xed out a long time ago.
 
 [01:07:14] Art Bell:  
 Well, that's my point. I mean, why is it if what you're saying is true that we haven't yet found you in a burned-out hulk of a car off a mountainside somewhere?

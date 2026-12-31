@@ -550,10 +550,10 @@ My.
 So between the missions, there was no pause. There was no breathing space. There was no time for reflection or analysis or you know, any kind of scientific process that a scientist would recognize. So it was bang, bang, bang, mission after mission after mission. And during the right after the Apollo 12 mission, which occurred in November of 1969, NASA PR in Washington here wanted a film to get out to the news media.
 
 [00:47:37] Art Bell:  
-And
+Mm-hmm.
 
 [00:47:38] Richard C. Hoagland:  
-The procedure was that they would take the photos the astronauts had taken on the moon, the still photos. They would make up prints. They'd rush them over to this production house. I think it was in Houston, run by Ken Grimm at the time. And they would put them on what's called an Oxberry animation stand. And they would point a 16-millimeter camera at them, and they would pan the stills, and they would make their film from the film of the stills that the astronauts had taken on Apollo 12. The astronauts did not take any 16-millimeter motion picture film on the surface outside the lunar module. They took Hasselblad stills from still cameras mounted on their on the chest of their spacesuits, and then those were used to make up the film as part of the elaborate production process when they came back. Well, we noticed when one of our colleagues, the same gentleman who drove his equipment 10,000 miles from California, from Los Angeles to Goddard, when we put one of these original films, which is now 30 years old, it's faded, it's brittle, you know, it breaks in the projector in the telecine. When we put it on the instrument and had him look at it, there were some remarkable peculiarities about this official NASA released film. And what I did was I had him make a videotape copy of the film through this very high quality electronic system which he's developed based on German engineering for the Hollywood film industry out in California, state of the art art. Okay.
+And the procedure was that they would take the photos the astronauts had taken on the moon, the still photos. They would make up prints. They'd rush them over to this production house. I think it was in Houston, run by Ken Grimm at the time. And they would put them on what's called an Oxberry animation stand. And they would point a 16-millimeter camera at them, and they would pan the stills, and they would make their film from the film of the stills that the astronauts had taken on Apollo 12. The astronauts did not take any 16-millimeter motion picture film on the surface outside the lunar module. They took Hasselblad stills from still cameras mounted on their on the chest of their spacesuits, and then those were used to make up the film as part of the elaborate production process when they came back. Well, we noticed when one of our colleagues, the same gentleman who drove his equipment 10,000 miles from California, from Los Angeles to Goddard, when we put one of these original films, which is now 30 years old, it's faded, it's brittle, you know, it breaks in the projector in the telecine. When we put it on the instrument and had him look at it, there were some remarkable peculiarities about this official NASA released film. And what I did was I had him make a videotape copy of the film through this very high quality electronic system which he's developed based on German engineering for the Hollywood film industry out in California, state of the art art. Okay.
 
 [00:49:13] Art Bell:  
 Yes.
@@ -3017,7 +3017,7 @@ It's not a little kitty bite, sir. This is this is a hand that doesn't have anyw
 That's what friends said they had the Vidian on.
 
 [03:21:33] Art Bell:  
-So they saw it, huh?
+Oh, they saw it, huh?
 
 [03:21:35] Caller 30 (Mike):  
 Yeah.
@@ -3026,10 +3026,10 @@ Yeah.
 Yeah.
 
 [03:21:36] Caller 30 (Mike):  
-Alrighty, will
+Alrighty, well, you have you a g-
 
 [03:21:36] Art Bell:  
-You? All right. Thank you very much. Yeah, the Vidian, such cool technology. Hey by the way I've got a secret. You know what? We may be advertising Vidian tomorrow night. The real thing, the two-way version. Did I get a tetanus shot? No, not yet. I've had a few in my life. I'll probably go get a stinking booster today. But they tested the cat. You know I mean the cat was down there. It doesn't mean I'm not going to get horribly sick. But we had the cat at the vet and it was tested for everything under the sun and given shots for most of what's under the sun. Probably feline madness disease is only a moment away. So I'll probably get a tetanus shot, or maybe it's too late. In which case, I do bequeath my shattered and shredded thumb to the caller from Denver. Wild card to be pickled. Wild card line. You're on the air. Hello.
+Very sad. All right. Thank you very much. Yeah, the Vidian, such cool technology. Hey by the way I've got a secret. You know what? We may be advertising Vidian tomorrow night. The real thing, the two-way version. Did I get a tetanus shot? No, not yet. I've had a few in my life. I'll probably go get a stinking booster today. But they tested the cat. You know I mean the cat was down there. It doesn't mean I'm not going to get horribly sick. But we had the cat at the vet and it was tested for everything under the sun and given shots for most of what's under the sun. Probably feline madness disease is only a moment away. So I'll probably get a tetanus shot, or maybe it's too late. In which case, I do bequeath my shattered and shredded thumb to the caller from Denver. Wild card to be pickled. Wild card line. You're on the air. Hello.
 
 [03:22:46] Caller 31 (Amson):  
 Hey, this is Amson from Missoula, and I'm so liberal, I scare myself.

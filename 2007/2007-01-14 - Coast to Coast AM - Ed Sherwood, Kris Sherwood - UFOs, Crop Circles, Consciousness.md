@@ -157,11 +157,11 @@ He sent over some documents and everything, saying that this is the way it is. B
 [00:27:43] Art Bell:  
 Well, you must have asked then to be recruited.
 
-[00:27:46] Caller 3:  
-Cue cards.
+[00:27:45] Caller 3:  
+He actually has cue cards that you have to say.
 
 [00:27:47] Art Bell:  
-Yes, cue cards. No doubt. He must have. He must have. Did you ask to be recruited?
+Yes, right. Cue cards. No doubt. He must have. He must have. Did you ask to be recruited?
 
 [00:27:55] Caller 3:  
 No, he kept bugging me on my email somehow.
@@ -1268,10 +1268,10 @@ Are you insinuating that I am stupid?
 It's clear why Edna left you, and I wouldn't use that word, but I wouldn't, I wouldn't, I wouldn't stop you from using it.
 
 [02:08:21] Caller 13 (J.C.):  
-Well, Mister Bell, I've never been so insulted by you in my entire life as I stand tonight. You that would be postulator on you send a attack cats after me, and now you're insulting my intelligence.
+Well, Mister Bell, I've never been so insulted by you in my entire life as I stand tonight. You that would be postulator on, you send attack cats after me, and now you're insulting my intelligence.
 
-[02:08:32] Art Bell:  
-Insultated, buddy. Later. You know, I'm asked a lot of times if JC is real, and he is. He is real. I've had private emails from JC. I've had private emails from Edna over the years, and I know it's difficult to envision that anybody like that really does exist on the face of the earth, and makes it through more than a week with that kind of blood pressure, but apparently he does. Let's go to the wild card line and say hello in Alberta, Canada. Mark, you're on the air.
+[02:08:31] Art Bell:  
+That would be insultated, buddy. Later. You know, I'm asked a lot of times if JC is real, and he is. He is real. I've had private emails from JC. I've had private emails from Edna over the years, and I know it's difficult to envision that anybody like that really does exist on the face of the earth, and makes it through more than a week with that kind of blood pressure, but apparently he does. Let's go to the wild card line and say hello in Alberta, Canada. Mark, you're on the air.
 
 [02:09:12] Caller 14 (Mark):  
 Hi there, Art. How are you tonight?

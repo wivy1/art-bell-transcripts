@@ -434,7 +434,13 @@ Understood. Okay. As far as Iraq,
 Yes.
 
 [00:39:09] Caller 6 (Joe):  
-I think we should have contended with that a while ago. As far as like
+I think we should have contended with that a while ago.
+
+[00:39:14] Art Bell:  
+Mm.
+
+[00:39:14] Caller 6 (Joe):  
+As far as like-
 
 [00:39:15] Art Bell:  
 Last time around would have suited me. My recollection of the last time that we had a war with Iraq was that President Bush at the time, Dad, said that we would stop for humanitarian reasons. Remember that? It was going so well, and we had so few casualties, and then we decided to stop just like that. And I've never fully understood nor appreciated why we would stop for humanitarian reasons. I mean, here we are having to go back and, in essence, finish the job. And the humanity I would like to consider first is right here in this country. When you have a war, W-A-R, the big war word, then you kill and you break things. That's what our military does. And so, if we're facing our own possible extinction, then I say, let us kill and break things. I know, very hawk-like, isn't it? But how else do you protect your country, your loved ones, all that we stand for? And listen, here are the girls to the top of the hour. We'll get serious again. We are on the other side. Listen closely. To get that. This is the Spanish version by a group called Las Ketchup.
@@ -854,7 +860,13 @@ But we certainly don't. At least, as far as I know, we don't know for sure that 
 Well, you know, I was thinking. I mean, it costs a lot of money to produce all this vaccine that they're producing, and to then distribute it and all the rest of what they're doing right now. And why would they do that if they don't know something?
 
 [01:32:12] Jon Beckwith:  
-Well, I never necessarily trust our government to know everything, or even to if they present themselves as knowing something that in fact might reflect other motivations.
+Well, I never necessarily trust our government to know everything.
+
+[01:32:16] Art Bell:  
+You too?
+
+[01:32:17] Jon Beckwith:  
+Or even to- if they present themselves as knowing something that in fact might reflect other motivations.
 
 [01:32:23] Art Bell:  
 Oh,

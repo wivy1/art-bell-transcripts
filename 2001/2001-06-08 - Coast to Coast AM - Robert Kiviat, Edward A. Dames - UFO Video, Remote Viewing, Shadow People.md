@@ -626,10 +626,10 @@ Yes.
 Which was the most difficult of the two?
 
 [00:52:27] Ed Dames:  
-The phenomenon that, or class of phenomena that you call and you have been calling on your show, shadow people, shadow forms,
+The phenomenon that, or class of phenomena that you call and you have been calling on your show, shadow people, shadow forms, shadow people.
 
-[00:52:35] Art Bell:  
-Shadow people. I thought that was going to be the hard one. I thought that was going to be the interesting one.
+[00:52:36] Art Bell:  
+I thought that was going to be the hard one. I thought that was going to be the interesting one.
 
 [00:52:41] Ed Dames:  
 It's very difficult. As a remote viewer, it takes it took all of my expertise. It took almost 20 years of experience and all the tools I could pull out of my toolbox to get a handle on that. In fact, for a while, I thought it was beyond my ken, but we finally nailed it.

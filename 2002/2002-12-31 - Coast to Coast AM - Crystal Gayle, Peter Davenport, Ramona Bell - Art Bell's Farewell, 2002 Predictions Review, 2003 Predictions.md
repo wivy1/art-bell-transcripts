@@ -1465,7 +1465,13 @@ Boy, Pahrump would have to get awfully big for that.
 It'd be pretty camp. No, actually, you know what? We've got a lot of traffic right now. They're widening the streets here to four lanes on all the major thoroughfares. Hell, they're even building a Walmart out here. You have no idea how this town is going nuts.
 
 [02:13:02] Caller 23 (Scott):  
-I did actually see the Walmart going in. My wife and I were looking at some property up there not long ago.
+I did actually see the Walmart going in.
+
+[02:13:04] Art Bell:  
+Did you?
+
+[02:13:04] Caller 23 (Scott):  
+My wife and I were looking at some property up there not long ago.
 
 [02:13:08] Art Bell:  
 Not a bad thing to do, I'm telling you. This, I think that Pahrump is going to be a future Palm Springs. It's a, it's about twice the size of the valley over in Las Vegas. It's a very large valley.

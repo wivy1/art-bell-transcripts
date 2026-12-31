@@ -89,10 +89,16 @@ Damn, you're going to have to read that again. There were 33 affidavits.
 Right.
 
 [00:08:58] Art Bell:  
-And please tell me what he said about them again. I'm sorry, that just did not.
+And please tell me what he said about them again. I'm sorry, that just did not-
 
 [00:09:02] Peter Gersten:  
-It does well. It doesn't make sense. It's like duh. Okay, even if the court were to accept plaintiffs' arguments that the affidavits conclusively establish the existence of a unique aerial object,
+It does- Well,
+
+[00:09:03] Art Bell:  
+Compute.
+
+[00:09:03] Peter Gersten:  
+It doesn't make sense. It's like duh. Okay, even if the court were to accept plaintiffs' arguments that the affidavits conclusively establish the existence of a unique aerial object,
 
 [00:09:15] Art Bell:  
 Which is to say they don't, they do not accept that fact.
@@ -1870,11 +1876,14 @@ If they did not work for the state, then they were
 [02:14:30] Art Bell:  
 Eliminated.
 
-[02:14:30] Ingo Swann:  
+[02:14:31] Ingo Swann:  
 Eliminated.
 
-[02:14:31] Ingo Swann:  
-Or there's a historical stream of this that goes on through.
+[02:14:32] Art Bell:  
+Or-
+
+[02:14:33] Ingo Swann:  
+So there's a historical stream of this that goes on through.
 
 [02:14:36] Art Bell:  
 In modern times, you come to some sort of accommodation with them. You're still here. I must presume, either we are sophisticated beyond what I thought we were, or you have come to some accommodation with them.
@@ -2420,7 +2429,7 @@ Absolutely,
 Uh-uh. Not possible. No blood in their heart, not, not, not, not possible in my opinion.
 
 [02:46:38] Caller 2 (Tim):  
-And not only that, are we know like.
+And not only that, Art, we know, like-
 
 [02:46:40] Art Bell:  
 No, I'm not done. No blood immediately around her. Very little of it compared to what had been done. And then, finally, very convincingly, no predation. No predators would touch the carcasses. Now, that one is really scary.
@@ -2498,10 +2507,10 @@ Well, before she goes, she'll confer on seeing a parking space up front. You kno
 Well, you see,
 
 [02:50:51] Caller 3 (Scott):  
-I've seen it,
+I've seen it. I've seen it. Huh?
 
-[02:50:52] Art Bell:  
-Huh? That's sir, that's not. We were talking about that a little earlier. That would have to be remote influencing, wouldn't it? In other words, you're not just picking up the fact that there's suddenly an open parking spot there because that would be abnormal. That would be abnormal. What she's doing, obviously, is causing somebody to go get in their car and leave so that she can get the parking spot. That would be the only real way you could account for that, because otherwise, they would be, you know, the laws of chance would say no way. Interesting. West of the Rockies, you're on the air. Hi.
+[02:50:53] Art Bell:  
+That's, sir, that's not- We were talking about that a little earlier. That would have to be remote influencing, wouldn't it? In other words, you're not just picking up the fact that there's suddenly an open parking spot there because that would be abnormal. That would be abnormal. What she's doing, obviously, is causing somebody to go get in their car and leave so that she can get the parking spot. That would be the only real way you could account for that, because otherwise, they would be, you know, the laws of chance would say no way. Interesting. West of the Rockies, you're on the air. Hi.
 
 [02:51:34] Caller 4:  
 How you doing, Art?
@@ -2666,15 +2675,15 @@ And when the ranchers, let's say at a dairy, when a calf expires, you know, and 
 Yes,
 
 [02:54:06] Caller 4:  
-You know, sometimes they lay out there for two, three days, and I have never ever seen a predator, bird, yeah.
+You know, sometimes they lay out there for two, three days, and I have never ever seen a predator, bird or anything.
 
-[02:54:13] Art Bell:  
-But we're not talking about a rendering plant. And by the way,
+[02:54:14] Art Bell:  
+Yeah, but we're not talking about a rendering plant. And by the way-
 
-[02:54:17] Caller 4:  
-Well, no, I'm talking about.
+[02:54:18] Caller 4:  
+Well, no, no, I'm talking about at a dairy.
 
-[02:54:18] Art Bell:  
+[02:54:19] Art Bell:  
 Hold on, hold on a moment. Most the situations we're talking about are out in the forest, out in the clear where you would expect predation to occur. I'll tell you a little secret about rendering plants. Have you ever taken a pet, like a pet dog, for example, into an area near a rendering plant? Have you ever done that?
 
 [02:54:45] Caller 4:  

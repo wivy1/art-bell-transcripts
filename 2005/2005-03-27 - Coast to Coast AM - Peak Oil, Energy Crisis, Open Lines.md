@@ -1391,7 +1391,13 @@ Yeah, but Art, what the existing refineries that we have in our nation have been
 And yet the effects of it are beginning now. I mean, look at the gas prices. We go two or three steps forward, one step back, and everybody goes shh. And then we go two steps forward again. Gas prices are very quickly going to be to the point where, you know, it's causing people to go bust.
 
 [01:36:38] Caller 17 (Jim):  
-But am I ringing through here? It's the number one problem, Art. I hope someone that has, you know, authority in this, and I'm just a layman, but from what I've heard, the number one problem is our inability to refine the crude that we could be sent. Saudi Arabia could send us as much as we could ask for.
+But am I ringing through here? It's the number one problem, Art. I hope someone that has, you know, authority in this, and I'm just a layman, but from what I've heard,
+
+[01:36:50] Art Bell:  
+Me too.
+
+[01:36:51] Caller 17 (Jim):  
+The number one problem is our inability to refine the crude that we could be sent. Saudi Arabia could send us as much as we could ask for.
 
 [01:36:59] Art Bell:  
 Well, inexplicably, we haven't built new refineries. The ones we have are getting old. In fact, the explosion they had down in Texas the other day-part of it, I guess, was, you know, safety and old stuff. And I don't know. They'll make some determination, but it is old stuff, and
@@ -2937,7 +2943,7 @@ There shall be new things.
 It guarantees new stuff. Well, right up until the last day, right? West of the Rockies, you're on the air. Hello.
 
 [02:48:10] Caller 34:  
-Yeah. Hi. I was just thinking that with this new LED technology, I think even when your ad says that if everybody switched to LEDs, you could take you'd have an extra power plant kicking around.
+Yeah, Art. Hi. I was just thinking that with this new LED technology, I think even when your ad says that if everybody switched to LEDs, you could take you'd have an extra power plant kicking around.
 
 [02:48:20] Art Bell:  
 Oh, absolutely.

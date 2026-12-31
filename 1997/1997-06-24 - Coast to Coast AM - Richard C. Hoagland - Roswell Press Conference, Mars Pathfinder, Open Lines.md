@@ -3630,7 +3630,13 @@ and to everybody's. I just don't understand what they.
 Oh well, okay. Have a good morning.
 
 [03:19:03] Art Bell:  
-Right. You too. Thank you very much. This was the worst of all. The '94 report was at least a better lie. In other words, in '94 they said it wasn't a balloon, as we originally said. We lied about that for the cause of national security. It was a balloon train. Well, now it's a balloon train with dummies. Nearly a decade after the event, it's worsening. West of the Rockies, you're on the air. Hi. Hello.
+Right. You too.
+
+[03:19:04] Caller 50 (Doug):  
+Bye.
+
+[03:19:04] Art Bell:  
+Thank you very much. This was the worst of all. The '94 report was at least a better lie. In other words, in '94 they said it wasn't a balloon, as we originally said. We lied about that for the cause of national security. It was a balloon train. Well, now it's a balloon train with dummies. Nearly a decade after the event, it's worsening. West of the Rockies, you're on the air. Hi. Hello.
 
 [03:19:37] Caller 51 (Jeannie):  
 Hi. Hi. I've turned down the radio.

@@ -667,7 +667,7 @@ What happened?
 One of them was War and Peace, in fact, and what happened is that in the Bible, the information about all about people and events that happened long after the Bible was written was found together against odds of at least 10 million to 1, and in the two control texts, War and Peace, and the other nonbiblical text, nothing that you would expect beyond random chance. In other words, this was exactly the experiment that was performed.
 
 [01:12:35] Art Bell:  
-That's incredible! I just
+That's incredible! I just picked that one.
 
 [01:12:35] Michael Drosnin:  
 Some people fooled by critics who I suppose to get attention. I can't imagine for what other reason- make believe that they have found the same phenomenon in novels like Moby Dick or War and Peace, but they haven't. And what they have done is ignored the rules completely. They play tennis without a net on a court with no boundaries. They ignore the math, and we're talking even about some mathematicians who know better, but need to disbelieve and pretend you can find the same thing anywhere. It's simply not true.
@@ -1187,10 +1187,10 @@ Oh God!
 Now this is the incredible power of the man.
 
 [01:56:03] Art Bell:  
-Do you? Can
+Do you- Can you draw-
 
 [01:56:04] Michael Drosnin:  
-I often have wondered how would these presidents have behaved if they had known, which they did not? No one knew that they were dealing with a naked madman, someone with his hair down to his backside.
+And I often have wondered how would these presidents have behaved if they had known, which they did not? No one knew that they were dealing with a naked madman, someone with his hair down to his backside.
 
 [01:56:23] Art Bell:  
 I'm not sure it would have mattered.
@@ -1463,7 +1463,19 @@ The Mormon commented to me, "It isn't good for man to be able to do anything he 
 Yep.
 
 [02:05:56] Michael Drosnin:  
-Very interesting. In a sense, people have asked me, "What's the Rosebud?" Because they think of Citizen Kane. What's the secret of Howard Hughes? Why did he go crazy? And there is no one answer. You don't get that crazy for a single reason, okay? But to the extent you can give an answer, that is it. It isn't good for a man to be able to do anything he wants to.
+Very interesting. In a sense, people have asked me, "What's the Rosebud?" Because they think of Citizen Kane.
+
+[02:06:04] Art Bell:  
+Mm-hmm.
+
+[02:06:05] Michael Drosnin:  
+What's the secret of Howard Hughes? Why did he go crazy? And -
+
+[02:06:13] Art Bell:  
+Is that the answer?
+
+[02:06:13] Michael Drosnin:  
+There is no one answer. You don't get that crazy for a single reason, okay? But to the extent you can give an answer, that is it. It isn't good for a man to be able to do anything he wants to.
 
 [02:06:29] Art Bell:  
 A life without limitation at all.

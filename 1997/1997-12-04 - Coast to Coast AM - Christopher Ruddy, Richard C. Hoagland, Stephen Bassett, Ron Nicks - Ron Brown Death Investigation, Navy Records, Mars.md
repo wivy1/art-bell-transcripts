@@ -1045,7 +1045,19 @@ Those things will be coming out to our grandchildren,
 Or the autopsy of John Kennedy,
 
 [02:00:36] Stephen Bassett:  
-Or anything. I mean, it's a massive process. So consequently, they have classification so much that they move it on out. Now the problem here is that the way it's done is that the schedules are set up, notification is given. It's fatally flawed to begin with because the notification is based upon an act of omission, which obviously is not a good thing. Except in one case, it is perfectly set up for any agency to maneuver some material into the pipeline. Sure, part of the process. We're talking boxes and boxes and boxes of stuff. Sure, archive is only able to sample one or two documents in a batch. It is not their job. They just shred them.
+Or anything. I mean, it's a massive process. So consequently, they have classification so much that they move it on out. Now the problem here is that the way it's done is that the schedules are set up, notification is given. It's fatally flawed to begin with because the notification is based upon an act of omission, which obviously is not a good thing. Except in one case, it is perfectly set up for any agency to maneuver some material into the pipeline.
+
+[02:01:07] Art Bell:  
+Sure.
+
+[02:01:07] Stephen Bassett:  
+Part of the process. We're talking boxes and boxes and boxes of stuff.
+
+[02:01:11] Art Bell:  
+Sure.
+
+[02:01:11] Stephen Bassett:  
+The archive is only able to sample one or two documents in a batch. It is not their job. They just shred them.
 
 [02:01:17] Art Bell:  
 How do they destroy?
@@ -1213,7 +1225,7 @@ All right. Well, look. One thing I would suggest is this: first of all, keep tha
 Let me interject something here. What was really interesting to me in our conversation with Greer was how forthcoming he was with how high his conversations have gone on the ET UFO issue in this White House.
 
 [02:23:08] Art Bell:  
-To reiterate, he Steven Greer has told you both in a conference call that he is in contact with level people,
+To reiterate, he Steven Greer has told you both in a conference call that he is in contact with White House-level people.
 
 [02:23:15] Richard C. Hoagland:  
 He has actually named names which we're not going to mention tonight because that is sensitive. But those are names that a lot of people would recognize if we were to use them. Now this is critical. Those people in turn apparently have gone looking for those conversations in key files and reported back. There's nothing in the files, Stephen. What do you mean? So there is a very receptive political climate for Americans listening to us tonight. If you write, and I would recommend faxing or writing, so you have your own hard copy record. Don't phone because phone records can go away. Send a fax or write a letter to the president and simply say, Mister President, this is unconscionable. History is being destroyed. Please put an executive order into place calling for a moratorium until there can be an appropriate congressional oversight as to how we preserve this crucial evidentiary material.

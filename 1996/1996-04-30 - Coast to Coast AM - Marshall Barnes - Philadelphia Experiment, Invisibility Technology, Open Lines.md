@@ -199,10 +199,16 @@ All right. Well, one big part of the Philadelphia Experiment, no matter how much
 Yeah,
 
 [00:17:29] Art Bell:  
-And we are affected by magnetic and electrical fields. And I guess it went wrong. Yes,
+And we are affected by magnetic and electrical fields.
+
+[00:17:34] Marshall Barnes:  
+Mhm.
+
+[00:17:34] Art Bell:  
+And I guess it went wrong. Or
 
 [00:17:37] Marshall Barnes:  
-It did. It did go wrong
+Yes, it did. It did go wrong
 
 [00:17:39] Art Bell:  
 For the human beings. How much do you know, if anything, about what actually happened? What the biological effects really were?
@@ -1519,13 +1525,19 @@ Well,
 Now I I'm not
 
 [01:37:35] Art Bell:  
-Look, sir. Look at
+Look, sir. Hold
 
 [01:37:36] Caller 16:  
-Doubting Thomas on everything.
+Not gonna be a doubting Thomas on everything.
 
 [01:37:37] Art Bell:  
-No, that's fine. You can be as doubting as you wish. I hold on a moment now. Pause. Take a deep breath. I thought Marshall laid a pretty damn good piece of groundwork with regard to the government's interest in doing such a thing or trying to do such a thing, beginning way back in the war, in the Second World War. I mean, there's absolutely no question the government would try it.
+No, that's fine. You can be as doubting as you wish. I
+
+[01:37:40] Caller 16:  
+But
+
+[01:37:41] Art Bell:  
+I, hold on a moment now. Pause. Take a deep breath. I thought Marshall laid a pretty damn good piece of groundwork with regard to the government's interest in doing such a thing or trying to do such a thing, beginning way back in the war, in the Second World War. I mean, there's absolutely no question the government would try it.
 
 [01:38:04] Caller 16:  
 Do you know what? Well, whether they tried or not is not even relevant.

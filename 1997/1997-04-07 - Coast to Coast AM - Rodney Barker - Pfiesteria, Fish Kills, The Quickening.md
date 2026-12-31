@@ -595,19 +595,25 @@ No. Yeah. Altered environmental conditions have allowed it to emerge in numbers 
 [00:47:20] Art Bell:  
 All right, I want to take a couple of calls as this story unwinds, and I realize a lot of you are new to it by about 5 or 10 minutes. But I want to take a couple of calls from near the area, so east to the Rockies. You're on the air with Rodney Barker. Hi.
 
-[00:47:36] Caller 1 (Mario):  
-Good morning. This is Mario from Virginia Beach, Virginia. I have the Albemarle Sound to my back door,
+[00:47:36] Caller 1 (Marty):  
+Good morning. This is Marty from Virginia Beach, Virginia. I have the Albemarle Sound to my back door.
 
 [00:47:40] Art Bell:  
-And
+Hmm.
 
-[00:47:41] Caller 1 (Mario):  
-Have been adjacent to it for over 39 years of my life. The old timers can tell you some of the same things that have happened with fish kills years ago in regards to if we don't have a lot of rain to push a lot of sediments out and cycle the earth like it's supposed to be. I believe if you do some core samples, you'll find out that this parasite has been around for quite some time. It's just because of certain environmental aspects of runoff and things are probably inspiring it to dominate more and come out, flourish it.
+[00:47:41] Caller 1 (Marty):  
+And have been adjacent to it for over 20- 39 years of my life.
+
+[00:47:45] Art Bell:  
+Mm-hmm.
+
+[00:47:46] Caller 1 (Marty):  
+The old timers can tell you some of the same things that have happened with fish kills years ago in regards to if we don't have a lot of rain to push a lot of sediments out and cycle the earth like it's supposed to be. I believe if you do some core samples, you'll find out that this parasite has been around for quite some time. It's just because of certain environmental aspects of runoff and things are probably inspiring it to dominate more and come out, flourish it.
 
 [00:48:15] Art Bell:  
 Caller, I'm going to ask a question of you. How aware of this story were you there near North Carolina before tonight?
 
-[00:48:23] Caller 1 (Mario):  
+[00:48:23] Caller 1 (Marty):  
 This has been something that comes up when we have a lot of hot weather, drought conditions. You'll get fish killed then. But when we have a lot of rain, a lot of runoff, the parasite's not a problem. It's a twofold problem. You've got environment. You've got people who are lobbyists that will poo-poo this if it comes up and say it's no big deal. But you also have environmentalists who make it sound like it's the end of the world type of fact of a animal, and you know this is going to happen to us if we don't treat it, and that's the sad thing about it. It's an organism that's been in the Alboral Sound. I'm sure if you do core samples and do better studies on it, and make it sound like it's the wrath of God, it's just becoming a little bit more prevalent because of environmental reasons, dredging, runoff, you know, things that are making it may grow a little faster. Drought conditions when the Alboral Sound doesn't have a lot of rain, the water is more.
 
 [00:49:13] Art Bell:  
@@ -1442,19 +1448,31 @@ Hi, this is Steve in New Orleans.
 Hello, Steve.
 
 [01:43:29] Caller 12 (Steve):  
-And
+And-
 
 [01:43:30] Art Bell:  
-Know New Orleans has its own problems.
+I know New Orleans has its own problems.
 
 [01:43:33] Caller 12 (Steve):  
-Yes, in fact, I'd like to ask your guest. Several times over the past 5 to 10 years, there's been a dead zone, and the Gulf of Mexico off the Louisiana coast.
+Yes, in fact, I'd like to ask your guest. Several times over the past 5 to 10 years, there's been a dead zone in the Gulf of Mexico off the Louisiana coast.
+
+[01:43:45] Rodney Barker:  
+Mm-hmm.
 
 [01:43:45] Art Bell:  
 Yes.
 
 [01:43:46] Caller 12 (Steve):  
-And this zone has been growing in size. And what I read from a newspaper was that it might be caused by fertilizer, which was carried down the Mississippi and dumped into the Gulf of Mexico. And I would like to ask your guest if he knows if that is accurate, or if there might be some type of organism involved, Rodney.
+And this zone has been growing in size. And what I read from a newspaper was that it might be caused by fertilizer, which was carried down the Mississippi and dumped into the Gulf of Mexico.
+
+[01:44:01] Rodney Barker:  
+Mm-hmm.
+
+[01:44:02] Caller 12 (Steve):  
+And I would like to ask your guest if he knows if that is accurate, or if there might be some type of organism involved.
+
+[01:44:09] Art Bell:  
+Rodney?
 
 [01:44:10] Rodney Barker:  
 Yeah, I can't speak to that. I don't want to over speak my knowledge here. Certainly, the waters that you're talking about are prime candidates for what we're talking about. I mean, think about with all the different basins of the Mississippi flushes. So, whether you're talking about a specific chemical contaminant in there that is causing those dead zones, whether you're talking about the changing environmental conditions that have given birth to organisms are causing that, I really can't speak to. But this, this is. I mean, either way, it would be it wouldn't surprise me. And I know those are the waters that are going to be tested next for this organism. I know we've talked to Dr. Burkholder as a scientist here.
@@ -1463,7 +1481,7 @@ Yeah, I can't speak to that. I don't want to over speak my knowledge here. Certa
 All right. The name of this organism again, please.
 
 [01:44:49] Rodney Barker:  
-The name of the organism is Pisciria piscicida. It translates from Latin to fish killer.
+The name of the organism is Pfiesteria piscicida. It translates from Latin to fish killer.
 
 [01:44:56] Art Bell:  
 Fish killer, and it has caused fish
@@ -1475,7 +1493,7 @@ And
 To have open sores.
 
 [01:45:00] Rodney Barker:  
-Open source. It causes them to muscle paralysis, and they die from the neurotoxin. They've been dying by the millions in the waters of North Carolina.
+Open sores. It causes them to muscle paralysis, and they die from the neurotoxin. They've been dying by the millions in the waters of North Carolina. And-
 
 [01:45:08] Art Bell:  
 By the millions.

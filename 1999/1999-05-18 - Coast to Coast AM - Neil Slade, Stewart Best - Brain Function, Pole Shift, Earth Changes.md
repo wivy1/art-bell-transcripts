@@ -202,7 +202,19 @@ Yes, and he did. The farmer reported that Mike would try- he would- since Mike w
 What about anger now or fighting? In other words, chickens in a coop fight, don't they sometimes?
 
 [00:14:39] Neil Slade:  
-Yes, he was- so he was taken out of the coop to put on show. So I don't know that he had- So they did not observe that behavior- fight with other chickens after a while there.
+Yes.
+
+[00:14:40] Art Bell:  
+He would- so, in other words-
+
+[00:14:41] Neil Slade:  
+Well, he was taken out of the coop to put on show. So I don't know that he had-
+
+[00:14:45] Art Bell:  
+So they didn't observe that behavior. I see.
+
+[00:14:45] Neil Slade:  
+Much of an opportunity to fight with other chickens after a while there.
 
 [00:14:49] Art Bell:  
 Well, did he show any apparent anger over the person who had lopped his head off?
@@ -1066,13 +1078,19 @@ That polar shifts have occurred in the past.
 Then obviously it could occur again, and people are listening very carefully. So again, if you would, roll over what the signs would be that we're approaching one? You said rapid weather change for sure.
 
 [01:04:41] Stewart Best:  
-Well, you get rapid weather changes. There should be fluctuations in the magnetic poles. There should be changes in the migratory habits of birds,
+Well, you get rapid weather changes. There should be fluctuations in the magnetic poles.
+
+[01:04:46] Art Bell:  
+Mm-hmm.
+
+[01:04:48] Stewart Best:  
+There should be changes in the migratory habits of birds,
 
 [01:04:53] Art Bell:  
-Animals.
+Oh my.
 
-[01:04:55] Stewart Best:  
-Because your magnetic pole is shifting.
+[01:04:54] Stewart Best:  
+Animals, because your magnetic pole is shifting.
 
 [01:04:57] Art Bell:  
 You know, it's strange you should mention that because there have been all these recent stories about- you know what homing pigeons are, right?

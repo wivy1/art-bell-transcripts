@@ -520,16 +520,10 @@ Yeah, I believe that you know, and especially in the biggest cities, that if it 
 Listen, I'm curious on what did you base your prediction last year? In other words, my God, the economy was just ripping along, 13,000 in the Dow, and so forth and so on. How? What did you base that on?
 
 [00:38:17] Caller 10 (Rick):  
-Well, they started the- what really got me is they started with talking about the housing starting to fall out in December, and you could see, you know, everything coming around. You could see that we were in a big bubble. We hit 14,000, and everything was just over the top. You know, people were credited out, everybody was overspending. It was just, you know, writing on the wall, and I believe we're in the end times. So, you know, we've got to falter before the end will come. But before you can talk about this afterwards, but I want to know what you think about the sun because the conditions and the sun's been pretty much dead since the summer of '06.
+Well, they started the- what really got me is they started with talking about the housing starting to fall out in December, and you could see, you know, everything coming around. You could see that we were in a big bubble. We hit 14,000, and everything was just over the top. You know, people were credited out, everybody was overspending. It was just, you know, writing on the wall, and I believe we're in the end times. So, you know, we've got to falter before the end will come. But before- you can talk about this afterwards, but I want to know, what do you think about the sun because the conditions and the sun's been pretty much dead since the summer of '06.
 
 [00:38:56] Art Bell:  
-Okay, I will indeed discuss that, and I have your prediction down. It will be number 7.
-
-[00:39:03] Caller 10 (Rick):  
-Okay.
-
-[00:39:05] Art Bell:  
-All right. Thank you very much. What do I think about the sun? God, here's a headline for you: Sun's power hits new low, may endanger Earth. This is serious stuff. We've never seen anything like it. Those of us who have been watching the sun-and I'm not going to read the story now-I can hear the music in the background. But those of us who watched the sun have never, ever seen anything like what we're seeing right now. It's astounding. There have been no, virtually no sunspots, no new sunspots. It's been dead for months and months and months and months. Historically, I don't think there's ever been a time like this.
+Okay, I will indeed discuss that, and I have your prediction down. It will be number 7, okay? All right. Thank you very much. What do I think about the sun? God, here's a headline for you: Sun's power hits new low, may endanger Earth. This is serious stuff. We've never seen anything like it. Those of us who have been watching the sun-and I'm not going to read the story now-I can hear the music in the background. But those of us who watched the sun have never, ever seen anything like what we're seeing right now. It's astounding. There have been no, virtually no sunspots, no new sunspots. It's been dead for months and months and months and months. Historically, I don't think there's ever been a time like this.
 
 [00:39:51] Art Bell:  
 Good morning, everybody. The sun was mentioned at the end of last hour, and I've got an article here that I want you to hear because this is serious stuff. What it's going to lead to? You're going to notice as you listen to the article if you listen closely and read between the lines, not too far at that, that they're concerned. Even the sun appears headed for a recession, is the way it begins. By the way, this is entitled "Sun's Power Hits New Low May Endanger Earth." Question mark. It's September 24, 2008. National Geographic News, and nothing has changed since that article, which makes it even wilder. The Ulysses space probe has detected fewer sunspots, decreased solar winds, and a weakening magnetic field-the lowest solar activity observed in 50 years, according to NASA. Back in September, now that translates into a shrinking of the heliosphere, the invisible bubble of solar wind that extends beyond Pluto and guards the planets, including ours, from bombardment by cosmic rays. Speaking yesterday, back in September, now at a NASA teleconference, scientists refused to draw conclusions from their observations, especially with respect to whether the changes are influencing Earth's climate. "That area of science is in the realm of speculation at this point," said a researcher at Boston University, Nancy Crooker. She'd be an interesting interview, surely. But David J. McComas of the Southwest Research Institute, who leads one of the experiments on board Ulysses, called the changes significant. This is a whole sun phenomenon. The entire sun is blowing significantly less hard than it was 10 to 15 years ago. He said, over the entire record of sun observations, this is the longest prolonged, he calls it, low pressure that we've observed, some variances in solar activity is normal for the sun, which has a 22-year magnetic cycle and an 11-year sunspot cycle. But McComas said in a statement that researchers have been surprised to find that the solar wind is much less powerful than it has been in previous solar minimums. Despite its name, the solar wind is actually a stream of charged particles expanding out from the sun.
@@ -2650,7 +2644,13 @@ Hello.
 Yes, hello.
 
 [02:24:23] Caller 47 (Nick):  
-Hi, how are you doing? Nick from North Carolina.
+Hi, Art.
+
+[02:24:24] Art Bell:  
+Hi.
+
+[02:24:24] Caller 47 (Nick):  
+How are you doing? Nick from North Carolina.
 
 [02:24:27] Art Bell:  
 Yes, sir.
@@ -2683,7 +2683,13 @@ I'm sorry. A what?
 Blimp crash.
 
 [02:24:53] Art Bell:  
-A blimp crash? Okay, got it. Blimp crash. That's an unusual prediction, to say the least. So, you mean like one of the ones over a sporting event, for example, or?
+Oh, blimp- Okay, got it.
+
+[02:24:56] Caller 47 (Nick):  
+Blimp.
+
+[02:24:56] Art Bell:  
+Blimp crash. Hmm. That's an unusual prediction, to say the least. So, you mean like one of the ones over a sporting event, for example, or?
 
 [02:25:11] Caller 47 (Nick):  
 Yeah, those are my favorite. I think that will happen, probably. Yeah.
@@ -2730,8 +2736,8 @@ Yes,
 [02:26:32] Caller 48:  
 In that effect.
 
-[02:26:34] Art Bell:  
-So we overthrow the government and do what? I mean, you know, I mean, we have a you know a constitution. We have a bill of rights. We have various different parts of government and so forth and so on, and judiciary, and you know, all the rest of it. So, I mean, what would you replace it with? Is what I guess I'm getting at.
+[02:26:33] Art Bell:  
+Uh-huh. So we overthrow the government and do what? I mean, you know, I mean, we have a you know a constitution. We have a bill of rights. We have various different parts of government and so forth and so on, and judiciary, and you know, all the rest of it. So, I mean, what would you replace it with? Is what I guess I'm getting at.
 
 [02:26:53] Caller 48:  
 Well, I just think that people just will you know just create their own government and let the people have their rights, and instead of being, you know, banned by the government, right? So that's just my prediction.

@@ -2522,7 +2522,13 @@ Some pretty rough stuff at Ruby Ridge. Once again, the FBI called in absolutely.
 Well, I don't know the exact details. All I know is that it was another federal agency had him on a some kind of weapons charge, and sent up the U.S. marshals to get him, and things went from bad to worse. I can tell you that when I was in Montana on the Kaczynski situation, we had many, many long hours and many discussions about how to arrest Kaczynski, and we felt that as very strongly as a result of what happened at Ruby Ridge and Waco, that the best way to get Kaczynski and to not and to avoid another Ruby Ridge or Waco, lure him out and mug him when he comes to town, you know, scoop him, lure him out, grab him. There's no reason for a Cecil B. DeMille production here. The guy's going to come out of his cabin. If he doesn't come out, we'll lure him out. We grab him, put him in cuffs.
 
 [02:18:32] Art Bell:  
-Yeah, I take it from the top in the FBI. I'm sure after these two incidences, that message went out, didn't it?
+Yeah, I take it from the-
+
+[02:18:33] Candice DeLong:  
+Detain him while we search his cabin.
+
+[02:18:34] Art Bell:  
+From the top in the FBI. I'm sure after these two incidences, that message went out, didn't it?
 
 [02:18:41] Candice DeLong:  
 Well, I would imagine. That's certainly how we felt, and I was with members of the San Francisco Unabomber Task Force, and that was how we felt. And there also was pressure from headquarters to maybe have the hostage rescue team arrest the Unabomber. Well, I can tell you this: you know, one of FBI agents live for one thing, and it's to arrest someone and put the cuffs on them after a long-term investigation. You don't want to do all the work and then hand it over to somebody else.

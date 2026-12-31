@@ -1174,7 +1174,7 @@ Thank you.
 Just a thought and a response, if I could, by the doctor, Doctor FitzGerald. In the Bible, the lamb was always used kind of as a mediator between humans and God's power, and now we have man creating the lamb. I wonder what your thoughts are on this, and I'll hang up and listen. Thank you.
 
 [01:59:21] Art Bell:  
-Theological question, all
+Theological question, all right?
 
 [01:59:23] Kevin FitzGerald:  
 Actually, you know, this is terrible. But all this week with all this stuff going on, I hadn't thought of it in that way. That's a very interesting juxtaposition of different things. That actually, the first animal that they cloned was a lamb. I mean, the lamb is often used as innocence and purity and all that. You know, the lion lying down with the lamb.

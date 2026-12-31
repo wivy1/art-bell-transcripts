@@ -236,7 +236,7 @@ This is from page 260 in Notes from the Cosmos. The question that I had asked my
 Bending time,
 
 [00:33:48] Gordon-Michael Scallion:  
-So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but very similar feature wise to Native Americans.
+So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Palomar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but very similar feature wise to Native Americans.
 
 [00:35:09] Art Bell:  
 What destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
@@ -278,7 +278,7 @@ What's that?
 The man at the Coral Castle knew and utilized the same technology.
 
 [00:37:50] Gordon-Michael Scallion:  
-Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
+Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw it as a gift to humanity. Westinghouse, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
 
 [00:38:37] Art Bell:  
 In other words, if we can't get a meter on it, we don't want it.
@@ -752,7 +752,7 @@ Really hard. Yes.
 Yeah. So-
 
 [01:29:31] Art Bell:  
-Oh, by the way, Gordon, I meant to mention, it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very, very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
+Oh, by the way, Gordon, I meant to mention, it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very, very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Pahrump, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
 Yeah, I. What one of the things I had said for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.

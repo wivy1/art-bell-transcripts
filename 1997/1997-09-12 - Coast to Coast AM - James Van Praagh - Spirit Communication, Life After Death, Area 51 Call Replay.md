@@ -3078,7 +3078,13 @@ He doesn't mean you're passing over.
 Okay, oh, I know, but I was just like, does will he be waiting for me as I go over?
 
 [02:12:15] James Van Praagh:  
-As hold on, let me think. He has a very funny sense of humor, but he's a dry. He's a very dry sense of humor. Understand what I'm saying? It's a dry wit this man has. Do you understand what I say? When dry wit, he has a dry wit. He's a his sense of humor is very dry. He's a wiseacre, in a sense, but in his dryfooted way. He said, "Your time isn't now. Your time isn't now. Your time." He said, "He's going to have to wait a while, a long time for you. That's a good thing. He's giving me this. He's telling me that when he said I'll be back for you, he meant that he would see you again in the dream state. That he would not. That's what he's talking about. You're going to see him. You're going to have dreams again with him again. Okay.
+As hold on, let me think. He has a very funny sense of humor, but he's a dry. He's a very dry sense of humor. Understand what I'm saying? It's a dry wit this man has. Do you understand what I say? When dry wit, he has a dry wit. He's a his sense of humor is very dry. He's a wiseacre, in a sense, but-
+
+[02:12:39] Caller 10 (Oscar):  
+Yes.
+
+[02:12:39] James Van Praagh:  
+In his dryfooted way. He said, "Your time isn't now. Your time isn't now. Your time." He said, "He's going to have to wait a while, a long time for you. That's a good thing. He's giving me this. He's telling me that when he said I'll be back for you, he meant that he would see you again in the dream state. That he would not. That's what he's talking about. You're going to see him. You're going to have dreams again with him again. Okay.
 
 [02:13:00] Art Bell:  
 So you're not on your way yet. You're not on your way yet.

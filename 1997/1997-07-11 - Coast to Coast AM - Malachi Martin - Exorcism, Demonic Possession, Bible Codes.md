@@ -92,7 +92,13 @@ That's right. That's right. In that sense, yes. That the sometimes puzzles Catho
 So in every sense of the word, you are still officially a priest.
 
 [00:17:21] Malachi Martin:  
-Oh yes, yes, and there's no doubt about that. Whatever the it allows me a certain great latitude, but it also puts restrictions on me because I can't back every political cause I'd like to back because there are limitations on me for that. I'm not supposed to. I don't think priests should be politicking.
+Oh yes, yes, and-
+
+[00:17:23] Art Bell:  
+Okay.
+
+[00:17:24] Malachi Martin:  
+There's no doubt about that whatever. The- it allows me a certain great latitude, but it also puts restrictions on me because I can't back every political cause I'd like to back because there are limitations on me for that. I'm not supposed to. I don't think priests should be politicking.
 
 [00:17:43] Art Bell:  
 That makes me want to ask you about your political views.
@@ -182,13 +188,13 @@ Yes, we are. We are. There's a there is a change taking place, and nobody can fo
 When I interviewed you, Father, oh, gee, it goes back at least a year. A year, maybe a half a year at least. You made a statement that stuck in everybody's mind. You said, "This spring, watch the skies." That's right. Now, there was a most remarkable event over Phoenix, Arizona. Most remarkable, something gigantic hovered over that city, to the point where Frances Barwood, one of the council women in Phoenix, called for an investigation, a gigantic hubbub. There have been things seen all throughout this spring in our skies that we normally do not see. I wouldn't characterize them as alien spaceships or devils or weather inversions or flares or anything else. Something is going on.
 
 [00:25:05] Malachi Martin:  
-But there were these extraordinary phenomena.
+But there were these extraordinary phenomena, huh?
 
 [00:25:10] Art Bell:  
 Yes.
 
 [00:25:11] Malachi Martin:  
-Well, I'm very glad you've told me that because nobody else did. Nobody brought it to my attention. What I used to say, and it still holds retroactively, that if between the end of winter '97 and the end of spring '97, there were such signs in the skies. Then that heralded something very, very awesome, and something awesome and therefore fearful in within say six or nine months of that time. Certainly before winter of 1998 is over, and probably before this calendar year '97 is over. And I still say it,
+Well, Art, I'm very glad you've told me that because nobody else did. Nobody brought it to my attention. What I used to say, and it still holds retroactively, that if between the end of winter '97 and the end of spring '97, there were such signs in the skies. Then that heralded something very, very awesome, and something awesome and therefore fearful in within say six or nine months of that time. Certainly before winter of 1998 is over, and probably before this calendar year '97 is over. And I still say it,
 
 [00:26:05] Art Bell:  
 Father. You said you worked extensively on the Dead Sea Scrolls. How much of the information in the Dead Sea Scrolls is now not public, and will it ever be? And what do the Dead Sea Scrolls reveal?
@@ -716,7 +722,7 @@ That's right.
 You're still doing exorcisms.
 
 [01:03:13] Malachi Martin:  
-Oh yes, at the present moment, it's usually directive. That is, that I'm in charge of an exorcism. I'm not usually doing it myself. I don't need to because there are two or three going on at the same time, and I decide what must be done. Interview the people, and assign it, and then observe, and at times step in to correct something. Goes on continuously. Since I started this work in the United States, but since 1970, and it's now 1997, 98, coming into it,
+Oh yes, at the present moment, it's usually directive. That is, that I'm in charge of an exorcism. I'm not usually doing it myself. I don't need to because there are two or three going on at the same time, and I decide what must be done. Interview the people, and assign it, and then observe, and at times step in to correct something. It goes on continuously because they- Since I started this work in the United States, and that's about since 1970, and it's now 1997, 98, coming into it,
 
 [01:03:56] Art Bell:  
 Yes,

@@ -1376,10 +1376,22 @@ Well, if somebody listening for the first time tonight is fascinated and many ar
 Well, I think "Labored Journey to the Stars" is the comprehensive briefing book that will get you from zero to 65 miles an hour in the world of UFO reality.
 
 [02:06:15] Art Bell:  
-Labored Journey to the Stars. That would be available on Amazon and.
+Labored Journey to the Stars. That would be available on Amazon and so forth?
 
 [02:06:20] Richard Boylan:  
-Well, that one is self published, so I am the principal source for that one. The other two are commercially published.
+Well, that one is self published, so I am the
+
+[02:06:23] Art Bell:  
+Oh.
+
+[02:06:23] Richard Boylan:  
+Principal source for that one.
+
+[02:06:25] Art Bell:  
+Well, then-
+
+[02:06:25] Richard Boylan:  
+The other two are commercially published.
 
 [02:06:27] Art Bell:  
 Where and how? On your website, I guess.

@@ -237,7 +237,13 @@ It is something. It's a fine piece of video, very fine piece of video.
 All right, listen. You've got a new book that, or a book you just completed, right?
 
 [00:32:26] Whitley Strieber:  
-Just completed. Now, folks, it is not out yet because there's a lag time in publishing. But I will be publishing pieces of it in the subscriber section of my website over the next year, and we'll build a website for it. It's called The Grays, and it is basically everything I think might be true about that phenomenon and the way it may or may not impact us. Written like I wrote Majestic in the form of fiction, which is I think fact related, but I have I can't prove it, and I can't document it. And there's also another thing. There's a lot of kind of intuitive stuff that I've got in me from all the years of kind of being out on this particular edge that I can't put down in a book of fact. And I'm not apologizing for my book anyway, in any way. But suffice to say, this is my statement about the Grays.
+Just completed. Now, folks, it is not out yet because there's a lag time in publishing. But I will be publishing pieces of it in the subscriber section of my website over the next year, and we'll-
+
+[00:32:36] Art Bell:  
+Oh.
+
+[00:32:36] Whitley Strieber:  
+It'll build a website for it. It's called The Grays, and it is basically everything I think might be true about that phenomenon and the way it may or may not impact us. Written like I wrote Majestic in the form of fiction, which is I think fact related, but I have I can't prove it, and I can't document it. And there's also another thing. There's a lot of kind of intuitive stuff that I've got in me from all the years of kind of being out on this particular edge that I can't put down in a book of fact. And I'm not apologizing for my book anyway, in any way. But suffice to say, this is my statement about the Grays.
 
 [00:33:21] Art Bell:  
 Whitley. What are the Grays? What is your best guess? What are we dealing with when we talk about the Grays? What are they?

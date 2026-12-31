@@ -3185,7 +3185,13 @@ To the second part, no. To the first part, I guess that's kind of difficult to a
 Okay, that's always been a very center point of what I believe in, and it seems today that the traditional Mass- and I used to attend Father Alfred Kunz's Masses in Dane, Wisconsin. He was recently murdered in the last six months, and it has not been solved yet. And he was very strong on the theology and the belief in the traditional Catholic Mass, and that today's Mass is very corrupting and is actually not what Christ had endeared for us to believe in. And that's why I wanted to know what Father believed in as far as which version of the Mass he said.
 
 [03:11:54] Charles L. Moore:  
-Well, let me put it to you here this way: what I do, I said, is to go to the root of the matter, to find out exactly what's happening in the consecration of the Mass, and what exactly do we mean by the body and blood of Christ. Now this is very difficult because the concept of the Mass that we generally get in catechism is very Pauline, and very affected by what I call idolatrous notions. Now the point is that we go back to the idea that everything is made of spirit, and that somehow what we're doing here, in communion, most people think communion is with Christ, and of course it is, but the communion we're after is with the Father. It is the communion with God, the Creator, which we are really after, and this is what Christ facilitates for us by the consecration of the Mass. Okay?
+Well, let me put it to you here this way: what I do, I said, is to go to the root of the matter, to find out exactly what's happening in the consecration of the Mass, and what exactly do we mean by the body and blood of Christ. Now this is very difficult because the concept of the Mass that we generally get in catechism is very Pauline, and very affected by what I call idolatrous notions. Now the point is that we go back to the idea that everything is made of spirit, and that somehow what we're doing here, in communion, most people think communion is with Christ, and of course it is.
+
+[03:12:43] Caller 26 (Matt):  
+Right, and that-
+
+[03:12:45] Charles L. Moore:  
+But the communion we're after is with the Father. It is the communion with God, the Creator, which we are really after, and this is what Christ facilitates for us by the consecration of the Mass. Okay?
 
 [03:13:00] Caller 26 (Matt):  
 Okay.

@@ -419,16 +419,19 @@ The fuss will service.
 Yeah, the fuss.
 
 [00:17:16] Art Bell:  
-I've got you
+I've got you.
 
 [00:17:17] David John Oates:  
-Over the death of Princess.
+Over the death of Princess Di.
 
 [00:17:19] Art Bell:  
 Right, let me hear that again.
 
+[00:17:20] Queen Elizabeth II (recording):  
+The fuss-
+
 [00:17:21] David John Oates:  
-Fuss, sorry.
+Sorry?
 
 [00:17:22] Art Bell:  
 Let me hear it again.
@@ -809,7 +812,13 @@ No, I have not done any about that. I
 That's one to watch for.
 
 [00:34:29] David John Oates:  
-To do, but I haven't done reversals on them yet. I've got a reversal on Clinton where he talked about his balance budget. Did I play that on your program when he announced balance budget? And he indicates that the balance budget is not real; it's a fake. It's a well, he to use his own words. See the fake.
+To do, but I haven't done reversals on them yet. I've got a reversal on Clinton where he talked about his balance budget. Did I play that on your program when he announced
+
+[00:34:40] Art Bell:  
+Not sure.
+
+[00:34:41] David John Oates:  
+Balanced budget? And he indicates that the balance budget is not real; it's a fake. It's a well, he to use his own words. See the fake.
 
 [00:34:53] Art Bell:  
 Well, I don't need a reversal to know that, but it would nevertheless be interesting to hear it from his very own reversed mouth.

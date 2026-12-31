@@ -413,7 +413,7 @@ Oh, was he? He was also a lawyer.
 Yes, absolutely. And in fact, astronomy is one of the fields. Radio, as you know, as a ham operator, is another one of the fields in which amateurs, serious amateurs, can make serious contributions. There's no limit to the number of asteroids, minor planets, comets that have been discovered by amateurs. Variable star work significantly has been done by largely by amateurs. You can have a telescope or a tower in your backyard, but there are no amateur nuclear physicists because you can't have a reactor in your backyard.
 
 [00:48:27] Art Bell:  
-Quite correct. Hopefully not. Well, all right, professor. You believe that there are multiple, well, I guess dimensions. I talked to people like Dr. Kaku, Michio Kaku, yes, Kaku, and he is convinced there are as many as 11, perhaps more, dimensions. That do do is it proper to think that they coexist with us in the same space, or how do we think of how should we think of these other dimensions? It's hard to wrap your mind around.
+Quite correct. Hopefully not. Well, all right, professor. You believe that there are multiple, well, I guess dimensions. I talked to people like Dr. Kaku, Michio Kaku, yes, Kaku, and he is convinced there are as many as 11, perhaps more, dimensions. That do do is it proper to think that they coexist with us in the same space, or how do we think of how should we think of these other dimensions? It's hard to wrap your mind around another dimension.
 
 [00:49:01] M. R. Franks:  
 We must think of them as parallel universes. But what I'd like to do, Art, with your permission, is talk a little bit this half hour about where we're going. Then, perhaps in the second half hour, explain the traditional parallel universe theory.
@@ -1607,7 +1607,13 @@ Well, she would sell. She was unquestionably a person who had great powers, and 
 So. I'm well. Gee, what are the things we want? Good health. I might have a bad heart, and so I could go to her and I could pay her and I could say I need my heart repaired. I'm giving a pretty extreme example here, but I suppose I could say I want a new television or I want a new car. I want a raise. I want to be the boss. I want to be the head of my corporation. I don't know something material in life like that, and they could pay the money, and she could produce.
 
 [02:05:01] M. R. Franks:  
-She had a pretty good track record of producing. The and I don't have a problem with the spell being for good, such as for good health or a good heart or even prosperity.
+She had a pretty good track record of producing. The and I don't have a problem with the spell being for good, such as for good health or a good heart or
+
+[02:05:14] Art Bell:  
+Yes.
+
+[02:05:15] M. R. Franks:  
+Even prosperity.
 
 [02:05:17] Art Bell:  
 Prosperity is a little on the edge there.

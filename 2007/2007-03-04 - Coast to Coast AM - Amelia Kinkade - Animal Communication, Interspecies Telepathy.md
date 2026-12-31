@@ -196,7 +196,13 @@ I just wanted- I, for years I have wanted to relate a story to you. In 1994, I h
 Okay, what was it?
 
 [00:28:37] Caller 3 (Tom):  
-Well, around midnight, I woke up to my father standing outside my door. I was in high school, and he asked me if I was ready. And I was getting dressed. I said, "Yeah." And we went outside, climbed into a vehicle, and began driving into a desert north of town. Along the way, it was about a four-mile journey to get to the desert. Along the way, there were many vehicles all traveling in the same direction. We got out into the desert, parked the truck, and I was more concerned looking around to see if I'd recognize anybody, because this is a town that I grew up in. My been here for a long time. Didn't recognize anybody. Everybody was kind of making their way over to a staircase that led up into the belly of a massive ship in the desert north of town. Here, there's many pretty deep bowls and canyons. It's all bentonite.
+Well, around midnight, I woke up to my father standing outside my door. I was in high school, and he asked me if I was ready. And I was getting dressed. I said, "Yeah." And we went outside, climbed into a vehicle, and began driving into a desert north of town. Along the way, it was about a four-mile journey to get to the desert. Along the way, there were many vehicles all traveling in the same direction. We got out into the desert, parked the truck, and I was more concerned looking around to see if I'd recognize anybody, because this is a town that I grew up in. My been here for a long time. Didn't recognize anybody. Everybody was kind of making their way over to a staircase that led up into the belly of a massive ship in the desert north of town here.
+
+[00:29:43] Art Bell:  
+Hmm.
+
+[00:29:44] Caller 3 (Tom):  
+There's many pretty deep bowls and canyons. It's all bentonite clay-based.
 
 [00:29:50] Art Bell:  
 Yeah, where are you actually?
@@ -1334,13 +1340,13 @@ Is it because, Amelia, because they don't have the busyness that we humans have 
 No, I think ours our abilities are that strong. We have our abilities shamed out of us in Western culture and in our modern world, we were taught that we're not supposed to be able to communicate with animals. We're not supposed to trust our intuition, so we're constantly second guessing ourselves.
 
 [02:17:29] Art Bell:  
-Well, exactly, but they do have a lead on us. In that, while I'm sure they have little daily concerns, they don't have the kind of lineup of to do things that human beings have. Or maybe I'm.
+Well, exactly, but they do have a lead on us. In that, while I'm sure they have little daily concerns, they don't have the kind of lineup of to do things that human beings have. Or maybe I'm all wrong.
 
 [02:17:44] Amelia Kinkade:  
 Oh, we are their to do list. We are their main concern. They're focused on us.
 
 [02:17:51] Art Bell:  
-Ah, okay.
+Ah, okay. There you go.
 
 [02:17:52] Amelia Kinkade:  
 And how much they love us. That's all they think about all day.

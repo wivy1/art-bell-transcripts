@@ -3248,7 +3248,13 @@ Yes, Laura.
 And I was just calling in regards to your question about the nuclear weapon.
 
 [02:05:46] Art Bell:  
-Sure. If you had your own personal nuke.
+Sure.
+
+[02:05:46] Caller 43 (Laura):  
+And-
+
+[02:05:46] Art Bell:  
+If you had your own personal nuke.
 
 [02:05:48] Caller 43 (Laura):  
 No, I don't have my own personal nuke.

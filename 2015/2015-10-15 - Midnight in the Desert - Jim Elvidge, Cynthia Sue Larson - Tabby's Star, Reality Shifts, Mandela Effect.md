@@ -1469,7 +1469,13 @@ It was really upsetting. I mean, I left there and I was very, very upset. And ac
 Doctor, I don't know. I it doesn't get any better than that, does it?
 
 [02:12:44] Cynthia Sue Larson:  
-No, I think this is pretty good. And there's a similar story that I share. Not a-
+No.
+
+[02:12:44] Caller 9:  
+How can it-
+
+[02:12:45] Cynthia Sue Larson:  
+I think this is pretty good. And there's a similar story that I share. Not a-
 
 [02:12:48] Art Bell:  
 Hold on, caller. Hold on, caller. Hold on, caller.

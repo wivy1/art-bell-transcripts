@@ -1712,13 +1712,13 @@ Okay, well, anyways, the theory I got is that okay in Mexico City they have like
 Yes.
 
 [02:20:38] Caller 26 (Rob):  
-Okay, and in Virginia, is there a lot of coal mining there?
+Okay, and in Virginia, is there a lot of coal mining there, or-
 
 [02:20:42] Art Bell:  
-West Virginia, yes. Okay,
+West Virginia, yes. Mm-hmm.
 
 [02:20:44] Caller 26 (Rob):  
-And then in Nevada, they do a lot of testing.
+Okay, and then in Nevada, they do a lot of testing.
 
 [02:20:46] Art Bell:  
 Yes.

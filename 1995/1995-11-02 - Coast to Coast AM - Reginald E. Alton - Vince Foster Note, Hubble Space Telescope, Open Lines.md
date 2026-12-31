@@ -1211,13 +1211,13 @@ I know. Actually, you've had quite a series of them, and you are part of the Rin
 Yeah, no doubt. Anyways, the one thing that I think probably was most intriguing and a question that was, I mean, first of all, I was just totally mesmerized with Richard C. Hoagland's account of the tetra dehydro dehydro physics.
 
 [01:17:03] Art Bell:  
-Tetrahedral,
+Tetrahedral.
 
 [01:17:04] Caller 14 (Jeff):  
-Yeah. Tetrahedral,
+Yeah.
 
-[01:17:06] Art Bell:  
-There you go.
+[01:17:05] Art Bell:  
+Tetrahedral. There you go.
 
 [01:17:06] Caller 14 (Jeff):  
 And following through on with what was happening in Dayton, Ohio, at Wright-Patt, you know, and I kept kind of like thinking, well, you know, you're right. Nobody's said anything on the news. They're being real secretive about the gentleman and coming, as you had mentioned, that they might go down for that long elevator ride to see what is actually going on.

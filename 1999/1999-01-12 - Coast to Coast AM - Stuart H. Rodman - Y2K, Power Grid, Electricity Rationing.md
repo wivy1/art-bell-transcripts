@@ -1784,7 +1784,13 @@ For people who think it can't happen here.
 Yeah. Well. Right. We may not have the time right now to do that. So just let me ask you, what are you doing personally? What are you doing?
 
 [01:30:46] Stuart H. Rodman:  
-Okay, I think it's prudent. I personally intend to make sure that, at the very least, that we have provisions on hand, let's say on our property, to get us through what I believe-and this is my own opinion-four, maybe five days of hardship at a time. And I say this because I believe a couple of things based on the research that I've done. One is that's a long period of time to be in the dark, based on the way that I see this evolving. But also, I have chosen not to talk about this in great detail tonight. But I also have other lines of research which show that our state and probably most of the states in the country are planning to have emergency management crews on the street after a relatively short period of time, if there should be some kind of a catastrophic breakdown.
+Okay, I think it's prudent. I personally intend to make sure that, at the very least, that we have provisions on hand, let's say on our property, to get us through what I believe-and this is my own opinion, I'm not-
+
+[01:31:02] Art Bell:  
+That's fine.
+
+[01:31:03] Stuart H. Rodman:  
+Four, maybe five days of hardship at a time. And I say this because I believe a couple of things based on the research that I've done. One is that's a long period of time to be in the dark, based on the way that I see this evolving. But also, I have chosen not to talk about this in great detail tonight. But I also have other lines of research which show that our state and probably most of the states in the country are planning to have emergency management crews on the street after a relatively short period of time, if there should be some kind of a catastrophic breakdown.
 
 [01:31:43] Art Bell:  
 Well, I do know the Canadian government is making tremendous preparation.

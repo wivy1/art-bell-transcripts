@@ -1973,14 +1973,20 @@ Yeah, and you know what else?
 [02:58:38] Caller 11 (Carl):  
 And the book,
 
-[02:58:40] Art Bell:  
-The book, the book deal.
+[02:58:38] Art Bell:  
+I'm- the book, the book deal.
 
 [02:58:41] Caller 11 (Carl):  
-The book,
+The book.
 
 [02:58:41] Art Bell:  
-the $300,000. The book, $300,000 book deal is what I've heard. I don't know if that's true or not, but
+The $300,000-
+
+[02:58:42] Caller 11 (Carl):  
+It's always a book.
+
+[02:58:43] Art Bell:  
+$300,000 book deal is what I've heard. I don't know if that's true or not, but
 
 [02:58:47] Caller 11 (Carl):  
 Well, I still can't believe Monica hasn't taken the five mil yet.

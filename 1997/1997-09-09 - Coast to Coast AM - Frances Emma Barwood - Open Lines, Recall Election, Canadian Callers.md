@@ -410,10 +410,16 @@ Coming down from above. You've never seen that?
 No.
 
 [00:38:45] Art Bell:  
-Horrible, horrible. So that's a big swear. All right. Okay. All right.
+Horrible, horrible. So that's a big swear. All right.
+
+[00:38:49] Caller 6 (Debbie):  
+Okay.
+
+[00:38:49] Art Bell:  
+We'll see. Thanks.
 
 [00:38:50] Caller 6 (Debbie):  
-Bye.
+All right. Bye.
 
 [00:38:51] Art Bell:  
 Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First-time caller line, you're on the air. Hi.
@@ -1268,10 +1274,10 @@ So you folks in Canada have your own problems.
 Oh yeah, more than enough. Anyway, this tree was cut down by this guy who left sort of a Unabomber type note, he even identified himself.
 
 [01:37:44] Art Bell:  
-Oh, there's a great great pro environmental thing to do. Yeah,
+Oh, there's a great great pro environmental thing to do. Cut down the tree.
 
-[01:37:49] Caller 16 (Bob):  
-Yeah. Anyway, he was charged with it, and he said he was going to paddle his kayak to his court appointment.
+[01:37:48] Caller 16 (Bob):  
+Yeah. Yeah. Anyway, he was charged with it, and he said he was going to paddle his kayak to his court appointment.
 
 [01:37:57] Art Bell:  
 To his court appointment?
@@ -3002,7 +3008,13 @@ Quebec City.
 Quebec City.
 
 [02:35:12] Caller 31:  
-The second time I phoned you, so I'll try to make it quick, but interesting. All right. All right. About time travel. You had the time traveler line open in early summer.
+The second time I phoned you, so I'll try to make it quick, but interesting.
+
+[02:35:18] Art Bell:  
+All right.
+
+[02:35:18] Caller 31:  
+All right. About time travel. You had the time traveler line open in early summer.
 
 [02:35:25] Art Bell:  
 That's right.
@@ -3011,7 +3023,13 @@ That's right.
 And you had the pilot, supposed pilot.
 
 [02:35:31] Art Bell:  
-Oh yes. It was real good. You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line?
+Oh yes.
+
+[02:35:32] Caller 31:  
+It was real good.
+
+[02:35:33] Art Bell:  
+You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line?
 
 [02:35:41] Caller 31:  
 Well, that's great. The I'll be listening in for tomorrow to find out about that. But the pilot is not the guy who flew in Area 51. I'm not talking about that. I'm talking about the time pilot, who is constantly improving on the future.
@@ -3701,7 +3719,13 @@ Some he keeps, some he spays and neuters, and then you know tags them, you know,
 Why does he do that?
 
 [02:58:28] Caller 38 (Bob):  
-Well, you have it's like three pages because the dog senses these cats, and they're he goes chases them, and they're just not they're special cats like blind or they have brain tumors and stuff. And this man was kind of hurt with like at in his garage, he was injured, and like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers $6,000, including one check for $1,500 from Cher.
+Well, you have it's like three pages because the dog senses these cats, and they're he goes chases them, and they're just not they're special cats like blind or they have brain tumors and stuff. And this man was kind of hurt with like at in his garage, he was injured,
+
+[02:58:56] Art Bell:  
+Yeah.
+
+[02:58:56] Caller 38 (Bob):  
+And like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers $6,000, including one check for $1,500 from Cher.
 
 [02:59:21] Art Bell:  
 Wow.

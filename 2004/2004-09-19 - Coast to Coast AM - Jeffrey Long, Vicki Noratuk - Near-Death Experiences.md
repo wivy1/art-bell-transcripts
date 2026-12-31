@@ -329,13 +329,13 @@ Immeasurable time. I'm beginning to believe there is indeed you know perhaps a d
 Yeah, it's a good point. And the thing is, when you go to the other side, I mean, what does it matter? What is a moment? What is 1,000 years? What is 1 million years? And what is forever? Is it all the same thing?
 
 [00:30:50] Art Bell:  
-Maybe
+Maybe.
 
 [00:30:51] Caller 7 (Mike):  
-You might just experience hell for a few flashes or a few minutes or whatever, which may be forever. I mean,
+You might just experience hell for a few flashes or a few minutes or whatever, which may be forever. I mean, what's the difference?
 
 [00:30:57] Art Bell:  
-Can you in your mind? Can you contemplate forever? Can you contemplate infinity?
+Can you- can you in your mind, can you contemplate forever? Can you contemplate infinity?
 
 [00:31:05] Caller 7 (Mike):  
 You know, if I think of it in early terms, I'm not able to do it. But if I think of it in terms of now and that now never ends, then I can contemplate it somehow. It's like a now that never ends.

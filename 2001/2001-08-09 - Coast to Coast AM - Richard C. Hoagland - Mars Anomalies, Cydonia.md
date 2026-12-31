@@ -1241,7 +1241,19 @@ There are huge problems with that model, and we don't have time to get into them
 Sure.
 
 [00:55:25] Richard C. Hoagland:  
-That, in fact, life on Earth began because it was seeded from outer space, and he at a conference in England recently, in the last couple three days, stood up and pointed to an experiment that I guess he was involved in, involving a stratospheric balloon that was lofted up to like 40, 45 miles, something like that. And up to such an altitude where there should not be any living anything from the ground, not get up above the-
+That, in fact, life on Earth began because it was seeded from outer space, and he at a conference in England recently, in the last couple three days, stood up and pointed to an experiment that I guess he was involved in, involving a stratospheric balloon that was lofted up to like 40, 45 miles, something like that. And sample-
+
+[00:55:46] Art Bell:  
+Up to such an altitude where there should not be any living organisms.
+
+[00:55:49] Richard C. Hoagland:  
+Anything from the ground.
+
+[00:55:50] Art Bell:  
+From the ground.
+
+[00:55:51] Richard C. Hoagland:  
+Not get up above the-
 
 [00:55:53] Art Bell:  
 Is that a reasonable tenet?

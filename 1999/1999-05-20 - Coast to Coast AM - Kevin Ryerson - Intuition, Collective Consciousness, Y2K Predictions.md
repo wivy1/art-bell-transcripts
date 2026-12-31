@@ -158,7 +158,13 @@ Go directly back onto the street. You know.
 I know.
 
 [00:23:01] Kevin Ryerson:  
-And then all this is just all these funds are just used to supply to start the whole cycle all over again. And it almost would be a comedy if it didn't have such tragic consequences. And the thing that's startling about that is, like M. Scott Peck wrote a book called "The People of the Lie." You were talking about the presidential nose a little earlier, before everyone-
+And then all this is just all these funds are just used to supply to start the whole cycle all over again.
+
+[00:23:07] Art Bell:  
+Wow.
+
+[00:23:08] Kevin Ryerson:  
+And it almost would be a comedy if it didn't have such tragic consequences. And the thing that's startling about that is, like M. Scott Peck wrote a book called "The People of the Lie." You were talking about the presidential nose a little earlier, before everyone-
 
 [00:23:28] Art Bell:  
 Actually the engorgement of noses of those who lie. Apparently, scientifically now proven.

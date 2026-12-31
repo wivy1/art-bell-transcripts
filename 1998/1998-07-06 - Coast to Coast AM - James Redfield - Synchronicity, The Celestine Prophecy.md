@@ -1943,7 +1943,7 @@ I am from Germany, so.
 All right, then you will enjoy it. Take care.
 
 [02:34:35] Caller 18:  
-Okay, bye bye.
+I will. Okay, bye bye.
 
 [02:34:36] Art Bell:  
 Bye bye. Wildcard line, you're on the air. Hi.

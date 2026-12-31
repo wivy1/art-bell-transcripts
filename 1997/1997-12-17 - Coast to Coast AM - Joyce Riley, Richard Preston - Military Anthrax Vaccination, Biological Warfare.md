@@ -583,10 +583,10 @@ Right.
 And look for The Cobra Event, and you'll find my email address. And go ahead and send me email.
 
 [01:01:33] Art Bell:  
-All right, my webmaster, I'm sure, is listening, so he will get the specific address for The Cobra Event, and
+All right, my webmaster, I'm sure, is listening, so he will get the specific address for The Cobra Event, and-
 
 [01:01:41] Richard Preston:  
-Also go to `amazon.com` where you can find a lot about The Cobra Event.
+And also go to `amazon.com` where you can find a lot about The Cobra Event.
 
 [01:01:45] Art Bell:  
 Okay, but Random House has a specific area for The Cobra Event.

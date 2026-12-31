@@ -236,10 +236,16 @@ All right. No matter what we believe about what's going on with respect to Mir r
 Well, what I was trying to say earlier is that we had actual human beings calling NASA headquarters and Ames and JPL on the phone, trying to get press, you know, representatives, public affairs officers, to answer the simple question: Did it work? And no one could be reached by phone.
 
 [00:37:14] Art Bell:  
-Nobody could talk. And
+Nobody could talk, huh?
 
 [00:37:16] Richard C. Hoagland:  
-The fact that people like John Holliman and others are totally tied up and now preoccupied by, you know, forthrightly. I mean, they definitely should have their concerns: the safety of these three men,
+And the fact that people like John Holliman and others are totally tied up and now preoccupied by, you know, forthrightly. I mean, they definitely should have their concerns:
+
+[00:37:26] Art Bell:  
+Sure.
+
+[00:37:26] Richard C. Hoagland:  
+The safety of these three men,
 
 [00:37:27] Art Bell:  
 Sure.

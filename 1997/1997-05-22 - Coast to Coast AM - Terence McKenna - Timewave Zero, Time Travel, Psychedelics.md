@@ -752,13 +752,13 @@ And the rest of the history of the universe occurs in a few milliseconds. It's s
 Wow! Is that then the moment when the human race, in effect, joins those that we can temporarily now visit only with something like DMT?
 
 [01:19:11] Terence McKenna:  
-Or that the human race joins those who have passed over into the great beyond, or both? That's what I think it is.
+Or that the human race joins those who have passed over into the great beyond, or both? That's what I think it is. I mean-
 
 [01:19:20] Art Bell:  
-Are they one and the same in your view, or
+Are they one and the same in your view, or-
 
 [01:19:23] Terence McKenna:  
-They may be? I thought that you know these DMT creatures. What are they? And the conservative position, since we know there are human beings, is they must be some kind of human being. But what kind? And the only answer I can come up with is souls. I mean, I resisted this, but is it possible that shamans have been using plants to peer into the great beyond, and that there is a kind of ecology of souls out there? When you ask the shaman, they say, "Well, you weren't listening. We told you we did it with ancestor magic." Say, "Oh, I get it. An ancestor. An ancestor is actually a dead person."
+They may be. I thought that you know these DMT creatures. What are they? And the conservative position, since we know there are human beings, is they must be some kind of human being. But what kind? And the only answer I can come up with is souls. I mean, I resisted this, but is it possible that shamans have been using plants to peer into the great beyond, and that there is a kind of ecology of souls out there? When you ask the shaman, they say, "Well, you weren't listening. We told you we did it with ancestor magic." Say, "Oh, I get it. An ancestor. An ancestor is actually a dead person."
 
 [01:20:10] Art Bell:  
 Oh, absolutely, absolutely fascinating, Terence. Listen to me. We're at the top of the hour. Go take a 10 or 12 minute break, and when we come back, we're going to talk about souls because I've got some recent, really incredible news about souls, and you're just the right guy to comment on that. And don't worry, folks, we will get the lines open. Terence, rest.
@@ -1132,10 +1132,16 @@ Well, we can say something. We've already said it's right behind your eyebrows, 
 Nor would you want me to, sir, because then you might not hear me anymore. However, it's on the internet. Look, it's a lot less dangerous than a lot of the other crap on the internet, building missiles and bombs and all the rest of that. So,
 
 [01:53:14] Caller 5:  
-Can you? Well, can I ask this? Can you get
+Can you- Well, can I ask this? Can you give me an idea of-
 
 [01:53:15] Art Bell:  
-Use a search engine?
+Use a search-
+
+[01:53:16] Caller 5:  
+What I- what I-
+
+[01:53:17] Art Bell:  
+Use a search engine.
 
 [01:53:19] Caller 5:  
 Right.

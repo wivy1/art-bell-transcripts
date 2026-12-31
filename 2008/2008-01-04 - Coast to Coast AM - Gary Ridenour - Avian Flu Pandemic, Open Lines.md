@@ -890,10 +890,16 @@ One of the fears is is that this may become the predominant flu for the next 10 
 I see.
 
 [01:12:31] Gary C. Ridenour:  
-And may keep coming in back and forth. And that in 1918, they did note that they started making people in the United States wear a cloth mask, and to they didn't have funerals. They didn't want people to get together. They stopped meetings and parades and everything. And they found out that the virus came into a town with a horrible death rate, and within a week to 10 days, it was gone. And so, like I said in my book, is the best theory is that if you can stay indoors for 10 days and stay away from everybody, you got a good chance of surviving it. At least
+And may keep coming in back and forth. And that in 1918, they did note that they started making people in the United States wear a cloth mask, and to they didn't have funerals. They didn't want people to get together. They stopped meetings and parades and everything. And they found out that the virus came into a town with a horrible death rate, and within a week to 10 days, it was gone. And so, like I said in my book, is the best theory is that if you can stay indoors for 10 days and stay away from everybody, you got a good chance of surviving it. It will move on then.
 
-[01:13:14] Art Bell:  
-At least the first wave, but then another wave.
+[01:13:12] Art Bell:  
+At least, at least the first-
+
+[01:13:15] Gary C. Ridenour:  
+First wave.
+
+[01:13:16] Art Bell:  
+But then another wave.
 
 [01:13:18] Gary C. Ridenour:  
 There's a possibility of another wave. The problem is is that the damage to the infrastructure will be we'll lose power first, electrical power, and because electricity brokered every day, and the brokers will be dead, sick, or not be able to get to work, or they'll be staying home with their kids because the schools will all be closed, and the people that deliver the fuel or run the plants won't be there, and so you know we'll get a rolling blackout that'll take out most of the country, and from there, then you know communication goes down.
@@ -1052,10 +1058,16 @@ And can actually blow a virus 10 or 15 feet.
 Yes, but again, there is a difference between. If you look at AIDS, for example, I believe it is well generally known. It is only spread by bodily fluids, intravenous drug users, that sort of thing. But bodily fluids, right?
 
 [01:27:15] Gary C. Ridenour:  
-It is because the virus has a very, very tight temperature range. Okay, it can only stay very close to 98.6 degrees. So if I had AIDS and I licked a glass and handed it to someone else before it got to them, the temperature would already been dropping. The virus would be dead. But when it was transmitted from inside of a human to the inside of another human being, the temperature drop never occurred.
+It is because the virus has a very, very tight temperature range. Okay, it can only stay very close to 98.6 degrees. So if I had AIDS and I licked a glass and handed it to someone else before it got to them, the temperature would already been dropping. The virus would be dead. But when it was transmitted from inside of a human to the inside of another human being, the temperature drop never occurred. So-
 
 [01:27:46] Art Bell:  
-Okay. Okay. So what about a sneeze, for example? And this particular bird flu, or maybe we ought to talk about the 1918 variety. I'm sure they've done lots of testing on that. How long does it live?
+Okay.
+
+[01:27:46] Gary C. Ridenour:  
+That's the problem.
+
+[01:27:47] Art Bell:  
+Okay. So what about a sneeze, for example? And this particular bird flu, or maybe we ought to talk about the 1918 variety. I'm sure they've done lots of testing on that. How long does it live?
 
 [01:28:01] Gary C. Ridenour:  
 That's the problem. Current research on this virus under optimal conditions, let's say if it is in bird droppings and the temperature stays fairly warm, let's say in the mid 60s or 70s, 39 days.
@@ -1196,7 +1208,7 @@ You know, and in the meantime, the Germans lost so many people from the flu that
 What kind of quarantines do you imagine we would see if we begin to see the real human-to-human transmission? Obviously, the whole world is going to be concerned, and they're going to take pretty draconian steps, I would think, very quickly.
 
 [01:36:39] Gary C. Ridenour:  
-Yeah, I would say that international flights are over. Anywhere where people are gathered together, such as schools, universities, sporting events like baseball games, football games. All of those things will be gone.
+Yeah, I would say that international flights are over. Professional- anywhere where people are gathered together, such as schools, universities, sporting events like baseball games, football games. All of those things will be gone.
 
 [01:36:58] Art Bell:  
 So, in other words, this is pretty important because a lot of us do a lot of world travel. So, you could be in Europe, you could be in Asia, and it would be it would break out somewhere. And you're telling me they would stop all international flights, meaning you'd never get home.
@@ -1868,7 +1880,7 @@ Oh, hey, Art and Doctor Gary, how are you?
 Good. How are you?
 
 [02:21:23] Caller 24:  
-I'm real sick. I'm a Vietnam veteran. I don't know if you're aware of this, but there's 26 million vets. 10% of the vets have hepatitis C, and of the 10%, that's 2.6 million. 70% are Vietnam vets, and the age range most affected is 50 to 59, and it's the leading cause of a liver transplant. And last 11 years, I've woken up every day like with the flu and a hangover, and I guess the next step is going to be a liver transplant, and that doesn't really look appealing. And you know, the AIDS people are trying to keep hepatitis C as a STD where it's really not, and they're trying to take the funding away. And there's been no effort. Hepatitis C became hepatitis C in 19.
+I'm real sick. I'm a Vietnam veteran. I don't know if you're aware of this, but there's 26 million vets. 10% of the vets have hepatitis C, and of the 10%, that's 2.6 million. 70% are Vietnam vets, and the age range most affected is 50 to 59, and it's the leading cause of a liver transplant. And for the last 11 years, I've woken up every day like with the flu and a hangover, and I guess the next step is going to be a liver transplant, and that doesn't really look appealing. And you know, the AIDS people are trying to keep hepatitis C as a STD where it's really not, and they're trying to take the funding away. And there's been no effort. Hepatitis C became hepatitis C in 19.
 
 [02:22:11] Art Bell:  
 Okay, sir, do you have a question about bird flu?

@@ -1679,16 +1679,28 @@ Well, I mean, just like maybe like the first half hour, just for fun, before you
 I know, but it would be like talking to your clone, right?
 
 [01:36:41] Caller 8 (Damien):  
-Well, or your evil twin,
+Well, or your evil twin.
 
 [01:36:42] Art Bell:  
-Or your evil twin. Yeah, that's right.
+Or your evil twin.
 
 [01:36:44] Caller 8 (Damien):  
-Yeah. Anyway, okay.
+Yeah.
 
-[01:36:45] Art Bell:  
-Well, I will further consider it for a second or two. All right. All right. Thank you very much. Phil does imitations of me, and so he obviously must listen in order to do that. And having him actually on the program with me would be really, really, I think, disconcerting. You know, I'm willing to try anything once, I suppose, but he sounds so very much like me when he wants to, or anybody else for that matter, that it really would be terribly disconcerting. Well, you never know. There's the law of unintended consequences. West of the Rockies, you're on the air. Good morning.
+[01:36:44] Art Bell:  
+That's right.
+
+[01:36:44] Caller 8 (Damien):  
+Yeah. Anyway, okay, well, thanks for-
+
+[01:36:46] Art Bell:  
+I will further consider it for a second or two. All right?
+
+[01:36:50] Caller 8 (Damien):  
+All right.
+
+[01:36:50] Art Bell:  
+Thank you very much. Phil does imitations of me, and so he obviously must listen in order to do that. And having him actually on the program with me would be really, really, I think, disconcerting. You know, I'm willing to try anything once, I suppose, but he sounds so very much like me when he wants to, or anybody else for that matter, that it really would be terribly disconcerting. Well, you never know. There's the law of unintended consequences. West of the Rockies, you're on the air. Good morning.
 
 [01:37:26] Caller 9:  
 Well, I'd like to make a prediction on that guy with the zombie head thing.

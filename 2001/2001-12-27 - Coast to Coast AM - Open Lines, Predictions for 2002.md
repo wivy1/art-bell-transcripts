@@ -502,7 +502,13 @@ Yes.
 You would use those.
 
 [00:48:43] Caller 7 (Mark):  
-He would be forced to. If you were the president of the United States,
+You'd be forced to.
+
+[00:48:44] Art Bell:  
+Uh-huh.
+
+[00:48:45] Caller 7 (Mark):  
+If you were the president of the United States.
 
 [00:48:48] Art Bell:  
 I see. Don't run. Thanks for the call and the prediction.
@@ -2224,7 +2230,13 @@ They dust off the seat; they're ready for me. So it's been very, very nice in th
 You hear the guy talk about his togas?
 
 [02:13:27] Caller 30:  
-Oh, I heard the guy talk about the togas. Really impressed me more was the gentleman that you had on last night. Speaking of martial law, you have it at the airports now, and it's going to get a lot tighter, a lot tighter. Once they start moving in the full-time federal government employees running security, I mean, once they're in charge of the whole show, oh baby, it's going to be, it's going to look, it's going to make Israel look like it's run by a bunch of Smurfs.
+Oh, I heard the guy talk about the togas. What really impressed me more was the gentleman that you had on last night. Speaking of martial law,
+
+[02:13:34] Art Bell:  
+Yes.
+
+[02:13:35] Caller 30:  
+You have it at the airports now, and it's going to get a lot tighter, a lot tighter. Once they start moving in the full-time federal government employees running security, I mean, once they're in charge of the whole show, oh baby, it's going to be, it's going to look, it's going to make Israel look like it's run by a bunch of Smurfs.
 
 [02:13:51] Art Bell:  
 Well, you remember the guy with the explosives in his shoe, right?
@@ -3061,10 +3073,10 @@ Yes, that was one of the first questions.
 You're really serious, aren't you?
 
 [02:46:21] Caller 42 (Jeff):  
-I'm really serious. I imagine sometime this year it will be made aware to the public. What's
+I'm really serious. I imagine sometime this year it will be made aware to the public. What's-
 
 [02:46:30] Art Bell:  
-It'll be in the mainstream press?
+So it'll be in the mainstream press?
 
 [02:46:32] Caller 42 (Jeff):  
 Yes.

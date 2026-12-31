@@ -95,16 +95,28 @@ And you point it from there, or even that matter, parts of Las Vegas, you'll get
 Yeah, I was wondering about one of them CC antennas.
 
 [00:15:45] Art Bell:  
-CC, well, they've got a CCRadio, not a CC.
+CC, well, they've got a CCRadio, not a CC an-
 
 [00:15:49] Caller 1 (John):  
-Oh, radio, yeah. That maybe
+Oh, radio, yeah.
+
+[00:15:50] Art Bell:  
+Yeah.
+
+[00:15:50] Caller 1 (John):  
+Would that maybe have a better chance?
 
 [00:15:51] Art Bell:  
-Give it a yeah. Give it a try. Yeah, you're in a locked-in valley. That's why.
+Give it a- yeah. Give it a try. Yeah, you're in a locked-in valley. That's why.
+
+[00:15:53] Caller 1 (John):  
+Yeah.
+
+[00:15:54] Art Bell:  
+All right, sir.
 
 [00:15:54] Caller 1 (John):  
-All right, sir. Okay, well, I love your show.
+Okay, well, I love your show, Art.
 
 [00:15:55] Art Bell:  
 Thanks. Thank you very much for the call and take care. Incidentally, there is. I think you're going to be real surprised about this. There is a there's a new squid. I mean, this is a really big squid. I've got a link up on the website right now. It says a new type of large squid, reaching up to 23 feet. That's 7 meters long, has been spotted in the deep waters of several ocean basins, including, what rather, according to a report published in the December 21st, 2001 issue of Journal Science, the open ocean covers more than two-thirds of the Earth's surface, yet scientists know very little about its inhabitants. In fact, the squids were seen eight times within a few years at similar depths in the Gulf of Mexico, the Atlantic, the Indian, and Pacific Oceans. That indicates how little we must know about life in the Earth's largest ecosystem. Now, there are two videos available. There is one still photograph of this squid, so it says it's not as though we're telling you stories here. Go to my website, `artbell.com`. Click on What's New. Go in the up direction instead of down. You'll see updated news and other websites. You click on that, and then new giant deep-sea squid. Click on that, and they've got some videos of it and still photographs, and it's absolutely astounding. I mean, this thing is an absolute monster. That's all you can say about it. It is a sea monster. So go take a look at a sea monster if you would like. I think you'll find it just an amazing sight that's in our ocean and we had no idea that it was. Okay, let me clear that line, and let's go here for a second. Wildcard line, you're on the air. Hello.
@@ -374,16 +386,16 @@ Not even close. This was amazing. And then I drove over to my son's. He has, he 
 Isn't that something?
 
 [00:35:21] Caller 5:  
-It really is, because all the way there, I was seeing debris all over and shingles off
+It really is, because all the way there, I was seeing debris all over and shingles off and-
 
 [00:35:27] Art Bell:  
 And down power. I saw a lot of trees over houses. Those poor people.
 
 [00:35:31] Caller 5:  
-Oh, I know,
+Oh, I know, I know.
 
 [00:35:32] Art Bell:  
-I know. I tried to tell people get out, take pictures of damage, you know, for insurance and that kind of thing.
+I tried to tell people get out, take pictures of damage, you know, for insurance and that kind of thing.
 
 [00:35:37] Caller 5:  
 Yeah, I'm going to do that tomorrow too.
@@ -3014,7 +3026,13 @@ Believe it or not, and the reason is there's more people seeing them.
 Oh, oh, so there's not really more tornadoes, more people to see them.
 
 [03:46:54] Warren Faidley:  
-No, there's you know usually that country has about between 1,000, 1,200. Of course, this year you know we're down, which is good news. And the fatalities are down, which is absolutely wonderful news. But the you know you have people moving into these regions where before you know 100 years ago no one would have noticed the tornado. Now you have more, you know know more and more construction going on in these areas, so more people are reporting them, and of course, more tornadoes are actually striking some type of
+No, there's you know usually that country has about between 1,000, 1,200. Of course, this year you know we're down, which is good news. And the fatalities are down, which is absolutely wonderful news. But the you know you have people moving into these regions where before you know 100 years ago no one would have noticed the tornado. Now you have more,
+
+[03:47:13] Art Bell:  
+Now they- yeah.
+
+[03:47:14] Warren Faidley:  
+You know, more and more construction going on in these areas, so more people are reporting them, and of course, more tornadoes are actually striking some type of
 
 [03:47:22] Art Bell:  
 Because there's more to strike.

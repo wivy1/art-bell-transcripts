@@ -2224,7 +2224,7 @@ Okay, world. When I hang up after talking to Art Bell, take a deep breath into y
 So that's the best thing you've got to tell to the world. Take a deep breath.
 
 [01:35:56] Caller 27:  
-Yeah. Take it easy. Take a breath.
+Yeah. Take it easy. Take a good breath.
 
 [01:36:00] Art Bell:  
 All right. Thank you very much for the call. And I can tell it's only one step from there to the chairmanship of the UN General Secretary of the UN. Be replacing Boutros Boutros. On my paranoid line, you're on the air. Hello.
@@ -3466,7 +3466,7 @@ That's what I'm saying. That's all I wanted to say. You have a great night.
 Right. Thank you. I still still have the scars here. They're starting to fade now, but I still have the scars. Oh, I went out there a little while ago during the break, and I was petting my cat, and he hissed at me once, and I put my hand right up there by his mouth, and he bit me-not hard. You know, this time it was just sort of a "I'm testing human skin" type bite, like that. You know, testing consistency, determining tensile strength. West of the Rockies, you're on the air.
 
 [02:16:04] Caller 40:  
-Hi, how are you doing?
+Hi, Art. How you doing?
 
 [02:16:06] Art Bell:  
 Okay.
@@ -4477,8 +4477,8 @@ Tacoma, Washington.
 [02:51:42] Art Bell:  
 Tacoma. Well, glad to have you.
 
-[02:51:47] Caller 54 (Valerie):  
-Let's see.
+[02:51:45] Caller 54 (Valerie):  
+Good! Um, let's see.
 
 [02:51:47] Art Bell:  
 What's on your perky little mind?

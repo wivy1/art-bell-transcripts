@@ -1705,10 +1705,16 @@ An Ingo Swann is probably the number one psychic. Who I mean, the guy is incredi
 The proof is in the product, and I don't see any product. I don't see, you know, I don't see the presence. And thank you to thanks to Ingo Swann, our remote viewer. We have just captured Bin Laden. If there are people who have these psychic abilities, then I'm sure they would be employed. They would have incredible practical you know capacities, and they would be being used by every sector of society, particularly the government. I can't imagine that they're living like in some small home, having like you know almost
 
 [02:22:06] Art Bell:  
-Almost everybody. Yeah, okay, I got it, I got it. Almost everybody brings up the subject of Bin Laden, and I, you know what, I agree. Why hasn't if they could really could locate him, they would have located him by now, or Saddam Hussein, right?
+Almost everybody. Yeah, okay, I got it, I got it. Almost everybody brings up the subject of Bin Laden, and I, you know what, I agree. Why hasn't if they could really could locate him, they would have located him by now, or Saddam Hussein, right? Sure.
 
-[02:22:21] Matthew Alper:  
-Sure, or Laci Peterson, or any number of all these people that are missing on a daily level.
+[02:22:22] Matthew Alper:  
+Or Laci Peterson,
+
+[02:22:23] Art Bell:  
+However-
+
+[02:22:24] Matthew Alper:  
+or any number of all these people that are missing on a daily level.
 
 [02:22:27] Art Bell:  
 Well, they have located missing people. What I'm trying to get through to you is, you have not sufficiently honest. I can tell you haven't. When you have, when you say something like "What's an Ingo Swann?" you demonstrate to me that I'm sorry, you haven't done much study in this area. And what I'm saying to you is that you need to. You really need to. You need to give it a fairer look. And if you, if you're saying to me, "What's an Ingo Swann?" you haven't looked.

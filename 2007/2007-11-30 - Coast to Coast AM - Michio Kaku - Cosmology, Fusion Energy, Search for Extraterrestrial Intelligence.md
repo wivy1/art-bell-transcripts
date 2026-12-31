@@ -83,13 +83,19 @@ All right, Ian. Tomorrow night, robots, sex, and you. Good night, Ian. We'll be 
 You know that thing that we all experience as we get older, and that is, my God, you call that music? We change, right? I've been convinced for years and years, decades actually, that getting older-if you achieve it-if you make it into your fifties, sixties, seventies, eighties, whatever-by the time you're ready to die, by the time you're ready to go, you are so fed up with a world where they've outlawed spanking and robots are available for sex that you just say, "God, I'm ready to go. Take me." First-time caller line, you are on the air. Good morning.
 
 [00:24:17] Caller 1 (Ted):  
-Hey, good morning, Art. This is Ted down in Florida, South Florida. It's amazing that I get to talk with you. I was listening to Ian, and I was like waiting for him to hang up, and I pressed the last digit, and I got the ring, and I've been hanging on. It's great to talk with you guys. You're great. I just wanted to cover just a few things that was on my mind about the nanotechnology regarding you know getting in and starting to you know do its thing and starting to build its own you know identity and whatnot. You know, to get back to nature, I was thinking because I have a friend that has this affliction, and I you know it's a very delicate.
+Hey, good morning, Art. This is Ted down in Florida, South Florida. It's amazing that I get to talk with you. I was listening to Ian, and I was like waiting for him to hang up, and I pressed the last digit, and I got the ring, and I've been hanging on. It's great to talk with you guys. You're great. I just wanted to cover just a few things that was on my mind about the nanotechnology regarding you know getting in and starting to you know do its thing and starting to build its own you know identity and whatnot. You know, to get back to nature, I was thinking because I have a friend that has this affliction, and I, you know-
+
+[00:24:53] Art Bell:  
+What, what, what-
+
+[00:24:53] Caller 1 (Ted):  
+And it's a very delicate-
 
 [00:24:55] Art Bell:  
 Excuse me. What affliction?
 
 [00:24:57] Caller 1 (Ted):  
-Oh, I'm sorry. Oh, I'm Morgellons disease.
+Oh, I'm sorry. Oh, I'm- Morgellons disease.
 
 [00:25:00] Art Bell:  
 Oh yes, the mysterious Morgellons.
@@ -389,7 +395,13 @@ They're not awake. They're asleep.
 Can you imagine not being able to give a child-I mean, giving a child a little swat on the back end to stay away from that electric socket or whatever it is for the child's welfare-and then having the police march in and arrest you?
 
 [00:38:28] Caller 7:  
-I am, you know what, Art? I am one of these people that ordinarily I don't even believe in corporal punishment. But let me tell you, I was born, I was raised in an upper middle class family, and I got swatted a few times on the butt. And let me-and this is way over the top, way over the top. And we, as a free American society, we need to speak up, speak out. I haven't seen the most recent movie with Tom Cruise and Meryl Streep and Robert Redford, but I read a little like excerpt, and Robert Redford was saying something to that effect: We cannot let people, ignorant people and evil people, overrun this country. This country is great because we have voices.
+I am, you know what, Art? I am one of these people that ordinarily I don't even believe in corporal punishment. But let me tell you, I was born, I was raised in an upper middle class family, and I got swatted a few times on the butt. And let me-and this is way over the top, way over the top. And we, as a free American society, we need to speak up, speak out. I haven't seen the most recent movie with Tom Cruise and Meryl Streep and Robert Redford, but I read a little like excerpt, and Robert Redford was saying something to that effect: We cannot let people, ignorant people and evil people, overrun this country.
+
+[00:39:14] Art Bell:  
+Well-
+
+[00:39:14] Caller 7:  
+This country is great because we have voices.
 
 [00:39:17] Art Bell:  
 All right. Look, we can't let the country become overrun by idiots. That's the bottom line. Idiots. I saw a movie. She mentioned movies. I think it was yesterday in which the genetic undoing of America was, in a comedic way, described rather accurately. You know, those with money and wits didn't reproduce, and the idiots did, and maybe that's happening to us. We'll be right back. You know, I am filling in for George Noory this Friday night, Saturday morning. Coming up in a moment, Dr. Michio Kaku. He is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat Professorship in theoretical physics at City College and the Graduate Center of the City University of New York. He has lectured all around the world, and his Ph.D. level textbooks are required reading at many of the top physics laboratories. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class received a PhD from the University of California at Berkeley Radiation Lab in 1972. Held a lectureship at Princeton University in 1973. Then joined the faculty of the City University of New York, where he has been a professor of theoretical physics for 25 years. Indeed, is one of the brightest minds in the world right now, and he'll be up next. Dr. Michio Kaku, welcome back to Coast to Coast AM, my friend.

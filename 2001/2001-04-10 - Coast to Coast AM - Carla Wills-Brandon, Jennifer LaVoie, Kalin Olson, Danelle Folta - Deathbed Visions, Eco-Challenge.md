@@ -282,10 +282,19 @@ Yeah, I we had problem with leeches. I mean, I've never had a leech before, and 
 You did while you found it in the middle of the night or something.
 
 [00:16:36] Kalin Olson:  
-Yeah, I was actually we were on our bikes and there was one on my leg, and I just had one at the time, and it just scared me to death. I didn't know what to do. Get it off! Get it off! Yeah, and then you know a couple days later we're in the jungle and there are hundreds and thousands of them on every leaf, falling out of trees, and you just pretty much you just get used to seeing them crawling all over you, and but I don't think you ever really get used to it. It's yeah, it's probably the most. That was the best thing I've ever had.
+Yeah, I was actually we were on our bikes and there was one on my leg, and I just had one at the time, and it just scared me to death. I didn't know what to do. Get it off! Get it off! Yeah, and then you know a couple days later we're in the jungle and there are hundreds and thousands of them on every leaf, falling out of trees, and you just pretty much you just get used to seeing them crawling all over you, and but I don't think you ever really get used to it. It's, yeah, it's probably the most-
+
+[00:17:10] Jennifer LaVoie:  
+That was disgusting.
+
+[00:17:10] Kalin Olson:  
+Disgusting thing I've ever-
+
+[00:17:11] Jennifer LaVoie:  
+That was really gross.
 
 [00:17:12] Art Bell:  
-Was really. Is this something that somebody talked you guys, you girls, into, or did you actually sit down together and say, "We could do this"? I mean, how did this happen?
+Is this something that somebody talked you guys, you girls, into, or did you actually sit down together and say, "We could do this"? I mean, how did this happen?
 
 [00:17:23] Jennifer LaVoie:  
 Well, Danelle was, Danelle and Kalin were actually scheduled to do it, I think, six weeks prior to the race, which is, I mean, people train for this race for a year.

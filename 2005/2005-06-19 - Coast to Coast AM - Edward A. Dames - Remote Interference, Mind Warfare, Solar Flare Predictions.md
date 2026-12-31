@@ -1744,7 +1744,19 @@ It was a - that's right, you did, and it was a true monster. And you said, "Yes,
 The kill shot is a series of solar flares that heats up the atmosphere.
 
 [01:43:50] Art Bell:  
-That's fine. That's what we - people want to know when, Ed. The hardest thing in remote viewing-they want to know when.
+That's fine.
+
+[01:43:51] Edward A. Dames:  
+Mm-hmm.
+
+[01:43:51] Art Bell:  
+Uh-huh. But -
+
+[01:43:51] Edward A. Dames:  
+That's what we -
+
+[01:43:52] Art Bell:  
+People want to know when, Ed. The hardest thing in remote viewing-they want to know when.
 
 [01:43:57] Edward A. Dames:  
 What the closest we can get is, as I mentioned before, and I mention in the Killshot DVD itself is when a space shuttle, a U.S. space shuttle, is forced down by a meteor shower. That is as close as that's the beginning of the end, in terms of.

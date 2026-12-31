@@ -928,7 +928,7 @@ There were. I think the short notice on Claviceps purpurea, the royal fungus, sa
 The accident in Russia, yeah.
 
 [01:36:27] Edward A. Dames:  
-But that I feel that we I feel strongly that that next does mean one to two months in this case, but I could be wrong again.
+Mm-hmm. But that I feel that we- I feel strongly that that next does mean one to two months in this case, but I could be wrong again.
 
 [01:36:40] Art Bell:  
 Okay, but not about the event itself. You're when you say

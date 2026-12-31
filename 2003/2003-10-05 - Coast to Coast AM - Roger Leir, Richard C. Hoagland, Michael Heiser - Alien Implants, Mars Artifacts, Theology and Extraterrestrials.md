@@ -734,7 +734,7 @@ Yes.
 And you make yourself a pretty picture. And unlike the broadband filters in the CCD television cameras or you know film, these are very narrow band filters. They're one one micron wide, more or less. So they're basically scientifically isolating the way the light is interacting with the ground.
 
 [00:52:40] Art Bell:  
-All right.
+All right. Well, here's what-
 
 [00:52:41] Richard C. Hoagland:  
 Much more precisely than a normal color picture.
@@ -2632,10 +2632,10 @@ Well, one doesn't more than wonder about it. It said some things about fundament
 Yeah, but think of the.
 
 [02:23:38] Art Bell:  
-I mean, fundamentalist does not automatically, unless you're an intellectual stuck way up there somewhere kind of person. It called them sort of backwoodsy and not too intelligent, and I forget what it was they said in there, but wasn't good. Hard.
+I mean, fundamentalist does not automatically, unless you're an intellectual stuck way up there somewhere kind of person. It called them sort of backwoodsy and not too intelligent, and I forget what it was they said in there, but wasn't good.
 
 [02:23:54] Richard C. Hoagland:  
-Remember the culture of the 1950s? What was happening in the South?
+Art, remember the culture of the 1950s? What was happening in the South?
 
 [02:23:58] Art Bell:  
 Yes,

@@ -722,7 +722,13 @@ And then there is, like in NASA, there appears to be another group who have very
 Mr. Schor,
 
 [00:54:12] Richard C. Hoagland:  
-That put a number of people and cameras and documentarians and geologists and all that on the ground in Egypt under the aegis of the Antiquities Council. And we're going to be able to talk about some of the things that folks have not wanted us to talk about for a long time. And I have some news on this front to make myself, which is, you know, that Dr. Schor had been working in some cooperation with ARE, the Association for Research and Enlightenment, the so-called Cayce Foundation.
+That put a number of people and cameras and documentarians and geologists and all that on the ground in Egypt
+
+[00:54:19] Art Bell:  
+Mm-hmm.
+
+[00:54:19] Richard C. Hoagland:  
+Under the aegis of the Antiquities Council. And we're going to be able to talk about some of the things that folks have not wanted us to talk about for a long time. And I have some news on this front to make myself, which is, you know, that Dr. Schor had been working in some cooperation with ARE, the Association for Research and Enlightenment, the so-called Cayce Foundation.
 
 [00:54:45] Art Bell:  
 Yes,
@@ -758,13 +764,37 @@ Well, obviously he doesn't speak for Egypt. I mean, this is one person's opinion
 The door, yes.
 
 [00:56:25] Richard C. Hoagland:  
-Up behind the at the 180 feet up the sloping shaft from
+Up behind the- at the 180 feet up the sloping shaft from the Queen's Chamber.
 
 [00:56:30] Art Bell:  
 This was a- this is a metallic door.
 
 [00:56:33] Richard C. Hoagland:  
-No, no, no. It's a stone door with two metallic copper handles. One of which has fallen off, intensely corroded.
+No, no, no. It's a stone door with two
+
+[00:56:35] Art Bell:  
+Stone.
+
+[00:56:35] Richard C. Hoagland:  
+Metallic copper
+
+[00:56:36] Art Bell:  
+All right.
+
+[00:56:36] Richard C. Hoagland:  
+Handles.
+
+[00:56:36] Art Bell:  
+All right.
+
+[00:56:37] Richard C. Hoagland:  
+One of which has fallen off,
+
+[00:56:38] Art Bell:  
+Right.
+
+[00:56:38] Richard C. Hoagland:  
+Intensely corroded.
 
 [00:56:39] Art Bell:  
 Right.

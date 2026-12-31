@@ -892,7 +892,13 @@ Well, from my understanding, I'm not an expert in the abduction end of it, and y
 So you're convinced. You began the program by saying so that disclosure is going to come from the sky. That suddenly these sightings, even though they're increasing right now, will what go exponentially higher?
 
 [01:23:27] James Gilliland:  
-Yes, you know it's our destiny to join the rest of the universe in peace. And some of these beings I'm talking to are intensely spiritual. They're very, very spiritual, and they talk about God, but they don't talk about the God that most of us believe in. They talk about more of a frequency, a force, a divine intelligence. It's nameless, and they said that those energies are pressing hard on the Earth right now, and this evolutionary process or this quantum leap in evolution that we're going through, they're a part of that. They're part of the beings that are orchestrating, helping to orchestrate this event and get us through these times.
+Yes, you know it's our destiny to join the rest of the universe in peace. And some of these beings I'm talking to are intensely spiritual. They're very, very spiritual, and they talk about God, but they don't talk about the God that most of us believe in. They talk about more of a frequency, a force, a divine intelligence. It's nameless, and they said that those energies are pressing hard on the Earth right now, and-
+
+[01:23:54] Art Bell:  
+Something is.
+
+[01:23:55] James Gilliland:  
+And this evolutionary process or this quantum leap in evolution that we're going through, they're a part of that. They're part of the beings that are orchestrating, helping to orchestrate this event and get us through these times.
 
 [01:24:15] Art Bell:  
 What they actually have not done anything yet that I'm aware of. I mean, you can't really point to anything and say, "Well, all right, they cleaned this up, or they stopped that, or they." Other than perhaps toying with our nuclear facilities, as well as the Russians, I don't think you can point to anything they've done just yet, can you?
@@ -934,10 +940,10 @@ It's been around for quite some time. And I've actually held this in my hand. I 
 Held what in your hand?
 
 [01:26:31] James Gilliland:  
-Well, a device that is about as big as a small pie pan that has nine coils, and each coil puts out 25,000 watts, and it's ice cold when it runs. But the physicist that created it had his lab burned his family threatened, and it's on the shelf right now. But there's quite a few coming out. I mean, just basically splitting water, you know, and the hydrogen, burning the hydrogen and oxygen is those technologies are going to come out in force right now! There, it seems like almost everybody's inventing those. It's a pretty
+Well, a device that is about as big as a small pie pan that has nine coils, and each coil puts out 25,000 watts, and it's ice cold when it runs. But the physicist that created it had his lab burned his family threatened, and it's on the shelf right now. But there's quite a few coming out. I mean, just basically splitting water, you know, and the hydrogen, burning the hydrogen and oxygen is those technologies are going to come out in force right now! There, it seems like almost everybody's inventing those. It's a pretty simple technol-
 
 [01:27:03] Art Bell:  
-Something. You know, it's very interesting that you would mention that, James. Earlier today, I was talking to a 767 pilot whose name I will not mention, but he told me that there's a man in the Philippines that's quite well known, and there are others around the planet right now that are actually running automobiles on water. There's some new type of electrolysis process,
+You know, it's very interesting that you would mention that, James. Earlier today, I was talking to a 767 pilot whose name I will not mention, but he told me that there's a man in the Philippines that's quite well known, and there are others around the planet right now that are actually running automobiles on water. There's some new type of electrolysis process,
 
 [01:27:27] James Gilliland:  
 Yeah,

@@ -758,7 +758,13 @@ Sure.
 With an antenna that size, how much gain is there?
 
 [00:53:55] Seth Shostak:  
-Well, the gain you can work it out, but at the frequencies that we use, we look at microwave frequencies, which are
+Well, the gain you can work it out, but at the frequencies that we use,
+
+[00:53:59] Art Bell:  
+Yes.
+
+[00:53:59] Seth Shostak:  
+We look at microwave frequencies, which are
 
 [00:54:02] Art Bell:  
 Near near hydrogen.

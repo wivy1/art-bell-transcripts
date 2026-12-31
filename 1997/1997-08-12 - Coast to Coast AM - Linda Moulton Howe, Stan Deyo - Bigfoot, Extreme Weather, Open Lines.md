@@ -362,7 +362,13 @@ Hello, John.
 I was wondering if you had heard the theory that the lost continent of Atlantis is actually Antarctica that's since been covered over by ice.
 
 [00:50:14] Art Bell:  
-No, but you know what? I'll tell you what I have heard about Atlantis. Okay. That it's about to be reborn, and you know where?
+No, but you know what? I'll tell you what I have heard about Atlantis.
+
+[00:50:18] Caller 4 (John):  
+Okay.
+
+[00:50:19] Art Bell:  
+That it's about to be reborn, and you know where?
 
 [00:50:22] Caller 4 (John):  
 Where?
