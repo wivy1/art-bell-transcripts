@@ -35,13 +35,43 @@ All right.
 Who made the statement, or who has the theory that they may be aluminum particles?
 
 [00:15:27] Art Bell:  
-Well, of course, William Thomas, but from the chemists that he talked to. My understanding that fluoride is an aluminum. Actually, you see, it's not exactly a theory. They tested some material, and that's what that statement is. Seven times the amount of aluminum that should have been there. That was from rainwater. Rainwater, sir.
+Well, of course, William Thomas, but from the chemists that he talked to.
+
+[00:15:34] Caller 1 (Chris):  
+My understanding that fluoride is an aluminum-
+
+[00:15:37] Art Bell:  
+Actually, you see, it's not exactly a theory. They tested some material, and that's what they found.
+
+[00:15:43] Caller 1 (Chris):  
+That statement is-
+
+[00:15:44] Art Bell:  
+Seven times the amount of aluminum that should have been there.
+
+[00:15:46] Caller 1 (Chris):  
+Wow.
+
+[00:15:47] Art Bell:  
+That was from rainwater. Rainwater, sir.
 
 [00:15:51] Caller 1 (Chris):  
-Are the particles small enough that they could be ingested?
+Are the particles small enough that they could be ingested? Possibly in areas-
 
-[00:15:55] Art Bell:  
-Oh, quite. I mean, obviously, if it's in rainwater, of course you could ingest them. In areas without municipal water supplies, they're thriving with fluoride. I don't know. I mean, the rain would fall. The rain would fall into the municipal water supplies, right? Yes, it would. But perhaps they're spraying in areas more that don't have municipal water supplies. Ah, actually, sir, if you listen carefully last night, they're spraying in all areas. I don't think we know of any area where they have not seen chemtrails. What I thought really was different last night, and which I'm willing to consider, is that we know we're in trouble with the weather. I mean, look at the CNN story, right, last night. We know we're in trouble, so that our government would be doing something about it or trying to do something about it, I think, is rather logical. I mean, here we have a president who is not going to control emissions, decided to break his promise on that, and yet he knows that we've got to do something about the weather, not publicly, perhaps, because then there'd be a demand to stop the use of fossil fuels, and he doesn't want to do that. He's an oil guy. I understand that. So, we were talking about this last night, kind of throwing it around. If the president had one choice of a $1 billion program to try and modify the weather, take it down a couple of degrees, and hundreds of billions of dollars of economic damage on the other, what would he likely do? Wildcard line, you're on the air. Hello.
+[00:15:56] Art Bell:  
+Oh, quite. I mean, obviously, if it's in rainwater, of course you could ingest them.
+
+[00:16:00] Caller 1 (Chris):  
+In areas without municipal water supplies, they're thriving with fluoride.
+
+[00:16:08] Art Bell:  
+I don't know. I mean, the rain would fall. The rain would fall into the municipal water supplies, right?
+
+[00:16:15] Caller 1 (Chris):  
+Yes, it would. But perhaps they're spraying in areas more that don't have municipal water supplies.
+
+[00:16:23] Art Bell:  
+Ah, actually, sir, if you listen carefully last night, they're spraying in all areas. I don't think we know of any area where they have not seen chemtrails. What I thought really was different last night, and which I'm willing to consider, is that we know we're in trouble with the weather. I mean, look at the CNN story, right, last night. We know we're in trouble, so that our government would be doing something about it or trying to do something about it, I think, is rather logical. I mean, here we have a president who is not going to control emissions, decided to break his promise on that, and yet he knows that we've got to do something about the weather, not publicly, perhaps, because then there'd be a demand to stop the use of fossil fuels, and he doesn't want to do that. He's an oil guy. I understand that. So, we were talking about this last night, kind of throwing it around. If the president had one choice of a $1 billion program to try and modify the weather, take it down a couple of degrees, and hundreds of billions of dollars of economic damage on the other, what would he likely do? Wildcard line, you're on the air. Hello.
 
 [00:17:37] Caller 2 (John):  
 Yeah. Good evening, Art. It's John, Scottsdale. How are you?
@@ -206,10 +236,10 @@ It was triangular.
 If it was triangular, of course it didn't look like an airplane. I mean, what's the matter with that stewardess? Sheesh. Let me see. Do I have any more? Let's see. How about this? It wasn't the cigarettes. It was the ashtrays.
 
 [00:22:19] Art Bell:  
-Good morning. We're doing headlines from the year 2051. There's another one suggested. Court clears AOL, Time Warner, GE, Disney, Cisco, Ford, RJR, Nabisco, Exxon, Mobil, Clear Channel Radio of Monopoly charges. Ah, let's see. Wildcard line, you're on the air. Hello, How y'all doing this morning? Anybody got a headline for me from the year 2051? I've got one more here. How about this one? Upcoming NFL draft likely to focus on mutants. Like it doesn't now. Oh,
+Good morning. We're doing headlines from the year 2051. There's another one suggested. Court clears AOL, Time Warner, GE, Disney, Cisco, Ford, RJR, Nabisco, Exxon, Mobil, Clear Channel Radio of Monopoly charges. Ah, let's see. Wildcard line, you're on the air. Hello, How y'all doing this morning? Anybody got a headline for me from the year 2051? I've got one more here. How about this one? Upcoming NFL draft likely to focus on mutants. Like it doesn't now.
 
-[00:23:17] Art Bell:  
-NFL to draft mutants.
+[00:23:21] Art Bell:  
+Oh, NFL to draft mutants. Ah, let's see. Wildcard line, you're on the air. Hello.
 
 [00:23:30] Caller 4 (Eric):  
 Howdy.
@@ -572,7 +602,7 @@ Yeah, you're pre baby boom.
 Yeah, but I'm on the cusp though.
 
 [00:34:15] Caller 7:  
-Yeah, you're still going to be. You're still going to have your. Your Social Security cut anyway. You still fall into the notch, baby.
+Yeah, you're still going to be. You're still going to have your Social Security cut anyway. You're going to be- You still fall into the notch, baby.
 
 [00:34:25] Art Bell:  
 I do not.
@@ -581,18 +611,24 @@ I do not.
 Yes, you do.
 
 [00:34:27] Art Bell:  
-No, I don't. That's back in 1917. If you check into it, no, no, no. Like a two-year period back in '17, 1917, or way back there somewhere.
+No, I don't. That's back in 1917, if you check into it.
+
+[00:34:31] Caller 7:  
+No, no, no.
+
+[00:34:31] Art Bell:  
+And, like a two-year period back in '17, 1917, or way back there somewhere.
 
 [00:34:36] Caller 7:  
 Our previous president put in a new notch, baby. That goes from somewhere in the early '40s up until I think 1965.
 
 [00:34:48] Art Bell:  
-Well, he can kiss my Social Security card if he really did that. Because I've paid Social Security all my life, so they better not notch me. The notch referred to some people who were in Social Security. The original-I don't even want to go into the whole notch thing. Was the Rockies are on the air? Hi.
+Well, he can kiss my Social Security card if he really did that. Because I've paid Social Security all my life, so they better not notch me. The notch referred to some people who were in Social Security. The original-I don't even want to go into the whole notch thing. West of the Rockies, you're on the air. Hi. Hello?
 
 [00:35:08] Caller 8:  
-Hello.
+Mr. Bell? Hello, Mr. Bell?
 
-[00:35:08] Art Bell:  
+[00:35:09] Art Bell:  
 Turn your radio off, please.
 
 [00:35:11] Caller 8:  
@@ -2207,28 +2243,52 @@ All right.
 Called a few times before. Searching soul and Evelyn. Frankly, it's nice to speak with you.
 
 [02:13:27] Evelyn Paglini:  
-Well, you're welcome.
+Well, you're welcome. Thank you.
 
-[02:13:28] Caller 14 (Eric):  
-Thank you. Thank you. First of all, one of my questions would be regarding love. Yes, sir. And I happen to be in a position where my wife is solidly grounded on Earth, so to speak. If you understand that whole thing, I am more of a cloud nine soul. We're trying to find the connection between us, where we both love each other with a deep passion.
+[02:13:29] Caller 14 (Eric):  
+Thank you. First of all, one of my questions would be regarding love.
+
+[02:13:36] Evelyn Paglini:  
+Yes, sir.
+
+[02:13:36] Caller 14 (Eric):  
+And I happen to be in a position where my wife is solidly grounded on Earth, so to speak. If you understand that whole thing, I am more of a cloud nine soul. We're trying to find the connection between us, where we both love each other with a deep passion.
 
 [02:14:03] Evelyn Paglini:  
 Mm-hmm.
 
 [02:14:06] Caller 14 (Eric):  
-But I listen to Art Bell and she doesn't. Or that marriage is over.
+But I listen to Art Bell and she doesn't. Or-
 
-[02:14:12] Art Bell:  
-Well, well,
+[02:14:11] Art Bell:  
+That marriage is over!
 
 [02:14:13] Caller 14 (Eric):  
-I hope not. Obviously, just kidding, sir. I'm just kidding. I you know I'll still listen to you. I'm just kidding. But my you know my first question is basically, Evelyn, how does one actually reach another to see eye to eye? And I you know I know you don't have all the answers to the universe,
+Well, well, I hope not.
 
-[02:14:36] Art Bell:  
-But no, it's a really good question.
+[02:14:16] Art Bell:  
+Obviously,
 
-[02:14:39] Evelyn Paglini:  
-But in all right, in my love rituals and tape, there is a point where it states there if you want to increase the marriage vows and the energy between two people, you can first use red image candles because that's your passion.
+[02:14:16] Caller 14 (Eric):  
+Art-
+
+[02:14:17] Art Bell:  
+Just kidding you, sir. I'm just kidding.
+
+[02:14:18] Caller 14 (Eric):  
+'Cause I, you know, I'll still listen to you.
+
+[02:14:20] Art Bell:  
+I'm just kidding.
+
+[02:14:21] Caller 14 (Eric):  
+But my you know my first question is basically, Evelyn, how does one actually reach another to see eye to eye? And I you know I know you don't have all the answers to the universe, but-
+
+[02:14:38] Art Bell:  
+No, it's a really good question. But-
+
+[02:14:40] Evelyn Paglini:  
+But in- All right, in my love rituals and tape, there is a point where it states there if you want to increase the marriage vows and the energy between two people, you can first use red image candles because that's your passion.
 
 [02:14:59] Caller 14 (Eric):  
 Right.
@@ -2422,20 +2482,32 @@ I don't know what you were showing her, so I don't know how she did not gain.
 [02:26:46] Art Bell:  
 Yeah.
 
-[02:26:46] Evelyn Paglini:  
+[02:26:47] Caller 16:  
+Okay.
+
+[02:26:47] Evelyn Paglini:  
 In other words, maybe what you were exposing her to-
 
 [02:26:49] Art Bell:  
 Scared her instead of informed her.
 
+[02:26:50] Evelyn Paglini:  
+Right.
+
 [02:26:52] Caller 16:  
-Okay, thank you very much.
+Okay, I thank you very much.
 
 [02:26:53] Art Bell:  
-Right, thank you very much, and take care. Yeah, I can understand that. In a family, in a relationship, if one person was heavily into the practice of magic and the other was not, you've got a real problem there, potentially. In fear, don't right?
+Right, thank you very much, and take care. Yeah, I can understand that. In a family, in a relationship, if one person was heavily into the practice of magic and the other was not, you've got a real problem there, potentially. In fear, don't- right?
 
-[02:27:09] Evelyn Paglini:  
-Right, but if you manifest positive action and results, they're going to see that there is truth to it.
+[02:27:10] Evelyn Paglini:  
+Right.
+
+[02:27:10] Art Bell:  
+Yeah.
+
+[02:27:11] Evelyn Paglini:  
+But if you manifest positive action and results, they're going to see that there is truth to it.
 
 [02:27:17] Art Bell:  
 Mm-hmm. All right, wildcard line, you're on here with Dr. Paglini. Hello.
@@ -3422,13 +3494,10 @@ Evelyn, he's saying it's baloney.
 Well, that's why I ask the people in your audience, who certainly were the witnesses, and those who have escaped from it and lived through it, to call. It's not just me saying it.
 
 [03:14:00] Art Bell:  
-Yeah, obviously he didn't believe what the callers had to say.
+Yeah, obviously he didn't believe what the callers had to say. I don't know.
 
 [03:14:05] Evelyn Paglini:  
-He didn't live through it.
-
-[03:14:06] Evelyn Paglini:  
-Thank God he hasn't. I've witnessed it. I have counseled people and tried to put them back together. And like I said, they're out there and they are willing to step forward and tell you what they have witnessed.
+He didn't live through it. Thank God he hasn't. I've witnessed it. I have counseled people and tried to put them back together. And like I said, they're out there and they are willing to step forward and tell you what they have witnessed.
 
 [03:14:18] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Paglini. Good morning.

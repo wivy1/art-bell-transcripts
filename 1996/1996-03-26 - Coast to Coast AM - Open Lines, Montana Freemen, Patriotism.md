@@ -709,7 +709,7 @@ Hello, Art.
 Hello.
 
 [00:59:39] Caller 10 (Tim):  
-My name's Tim. I'm from Lakeview, Indiana.
+My name's Tim. I'm from Ligonier, Indiana.
 
 [00:59:42] Art Bell:  
 Hi, Tim.
@@ -2348,7 +2348,13 @@ What do you think Washington's doing?
 They lose the property. That's the way it works, man.
 
 [02:17:11] Caller 24 (Bob):  
-What do you think Washington's doing? They're running money on a default loan on the property that we own, and there's a sinkhole going out of this nation that we don't know about.
+What do you think Washington's doing? They're running money on a default loan on the property that we own, and there's a sink-
+
+[02:17:17] Caller 25 (Jim):  
+Far as I know, they're not defaulting.
+
+[02:17:18] Caller 24 (Bob):  
+Of wealth going out of this nation that we don't know about.
 
 [02:17:20] Caller 25 (Jim):  
 As far as I know, they are not defaulting.

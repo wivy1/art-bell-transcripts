@@ -1397,7 +1397,7 @@ The Bible- Okay.
 Other than the fact that it's self-evident, you mean?
 
 [02:10:26] Caller 5 (Mike):  
-Well, if it says the Bible Code will save, and it came out of the book of Daniel, and it is there for us to read. That means it's going to save us from fearing anything but God. See, if we have to fear man and treachery and Satan and all this stuff, we're falling into a big pillage pot here, you know. If and that's what that amounts to, because if we fear him, we'll believe what his book says, and we won't go whoring after other gods.
+Well, if it says the Bible Code will save, and it came out of the book of Daniel, and it is there for us to read. That means it's going to save us from fearing anything but God. See, if we have to fear man and atrocity and Satan and all this stuff, we're falling into a big pillage pot here, you know. If and that's what that amounts to, because if we fear him, we'll believe what his book says, and we won't go whoring after other gods.
 
 [02:10:53] Michael Heiser:  
 Why? Why would you need the Bible code to tell you that?

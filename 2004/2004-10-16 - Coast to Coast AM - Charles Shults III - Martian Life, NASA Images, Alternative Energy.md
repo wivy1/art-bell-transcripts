@@ -184,7 +184,13 @@ It's almost like producers and people are selling out our own society just to ma
 Well, what you say, sir, is one possibility. One cannot deny it. It's one possibility. There are no guarantees. I know people think of America as a forever thing, and I think that every major world power at its zenith and somewhat past it have thought of themselves as well. I don't know. Just you know, the unsinkable, the unbeatable, the or just eternal. But it ain't that way. In fact, there's something like 200-year cycles, and you know we're out toward the end of that one, so we'll see. West of the Rockies, you are on the air. Hi.
 
 [00:34:35] Caller 6 (Maddie):  
-Hi, Art. Yeah, this is Maddie. I'm in Altadena, California, listening on KFI 640 AM. And I was going to talk about high gas prices. I still am, but I think we should have an alternative energy day. Something like Earth Day, and get people out there promoting hydrogen power. And don't you have solar power?
+Hi, Art. Yeah, this is Maddie. I'm in Altadena, California, listening on KFI 640 AM. And I was going to talk about high gas prices. I still am, but I think we should have an alternative energy day.
+
+[00:34:47] Art Bell:  
+Uh-huh.
+
+[00:34:48] Caller 6 (Maddie):  
+Something like Earth Day, and get people out there promoting hydrogen power. And don't you have solar power?
 
 [00:34:58] Art Bell:  
 I do. We better have more than an alternative energy day. This nation had better start on something with the urgency of the Manhattan Project for alternative energy, or what you just heard this last man say and others is going to come true. We're going to go. We're going to fall. Well, you know, the bigger they are, the harder they fall. And without oil, our fall will be pretty hard, sir.
@@ -1456,7 +1462,13 @@ Okay, I got two questions.
 Yes, go ahead.
 
 [02:14:26] Caller 9 (Vince):  
-Could you hang that Mylar material on telephone poles and wires and generate heat or electricity that way? And could you use that magnifying glass thing to put it on a house or a car and generate a small generator, generate electricity all day, say while your car's in the parking lot?
+Could you hang that Mylar material on telephone poles and wires and generate heat or electricity that way? And could you use that magnifying glass thing to put it on a house or a car and generate a small
+
+[02:14:45] Art Bell:  
+Huh.
+
+[02:14:45] Caller 9 (Vince):  
+Generator, generate electricity all day, say while your car's in the parking lot?
 
 [02:14:50] Charles Shults III:  
 Okay. The first question about the Mylar. The Mylar itself does not generate power. It's nothing more than a passive mirror or collector. So hanging it on a wire somewhere wouldn't do you any good. You have to aim it at something that could generate power from the light that it collects. The second part of your question, you can place a small solar power generator anywhere, but understand that on the ground, the efficiency of those systems isn't very good, because the first time the clouds cover the sun or the thing isn't angled properly, it's not going to generate enough power to be useful.
@@ -1726,7 +1738,19 @@ Well, actually, most of my research lately has been concentrating on Mars, and o
 So there's no way I can help you by trying to help you sell a book because you actually
 
 [02:33:21] Charles Shults III:  
-Actually, you could. I have thought about that. When you have a message that's hard to get out, you write a book because then people pay you for the privilege of listening to what you have to say.
+Actually, you could. I have thought about that.
+
+[02:33:25] Art Bell:  
+Oh?
+
+[02:33:25] Charles Shults III:  
+When you have a message that's hard to get out, you write a book
+
+[02:33:28] Art Bell:  
+That's right.
+
+[02:33:28] Charles Shults III:  
+Because then people pay you for the privilege of listening to what you have to say.
 
 [02:33:29] Art Bell:  
 That's right.

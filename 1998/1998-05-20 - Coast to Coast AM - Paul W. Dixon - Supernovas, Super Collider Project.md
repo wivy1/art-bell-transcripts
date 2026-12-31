@@ -26,7 +26,7 @@ I'm turning my computer down now. There,
 All right.
 
 [00:15:48] Caller 1 (Roddy):  
-Calling about the satellite picture. You're not sure what it is. Everybody says an atomic bomb explosion.
+Calling about the satellite picture that you're not sure what it is? Everybody says it's an atomic bomb explosion?
 
 [00:15:54] Art Bell:  
 Oh, that picture. This or that. We called it.
@@ -1253,10 +1253,10 @@ Hey, how are you? Wow, this is also crazy. First of all, I was going to ask you 
 Well, then you can't listen.
 
 [01:52:44] Caller 12 (Curtis):  
-Well, can we like go outside and like help or something?
+Well, can we like go outside and like help or something? Like, uh, call them down?
 
-[01:52:48] Art Bell:  
-Like call them down. Call me after 1 o'clock about that tomorrow. In the meantime, you're through to Professor Dixon. Do you have a question?
+[01:52:50] Art Bell:  
+Call me after 1 o'clock about that tomorrow. In the meantime, you're through to Professor Dixon. Do you have a question?
 
 [01:52:55] Caller 12 (Curtis):  
 Yes, I was going to ask the people that are doing these things in Switzerland and Chicago, are they private people? Are they federally funded? Am I paying? Are my tax dollars paying for this study?
@@ -1316,7 +1316,7 @@ I'm sorry, I don't follow your question.
 His question is with regard to particle beam experimentation.
 
 [01:56:29] Paul W. Dixon:  
-Is this? Are you talking about hadrons? This is the heavy particles. Is that what you're?
+Is this? Are you talking about hadrons? This is the heavy particles. Is that what you're referring-
 
 [01:56:35] Art Bell:  
 I would presume he was. Yes.

@@ -368,7 +368,7 @@ That's why we never got the Y2K problem.
 And electronic equipment generally. Would electronic equipment on Earth conceivably be affected? Not just electrical grids with long lines. That's bad enough, but I mean actual electronic equipment on Earth.
 
 [00:32:29] Edward A. Dames:  
-I'm not sure yet. I am not sure. I would be speculating. So we'll turn our attention toward that, looking at the series of impacts, the series of solar events, how much damage they will do, and where they will do the damage.
+I'm not sure yet, Art. I am not sure. I would be speculating. So we'll turn our attention toward that, looking at the series of impacts, the series of solar events, how much damage they will do, and where they will do the damage.
 
 [00:32:48] Art Bell:  
 Ed, may I tell you something that happened yesterday that I need to follow up with on my audience with my audience anyway? Yesterday, I received a fax from a first officer of an aircraft flying, I forget from one point toward Minneapolis, and he said, "You know, Art, when we got at altitude, I have never seen a display of northern lights the likes of the one I'm see I've seen tonight. This was last night." And he said, "My skin began to prickle. I began to feel some sort of strange sensation, as though we were being cooked in an oven." And I wasn't the only one. My pilot felt exactly the same thing. Today, I got a whole variety of faxes from other pilots who had been in the air, and they said, "You know what? I wouldn't have said anything because somebody would have thought I was crazy." But I experienced exactly the same thing that that first officer wrote to you about. Major airline. What do you suppose could be going on? Now we were having an intense geomagnetic storm at the time. We're having a lot of them. But what could they be observing, Ed? Any thoughts?
@@ -998,7 +998,7 @@ Okay. The target is the old city itself, and the way in which it's going to be h
 Ah, there's people with guns everywhere.
 
 [01:10:33] Edward A. Dames:  
-There is, and that's why it has to be really slick. If you're going to use a biological weapon, first of all, it has to be covert. So by the time the people, the population realizes they're infected, it's too late.
+There is. There is, and that's why it has to be really slick. If you're going to use a biological weapon, first of all, it has to be covert. So by the time the people, the population realizes they're infected, it's too late.
 
 [01:10:44] Art Bell:  
 Too late, yeah.
@@ -1106,19 +1106,25 @@ But it also contains the Dome of the Rock, probably the third most important hol
 Yes,
 
 [01:16:14] Edward A. Dames:  
-That is almost as bad as intervening the Hajj or attacking Medina-
+That is almost as bad as-
+
+[01:16:17] Art Bell:  
+Almost.
+
+[01:16:17] Edward A. Dames:  
+Intervening the Hajj or attacking Medina or Mecca.
 
 [01:16:20] Art Bell:  
-Yeah, that's-
+Yeah, that's right.
 
 [01:16:20] Edward A. Dames:  
-Or Mecca.
+In many ways.
 
-[01:16:20] Art Bell:  
-Yeah, right.
+[01:16:21] Art Bell:  
+That's-
 
-[01:16:20] Edward A. Dames:  
-In many ways. And so, no matter how you cut it, it's a bad situation. But it's a brilliant plan if you're the devil, because the indirect response is just as bad as the direct response. The direct attack, the direct counterattack, and the indirect counterattack-it's the same. Cordoning off the old city, including the Dome of the Rock, and then, of course, what this means is that any hope for the PLO to establish a state that close within what is now Katyusha range-it's gone. Any hope of a PLO state is gone. So it derails that process permanently. It's a brilliant plan. You have to admit.
+[01:16:21] Edward A. Dames:  
+And so, no matter how you cut it, it's a bad situation. But it's a brilliant plan if you're the devil, because the indirect response is just as bad as the direct response. The direct attack, the direct counterattack, and the indirect counterattack-it's the same. Cordoning off the old city, including the Dome of the Rock, and then, of course, what this means is that any hope for the PLO to establish a state that close within what is now Katyusha range-it's gone. Any hope of a PLO state is gone. So it derails that process permanently. It's a brilliant plan. You have to admit.
 
 [01:17:04] Art Bell:  
 I do.
@@ -1610,10 +1616,22 @@ The Chinese are the winners. Any way you cut it, the Chinese are the they're goi
 Right.
 
 [01:50:15] Edward A. Dames:  
-Know how long it will take them to be on top, but they stand to win. They're the winners in this game.
+Don't know how long it will take them to be on top, but they stand to win.
+
+[01:50:19] Caller 2:  
+And the sec-
+
+[01:50:19] Edward A. Dames:  
+They're the winners in this game.
 
 [01:50:22] Caller 2:  
-Can I got it? Can I got it? Just for real quick. The second part of my question was when we see this nuclear event and this sun event, which now I'm beginning to be a very true believer in what you're saying. Do you see once again an anti an a figure? Let me just put this way: a human antichrist, whatever you want to call it, a figure coming on for a short duration of time in here and sort of making everything okay, but really he's a deceiving type of being.
+And the sec-
+
+[01:50:22] Edward A. Dames:  
+Think about it.
+
+[01:50:24] Caller 2:  
+Can I go- just for real quick. The second part of my question was when we see this nuclear event and this sun event, which now I'm beginning to be a very true believer in what you're saying. Do you see once again an anti an a figure? Let me just put this way: a human antichrist, whatever you want to call it, a figure coming on for a short duration of time in here and sort of making everything okay, but really he's a deceiving type of being.
 
 [01:50:57] Art Bell:  
 That's really quite a good question, Ed.

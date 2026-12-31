@@ -185,7 +185,19 @@ Yes.
 I would like to see 60 Minutes get those refs on and talk to them and have them look at the tapes and say that they made a reasonable fair call.
 
 [00:23:56] Art Bell:  
-You know that's such a good idea. Get the actual referees who blew the game changing wild card game calls and have them there and pin them to the wall just like 60 Minutes used to do with everybody. Right, I think they should. I we want you to view this, sir, and you bring out a big hundred inch television and freeze frame it. You know where the ball came out, the fumble occurred. Do you want to say anything about this call, sir? Do you realize what you did to this team, sir?
+You know that's such a good idea. Get the actual referees who blew the game changing wild card game calls and have them there and pin them to the wall just—
+
+[00:24:09] Caller 2:  
+Yeah.
+
+[00:24:09] Art Bell:  
+Like 60 Minutes used to do with everybody.
+
+[00:24:12] Caller 2:  
+Right. I think they should. I—
+
+[00:24:15] Art Bell:  
+We want you to view this, sir, and you bring out a big hundred inch television and freeze frame it. You know where the ball came out, the fumble occurred. Do you want to say anything about this call, sir? Do you realize what you did to this team, sir?
 
 [00:24:29] Caller 2:  
 Changed two outcomes.
@@ -511,11 +523,17 @@ Well, this gentleman has he talks a lot about Y2K problem from and on both direc
 [00:32:49] Art Bell:  
 Well, National Guard is being put on alert in Washington now and up in Canada. I mean, these are little hints that, you know,
 
-[00:32:56] Caller 5 (Dale):  
-Right in the situation with the banks and the insurance companies.
+[00:32:57] Caller 5 (Dale):  
+Right, and the situation with the banks and—
 
 [00:32:59] Art Bell:  
-No, yeah,
+Yeah.
+
+[00:32:59] Caller 5 (Dale):  
+The insurance companies and—
+
+[00:33:00] Art Bell:  
+Yeah, oh yeah.
 
 [00:33:01] Caller 5 (Dale):  
 Yes, but you know, I don't know if you have time to read some of these articles, but this gentleman does have a very very good insight as to what's going on, and he's on. I found him on one of the very few web pages, and I won't give out the site because I know you don't allow that. That that is on Y2K and is not selling anything.
@@ -1478,7 +1496,13 @@ If he pointed it away from them, they wouldn't multiply. So this is the kind of 
 Well, that's amazing. We know whales, for example, I think scientists have documented are able to conduct communication through the water, virtually from one side of the world to the other, through the world's oceans. They can actually communicate now. That's diminished by man's ocean noise lately, but whales do have that ability. Would do you think they contend that plants can virtually communicate in the same manner, only perhaps through the earth?
 
 [01:52:42] Michael Theroux:  
-Well, it might be through the earth, but I would suggest that it's even it's through some other medium, and that medium many people have referred to as the ether. That gets into ether the whole other tub. Yeah, the hypothetical ether that was supposedly disproven, you know, in the first part of the century.
+Well, it might be through the earth, but I would suggest that it's even it's through some other medium, and that medium many people have referred to as the ether. That gets into—
+
+[01:52:53] Art Bell:  
+Ether?
+
+[01:52:54] Michael Theroux:  
+The whole other tub. Yeah, the hypothetical ether that was supposedly disproven, you know, in the first part of the century.
 
 [01:53:03] Art Bell:  
 What did they mean by ether?
@@ -1501,10 +1525,8 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From East of t
 [01:54:56] Art Bell:  
 My official Millennium Master photograph is on my webcam site right now. I don't know how long I'm going to leave it there, but anybody wanting to trash me in the press needs a copy of this for their files. It may be just great. Trust me, it'll go great with an article when you write it. Anyway, it's up there now on my webcam. Okay, listen. We're going to get back to Michael Theroux, and we're going to talk a little more about biological communications. Consider the possibilities, as they say. Don't touch that dial.
 
-All right. It's back to Michael Theroux now, and Michael, we were talking about biological communication and the possibility that I think plants might communicate through what they used to think of as the ether, which is not.
-
-[01:55:56] Art Bell:  
-I tried to say, well, line of sight communications we know about with radio and television. We know about ducting that can occur and cause signals to go further because of weather inversions, and we know about skip, which occurs when you get to various levels of the ionosphere. How does that differ from the ether?
+[01:55:40] Art Bell:  
+All right. It's back to Michael Theroux now, and Michael, we were talking about biological communication and the possibility that I think plants might communicate through what they used to think of as the ether, which is not— I tried to say, well, line of sight communications we know about with radio and television. We know about ducting that can occur and cause signals to go further because of weather inversions, and we know about skip, which occurs when you get to various levels of the ionosphere. How does that differ from the ether?
 
 [01:56:19] Michael Theroux:  
 Well, everything you're talking about there, Art, is Hertzian propagation.
@@ -1924,7 +1946,13 @@ Hello.
 Hello.
 
 [02:29:04] Caller 10:  
-Ah yes, I have a question. It's a little off the topic you were just recently discussing. Sorry. Yeah, at the beginning of the show, you said that your guest, Mr. Theroux, had some comments about colloidal silver, and I was interested in hearing about that.
+Ah yes, I had a question. It's a little off the topic you were just recently discussing.
+
+[02:29:10] Art Bell:  
+That's all right.
+
+[02:29:10] Caller 10:  
+At the— yeah, at the beginning of the show, you said that your guest, Mr. Theroux, had some comments about colloidal silver, and I was interested in hearing about that.
 
 [02:29:17] Art Bell:  
 All right. Oh yeah. Well, silver. Let me give you my little story, and you can comment on it. I had somebody, without naming who sent me a bunch of colloidal silver, and I thought, because I kept, you know, every time I fly, I get sicker than a dog. And so I thought, ah, so a month before I flew, I just, I'll tell you, I drank colloidal silver, I snorted colloidal silver. When I flew, I took a little inhaler thing, and went, you know, snorted colloidal silver, and I got home, and I got, I was sicker than I've ever been in my entire life. So, what's the deal?
@@ -2194,13 +2222,16 @@ Hell no.
 Well, okay.
 
 [02:49:05] Art Bell:  
-But I mean that that does prove something. I'm not quite sure what it proves about the way we operate, but it proves something. I mean they all arrived at mathematically satisfactory conclusions, but they're meaningless, completely meaningless. And so it says something about the way we think, and I'm not sure exactly what. East of the Rockies, you're on the air with Michael Theroux.
+But I mean that that does prove something. I'm not quite sure what it proves about the way we operate, but it proves something. I mean they all arrived at mathematically satisfactory conclusions, but they're meaningless, completely meaningless. And so it says something about the way we think, and I'm not sure exactly what. East of the Rockies, you're on the air with Michael Theroux. Hello.
 
-[02:49:29] Michael Theroux:  
+[02:49:31] Caller 13:  
+Hi.
+
+[02:49:32] Art Bell:  
 Hello.
 
-[02:49:30] Caller 13:  
-Hi. Hello. Glad to see you're still on the air, Art. I was worried there for a while.
+[02:49:33] Caller 13:  
+Glad to see you're still on the air, Art. I was worried there for a while.
 
 [02:49:36] Art Bell:  
 Me too. Where are you?

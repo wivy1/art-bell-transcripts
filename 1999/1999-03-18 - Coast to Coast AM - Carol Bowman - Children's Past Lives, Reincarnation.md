@@ -365,7 +365,7 @@ No.
 You should. All right. Thank you very much for the call. Take care. Yeah, I mean, let's face it. Y2K may come, and because of the amount of screeching and screaming that's now being done, it may be okay, or there may be only minor disruptions. Finally, it has sort of raged into the public consciousness, and so there is some chance that the majority of it's going to get fixed. You've got to recognize that is certainly now possible. East of the Rockies, you're on the air. Hi.
 
 [00:40:10] Caller 4 (Mike):  
-Hi. Good morning. I have two things if there's time.
+Hi. Good morning, Art. I have two things if there's time.
 
 [00:40:12] Art Bell:  
 Well, there's not a lot of time. Ooh, boy! Listen to that echo. Hold on a minute. All right, let's try it this way. Where are you?
@@ -1495,8 +1495,14 @@ Yeah, perfect. That's a great story. It has all of the elements in it. Thanks fo
 [02:17:25] Art Bell:  
 East of the Rockies, you're on the air with Carol Bowman. Hi.
 
-[02:17:28] Caller 7 (Dana):  
-Hi, Art. Hi, Carol. This is Dana in Toronto. I'm going to talk quickly because my phone's a bit wonky tonight, and I might lose you through bad reception. I know you're a bit of a film buff as well as I am, Art.
+[02:17:29] Caller 7 (Dana):  
+Hi, Art. Hi, Carol.
+
+[02:17:30] Carol Bowman:  
+Hi.
+
+[02:17:30] Caller 7 (Dana):  
+This is Dana in Toronto. I'm going to talk quickly because my phone's a bit wonky tonight, and I might lose you through bad reception. I know you're a bit of a film buff as well as I am, Art, and-
 
 [02:17:43] Art Bell:  
 Oh, I am indeed.
@@ -1921,11 +1927,14 @@ Well-
 [02:43:58] Caller 13:  
 Quick question for Carol. And I also got a story that'll make your chicken skin cluck.
 
-[02:44:03] Carol Bowman:  
-Oh, good.
-
 [02:44:04] Art Bell:  
-We don't have a lot of time, so lay it out.
+Well-
+
+[02:44:04] Carol Bowman:  
+Sounds good.
+
+[02:44:05] Art Bell:  
+You- we don't have a lot of time, so lay it out.
 
 [02:44:06] Caller 13:  
 Okay. Well, real quickly, Carol, have you- when you- through your research, have you ever found with religious families where they try to tell the child that it's just fantasy, stop playing, and basically force them out of remembering this kind of stuff?
@@ -2162,9 +2171,18 @@ Sorry, I'm not used to talking to anybody this early in the morning.
 Oh, that's quite all right.
 
 [02:58:45] Caller 17:  
-Two weeks ago, we saw an unusual grid in the sky, very low here and spaced very evenly, north, south, east, and west. Contrails. I've been listening to your programs; it's been fascinating. I also heard a report yesterday morning out of St. Mary's Hospital in Grand Junction, where they've had an overwhelming number of cases of something they call RSV virus. And they said they have a few cases this time of year, but it's just overwhelming all of their facilities. And a number of my friends in Arizona, family members in Arizona and all over here on the eastern slope and here in western Colorado, have had this very strange virus that they can't seem to get rid of. It goes on for weeks, and it attacks the muscles around the heart.
+Two weeks ago, we saw an unusual grid in the sky, very low here and spaced very evenly, north, south, east, and west. Contrails. I've been listening to your programs; it's been fascinating. I also heard a report yesterday morning out of St. Mary's Hospital in Grand Junction, where they've had an overwhelming number of cases of something they call RSV virus. And they said they have a few cases this time of year, but it's just overwhelming all of their facilities. And a number of my friends in Arizona, family members in Arizona and all over here on the eastern slope and here in western Colorado, have had this very strange virus that they can't seem to get rid of. It goes on for weeks.
 
-[02:59:45] Caller 17:  
+[02:59:42] Art Bell:  
+Yes, I know.
+
+[02:59:43] Caller 17:  
+And it attacks the muscles around the heart.
+
+[02:59:45] Art Bell:  
+Mm-hmm.
+
+[02:59:47] Caller 17:  
 Is this what we've been talking about? Does this sound like the same thing?
 
 [02:59:50] Art Bell:  

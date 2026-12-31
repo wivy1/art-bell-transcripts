@@ -2467,7 +2467,7 @@ Okay, thank you.
 Sure.
 
 [03:06:31] Art Bell:  
-Thank you.
+Thank you for the call, and take care.
 
 [03:06:31] H. Paul Shuch:  
 This raises an interesting point in that radio telescopes are time machines; they look back into the past.

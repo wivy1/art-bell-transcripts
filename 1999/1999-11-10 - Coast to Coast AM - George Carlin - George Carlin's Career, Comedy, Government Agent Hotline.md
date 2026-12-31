@@ -1147,7 +1147,7 @@ Huh. Well, they're going to get some really good offers.
 Well, well, I hope I'm going to be. I'll tell you that night. I want to listen to your show because, for one thing, you have touched basically the whole world calling in, and I think that the news will be more real time coming from you.
 
 [01:16:53] Art Bell:  
-Oh, it will. And we're coming on here at seven o'clock Pacific. I'm going to do an eight hour radio.
+Oh, it will. And we're coming on here at seven o'clock Pacific. I'm going to do an eight hour radio pro-
 
 [01:16:59] Caller 8 (Larry):  
 Well, I can speak for myself, and a lot of my friends will be right here with you, Art. Thanks a lot.
@@ -2086,10 +2086,13 @@ Yeah.
 It's in California, and Venice is the very center of glitz, glamour, and consumerism. I mean, the very center in the world. If you had to pick a place other than maybe where you are right now.
 
 [02:11:02] George Carlin:  
-You mean, you mean Venice, California, in Los Angeles?
+You mean, you mean Venice, Calif- in Los Angeles?
 
 [02:11:04] Art Bell:  
 Yeah.
+
+[02:11:05] George Carlin:  
+Well, I-
 
 [02:11:05] Art Bell:  
 Well, I mean Los Angeles generally.
@@ -2827,7 +2830,7 @@ Yeah.
 Even doing stuff for kids. You do some stuff for kids, don't you?
 
 [02:46:29] George Carlin:  
-No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't think about.
+No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't think about, or-
 
 [02:47:20] Art Bell:  
 Oh, you obviously do.

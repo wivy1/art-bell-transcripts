@@ -672,7 +672,13 @@ Yeah, that's what I meant. She had drowned.
 She drowned, and the choking disappeared. So as a psychiatrist, this was extremely important to me. And even though I was having a difficult time intellectually understanding that this could be more than imagination or fantasy, maybe even more than metaphor or symbol, she was getting better, and so I kept doing this work.
 
 [01:05:05] Art Bell:  
-Well, whatever works, I guess. Exactly, Doctor. Hold on, we're at the bottom of the hour, and we'll be right back. I'm Art Bell.
+Well, whatever works, I guess.
+
+[01:05:07] Brian L. Weiss:  
+Exactly.
+
+[01:05:07] Art Bell:  
+Doctor, hold on, we're at the bottom of the hour, and we'll be right back. I'm Art Bell.
 
 [01:06:53] Art Bell:  
 The guest is Dr. Brian Weiss and the subject is reincarnation. Stay right there.
@@ -803,10 +809,16 @@ That consciousness goes on, learning never stops, and since we have more than on
 Yes, excellent question. Yes, I would have asked it.
 
 [01:14:32] Brian L. Weiss:  
-Yeah, and I ask this to my patients when they're in the deep state. I've been asking them this for years. The two most common answers to this, and there really are always answers to all of these questions. And if people just keep an open mind, I don't mean you. You have a very open mind, but the
+Yeah, and I ask this to my patients when they're in the deep state. I've been asking them this for years. The two most common answers to this, and there really are always answers to all of these questions. And if people just keep an open mind, I don't mean you. You have a very open mind, but the- these skeptics-
 
 [01:14:51] Art Bell:  
-Well, there are now 6 billion of us, and growing, growing, growing. So what answers do you get?
+Well, there are now 6 billion of us, and growing, growing, growing.
+
+[01:14:56] Brian L. Weiss:  
+Right.
+
+[01:14:56] Art Bell:  
+So what answers do you get?
 
 [01:14:57] Brian L. Weiss:  
 The most common answer, Art, is that it's so egocentric and so human-like to think of ourselves as the only people in the only place that there's so many dimensions and other places where souls or consciousness exists. This is just one little.
@@ -830,7 +842,13 @@ In that case, then there should be some regressions, literally to something that
 Rarely, rarely. I think one reason is because I'm working so often with patients who have symptoms in my work, and these symptoms tend to come from lifetimes here on the Earth, and mostly that's what comes up. But occasionally something will come up that seems very strange or very unusual. And and
 
 [01:16:35] Art Bell:  
-Well, here's another one for you that fits in with what you said last night. I had Dr. Michio Kaku on, and he talks about non-locality a great deal as well. And he talks about other dimensions. He talks about, for example, if you were able to travel back in time and you killed your grandmother, that there would be a split. There would be two universes, and this would avoid the age-old problem of you know killing your grandmother. That problem. There would be one in which you had killed your grandmother or somebody else, and another reality in which you have not.
+Well, here's another one for you that fits in with what you said. Last night I had Dr. Michio Kaku on.
+
+[01:16:41] Brian L. Weiss:  
+Mm-hmm.
+
+[01:16:42] Art Bell:  
+And he talks about non-locality a great deal as well. And he talks about other dimensions. He talks about, for example, if you were able to travel back in time and you killed your grandmother, that there would be a split. There would be two universes, and this would avoid the age-old problem of you know killing your grandmother. That problem. There would be one in which you had killed your grandmother or somebody else, and another reality in which you have not.
 
 [01:17:13] Brian L. Weiss:  
 Yes.
@@ -905,10 +923,16 @@ That I've written, and it's a smaller book. It has a CD of an actual regression 
 Or wait, wait, wait, wait, wait. You say there's a regression. Do you mean? Do you mean that you on the CD actually take somebody into a state so that they have their own regression? Is that what you're telling me?
 
 [01:23:07] Brian L. Weiss:  
-Exactly. This is what I do with all my patients.
+Exactly.
+
+[01:23:08] Art Bell:  
+Oh!
+
+[01:23:08] Brian L. Weiss:  
+This is what I do with all my patients.
 
 [01:23:10] Art Bell:  
-Oh,
+Oh!
 
 [01:23:11] Brian L. Weiss:  
 I have them practicing in between sessions. So I've kind. This is the other thing I say to religious people and to other people who may have intellectual beliefs that block them from experiencing. I say now, why don't you experience it for yourself? Then you'll really know.
@@ -1091,10 +1115,7 @@ Many people go. You know, a thousand years into.
 Okay. Well, that's comforting.
 
 [01:37:13] Brian L. Weiss:  
-Several thousand years, yeah.
-
-[01:37:14] Brian L. Weiss:  
-Well, I know. Doctor, I don't know Dr. Goldberg that well. I've met him a few times. He's a dentist.
+Several thousand years, yeah. Well, I know Doc- I don't know Dr. Goldberg that well. I've met him a few times. He's a dentist.
 
 [01:37:20] Art Bell:  
 Yes.
@@ -1331,7 +1352,13 @@ Okay.
 And this was happening in Los Angeles, and the first thing he said was…
 
 [01:48:45] Art Bell:  
-I tell you, hold it, hold it, rats! Great hang 'em up point, doctor. We're at the bottom of the hour. We'll find out what the skeptic said in a moment. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+I tell you, hold it, hold it, rats! Great hang 'em up
+
+[01:48:48] Brian L. Weiss:  
+Okay.
+
+[01:48:49] Art Bell:  
+Point, doctor. We're at the bottom of the hour. We'll find out what the skeptic said in a moment. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:51:04] Art Bell:  
 My guest is Dr. Brian Weiss, a heavyweight, very heavyweight, big heavyweight in his field. We're talking about reincarnation.
@@ -1547,10 +1574,10 @@ Oh my, my, my, my, my! Did you collect the two MRIs from him?
 I have several cases. Yeah, I have his X-rays. I have another woman who dissolved two breast masses. This is an interesting case. She came to me for something else, just having anxiety attacks, and she needed to have a biopsy. She had two breast masses in her right breast, and she came on a Thursday, and the following Monday she was scheduled for the biopsy. This is a strange story, and I gave her one of these CDs. That this was before Mirrors of Time came out, and I never sold these CDs except through my office. Really, they're for patients. So she came down. She took the CD, and she's playing it now about three times a day because she's intensely motivated to relax and to have this procedure, and on the CD it was a healing exercise using light and some other imagery, and she went in for the biopsy on the following Monday, and another mammogram was done. Now she had three previous mammograms and an ultrasound, all documenting the existence and location of these two breast masses that were.
 
 [02:04:56] Art Bell:  
-You just knocked down a hole. I was going to try to knock in this. I was going to say maybe it was wrong, but they were there,
+Well, you just knocked down a hole I was going to try to knock in this. I was going to say maybe it was wrong, but-
 
-[02:05:02] Brian L. Weiss:  
-Non-cystic, solid, no exact same place.
+[02:05:01] Brian L. Weiss:  
+They were there, non-cystic, solid. No, exact same place.
 
 [02:05:05] Art Bell:  
 Oh my!

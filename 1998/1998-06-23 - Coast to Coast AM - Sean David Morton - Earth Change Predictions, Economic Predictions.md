@@ -467,7 +467,25 @@ Yeah, they got a lot of bad loans sitting there.
 Yeah, well, what happened was is the mob, the Japanese yakuza, borrowed about 1 trillion U.S. dollars from the Japanese economy and then just didn't pay it back, and that's and I mean that's a very simplified version of what was happening. But all the bad loans primarily went to organized crime, who basically just said, "Hell with you, we're not paying the money back." We talked about Clinton going to China. Okay, let's get into some Earth change stuff because this was very, very. This was primarily one of the reasons why I contacted you in the first place.
 
 [00:39:24] Art Bell:  
-Okay, I'm sure that you at least get reports what about what goes on my show. I have had a long series of guests that are predicting, including Hopi elders, including, Ed Dames, and oh God, I don't even want to list them all right now. Right, but they have been saying, watch July. July is going to begin a chain of events, and July is next week. So, what do you make out of that?
+Okay, I'm sure that you at least get reports what about what goes on my show. I have had a long series of guests
+
+[00:39:33] Sean David Morton:  
+Yes.
+
+[00:39:33] Art Bell:  
+That are predicting, including Hopi elders, including, Ed Dames, and oh God, I don't even want to list them all right now.
+
+[00:39:41] Sean David Morton:  
+Right.
+
+[00:39:41] Art Bell:  
+But they have been saying, watch July.
+
+[00:39:44] Sean David Morton:  
+Right.
+
+[00:39:44] Art Bell:  
+July is going to begin a chain of events, and July is next week. So, what do you make out of that?
 
 [00:39:52] Sean David Morton:  
 Allow me to be contrary.
@@ -748,8 +766,14 @@ Oh gosh! All right. Well, we're going to get to earthquake activity in Los Angel
 [01:04:41] Art Bell:  
 That ought to just about take care of everybody and keep them in place. This is Coast to Coast AM. Sean David Morton is my guest. Don't touch that dial.
 
-[01:05:17] Art Bell:  
-Hall, I've got an urgent. It says urgent, Omaha, Nebraska. It's email. Okay. I have no way of confirming it until I hear, but it reads as follows: There was a 3.4 magnitude earthquake reported in the Omaha World-Herald. It occurred about 400 miles west of Omaha. And I was recalling what you said earlier about Omaha.
+[01:05:18] Art Bell:  
+I've got an urgent. It says urgent, urgent, Omaha, Nebraska. It's email.
+
+[01:05:23] Sean David Morton:  
+Okay.
+
+[01:05:24] Art Bell:  
+I have no way of confirming it until I hear, but it reads as follows: There was a 3.4 magnitude earthquake reported in the Omaha World-Herald. It occurred about 400 miles west of Omaha. And I was recalling what you said earlier about Omaha.
 
 [01:05:42] Sean David Morton:  
 Well, yeah, that would be exactly right. It was in that general area. That would be where the other side of the planet of where the Afghan quake would be, and then the nuclear testing, like we said earlier, the nuclear testing in India. The other side of the planet from that would be along the New Madrid Fault in Tennessee, and then the Indian tests would directly relate to, and actually, like I said, this is this was just sort of thumbnail guessing on my part here. There's probably a lot of experts that might hopefully will call in and pinpoint the exact spot that's on the other side of the planet, but it would directly relate to the fissure points in Pennsylvania that run up along the Appalachians and the Smoky Mountains.
@@ -788,7 +812,13 @@ Wow.
 That will be larger than MGM. That will be the largest movie studio complex in the world.
 
 [01:11:34] Sean David Morton:  
-Well, maybe we'll be neighbors now. Can you come stay at your house and take care of your cat?
+Well, maybe we'll be neighbors now.
+
+[01:11:35] Art Bell:  
+Can you, um- Can you-
+
+[01:11:38] Sean David Morton:  
+I could come stay at your house and take care of your cat.
 
 [01:11:39] Art Bell:  
 Yeah, it was the front page headline. I can't believe it. What's happening to my little town?
@@ -1189,8 +1219,17 @@ I'm in Laguna Niguel, California.
 [01:59:27] Sean David Morton:  
 All right, right down the street.
 
-[01:59:28] Caller 6:  
-Yep, far away. Okay. A little while ago, about three months ago, I saw a show on Discover about non-lethal weapons.
+[01:59:29] Art Bell:  
+Yep. Fire away.
+
+[01:59:30] Caller 6:  
+Okay. A little while ago, about three months ago, I saw a show on Discover
+
+[01:59:34] Sean David Morton:  
+Okay.
+
+[01:59:35] Caller 6:  
+About non-lethal weapons.
 
 [01:59:36] Sean David Morton:  
 Yes.
@@ -1234,8 +1273,8 @@ I'm trying to get him back on the show. I promise. When they actually release th
 [02:03:24] Art Bell:  
 All right. I just wanted to prod you a little bit. Wildcard line, you're on the air with Sean David Morton. Hello.
 
-[02:03:55] Caller 7:  
-Hello. Yeah, indeed, you're going to be missed for the next couple weeks. But we wish you a good trip to France.
+[02:03:57] Caller 7:  
+Yeah, Art, indeed, you're going to be missed for the next couple weeks. But we wish you a good trip to France.
 
 [02:04:03] Art Bell:  
 Well, thank you.

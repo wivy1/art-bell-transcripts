@@ -140,10 +140,10 @@ Mm-hmm. Mm-hmm. Well, as I said, I was actually looking for something realistic,
 Art, Art, I've got a great trend to keep an eye on.
 
 [00:17:36] Art Bell:  
-Oh,
+Oh, okay.
 
 [00:17:38] Caller 4:  
-Okay. You know, in the Bible, God said, "I would bless those who bless Israel, and I will curse those who curse Israel." And I've noticed over the past couple of years that as our leadership come out and make more and more pro-Palestinian statements, our market seems to follow that trend in falling. And I will bet you anybody could go back and correlate some of the key statements made by our leaders, they could correlate that with the market, and they would probably find something that's very scary.
+You know, in the Bible, God said, "I would bless those who bless Israel, and I will curse those who curse Israel." And I've noticed over the past couple of years that as our leadership come out and make more and more pro-Palestinian statements, our market seems to follow that trend in falling. And I will bet you anybody could go back and correlate some of the key statements made by our leaders, they could correlate that with the market, and they would probably find something that's very scary.
 
 [00:18:07] Art Bell:  
 So, yeah, that's a trend. I mean, it's all a trend. And so, how about you taking a stab at this?
@@ -353,13 +353,13 @@ It's just going to be an anniversary, he said. Yeah.
 Right. And then another one starts up, and I noticed how you took that. You kind of like said, oh, so then it just starts over again. And I'm thinking, wow, that cleared up about a 2-year problem that we had. And I thought that was pretty interesting. But one example is this. You know, we have I-95 here up and down in Florida, and we have a lot of road rage. And yet, you think that nobody cares about anybody else. Well, the minute a car goes into a canal here, 8, 9, 10 people stop, and at least half of those will dive in and pull somebody out. And it's not to be on television.
 
 [00:30:15] Art Bell:  
-And one of those people in the rescue effort might even be the person who flipped the finger that put the guy in the ditch, right?
+And one of those people in the rescue effort might even be the person who flipped the finger that put the guy in the ditch, right? Says I.
 
 [00:30:21] Caller 6 (Larry):  
-Says I.
+Well, now.
 
 [00:30:21] Art Bell:  
-Well, now. It's a weird world we live in, sir.
+It's a weird world we live in, sir.
 
 [00:30:23] Caller 6 (Larry):  
 Yes, sir.
@@ -422,7 +422,7 @@ But you know it interests you still.
 Yes,
 
 [00:32:24] Caller 7 (Daniel):  
-And I think people really are going. You'll notice on the internet. I'm not going to say any sites, but on the internet, there's a lot of sites that are popping up now dealing with prophecy and those kind of things that didn't.
+And I think people really are going. You'll notice on the internet. I'm not going to say any sites, but on the internet, there's a lot of sites that are popping up now dealing with prophecy and those kind of things that didn't use to be.
 
 [00:32:34] Art Bell:  
 Oh well, listen, I've got to tell you, and I really mean this personally. I am absolutely. Don't get me wrong. I'm fascinated, even riveted. What's going on in the world right now has got to be on a drama level, more interesting, no matter what number you give it, and my number would be pretty low, I'm afraid. I'm kind of, I'm sort of cynical, I guess. But from a drama point of view, oh my God, these are fascinating times with all this pressure and all these things occurring. They're absolutely fascinating times to be alive and to watch. Where you know how this is going to unfold. Fascinating. East of the Rockies, you're on the air.
@@ -1042,7 +1042,13 @@ Well, I know, but I mean, still, my question is: will it? Will it get ratings? W
 But they've all got dumber.
 
 [01:12:22] Art Bell:  
-Well, I didn't. Yeah. Okay. Fine. They're dumber. So it's good. The question is: is it going to succeed?
+Well, I didn't. Yeah. Okay. Fine. They're dumber.
+
+[01:12:24] Gerald Celente:  
+So it's what? It's good. It's dum-
+
+[01:12:25] Art Bell:  
+But the question is: is it going to succeed?
 
 [01:12:28] Gerald Celente:  
 It will succeed in the sense that they will keep the same kind of audience.

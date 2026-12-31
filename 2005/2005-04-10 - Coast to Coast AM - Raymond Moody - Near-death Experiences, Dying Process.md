@@ -185,10 +185,16 @@ Right.
 Well, how about this spiritualism that the author of Sherlock Holmes, Sir Arthur Conan Doyle, followed in the nineteenth century, whereby the spiritualists don't worship spirits, but they seek to contact those who cross the border dividing, you know, the material world from the spiritual, and that they say that God is real, but defined in different ways depending upon the individual's level of spiritual development. In other words, the phrase "the God of your understanding" is often used to talk about divinity. So, doesn't that sort of bring to mind that maybe not all trance channelers are fraudulent, and you just have to sort of judge by their fruits? You shall know them.
 
 [00:31:11] Art Bell:  
-I certainly agree with that. They're not all fraudulent, though. I think there are a lot of frauds out there. I've always been highly suspicious of channeling, just because it. Oh, I don't know. It's just so easy. I mean, anybody with a little bit of drama could do it. Shift their voice, begin to become somebody else from long ago, with the story of the old, and the way it was when you were stabbed, stabbed through the heart by a sword, right? So you can do that. I think anybody almost could do it, some more convincingly than others. However, I think there are real channelers, real psychics, separating the wheat from the chaff, not so easy. East of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. That's number one.
+I certainly agree with that. They're not all fraudulent, though. I think there are a lot of frauds out there. I've always been highly suspicious of channeling, just because it. Oh, I don't know. It's just so easy. I mean, anybody with a little bit of drama could do it. Shift their voice, begin to become somebody else from long ago, with the story of the old, and the way it was when you were stabbed, stabbed through the heart by a sword, right? So you can do that. I think anybody almost could do it, some more convincingly than others. However, I think there are real channelers, real psychics, separating the wheat from the chaff, not so easy. East of the Rockies, you're on the air. Hello.
+
+[00:32:05] Caller 5:  
+Hello.
+
+[00:32:05] Art Bell:  
+Hello. Turn your radio off, please. That's number one.
 
 [00:32:10] Caller 5:  
-Go off.
+It's off.
 
 [00:32:11] Art Bell:  
 Now you may speak.
@@ -218,7 +224,7 @@ They're all cartoons.
 Oh.
 
 [00:32:38] Caller 5:  
-Something you might enjoy. Has a very already overture to it.
+Something you might enjoy. Has a very Darwinian overture to it.
 
 [00:32:42] Art Bell:  
 All right. Well, you know my email, Art Bell at AOL dot com or Art Bell at Mindspring dot com. Be sure and send them right along. West of the Rockies, you're on the air. Hello.
@@ -464,10 +470,10 @@ And that just-
 I'm sorry. If I can just ask one question before I forget it, and that is I've heard that it's possible to create this near-death experience, this separation from the body experience, with electrical stimulation to certain part of the brain. A certain part of the brain is that is that true?
 
 [00:53:33] Raymond Moody:  
-Yes, and not just by various kinds of brain stimulation, but also as the shamans knew by all sorts of other techniques as well. Even gazing into a mirror will do it. You know, the many shamans catapulted themselves over into other realms of reality by mirror gazing, or as with the Cherokee, gazing into clear ponds and lakes and so on, or us conditions of sensory deprivation, or sometimes just spontaneously, you know, it's a fairly common experience apparently for astronomers standing at and gazing into the interstellar reaches through their telescopes to have out-of-body experiences, or performing artists playing great music sometimes talk about these out-of-body experiences. What I'm telling you really is that I don't know. I mean, there's all kinds of people who will give you firm opinions. Well,
+Yes, and not just by various kinds of brain stimulation, but also as the shamans knew by all sorts of other techniques as well. Even gazing into a mirror will do it. You know, the many shamans catapulted themselves over into other realms of reality by mirror gazing, or as with the Cherokee, gazing into clear ponds and lakes and so on, or us conditions of sensory deprivation, or sometimes just spontaneously, you know, it's a fairly common experience apparently for astronomers standing at and gazing into the interstellar reaches through their telescopes to have out-of-body experiences, or performing artists playing great music sometimes talk about these out-of-body experiences. What I'm telling you really is that I don't know. I mean, there's all kinds of people who will give you firm opinions.
 
 [00:54:39] Art Bell:  
-I had a caller in the last hour who screamed toward the end of his call something about DMT and then laughed hysterically and hung up. So that would might be another yet.
+Well, I had a caller in the last hour who screamed toward the end of his call something about DMT and then laughed hysterically and hung up. So that would might be another yet.
 
 [00:54:50] Raymond Moody:  
 Well, yes, there are drugs that can do it. I mean, but still, the real difficulty, I think, is what is the relationship between the mind and the body? And I just I am very comfortable with saying I don't know until we solve that one. I think that this is all going to remain a question mark. I mean, I'm not putting down the people who do these kinds of various kinds of experiments where they induce these experiences.
@@ -868,7 +874,10 @@ Well, you know, I just, I yes, yes, I remain baffled by this. You know, I've had
 Yes.
 
 [01:41:27] Raymond Moody:  
-And I was just worried to death, worried sick about this all day. Well, that evening, I went over to this person's house, and when I walked in the door, his daughter came up and she said, "We just can't figure it out." She said, "All day he's been going on and on about," and then she said, "My exact problem that was bugging me that day." Now, you know, I mean, I'm sure many, many other physicians could share similar things with you. It's, it's, I mean, and there's not really any way I think within the current logic that we use of computing this or figuring these things out. But certainly, when they happen to you, they're quite, of course.
+And I was just worried to death, worried sick about this all day. Well, that evening, I went over to this person's house, and when I walked in the door, his daughter came up and she said, "We just can't figure it out." She said, "All day he's been going on and on about," and then she said, "My exact problem that was bugging me that day." Now, you know, I mean, I'm sure many, many other physicians could share similar things with you. It's, it's, I mean, and there's not really any way I think within the current logic that we use of computing this or figuring these things out. But certainly, when they happen to you, they're quite -
+
+[01:42:19] Art Bell:  
+Of course.
 
 [01:42:20] Raymond Moody:  
 I mean, they are life-changing.
@@ -1285,7 +1294,7 @@ All right, Doctor. OBEs. Are they essentially the same thing that happens to you
 A lot of people who have near-death experiences, as a matter of fact, very commonly in the near-death experience, people have an out-of-body experience.
 
 [02:31:11] Art Bell:  
-That's what we're here.
+That's what we're hearing.
 
 [02:31:12] Raymond Moody:  
 But out-of-body experiences can also occur in other contexts as well.
@@ -1531,10 +1540,13 @@ Superstation. I was a young child. My grandmother had died, and my aunt and myse
 Yes.
 
 [02:45:22] Caller 18 (Bill):  
-And so my aunt, why she took the picture, I have no idea. But I saw something come out of my grandmother's body at the same time. And later on, when we looked at the picture, it was a picture of Jesus with his hands folded down, and
+And so my aunt, why she took the picture, I have no idea. But I saw something come out of my grandmother's body at the same time. And later on, when we looked at the picture, it was a picture of Jesus with his hands folded down.
+
+[02:45:39] Art Bell:  
+Hmm.
 
 [02:45:39] Caller 18 (Bill):  
-My and my grandmother survived. She was dead for 40 minutes, and after she got to the hospital and was talking and I had told her of this story, and she said that when she was in the light, Jesus told her that she still had grandchildren. She has over 200 grandchildren, by the way, that they needed their grandmother, and no, she had to go back. And she remembers talking with Jesus, and Jesus was in the room. And a lot of people never really believed this story. And I saw the picture, and I was there.
+And my - and my grandmother survived. She was dead for 40 minutes, and after she got to the hospital and was talking and I had told her of this story, and she said that when she was in the light, Jesus told her that she still had grandchildren. She has over 200 grandchildren, by the way, that they needed their grandmother, and no, she had to go back. And she remembers talking with Jesus, and Jesus was in the room. And a lot of people never really believed this story. And I saw the picture, and I was there.
 
 [02:46:12] Art Bell:  
 All right, sir, I appreciate the story, doctor. Do you think that people's individual religious preference dictates the experience they're going to have many times?
@@ -1552,7 +1564,7 @@ Oh, hello.
 Hello.
 
 [02:47:20] Caller 19:  
-I a few about a year ago in January, I had my daughter by emergency C-section because I had severe preeclampsia. Died on the table.
+I a few about a year ago in January, I had my daughter by emergency C-section because I had severe preeclampsia. Died on the table about 10 seconds.
 
 [02:47:29] Art Bell:  
 Okay, you're kind of breaking up on. Dear, hold it. You're breaking up on us a little bit here.
@@ -1561,7 +1573,19 @@ Okay, you're kind of breaking up on. Dear, hold it. You're breaking up on us a l
 I'm sorry.
 
 [02:47:33] Art Bell:  
-You're on a cell phone. Okay, you you had okay. Hold on. You had your daughter by emerg by emergency C-section, and what happened to you?
+You're on a cell phone?
+
+[02:47:35] Caller 19:  
+Yeah.
+
+[02:47:35] Art Bell:  
+Okay, you, you had - okay. Hold on. You had your daughter -
+
+[02:47:39] Caller 19:  
+Yes, I had -
+
+[02:47:39] Art Bell:  
+By emerg - by emergency C-section, and what happened to you?
 
 [02:47:43] Caller 19:  
 I passed away for 10 seconds.
@@ -1644,7 +1668,13 @@ Doctor. Doctor, we're also—this was our swan song.
 Yeah. Okay. Great.
 
 [02:54:25] Art Bell:  
-Referring to your next book, buddy, Doctor, Doctor Raymond Moody. Thank you, my friend.
+Referring to your next book, buddy. Doctor -
+
+[02:54:27] Raymond Moody:  
+Great.
+
+[02:54:27] Art Bell:  
+Doctor Raymond Moody. Thank you, my friend.
 
 [02:54:29] Raymond Moody:  
 Thank you, Art. Great, great talking with you.

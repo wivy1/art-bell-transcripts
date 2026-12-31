@@ -61,16 +61,28 @@ Oh yes.
 It must have been contrasted against the sky like like unbelievable.
 
 [00:15:03] Art Bell:  
-Sure, sure. I'm glad you called, and I have the story right here.
+Sure.
+
+[00:15:03] Caller 1 (Learjet Tim):  
+Anyway.
+
+[00:15:04] Art Bell:  
+Sure.
+
+[00:15:04] Caller 1 (Learjet Tim):  
+Minus thirty-
+
+[00:15:04] Art Bell:  
+I know. I'm glad you called, and I have the story right here.
 
 [00:15:07] Caller 1 (Learjet Tim):  
 Minus 32 degrees right now and falling.
 
 [00:15:10] Art Bell:  
-Minus 32. Yeah,
+Minus 32.
 
-[00:15:12] Caller 1 (Learjet Tim):  
-It's chilly up here.
+[00:15:11] Caller 1 (Learjet Tim):  
+Yeah, it's chilly up here.
 
 [00:15:13] Art Bell:  
 Where do you say you are?
@@ -175,10 +187,10 @@ Oh, you were?
 Yes, I was.
 
 [00:24:52] Art Bell:  
-We're trying to get additional pictures up now. Well,
+We're trying to get additional pictures up now.
 
 [00:24:56] Caller 3:  
-I'm the fellow that sent them up there.
+Well, I'm the fellow that sent them up there.
 
 [00:24:59] Art Bell:  
 Well, bless your ever loving heart. You got?
@@ -735,7 +747,19 @@ It wasn't just a bad tornado, Nick. They had near Oklahoma City an F6 tornado. A
 Well, here's here's Clinton's Clinton. What Clinton said, according to an article that we quote from, Mr. Clinton said he would support money for a national weather center at the University of Oklahoma, where he hoped research could be done into how to deflate the strength of some of these very powerful tornadoes before they hit. You know, and everyone kind of laughed about it, except what had also happened at the University of Oklahoma is Dr. Bernard Eastlund had completed work under contract to the European Space Agency for doing exactly that, utilizing their computers and modeling systems. He was able to demonstrate the effectiveness of a HAARP-type system for mitigating tornadoes by being able to counteract their energy. You know, this report was presented in October of ’98 at a major space symposium in Sardinia, Italy.
 
 [01:05:54] Art Bell:  
-Okay, well I'm just a neophyte, but work with me for a second on this. It seems to me that a tornado, or a hurricane, or a storm like the one that slammed into France, or the 115 miles an hour that slammed into the northwest coast, all of these things are mother's mother nature's way of equalizing some imbalance. Absolutely, hot, hot, hot, and cold come together. You get this energy differential. It must dissipate. And so, what would happen if we could stop the tornado or stop the hurricane?
+Okay, well I'm just a neophyte, but work with me for a second on this. It seems to me that a tornado, or a hurricane, or a storm like the one that slammed into France, or the 115 miles an hour that slammed into the northwest coast, all of these things are Mother Nature's way of equalizing some imbalance.
+
+[01:06:15] Nicholas J. Begich:  
+Absolutely.
+
+[01:06:16] Art Bell:  
+Aren't they?
+
+[01:06:16] Nicholas J. Begich:  
+Absolutely.
+
+[01:06:17] Art Bell:  
+Hot, hot, hot, and cold come together. You get this energy differential. It must dissipate. And so, what would happen if we could stop the tornado or stop the hurricane?
 
 [01:06:27] Nicholas J. Begich:  
 Well, the energy has to go somewhere.
@@ -771,7 +795,13 @@ Electromagnetic warfare,
 Which includes everything from information and surveillance technologies to new energy weapons to systems that affect human physiology.
 
 [01:09:57] Art Bell:  
-Yeah, I like your chapter. There's a chapter in here called "The Mind Has No Firewall." Now, in computer land, a firewall is something you put up so hackers can't get in. Right. The mind has no firewall. The implication of that is that we have no protection against mind control by electromagnetic energy.
+Yeah, I like your chapter. There's a chapter in here called "The Mind Has No Firewall." Now, in computer land, a firewall is something you put up so hackers can't get in.
+
+[01:10:10] Nicholas J. Begich:  
+Right.
+
+[01:10:11] Art Bell:  
+The mind has no firewall. The implication of that is that we have no protection against mind control by electromagnetic energy.
 
 [01:10:21] Nicholas J. Begich:  
 That's essentially what that says. And actually, the header, the name of that chapter, was borrowed from an article that appeared in the U.S. Army War College's publication called *Parameters*. And in that article was a discussion about the technologies in terms of controlling information systems, and what that article really talked about was the ultimate information system, which is the human being, and how to manipulate through many of the standard things we all know about propaganda, manipulation of media. But then it gets into the things that it cites coming out of Russia and coming out of our own research institutions, indicating that we're also possess the ability to control mental functions. And when we put that chapter together,
@@ -1248,7 +1278,13 @@ It's good to be back.
 All right, again, folks. The book is Earth Rising: The Revolution Toward a Thousand Years of Peace, but it's kind of a deceptive title. It's a great hope, but slightly deceptive in terms of what's actually in the book. What's in the book is every nightmare you've ever had, and a few you no doubt have not yet had. To get the book, you call 1-888-690-1277, and you do that what during the day, Doctor?
 
 [02:19:18] Nicholas J. Begich:  
-Any time, 24 hours. It's a it's up and running. All right. You can also go to our website, which is linked to yours tonight.
+Any time, 24 hours. It's up and running.
+
+[02:19:22] Art Bell:  
+All right.
+
+[02:19:22] Nicholas J. Begich:  
+And you can also go to our website, which is linked to yours tonight.
 
 [02:19:25] Art Bell:  
 Right, of course. We always do that. But the phone number for the book is the important one 1-888-690-1277. West of the Rockies, you're on the air with Doctor Nick Begich. Hello.

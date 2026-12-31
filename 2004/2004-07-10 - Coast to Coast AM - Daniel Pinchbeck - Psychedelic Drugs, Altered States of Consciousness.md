@@ -86,13 +86,43 @@ No, it's something he told me. He was in charge of the crew. He's not into that 
 That really is interesting. So you couldn't work during the day because of the heat and because of the cracking of the concrete. And that I surely do understand. And so they made you work at night. And so they-
 
 [00:27:16] Caller 1:  
-Reluctantly they had to let us because if they didn't let us cut at night, it would be cracked by morning.
+Well, they reluctantly, they had to let us because
+
+[00:27:18] Art Bell:  
+No.
+
+[00:27:18] Caller 1:  
+If they didn't let us cut at night, it would be cracked by morning.
 
 [00:27:21] Art Bell:  
-Yeah, I've got you. That sounds realistic. I wish you had seen it yourself. So it was a first-hand report. You believe him?
+Yeah, I've got you.
+
+[00:27:22] Caller 1:  
+Yeah.
+
+[00:27:22] Art Bell:  
+That sounds realistic. I wish you had seen it yourself, so it was a-
+
+[00:27:26] Caller 1:  
+Me too.
+
+[00:27:27] Art Bell:  
+First-hand report.
+
+[00:27:28] Caller 1:  
+Right.
+
+[00:27:28] Art Bell:  
+You believe him?
 
 [00:27:29] Caller 1:  
-I absolutely believe him. 100%. He said it that one time, and he's never mentioned it again. Because I think that it scared him.
+I absolutely believe him. 100%.
+
+[00:27:32] Art Bell:  
+All right.
+
+[00:27:32] Caller 1:  
+He said it that one time, and he's never mentioned it again. Because I think that it scared him.
 
 [00:27:38] Art Bell:  
 All right, all right. I very much appreciate the call. Well, I do live adjacent to an area here, as you know, where a great deal of development of latest, who knows what generation aircraft are being worked on, so a lot of things do indeed fly in this area, and we see a lot of things in the night sky here. How many can be attributed to our stuff? Probably most. How many might be their stuff? Well, if we have indeed collected from some crash, previous crash, whether it be Roswell or something else, a craft, it would make sense we would attempt certainly to back engineer, to figure out what made it tick, as it were, and to try and fly it. And so, could those be the things we are seeing? Yes, could be. Wildcard line, you're on the air. Hi.
@@ -146,7 +176,13 @@ Yep, and it comes out-
 It's so different.
 
 [00:29:16] Caller 2 (Steve):  
-25th is season 2, episode 1. Yay! Well, well, I- and I cannot tell you how, but I saw season 2, episode 1 today.
+25th is season 2, episode 1.
+
+[00:29:19] Art Bell:  
+Yay!
+
+[00:29:20] Caller 2 (Steve):  
+Well, well, I- and I cannot tell you how, but I saw season 2, episode 1 today.
 
 [00:29:27] Art Bell:  
 How?
@@ -1016,7 +1052,7 @@ Well, yeah, and the more you're rooted in a tradition, and you know, are kind of
 Oh, I know.
 
 [01:33:49] Daniel Pinchbeck:  
-Light.
+Love and light.
 
 [01:33:49] Art Bell:  
 I know.
@@ -1742,10 +1778,10 @@ So that you think that's how the word Dreamland, the name Dreamland, came to be?
 Well, it seems to me the government is now interested in other kinds of behavior control substances, such as military smart drugs. I mean, I actually tried a substance called Provigil, which is a kind of wakefulness smart drug substance, and had a really negative reaction to it. Made me sort of feel very aggressive for a long time, and apparently it's being given to a lot of kids in Iraq and Afghanistan, and you know maybe that accounts for some of the kind of erratic behavior stories that we're getting out of there.
 
 [02:24:51] Art Bell:  
-Being given to them by the military,
+Being given to them by us?
 
 [02:24:55] Daniel Pinchbeck:  
-You know, keeps you awake, keeps you up, keeps you, you know, clear. But I also want to say that you know I think that well I don't know there are a lot of directions I can go with this, but
+The military. You know, keeps you awake, keeps you up, keeps you, you know, clear. But I also want to say that you know I think that well I don't know there are a lot of directions I can go with this, but
 
 [02:25:08] Art Bell:  
 No no yeah I'll settle for the one we're in right now. You're saying that our government is dispensing these drugs to who?
@@ -1856,7 +1892,7 @@ All right, hold on, we're the bottom of the hour, Daniel. Yeah, y'all, great. Ju
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:31] Art Bell:  
-From Ephedra, Salcedo, California. Hi, Art. Please ask your guest about the government's recent crackdown on ephedra and M-A-H-U-A-N-G. Long is it? I and many friends have long been fans of ephedra tea. Ephedra tea, or is that ephedra tea? The whole herb over coffee, and I've noticed it's very strong psychedelic effects. Signed, Pedro. Sorry, couldn't resist. All right, what was the name of the book that your next book, Daniel?
+From Phaedra, Sausalito, California. Hi, Art. Please ask your guest about the government's recent crackdown on ephedra and M-A-H-U-A-N-G. Ma huang, is it? I and many friends have long been fans of ephedra tea. Ephedra tea, or is that ephedra tea? The whole herb over coffee, and I've noticed it's very strong psychedelic effects. Signed, Phaedra. Sorry, couldn't resist. All right, what was the name of the book that your next book, Daniel?
 
 [02:33:22] Daniel Pinchbeck:  
 2012: The Return of Quetzalcoatl.
@@ -1922,7 +1958,13 @@ From what I've noticed of from my hallucinogen drug uses is that out of all of t
 Okay. Two minutes. Hold on.
 
 [02:36:03] Daniel Pinchbeck:  
-Yeah, I think that's a great comment you're making. I also, first of all, I would say that you know people have different allies. Like you know that it's the whole cast net idea. Maybe peyote is your best substance. It's your particular ally. Somebody else would like something else. But I think that really the point of taking substances is not just the experience of the substance. It's what you do with that experience afterwards, and how you integrate it into your life. And for me, it really is like a process that you know when I have these experiences, I try to take more back with me. And...
+Yeah, I think that's a great comment you're making.
+
+[02:36:05] Art Bell:  
+Yeah.
+
+[02:36:06] Daniel Pinchbeck:  
+I would also, first of all, I would say that you know people have different allies. Like you know that it's the whole Castaneda idea. Maybe peyote is your best substance. It's your particular ally. Somebody else would like something else. But I think that really the point of taking substances is not just the experience of the substance. It's what you do with that experience afterwards, and how you integrate it into your life. And for me, it really is like a process that you know when I have these experiences, I try to take more back with me. And...
 
 [02:36:40] Art Bell:  
 Well, he did ask you if you've been able to produce the experiences naturally.

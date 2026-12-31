@@ -41,16 +41,22 @@ Everything you look at is bigger than the Earth.
 Just about everything. That's right.
 
 [00:05:05] Art Bell:  
-All right. Well, we had, of course, on Friday, an incredible display of aurora that came from a lesser event than apparently has just occurred this afternoon. It was amazing. We had blood red skies here in the desert. In fact, do you know how far is it? I had emails from people who said they saw it in Puerto Rico, the U.S. Virgin Islands,
+All right. Well, we had, of course, on Friday, an incredible display of aurora that came from a lesser event than apparently has just occurred this afternoon. It was amazing. We had blood red skies here in the desert. In fact, do you know how far is it? I had emails from people who said they saw it in Puerto Rico,
+
+[00:05:29] Bill Marquette:  
+Yeah.
+
+[00:05:29] Art Bell:  
+the U.S. Virgin Islands,
 
 [00:05:30] Bill Marquette:  
 Mexico.
 
 [00:05:31] Art Bell:  
-That's incredible,
+That's incredible!
 
-[00:05:32] Bill Marquette:  
-Mexico.
+[00:05:31] Bill Marquette:  
+As far south as Mexico.
 
 [00:05:33] Art Bell:  
 Absolutely incredible. And the other thing was, and maybe you can explain this to me just before we get on to the news. Somehow, I got a lot of emails from people in Canada who said that they saw it, but guess what? They were looking south to see it.
@@ -410,10 +416,16 @@ And I really want to talk about that a little bit. Human mental processes. Would
 You could create mass hysteria and fear, certainly and panic. In fact, a test of this kind of idea was first discussed going back as far back as 1969 by science advisors to Lyndon Johnson. It then became sort of the discussion in the '70s. The CIA was reported to have tested this. In fact, we cite the source of where that came from in Eastern Europe before the end of the Cold War.
 
 [01:10:59] Art Bell:  
-What? Really?
+What?
+
+[01:10:59] Nick Begich:  
+But go-
+
+[01:10:59] Art Bell:  
+Really?
 
 [01:11:00] Nick Begich:  
-Yeah. In fact, I'm going even. This is the idea of bouncing a signal off the ionosphere back down to the Earth where you can disturb the thought process over a large population. The idea was to agitate or disrupt a population, and the idea that you could do this on a mass scale by stimulating the ionosphere was goes way back in the literature. Even Brzezinski talked about it in his book Between Two Ages, which was published in 1973. He later became National Security Advisor to Jimmy Carter, and he was talking about stroking the ionosphere in just the right way to return a signal to affect emotional states of populations.
+Yeah. In fact, going even- This is the idea of bouncing a signal off the ionosphere back down to the Earth where you can disturb the thought process over a large population. The idea was to agitate or disrupt a population, and the idea that you could do this on a mass scale by stimulating the ionosphere was goes way back in the literature. Even Brzezinski talked about it in his book Between Two Ages, which was published in 1973. He later became National Security Advisor to Jimmy Carter, and he was talking about stroking the ionosphere in just the right way to return a signal to affect emotional states of populations.
 
 [01:11:37] Art Bell:  
 Is that the kind of thing that HAARP could do, Doctor?
@@ -911,7 +923,7 @@ Yeah, but an opposite side.
 Yeah, I know where you were.
 
 [01:56:18] Caller 2 (Robert):  
-We saw. Yeah, there's a bunch of semis out there. We could see in the distance. There's semis out there, and they're using that as I guess their science lab. But they're shooting this thing- was just going up and down like an elevator.
+And we thought- Yeah, there's a bunch of semis out there. We could see in the distance. There's semis out there, and they're using that as I guess their science lab. But they're shooting this thing- was just going up and down like an elevator.
 
 [01:56:30] Art Bell:  
 Well, if you were going to experiment in America, where would you do it? Obviously, you would do it out in the middle of nowhere. You do it out in the desert. Basically, you do it in my backyard. That's why we see so much stuff out here.
@@ -1193,7 +1205,7 @@ Well, I'd probably be pooping bricks.
 Pooping bricks? I appreciate that. Put your husband back on. Pooping bricks is what she said, sir.
 
 [02:14:49] Caller 5 (Kevin):  
-Yeah, right. And now I, we go camping a lot up here in Montana.
+Yeah, right. And now I, we go camping a lot up here in Montana, and now-
 
 [02:14:54] Art Bell:  
 Well, at least you used to, huh?
@@ -1229,10 +1241,10 @@ But yes, I do believe they are in the Manchurian Candidate.
 Well, I just- you hit a tone or something. What now?
 
 [02:15:33] Caller 7 (Carol):  
-The Manchurian Candidate.
+The Manchurian Candidate. No, I'm sitting still.
 
 [02:15:34] Art Bell:  
-No, I'm. Oh, the Manchurian Candidate.
+Oh, the Manchurian Candidate.
 
 [02:15:36] Caller 7 (Carol):  
 You know, I think they're practicing on a lot of young kids just to see what they'll do, and isn't that the most horrible thing?
@@ -1370,7 +1382,7 @@ I agree with you. All right, thank you. I don't know about our genetic code chan
 Oh, good morning to you, Art.
 
 [02:21:10] Art Bell:  
-I'll turn your radio off, please.
+Turn your radio off, please.
 
 [02:21:12] Caller 10 (Chris):  
 I am turning it off right now.
@@ -1670,7 +1682,13 @@ I will, Art. Bye.
 All right. Take care. All the way from Hong Kong, China. We'll be right back. Well, all right. Let's once again give out that international number. We just snagged Hong Kong, so give it a shot. You've got to learn how to do it. Our website will give you some information, or you can ask the AT&T operator. The 800 toll-free line from anywhere in the world is 800-893-0903, 800-893-0903. Wildcard line. You're on the air. Hi.
 
 [02:34:39] Caller 12:  
-Hey, Art. Hello. Well, about these shadow people.
+Hey, Art.
+
+[02:34:40] Art Bell:  
+Hello.
+
+[02:34:41] Caller 12:  
+Well, about these shadow people.
 
 [02:34:43] Art Bell:  
 Yes.
@@ -1730,10 +1748,10 @@ Well, you know they killed someone close to me, so it's like a-
 Vendetta.
 
 [02:36:19] Caller 12:  
-Well, a mission. Well,
+Well, a mission.
 
 [02:36:21] Art Bell:  
-Vendetta.
+Well, vendetta.
 
 [02:36:22] Caller 12:  
 Well,
@@ -2084,10 +2102,10 @@ There's always the 1%, though. With this 1%,
 It's not even 1%. It's a zillionth of 1%. And but I just can't believe that these things you say.
 
 [02:46:27] Caller 16:  
-When did we start noticing these problems? Wasn't it 30 years ago? I think about-
+When did we start noticing these problems? Wasn't it 30 years ago or so?
 
 [02:46:32] Art Bell:  
-Yeah, about 30 years would be my guess.
+I think about- Yeah, about 30 years would be my guess.
 
 [02:46:34] Caller 16:  
 When the nightly news put the Vietnam War in our laps.

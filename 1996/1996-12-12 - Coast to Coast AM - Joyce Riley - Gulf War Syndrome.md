@@ -951,7 +951,7 @@ Yes, sir. They were never decontaminate. We were already working on them by the 
 What was the attitude of the intelligence community? I mean, if you had chemical casualties and you knew it, then obviously there was a chance you were going to do something. You were going to do something like you're doing right now and go on a radio talk show and say it.
 
 [01:39:55] Caller 9 (Ed):  
-Well, we were mashing it. They're in and out. I don't think.
+Well, we were a MASH unit. They're in and out. I don't think, you know-
 
 [01:39:59] Art Bell:  
 It's a good point.
@@ -2037,10 +2037,10 @@ Are you in L.A.?
 No, I'm in St. Louis, sir. But I and I.
 
 [02:51:20] Art Bell:  
-Well, I doubt they would drop it on St. Louis to control things. Well,
+Well, I doubt they would drop it on St. Louis to control things in-
 
-[02:51:23] Caller 34 (Brian):  
-No, no, no. What we did have a lot of problems here that.
+[02:51:24] Caller 34 (Brian):  
+Well, no, no, no. I- What- Well, we did have a lot of problems here that-
 
 [02:51:26] Art Bell:  
 Oh yes, okay.
@@ -2102,8 +2102,14 @@ Yes, alternative doctors who've been trying to help people like myself who've ha
 [02:54:58] Art Bell:  
 I know. I know about that. I mean, a lot of that has been stopped. They were going after vitamins, natural health food stores, that kind of thing.
 
-[02:55:05] Caller 35:  
-Was minor. It's the it's it was minor to me. Get out of business. The doctors who are actually doing something for people, but using alternative methods, because it's they're all in. I mean, the FDA has been in the pocket of the pharmaceutical companies, and Dr. Kessler. Thank God he's gone. But we may get somebody as bad in his place. But I have a lot of documentation on that. If you'd like me to send it.
+[02:55:04] Caller 35:  
+Yeah, well, vitamins was minor. It's the- It's- It's-
+
+[02:55:06] Art Bell:  
+Wasn't minor to me.
+
+[02:55:06] Caller 35:  
+Trying to get out of business the doctors who are actually doing something for people, but using alternative methods, because it's they're all in. I mean, the FDA has been in the pocket of the pharmaceutical companies, and Dr. Kessler. Thank God he's gone. But we may get somebody as bad in his place. But I have a lot of documentation on that. If you'd like me to send it.
 
 [02:55:27] Art Bell:  
 Well, here's how. You're welcome to. Here's how I figure it. If you can create a statute to experiment on the American people, the general population, you can do anything.
@@ -2244,7 +2250,13 @@ So then they've probably been doing it for a number of years.
 And number two, this isn't just an isolated case of a breach of the trust, I guess you'd call that. These people pass something of reason that comes to mind. If and I say if it's ever misused or abused against the American people, could very easily create the exact type of scenario that happened during the Inquisition.
 
 [03:02:10] Art Bell:  
-Maybe you could explain to me how this would be properly used. How do you experiment on the American people with chemical or biological agents in a proper manner? In other words, I'm sorry. Where do you say you were? In Kansas. Kansas, Kansas. Yeah, that's good. All right. So, a jet goes streaking over your little area of Kansas. There, shh, purple stuff descends down, and you have no idea what it is, of course. And where is explain to me the proper use of this?
+Maybe you could explain to me how this would be properly used. How do you experiment on the American people with chemical or biological agents in a proper manner? In other words, I'm sorry. Where'd you say you were?
+
+[03:02:27] Caller 37 (Mike):  
+In Kansas.
+
+[03:02:28] Art Bell:  
+Kansas. Kansas, you know, that's good. All right. So, a jet goes streaking over your little area of Kansas. There, shh, purple stuff descends down, and you have no idea what it is, of course. And where is explain to me the proper use of this?
 
 [03:02:50] Caller 37 (Mike):  
 I don't think I could.
@@ -2544,10 +2556,10 @@ Good morning, everybody. Ah, this is my desert. It's great to be here. I'm Art B
 Oh, hi, Art. It's Josie from Richmond, and I can't hear you at all anymore on the radio. But on the what you all were talking about a couple of hours ago, I have a couple of suggestions. One about the who might give solutions to this Gulf War problem, and also, well, I'll start with that. Citizens for Health in Tacoma, Washington, might be able to put you in touch with the president of the American Holistic Medical Association, a man named Gabby Allen Gabby, and people like that might be able to give you some help with that. Also, as to why this DOD statute came into being, I can't imagine our Congress passed any kind of law like that, and I'm wondering if they just arbitrarily put this in a book of statutes for the Department of Defense or just what is this?
 
 [03:19:29] Art Bell:  
-I don't know. How do you do that? I mean, isn't there this little Constitution thing that is supposed to get in the way of that sort of thing? Well,
+I don't know. How do you do that? I mean, isn't there this little Constitution thing that is supposed to get in the way of that sort of thing?
 
 [03:19:35] Caller 42 (Josie):  
-I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go-ahead to be able to do this sort of a thing. Well, it's very mind boggling.
+Well, I'm- I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go-ahead to be able to do this sort of a thing. Well, it's very mind boggling.
 
 [03:19:49] Art Bell:  
 Yeah, it's 50 USC S 1520.
@@ -2625,7 +2637,7 @@ It just makes you wonder where we're heading.
 No, no. I think I know. Thank you very much for the call. I think I know. Wildcard line, you're on the air. Hello.
 
 [03:22:23] Caller 45:  
-Hi, Art. Is it just blind coincidence, or is it Mount Sorat, and then a earthquake in Mendon, Nevada, 4.6, and then the earthquake between Australia and South America?
+Hi, Art. Is it just blind coincidence, or is it Montserrat, and then a earthquake in Minden, Nevada, 4.6, and then the earthquake between Australia and South America?
 
 [03:22:35] Art Bell:  
 Well, if you were Mother Earth right now, wouldn't you be throwing up?
@@ -2721,10 +2733,10 @@ The email.
 Oh, you mean our yes, our mailing list on
 
 [03:24:57] Caller 47:  
-Yeah, the list on the web page that Keith handles. Yeah, and anyway, we got I brought out something, and I've gotten a few posts back on it, and I thought it might be worthwhile tossing up in the air and seeing how many other people respond about it. And what it is is, well, I call it beating of wings. Oh
+Yeah, the list on the web page that Keith handles. Yeah, and anyway, we got I brought out something, and I've gotten a few posts back on it, and I thought it might be worthwhile tossing up in the air and seeing how many other people respond about it. And what it is is, well, I call it beating of wings.
 
 [03:25:15] Art Bell:  
-Yeah, I got a message about that.
+Oh yeah, I got a message about that.
 
 [03:25:17] Caller 47:  
 Yeah, I faxed you something.
@@ -2766,7 +2778,13 @@ Good morning.
 This is Charles from Colmard.
 
 [03:27:24] Art Bell:  
-RPH. Yes, hi, Charles.
+Well, hi-
+
+[03:27:24] Caller 48 (Charles):  
+RPH.
+
+[03:27:25] Art Bell:  
+Yes, hi, Charles.
 
 [03:27:27] Caller 48 (Charles):  
 You might remember my mail. I heard a lady caller from Nashville yesterday morning, and you kind of promised her to read something that was follow up to Morning Star, Morning Skies.

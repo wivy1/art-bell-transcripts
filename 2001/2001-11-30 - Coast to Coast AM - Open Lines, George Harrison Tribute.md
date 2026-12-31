@@ -370,7 +370,13 @@ Yes,
 And hopefully I would have been lucky enough to meet Mr. Hoagland. Unfortunately, I had to cancel, and of course, the whole thing was called off as well. But isn't that around the same longitude as Illinois? Or latitude or longitude, latitude. I forget which one it is, but
 
 [00:34:21] Art Bell:  
-I'm not really sure. I have no idea if it's close in lateral lines. I have no idea. I mean, you get out a globe and you can decide for yourself. But I can tell you this: if you get the opportunity to go to Egypt and Giza, you should go. My wife and I were very fortunate, along with some of you, to go to Egypt, and Egypt was amazing. It gives you a whole new sort of look at life. To go and to look at something that ancient and that incredible and that impossible, and as you actually walk in it and you touch it and you look at it, you have a sense of wonder and awe that it could ever have been done because it can't even be done today. They can't duplicate what was done then. Not even close. Nobody has a clue how it was done. There was some sort of technology that they had that we probably could still have if we had remembered. But apparently we've forgotten. First-time caller line, you're on the air. Hi.
+I'm not really sure. I have no idea if it's close in lateral lines.
+
+[00:34:30] Caller 8 (Tim):  
+Well, there-
+
+[00:34:30] Art Bell:  
+I have no idea. I mean, you get out a globe and you can decide for yourself. But I can tell you this: if you get the opportunity to go to Egypt and Giza, you should go. My wife and I were very fortunate, along with some of you, to go to Egypt, and Egypt was amazing. It gives you a whole new sort of look at life. To go and to look at something that ancient and that incredible and that impossible, and as you actually walk in it and you touch it and you look at it, you have a sense of wonder and awe that it could ever have been done because it can't even be done today. They can't duplicate what was done then. Not even close. Nobody has a clue how it was done. There was some sort of technology that they had that we probably could still have if we had remembered. But apparently we've forgotten. First-time caller line, you're on the air. Hi.
 
 [00:35:34] Caller 9:  
 Oh, hi, Art.
@@ -568,10 +574,10 @@ Wanted to talk a little bit about more about cloning. I hope to push you more to
 Okay, let's rock. I mean, I'm glad to offer up my worries and fears to you, and you can instead. Why don't you start? Why should I be in favor of cloning?
 
 [00:46:32] Caller 11:  
-Well, I think the term is a scientific term that has to do with you know the repetitive nature of growing cells, and thus you can you know and it goes from a variety of different issues. They've been cloning plants, and you know and looking at being able to create an entire being, especially a mammal clone. You know, of course, it's been done with Dolly the sheep and so forth, and I'm sure, as you say, someone will probably try to do it with a human. However, the same thing can be said for almost any technology that it can be used inappropriately. You know, as with an individual who can take over an airplane full of gasoline and its passengers and smash it in as a woman.
+Well, I think the term is a scientific term that has to do with you know the repetitive nature of growing cells, and thus you can you know and it goes from a variety of different issues. They've been cloning plants, and you know and looking at being able to create an entire being, especially a mammal clone. You know, of course, it's been done with Dolly the sheep and so forth, and I'm sure, as you say, someone will probably try to do it with a human. However, the same thing can be said for almost any technology that it can be used inappropriately. You know, as with an individual who can take over an airplane full of gasoline and its passengers and smash it in as a weapon of destruction.
 
-[00:47:15] Art Bell:  
-Okay, okay. Answer this for me, then, sir. What, what's appropriate about cloning a human being? I mean, in the case of Dolly, they had a lot of failures and a lot of monsters before they got Dolly. Now, if that's going to happen with a human being, I'd like to hear your justification for it.
+[00:47:14] Art Bell:  
+Okay, okay, okay. Answer this for me, then, sir. What, what's appropriate about cloning a human being? I mean, in the case of Dolly, they had a lot of failures and a lot of monsters before they got Dolly. Now, if that's going to happen with a human being, I'd like to hear your justification for it.
 
 [00:47:35] Caller 11:  
 Well, my justification isn't for the monsters that could be genetically created by man. I think you have to be aware that genetic monsters are created by nature on a daily basis. Man are born and are raised by people and animals and so forth. It's a sad fact of nature on those aspects. As far as man's manipulation of those genes, I really don't know how deeply, how far they took these fetuses. I really don't know. I don't know. I didn't hear any.
@@ -1993,10 +1999,10 @@ I know that you're a very imaginative avant-garde person, and you can imagine so
 That would be the Guf.
 
 [01:51:38] Caller 25 (Bridget):  
-The Guf.
+The Guf?
 
 [01:51:38] Art Bell:  
-Yes, they call.
+Yeah, they call it.
 
 [01:51:39] Caller 25 (Bridget):  
 And I wonder. I wonder. I'd like to ask you: Is it possible to imagine souls waiting for clones to become, so that they can have the experience?
@@ -2065,7 +2071,7 @@ I was wondering if you get to talk to him, can you be in the same room as him wh
 Oh, this is radio.
 
 [01:54:03] Caller 26 (Mike):  
-There's no way to get him up to where you're at.
+There's no way to get him up to you where you're at, then? If-
 
 [01:54:06] Art Bell:  
 Well, yeah, there's always ways to do everything. I don't know. If I were to see somebody actually levitate in front of me, I'd probably lose my cookies. I mean, wouldn't you?
@@ -2311,10 +2317,10 @@ But what if we scientifically proved that everybody's born with a soul, so that 
 And what if we proved nobody has any souls?
 
 [02:05:12] Caller 30:  
-Well, that's part of the point. The other point is maybe we are clones. You ever think of it?
+Well, that's part of the point. The other point is maybe we are clones. You ever think of that?
 
 [02:05:20] Art Bell:  
-Well, sure, I've thought of it. You are relatives of the Anunnaki.
+Well, sure, I've thought of it. You know, relatives of the Anunnaki.
 
 [02:05:23] Caller 30:  
 Well, I don't have to convince you that there's other life in the universe.

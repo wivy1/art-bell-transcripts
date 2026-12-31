@@ -497,13 +497,7 @@ I know. I have a feeling. I mean, two and two is four. It's this simple.
 Well, I knew that you would be real down on Kiviat because of, you know, what he said about Billy Meier.
 
 [00:40:06] Caller 8 (Fritz):  
-Well, not just about Billy Meier, but the whole thing-the way he's using the approach. I mean, he's just totally wrong. And the other amateur corps-you know-that team is a joke.
-
-[00:40:16] Art Bell:  
-Well,
-
-[00:40:17] Caller 8 (Fritz):  
-Let's watch the show number two.
+Well, not just about Billy Meier, but the whole thing-the way he's using the approach. I mean, he's just totally wrong. And the other amateur, Korff-you know-that team is a joke. Well, let's watch this show number two.
 
 [00:40:19] Art Bell:  
 Yeah, when's it going to be on?
@@ -902,7 +896,13 @@ Oh, you have outlived a lot of your competition,
 Right? But my competition, a lot of them's put away, or you know. And we started this, and I think I told you about 35 years ago, about 1965. I got involved with different organizations that were into Ouija boards and spiritual churches and seances, and I got really interested in it, and it was a way of developing and finding out what was really going on in the.
 
 [01:02:03] Art Bell:  
-Well, what do you say? I mean, is there anything to it, or is it all a bunch of baloney? Ouija boards.
+Well, what do you say? I mean, is there anything to it, or is it all a bunch of baloney?
+
+[01:02:06] Joseph DeLouise:  
+Well-
+
+[01:02:06] Art Bell:  
+Ouija boards.
 
 [01:02:08] Joseph DeLouise:  
 The Ouija board, if it works, it'll destroy you.
@@ -1315,13 +1315,7 @@ Oh, wait a minute! Keep that ball wrapped up and don't let anybody touch it.
 No.
 
 [01:34:04] Joseph DeLouise:  
-No, because it takes us the charge that you're putting into the belief. I mean, it's like it's almost like,
-
-[01:34:13] Art Bell:  
-Oh, do you really believe that?
-
-[01:34:14] Joseph DeLouise:  
-Well, I do believe. You know, it's like letting somebody drive your car. You don't let somebody drive your car.
+No, because it takes us the charge that you're putting into the belief. I mean, it's like it's almost like, "Oh, do you really believe that?" Well, I do believe. You know, it's like letting somebody drive your car. You don't let somebody drive your car.
 
 [01:34:21] Art Bell:  
 Well, is there actually anything? You're damn right, I don't let people drive my car. Is there anything really special about crystal,
@@ -1489,7 +1483,13 @@ And I'm thinking, of course, you're going to get married, idiot. Somebody's goin
 What's that?
 
 [01:41:38] Joseph DeLouise:  
-You don't know what happiness is until you get married, and then it's too late. I usually don't add the last part.
+You don't know what happiness is until you get married, and then it's too late.
+
+[01:41:45] Art Bell:  
+Gee, that's-
+
+[01:41:46] Joseph DeLouise:  
+I usually don't add the last part. Right.
 
 [01:41:48] Art Bell:  
 Well, so you're sort of a little down on the 900 people.
@@ -2002,7 +2002,13 @@ Or how about once they are sick, can they turn it around?
 Oh, absolutely. They can turn it around by being able to contact the light, the light, the light. Where does the light come from? A lot of people say, "Joseph, you talk about the light. What is the light?" Well, the light is this spiritual energy that's transmitted all over. The light's all over, and the darkness is all over. And once you start seeing the light and you're feeling the light and you see it penetrating your body, you start getting well again because then you're eating right, you're thinking right, you're doing the right thing.
 
 [02:06:00] Art Bell:  
-Let me tell you a quick little story. This is going to-I hope it bothers everybody the way it bothered me. Several years ago, I was interviewing John Lear. He's the son of Bill Lear, the fellow who invented the Learjet and the eight-track tape machine and all the rest of that. John is still, to this very day, a good friend of mine, and he told me that he was told by somebody else who he absolutely had faith in that these near-death experiences, where people see the light. In fact, when you do die, there is a choice to go to the light or the darkness. And he said to me one night, "You know, I've got good hard information that it's a trick that you shouldn't go to the light, that it's a trick, that the only way you're going to get where you want to go is to go to the darkness." And I said, what? I said, what? No, no. Now, thanks a lot for planting that one in my brain.
+Let me tell you a quick little story. This is going to-I hope it bothers everybody the way it bothered me. Several years ago, I was interviewing John Lear. He's the son of Bill Lear, the fellow who invented the Learjet and the eight-track tape machine and all the rest of that. John is still, to this very day, a good friend of mine, and he told me that he was told by somebody else who he absolutely had faith in that these near-death experiences, where people see the light. In fact, when you do die, there is a choice to go to the light or the darkness. And he said to me one night, "You know, I've got good hard information that it's a trick that you shouldn't go to the light, that it's a trick, that the only way you're going to get where you want to go is to go to the darkness." And I said, what?
+
+[02:06:54] Joseph DeLouise:  
+What?
+
+[02:06:55] Art Bell:  
+I said, what? No, no. Now, thanks a lot for planting that one in my brain.
 
 [02:07:00] Joseph DeLouise:  
 Right now, he planted something in your brain. Right, go to the darkness. That's his reality. That's his reality.
@@ -2355,11 +2361,14 @@ I'll tell you, I've never never seen something. I've never seen a fire quite lik
 [02:23:21] Joseph DeLouise:  
 Oh, you burn. You burn whatever it was-the spirit or the energy or whatever. You know, a lot of people are going to run out and do this to buy it to see if they can do it.
 
+[02:23:31] Art Bell:  
+Hmm.
+
 [02:23:31] Caller 12:  
 I advise you not to.
 
-[02:23:33] Joseph DeLouise:  
-And when it works, that's when you get problems.
+[02:23:32] Joseph DeLouise:  
+Curious. And when it works, that's when you get problems.
 
 [02:23:37] Caller 12:  
 Yeah.

@@ -556,7 +556,7 @@ I have a story. I have a son, Dylan, who, when he was about, he's about the same
 I honestly hope it's not too many children listening. Really, I do.
 
 [00:28:15] Caller 5 (Dana):  
-There might be a few. A long time ago, when I was young, I was very fortunate because my best friend was also my cousin, and it had been a Friday night. I was going over to my aunt's and uncle's farm to do a sleepover with my cousin Kelly. And late that night, it was a great night, but we had heard noises coming from his window, from the outside of the farm window. Now I'm sure that many of the young listeners, from time to time, might have heard noises coming from their window. Now my uncle and aunt had a big farm, but the farm was right next to the old Mesa Cemetery. So that's where these noises were coming from. Early Saturday morning, we got up, Kelly and I loaded our Daisy Red Ryder BB guns, and proceeded to
+There might be a few. A long time ago, when I was young, I was very fortunate because my best friend was also my cousin, and it had been a Friday night. I was going over to my aunt's and uncle's farm to do a sleepover with my cousin Kelly. And late that night, it was a great night, but we had heard noises coming from his window, from the outside of the farm window. Now I'm sure that many of the young listeners, from time to time, might have heard noises coming from their window. Now my uncle and aunt had a big farm, but the farm was right next to the old Mesa Cemetery. So that's where these noises were coming from. Early Saturday morning, we got up, Kelly and I loaded our Daisy Red Ryder BB guns, and proceeded to get re-
 
 [00:29:07] Art Bell:  
 Heavy armament.
@@ -850,7 +850,7 @@ Okay.
 And I didn't even know how to shoot a gun.
 
 [00:44:26] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:44:26] Caller 8 (Peggy):  
 But anyway, I was so terrified after. Oh, this happened. Oh, I would say 20, 30 times.
@@ -1021,7 +1021,13 @@ Yeah, he was declared. Yeah, they said patient just died, and so I went back the
 Well, that alone is just absolutely astounding.
 
 [00:52:33] Caller 9 (Sharon):  
-Well, I know it's happened to a lot of people I know, but anyway, she was telling me. She said, "Well, I'm going to tell you who this was or why this accident happened." And she starts to describe this young man, and then she tells us that it was my brother-in-law. He was trying to warn my husband not to get on the ladder because my husband didn't notice he put the wrong end of the ladder down. He had to round it in instead of the flat in. He was trying to warn him not to get on the ladder,
+Well, I know it's happened to a lot of people I know, but anyway, she was telling me. She said, "Well, I'm going to tell you who this was or why this accident happened." And she starts to describe this young man, and then she tells us that it was my brother-in-law. He was trying to warn my husband not to get on the ladder because my husband didn't notice he put the wrong end of the ladder down. He had the rounded end instead of the flat end.
+
+[00:52:58] Art Bell:  
+Oh!
+
+[00:52:58] Caller 9 (Sharon):  
+He was trying to warn him not to get on the ladder,
 
 [00:52:59] Art Bell:  
 And that's why the ladder was shaking.
@@ -1219,7 +1225,19 @@ Okay, so that make me nervous.
 Yeah.
 
 [01:04:50] Caller 12 (Jim):  
-So as there, as I first we first laid sight upon them, they appeared to be about 75 yards away from us and coming straight towards us, floating straight towards us. And I just casually said, "Here come a couple people." And about three seconds later, they appeared to be only about 50 yards away, and I said, "And they're coming pretty fast." And then about two or three seconds later, they appeared about only 25 yards away, and I shouted, "Get in the car!" And we scrambled into the car, nervous wrecks, and I'm shaking my keys so bad I could barely get the car started. And finally, I get it started, and I gun the car, peel out, just as my girlfriend, who's looking out the back window, screams, "Jimmy, go!" And we got out of there and drove home. We were scared out of our minds, and we took a lot of time to quiet down. And I began to ask her to tell me her version of this story. I didn't tell her anything that I saw. I just wanted to see what she would tell me. Yes, see how well they match, and they matched virtually perfectly in every detail. But she did add that as I was peeling out, and she was looking over her shoulder out the rear window, these two ghostly figures had closed the remaining distance and were nearly upon us.
+So as there, as I first we first laid sight upon them, they appeared to be about 75 yards away from us and coming straight towards us, floating straight towards us. And I just casually said, "Here come a couple people." And about three seconds later, they appeared to be only about 50 yards away, and I said, "And they're coming pretty fast." And then about two or three seconds later, they appeared about only 25 yards away, and I shouted, "Get in the car!" And we scrambled into the car, nervous wrecks, and I'm shaking my keys so bad I could barely get the car started. And finally, I get it started, and I gun the car, peel out, just as my girlfriend, who's looking out the back window, screams, "Jimmy, go!" And we got out of there and drove home. We were scared out of our minds, and we took a lot of time to quiet down. And I began to ask her to tell me her version of this story. I didn't tell her anything that I saw. I just wanted to see what she would tell me.
+
+[01:05:54] Art Bell:  
+Yes.
+
+[01:05:55] Caller 12 (Jim):  
+See how well they match.
+
+[01:05:56] Art Bell:  
+Uh-huh.
+
+[01:05:57] Caller 12 (Jim):  
+And they matched virtually perfectly in every detail. But she did add that as I was peeling out, and she was looking over her shoulder out the rear window, these two ghostly figures had closed the remaining distance and were nearly upon us.
 
 [01:06:13] Art Bell:  
 Oh my God!
@@ -1711,13 +1729,19 @@ Yeah.
 These vehicles are pushed over these train tracks in San Antonio, and you can actually see little children's hand marks on the back of the vehicles.
 
 [01:30:38] Caller 17 (John):  
-Yeah, I tried the baby powder, but I never got anything from that. But what's amazing that this vehicle that we're in, yes, very big, very humongous. And
+Yeah, I tried the baby powder, but I never got anything from that. But what's amazing that this vehicle that we're in
+
+[01:30:46] Art Bell:  
+Yes.
+
+[01:30:46] Caller 17 (John):  
+Was very big, very humongous.
 
 [01:30:48] Art Bell:  
-What? And did it move?
+And what- And did it move?
 
 [01:30:49] Caller 17 (John):  
-Yeah, it moved. It moved. It. And what was weird is that it goes on a like a it goes up on a hill a little bit. And the third time around, I was messing. I was telling my friend to mess with the brakes. He kept messing with the brakes. He kept messing with the brakes. I told him when you get right to the slope and the truck's pointing kind of up at an angle.
+Yeah, it moved. It moved it. And what was weird is that it goes on a like a it goes up on a hill a little bit. And the third time around, I was messing. I was telling my friend to mess with the brakes. He kept messing with the brakes. He kept messing with the brakes. I told him when you get right to the slope and the truck's pointing kind of up at an angle.
 
 [01:31:03] Art Bell:  
 Yes.
@@ -2206,7 +2230,7 @@ It's burning it, and I can tell you, I can still feel it to this day. It was the
 Got it. And so, how did you get down?
 
 [01:58:22] Caller 23 (Pat):  
-Well, she comes running out and she's in... She jumps in front and she starts swinging the knife everywhere. I mean, she's just trying to... swinging it out in the air, and she's just attacking whatever it could be that's got me there. And she's making crosses, and yeah. But my grandmother then, she was probably 60, 70 years old, and we knew her in the family as kind of a, you know, real religious woman, even though might say a white witch or anything like that. And she was from Spain. Just a...
+Well, she comes running out and she's in... She jumps in front and she starts swinging the knife everywhere. I mean, she's just trying to... swinging it out in the air, and she's just attacking whatever it could be that's got me there. And she's making crosses, and yeah. But my grandmother then, she was probably 60, 70 years old, and we knew her in the family as kind of a, you know, real religious woman, even though might say a white witch or anything like that. And she was from Spain. Just a real-
 
 [01:58:46] Art Bell:  
 So she knew, she knew...
@@ -2224,7 +2248,7 @@ Exactly.
 Got it.
 
 [01:58:51] Caller 23 (Pat):  
-And she started saying some words I couldn't even tell you to this day because I'm still busy. I'm screaming at the top of my lungs. There's people coming out. I mean there's witnesses. There was plenty of people that saw what was happening. That you know you really can't describe what you're seeing.
+Exac- And she started saying some words I couldn't even tell you to this day because I'm still busy. I'm screaming at the top of my lungs. There's people coming out. I mean there's witnesses. There was plenty of people that saw what was happening. That you know you really can't describe what you're seeing.
 
 [01:59:04] Art Bell:  
 So you think she had the right words?
@@ -2512,7 +2536,13 @@ Marvelous. Several years ago, when I was just breaking into the trucking industr
 Yes, sir.
 
 [02:15:50] Caller 28:  
-And lovely summer night, just marvelous. And I'm driving along, about all about half asleep in the middle of the night, and all of a sudden, out of the blue comes this little voice says, "Lovely night." And I kind of looked off to the right side of the cab, and just a fleeting glimpse of this blonde girl in a white full skirted dress. And I thought, okay, yeah, too many miles, too many hours. Yeah, kept on going. There was a Denny's about 20 miles in front of me. I was going to stop at for coffee.
+And lovely summer night, just marvelous. And I'm driving along, about all about half asleep in the middle of the night, and all of a sudden, out of the blue comes this little voice says, "Lovely night." And I kind of looked off to the right side of the cab, and just a fleeting glimpse of this blonde girl in a white full skirted dress. And I thought, okay, yeah, too many miles, too many hours.
+
+[02:16:22] Art Bell:  
+Yeah.
+
+[02:16:23] Caller 28:  
+And kept on going. There was a Denny's about 20 miles in front of me. I was going to stop at for coffee.
 
 [02:16:27] Art Bell:  
 Good for you.

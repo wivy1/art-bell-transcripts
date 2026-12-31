@@ -863,7 +863,7 @@ Yeah, basically.
 Without dimming down the town.
 
 [00:27:55] Mike Marcum:  
-Well, yeah, only the electromagnets only use about eight kilowatts, so it's about the same as a light fixture, maybe a tiny bit more, but.
+Well, yeah, only the electromagnets only use about eight kilowatts, so it's about the same as an electric stove, maybe a tiny bit more, but.
 
 [00:28:02] Art Bell:  
 Right. You know, you are getting very close now to the technology described in the Philadelphia Experiment. Do you realize that?
@@ -1570,28 +1570,55 @@ It reappeared roughly half a second later.
 Half a second later.
 
 [00:54:05] Mike Marcum:  
-Yeah.
+Yeah, this thing was sitting on the edge of a makeshift table.
 
 [00:54:06] Caller 1 (Tony):  
 When it disappeared, was it inside a ball of plasma or what? I mean,
 
 [00:54:12] Mike Marcum:  
-Okay, you know what the sparkly, you know what heat signature looks like, right? Yeah, like the both sources of heat, you get wavy lines.
+Okay, you know what the sparkly- You know what a heat signature looks like, right?
+
+[00:54:16] Caller 1 (Tony):  
+Yeah.
+
+[00:54:17] Mike Marcum:  
+Like above a source of heat, you get wavy lines?
 
 [00:54:19] Caller 1 (Tony):  
-Huh.
+Uh-huh.
 
 [00:54:19] Mike Marcum:  
-Well, this was like it was like heck, I’m surprised I even noticed it. Basically, I thought I was seeing things. Basically, this was kind of like amoeba shaped, instead of just going straight up and down. The wavy lines, they were well, we weren't really wavy lines unless you like pay attention to the background of it. But it was like kind of amoeba shaped.
+Well, this was like it was like heck, I’m surprised I even noticed it. Basically, I thought I was seeing things. Basically, this was kind of like amoeba shaped, instead of just going straight up and down.
+
+[00:54:30] Caller 1 (Tony):  
+Uh-huh.
+
+[00:54:30] Mike Marcum:  
+The wavy lines, they were- Well, they weren't really wavy lines unless you, like, pay attention to the background-
+
+[00:54:35] Caller 1 (Tony):  
+Uh-huh.
+
+[00:54:35] Mike Marcum:  
+Of it, but-
+
+[00:54:36] Caller 1 (Tony):  
+Like a mirage.
+
+[00:54:36] Mike Marcum:  
+It was like kind of amoeba shaped.
 
 [00:54:38] Caller 1 (Tony):  
-Kind of like a mirage type shape. Yeah.
+Kind of like a mirage type shape.
+
+[00:54:39] Mike Marcum:  
+Yeah.
 
 [00:54:40] Caller 1 (Tony):  
-Or heat waves, you're saying, like.
+Or heat waves, you're saying, like on a-
 
 [00:54:42] Mike Marcum:  
-Yeah, but they're going straight up and down. It was going kind of circular.
+Yeah, but instead of going straight up and down, it was going kind of circular.
 
 [00:54:45] Caller 1 (Tony):  
 Okay, so none of this stuff was videotaped.
