@@ -872,10 +872,10 @@ Well, hardening requires weight. I mean, you've got to put lead or something lik
 Well, for electronic equipment, you don't need a great deal. Hardening is more of a technical term rather than a weight term.
 
 [01:02:23] Art Bell:  
-But what you are arguing here is that minus this hardening, these satellites would not function, would die very quickly from radiation. Though that's a material, electronic thing, would die of radiation very quickly without this hardening.
+But what you are arguing here is that minus this hardening, these satellites would not function, would die very quickly from radiation. Though that's a material, electronic thing, would die of radiation very quickly without this hardening, yes?
 
 [01:02:38] Marcus Allen:  
-Yes, that's correct. Yeah, yeah. Well, one of the known results, or one of the known effects of a nuclear explosion, is that it takes out all electronic equipment.
+That's correct. Yep. Yep. Well, one of the known results, or one of the known effects of a nuclear explosion, is that it takes out all electronic equipment.
 
 [01:02:50] Art Bell:  
 Quite so.
@@ -2578,10 +2578,10 @@ around Central Park if you want to.
 Absolutely.
 
 [02:25:01] Marcus Allen:  
-So, to take a photograph of a lander on the moon, at some point, I'm going to have to say, "Okay, what I'm looking at is what is real, or what I'm looking at is not real." If we can show a photograph taken on the moon, whether it's by an Earth-based telescope, as this article was talking about-
+So, to take a photograph of a lander on the moon, at some point, I'm going to have to say, "Okay, what I'm looking at is what is real, or what I'm looking at is not real." If we can show a photograph taken on the moon, whether it's by an Earth-based telescope, as this article was talking about, basically-
 
 [02:25:21] Art Bell:  
-One in Chile.
+The one in Chile.
 
 [02:25:22] Marcus Allen:  
 In Chile, yeah, it's a fairly new telescope, or it was taken, or a picture taken from an orbiting unmanned craft. Now, there's an interesting point here because in 1994, NASA launched the Clementine satellite,

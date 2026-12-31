@@ -287,7 +287,7 @@ So that people understand what it is you're telling them right now, you're talki
 Well, at least 4,500 years ago, if we accept the orthodox dating for the pyramid, and perhaps long before that. It's a very disturbing and troubling finding, and as I say, it's a finding which really can't be written off as a sort of lunatic fringe speculation because of the real solidity of the two people separated by almost 100 years, who came up with this information, Flinders Petrie in the early 1900s was completely baffled. I mean, this was perhaps one of the most orthodox of all orthodox egyptologists, and he really believed that he demolished most 19th century speculation about the pyramid. But he was baffled, baffled, baffled by this one issue of the speed of the drills, because the ancient Egyptians in that period, the period of the construction of the Great Pyramid, are really supposed to have only had copper tools, and any fool knows that copper cannot cut into a stone as hard as granite. Indeed, no matter how much you temper the copper, you just can't drill granite with it. And if you embed, for example, jewels into the tip of the tubular drill, you then have the question of the pressure that's applied to the drill, and that pressure would collapse any copper tube. So we have a real problem here, which has never been resolved, and which hints very strongly at a lost technology at Giza.
 
 [00:49:51] Art Bell:  
-Graham, I had the opportunity while I was there to lie in what is called the sarcophagus.
+Graham, I had the opportunity while I was there to lie in what is called the sarcophagus, and-
 
 [00:49:57] Graham Hancock:  
 Well, me too. I've done that. It's a great place to be.

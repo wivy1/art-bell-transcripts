@@ -462,10 +462,16 @@ Today, we've added 100 parts per million to the atmosphere of carbon dioxide. So
 But we're you know we're clearly in a breathtaking race to overload the system with carbon dioxide, and that's why you know thousands of scientists now, 2,000 scientists, on four different occasions over the last 15 years, have issued these urgent warnings and have told us to move quickly to solve this problem. And we put our fingers in our ears and start singing la la la la la and don't hear. And
 
 [01:31:49] Art Bell:  
-Okay, so looking back 1 million years, Larry, you're saying that in cycles over the last million years, it was between 180 parts per million and 281 parts per million at the worst point, and now we're more than 100 above that. Is that yeah?
+Okay, so looking back 1 million years, Larry, you're saying that in cycles over the last million years, it was between 180 parts per million and 281 parts per million at the worst point, and now we're more than 100 above that. Is that-
+
+[01:32:05] Larry Schweiger:  
+Yeah.
+
+[01:32:06] Art Bell:  
+Actually-
 
 [01:32:06] Larry Schweiger:  
-Actually, yeah, we actually have good ice records going back 800,000 years that show the pattern that I just described and the scientists have estimated that we have not seen the levels that we're currently seeing for probably about 1 million years. But you know, clearly we know in the last 800,000 years from the ice record, we know that we've not been anywhere near this, and it's been you know we're about 100 parts per million above what we've previously seen.
+Yeah, we actually have good ice records going back 800,000 years that show the pattern that I just described and the scientists have estimated that we have not seen the levels that we're currently seeing for probably about 1 million years. But you know, clearly we know in the last 800,000 years from the ice record, we know that we've not been anywhere near this, and it's been you know we're about 100 parts per million above what we've previously seen.
 
 And you know, we also know that the you know the Earth in the ancient time was actually much warmer than it is today. But we also know that the Earth was very different. It was inhabited by cold-blooded animals and had a lot of ferns and other you know vegetative species that handle low light conditions. And you know, as you heat up the Earth, you put more moisture in the sky, and you lower the amount of over time. You will lower the amount of sunlight entering the system, and that ultimately will be the stabilizer that occurs. But unfortunately, the planet will be enveloped in a cloud when that happens. So it's not
 

@@ -151,7 +151,13 @@ No, I didn't, because there was really high security. With Survivor had just sta
 Really?
 
 [00:12:40] Brittany Petros:  
-Yeah. So I told my company that I had gotten a job at an internet company that hadn't gone public yet, and I was really sorry that I couldn't give proper notice. I mean, you know, I gave them a week, and I just apologized all over myself, and just told them that I couldn't give them any information because it hadn't gone public, and it was just too big of a risk. If I had to ask for a leave of absence, they would have wanted to know why, and too many people would have known. It would have jeopardized my chance of...
+Yeah. So I told my company that I had gotten a job at an internet company that hadn't gone public yet, and I was really sorry that I couldn't give proper notice.
+
+[00:12:49] Art Bell:  
+Ah.
+
+[00:12:49] Brittany Petros:  
+I mean, you know, I gave them a week, and I just apologized all over myself, and just told them that I couldn't give them any information because it hadn't gone public, and it was just too big of a risk. If I had to ask for a leave of absence, they would have wanted to know why, and too many people would have known. It would have jeopardized my chance of...
 
 [00:13:06] Art Bell:  
 All right. Well, you went into the house with Eddie, Curtis, Josh, George, Will, Jamie, Karen, Cassandra, and Jordan. And so my question would be, if you rush forward to when you first entered the house, what kind of impressions... what was going through your mind when you walked into the house and sat down with all of these people?
@@ -256,10 +262,10 @@ Let me tell you something you might not know. On the web, it came down completel
 Uh-huh.
 
 [00:16:45] Art Bell:  
-Cut or slashed on the chicken wire?
+Cut or slashed on the chicken wire out there?
 
-[00:16:48] Brittany Petros:  
-Yeah, got stuck in between a post and the wall.
+[00:16:47] Brittany Petros:  
+Yeah, it got stuck in between a post and the wall.
 
 [00:16:50] Art Bell:  
 Well, it's the only time they really censored things, and I mean they really censored things.
@@ -289,7 +295,7 @@ Yeah, I was really mad because they took forever to take that chicken.
 Yeah, that's-
 
 [00:17:31] Brittany Petros:  
-We were in the room forever.
+We were in the red room forever, and they didn't take him.
 
 [00:17:32] Art Bell:  
 That's right. That's right. And so you were, I guess, complaining, and they were probably sitting back there, CBS and the company that ran this Endemol, is it? Then I'm sure they were trying. They were saying, God, do we go in? Do we interfere? Do we go in and save the chicken? What do we do? What do we do?
@@ -778,6 +784,12 @@ Well, now I remember you had an opportunity to send Josh a message, and you had 
 Oh, funny!
 
 [00:37:48] Art Bell:  
+So-
+
+[00:37:49] Brittany Petros:  
+Yeah.
+
+[00:37:49] Art Bell:  
 So, then when you got out and you got to see all of this, you had an opportunity to give Josh a message, and you told him, as I recall, you could only trust- what did you say?
 
 [00:37:58] Brittany Petros:  
@@ -1105,13 +1117,19 @@ So everyone was taken totally by surprise tonight when poor Mike fell into the f
 Well, I don't see how they could bring anybody back since they didn't do what they normally do and boot somebody off because he was taken away. That would add a week to the whole thing, wouldn't it?
 
 [00:58:27] Burt Kearns:  
-Right, it wouldn't. If the ratings are good, they would love nothing more than to have another week.
+Right, it wouldn't. If the ratings are good, they would love nothing more than to have an extra week.
 
-[00:58:32] Art Bell:  
-Yeah, you've got a good point there.
+[00:58:31] Art Bell:  
+And another- Yeah, you've got a good point there.
 
 [00:58:34] Burt Kearns:  
-Certainly build that. It was another example of just how good Survivor was. Was what happened after the Mike fell into the fire as they were taking him away, something you rarely see on television today. They let everything unfold in silence without words for many minutes.
+Certainly build that.
+
+[00:58:34] Art Bell:  
+Yeah.
+
+[00:58:35] Burt Kearns:  
+But it was another example of just how good Survivor was, was what happened after Mike fell into the fire as they were taking him away, something you rarely see on television today. They let everything unfold in silence without words for many minutes.
 
 [00:58:52] Art Bell:  
 That's right.
@@ -1603,10 +1621,10 @@ They decided not to include that in the actual show. It probably showed up on th
 It did, it did. All of that showed up on the web. Although I'll tell you something. Occasionally, they would even censor the web. As I was telling Britt, when something got a little too hot to handle, especially when there was criticism of CBS, all of a sudden you were looking at the chicken cam, a bunch of chickens walking around.
 
 [01:33:21] Burt Kearns:  
-When things got too hot.
+Right. When things got too hot.
 
 [01:33:24] Art Bell:  
-That's right.
+Yeah, that's right.
 
 [01:33:25] Burt Kearns:  
 Not the case in Holland, where the show originated. That became the biggest show in the history of Dutch television because one of the contestants began to have sex with all the other ones. She was a housewife who went berserk within the confines of the Big Brother house.
@@ -1645,7 +1663,7 @@ Skin was off. You know, it's funny talking about these desert island shows. The 
 Really?
 
 [01:35:19] Burt Kearns:  
-So we found a couple, brought them to a to an island that was deserted. It was just the two people and a camera crew. We put them in their own tent, and we gave them food, and we put the camera crew in a separate tent and let them actually spend a week on this beach. And the camera crew kept a respectful distance most of the time. Then went in and followed them around. There were two things we didn't realize. One, we weren't prepared for the number of mosquitoes on the island at night.
+So we found a couple, brought them to an island that was deserted. It was just the two people and a camera crew. We put them in their own tent, and we gave them food, and we put the camera crew in a separate tent and let them actually spend a week on this beach. And the camera crew kept a respectful distance most of the time. Then went in and followed them around. There were two things we didn't realize. One, we weren't prepared for the number of mosquitoes on the island at night.
 
 [01:35:45] Art Bell:  
 Yeah.

@@ -1538,7 +1538,13 @@ Take me back to the Dust Bowl. You mentioned the Dust Bowl, and I've never reall
 Well, in a sense, I do. I followed the UN report on topsoils, and since about 1950, now about one quarter of the topsoil in the agricultural regions of the world has been lost. But when you look where it has been lost, and of course that's what the Dust Bowl was. This was simply all the topsoil blowing away. It almost always goes back to sort of a very primitive cut and run agriculture. And -
 
 [01:47:04] Art Bell:  
-So it was man that did this, and not a climate change?
+So it was man that did this,
+
+[01:47:07] Peter Ward:  
+Yeah.
+
+[01:47:07] Art Bell:  
+And not a climate change?
 
 [01:47:08] Peter Ward:  
 No, it was really crappy agricultural practices in those days. We probably had a year or two of drought, but it was mainly the way they were farming was very ineffectually and very inefficiently, and now we have systems, as I understand it, where you farm contours, you work the contours, and there's a whole lot of ways that you can keep soil in place.
@@ -1717,8 +1723,17 @@ Oh, I'm all for that. Let's hear the good news.
 [01:57:27] Peter Ward:  
 The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about 10 years ago.
 
-[01:57:43] Peter Ward:  
-But the bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50-meter-wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event. Right. We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every 100 years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
+[01:57:43] Art Bell:  
+Huh.
+
+[01:57:44] Peter Ward:  
+But the bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50-meter-wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event.
+
+[01:58:10] Art Bell:  
+Right.
+
+[01:58:11] Peter Ward:  
+We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every 100 years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
 
 [01:58:39] Art Bell:  
 Yes.
@@ -1865,9 +1880,15 @@ Probably nothing good. I mean, anything hitting that hard is going to displace a
 The thing about the 50-meter things is they never hit the ground. I mean, they totally disintegrate in the up in the atmosphere. They come down, and the reason there is an air burst, they compress the air. They're just not big enough to make it to the ground. So they
 
 [02:05:13] Art Bell:  
-Well, even assuming an air burst over water,
+Well, even assuming an air burst
 
 [02:05:16] Peter Ward:  
+Yep.
+
+[02:05:16] Art Bell:  
+Over water,
+
+[02:05:17] Peter Ward:  
 Yeah, there's going to be a pressure wave of some sort. You're right.
 
 [02:05:21] Art Bell:  
@@ -1934,9 +1955,12 @@ Well, the two movies you saw actually came right out of a conference that I was 
 I'll be darned!
 
 [02:08:12] Peter Ward:  
-I was lucky enough actually to meet Edward Teller, who is the father of the hydrogen bomb, and had lunch with him. He was the perfect doppelganger, the double of Bela Lugosi. He looked like him, he sounded like him, and he was as scary as Bela Lugosi. And he was there because it was his point that a hydrogen bomb could deflect one of these. But it was really interesting because Los Alamos at that time, because we were just going out of the Cold War, had redirected its scientists to look for a new threat. In other words, you know, justify your own existence, and the one they looked for were asteroids and meteors. And so they put together a lot of interesting studies. And one of the most interesting and bizarre, they had they did an insurance investigation on looking at the risk to the infrastructure from meteor impact, and they had all the various risk factors, including the number of millions of people killed,
+I was lucky enough actually to meet Edward Teller, who is the father of the hydrogen bomb, and had lunch with him. He was the perfect doppelganger, the double of Bela Lugosi. He looked like him, he sounded like him, and he was as scary as Bela Lugosi. And he was there because it was his point that a hydrogen bomb could deflect one of these. But it was really interesting because Los Alamos at that time, because we were just going out of the Cold War, had redirected its scientists to look for a new threat. In other words, you know, justify your own existence, and the one they looked for were asteroids and meteors. And so they put together a lot of interesting studies. And one of the most interesting and bizarre, they had they did an insurance investigation on looking at the risk to the infrastructure from meteor impact, and they had all the various risk factors, including the number of millions of people killed.
 
-[02:09:08] Peter Ward:  
+[02:09:08] Art Bell:  
+Hmm.
+
+[02:09:09] Peter Ward:  
 And they came up to the conclusion that there was less risk of asteroid impact than there was. I think, oh, they had to prorate it over hundreds of years, and so it came out to you had less risk of dying from an asteroid impact than from being hit by lightning. But the fact that all the deaths happened in one year, and they looked at it over sort of 1,000-year timescales, didn't make me feel any happier about this.
 
 [02:09:34] Art Bell:  
@@ -2078,13 +2102,25 @@ Hi.
 Hi. This is Erica from Colorado, and I was wondering. I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that?
 
 [02:17:15] Art Bell:  
-Oh, he's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the 5th of May? In what year, dear? This
+Oh, he's absolutely the right person to ask.
+
+[02:17:18] Caller 12 (Erica):  
+Okay.
+
+[02:17:19] Art Bell:  
+Yes, oh yes, Peter. It's true. What the 5th of May? In what year, dear?
 
 [02:17:25] Caller 12 (Erica):  
 This year.
 
 [02:17:25] Art Bell:  
-This year. That's right, 5th of May. Boy, it's going to be soon too. All the planets are going to align. And what do you? What is your expectation, Peter, of what will happen at that moment?
+This year. That's right, 5th of May. Boy, it's going to be soon too.
+
+[02:17:29] Caller 12 (Erica):  
+Yeah.
+
+[02:17:29] Art Bell:  
+All the planets are going to align. And what do you? What is your expectation, Peter, of what will happen at that moment?
 
 [02:17:37] Peter Ward:  
 My expectation is nothing will happen.
@@ -2305,7 +2341,10 @@ Hmm.
 [02:28:47] Peter Ward:  
 And we've just come through the 10,000. Well, actually, I'm sorry, wrong. 90,000 years of cold and 10,000 warm. We've just had 10,000 warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about 90,000 years.
 
-[02:29:01] Peter Ward:  
+[02:29:01] Art Bell:  
+Hmm.
+
+[02:29:02] Peter Ward:  
 That's not going to happen. I mean, the CO2 we're pumping in now is going to make sure we don't go into a new glaciation. So, in some respect, actually, this we are saving ourselves from glaciation, but it's not a 50,000-year cycle. Actually,
 
 [02:29:16] Art Bell:  

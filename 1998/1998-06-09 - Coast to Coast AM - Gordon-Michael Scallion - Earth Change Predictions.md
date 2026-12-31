@@ -883,9 +883,15 @@ Yeah, it's area code 603.
 603\.
 
 [01:55:10] Gordon-Michael Scallion:  
-256-6759. And it's a 9 to 5 East Coast time.
+256-6759.
 
-[01:55:26] Art Bell:  
+[01:55:16] Art Bell:  
+Got it.
+
+[01:55:16] Gordon-Michael Scallion:  
+And it's a 9 to 5 East Coast time.
+
+[01:55:20] Art Bell:  
 Okay, area code 603-256-6759. Is that number also good? You of course have a newsletter, which if
 
 [01:55:28] Gordon-Michael Scallion:  
@@ -924,7 +930,13 @@ Okay, here we go. Let's go to the lines. First-time caller line. You're on the a
 I'm about 50 miles north of Anchorage.
 
 [01:58:07] Art Bell:  
-North Alaska. All right.
+North of-
+
+[01:58:07] Caller 1:  
+In Alaska.
+
+[01:58:07] Art Bell:  
+All right.
 
 [01:58:08] Caller 1:  
 And I saw the map. It looked like a big bite taken out of the west coast of Alaska, and I couldn't tell exactly where it was at. But
@@ -935,17 +947,17 @@ I guess you're asking about Alaska, and we did ask earlier, Gordon. What do you 
 [01:58:24] Gordon-Michael Scallion:  
 The Alaska gets a bite is a good description good chunk of it. The Ring of Fire and part of it, you know, goes up to the Aleutian. So there's, you know, there's been some significant quakes and tectonic activity there. But in the Norton Sound, just which is which borders the Yukon Delta in the White Mountains, that gets pushed in. So the very large inlet actually, it gets it's pushed in quite a ways. So you're going to see that the inner portion of Alaska remains intact. The biggest portion is the west portion of Alaska. That's the that's where the biggest changes are going to come in the Aleutian ocean chain, so you can imagine that approximately maybe 15% or 20% of Alaska will be inundated either on the coast or in the expansion of Norton Sound, the inner portions, the Brooks Range area in South, into where the Yukon goes and the White Mountains up that general area near Fairbanks. Those areas remain fairly intact. There will be you know rumblings and there will be land movement. The biggest threat is inundations. That's the biggest threat. The quakes are dangerous when the bridge falls down, you know buildings fall down, and bridges fall down, and houses and dwellings fall down.
 
-[02:00:07] Caller 1:  
+[02:00:07] Art Bell:  
 What about the Anchorage area?
 
-[02:00:09] Gordon-Michael Scallion:  
-I'm going to have to go to a reference at this point in my memory. Just pull their map. Anchorage, of course, is.
+[02:00:12] Gordon-Michael Scallion:  
+I'm going to have to go to a reference at this point in my memory. Let me just pull my map out.
 
-[02:00:17] Caller 1:  
-Yeah, I know it is.
+[02:00:15] Art Bell:  
+Anchorage, of course, is-
 
-[02:00:19] Gordon-Michael Scallion:  
-I'm just looking at my map here to see the Anchorage. There's a little town that I saw in a vision called Willow, and I remember that because Willow became like the new inlet. So Anchorage, most of Anchorage, will be inundated and very heavily hit. But again, the central portions of Alaska will stay intact.
+[02:00:17] Gordon-Michael Scallion:  
+Yeah, I know it is. I'm just looking at my map here to see the Anchorage. There's a little town that I saw in a vision called Willow, and I remember that because Willow became like the new inlet. So Anchorage, most of Anchorage, will be inundated and very heavily hit. But again, the central portions of Alaska will stay intact.
 
 [02:00:46] Art Bell:  
 Right. Thank you very much. Take care. Unfortunately, the central portion of Alaska is not where a lot of people are. I guess. Wildcard line, you're on the air with Gordon-Michael Scallion. Good morning.
@@ -1032,13 +1044,13 @@ The fact that you're that you can formulate your question so clearly tells me th
 Yeah.
 
 [02:08:09] Gordon-Michael Scallion:  
-And I think it's kind of like most of us-we look for confirmations of what we're feeling in our gut, somehow it doesn't make tonological sense.
+And I think it's kind of like most of us-we look for confirmations of what we're feeling in our gut, but somehow it doesn't make total logical sense-
 
 [02:08:17] Caller 4:  
 Yeah.
 
 [02:08:18] Gordon-Michael Scallion:  
-Later, you have to listen. You have to really listen to your gut.
+Till later. You have to listen. You have to really listen to your gut.
 
 [02:08:22] Caller 4:  
 Yeah.
@@ -1176,7 +1188,13 @@ Yes, I am.
 Okay, we're up on the break. We're at the half-hour mark here. So is this where you want to stop it?
 
 [02:15:37] Gordon-Michael Scallion:  
-Yeah, this is. I said I would do another half an hour, and so we have done it. I've got to feel it.
+Yeah, this is. I said I would do another half an hour, and-
+
+[02:15:40] Art Bell:  
+And so we have done it.
+
+[02:15:41] Gordon-Michael Scallion:  
+I'm starting to feel it.
 
 [02:15:42] Art Bell:  
 All right, my friend. Thank you.
@@ -1350,10 +1368,7 @@ And but it just seems that tonight seems to be a very calming one. So it seems t
 That could be.
 
 [02:21:17] Caller 10 (Larry):  
-But fortunately, it is, at least as far as I can tell, it is calm.
-
-[02:21:23] Caller 10 (Larry):  
-So yeah, I'm glad to see at least so far that. Well, I'm sure that there's still plenty of people scared out there and frightened out there, and as am I. I'm really in no position to be saving my hide right now, but I'll tell you what, I'm not going to let it stop me. I'm going to keep working towards getting where I need to go, and I suggest that others do that too.
+But fortunately, it is, at least as far as I can tell, it is calm. So yeah, I'm glad to see at least so far that. Well, I'm sure that there's still plenty of people scared out there and frightened out there, and as am I. I'm really in no position to be saving my hide right now, but I'll tell you what, I'm not going to let it stop me. I'm going to keep working towards getting where I need to go, and I suggest that others do that too.
 
 [02:21:50] Art Bell:  
 Actually, that's my attitude as well. I have a strong feeling inside, and I ever, I have ever since I've known Gordon, that he is correct as others are about what's coming. But that doesn't change things really. You've still got to live your life. You've still got to do what you do and care for the ones you love, and you know, try to do your best. And that's what I'm going to do.
@@ -1560,7 +1575,7 @@ Did she? Okay, I've been concerned about that for a while.
 Okay, well there you go. Yes, she did make contact. Thank you. West of the Rockies, you're on the air. Hi.
 
 [02:33:13] Caller 15 (Doug):  
-Hello, Doug the militia from Depoe Bay.
+Art Bell, it's Doug the Militiaman from Depoe Bay.
 
 [02:33:14] Art Bell:  
 Hi there, Doug.

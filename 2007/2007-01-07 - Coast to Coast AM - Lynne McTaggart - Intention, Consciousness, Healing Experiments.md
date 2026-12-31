@@ -86,10 +86,10 @@ Really?
 Yes, sir.
 
 [00:13:35] Art Bell:  
-I guess I might be. Well,
+I guess I might be.
 
 [00:13:37] Caller 1 (Larry):  
-That was the number one question.
+Well, that was the number one question.
 
 [00:13:39] Art Bell:  
 Okay. Well, if you send it to Premiere Radio, it will probably, maybe, eventually get to me.
@@ -215,10 +215,10 @@ Right. We they just need you need to have a night where there's a roundtable abo
 Well, that is it is interesting. I'll give you that.
 
 [00:17:40] Caller 2 (Matthew):  
-You isolate it like that. I mean, I've got some crazy theories. I mean, the craziest theory is the most conservative American Indians believe that modern Homo sapiens sapiens evolved in the Western Hemisphere 250,000 years ago. I think. But
+You isolate it like that. I mean, I've got some crazy theories. I mean, the craziest theory is the most conservative American Indians believe that modern Homo sapiens sapiens evolved in the Western Hemisphere 250,000 years ago. I think. But that-
 
 [00:17:57] Art Bell:  
-Do you think that's the craziest?
+You think that's the craziest?
 
 [00:17:59] Caller 2 (Matthew):  
 There's crazier than that.
@@ -245,13 +245,19 @@ Well, there's a better chance of it being hollow than flat.
 You think?
 
 [00:18:24] Caller 2 (Matthew):  
-Well, there might be even underground caves. You know those stories? Not quite a hollow Earth, but a you know a hive-like Earth. It's like it's the Earth's like a living thing. You know?
+Well, there might be even underground caves. You know those stories? Not quite a hollow Earth, but a you know a hive-like Earth. It's like it's-
+
+[00:18:31] Art Bell:  
+Mm-hmm.
+
+[00:18:31] Caller 2 (Matthew):  
+The Earth's like a living thing. You know?
 
 [00:18:34] Art Bell:  
-You know? You know? Oh, now I'll tell you what I'd go for that one first.
+You know? You know? Oh, now I'll tell you what. I'd go for that one first.
 
 [00:18:38] Caller 2 (Matthew):  
-Like we're a smaller version of the sun, so we don't have enough mass to fire. But there's like a little nuclear reactor, or not little, but a nuclear reactor or a fusion reactor at the core. I mean, what else would the core be?
+I mean, it's like we're a smaller version of the sun, so we don't have enough mass to fire. But there's like a little nuclear reactor, or not little, but a nuclear reactor or a fusion reactor at the core. I mean, what else would the core be?
 
 [00:18:50] Art Bell:  
 I think that in a way, our Earth is alive, and there there are frequencies there that are generated that resonate with our human brain. So I don't think that's so wild to believe that that Mother Earth is in a way alive, and that we are affected by things that happen on Earth.
@@ -550,7 +556,13 @@ And the person in California, I'm healed. Then do you follow it up to the extent
 I only look at published studies. I don't look at sort of far-fetched views. For this book, I actually did talk to a lot of healing masters and I interviewed them, but I did it in a scientific way. I did that. I did it through what they call phenomenological questionnaires, because again, I didn't want this to be just what you know the skeptics call woo-woo stuff. I wanted this to be solid science because I felt that's what was really necessary. This is what people want. They want an underpinning of science. So these were all published studies that had been looked at by peer-reviewed journals, and so it means that a group of people skeptically look at all this data and have to look at the medical evidence, have to look at all the evidence. So it's all there. It's all been demonstrated, or it wouldn't have been published.
 
 [00:48:30] Art Bell:  
-All right. Is there any sort of percentage you can give me or numbers that you can give me that that would back this up? In other words, numbers of what? Well, you've looked at studies, studies that proved what? Proved that that somebody could heal 60% of the time, 70% of the time, 10% of the time. In other words,
+All right. Is there any sort of percentage you can give me or numbers that you can give me that that would back this up? In other words, you-
+
+[00:48:40] Lynne McTaggart:  
+Numbers of what?
+
+[00:48:41] Art Bell:  
+Well, you've looked at studies, studies that proved what? Proved that that somebody could heal 60% of the time, 70% of the time, 10% of the time. In other words,
 
 [00:48:56] Lynne McTaggart:  
 Okay. Well, I this is a really interesting question, Art, because I was actually wondering, you know, are there times when people can, you know, heal, and sometimes when they're not very effective? And there are actually studies showing that certain people, when people aren't well in every way, when a healer isn't well in every way, if he's not, you know, if he isn't, you know, healthy physically and also in a positive frame of mind, his healing doesn't work very well. Now that was another interesting study, but in terms of percentages, I think it really depends on the intention master. To say, you know, there are some studies showing that prayer works, and there's, and I have problems with some of the big prayer studies that have been out now. There's some real problems with the way they've been set up.
@@ -1042,16 +1054,37 @@ There's a lot of evidence, Art, that we have an anticipatory effect here. When w
 Right.
 
 [01:57:31] Lynne McTaggart:  
-And certainly, people were picking this up all over the place. I'm sure you heard about Rupert Sheldrake, who did a study, the scientist, a British biologist, who did a questionnaire asking anyone to write him in who'd had a dream about nine eleven before it happened, and there were hundreds of people with unbelievably specific dreams about plane crashes into high rise buildings the night before, and there were lots of things like that. Like a lot of people, there have been some studies showing that when there's a train crash, the numbers are down oftentimes because a lot of people have just had a bad feeling about that train and they've canceled their trip. Even the same thing happened with the Titanic. The numbers were actually down because of that.
+And certainly, people were picking this up all over the place. I'm sure you heard about Rupert Sheldrake, who did a study, the scientist, a British biologist, who did a questionnaire asking anyone to write him in who'd had a dream about nine eleven before it happened, and there were hundreds of people with unbelievably specific dreams about plane crashes into high rise buildings the night before, and there were lots of things like that. Like a lot of people, there have been some studies showing that when there's a train crash, the numbers are down oftentimes
+
+[01:58:08] Art Bell:  
+Mm-hmm.
+
+[01:58:09] Lynne McTaggart:  
+Because a lot of people have just had a bad feeling about that train and they've canceled their trip.
+
+[01:58:17] Art Bell:  
+Exactly.
+
+[01:58:17] Lynne McTaggart:  
+Even the same thing happened with the Titanic. The numbers were actually down because of that.
 
 [01:58:21] Art Bell:  
 All right, Lynne. Lynne, hold on. Hold on. We're pressed by the clock here. We're going to open the phone lines when we come back. Judging from the number ringing before we even open them, you have a lot of questions. So, Lynne McTaggart and you next.
 
 [01:58:38] Art Bell:  
-Indeed, from the high desert, folks. I'll tell you what. In the field of human study, this is, by any measure, the most interesting, interesting science going on right now. It simply washes away, as far as I'm concerned, virtually everything else. It just does not get any better than this. Lynne McTaggart and you coming up next. Well, all right, Lynne. We're about to dive into the phones here, and believe me, they're all lit up like a Christmas tree. A lot of people want to talk to you. Your book is The Field, the quest for the secret force of the universe, and that's exactly what I think it is. book. I was just going to say,
+Indeed, from the high desert, folks. I'll tell you what. In the field of human study, this is, by any measure, the most interesting, interesting science going on right now. It simply washes away, as far as I'm concerned, virtually everything else. It just does not get any better than this. Lynne McTaggart and you coming up next.
 
-[01:59:17] Lynne McTaggart:  
-Art. I have to just mention that's my last book. The new book is "The Intention Experiment: Using Your Thoughts to Change Your Life and the World."
+[01:59:01] Art Bell:  
+Well, all right, Lynne. We're about to dive into the phones here, and believe me, they're all lit up like a Christmas tree. A lot of people want to talk to you. Your book is The Field, the quest for the secret force of the universe, and that's exactly what I think it is. Your book is available-
+
+[01:59:15] Lynne McTaggart:  
+I was just going to say, Art, I have to just mention that's my last book. The new book is "The Intention Experiment."
+
+[01:59:23] Art Bell:  
+Okay.
+
+[01:59:23] Lynne McTaggart:  
+"Using Your Thoughts to Change Your Life and the World."
 
 [01:59:26] Art Bell:  
 And that is available.

@@ -266,10 +266,16 @@ And then wouldn't that account also for the military's intense interest in this 
 That is certainly the next step in the chain of logic, in my opinion. But I would invite people to look at those photographs on your websites. I think after they've analyzed them carefully for perhaps 5 or 10 minutes and they've read the captions and they've sat and ruminated on what the significance of that photograph is, and all of the facts that are reported about it. I will be very curious to know whether I am crazy or whether there's something very special about this photograph that does not meet the eye and which could be potentially very deep, very profound.
 
 [00:36:40] Art Bell:  
-All right, we're running out of time. If you would like a response from anybody out there, how would they get the response to you? And don't forget, folks, $5 or $10 donations to the above address or the address you're about to hear would be very much appreciated for the work Peter's doing. It's a nonprofit organization.
+All right, we're running out of time. If you would like a response from anybody out there, how would they get the response to you? And don't forget, folks, $5 or $10 donations to the above address or the address you're about to hear would be very much appreciated for the work Peter's doing. It's a nonprofit organization. Peter?
 
 [00:36:54] Peter Davenport:  
-And let me say we are terribly grateful to those people who've been sending donations. All right, we've been overwhelmed, and we're preparing a little package to send out to those people to say thanks very much to them. We have just been swamped with
+And let me say we are terribly grateful to those people who've been sending donations, Art. We've been overwhelmed, and we're preparing a little package to send out to those people to-
+
+[00:37:03] Art Bell:  
+Oh.
+
+[00:37:03] Peter Davenport:  
+Say thanks very much to them. We have just been swamped with support.
 
 [00:37:08] Art Bell:  
 Excellent. All right, address
@@ -605,7 +611,7 @@ There is an ongoing relationship between human, Earth women and reptilian beings
 Oh yeah, well, and I understand that it's probably the ultimate insult for men, and I remember men being very upset by the things I said. And believe me, I love men.
 
 [00:58:46] Art Bell:  
-Well, the only part of what you said that tended to upset men was when you said that actually reptilian sex was better than human male sex.
+Well, the only part of what you said that tended to upset men was when you said that actually reptilian sex was better than human male sex. That's-
 
 [00:58:56] Pamela Stonebrooke:  
 Well, I'm not sure I put it quite that way.
@@ -734,10 +740,10 @@ Is wearing a t-shirt.
 Yeah, it's more of a breastplate.
 
 [01:04:32] Art Bell:  
-A breastplate
+A breastplate?
 
 [01:04:33] Pamela Stonebrooke:  
-Thing, and like I say.
+Type thing, and like I say-
 
 [01:04:34] Art Bell:  
 And then you can almost like see, lung what looks like lungs or something.
@@ -1201,8 +1207,8 @@ Yeah, I know. It is. It's pretty bizarre. And like I say, I think it's just a ma
 [01:27:59] Art Bell:  
 Now I remember the last program we did. A lot of the women called, a lot of women called, and they were really okay with this.
 
-[01:28:07] Pamela Stonebrooke:  
-Well, I
+[01:28:08] Pamela Stonebrooke:  
+Well, I think that-
 
 [01:28:08] Art Bell:  
 The guys who called were not.
@@ -2480,10 +2486,10 @@ First of all, well, I don't mind about the military. They'll find out anything t
 Here we go.
 
 [02:06:03] Caller 6:  
-As my giving glory to the Lord for giving me the strength to make this call in the first place. My wife and I, we've been together for 13 years. We have a five-year-old daughter, and she's just lovely. And she had a 14-year-old son. He's 14 now. Our entire time together has been one big alien extravaganza. We've witnessed UFOs together. I videotaped them. I never send them out anywhere though, because they're
+As my giving glory to the Lord for giving me the strength to make this call in the first place. My wife and I, we've been together for 13 years. We have a five-year-old daughter, and she's just lovely. And she had a 14-year-old son. He's 14 now. Our entire time together has been one big alien extravaganza. We've witnessed UFOs together. I videotaped them. I never send them out anywhere though, because they're personal.
 
 [02:06:41] Art Bell:  
-Come on. We got to get to the bottom line.
+Come on. We got to get to the bottom line here.
 
 [02:06:43] Caller 6:  
 The question is: is

@@ -285,10 +285,10 @@ Are safe.
 Are the best- are the safest areas, yes.
 
 [00:27:47] Art Bell:  
-And, and so that answers presumably the whole question about crop circles. These are marks placed there by extraterrestrial something or extras. Let's just call
+And, and so that answers presumably the whole question about crop circles. These are marks placed there by extraterrestrial something or extradimensional.
 
 [00:27:59] Edward A. Dames:  
-A higher intelligence
+Let's just call a higher intelligence.
 
 [00:28:00] Art Bell:  
 A higher intelligence of some kind to warn us and to tell us where these safe, so-called safe areas are.
@@ -905,7 +905,13 @@ Well, there's that goes on everywhere, Jim.
 Yeah.
 
 [01:01:41] Art Bell:  
-That's just the way the world works.
+That's just-
+
+[01:01:42] Jim Bell:  
+But-
+
+[01:01:42] Art Bell:  
+The way the world works.
 
 [01:01:42] Jim Bell:  
 Yeah, but I-
@@ -1001,7 +1007,7 @@ I live in Pahrump, Nevada.
 Yeah, you would.
 
 [01:05:55] Art Bell:  
-We have I can't even count them. We have so many days of really strong sun here. So what?
+We have I can't even count them. We have so many days of really strong sun here. So what would we-
 
 [01:06:03] Jim Bell:  
 Well, the first thing you want to do though is to like find all the ways you can save energy, and maintain your comfort.

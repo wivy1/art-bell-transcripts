@@ -1581,10 +1581,10 @@ I agree. I think the point that I would like to make is that it's not a particle
 Okay, Joe in Los Angeles, Wildcard Line. You're on the air with Doctor Baumann.
 
 [02:33:04] Caller 18 (Joe):  
-Thank you very much for taking my call, Mister Bell.
+Thank you very much for taking my call, Mister Art Bell. I'm from-
 
 [02:33:07] Art Bell:  
-Sure,
+Sure.
 
 [02:33:08] Caller 18 (Joe):  
 East Los Angeles. I want to talk about antimatter. What is it? Black matter in the universe, dark matter they call it. And I want to talk about quarks. Our quarks they also have an infinite ability. Quarks and this issue of multi dimensions that we somehow coexist. Like there's 10 of me in 10 different other dimensions, all acting itself out. I don't know if that's true or not. I don't know if there's hundreds of me acting out in multi dimensions. Maybe you could explain that to me.

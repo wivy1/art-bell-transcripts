@@ -503,7 +503,7 @@ Not tonight. All right. Not tonight. While you're still here, how about if we do
 I would like that.
 
 [00:42:58] Art Bell:  
-Would you like that?
+Would you like that? If-
 
 [00:42:58] Robert O. Dean:  
 I would like that, Art. I would be honored.
@@ -614,10 +614,10 @@ And I have heard there have been problems with cosmonauts who have been up there
 Oh boy, there's all kinds of physical and psychological things that can happen. One of the major things is decalcification of the bones, loss of calcium under conditions of weightlessness. Muscular deconditioning because it takes less effort to do certain kinds of things. Cardiovascular deconditioning is another kind of problem.
 
 [00:51:52] Art Bell:  
-Oh boy, that's a medical problem.
+Oh boy.
 
-[00:51:56] Albert A. Harrison:  
-There's ways to address these things. Exercise programs, dietary supplements, medicines, various kinds of gizmos.
+[00:51:54] Albert A. Harrison:  
+That's a medical problem. There's ways to address these things. Exercise programs, dietary supplements, medicines, various kinds of gizmos.
 
 [00:52:05] Art Bell:  
 One other thing that seems to happen aside from the physical problems, I've noticed, and the controllers have noticed, that the longer the cosmonauts or astronauts stay up there, the more testy they tend to become, and in fact, downright rebellious at times, defying orders from the ground, that kind of thing.

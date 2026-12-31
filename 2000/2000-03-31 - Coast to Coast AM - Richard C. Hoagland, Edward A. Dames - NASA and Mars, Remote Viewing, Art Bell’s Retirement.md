@@ -319,19 +319,31 @@ Sure.
 The Young Report basically says, and you can find this all over the web, that you know they skimped too much. You know, Sam, you made the pants not too long but too short, and they had too few managers, and they let all kinds of things go by that in the good old days they didn't. And for want of you know a nail of the shoe and the spacecraft and the mission and the country was lost. Isn't that terrible? So Goldin goes to JPL to basically lay out for his guys a pep talk and say, well, you know, you're the best and the brightest, and you're unique, and we need you, and you're going to help us fix this, and we'll go on to greater glory and greater heights. And frankly, it's only $500 million, and so why should we?
 
 [00:24:09] Art Bell:  
-Only 500 million.
+Only half a billion dollars.
 
 [00:24:09] Richard C. Hoagland:  
 That's what he said.
 
 [00:24:10] Art Bell:  
-And so the title of the talk he gave was "When the Best Must Do Even Better." Yep. Is that right?
+And so the title of the talk he gave was "When the Best Must Do Even Better."
+
+[00:24:15] Richard C. Hoagland:  
+Yep.
+
+[00:24:16] Art Bell:  
+Is that right?
 
 [00:24:16] Richard C. Hoagland:  
 Yep.
 
 [00:24:17] Art Bell:  
-So JPL, March 29.
+Mm-hmm.
+
+[00:24:17] Richard C. Hoagland:  
+So-
+
+[00:24:18] Art Bell:  
+At JPL, March 29.
 
 [00:24:19] Richard C. Hoagland:  
 Yep, which was a couple days ago.
@@ -496,7 +508,7 @@ Excellent. Excellent.
 Good night, my friend.
 
 [00:32:37] Richard C. Hoagland:  
-You too, Larry.
+You too, Art.
 
 [00:32:38] Art Bell:  
 All right. Listen, take this down, folks. Senator McCain, fax number public, area code 202-228-2862. Dan Goldin, the administrator of NASA, area code 202-358-2810. That's 202-358-2810. And I'd like to remind you, those are public fax machines. You are the public, and a reasonable person who had listened to what's going on tonight, in my opinion, would be on their fax machine very quickly indeed. All right, we're going to break here at the top of the hour, and we'll be right back. Don't touch that dial.
@@ -622,10 +634,22 @@ I think from coordinate remote viewing to technically remote viewing, the change
 That's a fair change.
 
 [01:07:16] Ed Dames:  
-But the rigor has been up; has at least been tripled. Very rigorous technique. And the flow charts. I mean, yeah.
+But the rigor has been up; has at least been tripled.
+
+[01:07:21] Art Bell:  
+And-
+
+[01:07:21] Ed Dames:  
+Very rigorous technique.
+
+[01:07:23] Art Bell:  
+And the-
+
+[01:07:23] Ed Dames:  
+And there's flow charts. I mean, our students-
 
 [01:07:25] Art Bell:  
-That's what I'm going to ask. The statistics they compiled during the 20 years of the military program, with regard to accuracy rates, how do you compare those to technical remote viewing's stats today?
+Yeah, the- That's what I'm going to ask. The statistics they compiled during the 20 years of the military program, with regard to accuracy rates, how do you compare those to technical remote viewing's stats today?
 
 [01:07:40] Ed Dames:  
 The best of our military remote viewers, the best that we could do. Now, Joe McMoneagle was a psychic, so he was not a trained remote viewer. I did not train Joe McMoneagle. I trained Paul Smith and Mel Riley, for instance, in coordinate remote viewing. And I was a coordinate remote viewing viewer myself. Well, the best that we could do, we ran 60 to 65%. That was okay in terms of cross viewing and directing other intelligence systems, but it could not be used as a standalone intelligence tool. I coined the term "science" a long time ago, independent of other people, psychic intelligence, and it really is not a standalone. Nor, nor should any intelligence collection tool be a standalone tool. But this could not have been until technical remote viewing was born and evolved. So we went from 60-65% to 85 to 90%, and that's a big jump.
@@ -660,14 +684,26 @@ And you haven't found one. No.
 [01:10:49] Ed Dames:  
 There's people with interest at high levels of government, and they have hip-pocket attempts to try to resurrect this, but it's not going to happen for a number of reasons that we may or may not get into tonight. But what the CIA did was damage control. They wanted to put the kibosh on any attempt to have to explain this anymore because it was a political embarrassment. Be honest with you. At the time they received the remnants, Defense Intelligence Agency's program-it was all they had left-was one ex-army viewer and two crystal ball gazers. Really? They were literally tarot card readers, and one was engaged in automatic writing. And it was-it wasn't even a shadow of what the military program was. That is why I took the military viewers, and that is why I felt justified in doing it because the Defense Intelligence Agency trashed the program and they threw it away.
 
-[01:11:47] Art Bell:  
-He said the Chinese are doing it, right? But he said the Chinese are doing it.
+[01:11:48] Art Bell:  
+He says the-
+
+[01:11:48] Ed Dames:  
+I took it out of the garbage and resurrected it.
+
+[01:11:49] Art Bell:  
+But yeah, but he says the Chinese- Right, but he says the Chinese are doing it.
 
 [01:11:52] Ed Dames:  
-Oh yes, and they're very good, and they're very good.
+Oh yes, and they're very good.
 
-[01:11:54] Art Bell:  
-Yeah. All right. Well, then, in my mind, if we're not doing it, then we are neglecting our own national defense, Ed.
+[01:11:53] Art Bell:  
+Well- And they're very good.
+
+[01:11:54] Ed Dames:  
+Yeah.
+
+[01:11:55] Art Bell:  
+All right. Well, then, in my mind, if we're not doing it, then we are neglecting our own national defense, Ed.
 
 [01:12:02] Ed Dames:  
 Well, the Chinese have stolen our W88 warhead.
@@ -955,10 +991,16 @@ And the sun is maybe approaching a peak. I don't know. Over the next six months,
 The only marker that I have in terms of time is that when we attempted to determine whether Y2K, what the result of the so-called Y2K event would be.
 
 [01:52:47] Art Bell:  
-I remember you.
+I remember you said-
 
 [01:52:48] Ed Dames:  
-We went two years back trying to, and we said, hey, it's a non event. I remember that eclipsed by a solar flare.
+You know, we went two years back trying to- And we said, hey, it's a non-event.
+
+[01:52:53] Art Bell:  
+I remember that.
+
+[01:52:53] Ed Dames:  
+Eclipsed by a solar flare.
 
 [01:52:55] Art Bell:  
 That's right.
@@ -1111,22 +1153,28 @@ I don't know. I mean, you know, it's related to obviously to the idea of the rap
 Do you think that heaven is literal?
 
 [02:10:32] Ed Dames:  
-I think that there is a hell. I think there's a heaven. I think that heaven and hell exist right here on Earth. You know, you're one foot in heaven, one foot in hell. It's we create it. It's right here. It's space,
+I think that there is a hell. I think there's a heaven. I think that heaven and hell exist right here on Earth. You know, you're one foot in heaven, one foot in hell. It's we create it. It's right here.
 
-[02:10:44] Caller 1:  
-And heaven is a prepared place.
+[02:10:45] Caller 1:  
+It's space, and heaven is a prepared place. Just like-
 
 [02:10:49] Art Bell:  
-Sometimes, some sometimes you have one foot in hell and the other on a banana. Okay, on a banana. Just hope we don't slip. Okay, all right.
+Sometimes you have one foot in hell and the other on a banana peel.
+
+[02:10:53] Caller 1:  
+Okay. On a banana. Let's hope we don't slip. Okay.
+
+[02:10:58] Art Bell:  
+All right.
 
 [02:10:59] Caller 1:  
 Thank you.
 
 [02:10:59] Art Bell:  
-Thank you, sir, and take care. Wildcard line, you're on the air with Major Ed Dames.
+Thank you, sir, and take care. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
-[02:11:03] Caller 2:  
-Hi, how you doing?
+[02:11:04] Caller 2:  
+How you doing?
 
 [02:11:05] Art Bell:  
 Okay, where are you?
@@ -1266,8 +1314,26 @@ Far away, indeed.
 [02:19:16] Caller 5:  
 Absolutely. Just a couple of things I wanted to ask, and I will hang up and listen to the question, Major Dames. I wanted to ask you if you could please comment on that unusual alignment of the planets.
 
-[02:19:28] Ed Dames:  
-I can tell you right now, it's another non-event like Y2K, as far as I'm concerned. Another non-event. Okay, and it's pretty in the sky. That's all.
+[02:19:29] Ed Dames:  
+I can tell you right now-
+
+[02:19:30] Caller 5:  
+Coming up.
+
+[02:19:30] Ed Dames:  
+It's another non-event like Y2K, as far as I'm concerned.
+
+[02:19:36] Caller 5:  
+Another non-event.
+
+[02:19:37] Ed Dames:  
+Mm-hmm. It's pretty in the sky.
+
+[02:19:37] Caller 5:  
+Okay, and-
+
+[02:19:38] Ed Dames:  
+It's pretty in the sky. That's all.
 
 [02:19:40] Caller 5:  
 Oh, okay. And I wanted to ask you also if you had any information or comment on, like the western part of United States, you know, going underwater.
@@ -1624,7 +1690,7 @@ I, I, I do not. As a professional in my trade, I don't have any biases at all. W
 All right, listen, Ed. I want to give you a chance here toward the end to hit your tapes again. This time, you give out the numbers. Okay, if you would, the entire set of videotapes, whether you want one at $49.95, I think, or the entire set, which is $70 off right now, are available by calling the following numbers, Edward.
 
 [02:33:43] Ed Dames:  
-Okay, one eight eight three three three, or 1-877-878-1777. Live operators, and we can also be visited on the World Wide Web at `psitech.net`, and that's P-S-I-T-E-C-H. If you want to get some background on what you're getting into, it's all there on the World Wide Web.
+Okay, 1-888-878-0333 or 1-877-878-1777. Live operators, and we can also be visited on the World Wide Web at `psitech.net`, and that's P-S-I-T-E-C-H. If you want to get some background on what you're getting into, it's all there on the World Wide Web.
 
 [02:34:16] Art Bell:  
 Well, Ed, I don't know what to say. You know, it's been a lot of years.

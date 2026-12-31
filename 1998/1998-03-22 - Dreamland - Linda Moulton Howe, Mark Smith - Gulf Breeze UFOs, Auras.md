@@ -398,7 +398,7 @@ And we asked them to do their thing, whatever that was. And he said we've measur
 Well, I don't know that. I wouldn't say that at all. As a matter of fact, I think it's been documented pretty well worldwide that yogis, for example, are able to control their own heart rate, their blood pressure. Most of their usually thought to be involuntary bodily functions can be controlled. So, no, I'm not a disbeliever at all. I'm so he came at this from a very skeptical point of view, then?
 
 [00:29:05] Mark Smith:  
-Correct, and I got to tell you that I got dragged into this kicking and screaming too. I came from a kind of scientific background, from a from viewpoint. I always thought I wanted to be a doctor, and I had learned how to see the aura, oh, 20 years ago when it was casually pointed out to me backstage in one of my other incarnations. I used to be a professional musician, and you mentioned earlier about the you know vibes being a '60s term.
+Correct, and I got to tell you that I got dragged into this kicking and screaming too. I came from a kind of scientific background, from a medical viewpoint. I always thought I wanted to be a doctor, and I had learned how to see the aura, oh, 20 years ago when it was casually pointed out to me backstage in one of my other incarnations. I used to be a professional musician, and you mentioned earlier about the you know vibes being a '60s term.
 
 [00:29:37] Art Bell:  
 Sure.
@@ -803,7 +803,13 @@ All right, let's do it then.
 Let's do it.
 
 [01:11:35] Art Bell:  
-Your book obviously is going to give all of this to people in great detail, right? But if I were to simply ask you, I find you say you can teach somebody to see an aura in 60 seconds. That's one minute. How do you do that?
+Your book obviously is going to give all of this to people in great detail.
+
+[01:11:41] Mark Smith:  
+Right.
+
+[01:11:41] Art Bell:  
+But if I were to simply ask you, all right, fine, you say you can teach somebody to see an aura in 60 seconds. That's one minute. How do you do that?
 
 [01:11:48] Mark Smith:  
 Do it all the time.
@@ -1049,7 +1055,7 @@ All right, I would. We're going to go to the line, so everybody get ready. But I
 Well, you can go into any major bookstore. It's in Llewellyn. It's a Llewellyn publication, or you can actually call up Llewellyn directly. They got a great one eight hundred number. It's one eight hundred the moon spelled out T-H-E-M-O-O-N, 1-800-THE-MOON, and you can order it directly from them. And the book goes into more detail about what the colors mean, what parts of the body they relate to, and it's all common sense.
 
 [01:30:58] Art Bell:  
-Everybody should understand that what we have described tonight to help you see color very quickly is a very simple, elementary test to show you that you can do it. Is that accurate?
+Sure. Everybody should understand that what we have described tonight to help you see auras very quickly is a very simple, elementary test to show you that you can do it. Is that accurate?
 
 [01:31:12] Mark Smith:  
 Yes, it is very accurate.

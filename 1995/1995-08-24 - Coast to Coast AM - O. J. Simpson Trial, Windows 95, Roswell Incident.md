@@ -475,7 +475,10 @@ Because it judges the woman on her looks. And men, you know, do you want to be j
 Well, that's well. Then then do what I do. Go on radio, not television. All right, listen.
 
 [01:03:09] Caller 7 (Crystal):  
-That's not that's not why I called.
+That's not why I called.
+
+[01:03:10] Art Bell:  
+Oh.
 
 [01:03:10] Caller 7 (Crystal):  
 My understanding is that that you were not for this women's conference in China.
@@ -596,10 +599,16 @@ Yeah. All right. Of course, I live in California. Where all these things. He als
 Yes, several of them.
 
 [01:15:13] Caller 8:  
-And that, and of course, nobody would tell us. They wouldn't tell us because of panic. But he did say that, you know, if one even three miles wide went into the well, the scientists say he didn't say that went into the Gulf of Mexico. I don't know whether he means the waves or what it was, but it would extend up to Missouri. Does that sound logical to you? So I'm thinking about Hale-Bopp. You know, and it's what was it, 100 miles across or 133 miles across? 100,
+And that, and of course, nobody would tell us. They wouldn't tell us because of panic. But he did say that, you know, if one even three miles wide went into the well, the scientists say he didn't say that went into the Gulf of Mexico. I don't know whether he means the waves or what it was, but it would extend up to Missouri. Does that sound logical to you? So I'm thinking about Hale-Bopp. You know, and it's what was it, 100 miles across or 133 miles across?
 
 [01:15:43] Art Bell:  
-100\. A minimum they're saying now of 100 miles across. Others have said as much thousand. Thank you very much for your call. Either way, it wouldn't matter. The estimated size of the ones, the one that did in the dinosaurs, I think, was about five miles. So, what more should I say?
+100, 100, a minimum they're saying now of 100 miles across.
+
+[01:15:46] Caller 8:  
+Right.
+
+[01:15:47] Art Bell:  
+Others have said as much as a thousand. Thank you very much for your call. Either way, it wouldn't matter. The estimated size of the ones, the one that did in the dinosaurs, I think, was about five miles. So, what more should I say?
 
 [01:16:03] Art Bell:  
 Actually, I will read. "Art, you didn't do your homework. The Washington Times is owned by Sun Myung Moon. Are you a Moonie? I'm very disappointed." Gary Kodiak. No, Gary, I've known that for actually for years now. Gary, it makes no difference. Look, the Washington Times prints the truth. The Washington Times prints stories that other newspapers simply are afraid to hang on to. So I don't care who owns it. I care about the content of it, Gary. And I think it's pretty widely known that that is the case. And so what? Am I a Moonie? Gary, I'm a Moonie. You mean you didn't know I was a Moonie, Gary? I'm a CIA operative as well. I'm 34.3 levels above top secret. I have my own private bathroom at the Council of Foreign Relations office, and I'm a Moonie. First-time caller line, you're on the air. Good morning.
@@ -785,10 +794,10 @@ Speaking of cute girls, did you? They did an interview with one of the jurors, a
 I saw it.
 
 [01:20:20] Art Bell:  
-Did you? I thought she was the most soft spoken, warm, pleasant kind of person that I've seen in a long, long time. She was really a nice lady. But
+Did you? I thought she was the most soft spoken, warm, pleasant kind of person that I've seen in a long, long time. She was really a nice lady.
 
 [01:20:33] Caller 9:  
-Did they ever establish exactly why she supposedly had written a note or was going to write a book or something?
+But did they ever establish exactly why she supposedly had written a note or was going to write a book or something?
 
 [01:20:38] Art Bell:  
 No, I wasn't clear on that. She is going to write a book. Said so.
@@ -1001,7 +1010,7 @@ Well, maybe it was Bill Gates. Who knows? All right, we've got to run News comin
 Hi, everybody. Welcome. Good morning. If you are just joining us at this hour, that's too bad. We've had a couple of fun hours here, and you might call the station that carries this program and ask them to carry the beginning of it. Actually, it's five hours long. Begins at 11 o'clock Pacific time, and so we now enter the third hour, and it's just kind of an open line night, as it is going to be tomorrow night. So, if you would like to call us, here we are, talk radio at its best, it's most unexpected, spontaneous, even at times weird. Wildcard line, you're on the air. Hello.
 
 [01:28:42] Caller 12:  
-Good evening, Howard. How are you?
+Good evening, Art. How are you?
 
 [01:28:43] Art Bell:  
 I am okay.
@@ -1079,7 +1088,19 @@ Yeah. Hey, you know, we're coming up, you know, on the age of Aquarius, and
 I thought that was some time ago. Dawning of the age of Aquarius, remember that?
 
 [01:31:46] Caller 13 (Jerry):  
-Well, actually, it's coming up. Okay, that's supposedly what we're in Pisces right now, and we're moving into the Aquarius. This is the dawning of the. You know, you know, I'm sorry, I'm a little nervous. you know, you know, with Watergate, Watergate, and Whitewater,
+Well, actually, it's coming up. Okay, that's supposedly what we're in Pisces right now.
+
+[01:31:53] Art Bell:  
+I see.
+
+[01:31:54] Caller 13 (Jerry):  
+And we're moving into the Aquarius.
+
+[01:31:57] Art Bell:  
+This is the dawning of the-
+
+[01:32:00] Caller 13 (Jerry):  
+You know, you know, I'm sorry, I'm a little nervous. you know, you know, with Watergate, Watergate, and Whitewater,
 
 [01:32:16] Art Bell:  
 Whitewater,
@@ -1330,7 +1351,13 @@ Ah, Charlie.
 Hello. You know, I've been listening to some of these right wingers calling in, talking about how disappointed they are with the Republicans who are lined up against Clinton. And let me say something. It's not the Republicans who are lined up against Clinton. I think what it is is that it's the Republican theme. As long as the Republicans have the same old stuck in the mud old lines, it's not going to matter who they run. They're still going to lose. And I don't think. I mean, these guys these guys who are running. You've got Lamar Alexander. You got Gramm. They're all conservatives. There none of them are Kennedys. But who the hell is?
 
 [01:43:30] Art Bell:  
-At least they. Why is there? Look, at least they've got ideas. The Republican Party is the party of ideas, sir. That's what got it got them elected November eighth.
+At least they've g-
+
+[01:43:31] Caller 17 (Charlie):  
+Why is there a prob-
+
+[01:43:32] Art Bell:  
+At- look, at least they've got ideas. The Republican Party is the party of ideas, sir. That's what got it got them elected November eighth.
 
 [01:43:40] Caller 17 (Charlie):  
 No,
@@ -1357,10 +1384,34 @@ No, well, that's what they did is they passed a lot of stuff in the House. Then 
 Sure, they are.
 
 [01:44:24] Caller 17 (Charlie):  
-Oh, come on.
+That's what- Oh, come on.
 
 [01:44:25] Art Bell:  
-Yes, they are. Yes, they are. If you look at sure the worn out, unworkable ideas are those of people just like you, liberals, disproven, discredited.
+Yes, they are.
+
+[01:44:25] Caller 17 (Charlie):  
+Come on.
+
+[01:44:26] Art Bell:  
+Yes, they are. The-
+
+[01:44:27] Caller 17 (Charlie):  
+You look- If you look at most of these-
+
+[01:44:27] Art Bell:  
+Sir, the worn out, unworkable ideas are those
+
+[01:44:32] Caller 17 (Charlie):  
+What-
+
+[01:44:32] Art Bell:  
+Of people just like you, liberals,
+
+[01:44:34] Caller 17 (Charlie):  
+What Republi- the Republicans-
+
+[01:44:34] Art Bell:  
+Disproven, discredited.
 
 [01:44:36] Caller 17 (Charlie):  
 Let's look at what the Republicans have done. All they do is they are against stuff. They're not for anything. They are against environmental protection. They are against health care. They are against providing grants for kids.
@@ -2065,16 +2116,34 @@ I'll bet you.
 Okay, so how would we rate the L.A. prosecution team, as far as all together, are they?
 
 [02:13:37] Art Bell:  
-I rate them actually rather high. There's nothing wrong with the prosecution team. Okay. In my opinion, they've been ambushed. Yeah.
+I rate them actually rather high. There's nothing wrong with the prosecution team.
+
+[02:13:42] Caller 26:  
+Okay.
+
+[02:13:43] Art Bell:  
+In my opinion, they've been ambushed.
 
 [02:13:46] Caller 26:  
-Yeah. Well, see, the way I was thinking was maybe they were poor, but you know, I'm looking at it from across the country, as far as on TV and everything, and-
+Yeah.
+
+[02:13:47] Art Bell:  
+Yeah.
+
+[02:13:48] Caller 26:  
+Well, see, the way I was thinking was maybe they were poor, but you know, I'm looking at it from across the country, as far as on TV and everything, and-
 
 [02:13:58] Art Bell:  
 But, but, sir, again, let me say again, they're not poor. The prosecution is not poor. Much as I may have complained at times about Marcia Clark's persona, she's been very effective. You, you listen to me very carefully when I say this. I don't know that I feel that way about Chris Darden, but even he is pretty good at what he does. Marcia Clark's very good at what she does. And if this case is lost, I'm not going to blame it on Marcia Clark. I'm telling you right now, it's not going to be Marcia Clark's fault. It's going to be Mark Fuhrman's fault, my opinion. If Mark Fuhrman lied, that's the case. Clark's got one avenue she can go down, the one I talked about a little while ago, and that is going after Fuhrman, just the way the defense is. And then backtracking and saying, "But look, we've got, we should have a guilty verdict here based on the evidence. Even take away what Fuhrman testified to and disregard it. If you believe the man is a racist, if you believe the man, as a result of hearing these tapes, is any of this, then fine. Disregard what he said, and simply look objectively at the rest of the evidence." Then they've got a chance, not a good one, but a chance. And I bet that's exactly the tactic they will use. You will see one, damn angry Marcia Marcia Clark when Fuhrman's back on the stand, if that evidence is damning, and she'll have a right to be angry because her case is going down the old Tuberino. West of the Rockies, you're on the air.
 
 [02:15:43] Caller 27:  
-Hey, Art. Hello. How are you doing?
+Hey, Art.
+
+[02:15:43] Art Bell:  
+Hello.
+
+[02:15:44] Caller 27:  
+How are you doing?
 
 [02:15:44] Art Bell:  
 Okay.

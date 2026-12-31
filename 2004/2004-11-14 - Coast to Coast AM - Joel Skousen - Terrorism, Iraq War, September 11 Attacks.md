@@ -40,7 +40,13 @@ No.
 Let me ask you a question. If you have that point of view, did you happen to catch 60 Minutes tonight?
 
 [00:09:35] Caller 1 (Chris):  
-Unfortunately, I was watching the Minnesota Vikings lose to the Green Bay Packers.
+Unfortunately, I was watching the Minnesota Vikings
+
+[00:09:36] Art Bell:  
+Ah, okay, I-
+
+[00:09:37] Caller 1 (Chris):  
+Lose to the Green Bay Packers.
 
 [00:09:42] Art Bell:  
 I haven't watched that yet.
@@ -319,7 +325,7 @@ Well, it is a fair criticism to some degree. It is Hollywood. It was a two-hour 
 Oh, yeah, they certainly are disconcerting. I mean, I have a pretty clear memory what it was like in the '70s with the standard extremes you'd have, and it's nothing like that at all.
 
 [00:28:12] Art Bell:  
-That's right. Listen, the only things that human beings are supposed to notice are seasonal changes. In other words, the weather per se isn't really supposed to shift in our lifetimes. We should always be able to look forward to the same general kind of spring, summer, fall, winter, right? But all of that may be changing in our lifetimes, and that's not supposed to happen. That's supposed to happen only after generations and generations. Nothing for you to worry about. But if you look carefully, the weather right now is changing in front of our mortal, short, short mortal lives. Wildcard line, you're on the air.
+That's right. Listen, the only things that human beings are supposed to notice are seasonal changes. In other words, the weather per se isn't really supposed to shift in our lifetimes. We should always be able to look forward to the same general kind of spring, summer, fall, winter, right? But all of that may be changing in our lifetimes, and that's not supposed to happen. That's supposed to happen only after generations and generations. Nothing for you to worry about. But if you look carefully, the weather right now is changing in front of our mortal, short, short mortal lives. Wildcard line, you're on the air. Hi.
 
 [00:28:56] Caller 8 (David):  
 Hi, Art. Glad to talk with you.
@@ -2257,7 +2263,13 @@ Yeah, Art and Joel, great show today. Hey, the question was asked a little bit e
 All right, that may have been gamed or war gamed or something at some point. Who knows? They do a lot of that. But to the best of your knowledge, caller, they never actually did that, did they?
 
 [02:45:33] Caller 24:  
-No, they certainly did not. However, they presented it to the president, and the anecdotal story is that the president threw them out of the office. But even to propose such a thing,
+No, they certainly did not.
+
+[02:45:33] Art Bell:  
+Ah.
+
+[02:45:34] Caller 24:  
+However, they presented it to the president, and the anecdotal story is that the president threw them out of the office. But even to propose such a thing,
 
 [02:45:44] Art Bell:  
 Yeah, it's horrible. Sure enough, but at least you go on to say he tossed them out on their ear. First-time caller line, you're on the air with Joel Skousen.

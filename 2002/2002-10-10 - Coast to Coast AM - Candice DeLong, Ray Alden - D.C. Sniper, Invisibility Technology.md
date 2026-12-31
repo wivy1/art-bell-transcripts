@@ -305,7 +305,13 @@ Yes.
 When, and if there's ever an opportunity to talk with him, perhaps he'll be able to enlighten us more. He may not even be in touch with why he's doing this. I suspect to a degree he is. Do we all know why we do everything we do, especially something of this magnitude?
 
 [00:19:44] Art Bell:  
-Yeah, I guess not. Right. Hold on, hold on, Candice. Yeah, he left a message in a way because somebody, one of the politicians, also covered by NBC, essentially asked on the air why would anybody do this, wanting an answer, obviously.
+Yeah, I guess not.
+
+[00:19:46] Candice DeLong:  
+Right. Yeah.
+
+[00:19:46] Art Bell:  
+Hold on, hold on, Candice. Yeah, he left a message in a way because somebody, one of the politicians, also covered by NBC, essentially asked on the air why would anybody do this, wanting an answer, obviously.
 
 [00:20:59] Art Bell:  
 There's very, very little points in fearing what you cannot control, and yet people still do, and that means something. We'll talk about that in a moment.
@@ -530,7 +536,7 @@ Yes, exactly.
 Dave had concerns, but Dave is a different kind of guy.
 
 [00:35:33] Art Bell:  
-Yeah, but right now this is so incredibly high profile, top of every newscast that the FBI must be getting flooded with. You know, I had a brother was in the military, and boy, he's got a bad temper, and I haven't seen him in years, and I got a feeling.
+Yeah, but right now this is so incredibly high profile, top of every newscast that the FBI must be getting flooded with. You know, I had a brother was in the military, and boy, he's got a bad temper, and I haven't seen him in years, and I got a feeling. And-
 
 [00:35:48] Candice DeLong:  
 You can be sure that.
@@ -608,7 +614,13 @@ Infotainment.
 Infotainment.
 
 [00:40:18] Art Bell:  
-Yeah, I guess it is that, isn't it? Molly, listen, I really want to give you a chance. Your book is Special Agent: My Life on the Front Lines as a Woman in the FBI, and we did, I think, two full shows with you, and so I feel so fortunate. Is there any chance, Candice, that they would call you back or solicit your opinion on this?
+Yeah, I guess it is that, isn't it?
+
+[00:40:20] Candice DeLong:  
+Sadly.
+
+[00:40:20] Art Bell:  
+Listen, I really want to give you a chance. Your book is Special Agent: My Life on the Front Lines as a Woman in the FBI, and we did, I think, two full shows with you, and so I feel so fortunate. Is there any chance, Candice, that they would call you back or solicit your opinion on this?
 
 [00:40:42] Candice DeLong:  
 Highly unlikely, and I'll tell you why. There are a lot of really fine, talented people still employed, and it's their turn to step up to the plate. And they have no interest in calling back former profilers. They all want to be do their job and show what they can do, and they'll do fine.
@@ -1069,7 +1081,13 @@ But well, let me rephrase that. The delivery system is going to be a two-dimensi
 Right.
 
 [01:15:19] Ray Alden:  
-So you're looking at a two-dimensional surface, but behind it is an architecture that gives you a three-dimensional view. Now, when you talk about processing speed in that application, now that becomes an issue.
+So you're looking at a two-dimensional surface, but behind it is an architecture that gives you a three-dimensional view. Now, when you talk about-
+
+[01:15:26] Art Bell:  
+Huh.
+
+[01:15:26] Ray Alden:  
+Processing speed in that application, now that becomes an issue.
 
 [01:15:29] Art Bell:  
 It does. Yes. Yes. But not in this cloaking device that you are in the middle of getting the patent for. It's not an issue there.
@@ -1420,13 +1438,13 @@ Have you really thought a lot about whether the world socially is ready for the 
 Well, I am getting some feedback from the world at this time because somebody keeps sending me a bunch of viruses in my email. But
 
 [01:37:25] Art Bell:  
-Oh no, you're not alone. That is, listen, there is an epidemic of viruses going around right now, but you know what? I don't even run a virus program. I have them, but I don't run a virus program because these viruses, to anybody who's semi computer literate, are so obviously viruses that when you open them, you go, "Jeez, another stupid virus." I get about 30 or 40 of them a day.
+Oh no, you're not alone. That is, listen, there is an epidemic of viruses going around right now, but you know what? I don't even run a virus program. I have them, but I don't run a virus program because these viruses, to anybody who's semi computer literate, are so obviously viruses that when you open them, you go, "Jeez, another stupid virus." I get about 30 or 40 of them-
 
-[01:37:54] Ray Alden:  
-Wow. A day.
+[01:37:53] Ray Alden:  
+Wow.
 
 [01:37:54] Art Bell:  
-Well, I get a lot of email.
+A day. Well, I get a lot of email.
 
 [01:37:55] Ray Alden:  
 I'm not in your league.

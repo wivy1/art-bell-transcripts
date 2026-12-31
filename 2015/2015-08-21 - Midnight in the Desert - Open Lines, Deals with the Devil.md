@@ -1327,19 +1327,25 @@ Well, he's got a good mustache.
 Yeah.
 
 [00:56:23] Caller 15 (Jared):  
-This is such a pleasure to speak to you. It sounds like, oh my goodness, I've been listening.
+This is such a pleasure to speak to you. It sounds like, oh my goodness, I've been listening to you since-
 
 [00:56:33] Art Bell:  
 I'll tell you. Let me tell you how good the audio is. I can hear a dog barking way in the distance.
 
 [00:56:38] Caller 15 (Jared):  
-Yeah, and I keep telling that dog to be quiet. It keeps me up at night.
+Yeah, and I keep telling that dog to be quiet.
+
+[00:56:44] Art Bell:  
+Mm-hmm.
+
+[00:56:44] Caller 15 (Jared):  
+It keeps me up at night. No, it really doesn't.
 
 [00:56:46] Art Bell:  
-No, it really doesn't. You can make a deal.
+Well, you can make a deal.
 
-[00:56:48] Caller 15 (Jared):  
-Art?
+[00:56:47] Caller 15 (Jared):  
+Art? Art?
 
 [00:56:49] Art Bell:  
 Yes.
@@ -2527,8 +2533,8 @@ The question is whether you passed or failed.
 [01:36:34] Caller 26:  
 Well, I told them to leave, and I didn't mean any bit of it. And nothing has ever happened ever since.
 
-[01:36:41] Art Bell:  
-All right. Well, there's still time left in your life. Let me know how it comes out.
+[01:36:40] Art Bell:  
+Uh-huh. All right. Well, there's still time left in your life. Let me know how it comes out.
 
 [01:36:47] Caller 26:  
 Will do, Art. I appreciate it,
@@ -2837,7 +2843,7 @@ So, okay, I'm watching you on the Periscope on my iPhone and listening to you on
 How cool is that? That is awesome.
 
 [01:46:32] Caller 30 (Michelle):  
-This is the coolest thing in the world. This is so cool, Art.
+This is the coolest thing in the world. This is so cool, Art. I can't begin to tell you.
 
 [01:46:37] Art Bell:  
 You're right. It is cool. It is. It's an amazing world we live in now,
@@ -3445,7 +3451,13 @@ I had a question for you. I haven't sold my soul to the devil. I was curious.
 Do you want to make a deal? Do you want to make a deal now?
 
 [02:10:14] Caller 36:  
-No, I have no interest in making a deal. I think I have had plenty of sex. Just being a Catholic.
+No, I have no interest
+
+[02:10:15] Art Bell:  
+All right.
+
+[02:10:15] Caller 36:  
+In making a deal. I think I have had plenty of sex. Just being a Catholic.
 
 [02:10:21] Art Bell:  
 A Catholic entitles you to a lot of sex?

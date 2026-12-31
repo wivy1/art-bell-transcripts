@@ -355,13 +355,19 @@ Oh yeah, yes, yes.
 In other words, you've seen something go from an energy state, whatever that is-a cloud, an orb, or whatever-and form into the image of a human being.
 
 [00:40:23] Michael Lynch:  
-Human being. Now again, there is another side to this, which we'll get into maybe a little bit later. But not all orbs are humans, and not all ghosts are from this planet. You know, there are entities that are animals, and then there are entities that are just not from this planet.
+Human being. Now again, there is another side to this, which we'll get into maybe a little bit later. But not all orbs are humans, and not all ghosts are from this planet. You know, there are entities that are animals, and then there are entities that are just not from this planet at all, you know.
 
-[00:40:46] Art Bell:  
-I'm totally. I'm completely willing to buy into that. I think that our animals, that animals. I let me rephrase it. I think animals have souls, if we do.
+[00:40:44] Art Bell:  
+Okay. I'm totally- I'm completely willing to buy into that.
+
+[00:40:49] Michael Lynch:  
+Okay.
+
+[00:40:49] Art Bell:  
+I think that our animals, that animals. I let me rephrase it. I think animals have souls, if we do.
 
 [00:40:59] Michael Lynch:  
-Mm-hmm.
+Mm-hmm. Mm-hmm.
 
 [00:41:00] Art Bell:  
 You buy that?
@@ -1674,7 +1680,7 @@ Right. Take care.
 Yeah.
 
 [02:18:36] Art Bell:  
-So those kind of attachments are not only possible, but and I mean, what if you work in a hospital? If you're a nurse or a doctor, how do you avoid such attachments?
+Okay, so those kind of attachments are not only possible, but and I mean, what if you work in a hospital? If you're a nurse or a doctor, how do you avoid such attachments?
 
 [02:18:49] Michael Lynch:  
 I don't know. I don't know. But my partner in this is also a registered nurse, so she's not only a registered nurse, she's also a registered hypnotherapist, and so she works in the psychiatric ward of a major hospital here in St. Louis, and she sees all types of abnormal behavior. Now, some of it's controlled through chemicals and drugs, and others just requires a little bit of you know conditioning, you know, socialized conditioning, but she says what we're up against on the other side is uncontrollable because we have to deal with it on its level. So whatever level it's at, so if it's cowering in fear or regret or dread, all that bleeds through, and if that attaches to someone, then they're going to suffer that.
@@ -1719,13 +1725,13 @@ And those spirit boxes, I'm telling you, Art, those things are 100% real. They'r
 I sure would like to hear recordings.
 
 [02:21:40] Caller 7:  
-Oh, an excellent person that does this almost on a daily basis. Video, audio, thousands of dollars of equipment, top quality. His name is Steve Huff. And well,
+Oh, an excellent person that does this almost on a daily basis. Video, audio, thousands of dollars of equipment, top quality. His name is Steve Huff. And-
 
 [02:21:52] Art Bell:  
-We'll look into.
+Okay, well, we'll look into Steve Huff.
 
 [02:21:53] Caller 7:  
-He doesn't do it for money or anything. But-
+He doesn't do it for money or anything. But if you want to look for spirit boxes-
 
 [02:21:55] Art Bell:  
 That's fine. In fact, it's better if he doesn't do it for money. I really am a hands-on guy. I want to see. That's why I was impressed by the doctor's photographs tonight. I want to see evidence, either photographic evidence, or I want to hear it, or whatever. So if he's got actual, you said sentences, right?

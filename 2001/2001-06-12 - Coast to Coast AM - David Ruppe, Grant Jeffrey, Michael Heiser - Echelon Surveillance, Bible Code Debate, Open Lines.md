@@ -182,7 +182,13 @@ I'm sorry.
 It's like getting a search warrant, right?
 
 [00:19:45] David Ruppe:  
-Right, right, exactly. Exactly. But to keep the document, they don't have to go through all that. They just have to determine that it's necessary to understand and or assess the intelligence, basically. And it has to that, and it also has to have some sort of a- it has to involve some sort of foreign intelligence. You know, it has to be about spying or some illegal activity, or something.
+Right, right, exactly. Exactly. But to keep the document, they don't have to go through all that. They just have to determine that it's necessary to understand and or assess the intelligence, basically. And it has to that, and it also has to have some sort of a- it has to involve some sort of foreign intelligence. You know, it has to be about-
+
+[00:20:13] Art Bell:  
+Okay, but I- yeah.
+
+[00:20:13] David Ruppe:  
+Spying or some illegal activity, or something.
 
 [00:20:15] Art Bell:  
 Okay, but it's illegal activity. All right, but it's important for me to understand that this would all have to be determined after the fact, after the intercept.
@@ -371,7 +377,13 @@ Yeah. Yeah. Kind of in a funny way. Each country sort of develops its own words 
 Ah, well then the British then could have put in keywords Boeing and McDonnell Douglas.
 
 [00:38:55] David Ruppe:  
-Oh, oh, oh! So you're trying to see if maybe sort of we skirted the law by allowing the collect for us?
+Oh, oh, oh! So you're trying to see if maybe sort of we skirted the law by allowing-
+
+[00:39:02] Art Bell:  
+Well, I-
+
+[00:39:03] David Ruppe:  
+The Brits to collect for us?
 
 [00:39:04] Art Bell:  
 Well, no, but if the Brits are entitled because they have facilities there, right, they're entitled to the information themselves and they can put in keywords themselves, then they could be looking at Boeing and McDonnell Douglas as we looked at their effort. So
@@ -821,7 +833,13 @@ Well, I think if there if the Bible code phenomena is real, and obviously many E
 That's us.
 
 [01:15:04] Grant Jeffrey:  
-And that this Bible code would demonstrate one thing and one thing only. It would demonstrate the supernatural origin of the Bible, because how could anyone, centuries and centuries before it happened, know the names of the disciples and all those people who were there at the cross, or in the case of Bible codes that dealt with Hitler, Eichmann, and the names of death camps like Auschwitz, those kind of things. And there are literally hundreds of examples of clusters of codes
+And that this Bible code would demonstrate one thing and one thing only. It would demonstrate the supernatural origin of the Bible, because how could anyone, centuries and centuries before it happened, know the names of the disciples and all those people who were there at the cross, or in the case of Bible codes that dealt with Hitler, Eichmann, and the names of death camps like Auschwitz-
+
+[01:15:29] Art Bell:  
+Mm-hmm.
+
+[01:15:30] Grant Jeffrey:  
+Those kind of things. And there are literally hundreds of examples of clusters of codes
 
 [01:15:35] Art Bell:  
 To serve up the authenticity. It makes sense. In other words, 2,000 years passed since his representative was here, and it would make sense that well, the people that, of course, were alive then, they have no problem believing. But after a couple of thousand years have gone by, yeah, a little bit of doubt creeps in. People get pretty cynical. It's the modern technological world, and so here's a way of delivering the message to the new modern technological world. The Bible code.
@@ -833,13 +851,19 @@ Let me give you three cautions that I preface my book with, and I really believe
 It's the message is it's real.
 
 [01:16:43] Grant Jeffrey:  
-That's right. Second, the Bible codes cannot be used to enable you to become a prophet and predict future events. And let me explain why this is so. Because there are no sentences, but rather we find words like Hitler and Eichmann. If we went back in time, and let's say we knew about the Bible code back in 1920, you couldn't find Hitler and Eichmann and Auschwitz because you wouldn't know what to look for. So it
+That's right. Second, the Bible codes cannot be used to enable you to become a prophet and predict future events. And let me explain why this is so. Because there are no sentences, but rather we find words like Hitler and Eichmann. If we went back in time, and let's say we knew about the Bible code back in 1920, you couldn't find Hitler and Eichmann and Auschwitz because you wouldn't know what to look for.
 
 [01:17:10] Art Bell:  
-Automatically applies to things that have already happened, right?
+So it automatically applies to things-
+
+[01:17:12] Grant Jeffrey:  
+That have already happened.
+
+[01:17:13] Art Bell:  
+That already happened, right?
 
 [01:17:15] Grant Jeffrey:  
-And God forbids fortune telling. And so this is consistent with that. And Michael draws.
+So, and God forbids fortune telling. And so this is consistent with that. And Michael draws.
 
 [01:17:20] Art Bell:  
 Has anybody gone through and looked for Antichrist?
@@ -959,13 +983,19 @@ We believe, I think, in total agreement of the inspiration of the Bible that God
 Yes.
 
 [01:33:09] Grant Jeffrey:  
-Out of 304,805 letters, according to Dr. Jeffrey Satinover, there's only 169 letters that differ in the Dead Sea Scroll text to the Masoretic text that is used by the Orthodox Jews for the last 1,000 years, and that most of the Bible code scholars use on the computer programs as well as manually. When you compare it to the other major text, the BHS text that is used often by Gentile scholars, there's 130 letters that differ out of the 304,805. Now, in the case of the Dead Sea Scroll variants of 169 letters, that's only one letter out of 1,803. So while the letters differ, I think Michael and I would both agree that what differs here is the spelling in these small differences, but the words themselves are not in doubt.
+Out of 304,805 letters, according to Dr. Jeffrey Satinover, there's only 169 letters that differ in the Dead Sea Scroll text to the Masoretic text that is used by the Orthodox Jews for the last 1,000 years, and that most of the Bible code scholars use on the computer programs as well as manually. When you compare it to the other major text, the BHS text that is used often by Gentile scholars, there's 130 letters that differ out of the 304,805. Now, in the case of the Dead Sea Scroll variants of 169 letters, that's only one letter out of 1,803. So while the letters differ, I think Michael and I would both agree that what differs here is the spelling in these small differences, but the words themselves are not in doubt. The message of the Bible's not in doubt.
 
 [01:34:10] Art Bell:  
-At any rate, you're saying that there are enough correct consecutive letters to properly be looking for a code that there would be.
+At any rate, you're saying that there are enough correct consecutive letters to properly be looking for a code, and that there would be-
 
 [01:34:18] Grant Jeffrey:  
-I believe so, and to the extent there was a mistake, a deletion or addition, and you might miss that particular code word or maybe several of them.
+I believe so.
+
+[01:34:19] Art Bell:  
+All right.
+
+[01:34:19] Grant Jeffrey:  
+And to the extent there was a mistake, a deletion or addition, and you might miss that particular code word or maybe several of them.
 
 [01:34:26] Art Bell:  
 Right.
@@ -1402,13 +1432,19 @@ No, it's no single person.
 Forty-some people.
 
 [02:05:57] Michael Heiser:  
-I can tell you the modern Scholarly view, which is, I guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
+I can tell you the modern Scholarly view, which is, I guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most modern scholars-
 
 [02:06:42] Art Bell:  
-And this was excuse me, 500 BC. 450 BC.
+And this was, excuse me, 500 BC?
 
 [02:06:46] Michael Heiser:  
-450 BC. Now, now the books were composed much earlier than that, and Grant and I would. Some of the books were composed much earlier than that. Grant and I would certainly agree there. But as far as someone within the prophetic community saying it's done now, and here's what we're going to go with, and here's what we want copied when we go back to the land of Israel, they were in captivity. Going back, usually people consider that person to be Ezra. And that may or may not be true. You know, it's a scholarly guess.
+450 BC.
+
+[02:06:47] Art Bell:  
+450 BC.
+
+[02:06:48] Michael Heiser:  
+Now the books were composed much earlier than that, and Grant and I would. Some of the books were composed much earlier than that. Grant and I would certainly agree there. But as far as someone within the prophetic community saying it's done now, and here's what we're going to go with, and here's what we want copied when we go back to the land of Israel, they were in captivity. Going back, usually people consider that person to be Ezra. And that may or may not be true. You know, it's a scholarly guess.
 
 [02:07:19] Art Bell:  
 But it's a guess.

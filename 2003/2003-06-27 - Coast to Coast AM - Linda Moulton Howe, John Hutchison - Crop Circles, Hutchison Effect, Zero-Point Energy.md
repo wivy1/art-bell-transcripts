@@ -373,6 +373,9 @@ Yeah, let's rock. What is causing the levitation of anything? What energy direct
 [00:49:31] John Hutchison:  
 It's a vast amount of equipment, which is Tesla coils and RF generation equipment. Let's say electrostatics and all formed and put into a geometric pattern.
 
+[00:49:42] Art Bell:  
+Hm. Um-
+
 [00:49:43] John Hutchison:  
 I'm trying to get there, Art.
 
@@ -884,13 +887,16 @@ And after all of that, of course, I went to bed, and then Alex P. There and got 
 What?
 
 [01:11:56] John Hutchison:  
-This multicolored rainbows thing surrounded
+This multicolored rainbows thing surrounded every-
 
 [01:12:00] Art Bell:  
 And again it showed up on film.
 
 [01:12:02] John Hutchison:  
 Yeah.
+
+[01:12:03] Art Bell:  
+Hmm.
 
 [01:12:04] John Hutchison:  
 We've had such things as pieces of stuff that would totally disappear.
@@ -1364,7 +1370,7 @@ No, I don't think there's any law for that. Was something else? I think was PCB 
 PCB? You mean like in a transformer?
 
 [01:34:06] John Hutchison:  
-Yeah, something like that. I think it was that. I'm just trying to remember the whole issue, but I do have it in records from the lawyers and that kind of.
+Yeah, something like that. I think it was that. I'm just trying to remember the whole issue, but I do have it in records from the lawyers and that kind of stuff.
 
 [01:34:14] Art Bell:  
 PCBs are contained in older transformers, electrical transformers, folks. You know, and they're so much poisonous and blah blah blah, damaging to the environment, and they're changing. You know, power companies have all pretty much changed out or in process of changing out anything they use with PCBs, but why in the world would they charge you with that?
@@ -1493,7 +1499,13 @@ But I mean, if you've got a spectrum analyzer, you're looking at a wide spectrum
 Of about, I think it was 450 megahertz.
 
 [01:38:07] Art Bell:  
-There we go again. You know, I have a doctor. I'll tell you something, John. I did the show with the man who knows about the Philadelphia Experiment? And listen to me, brother. When I tell you that it was 450 megahertz energy they were using in the Philadelphia Experiment, that's exactly what they were using. I remember. I'll remember this interview till my dying day.
+There we go again. You know-
+
+[01:38:09] John Hutchison:  
+I have a document-
+
+[01:38:09] Art Bell:  
+450- I'll tell you something, John. I did the show with the man who knows about the Philadelphia Experiment? And listen to me, brother. When I tell you that it was 450 megahertz energy they were using in the Philadelphia Experiment, that's exactly what they were using. I remember. I'll remember this interview till my dying day.
 
 [01:38:30] John Hutchison:  
 Wow. I mean, that's. It must have been. You think it would be a subharmonic because the zero point area is so high up? But he was. He did say it was subharmonics.
@@ -2198,13 +2210,7 @@ No, I don't drink. I'm into life extension.
 Okay. All right. Listen, John, hold on. When we get back, what we'll do is open up the phone lines. It should be very interesting indeed. Allow people to ask you questions because those claims they're pretty fantastic. All right?
 
 [02:07:59] John Hutchison:  
-Okay.
-
-[02:07:59] Art Bell:  
-All right.
-
-[02:07:59] John Hutchison:  
-Good.
+Okay, Art. Good.
 
 [02:07:59] Art Bell:  
 Stay right where you are. So, you've got the numbers. If you'd like to question John about anything at all, you're welcome to. In the middle of the night, this is Coast to Coast AM.
@@ -2288,10 +2294,7 @@ Art, and
 Sure.
 
 [02:13:53] Caller 1:  
-John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one? Well, not necessarily one on one, but be in a room with you and be able
-
-[02:14:21] Caller 1:  
-To.
+John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one? Well, not necessarily one on one, but be in a room with you and be able to have you-
 
 [02:14:21] Art Bell:  
 Yeah, fair enough. Seminars, talks, doing any of that, John?
@@ -2309,7 +2312,7 @@ I do. I do like live communication with people. I did have one in Denver, Colora
 All right, but the spirit of the question was, you don't have any coming up.
 
 [02:14:45] Caller 1:  
-Yeah,
+Yeah, 'cause-
 
 [02:14:46] John Hutchison:  
 No, not that I'm aware of.
@@ -2321,7 +2324,13 @@ Okay,
 Yeah,
 
 [02:14:48] Caller 1:  
-Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was working on a lot of the same types of items that you're working on.
+Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today.
+
+[02:15:01] Art Bell:  
+Mm-hmm.
+
+[02:15:02] Caller 1:  
+He was working on a lot of the same types of items that you're working on.
 
 [02:15:07] Art Bell:  
 He was ridiculed the same way too,

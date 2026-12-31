@@ -355,7 +355,13 @@ Let's see. What did we do on that? That you know what? I don't remember myself w
 Yeah, I was trying to see if I could get any more information on it. I found that article real interesting.
 
 [00:37:22] Art Bell:  
-Well, it was, and I'll tell, I'll talk to Linda Moulton Howe. She owes us a visit anyway on this situation off the coast of Cuba. So I'll see what I can find out.
+Well, it was, and I'll tell, I'll talk to Linda Moulton Howe. She owes us a visit anyway
+
+[00:37:28] Caller 7 (Chipmunk):  
+Yeah.
+
+[00:37:28] Art Bell:  
+On this situation off the coast of Cuba. So I'll see what I can find out.
 
 [00:37:33] Caller 7 (Chipmunk):  
 Okay.
@@ -1819,7 +1825,13 @@ Oh yeah, yeah, and I thought it was a wounded bear in the bushes, and that's wha
 How'd you get elected?
 
 [01:45:25] Bugs:  
-I was the only one. I had the most high-powered pistol. Bird Dog, he had a .357, and Jim, he had a .22, and I had a .44 Magnum Ruger. So they- "Well, you got the big gun. You go in." I said, "Well, I want it to go."
+I was the only one. I had the most high-powered pistol. Bird Dog, he had a .357, and Jim, he had a .22, and I had a .44 Magnum Ruger. And so they said, "Well, you got the big gun. You go in."
+
+[01:45:42] Art Bell:  
+Mm-hmm.
+
+[01:45:43] Bugs:  
+I said, "Well, I'll loan it to y'all."
 
 [01:45:44] Art Bell:  
 I, by the way, I can hear something creaking, and I imagine that's your easy chair. You're rocking back in, if I had to guess.
@@ -2125,10 +2137,10 @@ Yes, it was.
 And the one thing that I wish I could have asked him, and I-it just is the color of his eyes. He said was red when he got him in the light
 
 [02:00:25] Art Bell:  
-With the light on him.
+With the light on him, yeah.
 
 [02:00:26] Robert W. Morgan:  
-Yeah. My question was going to be, what were the lights of Charlie, Vietnam, at night, because that should have given him a clue right there. But you know, these guys were hunting. They had reverted way back to the early days of America. You know, and that's how a lot of guys made a living, and that's what they did.
+Yeah. My question was going to be, what were the lights of Charlie, the Viet Cong, at night, because that should have given him a clue right there. But you know, these guys were hunting. They had reverted way back to the early days of America. You know, and that's how a lot of guys made a living, and that's what they did.
 
 [02:00:48] Art Bell:  
 Yeah, early on, when he was telling the story, early on, I have a computer board I watch here with Fast Blast, and they were coming in. They were very judgmental.
@@ -2710,16 +2722,10 @@ That's right.
 If they were human-like, would the eyes not be reflective?
 
 [02:35:06] Robert W. Morgan:  
-Probably they would not be. But at the same time
-
-[02:35:09] Caller 9:  
-I wanted to ask him what the color eyes of human beings are when you hit them directly in the eyes.
-
-[02:35:15] Robert W. Morgan:  
-Have you ever seen photographs taken? And what do you get out of a human eye?
+Probably they would not be. But at the same time I wanted to ask him what the color eyes of human beings are when you hit them directly in the eyes. Have you ever seen photographs taken? And what do you get out of a human eye?
 
 [02:35:21] Caller 9:  
-This kind of every once in a while, get like either blue or greenish color.
+This kind of every once in a while, I get like either blue or greenish color.
 
 [02:35:25] Robert W. Morgan:  
 Or you might get a red dot. Also, it's according to the frequency of the light that you're using. I'm pretty sure that's what the situation.

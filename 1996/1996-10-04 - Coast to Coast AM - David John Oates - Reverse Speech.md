@@ -50,7 +50,13 @@ That is very interesting. In other words, that was real backmasking, or is it? I
 Oh yeah, they did it quite intensely with their whole Paul is dead controversy. They hid messages then that hinted Paul had died, and it was really just a marketing gimmick. There's actually two different types of backmasking, and the two get confused.
 
 [00:08:51] Art Bell:  
-One is intentional, and one is not intentional. There you are.
+One is intentional.
+
+[00:08:53] David John Oates:  
+And one is not intentional.
+
+[00:08:54] Art Bell:  
+There you are.
 
 [00:08:55] David John Oates:  
 Yeah, and and that's just that's just and that's just caused by the way the words are spoken or sung at the time, and religious fundamentalists got a hold of this, and they heard these messages, and they were saying, "Oh, what? Gee, how did this get there?" And the only possible explanation is the singers are demon possessed, you know.
@@ -310,19 +316,13 @@ Yeah.
 Oh my!
 
 [00:26:06] David John Oates:  
-And it gets even, even more complex too, because sometimes with split languages, you'll get it half in English and half in German.
-
-[00:26:16] David John Oates:  
-So she's over in Germany lecturing right now with and just getting overwhelming interest. And she actually tells me that the German reversals on German-speaking people are actually clearer than the forward speech, which is quite fascinating. And I'm waiting for her to come back so I can look at the tapes that she's gathered.
+And it gets even, even more complex too, because sometimes with split languages, you'll get it half in English and half in German. So she's over in Germany lecturing right now with and just getting overwhelming interest. And she actually tells me that the German reversals on German-speaking people are actually clearer than the forward speech, which is quite fascinating. And I'm waiting for her to come back so I can look at the tapes that she's gathered.
 
 [00:26:41] Art Bell:  
 It is interesting. Well, for tonight, tonight's visit, we're going to concentrate on English because this is a hard enough concept for a lot of people to grasp even in English. So we'll keep it in English. Now, the next thing that I sort of return visit I want to pay is you determined that children, babies, babies speak in reverse before they speak in forward.
 
 [00:27:09] David John Oates:  
-That is correct. It was one of my very first questions when I wrote my theory back in 1987. Was if this is a natural function of language? When does it begin? Are we born with it, or does it develop Naturally?
-
-[00:27:23] David John Oates:  
-And since then, I've done quite quite a lot of tests on children, and it would appear as the reverse language begins between three and four months of age. It progresses in the normal forward fashion, like well, forward language will commence 12, 13, 14 months, depending on the child. But in reverse, it starts with things with single words first, mummy, daddy, hungry, help, and then between six and seven months of age, they begin to put two words, two or three words together in a sentence. And by the time forward speech begins with a simple word, the reverse language has become quite quite complex.
+That is correct. It was one of my very first questions when I wrote my theory back in 1987. Was if this is a natural function of language? When does it begin? Are we born with it, or does it develop naturally? And since then, I've done quite a lot of tests on children, and it would appear as the reverse language begins between three and four months of age. It progresses in the normal forward fashion, like well, forward language will commence 12, 13, 14 months, depending on the child. But in reverse, it starts with things with single words first, mummy, daddy, hungry, help, and then between six and seven months of age, they begin to put two words, two or three words together in a sentence. And by the time forward speech begins with a simple word, the reverse language has become quite quite complex.
 
 [00:28:05] Art Bell:  
 Well, tell the story now of your two little ones.
@@ -460,10 +460,19 @@ Spooky stuff.
 That is. It's actually ethereal sounding. It's almost ghost-like, David.
 
 [00:33:37] David John Oates:  
-Right. It does have that sense to it. It really does, especially when you look at normal, just regular conversations. I've been playing a lot of political stuff on the air, and that's being processed sound, so you lose the real magic of the way reversal sound in regular conversation. And yeah, they've got this ghost-like quality to it, which is why it's been given this satanic, occultic label to it. And it's just a different sound, and it almost sounds like an echo sometimes.
+Right. It does have that sense to it. It really does, especially when you look at normal, just regular conversations. I've been playing a lot of political stuff on the air, and that's being processed sound, so you lose the real magic of the way reversal sound in regular conversation. And yeah, they've got this ghost-like quality to it, which is why it's been given this satanic, occultic label to it. And-
+
+[00:34:04] Art Bell:  
+Ah.
+
+[00:34:04] David John Oates:  
+It's just a different sound, and it almost sounds like an echo sometimes.
+
+[00:34:10] Art Bell:  
+That's right.
 
 [00:34:10] David John Oates:  
-That's right. It is because it's not just one voice speaking; it is the totality of the human mind speaking.
+And it is because it's not just one voice speaking; it is the totality of the human mind speaking.
 
 [00:34:17] Art Bell:  
 Oh, that's weird.
@@ -805,10 +814,10 @@ The loan behind them. The loan behind them. The loan behind them.
 Oh, that could not be more clear.
 
 [00:50:51] David John Oates:  
-Yeah, absolutely. These things are extremely clear. They're occurring once every 5 or 10 seconds of speech, and I'm quite frankly stunned that no one's ever found this before. You know, it's a common functional language. It's there all the time, and you know people have been playing tapes backwards for years. You know, it's it's. Well, yeah,
+Yeah, absolutely. These things are extremely clear. They're occurring once every 5 or 10 seconds of speech, and I'm quite frankly stunned that no one's ever found this before. You know, it's a common functional language. It's there all the time, and you know people have been playing tapes backwards for years. You know, it's-
 
-[00:51:12] Art Bell:  
-But I'm telling you, and I said this last time, and I'm going to say it again now. You know, some guys in suits are going to come see you.
+[00:51:11] Art Bell:  
+Well, yeah, but I'm telling you, and I said this last time, and I'm going to say it again now. You know, some guys in suits are going to come see you.
 
 [00:51:20] David John Oates:  
 Yes, I we. It's a topic I would prefer to avoid at this stage. Just wanting to get my technology out, but I understand what you're saying.
@@ -1003,7 +1012,19 @@ It comes with an audio cassette tape, and it's selling for $27.95.
 $27.95?
 
 [00:58:03] David John Oates:  
-With the tape included. All right. There's also a four tape series that you can buy separate to that. That's full of reversals of politicians and celeb celebrities, media, news, etc. And you can buy all of this from my publisher. And let me give you that number. This is only for the book and the tape.
+With the tape included.
+
+[00:58:05] Art Bell:  
+All right.
+
+[00:58:05] David John Oates:  
+There's also a four tape series that you can buy separate to that. That's full of reversals of politicians and celeb-
+
+[00:58:13] Art Bell:  
+Jeez.
+
+[00:58:13] David John Oates:  
+Celebrities, media, news, etc. And you can buy all of this from my publisher. And let me give you that number. This is only for the book and the tape.
 
 [00:58:21] Art Bell:  
 All right. Who is your publisher?
@@ -1662,11 +1683,20 @@ Okay. Well. Okay. Great. That's fantastic. Okay. So here we go. I'll just run it
 [01:20:38] O. J. Simpson (reversed recording):  
 Damn your lust, never see lovers.
 
+[01:20:41] David John Oates:  
+There we go. Clear as-
+
 [01:20:42] Art Bell:  
-There we go. That was just clear as can be. Damn your lust, never see lovers. Yeah,
+That was just clear as can be. Damn your lust, never see lovers.
 
 [01:20:46] David John Oates:  
-And I better not play any more on OJ. Yeah, yeah. I've signed an exclusive contract for the OJ reversals, and that's with Extra television airing on October the 30th. So if you want to, which by the way is my birthday. Oh, so that's a very significant date.
+Yeah, and I better not play any more on OJ. Yeah, yeah. I've signed an exclusive contract for the OJ reversals, and that's with Extra television airing on October the 30th. So if you want to, which by the way is my birthday.
+
+[01:21:03] Art Bell:  
+Oh!
+
+[01:21:03] David John Oates:  
+So that's a very significant date.
 
 [01:21:05] Art Bell:  
 All right, happy birthday! All right, look, I'm going to just let you wander now, where you want to go.
@@ -1765,7 +1795,13 @@ Correct.
 We're playing that person's speech in reverse.
 
 [01:23:44] David John Oates:  
-Correct. All I'm doing is quoting what they have said. You know, I'm not altering this. No, I understand. I'm not manipulating this. This is using their own words forwards and backwards. And this will be the trend of the future. Let us examine forward and reverse.
+Correct. All I'm doing is quoting what they have said. You know, I'm not altering this.
+
+[01:23:49] Art Bell:  
+No, I understand.
+
+[01:23:50] David John Oates:  
+I'm not manipulating this. This is using their own words forwards and backwards. And this will be the trend of the future. Let us examine forward and reverse.
 
 [01:24:00] Art Bell:  
 All right, all right. Here's a question for you that goes with what we just did.
@@ -2136,10 +2172,7 @@ Yes, quite clearly.
 Yeah, she responds to the letter, and I'm sure you've had many occasions happen to you where you've been about to say something or you're thinking something, and before you have a chance to say it, the response comes. The response comes, and they are receiving and responding to the speech reversals. Just an incredible phenomenon, you know. I'm, you know, I'm constantly amazed that the world hasn't beaten the path to my door yet.
 
 [01:36:25] Art Bell:  
-Well, it is now going to.
-
-[01:36:27] Art Bell:  
-I'm just trying to digest what it's going to mean. I, for example, I would think that there would be entire departments within the government listening to the speech of foreign leaders and putting together intelligence estimates based on the reverse speech.
+Well, it is now going to. I'm just trying to digest what it's going to mean. I, for example, I would think that there would be entire departments within the government listening to the speech of foreign leaders and putting together intelligence estimates based on the reverse speech.
 
 [01:36:48] David John Oates:  
 Oh, totally. There's no doubt in my mind that that can happen. The implications are phenomenal. Yes, they are phenomenal. It's, it, it is, it is a significant discovery. Probably more so than the telephone or the world is round or the automobile. I mean, and to some extent we've been expecting this for decades, for centuries. We've been expecting a major monumental event to happen towards the end of the 20th century. You know, many philosophers and oh yes, prophets have talked about it happening. I believe without any shadow of a doubt that it is the coming of reverse speech. It is the it is the opening of the unconscious mind. It is the day of truth where we now have no choice to be honest. The truth is now available for all to hear, and and you the implications are endless, totally endless.

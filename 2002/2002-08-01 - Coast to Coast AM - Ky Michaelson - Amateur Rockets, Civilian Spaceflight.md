@@ -765,7 +765,7 @@ Yeah.
 Or other people call him Rocket Man, and he intends to launch himself into space. Well, actually, not into space, but into a very high altitude and then very near space, and then return. And he's building this rocket. I mean, he's got pictures on his website. And do you think this guy is going to kill himself?
 
 [00:56:15] Ky Michaelson:  
-Never going to launch that rocket.
+He's never going to launch that rocket.
 
 [00:56:17] Art Bell:  
 You don't think so?

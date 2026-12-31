@@ -237,7 +237,13 @@ Right.
 And I'm just troubled by those plants under the glacier in Greenland.
 
 [00:31:43] Art Bell:  
-Exactly. I mean, there's a lot of scientific evidence that it has happened before. That should be part of their calculations.
+Exactly. I mean, there's a lot of
+
+[00:31:44] Whitley Strieber:  
+I just really am.
+
+[00:31:45] Art Bell:  
+Scientific evidence that it has happened before. That should be part of their calculations.
 
 [00:31:49] Whitley Strieber:  
 What's troubling to me is something unknown has happened before, and we are not really looking at that at all because nobody really wants to. And I don't know what it would be like actually if whatever that was blew up again. But you know, even with the mammoths that have been so thoroughly debunked in north of the Arctic Circle, the fact remains that the fossils, however, the animals died. The fossils were found

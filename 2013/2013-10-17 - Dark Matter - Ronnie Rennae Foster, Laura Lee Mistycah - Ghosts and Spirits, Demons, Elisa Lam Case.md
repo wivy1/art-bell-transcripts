@@ -319,13 +319,25 @@ Oh, that's good to hear.
 Yeah, it's up or it's not up enough.
 
 [00:32:05] Art Bell:  
-All right. So there are levels. There are levels of up.
+All right.
 
-[00:32:09] Ronnie Rennae Foster:  
-Exactly.
+[00:32:06] Ronnie Rennae Foster:  
+Because what happens-
+
+[00:32:06] Art Bell:  
+So there are levels. There are levels of up.
+
+[00:32:10] Ronnie Rennae Foster:  
+Yes, exactly.
 
 [00:32:10] Art Bell:  
-There's no down. Okay, I've got it. I think I've got it.
+There's no down. Okay, I've got it.
+
+[00:32:11] Ronnie Rennae Foster:  
+Exactly.
+
+[00:32:12] Art Bell:  
+I think I've got it.
 
 [00:32:13] Ronnie Rennae Foster:  
 Yeah. And so what happens is they cross over, and we say cross over because there's a tunnel. There's a tunnel that forms when every single person, you know, makes their transition. And if they have that good life and they have good, they don't have any real unresolved issues. They've got love and compassion or peace. You know, if they're around in that, then they see that tunnel home, and they can have escorts. It could be the angels. It could be their loved ones that come to get them. It could be their paths, and it takes them to quote unquote the other side. Now, if a person dies with a lot of pain, extreme fear, in shock, in guilt, a lot of anger, a lot of resentment, unresolved issues-all that stuff, that lower vibrational stuff-they don't get to see the tunnel home, even though it's there. They're in so much fear that they just don't get to see it, and they get trapped between the worlds. Dannion calls it the blue-gray place. We just call it stuck between the worlds. And
@@ -1019,13 +1031,19 @@ Yeah, it'd tear up your day, no doubt about it.
 Yeah, you're, yeah, you're dead. So what? Then I still thought I was crazy. I thought I was imagining it. Okay, I get that people think that this is weird and it might, you know, we're making it up. But I got to spend some time with James Van Praagh. Now he did the Ghost Whisperer, and I believe he's one of the foremost mediums on the planet, James Van Praagh.
 
 [01:25:09] Art Bell:  
-Oh, I've interviewed James. He's very good.
+Oh, I've interviewed James.
+
+[01:25:11] Ronnie Rennae Foster:  
+Yeah.
+
+[01:25:11] Art Bell:  
+He's very good.
 
 [01:25:12] Ronnie Rennae Foster:  
 Isn't he wonderful?
 
 [01:25:13] Art Bell:  
-I'm starting to think I've interviewed everybody on the planet.
+I'm starting to think I've interviewed everybody on the planet in this area.
 
 [01:25:15] Ronnie Rennae Foster:  
 I think you have. And now you're interviewing us.
@@ -1607,10 +1625,10 @@ Well, and they get it autographed, so yeah.
 Oh, really?
 
 [02:03:06] Laura Lee Mistycah:  
-Oh,
+Yeah.
 
-[02:03:07] Art Bell:  
-Well, that's definitely worth it. Okay, let's do exactly that then. Let's, if you don't mind, we'll begin to let some people talk to you. So here it comes. Are you ready?
+[02:03:06] Art Bell:  
+Oh! Well, that's definitely worth it. Okay, let's do exactly that then. Let's, if you don't mind, we'll begin to let some people talk to you. So here it comes. Are you ready?
 
 [02:03:21] Ronnie Rennae Foster:  
 All right, ready.
@@ -2201,7 +2219,13 @@ It's not baloney and it's not funny.
 That's right, Steve in Canada, way up north. You're on the air.
 
 [02:31:58] Caller 9 (Steve):  
-Hi, Art. Roswells too. Thank you for taking my call, and good evening, ladies. What I'd like to know I have a kind of a two sided question. Back in mid-'90s, I was involved in an industrial accident in which left me vital signs absent three times in a row on the way to the trauma center. During that time, I had no recollection of anything, you know, when I was gone. However, afterwards, I was visited by, Art, what you refer to as shadow people. This happened to me on four different occasions immediately after during my recovery, which was quite extensive. From that point on, I never had any conversation, so to speak, with them. They were just there. It was, you know, like I mean, very defined. Usually happened early in the morning, you know, and their shapes were very defined, but no features to speak of. Anyway, from that point on to this very day, while I'm asleep or just before I'm going to sleep, I have this way of quieting my mind, and when I quiet my mind, I tend to get a lot of. It's almost like a whole bunch of people are talking to me, and a whole bunch of faces start coming into my view, and it's like they're trying to they're asking questions. It's crazy. It's really hard to describe. But I find if I you know tell them leave me alone, or quiet, settle down, settle down. They'll stop. But you know, like the next night, it'll happen again. And so what I was wondering is, does what a near-death experience or a VSA experience would that bring on some kind of sensitivity toward this stuff?
+Hi, Art. Roswells too. Thank you for taking my call, and good evening, ladies. What I'd like to know I have a kind of a two sided question. Back in mid-'90s, I was involved in an industrial accident in which left me vital signs absent three times in a row on the way to the trauma center. During that time, I had no recollection of anything, you know, when I was gone. However, afterwards, I was visited by, Art, what you refer to as shadow people.
+
+[02:32:37] Art Bell:  
+Yes, sir.
+
+[02:32:38] Caller 9 (Steve):  
+This happened to me on four different occasions immediately after during my recovery, which was quite extensive. From that point on, I never had any conversation, so to speak, with them. They were just there. It was, you know, like I mean, very defined. Usually happened early in the morning, you know, and their shapes were very defined, but no features to speak of. Anyway, from that point on to this very day, while I'm asleep or just before I'm going to sleep, I have this way of quieting my mind, and when I quiet my mind, I tend to get a lot of. It's almost like a whole bunch of people are talking to me, and a whole bunch of faces start coming into my view, and it's like they're trying to they're asking questions. It's crazy. It's really hard to describe. But I find if I you know tell them leave me alone, or quiet, settle down, settle down. They'll stop. But you know, like the next night, it'll happen again. And so what I was wondering is, does what a near-death experience or a VSA experience would that bring on some kind of sensitivity toward this stuff?
 
 [02:34:07] Laura Lee Mistycah:  
 Yeah, absolutely.

@@ -971,7 +971,13 @@ And Jimmy Carter then said, "Enough is enough."
 Enough, but so not here. But I mean, worldwide.
 
 [01:16:34] Michio Kaku:  
-Well, the French had the Phénix, a breeder reactor, and in fact, there was one misguided environmentalist who aimed a bazooka at the Phoenix, just to show how vulnerable the Phénix reactor and the Superphénix are to terrorism. And because the fuel is highly enriched, they're shipped right through commercial lanes, and people are very afraid that these reactors could get out of control. In Japan, it's the Monju; in France, it's the Phénix. And again, these operate on highly enriched fuel, and they can, in fact, sustain supercriticality accidents rather easily.
+Well, the French had the Phénix, a breeder reactor, and in fact, there was one misguided environmentalist who aimed a bazooka at the Phénix.
+
+[01:16:44] Art Bell:  
+Huh.
+
+[01:16:44] Michio Kaku:  
+Just to show how vulnerable the Phénix reactor and the Superphénix are to terrorism. And because the fuel is highly enriched, they're shipped right through commercial lanes, and people are very afraid that these reactors could get out of control. In Japan, it's the Monju; in France, it's the Phénix. And again, these operate on highly enriched fuel, and they can, in fact, sustain supercriticality accidents rather easily.
 
 [01:17:12] Art Bell:  
 So there are two of them.

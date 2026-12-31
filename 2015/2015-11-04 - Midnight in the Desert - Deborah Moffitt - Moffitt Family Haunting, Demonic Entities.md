@@ -1314,7 +1314,13 @@ Yeah, he just apported them here.
 So you saved them.
 
 [01:11:09] Deborah Moffitt:  
-We had them in a box, and we threw them away after about a year when the box got filled. We just threw them away.
+We had them in a box, and we threw them away after about a year when the box got filled.
+
+[01:11:13] Art Bell:  
+God.
+
+[01:11:14] Deborah Moffitt:  
+We just threw them away.
 
 [01:11:15] Art Bell:  
 You had a box full of knives.

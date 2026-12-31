@@ -329,7 +329,13 @@ A lot of things happen, but I don't want to get into all those experiences. It's
 Sure.
 
 [00:35:04] R. Scott Lemriel:  
-Share this with you. We, I was traveling with a man and his wife and their new baby on kind of a spiritual journey, just around the Western states, and part of the journey, we were driving across the Salt Lake City desert. At about three in the morning, and we were on the salt flats on the highway across the salt flats. No moon, beautiful star-filled sky, and they were listening to a country western station. They liked country music, and they were listening to it. The next thing I know, I got this communication from. I also knew it was a human male, extraterrestrial, that he wanted to show me something. Next thing I know, the radio station is blurring across the dial, and it tunes in to a commander of a nearby airbase, ordering two blackhawk helicopters to go out and check something they picked up on radar. We could hear it. This was interesting. So I was instructed to pull the car over the road. So I had them do that, and they said just turn everything off and look out the windshield. This guy introduced himself to me. His name was Monca, and he said, "I want you to see something." And we could hear this higher officer ordering these guys. He was quite upset to go out and find whatever that was. Two blackout helicopters, completely noiseless, no lights, flew right over the top of our car over the desert. And the next thing I noticed, we looked up and there was a blinding flash, spherical flash of cobalt blue light that lit up the whole desert, and it shot straight into the ground as if this thing was you know going to crash. And we could hear this officer telling these guys to find out what that was, or else. They got over the area and they reported back that there was nothing on radar, no wreckage, nothing. So, when they flew away, we started the car and went on about our merry business.
+Share this with you. We, I was traveling with a man and his wife and their new baby on kind of a spiritual journey, just around the Western states, and part of the journey, we were driving across the Salt Lake City desert. At about three in the morning, and we were on the salt flats on the highway across the salt flats. No moon, beautiful star-filled sky, and they were listening to a country western station. They liked country music, and they were listening to it. The next thing I know, I got this communication from. I also knew it was a human male, extraterrestrial, that he wanted to show me something. Next thing I know, the radio station is blurring across the dial, and it tunes in to a commander of a nearby airbase, ordering two blackhawk helicopters to go out and check something they picked up on radar.
+
+[00:36:02] Art Bell:  
+Really?
+
+[00:36:02] R. Scott Lemriel:  
+We could hear it. This was interesting. So I was instructed to pull the car over the road. So I had them do that, and they said just turn everything off and look out the windshield. This guy introduced himself to me. His name was Monca, and he said, "I want you to see something." And we could hear this higher officer ordering these guys. He was quite upset to go out and find whatever that was. Two blackout helicopters, completely noiseless, no lights, flew right over the top of our car over the desert. And the next thing I noticed, we looked up and there was a blinding flash, spherical flash of cobalt blue light that lit up the whole desert, and it shot straight into the ground as if this thing was you know going to crash. And we could hear this officer telling these guys to find out what that was, or else. They got over the area and they reported back that there was nothing on radar, no wreckage, nothing. So, when they flew away, we started the car and went on about our merry business.
 
 [00:37:10] Art Bell:  
 Okay.
@@ -1466,7 +1472,13 @@ Good evening, Mr. Lemriel, Mr. Bell.
 Hi.
 
 [01:50:35] Caller 3:  
-Good evening. Question slash comment, more of a question. I believe that, like the NSA and the CIA, etc., that these beings don't need implants anymore. Implants have kind of become obsolete, as a lot of electronic devices do. They use people once they acquire people's DNA, they can enter people's minds using the electronic existing things like microwave dishes, etc., transmit and receive from people, and I'd just like to also top on the comment you said about love being stronger and compassion. That's all. Do you believe that they use DNA more than implants nowadays?
+Good evening. Question slash comment, more of a question. I believe that, like the NSA and the CIA, etc., that these beings don't need implants anymore. Implants have kind of become obsolete, as a lot of electronic devices do. They use people once they acquire people's DNA, they can enter people's minds using the electronic existing things like microwave dishes, etc., to transmit and receive from people, and I'd just like to also top on the comment you said about love being stronger and compassion. That's all. Do you believe that
+
+[01:51:12] R. Scott Lemriel:  
+Yeah.
+
+[01:51:13] Caller 3:  
+they use DNA more than implants nowadays?
 
 [01:51:17] R. Scott Lemriel:  
 Oh, you're asking me? Yeah. No, you know the experimentation with DNA to shut down DNA is more of what you're referring to, like a telepathic function or a photographic memory function, or living 1,000 years. You shut those down in people. They appear to live normal lives, but what I'm sharing with you tonight is that's not really normal. They use implants to control people because they Once they're implanted, people generally think they're making up their own minds. But if you look at the condition of this world and way it's been run by elected people, it's not being run with any rationale. It's not being-

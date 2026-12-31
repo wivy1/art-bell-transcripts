@@ -557,7 +557,25 @@ No, not at all. It turns out, by the way, that even at my university and other u
 That figures.
 
 [01:08:27] Gary E. Schwartz:  
-That NIH or other organizations who fund their research might stop funding them because they thought it was too controversial. So anyway, Linda, you know, asked me this question. But what had happened was, and as this is as I write in the book, I said, "What had happened was I had fallen in love with Linda's love for her father and her dream to know scientifically whether her father was still here."
+That NIH or other organizations who fund their research
+
+[01:08:31] Art Bell:  
+Might-
+
+[01:08:31] Gary E. Schwartz:  
+Stop funding them
+
+[01:08:33] Art Bell:  
+Yeah.
+
+[01:08:33] Gary E. Schwartz:  
+Because they thought it was too controversial.
+
+[01:08:34] Art Bell:  
+Yeah.
+
+[01:08:35] Gary E. Schwartz:  
+So anyway, Linda, you know, asked me this question. But what had happened was, and as this is as I write in the book, I said, "What had happened was I had fallen in love with Linda's love for her father and her dream to know scientifically whether her father was still here."
 
 [01:08:49] Art Bell:  
 Of course.
@@ -908,10 +926,16 @@ Right, right.
 Linda hears this story and she said, "Well, gee, mom," she said, "maybe this was you know dad trying to give you a sign. He was trying to make the clock work." So her mother says, "Yes, that's all very curious, but you know, so what?" She hangs up. She goes back to the bedroom, and lo and behold, the AM/PM light is now working. Now, once the AM/PM light was now working, what could we do? We could then actually test to see if our decision rule was correct.
 
 [01:30:03] Art Bell:  
-That's right. You had
+That's right. You had-
 
 [01:30:05] Gary E. Schwartz:  
-Sure. So we now ran the experiment with the AM/PM light working. That is, and she was getting ready to leave for Europe. And it continued to work. And what it did was it confirmed our decision rule. In other words, the rule that we had used to make the decision about whether the clock, whether to call the times AM and PM, was in fact the correct rule. So when we published the data, what we said was it was a we said it was a possible technique for investigating purported spiritual communications using a you know a random event like clock. And then we said quote an empirical slash anecdotal investigation because it was a combination of both you know rigid controlled science sure plus an accident where or an anecdote, and it was the combination of those two things that led us to say, "Gee, you know, maybe there is a way to really study this systematically." And by the way, in our most current research, we're actually developing technology where, by inviting collaboration with people who are deceased under controlled circumstances, you can extend this paradigm so it can ultimately be quote definitive.
+And-
+
+[01:30:05] Art Bell:  
+Sure.
+
+[01:30:06] Gary E. Schwartz:  
+So we now ran the experiment with the AM/PM light working. That is, and she was getting ready to leave for Europe. And it continued to work. And what it did was it confirmed our decision rule. In other words, the rule that we had used to make the decision about whether the clock, whether to call the times AM and PM, was in fact the correct rule. So when we published the data, what we said was it was a we said it was a possible technique for investigating purported spiritual communications using a you know a random event like clock. And then we said quote an empirical slash anecdotal investigation because it was a combination of both you know rigid controlled science sure plus an accident where or an anecdote, and it was the combination of those two things that led us to say, "Gee, you know, maybe there is a way to really study this systematically." And by the way, in our most current research, we're actually developing technology where, by inviting collaboration with people who are deceased under controlled circumstances, you can extend this paradigm so it can ultimately be quote definitive.
 
 [01:31:19] Art Bell:  
 The only part that I have yet to grasp,
@@ -1016,7 +1040,13 @@ Huh.
 So what happens, supposedly, is that Medium One, in the privacy of her own home, communicates with each of these you know departed, hypothesized co-investigators. They supposedly suggest to her a picture that she draws. In addition, what she does is she draws her own picture, which is designated as the control picture. So you have pictures drawn by deceased people and pictures drawn by her.
 
 [01:36:08] Art Bell:  
-By living people. All right. By living people. Hold it right there, doctor. That's exactly what we'll come back to in a moment. This is really, really, really interesting stuff, folks. Stay right where you are. I'm Art Bell, and this is Coast to Coast AM. Do you believe? Keep listening. You may.
+By living people. All right.
+
+[01:36:09] Gary E. Schwartz:  
+By living people.
+
+[01:36:10] Art Bell:  
+Hold it right there, doctor. That's exactly what we'll come back to in a moment. This is really, really, really interesting stuff, folks. Stay right where you are. I'm Art Bell, and this is Coast to Coast AM. Do you believe? Keep listening. You may.
 
 [01:38:12] Art Bell:  
 Well, isn't this week getting an interesting beginning? As we were going into the break, this last commercial break, I had the bumper music going, and I had just stood up to leave the room, and we took a gigantic power surge here. I mean, it was a mother of a power surge. Both of my computers in this room went to a million colors and crashed, and I had to reboot them and various other pieces of equipment I could see in here went off, and these are protected by uninterruptible power supplies too. So I have no idea what's going on, but it's going on. We really took a surge here for some reason. It may have just been a localized surge. I have no way of knowing, of course. But it was a real beauty. By the way, that same power surge. Now, remember, I've got my CD player, which is what I use for my bumper music, on an uninterruptible power supply as well. And you may have heard it jump as we went out of the last break. It jumped from one track to another track when the surge hit us. And how that gets by an uninterruptible, I don't know, but it did. I've got one other item, and then we'll get back to Dr. Schwartz. It relates to the document on my website. Hi, Art. This person does not want to be identified. They're in the Bay Area. I think you might be missing more salient points about the SDR. Here are two, in my opinion, more interesting thoughts to ponder. One, the write-up indicates the circuit breaker was turned off. Why? Telco facilities are usually locked up and quite secure. This one was obviously an unmanned facility, probably a hut in the desert somewhere. But still, those are normally quite secure. Did someone have a reason to make sure connectivity for Area 51 was lost that day, or perhaps for your show? I presume it was an intentional act of some sort. Two, even more interesting, the data implies that your calls travel through the same piece of electronic switchgear, the DACS, a fairly small, very common piece of network equipment as those for Area 51. Know what that means? A simple reconfiguration of that DACS, which could be done trivially in a very trivial way on site or remotely, and guess what? Your callers get routed to Area 51, and the calls originally bound for Area 51 get routed to you. P.S. A DS3 is a digital signal that carries 672 voice calls on a single coax cable. It runs at 45 megabits per second. A DACS is essentially a small electronic switch that allows you to switch trunks within multiples of those DS3s. So the SDR at least technically sounds real, and he doesn't want to be identified. So interesting. As I've said, it's on a government site, folks. Go see it for yourself. You're going to have to be able to decipher a PDF file, and I know not all of you can do that. So we have deciphered it for you and put it up there. But for the you know the technical bunch out there, that would like to go to the government site itself and pull the PDF file down. Do it now. Do it before we get a redacted version tomorrow. We've got the link on the website. That's all I can do. It's really there. Now, just like we're talking this morning with Dr. Schwartz about something that apparently is really there, and when I say there, I guess I mean all around us. Where were we, Doctor?
@@ -1121,10 +1151,16 @@ Right.
 So it's going. It's like looking into a mirror. It's the microphone pointed at the speaker. The information that returns to itself, which is what all systems are, is what enables that system to keep, quote, reflecting, and therefore revising, and therefore changing and growing and evolving, and all learning, you know, involves feedback, whether it's playing basketball or riding a bicycle
 
 [01:50:38] Art Bell:  
-Or that's golf, of course,
+That's right.
 
 [01:50:39] Gary E. Schwartz:  
-Correct, yes, yes. So, so feedback is a prerequisite for learning and memory in a dynamic way in the physical world. And what we're saying is, the logic says that the information is going to be as alive and dynamic, the energy when it's in a system, as it was in quote the material world. So that's what the theory is. Now the question is, to what extent are the data consistent with that? And this is again where you have to look to the kind of evidence that suggests that not only are you just getting information about people's histories, which is static and dead, but there's evidence that there's a that there that people that the that that the consciousness is both alive and evolving, that it's aware of what's going on in the present, and is even playing a dynamic role in terms of communicating with us here. And so, as I said, share with you that that the incident where Linda's father communicated through a medium information about the mother that nobody knew implied what that he's quote hanging around, watching what's going on, picking up this information, and sharing it,
+Or-
+
+[01:50:39] Art Bell:  
+That's of course correct, yes.
+
+[01:50:41] Gary E. Schwartz:  
+Yes. So, so feedback is a prerequisite for learning and memory in a dynamic way in the physical world. And what we're saying is, the logic says that the information is going to be as alive and dynamic, the energy when it's in a system, as it was in quote the material world. So that's what the theory is. Now the question is, to what extent are the data consistent with that? And this is again where you have to look to the kind of evidence that suggests that not only are you just getting information about people's histories, which is static and dead, but there's evidence that there's a that there that people that the that that the consciousness is both alive and evolving, that it's aware of what's going on in the present, and is even playing a dynamic role in terms of communicating with us here. And so, as I said, share with you that that the incident where Linda's father communicated through a medium information about the mother that nobody knew implied what that he's quote hanging around, watching what's going on, picking up this information, and sharing it,
 
 [01:51:55] Art Bell:  
 Processing it,
@@ -1294,11 +1330,11 @@ Associated with your appearance.
 [02:03:46] Gary E. Schwartz:  
 Exactly. I find that interesting in light of all the other things that we've talked about. I find it extremely interesting.
 
-[02:03:54] Art Bell:  
-Yes, so outrageously
+[02:03:55] Art Bell:  
+Yeah, so do I.
 
-[02:03:56] Gary E. Schwartz:  
-Improbable with your show.
+[02:03:55] Gary E. Schwartz:  
+It's so outrageously improbable with your show.
 
 [02:03:59] Art Bell:  
 It is improbable.
@@ -1616,7 +1652,19 @@ Back now to Doctor Schwartz. So a threshold-it's like a threshold event, right, 
 Yes, I think in fact your metaphor of what did you call it-the bleep?
 
 [02:21:22] Art Bell:  
-Well, I said it's a threshold of belief. Yes, yeah, yeah. Where all of a sudden you can't really resist any more. In my case, I had an object pass directly over my head. Now I don't know for sure what it was, but I know that there are completely inexplicable things that are flying in our skies. Period. End of story. It's true.
+Well, I said it's a threshold of belief.
+
+[02:21:26] Gary E. Schwartz:  
+Yes.
+
+[02:21:26] Art Bell:  
+Yeah.
+
+[02:21:27] Gary E. Schwartz:  
+Absolutely.
+
+[02:21:27] Art Bell:  
+Yeah. Where all of a sudden you can't really resist any more. In my case, I had an object pass directly over my head. Now I don't know for sure what it was, but I know that there are completely inexplicable things that are flying in our skies. Period. End of story. It's true.
 
 [02:21:43] Gary E. Schwartz:  
 Right. Because you had experienced it firsthand, it was incontrovertible. You couldn't avoid the experience.
@@ -1751,10 +1799,10 @@ For all that is, because this whole hypothesis was based on a fantasy, which was
 But if it was randomness, if it was randomness, how could we, living within that, possibly conceive that? In other words, we would automatically look at everything around us and see how I'm lost in the way I'm trying to put this. We would automatically conclude there would have to be a creative force. It would be so intricately complicated that we could conclude nothing else.
 
 [02:33:57] Gary E. Schwartz:  
-No, I think that what's actually what science has done. Quite to the contrary, is to say because we're smart enough, we can see that everything is actually that randomness is possible. So the scientist actually pushes for the idea that there isn't a grand organizing designer, because they're able to look past the seeming complexity and say, Ah, I can imagine how it might occur randomly. The problem is that you really can't apply the idea of randomness when you have the idea of a living energy system, because the systems are not independent. Now imagine that we add systemic memory to all of this. Imagine that not only is the information and energy interdependent, but it's accumulating over time, so that we have a universe that's constantly unfolding and unfolding creatively. Then what happens is not only is each coin flip not independent, but the coin is changing over time. And if the coin is changing over time, it can't possibly be explained by randomness. And therefore, what you look to is a designer that's at least as sophisticated as we are. And since we're a subset of the universe,
+No, I think that what's actually what science has done. Quite to the contrary, is to say because we're smart enough, we can see that everything is actually that randomness is possible. So the scientist actually pushes for the idea that there isn't a grand organizing designer, because they're able to look past the seeming complexity and say, Ah, I can imagine how it might occur randomly. The problem is that you really can't apply the idea of randomness when you have the idea of a living energy system, because the systems are not independent. Now imagine that we add systemic memory to all of this. Imagine that not only is the information and energy interdependent, but it's accumulating over time, so that we have a universe that's constantly unfolding and unfolding creatively. Then what happens is not only is each coin flip not independent, but the coin is changing over time. And if the coin is changing over time, it can't possibly be explained by randomness. And therefore, what you look to is a designer that's at least as sophisticated as we are. And since we're a subset of the universe, you see?
 
 [02:35:06] Art Bell:  
-What least?
+Well, at least.
 
 [02:35:07] Gary E. Schwartz:  
 Yes. It. Any sane person, as you said, Occam's razor, comes to the conclusion that we must entertain the idea of a grand organizing designer, just as we entertain the idea of gravity. Logic dictates it. Isn't that interesting?
@@ -1895,13 +1943,19 @@ I listen. I interviewed that lady,
 Claire Sylvia.
 
 [02:46:40] Art Bell:  
-Yes, Claire Sylvia. I interviewed her.
+Yes, Claire Sylvia.
+
+[02:46:42] Gary E. Schwartz:  
+Yes.
+
+[02:46:42] Art Bell:  
+I interviewed her.
 
 [02:46:44] Gary E. Schwartz:  
 She's a remarkable woman.
 
-[02:46:45] Art Bell:  
-I'm trying to remember. She got a heart, a lung, or
+[02:46:44] Art Bell:  
+And I'm trying to remember. She got a heart, a lung, or
 
 [02:46:48] Gary E. Schwartz:  
 That's right. She had both a heart and lung transplant,
@@ -1925,10 +1979,10 @@ That was your dog, not the Chihuahua, right?
 That's right. That was our dog, actually. The I think they've both woken up right now. Here, I hope that the audience is enjoying them. They're actually very cute fellows. But one of the hypotheses that Paul Pearsall, who by the way has studied 73 cases of these individuals, is that it's conceivable that some of the information is not actually coming from the heart, but it's coming from the, quote, deceased spirit or what we call an info-energy system. And therefore, and because some donors care so much for that, as some recipients care so much for the donor, and wish to be able to connect with the donor, they may actually be connecting with the spirit of the donor and not just with the heart. So that becomes really complicated. How do you know how much comes from the heart and how much does it come from outside the heart?
 
 [02:48:27] Art Bell:  
-I don't know. I don't know. By the way, where does your research go from here? I mean, you're at a very interesting juncture here. Where do you go? Well,
+I don't know. I don't know. By the way, where does your research go from here? I mean, you're at a very interesting juncture here. Where do you go?
 
 [02:48:38] Gary E. Schwartz:  
-it depends upon the area of research that we're that you that we're speaking of.
+Well, it depends upon the area of research that we're that you that we're speaking of.
 
 [02:48:42] Art Bell:  
 Where do you want to go?

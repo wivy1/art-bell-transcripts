@@ -2384,7 +2384,7 @@ But I think He does. You know, a lot of this reality is created by us, and you h
 That we make it all happen.
 
 [03:38:13] Caller 4:  
-Yeah, and so you know, when you were even talking, Arden, saying things like, you know, I can't picture this. I can't picture this. So much of it is imagining. You have to imagine what's wonderful and what's good and what you understand to be good. And I'm not talking about just on a personal, selfish level, although it really ultimately is personal and selfish. Because I think ultimately, we in our hearts and in our souls, we all want peace. We all want love. We want all want those good things. It's just when the politics and the individual greed gets in the way that it becomes distorted.
+Yeah, and so you know, when you were even talking, Art, and saying things like, you know, I can't picture this. I can't picture this. So much of it is imagining. You have to imagine what's wonderful and what's good and what you understand to be good. And I'm not talking about just on a personal, selfish level, although it really ultimately is personal and selfish. Because I think ultimately, we in our hearts and in our souls, we all want peace. We all want love. We want all want those good things. It's just when the politics and the individual greed gets in the way that it becomes distorted.
 
 [03:38:45] Art Bell:  
 That's right.

@@ -421,6 +421,9 @@ Oh no! What?
 [00:21:22] Jonathan Reed:  
 I sent you a video analysis of the video that you have that proves that the alien in the scene where I brought it home was in fact alive and playing possum. You can actually see the whole facial muscles move,
 
+[00:21:40] Art Bell:  
+Oh, no kidding.
+
 [00:21:40] Jonathan Reed:  
 and the eye blinking.
 
@@ -1688,7 +1691,13 @@ Who's done a lot of work on abductions?
 Yes. Isn't he a friend of Budd Hopkins?
 
 [01:29:12] Art Bell:  
-Ah, indeed, so yes. It's in the second chapter of his book, Passport to the Cosmos. "Kathleen Keating," it says, "is right. The end is near. It is the final warning. The only difference is what is ending. In fact, it could be her own church is ending, and possibly all organized religion in the face of aliens. So, she is sensing something just the wrong thing." Now, listen to this. Healer and clairvoyant Rosalyn Bruyere, I think that's French, remarked to Karen Wesolowski, quote, "There has never been a group of people in religious ecstasy who did not think the world was coming to an end. Their world is coming to an end. Not the world, their world, the world as they knew it will fall apart, because the old world isn't going to be here anymore, and everything you thought to be true is going to turn out not to be true." That's the quote.
+Ah, indeed so, yes.
+
+[01:29:13] Kathleen Keating:  
+Yes.
+
+[01:29:15] Art Bell:  
+It's in the second chapter of his book, Passport to the Cosmos. "Kathleen Keating," it says, "is right. The end is near. It is the final warning. The only difference is what is ending. In fact, it could be her own church is ending, and possibly all organized religion in the face of aliens. So, she is sensing something just the wrong thing." Now, listen to this. Healer and clairvoyant Rosalyn Bruyere, I think that's French, remarked to Karen Wesolowski, quote, "There has never been a group of people in religious ecstasy who did not think the world was coming to an end. Their world is coming to an end. Not the world, their world, the world as they knew it will fall apart, because the old world isn't going to be here anymore, and everything you thought to be true is going to turn out not to be true." That's the quote.
 
 [01:30:18] Kathleen Keating:  
 Very interesting. I will have to agree. I think that the Catholic Church is coming to an end as we know it, and I think that the people that follow the Catholic Church may end up in death camps very soon, and many Christians along with them. Though, but I disagree. I think we are going to have a one-world religion, and I think it's going to be more pantheistic, and it's going to be brought to us by the antipope and the antichrist. But I agree with some of that statement.
@@ -2234,13 +2243,13 @@ Hi, Miss Keating.
 Hi, how are you?
 
 [02:00:57] Caller 7 (James):  
-Hi, my name's James. Can you tell me? Can I tell you briefly about my certain experiences and ask you for a comment or advice on what I should do next? Or please feel free to tell me if I'm being delusional
+Hi, my name's James. Can you tell me? Can I tell you briefly about my certain experiences and ask you for a comment or advice on what I should do next? Or please feel free to
 
 [02:01:09] Kathleen Keating:  
 Sure.
 
 [02:01:09] Caller 7 (James):  
-or-
+tell me if I'm being delusional or-
 
 [02:01:11] Kathleen Keating:  
 Sure.
@@ -2384,7 +2393,7 @@ And she's not anxious to get him there, so that's why you're not getting the nam
 Yeah, I would never judge anybody, much less judge myself, but at my own view, and that's as far as I can go, is I agree with you. There is God, there is Christ consciousness, and both are all-knowing, all-loving, and I just can't understand how there's any room for anger with a all-knowing, all-loving God and Christ consciousness.
 
 [02:16:35] Art Bell:  
-Well, if somebody who has not become comfortable with the concept that we are to a great degree left to our own devices, in other words, all-knowing, all-controlling, he believes, well, it's not God is not all-controlling. A lot of it's up to us, and I think he's blaming on God what he should be blaming on us, Kathleen.
+Well, it's somebody who has not become comfortable with the concept that we are to a great degree left to our own devices, in other words, all-knowing, all-controlling, he believes, well, it's not God is not all-controlling. A lot of it's up to us, and I think he's blaming on God what he should be blaming on us, Kathleen.
 
 [02:16:58] Kathleen Keating:  
 I agree, and I think if you look at the Ten Commandments, you honor God, you keep holy the Sabbath. That's how we are angering the Lord, and because he's just, he can't avoid telling us to, you know, if you spare the rod, you spoil the child. You spank your children when they're wrong, and we're due. Past due.
@@ -2519,10 +2528,22 @@ I was just wondering if you could explain about that a little bit, please.
 The scapular in the Catholic faith was given to us by the Blessed Mother, and it was- it's on brown wool with a picture of the Immaculate Heart of Mary and the Sacred Heart of Jesus, and there have been a lot of stories attributed to the scapular, some very miraculous. There was a man that tried to kill himself, but he had a scapular on and couldn't succeed, and finally he figured out and he took the scapular off and died. It has saved a lot of people, especially in spiritual warfare, which what is approaching us now. There are promises that are linked to the scapular, that if you wear that scapular, you will not go to hell. If you are a good person, you will be spared hell, and that's a pretty good promise right there. I think that should make a lot of us want to wear them, but it does give us strength in an armament that not everyone is going to have. I know I hadn't worn one in years, and I put one on, and I felt like a great big whoosh came down on my shoulders. Literally, it was just like almost being bowled over, and I really don't want to go anywhere without it.
 
 [02:24:19] Caller 13 (John):  
-Okay,
+Okay.
 
 [02:24:20] Art Bell:  
-So what? All right, you're very welcome, and take care. Wildcard line, you're on the air with Kathleen Keating. Hi.
+So is that-
+
+[02:24:20] Caller 13 (John):  
+Thanks a lot.
+
+[02:24:21] Art Bell:  
+All right.
+
+[02:24:21] Kathleen Keating:  
+Yeah.
+
+[02:24:22] Art Bell:  
+You're very welcome, and take care. Wildcard line, you're on the air with Kathleen Keating. Hi.
 
 [02:24:26] Caller 14 (Andy):  
 Hi, Art. This is Andy from Largo, Florida.

@@ -257,7 +257,7 @@ Do you believe that?
 Yes, I do. I do for a number of reasons, especially when Dr. Prusiner, the guy that got the Nobel Prize for identifying actually and qualifying prions, the active ingredient in or the active agent in mad cow, you know, I mean, when you see how it happened and how it took place, it was absolutely an intentional biological release.
 
 [00:23:13] Art Bell:  
-Stephen, on behalf of the audience, if something like this aerosolized Ebola were released somewhere, someway, in a major city, what, whatever, what action could somebody in Des Moines, or Houston, or L.A., or Pahrump, Nevada, take, or should a person like that take?
+Stephen, on behalf of the audience, if something like this aerosolized Ebola were released somewhere, subways, in a major city, what, whatever, what action could somebody in Des Moines, or Houston, or L.A., or Pahrump, Nevada, take, or should a person like that take?
 
 [00:23:36] Stephen Quayle:  
 Well, first of all, you know, you can go. Those who have internet access, or even watching the Weather Channel, can look at where the winds are blowing from. But you'd basically want to be, you know, as far away from the fallout. When I say the fallout, the spreading or the winds carrying it, you'd have to do the same thing that we talked about, Art, on your show. They'd have to build a safe room in their home, you know, covering all the windows, all the doors, with heavy plastic and duct tape, and having a way of bringing purified air into the room, and pretty much have to sit it out for probably 14 to 21 days in that room.

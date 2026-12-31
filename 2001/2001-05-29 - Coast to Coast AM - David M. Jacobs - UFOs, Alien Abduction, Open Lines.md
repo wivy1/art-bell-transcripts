@@ -323,10 +323,16 @@ That's right, and they also.
 I sense you don't quite buy that totally.
 
 [00:36:19] David M. Jacobs:  
-Well, they say, as one one other, she told me, she said that they told her that everyone would know his place. And there's that when we take a look at alien society, you know,
+Well, they say, as one one other, she told me, she said that they told her that everyone would know his place.
+
+[00:36:26] Art Bell:  
+Mm-hmm.
+
+[00:36:28] David M. Jacobs:  
+And there's that when we take a look at alien society, you know,
 
 [00:36:33] Art Bell:  
-Would know their place. That's like the Third Reich.
+Everybody would know their place. That's like the Third Reich.
 
 [00:36:38] David M. Jacobs:  
 That's exactly right. When I look at alien society, I see a far more regimented society than ours is, a society that has a lot less individuality, that is much more involved with a group ethic, and a society that does not value privacy or anything like that. And I don't like that kind of society. To me, that is an alien society.
@@ -473,7 +479,7 @@ And they do answer that every once in a while if they deign to answer, and I hav
 Right,
 
 [00:52:37] David M. Jacobs:  
-And some of those stars have names, and some of those stars have numbers. Most don't, and therefore it's. I don't know whether they know whether what they're pointing to the star would have a name or a number for us. My guess is it probably would have something, but would they even know that? So it may be not possible, in a sense, for them to tell us where they're from in a way that we could understand. I'm guessing.
+And some of those stars have names, and some of those stars have numbers. Most don't, and therefore it's. I don't know whether they know whether what they're pointing to the star would have a name or a number for us. My guess is it probably would have something, but would they even know that? So it may be not possible, in a sense, for them to tell us where they're from in a way that we could understand. Now, I'm guessing on that.
 
 [00:53:09] Art Bell:  
 Is it your sense that they want us and what they can reproductively achieve with us for some end, or they want our planet, or both?

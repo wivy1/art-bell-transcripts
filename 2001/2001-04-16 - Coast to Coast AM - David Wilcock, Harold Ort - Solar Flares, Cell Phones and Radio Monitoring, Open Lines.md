@@ -137,7 +137,19 @@ Yeah, and when that happens, the ionosphere is disrupted, and a significant amou
 There are Israeli scientists who believe that the dinosaurs were not killed by some great big rock from space, but rather were killed when the sun virtually sterilized Earth.
 
 [00:12:26] David Wilcock:  
-With all due respect to the scientists who have believed that asteroid or bolide collisions were responsible for mass extinctions, we need to remember that there are a series of eras, each of which is punctuated by a mass extinction. These eras actually are divided up rather neatly into cycles of around 50 million years, and then 35 million years as you get closer to the present. Now, how can you have this schedule by which asteroids are just going to happen to come drifting in and cause these problems? Well, in other words, we're not just talking about the one extinction.
+With all due respect to the scientists who have believed that asteroid or bolide collisions were responsible for mass extinctions, we need to remember that there are a series of eras, each of which is punctuated by a mass extinction.
+
+[00:12:44] Art Bell:  
+Mm-hmm.
+
+[00:12:45] David Wilcock:  
+And these areas actually are divided up rather neatly into cycles of around 50 million years, and then 35 million years as you get closer to the present. Now, how can you have this schedule by which asteroids are just going to happen to come drifting in and cause these problems?
+
+[00:13:03] Art Bell:  
+Well, the-
+
+[00:13:03] David Wilcock:  
+In other words, we're not just talking about the one extinction.
 
 [00:13:06] Art Bell:  
 Yeah, there's something else though. If there's a positive side to it,
@@ -155,7 +167,19 @@ That's exactly correct. I think it's important to set out the paradigm right at 
 Sure.
 
 [00:13:52] David Wilcock:  
-Such as the Christian, everybody's familiar with that one, etc., etc., that we're actually talking about a spontaneous transformation of consciousness, and this has to do with the idea that universal energy, in and of itself, is innately conscious in its basic composition. That vibration, in and of itself, is intelligence, and the higher the vibration, the higher the intelligence. Now that sounds rather ridiculous, but we need to go back to the Backster effect. This was a guy who was a- one of the best forensic lie detector administering people, and what he did is to take plants and hook up these connections to the plant's leaves, and basically he would try to burn the plant and look at the lie detector and see what the plant would do, and the plant would register shock reactions, typical with when he was actually going to burn the leaf, but not when he was pretending that he was going to burn the leaf, only when he was really going to do it. Now a lot of people have heard of this, but what they don't necessarily understand is that the Backster effect has been shown for things like bacteria, for planaria worms, these little knobby flatworm guys, for even human cells. That's one of the most interesting ones. For example, take this as- this is a pretty humorous example. He took a teenage guy and gave him a cotton swab and had him take some of the cells out of his cheek. He puts him in a different room, hooks up the cheek cells to the lie detector test. I'm serious. He leaves the guy in a waiting room with a porno magazine. And just when the guy finally gets the urge to open up the magazine, he comes barging in, and, you know, "What are you doing?" And at that point, they look on the lie detector test, and the kid's cells show signs of a shock.
+Such as the Christian, everybody's familiar with that one, etc., etc., that we're actually talking about a spontaneous transformation of consciousness, and this has to do with the idea that universal energy, in and of itself, is innately conscious in its basic composition. That vibration, in and of itself, is intelligence, and the higher the vibration, the higher the intelligence.
+
+[00:14:19] Art Bell:  
+Mm-hmm.
+
+[00:14:19] David Wilcock:  
+Now that sounds rather ridiculous, but we need to go back to the Backster effect. This was a guy who was a- one of the best forensic lie detector administrating people, and what he did is to take plants and hook up these connections to the plant's leaves, and basically he would try to burn the plant and look at the lie detector and see what the plant would do, and the plant would register shock reactions, typical with when he was actually going to burn the leaf, but not when he was pretending that he was going to burn the leaf, only when he was really going to do it. Now a lot of people have heard of this, but what they don't necessarily understand is that the Backster effect has been shown for things like bacteria, for planaria worms, these little knobby flatworm guys, for even human cells. That's one of the most interesting ones. For example, take this as- this is a pretty humorous example. He took a teenage guy and gave him a cotton swab and had him take some of the cells out of his cheek. He puts him in a different room, hooks up the cheek cells to the lie detector test. I'm serious. He leaves the guy in a waiting room with a porno magazine. And just when the guy finally gets the urge to open up the magazine, he comes barging in, and, you know, "What are you doing?" And at that point, they look on the lie detector test,
+
+[00:15:59] Art Bell:  
+And the-
+
+[00:15:59] David Wilcock:  
+And the kid's cells show signs of a shock.
 
 [00:16:02] Art Bell:  
 Ah.
@@ -419,7 +443,19 @@ So, and it was a wire story. It was off the AP wire, but still, CNN didn't even 
 I know. I know. The question is, why is the mainstream media not covering something that is so important to everybody?
 
 [00:30:43] David Wilcock:  
-Well, okay. What happens if we have an already frail economy? We have saber-rattling going on between the United States and China. We have Israel bombing Syria, which is not even directly involved in this until now, and the Palestinians. That just was happening today. All these geopolitical things are happening. You know, we have a new regime in there, and they're much more akin to the Cold War way of thinking. They want to bring back the adversarial relationships. So, now is not the time for the public to want to hear that things are changing and that the lifestyle that you've been leading might have to become different. People don't want to change. They want everything to stay the same. They want to get up and go to work and find groceries that they need at the grocery store and buy gas and live a normal life. But this time has been prophesied for thousands and thousands of years, and we're in it now. Now think about this Bible quote. It says, "As the light shineth from the east to the west, so too shall the coming of the Son of Man be." What do you think that one meant? What could shine from the east to the west? What kind of a light might happen?
+Well, okay. What happens if we have an already frail economy? We have saber-rattling going on between the United States and China. We have Israel bombing Syria, which is not even directly involved in this until now, and the Palestinians. That just was happening today. All these geopolitical things are happening. You know, we have a new regime in there, and they're much more akin to the Cold War way of thinking. They want to bring back the adversarial relationships. So, now is not the time for the public to want to hear that things are changing and that the lifestyle that you've been leading might have to become different. People don't want to change. They want everything to stay the same. They want to get up and go to work and find groceries that they need at the grocery store and buy gas and live a normal life. But this time has been prophesied for thousands and thousands of years, and we're in it now. Now think about this Bible quote. It says,
+
+[00:31:46] Art Bell:  
+Except-
+
+[00:31:47] David Wilcock:  
+As the-
+
+[00:31:47] Art Bell:  
+Except sh-
+
+[00:31:48] David Wilcock:  
+"As the light shineth from the east to the west, so too shall the coming of the Son of Man be." What do you think that one meant? What could shine from the east to the west? What kind of a light might happen?
 
 [00:32:00] Art Bell:  
 The sun.
@@ -959,19 +995,19 @@ Listen to all the calls you want, right?
 Sure. Well, you can. Still illegal. You can. Everybody that has it does, you know. But yeah, you don't. You don't. Basically, you don't talk about it. You don't broadcast that and say, "Hey, I sit here and listen to Grandma and Susie." The same with cordless phones. You know, those frequencies are in scanners,
 
 [00:58:30] Art Bell:  
-And they are- they're legal to listen to?
+And they are- they're legal to listen to, aren't they?
 
 [00:58:32] Harold Ort:  
 Illegal, illegal.
 
 [00:58:33] Art Bell:  
-It's illegal?
+It's illegal now?
 
 [00:58:34] Harold Ort:  
-Illegal to listen to the cordless phones.
+Illegal to listen to the cordless phones. Yes.
 
 [00:58:36] Art Bell:  
-Yeah. Oh come on.
+Oh come on.
 
 [00:58:37] Harold Ort:  
 Yeah, you can't. Yeah, can't listen to cordless phones, mobile paging, news uplinks. You know, when the you know you're the old.
@@ -1964,7 +2000,13 @@ No, I don't think so.
 If there's enough of you, and you're unenforceable enough. We'll just throw up our hands and say, okay, all the rules are gone.
 
 [01:43:05] Harold Ort:  
-Not really. I don't believe it. I believe he's more into that the three watt guy. He's not the guys that are doing the linears. They're going to do it anyway. You know, it's not the guy going 65 and the 60. It's the guy going 95 that you and I want to stop, and that can be stopped, and will be stopped, frankly. But somebody that's doing 3 watts and talking to Sweden, not coming over the neighbor's telephone, probably no more than I am in my ham on my ham station, should be allowed to. Let's just, in other words, like they say, lighten up and let them, you know, let what's been happening since 1958 happen legally and remove a ridiculous law from the books. I don't think it's going to encourage the linear operators, but that's a personal opinion.
+Not really. I don't believe it. I believe he's more into that the three watt guy. He's not the guys that are doing the linears. They're going to do it anyway. You know, it's not the guy going 65 and the 60. It's the guy going 95 that you and I want to stop, and that can be stopped, and will be stopped, frankly. But somebody that's doing 3 watts and talking to Sweden, not coming over the neighbor's telephone, probably no more than I am in my ham on my ham station-
+
+[01:43:34] Art Bell:  
+Mm.
+
+[01:43:35] Harold Ort:  
+Should be allowed to. Let's just, in other words, like they say, lighten up and let them, you know, let what's been happening since 1958 happen legally and remove a ridiculous law from the books. I don't think it's going to encourage the linear operators, but that's a personal opinion.
 
 [01:43:51] Art Bell:  
 What about another idea, and that is to, of course, the CB band was a mistake to be where it is in the first place.
@@ -2318,7 +2360,19 @@ Well, you certainly cover it all in your magazine, and as a matter of fact, even
 Yes, sir. We cover that too. We have a ham column in there every month, and most of my readers, I would say most, 70, 80%, are hams with the antenna projects in there, and you know they're gleaning something from it that they don't always get from other publications on a basic level. Without- I'm not QST. I'm not my other magazine. I'm not CQ. So we get into it a little bit on a lower level and make it understandable by Johnny, you know, and Susie.
 
 [02:02:10] Art Bell:  
-Yeah, you're more of a everyman- for the common man publication, right?
+Yeah, you're more of a-
+
+[02:02:12] Harold Ort:  
+Everyman's publication.
+
+[02:02:12] Art Bell:  
+For the common man publication-
+
+[02:02:13] Harold Ort:  
+Yeah.
+
+[02:02:14] Art Bell:  
+Right?
 
 [02:02:14] Harold Ort:  
 Yeah, yeah. We try to, you know, as they said in the Army, "Keep it simple, stupid." And if you can do that, well, you know, why talk with these 15-syllable vocabulary words that somebody has to look up?
@@ -3305,7 +3359,7 @@ I know.
 And they seem to be coming from 8 kilocycle up to 10 kilocycle FM subcarriers on adjacent channels. The adjacent channel laps over into the next channel and give you-
 
 [02:48:01] Art Bell:  
-Look. When you have people who are just hopping in between channels and going berserk and running amplifiers and doing all the crap they do up on CB, then why would you be surprised at anything you'd hear?
+Yeah, well, look. When you have people who are just hopping in between channels and going berserk and running amplifiers and doing all the crap they do up on CB, then why would you be surprised at anything you'd hear?
 
 [02:48:12] Caller 11 (Olan):  
 Well, see, there are secret communication systems and drug distributors, and there are five secret channels on CB radio. There's one channel between channel three and four, between channel seven and eight.
@@ -4040,7 +4094,13 @@ You're absolutely right. That's been my experience. I have two predictions I wou
 All right, with your record now behind you, go right ahead.
 
 [03:20:22] Caller 19:  
-Okay. Firstly, Patrick Kennedy of Rhode Island, Congressman of Rhode Island, I give a 40 to 45% chance of eventually either becoming President of the United States or nearly becoming President of the United States.
+Okay. Firstly, Patrick Kennedy of Rhode Island, Congressman of Rhode Island, I give a 40 to 45% chance of eventually either becoming President of the United States-
+
+[03:20:33] Art Bell:  
+Wow.
+
+[03:20:33] Caller 19:  
+Or nearly becoming President of the United States.
 
 [03:20:36] Art Bell:  
 Wow, that's a long shot. All right, that's a good one.

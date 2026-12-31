@@ -799,7 +799,7 @@ It is?
 Oh yes, something heavy bearing down on all of us. Whatever. Anyway.
 
 [00:43:39] Caller 6 (Peter):  
-Art, have a good night.
+All right, Art, have a good night.
 
 [00:43:40] Art Bell:  
 You have a good night too, and thank you very much for calling. On the international Skype. You are on the air, I think. Hello.

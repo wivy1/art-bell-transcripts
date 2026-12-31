@@ -1043,10 +1043,16 @@ Oh, gravity has been proved time and time again, and of course it began with New
 No, sir.
 
 [00:57:44] Josh Grindlay:  
-We're on the verge, Jon. If you don't like the proofs of gravity so far, in probably the next five years there will be a very major discovery, that will come from astrophysics, but from physics really, and that is of waves of gravity, gravitational waves, which
+We're on the verge, Jon. If you don't like the proofs of gravity so far, in probably the next five years there will be a very major discovery, that will come from astrophysics, but from physics really, and that is of waves of gravity,
+
+[00:58:01] Jon the Morgile:  
+Uh-huh.
+
+[00:58:01] Josh Grindlay:  
+Gravitational waves, which
 
 [00:58:02] Jon the Morgile:  
-Yeah that have never been that have never ever been detected, even though
+Yeah that have never been that have never ever been detected, even though you've looked for it- how many hundreds of years?
 
 [00:58:05] Josh Grindlay:  
 That's right. But there now is an enormous big telescope in the state of Washington, and another one in Louisiana, and another one in Italy, and in Europe, and those gigantic gravitational wave telescopes are now almost sensitive enough to detect the gravitational wave sources that we have proven are out there.
@@ -1336,14 +1342,20 @@ Well, it- with your model, I guess that's what it is.
 [01:09:01] Jon the Morgile:  
 No, in the false heliocentric model.
 
-[01:09:06] Josh Grindlay:  
-Look, look. Let's let. Do you know what the constellation Orion? Can I let's talk specific here. Do you know what Orion is?
+[01:09:05] Josh Grindlay:  
+Jon, look, look. Let's let. Do you know what the constellation Orion? Can I let's talk specific here. Do you know what Orion is?
 
 [01:09:13] Jon the Morgile:  
 I know what Orion is.
 
-[01:09:14] Josh Grindlay:  
-It's a beautiful constellation that's visible in the in November and December.
+[01:09:13] Josh Grindlay:  
+It's a beautiful constellation that's visible
+
+[01:09:15] Jon the Morgile:  
+Of course.
+
+[01:09:15] Josh Grindlay:  
+In November and December.
 
 [01:09:17] Jon the Morgile:  
 Of course.
@@ -1385,10 +1397,10 @@ Jon, the Earth is a gyroscope. Its axis is precisely fixed on the celestial sphe
 On the North Pole.
 
 [01:10:34] Josh Grindlay:  
-Not on the North Pole.
+Not on the North Pole. The North Pole is your construct.
 
-[01:10:37] Jon the Morgile:  
-The North Pole is on the North Pole star, the North Pole star.
+[01:10:36] Jon the Morgile:  
+I mean on the North Pole, on the North Pole star, the North Pole star.
 
 [01:10:40] Josh Grindlay:  
 Jon, Polaris just happens to be lined up on our North Pole. You just so you just have never. 26,000 years from now, it will be lined up again. So you're not listening to me, Jon. You're really you're. The trouble, Jon, is you don't seem to understand basic, simple physical facts, which have been proven over centuries of thought and reason and measurement. And what you're talking about has nothing to do with measurement.
@@ -1795,10 +1807,16 @@ Well, it was quick. I'll tell you, it was quick.
 Well, in a lot of executions, it's not. If they don't get everything just right, they've had guys' heads catch on fire. It's awful.
 
 [01:42:40] Caller 3:  
-Oh, I know, I know. But in my case, it was mercifully brief.
+Oh, I know, I know. But in my case, it was
+
+[01:42:42] Art Bell:  
+It was quick.
+
+[01:42:42] Caller 3:  
+Mercifully brief.
 
 [01:42:44] Art Bell:  
-Yeah.
+Hmm.
 
 [01:42:44] Caller 3:  
 And you had mentioned one of your hangups is being afraid, and I tend to think that whatever fear you're experiencing in that sort of experience of OBE is fear that you're bringing with you.
@@ -1993,7 +2011,7 @@ Hi, how's it going tonight? Thanks for having the debate. I love the subject. My
 Another one, Ernest. Welcome to the program. Where are you, Ernest?
 
 [01:53:26] Caller 6 (Ernest):  
-Well, right now I'm in the Boston area. I just want to say I make more money probably than.
+Well, right now I'm in the Boston area. I just want to say I make more money probably than most of your callers.
 
 [01:53:31] Art Bell:  
 Oh, Ernest. Ernest, this is our overseas line, buddy. So no matter how much money you make, if you're in Boston, you can't call on this line.
@@ -2257,7 +2275,13 @@ Great. So the thing is, when I came to Japan, we did the circle thing you're tal
 Sure you did.
 
 [02:07:05] Caller 10 (Michelle):  
-And I could see it all because I had the window seat. And I just I can't. I mean, I get that you can make that kind of a theory, but there's so much evidence that he just didn't want to listen to, and that's what bothered me.
+And I could see it all because I had the window seat. And then just- I can't. I mean, I get that you can make that kind of a theory, but there's so much evidence that
+
+[02:07:15] Art Bell:  
+I know.
+
+[02:07:15] Caller 10 (Michelle):  
+He just didn't want to listen to, and that's what bugged me.
 
 [02:07:18] Art Bell:  
 Well, you know what bothered me, Michelle, honestly, is that both of these guys that we've had now sounded like otherwise, frankly, bright people, sort of inexplicably going down this wrong highway.

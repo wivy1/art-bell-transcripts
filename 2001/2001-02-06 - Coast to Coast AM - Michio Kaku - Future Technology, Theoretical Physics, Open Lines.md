@@ -182,7 +182,7 @@ Sure.
 Yes, definitely.
 
 [00:25:52] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:25:52] Caller 2:  
 Or Steven Sora.
@@ -644,7 +644,7 @@ Well, probably about 2,000 miles.
 2,000 miles. That really looks like a... an interesting, beautiful, dangerous area.
 
 [00:40:53] Caller 8 (Ross):  
-Well, 90% of Australia is really like that.
+Well, 90% of Australia is really like that. And-
 
 [00:40:57] Art Bell:  
 Is it really?

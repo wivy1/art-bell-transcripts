@@ -344,7 +344,7 @@ It can go either way.
 And anticipation, just saying, like, and I've got, I found myself the other night, tuning into 1 o'clock in the morning. I said I'm going to listen to Art Bell for a few minutes, then I'm going to head off to bed. I said I got to get up early in the morning. Okay, I found myself at 6 o'clock in the morning turning you off. Because you were through, you were finished, you were over.
 
 [00:39:43] Art Bell:  
-Well, I feel some guilt about that. I understand that happens, and people write me really nasty letters about it. They really do. I mean, they don't expect to get involved in hook, but somehow they do, and the next thing they know, the sun's coming up and they're in trouble, you know, because they've got to go to work.
+Well, I feel some guilt about that. I understand that happens, and people write me really nasty letters about it. They really do. I mean, they don't expect to get involved and hooked, but somehow they do, and the next thing they know, the sun's coming up and they're in trouble, you know, because they've got to go to work.
 
 [00:40:00] Caller 4:  
 Oh yeah. Hey, listen, I know all about that. Let me tell you that I absolutely love your show.
@@ -758,7 +758,19 @@ And it scares me.
 If you could do some work around that fear and relax and allow yourself to have the experience once, you would that would really get you over that fear. For instance, the other thing that happens to many people, and this is what really kept me for a long time from having the experience, is a belief system. I believed that other people had these experiences, but I didn't believe it would ever happen to me, and it wasn't until I started having lucid dreams and out-of-body experiences that, in retrospect, I was able to see how much that belief system was interfering with me being able to actually have the experience.
 
 [01:18:29] Art Bell:  
-All right, you're a clinical psychologist. You have published on these things. Now your peers read this material.
+All right, you're a clinical psychologist.
+
+[01:18:31] J. Timothy Green:  
+Correct.
+
+[01:18:32] Art Bell:  
+You have published on these things.
+
+[01:18:34] J. Timothy Green:  
+Correct.
+
+[01:18:34] Art Bell:  
+Now your peers read this material.
 
 [01:18:36] J. Timothy Green:  
 Correct.

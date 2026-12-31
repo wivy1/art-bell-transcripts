@@ -311,10 +311,13 @@ It might. I mean, the caller who called earlier, I couldn't figure out where it 
 Uh huh. I know, and I thought about that movie with all this. This is really upsetting me. I can't believe we're letting this happen.
 
 [00:41:01] Art Bell:  
-I guess I can't either. Hey, you have a good night.
+I guess I can't either. I-
 
 [00:41:03] Caller 5 (Terry):  
-I really appreciate you talking to me.
+You have a good night. I really appreciate you talking to me.
+
+[00:41:07] Art Bell:  
+Take-
 
 [00:41:07] Caller 5 (Terry):  
 I enjoy your show.
@@ -440,19 +443,19 @@ I remember it was kind of interesting because when I was in North Carolina, I wa
 Yeah, we should be clear. The audience should be clear on what you did and how you got arrested. So yeah, you've told it a million times, but a lot of people, you know, tonight will not have heard. So let's tell it.
 
 [00:50:13] Kevin Mitnick:  
-Sure. Well, since I was a young kid, I was fascinated with CB radios, and then went into amateur radio. Then, then I got into a hobby called phone phreaking, which was kind of like hacking the phone system. It was like exploring the telephone network. You heard of things called blue boxes. I didn't actually directly work with blue boxes. My interest was learning about switching and stuff like this. And then when the phone company went computerized, because at the time I started this, it was electromatic electromechanical switching. When they went to ESS, that's when I you know became interested in computers. And I took a class in high school. And one of the first programs that you learned to write, or one of the first assignments, was finding the first you know hundred Fibonacci numbers. But I was really a prankster as a kid. I love magic and I love fooling my friends,
+Sure. Well, since I was a young kid, I was fascinated with CB radios, and then went into amateur radio. Then, then I got into a hobby called phone phreaking, which was kind of like hacking the phone system. It was like exploring the telephone network. You heard of things called blue boxes. I didn't actually directly work with blue boxes. My interest was learning about switching and stuff like this. And then when the phone company went computerized, because at the time I started this, it was electromatic electromechanical switching. When they went to ESS, that's when I you know became interested in computers. And I took a class in high school. And one of the first programs that you learned to write, or one of the first assignments, was finding the first you know hundred Fibonacci numbers. But I was really a prankster as a kid. I love magic and I love fooling my friends, family.
 
 [00:51:03] Art Bell:  
-Family. Stop. Stop. The first what numbers?
+Stop. Wait, stop. The first what numbers?
 
 [00:51:06] Kevin Mitnick:  
 Fibonacci.
 
 [00:51:07] Art Bell:  
-One of those.
+What are those?
 
 [00:51:08] Kevin Mitnick:  
-Those are God. I don't even recall. It's been so long. Basically, just a mathematical calc. I could look into Google, but I don't even recall what
+Those are- God, I don't even recall. It's been so long. Basically, just a mathematical calc. I could look into Google, but I don't even recall what
 
 [00:51:18] Art Bell:  
 Okay.
@@ -557,10 +560,10 @@ Oh,
 So so I had a sense of humor, right? But I was quick. I quickly learned that the FBI had no sense of humor.
 
 [00:55:04] Art Bell:  
-No sense.
+No sense of-
 
 [00:55:05] Kevin Mitnick:  
-No sense of humor. So so what? So what? And it ended up happening. And I was moving around the country, and then I worked at a hospital in the IT department in Seattle.
+No sense of humor. So what- so what ended up happening, then I was moving around the country, and then I worked at a hospital in the IT department in Seattle.
 
 [00:55:14] Art Bell:  
 Okay.
@@ -806,10 +809,10 @@ Right.
 What they're doing is they're basically doing it based on information, you know. And if they have certain pieces of information about you, they can simply go online and apply for credit, get get an extension of credit in your name. There's even been cases where people open up a mortgage in your name, and they and all all it is is all they need to know certain key pieces of information about you. Like, for example, I can give you a website now.
 
 [01:12:04] Art Bell:  
-No, don't listen.
+No, don't. Listen.
 
 [01:12:06] Kevin Mitnick:  
-Yes.
+Yeah.
 
 [01:12:06] Art Bell:  
 You've already scared the hell out of me. Every day, I get no less than about 20 messages that say, "You've been approved for a $60,000 mortgage."
@@ -2375,10 +2378,10 @@ Yeah,
 You're going into a database, and when they swipe your card, it goes into their corporate database, and that might be accessible via the internet too.
 
 [02:27:31] Art Bell:  
-All right. So to be honest with you, my wife and I are thinking about internet banking. You know, that's the big. I do internet
+All right. So to be honest with you, my wife and I are thinking about internet banking. You know, that's the big step.
 
-[02:27:37] Kevin Mitnick:  
-Banking.
+[02:27:36] Kevin Mitnick:  
+I do internet banking.
 
 [02:27:37] Art Bell:  
 Do you?
@@ -2408,7 +2411,7 @@ That's what I don't. You know, actually, I did sign up for internet banking, and
 You did, huh?
 
 [02:28:54] Kevin Mitnick:  
-Yeah, I did. I did read the whole thing, you know. So that's one thing I have to go back and do when I have time. But yeah.
+Yeah, I did. I did read the whole thing, you know. So that's one thing I have to go back and do when I have time. But yeah, I was like-
 
 [02:29:00] Art Bell:  
 I would really like to know that.

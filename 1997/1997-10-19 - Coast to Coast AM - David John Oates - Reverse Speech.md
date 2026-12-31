@@ -482,13 +482,19 @@ Oh, quite, quite terrible. And when you listen to the forwards, I'll run the for
 I, for one, believe there are lessons to be drawn from her life and from the extraordinary and moving reaction to her death.
 
 [00:14:44] Art Bell:  
-So sincere.
+Uh-huh. So sin-
 
 [00:14:46] Queen Elizabeth II (recording):  
 We live now.
 
-[00:14:46] Art Bell:  
-Yeah. So sincere, huh?
+[00:14:47] Art Bell:  
+Yeah.
+
+[00:14:47] David John Oates:  
+Yeah, and-
+
+[00:14:47] Art Bell:  
+So sincere, huh?
 
 [00:14:49] David John Oates:  
 Extremely much so, to be sarcastic. And let me run this whole track.
@@ -785,10 +791,16 @@ Yep.
 And that really concerned me quite dramatically.
 
 [00:25:16] Art Bell:  
-They pay for dope.
+They pay for dope. I like that.
 
 [00:25:18] David John Oates:  
-I like that. They pay for dope, and then he goes on and qualifies it by saying, "I agree and accept this." As I've said many times about reverse speech, some of the reversals I don't understand, but if we're to take reverse speech literally, then the question needs to be asked: What are they doing, paying for dope?
+They pay for dope,
+
+[00:25:19] Art Bell:  
+Yeah.
+
+[00:25:19] David John Oates:  
+And then he goes on and qualifies it by saying, "I agree and accept this." As I've said many times about reverse speech, some of the reversals I don't understand, but if we're to take reverse speech literally, then the question needs to be asked: What are they doing, paying for dope?
 
 [00:25:40] Art Bell:  
 I have a question.
@@ -823,8 +835,8 @@ No, I have not done any about that.
 [00:28:09] Art Bell:  
 That's one to watch for.
 
-[00:28:11] David John Oates:  
-I'd hate to do, but I haven't done reversals on them yet. I've got a reversal on Clinton where he talks about his balanced budget. Did I play that on your program when he announced balanced budget? And he indicates that the balanced budget is not real. It's a fake. It's a well, he to use his own words, see the fake.
+[00:28:10] David John Oates:  
+I've got tapes to do, but I haven't done reversals on them yet. I've got a reversal on Clinton where he talks about his balanced budget. Did I play that on your program when he announced balanced budget? And he indicates that the balanced budget is not real. It's a fake. It's a well, he to use his own words, see the fake.
 
 [00:28:35] Art Bell:  
 Well, I don't need a reversal to know that, but it would nevertheless be interesting to hear it from his very own reversed mouth.
@@ -908,10 +920,10 @@ No, it's risky. I mean, when you begin to do this to people to reverse them and 
 Well, our world lives. We live in a world of illusions and lies and half truths and incongruities. And I personally think reverse speech is probably the first real technology available to us yet that can go straight to the source of truth. And you know, I don't want to sound like I've got a blasé attitude about it, but
 
 [00:31:20] Art Bell:  
-Brother Mohammed. Well,
+Brother Mohammed.
 
 [00:31:21] David John Oates:  
-I've got about the six I want to play on the air. Quite frankly, he was very difficult to find reversals on, they were very scattered. He spoke in a very monotone voice.
+Well, I've got about six I want to play on the air. Quite frankly, he was very difficult to find reversals on, they were very scattered. He spoke in a very monotone voice.
 
 [00:31:33] Art Bell:  
 Yes, he did.
@@ -926,9 +938,21 @@ You get more from emotion, don't you?
 Oh, most definitely, emotion and casual conversation. As and the increase is very very dramatic in emotion. You will get reversals once every two or three seconds. And but where you get the public prepared script, particularly if someone is reading or they're very monotone, the left brain-
 
 [00:32:17] Art Bell:  
-Then you don't get so many reversals. All right, David, hold on. We're at the top of the.
+Then you don't get so many reversals. All right, David, hold on. We're at the top of the hou-
 
-He's all the way up in Alaska now. I'm gonna go, David. I'm gonna leave it up to you. I know what the categories are, but oh, I'll tell you what. I've got a couple questions. Then I'll let you go where you want. Okay. Art, would you please ask David? This is Bob in Norco, California. If more than one person used the same sentence, word for word, would the reversal be the same?
+He's all the way up in Alaska, in Anch- Wanna go, David. I'm gonna leave it up to you. I know what the categories are, but oh, I'll tell you what. I've got a couple questions.
+
+[00:32:27] David John Oates:  
+Yeah.
+
+[00:32:27] Art Bell:  
+Then I'll let you go where you want.
+
+[00:32:28] David John Oates:  
+Okay.
+
+[00:32:28] Art Bell:  
+Art, would you please ask David? This is Bob in Norco, California. If more than one person used the same sentence, word for word, would the reversal be the same?
 
 [00:32:42] David John Oates:  
 Generally speaking, no, it would not be the same. Especially if they are speaking in different intonations and accents. The reversals are not caused by the words that we use, but rather by the sounds of speech. But if you could repeat the same sentence exactly the same way as it was spoken. I mean, two people are speaking in exactly the same context, exactly the same accent. They may get something sounding similar, but generally, the way we speak in natural conversation is not that way. Sentences vary dramatically, and so that would generally not be the case.

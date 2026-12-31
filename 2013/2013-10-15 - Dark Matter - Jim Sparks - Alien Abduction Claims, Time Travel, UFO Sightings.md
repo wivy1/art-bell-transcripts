@@ -207,7 +207,13 @@ All right.
 So continue, pick up where you were because it was beginning to get a little wild.
 
 [00:44:01] Jim Sparks:  
-Yeah, you know, again, you know, I'm going through years one through six, and you know, the first six years and they were traumatic and they were a bit negative because I didn't have a frame of reference, I didn't know what was going on, I didn't know who they were, and that's why I started off explaining in the beginning that how different they are, and you know. So, you know, I wrote that book. Well, I wrote a book, The Keepers, and I put all of this in, you know, graphic. I mean, in all detail, committed to memory. So there's a lot more detail in there.
+Yeah, you know, again, you know, I'm going through years one through six, and you know, the first six years and they were traumatic and they were a bit negative because I didn't have a frame of reference, I didn't know what was going on, I didn't know who they were, and that's why I started off explaining in the beginning that how different they are, and you know. So, you know, I wrote that book. Well, I wrote a book, The Keepers.
+
+[00:44:26] Art Bell:  
+Right.
+
+[00:44:26] Jim Sparks:  
+And I put all of this in, you know, graphic. I mean, in all detail, committed to memory. So there's a lot more detail in there.
 
 [00:44:35] Art Bell:  
 Sure.
@@ -1268,7 +1274,13 @@ Okay, but no elements of his story that you're aware of coincide so much with wh
 Well, I can't say that it's the same, but obviously, you know what I know of, and you probably remember, Art. I do my best not to cloud my information that I've gotten directly with other work, even though I have to suffer because I
 
 [03:17:44] Art Bell:  
-Right. And I really appreciate that, Jim. It adds to your credibility.
+Right. And I really appreciate that, Jim. It adds
+
+[03:17:47] Jim Sparks:  
+Yeah.
+
+[03:17:47] Art Bell:  
+To your credibility.
 
 [03:17:49] Jim Sparks:  
 And so, I mean, I know of you know when you're at a conference that he was you know I you know the things that everybody knows he was out there they were workers and something happened and he got put in the ship and he was gone for a while and then I guess they thought he was gone for good and then he came back and reappeared and that's what I know about Travis.

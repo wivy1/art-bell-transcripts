@@ -220,8 +220,14 @@ Yes,
 [00:15:11] Art Bell:  
 For entering some place, you mean, or what?
 
+[00:15:12] Barbara McBeath:  
+By a hotel.
+
 [00:15:13] Brendan Cook:  
-Barbara, You can't say that.
+Barbara, shh, you can't say that.
+
+[00:15:15] Barbara McBeath:  
+Oh.
 
 [00:15:19] Art Bell:  
 Well, sued over what kind of issue? Let me put it that way.
@@ -607,7 +613,7 @@ I hope there's no bodies down there.
 Talk to the dead.
 
 [00:31:32] Art Bell:  
-Okay, did I get that? Did I really get that? Did I hear that?
+Okay, did I get that? Did I really get that? Did I hear that? Let me-
 
 [00:31:35] Brendan Cook:  
 You did. So here, if we set up context,
@@ -1901,7 +1907,7 @@ Well, and he sounds like a prisoner. I mean, which is kind of weird. Like he has
 [01:28:51] Barbara McBeath:  
 I think they built a new prison
 
-[01:28:53] Art Bell:  
+[01:28:53] Brendan Cook:  
 Yeah.
 
 [01:28:53] Barbara McBeath:  
@@ -2517,7 +2523,7 @@ Oh, I see.
 The sound.
 
 [01:54:57] Art Bell:  
-Yeah. Okay.
+Yeah, we- okay.
 
 [01:54:57] Caller 4:  
 Would that work?
@@ -2806,7 +2812,7 @@ Yes. Always, if you're asking a question, always try to record it in case you ge
 All right. Again, coming through the wormhole. Somebody wants to know. Barb, I guess, wants to know if you've ever done a personal EVP attempt, in other words, anybody from your own families. Have you done that?
 
 [02:10:04] Barry Boris:  
-Me personally, I have not. I that's something I think bothers me. Maybe not Barbara, but I'd rather communicate with someone I don't know than someone personal.
+Me personally, I have not. I that's something I think bothers me. Maybe not Barbara, but I'd rather communicate with someone I don't know than someone personal. I mean-
 
 [02:10:15] Art Bell:  
 I hear that.
@@ -2917,7 +2923,13 @@ Three?
 Have they recorded any EVPs of animals?
 
 [02:14:03] Barbara McBeath:  
-Yes, we've recorded dogs barking when we didn't hear them audibly. We've gotten a growl. We got a cat meowing, but there was like a. We've gotten a couple of really good growls in different locations when it sounded very close. If there would have been something growling like that, we would have-that was alive. We would have definitely heard it.
+Yes, we've recorded dogs barking when we didn't hear them audibly. We've gotten a growl. A few-
+
+[02:14:15] Barry Boris:  
+Cat.
+
+[02:14:16] Barbara McBeath:  
+We got a cat meowing, but there was like a. We've gotten a couple of really good growls in different locations when it sounded very close. If there would have been something growling like that, we would have-that was alive. We would have definitely heard it.
 
 [02:14:35] Art Bell:  
 I'm really glad to hear you got cats on the other side. That's good. Cat person.

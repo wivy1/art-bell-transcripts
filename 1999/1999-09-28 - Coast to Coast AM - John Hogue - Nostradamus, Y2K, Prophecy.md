@@ -49,7 +49,13 @@ Now, in the metaphysical arena, who's the granddaddy of earthquake, I mean of ea
 Ah, Edgar Cayce, yes.
 
 [00:19:13] Caller 1 (Fritz):  
-And then of course there were all kinds of channelers in the '60s and '70s and '80s, and of course the visitors have also predicted earth changes. But on your show, you had the self-styled prophet Sean Morton, and then you have Ed Dames, and I totally dismissed those two guys because they're too improvising, too much fact and fiction. You know what though?
+And then of course there were all kinds of channelers in the '60s and '70s and '80s.
+
+[00:19:19] Art Bell:  
+Oh, yeah.
+
+[00:19:19] Caller 1 (Fritz):  
+And of course the visitors have also predicted earth changes. But on your show, you had the self-styled prophet Sean Morton, and then you have Ed Dames, and I totally dismissed those two guys because they're too improvising, too much fact and fiction. You know what though?
 
 [00:19:38] Art Bell:  
 Ed Dames has had about three or four hits lately. I've been reading about them as I've been getting them. No, he's had like three or four.

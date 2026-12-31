@@ -74,19 +74,19 @@ Well, it wasn't even 5 feet tall. In fact, I thought it was a small child when I
 Okay.
 
 [00:18:20] Philip J. Corso:  
-And it sort of turned my stomach a little bit, but this was a normal reaction even in combat areas when I saw people run down by a toy firing. I get the same feeling, and usually you recover fast because you almost have to when you're a German of troops.
+And it sort of turned my stomach a little bit, but this was a normal reaction even in combat areas when I saw people mowed down by artillery firing. I get the same feeling, and usually you recover fast because you almost have to when you're a German of troops.
 
 [00:18:34] Art Bell:  
 Sure.
 
 [00:18:34] Philip J. Corso:  
-And I recovered fast, and I figured, well, I don't know what it is, I can't evaluate it, so like a good intelligence officer, I was trained by the British, by the way. I put in the back of my head, and I figure someday, someplace, maybe I'll get collaboration and be able to evaluate this or what it is. And from then on, I forgot about it until something came out to bring it back.
+And I recovered fast, and I figured, well, I don't know what it is, I can't evaluate it, so like a good intelligence officer, and I was trained by the British, by the way. I put it in the back of my head, and I figure someday, someplace, maybe I'll get collaboration and be able to evaluate this or what it is. And from then on, I forgot about it until something came out to bring it back.
 
 [00:18:56] Art Bell:  
 Let me ask you one other question, Colonel. Surely you and the sergeant must have had a conversation.
 
 [00:19:03] Philip J. Corso:  
-I told the sergeant this. I'm sergeant. Get out of here. Get out of this room. You could get in a lot of trouble. I'm the first duty officer over here. Of course, it's my duty to look around like this. But you're not supposed to be in here. So get out of here, sergeant. Get out of me.
+I told the sergeant this. I'm sergeant. Get out of here. Get out of this room. You could get in a lot of trouble. I'm the post duty officer over here. Of course, it's my duty to look around like this. But you're not supposed to be in here. So get out in a hurry, Sarge, in front of me.
 
 [00:19:16] Art Bell:  
 Okay.
@@ -374,7 +374,7 @@ Okay. Well, before we even get to that, remember the first thing that JFK and th
 Right.
 
 [01:08:53] William J. Birnes:  
-So they immediately run afoul of the CIA in the very early days of the administration because they pull back from the Bay of Pigs infuriate the immigrant Cuban community in the United States, but also infuriate the whole civilian intelligence apparatus.
+So they immediately run afoul of the CIA in the very early days of the administration because they pull back from the Bay of Pigs, infuriate the émigré Cuban community in the United States, but also infuriate the whole civilian intelligence apparatus.
 
 [01:09:13] Art Bell:  
 I'm sure.
@@ -887,7 +887,7 @@ Well, I think Bill Birnes testified that there was a came out with this. There w
 Cut.
 
 [01:48:44] Philip J. Corso:  
-End the project. But and there's all the photographs. In fact, right here she has right in her hand a book. Now what's the page number?
+And the project died. And there's all the photographs. In fact, right here she has right in her hand a book. Now what's the page number?
 
 [01:48:52] Art Bell:  
 Colonel, why don't you hand the phone to Linda Howe for just one moment, if you can?
@@ -1303,7 +1303,19 @@ Ah, 1962. I testified. Well, first they asked me to testify of my four years at 
 Yes, sir.
 
 [02:44:47] Philip J. Corso:  
-And the counsel called me. And I came up. I was still in uniform. I went up there, and he said, "I want you to testify." I told him, "No, I'm not going to testify." And you put it in the archives, and it'll be gathered as dust. For what? What reason should I? And he leaned over. He's a big gruff man, is a sour wine, and he said, "Colonel, that's a pity of you." And I looked back. I said, "Go ahead, it's a pity of you. Get under something. You can't make me talk if I don't want to." They started to laugh, laughing. I'm like, "What's going on?" And from then on, to the gentleman died, we were great friends. So he looked at me and he said, "Someone like you always wants something. What do you want?" I'm. It's simple. What I want, I'll testify if you can promise me that you'll put it in the hands of the Kennedy brothers, president and attorney general. Come up tomorrow. I came up the next day. I went to meet Senator Eastland, chairman of the judiciary. Senator Eastland told me, he said, "Colonel, I promise you, I'll put it in their hands myself personally." So, Senator Carter Committee, I'm where they testified, and Dirksen presided. Keating was there, McClone, all these powerful senators were there to hear this. I testified for two days in front of the House Committee lately. I testified on the missing printers' work came up, and they won't release it. It's still top secret because it names the names in CIA. And I told I went to get the I wanted my testimony, and they told me they couldn't give it to me because they had to protect the source. And then the audience, I said, wait a minute, I'm the source. I don't want to be protected. And the audience started to clap, and newspapermen even. But this is all going on. So to get back to the real story, though. Then, about two weeks later, I get a call. There we go. So the Attorney General wants to see you. So I go. I cross the bridge, went over, and I went in Attorney General Robert Kennedy's office. And he had my testimony, two volumes, right on his desk in front of him. So the first thing I said when I sat down, I told him, "Attorney General, if you and your brother think you make policy, you're sadly mistaken." His answer was, "I know, Colonel. I read your book. Your testimony, policy. But you and I have to discuss this more thoroughly."
+And the counsel called me. And I came up. I was still in uniform. I went up there, and he said, "I want you to testify." I told him, "No, I'm not going to testify." And you put it in the archives, and it'll be gathered as dust. For what? What reason should I? And he leaned over. He's a big gruff man, is Sourwine, and he said, "Colonel, I'll subpoena you." And I looked back. I said, "Go ahead, it's a pity of you. Get under something. You can't make me talk if I don't want to."
+
+[02:45:12] Art Bell:  
+Uh-huh.
+
+[02:45:12] Philip J. Corso:  
+They started to laugh, laughing. I'm like, "What's going on?" And from then on, to the gentleman died, we were great friends. So he looked at me and he said, "Someone like you always wants something. What do you want?" I'm. It's simple. What I want, I'll testify if you can promise me that you'll put it in the hands of the Kennedy brothers, president and attorney general. Come up tomorrow. I came up the next day. I went to meet Senator Eastland, chairman of the judiciary.
+
+[02:45:40] Art Bell:  
+Mm-hmm.
+
+[02:45:41] Philip J. Corso:  
+Senator Eastland told me, he said, "Colonel, I promise you, I'll put it in their hands myself personally." So, Senator Carter Committee, I'm where they testified, and Dirksen presided. Keating was there, McClellan, all these powerful senators were there to hear this. I testified for two days in front of the House Committee lately. I testified on the missing prisoners of war, it came up, and they won't release it. It's still top secret because it names the names in CIA. And I told I went to get the I wanted my testimony, and they told me they couldn't give it to me because they had to protect the source. And then the audience, I said, wait a minute, I'm the source. I don't want to be protected. And the audience started to clap, and newspapermen even. But this is all going on. So to get back to the real story, though. Then, about two weeks later, I get a call. There we go. So the Attorney General wants to see you. So I go. I cross the bridge, went over, and I went in Attorney General Robert Kennedy's office. And he had my testimony, two volumes, right on his desk in front of him. So the first thing I said when I sat down, I told him, "Attorney General, if you and your brother think you make policy, you're sadly mistaken." His answer was, "I know that, Colonel. I read your book. Your testimony, policy. But you and I have to discuss this more thoroughly."
 
 [02:47:06] Art Bell:  
 Colonel,

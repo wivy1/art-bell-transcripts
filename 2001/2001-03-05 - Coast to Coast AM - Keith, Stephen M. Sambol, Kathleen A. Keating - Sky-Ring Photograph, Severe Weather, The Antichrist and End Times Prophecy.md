@@ -1166,7 +1166,25 @@ A lot of people who do very terrible things always claim to have God on their si
 Mhm, mhm, and that's not right. You know, you just can't kill somebody in the name of religion. That's not what it's about. But a lot of people misuse that, and we're going to have probably the biggest battle of religious hobnobs in the history of mankind, very soon, of you know, we were all going to go to this one faith, and we have to do it this way, and it's going to be a terrible debacle.
 
 [01:01:39] Art Bell:  
-All right, I was talking earlier about the shooting in Santee. One 15-year-old boy walks into a school bathroom with a pistol and starts shooting his classmates, kills two, wounds many more. A 15-year-old. I was told that he smiled as he did the shooting.
+All right, I was talking earlier about the shooting in Santee.
+
+[01:01:42] Kathleen A. Keating:  
+Mhm.
+
+[01:01:42] Art Bell:  
+One 15-year-old boy walks into a school bathroom with a pistol and starts shooting his classmates,
+
+[01:01:48] Kathleen A. Keating:  
+Right.
+
+[01:01:48] Art Bell:  
+Kills two, wounds many more.
+
+[01:01:50] Kathleen A. Keating:  
+Mhm.
+
+[01:01:51] Art Bell:  
+A 15-year-old. I was told that he smiled as he did the shooting.
 
 [01:01:55] Kathleen A. Keating:  
 Right.
@@ -3083,13 +3101,19 @@ There are people that don't make it into purgatory, and certainly people we've h
 No, no, no, no. In other words, do we all graduate to a higher level from purgatory?
 
 [02:34:23] Kathleen A. Keating:  
-Yes. Yes, moving up until you move out.
+Yes. Yes.
 
-[02:34:26] Art Bell:  
-So you never move down.
+[02:34:24] Art Bell:  
+Aha.
+
+[02:34:24] Kathleen A. Keating:  
+Keep moving up until you move out.
+
+[02:34:27] Art Bell:  
+So-
 
 [02:34:27] Kathleen A. Keating:  
-If you made purgatory.
+But you never move down. If you made purgatory, you-
 
 [02:34:28] Art Bell:  
 If you made purgatory, it's like summer school or something.
@@ -3269,10 +3293,10 @@ Okay, this being the case, basically what that says is that mankind and all that
 You don't? You don't look around our world right now, and you don't see that conflict everywhere.
 
 [02:42:58] Caller 15 (George):  
-Well, I see conflict everywhere. Sure, I don't think there's any internal force.
+Well, I see conflict everywhere. Sure. I don't think there's any external force, personally.
 
-[02:43:02] Art Bell:  
-Okay, and you do believe in God, right?
+[02:43:01] Art Bell:  
+But, and you- Okay, and you do believe in God, right?
 
 [02:43:04] Caller 15 (George):  
 Right.
@@ -3344,10 +3368,22 @@ You'd love to go on. All right, sure.
 Thank you.
 
 [02:46:14] Art Bell:  
-Then go on, you shall. Your book, *The Final Warning*, right, is available now. We've got a telephone number, and your book really, I guess, is a blueprint for the final days. Is that a fair way to put it?
+Then go on, you shall. Your book, *The Final Warning*, right?
+
+[02:46:18] Kathleen A. Keating:  
+Mhm.
+
+[02:46:20] Art Bell:  
+Is available now. We've got a telephone number, and your book really, I guess, is a blueprint for the final days.
+
+[02:46:29] Kathleen A. Keating:  
+It is.
+
+[02:46:29] Art Bell:  
+Is that a fair way to put it?
 
 [02:46:30] Kathleen A. Keating:  
-It is a good description.
+It is a good description. Thank you.
 
 [02:46:31] Art Bell:  
 It will describe exactly what will occur in the final days.
@@ -3506,13 +3542,19 @@ Okay, I don't have my own computer, so I have to figure out how to do this. Art,
 What do you mean by something?
 
 [02:53:16] Caller 17 (Marlene):  
-No. Well, some somebody is channeling some somebody over there. I mean, I kind of just got just a little bit of it, and I mean something is going on, quote outside, unquote, California City.
+No. Well, some somebody is channeling some somebody over there. I mean, I kind of just got just a little bit of it, and I mean something is going on, quote outside, unquote, California City. And I thought-
 
 [02:53:29] Art Bell:  
 No, I had not heard that, Kathleen. Have you?
 
 [02:53:32] Kathleen A. Keating:  
-There's a lot of channeling going on right now. I'm not sure that it's for the best at all. It seems rather creepy.
+There's a lot of channeling going on right now. I'm not sure that it's for the best at all.
+
+[02:53:37] Caller 17 (Marlene):  
+Well-
+
+[02:53:37] Kathleen A. Keating:  
+It seems rather creepy.
 
 [02:53:38] Caller 17 (Marlene):  
 Well, yeah, it may be. But I'm I was just curious. I thought maybe you might have heard something about it, Art.

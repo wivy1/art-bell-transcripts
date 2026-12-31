@@ -5,7 +5,7 @@
 **Topics:** Eclipse Objects, EgyptAir Flight 990  
 
 [00:00:12] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening or good morning wherever you may be. This great land of ours, it's great to be here. From the Tahitian and Hawaiian Islands, southwest eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet, this is Coast to Coast AM. I'm Art Bell, and I guess I ought to catch you up on a few little things right now. I'd like to welcome KQNG this night. They're on the dial. In now I may get trouble on this. It's either Lahui, Lahui, Hawaii. Lahui is probably correct. Somebody call me and tell me which it is. They're taking the show from 8 o'clock Hawaiian time till 3 in the morning. So wherever you are, I assume this is on the main island. Good evening to you. Grand to have you on board. I want to give you a little bit of an update of what's coming up in the actually a rather immediate future. Tomorrow night, instead of having a replay, we're going to have Barbara Simpson, who's been highly entertaining for our audiences on the weekend. That you may or may not have heard her yet, but you're going to want to listen for tomorrow night. She's good, and she's going to be talking with a guest who'll be talking about the ancient wisdom here in Egypt. And there's a lot of ancient wisdom that we don't understand in Egypt. She will discuss Egyptology and so forth. Actually, she has a book, Messengers Among the Star Stones and Legends, and ancient wisdom dwells. Kind of rolls off promote what's going to happen next week. Tuesday night, Wednesday morning, Dr. Pearl is going to be here, and this doctor suggests that dormant, repeat dormant receptor sites in our bodies are being activated. And he asks, by whom and what for? He is a full-fledged doctor, doctor, and so that should be really interesting. Receptor sites in our body being activated, huh? Think old things coming back as new. And then Wednesday, a Wednesday night, Thursday morning in the third hour of the show, guess who's going to be here? George Carlin. And I've been a fan of George Carlin all my life, my adult life anyway. And he's kind of a fan of the show, and so he called and said, "Sure, be fun to be on." I said, "Yeah, I think it'd be fun too." He said, "So what the f are we going to talk about?" A line which sets me up. I said, "I don't know." He said, "Good." I said, "I have no idea what we'll talk about. Probably a lot of the subjects you hear on the program anyway." And then on Thursday night, Friday morning, Ed Dames is going to be here. Dr. Doom, Ed Dames. And that should be a very, very interesting program as always. Now, I have news for you regarding the first of the year, or the last of the year, really into the first. I am going to be on the air Friday night, Saturday morning, December 31st. I have now decided at 7 o'clock Pacific time, 7 o'clock in the evening. Moreover, I am going to have Gordon-Michael Scallion here at 7 o'clock, and he's going to break it into 30-minute segments, and we're going to cover what's coming in individual on New Year's Eve. So you're not going to want to miss that as we roll through the various time zones. Bring in the new year. I don't think there's going to be a problem. By the way, I am convinced there is not going to be a problem that night. The problem I look for will occur. I think there may be some, but I think the real problems will occur if they're coming on the first business day back after the new year. That's when I think the problems are going to become apparent. And that would be what? I have a calendar. The third or fourth or something like that. So we'll see. Now, the EgyptAir flight that went down. There is now seemingly. and then back up again to 23,000 feet, but of course, disaster in midair. At all. So, if this radar is correct, then I don't think it can be the thruster having deployed by accident. Actually, I don't know what the hell it could be, and the authorities have no idea either. The killer in Seattle is still on the loose, and by now, I'm sure he's gone. If they don't have him by now, I doubt they're going to get him unless he turns himself in. The killer in Hawaii has been given bail, seven dollars bail. So I guess he's not going anywhere. In a moment, we're going to hear a couple of words from Richard C. Hoagland. And Richard will kind of update us on a few things that might be pending. I guess we could put it that way. All right. As soon as I have my little sound, it's Richard C. Hoagland. All right. Coming up, as I said at the top of the hour, it's Dr. Gary E. R. Well, I guess I didn't didn't say it. G R Schwartz, and he has. If you saw the movie, which I didn't, The Sixth Sense. What we're going to do relates to that in a way. It's going to be about the afterlife. He is a an assistant professor of medicine, co-director of the Human Energy Systems Lab. I mean, this is a heavyweight who is going to be talking about what comes, what comes next. And they're doing a scientific approach to it, so it should be a rather interesting. That'll be at the top of the hour. Right now, and I guess I'm going to have to be careful how I introduce him. He was a one-time advisor NASA, he was a one-time advisor to Walter Cronkite during the exciting years of our space program. He has won an Angstrom Science Award. He is Richard C. Hoagland, and he's in New Mexico. Richard, hi.
+From the high desert in the Great American Southwest, I bid you all good evening or good morning wherever you may be. This great land of ours, it's great to be here. From the Tahitian and Hawaiian Islands, southwest eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet, this is Coast to Coast AM. I'm Art Bell, and I guess I ought to catch you up on a few little things right now. I'd like to welcome KQNG this night. They're on the dial. In now I may get trouble on this. It's either Lahui, Lahui, Hawaii. Lahui is probably correct. Somebody call me and tell me which it is. They're taking the show from 8 o'clock Hawaiian time till 3 in the morning. So wherever you are, I assume this is on the main island. Good evening to you. Grand to have you on board. I want to give you a little bit of an update of what's coming up in the actually a rather immediate future. Tomorrow night, instead of having a replay, we're going to have Barbara Simpson, who's been highly entertaining for our audiences on the weekend. That you may or may not have heard her yet, but you're going to want to listen for tomorrow night. She's good, and she's going to be talking with a guest who'll be talking about the ancient wisdom here in Egypt. And there's a lot of ancient wisdom that we don't understand in Egypt. She will discuss Egyptology and so forth. Actually, she has a book, Messengers Among the Star Stones and Legends, and ancient wisdom dwells. Kind of rolls off promote what's going to happen next week. Tuesday night, Wednesday morning, Dr. Pearl is going to be here, and this doctor suggests that dormant, repeat dormant receptor sites in our bodies are being activated. And he asks, by whom and what for? He is a full-fledged doctor, doctor, and so that should be really interesting. Receptor sites in our body being activated, huh? Think old things coming back as new. And then Wednesday, a Wednesday night, Thursday morning in the third hour of the show, guess who's going to be here? George Carlin. And I've been a fan of George Carlin all my life, my adult life anyway. And he's kind of a fan of the show, and so he called and said, "Sure, be fun to be on." I said, "Yeah, I think it'd be fun too." He said, "So what the f are we going to talk about?" A line which sets me up. I said, "I don't know." He said, "Good." I said, "I have no idea what we'll talk about. Probably a lot of the subjects you hear on the program anyway." And then on Thursday night, Friday morning, Ed Dames is going to be here. Dr. Doom, Ed Dames. And that should be a very, very interesting program as always. Now, I have news for you regarding the first of the year, or the last of the year, really into the first. I am going to be on the air Friday night, Saturday morning, December 31st. I have now decided at 7 o'clock Pacific time, 7 o'clock in the evening. Moreover, I am going to have Gordon-Michael Scallion here at 7 o'clock, and he's going to break it into 30-minute segments, and we're going to cover what's coming in individual on New Year's Eve. So you're not going to want to miss that as we roll through the various time zones. Bring in the new year. I don't think there's going to be a problem. By the way, I am convinced there is not going to be a problem that night. The problem I look for will occur. I think there may be some, but I think the real problems will occur if they're coming on the first business day back after the new year. That's when I think the problems are going to become apparent. And that would be what? I have a calendar. The third or fourth or something like that. So we'll see. Now, the EgyptAir flight that went down. There is now seemingly. and then back up again to 23,000 feet, but of course, disaster in midair. At all. So, if this radar is correct, then I don't think it can be the thruster having deployed by accident. Actually, I don't know what the hell it could be, and the authorities have no idea either. The killer in Seattle is still on the loose, and by now, I'm sure he's gone. If they don't have him by now, I doubt they're going to get him unless he turns himself in. The killer in Hawaii has been given bail, seven million dollars bail. So I guess he's not going anywhere. In a moment, we're going to hear a couple of words from Richard C. Hoagland. And Richard will kind of update us on a few things that might be pending. I guess we could put it that way. All right. As soon as I have my little sound, it's Richard C. Hoagland. All right. Coming up, as I said at the top of the hour, it's Dr. Gary E. R. Well, I guess I didn't didn't say it. G R Schwartz, and he has. If you saw the movie, which I didn't, The Sixth Sense. What we're going to do relates to that in a way. It's going to be about the afterlife. He is a an assistant professor of medicine, co-director of the Human Energy Systems Lab. I mean, this is a heavyweight who is going to be talking about what comes, what comes next. And they're doing a scientific approach to it, so it should be a rather interesting. That'll be at the top of the hour. Right now, and I guess I'm going to have to be careful how I introduce him. He was a one-time advisor NASA, he was a one-time advisor to Walter Cronkite during the exciting years of our space program. He has won an Angstrom Science Award. He is Richard C. Hoagland, and he's in New Mexico. Richard, hi.
 
 [00:07:47] Richard C. Hoagland:  
 Good morning, Art.
@@ -65,7 +65,7 @@ Oh well, good.
 And as part of the science of this, we have got to report what we find out when we find it out, and we're in the process now of preparing for publication before Saturday a full analysis of what we have been doing.
 
 [00:10:31] Art Bell:  
-So that'll be up on your.
+So that'll be up on your website.
 
 [00:10:32] Richard C. Hoagland:  
 That will be up on the website.
@@ -74,10 +74,10 @@ That will be up on the website.
 All right.
 
 [00:10:34] Richard C. Hoagland:  
-Notwithstanding that that lead turned out to be false. Well,
+Notwithstanding that that lead turned out to be false.
 
 [00:10:38] Art Bell:  
-Look, light poles can hit you any time.
+Well, look, light poles can hit you any time.
 
 [00:10:41] Richard C. Hoagland:  
 Only if you were standing in that field in Turkey. What this investigation led us into serendipitously was a morass of something, frankly, much deeper and I think far more in the long term significant.
@@ -104,13 +104,37 @@ The fact is that the Taurid stream, which we enter on Saturday,
 Right,
 
 [00:11:34] Richard C. Hoagland:  
-And enter every year on November the 6th, and cross and leave on the fifteenth, and enter again in June.
+And enter every year on November the 6th, and cross and leave on the fifteenth,
+
+[00:11:41] Art Bell:  
+And then the-
+
+[00:11:41] Richard C. Hoagland:  
+And enter again in June.
 
 [00:11:42] Art Bell:  
 Yeah, the peak of it is going to be like the seventeenth or eighteenth.
 
 [00:11:44] Richard C. Hoagland:  
-Well, that's the latest. That's a different meteor stream, and those. If you're a satellite upstairs, you're vulnerable because these are tiny little flecks of sand. The big guys, the ones that can cause damage down on the ground, that could hit with the impact of thirty, forty, fifty, hundred megaton nuclear weapons and cause tidal waves, which was the primary concern. Those lurk in the Taurid stream. Now, from our analysis of this NASA pattern, this so-called ritual alignment Egyptian pattern, it's incredibly ironic that tomorrow night you have someone on discussing the ancient lore of Egypt, because the pattern has these fingerprints all over it of the ancient lore of Egypt, as practiced by some folks, you know, within this government who have control of, for instance, NASA missions and NASA launches, right? And their rivals, right? That pattern is all over this next month in terms of potential events. The problem is we cannot determine as of tonight what the events are going to be. I sitting here looking at a piece of newsprint faxed to me by a reader from the Milwaukee Sentinel, Milwaukee Journal Sentinel, for Friday, October 22nd. We've been looking, among other things, at curious call-ups of reservists and guards people around the country.
+Well, that's the Leonids. That's a different
+
+[00:11:46] Art Bell:  
+Leonids, sorry.
+
+[00:11:47] Richard C. Hoagland:  
+Meteor stream, and those- If you're a satellite upstairs, you're vulnerable because these are tiny little flecks of sand. The big guys, the ones that can cause damage down on the ground, that could hit with the impact of thirty, forty, fifty, hundred megaton nuclear weapons and cause tidal waves, which was the primary concern. Those lurk in the Taurid stream. Now, from our analysis of this NASA pattern, this so-called ritual alignment Egyptian pattern, it's incredibly ironic that tomorrow night you have someone on discussing the ancient lore of Egypt, because the pattern has these fingerprints all over it of the ancient lore of Egypt, as practiced by some folks, you know, within this government who have control of, for instance, NASA missions and NASA launches.
+
+[00:12:30] Art Bell:  
+Right.
+
+[00:12:31] Richard C. Hoagland:  
+And their rivals.
+
+[00:12:32] Art Bell:  
+Right.
+
+[00:12:33] Richard C. Hoagland:  
+That pattern is all over this next month in terms of potential events. The problem is we cannot determine as of tonight what the events are going to be. I sitting here looking at a piece of newsprint faxed to me by a reader from the Milwaukee Sentinel, Milwaukee Journal Sentinel, for Friday, October 22nd. We've been looking, among other things, at curious call-ups of reservists and guards people around the country.
 
 [00:13:04] Art Bell:  
 Now, why would they be calling up the guard?
@@ -158,16 +182,22 @@ So as we're looking at this November 7th event, and remember, everybody, we got 
 And that's reason for immediate suspicion. The rest of it was all internet rumor.
 
 [00:15:33] Richard C. Hoagland:  
-Well, we do have our NSA source who we have talked to. You know, I talked to him just earlier this evening. There is interesting and curious and rather remarkable behavior of police agencies of the FBI, of as I said, well
+Well, we do have our NSA source who we have talked to. You know, I talked to him just earlier this evening. There is interesting and curious and rather remarkable behavior of police agencies of the FBI, of, as I said-
 
 [00:15:48] Art Bell:  
-The FBI is doing a kind of a weird thing anyway, Richard. They have this, and I forget the operational name called
+Well, the FBI is doing a kind of a weird thing anyway, Richard. They have this, and I forget the operational name-
 
 [00:15:55] Richard C. Hoagland:  
-Operation Megiddo.
+Called Operation Megiddo.
 
 [00:15:56] Art Bell:  
-Oh, Megiddo, which is Armageddon, right? Which means groups and even individuals who are intent upon bringing on Armageddon and will use the year switch or the millennium switch to pull their little switch.
+Oh, Megiddo. Thank you.
+
+[00:15:57] Richard C. Hoagland:  
+Which is Armageddon.
+
+[00:15:59] Art Bell:  
+Right. Which means groups and even individuals who are intent upon bringing on Armageddon and will use the year switch or the millennium switch to pull their little switch.
 
 [00:16:12] Richard C. Hoagland:  
 Well, that's according to the literature, the 32-page booklet. They actually had a quiet, you know, behind those closed doors briefing of police chiefs from around the country in North Carolina on Tuesday of this week on Operation Megiddo. What is pretty astonishing is that we have now discovered a an link between the crash of this EgyptAir flight 990 and Operation Megiddo itself. And when we're ready, which is the next couple of days, we're going to publish this. We're working on it right now, and then I'll come back on and I will lay out point by point some amazing, solid information, actual verifiable information, not rumors, not internet gossip, but real data that points us in the direction that something is in fact being planned.
@@ -307,7 +337,13 @@ Well, remember you're dealing now with what are called fly-by-wire systems, mean
 Yeah, but some sort of essential emergency override bypassing the.
 
 [00:24:49] Richard C. Hoagland:  
-We are in the process. This is why I didn't want to really get into this too much tonight. We're in the process of investigating with those folks who know the avionics on the 767. Right. Exactly the modality, how this might be done. We have additional information, and I think Mike talked to you this afternoon that indicates that there may have been an outside electronic attack on this aircraft, and we think we can substantiate that.
+We are in the process. This is why I didn't want to really get into this too much tonight. We're in the process of investigating with those folks who know the avionics on the 767,
+
+[00:24:57] Art Bell:  
+Right.
+
+[00:24:58] Richard C. Hoagland:  
+Exactly the modality, how this might be done. We have additional information, and I think Mike talked to you this afternoon that indicates that there may have been an outside electronic attack on this aircraft, and we think we can substantiate that.
 
 [00:25:12] Art Bell:  
 All right, then I'll tell you what. We'll leave it there, Richard. And when you get more on that, I will expect more from you.
@@ -367,16 +403,16 @@ A pet. All right, we're going to take some calls here, live, unscreened,
 Uncensored, for the most part, calls. And then at the top of the hour, we're going to talk to a doctor who has been doing actual scientific research into essentially
 
 [00:31:13] Art Bell:  
-Life after life, or whether consciousness continues. Hard scientific data. It should be very very interesting. Wildcard line, you're on the air. Hello. Hello. Going well?
+Life after life, or whether consciousness continues. Hard scientific data. It should be very very interesting. Wildcard line, you're on the air. Hello. Hello. Going once.
 
 [00:31:27] Caller 1:  
 Hello, Art.
 
 [00:31:28] Art Bell:  
-Yes, there you are, on these wonderful digital cellular phone here.
+Yes, there you are.
 
-[00:31:33] Caller 1:  
-Can you hear me?
+[00:31:30] Caller 1:  
+On one of these wonderful digital cellular phone here. Can you hear me?
 
 [00:31:35] Art Bell:  
 Yeah, I hear you.
@@ -433,10 +469,16 @@ Oh, really?
 Oh yeah, it shows that, and this is topping the high Arctic we're talking about, right? And if they found those sorts of, and these trees are like only 40, 60 thousand years old, they're frozen in the ground, just the tree stumps and the root system, right? Remain, and that sort of indicates that there was some kind of a swampland atmosphere there, a very warm climate at one time, and it was quite interesting. And I don't know whether you've ever heard about that or not.
 
 [00:34:55] Art Bell:  
-No, this is the first I knew about the woolly mammoth, which is in apparently fairly pristine condition. But no, 40 or 50 million year old fossils. No,
+No, this is the first I knew about the woolly mammoth, which is in apparently fairly pristine condition. But no, 40 or 50 million year old fossils.
 
 [00:35:05] Caller 2 (Eric):  
-The tree is only 40 or 60 thousand years old. Oh, 40 or 60 thousand years old. So that's not that's relatively recent when you think.
+No, the tree is only 40 or 60 thousand years old.
+
+[00:35:09] Art Bell:  
+Oh, 40 or 60 thousand.
+
+[00:35:10] Caller 2 (Eric):  
+Thousand years old. So that's not that's relatively recent when you think.
 
 [00:35:13] Art Bell:  
 Oh, it is. I thought you said million. I'm sorry.

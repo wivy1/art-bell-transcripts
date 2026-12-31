@@ -39,7 +39,13 @@ Well, all right, Dr. Stephen Rorke has experience as a professor instructing mas
 Ah, good to be here, Art.
 
 [00:18:04] Art Bell:  
-Good to have you. All right, before we move on to the moon landings, just I don't want to rehash the whole thing, but with regard to Spiricom, the amazing, amazing Spiricom tapes, I was going to come back with you last time and kind of finish up in the next hour, and that's what I'd like to do right now. It is your assessment, if I heard it all correctly, that the whole thing may have been hoaxed. Yeah, no, it's not your absolute belief, but your kind of assessment, right?
+Good to have you. All right, before we move on to the moon landings, just I don't want to rehash the whole thing, but with regard to Spiricom, the amazing, amazing Spiricom tapes, I was going to come back with you last time and kind of finish up in the next hour, and that's what I'd like to do right now. It is your assessment, if I heard it all correctly, that the whole thing may have been hoaxed.
+
+[00:18:31] Stephen Rorke:  
+Yeah-
+
+[00:18:31] Art Bell:  
+Now, it's not your absolute belief, but your kind of assessment, right?
 
 [00:18:35] Stephen Rorke:  
 Well, yeah, let's just say it's so assailable or can be so easily deconstructed at the evidential level that the tapes themselves appear to be a hoax. Now, what I left hanging out there was the notion that there still remains some high strangeness around the strange story of Spiricom, and that simply all cannot be explained away by one man hoaxing tapes. And that's why I thought it would be an interesting conversation to have, really, where we were to explore the implications of further study that kind of came out of this conclusion about the hoax tapes. That could be everything from you know what does this say about our modern day cult of techno mediumship? You know the folks with the boxes and the and all this doing the similar kind of exploration in ITC, which is instrumental transcommunication, and a subset of ITC, which is EVP or electronic voice phenomenon.
@@ -352,7 +358,7 @@ Yes, I just repeated that there for effect, obviously. We also have Dr. Tony Phi
 I am too. Now this seems a matter of pure science to me. We knew at the time how much radiation they were taking, based on the activity on the sun. We know, basically, I believe, how much is going to be taken in a trip through the you know the Van Allen belt. So this should be not a matter of controversy. This should be a matter of simple science, or maybe not so simple, but science, right?
 
 [01:05:41] Stephen Rorke:  
-Yeah. Well, yeah. It should be. It should be because we have the issue of you're correct. It could be tracked back to rem per hour, and you know the facts are all you need is 500 rem and you're dead, and we were looking at a total dose of 1,800 rem from a single flare alone. That number triples if you consider traveling through the Van Allen belts, even at its weakest point. And all of these facts and figures are, in fact, delineated in Rene's book.
+Yeah. Well, yeah. It should be. It should be because we have the issue of you're correct. It could be tracked back to rem per hour, and you know the facts are all you need is 500 rem and you're dead, and we were looking at a total dose of 1,800 rem from a single flare alone. That number triples if you consider traveling through the Van Allen belts, even at its weakest point. And all of these facts and figures are, in fact, delineated in Rene's book. So-
 
 [01:06:18] Art Bell:  
 1,800 rem. So we should have at least we should have had a bunch of dead bodies.
@@ -742,10 +748,28 @@ Also, I had a couple related questions with the same some of the same arguments 
 Of course, yes.
 
 [01:42:25] Caller 4 (David):  
-Okay.
+Oh-
 
 [01:42:25] Stephen Rorke:  
-I guess I wouldn't know. I don't know why you're in that camp. This is not about Bigfoot, but okay. Okay. Well, walking me through some path. If I say enough yeses, I've got to say yes to the next thing you say. I would add now then that I don't know much about Bigfoot. I'm not really curious about that. The discussion is not about Bigfoot, and I don't know how many people were involved in a conspiracy, if there was one. What I do know is that if there were a parallel space program, and we did go to the moon under a different set of technical circumstances, it would have been wise to publicize the method that you told everyone you were going to the moon via. And as far as the number goes, I have no idea how many people would have known, or if they did know, I don't know.
+I guess I wouldn't know. I don't know why you're putting me in that camp.
+
+[01:42:28] Caller 4 (David):  
+Okay.
+
+[01:42:29] Stephen Rorke:  
+This is not about Bigfoot, but okay.
+
+[01:42:30] Caller 4 (David):  
+Okay, well-
+
+[01:42:31] Stephen Rorke:  
+You seem to be walking me through some path. If I say enough yeses, I've got to say yes to the next thing you say.
+
+[01:42:36] Caller 4 (David):  
+No-
+
+[01:42:36] Stephen Rorke:  
+I would add now then that I don't know much about Bigfoot. I'm not really curious about that. The discussion is not about Bigfoot, and I don't know how many people were involved in a conspiracy, if there was one. What I do know is that if there were a parallel space program, and we did go to the moon under a different set of technical circumstances, it would have been wise to publicize the method that you told everyone you were going to the moon via. And as far as the number goes, I have no idea how many people would have known, or if they did know, I don't know.
 
 [01:43:10] Art Bell:  
 It could have been a large number, but one would imagine, if you're imagining the whole thing was a hoax, that it would have been a small number. I mean, all of the, I suppose the controllers could have been fed false information so that they certainly believed that it was really occurring.
@@ -1012,7 +1036,19 @@ And for the doctor, I wish I knew more about this topic, but I was just wonderin
 Okay. First, Rene was a didact, like a self-taught guy. He had a folksy kind of way about him, and I think he might have even been insulted if you called him Doctor Rene. So just keep that in mind. And this is not a cop-out. I don't know enough about what you're asking to answer intelligently, but I know this much. I'm thumbing through the pages now, and it's covered in here somewhere. It's a very comprehensive approach. I just don't. Rather than fake it, I'm just going to tell you I don't know enough about it. I apologize.
 
 [02:13:09] Art Bell:  
-Okay, good enough. No, that's good enough. Thank you very much. I understand the difficulty of present. You know, presenting somebody else's research, it is very difficult, and he would be able, were he here, I'm sure he'd be able to just simply rattle it off, and boom, you'd get a quick answer. So everybody, bear in mind that Doctor Rorke is presenting somebody else's research, and that's a very difficult thing to do. And also, you're not a person who's saying, "Look, we absolutely did not go to the moon." You're saying, "I'm presenting this research. I'll do the best I can, but here it is." Right?
+Okay.
+
+[02:13:09] Caller 11 (Tim):  
+Can-
+
+[02:13:09] Art Bell:  
+Good enough.
+
+[02:13:10] Caller 11 (Tim):  
+Can I-
+
+[02:13:10] Art Bell:  
+No, that's good enough. Thank you very much. I understand the difficulty of present- you know, presenting somebody else's research, it is very difficult, and he would be able, were he here, I'm sure he'd be able to just simply rattle it off, and boom, you'd get a quick answer. So everybody, bear in mind that Doctor Rorke is presenting somebody else's research, and that's a very difficult thing to do. And also, you're not a person who's saying, "Look, we absolutely did not go to the moon." You're saying, "I'm presenting this research. I'll do the best I can, but here it is." Right?
 
 [02:13:46] Stephen Rorke:  
 Yes, you're correct, and there's every reason to ask these questions about these anomalies and in the record of all sorts, the photographic record and the like, because again, it serves ultimately an organizational purpose for our country. These troublemakers, these contrarians, they ask the tough questions, which ultimately will demand the truth.
@@ -1021,10 +1057,10 @@ Yes, you're correct, and there's every reason to ask these questions about these
 Very quickly, Steve in Costa Mesa, you're on the air with Dr. Rorke.
 
 [02:14:10] Caller 12 (Steve):  
-Oh, good evening, hi, Art and Dr. Rorke. I've been listening to the show and when it first opened, I thought, boy, I wish I could have met Dr. Rene or is it Rene? But because the reason I'm calling is because I worked for a studio in 1969 that owned the color lab that did all the still work that came back from the moon, and that same studio also owned an optical house, in other words, a place to do special effects with film. And I remember the names of everybody and I remember the names of the companies, but I wouldn't want to say them over the air because I might get a million phone calls. I don't know.
+Oh, good evening, hi, Art and Dr. Rorke. I've been listening to the show and when it first opened, I thought, boy, I wish I could have met Dr. Rene or is it Rene? But because the reason I'm calling is because I worked for a studio in 1969 that owned the color lab that did all the still work that came back from the moon, and that same studio also owned an optical house, in other words, a place to do special effects with film. And I remember the names of everybody and I remember the names of the companies, but I wouldn't want to say them over the air because they might get a million phone calls. I don't know. But if-
 
 [02:14:58] Stephen Rorke:  
-But I wouldn't do that.
+Yeah, I wouldn't do that.
 
 [02:14:59] Caller 12 (Steve):  
 If you wanted to know, I could give you my phone number, or off the, you know, off the air here.
@@ -1183,7 +1219,13 @@ Well, first I don't recall anything about questioning the light surrounding the 
 We've received incomplete answers to a lot of very good questions, and so that makes it - even if I still think we went to the moon, and I do - a legitimate topic of inquiry, Doctor Rorke. I want to thank you. You're saying that this book now not very many copies left on Amazon? Is that correct?
 
 [02:34:31] Stephen Rorke:  
-No, it's actually being sold through a buy it now on eBay, or they could email me through the `www.ralphrene.com` site. And folks should you know do their own research. There's plenty of great sites out there. Jarrah White is an individual on YouTube doing some pretty cool presentations about anomalies in the photographic record. Quite interesting.
+No, it's actually being sold through a buy it now on eBay, or they could-
+
+[02:34:35] Art Bell:  
+eBay. Okay. Sorry.
+
+[02:34:35] Stephen Rorke:  
+Email me through the `www.ralphrene.com` site. And folks should you know do their own research. There's plenty of great sites out there. Jarrah White is an individual on YouTube doing some pretty cool presentations about anomalies in the photographic record. Quite interesting.
 
 [02:34:53] Art Bell:  
 No, you did a pretty cool presentation this night yourself. So-

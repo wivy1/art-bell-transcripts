@@ -293,13 +293,13 @@ I don't think they will. And here's the beauty of the situation. In fact, I was 
 No, no, I don't need to. I'm sure you're telling the truth.
 
 [00:32:51] Steven M. Greer:  
-I mean, it's astonishing. And I said, "Yes, sir, that's correct." But if you'll hold the hearings, I have 450 deep throats that will come with evidence, with documents, with testimony firsthand, and you don't need to be put in the loop because I will put you in the loop. Now, one of my problems, personally, is I'm sitting around carrying around what 450 of these guys know, and we would love to be able to have this live televised open hearing in Congress, but they're going to have to hear from not a few hundred, but tens of thousands of their constituents.
+I mean, it's astonishing. And I said, "Yes, sir, that's correct." But if you'll hold the hearings, I have 450 deep throats that will come with evidence, with documents, with testimony firsthand, and you don't need to be put in the loop because I will put you in the loop. Now, one of my problems, personally, is I'm sitting around carrying around what 450 of these guys know, and we would love to be able to have this live televised open hearing in Congress, but they're going to have to hear from not a few hundred, but tens of thousands of their constituents. That's why everyone-
 
 [00:33:25] Art Bell:  
 It's really hard to get somebody to write a letter. You know that
 
 [00:33:29] Steven M. Greer:  
-It is, but see, now that we have this set up on the internet with this automated fax system, they don't even have to write it. The letter's already written. They can change it a little bit, but their address in, hit a button, bam, no expense to them, it's sent right to the office. There's no excuse now. See, we have people who put up the money, so we can do this. So there's no excuse for someone not to. Anyone who has access to an internet, which is everybody in America, wants to go to a public library and get on the internet. Can send a fax to both of their members of the Senate and their congressman and to the president.
+It is, but see, now that we have this set up on the internet with this automated fax system, they don't even have to write it. The letter's already written. They can change it a little bit, put their address in, hit a button, bam, no expense to them, it's sent right to the office. There's no excuse now. See, we have people who put up the money, so we can do this. So there's no excuse for someone not to. Anyone who has access to an internet, which is everybody in America, wants to go to a public library and get on the internet. Can send a fax to both of their members of the Senate and their congressman and to the president.
 
 [00:33:59] Art Bell:  
 Well, aside from being on my program, which is pretty good exposure to a certain group of people, at least a pretty good group of people, you've got to build a gigantic grassroots kind of movement. Do you think that the campaign for disclosure roadshow is going to get that done?
@@ -388,8 +388,8 @@ Well, I guess I'm enough of a researcher and I guess you want to call it scienti
 [00:47:27] Art Bell:  
 Well, you know, you see a lot of daughters and sons of movie stars, television stars, but mostly movies, and inevitably they're into the movies and they're quite good. And you, I often wonder if it really is the genetics, you know, or if it's just the fact that mom or dad has the ins. And you know, there's that early acting school, and you know, all the rest of it.
 
-[00:47:51] Sylvia Browne:  
-It's probably part and parcel. You know, it's sort of like a Heinz 57 variety that a little bit here and environmental here, and the genetics here, and the predisposition of allowing it to be mixed all together, and you know, it probably does come out as that.
+[00:47:49] Sylvia Browne:  
+It's proba- Yeah. Absolutely. It's probably part and parcel. You know, it's sort of like a Heinz 57 variety that a little bit here and environmental here, and the genetics here, and the predisposition of allowing it to be mixed all together, and you know, it probably does come out as that.
 
 [00:48:10] Art Bell:  
 I have a lot of really prophetic dreams. I have well,
@@ -965,10 +965,22 @@ Yeah. Yeah.
 So that's interesting. A past life, then.
 
 [01:19:47] Sylvia Browne:  
-Yes, and even you see, I say to people, it doesn't matter if you don't believe it. I've had enough detractors who say, I say, okay, but what do you have to lose? Just try it. You know, I mean, if you try it, what you know, what have you lost? What three minutes a night? You go to bed and you surround yourself with a white light and you say, look, what? Because God knows we take in enough negativity in a day time. In one day, what about all the lives we build up?
+Yes, and even you see, I say to people, it doesn't matter if you don't believe it. I've had enough detractors who say, I say, okay, but what do you have to lose? Just try it. You know, I mean, if you try it, what you know, what have you lost? What three minutes a night? You go to bed and you surround yourself with a white light and you say, look, what? Because God knows we take in enough negativity in a day time.
+
+[01:20:14] Art Bell:  
+Mm.
+
+[01:20:14] Sylvia Browne:  
+In one day, what about all the lives we build up?
 
 [01:20:17] Art Bell:  
-That's true. We do. We take in a lot of negativity during one day. Yeah, absolutely, a lot of it. Sure, life is full of it. You know, it's full of challenges and negativity, and it's your challenge to get through it.
+That's true. We do. We take in a lot of negativity during the day.
+
+[01:20:22] Sylvia Browne:  
+In one day.
+
+[01:20:22] Art Bell:  
+Yeah, absolutely, a lot of it. Sure, life is full of it. You know, it's full of challenges and negativity, and it's your challenge to get through it.
 
 [01:20:30] Sylvia Browne:  
 And you could be the happiest person in the world, and walk around as a sponge and absorb it from somebody else, and you don't even know you've got it.

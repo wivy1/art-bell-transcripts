@@ -2015,7 +2015,7 @@ Okay, all right. Hi. You just hit the jackpot, Art. I was one of the few first p
 Hey.
 
 [02:39:20] Caller 11:  
-How are you? I don't know if you read my publication before, but you know, I find it strange, and I'm glad that you're doing what you do here tonight and getting the message out to people because I find it strange that George's show doesn't have as much of this going on. I hope, Art, that maybe you can get with them to do that. I have close to 100 speakers that, like Sasha Shulgin. I'm sure you're familiar with Sasha's work.
+How are you? I don't know if you read my publication before, but you know, I find it strange, and I'm glad that you're doing what you do here tonight and getting the message out to people because I find it strange that George's show doesn't have as much of this going on. I hope, Art, that maybe you can get with them to do that. I have close to 100 speakers that, like Sasha Shulgin. I'm sure you're familiar with Sasha's work. People like-
 
 [02:39:46] Art Bell:  
 Well, it's a fascinating area. I'm sure George will get intrigued and explore this area. It's one of life's mysteries. So sure.
@@ -2104,11 +2104,26 @@ First, I'm sorry to interrupt, but first, how did you ingest it? Did you use fre
 [02:45:51] Daniel Pinchbeck:  
 I use dried leaves with 10x extract, and I also took it as a liquid version.
 
+[02:46:00] Art Bell:  
+Hmm.
+
 [02:46:00] Caller 13:  
 Oh, interesting.
 
 [02:46:03] Daniel Pinchbeck:  
-And you know the thing about salvia. Salvia divinorum is a herb from the Mazatec Indians, and it's a very strange and interesting plant. It only grows in a handful of they only found it in a handful of shamanic gardens. There, it doesn't produce seeds usually. It's a cultigen. Anyway, it's just everything about it is very magical and kind of wonderful, and the experience that one has when one takes it is kind of like just a kind of orthogonal kind of experience of a different time and space, kind of coming at you from a different angle, and also often a sense of a strong presence. Often people describe it as a kind of feminine presence. Some people who have more visual hallucinations than I did see kind of like female presences in a garden or in a forest. It seems to be a substance that you know when people smoke it, you know, strong extract of it, they often have very like once again kind of freak out DMT style experiences, which is once again like nice as kind of psychic bungee cord jumping, but it also seems there's the potential for real healing and beneficial experiences. You know, if we were to learn a little bit more about how the Mazatecs treated the plant, or you know, one could say held the medicine.
+And you know the thing about salvia. Salvia divinorum is a herb from the Mazatec Indians, and it's a very strange and interesting plant. It only grows in a handful of they only found it in a handful of shamanic gardens. There, it doesn't produce seeds usually. It's a cultigen. Anyway, it's just everything about it is very magical and kind of wonderful.
+
+[02:46:24] Art Bell:  
+Huh.
+
+[02:46:24] Daniel Pinchbeck:  
+And the experience that one has when one takes it is kind of like just a kind of orthogonal kind of experience of a different time and space, kind of coming at you from a different angle, and also often a sense of a strong presence.
+
+[02:46:40] Caller 13:  
+Yeah.
+
+[02:46:40] Daniel Pinchbeck:  
+Often people describe it as a kind of feminine presence. Some people who have more visual hallucinations than I did see kind of like female presences in a garden or in a forest. It seems to be a substance that you know when people smoke it, you know, strong extract of it, they often have very like once again kind of freak out DMT style experiences, which is once again like nice as kind of psychic bungee cord jumping, but it also seems there's the potential for real healing and beneficial experiences. You know, if we were to learn a little bit more about how the Mazatecs treated the plant, or you know, one could say held the medicine.
 
 [02:47:19] Caller 13:  
 Very interesting. Thank you.

@@ -508,10 +508,28 @@ Yeah, yeah, you should. And another thing too, we've got some information tonigh
 So where are they?
 
 [00:35:39] Caller 5:  
-They're in Libya, Syria, and the other countries, Lebanon, around there. That's where they're sitting. And anyway, I thought those were
+They're in Libya, Syria, and the other countries, Lebanon, around there. That's where they're sitting.
+
+[00:35:44] Art Bell:  
+Mm.
+
+[00:35:44] Caller 5:  
+And anyway, I thought those were so important.
 
 [00:35:47] Art Bell:  
-So. Well, if they actually had weapons of mass destruction, and they knew we were massing and preparing to attack, then why hide them? Why would you take your best weapon and hide them instead of using them?
+Well, if they actually had weapons of mass destruction, and they knew we were massing and preparing to attack, then why hide them? Why would you take your best weapon-
+
+[00:35:58] Caller 5:  
+Don't ask me.
+
+[00:35:58] Art Bell:  
+And hide them-
+
+[00:35:59] Caller 5:  
+I don't-
+
+[00:36:00] Art Bell:  
+Instead of using them?
 
 [00:36:01] Caller 5:  
 I don't know. This minister he had on his program night, and he was furious. He said, "You people have been lying." He said they had them the whole time.
@@ -1273,13 +1291,13 @@ That is right. Three to four hours before the events unfolded, there began to be
 Yes.
 
 [01:25:06] Dean Radin:  
-Now, which leads us-we probably won't make it because of the time right now. But
+Now, which leads us-we probably won't make it because of the time right now. But when we come back-
 
 [01:25:11] Art Bell:  
-To questions of time, actually.
+To questions of time, actually, right?
 
 [01:25:13] Dean Radin:  
-Right.
+Yes.
 
 [01:25:13] Art Bell:  
 Yes.

@@ -218,13 +218,13 @@ Yeah. So he says that they, you know, most of the common story is that they're l
 Sure.
 
 [00:35:00] Tobias McGriff:  
-So they've been riding around all afternoon trying to do it, and Fred said they weren't able to get anybody to join. So President Carter says, you know, Jimmy at the time, he says he wanted to go back to the cafeteria because there was a woman in town that was famous for her fried chicken, so he wants to make sure they get back in time to do that. So they go back to the cafeteria, and they're starting to walk in the door. Everyone else is already in there, and they look to the east, and they see this large object about 2 or 3 miles off the ground. He says that it was changing colors. It looked to be luminous, not solid, but it moved with the characteristics of a solid, which is to say, you know, a liquid will, I guess, slosh around. Might be the best word to use, but he said it was moving like a solid, but it was built like a liquid. It was changing colors. He said it stayed there for about 10 minutes, which does line up with what President Carter has said throughout the years. He said we were transfixed looking at this thing. And you know, President Carter has said you know he's given a couple of different numbers as far as how many people were standing on those steps looking at this object. And Fred said that there were less than 10, and they were going in there trying to get people to come out and look at this thing, and no one came out there to see. It was just-
+So they've been riding around all afternoon trying to do it, and Fred said they weren't able to get anybody to join. So President Carter says, you know, Jimmy at the time, he says he wanted to go back to the cafeteria because there was a woman in town that was famous for her fried chicken, so he wants to make sure they get back in time to do that. So they go back to the cafeteria, and they're starting to walk in the door. Everyone else is already in there, and they look to the east, and they see this large object about 2 or 3 miles off the ground. He says that it was changing colors. It looked to be luminous, not solid, but it moved with the characteristics of a solid, which is to say, you know, a liquid will, I guess, slosh around. Might be the best word to use, but he said it was moving like a solid, but it was built like a liquid. It was changing colors. He said it stayed there for about 10 minutes, which does line up with what President Carter has said throughout the years. He said we were transfixed looking at this thing. And you know, President Carter has said you know he's given a couple of different numbers as far as how many people were standing on those steps looking at this object. And Fred said that there were less than 10, and they were going in there trying to get people to come out and look at this thing, and no one came out there to see. It was just the people-
 
 [00:36:20] Art Bell:  
 What?
 
 [00:36:21] Tobias McGriff:  
-No one came out there to see.
+No one came out there to see. They- I don't know-
 
 [00:36:23] Art Bell:  
 That's impossible to believe. I mean, if you run in and say, "My God, a UFO!" People move.
@@ -476,16 +476,16 @@ And now, what year was that? Because you, in my life, you catapulted it onto the
 Okay. You know, I've got to go back and research it. I mean, I had been on the mid-'80s, and what date that was, somebody will have to tell me. I don't remember. It was, you know, it sort of morphed into it slowly, so there was no exact date when it happened. When I did that show with John Lear, the reaction was incredible, and I was working at the time for some very, very conservative people who owned that radio station, and when they heard me start talking to John Lear and about UFOs and all the rest of it, they became apoplectic. I mean, there was just no consoling them. You just can't do it, and I went ahead and did it anyway. Almost got fired, and so I began slowly integrating more and more of it in. And I would end up, you know, like going to the principal's office, in the boss's office, getting reamed out until the first survey came in, and we were number one by such a large margin that everything else was hardly even mentioned in terms of other radio stations. That's how popular it was. And you are going to ask me for a date. I it was a rolling affair. So,
 
 [01:15:47] James Fox:  
-Well, it was a very exciting time for me. And if it wasn't for a handful of people like yourself, I wouldn't have done what I ended up doing, because that piqued my interest at a time. It's sort of an influential time in my life, and I produced. I was very fascinated with your nighttime radio, and I listened to you all the time. And there was an exciting, very exciting time. You know, it was approaching the 50th anniversary of the Roswell incident. We had, I remember, you had all kinds of exciting whistleblowers coming on board. It was a really, really exciting time, and I got involved with decided to make my first film on the subject of UFOs. And I remember, my father's a mainstream journalist, and him just saying, "Son, what are you doing? Like, don't waste your life. There's nothing to it. It's a dead end road. My God, please reconsider."
+Well, it was a very exciting time for me. And if it wasn't for a handful of people like yourself, I wouldn't have done what I ended up doing, because that piqued my interest at a time. It's sort of an influential time in my life, and I produced. I was very fascinated with your nighttime radio, and I listened to you all the time. And there was an exciting, very exciting time. You know, it was approaching the 50th anniversary of the Roswell incident. We had, I remember, you had all kinds of exciting whistleblowers coming on board. It was a really, really exciting time, and I got involved with decided to make my first film on the subject of UFOs. And I remember, my father's a mainstream journalist, and him just saying, "Son, what are you doing? Like, don't waste your life. There's nothing to it. It's a dead end road. My God, please reconsider it."
 
 [01:16:39] Art Bell:  
-Oh,
+Oh, sounds just like-
 
 [01:16:40] James Fox:  
 He actually had-
 
 [01:16:40] Art Bell:  
-My boss. You know, back there sounds just like my boss.
+My boss, you know, back there. Sounds just like my boss.
 
 [01:16:44] James Fox:  
 Yeah, and he was saying this to me, and I tell you, I'm a Taurus, very stubborn person, and you know, the more resistance I got, the more I said, "I'll show you," you know. And then I had letters from the different family members from abroad, and they were, "Please reconsider what you're doing. It's a dead end street. There's nothing to it." And anyway, long story short, I produced my first documentary called UFOs: 50 Years of Denial?, and I sold it to Discovery Channel, and I thought that was it for me. I was really excited, and you know, it did fairly well, and you had me on very, very briefly, I think in '97 or '98 or something, right around there. Very, it was like a 15-minute call in thing, and you talked a little bit about it. But any case, and then I thought I'd never do another UFO film again. I just I thought I could have been there, done that, and then I don't know. I wanted to bore you death with the rest of the details, but I got invited to go to Russia, and it sort of it just sort of escalated from there, and it kept. And every time I said I'm not doing another film, I did another film. And each time it got better, and I got better access to witnesses, and that's how it all came about. I didn't really have a plan on 20 years later being still making documentaries on UFOs, but here we are.
@@ -1016,10 +1016,10 @@ I think they-
 Tobias, you go.
 
 [02:28:28] Tobias McGriff:  
-Well, I do think they are connected. I mean, because we're using the same terms. I mean, we're talking about working, oftentimes with you know light and energy and dimensions and you know things that are impossible for us, very you know easy for them. And I and that's why one of the reasons I've kind of made the transition into looking you know at all things strange, if you will, because I think if we if I get pigeonholed into trying to explain all these events away as being just strictly paranormal or strictly metal craft, you know off planet metal craft, I think I'm going to miss the big picture. And so I'm trying to take a body of evidence from all these different perspectives, hearing what everybody has to say, and then trying to come up with a theory, and it's an early work for me, so I don't have many conclusions. But I do have that hunch that was enough to get me involved in multiple genres to try to dig a little deeper. And because the explanations that are being given, I mean, just going back to Varginha, you know, for a moment, they eventually tried to pawn off that creature as being a homeless person that had lived in Varginha. I mean-
+Well, I do think they are connected. I mean, because we're using the same terms. I mean, we're talking about working, oftentimes with you know light and energy and dimensions and you know things that are impossible for us, very you know easy for them. And I and that's why one of the reasons I've kind of made the transition into looking you know at all things strange, if you will, because I think if we if I get pigeonholed into trying to explain all these events away as being just strictly paranormal or strictly metal craft, you know off planet metal craft, I think I'm going to miss the big picture. And so I'm trying to take a body of evidence from all these different perspectives, hearing what everybody has to say, and then trying to come up with a theory, and it's an early work for me, so I don't have many conclusions. But I do have that hunch that was enough to get me involved in multiple genres to try to dig a little deeper. And because the explanations that are being given, I mean, just going back to Varginha, you know, for a moment, they eventually tried to pawn off that creature as being a homeless person that had lived in Varginha. I mean, they were- I think they-
 
-[02:29:43] James Fox:  
-That I hadn't heard.
+[02:29:43] Art Bell:  
+That I hadn't heard. I didn't hear that.
 
 [02:29:44] Tobias McGriff:  
 What did they? Do you know what they called him, James, like little Louis or something like that, Luis or something like that? But yeah, they were trying. That became like the explanation. It's as ridiculous as the overalls hanging on a clothesline.
@@ -1544,7 +1544,7 @@ Okay, because I guess you know it's really getting swamped, and those who can't 
 Well, James had mentioned he wished he had this and that. If he wants to, if he has some stuff, we'll put that up there, and we can make it even a little bigger than it is as the days go by.
 
 [03:03:44] Art Bell:  
-Sounds.
+Sounds good to me.
 
 [03:03:44] James Fox:  
 I'd be delighted to do that. And guys, it's called the TR dash three B. The number three B as in boy, and it's supposed to be some sort of you know super secret Air Force spy plane. But check it out on the internet. Just go Google.

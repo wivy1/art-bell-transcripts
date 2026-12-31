@@ -134,7 +134,13 @@ Every day the snake does not scurry away from me.
 And it makes you think what?
 
 [00:15:13] Caller 2:  
-It makes me think that it's a sign or an omen, and I don't understand. After 50 years roaming through swamps.
+It makes me think that it's a sign or an omen.
+
+[00:15:17] Art Bell:  
+Hmm.
+
+[00:15:17] Caller 2:  
+And I don't understand. After 50 years roaming through swamps.
 
 [00:15:27] Art Bell:  
 Perhaps, sir, it is the reincarnated collective soul of all those you killed while hunting.
@@ -197,10 +203,7 @@ That's-
 Good evening.
 
 [00:17:01] Art Bell:  
-Good evening.
-
-[00:17:02] Art Bell:  
-It's very kind. Thank you. I've been- You know, when I sat down in front of the mic tonight, I realized, my God, I've done this a lot of times. Actually, all of my adult life, I've been in front of a microphone. It sort of sunk in, you know, as I sat down tonight, and that's okay. It's been great. First-time caller line. You have achieved being on the air. Hello.
+Good evening. It's very kind. Thank you. I've been- You know, when I sat down in front of the mic tonight, I realized, my God, I've done this a lot of times. Actually, all of my adult life, I've been in front of a microphone. It sort of sunk in, you know, as I sat down tonight, and that's okay. It's been great. First-time caller line. You have achieved being on the air. Hello.
 
 [00:17:26] Caller 4 (Brandon):  
 Well, hello, Art. You've got Brandon out here in North Carolina.
@@ -1940,10 +1943,22 @@ And I wanted to call, and all this talk is making me think about my dreams. I ha
 Huh.
 
 [02:05:35] Caller 16 (Vivian):  
-Looking at each other directly in the eye, knowing that we just dreamt the same exact thing, hearing my voice in each other's head when we woke up, and I don't sing, but I've always wanted to. And I just that made me think of it.
+Looking at each other directly in the eye, knowing that we just dreamt the same exact thing, hearing my voice in each other's head when we woke up.
+
+[02:05:44] Art Bell:  
+Mm-hmm.
+
+[02:05:44] Caller 16 (Vivian):  
+And I don't sing, but I've always wanted to. And I just that made me think of it.
 
 [02:05:49] Art Bell:  
-Global consciousness. Well, no, I don't know if it's the same thing. I don't know if it's global consciousness, but it is—I guess it might be part of that Love Study you talked about.
+Okay, well-
+
+[02:05:49] Caller 16 (Vivian):  
+Global consciousness.
+
+[02:05:50] Art Bell:  
+Well, no, I don't know if it's the same thing. I don't know if it's global consciousness, but it is—I guess it might be part of that Love Study you talked about.
 
 [02:05:59] Dean Radin:  
 Yeah, I would call that entangled minds.
@@ -2129,16 +2144,22 @@ That's true.
 If it's not controlled, it may have a powerful emotional effect on me. But unfortunately, I'm also trained as a psychologist, and I understand there are lots of ways that we fool each other, so and fool ourselves.
 
 [02:13:58] Art Bell:  
-Well, it's true, but all of this is being nailed down scientifically, using scientific methods all the way.
+Well, it's true, but all of this is being nailed down scientifically, using scientific methods-
+
+[02:14:04] Dean Radin:  
+Right.
+
+[02:14:04] Art Bell:  
+All the way.
 
 [02:14:05] Dean Radin:  
 Yep.
 
 [02:14:06] Art Bell:  
-Okay. First-time caller line, you're on the air with Dean Radin.
+Okay. First-time caller line, you're on the air with Dean Radin. Hi.
 
 [02:14:09] Caller 19 (John):  
-Hi. Yeah. Hi. This is John from Los Angeles.
+Yeah. Hi. This is John from Los Angeles.
 
 [02:14:11] Art Bell:  
 Yes, sir.

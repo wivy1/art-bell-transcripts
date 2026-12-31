@@ -357,7 +357,13 @@ Right.
 The trouble is that the Hebrew is ambiguous. It may not say assassin will assassinate. It may say Yitzhak Rabin will assassinate someone else. I've seen rabbinic forums where this is being discussed. So even though I don't have great expertise in the Hebrew language, I know that unless there's no vowels present when they take these patterns, unless you vowelize them, you can't read them unambiguously. So in many cases, such the one with regarding Rabin, they really aren't finding anything at all, and you certainly couldn't find it before it happened.
 
 [00:44:21] Art Bell:  
-So you're saying never noticed such a thing. In order for it to say Rabin, they've got to add vowels.
+So you're saying, in order-
+
+[00:44:21] Stan Tenen:  
+Never notice such a thing.
+
+[00:44:23] Art Bell:  
+In order for it to say Rabin, they've got to add vowels.
 
 [00:44:26] Stan Tenen:  
 Well, you would think they would, but they don't. They spell in modern Hebrew. The people understand the language and the conventions well enough that you can usually interpolate something you're familiar with. But in Biblical Hebrew, you can't do that. In fact, one of the major differences between Judaism, Christianity, and Islam is over how to read the fine levels of meaning of a text, depending on how you vowelize.
@@ -405,13 +411,19 @@ If there is a change and somebody understands there are checksums, you will unde
 That's right. That this isn't checksum per se, but it has the same function. At least that's what the academics who are looking at this data are saying. What I'm saying is that both of these groups have jumped the gun, and that in fact, statistical science is based on having a model. They don't. Neither group has a model of how these codes are come into being, what they're doing, and so they're sort of shooting in the dark and finding things that have high statistical probabilities or low probabilities, and therefore they're thinking they're special, but they can't sort coincidences from really important discoveries.
 
 [00:46:34] Art Bell:  
-So you're saying number one of that. You're saying Drosnin is wrong.
+So you're saying-
+
+[00:46:34] Stan Tenen:  
+So that's number one effect.
+
+[00:46:35] Art Bell:  
+You're saying Drosnin is wrong.
 
 [00:46:37] Stan Tenen:  
-I'm his conclusions.
+I'm saying he-
 
 [00:46:38] Art Bell:  
-His conclusions, based on the undisputed statistical information, are incorrect.
+His conclusions, his conclusions, based on the undisputed statistical information, are incorrect.
 
 [00:46:45] Stan Tenen:  
 Yeah, I'm saying in general, just about everyone's conclusions so far have been incorrect because people have been jumping the gun on the conclusions. They've been taking the raw data that says yes, there really are patterns, and they've been sorting that data in a way that makes their case look good, better than they should. Not they're not being good scientists. They're being biased.
@@ -440,7 +452,13 @@ Okay.
 [00:48:31] Stan Tenen:  
 If you assume that with the aid of modern computers, we're the first people to have ever discovered these patterns, then you have to assume that the rabbis couldn't have rigged this in any way, that there couldn't be any cheating, that this has got to be prophetic. But if you make the assumption that sages in past ages, before the Inquisitions, before some of the bad things of history have happened, knew about these patterns, then of course you have to explain how they could have done it, and I can explain that very simply. If you assume they did know the patterns, then giving a rabbi a name based on his birthday that you already knew was correlated in the Torah would be a way of honoring the child and honoring the Torah, and that could easily have happened. There are many possible explanations for these correlations if you assume the patterns were previously known. Neither of the groups doing the research are making that assumption. Both the academic and the rabbinic scholars are rather, I would say, and I use this with all due respect, arrogantly assuming that only us modern folks are smart enough to have found these sophisticated patterns, now let me explain why that's not true. These patterns are utterly obvious to the naked eye if you understand how coding was done and how texts were produced in the ancient world and what science was used for in the ancient world.
 
-We know that people were studying planetary cycles in the ancient world and the sky and the motion of the planets and the stars and the constellations. We know they were doing this not only because they wrote about it, but because they had accurate calendars. Right. Okay. So that's a technology that they were interested in, that was vital to their survival. They knew about. We also know that they had other technologies that are perennial in human history. We know that Egypt, for instance, was and always has been known for its textiles. We know that ancient peoples wove things and were very good at weaving things: weaving cloth, weaving baskets, even weaving maps. Polynesians and Micronesians still weave tidal and star maps and are able to navigate.
+We know that people were studying planetary cycles in the ancient world and the sky and the motion of the planets and the stars and the constellations. We know they were doing this not only because they wrote about it, but because they had accurate calendars.
+
+[00:50:04] Art Bell:  
+Right.
+
+[00:50:04] Stan Tenen:  
+Okay. So that's a technology that they were interested in, that was vital to their survival. They knew about. We also know that they had other technologies that are perennial in human history. We know that Egypt, for instance, was and always has been known for its textiles. We know that ancient peoples wove things and were very good at weaving things: weaving cloth, weaving baskets, even weaving maps. Polynesians and Micronesians still weave tidal and star maps and are able to navigate.
 
 [00:50:32] Art Bell:  
 Yes.
@@ -449,10 +467,10 @@ Yes.
 So we know weaving technology, knotting, and braiding and embroidering were big time. Making carpets, making clothing, in fact, keeping records in terms of tapestries. A minstrel might embroider into their clothing the reminders for how to sing their songs or what they were teaching people. People didn't have books; they had clothing.
 
 [00:50:53] Art Bell:  
-So you're suggesting that these codes were woven. They were woven.
+So you're suggesting that these codes were woven?
 
 [00:50:57] Stan Tenen:  
-And you look at these letter skip patterns. You're looking at, for all intents and purposes, a Navajo rug, where the skip patterns are simply there because the text was woven. And if you examine the form of the loom of the I don't know what you call it. I'm not a weaving person. If you look at the frame that was used to hold this weaving, it turns out to be you're looking at the patterns in the heavens, the motions, the cyclical motions of the stars and the planets and the constellations. Literally weave what mathematicians now call torus knots, but they weave them on the temples of the heavens. And here's what's really going on. I have to back up one more step. I don't know if we have time before you have to take a break, but I'll try it.
+They were woven. And you look at these letter skip patterns. You're looking at, for all intents and purposes, a Navajo rug, where the skip patterns are simply there because the text was woven. And if you examine the form of the loom of the I don't know what you call it. I'm not a weaving person. If you look at the frame that was used to hold this weaving, it turns out to be you're looking at the patterns in the heavens, the motions, the cyclical motions of the stars and the planets and the constellations. Literally weave what mathematicians now call torus knots, but they weave them on the temples of the heavens. And here's what's really going on. I have to back up one more step. I don't know if we have time before you have to take a break, but I'll try it.
 
 [00:51:47] Art Bell:  
 No, we're doing- Go ahead.
@@ -466,7 +484,13 @@ That's all right.
 [00:52:02] Stan Tenen:  
 It is taught that when King Ptolemy ordered the Sanhedrin, the seventy rabbis, to make the first Greek translation of the Hebrew Bible, the rabbis of the time said that this was the greatest tragedy that had ever happened, even worse than the Golden Calf, because in fact the text could not be translated as it was intended to be, which meant that when you make a translation into another language, whatever coding they could be at the letter level would be lost, and so the text became understood as nothing but narratives and stories. Now I'm not going to say that these stories don't have enormous meaning in themselves. They do. People didn't make these stories up. They drew them from real history and etc. I'm not at all disputing the standard understanding of the Bible here. But I'm saying at a deeper level that translation, that Septuagint translation, defined the meaning of the Hebrew text in modern language for the first time and erased the coding at the letter level underneath for people who didn't look at the original. By the way, the Quran is supposedly not translated either to preserve happenings in it. So this may go well beyond the Jewish and Christian tradition too.
 
-And so what we have is a history that says that there was coding. We have a Kabbalistic tradition based on there being coding, and then and here's the other thing that's astonishing: these academic scholars, these religious scholars, all of whom are honorable, caring, decent people, and doing a good job, have failed to do part of their job. Because if you look at the Kabbalistic tradition, if you look at the Talmud, if you look at what the Sufis and the Christian mystics and the Jewish mystics and related traditions and peoples are saying, you find that their sacred geometry has the same numerical as are being discovered in the text. What I was talking about earlier about this model hand that generates the letters that we found by lining up the letters in Genesis. Right. That hand is exactly the same length as the skip pattern that is most common. The most common skip pattern is 49 letters, and in fact, that's exactly the length of the hand model. And so, if you were to write the Torah out on these models that we found, these cyclic models that come from the patterns in the heavens, the text would line up with these patterns in concentric bands, and you'd see them immediately.
+And so what we have is a history that says that there was coding. We have a Kabbalistic tradition based on there being coding, and then and here's the other thing that's astonishing: these academic scholars, these religious scholars, all of whom are honorable, caring, decent people, and doing a good job, have failed to do part of their job. Because if you look at the Kabbalistic tradition, if you look at the Talmud, if you look at what the Sufis and the Christian mystics and the Jewish mystics and related traditions and peoples are saying, you find that their sacred geometry has the same numerical as are being discovered in the text. What I was talking about earlier about this model hand that generates the letters that we found by lining up the letters in Genesis.
+
+[00:54:10] Art Bell:  
+Right.
+
+[00:54:11] Stan Tenen:  
+That hand is exactly the same length as the skip pattern that is most common. The most common skip pattern is 49 letters, and in fact, that's exactly the length of the hand model. And so, if you were to write the Torah out on these models that we found, these cyclic models that come from the patterns in the heavens, the text would line up with these patterns in concentric bands, and you'd see them immediately.
 
 [00:54:34] Art Bell:  
 All right. So, what then do you think this means?
@@ -995,7 +1019,13 @@ Well, look. If you find the same stuff on Mars as you find on Earth, and so in a
 Yes,
 
 [01:45:58] Stan Tenen:  
-We are them, or they are us, yes, or somebody visited both places, right?
+We are them, or they are us.
+
+[01:46:00] Art Bell:  
+Yes.
+
+[01:46:01] Stan Tenen:  
+Or somebody visited both places, right?
 
 [01:46:04] Art Bell:  
 Right.
@@ -1013,13 +1043,19 @@ Now, then you got to ask when. Well, the when becomes very sticky when you're de
 What happens when you take what you're doing now, your work now, and you look at Giza?
 
 [01:46:43] Stan Tenen:  
-Well, in fact, you put your finger on it. I was almost trying to avoid that. If you discuss the initiatory stories regarding the pyramids of Giza, yes, one you find that the pyramid is in fact the model of its own structure. The structure of the crystal of limestone, calcite, calcium carbonate, has the same natural cleavage angles as the internal buttress angles, the apex angles, the fundamental construction angles of the Cheops pyramid mimic its own crystal structure of the material it's made of. That means it potentially can be self-resonant in some sense. I'm not saying this is so. I'm saying this is potentially so. Buckminster Fuller shows a transition in the calcite molecule from an octahedral to pentagonal packing state, which he says produces a gravitational differential. If you could coherently add up gravitational displacements and incoherently add the much, much stronger electrostatic binding forces in some sort of resonant structure, and if that structure were also resonantly coupled to the Earth's surface, as the Giza Pyramid is, it is possible without breaking known laws of physics to produce a gravitational pulse, which would also produce an experience of time displacement. That would that's possible using ordinary physics. We don't think have enough time remaining to go into it. Other than to say that the geometry by which this is possible seems to be the same as the geometry in the text of Genesis.
+Well, in fact, you put your finger on it. I was almost trying to avoid that. If you discuss the initiatory stories regarding the pyramids of Giza,
+
+[01:46:52] Art Bell:  
+Yes.
+
+[01:46:53] Stan Tenen:  
+One, you find that the pyramid is in fact the model of its own structure. The structure of the crystal of limestone, calcite, calcium carbonate, has the same natural cleavage angles as the internal buttress angles, the apex angles, the fundamental construction angles of the Cheops pyramid mimic its own crystal structure of the material it's made of. That means it potentially can be self-resonant in some sense. I'm not saying this is so. I'm saying this is potentially so. Buckminster Fuller shows a transition in the calcite molecule from an octahedral to pentagonal packing state, which he says produces a gravitational differential. If you could coherently add up gravitational displacements and incoherently add the much, much stronger electrostatic binding forces in some sort of resonant structure, and if that structure were also resonantly coupled to the Earth's surface, as the Giza Pyramid is, it is possible without breaking known laws of physics to produce a gravitational pulse, which would also produce an experience of time displacement. That would that's possible using ordinary physics. We don't think have enough time remaining to go into it. Other than to say that the geometry by which this is possible seems to be the same as the geometry in the text of Genesis.
 
 [01:48:11] Art Bell:  
 All right. If anybody doubts the code basis of what we are discussing here, listen to this, folks. The code was discovered by Dr. Eli Rips. Rips, yes, one of the world's leading experts in group theory, a field of mathematics that underlies quantum physics. It has been confirmed by famous mathematicians at Harvard, Yale, and Hebrew University.
 
 [01:48:38] Stan Tenen:  
-I've spoken, it's one of them personally, and that's true.
+I've spoken to some of them personally, and that's true.
 
 [01:48:41] Art Bell:  
 It has been replicated by a senior codebreaker at the U.S. Department of Defense, it has been passed. Now it has passed. Rather now, three levels of a secular peer review at a leading U.S. math journal. So there seems to be no argument whatsoever about the code.
@@ -1139,7 +1175,13 @@ There are websites. I have this information. There are websites that have codes 
 Uh huh.
 
 [01:53:26] Caller 6 (Dan):  
-And then there's it's from Torah Soft Company, and he has search 386 professional and Bible search. Yeah, I have the soft one. Okay. Anyway, let's see. There are a couple of other people who've written books on this. One is Grant Jeffrey.
+And then there's it's from Torah Soft Company, and he has search 386 professional and Bible search.
+
+[01:53:36] Stan Tenen:  
+Yeah, I have the software.
+
+[01:53:37] Caller 6 (Dan):  
+Okay. Anyway, let's see. There are a couple of other people who've written books on this. One is Grant Jeffrey.
 
 [01:53:45] Stan Tenen:  
 That's mostly based on a misuse of the statistical material. It's not. That's not the same thing as the peer-reviewed work.
@@ -1178,7 +1220,13 @@ Right. The email address is meru1, M-E-R-U, Arabic numeral one, no spaces, at W-
 All right. Well, it has been a pleasure. In the first hour, I thought, oh, nobody's going to know what we're talking about, but we did get it out, and I do understand it, and it is indeed very profound. And I think you are not heretic.
 
 [01:57:03] Stan Tenen:  
-Well, some people, I may be, but the whole point is that we're a community of different beliefs, and we need to respect each other, and that's how we build an organic whole and live together. Indeed, what this is really about.
+Well, some people, I may be, but the whole point is that we're a community of different beliefs, and we need to respect each other, and that's how we build an organic whole and live together.
+
+[01:57:15] Art Bell:  
+Indeed.
+
+[01:57:15] Stan Tenen:  
+That's what this is really about.
 
 [01:57:16] Art Bell:  
 Thank you, my friend.

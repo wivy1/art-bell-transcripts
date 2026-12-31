@@ -122,7 +122,7 @@ Well, he claimed the X-rays didn't show any metal fragments, and of course that'
 And we should tell the audience what we have on the website tonight. And by the way, we've got a link to the original article in your newspaper, Chris. But we've got a photograph of the skull, of the hole, and of the X-ray. That's all sitting there. Go take a look, folks.
 
 [00:14:49] Christopher Ruddy:  
-And I have all of the. See how I find out about this is interesting, Art. When Cogswell comes back, he heads the training courses for the Armed Institute goes around the country giving professional conferences and slide programs. He also trains FBI agents that take special courses in homicide at the FBI Academy. For the past year, he's been showing these slides, explaining why there was strong evidence Brown was assassinated, and it was ignored and there was a cover-up to these agents of the FBI, to these professionals that he's been showing it to. And when I learned about this, I immediately called him and found out through other members that there was significant evidence. Now, I'm not saying to you and to the members of your program Brown was murdered. I am saying that there was some evidence of an apparent and that they're engaged in an immediate cover-up, and they never did the most basic thing you need to do, which is an autopsy.
+And I have all of the. See how I find out about this is interesting, Art. When Cogswell comes back, he heads the training courses for the Armed Institute goes around the country giving professional conferences and slide programs. He also trains FBI agents that take special courses in homicide at the FBI Academy. For the past year, he's been showing these slides, explaining why there was strong evidence Brown was assassinated, and it was ignored and there was a cover-up to these agents of the FBI, to these professionals that he's been showing it to. And when I learned about this, I immediately called him and found out through other members that there was significant evidence. Now, I'm not saying to you and to the members of your program Brown was murdered. I am saying that there was some evidence of an apparent gunshot and that they're engaged in an immediate cover-up, and they never did the most basic thing you need to do, which is an autopsy.
 
 [00:15:51] Art Bell:  
 An autopsy. Now, it would seem to me this is more than sufficient evidence to have the body exhumed.
@@ -506,7 +506,7 @@ Well, actually, even before that, back in the 1980s, I was looking very hard at 
 Sure.
 
 [00:56:47] Richard C. Hoagland:  
-What's ironic, of course, is that we were right about the concept of life because many years later, in 1983, I began to get involved in the potential NASA and shall we say sleight of hand regarding another environment where life might be found have been found, namely on Mars, and that was the beginning of a serious inquiry into whether there were actual photographs, photographic evidence from the Viking missions back in 1976, showing possible intelligently designed artifacts, ruins lying on the Martian surface, which for some reason the space agency had let languish in a drawer. That was some 15 years ago, and we're still going. And as you're going to hear tonight, those who are new to this network and those who have been with us, there have been some striking new developments in that very long and very complicated and very controversial investigation, which has now gone through several iterations at several major research centers around the country, SRI, the University of California Berkeley, and now of course the Independent Enterprise Mission, which I head.
+What's ironic, of course, is that we were right about the concept of life because many years later, in 1983, I began to get involved in the potential NASA photography and, shall we say, sleight of hand regarding another environment where life might be found have been found, namely on Mars, and that was the beginning of a serious inquiry into whether there were actual photographs, photographic evidence from the Viking missions back in 1976, showing possible intelligently designed artifacts, ruins lying on the Martian surface, which for some reason the space agency had let languish in a drawer. That was some 15 years ago, and we're still going. And as you're going to hear tonight, those who are new to this network and those who have been with us, there have been some striking new developments in that very long and very complicated and very controversial investigation, which has now gone through several iterations at several major research centers around the country, SRI, the University of California Berkeley, and now of course the Independent Enterprise Mission, which I head.
 
 [00:57:59] Art Bell:  
 All right. What exactly is there? What has been found?
@@ -1525,7 +1525,10 @@ But you do see that on these two hills on Mars.
 Indeed, you do, and that photograph, by the way, folks, is on my website right now. Go look. Go click on Ron Nicks' name at `www.artbell.com` and take a look for yourself. What should they specifically look for, Ron?
 
 [02:41:06] Ron Nicks:  
-Well, I'm not sure. I know exactly which image is up there. Richard can tell
+Well, I'm not sure I know exactly which image is up there.
+
+[02:41:13] Art Bell:  
+Richard, Richard can tell you.
 
 [02:41:15] Richard C. Hoagland:  
 It's the MaxEnt November 4th image.

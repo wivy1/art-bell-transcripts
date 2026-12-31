@@ -1271,7 +1271,13 @@ Well, probably you know you got to make an estimate of what fraction of- Never m
 Good lord!
 
 [01:26:10] Seth Shostak:  
-For those who care, there are at least another hundred billion galaxies, each with tens of
+For those who care, there are at least another hundred billion galaxies,
+
+[01:26:14] Art Bell:  
+Oh my God.
+
+[01:26:14] Seth Shostak:  
+Each with tens of billions of Earths.
 
 [01:26:15] Art Bell:  
 All right, that'll do it. Stay right there. We'll be right back to you.
@@ -1661,13 +1667,13 @@ Okay. I'm going to have to take your question. Can you hear him, Seth?
 I can. I can barely hear him.
 
 [01:42:51] Caller 4:  
-Okay. Okay. You know, we had those we launched those Voyager series back in the '70s, and didn't one of them have a like a disk on there about you know what the human, the mankind looks like?
+Okay. Okay. You know, we had those we launched those Voyager series back in the '70s, and didn't one of them have a like a disk on there about you know what the human, the mankind looks like and all that?
 
 [01:43:00] Art Bell:  
-And yes, we discussed that a little while ago.
+Yes, we discussed that a little while ago.
 
 [01:43:02] Caller 4:  
-You did. Okay. Did we implant put some kind of data there where to have the ETs transmit on predetermined frequencies?
+You did. Okay. Did we implant- put some kind of data in there where to have the ETs transmit on predetermined frequencies?
 
 [01:43:11] Art Bell:  
 Oh, that's an interesting question. In that data, was there any suggested contact frequency? If there wasn't, why not?

@@ -2346,10 +2346,22 @@ That was your brethren now that said that.
 What?
 
 [02:38:07] Art Bell:  
-That was your brethren that said that in the past. Scientists.
+That was your brethren that said that in the past.
 
 [02:38:10] J. Richard Gott III:  
-Scientists, yeah. Well, scientists are going to be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future, right today.
+Oh, well, oh-
+
+[02:38:11] Art Bell:  
+Scientists.
+
+[02:38:12] J. Richard Gott III:  
+You mean scientists, yeah.
+
+[02:38:13] Art Bell:  
+Right.
+
+[02:38:13] J. Richard Gott III:  
+Well, scientists can be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future, right today.
 
 [02:38:35] Art Bell:  
 Professor.

@@ -245,13 +245,22 @@ Look, the Bible in itself doesn't impress me because when we say the Bible, it's
 Right.
 
 [00:31:47] Matthew Alper:  
-Before these people even existed, you had the Greek myths, you had Hindu myths, you know the Hindu myths, you had Norse mythologies, you had all of these peoples coming up with very similar senses of that. There's something else out there. They've created a history, a whole you know genealogical tree of.
+Before these people even existed, you had the Greek myths, you had Hindu myths, you know the Hindu myths, you had Norse mythologies, you had all of these peoples coming up with very similar senses of that. There's something else out there. They've created a history, a whole you know genealogical tree of-
+
+[00:32:05] Art Bell:  
+So then you w-
 
 [00:32:05] Matthew Alper:  
-Odin gave birth to Thor, who gave birth to-
+Odin gave birth to-
 
-[00:32:08] Art Bell:  
-Yeah. So you believe them to be basically mythology?
+[00:32:06] Art Bell:  
+Okay.
+
+[00:32:06] Matthew Alper:  
+Thor, who gave birth to-
+
+[00:32:07] Art Bell:  
+Yes, yes. Yeah. So you believe them to be basically mythology?
 
 [00:32:10] Matthew Alper:  
 Yes, they're all myth. They're all equally mythologies. And we basically, because we have this component in our brain which compels us to believe in miracles and to believe in these transcendental realities and a God, we project these belief systems onto our cultural environment. We create what are called mythologies, and that's you know that's the mechanism. So again, the Christian Judeo-Christian Bible, what we call the Bible, contains no more import than any of the Bibles of the world, and they're equally manifestations of the God part of the brain.
@@ -470,7 +479,13 @@ So then, why shouldn't we imagine or suggest that you are the abnormal one? That
 Well, that's true, and it was my temporal lobe deficiency, perhaps, that allowed me to sort of see beyond the veil that that cover, you know, that that corrupts or adulterates the experience of most people who inherently feel that there's this presence out there, whereas I was able to look at it from an objective scientific standpoint and say what's going on here? Why is the majority of my species praying to this thing called God? They all have a different name for it. They're all going to church for it.
 
 [00:51:12] Art Bell:  
-Okay, have a good one. They're all going to war for it. All right, Matthew, hold tight. We'll be right back. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. There is more.
+Okay, have-
+
+[00:51:12] Matthew Alper:  
+You know, they're all going to war for it.
+
+[00:51:14] Art Bell:  
+All right, Matthew, hold tight. We'll be right back. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. There is more.
 
 People think God is love, and love is God. And I think you've got a word or two to say on this program about love, don't you?
 
@@ -708,7 +723,7 @@ Okay. Should be interesting to say the least, and I expect all of you out there 
 Obviously not. That was a man ahead of his time, too. John Lennon. And, you know, if you listen to the words, it really is the Matthew Alper song.
 
 [01:12:24] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is o- On the Premiere Radio Networks.
 
 [01:12:46] Art Bell:  
 You know, when Lennon wrote this, people said he was a communist. They thought he was thinking of communism. I don't think so. I think he was thinking about something altogether different. But that's just me, and I'm a dreamer too. I'm Art Bell. Matthew Alper is my guest, and he'll be right back. So, Matthew, do you think that Lennon was way ahead of his time, even more ahead of his time than you? Or do you think that Lennon was singing about a perfect communist state, as so many said back then?
@@ -776,8 +791,11 @@ Okay, that's a good question, and it's one that's been brought up in debates reg
 [01:16:14] Caller 1:  
 Okay, well that's a good answer. Except for I would believe that since there's a potential for a God, there's also the potential for the devil, and that may be the devil implanted these other false gods. But my second question would be, we talked about you know you mentioned the elephants, which I thought was very interesting as far as the you know remains and so forth. And as far as I know, we're the only humans are the only level of creation that have a consciousness in the sense of guilt and right and wrong and this sort of overwhelming sense that tells them in a way what to do. And if we are creations of evolution, when might you find the genes that prove we have evolved a conscious? Because if there was not a creator that gave that to us, then there must be genetic proof.
 
-[01:17:08] Matthew Alper:  
-Genetic proof that there's a part of well if there's a part of the brain from which we acquire self-conscious awareness, it must it means that there's a gene responsible for creating that part of the brain,
+[01:17:09] Art Bell:  
+Hmm.
+
+[01:17:10] Matthew Alper:  
+Genetic proof that there's a part of- well, if there's a part of the brain from which we acquire self-conscious awareness, it must it means that there's a gene responsible for creating that part of the brain,
 
 [01:17:22] Caller 1:  
 Which you must admit is different than all the other levels of species from the amoeba on up.
@@ -806,23 +824,23 @@ And we call those morals. And even more interesting, however, recently it's been
 [01:20:14] Caller 1:  
 Much like the John Travolta movie where he walked out one night and he saw something unique, and it turned out at the end of the story that it was a tumor of the brain that accelerated his ability to learn.
 
-[01:20:27] Matthew Alper:  
+[01:20:27] Art Bell:  
 That's right.
 
 [01:20:28] Caller 1:  
-And so then my last.
+And so then my last ques-
 
 [01:20:30] Matthew Alper:  
 Okay, but that's still fictional. But here in the real world, this man Antonio Damasio found that the part of the brain that was affected by this rod was called the prefrontal cortex. He then went and started studying cases in hospitals. He looked for cases of children or people who had had some kind of disruption or damage to their prefrontal cortex, and he started finding that anybody who had any kind of injury to their prefrontal cortex basically went from responsible, reliable people to becoming sociopathic. They engaged in stealing, in cheating.
 
 [01:21:07] Caller 1:  
-Oh, absolutely! I agree with you totally. As a matter of fact, I have a cousin who has suffered from epilepsy, and I guess then my last question would be that if, for example, we may have a creator who totally made us, then how do you know that physical science? Because let's assume for a minute that it is a creator who made us is separate from the spiritual science. In other words, you know, I know if I say certain words to my child, he will react a certain way, and I didn't get to create his brain, or my life would be a little bit easier. But I do have to work within his God, I would say God given abilities, and work with him that way to teach him important lessons. And so, how could you say that a creator who is intelligent did not make us physical in a way that he knew would be equal to spiritual, as far as science went? Because they come hand in hand. If you assume once again a creator made us, I think that the most magnificent thing on earth.
+Oh, absolutely! I agree with you totally. As a matter of fact, I have a cousin who has suffered from epilepsy, and I guess then my last question would be that if, for example, we may have a creator who totally made us, then how do you know that physical science? Because let's assume for a minute that it is a creator who made us is separate from the spiritual science. In other words, you know, I know if I say certain words to my child, he will react a certain way, and I didn't get to create his brain, or my life would be a little bit easier. But I do have to work within his God, I would say God given abilities, and work with him that way to teach him important lessons. And so, how could you say that a creator who is intelligent did not make us physical in a way that he knew would be equal to spiritual, as far as science went? Because they come hand in hand. If you assume once again a creator made us, I think that the most magnificent thing on earth-
 
 [01:22:15] Matthew Alper:  
 I don't understand the question.
 
-[01:22:18] Caller 1:  
-Okay, if the axis of the Earth, if the tilt of the Earth was any different, we could not exist. And so, let's assume that a creator is so intelligent that he knows the axis of the Earth and he knows everybody. But you know what?
+[01:22:16] Caller 1:  
+And- okay, if the axis of the Earth, if the tilt of the Earth was any different, we could not exist. And so, let's assume that a creator is so intelligent that he knows the axis of the Earth and he knows everybody. But you know what?
 
 [01:22:31] Matthew Alper:  
 But if you look at the majority of planets by the trillions, the axis of their Earths are their orbits are off, or they are too far from the sun, or too close for the sun. They're different. If someone were living on Mars right now, he'd say, "What kind of God is this? We've got ten minutes to live, and we're all going to die."
@@ -1001,10 +1019,10 @@ Good morning. I'm Dave from Lubbock, Texas. It's delightful to hear someone that
 Sure.
 
 [01:35:10] Caller 3 (Dave):  
-Has to do with the universe and its creation. When one assumes, in my opinion, that when one assumes that there must have been something before, and that therefore there must have been a God, one is assuming that something has to come from something else. And if you analyze that, then it would appear that even if we assume that a God created all of this, then there must have been something pre-God that created this God, et cetera, et cetera. Infinite regress. Anyway, on my question,
+Has to do with the universe and its creation. When one assumes, in my opinion, that when one assumes that there must have been something before, and that therefore there must have been a God, one is assuming that something has to come from something else. And if you analyze that, then it would appear that even if we assume that a God created all of this, then there must have been something pre-God that created this God, et cetera, et cetera. Infinite regress. Anyway, on to my question.
 
 [01:35:55] Art Bell:  
-Because you're going to give us all a headache with that.
+Good, because you're going to give us all a headache with that.
 
 [01:35:57] Caller 3 (Dave):  
 Well, I tried to make it brief. The other question I had was if Matthew thought that there was some relationship in the higher primates, particularly there's a seeking for a leader, a superior over the tribe, and I wonder what his thoughts are on the relationship of that to his other concepts. And I'll hang up now.
@@ -1215,14 +1233,11 @@ All right. Either way. Let's stop here and agree.
 [01:54:22] Caller 5 (Margaret):  
 Yeah. Either way, the loss of faith was extremely painful to me, and it wasn't until I discovered how to meditate that I found something that was anything like as fulfilling as faith used to be. So it's not that I don't have the God center in my brain, or whatever it is, it's that I have to be honest with myself, no matter what. So there's more than one kind of atheist.
 
-[01:54:54] Art Bell:  
-I suppose so. Okay, well, I that's very interesting. And really, you sort of agreed with her, didn't you?
-
-[01:55:11] Matthew Alper:  
-Slight difference in words, but yeah.
+[01:54:56] Art Bell:  
+I suppose so. Okay, well, I- that's very interesting. And really, you sort of agreed with her, didn't you? Slight difference in words, but-
 
 [01:55:15] Matthew Alper:  
-Well, I mean, I agree also with her initial point that I think one of the problems with religion is that it presumes that if you don't hold on to their faith, or at least faith, at least some faith, then you must be lacking in morals, and that the religious always have this claim to moral superiority, which I think is unwarranted. It's again, it comes down to actually two different mechanisms. Some people have different levels of moral consciousness. Some people have different degrees of moral of religious consciousness. There are some people which are highly religious but completely amoral. I mean, we know of this. There are also people who are highly religious and extremely moral, moralistic. The same with atheists. There are atheists who are moral. They're very giving people. They're humanistic. They call themselves secular humanists. And sure, there are atheists who are very selfish minded, and you know are not wired, you know, in a very strong way toward morality either. So it's just a matter of balancing.
+Yeah, well, I mean, I agree also with her initial point that I think one of the problems with religion is that it presumes that if you don't hold on to their faith, or at least faith, at least some faith, then you must be lacking in morals, and that the religious always have this claim to moral superiority, which I think is unwarranted. It's again, it comes down to actually two different mechanisms. Some people have different levels of moral consciousness. Some people have different degrees of moral of religious consciousness. There are some people which are highly religious but completely amoral. I mean, we know of this. There are also people who are highly religious and extremely moral, moralistic. The same with atheists. There are atheists who are moral. They're very giving people. They're humanistic. They call themselves secular humanists. And sure, there are atheists who are very selfish minded, and you know are not wired, you know, in a very strong way toward morality either. So it's just a matter of balancing.
 
 [01:56:21] Art Bell:  
 If we had actually, yeah, if we had actually do a survey, Matthew, and come up with percentages, what do you think the percentage of the self centered atheists would turn out to be versus, you know, the others?

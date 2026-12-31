@@ -573,7 +573,7 @@ April 16th?
 April 16th. That's how new it is. So that-
 
 [01:03:07] Gary Goodwin:  
-That was a public discovery of it. It was April 16th by a fellow named Stephen Lee.
+That was a public discovery of it. It was April 16th by a fellow named Stephen Lee in-
 
 [01:03:11] Art Bell:  
 That's like one month ago.
@@ -588,7 +588,13 @@ So he all of a sudden saw this thing and said, "Holy smokes!" or something.
 Two months ago. Sixty d-
 
 [01:03:20] Art Bell:  
-Two- I'm sorry, two months ago. Yeah, we're in June. That's right.
+Two- I'm sorry, two months ago. Yeah.
+
+[01:03:21] Earl Crockett:  
+Uh-huh.
+
+[01:03:21] Art Bell:  
+We're in June. That's right.
 
 [01:03:23] Earl Crockett:  
 And he was at a star party of all things in Australia. Old people coming from all over the countryside, setting up their telescope, and a bunch went off to do something. And he said, "I don't want to do that." And he looked through the telescope, and here's the comet.
@@ -1107,7 +1113,13 @@ All right.
 Thank you.
 
 [01:42:38] Gary Goodwin:  
-Thank you, Art. Best wishes to Keith, too. I hope he gets better.
+Thank you, Art.
+
+[01:42:39] Stewart Best:  
+Very interesting.
+
+[01:42:39] Gary Goodwin:  
+Best wishes to Keith, too. I hope he gets better.
 
 [01:42:43] Art Bell:  
 Prayers are in order.
@@ -1115,8 +1127,14 @@ Prayers are in order.
 [01:42:44] Gary Goodwin:  
 Absolutely.
 
+[01:42:45] Stewart Best:  
+Yes.
+
 [01:42:45] Art Bell:  
 Thank you, gentlemen.
+
+[01:42:46] Gary Goodwin:  
+You bet.
 
 [01:42:46] Earl Crockett:  
 Thank you. Good night.
@@ -1509,7 +1527,7 @@ Ah, my God, he looks terrible.
 Yes.
 
 [02:14:35] Art Bell:  
-And I know that he has a deep desire to make it to the year 2000 millennium, but when you look at him, it's-
+And I know that he has a deep desire to make it to the year 2000 millennium, but when you look at him, it's hard-
 
 [02:14:42] Stewart Best:  
 Well, I pray that he does.
@@ -1674,7 +1692,13 @@ Two six seven two. So that's-
 Right.
 
 [02:22:11] Art Bell:  
-1-800-257-2672. And what are they greeted with at that number?
+1-800-257-2672.
+
+[02:22:16] Stewart Best:  
+Two.
+
+[02:22:16] Art Bell:  
+And what are they greeted with at that number?
 
 [02:22:19] Stewart Best:  
 Okay, if it's late at night, you will be greeted with a tape machine. Otherwise, it'll be Best Video Productions, and a real live person will be on there.

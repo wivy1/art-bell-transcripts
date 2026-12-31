@@ -1614,19 +1614,31 @@ No, actually, I think that was Howard's estimate, and then he quoted another one
 Well, I think just his whole portrayal of Islam as the people and Muslims as the people that are promoting all the problems in the Middle East. When I think when you look at it objectively, you see that to a great extent, most of the problems have been either caused by Israeli aggression or by Israeli and U.S. supported aggression in the Middle East.
 
 [02:16:33] Art Bell:  
-Aha! All right, I think
+Aha!
+
+[02:16:34] Caller 11 (Captain Jack):  
+And so I think that the-
+
+[02:16:35] Art Bell:  
+All right, I think-
 
 [02:16:36] Caller 11 (Captain Jack):  
-The gentleman.
+The general tone and tenor-
 
 [02:16:37] Art Bell:  
-I think we're clear on what you're saying now. Hold on, hold on. Let Howard respond. Howard,
+I think we're clear on what you're saying now. Hold on, hold on.
+
+[02:16:40] Caller 11 (Captain Jack):  
+Yeah.
+
+[02:16:40] Art Bell:  
+Let Howard respond. Howard,
 
 [02:16:42] Howard Bloom:  
-Well, first of all, I hate to be picky, but Islam is not a race.
+Well, first of all, I hate to be picky, but Islam is not a race. Islam incorporates, and is very proud of the fact, all the races of the planet.
 
 [02:16:47] Caller 11 (Captain Jack):  
-Well, okay, but let's not be picky. All the races. Islamism is not.
+Well, okay, but let's not be picky either. Anti-Semitism is not- Jews aren't the only Semites in the world.
 
 [02:16:52] Art Bell:  
 Sir, you got to pause. Look, you've had a lot to say. Let him answer.
@@ -1905,7 +1917,7 @@ Right.
 And it might be part of the solution if we could get somebody on board, somebody really big on board in the private sector, then maybe.
 
 [02:37:23] Howard Bloom:  
-I think you've got a very good idea, and one of the people who is potential, because I haven't talked to him about this, is Bob Bigelow, because his inflatable structures, you can make. Have you ever seen an inflatable kite? The ribs inflate.
+I think you've got a very good idea, and one of the people who is potential, because I haven't talked to him about this, is Bob Bigelow, because his inflatable structures, you can make infla- Have you ever seen an inflatable kite? The ribs inflate.
 
 [02:37:36] Art Bell:  
 I have, yes.
