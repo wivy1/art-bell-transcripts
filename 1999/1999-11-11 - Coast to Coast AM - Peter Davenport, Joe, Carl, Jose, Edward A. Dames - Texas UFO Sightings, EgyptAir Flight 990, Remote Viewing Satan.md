@@ -38,10 +38,10 @@ Uh huh.
 And it was a pretty dramatic sighting. It shook the pilots up pretty badly. Perhaps we can talk about this one later in the program, since we have a little extra time towards the end of it.
 
 [00:08:19] Art Bell:  
-We do,
+We do, yes.
 
 [00:08:19] Peter Davenport:  
-Yes. We'll play a couple very interesting cuts that came in this morning. But what I would like to do is go to an audio cut just to set the theme for what happened back on the 26th of October. I would like to set the theme with a cut. This is actual FAA footage, and I'd like to preface by saying we would not have this tape if it were not for the gentleman whose voice we're about to hear in a few minutes on his day off, driving an hour into his workplace, straightening things out that I'd succeeded in getting bollixed up and getting this tape to us today, really can't say enough fine things about the support and the help and the assistance that we've gotten from the FAA.
+We'll play a couple very interesting cuts that came in this morning. But what I would like to do is go to an audio cut just to set the theme for what happened back on the 26th of October. I would like to set the theme with a cut. This is actual FAA footage, and I'd like to preface by saying we would not have this tape if it were not for the gentleman whose voice we're about to hear in a few minutes on his day off, driving an hour into his workplace, straightening things out that I'd succeeded in getting bollixed up and getting this tape to us today, really can't say enough fine things about the support and the help and the assistance that we've gotten from the FAA.
 
 [00:09:12] Art Bell:  
 Okay, this is the gentleman that we are going to call Joe, who works for is an FAA air traffic controller, correct?
@@ -514,7 +514,7 @@ And you know we went on, we shifted to another frequency. You know he, you know 
 Yeah,
 
 [00:35:23] Unknown Speaker 5 (recording):  
-You know wouldn't know what it was, and he you know gets talking about it. He said they just can't couldn't quit. You know he was pretty shook up about it. Sound like I don't know for you know I'm wondering what it was. You know he'd never seen anything like it before under the cruiser.
+You know wouldn't know what it was, and he you know gets talking about it. He said they just can't couldn't quit. You know he was pretty shook up about it. Sound like I don't know for you know I'm wondering what it was. You know he'd never seen anything like it before. One of the crews-
 
 [00:35:37] Peter Davenport:  
 That's what happened,
@@ -1885,7 +1885,7 @@ William Gazecki, an Oscar nominee for best documentary, Waco: The Rules of Engag
 [02:21:03] Art Bell:  
 It really, really blew me away. So you can get that, and that's not much money to find out whether you want to do something of this magnitude. And if you do, you can then go on and get the whole set. At any rate, you can order TVR a TRV, TVR, TRV training tapes, and I'm going to give you the number right now.
 
-Are they there at this time? Oh night, Ed.
+Are they there at this time of night, Ed?
 
 [02:21:27] Edward A. Dames:  
 Our live operators are shut down now.
@@ -2065,10 +2065,10 @@ There are no ongoing contacts except with regard to generally CIA. CIA likes to 
 Well, that's non-trivial. CIA is non-trivial.
 
 [02:31:26] Edward A. Dames:  
-Yes, but what's with army and navy and Air Force intelligence officers, the break is clean. You just, I mean, you're not free to discuss operational intelligence. Of course, highly classified things, our nation's systems, and the higher the clearance that you have, the more serious it becomes if you do breach
+Yes, but what's with army and navy and Air Force intelligence officers, the break is clean. You just, I mean, you're not free to discuss operational intelligence. Of course, highly classified things, our nation's systems, and the higher the clearance that you have, the more serious it becomes if you do breach that.
 
 [02:31:48] Art Bell:  
-That. All right, you folks read between the lines, and we'll leave that subject. Listen, Ed, I've been interviewing Joyce Riley now for I don't know years too, and she is a nurse, and she has been crusading for those Gulf War vets who are claiming that some sort of biological agent was used on them, and they're getting sick in mass. The government's dragging its feet, as it always does. The question is what kind of biological weapons or no? Let's even back up from that. Were there biological agents used against American servicemen during Desert Storm?
+All right, you folks read between the lines, and we'll leave that subject. Listen, Ed, I've been interviewing Joyce Riley now for I don't know years too, and she is a nurse, and she has been crusading for those Gulf War vets who are claiming that some sort of biological agent was used on them, and they're getting sick in mass. The government's dragging its feet, as it always does. The question is what kind of biological weapons or no? Let's even back up from that. Were there biological agents used against American servicemen during Desert Storm?
 
 [02:32:29] Edward A. Dames:  
 No. And on your show a year and a half ago, I told you what the or the genesis of the Gulf War syndrome was.
@@ -2218,10 +2218,16 @@ Do you think Lennon was a prophet or just a dreamer?
 Might be a pretty good question to ask, actually. It involves our future. That kind of one world peace, not the one world terror that some imagine. Would that be our future, or is it all kind of a moot point? Listen, Tuesday night I'm going to do a program that I'm calling "Death and Taxes," and I'm calling it that because my guest is going to be an IRS employee. He remains an IRS employee, by the way, who had an NDE, a very serious NDE, all vital signs stopped, and yet he remains an IRS employee. I don't know whether he had a full life review, but we'll find out. So I call that "Death and Taxes" on Tuesday. On Wednesday of next week. Oh no! Wait a minute. I'm sorry. I'm wrong. "Death and Taxes" that's Monday. I'll be here Monday live. I've got to tell you that. Be here Monday live. Then Tuesday evening, we're going to have the producer of his name is David Israel, of the NBC movie coming up, which ha ha ha I will have seen by then. In fact, I should have my copy Monday. Maybe I ought to have my copy now. I don't know. The Y2K movie, Y2K the movie, which some fear more than Y2K the reality of whatever may occur, because of course the effect that it may have on the American public, all of you, all of us. Y2K the movie is going to run on NBC, but before it does, we're going to have the producer of that movie here, where we can grill him in great detail about all of this.
 
 [02:43:09] Art Bell:  
-And then the following night, Wednesday night, we're going to do again a show on Y2K called Y2K Ready or Not Here It Comes, title of the book telling you how to get ready just in case you think what Bill Clinton said about Y2K may not be the case. Some people don't believe every word he utters. Okay, once again, here is Major Ed Dames and Lennon, John Lennon. Was he, with regard to our future, Ed, a genius, a prophet? Was he seeing our future or was he dreaming and hoping about dreaming and hoping? Dreaming and hoping. Yeah,
+And then the following night, Wednesday night, we're going to do again a show on Y2K called Y2K Ready or Not Here It Comes, title of the book telling you how to get ready just in case you think what Bill Clinton said about Y2K may not be the case. Some people don't believe every word he utters. Okay, once again, here is Major Ed Dames and Lennon, John Lennon. Was he, with regard to our future, Ed, a genius, a prophet? Was he seeing our future or was he dreaming and hoping about our-
+
+[02:43:50] Edward A. Dames:  
+Dreaming and hoping.
+
+[02:43:51] Art Bell:  
+Dreaming and hoping.
 
 [02:43:53] Edward A. Dames:  
-Dreaming and hoping.
+Yeah, dreaming and hoping.
 
 [02:43:55] Art Bell:  
 Well, he was a dreamer.
@@ -2323,8 +2329,12 @@ I can look at that for you, and we can discuss it in the next millennium. And I 
 Was they thought I might ignite the atmosphere?
 
 [02:49:30] Edward A. Dames:  
-Yeah. Chain reaction.
+Yeah.
 
+[02:49:30] Art Bell:  
+Chain reaction.
+
+[02:49:31] Edward A. Dames:  
 All matter. A chain reaction.
 
 [02:49:33] Art Bell:  
@@ -2594,11 +2604,17 @@ Even if they've been totally blind since birth.
 [03:09:46] Edward A. Dames:  
 Oh yes.
 
-[03:09:47] Caller 3 (Alessandra):  
+[03:09:46] Caller 3 (Alessandra):  
+Yeah.
+
+[03:09:47] Edward A. Dames:  
 Oh yeah.
 
+[03:09:47] Caller 3 (Alessandra):  
+Okay.
+
 [03:09:47] Art Bell:  
-Okay, you had another.
+Okay, you had another?
 
 [03:09:48] Caller 3 (Alessandra):  
 Yes, you left a fabulous hook a while back when you were talking about going to the time of your death and seeing that your life from that perspective and saying that you have found out the grand secret that we basically don't know about who we are. Are you willing to share that grand secret with us now?
@@ -2666,7 +2682,7 @@ I wouldn't call them craft necessarily. It's a way of passing through matter, bu
 [03:13:07] Art Bell:  
 Okay. Even if that's a misnomer, then something, some anomalous something, is passing through solid matter.
 
-[03:13:15] Caller 4:  
+[03:13:15] Edward A. Dames:  
 Yes.
 
 [03:13:17] Art Bell:  

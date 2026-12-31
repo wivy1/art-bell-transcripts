@@ -856,13 +856,31 @@ Well, I mean, there's a few key things that you could ask them, but it's obvious
 Can you tell us what agency you perform your duties for?
 
 [01:04:45] Caller 7:  
-I work for DIA as an analyst. I'm a very low-level government employee, but I am privy to a lot of information, and I know that.
+I work for DIA as an analyst. I'm a very low-level government employee, but I am privy to a lot of information, and I know that-
 
 [01:04:54] Art Bell:  
-That's a drug enforcement. No, no, no. Defense intelligence. Oh, defense intelligence. I'm sorry. Right. That that was a trick question.
+That's a drug enforcement-
+
+[01:04:56] Caller 7:  
+No, no, no. Defense intelligence.
+
+[01:04:58] Art Bell:  
+Oh, defense intelligence. I'm sorry.
+
+[01:05:00] Caller 7:  
+Right.
+
+[01:05:01] Art Bell:  
+That was a trick question.
 
 [01:05:02] Caller 7:  
-See. You're authenticating me.
+Oh, I see.
+
+[01:05:04] Art Bell:  
+Uh-huh.
+
+[01:05:04] Caller 7:  
+You're authenticating me.
 
 [01:05:05] Art Bell:  
 I was trying.
@@ -967,7 +985,13 @@ Well,
 I mean, what was the problem? What did you foresee as being a problem?
 
 [01:10:43] Art Bell:  
-The problem is going to be what did you fix? The unforeseen.
+The problem is going to be-
+
+[01:10:45] Caller 7:  
+What did you fix?
+
+[01:10:46] Art Bell:  
+The unforeseen.
 
 [01:10:48] Caller 7:  
 Yeah, but you have to be able to see something before you can go in and make any kind of corrections in the code.
@@ -1453,10 +1477,10 @@ Well, you know something? When you're stuck in local time, that is when your min
 So in other words, you look at current social behavior and it's not that much above caveman level.
 
 [01:36:39] George Carlin:  
-Well, well, but the I think the veneer is very thin. I mean, I think there's so
+Well, well, but the I think the veneer is very thin. I mean, I think there's-
 
 [01:36:44] Art Bell:  
-Do I.
+So do I.
 
 [01:36:44] George Carlin:  
 Yeah, the barbarism is less than a generation away. I really think that. I don't mean it's coming. I mean under certain circumstances, it could be less than a generation away.
@@ -2140,13 +2164,13 @@ And even though it's wrong,
 Hubris.
 
 [02:16:28] Art Bell:  
-Hubris. Yeah, that would be something. And I think we're fully capable of it.
+Hubris. Yeah, that would be something. And I think we're fully capable of it, actually.
 
 [02:16:34] George Carlin:  
-Oh
+Oh, yeah.
 
-[02:16:35] Art Bell:  
-Yeah. So so listen, censorship.
+[02:16:36] Art Bell:  
+So, listen, censorship.
 
 [02:16:40] George Carlin:  
 Yeah.
@@ -2688,14 +2712,14 @@ Hello.
 [02:41:52] Art Bell:  
 Hello.
 
-[02:41:53] George Carlin:  
-Hi. Who did I got here?
+[02:41:53] Caller 12:  
+Hi. Who do I got here?
 
 [02:41:54] Art Bell:  
 Who do you suppose?
 
-[02:41:55] George Carlin:  
-Or I don't know.
+[02:41:55] Caller 12:  
+Well, I don't know.
 
 [02:41:56] Art Bell:  
 Well, who were you calling?
@@ -2746,7 +2770,7 @@ That's what Howard Stern gets in trouble for.
 Well, Howard...
 
 [02:43:59] Art Bell:  
-He talked about that stuff.
+Talking about that stuff.
 
 [02:44:00] George Carlin:  
 Yeah, I know, but he does it. You know, he he's he's kind of has to be kind of cute. How is your breath?
@@ -3070,7 +3094,13 @@ And you got out from under, I take it, by turning the purple crystal back to the
 Well, somehow everything that happens everywhere can be seen. I don't know what it is. I mean, I can't.
 
 [03:04:25] Art Bell:  
-Oh, I know. I everything. Listen,
+Oh, I know. I- Okay.
+
+[03:04:27] Caller 14:  
+Everything.
+
+[03:04:27] Art Bell:  
+Listen, I-
 
 [03:04:27] Caller 14:  
 They're everywhere. They can see every single thing.

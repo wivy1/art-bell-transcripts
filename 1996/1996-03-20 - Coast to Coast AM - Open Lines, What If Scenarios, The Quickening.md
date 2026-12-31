@@ -410,10 +410,16 @@ What you need to do is you need to get a can of tuna and open it up and place it
 Oh, he's eating.
 
 [00:50:07] Caller 5 (Sean):  
-Yeah.
+Yeah. Well-
 
 [00:50:07] Art Bell:  
-Well, he's eating. Oh, we use Science Diet. He's eating. He's coming out, you know, in the dark of night and eating his little portion,
+He's eating.
+
+[00:50:08] Caller 5 (Sean):  
+Oh, is he eating?
+
+[00:50:08] Art Bell:  
+Oh, we use Science Diet. He's eating. He's coming out, you know, in the dark of night and eating his little portion,
 
 [00:50:15] Caller 5 (Sean):  
 But he won't come out when you try to feed him in the day.

@@ -2069,7 +2069,13 @@ Oh, okay, okay.
 There's some of that.
 
 [02:11:10] Don Zaidle:  
-Yeah, all right. Well, at any rate, as far as the yeah yeah, you're right, you know. There. I swear, at the local zoo here, there is this one orangutan that would marry me in a heartbeat. She comes up to that every time I walk in. She comes up to that glass enclosure and she makes little kissy faces at me and she tries to reach out and then caress me and all this other stuff. She's either in love with me or she thinks that I'm her long lost uncle. But the point is, I can through my body language, I can signal a predatory intent. I can signal a challenge. I can signal submissiveness. I can signal benign behavior or whatever, and the animals pick up on that and they respond to it.
+Yeah, all right. Well, at any rate, as far as the yeah yeah, you're right, you know. There. I swear, at the local zoo here, there is this one orangutan that would marry me in a heartbeat. She comes up to that every time I walk in. She comes up to that glass enclosure and she makes little kissy faces at me and she tries to reach out and then caress me and all this other stuff.
+
+[02:11:34] Art Bell:  
+Yeah.
+
+[02:11:35] Don Zaidle:  
+She's either in love with me or she thinks that I'm her long lost uncle. But the point is, I can through my body language, I can signal a predatory intent. I can signal a challenge. I can signal submissiveness. I can signal benign behavior or whatever, and the animals pick up on that and they respond to it.
 
 [02:11:59] Art Bell:  
 Well, it's true. I mean, like with a dog, for example, you can get down on all fours, put your butt up in the air, and start wiggling, and they will. That's playtime.

@@ -434,13 +434,43 @@ He goes, "No, I'm not paying you." I said, "Okay." Then I figured I'd like just 
 Yeah,
 
 [00:33:38] Kevin Mitnick:  
-I called up the company and represented guys with the Internal Revenue Service, and that we're fed we're faxing over a garnishment order, so please don't, you know, please do not give him his check.
+I called up the company and represented I was with the Internal Revenue Service,
+
+[00:33:43] Art Bell:  
+Mm-hmm.
+
+[00:33:44] Kevin Mitnick:  
+And that we're faxing over our garnishment order, so please don't, you know, please do not give him his check.
 
 [00:33:50] Art Bell:  
-And
+Oh.
 
 [00:33:50] Kevin Mitnick:  
-The whole idea was just to inconvenience him for the weekend. It was just, yeah, it was like a joke, a practical joke. But he got really, really angry over the whole thing, and then went to his boss and told him all the hacking we were doing, and then they both called the FBI together. So that's basically how I got caught. Was you know, other people knew what I was doing and informed on me.
+Right? And the whole idea was just to inconvenience him for the weekend. It was just,
+
+[00:33:53] Art Bell:  
+Yes, yes.
+
+[00:33:54] Kevin Mitnick:  
+Yeah, it was like a joke, a practical joke. But
+
+[00:33:56] Art Bell:  
+Yes.
+
+[00:33:56] Kevin Mitnick:  
+He got really, really angry over the whole thing, and then
+
+[00:33:59] Art Bell:  
+I sort of get it.
+
+[00:33:59] Kevin Mitnick:  
+Went to his boss
+
+[00:34:00] Art Bell:  
+Yeah.
+
+[00:34:01] Kevin Mitnick:  
+And told him all the hacking we were doing, and then they both called the FBI together. So that's basically how I got caught. Was you know, other people knew what I was doing and informed on me.
 
 [00:34:12] Art Bell:  
 Ah, that's sad. Well, the FBI apparently did not get you right away, or you were on the lam for a while, or what?

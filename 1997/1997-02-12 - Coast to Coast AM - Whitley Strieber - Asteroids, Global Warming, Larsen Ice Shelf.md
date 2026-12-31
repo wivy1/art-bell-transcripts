@@ -166,6 +166,12 @@ Oh, yes.
 [00:13:14] Whitley Strieber:  
 Which just as it came into the proximity of Jupiter, it went into a degrading orbit around the planet, and then disintegrated into a string of objects, and then impacted the planet in series. Shoemaker-Levy 9, I believe. Yeah, exactly. And that is the kind of thing that's more likely to happen. An object called an Arjuna, which will follow the planet's orbit and be captured by the gravity and go into a degrading orbit. And you would have plenty of warning of that, in the sense that you know the object would be very visible for a period of weeks or days as it came slowly closer and closer and closer. And we-
 
+[00:14:06] Art Bell:  
+God.
+
+[00:14:07] Whitley Strieber:  
+Went through-
+
 [00:14:07] Art Bell:  
 Imagine the social implications of that.
 
@@ -1294,7 +1300,7 @@ Well, in that-
 Otherwise we can't make a free choice. If-
 
 [02:02:07] Art Bell:  
-Okay, fine, then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our- the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you-
+Okay, fine, then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our- the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either- You know, I'm giving you questions that I know you can't answer.
 
 [02:02:28] Whitley Strieber:  
 No, I agree with you completely. I think that it's the same thing that happens in a- when you have a life in the close encounter experience. You find yourself in a situation where you always seem to learn the absolute minimum amount necessary to make you realize that there is a way to do it that works. And I think that the warnings that have been consistent, by the way, the from the Virgin, not only from Fatima but from dozens of other apparitions, some of them equally well documented, have always been the same. That there must be a turning toward something. In other words, there must be prayer. And as he says, the dedication to the Blessed Virgin is a part of that process. Certainly for some people. My response, by the way, to the issue of prayer is this: that there's a very- I was not interested in prayer before I had my- started having close encounters, and I was driven to it by the fact that they were so overwhelming that there was just and so inexplicable. I was left with nothing else to do, and I mean I won't pretend to be a person who has led a life of prayer, but I discovered something interesting about prayer: that if you let yourself, prayer becomes a remarkable pleasure. It is not a chore at all if you open yourself to it. If you let it become a form of companionship, it's an amazing experience, absolutely amazing.
@@ -1528,7 +1534,13 @@ Yeah, and why don't bookstores reorder it? I mean, I've even asked in one case, 
 I understand. First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:20:40] Caller 12 (Frank):  
-Hi, Art. Hi, Whitley.
+Hi, Art.
+
+[02:20:41] Art Bell:  
+Hi.
+
+[02:20:41] Caller 12 (Frank):  
+Hi, Whitley.
 
 [02:20:41] Whitley Strieber:  
 Hi.
@@ -1627,13 +1639,19 @@ I'm not at all convinced that the comet is just as it seems. I don't think that 
 Well, now, of course, with what has occurred, in the mind of the general public, those who paid attention, this hoax eclipses all of the other anomalies in almost every way, and their examination has nearly stopped, and the public says, in their own minds, I'm sure it was all hoaxes, all baloney. There's nothing unusual about this comet. End of story. A classic result of disinformation.
 
 [02:30:12] Whitley Strieber:  
-Yes, that's right. Disinformation. What disinformation does is it carries the lie in on the shoulders of the truth. That's how it works. And truthfully, there was some kind of a fraud committed either by or on Doctor Brown. I don't know which. And
+Yes, that's right. Disinformation. What disinformation does is it carries the lie in on the shoulders of the truth. That's how it works. And truthfully, there was some kind of a fraud committed either by or on Doctor Brown. I don't know which.
 
 [02:30:35] Art Bell:  
-only he can answer that.
+And only he can answer that. And-
 
 [02:30:37] Whitley Strieber:  
-And only he can answer that. And the fraud is that there is therefore nothing unusual about that comet, and that's not true. I think there is something unusual about the comet. I just don't know what it is, and there's no way to get any information because if you think that the Hubble has not published many pictures of the comet, no one has since its return. We're going to have to wait and see when the amateurs begin to get good photography of it. I must say I was surprised at the small number of amateur astronomers who appear to be willing to get up early in the morning, which is when you have to go out to look at it. Now,
+And only he can answer that.
+
+[02:30:38] Art Bell:  
+And will not.
+
+[02:30:38] Whitley Strieber:  
+The fraud is that there is therefore nothing unusual about that comet, and that's not true. I think there is something unusual about the comet. I just don't know what it is, and there's no way to get any information because if you think that the Hubble has not published many pictures of the comet, no one has since its return. We're going to have to wait and see when the amateurs begin to get good photography of it. I must say I was surprised at the small number of amateur astronomers who appear to be willing to get up early in the morning, which is when you have to go out to look at it. Now,
 
 [02:31:17] Art Bell:  
 Well, they all know that it's going to be rising higher. I'm suffering. I've got a wonderful telescope here. Whitley, and I'm suffering because I have this mountain range between me and Las Vegas, and until the comet gets high enough in the sky, I'm dead in the water here.
@@ -1660,19 +1678,28 @@ Thanks for taking my phone call. This is the D-Man from KPRL, San Luis Obispo, C
 Yes, sir.
 
 [02:31:51] Caller 13 (D-Man):  
-I have a question for Whitley. After the hand of God smashed this one large rock and made it into a millions of little pieces of rock, and it created the stars and the heavens. Question: How many stars in the- in our- oh, what do they call it? Out there in what do they call our galaxy?
+I have a question for Whitley. After the hand of God smashed this one large rock and made it into a millions of little pieces of rock, and it created the stars and the heavens. Question: How many stars in the- in our- oh, what do they call it? Out there in- what do they call-
 
-[02:32:30] Caller 13 (D-Man):  
-Yes, thank you. Are possible or could be have planets that may harbor life?
+[02:32:30] Whitley Strieber:  
+Our galaxy?
 
-[02:32:37] Art Bell:  
-All right.
+[02:32:31] Caller 13 (D-Man):  
+Yes, thank you. Are possible or could be have planets that may-
 
-[02:32:39] Whitley Strieber:  
+[02:32:39] Art Bell:  
+Harbor life. All right.
+
+[02:32:40] Whitley Strieber:  
 We don't know the answer to that question anymore.
 
-[02:32:41] Art Bell:  
-The the it's constantly changing. It's a moving target. The more science seems to find out, and astronomers find out, and as Hubble gets better photographs, the more convinced scientists seem to become that life is common, not uncommon.
+[02:32:43] Art Bell:  
+It's constantly changing. It's a moving
+
+[02:32:45] Whitley Strieber:  
+Yes.
+
+[02:32:45] Art Bell:  
+Target. The more science seems to find out, and astronomers find out, and as Hubble gets better photographs, the more convinced scientists seem to become that life is common, not uncommon.
 
 [02:32:56] Whitley Strieber:  
 Yes.
@@ -2415,13 +2442,13 @@ Oh yes,
 and of course tonight we Whitley.
 
 [03:14:00] Art Bell:  
-Strange Universe, by the way, did
+Strange Universe, by the way, did the Tra-
 
-[03:14:02] Caller 28 (Mitch):  
-He was on tonight?
+[03:14:03] Caller 28 (Mitch):  
+He was on tonight.
 
 [03:14:03] Art Bell:  
-Yeah,
+Yeah.
 
 [03:14:04] Caller 28 (Mitch):  
 That was just what I was about to say. Yeah, they had a cut there with the sheriff from Ohio. What's his name? Traficant.
@@ -2487,10 +2514,10 @@ All right. Take care, my friend. Take care. East of the Rockies. Whoops, would h
 Hello. How you doing, Art?
 
 [03:16:47] Art Bell:  
-I'm doing. To
+I'm doing.
 
 [03:16:47] Caller 29:  
-Anchorage.
+Calling from Anchorage.
 
 [03:16:48] Art Bell:  
 Yes, sir.
@@ -2580,7 +2607,7 @@ Hey, Art Bell, it's the Italian Stallion from Portland, Oregon, where the water 
 Yes, sir.
 
 [03:19:37] Caller 31 (Italian Stallion):  
-I wanted to ask you. I know you do the things of the crazy. Maybe open a line sometime. Maybe you've done it before, but I was reading about the Immaculate Conception. Some of these women are saying that they've been gotten pregnant, and I'm just kind of wondering where they've gotten pregnant by the demon or by you know you know or divine intervention or something. But I just
+I wanted to ask you. I know you do the things of the crazy. Maybe open a line sometime. Maybe you've done it before, but I was reading about the Immaculate Conception. Some of these women are saying that they've been gotten pregnant, and I'm just kind of wondering where they've gotten pregnant by the demon or by you know you know or divine intervention or something. But I just thought it-
 
 [03:20:03] Art Bell:  
 What what women are making that claim?

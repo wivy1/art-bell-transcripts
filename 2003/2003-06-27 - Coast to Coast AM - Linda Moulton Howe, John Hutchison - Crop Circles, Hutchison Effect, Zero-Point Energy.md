@@ -1229,13 +1229,19 @@ Use whatever you got. Trees, if you can grow supports for an antenna, that's gre
 Yeah, that's like. But
 
 [01:30:37] Art Bell:  
-Anyway, wires hanging in the air generating this enormous amount of voltage, which most engineers, frankly, just regard as a pain in the butt, and even that's what that's way I treated it here, pain in the butt. But you know, grounded it out there before it comes in the house. But it's still there,
+Anyway, wires hanging in the air generating this enormous amount of voltage, which most engineers, frankly, just regard as a pain in the butt.
+
+[01:30:44] John Hutchison:  
+Mm-hmm.
+
+[01:30:45] Art Bell:  
+And even that's what that's way I treated it here, pain in the butt. But you know, grounded it out there before it comes in the house. But it's still there.
 
 [01:30:52] John Hutchison:  
-And
+Mm-hmm.
 
 [01:30:52] Art Bell:  
-It's coming. It's you know, we should talk a little about the possible source. Do you have any ideas on actually where?
+And it's coming. It's you know, we should talk a little about the possible source. Do you have any ideas on actually where?
 
 [01:31:04] John Hutchison:  
 Well, it could be. I was thinking of maybe it was some type of telluric earth currents from the- that run at 20 cycles per second from the geomagnetic field, but no.
@@ -1406,10 +1412,10 @@ Well, they acted on many different stories, and they were saying, "Well, this te
 Oh, so they thought you were taking technology out of the country?
 
 [01:35:33] John Hutchison:  
-Yeah, one of those weird, boring stories. But you know, I was always cooperative with people. But when they come to really try and put the squeeze on me, like, well, John, you know, you're going to be kicked out of your own company if you don't take this into Boeing, and we can work on it, and we get all the funding, kind of stuff. This is like the second group of people I was involved with, and I was invited by the German team because they were more scientific and famous over there, and they were working on ZPE. and found what's
+Yeah, one of those weird, boring stories. But you know, I was always cooperative with people. But when they come to really try and put the squeeze on me, like, well, John, you know, you're going to be kicked out of your own company if you don't take this into Boeing, and we can work on it, and we get all the funding, kind of stuff. This is like the second group of people I was involved with, and I was invited by the German team because they were more scientific and famous over there, and they were working on ZPE and found that-
 
 [01:36:02] Art Bell:  
-ZPE?
+What's VPE?
 
 [01:36:03] John Hutchison:  
 Oh, sorry, zero-point energy or quantum fluctuations.
@@ -1835,7 +1841,13 @@ We don't. We don't want to identify-
 Yeah, we don't
 
 [01:54:13] Art Bell:  
-Anybody specifically. So I'll delete the reference to that.
+Anybody specifically. So I'll-
+
+[01:54:15] John Hutchison:  
+All right.
+
+[01:54:15] Art Bell:  
+I'll delete the reference to that.
 
 [01:54:17] John Hutchison:  
 Sorry about that.
@@ -2483,16 +2495,22 @@ What it was trying to do was they were trying to with the Einstein-Rosen bridges
 A wormhole,
 
 [02:20:06] Caller 2:  
-Yes, and what they were trying to do was create a wormhole, and what John's describing and his his works were anomalies that were involved in such a project,
+Yes, and what they were trying to do was create a wormhole, and what John's describing and his his works were anomalies that were involved in such a project.
 
 [02:20:20] Art Bell:  
-And
+Mm-hmm.
 
 [02:20:22] Caller 2:  
-The reason why they stopped the project so many times was because those anomalies were uncontrolled.
+And the reason why they stopped the project so many times was because those anomalies were uncontrolled.
+
+[02:20:28] John Hutchison:  
+Mm-hmm.
+
+[02:20:29] Caller 2:  
+And-
 
 [02:20:29] John Hutchison:  
-Seems like they did have some things like.
+Seems like they did have some things like-
 
 [02:20:32] Art Bell:  
 It seems to me there would be an inherent possible danger for everybody on the planet in the creation of wormhole.

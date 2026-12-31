@@ -1055,7 +1055,13 @@ Yes. Oh, of course. By just the rudest, sloppiest-I mean, people who just didn't
 Yes,
 
 [01:23:05] Howard Bloom:  
-In the Iliad and the Odyssey. Yes, that's Mycenaean Greece. You'd think that that society is was impregnable. You'd think that nothing could beat it.
+In the Iliad and the Odyssey.
+
+[01:23:08] Art Bell:  
+Yes.
+
+[01:23:08] Howard Bloom:  
+That's Mycenaean Greece. You'd think that that society is was impregnable. You'd think that nothing could beat it.
 
 [01:23:13] Art Bell:  
 I'm sure they did think that at the time, didn't they?
@@ -2097,7 +2103,7 @@ Well, it's a war of theater. You implied this earlier. It's a war of theatricals
 It is.
 
 [02:44:15] Howard Bloom:  
-And we have to pull the drama off in a way that creates, you know, when you're a playwright or a director, you make every move very carefully to create the emotion that you want to generate in your audience. Now our trick is to generate an emotion of discouragement in the Islam in the militant Islamic community, to make them feel as if they're losing, to make them feel as if God has abandoned them, to make them feel as if Allah is on the side of those silent kafirs of theirs, those silent Muslims who believe in pluralism, just as much as you and I do. Now the trick is, how do we do that? Now on Friday night,
+And we have to pull the drama off in a way that creates, you know, when you're a playwright or a director, you make every move very carefully to create the emotion that you want to generate in your audience. Now our trick is to generate an emotion of discouragement in the Islam in the militant Islamic community, to make them feel as if they're losing, to make them feel as if God has abandoned them, to make them feel as if Allah is on the side of those silent confreres of theirs, those silent Muslims who believe in pluralism, just as much as you and I do. Now the trick is, how do we do that? Now on Friday night,
 
 [02:44:52] Art Bell:  
 Maybe we drop leaflets saying all the virgins are gone.
@@ -2178,7 +2184,13 @@ And wanting to do crop circles and whatever, right? And I feel that each of us c
 All right, Howard. So the whole consciousness thing is the path she is saying this consciousness amazing thing that we're doing?
 
 [02:52:34] Howard Bloom:  
-I think that to hold the vision of what you want this world to be in your mind is one of the most important things that you can do right now. We're in a war between worldviews, Weltanschauungs, and a successful worldview. We're in a view to see which is the most successful, which can penetrate with the greatest passion. Well, a worldview generally has a picture of utopia, a goal toward which we're reaching. And America is complacent to the extent that it feels it's already achieved all of its goals and it's coasting. Well, sorry guys, but there's a long way to go before we achieve goals like for example, peace.
+I think that to hold the vision of what you want this world to be in your mind is one of the most important things that you can do right now.
+
+[02:52:47] Art Bell:  
+Mm-hmm.
+
+[02:52:48] Howard Bloom:  
+We're in a war between worldviews, Weltanschauungs, and a successful worldview. We're in a view to see which is the most successful, which can penetrate with the greatest passion. Well, a worldview generally has a picture of utopia, a goal toward which we're reaching. And America is complacent to the extent that it feels it's already achieved all of its goals and it's coasting. Well, sorry guys, but there's a long way to go before we achieve goals like for example, peace.
 
 [02:53:16] Art Bell:  
 Do you think that you're being a godless person, an atheist, gives you some advantage, some subjectivity in looking at all of this and deciding how this war can be won?
@@ -2478,10 +2490,10 @@ Oh, yes.
 A couple things. One out of the box, maybe one out of the box. I studied the power of the mind for 27 years. Actually, know quite a bit about it. The conscious mind, and we can do this two different ways. And you know the power of the conscious mind. I mean, I was one of the participants that identified.
 
 [03:04:14] Art Bell:  
-I understand. Proceed, though, with your idea.
+No, but go ahead. I understand. Proceed, though, with your idea.
 
 [03:04:16] Caller 6:  
-Okay. If we concentrate the human mind, you guessed it, something about the human mind is made up of several components. It's made up the reptilian mind, the new mammalian mind, and the old mammalian mind.
+Okay. If we concentrate the human mind, your guest said something about the human mind is made up of several components. It's made up the reptilian mind, the new mammalian mind, and the old mammalian mind.
 
 [03:04:27] Art Bell:  
 Right.

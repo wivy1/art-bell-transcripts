@@ -2450,7 +2450,19 @@ Well, his name is General Muhammad Isake. He's the tourist, Five Adley Street Ge
 So you turned the evidence over to him.
 
 [02:34:24] Larry Hunter:  
-Right, and he told him that the American press and your show and the web was going to carry this evidence and make it public to ensure that an investigation into what is going on proceeds regardless. Now, because I told him in his terms, I've lit a fire behind your rear end to keep you motivated, and you go through and you do your job and you get to the bottom of this. And if you don't, the press is going to want to know why. And if you're going to silence the Egyptian press, then I'll fax you Art Bell three photographs at least of those rocks, that ladder, those power cords, that video pointing against the wall, and all the activity. There's another piece in this that we didn't get to, but one of the sources questioned the new upcoming director of the plateau, a guy named Sabri. About what was going on. In case he didn't know of the illegal activities, we felt that it was imperative that he know. So we informed him, and he came back with us because somebody tried to say they were doing restoration in there. That wasn't true because I went down to the Sphinx and got the chips and compared them to the rocks, and they're totally different.
+Right, and he-
+
+[02:34:25] Richard C. Hoagland:  
+And told him that the American press and your show and the web was going to carry this evidence and make it public to ensure that an investigation-
+
+[02:34:37] Larry Hunter:  
+Absolutely.
+
+[02:34:37] Richard C. Hoagland:  
+Into what is going on proceeds regardless now.
+
+[02:34:41] Larry Hunter:  
+Because I told him in his terms, I've lit a fire behind your rear end to keep you motivated, and you go through and you do your job and you get to the bottom of this. And if you don't, the press is going to want to know why. And if you're going to silence the Egyptian press, then I'll fax you Art Bell three photographs at least of those rocks, that ladder, those power cords, that video pointing against the wall, and all the activity. There's another piece in this that we didn't get to, but one of the sources questioned the new upcoming director of the plateau, a guy named Sabri. About what was going on. In case he didn't know of the illegal activities, we felt that it was imperative that he know. So we informed him, and he came back with us because somebody tried to say they were doing restoration in there. That wasn't true because I went down to the Sphinx and got the chips and compared them to the rocks, and they're totally different.
 
 [02:35:34] Art Bell:  
 So it is your opinion that they are just short of breaking through into the chamber.
@@ -2705,7 +2717,7 @@ All right, Larry. Let me just. It's my job to ask.
 Well, but Art is doing a perfectly good job of asking.
 
 [02:49:03] Richard C. Hoagland:  
-Larry, let me see if I can bridge the gap here and not reveal sources. From Larry's contacts, it is clear to me if those contacts are truthful and can be believed, and with 18 years of developing relationships, there's a certain monicum of trust.
+Larry, let me see if I can bridge the gap here and not reveal sources. From Larry's contacts, it is clear to me if those contacts are truthful and can be believed, and with 18 years of developing relationships, there's a certain modicum of trust.
 
 [02:49:22] Art Bell:  
 Sure.
@@ -2716,11 +2728,8 @@ That we have to understand what is going on here.
 [02:49:25] Art Bell:  
 Of course.
 
-[02:49:26] Richard C. Hoagland:  
-To protect this village at all costs
-
-[02:49:27] Larry Hunter:  
-Because they are the eyes and ears that feed us any and everything of the illegal activities of those individuals who have a private agenda.
+[02:49:25] Larry Hunter:  
+To protect this village at all costs because they are the eyes and ears that feed us any and everything of the illegal activities of those individuals who have a private agenda.
 
 [02:49:35] Richard C. Hoagland:  
 All right. From these modern pyramid workers, will use this euphemism. Larry has been told that for a long time, Dr. Hawass and certain colleagues have had access through the lower part of the pyramid into this ultra secret room or complex of rooms. We're not quite sure. I'm not quite sure how much-
@@ -3062,7 +3071,7 @@ On a mound, and correlate that cartographic map position on the Earth on the Sah
 Take away the to several, and I'll be happy.
 
 [03:15:56] Richard C. Hoagland:  
-That's why there's a certain figure of uncertainty here, but that's why I think Larry is on the correct trail of the and longevity and the ancient magnitude of this civilization and the various cycles and epochs it's gone through and how all this information has become and has been handed down to us through some preservers, some core group, and the fact that I can now find the same information showing up at the centerpiece of the American space program with key personnel connected between these two cultures, should provoke everyone listening to us tonight to want to know what in the world is going on and what's going to come to a climax on July 20th, 1997.
+That's why there's a certain figure of uncertainty here, but that's why I think Larry is on the correct trail of the and longevity and the ancient, ancient magnitude of this civilization and the various cycles and epochs it's gone through and how all this information has become and has been handed down to us through some preservers, some core group, and the fact that I can now find the same information showing up at the centerpiece of the American space program with key personnel connected between these two cultures, should provoke everyone listening to us tonight to want to know what in the world is going on and what's going to come to a climax on July 20th, 1997.
 
 [03:16:44] Larry Hunter:  
 Well, I'm going to give a presentation in Laughlin, Nevada, and around August there's a week presentation there put on by Bob Brown. I don't, you know, I don't know if it's all right to talk like this, but I have two hours that I'm going to give a presentation of walking an individual through the procession text of Unis' sixth dynasty to where he went from on Helios to a point called Letopolis, making a turn and then going into the center of Zuwat to his fortress, down in a gateway to become Orion. I have literally documented this whole thing. I have the film footage of my 1988 time where I went down in underneath the secret room, and I had an antiquities official making noise that I picked up on my video. So when I get ready for this presentation on August 10th or that week of it, I need this month between where I just finished my research to smooth it all out, get my videos together, and make one heck of a good presentation to get the attention that this is all highly scientific and that it is verifiable by science of modern astronomy and by techniques of GPS and going to the actual site and finding the evidence that supports the location of the match of the star to the terrestrial picture on the Egypt plateau. I've done it. I finished. I'm ready now. As Richard said, I've been doing it for 18 years, and I've been very quiet. You, Art, have got the crack on that because that's really an exclusive on what I've been doing. That I've been very quiet and going over meticulously, and I have the trust of a lot of people. But now it comes to the point where, after the evidence that I just acquired for Richard to support what he already had, is that I'm thoroughly convinced that we've got to stop whatever they're doing right now. Well, if it's not already too late, well, only you know. I would hope not, but for the sake of the things that are there and its potential for whatever humanity. Will benefit from this is that it wasn't ever meant for the grave robber. It was meant for the rightful heirs.

@@ -1985,7 +1985,7 @@ They're still around, and you don't want to mess with them. So there's folks you
 Even when
 
 [02:17:32] Edward A. Dames:  
-They're alive.
+Want to stay alive.
 
 [02:17:32] Art Bell:  
 Even well, certainly then in a remote viewing public venue, or even on the radio, or that sort of thing, is what you mean.

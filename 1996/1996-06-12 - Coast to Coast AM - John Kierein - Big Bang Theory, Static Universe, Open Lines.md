@@ -1173,10 +1173,10 @@ Well, I know you're going to ask me about KFYI, aren't you?
 Yes, I haven't heard one word.
 
 [01:55:41] Art Bell:  
-Well,
+Well, what-
 
 [01:55:42] Caller 19 (Lloyd):  
-about Major Dames. Every time he comes on, he doesn't come on.
+About Major Dames. Every time he comes on, he doesn't come on.
 
 [01:55:48] Art Bell:  
 I know you end up missing it somehow. All I can say is, you guys in Arizona have got to get your time straightened out. That's what causes this. You see, half the year we're on one time, half the year we're on another time, because Arizona doesn't shift along with the rest of the nation, and so-

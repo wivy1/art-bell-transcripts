@@ -933,11 +933,23 @@ How much money are you talking about at that time?
 [01:01:28] Sean David Morton:  
 I think it was hard to say because it was a group of people that were actually pooling their money, but you know we're looking at probably within the group about a little over $20,000, I guess.
 
-[01:01:37] Art Bell:  
-And well, you know, in Las Vegas, they throw card counters out on their ear. They can tell apparently when somebody's counting cards.
+[01:01:36] Art Bell:  
+Huh.
+
+[01:01:37] Sean David Morton:  
+And so in this case-
+
+[01:01:38] Art Bell:  
+Well, you know, in Las Vegas, they throw card counters out on their ear. They can tell apparently when somebody's counting cards.
 
 [01:01:45] Sean David Morton:  
-Yeah, but there's no way to actually control this because no, you can't control a psychic. It's a whole different thing.
+Yeah, but there's no way to actually control this because it's-
+
+[01:01:48] Art Bell:  
+No, you can't control a psychic.
+
+[01:01:49] Sean David Morton:  
+It's a whole different thing.
 
 [01:01:50] Art Bell:  
 You can't control a remote viewer. In other words, they couldn't look at you and see you in a state of concentration that would give you away.
@@ -1517,7 +1529,19 @@ I still think there's three, two specific things here. First off, in regards to 
 Basic change in humanity.
 
 [01:48:52] Sean David Morton:  
-A change in humanity. The thing is, is that 2002. This is. It's a bridge year. It's a year in which the trends of 2001 continue, and everything is going to be established. It's like the four corners of the base of a pyramid, laying out what's going to occur in 2003, 2004, 2005. 2003 is going to see one of the greatest influxes in human consciousness. I think in history. I think that you're now looking at a series of technologies, what I call Stargate technologies, where you're going to be seeing on the darker, I guess, more horrific, biblical prophecy side. On the one hand, you're going to be start seeing a chipping of the population. You've already got a company called ADS, which is Applied Digital Solutions, on the front page of the LA Times, December 19th. They actually had an article, literally talking about chipping large sections of the population, and saying that people's attitudes towards this have now changed because of the 9/11 attacks, and that people are not, that they're more open to having these chips put into their skin, like you know, like a dog or a cat. Applied Digital Solutions basically says, well, we can we have the chip, and what they originally,
+A change in humanity. The thing is, is that 2002. This is. It's a bridge year. It's a year in which the trends of 2001 continue, and everything is going to be established. It's like the four corners of the base of a pyramid, laying out what's going to occur in 2003, 2004, 2005. 2003 is going to see one of the greatest influxes in human consciousness. I think in history. I think that you're now looking at a series of technologies, what I call Stargate technologies, where you're going to be seeing on the darker, I guess, more horrific, biblical prophecy side. On the one hand, you're going to be start seeing a chipping of the population. You've already got a company called ADS, which is Applied Digital Solutions, on the front page of the LA Times, December 19th. They actually had an article, literally talking about chipping large sections of the population, and saying that people's attitudes towards this have now changed because of the 9/11 attacks, and that people are not, that they're more open to having these chips put into their skin, like you know, like a dog or a cat.
+
+[01:50:02] Art Bell:  
+Not me.
+
+[01:50:02] Sean David Morton:  
+Applied Digital Solutions basically says, well, we can- we have the chip, and-
+
+[01:50:06] Art Bell:  
+Oh, I'm sure.
+
+[01:50:07] Sean David Morton:  
+What they originally-
 
 [01:50:08] Art Bell:  
 But not me. I mean, I'm nowhere close to it.

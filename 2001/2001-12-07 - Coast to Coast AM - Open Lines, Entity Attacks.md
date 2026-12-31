@@ -769,10 +769,10 @@ Moving toward me, and I think I let out the most blood-curdling scream, and this
 So maybe they don't like screams. That's good.
 
 [00:48:03] Caller 8 (Ronald):  
-Maybe their hearing is sensitive,
+Maybe their hearing is sensitive, perhaps that could be.
 
 [00:48:05] Art Bell:  
-Perhaps that could be. Yeah.
+Yeah. Yeah.
 
 [00:48:07] Caller 8 (Ronald):  
 And that was the beginning of the end as far as my interactions with them. I, as I started to seek help, and I got in contact with a lady who was very much along the lines and beliefs of the late Father Martin. She started to help me and assist me, and also a missionary fellow. And these things increased their torment to where they would try to crush my larynx.
@@ -1297,10 +1297,10 @@ Well, it sounds like you are.
 Art, I have a great story. A few years ago, I was, I experienced what I was told was a hag attack. Have you ever heard of that?
 
 [01:09:47] Art Bell:  
-A hag attack. A
+A hag attack?
 
 [01:09:49] Caller 12:  
-Hag attack. I read it in a book.
+A hag attack. I read it in a book.
 
 [01:09:51] Art Bell:  
 I've been attacked by hags myself.

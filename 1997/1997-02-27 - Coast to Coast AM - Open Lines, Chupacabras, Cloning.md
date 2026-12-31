@@ -4189,13 +4189,19 @@ Irrelevant.
 Absolutely.
 
 [03:16:47] Caller 83:  
-Well, okay. The very last thing earlier when you were talking about the religious aspect of souls, and you know the guy was talking about the the lamb or the
+Well, okay. The very last thing earlier when you were talking about the religious aspect of souls, and you know the guy was talking about the lamb,
+
+[03:17:02] Art Bell:  
+Yeah.
+
+[03:17:02] Caller 83:  
+Or the
 
 [03:17:03] Art Bell:  
-Cloning,
+Cloning.
 
 [03:17:04] Caller 83:  
-Right? Regarding that, you're talking about who hands out souls, if or or I should say on the portion of Christianity, but when you say with the majority of the populace,
+Right. Regarding that, you're talking about who hands out souls, if or or I should say on the portion of Christianity, but when you say with the majority of the populace,
 
 [03:17:22] Art Bell:  
 You're beginning to drift on me, sir.
@@ -4678,19 +4684,31 @@ Right. We have endless and endless number potentially an endless number of twins
 Yeah, but they're all people, just like all of us are people.
 
 [03:35:42] Art Bell:  
-Well, they're
+Well,
 
 [03:35:43] Caller 87 (Tim):  
-No different.
+They're no different.
 
 [03:35:43] Art Bell:  
 Now, now look, you're getting into
 
 [03:35:45] Caller 87 (Tim):  
-People automatically want to treat clones differently.
+What makes people automatically want to
+
+[03:35:47] Art Bell:  
+Sir.
+
+[03:35:47] Caller 87 (Tim):  
+Treat clones differently?
 
 [03:35:48] Art Bell:  
-Sir, you're get, sir, you're getting into religious and philosophical areas that you're not qualified to be in now.
+Sir, you're get- Sir,
+
+[03:35:49] Caller 87 (Tim):  
+Okay.
+
+[03:35:50] Art Bell:  
+You're getting into religious and philosophical areas that you're not qualified to be in now.
 
 [03:35:54] Caller 87 (Tim):  
 No, no, I'm talking about something that's just a basic idea: is that you don't walk down the street and start treating people as slaves. Why would a clone be any different? It's a normal person. It just happens to look like somebody else. It just happens to look and be an identical twin to somebody else. It doesn't make that clone any less of a person with any less rights.

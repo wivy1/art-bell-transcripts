@@ -1166,7 +1166,7 @@ You can't see it. You never did see it when it left.
 Straight up.
 
 [01:16:02] David Adair:  
-Left so fast, the blast down that thing was a concussion wave that made it all the way to the bunker where we were. And right at the second of ignition, the flames went to the light of an arc welder, and I knew what happened. Boy, the detonation took place. Container fills up, and the desert floor is now staring up an engine at the surface of the sun. So it took off. But these engines run hot. These things run about 100 million degrees centigrade, and any plasma physics stuff or this type of fusion containment drive will run in those areas of temperature range. So it's pretty bright. So bright you can't even see the exhaust. It's like the sun.
+Left so fast, the blast down that thing was a concussion wave that made it all the way to the bunker where we were. And right at the second of ignition, the flames went to the light of an arc welder, and I knew what happened. Boy, the detonation took place. Containment field's up, and the desert floor is now staring up an engine at the surface of the sun. So it took off. But these engines run hot. These things run about 100 million degrees centigrade, and any plasma physics stuff or this type of fusion containment drive will run in those areas of temperature range. So it's pretty bright. So bright you can't even see the exhaust. It's like the sun.
 
 [01:16:47] Art Bell:  
 Well, what nozzle would contain such a temperature?
@@ -1991,7 +1991,7 @@ When a tritium and deuterium particle combine
 In a fusion reaction,
 
 [02:19:12] David Adair:  
-Just enormous heat energy occurs when you have your atoms fusing into that arena. There's also the way the toroidal design was made when the systems collide for the energy interaction. I'm saying, I got a cone shape effect out of the back end on the back end of the particle accelerator. You got to let me explain what the engine looked like. That might help. Okay.
+Just enormous heat energy occurs when you have your atoms fusing into that arena. There's also the way the toroidal design was made when the systems collide for the energy interaction on this thing. I got a cone shape effect out of the back end on the back end of the particle accelerator. You got to let me explain what the engine looked like. That might help. Okay.
 
 [02:19:42] Art Bell:  
 All right. Listen, both of you. I've got. Let me hold you both over. All right. Both of you stay right there. Cool. Hold on. Relax. We'll be back. From the high desert. This is CBC. I'm Art Bell. David Adair is here.

@@ -1363,10 +1363,16 @@ Okay. Got a friend who's in the military reserve, and we were talking the other 
 In Canada.
 
 [01:05:31] Caller 16:  
+Yeah.
+
+[01:05:32] Art Bell:  
+Okay.
+
+[01:05:32] Caller 16:  
 Yeah, he's based in Winnipeg here,
 
 [01:05:33] Art Bell:  
-Right?
+Right.
 
 [01:05:33] Caller 16:  
 And he was told there'll be no leave between November and March of 2000.

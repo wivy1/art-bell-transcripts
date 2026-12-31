@@ -936,13 +936,13 @@ Okay. Zoom in.
 Remarkable similarity of ruins at Apollo 12 and 14 landing sites.
 
 [00:51:04] Richard C. Hoagland:  
-Now you see the black and white shot.
+Now you see the black and white shot?
 
 [00:51:06] Art Bell:  
 Oh yes, I do.
 
-[00:51:07] Richard C. Hoagland:  
-Well exposed.
+[00:51:06] Richard C. Hoagland:  
+Overexposed?
 
 [00:51:08] Art Bell:  
 Ah yes, it is.

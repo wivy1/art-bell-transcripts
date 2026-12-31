@@ -949,7 +949,13 @@ When they had the test in India.
 Yes.
 
 [00:54:49] Caller 13:  
-I don't know how soon it was after that, but it was within a week. They had a 6.9, 6.2. China. Yes, and then.
+I don't know how soon it was after that, but it was within a week. They had a 6.9, 6.2.
+
+[00:54:56] Art Bell:  
+China.
+
+[00:54:57] Caller 13:  
+Yes, and then-
 
 [00:54:58] Art Bell:  
 No, I didn't miss that. No, you're right. I didn't miss it. I had it on the air.
@@ -1237,13 +1243,19 @@ Essentially, when I regained sight.
 Oh.
 
 [01:08:50] Caller 16 (Nicholas):  
-I thought. I mean, you can't.
+I thought, I mean, you can't- sometimes you can't tell.
 
 [01:08:51] Art Bell:  
 Boy, better to stay blind and come back and take a look and find and there's really you can actually discern six six
 
 [01:09:00] Caller 16 (Nicholas):  
-Clearly discernible. In fact, I haven't really the traumatic things that began to happen though were after this one of the preachers that my mother had had contact with
+It's clearly discernible.
+
+[01:09:02] Art Bell:  
+Oh, my.
+
+[01:09:02] Caller 16 (Nicholas):  
+In fact, I haven't really- the traumatic things that began to happen though were after this one of the preachers that my mother had had contact with
 
 [01:09:12] Art Bell:  
 Yes
@@ -1381,12 +1393,54 @@ Oh, I have X-rays.
 Oh God, send me one of them.
 
 [01:13:53] Caller 16 (Nicholas):  
-Okay. I would. Do I send them fax?
+Okay.
+
+[01:13:54] Art Bell:  
+I w-
+
+[01:13:54] Caller 16 (Nicholas):  
+What do I- do I send them fax?
 
 [01:13:55] Art Bell:  
-Oh no, faxes are insufficient for this. Mail it to me. Would you send that to me?
+Oh no, faxes are insufficient for this. Mail it to me. I'll give you my address.
 
 [01:14:02] Caller 16 (Nicholas):  
+Okay.
+
+[01:14:03] Art Bell:  
+It's P- you ready?
+
+[01:14:05] Caller 16 (Nicholas):  
+Yeah, one second here.
+
+[01:14:06] Art Bell:  
+All right. This is important. I mean, if you've really got X-rays, this is serious stuff.
+
+[01:14:11] Caller 16 (Nicholas):  
+Okay.
+
+[01:14:11] Art Bell:  
+You ready?
+
+[01:14:12] Caller 16 (Nicholas):  
+Yes.
+
+[01:14:13] Art Bell:  
+It's P.O. Box 4755,
+
+[01:14:16] Caller 16 (Nicholas):  
+Mm-hmm.
+
+[01:14:17] Art Bell:  
+In Pahrump. That's P-A-H-R-U-M-P, Nevada. Zip code 89041-4755.
+
+[01:14:31] Caller 16 (Nicholas):  
+4755.
+
+[01:14:32] Art Bell:  
+Yes. Would you send that to me?
+
+[01:14:34] Caller 16 (Nicholas):  
 I'll gladly send it.
 
 [01:14:35] Art Bell:  
@@ -4201,13 +4255,19 @@ But think about it. Gore in two thousand. That's what the signs are going to say
 All other issues aside,
 
 [02:36:24] Caller 41:  
-the Democratic Party is going to say Gore, Gore, Gore, Gore, Gore,
+The Democratic Party is going to say Gore, Gore, Gore, Gore, Gore, Gore in two thousand.
 
 [02:36:27] Art Bell:  
 Gore, Gore, Gore, Gore, Gore, two thousand. Well, of course, it's going to say that.
 
 [02:36:30] Caller 41:  
-Well, that his father, who was before him, was a senator.
+Well, that- his father,
+
+[02:36:32] Art Bell:  
+He is-
+
+[02:36:33] Caller 41:  
+Who was before him, was a senator.
 
 [02:36:34] Art Bell:  
 He is. He is the anointed.
@@ -4216,10 +4276,10 @@ He is. He is the anointed.
 Set it all up for him.
 
 [02:36:36] Art Bell:  
-He is. He is. Sir, sir.
+He is the- he- sir, sir.
 
-[02:36:38] Caller 41:  
-Bill Clinton is corrupting the office for him.
+[02:36:37] Caller 41:  
+Bill Clinton is corrupting the office for him, make it good and corrupt.
 
 [02:36:40] Art Bell:  
 He is. He is the anointed one.
@@ -4537,10 +4597,16 @@ Yes,
 You had come on the young man with the injury to his head or whatever.
 
 [02:50:21] Art Bell:  
-Not an injury, a mark. Well, a scar, and as a matter of fact, but he was
+Not an injury, a mark. Well, a scar.
+
+[02:50:24] Caller 46:  
+Right, the mark.
+
+[02:50:25] Art Bell:  
+A scar, and as a matter of fact, a scar-
 
 [02:50:27] Caller 46:  
-He was in an accident.
+But he was in an- he was in an accident. Right.
 
 [02:50:28] Art Bell:  
 A scar that went to the bone.
@@ -5020,10 +5086,10 @@ The Christians are actually the Antichrist.
 They really are. They really are, and the other religionists, and it's a very, it's very easy to prove.
 
 [03:05:17] Art Bell:  
-All the state, the normal, regular, popular religions are actually
+All the state, the normal, regular, popular religions are actually anti-religion.
 
 [03:05:26] Caller 49:  
-Anti-religious. Here's how you can, here's how you can easily understand it. Now, the devil or the antichrist opposes God, right? Opposes God. Now, let's find out where can we find God. We find God in the creation, right? So anything that comes along and opposes the creation and tries to throw overthrow the laws of the creation,
+Here's how- here's how you can, here's how you can easily understand it. Now, the devil or the antichrist opposes God, right? Opposes God. Now, let's find out where can we find God. We find God in the creation, right? So anything that comes along and opposes the creation and tries to throw overthrow the laws of the creation,
 
 [03:05:54] Art Bell:  
 Like Darwin,
@@ -5113,7 +5179,13 @@ By Dannion.
 Dannion Brinkley. This lady has been sending me faxes, actually, not letters, right?
 
 [03:09:08] Caller 50 (Lee):  
+Uh-huh.
+
+[03:09:10] Art Bell:  
 About Dannion.
+
+[03:09:11] Caller 50 (Lee):  
+Uh-huh.
 
 [03:09:11] Art Bell:  
 And you think that Dannion did you wrong somehow?

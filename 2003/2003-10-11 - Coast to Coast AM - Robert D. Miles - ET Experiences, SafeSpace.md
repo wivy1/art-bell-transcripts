@@ -2633,10 +2633,16 @@ And I just wanted to let you just share a little few things with you, I was tryi
 You're claiming a similar experience,
 
 [02:46:01] Caller 11 (Doctor Bob):  
-A very similar. Except I had three friends of mine who were with me physically while I was going through and describing what was happening.
+A very similar. Except I had three friends of mine who were with me physically while I was going through and describing what was happening to-
 
 [02:46:10] Art Bell:  
-There you have Robert. There you have it. Somebody else who claims the exact same thing happened to them. Well, I guess that in itself is a pretty good question, Robert. How many people have come to you telling you that they too have been delivered to a similar briefing?
+There you have, Robert. There you have it. Somebody else-
+
+[02:46:13] Caller 11 (Doctor Bob):  
+So-
+
+[02:46:13] Art Bell:  
+Who claims the exact same thing happened to them. Well, I guess that in itself is a pretty good question, Robert. How many people have come to you telling you that they too have been delivered to a similar briefing?
 
 [02:46:29] Robert D. Miles:  
 This is the first person I've ever talked to that said that.

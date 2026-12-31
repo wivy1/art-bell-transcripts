@@ -221,10 +221,16 @@ It's incredibly time consuming and intensive, and David, you know, really deserv
 Oh, did he? Now, so you hadn't told me this. He said he was going to be on his way to you.
 
 [00:17:07] Richard C. Hoagland:  
-He said he was on his way. And what I did was I, knowing what David had already given me, I thought, okay, now we'll start. You know, we'll basically reverse the game. And I said, well, I'm not going to be here. I'm going to be in San Diego. There was a long pause. Okay, and then he said, well, he says I've got the documents. You know, my Wells Fargo friend that I was telling you about. Well, he didn't really work for Wells Fargo. He actually was JPL security.
+He said he was on his way. And what I did was I, knowing what David had already given me, I thought, okay, now we'll start. You know, we'll basically reverse the game. And I said, well, I'm not going to be here. I'm going to be in San Diego. There was a long pause. Okay, and then he said, well, he says I've got the documents. You know, my Wells Fargo friend that I was telling you about. Well, he didn't really work for Wells Fargo. He actually was JPL security. He told me this.
 
 [00:17:37] Art Bell:  
-Tell me this. All right, JPL security.
+Uh, hmm.
+
+[00:17:38] Richard C. Hoagland:  
+All right? And then he said-
+
+[00:17:39] Art Bell:  
+JPL security.
 
 [00:17:40] Richard C. Hoagland:  
 Yeah, that's what he claimed. Now remember, we have to put everything Kent has said in brackets. This is merely his story.
@@ -377,7 +383,13 @@ And he said we didn't think you'd catch on this quickly. He says, "How did you d
 I see.
 
 [00:26:11] Richard C. Hoagland:  
-That's exactly what he said. Well, I said At this point, he'd given me his quote real name,
+That's exactly what he said.
+
+[00:26:13] Art Bell:  
+Well-
+
+[00:26:13] Richard C. Hoagland:  
+I said, "Kent-" Actually, at this point, he'd given me his quote real name,
 
 [00:26:18] Art Bell:  
 Yes,

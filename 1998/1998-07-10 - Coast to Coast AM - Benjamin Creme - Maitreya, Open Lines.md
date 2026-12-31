@@ -59,10 +59,10 @@ One of these running of the bulls.
 Bull.
 
 [00:25:14] Caller 1:  
-No bull. No bull. Oh
+No bull. No bull.
 
-[00:25:15] Art Bell:  
-no.
+[00:25:17] Art Bell:  
+Oh, no.
 
 [00:25:18] Caller 1:  
 Oh, I got a quick question for you. You know, you have your Men in Black line and
@@ -845,7 +845,7 @@ California, where he appeared as a, I suppose you would say a modern-day, slight
 How do you know?
 
 [01:12:24] Benjamin Creme:  
-Look like Maitreya, but I see Maitreya. I see Lou.
+He didn't look like Maitreya, but I see Maitreya as he looks.
 
 [01:12:28] Art Bell:  
 How do you know?
@@ -1319,10 +1319,16 @@ Yeah. So it's maybe these light ships that you guys are talking about also maybe
 There's only one thing that I'm relatively sure of. It's probably not Howard, huh?
 
 [01:51:18] Caller 9 (Vance):  
-You never know. Yeah, that's what I told the colony.
+You never know. It's actually Baba Booey, I think.
 
-[01:51:22] Art Bell:  
-All right, thanks. We'll see you later. Maybe it's time for the euthanasia cruise. Book 'em, Danno. East of the Rockies, you're on the air. Hello.
+[01:51:20] Art Bell:  
+Yeah, well, that's what I told the caller. All right, thanks.
+
+[01:51:23] Caller 9 (Vance):  
+Good night.
+
+[01:51:23] Art Bell:  
+We'll see you later. Maybe it's time for the euthanasia cruise. Book 'em, Danno. East of the Rockies, you're on the air. Hello.
 
 [01:51:37] Caller 10:  
 Yes, sir. I am the Antichrist.
@@ -1610,13 +1616,25 @@ Anyhow, on this ad here, like I said, I saved it all these years. I don't know w
 Uh-huh.
 
 [02:04:24] Caller 14:  
-There's a few things interesting about it. One of them was that it announced, like I said, this was in April 25th, 1982. In the ad, it says that Lord Maitreya would be revealing himself universally to everyone in the world over telepathically over everyone's television set.
+There's a few things interesting about it. One of them was that it announced, like I said, this was in April 25th, 1982. In the ad, it says that Lord Maitreya would be revealing himself universally
+
+[02:04:42] Art Bell:  
+Right.
+
+[02:04:42] Caller 14:  
+To everyone in the world over, telepathically over everyone's television set.
 
 [02:04:47] Art Bell:  
-Now see now you're cooking. Oh, within.
+Now see, now you're-
 
-[02:04:50] Caller 14:  
-Oh yeah, yeah, and obviously that didn't happen.
+[02:04:48] Caller 14:  
+Within a month.
+
+[02:04:48] Art Bell:  
+Now you're cooking. Oh, within a-
+
+[02:04:49] Caller 14:  
+Uh-huh. Oh yeah, yeah, and obviously that didn't happen.
 
 [02:04:52] Art Bell:  
 So now, Maitreya is going to have to rely on the electronic media.
@@ -1775,7 +1793,19 @@ You have no idea. You have no idea how serious this breach is.
 No.
 
 [02:08:06] Art Bell:  
-Fine. All right. That's 30 seconds. We got. Okay. All right. Good. Good luck. Bye. We'll send you a file or something. West of the Rockies, in a cake. You're on the air. Hello.
+Fine. All right. That's 30 seconds. We got-
+
+[02:08:09] Caller 15 (Nathaniel):  
+Okay.
+
+[02:08:09] Art Bell:  
+All right. Good luck.
+
+[02:08:12] Caller 15 (Nathaniel):  
+Bye.
+
+[02:08:12] Art Bell:  
+We'll send you a file or something. West of the Rockies, in a cake. You're on the air. Hello.
 
 [02:08:17] Caller 16 (Bill):  
 Hey, Art. This is Bill calling from the state of Washington.
@@ -2060,7 +2090,19 @@ Yeah. All right. First of all, Jesus did not have a political philosophy. You kn
 Well, I know, but we're imagining if he were here today, what it would be by contemporary standards.
 
 [02:17:26] Caller 21 (321):  
-I think he'd know the right way, which would be libertarianism. So, you know, that's my vote. All right. All right. After that, Blavatsky and the Theosophical Society.
+I think he'd know the right way, which would be libertarianism. So, you know,
+
+[02:17:32] Art Bell:  
+Okay.
+
+[02:17:32] Caller 21 (321):  
+That's my vote.
+
+[02:17:32] Art Bell:  
+All right.
+
+[02:17:33] Caller 21 (321):  
+All right. After that, Blavatsky and the Theosophical Society.
 
 [02:17:37] Art Bell:  
 Yes.
@@ -2369,22 +2411,40 @@ Well, all right, fine, but I just happen to disagree with that too. I think that
 Let's come up with the figures. Come up with the figures. All right, I have quoted for you my source, and you come up with.
 
 [02:32:33] Art Bell:  
-All right, look. Let me tell you. So hold it now, now, now. Pause now. Let me say something. All right, I'll let you traddle on there. Look, cocaine is a drug that, in order to, unlike marijuana, in order to achieve the same level of high, requires increased dosage. There's no question about that. No, there's no question about it.
+All right, look. Let me tell you. So hold it now, now, now. Pause now. Let me say something. All right, I'll let you traddle on there. Look, cocaine is a drug that, in order to, unlike marijuana, in order to achieve the same level of high, requires increased dosage. There's no question about that.
 
-[02:32:57] Caller 22 (Eric):  
-There is a question about
+[02:32:54] Caller 22 (Eric):  
+Um, you're-
 
-[02:32:58] Art Bell:  
-No, there isn't. You build no, you build a tolerance to it.
+[02:32:57] Art Bell:  
+No, there's no question about it.
 
-[02:33:01] Caller 22 (Eric):  
-You are proceeding from assumptions which are flawed.
+[02:32:58] Caller 22 (Eric):  
+There is a question about that.
 
-[02:33:05] Art Bell:  
+[02:32:59] Art Bell:  
+No, there isn't. You build-
+
+[02:33:00] Caller 22 (Eric):  
+You're-
+
+[02:33:00] Art Bell:  
+No, you build a tolerance to it.
+
+[02:33:03] Caller 22 (Eric):  
+You are making a- You are proceeding from assumptions which are flawed.
+
+[02:33:07] Art Bell:  
 No, they're not.
 
-[02:33:06] Caller 22 (Eric):  
-Yes, they are. They are not because there are no because the base assumptions the you are proceeding from what you think is common sense, but your common sense is a pervasive a fabric of lies. And
+[02:33:08] Caller 22 (Eric):  
+Yes, they are.
+
+[02:33:08] Art Bell:  
+They are not.
+
+[02:33:09] Caller 22 (Eric):  
+Because there are no- Because the base assumptions- You are proceeding from what you think is common sense, but your common sense is a pervasive a fabric of lies. And
 
 [02:33:25] Art Bell:  
 No, no, no. All right, see that's all right. Thanks. That's where you and I part company big time. There may be a lot of lies and untruths told about marijuana, but the fact that to achieve the same level of high requires a continued and greater use in an amount of cocaine is a general truth, so I'm sorry, I disagree with that completely. I think cocaine is an extremely dangerous drug, extremely dangerous, extremely addictive, and ruins lives, not just because it's illegal, but because it really is a very damaging drug. I believe that, and when you try and lump marijuana in with cocaine, you do irreparable damage to any possibility of a rational drug policy in this country. I don't give a damn what they're doing there. West of the Rockies, you're on the air.

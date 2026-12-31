@@ -1372,7 +1372,7 @@ No, other than the biblical reference, the Tower of. Otherwise, no.
 So basically, it's a website and it's pretty much a library that contains everything that has been written, is being written, and will be written.
 
 [01:20:15] Art Bell:  
-Do they actually have more there than even Siri knows?
+Well, do they actually have more there than even Siri knows?
 
 [01:20:19] Caller 21 (Mario):  
 Basically, to give you an understanding of how big this library is, I did some rough calculations, and if you spent 100 years and every second were to be able to look at one page of that library,

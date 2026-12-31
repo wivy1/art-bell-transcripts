@@ -1791,7 +1791,13 @@ Yeah, it's a pretty ugly thought.
 Am I asleep? And I thought, no, I couldn't move my body, could not move. And I thought, oh God, don't hurt me, don't hurt me. And I didn't hear the voice. I just knew they said, we're not going to hurt you. You're going to just feel like you're flying. And I looked over to the. I couldn't move my head, but I could move my eyes. And the clock said 2:23. And I thought, oh please, just don't hurt me. Oh dear God.
 
 [02:03:41] Art Bell:  
-You know, I mean, that sounds just like something a dentist would tell you just before he puts a drill down on the porcelain, right? This is going to pinch a little bit.
+You know, I mean, that sounds just like something a dentist would tell you just before he puts a drill down on the porcelain, right? I mean, he'd say-
+
+[02:03:48] Caller 15:  
+Well, all I know-
+
+[02:03:48] Art Bell:  
+This is going to pinch a little bit. But-
 
 [02:03:50] Caller 15:  
 It's going to hurt a little bit, but all I know is that when they said you're going to feel like you're going to fly, the room kind of went dark, and I heard this droning noise. I've never heard it before, and I felt like I was flying, and I my heart, I could feel my heart just beating. The next thing was all of a sudden I'm the room is light, there in front of me again, and I could taste this horrible taste in my mouth, and the other thought was, don't worry, that taste will go away.
@@ -2562,7 +2568,7 @@ Yeah, yeah, yeah.
 All right. Now we weren't the only ones that saw her. She stopped traffic in both directions. Guys were getting out of cars.
 
 [02:36:49] Art Bell:  
-Well, all right, great. How do you? What leads you to believe that she really wasn't a human woman? Other than
+Well, all right, great. How do you- What leads you to believe that she really wasn't a human woman? Other than she was-
 
 [02:36:58] Caller 21:  
 All I can say is, if you saw her and what she was wearing and how, like the coldness did not bother her. She like she was like walking down the street on a summer day.

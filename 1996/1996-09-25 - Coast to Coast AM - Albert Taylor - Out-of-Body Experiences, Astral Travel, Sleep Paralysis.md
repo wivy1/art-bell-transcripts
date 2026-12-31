@@ -739,10 +739,49 @@ Back to Al Taylor, who wrote Soul Traveler. It's all about this sleep paralysis 
 Sure.
 
 [01:07:43] Art Bell:  
-Here it comes. It's might as well dispense with it right now. Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he has. No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher. Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle, and they see you as a new wavy kind of touchy feely person, and they see you possibly as, you know, on the dark side.
+Here it comes. It's might as well dispense with it right now.
 
-[01:08:24] Art Bell:  
-And now, how do you answer that?
+[01:07:47] Albert Taylor:  
+Mm-hmm.
+
+[01:07:47] Art Bell:  
+Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he
+
+[01:07:53] Albert Taylor:  
+Hmm.
+
+[01:07:53] Art Bell:  
+has- No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher.
+
+[01:08:01] Albert Taylor:  
+Hmm.
+
+[01:08:02] Art Bell:  
+Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like
+
+[01:08:09] Albert Taylor:  
+Hmm.
+
+[01:08:09] Art Bell:  
+he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle,
+
+[01:08:15] Albert Taylor:  
+Ah.
+
+[01:08:16] Art Bell:  
+and they see you as a new wavy kind of touchy feely person,
+
+[01:08:20] Albert Taylor:  
+Mm-hmm.
+
+[01:08:20] Art Bell:  
+and they see you possibly as, you know, on the dark side.
+
+[01:08:25] Albert Taylor:  
+Hmm. Interesting.
+
+[01:08:26] Art Bell:  
+Now, how do you answer that?
 
 [01:08:27] Albert Taylor:  
 Well, all I can say is that I'm a middle of the road type of person. Like I said, I'm a researcher. I've done I do numerous tests. I don't jump to conclusions, and I have absolutely no information that suggests that something is negative going on. If I did, I would definitely pay attention to it. But as it stands, right at this moment, out of all the experiences I've had, and I've had hundreds, I have absolutely no information showing that something negative is going on.
@@ -2017,7 +2056,13 @@ Yes, sir.
 Hello, Peter.
 
 [02:36:27] Caller 5 (Peter):  
-And I'm taking a little bit different bent than you are. I was a Catholic monk trained in Tibetan meditation for many years. I'm no longer religious, but I come from a basically religious and now into the scientific. So I'm kind of looking at it differently. We were trained that there is no physical paralysis. If you can, you've heard of that phrase "mind over matter." Well, we were trained "soul over mind over matter," and what the word that you use, this reconnection. We were taught that it's that's exactly what it is. But I think you're looking at it from a scientific perspective. In that, when you are in a relaxed state, and I, believe me, I agree with about 95% of everything you say. When you're in this relaxed state, whether it's at night or sleeping or through meditation, this soul comes out, or you come into this soul state, and when you become conscious that you're in this soul state. You are. We're basically a physical being, and that's a mental and physical being. And you try to get your soul to control your physical, and you can't do it because that connection is not there. The soul cannot tell the physical body to move. So when you use the word paralysis, I think you know it's a catchy word, but when you it's negative word in that you can't move. There's negativity there. Really, if you have this understanding that you're going into this soul state, then you don't have that fear, and that's what we were trained. And I'm a little bit nervous because I'm not used to talking on the phone. But can you see it a little bit from my perspective?
+And I'm taking a little bit different bent than you are. I was a Catholic monk trained in Tibetan meditation for many
+
+[02:36:35] Albert Taylor:  
+Mm-hmm.
+
+[02:36:36] Caller 5 (Peter):  
+years. I'm no longer religious, but I come from a basically religious and now into the scientific. So I'm kind of looking at it differently. We were trained that there is no physical paralysis. If you can, you've heard of that phrase "mind over matter." Well, we were trained "soul over mind over matter," and what the word that you use, this reconnection. We were taught that it's that's exactly what it is. But I think you're looking at it from a scientific perspective. In that, when you are in a relaxed state, and I, believe me, I agree with about 95% of everything you say. When you're in this relaxed state, whether it's at night or sleeping or through meditation, this soul comes out, or you come into this soul state, and when you become conscious that you're in this soul state. You are. We're basically a physical being, and that's a mental and physical being. And you try to get your soul to control your physical, and you can't do it because that connection is not there. The soul cannot tell the physical body to move. So when you use the word paralysis, I think you know it's a catchy word, but when you it's negative word in that you can't move. There's negativity there. Really, if you have this understanding that you're going into this soul state, then you don't have that fear, and that's what we were trained. And I'm a little bit nervous because I'm not used to talking on the phone. But can you see it a little bit from my perspective?
 
 [02:38:19] Albert Taylor:  
 Well, see, your perspective is a more evolved understanding of the phenomenon.
@@ -3274,7 +3319,13 @@ All right.
 That's all I have to say.
 
 [03:45:16] Art Bell:  
-All right. Thank you very much. Well, that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
+All right. Thank you very much. Well, that-
+
+[03:45:17] Albert Taylor:  
+Mm-hmm.
+
+[03:45:18] Art Bell:  
+that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
 
 [03:45:22] Caller 14:  
 Good morning, gentlemen.

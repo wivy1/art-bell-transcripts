@@ -721,7 +721,7 @@ And who's to say that the flashing of the skin patterns, which of the giant squi
 We're that bad, huh?
 
 [00:48:54] Loren Coleman:  
-We're not. It's not bad. It's just
+We're not. It's not bad. It's just what we do.
 
 [00:48:56] Art Bell:  
 Well, no, it is. I mean, we're very egocentric.

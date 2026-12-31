@@ -488,7 +488,7 @@ I, I'd like to make a comment here as well. This is Joe. Ed has also made claims
 Yeah, he said I worked for him too, and I didn't.
 
 [00:49:38] Art Bell:  
-All right, here's the facts. Mr. McMoneagle has said that Ed Dames, Ed Dames was never a remote viewer with the government, but was simply a person who was employed to interview prospective candidates for the government remote viewing program. Could you please ask him to comment on that?
+All right, here's a fax. Mr. McMoneagle has said that Ed Dames, Ed Dames was never a remote viewer with the government, but was simply a person who was employed to interview prospective candidates for the government remote viewing program. Could you please ask him to comment on that?
 
 [00:49:57] Paul H. Smith:  
 Let me jump in there on this.
@@ -719,10 +719,10 @@ Absolutely. This this is Joe. I would have to underscore what Lyn said and agree
 Paul,
 
 [01:13:38] Paul H. Smith:  
-Yeah, I'm actually a Mormon, and some people ask, well, has this affected your beliefs, you know, negatively? And in fact, it's done just the opposite. It's strengthened my beliefs and a lot of the principles that I've learned growing up, and it's amazing how it all dovetails with things that you've learned and or always knew somehow,
+Yeah, I'm actually a Mormon, and some people ask, well, has this affected your beliefs, you know, negatively? And in fact, it's done just the opposite. It's strengthened my beliefs and a lot of the principles that I've learned growing up, and it's amazing how it all dovetails with things that you've learned and or always knew somehow, you know.
 
 [01:14:05] Art Bell:  
-You know. It's eerie listening to the three of you agree like this. All right,
+It's eerie listening to the three of you agree like this. All right,
 
 [01:14:10] Paul H. Smith:  
 It happens so seldom.
@@ -1730,12 +1730,12 @@ Rocks. Oh.
 Inductors. Targets.
 
 [02:27:57] Lyn Buchanan:  
-Well,
-
-[02:27:57] Art Bell:  
-No,
+Well, no, uh-uh.
 
 [02:27:59] Caller 3 (Beverly Jaegers):  
+No?
+
+[02:28:00] Lyn Buchanan:  
 No.
 
 [02:28:01] Art Bell:  
@@ -1961,13 +1961,16 @@ And so you could do that for cancer research too.
 I don't see why not.
 
 [02:40:58] Caller 6 (Kate):  
-Okay. Well, thanks a lot, Art. Great show as usual.
+Okay. Well, thanks a lot, Art.
 
-[02:41:01] Lyn Buchanan:  
-Right.
+[02:41:00] Art Bell:  
+All right.
+
+[02:41:00] Caller 6 (Kate):  
+Great show as usual.
 
 [02:41:01] Art Bell:  
-Thank you. Oh, that's that's that's absolutely remarkable. You could, in other words, remote view some point in the future where some scientist found the cure for cancer. But you know, when we're when you're doing that, aren't you then getting into this whole time problem?
+Right. Thank you. Oh, that's that's that's absolutely remarkable. You could, in other words, remote view some point in the future where some scientist found the cure for cancer. But you know, when we're when you're doing that, aren't you then getting into this whole time problem?
 
 [02:41:22] Lyn Buchanan:  
 Yes, and this is a sort of a thing that, as far as I've been able to tell, viewers almost instinctively avoid is a thing called time loops.
@@ -2234,7 +2237,7 @@ From the James Randi School,
 Right?
 
 [03:00:58] Art Bell:  
-All right. Here's another fact, Art. I've heard cases where remote viewers located military targets during the Gulf War. Can Lyn enlighten us on this subject, or is it simply too sensitive?
+All right. Here's another fax: "Art, I've heard cases where remote viewers located military targets during the Gulf War. Can Lyn enlighten us on this subject, or is it simply too sensitive?"
 
 [03:01:14] Lyn Buchanan:  
 There are many aspects of it that are very sensitive. There are many aspects of it that generally get talked about with, you know, because the feeling is that it's not too sensitive at all. I think what the question is is, could I give an example?

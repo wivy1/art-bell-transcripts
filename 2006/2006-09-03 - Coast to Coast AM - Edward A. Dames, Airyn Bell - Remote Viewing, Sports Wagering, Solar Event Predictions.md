@@ -389,7 +389,7 @@ Okay.
 The way that I teach it, and it's a very structured course, is very much akin to the to a Google search engine. We are the Google of the internet, the mind field.
 
 [00:49:20] Art Bell:  
-All right, actually, the remote viewing program that Ed was involved in was funded by the CIA for 20 years. All of that broke on Nightline some time ago. I'm some years ago now, I'm sure many of you recall that many don't. Yes, Nightline broke the story that the CIA funded this whole deal for about 20 years. Now, I've always maintained, and I still do now, that if it was a success, more than not, despite embarrassments such as they may be, perhaps they closed that particular operation. I don't question that, but if it's really useful, they would be, and I think probably are secretly still using it today.
+All right, actually, the remote viewing program that Ed was involved in was funded by the CIA for 20 years. All of that broke on Nightline some time ago. I'm some years ago now, I'm sure many of you recall that many don't. Yes, Nightline broke the story that the CIA funded this whole deal for about 20 years. Now, I've always maintained, and I still do now, Ed, that if it was a success, more than not, despite embarrassments such as they may be, perhaps they closed that particular operation. I don't question that, but if it's really useful, they would be, and I think probably are secretly still using it today.
 
 [00:50:04] Edward A. Dames:  
 Well, I'm the keeper of the keys as the former Operations and Training Officer of the unit. I was the only one that held both those hats. I took the technology and over 20 years developed operationally. We'll have more to say about that. But I would like to jump forward to right now about something that has just happened, a very neat breakthrough that you will be find exciting. Your listeners will be interested in too. May I?
@@ -1325,7 +1325,13 @@ I think that you'd serve yourself well by going to a web. There's a website if y
 Wish I could have. I'm not online.
 
 [02:22:31] Edward A. Dames:  
-It's too. It would be too much to cover. Other than
+It's too- It would be too much to cover. Other than-
+
+[02:22:35] Caller 16:  
+Oh.
+
+[02:22:36] Edward A. Dames:  
+Or-
 
 [02:22:36] Art Bell:  
 Find a library, it'll get you online.

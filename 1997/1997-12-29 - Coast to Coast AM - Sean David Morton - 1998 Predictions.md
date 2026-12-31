@@ -1226,10 +1226,22 @@ Right.
 The frequency of the planet began to jump in 1945, supposedly because of all these atomic weapons. Because, for example, we've you know we've defended ourselves against the state of Nevada by dropping 1,200 nuclear bombs on the state, that the Earth somehow began to shake off of its axis. That that now the entire planet is wobbling very much like a old tennis shoe in a washing machine, and that the entire planet with this wobble, the human resonance is now beginning to jump.
 
 [01:42:18] Art Bell:  
-You could have used some other milder analogy, a tennis shoe in a washing machine,
+You could have used some other milder analogy. A tennis shoe in a washing machine?
 
-[01:42:24] Sean David Morton:  
-Right? That's exactly what's happening. The entire wobble of the planet. We've literally sort of shocked it very much like a child sort of battering a top. The whole planet is now slightly out of kilter, and that has a lot to do with these particular changes. There was a huge military white paper that was done on this, and a very rare book that's called "The Flight of the Kee Bird." And this particular book was about the last of the B-29 bombers. I think the only ones that are left are the Enola Gay and the Smithsonian, and this particular bomber, which set out to then map the electromagnetic grids of the North and South Poles, and found that it was jumping. And the military conclusion was that when electromagnetic north or EM North actually hits true north, which is somewhere up in Booth Bay, Canada, somewhere, that there would be an electromagnetic pole shift of the planet. And this electromagnetic pole shift of the planet would, of course, cause winds of hundreds of miles an hour, would basically fry every electrical device that was connected to a ground wire, which is, of course, everything. And this was a fear they even had in the '50s, if you can imagine this. They were worrying what it might actually do to the human brain, that a electromagnetic shift of this magnitude would actually wipe clean the magnetites of the human brain. So you know, talk about setting the reset button on humanity.
+[01:42:23] Sean David Morton:  
+In a washing machine, right. That's exactly what's happening.
+
+[01:42:25] Art Bell:  
+Thump, thump, thump, thump.
+
+[01:42:25] Sean David Morton:  
+The entire wobble of the planet.
+
+[01:42:28] Art Bell:  
+Great.
+
+[01:42:28] Sean David Morton:  
+We've literally sort of shocked it very much like a child sort of battering a top. The whole planet is now slightly out of kilter, and that has a lot to do with these particular changes. There was a huge military white paper that was done on this, and a very rare book that's called "The Flight of the Kee Bird." And this particular book was about the last of the B-29 bombers. I think the only ones that are left are the Enola Gay and the Smithsonian, and this particular bomber, which set out to then map the electromagnetic grids of the North and South Poles, and found that it was jumping. And the military conclusion was that when electromagnetic north or EM North actually hits true north, which is somewhere up in Booth Bay, Canada, somewhere, that there would be an electromagnetic pole shift of the planet. And this electromagnetic pole shift of the planet would, of course, cause winds of hundreds of miles an hour, would basically fry every electrical device that was connected to a ground wire, which is, of course, everything. And this was a fear they even had in the '50s, if you can imagine this. They were worrying what it might actually do to the human brain, that a electromagnetic shift of this magnitude would actually wipe clean the magnetites of the human brain. So you know, talk about setting the reset button on humanity.
 
 [01:43:47] Art Bell:  
 No kidding.

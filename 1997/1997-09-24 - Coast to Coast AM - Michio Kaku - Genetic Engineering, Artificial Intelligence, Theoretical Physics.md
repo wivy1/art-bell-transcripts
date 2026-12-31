@@ -782,7 +782,7 @@ Yes,
 And they tell me they're frightened, you know, because they're broke, they got no money, they can't feed their kids, and they asked me for a job. They said, "does the City University of New York have job openings?" Because they want to leave, and these are people who design warheads. These are top Russian bomb designers, and if a rogue country comes in saying, hey, we got a few million bucks for you, we can put you in a dacha someplace with a mansion, a swimming pool,
 
 [01:16:30] Art Bell:  
-Family.
+And your family.
 
 [01:16:31] Michio Kaku:  
 And your family, and it looks very attractive, you know.
@@ -1034,7 +1034,7 @@ Well, quite a few physicists believe that they already have, and they have proba
 All right.
 
 [01:37:20] Michio Kaku:  
-If you are a type two or type three, looking at all the stars and billions and billions of possible worlds to look at, you would send robots to these things, and you would use nanotechnology to build things, perhaps no bigger than the palm of your hand. To land on a moon because a moon has low escape velocity, very easy to leave and enter, and plus it doesn't rain on the moons, so that you're not going to have rust, you're not going to have degradation and erosion. So you land on a moon that then monitors that whole solar system, and then of course this little robot then makes copies of itself. It makes a little factory, it makes copies of itself, and then they fly off to other moons and other solar systems. That's the most efficient way to look for new planets because most planets are probably dead. Most planets are probably too far from the sun, too close to the sun where there's no liquid water. You only want to have solar systems that have liquid water on them because liquid water is a universal solvent that dissolves hydrocarbons that make DNA possible.
+If you are a type two or type three, looking at all the stars and billions and billions of possible worlds to look at, you would send robots to these things, and you would use nanotechnology to build things, perhaps no bigger than the palm of your hand. To land on a moon because a moon has low escape velocity, very easy to leave and enter, and plus it doesn't rain on the moons, so that you're not going to have rust, you're not going to have degradation and erosion. So you land on a moon that then monitors that whole solar system, you see. And then of course this little robot then makes copies of itself. It makes a little factory, it makes copies of itself, and then they fly off to other moons and other solar systems. That's the most efficient way to look for new planets because most planets are probably dead. Most planets are probably too far from the sun, too close to the sun where there's no liquid water. You only want to have solar systems that have liquid water on them because liquid water is a universal solvent that dissolves hydrocarbons that make DNA possible.
 
 [01:38:23] Art Bell:  
 So you've got self-replicating probes in effect.
@@ -1364,13 +1364,25 @@ Mm-hmm.
 That can, in effect, defy gravity.
 
 [02:02:59] Michio Kaku:  
-Okay, magnetism has been thought of as a propulsion method which would be silent. Okay, many people have seen flying saucers that zigzag that are silent that knock out cars, for instance.
+Okay, magnetism has been thought of as a propulsion method which would be silent. Okay, many people have seen flying saucers that zigzag, that are silent,
+
+[02:03:11] Art Bell:  
+Yes.
+
+[02:03:11] Michio Kaku:  
+That knock out cars, for instance.
 
 [02:03:13] Art Bell:  
 Yes.
 
 [02:03:13] Michio Kaku:  
-Magnetism may do it. However, the Earth's magnetic field is extremely weak. It's about half a gauss, as we call it, and it's very weak. And to ride magnetism, like you ride on a sail, would require a tremendous amount of power, and would require something called monopoles. Now, a monopole is a just a north pole. Everybody knows if you take a magnet and crack it in half, you get two baby magnets.
+Right?
+
+[02:03:13] Art Bell:  
+Oh, yes.
+
+[02:03:14] Michio Kaku:  
+Now, magnetism may do it. However, the Earth's magnetic field is extremely weak. It's about half a gauss, as we call it, and it's very weak. And to ride magnetism, like you ride on a sail, would require a tremendous amount of power, and would require something called monopoles. Now, a monopole is a just a north pole. Everybody knows if you take a magnet and crack it in half, you get two baby magnets.
 
 [02:03:40] Art Bell:  
 Correct.
@@ -1592,10 +1604,16 @@ Okay. Well, let me lay out the next 50 to 100 years with propulsion systems bein
 So it's a steady buildup of propulsion.
 
 [02:14:54] Michio Kaku:  
-That's right. The tortoise wins over the hare. The hare is the booster rocket that flames out in four minutes, but once you're in space, you don't need booster rockets. The ion drive will give you a steady stream of energy for years at a time, and the ion engine is going to be used for long haul missions between star systems. Well, that and
+That's right. The tortoise wins over the hare. The hare is the booster rocket that flames out in four minutes, but once you're in space, you don't need booster rockets. The ion drive will give you a steady stream of energy for years at a time, and the ion engine is going to be used for long haul missions between star systems.
+
+[02:15:13] Art Bell:  
+Well, that and-
+
+[02:15:13] Michio Kaku:  
+Between planetary-
 
 [02:15:14] Art Bell:  
-What about the concept of a sail?
+And what about the concept of a sail?
 
 [02:15:16] Michio Kaku:  
 Yeah. Now then, we go to the next generation beyond that, which uses light. Okay. There's several versions being proposed. One is the laser sail, where you shoot a laser beam from a moon to a sail. The sail captures the laser beam and then floats and is pushed by the pressure of light. Right. That has been looked very seriously now, for perhaps the first probes to the nearby stars may be used. May use laser inflated sails. My favorite is the ramjet fusion engine, which of course has a lot of technical problems. We haven't seen fusion yet, but once fusion is in the bag, then we may be able to use a scoop to scoop hydrogen gas in the forward direction, fuse it in the chamber, and then blast your way to the nearby stars. So the ramjet fusion engine, I think, is perhaps the best bet. Once we start now to talk 50 years in the future, when we have a better handle on fusion power, which of course is still a pie in the sky. So again, the three leading contenders are ion engines, which is actually we have them already. The next after that is are the photon engines based on laser beams, and the one that is perhaps the dark horse is the ramjet fusion propulsion device, which probably will take us to the nearby stars. Again, it'll take us many decades to reach.
@@ -2036,7 +2054,13 @@ Yeah.
 That would just be in like a- one little section right local there. Kind of pointing in one from one direction to another direction, and use this as a form of propulsion.
 
 [02:42:06] Michio Kaku:  
-Yeah, in principle, it sounds like a good idea. In practice, you have to worry that the effect is going to cancel out. Let's say you're inside a car and you push the car to the left just by putting your shoulders to the left. Your car temporarily moves to the left, but then it rocks back to the right again, right? The center of gravity of the car is still the same. So you can rock back and forth in a stationary car, temporarily go to the left, but then you jostle back to the right again. So the trick is to go only to the left and stay there without bouncing back. And so far, all the calculations that Hawking and I have done, and so on and so forth, show that this effect is real. You can measure it. It's been measured in the laboratory now, but that it's uniform, it cancels out, and so you cannot make a propulsion system out of it. Though it would make a neat idea, you know, propulsion from nothing would make a great idea.
+Yeah, in principle, it sounds like a good idea. In practice, you have to worry that the effect is going to cancel out. Let's say you're inside a car and you push the car to the left just by putting your shoulders to the left. Your car temporarily moves to the left, but then it rocks back to the right again, right?
+
+[02:42:23] Art Bell:  
+Mm-hmm.
+
+[02:42:23] Michio Kaku:  
+The center of gravity of the car is still the same. So you can rock back and forth in a stationary car, temporarily go to the left, but then you jostle back to the right again. So the trick is to go only to the left and stay there without bouncing back. And so far, all the calculations that Hawking and I have done, and so on and so forth, show that this effect is real. You can measure it. It's been measured in the laboratory now, but that it's uniform, it cancels out, and so you cannot make a propulsion system out of it. Though it would make a neat idea, you know, propulsion from nothing would make a great idea.
 
 [02:42:56] Art Bell:  
 I saw what he was driving at. I'm not sure I should have, but I sort of vaguely understood-
@@ -2114,10 +2138,25 @@ And his theory about it was creating a controlled antimatter-matter reaction, ri
 Right.
 
 [02:44:29] Caller 8 (Mark):  
-And what they would do is I guess I believe the term is they created a gravitational field mirror, and they use that to open up a wormhole.
+And what they would do is I guess I believe the term is they created a gravitational field mirror,
+
+[02:44:34] Michio Kaku:  
+Mm-hmm.
+
+[02:44:35] Caller 8 (Mark):  
+And they use that to open up a wormhole.
+
+[02:44:37] Art Bell:  
+Huh.
 
 [02:44:37] Michio Kaku:  
-Right. Now I understand what they're driving at. Antimatter exists. Okay. In fact, when I was in high school, I won the National Science Fair Award for photographing antimatter. It exists. We can we actually see it coming from the center of our galaxy. The problem is we see very little of it. There's very little antimatter around, not sufficient to cause any great engine to be created, like in Star Trek. Now, antimatter has positive energy, so that the total amount of energy of matter and antimatter is still pretty small. It's not that much energy, so you still cannot open a black hole with antimatter. You would have to have lots of antimatter to do this, and that, of course, we're talking about the technology of a Type II civilization. So, in principle, you could do it. Yes, you could open up holes with either matter or antimatter. You have a choice. The problem is that you need enormous quantities of it, and that is beyond anything that we can attain on the Earth. And you're correct, by the way, that magnetism is the way to contain antimatter because, of course, if you touch antimatter, you blow up. It's like a bomb. So you have to be very careful.
+Right. Now-
+
+[02:44:39] Caller 8 (Mark):  
+And I was just curious as-
+
+[02:44:40] Michio Kaku:  
+I understand what they're driving at. Antimatter exists. Okay. In fact, when I was in high school, I won the National Science Fair Award for photographing antimatter. It exists. We can we actually see it coming from the center of our galaxy. The problem is we see very little of it. There's very little antimatter around, not sufficient to cause any great engine to be created, like in Star Trek. Now, antimatter has positive energy, so that the total amount of energy of matter and antimatter is still pretty small. It's not that much energy, so you still cannot open a black hole with antimatter. You would have to have lots of antimatter to do this, and that, of course, we're talking about the technology of a Type II civilization. So, in principle, you could do it. Yes, you could open up holes with either matter or antimatter. You have a choice. The problem is that you need enormous quantities of it, and that is beyond anything that we can attain on the Earth. And you're correct, by the way, that magnetism is the way to contain antimatter because, of course, if you touch antimatter, you blow up. It's like a bomb. So you have to be very careful.
 
 [02:45:53] Art Bell:  
 Well, is that not the first, most likely use they would make of antimatter, Doctor?

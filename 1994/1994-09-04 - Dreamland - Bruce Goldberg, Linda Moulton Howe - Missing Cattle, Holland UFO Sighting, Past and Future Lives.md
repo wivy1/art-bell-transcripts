@@ -746,7 +746,7 @@ No, actually, what God is very interesting. This is something that is going to b
 
 The only time you ever go to meet the God energy is when you are perfect, when you ascend into the higher planes and go to either whatever you believe in, whether it be the thirteenth plane, the All That Is, Nameless Plane. There's all kinds of names for it that are all man made, if you will. But yet there is a God. God is energy, and energy is the basis of the universe. The Big Bang theory, which I, by the way, buy as a concept until proven otherwise, says that the universe began as a pencil point full of energy that exploded. It was energy, not matter, that preceded it. In fact, the basis of the universe is energy, nothing else. So the God energy is nothing but a perfect form of that energy of which we have a remnant of, and therefore, yes, there is hope and salvation.
 
-And not only that, but I've done progressions. You know, I developed the field of progression hypnotherapy in 1977 when I asked the patient to go to the origin of a problem, and she decided to go into the 23rd century rather than back in time as I suspected she would. And I've taken patients as far forward as the 36th century, and that is documented, Past Lives, Future Lives. And so yes, there is going to be quite a future for us, for human
+And not only that, but I've done progressions. You know, I developed the field of progression hypnotherapy in 1977 when I asked the patient to go to the origin of a problem, and she decided to go into the 23rd century rather than back in time as I suspected she would. And I've taken patients as far forward as the 36th century, and that is documented, Past Lives, Future Lives. And so yes, there is going to be quite a future for us, for human forms and-
 
 [01:17:16] Art Bell:  
 Seems to me you'd be in a position to do a little what would appear to be prophecy. I mean, can you tell us what's coming?
@@ -852,6 +852,9 @@ All right, go.
 
 [01:23:00] Caller 2:  
 I want to tell you, my father died soon after I had an opportunity to go to England, and my father appeared to me. I did not dare open my eyes, but he was there, and he said, "You know, you've already been a nice guy. Just take care of your mother." And I was, like I said, I was afraid to open my eyes, but he was there.
+
+[01:23:33] Art Bell:  
+All right.
 
 [01:23:33] Bruce Goldberg:  
 Were you very close with your father?

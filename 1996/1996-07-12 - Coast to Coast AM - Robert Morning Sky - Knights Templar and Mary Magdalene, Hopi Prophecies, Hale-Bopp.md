@@ -628,10 +628,10 @@ With the union with Mary Magdalene. However, I don't believe it's accurate. I be
 You know, it's funny because the paper, which was the result of this new information, was it was somewhat over 40 pages that I sent back to the gentleman in Europe in the hopes that they would print it there. I was very concerned about printing it in the United States.
 
 [00:54:43] Robert Morning Sky:  
-What I I had actually entitled the paper "The Second Coming Conspiracy," and in fact, I outlined with documentation
+What I I had actually entitled the paper "The Second Coming Conspiracy," and in fact, I outlined with documentation essentially what you are saying. I believe that the genealogy is fake. I believe it is a conspiracy to plant a supposed descendant
 
-[00:54:51] Robert Morning Sky:  
-Essentially what you are saying. I believe that the genealogy is fake. I believe it is a conspiracy to plant a supposed descendant
+[00:55:00] Caller 6 (Richard):  
+Mm-hmm.
 
 [00:55:00] Robert Morning Sky:  
 On the throne in an effort to either create what might be called the one-world order, or I believe it is a power play. I absolutely agree.
@@ -772,10 +772,13 @@ Taken copies of the initial. Again, it was in a report form that we sent to Euro
 Yeah, maybe you can produce a nice easier to burn version.
 
 [01:03:24] Robert Morning Sky:  
-Yeah, complete with pictures and a bullseye on my forehead.
+Yeah, complete with pictures and a bullseye on my forehead, probably.
 
 [01:03:28] Art Bell:  
 Yeah, that's exactly right.
+
+[01:03:30] Robert Morning Sky:  
+Um-
 
 [01:03:31] Art Bell:  
 I don't know why I'm laughing.
@@ -811,13 +814,25 @@ Oh, hello, Robert.
 Good morning.
 
 [01:07:01] Caller 8:  
-I am so glad that I finally got through the Art Bell show to you, because you just seem to be on my whole mental wavelength of things that I myself have been doing and studying and researching. And where I also lived in Arizona, Robert, and I'm going back there. I didn't hear the first part of the show too much, about the last half hour, because I just got off of work. But
+I am so glad that I finally got through the Art Bell show to you, because you just seem to be on my whole mental wavelength of things that I myself have been doing and studying and researching. And where I also lived in Arizona, Robert, and I'm going back there. I didn't hear the first part of the show too much. Caught the last half hour, because I just got off of work. But
 
 [01:07:33] Art Bell:  
 All right, do you have a question?
 
 [01:07:34] Caller 8:  
-Yes, I do. All right. I had I I mentioned archaeology. I have a twofold question. All right. The first is, have you ever heard of Josephus, the historian, the Jewish historian that lived about the time of Christ?
+Yes, I do.
+
+[01:07:35] Art Bell:  
+All right.
+
+[01:07:36] Caller 8:  
+I had- I'm into archaeology. I have a twofold question.
+
+[01:07:42] Art Bell:  
+All right.
+
+[01:07:43] Caller 8:  
+The first is, have you ever heard of Josephus, the historian, the Jewish historian that lived about the time of Christ?
 
 [01:07:55] Robert Morning Sky:  
 Yes, I know him as Josephus. Yes, he's a contemporary and wrote a quite extensive history of the Hebrews. He was actually a general who had served with the Roman army, distinguished himself to the point where he was accorded honors, and then in his retirement he began to detail quite extensively the history of the Hebrews at that time, and he was a contemporary of Jesus at that time. Yeah.
@@ -1495,14 +1510,14 @@ I hesitate to oversimplify. My answer is a very generic yes.
 [01:57:31] Art Bell:  
 A generic yes.
 
+[01:57:32] Robert Morning Sky:  
+Generic yes.
+
 [01:57:32] Art Bell:  
 Not a specific yes.
 
 [01:57:34] Robert Morning Sky:  
-Exactly,
-
-[01:57:35] Robert Morning Sky:  
-Because I do believe that the CFR, the Council on Foreign Relations, is a front for the family. I do believe that's the case. I do believe that the powers in the White House behind the throne in England, et cetera, are a part of the secret family. So it's a very qualified. Yes, they are not specifically the P2, the Knights of Malta, Knights Templar, the CFR, the Trilateral Commission. They are not specifically that. These organizations are the front for the family.
+Exactly, because I do believe that the CFR, the Council on Foreign Relations, is a front for the family. I do believe that's the case. I do believe that the powers in the White House behind the throne in England, et cetera, are a part of the secret family. So it's a very qualified. Yes, they are not specifically the P2, the Knights of Malta, Knights Templar, the CFR, the Trilateral Commission. They are not specifically that. These organizations are the front for the family.
 
 [01:58:07] Art Bell:  
 All right. First-time caller line, you're on the air with Robert Morning Sky. Hello.
@@ -1721,13 +1736,13 @@ Actually non-trivial details. Look, I-
 Yeah, perhaps I've demeaned it by saying it's a detail when in fact it could be very vital to you know the belief system and what we're presenting.
 
 [02:08:01] Art Bell:  
-All right, look, Robert, listen. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert.
+All right, look, Robert, listen. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right?
 
-[02:08:15] Art Bell:  
-One more!
+[02:08:12] Robert Morning Sky:  
+Uh-
 
-[02:08:16] Art Bell:  
-Yes.
+[02:08:13] Art Bell:  
+One more hour, Robert. One more! Yes.
 
 [02:08:17] Robert Morning Sky:  
 Okay, Art. You got it.

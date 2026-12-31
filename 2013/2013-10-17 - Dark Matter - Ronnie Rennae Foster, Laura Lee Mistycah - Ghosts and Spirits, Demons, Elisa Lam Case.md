@@ -400,7 +400,7 @@ No, because you know this guy doesn't even know he did it.
 Maybe it'll help the police. Okay, I saw when I watched the video, I saw clearly that she was in fear because she peeked around the corner of the elevator, right? And she was looking as if she was looking down the hall or expecting something or somebody, and then back in. And so I saw the fear, but I saw more than fear. She began. What's right word?
 
 [00:37:11] Laura Lee Mistycah:  
-Well, she was animated like a puppet master.
+Well, she was animated like a puppet master would-
 
 [00:37:15] Art Bell:  
 Very good, like a puppet. Yes, exactly right.
@@ -2291,7 +2291,7 @@ For Ronnie, there is no recycle bin, right? Because it's-
 I don't ever put anybody in there.
 
 [02:45:18] Laura Lee Mistycah:  
-She doesn't ever put anybody in there. She lets me do that. I do the dirty work.
+She doesn't ever put any- She lets me do that. I do the dirty work.
 
 [02:45:23] Ronnie Rennae Foster:  
 She does. You know, I either send them to the to back to God or to give them to her. But poltergeist, maybe we should talk about that because what we have found in our experience that there is no such thing as a poltergeist. But what it is is an indigo. Here we're back to indigos again. Maybe having a little hissy fit, and because they are so, um-
@@ -2503,11 +2503,11 @@ And how are you doing tonight, ladies?
 [02:55:47] Ronnie Rennae Foster:  
 Great, great, Lashawn.
 
-[02:55:48] Laura Lee Mistycah:  
-Great, great.
+[02:55:47] Laura Lee Mistycah:  
+Great.
 
-[02:55:50] Caller 14 (Lashawn):  
-I have a situation here. I have a my daughter. She moved into her own apartment, and there's been several things going on there. At night, there's somebody whispering her name in her ear as she's trying to sleep. She's got someone turning the gas on after they go to bed at night on their gas stove, and she has a six-year-old son who actually talks with this spirit, and the spirit tries to get him to hurt himself. So I'm thinking it's really, really weird. And actually, my grandson he actually does not like staying at home. He's actually at my house now. But they're really terrified of being in that apartment, and they've already signed a one-year lease. And is there any way they can get this spirit to move on or get it out of their home or whatever?
+[02:55:49] Caller 14 (Lashawn):  
+Great, great. I have a situation here. I have a my daughter. She moved into her own apartment, and there's been several things going on there. At night, there's somebody whispering her name in her ear as she's trying to sleep. She's got someone turning the gas on after they go to bed at night on their gas stove, and she has a six-year-old son who actually talks with this spirit, and the spirit tries to get him to hurt himself. So I'm thinking it's really, really weird. And actually, my grandson he actually does not like staying at home. He's actually at my house now. But they're really terrified of being in that apartment, and they've already signed a one-year lease. And is there any way they can get this spirit to move on or get it out of their home or whatever?
 
 [02:56:52] Ronnie Rennae Foster:  
 Oh, absolutely. Again, that's the reason we wrote the book, Lashawn, because you know if people hire us to do the ghost busting, it can be pretty expensive. But we wrote the book, which is not really expensive at all, and it gives us step-by-step instruction on what to do to get rid of those ghosts, to protect the house, to clean out the energy. Some people think, oh, you know, you get some holy water and have a priest come and bless the house, but that does not get rid of the ghost. It just sends them away for a little bit and then they come back. So with yeah, with the book, it will actually help. And then we'll send the grid rocks, and they can your daughter can grid the place with these rocks, which are mind boggling. I mean, before we had these rocks and tried to do ghost bustings, it was like going through Jello. It took so long and it was so hard to do. Now with the rocks, it makes it that much easier. So

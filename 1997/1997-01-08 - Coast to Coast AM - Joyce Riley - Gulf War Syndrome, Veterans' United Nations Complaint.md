@@ -1469,7 +1469,7 @@ All right.
 Thanks, Arthur.
 
 [02:02:36] Art Bell:  
-Thank you very much. I wonder how this is going to unfold. That is, what's occurred in Arizona and California. What do you think is going to happen? Do you think that California and Arizona, in fear of losing every federal government return of taxpayer money, will shy away or somehow pass laws in opposition to what the people have voted for by initiative? Do you think the feds are going to move in, do their own enforcement? What do you think is going to happen? It's a very interesting question. The one thing that sticks in my craw is that the feds are saying the voters, you folks, were asleep at the switch when you voted for this. Now that's really, really arrogant, because as I keep saying, they should bear in mind the very same voters may feel asleep switch, the next time they're asked to vote for the people who make this accusation. So, it's going to be interesting, very interesting battle indeed. All right, we are near the top of the hour. In some markets, we have a couple of hours yet to go, and we will continue to do nothing but open lines, straight on through. In other words, anything you want to talk about, no matter how strange, no matter how weird, no matter how bizarre, is fair game.
+Thank you very much. I wonder how this is going to unfold. That is, what's occurred in Arizona and California. What do you think is going to happen? Do you think that California and Arizona, in fear of losing every federal government return of taxpayer money, will shy away or somehow pass laws in opposition to what the people have voted for by initiative? Do you think the feds are going to move in, do their own enforcement? What do you think is going to happen? It's a very interesting question. The one thing that sticks in my craw is that the feds are saying the voters, you folks, were asleep at the switch when you voted for this. Now that's really, really arrogant, because as I keep saying, they should bear in mind the very same voters may feel asleep at the switch, the next time they're asked to vote for the people who make this accusation. So, it's going to be interesting, very interesting battle indeed. All right, we are near the top of the hour. In some markets, we have a couple of hours yet to go, and we will continue to do nothing but open lines, straight on through. In other words, anything you want to talk about, no matter how strange, no matter how weird, no matter how bizarre, is fair game.
 
 [02:04:23] Art Bell:  
 Somebody out there might tell me if pouring salt, all this salt on this cursed doll, will really make a difference. We have this big trash container out there, and any moment I expect to hear it banging up and down with this cursed doll trying to get out. The stuff that people send to you, and you wonder why I'm hesitant to give out my address.
@@ -1606,7 +1606,13 @@ I'm sure that's true. You've got to remember now. There are well over 315 radio 
 Well, I'm glad I got through. I just want to compliment you. I like your open-mindedness, and we need talk radio more and more to get more of the- I think it really brings out the true American way.
 
 [02:11:35] Art Bell:  
-I do too. I do too, sir. Thank you very much for the call and the compliment. Just open lines. Whatever anybody wants to bring up is fair game. West of the Rockies, you're on the air. Hi.
+I do too.
+
+[02:11:35] Caller 21 (Joe):  
+Our freedoms.
+
+[02:11:36] Art Bell:  
+I do too, sir. Thank you very much for the call and the compliment. Just open lines. Whatever anybody wants to bring up is fair game. West of the Rockies, you're on the air. Hi.
 
 [02:11:47] Caller 22:  
 Hello there. I wanted to- let me turn off the radio. Okay. Find out what you have heard as far as the Freemen were concerned. You know, I haven't heard anything about them. It seems like they got swept under the carpet.

@@ -654,8 +654,8 @@ Cannot do that.
 [01:09:24] Jack Ashcraft:  
 Correct.
 
-[01:09:25] Art Bell:  
-It sounds like there is a lot of trouble ahead, then, or will the church? What do you think the church will officially do?
+[01:09:24] Art Bell:  
+All right. It sounds like there is a lot of trouble ahead, then, or will the church? What do you think the church will officially do?
 
 [01:09:36] Jack Ashcraft:  
 Yeah, that's a good question. I think personally, I think the fact that the churches are involved in the tax exemption is a mistake to begin with.

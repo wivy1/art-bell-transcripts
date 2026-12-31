@@ -2574,7 +2574,19 @@ Hi, my name is Brian. I'm in Honolulu.
 Yes, Brian.
 
 [03:30:11] Caller 14 (Brian):  
-And I'm glad that Don just mentioned the straw man argument because I'm not saying what he's saying is right or wrong, but I believe the argument I hear from him and several other people that the fact that we have not been back to the moon as evidence for a conspiracy is in itself a straw man argument. I grew up around the space program. My father was in the space industry. I met a lot of the greats in the space program, the Apollo program. Right. I taught at Space Camp. I've heard lots of lectures from people, and the general theory feeling among the community is that there's not much interest in going back to the moon. I know there's been some discoveries on the moon as of late. However, a lot of people didn't even want to go to the moon to begin with. Wernher von Braun, for instance, never wanted to go. He wanted to go straight to Mars.
+And I'm glad that Don just mentioned the straw man argument because I'm not saying what he's saying is right or wrong, but I believe the argument I hear from him and several other people that the fact that we have not been back to the moon as evidence for a conspiracy is in itself a straw man argument. I grew up around the space program. My father was in the space industry. I met a lot of the greats in the space program, the Apollo program.
+
+[03:30:37] Art Bell:  
+Right.
+
+[03:30:37] Caller 14 (Brian):  
+I taught at Space Camp. I've heard lots of lectures from people.
+
+[03:30:41] Art Bell:  
+Hmm.
+
+[03:30:41] Caller 14 (Brian):  
+And the general theory feeling among the community is that there's not much interest in going back to the moon. I know there's been some discoveries on the moon as of late. However, a lot of people didn't even want to go to the moon to begin with. Wernher von Braun, for instance, never wanted to go. He wanted to go straight to Mars.
 
 [03:30:59] Art Bell:  
 Not much interest in Mars either.

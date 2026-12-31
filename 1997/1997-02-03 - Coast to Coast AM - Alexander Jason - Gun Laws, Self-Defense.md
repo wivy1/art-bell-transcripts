@@ -167,7 +167,13 @@ Right. I mean, there's no reason to shoot them. Here's the thing: every state ha
 Right.
 
 [00:14:40] Alexander Jason:  
-And they're going to look at you and they're going to listen to you, and what you say is going to place you either in the category of a suspect or a victim who had to shoot. And one of the most important things is the concept that you have to understand: if you're using a gun for self-defense, you have to be in the situation, where you can demonstrate that it was a last resort, that you didn't want to shoot the person, but you had to. In other words, you shoot for your life.
+And they're going to look at you and they're going to listen to you, and what you say is going to place you either in the category of a suspect or a victim who had to shoot. And one of the most important things is the concept that you have to understand: if you're using a gun for self-defense, you have to be in the situation, where you can demonstrate that it was a last resort, that you didn't want to shoot the person, but you had to.
+
+[00:15:07] Art Bell:  
+In other words, you sh-
+
+[00:15:07] Alexander Jason:  
+You were in fear for your life.
 
 [00:15:09] Art Bell:  
 You should not be joyful at taking one more punk off the streets.
@@ -587,10 +593,7 @@ Right.
 Is that a reasonable attitude? Is it a reasonable conclusion? I, the police do all they can, but you know, 20, 25 minutes, a half hour to respond, whatever. They're going to do the best they can, but as I said, they're going to get there in time to draw the chalk line around my body, and it mattered me,
 
 [00:54:45] Alexander Jason:  
-Right.
-
-[00:54:46] Alexander Jason:  
-Your protection, your defense of your family and yourself is up to you. The police are not required to defend you. They you can call them like people did in the L.A. riots and say there's people out here trying to beat down my door, and they say, well, do the best you can. Sorry, and you can't even sue them for that. That they've had court cases where they've been held that they're not individually responsible to anyone.
+Right. Your protection, your defense of your family and yourself is up to you. The police are not required to defend you. They you can call them like people did in the L.A. riots and say there's people out here trying to beat down my door, and they say, well, do the best you can. Sorry, and you can't even sue them for that. That they've had court cases where they've been held that they're not individually responsible to anyone.
 
 [00:55:06] Art Bell:  
 Do the best you can. In other words, in a riot or in civil unrest, they're liable to tell you that they're busy. Do the best you can. See you later.
@@ -881,7 +884,7 @@ I am not a law enforcement officer. I cannot arrest you, but I am there serving 
 Okay.
 
 [01:13:12] Caller 2:  
-And it is not trespassing, and I.
+And it is not trespassing, and I have the right-
 
 [01:13:15] Art Bell:  
 All right, I've got you. So there you are at my door. I'm I I pull a gun on you.
@@ -932,10 +935,16 @@ I like yes because those deadbeat dads out there.
 Yeah.
 
 [01:15:44] Caller 2:  
-That's quite satisfying. Catching up with somebody that hasn't paid child support for three years, and finally handing them the court order where they're going to have to do.
+That's quite satisfying. Catching up with somebody that hasn't paid child support for three years, and finally handing them the court order where they're going to have to do it.
 
 [01:15:52] Alexander Jason:  
-I was confusing you with a bounty hunter. Oh no, no, you're a process server, right? Okay, a process server. No, good grief. People get real mad at them when they come and they trick you into receiving a subpoena. But no, do not point a gun at them to scare them or anything else.
+Oh, I'm sor- I was confusing you with a bounty hunter.
+
+[01:15:54] Caller 2:  
+Oh no, no, I'm a process server.
+
+[01:15:54] Alexander Jason:  
+No, you're a process server, right? Okay, a process server. No, good grief. People get real mad at them when they come and they trick you into receiving a subpoena. But no, do not point a gun at them to scare them or anything else.
 
 [01:16:07] Caller 2:  
 I never have. If they point one at me, I will run.
@@ -1253,7 +1262,16 @@ All right, but we're talking about home protection here, so.
 Well, home protection. I mean, you can use either one. Just the shotgun's more difficult to walk around with. It could be grabbed when you go in a corner, and that sort of thing. So, but that's an individual choice. But the 12 gauge shotgun is a very devastating weapon.
 
 [01:38:52] Art Bell:  
-Yes, it is. I'm surprised the gun grabbers haven't gone after the shotgun yet. They've gone after semi-automatics, depicting them in the media, of course, as automatic weapons. God, that makes me mad to see that. But the shotgun is really so effective. I'm surprised they haven't figured out a way to go after them. Or they will.
+Yes, it is. I'm surprised the gun grabbers haven't gone after the shotgun yet. They've gone after semi-automatics, depicting them in the media, of course, as automatic weapons. God, that makes me mad to see that.
+
+[01:39:03] Alexander Jason:  
+Mm-hmm.
+
+[01:39:04] Art Bell:  
+But the shotgun is really so effective. I'm surprised they haven't figured out a way to go after them. Or-
+
+[01:39:09] Alexander Jason:  
+They will.
 
 [01:39:10] Art Bell:  
 Oh, you think they will?
@@ -1262,7 +1280,7 @@ Oh, you think they will?
 Oh, sure.
 
 [01:39:12] Art Bell:  
-All right. Here's a question from a listener. Fax. Another Jason, and he asks if I'm in a situation in which I'm being pinned down by my assailant, and I'm in possession of a firearm, would it be legal for me to shoot him? And if so, where?
+Uh-huh. All right. Here's a question from a listener. Fax. Another Jason, and he asks if I'm in a situation in which I'm being pinned down by my assailant, and I'm in possession of a firearm, would it be legal for me to shoot him? And if so, where?
 
 [01:39:28] Alexander Jason:  
 Well, it doesn't matter where you shoot him. I mean, if you're allowed to use deadly force, you're allowed to use deadly force.
@@ -2000,10 +2018,13 @@ In your home? It's a different story. You're justified generally in doing someth
 Yeah, you were going to read one as a matter of fact.
 
 [02:20:52] Alexander Jason:  
-Yeah, here's one. This is just one. They're written in human English terms that you can not be a lawyer to understand this stuff. Here's one that the judge would read to the jury. It is titled "Resisting an Intruder Upon One's Property." That's the title. Now this is California. This is only California. It says a person may defend his home or habitation against anyone who manifestly intends or endeavors in a violent or riotous manner to enter that home or habitation, and who appears to intend violence to any person in the house. The amount of force which the person may use in resisting such trespass is limited by what would appear to be a reason to a reasonable person in the same same or similar circumstances necessary to resist the violent or unlawful entry. He is not bound to retreat, even though a retreat might safely be made. He may resist force with force, increasing it in proportion to the intruder's persistence and violence, if the circumstances which are apparent to the homeowner are such as would excite similar fears and a similar belief in a reasonable person. And that means that if you are afraid, you have that fear, whether it's true or not. But if somebody else in that position would have also perceived the situation the way you have, that's what the jury has to decide. Now you can find these jury instructions in the law library. You look them up. The tape discusses this, and that'll give you specifics about this stuff. It's very difficult to get information. If you call the police department, they're not going to tell you this stuff because they think you're maybe some kind of nut that's going to kill your wife and then say that Officer Jones said it was okay. If you ask a lawyer friend of yours, he probably doesn't know about this stuff. He's probably doing wills and business law and other things. Sure. This is a very specific area. So, and if you ask the guy at the gun store, he's going to give you wrong information. So the best thing you can do is get the jury instructions for your state, or if I might may say, get my tape. And by the way, the people they called me. The people that take the orders, and they said, the gang people are calling him. Please don't ask the people who answer the phone about the. They just take the orders. They don't know anything about the guns or about the law or anything.
+Yeah, here's one. This is just one. They're written in human English terms that you can not be a lawyer to understand this stuff. Here's one that the judge would read to the jury. It is titled "Resisting an Intruder Upon One's Property." That's the title. Now this is California. This is only California. It says a person may defend his home or habitation against anyone who manifestly intends or endeavors in a violent or riotous manner to enter that home or habitation, and who appears to intend violence to any person in the house. The amount of force which the person may use in resisting such trespass is limited by what would appear to be a reason to a reasonable person in the same same or similar circumstances necessary to resist the violent or unlawful entry. He is not bound to retreat, even though a retreat might safely be made. He may resist force with force, increasing it in proportion to the intruder's persistence and violence, if the circumstances which are apparent to the homeowner are such as would excite similar fears and a similar belief in a reasonable person. And that means that if you are afraid, you have that fear, whether it's true or not. But if somebody else in that position would have also perceived the situation the way you have, that's what the jury has to decide. Now you can find these jury instructions in the law library. You look them up. The tape discusses this, and that'll give you specifics about this stuff. It's very difficult to get information. If you call the police department, they're not going to tell you this stuff because they think you're maybe some kind of nut that's going to kill your wife and then say that Officer Jones said it was okay. If you ask a lawyer friend of yours, he probably doesn't know about this stuff. He's probably doing wills and business law and other things.
 
-[02:22:57] Alexander Jason:  
-So
+[02:22:32] Art Bell:  
+Sure.
+
+[02:22:32] Alexander Jason:  
+This is a very specific area. So, and if you ask the guy at the gun store, he's going to give you wrong information. So the best thing you can do is get the jury instructions for your state, or if I might may say, get my tape. And by the way, the people they called me. The people that take the orders, and they said, the gang people are calling him. Please don't ask the people who answer the phone about the. They just take the orders. They don't know anything about the guns or about the law or anything. So-
 
 [02:22:57] Art Bell:  
 Right.
@@ -2012,10 +2033,22 @@ Right.
 Just if you want to buy a tape, it's the 800-762-7233, 800-762-7233. And you can call. They'll give you the address if you want to send in for a check, or if you want more information or something, they'll help you there.
 
 [02:23:13] Art Bell:  
-Yeah, they're probably asking the poor operators about specific situations, and they're probably going, "I'm sorry, I couldn't begin to advise you." That's right.
+Yeah, they're probably asking the poor operators about specific situations,
+
+[02:23:15] Alexander Jason:  
+Yeah.
+
+[02:23:16] Art Bell:  
+And they're probably going, "I'm sorry, I couldn't begin to advise you."
 
 [02:23:20] Alexander Jason:  
-They say, "Well, I have a gun guy. Well, I have a 22 or something." Is asking, you know, they just they just take orders. They don't they don't know anything.
+That's right. They say, "Well, I have a gun guy. Well, I have a 22 or something." Is asking, you know, they just they just take orders. They don't-
+
+[02:23:26] Art Bell:  
+All right.
+
+[02:23:26] Alexander Jason:  
+They don't know anything.
 
 [02:23:27] Art Bell:  
 All right. West of the Rockies, you're on the air with Alex Jason. Good morning.
@@ -2105,7 +2138,7 @@ Yes.
 Yeah, we're here.
 
 [02:27:27] Caller 14 (Ron):  
-Well, what we got, what we had going on is I had this gentleman getting in the front seat of my car, uninvited, and a good lesson to be learned here. Always lock your doors, but never let. He had jumped in and he wouldn't get out, and he wanted a ride, but actually he wanted more than that. He wanted some money. After I told him to get out of the car, and he wouldn't, it came down to give him some money, and he'd leave. And you know, basically, I couldn't. I just couldn't get him out of the car. And yeah, and you know, what I did is I just drove right to a police officer, hopped out, walked up to him, and told him the situation. They arrested him, but you know they couldn't hold him. And it was a real funny thing, you know, because he didn't pull a weapon out on me or anything. But you know, he gave me three choices. He told me either give me some money, or you call somebody who can get some money. And he didn't give me the third choice.
+Well, what we got, what we had going on is I had this gentleman getting in the front seat of my car, uninvited, and a good lesson to be learned here. Always lock your doors, but nevertheless, he had jumped in and he wouldn't get out, and he wanted a ride, but actually he wanted more than that. He wanted some money. After I told him to get out of the car, and he wouldn't, it came down to give him some money, and he'd leave. And you know, basically, I couldn't. I just couldn't get him out of the car. And yeah, and you know, what I did is I just drove right to a police officer, hopped out, walked up to him, and told him the situation. They arrested him, but you know they couldn't hold him. And it was a real funny thing, you know, because he didn't pull a weapon out on me or anything. But you know, he gave me three choices. He told me either give me some money, or you call somebody who can get some money. And he didn't give me the third choice.
 
 [02:28:27] Art Bell:  
 Isn't that-
@@ -2298,7 +2331,7 @@ Yes. This is Eric in Phoenix, Arizona.
 [02:39:30] Art Bell:  
 Hi there.
 
-[02:39:31] Art Bell:  
+[02:39:31] Alexander Jason:  
 Hi, Eric.
 
 [02:39:32] Caller 19 (Eric):  

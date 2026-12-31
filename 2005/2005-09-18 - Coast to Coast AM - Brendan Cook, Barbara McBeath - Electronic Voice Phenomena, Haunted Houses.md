@@ -365,7 +365,13 @@ We had picked some up on tape, and then also inside the mausoleum, which you wou
 Now, I can understand that for the purposes, you know, of doing a radio show like this, for example, you would not necessarily bring those sounds forth. But you know what? If you've got some of them, the next time you're on, I would actually appreciate it if you'd include a few of those. Could you possibly?
 
 [00:49:19] Barbara McBeath:  
-Oh yeah, yeah, we can.
+Oh, okay.
+
+[00:49:19] Brendan Cook:  
+Oh yeah.
+
+[00:49:20] Barbara McBeath:  
+Yeah, we can.
 
 [00:49:21] Art Bell:  
 Because a lot of people want to know the answer to that question. If we move on to some other realm, if we if our consciousness continues to exist, then what about that of our beloved animals?
@@ -637,11 +643,8 @@ It ran away. That's of course another very troubling thing about EVP in general.
 [01:04:03] Barbara McBeath:  
 I would say that at least 80% that we get are children.
 
-[01:04:07] Art Bell:  
-Yeah.
-
-[01:04:08] Brendan Cook:  
-Yeah.
+[01:04:07] Brendan Cook:  
+Yeah, yeah.
 
 [01:04:09] Art Bell:  
 Why?
@@ -671,7 +674,13 @@ Yes, it sounds like a child to us.
 All right. Did you two get the feeling that you were in the presence of something negative when you were there?
 
 [01:05:38] Brendan Cook:  
-I did. I thought, and I don't know if it's so much what these people were involved in, or if it will what was actually there. I mean, the entity that was actually there. I told Barbara when I was going through some of these voices that I had a feeling. I mean, you'll hear a man's voice, you'll hear a woman's voice, you'll hear a child's voice, all from the same house, and I get the feeling this is all the same entity. I don't think this is different voices.
+I did. I thought, and I don't know if it's so much what these people were involved in, or if it will what was actually there. I mean, the entity that was actually there. I told Barbara when I was going through some of these voices that I had a feeling. I mean, you'll hear a man's voice, you'll hear a woman's voice, you'll hear a child's voice, all from the same house, and I get the feeling this is all the same-
+
+[01:06:00] Barbara McBeath:  
+Entity.
+
+[01:06:00] Brendan Cook:  
+The same entity. I don't think this is different voices.
 
 [01:06:03] Art Bell:  
 Really?
@@ -682,7 +691,10 @@ I just-
 [01:06:05] Barbara McBeath:  
 It's like Brendan had the impression that it was some entity playing a game with us.
 
-[01:06:11] Art Bell:  
+[01:06:13] Brendan Cook:  
+Mm-hmm.
+
+[01:06:14] Art Bell:  
 And you two both feel that the women who were living there opened this door?
 
 [01:06:19] Brendan Cook:  
@@ -773,10 +785,10 @@ Yeah, exactly. I mean, the majority of people are taught that this stuff does no
 It depends on what family you're from.
 
 [01:09:38] Brendan Cook:  
-Well, that's true, but you know, it's on the lines of the tooth fairy and things like that.
+Well, that's true, but you know, it's on the lines of the tooth fairy and things like that. So-
 
 [01:09:44] Art Bell:  
-So I'm not trying. I don't know if that's true. I, you know, there are a lot of households where they do. I mean, if you believe that the spirit continues, then the idea of or the concept of ghosts is not that difficult to grasp, is it?
+I'm not trying. I don't know if that's true. I, you know, there are a lot of households where they do. I mean, if you believe that the spirit continues, then the idea of or the concept of ghosts is not that difficult to grasp, is it?
 
 [01:09:59] Brendan Cook:  
 Not so much the concept, but to actually believe in it, and that's where we see a lot of this. You know, we do lectures and things like that, and people say, you know, I've been told that this doesn't exist. So what you're showing me is, and they almost start getting defensive with it because they have it set in their mind that this does not exist, and we're trying to challenge what they've believed for so long.
@@ -1544,10 +1556,10 @@ That's just that's what it's called. Is the Exchange Building? It's been, I mean
 Okay, all right. So a mental health facility where you would expect to get some pretty unusual stuff, I suppose, huh?
 
 [01:49:21] Brendan Cook:  
-Oh yeah, yeah, exactly.
+Oh yeah, yeah, exactly. In fact-
 
-[01:49:22] Barbara McBeath:  
-In fact, we did get some unusual stuff there.
+[01:49:23] Barbara McBeath:  
+We did get some unusual stuff there.
 
 [01:49:26] Brendan Cook:  
 Yesterday, I had an email from the woman that owns it. I mean, we're in constant contact with her, you know, because this is an ongoing investigation that we're involved with.
@@ -1855,7 +1867,7 @@ Well, there is the big problem. All right, I must say that most of the people se
 [02:07:45] Barbara McBeath:  
 Yes.
 
-[02:07:45] Art Bell:  
+[02:07:45] Brendan Cook:  
 Oh yes.
 
 [02:07:47] Art Bell:  
@@ -2159,19 +2171,34 @@ Okay, hold on, caller. Brendan?
 Yeah, yeah, we don't do it. There are groups out there that are working with things like that,
 
 [02:19:14] Art Bell:  
-And it should be added there are groups all over the world doing the same kind of thing. You two are, right?
+And it should be added there are groups all over the world doing the same kind of thing you two are, right?
+
+[02:19:20] Barbara McBeath:  
+Exactly.
 
 [02:19:20] Brendan Cook:  
-Oh, there are.
+Oh, there are. Yeah, there, and I mean, you know, there's some great groups out there that do some great work, especially in Germany. You've got you know the Atlantic Paranormal Society that-
 
-[02:19:21] Brendan Cook:  
-Yeah, there, and I mean, you know, there's some great groups out there that do some great work, especially in Germany. You've got you know the Atlantic Paranormal Society, the Sci Fi show. I mean, there are some really serious people out there.
+[02:19:30] Art Bell:  
+Okay.
+
+[02:19:30] Brendan Cook:  
+Does this Sci Fi show. I mean, there are some really serious people out there.
 
 [02:19:35] Art Bell:  
-Oh, this is a very serious subject, and the audience should understand this is a worldwide phenomenon.
+Oh, this is a very serious subject, and the audience should understand this is a worldwide phenomena.
 
 [02:19:41] Brendan Cook:  
-Oh, yes, it is very worldwide.
+Oh, yes.
+
+[02:19:41] Barbara McBeath:  
+Yes.
+
+[02:19:42] Art Bell:  
+In, in-
+
+[02:19:42] Brendan Cook:  
+It is very worldwide.
 
 [02:19:43] Art Bell:  
 Yes, and in Germany, do the Germans receive the bulk of their EVPs in German?

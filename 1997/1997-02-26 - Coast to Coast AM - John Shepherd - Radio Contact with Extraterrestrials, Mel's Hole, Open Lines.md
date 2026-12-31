@@ -119,7 +119,7 @@ Because I heard a lot of this through WJR radio when I was living on the southea
 Mm-hmm.
 
 [00:14:19] John Shepherd:  
-During this time, I was glued to that radio. It was mysterious. I was hearing these incredible stories about this object that sat down in a farmer's field that had was like a large oval shape and had a quilted surface to it. And the farmer that owned the field and his son went out there to look at it. Didn't get very close, and to where the point where the son said something like, "Look at that awful thing," and it started to glow and it lifted off the ground and took off. And it was really just had me transfixed. I have no other words for it. And something unusual happened shortly thereafter because I was so fascinated with these sightings. I spent nights outside watching with a. I had a Tasco 10-power handheld spotting scope. Nothing fancy. I would sit out there evenings and watch the sky and watch the sky. See lots of planes go over. You know the regular kind of thing.
+During this time, I was glued to that radio. It was mysterious. I was hearing these incredible stories about this object that sat down in a farmer's field that had was like a large oval shape and had a quilted surface to it. And the farmer that owned the field and his son went out there to look at it. Didn't get very close, and to where the point where the son said something like, "Look at that awful thing," and it started to glow and it lifted off the ground and took off. And it was really just had me tranced. I have no other words for it. And something unusual happened shortly thereafter because I was so fascinated with these sightings. I spent nights outside watching with a. I had a Tasco 10-power handheld spotting scope. Nothing fancy. I would sit out there evenings and watch the sky and watch the sky. See lots of planes go over. You know the regular kind of thing.
 
 [00:15:14] Art Bell:  
 Sure.
@@ -2017,7 +2017,13 @@ Yeah.
 3.
 
 [02:36:47] Caller 24 (Dan):  
-That's about it. Oh, on the BayGen radio. Yeah, I've had one of those for several months, and I'll tell you what, that everything you say it is, great for camping. I take that along with my Select-A-Tenna. W. People that don't have one, they don't know what they're missing.
+That's about it. Oh, on the BayGen radio. Yeah, I've had one of those for several months, and I'll tell you what, that everything you say it is, great for camping. I take that along with my Select-A-Tenna. Tell you-
+
+[02:37:01] Art Bell:  
+It is, if-
+
+[02:37:01] Caller 24 (Dan):  
+People out there that don't have one, they don't know what they're missing.
 
 [02:37:03] Art Bell:  
 I know it's a wonderful radio. I appreciate the call, sir. Thank you. There are a lot of odd things that you will hear on shortwave that are very hard to explain, and they are various things. Many of them are codes. Some from the government. Some, no doubt, from drug dealers. All kinds of nefarious, strange sources in all corners of the world. That is part of the adventure of shortwave. West of the Rockies, you're on the air. Hi. Oh, we just missed them. Wild card line, you're on the air. Good morning.
@@ -3280,7 +3286,13 @@ Good. Okay. Great. I wanted to talk directly to that caller that said that we we
 Yes.
 
 [03:24:37] Caller 40 (Pat):  
-It's. I was exasperated when I heard it. When he, if he ever took a look at the Hubble Deep Field that they took a picture of with billions of galaxies to behold, trails of starbeach.
+It's. I was exasperated when I heard it. When he, if he ever took a look at the Hubble Deep Field that they took a picture of with billions of galaxies to behold-
+
+[03:24:50] Art Bell:  
+Yes, I know.
+
+[03:24:51] Caller 40 (Pat):  
+Trillions of stars each.
 
 [03:24:52] Art Bell:  
 I know.

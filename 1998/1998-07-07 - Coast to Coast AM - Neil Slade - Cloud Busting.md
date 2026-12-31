@@ -2708,7 +2708,19 @@ Yeah, I know what you're saying. Actually, when you talk when you're trying to s
 Okay.
 
 [02:53:22] Neil Slade:  
-Now everybody's certainly going to be in reptilian competitive mode a certain degree. But the team that wins, the quarterback who does the best job is the one who's using more frontal lobes, the one who can see the future,
+Now everybody's certainly going to be in reptilian competitive mode -
+
+[02:53:26] Art Bell:  
+Yep.
+
+[02:53:26] Neil Slade:  
+A certain degree.
+
+[02:53:27] Art Bell:  
+Yep.
+
+[02:53:27] Neil Slade:  
+But the team that wins, the quarterback who does the best job is the one who's using more frontal lobes, the one who can see the future,
 
 [02:53:38] Art Bell:  
 Yes,

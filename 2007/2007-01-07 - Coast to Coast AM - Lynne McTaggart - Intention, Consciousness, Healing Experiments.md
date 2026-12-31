@@ -673,7 +673,13 @@ Absolutely. I mean, interesting studies of psychics. You know, the famous psychi
 Yes.
 
 [01:04:56] Lynne McTaggart:  
-He was studied as well in the while he was in the process of remote viewing, his brain was not in an alpha state of slowed down. That's when your brain wave is. Brain waves are like light meditation or light dreaming. His brain waves were up there in gamma as well. So his his he had moved into a state of peak attention. So what I tend to suggest for people is that they try to do things like mindfulness meditation, which is a mindful and just exquisite awareness of the present, everything that's going out on what your breathing feels like, what the room smells like, just attending to every moment without judgment, and that helps you develop the state of peak attention.
+He was studied as well in the while he was in the process of remote viewing, his brain was not in an alpha state of slowed down. That's when your brain wave is. Brain waves are like light meditation or light dreaming. His brain waves were up there in gamma as well. So his his he had moved into a state of peak attention. So what I tend to suggest for people is that they try to do things like mindfulness meditation, which is a mindful and just exquisite awareness of the present, everything that's going out- on, what your breathing feels like,
+
+[01:05:36] Art Bell:  
+Mm-hmm.
+
+[01:05:36] Lynne McTaggart:  
+What the room smells like, just attending to every moment without judgment, and that helps you develop the state of peak attention.
 
 [01:05:46] Art Bell:  
 Okay. You have so you you've looked at the studies of these people, or have you actually yourself ever studied these people, gone to these people?
@@ -1282,7 +1288,13 @@ That's fabulous. If you'd like to log on and just log on to our website, `theint
 Mm-hmm. Okay, there you go. If I was going to do it, I would have aimed the power at myself because that is my current struggle. Anthony in Joplin, Missouri, you're on with Lynne McTaggart.
 
 [02:33:30] Caller 18 (Anthony):  
-Yes, Art, it's a complete honor to speak with you. We were in a physiological psychology class I had in college, which is like an overview of the brain and the nervous system. The instructor we were talking about either the amygdala or glucocorticoids. And he brought up that there was a part of the brain, and I don't recall what it is. And I'm hoping Lynne knows that he claimed that scientists were working on figuring out how to turn it on because it would it could cure cure our bodies of anything. But like I said, I don't remember what he was talking about. And I also want to know if she felt like with the conflicting religions, if that was like you know incompatible computer programs, you know, which is bound to create conflict. And I'll listen off the air. Thank you.
+Yes, Art, it's a complete honor to speak with you.
+
+[02:33:33] Art Bell:  
+Thank you.
+
+[02:33:33] Caller 18 (Anthony):  
+We were in a physiological psychology class I had in college, which is like an overview of the brain and the nervous system. The instructor we were talking about either the amygdala or glucocorticoids. And he brought up that there was a part of the brain, and I don't recall what it is. And I'm hoping Lynne knows that he claimed that scientists were working on figuring out how to turn it on because it would it could cure cure our bodies of anything. But like I said, I don't remember what he was talking about. And I also want to know if she felt like with the conflicting religions, if that was like you know incompatible computer programs, you know, which is bound to create conflict. And I'll listen off the air. Thank you.
 
 [02:34:20] Lynne McTaggart:  
 Okay. Okay. Thank you for that interesting double question. Yes, on the prayer studies, I think one of the problems were that there was an incompatibility between the belief of the recipients and the prayers. I mean, in one study, they used people from religions all around the world, and then they used people who were, you know, part of the Bible Belt as the recipients. And I think that probably there has to be this compatibility between the religions. In terms of the brain, I don't. I have no idea what he was talking about. If we can turn this on, it's going to cure everything.

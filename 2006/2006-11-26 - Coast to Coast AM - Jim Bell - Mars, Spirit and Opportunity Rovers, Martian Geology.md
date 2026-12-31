@@ -122,13 +122,19 @@ But is that just any proton or all protons? Or I don't understand how it—does 
 It chooses its mate. There's a positive and negative to everything. I'm not- look. This is a leading edge science that I'm not even all that conversant with. But I think that if it happens, if for example, they prove this really is happening, and they, in essence, get a message 50 microseconds before they sent it. We are on our way to time travel.
 
 [00:29:25] Caller 3 (Sheila):  
-Well, that's true. Are you going to be the first one in line?
+Well, that's true.
+
+[00:29:27] Art Bell:  
+Yeah.
+
+[00:29:27] Caller 3 (Sheila):  
+Are you going to be the first one in line?
 
 [00:29:30] Art Bell:  
 Ah,
 
 [00:29:32] Caller 3 (Sheila):  
-Or the second.
+Or the second one?
 
 [00:29:33] Art Bell:  
 I've said if time travel, and I don't think it's going to happen for human beings in my lifetime, unless it's already happened, and some previous guests I've had on the subject actually have disappeared in time. Then, otherwise, I don't think it's going to happen in my lifetime. But I've always said I would choose to go back to the time of Christ to see if it really happened the way it has been written.

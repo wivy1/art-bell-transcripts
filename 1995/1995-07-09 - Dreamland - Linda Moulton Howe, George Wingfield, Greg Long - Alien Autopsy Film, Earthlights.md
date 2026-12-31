@@ -447,7 +447,7 @@ All right, that would suggest a large electromagnetic field to affect an automob
 Yeah, well that's true. That's true.
 
 [00:55:53] Art Bell:  
-So on the other hand, that would not necessarily be out of line with something that would be produced by pressure, I suppose, from the Earth. Gee, this is all guesswork. There are a lot of people talking about beings of light. I'm sure you've heard that phrase a million times. Any connection, you think?
+So on the other hand, that would not necessarily be out of line with something that would be produced by pressure, I suppose, from the Earth. Gee, this is all guesswork. There are a lot of people talking about beings of light. I'm sure you've heard that phrase a million times. Any connection, do you think?
 
 [00:56:15] Greg Long:  
 Well, you know, there's another report that I should mention to you, and it's The Interrupted Journey by John Fuller, which is an interesting chronicle of Betty and Barney Hill's, you know, famous abduction case.

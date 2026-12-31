@@ -1329,7 +1329,13 @@ And we don't do that anymore.
 We are,
 
 [01:44:35] Chet Snow:  
-And we shove them off into retirement centers.
+And we shove them off into -
+
+[01:44:37] Art Bell:  
+It's true.
+
+[01:44:37] Chet Snow:  
+Retirement centers.
 
 [01:44:38] Art Bell:  
 We are disconnected,

@@ -274,10 +274,16 @@ He said that the shuttle, the one up after the Columbia, that would come down in
 It didn't happen either.
 
 [00:28:32] Caller 5 (Greg):  
-Okay, all right. I I just I'm kind of trying to get their consistencies here about some things, you know. Even people that work at McDonald's, you know, the federal government makes billions of dollars every year taking taxes out, and he's calling them wasteful consumers. And people are getting systematically slaughtered in Indiana and. Indiana, yeah, death camps in Indiana and death
+Okay, all right. I I just I'm kind of trying to get their consistencies here about some things, you know. Even people that work at McDonald's, you know, the federal government makes billions of dollars every year taking taxes out, and he's calling them wasteful consumers. And people are getting systematically slaughtered in Indiana, and-
+
+[00:28:57] Art Bell:  
+Indiana.
+
+[00:28:58] Caller 5 (Greg):  
+Yeah, death camps in Indiana, and-
 
 [00:29:00] Art Bell:  
-Camps in Indiana. Well, you don't honestly believe that, do you?
+Death camps in Indiana. Well, you don't honestly believe that, do you?
 
 [00:29:03] Caller 5 (Greg):  
 No, sir. I just find it's kind of strange that after the millennium, after especially 9/11, that you don't hear anything about it.

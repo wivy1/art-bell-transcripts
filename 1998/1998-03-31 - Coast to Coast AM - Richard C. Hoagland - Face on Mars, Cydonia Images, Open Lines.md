@@ -599,13 +599,13 @@ You know what people need to realize is that you and I had some interesting conv
 That's right.
 
 [01:02:00] Richard C. Hoagland:  
-And come at me hard. I said I really want you to take a strong position and question me closely and sharply. And I think people the other night might have gotten a misimpression because I did not feel at all off-put by the tone and the temper of our discussion, and given the fact of the faxes and the emails and all that that got the points that David and I were trying to make, it's obvious that as part of the discussion there was a lot more light than heat. So I don't want people to take it out on you because I simply asked you
+And come at me hard. I said I really want you to take a strong position and question me closely and sharply. And I think people the other night might have gotten a misimpression because I did not feel at all off-put by the tone and the temper of our discussion, and given the fact of the faxes and the emails and all that that got the points that David and I were trying to make, it's obvious that as part of the discussion there was a lot more light than heat. So I don't want people to take it out on you because I specifically asked you-
 
-[01:02:33] Art Bell:  
-Again, Richard. I don't care. People take things out on me all the time. I'm used to
+[01:02:32] Art Bell:  
+Oh, I- Look, I- Again, Richard, I don't care. People take things out on me all the time. I'm used to-
 
-[01:02:37] Richard C. Hoagland:  
-When my friends are unjustly accused, I get a little bit upset.
+[01:02:35] Richard C. Hoagland:  
+Well, I- When my friends are- When my friends are unjustly accused, I get a little bit upset.
 
 [01:02:42] Art Bell:  
 My position hasn't changed. I think that metaphors are extremely interpretive. They may be useful, but the public doesn't understand a lot of them. To which I will get, well, you underestimate your audience. But when you get something like the feet are cold, all right, well that could mean a lot of things. Could mean that subconsciously this person is getting cold feet about what they're saying or thinking or planning. It could mean that some little part in a spacecraft is going to freeze and blow up. Who the hell knows?
@@ -1295,7 +1295,13 @@ What Malin or someone in his control could do, not will do, but could do, is hav
 So that they would download and go honestly through.
 
 [02:10:50] Richard C. Hoagland:  
-They put them on the tape recorder, and when the commands are given, yeah, you know, all right. So that's been done. Then they come back down. Now that that can only happen if nobody's watching the numbers, because computers operate with numbers. When Malin's reversal the other night said we deceive our ships with little blank. David and I think that might be a clue to how Malin plans to do this, if he plans to do this at all, because the way you deceive a computer is you simply give it the wrong code. In other words, instead of uploading instructions to have the camera actually take the pictures at 12:33 next Sunday morning in the predawn hours, which by the way is 3:33 Washington time.
+They put them on the tape recorder, and when the commands are given, yeah, you know, all right. So that's been done. Then they come back down. Now that that can only happen if nobody's watching the numbers, because computers operate with numbers. When Malin's reversal the other night said we deceive our ships with little blank. David and I think that might be a clue to how Malin plans to do this, if he plans to do this at all, because the way you deceive a computer is you simply give it the wrong code. In other words, instead of uploading instructions to have the camera actually take the pictures at 12:33 next Sunday morning in the predawn hours,
+
+[02:11:30] Art Bell:  
+Yeah.
+
+[02:11:30] Richard C. Hoagland:  
+Which by the way is 3:33 Washington time.
 
 [02:11:32] Art Bell:  
 Yeah,

@@ -282,7 +282,13 @@ Get off. Off, off.
 Oh my God.
 
 [00:34:44] Art Bell:  
-No, not. I heard you're a cat person. It's just Art Bell.
+No, not, indeed not.
+
+[00:34:45] Caller 5 (Charlie):  
+I heard you're a cat person.
+
+[00:34:46] Art Bell:  
+It's just Art Bell.
 
 [00:34:48] Caller 5 (Charlie):  
 I heard you're a cat person.
@@ -635,10 +641,13 @@ So yes, that's fair.
 How hard was it after an experience to make the transition? I mean, my God, every day you had to come back. You said it was happening two or three times a week. You had to come back, and there was your wife, there was your business. There was the real world, and you had to make the transition back to the real world. How hard was that?
 
 [01:13:36] Jim Sparks:  
-It wasn't. It wasn't a good transition in those first six years at all. And I, relative to the whole, when you look at the big picture, yeah, I handled it well. But relative to those first few years, no, I wasn't adjusting. And again, I was like I said, I had a buffer there where I could. I had a one business where I had a partnership with a gentleman and his wife, and they were trusted friends, and they ran that aspect of the business because I couldn't even. That was in North Carolina where I couldn't even become part of it anymore. Where this it consumed me, and you know, and I went through all kinds of phases with this because I never was one for alcohol or drugs or anything like that. Sure, I would socially drink and things, but I started drinking, and it was not like me to drink like I was. And I mean, I got to the point where I looked like I stopped eating. I lost, God, I dropped between 35 and 50 pounds, and you know, I was only at the time like 180, and I dropped 35 to 50 pounds from that. I looked like at my lowest point. I looked like Howard Hughes. I think I kind of joke about it, but like Howard Hughes did with the fingernails and the long hair, and you know, not shaving and all that. And I woke up one morning, and I said to myself, "Man,
+It wasn't. It wasn't a good transition in those first six years at all. And I, relative to the whole, when you look at the big picture, yeah, I handled it well. But relative to those first few years, no, I wasn't adjusting. And again, I was like I said, I had a buffer there where I could. I had a one business where I had a partnership with a gentleman and his wife, and they were trusted friends, and they ran that aspect of the business because I couldn't even. That was in North Carolina where I couldn't even become part of it anymore. Where this it consumed me, and you know, and I went through all kinds of phases with this because I never was one for alcohol or drugs or anything like that. Sure, I would socially drink and things, but I started drinking, and it was not like me to drink like I was. And I mean, I got to the point where I looked like I stopped eating. I lost, God, I dropped between 35 and 50 pounds, and you know, I was only at the time like 180, and I dropped 35 to 50 pounds from that. I looked like at my lowest point. I looked like Howard Hughes. I think I kind of joke about it, but like Howard Hughes did with the fingernails and the long hair, and you know, not shaving and all that. And I woke up one morning, and I said to myself, "Man." I looked at myself and said, "This is- that's it. I am not going to let this happen. I'm not going to let them do this to me. That's it." And I brought myself right back up almost immediately, within a few weeks or a month, and you know, didn't turn anything to to numb me. In other words, to try because the the more the number I the number I the more I numbed to myself, the harder it was on myself. If you follow what I'm saying.
 
-[01:15:07] Jim Sparks:  
-I looked at myself and said, 'This is that's it. I am not going to let this happen. I'm not going to let them do this to me. That's it.' And I brought myself right back up almost immediately, within a few weeks or a month, and you know, didn't turn anything to to numb me. In other words, to try because the the more the number I the number I the more I numbed to myself, the harder it was on myself. If you follow what I'm saying, so no, it wasn't good. It was awful. It was terrible. It was traumatic. And again, the M.O. with this thing is isolation. So I was isolated. Nobody believed me.
+[01:15:34] Art Bell:  
+I do.
+
+[01:15:34] Jim Sparks:  
+So no, it wasn't good. It was awful. It was terrible. It was traumatic. And again, the M.O. with this thing is isolation. So I was isolated. Nobody believed me.
 
 [01:15:44] Art Bell:  
 Jim, did you what? What did you do? Did you first go to your wife with this?
@@ -677,10 +686,13 @@ And then I didn't respond fast because I don't. I've learned to certain degrees 
 No more football. Yeah. All right. You wrote a book called The Keepers. How long ago did you write this book?
 
 [01:22:37] Jim Sparks:  
-I started it almost 10 years ago, and it went to. Took a couple years to write, and it took about a year editing, and then it. I wasn't really strong about trying to move it, and Random House bought it, and they held it for three years, but they never published it, and then John, as in John Mack, introduced
+I started it almost 10 years ago, and it went to. Took a couple years to write, and it took about a year editing, and then it. I wasn't really strong about trying to move it, and Random House bought it, and they held it for three years, but they never published it, and then John, as in John Mack, introduced the book here a couple of years ago to, or the manuscript at the time to Granite Publishing.
 
-[01:23:06] Jim Sparks:  
-The book here a couple of years ago to, or the manuscript at the time to Granite Publishing, and they're the ones that have it now, and it's published.
+[01:23:11] Art Bell:  
+Mm-hmm.
+
+[01:23:12] Jim Sparks:  
+And they're the ones that have it now, and it's published.
 
 [01:23:16] Art Bell:  
 Maybe it was good for you. I've written books, and it's very cathartic to read a book to write a book. It really is to go back over the experiences. It's very cathartic. It's good for you. Anyway, you explained that you were trained by the Greys, and have had dealings with the reptilians. Now, whatever you can, just for a moment,

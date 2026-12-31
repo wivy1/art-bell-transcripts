@@ -559,14 +559,14 @@ Uh-huh.
 [00:54:14] Bonnie Ramthun:  
 And it's a locked room murder mystery. You have to figure out who done it as well as how done it, and the murder itself causes a cascade of events which leads to a terrorist group getting hold of information which they use to launch a nuclear weapon at the United States.
 
+[00:54:31] Art Bell:  
+Uh-huh.
+
+[00:54:32] Bonnie Ramthun:  
+So it's kind of-
+
 [00:54:32] Art Bell:  
-So-
-
-[00:54:33] Bonnie Ramthun:  
-Yeah.
-
-[00:54:33] Art Bell:  
-I'm sure your bosses, ex-bosses, were real happy about that.
+Yeah, I'm sure your bosses, ex-bosses, were real happy about that.
 
 [00:54:37] Bonnie Ramthun:  
 Yeah. Well, especially because the scenarios that we ran, I had such fun with the scenarios. There was one scenario that we ran that I mention in the book, where England tried to take us back as a colony. We would play all sorts of different games, and the world that we created was a essentially think of it as a three-dimensional chess board.
@@ -1028,7 +1028,13 @@ Of Saddam Hussein, yeah, thermobaric. Oh, all of a sudden it doesn't seem so nas
 Right.
 
 [01:18:39] Bonnie Ramthun:  
-Because I don't. It just to think, one guy gets sick, and then he's in Baghdad, and he gets on a plane, or you know, we, you know, the scenario, you know, the drill. Don't even like to think about that.
+Because I don't- It just- To think, just to think, one guy gets sick, and then he's in Baghdad, and he gets on a plane.
+
+[01:18:47] Art Bell:  
+Yeah.
+
+[01:18:47] Bonnie Ramthun:  
+Or, you know, we, you know, the scenario, you know, the drill. Don't even like to think about that.
 
 [01:18:53] Art Bell:  
 That is, unfortunately, probably more likely today, kind of 2002 scenario than nuclear, all-out nuclear war, for sure, isn't it?
@@ -2372,10 +2378,22 @@ Yeah,
 That's you would hope that our government wouldn't do that. And so far in our history, we haven't. We're not. We had our time of empire where we went out and conquered territory,
 
 [02:23:52] Art Bell:  
-And but still, if we build this, there is going to come that interesting moment where the Russians, which still, after all, do pay attention to things, are going to say, look, if this goes any further at all, our weapons are useless. We either use them now, or yeah, yeah.
+And but still, if we build this, there is going to come that interesting moment where the Russians, which still, after all, do pay attention to things, are going to say, look, if this goes any further at all, our weapons are useless. We either use them now, or-
+
+[02:24:07] Bonnie Ramthun:  
+Oh, I see.
+
+[02:24:08] Art Bell:  
+Yeah, yeah.
 
 [02:24:09] Bonnie Ramthun:  
-Right. Well, who's to say it isn't already built, Art?
+Right.
+
+[02:24:09] Art Bell:  
+Mm-hmm.
+
+[02:24:10] Bonnie Ramthun:  
+Well, who's to say it isn't already built, Art?
 
 [02:24:15] Art Bell:  
 West of the Rockies. You're on the air with Bonnie Ramthun. Hi.

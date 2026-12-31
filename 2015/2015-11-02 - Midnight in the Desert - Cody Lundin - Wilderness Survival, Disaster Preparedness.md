@@ -449,7 +449,13 @@ Okay, how much of an issue was that in the show itself? In other words, you had 
 Well, what's the rush? You know, I mean, unless you're running from something, which we're not.
 
 [00:41:05] Art Bell:  
-Oh, come on! It's TV. It's TV. I've done TV. It's nothing but a rush. That's all they do in TV and movies is rush.
+Oh, come on! It's TV. It's TV. I've done TV, and-
+
+[00:41:08] Cody Lundin:  
+Exactly.
+
+[00:41:09] Art Bell:  
+It's nothing but a rush. That's all they do in TV and movies is rush.
 
 [00:41:13] Cody Lundin:  
 You are right, and most TV, all TV, is produced, and we can talk about that later. So, as far as me not getting somewhere fast enough, you know, where we were going, you know, what was the rush to do that?

@@ -1775,19 +1775,37 @@ This is all true.
 And they can do dating. The last they found about 3,500 years ago or so, they were frozen and then they jumped back. There is a track jumping back 3,600 years, and we do have that some of that information on the website.
 
 [02:15:53] Art Bell:  
-So then there is plenty of evidence that at that time.
+So then-
+
+[02:15:53] Nancy Lieder:  
+The crust moved.
+
+[02:15:54] Art Bell:  
+Then there is plenty of evidence that-
+
+[02:15:56] Nancy Lieder:  
+Oh.
+
+[02:15:56] Art Bell:  
+At that time.
 
 [02:15:57] Nancy Lieder:  
 Oh yes.
 
 [02:15:59] Art Bell:  
-Why?
+Huh. Huh. Boy.
 
 [02:16:03] Nancy Lieder:  
-People look at the puzzle in pieces. Are they? They say, "Well, we've got the frozen mastodons. Well, we had ice ages or wandering poles." They don't put all the pieces together because they have no answer for that. So this ZetaTalk has put all this together with an explanation that makes sense.
+People look at the puzzle in pieces, Art. They say, "Well, we've got the frozen mastodons. Well, we had ice ages or wandering poles." They don't put all the pieces together because they have no answer for that. So this ZetaTalk has put all this together with an explanation that makes sense.
 
 [02:16:22] Art Bell:  
-Okay, if you know about this, and our government is aware, then what are their plans? I mean, here we are proceeding with these trivial pursuits of killing Taliban and grieving about the attack on America and what may yet come and worried about that and all the rest. I mean, trivial compared to what you're talking about. If a planet or a body of whatever it is is going to come this close and kill 9 out of 10 people, I'd say that's right on up there. And the government by now certainly knows about it. If Nancy Lieder does,
+Okay.
+
+[02:16:22] Nancy Lieder:  
+But it's very scary.
+
+[02:16:23] Art Bell:  
+If you know about this, and our government is aware, then what are their plans? I mean, here we are proceeding with these trivial pursuits of killing Taliban and grieving about the attack on America and what may yet come and worried about that and all the rest. I mean, trivial compared to what you're talking about. If a planet or a body of whatever it is is going to come this close and kill 9 out of 10 people, I'd say that's right on up there. And the government by now certainly knows about it. If Nancy Lieder does,
 
 [02:17:02] Nancy Lieder:  
 Yes, they definitely know about it. And people at Kokomo, Indiana, will tell you that the Kokomo Hum is related because they're burrowing in there, making an underground. Mount Weather used to be the place of choice, but it's too close to the coast.

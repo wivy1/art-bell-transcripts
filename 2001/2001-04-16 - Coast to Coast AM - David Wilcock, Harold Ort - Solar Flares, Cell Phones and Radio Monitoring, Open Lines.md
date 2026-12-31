@@ -359,10 +359,10 @@ That it conducts electricity.
 Sure.
 
 [00:27:52] David Wilcock:  
-The whole solar system is becoming a better conductor. The energy is charging up all throughout the solar system. For example, there's a tube of ionizing radiation of plasma that has become visibly glowing at the strength of over 1 million amperes between Io and Jupiter. Enough that you can actually see it that it's glowing. And similarly, this same doctor from Russia, Doctor Alexey Dmitriev, has shown that all the planets are showing signs of, for example, Neptune and Uranus. Both of them have experienced recent magnetic polar shifts because when-
+The whole solar system is becoming a better conductor. The energy is charging up all throughout the solar system. For example, there's a tube of ionizing radiation of plasma that has become visibly glowing at the strength of over 1 million amperes between Io and Jupiter. Enough that you can actually see it that it's glowing. And similarly, this same doctor from Russia, Doctor Alexey Dmitriev, has shown that all the planets are showing signs of, for example, Neptune and Uranus. Both of them have experienced recent magnetic polar shifts because when Voyager-
 
 [00:28:33] Art Bell:  
-You appear to be suggesting that the sun is becoming more active, the sun is becoming a bigger influence, and that it will influence planets, and of course that's what we are- we're a planet- and so you're saying that soon it may have a major influence on us.
+So then you appear to be suggesting that the sun is becoming more active, the sun is becoming a bigger influence, and that it will influence planets, and of course that's what we are- we're a planet- and so you're saying that soon it may have a major influence on us.
 
 [00:28:54] David Wilcock:  
 Absolutely.
@@ -734,10 +734,16 @@ Mm-hmm.
 And it can either be truth or it can be absolute trash. And they tell their story, and then I get like about three or four people or more to vote on whether it was truth or trash. And anyway, it's a lot of fun.
 
 [00:51:36] Harold Ort:  
-You gotta have a prize though, Art.
+You gotta have a prize though, Art. Must be a prize.
 
 [00:51:38] Art Bell:  
-Yeah, yeah, I know. We dig up usually some kind of prize.
+Yeah, yeah, I know. We-
+
+[00:51:40] Harold Ort:  
+Yeah.
+
+[00:51:40] Art Bell:  
+We dig up usually some kind of prize.
 
 [00:51:42] Harold Ort:  
 Good. There you go.
@@ -1598,7 +1604,13 @@ Yep.
 I love these names. I just love these names, and these people operate on shortwave, don't they?
 
 [01:29:14] Harold Ort:  
-Yeah, they operate on shortwave so they get a worldwide audience. You know, these radios are readily available, and, you know, setting up- and if I can work Germany with 20 watts, imagine what you can do with 150 or 200. And they're typically evenings, obviously. Yes, holiday we- or weekends, holiday weekends, Halloween weekends, a big- any weekend. But 6955, tune it in, or 6950, upper or lower sideband on that Sangean, and you're in business. But yeah, a lot of parodies when Bill Clinton- and we're going back into it, of course- but with the Bill Clinton-Monica Lewinsky thing, the pirate radio scene was outrageous, outrageous.
+Yeah, they operate on shortwave so they get a worldwide audience. You know, these radios are readily available, and, you know, setting up- and if I can work Germany with 20 watts, imagine what you can do with 150 or 200. And they're typically evenings, obviously. Yes, holiday we- or weekends, holiday weekends, Halloween weekends, a big- any weekend. But 6955, tune it in, or 6950, upper or lower sideband on that Sangean, and you're in business. But yeah, a lot of parodies when Bill Clinton- and we're going back into it, of course- but with the Bill Clinton-Monica Lewinsky thing, the pirate radio scene was awash.
+
+[01:29:50] Art Bell:  
+Outrageous.
+
+[01:29:51] Harold Ort:  
+It was outrageous.
 
 [01:29:52] Art Bell:  
 I noticed that some of these pirate radio stations will even send you a card of confirmation. And you've got one here, which I love, which is on- in *The Pirate's Den*. You show this Radio Free Euphoria card. QSL card. Confirmation.
@@ -2216,10 +2228,28 @@ Yes,
 They're baffled. You know, they're talking about the flare that was the this one 24 hours ago. This was possibly the largest ever observed, and the one you observed, the largest ever observed.
 
 [02:00:41] Art Bell:  
-Yes, yeah, that's troubling because of course, I tried to explain to the audience earlier that these sunspots that have now disappeared around the sun, it doesn't mean they're gone. Yeah, 28. In actually 21 days at the equator, they're going to come back around and they're going to be pointed at Earth like a shotgun at your belly.
+Yes, yeah, that's troubling because of course, I tried to explain to the audience earlier that these sunspots that have now disappeared around the sun, it doesn't mean they're gone.
+
+[02:00:52] Harold Ort:  
+Yeah, 28.
+
+[02:00:53] Art Bell:  
+In actually 21 days at the equator,
+
+[02:00:55] Harold Ort:  
+Yep.
+
+[02:00:56] Art Bell:  
+They're going to come back around and they're going to be pointed at Earth like a shotgun at your belly.
 
 [02:01:00] Harold Ort:  
-Yeah, although they did say with this, and that's true, but they say with this- now this X14, that's how they class them, obviously. But that one that probably will not come back much at all. Oh, probably,
+Yeah, although they did say with this, and that's true, but they say with this- now this X14, that's how they class them, obviously. But that one that probably will not come back much at all.
+
+[02:01:11] Art Bell:  
+Oh, probably.
+
+[02:01:11] Harold Ort:  
+But there are-
 
 [02:01:12] Art Bell:  
 But who knows what's boiling up on the other side?
@@ -2840,7 +2870,13 @@ Alrighty.
 Very important, everybody.
 
 [02:36:13] Caller 7:  
-Not a problem. Okay. I give you a little update here on the weather down here. It's taking another turn. We are snowing now.
+Not a problem.
+
+[02:36:14] Art Bell:  
+Okay.
+
+[02:36:15] Caller 7:  
+I give you a little update here on the weather down here. It's taking another turn. We are snowing now.
 
 [02:36:22] Art Bell:  
 What?
@@ -3272,7 +3308,13 @@ I'm not where I can get on the net, but I found your guest of the first hour qui
 Well, as a matter of fact, we're going to have him back very shortly, and I'm reaching to get his name right now. His name was David Wilcock.
 
 [02:54:55] Caller 12 (Lee):  
-Ah, we had some very interesting theories about these disturbing solar flares. Yes, you know, you can't help but think that these must be having some effect on our weather systems. I mean,
+Ah, we had some very interesting theories about these disturbing solar flares.
+
+[02:55:00] Art Bell:  
+Yes.
+
+[02:55:01] Caller 12 (Lee):  
+You know, you can't help but think that these must be having some effect on our weather systems. I mean,
 
 [02:55:06] Art Bell:  
 Well, it is kind of interesting. You know, the scientists don't know what to make of this, right?
@@ -3593,10 +3635,22 @@ Okay, then we're going to hold it to one. Usually, we don't take older ones. So,
 Well, actually, just two.
 
 [03:05:50] Art Bell:  
-Then give me the best one. Give me the best one.
+Then give me the be-
+
+[03:05:50] Caller 15 (Glenn):  
+The first one-
+
+[03:05:51] Art Bell:  
+Give me the best one.
 
 [03:05:52] Caller 15 (Glenn):  
-The first one was that the best one. Oh, it was incredible! By the way, did you see the- Oh, there goes my portable phone beeping. Let me get to the regular one.
+The first one-
+
+[03:05:55] Art Bell:  
+Was that the best one?
+
+[03:05:56] Caller 15 (Glenn):  
+Oh, it was incredible! By the way, did you see the- Oh, there goes my portable phone beeping. Let me get to the regular one.
 
 [03:06:10] Art Bell:  
 Oh no! In other words, it's saying my battery's dead. My battery's dead. Hurry, hurry, hurry! I got it. I got it. All right, all right. So anyway, tell us about your first one in '77.
@@ -3638,7 +3692,13 @@ Well, here's what was really interesting. I mean, it was. It was a machine. It w
 How was it shaped? Was it square, oblong, round? What?
 
 [03:07:36] Caller 15 (Glenn):  
-Well, from what I could tell, it- let's say, yes, not really rectangular, but with slanted sides.
+Well, from what I could tell, it- let's say-
+
+[03:07:44] Art Bell:  
+Yes?
+
+[03:07:44] Caller 15 (Glenn):  
+Not really rectangular, but with slanted sides.
 
 [03:07:48] Art Bell:  
 Okay.

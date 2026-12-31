@@ -1205,7 +1205,7 @@ But y'all were talking about you had never seen their eyes. Well, me and a coupl
 Sure, sure.
 
 [01:26:49] Caller 11 (Bob):  
-Well, it we were stopped on at about stopped at a stoplight and there was a bunch of us. They were in different automobiles, but we all the light was real long, so we were all going. Look, they're going. You know, top shot someone. You know, because the light had stopped at some point, and we kept watching this, going through all these lights, because it was way down the road from us. And you know, we were going, oh crud, they're going to stop us or keep us from going to where we were trying to get to. Anyway, there was the light stopped, and it was pointing down at the ground. Well, we all said, well, they got him. You know, and then the light turned off, and the next thing we know, we're all we're still we're at another spot watching the lead helicopter, which we thought it was, and most of us still sort of think it might have been, but it couldn't have been because when it decided to leave, it just I mean, oof, it was gone. I mean, it bit. I mean, it was gone and nothing flat. I mean, you couldn't even track it.
+Well, it we were stopped on at about stopped at a stoplight and there was a bunch of us. They were in different automobiles, but we all the light was real long, so we were all going. Look, they're going. You know, top shot someone. You know, because the light had stopped at some point, and we kept watching this, going through all these lights, because it was way down the road from us. And you know, we were going, oh crud, they're going to stop us or keep us from going to where we were trying to get to. Anyway, there was the light stopped, and it was pointing down at the ground. Well, we all said, well, they got him. You know, and then the light turned off, and the next thing we know, we're all we're still we're at another spot watching the lead helicopter, which we thought it was, and most of us still sort of think it might have been, but it couldn't have been because when it decided to leave, it just I mean, oof, it was gone. I mean, it zipped. I mean, it was gone in nothing flat. I mean, you couldn't even track it.
 
 [01:27:47] Art Bell:  
 Okay, but you said you saw eyes.
@@ -1469,7 +1469,13 @@ Well, no, this is the beginning of it. This is the beginning.
 All right. Well, we don't have a lot of twigs. This is the beginning of it. Is a man in black?
 
 [01:46:24] Caller 14 (Cougar):  
-Well, okay. Well, you have to skip all that part. And the tiger, we're tigered. Tigered. We were tigered. Tigered. We were tigered. Tigered. Where you could see the. You could not even see through the mirror thing. It was like a mirror glass for them to see through. It was just like a reflection of you. It didn't show anything inside. It was all black, and it was painted black head no markings. And it was painted. There would be also people in black and black, dark black, short sunglasses and nice ties and everything, but all black. And then, and they were taking pictures of the people who were involved. What happened? And but I don't know how. No, I don't know how they know that happened because the only people know now You, my mom, and the people who it happened with, my brother.
+Well, okay. Well, you have to skip all that part. And the tiger, we're tigered. Tigered. We were tigered. Tigered. We were tigered. Tigered. Where you could see the. You could not even see through the mirror thing. It was like a mirror glass for them to see through.
+
+[01:46:47] Art Bell:  
+Yeah.
+
+[01:46:47] Caller 14 (Cougar):  
+It was just like a reflection of you. It didn't show anything inside. It was all black, and it was painted black, had no markings. And it was painted. There would be also people in black and black, dark black, short sunglasses and nice ties and everything, but all black. And then, and they were taking pictures of the people who were involved. What happened? And but I don't know how. No, I don't know how they know that happened because the only people know now You, my mom, and the people who it happened with, my brother.
 
 [01:47:18] Art Bell:  
 All right. Well, I appreciate the story, Men in Black. Men in Black. He mentioned a mirror. Somebody sent me a message earlier in the day. This is totally unrelated with the accounts for the accident to the Mir space station. There was, there's a sign up there somewhere that says, "Objects in the mirror appear to be closer, maybe closer than they appear to be." Counting the accident, Mir.
@@ -1919,7 +1925,13 @@ I think it's very hard to wrap your wits around the Men in Black and to really c
 Yeah, but this hasn't stopped people from writing about UFOs, a similar difficult subject to broach in any forum. They do lots of that, but not lots of Men in Black, and yet there's lots of Men in Black stories.
 
 [02:10:51] Jim Keith:  
-You know, maybe if gray aliens wore top hats, we'd hear less about them. It would render it more incredible, and these stories are incredible. And you really don't expect to see a guy in a black cape, you know, in your yard these days. Much less to have him disappear. It's incredible.
+You know, maybe if gray aliens wore top hats, we'd hear less about them. I mean, it would render it more incredible, and these stories -
+
+[02:10:58] Art Bell:  
+Sure.
+
+[02:10:58] Jim Keith:  
+Are incredible. And you really don't expect to see a guy in a black cape, you know, in your yard these days. Much less to have him disappear. It's incredible.
 
 [02:11:10] Art Bell:  
 All right, well, let's do it one more time. We're at the end of the hour, and I really appreciate you having come on the air because this is another one of the I love doing topics, Jim, that nobody else will do.

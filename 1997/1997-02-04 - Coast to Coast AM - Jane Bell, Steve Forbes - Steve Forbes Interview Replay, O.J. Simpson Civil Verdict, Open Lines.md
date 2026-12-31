@@ -2924,11 +2924,11 @@ Oh, there you go.
 [02:01:29] Caller 44:  
 Hey, I just wanted to let you know I've been trying to call you.
 
-[02:01:31] Art Bell:  
+[02:01:33] Art Bell:  
 Are you on a cellular phone or something?
 
 [02:01:35] Caller 44:  
-I'm trying to stop in a good cell spot here. North Dakota Highway Patrol. So I'm just out cruising North Dakota tonight. Beautiful 20-degree weather.
+I am. I'm trying to stop in a good cell spot here. North Dakota Highway Patrol. So I'm just out cruising North Dakota tonight. Beautiful 20-degree weather.
 
 [02:01:44] Art Bell:  
 Well, you're breaking up terribly.
@@ -4329,10 +4329,10 @@ Well, that's another thing. But all these people going around now going to be te
 Well, not too much. I mean, I'm not hearing a lot of it tonight. Maybe we're a sort of a refuge of, you know, an oasis, so to speak, in the desert of radio from all of that. But I imagine that's what everybody's talking about.
 
 [02:46:12] Caller 64 (Frank):  
-You've got a great show, Art. We appreciate it.
+Well, you got a great show, Art. We appreciate you.
 
 [02:46:14] Art Bell:  
-Thank you. We have a different program. Generally, we don't talk about what everybody else is talking about. Frankly, I don't know what there is to say about this OJ thing anyway.
+But thank you. We have a different program. Generally, we don't talk about what everybody else is talking about. Frankly, I don't know what there is to say about this OJ thing anyway.
 
 [02:46:23] Caller 64 (Frank):  
 What the hell are you going to say?
@@ -5043,7 +5043,13 @@ But
 You know, the other thing is, I wonder what as far as concealed firearms go. And you made this point last night that you know, in states where this has been tried, and over two dozen states now, it has been tried. Crime rates have gone down and gone down more than they have on a national basis.
 
 [03:09:31] Art Bell:  
-That is correct, and I think my guest made the point best of all. He said the way to know that it is a success is that you're not hearing anything, because if it was a failure, and if the gun control nuts could point to failures and bodies in the streets and that sort of thing.
+That is correct, and I think my guest made the point best of all. He said the way to know that it is a success is that you're not hearing anything.
+
+[03:09:41] Caller 75 (Don):  
+Right.
+
+[03:09:41] Art Bell:  
+Because if it was a failure, and if the gun control nuts could point to failures and bodies in the streets and that sort of thing.
 
 [03:09:51] Caller 75 (Don):  
 Right.

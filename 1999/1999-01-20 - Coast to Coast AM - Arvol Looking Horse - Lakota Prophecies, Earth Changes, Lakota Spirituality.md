@@ -2092,7 +2092,19 @@ This is Greg in St. Louis on the Big 550 KTRS. I spoke to you recently about my 
 Oh, I do. You were talking about the basically the shield, right?
 
 [02:39:30] Caller 24 (Greg):  
-Yeah. Well, it would be like a big, large, flat screen window, sort of. I call it a weather window.
+Yeah. Well, it would be like a big, large, flat-
+
+[02:39:34] Art Bell:  
+Screen.
+
+[02:39:35] Caller 24 (Greg):  
+Window, sort of.
+
+[02:39:36] Art Bell:  
+Yeah.
+
+[02:39:36] Caller 24 (Greg):  
+I call it a weather window.
 
 [02:39:37] Art Bell:  
 Yeah.
