@@ -5,7 +5,7 @@
 **Topics:** O. J. Simpson Trial, Alaska Wildfire, Open Lines
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good morning, good evening, dependent on your time zone across all these many, from the Tahitian and Hawaiian island chains Eastward all the way over, all of us fly over the country to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide, on the internet, this is Coast to Coast AM. Top o' the morning, everybody. USA Radio Network just reported: milk and cookies are more harmful, more likely to give you cancer than secondhand smoke. So, milk and cookies in all households obviously have got to go. Isn't that incredible? Milk and cookies. Had a few earlier today. All right, as promised, coming up here shortly, Professor Gerald Uelmen, who was O.J. Simpson's attorney, one of them, and lessons his book Lessons from the Trial, which I happen to think is a wonderful title, and we'll get to all of that shortly.
+From the High Desert and the Great American Southwest. I bid you all good morning, good evening, dependent on your time zone across all these many, from the Tahitian and Hawaiian island chains Eastward all the way over, all of us, flyover country, to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide, on the internet, this is Coast to Coast AM. Top o' the morning, everybody. USA Radio Network just reported: milk and cookies are more harmful, more likely to give you cancer than secondhand smoke. So, milk and cookies in all households obviously have got to go. Isn't that incredible? Milk and cookies. Had a few earlier today. All right, as promised, coming up here shortly, Professor Gerald Uelmen, who was O.J. Simpson's attorney, one of them, and lessons his book Lessons from the Trial, which I happen to think is a wonderful title, and we'll get to all of that shortly.
 
 [00:03:07] Art Bell:  
 Well, it was the trial of the century. Law professor Gerald Uelmen, Professor Uelmen was preparing for a sabbatical back on the 16th of June, about a day before my birthday in 1994, and three days after the murders of Nicole Brown Simpson and Ronald Goldman, he got a call from Robert Shapiro and said, "How about it?" And I guess he said, "Okay." Professor Uelmen was at the epicenter of the trial of the century. His position on Simpson's legal dream team unique, not only an advocate for his client, but also a teacher and a scholar. And he is with us this morning or this evening, depending on your time zone. Here he is from Central California, Professor. Welcome to the program.
@@ -164,7 +164,7 @@ Did OJ Simpson quick answer generally take your advice or go his insist on his o
 I have to say he is one of the most savvy, intelligent clients I have ever represented.
 
 [00:21:21] Art Bell:  
-All right. On that note, we've got a pause. We're at the bottom of the hour. Rest will be right back to you, Professor Gerald Uelmen is my guest. Back in a moment.
+All right. On that note, we've got to pause. We're at the bottom of the hour. Rest. We'll be right back to you. Professor Gerald Uelmen is my guest. Back in a moment.
 
 [00:22:35] Art Bell:  
 My guest, Professor Gerald Uelmen, OJ Simpson's attorney, and we'll get back to him in just a moment.
@@ -3419,7 +3419,7 @@ No one has mentioned tonight the atrocity that happened about this time last nig
 Yes.
 
 [03:20:17] Caller 49 (Anne):  
-Took a animals from a veterinarian hospital. They were dead, and nailed them to trees in the center of the Fullerton school. And they decapitated. They decapitated one of the cats, and the police say that they cannot file criminal. What is it? When, when-
+Took animals from a veterinarian hospital. They were dead, and nailed them to trees in the center of the Fullerton school. And they decapitated. They decapitated one of the cats, and the police say that they cannot file criminal. What is it? When, when-
 
 [03:20:47] Art Bell:  
 Charges, criminal charges, because they were already dead?

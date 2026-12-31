@@ -18,7 +18,7 @@ Here comes the talk. Here are my phone numbers. My public number, national, is b
 All right, where was I? The talk. All right, so you've got my public number. Then there is Skype. If you have an Apple product or an Android product. Either way, you can download Skype in a jiffy. It's free. Free is good, right? Put it on your phone or your pad or whatever, and become familiar with it. You can do it. And when you are, add us. Don't go to the dialing part, as so many people have done. That won't work. Add us as a contact. If you're in North America, add MITD51, as in Midnight in the Desert, right? MITD51. If you're out in the rest of the world, it's MITD55. MITD55. And then we'll appear on your contact list, and you can call us at will. All that said, let us begin outside the country somewhere with Mark. I think in Great Britain, right?
 
 [00:15:57] Caller 1 (Mark):  
-No, hi, Art. I'm in Switzerland. Bern, Switzerland, this morning.
+No, hi, Art. I'm in Switzerland. Bern, Switzerland. Good morning.
 
 [00:15:59] Art Bell:  
 Switzerland? No, that's right. Switzerland. Okay. Good morning.
@@ -87,13 +87,25 @@ So, people,
 I wish you well, Art.
 
 [00:18:13] Art Bell:  
-Thank you, thank you, thank you, Mark, all the way from Switzerland. Well, so there you have it. I think I'm right. I'm pretty sure that rock's out there tumbling toward me about now. Many of you will view it only as a sort of red orange glow as it streaks across whatever territory it's got to get to to crash into my studio. All right, so let's go to this line, Silverdale, Washington. Maybe that's only a guess. Yes. Hi.
+Thank you, thank you, thank you, Mark, all the way from Switzerland. Well, so there you have it. I think I'm right. I'm pretty sure that rock's out there tumbling toward me about now. Many of you will view it only as a sort of red orange glow as it streaks across whatever territory it's got to get to to crash into my studio. All right, so let's go to this line, Silverdale, Washington, maybe? That's only a guess. Yes?
+
+[00:18:44] Caller 2:  
+Hello, Art.
+
+[00:18:44] Art Bell:  
+Hi.
 
 [00:18:45] Caller 2:  
-I wanted to- I like Veiled in the Desert for- and I'm thinking that yeah and
+Art, I wanted to- I like Veiled in the Desert for-
+
+[00:18:51] Art Bell:  
+Really?
+
+[00:18:51] Caller 2:  
+And I'm thinking that, yeah, and
 
 [00:18:52] Art Bell:  
-That has a kind of a Muslim-like-
+That has a kind of a Muslim-like sound to it.
 
 [00:18:57] Caller 2:  
 Yeah, you know it does. That yeah, that may not work right now. But you know, I was going to say in 30 years, I think they're going to have built that tower that they're talking about, the elevator. And
@@ -555,13 +567,13 @@ I had read a little bit.
 Our time is up. Our time is up. If you have a punchline here, and if you're kidding, now's the time to say it.
 
 [00:41:39] Caller 5 (Frank):  
-Well, I just, I had protected. I asked for protection through the blood of Lord Jesus Christ around the car, and she never could penetrate it. We got away.
+Well, I just, I had protected. I asked for protection through the blood of Lord Jesus Christ around the car, and she never could penetrate it. We got away, and-
 
 [00:41:48] Art Bell:  
 Were you?
 
 [00:41:50] Caller 5 (Frank):  
-Yeah, we got away, and the car started again. After that, she could not. She got come within two feet.
+Yeah, we got away, and the car started again after that. She could not pen- She got come within two feet.
 
 [00:41:58] Art Bell:  
 Yeah,
@@ -806,7 +818,7 @@ Dead Air. I love it.
 And you can say it really well. That's the other thing too.
 
 [00:53:50] Art Bell:  
-That's right. Dead.
+That's right. Dead Air.
 
 [00:53:52] Caller 9 (Michelle):  
 So the other night, I just got the chance to listen to when I the Dr. Forstchen show.
@@ -1034,7 +1046,7 @@ It's a thought. It's certainly a thought. I, you know, I thought. Well, let me t
 Hi, Art.
 
 [01:03:00] Art Bell:  
-Sir. You're not. You're not. Hold it. You're not close to your mic. So I want you to find whatever you're using for a microphone, and get real close to it. Okay. John.
+Hello, sir. You're not. You're not. Hold it. You're not close to your mic. So I want you to find whatever you're using for a microphone, and get real close to it. Okay. John.
 
 [01:03:14] Caller 12 (John):  
 Yeah.
@@ -1839,7 +1851,7 @@ I can still remember back in 2000 when you first had. Who's the Area 51 guy?
 Well, could be John-
 
 [01:38:08] Caller 21 (Dave):  
-Lazar. Yeah,
+Oh, Lazar. Yeah,
 
 [01:38:09] Art Bell:  
 Lazar, John Lear.
@@ -2232,7 +2244,7 @@ Sounds great.
 Awesome. And there was one other thing I wanted to bring up.
 
 [01:56:56] Art Bell:  
-So obviously, you're a radio tech kind of guy. What do you think of the Halloween show name? Dead.
+So obviously, you're a radio tech kind of guy. What do you think of the Halloween show name? Dead Air.
 
 [01:57:02] Caller 29 (Andrew):  
 I was going to agree with Michelle and the other callers. I think Dead Air is spot on for that Halloween show.

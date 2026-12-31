@@ -1466,7 +1466,13 @@ Hi. This is Dave. I'm listening through KLIF Dallas.
 Hi, Dave.
 
 [02:45:29] Caller 14 (Dave):  
-How you doing, Art? Great listening to you, Nick. Mr. Cook. Okay, there was an explosion in Alaska recently that seemed to level out quite a large area, and it was taken from the center of the area and spread its way out, chopping the trees in half and burning the area. I was thinking that could possibly be a weapon from space.
+How you doing, Art? Great listening to you, Nick. Mr. Cook. Okay, there was an explosion in Alaska recently that seemed to level out quite a large area, and it was taken from the center of the area and spread its way out, chopping the trees in half and burning the area.
+
+[02:45:45] Nick Cook:  
+I haven't heard about it, but-
+
+[02:45:45] Caller 14 (Dave):  
+And I was thinking that could possibly be a weapon from space.
 
 [02:45:50] Nick Cook:  
 Well, of course, you know we hear about occurrences like this, and I'm very slow to kind of rush to judgment because many fantastic claims are made about exotic weaponry. And you know what I really hope I don't know where this apparent explosion took place, but you know if it was on public land, you've got to start worrying about this. And I'm very slow to rush to judgment on these types of stories because they, you know, some a lot of myths and kind of legends spring up about them. So you know, I guess I'd have to know more about this to be able to comment on it.

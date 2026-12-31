@@ -1465,10 +1465,10 @@ What?
 Six toes.
 
 [01:33:22] Art Bell:  
-Six toes. On both of the creatures,
+Six toes. On both of the creatures, both feet?
 
 [01:33:25] Bugs:  
-Both of the creatures.
+On both of the creatures.
 
 [01:33:28] Robert W. Morgan:  
 That's an anomaly. I think. I think that's anomaly. But I'm going to take a wild guess here. You must be within 100 miles of the Arkansas border.
@@ -2437,13 +2437,13 @@ I'm not sure what it tells me. It might tell me a lot of things. It might tell m
 It very easily could be,
 
 [02:25:50] Art Bell:  
-Or just empathic. In other words, they understand the intentions as a creature does intuitively. They understand your intentions. You know, I can believe me. Depending on how I approach my cats, they'll either take off running, or they'll purr and throw themselves on their backs and their bellies in the air so they can be scratched, right, and rubbed, and that's what they love. But if you come to them the wrong way, if you're, they can tell. They can tell you're coming up on them. Stalk a cat and see what it does.
+Or just empathic. In other words, they understand the intentions as a creature does intuitively. They understand your intentions. You know, I can believe me. Depending on how I approach my cats, they'll either take off running, or they'll purr and throw themselves on their backs and their bellies in the air so they can be scratched, right, and rubbed, and that's what they love. But if you come to them the wrong way, if you're, they can tell. They can tell as you're coming up on them. Stalk a cat and see what it does.
 
 [02:26:21] Robert W. Morgan:  
 Oh yeah.
 
 [02:26:22] Robert W. Morgan:  
-Well, the funny thing is that, is see, this is why I never, again, I ask people never, ever take a gun or, believe it or not, a camera. Don't take it with you.
+Well, the funny thing is that, is see, this is why I never, again, I ask people never, ever take a gun or, believe it or not, a camera. Don't take it with you. You won't-
 
 [02:26:33] Art Bell:  
 No camera?
@@ -3037,7 +3037,13 @@ Yes, you are, Bugs.
 I, you know, I have not asked for one dime out of this. I don't want no money.
 
 [02:47:12] Art Bell:  
-No, I know you haven't. You haven't written a book. You haven't done anything in all these years. I know,
+No, I know you haven't. You haven't written a book. You haven't done anything in all these years.
+
+[02:47:15] Bugs:  
+No.
+
+[02:47:16] Art Bell:  
+I know.
 
 [02:47:16] Bugs:  
 And I don't know what to do.
@@ -3586,7 +3592,7 @@ Yeah.
 Right. But in terms of you protecting his identity, if you became a minister, you may be protected. I mean, from having to reveal his identity in that sense.
 
 [03:18:08] Art Bell:  
-Thank you, thank you, my son.
+All right. Thank you, thank you, my son.
 
 [03:18:08] Caller 17 (Vinny):  
 You're very welcome.
@@ -3595,10 +3601,22 @@ You're very welcome.
 I don't think we could become ministers after the fact.
 
 [03:18:13] Art Bell:  
-Oh yeah, that's right. That's right. The date would be wrong, wouldn't it? Oh well. Wildcard line, you're on the air with Robert W. Morgan and Art Bell. Hello.
+Oh yeah, that's right. That's right. The date would be wrong, wouldn't it?
+
+[03:18:17] Robert W. Morgan:  
+Right.
+
+[03:18:17] Art Bell:  
+Oh well. Wildcard line, you're on the air with Robert W. Morgan and Art Bell. Hello.
 
 [03:18:22] Caller 18:  
-Yeah. Hello.
+Yeah.
+
+[03:18:23] Art Bell:  
+Hello.
+
+[03:18:23] Caller 18:  
+Hello.
 
 [03:18:24] Art Bell:  
 Yes, go.

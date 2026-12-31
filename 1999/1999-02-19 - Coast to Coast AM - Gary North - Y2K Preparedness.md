@@ -202,10 +202,16 @@ We are writing you today because you are a valued user of the Seiko Message Watc
 Yeah, well, in a situation like this, we always hope that there'll be another messaging service that will be there to replace that one. And in normal capitalistic terms, there always has been.
 
 [00:22:49] Art Bell:  
-But you were talking about saving face. Nowhere in here, nowhere in here did it say
+But you were talking about saving face.
+
+[00:22:51] Gary North:  
+Yeah.
+
+[00:22:51] Art Bell:  
+Nowhere in here, nowhere in here did it say
 
 [00:22:54] Gary North:  
-We got a project or a product that doesn't meet code.
+We got a project or a product that doesn't meet code. Yeah.
 
 [00:22:57] Art Bell:  
 Yeah, that's right.
@@ -954,7 +960,7 @@ That you can go to the bank with
 If it's open.
 
 [01:35:54] Gary North:  
-Yeah,
+Yeah, if it's o-
 
 [01:35:56] Art Bell:  
 Gary, hold on. Gary North is my guest. We are going to begin to take calls from you, and that won't be hard. It's been blazing ever since we began. So there you are. You beginning to get the picture, the one being painted here, anyway. I'm Art Bell. My guest is Gary North, and this, of course, is Coast to Coast AM as usual, out on the edge.
@@ -1487,11 +1493,17 @@ And this is my swan song. It's my Friday night, Saturday morning song that I do 
 [02:15:33] Caller 7:  
 Good morning, sir. Thank you, thank you, thank you, personally to you, sir, and Mr. North for saving mine and my family's lives. Let me start with that. I cannot believe how stupid people can be, and my question is: reasonably, how quickly if I have the hybrid seeds or non-hybrid rather, develop my garden enough to feed my family?
 
+[02:16:01] Art Bell:  
+Hmm.
+
 [02:16:01] Gary North:  
 Where do you live?
 
 [02:16:02] Caller 7:  
 In Las Vegas.
+
+[02:16:04] Art Bell:  
+Hmm.
 
 [02:16:04] Gary North:  
 Oops. Well, Art, you're closer to that than I am. I'll tell you what I would do. I'm not the expert in it, but let me tell you who is. It's the Ark Institute. Her name is Geri Guidetti, but the it's Ark Institute. You can find it on the web, and she is a specialist in non-hybrid seeds. She can she's got a very reasonably priced packet of seeds and books, materials depending on where you live geographically. That's the person to call or find on the web. Just look, Ark Institute. She can help you.
@@ -1626,7 +1638,7 @@ In Pahrump?
 Yeah, and they seem to think there is no problems. I says, "Well, all you have to do is go to the power company and ask them, or your bank and ask them." And she says, "Well, I did. We've gone to the power local power company here, and they stated to her, and this is strictly hearsay, but they stated to her that our power company is totally Y2K compliant. The people who supply power to them, because we are a co op, they can't guarantee, and they won't guarantee power on the first because they don't know if their suppliers are Y2K compliant, but they are Y2K compliant. I says, "Okay, that's all fine and dandy." Go to the bank. She says, "Well, it's just like the power company. They're not going to guarantee you power tomorrow, let alone on January first." I says, "And you think the bank is going to guarantee you money? Not guarantee you money tomorrow, but they will on the first." She says, "No, they won't guarantee it on the first any more than they will tomorrow." So, I ran into a dilemma because I'm trying to find information for her, and I was wondering, Gary, do you have a website that is strictly Y2K material that I can refer to?
 
 [02:22:27] Gary North:  
-Sure yeah. Gary North, it's `garynorth.com`. Let's- One thing you really ought to understand is that Nevada was the first state in the United States almost two years ago to pass a law that said you may not sue any state agency relating to the systemic breakdown of computer systems that take place in the state of Nevada as a result of any state decision.
+Sure, yeah. It's Gary North, it's `garynorth.com`. Let's- One thing you really ought to understand is that Nevada was the first state in the United States almost two years ago to pass a law that said you may not sue any state agency relating to the systemic breakdown of computer systems that take place in the state of Nevada as a result of any state decision.
 
 [02:22:55] Art Bell:  
 Great.
@@ -1788,10 +1800,22 @@ Hi. This is Barbara in Georgia.
 Hi, Barbara.
 
 [02:32:04] Caller 11 (Barbara):  
-I'm concerned. I have a generator, but I am concerned about how to store gas for it. Can you answer that?
+I'm concerned. I have a generator, but I am concerned about how to store gas for it.
+
+[02:32:09] Art Bell:  
+Mm-hmm.
+
+[02:32:10] Caller 11 (Barbara):  
+Can you answer that?
 
 [02:32:12] Gary North:  
-Well, very, very obviously. Considerably away from your house. Okay, that's the obvious answer.
+Well, very, very obviously. Considerably away from your house.
+
+[02:32:18] Art Bell:  
+Hmm.
+
+[02:32:18] Gary North:  
+Okay, that's the obvious answer.
 
 [02:32:20] Caller 11 (Barbara):  
 Right.

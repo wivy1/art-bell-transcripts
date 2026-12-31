@@ -401,10 +401,16 @@ What about the bases? What about the bases that we have established in Iraq? Wou
 Well, I think what's going to happen, Art, is this: since the current regime in Iraq has stated that it wants the U.S. out, I think basically what will happen is that there will have to be and sort of an independent party, such as maybe the European Union or maybe China, that will come in on invitation from the Iraqi government. And I think basically what has to happen is Iraq has to be responsible for their oil, and if they choose to have their own oil market using the euro as opposed to the U.S. petrodollar, they have that right. And I think what has to occur is this: the Iraqis have to be able to, in a sense, control their destiny, and they're going to have to have the complete authority to make any trade agreements or oil contract agreements with any nations in the world, not having the U.S. sort of usurp that power as has been going on for the past three years.
 
 [00:32:03] Art Bell:  
-All right. Well, let's hold it there. I think that China would not exactly be considered an independent arbiter in this case. Not that I agree completely with the previous caller, but certainly, after all of this, I would not turn it over to China to mediate. That probably would be one of the last countries on the list. Wildcard line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, next, you're on the air. Hello.
+All right. Well, let's hold it there. I think that China would not exactly be considered an independent arbiter in this case. Not that I agree completely with the previous caller, but certainly, after all of this, I would not turn it over to China to mediate. That probably would be one of the last countries on the list. Wildcard line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, next, you're on the air.
+
+[00:32:37] Caller 9 (John):  
+Hello?
+
+[00:32:38] Art Bell:  
+Hello.
 
 [00:32:39] Caller 9 (John):  
-Hello. Oh, who's this?
+Oh, who's this?
 
 [00:32:41] Art Bell:  
 Who do you think it is?
@@ -701,10 +707,16 @@ Really?
 Yeah, as we know, China and India are both have huge emerging middle classes, and of course they want to have what we've always had, which are two cars in every garage, and it's going to certainly be economically a race between those two to see who can get that middle class in place first, and that's going to be a giant problem for controlling climate and control it. We must, Art. We absolutely cannot screw this up. We have to get a hold and reduce CO2.
 
 [00:53:41] Art Bell:  
-Well, again, I go back to this story. Most of these stories have to come through Great Britain. We don't originate them here, but this worries me. On the let me again read a little more of it this time to you. And I had you read this yet? You had not, huh?
+Well, again, I go back to this story. Most of these stories have to come through Great Britain. We don't originate them here, but this worries me. On the let me again read a little more of it this time to you. And I- had you read this yet?
+
+[00:53:57] Peter Ward:  
+Oh, yeah.
+
+[00:53:57] Art Bell:  
+You had not, huh?
 
 [00:53:58] Peter Ward:  
-I heard about it yesterday from a number of the websites and
+I've heard about it yesterday from a number of the websites and
 
 [00:54:01] Art Bell:  
 Antarctica?
@@ -866,7 +878,13 @@ Absolutely.
 But I also argue with the fact that humans have nothing to do with it.
 
 [01:11:56] Peter Ward:  
-Oh, I mean, I totally agree with you. And so, what I try to trot out is the rock record, which can tell us what CO2 was in the past, and can also tell us from the fossil record what types of animals were around. When you have a high CO2 from the rock record, and you recognize at the same time there were coral reefs all the way up to the Arctic, that there were palm trees in the Arctic, it's not really Arctic anymore. On the other hand, when we had very low carbon dioxide, we see times when we have glaciers that are going all the way down to the mid-latitudes. CO2 got so low at certain times that we almost went completely glacial. These snowball events that I talked about. So there's a very good correspondence. And then, secondly, about humans doing it, we just have to look back to before the Industrial Revolution, you know, we had low CO2, 180 to 240, bouncing around for the last 3 million years. Right, come humans, and bang, here we are.
+Oh, I mean, I totally agree with you. And so, what I try to trot out is the rock record, which can tell us what CO2 was in the past, and can also tell us from the fossil record what types of animals were around. When you have a high CO2 from the rock record, and you recognize at the same time there were coral reefs all the way up to the Arctic, that there were palm trees in the Arctic, it's not really Arctic anymore. On the other hand, when we had very low carbon dioxide, we see times when we have glaciers that are going all the way down to the mid-latitudes. CO2 got so low at certain times that we almost went completely glacial. These snowball events that I talked about. So there's a very good correspondence. And then, secondly, about humans doing it, we just have to look back to before the Industrial Revolution, you know, we had low CO2, 180 to 240, bouncing around for the last 3 million years.
+
+[01:12:52] Art Bell:  
+Right.
+
+[01:12:52] Peter Ward:  
+Along come humans, and bang, here we are.
 
 [01:13:00] Art Bell:  
 This tipping point thing, I hear a great deal about it. We see it going on in a way up north now, as the ice melts, it gets hotter because it's darker; it absorbs more heat. Anybody who lives out here where I am in the desert, or even in other warm places, knows that if you have a white car, it gets pretty warm in the sun. If you've got a dark colored, or say a black car, it becomes completely intolerable when it sits in the sun.
@@ -1214,7 +1232,13 @@ Thank you, Art. Sir, I have all the respect for you, but I'm worried because whe
 Well, you make a lot more money on the SUVs than you do on smaller cars. I'm not sure about that one, but
 
 [01:42:24] Peter Ward:  
-Yeah, that's a good point about the global warming on Mars. We should touch on that because yeah, let's. That is an interesting story that people are using to say that see, it's caused by the sun that's warmed up everything. If Mars warmed up at the same time the Earth is warming up, well, that must show that it's the sun. But some of my NASA buddies have gone back and really taken a good hard look at those data, and they're not standing up to scrutiny. I mean, your comments about carbon dioxide and perhaps it's this whole thing is being led by some big business or governmental group trying to make money. I come from the '60s. I'm paranoid as anybody, but even now the evidence to me suggests that's probably not the case. That this thing really is real.
+Yeah, that's a good point about the global warming on Mars. We should touch on that because
+
+[01:42:28] Art Bell:  
+Yeah, let's.
+
+[01:42:29] Peter Ward:  
+That is an interesting story that people are using to say that see, it's caused by the sun that's warmed up everything. If Mars warmed up at the same time the Earth is warming up, well, that must show that it's the sun. But some of my NASA buddies have gone back and really taken a good hard look at those data, and they're not standing up to scrutiny. I mean, your comments about carbon dioxide and perhaps it's this whole thing is being led by some big business or governmental group trying to make money. I come from the '60s. I'm paranoid as anybody, but even now the evidence to me suggests that's probably not the case. That this thing really is real.
 
 [01:43:09] Art Bell:  
 Okay, let's move to Costa Mesa, California, and Steve, you're on the air with Professor Ward.
@@ -1811,7 +1835,7 @@ And I'm taking liberties with this because Al Gore's been invoked, and he said t
 All right, Father, we're almost out of time. That's a great sign.
 
 [02:33:20] Caller 30 (John):  
-I'm almost to that point. The last tribulation shall be preceded by many tribulations, and these evils going before in quick succession point to the unending evils that are to follow them. And therefore, after the wars and seditions, the end shall not be immediately, because many evils must go before to announce the woe that shall have no end. And here's the weather forecast. But since so many signs of tribulation are mentioned. It behooves us briefly, emphasis, to consider each one by itself. For of necessity, we shall suffer some from heaven, some from earth, and some from the elements, and some from men. First, he says, nation shall rise against nation, and this behold the disturbances among men. There shall be great earthquakes in divers places. This concerns the wrath from heaven. There shall be pestilences.
+Let me fi- It's- I'm almost to that point. The last tribulation shall be preceded by many tribulations, and these evils going before in quick succession point to the unending evils that are to follow them. And therefore, after the wars and seditions, the end shall not be immediately, because many evils must go before to announce the woe that shall have no end. And here's the weather forecast. But since so many signs of tribulation are mentioned. It behooves us briefly, emphasis, to consider each one by itself. For of necessity, we shall suffer some from heaven, some from earth, and some from the elements, and some from men. First, he says, nation shall rise against nation, and this behold the disturbances among men. There shall be great earthquakes in divers places. This concerns the wrath from heaven. There shall be pestilences.
 
 [02:34:09] Art Bell:  
 Father, I'm sorry, we're out of time.

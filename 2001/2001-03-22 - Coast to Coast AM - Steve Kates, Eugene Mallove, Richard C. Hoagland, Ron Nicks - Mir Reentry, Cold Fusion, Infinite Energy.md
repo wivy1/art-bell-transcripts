@@ -83,10 +83,16 @@ I'm not surprised.
 Really?
 
 [00:07:10] Steve Kates:  
-That's one of the most interesting parts of this story, and the little bit of information I've been able to gather on this and trying to do some research on it is that over the last year or two, this potential for widespread growth on board the Mir's piping, some sort of an organic compound eating away at the titanium piping and other assorted metals,
+That's one of the most interesting parts of this story, and the little bit of information I've been able to gather on this and trying to do some research on it is that over the last year or two, this potential for wide-scale growth on board the Mir's piping,
 
-[00:07:31] Art Bell:  
-And I'm a little confused about all of this because I talked to Linda Moulton Howe who said she talked to some scientists and that the mold or the fungus on Mir was the same thing that you would find behind your refrigerator.
+[00:07:25] Art Bell:  
+Uh-huh.
+
+[00:07:25] Steve Kates:  
+Some sort of an organic compound eating away at the titanium piping and other assorted metals, and-
+
+[00:07:32] Art Bell:  
+I'm a little confused about all of this because I talked to Linda Moulton Howe who said she talked to some scientists and that the mold or the fungus on Mir was the same thing that you would find behind your refrigerator.
 
 [00:07:46] Steve Kates:  
 Well, if that's the case, I think we should all invest, Art, in a tremendous amount of Lysol stock because if it's that kind you know common garden variety type of a fungus, I don't know that for sure, but it does seem that there's not been a wealth of information anywhere that you go to at least explore what this stuff.
@@ -341,19 +347,31 @@ If I may interject here as an old astronautical engineer, the idea that two spac
 Well, gentlemen, comments here. I mean, over the last few years, particularly, both Americans and Russians who have spent you know their little time on Mir have come back and you know they talk of terror. I mean, everything but little aliens tapping on the window. One internet message said, I mean, real terror. Things have gone wrong. It started to spin. New technology at work. Yeah. So you're saying that Mir really was useful and shouldn't have been brought back and burned up?
 
 [00:52:18] Eugene Mallove:  
-Of course not. It's a use. It's a- it costs a lot. Today, with our stupid anachronistic will eventually be anachronistic propulsion systems which use near chemical energy to get up into orbit, it still costs us a lot to do it, and once you get it up there, you paid for it. Let it stay up there. Just add a little more fuel, send up another mission, etc. Keep it from getting its orbit degrading by you know the atmosphere.
+Of course not. It's a use. It's a- it costs a lot. Today, with our stupid anachronistic will eventually be anachronistic propulsion systems which use near chemical energy to get up into orbit, it still costs us a lot to do it, and once you get it up there, you've paid for it. Let it stay up there. Just add a little more fuel, send up another mission, etc. Keep it from getting its orbit degrading by, you know, the atmospheric-
 
 [00:52:45] Richard C. Hoagland:  
-Well, Gene, let's do a back of the envelope calculation. Mir weighed in tonight at about 140 tons. Okay, at the shuttle launching rate of about $10,000 per pound. Can you get a calculator handy? Not really. How much money? A lot. How much money literally burned up over the South Pacific tonight? Because every time.
+Well, Gene, let's do a back of the envelope calculation. Mir weighed in tonight at about 140 tons. Okay, at the shuttle launching rate of about $10,000 per pound. Can you get a calculator handy?
+
+[00:53:02] Eugene Mallove:  
+Not really.
+
+[00:53:02] Richard C. Hoagland:  
+How much money?
+
+[00:53:03] Eugene Mallove:  
+A lot.
+
+[00:53:04] Richard C. Hoagland:  
+How much money literally burned up over the South Pacific tonight? Because every time.
 
 [00:53:09] Eugene Mallove:  
-Do you say 150 tons?
+Did you say 150 tons?
 
 [00:53:10] Richard C. Hoagland:  
 Huh?
 
 [00:53:11] Eugene Mallove:  
-Did you say 150?
+Did you say 150 tons?
 
 [00:53:12] Richard C. Hoagland:  
 140 tons.
@@ -680,7 +698,13 @@ All right, please. Let's talk about- Look, right here in my kitchen in Bow, New 
 Yes.
 
 [01:16:35] Eugene Mallove:  
-This is printed right on the cover by the Italian Physical Society. Now, just because it's the Italian Physical Society doesn't mean it's right or wrong. Okay. I didn't read it. All right. Now, in here, the very first article is by Dr. Michael McKubre of SRI International. Remember, he was funded, and he and others-he was a primary funding-funded cold fusion group by the Electric Power Research Institute. That's the arm of the all the electric utilities which are now frying. Okay. They funded him, and in 1994, they held-they made a final report of the final report of the original experiments and said, "Look, we have proved Pons and Fleischmann. Period. End of story." Now we have further results, even better that show through better processes that have been developed, thanks to Dr. Les Case in New Hampshire, who has a catalytic cold fusion process that does it in high temperature gas, and it's much simpler than the original electrochemical method. Right here on page 7 is a beautiful curve. It shows over numerous experiments the absolute correlation of the production of helium, the transmutation of heavy hydrogen from the water to helium. A straight line showing that very high correlations between the production of helium and the excess heat that they've got in those experiments, and it's irrefutable. Okay, fine. All right, now that's the proof of it. Now let's say what. Let's talk about what that means. That one graph, and then I want to switch to another one, which is even more remarkable. What this means is that in every gallon of water, whether it's from the brook, the lake, your snowbank, or your ocean, right? In every gallon of water, there's the equivalent of 300 gallons of gasoline. Period. That's the God's honest truth, and you can get it with no deadly radiation, as you would have if you ever succeeded in hot fusion.
+This is printed right on the cover by the Italian Physical Society. Now, just because it's the Italian Physical Society doesn't mean it's right or wrong. Okay. I didn't read it. All right. Now, in here, the very first article is by Dr. Michael McKubre of SRI International. Remember, he was funded, and he and others-he was a primary funding-funded cold fusion group by the Electric Power Research Institute. That's the arm of all the electric utilities which are now frying. Okay.
+
+[01:17:08] Richard C. Hoagland:  
+Mm-hmm.
+
+[01:17:08] Eugene Mallove:  
+They funded him, and in 1994, they held-they made a final report of the final report of the original experiments and said, "Look, we have proved Pons and Fleischmann. Period. End of story." Now we have further results, even better that show through better processes that have been developed, thanks to Dr. Les Case in New Hampshire, who has a catalytic cold fusion process that does it in high temperature gas, and it's much simpler than the original electrochemical method. Right here on page 7 is a beautiful curve. It shows over numerous experiments the absolute correlation of the production of helium, the transmutation of heavy hydrogen from the water to helium. A straight line showing that very high correlations between the production of helium and the excess heat that they've got in those experiments, and it's irrefutable. Okay, fine. All right, now that's the proof of it. Now let's say what. Let's talk about what that means. That one graph, and then I want to switch to another one, which is even more remarkable. What this means is that in every gallon of water, whether it's from the brook, the lake, your snowbank, or your ocean, right? In every gallon of water, there's the equivalent of 300 gallons of gasoline. Period. That's the God's honest truth, and you can get it with no deadly radiation, as you would have if you ever succeeded in hot fusion.
 
 [01:18:36] Art Bell:  
 Where's the machine, Doctor?
@@ -1421,7 +1445,7 @@ But that will happen when you have consumers angry and mad and furious.
 Oh, you've got that,
 
 [02:02:13] Richard C. Hoagland:  
-And realize. Well, they're just beginning to get there. They're not desperate yet.
+And realize. Well, they're just beginning to get there. They're not desperate yet. They will be.
 
 [02:02:15] Art Bell:  
 Oh, you need to travel west, young man. There's some pretty ticked off people in California, and there's businesses that are getting ready to leave.

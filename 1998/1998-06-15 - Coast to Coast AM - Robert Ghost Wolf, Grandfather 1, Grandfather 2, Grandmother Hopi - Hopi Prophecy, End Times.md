@@ -233,7 +233,7 @@ To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-80
 It is good morning everybody. I'm Art Bell and if we get our phones hooked up right and we've just had a disconnect problem, we are going to in this half hour sometime in this half hour have two Hopi elders on the program. We've never tried this before. Unfortunately we just got a disconnect and we're getting a busy signal trying to get back through. So bear with us. We will have all this connected shortly. We do have Robert Ghost Wolf on the line from I believe one of the Dakotas, we'll find out about that in a moment, and he'll give us kind of a preamble to what's going to happen. Here we go. This has never been tried on national radio before, so anything may happen here, folks. I have no idea. First, we are going to go to Robert Ghost Wolf, who is out somewhere in the Dakota. Where are you, Robert?
 
 [00:18:15] Robert Ghost Wolf:  
-Hi, right. I'm in the Black Hills.
+Hi, Art. I'm in the Black Hills.
 
 [00:18:17] Art Bell:  
 In the Black Hills of North Dakota.
@@ -881,7 +881,7 @@ Number two. I wonder if, as you listened, whether there were any surprise answer
 I wouldn't say that there was anything in particular that took me by surprise. I think it was clear that we have come to a point, as we look around and see the events that are already occurring around us every day, that we have reached a point where we clearly have to make some very poignant decisions in where we're going to go with our lives and how we're going to live them. Because if we don't make these decisions, if we don't realize the importance of these decisions, and we waver back and forth. We will repeat a story that we have done before.
 
 [02:22:26] Art Bell:  
-Grandfather seemed rather clear when he said that it is too late. He said that quite clearly. It is too late. In other words, it's irreversible. The changes that are going to occur are going to occur. That I may have missed that.
+Grandfather seemed rather clear when he said that it is too late. He said that quite clearly. It is too late. In other words, it's irreversible. The changes that are going to occur are going to occur. I may have misread that, but-
 
 [02:22:46] Robert Ghost Wolf:  
 Absolutely, it's we can't turn the path around now. But what we can do is perhaps govern the way we walk down that path and the impact of what we hit. But as far as changing it and escaping it, there's no escape from the eventuality of the realities that we're going to be experiencing.
@@ -1154,10 +1154,10 @@ Same things happening here in Nevada. We grow and have grown prolific amounts of
 Yes, and they even I know for a fact that in Washington State they had to plant some crops two and three times because the same kind of phenomenon happened, where all of a sudden they would just come in and they would just burn and withered up.
 
 [02:41:52] Art Bell:  
-East of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hello,
+East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:41:56] Caller 6 (Dan):  
-I'm Dan from Omaha, Nebraska.
+Hello. I'm Dan from Omaha, Nebraska.
 
 [02:41:59] Art Bell:  
 Hi, Dan.
@@ -1232,7 +1232,7 @@ I'll be up there in July. Maybe we'll meet.
 All right, caller. Anything else?
 
 [02:45:02] Caller 7 (Pat):  
-Okay, I'm sorry. No. Well, I just wanted to throw that name because if you're up here, maybe somebody wants to talk to.
+Okay, I'm sorry. No. Well, I just wanted to throw that name because if you're up here, maybe someone you want to talk to.
 
 [02:45:08] Art Bell:  
 Well, maybe he will. He said he mentioned he's going to be up there, so maybe that will occur. First-time caller line. You're on the air with Robert Ghost Wolf. Hi.
@@ -1334,7 +1334,13 @@ We're talking about where we're going. We've been through the first world, which
 All right, let's keep going. First-time caller line, you're on the air with Robert Ghost Wolf. Good morning.
 
 [02:52:07] Caller 12:  
-Hi, Robert Ghost Wolf. It's an honor to speak with you. I'm calling from Vancouver, Canada. Hello. I'd like to know what advice you can give for people who are receiving visions and dreams, and want to be able to decipher them for to find out the true purpose of why these are coming to them now. I think the most, I guess, important ones I've had this year is July, January 1st of this year. I woke up and from a dream where I realized that I was being shown that there was a lot mass ships that were hovering in the sky, and some people saw them and some didn't. Some members of my family didn't see them, and I was, you know, trying to get them to see it. But I understood later that it was meant for some people to see them and some not. So that's basically I'm guessing from what I've read in books and from what I've read through other sources that you know that's one way of looking at it. But also, I've had a dream of a female with very long blonde hair. And when she turned around, her eyes were perfect circles and they're blue, piercing eyes. She was holding a huge crystal that was glowing green, greenish blue. And there was a tall native guy in there. And I was supposed to protect a little child. And I've had reoccurring dreams where I'm consistently being asked to look after little children.
+Hi, Robert Ghost Wolf. It's an honor to speak with you. I'm calling from Vancouver, Canada.
+
+[02:52:13] Robert Ghost Wolf:  
+Hello.
+
+[02:52:13] Caller 12:  
+I'd like to know what advice you can give for people who are receiving visions and dreams, and want to be able to decipher them for to find out the true purpose of why these are coming to them now. I think the most, I guess, important ones I've had this year is July, January 1st of this year. I woke up and from a dream where I realized that I was being shown that there was a lot mass ships that were hovering in the sky, and some people saw them and some didn't. Some members of my family didn't see them, and I was, you know, trying to get them to see it. But I understood later that it was meant for some people to see them and some not. So that's basically I'm guessing from what I've read in books and from what I've read through other sources that you know that's one way of looking at it. But also, I've had a dream of a female with very long blonde hair. And when she turned around, her eyes were perfect circles and they're blue, piercing eyes. She was holding a huge crystal that was glowing green, greenish blue. And there was a tall native guy in there. And I was supposed to protect a little child. And I've had reoccurring dreams where I'm consistently being asked to look after little children.
 
 [02:53:41] Art Bell:  
 All right. Well, we'll have to hold it there. More and more people having dreams, having visions, it's becoming, obviously, from listening, more and more common lately. What do you say to these people?

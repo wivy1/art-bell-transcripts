@@ -20,7 +20,13 @@ It is. And for those who are not familiar with the Lawnchair Pilot, you know whe
 Well, it does sound like one.
 
 [00:01:37] Mark Barry:  
-Well, of course, but it was documented in many newspapers and magazines and so on. And so, after I started getting all these emails, I decided to do a little research and found out that there was an audio file from a CB organization out in California called REACT, and they're a nonprofit organization that basically monitors the CB community, and they just happened to be recording what was going on back in 1982. And so, they had this audio file. Well, they had never let anybody do anything with it. When I told them that I had been in communication with Larry's family, and that I had done extensive research, and I was doing this out of respect for Larry and his family, I was not doing anything to make Larry look like a psycho. He was a very professional man. I say that in past tense because he's passed away. And they agreed to let me take the audio file and turn it into digital audio. Excuse me. Now it's on my website. Okay. Even now, people still kind of have a little hard time believing it's true, but it's true.
+Well, of course, but it was documented in many newspapers and magazines and so on. And so, after I started getting all these emails, I decided to do a little research and found out that there was an audio file from a CB organization out in California called REACT, and they're a nonprofit organization that basically monitors the CB community, and they just happened to be recording what was going on back in 1982. And so, they had this audio file. Well, they had never let anybody do anything with it. When I told them that I had been in communication with Larry's family, and that I had done extensive research, and I was doing this out of respect for Larry and his family, I was not doing anything to make Larry look like a psycho. He was a very professional man. I say that in past tense because he's passed away. And they agreed to let me take the audio file and turn it into digital audio. Excuse me. Now it's on my website.
+
+[00:02:47] Art Bell:  
+Okay, let's-
+
+[00:02:47] Mark Barry:  
+And even now, people still kind of have a little hard time believing it's true, but it's true.
 
 [00:02:53] Art Bell:  
 Before the hour's out, we will give the website URL, but I don't want to do it right now.
@@ -282,13 +288,25 @@ I am here.
 Okay, so this where we hear this tape begin is when?
 
 [00:18:56] Mark Barry:  
-Well, what you're about to hear is the actual conversations between Larry Walters, his ground crew, and the local and federal authorities. And the tape begins right after liftoff. Now, keep in mind, he had tied his lawn chair to the bumper of his Jeep, and there was a picture taken right before he took off. But what happened was he took off prematurely. The lines broke, and so your first thing you're going to hear is that he lost his glasses, and his girlfriend Carol is freaking out. Everything started off really bad, and so that's where you're gonna. That's where we're gonna start the tape, and it's gonna go about 12, 14.
+Well, what you're about to hear is the actual conversations between Larry Walters, his ground crew, and the local and federal authorities. And the tape begins right after liftoff. Now, keep in mind, he had tied his lawn chair to the bumper of his Jeep, and there was a picture taken right before he took off. But what happened was he took off prematurely. The lines broke, and so your first thing you're going to hear is that he lost his glasses, and his girlfriend Carol is freaking out. Everything started off really bad, and so that's where you're gonna. That's where we're gonna start the tape, and it's gonna go about 12, 14 minutes or so.
 
 [00:19:37] Art Bell:  
-All right, sounds like he had about 20 balloons too many, and he took off like a rocket.
+All right, sounds like he had about 20 balloons too many, and he-
+
+[00:19:40] Mark Barry:  
+Yeah.
+
+[00:19:40] Art Bell:  
+Took off like a rocket.
 
 [00:19:41] Mark Barry:  
-All right, he did. He did a little error on his calculations, but for the most part, it's an exciting tape to listen to.
+Yeah, he-
+
+[00:19:42] Art Bell:  
+All right.
+
+[00:19:42] Mark Barry:  
+He did. He did a little error on his calculations, but for the most part, it's an exciting tape to listen to.
 
 [00:19:48] Art Bell:  
 All right, so okay, folks, here we go.
@@ -399,7 +417,7 @@ I asked them. Larry, talk again.
 Elevation 2,500. Everything's A-OK.
 
 [00:22:42] Carol Van Deusen (recording):  
-Hey, everybody down here says to come down and get down now. Cut your doors and come down now. Everyone wants you down now. Can you please?
+Hey, everybody down here says to cut it and get down now. Cut your doors and come down now. Everyone wants you down now. Can you please?
 
 [00:22:49] Larry Walters (recording):  
 It would be unsafe. There's houses. It's not safe. If I get to a safe terrain, yes.
@@ -455,8 +473,8 @@ Will do, over.
 [00:25:08] Carol Van Deusen (recording):  
 We can see you now. We see you right over north of us. We can see the whole craft. You are. You look like you're moving south towards - down towards San Pedro. So.
 
-[00:25:18] Larry Walters (recording):  
-So what it comes down to is, be very hazardous. Even if I wanted There are houses, there are open fields, over.
+[00:25:24] Larry Walters (recording):  
+If I wanted to come down, too, it'd be very hazardous, even if I wanted to. There are houses, there are open fields, over.
 
 [00:25:30] Carol Van Deusen (recording):  
 There's no open fields, only houses? Okay, if you keep coming this way, we're heading this way. If you slowly release the balloons, they can track you with the truck, and they can help you, the people down here can help you come down safely in the city. Can you hear me? Over.
@@ -464,20 +482,20 @@ There's no open fields, only houses? Okay, if you keep coming this way, we're he
 [00:25:53] Larry Walters (recording):  
 Yes, I can hear you, over.
 
-[00:25:54] Carol Van Deusen (recording):  
-Well, you try to come down slowly, and you can always, if you start coming down and it's not working, you can always kind of go off a little bit if you get coming too fast. To track you.
+[00:25:55] Carol Van Deusen (recording):  
+Will you try to come down slowly? And you can always, if you start coming down and it's not working, you can always kind of go up a little bit if you get coming too fast down. But they're gonna try to track you.
 
 [00:26:07] Larry Walters (recording):  
 Altitude, 4,750 feet. All systems are normal up here.
 
 [00:26:24] Carol Van Deusen (recording):  
-You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many balloons are there in the area?
+You're coming down to the San Pedro area now. But I can't promise you what they're saying. What? How many balloons are there, Larry? Forty-four?
 
-[00:26:33] Larry Walters (recording):  
-Forty-four? I believe forty-four, yeah. Forty-two, I think, or forty-four.
+[00:26:35] Larry Walters (recording):  
+I believe forty-four, yeah.
 
 [00:26:38] Carol Van Deusen (recording):  
-What's the distance? Okay, 42. Over. Keep talking.
+Forty-two, I think, or forty-four. Oh, it don't mat- What's the difference? Okay, 42. Over. Keep talking.
 
 [00:26:43] Larry Walters (recording):  
 Altitude 5,000 feet.

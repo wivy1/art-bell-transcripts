@@ -312,6 +312,12 @@ No.
 Well, perhaps you should be.
 
 [00:46:17] Steven M. Greer:  
+No. And I-
+
+[00:46:18] Art Bell:  
+I-
+
+[00:46:18] Steven M. Greer:  
 I won't even say. I'll just tell you. When that was brought up once, some folks who work in the intelligence community wouldn't even let me answer, and says we don't have to worry about that.
 
 [00:46:28] Art Bell:  
@@ -509,7 +515,13 @@ Well, fear is a strong motivator.
 Oh yeah, I'm sure. And in the aftermath of 9/11, there was a lot of fear. Yeah, obviously.
 
 [01:07:56] Art Bell:  
-Well, just watching what's going on in the Middle East right now is lots of fear. So you know, I mean, our rights have just gone away and gone away and gone away. I'm 70 now. I'm old enough to remember what it was a time when we actually had those rights, and so I've seen them disappear. A lot of people,
+Well, just
+
+[01:07:57] Steven M. Greer:  
+And so-
+
+[01:07:57] Art Bell:  
+watching what's going on in the Middle East right now is lots of fear. So you know, I mean, our rights have just gone away and gone away and gone away. I'm 70 now. I'm old enough to remember what it was a time when we actually had those rights, and so I've seen them disappear. A lot of people,
 
 [01:08:16] Steven M. Greer:  
 Right.
@@ -616,7 +628,7 @@ No, it won't. It wouldn't happen. In other words, I'm trying to be very delicate
 Well,
 
 [01:31:46] Steven M. Greer:  
-Why? Because there are some folks who really don't want to see us go continue on the path we're on, which is going to be a disaster. And there are some very good people. I mean, I know this is hard for people to hear, but believe it or not, there are some really, really good and supportive people in the military and intelligence community who support disclosure, who support peaceful contact, who support. And this brings us to this whole French initiative, where the whole Ministry of Defense got behind doing a CE5P contact.
+Why? Because there are some folks who really don't want to see us go continue on the path we're on, which is going to be a disaster. And there are some very good people. I mean, I know this is hard for people to hear, but believe it or not, there are some really, really good and supportive people in the military and intelligence community who support disclosure, who support peaceful contact, who support. And this brings us to this whole French initiative, where the whole Ministry of Defense got behind doing a CE5 peaceful contact.
 
 [01:32:17] Art Bell:  
 Right. Want to talk about that.
@@ -724,13 +736,19 @@ No, it's not asking too much. We've done this for 25 years, and it seems to be t
 Oh yes, I look at it all the time.
 
 [01:44:09] Steven M. Greer:  
-Okay, there is an effect within the field of consciousness when people come together, so there's a certain effect from one person doing it. There's an exponential effect that's large, is much larger if multiple people get together in this state of awareness to make to do anything. But particularly in this case, and I think what we're getting, the feedback we're getting from the behavior of the ETs when they show up is that they're very interested in humans going into this process together for creating a peaceful future together in space instead of a violent future. And I think that is really the core of the purpose of the CE5 initiative, the Close Encounters of the Fifth Kind initiative, when humans. And by the way, we don't shine flashlights; we use all kinds of other electronic-
+Okay, there is an effect within the field of consciousness when people come together, so there's a certain effect from one person doing it. There's an exponential effect that's large, is much larger if multiple people get together in this state of awareness to make to do anything. But particularly in this case, and I think what we're getting, the feedback we're getting from the behavior of the ETs when they show up is that they're very interested in humans going into this process together for creating a peaceful future together in space instead of a violent future. And I think that is really the core of the purpose of the CE5 initiative, the Close Encounters of the Fifth Kind initiative, when humans. And by the way, we don't shine flashlights; we use all kinds of other electronic
 
 [01:44:58] Art Bell:  
-Well, yeah, whatever. Yeah, whatever.
+Well, yeah, whatever.
+
+[01:44:58] Steven M. Greer:  
+technologies and-
+
+[01:44:59] Art Bell:  
+Yeah, whatever.
 
 [01:45:00] Steven M. Greer:  
-And what's exciting about it is that it doesn't require a lot of equipment and it doesn't require you know a whole lot of expertise. But you do have to learn sort of the very first thing you have to understand is the concept of transdimensional physics and nonlocality of mind. What is it that is phasing beyond the speed of light? Not just thought, but electromagnetically, all kinds of other dimensions. So you have to begin to understand that to do this kind of work, because otherwise something's going to show up and you're going to be completely what you know, WTF? What in the world is this?
+Yeah. And what's exciting about it is that it doesn't require a lot of equipment and it doesn't require you know a whole lot of expertise. But you do have to learn sort of the very first thing you have to understand is the concept of transdimensional physics and nonlocality of mind. What is it that is phasing beyond the speed of light? Not just thought, but electromagnetically, all kinds of other dimensions. So you have to begin to understand that to do this kind of work, because otherwise something's going to show up and you're going to be completely what you know, WTF? What in the world is this?
 
 [01:45:40] Art Bell:  
 All right. Well, I definitely believe in the power of consciousness. I have experimented with it myself, and but what I don't know is what it is that we're talking to. I mean, you seem convinced that it's ETs. You know, you can mess with a Ouija board and also connect with something you might not be comfortable connecting with. So, you know, when you do connect with something, Doctor, are you sure that we're connecting with ETs?
@@ -1081,13 +1099,13 @@ Yeah, that was very interesting. Yeah, my grandfather actually claimed that he o
 Okay. All right. Well, thank you very much for the call. Many, many people make that claim.
 
 [02:11:49] Steven M. Greer:  
-Right, yeah. Well, the New Mexico that's another whole concept.
+Right, yeah. Well, the New Mexico that's another whole concept is-
 
 [02:11:51] Art Bell:  
 Yeah, it sure is.
 
 [02:11:52] Steven M. Greer:  
-You know, a lot of people don't realize the Los Alamos facility is connected underground to the, excuse me, the big underground facility that's at the Four Corners area, and when you know back in the what it was the '80s, early '90s, everyone heard the Taos Hum. They heard this humming sound.
+You know, there's a lot of people don't realize the Los Alamos facility is connected underground to the, excuse me, the big underground facility that's at the Four Corners area, and when you know back in the what it was the '80s, early '90s, everyone heard the Taos Hum. They heard this humming sound.
 
 [02:12:09] Art Bell:  
 That's right.
@@ -1126,10 +1144,16 @@ No.
 So all I can say is- It's axiomatic. All I can say is that we-I try to get the best information I have from the best sources and provide that perspective to whoever I'm talking to.
 
 [02:13:56] Art Bell:  
-Not the best disinformation.
+Not the best
+
+[02:13:56] Steven M. Greer:  
+So-
+
+[02:13:56] Art Bell:  
+disinformation.
 
 [02:13:58] Steven M. Greer:  
-You know, and it certainly now there certainly have been some attempts at disinformation moving into my orbit, and usually we're able to uncover that, but we're pretty astute about this, and luckily the folks that have helped me with this have been some people who have been in these unacknowledged special access projects for many years and are pretty good at sniffing out a fraud or a disinformation packet versus something legitimate. But look, no one bats a thousand, and I have no doubt that you know. But to the best of our ability, we try to only provide information that has very solid attribution and sources.
+You know, and it certainly, it- Now, there certainly have been some attempts at disinformation moving into my orbit, and usually we're able to uncover that, but we're pretty astute about this, and luckily the folks that have helped me with this have been some people who have been in these unacknowledged special access projects for many years and are pretty good at sniffing out a fraud or a disinformation packet versus something legitimate. But look, no one bats a thousand, and I have no doubt that you know. But to the best of our ability, we try to only provide information that has very solid attribution and sources.
 
 [02:14:40] Art Bell:  
 Fair enough.

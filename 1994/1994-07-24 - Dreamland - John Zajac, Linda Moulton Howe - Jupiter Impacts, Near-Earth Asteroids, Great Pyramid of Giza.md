@@ -13,7 +13,13 @@ It absolutely is. Good evening, everybody. Sunday evening, another Dreamland. I'
 At any rate, I think you'll find it a fascinating adventure into areas, as the billboarding said, where things are not so neatly or easily put into a box. And now all the way to Philadelphia and Linda Moulton Howe. Well, good evening, Linda. Are you there?
 
 [00:01:24] Linda Moulton Howe:  
-Yes, and, you know, a couple of weeks I talked with Dr. Eugene Shoemaker, who was one of the co-discoverers of those strings of comet pieces that have been bombarding Jupiter for the last week.
+Yes.
+
+[00:01:25] Art Bell:  
+Good.
+
+[00:01:25] Linda Moulton Howe:  
+And, you know, a couple of weeks I talked with Dr. Eugene Shoemaker, who was one of the co-discoverers of those strings of comet pieces that have been bombarding Jupiter for the last week.
 
 [00:01:38] Art Bell:  
 Shoemaker-Levy 9.
@@ -1032,7 +1038,13 @@ Well, the information inside is very different. The outside shows that it unders
 
 But when we get inside the pyramid, the whole message changes. And we'll do this now in Panavision for all your viewers. But basically, the Great Pyramid is the only pyramid that didn't have hieroglyphics, that did not have a burial chamber, does not have any treasure, does not have any body in it. It basically has two shafts, a downward-sloping path called a descending passage, an ascending passage which comes off of that going up at the same angle the other one is going down. It breaks into something called the Grand Gallery, where these passages that are only about 3.5 feet tall suddenly jump up to 28 feet high. Off of that Grand Gallery at the top is something called the King's Chamber, and off the bottom is called the Queen's Chamber. And the Queen's Chamber floor intersects the ascending passage and produces an angle. And we'll get into that angle momentarily.
 
-Now, when Sir Isaac Newton went into this, very simple little stuff inside the ascending, descending passage in the Grand Gallery, and the angle we talked about. When he got inside, though, he recognized that in the whole pyramid there is only one set of scribe lines. No hieroglyphics, no words. In fact, the Great Pyramid was actually built 500 years before the invention of the spoked wheel, and before the invention of higher hieroglyphics. But the scribe lines coincide with what he called the year 2141 B.C., a time that the original or earlier North Star shone down its very narrow passage. The North Star does not yet shine down that passage. It is due to happen in the future. We probably won't get to talk about it.
+Now, when Sir Isaac Newton went into this, very simple little stuff inside the ascending, descending passage in the Grand Gallery, and the angle we talked about. When he got inside, though, he recognized that in the whole pyramid there is only one set of scribe lines. No hieroglyphics, no words. In fact, the Great Pyramid was actually built 500 years before the invention of the spoked wheel,
+
+[01:25:47] Art Bell:  
+Wow.
+
+[01:25:48] John Zajac:  
+And before the invention of higher hieroglyphics. But the scribe lines coincide with what he called the year 2141 B.C., a time that the original or earlier North Star shone down its very narrow passage. The North Star does not yet shine down that passage. It is due to happen in the future. We probably won't get to talk about it.
 
 In any case, from that point, he says, if I measure in what he called sacred Jewish inches, inches, and call each inch a year, something rather interesting happens. If he goes forward from those scribe lines up to the face of the Great Pyramid, he comes up to the year 2623 B.C., the year that the Great Pyramid was completed. If he goes down the passage, he comes to the point where the ascending and descending passage split, and that happens in the year 1453 B.C., which coincides with the Exodus of the Israelites from Egypt. As he continues going up the ascending passage, he comes to the year 33 A.D., in which case this tiny little passage explodes into this huge room of tw- with a 28-foot-high ceiling, coincidentally called the Grand Gallery or the Passage of Light and Knowledge, on the year 33 A.D. Most interesting.
 

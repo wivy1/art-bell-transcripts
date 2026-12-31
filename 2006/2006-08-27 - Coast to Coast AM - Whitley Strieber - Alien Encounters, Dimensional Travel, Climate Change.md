@@ -360,13 +360,25 @@ Hey, Art. This is Aries from Claremont.
 Yes, Aries.
 
 [00:38:08] Caller 7 (Aries):  
-And I had a experience when I was nine years old. I was in my room playing with Legos when all of a sudden the room went completely white, and an entity was in front of me. Even though I couldn't see him, I knew he was there, and he asked me if I wanted to go look at some neat stuff. You know, so I, you know, I wasn't afraid or anything. I said sure. Anyways, all of a sudden we were in outer space and traveling around the universe, looking at all these like supernovas and galaxies and clusters and you know all that stuff. And basically, he was showing me around stuff that looked exactly like the Hubble pictures and stuff, but there was no sense of motion, no sense of being anywhere.
+And I had a experience when I was nine years old. I was in my room playing with Legos when all of a sudden the room went completely white, and an entity was in front of me. Even though I couldn't see him, I knew he was there, and he asked me if I wanted to go look at some neat stuff. You know, so I, you know, I wasn't afraid or anything. I said sure. Anyways, all of a sudden we were in outer space and traveling around the universe, looking at all these like supernovas and galaxies and clusters and you know all that stuff. And basically, he was showing me around stuff that looked exactly like the Hubble pictures and stuff, but there was no sense of motion, no sense of being anywhere. And -
 
 [00:38:57] Art Bell:  
-And you're sure you were you're certain you were awake, Aries? This was not a dream. Okay.
+And you're sure you were - you're certain you were awake, Aries? This was not a dream.
 
-[00:39:03] Caller 7 (Aries):  
-Yeah, yeah, yeah. And then as he, you know, as he brought me back, he said, "Same old Aries, you know, always, you know, try anything and not thinking first, you know, and never did figure out what that meant." And but I ran screaming to my mom's work trying to tell her what happened, you know, and she was real busy and didn't want to hear it, you know. But ever I've thought of this every day of my life since that day, and it was like 1973.
+[00:39:01] Caller 7 (Aries):  
+Oh, yeah.
+
+[00:39:02] Art Bell:  
+Uh-huh. Okay.
+
+[00:39:02] Caller 7 (Aries):  
+Yeah.
+
+[00:39:03] Art Bell:  
+Yeah.
+
+[00:39:04] Caller 7 (Aries):  
+Yeah. And then as he, you know, as he brought me back, he said, "Same old Aries, you know, always, you know, try anything and not thinking first, you know, and never did figure out what that meant." And but I ran screaming to my mom's work trying to tell her what happened, you know, and she was real busy and didn't want to hear it, you know. But ever I've thought of this every day of my life since that day, and it was like 1973.
 
 [00:39:31] Art Bell:  
 Well, listen, buddy. I guess all I can offer you is the obvious information. If you've been listening tonight, that you're not alone. That this is happening to a lot of people out there, and that we've really stumbled into something significant. If you could look at the lines right now, they're all packed like little sardines in there. So we're going to spend more time on this topic. But the subject of reality may be the Matrix, but particularly reality and trips from here, fast, very quick trips, more times than not, from this reality to another reality. We'll bring that subject up again. Believe me, from Manila in the Philippines, I'm Art Bell.
@@ -432,7 +444,7 @@ Charles Berlitz for saying he saw little green men, and you know I'm only repeat
 I know it's absolutely amazing. I've seen many.
 
 [00:48:39] Whitley Strieber:  
-I don't see any evidence of UFOs here.
+And he says, "I don't see any evidence of UFOs here."
 
 [00:48:41] Art Bell:  
 I've seen many, Whitley, but I'll tell you the one we've got up there right now, as you point out, it's not necessarily the best one. But as I said, I'll be a monkey's uncle if that's all space debris. There's no way in hell.
@@ -533,8 +545,8 @@ And at that point, he dropped the flashlight and knocked himself nearly knocked 
 [01:06:17] Art Bell:  
 Oh yeah, that's incredible.
 
-[01:06:22] Whitley Strieber:  
-Yeah, that's just one of many cases. I'll give you another case. A man and his wife in a very complex group experience that happened in our cabin. We had 17 people at the house at this time, and a gray had come in the window into one of the bedrooms and punched the lady who was sleeping in that bedroom, Raven Dana, in the shoulder, and she woke up and immediately had all of the things happen that happen to people. She thought it was a raccoon at first, then realized how could a raccoon get in through a closed screen window like that. Then she realized it was one of the Grays, and she reached her hand out, and it reached its hand out and touched her hand, and she had a mental impression of it saying, "What would you want me to do?" And she said aloud, "You could go down that hallway," because we had a low-light camera on in the hallway because the film crew was there. So it left the room. It went into the next room. The two women in that room - went - passed through the camera. By the way, we never found a single image of it on the camera. Frustratingly enough, on the film, on the video, woke up the two women in the next room, then disappeared. The next thing that happened was the film. The head of the film crew and his wife were sleeping on a roll-out couch in the living room, the convertible couch in the living room. He saw this big-headed little man standing beside their bed and reached to turn on the light. Whereupon, it turned from a big-headed little man into something with the head of a falcon, and then disappeared.
+[01:06:21] Whitley Strieber:  
+Now - yeah, that's just one of many cases. I'll give you another case. A man and his wife in a very complex group experience that happened in our cabin. We had 17 people at the house at this time, and a gray had come in the window into one of the bedrooms and punched the lady who was sleeping in that bedroom, Raven Dana, in the shoulder, and she woke up and immediately had all of the things happen that happen to people. She thought it was a raccoon at first, then realized how could a raccoon get in through a closed screen window like that. Then she realized it was one of the Grays, and she reached her hand out, and it reached its hand out and touched her hand, and she had a mental impression of it saying, "What would you want me to do?" And she said aloud, "You could go down that hallway," because we had a low-light camera on in the hallway because the film crew was there. So it left the room. It went into the next room. The two women in that room - went - passed through the camera. By the way, we never found a single image of it on the camera. Frustratingly enough, on the film, on the video, woke up the two women in the next room, then disappeared. The next thing that happened was the film. The head of the film crew and his wife were sleeping on a roll-out couch in the living room, the convertible couch in the living room. He saw this big-headed little man standing beside their bed and reached to turn on the light. Whereupon, it turned from a big-headed little man into something with the head of a falcon, and then disappeared.
 
 [01:08:20] Art Bell:  
 Again, morphing - it sure does sound like something from another dimension, as opposed to another -
@@ -656,13 +668,13 @@ Everybody. Well, sure. If you go on my website and you click on the quick watch,
 Yeah.
 
 [01:36:40] Whitley Strieber:  
-And but if you had a president who was willing to say, "Hey, folks, let's change a few light bulbs. Let's make a program to get more efficient refrigerators. Let's raise the temperature a little bit in the summer and lower it a little bit in the winter." You would be saving millions upon millions of tons of carbon dioxide emissions every year. And if they did that over the whole Western world, it would make a significant difference.
+And but if you had a president who was willing to say, "Hey, folks, let's change a few light bulbs. Let's make a program to get more efficient refrigerators. Let's raise the temperature a little bit in the summer and lower it a little bit in the winter." You would be saving millions upon millions of tons of carbon dioxide emissions every year. And if they did that over the whole Western world, it would make a significant difference. And even -
 
 [01:37:14] Art Bell:  
-And even perhaps it would, but I'll tell you what.
+Perhaps it would, but I'll tell you, Whitley -
 
-[01:37:17] Whitley Strieber:  
-India and countries like India and China are getting well organized enough to where they could do it too. Or the Philippines, for that matter. I mean, you have a system there where if you go - if you take your car out on Mondays you're going to get fined.
+[01:37:15] Whitley Strieber:  
+Even countries like India and - countries like India or China are getting well organized enough to where they could do it too. Or the Philippines, for that matter. I mean, you have a system there where if you go - if you take your car out on Mondays you're going to get fined.
 
 [01:37:33] Art Bell:  
 That's right.
@@ -686,13 +698,25 @@ All that's the death wish speaking. When you hear a Muslim fundamentalist saying
 All right, hold it there. We're at the bottom of the hour. You're certainly an optimist. I wish I agreed with you, but if you saw the drive with which people here in Southeast Asia and Asia generally, in general are moving toward the kind of industrialization that the U.S. had, would scare the hell out of you. From Manila, I'm Art Bell. It is indeed from Manila in the Philippines, where the sun shines down and warms the yellow cat. I'm Art Bell, my guest, a very dear friend, Whitley Strieber, is talking about the Grays, and we're talking, of course, also about the environment a little bit. And I'm not so sure that the two are not intricately connected. In a moment, we'll continue. Whitley said something earlier in the show that I want to get back on right now. He said, "There's some evidence that the Grays are not, repeat, not light years ahead of us." Now, that's very interesting because obviously, if they were light years ahead of us, they would have a technology that would, A, solve our global warming problem and, B, provide us with enough energy to continue without using fossil fuels and change everything straight up. And they could do that right now. So, Whitley, what makes you think they are not light years ahead of us?
 
 [01:41:42] Whitley Strieber:  
-Well, one thing is very clear. They either can't or don't intend or won't solve our problems for us. That is quite clear. Now, with regard to their not being that far ahead of us, one of the problems with technology gaps, is that they look larger than they actually are, and the classic example, of course, is the Aztecs, assuming that the Spaniards were gods because they'd never seen horses before, they didn't have the wheel, and they happened to arrive at the same time that Quetzalcoatl was expected to return, and so there was a, and they had cannons and could kill people from a distance, so the whole culture was essentially frozen by what were actually technologies that were only slightly in advance of what the Aztecs themselves had. They just looked awesome, and if you go back to your own life, say in 1975, what would a laptop computer have been to you then?
+Well, one thing is very clear. They either can't or don't intend or won't solve our problems for us. That is quite clear. Now, with regard to their not being that far ahead of us, one of the problems with technology gaps, is that they look larger than they actually are, and the classic example, of course, is the Aztecs, assuming that the Spaniards were gods because they'd never seen horses before, they didn't have the wheel, and they happened to arrive at the same time that Quetzalcoatl was expected to return, and so there was a, and they had cannons and could kill people from a distance, so the whole culture was essentially frozen by what were actually technologies that were only slightly in advance of what the Aztecs themselves had.
+
+[01:42:43] Art Bell:  
+Mm-hmm.
+
+[01:42:44] Whitley Strieber:  
+They just looked awesome, and if you go back to your own life, say in 1975, what would a laptop computer have been to you then?
 
 [01:42:58] Art Bell:  
-Magic,
+Magic.
 
 [01:42:59] Whitley Strieber:  
-Or magic, or the internet, magic, magic, and but it's it goes even deeper than that. But if you look at our own technological advances, when I first wrote Communion, I was just excoriated and laughed at because, and the main reason was they were saying that everyone was scientists. We're all saying it's so outer space is so vast, no one could get here. It's ridiculous. But now they're saying not only could they get here, there's a whole lot of different ways they could do it. They could be from a brane world. They could be from another dimension.
+Or magic, or the internet, magic!
+
+[01:43:03] Art Bell:  
+Mm-hmm.
+
+[01:43:04] Whitley Strieber:  
+Magic! And - but it's - it goes even deeper than that. But if you look at our own technological advances, when I first wrote Communion, I was just excoriated and laughed at because, and the main reason was they were saying that everyone was scientists. We're all saying it's so outer space is so vast, no one could get here. It's ridiculous. But now they're saying not only could they get here, there's a whole lot of different ways they could do it. They could be from a brane world. They could be from another dimension.
 
 [01:43:46] Art Bell:  
 That's right.
@@ -859,16 +883,22 @@ Well, it's a huge subject, a huge subject, and it's a big subject in my life. An
 Well, for the sake of the audience, I remember having Dr. Leir on and describing a surgeon attempting to remove that from your ear, and the surgeon said the damn thing moved. I'll never forget that, Whitley.
 
 [02:11:28] Whitley Strieber:  
-Right, the surgeon was on with you. That's right. That's right. And he described, and that the video is up in the subscriber section of my website to this day, where he actually sees the object move out when he touches it with the scalpel.
+Right, the surgeon was on with you.
+
+[02:11:31] Art Bell:  
+Yeah, that's right. That's right.
+
+[02:11:32] Whitley Strieber:  
+And he described, and that the video is up in the subscriber section of my website to this day, where he actually sees the object move out when he touches it with the scalpel.
 
 [02:11:44] Art Bell:  
 That's right.
 
 [02:11:44] Whitley Strieber:  
-But let's get back to the issue of mind control. Does this mean I'm under mind control? This was my question immediately, and if so, if I thought that was true, I think I might even consider killing myself, I because I but personally, I do not believe that it is true, because I am working too hard on behalf of a level of freedom and independence based on knowledge about this for it to be any kind of bad mind control.
+But let's get back to the issue of mind control. Does this mean I'm under mind control? This was my question immediately, and if so, if I thought that was true, I think I might even consider killing myself, I because I but personally, I do not believe that it is true, because I am working too hard on behalf of a level of freedom and independence based on knowledge about this for it to be any kind of bad mind control. So -
 
 [02:12:23] Art Bell:  
-So. Okay. Well, I hope that's right.
+Okay. Well, I hope that's right.
 
 [02:12:25] Whitley Strieber:  
 I hope I'm. I hope I'm right. That's all I can say. I hope I'm right. Now, whether these implants involve mind control or if mind control could be involved in this, mind control is a matter of influencing the way a person thinks from the outside by introducing material that they believe to be their own thoughts. That's what mind control is.

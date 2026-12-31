@@ -623,13 +623,13 @@ And they don't have any markings on them whatsoever. It would be real easy for t
 Well, since we supply the lion's share of funding for the UN, wouldn't you think we'd be aware of it?
 
 [00:25:51] Caller 10 (Sue):  
-You know what? I thought about that, but with all the other secret stuff that goes on, you know, like I said, and I'm sure maybe somebody from this area can call in and verify.
+You know what? I thought about that, but with all the other secret stuff that goes on, you know, like I said, and I'm sure maybe somebody from this area can call in and -
 
 [00:26:03] Art Bell:  
-Yeah, but -
+And verify what you're saying, yeah.
 
-[00:26:05] Caller 10 (Sue):  
-Yeah, but as far as I can tell, who needs all these white vans? Because they're painted out there. They - and if you drive by the plant, there's - they paint for companies and stuff, they paint logos and stuff on the sides of vans for companies. So these ones are finished and going somewhere.
+[00:26:04] Caller 10 (Sue):  
+Yeah, but - yeah, but as far as I can tell, who needs all these white vans? Because they're painted out there. They - and if you drive by the plant, there's - they paint for companies and stuff, they paint logos and stuff on the sides of vans for companies. So these ones are finished and going somewhere.
 
 [00:26:20] Art Bell:  
 So you think that suddenly there will be this mass swarm of white vans descending on every small town and city in the United States with the - with UN guys in them taking over?

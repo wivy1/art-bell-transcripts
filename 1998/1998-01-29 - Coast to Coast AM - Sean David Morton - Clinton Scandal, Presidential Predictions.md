@@ -859,16 +859,10 @@ Yep.
 It's antibiotics don't seem to work on it. There's a couple of the only treatments that I know of are something called Essiac tea, and there's also an herb which is called elecampane root, which I was taking for it. That's E-L-E-C-A-M-P-A-N-E, elecampane root, which seems to help the coughing, but it's completely resistant to antibiotics or at least the antibiotics we've got. Usually, because Australia's summer is our winter, these drug companies go down to Australia and pick up strains of the flu viruses down there, and then come up with flu shots for them, and then come back up to the United States and
 
 [01:28:37] Art Bell:  
-Somehow they missed Sydney,
+Somehow they missed Sydney, Sydney type A. That's what this is.
 
-[01:28:38] Sean David Morton:  
-Sydney type A.
-
-[01:28:39] Art Bell:  
-And they supposedly missed it, right?
-
-[01:28:41] Sean David Morton:  
-Well, you know, once again, I will reiterate the rather suspicious nature of this flu. Is this is a fifth incarnation or a strain of the original Spanish influenza virus, which killed 25 million people approximately 86 years ago, between 1918 and about 1922? The World Health Organization, a year and a half ago, and this was in Omni magazine and on the front page of the LA Times, were digging up Spanish flu victims, Irish Spanish flu victims, were pulling the virus out of their lungs and growing Spanish influenza in laboratories because, strangely enough, there was no immunity to this particular type of flu. We've lost our minds, and they were worried that this flu would actually get out, and that there would be no immunity to it. And of course, people get infected with it, and you know, the World Health Organization and the Center for Disease Control are already rather suspicious organizations. If you believe the accusation of what's going on with the AIDS virus, et cetera, et cetera. So I just saw. I thought it was, and I remember printing it in the newsletter, thinking, "Oh my God, are we insane? What the hell are we doing?" And you watch if this flu doesn't break out or somehow either get out of the laboratory or is somehow purposely, you know, purposely injected into the population. I mean, what I've seen in the future, as far as the long-term aspect of this, is that there are great plagues that sweep the world and kill millions of people around between 2005 and about 2009 or so. But that's you know a long ways off. You are seeing right now the beginning of the beginning of these plagues, of which there's going to be one after another after another after another, of which it just seems that there's it's just not going to end.
+[01:28:39] Sean David Morton:  
+And they supposedly missed it, right. Well, you know, once again, I will reiterate the rather suspicious nature of this flu. Is this is a fifth incarnation or a strain of the original Spanish influenza virus, which killed 25 million people approximately 86 years ago, between 1918 and about 1922? The World Health Organization, a year and a half ago, and this was in Omni magazine and on the front page of the LA Times, were digging up Spanish flu victims, Irish Spanish flu victims, were pulling the virus out of their lungs and growing Spanish influenza in laboratories because, strangely enough, there was no immunity to this particular type of flu. We've lost our minds, and they were worried that this flu would actually get out, and that there would be no immunity to it. And of course, people get infected with it, and you know, the World Health Organization and the Center for Disease Control are already rather suspicious organizations. If you believe the accusation of what's going on with the AIDS virus, et cetera, et cetera. So I just saw. I thought it was, and I remember printing it in the newsletter, thinking, "Oh my God, are we insane? What the hell are we doing?" And you watch if this flu doesn't break out or somehow either get out of the laboratory or is somehow purposely, you know, purposely injected into the population. I mean, what I've seen in the future, as far as the long-term aspect of this, is that there are great plagues that sweep the world and kill millions of people around between 2005 and about 2009 or so. But that's you know a long ways off. You are seeing right now the beginning of the beginning of these plagues, of which there's going to be one after another after another after another, of which it just seems that there's it's just not going to end.
 
 [01:33:42] Art Bell:  
 Now you do predict a cure for a serious sexual disease, possibly AIDS?
@@ -1097,6 +1091,9 @@ Good morning.
 [01:51:25] Caller 4 (Joseph):  
 Joseph from Indiana.
 
+[01:51:29] Sean David Morton:  
+Hi, Joseph.
+
 [01:51:29] Art Bell:  
 Yes, sir.
 
@@ -1151,8 +1148,11 @@ All right, west of the Rockies. You're on the air with Sean David Morton. Hello.
 [01:54:58] Caller 5 (Tom):  
 Hello. I'm Tom calling from Kailua, Hawaii.
 
-[01:55:02] Art Bell:  
+[01:55:02] Sean David Morton:  
 Hey, Tom.
+
+[01:55:02] Art Bell:  
+Yes.
 
 [01:55:02] Sean David Morton:  
 Hey, aloha.

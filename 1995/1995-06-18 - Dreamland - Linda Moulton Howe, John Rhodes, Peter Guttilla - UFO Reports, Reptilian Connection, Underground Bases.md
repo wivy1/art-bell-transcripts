@@ -96,7 +96,13 @@ All right, maybe the sound of Bigfoot. Oh, smokes!
 There.
 
 [00:11:15] Art Bell:  
-There, jeez. Now that one gave me the willies.
+Jeez.
+
+[00:11:15] Linda Moulton Howe:  
+Now, could you-
+
+[00:11:16] Art Bell:  
+Now that one gave me the willies.
 
 [00:11:18] Linda Moulton Howe:  
 Yes, did that translate out pretty well?
@@ -654,8 +660,12 @@ Is not limited to just the Taos area, but has actually been heard in different c
 That is correct.
 
 [00:57:57] John Rhodes:  
-I know that the geological, the Colorado Bureau of Mines patented a device that actually uses ELF to communicate through the rock. In other words, it doesn't need any cables or anything. It just uses the rock to carry the signal. And the lower the frequency, the greater the coverage area. Huh.
+I know that the geological, the Colorado Bureau of Mines patented a device that actually uses ELF to communicate through the rock. In other words, it doesn't need any cables or anything. It just uses the rock to carry the signal. And the lower the frequency, the greater the coverage area.
 
+[00:58:18] Art Bell:  
+Huh.
+
+[00:58:18] John Rhodes:  
 And when you start talking about, see, all I perceive now as my reality is moving atoms and frequency. And all we really have to live by this time around in our lives is this mass or different combinations of frequencies combined together to create different objects and different light? And when you start talking about the Taos hum, you're talking about a frequency that's being put through the Earth. But yet at the same time, there's a lot of natural crystal formations within the Earth that could take certain certain branches of this frequency and I guess you could say change it or mutate it. So it we may resonate, we may have some sort of a sympathetic resonance with it. Interesting.
 
 Around the meninges of the brain, which is the sheath covering the blood-brain barrier, we have a high quantity of what they call magnetite crystal. And what this is, is that Dr. Kirschvink of Caltech has started looking into this, thinking that there's higher concentrations of magnetite crystal. Now, magnetite, mind you, is a naturally forming magnet ore. It's like lodestone in the earth. We don't eat it, but our body actually manufactures it. So when we have magnetite crystals surrounding our brain, that means that we, as humans, have everything necessary to make a transmitter or receiver, which is crystals, magnets, and energy and minerals.
@@ -829,8 +839,8 @@ And we designed this self-hypnosis tape that teaches people how to get themselve
 [01:10:32] Art Bell:  
 Right. If it's not-
 
-[01:10:34] John Rhodes:  
-Go ahead.
+[01:10:33] John Rhodes:  
+And that's- Go ahead.
 
 [01:10:34] Art Bell:  
 I was going to say, if it's not $90 an hour, how much is?
@@ -839,10 +849,10 @@ I was going to say, if it's not $90 an hour, how much is?
 It's it's $10, and once you buy it, I just welcome you until otherwise, until I otherwise tell you to, to go ahead and copy it and please hand it out to your friends.
 
 [01:10:48] Art Bell:  
-That's because
+That's nice.
 
-[01:10:49] John Rhodes:  
-I'm part of my job here. Not only am I a spokesman for a group of people who have spent their lives working on subjects such as this, but my job here right now is to help people and empower people, and that's one of the reasons I also sometimes, when I go out and give lectures, I'll spend an extra day, take a handful of people, and teach them to investigate for themselves, because we all need to put at least a little bit of work into it, and the more people who put work into it and forward the information to someone like myself, which is like a pivot point, then the more ability we have to be able to get a clearer perception on what's going on.
+[01:10:48] John Rhodes:  
+Because I'm- Part of my job here. Not only am I a spokesman for a group of people who have spent their lives working on subjects such as this, but my job here right now is to help people and empower people, and that's one of the reasons I also sometimes, when I go out and give lectures, I'll spend an extra day, take a handful of people, and teach them to investigate for themselves, because we all need to put at least a little bit of work into it, and the more people who put work into it and forward the information to someone like myself, which is like a pivot point, then the more ability we have to be able to get a clearer perception on what's going on.
 
 [01:11:25] Art Bell:  
 All right, glad you got all that out, and we'll be back to John Rhodes in just one moment.
@@ -982,7 +992,13 @@ The astronomical calendar. But then also there are many relations between him an
 Anyway, through my research, I've realized through studying ancient archaeology and architecture, like in The Art and Architecture of Ancient America by George Kubler, he says that the most ancient of all archaeological ruins that are circular in formation are the result of the presence of the cult of Quetzalcoatl. That being, Quetzalcoatl means the feathered serpent, the being of the feathered serpent.
 
 [01:26:12] Art Bell:  
-Do you connect all this, John, to the incredible sightings going on in Mexico? And I might add, ongoing in Mexico, hundreds of thousands of people are seen.
+Do you connect all this, John, to the incredible sightings going on in Mexico? And I might add,
+
+[01:26:18] John Rhodes:  
+Absolu-
+
+[01:26:19] Art Bell:  
+Ongoing in Mexico, hundreds of thousands of people are seen.
 
 [01:26:23] John Rhodes:  
 Absolutely, I have plans on going down to the first International UFO Congress in Mexico City in August, and having the opportunity to talk down there regarding this, because I truly do believe that Mexico City is going to be the primary point of contact.
@@ -1155,10 +1171,10 @@ Well, for no other reason that most reptiles have two, that ought to be an inter
 And probably quite popular.
 
 [01:40:39] Caller 4:  
-They would they would probably be very painful, as matter of fact. Well-
+They would they would probably be very painful, as a matter of fact.
 
 [01:40:42] John Rhodes:  
-I know that there are the reports of the forced rapes, and I'm not sure if there are different reptilians as far as different physical species of them. But then again, you know, there's human differences of our own species, like you have the pygmy, and then you have the, you know, the tall people of Africa, and then you have the albinos. So I'm not, I'm not willing to say at this time as to, you know, as to whether they are just of one type.
+Well, I know that there are the reports of the forced rapes, and I'm not sure if there are different reptilians as far as different physical species of them. But then again, you know, there's human differences of our own species, like you have the pygmy, and then you have the, you know, the tall people of Africa, and then you have the albinos. So I'm not, I'm not willing to say at this time as to, you know, as to whether they are just of one type.
 
 [01:41:14] Art Bell:  
 All right, here's a fax for you. “Yes, the primitive brain positioned on top of the human spinal cord has long been referred to as the reptilian brain by academics. This information is not news. The primitive human brain, often referred to as the reptilian brain, performs the usual and ordinary biological functions which are common with the reptile and higher vertebrates: breath, hunger, thirst, excretion, sex, and so forth. Would your guests not agree?
@@ -1258,13 +1274,25 @@ I mean, well, that's the obvious implication.
 Implication, right? And it could be maybe that everybody was imagining that that's what they were going to do. So and that's just what they heard. Maybe it was a collective, you know, hypnosis of some sort.
 
 [01:47:33] Art Bell:  
-Maybe it was. The only thing about it was they claimed they had it on audio tape. Well-
+Maybe it was.
+
+[01:47:34] John Rhodes:  
+Right.
+
+[01:47:34] Art Bell:  
+The only thing about it was they claimed they had it on audio tape.
 
 [01:47:39] John Rhodes:  
-I haven't heard it.
+Well, I haven't heard it.
 
 [01:47:40] Art Bell:  
-Ah, and I would love to, John. Yeah, I would. We'll have you back on Dreamland again. And B, I might think about having you on one Friday night, Saturday morning, if you have the time, on the regular syndicated program.
+Ah, and I would love to, John.
+
+[01:47:41] John Rhodes:  
+Yeah, I would too.
+
+[01:47:42] Art Bell:  
+We'll have you back on Dreamland again. And B, I might think about having you on one Friday night, Saturday morning, if you have the time, on the regular syndicated program.
 
 [01:47:51] John Rhodes:  
 That's the marathon program you have.
@@ -1394,7 +1422,10 @@ Okay, if you'd like to receive a package of information concerning this, send $1
 And I'd like to take this opportunity to really thank you very much for all the great work that you've been doing through all the years. You know, you really have stepped out on the limb when you first started coming out with this information, Art, and you've actually created waves that have felt repercussions not only locally, nationally, and internationally, but I'm sure dimensionally as well.
 
 [01:53:50] Art Bell:  
-John, you will be remembered.
+John, I-
+
+[01:53:51] John Rhodes:  
+And you will be remembered.
 
 [01:53:52] Art Bell:  
 Thank you. I live on limbs. John Rhodes, we'll have you back. Thanks for being here.

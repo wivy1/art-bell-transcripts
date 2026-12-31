@@ -768,10 +768,10 @@ Could a mosquito live for 16 hours?
 I would think so.
 
 [00:26:02] Art Bell:  
-It could.
+It could?
 
 [00:26:03] Ken Goddard:  
-You got me. I assume there's a mosquito expert out there, but I assume they last a whole lot longer than that.
+I- you got me. I assume there's a mosquito expert out there, but I assume they last a whole lot longer than that.
 
 [00:26:09] Art Bell:  
 Yeah. And I do think I have you then. So that's my point. In other words, on an airplane, one mosquito is not wildly... You don't have to turn your imagination, let it go wild to imagine a mosquito might make it.
@@ -1834,7 +1834,7 @@ Yeah, this. want to get somebody in, if I can say the words, Washington office, 
 Okay, we'll talk. We'll talk about that. Believe me, we'll talk about that. East of the Rockies, you're on the air with Ken Goddard. Good morning.
 
 [01:13:15] Caller 16:  
-Hi, Art. Hi, Ken.
+Hi, Art, and hi, Ken.
 
 [01:13:16] Ken Goddard:  
 Hi.

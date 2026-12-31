@@ -357,10 +357,10 @@ Here's here's consider this quote: "The powers that be will teach you how to liv
 You know, the reason for that is because it is one of the equinoxes. It's it shows up in a lot of things just because it is traditionally an important day. It's one of the four changes of the seasons.
 
 [00:19:04] Caller 5 (Ronald):  
-Yeah, that's also true, and it could also be predictive programming, also where our consciousness actually leads to some kind of cataclysmic event.
+Yeah, that's also true, and it could also be predictive programming, also where our consciousness actually leads to some kind of cataclysmic event, or you've proven on your show that that actually can-
 
 [00:19:13] Caller 7 (Michelle):  
-Or that could be too. But again, how does that lead to an asteroid or meteor, or whatever?
+And that could be too. But again, how does that lead to an asteroid or meteor, or whatever?
 
 [00:19:21] Caller 5 (Ronald):  
 Based on the research that I've been looking at, is that a large? There's a lot of people out there who really believe that it is an asteroid, especially since there's been two asteroid impacts very recently, and that this is just a little bit incoming debris from the larger asteroid. So, okay, not being hit.
@@ -1714,10 +1714,10 @@ Maybe.
 Anyway, what's up?
 
 [01:16:30] Caller 19 (Nathan):  
-Oh well, Art. I mean, I think it's one thing I think is interesting is your last caller when it got down to it, it seemed like he was convinced there was some kind of retribution from God coming down on us.
+Oh well, Art. I mean, I think it's one thing I think is interesting is your last caller when it got down to it, it seemed like he was convinced there was some kind of retribution from God coming down on us, right?
 
 [01:16:45] Art Bell:  
-That's right.
+That's right. Mm-hmm.
 
 [01:16:46] Caller 19 (Nathan):  
 Yeah. Which I mean, I'm surprised he also started off by saying he didn't want to talk to the atheist. But you would think that he was so convinced that we're about to, you know, all be destroyed, then that the atheist would cut at the core of those beliefs.
@@ -2554,7 +2554,7 @@ Hello, Art.
 Yes.
 
 [01:39:43] Caller 25 (Rory):  
-Hey, how you doing?
+Hey, how you doing tonight?
 
 [01:39:43] Art Bell:  
 I'm doing okay. Extinguish device, please.
@@ -2563,7 +2563,7 @@ I'm doing okay. Extinguish device, please.
 I'm extinguishing the device as we speak.
 
 [01:39:48] Art Bell:  
-Thank you.
+All right. Thank you.
 
 [01:39:49] Caller 25 (Rory):  
 Yeah, Art. I called in the other night when Elaine was on,
@@ -2584,10 +2584,10 @@ And I'm a freelance reporter now, but I used to work for a newspaper in Siskiyou
 Yes,
 
 [01:40:33] Caller 25 (Rory):  
-And I got to interview some of the tribal elders About involving,
+And I got to interview some of the tribal elders about... involving Bigfoot.
 
 [01:40:41] Art Bell:  
-I'm sorry. About what?
+About- I'm sorry. About what?
 
 [01:40:43] Caller 25 (Rory):  
 About their encounters with Bigfoot.
@@ -2908,10 +2908,22 @@ But back to what I was saying, I consider myself an atheist, or maybe at the ver
 Huh?
 
 [01:55:13] Caller 28 (Deku Tree):  
-And I don't hate gay people. There's a lot of Christians that don't hate gay people.
+And I don't hate gay people.
+
+[01:55:13] Caller 15 (Matt):  
+I mean, how is that? So they're both-
+
+[01:55:14] Caller 28 (Deku Tree):  
+There's a lot of Christians that don't hate gay people.
+
+[01:55:15] Art Bell:  
+What, what, what, what, what?
+
+[01:55:16] Caller 28 (Deku Tree):  
+And I feel that-
 
 [01:55:17] Art Bell:  
-You just you're not making sense, caller.
+You just- You're not making sense, caller.
 
 [01:55:19] Caller 15 (Matt):  
 That makes no sense whatsoever. Like you just said, hey, I'm part of this part of the spectrum, and then I'm on the complete opposite side.

@@ -815,7 +815,13 @@ Okay. Let me ask this: in the dreams that you had, you were part of the dream wh
 I was in the back seat of the car.
 
 [01:35:03] Art Bell:  
-Actually, usually when I'm thinking of a girl on a back seat, we're both in the back seat. But anyway, you were in the back seat of the car. You were part of that dream, and but when that didn't happen, an alternative future happened with somebody else, and the dream came absolutely true.
+Actually, usually when I'm thinking of a girl on a back seat, we're both in the back seat. But yeah, anyway, you were in the back seat
+
+[01:35:09] Barry E. Taff:  
+Right.
+
+[01:35:11] Art Bell:  
+of the car. You were part of that dream, and but when that didn't happen, an alternative future happened with somebody else, and the dream came absolutely true.
 
 [01:35:24] Barry E. Taff:  
 Right. In other words, my own ego put me in the driver. I thought, oh my God, it's me. I'm driving because there's Sharon. I never saw me. I assumed it was me. I couldn't tell who it was. I had no. I couldn't see the person's face at all.
@@ -884,10 +890,10 @@ Yes. Oh, yeah. I've been going back just over the last 45 to 50 years. Some of t
 Yes.
 
 [01:37:57] Barry E. Taff:  
-back in the '90s. There've been other displays which you can look at that are well known that are up on YouTube. And when you have a triangular craft, I'm a little concerned that it may not necessarily be alien because Lockheed Martin has the TR-3B, which doesn't propel itself normally, has a magnetic disruptor engine called Magneto Plasma Drive. This is discussed on my website, and it neutralizes like more than 90% of the inertia of the vehicle, which means very little energy can make it move very quickly and do things other vehicles can't. And it's completely silent.
+back in the '90s. There've been other displays which you can look at that are well known that are up on YouTube. And when you have a triangular craft, I'm a little concerned that it may not necessarily be alien because Lockheed Martin has the TR-3B, which doesn't propel itself normally, has a magnetic disruptor engine called Magneto Plasma Drive. This is discussed on my website, and it neutralizes like more than 90% of the inertia of the vehicle, which means very little energy can make it move very quickly and do things other vehicles can't. And it's completely silent. So there's incredible technology.
 
 [01:38:33] Art Bell:  
-All right, I'm out of the yeah, I'm out of the story relating thing, but I certainly had my own sighting of a monstrous triangular craft. And to prevent me from going on, Al, you're on the air on Skype. Hi,
+All right, I'm out of the- Yeah, I'm out of the story relating thing, but I certainly had my own sighting of a monstrous triangular craft. And to prevent me from going on, Al, you're on the air on Skype. Hi,
 
 [01:38:47] Caller 4 (Al):  
 Hi there. Okay, so I just had a thought. So regarding EVPs, for example,
@@ -989,10 +995,10 @@ Okay.
 I can take you in a more depth place. But it's not it's low ener- or low-energy nuclear reaction. But the players in this are very large, and it's I've been tracking. Just check it out and come to your own conclusion. We think it's going to breach in March, and our world is about to see an evolutionary leap in mankind's understanding of energy. Now, setting that aside, going back to Mr. Taff, some of your comments here,
 
 [01:44:09] Art Bell:  
-Doctor Taff,
+Doctor Taff. Yes.
 
 [01:44:09] Caller 5:  
-Yes, Doctor Taff, I'm going to see if I can't wrap my mind around this, and then you can learn me up and put me back on course. And boy, I'm going to hesitate talking about UFOs. And I'd love to, but I'm going to hesitate. It seems to me that what you're suggesting to me - I think I heard a long time ago - and that is that everything is the consequence of competing thoughts. Everything, your hand, we understand, is the product of a competing thought. That thought is in a state of mere energy without mass, and it has intelligence. The difficulty with that energy is it has to consume to maintain its energy disposition. And if that's the case, what you're really talking about is a form of energy which seeks to find. And please help me through this. It's your fault. I'm in this damn place. It seeks to find a relevant state of harmony, which then defines its state of being, which gives us an understanding as to how vast the wonders of it all is. And if that is the case, then we would be a mere amoeba on the floor of a jungle floor, given all the creatures in there. We would be nearly insignificant. But which takes you to the next step, like a puzzle.
+I'm going to see- Doctor Taff, I'm going to see if I can't wrap my mind around this, and then you can learn me up and put me back on course. And boy, I'm going to hesitate talking about UFOs. And I'd love to, but I'm going to hesitate. It seems to me that what you're suggesting to me - I think I heard a long time ago - and that is that everything is the consequence of competing thoughts. Everything, your hand, we understand, is the product of a competing thought. That thought is in a state of mere energy without mass, and it has intelligence. The difficulty with that energy is it has to consume to maintain its energy disposition. And if that's the case, what you're really talking about is a form of energy which seeks to find. And please help me through this. It's your fault. I'm in this damn place. It seeks to find a relevant state of harmony, which then defines its state of being, which gives us an understanding as to how vast the wonders of it all is. And if that is the case, then we would be a mere amoeba on the floor of a jungle floor, given all the creatures in there. We would be nearly insignificant. But which takes you to the next step, like a puzzle.
 
 [01:45:30] Art Bell:  
 Okay. Well, we don't have a lot of time here. So if you have a question that evolves from this,
@@ -1142,7 +1148,13 @@ Well, there are methods that you can use in examining the image under a microsco
 Ah, okay.
 
 [01:52:00] Caller 7 (Adrian Vance):  
-But an awful lot of it is just intuition. You know, if you are used to producing it, I was in the business of making, you know, special fake images. So when you do that, you learn how these things look. Yeah, well, how they ultimately look on film, and they have a certain characteristic: their edges and so forth that you look for. Well, when you look at a picture where there's a question, and you don't see that kind of you know, overlapping in one thing and another, then you have reason to believe that this is an authentic photograph.
+But an awful lot of it is just intuition. You know, if you are used to producing it, I was in the business of making, you know, special effects, fake images. So when you do that, you learn how these things
+
+[01:52:15] Art Bell:  
+How it's done. Mm-hmm.
+
+[01:52:16] Caller 7 (Adrian Vance):  
+look. Yeah, well, how they ultimately look on film, and they have a certain characteristic: their edges and so forth that you look for. Well, when you look at a picture where there's a question, and you don't see that kind of you know, overlapping in one thing and another, then you have reason to believe that this is an authentic photograph.
 
 [01:52:37] Art Bell:  
 Okay. Well, you mentioned a negative, so obviously it was on film. It was quite a while ago. I would imagine much harder to fake. We live in an era now where I don't know if you've been to the movies lately, but they can do things that are as real as real.
@@ -1785,7 +1797,7 @@ No, I only got two.
 Okay,
 
 [02:23:04] Caller 14:  
-But it went-
+But it went on.
 
 [02:23:06] Art Bell:  
 Well, that's not just you. That's a lot more than out-of-body. I mean that is time travel. That's all kinds of things. And I'm sorry we don't have time to go into this because the show is actually ending. And so, I would like to say thank you to Dr. Taff, who I didn't have an opportunity to say goodbye to because he just disappeared. So I'll call him back and we'll touch base. But he just - I don't know - he was gone. All the phone lines are full; plenty of people to talk to him, but the doctor just vanished.

@@ -203,7 +203,19 @@ Oh, of course. I mean, it just seems to me I've been watching the story now for 
 You bet.
 
 [00:10:33] Richard C. Hoagland:  
-That's a much deeper problem than the cloning. The cloning. Now let's get to one of the subjects that I want to move into tonight. All right. I'm intrigued with the timing. We have had this technology before Dolly. I mean, Dolly was kind of the visible news of it, but it's been around for a few years before Dolly was successful. There have been mammoth carcasses found.
+That's a much deeper problem than the cloning.
+
+[00:10:35] Art Bell:  
+Mm.
+
+[00:10:36] Richard C. Hoagland:  
+The cloning. Now let's get to one of the subjects that I want to move into tonight.
+
+[00:10:39] Art Bell:  
+All right.
+
+[00:10:40] Richard C. Hoagland:  
+I'm intrigued with the timing. We have had this technology before Dolly. I mean, Dolly was kind of the visible news of it, but it's been around for a few years before Dolly was successful. There have been mammoth carcasses found.
 
 [00:10:53] Art Bell:  
 Yes.
@@ -338,7 +350,13 @@ Oh, all right. Well, that would do it. Then somewhere in some lab, somebody is a
 Then maybe, maybe, maybe this is just foreshadowing more interesting things to come. Is a brave new world, or is it a brave old world?
 
 [00:16:50] Art Bell:  
-Well, I've seen all the Japanese monster movies, and all right, Richard. Listen, what I want you to do is hold on. When we come back, we're going to talk about the recent interesting behavior of our president, if we can. All right. Okay. Stay right where you are. Good morning, everybody. I'm Art Bell. Richard C. Hoagland is my guest. A lot to get in in this hour. T-Rex. Wouldn't that be something? Don't touch that dial. We'll be right back.
+Well, I've seen all the Japanese monster movies, and all right, Richard. Listen, what I want you to do is hold on. When we come back, we're going to talk about the recent interesting behavior of our president, if we can. All right?
+
+[00:17:02] Richard C. Hoagland:  
+Okay.
+
+[00:17:02] Art Bell:  
+Stay right where you are. Good morning, everybody. I'm Art Bell. Richard C. Hoagland is my guest. A lot to get in in this hour. T-Rex. Wouldn't that be something? Don't touch that dial. We'll be right back.
 
 [00:17:47] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
@@ -416,7 +434,13 @@ After the nuclear test ban treaty was voted down,
 Yes,
 
 [00:21:55] Richard C. Hoagland:  
-Clinton held a press conference. I guess a day or two following, and we can get, of course, the C-SPAN view or the C-SPAN repeat. That's the beauty of C-SPAN, right? Which I tape. I mean, I kind of archive these things because you never know when something relevant to the things we're looking at will kind of slip in or pop up or whatever. The most extraordinary thing happened. This president has held, I don't know how many press conferences. He has held press conferences with heads of state from all around the world. He has, you know, held them by himself. He has held forth in the Rose Garden. He is the master of the extemporaneous remark. He is, you know, at times he out-Reagans Reagan in terms of being able to handle himself on his feet. Even the most difficult, awkward, embarrassing questions, somehow this guy, you know, he is the Teflon president.
+Clinton held a press conference. I guess a day or two following, and we can get, of course, the C-SPAN view or the C-SPAN repeat. That's the beauty of C-SPAN.
+
+[00:22:05] Art Bell:  
+Right.
+
+[00:22:06] Richard C. Hoagland:  
+Which I tape. I mean, I kind of archive these things because you never know when something relevant to the things we're looking at will kind of slip in or pop up or whatever. The most extraordinary thing happened. This president has held, I don't know how many press conferences. He has held press conferences with heads of state from all around the world. He has, you know, held them by himself. He has held forth in the Rose Garden. He is the master of the extemporaneous remark. He is, you know, at times he out-Reagans Reagan in terms of being able to handle himself on his feet. Even the most difficult, awkward, embarrassing questions, somehow this guy, you know, he is the Teflon president.
 
 [00:22:41] Art Bell:  
 Yeah, he fields them, and also he really begins telling all when he's tired.
@@ -440,7 +464,13 @@ With the red carpet all the way up.
 Yes.
 
 [00:23:07] Richard C. Hoagland:  
-The President of the United States, the eight hundred pound gorilla of the free world, turns majestically, walks back down hall. The C-SPAN camera pans out to give us this beautiful framed shot. He then makes a sharp left-hand turn to enter the White House, and the door that he entered to begin the press conference and the door is locked. I shouldn't imagine. He cannot get into the White House, and it's in full view. And of course, C-SPAN cameras are running, and they keep the audio running. And the buzz among the press, the world press gathered, is what the hell is going on? The president has been locked out of the White House.
+The President of the United States, the eight hundred pound gorilla of the free world, turns majestically, walks back down hall. The C-SPAN camera pans out to give us this beautiful framed shot. He then makes a sharp left-hand turn to enter the White House, and the door that he entered to begin the press conference and the door is locked.
+
+[00:23:32] Art Bell:  
+I shouldn't laugh. I just-
+
+[00:23:32] Richard C. Hoagland:  
+He cannot get into the White House, and it's in full view. And of course, C-SPAN cameras are running, and they keep the audio running. And the buzz among the press, the world press gathered, is what the hell is going on? The president has been locked out of the White House.
 
 [00:23:50] Art Bell:  
 I figure it was Hillary.
@@ -596,7 +626,19 @@ There is also another rumor, underline rumor, that the president intends to addr
 Yeah, 10 of midnight. Anyway, what do you think it all means?
 
 [00:29:47] Richard C. Hoagland:  
-Well, obviously we don't know. We are looking for clues. We are looking for sources. We're looking for confirmation of some kind of event that appears to be coming out of the shadowy dark. Now, our NSC source weeks ago, as we started intensively trying to track through what he knew and who was talking to him, mentioned October 17th as a critical day in this run-up to November 7th. He said that November 17th, a major set of events would be set in motion. One scenario was that there would actually be something that would precipitate the, how should I say, questioning of certain people who are not friendly to official government positions on some of these issues.
+Well, obviously we don't know. We are looking for clues. We are looking for sources. We're looking for confirmation of some kind of event that appears to be coming out of the shadowy dark. Now, our NSC source weeks ago, as we started intensively trying to track through what he knew and who was talking to him,
+
+[00:30:07] Art Bell:  
+Mm-hmm.
+
+[00:30:08] Richard C. Hoagland:  
+Mentioned October 17th as a critical day in this run-up to November 7th.
+
+[00:30:15] Art Bell:  
+Mm-hmm.
+
+[00:30:16] Richard C. Hoagland:  
+He said that November 17th, a major set of events would be set in motion. One scenario was that there would actually be something that would precipitate the, how should I say, questioning of certain people who are not friendly to official government positions on some of these issues.
 
 [00:30:35] Art Bell:  
 You mean like you?
@@ -644,13 +686,31 @@ It's well, it's repeating. It's over and over and over again. I mean, I was star
 Of course, yes.
 
 [00:33:09] Richard C. Hoagland:  
-If there is an event, and some on the inside suspect that it's being planned for the end of the year, and if they also suspect that there isn't anything they can really do about it, except maybe try to alert quietly those who are perceptive to take their own steps to not be in town when something untoward goes down. Right. It may be a way of calling attention to things that you cannot stand behind the podium in the East Room and talk to the world, the nation about because of the fear of panic. Remember, there was a major discussion in that ABC series about how much can you tell the public how soon, for fear of social disorder, social dislocation. Right. If we're looking at anything here, what we really need is more help. We've got one solid source, a guy with impeccable credentials who is serious. You talk to him, you know that he himself is clean. We have concerns about the data he's been getting, about the sourcing he's been getting.
+If there is an event, and some on the inside suspect that it's being planned for the end of the year, and if they also suspect that there isn't anything they can really do about it, except maybe try to alert quietly those who are perceptive to take their own steps to not be in town when something untoward goes down.
+
+[00:33:29] Art Bell:  
+Right.
+
+[00:33:30] Richard C. Hoagland:  
+It may be a way of calling attention to things that you cannot stand behind the podium in the East Room and talk to the world, the nation about because of the fear of panic. Remember, there was a major discussion in that ABC series about how much can you tell the public how soon, for fear of social disorder, social dislocation.
+
+[00:33:50] Art Bell:  
+Right.
+
+[00:33:52] Richard C. Hoagland:  
+If we're looking at anything here, what we really need is more help. We've got one solid source, a guy with impeccable credentials who is serious. You talk to him, you know that he himself is clean. We have concerns about the data he's been getting, about the sourcing he's been getting.
 
 [00:34:08] Art Bell:  
 Yes.
 
 [00:34:09] Richard C. Hoagland:  
-What would help us enormously out there tonight, everyone listening to us, is if somebody would call Art, or fax me, or call me, or email Art, or communicate in some way that they have solid information. Right. Of whatever is planned, if anything is planned, and again, we don't know specifically that anything is planned.
+What would help us enormously out there tonight, everyone listening to us, is if somebody would call Art, or fax me, or call me, or email Art, or communicate in some way that they have solid information.
+
+[00:34:25] Art Bell:  
+Right.
+
+[00:34:26] Richard C. Hoagland:  
+Of whatever is planned, if anything is planned, and again, we don't know specifically that anything is planned.
 
 [00:34:31] Art Bell:  
 Do you want to give out your fax number?
@@ -686,7 +746,7 @@ Zero eight two zero.
 Zero eight two zero. And that's anybody with specific information.
 
 [00:34:53] Richard C. Hoagland:  
-We've had, as you know, anonymous sources regarding an event. Regarding this event, we also had some intel sources I've dealt with over the years who have called and confirmed that something is going down, but even they are not sure exactly what. We need more people like our NSC source who is willing to go on the air, on the record. He is willing to talk to major newspapers, major television shows. Wanting to talk to Art. We need more good Americans who believe in the Constitution. And if they know that something is being planned, let them come forward. Because the one thing I can tell you tonight is, if it's being, if it's going to go down, it's being planned. It's not an act of God, and this includes up to the so-called meteor asteroid scenario. The technology exists on those STS videos, 48 and 80, under someone's control. That's not from an outside source. Some black ops project to manipulate, maneuver, and deflect whatever is coming our way. So the honest guys, let's assume for a minute that Clinton was briefed for the first time on Sunday night of what might be coming, and the fact there's nothing that the Pentagon says that can be done about it, a la Steven Greer. Under that scenario, I can imagine that he would basically take the press corps out and whack balls in every direction because golf balls are a clear metaphor for projectiles landing willy-nilly. Unless-
+We've had, as you know, anonymous sources regarding an event. Regarding this event, we also had some intel sources I've dealt with over the years who have called and confirmed that something is going down, but even they are not sure exactly what. We need more people like our NSC source who is willing to go on the air, on the record. He is willing to talk to major newspapers, major television shows. He's willing to talk to Art. We need more good Americans who believe in the Constitution. And if they know that something is being planned, let them come forward. Because the one thing I can tell you tonight is, if it's being, if it's going to go down, it's being planned. It's not an act of God, and this includes up to the so-called meteor asteroid scenario. The technology exists on those STS videos, 48 and 80, under someone's control. That's not from an outside source. Some black ops project to manipulate, maneuver, and deflect whatever is coming our way. So the honest guys, let's assume for a minute that Clinton was briefed for the first time on Sunday night of what might be coming, and the fact there's nothing that the Pentagon says that can be done about it, a la Steven Greer. Under that scenario, I can imagine that he would basically take the press corps out and whack balls in every direction because golf balls are a clear metaphor for projectiles landing willy-nilly. Unless-
 
 [00:36:20] Art Bell:  
 Yeah, but Richard, the one piece that doesn't fit is if there's going to be an event that would precipitate the declaration of an emergency that would keep him in office, that is something he would like. I mean, he's already said so. So you wouldn't express it.

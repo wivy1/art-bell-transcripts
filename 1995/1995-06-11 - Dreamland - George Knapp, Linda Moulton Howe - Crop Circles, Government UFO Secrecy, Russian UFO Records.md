@@ -8,7 +8,7 @@
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:38] Art Bell:  
-Sunday evening, and yes, once again, this is indeed Dreamland. Hi, everybody. I'm Art Bell. Great to be here this evening. It's beginning to be summertime in the high desert, probably running about 105 degrees out there, more like what we expect. Nice and cool in here, though. As usual, Linda Moulton Howe will be here from Philadelphia. Update us on what's going on, and I understand there is quite a bit of activity. She is generally considered to be the world's expert on crop circles and animal mutilations. She'll be followed by George Knapp, who is a mainstream journalist who did a lot of actually broke the story on Area 51. I'm going to give him credit for that. We're going to do a good general show on UFOs, and I know he's got a lot of information on Russian. We'll talk some bit about that.
+Sunday evening, and yes, once again, this is indeed Dreamland. Hi, everybody. I'm Art Bell. Great to be here this evening. It's beginning to be summertime in the high desert, probably running about 105 degrees out there, more like what we expect. Nice and cool in here, though. As usual, Linda Moulton Howe will be here from Philadelphia. Update us on what's going on, and I understand there is quite a bit of activity. She is generally considered to be the world's expert on crop circles and animal mutilations. She'll be followed by George Knapp, who is a mainstream journalist who did a lot of actually broke the story on Area 51. I'm going to give him credit for that. We're going to do a good general show on UFOs, and I know he's got a lot of information on Russia, and we'll talk some bit about that.
 
 I want to welcome KOMO, Biggie up in Seattle, Washington, now carrying Dreamland full time. 1000 on the dial in Seattle. I want to welcome WKNW in Sault Ste. Marie, Michigan. Welcome to the show. That's - let me see.
 
@@ -380,7 +380,7 @@ Many of you helped. We gave out phone numbers for C. Crane. You know, it's a bra
 
 But here's the deal. Here's the deal. You write them a letter or a postcard. Simply request a catalog, and for your trouble, you will get a free catalog, and you will get a free little coupon worth $3.20 toward the purchase of anything at all in the catalog, and they'll include that just for your asking. So send a postcard or a letter or something to the Crane Company, C-R-A-N-E, Crane Company, Fortuna, California, F-O-R-T-U-N-A, F-O-R-T-U-N-A, Fortuna, California, zip code 95540-2350. That's the Crane Company, Fortuna, California, zip code 95540-2350.
 
-And they've got the DL telephone right now in stock and almost out of stock. It is the digital portable telephone. It's all digital. It sounds as good as anybody's regular plug-in telephone. It's- I guess it's the best telephone on the market right now. We've really gone to a lot of trouble to test them all, and I don't know how I could live without mine. That's the Trope telephone. If you want one, call the C. Crane Company early in the morning at 7:30 at 1-800-522-8863. Beginning at 7:30 in the morning at 1-800-522-8863.
+And they've got the DL telephone right now in stock and almost out of stock. It is the digital portable telephone. It's all digital. It sounds as good as anybody's regular plug-in telephone. It's- I guess it's the best telephone on the market right now. We've really gone to a lot of trouble to test them all, and I don't know how I could live without mine. That's the Tropez telephone. If you want one, call the C. Crane Company early in the morning at 7:30 at 1-800-522-8863. Beginning at 7:30 in the morning at 1-800-522-8863.
 
 All right, George. A few minutes here before the top of the hour. I guess we're going to jump around a lot. There, you say there's a lot of information out of Russia. How do you think this will be received here? In other words, a lot of that information must kind of chop away at whatever government cover-up is going on here.
 
@@ -568,7 +568,7 @@ But it gets absolutely no serious coverage here. It's as if it's not really happ
 That many people to see it. We'll be right back. George Knapp is my guest. This is Dreamland.
 
 [00:55:13] Unknown Speaker 2 (recording):  
-Issues and ideals, conversation and controversy. You have it all on Talk One and Two.
+Issues and ideals, conversation and controversy. You have it all on Talk 102.
 
 [00:55:20] Art Bell:  
 UFOs, uh, takes. He nevertheless continues, as do we. If you have questions and would like to ask George a question- he's been into this investigation now for years. Here are the phone numbers, and we're going to open the lines.

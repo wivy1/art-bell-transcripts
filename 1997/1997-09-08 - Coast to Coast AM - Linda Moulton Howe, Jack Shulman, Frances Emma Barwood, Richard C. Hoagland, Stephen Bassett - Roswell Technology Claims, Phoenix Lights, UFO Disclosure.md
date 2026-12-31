@@ -742,8 +742,8 @@ Well, you know, it's kind of interesting. I guess that's what gets me in trouble
 [01:34:16] Art Bell:  
 Well, there we have the politics of ufology, and that's where I think Steve is a real expert. Even though things have changed, Steve, and you know, ufology is being taken more seriously. If we go by Frances's experience and that of Congressman Schiff, have they really changed that much?
 
-[01:34:41] Stephen Bassett:  
-Oh yes. The general public is probably almost completely unaware of the political developments that have been transpiring the last few years, and I think the UFO community, or just the intriguers or the researchers, would also be surprised at how much is happening. But let me quickly comment to close out what you were discussing with her. There is a her situation. There is really a metaphor for some much, much larger and very powerful and significant issues. There was a poll recently done, which, regrettably, I do not have handy. I know I read it in the Post, and probably Richard recalled it. But it was a very striking poll. This is very recently, a few weeks, in which people were polled about their general satisfaction with their relationship to their government, to their politicians.
+[01:34:39] Stephen Bassett:  
+Oh yes. Oh yes. The general public is probably almost completely unaware of the political developments that have been transpiring the last few years, and I think the UFO community, or just the intriguers or the researchers, would also be surprised at how much is happening. But let me quickly comment to close out what you were discussing with her. There is a her situation. There is really a metaphor for some much, much larger and very powerful and significant issues. There was a poll recently done, which, regrettably, I do not have handy. I know I read it in the Post, and probably Richard recalled it. But it was a very striking poll. This is very recently, a few weeks, in which people were polled about their general satisfaction with their relationship to their government, to their politicians.
 
 [01:35:34] Art Bell:  
 Yes.

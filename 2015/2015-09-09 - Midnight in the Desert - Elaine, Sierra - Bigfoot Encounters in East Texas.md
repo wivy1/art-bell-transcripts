@@ -991,7 +991,7 @@ Mm-hmm.
 All right, well, well-
 
 [01:11:15] Elaine:  
-Yeah, well, I'll try and pick it out.
+Yeah, well, I'll try- I'll try and pick it out.
 
 [01:11:17] Art Bell:  
 Yeah, we'll do some comparison. I appreciate your call. Let's go to the phone and somewhere in Georgia, I think. Hello.
@@ -1489,7 +1489,13 @@ And Elaine, how are you doing tonight?
 Hi, I'm doing good.
 
 [01:43:35] Caller 10 (Brad):  
-Elaine, I'm curious. Have you ever contacted any of the? I know that there are some organizations there in Texas that investigate Bigfoot and similar creatures. Have you considered reaching out to them?
+Elaine, I'm curious. Have you ever contacted any of the- I know that there are some organizations there in Texas that investigate Bigfoot and similar-
+
+[01:43:51] Elaine:  
+Mm-hmm.
+
+[01:43:51] Caller 10 (Brad):  
+Creatures. Have you considered reaching out to them?
 
 [01:43:55] Elaine:  
 I have, and I was insulted. You know, these people are supposed to be out there, you know, researching and going out and looking for them. But I was totally insulted and.
@@ -1890,7 +1896,7 @@ To initiate a dialogue sequence with Art Bell, please coordinate your phalanges 
 Well, again, Elaine is my guest. Her son Sierra is here as well, if needed, and he's talked to us. She's been living with a Bigfoot near her for years and knows how it behaves. And she's been talking to us about it. I guess it's one of those things you either believe or you don't. I've had Bigfoot researchers on the air, and they've been torn apart. And I think Elaine, frankly, has had a more responsive audience than most of the researchers that I've had on. Elaine, still there?
 
 [02:09:50] Elaine:  
-Yes, I'm here.
+Yes, I'm here. I-
 
 [02:09:50] Art Bell:  
 Okay, let's see if Aaron is. Hi.

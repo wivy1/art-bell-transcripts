@@ -827,7 +827,7 @@ That's right, but I've been told that as a kid when I was climbing somebody's ap
 Well, maybe so, but if a spirit tells you to get the hell out, it. So you just sort of regard it then as.
 
 [00:56:35] Barbara McBeath:  
-Some cantankerous kind of personality. I mean, I come across people like that in life. It doesn't terrify me. I might think, you know, what an envious sucker, you know.
+Some cantankerous kind of personality. I mean, I come across people like that in life. It doesn't terrify me. I might think, you know, what an ornery sucker, you know.
 
 [00:56:46] Art Bell:  
 If one really negative thing were to happen to you, you know, physically, some physical thing. I mean, something flies through the air and hits you. You feel a choking of something awful like that. Would that be enough to turn you away from any further work in this area?
@@ -1256,10 +1256,10 @@ Yes.
 I guess my mother's maiden name would be a good one because it's so unusual. It's a French name.
 
 [01:23:50] Art Bell:  
-Uh-huh. That would be her
+Uh-huh. That would be good.
 
 [01:23:51] Barbara McBeath:  
-Maiden name.
+Her maiden name.
 
 [01:23:52] Art Bell:  
 That'd be good, I suppose. What about you, Brendan?
@@ -1529,19 +1529,31 @@ Liked it, liked it, liked it.
 Yeah, very, a very strange, otherworldly sound to it. Are you all absolutely sure that there is no shenanigans here, there is no mistake here? It's not one of your voices. It's absolutely out of the blue, so to speak.
 
 [01:34:56] Brendan Cook:  
-No, we're positive, and you know we have people, and you have to expect it with what we're doing, but we do have people who email us and say, no, you guys are just full of it, and you're faking this, and you know, and all we can tell them is we write back to them and say, you know, why would we fake this?
+No, we're positive, and you know we have people, and you have to expect it with what we're doing, but we do have people who email us and say, no, you guys are just full of it, and you're faking this, and you know, and all we can tell them is we write back to them and say, you know, why would we fake this? I mean, we have-
+
+[01:35:16] Barbara McBeath:  
+We couldn't come up with this stuff. I don't have-
+
+[01:35:18] Brendan Cook:  
+Well-
 
 [01:35:18] Barbara McBeath:  
-I mean, I couldn't come up with this stuff. I don't have the imagination for it myself.
+the imagination for it myself.
 
 [01:35:21] Brendan Cook:  
-That you know, and we have nothing to gain. I mean, we don't want any money.
+That you know, and we have nothing to gain. I mean, we don't want any money. We're not asking-
 
 [01:35:24] Art Bell:  
 Yeah, I know that that really is true. You all are not seeking. You're not writing a book. You're not selling anything that I'm aware. Are you selling anything?
 
 [01:35:32] Brendan Cook:  
-No, no. I mean, we'll never charge for an investigation. We'll never charge for merchandise or access to the website. Anything. I don't think there's any reason someone should charge for that, especially doing this kind of thing.
+No.
+
+[01:35:33] Barbara McBeath:  
+No.
+
+[01:35:33] Brendan Cook:  
+I mean, we'll never charge for an investigation. We'll never charge for merchandise or access to the website. Anything. I don't think there's any reason someone should charge for that, especially doing this kind of thing.
 
 [01:35:46] Art Bell:  
 So then, what would you describe this as? A hobby.
@@ -1802,7 +1814,7 @@ Brendan,
 I have absolutely no idea, at all. I can't make anything. I mean, I hear a voice, but I have no idea what it's saying.
 
 [01:47:26] Art Bell:  
-Ever or never. Let's listen again. It does sound like ever at the end, doesn't it?
+So ever or never. Let's listen again. It does sound like ever at the end, doesn't it?
 
 [01:47:35] Barbara McBeath:  
 Mm-hmm. That's what I think it's saying. Not ever, or I don't know. But we've all heard different things. We can't come to an agreement on what this says.
@@ -1810,8 +1822,11 @@ Mm-hmm. That's what I think it's saying. Not ever, or I don't know. But we've al
 [01:47:46] Art Bell:  
 Just pulled out of the ether, huh? I suppose if you two were selling a book or in some way financially benefiting from this, you would be peppered with allegations and accusations.
 
-[01:48:00] Brendan Cook:  
-We are anyway. Yeah, I mean, either way, people will. I mean, even if it's something that ends up scaring them, that'll be a reason for them to say, "No, you guys are full of it."
+[01:48:00] Barbara McBeath:  
+We are anyway.
+
+[01:48:01] Brendan Cook:  
+Yeah, I mean, either way, people will. I mean, even if it's something that ends up scaring them, that'll be a reason for them to say, "No, you guys are full of it."
 
 [01:48:11] Art Bell:  
 Uh-huh.
@@ -2411,10 +2426,10 @@ I believe they had a recording of a ghost laughing after someone told a joke.
 On a previous program?
 
 [02:18:07] Caller 10:  
-Yes,
+Mm-hmm.
 
 [02:18:07] Brendan Cook:  
-That was actually the last show we did with you.
+Yes, that was actually the last show we did with you.
 
 [02:18:10] Barbara McBeath:  
 It was kind of a dorky laugh.
@@ -2426,7 +2441,7 @@ It was.
 Well, one would have to assume there's dorks on the other side, as there are here in copious quantities.
 
 [02:18:19] Barbara McBeath:  
-Been gay in the Chanel number five.
+The Bengay and the Chanel number five.
 
 [02:18:23] Art Bell:  
 So I guess you're right, caller. They have a sense of humor, which is a kind of an interesting observation about the other side, and gives one a little bit of hope.
@@ -2891,7 +2906,13 @@ I just want to ask when y'all play the samples of the ghost, it's weird how it h
 I'm not sure what you mean.
 
 [02:34:20] Caller 18 (Scott):  
-That you know how like a lot of the samples it'll play it'll have like this little feedback, but like during the voice or whatever, and it'll like I don't know like a microphone maybe, like feedbacking or something. It's weird. I'm not. What I'm trying to get at is once I had a video camera, and my friends and I, it was about nine years ago. We had we were messing around with it, and it ended up that week I had had this haunting, and this the all these like demonic like pig growls came out over the videotape, and it went on for like three or four minutes. It was really strange. Demonic pig. The best way I can describe it is for me to be to do it, which would be kind of like it was like that. It was very strange. It sounded like a pig and a dog. It was very strange, and the thing would talk to me and my mom and do strange things. It was very strange.
+That you know how like a lot of the samples it'll play it'll have like this little feedback, but like during the voice or whatever, and it'll like I don't know like a microphone maybe, like feedbacking or something. It's weird. I'm not. What I'm trying to get at is once I had a video camera, and my friends and I, it was about nine years ago. We had we were messing around with it, and it ended up that week I had had this haunting, and this the all these like demonic like pig growls came out over the videotape, and it went on for like three or four minutes. It was really strange.
+
+[02:34:58] Art Bell:  
+Demonic pig growlings?
+
+[02:34:59] Caller 18 (Scott):  
+The best way I can describe it is for me to be to do it, which would be kind of like it was like that. It was very strange. It sounded like a pig and a dog. It was very strange, and the thing would talk to me and my mom and do strange things. It was very strange.
 
 [02:35:17] Art Bell:  
 All right, you two. You know, we've talked about things demonic, and I know you try and stay away from it, but inevitably, I'm sure that you have recorded a few that you probably considered on the demonic side. Yes.

@@ -92,10 +92,10 @@ Yes, I wish, I sure, John would have known what to ask.
 Maybe, maybe John would have come to you.
 
 [00:07:49] Richard C. Hoagland:  
-Well, he would have, and that's unfortunately one of those incredible ironies of history that just after we had talked really seriously about Cydonia, and I'd sent him data on Pathfinder, that's when John had his mysterious accident a couple of years ago. I cannot prove there's any connection, but it haunts me that I sent him and talked to him, perhaps last of any of the people doing what we do before he was no longer with us, and Miles is a nice guy. He's a good reporter, but he doesn't have what we call institutional memory. Right,
+Well, he would have, and that's unfortunately one of those incredible ironies of history that just after we had talked really seriously about Cydonia, and I'd sent him data on Pathfinder, that's when John had his mysterious accident a couple of years ago. I cannot prove there's any connection, but it haunts me that I sent him and talked to him, perhaps last of any of the people doing what we do before he was no longer with us, and Miles is a nice guy. He's a good reporter, but he doesn't have what we call institutional memory, Art.
 
 [00:08:22] Art Bell:  
-Right.
+Right, right.
 
 [00:08:23] Richard C. Hoagland:  
 You have to have a track record of where you have been compared to where you were going. And let me tell you one of the key questions that I wanted to ask, and we'll elaborate as we go through the morning on this.
@@ -457,10 +457,16 @@ Well, based on 15 years of work, you know, looking at Cydonia and with Enterpris
 Well, I know what NASA would say,
 
 [00:36:27] Richard C. Hoagland:  
-But it's not NASA we're talking about. We're talking about.
+But it's not NASA we're talking about. We're talking about-
 
 [00:36:29] Art Bell:  
-I know what a spokesperson would say. So let me give you their spiel. Sure, they would say, "How ridiculous! If something that amazing were true about Mars, we would be clamoring to get the information to you, so our budget would be increased, so that we could send more missions, if not a manned mission to Mars, we could leverage all kinds of money from Congress and the American people with that kind of info. So hold your answer, Richard. We'll come back and address that after the break. I'm Art Bell, and this is Coast to Coast AM. Could what Richard says be so? And if so, why? Why wouldn't they want us to know?
+All right, I know what a spokesperson would say. So let me give you their spiel.
+
+[00:36:34] Richard C. Hoagland:  
+Sure.
+
+[00:36:34] Art Bell:  
+They would say, "How ridiculous! If something that amazing were true about Mars, we would be clamoring to get the information to you, so our budget would be increased, so that we could send more missions, if not a manned mission to Mars, we could leverage all kinds of money from Congress and the American people with that kind of info. So hold your answer, Richard. We'll come back and address that after the break. I'm Art Bell, and this is Coast to Coast AM. Could what Richard says be so? And if so, why? Why wouldn't they want us to know?
 
 [00:37:12] Art Bell:  
 All right. Once again, back to Richard C. Hoagland on the loss of the latest Mars probe. We have lost so many, Richard. That's what I want to ask. In other words, assuming the first part of our discussion tonight to be fact, for the sake of this conversation. Then the obvious question is: if there was a civilization on Mars that had some connection to us, why would they not want us to know this? Why would this be held in secret, particularly if in some way it bore on our own future?
@@ -583,13 +589,13 @@ You know, who looked as if I. I mean, I said to myself, why did they invite me? 
 Well, you know,
 
 [00:45:40] Richard C. Hoagland:  
-Very happy camper,
+I mean, they were not very happy campers.
 
 [00:45:41] Art Bell:  
 Richard. You know what was really telling to me after all the face on Mars bruhaha! It was when they began to release the pictures of the happy face and all that kind of crap. I said to myself, "Boy, there's some people with real attitudes at JPL or Malin or whoever did it. They've really got an attitude, and it's like they're snubbing this whole thing." And I kind of internalized that, and I went, "Man, there's probably something to this. Otherwise, why are they doing that?"
 
 [00:46:15] Richard C. Hoagland:  
-Well, again, it's your back to if it didn't count, if it was trivial, if it was not interesting, if it was it was not it was wrong. Why would they bother?
+Well, again, it's- you're back to if it didn't count, if it was trivial, if it was not interesting, if it was it was not it was wrong. Why would they bother?
 
 [00:46:23] Art Bell:  
 Yeah,
@@ -1299,7 +1305,19 @@ Well, I think he's going to be.
 Okay, their phone number is area code 202-333-0072. That's area code 202 in Washington. 333-0072. Now all these numbers are on the Enterprise website at the very top on the main page, right next to a backwards NASA symbol, which is not an accident.
 
 [01:39:19] Richard C. Hoagland:  
-This is not Keith, you know, Scotty, you know, making a dumb mistake tonight. This is deliberate. There is something rotten in Denmark and in the United States. It smells all the way from here to Mars. But unless we do something, folks, it ain't going to change. This is really in our hands. Now remember the win we had last year. Remember that it was your faxes and your phone calls and your emails that forced Goldin and Mailer and Company to take those three pictures of Cydonia.
+This is not Keith, you know, Scotty, you know, making a dumb mistake tonight.
+
+[01:39:24] Art Bell:  
+No.
+
+[01:39:24] Richard C. Hoagland:  
+This is deliberate.
+
+[01:39:26] Art Bell:  
+Yep.
+
+[01:39:26] Richard C. Hoagland:  
+There is something rotten in Denmark and in the United States. It smells all the way from here to Mars. But unless we do something, folks, it ain't going to change. This is really in our hands. Now remember the win we had last year. Remember that it was your faxes and your phone calls and your emails that forced Goldin and Mailer and Company to take those three pictures of Cydonia.
 
 [01:39:49] Art Bell:  
 I well recall, yes.
@@ -1335,7 +1353,19 @@ We use mathematics and analyses of radio and emission patterns and aircraft syst
 And her assessment is, give it to them again.
 
 [01:40:54] Richard C. Hoagland:  
-Her assessment is that based on you know thirty five, forty years of NASA launches that were pre lunar, she restricted her initial investigation only to pre lunar and lunar missions, something like 85 separate missions of which the Apollo program was part. Right. She found that the bottom line is that there are odds of over twenty trillion to one against this repeating 19.5 and 33 degree pattern for Sirius and Orion and Leo and Regulus and those key Egyptian ancient ritual stars coming up over and over and over and over again like they do, and they came up for Mars Polar Lander at the instant this spacecraft was supposed to land on Friday at 12:01 Martian time. You know, allowing the 15 minutes for the signal to get back.
+Her assessment is that based on you know thirty five, forty years of NASA launches that were pre lunar, she restricted her initial investigation only to pre lunar and lunar missions, something like 85 separate missions,
+
+[01:41:08] Art Bell:  
+Right.
+
+[01:41:08] Richard C. Hoagland:  
+of which the Apollo program was part.
+
+[01:41:10] Art Bell:  
+Right.
+
+[01:41:11] Richard C. Hoagland:  
+She found that the bottom line is that there are odds of over twenty trillion to one against this repeating 19.5 and 33 degree pattern for Sirius and Orion and Leo and Regulus and those key Egyptian ancient ritual stars coming up over and over and over and over again like they do, and they came up for Mars Polar Lander at the instant this spacecraft was supposed to land on Friday at 12:01 Martian time. You know, allowing the 15 minutes for the signal to get back.
 
 [01:41:43] Art Bell:  
 Right.
@@ -1512,13 +1542,13 @@ Now, when you say 33, do you mean in terms of all missions sent to Mars?
 I think you know. I'm not really sure of this, but I know I can send this via Mike Bara to you.
 
 [01:51:56] Richard C. Hoagland:  
-Yeah,
+Yeah, send me a-
 
 [01:51:56] Caller 2 (Dave):  
-I think send this…
+But yeah, I think this is a-
 
 [01:51:57] Richard C. Hoagland:  
-Actually send me an email via Lunar Anomalies because if that's true, that would be remarkable.
+Send me a fax or send me an email via Lunar Anomalies because if that's true, that would be remarkable.
 
 [01:52:01] Caller 2 (Dave):  
 No, no, really, honestly, you know, I'm like I said, I don't have the article in front of me. It's at work right now, but I thought yesterday.

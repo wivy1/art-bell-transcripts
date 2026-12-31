@@ -123,7 +123,13 @@ Sure.
 Yeah. Okay. So here you are.
 
 [00:14:01] Dannion Brinkley:  
-So here I am home in this quiet life, and I'm talking to a friend because I restored antique cars. I would restore cars, and like everybody in the South, you know, we mess with cars. I would restore cars, sure. And I was. I found a 1932 LaSalle, which was with teardrop, which was the magnificent car, and I could put it back together really easily. Was all the parts were there and everything. Right. And this friend was supposed to help me fix the garage once I took the car out. Typical afternoon. Just some guy. I just happened to live in that clandestine world. I go to call him on the telephone, and it's like thunder and lightning, like anybody else's life. Any just a normal guy, you know. All of a sudden, I hear a thunder, and I said, "Tommy, I have to get off the phone." And he says, "Well, why?" And I said, "It's what thunder and lightning." He said, "Well, Mr. Macho, you know what's the big deal?" I said. Then I'm thinking. I said, Well, Mom never said talk on the telephone with a thundering lightning. Like, what did he say? Mom was right. Yeah. I mean, you know, don't do it. The next thing he says, Oh, listen to Mister Tough Guy. The next thing that happens is lightning strikes next to the telephone line. It follows down the line. I'm hit in the neck by the lightning. It runs down my spine. It welds the nails of the heels of my shoes to the nails in the floor. It throws me in the air. It suspends me in the air and it slams me back down on the bed and bends the bed frame. I never heard of the near-death experience. I wouldn't have believed it if someone had come and told it to me, I didn't live in that world. I didn't think in that kind of stuff, and I didn't, you know, I didn't even think about death except that I lived around it all the time. It could have been my time, but I wasn't into religion. I didn't have a whole bunch of preconceived notions about it. And all of a sudden, I'm on fire and I'm burning, and I do not know where I am.
+So here I am home in this quiet life, and I'm talking to a friend because I restored antique cars. I would restore cars, and like everybody in the South, you know, we mess with cars. I would restore cars, sure. And I was. I found a 1932 LaSalle, which was with teardrop, which was the magnificent car, and I could put it back together really easily. Was all the parts were there and everything. Right. And this friend was supposed to help me fix the garage once I took the car out. Typical afternoon. Just some guy. I just happened to live in that clandestine world. I go to call him on the telephone, and it's like thunder and lightning, like anybody else's life. Any just a normal guy, you know. All of a sudden, I hear a thunder, and I said, "Tommy, I have to get off the phone." And he says, "Well, why?" And I said, "It's what thunder and lightning." He said, "Well, Mr. Macho, you know what's the big deal?" I said. Then I'm thinking. I said, Well, Mom never said talk on the telephone when it's thundering and lightning. Like, what did she say?
+
+[00:15:07] Art Bell:  
+Mom was right.
+
+[00:15:07] Dannion Brinkley:  
+Yeah. I mean, you know, don't do it. The next thing he says, Oh, listen to Mister Tough Guy. The next thing that happens is lightning strikes next to the telephone line. It follows down the line. I'm hit in the neck by the lightning. It runs down my spine. It welds the nails of the heels of my shoes to the nails in the floor. It throws me in the air. It suspends me in the air and it slams me back down on the bed and bends the bed frame. I never heard of the near-death experience. I wouldn't have believed it if someone had come and told it to me, I didn't live in that world. I didn't think in that kind of stuff, and I didn't, you know, I didn't even think about death except that I lived around it all the time. It could have been my time, but I wasn't into religion. I didn't have a whole bunch of preconceived notions about it. And all of a sudden, I'm on fire and I'm burning, and I do not know where I am.
 
 [00:16:06] Art Bell:  
 Were you conscious?
@@ -378,26 +384,28 @@ Yeah, you hook them. Look, I'm a very good friend of Gordon-Michael Scallion's.
 Oh, he's terrific.
 
 [00:41:46] Art Bell:  
-He is a very, you know, and what I've said of him on the air because I've talked Gordon for hours off the air, Dannie.
+He is a very, you know, and what I've said of him on the air because I've talked to Gordon for hours off the air, Dannion.
 
+[00:41:53] Dannion Brinkley:  
 This is like a real person.
 
+[00:41:54] Art Bell:  
 Yeah, it's like a real person. And whether you know what he says is real or will come to pass, I don't know. All I know is he's really sincere. And as far as I'm concerned, if there is the real McCoy, Gordon's the one. I spent hours with him on the phone.
 
 [00:42:11] Dannion Brinkley:  
-Oh
+Oh, yeah.
 
-[00:42:11] Art Bell:  
-Yeah, Gordon is predicting the probability. Boy, and I hope people underline that word "probability." Now,
+[00:42:12] Art Bell:  
+Gordon is predicting the probability. Boy, and I hope people underline that word "probability." Now,
 
 [00:42:19] Dannion Brinkley:  
 Well, because we all have the ability to change and alter all of this.
 
 [00:42:22] Art Bell:  
-Of a series of events that will, you know, not end the world, but it's going to change everything. And there will be millions that will not make it. Well, that'll be
+Of a series of events that will, you know, not end the world, but it's going to change everything. And there will be millions that will not make it.
 
-[00:42:33] Dannion Brinkley:  
-The great part. To remember the difference between cataclysm and natural disasters, and what we perpetrate on each other as we live in this human existence, one of the main things that when you have to see your life pass before you twice, when you see it happen twice, 14 years apart, you learn a system of how to look at your everyday life. That's what a tape is about.
+[00:42:32] Dannion Brinkley:  
+Well, that'll be the great part. To remember the difference between cataclysm and natural disasters, and what we perpetrate on each other as we live in this human existence, one of the main things that when you have to see your life pass before you twice, when you see it happen twice, 14 years apart, you learn a system of how to look at your everyday life. That's what a tape is about.
 
 [00:42:58] Art Bell:  
 Look, we're at the top of the hour. One quick question: were both experiences pretty much the same?
@@ -725,7 +733,13 @@ And I just love it. I call it the bridge over the river.
 Why?
 
 [01:21:40] Dannion Brinkley:  
-Yeah, because there because somewhere along the line, the line, art somewhere in this grand scheme, the art of free will came into play. That the art of free will that was never conceived that we ourselves would try to maintain a certain existence out of fear or out of control, so in two ways that we would be afraid of leaving here. I think that that still baffles the spiritual side. I think that they can't figure out what in the hell locks us here, or those people who try to control other people. But also in this, only the greatest of the spiritual beings come into this system. These are the great fighters. These are the great champions. Everyone who's listening to this program is an old ancient, powerful spiritual being with history and heritage and greatness and grandeur, and they give all that up and they separate from it and they come within these bodies to work out an existence that somehow benefits all of men, kind, all of spiritual kind, and keeps in the way that the systems of evolution it keeps broadening the horizons of the ability to the consciousness to comprehend or God, whatever that is. When people ask me, "Is did I see God?" I would know God if I've seen God, seen where God lived and felt that presence of that loving nature.
+Yeah, because there because somewhere along the line, the line, art somewhere in this grand scheme, the art of free will came into play. That the art of free will that was never conceived that we ourselves would try to maintain a certain existence out of fear or out of control, so in two ways that we would be afraid of leaving here. I think that that still baffles the spiritual side. I think that they can't figure out what in the hell locks us here, or those people who try to control other people. But also in this, only the greatest of the spiritual beings come into this system. These are the great fighters. These are the great champions. Everyone who's listening to this program is an old ancient, powerful spiritual being with history and heritage and greatness and grandeur, and they give all that up and they separate from it.
+
+[01:22:42] Art Bell:  
+Yep.
+
+[01:22:42] Dannion Brinkley:  
+And they come within these bodies to work out an existence that somehow benefits all of mankind, all of spiritual kind, and keeps in the way that the systems of evolution it keeps broadening the horizons of the ability to the consciousness to comprehend or God, whatever that is. When people ask me, "Is did I see God?" I would know God if I've seen God, seen where God lived and felt that presence of that loving nature.
 
 [01:23:10] Art Bell:  
 Dannion, Dannion, let me stop you.

@@ -921,10 +921,16 @@ That's correct.
 I'm I now you're moving into an area that I know a little bit about, and I can tell you that you should have had somebody there like myself with a spectrum analyzer looking for any sort of specific range of frequencies that there was an emission of RF. Is that well?
 
 [01:11:47] Roger Leir:  
-We kind of looked at everything from scalar waves to that's right all sorts of electromagnetic spectral sources. But first of all, this was our first attempt doing it on a shoestring, paying for the whole our own pockets.
+We kind of looked at everything from scalar waves to-
+
+[01:11:50] Art Bell:  
+That's right.
+
+[01:11:51] Roger Leir:  
+All sorts of electromagnetic spectral sources. But first of all, this was our first attempt doing it on a shoestring, paying for the whole thing out of our own pockets.
 
 [01:12:00] Art Bell:  
-No, of course.
+Oh, of course. No, of course.
 
 [01:12:01] Roger Leir:  
 You had to start someplace, and so if we're able to continue financially with the FIRST, Fund for Interactive Research and Space Technology, non-profit organization getting some funding, we will be able to do these kind of things. Now, you know that people say what they want about Bob Bigelow, but he was very kind and generous to us, and we had to make an appearance before the board of the National Institute of Discovery Science, and people were there, which were very high caliber scientists, and to listen to the information, a part of which I just presented to you tonight. On that basis, they decided to fund the second set of surgeries.

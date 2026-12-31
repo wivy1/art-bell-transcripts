@@ -1122,10 +1122,16 @@ Okey-doke.
 [01:32:20] Caller 6:  
 Actually, first contact should probably be made with - by the American Association of Cosmetologists.
 
-[01:32:25] Linda Moulton Howe:  
+[01:32:25] Art Bell:  
+Hmm!
+
+[01:32:26] Caller 6:  
+Show-
+
+[01:32:26] Linda Moulton Howe:  
 Cosmetologists.
 
-[01:32:28] Caller 6:  
+[01:32:27] Caller 6:  
 Show how to put on makeup.
 
 [01:32:29] Art Bell:  
@@ -1344,17 +1350,17 @@ I'm in Worcester, Mass, Massachusetts, just outside of Boston.
 [01:41:32] Art Bell:  
 All right. You still got your radio on?
 
-[01:41:36] Caller 9:  
+[01:41:34] Caller 9:  
 Oh, I thought I-
 
-[01:41:37] Art Bell:  
+[01:41:35] Art Bell:  
 Turn it off. It's an absolute mandated obligation.
 
-[01:41:40] Caller 9:  
-I'm very sorry. Hold on, just one second.
+[01:41:38] Caller 9:  
+Oh, sorry. I'm very sorry. Hold on, just one second.
 
-[01:41:42] Art Bell:  
-Put the phone down. We'll even wait because it really confuses.
+[01:41:41] Art Bell:  
+All right. Put the phone down. We'll even wait because it really confuses callers.
 
 [01:41:44] Caller 9:  
 You know-
@@ -1488,7 +1494,10 @@ Yeah, they always have black shoes, you know. Government shoes are always black.
 [01:50:15] Linda Moulton Howe:  
 And black hat.
 
-[01:50:16] Caller 11 (Dan):  
+[01:50:16] Art Bell:  
+That's right.
+
+[01:50:17] Caller 11 (Dan):  
 Yeah, good morning.
 
 [01:50:18] Art Bell:  

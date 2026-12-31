@@ -489,7 +489,7 @@ Oh, yeah, yeah. I'll tell you. I wanted to talk to you about a guest you had on 
 Ah, yes.
 
 [00:36:52] Caller 9 (John):  
-I was wondering if you might get him back on the air, because to be honest, that's got to be the best interview I've ever -
+I was wondering if you might get him back on the air, because to be honest, that's got to be the best interview I've ever heard.
 
 [00:36:57] Art Bell:  
 Well, how in the world can I get him back on the air, sir? He's gone.
@@ -768,10 +768,16 @@ Right.
 The 1.6 figure comes from a speech made by an imam just Friday, and there are fewer Jews in the world again than the population of Cairo, the population of just one Islamic city.
 
 [00:52:24] Art Bell:  
-No, I've been to Israel. I have no problem agreeing with you. I mean, one nuclear weapon. One nuclear weapon.
+No, I've been to Israel. I have no problem agreeing with you.
 
-[00:52:30] Howard Bloom:  
-All the Jews in the world are less than the population of Cairo.
+[00:52:27] Howard Bloom:  
+But I mean all the Jews in the world.
+
+[00:52:28] Art Bell:  
+One nuclear weapon. One nuclear weapon.
+
+[00:52:29] Howard Bloom:  
+I mean all the Jews in the world are less than the population of Cairo.
 
 [00:52:33] Art Bell:  
 Got it, and so they cannot begin to allow this to happen. And so I was just curious who you thought could more easily get away with it with less collateral damage in terms of another Middle East war.
@@ -1607,16 +1613,22 @@ Right.
 I would take it that your view on why Brazil has lots of flex vehicles and we have very few leads right up to the top. Yes.
 
 [01:42:21] Howard Bloom:  
-Well, not necessarily. I don't think there's necessarily a conspiratorial thing going on here. But
+Well, not necessarily. I don't think there's necessarily a conspiratorial thing going on here. But I-
 
 [01:42:26] Art Bell:  
 I didn't say that.
 
-[01:42:27] Howard Bloom:  
-When the guy said that we're addicted to oil.
+[01:42:26] Howard Bloom:  
+My heart rejoiced when the guy said that we're addicted to oil.
 
 [01:42:30] Art Bell:  
-Yeah, I didn't say that. I said just that it leads to the top. In other words, President Bush is regarded, I think, reasonably as an oil man.
+Yeah, I didn't say that.
+
+[01:42:31] Howard Bloom:  
+Okay.
+
+[01:42:31] Art Bell:  
+I said just that it leads to the top. In other words, President Bush is regarded, I think, reasonably as an oil man.
 
 [01:42:39] Howard Bloom:  
 He's an oil president, and this is an oil presidency.
@@ -1717,7 +1729,13 @@ But the major thing is that the biofuels thing is upon us. It's a tidal wave. It
 Well, all of these things that you're talking about are certainly things that we can move forward on if and when we get the political backbone to do it. Now,
 
 [01:48:07] Howard Bloom:  
-Well, there is a bill making its way through Congress. It's at the very early stage. It's only - It was introduced in November. I can never remember its name. It's something like the Energy Technologies and Freedom and Self Defense Bill, or something like that. Yeah, I'll get the name for you in a minute.
+Well, there is a bill making its way through Congress. It's at the very early stage. It's only - It was introduced in November. I can never remember its name. It's something like the Energy Technologies and Freedom and Self Defense Bill, or something like that.
+
+[01:48:23] Art Bell:  
+Hmm. Yeah.
+
+[01:48:24] Howard Bloom:  
+I'll get the name for you in a minute.
 
 [01:48:25] Art Bell:  
 These things are frequently strangled right in their cribs.
@@ -2041,7 +2059,7 @@ There were things, the quarks, and they came popping out like crazy. Well, there
 All right, east of the Rockies, your turn with Howard Bloom.
 
 [02:04:39] Caller 12 (Ronnie):  
-Yes. Good morning. How are you?
+Yes. Good morning, Art. How are you?
 
 [02:04:42] Art Bell:  
 Just fine, sir.
@@ -2275,7 +2293,13 @@ Hello.
 Yes. Proceed.
 
 [02:14:07] Caller 13:  
-Your previous subject with the Iran Iraq situation.
+Your previous subject with the Iran Iraq
+
+[02:14:13] Art Bell:  
+Yes.
+
+[02:14:13] Caller 13:  
+Situation.
 
 [02:14:14] Art Bell:  
 Yes, sir.

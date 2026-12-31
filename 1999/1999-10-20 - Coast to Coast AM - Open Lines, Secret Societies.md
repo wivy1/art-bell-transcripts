@@ -4901,7 +4901,7 @@ Does that have anything to do with Baba Booey?
 No, no.
 
 [03:05:36] Art Bell:  
-No good.
+No, good.
 
 [03:05:37] Caller 30:  
 The Baba Bee Happies.
@@ -4910,7 +4910,13 @@ The Baba Bee Happies.
 Baba Bee.
 
 [03:05:39] Caller 30:  
-It's a an Eastern religion that was kind of toyed with in the '60s by the hippie trail type people, and we believe that that when you die your soul goes on the roof and you can't get it down.
+It's a an Eastern religion that was kind of toyed with in the '60s by the hippie trail type people, and-
+
+[03:05:50] Art Bell:  
+Baba Bee Happies.
+
+[03:05:50] Caller 30:  
+We believe that that when you die your soul goes on the roof and you can't get it down.
 
 [03:05:58] Art Bell:  
 Like a Frisbee, right?

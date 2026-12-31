@@ -14,7 +14,7 @@ Good morning.
 Good morning. I hope you have a sense of humor.
 
 [00:04:09] Alan Hale:  
-Yeah, that's the people who know me. Sometimes some may say I do, some may say I don't.
+You have to ask the people who know me. Sometimes some might say I do, some may say I don't.
 
 [00:04:13] Art Bell:  
 I see. All right. Well, before the night's over, I'm sure we'll find out. Let us begin, I guess, Alan, by airing airing the fact that we did have differences. We did way back when, when the Courtney Brown affair began. I was upset with you over the Chuck Shramek business, and I'm sure you were upset with me over the way I handled the news or the information I received from Chuck Shramek and from Professor Brown. And so all of that did occur. And if you have any comments on it, I think you referred to my program as the Weekly World News of Radio, or something like that.
@@ -1336,10 +1336,10 @@ I'll be looking into it. Anyway, your question?
 Yes, Doctor. With the recent addition to Hubble, they I heard on news releases that they are viewing Hale-Bopp. Do you have any information as to what actually is going on through Hubble?
 
 [01:27:56] Art Bell:  
-All right. Yes, that is a good question. The new additions to Hubble apparently better vision, able to look at different parts of the light spectrum. Or I really don't know
+All right. Yes, that is a good question. The new additions to Hubble apparently better vision, able to look at different parts of the light spectrum. Or I really don't know.
 
 [01:28:07] Alan Hale:  
-Specifically the infrared.
+Different - specifically the infrared.
 
 [01:28:09] Art Bell:  
 Infrared. Okay.
@@ -2047,7 +2047,7 @@ Mm-hmm.
 Are you surprised that we have not yet encountered some serious evidence of that life in the form of radio signals? Or radio signals are the first thing that really comes to mind.
 
 [01:59:39] Alan Hale:  
-Not really. Depending on who you talk to, the chances of a species, life evolving some sort of sentience like we have here on Earth, some people seem to think that's likely. Some people, the people think it's not. And again, we're dealing with a sample of one, so it's really hard to get any kind of feel for how likely it would be. To me, I thought. I think the biggest detractor would be that. Consider that the entire lifetime of the earth 4.5 billion years, and consider how long of that span there has been a species that's been capable of sending out radio signals.
+Not really. Depending on who you talk to, the chances of a species, life evolving some sort of sentience like we have here on Earth, some people seem to think that's likely. Some people, the people think it's not. And again, we're dealing with a sample of one, so it's really hard to get any kind of feel for how likely it would be. To me, I think the biggest detractor would be that - consider that the entire lifetime of the Earth, 4.5 billion years, and consider how long of that span there has been a species that's been capable of sending out radio signals.
 
 [02:00:13] Art Bell:  
 Not very long.
@@ -3255,7 +3255,7 @@ Yeah, yeah. I mean, well, he was only in there for about maybe 15 minutes, but h
 Well, did did you did you just hear the top sixteen signs that your cat may be planning to kill you?
 
 [02:51:36] Caller 25:  
-Yeah, I like the red rum. The
+Yeah, I like the red rum the best.
 
 [02:51:39] Art Bell:  
 Right. Well, there. All right. So apply that to your cocker spaniel and don't lock him in a cage. What's the matter with you? Here's an application for the word "poop." Wildcard line, you're on the air. Hello.

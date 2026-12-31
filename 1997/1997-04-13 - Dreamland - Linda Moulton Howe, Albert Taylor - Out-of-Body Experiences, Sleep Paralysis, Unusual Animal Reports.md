@@ -185,13 +185,19 @@ And you did that.
 Well, it's kind of it's been happening to me since I was five years old, you know, and I really didn't know what it was. And once I figured it out, I have to tell you, it is the most incredible gift you could ever receive in this lifetime. It's wonderful.
 
 [00:37:43] Art Bell:  
-Okay, you called the book Soul Traveler. Is that have you really made up your mind, Albert? That that is what's happening. That your what we call your soul is
+Okay, you called the book Soul Traveler.
+
+[00:37:46] Albert Taylor:  
+Mm-hmm.
+
+[00:37:47] Art Bell:  
+Is that- have you really made up your mind, Albert? That that is what's happening. That your what we call your soul
 
 [00:37:54] Albert Taylor:  
-Really
+Mm-hmm.
 
 [00:37:55] Art Bell:  
-Leaving your body.
+Is really leaving your body.
 
 [00:37:57] Albert Taylor:  
 That's what I. That's what I believe. You know, regarding this, everybody's experience is going to be different. But that is about as close to what is actually happening as I can really decide on. I believe that the soul leaves the body. I don't believe a lot of people talk about, you know, the astral body or astral plane or things like that. But I found out that I was able to, my consciousness was able to leave this astral body, as it's called, and achieve an even higher state. Yet I remain totally conscious. So the only thing that makes sense to me is to call it the soul.
@@ -316,7 +322,11 @@ And I even kept going, even down to the carpet.
 [00:43:27] Art Bell:  
 I sleep also in a water bed.
 
-I guess would be all right, but if you went all the way down, be bad.
+[00:43:29] Albert Taylor:  
+Mm-hmm.
+
+[00:43:29] Art Bell:  
+I guess it'd be all right, but if you went all the way down, be bad.
 
 [00:43:31] Albert Taylor:  
 Well, you can breathe underwater in the astral form. Well, you don't have to worry about that.
@@ -324,8 +334,17 @@ Well, you can breathe underwater in the astral form. Well, you don't have to wor
 [00:43:37] Art Bell:  
 Yeah, I kind of figured you'd say that. Where have you been? Now you learn to regularly leave your body.
 
-[00:43:47] Art Bell:  
-Huh. Where have you been able to go? You've been on the kind of flying trips we just talked about. Where else have you gone?
+[00:43:47] Albert Taylor:  
+Uh-huh.
+
+[00:43:48] Art Bell:  
+Where have you been able to go? You've been on the kind of flying trips we
+
+[00:43:51] Albert Taylor:  
+Right.
+
+[00:43:51] Art Bell:  
+Just talked about. Where else have you gone?
 
 [00:43:54] Albert Taylor:  
 Well, what I wasn't quite ready for is that. First of all, I've done all the physical things. I've flown here and there, and Florida, and outer space, and all that type of thing. But what I found out is, see, this is this started happening a lot more. First, it was just me having fun, but then when I started coming out, I found out that there were other spirits there, other entities, scared me to death. Art, I got to tell you, I didn't open my arms. Hey, this is great. I scared me really bad. But what I found out is that there are other entities that are around us all the time. In the Catholic religion, they may call them guardian angels. In metaphysical circles, they call them guides.
@@ -348,8 +367,8 @@ Really?
 [00:44:50] Albert Taylor:  
 Also, the encounters that I've had were with non-physical entities, and and entities that were have been with me prior to birth.
 
-[00:45:00] Art Bell:  
-These entities.
+[00:44:59] Art Bell:  
+Describe these entities.
 
 [00:45:01] Albert Taylor:  
 Well, in the beginning, it was very difficult. I'll have to talk about this one. That is the one that I've been having most of my experiences with. This entity presents himself as a male, even though I don't think that gender has anything to do with the spirit body.
@@ -1751,11 +1770,14 @@ Excellent.
 [02:06:57] Caller 5:  
 So, but I think I was starting to take the first few steps. So I do try to do what you say as to the white light and to protect myself and do all those things.
 
+[02:07:04] Albert Taylor:  
+Excellent.
+
 [02:07:04] Caller 5:  
-And also, my question is, you mentioned sleepwalking earlier. As a child, I sleepwalked so much my folks had to put locks on the outside doors up high where I couldn't reach them because I was just sleepwalking everywhere. What do you think? Is there a relation to that?
+And also, my question is, you mentioned sleepwalking earlier. As a child, I sleepwalked so much my folks had to put locks on the outside doors up high where I couldn't reach them because I was just sleepwalking everywhere. What do you think? Is there a relation to that, you think?
 
 [02:07:17] Albert Taylor:  
-You think sleepwalking? I'd say no.
+Sleepwalking, I'd say no.
 
 [02:07:20] Art Bell:  
 Okay.
@@ -1857,13 +1879,28 @@ All right.
 No, I have not had any experience with UFOs or spacecraft. Robert Monroe did write about it in his, I think it was his last book, about an encounter that he did have. What the things that I have been experiencing lately are totally non-physical. I've been going to totally non-physical locations, and you know, in the beginning, it was fun time, but slowly things have changed to school time, and now I'm going through a period where I think I'm being taught a lot of things, and that usually happens on these non-physical areas.
 
 [02:11:57] Caller 7 (Chris):  
-Mm-hmm. And also, you said that some are able to see and recognize where a certain entity is. And on two separate occasions, I have had an experience where I first felt intrigued that an entity was in a certain area in my home. So I concentrated and focused on that area and noticed a misty aura sphere inside a larger misty sphere. And have you heard of any similar instances like this?
+Mm-hmm. And also, you said that some are able to see and recognize where a certain entity is. And on two separate occasions, I have had an experience where I first felt intrigued that an entity was in a certain area in my home. So I concentrated and focused on that area and noticed a misty aura sphere
+
+[02:12:19] Albert Taylor:  
+Mm-hmm.
+
+[02:12:19] Caller 7 (Chris):  
+Inside a larger misty sphere.
+
+[02:12:21] Albert Taylor:  
+Mm-hmm.
+
+[02:12:22] Caller 7 (Chris):  
+And have you heard of any similar instances like this?
 
 [02:12:24] Albert Taylor:  
 Oh yeah, I mean, like I said, some people are turned on, so to speak. You, some people are born with that capability. Some people have to work on it.
 
-[02:12:35] Albert Taylor:  
-I've worked on it. And it's about if you have, if your gate is open, so to speak, or your power is on, and you have the capability, and you focus your thoughts, then yes, you can perceive not only astral travelers but a lot of other different things. You can even perceive the non-physical locations without leaving the body if you're turned on in that case. But it's very rare. So if you're able to do that, you're very fortunate. I wouldn't want to do that because I don't think I want to do that in the physical. I have tough enough time doing that in the non-physical.
+[02:12:35] Caller 7 (Chris):  
+I've worked on it. I'm working on it.
+
+[02:12:36] Albert Taylor:  
+And it's about if you have, if your gate is open, so to speak, or your power is on, and you have the capability, and you focus your thoughts, then yes, you can perceive not only astral travelers but a lot of other different things. You can even perceive the non-physical locations without leaving the body if you're turned on in that case. But it's very rare. So if you're able to do that, you're very fortunate. I wouldn't want to do that because I don't think I want to do that in the physical. I have tough enough time doing that in the non-physical.
 
 [02:13:05] Art Bell:  
 All right, caller.
@@ -1959,13 +1996,13 @@ No, I consider this to be a valid area of investigation. So go ahead, caller.
 Okay. I was in some woods, laying on my back in a ravine, and well, I was kind of looking up in the trees. And for anyone ever took LSD, they understand how the mind just keeps on moving on. And I was my mind was moving. I was thinking, and I became became kind of entangled in my thoughts. And then I just let go of my thoughts, and that entanglement was sort of like the paralysis you were talking about. And I let go of my thoughts, and suddenly something-I would call it, for lack of a better term-I could call it maybe the astral wind, maybe or something. Just something came into me, and whoosh! I was out of my body, up in the trees.
 
 [02:16:46] Albert Taylor:  
-And
+Mm-hmm.
 
 [02:16:47] Caller 9:  
-I would-what I saw was like just like white dots or something like that, like white points of light or something like that. Anyway,
+And I would-what I saw was like just like white dots or something like that, like white points of light or something like that.
 
 [02:16:58] Art Bell:  
-You think you were out of your body?
+Anyway, you think you were out of your body?
 
 [02:17:00] Caller 9:  
 Yes, I definitely feel I was out of my body.
@@ -2217,10 +2254,10 @@ All right, Wildcard Line, you're on the air with Albert Taylor. Hi.
 Hi, Art. This is Tony in Las Vegas.
 
 [02:31:51] Art Bell:  
-Hello, Tony. See you on KXNT.
+Hello, Tony.
 
-[02:31:53] Caller 12 (Tony):  
-Hi, Albert.
+[02:31:51] Caller 12 (Tony):  
+Listen to you on KXNT. Hi, Albert.
 
 [02:31:53] Albert Taylor:  
 Hi, Tony.
@@ -2334,7 +2371,7 @@ Mr. Roberts.
 It's Al. Call me Al.
 
 [02:34:27] Caller 13 (Nadja):  
-Thank you. I an experience a couple of weeks ago where I was partly awake and partly, or just coming awake, and it was this. It was as if I was magnetized, and there was a magnet at the end of the foot of the bed, and just whoo, I was out. And I was, I wasn't afraid. I was anxious. I was surprised that I was only anxious, and I kept saying, "Oh no, no, no, no, no, not yet, not yet." And then, zup, I was right back in again.
+Thank you. I had an experience a couple of weeks ago where I was partly awake and partly, or just coming awake, and it was this. It was as if I was magnetized, and there was a magnet at the end of the foot of the bed, and just whoo, I was out. And I was, I wasn't afraid. I was anxious. I was surprised that I was only anxious, and I kept saying, "Oh no, no, no, no, no, not yet, not yet." And then, zup, I was right back in again.
 
 [02:35:06] Art Bell:  
 Well, there you are.

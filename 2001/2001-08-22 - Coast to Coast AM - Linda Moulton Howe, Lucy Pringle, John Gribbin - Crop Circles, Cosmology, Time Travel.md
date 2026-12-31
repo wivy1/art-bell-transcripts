@@ -127,7 +127,13 @@ All right. Let's examine that very, very quickly. Lucy, is there any way, in you
 We estimate seven hours, Art.
 
 [00:18:20] Art Bell:  
-Seven hours, and that it was raining. It was spotted Sunday from the air. Do either one of you—let's just cut right to it—believe there's any way that man could have done this?
+Seven hours, and that it was raining. It was spotted
+
+[00:18:24] Linda Moulton Howe:  
+Yes.
+
+[00:18:24] Art Bell:  
+Sunday from the air. Do either one of you—let's just cut right to it—believe there's any way that man could have done this?
 
 [00:18:31] Lucy Pringle:  
 No, personally, I don't. And I've got a denial from the circle makers who say that they were not meaning the guys involved in the creation of Milk Hill formation, nor were any of the circle makers with whom they are in contact. Now they know all of them, but quite apart from that, one doesn't even need to have a denial because it just humanly would not be possible to create something so enormous and with that number of circles and with the precision-
@@ -2022,7 +2028,13 @@ Hello. Good evening, Art.
 Good evening, sir.
 
 [02:43:32] Caller 17:  
-Oh, glad to have you back. I missed you, friend.
+Oh, glad to have you back.
+
+[02:43:34] Art Bell:  
+Thank- thank you.
+
+[02:43:34] Caller 17:  
+I missed you, old friend.
 
 [02:43:35] Art Bell:  
 Oh well, thank you. Where are you?

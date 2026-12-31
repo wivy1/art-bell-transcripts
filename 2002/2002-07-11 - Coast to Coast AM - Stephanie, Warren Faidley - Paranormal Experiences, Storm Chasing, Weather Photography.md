@@ -227,13 +227,13 @@ Yes,
 Me and my two kids, and there's five marks.
 
 [00:10:14] Art Bell:  
-Like
+Like cl-
 
 [00:10:14] Stephanie:  
-Like
+And I thought that was-
 
 [00:10:15] Art Bell:  
-Like claw marks.
+Like claw marks?
 
 [00:10:18] Stephanie:  
 They you could say that they're like pointy. It's sort of like a like points. I don't know. It's weird. It's kind of weird to explain though. But when I touched it, it's like it feels slimy, like. But they're like sort of it's like brownish.
@@ -737,13 +737,13 @@ Well, the reason that I ask is maybe you can have this professor on, this guy fr
 Maybe we can get a picture of Doctor Anderson or Madman.
 
 [00:28:11] Caller 6 (Joe):  
-Or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital?
+Or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital, or how-
 
 [00:28:24] Art Bell:  
-We do not have failures. No, no.
+We do not have failures.
 
 [00:28:26] Caller 6 (Joe):  
-Will said that over at the.
+No, no, Will said that over at the-
 
 [00:28:29] Art Bell:  
 Well, look, everybody has a mass amount of electronics. I was sort of joshing. Of course, we have failures. You know, can have things that go wrong. I mean, everything is on computers. Everything, everything.
@@ -2279,13 +2279,13 @@ Right, and I don't mean to play that with any kind of disrespect. That's just th
 Yeah, I understand. It's just that a lot of people don't. They just don't look at storms the same way a chaser does at all.
 
 [02:02:26] Warren Faidley:  
-That's probably true. But that is one of the mysteries: is why when you have that storm that looks perfect on radar, why
+That's probably true. But that is one of the mysteries: is why when you have that storm that looks perfect on radar-
 
 [02:02:35] Art Bell:  
-Wouldn't it produce?
+Why wouldn't it produce?
 
 [02:02:35] Warren Faidley:  
-Why wouldn't it produce a tornado?
+Why wouldn't it produce a tornado? And-
 
 [02:02:37] Art Bell:  
 And yet storms that don't look at all perfect and sometimes surprise the forecasters totally do produce tornadoes.

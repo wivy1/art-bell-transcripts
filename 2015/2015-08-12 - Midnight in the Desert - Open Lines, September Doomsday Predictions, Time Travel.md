@@ -403,13 +403,25 @@ Can you actually put words to the feeling? I mean, I talked about an animal in t
 Mmm. Think it's got something to do with the world government. I mean, yeah, I mean, kind of watching what's going on around the world.
 
 [00:29:47] Art Bell:  
-Well, we don't really have a world government, unless you want to talk about the UN, and that's hardly any.
+Well, we don't really have a world government, unless you want to talk about-
+
+[00:29:50] Caller 4 (John):  
+Well-
+
+[00:29:50] Art Bell:  
+The UN, and that's hardly any.
 
 [00:29:52] Caller 4 (John):  
 No, I mean,
 
 [00:29:55] Art Bell:  
-You mean the world government, like taking over?
+You mean the world government-
+
+[00:29:56] Caller 4 (John):  
+No, I-
+
+[00:29:56] Art Bell:  
+Like taking over?
 
 [00:29:58] Caller 4 (John):  
 No, I mean like all the different world governments. How things are kind of changing around the world, and you know, it's kind of something in the air. You know, it's something that it's hard to really put into words. You just kind of feel it.
@@ -616,10 +628,10 @@ Be long gone by then.
 You, yeah, well, I'm.
 
 [00:39:27] Art Bell:  
-Thank God,
+Thank God, based on what I'm hearing.
 
 [00:39:27] Caller 5:  
-Based on what I'm hearing, it's all gone. You have to be very careful. Everybody tells on their neighbor. It's everything that we're scared of losing right now.
+Freedom of speech is- it's all gone. You have to be very careful. Everybody tells on their neighbor. It's everything that we're scared of losing right now.
 
 [00:39:39] Art Bell:  
 That's a pretty horrible future.
@@ -1123,10 +1135,16 @@ I could swear I heard something.
 They've heard the taps through the microphone. I don't do it now. It freaks me out every time it does it. Me and my son was matter of fact was sitting in here like three days ago in my living room, and lights down the hallway were turning on and off.
 
 [00:53:55] Art Bell:  
-Are not good.
+Uh, not good.
 
 [00:53:56] Caller 8:  
-So I mean, they're not. I don't know if they're hostile. I don't know if they're mean, but and it's not an old property. It's only been here since '92.
+So I mean, they're not. I don't know if they're hostile. I don't know if they're mean, but-
+
+[00:54:02] Art Bell:  
+Look.
+
+[00:54:02] Caller 8:  
+And it's not an old property. It's only been here since '92, so-
 
 [00:54:05] Art Bell:  
 You'll know, sir, soon, sir. You know, you're wondering if they're hostile. You're hearing knocks and you're hearing bangs. Yes, you'll know soon. It may be no more than pieces of you that will be able to tell whatever forensic story we can piece together. I shouldn't joke about this. It could be very serious.
@@ -2055,7 +2073,7 @@ I'm so well. Let's see. Let me guess. You're in Japan.
 That's right.
 
 [01:32:11] Art Bell:  
-How's everything in Japan? I boy, I saw a video of something that hit Japan pretty recently-a typhoon. That was
+How's everything in Japan? I boy, I saw a video of something that hit Japan pretty recently-a typhoon. That was bad.
 
 [01:32:20] Caller 17 (Michelle):  
 Oh yeah, we've had a couple here recently, but where I live, we're not getting them because they keep either going east of us or west of us, but never straight through us.
@@ -2205,7 +2223,7 @@ It's going pretty well.
 I'm calling from Spokane, Washington. Longtime caller, first time caller.
 
 [01:37:21] Art Bell:  
-Okay. What are you calling on?
+Okay. What are you calling on, hon?
 
 [01:37:24] Caller 18 (Janice):  
 Well, I'm while I was calling on a tablet. I'm
@@ -2475,7 +2493,7 @@ Bad science, apparently.
 Did you say bad science?
 
 [01:51:14] Caller 20 (April):  
-I think this qualifies as what they call mad science.
+I think this qualifies as what they call mad science, don't you think?
 
 [01:51:17] Art Bell:  
 Oh, mad science! Mad science. Okay. Well, I mean, can you describe whatever mechanism was there? A mechanism involved?
@@ -2577,7 +2595,7 @@ Mhm.
 I got a wonderful shock earlier. I got a check from London, from Barclays Bank, and I, you know, when I looked, I thought, eh, you know, $390. What's that, right?
 
 [01:54:38] Caller 22 (Nicholas):  
-It's $1.56.
+It's $1.56, isn't it?
 
 [01:54:39] Art Bell:  
 You bet it is, boy. I went to the bank and I went, yeah, hey. So, God bless the pound.

@@ -3293,7 +3293,7 @@ Yes, I did.
 And you took position on that, which I can't fault you for, because it's more interesting when you do have a bias there. However, it's like you should allow the person to make a statement and then judge it before you characterize it to begin with. Like...
 
 [03:08:56] Art Bell:  
-Well, but he has...
+Well, but he has made-
 
 [03:08:57] Caller 51:  
 Willing suspension of disbelief.
@@ -3438,13 +3438,37 @@ Encinitas.
 Yes, sir.
 
 [03:13:47] Caller 53 (Tommy):  
-I wanted to comment on the Baby Richard case. I-I think that what prompted from your last caller, but real quickly, what I found was really transparent about Dole's comments about Hollywood. You got some big names out in Hollywood that are Republicans that are obvious by their omission. I mean, Bruce Willis, a hardcore Republican; Sylvester Stallone, hardcore Republican; Tom Selleck, hardcore Republican. Their studios are out here. How I just wondered how it was just the
+I wanted to comment on the Baby Richard case. I-I think that what prompted from your last caller, but real quickly, what I found was really transparent about Dole's comments about Hollywood. You got some big names out in Hollywood that are Republicans that are obvious by their omission. I mean, Bruce Willis, a hardcore Republican.
 
-[03:14:23] Art Bell:  
+[03:14:13] Art Bell:  
+Yep.
+
+[03:14:13] Caller 53 (Tommy):  
+Sylvester Stallone, hardcore Republican.
+
+[03:14:15] Art Bell:  
+Yep.
+
+[03:14:16] Caller 53 (Tommy):  
+Tom Selleck, hardcore Republican. Their studios are out here. How- I just wondered how it was just the-
+
+[03:14:24] Art Bell:  
+Shannen-
+
+[03:14:24] Caller 53 (Tommy):  
+Just-
+
+[03:14:24] Art Bell:  
 Shannen, Shannen Doherty.
 
 [03:14:25] Caller 53 (Tommy):  
-Yeah, exactly. Anyway, so anyway, with that said, just I just wondered who was contributing what to what campaigns and when. Anyway, back to. It's my understanding that Time Warner contribution to the whole campaign- 5 grand, I think.
+Yeah, exactly. Anyway, so anyway, with that said, just I just wondered who was contributing what to what campaigns and when. Anyway, back to-
+
+[03:14:37] Art Bell:  
+It's my understanding that Time Warner contributed to Bob Dole's campaign.
+
+[03:14:42] Caller 53 (Tommy):  
+5 grand, I think.
 
 [03:14:42] Art Bell:  
 I wonder if they can take it back now.
@@ -3457,10 +3481,16 @@ But in the dissenting opinion of the, it was a five-four decision, and one of th
 [03:15:30] Art Bell:  
 Well, I agree with that decision, sir. Thank you. And I look, you know, the caller was suggesting that this decision to turn the child back was justified based on the court having screwed up. And I guess what I'm saying is, everybody runs around saying what's best for the child, what's best for the child. Bull. They're not. You know, that that kind of attitude is not what's best for the child. What's best for the child is that it's if it is and has been in a loving home for many years, it's best for the child not to take it out of that home. So if all these high-minded, highfalutin' people out there who really would just practice what they preach about what's best for the child-I don't think there'd be any question. But as usual, we get everything all tangled up in the legal system in America. And as I said, now I understand that lady I met in the airport in Tokyo had the Vietnamese child; was on her way back.
 
-East of the Rockies, you're on the air. Hi.
+Wild Card Line, you're on the air. Hi.
 
 [03:16:31] Caller 54:  
-Good evening. Good morning, Art. And from Orange, going into the little bit of reddish county here. Do you know much about the Great Seal of the President of the United States?
+Good e- oh, good morning, Art.
+
+[03:16:33] Art Bell:  
+And to you.
+
+[03:16:33] Caller 54:  
+I'm calling from Orange, going into the little bit of reddish county here. Do you know much about the Great Seal of the President of the United States?
 
 [03:16:43] Art Bell:  
 I've seen it many times.

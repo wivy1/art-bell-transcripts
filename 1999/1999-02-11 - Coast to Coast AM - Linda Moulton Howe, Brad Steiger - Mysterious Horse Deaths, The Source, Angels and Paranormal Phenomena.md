@@ -159,7 +159,7 @@ They get down.
 Continues.
 
 [00:21:50] Robert Whitlock (recording):  
-On occasion will get up and down for a few days, and depends upon continued absorption of toxin from the gut, or how much they absorb to begin with, as to whether or not they will recover or go ahead and die.
+They on occasion will get up and down for a few days, and depends upon continued absorption of toxin from the gut, or how much they absorb to begin with, as to whether or not they will recover or go ahead and die.
 
 [00:22:03] Linda Moulton Howe (recording):  
 Is it true that birds can pick away at dead carcasses, take in the botulism spore into the birds, and then transfer it around the countryside in their droppings, infecting horses without the birds themselves dying?
@@ -174,10 +174,10 @@ And this botulism type C was they found spores in the gut of one horse.
 Two samples from one horse. There was pretty strong concentration - that's correct.
 
 [00:23:30] Linda Moulton Howe (recording):  
-Did the Department of Agriculture and the state veterinarian in Arizona go over each of these 13 cases with you as they?
+Did the Department of Agriculture and the state veterinarian in Arizona go over each of these 13 cases with you as they-
 
 [00:23:40] Robert Whitlock (recording):  
-No, I know I have a very sketchy history by talking to other veterinarians primarily that the last month out there.
+No. No. I know I have a very sketchy history by talking to other veterinarians primarily that the last month out there.
 
 [00:23:50] Linda Moulton Howe (recording):  
 So you have talked with some of the veterinarians in Arizona. And in terms of the description of symptoms as they've described to you, what has been your overall impression?
@@ -201,7 +201,13 @@ Correct.
 And how would the horse get that?
 
 [00:25:00] Robert Whitlock (recording):  
-It's a virus infection that's amongst the horse population. How do people get herpes? You know, they get exposed to other horses that have it and other people.
+It's a virus infection that's amongst the horse population. How do people get herpes? You know, they get exposed to other horses that have it.
+
+[00:25:09] Linda Moulton Howe (recording):  
+And has-
+
+[00:25:09] Robert Whitlock (recording):  
+Other people.
 
 [00:25:10] Linda Moulton Howe (recording):  
 Have they tested for this?
@@ -290,7 +296,7 @@ All right. To be specific, the book covers the mysteries of our origins, human o
 Oh, indeed.
 
 [00:44:54] Art Bell:  
-It covers Roswell, the government cover-up of Roswell, alien abductions, cattle mutilations, angels and demons, and we're going to talk of those tonight too. Boy, are we going to talk of those? UFOs and other space anomalies. It discusses in great detail Native American beliefs because we've had so much feedback from so many Native Americans. Millennial prophecy, ghosts, out-of-body experiences, remote viewing-all of these things that we have discussed and Brad and I have speculated before on the show about-are discussed in some great detail in the book, and then sort of woven together with pointing toward a source for the whole thing. And I think everybody will enjoy the read. It's good. It's a really, good read.
+It covers Roswell, the government cover-up of Roswell, alien abductions, cattle mutilations, angels and demons, and we're going to talk of those tonight too. Boy, are we going to talk of those? UFOs and other space anomalies. It discusses in great detail Native American beliefs because we've had so much feedback from so many Native Americans. Millennial prophecy, ghosts, out-of-body experiences, remote viewing-all of these things that we have discussed and Brad and I have speculated before on the show about-are discussed in some great detail in the book, and then sort of woven together with pointing toward a source for the whole thing. And I think everybody will enjoy the read. It's good. It's a really, really good read.
 
 [00:45:46] Brad Steiger:  
 I think you know. Without the difficult, I suppose
@@ -314,7 +320,7 @@ It is of course on `Amazon.com`, and I really really chuckled when I read some o
 Well, some five stars,
 
 [00:47:57] Art Bell:  
-Some five stars, and they hadn't read the book either. So it's interesting to me that people are able to simply sort of.
+They ha- Some five stars, and they hadn't read the book either. So it's interesting to me that people are able to simply sort of.
 
 [00:48:05] Brad Steiger:  
 Well, that's a phenomenon in itself, of course.
@@ -470,7 +476,7 @@ When the event doesn't occur, they make it a self-fulfilling prophecy
 Mm-hmm.
 
 [00:56:34] Art Bell:  
-In the manner of the Heaven's Gate suicides, or David.
+In the manner of the Heaven's Gate suicides, or David Ko-
 
 [00:56:38] Brad Steiger:  
 And they give a reason why it didn't happen.

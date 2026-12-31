@@ -491,7 +491,13 @@ Wow.
 So, what do you guys do with that one? The old scissors in the ear dream.
 
 [00:58:21] Lauri Quinn Loewenberg:  
-Well, the first thing when you get a dream like that is to look at it literally. Is it pointing to an actual hearing problem? And in your case, it very well may have been.
+Well, the first thing when you get a dream like that is to look at it literally. Is it pointing to an actual hearing problem? And in your case, it-
+
+[00:58:32] Art Bell:  
+Hmm.
+
+[00:58:32] Lauri Quinn Loewenberg:  
+It very well may have been.
 
 [00:58:33] Art Bell:  
 Uh, you know-
@@ -611,19 +617,25 @@ A cancer patient, an older parent is in the hospital, and in that morning he dre
 Really.
 
 [01:03:37] Katia Romanoff:  
-In the morning, and then that afternoon he dies. House plants, clocks ticking, dreaming of a clock, candles
+In the morning, and then that afternoon he dies. House plants, clocks ticking, dreaming of a clock, uh-
 
 [01:03:44] Lauri Quinn Loewenberg:  
-Being blown out.
+Candles being blown out.
 
 [01:03:46] Katia Romanoff:  
-Yes.
+Yes. Candles being blown out.
 
 [01:03:48] Art Bell:  
-Candles being blown out. As in snuffed out.
+As in snuffed out?
 
 [01:03:49] Katia Romanoff:  
-Yeah, see, it's very symbolic.
+Yeah.
+
+[01:03:50] Lauri Quinn Loewenberg:  
+Yes.
+
+[01:03:50] Katia Romanoff:  
+See, it's very symbolic.
 
 [01:03:51] Art Bell:  
 Oh, that's really interesting.
@@ -1088,9 +1100,18 @@ So we got to discover these things for ourselves.
 Do you think that the soul survives physical death?
 
 [01:36:00] Katia Romanoff:  
-Ah, I think so. I think I believe that the soul does some part of us must be permanent and last we maybe we go all into a collective pool of souls, and then that's recycled. I believe in recycling. The recycling of souls. Ugh, you know some folks don't even believe in the existence of the soul. We're just a mind. The mind is the brain. The brain is the mind. The mind is the soul. That's all we are.
+Ah, I think so. I think I believe that the soul does some part of us must be permanent and last we maybe we go all into a collective pool of souls, and then that's recycled. I believe in recycling. The recycling of souls. Ugh, you know some folks don't even believe in the existence of the soul. We're just a mind. The mind is the brain. The brain
 
-[01:36:29] Lauri Quinn Loewenberg:  
+[01:36:26] Art Bell:  
+Mm-hmm.
+
+[01:36:27] Katia Romanoff:  
+is the mind. The mind is the soul. That's all we are.
+
+[01:36:29] Art Bell:  
+Mm-hmm.
+
+[01:36:31] Lauri Quinn Loewenberg:  
 But you know I don't deny anything.
 
 [01:36:33] Katia Romanoff:  
@@ -1924,8 +1945,11 @@ Yes.
 [02:04:57] Art Bell:  
 from a dream?
 
+[02:04:58] Lauri Quinn Loewenberg:  
+Yes.
+
 [02:04:58] Katia Romanoff:  
-Yes, and Edison. Edison confessed also.
+And Edison. Edison confesses also.
 
 [02:05:00] Art Bell:  
 I've never heard them. Edison?

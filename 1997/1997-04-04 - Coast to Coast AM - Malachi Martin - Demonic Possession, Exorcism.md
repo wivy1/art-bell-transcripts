@@ -350,13 +350,13 @@ Is it possible that an exorcist can lose?
 Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this Christ picture of the man who, who from whom devils were expelled, and they say, "Well, where are we going to go?" And they say, "Well, let's get seven more devils and go back and invest this man all over again."
 
 [00:33:06] Art Bell:  
-So then, a an exorcist who would lose might himself be
+So then, an exorcist who would lose might himself be -
 
 [00:33:12] Malachi Martin:  
-He never recovers that to break in on you. He never recovers.
+He never recovers, Art, to break in on you. He never recovers.
 
 [00:33:15] Art Bell:  
-Never,
+Never?
 
 [00:33:15] Malachi Martin:  
 Never. I've seen it happen, and it's too much for the human frame. Because the involved in a failure is some act of pride, is some very bad mistake, and I've seen pathetic failures and monumental failures.
@@ -878,7 +878,13 @@ I was a smoker, and I was addicted, and I said yes to it. It's like I had a marr
 Huh?
 
 [01:13:17] Malachi Martin:  
-He said, "You said yes to me, and now you want to reneg on that yes." and she needs compensation or something. What she wanted, I forget the details of it. Well, I prefer not to recount them in public, but the point is that the saying "yes" is a very, very easy thing to do. To drink, to cocaine, to to to illicit love, to illicit love. We say yes in various ways. You haven't got to say "yes," you know. It's very easy. So, same way, I find, for instance, that if I get using a Ouija board, I get answers, and I follow those answers and I profit by it. It helps me. Or I find that if I have a say answers certain people in a coven, and they don't call it a coven, but they're very nice people, and but they do consult the spirits, and I find I get consolation from it and encouragement, and and I slowly enter into a compact. I never say I will make a pact with you, but de facto I do. I come to depend on it. I am saying yes all the time.
+He said, "You said yes to me, and now you want to reneg on that yes." and she needs compensation or something. What she wanted, I forget the details of it. Well, I prefer not to recount them in public, but the point is that the saying "yes" is a very, very easy thing to do. To drink, to cocaine -
+
+[01:13:37] Art Bell:  
+Sure.
+
+[01:13:38] Malachi Martin:  
+To illicit love, to licit love. We say yes in various ways. You haven't got to say "yes," you know. It's very easy. So, same way, I find, for instance, that if I get using a Ouija board, I get answers, and I follow those answers and I profit by it. It helps me. Or I find that if I have a say answers certain people in a coven, and they don't call it a coven, but they're very nice people, and but they do consult the spirits, and I find I get consolation from it and encouragement, and and I slowly enter into a compact. I never say I will make a pact with you, but de facto I do. I come to depend on it. I am saying yes all the time.
 
 [01:14:24] Art Bell:  
 Father, may I ask you about this? If you were not a Catholic priest,
@@ -1624,11 +1630,11 @@ Okay, follow me here. The Roman Catholic Church was made the state religion in I
 [02:20:04] Caller 2:  
 Then comes World War II, where Mussolini cozied up with the Nazis, and eventually the Allied forces fought right on the Italian booter soil. Why didn't the Pope, or should I say, the Vatican, put a stop to this disastrous letting of blood of our own men and women?
 
-[02:20:26] Malachi Martin:  
-All right,
+[02:20:26] Art Bell:  
+All right. Good question.
 
-[02:20:27] Caller 2:  
-Good question. Okay, doesn't this point out to us the fact that Lucifer can imbue his demonic influence right to the top of even our ecclesiastic leaders at times?
+[02:20:28] Caller 2:  
+Okay, doesn't this point out to us the fact that Lucifer can imbue his demonic influence right to the top of even our ecclesiastic leaders at times?
 
 [02:20:41] Art Bell:  
 Sounds like you may have read "Windswept House."
@@ -3239,7 +3245,7 @@ Well, you know, I don't know the details of all that. I know it was invented way
 Yeah, he claims that a disembodied voice gave the inventor-I can't remember his name right now-word for word plans, and not only that, he said that the Xerox Corporation founded and is funding in perpetuity the parapsychology department of Duke University.
 
 [03:16:06] Malachi Martin:  
-Ah. Yes, I'm not acquainted with all that. I really am not. I can't say I know that.
+Uh-huh. Yes, I'm not acquainted with all that. I really am not. I can't say I know that.
 
 [03:16:12] Art Bell:  
 All right. Thank you very much. Gee, I'd never heard that.

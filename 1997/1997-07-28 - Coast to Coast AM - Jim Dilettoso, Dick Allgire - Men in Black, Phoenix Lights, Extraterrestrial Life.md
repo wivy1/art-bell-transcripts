@@ -338,25 +338,43 @@ But if you would email it to me,
 Okay,
 
 [00:35:26] Art Bell:  
-I'll go take a look, and if it's legit, I'll announce it on the air, and then maybe we can find some of the others who saw what you saw.
+I'll go take a look, and if it's legit, I'll announce it on the air,
+
+[00:35:32] Caller 5 (Jim):  
+Okay.
+
+[00:35:32] Art Bell:  
+And then maybe we can find some of the others who saw what you saw.
 
 [00:35:35] Caller 5 (Jim):  
-That's my biggest goal. That's my biggest goal is to.
+That's my biggest goal. That's my biggest goal is to find-
 
-[00:35:37] Art Bell:  
+[00:35:38] Art Bell:  
 Well, I can help you out.
 
-[00:35:39] Caller 5 (Jim):  
-Yeah, that would be great.
+[00:35:38] Caller 5 (Jim):  
+Yeah. Yeah, that would be great.
 
 [00:35:40] Art Bell:  
-All right.
+All right?
 
 [00:35:40] Caller 5 (Jim):  
+Yeah, that'd be great.
+
+[00:35:41] Art Bell:  
+Send it-
+
+[00:35:41] Caller 5 (Jim):  
 Okay, I'll do that.
 
 [00:35:42] Art Bell:  
-All right, my friend. All right. Have a good evening. Take care. I mean, think about it. A major asset, U.S. carrier, the Kennedy, with something massive hovering above it. Even if it was only eighteen. Above deck at that point who saw it. Additional testimony would be very valuable. West of the Rockies, you're on the air. Hi.
+All right, my friend.
+
+[00:35:43] Caller 5 (Jim):  
+All right. Have a good evening.
+
+[00:35:44] Art Bell:  
+Take care. I mean, think about it. A major asset, U.S. carrier, the Kennedy, with something massive hovering above it. Even if it was only eighteen. Above deck at that point who saw it. Additional testimony would be very valuable. West of the Rockies, you're on the air. Hi.
 
 [00:36:08] Caller 6 (Karen):  
 Hi, Art. This is Karen from Northern California. I'm just right outside of Reno.
@@ -578,10 +596,16 @@ And there are many, many profound questions that need to be answered quickly if 
 We shouldn't be eating them, right?
 
 [00:41:00] Art Bell:  
-Well, that's certainly one immediate question, isn't it?
+Well, that's certainly one immediate question,
+
+[00:41:03] Caller 8 (Lisa):  
+Mm-hmm.
+
+[00:41:04] Art Bell:  
+Isn't it?
 
 [00:41:04] Caller 8 (Lisa):  
-Yeah, I was listening the other night on your program on Dreamland, and it was very interesting. I don't know that I necessarily believe in the reincarnation between an animal for example, being an animal and then going to a person, and vice versa. I don't know that I believe in that interchange.
+Mm-hmm. Yeah, I was listening the other night on your program on Dreamland, and it was very interesting. I don't know that I necessarily believe in the reincarnation between an animal for example, being an animal and then going to a person, and vice versa. I don't know that I believe in that interchange.
 
 [00:41:23] Art Bell:  
 Well, I've heard about a lot of hypnotic regression into past lives, and I have never yet heard of one that has regressed into, you know, a dog or a cat or a cow or something.
@@ -1973,7 +1997,13 @@ Well, not only that, but as far as I know, you don't fly airplanes over a popula
 And without having a very specific and absolute reason.
 
 [01:44:00] Art Bell:  
-That's right. And you recall the testimony of the two tower guys who say there was nothing there.
+That's right. And you recall the testimony of the two tower guys
+
+[01:44:04] Jim Dilettoso:  
+Yeah.
+
+[01:44:04] Art Bell:  
+Who say there was nothing there.
 
 [01:44:06] Jim Dilettoso:  
 There was nothing there. And Peter Gersten filed Freedom of Information Act. We got reports that there were no airplanes of that nature flying now. Mitch Stanley might have seen something,
@@ -2393,10 +2423,10 @@ I mean, there was events that took place in Cleveland that marked beginnings and
 Right, but for all this to have meaning for anybody else, you've got to be able to impart to them why it means something. Why you're not just grasping words and putting them together to have meanings that mean something to you and nobody else.
 
 [02:10:03] Caller 29 (Mike):  
-Right. Well, all I'm saying is there was events that took place that measure beginnings and endings in Cleveland, Ohio, which is kind of a biblical type or theological type. Cleveland
+Right. Well, all I'm saying is there was events that took place that measure beginnings and endings in Cleveland, Ohio, which is kind of a biblical type or theological type.
 
 [02:10:16] Art Bell:  
-Is a biblical place.
+Cleveland is a biblical place?
 
 [02:10:18] Caller 29 (Mike):  
 No, I mean I'm talking about events that you know, like I say, they say beginnings and endings.
@@ -2693,8 +2723,8 @@ What do you think it is?
 [02:38:08] Caller 31:  
 Well, I heard that it's a device that was created in the early part of the century by a physicist that alters electric magnetic fields, and supposedly they're suggesting that it's for defensive reasons. But who knows what it's for?
 
-[02:38:29] Art Bell:  
-Well, Dr. Nick Begich knows what it's for. HAARP is not as you described. HAARP is an antenna array in Alaska. We've got photographs of it. As a matter of fact, on my website, if you ever want to go look, just enter HAARP, and I'm sure it'll take you to where there's a photograph of the HAARP antenna arrays. It is an ionospheric heater. That's what it's called. Stated goals of HAARP are testing of communication and mapping of underground tunnels and bunkers. Now that, of course, means there would be a very, very great deal of radiation that would start out as a wide signal from Earth, but would focus at the ionosphere a very incredibly large amount of RF energy at certain frequencies, literally heating, if not punching a hole through the ionosphere. There are people concerned that this will cause Weather modification, possibly bio effects on human beings who will experience the returned radiation from the ionosphere. And I have interviewed some number of times Dr. Nick Begich, who wrote a book called Angels Don't Play This HAARP. And maybe it's time we did that again, since many of you apparently are unsure of what HAARP is and what it isn't. And we don't know for sure whether it will have the effects described as possible by Dr. Begich. But the project is indeed going forward, so we shall see. First-time caller line, you're on the air. Hello.
+[02:38:27] Art Bell:  
+Mm-hmm. Well, Dr. Nick Begich knows what it's for. HAARP is not as you described. HAARP is an antenna array in Alaska. We've got photographs of it. As a matter of fact, on my website, if you ever want to go look, just enter HAARP, and I'm sure it'll take you to where there's a photograph of the HAARP antenna arrays. It is an ionospheric heater. That's what it's called. Stated goals of HAARP are testing of communication and mapping of underground tunnels and bunkers. Now that, of course, means there would be a very, very great deal of radiation that would start out as a wide signal from Earth, but would focus at the ionosphere a very incredibly large amount of RF energy at certain frequencies, literally heating, if not punching a hole through the ionosphere. There are people concerned that this will cause Weather modification, possibly bio effects on human beings who will experience the returned radiation from the ionosphere. And I have interviewed some number of times Dr. Nick Begich, who wrote a book called Angels Don't Play This HAARP. And maybe it's time we did that again, since many of you apparently are unsure of what HAARP is and what it isn't. And we don't know for sure whether it will have the effects described as possible by Dr. Begich. But the project is indeed going forward, so we shall see. First-time caller line, you're on the air. Hello.
 
 [02:40:31] Caller 32 (Elvis Presley):  
 Yeah, I've been trying to get through for quite a long time there.

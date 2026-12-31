@@ -829,7 +829,7 @@ My name, real name, is Bill.
 All right, Bill.
 
 [01:00:12] Caller 1 (Bill):  
-Portland, Oregon.
+I live in Portland, Oregon.
 
 [01:00:13] Art Bell:  
 Portland. All right.
@@ -1148,10 +1148,13 @@ All right, well, let's take them one at a time. Okay. The genesis of their relat
 I- no, sir, I can't. At this point, I will tell you that is actively part of our investigation. We're trying to track that down. We're working diligently at it, and you know that's of course more detailed and as far as the investigative standpoint and time consuming than it was to do surveillance on this gentleman. So-
 
 [01:20:46] Art Bell:  
-Yeah, that's deeper background. Okay. Okay.
+All right, yeah, that's deeper background. Okay.
+
+[01:20:48] Mike:  
+Definitely.
 
 [01:20:49] Caller 8 (Sky):  
-Well, now just on John Doe No. 2, are you aware, and I don't need any details, but are you or your people aware of him having any kind of contact to and from his home country since he's been watched?
+Okay. Well, now just on John Doe No. 2, are you aware, and I don't need any details, but are you or your people aware of him having any kind of contact to and from his home country since he's been watched?
 
 [01:21:02] Art Bell:  
 Abs-
@@ -3562,7 +3565,7 @@ And I hope, I hope when January and February comes along-
 Uh-huh.
 
 [03:28:23] Art Bell:  
-You'll call us from Dawson Creek, and tell us how cold it's getting. Because-
+You'll call us from Dawson Creek, and tell us how cold it's getting. Because I-
 
 [03:28:28] Caller 45 (Christopher):  
 Oh, I will when it's like minus 40 Fahrenheit.

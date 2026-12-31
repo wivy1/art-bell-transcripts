@@ -468,7 +468,13 @@ I do both, but usually my audiences are familiar with my material and they come 
 I am very, very, very interested in time, really interested in time, and this has been one area I know that you've talked a lot about. What do you believe about the nature of time, Terence?
 
 [01:11:57] Terence McKenna:  
-Well, what I believe about it that is different from what you'll hear anywhere else is I believe that probability actually fluctuates in time. That time is not an abstract idea. It's actually a medium, and that there's an ebb and flow in time on many scales of what I call novelty and habit. And that over time, novelty is in ascendancy. You could say that the cosmos is a novelty-producing and conserving system of some sort. So the evolution of higher animals and human cultures and high technology is all in response to this universal appetite for complexification, which I call novelty, and mathematically, we've produced graphs of this that allow you to predict where in historical time and where in the future there should have been great advances in novelty, and really a way of- Pardon me?
+Well, what I believe about it that is different from what you'll hear anywhere else is I believe that probability actually fluctuates in time. That time is not an abstract idea. It's actually a medium, and that there's an ebb and flow in time on many scales of what I call novelty and habit. And that over time, novelty is in ascendancy. You could say that the cosmos is a novelty-producing and conserving system of some sort. So the evolution of higher animals and human cultures and high technology is all in response to this universal appetite for complexification, which I call novelty, and mathematically, we've produced graphs of this that allow you to predict where in historical time and where in the future there should have been great advances in novelty, and-
+
+[01:13:05] Art Bell:  
+Well, uh, all right, I-
+
+[01:13:05] Terence McKenna:  
+Really a way of- Pardon me?
 
 [01:13:06] Art Bell:  
 I think that I'm beginning to grasp the concept of novelty. If I understand it correctly, then you can look back, and you can see what occurred with novelty as we have evolved, and then you should also be able to look ahead. Should you not?
@@ -969,7 +975,7 @@ Okay, well, Terence, the question I had about it was, actually, I'm 25 years old
 No, I was gonna say, you-
 
 [01:52:54] Caller 4:  
-More than experiment at this point, but I stopped for several years. I did from military service and so forth, so I wasn't able to do that. But I did notice that when I stopped, I experienced some depressive, anxiety, kind of like side effects from not using it. I don't know if this was because of long-term effects of using it.
+More than experiment at this point, but I stopped for several years. I did some military service and so forth, so I wasn't able to do that. But I did notice that when I stopped, I experienced some depressive, anxiety, kind of like side effects from not using it. I don't know if this was because of long-term effects of using it.
 
 [01:53:21] Art Bell:  
 You're saying you went through withdrawal.
@@ -1086,9 +1092,9 @@ And your question is?
 What's been your experience with it, and what is it trying to tell you? Because it doesn't seem to be a very friendly teacher.
 
 [02:06:26] Terence McKenna:  
-Well, it's certainly different chemically and in terms of its effect. But I've found it very interesting. I know most people seem to be smoking it. I did most of my experiments with it a few years ago. I enjoyed chewing it. I laid down in silent darkness, and it swept me away to a very interesting, sort of colored, flexing, three-dimensional kind of place.
+Well, it's certainly different chemically and in terms of its effect. But I've found it very interesting. I know most people seem to be smoking it. I did most of my experiments with it a few years ago. I enjoyed chewing it. I laid down in silent darkness, and it swept me away to a very interesting, sort of colored, flexing, three-dimensional kind of place. I think at higher doses-
 
-[02:06:58] Caller 5 (Carl):  
+[02:06:59] Caller 5 (Carl):  
 I've enjoyed the link to Daniel Siebert's page from your homepage, and I must say your homepage is very professional. Website.
 
 [02:07:06] Terence McKenna:  
@@ -2112,7 +2118,13 @@ Going back to the Mayans.
 Sir, you were on earlier?
 
 [03:08:00] Caller 23:  
-No, in relation to that subject.
+No.
+
+[03:08:01] Art Bell:  
+All right, another Vancouverite.
+
+[03:08:01] Caller 23:  
+In relation to that subject.
 
 [03:08:04] Art Bell:  
 Yes.
