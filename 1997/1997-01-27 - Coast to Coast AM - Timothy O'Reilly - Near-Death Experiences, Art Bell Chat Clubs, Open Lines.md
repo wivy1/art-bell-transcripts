@@ -1789,7 +1789,13 @@ We can't. We also don't have the ability. You overestimate our ability, sir. We 
 But I would emphasize though, do examine the quality of the products that you buy from China are far inferior from what you will pay if you pay $20 more for something made somewhere else in Asia.
 
 [02:18:54] Art Bell:  
-You're correct about that right now. Thank you very much for the call. I mean, you remember when Japanese products were laughed at? Junk. Japanese junk, they called it. Do you remember that? Well, nobody's laughing anymore, and Japanese junk turned into the best quality product you could find, and that's the process that is going to occur with China. You've got to trust me on this. I saw it happening. All right, I've got once again here from the J. Allen Hynek Center for UFO Studies a statement on Telstar 401 missing from orbit. Let me read this to you. Scientists at AT&T are still scratching their heads, wondering what might have happened to their multi-million dollar geosynchronous communication satellite, Telstar 401, that disappeared from its Earth orbit Saturday. That's important. Disappeared from its Earth orbit. No signs of impending problems were detected, and all circuits functioning normally when suddenly all signals coming from the bird stopped. The North American Air Defense Command, located in Colorado Springs, Colorado, did a report- did report, rather, a large unknown object near the position of Telstar 401 just moments before the satellite quote quit working. The Major General John Yancey there said it looked like a large meteor closing in on 401. However, on the next sweep of the tracking radar, there was nothing there, no meteor, no satellite, no debris, and we don't know what happened. But if the two bodies had collided, we would expect to find some debris left behind. That, folks, is from NORAD, and that I'm sure is something you did not hear in the mass media, and I expect you will not. West of the Rockies, you're on the air.
+You're correct about that right now.
+
+[02:18:58] Caller 17 (Alan):  
+Right now.
+
+[02:18:58] Art Bell:  
+Thank you. Thank you very much for the call. I mean, you remember when Japanese products were laughed at? Junk. Japanese junk, they called it. Do you remember that? Well, nobody's laughing anymore, and Japanese junk turned into the best quality product you could find, and that's the process that is going to occur with China. You've got to trust me on this. I saw it happening. All right, I've got once again here from the J. Allen Hynek Center for UFO Studies a statement on Telstar 401 missing from orbit. Let me read this to you. Scientists at AT&T are still scratching their heads, wondering what might have happened to their multi-million dollar geosynchronous communication satellite, Telstar 401, that disappeared from its Earth orbit Saturday. That's important. Disappeared from its Earth orbit. No signs of impending problems were detected, and all circuits functioning normally when suddenly all signals coming from the bird stopped. The North American Air Defense Command, located in Colorado Springs, Colorado, did a report- did report, rather, a large unknown object near the position of Telstar 401 just moments before the satellite quote quit working. The Major General John Yancey there said it looked like a large meteor closing in on 401. However, on the next sweep of the tracking radar, there was nothing there, no meteor, no satellite, no debris, and we don't know what happened. But if the two bodies had collided, we would expect to find some debris left behind. That, folks, is from NORAD, and that I'm sure is something you did not hear in the mass media, and I expect you will not. West of the Rockies, you're on the air.
 
 [02:21:19] Caller 18 (Mark):  
 Good morning, Art.
@@ -1879,13 +1885,13 @@ Yeah, this is Don in Northern California.
 Yes, sir.
 
 [02:26:40] Caller 19 (Don):  
-Yeah, I was just, you know, this business about the weight loss.
+Yeah, I was just, you know, this business about the weight loss-
 
 [02:26:44] Art Bell:  
 Yes, sir.
 
 [02:26:44] Caller 19 (Don):  
-Death. I was thinking it's an obtuse but elegant proof of Einsteinian physics. Energy equals mc squared.
+at death. I was thinking it's an obtuse but elegant proof of Einsteinian physics. Energy equals mc squared.
 
 [02:26:52] Art Bell:  
 Well, that's what somebody else said. That's what Danielle said.
@@ -1894,7 +1900,7 @@ Well, that's what somebody else said. That's what Danielle said.
 Yeah. So that was it, Art.
 
 [02:26:57] Art Bell:  
-I'm all right. Unfortunately, there is no proof of that, and I don't know how you would get it. I don't know how you would proceed with a newer test that would confirm that fact. But boy, I'm telling you, this is one fascinating article. Wildcard line, you're on the air. Hi.
+Um, all right. Unfortunately, there is no proof of that, and I don't know how you would get it. I don't know how you would proceed with a newer test that would confirm that fact. But boy, I'm telling you, this is one fascinating article. Wildcard line, you're on the air. Hi.
 
 [02:27:17] Caller 20 (Pat):  
 Good morning, Art, and fellow Earth travelers around the world.
