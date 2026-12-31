@@ -1064,7 +1064,7 @@ And worldwide on the internet, yes, indeed, it's that important. I mean, the int
 Hi.
 
 [01:28:57] Art Bell:  
-Lauren, the internet is challenging a lot of things. I mean, you can make telephone calls over the internet. You can dial a number, and it flies through the internet and dials locally on the other side of the country, and you have avoided a toll call every time you send an email, you do so virtually for free, eclipsing the need to jot something down, put a stamp on a letter, and send it. So the mail service, it seems to me, has got to be threatened by the internet telephone service, mail service, other services that are sent now through the internet. I mean, they threaten a very large economic base, don't they?
+Lauren, the internet is challenging a lot of things. I mean, you can make telephone calls over the internet. You can dial a number, and it flies through the internet and dials locally on the other side of the country, and you have avoided a toll call. Every time you send an email, you do so virtually for free, eclipsing the need to jot something down, put a stamp on a letter, and send it. So the mail service, it seems to me, has got to be threatened by the internet telephone service, mail service, other services that are sent now through the internet. I mean, they threaten a very large economic base, don't they?
 
 [01:29:43] Lauren Weinstein:  
 Well, they threaten to change the numbers, change what's in what pile. So, for example, telephone companies, long-distance carriers, you would think would be threatened by voice over IP telephone calls over the internet.
