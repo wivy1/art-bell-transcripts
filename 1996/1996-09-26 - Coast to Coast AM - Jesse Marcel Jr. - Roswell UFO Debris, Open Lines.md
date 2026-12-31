@@ -2331,7 +2331,7 @@ A couple of quick things. I was talking to talk about the guy in Homestead, near
 Yes.
 
 [01:58:09] Caller 19 (Scott):  
-Yeah, he was featured on Unsolved Mysteries. I'm not sure was one of those reruns.
+Yeah, he was featured on Unsolved Mysteries. I'm not sure it was one of the old reruns.
 
 [01:58:14] Art Bell:  
 Right.
