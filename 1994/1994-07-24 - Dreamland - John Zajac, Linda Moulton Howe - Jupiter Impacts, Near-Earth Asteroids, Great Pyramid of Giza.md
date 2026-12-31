@@ -202,7 +202,7 @@ Zajac is correct. There is no Ph.D. associated with it.
 All right.
 
 [00:15:11] John Zajac:  
-My claim to fame is the ability to have a very diverse and wide background in view to be able to show commonality between seemingly unrelated fields of science, very often creating a whole new field of science in the process.
+My claim to fame is the ability to have a very diverse and wide background and view to be able to show commonality between seemingly unrelated fields of science, very often creating a whole new field of science in the process.
 
 [00:15:25] Art Bell:  
 All right. How did you come upon this talent for connecting these things?
