@@ -1093,25 +1093,25 @@ Well, congratulations. Good luck. Actually, if you want the whole thing, it's ht
 [01:51:52] Unknown Speaker 2 (recording):  
 First-time callers, area 702-727-1222.
 
-[01:51:57] Caller 11:  
+[01:51:57] Caller 12:  
 Phoenix, and I was wondering, Jim, do you think that maybe the alien species? Do you maybe think that they're a future evolution of us in the future?
 
 [01:52:08] Jim Marrs:  
-All right, this is interesting. Again, I hate to sound commercial, but I refer you to Alien Agenda. I cover all bases here. What seems to be going on here, and what causes a lot of confusion, is that there are multiple races out there. Okay, and in fact, let me put it this way: are they from Zeta Reticuli? Are they from Alpha Centauri? Are they from the Pleiades? Are they from another time? Are they from another dimension? Okay, and the answer is yes. You got all this stuff going on. There's a big, wide universe out there, and our particular solar system and our little planet is just this little, you know, one little planet around a third-rate sun out on the in the boondocks of the galaxy out here. I kind of out on the fringe. So there's so much stuff going on, and we are only just now becoming aware of it. It's just like the remote viewing. You know, this has been scientifically proved, but this is just cracking the door on stuff because up until recently, you know, everybody just thought psychic stuff just you know did not exist. The quantum mechanics we're making dimensions. It used to be there were no dimensions other than our three dimensions, but now they pretty well understand there's at least a fourth dimension, which most people consider maybe time. And now some of the leading theoreticians are saying there may be as many as 10 dimensions. So now they're admitting to perhaps 10. Well, if there's 10, maybe there's 20 or 2,000. Who knows? We are just now beginning to understand and grasp a little bit of what's going on. We are, I would say, the human race at this point in time is kind of like a teenager. We've pulled ourselves out of the dark ages a little bit, but we certainly don't know everything that's going on. And when you look back at technology, only say 100 years ago, if you were to take a modern color telehandheld color television set and take it back with a battery and a tape or something so you can play something. Go back only 100 years and show it to the average person. They would probably just cower and cringe and they'd say, "My God, this is magic!" You know what's going on, and think it was some kind of magical thing. So it's really pretty incredible. So you can see where that if somebody was maybe just 100 years ahead of us, right? They would probably, in fact, just within my lifetime, I can remember back in college in the '60s studying computer science, and we had to you had to have these punch out cards. It was just terrible. It was big and clunky and unwieldy and big hassle. And I said, "This, forget this." And now, of course, now I've got you know, you've got these little laptop computers, and you can use your finger and dial around. And I mean, it's just it's magical, really. But you grow up with it, and you understand it, you use it, and you forget about it. And I get very upset with my computer right now, and because I think here's this sophisticated, state of the art piece of thing, and it won't do what I want it to do. And then I have to remind myself, you know, computer science, even today, with all the marvels we have, and modems, and email, and the internet, this is just the infancy of it. We're just now getting into this. It's amazing.
+Okay. All right, this is interesting. Again, I hate to sound commercial, but I refer you to Alien Agenda. I cover all bases here. What seems to be going on here, and what causes a lot of confusion, is that there are multiple races out there. Okay, and in fact, let me put it this way: are they from Zeta Reticuli? Are they from Alpha Centauri? Are they from the Pleiades? Are they from another time? Are they from another dimension? Okay, and the answer is yes. You got all this stuff going on. There's a big, wide universe out there, and our particular solar system and our little planet is just this little, you know, one little planet around a third-rate sun out on the in the boondocks of the galaxy out here. I kind of out on the fringe. So there's so much stuff going on, and we are only just now becoming aware of it. It's just like the remote viewing. You know, this has been scientifically proved, but this is just cracking the door on stuff because up until recently, you know, everybody just thought psychic stuff just you know did not exist. The quantum mechanics we're making dimensions. It used to be there were no dimensions other than our three dimensions, but now they pretty well understand there's at least a fourth dimension, which most people consider maybe time. And now some of the leading theoreticians are saying there may be as many as 10 dimensions. So now they're admitting to perhaps 10. Well, if there's 10, maybe there's 20 or 2,000. Who knows? We are just now beginning to understand and grasp a little bit of what's going on. We are, I would say, the human race at this point in time is kind of like a teenager. We've pulled ourselves out of the dark ages a little bit, but we certainly don't know everything that's going on. And when you look back at technology, only say 100 years ago, if you were to take a modern color telehandheld color television set and take it back with a battery and a tape or something so you can play something. Go back only 100 years and show it to the average person. They would probably just cower and cringe and they'd say, "My God, this is magic!" You know what's going on, and think it was some kind of magical thing. So it's really pretty incredible. So you can see where that if somebody was maybe just 100 years ahead of us, right? They would probably, in fact, just within my lifetime, I can remember back in college in the '60s studying computer science, and we had to you had to have these punch out cards. It was just terrible. It was big and clunky and unwieldy and big hassle. And I said, "This, forget this." And now, of course, now I've got you know, you've got these little laptop computers, and you can use your finger and dial around. And I mean, it's just it's magical, really. But you grow up with it, and you understand it, you use it, and you forget about it. And I get very upset with my computer right now, and because I think here's this sophisticated, state of the art piece of thing, and it won't do what I want it to do. And then I have to remind myself, you know, computer science, even today, with all the marvels we have, and modems, and email, and the internet, this is just the infancy of it. We're just now getting into this. It's amazing.
 
-[01:55:25] Caller 11:  
-Oh yeah, and computers also developing every year. They're always coming out with new stuff for them every six months.
+[01:55:25] Caller 12:  
+Oh yeah, and computers are also developing every year. They're always coming out with new stuff for them. Also-
 
-[01:55:30] Jim Marrs:  
-Everything's obsolete.
+[01:55:29] Jim Marrs:  
+Yeah, every six months. Everything's obsolete.
 
-[01:55:30] Caller 11:  
-Right, and everything-it's like you have to keep upgrading. I have a system at home, which I'm planning to get back running. But also, I was in Sedona about a week ago, and there was a lot of sightings out there in the skies. And also, there was a lot of negativity about that vortex. Oh, I don't know if you know anything about the vortex out there, but I do.
+[01:55:30] Caller 12:  
+Right, and everything-it's like you have to keep upgrading. I have a system at home, which I'm planning to get back running. But also, I was in Sedona about a week ago, and there was a lot of sightings out there in the skies. And also, there was a lot of negativity about that vortex. Oh, I don't know if you know anything about the vortex out there, but, um, there's-
 
 [01:55:53] Art Bell:  
-What do you mean negativity?
+I do. What do you mean negativity?
 
-[01:55:54] Caller 11:  
+[01:55:54] Caller 12:  
 Well, like in the daytime, it would be fine because it's pure daylight, burning through everything. But when you drive around out there, up at where I don't know if it's Bell Rock or if it's the other one by the airport motel right there, it was a lot of negative energy out there, and I don't know where it was coming from, but it wasn't really good.
 
 [01:56:14] Art Bell:  
@@ -1123,25 +1123,25 @@ Not to any great extent, but I do know what you're talking about, and I do know 
 [01:57:50] Art Bell:  
 First-time caller line, you're on the air with Jim Marrs. Hi,
 
-[01:57:53] Caller 12:  
+[01:57:53] Caller 13:  
 Hi, Art, hi, Jim. Listen, I got a story that happened to me that I'd really like to tell you what happened. I was working upstate New York and as a security guard, and hello,
 
 [01:58:06] Art Bell:  
 Yeah, I'm listening.
 
-[01:58:09] Caller 12:  
+[01:58:09] Caller 13:  
 And I saw sort of one night these lights coming down. It was like 3:30 in the morning. These lights, and I went over to see what happened, and there was this thing, big round thing down there. And I spoke to these people that came out. Now these weren't human beings. I promise you, they were not human. Okay, and I was they look like they? I don't know. I don't even remember exactly. Was like in a state of shock, and I was talking to them. I was not talking to them in English, and was a language I never heard of before. And I was just able to understand what they were saying. I, I, I really-it was like a shocking thing that happened to me. And you know, they were telling me that they're not from this universe, even. They're not even from you know, from anything that we even see. We ever heard of before, and they would, you know. And I asked them, you know, what does this mean? You know, where you from? What? And they said that they're basically going around from planet to planet. And they said that in any universe that we ever heard of, that there's no living things. So like all these things on Mars and whatever, from what they were telling me, is not true. I don't know for sure if they were on Mars or anything. I don't know exactly, you know. But from what they told me, I mean, what do you say to all this?
 
 [01:59:15] Jim Marrs:  
 Wait a minute. Let me get this straight. They told you there was no other life.
 
-[01:59:19] Caller 12:  
+[01:59:19] Caller 13:  
 That's what they told me. They told me there is other life. I mean, they obviously came from somewhere.
 
 [01:59:22] Jim Marrs:  
 Oh yeah.
 
-[01:59:23] Caller 12:  
+[01:59:23] Caller 13:  
 Not any you know universe that we ever heard of.
 
 [01:59:28] Jim Marrs:  
@@ -1156,13 +1156,13 @@ They ain't got anything going much at home, so they just go out and travel aroun
 [02:00:20] Art Bell:  
 Look at the prairie dogs. Wildcard line, you're on the air with Jim Marrs. Hi,
 
-[02:00:24] Caller 13:  
+[02:00:24] Caller 14:  
 Hi. Thank you very much for taking my call.
 
 [02:00:28] Art Bell:  
 You bet.
 
-[02:00:28] Caller 13:  
+[02:00:28] Caller 14:  
 Mr. Marrs. I got a question for you, and just bear with me so I can get my view across, and then I'll take your answer off the air. Now, the one caller kind of took my thunder a little bit there, but it led to another question. If the government's- We're stating the government's doing a big cover-up with these aliens. Now, correct, not correct me if I'm wrong, but it's just a thought. Could it possibly be with all these preachings in the past and all that? I mean, a wheel within a wheel, et cetera, et cetera. That maybe the reason the government's covering up because these crashes. Let's say, hypothetically speaking, they could be of a god, what we call God, and yet the government don't want us to know that we're greater than God. And I'll take your answer off the air.
 
 [02:01:22] Art Bell:  
@@ -1198,13 +1198,13 @@ I am firmly convinced it will. I am firmly convinced it will. I was not so sure 
 [02:05:21] Art Bell:  
 Indeed. Jim, hold on. We're at the top of the hour. This is Coast to Coast AM.
 
-[02:05:34] Caller 14:  
+[02:05:34] Caller 15:  
 He's been for a while, it's not here in the New Orleans area. It was around the '60s, from '60s forward. There's a lot of it's a very religious area. I might add, very, very religious area, very sober area, dry counties, if you will. It's very interesting to me, and it whetted my appetite, so I made a little jaunt up there this past year and found a lot of articles. And I found an elderly gentleman that worked with the people that had, as I say, there. This is a very religious area. He worked with people. He took a very strong interest in him, and I spoke with him. And he says, "I've been following this since the mid forties."
 
 [02:06:23] Art Bell:  
 And all right, well, if you can't tell us any more, then contact Jim privately.
 
-[02:06:28] Caller 14:  
+[02:06:28] Caller 15:  
 Yes, I'd like to do that. If I could get a some sort of a number or something like that.
 
 [02:06:33] Art Bell:  
@@ -1246,43 +1246,43 @@ Yep.
 [02:07:26] Art Bell:  
 All right. Good. Wildcard line. You're on the air with Jim Marrs from Springtown, Texas.
 
-[02:07:30] Caller 15 (Carolyn):  
+[02:07:30] Caller 16 (Carolyn):  
 Wildcard line?
 
 [02:07:33] Art Bell:  
 Yes?
 
-[02:07:34] Caller 15 (Carolyn):  
+[02:07:34] Caller 16 (Carolyn):  
 This is Carolyn in Phoenix. Hi there. And it's time to reveal what all of this is about.
 
 [02:07:41] Art Bell:  
 You're right.
 
-[02:07:41] Caller 15 (Carolyn):  
+[02:07:41] Caller 16 (Carolyn):  
 And I'm excited, and I'm anxious, and I'm in love. It's bring the light of God back into the White House, and the lights over Phoenix are the resurrection of Phoenix, which is my beloved Bernard J. Addington, and he needs to come out on front stage. And it has been Jim about 12 years since this was revealed, and I learned the truth about us. He is the truth, the justice, and the light from light, true God from true God, and our true President, King of Kings, Lord of Lords, and I love Him very much, and I wish He would come back in the flesh so that we can all see Him and He can be in the White House.
 
 [02:08:34] Art Bell:  
 Huh?
 
-[02:08:35] Caller 15 (Carolyn):  
+[02:08:35] Caller 16 (Carolyn):  
 There's a lot.
 
 [02:08:38] Art Bell:  
 Excuse me, ma'am, but-
 
-[02:08:39] Caller 15 (Carolyn):  
+[02:08:39] Caller 16 (Carolyn):  
 He is the light over Phoenix.
 
 [02:08:41] Art Bell:  
 Who is?
 
-[02:08:43] Caller 15 (Carolyn):  
+[02:08:43] Caller 16 (Carolyn):  
 Bernie, Bernard J. Addington.
 
 [02:08:47] Art Bell:  
 Who is that?
 
-[02:08:48] Caller 15 (Carolyn):  
+[02:08:48] Caller 16 (Carolyn):  
 He is God, King of Kings, the Lord of Lords, the true President and CEO of Planet Earth, and He comes in the flesh, and he also comes from the light.
 
 [02:09:06] Art Bell:  
@@ -1294,49 +1294,49 @@ I think I missed that one.
 [02:09:09] Art Bell:  
 Yeah, I'm afraid I've missed it too.
 
-[02:09:14] Caller 15 (Carolyn):  
+[02:09:14] Caller 16 (Carolyn):  
 But he was the light. Come, Bernie, and if in Revelations you hear, "Come, Lord Jesus."
 
 [02:09:22] Art Bell:  
 All right. Well, that person I understand, but Addington I don't know. East of the Rockies, you're on the air with Jim Marrs. Hello.
 
-[02:09:31] Caller 16:  
+[02:09:31] Caller 17:  
 Yes, sir. Calling from Atlanta, Georgia.
 
 [02:09:32] Art Bell:  
 Yes, sir.
 
-[02:09:33] Caller 16:  
+[02:09:33] Caller 17:  
 I have a question for Mister Marrs.
 
 [02:09:36] Art Bell:  
 All right.
 
-[02:09:36] Caller 16:  
+[02:09:36] Caller 17:  
 Do you know the definition for religion?
 
 [02:09:40] Jim Marrs:  
 Do I have a definition for religion?
 
-[02:09:42] Caller 16:  
+[02:09:42] Caller 17:  
 Do you know the true definition for religion? I'm reading from the-
 
 [02:09:45] Jim Marrs:  
 Well, are we talking religion or are we talking spirituality?
 
-[02:09:48] Caller 16:  
+[02:09:48] Caller 17:  
 I'm reading from the Random House College Dictionary.
 
 [02:09:53] Jim Marrs:  
 Uh-huh.
 
-[02:09:54] Caller 16:  
+[02:09:54] Caller 17:  
 Definition for religion is a set of beliefs concerning the cause, nature, and purpose of the universe, especially when considered as the creation of a superhuman agency or agencies, usually involving devotional and ritual observances, and often having a moral code for the conduct of human affairs. And
 
 [02:10:17] Art Bell:  
 Where are you going with this?
 
-[02:10:19] Caller 16:  
+[02:10:19] Caller 17:  
 I have my possession. Some information from CG issue. CG is social, economical, environmental, geometrical, and intellectual issues and concepts. This information was transmitted to me by DJ Spa Incorporated, an organization formed with the purpose of participating and educating the masses in a more positive, social, economical, environmental, geometrical, intellectual way. The origin of this organization dates way back to before I was born. I and others like me are merely conduits of a source power that is Jah himself. We serve him through our daily activities with the bestends of Jesus Christ.
 
 [02:11:00] Art Bell:  
@@ -1396,31 +1396,31 @@ Okay.
 [02:19:34] Art Bell:  
 Gotcha. First-time caller line. You're on the air with Jim Marrs. Hi.
 
-[02:19:37] Caller 17 (Trish):  
+[02:19:37] Caller 18 (Trish):  
 Hi. My name is Trish. I'm from Saskatchewan, Canada.
 
 [02:19:42] Art Bell:  
 Hi, Trish.
 
-[02:19:43] Caller 17 (Trish):  
+[02:19:43] Caller 18 (Trish):  
 It's really good to hear you back on the air.
 
 [02:19:45] Art Bell:  
 Thank you.
 
-[02:19:46] Caller 17 (Trish):  
+[02:19:46] Caller 18 (Trish):  
 Worried about you with that flu. I believe I've been contacted, and I'm just calling to find out how do you know if contact has been made? Is it only by dreams or other methods or?
 
 [02:19:58] Jim Marrs:  
 Well, how do you feel like you've been contacted?
 
-[02:20:01] Caller 17 (Trish):  
+[02:20:01] Caller 18 (Trish):  
 I have this constant feeling that I'm being called home, and it's getting really annoying. But
 
 [02:20:09] Jim Marrs:  
 You haven't gotten any specific directions, right? It's just kind of an intuitive feeling.
 
-[02:20:14] Caller 17 (Trish):  
+[02:20:14] Caller 18 (Trish):  
 It's mostly a feeling. There's, I don't know. There's times when I feel like I'm picking up things from songs or, just little things in dreams. Like, I don't know. I dreamt that I got a website that I've never even heard of before last night, and just, I don't know. Just like I'm supposed to meet up with somebody, or a huge feeling of anticipation.
 
 [02:20:40] Jim Marrs:  
@@ -1429,31 +1429,31 @@ Oh, well, it's interesting. I think a whole lot of us might be feeling anticipat
 [02:21:14] Art Bell:  
 I'm sure she does. She's offline now, but I'm sure she does. Okay. Wildcard line, you're on the air with Jim Marrs. Hi.
 
-[02:21:18] Caller 18:  
+[02:21:18] Caller 19:  
 Yeah. Hi, Jim. I can't wait to read your book. Hey, you know, I've been stuck in this thing about the ETs, and I'm a contactee myself.
 
 [02:21:31] Art Bell:  
 Uh-huh.
 
-[02:21:31] Caller 18:  
+[02:21:31] Caller 19:  
 And in fact, I was contacted this past April, and I really believe that I'll probably be contacted again this coming April too. But this past April, I actually saw the triangle-shaped craft with the rounded edges.
 
 [02:21:49] Art Bell:  
 Uh-huh.
 
-[02:21:51] Caller 18:  
+[02:21:51] Caller 19:  
 You know, at the top and the three sides, and the funny thing about it had a very small one with sharp edges, like connected to the side of it.
 
 [02:22:01] Jim Marrs:  
 What? What connected to the side of it?
 
-[02:22:05] Caller 18:  
+[02:22:05] Caller 19:  
 Well, a small triangle with sharp edges.
 
 [02:22:11] Jim Marrs:  
 That part of it, or like it was attached?
 
-[02:22:14] Caller 18:  
+[02:22:14] Caller 19:  
 It was attached to the side of this one that was really gigantic. It had rounded edges on it.
 
 [02:22:21] Art Bell:  
@@ -1477,31 +1477,31 @@ You know what's interesting is over in Europe they took the thing very seriously
 [02:24:03] Art Bell:  
 Well, they manage us. East of the Rockies, you're on the air with Jim Marrs. Hi,
 
-[02:24:07] Caller 19:  
+[02:24:07] Caller 20:  
 Yes, sir. I'm calling from Atoka, Oklahoma.
 
 [02:24:11] Art Bell:  
 Okay,
 
-[02:24:11] Caller 19:  
+[02:24:11] Caller 20:  
 And I'd like to ask Jim if he knows about an extinction cycle of events that we have coming. It's the same type of cycle that killed the dinosaurs at various points in the past. The status quo knows about it, and they've been covering it up. But now they finally realize that they have to do something about it, or when nobody's going to survive on the planet.
 
 [02:24:35] Jim Marrs:  
 Uh-huh. I think this is going to prompt them to come forward, then and start admitting things.
 
-[02:24:41] Caller 19:  
+[02:24:41] Caller 20:  
 They are going to have to if they want to survive along with the rest of us, they thought they, i.e., the status quo, thought that they could twist everything around to make man appear as the all-knowing, all-seeing God, and in fact, the six-fingered aliens are our creators.
 
 [02:25:08] Art Bell:  
 You're going to want to listen tomorrow night to a guest I'm going to have on tomorrow night, sir. West of the Rockies, you're on the air with Jim Marrs. Hi.
 
-[02:25:15] Caller 20:  
+[02:25:15] Caller 21:  
 Good morning, Art and Jim.
 
 [02:25:17] Art Bell:  
 Hi.
 
-[02:25:17] Caller 20:  
+[02:25:17] Caller 21:  
 I just had one question for Jim. Why is the frequency of these visits by the ETs to our planet increased so dramatically over the last couple of years?
 
 [02:25:27] Art Bell:  
@@ -1513,37 +1513,37 @@ That is a good one, and that is kind of the basis of my book, Alien Agenda. What
 [02:27:40] Art Bell:  
 All right, caller?
 
-[02:27:41] Caller 20:  
+[02:27:41] Caller 21:  
 That's it. Thank you.
 
 [02:27:42] Art Bell:  
 All right, thank you and take care. First-time caller line, you're on the air with Jim Marrs. Hi.
 
-[02:27:48] Caller 21 (Jen):  
+[02:27:48] Caller 22 (Jen):  
 Thank you. This is Jen in Monterey.
 
 [02:27:50] Art Bell:  
 Yes.
 
-[02:27:50] Caller 21 (Jen):  
+[02:27:50] Caller 22 (Jen):  
 And love you, Art. Jim, what you say is very altruistic and you know positive. How about the biological testing that allegedly goes on with the abductees? As early as '92, we had a you know problem like that with one of our kids, and we called John Mack's office when he was still at Cambridge, and they put us in touch with a network of three therapists on the West Coast who were very avant-garde in you know that specific kind of therapy.
 
 [02:28:18] Jim Marrs:  
 Mm-hmm.
 
-[02:28:18] Caller 21 (Jen):  
+[02:28:18] Caller 22 (Jen):  
 It didn't work, and she's now dying of a tumor, you know, in the site of the what she claims was a testing. She claims she was you know impregnated, and then the baby was taken and now you know now this is happening. Right. I wonder how many people who have claimed to have lost babies, you know, have had follow up cancer. I wonder, you know, if you say that they're trying to help us up the evolutionary ladder.
 
 [02:28:46] Jim Marrs:  
 Now that's the overall alien agenda. If you've been listening to the whole program earlier, I said that I think that there seems to be some evidence that that our military and intelligence chiefs who are after who want to maintain power and who are after their own agendas, if a deal has been cut, it's been cut between them and a faction of an alien race. Who, in other words, is their hawks dealing with our hawks? If you understand what I'm saying,
 
-[02:29:15] Caller 21 (Jen):  
+[02:29:15] Caller 22 (Jen):  
 I do.
 
 [02:29:17] Jim Marrs:  
 Okay, so-
 
-[02:29:17] Caller 21 (Jen):  
+[02:29:17] Caller 22 (Jen):  
 'Cause we can be hawkish.
 
 [02:29:18] Jim Marrs:  
@@ -1555,7 +1555,7 @@ No, I don't.
 [02:29:40] Jim Marrs:  
 And I don't think you think that's the case.
 
-[02:29:42] Caller 21 (Jen):  
+[02:29:42] Caller 22 (Jen):  
 I don't either. And I think that a contemporary comment is that I believe deeply in my heart that the Clinton thing is merely a you know diversion because you know thousands of scientists wanted to present. I really do. I think we all agree about that.
 
 [02:29:57] Art Bell:  
@@ -1615,25 +1615,25 @@ he did, didn't he?
 [02:32:01] Art Bell:  
 Yeah, he sure did. Wildcard line, you're on the air with Jim Marrs. Hi.
 
-[02:32:06] Caller 22:  
+[02:32:06] Caller 23:  
 Hello, Art, and hello, Jim.
 
 [02:32:08] Jim Marrs:  
 Howdy.
 
-[02:32:10] Caller 22:  
+[02:32:10] Caller 23:  
 I want to report that, like Art, I saw a triangular craft, but it was way back in October of 1980 in Central Georgia, and I almost did not see this thing. And out of the corner of my eye, and then I thought it was like a piece of trash. It had been raining and misty, and it was like less than 100 feet from the ground, absolutely silent. And then maybe a few hundred yards later, it just made a maneuver. It just tilted up, straight up, and like spin on a dime. And I saw it lit up at that point in a triangular shape. And-
 
 [02:32:50] Jim Marrs:  
 How big was this thing?
 
-[02:32:52] Caller 22:  
+[02:32:52] Caller 23:  
 This thing was I would say 150 feet across.
 
 [02:32:57] Art Bell:  
 Mm-hmm.
 
-[02:32:57] Caller 22:  
+[02:32:57] Caller 23:  
 And-
 
 [02:32:57] Jim Marrs:  
@@ -1642,19 +1642,19 @@ Hmm.
 [02:32:59] Art Bell:  
 Very much like what I saw.
 
-[02:33:00] Caller 22:  
+[02:33:00] Caller 23:  
 But I've heard Art describe his, and they seem to go and just go over and just keep going. But this thing tilted up, you know. And I've heard the description of lighter than air, but I've never seen a lighter-than-air craft. You know, just
 
 [02:33:16] Jim Marrs:  
 Right.
 
-[02:33:16] Caller 22:  
+[02:33:16] Caller 23:  
 it was more like anti gravity.
 
 [02:33:19] Jim Marrs:  
 And this was about 1980, huh?
 
-[02:33:20] Caller 22:  
+[02:33:20] Caller 23:  
 Right.
 
 [02:33:20] Jim Marrs:  
@@ -1669,25 +1669,25 @@ Well, my point would be is that if this was some sort of like a secret governmen
 [02:34:11] Art Bell:  
 Ramona and I- that's two of us. East of the Rockies, you're on the air with Jim Marrs. Hi.
 
-[02:34:15] Caller 23:  
+[02:34:15] Caller 24:  
 Yes. Good evening, Art, Mr. Marrs. I applaud your work. What do you say we jumpstart the new paradigm and take an aggressive approach to the alien agenda and initiate a mass communication process and make a mass call? Because as I understand, the prime directive is that they will not interfere, you know, with our free will. So if we were to take a, you know, international-I don't know-work it through the internet or some sort of major PR campaign and initiate some sort of mass communication process, so that
 
 [02:34:47] Jim Marrs:  
 How about dialing intergalactic nine one one?
 
-[02:34:50] Caller 23:  
+[02:34:50] Caller 24:  
 Will you organize it? Let me know when it's going to happen.
 
 [02:34:53] Art Bell:  
 I've tried it. I've tried it. I've done it.
 
-[02:34:54] Caller 23:  
+[02:34:54] Caller 24:  
 I suggest March 29th of this year. I was a little premature on my prediction before, Art, as I predicted some sightings over Phoenix. I've looked again, and I'm looking at March 29th as a very opportune moment.
 
 [02:35:09] Art Bell:  
 Dear, about two weeks before the Phoenix sightings of March 13th, we tried that-a communication. I mean, if telepathy is the manner of communication, it is. Then it's entirely reasonable that we would try a mass communication.
 
-[02:35:26] Caller 23:  
+[02:35:26] Caller 24:  
 The government won't be able to stop that, and once they land, it'll be a moot point. I mean, as much as I respect Mister Bassett's approach, I don't really think information is going to be forthcoming from the government for a long time. And I think if we really want to see something happen, we are going to have to make the call.
 
 [02:35:44] Art Bell:  
@@ -1699,43 +1699,43 @@ Well, I believe it or not, I'm with both you two. I question it too. But again, 
 [02:36:21] Art Bell:  
 All right. East of the Rockies, you're on the air with Jim Marrs. Hello.
 
-[02:36:25] Caller 24:  
+[02:36:25] Caller 25:  
 Yes, hello.
 
 [02:36:26] Art Bell:  
 Yes, sir.
 
-[02:36:27] Caller 24:  
+[02:36:27] Caller 25:  
 I just wanted to make a comment about how I feel that if aliens were actually shown to be absolutely true to the world, if they manifest themselves in a way that it was like, okay, they're here, how that would challenge, you know, people's views on religion and how I feel-
 
 [02:36:47] Art Bell:  
 Severely.
 
-[02:36:48] Caller 24:  
+[02:36:48] Caller 25:  
 Also, that, like in our country, with Christianity, and as Mr. Marrs said, you know, he believes, you know, he's in the Bible, and I really feel that would pretty much disprove and challenge a lot of people's religious beliefs.
 
 [02:37:09] Art Bell:  
 What would it disprove?
 
-[02:37:13] Caller 24:  
+[02:37:13] Caller 25:  
 Am I on the air?
 
 [02:37:16] Art Bell:  
 You better be.
 
-[02:37:16] Caller 24:  
+[02:37:16] Caller 25:  
 Yeah. Oh, okay. I thought I was being screened.
 
 [02:37:20] Art Bell:  
 No.
 
-[02:37:21] Caller 24:  
+[02:37:21] Caller 25:  
 Oh, okay.
 
 [02:37:21] Art Bell:  
 I don't screen calls.
 
-[02:37:22] Caller 24:  
+[02:37:22] Caller 25:  
 I thought it happened one time before when I called, but that was weird. Okay.
 
 [02:37:28] Art Bell:  
@@ -1744,13 +1744,13 @@ Yeah, well, challenge people's religious beliefs, you said.
 [02:37:33] Jim Marrs:  
 Yeah. In what way?
 
-[02:37:35] Caller 24:  
+[02:37:35] Caller 25:  
 Well, I used to. I'm actually. I'm pretty skeptical when it comes to religion. I used to be very intense with Christianity. I studied the Bible a lot, and I'm pretty skeptical.
 
 [02:37:47] Art Bell:  
 All right. So, in what way would it challenge your beliefs?
 
-[02:37:50] Caller 24:  
+[02:37:50] Caller 25:  
 Well, it wouldn't challenge my beliefs now. I mean, the way I look at it, if something can be shown to be true, then I just have to accept that, and you know, it's part of the way it is. You know, it's truth, right? But I think what you'll find is that when people's religious beliefs get seriously challenged, it's going to create a lot of tension because you know it comes from a strong psychological need. I mean, that's what religion serves, so you know that's like really important too. It should be understood.
 
 [02:38:21] Jim Marrs:  
