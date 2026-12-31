@@ -725,10 +725,16 @@ Well, it was an instrument at that time that was designed to try to detect quark
 Oh, quarks. Yes, quarks.
 
 [00:51:36] Ingo Swann:  
-Some kind of cosmic particle that goes through everything, you know. So the quark detector at Stanford University was buried in cement and aluminum casing in the floor, and so there was no way that there was could be you could say that the perpetrator of the PK could have had any contact with the machinery.
+Some kind of cosmic particle that goes through everything, you know. So the quark detector at Stanford University was buried in cement and aluminum casing in the floor, and so there was no way that there was could be you could say that the perpetrator of the PK could have had any contact with the machinery down there.
 
 [00:51:57] Art Bell:  
-Of course, the quark detector by its nature, because quarks are still I think almost undetectable, or they're still searching for quarks, aren't they?
+Of course, the quark detector by its nature, because quarks-
+
+[00:51:59] Ingo Swann:  
+Right.
+
+[00:52:00] Art Bell:  
+Are still I think almost undetectable, or they're still searching for quarks, aren't they?
 
 [00:52:05] Ingo Swann:  
 No, I think they think they've found them.
@@ -1715,16 +1721,22 @@ No, no, no. Well, I mean, you could say that, but Puthoff and Targ didn't know w
 Randomly, oh my, really?
 
 [02:03:05] Ingo Swann:  
-And then gave them to Puthoff and Targ, and then they had to go 2 miles in order to open one. So I mean, the telepathy thing explanation doesn't get very far, and
+And then gave them to Puthoff and Targ, and then they had to go 2 miles in order to open one. So I mean, the telepathy thing explanation doesn't get very far, and-
 
 [02:03:17] Art Bell:  
 That would be Hal Puthoff and Russell Targ, right?
 
 [02:03:19] Ingo Swann:  
-Yes, it would be,
+Yes.
 
 [02:03:20] Art Bell:  
-Yeah.
+Okay.
+
+[02:03:20] Ingo Swann:  
+It would be, yeah.
+
+[02:03:20] Art Bell:  
+Right. Mm-hmm.
 
 [02:03:21] Ingo Swann:  
 And so I mean, here I mean, there's always been evidence. I mean, this is what intuitives do; they see the future, right? I mean, they see something in the future, and so here was Hella Hammid just seeing something that was a future thing that was really quite unexplainable, except by hypothesizing that the human mind, or something in the human system, has the ability of knowing what's going to happen in the future.

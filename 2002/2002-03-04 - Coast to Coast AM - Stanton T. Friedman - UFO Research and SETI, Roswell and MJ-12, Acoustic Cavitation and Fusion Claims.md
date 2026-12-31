@@ -524,7 +524,7 @@ That's right.
 Okay. My major thought about this is that I want to make one assumption about every advanced civilization. That means one that can get here from someplace else, and that is that they're concerned about their own survival and security. That being the case, then they have to keep tabs on the primitives in the neighborhood, but only close tabs and those primitives who show signs of being able to bother them.
 
 [00:40:59] Art Bell:  
-Okay, that would make sense. Self
+Okay, that would make sense. Self-preservation.
 
 [00:41:01] Stanton T. Friedman:  
 At the end of World War II, there were three such signs, perfectly visible: nuclear weapons, of course, which fill the atmosphere with radiation, radioactive particles, easy to detect up there. V-2 rockets, which go up, up and out of the stratosphere and then down with a bomb on board, incidentally, and third, powerful radar indicating strong new developments in microelectronics, you know, electronics, all that sort of stuff.
@@ -1142,10 +1142,10 @@ I see.
 You can get a bunch of things. I wouldn't put it on the website.
 
 [01:20:53] Art Bell:  
-All right, so they're probably threatening you legally, saying they're
+All right, so they're probably threatening you legally, saying-
 
 [01:20:57] Stanton T. Friedman:  
-Threatening the guys who operate the website, you know. I, in effect, rent space from them.
+They're threatening the guys who operate the website, you know. I, in effect, rent space from them.
 
 [01:21:03] Art Bell:  
 Yes,
@@ -2111,7 +2111,7 @@ All right. Well, she obviously listened earlier, and we sort of
 Yeah, we did touch upon-
 
 [02:19:30] Art Bell:  
-We touched on that, but it's an eternally good question, and that is that we did quickly, of course, back away, and we've never gone back, and we
+We touched on that, but it's an eternally good question, and that is that we did quickly, of course, back away, and we've never gone back, and we still-
 
 [02:19:41] Stanton T. Friedman:  
 Despite having two systems built and ready to go.

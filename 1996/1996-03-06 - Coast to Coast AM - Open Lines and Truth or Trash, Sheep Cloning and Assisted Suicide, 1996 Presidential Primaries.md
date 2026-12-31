@@ -289,16 +289,46 @@ Okay. Anyway, I'm looking forward. I'm looking-
 That's two for two.
 
 [00:36:28] Caller 5:  
-Okay. All right. I'm looking forward to the 15th with for the Richard Hoagland. Yeah, that is that going to actually is that going to be on CNN?
+Okay. All right. I'm looking forward to the 15th with- for the-
+
+[00:36:36] Art Bell:  
+Richard Hoagland?
+
+[00:36:37] Caller 5:  
+Yeah.
+
+[00:36:37] Art Bell:  
+Uh-huh.
+
+[00:36:37] Caller 5:  
+That- is that going to actually get- is that going to be on CNN?
 
 [00:36:42] Art Bell:  
 CNN.
 
 [00:36:43] Caller 5:  
-Yeah, the press club. Is that going to be a press club thing?
+Yeah, the, you know, the-
+
+[00:36:46] Art Bell:  
+Fifteenth is-
+
+[00:36:46] Caller 5:  
+Press club.
+
+[00:36:47] Art Bell:  
+No.
+
+[00:36:47] Caller 5:  
+Is that going to be a press club thing?
 
 [00:36:48] Art Bell:  
-No, no, no, no, no. No. No. The fifteenth is when he's coming on my program. He said. Now I haven't heard from him in a couple of days, so I don't know.
+No, no, no, no.
+
+[00:36:50] Caller 5:  
+No?
+
+[00:36:50] Art Bell:  
+No, no. No. The fifteenth is when he's coming on my program. He said. Now I haven't heard from him in a couple of days, so I don't know.
 
 [00:36:57] Caller 5:  
 But that's going to be big, though. That'll be ahead of the news conference that he's got planned. Is that going to be on the press club?
@@ -436,7 +466,7 @@ Okay, so, assuming Arizona is an hour ahead.
 Well, that's true.
 
 [00:47:23] Caller 7:  
-Around what time for Phoenix? Do you have?
+Around what time for Phoenix? Do you have any-
 
 [00:47:25] Art Bell:  
 Ah, let me see. Phoenix, Phoenix, Phoenix, Phoenix, Phoenix. I—oh, here it is. Wednesday.
@@ -1297,7 +1327,13 @@ Really?
 Yeah. Well, just you know, it's got too much detail, and the sheriff would have known at the time.
 
 [01:29:40] Art Bell:  
-So you think the guy would make a good novelist?
+So you-
+
+[01:29:41] Caller 20:  
+Right.
+
+[01:29:41] Art Bell:  
+Think the guy would make a good novelist?
 
 [01:29:42] Caller 20:  
 Yeah, I think he's a good storyteller. But does this mean that I can't talk about something else?
@@ -2206,7 +2242,7 @@ Yes.
 All right. Well, here comes Judgment Day, Dolores. Stand by. West of the Rockies, you're on the air. What do you think of the story that Dolores wove for us?
 
 [02:01:25] Caller 44:  
-I think it's true. There's too much terror in her voice not to be.
+I think it's truth. There's too much terror in her voice not to be.
 
 [02:01:29] Art Bell:  
 You think the Oregon authorities chased her all over the country, taking away her children?
@@ -2218,10 +2254,10 @@ I wouldn't doubt that a bit.
 Are you in Oregon?
 
 [02:01:36] Caller 44:  
-Washington, Vancouver. All right.
+Washington, Vancouver.
 
-[02:01:42] Art Bell:  
-Well, all right. I think that's kind of a cynical comment on our government, huh? Now we'll see. This is going to be interesting. Wildcard line, you're on the air. What do you think of Dolores's story of torture by Oregon government officials?
+[02:01:40] Art Bell:  
+Wash- All right. Well, all right. I think that's kind of a cynical comment on our government, huh? Now we'll see. This is going to be interesting. Wildcard line, you're on the air. What do you think of Dolores's story of torture by Oregon government officials?
 
 [02:01:58] Caller 45:  
 I think it's probably true.

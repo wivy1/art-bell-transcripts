@@ -1785,7 +1785,10 @@ Animal tracks, lizard tracks.
 [02:03:56] Bonnie Crystal:  
 Yeah.
 
-[02:03:58] Bonnie Crystal:  
+[02:03:58] Art Bell:  
+Hmm.
+
+[02:03:59] Bonnie Crystal:  
 Biped lizards.
 
 [02:04:00] Art Bell:  
@@ -2035,10 +2038,16 @@ Right. He told me about that today. Anyhow, my question is regarding the underwa
 You mean volcanic venting?
 
 [02:17:58] Caller 6:  
-Yes. What Richard has referred to in the past and talked to you about is called underwater smokers, and that's where we have the life beneath either the oceans of our planet or perhaps the oceans of Europa that- where there's no light existing that sort of thing.
+Yes. What Richard has referred to in the past and talked to you about is called underwater smokers, and that's where we have the life beneath either the oceans of our planet or perhaps the oceans of Europa-
+
+[02:18:11] Art Bell:  
+Mm-hmm.
+
+[02:18:11] Caller 6:  
+That- where there's no light existing, that sort of thing. And maybe what-
 
 [02:18:15] Bonnie Crystal:  
-Don't forget life forms.
+Sulfur-based life forms.
 
 [02:18:16] Caller 6:  
 Yeah, maybe what Bonnie has found in some of these caves if she's got some pictures of something that might resemble that kind of a scene as well.
@@ -2788,13 +2797,25 @@ I just wanted to put a second of that vote, that this is one of the most interes
 Indeed.
 
 [02:59:41] Caller 14 (Larry):  
-Telling us, you know, in places that we haven't gone. My question, I had a couple of questions for Bonnie, and one was: Has she ever brought any equipment down and got like barometric pressures? Is that change as you go deep into the earth or even under the lake?
+Telling us, you know, in places that we haven't gone. My question, I had a couple of questions for Bonnie, and one was: Has she ever brought any equipment down and got like barometric pressures? Is that change as you go deep into the earth or-
+
+[02:59:56] Art Bell:  
+Right.
+
+[02:59:56] Caller 14 (Larry):  
+Even under the lake?
 
 [02:59:57] Art Bell:  
 Right.
 
 [02:59:59] Bonnie Crystal:  
-Yes, we use a barometer. Actually, it's called an altimeter. We use it to tell how deep we've gone. So yes, we carry- In some cases, we carry altimeters, and now you can get them on wristwatches.
+Yes, we use a barometer. Actually, it's called an altimeter.
+
+[03:00:03] Art Bell:  
+Huh.
+
+[03:00:04] Bonnie Crystal:  
+We use it to tell how deep we've gone. So yes, we carry- In some cases, we carry altimeters, and now you can get them on wristwatches.
 
 [03:00:13] Caller 14 (Larry):  
 Does it work like in reverse? I mean-

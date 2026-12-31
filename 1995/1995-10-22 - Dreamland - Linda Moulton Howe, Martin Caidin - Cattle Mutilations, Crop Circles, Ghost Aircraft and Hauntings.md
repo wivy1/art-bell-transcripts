@@ -79,7 +79,7 @@ This is the first time I've ever seen anything like this.
 And what was your reaction?
 
 [00:08:20] J. D. Temple:  
-Well, mystified. Have no blood, no death cells, and that. When they're cut open like that, are you know mutilated? It really makes you wonder. And that was my whole feelings as well. How how how does this take place?
+Well, mystified. Have no blood, no death throes, and that. When they're cut open like that or, you know, mutilated, it really makes you wonder. And that was my whole feelings as well. How how how does this take place?
 
 [00:08:46] Linda Moulton Howe:  
 Right.
@@ -352,7 +352,7 @@ Sure,
 And training airplanes and biplanes as well. So he finally caught up to the, almost caught up to the Bristol and noticed it was a World War One model. They figured somebody had rebuilt it. So he started closing in distance, and suddenly the Bristol's upper wings collapsed. The airplane burst into flames and tumbled to the ground. He landed on a golf course. People were running up to the airplane, and the airplane was now demolished, mainly burned wreckage, and the pilot was dead. Stranger thing about this particular event was that the pilot in World War One had died the same way. They found the records on the field. The numbers on the airplane that had been seen in 1941 were the same numbers of the airplane in 1918.
 
 [00:35:59] Art Bell:  
-Oh boy, other oh my!
+Oh, brother. Oh my!
 
 [00:36:01] Martin Caidin:  
 And they held full services for that pilot.
@@ -742,7 +742,7 @@ I don't think so.
 No. All right. Number two.
 
 [01:10:14] Caller 2 (Jack):  
-And number two question is: Is I watched a? I watched a. Oh, this is a- this is a supposedly a documentary UFO film. It was. It was something about the UFOs, supposedly that there was there was aliens that came down here and landed somewhere in upper Spain in about 1956, and they had some technology that was absolutely fantastic, according to the documentary. I'm trying to think of the name of the movie. It was about a two-hour movie.
+And number two question is: Is I watched a? I watched a. Oh, this is a- this is a supposedly a documentary UFO film. It was. It was something about the UFOs, supposedly that there was there was aliens that came down here and landed somewhere in upper Spain in about 1956, and they had some technology that was absolutely fantastic, according to the documentary. I'm trying to think of the name of the movie. It was about a two-hour movie. Oh, "The Overlords of the UFO," it was called.
 
 [01:10:46] Martin Caidin:  
 Who's the other question about this? If this, if their technology was so superior, and it was so available to people, why didn't we ever learn anything from it, and why has no one else ever seen this type of ship again?
@@ -1222,7 +1222,13 @@ Yeah.
 You're stuck with what you have, like many of us are.
 
 [01:44:15] Art Bell:  
-And unfortunately, 99.9% of the time, you're also stuck without a camera. You know, for all the lecturing I've done to people who call me with these stories, why didn't you have a camera? The only thing I've ever seen close up, Martin, I didn't have a camera. I still, to be honest with you, don't carry one around. It would be a burden. I don't expect I may ever see anything like it again in my life, and so I'm not about to tote a camera around for the rest of my life. If you've got one handy, fine, but the odds of that are pretty slim. Nevertheless, there are photographs, Martin. There are. There are, and photographs that defy explanation.
+And unfortunately, 99.9% of the time, you're also stuck without a camera. You know, for all the lecturing I've done to people who call me with these stories, why didn't you have a camera? The only thing I've ever seen close up, Martin, I didn't have a camera. I still, to be honest with you, don't carry one around. It would be a burden. I don't expect I may ever see anything like it again in my life, and so I'm not about to tote a camera around for the rest of my life. If you've got one handy, fine, but the odds of that are pretty slim. Nevertheless, there are photographs, Martin.
+
+[01:44:54] Martin Caidin:  
+There are.
+
+[01:44:55] Art Bell:  
+There are, and photographs that defy explanation.
 
 [01:45:00] Martin Caidin:  
 Much fewer photographs that defy explanation than you might possibly think are because we, you know, we spent. I think we examined thousands of these photographs, and we found that was a good, good 50% were fake.
@@ -1646,4 +1652,10 @@ Hi, Art. Tom from Reno.
 Hi, Tom.
 
 [02:18:12] Caller 14 (Tom):  
-A pleasure to talk to Mister Caidin. I met him down in Melbourne Beach when he did a book signing for his natural or supernatural book that had the story of Big Yellow in there. Okay.
+A pleasure to talk to Mister Caidin. I met him down in Melbourne Beach when he did a book signing for his natural or supernatural book that had the story of Big Yellow in there.
+
+[02:18:21] Martin Caidin:  
+Oh yeah, I remember.
+
+[02:18:24] Art Bell:  
+Okay.

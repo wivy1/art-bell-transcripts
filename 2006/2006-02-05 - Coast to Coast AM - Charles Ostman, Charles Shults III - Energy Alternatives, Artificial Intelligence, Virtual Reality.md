@@ -224,10 +224,22 @@ Well, let me try this one. For instance, a car can actually burn hydrogen direct
 Well, I guess that's what I'm asking: whether it's automobiles, a big factor, or whatever else is powered, whatever you eventually come up with would have to be backwards compatible if you're going to build any kind of infrastructure around it.
 
 [00:14:20] Charles Ostman:  
-I think that over time, I'd be looking at something like a 10 to 12 year program, maybe with some tax credits or other incentives that could be added, so you know, reasonable for the average person. But yes, you could take the average car. I'm not sure about diesel, but certainly a gasoline-powered car, and you can sort of change carburetors or have a dual carburetor configuration. You flip a switch and it goes from hydro to gas, that sort of thing. Excuse me. A lot of folks have been experimenting this. I mean, the point is, there's a lot going on that the general public doesn't really see. I'm not saying there's conspiracy. I'm just saying it's not the typical daily news, and yet the actual amount of effort gone to this exact direction-that is, how do we transition to hydrogen? Can we have both fuels at once? Are we ever going to fully replace petroleum with hydrogen? Something else? No, of course not. But I think what we want to be doing is having a mixture of options available, so that we are no longer tied to this very narrow umbilical cord of oil that mostly comes out of parts of the world we probably shouldn't have anything to do with. That's what you know. I'm looking towards a more balanced approach to how we manage our energy problems. Now, if you talk to people from, say, Chevron Oil, who I have, you know, they have a very different world than mine. They don't even want to hear about hydrogen. They want to hear about oil shale, and you know, they have their claws sort of ready to go diving into the rocky mountains. And
+I think that over time, I'd be looking at something like a 10 to 12 year program, maybe with some tax credits or other incentives that could be added, so you know, reasonable for the average person. But yes, you could take the average car. I'm not sure about diesel, but certainly a gasoline-powered car, and you can sort of change carburetors or have a dual carburetor configuration. You flip a switch and it goes from hydro to gas, that sort of thing. Excuse me. A lot of folks have been experimenting this. I mean, the point is, there's a lot going on that the general public doesn't really see. I'm not saying there's conspiracy. I'm just saying it's not the typical daily news, and yet the actual amount of effort gone to this exact direction-that is, how do we transition to hydrogen? Can we have both fuels at once? Are we ever going to fully replace petroleum with hydrogen? Something else? No, of course not. But I think what we want to be doing is having a mixture of options available, so that we are no longer tied to this very narrow umbilical cord of oil that mostly comes out of parts of the world we probably shouldn't have anything to do with. That's what you know. I'm looking towards a more balanced approach to how we manage our energy problems. Now, if you talk to people from, say, Chevron Oil, who I have, you know, they have a very different world than mine. They don't even want to hear about hydrogen. They want to hear about oil shale, and
+
+[00:15:35] Art Bell:  
+Oh, I'm sure.
+
+[00:15:36] Charles Ostman:  
+you know, they have their claws sort of ready to go diving into the Rocky Mountains. And
 
 [00:15:39] Art Bell:  
-Well, if that's the case, though, Charles, yes, that means that let's put it this way: at the very highest levels, that's basically the plan.
+Well, if that's the case, though, Charles,
+
+[00:15:42] Charles Ostman:  
+Yes.
+
+[00:15:42] Art Bell:  
+That means that let's put it this way: at the very highest levels, that's basically the plan.
 
 [00:15:50] Charles Ostman:  
 And this is why I wanted to go on the air because I want people to at least think. I'm not saying I'm a paragon of wisdom here. I'm just saying think about the range of choices we have. So here's a choice, but maybe not the best choice. Yes, we could go for the oil shale. Back 25 years ago, when I was at Lawrence Laboratory here in Berkeley, we were looking at this exact same problem.
@@ -467,7 +479,7 @@ And their first target was to make smart vehicles much smarter. And where they w
 Yes, it features. That would be the first application. Something that would just fly and kill and kill and kill and kill.
 
 [00:32:13] Charles Ostman:  
-Well, you know,
+Well, you know, Art, I-
 
 [00:32:14] Art Bell:  
 Make its own little decisions. There's one.
@@ -1898,7 +1910,13 @@ Hello.
 Hello.
 
 [01:55:59] Caller 2 (Edward):  
-Yes, my name is Edward. I'm in Orange County. Yes, and it's a pleasure to speak to both of you. By the way,
+Yes, my name is Edward. I'm in Orange County.
+
+[01:56:02] Art Bell:  
+Yes.
+
+[01:56:03] Caller 2 (Edward):  
+And it's a pleasure to speak to both of you, by the way.
 
 [01:56:06] Art Bell:  
 Thank you.
@@ -2204,10 +2222,13 @@ Well, mass production drives the cost of everything down.
 Yes, lower prices every day. First-time caller line, you're on the air with Sir Charles.
 
 [02:11:00] Caller 11:  
-Hello, hello, Sir Charles. How are you both tonight?
+Hello, Art. Hello, Sir Charles. How are you both tonight?
 
 [02:11:02] Art Bell:  
 Fine, thank you.
+
+[02:11:02] Charles Shults III:  
+Fine.
 
 [02:11:04] Caller 11:  
 Question for Sir Charles with regard to the organics and personality of such systems. For instance, going back to the nematode, you were saying that this 900 cell creature was replicated on a computer format. Is that correct?
@@ -2483,7 +2504,13 @@ So the lawyer,
 I would say, as long as your brain is alive and able to communicate, then you would be.
 
 [02:25:04] Art Bell:  
-Sounds like a victory for the lawyers to me. They'll make the money on it. Yeah, that's right. West of the Rockies, you're on the air with Sir Charles. Hi.
+Sounds like a victory for the lawyers to me.
+
+[02:25:08] Charles Shults III:  
+They'll make the money on it.
+
+[02:25:09] Art Bell:  
+Yeah, that's right. West of the Rockies, you're on the air with Sir Charles. Hi.
 
 [02:25:13] Caller 21 (Margaret):  
 Hi, Art.
@@ -2507,10 +2534,10 @@ Hello.
 What a fantastic program on technology! I do have a medical question for Sir Charles. What I want to ask him that if this is where we are heading, then I'm sure people would come off wheelchairs and spinal and heart problems would become something of the past.
 
 [02:25:42] Art Bell:  
-Yes, ma'am. All of that, as we mentioned a few moments ago, it would be the new medicine. In other words, it would virtually treat, ultimately, capable of being of treating everything.
+Yes, ma'am. All of that, as we mentioned a few moments ago, it would be the new medicine. In other words, it would virtually treat, ultimately, capable of being of treating everything. All-
 
 [02:25:55] Charles Shults III:  
-All we could regrow a lost organ or a limb on command if we had that understanding.
+Oh, we could regrow a lost organ or a limb on command if we had that understanding.
 
 [02:26:00] Art Bell:  
 Exactly. So it would be the new medicine. Medicine as we know it would probably end, wouldn't it, Sir Charles?
@@ -2528,7 +2555,13 @@ That's true, and it's often referred to as the gray goo syndrome.
 Well, that or targeting specific nationalities or racial tendencies, or
 
 [02:27:09] Charles Shults III:  
-Or programming everybody to become a copy of yourself.
+Or programming everybody
+
+[02:27:10] Art Bell:  
+God.
+
+[02:27:10] Charles Shults III:  
+to become a copy of yourself.
 
 [02:27:11] Art Bell:  
 That's right.
@@ -2537,7 +2570,7 @@ That's right.
 Hijacking them entirely.
 
 [02:27:13] Art Bell:  
-Exactly.
+Exactly. So-
 
 [02:27:14] Charles Shults III:  
 Yeah, and all is possible.
@@ -2621,7 +2654,7 @@ All right. Well, they're working on it right now. They're working on methods of 
 So that one is not so distant. That one could be one of the first. Is that correct?
 
 [02:29:30] Charles Shults III:  
-Very well.
+Could very well.
 
 [02:29:32] Art Bell:  
 So, but again, to put off other questions like this, ultimately, this technology would be the new medicine. It would treat virtually everything. So they don't have to ask about individual would it do this or do that. It would do it all.

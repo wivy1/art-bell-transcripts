@@ -443,10 +443,10 @@ Sure. I haven't had. I don't think I've had a close encounter in quite a long ti
 When I, I, not very long ago, interviewed a remarkable man who had. We spent four, no, five hours. I extended the show to five hours. It was an abduction experience. Did you catch that program?
 
 [00:43:51] Whitley Strieber:  
-Yeah, I might have. Who was this? I think his name was
+Yeah, I might have. Who was this? I listen to a lot of 'em.
 
 [00:43:56] Art Bell:  
-Jim Sparks. I think his name was Jim Sparks.
+I think his name was Jim Sparks. I think his name was Jim Sparks.
 
 [00:43:58] Whitley Strieber:  
 Jim Sparks. Yes, I'm familiar with this case, and I've, I've, in fact, I think I've interviewed Jim myself. If not, Linda has on my show.
@@ -485,7 +485,13 @@ Which means it's an end game for us.
 Well, yeah, it is. I mean, we are at the beginning of the end game, and the way things are going. I mean, when we wrote Superstorm, hell, I thought we were 25 years away from where we are now.
 
 [00:51:56] Art Bell:  
-Yes, I know. It is one of the more predictive books, I think, that has ever been written, and I get feedback on that daily. All right, well, let's let's move. Yeah, I'm sure. Let's move to the weather. It's very easy with when you're sitting here in the desert with cold winds screaming for anybody, including myself, to say global warming. Who are you kidding? It's absolutely freezing here now. I get that again and again. The people say it's not real. How do you respond to them?
+Yes, I know. It is one of the more predictive books, I think, that has ever been written, and I get feedback on that daily. All right, well, let's-
+
+[00:52:09] Whitley Strieber:  
+Me too.
+
+[00:52:10] Art Bell:  
+Let's move. Yeah, I'm sure. Let's move to the weather. It's very easy with when you're sitting here in the desert with cold winds screaming for anybody, including myself, to say global warming. Who are you kidding? It's absolutely freezing here now. I get that again and again. The people say it's not real. How do you respond to them?
 
 [00:52:38] Whitley Strieber:  
 Well, what you have to look at is the weather extremes, and they are absolutely awesome. What is going on? Because what we're looking at, you know, the media calls it global warming. What we are looking at is something that you and I in Superstorm called sudden climate change, and that's a much more accurate way of describing it. I'll give you an example. Today in Louisiana, two people were killed by tornadoes. They are worried about flooding in New Orleans again, not from a hurricane, but from massive thunderstorms. Now, here's the problem with that. It's January. It is not October. It is not April. This is not the season for that kind of weather in the United States, anywhere in the United States. The reason it's happening now in this country is that it's too warm down there. It's like autumn weather down there, and they have these northers blowing through and building up these huge thunderstorms at a time of the year when that shouldn't even be happening, but it is. And the kind of rains that that and and flooding and the extraordinary storms that hit the Pacific Northwest this fall were completely off, off the wall. They were outside the record books.
@@ -737,10 +743,16 @@ Absolutely, absolutely, and it will happen. It will happen. And the let's let's 
 Go right ahead.
 
 [01:26:04] Whitley Strieber:  
-In November, Seattle had nearly 16 inches of rain, surpassing a record that it held for 73 years, And again, that gets back to the weird El Niño, which is working backwards. We had here in California, 140 people were killed by a heat wave in July a couple of years ago. In Europe, there were 20,000 people killed by a gigantic heat wave that they were totally unprepared for. Right,
+In November, Seattle had nearly 16 inches of rain, surpassing a record that it held for 73 years, And again, that gets back to the weird El Niño, which is working backwards. We had here in California, 140 people were killed by a heat wave in July a couple of years ago. In Europe, there were 20,000 people killed by a gigantic heat wave that they were-
 
-[01:26:34] Art Bell:  
-Right.
+[01:26:31] Art Bell:  
+I recall.
+
+[01:26:31] Whitley Strieber:  
+Totally unprepared for. Yeah.
+
+[01:26:33] Art Bell:  
+Right. Right.
 
 [01:26:37] Whitley Strieber:  
 Unbelievable thunderstorms hit St. Louis and hit all different areas of the country, especially in odd seasons. All during 2006, it could be. It's probably going to be the second warmest year on record, and the first 11 months of 2006 were the second warmest, I think, on record since, and and the you know the thing is, all the warmest years on record are since 2000. In other words, they're all in the in in in just in the in they're all recent years, and right now, like in New York, and they have had a very warm winter up there, and yet you go out to Colorado and you wouldn't know it.
@@ -848,10 +860,10 @@ Right,
 And they began to have earthquakes, and some of them quite severe in Japan because the water had literally penetrated down into and lubricated the faults.
 
 [01:37:52] Art Bell:  
-And
+Mm-hmm.
 
 [01:37:53] Whitley Strieber:  
-But I think also that the sun plays a large role in this that we don't understand yet. That heavy-duty solar activity results in on the Earth more volcanic activity, more unrest in the planet, and more radical weather activity. I think that there is a connection there that we don't fully understand yet.
+And, but I think also that the sun plays a large role in this that we don't understand yet. That heavy-duty solar activity results in on the Earth more volcanic activity, more unrest in the planet, and more radical weather activity. I think that there is a connection there that we don't fully understand yet.
 
 [01:38:18] Art Bell:  
 Do I ever agree with you, Whitley? We're coming up to a break, so hold it right there. Yes, the geologic activity became so intense that the Japanese began doing surveys of the bottom of the ocean, trying to figure out what was going to happen to them next. Interesting times. Oh, yes, indeed, baby, we're on a ride. I'm Art Bell. Chris from Fresno, California, says, "Art, enough with the weather report. Boring as hell after two hours." Well, Chris, I suppose if you looked at it as a weather report, yes, indeed, it would be. But gee, Chris, I want you to look carefully around you. The North and the South Pole of our world, this little world that we tread around on, are melting, not slowly, but quickly. We're about to be navigating across the North Pole, where there was ice, and there is no longer ice. Chris, these are profound changes in the world. This is not a weather report. This is a kind of a summation of changes that are going on that even we cannot explain. The final destination of so, so, Chris, if you want to regard it as a weather report, go right ahead. But I can assure you, my friend, it's a great deal more. We'll be right back. On the other hand, Maddie in Buffalo, New York, says, "Hey, Art, we broke another record of 55 degrees here today, and went through all the week no snow for Christmas. As Whitley just mentioned, record snow and a storm hit here. Ten, twelve, oh six. Not good for our health and the plant life here. We're going to get a lake storm, and all hell is going to break loose." Whitley.
@@ -941,7 +953,13 @@ Yeah, I know. I mean, you know, you're you are yeah, exactly. You're kind of say
 And I am part of it. I'm also part of it. I mean, look at what I do for a living.
 
 [01:50:40] Whitley Strieber:  
-I don't think anyone could agree more. But interestingly enough, I don't have any hidden agenda. Neither do you. Nobody comes to me and says do this and do that and now do this at all. It just happens in my life. Right. It just it's the way my life. And the same with you. I know you do well. You don't have any secret CIA controller?
+I don't think anyone could agree more. But interestingly enough, I don't have any hidden agenda. Neither do you. Nobody comes to me and says do this and do that and now do this at all. It just happens in my life.
+
+[01:50:54] Art Bell:  
+Right.
+
+[01:50:54] Whitley Strieber:  
+It just is the way my life- and the same with you. I know you too well. You don't have any secret CIA controller.
 
 [01:51:00] Art Bell:  
 No, I know, I know, I know, but but I've stopped trying to deny it. I did that years ago, and so if it propagates,
@@ -950,10 +968,10 @@ No, I know, I know, I know, but but I've stopped trying to deny it. I did that y
 We are part of something. And the thing that's interesting about it is, it's bigger than any con factor of control. There's something else going on. This great mystery I was talking about earlier. I want to get to. We're getting close to the top of the hour, and we're gonna open the lines afterwards. I want to get to this South African crash. Please, it it's down at the bottom of our front page, and it pretty well blew my mind when I read this. This happened on Saturday in South Africa, and in a little town, and if you go on the thing, you can see a map of where it happened, and then click on. There's a map. There's actually they have a thing here where you can click on to the Google satellite map of the actual area. See a detailed satellite map. What happened was this: 4:33 in the morning, the manager, administrative manager of this little town in South Africa, as she begins to hear a noise that she sounded like a jumbo jet starting its engines. Then it increases until it sounds like massive screaming turbines. She looks outside and she sees the clouds have turned bright orange in color. An object looking like a comet with an orange tail shoots out of the sky and hits the ground with a huge explosion.
 
 [01:52:38] Art Bell:  
-And
+Hmm.
 
 [01:52:39] Whitley Strieber:  
-Now, so far, as least since Saturday, nobody has gone looking for this. And maybe they will find something, and maybe they won't. That could be. It could be a meteor. If it was a meteor, it's a very unusual meteor sound. That that it's quite unusual for a meteor to sound like that. But it's possible that's what it was. However, in Russia, in Siberia, a couple of months ago, there was a very similar incident. And the government sent helicopters out to look for whatever it was that had crashed, that the villagers said had crashed, and nothing had, and they didn't find anything, and so they said it was just the you know the villagers were all nuts or something, and they blew it off. But and yet now it happens again in South Africa, and then there's this thing that happened in New Jersey, Freehold Township in New Jersey, day before yesterday, that they've been laughing about in the American media again.
+And now, so far, as least since Saturday, nobody has gone looking for this. And maybe they will find something, and maybe they won't. That could be. It could be a meteor. If it was a meteor, it's a very unusual meteor sound. That that it's quite unusual for a meteor to sound like that. But it's possible that's what it was. However, in Russia, in Siberia, a couple of months ago, there was a very similar incident. And the government sent helicopters out to look for whatever it was that had crashed, that the villagers said had crashed, and nothing had, and they didn't find anything, and so they said it was just the you know the villagers were all nuts or something, and they blew it off. But and yet now it happens again in South Africa, and then there's this thing that happened in New Jersey, Freehold Township in New Jersey, day before yesterday, that they've been laughing about in the American media again.
 
 [01:53:49] Art Bell:  
 Oh yes.
@@ -1181,10 +1199,10 @@ Most definitely. It's a two-part question. How does how do you feel about Robert
 Okay, Ma, I'll tell you. You'll get both points of view. My point of view is that it is changing, and that there's not a damn thing we can do about it. Whitley has a slightly more optimistic point of view. Whitley.
 
 [02:20:33] Whitley Strieber:  
-Well, I. It's true that I do have the problem of being a little bit optimistic because simply because I look at human history and I see all of the things that have gone wrong across the span of time that we have been on this earth, and we're still here. And I just have a feeling that yeah, I agree with you, Art. I think a lot of this is going to unfold, and there's not a lot we can do about it, and there will be many people who suffer because of it. But in the end, there'll be three species that are still here: the roaches, the rats, and us. Well,
+Well, I. It's true that I do have the problem of being a little bit optimistic because simply because I look at human history and I see all of the things that have gone wrong across the span of time that we have been on this earth, and we're still here. And I just have a feeling that yeah, I agree with you, Art. I think a lot of this is going to unfold, and there's not a lot we can do about it, and there will be many people who suffer because of it. But in the end, there'll be three species that are still here: the roaches, the rats, and us.
 
 [02:21:12] Art Bell:  
-I don't disagree with that. I'm not suggesting that the world is about to be wiped out. I'm just saying these changes are coming. Correction: these changes are occurring now, and I don't believe, and I do not believe, we can stop it.
+Well, I don't disagree with that. I'm not suggesting that the world is about to be wiped out. I'm just saying these changes are coming. Correction: these changes are occurring now, and I don't believe, and I do not believe, we can stop it.
 
 [02:21:28] Whitley Strieber:  
 Well, I agree with you there, and and I guess my optimism comes from I'm really we're talking I'm talking about our ability to cope with them. We can reduce our carbon dioxide emissions quite easily.
@@ -1298,7 +1316,13 @@ We well, that's Operation Greenlight. We were
 Okay. Well, and something of this magnitude. I mean, if you had objects following, you know, military craft, there would have been a lot of reports filed. And if we know the timeline and where, people can file information, freedom of information requests, and we can get information on this. So again, when when was it, please?
 
 [02:27:46] Caller 13 (Stan):  
-It was during the Arab Israeli airlift in the Azores Islands. It's been so long; I don't remember the dates. I know it was in 1973. Okay. And like I said, during the entire airlift, we had not less than one UFO, and a lot of times several every day. Now, one of the interesting thing is, a buddy and I, we took my camera and went out to the end of the island one evening to see if we could get a photograph, and we were met by security police that turned us around and told us to go back.
+It was during the Arab Israeli airlift in the Azores Islands. It's been so long; I don't remember the dates. I know it was in 1973.
+
+[02:27:58] Art Bell:  
+Okay.
+
+[02:27:59] Caller 13 (Stan):  
+And like I said, during the entire airlift, we had not less than one UFO, and a lot of times several every day. Now, one of the interesting thing is, a buddy and I, we took my camera and went out to the end of the island one evening to see if we could get a photograph, and we were met by security police that turned us around and told us to go back.
 
 [02:28:27] Art Bell:  
 And all right, I'm going to do a little bit of research on this. It's a very, very, very interesting story, and again, there should be a lot of records available. A lot of times, the information is good for the plucking if you know where and when. And now we do, so let's see what we can do. Fascinating, huh, Whitley?

@@ -29,7 +29,13 @@ Well, where are you?
 Thank you. I was about to say so. I'm Dean, calling from Tilbury, Ontario.
 
 [00:24:20] Art Bell:  
-Okay, Dean, right across the ditch from Detroit. Yes, welcome.
+Okay, Dean.
+
+[00:24:21] Caller 1 (Dean):  
+Right across the ditch from Detroit.
+
+[00:24:22] Art Bell:  
+Yes, welcome.
 
 [00:24:23] Caller 1 (Dean):  
 I think I've got the solution to your high voltage antenna problem.
@@ -194,10 +200,16 @@ Well, yeah, no, it's not that. It's due to the interaction of the magnetic field
 Okay.
 
 [00:33:58] Caller 4 (Ed):  
-But not much. But you don't feel much current.
+But not much. But you don't feel much current going through your body.
 
 [00:34:00] Art Bell:  
-But not a lot of current. No, it was enough to give me a fair of jolts.
+But not a lot of current. No.
+
+[00:34:01] Caller 4 (Ed):  
+Right.
+
+[00:34:02] Art Bell:  
+It was enough to give me a fair of jolts.
 
 [00:34:04] Caller 4 (Ed):  
 Yes. So if you were going to use that big loop antenna, which I've done in the past too with smaller loop antennas, what you need to do is at least have some sort of large scale blocking capacitor.
@@ -260,7 +272,7 @@ I'm calling from Cleveland, Ohio.
 You see, that's definitely east of the Rockies.
 
 [00:36:41] Caller 5:  
-Okay. What I wanted to call and tell you there was one more coincidence about the 9/11. You might even hear the score of the Yankees and the Baltimore Orioles game that day.
+Okay. What I wanted to call and tell you there was one more coincidence about the 9/11. Did you by chance hear the score of the Yankees and the Baltimore Orioles game that day?
 
 [00:36:52] Art Bell:  
 What was it?
@@ -914,7 +926,7 @@ They understood the concept of hyperspace, so they use that concept from physics
 Gosh, I thought it was Al Gore.
 
 [01:21:59] Michio Kaku:  
-Roger. No, I don't think so. It was a physicist who created the World Wide Web.
+Right. Gee. No, I don't think so. It was a physicist who created the World Wide Web.
 
 [01:22:10] Art Bell:  
 When we get back, I want to ask you one other pedestrian question having to do with an antenna that I did. I'm a ham radio operator, and I just created a gigantic antenna. It's a 1,000-foot loop, which has eight supports, large towers. I've got a 100-foot tower, so the highest point is 100 feet, and then I've got seven additional towers that are about 60 feet. And in circumference, it's about 1,000 feet on 2.5 acres.
@@ -1490,13 +1502,25 @@ And mosquitoes love a warmer climate. And in Africa, we are now seeing the sprea
 All right, well then, maybe this will fit in with that somehow or another. Again, from Science News, September 7th, Volume 162. The article is "Chimp Change," and it says, "Did an HIV-like virus ravage early chimps?" 2 million years ago, chimpanzees experienced a drastic loss of variability in certain genes that help them fight viruses. A new study reports widespread infection with an HIV-like virus may have pruned from the species individual chimps with some of these immunity genes. Now, as we know, the chimps are immune to HIV, and it may be that at one time on Earth, they're saying chimps were virtually wiped out, with the exception of the few who evolved with an immunity.
 
 [01:59:06] Michio Kaku:  
-Right. The same thing happened to humans. We suspect that about 500 years ago or so, there was a catastrophe that hit Europe that wiped out a huge chunk of the European population, leaving a good chunk of the population immune to certain diseases. You know, 1% of European people, 1% are totally immune to AIDS. They can be repeatedly infected. Certain prostitutes can be repeatedly infected, and they never come down.
+Right. The same thing happened to humans. We suspect that about 500 years ago or so, there was a catastrophe that hit Europe that wiped out a huge chunk of the European population, leaving a good chunk of the population immune to certain diseases. You know, 1% of European people, 1% are totally immune to AIDS. They can be repeatedly infected. Certain prostitutes can be repeatedly infected, and they
+
+[01:59:32] Art Bell:  
+That's right.
+
+[01:59:32] Michio Kaku:  
+Never come down.
 
 [01:59:33] Art Bell:  
-That is correct. Yes, we found out the reason why. In Africa, as well.
+That is correct. Yes.
+
+[01:59:35] Michio Kaku:  
+Right. We found out the reason why.
+
+[01:59:35] Art Bell:  
+In Africa. In Africa as well.
 
 [01:59:37] Michio Kaku:  
-We found out the reason why. These people are mutants. Their cells have no docking site for an HIV virus. A virus has to have a docking site on a cell to dock onto, like a space probe docking onto a satellite.
+Yeah, we found out the reason why. These people are mutants. Their cells have no docking site for an HIV virus. A virus has to have a docking site on a cell to dock onto, like a space probe docking onto a satellite.
 
 [01:59:50] Art Bell:  
 Right.
@@ -1640,7 +1664,25 @@ Okay. Good. My point is this: what really caught my attention is when you said, 
 Right.
 
 [02:13:42] Caller 8:  
-If a person wanted to invent something like that, but the laws of physics prevented them from doing so. By going outside of that, and you know, like not allowing the laws of physics to restrict them, it'd be possible that there's a lot of things that we could make manifest, except that the fact that we allow the laws of physics, which is really kind of like our understanding of the universe, to get in the way. It mean that they're there, right? That's the way we understand the universe and the way it works. Well, then maybe our laws of physics, you know, not to scrap all the laws, but perhaps maybe we can think out of the box and not allow laws of physics to.
+If a person wanted to invent something like that, but the laws of physics prevented them from doing so. By going outside of that, and you know, like not allowing the laws of physics to restrict them, it'd be possible that there's a lot of things that we could make manifest, except that the fact that we allow the laws of physics, which is really kind of like our understanding of the universe, to get in the way. It mean that they're there, right? That's the way we understand the universe and the way it works.
+
+[02:14:13] Michio Kaku:  
+Well, the-
+
+[02:14:13] Caller 8:  
+I'm saying that maybe
+
+[02:14:14] Michio Kaku:  
+Yeah.
+
+[02:14:14] Caller 8:  
+Our laws of physics, you know, not to scrap all the laws, but perhaps maybe we can think out of the box and not allow
+
+[02:14:20] Michio Kaku:  
+Mm-hmm.
+
+[02:14:21] Caller 8:  
+Laws of physics to-
 
 [02:14:21] Art Bell:  
 All right, all right, all right. But caller, thank you. Or put another way, let me read this very quickly. One paragraph email. I'd love to hear Dr. Kaku talk about his university, and if the great divide between science and the humanities is an entrenched aspect of life in that cultural institution, how much of a rejection of science is there? What kind of educational service is it if a university is not altogether agreed about the one world we all live in? Of course, there are different views to be had and examined concerning the real world, but we have to know what we are talking about. In other words, same world, don't we?

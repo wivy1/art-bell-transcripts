@@ -145,7 +145,13 @@ Yes, sir.
 I'd like to thank Congressman Hunter and Sensenbrenner and the others for standing up to the Senate and President Bush, who want to play what I think is Russian roulette with American security. He has gone against his FBI and the 9/11 Commission and wants to continue issuing these illegal matrícula cards and illegal driver's licenses. And I think someday, if unfortunately somebody brings a weapon to the ranch at Crawford, he'll probably be carrying in his pocket a matrícula card.
 
 [00:20:43] Art Bell:  
-Uh huh. Listen, I would very much like to talk to you about this. We're coming up on a break point here at the bottom of the hour, so I'm going to ask you to hold on. Would that be all right? All right. Stay right there. That is something I want to talk about. I can just imagine, boy, in the halls of the CIA and NSA, how this news of the intelligence change would have been received? Oh, you'd want to be on the fly on the wall for that one. Believe me, I'm sure a lot of people went absolutely through the roof. They're gonna what? That's my job. Nobody touches my area of intelligence, no siree, sir. From the high desert, the middle of the night. I'm Art Bell, and this is Coast to Coast AM.
+Uh huh. Listen, I would very much like to talk to you about this. We're coming up on a break point here at the bottom of the hour, so I'm going to ask you to hold on. Would that be all right?
+
+[00:20:52] Caller 3:  
+Okay, fine.
+
+[00:20:53] Art Bell:  
+All right. Stay right there. That is something I want to talk about. I can just imagine, boy, in the halls of the CIA and NSA, how this news of the intelligence change would have been received? Oh, you'd want to be on the fly on the wall for that one. Believe me, I'm sure a lot of people went absolutely through the roof. They're gonna what? That's my job. Nobody touches my area of intelligence, no siree, sir. From the high desert, the middle of the night. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:23:00] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -361,7 +367,7 @@ Yes.
 Yeah, and you guys talked about DNA coming from aliens,
 
 [00:35:16] Art Bell:  
-We- yes, he said something about that.
+We- yes, he said something about that. Mm-hmm.
 
 [00:35:19] Caller 7 (Tony):  
 Yeah, there's I've been reading a book called The Bible Code. You ever read by Michael Drosnin?
@@ -1500,12 +1506,12 @@ Yes,
 That was attributed to loss and to gain, to fertility as well as to planting, and moon worship is, oh, I would say connected to the changing of the form each month. It measures time, it signals the time of planting and harvesting of plants, especially for medicinal purposes as well as for magical. And of course, legend has it, you know, that when the witches pass from the physical plane, where they go to rest, is to the moon. The moon has always been the abode of the departed.
 
 [01:47:52] Art Bell:  
-Uh huh.
+Uh huh. Particularly-
 
 [01:47:53] Evelyn Paglini:  
-Particularly,
+As well as-
 
-[01:47:53] Art Bell:  
+[01:47:54] Art Bell:  
 Particularly the departed Paglinis.
 
 [01:47:58] Evelyn Paglini:  
@@ -2100,7 +2106,13 @@ Well, the threefold and the tenfold would never come back on you when you have j
 Okay, and also, should I-
 
 [02:20:25] Evelyn Paglini:  
-That's number one. Number two, if you're doing it something on a legal basis, there is a legal and justice package that could help you. That's a ritual.
+That's number one. Number two,
+
+[02:20:27] Caller 16:  
+Mm-hmm.
+
+[02:20:27] Evelyn Paglini:  
+If you're doing it something on a legal basis, there is a legal and justice package that could help you. That's a ritual.
 
 [02:20:34] Caller 16:  
 Right.
@@ -2415,7 +2427,13 @@ Well, you're referring to what?
 The election, day by day things. Or do you think there's a government psychic warfare going on?
 
 [02:39:33] Art Bell:  
-Okay. Oh, all right. Well, all right. How about phrasing the question this way? He implied that the American people aren't seeing something they should be seeing clearly, he implied the election or whatever all else. So again, it's sort of the same question. Implication being the government or some powerful organization is keeping the American people from seeing what they would otherwise see clearly. From his point of view,
+Okay. Oh, all right. Well, all right. How about phrasing the question this way? He implied that
+
+[02:39:41] Caller 20 (Chris):  
+Mm-hmm.
+
+[02:39:41] Art Bell:  
+The American people aren't seeing something they should be seeing clearly, he implied the election or whatever all else. So again, it's sort of the same question. Implication being the government or some powerful organization is keeping the American people from seeing what they would otherwise see clearly. From his point of view,
 
 [02:40:05] Evelyn Paglini:  
 I would have to agree, and that's why I love so much Coast to Coast because it brings out information that most people would not get elsewhere. So I would have to be in agreement. Yes.
@@ -2463,7 +2481,13 @@ I'm well aware that they've tried many, many, many things like that.
 Well, I thought that was very fascinating because very few people have heard of wind talkers, and he is one of the only three wind talkers left out of the 29 that served in World War II and in Korea. And I thought he'd be a great guy for you to interview on your show.
 
 [02:42:01] Art Bell:  
-Well, perhaps he would be. Thank you. No, I wasn't aware of that specifically. Certainly, I'm aware of wind talkers, but Evelyn, again, going back to it, you do think it was as I described the blood aspect of it.
+Well, perhaps he would be. Thank you. No, I wasn't aware of that specifically. Certainly, I'm aware of wind talkers, but Evelyn, again, going back to it, you do think it was as I described the blood
+
+[02:42:15] Evelyn Paglini:  
+Yes.
+
+[02:42:15] Art Bell:  
+Aspect of it.
 
 [02:42:16] Evelyn Paglini:  
 It is the blood sacrifice.

@@ -716,13 +716,28 @@ Yes, yes, we were able to do everything at the same time. Exactly.
 It was quite exciting, and as we real as we worked with this, Art, we realized that we could predict accurately for friends and loved ones. And it took a while before we really trusted this. We weren't quite sure what was going on, but we knew that we had a mission somehow. And through this process, we developed a divination system using the automatic writing, whereby we can access information from the Akashic records and higher higher realms.
 
 [00:54:37] Art Bell:  
-Well, that was going to be my next question. You used the word channeling, which I've always been a little suspicious of, channeling.
+Well, that was going to be my next question.
 
-[00:54:43] Art Bell:  
+[00:54:39] Jamison twin:  
+Mm-hmm.
+
+[00:54:39] Art Bell:  
+You used the word channeling, which I've always been a little suspicious of, channeling.
+
+[00:54:43] Jamison twin:  
+Mm-hmm.
+
+[00:54:44] Art Bell:  
 But it's just-it's another way of saying. In other words, I was about to ask you, where does the information coming is? Where is it coming from? You said the akashic records. What do you mean? Explain that to everybody.
 
 [00:54:59] Unknown Speaker 2:  
-Well, our actions and thoughts don't simply dissipate or disappear in any given lifetime. Right. They're recorded in the ethers of the universe, in what are called the akashic or etheric records. It's a band, an etheric band that surrounds the planet, and even one surrounds the galaxy, and it's a part of the spiritual being of creation. We can access it as psychics who do automatic writing. It's easiest to access through automatic writing.
+Well, our actions and thoughts don't simply dissipate or disappear in any given lifetime.
+
+[00:55:05] Art Bell:  
+Right.
+
+[00:55:06] Unknown Speaker 2:  
+They're recorded in the ethers of the universe, in what are called the akashic or etheric records. It's a band, an etheric band that surrounds the planet, and even one surrounds the galaxy, and it's a part of the spiritual being of creation. We can access it as psychics who do automatic writing. It's easiest to access through automatic writing.
 
 [00:55:32] Art Bell:  
 Why?
@@ -2436,8 +2451,17 @@ Marty. Oh well.
 [02:07:26] Art Bell:  
 No, I think it's May 5th.
 
+[02:07:28] Jamison twin:  
+Aha.
+
 [02:07:30] Art Bell:  
-Pretty sure that's the date of alignment. Wow. May 5th of 2000. West of the Rockies, you're on the air with the Jamison twins. Hello.
+Pretty sure that's the date of alignment.
+
+[02:07:32] Jamison twin:  
+Wow.
+
+[02:07:32] Art Bell:  
+May 5th of 2000. West of the Rockies, you're on the air with the Jamison twins. Hello.
 
 [02:07:38] Caller 28 (James):  
 Hi, Art. How you doing?
@@ -2746,13 +2770,19 @@ First-time caller, myself.
 Okay.
 
 [02:21:32] Caller 32 (Mick):  
-I've been listening to you for about oh five years, and I've enjoyed every minute of your whole program, the whole thing.
+I've been listening to you for about oh five years, and I've enjoyed every minute of your whole program,
+
+[02:21:37] Art Bell:  
+Well, thank you.
+
+[02:21:38] Caller 32 (Mick):  
+The whole thing.
 
 [02:21:39] Art Bell:  
 Thank you.
 
 [02:21:39] Caller 32 (Mick):  
-And I'm twin psychics.
+And them, them twin psychics?
 
 [02:21:42] Art Bell:  
 Yes.
@@ -2848,16 +2878,16 @@ Anyways, and it just these things. 'Cause these groups kind of disguise themselv
 Mm-hmm.
 
 [02:24:39] Caller 33 (Joe):  
-And people really just need to be educated. I think to what they're getting themselves into and what they're being subjected
+And people really just need to be educated. I think to what they're getting themselves into and what they're being subjected to.
 
 [02:24:45] Art Bell:  
 Well,
 
 [02:24:46] Caller 33 (Joe):  
-It's kind of a big topic. I can't mention anything. But well, then
+It's kind of a vague topic if I can't mention anything, but-
 
-[02:24:52] Art Bell:  
-I can't help you.
+[02:24:51] Art Bell:  
+Well, then I can't help you.
 
 [02:24:53] Caller 33 (Joe):  
 Right. Also wanted to mention one other thing. I work at a bookstore.
@@ -3052,10 +3082,10 @@ And one other thing, Art.
 Yes.
 
 [02:32:05] Caller 36 (Craig):  
-I wondered. God, it's probably about a year and a half, two years ago now. But there was a incident where a guy in Washington had come across what he believed was a alien vehicle. Remember, it attacked his dog, and I never heard an update on anything on that. If anything happened, well,
+I wondered. God, it's probably about a year and a half, two years ago now. But there was a incident where a guy in Washington had come across what he believed was a alien vehicle. Remember, it attacked his dog, and I never heard an update on anything on that. If anything happened-
 
-[02:32:20] Art Bell:  
-You're going to get one.
+[02:32:19] Art Bell:  
+Well, you're going to get one.
 
 [02:32:21] Caller 36 (Craig):  
 All right. Oh, great.
@@ -3073,7 +3103,10 @@ And they would like to do an update, so you can be assured that it will be comin
 Great. I'll be listening.
 
 [02:32:32] Art Bell:  
-All right. Take care. Thanks.
+All right. Take care.
+
+[02:32:33] Caller 36 (Craig):  
+Thanks.
 
 [02:32:34] Art Bell:  
 East of the Rockies, you're on the air.

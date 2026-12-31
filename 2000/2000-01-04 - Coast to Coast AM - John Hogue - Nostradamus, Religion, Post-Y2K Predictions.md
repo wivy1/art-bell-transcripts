@@ -376,10 +376,22 @@ And I studied thoroughly the early church, and
 I believe there is a very great deal of support for that.
 
 [00:32:42] Caller 3:  
-There isn't, though. See, the thing is, is that okay? They mention a lot of times Origen. Origen. He was a Greek father, but he did not teach reincarnation. He taught the preexistence of the human soul, and he said that we existed in a heavenly realm before we came to earth, and we fell and we came to earth, but he did not teach reincarnation. In fact, he didn't.
+There isn't, though. See, the thing is, is that okay? They mention a lot of times Origen. Origen. He was a Greek father, but he did not teach reincarnation. He taught the preexistence of the human soul, and he said that we existed in a heavenly realm before we came to earth.
+
+[00:32:59] Art Bell:  
+Okay.
+
+[00:32:59] Caller 3:  
+And we fell and we came to earth, but he did not teach reincarnation. In fact, he didn't.
 
 [00:33:03] Art Bell:  
-Well, you know, I don't think anybody is going to challenge your belief. And what you believe is what you believe. Now, if somebody believes in reincarnation, it's not exactly your job to talk them out of it. But it was. There was. There was a very large council vote about reincarnation.
+Well, you know, I don't think anybody is going to take- challenge your belief.
+
+[00:33:07] Caller 3:  
+Mm-hmm.
+
+[00:33:08] Art Bell:  
+And what you believe is what you believe. Now, if somebody believes in reincarnation, it's not exactly your job to talk them out of it. But it was. There was. There was a very large council vote about reincarnation.
 
 [00:33:23] Caller 3:  
 I know the Council of Nicaea, and that's.
@@ -1504,7 +1516,7 @@ There was a lot of the Jews were ridiculously meticulous about transcription. I 
 Oh yes, I know. But are you aware that a lot of apocalyptic literature has? I've had Jewish scholars tell me that a lot of it is based on Zoroastrian ideas of a Armageddonic Armageddon experience.
 
 [02:13:59] Caller 5:  
-Well, some of the older books that may actually be may actually contain may actually be even from even older books. I mean, like pre-diluvian stuff, even at least contain references to that stuff. I mean, there's truth in all kinds of places. If people, if all religions didn't contain some amount of truth, no one would pay attention to them.
+Well, some of the older books in the Bible may actually be may actually contain may actually be even from even older books. I mean, like pre-diluvian stuff, even at least contain references to that stuff. I mean, there's truth in all kinds of places. If people, if all religions didn't contain some amount of truth, no one would pay attention to them.
 
 [02:14:23] John Hogue:  
 Well, they do. This we can agree on. But I'm saying that you're just the dogma just holds fragments of it. It does not hold the inflections.
@@ -1567,7 +1579,13 @@ Yes. Why does God have to be? Mr. Response now.
 Okay. We'll think about it. Anyway, you had a question about Nostradamus.
 
 [02:15:56] Caller 5:  
-Yeah. Well. Well. Okay. Moving on. Are you? You're at least familiar with? And I haven't bumped into a lot of people that know about this, but I saw it on the History Channel. The business of in what the Allies did in before we got involved in the World War II.
+Yeah. Well. Well. Okay. Moving on. Are you? You're at least familiar with? And I haven't bumped into a lot of people that know about this, but I saw it on the History Channel. The business of in what the Allies did in-
+
+[02:16:09] John Hogue:  
+Oh, you're talking-
+
+[02:16:10] Caller 5:  
+Before we got involved in the World War II?
 
 [02:16:12] John Hogue:  
 De Wohl and Karl Ernst Krafft. Yes, Karl Ernst Krafft was the Nazi astrologer, Swiss German fellow who worked for Goebbels. There are about six entries in Goebbels' diaries about using Nostradamus as propaganda, and Louis de Wohl was Churchill's counter propagandist. The irony about it is that the first fellow from the German side was actually sincere about the other man wasn't so sincere. And it could very well be that Nostradamus's warning to his countrymen was used against them in World War II. A good argument for why he was so obscure. So that wouldn't have happened.

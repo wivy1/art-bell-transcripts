@@ -937,10 +937,22 @@ Ah, yes, ma'am. Hold on a minute. I can try to switch to the actual phone. Give 
 Oh yeah, never call unless you are on an actual phone.
 
 [00:56:15] Caller 10 (Jason):  
-Do I sound better now?
+Do I sound- do I sound better now?
 
 [00:56:17] Art Bell:  
-Oh my God, yes. Okay. See, let that be a lesson for all of you. Don't call me that way. You don't want to sound that way. You want to sound this way. Proceed.
+Oh my God, yes.
+
+[00:56:19] Caller 10 (Jason):  
+Okay.
+
+[00:56:20] Art Bell:  
+See, let that be a-
+
+[00:56:21] Caller 10 (Jason):  
+All right.
+
+[00:56:21] Art Bell:  
+Lesson for all of you. Don't call me that way. You don't want to sound that way. You want to sound this way. Proceed.
 
 [00:56:27] Caller 10 (Jason):  
 Okay. Basically, I want to say I'm a huge skeptic when it comes to ghosts, aliens, and all of that stuff.
@@ -1243,10 +1255,16 @@ I thought this is international.
 Ah, it is outside of North America, Larry.
 
 [01:09:40] Caller 13 (Larry):  
-Oh, come on! Can I just tell you?
+Oh, come on! Can I just tell you-
 
 [01:09:43] Art Bell:  
-Yeah, you know, I mean, if you've been trying to get through since '98, but I, you know, you break a rule like this, and you know, it's a slippery slope. But go on.
+Yeah.
+
+[01:09:44] Caller 13 (Larry):  
+Story?
+
+[01:09:44] Art Bell:  
+You know, I mean, if you've been trying to get through since '98, but I, you know, you break a rule like this, and you know, it's a slippery slope. But go on.
 
 [01:09:51] Caller 13 (Larry):  
 The other one didn't work on Skype. Okay. What I want you to elaborate, though, is two stories. Both of them were with you. Probably two of the greatest stories I've ever heard. I remember years ago when a woman called in on the line, and she was called in. She was driving through an intersection, and she was looking back at her kids, and that they were looking back. The husband was driving. Her kids were in the back seat.

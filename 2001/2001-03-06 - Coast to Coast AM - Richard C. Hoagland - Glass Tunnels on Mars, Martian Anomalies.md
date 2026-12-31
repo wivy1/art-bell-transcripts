@@ -289,22 +289,28 @@ Even though, of course, we found this thing first, and you know, we're not going
 I'll buy it. I'll buy it.
 
 [00:20:44] Richard C. Hoagland:  
-What? That we didn't all find this stuff before.
+What? That we didn't all find this stuff before and that they-
 
 [00:20:46] Art Bell:  
-No, no, no, no, no, no. I'll buy when they say we've got to go to Mars. I mean, I don't care what gets them there.
+No, no, no, no, no, no. I'll buy when they say we've got to go to Mars. I mean,
+
+[00:20:49] Richard C. Hoagland:  
+No. No, but the point is-
+
+[00:20:49] Art Bell:  
+I don't care what gets them there.
 
 [00:20:51] Richard C. Hoagland:  
-Were they keeping it secret before? And it's all a lie. It's all a clever propaganda to get out from the problem.
+Were they keeping it secret before? And it's all a lie. It's all a clever propaganda to get out from the problem
 
 [00:20:59] Art Bell:  
-I know,
+Yeah, I know, I know. I know, I know.
 
 [00:21:00] Richard C. Hoagland:  
-I know, sitting on it for all these years.
+Of sitting on it for all these years.
 
-[00:21:02] Art Bell:  
-I know, but I don't care. I want to go to Mars.
+[00:21:01] Art Bell:  
+I know, I know, but I don't care. I want to go to Mars.
 
 [00:21:04] Richard C. Hoagland:  
 Well, I do care because that's part of the constitutional problem we have. Unless government is accountable to its citizens, if they can get away with everything, and look what they're heaping on the former president.
@@ -418,10 +424,22 @@ One other thing to consider, Richard, John Glenn, Senator Glenn, would have had 
 Well, we're going to find out.
 
 [00:25:12] Art Bell:  
-Oh, he would have had script approval. Well, I guarantee if he didn't want to say that, there's no way in hell.
+Oh, he would have had script approval.
+
+[00:25:13] Richard C. Hoagland:  
+Well, we're-
+
+[00:25:13] Art Bell:  
+I guarantee if he didn't want to say that, there's no way in hell.
 
 [00:25:16] Richard C. Hoagland:  
-Oh, no, no, no, no! I totally agree. It may have been say it this way or say it that way, but if he didn't want to do it, they couldn't have made him do it.
+Oh, no, no, no, no! I totally agree. It may have been say it this way or say it that way,
+
+[00:25:22] Art Bell:  
+Yeah.
+
+[00:25:22] Richard C. Hoagland:  
+But if he didn't want to do it, they couldn't have made him do it.
 
 [00:25:24] Art Bell:  
 Of course, right.
@@ -1063,10 +1081,22 @@ Well, that's-
 They're no longer here, are they?
 
 [00:51:29] Art Bell:  
-That's very probable, actually. Oh, I see what you're saying. Me?
+That's very probable, actually. Oh, you're-
+
+[00:51:31] Richard C. Hoagland:  
+Well-
+
+[00:51:32] Art Bell:  
+Oh, I see what you're saying.
+
+[00:51:33] Richard C. Hoagland:  
+See?
+
+[00:51:34] Art Bell:  
+Yes.
 
 [00:51:34] Richard C. Hoagland:  
-Yes. So, if Mars not only had a flourishing biosphere and intelligence producing artifacts, but suppose it had a long, complicated history like Earth, which of course we don't know about yet because we haven't landed, and part of that history had a, you know, paleontological record like the dinosaurs. Except, how would it look on Mars? Remember, Mars is a diminutive planet.
+So, if Mars not only had a flourishing biosphere and intelligence producing artifacts, but suppose it had a long, complicated history like Earth, which of course we don't know about yet because we haven't landed, and part of that history had a, you know, paleontological record like the dinosaurs. Except, how would it look on Mars? Remember, Mars is a diminutive planet.
 
 [00:51:58] Art Bell:  
 All right, I might be willing to buy this.
@@ -1096,7 +1126,7 @@ Yeah, unless it pokes through. I mean, you know, worms. When you water your lawn
 Right.
 
 [00:52:44] Richard C. Hoagland:  
-No, anything on Mars.
+There's no anything on Mars now, so-
 
 [00:52:45] Art Bell:  
 Well, that would encourage beings like ourselves to go underground.
@@ -1147,7 +1177,19 @@ Well, you know, Richard, I'm in communication with Sir Arthur Clarke, and he's i
 Well, I have a channel separately, and I don't want to upstage anything you have in the works. But this is important enough, and I have a long enough relationship that I am in the process, the next few days, going to try to get some clarification of the most important ambiguity in his very strong statement, which is: Are you talking current large life or past large life?
 
 [00:55:40] Art Bell:  
-No, you go right. I suggested this to you a few days ago on the phone. I said you go ahead and communicate directly with him or whatever channel you've got. So I think that's a really good idea.
+No, you go right. I suggested this to you a few days ago on the phone. I said you go ahead and communicate directly with him or
+
+[00:55:45] Richard C. Hoagland:  
+I will, Art.
+
+[00:55:46] Art Bell:  
+Whatever channel you've got. So I think
+
+[00:55:47] Richard C. Hoagland:  
+We will let everyone-
+
+[00:55:47] Art Bell:  
+That's a really good idea.
 
 [00:55:48] Richard C. Hoagland:  
 We'll let everyone know what we find out. But see, this raises a lot of other implications that I'm sure that most people listening to us tonight and thinking that we have both gone completely off the beam are going to think about because they don't have the background, the database. And I'll put it very succinctly: If Arthur C. Clarke, my dear friend of 30 plus years, is actually saying large forms of life on Mars tonight, that raises a profound problem for the environment of Mars that exists there tonight. That NASA has given us over the last 40 years with all these separate missions, and unless we resolve that ambiguity, it's going to remain in the air. And if you go to our website, if you go to `enterprisemission.com`, you will scan down. The second item on the main page is an item we call "Sir Arthur Raises the Ante." We have a very full article with lots of references and graphs and pictures and background, tracking basically the history of Mars that we think we know, à la NASA, versus the Mars that would have to exist if Arthur's talking about big life forms there tonight.
@@ -1345,16 +1387,22 @@ Yes.
 So if they were anticipating 30 plus years ago that it would take a generation or more to change fear and xenophobia and loathing and all kinds of adverse reactions to the discovery that the human race is not alone. In fact, the human race may not even be intrinsic to this planet, but a transplant from someplace else, i.e. Mars. We are now at the end of that projected 20 plus years, and that's where I come back to this idea that there is a timetable of disclosure, and I come back to the fact that my dear friend Arthur and this genius that he hooked up with, Stanley Kubrick, who I've been researching feverishly for the new book, the follow-on to Monuments, because we're looking at the saga of 2001. Why did they pick 2001 for when we would make contact, when it would suddenly strike the human race?
 
 [01:10:00] Art Bell:  
-Well, because then it probably seemed far enough away to pick,
+Well, because
+
+[01:10:00] Richard C. Hoagland:  
+Because maybe-
+
+[01:10:01] Art Bell:  
+Then it probably seemed far enough away to pick.
 
 [01:10:03] Richard C. Hoagland:  
 Or maybe that was part of the plan.
 
 [01:10:07] Art Bell:  
-Well, maybe.
+Well, maybe. Uh, some-
 
 [01:10:08] Richard C. Hoagland:  
-Some comments are part of the plan.
+And Arthur's comments are part of the plan.
 
 [01:10:12] Art Bell:  
 Richard, Bill in Kauai, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they, you said glass, couldn't they as easily be ice with that kind of reflectivity?
@@ -1366,7 +1414,13 @@ Well, the problem with ice is you have to look at where they're located. They're
 Yes,
 
 [01:10:57] Richard C. Hoagland:  
-You're not going to get ice once it melts. It's a good idea, but no cigar. No, the reason I pick glass- I mean, I didn't pick glass just out of you know thin air. If you look at the pictures, you'll see that they're translucent. What happens to glass in a desert, Art? If you start out with nice clear glass, what happens in a desert?
+You're not going to get ice once it melts. It's a good idea, but no cigar.
+
+[01:11:01] Art Bell:  
+Okay.
+
+[01:11:01] Richard C. Hoagland:  
+No, the reason I pick glass- I mean, I didn't pick glass just out of you know thin air. If you look at the pictures, you'll see that they're translucent. What happens to glass in a desert, Art? If you start out with nice clear glass, what happens in a desert?
 
 [01:11:15] Art Bell:  
 Well, with the wind and with the sand blowing, of course, it gets scoured up.

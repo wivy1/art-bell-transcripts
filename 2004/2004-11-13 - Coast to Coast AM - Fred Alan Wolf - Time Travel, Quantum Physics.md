@@ -580,7 +580,7 @@ Oh, professor, you're really my kind of guy. You really are. So you're saying wi
 We will, we will be time traveling using these kinds of devices. We'll probably start off very small, just like in
 
 [01:02:45] Art Bell:  
-Keyword device. I was prepared. You were saying that, or agreeing that time is an artifact of consciousness. So I was sort of ready for you to be saying the only way we're ever going to travel in time is with some mental exercise. That's what I thought you were going to say, but you
+Keyword device. I was prepared. You were saying that, or agreeing that time is an artifact of consciousness. So I was sort of ready for you to be saying the only way we're ever going to travel in time is with some mental exercise. That's what I thought you were going to say, but you used-
 
 [01:03:03] Fred Alan Wolf:  
 That we can do now.
@@ -589,7 +589,7 @@ That we can do now.
 You use the word device.
 
 [01:03:06] Fred Alan Wolf:  
-Yeah, no. Now I'm talking. I, you see, I'm just like you. I'm excited about technology, and I although I'm very much into the spiritual idea of what time travel is all about, and I certainly will be happy to talk about The Yoga of Time Travel, which is my latest book, which is just great.
+Yeah, no. Now I'm talking. I, you see, I'm just like you. I'm excited about technology, and I although I'm very much into the spiritual idea of what time travel is all about, and I certainly will be happy to talk about The Yoga of Time Travel, which is my latest book, which has just come out.
 
 [01:03:22] Art Bell:  
 We'll get to that. But you do believe a device-
@@ -1396,10 +1396,22 @@ I think, Professor, that I agree with you. And so my question would be, when do 
 It's happening now, Art. As far as I can tell, it's happening now. The reason I'm saying this is the fact that the current trend in physics today, in papers today, is leading into a more abstract, less material-based worldview than was even conceivable 20 years ago. There are Nobel laureates in physics today who made remarkable discoveries in weak- in electroweak theory, people like Sheldon Glashow, and there that have confessed that these new ways of thinking that are being developed today-we call it string theory or membrane theory. There's many different languages for it. These guys are confessing we don't understand what you new physicists are doing. You're coming up with ideas that have no experimental verifiable ability at all, and yet they seem to be providing a basis for what we call reality. As we peer into that more deeply, and we begin to try to unite all the fields, we're going to find that this is my prediction. This is what I see happening. We're going to find that it's one part of the equation that's missing, which is called consciousness, and this is where you know I see is inevitable. I'm not the only one thinking this way. There are a number of physicists that are thinking like this. Roger Penrose, who's written a number of books about this, is thinking this way. Brian Josephson, a Nobel laureate, is thinking this way. Even Stephen Hawking is beginning to think a little bit more about information and its respectful place in the physics community.
 
 [01:58:10] Art Bell:  
-Professor, there's work going on at Princeton, yes, consciousness work. There is. There was.
+Professor, there's work going on at Princeton, right?
+
+[01:58:14] Fred Alan Wolf:  
+Yes.
+
+[01:58:15] Art Bell:  
+Consciousness work.
+
+[01:58:17] Fred Alan Wolf:  
+There is.
+
+[01:58:17] Art Bell:  
+They have these-
 
 [01:58:18] Fred Alan Wolf:  
-There has been. I'm not sure what's going on right now. I haven't kept up.
+There was. There has been. I'm not sure what's going on right now. I haven't kept up.
 
 [01:58:20] Art Bell:  
 Whatever. Anyway, they had or have computers scattered around the globe. They call eggs that report back to Mama Computer, Princeton, and they've discovered this correlation between world events like 9/11 and these sudden spikes in non-random activity of these so-called eggs, computers planted in different physical locations, and that would seem to me a place where physics and science and metaphysics are colliding and discovering each other, perhaps.
@@ -1708,13 +1720,13 @@ But if it was created,
 The whole point is you can't travel back in time to a point where the time machine doesn't exist.
 
 [02:25:14] Caller 11 (Keith):  
-Okay.
+Hmm. Okay. I was going to say-
 
 [02:25:16] Fred Alan Wolf:  
 Also, the future can't come back to now if we don't have a time machine now.
 
 [02:25:20] Caller 11 (Keith):  
-Yeah, I was going to say also as my comment be a perfect opportunity for the perfect crime or robbery.
+Oh yeah, I was going to say also as my comment, be a perfect opportunity for the perfect crime or robbery. Yeah.
 
 [02:25:26] Fred Alan Wolf:  
 What I'm trying to point out to you, I hear you very well. Is that all these really bizarre paradoxes that your mind is going to come up with, which tells you time travel is impossible? Read how it's possible before you dismiss your impossibility. Read what physicists are saying about it, and you can read me. You can read David Deutsch. You can read the Scientific American. You can read any different number of sources before you dismiss all of the problems that I'm sure your creative mind is going to come up with, because it is possible.
@@ -1729,7 +1741,19 @@ What would he do?
 Some sort of crime. I mean, I, you know, it popped into his little mind right away, and he just poured it out to us. Well, we'll go and we'll get some inside stock information, or we'll go back and take a whole bunch of cash or diamonds.
 
 [02:26:35] Fred Alan Wolf:  
-And indeed, he will enter a parallel world different from the world he left. The price you pay of committing a crime that didn't exist in the past before is that you get split off from the universe you came from. Believe it, you're gone.
+And indeed, he will enter a parallel world different from the world he left. The price you pay of committing a crime that didn't exist in the past before-
+
+[02:26:44] Art Bell:  
+Yeah.
+
+[02:26:45] Fred Alan Wolf:  
+Is that you get split off from the universe you came from.
+
+[02:26:47] Art Bell:  
+Maybe-
+
+[02:26:47] Fred Alan Wolf:  
+You leave it, you're gone.
 
 [02:26:48] Art Bell:  
 And maybe the cosmic justice would be if Rod Serling lives on that the universe in which he arrives. Well, hell, there's diamonds littering the whole earth.

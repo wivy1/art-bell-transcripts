@@ -205,7 +205,13 @@ Angels. Yes, I think. Well, what came to my mind when you were talking about tha
 Exactly.
 
 [00:20:22] John Ronner:  
-To me, mankind is in, or humankind is in, a stormy adolescence right now. We've had a long childhood stretching out for thousands, even you might argue, hundreds of thousands of years. We're in a stormy adolescence, and I think we're headed toward a more mellow adulthood shortly. And we shouldn't we shouldn't be too discouraged by the. I think Shakti Gawain pointed out that, you know, you can look at all this turbulence one way. You can be distressed by it and say, "Oh, this is terrible. The world's going to hell in a handbasket," and that's the usual way that people look at it. Or you can take the positive look and say that, well, we're kind of working out our problems and you don't do that without a little bit of dislocation.
+To me, mankind is in, or humankind is in, a stormy adolescence right now. We've had a long childhood stretching out for thousands, even you might argue, hundreds of thousands of years. We're in a stormy adolescence, and I think we're headed toward a more mellow adulthood shortly. And we shouldn't we shouldn't be too discouraged by the. I think Shakti Gawain pointed out that, you know, you can look at all this turbulence one way. You can be distressed by it and say, "Oh, this is terrible. The world's going to hell in a handbasket," and that's the usual way that people look at it.
+
+[00:20:53] Art Bell:  
+Sure.
+
+[00:20:53] John Ronner:  
+Or you can take the positive look and say that, well, we're kind of working out our problems and you don't do that without a little bit of dislocation.
 
 And as far as angels, the way to relate angels to this, I would say that one of the ways that our society is in tremendous flux is that materialism as a philosophy, this idea that the physical is all there is, is rapidly fading as the major the dominant belief of the intellectual elite of our culture. They're rapidly shedding this for reasons we just went into in the last segment. A lot of people are coming around to the idea that well, just take a look at the climate today.
 
@@ -729,7 +735,7 @@ Okay.
 This happened when I was around 16 years old.
 
 [01:15:47] John Ronner:  
-Huh.
+Uh-huh.
 
 [01:15:47] Caller 3:  
 I dropped out of high school, and I was kind of at my wits' end. And this was back quite some time, and this was on the East Coast. And I was going to this store every night that had bay windows and had a big turntable in one of the windows, and a bunch of guns on there, and I kept eyeing them, and I came to the conclusion that I was going to break the window and steal a gun, and I was going to do some robberies.
@@ -980,7 +986,13 @@ They did, yes.
 [01:33:25] John Ronner:  
 And to be Saddam Hussein, this is just speculation. And you're having a life review, and suddenly you are aware on an intimate, empathetic level of every tiny bit of suffering that you have caused to everybody, and you're seeing it, you're feeling it from their heart. That would be quite a hellish experience.
 
-As a matter of fact, near-death experiencers going through the tunnel phase. You know, first you have the out-of-body phase, and they tunnel through this dark passageway on their way to the world of light. Sometimes they have reported kind of looking to the side of the tunnel, so to speak, and seeing a drab, a gray zone around the earth, peopled with numberless spirits, kind of shuffling around, looking sad, weighted down, burdened, almost as if everybody's. Each person has his own problem. Some people shell shocked by a violent death and not realizing they're dead. Others running addictions that they ran in physical life and never dealt with, and maybe alcoholics hanging around a bar trying to vicariously get the pleasure of the alcohol and so on.
+As a matter of fact, near-death experiencers going through the tunnel phase. You know, first you have the out-of-body phase, and they tunnel through this dark passageway on their way to the world of light.
+
+[01:33:52] Art Bell:  
+Right.
+
+[01:33:53] John Ronner:  
+Sometimes they have reported kind of looking to the side of the tunnel, so to speak, and seeing a drab, a gray zone around the earth, peopled with numberless spirits, kind of shuffling around, looking sad, weighted down, burdened, almost as if everybody's. Each person has his own problem. Some people shell shocked by a violent death and not realizing they're dead. Others running addictions that they ran in physical life and never dealt with, and maybe alcoholics hanging around a bar trying to vicariously get the pleasure of the alcohol and so on.
 
 There was, I remember in particular one instance where a lady who had a near-death experience noticed in this gray zone on her way to the light, she noticed a young businessman kind of walking down the street, and he was in the flesh, you know, alive.
 

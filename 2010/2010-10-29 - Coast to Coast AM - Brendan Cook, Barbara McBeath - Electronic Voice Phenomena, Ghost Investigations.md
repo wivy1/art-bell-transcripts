@@ -348,13 +348,22 @@ Yes, very much. I would think it would be a real hell on earth being stuck here.
 And I, you know, I've always kind of wondered that if that is, you know, really the Christian version of purgatory, is that what we're recording? Then again, that's something I just-I don't know how you'd ever be able to answer that.
 
 [00:30:57] Art Bell:  
-I don't either. If you could have a dialogue with them, you might be able to get such questions answered, as in, "Where are you? What did? What is it like? Where you are?" And you get little snatches of that. I mean, I can recall voices saying, "It's so cold here," or "I'm so cold."
+I don't either. If you could have a dialogue with them, you might be able to get such questions answered, as in, "Where are you? What did? What is it like? Where you are?" And you get little snatches of that. I mean, I can recall voices saying, "It's so cold here."
+
+[00:31:16] Brendan Cook:  
+Yep.
+
+[00:31:16] Art Bell:  
+Or "I'm so cold."
+
+[00:31:17] Brendan Cook:  
+Yeah.
 
 [00:31:18] Barbara McBeath:  
-Okay.
+Mm-hmm.
 
 [00:31:18] Art Bell:  
-All right.
+Yeah. Okay. All right.
 
 [00:31:22] Barbara McBeath:  
 You know, and another thing about EVP is not everyone will hear the same thing. There's some of the voices on that we're playing tonight that I hear something completely different, you know. So, but the thing is that there is a voice there that should not be.
@@ -654,7 +663,13 @@ I don't know.
 It's just.
 
 [00:48:56] Brendan Cook:  
-I guess to help me out because I was kind of wondering what it said. Also.
+I guess to help me out because I was kind of wondering-
+
+[00:49:00] Art Bell:  
+Oh, I see.
+
+[00:49:00] Brendan Cook:  
+What it said also.
 
 [00:49:02] Art Bell:  
 All right. Well, you finally came up with "I'm gone." I can't. I can't say that I heard that at all.
@@ -723,7 +738,7 @@ They don't know who he is. This area used to be now. The hotel used to have. Wha
 I'm not sure.
 
 [00:52:19] Barbara McBeath:  
-They it was kind of a bad part of town at one time.
+There was kind of a bad part of town at one time.
 
 [00:52:25] Brendan Cook:  
 A brothel is what you're looking for?
@@ -1926,7 +1941,13 @@ Yeah, that's kind of how I took it.
 Well, okay, we're getting a lot of very individual comments on these recordings. I'm hoping to get some more generalized comments about what you think of the whole EVP recording thing. I mean, do you think we're you know somebody here is on crack, or do you think there's really something to it? And if so, what do you think it is? Do you think we're actually hearing voices from the other side? Jason in Santa Rosa, California? Hi, you're on the air.
 
 [02:10:30] Caller 5 (Jason):  
-Hi, hi, Brendan. Hi Barbara. Hi, hello, Art.
+Hi, hi, Brendan. Hi, Barbara. Hi,
+
+[02:10:35] Barbara McBeath:  
+Hello.
+
+[02:10:35] Caller 5 (Jason):  
+Art.
 
 [02:10:36] Art Bell:  
 Hi.
@@ -1941,10 +1962,16 @@ Come on.
 All right, I'll get to my question. My question is: Do you think there's a connection between the ETs and what you're hearing? Is there? Maybe it's the same frequency. Maybe there's third dimensions. There's fourth dimensions. There's different dimensions, and I don't know if you listen to David Icke or David Wilcock or any of these people that talk about this, that we have reptilians, we have different dimensions. I mean, that's what this is based on. I think it's -
 
 [02:11:26] Art Bell:  
-Well.
+Well, maybe-
 
 [02:11:26] Caller 5 (Jason):  
-Maybe, maybe you've seen UFOs through the night vision goggles, right? Art?
+Is there-
+
+[02:11:28] Art Bell:  
+Maybe-
+
+[02:11:28] Caller 5 (Jason):  
+There's- You've seen UFOs through the night vision goggles, right? Art?
 
 [02:11:35] Art Bell:  
 No, that's George. I've seen a UFO twice with just my plain old eyes. So, you know, the alien question, I suppose, is legitimate. In other words, could it be non-human?
@@ -2199,7 +2226,13 @@ Great. I'm calling about your question about why is it that it only gets recorde
 That's possible.
 
 [02:30:57] Caller 11 (Connie):  
-About the you know needing lips, tongue, muscle. We only use all that for the actual phonetics, the actual sound, but we have the vibration and everything, and the vocal cords. And if you look at cancer patients who have had surgery, you know, on the trachea, and they have that box that takes the vibrations, and you can hear what they're saying. I mean, if you take all of that, then they don't actually need muscle tone because after all the time that they've been dead, they've had time to practice, they've had time to figure out how they could use their energy to make actual, you know, the phonetic sounds with vibration they already have.
+About the you know needing lips, tongue, muscle. We only use all that for the actual phonetics, the actual sound, but we have the vibration and everything, and the vocal cords. And if you look at cancer patients who have had surgery, you know, on the trachea, and they have that box that takes the vibrations-
+
+[02:31:14] Art Bell:  
+Right.
+
+[02:31:15] Caller 11 (Connie):  
+And you can hear what they're saying. I mean, if you take all of that, then they don't actually need muscle tone because after all the time that they've been dead, they've had time to practice, they've had time to figure out how they could use their energy to make actual, you know, the phonetic sounds with vibration they already have.
 
 [02:31:35] Art Bell:  
 Just one question. Just one question. How did the crying baby figure all that out?

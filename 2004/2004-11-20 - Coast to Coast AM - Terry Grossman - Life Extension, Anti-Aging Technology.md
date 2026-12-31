@@ -1340,10 +1340,10 @@ Wouldn't people freak out? I mean, wouldn't they all of a sudden adopt this neve
 Well, I'd like to be there to try to deal with that problem. But I don't think so.
 
 [01:54:27] Art Bell:  
-Yes, I hear you. All right. Well, all right. But you think his figures are based on models?
+Yes, I hear you. All right. Well, all right. But you think his figures are based on-
 
-[01:54:35] Terry Grossman:  
-Those are the models that I've heard of. Now it may be what we're not taking into account here, and what these mathematical models are not taking into account is that technology is not just going to allow people to live longer. Technology is also going to allow people to maybe reduce the likelihood of these accidents and to make the world a safer place. So there's all sorts of things that we're not taking into account. We're basing these statistics on today's world and maybe even today's response to these dangers. So these may change in tandem with our technological advancement that will allow us to live longer.
+[01:54:34] Terry Grossman:  
+Those are the models. Those are the models that I've heard of. Now it may be what we're not taking into account here, and what these mathematical models are not taking into account is that technology is not just going to allow people to live longer. Technology is also going to allow people to maybe reduce the likelihood of these accidents and to make the world a safer place. So there's all sorts of things that we're not taking into account. We're basing these statistics on today's world and maybe even today's response to these dangers. So these may change in tandem with our technological advancement that will allow us to live longer.
 
 [01:55:14] Art Bell:  
 All right. Number two from Joel is as follows: Is it possible that currently unknown adverse medical conditions could occur in the age group of 200 years of age and older? For example, I doubt there was much occurrence of Alzheimer's disease 500 years ago, because very few people ever lived long enough to get it. So his question is a very interesting one. In other words, there might be some new terrible malady that would occur around 200. Is that possible?

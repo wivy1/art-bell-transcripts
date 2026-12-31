@@ -1810,7 +1810,13 @@ Extract the message that the what's left of the message, because as I said, it w
 Caller, caller, you had a third question.
 
 [02:28:42] Caller 4:  
-Yeah, according to Louis Ginzberg in Legends of the Jews, Satan had sex with Eve in the garden, and they had an offspring named Cain, right? Of course, murdered Abel, and then, are you familiar with Zoroastrianism and their view of the triune God?
+Yeah, according to Louis Ginzberg in Legends of the Jews, Satan had sex with Eve in the garden, and they had an offspring named Cain.
+
+[02:28:50] John Lash:  
+Right.
+
+[02:28:50] Caller 4:  
+Of course, murdered Abel, and then, are you familiar with Zoroastrianism and their view of the triune God?
 
 [02:28:59] John Lash:  
 Indeed, I am. Zoroastrianism plays in the background of biblical mythology. Yeah, what we have to be aware of, I think, and very cautious about when we hear these stories is because just because something is said in a certain ancient text, or written on clay tablets, doesn't necessarily mean that it's true.

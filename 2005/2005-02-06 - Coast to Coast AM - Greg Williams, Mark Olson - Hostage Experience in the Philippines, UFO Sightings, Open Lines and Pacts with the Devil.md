@@ -315,7 +315,7 @@ Yeah.
 Well, that's some story, Greg. Do you think that do you think the West and I use that as an all inclusive phrase? You know, the West is going to be at war with Islam. Is that where this is eventually going? Is it inevitable? Is even a question?
 
 [00:35:02] Greg Williams:  
-I don't think it is. I think there's a lot of there are a lot of extremists out there who are blaming the religion. And one of the great things about my book is it really I hope it clarifies, and I know a lot of people said it to have that. Even though this guy, well, this guy was a Muslim, he felt a kinship with me because I was a man of faith, also, even though I was a Christian. And it really showed me, really opened my eyes, that there's still so many good people, much more than the bad people, and that what's happened is the small percentage of 4 or 5% of the Muslims have tried to hijack their religion, and there are other Muslims like this guy who saved me, who are going to start cleaning up their own backyard.
+No, I don't. I don't think it is. I think there's a lot of there are a lot of extremists out there who are blaming the religion. And one of the great things about my book is it really I hope it clarifies, and I know a lot of people said it to have that. Even though this guy, well, this guy was a Muslim, he felt a kinship with me because I was a man of faith, also, even though I was a Christian. And it really showed me, really opened my eyes, that there's still so many good people, much more than the bad people, and that what's happened is the small percentage of 4 or 5% of the Muslims have tried to hijack their religion, and there are other Muslims like this guy who saved me, who are going to start cleaning up their own backyard.
 
 [00:35:48] Art Bell:  
 I wonder how he made out.
@@ -2094,7 +2094,7 @@ Absolutely, because I mean we haven't. You have the notary, and of course I have
 Ah, well, oh my. So I'm curious how this, as time went on, I mean, did this ever reach a courtroom, for example?
 
 [02:17:43] Caller 11 (Bill):  
-Well, the estate was, and it did. In fact, I had to go talk to the judge about it because really, they thought I'd made an error or it was a bogus will. And basically, I talked to the probate judge and just told him this lady came in, I assumed that that's who she was, and -
+Well, the estate was, and it did. In fact, I had to go talk to the judge about it because really, they thought I'd made an error or it was a bogus will. And basically, I talked to the probate judge and just told him this lady came in, and I assumed that that's who she was, and -
 
 [02:18:03] Art Bell:  
 Oh gosh.
@@ -2970,7 +2970,7 @@ Pain and suffering.
 Oh yes. Fortunately, I stopped my path, and like the lady that called you earlier, I was talking about working her karma out -
 
 [02:53:16] Art Bell:  
-You were able to turn it around. All right. Well, listen -
+You were able to turn it around. All right. Well, listen, I -
 
 [02:53:18] Caller 19:  
 It won't go away for the rest of my life, sir.

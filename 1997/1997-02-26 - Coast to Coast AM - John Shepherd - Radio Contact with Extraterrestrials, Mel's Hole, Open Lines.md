@@ -3232,7 +3232,13 @@ You are?
 When they... if they get that microband radio.
 
 [03:22:57] Art Bell:  
-Oh yes. Oh yes.
+Oh yes.
+
+[03:22:58] Caller 39:  
+Mm-hmm.
+
+[03:22:59] Art Bell:  
+Oh yes.
 
 [03:22:59] Caller 39:  
 But you know what else I was thinking? If I had a radio show, my radio show couldn't call your radio show, huh?

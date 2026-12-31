@@ -59,10 +59,16 @@ Well, hi.
 How you doing? A couple of questions. First, have you ever interviewed DeForest Kelley, the actor who used to play on Star Trek?
 
 [00:15:52] Art Bell:  
-No, I haven't.
+Star Trek. No, I haven't.
 
 [00:15:53] Caller 1 (Ed):  
-Well, I heard him once, and he was talking about his UFO experiences. And it's no joke; he actually had UFO experiences.
+Well, I heard him once, and he was talking about his UFO experiences.
+
+[00:15:59] Art Bell:  
+Hmm.
+
+[00:15:59] Caller 1 (Ed):  
+And it's no joke; he actually had UFO experiences.
 
 [00:16:02] Art Bell:  
 So have a lot of Americans.
@@ -140,7 +146,7 @@ That's correct.
 Okay, well then nobody should worry that much about that truck disappearing. Wildcard line, you're on the air.
 
 [00:18:59] Caller 3:  
-Hi, Mr. Bell. You kind of did it, gave it disservice to the Peruvian soldiers there. I don't think they so much shot them between the eyes to assassinate them. I think that's the no reflex zone. You got to shoot somebody who you think's dangerous between the eyes so they can't squeeze the trigger or do whatever they might do. So I might have misunderstood you, but I just thought you might have gave the.
+Hi, Mr. Bell. You kind of did it, gave it disservice to the Peruvian soldiers there. I don't think they so much shot them between the eyes to assassinate them. I think that's the no reflex zone. You got to shoot somebody who you think's dangerous between the eyes so they can't squeeze the trigger or do whatever they might do. So I might have misunderstood you, but I just thought you might have gave the soldiers there a dis-
 
 [00:19:21] Art Bell:  
 Well, I think they assassinated them. They had orders to you know not don't bother to bring anybody back alive.
@@ -1417,7 +1423,7 @@ Hi, Art. How are you doing?
 I'm fine.
 
 [01:07:05] Caller 21:  
-Good. I was wondering on the on Richard C. Hoagland's website.
+Good. I was wondering, on the- on Richard Hoagland's website?
 
 [01:07:11] Art Bell:  
 Yes.
@@ -4401,13 +4407,19 @@ Yes.
 There was an operator on there trying to get in touch with you. And the guy.
 
 [02:35:40] Art Bell:  
-Well, I said several things. I know. At the very end, I heard somebody on there, but I can only wait on a line so long. You know, if somebody doesn't say something, then I move on.
+Well, I said several things. I know. At the very end, I heard somebody on there, but I-
+
+[02:35:44] Caller 54 (Rick):  
+Yeah.
+
+[02:35:44] Art Bell:  
+I can only wait on a line so long. You know, if somebody doesn't say something, then I move on.
 
 [02:35:49] Caller 54 (Rick):  
 I know. I just felt bad for that poor guy.
 
 [02:35:51] Art Bell:  
-Well, I feel it's ringing again. You want me to answer it?
+Well, I feel- It's ringing again. You want me to answer it?
 
 [02:35:53] Caller 54 (Rick):  
 Yeah, sure. Go ahead.

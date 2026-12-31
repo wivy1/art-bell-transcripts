@@ -648,7 +648,7 @@ I don't know about all of us.
 Well, I think most of us were. When we saw Colin Powell get up, we gave him the benefit of doubt in February of 2003, in front of the United Nations.
 
 [00:57:19] Art Bell:  
-I'll grant you, yes,
+That I'll grant you. I'll grant you, yes.
 
 [00:57:20] Bart Kosko:  
 And it looked pretty powerful. And they have a lot of stuff you and I don't have. The other thing, Art, that was powerful and persuading to me was what we call the digital eye in the sky. We have put more digital surveillance assets over Iraq than over anything in the history of mankind. With all that intense scrutiny and ground search, not only did we subsequently find nothing, but before we thought we had found it, we made a big mistake there. And the rationalization was better safe than sorry. You take that rationalization to its logical conclusion, you're going to build an airplane wing that will never fly if you be safe than sorry. And this is my concern here. And you bring it up with Tommy Thompson that a bureaucrat has an incentive to make very sure that nothing bad happens on his or her watch, and that is not necessarily a rational way to balance the odds.
@@ -1086,7 +1086,13 @@ Right, if you recall, that was the title that Eric Drexler used in his book call
 Yes. Does that still hold up as being that dramatically true today? Is that what we're looking at? Engines of creation. I mean, that's pretty dramatic.
 
 [01:34:26] Bart Kosko:  
-I think so. I think most people would agree, Art, that the great advance has come in the last 20, 30, 40 years from the microprocessor, and we're coming, as you know, on the ends of that. Intel's getting right up on the molecular limit, as everybody else, and that means we've got to get over into the nano world as best we can.
+I think so. I think most people would agree, Art, that the great advance has come in the last 20, 30, 40 years from the microprocessor.
+
+[01:34:32] Art Bell:  
+Oh yes.
+
+[01:34:33] Bart Kosko:  
+And we're coming, as you know, on the ends of that. Intel's getting right up on the molecular limit, as is everybody else, and that means we've got to get over into the nano world as best we can.
 
 [01:34:42] Art Bell:  
 How close are-

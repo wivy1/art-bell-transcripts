@@ -1747,7 +1747,13 @@ Was he being? Was information being imparted with every hit of the mallet?
 Yes. So I asked him if he would tell us what this creature told him, and he said, "I'm only going to tell you two things, and that were two things that it talked about in relation to the human race." And he said that it's they, whoever they or wherever they come from, felt sorry for human beings, and I said, "Why?" And he said, "For two main reasons. Number one, that human beings had the capability of doing everything that they could do, and as an example, he said it would not be necessary for wherever he came from to be brought to a facility to have the repair done to his body that he had done here. That they could either do it singly or they could join together and heal, and that we could do the same."
 
 [02:24:28] Art Bell:  
-So healing would occur in a very different way. He was explaining then to the healer that otherwise this would have been done in a very different way at home, basically. Okay.
+So healing would occur in a very different way. He was explaining then to the healer that otherwise this would have been done in a very different way at home, basically.
+
+[02:24:36] Roger Leir:  
+That's correct.
+
+[02:24:37] Art Bell:  
+Okay.
 
 [02:24:38] Roger Leir:  
 And the other reason was something that was quite earth-shaking. He said that human beings. He felt sorry for human beings because they were totally detached from their spiritual self.
@@ -1774,7 +1780,19 @@ Oh, absolutely. There's more witnesses coming forth all the time, and a little a
 We do. We've got plenty of time.
 
 [02:26:10] Roger Leir:  
-The Brazilian Army, the military base there at Sergeant's Camp is a five day a week assignment for the officers. The officers go home. They don't stay there on base, and because you're used to going home and having an interaction with your family, your wife, and so on for the weekends, yes, they make plans.
+The Brazilian Army, the military base there at Sergeant's Camp is a five day a week assignment for the officers. The officers go home. They don't stay there on base, and because you're used to going home and having an interaction with your family, your wife-
+
+[02:26:29] Art Bell:  
+Mm-hmm.
+
+[02:26:29] Roger Leir:  
+And so on for the weekends-
+
+[02:26:31] Art Bell:  
+Yes.
+
+[02:26:31] Roger Leir:  
+They make plans.
 
 [02:26:32] Art Bell:  
 Sure.
@@ -1996,7 +2014,7 @@ I will definitely do that.
 All right. Thank you very much, and take care. God, you wouldn't want to think, would you, doctor, that something like that is loose in some way?
 
 [02:42:17] Roger Leir:  
-Well, how do we know? You know, the whole abduction phenomena, for example, people are very reticent to talk about it. They have, you know, many fears. Seven traumas is what John, late John Mack, Doctor Mack, listed in his book Abduction. So, who in the world was going to talk about death, you know, following an abduction?
+Well, how do we know? You know, the whole abduction phenomena, for example, people are very reticent to talk about it. They have, you know, many fears. Seven traumas is what John, late John Mack, Doctor Mack, listed in his book Abduction. So, who in the world was going to talk about death, you know, following an abduction scenario?
 
 [02:42:43] Art Bell:  
 No, you're quite right. Sure, sure. West of the Rockies, you're on the air with Doctor Roger Leir. Good morning.

@@ -2503,7 +2503,7 @@ Yeah, I probably I should probably shouldn't give you the technique.
 Well, why not? I'd love to know.
 
 [02:26:21] Michael Shermer:  
-Well, what you do is you spike the readings on the normal questions. You know, is your name Art? You know, do you live in Nevada? You know, those kinds of questions, such that there's no difference between the normal questions, the you know the norming questions versus the.
+Well, what you do is you spike the readings on the normal questions. You know, is your name Art? You know, do you live in Nevada? You know, those kinds of questions, such that there's no difference between the normal questions, the, you know, the norming questions versus the test questions.
 
 [02:26:38] Art Bell:  
 And how? And what method do you use to spike it?

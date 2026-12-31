@@ -786,10 +786,10 @@ How long could the world handle that?
 Well, it'd be pretty crowded, wouldn't it?
 
 [00:55:13] Art Bell:  
-Right. I think not for 800 years. So certainly,
+Right. I think not for 800 years. So-
 
 [00:55:16] Caller 16 (Joy):  
-Certainly. I had a dream, a very vivid dream, a couple of weeks ago, and so I'm going to make this prediction. I had a dream that there was a fairly major battle along in Afghanistan near the Pakistani border, and that as a result of this battle, we finally learn the whereabouts of Osama bin Laden, and it is announced that he is deceased. I don't remember. You know how you'll forget things when you wake up from a dream.
+Yeah, certainly, certainly. I had a dream, a very vivid dream, a couple of weeks ago, and so I'm going to make this prediction. I had a dream that there was a fairly major battle along in Afghanistan near the Pakistani border, and that as a result of this battle, we finally learn the whereabouts of Osama bin Laden, and it is announced that he is deceased. I don't remember. You know how you'll forget things when you wake up from a dream.
 
 [00:55:56] Art Bell:  
 Sure.
@@ -1171,10 +1171,16 @@ That's a really weird prediction, and this came to you in a dream.
 Yes, yes, and I don't know. I guess one could be more prone to think it would be a sports celebrity because isn't the myth that if you consume the flesh of a human, you also garner that individual's strength?
 
 [01:22:37] Art Bell:  
-I think it said, yeah. Ah, that's really nasty, but interesting. Very well,
+I think it's said, yeah. Ah! Ah! That's really nasty, but interesting.
+
+[01:22:44] Caller 26 (Derek):  
+Yeah.
+
+[01:22:45] Art Bell:  
+Very, very.
 
 [01:22:45] Caller 26 (Derek):  
-I apologize.
+Well, I apologize.
 
 [01:22:47] Art Bell:  
 No, that's okay. Hey, hey, listen, this is Coast. Anything goes. All right, thank you very much.
@@ -1366,7 +1372,13 @@ Just that it'll either happen this coming August or the one after that, because 
 You know, I kind of wonder if there became a one-world currency, how, for example, would the various conversions go? In other words, you would have to convert dollars to the new one, pesos to the new ones, baht to the new ones, or the various currencies would have to convert to the world currency, and there would be vast differences in the exchange rate.
 
 [01:35:01] Caller 31:  
-Right. Well,
+Hmm.
+
+[01:35:03] Art Bell:  
+Right?
+
+[01:35:04] Caller 31:  
+Well, yeah.
 
 [01:35:05] Art Bell:  
 Well, there would have to be because the various currencies now against each other are, you know, all over the place in what they're worth.
@@ -1498,13 +1510,13 @@ Yeah, I agree with you. I agree. What is yours?
 Okay, well, I've had some, you know, in technology and everything, but I think I'll go with the more generalized one. And in consequence of, I think several dramatic acts of nature and political unrest that will happen, kind of, sort of all at once in the political unrest in the Middle Ages in Europe, a domino effect will accelerate, and greater activity in this confluence of eventuality will be more visceral than ever before, and this will cause an unprecedented rise in religious fervor, causing more religious figures and institutions to appear than any time in history. And a particularly pointed event will cause a worldwide circle of handholding to start, and it will culminate in the biggest media event in history.
 
 [01:41:37] Art Bell:  
-So, I'm what I'm going to write down here is I mean that you just gave me a lot.
+So, I'm what I'm going to write down here is I mean that you just gave me a lot. I'm going to-
 
 [01:41:41] Caller 32 (Chris):  
-I gave you way too much.
+I gave you way too much. I should have just-
 
 [01:41:43] Art Bell:  
-I should have given you a lot of money. Yeah, I'm simply going to put down a rise in religion.
+Yeah, I'm simply going to put down a rise in religion.
 
 [01:41:48] Caller 32 (Chris):  
 Yeah.
@@ -1756,10 +1768,16 @@ Okay.
 That a East Coast port will have a container that has a small nuclear device in it. They will find it before it goes off.
 
 [01:58:35] Art Bell:  
-Oh, good. Yeah, device.
+Oh, good.
+
+[01:58:37] Caller 38:  
+Yeah.
+
+[01:58:37] Art Bell:  
+Nuke device.
 
 [01:58:38] Caller 38:  
-Well, the part I don't hope is the part that the device. The part I hope is that they do find it before it's there.
+Well, I- the part I don't hope is the part that the device. The part I hope is that they do find it before it's there.
 
 [01:58:46] Art Bell:  
 Well, there are many people, as you know, and many shows that have done pieces on these containers and what they're actually able to check and what they're not able to check. Hopefully, our nest people are good enough to find that sort of thing before anything nasty happens. So, certainly, it's entirely possible, and I hope you're right and it's found.

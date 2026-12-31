@@ -405,10 +405,10 @@ How much of a mix of the UFO phenomenon do you think there is beginning to be wi
 Well, I think there's always been a great mix of it, don't you? If you look back even to the contactee cases.
 
 [00:29:21] Art Bell:  
-Well, I do interview after interview with people like yourself, week in and week out, and I have noticed, Doctor, much more of a movement toward the metaphysical in an attempt to explain all of this. Yes,
+Well, I do interview after interview with people like yourself, week in and week out, and I have noticed, Doctor, much more of a movement toward the metaphysical in an attempt to explain all of this.
 
 [00:29:35] Karla Turner:  
-I think there's a great deal of motivation toward that point of view, both in the UFO community, factions of the research community promote this view very heavily.
+Yes, I think there's a great deal of motivation toward that point of view, both in the UFO community, factions of the research community promote this view very heavily.
 
 [00:29:46] Art Bell:  
 It's very difficult, though, for a hard scientist to swallow it. But it- nevertheless, people like Dr. Mack, who was with us last week, are beginning to move in this direction, and I wonder if there- in other words, as we continue to investigate this entire phenomenon, and we want to approach it through the metaphysical, how do we do that?
@@ -756,10 +756,10 @@ Well, they have made over the years to particular individuals a number of very s
 
 They also have given a number of contradictory explanations to various abductees for the same procedures or the same part of the agenda.
 
-For instance, and as I talk about this in Taken, one woman was shown at one point during some of her encounters a cloned copy of her body. It was inert. Now, all this happens in a number of cases. Many people reported seeing inert human bodies, sometimes copies of themselves, sometimes not, just other bodies. And one case, Pat was told that these bodies were for the resurrection. Now, throughout Pat's experiences, a religious symbology was employed with her because it was- she had a very strong basic faith. Is-
+For instance, and as I talk about this in Taken, one woman was shown at one point during some of her encounters a cloned copy of her body. It was inert. Now, all this happens in a number of cases. Many people reported seeing inert human bodies, sometimes copies of themselves, sometimes not, just other bodies. And one case, Pat was told that these bodies were for the resurrection. Now, throughout Pat's experiences, a religious symbology was employed with her because it was- she had a very strong basic faith.
 
 [00:54:00] Art Bell:  
-By the way, is it your view that those who start out with a very strong religious faith attribute their experience to some sort of religious occurrence?
+Is- by the way, is it your view that those who start out with a very strong religious faith attribute their experience to some sort of religious occurrence?
 
 [00:54:12] Karla Turner:  
 I think they may tend to, and I think that tendency is greatly amplified by the programming of the aliens themselves. They'll take on whatever guise works or follow whatever procedure really accomplishes their program.
@@ -1331,19 +1331,19 @@ Hi, I'm calling from Northern California, Art.
 Yes, sir.
 
 [01:24:03] Caller 7 (Sparky):  
-Oh, this is Sparky. Your guest there has lots to write on ideas and researching. The Doctor Turner, it is.
+Oh, this is Sparky. Your guest there has lots of right-on ideas and researching. Doctor Turner, it is?
 
 [01:24:12] Karla Turner:  
 Yes, sir.
 
 [01:24:13] Caller 7 (Sparky):  
-Oh yeah, it's probably been found out with all your research that Earth has a history of being sort of spiritually retarded.
+Oh yeah, it's probably been found out with all your research that Earth has a history of being sort of spiritually retarded, so to speak.
 
 [01:24:23] Karla Turner:  
 I can't say that that's been the finding of my research. No.
 
 [01:24:26] Caller 7 (Sparky):  
-Well, with what I hear that, well, you're kind of getting the idea. I haven't been able to listen to the radio, so I'm not really. It don't really come into it. Okay, so I'm lost that we're.
+Well, with what I hear that, well, you're kind of getting the idea. I haven't been able to listen to the radio, so I'm not really- it don't really come in too good. Okay, so I'm lost that we're.
 
 [01:24:42] Karla Turner:  
 All right. Well, perhaps I misrepresented it. For our capabilities, for our natural capabilities, I think we are a fairly spiritual species.
@@ -1445,7 +1445,7 @@ Hmm. It's funny. I'm trying to analyze my own feelings, Doctor Turner, about why
 I understand. I have felt it myself, and I don't know anyone involved in this, even if they think it's the most wonderful thing that happened, has not felt some fear at some point. All I can say is that fear does you no good. You have to get it out of your system. The sooner, the better. Fear impedes you from having the ability to assess things in a rational manner on an intuitive manner.
 
 [01:32:03] Art Bell:  
-That it does. That it does. Just as anger will also accomplish that. On-
+That- that it does. That it does. Just as anger will also accomplish that. On the-
 
 [01:32:05] Karla Turner:  
 However, anger is a positively motivating emotion compared to fear. If you have to put an intense emotion into one or the other, I suggest anger. It helps you focus. It does help even your logic focusing, unless you're just in a rage.
@@ -1520,10 +1520,10 @@ You could be turned off while these things are happening. For one thing, that wo
 So this could happen on a- like a citywide scale?
 
 [01:35:44] Karla Turner:  
-Of course, it happens in the heart of cities. It happens in small towns. It happens on the roads. It happens in public facilities. Okay.
+Of course, it happens in the heart of cities. It happens in small towns. It happens on the roads. It happens in public facilities.
 
-[01:35:55] Caller 12 (John):  
-And there was a lady that called earlier who said that she was in Las Vegas and only her and her husband saw UFO in an intersection. Can that happen?
+[01:35:54] Caller 12 (John):  
+Mm-hmm. And there was a lady that called earlier who said that she was in Las Vegas and only her and her husband saw UFO in an intersection. Can that happen?
 
 [01:36:03] Karla Turner:  
 Yes, exactly. Of course, it happens. It happens over and over again. It is- that's what I was saying that there are at least two types of sightings reports. One is a random where anyone in the vicinity by accident can observe it, and the other is where it's targeted and only the selected person or group can see it.
@@ -1741,13 +1741,13 @@ Also, it is a frightening situation sometimes. If what we see is taken at face v
 I ask this of a number of researchers, and I will ask you: Given a choice, if you were about to be abducted, doctor, and you had the opportunity to do it, would you run like hell, or would you sort of lay back and just experience what was about to happen to you?
 
 [01:52:35] Karla Turner:  
-If I had a choice to experience it or not, that's, that's
+If I had a choice to experience it or not?
 
 [01:52:38] Art Bell:  
-Right.
+That's, that's right. Mm-hmm.
 
 [01:52:38] Karla Turner:  
-Not certainly, I will say no until I have more understanding of what this is involving, of what the purpose is, what my part in it is, and what it's going to be ultimately used for.
+Not wi- certainly I will say no until I have more understanding of what this is involving, of what the purpose is, what my part in it is, and what it's going to be ultimately used for.
 
 [01:52:52] Art Bell:  
 All right, on the wild card line, you're on the air with Doctor Turner. Good evening.

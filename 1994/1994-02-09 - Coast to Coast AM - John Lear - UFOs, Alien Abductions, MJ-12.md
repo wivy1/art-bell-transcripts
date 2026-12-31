@@ -1614,13 +1614,13 @@ Yeah,
 And but there was nothing in there at the time he went in.
 
 [01:49:24] Caller 21:  
-What?
+Well, that's-
 
 [01:49:24] Art Bell:  
 All right, caller, thanks.
 
 [01:49:25] Caller 21:  
-What can I ask one more question?
+Interesting. Wha- can I ask one more question?
 
 [01:49:27] Art Bell:  
 Yeah, very quickly.
@@ -1659,8 +1659,11 @@ It may disturb you if it does. Turn it off.
 
 If you want a copy of the entire program, you can call beginning right now. Area code 503-664-7966.
 
-[01:50:31] John Lear:  
-They will ever know. Which certainly can be done and very easily if you have the technology. But I'll have to disagree with you on time travel. You can certainly go forward in time, and you can come back.
+[01:50:31] Caller 22:  
+They will ever know.
+
+[01:50:32] John Lear:  
+Which certainly can be done and very easily if you have the technology. But I'll have to disagree with you on time travel. You can certainly go forward in time, and you can come back. And-
 
 [01:50:42] Caller 22:  
 Well, I'm sure you can go forward, but I doubt, doubt very seriously, you'll be able to come back.
@@ -2271,10 +2274,16 @@ Wow.
 Okay.
 
 [02:12:14] Art Bell:  
-All right, thank you. And at Mach 15.
+All right, thank you. And at Mach 15?
 
 [02:12:17] John Lear:  
-Yeah. People say Mach seven or eight, but it's not. It's Mach.
+Yeah.
+
+[02:12:19] Art Bell:  
+Whew.
+
+[02:12:20] John Lear:  
+People say Mach seven or eight, but it's not. It's Mach fif-
 
 [02:12:22] Art Bell:  
 Mach 15. Wow. Toll-free line, you're on the air with John Lear. Hello.

@@ -600,7 +600,13 @@ It's an interesting question because every time we mastered a force, history cha
 If we ever achieve that, I wonder if we'll be ethically and morally prepared for it.
 
 [01:42:35] Michio Kaku:  
-Well, if it happened now, I think we are woefully unprepared. Right. You know, we still have all the savagery of a Type Zero civilization emerging from the swamp, and you know we're talking about Type Three technology, you know galactic technology. We're talking about, and you know as I mentioned, we physicists have thought about maybe these civilizations already exist in outer space. Carl Sagan used to wonder: Is there a nearby Type Three civilization? If there is, would we be smart enough to even know it? And the answer he came up with is rather depressing. He said, "No, we are so primitive that even if there is a nearby Type Three civilization, we're too primitive to even know our next door neighbor." That's how primitive we are.
+Well, if it happened now, I think we are woefully unprepared.
+
+[01:42:40] Art Bell:  
+Right.
+
+[01:42:41] Michio Kaku:  
+You know, we still have all the savagery of a Type Zero civilization emerging from the swamp, and you know we're talking about Type Three technology, you know galactic technology. We're talking about, and you know as I mentioned, we physicists have thought about maybe these civilizations already exist in outer space. Carl Sagan used to wonder: Is there a nearby Type Three civilization? If there is, would we be smart enough to even know it? And the answer he came up with is rather depressing. He said, "No, we are so primitive that even if there is a nearby Type Three civilization, we're too primitive to even know our next door neighbor." That's how primitive we are.
 
 [01:43:20] Art Bell:  
 All right, quickly, there is something before we get to time travel. I want to go there. By the way, I've got a great guest coming up Sunday on time travel, Doctor David Anderson, but right now I want to talk for a second about invisibility. There's been a lot of progress, I guess.
@@ -612,7 +618,31 @@ Right, huge progress.
 Yeah, what's going on?
 
 [01:43:39] Michio Kaku:  
-Well, first of all, we took a camera crew all the way down to Duke University, where the first invisibility experiments were successfully done on microwave radiation. We also went to Berkeley, where they're now showing that, in principle, light can also bend in these bizarre ways. And for me, it's a little bit embarrassing because sometimes I teach optics, and I used to teach the students that invisibility is impossible. Right. Unlike water, a light cannot wrap around an object and reform at the other end like water does when it goes past the boulder. Light cannot do that; it violates the laws of optics. Well, I was wrong, and so was every single physics textbook on the planet Earth. Now we do it. We filmed it again with microwave radiation. You can actually show that microwaves, like water, will wrap around an object, reform at the other end. If you use something called metamaterials, and at Berkeley they've even done it on a small scale with visible light. And guess who's funding it? The Pentagon. They're not stupid. I mean, think of the advantage if your soldiers and tanks are invisible. True, not stealth. We're not talking stealth. We're talking true invisibility. We don't have it yet, but again, the basic foundation is being laid even as we speak.
+Well, first of all, we took a camera crew all the way down to Duke University, where the first invisibility experiments were successfully done on microwave radiation. We also went to Berkeley, where they're now showing that, in principle, light can also bend in these bizarre ways. And for me, it's a little bit embarrassing because sometimes I teach optics, and I used to teach the students that invisibility is impossible.
+
+[01:44:02] Art Bell:  
+Right.
+
+[01:44:03] Michio Kaku:  
+Unlike water, a light cannot wrap around an object and reform at the other end like water does when it goes past the boulder. Light cannot do that; it violates the laws of optics. Well, I was wrong, and so was every single physics textbook on the planet Earth. Now we do it. We filmed it again with microwave radiation. You can actually show that microwaves, like water, will wrap around an object, reform at the other end. If you use something called metamaterials, and at Berkeley they've even done it on a small scale with visible light. And guess who's funding it? The Pentagon.
+
+[01:44:38] Art Bell:  
+Who?
+
+[01:44:38] Michio Kaku:  
+They're not stupid. I mean, think of the advantage if your soldiers-
+
+[01:44:41] Art Bell:  
+Of course.
+
+[01:44:42] Michio Kaku:  
+And tanks are invisible.
+
+[01:44:43] Art Bell:  
+Sure.
+
+[01:44:43] Michio Kaku:  
+True, not stealth. We're not talking stealth. We're talking true invisibility. We don't have it yet, but again, the basic foundation is being laid even as we speak.
 
 [01:44:52] Art Bell:  
 True. Let me ask: true invisibility, as in from any angle?
@@ -642,7 +672,13 @@ Yeah. The way you get around the invisible soldier is to throw sand on top of hi
 Or as in the movie, rain, even rain.
 
 [01:48:49] Michio Kaku:  
-Yeah, so the Pentagon is looking at invisible airplanes, invisible tanks. Where if you have an airplane that is truly invisible, you can't fire at it. Radar won't pick it up because it has stealth, and you can't even see it optically. No, you can see a stealth bomber is staring right in front of you, but radar is dispersed as it bounces off the stealth bomber, and that's why a stealth bomber has a radar image of the size of a large bird. Okay, so radar can just barely pick out the presence of a stealth bomber, but visually you can see it as night like it's just staring at you. But now we're talking about something that's genuinely invisible.
+Yeah, so the Pentagon is looking at invisible airplanes, invisible tanks. Where if you have an airplane that is truly invisible, you can't fire at it. Radar won't pick it up because it has stealth, and you can't even see it optically. No, you can see a stealth bomber is staring right in front of you.
+
+[01:49:08] Art Bell:  
+Right.
+
+[01:49:08] Michio Kaku:  
+But radar is dispersed as it bounces off the stealth bomber, and that's why a stealth bomber has a radar image of the size of a large bird. Okay, so radar can just barely pick out the presence of a stealth bomber, but visually you can see it as night like it's just staring at you. But now we're talking about something that's genuinely invisible.
 
 [01:49:31] Art Bell:  
 I guess in a way, it's a shame that so much science has direct military-industrial complex application.
@@ -904,7 +940,13 @@ Well, we've looked at death, and we've tried to look at the characteristics. You
 But is it possible a cat was sensing something that our instruments simply haven't been able to measure?
 
 [02:24:41] Michio Kaku:  
-Well, it's conceivable, but again, you know, science deals with measurable quantities that are reproducible. Right. It's hard to reproduce that experiment because people only die once, and so. But again, if people wanted to study this, they would put this cat in a hospital, and of course, all the patients would run for their lives. But you know, in a ward where they had terminally ill people, perhaps you can experiment with this under controlled conditions. So it's hard to say unless you have a controlled environment like the emergency ward of a hospital.
+Well, it's conceivable, but again, you know, science deals with measurable quantities that are reproducible.
+
+[02:24:48] Art Bell:  
+Right.
+
+[02:24:48] Michio Kaku:  
+It's hard to reproduce that experiment because people only die once, and so. But again, if people wanted to study this, they would put this cat in a hospital, and of course, all the patients would run for their lives. But you know, in a ward where they had terminally ill people, perhaps you can experiment with this under controlled conditions. So it's hard to say unless you have a controlled environment like the emergency ward of a hospital.
 
 [02:25:15] Art Bell:  
 Mm-hmm. Well, in this new quantum world, it's hard to say impossible. Period.

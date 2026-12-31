@@ -47,13 +47,31 @@ What do you think he'd say if I said, Doctor Eastlund, is HAARP potentially scre
 I think he would. I think there's a lot that he will, you know. And in my conversations with him, clearly there's been a lot of things that he's pointed out as big caution points. And I think the approach that he's taken, even in his more recent papers, is really the suggestion to other scientists to start looking at multidisciplinary approaches to their science because often things are missed because you just don't have the training.
 
 [00:09:40] Art Bell:  
-No, I remember just before your last appearance, I think it was there was a story that there had been an aurora going on above the HAARP project, and they poured like 1 billion watts or whatever it is into this aurora, and the scientists were able to rush outside the building and look up and see all this sparkly, these various colored sparkles being produced by the power they were hitting the aurora with, and I thought, oh my God,
+No, I remember just before your last appearance, I think it was there was a story that there had been an aurora going on above the HAARP project, and they poured like 1 billion watts or whatever it is into this aurora, and the scientists were able to rush outside the building and look up and see all this sparkly, these various colored sparkles being produced by the power they were hitting-
+
+[00:10:07] Nicholas J. Begich:  
+Right.
+
+[00:10:08] Art Bell:  
+Hitting the aurora with, and I thought, oh my God,
 
 [00:10:12] Nicholas J. Begich:  
-Right, that's exactly right. They can produce that kind of visual effect by pulse modulating the signal on the ground and having it interact.
+Right, that's exactly right. They can produce that kind of visual effect by pulse modulating the signal on the ground and-
+
+[00:10:19] Art Bell:  
+Exactly.
+
+[00:10:19] Nicholas J. Begich:  
+Having it interact.
 
 [00:10:20] Art Bell:  
-Well, that's toying with Mother Nature. There's no other way to put it.
+Well, that's toying with Mother Nature.
+
+[00:10:22] Nicholas J. Begich:  
+Absolutely.
+
+[00:10:22] Art Bell:  
+There's no other way to put it.
 
 [00:10:24] Nicholas J. Begich:  
 Absolutely, and there is huge, you know, huge risks involved. I mean, when you think about-and again, why? Why? You know, what's happening with this science is really important because, you know, you have a congressional committee right now in the House and one in the Senate being formulated. There's bills pending to formulate commissions to look at weather modification in terms of commercial and non-commercial applications.
@@ -332,7 +350,13 @@ That's part of the work that Ben has been doing in terms of knocking out the int
 And that's what they've said publicly.
 
 [00:33:31] Nicholas J. Begich:  
-Yeah. Now, here's the other thing that is not being considered that I think needs to be considered when you talk about temperature increases, whether it be in the Caribbean or in the Pacific, is undersea volcanoes, and there are volcanoes within the Caribbean. In fact, there's one I think smoldering down there now, and in Central America. When one of those- Here's- sunlight, you know, it strikes the surface of the ocean. You know, most of the heat is dissipated and reflected, and only a very small amount is absorbed into the sea, and it stays at the surface because it gets colder the deeper you get, and heat rises, and that's the basic physics of it. But heat energy released undersea in the form of venting or a volcano, 100% of the energy is absorbed into that water, and it and then that can contribute significantly to heating of oceans and in very rapidly. So when you think about those kinds of disturbances, along with climate change, weather modification changes that are taking place naturally, that's adding tremendous heat into this equation, whether it be in the Pacific or elsewhere, and then that's changing this whole dynamic of the way in which weather flows, and we're seeing the extremes of it literally everywhere.
+Yeah. Now, here's the other thing that is not being considered that I think needs to be considered when you talk about temperature increases, whether it be in the Caribbean or in the Pacific, is undersea volcanoes, and there are volcanoes within the Caribbean. In fact, there's one I think smoldering down there now, and in Central America. When one of those- Here's- sunlight, you know, it strikes the surface of the ocean. You know, most of the heat is dissipated and reflected, and only a very small amount is absorbed into the sea, and it stays at the surface.
+
+[00:33:58] Art Bell:  
+Right.
+
+[00:33:58] Nicholas J. Begich:  
+Because it gets colder the deeper you get, and heat rises, and that's the basic physics of it. But heat energy released undersea in the form of venting or a volcano, 100% of the energy is absorbed into that water, and it and then that can contribute significantly to heating of oceans and in very rapidly. So when you think about those kinds of disturbances, along with climate change, weather modification changes that are taking place naturally, that's adding tremendous heat into this equation, whether it be in the Pacific or elsewhere, and then that's changing this whole dynamic of the way in which weather flows, and we're seeing the extremes of it literally everywhere.
 
 [00:34:40] Art Bell:  
 Moving into one other area that's, I think, right in the middle of all this. If you look at the changes in ocean currents over the last 10 years, and even more specifically, even just the last couple of years, the current that keeps Europe relatively temperate is beginning to splinter and beginning to stall.
@@ -693,16 +717,28 @@ Well, I don't. I haven't asked them. I doubt seriously that they would give you 
 Well, I sure as hell would expect one. I mean, it looks like the sun from the moon. It looks like a portion of the moon is so bright that the sun, and in fact, but it's could it be the sun?
 
 [01:09:02] Glenn Steckling:  
-Well, how could it be the sun if you're looking at only the bottom corner of this section of the photo? If you would have sun luminescence, it would include a terminator in which you would have light and dark, and it would be greater than in just one square corner of the picture.
+Well, how could it be the sun if you're looking at only the bottom corner of this section of the photo?
+
+[01:09:07] Art Bell:  
+Yeah.
+
+[01:09:07] Glenn Steckling:  
+If you would have sun luminescence, it would include a terminator in which you would have light and dark, and it would be greater than in just one square corner of the picture.
 
 [01:09:18] Art Bell:  
-Okay, I agree. It's very weird. What do the best people outside of NASA who have been willing to comment on this photograph think that it might be?
+Okay, I agree. It's very weird. What do the best people outside of NASA who have been willing to comment on this photograph think that it might be? A len-
 
 [01:09:28] Glenn Steckling:  
 But I will say that my father got a great deal of support and a great deal of verification on the pictures that he put together in here, and there's a number of them that I believe show that there are UFO activity.
 
 [01:09:44] Art Bell:  
-All right, we'll get to that. I'm just right now with this incredible brightness. What you know? What do people say? It could be.
+All right, we'll get to that. I'm just right now with this incredible brightness.
+
+[01:09:48] Glenn Steckling:  
+Mm-hmm.
+
+[01:09:48] Art Bell:  
+What, you know, what do people say it could be?
 
 [01:09:52] Glenn Steckling:  
 Well, they don't give you any reasons for that. So and that I think is definitive of this entire subject. If you ask people, if somebody takes a picture of a UFO or takes a has a sighting or whatever, you get often for many years swamp gas, you know, temperature inversion, and so on and so forth. So you get the runaround. And at this particular stage of the game, nobody bothers to even address the situation.

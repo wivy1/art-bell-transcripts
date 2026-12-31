@@ -272,16 +272,19 @@ Wow.
 Isn't that an interesting thought?
 
 [00:33:52] Art Bell:  
-Yes, it is.
-
-[00:33:53] Art Bell:  
-There's one other possibility, and that is that whoever this is is not coming from another place, but another time.
+Yes, it is. There's one other possibility, and that is that whoever this is is not coming from another place, but another time.
 
 [00:34:04] Jim Marrs:  
 Exactly.
 
 [00:34:04] Art Bell:  
-You think that? Do you believe that to be possible?
+You think-
+
+[00:34:04] Jim Marrs:  
+Exactly.
+
+[00:34:05] Art Bell:  
+Do you believe that to be possible?
 
 [00:34:07] Jim Marrs:  
 Art, at this point, knowing what I know and having lived my life, I'm willing to think most anything's possible.
@@ -383,7 +386,7 @@ Say it again and again, and they've got video coming out their ears of these thi
 That's right. That's right. And the big difference is, is down in Mexico, the TV networks actually put the video on the air and they tell everybody this is what's going on.
 
 [00:43:58] Art Bell:  
-Right, they take it seriously.
+That's right, they take it seriously.
 
 [00:43:59] Jim Marrs:  
 Now, what's going on here? And I address this in Alien Agenda because you know the old stereotype was that the saucer lands and the little guy gets out and what does he say? He says, "Take me to your leader." Well, who's our leader? Who speaks for Earth? We don't really have anybody speaks for Earth, and that's another point too. I don't think anybody, I don't think any extraterrestrial species is going to sit down and try to deal face to face with the human race until there's till we have a spokesman, till there's somebody speaks for us.
@@ -1508,13 +1511,7 @@ So, talking about benevolent or non-benevolent benevolent aliens, you know, ever
 Well, no. That's if they are indeed harming the ozone layer. We there's no. We I don't think they know for certain that just passing through the ozone layer causes that amount of problem. It's our jets with their exhaust that sends hydrofluorocarbons up into the ozone that's causing the problem.
 
 [02:09:49] Caller 8:  
-I'll buy that.
-
-[02:09:51] Jim Marrs:  
-Sounds good.
-
-[02:09:51] Caller 8:  
-Keep going.
+I'll buy that. Sounds good. Keep going.
 
 [02:09:52] Art Bell:  
 All right. Thank you very much. I'll tell you, it's of course off into the land of conjecture. But if there were others, and if they could travel, and if they are watching us, and if you conclude that much is possible, then at the moment we begin to invent atomic energy. At the moment, we have the ability to launch vehicles off our own planet. It seems to me the level of interest would increase.

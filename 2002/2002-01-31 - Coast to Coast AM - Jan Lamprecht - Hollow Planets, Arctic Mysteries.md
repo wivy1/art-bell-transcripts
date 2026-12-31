@@ -38,7 +38,7 @@ Yeah.
 All right. All my life, and since I've done programs like this, Jan, people have been telling me that there are people who believe that the world that we live on actually may be hollow, and a lot of times people like this are laughed at. I think, but I know that there are a very serious group, and I think you're one of them that believe this may be true. Could it really be true?
 
 [00:04:47] Jan Lamprecht:  
-Well, this is the question that was on my mind, and that was why I read a lot of old stuff. I started off by reading all the old books, and there's a lot of them. And this thing goes back all the way to Sir Edmund Halley, and it's a fascinating idea. And a lot of the concepts that became what you might call traditional hollow earth come from Sir Edmund Halley. The idea of a planet with a thin shell and a planet with a huge hole at both ends, and all that sort of thing. Most of those ideas came from him, 300 years ago. But you know, there's obviously a lot that we've learned since then. And what kind? What brought me back to it was that book, Our Mysterious Spaceship Moon, because it started talking about the Apollo 12 seismic experiment where they crashed part of a rocket into the moon, and then people and then some scientists said that the moon is ringing like a bell and that sort of thing.
+Well, this is the question that was on my mind, and that was why I read a lot of old stuff. I started off by reading all the old books, and there's a lot of them. And this thing goes back all the way to Sir Edmund Halley, and it's a fascinating idea. And a lot of the concepts that became what you might call traditional hollow earth come from Sir Edmund Halley. The idea of a planet with a thin shell and a planet with a huge hole at both ends, and all that sort of thing. Most of those ideas came from him, 300 years ago. But you know, there's obviously a lot that we've learned since then. And what brought me back to it was that book, Our Mysterious Spaceship Moon, because it started talking about the Apollo 12 seismic experiment where they crashed part of a rocket into the moon, and then people and then some scientists said that the moon is ringing like a bell and that sort of thing.
 
 [00:05:47] Art Bell:  
 Yeah. Oh no, that's exactly. Now that you mention that, you're exactly right. They said it's ringing like a bell. That the shock wave went back and forth and back and forth and back and forth just like a bell. That those were their words. You're right.
@@ -98,7 +98,13 @@ The only way we really can tell things about the inner Earth is seismology, on t
 Right.
 
 [00:14:03] Jan Lamprecht:  
-So when you have an earthquake in L.A. and we measure it on a seismograph, say here in South Africa, all we know is the earthquake took place on this time, and the seismic wave arrived here at that time, and we can tell a little bit about the sort of vertical and horizontal components of that wave, but we can't tell that much. So all we know is that this wave took so many minutes to get from A to B. We roughly have an idea of the angle at which it arrived, but we can't tell exactly the path that it took inside the Earth.
+So when you have an earthquake in L.A. and we measure it on a seismograph, say here in South Africa, all we know is the earthquake took place on this time, and the seismic wave arrived here at that time, and we can tell a little bit about the sort of vertical and horizontal components of that wave, but we can't tell that much. So all we know is that this wave took so many minutes to get from A to B.
+
+[00:14:34] Art Bell:  
+Right.
+
+[00:14:34] Jan Lamprecht:  
+We roughly have an idea of the angle at which it arrived, but we can't tell exactly the path that it took inside the Earth.
 
 [00:14:41] Art Bell:  
 What does it?
@@ -284,7 +290,13 @@ Yes.
 Liquid would be more like a rock in a pond. It would produce sort of a...
 
 [00:27:24] Jan Lamprecht:  
-Well, in this case, what they say is there can never be a break because most earthquakes are caused by rocks suddenly fracturing.
+Well, in this case, what they say is there can never be a break because most earthquakes
+
+[00:27:32] Art Bell:  
+'Course not.
+
+[00:27:33] Jan Lamprecht:  
+Are caused by rocks suddenly fracturing.
 
 [00:27:35] Art Bell:  
 Yes,
@@ -389,7 +401,7 @@ You may well be. A lot of people would ask. You know, we have traditional ideas 
 Maybe a hollow planet.
 
 [00:34:00] Art Bell:  
-Yes.
+Yes, hollow.
 
 [00:34:01] Jan Lamprecht:  
 What I thought of was I hit it from two different angles. There seem to be only two possibilities. The one that I quite fancied, which was kind of cute, but I don't push it in a big way anymore, was I don't know if you know, but there are some geologists who believe that the Earth is expanding, and they cite various evidence, and they've even put together ideas saying that you didn't have plate tectonics that caused like Africa South America to split, you actually had an Earth that's expanding, and if you were to analyze it from that viewpoint, it actually makes more sense. So they say, and I wondered if there was something that could make it expand, and I went and dug into the possibility of nuclear reactions in the core of the Earth, which is something I hope we will touch on a bit later. But the other possibility, and this seems to be the one that makes the most sense, was suggested to me by somebody some years ago, and that was if you have a cloud of gas and it's coalescing to form a planet, a sphere, and that cloud is rotating, then you will find that it's that the rotation and the centrifugal force will cause it to turn into a shell. And in fact, he said-
@@ -873,7 +885,7 @@ One of them was a story that apparently, once upon a time, some British sailors 
 Yes.
 
 [01:35:49] Jan Lamprecht:  
-And they had a whole documentary. There was somebody here in South Africa who spent their own money and they went off there and they tried to look for this thing and they produced this little cheap, cheap documentary about it. And I taped it at the time. It's called the Giant Flying Snake of Namibia, and it's one of the most bizarre stories you've ever heard. You know what that is? That young boy is now an old man sitting in an old age home. And they said to him, "you know, did this thing really happen?" And he says, "you know, I was there and I saw the snake on the side of the hill, and it was this weird-looking snake." And the next thing, and he said, "you're not going to believe me. Snakes can't fly, but I saw a snake float in the air." And this, you know, and what happened was he threw a rock at the snake, and the snake was angry and it hissed. And then he went away and he went back to his sheep. And the next thing he knew was he heard the clapping sound, and next to him the snake fell on the ground. And the snake smacked him with his with its tail, and he got such a fright. And he says, as he was running away from the snake, he saw the snake float into the air and sail back up to the hill.
+And they had a whole documentary. There was somebody here in South Africa who spent their own money and they went off there and they tried to look for this thing and they produced this little cheap, cheap documentary about it. And I taped it at the time. It's called the Giant Flying Snake of Namibia, and it's one of the most bizarre stories you've ever heard. You know what? That young boy is now an old man sitting in an old age home. And they said to him, "you know, did this thing really happen?" And he says, "you know, I was there and I saw the snake on the side of the hill, and it was this weird-looking snake." And the next thing, and he said, "you're not going to believe me. Snakes can't fly, but I saw a snake float in the air." And this, you know, and what happened was he threw a rock at the snake, and the snake was angry and it hissed. And then he went away and he went back to his sheep. And the next thing he knew was he heard the clapping sound, and next to him the snake fell on the ground. And the snake smacked him with his with its tail, and he got such a fright. And he says, as he was running away from the snake, he saw the snake float into the air and sail back up to the hill.
 
 [01:36:54] Jan Lamprecht:  
 Okay? And apparently the locals believe in the existence of this anti-gravity snake.
@@ -927,10 +939,16 @@ There are also, Jan, reports of things moving under the sea that have been detec
 That's the kind of thing I mean that I'm thinking of. Yeah, it's unbelievable. There's so much this. There's a book that I have a UFO book which is about undersea bases and that's made for some interesting reading. It came from South America. I've not dug into that too much, but it's fascinating reading. I'll tell you what happened to me personally, if I can call it personally. I worked at a bank. I was doing consulting for a bank, and one of my users that I was dealing with was a youngish guy. And one day he said to me, he's leaving the bank now, and I said to him, well, you know, good luck, so forth. Now, now, prior to him leaving, he had he and I had often discussed UFOs and all sorts of things, and he'd always said to me it's a very fascinating subject, and he's always curious about it. And then when he left, he called me to one side and he said to me, you know, I'll show you where I'm actually going. And he opened his briefcase and he took out a letter, and it was a letter of appointment to the National Intelligence Service. So he said to me. So I said to him, "Wow, I didn't know you had these kinds of aspirations." He said, "No, it's something he's been wanting to do his whole life and so forth." So then he said to me, "You know, when I'm there, I'm going to do a bit of digging." And I said, "Yeah, yeah, yeah, right. I'm sure you will." And I didn't hear from him for about a year. And one day he phoned me and he said to me, "You know, we must get together sometime." And when we got together and we started talking, he said to me, "I actually did do a bit of snooping at National Intelligence." And now because he's inside the headquarters, he talks to people. And he said to me, "You know, here in South Africa, there's a little department in National Intelligence that deals with UFOs. There's about five or six people who work there, and whenever there's a report of a UFO, they go out in plain clothes and they pretend to be newspaper reporters and so forth, and they question the people, and then they come back and they write reports." And he used to tell me that, and he has told me this many times. He used to say to me, the United States of America has more interest in UFOs than any other country on Earth, and that the United States military and government sees itself as the premier technological power on the Earth.
 
 [01:41:49] Art Bell:  
-That would be also right.
+That would be us, all right.
 
 [01:41:50] Jan Lamprecht:  
-Yeah, and the and he says they want to keep it that way, and he says anything but anything that hints at alien technology or anything, they are the first to grab it. And he says, and he even wanted to tell me that there were stealth aircraft were being experimented with to test our defenses and all sorts of things. And another thing he also said to me was that I must beware of confusing UFO reports with reports of pilotless aircraft. He said to me that another thing he came across was that all the air forces of the world are very interested in pilotless aircraft, and they've developed these to a pretty high standard.
+Yeah, and he says they want to keep it that way.
+
+[01:41:55] Art Bell:  
+Mm-hmm.
+
+[01:41:55] Jan Lamprecht:  
+And he says anything but anything that hints at alien technology or anything, they are the first to grab it. And he says, and he even wanted to tell me that there were stealth aircraft were being experimented with to test our defenses and all sorts of things. And another thing he also said to me was that I must beware of confusing UFO reports with reports of pilotless aircraft. He said to me that another thing he came across was that all the air forces of the world are very interested in pilotless aircraft, and they've developed these to a pretty high standard.
 
 [01:42:37] Art Bell:  
 We're using them now in Afghanistan.

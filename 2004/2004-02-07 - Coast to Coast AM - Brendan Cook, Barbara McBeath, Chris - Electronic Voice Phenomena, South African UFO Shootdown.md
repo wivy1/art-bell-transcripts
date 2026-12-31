@@ -470,7 +470,7 @@ Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727
 And this is one of those moments. This would be one of those moments in radio history, where you get to do something a little bit different, a brigadier general from the South African Army who ordered the shootdown of a UFO. In a moment, we continue. Well, all right, General, welcome back. Let's pick right up. I mean, here you are out in- I guess it was- what was the lay of the land like where this thing crashed?
 
 [00:24:09] Chris:  
-It's pretty near to the Kruger National Park and the border.
+It is, um, right- It's pretty near to the Kruger National Park and the border.
 
 [00:24:17] Art Bell:  
 Oh, this was near Kruger National Park.
@@ -1217,7 +1217,13 @@ I will always, I've always been involved with this in some way as far back as I 
 And even after that, if given a choice to proceed straight to go without passing whatever zone we're about to hear from, would you do that, or do you want to take the ghostly route for a little while to try for the communications?
 
 [01:03:31] Barbara McBeath:  
-I would want to take the ghostly route, definitely.
+I would want to take the ghostly route.
+
+[01:03:34] Brendan Cook:  
+Of course you would.
+
+[01:03:34] Barbara McBeath:  
+Definitely.
 
 [01:03:35] Art Bell:  
 Oh really?
@@ -1226,7 +1232,7 @@ Oh really?
 Oh yes.
 
 [01:03:37] Art Bell:  
-Oh,
+Oh my.
 
 [01:03:37] Barbara McBeath:  
 I think it would be a learning, a continuation of learning.
@@ -2525,7 +2531,13 @@ That one actually, I think that that was actually an analog recording.
 Okay.
 
 [02:15:35] Brendan Cook:  
-So yeah, there was a hiss reduction done on that, which kind of produces that sound.
+So yeah, there was a hiss reduction done on that,
+
+[02:15:38] Art Bell:  
+Okay.
+
+[02:15:38] Brendan Cook:  
+Which kind of produces that sound.
 
 [02:15:40] Art Bell:  
 All right, all right, very good. Yeah, definitely. Again, a very very much a child's voice, unmistakably a child's voice. All right, let's keep moving. The next one, fourteen.

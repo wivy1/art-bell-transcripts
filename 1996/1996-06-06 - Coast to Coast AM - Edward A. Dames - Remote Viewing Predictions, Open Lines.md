@@ -443,10 +443,16 @@ Okay, it's dated April 8th, 1996, and on page 19, there's about five little arti
 Wow.
 
 [00:36:09] Caller 6 (Ted):  
-Okay, now that is a little article,
+Okay, now that is a-
+
+[00:36:10] Art Bell:  
+Wow. I know.
+
+[00:36:10] Caller 6 (Ted):  
+Little, little article, right at the-
 
 [00:36:11] Art Bell:  
-Right? I'll tell. I'll say this: if they were able to use satellite surveillance technology on Kaczynski, so what? I think that's kind of a cool idea, really.
+Now, I'll tell- I'll say this: if they were able to use satellite surveillance technology on Kaczynski, so what? I think that's kind of a cool idea, really.
 
 [00:36:22] Caller 6 (Ted):  
 Well, what if they start using it on me and you?
@@ -977,10 +983,10 @@ Safire's p- Safire's piece today points to the first lady. Art, looks like you'r
 I know.
 
 [01:15:31] Caller 11:  
-The Judge Hale deal. Have you heard about them not granting him immunity? The Democrats are basically
+The Judge Hale deal. Have you heard about them not granting him immunity? The Democrats are basi-
 
 [01:15:36] Art Bell:  
-That's correct, and so
+That's correct, and so he's-
 
 [01:15:37] Caller 11:  
 Democrats are basically obstructing justice.
@@ -1166,7 +1172,13 @@ Are you? Are they the typical trim their lawn very carefully, meticulous little 
 Yes, because they're older.
 
 [01:26:48] Art Bell:  
-They are, huh? So you would drop the demon seeds in the yard and move. That's pretty.
+They are, huh?
+
+[01:26:49] Caller 14 (Cindy):  
+Mm-hmm.
+
+[01:26:49] Art Bell:  
+So you would drop the demon seeds in the yard and move. That's pretty.
 
 [01:26:52] Caller 14 (Cindy):  
 Not in their yard. I'll just plant it in mine.
@@ -1175,7 +1187,13 @@ Not in their yard. I'll just plant it in mine.
 In and then you're going to move. That's pretty cold. You must really have it in for them.
 
 [01:27:00] Caller 14 (Cindy):  
-Yeah. The neighbors haven't been too kind.
+Yeah.
+
+[01:27:00] Art Bell:  
+The neighbors from-
+
+[01:27:01] Caller 14 (Cindy):  
+Well, they haven't been too kind.
 
 [01:27:02] Art Bell:  
 Neighbors from hell.
@@ -2126,7 +2144,13 @@ Well. You did it, then you did it again. I said maybe Art does know about that.
 That was Major Dames now who said that.
 
 [01:59:13] Caller 26 (Dave):  
-Oh no! When you first heard the
+Oh no!
+
+[01:59:14] Art Bell:  
+Sorry.
+
+[01:59:14] Caller 26 (Dave):  
+When you first heard about the- You said-
 
 [01:59:16] Art Bell:  
 Oh oh yes, I see. Are you the chupacabra?
@@ -2144,16 +2168,22 @@ Okay.
 All right. Thank you. I mean that would be awful, wouldn't it? He heard yesterday. Let's see. Was it picked on 6-6-96? And is it really true? Did they really pick lottery numbers of six six six? That really would be an "oh my God"-er if it's true. I mean that's too much. Now I did get a fax that said that, and I didn't read it to you because I thought, you know, I'm getting yanked on this one. But now I've had a caller say it, so now it requires further investigation. Does anybody out there know if it is true that they picked the lottery number six, six, six? That'd be too much.
 
 [02:00:58] Art Bell:  
-From Bryn Marie in San Francisco, listening, no doubt, KSFO. "Art, in her book My Life and Prophecies, Jeane Dixon predicted the birthdate of the Antichrist was February 5th, 1962. Then again, she also predicted Nixon would be the greatest president ever, and that a comet would strike Earth in the 1980s. So, we're going to just have to wait and see if she's right about the Antichrist. Yesterday, I heard a fantastic question posed to the listening audience by an astronomer, and I thought I'd pass it along. When human beings have the ability to discover once and for all whether life exists beyond Earth, which would be more alarming to you, to find there are other life forms, or that there aren't?" Well, that's a really good question. It's one that I asked this listening audience not long ago, as a matter of fact, a couple of weeks ago. Would you be more concerned to learn there is that we are alone? We are the only ones in all that you can see, all those suns, millions, billions and billions, as Dr. Sagan would say, that alone-that we are alone in all of that vastness, or that there are lots of others-it is a good question. On the first-time caller line, you're on the air. Hi. Hello. Hello, sir.
+From Bryn Marie in San Francisco, listening, no doubt, KSFO. "Art, in her book My Life and Prophecies, Jeane Dixon predicted the birthdate of the Antichrist was February 5th, 1962. Then again, she also predicted Nixon would be the greatest president ever, and that a comet would strike Earth in the 1980s. So, we're going to just have to wait and see if she's right about the Antichrist. Yesterday, I heard a fantastic question posed to the listening audience by an astronomer, and I thought I'd pass it along. When human beings have the ability to discover once and for all whether life exists beyond Earth, which would be more alarming to you, to find there are other life forms, or that there aren't?" Well, that's a really good question. It's one that I asked this listening audience not long ago, as a matter of fact, a couple of weeks ago. Would you be more concerned to learn there is that we are alone? We are the only ones in all that you can see, all those suns, millions, billions and billions, as Dr. Sagan would say, that alone-that we are alone in all of that vastness, or that there are lots of others-it is a good question. On the first-time caller line, you're on the air. Hi.
+
+[02:02:32] Caller 27 (Howard):  
+Hello.
+
+[02:02:33] Art Bell:  
+Hello, sir.
 
 [02:02:33] Caller 27 (Howard):  
-Far out. Excellent.
+Wow. Far out. Excellent.
 
 [02:02:35] Art Bell:  
 Turn your radio off, and then it'll be far out and excellent.
 
 [02:02:39] Caller 27 (Howard):  
-Okay.
+Okay. Here it is.
 
 [02:02:40] Art Bell:  
 There you go.
@@ -2972,13 +3002,19 @@ Let me say. Let me say. Lastly, and this is something you might disagree with me
 Yes, but surely you wouldn't deny them choice, would you?
 
 [02:37:21] Caller 41 (Charles):  
-Well, I'm just saying that it's just a lie that the Bible thumpers are saying.
+Well, I'm just saying that it's just a lie that the Bible thumpers are saying that-
 
 [02:37:25] Art Bell:  
 No, no, no. But I mean, if a woman wants to stay home and take care of children and be a
 
 [02:37:30] Caller 41 (Charles):  
-Well, she's a moron who's not very intelligent. But let's face the fact: Hillary Clinton has the power that she has not because she stayed home and baked cookies. She has the power that she has because she got an education and she became a very successful lawyer. And it's better to be a lawyer in this world than it is to be a homemaker. And I think that these women who want women to stay home and bake cookies are women will always be a second class citizens until they go out in the world and compete with men. And that is a fact. And some women can't accept that. And there are some women who just aren't smart enough to compete. But let's not confuse that with women who are smart, who are intelligent, and do want to compete. Let's not make fun of them.
+Well, she's a moron who's not very intelligent.
+
+[02:37:33] Art Bell:  
+Ooh.
+
+[02:37:33] Caller 41 (Charles):  
+But let's face the fact: Hillary Clinton has the power that she has not because she stayed home and baked cookies. She has the power that she has because she got an education and she became a very successful lawyer. And it's better to be a lawyer in this world than it is to be a homemaker. And I think that these women who want women to stay home and bake cookies are women will always be a second class citizens until they go out in the world and compete with men. And that is a fact. And some women can't accept that. And there are some women who just aren't smart enough to compete. But let's not confuse that with women who are smart, who are intelligent, and do want to compete. Let's not make fun of them.
 
 [02:38:14] Art Bell:  
 Well, I didn't bring up the whole thing about all the people faxed about you being the Antichrist, but now that you've done this, I'm forced to say those people might be right.

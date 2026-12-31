@@ -224,16 +224,22 @@ J.C. Cats are not demonic.
 They are the devil's familiars. You know that, sir.
 
 [00:24:46] Art Bell:  
-They are not. They're cute little furry, lovable things. J.C., haven't you have probably a cat's never loved you? Has it, J.C.?
+They are not. They're cute-
+
+[00:24:48] Caller 5 (J.C.):  
+Yes, they are!
+
+[00:24:48] Art Bell:  
+Little furry, lovable things. J.C., haven't you have probably a cat's never loved you? Has it, J.C.?
 
 [00:24:55] Caller 5 (J.C.):  
-No, but they've attacked me.
+No, but they've attacked me. That's for sure.
 
 [00:24:56] Art Bell:  
-That's for sure. Well, see, I've always credited cats with a great deal of old knowledge, and anybody who sounds like you do deserves a set of front claws right between the cheeks.
+Yeah. Well, see, I've always credited cats with a great deal of old knowledge, and anybody who sounds like you do deserves a set of front claws right between the cheeks.
 
 [00:25:06] Caller 5 (J.C.):  
-Old knowledge of the devil, the serpent, and the snake, and the cat all together against mankind. But let me tell you something: when Jerry Falwell died, he split hell wide open, going into that boiling pit of sewage because he refused to get. Only on one point, he had so many good points about him, and I feel so bad about him, which is why I want to warn you and warn your audience that he refuted me. He would not give me his television programs and radio programs, so he went to hell.
+They have the old knowledge of the devil, the serpent, and the snake, and the cat all together against mankind. But let me tell you something: when Jerry Falwell died, he split hell wide open, going into that boiling pit of sewage because he refused to get. Only on one point, he had so many good points about him, and I feel so bad about him, which is why I want to warn you and warn your audience that he refuted me. He would not give me his television programs and radio programs, so he went to hell.
 
 [00:25:34] Art Bell:  
 What happened to Edna? She home yet? You said Edna was coming home.
@@ -263,7 +269,7 @@ No, sir, I don't think so.
 Five minutes is kind of the limit, J.C.
 
 [00:26:29] Caller 5 (J.C.):  
-You need to give me your entire program. How dare you tell me to limit the Lord's Word to five minutes?
+No! You need to give me your entire program. How dare you tell me to limit the Lord's Word to five minutes?
 
 [00:26:35] Art Bell:  
 That is a thought. What if he had the whole program?
@@ -578,7 +584,13 @@ Okay, you and I are talking about different things, but I don't dismiss at all w
 Art, do you think? I agree with you. Do you think that digital recording has actually hurt the art form? Do you think it's hurt people's sense of euphoria when listening to a record? Do you think a classic record could be made on digital?
 
 [00:38:44] Art Bell:  
-I take nothing away from what you're saying. I think what you're saying has merit. That's it. But you and I are talking about different things. It's the amount of bandwidth. If they would give more bandwidth space to and get a higher digital rate,
+I take nothing away from what you're saying. I think what you're saying has merit. That's it. But you and I are talking about different things. It's the amount of bandwidth. If they would give more bandwidth space to-
+
+[00:38:56] Caller 8:  
+Yes, yes, yes.
+
+[00:38:57] Art Bell:  
+And get a higher digital rate,
 
 [00:38:59] Caller 8:  
 And that's the reason why I mentioned it because someone explained to me recently that analog can record more information than digital can at this time, and so you got me thinking about what I do with my living, and I just wanted to know what your opinion was because I know that you've been around analog for so many years, and I'd like to know, are do you, is there, are there digital recordings that you enjoy?
@@ -1031,10 +1043,22 @@ All right, tell Gary I am interested.
 Wonderful. I think that's a fantastic idea.
 
 [01:33:07] Art Bell:  
-At least that's a good controlled experiment. And you know, if necessary, we could put a picture of the Ecosphere up on the website for anybody and everybody to see. But I'm not convinced it's important.
+At least that's a good controlled experiment. And-
+
+[01:33:11] Lynne McTaggart:  
+Absolutely.
+
+[01:33:11] Art Bell:  
+You know, if necessary, we could put a picture of the Ecosphere up on the website for anybody and everybody to see. But I'm not convinced it's important.
 
 [01:33:20] Lynne McTaggart:  
-Okay. Well, we might just need. They may just need on your site and on my site a picture of Gary's lab. We could have the site. The only problem is it's not a problem of them seeing the Ecosphere. It's a problem of them having to stare at the same image at the same time. But we could work out all kinds of ways where, as I say, instead of having them come to the website, we can have the stuff go to them, so they just click on a on something, and the image gets downloaded down to their computer.
+Okay. Well, we might just need. They may just need on your site and on my site a picture of Gary's lab. We could have the site. The only problem is it's not a problem of them seeing the Ecosphere. It's a problem of them having to stare at the same image at the same time.
+
+[01:33:38] Art Bell:  
+Mm-hmm.
+
+[01:33:38] Lynne McTaggart:  
+But we could work out all kinds of ways where, as I say, instead of having them come to the website, we can have the stuff go to them, so they just click on a on something, and the image gets downloaded down to their computer.
 
 [01:33:53] Art Bell:  
 Right, right, right. We can do that. All right.
@@ -1306,7 +1330,19 @@ Absolutely. I mean, that is, you know, whether you want to call it the law of at
 What was he doing this? Was he doing this for himself? Was he doing this to screw up his opponent, which he probably did, or was he doing this to create a reality?
 
 [02:00:33] Lynne McTaggart:  
-He was doing it to create a reality, and he has admitted now that he did use these kinds of visualization and mind techniques. But when you think about, you know, those little innocent rhymes that he used to do all the time, you know. If you look at them, they were highly specific intentions in disguise. Like Archie Moore is sure to hug the floor at four, you know. And if you look at that fight, Archie Moore went down on the four in the fourth round.
+He was doing it to create a reality, and he has admitted now that he did use these kinds of visualization and mind techniques. But when you think about, you know, those little innocent rhymes that he used to do all the time.
+
+[02:00:46] Art Bell:  
+Right.
+
+[02:00:46] Lynne McTaggart:  
+You know. If you look at them, they were highly specific intentions in disguise.
+
+[02:00:50] Art Bell:  
+Oh, yes. Oh, yes.
+
+[02:00:51] Lynne McTaggart:  
+Like Archie Moore is sure to hug the floor at four, you know. And if you look at that fight, Archie Moore went down on the four in the fourth round.
 
 [02:01:00] Art Bell:  
 That's right.

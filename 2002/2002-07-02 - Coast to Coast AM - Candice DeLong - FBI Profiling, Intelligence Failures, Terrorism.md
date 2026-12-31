@@ -1132,7 +1132,7 @@ But I thought they named him. I don't know anything about a missing biochemist.
 I see. All right. Well, do they? I don't know whether you have enough connections to know. Do they think they've got who did this?
 
 [01:41:52] Candice DeLong:  
-I do not know. I do not know. I haven't heard a single thing about it other than what I saw on TV last week, and it was just a brief headline. that
+I do not know. I do not know. I haven't heard a single thing about it other than what I saw on TV last week, and it was just a brief headline that they-
 
 [01:42:01] Art Bell:  
 There was really a lot of misinformation about that when it first happened. You know, they said, "Ah, this is crude. This is absolutely crude," or it was stolen from a lab or something or another. And then as time went on, they did genetic testing and they said, "Oh no, this isn't crude at all. This was actually grown and then ground to levels that would equal biowarfare material." That it was extremely sophisticated.
@@ -1548,10 +1548,10 @@ Yes.
 The last thing I read about that was that they had pretty much figured out that it was a rapid movement of the rudder by the pilot, which apparently should never be done. And that was a couple of months ago. I read that. I don't think it went away too soon. Actually, I'm not worried about that plane accident being a part of any terrorist terrorist act at all. Apparently, they've got a lot of structural engineers have come to the same conclusion.
 
 [02:18:00] Art Bell:  
-I mean, right now in America, if just one airplane went down and it was clearly a terrorist action, it would devastate our economy. I mean, I mean, oh
+I mean, right now in America, if just one airplane went down and it was clearly a terrorist action, it would devastate our economy. I mean, the-
 
 [02:18:10] Candice DeLong:  
-My gosh!
+Oh my gosh!
 
 [02:18:11] Art Bell:  
 Yeah, any major terrorist action at all is going to really wreck the economy. I mean, just looking at what's already occurred since nine eleven, I don't even know what kind of price tag you could put on that. But

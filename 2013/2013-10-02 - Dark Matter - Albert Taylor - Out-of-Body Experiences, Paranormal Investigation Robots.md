@@ -451,8 +451,8 @@ All right, so now you're, you're, you're. I want a straight on answer here. Don'
 [01:26:06] Albert Taylor:  
 Yes, yes. I don't understand them completely.
 
-[01:26:09] Art Bell:  
-Straight on answer. We don't.
+[01:26:08] Art Bell:  
+Good. Straight on answer. We don't.
 
 [01:26:11] Albert Taylor:  
 Yeah, I don't understand them completely, but yes, the human consciousness survives the death of the physical body, and it survives in different states. Some of the states are capable of interacting with the physical world. And actually, this is the ones that the cases I think are the more interesting ones are not when you get some in some nonsense EVP that says the window is open or the couch is brown or something like that. That to me is ridiculous and doesn't really go anywhere. The ones that I think are very interesting is when it's interactive when you ask a question and it ask actually answers the question. And that's ones I've had where I asked this this I was in this situation on the Queen Mary, and I asked, "What is your name?" And the in whatever it was answered, Johnny. So those are the ones I think are very, very interesting.
@@ -764,10 +764,16 @@ It is what it is.
 It is what it is.
 
 [02:08:14] Art Bell:  
-Yeah, okay, all right. All right. That's going to get people really frantic trying to get to the right place on the website. But it is a recent saucer photograph, and it's framed by these windjennies, these monster windjennies in California. So you can decide its size for yourself. Of course, you can't know exactly the distance from that object, but it's a good yeah, it's a very good photograph. You are on the air with Dr. Albert Taylor. Hello,
+Yeah, okay, all right. All right. That's going to get people really frantic trying to get to the right place on the website. But it is a recent saucer photograph, and it's framed by these windjennies, these monster windjennies in California. So you can decide its size for yourself. Of course, you can't know exactly the distance from that object, but it's a good yeah, it's a very good photograph. You are on the air with Dr. Albert Taylor. Hello.
 
 [02:08:46] Caller 1:  
-Hello, hi, Art. Mega Roswell.
+Hello, hi, Art.
+
+[02:08:47] Art Bell:  
+Hi.
+
+[02:08:47] Caller 1:  
+Mega Roswell.
 
 [02:08:49] Art Bell:  
 Thank you.
@@ -1058,7 +1064,13 @@ Well, what I keep reading in the local papers are that it just keeps yeah keeps 
 Gotcha. All right, I don't want to take Doctor Taylor's time, but I did. We'll talk more about that. Do you have a question for you?
 
 [02:37:12] Caller 6:  
-Okay. Well, Doctor Taylor, you mentioned earlier when you mentioned the out-of-body experience, it kind of reminded me of when I was a teenager. My uncle was starting to get into, I think he called it ESP, and I just remember a story he had mentioned one time where he was sitting, relaxing, trying to relax, trying to get into, I suppose, his meditative state. You were speaking of, and he said he was home alone, sitting in his chair, and he was thinking, "Geez, I would like to be in bed." And so he got up out of his chair and walked into his bedroom, and then got the hell scared out of him because he said he saw himself laying in bed, and all of a sudden this figure, you know, and it shocked him. And all of a sudden his figure rose out of bed, and he said it just like somebody hit him with a full body slam, and it surprised him. But I just wanted your comments on that, just because that was so many years ago, and you bringing up just kind of reminded me of him describing that. I don't know if he pursued it anything any further after that, but anyhow, I just want to relate that story to you and let you comment on that.
+Okay. Well, Doctor Taylor, you mentioned earlier when you mentioned the out-of-body experience, it kind of reminded me of when I was a teenager. My uncle was starting to get into, I think he called it ESP, and I just remember a story he had mentioned one time where he was sitting, relaxing, trying to relax, trying to get into, I suppose, his meditative state. You were speaking of, and he said he was home alone, sitting in his chair, and he was thinking, "Geez, I would like to be in bed." And so he got up out of his chair and walked into his bedroom, and then got the hell scared out of him because he said he saw himself laying in bed.
+
+[02:37:52] Albert Taylor:  
+Right.
+
+[02:37:52] Caller 6:  
+And all of a sudden this figure, you know, and it shocked him. And all of a sudden his figure rose out of bed, and he said it just like somebody hit him with a full body slam, and it surprised him. But I just wanted your comments on that, just because that was so many years ago, and you bringing up just kind of reminded me of him describing that. I don't know if he pursued it anything any further after that, but anyhow, I just want to relate that story to you and let you comment on that.
 
 [02:38:21] Albert Taylor:  
 Well, that's an awesome story, and it's I hate to say use the term atypical, but a lot of people. When I mentioned earlier, even through the death process and the out-of-body experience process, when you once you find yourself out of your body, it doesn't feel all that abnormal. As a matter of fact, it feels very normal. So the fact that he rose from his body and was walking around, thinking that he was physical, makes a lot of good sense because you don't know until you try to do something that the physical body can't do, like fly or move through a wall or something like that. So there's been and that's a wonderful indication that you're having out-of-body experiences. I tell people if you wake up twice, if you wake up once and you think you're awake and then you realize you weren't and you wake up again, that's a great indication that you're capable of having out-of-body experiences and you should explore it to the fullest.
@@ -1453,8 +1465,17 @@ Definitely. And fear. Think about how fear has served us as far as the species o
 [03:11:15] Caller 14:  
 Well, yeah. I hope I get another chance to. I used to listen to Christopher Cross, “Sailing,” right before I fell asleep, and that seemed to bring it on. And I'll just try that.
 
-[03:11:25] Albert Taylor:  
-But I whatever works.
+[03:11:26] Albert Taylor:  
+Mm-hmm.
+
+[03:11:26] Caller 14:  
+But I-
+
+[03:11:27] Art Bell:  
+Whatever-
+
+[03:11:27] Albert Taylor:  
+Well, whatever works.
 
 [03:11:28] Caller 14:  
 Yeah, you caught me off guard. Like I said, I want to say Mega Roswells, and it's a pleasure talking to you both.
@@ -1547,16 +1568,34 @@ Listen, everybody, maybe you could do me a favor. It's obvious to me, just on th
 And hello, you're on the air with Doctor Albert Taylor.
 
 [03:20:43] Caller 17:  
-Thank you, Art. And Doctor Taylor, I became a fan of yours since I heard an Art Bell program late last century.
+Thank you, Art. And Doctor Taylor, I became a fan of yours since I heard an Art Bell program late last century, where you-
 
 [03:20:51] Albert Taylor:  
+Oh.
+
+[03:20:52] Art Bell:  
+Come on.
+
+[03:20:53] Albert Taylor:  
 Wow! Thanks a lot.
 
-[03:20:56] Caller 17:  
-Yeah, thanks. Appreciate it. I think you said something like life without reincarnation is like a play with just one act. There's not enough time for character development. That was very yes.
+[03:20:56] Art Bell:  
+Yeah, thanks.
 
-[03:21:09] Albert Taylor:  
-Wow! Thank you, thank you. Yes, I did say that.
+[03:20:58] Albert Taylor:  
+Appreciate it.
+
+[03:21:00] Caller 17:  
+I think you said something like life without reincarnation is like a play with just one act. There's not enough
+
+[03:21:05] Albert Taylor:  
+Yeah.
+
+[03:21:06] Caller 17:  
+time for character development. That was very-
+
+[03:21:08] Albert Taylor:  
+Yes. Wow! Thank you, thank you. Yes, I did say that.
 
 [03:21:12] Caller 17:  
 Well, it sort of seems like Earth is a free will school for junior creators, and by your beliefs, so you manifest. That's what I'm getting from you.

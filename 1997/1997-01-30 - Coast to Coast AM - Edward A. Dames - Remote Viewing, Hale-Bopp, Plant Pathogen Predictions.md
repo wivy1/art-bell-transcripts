@@ -146,7 +146,13 @@ Let's get back to target reference numbers, formerly called coordinates, formerl
 Right.
 
 [00:21:32] Ed Dames:  
-Then I could simply do that and go through 45 minutes of protocols to establish basic identities of the people or persons who did that. I do not need a target reference number to do but when I task this task out to my professional viewers, or I use it for a training target and instruction, then I assign it a random number so that the student or the professional does not know what the target is consciously. That keeps conscious awareness out of the picture, and so I use it as a control measure. That's all
+Then I could simply do that and go through 45 minutes of protocols to establish basic identities of the people or persons who did that. I do not need a target reference number to do but when I task this task out to my professional viewers, or I use it for a training target and instruction, then I assign it a random number so that the student or the professional does not know what the target is consciously.
+
+[00:22:00] Art Bell:  
+Okay.
+
+[00:22:00] Ed Dames:  
+That keeps conscious awareness out of the picture, and so I use it as a control measure. That's all
 
 [00:22:05] Art Bell:  
 There. There are, and I know you're a stickler for controls. And then these various people are given this target reference number. They independently view the target. If I stop me when I got it wrong, and the results, in order for your company to issue a known result or something you've got 100% confidence in. all six or eight have to come back with the same or nearly the same result, or how do you assess that?
@@ -383,7 +389,7 @@ When you announce something like this, the fact that you have identified a hoax,
 I think so. Yes, we do. I think that people should be responsible and accountable. In the case of Mr. Santilli, who was associated with the hoax, I more power to him. He's a good salesman. He has a that's a nice trick. He pulled the wool over a lot of people's eyes, and I think it teaches people to be more careful. So I really don't hold a grudge against Mr. Santilli. He was really a P.T. Barnum. He gives the people what they want.
 
 [00:38:22] Art Bell:  
-Huh. Can you?
+Uh-huh. Can you te-
 
 [00:38:24] Ed Dames:  
 It's David Copperfield through the Great Wall trick. Those kinds of things. How the great magicians of the world are able to do their things. There, we're not going to really divulge. Those are good training targets, but we're not going to divulge the methods by which someone like David Copperfield pulls off some of his stunts. For obvious reasons, that's how these people make a living.
@@ -416,7 +422,13 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 It is and I'm Art Bell. My guest is Psi Tech's Major Ed Dames, and in a moment, Ed Dames on Courtney Brown. Right, back now to Psi Tech's Major Ed Dames. I understand that in the remote viewing community, everybody follows what's going on very carefully, and I'm sure that Ed has followed what has gone on with Courtney Brown, and I know that all of you have. So, obviously, Ed, we would like to get your take on the whole Courtney Brown affair.
 
 [00:42:24] Ed Dames:  
-I can give you my take on that. I'm not going to take the kid gloves off, but I will give you my take. I do have to let the cat out of the bag, however, on something that's important, and I'll have more to say about it. It is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
+I can give you my take on that. I'm not going to take the kid gloves off, but I will give you my take.
+
+[00:42:34] Art Bell:  
+All right.
+
+[00:42:34] Ed Dames:  
+I do have to let the cat out of the bag, however, on something that's important, and I'll have more to say about it. It is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
 
 [00:42:58] Art Bell:  
 That's not the cat out of the bag. That's an explosion.

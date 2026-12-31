@@ -1853,7 +1853,7 @@ Or can give.
 Or can give, yeah.
 
 [01:59:08] Art Bell:  
-All right, a few questions. We're going to start peppering you with questions. Wildcard line, you're on the air with Charles Ostman. Good morning.
+Uh-huh. All right, a few questions. We're going to start peppering you with questions. Wildcard line, you're on the air with Charles Ostman. Good morning.
 
 [01:59:17] Caller 14 (Clint):  
 Hello, Mister Bell.
@@ -2135,7 +2135,7 @@ Yes, yeah, it's in the daily news. Now this has been going for years. He's just 
 I hadn't heard of this. I mean, we've all heard about it in science fiction. You're telling me there's actually a guy walking around with a chip in his brain?
 
 [02:09:49] Charles Ostman:  
-Yeah, yeah, this is from Britain. In fact, his last name is Nagle. I can even pull up the article on my computer.
+Yeah, yeah, this is in Britain. In fact, his last name is Nagle. I can even pull up the article on my computer screen.
 
 [02:09:53] Art Bell:  
 What is he able to do?

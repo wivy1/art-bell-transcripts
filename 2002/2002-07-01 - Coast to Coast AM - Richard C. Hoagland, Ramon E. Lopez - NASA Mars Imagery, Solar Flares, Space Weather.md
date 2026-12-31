@@ -2039,7 +2039,13 @@ No, but it doesn't surprise me when something goes off on the sun. The first thi
 How quickly? How quickly?
 
 [02:31:29] Ramon E. Lopez:  
-Eight minutes. We're eight light minutes from the sun.
+Eight minutes.
+
+[02:31:29] Art Bell:  
+Eight-
+
+[02:31:30] Ramon E. Lopez:  
+We're eight light minutes from the sun.
 
 [02:31:31] Art Bell:  
 Eight light minutes. So the first of what hits us, the fast stuff, gets here in eight minutes.

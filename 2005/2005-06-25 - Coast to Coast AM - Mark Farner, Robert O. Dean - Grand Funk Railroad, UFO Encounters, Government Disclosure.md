@@ -437,13 +437,31 @@ Turning into a pancake.
 Yeah.
 
 [00:28:43] Art Bell:  
-Yeah. So with that kind of an experience, if you think they're not of this earth, that would change a lot of things. Or actually, I, you know, we go around about this all the time on this program. You know, spirituality and religion versus the possibility that what if we were put here by them?
+Yeah. So with that kind of an experience, if you think they're not of this earth, that would change a lot of things. Or actually, I, you know, we go around about this all the time on this program. You know, spirituality and religion
+
+[00:28:59] Mark Farner:  
+Mm-hmm.
+
+[00:29:00] Art Bell:  
+Versus the possibility that what if we were put here by them?
 
 [00:29:07] Mark Farner:  
 And they're keeping track of us.
 
 [00:29:10] Art Bell:  
-Well, that's one thought. Yes.
+Well,
+
+[00:29:11] Mark Farner:  
+Yeah.
+
+[00:29:11] Art Bell:  
+That's one thought.
+
+[00:29:12] Mark Farner:  
+Yeah.
+
+[00:29:12] Art Bell:  
+Yes.
 
 [00:29:13] Mark Farner:  
 Yeah, that's, you know, it's all speculation, of course. But after seeing that, and well, let me tell you just one little addition to that, Art, because my cousin who lived in the neighboring town had a water business, sold water softeners, water distillers, you know, water purifiers, and he was into it. I was out seeing him, and I was telling him this is the first time I'd ever told anybody about this because my mother told us if we had ever said anything to anybody that she was, you know, she was going to kill us because back then in '68, course it was all the swamp gas and the weather balloons and all these things that people said were UFOs, and they came off as kooks in the paper, and she didn't want to be a kook or any of us to be labeled as kooks.
@@ -2411,7 +2429,13 @@ Well, I'm absolutely willing to believe that -
 That an object the size of this tenth planet passing close to Earth with the gravitational effects would cause cataclysmic end of life type events.
 
 [02:10:03] Robert O. Dean:  
-Art, it depends on whether it and we are on the same side of the sun when it makes its pass. The records are pretty clear that there have been cataclysmic disasters in the past. If it and we are on the same side of the sun when it makes its pass, we're in for a hell of a ride. We're going to have volcanoes and earthquakes and tidal waves that you wouldn't believe. And I believe that the government is aware of that. And I believe that the government is taking steps to try to what do they call it? Just you know, do a little planning.
+Art, it depends on whether it and we are on the same side of the sun when it makes its pass.
+
+[02:10:08] Art Bell:  
+Uh-huh.
+
+[02:10:09] Robert O. Dean:  
+The records are pretty clear that there have been cataclysmic disasters in the past. If it and we are on the same side of the sun when it makes its pass, we're in for a hell of a ride. We're going to have volcanoes and earthquakes and tidal waves that you wouldn't believe. And I believe that the government is aware of that. And I believe that the government is taking steps to try to what do they call it? Just you know, do a little planning.
 
 [02:10:38] Art Bell:  
 And you think the Vatican's aware of it as well?
@@ -2528,7 +2552,7 @@ Ah, I've got to have to give that some serious thought.
 That gives you some example of the kind of thinking that's going on in government. For example, they've discovered a massive facility under the ice in Antarctica, at Lake Vostok.
 
 [02:16:17] Art Bell:  
-Boy.
+Boy, I've heard the rumors.
 
 [02:16:18] Robert O. Dean:  
 Apparently it's an alien facility, and it's at one end of Lake Vostok.

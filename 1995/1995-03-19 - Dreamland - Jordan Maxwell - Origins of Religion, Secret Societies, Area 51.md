@@ -229,7 +229,7 @@ And he's, and this owl stands in front of a bonfire, and I see all of these impo
 Obviously, the people who lead this world are very wise because they can, like the owl, can see things in the dark, implying that there is a whole world of knowledge out there that we're not privy to as normal citizens. And I think it's an idea whose time has come to at least make people aware of some of the tricks of the trade of politics.
 
 [00:20:44] Art Bell:  
-Well, what do you think goes on at these meetings? I mean, somehow in my mind's eye, I just picture our vice president and President Clinton dancing around a giant owl, and I'm trying to figure out what you think goes on at these meetings. I mean, is there some imparting of knowledge or sharing of knowledge, or is it sort of like a ritual? Or what's the-
+Well, what do you think goes on at these meetings? I mean, somehow in my mind's eye, I just picture our vice president and President Clinton dancing around a giant owl, and I'm trying to figure out what you think goes on at these meetings. I mean, is there some imparting of knowledge or sharing of knowledge, or is it sort of like a ritual? Or what's going on?
 
 [00:21:07] Jordan Maxwell:  
 I think rituals have a lot to do with it. I think that there are certain spiritual values and knowledge which is held in common by the association, which is acted out in ritual. You know, as I said, the fire beneath the owl. There are obviously overtones. Occult symbols and emblems, which are, which have occult overtones.
@@ -547,13 +547,25 @@ I'm calling from Las Vegas.
 Las Vegas in KDWN. Excellent. Glad to have you along. Thank you very much for the call.
 
 [00:46:36] Jordan Maxwell:  
-I agree with you.
+I agree with you. I agree with what was said.
 
 [00:46:37] Art Bell:  
-And you- you agree with her. In other words, it is not that the symbols of themselves are not evil.
+And you- you agree with her.
+
+[00:46:38] Jordan Maxwell:  
+Yes.
+
+[00:46:38] Art Bell:  
+In other words, it is not that the symbols of themselves-
 
 [00:46:41] Jordan Maxwell:  
-Are not evil. It's how they're used and by who they're used.
+Are not evil.
+
+[00:46:42] Art Bell:  
+Are not evil.
+
+[00:46:43] Jordan Maxwell:  
+It's how they're used and by who they're used.
 
 And but the point is is that there are societies and organizations and organized societies and some good and some bad. And I'm saying that we know that there are societies which are dedicated to overthrows of governments. We- even the Freemasons will admit that the Illuminati did in fact operate within Freemasonry at a time, and that's even in their own literature.
 

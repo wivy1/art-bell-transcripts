@@ -211,7 +211,7 @@ Yeah, I'm a-
 So you've got a story for us, I take it.
 
 [00:22:08] Caller 2 (John):  
-Yes, I bought a house out in Eldridge, Iowa, and I only lived in it 14 months. I worked for Caterpillar, and they sold the, closed the plant, so I moved out of Iowa and moved out west here. And we were moving in, and I had just put a nine drawer dresser into the one bedroom that was going to be my daughter's bedroom, and me and my son, he's 15, carried it in there, put it in. Then I went out to the kitchen to grab a cup of coffee, and I come back to the room, and I couldn't open the door, and the dresser had slid in front of the door. At first, I thought my son.
+Yes, I bought a house out in Eldridge, Iowa, and I only lived in it 14 months. I worked for Caterpillar, and they sold the, closed the plant, so I moved out of Iowa and moved out west here. And we were moving in, and I had just put a nine drawer dresser into the one bedroom that was going to be my daughter's bedroom, and me and my son, he's 15, carried it in there, put it in. Then I went out to the kitchen to grab a cup of coffee, and I come back to the room, and I couldn't open the door, and the dresser had slid in front of the door. At first, I thought my son was in there messing with some-
 
 [00:22:55] Art Bell:  
 What, what, what, what, what? The dresser slid in front of it. Now, was somebody in the room or no?
@@ -229,7 +229,13 @@ Yeah.
 Moved itself in front of the door.
 
 [00:23:08] Caller 2 (John):  
-Yeah. And I thought my son was in the room doing something, you know. And
+Yeah. And I thought my-
+
+[00:23:11] Art Bell:  
+Oh, man.
+
+[00:23:11] Caller 2 (John):  
+I thought my son was in the room doing something, you know. And I-
 
 [00:23:14] Art Bell:  
 Sure, of course, yes.
@@ -283,7 +289,25 @@ Couldn't happen any other way.
 No, it couldn't have. I really appreciate your story. That's two stories in a row.
 
 [00:25:12] Caller 2 (John):  
-Well, I wanted to mention one other thing. I moved back to Iowa. My dad had Alzheimer's and stuff, and I was driving down the street and I saw they had an open house at that house. And I was telling my girlfriend, I said, "You know, I used to own this place," and I said, "Let's go in and take a look." You know. And I'm talking to the realtor. I did want to check. There was a little cheap, little under the counter kitchen light that I'd put in when I bought the place, and it was still there. But I talked to the realtor, and she said that house had sold seven times since I had it. Seven times. So nobody ever stayed very long in it. I don't know if anybody else had trouble or not. But
+Well, I wanted to mention one other thing. I moved back to Iowa. My dad had Alzheimer's and stuff, and I was driving down the street and I saw they had an open house at that house. And I was telling my girlfriend, I said, "You know, I used to own this place," and
+
+[00:25:28] Art Bell:  
+Right.
+
+[00:25:29] Caller 2 (John):  
+I said, "Let's go in and take a look." You know. And
+
+[00:25:32] Art Bell:  
+Yes.
+
+[00:25:32] Caller 2 (John):  
+I'm talking to the realtor. I did want to check. There was a little cheap, little under the counter kitchen light that I'd put in when I bought the place, and it was still there. But I talked to the realtor, and she said that house had sold seven times since I had it. And stuff.
+
+[00:25:47] Art Bell:  
+Seven times?
+
+[00:25:48] Caller 2 (John):  
+So nobody ever stayed very long in it. I don't know if anybody else had trouble or not. But
 
 [00:25:53] Art Bell:  
 Did you tell the realtor about?
@@ -1197,7 +1221,7 @@ No, it's been manifested in real life, but this is how it started. So this is th
 Right.
 
 [01:33:03] Caller 14 (Roland):  
-And I go, "Well, am I going up or am I going down?" You know, asking him if basically if I was going to heaven or going.
+And I go, "Well, am I going up or am I going down?" You know, asking him if basically if I was going to heaven or going to hell.
 
 [01:33:10] Art Bell:  
 In other words, you're in a dream. You don't know what you're doing.
@@ -1389,7 +1413,13 @@ I know. We actually have a friend of ours. Her family is friends with the Dalai 
 So you actually had the Dalai Lama told about this?
 
 [01:41:07] Caller 15 (Stella):  
-Yes, yes, and the Dalai Lama personally blessed and sent us herbs to kind of that we're supposed to burn in. I think like, is it every room? Asking my husband, every room in the house to get rid of the evil and try to get out whatever's in here because it's more and more each almost every day.
+Yes, yes, and
+
+[01:41:09] Art Bell:  
+Wow.
+
+[01:41:09] Caller 15 (Stella):  
+the Dalai Lama personally blessed and sent us herbs to kind of that we're supposed to burn in. I think like, is it every room? Asking my husband, every room in the house to get rid of the evil and try to get out whatever's in here because it's more and more each almost every day.
 
 [01:41:32] Art Bell:  
 Oh, why are you still there?
@@ -1650,7 +1680,13 @@ Well, happy Halloween, Art, and Roswells.
 Thank you.
 
 [01:58:22] Caller 19 (Candace):  
-I have a ghost story for you. In the late summer of 2011, a really close friend, Holly, moved to Louisville, Kentucky.
+I have a ghost story for you.
+
+[01:58:25] Art Bell:  
+Okay.
+
+[01:58:27] Caller 19 (Candace):  
+In the late summer of 2011, a really close friend, Holly, moved to Louisville, Kentucky.
 
 [01:58:33] Art Bell:  
 Huh.

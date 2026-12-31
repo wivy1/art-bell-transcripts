@@ -1163,7 +1163,13 @@ Hey, Art, welcome home and Happy New Years.
 Thank you.
 
 [01:30:15] Caller 27 (Rob):  
-I'm going to make my prediction, then I'm going to make a challenge or a request, whichever way you want to look at it. Okay. Okay. Which kind of ties in with my prediction a little bit.
+I'm going to make my prediction, then I'm going to make a challenge or a request, whichever way you want to look at it. Okay?
+
+[01:30:20] Art Bell:  
+Okay. Sure.
+
+[01:30:20] Caller 27 (Rob):  
+Which kind of ties in with my prediction a little bit.
 
 [01:30:23] Art Bell:  
 Okay.
@@ -1205,7 +1211,13 @@ Now I've heard when you had Ben Chertoff on the show, and I think that, I mean, 
 But Alex Jones has been on many times.
 
 [01:31:57] Caller 27 (Rob):  
-Yeah, with George, who's more sympathetic to his views. I mean, I'd like to see what even on even say Jim Marrs, who wrote a great book, The Terror Conspiracy. I mean, have somebody on that knows what they're talking about in that subject. That I mean, you could kind of see eye to eye on, even if you disagree, and have an open air debate, you know, and then see what happens. Because I mean, there's so much out there. I mean, a lot of it is garbage, obviously. Like the Larry Silverstein comment was taken way out of context, I believe. But I mean, there's so much information and questions out there. I think it should at least be talked about. Yeah, with you, do you know what I'm saying? It's a different show than you do than what George does.
+Yeah, with George, who's more sympathetic to his views. I mean, I'd like to see what even on even say Jim Marrs, who wrote a great book, The Terror Conspiracy. I mean, have somebody on that knows what they're talking about in that subject. That I mean, you could kind of see eye to eye on, even if you disagree, and have an open air debate, you know, and then see what happens. Because I mean, there's so much out there. I mean, a lot of it is garbage, obviously. Like the Larry Silverstein comment was taken way out of context, I believe. But I mean, there's so much information and questions out there. I think it should at least be talked about.
+
+[01:32:30] Art Bell:  
+Yeah, I -
+
+[01:32:30] Caller 27 (Rob):  
+Yeah, with you, do you know what I'm saying? It's a different show than you do than what George does.
 
 [01:32:35] Art Bell:  
 Yeah, we do different programs. All right, Rob. I look. I'll say this: if I I don't for one second think that the United States orchestrated its own demise with regard to 9/11. And if I really believed that it did, I couldn't live in this country. If I thought the United States killed its own citizens in a terror attack on itself, and I don't, for one second, believe this. I don't know that I could be an American anymore. And frankly, I wonder how a lot of the people who do firmly believe that can feel that way. I, I just-it's so out in total left field for me. I mean, I saw the planes. Yes, I know the controversy about not so much near the Pentagon, but it was near total disintegration, and there were plenty of plane parts found. We know it was a plane. If it didn't hit that, where the hell did that plane go? Now I'm not-I don't want to get into a big debate tonight about the nine eleven so-called truth movement. I think the truth of nine eleven is self evident. However, I'm not against looking into it further in one way or another. I don't know the appropriate way to do that. It actually, to be honest with you, it makes me angry. Not as angry as I would be if they would turn out in some way, any way at all. Even if it was nothing more than the United States government in any way at all being complicit complicit in an action that action that it would just it would tear my heart out. Literally, it would tear my heart out. So, I guess for now that's all I'll say about that. Let's go east of the Rockies to Pete in Cleveland. You're on the air.
@@ -1491,7 +1503,7 @@ No, they're still at war with the United Nations, and everybody has forgotten th
 Yeah, but
 
 [01:52:42] Caller 33 (Ron):  
-No, they're at war.
+No but. They're at war, Art.
 
 [01:52:44] Art Bell:  
 Well, there is a but. Oh, there is a but, sir.
@@ -1967,13 +1979,7 @@ I do agree that we have we've damn well got to control our borders. I don't know
 The problem is the people like the president of the United States. He can't say, but he actually doesn't believe in borders. If you really listen to what the way he talks, it's like, hey, anyone who can get in, you're in, and you got to realize too, Art. I mean, you know, you're a smart guy. People in America have visas. Their visas expire. That's how they get in here. And I notice our trade policies. Whenever we make a trade agreement, we always seem to absorb about 20 to 30% of that country's population, folks. That's also part of the trade agreement. And as these visas expire, these people aren't leaving. We can't absorb this no more. We have to have massive deportations. Without that, folks, this country, this great country, is finished.
 
 [02:14:21] Art Bell:  
-Well, all right. Massive deportations? I don't know. I suppose if somebody is found to be illegally here, they darn well ought to be deported. What we have instead of that is massive forgiveness. In other words, if you manage to remain here long enough illegally, you are forgiven and made into a citizen. And every time they do it, and it's been a cyclic thing, they say this will be the last time we're going to do this, and after this, we're going to crack down on the border, and they never do. And then later, they just do the same thing all over again. I would think if our government is as concerned about terrorism as they claim to be, that what they would do is spend some fairly serious money, and we have fairly serious money, on securing our borders, both north and south. And if we don't do that, we're going to find out that some horrible, horrible terrorist incident has occurred because somebody has walked across a border, or they've put something awful in a big rig that has come driving across one of the borders and then exploded, or aerosoled us to death. I mean, something like that is eventually going to happen, and it could be prevented by something as simple as securing our borders. Why is that wrong? What is wrong with that? We don't have to stop the farm workers. This turning into a little speech, I suppose. We need them. They do a lot of very needed labor for America, and it's just fine. But they can be monitored, controlled, and when the work is done, they go home. Why can't we do that? I'm Art Bell. Yes, here I am. All right. Last year was not a good year for predictions. We've had many good years, but last year, I think people were affected by the tsunami, and had other things on their mind. I'm going to, before the break, read a few more from last year. Pope Benedict will not be pope by the end of 2006, one way or the other, bonk. Tom from New Jersey, number 42, suitcase nuke detonates inside St. Patrick's Cathedral in late July. Good Lord, bonk. 43, George Bush will be out of office between January 31 and May 15, 2006. He'll move on to a new job, bonk. Caller from Alberta, Canada, group will help Saddam Hussein escape from custody and or kill him. Well, he's dead, but not by a group, bonk. 45, Chris from California, Iran and Israel go to war, bonk.
-
-[02:17:12] Art Bell:  
-Bad, bad, bad.
-
-[02:17:13] Art Bell:  
-46, caller from Texas, A cultural revolution. Baby boomers will revolt against youth culture. Now, that one I'm going to kind of ding, ding, ding. That has gone on. Forty-seven, Jean from Texas, Mississippi River Valley, to experience a major flood. I think that's a bonk. Forty-eight, caller from Toronto: One world government comes to power via faked UFO attack. A lot of people have said that bonk. Number forty-nine, Bob from Arizona: Suitcase nuke detonates in downtown Phoenix. Oh my God, bonk. Fifty, Ralph from Florida: Genetic testing will prove that Prince Harry is not the son of Prince Charles, and I believe that is also a bonk. So that was just a bunch of bonks. Back to your predictions for the coming year in a moment. Not to be concerned if you do not get in with your official prediction tonight. You certainly will have another opportunity tomorrow night. Roger in Omaha, Nebraska. You're on the air.
+Well, all right. Massive deportations? I don't know. I suppose if somebody is found to be illegally here, they darn well ought to be deported. What we have instead of that is massive forgiveness. In other words, if you manage to remain here long enough illegally, you are forgiven and made into a citizen. And every time they do it, and it's been a cyclic thing, they say this will be the last time we're going to do this, and after this, we're going to crack down on the border, and they never do. And then later, they just do the same thing all over again. I would think if our government is as concerned about terrorism as they claim to be, that what they would do is spend some fairly serious money, and we have fairly serious money, on securing our borders, both north and south. And if we don't do that, we're going to find out that some horrible, horrible terrorist incident has occurred because somebody has walked across a border, or they've put something awful in a big rig that has come driving across one of the borders and then exploded, or aerosoled us to death. I mean, something like that is eventually going to happen, and it could be prevented by something as simple as securing our borders. Why is that wrong? What is wrong with that? We don't have to stop the farm workers. This turning into a little speech, I suppose. We need them. They do a lot of very needed labor for America, and it's just fine. But they can be monitored, controlled, and when the work is done, they go home. Why can't we do that? I'm Art Bell. Yes, here I am. All right. Last year was not a good year for predictions. We've had many good years, but last year, I think people were affected by the tsunami, and had other things on their mind. I'm going to, before the break, read a few more from last year. Pope Benedict will not be pope by the end of 2006, one way or the other, bonk. Tom from New Jersey, number 42, suitcase nuke detonates inside St. Patrick's Cathedral in late July. Good Lord, bonk. 43, George Bush will be out of office between January 31 and May 15, 2006. He'll move on to a new job, bonk. Caller from Alberta, Canada, group will help Saddam Hussein escape from custody and or kill him. Well, he's dead, but not by a group, bonk. 45, Chris from California, Iran and Israel go to war, bonk. Bad, bad, bad. 46, caller from Texas, A cultural revolution. Baby boomers will revolt against youth culture. Now, that one I'm going to kind of ding, ding, ding. That has gone on. Forty-seven, Jean from Texas, Mississippi River Valley, to experience a major flood. I think that's a bonk. Forty-eight, caller from Toronto: One world government comes to power via faked UFO attack. A lot of people have said that bonk. Number forty-nine, Bob from Arizona: Suitcase nuke detonates in downtown Phoenix. Oh my God, bonk. Fifty, Ralph from Florida: Genetic testing will prove that Prince Harry is not the son of Prince Charles, and I believe that is also a bonk. So that was just a bunch of bonks. Back to your predictions for the coming year in a moment. Not to be concerned if you do not get in with your official prediction tonight. You certainly will have another opportunity tomorrow night. Roger in Omaha, Nebraska. You're on the air.
 
 [02:18:23] Caller 42 (Roger):  
 Art, welcome back. Happy New Year to you.
@@ -2096,12 +2102,18 @@ Hi, Art. Art, I wish you had stayed in the Philippines. I didn't want you to com
 Oh, I see. You thought I would be. Your prediction would be that I was coming back in '07.
 
 [02:23:01] Caller 46 (Mike):  
-Yes, that's exactly right. And I thought about it a long time. But there was
+Yes, that's exactly right. And I thought about it a long time. But there was a lot of rea-
 
 [02:23:05] Art Bell:  
 All right.
 
-Let me tell you. Let me tell you how close you were. All right. All right. Once we got the okay, we got the visa and the immigration all done. We called. No, actually, we went to Philippine Airlines, and we tried to book a flight in January, the first part of January. We actually thought it would be more intelligent to do that, and we went to the office, and guess what? All the flights into the middle of January coming back from the Philippines were full, and the reason for that is so many Filipinos who live elsewhere, mostly here in the U.S., go to visit their families for the holiday season, including Christmas and the New Year. And then, of course, as soon as New Year's is over, they fly home. So the only thing we could get was December 26th.
+Let me tell you. Let me tell you how close you were. All right?
+
+[02:23:10] Caller 46 (Mike):  
+All right.
+
+[02:23:11] Art Bell:  
+Once we got the okay, we got the visa and the immigration all done. We called. No, actually, we went to Philippine Airlines, and we tried to book a flight in January, the first part of January. We actually thought it would be more intelligent to do that, and we went to the office, and guess what? All the flights into the middle of January coming back from the Philippines were full, and the reason for that is so many Filipinos who live elsewhere, mostly here in the U.S., go to visit their families for the holiday season, including Christmas and the New Year. And then, of course, as soon as New Year's is over, they fly home. So the only thing we could get was December 26th.
 
 [02:24:00] Caller 46 (Mike):  
 Well, at any rate, welcome back.

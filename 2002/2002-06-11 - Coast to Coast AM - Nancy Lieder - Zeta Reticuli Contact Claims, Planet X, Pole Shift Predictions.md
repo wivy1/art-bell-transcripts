@@ -902,13 +902,25 @@ Part of our brain is indeed reptilian.
 Yes. Yes. So that and they don't all agree with each other. I mean, they're not all coming from one mindset. They definitely have differences of opinion.
 
 [01:14:00] Art Bell:  
-All right. Listen. Then we were engineered by sort of a oh I don't know a panel you know a group that's just great. And then there's this Zeta hybrid breeding program.
+All right. Listen. Then we were engineered by sort of a oh I don't know a panel you know a group that's just great. And then there's this Zeta-human hybrid breeding program.
 
 [01:14:17] Nancy Lieder:  
-Yeah.
+Yes.
 
 [01:14:17] Art Bell:  
-Now, I have I've interviewed a whole lot of abductees over the years, many, many, many. Nancy, I can't tell you. And one common thread seems to run through all of it, and that is interest in our reproductive systems. Interest in breeding with human beings. What do you know about all this?
+Now, I have I've interviewed a whole lot of abductees-
+
+[01:14:23] Nancy Lieder:  
+Yes.
+
+[01:14:23] Art Bell:  
+Over the years, many, many, many. Nancy, I can't tell you. And one common thread seems to run through all of it, and that is interest in our reproduction systems.
+
+[01:14:35] Nancy Lieder:  
+Yes.
+
+[01:14:35] Art Bell:  
+Interest in breeding with human beings. What do you know about all this?
 
 [01:14:39] Nancy Lieder:  
 Oh, a lot. I was actually a participant in the hybrid program.
@@ -2099,7 +2111,7 @@ When I used to live in Europe, there were all kinds of gargoyles up there. I mea
 Gargoyles?
 
 [02:31:29] Caller 10 (James):  
-Yes, sir. I heard.
+Yes, sir. I heard that-
 
 [02:31:30] Art Bell:  
 You mean statues of gargoyles?

@@ -989,10 +989,10 @@ Well, but-
 Experienced remote viewers know that you can participate in a much more involving experience if you have the courage to do that.
 
 [01:56:47] Art Bell:  
-Well, there are a bunch of guys, Russell, that listen to me in the joint, you know, because they don't have much better to do. They're there for years, if not their whole life. They would be particularly interested in the sexual aspect of remote viewing? Is it really actually connected to remote viewing or out of body or both? Is it all? Is all-
+Well, there are a bunch of guys, Russell, that listen to me in the joint, you know, because they don't have much better to do. They're there for years, if not their whole life. They would be particularly interested in the sexual aspect of remote viewing? Is it really actually connected to remote viewing or out of body or both? Is it all, is it all one-
 
 [01:57:07] Russell Targ:  
-I recall Jack London's story called Star Rover, which he wrote when he was in prison, about how a person is able to? Let's see. I don't know that's true. He wrote a story about a man who was in prison. Jack London may not have been in prison when he wrote this, but he wrote a book, a famous book, *Star Rover*, about a man who was in prison and learned to deal with the terrible conditions of being imprisoned by quieting his mind and just moving out of the jail cell. It was a very detailed, probably 1920, version of remote viewing about how you can have all kind of adventures, see different things, travel around the world, and have experiences, including sexual experiences, with a distant person. MacKinlay Kantor wrote a book also called Don't Touch Me.
+There's a great Jack London story called Star Rover, which he wrote when he was in prison, about how a person is able to? Let's see. I don't know that's true. He wrote a story about a man who was in prison. Jack London may not have been in prison when he wrote this, but he wrote a book, a famous book, *Star Rover*, about a man who was in prison and learned to deal with the terrible conditions of being imprisoned by quieting his mind and just moving out of the jail cell. It was a very detailed, probably 1920, version of remote viewing about how you can have all kind of adventures, see different things, travel around the world, and have experiences, including sexual experiences, with a distant person. MacKinlay Kantor wrote a book also called Don't Touch Me.
 
 [01:58:05] Art Bell:  
 Would the distant person be aware of this invasion?
@@ -1190,7 +1190,7 @@ This is Barry from Los Angeles.
 Yes, Barry.
 
 [02:21:53] Caller 8 (Barry):  
-I would like to ask a question. At first, I'd like to say that I've been a student of healing for the last year and a half, and we do some of the very same techniques that Russell is explaining. However, we're trying to go down to cellular level to the DNA, and same thing pretty much happens. Sometimes, you know, I can get in and I can see, you know, the rungs of the DNA, and you know which ones, you know, are not lighting up properly. And but the thing that Russell touched on that I want to ask the question is that what is the best way to quiet the mind? Because sometimes I'm in you know I can log in and sometimes I feel like you know my signal's multiplexed and I get all this crosstalk and-
+I would like to ask a question. At first, I'd like to say that I've been a student of healing for the last year and a half, and we do some of the very same techniques that Russell is explaining. However, we're trying to go down to cellular level to the DNA, and same thing pretty much happens. Sometimes, you know, I can get in and I can see, you know, the rungs of the DNA, and you know which ones, you know, are not lighting up properly. And but the thing that Russell touched on that I want to ask the question is that what is the best way to quiet the mind? Because sometimes I'm in, you know, I can lock in, and sometimes I feel like you know my signal's multiplexed and I get all this crosstalk and-
 
 [02:22:36] Art Bell:  
 That's a really, really good question, Russell. Right. There are nights I can lie in bed and no matter what I do, I cannot quiet my mind, and therefore I cannot sleep. So even applied to that simple problem, or not so simple problem, Russell, how does one best quiet their mind?
@@ -1370,10 +1370,10 @@ Well,
 Because once you surrender all your emotionality to being in a location away from your body, then your little apple cart can be upset while you're away from your body, and you can scare yourself.
 
 [02:36:06] Art Bell:  
-Okay. Well, but how about this, Russell? If this is real, I mean, if the remote viewing OBE aspect and the sexual aspect of this is true, and the people who experience are the recipients of this visit, for lack of a better word, if they're aware of it, then why isn't it? It's like rape.
+Okay. Well, but how about this, Russell? If this is real, I mean, if the remote viewing OBE aspect and the sexual aspect of this is true, and the people who experience are the recipients of this visit, for lack of a better word, if they're aware of it, then why isn't it- It's like rape. And if it isn't-
 
 [02:36:40] Russell Targ:  
-In my limited experience, this connection works between consenting adults who know somebody, who know one another.
+Well, in my limited experience, this connection works between consenting adults who know somebody, who know one another.
 
 [02:36:48] Art Bell:  
 Oh,
