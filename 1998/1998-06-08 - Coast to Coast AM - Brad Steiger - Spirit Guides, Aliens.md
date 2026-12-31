@@ -1774,28 +1774,34 @@ Hi, Cindy.
 Hi, Sandy.
 
 [02:23:08] Caller 12 (Sandy):  
-Hi, Mr. Steiger. Well, separating myself from the whole situation and looking on Earth while still on my body, it seems that you know there's this us against the Earth and one God. And I heard someone on our show the other night that said, you know, we're all just a human Petri dish, and we were all genetically engineered. And there's a bunch of little gods out there that are really pulling the strings. Sometimes I feel like I'm spinning my wheels. Your opinion?
+Hi, Mr. Steiger. Well, separating myself from the whole situation and looking on Earth while still on my body, it seems that you know there's this us against the Earth and one God. And I heard someone on Art's show the other night that said, you know, we're all just a human Petri dish, and we were all genetically engineered. And there's a bunch of little gods out there that are really pulling the strings. Sometimes I feel like I'm spinning my wheels. Your opinion?
 
 [02:23:42] Brad Steiger:  
 Precisely, please. What are you asking me?
 
 [02:23:45] Caller 12 (Sandy):  
-There was a gentleman on our show the other night that has the theory that he's interpreted from the Bible that
+There was a gentleman on Art's show the other night that has the theory that he's interpreted from the Bible that
 
 [02:23:51] Brad Steiger:  
 Oh, I see.
 
 [02:23:52] Caller 12 (Sandy):  
-Actually, from
+we're genetically engineered from-
 
-[02:23:53] Art Bell:  
-Actually, ma'am, from Sumerian text, if you recall.
+[02:23:52] Art Bell:  
+Actually, from Sumerian- actually, ma'am, from Sumerian text, if you recall.
 
 [02:23:56] Caller 12 (Sandy):  
 Oh, I'm sorry.
 
 [02:23:57] Art Bell:  
-All right, the Sumerians kept records in rock, and this goes to the Zecharia Sitchin theory of the 12th Planet,
+All right, the Sumerians kept records
+
+[02:24:00] Brad Steiger:  
+Right.
+
+[02:24:00] Art Bell:  
+in rock, and this goes to the Zecharia Sitchin theory of the 12th Planet,
 
 [02:24:08] Brad Steiger:  
 Right, right,

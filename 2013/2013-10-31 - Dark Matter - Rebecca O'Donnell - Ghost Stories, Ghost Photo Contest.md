@@ -256,10 +256,10 @@ Yeah, no, no reports of ghosts, right?
 No, and it was a very strange thing. And my dog would never go in that room. We sat there and decided, well, this is pretty strange. So she said, "Well, it's not going to be my daughter's bedroom." She says, "That's going to be your poker room then." And so,
 
 [00:24:29] Art Bell:  
-So is that?
+And so is that what it was?
 
 [00:24:30] Caller 2 (John):  
-I moved my dresser and the daughter into the other room. So all I put in there was my poker table and stereo. You know.
+I moved my dresser and the daughter into the other room. So all I put in there was my poker table and stereo. You know. But-
 
 [00:24:37] Art Bell:  
 How did you do at poker after that?
@@ -1773,10 +1773,10 @@ Sure.
 So there's a lot of history in that town. A lot of people met untimely deaths in Deadwood, South Dakota, and that's why I think there are a lot of ghosts in that town too. And one of them used to hang out at the radio station and do crazy things when, especially overnights. One of my
 
 [02:09:40] Art Bell:  
-Yeah, poor overnight guys. So you said there,
+Yeah, poor overnight guys. We get it.
 
-[02:09:44] Caller 20 (Darren):  
-You said there, overnight one night. You remember the old AP teletype machines that used to
+[02:09:43] Caller 20 (Darren):  
+So you said there- You said there, overnight one night. You remember the old AP teletype machines that used to
 
 [02:09:49] Art Bell:  
 Clearly, yes.
@@ -1944,7 +1944,13 @@ Hi, Art. Roswells.
 Thank you.
 
 [02:20:28] Caller 24 (Mike):  
-Good. Well, my story started about 23 years ago. My father had rented a house from his boss. Split entry house, cathedral ceilings, beautiful place. The first night that we moved in, my first night, that was actually quite bad. I started with a really bad dream of me coming out in the back porch. We had like a large deck, and I saw this old man there, and he was sitting at a table. And when he turned around, his eyes were hollowed out; they were gone. Bad. And yeah, and he had his teeth were rotten. And just recalling that, you makes me nervous.
+Good. Well, my story started about 23 years ago. My father had rented a house from his boss. Split entry house, cathedral ceilings, beautiful place. The first night that we moved in, my first night, that was actually quite bad. I started with a really bad dream of me coming out in the back porch. We had like a large deck, and I saw this old man there, and he was sitting at a table. And when he turned around, his eyes were hollowed out; they were gone.
+
+[02:21:12] Art Bell:  
+Bad.
+
+[02:21:13] Caller 24 (Mike):  
+And yeah, and he had his teeth were rotten. And just recalling actually makes me nervous.
 
 [02:21:21] Art Bell:  
 Apparently, the eyes go before the teeth.
@@ -2103,7 +2109,7 @@ And nobody thought she was going to die, so it wasn't like somebody was just goi
 I hear you,
 
 [02:37:29] Caller 26 (Bill):  
-And the theory they had about it was, if this was a nurse who was taking care of people in the old days in that hospital, Middlesex Hospital, and a patient had asked her for some tea, and she forgot about it, forgot to bring it, and the patient died. And so their theory was, after she died, this was her way of making amends to try to comfort patients that were about to die, and they believed it totally. They were totally convinced of it, and they wouldn't let anybody tell it to anybody outside the circle of people that worked there. Because-
+And the theory they had about it was, if this was a nurse who was taking care of people in the old days in that hospital, Middlesex Hospital, and a patient had asked her for some tea, and she forgot about it, forgot to bring it, and the patient died. And so their theory was, after she died, this was her way of making amends to try to comfort patients that were about to die, and they believed it totally. They were totally convinced of it, and they wouldn't let anybody tell it to anybody outside the circle of people that worked there. Because they thought it was-
 
 [02:38:04] Art Bell:  
 As a doctor, how did you feel about this?
@@ -2517,10 +2523,10 @@ Yeah, exactly. So basically, how the story went that I heard was that just becau
 Okay. Well, I don't need the name, but it is.
 
 [03:23:36] Caller 36 (Mike):  
-No, I mean it was just a very interesting story. But like I said, I seen this, saw this apparition,
+No, I mean it was just a very interesting story. But like I said, I seen this, saw this apparition, and-
 
 [03:23:42] Art Bell:  
-And okay, we've got to run, sir. We're way out of time. But you did see an apparition, no question about that. This is Spooky Matter on Halloween.
+Okay, we've got to run, sir. We're way out of time. But you did see an apparition, no question about that. This is Spooky Matter on Halloween.
 
 [03:24:21] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.

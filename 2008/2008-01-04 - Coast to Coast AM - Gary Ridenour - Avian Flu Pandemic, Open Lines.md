@@ -152,7 +152,7 @@ Oh, I know. I know. It's not right, but I think that's the main reason. You know
 Yeah, I heard there was a frost, but it didn't really damage any crops. Apparently,
 
 [00:16:38] Caller 3 (Phil):  
-No, it didn't hold for a long time, but it really got down there. World changing. Well, I let you go. Just
+No, it didn't hold for a long time, but it really got down there. World changing. Well, I'll let you go. Just want to throw that out to you.
 
 [00:16:44] Art Bell:  
 29 degrees in Florida. All right, thank you very much for the call, and a, I guess a guess about Edna. Wildcard line one, you're on the air. Hello, wildcard line one, going once, going twice, going three times, gone like the wind. Wildcard line two, you're on the air.

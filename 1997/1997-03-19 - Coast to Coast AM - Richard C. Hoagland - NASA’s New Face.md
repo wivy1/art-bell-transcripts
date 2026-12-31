@@ -197,10 +197,10 @@ There are obvious examples now which can be attributed definitely to the hole.
 Mutated frogs, Richard. Albino frogs in England. I didn't send you that one. And you know, out here in Las Vegas, they found fish with just absolutely horrible mutations in Lake Mead. You know, Lake Mead, the water supply for Las Vegas, and all over the planet, we've got the Larsen ice shelf ready to slide into the water, crack off. People are worried about the Ross ice shelf, and it just goes on and on and on. The state of the environment here is it a reason, in your view, to be really concerned, a little concerned, watchful, or we ought to be on this right now, kind of deal.
 
 [00:18:02] Richard C. Hoagland:  
-Well, we should have been on it 20 years ago. I mean, we were seeing the chickens coming home to roost. The chlorofluorocarbon problem-you know, the spray can problem-
+Well, we should have been on it 20 years ago. I mean, we were seeing the chickens coming home to roost. The chlorofluorohydrocarbon problem-you know, the spray can problem-
 
 [00:18:12] Art Bell:  
-Yeah,
+Yeah. CFC.
 
 [00:18:13] Richard C. Hoagland:  
 Which the manufacturers said was not a problem, and we put limits on in the industrial world. But in the unindustrial world, the so-called third world, those controls do not apply. And every new air conditioner and every new Freon plant in the third world, in India or in Africa or in South America, is not regulated, at least as far as I'm aware. Except maybe the new the treaty that was signed a couple of years ago, the environmental treaty in South America,
@@ -1247,10 +1247,13 @@ All of us, eight of us, spent two days at the National Space Science Data Center
 Okay, that's heartening.
 
 [01:23:12] Richard C. Hoagland:  
-From NSSDC, which have tried in a diminishing budget environment to provide this data to those of us who are pursuing interesting aspects to it. When I returned, remember I came back with some priceless original film that they had given us, and it was in the process that very night, that Friday night in November of I guess it was what ninety, what was it ninety four, ninety five, ninety four maybe. When I had to drive into Manhattan to pick up this stuff from the lab where it had been kind of transshipped up from Goddard, and that night on the phone I told one of my colleagues that I felt we had a major insight into who was trying to suppress and keep this information from the American people, and that it probably was not government. It probably was a secret group within government, between agencies that owed allegiance more to its own process than to its official agency connections, i.e. magic, i.e. secret societies. And I specifically reference Cooper's claim that Majestic Twelve was really Magic Twelve, and I said Eureka because Twelve, of course, is one of these so-called magic numbers. It's hyperdimensional, among other things. All right. That very night in New York, in front of the lab, all my material was stolen out of the car. The car was deftly broken into. Money that was in the front, you know, like for tolls and stuff, was untouched.
+From NSSDC, which have tried in a diminishing budget environment to provide this data to those of us who are pursuing interesting aspects to it. When I returned, remember I came back with some priceless original film that they had given us, and it was in the process that very night, that Friday night in November of I guess it was what ninety, what was it ninety four, ninety five, ninety four maybe. When I had to drive into Manhattan to pick up this stuff from the lab where it had been kind of transshipped up from Goddard, and that night on the phone I told one of my colleagues that I felt we had a major insight into who was trying to suppress and keep this information from the American people, and that it probably was not government. It probably was a secret group within government, between agencies that owed allegiance more to its own process than to its official agency connections, i.e. magic, i.e. secret societies. And I specifically reference Cooper's claim that Majestic Twelve was really Magic Twelve, and I said Eureka because Twelve, of course, is one of these so-called magic numbers. It's hyperdimensional, among other things. All right. That very night in New York, in front of the lab, all my material was stolen out of the car. The car was deftly broken into. Money that was in the front, you know, like for tolls and stuff-
 
-[01:25:01] Richard C. Hoagland:  
-But my suitcases with the film, with the slides, with the hard copy, with the atlases, with the treasure trove of things that I had brought back from Goddard, that I some of which I'd taken down to Goddard,
+[01:24:59] Art Bell:  
+Right.
+
+[01:25:00] Richard C. Hoagland:  
+Was untouched. But my suitcases with the film, with the slides, with the hard copy, with the atlases, with the treasure trove of things that I had brought back from Goddard, that I some of which I'd taken down to Goddard,
 
 [01:25:14] Art Bell:  
 All gone,

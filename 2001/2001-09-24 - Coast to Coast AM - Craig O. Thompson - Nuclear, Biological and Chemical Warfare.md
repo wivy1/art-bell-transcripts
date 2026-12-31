@@ -1370,21 +1370,36 @@ Yeah, and he asked, "What can we do over here?" Well, over here, it's probably t
 Yes, absolutely. You know, we as Americans, regardless of where we are, have to remain as committed to this cause, in other words, cleansing our world of terrorism, as the terrorists are committed to their cause. It's got to be balanced in that regard. How do you eat an elephant? One bite at a time? And that's how we're going to have to fight this fight again, because we're not dealing with, as you pointed out, Art, so astutely, the Soviet Union, where we knew who the enemy was when they were around.
 
 [02:10:52] Art Bell:  
-Yeah, there's no more marching your army against their army, I guess. No more that. Right. Wildcard line, you're on the air with Craig O. Thompson. Hello.
+Yeah, there's no more marching your army against their army, I guess. No more of that.
 
-[02:11:00] Caller 17 (Steven):  
-Hello. Hello, Steven, Phoenix.
+[02:10:57] Craig O. Thompson:  
+Right.
+
+[02:10:58] Art Bell:  
+Wildcard line, you're on the air with Craig O. Thompson. Hello.
+
+[02:11:00] Caller 17 (Steve):  
+Hello.
+
+[02:11:01] Art Bell:  
+Hello.
+
+[02:11:01] Caller 17 (Steve):  
+Steve in Phoenix.
 
 [02:11:02] Art Bell:  
 Yes, Steve.
 
-[02:11:03] Caller 17 (Steven):  
-Hi, Steve. What do you know about Rift Valley fever? And I'll tell you why I ask that when I hear your answer.
+[02:11:03] Craig O. Thompson:  
+Hi, Steve.
+
+[02:11:04] Caller 17 (Steve):  
+What do you know about Rift Valley fever? And I'll tell you why I ask that when I hear your answer.
 
 [02:11:11] Craig O. Thompson:  
 What do I know about Rift Valley fever?
 
-[02:11:13] Caller 17 (Steven):  
+[02:11:13] Caller 17 (Steve):  
 Right.
 
 [02:11:13] Craig O. Thompson:  
@@ -1393,7 +1408,7 @@ I only know it something I'm not aware of. I honestly can't give you an answer o
 [02:11:19] Art Bell:  
 I've heard of it, Steve. Why do you ask?
 
-[02:11:21] Caller 17 (Steven):  
+[02:11:21] Caller 17 (Steve):  
 The reason I ask is if you look at the Islamic calendar instead of the Gregorian calendar, exactly one year to the day. It's the World Trade Center attack. There was an outbreak of Rift Valley fever in Saudi Arabia. It killed huge herds of animals. That's how they discovered it, and then it wound up killing over 80 people from kidney failure. And everybody who got it died. I'm just wondering if maybe that was a test. Well, it was the exact same date, and all of these dates correlate. September 11th is on a different date every year. If you look at the Islamic calendar,
 
 [02:12:02] Craig O. Thompson:  
@@ -1402,7 +1417,7 @@ Right,
 [02:12:02] Art Bell:  
 All right,
 
-[02:12:02] Caller 17 (Steven):  
+[02:12:02] Caller 17 (Steve):  
 And they all date back to December 21st, 1992, when we U.S. troops went into Somalia.
 
 [02:12:09] Craig O. Thompson:  

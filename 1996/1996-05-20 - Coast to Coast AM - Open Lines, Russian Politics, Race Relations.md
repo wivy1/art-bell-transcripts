@@ -622,7 +622,31 @@ Oh yeah, and it is. We're going to be having a revolution here. Here in Santa Cr
 Yeah, that's what I heard.
 
 [00:52:32] Caller 11 (Dave):  
-A boater with a handgun, right? Or some kind of weapon. They said. Well, handgun. Anyway, all like you've been fretting about with all your militia nutcases out there, what they're thinking or you are afraid of is they'd all come to his aid. Well, 50 boats surrounded this lone Freeman boater out there in the bay, and they turned back the Coast Guard. Can you believe that? Ah, yes. And so they let him go, and they're probably going to track him down later and punish him. But at least he got away. And he's sitting there saying, "Don't come near my boater. It's going to be like Waco. There's going to be flames and blood, and on and on and on. You're not taking my gun."
+A boater with a handgun, right? Or some kind of weapon. They said. Well, handgun. Anyway, all like you've been fretting about with all your militia nutcases out there, what they're thinking or you are afraid of is they'd all come to his aid. Well, 50 boats surrounded this lone Freeman boater out there in the bay, and they turned back the Coast Guard.
+
+[00:52:53] Art Bell:  
+Hmm!
+
+[00:52:54] Caller 11 (Dave):  
+Can you believe that?
+
+[00:52:55] Art Bell:  
+Ah, yes.
+
+[00:52:56] Caller 11 (Dave):  
+And so they let him go, and they're probably going to track him down later and punish him. But at least he got away.
+
+[00:53:02] Art Bell:  
+Oh.
+
+[00:53:02] Caller 11 (Dave):  
+And he's sitting there saying, "Don't come near my boat or it's going to be like Waco. There's going to be flames and blood, and on and on and on."
+
+[00:53:09] Art Bell:  
+Mm-hmm.
+
+[00:53:10] Caller 11 (Dave):  
+"You're not taking my gun."
 
 [00:53:11] Art Bell:  
 Well, I don't think they wanted to take his gun. That wasn't the idea.

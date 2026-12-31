@@ -281,7 +281,19 @@ Well, and not only to our economy, but I think also, I don't think it's just an 
 Well, on many days, you live near it. You know, you can drive toward Henderson or Las Vegas, and it's like many other American cities, maybe a little worse, and is just-you don't recognize the fact that there should be a blue sky up there.
 
 [00:34:32] Harry Reid:  
-Art, when I come back to Nevada, you know, I commute from Searchlight to Vegas and then, of course, Lighterino. I did want to say, and I'm you know, I'm not promoting any of your products, but I'm going to make a call tomorrow to this radio. I need a good radio out here because you know that we depend a lot on radio and Searchlight. So I'm glad to listen, if for no other reason than to get that number for the radio.
+Art, when I come back to Nevada, you know, I commute from Searchlight to Vegas and then, of course, fly to Reno.
+
+[00:34:38] Art Bell:  
+Mm-hmm.
+
+[00:34:38] Harry Reid:  
+And I did want to say, and I'm you know, I'm not promoting any of your products, but I'm going to make a call tomorrow to this radio. I need a good radio out here because you know that we depend a lot on radio in Searchlight. So
+
+[00:34:49] Art Bell:  
+Yes.
+
+[00:34:49] Harry Reid:  
+I'm glad to listen, if for no other reason than to get that number for the radio.
 
 [00:34:53] Art Bell:  
 There you go. Well, all right. I guess everybody. What can we do? I guess the next question is, what can everybody do across the country that's worried about what's happening? What can we do?
@@ -329,7 +341,13 @@ Yep, I get a report on my mail and my phone calls, and so it's very important. Y
 What kind of influence is that on you?
 
 [00:38:05] Harry Reid:  
-I think it's. I. What else do can we depend on? You know, we're elected to use our best judgment on what we should do, but if people bring to our attention, for example, if when Chris gives me the mail report every week and I look in, I say, "Man, look at the people calling in on nukes and waste." I better take a close look at that. So yes, it does help. And not only that, if there are enough calls coming in, they'll I'll get a message before the week's out. People saying, you know, there's something has to be done about this.
+I think it's. I. What else do can we depend on? You know, we're elected to use our best judgment on what we should do, but if people bring to our attention, for example, if when Chris gives me the mail report every week and I look in, I say, "Man, look at the people calling in on nuclear waste." I better take a close look at that.
+
+[00:38:25] Art Bell:  
+Mm-hmm.
+
+[00:38:26] Harry Reid:  
+So yes, it does help. And not only that, if there are enough calls coming in, they'll I'll get a message before the week's out. People saying, you know, there's something has to be done about this.
 
 [00:38:38] Art Bell:  
 One last question, switching topics a little bit, the soft money thing. It's going to go to the president. The president is going to sign it. Would you say, with some hope in the back of his mind, that it's going to be overturned at the U.S. Supreme Court?
@@ -665,7 +683,13 @@ No.
 I mean, look what look at the from my perspective.
 
 [01:14:43] Art Bell:  
-Yeah, but I mean, all those years of essentially the same message, and we're still a tiny minority, is my point. And technologically, zoom away we go. Element 92. I just finished talking to Senator Harry Reid before I had you on about the storage and transportation, transportation. Even more scary part: the transportation of all this nuclear crap. So we're racing down this technological, perhaps suicidal, path. And the message, you know, that we are more than we are, and probably part of something much bigger. And I don't know that it's getting through.
+Yeah, but I mean, all those years of essentially the same message, and we're still a tiny minority, is my point. And technologically, zoom away we go. Element 92. I just finished talking to Senator Harry Reid before I had you on about the storage and transportation, transportation. Even more scary part: the transportation of all this nuclear crap. So we're racing down this technological, perhaps suicidal, path. And the message, you know, that we are more than we are, and probably part of something much bigger. And-
+
+[01:15:16] Brad Steiger:  
+Well, again-
+
+[01:15:16] Art Bell:  
+I don't know that it's getting through.
 
 [01:15:18] Brad Steiger:  
 It's much more than that, and it is getting through. I say, from my perspective, it has grown enormously.
@@ -2000,7 +2024,7 @@ Yeah.
 At the same time.
 
 [02:23:25] Brad Steiger:  
-Yeah, but I mean, this is before swamp. You know, you thought of those things, but it could have been will-o'-the-wisp or you know, foxfire or whatever. So I thought, well, that's a good story. So one night I'm driving home after dark, and there it is in front of my car, again just as this gentleman is describing in the headlights. But this thing came right at me and went right through my windshield and right out the rear window.
+Yeah, but I mean, this is before swamp. You know, you thought of those things, but it could have been will-o'-the-wisp or you know, firefox or whatever. So I thought, well, that's a good story. So one night I'm driving home after dark, and there it is in front of my car, again just as this gentleman is describing in the headlights. But this thing came right at me and went right through my windshield and right out the rear window.
 
 [02:23:56] Art Bell:  
 Oh my, Brad, hold it right there. Right through the car, just like that. What do you guys think we're dealing with, anyway? I'm Art Bell. We'll be right back.

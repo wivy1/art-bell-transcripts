@@ -278,7 +278,7 @@ Thank you.
 Average that out 10 years, $2.5 billion.
 
 [00:27:36] Art Bell:  
-Oh.
+Oh, per y-
 
 [00:27:36] Caller 6:  
 Out of the treasury, out of treasury, it takes in over $3 trillion a year.
@@ -958,7 +958,13 @@ Okay.
 It throws tremendous amounts of RF up into the ionosphere, and originally it was to do communications research and that sort of thing. But it was taken over by DARPA, and now there are better than rumors that say, well, they're thinking they can bounce this immense RF modulated a certain way off the ionosphere and confuse enemies on the battlefield, or worse, at a great distance. So there's an example of DARPA taking over and perhaps modifying the goals a little.
 
 [01:27:08] Daniel H. Wilson:  
-I don't know. I would be. I'm a little suspicious of that because, as far as I understand it, and I could be wrong, but I'm pretty sure I'm not. DARPA is a funding agency. So what they do is they lay out a grant and they say, "Listen, we want a lot of unmanned ground vehicles, and we need to have them by this date." And you know, they'll say things like, "Literally, they'll say two-thirds of the trucks in the military by 2020 will be unmanned," and then they say, "Who wants money?" And universities, military contract, everybody jumps out of nowhere and they say, "Hey, we can do this. We should. You should fund us, you know." And so, I don't know if they, you know, take things over, but you know, they may be funding that research.
+I don't know. I would be. I'm a little suspicious of that because, as far as I understand it, and I could be wrong, but I'm pretty sure I'm not. DARPA is a funding agency. So what they do is-
+
+[01:27:20] Art Bell:  
+Hmm.
+
+[01:27:21] Daniel H. Wilson:  
+They lay out a grant and they say, "Listen, we want a lot of unmanned ground vehicles, and we need to have them by this date." And you know, they'll say things like, "Literally, they'll say two-thirds of the trucks in the military by 2020 will be unmanned," and then they say, "Who wants money?" And universities, military contract, everybody jumps out of nowhere and they say, "Hey, we can do this. We should. You should fund us, you know." And so, I don't know if they, you know, take things over, but you know, they may be funding that research.
 
 [01:27:53] Art Bell:  
 Mm-hmm. Doctor, you have a smart home, right?
@@ -1136,7 +1142,19 @@ Yeah, that's when you flip the switch from good to evil. You know, someone dials
 Sure. So if it went evil, at the hand of someone else, the other side of the world, it would know you so well. It would get you in a flash.
 
 [01:40:47] Daniel H. Wilson:  
-Well, you know, I think that it's all about preparation when it comes to the hypothetical scenario of escaping from your smart house. What you really need is a plan. You know, kind of like I don't know when I was a kid, I had to practice the fire escape plan. You know, which route do you take in order to get out of the house? You know, and this could involve some sort of emergency supply stash. So you've got, you know, let's say an axe. The house is going to probably try to distract you with a lot of loud music, or it may even try to use evil robot logic. Everyone knows that exists. And so, what you do is you just go through the house. You destroy the sensors whenever you see them with the axe. You can chop holes through walls if you have to. Until you're able to get all your family members together and then escape. And the thing to remember though is once you get out of the house, you're still not safe because if you're living in a smart house, the chances are you might have a smart lawnmower or a smart car. You know, so you got to keep your eyes open. You know,
+Well, you know, I think that it's all about preparation when it comes to the hypothetical scenario of escaping from your smart house. What you really need is a plan. You know, kind of like I don't know when I was a kid, I had to practice the fire escape plan. You know, which route do you take in order to get out of the house? You know, and this could involve some sort of emergency supply stash. So you've got, you know, let's say an axe. The house is going to probably try to distract you with a lot of loud music, or it may even try to use evil robot logic.
+
+[01:41:22] Art Bell:  
+Mm-hmm.
+
+[01:41:22] Daniel H. Wilson:  
+Everyone knows that exists. And so, what you do is you just go through the house. You destroy the sensors whenever you see them with the axe. You can chop holes through walls if you have to.
+
+[01:41:31] Art Bell:  
+Mm-hmm.
+
+[01:41:31] Daniel H. Wilson:  
+Until you're able to get all your family members together and then escape. And the thing to remember though is once you get out of the house, you're still not safe because if you're living in a smart house, the chances are you might have a smart lawnmower or a smart car. You know, so you got to keep your eyes open. You know,
 
 [01:41:52] Art Bell:  
 So the house might be connected to the car and the lawnmower and all the rest of it. So there's any number of ways you could die.
@@ -1386,7 +1404,13 @@ Yeah, you know, I think that it's there. You could do it, but I wouldn't over-I 
 Yes, they are.
 
 [02:00:31] Daniel H. Wilson:  
-So it would be pretty tough to duplicate the abilities of a cat with a robot, even just those abilities. But you know, they actually showed that the Paro robot, when people had it, they gave it to elderly occupants at a nursing home, right? And they were given this robot, and they actually showed that they had higher reports of happiness, lower blood pressure, things like that. They had real physiological effects. So whether or not people say they're in love with it, whether or not it instills all these feelings, the bottom line really is whether it helps you or not. And in that case, it does help those residents there.
+So it would be pretty tough to duplicate the abilities of a cat with a robot, even just those abilities. But you know, they actually showed that the Paro robot, when people had it, they gave it to elderly occupants at a nursing home, right? And they were given this robot, and they actually showed that they had higher reports of happiness, lower blood pressure, things like that. They had real physiological effects. So whether or not people say they're in love with it, whether or not it instills all these feelings, the bottom line really is whether it helps you or not.
+
+[02:01:10] Art Bell:  
+Hmm.
+
+[02:01:10] Daniel H. Wilson:  
+And in that case, it does help those residents there.
 
 [02:01:15] Art Bell:  
 Well, then, if they really got cooking on this, if DARPA really put some money behind it, which they're unlikely to, we really probably. Oh, look, I'm going to go to the lines. Don in Omaha, Nebraska, you're on with Doctor Wilson.
@@ -1494,10 +1518,16 @@ Now, here is a question for you, which occurred to me as he was speaking. There,
 Yeah, you know that's another thing that Kurzweil is into. It's a way to live forever, right?
 
 [02:08:08] Art Bell:  
-Potentially, yes.
+Potentially, yes. Mm-hmm.
 
 [02:08:10] Daniel H. Wilson:  
-Yeah, I don't. You know, I think that it's it may be possible to so the interface between a brain and a computer is pretty complicated. And right now there is some really cool research in brain computer interfaces, and it's not, I mean, you know, it's very far away from uploading your mind onto a computer hard drive. But what it's all about now is it's about starting to figure out what the electrical activity in your brain corresponds to in the real world. So, for instance, the most there's a company called Cyberkinetics that has taken a human test subject, a person who sadly is in a locked in state who has no control over any part of their body, and except their brain. And so what they do is they actually open up the brain and put electrodes into the surface, and the electrodes pull out the electrical activity that's happening there.
+Yeah, I don't. You know, I think that it's it may be possible to so the interface between a brain and a computer-
+
+[02:08:18] Art Bell:  
+Right.
+
+[02:08:18] Daniel H. Wilson:  
+Is pretty complicated. And right now there is some really cool research in brain computer interfaces, and it's not, I mean, you know, it's very far away from uploading your mind onto a computer hard drive. But what it's all about now is it's about starting to figure out what the electrical activity in your brain corresponds to in the real world. So, for instance, the most there's a company called Cyberkinetics that has taken a human test subject, a person who sadly is in a locked in state who has no control over any part of their body, and except their brain. And so what they do is they actually open up the brain and put electrodes into the surface, and the electrodes pull out the electrical activity that's happening there.
 
 [02:09:08] Art Bell:  
 Right.

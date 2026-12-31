@@ -810,13 +810,13 @@ I didn't believe it. I knew it, and that changed everything.
 Okay, that's a pretty big difference. You had a body to go back to. She didn't.
 
 [01:08:51] Albert Taylor:  
-Right.
+Right. But we were the same-
 
 [01:08:52] Art Bell:  
 And you said you could feel what she felt. She could feel what you felt, right?
 
 [01:08:57] Albert Taylor:  
-Right.
+Right, exactly.
 
 [01:08:58] Art Bell:  
 So what can you tell me about the other side?
@@ -828,7 +828,7 @@ There's nothing to be afraid of.
 Well, that's nice.
 
 [01:09:03] Albert Taylor:  
-Home is where we came from. This is very temporary. This is the paranormal. That's not the paranormal. That's the normal. We will be welcomed and loved and not judged. The only judgment really comes from you judging yourself on how you lived your life.
+It's home. It's where we came from. This is very temporary. This is the paranormal. That's not the paranormal. That's the normal. We will be welcomed and loved and not judged. The only judgment really comes from you judging yourself on how you lived your life.
 
 [01:09:22] Art Bell:  
 I know I'm afraid of that.
@@ -1552,11 +1552,17 @@ An appendage?
 [02:17:35] Caller 9 (Master Lex):  
 Blue hand. Yeah, an appendage, exactly.
 
-[02:17:38] Albert Taylor:  
-Right.
+[02:17:37] Albert Taylor:  
+Right. Right.
 
 [02:17:39] Caller 9 (Master Lex):  
-So yeah, and that was my end, and of course it was very difficult to concentrate. And so I think I immediately, well, eventually slipped back into the my regular body or sleep state, whatever it was. But it was very interesting and extremely intense.
+So yeah, and that was my-
+
+[02:17:41] Albert Taylor:  
+Yeah.
+
+[02:17:41] Caller 9 (Master Lex):  
+And of course it was very difficult to concentrate. And so I think I immediately, well, eventually slipped back into the my regular body or sleep state, whatever it was. But it was very interesting and extremely intense.
 
 [02:17:54] Art Bell:  
 It was. I bet little blue orbs don't have much of an astral sex life, doctor.
@@ -1628,10 +1634,19 @@ Oh yeah, that's one of the reasons I was trying to call back in to speak to Albe
 You're talking shadow people.
 
 [02:23:01] Caller 11:  
-Well, no, they're like greeter guys. They're like watchers or something. I don't know. And the other thing, the higher self. When I've kind of requested to experience that. You have this like, at least I do. I get this like a swirling. I have a cold. Excuse me.
+Well, no, they're like Grim Reaper guys.
+
+[02:23:03] Albert Taylor:  
+No.
+
+[02:23:04] Art Bell:  
+No?
+
+[02:23:04] Caller 11:  
+They're like watchers or something. I don't know. And the other thing, the higher self. When I've kind of requested to experience that. You have this like, at least I do. I get this like a swirling. I have a cold. Excuse me.
 
 [02:23:25] Art Bell:  
-Sorry.
+It's all right.
 
 [02:23:26] Caller 11:  
 Get like a swirling euphoric, intense tornado thing going on, and you. I don't know. It just gets so intense that I end up slammed right back in my body, and I never get beyond that. Whatever it is, I don't know what to expect beyond that when you hit that swirling euphoria thing, you know, with the higher.

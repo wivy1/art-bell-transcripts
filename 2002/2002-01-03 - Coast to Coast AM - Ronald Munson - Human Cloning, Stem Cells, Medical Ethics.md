@@ -638,13 +638,13 @@ And there's like white kind of streaks, and there's a like something cylindrical
 Do you have a computer?
 
 [00:41:00] Caller 8:  
-Yes, but I'm having problems with my printer. My hard drive crashed.
+Yes, but I'm having problems with my printer. My hard drive crashed on me.
 
 [00:41:05] Art Bell:  
 You don't need a printer to send it to me.
 
 [00:41:07] Caller 8:  
-I can.
+I can. Well-
 
 [00:41:08] Art Bell:  
 You can send it as a JPEG file or whatever. As an email attachment.
@@ -845,7 +845,19 @@ It's life stuff, and but once you make it, you can't unmake it.
 What does that mean?
 
 [00:57:16] Ronald Munson:  
-Once those cells, once the stem cells begin to not only divide but to develop, they develop into certain other specialized cells, the cells that make up the brain, the cells that make up the eye, and when that happens, there's no going back.
+Once those cells, once the stem cells begin to not only divide but to develop,
+
+[00:57:23] Art Bell:  
+Right.
+
+[00:57:23] Ronald Munson:  
+They develop into certain other specialized cells, the cells that make up the brain, the cells that make up the eye,
+
+[00:57:29] Art Bell:  
+Ah.
+
+[00:57:30] Ronald Munson:  
+And when that happens, there's no going back.
 
 [00:57:33] Art Bell:  
 Well, is this material instructed to become these individual things, or within a human embryo stem cell stash, is there are there specialized stem cells that do become the brain, that then become the heart? How does it work?
@@ -1574,7 +1586,7 @@ Righto.
 So that's where the danger is.
 
 [02:03:59] Art Bell:  
-The trouble is that's also where the big yield is for the scientists.
+And the trouble is that's also where the big yield is for the scientists.
 
 [02:04:04] Ronald Munson:  
 That is where the yield is for the scientists, and I'll tell you this: your supply and demand analysis of the world is true right here because there is big money to be made out of animal organs. If they were successful, this is a market that amounts potentially to billions of dollars a year.
@@ -1798,11 +1810,23 @@ What do we get? Well, frankly, we don't know what we get. We get somebody who's 
 [02:18:47] Art Bell:  
 Are we sure we even get somebody smart, or is that pretty much a given?
 
-[02:18:52] Ronald Munson:  
-We don't know. That's only an assumption because we don't know what produces intelligence. Surely it must have something to do with the genetic inheritance, but we don't know exactly what that is. So he may just be an ordinary bright guy, but he may not be the kind of world-class genius that we associate with the name. We just don't know. As I tell people, look, imagine that you could imagine you're a tape and you erase yourself, all your memories back to your babyhood, and then the tape begins to unwind again. It begins to pick up all those noises and sounds, and it begins to reform your personality. Well, it'd be very unlikely you're going to end up the same person. Why? Because all the factors in the environment are going to be different, and we don't even know what those factors are. I mean, we can imagine some of them, but we don't know exactly what shapes people's personality, provides their motivation, but there's okay, okay.
+[02:18:51] Ronald Munson:  
+No. We don't know.
+
+[02:18:53] Art Bell:  
+We don't know.
+
+[02:18:53] Ronald Munson:  
+That's only an assumption because we don't know what produces intelligence. Surely it must have something to do with the genetic inheritance, but we don't know exactly what that is. So he may just be an ordinary bright guy, but he may not be the kind of world-class genius that we associate with the name. We just don't know. As I tell people, look, imagine that you could imagine you're a tape and you erase yourself, all your memories back to your babyhood, and then the tape begins to unwind again. It begins to pick up all those noises and sounds, and it begins to reform your personality. Well, it'd be very unlikely you're going to end up the same person. Why? Because all the factors in the environment are going to be different, and we don't even know what those factors are. I mean, we can imagine some of them, but we don't know exactly what shapes people's personality, provides their motivation,
+
+[02:19:57] Art Bell:  
+But there's a-
+
+[02:19:58] Ronald Munson:  
+Provides them with intelligence. We don't know.
 
 [02:19:59] Art Bell:  
-But all that still, all that said, there is a pretty fair chance, isn't there, that if Einstein were cloned, you would very possibly end up with a world-class thinker.
+Okay, okay. But all that still, all that said, there is a pretty fair chance, isn't there, that if Einstein were cloned, you would very possibly end up with a world-class thinker.
 
 [02:20:13] Ronald Munson:  
 It's possible, but you know we really can't go much further than that.
@@ -2192,10 +2216,10 @@ The risk of infection.
 Sure. Sure.
 
 [02:46:01] Ronald Munson:  
-There's a very little downside. It's not a pleasant experience. I believe that typically this is a bone marrow is drawn out of a big hollow needle from the hip bone. It's not something that anyone would choose to do for anything less than a serious reason. But on the other hand, it's not something considering that a life is at stake, and presumably in this case, the life of someone is close.
+There's a very little downside. It's not a pleasant experience. I believe that typically this is a bone marrow is drawn out of a big hollow needle from the hip bone. It's not something that anyone would choose to do for anything less than a serious reason. But on the other hand, it's not something considering that a life is at stake, and presumably in this case, the life of someone who is close.
 
-[02:46:29] Art Bell:  
-It's a serious reason, it obviously.
+[02:46:28] Art Bell:  
+Sure, it's impor- It's a serious reason. It- obviously.
 
 [02:46:31] Ronald Munson:  
 Yes, it is.

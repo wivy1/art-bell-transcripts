@@ -2060,7 +2060,19 @@ I know.
 So, anyways, Art.
 
 [02:00:52] Art Bell:  
-Tell me something. So much for tell me. Tell me something, sir. If you had been in my position, would you have aired what I aired tonight?
+Tell me something.
+
+[02:00:53] Caller 18 (Alex):  
+So much for-
+
+[02:00:53] Art Bell:  
+Tell me something, sir.
+
+[02:00:54] Caller 18 (Alex):  
+Sure.
+
+[02:00:55] Art Bell:  
+If you had been in my position, would you have aired what I aired tonight?
 
 [02:00:59] Caller 18 (Alex):  
 Actually, no, because it's so disgusting. But see, that's where I admire you-is that you have the guts, you have what it takes to actually bring something that that is so perverse in nature. You know, it's like you know beating your children, your grandmother.
@@ -2326,11 +2338,17 @@ As we eat a cow, I can understand that. But that's again one species eating anot
 [02:21:02] Caller 23 (Dave):  
 I don't have a problem with that. You know, if your culture says you're going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come after my pets.
 
-[02:21:18] Art Bell:  
-But as a regular practice, eating dogs to dogs—bad idea. I know it in my heart and my mind, it's a bad idea.
+[02:21:16] Art Bell:  
+But as a regular practice,
 
-[02:21:22] Caller 23 (Dave):  
-And as for partial birth abortion, I cannot conceive of any condition that a woman could go under that having most of that baby born already. I mean, if she sneezes, the rest of him's going to be out, and it's going to be over with. There's not going to be a problem anymore.
+[02:21:16] Caller 23 (Dave):  
+As a regular practice, no.
+
+[02:21:16] Art Bell:  
+Feeding dogs to dogs, bad idea. I know it in my heart and my mind, it's a bad idea.
+
+[02:21:21] Caller 23 (Dave):  
+Mm-hmm. And as for partial birth abortion, I cannot conceive of any condition that a woman could go under that having most of that baby born already. I mean, if she sneezes, the rest of him's going to be out, and it's going to be over with. There's not going to be a problem anymore.
 
 [02:21:42] Art Bell:  
 But sir, there are a million, million, million-there's a million babies born, millions of them, and there are a million different circumstances. It may be very rare, but I do believe it can happen.
@@ -2426,10 +2444,10 @@ Love you.
 See you later. We'll be right back.
 
 [02:25:27] Art Bell:  
-Once again, here I am. Good morning. All right. Again, I really hope you know I understand that when you make a statement about abortion, either pro con or whatever, that you annoy about half the people out there, because the American people are split down the middle. And all I'm saying is that reasonable people should be able to come to a reasonable conclusion with regard to what can or should and should not be done with regard to abortion. I think people who think that it should be free and easy and on demand are out of their minds. It's nothing less than the taking of life. But I do not believe that there are circumstances, rare though they might be, where the life of the mother would be in jeopardy. And I'm just simply telling you that in my case, if that was the case, there wouldn't be any contest. Do you understand? There wouldn't be any contest. You're talking about one life versus the other-easy choice for me. And I think that if you know if the medical community can't agree on this, which they can't, then you and I are not going to agree on this, are we? And then this-hey, Art, I heard on the radio that you're going to change your starting time from 11 p.m. to 10 p.m. beginning on the 16th of June. Can you confirm or deny? Sure, I confirm, Duane in Klamath Falls for you. That is true. I will begin the show at 10 o'clock beginning June 16th, going into the 17th. We'll begin an hour earlier and end an hour earlier, and then go into repeat, beginning at 3 a.m. Pacific time. So that is a confirmation. West of the Rockies, you're on the air. Hello. Hello,
+Once again, here I am. Good morning. All right. Again, I really hope you know I understand that when you make a statement about abortion, either pro con or whatever, that you annoy about half the people out there, because the American people are split down the middle. And all I'm saying is that reasonable people should be able to come to a reasonable conclusion with regard to what can or should and should not be done with regard to abortion. I think people who think that it should be free and easy and on demand are out of their minds. It's nothing less than the taking of life. But I do not believe that there are circumstances, rare though they might be, where the life of the mother would be in jeopardy. And I'm just simply telling you that in my case, if that was the case, there wouldn't be any contest. Do you understand? There wouldn't be any contest. You're talking about one life versus the other-easy choice for me. And I think that if you know if the medical community can't agree on this, which they can't, then you and I are not going to agree on this, are we? And then this-hey, Art, I heard on the radio that you're going to change your starting time from 11 p.m. to 10 p.m. beginning on the 16th of June. Can you confirm or deny? Sure, I confirm, Duane in Klamath Falls for you. That is true. I will begin the show at 10 o'clock beginning June 16th, going into the 17th. We'll begin an hour earlier and end an hour earlier, and then go into repeat, beginning at 3 a.m. Pacific time. So that is a confirmation. West of the Rockies, you're on the air. Hello.
 
 [02:27:28] Caller 25 (Matthew):  
-Art.
+Hello, Art.
 
 [02:27:28] Art Bell:  
 Yes.
@@ -2441,10 +2459,10 @@ Hey, here's a scenario. Well, this Matthew, I'm calling from Colorado.
 Yes, sir.
 
 [02:27:33] Caller 25 (Matthew):  
-Okay, your wife's in the eighth month of her of her of her
+Okay, your wife's in the eighth month of her pregnancy.
 
 [02:27:39] Art Bell:  
-Pregnancy. Pregnancy, yes.
+Pregnancy, yes.
 
 [02:27:39] Caller 25 (Matthew):  
 The doctor comes to you and says the baby has something. There's possibly a 40% chance it could kill your wife. Are you going to have an abortion or not?
@@ -2714,22 +2732,28 @@ And you don't either.
 It's I think a matter of convenience.
 
 [02:37:21] Art Bell:  
-I I well. That's what people unfortunately. You know. All right. I appreciate the call, and I understand that's the argument that people make, who are anti-abortion, and I understand anti-abortion because I'm more anti-abortion than not. But it's not an absolute. It's not an absolute. We don't live in an absolute world. We live in a world full of shades of gray. Between white and black, there are shades of gray, and that's the world for the most part we live in. There are damn few absolutes. First-time caller line, you're on the air. Hello. Hello,
+I I well. That's what people unfortunately. You know. All right. I appreciate the call, and I understand that's the argument that people make, who are anti-abortion, and I understand anti-abortion because I'm more anti-abortion than not. But it's not an absolute. It's not an absolute. We don't live in an absolute world. We live in a world full of shades of gray. Between white and black, there are shades of gray, and that's the world for the most part we live in. There are damn few absolutes. First-time caller line, you're on the air. Hello.
 
 [02:38:00] Caller 28:  
-Art.
+Hello, Art.
 
 [02:38:01] Art Bell:  
 Yes, turn your radio off, please.
 
 [02:38:02] Caller 28:  
-I did.
+Yep, I did.
 
 [02:38:03] Art Bell:  
-Good. Thank you.
+Good.
 
-[02:38:04] Caller 28:  
-I didn't call about this abortion thing. That's fine. I've only got one opinion on it. Let the government get out of it, and let the doctors and people handle it. That's it. Anyway, I called you about this pet thing.
+[02:38:03] Caller 28:  
+Thank you. I didn't call about this abortion thing.
+
+[02:38:07] Art Bell:  
+That's fine.
+
+[02:38:08] Caller 28:  
+I've only got one opinion on it. Let the government get out of it, and let the doctors and people handle it. That's it. Anyway, I called you about this pet thing.
 
 [02:38:20] Art Bell:  
 Yes.
@@ -3026,7 +3050,16 @@ Yes, I just want to say first of all that you guys have been gone since five, so
 In China?
 
 [02:56:01] Caller 32 (Steve):  
-No, right here, in the form of organ transplantation, blood transfusion.
+No, right here, in the form of organ transplantation.
+
+[02:56:08] Art Bell:  
+Um.
+
+[02:56:09] Caller 32 (Steve):  
+Blood transfusion.
+
+[02:56:10] Art Bell:  
+Um.
 
 [02:56:13] Caller 32 (Steve):  
 I mean, it's a form.
@@ -3080,7 +3113,13 @@ I didn't.
 I don't have a heater, so I was using Coleman lanterns for heat.
 
 [02:58:46] Art Bell:  
-I know. I used to live in Anchorage. I know what it's like. Cool. Actually, not as much as you do there. I mean, in Anchorage and Spenard, we had nice heaters, and I depended on them. As a matter of fact.
+I know. I used to live in Anchorage. I know what it's like.
+
+[02:58:48] Caller 33:  
+Cool.
+
+[02:58:48] Art Bell:  
+Actually, not as much as you do there. I mean, in Anchorage and Spenard, we had nice heaters, and I depended on them. As a matter of fact.
 
 [02:58:55] Caller 33:  
 Okay.
@@ -3230,13 +3269,13 @@ Yes. Okay. Nevertheless, he arranged for a heart transplant for this mutual frie
 Well, I guess the old expression "no good deed goes unpunished."
 
 [03:07:39] Caller 35 (Scott):  
-Well, and it turns out that a third party or fourth knew the by chance knew the donor of the heart and said that he was a very evil person, and my friend who got the heart had was probably the most moral person I've ever known in my life,
+Well, and it turns out that a third party or fourth knew the by chance knew the donor of the heart and said that he was a very evil person, and my friend who got the heart had was probably the most moral person I've ever known in my life, and I-
 
 [03:07:59] Art Bell:  
-and until that moment,
+Until that moment, huh?
 
 [03:08:00] Caller 35 (Scott):  
-until that happened two years ago.
+Until that happened two years ago.
 
 [03:08:02] Art Bell:  
 All right. Well, there's quite a bit of evidence to support that. Thank you to support what you just said, and the 20/20 show last week. It was a very, very intriguing discussion, and it's underscored by the caller, who called before the bottom of the hour, who said, "Look, transplants are in a way like cannibalism," and I'm going to have to think that one over. In a lot of ways, that's a fairly weighty argument. I'm just going to have to think about it. I don't have a ready answer. I'm sorry.

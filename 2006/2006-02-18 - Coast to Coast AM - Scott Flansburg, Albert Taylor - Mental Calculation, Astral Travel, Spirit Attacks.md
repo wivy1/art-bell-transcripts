@@ -970,7 +970,7 @@ I know you were so excited. You called me.
 Yeah, yeah, yeah.
 
 [01:05:06] Albert Taylor:  
-That's very excited.
+I think that's very excited.
 
 [01:05:06] Art Bell:  
 Yeah, that's very excited. It was wild.
@@ -2371,7 +2371,7 @@ From it? Can -
 No.
 
 [02:04:47] Caller 4:  
-The experience kill you?
+The experience kill you? I mean -
 
 [02:04:48] Albert Taylor:  
 No, not at all. Not at all.
@@ -2380,10 +2380,22 @@ No, not at all. Not at all.
 I have a system.
 
 [02:04:50] Albert Taylor:  
-And the paralysis, what that is, the reason you're having breathing problems, is because you have to relinquish or let go of control over the physical body. That and it kind of feels like a mini death. That's why it feels so uncomfortable because you feel like you can't breathe and you can't move. And if you think about that, it is you're dying. Of course, the fear is going to be multiplied tenfold, and you're going to be very fearful. But it's about releasing control,
+And the paralysis, what that is, the reason you're having breathing problems -
+
+[02:04:54] Caller 4:  
+Mm-hmm.
+
+[02:04:54] Albert Taylor:  
+Is because you have to relinquish or let go of control over the physical body. That and it kind of feels like a mini death. That's why it feels so uncomfortable because you feel like you can't breathe and you can't move. And if you think about that, it is you're dying. Of course, the fear is going to be multiplied tenfold, and you're going to be very fearful. But it's about releasing control,
 
 [02:05:13] Art Bell:  
-Ma'am. You're exactly, exactly where I get to, and that's where I give up the ghost, and I say this is horrible. It's scary. I'm out of here.
+Ma'am, you're -
+
+[02:05:13] Caller 4:  
+Oh.
+
+[02:05:13] Art Bell:  
+Exactly, exactly where I get to, and that's where I give up the ghost, and I say this is horrible. It's scary. I'm out of here.
 
 [02:05:21] Albert Taylor:  
 Doesn't feel good.
@@ -2392,7 +2404,13 @@ Doesn't feel good.
 Yeah, that's right.
 
 [02:05:22] Caller 4:  
-Yeah, I make myself wake up, and then I don't go to sleep.
+Yeah, I make myself wake up, and then I -
+
+[02:05:23] Art Bell:  
+Yeah.
+
+[02:05:23] Caller 4:  
+Don't go to sleep for -
 
 [02:05:24] Art Bell:  
 Yeah, yeah, yeah.
@@ -2889,11 +2907,20 @@ Is your mother alive?
 [02:27:24] Caller 10:  
 No, this is my brother, my oldest brother. He died December 8th. I had a dream that my mother came to me and said, "I'm just calling to tell you your brother passed away."
 
-[02:27:31] Art Bell:  
+[02:27:31] Albert Taylor:  
 Right.
 
+[02:27:31] Art Bell:  
+Huh.
+
 [02:27:32] Caller 10:  
-So my mother and them shot to the mental home to see him where he was at because he had mental problems, and then he passed away December 8th in the bed in the mental home. He died.
+So my mother and them shot to the mental home to see him where he was at because he had mental problems -
+
+[02:27:36] Albert Taylor:  
+Mm-hmm.
+
+[02:27:36] Caller 10:  
+And then he passed away December 8th in the bed in the mental home. He died.
 
 [02:27:40] Albert Taylor:  
 Well, it's similar to what's called a parting vision, except usually, deceased person comes to you, but this case, your mother was like a messenger.

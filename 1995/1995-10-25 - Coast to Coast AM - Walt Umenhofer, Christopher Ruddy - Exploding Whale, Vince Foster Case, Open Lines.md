@@ -2085,7 +2085,7 @@ I, I'm-
 At best.
 
 [02:28:10] Caller 22 (Kiwi):  
-According to everything I've read about the Bible, and if and according to what's what's what you've given us as far as information about the different things from Richard Holmgren and such things like that.
+According to everything I've read about the Bible, and if and according to what's what's what you've given us as far as information about the different things from Richard Hoagland and such things like that.
 
 [02:28:26] Art Bell:  
 Yes.
@@ -2223,10 +2223,10 @@ And you know, people, this thing has happened before one time before. know, if t
 Yeah, I might too. And
 
 [02:37:37] Caller 23 (Elwood):  
-Because I know I don't know how he's going to react to, you know, the international scene as far as I know he'd be good in a war situation, but I don't know how he's going to. Well,
+Because I know I don't know how he's going to react to, you know, the international scene as far as I know he'd be good in a war situation, but I don't know how he's going to-
 
 [02:37:49] Art Bell:  
-Time. Look, look. Time fortunately is on our side, and I think he is going to get into the race, and then he is going to have to answer the questions. Then we can all sit back and make up our minds.
+Well, time. Look, look. Time fortunately is on our side, and I think he is going to get into the race, and then he is going to have to answer the questions. Then we can all sit back and make up our minds.
 
 [02:38:00] Caller 23 (Elwood):  
 That's true.

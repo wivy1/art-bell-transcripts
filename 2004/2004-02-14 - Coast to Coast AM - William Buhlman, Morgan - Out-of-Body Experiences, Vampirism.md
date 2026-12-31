@@ -2407,10 +2407,22 @@ And your mind is creating a third, or your brain is creating a third tone.
 William, do you know what HAARP is actually?
 
 [01:34:13] William Buhlman:  
-Yes, I do. The the
+Yes, I do.
+
+[01:34:14] Art Bell:  
+You do?
+
+[01:34:14] William Buhlman:  
+The, uh, HA- or-
 
 [01:34:15] Art Bell:  
-Or one of the claims that they're making with HAARP is that it could be used as a tactical weapon to confuse the enemy, and they're talking about using the same kind of frequency ranges that you're talking about right now,
+One of the claims that they're making with HAARP is that it could be used as a tactical weapon
+
+[01:34:23] William Buhlman:  
+Weapon, right.
+
+[01:34:24] Art Bell:  
+To confuse the enemy, and they're talking about using the same kind of frequency ranges that you're talking about right now,
 
 [01:34:32] William Buhlman:  
 But this is of course this is a you're we're talking about two different subjects
@@ -2419,10 +2431,10 @@ But this is of course this is a you're we're talking about two different subject
 In a way
 
 [01:34:37] William Buhlman:  
-Being projected by microwave energy.
+And that's being projected by microwave energy, I believe.
 
 [01:34:39] Art Bell:  
-I believe yes yes yes yes. But
+Yes, yes, yes, yes. But
 
 [01:34:41] William Buhlman:  
 And what I'm talking about is basically music.
@@ -2757,7 +2769,7 @@ Then roll, roll sideways, because you have to break the energy mold. One of the 
 Sure.
 
 [01:57:18] William Buhlman:  
-And you direct your consciousness away from your body. In other words, you don't even think about your body. That's the number one rule. Actually, the only rule is
+And you direct your consciousness away from your body. In other words, you don't even think about your body. That's the number one rule. Actually, the only rule is that you-
 
 [01:57:29] Art Bell:  
 Actually you're saying, if I'm hearing this right, that you roll. You said as though you're rolling out of your body. You're separating.

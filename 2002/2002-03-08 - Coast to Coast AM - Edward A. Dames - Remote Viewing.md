@@ -964,15 +964,15 @@ Can I back up just one more moment?
 Yes, of course.
 
 [01:12:26] Edward A. Dames:  
-When I train people in my art, it's important that they can discriminate emotions that are present at remote sites, and to know to discriminate between their own emotion, the student's own emotions, and the emotions of the present and a distant target, if there are any. Not easy. Well, you know, my hardest students are dentists and doctors, because if you're a dentist and you're inflicting pain over and over again, let's say you're a pediatric dentist and you're inflicting pain, even though you know that in the end the child will be better off for it, you still have to endure yourself to the child's pain, and unconsciously you develop this very thick skin. You become calloused unwittingly, and I have a very difficult time breaking through that.
+When I train people in my art, it's important that they can discriminate emotions that are present at remote sites, and to know to discriminate between their own emotion, the student's own emotions, and the emotions of the present and a distant target, if there are any. Not easy. Well, you know, my hardest students are dentists and doctors, because if you're a dentist and you're inflicting pain over and over again, let's say you're a pediatric dentist and you're inflicting pain, even though you know that in the end the child will be better off for it, you still have to inure yourself to the child's pain, and unconsciously you develop this very thick skin. You become calloused unwittingly, and I have a very difficult time breaking through that.
 
 [01:13:13] Art Bell:  
-I went to a dentist just like that when I was young.
+I went to a dentist just like that when I was young. Thirteen-
 
 [01:13:17] Edward A. Dames:  
-They don't mean to, but they have.
+They don't mean to, but they have to.
 
-[01:13:17] Art Bell:  
+[01:13:19] Art Bell:  
 Thirteen cavities. Moreover, I think he was smiling underneath. I think he enjoyed it.
 
 [01:13:23] Edward A. Dames:  
@@ -2088,7 +2088,7 @@ It is relatively easy for remote viewer to look back and to describe past civili
 Hmm. Which is here on Earth somewhere.
 
 [02:28:13] Edward A. Dames:  
-One single unique thing. Yes, it's tantamount to, again, that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. It integrates the intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
+One single unique thing. Yes, it's tantamount to, again, that monolith. You call everything. You call anything. It's everything and anything. It's a stargate. It's the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. It integrates the intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
 
 [02:29:13] Art Bell:  
 All right, Wildcard line, you're on the air with Major Ed Dames. Good morning.

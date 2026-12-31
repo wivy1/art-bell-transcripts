@@ -420,7 +420,7 @@ Yep. All right. Well, good talking with you there, where it's warm, and maybe I'
 Warm is putting it mildly. Okay, thank you. Yeah, I recall the years that I spent in Anchorage, Alaska. Now, for about two weeks in Anchorage, inevitably the thermometer would plunge to oh, between 40 and 50 degrees below zero, and it would come sweeping in, and that's really cold, folks. I mean, that's really cold. And so I, the only way I was able to live there was I plugged in everything, I heated everything. I plugged my car in; that would heat the oil pan. It would heat the interior of the car so that when snow hit it, it would melt. I heat. You would heat the radiator. That would be, in other words, wherever you would go, you would plug your car in. And if you didn't, the expectation for it starting would be very low indeed. It was a pretty wild time, but I spent three years there, and so I definitely know what it's like. Let's go to oh, I don't know, how about New York and Sean?
 
 [00:33:36] Caller 7 (Sean):  
-Hi, Art. I remember a few years ago you voicing your concerns about the proposal to turn Yucca Mountain into a radioactive waste repository.
+Hi, Art. I remember a few years ago you voicing your concerns about the proposal to turn Yucca Mountain into a radioactive waste depository.
 
 [00:33:48] Art Bell:  
 That's correct.
@@ -526,7 +526,13 @@ Yeah, I mean we use the word Taliban to describe what I would call the conservat
 So there has then been a gigantic change in them in these years.
 
 [00:49:55] Robert Young Pelton:  
-Well, a lot of people don't know that the Taliban is actually a Pakistani movement. If you look at a map of Pakistan and Afghanistan, and you look at that border, the Durand Line, it runs right smack through the Pashtun ethnic groups. Pakistan is terrified that if it loses control of or the support of the Pashtun elements, it then becomes a very small Punjabi state. So they are very eager to control and to gain favor amongst the Pashtun elements. The most of the people we killed after 9/11 in Afghanistan, and I was with a special forces team at that time, were Pakistanis. They were killed 500 at a time, 600 at a time, 300 at a time, because they were left behind, and the Afghans all went home. What you're seeing now is a number of Pakistani jihadis going into the southern part of Afghanistan and supporting some of the more radical Pashtun elements.
+Well, a lot of people don't know that the Taliban is actually a Pakistani movement. If you look at a map of Pakistan and Afghanistan, and you look at that border, the Durand Line, it runs-
+
+[00:50:06] Art Bell:  
+Mm-hmm.
+
+[00:50:06] Robert Young Pelton:  
+Right smack through the Pashtun ethnic groups. Pakistan is terrified that if it loses control of or the support of the Pashtun elements, it then becomes a very small Punjabi state. So they are very eager to control and to gain favor amongst the Pashtun elements. The most of the people we killed after 9/11 in Afghanistan, and I was with a special forces team at that time, were Pakistanis. They were killed 500 at a time, 600 at a time, 300 at a time, because they were left behind, and the Afghans all went home. What you're seeing now is a number of Pakistani jihadis going into the southern part of Afghanistan and supporting some of the more radical Pashtun elements.
 
 [00:50:54] Art Bell:  
 Is it your view, Robert, that that's where Osama still is on that border, someplace?
@@ -1032,10 +1038,16 @@ But what I'm saying is, let's say they did it. Let's say they unleashed everythi
 Yeah, yeah, it's true. Well, so you're going to lay back now and sort of lay down the map for other adventurers. Have you noticed that you're succeeding? In other words, are people picking up in your footsteps, using your literature, your books, and instructions to go and do what you have done?
 
 [01:53:02] Robert Young Pelton:  
-Yeah, I mean, there is an entire generation of photojournalists and writers and everything who use my book. I mean, the president of CNN used to hand out my guide, World's Most Dangerous Places, to people. What I'm finding, and this is not scientific research. It's just people that contact me, is that the new generation kids between the ages of 18, let's say, and 25, is sick and tired of this entire cocooning concept of getting their information from television and internet and whatever. They want to experience life. They want to test themselves. They want to go out past the boundaries. We are not so much afraid of what we used to call war zones anymore because they're not really battle zones. They're just areas that have danger. And by picking up a book like mine, you suddenly realize that yes, there are safe places and there are dangerous places. For example, if you said I'd like to go down to visit Tahiti, because you have regional expertise or knowledge, you could do it, but somebody getting off a plane from New York would be terrified to go into Southern Philippines.
+Yeah, I mean, there is an entire generation of photojournalists and writers and everything who use my book. I mean, the president of CNN used to hand out my guide, World's Most Dangerous Places, to people. What I'm finding, and this is not scientific research. It's just people that contact me, is that the new generation kids between the ages of 18, let's say, and 25, is sick and tired of this entire cocooning concept of getting their information from television and internet and whatever. They want to experience life. They want to test themselves. They want to go out past the boundaries. We are not so much afraid of what we used to call war zones anymore because they're not really battle zones. They're just areas that have danger. And by picking up a book like mine, you suddenly realize that yes, there are safe places and there are dangerous places. For example, if you said I'd like to go down to visit Tawi-Tawi, because you have regional expertise or knowledge, you could do it, but somebody getting off a plane from New York would be terrified to go into Southern Philippines.
 
 [01:54:05] Art Bell:  
-Sure. So here's a question for you, Robert. I've said this over the years, and it's probably a dangerous thing to say, I suppose. But the American people are as propagandized in their own way as people in the rest of the world. Would you agree or disagree with that?
+Sure.
+
+[01:54:07] Robert Young Pelton:  
+So-
+
+[01:54:07] Art Bell:  
+Here's a question for you, Robert. I've said this over the years, and it's probably a dangerous thing to say, I suppose. But the American people are as propagandized in their own way as people in the rest of the world. Would you agree or disagree with that?
 
 [01:54:23] Robert Young Pelton:  
 I disagree. I mean, when I travel around the world, most people I meet in foreign countries or what we call third world countries speak at least three languages. They'll speak their tribal language.

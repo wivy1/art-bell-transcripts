@@ -68,7 +68,13 @@ So there was a pretty loose system in place where you could get paperwork from t
 Can I interrupt just long enough to say that I'm in Nevada, and Nevada is now in that exact condition. In other words, we've passed medical marijuana. There is the ability for people to grow it for that purpose, and that's being allocated now. So it's underway here. Not as far as you've gone in Colorado, though. You made the jump from that to full- Is it full? Is it fair to say it's full legalization?
 
 [00:06:44] Sally Vander Veer:  
-Yes, it depends on where you live in the state of Colorado. So it's legal in Colorado. Whether or not you can sell or grow is up to the city that you live in, city or town.
+Yes, it depends on where you live in the state of Colorado. So-
+
+[00:06:48] Art Bell:  
+Really?
+
+[00:06:49] Sally Vander Veer:  
+It's legal in Colorado. Whether or not you can sell or grow is up to the city that you live in, city or town.
 
 [00:06:55] Art Bell:  
 I see.
@@ -146,7 +152,19 @@ Art, you'd be surprised. There's a new term for that. Yeah, we call them cannass
 It's a really good word, cannasseurs. Oh, that's great.
 
 [00:10:24] Sally Vander Veer:  
-And they can look at a bud and pretty much very accurately tell you what the strain is, and there are hundreds and hundreds of strains of marijuana. And to be able to look at it and at least get really close to the genetics on that is very impressive to me. But in addition, people can smell, especially medical patients. They don't necessarily know the name of the strain they want, but they smell it, and something happens, and they say, "Yes, this is what I want. This will work for me."
+And they can look at a bud and pretty much very accurately tell you what the strain is.
+
+[00:10:32] Art Bell:  
+Really?
+
+[00:10:33] Sally Vander Veer:  
+And there are hundreds and hundreds of strains of marijuana. And to be able to look at it and at least get really close to the genetics on that is very impressive to me. But in addition, people can smell, especially medical patients. They don't necessarily know the name of the strain they want.
+
+[00:10:49] Art Bell:  
+Right.
+
+[00:10:50] Sally Vander Veer:  
+But they smell it, and something happens, and they say, "Yes, this is what I want. This will work for me."
 
 [00:10:54] Art Bell:  
 Oh, isn't that fascinating?
@@ -815,7 +833,25 @@ He knew. He stated that in some medical cases, marijuana is the only thing that 
 I think he highlighted something called Charlotte's Web, right?
 
 [00:52:57] Sally Vander Veer:  
-Yeah, Charlotte's Web. The Stanley Brothers down in Colorado Springs. They have a beautiful combination, mostly CBD, which is a different part, one of the components of the cannabis plant, which targets the intractable epilepsy or Dravet's. And you know, if you he got to meet Charlotte, he got to spend time with Charlotte. You see a kid that's seizing every five minutes, and then you see a child who is functioning on a swing or riding her bike. Again, that's the evidence. That's all the evidence sometimes reasonable and intelligent people need.
+Yeah, Charlotte's Web. The Stanley Brothers down in Colorado Springs. They have a beautiful combination, mostly CBD, which is a different part, one of the components of the cannabis plant,
+
+[00:53:09] Art Bell:  
+Right.
+
+[00:53:09] Sally Vander Veer:  
+Which targets the intractable epilepsy or Dravet's. And you know, if you he got to meet Charlotte, he got to spend time with Charlotte.
+
+[00:53:19] Art Bell:  
+Ah.
+
+[00:53:19] Sally Vander Veer:  
+You see a kid that's seizing every five minutes,
+
+[00:53:22] Art Bell:  
+Right.
+
+[00:53:22] Sally Vander Veer:  
+And then you see a child who is functioning on a swing or riding her bike. Again, that's the evidence. That's all the evidence sometimes reasonable and intelligent people need.
 
 [00:53:33] Art Bell:  
 It was amazing, and those who didn't see Dr. Gupta and how this worked, it was just astounding. So it absolutely works for that, and people need to keep in mind. Remember, we're talking to a very broad audience here, Sally. This is a plant that is given to you exactly as it comes out of the ground. In other words, you're getting the buds unmolested, without any bad stuff. If you buy them this way, anyway, sprayed on them, and it's just plant coming out of the ground, right?
@@ -827,10 +863,22 @@ It's a very natural medicine. So yes, it's not processed in any way. I'll say th
 Sure.
 
 [00:54:17] Sally Vander Veer:  
-So sometimes it can be processed, but again, there are a lot of there are very high standards in Colorado on how that can be done or how that is done. But for the most part, it's just a very natural and organic well, very organic plant. One of the best things I've ever heard. Don Abrams, he's the chief of oncology at San Francisco General Hospital, and he said if cannabis were discovered in the Amazon rainforest today, people would be clamoring to make as much use as they could of all the potential benefits of the plant.
+So sometimes it can be processed, but again, there are a lot of there are very high standards in Colorado on how that can be done or how that is done. But for the most part, it's just a very natural and organic well, very organic plant. One of the best things I've ever heard. Don Abrams, he's the chief of oncology at San Francisco General Hospital,
+
+[00:54:37] Art Bell:  
+Right.
+
+[00:54:38] Sally Vander Veer:  
+And he said if cannabis were discovered in the Amazon rainforest today, people would be clamoring to make as much use as they could of all the potential benefits of the plant.
 
 [00:54:47] Art Bell:  
-Okay, I know that these oils you talk about for cancer patients,
+Okay, I know that these oils you talk about
+
+[00:54:51] Sally Vander Veer:  
+Yeah.
+
+[00:54:51] Art Bell:  
+For cancer patients,
 
 [00:54:54] Sally Vander Veer:  
 Yeah.
@@ -2047,16 +2095,10 @@ Well, I see the problem. I really do. I mean, they can grow it, but selling it, 
 Right. I mean, it's scary. There's a huge potential for diversion in that case because they wouldn't be regulated as tightly as we are. I'm assuming they wouldn't be regulated. Hopefully, the tribal council would put in effect their own regulations so that they wouldn't get shut down. I know a lot of people, specifically in Wisconsin do not want this to happen. The government does not want this to happen. So I think there's a lot of battles ahead. I don't. I'm not sophisticated enough in the ways of tribal sovereignty rules to even speak further on it. But it will be, like you said, Art, a slippery slope.
 
 [02:10:53] Art Bell:  
-Well, you know, they want to increase their economic prospects, but I'm not clear on how they do that. And it's just it's a tough problem. Michael, you're on the air.
+Well, you know, they want to increase their economic prospects, but I'm not clear on how they do that. And it's just it's a tough problem. Michael, you're on the air. Hi.
 
 [02:11:05] Caller 15 (Michael):  
-Hi.
-
-[02:11:05] Art Bell:  
-Hi.
-
-[02:11:05] Caller 15 (Michael):  
-How you doing?
+Hi. How you do-
 
 [02:11:06] Art Bell:  
 Fine.

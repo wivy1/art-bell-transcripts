@@ -1301,10 +1301,10 @@ I think yeah, it did. But I've had other interesting experiences too throughout 
 Ah, hold it!
 
 [01:28:41] Dale Graff:  
-When I got through that, you know, my mind was blown. I couldn't believe some of those concepts.
+When I got through that, you know, my mind was blown. I couldn't believe some of those concepts. And I'm talking-
 
 [01:28:46] Art Bell:  
-I agree with you, Dale.
+I agree with you, Dale, uh, 'cause-
 
 [01:28:47] Dale Graff:  
 I'm talking about college level physics.
@@ -1343,16 +1343,16 @@ Well, after the that report that the CIA had chartered to take a look at the are
 Right,
 
 [01:36:33] Dale Graff:  
-Was completed, and that was done by an independent research group, the American Institutes for Research. And when that was completed, it was actually completed at the unclassified level. There was no classification on that, and somehow a report- I shouldn't say somehow. After all, you know this is Washington D.C. Somehow a report passed around to the various media
+Was completed, and that was done by an independent research group, the American Institutes for Research. And when that was completed, it was actually completed at the unclassified level. There was no classification on that, and somehow a report- I shouldn't say somehow. After all, you know this is Washington D.C. Somehow a report got passed around to the various media.
 
 [01:36:57] Art Bell:  
 Somehow.
 
 [01:36:58] Dale Graff:  
-Somehow, yeah, and I'm not going to comment on that. Somehow,
+Somehow, yeah, and I'm not going to comment on that. Somehow got passed around.
 
-[01:37:01] Art Bell:  
-Got passed around. All right.
+[01:37:02] Art Bell:  
+All right.
 
 [01:37:02] Dale Graff:  
 And I guess the ABC program people saw this as a good item to jump on, and they just beat everybody to it. Every there were a number of people that got on the trail, but they were a day too late. So there was a lot of hustle at the time. But the key was that report being made available in inside the Beltway, and then it took off from there.

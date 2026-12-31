@@ -1211,18 +1211,45 @@ You can't worry about that. You take adequate precautions. I'm on the radio toni
 All right. Well, here was an attempt at intimidation. This phone call came in when, Doctor?
 
 [00:53:35] Steven M. Greer:  
-This came in this about two or three weeks ago at the CSETI line outside D.C.
+This came in just about two or three weeks ago at the CSETI line outside D.C.
 
 [00:53:39] Art Bell:  
-Here it is. Listen carefully.
+Here it is. Listen carefully. The whole-
 
-[00:53:40] Voicemail Recording:  
-Male, for CSETI number 301-249-3915, recorded message, dated July 19, 2004. At time is 12:35 a.m. Seventh saved message. Stop prying into government matters or dire consequences will result. July 19th, 12:35 a.m. Four is not valid. To repeat this message, press- Stop prying into government matters or dire consequences will result. It was July 19th, 12:35 a.m. to repeat. Stop prying into the government matters or dire consequences will result. Message saved for 24 days.
+[00:53:40] Emily Greer (recording):  
+Mail for CSETI number 301-249-3915, recorded message, dated July 19, 2004. At time is 12:35 a.m.
+
+[00:53:57] Voicemail Recording:  
+Seventh saved message.
+
+[00:54:01] Unknown Speaker 1 (recording):  
+Stop prying into the government matters or dire consequences will result.
+
+[00:54:08] Voicemail Recording:  
+July 19th, 12:35 a.m. Four is not a valid entry.
+
+[00:54:14] Art Bell:  
+We're gonna play the whole thing now. Bear with us.
+
+[00:54:15] Voicemail Recording:  
+To repeat this message, press-
+
+[00:54:18] Unknown Speaker 1 (recording):  
+Stop prying into the government matters or dire consequences will result.
+
+[00:54:25] Voicemail Recording:  
+Push- July 19th, 12:35 a.m. To repeat-
+
+[00:54:33] Unknown Speaker 1 (recording):  
+Stop prying into the government matters or dire consequences will result.
+
+[00:54:40] Voicemail Recording:  
+Message saved for 24 days.
 
 [00:54:45] Art Bell:  
-A little more.
+There's a little more.
 
-[00:54:45] Voicemail Recording:  
+[00:54:45] Emily Greer (recording):  
 The number on the caller ID for this call was 649-486-3151, and according to the internet, a 649 number is in the Turks and Caicos Islands, C-A-I-C-O-S, in the Caribbean. And when calling this number back, the message you get the message, call cannot be completed as dialed. Please check the number and dial again. W A zero zero one.
 
 [00:55:14] Art Bell:  

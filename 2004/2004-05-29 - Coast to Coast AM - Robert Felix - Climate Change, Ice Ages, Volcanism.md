@@ -386,7 +386,7 @@ All right, so I just wanted to let you know I saw the movie today.
 Oh, you did.
 
 [00:41:03] Caller 7 (Robert):  
-Excellent. Yes, it was. Well, one, one, there was one, something I expected happened during the movie though.
+It was excellent. Yes, it was. Well, one, one, there was one, something I expected happened during the movie though.
 
 [00:41:10] Art Bell:  
 Mm-hmm.
@@ -572,7 +572,13 @@ Okay, and that's really well. What happens when you think about El Ninos? You kn
 That's right.
 
 [01:00:30] Robert Felix:  
-What El Nino does is it that's a warming ocean essentially is that the ocean there's a strip of the ocean down near the equator that warms by up to 14 degrees, and what it does as that water warms, is it increases evaporation? Any cook will tell you this. You know, if you put a pot of water on the stove and you start heating that, and it starts boiling, all of that moisture starts rising up onto your ceiling and falling back down, dripping on you. Right. Same thing with El Nino. As the seas warm, all of that moisture rises into the sky, and then because the world is revolving, of course, but that moisture then travels over the continents. It cools down. It falls back to the earth as rain.
+What El Nino does is it that's a warming ocean essentially is that the ocean there's a strip of the ocean down near the equator that warms by up to 14 degrees, and what it does as that water warms, is it increases evaporation? Any cook will tell you this. You know, if you put a pot of water on the stove and you start heating that, and it starts boiling, all of that moisture starts rising up onto your ceiling and falling back down, dripping on you.
+
+[01:01:02] Art Bell:  
+Right.
+
+[01:01:02] Robert Felix:  
+Same thing with El Nino. As the seas warm, all of that moisture rises into the sky, and then because the world is revolving, of course, but that moisture then travels over the continents. It cools down. It falls back to the earth as rain.
 
 [01:01:19] Art Bell:  
 All right. Are you attributing the all of the ocean warming to underwater volcanism, or are there other factors?
@@ -629,7 +635,13 @@ That's a way we can see where it's coming from.
 Yes, well, yes, well, that what happens is a Gulf Stream picks up warm water from the tropics and moves it north up between the United States and Europe, it moves it to the north, and it ends up warming England and warming parts of Europe. They're quite a bit further north than New York City, but and yet they're actually-
 
 [01:12:13] Art Bell:  
-Actually, I believe you'd find that that part of Europe is roughly the same latitude as Labrador. Okay. So it should have the climate of Labrador, but it doesn't.
+Actually, I believe you'd find that that part of Europe is roughly the same latitude as Labrador. So-
+
+[01:12:21] Robert Felix:  
+Okay.
+
+[01:12:22] Art Bell:  
+So it should have the climate of Labrador, but it doesn't.
 
 [01:12:27] Robert Felix:  
 Exactly. It's warmer, a lot warmer, because of the Gulf Stream that you're talking about.
@@ -710,7 +722,13 @@ and at a magnetic reversal, by the way. But during that, when that happened, the
 Sounds like Vesuvius.
 
 [01:18:57] Robert Felix:  
-Oh, it would be the worst volcanic eruption since Toba of 75,000 years ago. Now, if you've got 7 feet of volcanic ash covering Nebraska and covering the entire Midwest, how much food is going to get through? None. It's it. We would be fighting in streets in days. Fighting, and that's what I worry about. Is if that goes off, then it would cool the entire planet by about 20 degrees, and I would assume that underwater volcanic activity would be increasing at the same time because it usually does. It's tied together, right? So you'd have oceans even warmer than they are today, pumping all of that moisture into the skies that are 20 degrees colder, and it would there would be just snow. The Earth would be like a giant snowball.
+Oh, it would be the worst volcanic eruption since Toba of 75,000 years ago. Now, if you've got 7 feet of volcanic ash covering Nebraska and covering the entire Midwest, how much food is going to get through? None. It's it. We would be fighting in streets in days.
+
+[01:19:19] Art Bell:  
+Fighting-
+
+[01:19:19] Robert Felix:  
+And that's what I worry about. Is if that goes off, then it would cool the entire planet by about 20 degrees, and I would assume that underwater volcanic activity would be increasing at the same time because it usually does. It's tied together, right? So you'd have oceans even warmer than they are today, pumping all of that moisture into the skies that are 20 degrees colder, and it would there would be just snow. The Earth would be like a giant snowball.
 
 [01:19:46] Art Bell:  
 What are the indications now at Yellowstone? What are we seeing? What are the warning signs right now?
@@ -1061,7 +1079,13 @@ Bigger than even bigger than Yellowstone.
 Yes, the crater scientists believe that crater. Well, they don't believe. I mean, they've measured it. It's about 110 miles across. So that is what that's four times bigger than Yellowstone.
 
 [01:39:22] Art Bell:  
-I know that they've measured the debris and coring they've done. Oh, I don't know, off the coast of South America, up into the Caribbean, they've measured some coring that had the debris that they thought was from an asteroid hit. Right, but you're saying no, no, no. This debris came from the spitting of a volcano thousands of miles away.
+I know that they've measured the debris and coring they've done. Oh, I don't know, off the coast of South America, up into the Caribbean, they've measured some coring that had the debris that they thought was from an asteroid hit.
+
+[01:39:38] Robert Felix:  
+Mm-hmm. Well, you know-
+
+[01:39:39] Art Bell:  
+Right, but you're saying no, no, no. This debris came from the spitting of a volcano thousands of miles away.
 
 [01:39:48] Robert Felix:  
 I believe it did. You know, one of your listeners emailed me before the program tonight and wanted me to talk about the iridium, because the debris that you're talking about, the iridium.
@@ -1214,7 +1238,13 @@ No.
 No, most people hadn't. It was no big deal. 1982, we had the El Nino of the century. It caused those huge floods in South America. It did $8 billion worth of damage. We called it the El Nino of the century. Then in 1997 we had another one, it did $97 billion worth of damage, and that has been renamed the El Nino of the century. I would say to watch El Ninos. I now here I'm guessing, but I the next large El Nino should occur somewhere 2008, 2009, and I would say watch that. And if that is even bigger than the previous El Ninos, I think we're on our way. That's one of the ways that I would say to watch. Another thing that I would watch is what's happening in Europe because if this Gulf Stream shuts down the way that the Woods Hole scientists think it could, then Europe will be affected. I would say first Europe and the far-
 
 [01:51:48] Art Bell:  
-Actually, what scares me about Woods Hole is they say the process is well underway. Yes, well underway, and they say it could intensify. It could happen very quickly.
+Actually, what scares me about Woods Hole is they say the process is well underway.
+
+[01:51:53] Robert Felix:  
+Yes.
+
+[01:51:53] Art Bell:  
+It's well underway, and they say it could intensify. It could happen very quickly.
 
 [01:51:57] Robert Felix:  
 Yes, they say it could happen within three years.
@@ -1292,7 +1322,19 @@ Now you see. Again, I have many of concern, many concerned people because we're 
 That was covered. What I'd say: watch Newfoundland, watch New Brunswick, because as near as I can tell, previous ice ages is it essentially started there by having not because it was getting colder, but because they were just getting more and more snow, more and more snow, and then it works its way west. Now, last year, and if you have listeners in New Brunswick or Nova Scotia, I'd love to hear from them because the last couple of years, I believe they've had record snows, and so that's something I've seen.
 
 [01:54:56] Art Bell:  
-Yes, we have listeners in that area. Yes, I mean there's strange stuff going on all over the globe. My listeners in Alaska, oh, they could tell you tales about what's going on in Alaska right now.
+Yes, we have listeners in that area.
+
+[01:54:59] Robert Felix:  
+Yeah.
+
+[01:54:59] Art Bell:  
+I mean there's strange stuff going on all over the globe. My listeners in Alaska, oh, they could tell you tales about
+
+[01:55:06] Robert Felix:  
+Oh, different- yep.
+
+[01:55:06] Art Bell:  
+What's going on in Alaska right now.
 
 [01:55:07] Robert Felix:  
 Different story there. Now, Alaska, and that gave me a problem too, Art. Is how do I explain if I'm thinking it's if we're going to an ice age? How come the permafrost in Alaska is melting?
@@ -1454,7 +1496,13 @@ Yes.
 And he has published a lot, but you know I have links to his papers too, but he believes that, and he, as far as I'm concerned, he proves it. But he believes that we'll be into a new ice age by the year 2030, which is, and I think it's going to be even sooner. But here's someone with worldwide credentials, essentially that's essentially saying the same thing, and I think your movie is going to help so much make people aware that something is coming.
 
 [02:04:16] Art Bell:  
-Yes, but you, there's nothing that really can be done about it, or you know, is there? I mean, let's say the worst case scenario happens. I believe recently regard to the Pentagon, it was commissioned that somebody write up the worst case scenario, which was pretty scary. What do you consider to be the worst case scenario? I mean, you know, mainly we've got listeners here in North America. How will the North Americans be affected, and what should they do? What can any individual do to prepare for what may be soon? Right, you're saying.
+Yes, but you, there's nothing that really can be done about it, or you know, is there? I mean, let's say the worst case scenario happens. I believe recently regard to the Pentagon, it was commissioned that somebody write up the worst case scenario, which was pretty scary. What do you consider to be the worst case scenario? I mean, you know, mainly we've got listeners here in North America. How will the North Americans be affected, and what should they do? What can any individual do to prepare for what may be soon?
+
+[02:05:00] Robert Felix:  
+Right.
+
+[02:05:01] Art Bell:  
+You're saying.
 
 [02:05:01] Robert Felix:  
 Well, one of the things I would say is again is going back to food, because I think that food will be the big thing, and just the knowledge. You know, if we know the truth, you put me on a plane to Alaska, and you tell me in advance where I'm going, and I'll figure out what to do. And I think people will figure out what to do. But if you tell me I'm going to Miami and then you dump me off in Alaska, I'm in trouble. And I think that's what we're what's happening today. We're being told we're going to Miami. We're being told these things. But I think you know that we're heading into this ice age. With that said, though, greenhouses. I think greenhouses will be like gold because then you'll be-
@@ -1493,7 +1541,13 @@ Oh, absolutely. During the last ice age, as I said earlier, the ice went as far 
 Yeah, I understand. I'm asking you for guesses.
 
 [02:07:39] Robert Felix:  
-Well, then that ice moved back up to the Canadian border in Idaho. In Idaho, right? And then it essentially followed the Missouri River. On the north side of the Missouri River, there was a cliff of ice about 15 stories tall. On the south side of the Missouri River, people were able to live, so I assume farmers would be able to.
+Well, then that ice moved back up to the Canadian border in Idaho. In Idaho.
+
+[02:07:45] Art Bell:  
+Right.
+
+[02:07:45] Robert Felix:  
+And then it essentially followed the Missouri River. On the north side of the Missouri River, there was a cliff of ice about 15 stories tall. On the south side of the Missouri River, people were able to live, so I assume farmers would be able to.
 
 [02:07:59] Art Bell:  
 Boy, that is a pretty sharp dividing line.
@@ -1913,7 +1967,13 @@ Yeah, you're referring to magnetic influence of another body that close.
 Exactly, and coming in with meteors and comets and all the other things that are tied into its gravitational pull. We're looking at meteors and comets and everything, we're looking at planets that we haven't ever seen before. Put all that together and say, okay, what your theory, Robert, is that the whole thing is volcanic? What I'm suggesting is that the volcanic may be attributable to something else. An extraplanetary force working its way, coming closer and closer to Earth.
 
 [02:27:21] Art Bell:  
-All right, all right. You know, that's a wonderful question, Robert. Right. If there were something cyclical, like a Planet X, couldn't this caller be right that the eruptions that you're talking about could be the effect of some oncoming magnetic field change produced by some other planetary body? In other words, everything you've talked about couldn't that be attributable to some other major event or attendant to that event.
+All right, all right. You know, that's a wonderful question, Robert. Right. If there were something cyclical, like a Planet X,
+
+[02:27:29] Robert Felix:  
+Mm-hmm.
+
+[02:27:29] Art Bell:  
+Couldn't this caller be right that the eruptions that you're talking about could be the effect of some oncoming magnetic field change produced by some other planetary body? In other words, everything you've talked about couldn't that be attributable to some other major event or attendant to that event.
 
 [02:27:50] Robert Felix:  
 If there is such a thing as Planet X, yes, I think it could because. And you mentioned the magnetics, because magnetic reversals do occur to the same, to the same beat.

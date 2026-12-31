@@ -1000,8 +1000,14 @@ I just wanted to get one comment in here briefly. I just a moment or two ago hea
 [01:25:53] Kal Korff:  
 Peter, where did I say? Where did I say you and I spoke? I believe I said that I posted on the internet.
 
-[01:25:59] Peter Davenport:  
-So you just stated, huh? I just heard you on the program state that you had reported to me. You had talked to me.
+[01:25:58] Peter Davenport:  
+No, you just stated-
+
+[01:26:00] Kal Korff:  
+Huh?
+
+[01:26:00] Peter Davenport:  
+I just heard you on the program state that you had reported to me. You had talked to me and so on.
 
 [01:26:03] Kal Korff:  
 I had posted a internet open mail, which was to you and the public, saying that there were some people who were sandbagging you, and I didn't like that.
@@ -1259,10 +1265,16 @@ Told.
 All right.
 
 [01:36:27] Peter Davenport:  
-Kal Korff and Peter Davenport have never, ever had any direct communication, either over the telephone or by email. My record of email will show it very clearly. I don't even know how I can contact Kal,
+Kal Korff and Peter Davenport have never, ever had any direct communication, either over the telephone or by email. My record of email will show it very clearly. I don't even know how I can contact Kal
 
-[01:36:41] Kal Korff:  
-Peter, in the Northland. The very email that you just quoted has my return email on it, so that is not.
+[01:36:42] Kal Korff:  
+Peter-
+
+[01:36:43] Peter Davenport:  
+In the Northwest.
+
+[01:36:43] Kal Korff:  
+The very email that you just quoted has my return email on it, so that is not true.
 
 [01:36:48] Peter Davenport:  
 No, I never received. I've never received an email from Kal Korff, is what I'm saying.
@@ -1661,10 +1673,10 @@ I was on Erskine's radio show. I did. I didn't think Richard had a radio show. W
 Richard has no radio show.
 
 [01:54:44] Kal Korff:  
-Well, you just said their radio show, Erskine and Motzer, right? I haven't talked to Richard Motzer in months. Ask him. You want my phone bills? There's no numbers calls to him.
+Well, you just said their radio show, Erskine and Motzer, right? I haven't talked to Richard Motzer in months. Ask him. You want my phone bills? There's no numbers calls to him, okay?
 
-[01:54:56] Art Bell:  
-Okay. All right, gentlemen, we're at the top of the hour, so everybody cool off a little bit. We'll come back and settle this on the other side of the news, and we will, in fact, let Jim read those words. And either they are Kal Korff's words or they are not. This is a line that we can follow. We can't talk to the gentleman you're talking about now, so we can't settle it. This we can.
+[01:54:57] Art Bell:  
+All right, gentlemen, we're at the top of the hour, so everybody cool off a little bit. We'll come back and settle this on the other side of the news, and we will, in fact, let Jim read those words. And either they are Kal Korff's words or they are not. This is a line that we can follow. We can't talk to the gentleman you're talking about now, so we can't settle it. This we can.
 
 [01:55:33] Ross Mitchell (recording):  
 The fax for Art Bell in the Kingdom of Nye. Send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
@@ -1709,10 +1721,22 @@ Stick to the topic, Jimbo. Stick to the topic. You are lying through your teeth 
 Yeah. Well, you know, collaborators will do that, and I.
 
 [01:58:47] Jeff Erskine:  
-Oh, Jim, you're a liar. You're lying.
+Oh, Jim, you're a liar. You're lying about this.
 
 [01:58:49] Art Bell:  
-All right, well, now, now, turn simple. All right, okay. Now, how Erskine would you prove that he lied?
+All right, well, now, now, now.
+
+[01:58:50] Jeff Erskine:  
+Pure and simple.
+
+[01:58:51] Art Bell:  
+All right.
+
+[01:58:51] Jim Dilettoso:  
+Okay.
+
+[01:58:52] Art Bell:  
+Now, how, Erskine, would you prove that he lied?
 
 [01:58:57] Jeff Erskine:  
 Well, Howard, give me a break. How you gonna prove a negative? If you don't prove a negative, well, the man is making accusations which are patently untrue. One way I could prove it, I didn't have a copy of Kal's book. I kept calling him and calling the publisher, asking for it. Am I going to go somewhere and say, "Hey, look, what's written in the book I don't have, but I'd love to give it to you if I did"?
@@ -2240,13 +2264,13 @@ I apologize for that, but I did not write that.
 Okay, but that's yet. But who told them that information? Because again, I've been as guest at that symposium, and you know the people have to supply their own bio for the promoter to write it up. So that's now another instance where that happened, Jim. So how many times have you done it?
 
 [02:22:07] Jim Dilettoso:  
-Back in the late '70s, when I was part of the Moody Blues brothers, I was Captain Toso. I was Doctor Dolittle Toso, and I apologize for that.
+Back in the late '70s, when I was part of the Moody Blues brothers, I was Captain Toso. I was Doctor Dilettoso, and I apologize for that. But-
 
 [02:22:17] Kal Korff:  
-But Jim, that
+But Jim, that-
 
-[02:22:19] Jim Dilettoso:  
-No progress in my career.
+[02:22:18] Jim Dilettoso:  
+There was no progress in my career.
 
 [02:22:22] Kal Korff:  
 With all due respect, that doesn't address the question that I asked. The question was, unless I've forgotten it properly, you know that's yet another instance where you did it in print. You did it on, you know, a couple of radio shows or at least one, and then you did it in another interview with Underground Video.
@@ -2396,16 +2420,40 @@ I think you're correct when you say that's not true. I do know stuff about image
 Yeah, well, I have an unusual circumstance here. When I study all the people that are contentious about me, whether it's Dr. Scowen, who has not yet seen my papers, he reviewed a videotape brought to him by Erskine and Motzer, and perhaps Cornett and Maccabee will review it for the Art Bell show. But when I hear videotapes where you talk about the milestones in image processing, and they are so far off that I can't even regard you as even near the camp of a collaborator.
 
 [02:30:07] Kal Korff:  
-Well, Jim, with all due respect, I don't care what you think of me, and I just cannot. You know, I'm not the one who's being taken to task by the media for claiming we can get spectral data off of.
+Well, Jim, with all due respect, I don't care what you think of me, and I just cannot. You know, I'm not the one who's being taken to task by the media for claiming they can get
+
+[02:30:16] Jim Dilettoso:  
+Well, Mr. Korff.
+
+[02:30:16] Kal Korff:  
+Spectral data
+
+[02:30:18] Jim Dilettoso:  
+Mr. Korff.
+
+[02:30:18] Kal Korff:  
+Off of-
 
 [02:30:19] Jim Dilettoso:  
-I do not want to dignify.
+I do not want to dignify your
 
 [02:30:21] Kal Korff:  
-Now, Jim, you interrupted me.
+Now, Jim, you interrupted me, okay?
 
 [02:30:23] Jim Dilettoso:  
-Currently, right now, when I video tapes, where you state things that are fundamentals in image processing,
+Statements currently, right now, when
+
+[02:30:24] Kal Korff:  
+Jim, Jim, you interrupted me.
+
+[02:30:25] Jim Dilettoso:  
+I have videotapes
+
+[02:30:27] Kal Korff:  
+Jim.
+
+[02:30:27] Jim Dilettoso:  
+Where you state things that are fundamentals in image processing,
 
 [02:30:32] Kal Korff:  
 Jim, you interrupted me.
@@ -2840,10 +2888,16 @@ Yeah. In fact, Art, Art, you're right because I am only qualified to render the 
 All right.
 
 [02:50:50] Kal Korff:  
-And not only that, the day that Jim Dilettoso tells me what is ethical, what is credible in the area of computer processing, is the day that the Pope becomes
+And not only that, the day that Jim Dilettoso tells me what is ethical, what is credible in the area of computer processing, is the day that the Pope becomes Jewish.
 
-[02:51:00] Art Bell:  
-All right, and on that note, gentlemen, I think I'm going to end it here. I would like to ask you, Kal, do you feel you've been treated fairly?
+[02:51:01] Art Bell:  
+All right.
+
+[02:51:01] Kal Korff:  
+I'm sorry.
+
+[02:51:02] Art Bell:  
+And on that note, gentlemen, I think I'm going to end it here. I would like to ask you, Kal, do you feel you've been treated fairly?
 
 [02:51:10] Kal Korff:  
 Yes, I do, Art, and you have done your audience and the American people a tremendous favor because, regardless of who's telling the truth, Art, you ask the hard questions and you asked a lot of both of us, and I'm glad that Jim did hang in there because-

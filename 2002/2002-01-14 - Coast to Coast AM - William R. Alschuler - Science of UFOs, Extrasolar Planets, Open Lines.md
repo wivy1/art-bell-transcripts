@@ -816,13 +816,13 @@ Interesting. So your UFO experience really was an IFO,
 Eventually, yes,
 
 [00:51:01] Art Bell:  
-Yeah, eventually,
+Yeah, eventually an IFO.
 
 [00:51:02] William R. Alschuler:  
 With a sort of pause, yes.
 
-[00:51:05] Art Bell:  
-Well,
+[00:51:03] Art Bell:  
+Mm-hmm. Well,
 
 [00:51:06] William R. Alschuler:  
 But I had no, you know, real immediate clue to it, and by that time I was in college. I had a lot of observing under my belt. I was well traveled, so I was interested by the fact that I couldn't figure out what it was without going to talk to someone else.

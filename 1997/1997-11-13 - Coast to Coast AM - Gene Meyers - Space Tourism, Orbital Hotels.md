@@ -1292,7 +1292,7 @@ I don't see why they should. I mean, that's their job. But it's you know, it's y
 Having people call travel agents.
 
 [01:58:44] Gene Meyers:  
-Having people call the local travel agents.
+Having people call the local travel agents and tell them-
 
 [01:58:46] Art Bell:  
 The only problem, okay, the only problem I saw with that is that the local travel agent is going to just you know they got a busy day. They're trying to make money, and they're just going to discard this without calling the other cruise lines. They're going to think it's nut city.

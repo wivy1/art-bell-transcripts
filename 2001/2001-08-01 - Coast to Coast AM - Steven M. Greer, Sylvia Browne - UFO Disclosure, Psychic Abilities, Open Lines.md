@@ -1923,7 +1923,7 @@ No, it was just you know. And since then, I've been living on that, and I watch 
 All right.
 
 [02:28:21] Caller 2:  
-Whole.
+Existence is whole.
 
 [02:28:22] Art Bell:  
 I think I've got it.

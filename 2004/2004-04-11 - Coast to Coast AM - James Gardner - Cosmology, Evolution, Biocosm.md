@@ -1742,10 +1742,10 @@ So, what I mean, in the scheme of things, wouldn't the odds be pretty good that 
 Maybe and maybe not. That's an open question. I think it's certainly a possibility. And as I said earlier, I think we have to be open minded with regard to things that we're not used to being open minded about.
 
 [02:03:15] Art Bell:  
-Or even if we get very open minded about this, you would think that the creative force, whatever it might be, would want to see how it was going at some point. That's just
+Or even if we get very open minded about this, you would think that the creative force, whatever it might be, would want to see how it was going at some point. That's just-
 
 [02:03:28] James Gardner:  
-Or that there's some mechanism built into it to sort of serve as a kind of control mechanism to make sure it's on track.
+You'd- or that there's some mechanism built into it to sort of serve as a kind of control mechanism to make sure it's on track.
 
 [02:03:36] Art Bell:  
 Maybe a big sign that it wouldn't be on track would be well, let's think. What could it be? How about a mushroom cloud?

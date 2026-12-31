@@ -1761,10 +1761,16 @@ It's a-it's gross, but you gotta eat or you'll die.
 Well, that's true. I'm trying to think of anything else I can ask you.
 
 [01:26:29] Caller 16:  
-I'm just trying to be quiet because I don't want them to wake up. And
+I'm just trying to be quiet because I don't want them to wake up, and that would be bad.
 
 [01:26:33] Art Bell:  
-Here you're admitting that you're their dog. That's very worrisome. All right, well, listen-I wish I could on the spot think of more to ask you.
+And here you're admitting that you're their dog. That would-
+
+[01:26:36] Caller 16:  
+Yeah.
+
+[01:26:36] Art Bell:  
+That's very worrisome. All right, well, listen-I wish I could on the spot think of more to ask you.
 
 [01:26:43] Caller 16:  
 Oh shit!

@@ -2001,12 +2001,16 @@ Well, that's a, you know, when is the exact moment is a Kevorkian question. Yeah
 It is, I guess.
 
 [02:34:22] Joel Rothschild:  
-A bizarre Kevorkian question, but I can tell you that three friends died, and I was with them when they died. I was in the room, and so I don't know when the exact moment was. I'm not sure of the exact second. I was there, or you know, the millisecond. But there was a sense of peace, and there was a sense of peace before that. But there was a stronger sense of peace
+A bizarre Kevorkian question, but I can tell you that three friends died, and I was with them when they died. I was in the room, and so I don't know when the exact moment was. I'm not sure of the exact second. I was there, or you know, the millisecond. But there was a sense of peace, and there was a sense of peace before that. But there was a stronger sense of peace afterward.
 
-[02:34:48] Art Bell:  
-After.
+[02:34:49] Art Bell:  
+Afterwards, yeah, okay.
 
-Afterwards, yeah, okay, yeah, all right. West for the Rockies, you're on the air with Joel Rothschild. Hi.
+[02:34:50] Joel Rothschild:  
+Yeah.
+
+[02:34:51] Art Bell:  
+All right. West of the Rockies, you're on the air with Joel Rothschild. Hi.
 
 [02:34:53] Caller 13:  
 Yeah, how you doing tonight?
@@ -2791,7 +2795,7 @@ Yeah, and I hope that you know whatever the future may bring, that you're able t
 My own program has changed me.
 
 [03:10:23] Caller 25 (Ron):  
-Well,
+Well, I-
 
 [03:10:24] Art Bell:  
 over the years.

@@ -64,7 +64,13 @@ Like any human being, he has his own shortcomings. Of course, for he is a teen s
 Let's take the best case situation, Luba. If General Lebed is successful and Mr. Yeltsin allows him to purge some of the corrupt officials in the government, there now, is it likely he will be the next president?
 
 [00:12:02] Luba Brezhneva:  
-If he if he will survive, he'll I don't know because he has. It seems to me that he can be killed, murdered, because the people that right now around Yeltsin, unfortunately, it's very corrupt people. They amazed with this idea of so-called democracy. They most of them amassed huge, huge fortunes, and as long as I know, as far as along, no General Lebed had intention first of all to arrest some of them, probably to sue them, or at least to ask him to give back a half of their money, and I remember that he promised to legalize the other half of money, and it will be only one way to restore the economic system because Russia right now doesn't have any money at all.
+If he if he will survive, he'll I don't know because he has. It seems to me that he can be killed, murdered.
+
+[00:12:12] Art Bell:  
+Mm-hmm.
+
+[00:12:13] Luba Brezhneva:  
+Because the people that right now around Yeltsin, unfortunately, it's very corrupt people. They amazed with this idea of so-called democracy. They most of them amassed huge, huge fortunes, and as long as I know, as far as along, no General Lebed had intention first of all to arrest some of them, probably to sue them, or at least to ask him to give back a half of their money, and I remember that he promised to legalize the other half of money, and it will be only one way to restore the economic system because Russia right now doesn't have any money at all.
 
 [00:12:59] Art Bell:  
 So you think it's more likely that the forces that would like to take Yeltsin out will kill the general?
@@ -94,7 +100,13 @@ Oh, it's very bad. It's a mess. It's very dangerous. It's a, you know, the rate 
 If the worst happens and somehow the communists regain power, what kind of course would you expect Russia to take? Is it going to once again become the Soviet Union? Is it going to go communist again? Would they really, really move toward the old communism?
 
 [00:15:23] Luba Brezhneva:  
-No, I'm absolutely sure that Russia won't never go back to these old good days. I mean, that to the socialism or to the communism, it will be in some way. Of course, we can expect some aspects of the socialism, the former former system, but I'm absolutely first of all these new generations of so-called determinists. I mean Zyuganov, they, they, you know, there's. I don't see really the big difference between Zyuganov and Yeltsin and Gorbachev. All of them are the sons of the same mother. Just Yeltsin and Gorbachev, very kind of prod prodigal, yes, son.
+No, I'm absolutely sure that Russia won't never go back to these old good days. I mean, that to the socialism or to the communism, it will be in some way. Of course, we can expect some aspects of the socialism, the former former system, but I'm absolutely first of all these new generations of so-called communists. I mean Zyuganov.
+
+[00:15:51] Art Bell:  
+Mm-hmm.
+
+[00:15:52] Luba Brezhneva:  
+They, they, you know, there's. I don't see really the big difference between Zyuganov and Yeltsin and Gorbachev. All of them are the sons of the same mother. Just Yeltsin and Gorbachev, very kind of prod prodigal, yes, son.
 
 [00:16:08] Art Bell:  
 Yes,
@@ -199,7 +211,7 @@ Yes, and I tried to find some sympathy and support from this side of my uncle be
 Yes,
 
 [00:25:18] Luba Brezhneva:  
-For the for the relatives of the general secretary. So and I thought that it was the story with the military pilot and the manuscript of Stalinism that the agents of KGB have found found in my room were just the reasons to force me to work for the for them. They asked me to write the reports against my against the people around my uncle, around my father.
+For the for the relatives of the general secretary. So and I thought that it was the story with the military pilot and the manuscript of Solzhenitsyn that the agents of KGB have found found in my room were just the reasons to force me to work for the for them. They asked me to write the reports against my against the people around my uncle, around my father.
 
 [00:25:54] Art Bell:  
 How old were you then?
@@ -528,10 +540,10 @@ I'm sorry.
 You don't like communists very much, do you?
 
 [00:50:10] Luba Brezhneva:  
-Oh no, no, no, no!
+Oh no, no, no, no! I don't like.
 
 [00:50:11] Caller 2 (Dmitri):  
-I don't. And as we all know, Yeltsin and Zhukov will face each other in a runoff in two weeks, and you will probably vote for Yeltsin, correct?
+And as we all know, Yeltsin and Zyuganov will face each other in a runoff in two weeks, and you will probably vote for Yeltsin, correct?
 
 [00:50:22] Luba Brezhneva:  
 No, I won't vote either for Yeltsin nor for Zyuganov. I'll never, I'll never give my vote to any communist, former or present. It doesn't matter.
@@ -758,20 +770,20 @@ Yes.
 [01:07:21] Caller 5:  
 The government was divided. Kerensky was elected.
 
-[01:07:24] Luba Brezhneva:  
-Oh, Kerensky! I'm sorry,
+[01:07:23] Luba Brezhneva:  
+Oh, Kerensky! Oh, Kerensky! I'm sorry, I didn't understand.
 
-[01:07:26] Caller 5:  
-I don't understand.
+[01:07:25] Caller 5:  
+I'm sorry.
 
 [01:07:27] Luba Brezhneva:  
-Yes,
+Yes, Kerensky.
 
 [01:07:28] Caller 5:  
-Kerensky.
+Plokhaya grammatika.
 
 [01:07:30] Luba Brezhneva:  
-Oh. You mean that now it will be like Kinski?
+Oh. You mean that now it will be like Kerensky?
 
 [01:07:36] Caller 5:  
 I think so. The next government.

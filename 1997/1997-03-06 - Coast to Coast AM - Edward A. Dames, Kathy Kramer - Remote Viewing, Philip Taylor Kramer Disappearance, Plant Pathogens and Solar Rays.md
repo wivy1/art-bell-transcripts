@@ -562,10 +562,10 @@ Okay, but but let me stop you and ask you. Everybody pounds on me, and I know on
 The we know that we're facing the beginning of a global economic collapse because of disease, not just plant diseases, in summer of next year. So we expect to see dying plants by this time summer.
 
 [00:53:04] Art Bell:  
-Summer of ninety
+Summer of '98.
 
 [00:53:05] Edward A. Dames:  
-Eight. Yes, but we could possibly see the we could possibly pick up the entry. It might look like a boloid. The entry of this, let's call it a device, into Earth's atmosphere over Africa, it will be probably an anomaly.
+Yes, but we could possibly see the we could possibly pick up the entry. It might look like a boloid. The entry of this, let's call it a device, into Earth's atmosphere over Africa, it will be probably an anomaly.
 
 [00:53:23] Art Bell:  
 But it'll probably be reported as a meteorite or a small asteroid or something of that sort. I would imagine.
@@ -1450,10 +1450,10 @@ Well, yes, Los Angeles.
 Los Angeles. Okay, I live out in Los Angeles, and I don't take it too too likely that a few people are going to die because that could be my mother, that could be my father, and I just feel that if we have a see our Nostradamus in our midst, that we should know where's Hey, where's that third place he's going to be hanging out at? Where are these? I want to know all three of them so we can get to high ground so you know we're not going to get hit by whatever.
 
 [02:13:35] Art Bell:  
-Well, he gave you two of them, and if you're too lame to make it to one of them, that's your problem, not his. And with regard to the earthquake, he said that it would be of a lesser magnitude than the last, which means that it's not going to be particularly life threatening. Would that be right, Ed? That's
+Well, he gave you two of them, and if you're too lame to make it to one of them, that's your problem, not his. And with regard to the earthquake, he said that it would be of a lesser magnitude than the last, which means that it's not going to be particularly life threatening. Would that be right, Ed?
 
 [02:13:52] Edward A. Dames:  
-Correct. And anybody that learns the techniques can remote you where I'll be.
+That's correct. And anybody that learns the techniques can remote view where I'll be.
 
 [02:13:56] Art Bell:  
 I just don't know what's the matter with people that they can't approach something controversial with a hard question without being rude. It's too bad. It's a sign of the '90s, and maybe it's a sign that we need some biological correction. First-time caller line, you're on the air with Major Ed Dames. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.

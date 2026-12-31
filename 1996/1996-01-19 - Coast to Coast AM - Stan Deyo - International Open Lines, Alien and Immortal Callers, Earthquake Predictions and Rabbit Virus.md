@@ -701,7 +701,7 @@ Some probably would. Actually, as far as I'm concerned, I have a lot of friends 
 All right, my friend. Thank you. I've got to go. We're at the bottom of the hour.
 
 [01:02:17] Caller 7 (Jim):  
-Thank you very much. Oh, I'll see my folks.
+Thank you very much for answering my call.
 
 [01:02:19] Art Bell:  
 Thank you from Monterrey.
@@ -1226,10 +1226,7 @@ Okay, 1200 on the dial.
 Yes, sir.
 
 [01:19:04] Caller 10 (John):  
-I'll give that a try.
-
-[01:19:05] Caller 10 (John):  
-Okay, the reason I'm calling you, I'm captain of a seismic survey vessel. We've been doing some seismic work off the east coast of Trinidad.
+I'll give that a try. Okay, the reason I'm calling you, I'm captain of a seismic survey vessel. We've been doing some seismic work off the east coast of Trinidad.
 
 [01:19:16] Art Bell:  
 Oh.
@@ -1385,13 +1382,25 @@ All right, I've got to move on here, but I want to know how did you lose it or h
 Well, it the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
 
 [01:28:30] Art Bell:  
-Well, sounds
+Well, sounds-
 
-[01:28:31] Caller 10 (John):  
-Question for anybody else that's listening is is any other mariner or anyone encountered any similar experience where they've seen lights come up out of the sea like that?
+[01:28:30] Caller 10 (John):  
+So I guess my question for anybody else that's listening is is any other mariner
+
+[01:28:35] Art Bell:  
+Similar.
+
+[01:28:36] Caller 10 (John):  
+or anyone encountered any similar experience where they've seen lights come up out of the sea like that?
 
 [01:28:42] Art Bell:  
-We'll call it an unidentified submerged object. I guess so. U. S. O. Captain, thank you.
+We'll call it an unidentified submerged object.
+
+[01:28:46] Caller 10 (John):  
+I guess so, yeah.
+
+[01:28:46] Art Bell:  
+U. S. O. Captain, thank you.
 
 [01:28:48] Caller 10 (John):  
 Okay.
@@ -2114,13 +2123,13 @@ Well, Leonard, I guess either I will or I won't, but I'm not sure that you're te
 Well, let me give you an example. Remember the 10 disciples that were in a room, and Jesus had risen from the dead, and they were all talking about it and excited about it, and the next day they met again and they were, but there were 11 of them this time, and one of them said, "Well, I choose not to believe," and he didn't believe.
 
 [02:01:36] Art Bell:  
-Leonard, I don't. I want you to know something. I don't choose not to believe. I just simply have not embraced as you have yet, and I know that that drives you absolutely batty. But perhaps as you're unable to understand the principle of magnetic water conditioning, and one day will ... one day, one day, one day I, one day I will understand what you, uh, have faith in, Leonard.
+Leonard, I don't. I want you to know something. I don't choose not to believe. I just simply have not embraced as you have yet, and I know that that drives you absolutely batty. But perhaps as you're unable to understand the principle of magnetic water conditioning, and one day will ... one day, one day, one day I-
 
-[02:01:59] Caller 14 (Leonard):  
+[02:01:57] Caller 14 (Leonard):  
 Well, I want to try that water conditioner. It sounds good to me.
 
-[02:02:03] Art Bell:  
-Thank you for the call and good morning. You’re listening to CBC.
+[02:02:00] Art Bell:  
+One day I will understand what you, uh, have faith in, Leonard. Thank you for the call and good morning. You’re listening to CBC.
 
 [02:02:59] Art Bell:  
 A couple of things to cover here, and I'm trying to find that fax that I got on gravity that I thought was so good because my wife really had a good answer to that fax. On it, what have I done with it? By the middle of the show in here, unfortunately, this place begins to get to be a blizzard of paper, and somebody wrote me the secret of gravity, and it was one of the better faxes. Oh, here it is: the secret of anti-gravity. Actually, if you drop a buttered piece of bread, it will fall on the floor, butter side down, every time. If a cat is dropped from a window or other high and high or towering place, it will land every time on its feet. But what happens if you attach a buttered piece of bread, butter side up, to a cat's back, and toss them both out a window? Will the cat land on its feet, or will the butter splat on the ground? I asked my wife about that, and you know what she said? She said the cat will land on its feet because it will lick all the butter off the bread before it hits the ground. Art, art, art. If your kitchen countertop was half again as high as it is now, 54 injured- inches, your buttered bread would continue its flip and land butter side up. Anyway, there is no such thing as gravity. The Earth sucks. So much for science. Love the show. Spend the whole night with you. Many nights. Larry in Seattle. And now to open up this hour of lunacy, or not, I offer you the following. Now, I have been begged to open what I call the alien line, and so I hereby do so. But it is going to not be. It's going to be a two-purpose line. Listen to this, fax art. I called about a week ago. I am the immortal that closed your show. I'd like to explain how I have stayed alive for such a long time, and how your listeners can do it too. Quickly, I've been around because my soul. Listen to this, my soul can inhabit other people's bodies. When I enter a body, it's by mutual agreement between me and the person. The two souls kind of bond. I found this out by accident. I'm not an expert, and I leave the body when it physically dies. Guess my soul is basically a composition of my living soul and a bunch of other souls that cooperate to animate different bodies. So this is just one of many, many, many similar type faxes that I have had from people who claim they are immortal, and I do not totally discount these people. So, therefore, I hereby open our immortal slash alien line. Now, when I say alien, I mean not somebody up here from Mexico taking American jobs, Or not an American down in Mexico vacationing and spending money in a foreign country. I mean somebody from another planet, another solar system, possibly one of the, you know, to give a little credence to this. Scientists this week have announced they have discovered at 35 light years two planets capable, they believe, of sustaining life. Their words, folks, not mine. And couple with that, the announcement by NBC, quoting NASA sources as saying later today the Galileo information will be released, and that it may challenge all our concepts about how our system was formed. And you've got a good night to open the alien slash immortal line. So, if you are an alien from another dimension, another planet, or a less more than I guess I should say more than mortal human being, as in immortal, one line is now reserved hereby for you. Now I should tell you that casual, weird, or bizarre sounding, fakie sounding aliens get short shrift. Fakie sounding immortals get short shrift. Credible, articulate aliens and immortals get a longer shrift. So if that's you, I hereby open that line. Now east of the Rockies, you're on the air. Hi.

@@ -215,7 +215,13 @@ All right. Now from Peter Davenport.
 This was at 11:27. Uh huh. And we were heading approximately 250 degrees on- we were heading westbound on Route 123, approaching Chain Bridge Road in McLean, Virginia. Uh huh. And we saw this real bright object. We first noticed it about 35 degrees above the horizon. Okay. And it went all the way to the horizon. Mm hmm. It was white, and it looked like to us it had like a little greenish tint.
 
 [00:25:09] Peter Davenport:  
-That report goes on for about 20 minutes, but that object that was seen descending almost vertically, just west of Washington, D.C.
+That report goes on for about 20 minutes, but-
+
+[00:25:12] Art Bell:  
+Uh-oh.
+
+[00:25:12] Peter Davenport:  
+That object that was seen descending almost vertically, just west of Washington, D.C.
 
 [00:25:17] Art Bell:  
 Mm hmm.
@@ -1724,27 +1730,27 @@ I really, there have been a number of books written. Of course, it implies that 
 Well, what's not trustworthy is something that comes externally. What is truly trustworthy is what comes from within us. And just as I, if I wanted to tell tall tales, I could sit and tell them to you out of hypnosis. I could do the same thing in hypnosis.
 
 [01:42:16] Art Bell:  
-Well, that's certainly.
+Well, that's certainly true.
 
 [01:42:17] Elaine Stevens:  
-But what would be the point?
+But what would be the point? You know.
 
 [01:42:19] Art Bell:  
-You know. Well, well, all right. We'll have to pick up on that when we come back, which we will do in just a moment.
+Well, well, all right. We'll have to pick up on that when we come back, which we will do in just a moment.
 
-[01:42:39] Unknown Speaker 3:  
+[01:42:39] Unknown Speaker 3 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
-[01:42:47] Unknown Speaker 6:  
+[01:42:47] Unknown Speaker 6 (recording):  
 The G. Gordon Liddy Show, only on Talk 102.
 
-[01:42:50] Unknown Speaker 7:  
+[01:42:50] Unknown Speaker 7 (recording):  
 The Ohio Radio Commission has a device, as you can probably hear, which any time any of us has a sexual thought, such as right now, I'm looking out the window and I've just seen a, and it works that way. It's just automatic, and the the the more intense are why the more this goes. So throughout the-
 
 [01:43:14] Unknown Speaker 8:  
 Call.
 
-[01:43:16] Ross Mitchell (recording):  
+[01:43:21] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [01:43:26] Art Bell:  

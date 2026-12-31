@@ -473,7 +473,13 @@ Yeah, the drought where you are is terrifically intensive. So we have this dynam
 So, do you think everything that's going on right now, which is a lot, is pointing toward what we just talked about? In other words, I guess I'm asking: Are we sort of in the run-up to? You hate to use the word Armageddon, but for those who would be affected by what you describe, that's what it would amount to.
 
 [01:41:46] Linda Moulton Howe:  
-Well, the one thing that I think has been healthy in the appearance of this article in the New Yorker, the straightforward discussion by USGS, is that when we're told the truth, I think it prepares us psychologically, and we know that we keep living our lives. But if you have a lot more information, and if the government can be trusted to tell us the truth and give advanced warnings, then it's possible that whatever is going to happen, that the government of the United States might help people get out of their areas. It's not an this is not a perfect solution at all. But what I mean is, if we get into more dialogue about the realities of factual data, knowing that still seismic events are so hard to predict, but they know that there have been these unusual seismic swarms. There were thousands, literally thousands, of one to approximately three magnitude earthquakes swarming in the upper northwestern corner of Nevada and slopping over into Cedarville, and that was interesting. The people in Cedarville have been really feeling booms. They've heard booms. They've felt. They felt the ground shake, and they are getting the resonance from the swarms in Nevada.
+Well, the one thing that I think has been healthy in the appearance of this article in the New Yorker, the straightforward discussion by USGS, is that when we're told the truth, I think it prepares us psychologically, and we know that we keep living our lives. But if you have a lot more information, and if the government can be trusted to tell us the truth and give advanced warnings, then it's possible that whatever is going to happen, that the government of the United States might help people get out of their areas. It's not an this is not a perfect solution at all. But what I mean is, if we get into more dialogue about the realities of factual data, knowing that still seismic events are so hard to predict, but they know that there have been these unusual seismic swarms. There were thousands, literally thousands, of one to approximately three magnitude earthquakes swarming in the upper northwestern corner of Nevada,
+
+[01:43:07] Art Bell:  
+I know. I know.
+
+[01:43:08] Linda Moulton Howe:  
+And slopping over into Cedarville, and that was interesting. The people in Cedarville have been really feeling booms. They've heard booms. They've felt. They felt the ground shake, and they are getting the resonance from the swarms in Nevada.
 
 [01:43:27] Art Bell:  
 Hold it right there. Yes, I know about the earthquakes here, you feel it. The warnings.

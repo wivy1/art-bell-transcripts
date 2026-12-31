@@ -402,6 +402,9 @@ Well, I don't think there's very many people left on the president's side. Frank
 [00:44:58] Caller 6 (Pete):  
 Hey, have you ever wondered why the sudden demonizing of tobacco products is going on now with this administration and all of the flood of stuff that's coming up now? Up here in the Silicon Forest, we also have the Bio Engineering Valley too.
 
+[00:45:18] Art Bell:  
+Mm-hmm.
+
 [00:45:18] Caller 6 (Pete):  
 And my friends up there say, "Hey, it's not really tobacco that they're going after to demonize; it's nicotine." I said, "Well, what what what's that got to do with anything?" He said, "Well, most of the most of the plants that we like to eat, such as potatoes and tomatoes and many others, have nicotine in them. It's a natural pesticide." I said, "Oh, really? Well, what happens if they ban tobacco?" He says, "It has nothing to do with banning tobacco. It has to do with banning nicotine."
 
@@ -804,6 +807,9 @@ Well, you should hate the phone company.
 
 [01:03:15] Caller 12 (Nomad):  
 You know, I got cut off. I got cut off twice.
+
+[01:03:19] Art Bell:  
+Mm-hmm.
 
 [01:03:19] Caller 12 (Nomad):  
 And I remember about a couple of weeks ago. You hit the button. You said the wildcard line, and it cut me right off. I was really mad.
@@ -1569,9 +1575,9 @@ Okay, my third question is, I have started a lot of people listening to you, and
 Heard what?
 
 [01:33:59] Caller 20 (Rick):  
-Well, just people severely against gay people, not necessarily you, but just callers, callers' comments and stuff. And you know, I talk to them. I say, well, surely you run into some opposition, you know? And they're like-
+Well, just people severely against gay people, not necessarily you, but just callers, callers' comments and stuff. And you know, I talk to them. I say, well, surely you run into some opposition, you know? And they're like, "No."
 
-[01:34:17] Art Bell:  
+[01:34:18] Art Bell:  
 Again, sir. All right, thank you. Again, you're in San Francisco, and your perception is of being affected by where you are. You are in an area where per capita there are more gay people, arguably I suppose, than almost anywhere else in the U.S. So, everywhere is not like San Francisco. Just as earlier in your life, everywhere is not like Las Vegas. Every place is in its own way quite distinct, and when you moved from Las Vegas to San Francisco, you made a big cultural shift, and there is a big cultural shift.
 
 Wildcard line, you're on the air. Hi. Hello. Going, going, gone.
@@ -3313,7 +3319,7 @@ Alrighty. Well, thank you very much. Art, enjoy your program.
 Take care, sir. By all means. Why do you suppose they want to delay the hearings? Is it so? Well, it's an obvious answer, isn't it? So they could do something with the content. You would hate to think something like that would happen, but why would C-SPAN, which exists to allow the American public to see what's going on in Congress, not broadcast live one of the items of great interest to the American public? Good question. First-time caller line, you're on the air.
 
 [02:56:16] Caller 42 (Steve):  
-Yeah, all right. This is Steve, KPNW country.
+Yeah, Art. This is Steve, KPNW country.
 
 [02:56:18] Art Bell:  
 Yes.
@@ -3376,10 +3382,16 @@ Yes.
 Did you hear about the, the Secret Service has some papers saying they found him in a car with a gun?
 
 [02:57:35] Art Bell:  
-No, I had not heard that. Not aware of that. No, sir.
+No, I had not heard that.
+
+[02:57:36] Caller 42 (Steve):  
+Not aware of that?
+
+[02:57:37] Art Bell:  
+No, sir.
 
 [02:57:37] Caller 42 (Steve):  
-Apparently, the nanny. This is when I heard a long time ago. The nanny had - was first discovered in Foster in the car in the White House parking lot, and she proceeded to phone Arkansas.
+Apparently, the nanny. This is one I heard a long time ago. The nanny had - was first discovered Vince Foster in the car in the White House parking lot, and she proceeded to phone Arkansas.
 
 [02:57:53] Art Bell:  
 Okay, I know nothing of that. Obviously, that out of the
@@ -3719,10 +3731,10 @@ East of the Rockies, you're on the air. Hi.
 Yeah, this is Andrew listening on KRAM.
 
 [03:19:42] Art Bell:  
-In St. Louis. Hi, Andrew.
+In St. Louis. Hi, Andrew. Yes.
 
 [03:19:44] Caller 48 (Andrew):  
-Yes. Yes. What happened to the KFOR story about the Rockies?
+Yes. Whatever happened to the KFOR story about the Iraqis?
 
 [03:19:50] Art Bell:  
 The latest on KFOR is that they have run a film, or excuse me, a story purportedly connecting John Doe number 2 to some sort of Philippine, I said Philippine, terrorist group, and I'm trying to get details on it. So hang in there.

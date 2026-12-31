@@ -1700,7 +1700,13 @@ Well, all right. There apparently is some indication, according to the New York 
 Well, actually, it's kind of funny because I've never spoken to them and they've never spoken to me. I think in some of the articles that have been written, people have gone and talked to people at the FAA and said, "Hey, a guy wants to launch a rocket. What's the deal?" Yeah, and that's when they come back and say, "Well, he's going to have to do this, and this."
 
 [01:50:19] Art Bell:  
-Well, the reason I say that is even amateur rocketry enthusiasts have got to go and get licenses and stuff like that.
+Well, the reason I say that is even amateur rocket-
+
+[01:50:24] Brian Walker:  
+Right.
+
+[01:50:25] Art Bell:  
+Enthusiasts have got to go and get licenses and stuff like that.
 
 [01:50:27] Brian Walker:  
 Basically, if you want to go into the airspace between 18,000 and 60,000 feet, and you're you either need to have a aircraft with instrument flight rules,
@@ -2633,10 +2639,22 @@ Well, depending on what the winds, a lot of that will depend on what the upper w
 Are you going to be depending on weather reports, high altitude?
 
 [02:26:18] Brian Walker:  
-Oh yeah, I'll have to make sure that you know I don't want to go through the middle of the jet stream. And if there's any real serious upper wind upper air activity, then I would you know postpone it. But there are certain times of the year here, of course, like in spring and late summer when the air becomes nice and stable, and I don't see that as being a big issue.
+Oh yeah, I'll have to make sure that you know I don't want to go through the middle of the jet stream. And if there's any real serious upper wind upper air activity, then I would you know postpone it.
+
+[02:26:31] Art Bell:  
+Mm.
+
+[02:26:33] Brian Walker:  
+But there are certain times of the year here, of course, like in spring and late summer when the air becomes nice and stable, and I don't see that as being a big issue.
 
 [02:26:41] Caller 10 (Doug):  
-Brian, yo, when you were at the cosmonaut training, did you go on their vomit comet?
+Brian?
+
+[02:26:42] Brian Walker:  
+Yo!
+
+[02:26:43] Caller 10 (Doug):  
+When you were at the cosmonaut training, did you go on their vomit comet?
 
 [02:26:47] Brian Walker:  
 The Ilyushin 76. Yes, I did, and yes, I did. After the seventh circuit, the interesting thing is that the plane would get to a certain altitude, then it would begin this power dive, and you'd get 25 seconds of zero G, and then at the very end of that, when they're ready to pull up, these bright lights come on, and at that point, you've got to stop what you're doing, and grab on and get down on the ground because when that plane pulls up, it goes from zero G's to three G's.

@@ -1656,7 +1656,7 @@ I hear you. Go ahead.
 Okay, I have a question for the doctor. I was recently diagnosed with cervical spine stenosis, and it was caused from every one of my thoracic and half of my lumbar vertebrae are herniated. Do you have any advice for me?
 
 [01:37:52] Art Bell:  
-Okay, I'm going to stop you, ma'am. I'm sorry, but look, we have a medical doctor on the air. One thing medical doctors don't do, I won't allow him to do, and I doubt he would if I even did allow him to do. We're not making diagnose diagnoses on the air. We're not going to recommend treatment on the air. That's not a right thing to do, is it, Doctor?
+Okay, I'm going to stop you, ma'am. I'm sorry, but look, we have a medical doctor on the air. One thing medical doctors don't do, I won't allow him to do, and I doubt he would if I even did allow him to do. We're not making diagnosis on the air. We're not going to recommend treatment on the air. That's not a right thing to do, is it, Doctor?
 
 [01:38:16] Ronald Klatz:  
 Well, it's very hard to do it. I mean, it's not really fair to the patient either, because you know, all I can give you, all the best I could do is give you the, you know, the knee jerk response, which you know may or may not be right, and chances are it's not going to be right because without examining the patient, you really can't know. There's dozens of different types of

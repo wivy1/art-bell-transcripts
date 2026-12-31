@@ -65,7 +65,7 @@ Yes, I did decide. One of the strong reasons I decided, in fact, to come to the 
 I've got one generator, and it operates on a large propane tank, and then I'm dead.
 
 [00:08:10] Gary North:  
-Yeah, well, propane is cheap, especially this summer, and I would say that's a very good investment for people. Now, people say, "Well, well, why really? Why should I be worried about the possibility of electrical power going down?" There are in the United States approximately 7,800 power generating or power transmitting organizations, public utilities. There is no compliant public utility in the United States at this time. None. None. About two weeks ago, the Nuclear Regulatory Commission sent out a letter to every power plant in the U.S. that is under their jurisdiction. About 108 of them, and said, "Gentlemen, you have 90 to get to us a complete report on how you plan to be completely compliant by July 1st of next year,
+Yeah, well, propane is cheap, especially this summer, and I would say that's a very good investment for people. Now, people say, "Well, well, why really? Why should I be worried about the possibility of electrical power going down?" There are in the United States approximately 7,800 power generating or power transmitting organizations, public utilities. There is no compliant public utility in the United States at this time. None. None. About two weeks ago, the Nuclear Regulatory Commission sent out a letter to every power plant in the U.S. that is under their jurisdiction. About 108 of them, and said, "Gentlemen, you have 90 days to get to us a complete report on how you plan to be completely compliant by July 1st of next year,
 
 [00:09:10] Art Bell:  
 Is that possible?

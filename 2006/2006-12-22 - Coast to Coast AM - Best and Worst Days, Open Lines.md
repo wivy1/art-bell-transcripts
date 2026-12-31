@@ -1185,25 +1185,25 @@ Okay. Now I always thought you're going to go to the light, no problem. I went t
 [02:12:00] Art Bell:  
 All right. Well, that's yet another story. There you go. As I said a little bit earlier, and it's one of the things that I have personally derived from this program in doing these 20 years or so and listening to story after story after story. And these are not things that people are making up. There is life after death. There is an existence after death. And I also believe that most times when you know people think that you're unconscious or dead, you have no life signs at all. You're not breathing. You have no respiration. You have no heartbeat. You have no blood pressure. But for some reason, inevitably, you're always continuing to hear what's going on around you, which is kind of strange. Can you imagine? Can you imagine being conscious, unable to move, and listening-actually listening-to people talk about your death, the fact that you're code blue, you're whatever it is, you're gone? Sorry, we've lost him or her. You're gone. Can you imagine hearing that? I believe that's true. I just got a and another interesting book that I'll tell you about shortly. West of the Rockies, Jem in Emeryville, California. You're on the air.
 
-[02:13:21] Caller 26:  
+[02:13:21] Caller 26 (Jem):  
 Hi, Art.
 
 [02:13:22] Art Bell:  
 Hi.
 
-[02:13:23] Caller 26:  
+[02:13:23] Caller 26 (Jem):  
 Well, last Sunday I had a real crummy day. But before I tell you what happened to you last Sunday, you weren't on.
 
 [02:13:31] Art Bell:  
 Oh yes, a little bit under the weather last Sunday.
 
-[02:13:34] Caller 26:  
+[02:13:34] Caller 26 (Jem):  
 Oh, okay.
 
 [02:13:35] Art Bell:  
 I had I actually was up the entire night the previous night for reasons that I won't discuss right now.
 
-[02:13:42] Caller 26:  
+[02:13:42] Caller 26 (Jem):  
 Okay, I'm glad you're feeling better, except for your tongue. Well, anyway, every I'm disabled and I ride this little disabled scooter. It goes it's about one and a quarter horsepower. It goes about 4 or 5 miles an hour. And every year they close the avenue up by the Berkeley University by Berkeley, and they have a street fair. So instead of staying home feeling sorry for myself, every year I go up there and I look at all the arts and crafts and it cheers me up. So I went up last Saturday. It started on Saturday, and I'd been there a couple hours, and I was going along the sidewalk, and I come upon these two police officers, these ladies police officers, yelling at these little teenage boys. You know, they'd been stealing stuff, and I heard like, "Don't show your face around here," and "I won't take you in this time." You know. So they let them go, and for a while the boys were in back of me, kind of rowdy, and then they ran past me and around the corner. I didn't think anything of it, and it was getting late, so I started home. Well, all the way home, I keep hearing this clink, clink, and I have this kind of bicycle basket on the back of my seat, and I think, oh, they probably threw their darned soda bottles back there, you know. So I get home, and I look, and it's this beautiful blown glass vase that they obviously ripped off and then stashed in the back of my seat when the cops were coming. So I thought, oh man, you know, it was several miles away. I thought, but wouldn't it be a wonderful Christmas gift to this vendor to show up tomorrow and you know and give it to them and just see the joy in their eyes that they thought this thing was gone forever. I thought instead of staying home feeling sorry for myself, I'll do this good deed. Well, I had a thing a feeling in the pit of my stomach, just like you said, but I completely ignored it because I was all swept up with the joy of the season. But unbeknownst to me, I had been seen with the vase in the back by some of the vendor's friends as I was leaving, and they didn't yet know that it was stolen. Then I guess they found out. So they were kind of lying in wait, and I was all happy. I lovingly wrapped it up in bubble wrap and put it back there. And I was looking for the vendor. All of a sudden, they surround me, him and his friends, and start yelling at me and grabbed it from the basket. Where did you get this? You know, we know who you are. You stole the blah blah blah blah blah. And so I tried to explain to them what happened. You know, and the guy finally believed me and he kind of stalked off with a barely grunted a thank you. And I go about a block later and I think, well, I can salvage the day. It can still be good. You know, I'll buy myself a trinket or something. And then another one of his friends that didn't know what had just transpired comes marching up to me, real aggressive, and starts accusing me again. Well, this time I start breaking down, sobbing. You know, totally embarrassing myself. I couldn't stop crying. I don't know if you've ever cried so hard you can't stop, and you're in front of like a whole crowd of people. And I just sort of yelled out, "I'll never do a good deed again." Felt like an ass, and that was my crummy day. But
 
 [02:16:51] Art Bell:  

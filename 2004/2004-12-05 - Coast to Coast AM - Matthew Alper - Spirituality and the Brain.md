@@ -942,7 +942,13 @@ Mm-hmm.
 All right. And this is research claiming to be how new?
 
 [01:09:50] Matthew Alper:  
-Like this year, it just all just came out
+Like this year. It just-
+
+[01:09:51] Art Bell:  
+This year.
+
+[01:09:51] Matthew Alper:  
+This all just came out.
 
 [01:09:53] Art Bell:  
 This year.

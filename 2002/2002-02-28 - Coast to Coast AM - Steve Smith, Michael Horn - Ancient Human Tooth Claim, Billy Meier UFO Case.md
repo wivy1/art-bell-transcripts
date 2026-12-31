@@ -230,7 +230,13 @@ Yeah, yeah, yeah. I mean, to me, it's mind-boggling. My, it's just. If this is i
 Well, you said you had three dentists who examined it, held it in their hand, right?
 
 [00:20:26] Steve Smith:  
-Right. Human tooth. Right.
+Right.
+
+[00:20:26] Art Bell:  
+And said, "Human tooth"?
+
+[00:20:28] Steve Smith:  
+Right.
 
 [00:20:29] Art Bell:  
 Couldn't possibly be an ape tooth, or there would definitely be.
@@ -287,7 +293,13 @@ Do you have any email address or any way for people to contact you if there is a
 Yeah, it's SRSmith and the number one, SRSmith1 at EarthLink dot com. SRSmith1 at EarthLink dot com.
 
 [00:23:03] Art Bell:  
-Okay. Well, I guarantee you are going to get some email. Now, all the only advice I'm going to give to you is, do not lose custodial control of this tooth. Yeah, no matter what's offered to you.
+Okay. Well, I guarantee you are going to get some email. Now, all the only advice I'm going to give to you is, do not lose custodial control of this tooth.
+
+[00:23:20] Steve Smith:  
+Yeah, I had-
+
+[00:23:21] Art Bell:  
+No matter what's offered to you.
 
 [00:23:22] Steve Smith:  
 I had thought about getting this carbon dated, but carbon dating only goes back 50,000 years. That's a joke, you know. So, I don't know how this could be dated. And the thing about this tooth is, to me, it doesn't look fossilized. It's got- I don't know if you can tell it from the photos that I sent you, but this thing has still got like gloss enamel on it. It's not like a rock. It's like a tooth.
@@ -545,7 +557,19 @@ The series will prove that to be different because the clouds in back belie the 
 I'm going to admit it would be extremely difficult. I don't argue with you there. I just say that there are a lot of the other Meier photographs that would have been, I think.
 
 [00:48:12] Michael Horn:  
-You know, that's why my focus, frankly, isn't on the photographs. It's on the scientific corroboration for the information in the case, and that will lead us to what the major predictions that. See, I'm going to cover stuff that Meier published anywhere from 1 week to maybe 15 years prior to either the events occurring or the same information being promoted and published as new discoveries by terrestrial science. Okay. And I've got the documentation, and that will lead us hopefully to the major predictions for these times that he has put and that are in the book as well.
+You know, that's why my focus, frankly, isn't on the photographs. It's on the scientific corroboration for the information in the case, and that will lead us to what the major predictions that. See, I'm going to cover stuff that Meier published anywhere from 1 week to maybe 15 years prior to either the events occurring or the same information being promoted and published as new discoveries by terrestrial science.
+
+[00:48:40] Art Bell:  
+Okay.
+
+[00:48:40] Michael Horn:  
+And I've got the documentation.
+
+[00:48:42] Art Bell:  
+Okay.
+
+[00:48:42] Michael Horn:  
+And that will lead us hopefully to the major predictions for these times that he has put and that are in the book as well.
 
 [00:48:48] Art Bell:  
 Okay. All right. Well, I guess first you've got to lay as much as you can about the credibility of the Meier case itself, because any predictions that would be forthcoming would they have to rest on something? Reflect back on whatever credibility we can establish for what happened to Billy Meier.
@@ -575,13 +599,25 @@ Okay. Well, his name was David Froning, and at the time he was with McDonnell Do
 Oh, that that is interesting.
 
 [00:52:35] Michael Horn:  
-Oh yes, and when he stepped up to the podium because I introduced him at the lecture, and he said, "I just want to tell you because someone asked him, well, you know, why are you involved in this?" And he said, "I want to tell you that a group of scientists that I'm involved with, it's a small group. We take the Meier case quite seriously. We've made breakthroughs in our understanding of zero point gravity from looking at his films and studying the material. Thank you very much." And these people sat there looking like you can't be serious. He's quite serious. I haven't spoken to him since. I mean, I'm not. I don't travel in those circles, but I was fortunate that Britt was able to find him and bring him in. There are people like Robert Post who had been with JPL Photo Laboratory for 22 years, and he said he couldn't see anything fake about Meier's photographs. Oh, I know.
+Oh yes, and when he stepped up to the podium because I introduced him at the lecture, and he said, "I just want to tell you because someone asked him, well, you know, why are you involved in this?" And he said, "I want to tell you that a group of scientists that I'm involved with, it's a small group. We take the Meier case quite seriously. We've made breakthroughs in our understanding of zero point gravity from looking at his films and studying the material. Thank you very much." And these people sat there looking like you can't be serious. He's quite serious. I haven't spoken to him since. I mean, I'm not. I don't travel in those circles, but I was fortunate that Britt was able to find him and bring him in. There are people like Robert Post who had been with JPL Photo Laboratory for 22 years.
+
+[00:53:15] Art Bell:  
+Mm-hmm.
+
+[00:53:15] Michael Horn:  
+And he said he couldn't see anything fake about Meier's photographs. Oh-
 
 [00:53:20] Art Bell:  
-They've really been looked at by the experts.
+I know. They've really been looked at by the experts.
 
 [00:53:22] Michael Horn:  
-Michael Malin, you know from Mars Orbiter.
+Michael Malin, you know from
+
+[00:53:24] Art Bell:  
+Yes.
+
+[00:53:24] Michael Horn:  
+Mars Orbiter.
 
 [00:53:25] Art Bell:  
 Oh, I know, Mr.
@@ -950,7 +986,13 @@ I know what we do to websites, sir.
 Well, if folks will just be patient with us, if they can't get through to us tonight, you know they'll be able to order the book online, whatever they want. But be patient because your reach is a bit farther than their technological.
 
 [01:20:08] Art Bell:  
-I know there are so many notches on our server; it's ready to fall in half. So,
+I know there are so many notches on our server.
+
+[01:20:11] Michael Horn:  
+Jeez.
+
+[01:20:11] Art Bell:  
+It's ready to fall in half. So,
 
 [01:20:13] Michael Horn:  
 Okay. Well, let me answer your question for you.
@@ -1067,7 +1109,19 @@ Yeah. So I've got to. I'm still looking, but you know, it's kind of like I once 
 How do we get to it?
 
 [01:28:56] Michael Horn:  
-Well, you can if you go to and yet they fly. There's links to the Billy Meier site, or you've well, pardon me, you've already put up Billy Meier dot com. Yes, link there. There is a forum, an international discussion forum. Oh my gosh, they will be well. In other words, you can go through the links.
+Well, you can if you go to and yet they fly. There's links to the Billy Meier site, or you've well, pardon me, you've already put up Billy Meier dot com.
+
+[01:29:04] Art Bell:  
+Yes.
+
+[01:29:05] Michael Horn:  
+Link there. There is a forum, an international discussion forum. Oh my gosh, they will be-
+
+[01:29:15] Art Bell:  
+Well, in other words, that-
+
+[01:29:16] Michael Horn:  
+You can go through the links.
 
 [01:29:17] Art Bell:  
 That which has not been translated yet?
@@ -1527,7 +1581,13 @@ Do any of us really doubt that if tomorrow suddenly the last drop of oil was bei
 That's what I want.
 
 [01:54:33] Michael Horn:  
-And they do see we have a choice. Prophecies are things that point ways, and some things can happen if we decide that we want to go in another direction. We as a collective consciousness can do it. By the way, the last thing they said is we do have to eliminate all nuclear power stations. They are toxic. We do not have the technology to deal with it safely. That was the fifth of those. But let's move on to what you want, which is now dealing with kind of the from here on in a way. Okay. What I'm going to do is give you. There are 13 pages of this in the book, And Yet They Fly, in detail. And this was taken down by Billy, or actually presented by Billy in February 3rd, 1995. He created this and showed it to the Plejarens, who basically signed off on it. Now, it had been on the internet for a couple years. I downloaded it. I have the date still on my page, 11/20/98. I downloaded it. Now the reason that's important is I want to read you something here, and some of the words in German they are still in the translations. They're occasionally choosing one word over another, and the next book should have you know all the super refined choices. But here it is, from February 3rd, 1995. Here's the beginning of a prophecy or a prediction. It turned out I think to be a prediction, and I quote: "Expect a strike involving the USA and its president, which will stun the entire world. Uprisings, revolutions, wars will escalate tremendously with Islamic fundamentalism, mesmerizing the entire globe, playing a very sad part in the scenario." 1995. Expect a strike. Wow. All right. Okay. So somebody's got a glimpse into the future. But let's.
+And they do see we have a choice. Prophecies are things that point ways, and some things can happen if we decide that we want to go in another direction. We as a collective consciousness can do it. By the way, the last thing they said is we do have to eliminate all nuclear power stations. They are toxic. We do not have the technology to deal with it safely. That was the fifth of those. But let's move on to what you want, which is now dealing with kind of the from here on in a way. Okay. What I'm going to do is give you. There are 13 pages of this in the book, And Yet They Fly, in detail. And this was taken down by Billy, or actually presented by Billy in February 3rd, 1995. He created this and showed it to the Plejarens, who basically signed off on it. Now, it had been on the internet for a couple years. I downloaded it. I have the date still on my page, 11/20/98. I downloaded it. Now the reason that's important is I want to read you something here, and some of the words in German they are still in the translations. They're occasionally choosing one word over another, and the next book should have you know all the super refined choices. But here it is, from February 3rd, 1995. Here's the beginning of a prophecy or a prediction. It turned out I think to be a prediction, and I quote: "Expect a strike involving the USA and its president, which will stun the entire world. Uprisings, revolutions, wars will escalate tremendously with Islamic fundamentalism, mesmerizing the entire globe, playing a very sad part in the scenario." 1995. Expect a strike.
+
+[01:56:15] Art Bell:  
+Wow. All right.
+
+[01:56:17] Michael Horn:  
+Okay. So somebody's got a glimpse into the future. But let's.
 
 This is a mix and match prophecy. Some of the things that Meier spoke about were the benefits of genetic engineering and modification. That any science has its positive and negative applications. They have encouraged us to not protest genetic engineering for its the sake of its science, but rather to monitor and sit tight in watching which direction it takes, so that we can make sure that that technology goes to our benefit. There will be a something that they have emphasized, and even in previous material, there will be the discovery and the rectification of what they call the aging gene, also known by them as the original sin.
 
@@ -1677,7 +1737,13 @@ Hi, Art.
 How are you?
 
 [02:11:41] Michael Horn:  
-Oh well. Okay, I guess it depends on how you take the information. I guess. Well, you know, we've come a long way. We started off with scientific information, spaceship sounds, a one armed farmer in Switzerland, and now we're talking about marching through some very hopeful things, but also some dreadful possibilities. Right. It doesn't take an extraterrestrial to say some of the things that have been said here, but I will give you the most recent things that have come as of this year from Meier, and obviously with the blessings of the Plejarens or Pleiadians, for what it's worth. And just a couple quotes, and this will probably irritate people as well, but this is the way it is. Here's the first quote: War, assassination, hate, revenge, retaliation, and other acts of terror are never a means and way to fight the same with the same. And injustice, murder, and manslaughter, as well as massacre and other inhuman atrocities, to atone or to create justice and peace, because to retaliate terror with terror means new war and hatred, new assassination and retaliation, as well as new revenge and other new terror.
+Oh well. Okay, I guess it depends on how you take the information. I guess. Well, you know, we've come a long way. We started off with scientific information, spaceship sounds, a one armed farmer in Switzerland, and now we're talking about marching through some very hopeful things, but also some dreadful possibilities.
+
+[02:11:56] Art Bell:  
+Right.
+
+[02:11:57] Michael Horn:  
+It doesn't take an extraterrestrial to say some of the things that have been said here, but I will give you the most recent things that have come as of this year from Meier, and obviously with the blessings of the Plejarens or Pleiadians, for what it's worth. And just a couple quotes, and this will probably irritate people as well, but this is the way it is. Here's the first quote: War, assassination, hate, revenge, retaliation, and other acts of terror are never a means and way to fight the same with the same. And injustice, murder, and manslaughter, as well as massacre and other inhuman atrocities, to atone or to create justice and peace, because to retaliate terror with terror means new war and hatred, new assassination and retaliation, as well as new revenge and other new terror.
 
 [02:12:47] Art Bell:  
 You could take that, I suppose, and apply it to our present situation, right?

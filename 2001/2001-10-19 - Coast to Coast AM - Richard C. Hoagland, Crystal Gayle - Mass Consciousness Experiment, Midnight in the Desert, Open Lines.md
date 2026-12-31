@@ -1063,7 +1063,7 @@ Ah.
 Yes.
 
 [01:25:08] Caller 12:  
-This is VR Belch.
+This is the Art Bell show?
 
 [01:25:08] Art Bell:  
 Yes, it is. In fact, it's actually Art Bell.

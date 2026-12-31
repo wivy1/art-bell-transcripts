@@ -560,7 +560,19 @@ Yes.
 I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
 
 [00:34:59] Art Bell (recording):  
-Yeah, they just couldn't get it through their heads, could they? No, that he didn't take off from any airport, and he's sitting up there in his lawn chair trying to figure out the closest airport he could name that would make them happy.
+Yeah, they just couldn't get it through their heads, could they?
+
+[00:35:03] Mark Barry (recording):  
+No.
+
+[00:35:03] Art Bell (recording):  
+That he didn't take off from any airport.
+
+[00:35:05] Mark Barry (recording):  
+And-
+
+[00:35:05] Art Bell (recording):  
+And he's sitting up there in his lawn chair trying to figure out the closest airport he could name that would make them happy.
 
 [00:35:12] Mark Barry (recording):  
 Right, and they're going okay. What kind of avionics do you have? You know? Do you have this type of frequency? And he's like, No, you don't understand. I've got a CB in my hand. And he goes, Well, what's the color of your balloon? He goes, It's not a balloon, sir. It's multiple balloons. He goes, Are you telling me? And he goes on and on and on. And so it's just hilarious.
@@ -716,7 +728,13 @@ Right.
 Now, what's his family's attitude? He, of course, has passed away since. Well, is his family still contacted about this?
 
 [00:40:31] Mark Barry (recording):  
-You know, I don't know that- I know when I contacted them, they were a little bit reluctant, but they were the nicest people I've ever spoke with. They gave me plenty of information. They wanted to make sure that what I was doing was, you know, nothing negative, which it wasn't, no.
+You know, I don't know that- I know when I contacted them, they were a little bit reluctant, but they were the nicest people I've ever spoke with. They gave me plenty of information. They wanted to make sure that what I was doing was, you know, nothing negative, which it wasn't.
+
+[00:40:46] Art Bell (recording):  
+No.
+
+[00:40:46] Mark Barry (recording):  
+I was-
 
 [00:40:46] Art Bell (recording):  
 Of course not.

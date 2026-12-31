@@ -1489,7 +1489,13 @@ That's right. That's exactly true. Yeah, they felt that as long as we have a bio
 So, if you are about to be abducted, you would be better off saying "Mother Earth, help" than you would making a cross and say "Jesus, make it go away."
 
 [02:15:22] John Lash:  
-Oh, indeed! If we follow the text here again, I mentioned this text, the Second Apocalypse, the First Apocalypse of James, which is on the site, by the way. It's called the Gnostic Catechism on `metahistory.org`, in which the Gnostic teacher instructs the pupil on exactly what to say when they face the archons.
+Oh, indeed! If we follow the text here again, I mentioned this text, the Second Apocalypse, the First Apocalypse of James, which is on the site, by the way. It's called the Gnostic Catechism on `metahistory.org`,
+
+[02:15:35] Art Bell:  
+Mm.
+
+[02:15:36] John Lash:  
+In which the Gnostic teacher instructs the pupil on exactly what to say when they face the archons.
 
 [02:15:42] Art Bell:  
 And that basically is -
