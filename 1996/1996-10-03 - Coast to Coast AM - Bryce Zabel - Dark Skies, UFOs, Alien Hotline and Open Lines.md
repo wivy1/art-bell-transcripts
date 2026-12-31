@@ -1145,7 +1145,7 @@ And in fact, you will be seeing, assuming that we do an entire season, you'll be
 She was also the very first to break in the media and anything about a possible UFO crash and the military having access to it.
 
 [01:13:00] Bryce Zabel:  
-See, Dorothy Kilgallen is not the person that we all remember from. Was it? What's my line? Or I've got a secret. I can't remember now.
+See, Dorothy Kilgallen is not the person that we all remember from, was it What's My Line? Or I've Got a Secret? I can't remember now.
 
 [01:13:08] Caller 7 (Pat):  
 Whatever.
