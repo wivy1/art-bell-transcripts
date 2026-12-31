@@ -2427,10 +2427,10 @@ I certainly can.
 All right, stay right there. We'll finish the story after the break. The evidence is cumulative, and it becomes overwhelming, doesn't it? If you get our final hour, we'll be right back with more.
 
 [02:27:34] Caller 17:  
-And we figured we were all so smart, ha ha ha. Well, my buddy dared me for $100 to go in the house. And the thing is, if you go into the house, nine bad things will happen to you. I was a-
+And we figured we were all so smart, ha ha ha. Well, my buddy dared me for $100 to go in the house. And the thing is, if you go into the house, nine bad things will happen to you. Well, I-
 
 [02:27:47] Art Bell:  
-Canadian hundred dollars, I guess.
+That was a Canadian hundred dollars, I guess.
 
 [02:27:49] Caller 17:  
 Yeah, like I was hoping it would have been American, but it was a Canadian. And a hundred bucks is a hundred bucks. So I'm like, all right, you're on. I didn't think nothing of it. And so I was like, yeah, whatever. I get up there, I'm just shaking. I can feel this. It's like dark, and I can see the shadows moving. I'm like, it's just trick of the car lights. I get up, and I put my foot in. I'm about 2 feet in, and I see the shadow come towards me, and I get all icy. I'm all cold, and this bird just flies right over my head. I'm out of there like a bat out of heck, because I'm terrified of birds. And I go booking back to the car, and they're all laughing at me. I'm like, okay, whatever. And we go, we end up going back home because it's late and everyone's tired. So we drop everybody, everyone off, and we go to my buddy's place, and he's way up in the west end of the city, in what we like to call the ghetto part. It's like the poorer side of town. And we're watching the videotape, and we're watching the videotape of when I go into the house.

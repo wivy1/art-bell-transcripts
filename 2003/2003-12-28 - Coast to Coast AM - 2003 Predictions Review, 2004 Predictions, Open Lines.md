@@ -1600,7 +1600,13 @@ I have the strongest feeling about it, and I believe. I strongly believe it'll b
 All right. I'm curious how do you get these visions or word? How does it come to you?
 
 [01:14:11] Caller 21 (Jeff):  
-I just I get a feeling about things every once in a while. I predict within a few days every year here where I live when we'll have our first snow. Okay. Usually, I can do that a month in advance or even more. And just I don't know, it just comes to me.
+I just I get a feeling about things every once in a while. I predict within a few days every year here where I live when we'll have our first snow.
+
+[01:14:22] Art Bell:  
+Okay.
+
+[01:14:23] Caller 21 (Jeff):  
+Usually, I can do that a month in advance or even more. And just I don't know, it just comes to me.
 
 [01:14:30] Art Bell:  
 Good enough. Got it down. An eruption in Yellowstone, not the monster, but an eruption nevertheless. Okay. Good. Thank you.
@@ -1927,10 +1933,28 @@ So that straightened a lot of things up for you when it happened.
 Straightened things up for me.
 
 [01:25:05] Art Bell:  
-I yeah, I'm not sure I could say that would be true of me. I as I think of what happened then, I yeah, I don't know. It didn't. I don't think it provided clarity. It provided a lot of anger. I was angry as hell. Right, and everybody was.
+I-
 
-[01:25:18] Caller 24 (Curtis):  
-That's what I'm saying. We were all clear on our feelings.
+[01:25:05] Caller 24 (Curtis):  
+Well-
+
+[01:25:05] Art Bell:  
+Yeah, I'm not sure I could say that would be true of me. I- as I think of what happened then, I-
+
+[01:25:10] Caller 24 (Curtis):  
+Yeah.
+
+[01:25:11] Art Bell:  
+I don't know. It didn't. I don't think it provided clarity. It provided a lot of anger. I was angry as hell.
+
+[01:25:17] Caller 24 (Curtis):  
+Right, and everybody was. That's what I'm saying.
+
+[01:25:18] Art Bell:  
+Yes.
+
+[01:25:19] Caller 24 (Curtis):  
+We were all clear on our feelings.
 
 [01:25:22] Art Bell:  
 Okay, all right. Well, I've got it. It's clear. January 14, something monstrous, something gigantic is going to happen. Believe me, sir. We will watch that date. You're listening to predictions for the year 2004. And we'll be right back.
@@ -2266,10 +2290,10 @@ You'll know, you'll know.
 Yes.
 
 [01:38:33] Art Bell:  
-Well, do you know? Do you know? We're taking predictions, so yes,
+Well, do you know? Do you know? We're taking predictions, so-
 
 [01:38:36] Caller 27 (Ramona):  
-And I'm predicting in, not really predicting, but I'm more or less saying that in the year 2004, yes, more people are going to be coming out, and you're even going to see on the news people have actually got abducted by UFOs.
+Yes, and I'm predicting in, not really predicting, but I'm more or less saying that in the year 2004, yes, more people are going to be coming out, and you're even going to see on the news people have actually got abducted by UFOs.
 
 [01:38:56] Art Bell:  
 So, the mainstream news.
@@ -2434,10 +2458,10 @@ Well, all right then. If you believe that, let me extend the question that someb
 I believe that if that were, I mean, I forget who had just called in, and he sort of laughed it off and said, "Yeah, you know, a lot of world leaders would get upset with that. A lot of leaders, it would cause you know."
 
 [01:46:43] Art Bell:  
-But Osama bin Laden is not a world leader. He's a damn terrorist.
+But Osama bin Laden is not a world leader. He's a damn terrorist. It's a-
 
 [01:46:48] Caller 29:  
-Oh no, no, no! I agree. I agree. But I believe it would cause a bad choice of words. I believe it would cause probably a lot of friction between. Do you know what I mean? Having a televised.
+Oh no, no, no! I agree. I agree. But I believe it would cause- Bad choice of words. I believe it would cause probably a lot of friction between- Do you know what I mean? I mean, having a televised-
 
 [01:47:01] Art Bell:  
 But on the other hand, he ordered the execution of thousands of Americans in a very public way by slamming airplanes into buildings in New York City and the Pentagon, and I don't know, the American people might have genuine interest in seeing a resolution to this. Well, listen, I got to go. We're at a break point, but I've got your prediction recorded. All right.
@@ -2752,10 +2776,16 @@ Oh, Louis from Baltimore.
 Louis from Baltimore.
 
 [02:00:16] Art Bell:  
-Okay, you're on a cell phone, and this one isn't so good. So you're going to have to yell at it so we can hear you.
+Okay, you're on a cell phone, and this one isn't so good. So you're going to have to yell at us so we can hear you.
 
 [02:00:21] Caller 34 (Louis):  
-Okay. What's my prediction?
+Okay.
+
+[02:00:22] Art Bell:  
+Oh, that's bet-
+
+[02:00:22] Caller 34 (Louis):  
+Want to know my prediction?
 
 [02:00:24] Art Bell:  
 That's better.
@@ -2766,8 +2796,8 @@ Okay.
 [02:00:25] Art Bell:  
 All right. What is your prediction?
 
-[02:00:27] Caller 34 (Louis):  
-I believe we're going to see awakening with the spiritual reality. That, in other words, I believe that we're going to see people getting close to God because I believe that this year coming up, the United States will release a lot of stuff about UFOs or life after death or things we didn't know before, and I think, especially over there where the Pope lives, that I think the Pope is back on to make it this year. I think we're going to see giants across religious circles pass on.
+[02:00:26] Caller 34 (Louis):  
+I believe- I believe we're going to see awakening with the spiritual reality. That, in other words, I believe that we're going to see people getting close to God because I believe that this year coming up, the United States will release a lot of stuff about UFOs or life after death or things we didn't know before, and I think, especially over there where the Pope lives, that I think the Pope is back on to make it this year. I think we're going to see giants across religious circles pass on.
 
 [02:01:04] Art Bell:  
 Well, how he's made it this far, I don't know.
@@ -3883,7 +3913,7 @@ I think it's they're just desensitizing the people to the gas raises by this flu
 Well,
 
 [02:50:17] Caller 48 (Ted):  
-But I for sure.
+But I- for sure it's gonna-
 
 [02:50:18] Art Bell:  
 Look, I think if there is not some sort of blockade of the Straits of Hormuz or whatever that would stop the oil, and then be an obvious reason for the people to say, "Okay, I understand why it's doubling." Fine, but if it just doubles, I don't.

@@ -1538,10 +1538,16 @@ Huh?
 The frequencies emitted by the Big Bang will have a fingerprint.
 
 [02:16:22] Art Bell:  
-We, in other words, we should find anomalous magnetic activity,
+We, in other words, we should find anomalous magnetic activity-
 
 [02:16:26] Michio Kaku:  
-Gravitational activity. Exactly right, and the anomalous gravitational waves that LISA will pick up in 2011 should signal the possibility of parallel universes. So we don't have to create an atom smasher the size of the universe to prove string theory and inflation. We have an atom smasher. It's called the Big Bang, and the radiation is still circulating around the universe. It's very faint, but LISA should be able to detect it because it's a huge observatory, 3 million miles across, connected by laser beams that will be so sensitive it'll pick up the signature of string theory. We should be able to verify the presence of higher dimensions in parallel universes. We hope once LISA gets off the ground, and then in 2 years, in 2007, outside Geneva, Switzerland, the largest atom smasher conceived of by the human mind will be turned on outside Geneva. In 2 years, it's so big you can put the city of Geneva inside it. It's that big. It's huge, and we should be able to smash atoms to recreate conditions not seen since the instant of the Big Bang. And I personally hope that we find particles out of the atom smasher, superparticles, and these will be again the higher octaves of the superstring. And if we find that, that will - well, that won't nail superstring theory to the wall, but it'll give a tremendous boost to superstring theory and the theory of higher dimensions. If we find particles, that'll be the first hard evidence that this is the correct way to go.
+Gravitational activity.
+
+[02:16:28] Art Bell:  
+Gravitational.
+
+[02:16:28] Michio Kaku:  
+Exactly right, and the anomalous gravitational waves that LISA will pick up in 2011 should signal the possibility of parallel universes. So we don't have to create an atom smasher the size of the universe to prove string theory and inflation. We have an atom smasher. It's called the Big Bang, and the radiation is still circulating around the universe. It's very faint, but LISA should be able to detect it because it's a huge observatory, 3 million miles across, connected by laser beams that will be so sensitive it'll pick up the signature of string theory. We should be able to verify the presence of higher dimensions in parallel universes. We hope once LISA gets off the ground, and then in 2 years, in 2007, outside Geneva, Switzerland, the largest atom smasher conceived of by the human mind will be turned on outside Geneva. In 2 years, it's so big you can put the city of Geneva inside it. It's that big. It's huge, and we should be able to smash atoms to recreate conditions not seen since the instant of the Big Bang. And I personally hope that we find particles out of the atom smasher, superparticles, and these will be again the higher octaves of the superstring. And if we find that, that will - well, that won't nail superstring theory to the wall, but it'll give a tremendous boost to superstring theory and the theory of higher dimensions. If we find particles, that'll be the first hard evidence that this is the correct way to go.
 
 [02:18:00] Art Bell:  
 That'd be a big moment. All right.

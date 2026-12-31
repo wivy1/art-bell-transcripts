@@ -1287,13 +1287,19 @@ So it's entirely possible. What she just wrote there is a dead flat truth?
 Yes. And in my new book, Soul Traveler 2: Grounded by Bad Weather, I have a chapter that says "Physical Sex, Astral Sex, and God," and it talks about exactly all of that. And so this is- and this is something that I've been getting a lot of questions on, and I never really addressed it in any of my lectures or the book before, but I definitely cover it in the new book. But I give you a little bit different perspective on what it's all about, and it's not because we know it's not about procreation because the physical- the astral body doesn't procreate.
 
 [01:12:16] Art Bell:  
-Astral sex is not going to cause it.
+Astral sex is not going to cause any-
 
 [01:12:18] Albert Taylor:  
-Right, you're not going to have astral babies.
+Right.
 
-[01:12:20] Art Bell:  
-Actually, astral sex then is some sort of form of say sex.
+[01:12:19] Art Bell:  
+Sort of-
+
+[01:12:19] Albert Taylor:  
+You're not going to have astral babies.
+
+[01:12:21] Art Bell:  
+Actually, astral sex then is some sort of form of safe sex.
 
 [01:12:24] Albert Taylor:  
 Well, what- it's even beyond that. What is the desire to bond or share that kind of energy? What is- what's really going on there? And that's what I talk about in the new book. On I go beyond just the physical aspect of what it is and what we think it is, and go into since we're talking non physical into the energy aspect of it, and what we're really trying to achieve in that desire, what's really going on there, and I believe it has a lot more to do with connecting with our true selves and God than it does the actual act of sex or procreation.
@@ -1499,7 +1505,7 @@ It will be. It will probably be out this fall. I mean, it's in the editing phase
 [01:26:17] Art Bell:  
 Oh, that's excellent. All right, we'll pick up on that note when we come back. Stay right there. This is Coast to Coast AM. Good morning from the high desert.
 
-[01:26:46] Albert Taylor:  
+[01:27:12] Albert Taylor:  
 Great to be back. Yeah, I get a lot of letters from Germany after doing your show. From Canada.
 
 [01:27:18] Art Bell:  
@@ -1584,10 +1590,28 @@ I would say no, because anger is a form of tension, and that keeps you very well
 Well, that's a damn shame. I mean, if you could just manifest a little bit, you could. Man, you could do all kinds of things. You could go put a match between this guy's toes, right?
 
 [01:30:34] Albert Taylor:  
-But then it opens the door to abuse. I mean, and I don't think this is something. It's not like a circus trick to me. Yeah, it's deeply spiritual to me, and I think that if you start using it the wrong way, but maybe if it's well, you think so.
+But then it opens the door to abuse. I mean, and I don't think this is something. It's not like a circus trick to me.
+
+[01:30:40] Art Bell:  
+Yeah, I understand.
+
+[01:30:40] Albert Taylor:  
+It's deeply spiritual to me, and I think that if you start using it the wrong way-
+
+[01:30:45] Art Bell:  
+But isn't it a tool?
+
+[01:30:45] Albert Taylor:  
+Then maybe you can lose it, too.
 
 [01:30:46] Art Bell:  
-Yes, I do. You don't think it's a tool that could be used in any way at all? Maybe you've chosen the spiritual path.
+If it's re- oh, well, you think so?
+
+[01:30:48] Albert Taylor:  
+Yes, I do.
+
+[01:30:48] Art Bell:  
+You don't think it's a tool that could be used in any way at all? Maybe you've chosen the spiritual path.
 
 [01:30:54] Albert Taylor:  
 Well, the people that I have read their books and they have had incredible journeys are generally people who are spiritually grounded or spiritually aware. For instance, like Yogananda and a few other Indian gurus and even people like Robert and things like that. They weren't focused in that aggression, anger area. The most of the people have been very well educated, peaceful, kind, and that kind of thing. So I tend to believe that it goes hand in hand with that direction rather than the other.
@@ -2160,7 +2184,13 @@ Why the metamorphosis?
 I'm sorry. What was that?
 
 [01:50:51] Albert Taylor:  
-Why the metamorphosis? Why did he change from a pleasant face to an angry to a skull to the explosion? You're right. Curious about why that happened?
+Why the metamorphosis? Why did he change from a pleasant face to an angry to a skull to the explosion? You're-
+
+[01:50:58] Caller 10:  
+Right.
+
+[01:50:58] Albert Taylor:  
+Curious about why that happened?
 
 [01:51:00] Caller 10:  
 Yes.
@@ -2232,13 +2262,19 @@ Hello.
 Oh wow, I can't believe I got on. But oh, I've had several experiences, and it's probably been mostly when I'm driving, and it's probably-
 
 [01:55:19] Albert Taylor:  
+Uh-oh.
+
+[01:55:20] Caller 11:  
 Not the safest time.
+
+[01:55:21] Albert Taylor:  
+Oh, Lord.
 
 [01:55:21] Caller 11:  
 I know, I know.
 
 [01:55:22] Albert Taylor:  
-What scenario you want? So I'll know that now.
+What freeway are you on, so I'll know that, uh-
 
 [01:55:24] Caller 11:  
 Well, I know, I know. It's probably not the safest time to do this, but the thing is about it. I feel completely safe. And I feel like I'm being guided and nothing, I don't know how to really explain it to you, but I feel like a duality going on.
@@ -2274,7 +2310,13 @@ It is to me because I do it for a living, and that's pretty satisfying.
 Right, and concentrating on one thing, staying between the lines.
 
 [01:57:08] Caller 11:  
-I take the same routes every day. Right. I mean, I know where I'm. It's like home to me.
+I take the same routes every day.
+
+[01:57:11] Albert Taylor:  
+Right.
+
+[01:57:11] Caller 11:  
+I mean, I know where I am. It's like home to me.
 
 [01:57:13] Albert Taylor:  
 So you kind of like- are you on autopilot, so to speak?
@@ -2727,10 +2769,16 @@ My kind of guy.
 It's kind of inconclusive. I really wouldn't know what to make of that.
 
 [02:16:59] Caller 15 (John):  
-It was just a story. I just wanted to relay because everybody, you know, and just because you just started talking about these shadow people and it just reminded me of it, and that was all.
+It was just a story. I just wanted to relay because everybody, you know, and just because you just started talking about these shadow people and it just reminded me of it, and-
+
+[02:17:06] Albert Taylor:  
+Mm-hmm.
+
+[02:17:07] Caller 15 (John):  
+And that was all.
 
 [02:17:08] Art Bell:  
-How are you, Doctor? I appreciate your call. Thank you. West of the Rockies, you're on the air with Doctor Albert Taylor. Good morning.
+That's how I'd act, too. I appreciate your call. Thank you. West of the Rockies, you're on the air with Doctor Albert Taylor. Good morning.
 
 [02:17:14] Caller 16:  
 Good morning, Dr. Taylor.
@@ -3029,7 +3077,7 @@ Right. Yeah, and Robert Monroe also achieved that level where he was challenged 
 Robert Monroe actually told me that story before he passed away. I interviewed him.
 
 [02:33:15] Albert Taylor:  
-Yeah. So we're only limited with- there's- we're only limited by our own limit- the limitations we set for ourselves. We can't evolve to achieve incredible heights and experiences. And I agreed with everything he had to say.
+Yeah. So we're only limited with- there's- we're only limited by our own limit- the limitations we set for ourselves. We can evolve to achieve incredible heights and experiences. And I agreed with everything he had to say.
 
 [02:33:30] Albert Taylor:  
 I. I'm not sure he was disputing anything.

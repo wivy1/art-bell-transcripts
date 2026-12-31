@@ -280,7 +280,13 @@ Yeah, but yeah, but it's, it's like- and normally those are just wavy lines, str
 Right.
 
 [00:11:59] Michael Marcum:  
-But this one, I had the straight-up-and-down ones. That- they were like, kind of like, circu- It's like, kind of like circular-shaped in the center. Huh. And that was like, I was- it's like, I didn't know what the- at first. I didn't know what it was. I'm not 100% certain now. It's why- it's like that's what I'm working on now, trying to-
+But this one, I had the straight-up-and-down ones. That- they were like, kind of like, circu- It's like, kind of like circular-shaped in the center.
+
+[00:12:09] Art Bell:  
+Huh.
+
+[00:12:10] Michael Marcum:  
+And that was like, I was- it's like, I didn't know what the- at first. I didn't know what it was. I'm not 100% certain now. It's why- it's like that's what I'm working on now, trying to-
 
 [00:12:21] Art Bell:  
 Oh, wait a minute now! Wait a minute! You're back at this again?
@@ -1197,13 +1203,25 @@ Many of you has always been a person. I really admire you, Art Bell.
 Now you're disappointed?
 
 [00:42:01] Caller 1 (Maureen):  
-And I enjoy your show. And you're a very intelligent human being. I am totally blown away that you would have somebody such as the guest you have on tonight. Why? I'm sorry if I'm-
+And I enjoy your show. And you're a very intelligent human being. I am totally blown away that you would have somebody such as the guest you have on tonight.
+
+[00:42:09] Art Bell:  
+Why?
+
+[00:42:09] Caller 1 (Maureen):  
+I'm sorry if I'm-
 
 [00:42:11] Art Bell:  
 Well, the question is why?
 
 [00:42:14] Caller 1 (Maureen):  
-Because of all this, the subject that you are discussing. You know.
+Because of-
+
+[00:42:16] Art Bell:  
+All this, all-
+
+[00:42:17] Caller 1 (Maureen):  
+The subject that you are discussing. You know.
 
 [00:42:20] Art Bell:  
 Yes.
@@ -2292,7 +2310,13 @@ That's an idea.
 Yeah.
 
 [01:24:27] Art Bell:  
-From now on, I bet anybody in the Kansas City area, when they see their lights dim, they're going to wonder if you just jumped across. Yeah. All right, west of the Rockies, you're on the air with Michael Marcum.
+From now on, I bet anybody in the Kansas City area, when they see their lights dim, they're going to wonder if you just jumped across.
+
+[01:24:35] Michael Marcum:  
+Yeah.
+
+[01:24:37] Art Bell:  
+All right, west of the Rockies, you're on the air with Michael Marcum.
 
 [01:24:40] Caller 15:  
 Yes, I would like to know if your guest has great knowledge of time travel.
@@ -2370,7 +2394,19 @@ Yeah.
 Keep it up, Mike.
 
 [01:26:31] Art Bell:  
-All right, Michael. We're out of time. It has been a great pleasure. And yes, we do very unusual, kooky things on the show every now and then. But Michael, on the serious side, I admire you on a lot of levels. I really do. Not the stealing of the transformers, but what you're doing and what you're trying to do, and I really appreciate your coming on the program. And we'll get your number out one more time. You're going to hear from a lot of people now, Michael. Okay. You take care, my friend. Huh. All right, take care. That's it. We'll be back.
+All right, Michael. We're out of time. It has been a great pleasure. And yes, we do very unusual, kooky things on the show every now and then. But Michael, on the serious side, I admire you on a lot of levels. I really do. Not the stealing of the transformers, but what you're doing and what you're trying to do, and I really appreciate your coming on the program. And we'll get your number out one more time. You're going to hear from a lot of people now, Michael. Okay?
+
+[01:26:59] Michael Marcum:  
+Okay.
+
+[01:27:01] Art Bell:  
+You take care, my friend.
+
+[01:27:02] Michael Marcum:  
+Uh-huh.
+
+[01:27:03] Art Bell:  
+All right, take care. That's it. We'll be back.
 
 [01:28:06] Art Bell:  
 Well, it sure is. Hi, everybody. Welcome into the program. I'm going to start with a short open now. If you just are tuning in, we spent the last two hours. How do I explain what we just have done? If you're just tuning in, you'll never understand. I read a story last week about a Kansas City man who tried to build a time machine on his porch. I tracked him down. I mean, I tracked him down. And he went on the air with me tonight, and it was the most incredible two hours you've ever heard. He explained exactly what he did, why he got in trouble for stealing the transformers from the power company. How his experiments proceeded. He actually caused something to disappear and reappear, possibly moving in time or dimension. And the arresting officer in the case called up during the course of the interview. It was just absolutely incredible. So it's hard. The man's name is Michael Marcum, and I said I'd give his phone number out one more time. He okayed that. He'll be sorry.
@@ -3500,7 +3536,13 @@ Yes, you have. Where are you?
 In Kansas City.
 
 [02:24:25] Art Bell:  
-Kansas City. Yeah. Not, not far from Madman Marcum.
+Kansas City.
+
+[02:24:26] Caller 29:  
+Yeah.
+
+[02:24:27] Art Bell:  
+Not, not far from Madman Marcum.
 
 [02:24:29] Caller 29:  
 Right. Except I woke up as he went off.
@@ -4384,7 +4426,25 @@ Hey, this is great. I've been listening to you all over the country, and I final
 Twin Falls, Idaho. Oh, yes, that's right. We're on the air now, Twin Falls, right?
 
 [03:03:57] Caller 38:  
-Yeah. I don't know how long you've been, but when we got home here, you were, and I thought, well, I don't have to listen to you bugging out anymore. Yeah. Yeah, you're such a good radio talk show host, and probably my favorite of all of them. I don't listen to too many, but yours. And I really like to listen to Doc Democrat. And-
+Yeah. I don't know how long you've been, but when we got home here, you were, and I thought, well, I don't have to listen to you bugging out anymore.
+
+[03:04:04] Art Bell:  
+Yep.
+
+[03:04:04] Caller 38:  
+Yeah.
+
+[03:04:04] Art Bell:  
+Twin Falls.
+
+[03:04:05] Caller 38:  
+You're such a good radio talk show host, and-
+
+[03:04:08] Art Bell:  
+Well-
+
+[03:04:08] Caller 38:  
+Probably my favorite of all of them. I don't listen to too many, but yours. And I really like to listen to Doc Democrat. And-
 
 [03:04:18] Art Bell:  
 Oh, he hasn't been on this morning, has he?

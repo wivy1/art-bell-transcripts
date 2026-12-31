@@ -326,7 +326,7 @@ Yes.
 Uh, this August, again, I'm going to remind you to stay a little bit away from your phone, if you would.
 
 [00:41:04] Malachi Martin:  
-Is that better?
+I apologize. Is that better?
 
 [00:41:05] Art Bell:  
 Oh, infinitely, yes, sir.
@@ -503,10 +503,16 @@ I'm trying to make a proportion between the number I've known and the general po
 If I am in my mind, I'm calculating the proportion of people I've been with in this whole field.
 
 [00:52:13] Art Bell:  
-Well, here's a tough question for you. Would we generally, if we could see these 10 million people, would we find that they are powerful, the successful, the
+Well, here's a tough question for you. Would we generally, if we could see these 10 million people,
+
+[00:52:21] Malachi Martin:  
+Yes.
+
+[00:52:21] Art Bell:  
+Would we find that they are the powerful, the successful, the-
 
 [00:52:26] Malachi Martin:  
-You would none of them are obscure, none of them are failures, none of them are without respect, and means. A lot of them are in high places, and as Charles II said about his ministers, the higher the go, the higher they climb, the blacker their bottoms get. But
+Yeah, you would. None of them are obscure, none of them are failures, none of them are without respect, and means. A lot of them are in high places, and as Charles II said about his ministers, the higher the go, the higher they climb, the blacker their bottoms get. But
 
 [00:52:48] Art Bell:  
 That's the very worst possible scenario for the world. These are the people who are shaping policy.
@@ -1057,7 +1063,7 @@ Sure thing.
 [01:34:29] Art Bell:  
 Father, take it easy.
 
-[01:34:30] Caller 2 (Richard):  
+[01:34:30] Malachi Martin:  
 That's excellent.
 
 [01:34:30] Art Bell:  
@@ -1334,10 +1340,10 @@ Ah, Mr. Bell, I'll be sending you some literature, photos, and a lot of informat
 Have you ever spoken with a vampire, Father?
 
 [01:44:02] Malachi Martin:  
-Yes, I have. I have. There was a school of vampirology. That's what it's called in Long Island,
+Yes, I have. I have. There was a school of vampirology. That's what it's called in Long Island. I knew the members of it in the '70s. I've lost track of all of them.
 
-[01:44:13] Caller 4:  
-I knew the members of it in the '70s. I've lost track of all of them. That school's been shut down. It is moved.
+[01:44:17] Caller 4:  
+That school's been shut down. It is moved.
 
 [01:44:19] Malachi Martin:  
 Really?
@@ -1370,16 +1376,37 @@ He said, "The Catholic Church is not the church it was years ago." I think.
 Oh, that I know. That I fully agree with you. But that there's wholesale official vampirism, I did not know.
 
 [01:45:10] Caller 4:  
-A lot of the I'm not even contesting that. A lot of the scandal that is plaguing the Catholic Church today about children. It isn't a coincidence that this is happening all over the country, and why the church is paying big money to keep it quiet.
+A lot of the-
+
+[01:45:10] Malachi Martin:  
+Not even- I'm not even contesting that.
+
+[01:45:12] Caller 4:  
+A lot of the scandal that is plaguing the Catholic Church today
+
+[01:45:18] Malachi Martin:  
+Yeah.
+
+[01:45:18] Caller 4:  
+About children. It isn't a coincidence that this is happening
+
+[01:45:23] Malachi Martin:  
+Yeah.
+
+[01:45:23] Caller 4:  
+All over the country, and why the church is paying big money to keep it quiet.
 
 [01:45:27] Malachi Martin:  
-I know we're paying an offer, and we've paid since 1985. I think, with the Catholic Church in America, has had to shell out not quite $1 billion in out-of-court settlements.
+I know we're paying an awful lot, and we've paid since 1985. I think, with the Catholic Church in America, has had to shell out not quite $1 billion in out-of-court settlements.
 
 [01:45:38] Art Bell:  
 Wow.
 
-[01:45:39] Caller 4:  
-For this, for child molestation. And it's more than molestation in many ways. I'm sorry to.
+[01:45:40] Malachi Martin:  
+For- this is for child molestation.
+
+[01:45:42] Caller 4:  
+And it's more than molestation in many ways. I'm sorry to admit.
 
 [01:45:45] Malachi Martin:  
 Of course, it is. The molestation is a general word covering an awful lot.
@@ -1789,14 +1816,17 @@ So would you explain lycanthropy to Art?
 [02:02:36] Caller 8 (Lance):  
 Well, lycanthropy-the definition you'll find most dictionaries is the delusion a person suffers that they believe that they're either a wolf or a werewolf.
 
-[02:02:48] Art Bell:  
-Huh. That's you.
+[02:02:48] Malachi Martin:  
+Mm-hmm.
+
+[02:02:49] Art Bell:  
+Uh-huh. That's you?
 
 [02:02:52] Caller 8 (Lance):  
-Not by that definition. No,
+Not by that definition.
 
 [02:02:54] Malachi Martin:  
-That's not his.
+No, that's not his.
 
 [02:02:55] Caller 8 (Lance):  
 Let's see. I don't know how to describe it in my terms.
@@ -2452,11 +2482,11 @@ Yes, sir.
 [02:30:15] Caller 12 (Daniel):  
 Ah, yeah, and I believe it was you, Art, first of all, that was asking why there was such a big change in the Catholic Church, and I was just going to suggest that if you think about it, there's probably no other religion anywhere that's quite as organized as that. So, if you're wanting to weaken something, that'd be a good place to hit first, wouldn't it?
 
-[02:30:36] Art Bell:  
-Yes, it would. He's quite a lot.
+[02:30:36] Malachi Martin:  
+Yes, it would. He's quite right.
 
-[02:30:39] Caller 12 (Daniel):  
-And for the father there, I wondered, has he encountered any things that are left from before? There were, I guess you'd have to say, heaven and hell were separate.
+[02:30:38] Caller 12 (Daniel):  
+Yeah. And for the father there, I wondered, has he encountered any things that are left from before? There were, I guess you'd have to say, heaven and hell were separate.
 
 [02:30:53] Malachi Martin:  
 I don't, we don't understand the question fully. Please,
@@ -2494,8 +2524,11 @@ Yep, it's very hard. There's no name. We have no human names because we have no 
 [02:32:16] Art Bell:  
 Oh, look! This is. I'm going to ask both of you to hold on, and we'll pick up on this after the top of the hour, okay? This is too good to let go. So, can everybody hold on?
 
+[02:32:27] Malachi Martin:  
+Sure.
+
 [02:32:27] Caller 12 (Daniel):  
-Sure, certainly.
+Certainly.
 
 [02:32:28] Art Bell:  
 All right, good. Both of you then hold tight. We're talking other dimensional beings prior to mankind's appearance on Earth. Okay, we'll pick up on that when we come back. This is CBC.
@@ -2627,10 +2660,13 @@ What is that?
 Well, I don't know what their motives are. It all depends what their motivation is. I know that if I were to approve of capital punishment for a person who is an established murderer or murderess, that there is the question of justice. I take your life deliberately, maliciously, knowingly, I must restitute, just as if I steal $100 of yours, the judge is going to say to me, give him back his $100, and add a fine to it. But give him back his. You must make restitution.
 
 [02:49:43] Art Bell:  
-All right, Father, we're going to pick up on this. We'll be right back. It's a hard question. Seems to me it's a very hard question. Anyway. Anyway, I guess it's different when the state does it. We'll be back. Father, are you there?
+All right, Father, we're going to pick up on this. We'll be right back. It's a hard question. Seems to me it's a very hard question. Anyway. Anyway, I guess it's different when the state does it. We'll be back.
+
+[02:51:20] Art Bell:  
+Well, good morning. My guest is Father Malachi Martin from Manhattan. Father, are you there?
 
 [02:51:27] Malachi Martin:  
-Yes, ma'am.
+Yeah, of course I am.
 
 [02:51:28] Art Bell:  
 All right, good. Well, then, if murder is a mortal sin, then when the state takes a life, it is something else.

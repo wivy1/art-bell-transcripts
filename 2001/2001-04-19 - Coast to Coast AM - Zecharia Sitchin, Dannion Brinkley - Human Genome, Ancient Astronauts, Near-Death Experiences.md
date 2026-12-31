@@ -86,7 +86,7 @@ Well, we welcome that, of course. And they said that the human genome has about 
 And they thought there were a whole lot more, didn't they?
 
 [00:07:40] Zecharia Sitchin:  
-They did, but they did thousand is I It, but 30,000. This is pretty complex. Then they found out two things: one that was highlighted in all the headlines, and one that you found hidden only and discovered only when you read the reports very carefully. The major finding was that the findings are humbling, because they discovered that we are no different from chimpanzees by no more than 1% of the genes. In other words-
+They did, but they did thousand is I It, but 30,000 is pretty complex. Then they found out two things: one that was highlighted in all the headlines, and one that you found hidden only and discovered only when you read the reports very carefully. The major finding was that the findings are humbling, because they discovered that we are no different from chimpanzees by no more than 1% of the genes. In other words-
 
 [00:08:50] Art Bell:  
 Awfully close.
@@ -1406,9 +1406,15 @@ Well, it's just like that.
 But still, there was a presence there that had some kind of physical form.
 
 [01:33:30] Dannion Brinkley:  
-Yeah. The- it was- it molded itself. It looked like a hologram made of color. It looked like a body. A body of a being.
+Yeah. The- it was- it molded itself. It looked like a hologram made of color. It looked like a body.
 
 [01:33:37] Art Bell:  
+A body.
+
+[01:33:37] Dannion Brinkley:  
+Of a being.
+
+[01:33:38] Art Bell:  
 Of a being. A human being?
 
 [01:33:39] Dannion Brinkley:  
@@ -2108,7 +2114,13 @@ I try to get across to people, everybody out there, what's so cool about listeni
 And that's what the- that's going to be the title of the final book, "The Final Light"?
 
 [02:16:49] Dannion Brinkley:  
-Well, I think it's called Still in the Light. Lose the fear and instill the light.
+Well, I think it's called Still in the Light. Lose the fear
+
+[02:16:51] Art Bell:  
+Still in the Light.
+
+[02:16:51] Dannion Brinkley:  
+And instill the light, because-
 
 [02:16:52] Art Bell:  
 Yeah, they change these titles as they go.
@@ -2705,13 +2717,13 @@ Completely paralyzed, and I had to build a spiritual retreat. Did you have a nea
 Very similar. I had an enlightenment experience on November 20th.
 
 [02:45:03] Dannion Brinkley:  
-Don't you just hate how they do that to us?
-
-[02:45:07] Caller 4:  
-Don't you just hate it?
+Don't you just hate how they do that to us? Don't you just hate it? You know?
 
 [02:45:08] Caller 4:  
-I do look forward to talking with you another time. The- I don't have a computer, but I'll- Post Office Box 1919, Aiken, South Carolina.
+I do look forward to talking with you another time. The- I don't have a computer, but I'll-
+
+[02:45:15] Dannion Brinkley:  
+Post Office Box 1919, Aiken, South Carolina.
 
 [02:45:19] Art Bell:  
 All right. Oh yeah. Let's do that right now, Dan. Give your address really slowly, would you?
@@ -3629,10 +3641,10 @@ I can't answer that, Art. It's just too complex. You have to find a whole system
 I know, I know.
 
 [03:25:54] Dannion Brinkley:  
-Talk to the dead.
+Talk to the dead. I go-
 
 [03:25:56] Art Bell:  
-I go- First-time caller line. You're on the air with Dannion Brinkley. Hello.
+First-time caller line. You're on the air with Dannion Brinkley. Hello.
 
 [03:25:59] Caller 13 (Ed):  
 Good morning, Art. Good morning, Dannion.
