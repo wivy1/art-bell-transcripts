@@ -1736,7 +1736,13 @@ Jim, going back to the outage, I was on the air the night of that outage. Ah, an
 Was that the one with the tree limb in Idaho?
 
 [01:50:02] Art Bell:  
-Yeah. Well, whatever it was, they finally some thoughts at the time where we have devised this incredibly wonderful grid system, which it shares. But another important aspect of the grid is to provide fire doors, or like on a sub, waterproof doors, so that if one cabin floods, you don't lose the whole thing. And the whole grid went down.
+Yeah. Well, whatever it was, they finally some thoughts at the time where we have devised this incredibly wonderful grid system, which it shares.
+
+[01:50:12] Jim Berkland:  
+Mm-hmm.
+
+[01:50:12] Art Bell:  
+But another important aspect of the grid is to provide fire doors, or like on a sub, waterproof doors, so that if one cabin floods, you don't lose the whole thing. And the whole grid went down.
 
 [01:50:28] Jim Berkland:  
 It was overloaded. Places that couldn't handle it.

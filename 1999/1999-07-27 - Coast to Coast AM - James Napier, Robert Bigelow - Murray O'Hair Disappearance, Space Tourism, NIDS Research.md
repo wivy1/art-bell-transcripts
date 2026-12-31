@@ -1241,7 +1241,7 @@ Yeah. Well, let's go back to the ground experience first, because this expense i
 Yes.
 
 [01:51:24] Robert Bigelow:  
-Depending upon the size of the craft, whether it's maybe 1,000 or 2,000 tons, for example, is going to cause a variation in what the overall expense can be. But from let's just say from a rough guess parameter standpoint, it's going to run somewhere between $350,000 to maybe as much as $700,000 a ticket, so let's land on maybe the $500,000 number that you said before.
+Depending upon the size of the craft, whether it's maybe 1,000 or 2,000 tons, for example, is going to cause a variation in what the overall expense can be. But from let's just say from a rough guess parameter standpoint, it's going to run somewhere between $350,000 to maybe as much as $700,000 a ticket, so let's land on maybe the half-million-dollar number that you said before.
 
 [01:51:50] Art Bell:  
 Right.
@@ -1643,7 +1643,7 @@ In other words, screeching that NASA live up to its mandate.
 Absolutely, absolutely. NASA's budget has dropped enormously since the heady days of the Apollo program because they didn't have any vision in mind after '72, and so as a result of that, they're down to about 14 billion now. A lot of people think that the percentage of money that is spent on the nation's aerospace program is a huge percentage of our national budget. It is not.
 
 [02:22:05] Art Bell:  
-It's very tiny.
+It's very tiny, is-
 
 [02:22:06] Robert Bigelow:  
 You know, it's only about two-thirds of 1%.

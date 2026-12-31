@@ -13,7 +13,7 @@ Hello, Mr. Bell.
 Yes.
 
 [00:00:06] Caller 1:  
-All right, I got a couple things to say for you. I need to have some clarification on the fact that you don't believe you're talking about the government's covering up UFOs and how they're trying to deceive us, and you're always talking about that. Then you try to come on and double talk us by saying that you don't think we're responsible for the government.
+All right, I got a couple things to say for you. I need to have some clarification on the fact that you don't believe- You're talking about the government's covering up UFOs and how they're trying to deceive us, and you're always talking about that. Then you try to come on and double talk us by saying that you don't think we're responsible for the government.
 
 [00:00:27] Art Bell:  
 No, I say that we are the government.
@@ -52,7 +52,7 @@ specifically, so because they understood that the government could get out of co
 Well, it could, and it might, and it would. It is not out of control. Our government is a great and beautiful thing, and people like you who try to tear it down and who try to rip down the foundations of our nation by supporting Bigfoot. I mean, I can't believe you, Bigfoot. You're a grown man, and you're taking this serious.
 
 [00:01:22] Art Bell:  
-I love.
+I love Bi-
 
 [00:01:22] Caller 1:  
 What is wrong with you?
@@ -91,7 +91,13 @@ What's that?
 From the devil, right?
 
 [00:01:42] Caller 1:  
-As you are. As that caller that called the other night, you are Satan's mouthpiece. You just talk for the devil.
+As you are.
+
+[00:01:44] Art Bell:  
+I'm-
+
+[00:01:44] Caller 1:  
+As that caller that called the other night, you are Satan's mouthpiece. You just talk for the devil.
 
 [00:01:47] Art Bell:  
 No, I'm virtually-

@@ -1387,7 +1387,13 @@ No harm to humans, exactly. So there's all this ethical stuff. By the way, is ha
 Okay, well here's the thing. In my mind, I can imagine an artificial form of consciousness or machine, which gets control of a great deal of our world in the modern connected, ever more connected world. This living computer gets control of everything, more or less. Stick with me for a second here. It's firmly implanted, deeply implanted, with the concept you mentioned from science fiction. But you know, it sounds logical. There shall be no harm to man. Its number one most important directive: no harm to man. Okay, let's say a machine like that existed right now. Well, gee, it might look at the bigger picture, perhaps a bigger picture than we intended, since it's a smarter device than we are, and it might take a gander at its sensors, telling it the North Pole is melting and the Antarctic is breaking off and also more or less disintegrating. These are really major things going on in the world: North Pole melting, South Pole dilapidating, and this machine might look at that and take its number one directive and do something. Well, that just wouldn't please us at all for our own good and safety. What about that?
 
 [01:54:54] Fred Alan Wolf:  
-Anything's possible, but let me certainly this scenario nightmare scenarios are definitely within the mainstream, and boy, Hollywood writers out there, pay attention to what Art's saying. But listen to this: as we move into this next period of technology, as we begin to understand what it means to have artificial intelligence, we're going to beginning to look at what I might call the mechanics of self or self-organizational abilities, and we're going to be looking at what's involved in that. Now, if what I am discovering from the work that I've done over the last 40 years in quantum physics and time with shamans in various parts of the world and some of the spiritual teachings that I've been reading about, if that makes any sense to me, and I think it does, if it makes any sense to anybody else, and I think it will, you're going to find that there's a spiritual basis that also, and this may sound even farther out to people that are just technocrats, there's a spiritual basis to this whole thing. It's not just going to be them versus us. It's going to be a new vision of what we are.
+Anything's possible, but let me-
+
+[01:54:57] Art Bell:  
+Mm-hmm.
+
+[01:54:57] Fred Alan Wolf:  
+Let me- certainly this scenario, nightmare scenarios are definitely within the mainstream, and boy, Hollywood writers out there, pay attention to what Art's saying. But listen to this: as we move into this next period of technology, as we begin to understand what it means to have artificial intelligence, we're going to beginning to look at what I might call the mechanics of self or self-organizational abilities, and we're going to be looking at what's involved in that. Now, if what I am discovering from the work that I've done over the last 40 years in quantum physics and time with shamans in various parts of the world and some of the spiritual teachings that I've been reading about, if that makes any sense to me, and I think it does, if it makes any sense to anybody else, and I think it will, you're going to find that there's a spiritual basis that also, and this may sound even farther out to people that are just technocrats, there's a spiritual basis to this whole thing. It's not just going to be them versus us. It's going to be a new vision of what we are.
 
 [01:56:08] Art Bell:  
 I think, Professor, that I agree with you. And so my question would be, when do you think that science, physics, as it were, you know, hardcore physics is going to meet up with metaphysics at some point? If what you're saying is true, the two are going to discover each other.
@@ -2020,10 +2026,16 @@ This is Paul from Salt Lake. You know the one thing with time travel. What got m
 Yes.
 
 [02:44:01] Caller 17 (Paul):  
-Other universes. You know my aspect in looking at the whole subject is you know light that proton. Let's say a galaxy 12 billion light years away, it's traveling that far to reach our telescopes today, so you know apparently the proton, the photon of light, you know is packing a lot of energy to travel that far distance in time. Not only that, it's racing against the universe that is expanding. You know, it's a pretty powerful thing. Now, if you want to look at it in the aspect of the slats, you could be dealing with you know they say most of the energy in the universe we can't see like dark energy or dark matter. Well, it's possible. It's all around us, and light is using that energy that we can't see or detect to keep that proton traveling through space. So when it burrows its way, say to the right channel in your test, it's used up that energy for that proton of light to travel effectively through the first hole that it gets to, and the second proton following right on its heels is all of a sudden with a choice of sort of that dead zone where that first photon of light is burled through the energy field. It decides to choose the other side, so hence you start getting this pattern, you know, of the shades like he was talking about. So that's just my comment on that whole subject,
+Other universes. You know my aspect in looking at the whole subject is you know light that proton. Let's say a galaxy 12 billion light years away, it's traveling that far to reach our telescopes today, so you know apparently the proton, the photon of light, you know is packing a lot of energy to travel that far distance in time. Not only that, it's racing against the universe that is expanding. You know, it's a pretty powerful thing. Now, if you want to look at it in the aspect of the slats, you could be dealing with you know they say most of the energy in the universe we can't see like dark energy or dark matter. Well, it's possible. It's all around us, and light is using that energy that we can't see or detect to keep that proton traveling through space. So when it burrows its way, say to the right channel in your test, it's used up that energy for that proton of light to travel effectively through the first hole that it gets to, and the second proton following right on its heels is all of a sudden with a choice of sort of that dead zone where that first photon of light is burled through the energy field. It decides to choose the other side, so hence you start getting this pattern, you know, of the shades like he was talking about. So-
+
+[02:45:26] Fred Alan Wolf:  
+Well-
+
+[02:45:27] Caller 17 (Paul):  
+That's just my comment on that whole subject.
 
 [02:45:29] Art Bell:  
-Professor.
+Professor?
 
 [02:45:30] Fred Alan Wolf:  
 Well, what I'd like you to do, caller, is to do a little more reading and actually, you know, just hearing it over the telephone or hearing it over the radio doesn't quite give you the whole picture. You got to really spend a little time reading about this because once you do, you see that some of the things you're talking about don't really make sense in terms of what's experimentally observed. It doesn't quite work that way that you're imagining. It's not one slit or the other. It's not like that. It's really each particle going through both slits at the same time.
@@ -2083,13 +2095,31 @@ Hi. I wanted to touch on something that you were talking about, the new movie, W
 Uh huh.
 
 [02:49:56] Caller 19:  
-And he called it an awakening, and that is something that I've experienced twice in my life, where basically something was said to me once in a dream, and then I remembered that same thing once outside a dream, that basically shook me loose from this reality and made me suddenly look around and see everything for exactly what it was, and I mean it was an expansion, it was an awakening, it was like how could I not know this?
+And he called it an awakening, and that is something that I've experienced twice in my life, where basically something was said to me once in a dream, and then I remembered that same thing once outside a dream, that basically shook me loose from this reality and made me suddenly look around and see everything for exactly what it was, and I mean it was an expansion, it was an awakening, it was like-
+
+[02:50:22] Art Bell:  
+Did it-
+
+[02:50:22] Caller 19:  
+How could I not know this?
 
 [02:50:23] Art Bell:  
 Yes, did it last?
 
 [02:50:26] Caller 19:  
-And it's- it- no, it didn't last. My mind clamped down on it and said, "You can't have that."
+And it's- it- no, it didn't last.
+
+[02:50:28] Art Bell:  
+Right.
+
+[02:50:28] Caller 19:  
+My mind clamped down on it-
+
+[02:50:29] Art Bell:  
+Right.
+
+[02:50:29] Caller 19:  
+And said, "You can't have that."
 
 [02:50:31] Art Bell:  
 Right. No, I'm with you all the way. Professor?
@@ -2104,7 +2134,13 @@ Right.
 That we are more than we think we are.
 
 [02:50:40] Art Bell:  
-Gotcha. No, gotcha all the way, sir. Hold on, Professor.
+Gotcha. No,
+
+[02:50:41] Caller 19:  
+And-
+
+[02:50:41] Art Bell:  
+Gotcha all the way, sir. Hold on, Professor.
 
 [02:50:43] Fred Alan Wolf:  
 I'm in total agreement. It looks like the three of us have had these experiences. It sounds like you've had one too, Art.

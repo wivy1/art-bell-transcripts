@@ -1691,7 +1691,7 @@ Yeah,
 He was my teacher.
 
 [01:53:40] Caller 12 (Patty):  
-And just fascinated. Anyway, I have I'm kind of dumbfounded here, but one of my questions was I wrote down as far as getting your tapes. For a person like myself, I'm telepathic. I have certain psychic abilities, that type of thing. What would be, you know, always in mind, like for the good of, you know, doing something? But what would be a practical purpose for me? You know, I'm fascinated by the whole thing and would love to learn.
+And just fascinated. Anyway, I have I'm kind of dumbfounded here, but one of my questions was I wrote down as far as getting your tapes. For a person like myself, I'm telepathic. I have certain psychic abilities, that type of thing. What would be, you know, always in mind, like for the good of, you know, doing something? But what would be a practical purpose for me? You know, I'm fascinated by the whole thing and would love to learn it.
 
 [01:54:26] Art Bell:  
 In other words, what is the practical use of remote viewing?
@@ -1700,7 +1700,13 @@ In other words, what is the practical use of remote viewing?
 Right.
 
 [01:54:30] Art Bell:  
-Okay. That's a good straight-out question. And what is the practical use? You know, for the average person out there, not the person who wants to learn where the safe places might be if catastrophic events occur or what those events are, but somebody who wants to use remote viewing just for practical reasons in their life.
+Okay.
+
+[01:54:30] Caller 12 (Patty):  
+For just, you know -
+
+[01:54:31] Art Bell:  
+That's a good straight-out question. Ed, what is the practical use? You know, for the average person out there, not the person who wants to learn where the safe places might be if catastrophic events occur or what those events are, but somebody who wants to use remote viewing just for practical reasons in their life.
 
 [01:54:52] Edward A. Dames:  
 There are a number of practical reasons, but the best way to use it is to look at your own life. What you do is you set a problem up. We teach this how to set a problem up to look at the what we call an optimum trajectory for your own life, where you should be living, who you should be with as a mate if anyone, what you should be doing as a livelihood, those kinds of things, because that eventuates in greater degree of fulfillment and happiness. And let's not kid ourselves; that's what it's all about. Everybody wants to be happy.
@@ -2135,7 +2141,10 @@ Calling from Illinois.
 Okay.
 
 [02:10:25] Caller 16:  
-My first question is, have you used your remote viewing strategies to get an idea of what UFOs really are, and the second thing I'd like to mention, or along those lines, is there's a little known law that's actually on the books at NASA: Extraterrestrial Exposure Law, Title 14, Section 1211, Code of Federal Regulations, adopted 16 June 1969. This has to do with any exposure to aliens. You're automatically a criminal and can be, you know, held and $5,000 fine and the whole nine yards. So
+My first question is, have you used your remote viewing strategies to get an idea of what UFOs really are, and the second thing I'd like to mention, or along those lines, is there's a little known law that's actually on the books at NASA: Extraterrestrial Exposure Law, Title 14, Section 1211, Code of Federal Regulations, adopted 16 June 1969. This has to do with any exposure to aliens. You're automatically a criminal and can be, you know, held and $5,000 fine and the whole nine yards. So-
+
+[02:11:05] Edward A. Dames:  
+Cuff me.
 
 [02:11:06] Art Bell:  
 Yeah, actually that is that's right.

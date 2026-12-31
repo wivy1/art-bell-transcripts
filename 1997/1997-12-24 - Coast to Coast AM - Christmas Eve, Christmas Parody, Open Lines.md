@@ -403,7 +403,13 @@ Okay. Well, that-
 because it would be- if you can describe it in a very condensed form.
 
 [00:12:41] Caller 5 (Dorothy):  
-Oh well, I was just saying something like it was a pleasure to be his pen pal, and that I was telling him that I was writing my Reagan memoirs, and I was suggesting that he, if he thought of you know funny stories or memories, that he would jot them down so that when the time comes, you know everybody's ready to do what we need to do. And then that's just a side. That was just something I was doing last night. But my question for you, Mr. Mrs. Bell, is that as a child I was very prolific, and I was you know called a genius. I was always in the 99 percentile, and I ended up in public accounting and computers, and everything was going very well. But then suddenly I was very left-brained, and then suddenly I discovered radio, which I never knew of. And suddenly, all my new friends are in radio and public people. And now, suddenly, I seem to be. People have used the word manic towards my behavior, and really, I'm just doing the exact same thing that I do in public accounting, except that it's a different media. Would you have you are you familiar with that word? I think it's an incorrect word, but how about here? I'll just hang up, and then you can just comment if you will.
+Oh well, I was just saying something like it was a pleasure to be his pen pal, and that I was telling him that I was writing my Reagan memoirs, and I was suggesting that he, if he thought of you know funny stories or memories, that he would jot them down so that when the time comes, you know everybody's ready to do what we need to do. And then that's just a side. That was just something I was doing last night. But my question for you, Mr. Mrs. Bell, is that as a child I was very prolific, and I was you know called a genius. I was always in the 99 percentile, and I ended up in public accounting and computers, and everything was going very well. But then suddenly I was very left-brained, and then suddenly I discovered radio, which I never knew of. And suddenly, all my new friends are in radio and public people. And now, suddenly, I seem to be. People have used the word manic towards my behavior, and really, I'm just doing the exact same thing that I do in public accounting, except that it's a different media.
+
+[00:13:55] Ramona Bell:  
+Hmm.
+
+[00:13:55] Caller 5 (Dorothy):  
+Um, would you- have you- are you familiar with that word? I think it's an incorrect word, but how about here? I'll just hang up, and then you can just comment if you will.
 
 [00:14:06] Ramona Bell:  
 Okay, they call you manic?

@@ -121,8 +121,8 @@ Hi, Art. This is James in arctic Kansas City.
 [00:26:32] Art Bell:  
 In Arctic, it's cold there, is it a little cool?
 
-[00:26:35] Caller 2 (James):  
-Three days ago, it was 75, and today it's about 15 right now. So.
+[00:26:34] Caller 2 (James):  
+Oh, three days ago, it was 75, and today it's about 15 right now. So.
 
 [00:26:39] Art Bell:  
 32 degrees here in the desert. We had a rip snorter come through, about 50 mile an hour winds, and it went from the mid 60s down to 30.
@@ -1054,7 +1054,7 @@ Well, first of all, if they magically believed it, then we'd have a problem. Tha
 Well, it's so unlikely that I had to include the word "magical" because nothing short of it is going to do that. Wouldn't you agree?
 
 [01:35:13] Matthew Alper:  
-Absolutely. It's a part. Just like you know, it would take magic for humans to all of a sudden stop having sex or stop eating. It's an impulse.
+Right. Ex- Absolutely. It's a part. Just like you know, it would take magic for humans to all of a sudden stop having sex or stop eating. It's an impulse.
 
 [01:35:22] Art Bell:  
 Well, that would take a hydrogen bomb.
@@ -1834,10 +1834,28 @@ I'm so pleased. First, I have a comment, and then I do have a question for Matth
 Go ahead.
 
 [02:25:27] Caller 10:  
-First, I would like to say concerning remote viewing, and first I have to say God is just incredibly awesome. The Earth Maker is just unbelievably the revealer of mysteries, and the whole thing with when Ed Dames remote viewed Satan, and he said he was like this beautiful castle type of thing.
+First, I would like to say concerning remote viewing, and first I have to say God is just incredibly awesome. The Earth Maker is just unbelievably the revealer of mysteries.
+
+[02:25:37] Art Bell:  
+Okay.
+
+[02:25:38] Caller 10:  
+And the whole thing with when Ed Dames remote viewed Satan, and he said he was like this beautiful crystal.
+
+[02:25:44] Art Bell:  
+Okay, let's-
+
+[02:25:44] Caller 10:  
+Type of thing.
 
 [02:25:45] Art Bell:  
-Okay, let's stop here and go to the question for Matthew. All right,
+Okay, let's stop here and go to the question for Matthew.
+
+[02:25:47] Caller 10:  
+Okay.
+
+[02:25:48] Art Bell:  
+All right.
 
 [02:25:48] Caller 10:  
 The question I have is: Matthew, have you absolutely tested with your mind the reality of God? Not let it enter from your mouth, but keep it in your mind and in your heart, and ask Him to reveal Himself to you.

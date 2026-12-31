@@ -889,16 +889,16 @@ Did I say this was a line for semantics?
 You said it's a line for somebody without a soul. I don't possess a soul.
 
 [00:48:51] Art Bell:  
-All right, fine, fine, fine. I appreciate your sneakiness
+All right, fine, fine, fine. I appreciate your sneakiness.
 
-[00:48:56] Caller 9:  
-And possessive of me.
+[00:48:55] Caller 9:  
+I am possessive of me.
 
 [00:48:58] Art Bell:  
 Do you fit any of the other categories? I mean, you must have some weird addiction.
 
-[00:49:03] Caller 9:  
-I do have a weird addiction.
+[00:49:02] Caller 9:  
+Well, I do have a weird addiction.
 
 [00:49:08] Art Bell:  
 I'm going to cut that out. That's just you know the visual for that one is just. You're not. You're not really serious.

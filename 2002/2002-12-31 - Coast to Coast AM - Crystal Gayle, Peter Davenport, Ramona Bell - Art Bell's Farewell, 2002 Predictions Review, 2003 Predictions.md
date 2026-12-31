@@ -677,10 +677,40 @@ So, right, right, and we're opening up ourselves to an invasion, and we're not u
 Who do you think would invade?
 
 [01:16:00] Caller 9 (Susie):  
-Well, I there's a very fine line between who it would be. I'm thinking either the Chinese or the Koreans, and I'm feeling they're coming from they'll come from the south and the north. It won't be a single place that they come in at, and I think they've already in here and already setting up for their Partners or whatever coming from the outside.
+Well, I there's a very fine line between who it would be. I'm thinking either the Chinese or the Koreans.
+
+[01:16:11] Art Bell:  
+Mm-hmm.
+
+[01:16:11] Caller 9 (Susie):  
+And I'm feeling they're coming from- they'll come from the south and the north.
+
+[01:16:15] Art Bell:  
+Mm-hmm.
+
+[01:16:16] Caller 9 (Susie):  
+It won't be a single place that they come in at.
+
+[01:16:22] Art Bell:  
+All right.
+
+[01:16:22] Caller 9 (Susie):  
+And I think they've already in here and already setting up for their-
+
+[01:16:30] Art Bell:  
+Attempt to take over, whatever it is, yeah.
+
+[01:16:30] Caller 9 (Susie):  
+Partners or whatever coming from the outside.
 
 [01:16:32] Art Bell:  
-Yes, I've got it. All right, thank you very, very much. An attempt to invade the U.S. I too don't think that would be successful, but I do agree that a series of difficulties like additional attacks, biological, chemical, nuclear, whatever, would certainly tank the economy and bring on the monster of control. That could certainly occur. Wildcard line, you're on the air. Hello.
+All right.
+
+[01:16:32] Caller 9 (Susie):  
+Yes.
+
+[01:16:33] Art Bell:  
+I've got it. All right, thank you very, very much. An attempt to invade the U.S. I too don't think that would be successful, but I do agree that a series of difficulties like additional attacks, biological, chemical, nuclear, whatever, would certainly tank the economy and bring on the monster of control. That could certainly occur. Wildcard line, you're on the air. Hello.
 
 [01:17:00] Caller 10 (Bryn Marie):  
 Art Bell.

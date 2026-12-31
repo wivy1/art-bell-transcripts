@@ -553,13 +553,25 @@ Well, all right. What I know about it, the problem is real. The programming prob
 So, responsible government would lie.
 
 [01:19:57] Stan Deyo:  
-Responsible government just wouldn't tell you everything.
+Responsible government just wouldn't tell you everything. Well, look-
 
-[01:19:59] Art Bell:  
+[01:20:00] Art Bell:  
+There's such a thing as-
+
+[01:20:01] Stan Deyo:  
+Sorry, sorry.
+
+[01:20:01] Art Bell:  
 There's such a thing as lie by omission.
 
 [01:20:05] Stan Deyo:  
-Yeah, there is. I if you want to couch it that way, but, Art, look, you know as well as I do, having been in the military, that there are things you cannot tell everybody. I know about what's going on in a war effort because it would it goes out to the enemy as well, and it would jeopardize the security of the country down the way. It's this kind of a thing. It's a threat so great that it's like a war against a great catastrophe, and it's only one of about six that are facing the country at the moment. So,
+Yeah, there is. I if you want to couch it that way, but, Art, look, you know as well as I do, having been in the military, that there are things you cannot tell everybody-
+
+[01:20:14] Art Bell:  
+I know.
+
+[01:20:15] Stan Deyo:  
+About what's going on in a war effort because it would it goes out to the enemy as well, and it would jeopardize the security of the country down the way. It's this kind of a thing. It's a threat so great that it's like a war against a great catastrophe, and it's only one of about six that are facing the country at the moment. So,
 
 [01:20:34] Art Bell:  
 So, Let's put it this way: silence on some of these issues surrounding Y2K is a matter of national security.
@@ -968,11 +980,14 @@ He's not under it. He's on the side of it.
 [01:49:10] Caller 3:  
 On the side of the volcano. And on a lighter note, who do you like in the upcoming Academy Awards? Do you get movies down there? Just with the 950 here in New York.
 
-[01:49:22] Art Bell:  
-That's a pretty good range of questions there.
+[01:49:23] Stan Deyo:  
+Yeah, we get the odd movie down here.
 
-[01:49:25] Caller 3:  
-Well, I know we're on delays, so I had to throw them all in.
+[01:49:23] Art Bell:  
+Well, that's a pretty good range of questions there. Gee.
+
+[01:49:27] Caller 3:  
+Well, I know we're on delay, so I had to throw them all in.
 
 [01:49:29] Art Bell:  
 I see, Stan. When are you coming home? That's the first one. Are you homesick? He wants to know.
@@ -1038,7 +1053,13 @@ Hello, Art. Hello, Stan.
 Hi.
 
 [01:55:40] Caller 4 (Joshua):  
-Greetings. Out in Virginia Beach, Virginia. My name is Joshua. I'm a graduate student here. I got a question for Stan. My question is, it kind of seems that there's a desensitizing of our culture of the potential of extraterrestrials being our saviors, somewhat of ourselves or from our government or from our technology. Is it possible that the welcoming, kind of using Art Bell phrase, like the quickening, the welcoming of a global government is being orchestrated by, say, fallen angels?
+Greetings-
+
+[01:55:40] Stan Deyo:  
+Howdy.
+
+[01:55:41] Caller 4 (Joshua):  
+From Virginia Beach, Virginia. My name is Joshua. I'm a graduate student here. I got a question for Stan. My question is, it kind of seems that there's a desensitizing of our culture of the potential of extraterrestrials being our saviors, somewhat of ourselves or from our government or from our technology. Is it possible that the welcoming, kind of using Art Bell phrase, like the quickening, the welcoming of a global government is being orchestrated by, say, fallen angels?
 
 [01:56:17] Stan Deyo:  
 Well, yeah. If you've read, I guess the first or maybe second book too that I wrote, I did address this as the great deception I think is coming, and I didn't arrive at that purely by Bible study. It was from working inside this group and knowing that they were going to fake an alien landing at one time. The subsequent information I've been able to get out of the Middle East, some of the older documents, tells a slightly different story. In that these beings are not necessarily what we made, but they were back there when we were created when the real God and Creator created us. I think the way I see that it will play is that America has been host to the alien or the fallen angels, whatever you want to call them, these super beings from the past. They have been host to them in the underground bases and have allowed them to house their facilities in the United States and territories of the United States while they were giving the Americans and the British whatever shared technology for this. However, I think in the end, what will happen is that there will be a mass exodus of the alien presence in America. We'll see them leave suddenly, and one way or another, America will be very rapidly destroyed as a world power within days, I think. And the exodus of these alien critters and their craft and technology will go over to either Iraq or Iran set up base there, as the old writings do indicate, near Basra somewhere. And I think this will be these beings returning to the area where they were most familiar before the great conflagration. You know, the great floods and the earthquakes and stuff that broke up Atlantis. I think that's what the Genesis 6 tale was talking about: is that advanced civilization that was hybrid beings from you know the fallen angels, if you wish, the sons of God, like Plato said, coming down and mating with human women, and that was all destroyed back there. But that was their old dig, so I think they're going back there to set up the world government from there, but without the United States, because I think the United States will be just fairly well destroyed.
@@ -1245,7 +1266,7 @@ I was having trouble because about every other word was totally bleeped out. It 
 Weird.
 
 [02:08:39] Stan Deyo:  
-Yeah.
+Yeah. Sorry-
 
 [02:08:39] Art Bell:  
 Well, you know that's a question for a physician, I think, not Stan Deyo. Anyway, so we'll leave it at that.
@@ -1377,7 +1398,7 @@ Well, again, I'm not privy to everything that went on in that experiment. I did 
 Huh.
 
 [02:16:53] Stan Deyo:  
-Returning.
+It's the returning-
 
 [02:16:53] Art Bell:  
 So, in other words, you think that some of what we imagine did occur, that there was some sort of experiment that really was done. Is that correct?
@@ -1542,7 +1563,7 @@ I'm not sure. I think I remember the Operation Mind Control book. I don't know t
 Are you concerned that any of what was done then is still affecting you now?
 
 [02:28:04] Stan Deyo:  
-Oh, well, not concerned. I considered every now and then. Certainly, I know that some of my martial art stuff that was there comes out when I'm asleep or someone wakes me up very quietly. I have to be careful not to hurt people around me sometimes when they wake me up like that. But that's the only thing I've seen of late that surfaced. It was ex military. I haven't been worried enough about that. I thought, well, look, I'll go get a hypnotist or something and dig it out. I just let it go, and I don't know whether they can condition you even then with something that would last a lifetime without reinforcement along the way. And I think I've been fairly well away from any sort of potential reinforcement the lifestyle led. So I'm not too concerned about.
+Oh, well, not concerned. I considered every now and then. Certainly, I know that some of my martial art stuff that was there comes out when I'm asleep or someone wakes me up very quietly. I have to be careful not to hurt people around me sometimes when they wake me up like that. But that's the only thing I've seen of late that surfaced. It was ex military. I haven't been worried enough about that. I thought, well, look, I'll go get a hypnotist or something and dig it out. I just let it go, and I don't know whether they can condition you even then with something that would last a lifetime without reinforcement along the way. And I think I've been fairly well away from any sort of potential reinforcement, the lifestyle I've led. So I'm not too concerned about it.
 
 [02:28:53] Art Bell:  
 All right.

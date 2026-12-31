@@ -1567,7 +1567,13 @@ Is that correct?
 At the time, I didn't even notice that some of them weren't in English. At least not in English, as I understand it. But then later, when I realized that there were some words that had contained whole, vast, complicated ideas.
 
 [01:20:42] Art Bell:  
-All right, so you're not going to hold back, are you tonight? You're going to actually tell us the nature of this encounter.
+All right, so you're not going to hold back, are you tonight? You're going to-
+
+[01:20:46] Whitley Strieber:  
+No. I don't intend to.
+
+[01:20:46] Art Bell:  
+You're going to actually tell us the nature of this encounter.
 
 [01:20:49] Whitley Strieber:  
 I'll give you as much detail about it as I possess.
@@ -1773,10 +1779,10 @@ Oh, can you imagine that?
 That is going to be fabulous.
 
 [01:39:49] Art Bell:  
-And we will synchronistically do a radio broadcast as well from satellite phone, but we'll have actual video from 100 feet underwater of these pyramids and so forth that they've found.
+And we will synchronistically do a radio broadcast as well from satellite phone, but we'll have actual video from 100 feet underwater of these pyramids and so forth they've found.
 
 [01:40:03] Whitley Strieber:  
-Well, it's an extraordinary thing, the structure there, and I'm sure that it's soon going to be dismissed in the conventional press as being natural, a natural formation. But I really would be surprised if that was the case.
+Well, it'll be- it's an extraordinary thing, the structure there, and I'm sure that it's soon going to be dismissed in the conventional press as being natural, a natural formation. But I really would be surprised if that was the case.
 
 [01:40:19] Art Bell:  
 So would I, based on what I've heard, and you know what I found interesting. I mean, we have this great argument going on on Mars right now, don't we?
@@ -3036,13 +3042,13 @@ Out here in the middle of the desert, and if you want to see what the stars look
 Back we go to Whitley. Whitley, you're back on the air again. Is there anything during the night, Whitley, that we should have been talking about and should have said and haven't gotten to?
 
 [03:15:26] Whitley Strieber:  
-I don't think so. I think we've pretty well covered everything. We, I would just like to say that in my life since I wrote Confirmation, I have been very troubled by the fact that it was it went completely unreviewed, except in the United, anywhere in the country, virtually, except in the New York Review of Books, which had a an attack on me that said nothing about the evidence in the book.
+I don't think so. I think we've pretty well covered everything. We, I would just like to say that in my life since I wrote Confirmation, I have been very troubled by the fact that it was it went completely unreviewed, except in the United, anywhere in the country, virtually, except in the New York Review of Books, which had a an attack on me that said nothing-
 
 [03:16:02] Art Bell:  
 Why do you think it went unreviewed?
 
-[03:16:06] Whitley Strieber:  
-Because I think that there is a large part of this society, the society is breaking in half. It is literally splitting in half. There are people who can handle this material, like what has been being discussed tonight. Because after all, I offer no proof at all of this encounter that I had on June the 6th, except my own sincerity. There are a lot of people out there who can't handle, who can't, who just can't deal with that. And when I handed them a book that had hard evidence in it, that there may be something very solid and very physically real behind all of these kinds of experiences, literally couldn't stand it. A new world, if you can take it, and they can't take it.
+[03:16:05] Whitley Strieber:  
+About the evidence in the book. Because I think that there is a large part of this society, the society is breaking in half. It is literally splitting in half. There are people who can handle this material, like what has been being discussed tonight. Because after all, I offer no proof at all of this encounter that I had on June the 6th, except my own sincerity. There are a lot of people out there who can't handle, who can't, who just can't deal with that. And when I handed them a book that had hard evidence in it, that there may be something very solid and very physically real behind all of these kinds of experiences, literally couldn't stand it. A new world, if you can take it, and they can't take it.
 
 [03:16:59] Art Bell:  
 Well, you know, if it was just Whitley Strieber who had these encounters,
@@ -3147,10 +3153,22 @@ Then again, you do dream in these cases. You do dream, and I do have a big imagi
 Well, if these are beings that can travel through space and time, why couldn't they enter your dreams, your unconscious mind?
 
 [03:21:18] Whitley Strieber:  
-Well, I have letters from many people who say that the visitors walked into right into the middle of one of their dreams. It never happened to me, but I-
+Well, I have letters from many people who say that the visitors walked into right into the middle of one of their dreams.
+
+[03:21:25] Caller 22 (Mike):  
+Yeah, I-
+
+[03:21:25] Whitley Strieber:  
+It never happened to me, but it was-
 
 [03:21:27] Caller 22 (Mike):  
-I did write you once a long time ago. After reading, I think it was Transformation. But yes, it was a wonderful experience. After Transformation, I was laying in bed one night, and again, you know, I didn't. That was a scary experience for me because I was just laying in bed. I'd read your other book, and I was laying on my side, and no one was in the house but myself. And it was almost as if somebody took a finger and just poked me in the back. Well, needless to say, I freaked out. You know, I-
+I did write you once a long time ago.
+
+[03:21:29] Whitley Strieber:  
+Excuse me?
+
+[03:21:30] Caller 22 (Mike):  
+After reading, I think it was Transformation. But yes, it was a wonderful experience. After Transformation, I was laying in bed one night, and again, you know, I didn't. That was a scary experience for me because I was just laying in bed. I'd read your other book, and I was laying on my side, and no one was in the house but myself. And it was almost as if somebody took a finger and just poked me in the back. Well, needless to say, I freaked out. You know, I-
 
 [03:21:57] Whitley Strieber:  
 Yeah.

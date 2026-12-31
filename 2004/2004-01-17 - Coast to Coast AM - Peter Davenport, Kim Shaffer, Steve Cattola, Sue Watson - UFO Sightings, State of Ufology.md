@@ -237,13 +237,7 @@ Okay. So how low would you say at the lowest point it was?
 At its lowest point, it was probably a good guesstimation would be it was probably 8,000 to 10,000 feet.
 
 [00:19:10] Art Bell:  
-8,000 to 10,000 feet.
-
-[00:19:12] Kim Shaffer:  
-Okay.
-
-[00:19:13] Art Bell:  
-Well, listen, I, Kim, you've done us and the nation a great service by getting the video. Good going.
+8,000 to 10,000 feet. Okay. Well, listen, I, Kim, you've done us and the nation a great service by getting the video. Good going.
 
 [00:19:21] Kim Shaffer:  
 Thank you, sir.
@@ -327,7 +321,13 @@ Yeah, simply `ufocenter.com`, UFO C-E-N-T-E-R dot com. There is a beautiful grap
 All right, I'm on your site. There, where is it now?
 
 [00:27:31] Peter Davenport:  
-It is the object right on our homepage from Fort Myers, Florida. Just scroll down half a page on our homepage, and you will see his rendition.
+It is the object right on our homepage from Fort Myers, Florida. Just scroll down half a page on our homepage, and you will see
+
+[00:27:41] Art Bell:  
+Got it.
+
+[00:27:41] Peter Davenport:  
+His rendition
 
 [00:27:42] Art Bell:  
 Got it.
@@ -519,7 +519,13 @@ For something to hover for 30 minutes, if it were man-made, that is a long time 
 Yeah.
 
 [00:40:40] Peter Davenport:  
-And they, for example, a helicopter probably would not hover at high altitude. Well, you know, hard to imagine.
+And they, for example, a helicopter probably would not hover at high altitude.
+
+[00:40:48] Steve Cattola:  
+Well, you know, I-
+
+[00:40:48] Peter Davenport:  
+Hard to imagine.
 
 [00:40:49] Steve Cattola:  
 I could not see anything in the way of a wake or you know, like thermal heat trails or anything like that. Because a lot of times, you know, when you look at a plane from as it disappears, kind of you know, horizontally away from you, you can see the heat distortion in the sky.
@@ -669,10 +675,10 @@ Can you describe what you saw?
 It was very lit. It was it had a lot of lights underneath, and I remember we just thought it was, you know, incredible that we could see all of this. It was just, it had lights like surrounding the whole outside of it. But it was a definite, and I want to say, when I say boomerang, I mean it's a very large. It was very wide and very long, but it was that shape.
 
 [00:53:32] Art Bell:  
-Can you even guess its size, tip to tip, wing tip to wing tip, whatever you want? Boomerang and boomerang. I know,
+Can you even guess its size, tip to tip, wing tip to wing tip, whatever you want? Boomerang end to boomerang end.
 
 [00:53:38] Sue Watson:  
-I can't. Other than I know it had to be. It sounds silly. Almost several football field size.
+I know, I can't. Other than I know it had to be. It sounds silly. Almost several football field size.
 
 [00:53:46] Art Bell:  
 Oh, that's quite all right. Actually, your report coincides with many others that saw an object that was extremely large, or several of them. So it just flew directly over, or I flew is the wrong word. You see, with the UFO I saw, I described it as floating, not flying. Flying requires enough air to be going by wings to support it in the air. What I saw didn't do that, and it sounds like what you saw wasn't doing that.
@@ -1960,13 +1966,22 @@ Yes. Good morning, Art and Peter.
 Good morning.
 
 [02:39:10] Caller 7 (Roland):  
-This is Roland calling from Boise, Idaho. And Peter, there's a 2-million-acre wilderness area just right in the center of our state here, and you lose yourself up there if you like. There you go.
+This is Roland calling from Boise, Idaho. And Peter, there's a 2-million-acre wilderness area just right in the center of our state here, and you lose yourself up there if you like.
+
+[02:39:22] Art Bell:  
+There you go.
 
 [02:39:23] Peter Davenport:  
-I love your state. You, that's a beautiful place to live.
+Oh, I love your state. You, that's a beautiful place to live.
 
 [02:39:26] Caller 7 (Roland):  
-No doubt about it. I spend time there whenever I can.
+It is.
+
+[02:39:26] Peter Davenport:  
+No doubt about it.
+
+[02:39:27] Caller 7 (Roland):  
+And I spend time there whenever I can.
 
 [02:39:29] Peter Davenport:  
 Yeah.

@@ -350,10 +350,10 @@ Okay. And the it started for me in mid '88. Excuse me, mid '88. Prior to '88, I,
 Jim, let me just stop you there for one second. I've had a lot of people describe what you just said to me in much the same way, and I sort of wondered as you were saying it. I wonder how many people they've attempted to abduct with a bad heart, who then just had a heart attack and died, and you know it was ruled a natural death because what else could it be?
 
 [00:47:33] Jim Sparks:  
-Well, I could actually I can't say that I've seen anything like that or experienced other people go through that and die. Fortunately for me, well,
+Well, I could actually I can't say that I've seen anything like that or experienced other people go through that and die. Fortunately for me-
 
 [00:47:42] Art Bell:  
-Right, we wouldn't know.
+Well, right, we wouldn't know.
 
 [00:47:42] Jim Sparks:  
 Yeah, right, but yeah, yeah, because you're believe it or not, over the years you develop you get accustomed to it, but still, even the first several years of it, there's a sensation throughout the whole thing that there's something about your system that tells you you're alive, and you know that if you let go of that, you're convinced you're gonna pass on, and that's the scariest part. So when your heart's racing like that and you're feeling that acceleration, and what's happening is where that where there's any mercy at all in it is the fact that you black out. Now I've had others say, well, maybe that's because it's tremendous g forces. I've had to say different reasons, but just before the point of blacking out, you're convinced that's it. I'm no longer going to be here, and then you're gone. It's black, and then when you open your eyes, you're sick, you're nauseous, you feel like you just went through that, right? And you're you went from point A to point B, and then when you're at point B, takes a few moments, and then you start realizing yourself again, and you're there.
@@ -779,7 +779,13 @@ Yeah.
 Oh.
 
 [01:53:40] Jim Sparks:  
-These guys were not related to any of the interactions that I've had with human beings that I've seen or any of the military people that I've seen. And so for half a year, I worked with a particular company, which you know I wasn't. I'm sorry.
+These guys were not related to any of the interactions that I've had with human beings that I've seen or any of the military people that I've seen. And so for half a year, I worked with a particular company, which, you know, I wasn't-
+
+[01:53:59] Art Bell:  
+They came to you?
+
+[01:54:00] Jim Sparks:  
+I'm sorry?
 
 [01:54:01] Art Bell:  
 They came to you?

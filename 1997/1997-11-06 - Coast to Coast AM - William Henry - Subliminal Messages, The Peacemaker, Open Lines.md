@@ -428,7 +428,7 @@ Just got a quick comment for my question, if I can.
 Sure.
 
 [00:36:56] Caller 1 (John):  
-Did I missed about the first half hour of the show? Did your guest say that he believed that? It said something about Elijah, and that this being could be Elijah or Moses.
+Did- I missed about the first half hour of the show. Did your guest say that he believed that? It said something about Elijah, and that this being could be Elijah or Moses.
 
 [00:37:09] William Henry:  
 Yes, I did say that. What's your name?
@@ -473,7 +473,16 @@ That text came from.
 Wait a minute. Let him finish.
 
 [00:39:30] Caller 1 (John):  
-Okay, I was just going to say that's not Genesis. Okay, but let him go ahead and finish.
+Okay, I was just going to say that's not Genesis.
+
+[00:39:32] Art Bell:  
+Okay, but let him go ahead and
+
+[00:39:33] Caller 1 (John):  
+Okay.
+
+[00:39:34] Art Bell:  
+finish.
 
 [00:39:35] William Henry:  
 That text, those that he cited, came from earlier texts that were already in existence, and that's the reason that I feel comfortable in being able to pull from selectively from the Bible as is it is simply another text from a different culture.
@@ -506,10 +515,16 @@ But that since neither that we know of has yet come, how do you know that that w
 Just simply by looking at the various traditions, what this figure has done historically in his various incarnations. This peacemaker didn't appear just as a Hebrew man named John. He appeared as an Iroquois Indian named Deganawida.
 
 [00:43:16] Art Bell:  
-But isn't the Antichrist? You know, and I'm not a biblical scholar, so I'm just sort of playing about the edges here. But is he not to be one of deceit? Will he not appear to be a peacemaker?
+But isn't the Antichrist? You know, and I'm not a biblical scholar, so I'm just sort of playing about the edges here. But is he not to be one of deceit? Will he not appear to be a peacemaker? One-
 
 [00:43:33] William Henry:  
-Oh yeah, he'll be. You'll will be asked to worship him as God and believe in this figure as God. There's that's very clearly stated. The peacemaker is more of a behind the scenes type figure, whom you may never even truly appreciate as a global figure.
+Oh yeah, he'll be- You'll- we'll be asked to worship him as God
+
+[00:43:37] Art Bell:  
+Uh-huh.
+
+[00:43:37] William Henry:  
+and believe in this figure as God. There's that's very clearly stated. The peacemaker is more of a behind the scenes type figure, whom you may never even truly appreciate as a global figure.
 
 [00:43:53] Art Bell:  
 All right, east of the Rockies, you're on the air with William Henry. Hello.
@@ -566,13 +581,19 @@ Nostradamus called the returning peacemaker the King of Terror, and said he woul
 Hello, Art.
 
 [00:46:32] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [00:46:33] Caller 2 (Dale):  
-I just wanted to bring up a few biblical texts. If people want to look up Second Corinthians 11:14, it says there that Satan will be transformed into an angel of light. Revelation 16:14 says that the evil angels, along with Satan, will work miracles to try and deceive the very elect. Second Thessalonians 2:9, and as well as
+I just wanted to bring up a few biblical texts. If people want to look up Second Corinthians 11:14, it says there that Satan will be transformed into an angel of light. Revelation 16:14 says that the evil angels, along with Satan, will work miracles to try and deceive the very elect. Second Thessalonians 2:9, and as well as Revelation-
 
 [00:46:55] Art Bell:  
-All right. I really don't want to turn this into a battle of scripture. Right. I really don't.
+All right. I really don't want to turn this into a battle of scripture.
+
+[00:46:58] William Henry:  
+Right.
+
+[00:46:59] Art Bell:  
+I really don't.
 
 [00:47:00] William Henry:  
 Yeah.
@@ -692,7 +713,7 @@ So you have to dismiss the Bible as being a literal, literal, literal book. It s
 Oh, absolutely.
 
 [00:55:45] Caller 4:  
-Interpret it.
+To interpret it.
 
 [00:55:46] Art Bell:  
 Absolutely, I agree with you, and thank you very much for the call. Of course, everybody is entitled to put together their own belief system, and yours, William, is a particularly interesting one.

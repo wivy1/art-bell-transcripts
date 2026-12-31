@@ -635,7 +635,7 @@ Yeah.
 I got it. All right. Well, I don't subscribe to that, and I think that if there was a cure for cancer, the amount of money in that would be so astronomical, and there would be so much goodwill for those who had found it that indeed it would be out there. And I know this goes down in the category then of the hundred, or the you know the carburetor that runs on water, the machines that produce more output than they take in, being perpetual motion and giving us free energy, it puts it in that category, in a way. If you listen to that caller, I think as that caller does, but I don't. And I believe that if we had a cure for cancer, it would darn well be out there now, albeit somewhat expensive, but it would be out there. West of the Rockies, you're on the air. Hello.
 
 [00:37:47] Caller 12:  
-Hi, Art. I wanted to correct the gentleman you had in the first half hour. It's not an asteroid; it's a comet.
+Hi, Art. I wanted to correct the gentleman you had in the first half hour. It's not an asteroid; it's a comet we're going after.
 
 [00:37:53] Art Bell:  
 Comet. Yeah. Okay, a comet.
@@ -1568,7 +1568,7 @@ Another story was we worked with U.S. Army Green Berets, and we installed the te
 Really?
 
 [01:19:03] James V. Hardt:  
-Yeah.
+Yeah. So I gave-
 
 [01:19:03] Art Bell:  
 That sounds like the military.
@@ -1955,7 +1955,7 @@ So, there's no actual physical proof of regression, is there? And when you say y
 Yeah. Yeah. Well, for example, on the website -
 
 [01:41:14] Art Bell:  
-I you know there was. I was going to ask, were there physical manifestations?
+I- in other words, I was going to ask, were there physical manifestations?
 
 [01:41:18] James V. Hardt:  
 Oh, well, all of the elderly women came in with somewhat elevated blood pressure. When their alpha went up, their blood pressure went down. So there were physical manifestations, and also the brain is the master regulator. It regulates the digestion, the hormones, the endocrine system, and if it's not getting enough blood and oxygen, glucose and oxygen, it's not going to do its job properly, and the body is going to begin to misfunction, malfunction, fall apart. If you can restore the blood flow to the brain, the brain is going to re-regulate the body. So a lot of physical problems that are related to aging will begin to reverse.
@@ -2288,7 +2288,13 @@ Well, yeah, but every great mystic and mystical teacher has said once, one after
 And that's what Doctor Hardt's -
 
 [01:58:07] Caller 16 (Michael):  
-Right. And so, my question for him was: Has he done any research with people who were already doing healing work and PK stuff and remote viewing, and to see what the increase would be in their facility with these abilities?
+Right.
+
+[01:58:07] Art Bell:  
+Saying -
+
+[01:58:07] Caller 16 (Michael):  
+And so, my question for him was: Has he done any research with people who were already doing healing work and PK stuff and remote viewing, and to see what the increase would be in their facility with these abilities?
 
 [01:58:25] Art Bell:  
 That's a superb question, Doctor.
@@ -2321,13 +2327,25 @@ Are you able to assist them in even further enhancing their-
 Their skills become enhanced. In fact, I'm going to be at the Winter Brain Conference in February in Palm Springs, February 4 to 8, giving a paper and a workshop on how this training enhanced the ability of a woman who is a reader in the Akashic Records. And so, if you're interested, you know, you can, you know, either go to the conference or get the transcripts. But yes, it's a woman who was making her living as a reader in the Akashic Records. She came to do the training. She actually did the Alpha One, the Alpha Two, and then she did the Theta One. And in the Theta One training, her third week of training, her theta waves frontally exploded. This allowed her to go into the Akashic Records without the ritual, without the prayer, and boom, she was just right there and getting information from it.
 
 [01:59:46] Art Bell:  
-Maybe you can settle a big dispute and an argument that's been going on for a long time. We hear all the time as we're growing up that we only use a part of our brain. Is that true?
+Maybe you can settle a big dispute and an argument that's been going on for a long time. We hear all the time as we're growing up that we only use a part of our brain.
+
+[01:59:59] James V. Hardt:  
+Mm-hmm.
+
+[02:00:00] Art Bell:  
+Is that true?
 
 [02:00:01] James V. Hardt:  
-Yes. A very tiny part.
+Yes.
 
 [02:00:01] Art Bell:  
-Really?
+Mm. It is?
+
+[02:00:01] James V. Hardt:  
+A very tiny part.
+
+[02:00:01] Art Bell:  
+Oh, really?
 
 [02:00:02] James V. Hardt:  
 Yeah.
@@ -3287,10 +3305,22 @@ Okay. This was a businessman. Actually, he was a venture capitalist, and he had 
 Yes.
 
 [02:48:13] James V. Hardt:  
-And he would take the first two days to kind of get back into the alpha, and then on the third day he would one at a time review each one of the business offerings. He would live it out in his mind and see what his alpha scores were. And imagine, and you know, like okay, Western Regional Marketing Manager for Hitachi, and what kind of people would he talk to? What kind of projects? What kind of travel? And then he would see what his scores were.
+And he would take the first two days to kind of get back into the alpha, and then on the third day he would one at a time review each one of the business offerings. He would live it out in his mind-
 
-[02:48:39] Art Bell:  
-Used for specific decision making.
+[02:48:25] Art Bell:  
+Huh.
+
+[02:48:26] James V. Hardt:  
+And see what his alpha scores were.
+
+[02:48:27] Art Bell:  
+Huh.
+
+[02:48:28] James V. Hardt:  
+And imagine, and you know, like okay, Western Regional Marketing Manager for Hitachi, and what kind of people would he talk to? What kind of projects? What kind of travel? And then he would see what his scores were.
+
+[02:48:37] Art Bell:  
+So you- used for specific decision making.
 
 [02:48:41] James V. Hardt:  
 Exactly, and then on the fourth day he would repeat that to confirm, and what he would do even before he left, he would pick up the phone and he would call the recruiter whose offering consistently gave him the highest alpha, knowing that if he was living his bliss, kind of like Joseph Campbell, that he'd have more fun, he'd make more money, and his career just went up like a rocket.

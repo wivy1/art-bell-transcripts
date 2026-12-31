@@ -64,13 +64,13 @@ Well, now they're disguised as us as angelic.
 So, in other words, as we walk around the streets, many of those we pass are alien.
 
 [00:13:04] Caller 1:  
-Yes. Well, kind of, kind of more like demons, like
+Yes. Well, kind of, kind of more like demons, like-
 
 [00:13:09] Art Bell:  
-Demons.
+Demons?
 
 [00:13:09] Caller 1:  
-Angelic, they're angelic beings.
+Kind of angelic, they're angelic beings.
 
 [00:13:13] Art Bell:  
 And how do you know this to be true?

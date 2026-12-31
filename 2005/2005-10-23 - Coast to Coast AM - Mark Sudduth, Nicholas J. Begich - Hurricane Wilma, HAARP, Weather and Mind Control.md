@@ -527,7 +527,7 @@ Well, in low orbit, so what happens is objects that might be incoming, even spac
 So again, let's go back. The stated purpose of HAARP is I didn't know it was knocking satellites out of the sky.
 
 [00:56:17] Nicholas J. Begich:  
-Well, one one of the things that shows up within the stated goals in the initial papers on the project, the others are communications, you know, interfering and facilitating our own communications, being able to understand, you know, the character of the ionosphere and being able to establish and manipulate its character. And the idea there was for communication purposes, you could disrupt everybody else's communication, but because you're propagating the signal that's doing that, you would be able to carry a signal that would allow your own.
+Well, one one of the things that shows up within the stated goals in the initial papers on the project, the others are communications, you know, interfering and facilitating our own communications, being able to understand, you know, the character of the ionosphere and being able to establish and manipulate its character. And the idea there was for communication purposes, you could disrupt everybody else's communication, but because you're propagating the signal that's doing that, you would be able to carry a signal that would allow your own communication.
 
 [00:56:45] Art Bell:  
 Okay. Well, this may not bear on what we're talking about, or maybe it does. But right now, you know, actually, for going on for some time now, going back to Katrina,
@@ -818,7 +818,13 @@ Yeah. And but here's what shows up. You know, this is interesting. Some of the o
 Yes, Doctor. Well, we had the Russian boast. Now, do you think that? What do you think about that boast? I mean, they said they could create a cyclone, and that was years and years ago. Yeah, I think they could do it by satellite. Now, how do you imagine they might do something like that?
 
 [01:22:22] Nicholas J. Begich:  
-Well, you know, I think they have figured out, you know, how to trigger those kinds of instabilities or create heat releases within the oceans sufficiently to generate those kinds of events, and that's really what it's about. I think
+Well, you know, I think they have figured out, you know, how to trigger those kinds of instabilities or create heat releases within the oceans sufficiently to generate those kinds of events.
+
+[01:22:33] Art Bell:  
+Maybe -
+
+[01:22:34] Nicholas J. Begich:  
+And that's really what it's about, I think.
 
 [01:22:35] Art Bell:  
 Maybe, Doctor, enough to create a low pressure system, or to start, you know, a low pressure system begins, you know, very innocently, and before you know it, then it's a tropical depression, and then it's a hurricane, and then it's killing people and causing billions of dollars of damage. Now, do you think that concentrated energy, for example, in the Eastern Caribbean somewhere, could actually create a tropical condition, you know, begin to lower the millibars and start this butterfly effect that ends up, you know, in these monster storms?

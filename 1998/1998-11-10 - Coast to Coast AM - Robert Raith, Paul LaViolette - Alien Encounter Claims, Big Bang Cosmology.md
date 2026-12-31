@@ -460,7 +460,7 @@ A lot of people would have folded under that. He didn't fold. He's-
 He at some point he obviously took this emergency whatever it is blanket back, wrapped the alien up, and did what? Dragged it home, or how did he get it home? I guess we'll find out all this.
 
 [00:36:35] Robert Raith:  
-Originally, what he wanted to do was he wanted to bury it, and then he didn't feel right about that for many reasons, which he can better state himself, being that it was him, so he wrapped it up in his emergency blanket, which he had in his backpack because he was hiking, and he took it down to his jeep, and he took it home with him. And not only did he have that to deal with, but he was also very ill. He had injured himself in this, and his hand was getting infected, and he just went through, just a terrible -
+Originally, what he wanted to do was he wanted to bury it, and then he didn't feel right about that for many reasons, which he can better state himself, being that it was him, so he wrapped it up in his emergency blanket, which he had in his backpack because he was hiking, and he took it down to his jeep, and he took it home with him. And not only did he have that to deal with, but he was also very ill. He had injured himself in this, and his hand was getting infected, and he just went through, just a terrible thing.
 
 [00:37:11] Art Bell:  
 You told me this dog died in a pretty terrible way.
@@ -1773,10 +1773,22 @@ And do you remember when he shot that one shot that knocked out the entire Death
 Yeah.
 
 [02:47:06] Caller 9 (Chris):  
-Is that possible? You think? Would you think that? I mean, because I love the movie, and again, I'm not a real smart man, and I wanted to ask a question that might pertain to what you're talking about tonight, but I'll listen off. Well, actually, I don't see that being possible. Well,
+Is that possible? You think? Would you think that? I mean, because I love the movie, and again, I'm not a real smart man, and I wanted to ask a question that might pertain to what you're talking about tonight, but I'll listen off the air.
+
+[02:47:20] Paul LaViolette:  
+Well, actually -
+
+[02:47:20] Caller 9 (Chris):  
+But I don't see that being possible.
 
 [02:47:22] Paul LaViolette:  
-actually, Star Wars does relate in a way when Obi-Wan Kenobi was explaining to Luke about the Force that it's something that binds the galaxy together, that permeates all life, everything.
+Well, actually,
+
+[02:47:23] Art Bell:  
+All right.
+
+[02:47:23] Paul LaViolette:  
+Star Wars does relate in a way when Obi-Wan Kenobi was explaining to Luke about the Force that it's something that binds the galaxy together, that permeates all life, everything.
 
 [02:47:38] Art Bell:  
 Yes.

@@ -434,13 +434,9 @@ Anyway, he told her in 1982 when he saw a newspaper article about this. The firs
 
 Now I had that story. I located Sappho because the guy who had the story wouldn't tell me where she was. Before Unsolved Mysteries, the show ran. After the show ran, a friend of hers told her that a mutual friend, a dentist named Kromschroeder, old friend of Pappy's, not only had been told the story in the late '70s, and I talked to John, got this from him. But in 1979, and this was done on his honor as a former naval officer, never to talk about it. 1979, Pappy pulled a piece of the wreckage out of his pocket and handed it to John. Unfortunately, took it back.
 
-But what I'm saying is, GIs pick up souvenirs, and we know that the government sort of vacuumed the desert with the phrase that one of the neighbors used. I expect there are pieces out there. I would very much like to know about them. As I say, we've got a plan in place.
+But what I'm saying is, GIs pick up souvenirs, and we know that the government sort of vacuumed the desert with the phrase that one of the neighbors used. I expect there are pieces out there. I would very much like to know about them. As I say, we've got a plan in place, what kind of tests to run and where to run them.
 
-[00:51:05] Art Bell:  
-What kind of tests are ran? What are run?
-
-[00:51:08] Stanton Friedman:  
-And as a matter of fact, if anybody knew my number in advance, and if anybody wants to tell me about some wreckage, I'd be happy to hear it. Or who knows anything about what happened?
+And as a matter of fact, I'd like to give out my phone number and address so that if anybody wants to tell me about some wreckage, I'd be happy to hear it. Or who knows anything about what happened?
 
 We know that there are hundreds of people involved. Well, actually two crashes. One near Corona. One out in the Plains of St. Augustine, which is roughly 160 miles west, out in the middle of nowhere, frankly.
 
@@ -666,9 +662,7 @@ Any physical effects?
 [01:08:25] Stanton Friedman:  
 No, that's what I'm trying to think about. Other than the psychological problem. Well, I'll give you an example. A pilot told me that he had a sighting when he was flying an airplane, a helicopter rather, in Vietnam. It circled around their helicopter several times, quite spectacular, and he reported it. And then the big shot, high-ranking officer, comes to him a couple days later and said, "You didn't see anything the other day, did you?" "Yes, I did. I reported. You didn't hear me. You didn't see anything the other day, did you?" And they go back and forth, and finally he gets the picture. "You like flying?" "Yes, sir." "You didn't see anything, did you?"
 
-Now, and of course he finally said no. Psychological trauma from that, but in terms of physiological effects directly associated with observing a flying saucer, not that I'm aware of offhand, a bright light.
-
-But I wouldn't call those and fear is a famous Iranian jet case where all the offensive systems went off on the F-4 aircraft, the American plane, the Iranian pilot chasing a UFO not far from Tehran back in the '70s. And I can imagine if all your systems go off, all the electrical systems, there's a strong, fear they call.
+Now, and of course he finally said no. Psychological trauma from that, but in terms of physiological effects directly associated with observing a flying saucer, not that I'm aware of offhand. Bright lights, but I wouldn't call those... and fear. There's a famous Iranian jet case where all the offensive systems went off on the F-4 aircraft, the American plane, the Iranian pilot chasing a UFO not far from Tehran back in the '70s. And I can imagine if all your systems go off, all the electrical systems, there's a strong effect. Fear, they call it.
 
 [01:09:42] Art Bell:  
 I'm sure there would be.
@@ -882,7 +876,7 @@ Well, did he use the term flying saucer or UFO?
 He- they were talking about that subject. I understand that in the '60s, that's the first I'd ever heard of such a thing. And they were talking about flying saucers. Apparently, I've forgotten how the whole thing started. Even it was so long ago. But he did say, yes, I was stationed there, and we came upon this in the bus and so on. And then they went back the next day, and there was a giant crater in the earth.
 
 [01:26:57] Art Bell:  
-Tony, where are you now?
+Tony, where are you, ma'am?
 
 [01:26:58] Caller 4 (Tony):  
 I'm in Palm Springs.
@@ -1197,7 +1191,13 @@ Hi, good. Good evening, Mr. Friedman.
 Hi.
 
 [01:41:34] Caller 11:  
-In your capacity as an engineer, physicist, and getting aside your differences as far as matters are concerned, I'd like for you to comment on his explanation about element 115 and its use as an energy source for producing extremely strong gravity fields.
+In your capacity as an engineer, physicist, and getting aside your differences as far as matters are concerned,
+
+[01:41:41] Stanton Friedman:  
+Yes.
+
+[01:41:42] Caller 11:  
+I wonder if you could comment on his explanation about element 115 and its use as an energy source for producing extremely strong gravity fields.
 
 [01:41:52] Stanton Friedman:  
 Now, interesting theoretical constructs. I have no reason for saying anybody here on this planet has ever handled any 115. We've certainly never made any. We Earthlings. Most of the story really comes out of a Scientific American article back several years ago, where it is talked about the existence of stable elements with very high atomic numbers. And there's been some changes in ideas about that since. So, it's one of those things that uses a lot of fancy language. But again, I've never found any physicist who says that he buys the notion. In my gray basket, at best, I guess I would.
@@ -1223,11 +1223,8 @@ It's off.
 [01:42:58] Art Bell:  
 All right.
 
-[01:42:58] Stanton Friedman:  
-Yes.
-
-[01:42:59] Caller 12:  
-Very quickly, Mr. Friedman. By the way, I've met some of the people that you've spoken about at some of the various meetings, and I'm talking particularly about the men in black. Are you familiar with Gray Barker's book in 1956?
+[01:42:58] Caller 12:  
+Yes. Very quickly, Mr. Friedman. By the way, I've met some of the people that you've spoken about at some of the various meetings, and I'm talking particularly about the men in black. Are you familiar with Gray Barker's book in 1956?
 
 [01:43:12] Stanton Friedman:  
 Yes.
@@ -1239,7 +1236,13 @@ At that point, when he was alive,
 Of course.
 
 [01:43:15] Caller 12:  
-Yes, They Knew Too Much About Flying Saucers for the listeners that haven't heard of it. Would you speak momentarily about that, sir?
+Yes, They Knew Too Much About Flying Saucers-
+
+[01:43:17] Stanton Friedman:  
+Yeah.
+
+[01:43:18] Caller 12:  
+for the listeners that haven't heard of it. Would you speak momentarily about that, sir?
 
 [01:43:21] Art Bell:  
 All right. Thank you.

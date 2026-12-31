@@ -535,13 +535,19 @@ Yeah, so it's we've tipped the balance, and of course, if you ask me in five yea
 Yes.
 
 [01:01:54] Brenda Ekwurzel:  
-Portion right now, if you look at the world's population, the U.S. has about 4% of the world's population living within our boundary, and we emit about a quarter of the heat-trapping gases each year compared to the rest of the world. So we are-
+Portion right now, if you look at the world's population, the U.S. has about 4% of the world's population living within our boundary, and we emit about a quarter of the heat-trapping gases each year compared to the rest of the world. So we are responsible-
 
 [01:02:15] Art Bell:  
 That figure is changing though,
 
 [01:02:18] Brenda Ekwurzel:  
-And what happens is China will probably they're rapidly accelerating their emissions at an incredible pace, and so they are going to probably surpass us within the next couple years for annual emissions of heat trapping gases. What we see is that if you look at how long the industrialized nations have been emitting, we are if you look at the cumulative load to the atmosphere, the industrialized nations bear the brunt of the responsibility for the amounts of climate change that we have seen more than other nations around the world, and as you say, China is rapidly catching up each year and really, it's going to have to be an international solution to this challenge.
+And what happens is China-
+
+[01:02:20] Art Bell:  
+Yeah.
+
+[01:02:20] Brenda Ekwurzel:  
+Will probably- they're rapidly accelerating their emissions at an incredible pace, and so they are going to probably surpass us within the next couple years for annual emissions of heat trapping gases. What we see is that if you look at how long the industrialized nations have been emitting, we are if you look at the cumulative load to the atmosphere, the industrialized nations bear the brunt of the responsibility for the amounts of climate change that we have seen more than other nations around the world, and as you say, China is rapidly catching up each year and really, it's going to have to be an international solution to this challenge.
 
 [01:03:05] Art Bell:  
 And you said they're going to surpass us in a couple of years.

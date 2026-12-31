@@ -668,7 +668,13 @@ Well, you had to know one of the places, places those chips were going to fall w
 At the time, we, you know, I really didn't have that in mind because we did not know what happened to Travis exactly. We had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I- there was no way I could foresee the future at that point, and I wasn't concerned at that point with the way it eventually turned out of the accusations of murder and everything. To me, it was just, we shouldn't tell them the whole thing right now because they're never going to believe it. I felt that they wouldn't even come and search for him if we told them about the UFO.
 
 [00:31:37] Art Bell:  
-I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some resentment that Mike and company didn't stay there and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
+I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now,
+
+[00:31:45] Travis Walton:  
+Mm-hmm.
+
+[00:31:46] Art Bell:  
+You know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some resentment that Mike and company didn't stay there and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
 
 [00:32:09] Travis Walton:  
 Well, you know, I felt less resentment than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, "How could you go off and leave your friend like this?" You know.
@@ -1450,10 +1456,10 @@ You didn't end up being consumed by it, wanting to go to a hypnotherapist and ge
 You know, I was invited to go to a lot of gatherings and, you know, approached by people who had similar sightings. To the greatest extent, I've avoided that, you know, and just tried to get on with my life.
 
 [01:09:38] Art Bell:  
-When-
+When you-
 
 [01:09:38] Travis Walton:  
-There was a lot to adjust to and a lot to cope with.
+There was a lot to adjust to and a lot to cope with, so-
 
 [01:09:41] Art Bell:  
 Yeah, when, when you go through something like this tonight with Mike, and you sort of go back through the whole story again, is it like reliving it?

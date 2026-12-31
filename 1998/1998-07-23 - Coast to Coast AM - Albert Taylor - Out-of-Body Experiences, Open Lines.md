@@ -770,7 +770,19 @@ That's right.
 And to actually, this is what I've been telling people: just because you haven't had one in your life doesn't mean you will never have one. There are certain things, situations that set up just right that a person can have an out of body experience, and if you have that, that is such a wonderful thing because you truly know beyond a shadow of a doubt that you are spirit. You are more than your physical body.
 
 [00:52:27] Art Bell:  
-No question about it. No question about it. Now, I can't know for sure that what you say is so. That, in other words, that I did this while I'm alive. Now, I don't know what lies beyond the barrier of death. I have no way of knowing for sure, but I do know that this happened to me, and I do know there is no question about it. My spirit, my essence, was absolutely flat out of my body. It was very short, or at least, it seemed extremely short to me. And there's no real reference of time. I do remember seeing the physical things below me,
+No question about it. No question about it. Now, I can't know for sure that what you say is so. That, in other words, that I did this while I'm alive.
+
+[00:52:41] Albert Taylor:  
+Mm-hmm.
+
+[00:52:42] Art Bell:  
+Now, I don't know what lies beyond the barrier of death. I have no way of knowing-
+
+[00:52:46] Albert Taylor:  
+Mm-hmm.
+
+[00:52:47] Art Bell:  
+For sure, but I do know that this happened to me, and I do know there is no question about it. My spirit, my essence, was absolutely flat out of my body. It was very short, or at least, it seemed extremely short to me. And there's no real reference of time. I do remember seeing the physical things below me,
 
 [00:53:14] Albert Taylor:  
 Mm-hmm.
@@ -905,7 +917,7 @@ That's what I'm talking about.
 Absolutely, yeah.
 
 [01:04:54] Albert Taylor:  
-The people who experience it aren't afraid of it. It's the people who generally have read about it, heard about it, are not necessarily experiencers, draw upon their everyday life to insert fear into the experience. But the people who actually have done it find out it is the most incredible and wondrous thing that could ever happen to them.
+The people who experience it aren't afraid of it. It's the people who generally have read about it, heard about it, are not necessarily experiencers, draw upon their everyday life to insert fear into the experience. But the people who actually have done it find out it is the most incredible and wondrous thing that could ever happen to a human being.
 
 [01:05:11] Art Bell:  
 There was absolutely nothing fearful about it. But what there was, it was so incredibly shocking to me-not in any bad way, but shocking in a wonderful way.
@@ -2315,13 +2327,13 @@ Yes, and we are certainly having a lot of solar activity this month. As a matter
 Okay, I must have missed that. I was just wondering if you had heard anything about anything happening.
 
 [02:30:44] Art Bell:  
-Yes.
+Answer is yes.
 
 [02:30:46] Caller 27 (Rich):  
-Okay. All right.
+Okay. Thanks a lot.
 
-[02:30:48] Art Bell:  
-Thank you very much. As a matter of fact, there have been a couple of cases of ejecta from the sun, and that is different than a solar flare. Ejecta is when a, for lack of a better phrase, a blob of the sun literally breaks off and heads toward the planet, and it doesn't, of course, hit in that form. But we were hit by radiation, great amounts of it, a couple of times already this month. It's obviously very active. West of the Rockies, you're on the air.
+[02:30:47] Art Bell:  
+All right. Thank you very much. As a matter of fact, there have been a couple of cases of ejecta from the sun, and that is different than a solar flare. Ejecta is when a, for lack of a better phrase, a blob of the sun literally breaks off and heads toward the planet, and it doesn't, of course, hit in that form. But we were hit by radiation, great amounts of it, a couple of times already this month. It's obviously very active. West of the Rockies, you're on the air.
 
 [02:31:20] Caller 28 (Kelly):  
 Yes. Good morning, Art.

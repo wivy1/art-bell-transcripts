@@ -59,16 +59,22 @@ Oh, I guess say the mighty 550 KSD in St. Louis.
 St. Louis, yes, sir. Glad to have you.
 
 [00:15:52] Caller 1:  
-Thank you. Some of the topics you've been you've covering the last week or so. One of them thing last night asking if president if a person were president, what would they do with this, in particular, on Alaska secession movement?
+Thank you. Some of the topics you've been covering the last week or so. One of them, uh, thing last night, you're asking if a person were president, what would they do with this, in particular, on Alaska secession movement?
 
 [00:16:10] Art Bell:  
-Well, if a state yes announced they were seceding from the union,
+Well, if a state, yes, announced they were seceding from the union,
 
 [00:16:13] Caller 1:  
-Right?
+Right.
 
 [00:16:14] Art Bell:  
-And what would you do as president?
+And-
+
+[00:16:14] Caller 1:  
+You know.
+
+[00:16:15] Art Bell:  
+What would you do as president?
 
 [00:16:16] Caller 1:  
 I guess my thought in that case would be to tell them definitely oversee a complete election to find out if that's what the majority of the people wanted, and if so, then as one of your callers last night, let them go.
@@ -250,8 +256,11 @@ Oh, definitely. And I grew up with that, and it's the thing. I'm going to speak 
 [00:24:45] Art Bell:  
 Oh, that's a really good point, and I've been around a number of racists in recent years, as a matter of fact, and that's kind of what you have to do.
 
+[00:24:53] Caller 2 (Jeff):  
+You do.
+
 [00:24:53] Art Bell:  
-You do. You grin and bear it. You don't say anything because to say something would be intemperate, impolite, or maybe I'm wrong, and maybe what you should be doing is speaking out and saying something. I don't know.
+You grin and bear it. You don't say anything because to say something would be intemperate, impolite, or maybe I'm wrong, and maybe what you should be doing is speaking out and saying something. I don't know.
 
 [00:25:04] Caller 2 (Jeff):  
 And what you know what I find is with the women is there are a lot of people who are really decent people. They're really, as far as other aspects are concerned, they're really decent people that have got a good head on their shoulders.
@@ -382,13 +391,13 @@ I'll tell you what. There is some proof, but what you have to do is you have to 
 I'm listening.
 
 [00:28:58] Caller 3:  
-If you go to a church that just doesn't that says that they just believe on Jesus and that's all there is to it, because I went to a church like that for several years myself, I saw nothing nothing to prove anything.
+If you go to a church that just doesn't that says that they just believe on Jesus and that's all there is to it, because I went to a church like that for several years myself, I saw nothing, nothing to prove anything to me.
 
 [00:29:11] Art Bell:  
 All right. Well, tell me where it is to go.
 
 [00:29:14] Caller 3:  
-Okay. Let let me tell you this. You need to go to a United Pentecostal Church. Okay, I'm sure there's other.
+Okay. Let me tell you this. You need to go to a United Pentecostal Church. Okay, I'm sure there's others around.
 
 [00:29:20] Art Bell:  
 Well, all right. Let me try it from a different approach. What is it they could show to me or prove to me that would be substantial and believable?
@@ -1008,10 +1017,10 @@ That was a high frequency.
 That was a cutting edge of technology.
 
 [01:10:54] Art Bell:  
-Absolutely,
+Absolutely.
 
-[01:10:55] Al Bielek:  
-Frequency the radar systems operated at in those days.
+[01:10:54] Al Bielek:  
+That was the frequency the radar systems operated at in those days.
 
 [01:10:58] Art Bell:  
 All right, I think that's right. As a matter of fact, it's right. And then they moved up into the 400 megahertz.
@@ -2407,7 +2416,7 @@ So were we.
 Because I had talked with him on the phone about last July when I was up in Colorado, and he was hoping I could make arrangements to come visit with him.
 
 [02:47:48] Caller 16:  
-Yeah, he was. Matter of fact, it was just his last week.
+Yeah, he was. Matter of fact, it was just this last week.
 
 [02:47:51] Al Bielek:  
 I am sorry to hear that.
@@ -2419,7 +2428,13 @@ Well, we both. That makes all of us. Then thank you very much, caller.
 Okay.
 
 [02:47:56] Art Bell:  
-So the number of people, Al, who can tell this story are dwindling,
+So the number of people, Al,
+
+[02:47:58] Al Bielek:  
+Yep.
+
+[02:47:58] Art Bell:  
+Who can tell this story are dwindling,
 
 [02:48:00] Al Bielek:  
 Dwindling rapidly.
@@ -2603,7 +2618,7 @@ Art. I'm calling from Hawaii.
 Hawaii. Where in Hawaii are you?
 
 [02:55:06] Caller 20:  
-I'm in Ia.
+I'm in Aiea.
 
 [02:55:08] Art Bell:  
 Okay. Welcome to the program.

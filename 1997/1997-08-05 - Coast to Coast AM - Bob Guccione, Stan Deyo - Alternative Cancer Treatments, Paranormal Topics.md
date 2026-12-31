@@ -98,13 +98,31 @@ Well, I did see a copy of the script. Someone sent me a pirated version of the s
 Ah.
 
 [00:04:11] Bob Guccione:  
-And I have a hard time with it because I know Flynt. I know what he's done. I know the battles that he's fought, and he's always fought battles as a defendant, never as a plaintiff. And the difference between Flynt and the First Amendment and Penthouse and Playboy is that Penthouse and Playboy over the years have been plaintiffs in First Amendment battles. So we've actually gone to battle for other people, which is something Flynt never did. This really was a travesty. The Flynt film. We get hold of his head of security, who was his brother-in-law, and who has now left the Flynt empire and has done a story for us. And he said to me every single year Flynt would ask him, "What are you doing? Have you got somebody yet? Are you going to get Guccione?" And you know there was a number of years ago, maybe seven or eight years ago, there was a piece in the papers all over the country, and the attorney general was investigating it. So they found a hitman, a professional hitman, dead in his apartment from a heart attack. In the guy's pocket was a check for $1 million, signed by Larry Flynt, with instructions to kill me, you, Hugh Hefner, Frank Sinatra, and Walter Annenberg.
+And I have a hard time with it because I know Flynt. I know what he's done. I know the battles that he's fought, and he's always fought battles as a defendant, never as a plaintiff. And the difference between Flynt and the First Amendment and Penthouse and Playboy is that Penthouse and Playboy over the years have been plaintiffs in First Amendment battles. So we've actually gone to battle for other people, which is something Flynt never did. This really was a travesty. The Flynt film. We get hold of his head of security, who was his brother-in-law, and who has now left the Flynt empire and has done a story for us. And he said to me every single year Flynt would ask him, "What are you doing? Have you got somebody yet? Are you going to get Guccione?" And you know there was a number of years ago, maybe seven or eight years ago, there was a piece in the papers all over the country, and the attorney general was investigating it. So they found a hitman, a professional hitman, dead in his apartment from a heart attack. In the guy's pocket was a check for $1 million, signed by Larry Flynt, with instructions to kill me,
+
+[00:05:33] Art Bell:  
+You.
+
+[00:05:34] Bob Guccione:  
+Hugh Hefner,
+
+[00:05:35] Art Bell:  
+Two.
+
+[00:05:36] Bob Guccione:  
+Frank Sinatra, and Walter Annenberg.
 
 [00:05:38] Art Bell:  
-No, at least we're in good company.
+Well, at least we're in good company.
 
-[00:05:45] Bob Guccione:  
-We're in good company anyway. So I find it difficult to warm up to the you know to guys who try to kill me.
+[00:05:39] Bob Guccione:  
+Can you believe that?
+
+[00:05:40] Art Bell:  
+We're in good company anyway. Um-
+
+[00:05:43] Bob Guccione:  
+So I find it difficult to warm up to the you know to guys who try to kill me.
 
 [00:05:48] Art Bell:  
 Yeah, yeah, I understand. You're really in a business that is going to be challenged, if not now, shortly. Really, it already is by what's going on with the internet.
@@ -152,7 +170,13 @@ They don't need you then.
 Okay, we just had a big row, which the Supreme Court thankfully settled in a libertarian way, suggesting that the regulation they were proposing for the internet was simply not constitutional. So, is that over, or are there going to be more attempts?
 
 [00:08:40] Bob Guccione:  
-No, that's well, for all practical purposes, it's over because the Supreme Court made two gave two very solid reasons. One, it is not practical to attempt the sense of the internet because the internet is international. In fact, 40% of all the pornographic images that you can get on the internet today come from abroad. So whereas you might be able to stop American providers by prosecuting them, finding them, prosecuting them, which alone would be difficult enough, you can't stop the foreigners, and you can't stop the web from operating the way it does as an international network of computer users. That's one thing, and the other thing is that the it's the criterion for obscenity on the internet is too vague, much too vague. They use the word indecent, and who knows what indecent is? There is no legal description of the word indecent, and as far as obscenity is concerned, obscenity is simply against the law. So if you become obscene on the internet, you could be prosecuted. But you can do short of that, you can do anything else that you want.
+No, that's well, for all practical purposes, it's over because the Supreme Court made two gave two very solid reasons. One, it is not practical to attempt to censor the internet because the internet is international. In fact, 40% of all the pornographic images that you can get on the internet today come from abroad.
+
+[00:09:03] Art Bell:  
+That's right.
+
+[00:09:03] Bob Guccione:  
+Whereas you might be able to stop American providers by prosecuting them, finding them, prosecuting them, which alone would be difficult enough, you can't stop the foreigners, and you can't stop the web from operating the way it does as an international network of computer users. That's one thing, and the other thing is that the it's the criterion for obscenity on the internet is too vague, much too vague. They use the word indecent, and who knows what indecent is? There is no legal description of the word indecent, and as far as obscenity is concerned, obscenity is simply against the law. So if you become obscene on the internet, you could be prosecuted. But you can do short of that, you can do anything else that you want.
 
 [00:09:53] Art Bell:  
 Well, there have been local attempts, and they say things like local community standards.
@@ -182,7 +206,13 @@ Absolutely correct, yeah.
 Listen, the reason that I really want to have you here has to do with your personal life, your wife had, or has, cancer. When did you find out about that?
 
 [00:11:20] Bob Guccione:  
-She was first diagnosed two years ago, and she was diagnosed with late stage four breast cancer. Now stage four means terminal. If you're stage four, you there's no hope for you. In the lymph system, that kind of thing. Well, it had metastasized throughout her lymph nodes. It went into her liver, her stomach, pancreas, and elsewhere into her bones, ribs, and so on. And the doctor who diagnosed it described it as galloping breast cancer because he said six weeks earlier. Now this is incredible. Six weeks earlier, Kathy had had a ma- mammogram by her private physician and by her gynecologist, and in both instances they found her clear.
+She was first diagnosed two years ago, and she was diagnosed with late stage four breast cancer. Now stage four means terminal. If you're stage four, you there's no hope for you.
+
+[00:11:32] Art Bell:  
+In the lymph system, that kind of thing?
+
+[00:11:34] Bob Guccione:  
+Well, it had metastasized throughout her lymph nodes. It went into her liver, her stomach, pancreas, and elsewhere into her bones, ribs, and so on. And the doctor who diagnosed it described it as galloping breast cancer because he said six weeks earlier. Now this is incredible. Six weeks earlier, Kathy had had a ma- mammogram by her private physician and by her gynecologist, and in both instances they found her clear.
 
 [00:12:06] Art Bell:  
 Wow.
@@ -356,7 +386,31 @@ The trials were going swimmingly well. All of a sudden, the National Cancer Inst
 Sure.
 
 [00:24:35] Bob Guccione:  
-They stepped in and took over the conduct of the trials and immediately gave all 600 patients things that were incompatible, that were not in the protocols. For example, if you're taking hydrazine sulfate, you cannot drink, you cannot take any anxiety or sleep pills or sleeping pills. There are certain foods you can't eat. You can't eat sausages. You can't eat hard cheese. You can't eat bacon. You can't eat certain prepared meats like ham. But it has no side. The only side effect that hydrazine sulfate has is it may give you some constipation. And you know, God help us, it's not as serious as cancer. It's not like level four cancer. And also, in Kathy's case, it made her hair grow. The hair is thicker and more luxuriant than ever. It makes her nails grow. Those are the side effects. Anyway, the NCI gave these incompatible elements to the 600 people, and they all died. Then they turned around and published an article saying, "Well, we conducted trials, and because we had been peppering the NCI with stories of hydrazine sulfate, we finally made them do it. And they were determined to find that hydrazine sulfate had no effect at all, and that's what the result of their trials were. Well, we knew that was a lot of baloney because we knew that they had given them the these incompatibles. So we went to the GAO, the Government Accounting Office. Now, the Government Accounting Office is also a branch of the federal government. So Congress's investigative arm, right? If Congress wants to investigate the any other part of the government or the military or whatever, they use the GAO. Follow the money, right? The GAO began the investigation. Now, bear in mind, we had to be on pretty safe grounds with our accusations against the NCI because you have to make a prima facie case for the GAO before they move. And we made such a case; they thought that our evidence was extremely credible. So they started to investigate the NCI, and they were in touch with us on a daily basis, literally, because every time the NCI gave them an answer to a question, they checked that with Joe Gold because Joe was the expert, and at one point the point man at the GAO calls up Joe Gold and says, "Listen, Joe, I think we've got a smoking gun because the NCI protested that. Look, all right, we gave these incompatibles, but no one told us about the protocol. We didn't know there was such a protocol. And then when the GAO called Joe, they said we've got a smoking gun. We have just surfaced an internal memorandum at the NCI in which they discuss the very protocol that they say they never heard of. So we had them on that one, and the GAO forced the NCI to republish in the Journal of Oncology another article saying that they did in fact give incompatibles, and quite possibly that negated the study. Then the NCI turns around and says, "Well, look to the NCI." They say, "I mean, to the GAO." They say, "Look, maybe we did give these incompatibles. You know, perhaps we did, but and maybe we did know the protocol, or someone knew the protocol, but no one told us that hydrazine sulfate was an MAO inhibitor, and therefore attracted this particular protocol. Now, that is also a lot of baloney, as the GAO discovered. The GAO also discovered that there was extensive writings about the fact that hydrazine sulfate was an MAO inhibitor, and if you look at the pharmacology, which I say has listed hydrazine sulfate for 55 years, it is listed as hydrazine sulfate MAO inhibitor. So the NCI was way off base. They were really wrong. They published this apology in the Journal of Oncology. They then turned around again to the GAO and said, "Please stop this investigation because it's doing more harm than good. Let us conduct our own retrospective analysis of those trials in 1989 to 1993." So the GAO said, "Go ahead and do it." They did, and the conclusion which they again published was, "Okay, we admit that we gave incompatibles. We admit that there is a protocol. We admit that hydrazine sulfate is an MAO inhibitor. However, having retrospectively analyzed all of our moods, the patients and what they received, and so on, we come to the determination that it would not have made any difference." And then the NCI and the GAO walk arm in arm into the sunset. The good old boys patting each other in the back. So we're not taking that lying down. We are now searching for families, and we've got ads posted in all of our publications and on the internet. We're looking for families of those victims, those people that participated in the UCLA NCI trials between '89 and '93. And when we find the first family that we find, because you can't get the names from anybody, the first family that comes forward, we're going to use to bring a class action suit against the NCI for what we term genocide, and there's no other name for it. And it's not unusual, you know. I've had lots of run-ins with people who say our government wouldn't do a thing like that. What about the Tuskegee experiments on the blacks?
+They stepped in and took over the conduct of the trials and immediately gave all 600 patients things that were incompatible, that were not in the protocols. For example, if you're taking hydrazine sulfate, you cannot drink, you cannot take any anxiety or sleep pills or sleeping pills. There are certain foods you can't eat. You can't eat sausages. You can't eat hard cheese. You can't eat bacon. You can't eat certain prepared meats like ham. But it has no side. The only side effect that hydrazine sulfate has is it may give you some constipation. And you know, God help us, it's not as serious as cancer. It's not like level four cancer. And also, in Kathy's case, it made her hair grow. The hair is thicker and more luxuriant than ever. It makes her nails grow. Those are the side effects. Anyway, the NCI gave these incompatible elements to the 600 people, and they all died. Then they turned around and published an article saying, "Well, we conducted trials, and because we had been peppering the NCI with stories of hydrazine sulfate, we finally made them do it. And they were determined to find that hydrazine sulfate had no effect at all, and that's what the result of their trials were. Well, we knew that was a lot of baloney because we knew that they had given them the these incompatibles. So we went to the GAO, the Government Accounting Office.
+
+[00:26:10] Art Bell:  
+Mm-hmm.
+
+[00:26:11] Bob Guccione:  
+Now, the Government Accounting Office is also a branch of the federal government.
+
+[00:26:14] Art Bell:  
+Sure.
+
+[00:26:14] Bob Guccione:  
+It is Congress's investigative arm.
+
+[00:26:18] Art Bell:  
+Right.
+
+[00:26:19] Bob Guccione:  
+If Congress wants to investigate the- any other part of the government or the military or whatever, they use the GAO.
+
+[00:26:25] Art Bell:  
+Follow the money.
+
+[00:26:26] Bob Guccione:  
+Right. Now the GAO began the investigation. Now, bear in mind, we had to be on pretty safe grounds with our accusations against the NCI because you have to make a prima facie case for the GAO before they move. And we made such a case; they thought that our evidence was extremely credible. So they started to investigate the NCI, and they were in touch with us on a daily basis, literally, because every time the NCI gave them an answer to a question, they checked that with Joe Gold because Joe was the expert, and at one point the point man at the GAO calls up Joe Gold and says, "Listen, Joe, I think we've got a smoking gun because the NCI protested that. Look, all right, we gave these incompatibles, but no one told us about the protocol. We didn't know there was such a protocol. And then when the GAO called Joe, they said we've got a smoking gun. We have just surfaced an internal memorandum at the NCI in which they discuss the very protocol that they say they never heard of. So we had them on that one, and the GAO forced the NCI to republish in the Journal of Oncology another article saying that they did in fact give incompatibles, and quite possibly that negated the study. Then the NCI turns around and says, "Well, look to the NCI." They say, "I mean, to the GAO." They say, "Look, maybe we did give these incompatibles. You know, perhaps we did, but and maybe we did know the protocol, or someone knew the protocol, but no one told us that hydrazine sulfate was an MAO inhibitor, and therefore attracted this particular protocol. Now, that is also a lot of baloney, as the GAO discovered. The GAO also discovered that there was extensive writings about the fact that hydrazine sulfate was an MAO inhibitor, and if you look at the pharmacology, which I say has listed hydrazine sulfate for 55 years, it is listed as hydrazine sulfate MAO inhibitor. So the NCI was way off base. They were really wrong. They published this apology in the Journal of Oncology. They then turned around again to the GAO and said, "Please stop this investigation because it's doing more harm than good. Let us conduct our own retrospective analysis of those trials in 1989 to 1993." So the GAO said, "Go ahead and do it." They did, and the conclusion which they again published was, "Okay, we admit that we gave incompatibles. We admit that there is a protocol. We admit that hydrazine sulfate is an MAO inhibitor. However, having retrospectively analyzed all of our moods, the patients and what they received, and so on, we come to the determination that it would not have made any difference." And then the NCI and the GAO walk arm in arm into the sunset. The good old boys patting each other in the back. So we're not taking that lying down. We are now searching for families, and we've got ads posted in all of our publications and on the internet. We're looking for families of those victims, those people that participated in the UCLA NCI trials between '89 and '93. And when we find the first family that we find, because you can't get the names from anybody, the first family that comes forward, we're going to use to bring a class action suit against the NCI for what we term genocide, and there's no other name for it. And it's not unusual, you know. I've had lots of run-ins with people who say our government wouldn't do a thing like that. What about the Tuskegee experiments on the blacks?
 
 [00:30:22] Art Bell:  
 What about the plutonium?
@@ -452,7 +506,7 @@ They have tremendous efficaciousness, and we can't get them to the United States
 So in a lot of ways, it's true the rich live, the poor die. I mean if you're poor and you've got a class four cancer, you're dead.
 
 [00:35:38] Bob Guccione:  
-Oh you're right. If you depend entirely on the system, you're dead. If you can afford to go outside of the system, I had to send somebody. I had to send a man to Tokyo to pick up vitamin K three. Now vitamin K three is another product which you can use synergistically with hydrazine sulfate. It's vitamin effect on tumors. It shrinks and kills tumors without having any side effect. And when doctors in this country, and it's been available forever, now doctors in this country some years ago, maybe 20 years ago, discovered that K, it was then vitamin K two that K two could kill tumors, and they started to use it and recommend it and prescribe it. When the government found out about it, they went to Lilly and company, who was the pharmaceutical company that made it, and they forced them to stop. They killed vitamin K two.
+Oh you're right. If you depend entirely on the system, you're dead. If you can afford to go outside of the system, I had to send somebody. I had to send a man to Tokyo to pick up vitamin K three. Now vitamin K three is another product which you can use synergistically with hydrazine sulfate. It's vitamin K. It has a terrific effect on tumors. It shrinks and kills tumors without having any side effect. And when doctors in this country, and it's been available forever, now doctors in this country some years ago, maybe 20 years ago, discovered that K, it was then vitamin K two that K two could kill tumors, and they started to use it and recommend it and prescribe it. When the government found out about it, they went to Lilly and company, who was the pharmaceutical company that made it, and they forced them to stop. They killed vitamin K two.
 
 [00:36:37] Art Bell:  
 Actually, they tried to kill all vitamins. You know, they were raiding vitamin. In fact, they still do. They raid vitamin stores.

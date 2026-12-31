@@ -866,7 +866,7 @@ Well, point being is there was no news coverage. There was no mention of it. I c
 Well, here's a theory, and let's run this by Jim. Jim, could it be that the men in black don't show up when you get stories that sort of add to the lore and the whoever it is that's controlling all this, you know, doesn't mind. They virtually want it out. But when somebody really gets close to something that's real, then the men in black show up. Could that be? Good caller. All right, we'll be right back. We're going to break here at the top of the hour, and I'll tell you what I would like after the top of the hour. I am going to screen some calls now, and I want only those of you who have encountered Men in Black, to call and ask, and ye shall receive. I said only calls now from people who have actually encountered a Man in Black. And lo and behold, the phone lines are full now of nothing but. And normally I would go to commercial now and get those out of the way, but instead I've got a caller on cell phone way out there someplace or another. So Jim, I'm going to quickly bring him online. And caller, you're on the air. Where are you calling from?
 
 [01:06:34] Caller 7 (Greg):  
-Hi, Art. It's Greg in Anchorage. How you doing?
+Morning, Art. This is Greg in Anchorage. How you doing?
 
 [01:06:36] Art Bell:  
 Fine, Greg. What's going on?
@@ -1970,7 +1970,13 @@ Saving these up. And today's breaking news from the Associated Press: Three Yeme
 Now, while I've seen a lot of photographs of Mars, panoramic views, I've not yet seen anything resembling a Yemeni no trespassing sign. Nevertheless, are they upset that Sojourner and Pathfinder began exploring Mars without informing them or even seeking their approval? I want us to wonder if the plaintiff's case is granted. What NASA is going to be able to do to satisfy the verdict? Asked for comment, Richard Cook, Pathfinder mission manager at NASA's Jet Propulsion Laboratory in Pasadena, said, "Mars is everybody's. It's for the whole world to explore and understand." Do you think that is a sufficient defense? West of the Rockies, you're on the air. Hello.
 
 [02:21:07] Caller 20:  
-Hey, how you doing, Art Bell? Well, I have to really credit the Men in Black stories were excellent.
+Hey, how you doing, Art Bell?
+
+[02:21:09] Art Bell:  
+Well, doing all right.
+
+[02:21:09] Caller 20:  
+Well, I have to really credit the Men in Black stories were excellent.
 
 [02:21:13] Art Bell:  
 Well, as I said earlier, I enjoy doing things that other talk show hosts would not dream of doing. So.

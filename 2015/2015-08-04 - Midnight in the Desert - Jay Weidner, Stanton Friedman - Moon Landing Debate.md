@@ -120,10 +120,10 @@ Where'd it go?
 Well, they- I don't know where they went. I'm not going to speculate on where they went. All I can speculate on, all I can do is not speculate and tell you that you know about the filming techniques and also Stanley's confession in The Shining. Yeah, the entire film.
 
 [00:19:46] Art Bell:  
-All right, I don't know about that, but let's get
+All right, I don't know about that, but let's get right-
 
 [00:19:49] Jay Weidner:  
-Right. Well, you'll like it.
+Well, you'll like it.
 
 [00:19:49] Art Bell:  
 All right. Well, I'll have to like it in a bit.
@@ -873,7 +873,7 @@ Well, no, no, no. You were saying Philip Corso didn't tell the truth. Now look, 
 Yep.
 
 [01:31:36] Stanton Friedman:  
-Well, there's another part of this too. I started to say before about when I spoke to the NASA people, what I wanted to get at and didn't my problem was that the shape of the command module and like it came home to me when I got my hand on it. It's a round blunt body. I always thought most people thought that a high-speed aircraft has to have a plain old sharp wings, highly streamlined, you know, like the X-15 or something like that. And we wind up with a round blunt body coming back at 25,000 miles an hour. And then of course, I checked and found that we did do wind tunnel tests in '47 of round blunt bodies. So I think some smart person said, "Hey, if these guys are able to go this fast with something that looks like that, maybe we got to look into it." So I think, and there may be other subtle things, maybe not so subtle, that have been done, you know, in the course of the Cold War that we learned from. Remember, I'm giving a, as it happens, I'm giving a paper Saturday in Nova Scotia, Liverpool, Nova Scotia. Everybody's welcome, in which I talk about crash saucers from Roswell to Shag Harbour, which is also in Nova Scotia. I talk about five different events, and who knows how many more there were. They got better at covering things up, so I'm not saying we haven't been stimulated to look in new directions. That we haven't directly learned specific things that could be of interest. I certainly hope we did. If you got that much wreckage, there ought to be people. I mean, I think that was one of the functions of Operation Majestic Twelve, is to coordinate the efforts. That how do we find out useful stuff here? You know, you don't parcel that out to 20 different places. So, and I've got a book, TOP SECRET/MAJIC, that goes into that. And you know, I don't know if we certainly. You and I never talked about this, I don't think, about General Carroll Bolender.
+Well, there's another part of this too. I started to say before about when I spoke to the NASA people, what I wanted to get at and didn't my problem was that the shape of the command module and like it came home to me when I got my hand on it. It's a round blunt body. I always thought most people thought that a high-speed aircraft has to have a plain old sharp wings, highly streamlined, you know, like the X-15 or something like that. And we wind up with a round blunt body coming back at 25,000 miles an hour. And then of course, I checked and found that we did do wind tunnel tests in '47 of round blunt bodies. So I think some smart person said, "Hey, if these guys are able to go this fast with something that looks like that, maybe we ought to look into it." So I think, and there may be other subtle things, maybe not so subtle, that have been done, you know, in the course of the Cold War that we learned from. Remember, I'm giving a, as it happens, I'm giving a paper Saturday in Nova Scotia, Liverpool, Nova Scotia. Everybody's welcome, in which I talk about crash saucers from Roswell to Shag Harbour, which is also in Nova Scotia. I talk about five different events, and who knows how many more there were. They got better at covering things up, so I'm not saying we haven't been stimulated to look in new directions. That we haven't directly learned specific things that could be of interest. I certainly hope we did. If you got that much wreckage, there ought to be people. I mean, I think that was one of the functions of Operation Majestic Twelve, is to coordinate the efforts. That how do we find out useful stuff here? You know, you don't parcel that out to 20 different places. So, and I've got a book, TOP SECRET/MAJIC, that goes into that. And you know, I don't know if we certainly. You and I never talked about this, I don't think, about General Carroll Bolender.
 
 [01:33:47] Art Bell:  
 No,
@@ -960,16 +960,25 @@ Not as complicated as not as complicated as getting launching into Earth orbit, 
 Well, as I say, the atom bomb worked, admittedly to some people's surprise.
 
 [01:39:51] Art Bell:  
-Well, you know, he is making a fair point. There's a lot more moving parts and things that had to go right. Once they figured out the atomic bomb, it was probably physically simple compared to going to the moon, setting down, walking around, getting back in, and coming home.
+Well, you know, he is making a fair point. There's a lot more moving parts and things that-
 
-[01:40:11] Jay Weidner:  
-Yeah, yeah, the number of technical issues that face you trying to just get to the moon and not miss by 500 miles it's astounding what you have to go through, and they did it. They did it perfectly, absolutely perfectly, no glitches at all, and I can't buy it.
+[01:39:56] Stanton Friedman:  
+Yes.
+
+[01:39:56] Art Bell:  
+Had to go right. Once they figured out the atomic bomb, it was probably physically simple compared to going to the moon, setting down, walking around, getting back in, and coming home.
+
+[01:40:11] Stanton Friedman:  
+Yeah, yeah, that- the moon-
+
+[01:40:13] Jay Weidner:  
+The number of technical issues that face you trying to just get to the moon and not miss by 500 miles it's astounding what you have to go through, and they did it. They did it perfectly, absolutely perfectly, no glitches at all, and I can't buy it.
 
 [01:40:34] Stanton Friedman:  
-Remember, there was a fire that killed three astronauts too in 1964.
+Remember, there was a fire that killed three astronauts too.
 
-[01:40:40] Jay Weidner:  
-Yeah, in 1964 there was a fire, and five years later they, you know, they got to the moon. But even the fire itself is like you talk about stupid. They're they've got open electrical circuits inside a pure oxygen environment, and no one can figure out that this may not be a good idea. I mean, that fire that killed those three astronauts is absolutely one of the most stupid things I've ever seen in my life. I cannot believe it's as stupid as taping over the tapes. And yet you got another one, and these are the guys that got us to the moon, and I don't know. I don't see a whole lot of intelligence going on.
+[01:40:39] Jay Weidner:  
+In 1964. Yeah, in 1964 there was a fire, and five years later they, you know, they got to the moon. But even the fire itself is like you talk about stupid. They're they've got open electrical circuits inside a pure oxygen environment, and no one can figure out that this may not be a good idea. I mean, that fire that killed those three astronauts is absolutely one of the most stupid things I've ever seen in my life. I cannot believe it's as stupid as taping over the tapes. And yet you got another one, and these are the guys that got us to the moon, and I don't know. I don't see a whole lot of intelligence going on.
 
 [01:41:23] Stanton Friedman:  
 We don't live in a perfect world, that's for sure. No, I think there are a number of remarkable things that we're talking about here, and I'm convinced we did go to the moon, and I've met several of the astronauts, and I'm convinced they weren't off on a soundstage someplace else. Because remember, it isn't enough to say that what the public was shown was fraudulent, but the astronauts had to be involved in that. You're saying we don't know who was in the suits?

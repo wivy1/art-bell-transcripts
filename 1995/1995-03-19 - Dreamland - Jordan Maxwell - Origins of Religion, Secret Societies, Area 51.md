@@ -108,13 +108,25 @@ And then above our heads, we looked up, and lo and behold, there were two large,
 Jordan, being something of a ufologist and with a lot of interest in Area 51, after all, going to Area 51, of course you had your Handycam there, right?
 
 [00:11:22] Jordan Maxwell:  
-No, not really. Not even a little Brownie camera. Nothing.
+No, not really.
+
+[00:11:24] Art Bell:  
+Jor-
+
+[00:11:24] Jordan Maxwell:  
+Not even a little Brownie camera. Nothing.
 
 [00:11:27] Art Bell:  
 No.
 
 [00:11:27] Jordan Maxwell:  
-Nothing at all. Nothing at all. So I don't know what in the world it was, and I have no idea in the world, you know, why we didn't have anything, but we didn't. So that was too bad, but we didn't.
+Nothing at all.
+
+[00:11:28] Art Bell:  
+Jordan.
+
+[00:11:28] Jordan Maxwell:  
+So I don't know what in the world it was, and I have no idea in the world, you know, why we didn't have anything, but we didn't. So that was too bad, but we didn't.
 
 [00:11:40] Art Bell:  
 Oh, my.
@@ -184,7 +196,13 @@ Okay. Very good. Now, back to what I was saying. Occult symbols and emblems and 
 All right, give us an example.
 
 [00:14:57] Jordan Maxwell:  
-Well, let me explain how I got into this. My mother had an uncle. When I was a child, had an uncle who worked in the Vatican Secretary of State's office, and on occasions, every couple of years, he would come back to visit the family, and he would talk for hours with my father and friends about the intrigue going on throughout the world from the Vatican Secretary of State's office viewpoint.
+Well, let me explain how I got into this, then.
+
+[00:14:59] Art Bell:  
+All right.
+
+[00:15:00] Jordan Maxwell:  
+My mother had an uncle. When I was a child, had an uncle who worked in the Vatican Secretary of State's office, and on occasions, every couple of years, he would come back to visit the family, and he would talk for hours with my father and friends about the intrigue going on throughout the world from the Vatican Secretary of State's office viewpoint.
 
 I had two uncles who are retired federal judges. My great-grandfather was a senator from the state of Florida, so Senator Claude Pepper was a good friend of our family.
 
@@ -398,6 +416,9 @@ All right, how does all of this, or even the higher realms of the Freemasons, co
 [00:37:07] Jordan Maxwell:  
 Well, if we go back to the building of the pyramid, the whole idea of being a Freemason comes from the word Masonic or Mason, and we know that that word is used in relation to anyone who builds with bricks. And if you go back to Egypt, all of these symbols and emblems that are used in modern-day Masonry go back to Egypt because they were the great builders of temples and pyramids with brick. And of course, there were other great temples before Egypt, but the symbolism is primarily Egyptian today.
 
+[00:37:41] Art Bell:  
+Huh.
+
 [00:37:41] Jordan Maxwell:  
 And they were the great brick builders, and so consequently, today when you go to college or high school and you graduate, you get a degree and you come out with a square mortarboard. Square mortarboard that you wear when you graduate comes from the mortarboard that brick masons or plasterers and brick masons use in building with plaster and cement and bricks. So that when you were even, you know, using those symbols in education in universities, the symbolism is just profound once you get into it and see how all of these things have come down to us.
 
@@ -436,7 +457,7 @@ First-time callers at area code 702, 271-222. I feel like I ought to set up a li
 All right. Without pulling punches, Jordan, are you there?
 
 [00:41:06] Jordan Maxwell:  
-Yes.
+Yes. I-
 
 [00:41:06] Art Bell:  
 I'm going to just deliver this to you the way it came over the fax, and I want to get your response.

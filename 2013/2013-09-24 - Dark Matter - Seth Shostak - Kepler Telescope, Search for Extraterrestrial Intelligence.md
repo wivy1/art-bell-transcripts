@@ -1866,7 +1866,13 @@ I thank you. I appreciate that.
 And you're on the air with Seth Shostak on Dark Matter. Hi.
 
 [02:59:38] Caller 11:  
-Roswells, Art. Seth, I have a quick comment and a question for you. You know, I believe as I look up into the night sky, I think it's hard for us to comprehend just how big the universe is, and so that led me to believe that you know if we're here, then there's probably a good chance that they are there. And we just may not have found each other yet. My question is: Comet ISON is coming around here in the next few months, I understand.
+Roswells, Art.
+
+[02:59:39] Art Bell:  
+Thank you.
+
+[02:59:40] Caller 11:  
+Seth, I have a quick comment and a question for you. You know, I believe as I look up into the night sky, I think it's hard for us to comprehend just how big the universe is, and so that led me to believe that you know if we're here, then there's probably a good chance that they are there. And we just may not have found each other yet. My question is: Comet ISON is coming around here in the next few months, I understand.
 
 [03:00:10] Art Bell:  
 November.
@@ -2004,7 +2010,13 @@ Hi, Seth. How are you doing? It's a great program, and thanks for taking my call
 I bet Seth was just about to comment on that very thing, Seth.
 
 [03:07:20] Seth Shostak:  
-You're looking into the future. Well, time travel is-you know-going back in time is a lot harder than going forward in time. We're all going forward in time, lamentably, but going backward in time is really hard, and you can't go back any farther than when you invented your time machine. Either, by the way, but maybe that's not a problem for them. Maybe they invented the time machine a long time ago, and they're just coming back to check on us. Well, I mean, it's an idea, and you know, it's an idea. But what's the evidence for that, right? I mean, you can't say that all the UFO sightings are evidence for that. The UFO sightings are evidence for something that people are seeing, but it doesn't tell you why they're doing that or what they're doing or anything like that.
+You're looking into the future. Well, time travel is-you know-going back in time is a lot harder than going forward in time. We're all going forward in time, lamentably, but going backward in time is really hard, and you can't go back any farther than when you invented your time machine. Either, by the way, but maybe that's not a problem for them. Maybe they invented the time machine a long time ago, and they're just coming back to check on us. Well, I mean, it's an idea, and you know, it's an idea. But what's the evidence for that, right?
+
+[03:07:50] Art Bell:  
+Mm-hmm.
+
+[03:07:50] Seth Shostak:  
+I mean, you can't say that all the UFO sightings are evidence for that. The UFO sightings are evidence for something that people are seeing, but it doesn't tell you why they're doing that or what they're doing or anything like that.
 
 [03:08:02] Art Bell:  
 You really are quite the skeptic, aren't you? You know what I think. I think that if you were if you would start to embrace the possibility that they are here now and that we are being visited now, you would be drummed out of SETI so quickly they'd rip your badge off and cast you into the night.

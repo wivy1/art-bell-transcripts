@@ -5,7 +5,7 @@
 **Topics:** Science and the Paranormal, Healing, Ghost Phenomena  
 
 [00:00:00] Art Bell:  
-Beth Holloway Twitty said, "Aruban authorities should pressure the young men to reveal what they know about the disappearance of the 18-year-old." Well, I would imagine that's going on. I wonder what level of pressure she has in mind. The military announced the killing of four more U.S. soldiers on Sunday, pushing the death toll now past 1,700. Police found the bullet-riddled bodies of 28 people, many thought to be Sunni Arabs, buried in shallow graves or just dumped on streets. Vice President Dick Cheney, reacting to a growing chorus of calls to close the U.S. prison at Guantanamo, where terrorism suspects are held, said, "No plans to close it up." Bomb blast struck Iranian government buildings in the capital of an oil-rich border province, followed within hours by two other bombs in central Tehran. So they've got some trouble over there. Israeli researchers have apparently germinated a sapling date palm from seeds 2,000 years old, hoping its ancient DNA might reveal medicinal qualities to benefit future generations. One of the scientists leading the project said on Sunday, Sarah Sallon of the Louis Borick Natural Medicine Research Center in Jerusalem said she and her colleagues used seeds found in archaeological excavations in Masada, the desert mountain fortress where ancient Jewish rebels chose suicide over capture by Roman legions in A.D. 73. She said they were the oldest seeds ever to be brought back to life. Now Ramona tells me that only a female will continue the line, so hopefully they get themselves a female. We will be right back.
+Beth Holloway Twitty said, "Aruban authorities should pressure the young men to reveal what they know about the disappearance of the 18-year-old." Well, I would imagine that's going on. I wonder what level of pressure she has in mind. The military announced the killing of four more U.S. soldiers on Sunday, pushing the death toll now past 1,700. Police found the bullet-ripped bodies of 28 people, many thought to be Sunni Arabs, buried in shallow graves or just dumped on streets. Vice President Dick Cheney, reacting to a growing chorus of calls to close the U.S. prison at Guantanamo, where terrorism suspects are held, said, "No plans to close it up." Bomb blast struck Iranian government buildings in the capital of an oil-rich border province, followed within hours by two other bombs in central Tehran. So they've got some trouble over there. Israeli researchers have apparently germinated a sapling date palm from seeds 2,000 years old, hoping its ancient DNA might reveal medicinal qualities to benefit future generations. One of the scientists leading the project said on Sunday, Sarah Sallon of the Louis Borick Natural Medicine Research Center in Jerusalem said she and her colleagues used seeds found in archaeological excavations in Masada, the desert mountain fortress where ancient Jewish rebels chose suicide over capture by Roman legions in A.D. 73. She said they were the oldest seeds ever to be brought back to life. Now Ramona tells me that only a female will continue the line, so hopefully they get themselves a female. We will be right back.
 
 [00:02:28] Art Bell:  
 Well, here in the desert, it is not really summertime yet.
@@ -475,10 +475,28 @@ Hello.
 Hello.
 
 [00:32:58] Caller 12:  
-Hi. Did you ever see the like on Discovery Channel? They had reports of people that had invested a lot of money so they could make these like subs to go underwater, and they went down to like an underwater volcano, and they had said that for years they said there was no life, and they got down there and they found all this life. You didn't actually see the volcano, but they found all these fish, and they were really beautiful. And unfortunately, are trying to capture some of them. I know that's their nature, but I'm glad they did. They couldn't get them.
+Hi. Did you ever see the like on Discovery Channel? They had reports of people that had invested a lot of money so they could make these like subs to go underwater, and they went down to like an underwater volcano, and they had said that for years they said there was no life, and they got down there and they found all this life.
+
+[00:33:21] Art Bell:  
+Oh, yes.
+
+[00:33:21] Caller 12:  
+You didn't actually see the volcano.
+
+[00:33:23] Art Bell:  
+Oh, yes.
+
+[00:33:23] Caller 12:  
+But they found all these fish, and they were really beautiful. And unfortunately, are trying to capture some of them. I know that's their nature, but I'm glad they did. They couldn't get them.
 
 [00:33:35] Art Bell:  
-Yeah, they're actually called black smokers, sir, and they're on the seabed, and they're kind of like these mounds that are virtual volcanoes, and they heat up the water adjacent to them. Actually, they're extremely hot and would melt you in a New York second if you were near them. But at certain distances, the water becomes quite tropical, even at extreme depths. And there is life. And so, if life can, the scientists speculate, exist under those conditions, then life will be found indeed on other planets with similar volcanic action in the deep. Wildcard line, you're on the air. Hi.
+Yeah.
+
+[00:33:35] Caller 12:  
+But-
+
+[00:33:35] Art Bell:  
+They're actually called black smokers, sir, and they're on the seabed, and they're kind of like these mounds that are virtual volcanoes, and they heat up the water adjacent to them. Actually, they're extremely hot and would melt you in a New York second if you were near them. But at certain distances, the water becomes quite tropical, even at extreme depths. And there is life. And so, if life can, the scientists speculate, exist under those conditions, then life will be found indeed on other planets with similar volcanic action in the deep. Wildcard line, you're on the air. Hi.
 
 [00:34:15] Caller 13:  
 Yeah, Art?
@@ -1654,7 +1672,13 @@ Well, I have not been to him myself. I have a couple of good friends who have be
 Well, tell me something about this, John of God. What are the claims that are made, and what's proof?
 
 [01:45:36] Claude Swanson:  
-There are about 3,000 people every day that he treats. They line up outside his little casa, his little building or set of buildings in his town, 100 miles from Brasilia, and about 3,000 people go through there every day, and a lot of them, a large number, are healed or claim that they're healed, and he charges nothing. There's a variety of some are jetsetters from Europe and from America. Shirley MacLaine went there when she had cancer, and he supposedly cured her. There are peasants from Brazil who you know walk there or they take the buses there, and there's a book by a man named Pellegrino-Estrich that is probably one of the best books in English about the cases that - he's very, very famous, of course, in Brazil.
+There are about 3,000 people every day that he treats. They line up outside his little casa, his little building or set of buildings in his town, 100 miles from Brasilia, and about 3,000 people go through there every day, and a lot of them, a large number, are healed or claim that they're healed, and he charges nothing. There's a variety of some are jetsetters from Europe and from America. Shirley MacLaine went there when she had cancer.
+
+[01:46:05] Art Bell:  
+Mm-hmm.
+
+[01:46:06] Claude Swanson:  
+And he supposedly cured her. There are peasants from Brazil who you know walk there or they take the buses there, and there's a book by a man named Pellegrino-Estrich that is probably one of the best books in English about the cases that - he's very, very famous, of course, in Brazil.
 
 [01:46:28] Art Bell:  
 Well, worldwide, apparently.

@@ -210,7 +210,7 @@ It's coming to me because my relationship with God and the universe. He has made
 Yes.
 
 [00:14:55] Louis Turi:  
-People in teaching. My gift is to be able to see past the physical manifestation, and you are now asking how the sun can cross the window without breaking it, and how we can feel the warmth behind this window. This is past the rational thought, Art. It's very deep. That's why I'm a doctor of metaphysics. I've studied and I combine this with my own gift.
+People in teaching. My gift is to be able to see past the physical manifestation, and you are now asking me how the sun can cross the window without breaking it, and how we can feel the warmth behind this window. This is past the rational thought, Art. It's very deep. That's why I'm a doctor of metaphysics. I've studied and I combine this with my own gift.
 
 [00:15:16] Art Bell:  
 Doctor, I don't have - I cannot make predictions. I don't do them, but I have said lately to my audience that the psychic hairs on the back of my neck are standing straight up. It feels like a very strange time is coming, is close.
@@ -295,10 +295,10 @@ Okay. We have been since the beginning of time, including California, suffering 
 But you have to remember also that we kept record of these earthquakes for less than 100 years. Millions of years have elapsed before then, and how many earthquakes that haven't been reported? So the energy will not be worse than what it is. It has always been always been from a 3.5 to 8.2 maximum. It's not going to go higher than that. And those dates I'm giving you have the potential of being from a 4.5 to obviously a 6.5 earthquake.
 
 [00:21:24] Art Bell:  
-4.5 to 6.5. That's
+4.5 to 6.5.
 
 [00:21:26] Louis Turi:  
-Correct.
+That's correct.
 
 [00:21:27] Art Bell:  
 All right.
@@ -1254,10 +1254,10 @@ Well, he has found a large new split. That's what he's saying, and we just wante
 [01:08:36] Louis Turi:  
 I would not be surprised. Now I understand a little bit more the question, especially with all these chemicals thrown in the atmosphere and the ozone layer. So we are done to affect and to upset Mother Nature, but they are to the point of producing dramatical things. I don't believe it.
 
-You know, nature when she decides to get rid of us, she's like a dog when she scratches herself. Well, like fleas, we out of here. As simple as that. Like we have done with many disappeared civilizations, the Atlanteans and so forth. This is part of history. Nature is strong enough to take care of herself, and I don't think we should be worried too much about such a drastic change.
+You know, nature when she decides to get rid of us, she's like a dog when she scratches herself. Well, like fleas, we out of here. As simple as that. Like we have done with many disappeared civilizations, the Atlanteans and so forth. This is part of history. Nature is strong enough to take care of herself, and I don't think we should be worried too much about such a drastic change, of course.
 
 [01:09:15] Art Bell:  
-And so we should think of ourselves like fleas on a dog's hide?
+Well, we- and so we should think of ourselves like fleas on a dog's hide?
 
 [01:09:19] Louis Turi:  
 That's all we are. When you look at it, if there is a volcano that blows up next to you, what are you? History.

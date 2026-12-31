@@ -218,7 +218,13 @@ And you know, I looked at it and I go, whoa, you know, incredible. I didn't real
 Sure.
 
 [00:18:59] Frances Emma Barwood:  
-And as I was walking over there with another council member, member, this TV crew from Extra, jumped out and said, "Excuse me, but how come nobody from the city will talk to us?" And I said, "What are you talking about?" And he said, "Well, nobody will talk to us." And I said, "What do you want to know?" And she said, "Well, you know, there were the lights that were over Phoenix on March 13th, and everyone we've talked to said they don't want to talk about it. They're not investigating, and then and not investigating, and they're not interested." I said, well, I thought it was being investigated. And she said, no, it wasn't. And I said, well, I'll ask. So I went into policy session, and that's our only televised session. And I, you know, sat down, and we get a little blip in the beginning of the session that we're allowed to ask any question on anything.
+And as I was walking over there with another council member, member, this TV crew from Extra, jumped out and said, "Excuse me, but how come nobody from the city will talk to us?" And I said, "What are you talking about?" And he said, "Well, nobody will talk to us." And I said, "What do you want to know?" And she said, "Well, you know, there were the lights that were over Phoenix on March 13th, and everyone we've talked to said they don't want to talk about it. They're not investigating, and then and not investigating, and they're not interested." I said, well, I thought it was being investigated. And she said, no, it wasn't. And I said, well, I'll ask. So I went into policy session.
+
+[00:19:39] Art Bell:  
+Uh-huh.
+
+[00:19:39] Frances Emma Barwood:  
+And that's our only televised session. And I, you know, sat down, and we get a little blip in the beginning of the session that we're allowed to ask any question on anything.
 
 [00:19:50] Art Bell:  
 All right, I want to hear exactly what you asked, but we're at the bottom of the hour, so hang tight, and we'll be back to you. Absolutely fascinating. Councilwoman Frances Barwood from Phoenix is my guest. We'll be right back.

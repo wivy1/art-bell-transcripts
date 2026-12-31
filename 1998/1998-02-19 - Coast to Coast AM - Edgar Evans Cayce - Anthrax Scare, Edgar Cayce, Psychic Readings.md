@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
 
 [00:01:54] Art Bell:  
-Once again, here I am. Good morning. Coming up in a moment is Edgar E. Cayce, the son of that's right, the son of Edgar Cayce, the sleeping prophet. So much to talk with him about. We will continue through the evening to monitor the anthrax story. We're getting additional information, and as we get it to you, we will get it on the air. So if you monitor here, you're not going to lose out at all. And now a very unusual opportunity to interview Edgar E. Cayce. He is the son of Gertrude and Edgar Cayce, who you may know as the Sleeping Prophet, was born in Selma, Alabama, February 9th, 1918. Lives now in Virginia Beach, Virginia, graduated from Duke University in 1939 with a B.S. in E.E. Oh my! Employed in 1940 by Virginia Power as an engineer. Has military service. Went to Officer Candidate School in Signal Corps. I can see we're going out a lot in common. Was a captain in the Air Force. Post war, returned to work with Virginia Power, which is now Dominion Resources, and retired in 1983 after 43 years of service. He has two children. He is a registered professional engineer in Virginia. Member of the First Presbyterian Church of Virginia Beach, and many more organizations. His published works include Edgar Cayce on Atlantis, The Outer Limits of Edgar Cayce's Power, and The Mysteries of Atlantis Revisited. Here is Edgar E. Cayce. Edgar, welcome to the program.
+Once again, here I am. Good morning. Coming up in a moment is Edgar E. Cayce, the son of that's right, the son of Edgar Cayce, the sleeping prophet. So much to talk with him about. We will continue through the evening to monitor the anthrax story. We're getting additional information, and as we get it to you, we will get it on the air. So if you monitor here, you're not going to lose out at all. And now a very unusual opportunity to interview Edgar E. Cayce. He is the son of Gertrude and Edgar Cayce, who you may know as the Sleeping Prophet, was born in Selma, Alabama, February 9th, 1918. Lives now in Virginia Beach, Virginia, graduated from Duke University in 1939 with a B.S. in E.E. Oh my! Employed in 1940 by Virginia Power as an engineer. Has military service. Went to Officer Candidate School in Signal Corps. I can see we're going to have a lot in common. Was a captain in the Air Force. Post war, returned to work with Virginia Power, which is now Dominion Resources, and retired in 1983 after 43 years of service. He has two children. He is a registered professional engineer in Virginia. Member of the First Presbyterian Church of Virginia Beach, and many more organizations. His published works include Edgar Cayce on Atlantis, The Outer Limits of Edgar Cayce's Power, and The Mysteries of Atlantis Revisited. Here is Edgar E. Cayce. Edgar, welcome to the program.
 
 [00:04:10] Edgar Evans Cayce:  
 Thank you, Art.
@@ -104,10 +104,16 @@ He did diagnosis, and he sugges-
 14,000 of them, Edgar.
 
 [00:09:51] Edgar Evans Cayce:  
-Over 14,000. I think it's 14,470-something or something like that. There are copies of these readings at the Association for Research and Enlightenment in Virginia Beach, with the doctor's reports and the patient's reports. And of course, the people who didn't follow them didn't get any results. If people followed them halfway, they got halfway results. And if they followed them in detail, they got excellent results.
+Over 14,000. I think it's 14,470-something or something like that. There are copies of these readings at the Association for Research and Enlightenment in Virginia Beach, with the doctor's reports and the patient's reports. And of course, the people who didn't follow them didn't get any results. If people followed them halfway, they got halfway results. And if they followed them in detail, they got excellent results. Sometimes-
 
 [00:10:14] Art Bell:  
-By that you mean the diagnosis. Diagnosis, right? And then your father would recommend to them a course of action.
+By that you mean the diagnosis.
+
+[00:10:17] Edgar Evans Cayce:  
+Diagnosis, right.
+
+[00:10:18] Art Bell:  
+And then your father would recommend to them a course of action?
 
 [00:10:22] Edgar Evans Cayce:  
 That's right. He would suggest the course of treatment. It varied. Some, you know, that was the thing. He didn't stick to any one particular thing. I mean, sometimes he would recommend operations. Sometimes he would recommend a diet. Sometimes even osteopathic chiropractic treatments, which didn't sit well with the medical doctors. But sometimes he would describe compounds or herbs that he would give the formula for to make it up.
@@ -131,10 +137,10 @@ Right.
 Well, the stars didn't have as much effect on anybody's life as his previous lifetimes. And he proceeded to describe this person's previous lifetimes and the effect it had on his present life. Now, and when he woke up and heard what he'd said, he was as astounded as anyone else because he didn't know anything about reincarnation or karma. He didn't realize that many people in the world believed in it, and that he always said if he ever gave a reading that hurt anyone, he'd never give another. But he never did, and some of the life readings seemed a vocational guidance reading seemed as helpful as some of his physical readings.
 
 [00:12:31] Art Bell:  
-Did he get any information on who he had been in a previous life?
+Did he get any information on who he had been in a previous life? How much?
 
 [00:12:38] Edgar Evans Cayce:  
-How much? God said he did. It was a long time ago, and it was several previous lifetimes. I don't remember all the details of that. Now you can. There's a book been a recent book been written about it. I think that mentioned some of his previous incarnations.
+Yes, I understand he did. It was a long time ago, and it was several previous lifetimes. I don't remember all the details of that. Now you can. There's a book been a recent book been written about it. I think that mentioned some of his previous incarnations.
 
 [00:12:56] Art Bell:  
 When did you become aware? How old were you when you realized your dad was different?
@@ -152,7 +158,13 @@ But I, you know, I guess the first real vivid experience I had with it was a rea
 And what did you do for it?
 
 [00:14:07] Edgar Evans Cayce:  
-Well, it was a number of things. To it was fluids to wash it with. I think it was Unguentine at that time. Was one of the for that preparation to put on it for a very severe burn, and as it began to heal later, the skin grew across so I couldn't straighten out my leg. And then he told me what to rub on it, what to do to straighten it out.
+Well, it was a number of things. To it was fluids to wash it with. I think it was Unguentine at that time was one of the-
+
+[00:14:15] Art Bell:  
+Uh-huh.
+
+[00:14:15] Edgar Evans Cayce:  
+For that preparation to put on it for a very severe burn, and as it began to heal later, the skin grew across so I couldn't straighten out my leg. And then he told me what to rub on it, what to do to straighten it out.
 
 [00:14:28] Art Bell:  
 Wow!
@@ -598,7 +610,13 @@ Yes, and that just you know, you could suggest ways to make them comfortable, bu
 Did your father ever tell you, Mr. Cayce, where he thought his power came from?
 
 [00:52:18] Edgar Evans Cayce:  
-I don't think he knew. He had life readings on himself that said it was developed in a former life, in former lives. I think the sources that we talked about a few minutes ago. I think they apply, and I think he probably used a number of them. The rest of that chapter had on the nature of psychic perception in the book had some reasons for why sometimes they work better on others. The fact that the attitudes and the purposes and the reasons for the reading seem to affect it. I know for a fact if Edgar Cayce were physically ill, or if he had a bad cold, or if he had a stomachache, if he had the flu, you know, if he were emotionally upset about something, that he didn't get as good a reading as he would when he was perfectly healthy. So certainly his physical health did affect the accuracy of some of the readings. I think the there's such a thing. I guess you could call it psychic static. That you know sometimes you don't always get perfect radio or perfect television reception. You know, thunderstorm, a leaking ignition on a car, right? Transmission line or something that bothers the reception. I think is maybe a psychic static like that. In other words, the purposes of the reading. Dad wanted to help people. If you had a woman with a child who wanted to get well, was sick. The woman wants the child to get well. The child wants to get well. Edgar Cayce wants to help the child get well. Usually there's a sort of empathy between them that is conducive to a very good reading.
+I don't think he knew. He had life readings on himself that said it was developed in a former life, in former lives. I think the sources that we talked about a few minutes ago. I think they apply, and I think he probably used a number of them. The rest of that chapter had on the nature of psychic perception in the book had some reasons for why sometimes they work better on others. The fact that the attitudes and the purposes and the reasons for the reading seem to affect it. I know for a fact if Edgar Cayce were physically ill, or if he had a bad cold, or if he had a stomachache, if he had the flu, you know, if he were emotionally upset about something, that he didn't get as good a reading as he would when he was perfectly healthy. So certainly his physical health did affect the accuracy of some of the readings. I think the there's such a thing. I guess you could call it psychic static. That you know sometimes you don't always get perfect radio or perfect television reception. You know, thunderstorm, a leaking ignition on a car,
+
+[00:53:22] Art Bell:  
+Right.
+
+[00:53:22] Edgar Evans Cayce:  
+Transmission line or something that bothers the reception. I think is maybe a psychic static like that. In other words, the purposes of the reading. Dad wanted to help people. If you had a woman with a child who wanted to get well, was sick. The woman wants the child to get well. The child wants to get well. Edgar Cayce wants to help the child get well. Usually there's a sort of empathy between them that is conducive to a very good reading.
 
 [00:53:48] Art Bell:  
 All right.

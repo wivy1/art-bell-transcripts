@@ -170,7 +170,13 @@ Well, yeah. The longer the pinwheel spun, with her fingertip touching my fingert
 Perhaps it sort of caused your body to reject all the poisons that were somehow within it?
 
 [00:33:00] Caller 2:  
-Well, now you never know. But I asked her what her name was, and you're going to love this. She said her name is Tomorrow.
+Well, now -
+
+[00:33:01] Art Bell:  
+Just speculating.
+
+[00:33:02] Caller 2:  
+You never know. But I asked her what her name was, and you're going to love this. She said her name is Tomorrow.
 
 [00:33:11] Art Bell:  
 Tomorrow?
@@ -194,7 +200,7 @@ I went to your website, Coast to Coast, and I saw your picture there. I just see
 Well, I think that is absolutely correct. Yes.
 
 [00:35:20] Caller 3:  
-Yeah. Heck, good for you. Well, I called basically a follow-up. I talked to you many months ago, and you know how they say, like, if lies told long enough, people start to believe it. Well, we've heard this many, many, many times that there's a shortage of oil. There's a shortage of oil. We've all heard that saying that when the cat's away, the mice will play. Now we have. See, I'm not one of those guys who are like liberal or whatever. You know, I don't support - you know, Democrats, I think, are stupid. Republicans, I think, are thieves. So I'm not one of those Democrats. But -
+Yeah. Heck, good for you. Well, I called basically a follow-up. I talked to you many months ago, and you know how they say, like, if lies told long enough, people start to believe it. Well, we've heard this many, many, many times that there's a shortage of oil. There's a shortage of oil. We've all heard that saying that when the cat's away, the mice will play. Now we have. See, I'm not one of those guys who are like liberal or whatever. You know, I don't support both, but, you know, Democrats, I think, are stupid. Republicans, I think, are thieves. So I'm not one of those Democrats. But -
 
 [00:35:52] Art Bell:  
 I'm sorry, Democrats are stupid and Republicans are what?
@@ -281,7 +287,13 @@ Or you use a large this large reflector, and you simply use regular old solar pa
 Why is this such an outlandishly wild idea? In other words, it seems I don't know. It seems so reasonable to do that, and not exactly so hard to think up.
 
 [00:45:47] John C. Mankins:  
-Yeah, it's well. There have been advanced studies on lots of things for years and years, and this one has been studied in the past. But you have to remember, it takes a long time for an idea to go from the drawing board to deep space. I can remember back in the mid-'80s, so 20 years ago, when the technologies were being set for the Cassini mission, which is out at Saturn, not at Jupiter, but it was 20 years ago. Those were being set. The real innovations in these large lightweight concentrators was only in the mid-'90s, and so these missions, the outer planet missions that use the plutonium reactors, these without reactors, they're radio thermal isotope generators, RTGs. The concepts for those all came about years and years before these large concentrators were matured or were valid for space use.
+Yeah, it's well. There have been advanced studies on lots of things for years and years, and this one has been studied in the past. But you have to remember, it takes a long time for an idea to go from the drawing board to deep space. I can remember back in the mid-'80s, so 20 years ago, when the technologies were being set for the Cassini mission, which is out at Saturn, not at Jupiter, but it was 20 years ago. Those were being set. The real innovations in these large lightweight concentrators was only in the mid-'90s.
+
+[00:46:21] Art Bell:  
+Mm-hmm.
+
+[00:46:22] John C. Mankins:  
+And so these missions, the outer planet missions that use the plutonium reactors, these without reactors, they're radio thermal isotope generators, RTGs. The concepts for those all came about years and years before these large concentrators were matured or were valid for space use.
 
 [00:46:46] Art Bell:  
 Well, do you agree that we have an energy problem?

@@ -333,7 +333,7 @@ This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, hom
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:59] Art Bell:  
-See, it's all it takes is music like this to put me back in a better mood. I really had a very frustrating day, and now I have a caller who says he's got a meteorite in a swimming pool, and will trade it for a Tickle Me Elmo doll. I think he's got other rocks as well, not in his pool. This administration, Art has consistently advocated abortion of every kind. Clinton today said that he morally and spiritually opposed cloning. In both cases, it's an opposition to the creation of life, and in the case of abortion, it's literally advocating the destruction of human life. That's something to wonder about, isn't it? Caller has a factor, rather has a point. Charlie in Houston, thanks, Charlie. First-time caller line, you're on the air. Hi.
+See, it's all it takes is music like this to put me back in a better mood. I really had a very frustrating day, and now I have a caller who says he's got a meteorite in a swimming pool, and will trade it for a Tickle Me Elmo doll. I think he's got other rocks as well, not in his pool. This administration, Art has consistently advocated abortion of every kind. Clinton today said that he morally and spiritually opposed cloning. In both cases, it's an opposition to the creation of life, and in the case of abortion, it's literally advocating the destruction of human life. That's something to wonder about, isn't it? Caller has a-faxer, rather, has a point. It's Charlie in Houston, thanks, Charlie. First-time caller line, you're on the air. Hi.
 
 [00:21:55] Caller 4 (Mark):  
 Hi, Art. This is Mark from Nashville, Tennessee.
@@ -2070,10 +2070,10 @@ And there is tangible evidence still here, other than my implant.
 Like what?
 
 [01:39:40] Caller 29 (Nancy):  
-A homing device that I was looking for, and then this other family found it, and I thought I was looking for a triangle. And I thought I flubbed my mission because someone else found it on the other side of the river, and it became the mysterious death ball.
+A homing device that I was looking for, and then this other family found it, and I thought I was looking for a triangle. And I thought I flubbed my mission because someone else found it on the other side of the river, and it became the mysterious death ball, which-
 
 [01:39:58] Art Bell:  
-Well, now now you're starting to lose me a little bit. I think you're skipping through too much of the story or something.
+Well, now you're starting to lose me a little bit. I think you're skipping through too much of the story or something.
 
 [01:40:03] Caller 29 (Nancy):  
 There's too much information,
@@ -3896,7 +3896,7 @@ Yeah. Yeah.
 Well, I'm not sure that enhances your case, but.
 
 [02:34:43] Caller 51:  
-Well, it is really because I got a lot of Viking blood in me and Scotch and German blood. I'm, you know, pretty strong dude. You know, and just the thing a guy's chick would be looking for.
+Well, it is really because I got a lot of Viking blood in me and Scotch and German blood. I'm, you know, pretty strong dude. You know, and just the thing a goddess chick would be looking for.
 
 [02:34:54] Art Bell:  
 Viking on a bike.
@@ -3986,10 +3986,16 @@ Again in January '97.
 Well, now see, right away I wonder about it. How well circulated could it be? Because I just found out about it today. I mean, well, now yesterday, and she reported on it back in November.
 
 [02:37:36] Caller 54:  
-Well, he's done a lot of work in California on the EPA Log Check II program out here, and that's where most of her work has been in California. Well,
+Well, she's done a lot of work in California on the EPA Smog Check II program out here.
+
+[02:37:44] Art Bell:  
+Mm-hmm.
+
+[02:37:45] Caller 54:  
+And that's where most of her work has been in California. But-
 
 [02:37:48] Art Bell:  
-How does she get from that to Art Bell's in the Trilateral Commission?
+Well, how does she get from that to Art Bell's in the Trilateral Commission?
 
 [02:37:52] Caller 54:  
 Well, every month she comes out with new stuff, and-

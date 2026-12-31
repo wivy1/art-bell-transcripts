@@ -794,7 +794,7 @@ We're talking about 26, 27.
 26 or 27.
 
 [01:24:33] Emily Lau Wai-hing:  
-And then our staff, all those people who have worked for us, worked with us, the volunteers, all these people could be tainted in the eyes of Beijing.
+And then our staff, all those people who have worked for us, worked with us, the volunteers, all these people could be tainted in the eyes of Peking.
 
 [01:24:45] Art Bell:  
 I'm sure that's true, and in the eyes of any potential employer in the private sector, if that's what it's going to be. All right, maybe time for one last question. Our wild card line: you're on the air with Emily Lau in Hong Kong. Hello.

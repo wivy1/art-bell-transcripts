@@ -215,10 +215,10 @@ Dark energy, yes.
 Okay, dark energy. But I did know, and and I did know about, you know, the energy that exists around us. But I had no one to talk to about it. I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
 
 [00:17:08] Art Bell:  
-We have very little time here. Okay,
+We have very little time here, so-
 
-[00:17:11] Caller 2 (Russ):  
-If if you if you if you're under water, all right, and if you go to the depths of water, what happens to a can? It gets crushed. Okay, now let's say space. Space is like that water. Earth is under the water, say, because of the massness of space. The, the-
+[00:17:10] Caller 2 (Russ):  
+Okay. If you're under water, all right, and if you go to the depths of water, what happens to a can? It gets crushed. Okay, now let's say space. Space is like that water. Earth is under the water, say, because of the massness of space. The, the-
 
 [00:17:31] Art Bell:  
 All right, you're not going to get anywhere fast enough for us.
@@ -1927,8 +1927,11 @@ Well, I know it does. I interview the people who do this, so I know, and so you'
 [01:50:51] Clif High:  
 Well, it may be then that we're limited to that's the tuning on our receivers, our antennas, and we just may have to figure out a new way to tune them.
 
+[01:50:59] Art Bell:  
+Huh.
+
 [01:50:59] Clif High:  
-It may be that we could do that with the computers.
+May be that we could do that with the computers.
 
 [01:51:01] Art Bell:  
 It would be my opinion that you're just getting what's out there.
@@ -2444,13 +2447,19 @@ That's correct.
 Why?
 
 [02:34:35] Clif High:  
-Matter of poverty, though.
+It's a matter of poverty, though.
 
 [02:34:36] Art Bell:  
 It's poverty.
 
 [02:34:38] Clif High:  
-Yes, these are very expensive to do, and they're extremely time consuming.
+Yes, these are very expensive to do, and they're
+
+[02:34:41] Art Bell:  
+Yes.
+
+[02:34:41] Clif High:  
+extremely time consuming.
 
 [02:34:42] Art Bell:  
 This would be a tool that a government could use against terrorism, obviously, right?
@@ -2546,10 +2555,22 @@ Oh, you have no idea. Clif is a vegetarian, and until recently, I ate a lot of b
 Oh my God!
 
 [02:39:54] George Ure:  
-And yeah, but but you know, and that's what good collegial exchange is about. I mean, you know, if Clif comes out with something that I think is nuts, I don't have any problem telling him, and he'll tell me more than more often than not. Many of my ideas are kind of out there too. But all of that said, we're still both of us sitting back, looking at the spread spectrum signal, kind of like Contact, and going, "Huh? What can we do with this?"
+And yeah, but but you know, and that's what good collegial exchange is about. I mean, you know, if Clif comes out with something that I think is nuts, I don't have any problem telling him, and he'll tell me more than more often than not. Many of my ideas are kind of out there too. But all of that said, we're still both of us sitting back, looking at the spread spectrum signal,
+
+[02:40:18] Art Bell:  
+Yeah.
+
+[02:40:18] George Ure:  
+kind of like Contact, and going, "Huh? What can we do with this?"
 
 [02:40:21] Art Bell:  
-Yeah, that's kind of like Contact after Jody got the signal. There wasn't that close. Yeah,
+Yeah, that's kind of like Contact after Jody got the signal. There it was in the headphones.
+
+[02:40:25] George Ure:  
+Yeah, exactly.
+
+[02:40:26] Art Bell:  
+Yeah.
 
 [02:40:27] George Ure:  
 Exactly. And we're looking at it, going, "Well, what's what would be the right thing to do?" And you know, frankly, I think our what we have agreed to.

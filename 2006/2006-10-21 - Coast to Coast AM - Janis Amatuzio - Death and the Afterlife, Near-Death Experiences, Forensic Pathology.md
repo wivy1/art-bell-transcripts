@@ -150,7 +150,13 @@ Yeah, well, good for you, man. I've loved listening to you for about I guess 17 
 All right, buddy. Thank you. Thank you very much. I wish people would stop doing that. I don't wish to be called a legend in my own time, even though that alludes to the fact that I'm still here, nor an icon. Nor do I enjoy hearing, "I've been listening to you since I was a baby," or "My children told me about you, and now I'm retired, and I'm, you know, listening." That kind of thing. While I appreciate the fact that you listen, try and not put me in that category if you can. Let's go to a wild card line and say hello there in Gainesville, Florida. You're on the air.
 
 [00:16:03] Caller 3:  
-Good afternoon, good evening. On doesn't matter, sir. This is a it's a miracle getting through to you. I have about 19 miracles that I wanted to send you, email or snail mail, but two in particular. I was hit by a car when I was four years old, and back in 1951, every car had these big cattle catcher bumper guards. As I reached down for a ball, it hit me like between my shoulder and head, and the car never hit its brakes until after I hit it. I mean, hit it hit me, and like I was dragged for 30, 35 feet. I mean, the skid marks, and I went out and came back, woke up on the curb, and I mean that was a miracle in itself that I survived through that.
+Good mor- good afternoon, good evening.
+
+[00:16:07] Art Bell:  
+Doesn't matter, sir.
+
+[00:16:08] Caller 3:  
+Art, this is a - it's a miracle getting through to you. I have about 19 miracles that I wanted to send you, email or snail mail, but two in particular. I was hit by a car when I was four years old, and back in 1951, every car had these big cattle catcher bumper guards. As I reached down for a ball, it hit me like between my shoulder and head, and the car never hit its brakes until after I hit it. I mean, hit it hit me, and like I was dragged for 30, 35 feet. I mean, the skid marks, and I went out and came back, woke up on the curb, and I mean that was a miracle in itself that I survived through that.
 
 [00:16:52] Art Bell:  
 I would say -
@@ -267,7 +273,7 @@ Well, in referencing the movie, when I talk about what I was referring to, Kevin
 That seems to be in the mind of- it seems to be in the mind of many, sir. Most of the responses yesterday included sexual matters and money.
 
 [00:25:15] Caller 6 (Mike):  
-Yeah, what you my thing about that? That's the great responsibility that would be required of such a thing, because I one of yesterday's one of the callers mentioned about well, if we develop it, terrorists will develop it. And my
+Mm-hmm. Yeah, what you - my thing about that, that's the great responsibility that would be required of such a thing, because I one of yesterday's one of the callers mentioned about well, if we develop it, terrorists will develop it. And my
 
 [00:25:33] Art Bell:  
 Actually, I'm the one who mentioned that.
@@ -1309,7 +1315,7 @@ All right. Well, that's as good a theory as anybody else's, sir. Do you have any
 Well, my question is actually, you know, once, you know, if there is this other side, can we use it to our ability here and now? Like, yeah. Can we use our messages? Can I've, you know, my mother passed away three years ago, and you know, I've seen, you know, animals or doves. You hear Sylvia Browne talking about, you know, representations of all these, you know, symbols that go throughout our lives, and can we use these and actually, you know, can they be enlightening? Can they be life changing? Can they help us prevent previous tragedies, learn from history or whatnot?
 
 [02:17:16] Janis Amatuzio:  
-You would think that you and I had planned that question. That is the subject of my second book, which just came out two weeks ago. It's called Beyond Knowing: Mysteries and Messages of Death and Life, and it's really about taking these experiences, looking at the insights, kind of the hidden wisdoms in them, and applying them to our lives. I mean, the knowledge that we already know this, the importance of trusting ourselves, the importance of realizing the energetic aspects, our ability to sense energy and to perceive our loved ones, the profound reassurance that there's no reason to fear and that all is well. I have a sense that these insights have the power to reshape our thoughts and our beliefs, and help lead us to a more meaningful, richer experience of life. I think that the most important thing we can do is to learn from these experiences. And I don't say in the book how this would change your life. I just say, you know, you know, and when you know, that changes everything. Because what?
+You would think that you and I had planned that question. That is the subject of my second book, which just came out two weeks ago. It's called Beyond Knowing: Mysteries and Messages of Death and Life, and it's really about taking these experiences, looking at the insights, kind of the hidden wisdoms in them, and applying them to our lives. I mean, the knowledge that we already know this, the importance of trusting ourselves, the importance of realizing the energetic aspects, our ability to sense energy and to perceive our loved ones, the profound reassurance that there's no reason to fear and that all is well. I have a sense that these insights have the power to reshape our thoughts and our beliefs, and help lead us to a more meaningful, richer experience of life. I think that the most important thing we can do is to learn from these experiences. And I don't say in the book how this would change your life. I just say, you know, you know, and when you know, that changes everything. Because what you know -
 
 [02:18:31] Art Bell:  
 Okay. The title of your most recent book again is
@@ -1330,7 +1336,7 @@ There you have it. All right, Doctor, hold tight. We're at the bottom of the hou
 I think it is normal for anybody who is examining their lives. Was it Benjamin Franklin? He said, "The unexamined life is not worth living." I might have the author wrong on that, but you told me you're an experiencer, and awareness I feel is one of those, you know, footsteps to mastery. Awareness is really experience plus knowledge, and I would say that once we begin to review and become aware of who we were being and what we did, I think that's how we choose to live grand lives, because it's only when we can see what works and what doesn't that we progress, and I think it's marvelous. I think it's absolutely marvelous, and I don't know how many people actually do that.
 
 [02:21:51] Art Bell:  
-I don't either. And I guess that's kind of why I said it, because maybe I want to know. I want to know if it's kind of a natural process as you approach the autumn, or you're in the autumn part of your life. You know, people we know who have experienced clinical death have this instant life review, although it may not seem instant to them because I think time is irrelevant. But as we age, I think there is a natural, or at least for some of us, there is a natural tendency to begin a review of both the good and the bad, the regrets and the good times. A wild card line four, you're on the air with Dr. Janis Amatuzio. Hello.
+I don't either. And I guess that's kind of why I said it, because maybe I want to know. I want to know if it's kind of a natural process as you approach the autumn, or you're in the autumn part of your life. You know, people we know who have experienced clinical death have this instant life review, although it may not seem instant to them because I think time is irrelevant. But as we age, I think there is a natural, or at least for some of us, there is a natural tendency to begin a review of both the good and the bad, the regrets and the good times. A wild card line four, you're on the air with Dr. Janis Amatuzio. Hi. Hello.
 
 [02:22:31] Caller 17 (Kathy):  
 Is this Wildline?
@@ -1339,7 +1345,7 @@ Is this Wildline?
 Yes.
 
 [02:22:33] Caller 17 (Kathy):  
-Wildline. Oh, this is Kathy. I just have a quick thing that I have never heard anybody speak about before. But I didn't have a near-death experience, but I had a halfway one.
+Wild card. Oh, this is Kathy. I just have a quick thing that I have never heard anybody speak about before. But I didn't have a near-death experience, but I had a halfway one.
 
 [02:22:46] Janis Amatuzio:  
 Wow.
@@ -1509,14 +1515,11 @@ Hi.
 [02:32:22] Janis Amatuzio:  
 Hello.
 
-[02:32:23] Caller 20:  
-Hi.
-
 [02:32:23] Art Bell:  
 Hi.
 
-[02:32:24] Caller 20:  
-I am blind woman, but I had a so far I have a lot of experience. I was visiting my kids, and my daughter she set alarm like a 6:30, and I woke up and suddenly lady standing right in front of me in the white dress and all that stuff, and I said, "Are you an angel?" I said yes. I mean no, she didn't say nothing, but she smiles like a peaceful smile, but her face is kind of having a lot of pain or something, so I used angel and she smiled at me, and she trying to say something, and my daughter she got up and closed the door and suddenly she just disappeared. So I told my daughter, I said, I just saw an angel. I'm blind. So anyway, when my mother died, and I had a dream. It was like an open field. It's like some open valley, and my mother was standing there. She had a white jacket and a blue skirt, and she's saying, "You gotta take care of yourself," and say, "Mom, where you going?" And I wanna give you a hug. And she said she backed off, and she said, "Now I gotta go." And I said, "Where are you going, Mom? Please come back and - come back!" And say, "I gotta go. You be take care of now." And I woke up; it was a dream.
+[02:32:23] Caller 20:  
+Hi. I am blind woman, but I had a so far I have a lot of experience. I was visiting my kids, and my daughter she set alarm like a 6:30, and I woke up and suddenly lady standing right in front of me in the white dress and all that stuff, and I said, "Are you an angel?" I said yes. I mean no, she didn't say nothing, but she smiles like a peaceful smile, but her face is kind of having a lot of pain or something, so I used angel and she smiled at me, and she trying to say something, and my daughter she got up and closed the door and suddenly she just disappeared. So I told my daughter, I said, I just saw an angel. I'm blind. So anyway, when my mother died, and I had a dream. It was like an open field. It's like some open valley, and my mother was standing there. She had a white jacket and a blue skirt, and she's saying, "You gotta take care of yourself," and say, "Mom, where you going?" And I wanna give you a hug. And she said she backed off, and she said, "Now I gotta go." And I said, "Where are you going, Mom? Please come back and - come back!" And say, "I gotta go. You be take care of now." And I woke up; it was a dream.
 
 [02:34:08] Art Bell:  
 No, maybe -
@@ -1567,7 +1570,7 @@ It might have been due to something else.
 Certainly, the autopsy would normally, particularly in a case like that, an autopsy. It seems to me would be done would reveal the cause of death. Correct?
 
 [02:37:10] Janis Amatuzio:  
-Yes. They would do toxicology, examine the heart, examine the brain, and you know, attempt to answer the question of what really happened. But that's quite an amazing story. I think everybody has some psychic ability, and when we pay attention to it, it works.
+Yeah. Yeah. They would do toxicology, examine the heart, examine the brain, and you know, attempt to answer the question of what really happened. But that's quite an amazing story. I think everybody has some psychic ability, and when we pay attention to it, it works.
 
 [02:37:31] Art Bell:  
 I absolutely agree with that. I'm not sure, doctor, about life after death. I'm still trying to make up my mind about that. I certainly hope that it is so. But with respect to the living human brain, no question whatsoever. We have abilities that we have not yet begun to explore. In my opinion,

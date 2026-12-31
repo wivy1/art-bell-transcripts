@@ -59,7 +59,19 @@ Correct. Correct. We the best we've gotten is a February 1990 document that we g
 And RFP stands for?
 
 [00:05:13] Clare Zickuhr (recording):  
-Request for a proposal. would be what what I would go out to the various people that might try to build this thing. It would be the meeting where they all got together and you know they picked some bidders and. And who? The bidders to do that kind of thing.
+Request for a proposal.
+
+[00:05:15] Linda Moulton Howe (recording):  
+Okay.
+
+[00:05:15] Clare Zickuhr (recording):  
+It would be what- what I would go out to the various people that might try to build this thing. It would be the meeting where they all got together and you know they picked some bidders and-
+
+[00:05:26] Linda Moulton Howe (recording):  
+And who-
+
+[00:05:27] Clare Zickuhr (recording):  
+Want the bidders to do that kind of thing.
 
 [00:05:28] Linda Moulton Howe (recording):  
 Who wrote that RFP and held the meeting?
@@ -86,16 +98,16 @@ Okay, that it could be used to knock things out of the sky.
 Yeah.
 
 [00:06:38] Linda Moulton Howe (recording):  
-And was this transmitter in your Alaska area built in one year between last spring and
+And was this transmitter in your Alaska area built in one year between last spring and now?
 
 [00:06:45] Clare Zickuhr (recording):  
 Yes, the antenna field. They started leveling that a year ago. You know, laying in gravel pad, flattening it, and all that sort of thing. The antenna substructures. I drove by them in August and took a sneak drive in there and looked at it. And when I was up that direction on vacation, and I have since seen air photos in a local news magazine from that area of more or less completed antenna field where they've got the actual crossed dipoles out there now.
 
 [00:07:25] Linda Moulton Howe (recording):  
-Now, how could they build all of this unless they were on some kind of land to begin with, without.
+Now, how could they build all of this unless they were on some kind of federal land to begin with, without giv-
 
 [00:07:32] Clare Zickuhr (recording):  
-They are. They are. That's an old over-the-horizon radar site that got shut down when you know the Berlin Wall came down. Now, truly, this project, in every way, shape, and form that I understand what it's doing, has Star Wars written all over it. You know, truly, you could have used a device very similar to this to project power into space to maybe power a giant laser beam to knock something else out. You know, there's the concepts of getting the energy up there. Seems fairly simple.
+Well, they are. They are. That's an old over-the-horizon radar site that got shut down when you know the Berlin Wall came down. Now, truly, this project, in every way, shape, and form that I understand what it's doing, has Star Wars written all over it. You know, truly, you could have used a device very similar to this to project power into space to maybe power a giant laser beam to knock something else out. You know, there's the concepts of getting the energy up there. Seems fairly simple.
 
 [00:08:13] Linda Moulton Howe (recording):  
 So this may have been a continuation of an SDI project, but renamed and reconfigured because we are supposed to be out of a cold war.
@@ -593,7 +605,7 @@ Hi. I just wanted to comment on the extraterrestrial aspect of the last caller.
 Yes.
 
 [01:05:08] Caller 5:  
-That Semyonc in the Zillmayr contact in Switzerland talked about a great event that occurred, where basically the magnetic fields of our solar system were disrupted, and there was a all the planets changed position. And this happened sometime between 12,000 BC and the best that I can tell around 2024 BC. And she also talks at the same time about a special relationship that we had with Saturn.
+That Semjase in the Billy Meier contact in Switzerland talked about a great event that occurred, where basically the magnetic fields of our solar system were disrupted, and there was a all the planets changed position. And this happened sometime between 12,000 BC and the best that I can tell around 2024 BC. And she also talks at the same time about a special relationship that we had with Saturn.
 
 [01:05:42] Dave Talbott:  
 Oh.
@@ -1001,16 +1013,16 @@ You see, there's an ancient mythical figure that I would call the warrior hero, 
 Now, why? Where did such a story come from? Well, I believe you can actually answer that by going to the earliest expressions of those myths, and you see that the myths originated in a spectacular celestial epoch. I mean, an epoch of celestial figures behaving in very specific ways. The planet Saturn is at the heart of that story. The planet Venus is intimately involved in that story, as I suggested earlier, and the planet Mars is, in fact, the most active figure of all, and which is why he populates the mythscape so dominantly in later times.
 
 [01:31:23] Art Bell:  
-All right. On the toll-free line, you're on the air with Dave Talbott. Good evening. Hello there. No, you're not. On the wildcard line, you're on the air with Dave Talbott. Hi. Hi,
+All right. On the toll-free line, you're on the air with Dave Talbott. Good evening. Hello there. No, you're not. On the wildcard line, you're on the air with Dave Talbott. Hi.
 
-[01:31:32] Caller 14:  
-I'm calling from San Diego.
+[01:31:33] Caller 14:  
+Hi, I'm calling from San Diego.
 
 [01:31:35] Art Bell:  
 Yes, sir.
 
 [01:31:35] Caller 14:  
-And I just wanted to repeat again about Sitchin.
+And I just wanted to restate again about Sitchin.
 
 [01:31:40] Art Bell:  
 Oh, did you call earlier, sir?
@@ -1197,10 +1209,10 @@ Oh sure, hold on.
 About primitive religions. Okay. Yes, go ahead now.
 
 [01:46:28] Caller 18:  
-I was curious that he had made a statement saying that primitive religions, and he cited Egyptian solar religions, saying that they were merely based on astronomical phenomena or myths associated with astronomical phenomena. And yet, in my studies, I've been taught that primitive religions really are based on the worship of nature or anthropomorphic. Yeah,
+I was curious that he had made a statement saying that primitive religions, and he cited Egyptian solar religions, saying that they were merely based on astronomical phenomena or myths associated with astronomical phenomena. And yet, in my studies, I've been taught that primitive religions really are based on the worship of nature or anthropomorphic.
 
 [01:46:50] Dave Talbott:  
-We have to distinguish here between primitive religions in the sense that I was using it and in the sense that you use it. You mean like modern primitive tribes and so on?
+Yeah, yeah, we- we have to distinguish here between primitive religions in the sense that I was using it and in the sense that you use it. You mean like modern primitive tribes and so on?
 
 [01:47:01] Art Bell:  
 Sounded like.

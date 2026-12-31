@@ -1618,10 +1618,10 @@ The macho factor being what it is. So I think that now it's pretty even. Now, in
 Yes.
 
 [02:34:21] Budd Hopkins:  
-That again is really all over the map. I mean, I have every kind of person you can imagine, every racial group, sexual alignments, whatever you want to mention, educational level, and so forth. It seems to be really very broadly distributed. So I don't know that there's anything that we've been able to see that would seem to boy favor one group.
+That again is really all over the map. I mean, I have every kind of person you can imagine, every racial group, sexual alignments, whatever you want to mention, educational level, and so forth. It seems to be really very broadly distributed. So I don't know that there's anything that we've been able to see that would seem to favor one group.
 
-[02:34:48] Art Bell:  
-Trying to get your hooks into this one way or the other is really rough, isn't it?
+[02:34:47] Art Bell:  
+Boy, trying to get your hooks into this one way or the other is really rough, isn't it?
 
 [02:34:52] Budd Hopkins:  
 Yes, it is. Well, it's because you know, as I say, we only know what we hear about, and of course, the majority. To give you an example, that the higher up the socio-economic scale a person might be, the less likely that person is to report these experiences to somebody because they have a lot at stake.

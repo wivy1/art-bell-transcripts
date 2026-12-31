@@ -491,16 +491,22 @@ Yes.
 And when we hired people from the Department of Defense, retired military people, et cetera, et cetera, and they came in with a top secret clearance. Their top secret clearance from DOD equals a secret clearance at Department of Energy.
 
 [00:39:19] Art Bell:  
-Oh, isn't that interesting? Isn't that interesting? I would think. Well, actually, that does make some sense, doesn't it? Because your ability to know things, everything's on a need-to-know basis, right? So it may well be that you're cleared to a top secret level for, you know, one particular function, but it doesn't mean you're cleared to know everything about everything that has that classification. So that it would be compartmentalized in that fashion does make some sense to me. West of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please.
+Oh, isn't that interesting? Isn't that interesting? I would think. Well, actually, that does make some sense, doesn't it? Because your ability to know things, everything's on a need-to-know basis, right? So it may well be that you're cleared to a top secret level for, you know, one particular function, but it doesn't mean you're cleared to know everything about everything that has that classification. So that it would be compartmentalized in that fashion does make some sense to me. West of the Rockies, you're on the air. Hello.
+
+[00:39:53] Caller 8 (Pete):  
+Hello?
+
+[00:39:54] Art Bell:  
+Hello. Turn your radio off, please.
 
 [00:39:56] Caller 8 (Pete):  
-Oh yeah. Geez. Okay. There's a delay there. I'm sorry, Art.
+Oh yeah. Geez. Okay. There's a delay there. I'm sorry, Art. Yeah, and-
 
 [00:39:59] Art Bell:  
 That's quite all right.
 
 [00:40:00] Caller 8 (Pete):  
-It's an honor to talk with you.
+What an honor to talk with you. You're-
 
 [00:40:01] Art Bell:  
 Thank you.
@@ -754,8 +760,14 @@ Exactly, and we need to build a highway. Basically, imagine how difficult it wou
 [00:59:32] Art Bell:  
 How about an elevator?
 
-[00:59:34] Charles Shults III:  
-Have you heard? Elevators, there are space elevators on the drawing board, and they've been around for ages, and they are a viable concept. And we are now developing materials that would make them a viable method to literally hoist something off the planet with a cable. And there are numerous designs that can do this. And I don't know if any of the listeners are familiar with such things as rotavators or skyhooks, but there are probably a half dozen really good designs that could be carried out, given slight advances in our material technologies.
+[00:59:32] Charles Shults III:  
+The expense-
+
+[00:59:34] Art Bell:  
+Have you heard-
+
+[00:59:35] Charles Shults III:  
+Well, an elevator's a- There are space elevators on the drawing board, and they've been around for ages, and they are a viable concept. And we are now developing materials that would make them a viable method to literally hoist something off the planet with a cable. And there are numerous designs that can do this. And I don't know if any of the listeners are familiar with such things as rotavators or skyhooks, but there are probably a half dozen really good designs that could be carried out, given slight advances in our material technologies.
 
 [01:00:05] Art Bell:  
 Well, I've had a couple of guys discussing nanotechnology who said that there is some technology in the nano world now that would apply to perhaps building a real space elevator. The whole...
@@ -865,8 +877,8 @@ You can't shoot any holes at all into it.
 [01:11:04] Charles Shults III:  
 Well, imagine if your collectors, and we're not talking about using solar cells as collectors, which are fragile and have a limited lifespan and efficiency.
 
-[01:11:12] Art Bell:  
-What are you talking about?
+[01:11:11] Art Bell:  
+Oh? What are you talking about?
 
 [01:11:12] Charles Shults III:  
 We, in other words, we would replace it with mirrors collectors, which are made of very thin plastic with an aluminum coating on it, such as Mylar, and we would use those mirrors to focus the collected sunlight on heat exchangers. Let's say a closed cycle steam turbine, a water boiler. That's a known, rock solid technology. It's dirt simple. The electronics is dirt simple, and it would take sunlight directly from a big collecting mirror and focus it on it. And if you shot holes in it, oh well, you got a couple of small holes in something the size of Manhattan.
@@ -1166,13 +1178,13 @@ Oh, a trilobite. Yes.
 Trilobite. I'm sorry. Trilobite. In fact, a collection of trilobites, and I don't know here, Sir Charles. I might just see. Well, I just might see rocks, or I don't know what I'm seeing. Convince me of otherwise.
 
 [01:39:00] Charles Shults III:  
-Well, first of all, many of us don't even know what a trilobite is.
+Well, first of all, many of us don't even know what a trilobite is. And very few people
 
 [01:39:03] Art Bell:  
 I'm one of those people.
 
 [01:39:05] Charles Shults III:  
-I've seen them. They lived typically between about 500 million and 200 million years ago on the Earth, and they became extinct. There were over 10,000 different species of trilobite, and they were a segmented animal with three lobes: a central lobe and a left and a right lobe.
+Have seen them. They lived typically between about 500 million and 200 million years ago on the Earth, and they became extinct. There were over 10,000 different species of trilobite, and they were a segmented animal with three lobes: a central lobe and a left and a right lobe.
 
 [01:39:21] Art Bell:  
 Right.
@@ -1986,10 +1998,16 @@ Ring, a ring, more or less, like a giant one of those, like in the '50s when the
 Pretty cool. I've got it, and I think he's got it too, Sir Charles. What about-
 
 [02:38:13] Charles Shults III:  
-Yes, I do. There'd be a major drawback to that, and that is the station that you had in orbit above the moon or located above the moon would move every time it pushed something. Action and reaction. So if you used it to thrust something, you would have to find some way of keeping that station that was doing the thrusting in place, and then you'd need another system to do that. So you're really best off by putting a series of linear launch rings or magnetic rings anchored to the moon to fire the device out into space. So you're not going.
+Yes, I do. There'd be a major drawback to that, and that is the station that you had in orbit above the moon or located above the moon would move every time it pushed something. Action and reaction. So if you used it to thrust something, you would have to find some way of keeping that station that was doing the thrusting in place, and then you'd need another system to do that. So you're really best off by putting a series of linear launch rings or magnetic rings anchored to the moon to fire the device out into space.
+
+[02:38:45] Art Bell:  
+So you like-
+
+[02:38:45] Charles Shults III:  
+You're not going to-
 
 [02:38:46] Art Bell:  
-You like the idea, though. The basic.
+You like the idea, though. The basic idea.
 
 [02:38:48] Charles Shults III:  
 It's a nice idea, but you're not going to gain anything by having a free-floating station doing it unless you're willing to keep moving that station back to where it belongs.
@@ -2076,7 +2094,13 @@ Yes, there should, and believe it or not, the budget that is devoted to a skywat
 Okay, well, your system could be used for anything, any sort of device. All right. Here's a question for you: How much notice are we likely to get of something big enough to be more or less a planet killer? How much notice would we have that something of that magnitude was headed at Earth? Any guesses?
 
 [02:44:09] Charles Shults III:  
-Well, right now it's anywhere between two years and a month. It depends on where we happen to be looking at a time. At the time.
+Well, right now it's anywhere between two years and a month. It depends on
+
+[02:44:12] Art Bell:  
+Uh-huh.
+
+[02:44:13] Charles Shults III:  
+Where we happen to be looking at the time.
 
 [02:44:15] Art Bell:  
 I see. So a month to two years' notice. Assuming the very best, and we had two years' full notice, are we now prepared to deflect whatever it would be?
@@ -2094,10 +2118,16 @@ That is within two years. Yes, we could. And I think you know that a pilot syste
 That sounds like such a good idea.
 
 [02:44:58] Charles Shults III:  
-It's a wonderful idea, and I'm wondering why it's not being done. And personally, I would love to work on a project such as that because I've got a lot of ideas about how to do it. Way we could take it.
+It's a wonderful idea, and I'm wondering why it's not being done. And personally, I would love to work on a project such as that because I've got a lot of ideas about
 
-[02:45:08] Art Bell:  
-First-time caller line, you're on the air with Sir Charles. Hello.
+[02:45:06] Art Bell:  
+How to do it?
+
+[02:45:06] Charles Shults III:  
+Which way we could take it.
+
+[02:45:07] Art Bell:  
+Mm-hmm. First-time caller line, you're on the air with Sir Charles. Hello.
 
 [02:45:11] Caller 19:  
 Yes, hello. I have a very strange kind of question, but I'm going to ask it anyway. And that question is, outside of atmospheric or environmental destruction, do we have the technology to so destabilize our planet as to lead to its destruction? And I guess I'm saying by somehow affecting its orbit, tearing it apart, making it blow up. I've had this debate ongoing.

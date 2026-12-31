@@ -1826,10 +1826,16 @@ Yeah, it is. Okay, well, I'm from the generation X, and I have to say that I act
 God, I'm glad you do.
 
 [02:22:47] Caller 4:  
-Yeah, I think I mean it's real down to earth, and I really get into that. I mean, all these like you were saying earlier, the people now. I mean, the videos are that's just what's ruling it. But I have a question. You were talking about where y'all were mentioning the Phoenix Lights, and Mr. Bell had a guest storm before. They said he could make the lights appear over Pahrump here.
+Yeah, I think I mean it's real down to earth, and I really get into that. I mean, all these like you were saying earlier, the people now. I mean, the videos are that's just what's ruling it. But I have a question. You were talking about where y'all were mentioning the Phoenix Lights, and Mr. Bell had a guest on before. They said he could make the lights appear over Pahrump here.
 
 [02:23:13] Art Bell:  
-Yes. Yes, and I'm still looking for them, unless the light show we just had last night was-I don't think it was.
+Yes.
+
+[02:23:13] Caller 4:  
+And-
+
+[02:23:14] Art Bell:  
+Yes, and I'm still looking for them, unless the light show we just had last night was-you know, I don't think it was.
 
 [02:23:22] Caller 4:  
 Yeah, me neither.
@@ -1874,7 +1880,7 @@ I'm looking at a book here called Top Secret UFO, and there was an instance that
 Yes,
 
 [02:24:46] Merle Haggard:  
-And there's a band member in my saxophone player that was actually there and actually saw this event. This they had something similar occur that was over the city less than four months after the bombings bombed Pearl Harbor. Here is enormous deal over Culver City in Los Angeles, and they shot 1,400 rounds of ammunition at it, and it's sound a like very similar description with the lights, in that way. And they fired at it for, I don't know, a couple of hours, and then just started to drop towards, I think, the east, and then sped away. You know.
+And there's a band member in my saxophone player that was actually there and actually saw this event. This they had something similar occur that was over the city less than four months after the bombings bombed Pearl Harbor. Here is enormous deal over Culver City in Los Angeles, and they shot 1,400 rounds of ammunition at it, and it's sound a like very similar description with the lights, in that way. And they fired at it for, I don't know, a couple of hours, and then just started to drift off towards, I think, the east, and then sped away. You know.
 
 [02:25:43] Art Bell:  
 Well, I vacillate between several theories regarding our government and UFOs. One is that they know exactly what they are, and are somehow have made some sort of the technology. And then on the other hand, I sometimes think that the slightest idea either what these things are and what they cannot explain they deny. So I don't know what the truth is, but it's one of the above.

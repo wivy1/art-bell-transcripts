@@ -37,16 +37,22 @@ No, no, yeah, he did predict that, but he made a secondary prediction. He said, 
 Hasn't happened, huh?
 
 [00:21:26] Caller 1:  
-Because that short period expired a long time ago. And I don't,
+Because that short period expired a long time ago. And this predic-
 
 [00:21:30] Art Bell:  
-I don't, I don't remember that one. But well, ask him about it.
+Okay, I don't remember that one, but I'll take your word for it.
 
-[00:21:33] Caller 1:  
-He won't deny it because that prediction is well documented. So, you know, well, what do you?
+[00:21:32] Caller 1:  
+Well, but- well, ask him about it. He won't deny it because that
+
+[00:21:34] Art Bell:  
+Yeah.
+
+[00:21:34] Caller 1:  
+Prediction is well documented. So, you know-
 
 [00:21:37] Art Bell:  
-Yeah, but still, in all, really dig down into the psychology of this and try and figure out. Put yourself in his position. Why make such a short-term prediction and then be wrong? Isn't the downside of being wrong after stirring people up bigger than the advantage you gain from any publicity?
+Well, what do you- yeah, but still, in all, really dig down into the psychology of this and try and figure out. Put yourself in his position. Why make such a short-term prediction and then be wrong? Isn't the downside of being wrong after stirring people up bigger than the advantage you gain from any publicity?
 
 [00:21:59] Caller 1:  
 Well, let's say he was going to give that 50,000 to charity anyway. Let's say he's a big benefactor of charities.
@@ -171,11 +177,17 @@ Yes.
 [00:26:28] Caller 2:  
 I would say, yeah, okay. I think I'm seeing what I'm seeing. What am I to do about it? Turn left, turn right, jump up and down, go hurrah! You know.
 
-[00:26:35] Art Bell:  
-Well, actually, I can answer, sir. Sir, I can answer that question for you.
+[00:26:36] Art Bell:  
+Well, actually, I can-
 
-[00:26:39] Caller 2:  
-How did it affect you?
+[00:26:37] Caller 2:  
+Well, how did it affect me?
+
+[00:26:37] Art Bell:  
+Sir, I- sir, I can answer that question for you.
+
+[00:26:41] Caller 2:  
+How did it affect-
 
 [00:26:41] Art Bell:  
 I can answer that question for you. Just listen. I'm happy to do that. It did happen to me. It happened to my wife and myself. And it was of a gigantic magnitude. Really, really, really big. I've told the story enough times that I don't really feel like telling it again. But we were, you know, not far from home here, and my wife was in the passenger seat, and I was the driver, and we were coming back from KDWN in Las Vegas after a Sunday night show, and we were, I don't know, a half mile, quarter mile from home, out here in Pahrump, and my wife said, "What the hell is that?" And she was looking over her shoulder. She somehow caught a glimpse of something enormous coming up behind us, and so I stopped the car, the Geo Metro car, and got out, and we both got out, and she came around to my side, and the damnedest thing coming up behind us Was this monstrous thing like out of you know Close Encounters of the Third Kind? It was triangular. It was so quiet that night you could hear crickets a quarter mile away. I mean it was dead silent in the desert. You know, no traffic. And this damn thing came right over our heads. I mean, passed directly over us. It was. It looked like you could throw a rock at it. Perfectly triangular, silent, totally dead flat, silent. I mean, it didn't make a sound. It just didn't make. So you'd still hear the crickets, you know. And it passed right over us, and then it passed right over the Pahrump Valley and kept on trucking. And we stood there and watched it with our mouths open for probably five minutes. Floating, not flying. Couldn't have been doing more than 30 or 40 miles an hour. Monstrous, you know. The sun or the moon, which was almost full, and the stars all went away when it passed overhead. So what happens to you is you go into sort of a shock. You go into a form of shock, and you're asking each other, "Did you see what I saw?" And you're saying, "Yeah, of course I did." Do you understand what we just saw? And my wife still doesn't really like to talk about it very much. She wasn't really wild about this happening, and I'm neutral on the subject. But at the time, I can tell you to answer your question. I went into shock, a kind of shock that lasted quite a while, and took me quite a while to come to terms with it. So what I saw either was an extremely advanced craft, indicating that we have learned how to defy gravity. This thing was monstrous. Or it was one of them. Either one, probably equally possible. But in answer to your question, you go into a kind of shock, which will last for quite a while. West of the Rockies, you're on the air.
@@ -225,8 +237,14 @@ We're on KOMO 1000 on the dial.
 [00:30:03] Caller 3 (Gary):  
 That's right, 1000 AM. Yeah, listen, Art, I think it's very, very interesting that you tell your story over and over, and I think it's very good publicity because, just as you mentioned, I don't think the people that haven't seen UFOs can understand how it, like, the shock of that would rearrange your psychic universe.
 
-[00:30:19] Art Bell:  
-Yeah, I can only. There is no way. It just has to happen to you. That's all.
+[00:30:20] Art Bell:  
+Yeah, they don't-
+
+[00:30:20] Caller 3 (Gary):  
+And I can only-
+
+[00:30:21] Art Bell:  
+There is no way. It just has to happen to you. That's all.
 
 [00:30:23] Caller 3 (Gary):  
 And I can only say that in relation to Kreskin, I don't know if it will happen, but I hope it does because it seems to me that this could happen at no better time in our history, and I can only.
@@ -883,7 +901,7 @@ Yeah, thank you. You've pointed out some climate dynamics of atmospheric circula
 Yeah.
 
 [01:34:46] Ted Bryant:  
-But those plumes, yeah, that's all.
+But those plumes, yeah, that's how air moves around here.
 
 [01:34:48] Art Bell:  
 Well, your heart was in the right place, but what I mean is, gee whiz, you know, if it could dump that kind of density half a world away to the point where it limits our visibility severely here, and then an event like that were to happen, it would carry radiation the same way. The amount of radiation coming down or in our atmosphere could, under those conditions, be so thick that people would drop dead over here.
@@ -1354,7 +1372,13 @@ I mean, I can see the water from my window.
 That has meaning too. But I mean, if you have, I see why you asked the question. If you have shells, you know, they're in your sand. Well, first of all, if you have sand, I mean, right there, you know that something brought the sand there, and then secondary to that, if there are shells in it, that would mean that there was marine life there too, which would mean there was water there once before.
 
 [02:16:10] Caller 7:  
-Yes, yes, I think. Or it got swept up by the last tsunami. This is wonderful.
+Yes, yes.
+
+[02:16:12] Art Bell:  
+I think.
+
+[02:16:14] Caller 7:  
+Or it got swept up by the last tsunami. This is wonderful, Art.
 
 [02:16:18] Art Bell:  
 Well, hey, you're the one that called. And so I do. I've seen your area from the air, and tsunami, Ted, would not be good for the Seattle area, would it?
@@ -1411,7 +1435,7 @@ So I was wondering, volcanoes collapse into the ocean and create tsunamis, right
 Right.
 
 [02:23:06] Caller 8:  
-It possible that there could have been a series of volcanoes in the middle of the Atlantic Ocean that a long time ago, when the Aztecs and the Egyptians were thriving, that it collapsed into the ocean and wiped out both sides on either side of it was directed to, like the Aztecs in the Egypt in Mexico and in Egypt. Like
+Is it possible that there could have been a series of volcanoes in the middle of the Atlantic Ocean that a long time ago, when the Aztecs and the Egyptians were thriving, that it collapsed into the ocean and wiped out both sides on either side of it was directed to, like the Aztecs in the Egypt in Mexico and in Egypt. Like
 
 [02:23:34] Ted Bryant:  
 It certainly is possible, but I have to qualify that a bit. What I've done and talked to astronomers, and I would come up with a more likely scenario, and it didn't involve volcanoes collapsing. The comet impact evidence that we've got it isn't random over time. There are clustered events, and the frequency is about every 500 years, and not the same intensity every 500 years, but every 2,500 years or every 1,000 years we go through more of this debris than another period. And there have been numerous times when we have had debris come into the Earth atmosphere system that could have dropped an object into the ocean that would have set up a tsunami and would have set up the climatic effects. And the astronomers believe that Middle Eastern civilizations, when you go back through the Bible and look at the history portrayed in the Bible, that several the civilizations collapsed at the same time. So when you talk about the Aztecs wiping them out and things like that, we're talking about civilization collapses and the astronomers believe that some of these could have been due to comet impacts in the ocean, the tsunami itself, and then the following up climatic change.

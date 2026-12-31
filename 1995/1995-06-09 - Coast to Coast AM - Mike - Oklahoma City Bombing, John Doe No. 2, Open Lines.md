@@ -1010,10 +1010,10 @@ Yes, Dave.
 I just don't know where to begin. I think it's dangerously close to yelling fire in a crowded movie theater. Notoriously bad are these eyewitness accounts, and that's all that you're substantiating and basing this story on. How can you sit there and say that this this note, this John Doe No. 2 was in fact an Iraqi or whatever the news story was?
 
 [01:11:03] Art Bell:  
-He hasn't said that. That they're saying they've identified John Doe No. 2 based on several independent witnesses picking him out of a substantial lineup. But he's -
+He hasn't said that. That they're saying they've identified John Doe No. 2 based on several independent witnesses picking him out of a substantial lineup, Dave.
 
 [01:11:16] Caller 4 (Dave):  
-Back, backing up KFOR's statement that it was a Iraqi colonel in the army.
+But he's back, backing up KFOR's statement that it was a Iraqi colonel in the army.
 
 [01:11:23] Art Bell:  
 Well, now -
@@ -1580,7 +1580,7 @@ Good morning. My guest is a man named Mike, not his real name, a private investi
 All right, back now to Oklahoma City, and Mike, are you there?
 
 [01:52:50] Mike:  
-I'm here.
+I'm here, Art.
 
 [01:52:50] Art Bell:  
 Well, first of all, you're a real trooper, you know, for staying up this way with us. This really, really needed to get out, Mike, and I guess that's one of the reasons you're here. We all want the truth.

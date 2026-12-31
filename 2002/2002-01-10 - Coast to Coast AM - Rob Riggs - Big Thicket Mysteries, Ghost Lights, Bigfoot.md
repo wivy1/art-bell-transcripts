@@ -275,10 +275,10 @@ Well, as a matter of fact, Art, I reached that conclusion in my book.
 Really?
 
 [00:15:29] Rob Riggs:  
-Yes. That, and I think that that may well be the case, and I think that these people, and I do think we're dealing with people, even whether they're a primitive form of human being or something in between a human being and an ape. I think that they have abilities to evade our detection that are off the scale in terms of weirdness. And this is based on
+Yes. That, and I think that that may well be the case, and I think that these people, and I do think we're dealing with people, even whether they're a primitive form of human being or something in between a human being and an ape. I think that they have abilities to evade our detection that are off the scale in terms of weirdness. And this is based on-
 
 [00:16:02] Art Bell:  
-How far off scale, so far off scale as to us to seem like magic or paranormal or
+Well, how far off scale? So far off scale as to us to seem like magic or paranormal or whatever?
 
 [00:16:10] Rob Riggs:  
 Yes, yes.
@@ -1328,13 +1328,13 @@ All right.
 And they have never been published before.
 
 [01:12:49] Art Bell:  
-And you got you caught that. See, that is interesting. You caught the same light from two different perspectives. Two different
+And you got- you caught that. See, that is interesting. You caught the same light from two different perspectives.
 
 [01:12:54] Rob Riggs:  
-Perspectives.
+Two different perspectives.
 
 [01:12:55] Art Bell:  
-Yeah.
+Yeah. That-
 
 [01:12:56] Rob Riggs:  
 One close up, one far away, and you can see it's the same thing, the same shape, and you can see that it has moved. Now, another interesting thing. Have you heard about these orbs?
@@ -1619,7 +1619,13 @@ Hello. Good evening.
 Good evening, sir. Where are you?
 
 [01:27:02] Caller 1:  
-I am calling from Austin, Texas. I'm on 1200, out of San Antonio.
+I am calling from Austin, Texas.
+
+[01:27:05] Rob Riggs:  
+All right.
+
+[01:27:05] Caller 1:  
+I'm on 1200, out of San Antonio.
 
 [01:27:08] Art Bell:  
 Now here's an interesting situation. You're both in the Austin area, which means that this signal is going about several hundred thousand miles for the two of you to be talking to each other right next to each other,
@@ -2021,7 +2027,13 @@ All right.
 On the question is, do you think they can communicate with us in normal English?
 
 [01:41:54] Art Bell:  
-Mmm. You know that is a particularly interesting question because there are some Bigfoot researchers. I've had them on the program that have played tapes that sound just like human voice, sort of close. That's really interesting. But,
+Mmm. You know that is a particularly interesting question because there are some Bigfoot researchers. I've had them on the program that have played tapes that sound just like human voice, sort of close.
+
+[01:42:08] Caller 4:  
+Hmm. That's really interesting.
+
+[01:42:10] Art Bell:  
+But-
 
 [01:42:11] Rob Riggs:  
 Do I think they can communicate with us in English?
@@ -2211,11 +2223,14 @@ All right, here we go. West of the Rockies, you're on the air with Rob Riggs. Hi
 [01:49:15] Caller 6 (Boone):  
 Is this Rob?
 
-[01:49:16] Rob Riggs:  
+[01:49:16] Art Bell:  
 Yeah.
 
+[01:49:16] Rob Riggs:  
+Yeah, hi.
+
 [01:49:17] Caller 6 (Boone):  
-Hi.
+Okay.
 
 [01:49:17] Art Bell:  
 Yes, sir. Go ahead.
@@ -2226,8 +2241,17 @@ Hi, my name is Boone, and I'm in Klamath Falls, Oregon.
 [01:49:22] Art Bell:  
 Ah.
 
+[01:49:22] Rob Riggs:  
+Mm-hmm.
+
 [01:49:22] Caller 6 (Boone):  
-And if my anybody's life is as weird as mine, I would like to swap stories with them. All right. Well, we were. I came down from Alaska, and my girlfriend. We went to this little campsite, and I would swear. And I would swear to this, we had a Bigfoot living about 20 feet from us. He did not like me at all, but he liked my girlfriend.
+And if my- anybody's life is as weird as mine, I would like to swap stories with them.
+
+[01:49:31] Rob Riggs:  
+All right.
+
+[01:49:32] Caller 6 (Boone):  
+Well, we were- I came down from Alaska, and my girlfriend. We went to this little campsite, and I would swear. And I would swear to this, we had a Bigfoot living about 20 feet from us. He did not like me at all, but he liked my girlfriend.
 
 [01:49:53] Art Bell:  
 I knew it.
@@ -2269,13 +2293,25 @@ I'm about two and a half miles west of a place called Wartburg, Tennessee, and a
 Wow!
 
 [01:51:20] Caller 7 (Larry):  
-They crossed in what we call an EPA fence, a silt fence. You know, it stops water from flowing off into the river or something.
+They crossed in what we call an EPA fence, a silt fence.
+
+[01:51:23] Rob Riggs:  
+Mm-hmm.
+
+[01:51:24] Caller 7 (Larry):  
+You know, it stops water from flowing off into the river or something.
 
 [01:51:27] Rob Riggs:  
 Right.
 
 [01:51:27] Caller 7 (Larry):  
-And five of them were darker color, and one was a lighter color, and it really shocked me. I guess it did. You know, about six months, and I saw more than once I saw strange things, and-
+And five of them were darker color, and one was a lighter color, and it really shocked me.
+
+[01:51:37] Rob Riggs:  
+I guess it did.
+
+[01:51:37] Caller 7 (Larry):  
+I worked here, you know, about six months, and I saw- more than once I saw strange things, and-
 
 [01:51:45] Art Bell:  
 All right, six at once, Rob. What's the likelihood that that would be a family? I hear that these creatures, you know, a lot of people, a lot of the Bigfoot people I've interviewed have said that they're family oriented, really family oriented.

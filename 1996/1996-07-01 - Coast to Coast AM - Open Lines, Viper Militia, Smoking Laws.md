@@ -1617,7 +1617,7 @@ Good morning, Providence, Rhode Island.
 Providence, Rhode Island. All right. Welcome to the program.
 
 [01:45:35] Caller 23:  
-Yeah, I must be here in Yarmouth, New Haven.
+Yeah, I must be hearing you out of New Haven.
 
 [01:45:36] Art Bell:  
 Indeed.
@@ -2869,9 +2869,9 @@ Really?
 Yes.
 
 [02:26:35] Art Bell:  
-That's just horrible.
+That's just horrible. I-
 
-[02:26:37] Caller 45:  
+[02:26:35] Caller 45:  
 Which is weird because Mesa is very much a part of the quickening because it has, especially Mesa Community College.
 
 [02:26:42] Art Bell:  

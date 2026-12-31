@@ -698,10 +698,7 @@ Okay. It wouldn't make any sense otherwise. So thank you for explaining that.
 And believe me, I've crashed a lot of helicopters learning that process.
 
 [01:56:03] Art Bell:  
-I bet you have.
-
-[01:56:04] Art Bell:  
-I've seen advertisements for the you know the newer helicopters you can buy for not that much money anymore, and they're amazing. I mean, they can be hovering in front of you, and you can take your hand and push them away, and the GPS in them will return them slowly right to where they were.
+I bet you have. I've seen advertisements for the, you know, the newer helicopters you can buy for not that much money anymore, and they're amazing. I mean, they can be hovering in front of you, and you can take your hand and push them away, and the GPS in them will return them slowly right to where they were.
 
 [01:56:23] Albert Taylor:  
 Right, the one that the Condor that I'm holding, it has an auto gyro inside of it that it actually stabilizes itself, and you can put different types of other sensors in it that is capable of doing that. But the little helicopter, the little toys, which is really interesting, because when I first got into this, they didn't exist. So they've really, I mean, almost any seven-year-old can fly some of these helicopters now. But the thing is, is that you got to remember that when that helicopter I'm holding has a one-horsepower engine and is capable of developing an amazing amount of power and torque, and it really isn't a toy. It's a maybe an adult toy, but it's really something you want to run around somewhere else.
@@ -1070,7 +1067,13 @@ I don't mind being involved in the Department of Defense to some degree. I left 
 Okay. Hello there. You're on the air with Doctor Taylor.
 
 [02:35:43] Caller 6:  
-Hello, Art. Hello, Doctor Taylor. Art, first, it is good to have you back. I am driving late at night out here in the North Dakota Bakken oil fields, and it definitely helps keep me awake.
+Hello, Art. Hello, Doctor Taylor. Art, first, it is good to have you back. I am-
+
+[02:35:48] Art Bell:  
+Thank you.
+
+[02:35:49] Caller 6:  
+Driving late at night out here in the North Dakota Bakken oil fields, and it definitely helps keep me awake.
 
 [02:35:55] Art Bell:  
 Wow. So, are you in like a truck hauling oil?
@@ -1289,7 +1292,13 @@ Okay.
 Very good. Go ahead.
 
 [02:55:17] Caller 10:  
-I'm on the road quite often, so this helps me stay awake at night.
+I'm on the road quite often, so this helps-
+
+[02:55:20] Art Bell:  
+Ah.
+
+[02:55:20] Caller 10:  
+Me stay awake at night.
 
 [02:55:23] Art Bell:  
 Well, we're happy to serve.
@@ -1439,7 +1448,13 @@ You have an astral flat tire.
 Yes. Well, let me share some things that can slow you down, so to speak. If you have a lot of stress in your life or stressful job, that can do it. Stressful home life that can do it. A lot of situations in your life that cause anger that can do it. So sometimes, and because the key to having an altered state of consciousness or altered state experience, because that's what this is, is relaxation. The body harbors or stores tension from previous experiences quite efficiently. That's why they call we have post-traumatic stress syndrome. A lot of people suffer through. So it takes practice. Instead of trying to accomplish the end result, which is having the out-of-body experience, practice on the relaxation and the takeoff part, and get that really well tuned. And then what comes after that will get a lot easier.
 
 [03:06:32] Caller 13 (Rusty):  
-Have when you get there to the astral travel, is there now a lot of my problem? I know is because I have a lot of physical pain. I have a disability, but do people get healed going there?
+Have- When you get there to the astral travel, is there- Now, a lot of my problem, I know, is because I have a lot of physical pain. I have a disability, but-
+
+[03:06:41] Albert Taylor:  
+Mm-hmm.
+
+[03:06:42] Caller 13 (Rusty):  
+Do people get healed going there?
 
 [03:06:44] Albert Taylor:  
 It has happened. I've known a woman that who is she was diagnosed with cancer, and was told that she had about a year or two to live, and that was 15 years ago. And she's in remission. This is
@@ -1526,7 +1541,13 @@ Hello.
 Hello.
 
 [03:11:44] Caller 15:  
-Hi, Art. Doctor Taylor and your Roswells.
+Hi, Art. Doctor Taylor.
+
+[03:11:45] Art Bell:  
+Hi.
+
+[03:11:45] Caller 15:  
+And your Roswells.
 
 [03:11:46] Albert Taylor:  
 Hello.
