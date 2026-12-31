@@ -180,7 +180,19 @@ Yeah, well, it was. I will grant you this: that it was traumatic seeing you know
 Sure was.
 
 [00:15:21] Caller 1 (Richard):  
-I can still remember that. You know, when we finally pulled out, and the other people yelling, "Take me!" It was that was a sad thing. Yeah, yeah. You know that that was dramatic, very dramatic. But
+I can still remember that. You know, when we finally pulled out, and the other people yelling, "Take me!" It was that was a sad thing.
+
+[00:15:28] Art Bell:  
+Yeah. Yeah.
+
+[00:15:29] Caller 1 (Richard):  
+You know, that-
+
+[00:15:29] Art Bell:  
+That was sad.
+
+[00:15:30] Caller 1 (Richard):  
+That was traumatic, very traumatic. But the war-
 
 [00:15:32] Art Bell:  
 All right, thank you very much for the call. Look, the whole thing was traumatic, as you point out, and I concede that the war itself, of course, was traumatic. But the loss and the fact that we lost really didn't sink in with the American people for a number of years, and when it did, it was very traumatic. And there was no relief of that until basically we won the first Iraq War. It was quick, clean, and we were out. Of course, now we're back, but for a short time after that first victory, it's as though the veil of failure from Vietnam had been lifted. Now we're in Iraq, and all that's left at this point is how we end it. And again, I say in Vietnam we could have won. We had the power to win. We just weren't willing to use it. And the tragedy of it is that we were willing to continue to throw young American bodies into a half-assed effort to win, to end up with something less than a loss, which, of course, as he pointed out, we did not. Wildcard line, David in San Diego, you're on the air.

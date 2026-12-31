@@ -2322,10 +2322,10 @@ No! Ah-ah-ah-ah-ah-ah-ah!
 I'm just going to say the ending really surprised me.
 
 [02:33:22] Art Bell:  
-Yes, well that's why you can say because
+Yes, well, that's fine. You can say-
 
 [02:33:25] Caller 19:  
-We were sitting around one night and you know we're asking Andy, well how's Seven going? He goes, well I'm still there, Brad Pitt and Morgan Freeman and blah blah, and it's going real well and you know the whole production is going great and he goes, we're just filming the ending today and even the actors were just freaked out, you know, by the whole thing.
+Because we were sitting around one night and you know we're asking Andy, well how's Seven going? He goes, well I'm still there, Brad Pitt and Morgan Freeman and blah blah, and it's going real well and you know the whole production is going great and he goes, we're just filming the ending today and even the actors were just freaked out, you know, by the whole thing.
 
 [02:33:44] Art Bell:  
 Sure.

@@ -558,11 +558,14 @@ Did this patient have anything to say? I mean, the nurse said he was alive and a
 [00:46:58] T. Lee Baumann:  
 Well, actually, this patient had had senile dementia, so they were not that coherent. You could not communicate well with them.
 
-[00:47:06] T. Lee Baumann:  
-So I remember I checked on the patient to make sure that indeed they were alive, and you know this was the case. The patient was speaking, not not very well from a communicative perspective. So, I wasn't able to do any type of interview or find out exactly from that standpoint what had transpired. But just
+[00:47:07] Art Bell:  
+Uh-
+
+[00:47:07] T. Lee Baumann:  
+So I remember I checked on the patient to make sure that indeed they were alive, and you know this was the case. The patient was speaking, not not very well from a communicative perspective. So, I wasn't able to do any type of interview or find out exactly from that standpoint what had transpired. But just- just that-
 
 [00:47:33] Art Bell:  
-Just doesn't that I'm sorry, Doctor. Doesn't that bring into question? I mean, if you can really be careful and examine somebody and know they are dead, and then it turns out they're not dead, doesn't that honestly bring into question the whole question of when somebody really is dead?
+Doesn't that- I'm sorry, Doctor. Doesn't that bring into question? I mean, if you can really be careful and examine somebody and know they are dead, and then it turns out they're not dead, doesn't that honestly bring into question the whole question of when somebody really is dead?
 
 [00:47:53] T. Lee Baumann:  
 Absolutely, absolutely, and I think that's why we read so many stories about. In fact, one very interesting case that I discuss in God at the Speed of Light was a patient lay in the hospital morgue in cold storage for like three days, you know. And the pathologist came in and was getting ready to perform his autopsy when he noticed his eyelid move, and one thing led to another, and they ended up doing surgery, and the patient fully recovered. I think it happened more than we would like to admit.

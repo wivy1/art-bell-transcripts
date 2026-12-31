@@ -2347,7 +2347,13 @@ Yes, I got a sense that the group could accomplish something, and in fact, it ha
 That's quite remarkable.
 
 [02:08:58] Caller 15 (Tom):  
-I have a question for you, Art. Years ago, you said you never wanted to learn this because there's some things you just don't want to know. Have you changed your mind?
+I have a question for you, Art.
+
+[02:09:00] Art Bell:  
+You know, th-
+
+[02:09:00] Caller 15 (Tom):  
+Years ago, you said you never wanted to learn this because there's some things you just don't want to know. Have you changed your mind?
 
 [02:09:04] Art Bell:  
 That's - no, I have not. I appreciate your question. The answer is no, I have not. I think that this ability is real. I guess I've thought that for a very long time now. It is real, but no, I don't want to know. There are some things, even many things, about the future that I don't want to know. I don't know why I don't want to know them, but I don't.

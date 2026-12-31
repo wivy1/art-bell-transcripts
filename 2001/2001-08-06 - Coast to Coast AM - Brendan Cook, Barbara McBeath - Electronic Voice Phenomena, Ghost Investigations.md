@@ -2111,7 +2111,13 @@ Oh, video clips.
 Uh-huh.
 
 [02:03:37] Art Bell:  
-Okay. And what sort of things?
+Okay.
+
+[02:03:39] Barbara McBeath:  
+And-
+
+[02:03:39] Art Bell:  
+Of, of what sort of things?
 
 [02:03:41] Barbara McBeath:  
 We've gotten the orbs, ectoplasm. We've got shadow human form. We've gotten
@@ -2912,7 +2918,13 @@ That you know how like a lot of the samples it'll play it'll have like this litt
 Demonic pig growlings?
 
 [02:34:59] Caller 18 (Scott):  
-The best way I can describe it is for me to be to do it, which would be kind of like it was like that. It was very strange. It sounded like a pig and a dog. It was very strange, and the thing would talk to me and my mom and do strange things. It was very strange.
+The best way I can describe it is for me to be to do it, which would be kind of like it was like that. It was very strange. It sounded like a pig and a dog. It was very strange, and-
+
+[02:35:11] Art Bell:  
+Hmm.
+
+[02:35:11] Caller 18 (Scott):  
+This thing would talk to me and my mom and do strange things. It was very strange.
 
 [02:35:17] Art Bell:  
 All right, you two. You know, we've talked about things demonic, and I know you try and stay away from it, but inevitably, I'm sure that you have recorded a few that you probably considered on the demonic side. Yes.

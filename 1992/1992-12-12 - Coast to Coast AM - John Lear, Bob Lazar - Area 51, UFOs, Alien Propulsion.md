@@ -2987,10 +2987,10 @@ Sure.
 Sure, absolutely.
 
 [03:43:02] Caller 33:  
-All right. I will ask you, rather than take up time. Something happened with a recurrence that I was not into ufology, totally out of context and convincing enough that it left all of us an irreparable memory with me. Was there at any time a colony of aliens on Earth, who later found the atmosphere to be hostile and minimal to them. But would they ever come back and say there were remaining descendants of that colony? They could no longer stay. The atmosphere was said being hostile.
+All right. I will ask you, rather than take up time. Something happened with a recurrence that I was not into ufology, totally out of context and convincing enough that it left all of us an irreparable memory with me. Was there at any time a colony of aliens on Earth, who later found the atmosphere to be hostile and minimal to them. But would they ever come back and say there were remaining descendants of that colony? They could no longer stay. The atmosphere, as I said, being hostile.
 
 [03:43:38] Art Bell:  
-It's also becoming
+It's also becoming some-
 
 [03:43:39] Caller 33:  
 becoming catastrophe.

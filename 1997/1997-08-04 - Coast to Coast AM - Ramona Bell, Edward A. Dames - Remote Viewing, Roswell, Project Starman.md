@@ -2615,7 +2615,13 @@ Yeah, and for those for people like me and who don't understand what it's like t
 Well, it's more trying to find guidance. You know, a great Roman Catholic. You know, it just didn't work out. You know,
 
 [03:07:46] Ed Dames:  
-Well, they consider a bad thing. They're not going to let you remove you either.
+Well, they need-
+
+[03:07:46] Caller 18:  
+It's considered a bad thing.
+
+[03:07:48] Ed Dames:  
+Mm-hmm. They're not going to let you remote view either, because-
 
 [03:07:52] Caller 18:  
 No, they're not.

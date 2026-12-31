@@ -1484,13 +1484,19 @@ Brad, I've got to ask you about something real serious, very serious. I have bee
 Right.
 
 [01:34:47] Art Bell:  
-I have never in my life seen as many volcanic eruptions, as many earthquakes, as many hurricanes. I believe we're down to P in the.
+I have never in my life seen as many volcanic eruptions, as many earthquakes, as many hurricanes. I believe we're down to P in the-
 
-[01:34:58] Brad Steiger:  
+[01:34:59] Brad Steiger:  
 That's right.
 
 [01:34:59] Art Bell:  
-We have, and in all of record, in all of record keeping, Brad.
+In the- We have, and in all of record-
+
+[01:35:01] Brad Steiger:  
+For the first time.
+
+[01:35:02] Art Bell:  
+In all of record keeping, Brad.
 
 [01:35:04] Brad Steiger:  
 That's right.

@@ -2318,10 +2318,16 @@ You know, I'm-
 Yeah, but that's called go to jail time.
 
 [02:32:36] Caller 24:  
-Well, but it's also called money out of people's pockets and their 401ks and whatnot. Exactly, it's go to jail time.
+Well, but it's also called money out of people's pockets and their 401ks and whatnot.
+
+[02:32:40] Art Bell:  
+Exactly, it's go to jail time.
+
+[02:32:41] Caller 24:  
+When- you know.
 
 [02:32:42] Art Bell:  
-Yeah, but when we're but I thought we were talking about general business in general, not crooks.
+But when we're- but I thought we were talking about general business in general, not crooks.
 
 [02:32:48] Caller 24:  
 Well, but we're also well, I am talking about business in general and in the trend for the CEOs to be making a lot more in their bonuses and the blue collar and the people down on the front line seeing their benefits getting eroded away. You know, I've watched benefits getting eroded. You know, it's like, you know, what's new this week? What do we have to give up this week? See it all the time. See it lots of companies. And I think that's you know, and I'm on the side of the Teamsters in this one. They're fighting for more than just this. They're fighting for the future. They're fighting for the future of getting these of stopping these erosions taking place. That's been taking place all across America.
