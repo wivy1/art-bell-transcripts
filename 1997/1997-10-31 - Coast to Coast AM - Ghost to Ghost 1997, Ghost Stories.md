@@ -1354,19 +1354,19 @@ I find that just incredible. I.
 Well, I know I don't know how to really explain it. Like well like that guy said now someone sat on the bed like that you know.
 
 [02:13:12] Art Bell:  
-Or grabbed your.
+Or grabbed your ankle.
 
 [02:13:13] Caller 14 (Connie):  
 Or grabbed or something.
 
 [02:13:14] Art Bell:  
-Come on, folks.
+I mean, come on, folks.
 
 [02:13:15] Caller 14 (Connie):  
-That would freak me out.
+That would freak me out, I'm sure.
 
 [02:13:16] Art Bell:  
-I'm sure. Would you go to sleep?
+Would you go to sleep?
 
 [02:13:18] Caller 14 (Connie):  
 No.

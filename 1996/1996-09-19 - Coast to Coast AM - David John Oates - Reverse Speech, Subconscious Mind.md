@@ -938,19 +938,28 @@ All right, and again, the contention is, if somebody, for example, is lying,
 Yeah,
 
 [00:49:50] Art Bell:  
-The truth will be revealed in the reverse speech, which is going to make the politicians kill David.
+The truth will be revealed in the reverse speech,
+
+[00:49:54] David John Oates:  
+Right.
+
+[00:49:54] Art Bell:  
+Which is going to make the politicians kill David. So he-
 
 [00:49:57] David John Oates:  
-Don't say that too loud, please.
-
-[00:49:58] David John Oates:  
-I have a little bit of fear about when this thing launches. Well, I'm launching now. You know, I decided six months ago that it was time to finally get this thing out. I've been sitting on it for so long, you know.
+Don't say that too loud, please. I have a little bit of fear about when this thing launches. Well, I'm launching now. You know, I decided six months ago that it was time to finally get this thing out. I've been sitting on it for so long, you know, and-
 
 [00:50:10] Art Bell:  
 Well, David, it's well grounded fear.
 
 [00:50:13] David John Oates:  
-Oh, absolutely, it's well based in fact, and see too, it's been well documented for years that the brain has reversing functions. Like sight, for example, is reversed before it's processed by the brain. We have the condition of dyslexia where speech is reversed. The left and right brain hemispheres mirror each other. Chinese philosophy talks about the yin and the yang. You know, the whole of creation is surrounded with opposites. In point of fact, I actually think it takes more faith to believe that this doesn't exist than it does exist. It's so logical and so natural, you know. And it's like any new theory that hits the planet. You know, the world is round. I mean, how can you say that? You'll fall. You'll fall off. You know, or the horseless carriage, or whatever you want to think about. Whenever any new discovery hits the face of the planet, we go, "Oh no, that's crazy. That can't be true." And it's simply because it's outside of our realm of experience. It's true. It falls into the same category.
+Oh, absolutely.
+
+[00:50:13] Art Bell:  
+It's well grounded fear.
+
+[00:50:14] David John Oates:  
+It's well based in fact, and see too, it's been well documented for years that the brain has reversing functions. Like sight, for example, is reversed before it's processed by the brain. We have the condition of dyslexia where speech is reversed. The left and right brain hemispheres mirror each other. Chinese philosophy talks about the yin and the yang. You know, the whole of creation is surrounded with opposites. In point of fact, I actually think it takes more faith to believe that this doesn't exist than it does exist. It's so logical and so natural, you know. And it's like any new theory that hits the planet. You know, the world is round. I mean, how can you say that? You'll fall. You'll fall off. You know, or the horseless carriage, or whatever you want to think about. Whenever any new discovery hits the face of the planet, we go, "Oh no, that's crazy. That can't be true." And it's simply because it's outside of our realm of experience. It's true. It falls into the same category.
 
 [00:51:26] Art Bell:  
 It's true. All right, let's try another example. And again, I'm depending on you to pick out the ones that you disagree.
@@ -1907,13 +1916,7 @@ But you've only got two minutes of it.
 Well, you didn't. All right. I see. Well, I would suggest to you that you order a copy of that program so you can comment intelligently on it. That was the whole purpose, you see, of doing the interview. Kind of man that that he is can be reasonably well discerned from the interview that we did. That's why I did it. So rather than give you an assessment or my assessment Of the man, which I think was obvious to those who listened between lines, even reasonably carefully. Forget the reverse speech, just check out the forward stuff. I think it'll be very obvious. I still think that you've got had his name wrong, but I'll have to check into that. It was an interesting interview in a lot of ways, and I did it in the spirit that I do a lot of the interviews I do, not necessarily because these are wonderful people or even good people, just because they are people with ideas that cause other people to think. That's kind of what we do around here, and it's different all the time. Otherwise, it would get boring.
 
 [01:49:05] Art Bell:  
-Let's take the word kook. You know, that's what that caller said. Sometimes you have kooks on. A lot of times, the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
-
-[01:50:49] Art Bell:  
-Amazing.
-
-[01:50:51] Art Bell:  
-I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
+Let's take the word kook. You know, that's what that caller said. Sometimes you have kooks on. A lot of times, the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote. Amazing. I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
 
 [01:51:42] Caller 3 (Bennett):  
 Good morning. My name is Bennett. I'm calling from Warner Robins, Georgia.
@@ -2132,10 +2135,7 @@ Okay.
 That's the second deadly sin.
 
 [01:56:12] Caller 5 (Alan):  
-Sorry.
-
-[01:56:13] Caller 5 (Alan):  
-Great show you've got.
+Sorry. Great show you've got.
 
 [01:56:15] Art Bell:  
 Thank you.
@@ -2627,10 +2627,7 @@ I appreciate the call, sir.
 Okay.
 
 [02:16:57] Art Bell:  
-And the word to CHED. You know they're experimenting with us up there, and who knows what the Canadian people are going to think of us? Crazy Americanos.
-
-[02:17:09] Art Bell:  
-No doubt.
+And the word to CHED. You know they're experimenting with us up there, and who knows what the Canadian people are going to think of us? Crazy Americanos. No doubt.
 
 [02:17:10] Art Bell:  
 Wildcard line, you're on the air.

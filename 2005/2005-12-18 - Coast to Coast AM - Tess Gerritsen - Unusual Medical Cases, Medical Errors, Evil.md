@@ -137,7 +137,13 @@ Okay.
 And I found out that there was an emperor of Rome named Nero, and it's just and a lot of people think that that was like the beast back then when they were talking about Revelations, and it's just funny how it sounds exactly like the same thing of Vero meaning Nero for buying and selling stuff.
 
 [00:31:12] Art Bell:  
-And so you're referring, of course, to the mark of the beast, right? Ah,
+And so you're referring, of course, to the mark of the beast.
+
+[00:31:16] Caller 3:  
+Right.
+
+[00:31:16] Art Bell:  
+Ah.
 
 [00:31:17] Caller 3:  
 And it's just funny how the VeriChip name is sounds a lot like the emperor that they were thinking about was the beast back then, and you know, like 100 years.
@@ -1057,7 +1063,13 @@ Oh, puerperal fever.
 Peripheral? Is that what it is? Peripheral?
 
 [01:23:54] Tess Gerritsen:  
-Puer- puerperal fever. It's childbirth fever. But what is fascinating about the reason I bring this up is I've wanted to write a book about this subject for a long time.
+Puer- puerperal fever.
+
+[01:23:56] Art Bell:  
+Puerperal.
+
+[01:23:56] Tess Gerritsen:  
+It's childbirth fever. But what is fascinating about the reason I bring this up is I've wanted to write a book about this subject for a long time.
 
 [01:24:04] Art Bell:  
 Child - childhood fever?
@@ -1066,7 +1078,7 @@ Child - childhood fever?
 Childbirth fever.
 
 [01:24:07] Art Bell:  
-Birth fever.
+Birth fever. Okay.
 
 [01:24:07] Tess Gerritsen:  
 Childbed fever. It's really what Mary Shelley, who wrote Frankenstein, what her own mother died of, and the reason I bring it up is it is such a horror story. It is, you know, we can't imagine what medicine was like in the 1800s.
@@ -1264,7 +1276,13 @@ Yes.
 And news may not get to us right away, but before it actually gets on a plane and hops here, it'll probably spread within local villages, and that should give us enough of a chance to know. I mean, I've seen that the computer generated model of how long it would take to get to the United States. It's going to spread locally first, and so we're probably going to have you know days, weeks to know ahead of time when to be cautious, because those local villagers are not going to be getting on planes. It's going to be healthcare workers or tourists who are going to bring it home.
 
 [01:37:28] Art Bell:  
-Doctor, is it like Ebola? Is it a? Is it like a? What is it like this bird flu? Oh, I. If it does get loose, and what does it do?
+Doctor, is it like Ebola? Is it a? Is it like a? What is it like, this bird flu?
+
+[01:37:36] Tess Gerritsen:  
+Oh, I-
+
+[01:37:36] Art Bell:  
+If it does get loose, and what does it do?
 
 [01:37:40] Tess Gerritsen:  
 What does it do? It turns if you're young and healthy.
@@ -1801,7 +1819,7 @@ Yeah. I mean, science is wonderful, and physics is. We're always learning someth
 Do you think it's possible that in our lifetimes, or perhaps future generations' lifetimes, science will, in fact, prove a creator? Prove a creation force beyond any shadow of a doubt. After all, it's got to be possible.
 
 [02:06:09] Tess Gerritsen:  
-Well, it's possible. I don't. I don't foresee it happening in the near future. Certainly not the creator that we imagined-an almighty, sentient being. Okay, I don't know how you're going to prove that.
+Well, it's possible. I don't. I don't foresee it happening in the near future. Certainly not the creator that we imagined-an almighty, sentient being. Okay, I don't know how you're going to prove that. And th-
 
 [02:06:21] Art Bell:  
 Well, there was this unaccountable Big Bang, and truly unaccountable. Well, it seemed like creation.
@@ -1935,8 +1953,8 @@ How often is it connected to sexuality?
 [02:15:46] Tess Gerritsen:  
 For male sexual killers, a great deal that a lot of them will actually have a sexual release when they kill somebody, and that's why it's one of the things that it's hard for them to resist because well, sex is I mean it's part of what we live for, right? And these people unfortunately get their highs out of that. But if you don't have those particular tendencies and you're concerned about it sounds like you really don't have to worry so much as long as you feel you're in control.
 
-[02:16:19] Art Bell:  
-East of the Rockies, you're on there with Doctor Gerritsen. Good morning.
+[02:16:17] Art Bell:  
+Hmm. East of the Rockies, you're on the air with Doctor Gerritsen. Good morning.
 
 [02:16:22] Caller 10 (Michael):  
 Yes, Doctor Gerritsen, this is Michael in Norfolk, Virginia. You've been very honest as a doctor and as a woman married to the president of the Maine Medical Association, you have come forth to this audience and told us that it was professional arrogance in so many words that caused the death of many pregnant women because doctors wouldn't wash their hands.
@@ -2134,7 +2152,13 @@ Well, I mean, we do have there are prohibitions against human cloning and you kn
 Here in America.
 
 [02:28:28] Tess Gerritsen:  
-Well, in America, unfortunately, the laws against federal funding of cloning are very strict. Yeah, but you can still, I believe, California still has that you're able to do cloning research.
+Well, in America, unfortunately, the laws against federal funding of cloning are very strict.
+
+[02:28:35] Art Bell:  
+Yeah.
+
+[02:28:35] Tess Gerritsen:  
+But you can still, I believe, California still has that you're able to do cloning research there.
 
 [02:28:41] Art Bell:  
 How about China? Do they have laws like that in China?

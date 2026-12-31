@@ -665,7 +665,13 @@ Do either one or both of you think that there should be a vote?
 I do.
 
 [00:51:31] Caller 6:  
-I do too. I think that if it's also 95, I think that you know if I think it will be voted down. Personally, one thing the reason I say that is because I would rather have. The employees themselves vote it down rather than have Clinton tell us to go back to work because at that point we lose all of our bargaining power. We don't have you know it'd be like being in the post office and you know how they control them. They can say you got to go back to work. You cannot go out.
+I do too. I think that if it's also 95%, I think that, you know, if- I think it will be voted down, personally.
+
+[00:51:42] Caller 3:  
+I do too.
+
+[00:51:42] Caller 6:  
+One thing, the reason I say that is because I would rather have the employees themselves vote it down rather than have Clinton tell us to go back to work because at that point we lose all of our bargaining power. We don't have you know it'd be like being in the post office and you know how they control them. They can say you got to go back to work. You cannot go out.
 
 [00:52:04] Art Bell:  
 Right.
@@ -761,7 +767,13 @@ Well, I'm trying to get updates. I ask for like numbers, you know, numbers I can
 If you see UPS beginning to hire people, non union people, to come in and do the work, what would you do?
 
 [00:56:11] Caller 7:  
-Honestly, I don't know. I'd be upset, you know, because that's my job, and I don't really have a choice. You know, if I cross the line, I get fined, and so it's not even worth it to cross the line. So it's kind of
+Honestly, I don't know. I'd be upset, you know, because that's my job, and I don't really have a choice. You know, if I cross the line, I get fined, and so it's not even worth it to cross the line.
+
+[00:56:25] Art Bell:  
+Mm-hmm.
+
+[00:56:27] Caller 7:  
+So it's kind of-
 
 [00:56:30] Art Bell:  
 If the vote were held today, how do you think it would go?
@@ -1625,7 +1637,7 @@ Hello, Doc.
 Hi. How are you doing, David?
 
 [01:50:33] David Bowden:  
-Well, I'm kind of wore out, but I may be having to come see you for a visit after.
+Well, I'm kind of wore out, but I may be having to come see you for a visit after all this.
 
 [01:50:37] Caller 15:  
 Well, no, no, no, no. I don't do that anymore. Otherwise, I wouldn't be using a lot of UPS services. We manufacture and distribute skincare products throughout the world, and the bulk of our business had been shipped by UPS. We run now $60,000 to $70,000 a year in accounts and growing. And fortunately, we have good relationship with the post office, who has been very loyal. We go there every day. Right. Take a variety of packages that are rather small, and they've taken everything we've been able to put out to them since the strike started. You know, thank goodness, all of our COD orders, the whole nine yards.
@@ -2105,13 +2117,25 @@ Yes, I am. I believe that Western Conference of Teamsters have one of the best p
 All right, here's the only thing I would say: not knowing myself one way or the other. I, you've heard me say it. I think it's getting to the point where it's hurting the nation. Businesses are going to go out of business. Then there aren't going to be a lot of packages to deliver. The entire economy is going to begin to suffer. I think I would like to see intervention. How do you feel about that?
 
 [02:17:36] Caller 20 (Sean):  
-No, because our right to strike is is cannot be taken away from us. Well, it can be. It can be. It shouldn't be. President can
+No, because our right to strike is- cannot be taken away from us.
 
-[02:17:46] Art Bell:  
-Intervene.
+[02:17:43] Art Bell:  
+Well, it can be.
 
-[02:17:47] Caller 20 (Sean):  
-Well, we really are fighting for America. I mean, I know it's hurting us now, but things have to get worse before they can get better. And we really are fighting for America.
+[02:17:43] Caller 20 (Sean):  
+We-
+
+[02:17:44] Art Bell:  
+It can be.
+
+[02:17:44] Caller 20 (Sean):  
+Well, it shouldn't be, though.
+
+[02:17:45] Art Bell:  
+The president can intervene.
+
+[02:17:46] Caller 20 (Sean):  
+And he- Well, we really are fighting for America. I mean, I know it's hurting us now, but things have to get worse before they can get better. And we really are fighting for America.
 
 [02:17:56] Art Bell:  
 And so, what do you say to the little business guy who's going to go out of business next week, if he can last that long?

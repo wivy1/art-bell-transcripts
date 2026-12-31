@@ -178,7 +178,10 @@ We've got a big border problem. I mean, nobody can deny that we've got a big bor
 
 Good morning, morning across most of the world listening to me right now. Although where I am, it's I don't know, a little after two in the afternoon. But the room is darkened down for Coast. And oh, by the way, Andrew in Tremont, Illinois said, "Hey, Art! Don't forget Heinlein's razor." I thought it was Ockham's, but he says Heinlein's razor. "Never attribute to malice that which can be adequately explained by stupidity. Perhaps the only villain is poor funding and organization. Not much consolation, though." Yeah, I know. And you know, speculation is all you can do when you don't know anything else. And when they block themselves off and wall themselves off, so it's impossible to talk to them, you're left with nothing but speculation. So I hope that those of you who are listening to me right now will take a moment-just a moment-to go up to the website, click on the-you know-the whole thing. And by the way, you can read the evidence that I supplied there, and then read the whole thing down at the bottom, or not at the bottom, but actually pretty far toward the top, I guess. There's a little link you can click on, and you can actually write the President of the United States, and I would be so appreciative if, in my behalf, you would do so. Not that I necessarily think it's going to go anywhere, but you never know. As I mentioned, I've been a Obama supporter since way back before it became fashionable. So perhaps, perhaps somebody will take notice. Gee, this does seem like a lot of messages. Maybe we should look into it. But I'm not placing bets on that.
 
-Coming up in a moment, Robert Koontz. Now, after Robert Koontz earned his- listen to this- PhD degree in experimental nuclear physics at the University of Maryland, he became a staff scientist at Lawrence Berkeley Labs. He's taught analog and digital electronics at the National Security Agency-that's the no such agency place. Taught physics at the University of Maryland and at the University of South Dakota. His lifetime National Security Agency clearance is top secret, with cryptographic endorsement and code word access. In 2002, Dr. Koontz took several fairly clear photographs of a disc-shaped object that was flying over central Pennsylvania. This led him to begin research into anti-gravity. There's nothing like seeing something like that to fire you up and change your life. So he started looking into anti-gravity. All this culminates in an experimental test of the Biefeld-Brown anti-gravity effect in 2003. For the last 6 years, Dr. Koontz has been investigating methods of producing energy following the work of Nikola Tesla and Dr. Thomas Henry Moray. According to Dr. Koontz, an American inventor by the name of Stan Meyer demonstrated to a patient examining a patent examining board rather patents. I guess you have to be patient when you're getting patents. But he was, and he explained to them that Mr. Meyer's invention could produce hydrogen quickly enough that a car could be made to essentially run on water. And since I'm in the Philippines, and we'll talk about this, I'm sure there's a fellow here in the Philippines who is running a car on water. Such a car was then produced by Stan Meyer, who is now deceased. Finally, Dr. Koontz says he believes that if we do not have a true energy revolution in this country and the world, and I think most of you agree with that by now, then because of massive indebtedness and we've got plenty of that, massive deficit spending, plenty of that, the U.S. and the world is likely to enter an economic dark age that may greatly exceed that of the Great Depression. We're all worried about that. But he says if we act in time, then a new golden age could arise for America and the world. In a moment, Dr. Koontz. Well, all right, here we go, Robert Koontz. Welcome to Coast to Coast AM, your first appearance.
+Coming up in a moment, Robert Koontz. Now, after Robert Koontz earned his- listen to this- PhD degree in experimental nuclear physics at the University of Maryland, he became a staff scientist at Lawrence Berkeley Labs. He's taught analog and digital electronics at the National Security Agency-that's the no such agency place. Taught physics at the University of Maryland and at the University of South Dakota. His lifetime National Security Agency clearance is top secret, with cryptographic endorsement and code word access. In 2002, Dr. Koontz took several fairly clear photographs of a disc-shaped object that was flying over central Pennsylvania. This led him to begin research into anti-gravity. There's nothing like seeing something like that to fire you up and change your life. So he started looking into anti-gravity. All this culminates in an experimental test of the Biefeld-Brown anti-gravity effect in 2003. For the last 6 years, Dr. Koontz has been investigating methods of producing energy following the work of Nikola Tesla and Dr. Thomas Henry Moray. According to Dr. Koontz, an American inventor by the name of Stan Meyer demonstrated to a patient examining a patent examining board rather patents. I guess you have to be patient when you're getting patents. But he was, and he explained to them that Mr. Meyer's invention could produce hydrogen quickly enough that a car could be made to essentially run on water. And since I'm in the Philippines, and we'll talk about this, I'm sure there's a fellow here in the Philippines who is running a car on water. Such a car was then produced by Stan Meyer, who is now deceased. Finally, Dr. Koontz says he believes that if we do not have a true energy revolution in this country and the world, and I think most of you agree with that by now, then because of massive indebtedness and we've got plenty of that, massive deficit spending, plenty of that, the U.S. and the world is likely to enter an economic dark age that may greatly exceed that of the Great Depression. We're all worried about that. But he says if we act in time, then a new golden age could arise for America and the world. In a moment, Dr. Koontz.
+
+[00:42:39] Art Bell:  
+Well, all right, here we go, Robert Koontz. Welcome to Coast to Coast AM, your first appearance.
 
 [00:42:45] Robert Koontz:  
 Thank you, Art. It's very nice to talk with you. This is a great honor for me. I've been a fan of yours for 20 years. I've been with you through Mel's Hole, the interview with Bob Lazar, the Sounds of Hell.
@@ -232,7 +235,13 @@ I don't know.
 That's an interesting question.
 
 [00:44:43] Art Bell:  
-Somehow, you know, unless the object is wounded, you know, and on fire or something like that, you wouldn't expect smoke from a UFO traversing the sky.
+Somehow, you know, unless the object is wounded,
+
+[00:44:46] Robert Koontz:  
+Yeah.
+
+[00:44:46] Art Bell:  
+You know, and on fire or something like that, you wouldn't expect smoke from a UFO traversing the sky.
 
 [00:44:51] Robert Koontz:  
 I agree with you, Art. Now that raises the question of what's going on here. Now, first and secondarily, this object was traveling very slowly. I estimate the speed to be 10 or 15 miles per hour. I got one. I took 20 pictures, and with my little pen cam camera with a bitmap image processing system, a CCD type device, a relatively inexpensive thing.
@@ -562,10 +571,16 @@ Okay,
 And you could see whether there's any gasoline line coming into that carburetor.
 
 [01:23:57] Art Bell:  
-I could. What I wouldn't be sure of is whether there was some other source of hydrogen being introduced at a point where I couldn't see it. Now, I mean, there's a lot of things you could worry about. I hate to be such a skeptic, but I am.
+I could. What I wouldn't be sure of is whether there was some other source of hydrogen being introduced at a point where I couldn't see it. Now, I mean, there's a lot of things you could worry about. I hate to be such a skeptic,
 
-[01:24:11] Robert Koontz:  
-And I still claim that you could do it.
+[01:24:09] Robert Koontz:  
+Mm-hmm.
+
+[01:24:10] Art Bell:  
+But I am. And so-
+
+[01:24:13] Robert Koontz:  
+I still claim that you could do it.
 
 [01:24:15] Art Bell:  
 Well, I could try.
@@ -655,10 +670,28 @@ Chemtrails would be like imagine peaks and valleys and lines in the sky. I can s
 Could be. The Russians at one point back when they were indeed the Soviets offered to create a typhoon here in the Pacific in order to relieve some areas that were in very great danger as a result of not having any rain. The governments involved didn't take them up on it, but they claimed that from satellite they could create a typhoon and offered to do so for x number of dollars.
 
 [01:36:51] Robert Koontz:  
-I understand that to be the case. Now, I heard from one researcher that they did take that the Russians up on that offer, and they did. Well, I don't know, but anyhow, you're definitely right. The story goes that the Russians offered to do that. Now, I can't say much about. I don't have any classified information, and I have very little unclassified information on these Soviet or Russian scalar electromagnetic weapons. But I do know. But let me finish, Art, please.
+I understand that to be the case. Now, I heard from one researcher that they did take that the Russians up on that offer, and they did. Well, I don't know, but anyhow, you're definitely right. The story goes that the Russians offered to do that. Now, I can't say much about. I don't have any classified information, and I have very little unclassified information on these Soviet or Russian scalar electromagnetic weapons. But I do know.
+
+[01:37:21] Art Bell:  
+All right, Bob.
+
+[01:37:22] Robert Koontz:  
+But let me finish, Art, please.
 
 [01:37:23] Art Bell:  
-I'd love to, but we're coming up on a break, so we'll pick it up right where we've left off. And I would like to suggest to the audience, if I might, that I'd love to get email from you. If you have an opportunity to fire me an email, I am `artbell@mindspring.com`. That's A R T B E L L, lowercase at mindspring, m i n d s p r i n g, dot com. I try to answer all the email that I can. If I miss you, I'm terribly sorry, but I'm making my best effort. This is Coast to Coast AM.
+I'd love to, but we're coming up on a break.
+
+[01:37:25] Robert Koontz:  
+Okay, okay.
+
+[01:37:26] Art Bell:  
+So we'll pick it up right where we've left off.
+
+[01:37:28] Robert Koontz:  
+Okay.
+
+[01:37:29] Art Bell:  
+And I would like to suggest to the audience, if I might, that I'd love to get email from you. If you have an opportunity to fire me an email, I am `artbell@mindspring.com`. That's A R T B E L L, lowercase at mindspring, m i n d s p r i n g, dot com. I try to answer all the email that I can. If I miss you, I'm terribly sorry, but I'm making my best effort. This is Coast to Coast AM.
 
 [01:37:58] Art Bell:  
 Here I am, and that song seems to fit right in. Simple minds, complicated things, and it's difficult for people to understand. But I too, along with Dr. Greer and many others, think that there probably is a free energy solution out there, or an energy solution that's going to bail our butts out before we destroy the planet entirely. It's a matter of finding it, and then I suppose keeping it away from the people who would see it gone until every drop of oil is sucked from the earth and we have done as much destruction as we can. So it's worth pursuing. It certainly is worth pursuing. Bob Koontz is pursuing it, and pretty hard too. Once again, if you'd like to email me, I'd love to get an email from you. I'm `artbell@mindspring.com`. A R T B E L L at `mindspring.com`. We'll be right back.
@@ -835,7 +868,13 @@ No disagreement from me.
 Oh, I know. I've heard you speak on the subject, Art. So let's be very serious about this. Let's don't just dismiss this out of hand and say, "Oh, that's all nonsense," which some physicists do. Not all physicists, but some do. We've got to think about this. And I tell you something. Dr. Thomas Henry Moray was producing 50,000 watts of power from a tabletop unit. Stan Meyer was producing power. There are many people, but you know, I don't know what happens. These people get gobbled up somehow. You know what happens is that
 
 [01:57:01] Art Bell:  
-Well, they don't get taken seriously, doctor. That's yeah. That's what happens. If they were taken seriously, we're here at a break point, so hold tight. My guest is Doctor Robert Koontz, and when we come back, what we're going to do is open the phone lines. And if you're a doubter, if you're a skeptic, or if you're one in agreement, we want to hear from you. This is a topic so important to America and the world. I'm Art Bell. Indeed, here I am, and we forgot to return to my antenna as a topic, which we'll do. I'll probably never see it again the way things are going. But it is a very, very interesting phenomenon that I can't explain, and I've had a lot of knowledgeable people take a look at it, and they just sort of leave shaking their heads. It is something coming from apparently nothing. There's probably an explanation for it, but I certainly don't have it. We'll get back to Robert Koontz in just a moment. Briefly, let's go back to the antenna. I really meant to do that because I've scratched my head over that for years now, and there really is a very, very serious amount of voltage, and actually a serious amount of current that comes from that antenna. And as I mentioned, it does so on cloudless, beautiful days. It does so at times when the electric power, local electric power, has been off, so that rules out any coupling that might have occurred from the electric lines. In other words, this really is energy coming from someplace, and I've had a lot of suggestions about what it might be, as I mentioned, but none that have been nailed down, and people just leave scratching their heads. Any other comments, Doctor?
+Well, they don't get taken seriously, doctor. That's-
+
+[01:57:04] Robert Koontz:  
+One thing, yeah.
+
+[01:57:05] Art Bell:  
+That's what happens. If they were taken seriously, we're here at a break point, so hold tight. My guest is Doctor Robert Koontz, and when we come back, what we're going to do is open the phone lines. And if you're a doubter, if you're a skeptic, or if you're one in agreement, we want to hear from you. This is a topic so important to America and the world. I'm Art Bell. Indeed, here I am, and we forgot to return to my antenna as a topic, which we'll do. I'll probably never see it again the way things are going. But it is a very, very interesting phenomenon that I can't explain, and I've had a lot of knowledgeable people take a look at it, and they just sort of leave shaking their heads. It is something coming from apparently nothing. There's probably an explanation for it, but I certainly don't have it. We'll get back to Robert Koontz in just a moment. Briefly, let's go back to the antenna. I really meant to do that because I've scratched my head over that for years now, and there really is a very, very serious amount of voltage, and actually a serious amount of current that comes from that antenna. And as I mentioned, it does so on cloudless, beautiful days. It does so at times when the electric power, local electric power, has been off, so that rules out any coupling that might have occurred from the electric lines. In other words, this really is energy coming from someplace, and I've had a lot of suggestions about what it might be, as I mentioned, but none that have been nailed down, and people just leave scratching their heads. Any other comments, Doctor?
 
 [01:58:50] Robert Koontz:  
 Well, Art, you know we're talking about a possible electrogravitic interaction. Remember that I indicated that these flying saucers apparently have exploited some sort of electrogravitic interaction. The Biefeld Brown effect is electrogravitic. Your antenna is stuck up in the air and it's got a lot of copper, I assume, and also, well, it's up in the air. It's got gravitational energy up there, and just like if you took a bucket of water and went up five flights, you'd have gravitational energy stored in the water. So basically, your antenna is coupling. There's an electrogravitic interaction that's coupling the electric, the gravitational energy into the copper through a special interaction, a scalar interaction, or a gauge transformation, and that's producing rather complicated effects. To among them is, I believe, negative mass electrons. I believe there are four particles created in what I call a lambda zero zero. It's pretty complicated, but a negative mass electron, a positive mass positron, a negative mass positron, and a positive mass electron get created as a quartet. To make a long story short, there's a buildup of negative mass electrons on your antenna. But negative mass electrons have never been looked for, for one thing. But we don't know if they exist or not. I believe they do. I strongly believe they do, and so I believe that what you're seeing is a combination of factors, among which is negative mass electron buildup.
@@ -850,13 +889,13 @@ Let me say this: normally, the current is induced in a conductor when there's a 
 That's right.
 
 [02:01:27] Robert Koontz:  
-If you take a magnet and you sweep it past a coil, you induce a current. I have all
+If you take a magnet and you sweep it past a coil, you induce a current. A voltage
 
 [02:01:31] Art Bell:  
-That's right,
+That's right.
 
 [02:01:32] Robert Koontz:  
-An occurrence. But if that antenna is fixed to the ground, and the ground and the magnetic field moves with the earth, you're not getting a varying time varying magnetic field. So that would not be a conventional explanation, in my opinion.
+And a current. But if that antenna is fixed to the ground, and the ground and the magnetic field moves with the earth, you're not getting a varying time varying magnetic field. So that would not be a conventional explanation, in my opinion.
 
 [02:01:44] Art Bell:  
 All right. Well, just for the record, the center of that antenna, the feed point, is at 100 feet. The rest of the antenna, which involves well over a mile of wire, actually 2 miles because it's double, is at 75 feet on 13 towers over 5 acres, and it produces. I mean, you know, you would imagine that there'd be a buildup on it, but you can actually go to the switch that's designed to go to ground for safety, and you can just keep throwing it and throwing it and throwing it. So it's not a slow buildup. It's there every time. There's a discharge. Boom! It's there immediately again as strong. So,
@@ -1134,11 +1173,20 @@ Well, okay, that's a conventional physics question. There are two things here: t
 [02:26:01] Art Bell:  
 All right, Brian in Texas, your turn with Doctor Koontz. Brian?
 
-[02:26:08] Caller 12 (Brian):  
-Yes, you are. Yes, how are you doing, Art? And how you doing, Mister Doctor Koontz?
+[02:26:07] Caller 12 (Brian):  
+Yeah, am I on? Yes.
+
+[02:26:09] Art Bell:  
+You are. Mm-hmm.
+
+[02:26:10] Caller 12 (Brian):  
+Yes, how you doing, Art? And how you doing, Mis- Doctor Koontz?
 
 [02:26:12] Robert Koontz:  
 Hello.
+
+[02:26:13] Art Bell:  
+Fine.
 
 [02:26:14] Caller 12 (Brian):  
 Yes, my question is: You were talking earlier on the show about the cannonball that was lifted up off the ground, and I was wondering if you've heard of anything larger that has been lifted up off the ground and levitated and floated around or seen.

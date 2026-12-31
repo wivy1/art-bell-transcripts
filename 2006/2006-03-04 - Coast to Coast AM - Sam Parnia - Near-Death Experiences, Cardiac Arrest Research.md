@@ -443,7 +443,13 @@ You're immortal.
 All beings are immortals. When they live in mortal bodies, they are considered immortals, just as I am today and you are now, and all all those who are listening to the show who are members of the human race. We're immortals who live mortal lives.
 
 [00:32:10] Art Bell:  
-Okay, I can accept that. So so again, you were going to get to why I.
+Okay, I can accept that.
+
+[00:32:12] Caller 5 (Commander Ashtar):  
+Yes.
+
+[00:32:12] Art Bell:  
+So again, you were going to get to why I-
 
 [00:32:16] Caller 5 (Commander Ashtar):  
 Okay, the reason what is taking place is this: planet Earth is in the process of undergoing the end of this age. But this is not the first age of the Earth that is about to be completely reconstructed. This is actually we're actually near the end of the twenty-third age of planet Earth. The Mayan calendar, by the way, it's not five. It's not a 5 million-year-old calendar. It's a five. I'm sorry. It's not a 5,000-year-old calendar. It's a 5.3 million-year-old calendar. Now, what the reason why 97% of every member of the human race today is feeling inside their bones that something is about to take place. For the past 65 months, approximately, is that the end of the twenty-third age on the planet is about to take place, and it will begin at the start of the end of the Mayan calendar. So the Mayans didn't just
@@ -496,8 +502,11 @@ Okay.
 [00:35:59] Caller 6 (Eric):  
 It was probably about ten, eleven o'clock at night, and it was starting to snow a little bit. It was nice and nice and still, and all of a sudden we had this blinking light up above our truck.
 
-[00:36:10] Caller 6 (Eric):  
-We stopped right in the middle of the highway there and got out of the truck, and it was just pure quiet. But this light was up above us.
+[00:36:10] Art Bell:  
+Mmm.
+
+[00:36:11] Caller 6 (Eric):  
+Um, we stopped right in the middle of the highway there and got out of the truck, and it was just pure quiet. But this light was up above us.
 
 [00:36:21] Art Bell:  
 How far?
@@ -1430,7 +1439,13 @@ Are you talking about the global consciousness?
 I certainly am. Yes,
 
 [01:58:32] Sam Parnia:  
-I've heard about them. I don't know enough in detail to be able to comment in any informed way. Yes, absolutely. But I'm aware of it.
+I've heard about them. I don't know enough in detail to be able to comment in any-
+
+[01:58:39] Art Bell:  
+Informed way?
+
+[01:58:40] Sam Parnia:  
+In a- yes, absolutely. But I'm aware of it.
 
 [01:58:42] Art Bell:  
 Uh huh. Well, you're going to absolutely love it. And you know, in view of what you've done, I would think that you should jump right into that because it sort of parallels what you just said about it being separate, but yet still perhaps measurable. They've done good scientific work at Princeton, and they may be measuring collective consciousness. It's really fascinating. Let's go to the phones. First-time caller line. Good morning. You're on the air with Dr. Parnia.
@@ -1664,7 +1679,7 @@ I'd like to submit something that may answer both of those questions: survival o
 Yes.
 
 [02:14:39] Caller 9:  
-I'll pray say it way down. 10 years ago, my sister passed on. She was very ill. Seven and a half weeks after that, I was wide awake. So I decided to read. You know, you can't just stare at walls. I was reading nothing more as strange than one of Emerson's essays, "Wide Awake." Almost as though some doctor had just injected me with sodium pentothal or whatever, I couldn't keep my eyes open. A sudden swish, like someone turned a switch. Two seconds later, I was floating above my body, and the next thing I knew, someone was-I'm getting chills even remembering it-holding my hand, and it was tangible, which means whatever body we were manifesting, it was my sister. And I said, "Jerry, it's you." She said, "Well, of course it is." Real matter-of-factly. I was-I and the first thing this shows I had consciousness. I said, "Am I dead? After all, if Jerry is dead and I'm there with her, I was." She said, "Ah, you know, come on, like like you, how foolish. No one is dead. No one dies." And we were actually flying to a place. Don't ask me where. It was like an alabaster illuminated gazebo, and she said, "Please tell everyone in the family that I knew you wouldn't be afraid," which she's correct. "Tell them everything is hunky dory." That was her favorite expression.
+I'll précis it way down. 10 years ago, my sister passed on. She was very ill. Seven and a half weeks after that, I was wide awake. So I decided to read. You know, you can't just stare at walls. I was reading nothing more as strange than one of Emerson's essays. Wide awake. Almost as though some doctor had just injected me with sodium pentothal or whatever, I couldn't keep my eyes open. A sudden swish, like someone turned a switch. Two seconds later, I was floating above my body, and the next thing I knew, someone was-I'm getting chills even remembering it-holding my hand, and it was tangible, which means whatever body we were manifesting, it was my sister. And I said, "Jerry, it's you." She said, "Well, of course it is." Real matter-of-factly. I was-I and the first thing this shows I had consciousness. I said, "Am I dead? After all, if Jerry is dead and I'm there with her, I was." She said, "Ah, you know, come on, like like you, how foolish. No one is dead. No one dies." And we were actually flying to a place. Don't ask me where. It was like an alabaster illuminated gazebo, and she said, "Please tell everyone in the family that I knew you wouldn't be afraid," which she's correct. "Tell them everything is hunky dory." That was her favorite expression.
 
 [02:15:58] Art Bell:  
 Hunky dory.

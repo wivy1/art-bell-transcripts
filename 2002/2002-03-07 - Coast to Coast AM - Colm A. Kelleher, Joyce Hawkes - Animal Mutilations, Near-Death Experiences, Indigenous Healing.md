@@ -110,16 +110,16 @@ They had just done it 45 minutes previously.
 Right.
 
 [00:10:23] Colm A. Kelleher:  
-The animal was lying spread eagled on its back in the middle of the pasture, obviously having been carefully laid out, the entire middle section of the animal was gone. The only thing left was that the ribs were protruding up from the spine. All of the internal organs were gone. All of the muscle, all of the tissue, all the way from the neck down to the legs. Now, the interesting thing about it was, well,
+The animal was lying spread eagled on its back in the middle of the pasture, obviously having been carefully laid out, the entire middle section of the animal was gone. The only thing left was that the ribs were protruding up from the spine. All of the internal organs were gone. All of the muscle, all of the tissue, all the way from the neck down to the legs. Now, the interesting thing about it was-
 
 [00:10:52] Art Bell:  
-They were just a hill away, a hill and a dip away.
+Well, they were just a hill away, a hill and a dip away, you said.
 
 [00:10:55] Colm A. Kelleher:  
-That's right.
+That's right, and there was-
 
 [00:10:56] Art Bell:  
-Oh my God! So this just happened. Not only that, but excuse me, was this a long-time dog? They'd had a long time.
+Oh my God! So this had just happened. Not only that, but excuse me, was this a long-time dog they'd had a long time?
 
 [00:11:04] Colm A. Kelleher:  
 This was there was about a 45-minute interval between when they tagged the animal and when they returned to the animal.
@@ -389,7 +389,13 @@ Colm, what do you think the average vet, if he were to be called to a scene like
 I would challenge most vets to explain these three cases.
 
 [00:36:02] Art Bell:  
-Oh no, no, no! I'm saying if they came, the average vet would they just sort of write this off in some weird way and walk away shaking their head, or would they report it to somebody?
+Oh no, no, no! I'm saying if they came, the average vet would they just sort of write this off in some weird way and walk away shaking their head,
+
+[00:36:10] Colm A. Kelleher:  
+Yeah.
+
+[00:36:10] Art Bell:  
+Or would they report it to somebody?
 
 [00:36:13] Colm A. Kelleher:  
 It really depends on the person. Most of the veterinarians that we're currently working with are open minded, but we know that from experience in the past that a lot of veterinarians coming upon these kinds of cases would prefer not to pursue them. They would prefer just to write it off.

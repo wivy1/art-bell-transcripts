@@ -197,10 +197,10 @@ Let me guess. He stumbled over the body.
 I don't know, but it was supposedly where he had found him.
 
 [00:32:32] Art Bell:  
-Uh huh. Where the body had been. Nothing
+Uh huh. Where the body had been found.
 
-[00:32:34] Caller 1 (Jeff):  
-Was there when he turned on the lights.
+[00:32:33] Caller 1 (Jeff):  
+And nothing was there when he turned on the lights.
 
 [00:32:35] Art Bell:  
 Well, Jeff, thank you for the story. That's not unusual, and it's a great way to set everything up. I am glad that you were here first. You see, this is the essence, I believe, and I've interviewed many, many, many, many people on Dreamland, this program, and others, experts in this area, and don't ask me because again I'm just a talk host. But when people die suddenly, painfully, sometimes murdered, sometimes with drastically unfinished business, unrequited love, whatever it might be, for some reason the spirit seems to linger. And it - that's two radio station stories in a row. I don't know if I like that, but it's the truth.
@@ -1968,7 +1968,13 @@ No, I don't.
 You don't. All right. Well, we'll put up with it. Go ahead.
 
 [02:06:08] Caller 19:  
-Well, I've got a story that's really gonna scare you and kind of scare me whenever I think about it. But I used to be in the Air Force, and I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
+Well, I've got a story that's really gonna scare you and kind of scare me-
+
+[02:06:14] Art Bell:  
+Hmm.
+
+[02:06:14] Caller 19:  
+Whenever I think about it. But I used to be in the Air Force, and I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
 
 [02:06:23] Art Bell:  
 Right.
@@ -2182,7 +2188,10 @@ Mm-hmm.
 And 5.8 audio. So there you are, everybody. So we're glad you have still got us. Do you have a story?
 
 [02:12:56] Caller 21:  
-Yes, I do. In fact, I've got... It's... I'm not sure just where to start because this. The situation started with Ouija board as you were talking about earlier,
+Yes, I do. In fact, I've got... It's... I'm not sure just where to start because this. The situation started with Ouija board as you were talking about earlier.
+
+[02:13:04] Art Bell:  
+Ah.
 
 [02:13:04] Caller 21:  
 But the part I want to tell you about most occurred further on down. So I'll skip that.

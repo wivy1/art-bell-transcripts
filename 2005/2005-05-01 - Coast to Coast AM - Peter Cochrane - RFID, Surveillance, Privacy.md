@@ -135,10 +135,10 @@ That's really important. That's going to be what is - I think the 7th is Saturda
 Yeah.
 
 [00:27:57] Art Bell:  
-Yeah.
+Yeah, Saturday night.
 
 [00:27:58] Caller 2:  
-I heard someone say that the man that owns the house now is conducting tours through it, and I guess pretty wild stuff happens, you know, while you're in there. So. I don't know if there's any truth to that, but maybe we'll find out there on the 7th, huh?
+Yeah, and I'd heard someone say that the man that owns the house now is conducting tours through it, and I guess pretty wild stuff happens, you know, while you're in there. So. I don't know if there's any truth to that, but maybe we'll find out there on the 7th, huh?
 
 [00:28:14] Art Bell:  
 Well, I don't know about that. I think there was some reference to the current owners, but the show, the real Amityville Horror, you know, the movie is out again. It's a big deal. I had the good fortune to interview George Lutz, the guy right in the middle of the real McCoy, the real Amityville horror, and so we are going to re-air that show next Saturday. That's something you want to make note of. East of the Rockies, you're on the air. Hi.
@@ -201,7 +201,13 @@ Right.
 How could she write notes to the nurses if she had to learn to read and write again?
 
 [00:30:49] Art Bell:  
-Afterwards? I don't know. It may be a lot of time.
+Afterwards?
+
+[00:30:51] Caller 4:  
+Yeah, if you-
+
+[00:30:51] Art Bell:  
+I don't know. It may be a lot of time-
 
 [00:30:53] Caller 4:  
 If you listen to that first interview-
@@ -1143,10 +1149,22 @@ Correct.
 I use them to control all kinds of things, and I say that I control, not controlling me, but I control them. Now, Pat in Phoenix, Arizona, asks a relevant question. Art, pressing an 800 megahertz cell phone transmitter, identical to a microwave oven in some ways, as you know, up against your ear may fry some precious brain cells, but will not raise one's IQ. I'm sure you've had questions about this, Peter. What about microwave radiation and the brain?
 
 [01:54:42] Peter Cochrane:  
-Well, I've yet to see any very definite evidence that there is a problem with a mobile phone and cooking the brain. And I have this problem. The same listeners who worry about cooking their brain with a mobile phone most likely use a cordless phone in their home, and they don't worry about that. And the power coming out of the cordless phone is 10 times greater. They will stand in front of their microwave oven with a power output that is 10,000 times greater, and look through the mesh to see if their food is cooked. And I do it all the time. They never check if the door leaks. You know, if the door is not a good fit. Microwave radiation gets out. They will hold up a camcorder to the eye. They will wear a Walkman or some other electronic device on the hip. All of these things emit radiation of one kind or another. Certainly, the microwave oven will do you a lot of damage if you were to do something silly like take the door off and stick your hands in and that kind of thing. So it's a relative risk. I look at it like this: if there was a problem with a mobile phone, you would have thought that it would have shown up now because people have been using mobile transmitters in the police and in the military of much greater power, and we're talking a mobile phone at a maximum of half a watt compared to a military manpack radio or a police radio, something like ten to a hundred times more power. And we've had no incidences of people being cooked. With the mass usage of mobile phones, we really ought to be seeing a problem if there was one. We've got now a history of using mobile radio devices that goes way back before World War Two, and certainly after World War Two, it's been a very intense and rapid growth of mobile devices. So we've got about 50 years, almost a generation's worth of experience with no certain proof that we have got a problem. Basically, saying we had.
+Well, I've yet to see any very definite evidence that there is a problem with a mobile phone and cooking the brain. And I have this problem. The same listeners who worry about cooking their brain with a mobile phone most likely use a cordless phone in their home, and they don't worry about that. And the power coming out of the cordless phone is 10 times greater. They will stand in front of their microwave oven with a power output that is 10,000 times greater, and look through the mesh to see if their food is cooked. And I do it all the time. They never check if the door leaks. You know, if the door is not a good fit. Microwave radiation gets out. They will hold up a camcorder to the eye. They will wear a Walkman or some other electronic device on the hip. All of these things emit radiation of one kind or another. Certainly, the microwave oven will do you a lot of damage if you were to do something silly like take the door off and stick your hands in and that kind of thing. So it's a relative risk. I look at it like this: if there was a problem with a mobile phone, you would have thought that it would have shown up now because people have been using mobile transmitters in the police and in the military of much greater power, and we're talking a mobile phone at a maximum of half a watt compared to a military manpack radio or a police radio, something like ten to a hundred times more power. And we've had no incidences of people being cooked. With the mass usage of mobile phones, we really ought to be seeing a problem if there was one. We've got now a history of using mobile radio devices that goes way back before World War Two, and certainly after World War Two, it's been a very intense and rapid growth of mobile devices. So we've got about 50 years, almost a generation's worth of experience with no certain proof that we have got a problem.
+
+[01:57:07] Art Bell:  
+So basically, you're saying we ought-
+
+[01:57:08] Peter Cochrane:  
+On the other- on the other- sorry.
 
 [01:57:09] Art Bell:  
-Sorry. Well, I was going to just say no. You're correct. I mean, a generation. We ought to know by now. You were about to say, on the other hand, though.
+Well, I was going to just say, no, you're correct. I mean, a generation. We ought to know by now. You were-
+
+[01:57:14] Peter Cochrane:  
+Yeah, we did.
+
+[01:57:14] Art Bell:  
+You were about to say, on the other hand, though.
 
 [01:57:16] Peter Cochrane:  
 Lots of people have been saved by mobile phones. If you look at the incidence of lives saved by having mobile wireless technology, it is vast, either through police and emergency services or through private individuals. Now, with mobile phones, people's lives are saved every day with mobile phones.

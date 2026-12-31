@@ -243,7 +243,7 @@ Hello?
 [00:10:17] Art Bell:  
 We've got three jurors. We've got Kaal, I believe Kurt, and Matthew. Is that right?
 
-[00:10:26] Caller 5 (Matthew):  
+[00:10:24] Caller 5 (Matthew):  
 I'm here.
 
 [00:10:26] Caller 4 (Kaal):  

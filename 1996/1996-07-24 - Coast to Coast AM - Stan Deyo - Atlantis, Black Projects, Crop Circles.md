@@ -104,10 +104,16 @@ Boy, I could smell the hate too. Just, just, just the blood boiling inside of yo
 Sort of wafting out of your radio speaker grill, huh?
 
 [00:19:21] Caller 2:  
-And there was another thing.
+And there was another thing, if I-
 
 [00:19:22] Art Bell:  
-All right, the other thing we'll have to hold until after the break, as will you. Stay right there. This is CBC.
+All right, the other thing we'll have to hold until after the break.
+
+[00:19:25] Caller 2:  
+Sure.
+
+[00:19:25] Art Bell:  
+As will you. Stay right there. This is CBC.
 
 [00:19:57] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
@@ -2178,16 +2184,16 @@ Do you give any thought to that?
 I can imagine that any information that it was indeed terrorism, you bet it would cause panic. Now, whether they would hold it back or not, I don't know. I know the families are really angry. I mean, they're really angry. They kept their mouth shut. They were in a hotel. Is there a problem there on your end, sir?
 
 [02:06:48] Caller 29:  
-No, I just set the fax machine to.
+No, I just set the fax machine to-
 
 [02:06:50] Art Bell:  
 Oh, I see.
 
 [02:06:51] Caller 29:  
-Oh,
+Send that through to you.
 
 [02:06:51] Art Bell:  
-To send me the fax. Thank you, and I will read that when I get it. All right.
+Oh, to send me the fax. Thank you, and I will read that when I get it. All right.
 
 [02:06:55] Caller 29:  
 Okay.
@@ -3114,10 +3120,16 @@ I-that's news to me. And that's right when I turned in or tuned in was when he w
 Yeah, scientist Dr. Levengood. Everybody's saying it is not a hoax.
 
 [02:40:56] Caller 43:  
-Wow. Now, I know you've talked about them before about the English crop circles, and
+Wow. Now, I know you've talked about them before about the English crop circles, and-
 
 [02:41:04] Art Bell:  
-They're yeah, they're particularly impressive. I mean, they simply could not have been made by man. Period.
+They're-
+
+[02:41:04] Caller 43:  
+Two-
+
+[02:41:05] Art Bell:  
+Yeah, they're particularly impressive. I mean, they simply could not have been made by man. Period.
 
 [02:41:10] Caller 43:  
 Period.

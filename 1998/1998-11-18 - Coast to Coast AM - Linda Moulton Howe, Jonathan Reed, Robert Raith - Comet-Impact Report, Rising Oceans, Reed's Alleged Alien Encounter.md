@@ -161,7 +161,7 @@ Well, I didn't know what had happened. At first, I thought maybe I had killed a 
 Sure.
 
 [00:22:16] Jonathan Reed:  
-Unknown people who get you know for one or another reason.
+Unknown people who get, you know, for one other reason, approach them the wrong way.
 
 [00:22:20] Art Bell:  
 What a horrible mo- That must have been a horrible moment.
@@ -515,7 +515,13 @@ Well, eyelids seemed to be quite tough. The actual tissue was- the muscle tissue
 You've got to stay good and close to the phone, doctor.
 
 [01:07:13] Jonathan Reed:  
-Okay. That's anyway. I was trying to open the eyelid, and the tissue that made up the eyelid and the muscle was very, very tough. Facial structure of this creature was very old-looking.
+Okay.
+
+[01:07:14] Art Bell:  
+That's good.
+
+[01:07:14] Jonathan Reed:  
+Anyway, I was trying to open the eyelids, and the tissue that made up the eyelid and the muscle was very, very tough. Facial structure of this creature was very old-looking.
 
 [01:07:27] Art Bell:  
 Yeah, looks old.
@@ -959,10 +965,10 @@ Yeah.
 Could have been many other things. You're dealing with a whole new type of technology that is far beyond anything we know or understand at this time.
 
 [01:38:18] Caller 1 (Doris):  
-Right. So when you cut through the suit, then wouldn't it have that same effect? So-
+Right. So when you cut through the suit, then wouldn't it have that same effect? Self-defense?
 
 [01:38:22] Jonathan Reed:  
-It didn't.
+I- it didn't.
 
 [01:38:24] Caller 1 (Doris):  
 Yeah.
@@ -2309,7 +2315,7 @@ When he was screaming?
 Yeah.
 
 [02:49:17] Caller 19 (Phil):  
-It was screaming?
+Or it was screaming?
 
 [02:49:18] Jonathan Reed:  
 But unfortunately, that is gone.
@@ -3582,7 +3588,7 @@ That's right, or at least to get something on there.
 All right. Well, again, I want to complain heartily about the fact that all the major wire services picked up and distributed this story of the end of the world coming in 2097. I aired it too. Now I'm the only one airing the fact that it isn't going to happen.
 
 [04:45:39] Linda Moulton Howe:  
-Well, you know-
+Well, you know, Art-
 
 [04:45:40] Art Bell:  
 Shame, shame, shame.

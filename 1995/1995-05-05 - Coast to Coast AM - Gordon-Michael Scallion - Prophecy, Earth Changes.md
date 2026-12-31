@@ -208,6 +208,9 @@ This the sphere, and from that sphere, rays of purple, violet, indigo colors, mo
 
 So, and I could look around, and even at this stage, I'm still thinking that it's something. You know, my technical mind is thinking that this is something technical is going on, and and you know, I don't I've been when I've been sailing, I have seen what they call ball lightning.
 
+[00:14:43] Art Bell:  
+Sure.
+
 [00:14:43] Gordon-Michael Scallion:  
 I've had that experience on my sailboat.
 
@@ -397,6 +400,9 @@ Okay, the progression then was to healing, and if you would again tell that stor
 [00:29:50] Gordon-Michael Scallion:  
 Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and a man was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very, very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
 
+[00:30:32] Art Bell:  
+Mm.
+
 [00:30:33] Gordon-Michael Scallion:  
 So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was there all the time, it wasn't there now and then. Like the visions would come and go, but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
 
@@ -457,10 +463,10 @@ And
 And it also was helping me because what it was saying is that this thing that I was seeing as a negative thing maybe isn't negative after all.
 
 [00:37:11] Art Bell:  
-Had positive applications. Yeah, and so
+Had positive applications.
 
-[00:37:14] Gordon-Michael Scallion:  
-I immediately changed a lot of my religious thoughts and beliefs about negativity. Just kind of vanished because we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
+[00:37:13] Gordon-Michael Scallion:  
+Yeah, and so I immediately changed a lot of my religious thoughts and beliefs about negativity. Just kind of vanished because we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
 
 I then started looking at things and saying, "This is not a curse. That this this is this maybe can be a blessing, and and I just need to develop it. I need to learn how to work with it."
 
@@ -659,6 +665,9 @@ All right. What are you seeing on the one screen, Gordon?
 [00:55:31] Gordon-Michael Scallion:  
 The screen shows a series of changes to the United States that begin with the West Coast. In our original map that we published, we stated that the first phase is three quakes that would occur northeast of Los Angeles, and we forecasted that those things would occur in April of '92, and then again in June of '92.
 
+[00:55:59] Art Bell:  
+Mm-hmm.
+
 [00:56:00] Gordon-Michael Scallion:  
 And the magnitudes would be six and seven, and those things did come to pass. And then the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
 
@@ -671,6 +680,9 @@ That close.
 Yeah, and and I and I think we'll see a magnitude that'll be greater than eight. So that would fulfill that part of the prophecy that there would be three quakes in that area in those specific magnitudes. When those happen, when that completes its cycle, it then establishes a benchmark for other things to happen.
 
 One of the most difficult things with forecasters, whether it's a financial forecaster or any type of forecasting is is time, and so you know if we're into financial matters, we buy all the newsletters and we try to figure out who has a track on what's going to happen and when is gold going to go up, when is silver going to go up, and so forth, so on.
+
+[00:57:14] Art Bell:  
+Mm-hmm.
 
 [00:57:14] Gordon-Michael Scallion:  
 So it's a difficult thing to do, reading the vision and trying to interpret it.
@@ -818,10 +830,10 @@ Yeah, it's a rarity because the conventional methodology for geology to forecast
 But there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July 9th, is when he forecasted this quake would occur.
 
 [01:11:29] Art Bell:  
-Again, and that's
+Again, I-
 
 [01:11:30] Gordon-Michael Scallion:  
-Based on his own data, which which we really don't know what his data is.
+And that's based on his own data, which which we really don't know what his data is.
 
 [01:11:33] Art Bell:  
 And I take it they talk with you privately, even more openly?
@@ -869,7 +881,10 @@ My God!
 [01:14:17] Gordon-Michael Scallion:  
 And I saw Mill Valley and saw and that whole region out there isolated. I saw a lot of just the infrastructure and a major dam totally leaking, breaking, and trying to release release the water from damage. I'm not sure where that dam was, but I did see that that part of the vision. I saw most of the highway, Route 5 in particular, broken up. It was totally impassable, and so then after the event ended, it was there was like a relief.
 
-Most people said, "Well, finally, you know, the big one has occurred. We can get on with our life, and we can we can do a rebuilding program, of course."
+Most people said, "Well, finally, you know, the big one has occurred. We can get on with our life, and we can we can do a rebuilding program."
+
+[01:15:06] Art Bell:  
+Of course.
 
 [01:15:07] Gordon-Michael Scallion:  
 And then the interesting thing is that I was out in California before the first quakes came and warned about them, and the response was not was not a positive one, and so I decided that probably wasn't what I should do. So I've decided not to return to the West Coast because I had I went there and I said what I had to say, and I figured that things just have to kind of move their own way, and I would just continue to send information into California as much as I could.
@@ -1604,15 +1619,12 @@ Our whole system is breaking down. Our immune systems are breaking down. Many of
 Yes.
 
 [02:21:50] Gordon-Michael Scallion:  
-I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere.
-
-[02:22:19] Gordon-Michael Scallion:  
-I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
+I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere. I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
 
 The positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the changing magnetic field of the Earth. Its frequency and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
 
 [02:23:48] Art Bell:  
-But that will be then, and that and this, of course, is is now. And right now, there is a combina. There's a large combination of things that we were we are doing, or almost everything we're doing that is our immune system.
+But that will be then, and that and this, of course, is is now. And right now, there is a combina. There's a large combination of things that we were we are doing, or almost everything we're doing that is attacking our immune system.
 
 [02:24:02] Gordon-Michael Scallion:  
 That is what I see, and I see our subtle bodies being totally drained. They're just being drained from environmental and what I call, you know, just psychic pollution.

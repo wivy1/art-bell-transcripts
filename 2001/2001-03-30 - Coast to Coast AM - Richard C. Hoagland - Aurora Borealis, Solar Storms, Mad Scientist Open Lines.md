@@ -116,7 +116,7 @@ Well, they're moving from west to east here. Okay?
 That's really interesting. I watched one.
 
 [00:03:38] Richard C. Hoagland:  
-We're about 400 miles-
+We're what, we're about 400 miles-
 
 [00:03:40] Art Bell:  
 I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas, from where I am, all the way to the west toward California.

@@ -63,13 +63,13 @@ And how low were these?
 So they were 50 feet high and only 250 feet out from you, and you still could hear nothing but a whisper.
 
 [00:05:00] Phil Leroy (recording):  
-Nothing but a whisper. There were no lights. There were no beacons. There was no marking. On - federal law says they have to have safety beacons. Have to have a port, starboard lights, and a safety strobe.
+Nothing but a whisper. There were no lights. There were no beacons. There was no marking. On - federal law says they have to have safety beacons. They have to have a port, starboard lights, and a safety strobe.
 
 [00:05:19] Linda Moulton Howe (recording):  
-He said nothing.
+These had nothing.
 
 [00:05:20] Phil Leroy (recording):  
-He's had nothing.
+These had nothing.
 
 [00:05:23] Linda Moulton Howe (recording):  
 Was the shape of this particular helicopter recognizable to you in any way?
@@ -81,13 +81,7 @@ No. In fact, I've got a book right here that I've been going over. It's a aircra
 Mm-hmm.
 
 [00:05:40] Phil Leroy (recording):  
-And it has every known air vehicle in it. I know that they weren't Cobras. I know they weren't Apaches. I know they weren't Helvacs, which is a Russian. A
-
-[00:05:53] Linda Moulton Howe (recording):  
-Helvac.
-
-[00:05:56] Phil Leroy (recording):  
-Yeah, I've been going over these silhouettes here, trying to figure out, you know, if any of them were even close, or not.
+And it has every known air vehicle in it. I know that they weren't Cobras. I know they weren't Apaches. I know they weren't Havocs, which is a Russian. A Havoc. Yeah, I've been going over these silhouettes here, trying to figure out, you know, if any of them were even close, or not.
 
 [00:06:07] Linda Moulton Howe (recording):  
 As these passed by you, did you notice anything change as they went past you? And did you watch them until they disappeared, or what happened?
@@ -211,6 +205,9 @@ Very good.
 
 [00:17:22] Art Bell:  
 Okay, good. So you moved into a haunted house.
+
+[00:17:24] Dave Oester:  
+Yeah.
 
 [00:17:24] Art Bell:  
 I mean, how do you know your house is haunted?
@@ -539,10 +536,13 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [00:36:19] Art Bell:  
 Well, it certainly is. Back to Dave Oester and Sharon Gill. I don't want to call them ghostbusters because that is not - that's what it is tempting to call them, but they're not because they don't bust ghosts. They just investigate them, find that most clients don't want them gone. So we'll get back to all that in a moment. Talk about what a ghost really is.
 
-There is a man named John Hanley in Beaverton, Oregon, who runs a very successful home-based computer biz, so successful in fact that he was the subject of a cover gesture and Sharon Gill. Are you two still there?
+There is a man named John Hanley in Beaverton, Oregon, who runs a very successful home-based computer biz, so successful in fact that he was the subject of a cov- Oester and Sharon Gill. Are you two still there?
+
+[00:36:54] Dave Oester:  
+We sure are.
 
 [00:36:54] Sharon Gill:  
-We are
+Oh, yeah.
 
 [00:36:55] Art Bell:  
 Good. All right. I think one of the most important areas to look at first may be what really is a ghost. In other words, I'm a great investigator, and I'm sure you are too, about whether or not we have a life that comes after this one. It is probably one of mankind's biggest questions. And if there are ghosts, and if they are the remnants of or the soul of a departed person, then that is very important evidence toward that, you know, proving that afterlife. On the other hand, if these are fallen angels or some other form of entity that never once was human, it is something else again. Which, in your opinion, is it?
@@ -555,7 +555,7 @@ They've stayed behind, and a lot of them that we've encountered from the stories
 When we go in, we don't make judgments. We're very, very upfront. We go there simply to observe, to document, and to learn.
 
 [00:39:11] Art Bell:  
-Well, Laurie, you tend to come down, both of you, on the side that ghosts or poltergeists are generally friendly or good. But you say there, there, there are indeed good and bad. Now, so many ghosts seem to be manifestations of some tragedy or early or tragic death. Wouldn't these many times be the scarier variety? It seems to me.
+Well, all right. You tend to come down, both of you, on the side that ghosts or poltergeists are generally friendly or good. But you say there, there, there are indeed good and bad. Now, so many ghosts seem to be manifestations of some tragedy or early or tragic death. Wouldn't these many times be the scarier variety? It seems to me.
 
 [00:39:40] Dave Oester:  
 I would think so. Now, now sometimes it's hard to confuse. Now, it's not. It's difficult not to confuse maybe a ghost that's tormented with maybe residual energy left behind because of sorrow or pain that may be imprinted into the area, which you feel in the form of depressions or anxieties.
@@ -779,7 +779,7 @@ No, normally the family or whoever is living there is so excited about the inves
 I see. Well, that would make sense. All right. Now I asked you prior to the break, what has really truly scared you, and you might both want to respond or individually or together. I don't know.
 
 [00:57:27] Dave Oester:  
-Would it individually?
+We'll do it individually.
 
 [00:57:28] Sharon Gill:  
 Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
@@ -1127,10 +1127,13 @@ No, that's a good point, Fritz.
 But yet, ghosts, spirits, and the afterlife - the way I see it - should be and will be in years to come, and I'm talking after the earth changes, that that subject will be handled like a daily weather report, very respectfully, because it's here and we have to deal with it.
 
 [01:18:10] Art Bell:  
-Maybe they'll change the name from Nightline to Night Spirit. I don't know. He does really make a good point. I consider this to be a very, very serious topic, and I take it seriously. And as Fritz points out, the rest of the nation focuses in on you know Halloween one time a year, perhaps, and then there are holiday setting for them.
+Maybe they'll change the name from Nightline to Night Spirit. I don't know. He does really make a good point. I consider this to be a very, very serious topic, and I take it seriously. And as Fritz points out, the rest of the nation focuses in on you know Halloween one time a year, perhaps, and then there are-
+
+[01:18:36] Dave Oester:  
+It's put into a holiday setting for them.
 
 [01:18:38] Art Bell:  
-Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But the mask and the candy business and all the rest of it, instead of this aspect.
+Oh, yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But the mask and the candy business and all the rest of it, instead of this aspect.
 
 [01:19:05] Dave Oester:  
 Well, you know there is a different aspect of it over in the Orient. You know where they honor their ancestors.
@@ -1287,7 +1290,7 @@ Oh,
 And he said, in just part, says I'm just glad that someone finally took me seriously. I don't know if you have any idea what the burden of disbelief can do to a person's life. He'd seen a, actually, he'd heard a ghost, and no one would believe him. And being a funeral director, you - your first impressions would be, why would that be strange?
 
 [01:27:30] Art Bell:  
-Right, most sure.
+Right. Well, sure.
 
 [01:27:30] Dave Oester:  
 I'd feel that way, and yet to him it was. It - and, and by being able to tell me a story, he actually felt better at it because someone took him seriously.
@@ -1508,7 +1511,7 @@ But the theater people were very nice and let us even sit in the seat where Lily
 We went back to take a picture of the bathroom because we did take a picture of the theater. Was with my boyfriend. He asked that we go back. We went back and I didn't feel her in the bathroom this time, but I did feel her behind me, and I did sort of hear voices. I'm wondering if there ever were voices heard from the entities that are in the Liberty Theater.
 
 [01:38:22] Art Bell:  
-No, right?
+All right.
 
 [01:38:23] Dave Oester:  
 There sure are.

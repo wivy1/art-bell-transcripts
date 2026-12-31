@@ -251,7 +251,13 @@ He sure did.
 They weren't as maybe as bombastic as what the National Enquirer had reported, but he did make comments to you know to several credible people to the Washington Post. He was adamant about his sighting. He stuck to it, and he said that if he was to get into office, he would make the information publicly available if it was there to be had. And it never came to be. And a lot of people have kind of called him to task on that. In fact, it was I think it was Thomas Heiman, if I'm not mistaken. He worked with a UFO center somewhere in Wisconsin, and he actually granted Heiman an interview. And he asked him point blank. He said, "Would you reveal it on a public basis?" And Carter said, "Yes, I would." And-
 
 [00:40:27] Art Bell:  
-But he didn't though he didn't. In other words, I am sure that our government, our government, has information on UFOs that they've not released. Lots and lots of information. That's just my opinion, Tobias. But I think they've got a ton of it.
+But he didn't, though. He didn't.
+
+[00:40:30] Tobias McGriff:  
+Well, yeah, and not only that-
+
+[00:40:30] Art Bell:  
+In other words, I am sure that our government, our government, has information on UFOs that they've not released. Lots and lots of information. That's just my opinion, Tobias. But I think they've got a ton of it.
 
 [00:40:47] Tobias McGriff:  
 Well, I tell you, you know, between this film and researching what was going on in Leary and the 701 film, I've had the opportunity to actually get around some of these folks, even military officials and diplomats from South America who are very open, very open about the subject. You know, in the United States, you have to talk to these guys after they retire, and in South America, you can talk to guys you know while they're still active duty. They're very open, that's right. You know, compared to us, right. And you know, absolutely, there is you know something else going on. And you know, speaking of James Fox, you know, his father was a very talented interviewer. He interviewed for Rolling Stone. He interviewed Stephen Hawking several times, and James used to take care of his dad. He had MS, and so he would take him to these interviews. And ultimately, James's dad ended up going with him to interviews. And James was really trying to get Carter to go on record and make good on his promise. This is post presidency, and President Carter was signing books one day, and James and his father were close to where it was going to be going on. And so his you know his dad, I never had a chance to meet him, but he sounds like a wonderful guy. Like you know, just he gets it, and so they go to the book signing, and his dad is in a wheelchair. Jimmy Carter, you know, ever the humanitarian, he comes out, he walks over straight to James's dad, shakes his hand, asks him how he's doing, extremely you know jovial, and James's father buys you know seven or eight books, and because you know President Carter's signing them, so he wants him to have to sign as many books as he will to keep him there in front of him. So he waits in line, and he gets to the front of the line, and President Carter's signing like these seven or eight books, and James is in the back and actually has a camera on President Carter, and James's father asks him point blank about the Leary sighting, about UFO disclosure, about coming clean about what you know they may or may not know, and James has related to me that it was as if some sort of trigger went off, and he said that President Carter's face, the countenance, completely changed, like he just glossed over. He looked around, glossed over, and was completely withdrawn after that statement, like as if he had been trained to have that response.
@@ -473,7 +479,7 @@ Okay, and that was the beginning of the end of politics for me.
 And now, what year was that? Because you, in my life, you catapulted it onto the scene. In my life, in the mid-'90s.
 
 [01:14:30] Art Bell:  
-Okay. You know, I've got to go back and research it. I mean, I had been on the mid-'80s, and what date that was, somebody will have to tell me. I don't remember. It was, you know, it sort of morphed into it slowly, so there was no exact date when it happened. When I did that show with John Lear, the reaction was incredible, and I was working at the time for some very, very conservative people who owned that radio station, and when they heard me start talking to John Lear and about UFOs and all the rest of it, they became apoplectic. I mean, there was just no consoling them. You just can't do it, and I went ahead and did it anyway. Almost got fired, and so I began slowly integrating more and more of it in. And I would end up, you know, like going to the principal's office, in the boss's office, getting reamed out until the first survey came in, and we were number one by such a large margin that everything else was hardly even mentioned in terms of other radio stations. That's how popular it was. And you are going to ask me for a date. I it was a rolling affair. So,
+Okay. You know, I've got to go back and research it. I mean, I had been on the mid-'80s, and what date that was, somebody will have to tell me. I don't remember. It was, you know, it sort of morphed into it slowly, so there was no exact date when it happened. When I did that show with John Lear, the reaction was incredible, and I was working at the time for some very, very conservative people who owned that radio station, and when they heard me start talking to John Lear and about UFOs and all the rest of it, they became apoplectic. I mean, there was just no consoling them. You just can't do it, and I went ahead and did it anyway. Almost got fired, and so I began slowly integrating more and more of it in. And I would end up, you know, like going to the principal's office, in the boss's office, getting reamed out until the first survey came in, and we were number one by such a large margin that everything else was hardly even mentioned in terms of other radio stations. That's how popular it was. And you are going to ask me for a date. I- It was a rolling affair. So there's-
 
 [01:15:47] James Fox:  
 Well, it was a very exciting time for me. And if it wasn't for a handful of people like yourself, I wouldn't have done what I ended up doing, because that piqued my interest at a time. It's sort of an influential time in my life, and I produced. I was very fascinated with your nighttime radio, and I listened to you all the time. And there was an exciting, very exciting time. You know, it was approaching the 50th anniversary of the Roswell incident. We had, I remember, you had all kinds of exciting whistleblowers coming on board. It was a really, really exciting time, and I got involved with decided to make my first film on the subject of UFOs. And I remember, my father's a mainstream journalist, and him just saying, "Son, what are you doing? Like, don't waste your life. There's nothing to it. It's a dead end road. My God, please reconsider it."
@@ -539,10 +545,10 @@ I interviewed John Mack.
 Yes, he showed up. I think within a couple of weeks with a camera crew, and he documented lots and lots of these schoolchildren on camera. Their drawings, discussing about the telepathic communication with some of these students, and he was gathering all this data and doing an investigation for. I'm assuming a documentary film. And then he was struck down, looked the wrong way in London, and got struck down by a taxi cab and died.
 
 [01:22:55] Art Bell:  
-Yes,
+Yes, I recall.
 
 [01:22:56] James Fox:  
-He left. Yeah, I know. So unfortunate. I don't think there's any foul play. I think it was just completely looked the wrong way. But in any case, a lot of the material, or most, all the material was left with Randall Nickerson. The Mack Institute had left this material, and he's been working on a documentary film about this particular incident for since 2006, I believe 2005, 2006. And I had been, I met him at the National Press Club event I did with Leslie Kean back in 2007, and I found out he was working on this case. I know that Steven Spielberg has been fascinated by this case, and I said, "My gosh, you've got all those archive interviews, Randall."
+He left his- Yeah, I know. So unfortunate. I don't think there's any foul play. I think it was just completely looked the wrong way. But in any case, a lot of the material, or most, all the material was left with Randall Nickerson. The Mack Institute had left this material, and he's been working on a documentary film about this particular incident for since 2006, I believe 2005, 2006. And I had been, I met him at the National Press Club event I did with Leslie Kean back in 2007, and I found out he was working on this case. I know that Steven Spielberg has been fascinated by this case, and I said, "My gosh, you've got all those archive interviews, Randall."
 
 [01:23:37] Art Bell:  
 Wow, and you've held them for this much time.
@@ -574,7 +580,7 @@ Yes, it said the images that were and having these women now they could articula
 And also typical.
 
 [01:26:51] James Fox:  
-Yeah, and they gave they sent images of destruction, and that we have to take better care of our environment and the planet. That was the message was we're not being good stewards of the planet.
+Yeah, and they gave they sent images of destruction, and that we have to take better care of our environment and the planet. That was the message was we're not being good stewards of the planet. And then they had-
 
 [01:27:04] Art Bell:  
 That is so familiar. It is so familiar. The guest I had on last night said that,
@@ -978,10 +984,16 @@ Yeah, and then what do we do after we call them out? You know, I mean, we get-
 Well-
 
 [02:21:23] James Fox:  
-What you got to do- It's going to happen. I'm convinced it's going to happen with the people. I mean, I went and handed out copies of Out of the Blue back in 2005 or 2006 to each and every member of the House. I tried to get to the Senate, but I got to the House with, and I had the opportunity to talk with. I thought that you know maybe you know we could get congressional hearings like we had in '66, '68 and what I learned was from that there was level of interest more so with the Republican Party than were the Democratic Party with the UFO phenomenon. But pretty much across the board, they all said. And I spoke mostly with chief of staff, but I did speak with a few congressmen at the time and women. Is that there's no way in hell there are going to be congressional hearings or that they're going to start putting pressure unless they hear from their constituents. It has to come from we the people. So the best thing for us to do, and, Art, you're obviously the best at it than anybody else. But the best thing for us citizens to do is to get the information out there in a way that can be you know obviously entertainment but also information in documentaries and feature films to inform the people on what's really going on because when you hear of a landing case and beings like the Socorro, New Mexico case on its own, you think you know the general guy, the Joe Public thinks, boy, that's a pretty outrageous thing. But when you actually like put that case and you couple with the Ruwa, Zimbabwe case and the Varginha case and all these other cases across the world and the United States of America, you start to see a pattern. You start to see like, well, then they start becoming more and more credible, more and more believable. Wow, this isn't just something you know crackpot you know is from Arkansas. I mean, this is something that's happening across the planet. And I think if you can put together enough good evidence and sift through the crazy and the compelling, that's why we have the title 701. Those stubborn cases, those unambiguous cases. All-
+What you got to do- It's going to happen. I'm convinced it's going to happen with the people. I mean, I went and handed out copies of Out of the Blue back in 2005 or 2006 to each and every member of the House. I tried to get to the Senate, but I got to the House with, and I had the opportunity to talk with. I thought that you know maybe you know we could get congressional hearings like we had in '66, '68 and what I learned was from that there was level of interest more so with the Republican Party than were the Democratic Party with the UFO phenomenon. But pretty much across the board, they all said. And I spoke mostly with chief of staff, but I did speak with a few congressmen at the time and women. Is that there's no way in hell there are going to be congressional hearings or that they're going to start putting pressure unless they hear from their constituents. It has to come from we the people. So the best thing for us to do, and, Art, you're obviously the best at it than anybody else. But the best thing for us citizens to do is to get the information out there in a way that can be you know obviously entertainment but also information in documentaries and feature films to inform the people on what's really going on because when you hear of a landing case and beings like the Socorro, New Mexico case on its own, you think you know the general guy, the Joe Public thinks, boy, that's a pretty outrageous thing. But when you actually like put that case and you couple with the Ruwa, Zimbabwe case and the Varginha case and all these other cases across the world and the United States of America, you start to see a pattern. You start to see like, well, then they start becoming more and more credible, more and more believable. Wow, this isn't just something you know crackpot you know is from Arkansas. I mean, this is something that's happening across the planet. And I think if you can put together enough good evidence and sift through the crazy and the compelling, that's why we have the title 701. Those stubborn cases, those unambiguous cases.
+
+[02:23:16] Art Bell:  
+Right.
+
+[02:23:17] James Fox:  
+All together in a movie.
 
 [02:23:17] Art Bell:  
-Do you want to do? You want to cover the Varginha case? You want to cover that?
+Do you want to- Do you want to cover the Varginha case? You want to cover that?
 
 [02:23:21] James Fox:  
 Sure.
@@ -1283,16 +1295,31 @@ Well, I probably, you know, it's been a long time. I should probably get Travis 
 Hello, Art. Great to speak to you again. I actually called you in the first week of your program. This has been a great episode. My question for your guests is this: within UFO mythology or lore, if you would, there's been stories about underground military bases, and not only about these underground military bases, but there's a connect work or excuse me, a connecting network of tunnels. Do you guys know anything about that? I never really believed it, but I heard a story from someone you know very close to me in the army that testified to the fact that there was a underground tunnel connecting Pittsburgh to a base in Ohio, the Ravenna Arsenal. So I'm wondering if you guys know anything about that. If you heard anything about that, and I appreciate your answer. Thanks.
 
 [02:50:00] Art Bell:  
-All right, either one of you, I've heard a great deal about underground tunnels and bases, actually, but I'll leave it to either one of you to pick up on it. James,
+All right, either one of you, I've heard a great deal about underground tunnels and bases, actually, but I'll leave it to either one of you to pick up on it.
+
+[02:50:11] Tobias McGriff:  
+James, you want to take that one?
 
 [02:50:11] James Fox:  
-Well, I know one.
+Tobias-
+
+[02:50:13] Tobias McGriff:  
+Well, I'm-
+
+[02:50:13] James Fox:  
+Well, you know, one-
 
 [02:50:14] Tobias McGriff:  
-Go ahead, James.
+Go ahead, James. I'm sorry.
 
 [02:50:15] James Fox:  
-I'm sorry. The only thing I can say that I firmly I believe quite solidly is that there was a guy Colonel Weinbrenner who died just a last couple of years who was head of foreign technology at Wright-Patt, and right before he died, and I only know this because I happen to be investigating a deathbed statement made by him, and it led me, and basically what he said was that there was a crash, there were bodies recovered, and they were kept at an underground base in Dulce, and that was a statement that he made to his nurse, and I contacted the person that it went to, which is Bob Emenegger. It's a whole other story, but basically, you know, I contacted Bob and said, Bob, why on earth would Colonel Weinbrenner, you know, on his deathbed, give a statement to his nurse to be given to you about a crash and bodies being kept in underground base.
+Oh, sorry.
+
+[02:50:16] Tobias McGriff:  
+That's all right.
+
+[02:50:17] James Fox:  
+The only thing I can say that I firmly I believe quite solidly is that there was a guy Colonel Weinbrenner who died just a last couple of years who was head of foreign technology at Wright-Patt, and right before he died, and I only know this because I happen to be investigating a deathbed statement made by him, and it led me, and basically what he said was that there was a crash, there were bodies recovered, and they were kept at an underground base in Dulce, and that was a statement that he made to his nurse, and I contacted the person that it went to, which is Bob Emenegger. It's a whole other story, but basically, you know, I contacted Bob and said, Bob, why on earth would Colonel Weinbrenner, you know, on his deathbed, give a statement to his nurse to be given to you about a crash and bodies being kept in underground base.
 
 [02:51:07] Art Bell:  
 Dulce, yes, Utah.
@@ -1753,10 +1780,10 @@ What a good analogy.
 So anyway, yeah. So my feeling is that you know if they were here to do us harm,
 
 [03:21:23] Art Bell:  
-We'd be-
+We'd be gone.
 
 [03:21:23] James Fox:  
-Clearly they could. Yes, exactly. So you know, I think it's and it's just like I said, this is just my humble opinion. I think it's a fairly benign. To me, it seems more like under some sort of surveillance that they're just kind of monitoring our activities. You know, the whole nuclear age, the atomic age, and they came back about the modern day UFO sightings. They seem to have interest in our nuclear capabilities. Look at bed.
+Clearly they could. Yes, exactly. So you know, I think it's and it's just like I said, this is just my humble opinion. I think it's a fairly benign. To me, it seems more like under some sort of surveillance that they're just kind of monitoring our activities. You know, the whole nuclear age, the atomic age, and they came back about the modern day UFO sightings. They seem to have interest in our nuclear capabilities. Look at Bentwaters. Look at Roswell.
 
 [03:21:48] Art Bell:  
 Oh boy, do they ever! Listen, I had a guest on the other night who said, "Look, all of this really, really got wild after we exploded the first nuclear weapon," and it was his theory. It was his theory that so many came to see us and inspect our planet after that happened that they bumped into each other, and that accounts for a lot of the crashes that occurred way back when.

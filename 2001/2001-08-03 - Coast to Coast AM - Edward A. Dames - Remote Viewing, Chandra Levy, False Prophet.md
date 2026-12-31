@@ -231,13 +231,25 @@ Okay. You ready?
 Pen in hand.
 
 [00:26:53] Art Bell:  
-It is Art Bell, of course. PO box.
+It is Art Bell, of course.
+
+[00:26:54] Caller 4 (Leonard):  
+Mm-hmm.
+
+[00:26:55] Art Bell:  
+PO box.
 
 [00:26:56] Caller 4 (Leonard):  
-Do you have a one that's not a PO box?
+Oh, do you have one that's not a PO box?
 
 [00:26:58] Art Bell:  
-No. No. Not that I can give out on the air.
+No.
+
+[00:26:59] Caller 4 (Leonard):  
+No.
+
+[00:26:59] Art Bell:  
+Not that I can give out on the air.
 
 [00:27:01] Caller 4 (Leonard):  
 Because I heard you the other night talking about something you could send to a different address and you could receive it there.
@@ -811,10 +823,22 @@ But you need to quantify them in some way.
 That's what happens is we search automatically our memory to look for a label for that specific word. Let's say the word is a knife. Okay.
 
 [00:53:09] Art Bell:  
-Okay.
+Okay. Okay.
 
 [00:53:10] Edward A. Dames:  
-The concept of a knife exists as a symbol as an archetype in the collective unconscious. Right now, this is part of our attention that's turned toward this event where a knife is involved, and it's an important part of the event. Now we have the idea of knife in our brain as an electrical signal, but we need a label for it in order to make it useful.
+The concept of a knife exists as a symbol, as an archetype
+
+[00:53:14] Art Bell:  
+Right.
+
+[00:53:14] Edward A. Dames:  
+In the collective unconscious.
+
+[00:53:16] Art Bell:  
+Right.
+
+[00:53:16] Edward A. Dames:  
+Now, this is part of our attention that's turned toward this event where a knife is involved, and it's an important part of the event. Now we have the idea of knife in our brain as an electrical signal, but we need a label for it in order to make it useful.
 
 [00:53:31] Art Bell:  
 Right.
@@ -1080,13 +1104,13 @@ Yeah, that's correct. Yeah, that's correct. That was work that I did at a former
 And how far from the island shown on CNN?
 
 [01:15:24] Edward A. Dames:  
-I think it's about 200 miles.
+I think it's about 200 miles, if I'm not mistaken.
 
 [01:15:26] Art Bell:  
-About 200 miles. All right,
+About 200 miles. All right, Ed.
 
 [01:15:28] Edward A. Dames:  
-Kuria is about 200 miles to the northwest.
+Yeah, Kuria is about 200 miles to the northwest, I think.
 
 [01:15:30] Art Bell:  
 All right, hold it right there. We'll be right back.

@@ -235,7 +235,13 @@ And that odd shuffle. So there's something going on, and you know, I followed th
 Yeah,
 
 [00:09:54] Chuck Shramek:  
-The observatories were were no long we're posting pictures from smaller and smaller telescopes. In fact, the night that a lot of this broke, the night of your famous Thanksgiving broadcast, I noticed that the JPL web or comet's home page, they threw up a picture, a new picture, and they hadn't had one on there since August. They threw up a new picture, but it was from the observatory in Slovenia, using a Slovenia not comparable to mine. I thought I ought to donate my telescope to Slovenia.
+The observatories were were no long- were posting pictures from smaller and smaller telescopes. In fact, the night that a lot of this broke, the night of your famous Thanksgiving broadcast, I noticed that the JPL web or comet's home page, they threw up a picture, a new picture, and they hadn't had one on there since August. They threw up a new picture, but it was from the observatory in Slovenia, using a telescope-
+
+[00:10:22] Whitley Strieber:  
+Slovenia?
+
+[00:10:23] Chuck Shramek:  
+Not comparable to mine. I thought I ought to donate my telescope to Slovenia.
 
 [00:10:27] Whitley Strieber:  
 That's incredible. That I did not know, Chuck. I mean, in other words, what you're saying is the community has been trying to blind us to the actual appearance of this comet.
@@ -397,10 +403,28 @@ Sure.
 Now there are a lot of people out there who say, "Who knows what the hell this thing is?" But do you have anything? What do you think this thing is?
 
 [00:16:59] Art Bell:  
-All right, that's a straight-out question. Whitley, what do you think it is?
+All right, that's a straight-out question. Whitley,
+
+[00:17:01] Whitley Strieber:  
+Okay.
+
+[00:17:02] Art Bell:  
+What do you think it is?
 
 [00:17:02] Whitley Strieber:  
-Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any definitive statements. Definitive statements. What do you think? Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past 50 years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of an intelligence that is very, very different from ours in many respects to communicate with us and to make our make us aware of its presence.
+Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any-
+
+[00:17:09] Art Bell:  
+Definitive statements.
+
+[00:17:10] Whitley Strieber:  
+Any definitive statements.
+
+[00:17:10] Art Bell:  
+What do you think?
+
+[00:17:11] Whitley Strieber:  
+Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past 50 years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of an intelligence that is very, very different from ours in many respects to communicate with us and to make our make us aware of its presence.
 
 [00:17:50] Art Bell:  
 All right, Whitley, hold it right there. We'll be right back. This is CBC.
@@ -796,7 +820,7 @@ Yeah, I'm Doug. I'm calling from Coquitlam, British Columbia.
 Yes, sir.
 
 [00:44:15] Caller 7 (Doug):  
-Hello, Mr. Strieber.
+Hello, Mr. Strieber. This is-
 
 [00:44:17] Whitley Strieber:  
 Hi, how are you?
@@ -1080,11 +1104,11 @@ I absolutely agree with you. Wildcard line, you're on the air with Whitley Strie
 [01:05:34] Caller 12:  
 Hi, Art and Whitley.
 
-[01:05:36] Art Bell:  
-Right.
+[01:05:36] Whitley Strieber:  
+Hi.
 
-[01:05:37] Caller 12:  
-Pleasure to speak to you both.
+[01:05:36] Caller 12:  
+It's a pleasure to speak to you both.
 
 [01:05:38] Art Bell:  
 Where are you, sir?

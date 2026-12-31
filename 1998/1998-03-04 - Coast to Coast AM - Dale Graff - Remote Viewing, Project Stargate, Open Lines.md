@@ -3020,10 +3020,16 @@ If remote influencing was possible, you and I both know damn well they would be 
 I would have my doubts. There's so much going on right now with human use and all that. You know, again, even without my opinion, I think the remote influencing potential of adversely affecting someone, whether friend or foe, is just
 
 [03:20:22] Art Bell:  
-Ah, but that was not the spirit of the question. The spirit of the question was make the assumption that remote influencing, even on the negative side, is possible. If that were our intelligence agencies surely would pursue it.
+Ah, but that was not the spirit of the question. The spirit of the question was make the assumption that remote influencing, even on the negative side, is possible. If that were so, our intelligence agencies surely would pursue it.
 
 [03:20:38] Dale Graff:  
-I don't think so. I think really no. I think the it was such it would be such a huge step from a few statistical deviations of what's been found in the laboratory to does this thing really lead to something practical, which I really doubt.
+I don't think so. I think-
+
+[03:20:39] Art Bell:  
+Oh, really?
+
+[03:20:40] Dale Graff:  
+No, I think the- it was such- it would be such a huge step from a few statistical deviations of what's been found in the laboratory to does this thing really lead to something practical, which I really doubt.
 
 [03:20:54] Art Bell:  
 Oh yeah, but my question assumed that it was practical, and then asks about the I suppose the ethics of intelligence agencies.
@@ -3152,7 +3158,13 @@ Every time, waiting on her.
 Yep, yep, yep, yep, yep. We covered that earlier. I know we could do and will do programs on that. Believe me, we will. West of the Rockies, you're on the air with Dale Graff. Hi.
 
 [03:27:02] Caller 23 (Brad):  
-Hi. Good morning, Art and Dale. This is Brad from Santa Cruz, California.
+Hi. Good morning, Art and Dale. This is Brad from
+
+[03:27:05] Dale Graff:  
+Hello.
+
+[03:27:05] Caller 23 (Brad):  
+Santa Cruz, California.
 
 [03:27:06] Art Bell:  
 Yes, sir.

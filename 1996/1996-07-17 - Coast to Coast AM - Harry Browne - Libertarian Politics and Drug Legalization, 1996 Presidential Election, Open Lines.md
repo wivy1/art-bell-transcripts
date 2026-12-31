@@ -199,10 +199,10 @@ Well, the question of what should be defaced is of course a subjective one. It m
 Guns. Where do you stand on guns, Harry? The other day, Bob Dole did an amazing about-face with regard to the repeal of the assault weapons ban, which I considered to be a joke anyway. And he's backing away from it, moving toward the middle, if not moving toward Mr. Clinton. You're a libertarian. I would think your position on guns would be
 
 [00:38:15] Harry Browne:  
-That the Bill of Rights is an absolute, literal document. You have a right to keep and bear arms, and it doesn't matter if some lunatic shoots up a restaurant in Texas. It doesn't change that in any way whatsoever. If you do anything with a gun to intimidate somebody, threaten him, hurt him, harm him in any way whatsoever, you should be prosecuted. But as long as you keep that gun for self-defense, as long as you keep that gun to yourself, then why in the world should the federal government have any interest in it whatsoever? I would, of course, push very, very hard to repeal the assault weapons ban. I would push hard to repeal the Brady bill and, in fact, to repeal all the gun control legislation that the federal government has imposed upon us. But it goes even further than just the Second Amendment. The entire Bill of Rights has to be respected for a change. None of this business of well, yes, you can take away free speech from people if the government shows that it has a compelling interest to do so. The whole idea of the Constitution was to prevent the politicians from having a compelling interest in overruling your rights. Those rights are absolute; they are not there with qualifications. You have a right to be safe from search and seizure, even if some DEA agent thinks you fit the profile of a drug dealer and you're carrying too much cash when you walk through the airport or whatever it may be. We have to restore the Bill of Rights, and in a Browne Harry Browne administration, anyone who was found guilty within the executive branch of violating anyone's rights according to the Bill of Rights would be subject to censure, dismissal, or even prosecution, depending on the severity of the
+That the Bill of Rights is an absolute, literal document. You have a right to keep and bear arms, and it doesn't matter if some lunatic shoots up a restaurant in Texas. It doesn't change that in any way whatsoever. If you do anything with a gun to intimidate somebody, threaten him, hurt him, harm him in any way whatsoever, you should be prosecuted. But as long as you keep that gun for self-defense, as long as you keep that gun to yourself, then why in the world should the federal government have any interest in it whatsoever? I would, of course, push very, very hard to repeal the assault weapons ban. I would push hard to repeal the Brady bill and, in fact, to repeal all the gun control legislation that the federal government has imposed upon us. But it goes even further than just the Second Amendment. The entire Bill of Rights has to be respected for a change. None of this business of well, yes, you can take away free speech from people if the government shows that it has a compelling interest to do so. The whole idea of the Constitution was to prevent the politicians from having a compelling interest in overruling your rights. Those rights are absolute; they are not there with qualifications. You have a right to be safe from search and seizure, even if some DEA agent thinks you fit the profile of a drug dealer and you're carrying too much cash when you walk through the airport or whatever it may be. We have to restore the Bill of Rights, and in a Browne Harry Browne administration, anyone who was found guilty within the executive branch of violating anyone's rights according to the Bill of Rights would be subject to censure, dismissal, or even prosecution, depending on the severity of the offense.
 
-[00:39:50] Art Bell:  
-Offense. This present administration has such problem. Now, I would like to talk to you about their problems, General. I mean, Whitewater, Travelgate, worst of all, this FBI files business. I have been amazed, Harry, at the lack of public outrage at the FBI files scandal. I attribute it to the fact that the Republicans, for so long, have been pounding on Clinton without effect, without good ammunition. That when something finally came along that was truly egregious, the public kind of yawned.
+[00:39:53] Art Bell:  
+This present administration has such problem. Now, I would like to talk to you about their problems, General. I mean, Whitewater, Travelgate, worst of all, this FBI files business. I have been amazed, Harry, at the lack of public outrage at the FBI files scandal. I attribute it to the fact that the Republicans, for so long, have been pounding on Clinton without effect, without good ammunition. That when something finally came along that was truly egregious, the public kind of yawned.
 
 [00:40:29] Harry Browne:  
 I think you're absolutely right. I think you have put your finger right on it. That in effect, it is as though they have been crying wolf for so long. They may not be crying wolf. There may be all sorts of things under the surface there in Whitewater and so on. But they picked a scandal that was impossible for the average person to understand. What is so bad about buying a land investment and losing money on it? Sure, that's a mistake, but that's not a crime. Now that isn't what Whitewater is, but that's the only way the average person can see it. And so they wonder why everybody is getting upset about it. It must be a political ploy, part of the Republicans. And now, when you get to something that is more straightforward, like the Filegate thing, it is as you say, too late now to be coming forward and saying that this is something terrible that the public should be aroused about. I think the Republicans make a great mistake in pounding on Clinton's character for two reasons.
@@ -249,11 +249,11 @@ All right, well here's something that might help, Harry. I've got a New York Tim
 [00:50:06] Harry Browne:  
 Oh, certainly, I would accept anybody's endorsement, and it isn't even a case of accepting it. It's just you don't denounce because people have the right to make their own decisions. And if somebody chooses to vote for me, it's not up to me to tell him that he can't vote for me. I think that the NRA would be very, very wise to withhold that endorsement, even if Dole changed his mind and came back and said, "Gee, I made a mistake. I really would work to repeal the assault weapons ban." As long as the NRA will continue to support Republican candidates, no matter what happens, then the Republican candidates are never going to have to cater to the NRA or to take them seriously because they consider them to be in their pocket. And it isn't enough just to withhold support, but to give support to Harry Browne, the Libertarian candidate, would be the most powerful thing the NRA could do.
 
-[00:50:56] Art Bell:  
-So with open
+[00:50:57] Art Bell:  
+So with open arms-
 
-[00:50:56] Harry Browne:  
-Arms to make sure that it's known that its message is taken seriously in the future.
+[00:50:58] Harry Browne:  
+To make sure that it's known that its message is taken seriously in the future.
 
 [00:50:59] Art Bell:  
 All right, so with open arms, you would welcome it,
@@ -1476,10 +1476,10 @@ All right. Sure. Where are you?
 Oh, Oklahoma.
 
 [02:50:32] Art Bell:  
-Oklahoma. All right. NAFTA and GATT. Well,
+Oklahoma. All right. NAFTA and GATT, Harry?
 
-[02:50:34] Harry Browne:  
-As we discussed earlier, I believe that you should be free to buy whatever you want from whomever wants to sell it to you anywhere in the world. But I don't think we get that way by creating 1,300-page regulations like the NAFTA agreement or and all of the GATT agreements. I don't see any reason for the United States to be involved in any international agencies at all. I don't do not see where it furthers our interests in any way whatsoever.
+[02:50:35] Harry Browne:  
+Well, as we discussed earlier, I believe that you should be free to buy whatever you want from whomever wants to sell it to you anywhere in the world. But I don't think we get that way by creating 1,300-page regulations like the NAFTA agreement or and all of the GATT agreements. I don't see any reason for the United States to be involved in any international agencies at all. I don't do not see where it furthers our interests in any way whatsoever.
 
 [02:51:00] Art Bell:  
 So you would just have open borders. In other words, you want to buy something from Japan? Fine, let the ship come in. We'll buy it. Right?
@@ -1545,21 +1545,21 @@ This is Dan from Utah.
 Utah, yes.
 
 [02:52:39] Caller 16 (Dan):  
-Okay. I'd like to talk to Harry Browne about a few things. First, the voting. I believe I have a better way of doing the voting thing. The way to do it is to remove the restrictions on the number of people you can vote for.
-
-[02:52:57] Harry Browne:  
-Right. Well,
+Okay. I'd like to talk to Harry Browne about a few things. First, the voting. I believe I have a better way of doing the voting thing. The way to do it is to remove the restrictions on the number of people you can vote for. And-
 
 [02:52:57] Art Bell:  
-We've already covered that one.
+Right. Well, we've already covered that one.
 
-[02:53:00] Harry Browne:  
-Yeah. And we don't have too much time, Dan. We're about to hit the hour. And
+[02:52:59] Caller 16 (Dan):  
+And how often you-
 
-[02:53:04] Caller 16 (Dan):  
-On big business.
+[02:52:59] Harry Browne:  
+Yeah. And we don't have too much time, Dan. We're about to hit the hour.
 
-[02:53:05] Art Bell:  
+[02:53:03] Caller 16 (Dan):  
+Okay. And on big business.
+
+[02:53:06] Art Bell:  
 Yes.
 
 [02:53:06] Caller 16 (Dan):  

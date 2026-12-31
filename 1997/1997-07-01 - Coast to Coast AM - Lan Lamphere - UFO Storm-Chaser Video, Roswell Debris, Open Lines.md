@@ -86,7 +86,7 @@ Yes.
 And it's very nice, and I'm very honored to talk to you too. Also.
 
 [00:08:55] Art Bell:  
-All right. Thank you very much for the call. That's why I had land back. Obviously, what he's got is very anomalous, and he's being very careful in how he's dealing with this. And putting the AVI file up, I think, is a very generous, credible thing to do. So, to get to his site, you can go to my site www.artbell.com, and in the guest section, even in the new section, you will see a link to the Windchaser website. On my international line, you are on the air. Good morning.
+All right. Thank you very much for the call. That's why I had Lan back. Obviously, what he's got is very anomalous, and he's being very careful in how he's dealing with this. And putting the AVI file up, I think, is a very generous, credible thing to do. So, to get to his site, you can go to my site www.artbell.com, and in the guest section, even in the new section, you will see a link to the Windchaser website. On my international line, you are on the air. Good morning.
 
 [00:09:39] Caller 2 (Catherine):  
 Hello, Art. It's Catherine calling from Vancouver.
@@ -506,7 +506,7 @@ That's okay. I've been called much worse.
 Well, actually, I insinuated it.
 
 [00:25:02] Art Bell:  
-That's all right. I listen. I have a very thick skin.
+That's all right. I- listen, I have a very thick skin.
 
 [00:25:07] Caller 6:  
 Well, it's not polite for me to take advantage of that.
@@ -515,7 +515,13 @@ Well, it's not polite for me to take advantage of that.
 It's all right.
 
 [00:25:11] Caller 6:  
-I have two comments. My first comment is, like, when they invented the microscope, didn't that really change how we looked at everything? Something in the past, I know. Something. The telescope, the microscope, some kind scientific analysis tool.
+I have two comments. My first comment is, like, when they invented the microscope, didn't that really change how we looked at everything?
+
+[00:25:22] Art Bell:  
+Uh, w-
+
+[00:25:23] Caller 6:  
+Something in the past, I know. Something. The telescope, the microscope, some kind of scientific analysis tool.
 
 [00:25:33] Art Bell:  
 With regard to what?
@@ -761,10 +767,16 @@ Hello. Turn off your radio.
 Okay. This is Dorothy from Wilsonville, and I want to know if you know about the six and a half hour coverage on PBS Friday, starting at noon, about the Pathfinder landing on Mars.
 
 [00:34:53] Art Bell:  
-Well, there's all kinds of coverage plans.
+Well, there's all kinds of coverage planned, yes.
 
 [00:34:57] Caller 9 (Dorothy):  
-Yes. Yes. Mhm. But I thought, well, you probably heard, maybe you heard about it, and I wanted to remind you of it in case you that particular broadcast is on public broadcast.
+Yes.
+
+[00:34:57] Art Bell:  
+Mm-hmm.
+
+[00:34:59] Caller 9 (Dorothy):  
+But I thought, well, you probably heard, maybe you heard about it, and I wanted to remind you of it in case you that particular broadcast is on public broadcast.
 
 [00:35:11] Art Bell:  
 Oh, I will be glued to any coverage of the Pathfinder landing.
@@ -998,7 +1010,7 @@ And this time it wasn't. They were working with flashlights, yet the packet stat
 That's correct. I appreciate the call, sir. Thank you. Yes, I think the situation on Mir is very serious indeed. Regard to the dust storm on Mars, I don't know, folks. I'm just reporting it to you as I get it. I got it about two days ahead of the mainstream press, and people said I was crazy. Now it's in the mainstream press, and I'm hearing that there could be winds in the area of if it builds 300 miles an hour. I'm no expert, but I imagine this thing bouncing down onto the surface of Mars, and if there are winds in the area of 300 miles an hour, I would think it would just blow it along. Now certainly they're not going to open it up under those conditions, but it would blow along the surface, or perhaps even become airborne, can say there is air there, and there is to some degree, and until it finally would come to rest in some sort of crevice or get caught somewhere, and as you know, and Richard explained, it is then open like a petal. Well, if it gets caught in a crevice, obviously it's not going to be open, is it? So I don't know. We'll have to wait and see. East of the Rockies, you're on the air. Hi. Hello. Goodbye. West of the Rockies, you are on the air. Good morning.
 
 [00:48:37] Caller 12:  
-Yes, I was sitting here and wondering, here back about the late '80s, on Discovery Channel they were discussing electromagnetic fields and supposedly how the Russians created pillars to change weather patterns. Okay. I was wondering how that, or if it played into anything that dealt with what we have been talking about in the last couple weeks.
+Yes, I was sitting here listening and wondering, here back about the late '80s, on Discovery Channel they were discussing electromagnetic fields and supposedly how the Russians created pillars to change weather patterns. Okay. I was wondering how that, or if it played into anything that dealt with what we have been talking about in the last couple weeks.
 
 [00:49:17] Art Bell:  
 You mean like our changing weather? I have absolutely no idea. I've heard a lot about efforts to modify or change the weather, but I wouldn't know. I'm just observing. For example, Reuters News. Let me read you this: The French and Italian-speaking parts of Switzerland, including the lakeside city of Geneva, has had two and three times the normal level of rain in June. Rain was much heavier than normal throughout the Alpine country in June, during which the sun only appeared six days. Flooding has damaged grain crops (including wheat, colza), vineyards, fruit orchards, especially in the agricultural states of Vaud and Valais, according to Swiss newspapers. Average rainfall in June is 80 millimeters, but reached double that level around Lake Geneva, and triple that level in other parts of that country. Hail the size of ping pong balls, on Sunday caused several million Swiss francs damage.
@@ -1159,13 +1171,13 @@ Hi, Art. This is Mike from Santa Rosa, California.
 Hi, Mike.
 
 [01:06:20] Caller 16 (Mike):  
-Thanks for playing Highway Man.
+Thanks for playing The Highwayman. I just love that song.
 
 [01:06:23] Art Bell:  
-I just love that song.
+I know. It's incredible.
 
-[01:06:23] Caller 16 (Mike):  
-I know it's incredible. But I was calling because a, it looks like Richard may have Richard may be proven right yet again.
+[01:06:24] Caller 16 (Mike):  
+But I was calling because, A, it looks like Richard may have- Richard may be proven right yet again.
 
 [01:06:31] Art Bell:  
 Well, it's tiresome, isn't it?

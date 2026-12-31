@@ -1618,7 +1618,7 @@ Doctor. All right.
 Yeah.
 
 [01:20:19] Art Bell:  
-We're going to kind of halt it here, but I want to give you a chance to give out a number. I think you've got a book, don't you?
+We're going to, um, we're going to kind of halt it here, but I want to give you a chance to give out a number. I think you've got a book, don't you?
 
 [01:20:26] Fred Bell:  
 Yeah, I've got several books, and I've got a toll-free number for information.
@@ -2392,7 +2392,7 @@ No?
 No.
 
 [02:01:01] Caller 13 (David):  
-I've been trying to-
+I've been trying to prac-
 
 [02:01:02] Art Bell:  
 Not, not, not that I know of.

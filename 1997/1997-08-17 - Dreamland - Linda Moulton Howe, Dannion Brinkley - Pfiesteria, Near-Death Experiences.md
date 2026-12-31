@@ -131,10 +131,10 @@ Well, I'm in Virginia Beach.
 Virginia Beach.
 
 [00:34:52] Dannion Brinkley:  
-No matter how bad that heart problem gets, and let me say this first: thanks for saying those things about me. You remember, innate in all of us is the ability to perceive and understand the world around us in different dimensions because we're spiritual beings. And I learned it from having a near-death experience, like a lot of your listeners know, and I'd like to say this to them: from all the letters from the last show, of all the people who wrote, I appreciate their comments about you and about me and what they say, and how encouraging it is to know that when we are just honest and you talk about what's really real and what happens in your life, and people accept it from that place, then the world changes a little more. And I want to tell everybody who ordered my books, they're coming. I just didn't realize that many people left you and me out. I just didn't realize.
+No matter how bad that heart problem gets, and let me say this first: thanks for saying those things about me. You remember, innate in all of us is the ability to perceive and understand the world around us in different dimensions because we're spiritual beings. And I learned it from having a near-death experience, like a lot of your listeners know, and I'd like to say this to them: from all the letters from the last show, of all the people who wrote, I appreciate their comments about you and about me and what they say, and how encouraging it is to know that when we are just honest and you talk about what's really real and what happens in your life, and people accept it from that place, then the world changes a little more. And I want to tell everybody who ordered my books, they're coming. I just didn't realize that many people loved you and me, Art. I just didn't realize.
 
 [00:35:50] Art Bell:  
-Yeah, there's group people out there, aren't there?
+Yeah, there's good people out there, aren't there?
 
 [00:35:53] Dannion Brinkley:  
 They're wonderful, and so I think that the what I decided to do from our last conversation was through Zahi Hawass in Egypt and Robert Bauval, I decided to track them down and to see where and what the issues were and how to give a good report like the lady who just spoke earlier, how to give a good report on my perception of being around these people in a group setting and seeing. And they just met at the ARE in Virginia, and it finished today. So
@@ -311,7 +311,7 @@ This is USA Radio News.
 New York City Police Chief Howard Safir says he believes up to five officers could have been involved in last week's arrest and gruesome beating of a Haitian immigrant who remains hospitalized in critical condition. New York's Mayor Rudolph Giuliani says the one officer who blew the whistle on the incident deserves praise.
 
 [00:56:44] Rudolph Giuliani (recording):  
-No one's the first one that steps over the line though that is entitled to the greatest credit, and I think this police officer is entitled to a lot of praise.
+It's always the first one that steps over the line though that is entitled to the greatest credit, and I think this police officer is entitled to a lot of praise.
 
 [00:56:51] Russ Rossman:  
 But a group of black officers disagrees, and their spokesman Michael Graves called the mayor's comments irresponsible.
@@ -398,13 +398,19 @@ Lightning shaman,
 A lightning shaman. So I started looking and finding. I wrote about it in that piece. It's the last chapter, which is where I've, you know, it's the next adventure in Dannion's saga. Trying to find out who he is in the context of the spiritual, mental, because he knew who he was in the physical world. He thought he knew he was in the mental world, and he had no idea of who he was in the spiritual world. And I've learned I'm like everyone else who's listening to me on this phone. We are great, powerful, and mighty spiritual beings, and we have a job to do here, and we've come to do it. So, what's really gotten really wonderful for me is I've always tried to figure out how, from this very left brain side of me, that I can make the transition. And just recently, they've come up with a new form of medicine in the office of alter in the office of disease prevention, in the National Institute for Health, in rare diseases and disorders, a person being struck by lightning has now become its own form and discipline of medicine, because of the unique things that happens to a person who are struck by lightning, as opposed to people who have other forms of electrical, fusion, or electrotransmission.
 
 [01:11:42] Art Bell:  
-All right, let's good. Let's we'll talk about that. But Dannion, answer my one question: Why will the hair not regrow on your body? Have they addressed that with you? They don't
+All right, let's good. Let's we'll talk about that. But Dannion, answer my one question: Why will the hair not regrow on your body? Have they addressed that with you?
 
 [01:11:52] Dannion Brinkley:  
-Address things like that, Art.
+Well, they don't address things like that, Art.
 
 [01:11:54] Art Bell:  
-They don't. Is that something that they address? All right. I interviewed. This is going to fall right in, Dannion. I interviewed somebody from a company called Par Inc., which is a private company doing research on psychic ability and the ability of the human mind, for example, to influence a random number generator. Very, very interesting work. Came originally from Princeton, and they have begun to do EKG studies on people who are able to develop psychic or have psychic ability to determine where in the brain, and they're beginning to find out where in the brain there is activity when they're using this kind of ability. And I would think that it would be possible, Dannion, that your brain and the brain of anybody else struck by lightning Could be activated in a way that other brains are not. I don't know. That's just a stab in the dark.
+They don't. I see.
+
+[01:11:55] Dannion Brinkley:  
+That's not something that they address.
+
+[01:11:57] Art Bell:  
+All right. I interviewed. This is going to fall right in, Dannion. I interviewed somebody from a company called Par Inc., which is a private company doing research on psychic ability and the ability of the human mind, for example, to influence a random number generator. Very, very interesting work. Came originally from Princeton, and they have begun to do EKG studies on people who are able to develop psychic or have psychic ability to determine where in the brain, and they're beginning to find out where in the brain there is activity when they're using this kind of ability. And I would think that it would be possible, Dannion, that your brain and the brain of anybody else struck by lightning Could be activated in a way that other brains are not. I don't know. That's just a stab in the dark.
 
 [01:12:51] Dannion Brinkley:  
 When they create a new discipline of studying of medicine and make a rare disease out of it, I mean a rare disorder out of it. Don't you think one of these guys must have read something about what happens to lightning shamans?
@@ -880,11 +886,17 @@ Now the other stuff I don't know. I'd have to be closer to you. But here's the p
 [02:15:47] Art Bell:  
 Oh, it must be something. Your book, At Peace in the Light, is right now the only one left, huh?
 
-[02:15:56] Dannion Brinkley:  
-That's it. *Saved by the Light* is in paperback. But the hardback edition. The what I offer us.
+[02:15:53] Dannion Brinkley:  
+That's it.
+
+[02:15:54] Art Bell:  
+All right, yeah-
+
+[02:15:54] Dannion Brinkley:  
+*Saved by the Light*'s in paperback, but the hardback edition. The what I offer us.
 
 [02:16:00] Art Bell:  
-We wiped those out last time.
+We wiped those out last time, huh?
 
 [02:16:01] Dannion Brinkley:  
 Oh, you wiped them from the face of the earth.
@@ -974,10 +986,10 @@ All right, was Senate Bill 578 and House Bill what?
 And I'm asking everybody out there to call and write their congressman and this senator and ask them to please support this bill. And if they're interested in information about the bill, or they're interested in what I'm doing with the Compassion in Action to be a part of it, I wanted to give them these numbers so they could call or write and help me put this together and become a part of it. Sure. It's called Compassion in Action, and it teaches the techniques that I've learned and studied throughout the years. It keeps an update on what's going on in the alternative and the spiritual nature of applied medicine, with stuff from Larry Dossey and Judith Orloff and Will Raymond and everyone else that I can get to contribute to it. It's Compassion in Action, and it's post office box 84013. It's in Los Angeles, California, nine zero zero seven three, and the email address is `ciadmin@aol.com`. And why it's in California? This is something I'd like to really tell everybody if they get a chance to tell someone they to appreciate this. When you hear about Hollywood, what happened when I tried to begin to figure out how to do this and to develop a program and then a foundation where people could come on and they could have companions over email and over the internet where we can talk and keep up with the daily hospice workers and hospice volunteers, and how to keep information passing between us. Paramount Studios, Fox Studios, and a whole group of people in Los Angeles came together to help me. And I'd like to make a special say thank you to Paramount, and thanks to Fox, and thanks to Coples from Copleswin Productions, and even more to thankful to the Veterans Administration in Los Angeles for helping develop innovative programs to help veterans, and to the General Veterans Systems. And we hear a lot of stuff about VAs. They're taking really good care of my father, and they're doing the best they can. And I want to help develop programs for veterans, and so if people would write me, I would send them pieces of all the information. And if they're interested in the medical access bill, since I'm underwriting it myself, if they send me a dollar or two, so I can pay for the postage to send the information out, or anything that they would donate is tax free, I'd appreciate it. And I just wanted people to know how to find me. And one other thing, Art, the people who are listening out there, I'm going to Egypt too. I've been going there for years and years. I go to the Yucatan because I believe this Mayan business and that pyramid story. And I go to Peru. If they're interested in that literature, just write me. Please try to send me a stamp when you send it to me, and I'll send you information out of the three places that I go. So if anyone's interested in going with me, you know, you're welcome. And my other spiritual adventures, I try to take people out of the world that they live in and explore the mystical and geological and archaeological place, but yet really help them change and deal with trauma and grief and loss with people. And try to keep the price really low. So for all you people who like really rich tours, please don't call me.
 
 [02:38:00] Art Bell:  
-Dannion, I've got a whole bunch of faxes here. People, hey, I'm Darren.
+Dannion, I've got a whole bunch of faxes here. People ask-
 
 [02:38:03] Dannion Brinkley:  
-That's all I need. Thank you.
+Hey, I'm done. That's all I needed. Thanks, Art.
 
 [02:38:04] Art Bell:  
 All right. You had a series of visions which were documented. About 80% of these have come to pass. I'm getting a gazillion faxes here asking please to tell us some of those that have not yet occurred that lie directly or nearly ahead.
@@ -1001,16 +1013,22 @@ I'm pretty good. Yeah, I have a few questions. I guess I'll ask the longest one 
 All right, what you're really asking, Tony, and we're going to hold it at that, is Dannion's opinion on the drug war.
 
 [02:43:30] Dannion Brinkley:  
-That's a scam, by personal opinion. There is not a. I mean, you control people. This is something I've learned from my history, not something I've learned intuitively or from a vision. I've lived in a part of this world where you saw all that stuff go on, and you watched it from a point of it was how they appear, where how our government appears to control so much of the daily lives of what we call the people in a very economically depressed situation, and I believe it has a lot to do with the control of that. And I don't have any problems with people smoking marijuana. I have hospice patients who have chemotherapy, who can't eat, who are so sick that their hair is falling out, and I watch them smoke a couple of joints and get hungry and eat for the first time in two days, who smile and who go to sleep. So when I listen to all that, I think that all those people in Washington who are condemning the people who are trying access to medical to find these alternative therapies, I believe they ought to have them about four chemotherapies and ask them again, because then there is where that.
+That's a scam, by personal opinion. There is not a. I mean, you control people. This is something I've learned from my history, not something I've learned intuitively or from a vision. I've lived in a part of this world where you saw all that stuff go on, and you watched it from a point of it was how they appear, where how our government appears to control so much of the daily lives of what we call the people in a very economically depressed situation, and I believe it has a lot to do with the control of that. And I don't have any problems with people smoking marijuana. I have hospice patients who have chemotherapy, who can't eat, who are so sick that their hair is falling out, and I watch them smoke a couple of joints and get hungry and eat for the first time in two days, who smile and who go to sleep. So when I listen to all that, I think that all those people in Washington who are condemning the people who are trying access to medical to find these alternative therapies, I believe they ought to have them about four chemotherapies and ask them again, because then there is where that issue is.
 
 [02:44:49] Art Bell:  
-Why am I with you? Am I ever?
+Boy, am I with you. Am I ever with you.
 
 [02:44:51] Dannion Brinkley:  
-The other point is when they say they're going to take marijuana, which I don't really know if it's good, bad, or indifferent. I'm not for drugs, not for that, I'm for discipline and control and spiritual involvement. When you realize that they're going to cut marijuana off at its source, and that means you're going to have to arrest Mother Nature and God, because it's a weed that grows wild all over the world.
+The other point is when they say they're going to take marijuana, which I don't really know if it's good, bad, or indifferent. I'm not for drugs, not for that, I'm for discipline and control and spiritual involvement. When you realize that they're going to cut marijuana off at its source, and that means you're going to have to arrest Mother Nature and God,
 
-[02:45:16] Art Bell:  
-You're getting a little ridiculous. Yeah, and they're devoting actually the lion's share of the budget to marijuana eradication. It's absolutely astounding.
+[02:45:12] Art Bell:  
+Sure.
+
+[02:45:12] Dannion Brinkley:  
+Because it's a weed that grows wild all over the world. You're getting a little ridiculous.
+
+[02:45:18] Art Bell:  
+Yeah, and they're devoting actually the lion's share of the budget to marijuana eradication. It's absolutely asinine.
 
 [02:45:23] Dannion Brinkley:  
 I mean, so I believe that the billions of dollars, there's one more government system, and one more self-perpetuating system.

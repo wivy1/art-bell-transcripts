@@ -559,10 +559,13 @@ Ohio. All right, welcome to the program. Is it snowing in Ohio, or has it stoppe
 [01:00:30] Caller 2:  
 Well, it's snowing.
 
-[01:00:31] Caller 2:  
+[01:00:31] Art Bell:  
 It's snowing.
 
-[01:00:31] Art Bell:  
+[01:00:32] Caller 2:  
+Yeah.
+
+[01:00:32] Art Bell:  
 All right, get good and close to your phone and speak up, good and loud for us, sir.
 
 [01:00:36] Caller 2:  
@@ -671,7 +674,13 @@ Yeah, that's when the crops froze.
 Oh, on a personal level, I was very fortunate. I was on the road. I was not here. However, we deal with the cards that we are given. We will survive. It is one of those maxims that I think all primitives, the savage peoples of this world, I love the word savage. We adhere to is that regardless of the freeze, the heat, the drought, or the famine, that we will endure because we are not dependent on the light switch on the wall.
 
 [01:07:27] Art Bell:  
-Ah, no, but we are dependent on Mother Earth, absolutely. And I know that Native American peoples believe that Mother Earth is, in fact, a living organism. Is that going too far? Is that about right?
+Ah, no, but we are dependent on Mother Earth.
+
+[01:07:31] Robert Morning Sky:  
+Absolutely.
+
+[01:07:32] Art Bell:  
+And I know that Native American peoples believe that Mother Earth is, in fact, a living organism. Is that going too far? Is that about right?
 
 [01:07:44] Robert Morning Sky:  
 Oh no, that that is again part of the very basic existence daily. Mother Earth is a living thing; she is teeming with life. She does take a breath. She grows. There are parts that are regenerated, and I would suggest, along with other Native Americans who have gone out and said, Mother Earth is in pain. She is crying. She is hurting.
@@ -698,10 +707,7 @@ Hi, this is Mark from Honolulu.
 Hi, Mark.
 
 [01:11:20] Caller 5 (Mark):  
-Hi, Art and Robert.
-
-[01:11:20] Robert Morning Sky:  
-Hi to you.
+Hi, Art, and Robert, hi to you.
 
 [01:11:21] Art Bell:  
 Welcome, sir.
@@ -1013,26 +1019,23 @@ The other, I think, Robert, is roughly what Zecharia Sitchin refers to as the 12
 [01:36:43] Robert Morning Sky:  
 I am suggesting that again, if the data is accurate, that this figure, this Hale-Bopp comet that is going to be appearing in '97, is very likely the twelfth planet, Nibiru. The Hopi prophecies that I am speaking of are about a figure called Bahana, the Great White Brother, which I think is a very loose translation. But I am suggesting that there will be a brother to Hale-Bopp, which will probably appear roughly seven years after.
 
-[01:37:13] Art Bell:  
+[01:37:13] Caller 11:  
 Would it be a comet?
 
 [01:37:15] Robert Morning Sky:  
 Yes, sir.
 
-[01:37:16] Art Bell:  
-If Hale-Bopp is a comet, then the brother is a comet.
+[01:37:16] Caller 11:  
+Uh-
 
-[01:37:19] Robert Morning Sky:  
-Yes, sir.
+[01:37:17] Robert Morning Sky:  
+If Hale-Bopp is a comet, then the brother is a comet. Yes, sir.
 
-[01:37:19] Art Bell:  
-Right, and it would be larger.
+[01:37:19] Caller 11:  
+Right, and it would be larger, or-
 
 [01:37:21] Robert Morning Sky:  
-I believe it will be larger.
-
-[01:37:23] Art Bell:  
-Yes, sir.
+I believe it will be larger. Yes, sir.
 
 [01:37:23] Caller 11:  
 Well, there was a comet in 1811, and it was supposed to be recorded to be about a million miles in diameter. Have you heard anything about that?

@@ -1462,10 +1462,10 @@ I need to hear this. I need to hear that.
 Oh, you haven't heard this yet?
 
 [01:33:52] Claude Swanson:  
-No, I haven't heard that.
+No, I haven't heard that, no.
 
 [01:33:53] Art Bell:  
-No. Oh my God.
+Oh my God.
 
 [01:33:54] Claude Swanson:  
 That's wonderful. No, I haven't.

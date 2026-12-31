@@ -44,10 +44,16 @@ In nineteen- in 1970s, I worked with a seismograph company out of Oklahoma, and 
 Somewhat mentally challenged, is that what you're saying?
 
 [00:17:04] Caller 1:  
-Yeah, that's what some of the people said. You know, he seemed to be a hard working guy. Just you know, he just like was friendly. But anyway, about two o'clock in the a.m., I come by, and he was sitting there on the courthouse square like he always does, and I waved at him and hollered, and he yelled and hollered at me, and I went on out to my dad's house, and we talked for a while, you know, and I was telling my dad about it, and I said, "Yeah, I saw Lawrence sitting on the courthouse square." My dad kind of got a little white, you know, because I don't think so, because he died about three months ago.
+Yeah, that's what some of the people said. You know, he seemed to be a hard working guy. Just you know, he just like was friendly. But anyway, about two o'clock in the a.m., I come by, and he was sitting there on the courthouse square like he always does, and I waved at him and hollered, and he yelled and hollered at me, and I went on out to my dad's house, and we talked for a while, you know, and I was telling my dad about it, and I said, "Yeah, I saw Lawrence sitting on the courthouse square." My dad kind of got a little white, you know. He goes, "I don't think so, because he died about three months ago."
 
 [00:17:34] Art Bell:  
-Oh my God! Well, that is a real ghost story.
+Oh my God!
+
+[00:17:35] Caller 1:  
+And-
+
+[00:17:35] Art Bell:  
+Well, that is a real ghost story.
 
 [00:17:38] Caller 1:  
 Yes, sir. I was afraid to tell him. One friend did think I was off my rocker, you know.
@@ -89,7 +95,13 @@ The clothes have souls?
 No, it's not like they do. So I don't understand why the ghosts wear clothes.
 
 [00:20:15] Art Bell:  
-Well, not so it wouldn't offend you, I suppose. I don't know.
+Well, not so it wouldn't offend you, I suppose.
+
+[00:20:18] Caller 2:  
+Yeah.
+
+[00:20:18] Art Bell:  
+I don't know.
 
 [00:20:19] Caller 2:  
 That's what-
@@ -249,7 +261,13 @@ Got it.
 And we went back to bed, and I thought everything's fine. I don't know where this flash came from. So the next day before I went to work, I went down the driveway and an elderly lady next door to us. She opened the window and she said, "Paul," she goes, "your house exploded last night." She said there was such an unusual flash coming out of your house, and I said, "You know, we've seen it too." She said, "Well, we've seen it and it lit up her house." And she said the house exploded also, and there was not a thing wrong. I have no idea what really happened in there, but there was this tremendous flash inside this house.
 
 [00:36:36] Art Bell:  
-Got it. That is same story. Yeah, I've got it, Paul. That is an amazing story. I have no idea what that could have been? I'm sitting here actually trying to consider what that might have been. That's really, really a strange one. Wow. Fourth wild card line from New York. You're on the air.
+Got it.
+
+[00:36:36] Caller 6 (Paul):  
+And this other neighbor-
+
+[00:36:36] Art Bell:  
+That is some story. Yeah, I've got it, Paul. That is an amazing story. I have no idea what that could have been? I'm sitting here actually trying to consider what that might have been. That's really, really a strange one. Wow. Fourth wild card line from New York. You're on the air.
 
 [00:36:57] Caller 7 (Richard):  
 Hello.
@@ -285,13 +303,19 @@ Yeah, sure.
 Yeah. So if the guy was not a streaker in real life, then he's not going to be a streaker as a ghost.
 
 [00:38:15] Art Bell:  
-Yeah, I think that's right. I really think that's right. If he's going to manifest, you know, bones and flesh and a physical body, then he's going to.
+Yeah, I think that's right. I really think that's right.
 
-[00:38:22] Caller 7 (Richard):  
-I got to get off this other phone before it junks.
+[00:38:17] Caller 7 (Richard):  
+Yeah, and when- if he's going to manifest, you know, bones and flesh and a physical body, then he's going to- I got to get off this other phone before it junks out.
 
 [00:38:24] Art Bell:  
-Oh, thank you for that. You sound so much better.
+Oh, thank you for that. You sound
+
+[00:38:26] Caller 7 (Richard):  
+Yeah.
+
+[00:38:26] Art Bell:  
+So much better.
 
 [00:38:27] Caller 7 (Richard):  
 Oh yeah, because that phone has a weak battery, and in a few seconds it'll just be nothing but static. At any rate, if he chooses to manifest himself in physical form, if he's going to manifest bones and flesh, and you know, why not manifest clothing too? That shouldn't be a big deal.
@@ -453,7 +477,7 @@ Well, we know certain things about it, though. I mean, I agree with you. We don'
 Stephan, hold tight. We're at the bottom of the hour. Stephan Schwartz is my guest. This is Coast to Coast AM. There is so very much in this world, isn't there, that we don't understand. That doesn't mean it's not happening. That doesn't mean it's not real. As real as a heart attack, it is. These people can do these things. They can remote view. Remote viewing is real. There's no doubt about that. I've been interviewing remote viewers now for years, and I, you know, the bar for me in believing that it's real got passed a long, long time ago. It is real. So, more investigation. And by the way, we came to talk about the secret world of water. Seems pretty pedestrian, doesn't it? But I think not, and we'll tell you all about it in a moment. Well, all right. When I got the word that we were going to be doing a show, Stephan, on water, I thought, hmm, this is going to be a crash. I mean, how much can you say about water? How secret can the world of water be?
 
 [01:01:28] Stephan A. Schwartz:  
-Well, let me ask you this, Art. Do you believe that by consciousness alone you can change the molecular structure of water? Do you think that by consciousness alone, by thinking beautiful thoughts, you can form the change the crystallization of water?
+Well, let me ask you this, Art. Do you believe that by consciousness alone you can change the molecular structure of water? Do you think that by consciousness alone, by thinking beautiful thoughts, you can form the change the crystallization of water? Because both of those things are true.
 
 [01:01:45] Art Bell:  
 I don't know if I believe that. I have not tried it. Okay, you're saying they're true. I have not tried it. I believe in the power of consciousness. I'm sure. I know you're aware of the experiments I did, so I'm fully aware of the power of consciousness. But I'm not sure how I would test what I did to water. How would you do that?
@@ -552,7 +576,13 @@ Yeah, I'm kind of stuck in that place. I'm a little stuck in that place myself b
 Interestingly enough, the people who originally created the idea of telepathy, mind-to-mind communication, many of them were pioneers in radio and telegraphy and telephony, and I believe that what happened was it was at a time when radio was just developing. These guys who were doing this research in radio and telegraphy and all the rest of it, that they just couldn't stand it that they didn't have an explanatory model, and so they turned to the one that they knew, which and they created the idea that there was some kind of I don't know anomalous walkie-talkie effect, and we have lived with that wrong model all of these years. What is? I mean, if you think about it, telepathy is preposterous. How do you reach out and find an individual human mind out of the 6 billion human minds on the planet? And studies have shown that people can send messages in languages which the recipient does not speak, and yet the recipient can correctly describe the imagery that's in the message. So how does that happen? Well, I think what's going on is that we are opening an aspect of our consciousness that exists outside of time, space, and that it is linked. Some physicists would now say that it was entangled. I'm not prepared to get into that fight really because I don't think we know yet. But definitely that they are linked. In fact, I think all of this research is telling us that all consciousness is interlinked and interdependent.
 
 [01:18:14] Art Bell:  
-But can there be a link without entanglement? That many physicists would say no. I mean, they're already identifying the fact that some kind of communication occurs, but they're saying there has to be at some point an entanglement before that can happen, and then it can happen across time and space.
+But can there be a link without entanglement? That many physicists would say no. I mean, they're already identifying
+
+[01:18:21] Stephan A. Schwartz:  
+Yeah.
+
+[01:18:21] Art Bell:  
+The fact that some kind of communication occurs, but they're saying there has to be at some point an entanglement before that can happen, and then it can happen across time and space.
 
 [01:18:30] Stephan A. Schwartz:  
 Yes. Well, I mean, you know, there are people in the physics community who argue that since everything was created at the big bang, that since they were entangled at the beginning, they must everything must still be entangled, and so you know, I don't. I don't know. That doesn't really get me very far yet. So I don't really focus so much on that. I just think of it as linkage, because I don't know whether it's entanglement. I think it may be, and certainly, people who are far more knowledgeable about the quantum mechanics of entanglement than myself believe that. But I'll just settle for linkage at the moment. I think the evidence is compelling and overwhelming that all consciousness is interlinked and interdependent.
@@ -1008,7 +1038,7 @@ You know, famous scientists have used. Robert Louis Stevenson used to say that t
 All right. Wildcard line three, Kim in Canada somewhere. You're on the air with Stephan Schwartz.
 
 [02:08:58] Caller 11 (Kim):  
-Good evening, Kim from Edmonton. All right, I come bearing comment and question.
+Good evening. Yeah, Kim from Edmonton. Art, I come bearing comment and question.
 
 [02:09:03] Art Bell:  
 Okay.
@@ -1290,13 +1320,19 @@ Yes, we used in the healing experiment that I described, and by the way, that pa
 Okay. Wildcard line four from Salt Lake City, Utah. Max, you're on the air with Stephan Schwartz.
 
 [02:31:15] Caller 20 (Max):  
-Hello, Trey. What you said earlier about the ozone hole is actually getting bigger. I'm looking at the NASA website right now, and it's shrinking on schedule. It's about average, but it had its peak on September 30th.
+Hello, Trey. What you said earlier about the ozone hole is actually getting bigger.
+
+[02:31:21] Art Bell:  
+Mm-hmm.
+
+[02:31:21] Caller 20 (Max):  
+I'm looking at the NASA website right now, and it's shrinking on schedule. It's about average, but it had its peak on September 30th.
 
 [02:31:30] Stephan A. Schwartz:  
-Well, I will tell you. Hold on, let me see. I'll give you the reference if I can get to it quickly enough, or you can write me. Why don't you do that and I'll send you the latest reference that I've got.
+Well, I will tell you. Hold on, let me see. I'll give you the reference if I can get to it quickly enough, or you can write me. Why don't you do that and I'll send you the latest reference that I've got on the ozone hole.
 
 [02:31:42] Art Bell:  
-I've got a good map up there right now. Very recent map up there at the moment. On the international line, Clark, you're on the air with Stephan Schwartz.
+Yeah, I've got a good map up there right now. Very recent map up there at the moment. On the international line, Clark, you're on the air with Stephan Schwartz.
 
 [02:31:51] Caller 21 (Clark):  
 Good afternoon, gentlemen. Stephan, yeah, a couple of points quickly. The glaciers on the western slope of the Canadian Rockies are growing, and the ones on the eastern side they're shrinking.

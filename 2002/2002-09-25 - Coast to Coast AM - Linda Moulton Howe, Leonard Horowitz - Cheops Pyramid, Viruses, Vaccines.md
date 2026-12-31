@@ -542,10 +542,10 @@ And the only way they can usually do that is to suggest that you are a danger to
 That's right. And according to her attorney, that's what they are holding her on. Her attorney called me within hours of her arrest. And so this is an issue that I think we're going to see more of. People, good people, are coming forward. You know, there's a lot of people who are disappearing too. You look at, for example, Don Wiley. He's the Harvard and Hughes Institute investigator, world-class virologist working on genetics of biological weapons. His sister called me and said, "I believe that, you know, the police aren't telling me what I need to know. Dr. Horowitz, can you help?"
 
 [01:06:17] Art Bell:  
-Actually, there have been quite a few people working on biological type things that have disappeared in a somewhat suspicious manner.
+Actually, there have been quite a few people working on biological type things that have disappeared in a somewhat suspicious manner, yes?
 
 [01:06:24] Leonard Horowitz:  
-Yes. Yes. About now, I think the toll is up to about two dozen. He was the first. One of the first.
+Yes. About now, I think the toll is up to about two dozen. He was one of the first.
 
 [01:06:30] Art Bell:  
 All right, then there's this, Dr. Horowitz. Think about it a little bit. I mean, as outspoken as you are, I can hardly even keep you reined in here at all. If this were true, you'd be a dead man, and you, if you already haven't been killed, then you're on a list.
@@ -593,7 +593,7 @@ Because they. Why?
 You're why?
 
 [01:09:35] Leonard Horowitz:  
-Because they're loony. They're absolutely despicable. The fact is that I had been again for the sake and safety of the American people and family and friends, I went to the FBI one week before anybody knew anything that anything was going to happen.
+Because they're loony. They're absolutely despicable. The fact is that I had been again for the sake and safety of the American people and family and friends, I went to the FBI one week before anybody knew anything that anything was going to happen with anthrax. And I said, "You have-"
 
 [01:09:52] Art Bell:  
 In what office?
@@ -785,19 +785,19 @@ You didn't read to match that. The fact is that it's totally experimental. Cow p
 Right.
 
 [01:21:13] Leonard Horowitz:  
-And it's totally experimental. They're going to have you sign an informed consent statement before you get injected because they don't want to have any of the liability associated with all the diseases that come out of smallpox.
+And it's totally experimental. They're going to have you sign an informed consent statement before you get injected because they don't want to have any of the liability associated with all the diseases that come out of smallpox vaccine.
 
-[01:21:25] Art Bell:  
-You've got to sign the same statement when you take a flu virus shot.
+[01:21:22] Art Bell:  
+Well, Doctor, you've got to sign the same statement when you take a flu virus shot.
 
 [01:21:29] Leonard Horowitz:  
 Why?
 
 [01:21:30] Art Bell:  
-Informed consent. So
+Informed consent.
 
-[01:21:31] Leonard Horowitz:  
-Good for you.
+[01:21:30] Leonard Horowitz:  
+If it's so good for you?
 
 [01:21:32] Art Bell:  
 Well, because it's a litigation-like society we have right now, and everybody sues everybody for everything, right?
@@ -980,10 +980,16 @@ But gee whiz, the Bush administration is to some degree dependent on right-wing,
 That's allegedly yes. The Bush administration basically alleges to be that way.
 
 [01:34:10] Art Bell:  
+Yeah.
+
+[01:34:10] Leonard Horowitz:  
 That's right.
 
+[01:34:11] Art Bell:  
+Yeah.
+
 [01:34:11] Leonard Horowitz:  
-Yeah, and I don't buy it. I don't buy it.
+And I don't buy it. I don't buy it.
 
 [01:34:13] Art Bell:  
 You don't, huh?

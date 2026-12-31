@@ -1132,17 +1132,11 @@ Top of the morning, everybody. We'll be joined in a moment by James Erjavec and 
 
 All right, James Erjavec. Now, James is an environmental geologist, a specialist in mapping and computer graphics, a member of the SPSR group, the Society for Planetary SETI Research. He contributed papers to The Case for the Face on the structures being studied in the Cydonia region of Mars. He now joins William Birnes, Bill Birnes, and Stephen Bassett. Gentlemen, welcome back.
 
-[02:19:51] Stephen Bassett:  
-Good morning, Art.
+[02:19:51] James Erjavec:  
+Good morning, Art, Steve, Bill.
 
-[02:19:52] Art Bell:  
-Steve, Bill.
-
-[02:19:53] William J. Birnes:  
-Yes,
-
-[02:19:54] Art Bell:  
-Welcome.
+[02:19:53] Art Bell:  
+Yes, welcome.
 
 [02:19:55] Stephen Bassett:  
 Art, can I launch this one?
@@ -1361,8 +1355,8 @@ And that really intrigues me because from what I know, the moon has never had an
 [02:42:00] James Erjavec:  
 The standard line is that comes from comets. That's the standard line. That's the standard line for-
 
-[02:42:06] Jim Marrs:  
-Yeah, okay.
+[02:42:05] Jim Marrs:  
+Well, they could- Yeah, okay.
 
 [02:42:06] James Erjavec:  
 How the oceans were formed on the Earth, is that it was cometary water that was-

@@ -565,10 +565,16 @@ All right, so you guys drove back to town, probably half in a state of shock the
 [00:26:51] Mike Rogers:  
 Ah, fairly. Ah, there there wasn't there wasn't a lot of people around, like in the movie. They, they added more people and whatnot into that, but what actually happened is that we, we stopped there.
 
-In fact, on the way into town, see, I wasn't the one that actually made the call. I guess they just chose to use my character throughout the movie there. In certain places, they do things like that to simplify movies. I understand that.
+In fact, on the way into town, see, I wasn't the one that actually made the call. I guess they just chose to use my character throughout the movie there. In certain places, they do things like that to simplify movies. I understand that. So-
 
 [00:27:19] Art Bell:  
-And because you had been the crew chief, so in certain- they would imagine that you would act in- Who did call?
+And because you had been the crew chief, so-
+
+[00:27:21] Mike Rogers:  
+Correct.
+
+[00:27:21] Art Bell:  
+In certain- they would imagine that you would act in- Who did call?
 
 [00:27:25] Mike Rogers:  
 Well, a guy who they even changed his name in the movie. His real name is Ken Peterson. In the movie, they called him something else. I don't remember right now what it was.
@@ -1485,7 +1491,7 @@ So we finally, reluctantly but finally, agreed to the- to these tests and took t
 Wow!
 
 [01:13:35] Mike Rogers:  
-Taking a lie detector test, passed two separate tests with two separate lines of evidence.
+Taking a lie detector test, two separate tests with two separate lines of ques-
 
 [01:13:38] Art Bell:  
 I was about to ask that. Travis took one himself?
@@ -1847,7 +1853,7 @@ Well, she did believe me. That, that was- I think they just did that for some so
 But as far as her wondering what to believe, that wasn't just her. That was that was all of our relatives, Travis's family, my family. I think everybody struggled in that way. And my wife at first didn't know what to think. And in the movie, they didn't actually show her saying that she didn't believe me. They just-
 
 [01:32:44] Art Bell:  
-No, that's right.
+No, that's right. They-
 
 [01:32:44] Mike Rogers:  
 They that by the way they did it.
@@ -1925,7 +1931,7 @@ And I guess that's my question for you: If it had not been for Travis being abdu
 I would have kept my mouth shut. That's my-
 
 [01:36:28] Travis Walton:  
-If there was any way that I could have, you know, had it on the total end of myself to decide whether or not to tell what happened and could see into the future how things had happened and how I would be treated, there's no way I'd say a word about it. I wouldn't recommend that. You know, it's just- it's not worth the grief that the world is going to give you.
+Yeah, if there was any way that I could have, you know, had it on the total end of myself to decide whether or not to tell what happened and could see into the future how things had happened and how I would be treated, there's no way I'd say a word about it. I wouldn't recommend that. You know, it's just- it's not worth the grief that the world is going to give you.
 
 [01:36:49] Art Bell:  
 And it has been a lot of grief, hasn't it?

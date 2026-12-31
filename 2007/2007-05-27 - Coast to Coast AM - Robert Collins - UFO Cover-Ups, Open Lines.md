@@ -34,12 +34,10 @@ Yeah, I don't know if it's pronounced maltonk or malhunk, but yeah, maybe I'll d
 All right, yes, please do that. I'm Art Bell, A-R-T-B-E-L-L at `aol.com` or `mindspring.com`. Actually, you probably should make it MindSpring. It holds more mail. Art Bell at `mindspring.com`. All right, first-time caller line. You are on the air. Good morning.
 
 [00:16:28] Caller 2 (Mike):  
-Morning, Art. How you doing?
+Morning, Art. How you doing? It's Mike in-
 
 [00:16:30] Art Bell:  
-Mike, very well, sir.
-
-Where are you?
+Very well, sir. Where are you?
 
 [00:16:32] Caller 2 (Mike):  
 This is Mike in Salem, Oregon.
@@ -1241,8 +1239,11 @@ Do you know the subject material of any of those advisories?
 [01:23:01] Robert Collins:  
 Again, we know that Angleton kept track of a great deal number of UFO reports, and again, that's covered in the book.
 
+[01:23:10] Art Bell:  
+Uh-huh.
+
 [01:23:11] Robert Collins:  
-That he fed these reports to the director, and we know. I know from other sources that I've talked to who, in fact, is Rick's father, Charles Doty, knew Angleton, and the another source, Edmondson, last name Edmondson, knew Angleton. But Angleton was in charge of protecting MJ12 as far as the CIA was concerned, because before MJ12 got moved, and it was at CIA before it got moved, Angleton was responsible for doing that. And eventually, back in I think it was back in 1986, they moved the responsibility for MJ12 to NSA.
+And that he fed these reports to the director, and we know. I know from other sources that I've talked to who, in fact, is Rick's father, Charles Doty, knew Angleton, and the another source, Edmondson, last name Edmondson, knew Angleton. But Angleton was in charge of protecting MJ12 as far as the CIA was concerned, because before MJ12 got moved, and it was at CIA before it got moved, Angleton was responsible for doing that. And eventually, back in I think it was back in 1986, they moved the responsibility for MJ12 to NSA.
 
 [01:24:01] Art Bell:  
 Maybe you have an answer.
@@ -1506,7 +1507,13 @@ The one story that really stuck out in my mind was of the one gentleman that had
 Yes, sir.
 
 [01:40:24] Caller 17 (Bill):  
-He had said something that was really disturbing to me about a half human, half bat type creature that he'd seen down there. Now this really didn't sink in well with me. It really hit me bad when about three months before Halloween of last year, a friend of mine and me were outside of our complex, out at the picnic benches. We just had a barbecue, and there's an open field near our complex. Well, something took off from that field.
+He had said something that was really disturbing to me about a half human, half bat type creature that he'd seen down there. Now this-
+
+[01:40:32] Art Bell:  
+Yikes.
+
+[01:40:32] Caller 17 (Bill):  
+Really didn't sink in well with me. It really hit me bad when about three months before Halloween of last year, a friend of mine and me were outside of our complex, out at the picnic benches. We just had a barbecue, and there's an open field near our complex. Well, something took off from that field.
 
 [01:40:55] Art Bell:  
 Really?
@@ -1515,10 +1522,16 @@ Really?
 And I've seen a lot of large animals, but I'd never seen anything like this before.
 
 [01:41:02] Art Bell:  
-This scares the hell out of me. It really does. I know.
+This scares the hell out of me. It really does.
 
 [01:41:04] Caller 17 (Bill):  
-I know we've got the seven o'clock at night.
+It scared the hell out of-
+
+[01:41:04] Art Bell:  
+I know. I know we've got the tech-
+
+[01:41:06] Caller 17 (Bill):  
+This was about eleven o'clock at night.
 
 [01:41:07] Art Bell:  
 Yeah, we've got the technology to do this, sir. We can tamper with our own genetics, and you just know, you just know, in places like that, they're doing these kinds of experiments, and it's as black as it can get. But we're doing it. I just know we are.
@@ -1545,10 +1558,10 @@ I hope the hell we're not doing it. But
 I saw it. It was about 30 feet above the tree line, so I could see that it had leathery type wings that were bat type wings, and the thing was just gliding along. I mean, it was really moving.
 
 [01:42:15] Art Bell:  
-Boy, so it's not just you. Others.
+Boy, so it's not just you. Others-
 
 [01:42:18] Caller 17 (Bill):  
-I mean, can I tell anybody about this?
+So who do I call? I mean, can I tell anybody about this?
 
 [01:42:21] Art Bell:  
 Me, you're telling me, and you're telling me that others have seen it as well,
@@ -1557,7 +1570,13 @@ Me, you're telling me, and you're telling me that others have seen it as well,
 Right. And this is around the lakes area up in Las Vegas.
 
 [01:42:32] Art Bell:  
-That's too close to home for me. The Pahrump Valley is used as an overflight area for a lot of things. Last week we had all kinds of Air Force jets flying low over the valley, and they said Yes, it's true. They were because, well, normally they kind of skirt the mountains, but they said, "We need a sort of a semi-urban area to test over." So it was the Pahrump Valley.
+That's too close to home for me. The Pahrump Valley is used as an overflight area for a lot of things. Last week we had all kinds of Air Force jets flying low over the valley, and they said Yes, it's true. They were because, well, normally they kind of skirt the mountains, but they said, "We need a sort of a semi-urban area to test over."
+
+[01:42:56] Caller 17 (Bill):  
+Mm-hmm.
+
+[01:42:57] Art Bell:  
+So it was the Pahrump Valley.
 
 [01:42:58] Caller 17 (Bill):  
 Oh, great!
@@ -1707,10 +1726,10 @@ I was wondering if you received an email that I sent to you about a film that I 
 No, I don't think so. The only water as fuel experiment I know that's got some credibility is a fellow, believe it or not, in the Philippines who is said to be running a vehicle on water. Now I can't confirm that, but I have reason to believe it. It is so.
 
 [01:50:20] Caller 20 (Mark):  
-Well, apparently this guy is out of Akron, and he was looking for a cure for cancer. He's a cancer survivor himself, and he was using regular radio waves. He was a electrical engineer, and he was using regular radio waves introduced to water, and then all he did was add salt to it. And there's an actual video if you go to `wkyc.com`. Let's say
+Well, apparently this guy is out of Akron, and he was looking for a cure for cancer. He's a cancer survivor himself, and he was using regular radio waves. He was a electrical engineer, and he was using regular radio waves introduced to water, and then all he did was add salt to it. And there's an actual video if you go to `wkyc.com`.
 
 [01:50:51] Art Bell:  
-All right, all right. Let's think about this. Salt would make the water more conductive, right?
+Well, let's see. All right, all right. Let's think about this. Salt would make the water more conductive, right?
 
 [01:50:57] Caller 20 (Mark):  
 Ah, yeah.

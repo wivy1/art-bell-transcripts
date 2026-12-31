@@ -2434,7 +2434,7 @@ Arizona. Okay, you've got a question. Fire away.
 [02:36:01] Caller 16:  
 Yeah, I was raised very open-mindedly about the subjects you're talking about tonight, and I experienced during my childhood, and I never really got into it. My mother and my sister used to do energy transference, and my sister also has a, I'd call a gift to see the aura around your hand.
 
-[02:36:21] Neil Slade:  
+[02:36:21] Art Bell:  
 Yes.
 
 [02:36:21] Caller 16:  

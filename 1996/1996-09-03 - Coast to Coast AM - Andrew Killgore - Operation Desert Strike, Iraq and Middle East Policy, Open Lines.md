@@ -1922,10 +1922,7 @@ Well, you know, I want to tell you how like it is. First of all, my handle is Do
 Okay.
 
 [02:16:57] Caller 19 (Doctor Independent):  
-Three things are what's wrong with our country. One third of it is the Democrat hierarchy. One third of it is the hierarchy of the Republican Party, and the third, the other third is the voter who won't go out and vote. That's what's wrong with our country.
-
-[02:17:12] Caller 19 (Doctor Independent):  
-Now-
+Three things are what's wrong with our country. One third of it is the Democrat hierarchy. One third of it is the hierarchy of the Republican Party, and the third, the other third is the voter who won't go out and vote. That's what's wrong with our country. Now-
 
 [02:17:12] Art Bell:  
 While we're on that subject-

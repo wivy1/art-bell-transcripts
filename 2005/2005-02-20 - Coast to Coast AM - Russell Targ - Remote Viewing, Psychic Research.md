@@ -904,7 +904,7 @@ Oh, absolutely not!
 In the very first remote viewing that we did with Ingo Swann, when he first came and taught Hal Puthoff and me how to be psychic, we had something called Project SCANATE, which is scanning by coordinates. And a CIA friend, who was not even a contract monitor at that time, gave us the coordinates of his cabin, and Ingo Swann was then given those coordinates and asked to describe what was there. And of course, we didn't know what it was, except that it was coordinates that looked like they were on the east coast of America. And Swann went on to describe a large facility with underground bunkers and a semicircular driveway and buildings and radar dishes and on and on. And just about that time, Pat Price called us, having heard about our work with Uri Geller, which is another story. And he said, "Oh, I can look at that site. I've been using my psychic ability to catch crooks." And Price drifted psychically into the place and read the file folders inside the building. Price was the only one we know who could read, and all the material they gave was correct. And the CIA was very amazed because that wasn't what they had targeted us on. And Price explained, "Well, the more you hide something psychically, the more it shines like a beacon in psychic space. The reason I zeroed in on this is that guy's cabin was not so interesting, but this huge NSA facility really got my attention."
 
 [01:25:18] Art Bell:  
-Yeah, and I'm sure theirs is too.
+Yeah, and I'm sure theirs too.
 
 [01:25:20] Russell Targ:  
 I described that whole event with the NSA in Mind-Reach. It was the only place that's ever been described how Price was able to read the file folders. We wound up having a whole NSA investigation because they were furious.
@@ -955,13 +955,19 @@ Yeah, I could mention that people have figured out while your server is down tha
 Oh, you really want, you really want some email, do you?
 
 [01:30:09] Russell Targ:  
-I don't want ten million, but if somebody has a question, they can write to `espresearch.com`.
+I don't want ten million, but if somebody has a question -
+
+[01:30:13] Art Bell:  
+Well -
+
+[01:30:13] Russell Targ:  
+They can write to `espresearch.com`.
 
 [01:30:16] Art Bell:  
 Well, that's a website.
 
 [01:30:17] Russell Targ:  
-Here -
+That will appear -
 
 [01:30:18] Art Bell:  
 But that's a website.
@@ -982,7 +988,13 @@ I see.
 It'll be actually easier through the website than through my. You understand.
 
 [01:30:42] Art Bell:  
-So there's a submission place on the website, they can click on and just send off an email.
+So there's a submission place on the website.
+
+[01:30:45] Russell Targ:  
+Right.
+
+[01:30:45] Art Bell:  
+They can click on and just send off email.
 
 [01:30:47] Russell Targ:  
 And send me a whole letter.
@@ -1237,10 +1249,10 @@ Well, you know they do. There's a whole literature. I could just hear you laughi
 Well -
 
 [01:56:57] Russell Targ:  
-Yes.
+Yes, there's a whole -
 
 [01:56:57] Art Bell:  
-It seems the right time for that question.
+It seemed the right time for that question.
 
 [01:56:59] Russell Targ:  
 The right time is getting past midnight. We're getting yes.
@@ -1837,16 +1849,22 @@ Well -
 Come to mind.
 
 [02:50:39] Art Bell:  
-Yeah, well, I don't know about this North Korean thing. That's a little worrisome. I mean, his forecast was that there would be a detonation of a nuclear weapon on the Korean Peninsula, and I don't know. It's looking well. I, it's looking pretty probable.
+Yeah, well, I don't know about this North Korean thing. That's a little worrisome. I mean, his forecast was that there would be a detonation of a nuclear weapon on the Korean Peninsula, and I'm - I don't know.
+
+[02:50:50] Russell Targ:  
+But the time has passed.
+
+[02:50:51] Art Bell:  
+It's looking - well, I - it's looking pretty probable, actually.
 
 [02:50:56] Russell Targ:  
-Yeah.
+Yes.
 
 [02:50:57] Art Bell:  
 I would say.
 
 [02:50:58] Russell Targ:  
-You don't have to be psychic to ask Joe on the corner, do you think that the Koreans are going to test an atomic bomb pretty soon?
+You don't have to be psychic to - if you ask Joe on the corner, do you think that the Koreans are going to test an atomic bomb pretty soon?
 
 [02:51:08] Art Bell:  
 Well, today, that yes, but he, you know, that forecast is quite old.

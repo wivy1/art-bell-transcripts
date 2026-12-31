@@ -748,7 +748,10 @@ Thank you.
 You're welcome. No problem. And Mr. Grinspoon, is it?
 
 [01:53:19] David Grinspoon:  
-Yes, right.
+Yes.
+
+[01:53:20] Art Bell:  
+That's right.
 
 [01:53:20] Caller 4:  
 I wanted to ask for a long time. I've heard and read many times that people with negative blood types-no one can account for where they've come from, how a negative-you know, since it's very rare-there's been some talk of extraterrestrial descendants and so on, because no one can adequately explain why there are people on the planet with negative blood types.

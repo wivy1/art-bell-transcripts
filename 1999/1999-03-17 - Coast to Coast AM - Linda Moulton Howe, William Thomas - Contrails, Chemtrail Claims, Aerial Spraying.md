@@ -1525,10 +1525,10 @@ William,
 I have at least a half dozen reports, Art, of purple or black contrails. It seems to depend on how the sun is refracting off these things, and perhaps what's being emitted. But I'm not surprised to hear that report.
 
 [02:59:52] Caller 7 (Anna):  
-Okay, yeah, I wasn't sure whether this is what you were talking about, but I've you know been on your site, you know, Thomas, and I've got the hospitals jammed as band pesticides sprayed from the skies. I've given that actually to the hospital here, because they were having, well, and there was news in the paper about a month ago that the patients in the hospital were just about doubled of what they normally are. This yeah,
+Okay, yeah, I wasn't sure whether this is what you were talking about, but I've you know been on your site, you know, Mr. Thomas, and I've got the "Hospitals Jammed as Banned Pesticide Is Sprayed from the Skies." I've given that actually to the hospital here, because they were having, well, and there was news in the paper about a month ago that the patients in the hospital were just about doubled of what they normally are this time of year.
 
 [03:00:22] Art Bell:  
-we're hearing that from all over the place. I have hospital workers and people telling me of all these people with flu-like symptoms. I have friends, William. Dannion Brinkley, right now, had flu-like symptoms, which quickly turned into pneumonia, which he's trying to whip right now. I mean, just almost everybody I know. It's like I'm almost afraid to come in contact with the outside world. It's so prevalent right now.
+Yeah, we're hearing that from all over the place. I have hospital workers and people telling me of all these people with flu-like symptoms. I have friends, William. Dannion Brinkley, right now, had flu-like symptoms, which quickly turned into pneumonia, which he's trying to whip right now. I mean, just almost everybody I know. It's like I'm almost afraid to come in contact with the outside world. It's so prevalent right now.
 
 [03:00:51] William Thomas:  
 That's true. Out in Elmira, New York, Robert Page, who's the director of the Chemung County Health Department, said publicly, "We know there's a lot of sickness. Our diagnosis shows it's definitely not the flu." They have very few. They've had very few outbreaks of flu, and none after he spoke. So he said, 'No, it's something different.' And you know, people are getting pneumonia all over the place, and they're getting recurrent pneumonia. And this you'll find of interest. I was talking to a Gulf War veteran who went into the Veterans Administration Hospital for his yearly flu vaccine, and they said, "Hey, you ought to get a pneumonia vaccine as well because pneumonia is going to be big this year."
@@ -1693,10 +1693,22 @@ Okay.
 He was working on an HBO special, and he said after that he'd like to come on, and so, you know, it'll be coming up soon.
 
 [03:09:48] Caller 10 (Patrick):  
-You know, listening to broadcasts like this, and you have the MK-Ultra LSD tests and all the other things. I would like to add.
+You know, listening to broadcasts like this, and you have the MK-Ultra LSD tests and all the other things, spraying people and all that.
 
-[03:09:58] Art Bell:  
-I'd like to add one thing just before you say that, sir. huh. I watch George's HBO special, and I wonder if I have him on the air, how long I'm going to be on the air.
+[03:09:57] Art Bell:  
+I would like to add. I'd like to add one thing just before you say that, sir.
+
+[03:10:01] Caller 10 (Patrick):  
+Uh-huh.
+
+[03:10:01] Art Bell:  
+I watch George's HBO special,
+
+[03:10:04] Caller 10 (Patrick):  
+Mm-hmm.
+
+[03:10:05] Art Bell:  
+And I wonder if I have him on the air, how long I'm going to be on the air.
 
 [03:10:09] Caller 10 (Patrick):  
 Well, I know that there's at least five of the seven dirty words you can't say on television and radio. You can't still say them, so that might make it a little tricky.
@@ -1711,7 +1723,10 @@ Listen, listening to you know broadcasts like these, and you have MK Ultra, you 
 No kidding.
 
 [03:10:41] Caller 10 (Patrick):  
-Now, my two suggestions for bumper music for some of the more gloomy broadcasts like tonight are both from the same album, the same King Crimson album, the first one, In the Court of the Crimson King. The first is “21st Century Schizoid Man,” and the second is the ballad “Epitaph,” with the chorus lyric, " Confusion will be my epitaph as I crawl a cracked and broken path. If we make it, we can all sit back and laugh. But I fear tomorrow I'll be crying." In the words of Michael Myers from Coffee Talk, talk amongst yourselves. Thanks, guys. That's a heavy album.
+Now, my two suggestions for bumper music for some of the more gloomy broadcasts like tonight are both from the same album, the same King Crimson album, the first one, In the Court of the Crimson King. The first is “21st Century Schizoid Man,” and the second is the ballad “Epitaph,” with the chorus lyric, " Confusion will be my epitaph as I crawl a cracked and broken path. If we make it, we can all sit back and laugh. But I fear tomorrow I'll be crying." In the words of Michael Myers from Coffee Talk, talk amongst yourselves. Thanks, guys.
+
+[03:11:17] William Thomas:  
+That's a heavy album.
 
 [03:11:18] Art Bell:  
 Yeah, yeah, that sure is. Well, I specialize in music that sort of makes it. You know, it makes its dark point by seemingly doing exactly the opposite. I rarely go for the truly dark music. I kind of go for that music which makes its point in sort of a quiet, understated, and yet very dramatic way. Listen, we're going to break here, and we'll be back with William Thomas after the bottom of the hour. One more time, those of you who would like copies of this show to sicken your friends with (pun intended), the number is—please don't, please don't call the network. Please don't fax and email me. It's 1-800-917-4278. It's good 24 hours a day. Again, 1-800-917-4278.
@@ -1776,67 +1791,97 @@ Ionospheric heater puts out radio frequency waves in an inverted cone, highly co
 [03:19:06] Art Bell:  
 All right, Wildcard Line, you're on the air with William Thomas and Art Bell. Good morning.
 
-[03:19:10] Caller 12:  
+[03:19:10] Caller 12 (Robert):  
 Hello.
 
 [03:19:11] Art Bell:  
 Hi.
 
-[03:19:12] Caller 12:  
+[03:19:12] Caller 12 (Robert):  
 Hey.
 
 [03:19:12] Art Bell:  
 Where are you?
 
-[03:19:13] Caller 12:  
+[03:19:13] Caller 12 (Robert):  
 Rather not say.
 
 [03:19:15] Art Bell:  
-Well, how about Robert? Robert, just a rough corner of the country. How about that? East, west, north, south. East. East.
+Well, how about -
 
-[03:19:24] Caller 12:  
+[03:19:16] Caller 12 (Robert):  
+My name's Robert.
+
+[03:19:17] Art Bell:  
+Robert, just a rough corner of the country. How about that?
+
+[03:19:21] Caller 12 (Robert):  
+Um...
+
+[03:19:22] Art Bell:  
+East, west, north, south.
+
+[03:19:23] Caller 12 (Robert):  
+East.
+
+[03:19:24] Art Bell:  
+East.
+
+[03:19:24] Caller 12 (Robert):  
 Little northeast.
 
 [03:19:25] Art Bell:  
-Little northeast. All right. Okay.
+Little northeast. All right.
 
-[03:19:28] Caller 12:  
-Maybe this is a good time of any to work on Experiment Number Eight. Maybe God can help destroy these evil people.
+[03:19:26] Caller 12 (Robert):  
+Yep.
+
+[03:19:27] Art Bell:  
+Okay.
+
+[03:19:28] Caller 12 (Robert):  
+Maybe this is a good time of any to work on Experiment Number Eight. Maybe God can help destroy these evil people behind this mess.
 
 [03:19:36] Art Bell:  
 I don't even. But I don't even know what the hell we're dealing with. I you know I'm scared to death of that stuff as you know and I don't even know what we're dealing with here.
 
-[03:19:45] Caller 12:  
+[03:19:45] Caller 12 (Robert):  
 I have a few comments. My neighbors and I've noticed a lot of people around here have been getting the sickness, and it just don't go. It comes back, goes away, comes back, and it's bad. I purposely tried to expose myself, and I did. These sick people, and I would wouldn't get it. So I figured a flu I can catch it. Another thing, I seen small fighter jet flying over a school, and he took a sharp left and out the wingtips. I don't know if they do it. I seen the sprays, and be careful, Art. Watch it don't poison your mail on you. That'd be the next thing. But
 
 [03:20:27] Art Bell:  
-Oh, listen, we've opened up envelopes that are said to have Anthrax in it, you know. We've had all kinds of nasty little surprises here. Our mail, our mail is monitored, and the FBI is involved.
+Oh, listen, we've opened up envelopes that are said to have Anthrax in it, you know. We've had all kinds of nasty little surprises here.
 
-[03:20:43] Caller 12:  
-And do you know marijuana causes lung problems?
+[03:20:39] Caller 12 (Robert):  
+Uh-huh.
+
+[03:20:40] Art Bell:  
+Our mail, our mail is monitored, and the FBI is involved.
+
+[03:20:43] Caller 12 (Robert):  
+And do you know marijuana causes lung problems? Hmm?
 
 [03:20:46] Art Bell:  
-That's what they said. Yeah, that's what.
+That's what they said. Yeah, that's what they -
 
-[03:20:48] Caller 12:  
+[03:20:48] Caller 12 (Robert):  
 Compared to this mess,
 
 [03:20:50] Art Bell:  
 Yeah,
 
-[03:20:50] Caller 12:  
+[03:20:50] Caller 12 (Robert):  
 This is pitiful.
 
 [03:20:51] Art Bell:  
 Good point.
 
-[03:20:52] Caller 12:  
+[03:20:52] Caller 12 (Robert):  
 Pitiful scene.
 
 [03:20:53] Art Bell:  
 And Joe Camel, we're beating him to death too.
 
-[03:20:56] Caller 12:  
+[03:20:56] Caller 12 (Robert):  
 Pitiful scene.
 
 [03:20:57] Art Bell:  
@@ -1987,25 +2032,43 @@ Well, I would think that the people that are doing this are probably listening t
 Good chance of that one for sure.
 
 [03:28:57] Caller 16 (Larry):  
-And I think that they take notes, they write down the times, and in the morning they present reviews. Now, if they're doing this, that to me the key to this thing would be to know the code name of the operation and where it's administered from. For instance, if you knew the name Project Mogul and you were at that Roswell press conference back in ’47, and you just happened to throw that out, they would be stuck. They would either have to lie on the spot, or they'd have to. Well,
+And I think that they take notes, they write down the times, and in the morning they present reviews. Now, if they're doing this, that to me the key to this thing would be to know the code name of the operation and where it's administered from. For instance, if you knew the name Project Mogul and you were at that Roswell press conference back in ’47, and you just happened to throw that out, they would be stuck. They would either have to lie on the spot, or they'd have to -
 
 [03:29:22] Art Bell:  
-come on now, they'd have lied on the spot.
+Well, come on now, they'd have lied on the spot.
 
 [03:29:25] Caller 16 (Larry):  
-I know, but
+I know, but you didn't know the name.
 
 [03:29:26] Art Bell:  
-Project Mogul, Project Mogul was then top secret. Right, they'd lied on the spot.
+Project Mogul, Project Mogul was then top secret.
 
-[03:29:31] Caller 16 (Larry):  
-This is well,
+[03:29:30] Caller 16 (Larry):  
+Right, but this -
+
+[03:29:30] Art Bell:  
+They'd have lied on the spot.
+
+[03:29:32] Caller 16 (Larry):  
+This is the - well -
 
 [03:29:33] Art Bell:  
-it would have done you a damn bit of good to know the name Project Mogul. They'd have said, "Huh." Delayed Christmas traffic.
+It wouldn't have done you a damn bit of good to know the name Project Mogul.
+
+[03:29:36] Caller 16 (Larry):  
+What would have happened -
+
+[03:29:36] Art Bell:  
+They'd have said, "Huh." Delayed Christmas traffic.
 
 [03:29:41] Caller 16 (Larry):  
-But don't you time compression? Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. Yeah,
+But don't you think -
+
+[03:29:42] Art Bell:  
+Time compression.
+
+[03:29:43] Caller 16 (Larry):  
+Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. Yeah,
 
 [03:29:56] Art Bell:  
 of course. Has it occurred to you though that they might not even know what they're really doing?
@@ -2038,7 +2101,19 @@ They'd all say yes, and they would think they would be helping us out. I'm not s
 I know, but listening to your show, as I'm sure some of them are, there is so much evidence from one one coast to the other. 425 radio stations are listening to this. When they do the grid pattern, that is so unusual and different that they have to give even a wrong explanation. And according to William, they're not giving any explanation.
 
 [03:31:22] Art Bell:  
-Well, late Christmas traffic. Okay. Thank you. All right. Yeah, you're welcome. William, we're out of time. Your book is Bringing the War Home. And you can get it, folks, by dialing 1-888-690-1277. That's 888-690-1277. Bringing the War Home. $22.95. Now, if you would like to, if you're in the press, you would like to make further inquiries. Maybe do your own investigation. Maybe you're not one of those lazy little bastards. Well, excuse me, lazy little media people who don't follow up on things and don't really do their own investigation and run with the pack. If you're not one of the pack people, you can contact William at Wilco, W-I-L-C-O, at Islandnet. That's one word, `islandnet.com`. And I guess that's about all we're going to have time for right now. William, my friend, you've done it again and scared the hell out of me.
+Well, late Christmas traffic.
+
+[03:31:25] Caller 16 (Larry):  
+Okay. Thank you.
+
+[03:31:27] Art Bell:  
+All right.
+
+[03:31:28] Caller 16 (Larry):  
+Bye-bye.
+
+[03:31:28] Art Bell:  
+Yeah, you're welcome. William, we're out of time. Your book is Bringing the War Home. And you can get it, folks, by dialing 1-888-690-1277. That's 888-690-1277. Bringing the War Home. $22.95. Now, if you would like to, if you're in the press, you would like to make further inquiries. Maybe do your own investigation. Maybe you're not one of those lazy little bastards. Well, excuse me, lazy little media people who don't follow up on things and don't really do their own investigation and run with the pack. If you're not one of the pack people, you can contact William at Wilco, W-I-L-C-O, at Islandnet. That's one word, `islandnet.com`. And I guess that's about all we're going to have time for right now. William, my friend, you've done it again and scared the hell out of me.
 
 [03:32:30] William Thomas:  
 Art, if you see any white aircraft unmarked without windows, get inside.

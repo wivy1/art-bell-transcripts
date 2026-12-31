@@ -115,10 +115,10 @@ All right. Or if there was a mass sighting, for example, and a couple of people 
 Well, that's correct because we also part of our menu of tests is we do have good photograph analysis capabilities. We can call on contract people that that can do good digital enhancements.
 
 [00:15:39] Art Bell:  
-Oh.
+Oh, boy.
 
 [00:15:39] Colm Kelleher:  
-We have used these people in the past. So right now in the past three weeks, what we've tried to do is we've assembled small packets of information, and we've been doing mass mailings to law enforcement people, to the Federal Aviation Administration airfields. We've sent these packets to radio stations, to television stations, to coast guards, anybody essentially who's been out at night and who may have a story to tell. Now, obviously, we're interested in recent cases, but we're also interested in cases that are that may be old,
+And we have used these people in the past. So right now in the past three weeks, what we've tried to do is we've assembled small packets of information, and we've been doing mass mailings to law enforcement people, to the Federal Aviation Administration airfields. We've sent these packets to radio stations, to television stations, to coast guards, anybody essentially who's been out at night and who may have a story to tell. Now, obviously, we're interested in recent cases, but we're also interested in cases that are that may be old,
 
 [00:16:19] Art Bell:  
 But may have evidence left to explore.
@@ -192,7 +192,7 @@ Do will they understand in the mailings they're receiving all these agencies, th
 We've put a cover letter in that does explain that we do have the potential to bring the full technological power of science into the equation. So yes, they do understand that. Obviously, there's going to be a continuum of skepticism. Certainly, there's going to be some of these information packets that end up in the garbage can. But we're hoping that with continued repetitive mailings that we will strike a chord in these populations. And obviously, once somebody has the sticker on their telephone or on their computer, other people can see it and it can spread like that.
 
 [00:28:24] Art Bell:  
-Sure, absolutely. And so people out there will know. Well, gee, here's a number I can call, and if I've really got something,
+Sure. Sure, absolutely. And so people out there will know. Well, gee, here's a number I can call, and if I've really got something,
 
 [00:28:33] Colm Kelleher:  
 That's right.
@@ -726,7 +726,19 @@ Oh, you're aware of that, are you?
 Oh, yes.
 
 [01:10:07] Art Bell:  
-I have not come out and talked. It's actually a little more than a month, but the rumors are rife across the internet and in some scientific circles. I've had people on the air who have alluded to it, and do you know more about it than you're saying, Richard? You know, this is something that's hard to talk about, I guess.
+I have not come out and talked. It's actually a little more than a month, but the rumors are rife across the internet and in some scientific circles. I've had people on the air who have alluded to it, and do you know more about it than you're saying, Richard?
+
+[01:10:34] Richard Kieninger:  
+Yeah, well-
+
+[01:10:36] Art Bell:  
+You know,
+
+[01:10:36] Richard Kieninger:  
+Yeah.
+
+[01:10:37] Art Bell:  
+This is something that's hard to talk about, I know.
 
 [01:10:38] Richard Kieninger:  
 Yeah, it really is because it's pretty scary, and I think people are going to have enough to deal with when you know Earth changes occur. And the problem is that when things start shifting around, you know, as land moves towards the poles, it tends to decompress mainly because of the diameter. There's a bulge, you know, at the diameter of the equator is about 14 miles greater than it is through the poles.
@@ -1272,10 +1284,16 @@ I see. And it's definitely lodges rather than the Brotherhood of Saints.
 Yeah, I'm not, and I don't know anything at all, sir, about the Brotherhood of Saints. All I know is I believe in Christ with all my heart, and I believe this world's messed up in all kinds of ways, and I'm just trying to find positive things to focus on, you know. And it's just, it seems like every day it's one more negative thing. And when I look at, you know, the dollar bill behind this country, and I've had family that's died for this country and everything else, and I see this pyramid, which is basically, you know, it's like pyramid marketing. The reason that the capstone separated from the rest of the pyramid is because he hasn't joined it yet.
 
 [01:51:39] Art Bell:  
-All right. Well, let's get some comment from Richard on the eye. Richard, the pyramid in the eye. You wish.
+All right. Well, let's get some comment from Richard on the eye. Richard, the pyramid in the eye. You wish to-
 
 [01:51:44] Richard Kieninger:  
-Well, that, that of course is part of the Great Seal of the United States, which was designed by Franklin and couple of his cohorts a long time ago, and it has certain kinds of meanings in certain lodges. And I am not members of any lodge, so I mean I shouldn't be positioned as saying anything. But there are two new world orders functioning. One, which has been designed by Christ himself through the agency of the brotherhoods, and of course there is a number of people who are very well fixed financially in the world who want to create another kind of new world order. And as a matter of fact, Hitler claimed that he had a new world order, and I suppose there's quite a few people who have come up with that phrase over time.
+Well, that-
+
+[01:51:45] Art Bell:  
+Do you wish to comment on that?
+
+[01:51:47] Richard Kieninger:  
+That of course is part of the Great Seal of the United States, which was designed by Franklin and couple of his cohorts a long time ago, and it has certain kinds of meanings in certain lodges. And I am not members of any lodge, so I mean I shouldn't be positioned as saying anything. But there are two new world orders functioning. One, which has been designed by Christ himself through the agency of the brotherhoods, and of course there is a number of people who are very well fixed financially in the world who want to create another kind of new world order. And as a matter of fact, Hitler claimed that he had a new world order, and I suppose there's quite a few people who have come up with that phrase over time.
 
 [01:52:43] Art Bell:  
 Even George Bush, most recently.
@@ -2785,10 +2803,10 @@ I know. I know.
 He said that there was in there about a war in 2000 and a war in 2004.
 
 [03:10:39] Art Bell:  
-Yep, I know.
+Yep. Yep, I know.
 
 [03:10:41] Caller 23 (Gail):  
-It would be interesting to have him on.
+Be interesting to have him on, though.
 
 [03:10:43] Art Bell:  
 It's kind of the hundred monkey thing in reverse, actually. I don't know. Things like the Bible Code have got to hold up scientifically. In other words, they've got to be repetitively proven. And I guess the scientists are saying, in the case of the Bible Code, this it has not panned out. At least there have been a couple of very recent stories about that. I've been always very curious about the Bible Code, and would still like to interview Michael Drosnin, who wrote that. That's one interview. There are so many interviews that lay ahead that I have not yet had the opportunity to do. The one actor in the whole world that I would like to interview is Anthony Hopkins. I would like to know from him where he has, where he thinks he has received such a great talent. It's unimaginable to me. I watch the man work and I am simply astounded at his prowess. George C. Scott has passed away. We'll know more, no doubt, as the day progresses. Again with a little bit of luck, just a little bit of luck. Tomorrow night we'll have Andrew Bernstein on, who is the director of Stigmata, and that was not an easy catch. And so a little bit of luck. Cross your fingers. Knock on wood. From the High Desert, I'm Art Bell. See you tomorrow night. Good night, America.

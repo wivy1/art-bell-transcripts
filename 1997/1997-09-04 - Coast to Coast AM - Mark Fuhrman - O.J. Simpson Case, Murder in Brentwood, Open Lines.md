@@ -104,9 +104,15 @@ Yeah, I did a lot of things in the street. Though I actually worked as a detecti
 All right, I you mentioned gangs since you worked gangs. I interviewed country star Merle Haggard for five hours the other night. We're talking about Las Vegas, and I'm just over the hill from Las Vegas, years ago, Mark in Las Vegas, we didn't have a gang problem, no gang problem, and the reason we had no gang problem was because the guys who ran Las Vegas generally took those kind of problems out into the desert. They were dealt with pretty much that way, no gang problem.
 
 [00:10:06] Mark Fuhrman:  
-I know exactly what you're saying. You know, Vegas. If you come in early in the morning, when the sun's just starting to come up, you look over the desert. There's all these kind of lumps. You kind of wonder what they are.
+I know exactly what you're saying. You know, Vegas. If you come in early in the morning, when the sun's just starting to come up,
 
-[00:10:17] Art Bell:  
+[00:10:12] Art Bell:  
+Mm-hmm.
+
+[00:10:13] Mark Fuhrman:  
+You look over the desert. There's all these kind of lumps. You kind of wonder what they are sometimes.
+
+[00:10:18] Art Bell:  
 Oh, I don't wonder. But things changed. You know, we Las Vegas became a sort of a combination gambling, gaming town, Disneyland, and politics changed, sheriffs changed, things changed. Now there's gangs. It's like everywhere else. But there was a day when that problem and a lot of others just didn't happen, and if they did, they didn't last long. What, from your perspective, could be done about gangs? I mean, if you had a free hand, and I'm not suggesting you would settle it as they used to here in Las Vegas, but how would you deal with it?
 
 [00:10:59] Mark Fuhrman:  

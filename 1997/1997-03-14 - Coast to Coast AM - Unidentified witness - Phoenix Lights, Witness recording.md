@@ -27,13 +27,10 @@ His statement was that they followed this aircraft. It went on a straight line c
 
 He saw five distinct lights in a triangular pattern. First three lights were in a tight triangular formation. One of the rear lights was to starboard at about, he said that it was about 200 yards, and then the other light was at about 400 yards, also on the east side of the triangle, if you will. His belief is that this might have been more than one aircraft. He could not describe the aircraft, all he could say is that there were lights. There were no strobe lights. It was a light, he said, as bright as a star, not like the North Star. Right now, Mars and Jupiter are very bright in the sky. Anyways, but this was not very bright, and they dimmed. And when they dimmed, he realized landing lights generally do not have that capability. 
 
-They then went and they dimmed in unison. Ah, after dimming, they they went completely dark. The aircraft then passed into the pattern. They came back on, followed a straight line up Seventh Avenue, which like cuts right through Phoenix, and they kept on going. They turned into the pattern. They came back on approximately, and this followed a straight line up Seventh Avenue, which like cuts right through Phoenix, and they kept on going. They turned, came back on. They passed a mountain called South Mountain. He was scared to death. He's not sure what it was. After they landed, the base was... we had a complete lockdown. The facility was closed.
+They then went and they dimmed in unison. After dimming, they went completely dark. The aircraft then passed into the pattern. They came back on, followed a straight line up Seventh Avenue, which like cuts right through Phoenix, and they kept on going. They turned into the pattern. They came back on approximately, and this followed a straight line up Seventh Avenue, which like cuts right through Phoenix, and they kept on going. They turned, came back on. They passed a mountain called South Mountain. He was scared to death. He's not sure what it was. After they landed, the base was... we had a complete lockdown. The facility was closed.
 
-[00:03:26] Unknown Speaker 2:  
-Wow.
-
-[00:03:27] Unknown Speaker 1 (recording):  
+[00:03:27] Art Bell:  
 The facility was closed.
 
-[00:03:28] Unknown Speaker 2:  
-Wow.
+[00:03:27] Unknown Speaker 2:  
+Wow. Wow.

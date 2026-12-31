@@ -1829,7 +1829,7 @@ You could construct things to keep your mind busy.
 Correct, but doing that would certainly be something that would be helpful.
 
 [02:38:09] Art Bell:  
-Isn't that what prisoners of war had to do many times to keep from to keep their sanity? They had to construct things to keep their mind busy.
+Isn't that what prisoners of war had to do many times to keep their sanity? They had to construct things to keep their mind busy.
 
 [02:38:18] J. Timothy Green:  
 Absolutely, and we find that these transcendental experiences happen quite often during periods of intense stress or trauma. It will it happens quite often. So that is one of the things, and of course, if you stress somebody or traumatize somebody, you're traumatizing again their ego, and that is one way.

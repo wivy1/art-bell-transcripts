@@ -83,7 +83,13 @@ Well, here's a better way to look at it. Art, at Seattle Children's Hospital, wh
 Right.
 
 [00:08:55] Melvin Morse:  
-I studied near-death experiences in children from 1985 to about the year 2000, maybe going back as far as 1975, but over the you know really a 15-year time period, we only came up with 26 children who survived what we would call clinical death.
+I studied near-death experiences in children from 1985 to about the year 2000, maybe going back as far as 1975, but over the you know really a 15-year time period, we only came up with 26 children who survived-
+
+[00:09:16] Art Bell:  
+Wow.
+
+[00:09:16] Melvin Morse:  
+What we would call clinical death.
 
 [00:09:18] Art Bell:  
 Wow.
@@ -179,10 +185,10 @@ And he wanted to know, you know, could my dad hear me, and you know, and underst
 Well, that's fascinating and frightening at the same time. Frightening in a way.
 
 [00:14:46] Melvin Morse:  
-Why is that?
+And why's that? I, you know-
 
-[00:14:47] Art Bell:  
-I, you know, well, because there would be this strange little period of time if you died. Oh, I don't know.
+[00:14:48] Art Bell:  
+Well, because there would be this strange little period of time if you died. Oh, I don't know.
 
 [00:14:54] Melvin Morse:  
 Well, you know, it's funny you say that, Art, because you're absolutely right. When children describe their near-death experiences, you're right. Come to think of it, they are often frightened. They're frightened because it's so puzzling to them. Like, you know, one child told me that she was in a tunnel and she was frightened. She knew that she had died. She knew that her body wasn't working anymore. So she wondered why she was still conscious and you know and what was going on. And you know that I think is the element of these spiritual helpers. You know, in her case, a woman named Elizabeth came to her and then comforted her and took her to a place that she thought was heaven. But many children are sort of an amusing story. One young man told me that he nearly died from trying to siphon some gasoline and he aspirated it. He said he floated out of his body, and then he became very frightened because he didn't know how he was going to get back into his body. And you know that was, and you know so it's interesting you say that. I'll just say one more quick one because I'm so struck by this. We resuscitated a young man, and it was quite dramatic. We resuscitated him in the well after the operating room in the recovery room. His pacemaker stopped working. He had a congenital heart disease, and it was very dramatic. We resuscitated him. He opened his eyes and he looked at us and he goes, "That was really weird. You guys sucked me back into my body."
@@ -2384,7 +2390,13 @@ Huh.
 And I would say that only I've only become really emotionally engaged in this. You know, really thinking that there might be something in it in the last couple of years.
 
 [02:24:47] Art Bell:  
-Well, there's a longer journey ahead, doctor. Hang in there. East of the Rockies, you're on the air with Dr. Melvin Morse. Hi.
+Well, there's a longer journey ahead, doctor.
+
+[02:24:49] Melvin Morse:  
+Yeah.
+
+[02:24:50] Art Bell:  
+Hang in there. East of the Rockies, you're on the air with Dr. Melvin Morse. Hi.
 
 [02:24:53] Caller 6 (Michael):  
 Hi, doctor. My name is Michael. I'm calling from Norfolk, Virginia. I will talk about your external memory, external brain theory.
@@ -2543,7 +2555,7 @@ And the episode where you're not in my book was when they came and took a person
 Yeah.
 
 [02:35:58] Caller 7:  
-And the one person regained consciousness, or we might say, started breathing again, and the other person of the same name died. But there was this accountability question came in the indeed in the Hindu experience in the Indian hospital.
+And the one person regained consciousness, or we might say, started breathing again, and the other person of the same name died. But there was this accountability question came in the indeed in the Hindu experience in the Indian hospital, and-
 
 [02:36:14] Melvin Morse:  
 Interesting. I'm going to have to read that work again. But you know, I certainly agree with you in the sense that I don't know about always accountability, but certainly when we die, it's a time for learning. Well, certainly we learn something, and obviously the accountability factor, or the judgment factor, or the life review factor is part of that learning experience.

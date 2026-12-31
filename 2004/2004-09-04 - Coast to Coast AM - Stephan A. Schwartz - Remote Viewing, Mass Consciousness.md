@@ -699,7 +699,13 @@ Oh, Texas. Well, we were kind of reserving this away for Florida, sir.
 Oh, I'm sorry, I didn't hear that. I was wanting to ask you about the ET contact Paul Harvey talked about Thursday.
 
 [00:39:07] Art Bell:  
-All right. Did you hear anything about that? Oh, yeah. So I certainly have. All right, very briefly. Thank you. Thank you for asking. Yes, of course I've heard about it. And do you recall? I wonder how many of you recall. Not very long ago, months ago, I told you that we were copying a signal on 1420. 1420, 1.420 megahertz, or 1.42 gigahertz, depending on how you want to think about it. The SETI has. There's a story out that SETI may be receiving a signal on 1420, one that has repeated itself. Now they don't have it enough to the point yet where they're willing to declare the fact that they are receiving an alien signal of some sort, and they always admit that it could be some other part of their own device or some terrestrial something, but they don't think so. The fact is, they have detected a signal as early as February of 2003 on 1420, and that is the exact place where I heard it, and where a number of Canadians reported hearing it. So it's a fascinating situation. Could we be in contact? Are we in contact? Well, I don't know, but maybe east of the Rockies, you're on the air.
+All right.
+
+[00:39:08] Caller 14:  
+Did you hear anything about that?
+
+[00:39:08] Art Bell:  
+Since you- oh, yes. Oh, I certainly have. All right, very briefly. Thank you. Thank you for asking. Yes, of course I've heard about it. And do you recall? I wonder how many of you recall. Not very long ago, months ago, I told you that we were copying a signal on 1420. 1420, 1.420 megahertz, or 1.42 gigahertz, depending on how you want to think about it. The SETI has. There's a story out that SETI may be receiving a signal on 1420, one that has repeated itself. Now they don't have it enough to the point yet where they're willing to declare the fact that they are receiving an alien signal of some sort, and they always admit that it could be some other part of their own device or some terrestrial something, but they don't think so. The fact is, they have detected a signal as early as February of 2003 on 1420, and that is the exact place where I heard it, and where a number of Canadians reported hearing it. So it's a fascinating situation. Could we be in contact? Are we in contact? Well, I don't know, but maybe east of the Rockies, you're on the air.
 
 [00:40:35] Caller 15:  
 Hello, Art.
@@ -924,10 +930,10 @@ All right, the state of beingness. Now that's a little difficult to grasp. But j
 Exactly. Let me see if I can look. There is a very famous experiment, and it's called. It's got such a strange name. Well, well, let me. I can't think of the name of the researchers, but let me go past that and describe the experiment. It's an experiment in which they two people sit and meditate together, and they meditate for about 20 minutes, and you know, period. This was published. It's called ah, I have it, the Grinberg-Zylberbaum. Zylberbaum.
 
 [00:56:39] Art Bell:  
-No wonder you remember it now. Okay,
+No wonder you couldn't remember it now. Okay.
 
-[00:56:41] Stephan A. Schwartz:  
-Anyway, it was published in a physics journal, and these two people sit and meditate, and then they separate them. That is, they establish a common experience, just like two particles, and then they take one of them and they monitor. They hook them up to a brain monitor, and what and put them in a Faraday cage so that there can be no transmission, no electromagnetic transmission.
+[00:56:40] Stephan A. Schwartz:  
+Zylberbaum. Anyway, it was published in a physics journal, and these two people sit and meditate, and then they separate them. That is, they establish a common experience, just like two particles, and then they take one of them and they monitor. They hook them up to a brain monitor, and what and put them in a Faraday cage so that there can be no transmission, no electromagnetic transmission.
 
 [00:57:05] Art Bell:  
 Yes.
@@ -2003,7 +2009,13 @@ No, I haven't asked that question.
 or harnessed. It sure would be cool to know what.
 
 [02:02:10] Stephan A. Schwartz:  
-I didn't ask the question. See, I started out with this thing. I had no idea what they were going to say. I mean, I didn't know what they were going to say. Actually, at that point when I started this experiment, I had been a futurist. I'd just come off of the MIT Secretary of Defense discussion group on innovation, technology, and the future. So I had been reading all of the stuff, and if you remember back, the general take was we were going to have this vast overpopulation problem, and we were going to run out of natural resources.
+I didn't ask the question. See, I started out with this thing. I had no idea what they were going to say. I mean, I didn't know what they were going to say. Actually, at that point when I started this experiment, I had been a futurist. I'd just come off of the MIT Secretary of Defense discussion group on innovation, technology, and the future. So I had been reading all of the stuff, and if you remember back, the general take was we were going to have this vast overpopulation problem,
+
+[02:02:37] Art Bell:  
+Right.
+
+[02:02:37] Stephan A. Schwartz:  
+And we were going to run out of natural resources.
 
 [02:02:40] Art Bell:  
 Correct.
@@ -2162,10 +2174,16 @@ Well, now that's got to be pretty good stuff.
 That is, I will tell you this: this course will this will never happen again. This group of people is very unlikely we'll ever all speak together from the same podium. Russell Targ, for instance, talks about Buddhism and its relationship with remote viewing, and it is and physics and it's fascinating. Dale Graff, who was the contract mon-, the Air Force contract and CIA contract monitor, who was part of the ran the SRI was their contact, and then also in the Army program was the commander of the Army program. Talks about remote viewing in dreams. He's the only guy I know that has done much on this. It can truly be said of this material that every single person speaking is the best person in the world on his subject.
 
 [02:15:53] Art Bell:  
-That's a pretty attractive. It's amazing,
+That's a pretty attractive package.
+
+[02:15:55] Stephan A. Schwartz:  
+It's amazing. Yeah.
+
+[02:15:56] Art Bell:  
+All right, so you-
 
 [02:15:56] Stephan A. Schwartz:  
-Yeah. James Spottiswoode, who is an English researcher, mathematician. James Spottiswoode is a brilliant researcher.
+Jim Spottiswoode, who is an English researcher, mathematician. James Spottiswoode is a brilliant researcher.
 
 [02:16:02] Art Bell:  
 And you said Hal Puthoff too, didn't you?
@@ -2483,10 +2501,22 @@ It is indeed my guest Stephan Schwartz, and it's always a pleasure to have a gue
 Yes, one of the CDs is called 2050, and it takes you through the experience.
 
 [02:32:42] Art Bell:  
-Really, I didn't know that. That was a question in the blind, and into a whole CD, huh?
+Really, I didn't know that.
+
+[02:32:43] Stephan A. Schwartz:  
+Yeah.
+
+[02:32:43] Art Bell:  
+That was a question in the blind, and-
+
+[02:32:45] Stephan A. Schwartz:  
+And then you can-
+
+[02:32:45] Art Bell:  
+And to a whole CD, huh?
 
 [02:32:47] Stephan A. Schwartz:  
-And then you can it walks. It takes you. It takes about 45 minutes.
+And then you can- it walk- it takes you- it takes about 45 minutes.
 
 [02:32:54] Art Bell:  
 All right,
@@ -2609,7 +2639,13 @@ They don't like mental powers in casinos at all. I mean, even those that I've ne
 No, they're into making money. Slot machines produce a fixed amount. They tweak them to make them produce a fixed amount of money a day. It's there's no gambling about it. If you get into, I once had occasion to acquaint myself with the slot machine industry for another purpose, and it was very clear it was these machines produce a fixed amount of money every day, and they set it up that way. Each one of them is a computer that's hooked by a modem back to a war room where they're watching each one of these things. They know exactly what they're doing.
 
 [02:38:57] Art Bell:  
-There are laws, though. I mean, the gaming commission keeps them on their toes, and
+There are laws, though. I mean, the gaming commission
+
+[02:38:59] Stephan A. Schwartz:  
+Yeah.
+
+[02:39:00] Art Bell:  
+Keeps them on their toes, and they-
 
 [02:39:01] Stephan A. Schwartz:  
 That's right. They like the laws. They make more money. You know, it's like the same thing happened to Las Vegas. Is that's happening in Russia now? The guys who may have started out bogus, they figured out that it was easier and cheaper and more profitable to be straight.

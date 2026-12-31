@@ -212,7 +212,7 @@ Yeah. Well, I listened to you long enough.
 Actually, for you, it would be Ohayō gozaimasu.
 
 [00:30:32] Caller 3:  
-Well,
+Well, I-
 
 [00:30:33] Art Bell:  
 Which is good morning.

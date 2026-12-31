@@ -13,7 +13,13 @@ All right.
 [00:01:20] Art Bell:  
 At this hour, we were due to, and I think we are about to interview Dr. Hugh Ross and Dr. Fuz Rana from Reasons to Believe. Dr. Hugh Ross launched his career, he's known worldwide, at age seven when he went to the library to simply find out why stars are hot. That's a good question in itself. Physics and astronomy captured curiosity and never let go of him. At age 17, he was the youngest person to ever serve as director of observations for Vancouver's Royal Astronomical Society. With the help of a provincial scholarship and a National Research Council (NRC) of Canada fellowship, he completed his undergraduate degree in physics at the University of British Columbia and graduate degrees in astronomy from the University of Toronto, NRC also sent him to the U.S. for postdoctoral studies. At Caltech, he researched stellar quasi-stellar objects or quasars, if you will, some of the most distant and ancient objects in the universe. However, not all of Hugh's discoveries had to do with astrophysics. He observed with amazement the impact of describing for people the process by which he came to have personal faith in Jesus Christ. So obviously, you can tell the bent the program is going to take this morning.
 
-With us also this night is Dr. Fuz Rana, and I hope that I'm saying that correctly. I doubt I am. He is the newest executive to the staff of Reasons to Believe, the organization represented by these gentlemen, a nonprofit, non-denominational organization that provides research and teaching on the harmony of God's revelation in the words of the Bible and the facts of nature. He is vice president for science apologetics. Apologetics, interesting. Dr. Rana attended West Virginia State College, then Ohio University, where he earned a PhD in chemistry. His postdoctoral work was conducted at the Universities of Virginia and Georgia. He was a Presidential scholar, elected in two honor societies, won the Donald Clippinger Research Award. That would be two different years at Ohio University. The doctor worked for seven years on product development for Procter & Gamble before joining Reasons to Believe. So it should be a very lively debate indeed. If in fact we have them both, and we've had a little trouble with telephones, but we're going to do the best we can. Let's see. Would this be Dr. Ross? Ah, yes, it is. Dr. Ross, welcome to the program.
+With us also this night is Dr. Fuz Rana, and I hope that I'm saying that correctly. I doubt I am. He is the newest executive to the staff of Reasons to Believe, the organization represented by these gentlemen, a nonprofit, non-denominational organization that provides research and teaching on the harmony of God's revelation in the words of the Bible and the facts of nature. He is vice president for science apologetics. Apologetics, interesting. Dr. Rana attended West Virginia State College, then Ohio University, where he earned a PhD in chemistry. His postdoctoral work was conducted at the Universities of Virginia and Georgia. He was a Presidential scholar, elected in two honor societies, won the Donald Clippinger Research Award. That would be two different years at Ohio University. The doctor worked for seven years on product development for Procter & Gamble before joining Reasons to Believe. So it should be a very lively debate indeed. If in fact we have them both, and we've had a little trouble with telephones, but we're going to do the best we can. Let's see. Would this be Dr. Ross?
+
+[00:04:19] Hugh Ross:  
+Ah, yes, it is.
+
+[00:04:20] Art Bell:  
+Dr. Ross, welcome to the program.
 
 [00:04:22] Hugh Ross:  
 Thank you.
@@ -84,7 +90,13 @@ Well, I mean, the Bible tells us that we are body, soul, and spirit, and so it m
 However, what's interesting is that people that are very severely retarded, with different parts of the brain malfunctioning, are still able to express themselves spiritually. I mean, just like with strokes, the part of the brain that's best adapted for that communication breaks down, it's wiped out. Other parts of the brain shift over and take over that responsibility. So it seemed to indicate that there's more than a biological explanation to the spirit expression of everyone. I mean, all of us are compelled to express ourselves spiritually in one way or another. I mean, it's like the same mistake people make when they say, "Well, you really can't come into a relationship with God unless you've got a certain amount of education about God." When the truth is that education is not the big factor; rather, it's our humility to the one that's beyond us that really counts. So, intellect and education aren't what's critical; they're helpful, but they're not what's critical because we see that people without that also have the same responses.
 
 [00:09:30] Art Bell:  
-There are also at I interviewed a doctor last night. Very interesting doctor, physician, internal medicine physician, who has begun to follow a kind of a different path, and they are conducting experiments now at Duke University regarding the power of prayer. Yes, and they've done double-blind studies in which Christians, as one group, and Muslims and Buddhists and so forth and so on, have prayed for individuals who are ill. Inevitably, an incredible percentage of the individuals in the control group who were prayed for recovered so much faster with very few side effects. I.e., prayer worked. The catch is that it worked equally well for the Buddhists and for each different religious faction that engaged in prayer. It really worked, but it worked for all of them.
+There are also at I interviewed a doctor last night. Very interesting doctor, physician, internal medicine physician, who has begun to follow a kind of a different path, and they are conducting experiments now at Duke University regarding the power of prayer.
+
+[00:09:50] Hugh Ross:  
+Yes.
+
+[00:09:51] Art Bell:  
+And they've done double-blind studies in which Christians, as one group, and Muslims and Buddhists and so forth and so on, have prayed for individuals who are ill. Inevitably, an incredible percentage of the individuals in the control group who were prayed for recovered so much faster with very few side effects. I.e., prayer worked. The catch is that it worked equally well for the Buddhists and for each different religious faction that engaged in prayer. It really worked, but it worked for all of them.
 
 [00:10:36] Hugh Ross:  
 Yeah, the report I saw was in the American Medical Association Journal.
@@ -697,7 +709,13 @@ Coming from the rainforest recently has been a number of emerging diseases that 
 What question are you asking?
 
 [01:24:33] Art Bell:  
-Well, I guess I'm asking about the advisability of going in as Christians and the giving of the rice and the conversion that we think we're doing and right you know I guess I'm asking about that
+Well, I guess I'm asking about the advisability of going in as Christians and the giving of the rice and the conversion that we think we're doing and-
+
+[01:24:52] Hugh Ross:  
+Right.
+
+[01:24:53] Art Bell:  
+You know, I guess I'm asking about that.
 
 [01:24:54] Hugh Ross:  
 Well I think you've stated it well when we go in like that we do make mistakes we're human beings after all we need to realize however God had another option if he wanted to he could send one of his sinless angels to give a perfect presentation of his gospel message to every human being God could have done that he chose not to do that he chose instead to send people who he knew would make mistakes would mess up as we all do but the thing I get from reading my Bible is that when I go out as a representative of the Creator, it's not so much for God's benefit. It's not so much for the benefit of the people that are going to hear my message.
@@ -805,13 +823,22 @@ Well, you're going to love this. They call them dimensions five, six, seven, eig
 Until you have them nailed down, extraterrestrials, seraphim, cherubim.
 
 [01:33:12] Hugh Ross:  
-Yes, I believe that the seraphim and the cherubim are angels that God created. They are a subset of the angels, but they are angels, which means that they are
+Yes, I believe that the seraphim and the cherubim are angels that God created. They are a subset of the angels, but they are angels, which means that they are-
+
+[01:33:22] Caller 2:  
+And-
+
+[01:33:24] Hugh Ross:  
+Yes?
 
 [01:33:24] Caller 2:  
-Yes. And isn't it possible that there are additional species of angels which just simply were not mentioned?
+And isn't it possible that there are additional species of angels which just simply were not mentioned?
 
 [01:33:32] Hugh Ross:  
-Well, that's possible. I mean, actually, I would argue that the seraphim and the cherubim are angels. You know, God created. He says hundreds of millions of these angels, and there is a hierarchy of them. As far as their physical characteristics go, there's nothing definitive in the Bible that different angels take on different properties from one another. Most of them look like Christopher Walken, actually.
+Well, that's possible. I mean, actually, I would argue that the seraphim and the cherubim are angels. You know, God created. He says hundreds of millions of these angels, and there is a hierarchy of them. As far as their physical characteristics go, there's nothing definitive in the Bible that different angels take on different properties from one another.
+
+[01:33:56] Art Bell:  
+Most of them look like Christopher Walken, actually.
 
 [01:33:58] Caller 2:  
 I was also interested. You were talking about life on other planets. Spirituality doesn't necessarily dictate the same physical form as ours, does it? I mean,
@@ -1035,13 +1062,16 @@ And thank you for just such an insightful program. I am a Christian by definitio
 That's what I said. Yes, because we have evil and suffering existing in this creation.
 
 [01:57:08] Caller 5 (Sherry):  
-Well, the reason I ask, and I'm not trying to nitpick with doctrine. This is just so interesting to me. I've never heard any other Christians explain it that way. I've heard the evil coming as a result of the fall from the Garden of Eden, as opposed to creation in the beginning.
-
-[01:57:27] Caller 5 (Sherry):  
-Do you follow what I'm saying there?
+Well, the reason I ask, and I'm not trying to nitpick with doctrine. This is just so interesting to me. I've never heard any other Christians explain it that way. I've heard the evil coming as a result of the fall from the Garden of Eden, as opposed to creation in the beginning. Do you follow what I'm saying there?
 
 [01:57:29] Hugh Ross:  
-Right, but you notice in the Bible it tells us that evil was here before God created Adam and Eve.
+Right, but-
+
+[01:57:30] Caller 5 (Sherry):  
+How do-
+
+[01:57:30] Hugh Ross:  
+You notice in the Bible it tells us that evil was here before God created Adam and Eve.
 
 [01:57:35] Caller 5 (Sherry):  
 Uh huh.
@@ -1419,7 +1449,13 @@ Yes,
 But we're taking the perspective and reasons to believe that that's a mission field to be won, and therefore we're to treat them with respect and gentleness. Otherwise, they're not going to listen to us.
 
 [02:33:41] Art Bell:  
-All right, interesting. West of the Rockies, you are on the air with Dr. Hugh Ross and Dr. Fuz Rana. Hi. Oh, I I'm unable to properly hear you.
+All right, interesting. West of the Rockies, you are on the air with Dr. Hugh Ross and Dr. Fuz Rana. Hi.
+
+[02:33:47] Caller 10:  
+Hi-
+
+[02:33:49] Art Bell:  
+Oh, I'm unable to properly hear you.
 
 [02:33:51] Caller 10:  
 Hello.
@@ -1431,7 +1467,10 @@ That's better.
 Okay. First, I'm just very honored to be able to speak with you this evening, and I have a comment and I also have a question. I need to run this down quick. You were speaking earlier about once we receive God's light, how when we ask Him, He will give us more light. Can you hear me all right?
 
 [02:34:13] Art Bell:  
-Sure, right.
+Sure.
+
+[02:34:13] Hugh Ross:  
+Right.
 
 [02:34:13] Caller 10:  
 Okay. In 1988, I've known God and Lord Jesus since I was a little girl. Actually, God, that Jesus introduced Himself to me actually, and I understood the reason for Him being in my 20s. But I knew God as a little girl, and He spoke to me in dreams, and I was an abandoned child by mother and father. So I had he was my sanity, he was my everything. In '88, I asked him a question. I prayed and I fasted, and I wanted to know, and I wasn't going to let up until God gave me an answer.

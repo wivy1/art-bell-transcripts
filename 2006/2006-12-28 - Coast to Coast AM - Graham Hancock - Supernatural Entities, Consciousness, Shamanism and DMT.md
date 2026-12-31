@@ -140,10 +140,16 @@ Now that that storm that's coming off the Pacific right now is a whopper, as we 
 I know.
 
 [00:26:44] Caller 3:  
-Welcome.
+Welcome home, brother.
 
 [00:26:45] Art Bell:  
-I know, and and spit. Thank you very much. And speaking of all that, you know, I'm hearing, and it may or may not be true, that the administration is warming to global warming. That that's what somebody on the news said earlier that they're taking, they're about to take some new stance on global warming, and it's about time. And anybody who doesn't know that we're going through severe changes with weather has their head in the sand. I mean, seriously, has their head in the sand? We're really going through it, folks. First-time caller line, you're on the air,
+I know, and and spit.
+
+[00:26:46] Caller 3:  
+Thank you.
+
+[00:26:46] Art Bell:  
+Thank you very much. And speaking of all that, you know, I'm hearing, and it may or may not be true, that the administration is warming to global warming. That that's what somebody on the news said earlier that they're taking, they're about to take some new stance on global warming, and it's about time. And anybody who doesn't know that we're going through severe changes with weather has their head in the sand. I mean, seriously, has their head in the sand? We're really going through it, folks. First-time caller line, you're on the air,
 
 [00:27:19] Caller 4:  
 Art.
@@ -763,9 +769,12 @@ Well, he didn't exactly say that. He said other drugs take one to the lower astr
 Yeah.
 
 [02:03:26] Art Bell:  
-So so he's he's sort of admitting that they take us somewhere.
+So so he's he's sort of admitting that, you know-
 
-[02:03:30] Graham Hancock:  
+[02:03:29] Graham Hancock:  
+That they take us somewhere.
+
+[02:03:30] Art Bell:  
 That's right.
 
 [02:03:31] Graham Hancock:  
@@ -811,10 +820,13 @@ All right, west of the Rockies, Chad in L.A., you're on with Graham.
 Good morning, Art. Thank you. I wanted to get Graham's take on the relationship between fasting and mind expansion.
 
 [02:11:04] Graham Hancock:  
-Yeah,
+Mm-hmm.
+
+[02:11:04] Art Bell:  
+Uh-huh.
 
 [02:11:05] Graham Hancock:  
-Well, fasting is one of many ancient shamanistic techniques for allowing us to defocus from the urgent and dominant calls of this physical world, and to focus our mind instead on other levels and dimensions of reality, and fasting will absolutely do that. It's just very, very hard work. But if people want to go that route, that route is available to them for exploring spiritual experiences. I don't see any special merit in putting oneself through a painful and agonizing 40-day fast in order to have those experiences. We have a rather masochistic streak in our society where we think that people have to suffer before an experience is valid. I don't think that is the case. I do think that the shamanistic plants like ayahuasca from the Amazon that I've mentioned do allow a quicker route into that experience. I don't think it makes the experience any less valuable. Because really, what matters once you've had the spiritual experience is what you do with it, how you integrate it into your life, what changes you make in your life, and that's where the real hard work begins. But I don't see why we have to expose ourselves to great pain and difficulty in order to have the experience when shamans have researched for thousands of years other ways of getting us there.
+Yeah. Well, fasting is one of many ancient shamanistic techniques for allowing us to defocus from the urgent and dominant calls of this physical world, and to focus our mind instead on other levels and dimensions of reality, and fasting will absolutely do that. It's just very, very hard work. But if people want to go that route, that route is available to them for exploring spiritual experiences. I don't see any special merit in putting oneself through a painful and agonizing 40-day fast in order to have those experiences. We have a rather masochistic streak in our society where we think that people have to suffer before an experience is valid. I don't think that is the case. I do think that the shamanistic plants like ayahuasca from the Amazon that I've mentioned do allow a quicker route into that experience. I don't think it makes the experience any less valuable. Because really, what matters once you've had the spiritual experience is what you do with it, how you integrate it into your life, what changes you make in your life, and that's where the real hard work begins. But I don't see why we have to expose ourselves to great pain and difficulty in order to have the experience when shamans have researched for thousands of years other ways of getting us there.
 
 [02:12:26] Art Bell:  
 Let me ask this: When I was young and relatively stupid, I was still in radio, or I was in radio, and I was on the island of Okinawa. I broke a record, a world record. I stayed up broadcasting continuously for 116 hours and 15 minutes, and somewhere around, somewhere around the 80 or 90 hour point, I began hallucinating. And when I say hallucinating, I went into a world, Graham, that was every bit as real, every bit as solid, with beings, with things, and people, and walls, and buildings, and it it was hallucin. I was hallucinating. Now,
@@ -943,13 +955,19 @@ All right. Well, it sounds like by the next show, ma'am or Kathy, he'll be able 
 Also, my question to you is: Do you think that DNA has a God-connected built into the system?
 
 [02:30:06] Graham Hancock:  
-Do I think there's a connection between God and DNA
+Do I think there's a connection between God and DNA?
 
 [02:30:09] Caller 15 (Kathy):  
 In the DNA?
 
 [02:30:10] Graham Hancock:  
-I believe there's a connection. I believe there's a connection between spiritual realms and DNA. You know, in this argument that goes on between creationists and evolutionists, the evolutionists keep saying that because they've identified the process of evolution, that proves that there's no such thing as God or a creator. What complete nonsense that is! Any creator that one can conceive of would be obliged to use something like DNA, and would be obliged to use a mechanism like evolution. Of course, there must be evolution because life faces threats and difficulties that are random and unpredictable, and life must be able to bounce back and evolve. But the fact that evolution occurs to me is just more evidence that a creator exists and that he's very bloody smart.
+I believe there's a connection.
+
+[02:30:11] Caller 15 (Kathy):  
+How did he-
+
+[02:30:12] Graham Hancock:  
+I believe there's a connection between spiritual realms and DNA. You know, in this argument that goes on between creationists and evolutionists, the evolutionists keep saying that because they've identified the process of evolution, that proves that there's no such thing as God or a creator. What complete nonsense that is! Any creator that one can conceive of would be obliged to use something like DNA, and would be obliged to use a mechanism like evolution. Of course, there must be evolution because life faces threats and difficulties that are random and unpredictable, and life must be able to bounce back and evolve. But the fact that evolution occurs to me is just more evidence that a creator exists and that he's very bloody smart.
 
 [02:30:55] Art Bell:  
 All right, west of the Rockies, Lynn, up in Washington.
@@ -957,7 +975,19 @@ All right, west of the Rockies, Lynn, up in Washington.
 [02:31:00] Caller 16 (Lynn):  
 Hi there. I am. This conversation is so thrilling. I'm sitting here with my heart just pounding. Normally, I walk around in a complete state of depression and a sense of gloom, like there's a dark cloud hanging over my head, and I relate it to a sense of the dying planet.
 
-But for some reason, listening to Graham talk, I feel elated and happy and almost excited. I guess it's because it makes me feel less alone and connected, and that's the thought. The question.
+But for some reason, listening to Graham talk, I feel elated and happy and almost excited.
+
+[02:31:28] Art Bell:  
+Mm-hmm.
+
+[02:31:29] Caller 16 (Lynn):  
+I guess it's because it makes me feel less alone
+
+[02:31:32] Graham Hancock:  
+Yeah.
+
+[02:31:32] Caller 16 (Lynn):  
+And connected, and that's the thought. The question.
 
 [02:31:36] Graham Hancock:  
 Well, thank you, thank you for that. Thank you for that thought, and I'm very, very glad if I've been able to do that. We are all connected, and the experiences that we have, which have for so long been written off and rubbished and ignored by science are of fundamental importance in understanding who and what we are. The unity of the human family, the deep bonds of love that unite all of us, are still there. Despite everything that this evil society in which we live has tried to do.
@@ -1014,7 +1044,13 @@ I myself have done that, and I have experienced consciousness expansion would be
 Obviously, the Egyptians knew a great deal, but I wonder if they had it completely right. That we don't really know. In other words,
 
 [02:36:38] Graham Hancock:  
-We don't know. They're probable just as just as we are. I think all we can say about the Egyptians for sure is, as I mentioned earlier that what they choose to put, what they chose to put their best minds to work on, were spiritual issues and spiritual problems. Whereas today, we put our best minds to work creating weapons and washing machines and things like that.
+We don't know. They're fallible just as just as we are. I think
+
+[02:36:42] Art Bell:  
+Yes.
+
+[02:36:42] Graham Hancock:  
+All we can say about the Egyptians for sure is, as I mentioned earlier that what they choose to put, what they chose to put their best minds to work on, were spiritual issues and spiritual problems. Whereas today, we put our best minds to work creating weapons and washing machines and things like that.
 
 [02:37:00] Art Bell:  
 Yes, quickly, I think we're almost out of time. Beth in Deer Park, Washington, you're on the air with Graham.

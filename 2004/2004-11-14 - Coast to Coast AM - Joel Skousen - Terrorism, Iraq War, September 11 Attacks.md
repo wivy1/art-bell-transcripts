@@ -1933,7 +1933,7 @@ Sure.
 The Pentagon, wasn't there a one tape where they showed the explosion and there was a part of the tail that they caught on the delayed video from the parking lot?
 
 [02:24:43] Joel Skousen:  
-That's correct. There was, but it's the size of the tail corresponds more to a fighter jet than it does to. And that was what I was. I didn't get to finish. Is that the doctored portion? I believe the smoke trail occurred in this way. This was a tape that was leaked by a Pentagon employee who had access to the video. It was not authorized. In other words, the government attempted to suppress this video as well because it didn't show the actual airliner going in. I think he knew that something like a missile had been shot into the Pentagon, which penetrated all three rings, and he doctored it to give people a hint that a missile had gone off, but it wasn't done correctly. That's what I think the doctoring was about. In other words, I don't think the video was falsified, but I think a portion was because the leaker was trying to tell the truth that there was a missile shot into the Pentagon.
+That's correct. There was, but it's the size of the tail corresponds more to a fighter jet than it does to- And that was what I was- I didn't get to finish, is that the doctored portion, I believe the smoke trail, occurred in this way. This was a tape that was leaked by a Pentagon employee who had access to the video. It was not authorized. In other words, the government attempted to suppress this video as well because it didn't show the actual airliner going in. I think he knew that something like a missile had been shot into the Pentagon, which penetrated all three rings, and he doctored it to give people a hint that a missile had gone off, but it wasn't done correctly. That's what I think the doctoring was about. In other words, I don't think the video was falsified, but I think a portion was because the leaker was trying to tell the truth that there was a missile shot into the Pentagon.
 
 [02:25:37] Caller 20 (Bill):  
 And you don't believe that aircraft could actually-that's a regular. What was it? A 767? They said that went in.
@@ -2200,7 +2200,13 @@ And
 And where can we? What is there? Testimony, written testimony, or some kind of affidavit from this guy, or what?
 
 [02:42:45] Joel Skousen:  
-Oh, it's all over the internet to me. All over. Not hard to find.
+Oh, it's all over the internet to me.
+
+[02:42:47] Art Bell:  
+All over the-
+
+[02:42:48] Joel Skousen:  
+Not hard to find.
 
 [02:42:49] Art Bell:  
 Oh.

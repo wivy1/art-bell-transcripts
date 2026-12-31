@@ -189,7 +189,13 @@ No, the point I was just trying to make here is that you know I think that the i
 Oh, I see.
 
 [00:18:53] Jim Elvidge:  
-Harnessing all the energy of a sun, you know, I would ask the question: What's the purpose of that? Certainly not to power laptops, right? But you know, power a death ray.
+Harnessing all the energy of a sun, you know, I would ask the question: What's the purpose of that? Certainly not to power laptops, right? But-
+
+[00:19:01] Art Bell:  
+Mm-hmm.
+
+[00:19:02] Jim Elvidge:  
+You know, power a death ray? I don't know. I mean-
 
 [00:19:03] Art Bell:  
 Well, this is where the two of us before the show clashed a little bit. I said, look, and I'll say it now: How can we know the needs or the motives or the ideas of somebody that many light years away who probably wouldn't have? You know, we might be as ants to them. They might be so different.
@@ -727,7 +733,7 @@ Okay, only from the point of view that the collective conscious awareness of the
 That's right.
 
 [01:16:41] Cynthia Sue Larson:  
-Noticed that Nelson Mandela had already died.
+And you noticed that Nelson Mandela had already died.
 
 [01:16:43] Art Bell:  
 One more thing to remind me of my age. Yes, that's right. We didn't have it.
@@ -1111,10 +1117,22 @@ That's right.
 What I've found is people experience. Well, there can be little pocket clusters where people tend to agree, and on something like the Mandela effect, where people do remember Nelson Mandela passing away while he was incarcerated, then there can be kind of a huge cluster where lots and lots of people are noticing that. But it is possible for one person in a family to remember their childhood quite differently than other family members, for example.
 
 [01:47:54] Art Bell:  
-Boy, isn't that the truth? That's amazing. Any idea what modulates the effect? I know I'm asking for impossible, or I'm asking impossible questions. But in other words, when I say modulates the effect, are they small clusters, and then what modulates it up to you know a healthy percentage of the whole damn population?
+Boy, isn't that the truth? That's amazing. Any idea what modulates the effect? I know I'm asking for impossible, or I'm asking impossible questions. But in other words, when I say-
+
+[01:48:08] Cynthia Sue Larson:  
+No, they're good questions.
+
+[01:48:09] Art Bell:  
+Modulates the effect, are they small clusters, and then what modulates it up to you know a healthy percentage of the whole damn population?
 
 [01:48:20] Cynthia Sue Larson:  
-Right. Well, the idea of I mentioned quantum cognition earlier, and so there's something, and these ideas from quantum physics of entanglement, we touched on that. So you can actually think of it in terms of the way the memory system works, and there's some fabulous work being done by Zheng Wang at in the University of Ohio, and she collaborates with a number of other quantum cognition experts. This is a brand new field. You know, all these areas we're talking about, this is cutting-edge science right now, and what we're finding is that the systems of memory definitely act a lot more like on like the quantum logic that we've been talking about. Where, for example, there's kind of a fuzziness, and what scientists used to think was a very illogical memory system that humans have. It's only it's not classical logic. It is definitely quantum logic. So it depends if you give someone a survey, for example, and you ask the questions in a certain sequence, their answers will depend on what order the questions came in. And according to the old classical logic, that should not be the case. But that definitely is the case. And so, in a similar vein, getting back to your question, this is how, for example, two individuals can have different memories, and also how one person could even notice an alternate history from something like you could put your keys down, walk away, come back, and the keys are not there. So it's what I would call a reality shift, and it's one of the more common ones. Or noticing your socks, you know, are not there in the dryer. You know, these are just everyday reality shifts.
+Right. Well, the idea of I mentioned quantum cognition earlier, and so there's something, and these ideas from quantum physics of entanglement, we touched on that. So-
+
+[01:48:29] Art Bell:  
+Right. Right.
+
+[01:48:30] Cynthia Sue Larson:  
+Here you can actually think of it in terms of the way the memory system works, and there's some fabulous work being done by Zheng Wang at in the University of Ohio, and she collaborates with a number of other quantum cognition experts. This is a brand new field. You know, all these areas we're talking about, this is cutting-edge science right now, and what we're finding is that the systems of memory definitely act a lot more like on like the quantum logic that we've been talking about. Where, for example, there's kind of a fuzziness, and what scientists used to think was a very illogical memory system that humans have. It's only it's not classical logic. It is definitely quantum logic. So it depends if you give someone a survey, for example, and you ask the questions in a certain sequence, their answers will depend on what order the questions came in. And according to the old classical logic, that should not be the case. But that definitely is the case. And so, in a similar vein, getting back to your question, this is how, for example, two individuals can have different memories, and also how one person could even notice an alternate history from something like you could put your keys down, walk away, come back, and the keys are not there. So it's what I would call a reality shift, and it's one of the more common ones. Or noticing your socks, you know, are not there in the dryer. You know, these are just everyday reality shifts.
 
 [01:49:56] Art Bell:  
 Been there, done that a million times.

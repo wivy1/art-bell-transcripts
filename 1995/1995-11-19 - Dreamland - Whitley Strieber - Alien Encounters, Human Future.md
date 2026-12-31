@@ -145,7 +145,13 @@ My problem is this: the people who were there are still mostly a lot of them are
 In other words, Whitley, how many of them do you think reasonably for this to have occurred would have knowingly had to have passed on the disinformation?
 
 [00:11:33] Whitley Strieber:  
-A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired in disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was rocked around a bit at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
+A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired in disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was-
+
+[00:12:09] Art Bell:  
+Oh, yes.
+
+[00:12:10] Whitley Strieber:  
+Rocked around a bit at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
 
 [00:12:42] Art Bell:  
 Let me probe. Let me probe a little on what you might know was passed. Do you? Do you have any idea regarding the importance of the information that was passed?
@@ -435,7 +441,13 @@ It can't be fun. Let's face it. I mean, you look at what babies look like when t
 Well, that's sure not the way mom remembers it.
 
 [00:36:22] Whitley Strieber:  
-And it's hard for mom too. And look at old mom. I mean, she's having a hard time. The earth is. They. They. I was just reading the other day in USA Today that the rate of extinctions of species on this earth is 50 to 100 times greater than it was anticipated that it would be in 1985 because of the expansion of humanity. Now, you know, I'm not a believer. I was a big environmentalist 10 years ago.
+And it's hard for mom too. And look at old mom. I mean, she's having a hard time. The earth is. They. They. I was just reading the other day in USA Today that the rate of extinctions of species on this earth is 50 to 100 times greater than it was anticipated that it would be in 1985 because of the expansion of humanity. Now I-
+
+[00:36:45] Art Bell:  
+So-
+
+[00:36:46] Whitley Strieber:  
+You know, I don't- I'm not a believer. I was a big environmentalist 10 years ago.
 
 [00:36:49] Art Bell:  
 So we're close.
