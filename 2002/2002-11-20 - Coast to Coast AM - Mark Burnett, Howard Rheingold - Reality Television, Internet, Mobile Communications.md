@@ -679,7 +679,7 @@ Well, I think the one thing that distinguishes humans from the rest of the biolo
 Isn't it likely that it will have truly a worldwide impact? That it will conceivably even threaten governments? That it will change the face of the globe in many ways? That some governments may be brought down because of it? That the barriers that were once up can no longer be up?
 
 [00:59:15] Howard Rheingold:  
-We've already seen the first signs of that. And one of the things that got me to start thinking about writing a book about this was I saw some disconnected events that seemed to me to have a connection. There are these teenagers all over the world. I've seen them myself in Japan, in Scandinavia, in South America. They use this text messaging. It's very big in the rest of the world. It's you use your thumb and your keypad, and you send a little text message that goes directly to the screen of another telephone. It's like instant messaging on the web.
+We've already seen the first signs of that. And one of the things that got me to start thinking about writing a book about this was I saw some disconnected events that seemed to me to have a connection. There are these teenagers all over the world. I've seen them myself in Japan, in Scandinavia, in South America. They use this text messaging. It's very big in the rest of the world. You use your thumb and your keypad, and you send a little text message that goes directly to the screen of another telephone. It's like instant messaging on the web.
 
 [00:59:51] Art Bell:  
 That's right.
