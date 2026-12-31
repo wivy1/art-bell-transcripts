@@ -1262,7 +1262,7 @@ It's already becoming unmanageable in a lot of these areas.
 So you envision then a world where these ideas are just sort of instantly shared with the world.
 
 [01:41:49] Douglas Mulhall:  
-I see the and I'm not the only one. Ray Kurzweil, who you know very well and who has been cited often on this show, who by the way invented the scanner and the synthesizer and a bunch of other things, along with a lot of other very knowledgeable people who are a lot smarter than I am, have basically said that what we're seeing here is the exponential acceleration of knowledge and invention, and this exponential acceleration is going to undo a lot of these archaic legal mechanisms that we have set up to generate wealth. So wealth is going to start being generated in completely other ways.
+I see the - and I'm not the only one. Ray Kurzweil, who you know very well and who has been cited often on this show, who by the way invented the scanner and the synthesizer and a bunch of other things, along with a lot of other very knowledgeable people who are a lot smarter than I am, have basically said that what we're seeing here is the exponential acceleration of knowledge and invention, and this exponential acceleration is going to undo a lot of these archaic legal mechanisms that we have set up to generate wealth. So wealth is going to start being generated in completely other ways.
 
 [01:42:33] Art Bell:  
 Well, explain some of those ways. How?
