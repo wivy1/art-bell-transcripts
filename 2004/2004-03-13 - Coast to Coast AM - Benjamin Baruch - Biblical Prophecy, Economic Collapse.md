@@ -1479,16 +1479,25 @@ There's only one way.
 Then where are they getting these answers?
 
 [01:32:02] Benjamin Baruch:  
-From the spirit world, from the other spirit beings that are out there walking around, masquerading.
+From the spirit world, from the other spirit beings that are out there walking around, masquerading themselves.
 
 [01:32:07] Art Bell:  
-So then you're telling me they're not really hearing from Buddha.
+So then you're telling me they're not really hearing from Buddha-
 
 [01:32:10] Benjamin Baruch:  
-They're hearing from their God, just not my God. They're hearing from a god.
+They're hearing from their God,
+
+[01:32:11] Art Bell:  
+Or-
+
+[01:32:13] Benjamin Baruch:  
+Just not my God. They're hearing from a god.
+
+[01:32:17] Art Bell:  
+Well, I know, but you're saying-
 
 [01:32:17] Benjamin Baruch:  
-They're hearing from an angel.
+They're hearing from an angel that used to-
 
 [01:32:18] Art Bell:  
 You're then saying there are other gods.
@@ -1614,10 +1623,13 @@ Well, based on my understanding, the judgment that's going to begin here in Amer
 Yep. But that implies that we're going to stay here and take the ride. Now, you know, it may be an impertinent question, but I'm going to ask anyway. If somebody really thought this was coming down, why not go to Europe?
 
 [01:36:50] Benjamin Baruch:  
-Well, I think that's certainly a feasible plan.
+Well, I think that's certainly a feasible-
 
-[01:36:54] Benjamin Baruch:  
-Art, you recall the Y2K phenomenon?
+[01:36:53] Art Bell:  
+Plan?
+
+[01:36:53] Benjamin Baruch:  
+Response. Art, you recall the Y2K phenomenon?
 
 [01:36:58] Art Bell:  
 Of course.
@@ -1626,7 +1638,7 @@ Of course.
 And you remember the hysteria at the time?
 
 [01:37:01] Art Bell:  
-Yes.
+Yes, of course.
 
 [01:37:02] Benjamin Baruch:  
 You remember the several agencies of the federal government released reports indicated there may be actually some real problems with Y2K.
@@ -2120,10 +2132,10 @@ I don't know.
 Clearly, there's a day of reckoning coming.
 
 [02:03:21] Art Bell:  
-Well, you're the expert, and that's what we've got you here for. How close is that day of reckoning? I mean, one day, probably
+Well, you're the expert, and that's what we've got you here for. How close is that day of reckoning? I mean, one day-
 
 [02:03:27] Benjamin Baruch:  
-Right around. It's either right after the election or coming up shortly before.
+Probably right around. It's either right after the election or coming up shortly before it.
 
 [02:03:33] Art Bell:  
 Now, now try this. Would this be true that one day the Japanese or other very large investors with the U.S. are going to stop investing, and that should be the trigger, or could be the trigger. Would you think that to be true?
@@ -2821,10 +2833,13 @@ Okay, that's one, Benjamin.
 Okay, and the other one is he also said.
 
 [02:40:40] Art Bell:  
-Well, no, I wanted Benjamin to come in on number one.
+Well, no, I wanted Benjamin to comment on number one.
 
 [02:40:42] Benjamin Baruch:  
-Well, I'm not sure what your question.
+Well, I'm not sure what your question was.
+
+[02:40:42] Caller 19 (Jeremy):  
+Oh, I'm sorry.
 
 [02:40:44] Art Bell:  
 Well, that all of them are God, the same.

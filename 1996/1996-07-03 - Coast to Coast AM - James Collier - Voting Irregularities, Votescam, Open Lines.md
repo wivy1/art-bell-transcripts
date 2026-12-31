@@ -2557,7 +2557,7 @@ They own the count.
 This perpetuates the illusion of a two party system, which there is none.
 
 [01:51:30] James Collier:  
-There isn't a no. It's one party. It's called indispensable enemies, and they pretend that they're two. Oh, I forgot. The head of the Democratic National Committee was there, Kirk, and the head of the Republican National Committee, Fahrenkopf. We're meeting together in the same room, plotting.
+There isn't a no. It's one party. It's called indispensable enemies, and they pretend that they're two. Oh, I forgot. The head of the Democratic National Committee was there, Kirk, and the head of the Republican National Committee, Fahrenkopf, were meeting together in the same room, plotting.
 
 [01:51:47] Art Bell:  
 Well-

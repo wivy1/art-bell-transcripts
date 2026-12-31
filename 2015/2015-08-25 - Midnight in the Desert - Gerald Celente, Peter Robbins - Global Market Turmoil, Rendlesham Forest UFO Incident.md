@@ -309,8 +309,29 @@ So we're going to talk about him. But they did two other things. They allowed re
 [00:24:09] Gerald Celente:  
 They are putting pension funds in.
 
+[00:24:12] Art Bell:  
+Yep, yep, yep.
+
 [00:24:13] Gerald Celente:  
-They pumped in over $200 billion into the equity markets. They're banning short selling, trying to keep the equity markets. Yeah, matter of fact, they may blow your brains out if you short sell because they said that they. I'm serious. They said it would be a violation. The police. They were going to. The police would be after you. They also, when the market started going down in late July,
+They pumped in over $200 billion into the equity markets. They're banning short selling, trying to keep the equity markets.
+
+[00:24:21] Art Bell:  
+Ooh.
+
+[00:24:21] Gerald Celente:  
+Yeah.
+
+[00:24:22] Art Bell:  
+Really?
+
+[00:24:22] Gerald Celente:  
+Matter of fact, they may blow your brains out if you short sell because they said that they- I'm serious.
+
+[00:24:28] Art Bell:  
+I know you are.
+
+[00:24:28] Gerald Celente:  
+They said it would be a violation. The police. They were going to. The police would be after you. They also, when the market started going down in late July,
 
 [00:24:39] Art Bell:  
 Yes,
@@ -826,10 +847,16 @@ Damn! I see it now. I'll be damned! All right, it is there, folks. It's you can 
 Yeah,
 
 [01:07:57] Art Bell:  
-And then you can see what appears to be a dot. But boy, oh, boy, oh, boy, oh, boy! If you blow this up as he has, what you have,
+And then you can see what appears to be a dot. But boy, oh, boy, oh, boy, oh, boy! If you blow this up as he has,
 
-[01:08:05] Peter Robbins:  
-You know, the go-to guy on this for the past 30 odd years has been Bruce Maccabee, optical physicist, the absolutely most respected photo analyst in the history of UFO studies.
+[01:08:03] Peter Robbins:  
+Yeah.
+
+[01:08:04] Art Bell:  
+What you have-
+
+[01:08:04] Peter Robbins:  
+Now, you know, the go-to guy on this for the past 30 odd years has been Bruce Maccabee, optical physicist, the absolutely most respected photo analyst in the history of UFO studies.
 
 [01:08:16] Art Bell:  
 I'll be darned.
@@ -852,11 +879,11 @@ Again, we don't have the negative. It may turn up someday. You know how these th
 [01:10:28] Art Bell:  
 I'm sorry, Peter. I've got to do it to you again. I've got a break. I've got a break. So, hold on.
 
-[01:10:33] Peter Robbins:  
-Yeah,
+[01:10:32] Peter Robbins:  
+I take it personally.
 
 [01:10:33] Art Bell:  
-I'm sorry.
+Yeah. I'm sorry.
 
 [01:10:38] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft.
@@ -1495,10 +1522,7 @@ Scott in Andover: "Well, I'm enjoying the show tonight. I don't feel a good use 
 Mark says, "I think the dispute being aired right now is not necessarily compelling radio, but it is very illustrative of the noise in this field that muddles the waters so badly. How much is disinformation, and how much is ideological headbutting?"
 
 [02:02:28] Art Bell:  
-And finally, Allison (that's where my screen ends at the moment): "What I heard was petty, depressing, and unprofessional, or not professional. Let me tell your guest, please tell your guest to air his dirty laundry elsewhere. Most people don't want to hear this kind of thing. Your guest is making the other guy look better, and it kind of probably gets worse from there."
-
-[02:02:52] Art Bell:  
-What do you think, Peter?
+And finally, Allison (that's where my screen ends at the moment): "What I heard was petty, depressing, and unprofessional, or not professional. Let me tell your guest, please tell your guest to air his dirty laundry elsewhere. Most people don't want to hear this kind of thing. Your guest is making the other guy look better, and it kind of probably gets worse from there." What do you think, Peter?
 
 [02:02:53] Peter Robbins:  
 Well, I think I made the wrong decision to take the course that I did on the show, and I'm sorry I've disappointed your listeners.

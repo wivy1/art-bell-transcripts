@@ -1110,11 +1110,20 @@ Ooh. All right. Well, maybe in the sense that I claim to be a 99th degree Mason.
 [00:56:34] Joy Gilbert:  
 Exactly.
 
+[00:56:35] Art Bell:  
+Uh-huh.
+
 [00:56:36] Joy Gilbert:  
-Huh. You know, I'm also. You know, my dad's Jewish. My mom's Catholic. You know.
+You know, I'm also. You know, my dad's Jewish. My mom's Catholic.
+
+[00:56:39] Art Bell:  
+Yeah.
+
+[00:56:40] Joy Gilbert:  
+You know, you know what I'm saying?
 
 [00:56:41] Art Bell:  
-You know what I'm saying? And you're intergalactic.
+And you're intergalactic.
 
 [00:56:42] Joy Gilbert:  
 I'm. I'm. I'm. You know, I. I'm a woman. You know, I mean, I look like a woman.

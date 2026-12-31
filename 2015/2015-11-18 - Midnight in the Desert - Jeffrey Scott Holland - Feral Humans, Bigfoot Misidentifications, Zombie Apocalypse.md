@@ -1252,10 +1252,16 @@ Well, in the short term, I think it's going to be very dire. In the long term, I
 You're an optimist. You spend the first hour of the program talking about how people are going mad, going out of their minds, going naked, going into the woods, becoming feral, virtual zombies. And you let me add. Here's Jazmunda. I can't resist Jazmunda. You are on the air with Jeffrey Holland.
 
 [01:29:40] Caller 8 (Jazmunda):  
-Hi, Art. Hi, Jeffrey. I'm not sure we can leap to it being zombies at the moment. These cases of the face eating, I believe, wasn't there? But there was definitely bath salts involved in that.
+Hi, Art. Hi, Jeffrey. I'm not sure we can leap to it being zombies at the moment. These cases of the face eating, I believe, wasn't there? But there was definitely bath salts involved in that. And-
 
 [01:29:56] Art Bell:  
-No, no, no. It seems like no. He says that that was ruled out.
+No, no, no. He-
+
+[01:29:56] Caller 8 (Jazmunda):  
+It seems like-
+
+[01:29:57] Art Bell:  
+No, he says that that was ruled out.
 
 [01:30:01] Caller 8 (Jazmunda):  
 Oh well, to me it sounds like bath salts. It sounds like we've got a junkie on our hands that's just gone crazy. But I mean, as much as I'd love to believe it was zombies,
@@ -2676,13 +2682,7 @@ All right, all 25 time zones. Good night, world. That's what you want to say.
 All 25 time zones. Good night, world. And it's great to have the Bell back. Thank you, Art.
 
 [02:24:35] Art Bell:  
-You're welcome.
-
-[02:24:36] Caller 25:  
-Thank you.
-
-[02:24:37] Art Bell:  
-And listen, Jeffrey Scott Holland. I think. Thank you.
+You're welcome. Thank you. And listen, Jeffrey Scott Holland. I think. Thank you.
 
 [02:24:42] Jeffrey Scott Holland:  
 Thank you for the opportunity. It's been even more surreal the second time around than the first.

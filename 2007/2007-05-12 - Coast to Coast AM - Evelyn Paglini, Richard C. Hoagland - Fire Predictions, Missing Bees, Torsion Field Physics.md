@@ -1451,7 +1451,7 @@ What on the website?
 Yeah, I hear you've got an actual email address now.
 
 [01:59:33] Richard C. Hoagland:  
-Well, you know, I wanted to stay with boxes because I wanted to give people a little incentive to actually really want to communicate, not just nonsense. But so many people are so lazy these days; it's so easy to touch a button and send it electronically. So we do have an Enterprise Mission website address, email address on the website. Yes.
+Well, you know, I wanted to stay with faxes because I wanted to give people a little incentive to actually really want to communicate, not just nonsense. But so many people are so lazy these days; it's so easy to touch a button and send it electronically. So we do have an Enterprise Mission website address, email address on the website. Yes.
 
 [01:59:53] Art Bell:  
 Okay. Good. Now-

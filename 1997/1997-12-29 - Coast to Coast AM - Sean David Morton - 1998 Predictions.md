@@ -1463,7 +1463,19 @@ One would think yes. It's-he's basically going to pull a Nixon, where you know N
 Why not? Why not?
 
 [01:57:53] Sean David Morton:  
-Because it's how bad it's going to get. It's just the way he thinks. At the same time, Clinton is going to go through some terrible health things. He's I mean, you're looking at a possible heart attack. You're looking at a nervous breakdown. You're looking at something where he's going to start to crack under the pressure. Now you have to remember too that he's got all those troops sitting in Bosnia for an instant war whenever he wants it.
+Because it's how bad it's going to get. It's just the way he thinks. At the same time, Clinton is going to go through some terrible health things. He's I mean, you're looking at a possible heart attack. You're looking at a nervous breakdown. You're looking at-
+
+[01:58:07] Art Bell:  
+Wow.
+
+[01:58:08] Sean David Morton:  
+Something where he's going to start to crack under the pressure. Now you have to remember too that he's got all those troops sitting in Bosnia-
+
+[01:58:15] Art Bell:  
+I know.
+
+[01:58:15] Sean David Morton:  
+For an instant war whenever he wants it.
 
 [01:58:17] Art Bell:  
 Recently announced they shall remain indefinitely,
@@ -2252,7 +2264,7 @@ It's Al.
 All right.
 
 [02:53:09] Caller 15 (Al):  
-About that lady who called about those noises, you can look it up in a book called I would have faxed, but I don't have that stuff. The Day That Lightning Chased the Housewife and Other Mysteries of Science, edited by Julia Leigh and David Savold. One chapter on page 205 says, "What was that noise?" And he talks about things called mistpouffers, fog belches off the coast of Belgium, Cornwall Thompson, Ontario, Barisal guns in India, brontide like Sunday in Italy, sea fogs in the Bay of Fundy. But they are also similar. Scientists refer to them all as brontides, and they talk about Indian legends and Lewis and Clark.
+About that lady who called about those noises, you can look it up in a book called I would have faxed, but I don't have that stuff. The Day That Lightning Chased the Housewife and Other Mysteries of Science, edited by Julia Leigh and David Savold. One chapter on page 205 says, "What was that noise?" And he talks about things called mistpouffers, fog belches off the coast of Belgium, Cornwall Thompson, Ontario, Barisal guns in India, brontidi like Sunday in Italy, sea farts in the Bay of Fundy. But they are also similar. Scientists refer to them all as brontides, and they talk about Indian legends and Lewis and Clark.
 
 [02:53:51] Art Bell:  
 Anything about Mount Shasta specifically?

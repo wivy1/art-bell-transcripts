@@ -758,7 +758,19 @@ Are you surprised by the city's lack of reaction or muted reaction to Councilwom
 I am surprised about that, and the only other thing that concerns me is what with the direction I saw it, which took it directly over Sky Harbor from my vantage point, and I would think radar would have seen something on their screens. That's the unusual thing that kind of.
 
 [00:53:07] Art Bell:  
-Well, now let's think about that for a second. The United States has now craft that it flies that are not detectable by conventional radar. Right. If we have that, then it's equally possible that it was ours or somebody else's. But you've got to imagine somebody who could get here would have at the very least the ability not to be noticed on radar if they wished it to be so. I mean, if we can have that technology, they can, right?
+Well, now let's think about that for a second. The United States has now craft that it flies that are not detectable by conventional radar.
+
+[00:53:17] Caller 2:  
+Right.
+
+[00:53:18] Art Bell:  
+If we have that, then it's equally possible that it was ours or somebody else's. But you've got to imagine somebody who could get here would have at the very least the ability not to be noticed on radar if they wished it to be so.
+
+[00:53:33] Caller 2:  
+Right.
+
+[00:53:34] Art Bell:  
+I mean, if we can have that technology, they can, right?
 
 [00:53:36] Caller 2:  
 Well, that's true, but I would think I'm thinking it's probably some you know something of ours. But I don't know why the government or whoever wouldn't come out and just say yeah, you know, it's secret or we're not going to talk about it instead of just you know playing oh playing dumb about it.

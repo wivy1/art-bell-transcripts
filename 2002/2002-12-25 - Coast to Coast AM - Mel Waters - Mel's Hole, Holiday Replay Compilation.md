@@ -1079,7 +1079,7 @@ It brings us certainly up to date. Yes.
 And-
 
 [00:39:21] Art Bell:  
-On the whole.
+On the hole.
 
 [00:39:21] Mel Waters:  
 You know, I had a couple of other interesting things. These things are kind of loose ends, but they're not loose ends.
@@ -2672,13 +2672,13 @@ Just its head, because we had gathered, a, well, this cowardly, but a safe dista
 I'd have been long gone, Mel.
 
 [01:39:35] Mel Waters:  
-Well, again, the Basque are great-
+Well, again, the Basque are great. They-
 
 [01:39:38] Art Bell:  
 All right, well, hold-
 
 [01:39:39] Mel Waters:  
-No fear.
+Have no fear.
 
 [01:39:39] Art Bell:  
 Hold it, hold it right there, Mel. Here is this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
@@ -3353,7 +3353,7 @@ Which would have been going up, would be-
 It was being drawn-
 
 [02:09:50] Art Bell:  
-Would be coming back down and then absorbed by the stove.
+Would be coming back down and then absorbed by the stove, right?
 
 [02:09:54] Mel Waters:  
 Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture.

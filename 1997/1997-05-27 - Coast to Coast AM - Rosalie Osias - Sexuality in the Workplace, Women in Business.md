@@ -759,7 +759,7 @@ Well, hey, if I was, you know, I'm not an ugly male. I consider myself fairly se
 [01:16:32] Art Bell:  
 All right, sir.
 
-[01:16:33] Caller 4:  
+[01:16:33] Rosalie Osias:  
 I'm sorry.
 
 [01:16:34] Art Bell:  
@@ -1777,10 +1777,16 @@ Well, so I know people that- I represent 50 clients. What- I don't understand th
 Well, it is a big deal if you understand how she was unable to even get-
 
 [02:06:48] Caller 12 (Catherine):  
-Maybe it was her sexuality or something. We don't know that for sure.
+Maybe it was her sexuality or something.
+
+[02:06:49] Rosalie Osias:  
+You know, I'm the only- I'm the only-
+
+[02:06:50] Caller 12 (Catherine):  
+I mean, we don't know that for sure.
 
 [02:06:52] Rosalie Osias:  
-Well-
+I'm the- well, that-
 
 [02:06:53] Caller 12 (Catherine):  
 I mean, how do you know? Just what they didn't like you, and maybe your sexuality did turn them on.
@@ -2071,13 +2077,25 @@ Encourages that.
 But she's right. She's right, and you're fighting a law of nature. She's simply accepting it and using it.
 
 [02:18:03] Caller 13 (Cindy):  
-So just accept it, and you know, just accept everything that comes your way. Don't never try to change anything.
+So just accept it, and you know, just accept everything
+
+[02:18:05] Art Bell:  
+Well, I don't know.
+
+[02:18:06] Caller 13 (Cindy):  
+That comes your way. Don't never try to change anything.
 
 [02:18:08] Rosalie Osias:  
-You aren't trying to make it better.
+You are changing.
+
+[02:18:09] Caller 13 (Cindy):  
+Never try to make it better.
+
+[02:18:09] Rosalie Osias:  
+You're going to change the economic imbalance.
 
 [02:18:11] Caller 13 (Cindy):  
-Well, I don't know. No, you're not. Because this man, once you get done with him, is still going to look at the next woman coming down the line the same damn way.
+No, you're not. Because this man, once you get done with him, is still going to look at the next woman coming down the line the same damn way.
 
 [02:18:19] Rosalie Osias:  
 Well, that's a stupid woman. I'm not talking to the stupid women. I'm trying to enlighten them and empower them. I'm not trying to make women remain stupid. I'm not telling women, you know, go have a fling and then go back to your secretarial desk. That's not the idea. I'm telling women get smart, learn a trade, get an education, take the courses you want, set the goals, get the strategy, and then attack. That's what I'm telling women.
