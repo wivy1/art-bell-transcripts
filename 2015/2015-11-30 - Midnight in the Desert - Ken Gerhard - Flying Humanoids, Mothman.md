@@ -582,7 +582,7 @@ Okay.
 Have a lot of friends still up in Alas-
 
 [01:29:53] Ken Gerhard:  
-Much better than I.
+Probably much better than I.
 
 [01:29:55] Art Bell:  
 No, not much better, but pretty well. What I remember about Alaska, to be honest with you, is that when winter sets in, the cold, the real cold comes, and the snow comes. Alaska, Anchorage in particular, and I'm sure Fairbanks as well, turns into a gigantic party town. You've never seen anything like it in your life. So I can imagine that people who party it up really well and then wander off somewhere into 30 below zero can probably disappear quite readily. Let's go back to Skype and Paul. Hi, you're on the air with Ken.

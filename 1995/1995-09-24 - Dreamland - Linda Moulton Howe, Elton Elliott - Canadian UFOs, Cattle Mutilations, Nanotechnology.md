@@ -494,10 +494,10 @@ That's true. That's true. We can say certain things. We do know that there were.
 The nano curve,
 
 [00:37:21] Elton Elliott:  
-Behind the nano curve. I would hope it's being done. The key thing is, I am concerned about this technology being developed secretly. I'm very concerned about that.
+Behind the nano curve. I would hope it's being done. The key thing is, I am concerned about this technology being developed secretly. I'm very concerned about this.
 
-[00:37:31] Art Bell:  
-Well, I would be too.
+[00:37:30] Art Bell:  
+Exactly. Exactly. Well, I would be too. And-
 
 [00:37:32] Elton Elliott:  
 This technology should be developed out in the open, and we should have free information exchange and what have you. I will say right now,
@@ -545,10 +545,10 @@ There is. Okay, well, I have that right. I don't know where I got it.
 Yeah, but I go by Elton Elliott.
 
 [00:43:27] Art Bell:  
-All right, good. You mentioned a computer, right now, one that exists now.
+All right, good. You mentioned a computer, right now, one that exists now. This-
 
 [00:43:33] Elton Elliott:  
-This actually one that's being built. The government is paying Intel $25 million to build it.
+Actually one that's being built. The government is paying Intel $25 million to build it.
 
 [00:43:40] Art Bell:  
 That will compute a trillion
@@ -1019,7 +1019,19 @@ All right, sir. Thank you.
 Well, this, this is part of the - Let's look at it in a theoretical basis. This is part of the culture of death, which which which we have which we have in our society. Nanotechnology will directly, radically confront that. But on the other hand, if you want to talk about about about implants and physical changes and whatever. What do you think the fashion-minded will do? I mean, today they're piercing themselves all over the place. They're putting tattoos everywhere, scarifying themselves. What will they do with nanotechnology?
 
 [01:11:28] Art Bell:  
-Well, today's weapon is still penicillin or some variant of penicillin. Is it not possible? We're always in a fight with viruses. New viruses. It seems like newer ones are coming along. They're penicillin-resistant, badder and badder and badder. Nanotechnology might be the eventual ultimate tool with regard to fighting them. Mightn't it?
+Well, today's weapon is still penicillin or some variant of penicillin. Is it not possible? We're always in a fight with viruses. New viruses. It seems like newer ones are coming along. They're-
+
+[01:11:42] Elton Elliott:  
+Penicillin-resistant, that-
+
+[01:11:42] Art Bell:  
+Badder and badder and badder.
+
+[01:11:44] Elton Elliott:  
+Mm-hmm.
+
+[01:11:45] Art Bell:  
+Nanotechnology might be the eventual ultimate tool with regard to fighting them. Mightn't it?
 
 [01:11:53] Elton Elliott:  
 Oh, absolutely, absolutely, absolutely, positively. And that's, I mean, because these machines are going to be operating on, literally on those levels, if not smaller, and so consequently, it. It, I mean, remember for somebody to one time talked and said, "Well, how, you know, how are you going to necessarily lubricate some of these machines? Because after all, for them, a dollop of oil is an ocean."

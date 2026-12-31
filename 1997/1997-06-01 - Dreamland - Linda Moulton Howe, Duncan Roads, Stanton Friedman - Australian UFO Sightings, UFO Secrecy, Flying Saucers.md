@@ -928,14 +928,20 @@ Oh yes, no question about it. I've heard from other former NSA people.
 [01:51:38] Art Bell:  
 All right. First-time caller line. You're on the air with Stanton Friedman in New Brunswick. Hello.
 
-[01:51:43] Caller 4:  
+[01:51:43] Caller 4 (Bill):  
 Hi.
 
-[01:51:44] Art Bell:  
-You're calling from Willoughby, Ohio, east of Cleveland.
+[01:51:44] Stanton Friedman:  
+Hi.
 
-[01:51:47] Caller 4:  
-Yes, sir. And I guess the question is more of a historical reference type than more current. But I've just been reading microfilm articles out of the Cleveland Public Library over the past few years, and I stumbled on something after looking for actually another subject matter. But it had to do with President Truman and his waiting on a airport runway while his mother was dying on September 25, 1947, while he was waiting to sign papers that actually turned out to be the formation of the National Security Act with James Forrestal becoming the first Secretary of Defense after yes. After a year and a half of haggling, I don't know if you ever found any information in looking this up, but that was such a profound point to me that he would interrupt, and he never got to his mother's deathbed because of the fact that he delayed waiting for the papers to be corrected so he could sign all that in the act after all those months of haggling. It always struck me that the type of guy that he was, he would have said, "The hell with it, we'll wait for it till I get back after my mother's death, and then we'll take care of this thing." But that, and then the CIA being formed within all a three-week period after that week in July, I just astounds me.
+[01:51:44] Caller 4 (Bill):  
+This is Bill calling from Willowick, Ohio, east of Cleveland.
+
+[01:51:47] Art Bell:  
+Yes, sir.
+
+[01:51:48] Caller 4 (Bill):  
+And I guess the question is more of a historical reference type than more current. But I've just been reading microfilm articles out of the Cleveland Public Library over the past few years, and I stumbled on something after looking for actually another subject matter. But it had to do with President Truman and his waiting on a airport runway while his mother was dying on September 25, 1947, while he was waiting to sign papers that actually turned out to be the formation of the National Security Act with James Forrestal becoming the first Secretary of Defense after yes. After a year and a half of haggling, I don't know if you ever found any information in looking this up, but that was such a profound point to me that he would interrupt, and he never got to his mother's deathbed because of the fact that he delayed waiting for the papers to be corrected so he could sign all that in the act after all those months of haggling. It always struck me that the type of guy that he was, he would have said, "The hell with it, we'll wait for it till I get back after my mother's death, and then we'll take care of this thing." But that, and then the CIA being formed within all a three-week period after that week in July, I just astounds me.
 
 [01:53:03] Stanton Friedman:  
 Well, it was a very busy time. It's also the date of one of the establishment of Operation Majestic Twelve. I go into that in Top Secret/MAJIC, and yeah, it was an action-packed week. The stuff right on the 25th of September, the whole government got changed. The Air Force became a separate body, not just the CIA, being converted from the old Central Intelligence Group. Forrestal actually took his oath a couple days early. Truman had been off to Brazil, the big conference, and came back by ship the Missouri. As a matter of fact, and so he had a lot of catching up to do. And Forrestal took concerned about what was going to happen in Italy, I think it was, the communists pushing down there and stuff. So the government was involved in several. I'll call them crises. The world didn't know a heck of a lot about what was going on. But certainly, Forrestal's diary and other places indicate that there was a great deal of concern. Yes, you're right. Truman was certainly dutiful to his mother, and it was a switch. But the Truman Library, I've been to 17 archives altogether, and the Truman Library isn't the plushiest, but it's one of the nicest in terms of the people and being able to get at. Oh, with me, there's a lot of stuff still classified at the Truman Library. And he went out of office in '53.

@@ -1705,7 +1705,7 @@ Not really exceed the speed of light, but it would appear that one is exceeding 
 Is this a theory that embraces virtually folding, sort of folding space, so that you, in effect, jump from point to point?
 
 [01:56:22] Edgar Mitchell:  
-No, that is the wormholes or tunneling approach. No, this goes right to the very definition of what is the speed of light, and it's the electrical and magnetic permea. It's associated with the electric magnetic permeability of the medium, and if you can modify that, then you could modify the apparent speed of light. But it's very far out. There's just a few papers been written on it, and it's being looked at at this point. But it holds some promise from a scientific point of view. Very, very hard nosed approach to it.
+No, that is the wormholes or tunneling approach. No, this goes right to the very definition of what is the speed of light, and it's the electrical and the magnetic permea- It's associated with the electric magnetic permeability of the medium, and if you can modify that, then you could modify the apparent speed of light. But it's very far out. There's just a few papers been written on it, and it's being looked at at this point. But it holds some promise from a scientific point of view. Very, very hard nosed approach to it.
 
 [01:57:00] Art Bell:  
 All right. One of the things that Richard C. Hoagland may not be so far out on, and that you may wish to comment on, is he talks about a new type of physics that seems to sound a lot like what Tesla worked on, that that seems to relate to something you've talked about, this zero point energy.

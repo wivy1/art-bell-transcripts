@@ -665,7 +665,7 @@ Yes, but had you had a success rate that was amazing, nobody can understand how 
 We didn't have a success rate that was amazing. We do now on the Matrix Intelligence Agency for which I am.
 
 [01:00:24] Art Bell:  
-What was it then?
+Oh! What was it then?
 
 [01:00:25] Edward A. Dames:  
 It was it. It was anywhere from 40% to 60%.
@@ -1658,7 +1658,13 @@ I think that we are. Either that or a bovine tuberculosis, Art. It's one or the 
 This is my absolute nightmare. You're talking about it. This is my nightmare. I cannot imagine life without beef. I just can't.
 
 [02:15:56] Edward A. Dames:  
-Well, life is yeah. I can accept that, but a lot of people can't imagine dying tomorrow, and many people will, and it will become a it'll be a surprise. Oh, I'm not.
+Well, life is yeah. I can accept that, but a lot of people can't imagine dying tomorrow, and many people will, and it will become a it'll be a surprise.
+
+[02:16:05] Art Bell:  
+Oh, I'm not-
+
+[02:16:06] Edward A. Dames:  
+Catch them all by surprise.
 
 [02:16:07] Art Bell:  
 I doubt most people anticipate dying tomorrow, Ed. It's just not one of those things you do.
@@ -1736,7 +1742,7 @@ Oh, I thought you said it was a military.
 No, no, he did. Well, did you, Ed? You didn't say that. You clearly indicated these were done by other intelligences.
 
 [02:19:41] Edward A. Dames:  
-I said another agency. Whenever I use the term agency,
+I said another agency. Whenever I use the term agency, people construe that as-
 
 [02:19:44] Art Bell:  
 You confused him. Yeah, you confused the man. You meant.
@@ -2138,7 +2144,7 @@ Satan, actually.
 Satan, sorry, but all right. So he asked about Luciferian connections between remote, you know, with remote viewing, and it is interesting that you would have remote viewed Satan, is it not? I mean, is there-
 
 [02:42:33] Edward A. Dames:  
-There's no connections. It's a powerful mind tool. Remote viewing is a powerful trained mind tool, and you can turn it on. You can turn that spotlight in any direction that you want, good or bad, dark or light, and I, you remember the day that I decided to take a look around because of the Satan issue. Because of Columbine, I wanted to know why.
+There's no connections. It's a powerful mind tool. Remote viewing is a powerful trained mind tool, and you can turn it on. You can turn that spotlight in any direction that you want, good or bad, dark or light, and I, you remember the day that I decided to take a look around vis-a-vis the Satan issue. Because of Columbine, I wanted to know why.
 
 [02:42:57] Art Bell:  
 I remember

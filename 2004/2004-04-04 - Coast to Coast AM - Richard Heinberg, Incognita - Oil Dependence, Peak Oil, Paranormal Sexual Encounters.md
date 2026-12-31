@@ -1721,13 +1721,13 @@ And since we're talking about oil, I'm a dinosaur. I drive a truck. I'll do 130,
 Thank you.
 
 [02:19:06] Caller 12 (Randall):  
-I have logged a gazillion miles in the last nine years listening to you, and now, of course, George Noory. I own one car, a 1967 Buick Skylark with a V8, and I've got a bigger V8 sitting in the garage waiting to go in with a Posi-Trac rear end. I love being slammed in the back seat.
+I have logged a gazillion miles in the last nine years listening to you, and now, of course, George Noory. I own one car, a 1967 Buick Skylark with a V8, and I've got a bigger V8 sitting in the garage waiting to go in with a Posi-Trac rear end, and I love being slammed in the back seat.
 
 [02:19:25] Art Bell:  
 Yeah.
 
 [02:19:25] Caller 12 (Randall):  
-Don't drive it very far.
+I don't drive it very far. But-
 
 [02:19:27] Art Bell:  
 See, we can't give this up. Plus, he's a truck driver. I mean, as a truck driver, when you hear Richard saying the things he's saying, how do you feel about that?

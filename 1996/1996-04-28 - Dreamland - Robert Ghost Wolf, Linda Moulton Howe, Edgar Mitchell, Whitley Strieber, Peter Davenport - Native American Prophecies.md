@@ -506,7 +506,13 @@ All right, Robert, we've got to hold it there. Stand by. We'll be right back to 
 All right, I'm going to give you a brief rendition of the phone numbers. We're going to open the lines for Robert Ghost Wolf here in a moment. The first-time caller line is area code 702-727-1222. The wildcard lines are area code 702-727-1295. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Art from Jody in Hawaii. Great start to your show tonight. It's a little unnerving, isn't it? You coined the quickening phrase, and as I observe the world and listen to your guests, I have no doubt something is going on. It can be somewhat disconcerting. From Mary, listening in San Francisco, dear Art, please ask your guest about the meaning of a ceremony for quote dissolving the boundaries end quote that is supposed to take place within the Navajo Nation in the Four Corners area in the next couple of months, do you know anything about that, Robert?
 
 [00:57:05] Robert Ghost Wolf:  
-I don't know enough about it to speak intelligently. I've been asked to go down there, but my work in that area is with the Hopi, and unfortunately, they don't communicate that well with each other sometimes. But there are ceremonies also going on on the Hopi reservation to do this, and amongst the other nations to ease this shifting through, so that humanity does not go through this emotional pain and resort to self destruction, resort to the only way to solve the confusion is through violence.
+I don't know enough about it to speak intelligently.
+
+[00:57:10] Art Bell:  
+All right.
+
+[00:57:10] Robert Ghost Wolf:  
+I've been asked to go down there, but my work in that area is with the Hopi, and unfortunately, they don't communicate that well with each other sometimes. But there are ceremonies also going on on the Hopi reservation to do this, and amongst the other nations to ease this shifting through, so that humanity does not go through this emotional pain and resort to self destruction, resort to the only way to solve the confusion is through violence.
 
 [00:57:42] Art Bell:  
 This piece of comet that you expect break off, you said, and hit Earth. Do you have any idea where?
@@ -1381,7 +1387,7 @@ Robert, you know anything about-
 Yeah they did alter your DNA. The extraterrestrials have altered your DNA. They also caused the split between the hemispheres of the brain, which is why we can't work with the whole entirety of the brain. Which is why we use meditation, and we've been given the gift the breath to help put those hemispheres together, so we can see things through the dimensional level. So so we can see things through our spirit eye, which is our third eye. This all has to do with the body. It's real. It's not a metaphor. You you you have within you the strains of 22 different beings within your DNA, but right now you're probably most people are probably using less than 8.
 
 [01:47:56] Caller 14:  
-Okay, all right. And my second question was also I've heard of the Pleiadians, which are another star group, and their involvement. I guess. I mean, let's see. I've read a book by Barbara Marciniak, or I've heard of the book, and there's a lot of information from them as far as the end times and whatnot. And but I guess there's no involvement with them and us except for just their information. Is that true? Or
+Okay, all right. And my second question was also I've heard of the Pleiadians, which are another star group, and their involvement. I guess. I mean, let's see. I've read a book by Barbara Marciniak, or I've heard of the book, and there's a lot of information from them as far as the end times and whatnot. And but I guess there's no involvement with them and us except for just their information. Is that true? Or do you-
 
 [01:48:23] Robert Ghost Wolf:  
 Well, there's been a lot of involvement with the Pleiadians. It was the Pleiadians who were basically the rulers of Atlantis, and they basically left us alone after nuclear destruction, which is when we all have the remembrance of being in the inner Earth. We were in the inner Earth for over 580 years. The Hopi talk about when we went down into the inner Earth and then we came back up into this fourth world. As far as them not having any interaction with us, except on an information level. I think if you very shortly, you're going to see some documents that are going to be forced to come open to show the extent to which our government is involved with the Pleiadians.

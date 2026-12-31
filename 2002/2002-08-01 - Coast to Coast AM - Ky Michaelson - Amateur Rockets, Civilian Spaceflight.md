@@ -447,7 +447,7 @@ Yeah, yeah, I've read that. It's sort of interesting that they're scared of us a
 Well, we definitely chase them. Witness the story over over our capital just a week ago, right? F-16s chase a plane. Yeah, right. Or chase a UFO. The UFO takes off. It's described as having no conventional propulsion system. It's described as leaving F-16s in the dust, and then we end up by the U.S. Air Force telling us that you know everything was okay, and so they went home.
 
 [00:34:31] Caller 2:  
-Yeah, I'm surprised that they even got that far on the air. But like I've heard that SDI, we do push, we do shoot one across the bow to let them know that they're not welcome here. But in Mexico, a lot of people there are pretty curious, and the UFOs do hang around there quite often. And the UFO investigations really move forward, really to a point in Mexico where they're getting a lot of good information. I found exactly a location, an Area 51 base in the Soviet Union, and there's an Area 51 in the Soviet Union where they have five damned UFOs that they've been reverse engineering. And
+Yeah, I'm surprised that they even got that far on the air. But like I've heard that SDI, we do push, we do shoot one across the bow to let them know that they're not welcome here. But in Mexico, a lot of people there are pretty curious, and the UFOs do hang around there quite often. And the UFO investigations really move forward, really to a point in Mexico where they're getting a lot of good information. I found exactly a location, an Area 51 base in the Soviet Union, and there's an Area 51 in the Soviet Union where they have five downed UFOs that they've been reverse engineering. And
 
 [00:35:06] Art Bell:  
 Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, shoot at them, that when contact eventually comes, it comes to some formally third world nation somewhere that all of a sudden has this technology dropped on them that makes them king of the hill, and it all because we shot at these things, like Steven Greer says.
@@ -1481,7 +1481,13 @@ But once you're up there, it takes nothing to do that. Well, you know, relativel
 What is the propulsion system?
 
 [01:34:58] Ky Michaelson:  
-It's a solid propellant motor, very similar to what they use on the boosters of the shuttle. It's a highly aluminumized propellant and ammonium perchlorate, and I won't tell the rest of the chemicals. But it's you know once you light it.
+It's a solid propellant motor, very similar to what they use on the boosters of the shuttle.
+
+[01:35:02] Art Bell:  
+Uh-huh.
+
+[01:35:03] Ky Michaelson:  
+It's a highly aluminized propellant and ammonium perchlorate, and I won't tell the rest of the chemicals. But it's you know once you light it.
 
 [01:35:13] Art Bell:  
 Ammonium perchlorate. That's the that's what blew up out in Henderson, Nevada. The rocket.

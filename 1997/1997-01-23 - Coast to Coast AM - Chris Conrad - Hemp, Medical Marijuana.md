@@ -567,7 +567,13 @@ Let me tell you a little story. Maybe you can tell me what happened. I was worki
 Right. That was in 1976, Alaska versus Ravin, commonly known as the Ravin decision, what they said there was that because the Alaska state constitution includes the right to privacy, that the government doesn't have any business looking into your house to get to see if you have marijuana or not, or if you're smoking marijuana in your home, that that was protected under the right to privacy. That remained the case until 1990, I believe it was. Could have been 92, but I think it's 1990. There was a referendum in the state, which I believe was 54% in favor of that, that recriminalized it. However, 2 years later, went back to the court process, and the court said, guess what? The constitution is still the same. You still have the right to privacy, and so it's unenforceable. So what the police have done in lieu of that, rather than agreeing with obeying the Constitution, they've come up with they call knock and talk, which is where they go to someone's house, they knock on the door, they try to invite them in, and then they look around.
 
 [01:00:10] Art Bell:  
-Right. Would it be all right if we come in? And a lot of people have no idea they have the right. Say, well, actually, no.
+Right. Would it be all right if we come in?
+
+[01:00:13] Chris Conrad:  
+Yeah.
+
+[01:00:13] Art Bell:  
+And a lot of people have no idea they have the right to say, "Well, actually, no."
 
 [01:00:17] Chris Conrad:  
 Exactly. And in fact, there's a legal section, division, is that your threshold. Once you step outside your house, then you're in public. There's a case of a person who had a beer in his hand. The police came to his door. He was in his house, you know, and they said, "Will you step outside?" He stepped outside. They arrested him for having a beer in public.
@@ -906,10 +912,16 @@ Why not?
 Because it's such a hardy, rugged plant. Part of it has to do with this resin that it produces, which has the cannabinoids in it, whether it's THC or low THC. Apparently, insects don't like it that much, and it also filters out ultraviolet.
 
 [01:27:48] Art Bell:  
-All right, west of the Rockies, you're on the air with Chris Conrad.
+All right, west of the Rockies, you're on the air with Chris Conrad. Hi.
 
 [01:27:51] Caller 4 (Ralph):  
-Hi, hello, Mr. Conrad. Hello. I was, I have one question in the comment.
+Hello, Art. Hello, Mr. Conrad.
+
+[01:27:53] Chris Conrad:  
+Hello.
+
+[01:27:54] Caller 4 (Ralph):  
+I was, I have one question and a comment.
 
 [01:27:57] Art Bell:  
 All right, where are you, sir?

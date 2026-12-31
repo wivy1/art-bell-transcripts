@@ -56,7 +56,13 @@ Yeah, and I realized this afterwards. You know, like that's what he was doing be
 Well, that tells me how scared you were. I mean, you're you know risking getting shot rather than looking at whatever that was.
 
 [00:14:57] Caller 1 (John):  
-Exactly. So I told you know I told my girlfriend, and next thing I know, it's like getting you know close to dawn, and her mother's waking up to prepare her father breakfast as she normally does, and then I knew he was going to be coming out any minute. So he comes out, and he's in the you know having his breakfast, and all of a sudden I hear him say, "What is he doing in there?" And I'm like, "I know, yeah." And I said, "You got to go out there and tell him what happened."
+Exactly. So I told you know I told my girlfriend, and next thing I know, it's like getting you know close to dawn, and her mother's waking up to prepare her father breakfast as she normally does, and then I knew he was going to be coming out any minute. So he comes out, and he's in the you know having his breakfast, and all of a sudden I hear him say, "What is he doing in there?" And I'm like-
+
+[00:15:21] Art Bell:  
+I know, yeah.
+
+[00:15:22] Caller 1 (John):  
+And I said, "You got to go out there and tell him what happened."
 
 [00:15:24] Art Bell:  
 Yeah, please, I'll hide under the bed. You go.
@@ -592,7 +598,7 @@ All right, how's this? Better?
 Little better.
 
 [01:10:32] Caller 13 (Robert):  
-Okay, let me try that there. All right, ah, my three-year-old, by the way, is a huge fan of the show. He refers to you as the Boo Man or the Boo Guy. He loves. First time he ever heard your show was the Halloween one, the ghost stories.
+Okay, let me try that there. All right, ah, my three-year-old, by the way, is a huge fan of the show. He refers to you as the Boo Man or the Boo Guy. He loves. First time he ever heard your show was the Halloween one, the ghost stories. He loves it.
 
 [01:10:45] Art Bell:  
 I see.
@@ -812,10 +818,10 @@ All right, I want to share my shadow person encounter that I had. This is about 
 Lucky, lucky for you, many others have remained in sleep paralysis while the shadow person slash ghost disembowels them.
 
 [01:33:07] Caller 18 (Joe):  
-Yeah, it was quite a scary experience. I don't know. My theory on them is I think they're some type of interdimensional beings, and I think whenever we like have fear in our lives, it's almost like a beacon to them. And
+Yeah, it was quite a scary experience. I don't know. My theory on them is I think they're some type of interdimensional beings, and I think whenever we like have fear in our lives, it's almost like a beacon to them. And they're attracted to that.
 
 [01:33:20] Art Bell:  
-Well, yeah, I think that's right. I think that fear empowers them. It may even bring them, but certainly empowers them. So think about that next time you wake up and can't move. You're on the air from Denton, Texas, Catherine.
+Uh-huh. Well, yeah, I think that - that's right. I think that fear empowers them. It may even bring them, but certainly empowers them. So think about that next time you wake up and can't move. You're on the air from Denton, Texas, Catherine.
 
 [01:33:37] Caller 19 (Catherine):  
 Oh my goodness! It's so good to talk with you. We've missed you so much. My husband and I love to listen to you. My mother passed away in '95. She had been ill. She had several complications from cancer, and I stayed with her. I was the only family member that stayed with her the two weeks she was in the hospital, and she died that Monday at 8:05 p.m. And I stayed with her until the funeral home picked up the body. And I was the oldest child, and I was just you know I was very close to my mother, and so after they picked her up and everything, I went to the motel to stay, and in the room I was in, it was extremely dark, and I was a mess, of course, and I had been crying, and I lay down on the bed. I hadn't even taken my clothes off, and I bet I'd been asleep about 45 minutes. And all of a sudden, I was aware of a bright light in the room. And I woke up and sat up, and I was looking at my mother and my aunt Sue and Aunt Helen, all standing beside each other in this white frame. It looked like a cloud, but it was a clear frame. And they were, and she's looking at me. She goes, "Oh, we've had the best time. We're playing canasta." And she says, "Now I'm playing something called five card draw. Do you know what that is?"

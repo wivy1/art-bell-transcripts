@@ -2681,10 +2681,16 @@ Well, that's very interesting.
 Oh, very interesting.
 
 [02:26:45] Art Bell:  
-That a knowledge of science, the physical sciences, in this world would aid one in that communication when they get on the other side.
+That a knowledge of science, the physical sciences, in this world would aid one in that communication when they get on the other side. Oh, that's very interesting.
 
 [02:26:55] James Van Praagh:  
-Oh, sure. And EVPs. We talked about that before. They talked a lot with Mark Macy about Konstantin coming through, and yeah, and there's the whole TimeStream on the other side. The scientists who are trying to make it through happens a lot.
+Oh, sure. And EVPs. We talked about that before.
+
+[02:26:58] Art Bell:  
+Yes.
+
+[02:26:58] James Van Praagh:  
+They talked a lot with Mark Macy about Konstantin coming through, and yeah, and there's the whole TimeStream on the other side. The scientists who are trying to make it through happens a lot.
 
 [02:27:08] Art Bell:  
 East of the Rockies, you're on the air with James Van Praagh.

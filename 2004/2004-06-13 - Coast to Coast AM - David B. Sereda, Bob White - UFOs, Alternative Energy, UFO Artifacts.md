@@ -500,7 +500,31 @@ Out of curiosity, if she did and wanted to contact you, how would she do that?
 At the Museum of the Unexplained, in Reeds Spring, Missouri, and my phone number is two seven two-
 
 [00:18:39] Art Bell:  
-No, no, no. Okay, don't do that, Bob. You have no idea the mistake you were getting ready to make. You don't want to do that. All right. As long as we've got the location here, the Museum of the Unexplained in Reeds Spring, Missouri.
+No, no, no. Oh, no.
+
+[00:18:40] Bob White:  
+Okay.
+
+[00:18:41] Art Bell:  
+Don't do that, Bob.
+
+[00:18:42] Bob White:  
+No?
+
+[00:18:42] Art Bell:  
+You have no idea the mistake you were getting ready to make.
+
+[00:18:45] Bob White:  
+Woo-hoo.
+
+[00:18:46] Art Bell:  
+You don't want to do that.
+
+[00:18:47] Bob White:  
+All right.
+
+[00:18:47] Art Bell:  
+As long as we've got the location here, the Museum of the Unexplained in Reeds Spring, Missouri.
 
 [00:18:56] Bob White:  
 Right.
@@ -1046,7 +1070,7 @@ Yes.
 And I want to make one correction. When I told you where I where that we were when we saw this, I said east of Grand Junction. It was west.
 
 [00:39:27] Art Bell:  
-It was west of.
+It was west of Grand Junction.
 
 [00:39:28] Bob White:  
 Yeah, it was closer to Cisco, Utah.
@@ -2681,7 +2705,7 @@ Well-
 Oh my God!
 
 [02:40:46] Caller 3 (Tammy):  
-Yeah, and I tell you, it's got to be. It has to have been seen by some astronomer, somebody, because when I seen it, it had probably a good minute before it got out of my vision. And actually, there's a hill that goes over the coast there, and I thought, oh my God, it went over there to this like the.
+Yeah, and I tell you, it's got to be. It has to have been seen by some astronomer, somebody, because when I seen it, it had probably a good minute before it got out of my vision. And actually, there's a hill that goes over the coast there, and I thought, oh my God, it went over there to this like the camp-
 
 [02:41:09] Art Bell:  
 Well, maybe in the center of that location where the fire occurred, somebody might want to take a stroll out and take a look for what might be there. That's.

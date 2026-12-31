@@ -729,7 +729,19 @@ Well, that's what I meant by annoyingly normal. I know they're a pretty wild rad
 Well, we've also been able to be truthful about what's going on between the radio station and the board itself, and that was what I was actually referring to.
 
 [00:40:52] Art Bell:  
-Well, why not? I mean, what the hell? It probably is going to help their ratings, the whole thing. I'm sure the whole controversy is going to help their ratings.
+Well, why not? I mean-
+
+[00:40:54] Caller 7 (Bert):  
+We were-
+
+[00:40:54] Art Bell:  
+What the hell? It probably is going to help their ratings. Really.
+
+[00:40:58] Caller 7 (Bert):  
+Oh, it- Oh-
+
+[00:40:58] Art Bell:  
+The whole thing. I'm sure the whole controversy is going to help their ratings.
 
 [00:41:01] Caller 7 (Bert):  
 Well, it has. It has galvanized the support in the community here for the radio station.
@@ -1513,7 +1525,13 @@ Hey, Art, how you doing?
 Okay, you're there, right?
 
 [01:36:11] Bruce Friedrich:  
-I am. I'm ready to go.
+I am.
+
+[01:36:11] Art Bell:  
+All set to go?
+
+[01:36:12] Bruce Friedrich:  
+I'm ready to go.
 
 [01:36:13] Art Bell:  
 It's a new hour.
@@ -1597,7 +1615,19 @@ Sure. The Belgian McDonald's.
 It says half. No, it says half of all vegetarians are secret meat eaters. Now, what kind of horrendous hypocrisy? I mean, fully 50% of those that you claim are in your camp are lying their butts off.
 
 [01:38:54] Bruce Friedrich:  
-Well, what happened? I mean, how they got that statistic is they ask people, "Are you a vegetarian?" And the person says, "Yes." And they say, "Have you eaten any beef, pork, chicken, or fish in the last month?" And half of the people say, "Yes." It's not that they're lying; it's that they have a warped notion of what it means to be a vegetarian.
+Well, what happened? I mean, how they got that statistic is they ask people, "Are you a vegetarian?" And the person says, "Yes."
+
+[01:39:01] Art Bell:  
+Yeah.
+
+[01:39:01] Bruce Friedrich:  
+And they say, "Have you eaten any beef, pork, chicken, or fish in the last month?"
+
+[01:39:06] Art Bell:  
+Yeah.
+
+[01:39:07] Bruce Friedrich:  
+And half of the people say, "Yes." It's not that they're lying; it's that they have a warped notion of what it means to be a vegetarian.
 
 [01:39:13] Art Bell:  
 Well, they certainly don't have the purity of the word at heart when they claim to be what they-
@@ -1747,7 +1777,13 @@ I think I might take the Fifth Amendment on that. I grew up in Oklahoma, and the
 On sex or steak?
 
 [01:44:16] Bruce Friedrich:  
-Well, on both, actually. I think the state food in Oklahoma is the chicken-fried steak, and I ate an awful lot of those as I was growing up. And you know, back to the physiological. By the way, I also ran cross country and played football in high school, and I found that my cross country time I'm kind of a bulky guy, so my cross country time's never been that good. But in the course of about two months, when I went completely vegetarian, my cross-country time dropped from usually an average of about 45 minutes to an average of about 40 minutes.
+Well, on both, actually. I think the state food in Oklahoma is the chicken-fried steak, and I ate an awful lot of those as I was growing up. And you know, back to the physiological argument.
+
+[01:44:28] Art Bell:  
+By the way, what-
+
+[01:44:28] Bruce Friedrich:  
+I also ran cross country and played football in high school, and I found that my cross country time I'm kind of a bulky guy, so my cross country time's never been that good. But in the course of about two months, when I went completely vegetarian, my cross-country time dropped from usually an average of about 45 minutes to an average of about 40 minutes.
 
 [01:44:44] Art Bell:  
 Oh, un momento, you said. You mean to say you're not a complete vegetarian?
@@ -2158,13 +2194,13 @@ You're talking about the Greys.
 Well, no, what I'm basically saying here is that we have turned animals into these beings that are useful only to the degree to which we can use them, and that is as unjustified as turning other human beings this way. We may be more intelligent than animals. We certainly have the capacity to turn animals into machines and to use them as so many inanimate objects, so many boxes in a warehouse, but that doesn't make it right. And I would ask people to remember that from the 1520s until the 1860s, we did treat human beings that way. We treated African American human beings that way for more time on this continent than we've not treated them that way.
 
 [02:09:11] Art Bell:  
-I really do-
+I really, though-
 
 [02:09:11] Bruce Friedrich:  
-It was only 140 years ago that we had slavery.
+It was only 140 years ago that we had slavery in this country.
 
 [02:09:13] Art Bell:  
-But Bruce, I honestly do view people and animals, much as I love them, in a different category.
+But Bruce, I honestly do view people and animals, much as I love them, in a different category. And-
 
 [02:09:20] Bruce Friedrich:  
 Well, I understand that, and society tends to view them in a different category as well. But I would posit that in 100 years, we're going to look back on our present day treatment of animals with the same horror and revulsion that we presently reserve for the way we look back at.

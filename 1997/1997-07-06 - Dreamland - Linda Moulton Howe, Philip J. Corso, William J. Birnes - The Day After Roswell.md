@@ -221,7 +221,13 @@ Said, I'm going to release you from your oath of silence. You can tell this stor
 All right, I understand. Now to get to Linda's point of this war, I can fully understand that the military would not necessarily want the CIA or other intelligence agencies getting hold of this information because over the years we've seen I don't know how many spies are caught, moles that have been passing information, were passing information, went to jail for it, to the then Soviet Union. So there's no question about that. I can understand why they would want to keep it out of the hands of the military. Is that accurate of the intelligence community?
 
 [00:40:39] William J. Birnes:  
-That's accurate, Art. It is the very, very tip of the iceberg. It is only a micro sliver, a membrane sliver of what the real story is, which is much more frightening, much more horrifying. And when you realize how close this country came to nuclear war on a number of occasions because of bad intelligence, mistakes, and false assumptions, you realize how close to the edge we came. The real story starts even before the end of World War II, with the OSS running around Europe and with the penetration of the OSS even at that time, and this is not from Colonel Corso's own words. These are from words of CIA people themselves by NKVD agents and Russian playbacks into our own intelligence services. This is not the military intelligence. This is the civilian intelligence services, and I want to draw that distinction very early in military intelligence. Army G2 was separate and distinct from the civilian intelligence services, such as the OSS.
+That's accurate, Art. It is the very, very tip of the iceberg. It is only a micro sliver, a membrane sliver of what the real story is, which is much more frightening, much more horrifying. And when you realize how close this country came to nuclear war on a number of occasions because of bad intelligence, mistakes, and false assumptions, you realize how close to the edge we came. The real story starts even before the end of World War II, with the OSS running around Europe and with the penetration of the OSS even at that time, and this is not from Colonel Corso's own words. These are from words of CIA people themselves by NKVD units and Russian playbacks into our own intelligence services.
+
+[00:41:30] Art Bell:  
+Mm-hmm.
+
+[00:41:30] William J. Birnes:  
+This is not the military intelligence. This is the civilian intelligence services, and I want to draw that distinction very early in military intelligence. Army G2 was separate and distinct from the civilian intelligence services, such as the OSS.
 
 [00:41:45] Art Bell:  
 Understood. Okay.
@@ -482,7 +488,7 @@ Yes, along that line we came up.
 And how did you get that, Colonel, to signal to the industry leaders?
 
 [01:16:15] Philip J. Corso:  
-Well, General Trudeau started the program, what we call the applied engineering, and even Dr. Tello was in on that, and he's still alive, you know.
+Well, General Trudeau started the program, what we call the applied engineering, and even Dr. Teller was in on that, and he's still alive, you know.
 
 [01:16:26] Art Bell:  
 Right.
@@ -767,7 +773,7 @@ Turned on. Of course, it had graduate things, and I shipped at the moment also b
 Yes, sir.
 
 [01:39:52] Philip J. Corso:  
-And there, I didn't. It wasn't our deep project. They were our labs, and they were military thing. And I never did get a because I left after not too long after when General Trudeau retired, and six months later I did. But I shipped to them, and that was those two interesting little items. And the laser. Then the second most important thing after circuits, I think we did was our development lasers. A lot of people believe that the laser was started before. We did experiments before, yes, way back. But the thing blossomed and took hold on lasers in 1960, and even General Beach, who took him to space, made that remark in public.
+And there, I didn't. It wasn't our deep project. They were our labs, and they were military thing. And I never did get a because I left after not too long after when General Trudeau retired, and six months later I did. But I shipped to them, and that was those two interesting little items. And the laser. Then the second most important thing after circuit that I think we did was our development lasers. A lot of people believe that the laser was started before. We did experiments before, yes, way back. But the thing blossomed and took hold on lasers in 1960, and even General Beach, who took him to space, made that remark in public.
 
 [01:40:34] Art Bell:  
 When you turn that device over,
@@ -791,7 +797,7 @@ We were in South Alabama for a time, but then now. Also, another thing. I better
 What was your primary job?
 
 [01:41:08] Philip J. Corso:  
-Well, my primary job was special signals chief R and D, for example, budgets, and I was first officer, the first project officer on the anti-missile missile. Trudeau assigned it to me. The importance of it because the brain from the extra torsion could be, it was going, it had four rolls that could integrate back and forth, but magnetically. And we did similar work out on our ICBMs, and then international command missiles. So we did that, and we used these items on that. We went along that line, and then I'll jump ahead a little bit. We had what we call well a laser developed, and we had to be very careful with that weapon we developed, which we are gunning to Star Wars. Actually, the weapon, your weapon, could go 300,000 kilometers a second, an airplane traveling the speed of sound. There was no lead time. I think they calculated they would travel one millimeter before the ray hit it.
+Well, my primary job was special signals chief R and D, for example, budgets, and I was first officer, the first project officer on the anti-missile missile. Trudeau assigned it to me. The importance of it because the brain from the extraterrestrial could be, it was going, it had four rolls that could integrate back and forth electromagnetically. And we did similar work out on our ICBMs, and then international command missiles. So we did that, and we used these items on that. We went along that line, and then I'll jump ahead a little bit. We had what we call well a laser developed, and we had to be very careful with that weapon we developed, which we are gunning to Star Wars. Actually, the weapon, your weapon, could go 300,000 kilometers a second, an airplane traveling the speed of sound. There was no lead time. I think they calculated they would travel one millimeter before the ray hit it.
 
 [01:42:12] Art Bell:  
 Ah, what weapon was this?
@@ -1025,7 +1031,7 @@ Yes, yes. It's imaging intensifiers. That's night vision. We call it the night v
 My, my.
 
 [02:10:01] Philip J. Corso:  
-Bomb dust. It was pioneer's dust and bomb dust. Now to tell you a little story right at the end of what she just read you. General Trudeau called me one day and said, "Here's an envelope. It's a budget of night viewing laboratory. Now you go down with your inspection team, and I took German scientists and engineers and see how they're doing, how they're progressing. If you're happy, give them the budget. So I went to Fort Belvoir, and the colonel received this. Told me you went to accident review. He said we were leery when we heard you were coming down. I told him, “Is my reputation that bad, or am I a hatchet man?” I told him well, in this case, might be a little different. So we had done a good job, and you know, as my German friend, he never smiles, but he smiled, so he liked what he saw. So if we change, I think I'll play Santa Claus. I told him, here's your, take this envelope, it's yours. The decision is left to me to give it to you now. You're doing a good job. He opened it up. It was a $60 million budget. And I told him no. I said now, there's a little hitch to that. You don't get that free. The war's heating up in Vietnam. Give us a night viewing device in three to six months. They did. So that's the real story about the night viewing device and infrared view. And now also to go back beyond this, the Germans had an infrared, which was very good, and we took that. We also did infuse that, and I had a great advantage. Not only did I have the German documents, but I had German scientists who could read it and explain it to me,
+Bomb dust. It was pioneer's dust and bomb dust. Now to tell you a little story right at the end of what she just read you. General Trudeau called me one day and said, "Here's an envelope. It's a budget of night viewing laboratory. Now you go down with your inspection team, and I took German scientists and engineers and see how they're doing, how they're progressing. If you're happy, give them the budget. So I went to Fort Belvoir, and the colonel received this. Told me you went to exit interview. He said we were a little leery when we heard you were coming down. I told him, “Is my reputation that bad, or am I a hatchet man?” I told him well, in this case, might be a little different. So we had done a good job, and you know, as my German friend, he never smiles, but he smiled, so he liked what he saw. So if we change, I think I'll play Santa Claus. I told him, here's your, take this envelope, it's yours. The decision is left to me to give it to you now. You're doing a good job. He opened it up. It was a $60 million budget. And I told him no. I said now, there's a little hitch to that. You don't get that free. The war's heating up in Vietnam. Give us a night viewing device in three to six months. They did. So that's the real story about the night viewing device and infrared view. And now also to go back beyond this, the Germans had an infrared, which was very good, and we took that. We also did infuse that, and I had a great advantage. Not only did I have the German documents, but I had German scientists who could read it and explain it to me,
 
 [02:11:43] Art Bell:  
 Colonel. May I stop you and ask you a question?

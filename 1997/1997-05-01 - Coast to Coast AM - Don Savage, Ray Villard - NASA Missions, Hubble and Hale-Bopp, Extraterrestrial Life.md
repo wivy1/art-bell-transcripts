@@ -1607,7 +1607,19 @@ And the answer is absolutely yes. Hell yes.
 Yes.
 
 [02:41:06] Art Bell:  
-Sure it did. And had you been with me, you too would have been changed. Believe me. That does not mean that I suddenly embrace little green guys or any other colored guys from anywhere else, but I saw something that I guarantee you, I don't believe we have the technology to do right now. Now maybe we're that far ahead and we're not being told. If that's true, and it was ours, then it's a big story. If it wasn't ours, that's even a bigger story. But either way, what I saw changed me. Of course.
+Sure it did. And had you been with me, you too would have been changed. Believe me. That does not mean that I suddenly embrace little green guys or any other colored guys
+
+[02:41:19] Caller 14 (Claudia Guzman):  
+Mm-hmm.
+
+[02:41:19] Art Bell:  
+From anywhere else, but I saw something that I guarantee you, I don't believe we have the technology to do right now. Now maybe we're that far ahead and we're not being told. If that's true, and it was ours, then it's a big story.
+
+[02:41:37] Caller 14 (Claudia Guzman):  
+Right.
+
+[02:41:38] Art Bell:  
+If it wasn't ours, that's even a bigger story. But either way, what I saw changed me. Of course.
 
 [02:41:45] Caller 14 (Claudia Guzman):  
 Okay.

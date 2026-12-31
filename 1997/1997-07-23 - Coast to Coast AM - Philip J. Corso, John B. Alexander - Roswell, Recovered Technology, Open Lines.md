@@ -557,7 +557,7 @@ Not that I know of.
 Not that you know of.
 
 [00:47:09] Philip J. Corso:  
-We know with electromagnetism, and remember, I had some von scientists scientist on my team. I discussed this with Hermann Oberth at Peenemunde. He was von Braun's boss, and he believed in space travel and dimensional travel even. And I discussed this with von Braun and my own German scientist. I had two on my team to investigate the line of atoms and metals. And these people were convinced of that, and they were intelligent people.
+But we know with electromagnetism, and remember, I had some von Braun scientist on my team. I discussed this with Hermann Oberth at Peenemunde. He was von Braun's boss, and he believed in space travel and dimensional travel even. And I discussed this with von Braun and my own German scientist. I had two on my team to investigate the line of atoms and metals. And these people were convinced of that, and they were intelligent people.
 
 [00:47:38] Art Bell:  
 All right, but let's back up a little bit. You said you saw actual autopsy reports. How many details do you remember from that?
@@ -722,7 +722,7 @@ There was no vocal cords.
 No vocal cords.
 
 [00:56:47] Philip J. Corso:  
-No ears. They didn't. No sound. We figured that they had four lobes in the brain, and we figured that their communication was a little, you know, monolathy.
+No ears. They didn't. No sound. We figured that they had four lobes in the brain, and we figured that their communication was, uh, electro- you know, mental telepathy.
 
 [00:57:00] Art Bell:  
 Would you call them biological entities?
@@ -830,10 +830,10 @@ Well, Lincoln Lab up at MIT analyzed it for us.
 Well, they did.
 
 [01:04:36] Philip J. Corso:  
-Yeah, the atoms were lined up in it. I wrote them a letter, and I also wrote Walter Reed a letter. Walter Reed said started some interesting discussion there, and my co-author has the letter. Then I wrote the Livermore, and I asked them the question whether they could supply these. They said, "Do you remember the contract I hot read? That we would send all copies back to you and keep nothing here." And they were right. I did that
+Yeah, the atoms were lined up in it. I wrote them a letter, and I also wrote Walter Reed a letter. Walter Reed said started some interesting discussion there, and my co-author has the letter. Then I wrote the Livermore, and I asked them the question whether they could supply these. They said, "Do you remember the contract, how it read? That we would send all copies back to you and keep nothing here." And they were right. I did that.
 
 [01:05:02] John B. Alexander:  
-Correction, by the way. That's Lincoln Lab.
+A technical correction, by the way. That's Lincoln Lab at MIT.
 
 [01:05:05] Philip J. Corso:  
 Oh, that's Lincoln. You're right, John. I'm glad you caught that. That was Lincoln Lab. Livermore's on California. So they did that, and they remind me that we made them send all copies back to us. Keep nothing in their file, and we funded after all, so they did that. Then I had- Now this is an interesting story, Art. I had a piece of str- looked like string.
@@ -887,7 +887,13 @@ It was our little ion engine that we built for Belvoir, and we could never harde
 All right, but then all other, some other materials from that filing cabinet, for example, this fiber that you're talking about, actually turned out to be what we now know as fiber optics. Is that right?
 
 [01:07:47] Philip J. Corso:  
-I had fiber optics, I had a bunch of it looked like wires. I really didn't know what it was. Right, light was emitted from them. There must have been a power source in it, and we sent that. I think the monument that went, and for that, that was a development of fiber optics. But in those days, we didn't even know what it was, Art.
+I had- fiber optics was- I had a bunch of- it looked like wires. I really didn't know what it was.
+
+[01:07:54] Art Bell:  
+Right.
+
+[01:07:54] Philip J. Corso:  
+And light was emitted from them. There must have been a power source in it, and we sent that. I think to Monmouth that went, and from that, that was a development of fiber optics. But in those days, we didn't even know what it was, Art.
 
 [01:08:07] Art Bell:  
 So you just sent it over and said, figure it out.
@@ -1745,13 +1751,25 @@ Oh, well then, Colonel Corso, I want to thank you for being here. As I told you 
 Art. You might want to hear this. When I was at
 
 [02:00:43] Art Bell:  
-Well, if there's more, you're going to have to hold on a few minutes. All right. All right. Stand by.
+Well, if there's more, you're going to have to hold on a few minutes. All right?
 
-[02:00:48] Philip J. Corso:  
-One thing I want to tell you.
+[02:00:47] Philip J. Corso:  
+Yeah.
 
 [02:00:48] Art Bell:  
-All right, folks. Stand by. All right.
+All right. Stand by.
+
+[02:00:48] Philip J. Corso:  
+There was one thing I want to tell you.
+
+[02:00:49] Art Bell:  
+All right, fine.
+
+[02:00:50] Philip J. Corso:  
+Happened at Albuquerque.
+
+[02:00:51] Art Bell:  
+Stand by. All right.
 
 [02:01:23] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2269,10 +2287,16 @@ That's beautiful. Now, excuse me for not hearing that. And if I may ask one more
 Weapons technology.
 
 [02:34:44] Caller 9 (Pat):  
-Weapons. What is that? What kind of non-lethal weapons we talking about? Squirt guns? I mean, what is it that he's involved in? What type of non-lethal? I mean, well, that would talk about war.
+Weapons. What is that? What kind of non-lethal weapons we talking about? Squirt guns? I mean, what is it that he's involved in? What type of non-le- I mean,
+
+[02:34:55] Art Bell:  
+Well, that would take-
+
+[02:34:55] Caller 9 (Pat):  
+You talk about war, you talk about kill.
 
 [02:34:56] Art Bell:  
-Yeah, that would take a show to do with John Alexander, which by the way I have done and we will do another. It would take too much time right now. But weapons, sir, when they're talking about non-lethal weapons and you're talking about war, it is more desirable to, for example, take your enemy to cripple your enemy to hurt your enemy as opposed to killing. Now, if you and I are having a war and I've got 100 guys and you've got 100 guys,
+That- yeah, that would take a show to do with John Alexander, which by the way I have done and we will do another. It would take too much time right now. But weapons, sir, when they're talking about non-lethal weapons and you're talking about war, it is more desirable to, for example, take your enemy to cripple your enemy to hurt your enemy as opposed to killing. Now, if you and I are having a war and I've got 100 guys and you've got 100 guys,
 
 [02:35:26] Caller 9 (Pat):  
 Right?
@@ -2563,7 +2587,7 @@ Do you realize you could be harming the national security of the United States? 
 Well, I don't know whether you intended that for me or for the colonel. But what he said, though he was being flippant, obviously has some value for consideration. Yes, I realize that. Yes, I know what the stakes are, with regard to the kind of information we just received. Sure, I know. I think that if people were going to be killed over the information the colonel wrote in his book, that that would have occurred, or may still, as a result of the book. I don't think the broadcast is either going to add to or detract from that. It simply is making the information that is already available in book form available here, broadcasted. So, with regard to national security, I don't know. I like to think of myself as a seeker of truth, and faced with a decision to broadcast this or not, it was not a hard decision to make. The decision to broadcast was clear. National security? I don't know. I'll think about that, but I think that it is several notches below the need for truth. First-time caller line, you're on the air.
 
 [02:57:19] Caller 15 (Jim):  
-All right.
+Art?
 
 [02:57:20] Art Bell:  
 Yes.
@@ -2575,7 +2599,7 @@ This is Jim, southeast of Little Rock, Arkansas.
 Yes, sir. Welcome.
 
 [02:57:23] Caller 15 (Jim):  
-KARN.
+Coming off KARN.
 
 [02:57:24] Art Bell:  
 Yes, sir.

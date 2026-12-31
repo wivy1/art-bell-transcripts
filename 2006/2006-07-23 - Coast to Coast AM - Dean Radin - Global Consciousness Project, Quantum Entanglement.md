@@ -94,7 +94,7 @@ Oh no, not full blackout. I was. We were one of the few lucky ones that still ha
 I see.
 
 [00:28:45] Caller 2 (Jeff):  
-At the height of the out, it was a 560,000 without five hundred five hundred sixty hundred those six figures.
+But at the height of the out- it was 560,000 withou- five hundred- five hundred and sixty hundred thou- those six digi- six figures.
 
 [00:28:58] Art Bell:  
 That'd be 560,000 volts. Is that what you mean?
@@ -106,7 +106,7 @@ No, 560,000 homes without power.
 Homes without power. Okay.
 
 [00:29:05] Caller 2 (Jeff):  
-Businesses.
+And businesses.
 
 [00:29:07] Art Bell:  
 Yeah, that's a lot. All right. Well, the weather is worsening all over the world. Here in Southeast Asia, obviously, the typhoons are getting bigger, more frequent. That's happening with hurricanes off the U.S. East Coast, and the weather is getting warmer, and all of that is pushing these damn storms to be bigger and bigger and bigger. And I wonder how many more years of that we can take.
@@ -644,6 +644,9 @@ It's real, yeah. So what about a home team advantage for the entire planet? I th
 
 [01:20:59] Art Bell:  
 Of a home team advantage for the planet.
+
+[01:21:01] Dean Radin:  
+For the planet.
 
 [01:21:01] Art Bell:  
 All right, Dean, hold tight. We're up here at the top of the hour. God, this is fascinating stuff. Dean Radin, Doctor Dean Radin, is my guest. We're talking about consciousness, and we're talking about really beginning to talk about doing something about it all. And we'll pick up on that exact point when we get back from Manila in the Philippines. But it really doesn't matter. I'm Art Bell.
@@ -1316,17 +1319,41 @@ Hi. Good afternoon in your time zone.
 Good afternoon.
 
 [02:17:42] Caller 10:  
-Yes, Mr. Radin, I was wondering if you really knew about the experiments in the Soviet Union where they used a electroencephalogram, which is basically a medical device to read microvolts off the human mind, which doctors use, like a oscilloscope for the mind. And what they did is they put on a female adult and put her in one location, and then thousands of miles away, they put her child in another location. They induced pain into that children by a little pin prick, and her and the mother registered on the scope as feeling the pain of the child. Now this is thousands of miles in distance where they conducted this test. And what was really weird about the test is not only that she read the pain, she felt the pain in her mind of the child being influenced with pain, but was the speed and what was registered was faster than the speed of light. So the mind is actually transferring and receiving information quicker than the speed of light, which really is quite curious to me because Einstein's theory sort of blows that out of the water if that's true. But we're all somehow connected. 
+Yes, Mr. Radin, I was wondering if you really knew about the experiments in the Soviet Union where they used a electroencephalogram, which is basically a medical device to read microvolts off the human mind, which doctors use,
 
-They did this with animals too, as well. They took a small newborn of one animal, I think, is a rabbit, I believe, and they separate into an animal. And again, the mother that produced that offspring registered on the EEG as feeling inducing a pain, which has been experienced. 
+[02:17:56] Dean Radin:  
+Mm-hmm.
 
-So, with that in mind, I mean, your machines could be picking up not only humans, but maybe a economic disaster and an ocean where maybe animals are dying in mass numbers. We have mass extinctions happening on this planet in certain areas, and you'd be picking up those vibes too as well. If we have a mass killing of some species due to environmental catastrophes and stuff,
+[02:17:56] Caller 10:  
+Like a oscilloscope for the mind. And what they did is they put on a female adult and put her in one location, and then thousands of miles away, they put her child in another location. They induced pain into that children by a little pin prick, and her and the mother registered on the scope as feeling the pain of the child. Now this is thousands of miles in distance where they conducted this test.
+
+[02:18:18] Dean Radin:  
+Mm-hmm.
+
+[02:18:18] Caller 10:  
+And what was really weird about the test is not only that she read the pain, she felt the pain in her mind of the child being influenced with pain, but was the speed and what was registered was faster than the speed of light. So the mind is actually transferring and receiving information quicker than the speed of light, which really is quite curious to me because Einstein's theory sort of blows that out of the water
+
+[02:18:39] Dean Radin:  
+Mm-hmm.
+
+[02:18:39] Caller 10:  
+If that's true. But we're all somehow connected. 
+
+They did this with animals too, as well. They took a small newborn of one animal, I think, is a rabbit, I believe, and they separate into an animal. And again, the mother that produced that offspring registered on the EEG as feeling inducing a pain,
+
+[02:18:57] Dean Radin:  
+Mm-hmm.
+
+[02:18:57] Caller 10:  
+Was being experienced. 
+
+So, with that in mind, I mean, your machines could be picking up not only humans, but maybe a economic disaster and an ocean where maybe animals are dying in mass numbers. We have mass extinctions happening on this planet in certain areas, and you'd be picking up those vibes too as well. If we have a mass killing of some species due to environmental catastrophes and stuff, so-
 
 [02:19:23] Art Bell:  
 I suppose it could be, Doctor.
 
 [02:19:26] Dean Radin:  
-Yeah, there is a maybe 20 studies looking at these EEG types of experiments, where two people are monitored and you do some sort of stimulus on one and measure what's happening at the other, and most of these experiments have worked. It's true.
+Mm-hmm. Yeah, there's, uh, maybe 20 studies looking at these EEG types of experiments, where two people are monitored and you do some sort of stimulus on one and measure what's happening at the other, and most of these experiments have worked. It's true.
 
 [02:19:42] Art Bell:  
 Exactly. And what about his reference to the fact that it's? I'm not sure that they've actually measured it, but is it in fact faster than the speed of light?

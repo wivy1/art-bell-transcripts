@@ -1855,7 +1855,7 @@ And I feel that there's been a lot of activity, seismic activity that's very sca
 I saw an article the other day. Now it may not be true, but I saw an article indicating that the United States is considering resuming underground testing.
 
 [01:30:13] Caller 24 (Jim):  
-Oh my!
+Oh my God!
 
 [01:30:13] Art Bell:  
 Now maybe that's not true, but I did see an article.
@@ -2404,10 +2404,10 @@ Yeah, I knew it.
 She's a disciple of me.
 
 [01:52:30] Art Bell:  
-Yes.
+Yeah.
 
 [01:52:31] Caller 31 (J.C. Webster III):  
-Edna Pringle.
+Yes, Edna Pringle.
 
 [01:52:32] Art Bell:  
 Edna Pringle.
@@ -2923,7 +2923,7 @@ So, but my question-
 Very quickly, because we're coming to the end of the-
 
 [02:08:18] Caller 35 (Dave):  
-Okay. My question, and I've thought about this a lot, is what if you're a born-again Christian and you're trying to get America to not have abortion anymore? What's it going to take? What is it going to take in order for America to turn and say okay?
+Okay. My question, and I've thought about this a lot, is what if you're a born-again Christian and you're trying to get America to not have abortion anymore? What's it going to take? What is it going to take in order for America to turn and say, "Okay, not a good thing"?
 
 [02:08:39] Art Bell:  
 I don't know, but I'll tell you what won't do it: bombing abortion clinics and killing doctors and things like that. That won't do it. The only thing that will do it will be changing the hearts and the minds of Americans. And I can assure you, those kinds of acts don't change minds at all. In fact, what they probably do is harden hearts. So, depending upon what you want to get done, I suggest you think about that.
@@ -3763,7 +3763,13 @@ Well, you see, the bishop, the local bishop, has the authority. Bishop Ito was t
 But doesn't it ultimately go to the Vatican?
 
 [02:42:29] Caller 48 (Joel):  
-No, no, it does not have to be.
+No.
+
+[02:42:30] Art Bell:  
+No?
+
+[02:42:30] Caller 48 (Joel):  
+It does not have to be.
 
 [02:42:31] Art Bell:  
 Really?
@@ -3964,7 +3970,7 @@ Well, and-
 They haven't.
 
 [02:49:58] Art Bell:  
-That they have not yet done it doesn't mean they won't. I mean, we're getting regular demonstrations, sir, every day now, in Iraq of people willing to blow themselves.
+That they have not yet done it doesn't mean they won't. I mean, we're getting regular demonstrations, sir, every day now, in Iraq of people willing to blow themselves up.
 
 [02:50:09] Caller 50 (Joe):  
 That's true. But I think about the India-Kashmir-Pakistan war, and believe me, Pakistan is Muslim. They wouldn't hesitate for a second.

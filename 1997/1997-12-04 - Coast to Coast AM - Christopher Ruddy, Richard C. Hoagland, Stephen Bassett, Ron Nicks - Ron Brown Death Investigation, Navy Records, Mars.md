@@ -1348,10 +1348,22 @@ So you're a rigor geologist.
 Yes.
 
 [02:29:10] Art Bell:  
-All right. You somehow got mixed up with Richard. Richard Hoagland has been documenting what he believes to be ruins of any three, take your choice, prior civilization, somebody from elsewhere, or perhaps even us. But ruins nevertheless, ruins on Mars.
+All right. You somehow got mixed up with Richard. Richard Hoagland has been documenting what he believes to be ruins of any three, take your choice, prior civilization, somebody from elsewhere, or perhaps even us. But-
+
+[02:29:29] Richard C. Hoagland:  
+Art, let-
+
+[02:29:29] Art Bell:  
+Ruins nevertheless,
+
+[02:29:30] Richard C. Hoagland:  
+Art, Art.
+
+[02:29:30] Art Bell:  
+Ruins on Mars.
 
 [02:29:31] Richard C. Hoagland:  
-Let me stop you there. It's not just me. I've had a whole team of people, people like Mark Carlotto and Erol Torun, doing mapping and
+Art, let me stop you there. It's not just me. I've had a whole team of people, people like Mark Carlotto and Erol Torun at Defense Mapping and-
 
 [02:29:38] Art Bell:  
 Yes,
@@ -1723,7 +1735,13 @@ So, Ron, thank you for being here.
 You bet.
 
 [02:59:53] Art Bell:  
-Take care. That's Ron Nicks, folks, and Richard. I've got a bulletin for you. This just now cleared the Associated Press wire. A military medical examiner said Thursday that an autopsy should have been performed on Commerce Secretary Ron Brown after he died in a plane crash to investigate a suspicious skull wound. Authorities considered but ruled out the possibility that Brown had been shot. No autopsy was performed, and authorities concluded that Brown died of injuries sustained in the '96 crash in Croatia. Air Force Lieutenant Colonel Steve Cogswell, a deputy medical examiner at the Armed Forces Institute of Pathology, said Thursday he believes the head wound could have been caused by a bullet from a .45 caliber gun. Talk about immediate reaction, Richard.
+Take care. That's Ron Nicks, folks, and Richard. I've got a bulletin for you.
+
+[03:00:00] Richard C. Hoagland:  
+Okay.
+
+[03:00:01] Art Bell:  
+This just now cleared the Associated Press wire. A military medical examiner said Thursday that an autopsy should have been performed on Commerce Secretary Ron Brown after he died in a plane crash to investigate a suspicious skull wound. Authorities considered but ruled out the possibility that Brown had been shot. No autopsy was performed, and authorities concluded that Brown died of injuries sustained in the '96 crash in Croatia. Air Force Lieutenant Colonel Steve Cogswell, a deputy medical examiner at the Armed Forces Institute of Pathology, said Thursday he believes the head wound could have been caused by a bullet from a .45 caliber gun. Talk about immediate reaction, Richard.
 
 [03:00:48] Richard C. Hoagland:  
 Wow.
@@ -1843,7 +1861,7 @@ Where are you?
 Where am I?
 
 [03:13:21] Art Bell:  
-Yes.
+Yes. Where are you?
 
 [03:13:22] Caller 1:  
 Indiana.

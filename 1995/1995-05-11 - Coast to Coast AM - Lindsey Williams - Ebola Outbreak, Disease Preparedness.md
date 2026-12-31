@@ -330,7 +330,7 @@ Oh, you know that really? I doubt they're going to show those. You know, that's 
 Stock footage taken a long time ago.
 
 [00:33:04] Art Bell:  
-Now, as this story ratchets up, which it is doing right now, even if it gets here, it goes back down. Right now, it's ratcheting up. You're damn right. The networks and everybody else concerned are going to be sending correspondents. I'm sure they're on the way right now.
+Now, as this story ratchets up, which it is doing right now, even if it gets cured, it goes back down. Right now, it's ratcheting up. You're damn right. The networks and everybody else concerned are going to be sending correspondents. I'm sure they're on the way right now.
 
 [00:33:20] Lindsey Williams:  
 Well, they'll sneak in there if they don't. I don't know of a man in his right mind that would take such an assignment as that. But if some news person wants that startling picture that they get a fortune for, or that particular story that's going to make real news, they'll sneak in through the jungle and get it.

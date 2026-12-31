@@ -214,13 +214,19 @@ Yeah, yeah, yeah.
 Being careful not to prick their fingers because these pathogens in a level four have no known antidote.
 
 [00:25:49] Art Bell:  
-All right, we're probably going to have to get Patty Doyle on, but in a minute I think we're going to get the guest we have on. On the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
+All right, we're probably going to have to get Patty Doyle on-
+
+[00:25:52] William Thomas:  
+I think so.
+
+[00:25:52] Art Bell:  
+But in a minute I think we're going to get the guest we have on. On the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
 
 [00:26:08] Art Bell:  
-Are you listening? Well,
+Are you listening? Well, I guess I better warn you. A lot of what you're hearing is obviously going to be and is very disturbing. So if you're a parent, exercise your parental prerogative, please.
 
-[00:26:09] Art Bell:  
-I guess I better warn you. A lot of what you're hearing is obviously going to be and is very disturbing. So if you're a parent, exercise your parental prerogative, please. Somebody else on as well, Dave Peterson, in a moment, and we're going to talk about a pilot.
+[00:26:43] Art Bell:  
+Somebody else on as well, Dave Peterson, in a moment, and we're going to talk about a pilot.
 
 [00:26:50] Art Bell:  
 Here's a couple of things that I think you ought to hear.
@@ -231,10 +237,7 @@ Here's a
 That's our government. All right, the following comes so that you might track it, just in case you don't believe me. The following two stories, I'll tell you the source of. Electronic Telegraph, Story One. Fear of flu epidemic grows as deadly virus spreads. A dangerous new strain of flu that could trigger a worldwide epidemic has broken out in Hong Kong. Like they say, now listen, like the 1918 Spanish flu pandemic that killed around 20 million people worldwide. We have a lot more people now worldwide. You've got to think about that. The Hong Kong strain is believed to have jumped from pigs to humans. Health officials were alerted after a 10-month-old girl was admitted to a hospital last month, and so forth and so on and so on. And so we've got to watch out for that. The following comes from the United Kingdom news, the UK news. Listen to this one. It's the headline is "MOD admits airborne germ warfare tests" by Andrew Gilligan and Rob Evans. Large quantities of germ warfare simulants were sprayed from aircraft over several areas of southern England, according to the Ministry of Defence. The admission by the Defence Secretary George Robertson shows that germ warfare experiments were more widespread than the MOD has previously disclosed. In a letter to Labour MP Ken Livingstone, Mr. Robertson expressed his quote regret end quote at the incomplete information provided by his predecessor, Michael Portillo. The new information will add to the growing concern in Dorset about the health impact of earlier tests disclosed in February. Local newspapers, councillors, and many residents have voiced concern that the tests already in the public domain are to blame for clusters. Now listen to this: clusters of unexplained health problems, including several miscarriages, in the coastal village of East Lulworth. Mr. Robertson said the airborne spraying formed part of the biological warfare trials program. Good God! What the hell are they doing? What in the hell are they doing? Now this comes from the UK news. You know, so if you're not sure about what you're hearing from William Thomas, then go read something like this. And if they're doing that there, then you know, damn well they're doing it here. We have really lost our minds. All right, back now to William Thomas. And William, did you hear that story I just read?
 
 [00:30:29] William Thomas:  
-I did hear it, Art.
-
-[00:30:31] William Thomas:  
-Yes.
+I did hear it, Art. Yes.
 
 [00:30:32] Art Bell:  
 This is, you know, it's from the UK news, and here they are, really admitting they're spraying stuff that makes people sick.
@@ -785,13 +788,10 @@ You mean fish that have been indigenous to the area that are now non-existent?
 That's right. I think bluefish were mentioned, adult bunkers, whatever bunkers are. They were non-existent since July, and also worm population is down.
 
 [01:14:38] Art Bell:  
-Huh. Huh.
-
-[01:14:41] Art Bell:  
-Ah, now that's really worrisome. I mean, animals that are indigenous to an area suddenly disappearing altogether-very worrisome.
+Huh. Huh. Ah, now that's really worrisome. I mean, animals that are indigenous to an area suddenly disappearing altogether-very worrisome.
 
 [01:14:50] Patty Doyle:  
-Well, in 1970, Plum Island had an accident. It was rushed up. They had an accident, and they evacuated people from the island, and then they proceeded to toxic spray the entire island.
+Well, in 1970, Plum Island had an accident. It was hushed up. They had an accident, and they evacuated people from the island, and then they proceeded to toxic spray the entire island.
 
 [01:15:05] Art Bell:  
 Do you know what kind of accident?
@@ -1351,7 +1351,7 @@ Yes, he worked at Area 51.
 Right.
 
 [01:53:00] Caller 6:  
-Okay, but he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mound Seventeen. That's M O U N D Seventeen in Hawthorne, Nevada, is an old naval munitions depot.
+Okay, but he's no longer with us because he didn't protect himself in the right way. If you'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about Plum Island. But this is the important thing. Remember this: Mound Seventeen. That's M O U N D Seventeen in Hawthorne, Nevada, is an old naval munitions depot.
 
 [01:53:28] Art Bell:  
 All right.

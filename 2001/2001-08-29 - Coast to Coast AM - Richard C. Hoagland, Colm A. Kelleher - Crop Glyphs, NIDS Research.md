@@ -230,7 +230,13 @@ So the NIDS position on all of this right now is very interesting, or fascinated
 Oh yeah, the NIDS position is fascination. We have not had any people on the ground over in southern England for the last couple of years, but before that we usually had one person on the ground during every summer.
 
 [00:18:29] Art Bell:  
-Well, when they sent you over there and you walked in these, right? Not these, but ones like them. What was it like? I mean, what were your impressions on the ground?
+Well, when they sent you over there and you walked in these, right?
+
+[00:18:34] Colm Kelleher:  
+Yes.
+
+[00:18:34] Art Bell:  
+Not these, but ones like them. What was it like? I mean, what were your impressions on the ground?
 
 [00:18:40] Colm Kelleher:  
 Well, the first formation that I went into was the famous Stonehenge formation right across the A303 road motorway from Stonehenge, and that was in 1996, July 1996, was a formation of about 150 circles, reminiscent actually of the Milk Hill formation this year.
@@ -877,10 +883,13 @@ Ah, yes, sir. Fairbanks, Alaska.
 Yes, I have a comment and a question. Now, I haven't seen these crop circles that you've been talking about in Chilbolton crop circles, but I've been listening intently to all of your descriptions of them. And you said that there was a representation of DNA. One of the glyphs was a representation of DNA, and
 
 [01:22:10] Art Bell:  
-In the signal that we sent from Arecibo, sir, there was a representation of human DNA. In the received glyph, there was a representation of what some are saying is triple helix. I think Colm differs with that a little bit, but obviously DNA that's different than ours, Colm.
+In the signal that we sent from Arecibo, sir, there was a representation of human DNA. In the received glyph, there was a representation of what some are saying is triple helix. I think Colm differs with that a little bit, but obviously DNA that's different than ours. Colm?
 
-[01:22:32] Colm Kelleher:  
-Yes, yeah. Certainly, the representation in the glyph of the DNA is different than the representation that was sent out from the Arecibo radio telescope in 1974. The two DNAs are different.
+[01:22:32] Caller 4 (Anthony):  
+Yes. Oh.
+
+[01:22:34] Colm Kelleher:  
+Yeah. Certainly, the representation in the glyph of the DNA is different than the representation that was sent out from the Arecibo radio telescope in 1974. The two DNAs are different.
 
 [01:22:49] Caller 4 (Anthony):  
 Yes, I gather that. Now, thinking, oh, what if there was a race who, instead of sending out astronauts across the vast distances of space, would just send out their own DNA patterns to races who are doing cloning, who are doing genetic manipulation, who could possibly build them and you know recreate them on their own planet. That way, they wouldn't have to send anybody, but they'd still be making contact.
@@ -924,16 +933,28 @@ Hello, Art. I guess I just have two questions, and then I'll hang up and let you
 Absolutely, yes.
 
 [01:27:18] Caller 5 (Mark):  
-I was just wondering. I heard a couple weeks ago about one of your callers said that he had actually been in contact with extraterrestrials, and they said they prefer children because children have an open mind. And I was just wondering, you know, maybe
+I was just wondering. I heard a couple weeks ago about one of your callers said that he had actually been in contact with extraterrestrials, and they said they prefer children because children have an open mind. And I was just wondering, you know, maybe-
 
 [01:27:37] Art Bell:  
-Here's I think when I would answer that. Look, if we are undergoing some sort of conditioning process, and anytime you want to condition an entire population, as in the whole population of the world, or at least this country, you would absolutely concentrate on children. The link on our webpage right now says Disney site asks: Have aliens visited Earth? It's for children. It's got a little gray alien with kind of a little smile on its face. You tell me.
+Well, here's, I think, the way I would answer that. Look, if we are undergoing some sort of conditioning process,
+
+[01:27:45] Caller 5 (Mark):  
+Mm-hmm.
+
+[01:27:47] Art Bell:  
+And anytime you want to condition an entire population, as in the whole population of the world, or at least this country, you would absolutely concentrate on children. The link on our webpage right now says Disney site asks: Have aliens visited Earth? It's for children. It's got a little gray alien with kind of a little smile on its face.
+
+[01:28:05] Caller 5 (Mark):  
+Uh-huh.
+
+[01:28:06] Art Bell:  
+You tell me.
 
 [01:28:07] Caller 5 (Mark):  
 Okay, and well, the second question is for your guest. I am from Great Falls, Montana, and about a week or week and a half ago, I can't remember the exact date, but we had in the Great Falls Tribune, that's our paper here in Great Falls, we actually had some stories about cattle mutilations, and there were a couple photos in that paper. Now I don't know the exact website of the Great Falls Tribune, but I bet if you found a search engine for it, you could find, you know, the pictures, which would show because yeah, it is exactly as your guest said. Some of the jaw was missing, and some of the eyelids were missing, and just I don't know if you could. I don't have that address website, but
 
 [01:28:59] Art Bell:  
-As you point out, a search engine will bring it up.
+It would- as you point out, a search engine will bring it up, I'm sure.
 
 [01:29:01] Caller 5 (Mark):  
 Yeah, but what I wanted to ask your guest was, I'm in Great Falls, Montana, like I said, and we are home of Malmstrom Air Force Base, and lately in the past couple days there have been a lot of helicopter activity here, and it's been really late that I've been hearing choppers flying around. You know, I'm talking about 11 or 12 at night, and I just wanted to ask your guest: Do you think the government knows what's going on, and do you think they might be trying to catch whoever's doing this, or do you think there's some concern? I guess that's about it.

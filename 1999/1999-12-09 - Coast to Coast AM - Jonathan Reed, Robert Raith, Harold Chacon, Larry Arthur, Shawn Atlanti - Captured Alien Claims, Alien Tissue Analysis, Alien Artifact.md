@@ -116,10 +116,10 @@ Pardon me?
 You could have missed one day, not at risk of death.
 
 [00:35:06] Caller 1:  
-Ah, well, I will tell you something interesting. I've had three events like this. One was a water skiing accident. I dreamed, and many know about that. My family
+Ah, well, I will tell you something interesting. I've had three events like this. One was a water skiing accident. I dreamed, and many know about that. My family members-
 
 [00:35:14] Art Bell:  
-And and then it happened.
+And then it happened.
 
 [00:35:16] Caller 1:  
 Oh yes.
@@ -2095,7 +2095,13 @@ About the same size, and as soon as I got within, you know, my hand within about
 Potentially dangerous.
 
 [02:34:51] Jonathan Reed:  
-But I was not thinking clearly, and I picked it up and I looked at it and I thought, okay. So I just threw it right inside the thermal blanket, wrapped it up, and took it home. Now, one of the reasons that we previously didn't mention this was because I don't have that object. I do not any longer own or possess that.
+But I was not thinking clearly, and I picked it up and I looked at it and I thought, okay. So I just threw it right inside the thermal blanket, wrapped it up, and took it home. Now-
+
+[02:35:04] Art Bell:  
+All right.
+
+[02:35:04] Jonathan Reed:  
+One of the reasons that we previously didn't mention this was because I don't have that object. I do not any longer own or possess that.
 
 [02:35:15] Art Bell:  
 What happened? Is that one of the things that was stolen from your house?

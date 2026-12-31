@@ -159,10 +159,13 @@ Well, to tell you the truth, I don't remember exactly in the letter because I ge
 All right, well, then, the interview. What, in other words, what impressed you?
 
 [00:24:55] Budd Hopkins:  
-Right, well, the first thing that came up, and this was not something that John was essentially involved with. It just was, for him, almost marginal to other things, but it caught my eye. He described walking home one night on the streets of Brooklyn from a dinner and seeing this object, a very large light passing overhead and being extremely intrigued and wondering what this thing was, and then not seeing the thing emerge from the other side of a building and being the building and being unclear as to exactly what had happened, and finding himself very, very, very frightened, and he didn't know why. But there was a great deal of fear. He didn't know whether he ran home or what happened. But I recognize right away in cases like this when you have someone, and this our listeners could be paying particular attention here. If one has a fairly clear cut UFO sighting, and it doesn't seem to end in a very clear cut way, if you remember vividly how it begins as you're watching the object, but then it's unfolding and its disappearance and all, it's very unclear, and you are left with a great deal of terror and confusion. It may mean that you're simply not conscious
+Right, well, the first thing that came up, and this was not something that John was essentially involved with. It just was, for him, almost marginal to other things, but it caught my eye. He described walking home one night on the streets of Brooklyn from a dinner and seeing this object, a very large light passing overhead and being extremely intrigued and wondering what this thing was, and then not seeing the thing emerge from the other side of a building and being the building and being unclear as to exactly what had happened, and finding himself very, very, very frightened, and he didn't know why. But there was a great deal of fear. He didn't know whether he ran home or what happened. But I recognize right away in cases like this when you have someone, and this our listeners could be paying particular attention here. If one has a fairly clear cut UFO sighting, and it doesn't seem to end in a very clear cut way, if you remember vividly how it begins as you're watching the object, but then it's unfolding and its disappearance and all, it's very unclear.
 
-[00:26:14] Budd Hopkins:  
-Remembering consciously the rest of the experience. And when John told me this, he wasn't putting any particular weight to it.
+[00:26:09] Art Bell:  
+Hmm.
+
+[00:26:09] Budd Hopkins:  
+And you are left with a great deal of terror and confusion. It may mean that you're simply not remembering consciously the rest of the experience. And when John told me this, he wasn't putting any particular weight to it.
 
 [00:26:22] Art Bell:  
 May I stop you and ask you, do you think that that lack of remembrance or the foggy ending to it all is a product of something that they have caused to happen to the abductee or a simple protectionist mechanism of the abductee?
@@ -179,10 +182,10 @@ All right, John, what did you?
 [00:27:30] John Velez:  
 Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. I am never afraid on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe 45, 40 feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
 
-[00:28:10] Art Bell:  
-All right, what did you look Back up? What did you see exactly?
+[00:28:13] Art Bell:  
+All right, what did you- let's back up. What did you see exactly?
 
-[00:28:15] John Velez:  
+[00:28:16] John Velez:  
 Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't hurt your eyes to look at it. About oh god, maybe 30 feet long and 15 feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop across from me.
 
 [00:28:44] Art Bell:  
@@ -454,8 +457,8 @@ Oh, really?
 [00:53:54] Budd Hopkins:  
 True Story of the Brooklyn Bridge UFO Abductions. This is an extraordinarily important piece of evidence and it's been studied by a neurosurgeon and so forth. I did not - I have other sets of x-rays too. I did not let them have that material. I said you could have everything else but and so of course uh, I mean I don't have to give NOVA everything I have.
 
-[00:54:15] Art Bell:  
-No you don't know what i'm curious
+[00:54:16] Art Bell:  
+No, you don't. What- I'm curious.
 
 [00:54:17] Budd Hopkins:  
 I gave them everything that they wanted or everything that they could have wanted except those particular x-rays in several different cases.
@@ -595,11 +598,11 @@ Yes.
 [01:02:51] Budd Hopkins:  
 That is, of course, a problem. John was too uncritical, I believe, in fighting that at the time or doubting it or arguing it with it, and that of course gave rise to the idea that she had fooled him and so forth. I don't want to get into this because I think really you should have John on to explain his situation and defend himself. I've had two or three conversations with John in the past 24 hours. He is absolutely irate about the way he's been handled and the things that have been said about him by Donna Bassett, who has said some extraordinary things to me about John. For instance, she has said that he is a CIA agent who has devoted a lot of his time to mind control experiments.
 
-[01:03:39] Art Bell:  
+[01:03:44] Art Bell:  
 Oh, really?
 
-[01:03:44] Budd Hopkins:  
-There's of to mind-control experiments is, of course, absurd, and many other statements of the same sort. I would say that Donna Bassett's credibility is a very dubious quantity here. That does not let John off the hook, though, of having been perhaps less careful than he could have been in handling that but uh this is a new field a new area study John was um uh he's a very open and caring man and uh he trusted her and it turns out he shouldn't have
+[01:03:45] Budd Hopkins:  
+is, of course, absurd, and many other statements of the same sort. I would say that Donna Bassett's credibility is a very dubious quantity here. That does not let John off the hook, though, of having been perhaps less careful than he could have been in handling that but uh this is a new field a new area study John was um uh he's a very open and caring man and uh he trusted her and it turns out he shouldn't have
 
 [01:04:21] Art Bell:  
 Well, Budd, I guess I would ask you what cautions when you've got somebody like John, who we've got with us this morning. What cautions do you inject as you conduct an investigation that would catch something like John missed?
@@ -1484,11 +1487,8 @@ It's kind of like the hair on the back of my neck stands up when I follow Gordon
 [02:00:01] Charles Watson:  
 Well, you know, and I follow a lot of other predictors too, Jim Bertrand and Jack Peston, and other people that have these seismic windows and places and times in which earthquakes could happen. And Gordon came up with the four quake scenario one. And every time you know they start making that that box around the quote unquote ring of fire, I I you know my eyebrows stick up and I just look for it. I don't you know I I know the possibilities are there, and I know that it could happen. And so I just watch. And so that if it happens, it happens. If it doesn't, well, when's the next cycle going to start?
 
-[02:00:49] Art Bell:  
-Precisely.
-
-[02:00:51] Art Bell:  
-So you say you have come to become a believer in this window that's being talked about.
+[02:00:50] Art Bell:  
+Precisely. So you say you have come to become a believer in this window that's being talked about.
 
 [02:00:58] Charles Watson:  
 Oh yeah, definitely. There is a clear seismic window in which earthquakes occur, and it's just the likelihood of a quake happening. Doesn't mean that it's going to happen. It just means that the likelihood of a earthquake occurring during a certain period of time is there.
@@ -1689,16 +1689,19 @@ Yeah, for example, back in the '60s, the '50s and '50s when they were doing nucl
 Really?
 
 [02:11:27] Charles Watson:  
-Yeah. Oh, they're spectacular. I've seen some photos of that.
+Yeah. Oh, they're spectacular. I've seen some photographs.
 
 [02:11:30] Art Bell:  
 Oh, really?
 
-[02:11:31] Art Bell:  
-The reason I asked about that is because you see, that's not far from where they plan on storing all this nuclear waste for the next gazillion million years. Well,
+[02:11:31] Charles Watson:  
+Yeah.
 
-[02:11:38] Charles Watson:  
-You could say, well, they've you know got the faults move, and so therefore they're stabilized.
+[02:11:32] Art Bell:  
+The reason I asked about that is because you see, that's not far from where they plan on storing all this nuclear waste for the next gazillion million years.
+
+[02:11:39] Charles Watson:  
+Well, you could say, well, they've you know got the faults move, and so therefore they're stabilized.
 
 [02:11:44] Art Bell:  
 Would you say that?
@@ -1764,19 +1767,19 @@ Subsidence is where the ground sinks, or just kind of falls. You know, like if y
 It's going to sounds like sounds like a different way to phrase my nightmare to me.
 
 [02:15:18] Charles Watson:  
-Well, you're actually a crack opening up, and then you know that you could fall into.
+Well, you're actually a crack opening up, and then you know that you could fall into. Now, Nevada has those kind of quakes.
 
-[02:15:23] Art Bell:  
-Now, Nevada has those kind of cliffs.
+[02:15:25] Art Bell:  
+It does?
 
-[02:15:24] Charles Watson:  
-Yeah, yeah, the Dixie Valley cliff.
+[02:15:26] Charles Watson:  
+Yeah! The Dixie Valley quake back in
 
 [02:15:28] Art Bell:  
-Oh, sixty-four.
+Oh, gee.
 
-[02:15:28] Charles Watson:  
-You can go over there to the resort over there in Death Valley and look at the fault scar that's fairly prominent.
+[02:15:29] Charles Watson:  
+'54. You can go over there to the resort over there in Death Valley and look at the fault scarp that's fairly prominent.
 
 [02:15:36] Art Bell:  
 I'm right next to Death Valley.
@@ -2061,7 +2064,13 @@ Yeah, yeah. And so what's been concerning scientists at the Napa quake is that t
 So, all right, here's another one for you, and then back to Tom. To your guest: Do you have any information on the Hayward Fault in Northern California? It's supposedly overdue for a big one. This comes from Mark listening to KSFO, which happens to be in San Francisco, so you see the reason for the concern.
 
 [02:37:50] Charles Watson:  
-Oh well, I'm from the San Francisco area originally. I'm from a little town called Arimbo over the Berkeley Hills. All the KSFO people down there. I attended a conference down there last February, February '95, on the implications of a 7.2 earthquake on the Northern Hayward Fault, which is from Richmond down to Hayward. Yes, and it was devastating. I mean, they were. I mean, there was a guy that that just captured my attention when he went from slide to slide to slide. That said, this building will come down. This building will come down. This building will come down, and on and on and on it went. The landslides, the liquefaction, which is when the ground shakes, like it turns to like quicksand, and it drops. It loses its supporting strength, and things sink into it. The Oakland Bayfront is full of that. They saw that in the Embarcadero Freeway that that collapsed. That was the main reason. It was poorly founded in Baynes, and a lot of there'll be a lot of damage if that quake happens. Now, hopefully, they'll get some designer quakes, and that's what we call as magnitude five, five and a half, you know, upper five that will get people alert and ready, you know, before the big one hits.
+Oh well, I'm from the San Francisco area originally. I'm from a little town called Orinda over the Berkeley Hills.
+
+[02:37:56] Art Bell:  
+Hmm.
+
+[02:37:56] Charles Watson:  
+For all the KSFO people down there. I attended a conference down there last February, February '95, on the implications of a 7.2 earthquake on the Northern Hayward Fault, which is from Richmond down to Hayward. Yes, and it was devastating. I mean, they were. I mean, there was a guy that that just captured my attention when he went from slide to slide to slide. That said, this building will come down. This building will come down. This building will come down, and on and on and on it went. The landslides, the liquefaction, which is when the ground shakes, like it turns to like quicksand, and it drops. It loses its supporting strength, and things sink into it. The Oakland Bayfront is full of that. They saw that in the Embarcadero Freeway that that collapsed. That was the main reason. It was poorly founded in Baynes, and a lot of there'll be a lot of damage if that quake happens. Now, hopefully, they'll get some designer quakes, and that's what we call as magnitude five, five and a half, you know, upper five that will get people alert and ready, you know, before the big one hits.
 
 [02:39:10] Art Bell:  
 What's the state of the art? Aside from people like Gordon, I know there are a lot of ongoing experiments in California in trying to predict earthquakes. And every now and then, you will hear a prediction made by a scientist or somebody of your caliber that has been made as a result of measurements that have been taken. And probably their hit rate is about as good as Gordon's. It seems like, but they're doing it from a scientific, purely scientific point of view. What's the state of the art? Are we going to eventually be able to predict earthquakes?

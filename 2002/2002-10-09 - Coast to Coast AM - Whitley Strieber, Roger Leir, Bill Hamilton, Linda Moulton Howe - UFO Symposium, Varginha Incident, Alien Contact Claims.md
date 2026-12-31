@@ -44,13 +44,13 @@ Well, another thing too that I picked up on the evening news tonight, just befor
 What do you mean?
 
 [00:25:49] Caller 1:  
-They want to use it against the.
+So that if they want to use it against the Russians-
 
 [00:25:50] Art Bell:  
 What do you mean? Florida doesn't have any wheat. Did you say wheat?
 
 [00:25:53] Caller 1:  
-Well, down south.
+Well, down in South Florida, we ha-
 
 [00:25:54] Art Bell:  
 Did you say wheat or weak?
@@ -65,16 +65,16 @@ As in wheat that grows.
 As in wheat that grows.
 
 [00:26:03] Art Bell:  
-Okay, I see.
+Oh, okay, I see.
 
 [00:26:03] Caller 1:  
-Out in the Midwest.
+Like you have out in the Midwest.
 
 [00:26:04] Art Bell:  
-Yeah, Florida wouldn't be a good place to do that.
+Yeah, Florida wouldn't be a good place to do that, no.
 
 [00:26:06] Caller 1:  
-No, no, no, no. The sugar cane's the only thing they got down here.
+No, no, no. Well, the sugar cane's the only thing they got down here.
 
 [00:26:09] Art Bell:  
 Yeah.
@@ -131,16 +131,22 @@ I wonder how long it took to deploy that system.
 Well, that's a permanent system, but, Art, look, with wireless technology today, they could throw to an impromptu system.
 
 [00:28:14] Art Bell:  
-Yeah, I don't disagree. I don't disagree. You're right.
+Yeah, I don't disagree.
+
+[00:28:15] Caller 2:  
+Mobile, even.
+
+[00:28:16] Art Bell:  
+I don't disagree. You're right. So-
 
 [00:28:18] Caller 2:  
-So here's the thing I think about. You know, the anti-gun.
+You know, here's the thing I think about. You know, the anti-gun crowd-
 
 [00:28:21] Art Bell:  
 Wait a minute. Wait a minute. Wait a minute. South Central L.A. is a very specific geographic area, and so far this evil doer, this killer, has hit in the D.C. area, in Maryland, in Virginia. I mean, that's an awfully wide geographic area. In other words, I see where you're coming from. The technology sounds very interesting, but this is a much bigger geographic area than just South Central L.A.
 
 [00:28:46] Caller 2:  
-That's why a wireless mobile system could kind of follow him around, and of you know, the manpower would cost more than the-
+That's why a wireless mobile system could kind of follow him around, and of you know, the manpower would cost more than the equipment.
 
 [00:28:53] Art Bell:  
 Yeah, but that that implies that you would know where he would be going, right?
@@ -152,7 +158,7 @@ Yeah, but he's staying in these relatively small areas. I mean, you know, to spr
 Washington D.C., Virginia, Maryland-that's big area, sir.
 
 [00:29:06] Caller 2:  
-Yeah, but still, at the same time, it's better than waiting.
+Yeah, but still, at the same time, it's better than waiting for this guy to make a mistake.
 
 [00:29:09] Art Bell:  
 I think your idea. I think your idea is really class A, and I think that any FBI agent who yawned at that one was out of his nut. But I don't know.
@@ -161,10 +167,10 @@ I think your idea. I think your idea is really class A, and I think that any FBI
 Well, Art, what I question is the anti-gun crowd are jumping up and down because this guy's going nuts. I wonder if they even want to catch him. You know, they want to push the anti-gun agenda on the American public.
 
 [00:29:33] Art Bell:  
-No,
+No, they want to catch him.
 
 [00:29:33] Caller 2:  
-They're- why not let this guy just go nuts so that they can't?
+And why not let this guy just go nuts so that they can?
 
 [00:29:36] Art Bell:  
 No, I don't. I don't buy into that. I'm very pro-gun, but I don't buy into that.
@@ -1642,8 +1648,11 @@ Okay,
 [02:08:19] Bill Hamilton:  
 And here's what he says. For so long, I accepted the classical mechanisms that Darwinian and neo-Darwinian theory provide, together with other genetic population dynamics data, and extended my science into their accepted belief system, the one that leaps from microevolutionary changes that result in speciation to the dogma of the common ancestor, which links the evolutionary path dated of the earliest bacteria to the human. I laughed with my fellow theorists at the creationist misinterpretation that inanimate rock gradually yields life. I relegated the creationist belief system to fanaticism, and the Darwinian belief system as science and truth. Frankly, my training for Project Aquarius and the J-Rod extraterrestrial biological entity did nothing but enhance those beliefs. As our future plays itself out within the conditions I have read, the genetic divergence which caused the difference between we now and us, the J-Rod species later, fit well within the same mechanism posited for our gradual development from a pre-hominid to the modern humans we see today, the interrelations with the Neanderthals and our current body shape also promoted me along the trail of.
 
-[02:09:56] Art Bell:  
-We lost him. You know, we lost. Are you there, Bill?
+[02:09:56] Whitley Strieber:  
+We lost him.
+
+[02:09:57] Art Bell:  
+Yeah, we lost- Are you there, Bill?
 
 [02:09:58] Bill Hamilton:  
 Yeah.

@@ -317,7 +317,13 @@ On him, he said that he said like this. They are doing this to many people, but 
 And in the wake of Spielberg's Taken, 20 hours on television, that was definitely setting the tone of a sort of sweet, an innocent genetic experiment on the earth. The experiment experience here at the Campo Grande area in Brazil makes you wonder about these tall humanoid beings, the blonds and the red hairs that have long been reported in South America and Peru, as almost as if they watch and they monitor and they interact, they interfere in some cases, but it is as if they are not going to change events if humans are in some way moving along on a timeline, and that is always something that has bothered people in the human abduction syndrome. I've heard that so many times. Why don't they stop it if they can see the future?
 
 [00:28:45] Art Bell:  
-It was a good question. One I would have asked too. Now, something I can imagine might be so, which sent a little chill down my spine, is biological warfare has already begun. Right. You know, I've thought about that, Linda.
+It was a good question. One I would have asked too. Now, something I can imagine might be so, which sent a little chill down my spine, is biological warfare has already begun.
+
+[00:28:55] Linda Moulton Howe:  
+Right.
+
+[00:28:55] Art Bell:  
+You know, I've thought about that, Linda.
 
 [00:28:57] Linda Moulton Howe:  
 Me too.
@@ -425,7 +431,13 @@ Almost rules. In other words, only so much intervention is possible. Preventing 
 Well, I tell you, I am going to miss you so much, and that voice that cracks the night with the thunder. And, Art, thank you for the time with you, and I hope that I can keep doing reports on Coast and Dreamland Online.
 
 [00:40:46] Art Bell:  
-Well, I'll be back from time. If they invite me, I'll be back from time to time to fill in. All right. So perhaps again we meet on the air. Linda, good night.
+Well, I'll be back from time. If they invite me, I'll be back from time to time to fill in.
+
+[00:40:50] Linda Moulton Howe:  
+All right.
+
+[00:40:50] Art Bell:  
+So perhaps again we meet on the air. Linda, good night.
 
 [00:40:53] Linda Moulton Howe:  
 Thank you. Merry Christmas.
@@ -749,7 +761,13 @@ But still, the question is, how afraid should we be of what's coming? Biological
 I don't know if it's fear so much as looking at it as being yes, it is fearsome, but I think I'd also look at it as a learning period because I think that no time in history are we facing, you know. Of course, they talk about the Black Plague, you know, and all the other things that we've had happen in the Holocaust. But I think we're facing, you know, it's strange because how?
 
 [01:06:14] Art Bell:  
-I tell you what, hon, back away from your phone just a little because now I'm getting a popping sound. This is not the greatest phone.
+I tell you what, hon, back away from your phone just a little because now I'm getting a popping sound.
+
+[01:06:17] Sylvia Browne:  
+Okay.
+
+[01:06:17] Art Bell:  
+This is not the greatest phone.
 
 [01:06:19] Sylvia Browne:  
 No.
@@ -1298,10 +1316,10 @@ Oh, absolutely.
 Huh.
 
 [01:43:50] Sylvia Browne:  
-I believe that God's an equal opportunity employer. He doesn't give us one chance,
+I believe that God's an equal opportunity employer. He doesn't give us one chance to be-
 
 [01:43:54] Art Bell:  
-Sylvia. So we come back again and again.
+So we come back again and again.
 
 [01:43:56] Sylvia Browne:  
 Yeah, but I think that we're coming to a time when people. I have never, except in the last maybe 10, 12 years, seen so many people. That was another thing that started.
@@ -1595,10 +1613,10 @@ You explain exactly how you get a hold of your spirit guides, what they look lik
 What will your spirit guide look like?
 
 [02:06:59] Sylvia Browne:  
-They look like we do. I mean, mine is sort of Aztec looking. Yours is a dark-haired male with curly hair. I mean, we all have guides, and the chances of you and I being a guide to someone is about 100%. We do a roundabout. Huh.
+They look like we do. I mean, mine is sort of Aztec looking. Yours is a dark-haired male with curly hair. I mean, we all have guides, and the chances of you and I being a guide to someone is about 100%. We do a roundabout.
 
-[02:07:17] Art Bell:  
-So they put us to work.
+[02:07:16] Art Bell:  
+Huh. So they put us to work.
 
 [02:07:19] Sylvia Browne:  
 Well, they sort of protect us, you know, along with our angels. They sort of protect us, and they're there. I love what Ruth Montgomery said. She said they were sort of the nudging spirits along the way. That's why you get these sort of mysterious ticker tape messages. Put your seatbelt on, which you should do anyway. Don't go down to this place, and then find out it was an accident, or call someone and find out that they were sick. I mean, we think everything is coincidence. It's not coincidence. We get messages from our guides all the time, and we just think it's our own mind.
@@ -1820,7 +1838,7 @@ You don't have to be psychic to see it. It's here in Nevada. It's in Idaho.
 Yeah, they're kind of like little. I don't want to call them Taliban, but they're sort of like these little dissenting groups that are holed up places.
 
 [02:14:16] Art Bell:  
-No, not telephone. Okay. Also, how to contact you? He wanted to know how to contact you.
+No, not Taliban. Okay. Also, how to contact you? He wanted to know how to contact you.
 
 [02:14:23] Sylvia Browne:  
 Oh, you can just get on `sylvia.org`. I mean, that's as simple as it is. `sylvia.org` is my website. You can find out all the information about me.
@@ -2570,25 +2588,37 @@ That's right.
 Wildcard line, you're on the air with Sylvia Browne. Not a lot of time. Hi there.
 
 [02:41:03] Caller 13:  
-All right, Sylvia. Good morning. I just wanted to ask quickly. I'm a remote viewing student. I'm a student of Ed Dames, as a matter of fact.
+Art, Sylvia. Good morning. I just wanted to ask quickly. I'm a remote viewing student. I'm a student of Ed Dames, as a matter of fact.
 
 [02:41:11] Art Bell:  
 Okay.
 
 [02:41:12] Caller 13:  
-And I wanted to ask Sylvia how she feels because this is what I'm going to do with remote viewing. I plan to use it for personal gain. Use remote viewing to find winners and horse races and stuff like that. Wanted to ask her how she feels about using skills like these for personal gain.
+And I wanted to ask Sylvia how she feels because this is what I'm going to do with remote viewing. I plan to use it for personal gain. Use remote viewing to find winners in horse races and stuff like that.
+
+[02:41:23] Art Bell:  
+Uh-huh.
+
+[02:41:23] Caller 13:  
+Wanted to ask her how she feels about using skills like these for personal gain.
 
 [02:41:28] Art Bell:  
-Good, good, up here. Fine, it's a good straight out question.
+Good, good, good.
+
+[02:41:28] Caller 13:  
+And I'll listen off the air.
+
+[02:41:29] Art Bell:  
+Fine, it's a good straight out question.
 
 [02:41:31] Sylvia Browne:  
 I'm not, you know, I don't think it's wrong, but I always have felt that it's never been for us. I've always felt because if that was the case, we'd all go and win the lottery and all that. If you're going to do it that way, then make sure that you give that you parcel it out to other people because-
 
 [02:41:49] Art Bell:  
-Well, how do we know that some of the people win the lottery haven't done it that way?
+Well, how do we know that some of the people win the lotto haven't done it that way? We-
 
 [02:41:54] Sylvia Browne:  
-We probably have, but what I've always said to them: if you do do it, for God's sake, it's seed money. What you get, you've got to also give out.
+They probably have, but what I've always said to them: if you do do it, for God's sake, it's seed money. What you get, you've got to also give out.
 
 [02:42:03] Art Bell:  
 So, in other words, you've got to give back. If you're really able,

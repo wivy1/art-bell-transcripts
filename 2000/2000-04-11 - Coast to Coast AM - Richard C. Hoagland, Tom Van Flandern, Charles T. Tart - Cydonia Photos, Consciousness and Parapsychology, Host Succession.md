@@ -2360,10 +2360,10 @@ All right. What is your email address?
 `cttart@ucdavis.edu`. Okay, not just Charles Tart, but CTTart at `ucdavis.edu`.
 
 [03:29:36] Art Bell:  
-Boy, we've got to get a way to get these things simpler. And we will eventually. The net will mature. Right, your books, and you're very prolific writer. Very. How many do you have actually, only?
+Boy, we've got to get a way to get these things simpler. And we will eventually. The net will mature. All right, your books, and you're very prolific writer. Very. How many do you have actually, altogether?
 
 [03:29:54] Charles T. Tart:  
-I think it's 12 or 13 now.
+Well, I think it's 12 or 13 now.
 
 [03:29:56] Art Bell:  
 12 or 13 books. If you were to say, here's the first book you ought to read from me, what would it be?

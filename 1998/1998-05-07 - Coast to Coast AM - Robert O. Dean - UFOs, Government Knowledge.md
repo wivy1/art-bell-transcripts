@@ -3383,7 +3383,19 @@ That's okay. Australia, Melbourne. Sorry, Victoria, Australia has experienced a 
 Well, it is not rare here, but we have had more tornadoes this year than any year in my living memory.
 
 [03:29:02] Caller 18 (Ross Dowe):  
-Yes, we normally get cyclones, which come off the ocean, which is up north. Now, Victoria is down the south part of Australia. A little place called Wonthaggi has had a little visit and was ripped up by a small tornado, which is a bit of an eye-opener for us, and we've got another little matter to ask you, but Art is that there's been recent reports about the Leonid meteor storm turning up on the 17th of November.
+Yes, we normally get cyclones, which come off the ocean, which is up north. Now, Victoria is down the south part of Australia. A little place called Wonthaggi has had a little visit and was ripped up by a small tornado,
+
+[03:29:17] Art Bell:  
+Boy.
+
+[03:29:17] Caller 18 (Ross Dowe):  
+Which is a bit of an eye-opener for us, and we've got another little matter to ask you, but Art is that there's been recent reports about the Leonid meteor storm turning up in-
+
+[03:29:30] Art Bell:  
+Oh.
+
+[03:29:30] Caller 18 (Ross Dowe):  
+On the 17th of November.
 
 [03:29:31] Art Bell:  
 Oh yes, it's going to be the biggest meteor storm in 33 years, or maybe even longer.

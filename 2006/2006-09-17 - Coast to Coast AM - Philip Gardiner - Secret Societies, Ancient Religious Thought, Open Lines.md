@@ -427,7 +427,13 @@ Vengeance.
 Okay.
 
 [00:47:22] Philip Gardiner:  
-And they began in the middle in the medieval period, much like the Templars and the Knights of Saint John, etc. And it was said that they erupted again during the Second World War, and that Hitler used them as henchmen to do all kinds of things. And what they did were supposedly do judgments out in the woods in the middle of the night, etc. And they had a judge who was like the Grand Master. And what I wanted to know was, did they still exist? And because if they existed in the Second World War, who's to say that they no longer exist now.
+And they began in the middle in the medieval period, much like the Templars and the Knights of Saint John, etc. And it was said that they erupted again during the Second World War, and that Hitler used them as henchmen to do all kinds of things. And what they did were supposedly do judgments out in the woods in the middle of the night, etc. And they had a judge who was like the Grand Master. And what I wanted to know was, did they still exist? And -
+
+[00:47:55] Art Bell:  
+Mm-hmm.
+
+[00:47:56] Philip Gardiner:  
+Because if they existed in the Second World War, who's to say that they no longer exist now.
 
 [00:48:01] Art Bell:  
 That's right.
@@ -586,7 +592,19 @@ Well, that's terribly disappointing.
 I know.
 
 [00:59:14] Art Bell:  
-It is. It really is disappointing. There must be something more to it. I mean, with all of the, I mean, doing a talk show of the sort that I do, Philip, you can well imagine I've been accused of being all sorts of things, and you know, and belonging to all of these groups, and I've sort of stopped denying it because there's no point. If you deny it, then there's all the more reason to believe that you know Art Bell really does belong to these things. I don't, but that's it. I believe it's just an old boys' network, huh?
+It is. It really is disappointing. There must be something more to it. I mean, with all of the, I mean, doing a talk show of the sort that I do, Philip, you can well imagine I've been accused of being all sorts of things, and you know, and belonging to all of these groups, and I've sort of stopped denying it because there's no point. If you deny it, then there's all the more reason to believe that -
+
+[00:59:38] Philip Gardiner:  
+Yeah.
+
+[00:59:38] Art Bell:  
+You know, Art Bell really does belong to these things. I don't. But that's it, huh?
+
+[00:59:44] Philip Gardiner:  
+I believe you.
+
+[00:59:44] Art Bell:  
+I mean, it's just an old boys' network, huh?
 
 [00:59:47] Philip Gardiner:  
 Well, on that level, yeah. But you know, some of these guys are multi-millionaires, so yeah, you know, work out for yourself whether it's right that people in there, multi-millionaires, are discussing things with people who then turn out to be politicians later on in life?
@@ -985,7 +1003,13 @@ I don't have his name. It just - it's the Gnostics website, `www.gnostics.com`.
 Okay. All right. Well, you've absolutely given me - and I think the audience - something to think about here, particularly with this quantum entanglement. You know, that may be exactly what it is.
 
 [01:37:27] Philip Gardiner:  
-Yeah. It's a fusion, isn't it? You know, that's what we're talking about.
+Yeah. Well, it's a -
+
+[01:37:28] Art Bell:  
+Apparently he -
+
+[01:37:28] Philip Gardiner:  
+Point of fusion, isn't it? You know, that's what we're talking about.
 
 [01:37:32] Art Bell:  
 Yes, and it may explain a very great deal of, as you point out, the paranormal, ghosts that people see, beings that sort of come and go, and have the ability to do things that any normal mammal, for example, ought not do. For well, Bigfoot is a good example that they're seen and then they're not seen; they just suddenly disappear. Craft in the air that are seen and then suddenly disappear. All these things, Philip, that may be from elsewhere, just cannot be explained in any other way. This may be one way to explain them. I wrote a book myself that tried to put all of this together. It never quite got to quantum entanglement, but that was a year when quantum entanglement really had not yet been discussed.
@@ -1069,7 +1093,7 @@ Well, they might be aliens, but they tell me they're angels. They say they have 
 Huh.
 
 [01:43:58] Caller 10 (Ronnie):  
-And they're from the bottom star in the constellation at the top of the Pleiades. And I did look at the Pleiades constellation, and I pointed to each star, and the one that and they are as tall as a door.
+And they're from the bottom star in the constellation at the top of the Pleiades. And I did look at the Pleiades constellation, and I pointed to each star, and the one that - and they are as tall as a door. And when I point-
 
 [01:44:16] Art Bell:  
 Okay, let's try this. What questions did you ask that they answered? And -
@@ -1309,7 +1333,13 @@ And you - you will be drawn to them. Okay, so that does happen. It doesn't happe
 Yeah, that's a - yeah, perfect description, Chris. That's exactly what I experienced.
 
 [02:04:26] Caller 13 (Chris):  
-Well, okay, well, people who have out-of-body experiences are prone to having a kundalini experience if they choose to pursue it. When I teach, you know, I encourage people to have out-of-body experiences, and there are certain techniques that you can use to get yourself out of body as well. But with the kundalini and public safety issues, if you're doing drugs or if you're experimenting with the kundalini and not knowing what you're doing, you can really, really get yourself in a lot of trouble very quickly. It has
+Well, okay, well, people who have out-of-body experiences are prone to having a kundalini experience if they choose to pursue it. When I teach, you know, I encourage people to have out-of-body experiences, and there are certain techniques that you can use to get yourself out of body as well. But with the kundalini and public safety issues, if you're doing drugs or if you're experimenting with the kundalini and not knowing what you're doing, you -
+
+[02:04:55] Art Bell:  
+Mm-hmm.
+
+[02:04:55] Caller 13 (Chris):  
+Can really, really get yourself in a lot of trouble very quickly. It has -
 
 [02:05:00] Art Bell:  
 Chris, I wonder how many head-on collisions have been the result of kundalini experiences.

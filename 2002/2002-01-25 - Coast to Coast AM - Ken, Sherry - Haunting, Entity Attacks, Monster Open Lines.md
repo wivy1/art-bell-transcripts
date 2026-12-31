@@ -288,13 +288,16 @@ All right, now, Ken, it's not that I doubt what you're saying,
 Right?
 
 [00:26:18] Art Bell:  
-But if you would be willing to put Sherry on for a moment, this might be a time when she should describe what happened to her. Okay. Is it?
+But if you would be willing to put Sherry on for a moment, this might be a time when she should describe what happened to her.
+
+[00:26:25] Ken:  
+Okay.
+
+[00:26:26] Art Bell:  
+Is it- if she's willing.
 
 [00:26:27] Ken:  
-She's willing.
-
-[00:26:29] Ken:  
-Here she is.
+Hold on a second here. Here she is.
 
 [00:26:30] Art Bell:  
 Okay.
@@ -1765,7 +1768,10 @@ Tomorrow.
 From South Pole to the North Pole.
 
 [01:32:58] Art Bell:  
-Do you mean? Now wait a minute. Do you mean tomorrow, as in today after midnight today, or do you mean tomorrow tomorrow after midnight?
+Do you mean? Now wait a minute. Do you mean tomorrow, as in today after midnight today, or do you mean tomorrow tomorrow?
+
+[01:33:05] Caller 4 (Dan):  
+Yeah, after midnight.
 
 [01:33:06] Art Bell:  
 So this day then.
@@ -2217,7 +2223,10 @@ Hi, Art.
 [01:51:25] Art Bell:  
 How you doing?
 
-[01:51:26] Caller 8 (Jay):  
+[01:51:25] Caller 8 (Jay):  
+Hear me?
+
+[01:51:26] Art Bell:  
 Yeah, I hear you fine.
 
 [01:51:27] Caller 8 (Jay):  
@@ -2230,10 +2239,10 @@ You're in Ohio, huh?
 Yeah, I'm. I live in Akron.
 
 [01:51:32] Art Bell:  
-Yes, sir.
+Yes, sir. What-
 
 [01:51:33] Caller 8 (Jay):  
-Listening to you on WTAM.
+I'm listening to you on WTAM.
 
 [01:51:35] Art Bell:  
 What happened to you?

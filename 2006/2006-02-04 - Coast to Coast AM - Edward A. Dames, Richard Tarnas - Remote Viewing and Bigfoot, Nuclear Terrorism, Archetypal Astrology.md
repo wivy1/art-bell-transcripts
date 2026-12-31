@@ -1043,7 +1043,13 @@ Or you know the work that he did even as a biographer of D. H. Lawrence when he 
 Well, Richard, what made him effective on this program was that he was so damn passionate about the whole thing. He it had passed that bar. It was obvious that he believed there was a real phenomena going on here. I mean, it came through loud and clear. So that made him a real hit with radio audiences for good cause.
 
 [01:12:27] Richard Tarnas:  
-Yep. Well, in the - I think, let's see, the reason I brought up John was that both John Mack and I were convinced that the belief that is so you know widespread in the modern scientific community, that human consciousness is the only consciousness around is a delusion, and that it's and that in fact we- that there is a- and in forms of intelligence that transcend the human that are around the human that the cosmos itself seems to be informed by it and an intelligence and the form it took for him was especially through the conviction of the existence of extraterrestrial intelligence. But he also was you know very much into the research that I was doing as well. We often discussed his you know birth chart and transits and the other astrological research that I've been doing.
+Yep. Well, in the - I think, let's see, the reason I brought up John was that both John Mack and I were convinced that the belief that is so you know widespread in the modern scientific community, that human consciousness is the only consciousness around is a delusion, and that it's and that in fact we- that there is a- and in forms of intelligence that transcend the human that are around the human that the cosmos itself seems to be informed by it and an intelligence and the form it took for him was especially through the conviction of the existence of extraterrestrial intelligence. But he also was you know very much into the research that I was doing as well. We often discussed his you know birth chart and transits and the other astrological -
+
+[01:13:30] Art Bell:  
+Uh-huh.
+
+[01:13:31] Richard Tarnas:  
+Research that I'd been doing.
 
 [01:13:33] Art Bell:  
 Was he able to convince you that there was an extraterrestrial presence, and that is what was being experienced? Did you become convinced of that yourself?
@@ -1457,13 +1463,19 @@ Hello, this is Jim. I'm calling from Cedar Falls, Iowa. Art, how are you today?
 I'm all right, Jim.
 
 [01:53:23] Caller 1 (Jim):  
-Richard and I say today because it's. I agree. This is the only time of day when you could- I'm having this kind of conversation. I'm awed by the fact that we are having such intelligence in a in human conversation on a large media, considering all that we've gone through in the last few years. And the zeitgeist is such a prominent part of the way I think about the way we humans interact. And, Art, I was actually privy. I was not part of. I was certainly part of the listening and the perhaps influencing audience when you were going through those
+Richard and I say today because it's. I agree. This is the only time of day when you could- I'm having this kind of conversation. I'm awed by the fact that we are having such intelligence in a in human conversation on a large media, considering all that we've gone through in the last few years. And the zeitgeist is such a prominent part of the way I think about the way we humans interact. And, Art, I was actually privy. I was not part of. I was certainly part of the listening and the perhaps influencing audience when you were going through those ... events.
 
 [01:54:04] Art Bell:  
 You heard it then? You heard -
 
 [01:54:05] Caller 1 (Jim):  
-Oh, oh, amazing. No, I believe that's true, and I you know we describe I'm kind of a functionalist in the way we think about God and how we describe God. And I believe that that collective human spirit and the zeitgeist, Richard. I think you've quite intelligently articulated this on the air, and I'm just you know proud to have people talking about this in an intelligent fashion.
+Oh, oh, amazing. No -
+
+[01:54:07] Art Bell:  
+Yeah.
+
+[01:54:07] Caller 1 (Jim):  
+I believe that's true, and I you know we describe I'm kind of a functionalist in the way we think about God and how we describe God. And I believe that that collective human spirit and the zeitgeist, Richard. I think you've quite intelligently articulated this on the air, and I'm just you know proud to have people talking about this in an intelligent fashion.
 
 [01:54:31] Art Bell:  
 All right, well, do you have an actual question?
@@ -2042,7 +2054,7 @@ Split or a kind of blend.
 West of the Rockies. You're on the air with Richard Tarnas. Hello.
 
 [02:24:50] Caller 11:  
-Well, good evening. It's such a pleasure to speak with both of you. I'm a long-time listener, but a first-time caller. I'm also a professional certified astrologer through the American Federation of Astrologers and the Association of Great Britain Astrologers, and I cannot wait to read Doctor's book. Two points and a short, brief question.
+Well, good evening. It's such a pleasure to speak with both of you. I'm a long-time listener, but a first-time caller. I'm also a professional certified astrologer through the American Federation of Astrologers and the Association of Great Britain Astrologers, and I cannot wait to read Doctor's book. Two points and a short, brief question. First of all -
 
 [02:25:12] Art Bell:  
 We're coming to the end of the show, so real quickly.

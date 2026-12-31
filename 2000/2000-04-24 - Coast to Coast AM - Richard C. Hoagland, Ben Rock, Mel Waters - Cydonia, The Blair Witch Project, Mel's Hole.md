@@ -194,7 +194,13 @@ Yes, it was. It was perfectly round.
 And you're saying it was 9 feet in diameter?
 
 [00:07:11] Mel Waters:  
-The diameter of was 9 feet, and what I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems. You know, people falling into it, kids falling into it, whatever you know. I was.
+The diameter of was 9 feet, and-
+
+[00:07:14] Art Bell:  
+Wow.
+
+[00:07:14] Mel Waters:  
+What I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems. You know, people falling into it, kids falling into it, whatever you know. I was.
 
 [00:07:32] Art Bell:  
 Oh yeah, you'd be charged with a crime or something.

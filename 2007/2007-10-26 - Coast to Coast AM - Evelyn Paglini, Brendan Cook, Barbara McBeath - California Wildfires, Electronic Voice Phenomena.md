@@ -488,7 +488,10 @@ And he didn't want any copycats, and there were.
 Yeah, and there were. Nevertheless, I thought they were very sensitive to it and did a very good job of covering it in the way they did. Shane in Texas, somewhere in Texas, in a truck. You're on with Dr. Paglini.
 
 [00:35:39] Caller 7 (Shane):  
-Greetings, Art, Dr. Paglini. I'm beside myself with joy for the opportunity. I'm a truck driver going through East Texas. Thank you.
+Greetings, Art, Dr. Paglini. I'm beside myself with joy for the opportunity. I'm a truck driver going through East Texas.
+
+[00:35:49] Art Bell:  
+Thank you.
 
 [00:35:50] Caller 7 (Shane):  
 Okay, I believe that creation is an ongoing event, and beginning of creation is thought, and I believe very much in the power of positive thinking, and I would like to know, Doctor Paglini, what do you have to say about that as it relates to the year 2012?
@@ -602,10 +605,7 @@ Well, thank you.
 We had almost had a show set up, and then that occurred. And I am sorry for your loss.
 
 [00:45:43] Brendan Cook:  
-Thank you.
-
-[00:45:44] Art Bell:  
-Thank you.
+Thank you. Thank you.
 
 [00:45:46] Barbara McBeath:  
 He's also had a birth.
@@ -615,6 +615,9 @@ Well, the cycle of life, huh?
 
 [00:45:50] Barbara McBeath:  
 Yes.
+
+[00:45:51] Brendan Cook:  
+Yeah.
 
 [00:45:54] Art Bell:  
 What we're going to hear tonight is going to be sort of, I guess, a compilation of a few new things and some of the best of the last what, couple of years, several years.
@@ -1796,10 +1799,10 @@ Oh yes.
 Aren't you worried that one day that's going to come to bite you right in the butt?
 
 [01:36:49] Brendan Cook:  
-Well,
+Uh.
 
-[01:36:51] Barbara McBeath:  
-I've been involved with this all my life, and I've never been harmed by it. So,
+[01:36:50] Barbara McBeath:  
+Well, I've been involved with this all my life, and I've never been harmed by it. So,
 
 [01:36:56] Art Bell:  
 Yet,
@@ -1829,13 +1832,13 @@ You know, and your own fear can cause you to hurt yourself.
 Yeah, I suppose, but again, how could you be sure, except for the length of time that you've been doing these recordings, that something like "I'll kill you, bastards" wouldn't manifest itself in one of you? I don't know, taking a bad fall. No way to know. All right, folks. EVP. Barbara's here. Brendan's here. We've got lots more. We'll be right back from the high desert and the great American Southwest. Good morning, everybody. I am Art Bell, filling in for George Noory this Friday night, Saturday morning. We're doing EVP. That's electronic voice phenomenon. Now you tell me what you think it is. And in addition to that, if you'd like to pass along a ghost story in email, I may well read it. Come Ghost to Ghost this Halloween. Simply put it down in a way that I can read on the air and send it to `artbell@mindspring.com` or `artbell@aol.com`. Ghost to Ghost this year, unscreened ghost stories. We'll be right back. I wonder if you two, during the collection of these EVPs, have ever felt oh, for example, intense cold. A lot of times when there's a spirit around, it seems like it's accompanied by the feeling of intense cold, or maybe other things like sort of an electric feeling in the air with your the hair standing up on the back of your neck, that kind of deal.
 
 [01:39:34] Brendan Cook:  
-Oh yeah, yeah,
+Oh yeah, yeah.
 
 [01:39:35] Barbara McBeath:  
-We've experienced that.
+Yeah, we've experienced that.
 
 [01:39:37] Art Bell:  
-Both,
+Both?
 
 [01:39:38] Brendan Cook:  
 It's but you know it's not even just cold. There's been times that I guess you could describe it almost like a hot flash.
@@ -1936,7 +1939,7 @@ You're right.
 Right. It's dead.
 
 [01:45:06] Art Bell:  
-Not dead. Not he or she, but it's dead. I'm trying to think. What? Why would you say it's dead?
+Not- not he or she, but it's dead. I'm trying to think. What? Why would you say it's dead?
 
 [01:45:18] Brendan Cook:  
 I don't know. But then again, remember this was or was a mental health facility. So, you know, I imagine some of the people there and some of the things they would have said didn't make sense to anybody.
@@ -2899,6 +2902,9 @@ Okay,
 
 [02:29:29] Caller 17 (Mark):  
 Yeah, that and a little ghost thing that I encountered when I was living in Butte, Montana. Me and my cousin were walking down to my other cousin's house, and there's this little bridge over a street. And as we were like 20, 25 feet, I saw something out of the top of my eye, and I looked up, and I saw a girl there with reddish hair that was kind of half naked on top, and she was looking at us.
+
+[02:29:56] Art Bell:  
+Hmm.
 
 [02:29:57] Caller 17 (Mark):  
 And when I looked up, and I saw her like that. I was kind of freaked out, and I asked her, "Like, are you okay? What happened?" Like that, and she just looked at me and was, like, freaked out too, like she was surprised that I could see her when I was talking to her.

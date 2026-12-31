@@ -575,7 +575,13 @@ That's right. Two people were actually blown apart and were killed at Los Alamos
 How much? How much of it, doctor?
 
 [00:54:19] Michio Kaku:  
-Again, about the size of your fist. They had two hemispheres of plutonium, and Harry Daghlian, a 26-year-old worker, walked into the room where they had this atomic bomb sitting on a tabletop, and he tripped. He tripped, and his shoulder hit the tungsten carbide, which was surrounding the plutonium. The tungsten carbide fell into this mass, reflected the neutrons, concentrated the neutrons, and critical mass was attained right in his face. So we have to realize that a small atomic bomb went off right in front of Harry Daghlian's face.
+Again, about the size of your fist.
+
+[00:54:21] Art Bell:  
+Okay.
+
+[00:54:21] Michio Kaku:  
+They had two hemispheres of plutonium, and Harry Daghlian, a 26-year-old worker, walked into the room where they had this atomic bomb sitting on a tabletop, and he tripped. He tripped, and his shoulder hit the tungsten carbide, which was surrounding the plutonium. The tungsten carbide fell into this mass, reflected the neutrons, concentrated the neutrons, and critical mass was attained right in his face. So we have to realize that a small atomic bomb went off right in front of Harry Daghlian's face.
 
 [00:54:54] Art Bell:  
 Well, there, well, there was an actual physical explosion because they didn't show that, of course, in the movie. They just showed the radiation going off scale and stuff. Was there actually any physical notable reaction, or was it all radiation?
@@ -1046,16 +1052,16 @@ Right.
 And people said, why would the Russians contaminate their own lakes with plutonium? This is outrageous. And so the CIA said either it was a bomb that went off accidentally, a reactor that went crazy, or a waste dump accident. And you know, after the Soviet Union broke apart, the files became declassified, and we know now that it was a waste dump accident. This was the mother of all nuclear accidents before Chernobyl. About 20,000 curies of radiation were lofted into the atmosphere as a consequence. Even today, when railroads go past that area, the conductors would put the shade down so you can't see what's outside. Whole villages had to be evacuated. If you look at the census charts, all of a sudden, certain villages just disappear off the census chart in that area. So we know it was a big one. We know that quite a bit of radiation went into the atmosphere. And Roy Medvedev, a Russian dissident, actually wrote a book.
 
 [01:22:49] Art Bell:  
-Do we have any idea how many people were actually killed, evacuated, and never to be used again in our-
+Do we have any idea how many people were actually killed, evacuated, and never to be used again in our lifetimes?
 
 [01:22:54] Michio Kaku:  
 Probably tens of thousands were evacuated out of that area and were contaminated.
 
 [01:22:58] Art Bell:  
-Wow. How many died?
+Wow.
 
-[01:22:59] Michio Kaku:  
-We don't know. I imagine now that the files are being declassified in Russia, that probably we can get more detailed estimate of how many people died as a consequence of the Kyshtym accident.
+[01:22:58] Michio Kaku:  
+How many died? We don't know. I imagine now that the files are being declassified in Russia, that probably we can get more detailed estimate of how many people died as a consequence of the Kyshtym accident.
 
 [01:23:12] Art Bell:  
 Certainly, we would want those kind of information, wouldn't we?
@@ -1889,7 +1895,7 @@ Oh, it'd be quite devastating if you hit it in modern city. You do a considerabl
 And then beyond that, the radiation effects.
 
 [02:19:18] Michio Kaku:  
-Much less, because most of the radiation is in neutrons. So this would be used against troop emplacements. If you have a concentrated number of troops, you'd hit them with a neutron bomb, and that's a kiloton of power. Realize that in the Iraqi war that many people saw on their TV screens, we were talking about a 1,000-pound bomb or 2,000-pound bomb. Okay, now we're talking about kilotons of TNT.
+Much less. Much less, because most of the radiation is in neutrons. So this would be used against troop emplacements. If you have a concentrated number of troops, you'd hit them with a neutron bomb, and that's a kiloton of power. Realize that in the Iraqi war that many people saw on their TV screens, we were talking about a 1,000-pound bomb or 2,000-pound bomb. Okay, now we're talking about kilotons of TNT.
 
 [02:19:47] Art Bell:  
 Actually, they were

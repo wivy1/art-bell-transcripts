@@ -117,7 +117,13 @@ All right, Matthew, hold it right there. We'll pick up on the other side of the 
 Matthew Alper, Matthew, you believe that religious, relig- I can't say that religiosity. Thank you versus spirituality. That these are two distinct and separate impulses. That's interesting. How do you delineate between the two?
 
 [00:15:07] Matthew Alper:  
-Well, one of the things I've noticed, and as this debate grows, is you know a lot of people are saying that they're religious but not very spiritual, spiritual but not very religious. You know, how can people say that there's some mechanism in the brain when it's all of these different things? Some people are saying, you know, I don't believe in religion. I just believe in a God. So, and I was also getting, I was finding, I was getting emails from people who were saying, you know, you're attacking all spirituality, saying it's a bad thing, and you know, and I started to investigate a little, and as I looked into it, I began to realize that there are actually two distinct impulses here. That the instinct for spirituality to have a spiritual experience, which is one mechanism, that's oriented in the brain, is a much more sensual experience. It's that experience we have when we meditate or pray, when we have that sense of cosmic consciousness, that oneness with the universe, that experience that you were describing, that the monks had in that Newberg article, right? That loss of sense of self, right? Then at the same time, we have a religious impulse, and there are actually distinct regions in the brain. So, for instance, the spiritual experience when people pray and meditate, and they put them in a functional MRI, they find that there's a decreased blood flow to the frontal and parietal lobes. The parietal lobe, for instance, controls things like time and space consciousness. So you lose a sense of all time and space. You feel a oneness. You're like out there with the universe. It also then the frontal lobe controls sense of self. Actually, an interesting article in the Associated Press that came out just last week. They've now located where sense of self is located. And there's a Dr. Dennis Miller, or I'm sorry, a Bruce Miller, not Dennis Miller the comic, Bruce Miller, who's discovered from University California San Francisco, found that there's part of the right frontal lobe where sense of self is located, and people who've suffered, for instance, damage to this part of the brain, they have an instant change in their religious or political beliefs. Everything from preferences in food and clothing, all of their most essential components of selfhood and self-awareness are automatically changed, are altered by damage to this part of the brain. There's also a disease called Pick's disease, which is a degeneration of this part of the brain. The same thing occurs. All of a sudden, people whose favorite color is blue only want to wear yellow. You know, they never liked Mexican food. All of a sudden, they hate Chinese, their old favorite, and they like Mexican. People who are hyper-religious no longer go to church. They don't even care.
+Well, one of the things I've noticed, and as this debate grows, is you know a lot of people are saying that they're religious but not very spiritual, spiritual but not very religious.
+
+[00:15:19] Art Bell:  
+Right.
+
+[00:15:19] Matthew Alper:  
+You know, how can people say that there's some mechanism in the brain when it's all of these different things? Some people are saying, you know, I don't believe in religion. I just believe in a God. So, and I was also getting, I was finding, I was getting emails from people who were saying, you know, you're attacking all spirituality, saying it's a bad thing, and you know, and I started to investigate a little, and as I looked into it, I began to realize that there are actually two distinct impulses here. That the instinct for spirituality to have a spiritual experience, which is one mechanism, that's oriented in the brain, is a much more sensual experience. It's that experience we have when we meditate or pray, when we have that sense of cosmic consciousness, that oneness with the universe, that experience that you were describing, that the monks had in that Newberg article, right? That loss of sense of self, right? Then at the same time, we have a religious impulse, and there are actually distinct regions in the brain. So, for instance, the spiritual experience when people pray and meditate, and they put them in a functional MRI, they find that there's a decreased blood flow to the frontal and parietal lobes. The parietal lobe, for instance, controls things like time and space consciousness. So you lose a sense of all time and space. You feel a oneness. You're like out there with the universe. It also then the frontal lobe controls sense of self. Actually, an interesting article in the Associated Press that came out just last week. They've now located where sense of self is located. And there's a Dr. Dennis Miller, or I'm sorry, a Bruce Miller, not Dennis Miller the comic, Bruce Miller, who's discovered from University California San Francisco, found that there's part of the right frontal lobe where sense of self is located, and people who've suffered, for instance, damage to this part of the brain, they have an instant change in their religious or political beliefs. Everything from preferences in food and clothing, all of their most essential components of selfhood and self-awareness are automatically changed, are altered by damage to this part of the brain. There's also a disease called Pick's disease, which is a degeneration of this part of the brain. The same thing occurs. All of a sudden, people whose favorite color is blue only want to wear yellow. You know, they never liked Mexican food. All of a sudden, they hate Chinese, their old favorite, and they like Mexican. People who are hyper-religious no longer go to church. They don't even care.
 
 [00:18:03] Art Bell:  
 All right. So this is separate and distinct. This sense of self is separate and distinct from what you call the God part of the brain.
@@ -1078,7 +1084,31 @@ No, this is not. But this was the part that we once did, and that was the last t
 All right, Matthew Alper, who says we're all hooked on a feeling. We'll be right back. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:45:11] Art Bell:  
-Once again, here is Matthew Alper. That's a kind of a good sound for you, Matthew. I wonder if that's the lightning bolt. Yeah, yeah, it is. Let me read you an email which we haven't really had tonight, surprisingly so far. But let's have it here. It says, "If I'm wrong when my life on this earth ends, what is the downside to me? If you're wrong when your life, Matthew, ends on Earth, what's the downside for you?" An interesting question. Wait now. In other words, we're talking about a person who's got faith here, and this person is saying, if I'm wrong when my life ends on Earth, what's the downside to me? And at the same time, he's asking, if on the other hand, Matthew, you're wrong when your life ends on Earth, what's the downside for you?
+Once again, here is Matthew Alper. That's a kind of a good sound for you, Matthew. I wonder if that's the lightning bolt. Yeah, yeah, it is. Let me read you an email which we haven't really had tonight, surprisingly so far. But let's have it here. It says, "If I'm wrong when my life on this earth ends, what is the downside to me? If you're wrong when your life, Matthew, ends on Earth, what's the downside for you?" An interesting question.
+
+[01:45:50] Matthew Alper:  
+Wait, now.
+
+[01:45:51] Art Bell:  
+In other words, we're talking about a person who's got faith here,
+
+[01:45:55] Matthew Alper:  
+Right.
+
+[01:45:55] Art Bell:  
+And this person is saying, if I'm wrong when my life ends on Earth, what's the downside to me?
+
+[01:46:00] Matthew Alper:  
+Mm-hmm.
+
+[01:46:01] Art Bell:  
+And at the same time, he's asking, if on the other hand, Matthew, you're wrong when your life ends on Earth,
+
+[01:46:06] Matthew Alper:  
+Mm.
+
+[01:46:06] Art Bell:  
+What's the downside for you?
 
 [01:46:09] Matthew Alper:  
 Well, that's actually that was called Pascal's Dilemma because the French philosopher mathematician from the 18th century, Blaise Pascal, asked himself the same thing. He was an atheist, and based on his answer that question, he said, well, what the hell? Then I'm going to become a believer, and he turned around and became a Christian philosopher and a firm believer because he believed that ultimately, you know, there's more to be gained in believing. I'm suggesting, however, as I have throughout the show, that because religion has these, you know, destructive potentials, that believing actually is not necessarily to our benefit. It can be very harmful. And though if we're talking about simply an afterlife, look, we can adapt to. I mean, we're talking about religion as they stand today. If we adapt and adjust to some kind of global world religion which preaches harmony and even perhaps some belief in a organic afterlife, it doesn't necessarily have to be as discriminating and therefore as debilitating to our species as religion is today. So there are different ways to approach an afterlife. As it stands today, the belief in an afterlife lends support to belief in various religions, which lends support to the possibility that we're going to harm one another. So there is a downside to that, as far as just the belief in the afterlife itself. Well, I even believe there too. There's benefit in embracing a belief in one's mortality because a it means that we feel more obliged to live for the here and now, to try and better ourselves now within this lifetime, as opposed to hedging our bets on some dubious hereafter, and for that reason, I find that, for instance, with myself in my own personal philosophy, as opposed to leaving me feeling like hopeless in a place of gloom, I embrace my life and I say, okay, I've got this many years to do everything I want to do. One of those things that I wanted to do was to solve the problem of God. So, in a sense, my lack of belief has impassioned me to try and you know do the most to make the most that I can out of my life here and now. Again, as opposed to banking on a dubious hereafter and thinking, oh, I've got all eternity to work things out and to do things and to do my best and I believe that I have is just so many years to experience reality to the best of my abilities and it pushes me in that way.
@@ -1264,13 +1294,13 @@ Yeah.
 It can be stimulated, and the same thing is true for the spiritual function. We're nevertheless, like for instance, when I see an apple in front of me, you know, visually it's data being picked up by my visual cortex and then being translated in the brain. Does that then mean that the apple doesn't exist just because it's my interpretation of it? My perception of it is brought to me by my organ, the brain, not at all. And what's interesting about the God part of the brain, what makes it unique from those other parts, is most of our brain is geared toward picking up external stimuli by translating the world around us so that we can survive within the world. But unlike those other parts of the brain, the God part of the brain is self-sufficient. It doesn't rely on external stimuli.
 
 [02:00:29] Caller 6:  
-But how do you know that, Matthew?
+But how do you know that? Matthew, how? How?
 
 [02:00:32] Matthew Alper:  
 Because the reason we're believing in God is not because there are these, you know, gods sitting in a throne in front of us saying, "Here I am, everybody." And now that you see me, that part of your brain is being stimulated.
 
 [02:00:44] Caller 6:  
-No, but you don't.
+No, but you don't see pain, or you don't-
 
 [02:00:45] Matthew Alper:  
 We're believing in these things without any external stimuli. The belief system is coming from within.

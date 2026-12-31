@@ -98,12 +98,10 @@ The electric field, such as the static electric field, which everybody learns ab
 Right, like the Tesla coil.
 
 [00:09:56] Al Bielek:  
-Like the Tesla coil produces a powerful electric field.
+Like the Tesla coil produces a powerful electric field, yes.
 
 [00:10:00] Art Bell:  
-Yeah.
-
-Okay.
+Yeah. Okay.
 
 [00:10:00] Al Bielek:  
 A magnetic field, which I think everybody's seen the effects of with magnets.
@@ -549,7 +547,10 @@ For how long?
 [00:32:36] Al Bielek:  
 Well, from that point on, September 1940. Shortly after that, they moved a battleship into the back or classified section of the Philadelphia Navy Yard and told Tesla, "Well, as Roosevelt said, I'm giving you a real ship to make invisible. Now, if you can make this invisible, you can make anything invisible."
 
-[00:32:53] Al Bielek:  
+[00:32:53] Art Bell:  
+Hmm.
+
+[00:32:54] Al Bielek:  
 So obviously, they had to upscale the equipment, the power, and they weren't allowed to make major renovations on the battleship, which created a problem because the equipment became much larger and more cumbersome, and they had to mount either all of it on the deck of the ship or find some way to enclose it on the ship. Because they were dealing with two large alternators, they were dealing with four coils, they were dealing with RF equipment, and all of this had to be put on the ship someplace. And
 
 [00:33:28] Art Bell:  
@@ -577,6 +578,9 @@ All right. At this point, you've got this gigantic experiment underway. The hard
 Yes, we're part of it, but not for the whole time. Because in January 1941, the Navy decided that Duncan and I, being officers, had to go to sea to learn what the Navy was all about. So they shipped us out, and we went on the USS Pennsylvania. And sometime in late January until October of 1941, when it came into Pearl Harbor to go into dry dock for some more overhaul. The Pennsylvania was launched and commissioned in 1916, and I think it spent- I traced the history. It spent almost half of its life someplace in overhaul, a repair. Not that necessarily was needing of all of these repairs, but they kept upgrading it and updating it, and it was Roosevelt's favorite ship, and they wanted it to be completely modern, so to speak.
 
 [00:36:10] Art Bell:  
+Hmm.
+
+[00:36:11] Al Bielek:  
 So into drydock it goes in 1941 in October in Pearl Harbor.
 
 [00:36:15] Art Bell:  
@@ -681,8 +685,11 @@ The battleship, and he sabotaged that, and it didn't work, and so he turned arou
 [00:40:33] Al Bielek:  
 Right, and I have other things I can do, and I feel I should leave at this point. And there's a very good man who can take over, Doctor John von Neumann.
 
-[00:40:41] Al Bielek:  
-Mm-hmm. So von Neumann took over.
+[00:40:41] Art Bell:  
+Mm-hmm.
+
+[00:40:42] Al Bielek:  
+So von Neumann took over.
 
 [00:40:43] Art Bell:  
 I wonder what he told von Neumann.
@@ -970,7 +977,10 @@ Were these orders issued prior? What I'm getting at here is, in the condition th
 We had orders in advance as to the profile of the test, as to how we were to proceed, and there was to be about 20 minutes, and they were hoping they would be able to communicate with us by radio for an actual shutdown, As a matter of fact, they made the attempt to communicate with us, but as I remember now, we didn't get much of any communication through because that type of field barrier is a barrier to RF communications.
 
 [00:59:27] Art Bell:  
-Oh, I bet you were creating more noise across every frequency. We were. I'm sure we were.
+Oh, I bet you were creating more noise across every frequency.
+
+[00:59:32] Al Bielek:  
+We were. I'm sure we were.
 
 [00:59:34] Art Bell:  
 Yes. So it might have been that. I want, and one has to wonder whether you were in a place where, even with no interference, communication would have been possible.
@@ -1336,10 +1346,19 @@ And there was a chain link fence immediately to our back, which we recognized as
 God, that's right.
 
 [01:21:29] Al Bielek:  
-And then suddenly, MPs come out of some place and grab us and escort us to a building. The doors are open for us. We go in the building, and we're pushed down an elevator along with the MPs. We get down several levels, and the elevator door opens, and we look and we see military personnel. We see all kinds of strange equipment. We see one elderly civilian walking towards us. Elderly civilian.
+And then suddenly, MPs come out of some place and grab us and escort us to a building. The doors are open for us. We go in the building, and we're pushed down an elevator along with the MPs. We get down several levels, and the elevator door opens, and we look and we see military personnel. We see all kinds of strange equipment. We see one elderly civilian walking towards us.
+
+[01:21:53] Art Bell:  
+Elderly civilian.
 
 [01:21:55] Al Bielek:  
-Yes, with almost no hair on him, white hair. He introduces himself to us and says, "Gentlemen, I've been waiting for you. I'm Dr. John von Neumann." So we look at him and says, "You're who?"
+Yes, with almost no hair on him, white hair.
+
+[01:21:58] Art Bell:  
+Mm-hmm.
+
+[01:21:59] Al Bielek:  
+He introduces himself to us and says, "Gentlemen, I've been waiting for you. I'm Dr. John von Neumann." So we look at him and says, "You're who?"
 
 [01:22:07] Art Bell:  
 Right.
@@ -1558,7 +1577,13 @@ And we then went in the control room, found access, and smashed equipment until 
 Alive.
 
 [01:34:49] Al Bielek:  
-They were still alive, but dying. When you consider that their bodies, flesh and blood, was intermingled with the steel of the decks, there's nothing you can do for them. God, it's a horrible death.
+They were still alive, but dying. When you consider that their bodies, flesh and blood, was intermingled with the steel of the decks, there's nothing you can do for them.
+
+[01:35:00] Art Bell:  
+God.
+
+[01:35:00] Al Bielek:  
+It's a horrible death.
 
 [01:35:02] Art Bell:  
 I wonder how long. It's a gruesome question to ask, but I wonder how long it takes a person. People that are literally chopped in half live for some period of time. So
@@ -1676,6 +1701,9 @@ This is some kind of story, Al. How do people? How do you find that people norma
 
 [01:43:24] Al Bielek:  
 Well, when I first started presenting my story and without some of the details I have now, back in 1989, there was a great deal of skepticism. Though I did get press coverage in Phoenix, Arizona, at that time, out of an audience of 200, about three people raised their hands, and I asked the question, "How many have heard of the Philadelphia Experiment?"
+
+[01:43:43] Art Bell:  
+Hmm.
 
 [01:43:43] Al Bielek:  
 Today, it's the reverse. About three people out of an audience of two or three hundred have not heard about it. There's been a mass education process that's going on for years, and today there is little skepticism except for some of the details. At that time, many people were skeptical of the entire project. And for that matter, I might say in the scientific community, I still have a number of detractors who don't believe it, or at least that's their official line.
@@ -1819,13 +1847,10 @@ Now, as he told us, they said there was enough fuel on board the ship that somet
 What would have happened if you had not gone back and smashed it?
 
 [01:53:57] Al Bielek:  
-His concern was that the hyperspace bubble, which was generated by the interaction between the two systems, Montauk and the Philadelphia Experiment, would continue to expand, and he was afraid that it might eventually engulf the Earth. In which case, the Earth would have been dumped into hyperspace. Will anybody's guess what would happen then?
+His concern was that the hyperspace bubble, which was generated by the interaction between the two systems, Montauk and the Philadelphia Experiment, would continue to expand, and he was afraid that it might eventually engulf the Earth. In which case, the Earth would have been dumped into hyperspace. Well, anybody's guess what would happen then.
 
 [01:54:17] Art Bell:  
-All right, east of the Rockies, you're on the air with Al Bielek in Atlanta.
-
-[01:54:22] Art Bell:  
-Hello there.
+All right, east of the Rockies, you're on the air with Al Bielek in Atlanta. Hello there.
 
 [01:54:22] Caller 2 (Doug):  
 Yes, hello.

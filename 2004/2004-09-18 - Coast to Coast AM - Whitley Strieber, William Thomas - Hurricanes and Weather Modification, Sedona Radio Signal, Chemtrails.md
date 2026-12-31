@@ -796,7 +796,13 @@ Absolutely. The late Edward Teller stood up at an international emergency semina
 Yes, I've heard the insurance companies in Florida are quickly, were quickly re-insuring prior to these hurricanes, getting very concerned. I mean, this has been catastrophic in terms of insurance, to be sure. $20 billion is a bunch of money. Now, there's one other sort of darker aspect to this whole weather control modification bit, and I guess it's got to be considered. We've been considering the possible, you know, benevolent uses of it. Well, it may not all be benevolent. Certainly, the weather could be a weapon as well. You could do mind-boggling damage to a country or a region with the not so benevolent control of weather. So it would be a what I'm saying is it could be a weapon.
 
 [01:34:59] William Thomas:  
-Well, the Russians certainly think so. Pravda. I'm looking at Pravda, January 15th, '03. Nothing goes out in Pravda without the government's okay, and they condemned HAARP. They said HAARP endangers of the world. They said HAARP is causing earthquakes in our country killing people, HAARP is, they alleged, connected with our incomprehensible apathy of our entire population. So they were very unhappy with HAARP as a weapon. We saw what is it Art seventy five Operation Popeye Vietnam. Let's spray the Ho Chi Minh Trail and wash away this main supply route.
+Well, the Russians certainly think so. Pravda. I'm looking at Pravda, January 15th, '03. Nothing goes out in Pravda without the government's okay, and they condemned HAARP. They said HAARP endangers the world. They said HAARP is causing earthquakes in our country killing people, HAARP is, they alleged, connected with our incomprehensible apathy of our entire population.
+
+[01:35:25] Art Bell:  
+Huh.
+
+[01:35:26] William Thomas:  
+So they were very unhappy with HAARP as a weapon. We saw what is it Art seventy five Operation Popeye Vietnam. Let's spray the Ho Chi Minh Trail and wash away this main supply route.
 
 [01:35:37] Art Bell:  
 Oh yes,
@@ -1639,7 +1645,7 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 77
 Indeed, Coast to Coast AM. It's the only place you would actually want to accept a ride from a stranger at night in the dark. We'll be right back with William Thomas. We'll be right back.
 
 [02:34:01] Art Bell:  
-All right, I'd like to have you all raise your hands out there. How many of you are comfortable with breathing what you see coming from our skies all the time? Well, look at that. I didn't see one hand. I just didn't see one hand out there. And see that provokes the question, William, about jet fuel that I want to ask. And that is, even if you exclude everything beyond regular old jet fuel, and I mean, God, we disperse a lot of jet fuel and its leavens into the air, zillions of flights all over the world every single day. That certainly does, or injects, or changes the atmosphere in some way or another. And I wonder if that's been measured. God, we're measuring the effects of cell phones on people. Why not inhaling the leavens of jet fuel? Or is it perfectly okay? I mean, sometimes they jump, they dump, they dump entire tanks of fuel into the ocean, right? When they have a problem.
+All right, I'd like to have you all raise your hands out there. How many of you are comfortable with breathing what you see coming from our skies all the time? Well, look at that. I didn't see one hand. I just didn't see one hand out there. And see that provokes the question, William, about jet fuel that I want to ask. And that is, even if you exclude everything beyond regular old jet fuel, and I mean, God, we disperse a lot of jet fuel and its leavings into the air, zillions of flights all over the world every single day. That certainly does, or injects, or changes the atmosphere in some way or another. And I wonder if that's been measured. God, we're measuring the effects of cell phones on people. Why not inhaling the leavings of jet fuel? Or is it perfectly okay? I mean, sometimes they jump, they dump, they dump entire tanks of fuel into the ocean, right? When they have a problem.
 
 [02:35:07] William Thomas:  
 That's right. To lower their gross weight to landing weight, they can do an emergency dump.
@@ -1829,7 +1835,7 @@ You have to understand the reason. You must get this guy on the air, Art.
 Well, obviously, obviously, wildcard line. You're on the air with William Thomas. Hello.
 
 [02:41:16] Caller 12 (Aaron):  
-Hello, this is the Curioser, Aaron. I'm calling to you, calling you from KVI 570 Country, and a longtime listener, first-time caller, and I had a question about the law. It's been on your show before. How it applies to chemtrails and these experiments? It's the law against government experiment on the public and on people.
+Hello, this is Security Officer Aaron. I'm calling to you, calling you from KVI 570 Country, and a longtime listener, first-time caller, and I had a question about the law. It's been on your show before. How it applies to chemtrails and these experiments? It's the law against government experiment on the public and on people.
 
 [02:41:35] Art Bell:  
 Oh yes, okay, William. Where is this now? There was this incredible law we talked about some time ago that allowed for experimentation with the permission of local authorities, if memory serves me, or something like that.

@@ -261,10 +261,22 @@ Wow, that's kind of like a- it's kind of like the modern version of the Scopes t
 Well, exactly. With the exception of this particular time, we had OJ on, and so we modeled it sort of after that. We had a pretty good judge up there, Barney. Can't think of his last name now. At any rate, he did a really excellent job, and we ended up with a hung jury, so I won't leave everybody hanging here. But we had two DNA experts, both of them PhDs, came in and testified. We had biologists, police officers, forest people.
 
 [00:28:00] Art Bell:  
-Sounds like the DNA evidence didn't impress your jury any more than that of the OJ. Well,
+Sounds like the DNA evidence didn't impress your jury any more than that of the OJ.
 
 [00:28:04] Ray Crowe:  
-You know, our prime one came in. She had all big models of DNA and charts and graphs, and I think really went over the head of most of the jury.
+Well, you know, our prime one came in. She had all big models of DNA
+
+[00:28:10] Art Bell:  
+Yeah.
+
+[00:28:10] Ray Crowe:  
+And charts and graphs,
+
+[00:28:11] Art Bell:  
+Numbers.
+
+[00:28:11] Ray Crowe:  
+And I think it really went over the head of most of the jury.
 
 [00:28:13] Art Bell:  
 Same, just like the OJ trial.
@@ -510,13 +522,13 @@ True. Ray, listen, we're out of time, and I want to tell the audience all we've 
 Okay, can I give a plug?
 
 [00:42:54] Art Bell:  
-We're going to have you on April 14th on Dreamland. Okay,
+We're going to have you on April 14th on Dreamland.
 
-[00:42:58] Ray Crowe:  
-Bye,
+[00:42:57] Ray Crowe:  
+Okay, bye-bye, Art. Thank you very much.
 
 [00:42:58] Art Bell:  
-Bye. Take care. Thank you very much. That's Ray Crowe. We'll be right back.
+You take care. That's Ray Crowe. We'll be right back.
 
 [00:45:03] Art Bell:  
 Top of the morning, everybody. Good to be here, dear Art. Love the show. We just this is a fact about the last hour we did. If you're just joining us, we did one hour with Ray Crowe up in Portland, who heads the Western Bigfoot Society, and it was a good hour. He'll be here April 14th on Dreamland to do a show on Bigfoot. But Tom from Alhambra, California, said that tape you play-that's not a Bigfoot. That's a novice trying to install Windows 95. Yeah, I can imagine that might be the sound. 
@@ -700,10 +712,10 @@ But many people that have the virus never get sick.
 My my attitude: there are some that have not. My attitude is that drugs, as Duesberg has suggested, other lifestyle things. If you have this virus, probably come and get you much easier. In other words, if your immune system is already depressed, and you do things that depress your immune system even further, then you're probably going to die a lot faster. Whereas if you suddenly resurrect everything and stop the drugs and begin a good lifestyle and eat properly and get nutrition and exercise, blah blah blah blah. Then you can forestall the slow slide inevitable of the immune system. Makes sense.
 
 [01:21:10] Caller 3:  
-I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on. All right,
+I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on and, you know-
 
 [01:21:55] Art Bell:  
-Well that's also thank you, Dr. Duesberg's argument, and I buy into that one too. I'm not a big fan of AZT. AZT, according to Dr. Duesberg, is as much killer as AIDS, and he feels that AZT, when taken by somebody with a weakened immune system, shows a quick spike in T cell count and then a very very quick downturn, and that AZT itself murders the immune system. Very controversial position, but it may well be the case. The immune system is something that tries to muster its defenses against whatever assault is underway, and so AZT itself, according to the doctor, assaults the immune system, producing a temporary spike or fight, which is then quickly overcome by both AZT and whatever effect there may be of AIDS. Doctor Duesberg probably wouldn't even include that, and the patient is killed. Now I have no way of knowing if that is true. It's a great debate in the scientific community. However, I think you're well to make note of this apparent new strain of AIDS that is predominantly heterosexual, AIDS continues to change constantly, and we better keep after it, or one of these changes is going to be a change we're not going to like one bit. That's my attitude about it.
+All right. Well, that's also, thank you, Dr. Duesberg's argument, and I buy into that one too. I'm not a big fan of AZT. AZT, according to Dr. Duesberg, is as much killer as AIDS, and he feels that AZT, when taken by somebody with a weakened immune system, shows a quick spike in T cell count and then a very very quick downturn, and that AZT itself murders the immune system. Very controversial position, but it may well be the case. The immune system is something that tries to muster its defenses against whatever assault is underway, and so AZT itself, according to the doctor, assaults the immune system, producing a temporary spike or fight, which is then quickly overcome by both AZT and whatever effect there may be of AIDS. Doctor Duesberg probably wouldn't even include that, and the patient is killed. Now I have no way of knowing if that is true. It's a great debate in the scientific community. However, I think you're well to make note of this apparent new strain of AIDS that is predominantly heterosexual, AIDS continues to change constantly, and we better keep after it, or one of these changes is going to be a change we're not going to like one bit. That's my attitude about it.
 
 [01:24:28] Art Bell:  
 All right, back to the lines, and here we go. West of the Rockies, you're on the air. Hi.
@@ -859,13 +871,16 @@ No. Okay, maybe I'm misunderstanding it then.
 [01:35:53] Art Bell:  
 All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First-time caller line, you're on the air.
 
-[01:36:24] Art Bell:  
-Hi. Hello.
-
 [01:36:24] Caller 6 (Peter):  
+Hi.
+
+[01:36:24] Art Bell:  
+Hello.
+
+[01:36:25] Caller 6 (Peter):  
 This is Peter.
 
-[01:36:25] Art Bell:  
+[01:36:26] Art Bell:  
 I can barely hear you, Peter.
 
 [01:36:28] Caller 6 (Peter):  
@@ -1209,10 +1224,10 @@ They are recognized. They're recognized by the UKC, the Kennel Club, the United 
 Right.
 
 [01:58:25] Caller 11 (Tony):  
-And also American Staffordshire Terriers are Similar to pit bulls, but a true pit bull man would say they're nothing alike. They can look exactly alike, but technically they have different lines. They can look identical. Well,
+And also American Staffordshire Terriers are Similar to pit bulls, but a true pit bull man would say they're nothing alike. They can look exactly alike, but technically they have different lines. They can look identical. But, uh-
 
 [01:58:42] Art Bell:  
-Maybe maybe that's not good. I mean, the talk, of course, is of banning pit bulls, right?
+Well, maybe, maybe that's not good. I mean, the talk, of course, is of banning pit bulls, right?
 
 [01:58:47] Caller 11 (Tony):  
 Yeah. Well, there's.
@@ -1619,7 +1634,7 @@ Well, Big-
 About two weeks?
 
 [02:21:33] Art Bell:  
-Bigelow didn't fire me at all. The grant ran for a year for your smart-eared little self. The grant ran for a year that supported that program, and that was all. And as far as Linda Thompson is concerned, I interviewed her while she had something to do. Where then was speaking about what went on at Waco. The moment she stepped out of line, I came down on that quickly. Only you probably don't remember that, do you? Your raggedy ass little ears don't remember that, do they?
+Bigelow didn't fire me at all. The grant ran for a year for your smart-eared little self. The grant ran for a year that supported that program, and that was all. And as far as Linda Thompson is concerned, I interviewed her while she had something to do with and was speaking about what went on at Waco. The moment she stepped out of line, I came down on that quickly. Only you probably don't remember that, do you? Your raggedy ass little ears don't remember that, do they?
 
 [02:22:05] Caller 17:  
 Oh yeah, I remember that.
@@ -2075,16 +2090,22 @@ Yeah, but once you're ready to cast aside the heterosexual relationship, or incl
 Precisely, I am intending to do that.
 
 [02:38:41] Art Bell:  
-Well, then what's the matter? What's the matter with two wives, two husbands? Why shouldn't they be entitled? Well, I'm not saying they would make that argument. Okay.
+Well, then what's the matter? What's the matter with two wives, two husbands? Why shouldn't they be entitled?
+
+[02:38:47] Caller 22 (Mike):  
+Well, I'm not saying-
+
+[02:38:48] Art Bell:  
+And then they would make that argument, I'm sure.
 
 [02:38:50] Caller 22 (Mike):  
-I'm not saying necessarily that that should be illegal. I guess what I'm saying is I would treat a one-on-one relationship as something more special than other relationships, but the other is up for discussion. I guess is the way to put it.
+Okay. I'm not saying necessarily that that should be illegal. I guess what I'm saying is I would treat a one-on-one relationship as something more special than other relationships, but the other is up for discussion, I guess is the way to put it.
 
 [02:39:03] Art Bell:  
-Well,
+Uh-huh. Well, it would be-
 
 [02:39:04] Caller 22 (Mike):  
-It would be. The main point is I wanted to separate childbearing from living together, and that that was the main distinction. I can concede your other point if you want me to.
+But the main point is I wanted to separate childbearing from living together, and that that was the main distinction. I can concede your other point if you want me to.
 
 [02:39:14] Art Bell:  
 Well, I do, but that's the left. I do, but see, then that makes my point that the moment we begin moving off the road that we're on now, there is not going to be an end to it, but maybe there'll be an end to us.
@@ -2144,10 +2165,10 @@ And it showed a clip of one of the mothers of two of the children that were kill
 Right.
 
 [02:41:49] Caller 23 (Cole):  
-And this mother and her father expressed some suspicion that they saw that morning before the bombing took place bomb squads in the area, ready, and I'd never seen that before. Well,
+And this mother and her father expressed some suspicion that they saw that morning before the bombing took place bomb squads in the area, ready, and I'd never seen that before.
 
 [02:42:06] Art Bell:  
-Maybe you know, there's a lot of things here that we don't know about the Oklahoma bombing. There may have been some sort of warning issued up that we don't even know about, and if there was, you know, there's going to be a bomb or whatever is somebody would say. There are frequently things like that done before bombings. Maybe they were alerted.
+Well, maybe, you know, there's a lot of things here that we don't know about the Oklahoma bombing. There may have been some sort of warning issued up that we don't even know about, and if there was, you know, there's going to be a bomb or whatever is somebody would say. There are frequently things like that done before bombings. Maybe they were alerted.
 
 [02:42:27] Caller 23 (Cole):  
 Yeah, that's possible.

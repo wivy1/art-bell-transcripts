@@ -580,10 +580,10 @@ Yeah,
 And this dog would follow me and would sit. You know, when I sat down and meditated, and followed me around, and this went on for the whole two weeks we were there. And on the very last night, same routine, and I got up to the main cottage and I held the door open, and I hear this voice. What in the heck are you holding that door open for? You're letting the flies in. And I said, "For Spot." And they said, "Spot, Spot was killed by a truck this morning."
 
 [00:57:43] Art Bell:  
-Oh well, you've had thank you very much. Lots and lots of inexplicable experiences. You know, the one thing that bugs me is the majority of people don't have NDEs. Of 344, only 18% in that study. So that means the majority of people don't. So where do they go? You know, if these other people are going to the light and the tunnel and the relatives and even people you don't know, like that man just said, then where is the majority going? That's a very troublesome question. Where are they going? You know, while they're dead. Ever wonder if there might be an option when you die? In other words, some people get blackness, nothingness, and others get some sort of continuation of consciousness. Maybe that's the prize. You know, you've done well. You have continuation of consciousness. Maybe if you don't get a passing grade, 70, whatever, you get the blackness, and that would be the majority. That's something to think about. Wildcard line, you're on the air.
+Oh well, you've had thank you very much. Lots and lots of inexplicable experiences. You know, the one thing that bugs me is the majority of people don't have NDEs. Of 344, only 18% in that study. So that means the majority of people don't. So where do they go? You know, if these other people are going to the light and the tunnel and the relatives and even people you don't know, like that man just said, then where is the majority going? That's a very troublesome question. Where are they going? You know, while they're dead. Ever wonder if there might be an option when you die? In other words, some people get blackness, nothingness, and others get some sort of continuation of consciousness. Maybe that's the prize. You know, you've done well. You have continuation of consciousness. Maybe if you don't get a passing grade, 70, whatever, you get the blackness, and that would be the majority. That's something to think about. Wildcard line, you're on the air. Hello.
 
 [00:59:04] Caller 2:  
-Hello, Mr. Bell.
+Mr. Bell?
 
 [00:59:05] Art Bell:  
 Yes.
@@ -1288,10 +1288,10 @@ That's right.
 Oh, Art, what I hope it wasn't me. I apologize, Buffalo. Ramona, listen to this one. I got out ye candles out five days before Christmas because I wanted myself a nice fresh coat of nice white snow for Christmas.
 
 [01:29:53] Art Bell:  
-Are you feeling responsible for what happened to Buffalo? Perhaps
+Are you feeling responsible for what happened to Buffalo?
 
-[01:29:56] Caller 11 (Kathy):  
-Perhaps you listen to this in here.
+[01:29:55] Caller 11 (Kathy):  
+Well, perhaps you listen to this and hear.
 
 [01:29:57] Art Bell:  
 Yeah.
@@ -1342,7 +1342,13 @@ Yeah, you got to stop. Thank you, thank you, Kathy. You got to stop. Have you se
 Hi, Art. This is Kayla from Harrisburg, Oregon.
 
 [01:32:22] Art Bell:  
-Kayla. Yeah. Welcome to the program. How old are you, Kayla? You sound very young. How old?
+Kayla?
+
+[01:32:23] Caller 12 (Kayla):  
+Yeah.
+
+[01:32:24] Art Bell:  
+Welcome to the program. How old are you, Kayla? You sound very young. How old?
 
 [01:32:29] Caller 12 (Kayla):  
 13.
@@ -1552,10 +1558,10 @@ I'm sure. I appreciate the plug, sir. Thank you.
 Yes, sir.
 
 [01:38:15] Art Bell:  
-Bye. Take care. I mean, I'd say there's a good chance that'll happen. They're almost sold out. First-time caller line. You're on the air.
+Bye. Take care. I mean, I'd say there's a good chance that'll happen. They're almost sold out. First-time caller line. You're on the air. Hi.
 
 [01:38:24] Caller 15:  
-Hi. Am I on?
+Whoa, I'm on.
 
 [01:38:25] Art Bell:  
 Yes, sir.
@@ -1567,10 +1573,16 @@ Hey.
 Where are you?
 
 [01:38:28] Caller 15:  
-New York. Okay. Yeah. Is this strictly for predictions, or no, no?
+New York.
 
-[01:38:34] Art Bell:  
-I mean,
+[01:38:29] Art Bell:  
+Okay.
+
+[01:38:30] Caller 15:  
+Yeah. Is this strictly for predictions, or-
+
+[01:38:33] Art Bell:  
+No, no, no. I mean-
 
 [01:38:34] Caller 15:  
 Okay. I've got a little news story I want to bring to your attention, and then a prediction.
@@ -1624,10 +1636,10 @@ Yeah, but hacking is going to happen no matter what.
 Yeah, but there's a myth that there's no such thing as a secure platform because you can make a platform secure. It's just you know it's like all these people that were in fact I was one of the guys that was writing to you saying Y2K is nonsense because the people claiming Y2K is going to be an issue don't understand how digital math takes place inside of a machine.
 
 [01:40:19] Art Bell:  
-You know, platforms are also designed. I would say a primary directive of a platform would be the ease of operation for the operator. I mean that's probably the first item they have securities there, but it's not right at the top of the list, right?
+You know, platforms are also designed. I would say a primary directive of a platform would be the ease of operation for the operator. I mean that's probably the first item they have. Security's there, but it's not right at the top of the list, right?
 
 [01:40:34] Caller 15:  
-Yeah, but the two don't have to conflict. That's exact.
+Yeah, but the two don't have to conflict. That's the thing.
 
 [01:40:37] Art Bell:  
 Well, without platforms, we wouldn't have the number of computer users we have now. I mean, not even close. If everybody-
@@ -2002,10 +2014,16 @@ You think the world could handle it?
 I think so. Yeah, I think we're being prepared enough for it.
 
 [01:53:46] Art Bell:  
-Uh huh. Okay, I appreciate the call. I don't think so. Call me old fashioned, but I disagree with you, and I think the world could not handle it. And if you had sitting if you'd been sitting in the seat that I've been in for all these years, and talked to as many fundamentalists as I have talked to, I think you would hold my opinion as well. Trust me when I tell you that a high enough percentage of the people who would receive this news would view these whatever as devils, as representatives of the dark force, and you just can't imagine what would happen. You just can't imagine. So I've always thought we are not ready. Wildcard line, you're on the air.
+Uh huh. Okay, I appreciate the call. I don't think so. Call me old fashioned, but I disagree with you, and I think the world could not handle it. And if you had sitting if you'd been sitting in the seat that I've been in for all these years, and talked to as many fundamentalists as I have talked to, I think you would hold my opinion as well. Trust me when I tell you that a high enough percentage of the people who would receive this news would view these whatever as devils, as representatives of the dark force, and you just can't imagine what would happen. You just can't imagine. So I've always thought we are not ready. Wildcard line, you're on the air. Hello.
 
-[01:54:35] Caller 19:  
-Hello, hello, hi. Is it me? Hi,
+[01:54:36] Caller 19:  
+Hello.
+
+[01:54:37] Art Bell:  
+Hi.
+
+[01:54:37] Caller 19:  
+Is it me? Hi.
 
 [01:54:39] Art Bell:  
 You? Hi, yes.
@@ -2713,10 +2731,10 @@ A sunburst.
 Okay.
 
 [02:19:21] Art Bell:  
-Thank you. We'll put a heavy burst from sun. That also is going to be fulfilled. I'm sure the sun is going to have a wild year, and you know that probably means that all of us are going to have a wild year. West of the Rockies, you're on the air.
+Thank you. We'll put a heavy burst from sun. That also is going to be fulfilled. I'm sure the sun is going to have a wild year, and you know that probably means that all of us are going to have a wild year. West of the Rockies, you're on the air. Hello.
 
-[02:19:42] Caller 29 (Fred):  
-Hello, hello. My name's Fred.
+[02:19:43] Caller 29 (Fred):  
+Hello. My name's Fred.
 
 [02:19:46] Art Bell:  
 Turn your radio off, please.
@@ -3097,10 +3115,10 @@ Well, I require numbers. I operate by numbers here, sir.
 I can understand.
 
 [02:31:59] Art Bell:  
-You've got to remember the predictions that you. And so, what about your prediction?
+You've got to remember the predictions that you. And so, what about your predictions?
 
 [02:32:03] Caller 34 (Dean):  
-Well, yes, sir. Why? So this is. I have two predictions for the-
+Well, yes, sir. Well, actually, this is- I have two predictions for the-
 
 [02:32:06] Art Bell:  
 No, you're not allowed. You're not allowed to make two.

@@ -1691,7 +1691,7 @@ Where they demonstrate for it.
 Okay, demonstrate.
 
 [02:01:54] Art Bell:  
-Targeting as such a military kind of.
+Targeting has such a military kind of.
 
 [02:01:55] Ellen Crystall:  
 Yeah, you're right.
@@ -4325,14 +4325,17 @@ But you don't have him now, do you?
 [04:16:08] Caller 20:  
 What?
 
+[04:16:10] Art Bell:  
+Mulro-
+
 [04:16:10] Caller 20:  
-Mulroney. Have now who?
+Have now who? Who now?
 
-[04:16:11] Art Bell:  
-Who now?
+[04:16:12] Art Bell:  
+He's gone.
 
-[04:16:11] Caller 20:  
-He's gone. You have Chrétien.
+[04:16:12] Caller 20:  
+You have Chrétien.
 
 [04:16:13] Art Bell:  
 Right. And Mulroney's gone, right?

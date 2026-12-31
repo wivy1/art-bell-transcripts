@@ -329,7 +329,13 @@ I guess you didn't get an opportunity to hear the first hour of tonight's show e
 No, I didn't. I wanted to, but my brother was was busy trying to…
 
 [00:45:25] Art Bell:  
-Okay, okay. Two important stories, David. One, a formerly populated island of about 10,000 people off the coast of India is no longer there.
+Okay, okay. Two important stories,
+
+[00:45:28] David B. Sereda:  
+Mm-hmm.
+
+[00:45:28] Art Bell:  
+David. One, a formerly populated island of about 10,000 people off the coast of India is no longer there.
 
 [00:45:38] David B. Sereda:  
 What?
@@ -1320,6 +1326,9 @@ You know, because water water is required for fuel. We all know that. If we want
 [02:25:15] David B. Sereda:  
 Or to sustain organic life, I mean.
 
+[02:25:17] Art Bell:  
+Mm-hmm.
+
 [02:25:18] Caller 16 (April):  
 Yes, well, they stole it from us, and I just a couple of days after that, I heard that there was supposedly some ship like what I saw that had been seen in Wyoming, and they had to evacuate the town because there was a supposed chemical spill at one of the Air Force bases there. And I was just wondering, you know, what's your take on it?
 
@@ -1408,7 +1417,13 @@ And well, the oh wow, thank you, but the oh wow is on my side to be honored to j
 I second that. I want to know myself, caller. Thank you very much. What is the latest update on cold fusion? Last I heard, it went to Europe and they're working on it. What's going on?
 
 [02:36:38] David B. Sereda:  
-Well, the caller is actually calling about helium-3 fusion. It's not cold fusion. It's helium-3 is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67.
+Well, the caller is actually calling about helium-3 fusion. It's not cold fusion. It's-
+
+[02:36:42] Art Bell:  
+Oh.
+
+[02:36:42] David B. Sereda:  
+Helium-3 is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67.
 
 [02:36:55] Art Bell:  
 Nevertheless, do you have any update on cold fusion?

@@ -2288,16 +2288,22 @@ Sense- they sense these things. There's something about it. First-time caller li
 Hey, Art, this is Scott from Kirkland, Washington.
 
 [02:13:48] Art Bell:  
-Yes, sir.
+Yes, sir. Oh, right up there in Washington.
 
-[02:13:48] Mel Waters:  
-Oh, hi, Scott in Washington.
+[02:13:49] Mel Waters:  
+Yes, hi, Scott in Washington.
 
 [02:13:50] Caller 13 (Scott):  
-Yeah, not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima and a graduate of Central Washington University. Cool. Been- spent a lot of time in Ellensburg.
+Yeah, not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima and a graduate of Central Washington University.
 
-[02:14:01] Mel Waters:  
-Yeah.
+[02:13:58] Mel Waters:  
+Cool!
+
+[02:13:59] Caller 13 (Scott):  
+Been- spent a lot of time in Ellensburg.
+
+[02:14:02] Mel Waters:  
+Yes.
 
 [02:14:02] Caller 13 (Scott):  
 In fact, I sat around with one of my old professors, who is one of these guys who has been living in the area for, oh, God, forever. And he actually had told me rumors one morning over coffee, sitting in a- sitting down in a little- one of the little restaurants about a great big hole that nobody knew the bottom of.

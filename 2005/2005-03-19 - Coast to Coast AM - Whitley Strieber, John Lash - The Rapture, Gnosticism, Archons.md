@@ -149,10 +149,16 @@ Yes, I know. I've heard it on this program, Whitley. People call me and they tel
 Yeah, but they're participating in a sin. It's the sin of greed. I mean, since when would the same Jesus Christ who died on the cross come back and act in the way he's supposed to? That the rapture raptures say he was is going to act by lifting up one little group and throwing all of the rest in some sort of sulphurous horror, where the lifted group apparently get pleasure from watching their suffering.
 
 [00:16:27] Art Bell:  
-Well, I'm sure I'm going to get. I don't buy it. I'm going to get a lot of emails now saying that I will be in the sulfur. Believe me, and that you will be too for even talking about this.
+Well, I'm sure I'm going to get-
 
-[00:16:38] Whitley Strieber:  
-With those characters any day.
+[00:16:27] Whitley Strieber:  
+I'm sorry, but I don't buy it.
+
+[00:16:29] Art Bell:  
+I'm going to get a lot of emails now saying that I will be in the sulfur. Believe me, and that you will be too for even talking about this.
+
+[00:16:35] Whitley Strieber:  
+No, I'd rather be in the sulfur than with those characters any day.
 
 [00:16:40] Art Bell:  
 Well, it it's why is it a dangerous philosophy? From what we explain, folks, that people would just let things happen, whether they're environmental or it would be some new disease or it would be God knows what. We always have something. It seems like that they would do nothing to prevent what they consider, you know, something from God that's going to end it all and send them to paradise.
@@ -1437,6 +1443,9 @@ I do.
 [02:08:32] John Lash:  
 Well, pagans were Native Europeans.
 
+[02:08:36] Art Bell:  
+Hmm.
+
 [02:08:37] John Lash:  
 They were the exact parallel. Pagan civilization before the era of Christ, say 600 B.C. or 1,000 B.C., consisted of a vast mosaic of tribal cultures that were shamanically oriented, exactly like the Confederacy of tribes that the Europeans encountered when they came to America. It's an exact parallel. Native Native Europeans were pagans. That's how I define the word pagan, and their religion was earth-oriented or Gaia-oriented. So it's out of that consciousness that the Gnostic knowledge came.
 
@@ -1759,10 +1768,16 @@ Hi, John. Hi, Art.
 Hi there.
 
 [02:26:40] Caller 4:  
-I wonder if you could kind of comment on the following Gnostic points. The first would be that Jesus is the Creator, though he may have had a different names. According to the Bible, has a name which no man knows. That the archons are actually archangels, led by Satan, who the Bible says is the God of this world, I'm wondering if you could comment on the original Syrian text of the Book of Numbers, in which it says that Mastema is the Lord of the spirits of all flesh, and that Allah.
+I wonder if you could kind of comment on the following Gnostic points. The first would be that Jesus is the Creator, though he may have had a different names. According to the Bible, has a name which no man knows. That the archons are actually archangels, led by Satan, who the Bible says is the God of this world, I'm wondering if you could comment on the original Syrian text of the Book of Numbers, in which it says that Mastema is the Lord of the spirits of all flesh, and that Allah comes-
 
 [02:27:12] Art Bell:  
-All right, that's a lot on a plate here. So slow up, hold up. Right. That Jesus is the creator, John.
+All right, that's a lot on a plate here. So slow up, hold up.
+
+[02:27:15] Caller 4:  
+Right.
+
+[02:27:15] Art Bell:  
+That Jesus is the creator, John.
 
 [02:27:19] John Lash:  
 Well, the caller seems to be identifying a Gnostic text that says that Jesus is the creator. I don't find that. You know, the word Jesus, the name Jesus, does appear in these Nag Hammadi Gospels, but I would advise you very to look very, very carefully at how it's used, and it's not used in the sense that we're used to associating with in the context of the Bible, the New Testament, and Christianity, so that's one of the trickiest areas of interpreting.
@@ -1777,7 +1792,13 @@ They don't say that. You know, one of the things that I think that's a detour th
 You can understand how people might get that impression, though.
 
 [02:28:27] John Lash:  
-Well, of course, but this material is very deep, you know, and in order to really extract the message that the what's left of the message, because as I said, it would be helpful if we had a lot more texts that were destroyed.
+Well, of course, but this material is very deep, you know, and in order to really-
+
+[02:28:32] Art Bell:  
+Yes.
+
+[02:28:32] John Lash:  
+Extract the message that the what's left of the message, because as I said, it would be helpful if we had a lot more texts that were destroyed.
 
 [02:28:41] Art Bell:  
 Caller, caller, you had a third question.
@@ -1969,7 +1990,13 @@ Yes, they do. But here I'm going to have to throw you a really strange one, beca
 Absolutely.
 
 [02:41:44] John Lash:  
-In Asia, and in the Gnostic teachings, which are similar to Asian teachings, there's a totally different paradigm of creation. And according to the Asian paradigm, there was no beginning. Nothing ever really began? It's always been here. There was no beginning. It's a process of eternal becoming, and this paradigm of eternal becoming is also what you find in the wisdom of indigenous people, like the Australian Aborigines and the American Indians, and it's called the Dreamtime. It means that we are living in a cosmic process which never had a beginning and will never have an end. Now that's very disturbing to us in the West because our paradigm that's installed in our brains and our language demands that we say it began here and it will end there.
+In Asia, and in the Gnostic teachings, which are similar to Asian teachings, there's a totally different paradigm of creation. And according to the Asian paradigm, there was no beginning. Nothing ever really began? It's always been here. There was no beginning. It's a process of eternal becoming.
+
+[02:42:07] Art Bell:  
+Hmm.
+
+[02:42:08] John Lash:  
+And this paradigm of eternal becoming is also what you find in the wisdom of indigenous people, like the Australian Aborigines and the American Indians, and it's called the Dreamtime. It means that we are living in a cosmic process which never had a beginning and will never have an end. Now that's very disturbing to us in the West because our paradigm that's installed in our brains and our language demands that we say it began here and it will end there.
 
 [02:42:37] Art Bell:  
 Well, yeah, in really though, it's as difficult a concept to grasp as the creation process, as we know it-I mean, both are just impossible to deal with.
@@ -2014,10 +2041,22 @@ Hello.
 Yes. Hello has been established. Now, now go ahead.
 
 [02:43:22] Caller 8:  
-Hi. I have a question. Could religion be a part of the Archon alien agenda to control humanity, and my other question is, could Jesus be the result of who, by the way, Elaine Pagels that he, in another Harvard scholar, said that he worshipped Sophia. But could Jesus himself be a result of interbreeding, like Noah was supposed to have been? So there's like two questions really. Religion being okay, I got the ark.
+Hi. I have a question. Could religion be a part of the Archon alien agenda to control humanity, and my other question is, could Jesus be the result of who, by the way, Elaine Pagels that he, in another Harvard scholar, said that he worshipped Sophia. But could Jesus himself be a result of interbreeding, like Noah was supposed to have been? So there's like two questions really. Religion being used by the arch-
+
+[02:43:53] John Lash:  
+Okay, I got them.
 
 [02:43:54] Art Bell:  
-All right, I think we've got both actually. Yes,
+All right, I think we've got them both actually.
+
+[02:43:55] John Lash:  
+That's very clear.
+
+[02:43:55] Caller 8:  
+Jesus and all that.
+
+[02:43:56] Art Bell:  
+Yes. Yes.
 
 [02:43:57] John Lash:  
 I'll answer both of them specifically and as concisely as I can. The first question raises an aspect of the Gnostic message that we could easily spend another three hours discussing. So I'm just going to give it to you hard and fast. Yes, indeed, the Gnostics did say specifically that certain religious beliefs, especially the belief in a divine redeemer, was it is an implant in the human mind by the archontic forces. So Gnosticism contains, and this is not again my interpretation. Scholars all agree on this point. Gnosticism contains a critique of the belief systems inherent to Judaism and Christianity, and especially a critique of the Messiah or redeemer complex, which Gnostics rejected as a delusional belief, and they connected it with the archons. So that's the answer to the first part of your question. I hope that's clear. Secondly, no, there is no indication that I know of. Again, Jesus, the word Jesus, and even the word Christ, are used in a particular way in Gnosticism that must not be confused with the way they are used in Christianity. This is one of the biggest problems in sorting out the Gnostic materials. But as far as I know, no, there's no indication that Jesus would have been any kind of a hybrid. You know what the Gnostics mean when they use the word Jesus? They mean not a person, not a historical person. They call Jesus the Mesotes, which is a strange made-up word you find only in Gnosticism, and the Mesotes really means the inner guide or inner pilot. So when Gnostics referred to Jesus, they were not referring to any historical person. They were referring to something that they believe exists in each human being as an inner guiding force, a pilot.

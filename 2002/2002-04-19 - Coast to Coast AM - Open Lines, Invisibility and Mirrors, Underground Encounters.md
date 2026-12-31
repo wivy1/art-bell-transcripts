@@ -293,7 +293,13 @@ Yep.
 Okay. What's up?
 
 [00:34:07] Caller 5 (Eric):  
-All right, I got a mirror story and a mirror story. A couple of plasma ball stories, if you want to hear those. But the mirror story is much better.
+All right, I got a mirror story and-
+
+[00:34:09] Art Bell:  
+A mirror story.
+
+[00:34:10] Caller 5 (Eric):  
+Couple of plasma ball stories, if you want to hear those. But the mirror story is much better.
 
 [00:34:13] Art Bell:  
 No, just give that to me.
@@ -1597,7 +1603,7 @@ In other words, all the things, all the modern things were gone,
 And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she just got back under the covers and cried herself back to sleep, and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
 
 [01:41:51] Art Bell:  
-So I suppose somebody of that level a medicine man probably has a lot of disdain for people who toy around with this kind of thing
+So I suppose somebody of that level a medicine man probably has a lot of disdain for people who toy around with this kind of thing, eh?
 
 [01:42:00] Caller 20 (Lisa):  
 It makes a lot of extra work, and I've helped him on a few things where people have done that. But in this one particular time, I didn't see the creatures that he was dealing with. But he threw them against by the song and the chant that he was doing, and the drumming that someone else was doing.

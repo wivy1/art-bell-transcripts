@@ -356,10 +356,10 @@ And you're probably yet a couple of weeks away,
 At least, at least because we have to do it correct. We have, as you now know, enemies out there who are looking for us to make any misstep, certainly in terms of technical fact.
 
 [00:40:27] Art Bell:  
-Richard C. Hoagland with to the Rockies. You're on the air with Richard C. Hoagland. Hi.
+Richard Hoagland with enemies? West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [00:40:34] Caller 4 (Mike):  
-Hi, Art. Hi, Mister Hoagland. This is Mike calling from well, it's California.
+Hi, Art. Hi, Mister Hoagland. This is Mike calling from Willits, California.
 
 [00:40:40] Art Bell:  
 Hi, Mike.
@@ -521,7 +521,7 @@ This afternoon. Oh, actually, yesterday. Now, afternoon.
 All right.
 
 [00:56:31] Lindsey Tackett:  
-And I didn't. I didn't. I didn't call him per se because I didn't have his. I didn't even know who wrote the article because I was hearing bits and pieces from your show, and then I forgot his name. So I went to on on America Online. I went to your website, and then I went to Richard's website, and then I saw his name, Harry Harry F. Rosenthal, and then I wrote his name down. Then I called up the science writer at the Washington Post, and lo and behold, his booth, or whatever it's set up, was right next to Harry's.
+And I didn't. I didn't. I didn't call him per se because I didn't have his. I didn't even know who wrote the article because I was hearing bits and pieces from your show, and then I forgot his name. So I went to on on America Online. I went to your website, and then I went to Richard's website, and then I saw his name, Harry Harry F. Rosenthal, and then I wrote his name down. Then I called up the science writer at the Washington Post, and lo and behold, his booth, or however it's set up, was right next to Harry's.
 
 [00:57:01] Art Bell:  
 Mm-hmm.
@@ -692,10 +692,7 @@ All right, I think this is very revealing. Now, Lindsey Tackett is just a listen
 Hi, Art. Hi, Richard.
 
 [01:06:15] Art Bell:  
-Right.
-
-[01:06:16] Art Bell:  
-Hi, hi, Lindsey. Please continue, Lindsey. With anything else, any characterizations you can give us of what Mr. Rosenthal said?
+Right. Hi, hi, Lindsey. Please continue, Lindsey. With anything else, any characterizations you can give us of what Mr. Rosenthal said?
 
 [01:06:25] Richard C. Hoagland:  
 Well, let me ask a question, Art.
@@ -2286,7 +2283,16 @@ Okay.
 All right. Yeah, I just wanted to I wanted to comment on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when you actually stated that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. You know, I was listening the night that you were talking about the 39 people that committed suicide, you know, supposedly, and I remember using the word "hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I get the impression that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
 
 [02:39:12] Richard C. Hoagland:  
-Well, I'm sorry you're disappointed, but when you're dealing with something as serious as this, you have to call the spade a spade. If the deaths were not accidental, they were murder. It's very binary. All right. Either either they died inadvertently or they died because someone wanted them to die.
+Well, I'm sorry you're disappointed, but when you're dealing with something as serious as this, you have to call the spade a spade. If the deaths were not accidental, they were murder. It's very binary.
+
+[02:39:22] Art Bell:  
+All right.
+
+[02:39:22] Richard C. Hoagland:  
+Either either they died inadvertently or they died because someone wanted them to die.
+
+[02:39:27] Art Bell:  
+All right, Richard.
 
 [02:39:27] Richard C. Hoagland:  
 Our question is, which is it?

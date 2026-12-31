@@ -2518,16 +2518,19 @@ We do stupid things every day, but hopefully we'll evolve quickly.
 Okay, well that's good. Thank you very much. I appreciate getting on.
 
 [02:52:40] Art Bell:  
-All right, you bet. Thank you very much for the call and take care. West of the Rockies, you're on air with Alex Collier. Hi.
+All right.
+
+[02:52:41] Caller 15 (Bob):  
+All right.
+
+[02:52:41] Art Bell:  
+You bet. Thank you very much for the call and take care. West of the Rockies, you're on air with Alex Collier. Hi.
 
 [02:52:46] Caller 16 (Debbie):  
 Hi, Art. Hi, Alex. How are you?
 
 [02:52:48] Alex Collier:  
-I'm fine.
-
-[02:52:49] Art Bell:  
-Hi.
+I'm fine. Hi.
 
 [02:52:49] Caller 16 (Debbie):  
 Thank you. This is Debbie. I'm calling from Puyallup, Washington.
@@ -2667,7 +2670,7 @@ I understand. East of the Rockies, you're on the air with Alex Collier. Hello.
 [03:01:41] Caller 19:  
 Hello, Art. Hello, Alex.
 
-[03:01:42] Art Bell:  
+[03:01:42] Alex Collier:  
 Hi, sir.
 
 [03:01:43] Caller 19:  

@@ -275,9 +275,27 @@ But as soon as you go into normal, relaxed conversation or highly emotional spee
 Oh, that's fascinating. All right, why don't we do one more before the bottom of the hour?
 
 [00:18:43] David John Oates:  
-Okay. Well, actually, I just cued up a famous soundbite. I actually moved on to another one. This is Neil Armstrong taking his famous first words onto the moon. Obviously, a very highly emotional situation. All right. All right.
+Okay. Well, actually, I just cued up a famous soundbite. I actually moved on to another one. This is Neil Armstrong taking his famous first words onto the moon.
+
+[00:18:51] Art Bell:  
+Oh!
+
+[00:18:51] David John Oates:  
+Obviously, a very highly emotional situation.
 
 [00:18:56] Art Bell:  
+All right.
+
+[00:18:56] David John Oates:  
+Okay?
+
+[00:18:56] Art Bell:  
+All right.
+
+[00:18:57] David John Oates:  
+Here-
+
+[00:18:57] Art Bell:  
 Neil Armstrong.
 
 [00:18:57] David John Oates:  
@@ -358,8 +376,17 @@ Oh, all right, we'll see if we can find it for you. But if you, boy, would I lov
 [00:20:49] David John Oates:  
 I have got so many mysteries for you guys.
 
-[00:20:51] David John Oates:  
-I've been doing this for 13 years.
+[00:20:52] Art Bell:  
+I'm-
+
+[00:20:52] David John Oates:  
+I've been-
+
+[00:20:52] Art Bell:  
+All right, David.
+
+[00:20:53] David John Oates:  
+I've been doing this for 13 years. I've done-
 
 [00:20:54] Art Bell:  
 I understand, David. Hold tight. David John Oates is my guest. Reverse speech is the topic. We'll be right back.
@@ -587,7 +614,13 @@ Damn it! You see men. I give snow.
 In the next. There we go.
 
 [00:32:58] Art Bell:  
-Okay, I heard that. Not as clearly, perhaps, as some of the others, but it was discernible.
+Okay, I heard that. Not as clearly, perhaps, as some of the others, but I-
+
+[00:33:02] David John Oates:  
+Yeah.
+
+[00:33:02] Art Bell:  
+It was discernible.
 
 [00:33:05] David John Oates:  
 Yeah. Okay. Okay. So let's look at some more on O.J. Simpson. Reverse speech has a fairly peculiar complementarity. What you're saying forwards will generally relate to what's being saying in reverse. So, in light of that, here he is talking about the American institution blocking him from making some money. So here it is forward.
@@ -1109,16 +1142,22 @@ All right.
 Just proud to be part of it right now. I, I can't control what happens at this stage. I.
 
 [01:00:52] David John Oates:  
-We missed the beginning of them. "I'm just proud to be a part of it right now," is what he says forward, and backwards, he says, "I'll be vain."
+We missed the beginning of them. "I'm just proud to be a part of it right now," is what he says forwards,
+
+[01:00:56] Art Bell:  
+All right.
+
+[01:00:56] David John Oates:  
+And backwards, he says, "I'll be vain."
 
 [01:00:59] Art Bell:  
-"I'll be vain."
+"I'll be vain?"
+
+[01:01:00] Tom Cruise (reversed recording):  
+I'll be vain. I'll be vain. I'll be vain.
 
 [01:01:07] David John Oates:  
-There we go.
-
-[01:01:08] David John Oates:  
-And so you watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in the future. Some of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually us hearing and responding to the reverse phrases.
+There we go. And so you watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in the future. Some of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually us hearing and responding to the reverse phrases.
 
 [01:01:59] Art Bell:  
 At the subconscious level, so it manifests itself.
@@ -1439,10 +1478,7 @@ Okay, let's. Ah, look, this is a classic one. This one got me into a lot of trou
 Sure. Sure.
 
 [01:17:52] David John Oates:  
-This is the Prime Minister of Australia just after he won the 1987 general election. Now he was a bit of a character, and he's actually in the Guinness Book of Records as winning the World Beer Drinking Championship.
-
-[01:18:06] David John Oates:  
-And as part of his election campaign, he swore off
+This is the Prime Minister of Australia just after he won the 1987 general election. Now he was a bit of a character, and he's actually in the Guinness Book of Records as winning the World Beer Drinking Championship. And as part of his election campaign, he swore off al-
 
 [01:18:13] Art Bell:  
 Alcohol.
@@ -1613,7 +1649,19 @@ All right. Well, what are you saying? Let's indeed get our audience involved, an
 And let me give you some pointers on how to find it, too.
 
 [01:24:11] Art Bell:  
-All right, okay, all right, okay, yes.
+All right.
+
+[01:24:11] David John Oates:  
+All right, okay.
+
+[01:24:12] Art Bell:  
+All right.
+
+[01:24:13] David John Oates:  
+Okay?
+
+[01:24:13] Art Bell:  
+Yes.
 
 [01:24:14] David John Oates:  
 Oh, do you want me to do that now?
@@ -2486,7 +2534,16 @@ Right. So one night I decided, "Okay, I'm just going to see where it goes." Beca
 Yep.
 
 [02:12:17] Caller 9 (Dennis):  
-So I went ahead and just relaxed and went with it, and there was a feeling of propulsion at an incredible rate from my head to my toes, and going, I guess would be to the west, is the way my bed would face. So it felt like I was being propelled. Okay. And once that stopped, there's a buzzing. When this all when the onset of this comes, there's a buzzing that the best I can describe it is from your, the top of your head to about the middle of your abdomen, and loud ringing in your ears.
+So I went ahead and just relaxed and went with it, and there was a feeling of propulsion at an incredible rate from my head to my toes, and going, I guess would be to the west, is the way my bed would face. So it felt like I was being propelled. Okay. And once that stopped, there's a buzzing. When this all when the onset of this comes, there's a buzzing that the best I can describe it is from your, the top of your head to about the middle of your abdomen,
+
+[02:12:49] Art Bell:  
+Mm-hmm.
+
+[02:12:50] Caller 9 (Dennis):  
+And loud ringing in your ears.
+
+[02:12:53] Art Bell:  
+Mm-hmm.
 
 [02:12:53] Caller 9 (Dennis):  
 And so as soon as the propelling was done, that the buzzing sort of subsided, and I wanted... I could see my hand because like I said, sometimes my eyes will be a little bit open.
@@ -3233,7 +3290,19 @@ Yeah, that was interesting.
 Interesting.
 
 [02:51:39] Caller 19 (Jane):  
-And then one other comment about the reverse speech when I think it was a fax. They said, "Did he ever study animals?" Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
+And then one other comment about the reverse speech when I think it was a fax. They said, "Did he ever study animals?"
+
+[02:51:47] Art Bell:  
+Yes.
+
+[02:51:47] Caller 19 (Jane):  
+And I have a parrot that talks, and since he said
+
+[02:51:51] Art Bell:  
+Uh-huh.
+
+[02:51:52] Caller 19 (Jane):  
+That the reverse speech was in metaphors, didn't he say that?
 
 [02:51:56] Art Bell:  
 Yes, he did. Well, sometimes it is in metaphors.

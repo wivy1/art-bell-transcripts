@@ -2908,10 +2908,10 @@ Whereas you could be instead in Detroit, hip-deep in snow or something.
 Oregon.
 
 [02:11:47] Art Bell:  
-Really living, huh? Oregon.
+Really living, huh? Oregon? Yeah.
 
 [02:11:48] Caller 21 (Larry):  
-Yeah. Oregon. Think of the global warming. You want to? You don't want to be here. A couple things. If your cats, if your kitty cats, shown themselves, I think they were afraid they were going to be shot the other night.
+Oregon. Think of the global warming. You want to? You don't want to be here. A couple things. If your cats, if your kitty cats, shown themselves, I think they were afraid they were going to be shot the other night.
 
 [02:12:00] Art Bell:  
 Well,

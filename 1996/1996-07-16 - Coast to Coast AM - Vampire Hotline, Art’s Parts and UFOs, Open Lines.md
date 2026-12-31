@@ -514,10 +514,7 @@ I think that, yeah, I agree with that too. But my question is-
 God, I feel so sorry saying things like that.
 
 [00:56:30] Caller 8:  
-Oh, I know.
-
-[00:56:30] Caller 8:  
-My my my question is is can anyone verify? You know, because me and my brother both remember it, but you know.
+Oh, I know. My question is, can anyone verify? You know, because me and my brother both remember it, but you know.
 
 [00:56:38] Art Bell:  
 Well, I can't, but maybe, you know, somebody in the-
@@ -766,13 +763,13 @@ All right. Well, I don't want to identify you too closely. You're telling us you
 I really am a vampire.
 
 [01:08:39] Art Bell:  
-All right. What? First of all, what?
+All right. What- First of all, what is-
 
 [01:08:42] Caller 12:  
 Let me clear up a couple of things, though.
 
 [01:08:43] Art Bell:  
-Please. What? In other words, what is a vampire? So we all might understand. I read the. You heard the facts. I read. I take it on the internet deal.
+Please. What? In other words, what is a vampire? So we all might understand. I read the f- You heard the fax I read, I take it, on the internet deal?
 
 [01:08:52] Caller 12:  
 I'm afraid that I'm not familiar with that.
@@ -1123,13 +1120,19 @@ Yes, and the cowards. Well, I don't call myself a coward, but the more timid amo
 Now, how many? All right, let me stop you there. There's a lot of jokes about guys who go up to women on the street, you know, and say, "Hey, let's have sex," right? Usually, it it gets them a slap in the face. I would think going up to somebody, or even in a social circumstance, and saying something like, "Hey, how about a little blood?" just wouldn't go over. I mean, how do you get somebody to agree to that?
 
 [01:22:08] Caller 15:  
-Well, there's like a mutual attraction, or on some level, you can see who's you can sense who's into that.
+Well, there's like a mutual attraction, or on some level, you can see who's-
+
+[01:22:14] Art Bell:  
+Ah, mm-hmm. See.
+
+[01:22:16] Caller 15:  
+You can sense who's into that.
 
 [01:22:18] Art Bell:  
 So then there is an element. You say not seduction, but
 
 [01:22:24] Caller 15:  
-It's not. It has nothing to do with that.
+It's not. It has nothing to do with sex.
 
 [01:22:25] Art Bell:  
 I understand, but it's a kind of a seduction, though, isn't it?
@@ -1207,10 +1210,10 @@ Well, let me rack up the years here. Intensely, no more than five.
 Five years.
 
 [01:24:28] Caller 15:  
-And but you know what the AIDS thing that really put a cramp in my style. That that was.
+And, but you know, with the AIDS thing, that really put a cramp in my style. That was-
 
 [01:24:34] Art Bell:  
-Yeah, a lot of people.
+Yeah, I- a lot of people have been asking me about that.
 
 [01:24:35] Caller 15:  
 That was kind of the beginning of the end. That's when I just started to get it. It got became so difficult.
@@ -1618,13 +1621,16 @@ Oh, I often do it once every two weeks. If I'm really, really in the mood, maybe
 What about the law? I mean, do you not fear being caught in the act?
 
 [01:42:31] Caller 18 (Peter):  
-No. Never. Never have it.
-
-[01:42:38] Caller 18 (Peter):  
-That's one of the things you lose. There is nothing to fear now. There is nothing to fear.
+No. Never. Never have, and that's one of the things you lose. You- there is nothing to fear now. There is nothing to fear.
 
 [01:42:44] Art Bell:  
-Once the soul is gone and lost. Is it, as we understand it, evil?
+Once the soul is gone-
+
+[01:42:45] Caller 18 (Peter):  
+Yeah.
+
+[01:42:45] Art Bell:  
+-and lost. Is it, as we understand it, evil?
 
 [01:42:53] Caller 18 (Peter):  
 Evil.
@@ -3103,22 +3109,46 @@ Oh my,
 and each of the clansmen were wearing on their robes the insignia. I believe it designates thirty second or thirty third degree Freemason.
 
 [02:39:22] Art Bell:  
-Yeah. Okay. All right. Thank you. Have a good morning. On the first-time caller, no, the Vampire Line. You're on the Vampire Line.
+Yeah. Okay. All right. Thank you. Have a good morning. On the first-time caller li- no, the Vampire Line. You're on the air. Hello.
+
+[02:39:27] Caller 38:  
+The Vampire Line.
+
+[02:39:28] Art Bell:  
+That's-
 
 [02:39:28] Caller 38:  
 I've already called you once before.
 
 [02:39:30] Art Bell:  
+Not, not ton-
+
+[02:39:31] Caller 38:  
+It took a-
+
+[02:39:31] Art Bell:  
 Not, not tonight, right?
 
 [02:39:33] Caller 38:  
-Oh no, no, not tonight.
+Oh no, no.
+
+[02:39:34] Art Bell:  
+All right.
+
+[02:39:34] Caller 38:  
+Not tonight.
 
 [02:39:35] Art Bell:  
 Yes, ma'am.
 
 [02:39:35] Caller 38:  
-A long time ago. All right. This took a lot of courage because I usually don't like to talk about what I am, but I can dispel a couple of myths for you.
+A long time ago.
+
+[02:39:36] Art Bell:  
+All right.
+
+[02:39:39] Caller 38:  
+This took a lot of courage because I usually don't like to talk about what I am, but I can dispel a couple of myths for you.
 
 [02:39:49] Art Bell:  
 Fire away. Take take a bite out of it.
@@ -3445,19 +3475,10 @@ What?
 HAARP has not been going on for the number of years that we have been seeing crop circles. How about that?
 
 [02:51:08] Caller 41 (Harv):  
-Well, that's okay.
-
-[02:51:12] Caller 41 (Harv):  
-You got me in a corner.
+Well, that's okay. You got me in a corner.
 
 [02:51:13] Art Bell:  
-Just a little monkey wrench there,
-
-[02:51:15] Caller 41 (Harv):  
-But
-
-[02:51:16] Art Bell:  
-It was a good thought, sir. Thank you.
+Just a little monkey wrench there, but it was a good thought, sir. Thank you.
 
 [02:51:43] Art Bell:  
 All right, back now to the telephones and let's see, wildcard line. You're on the air.
@@ -4171,7 +4192,7 @@ Okay. Did you hear anything about what he said? I have about 10 people that are 
 No, I'm.
 
 [03:21:50] Caller 54:  
-Because we couldn't it.
+Because we couldn't see it.
 
 [03:21:51] Art Bell:  
 No, I'm sorry. I have not heard, and I did not see it myself.

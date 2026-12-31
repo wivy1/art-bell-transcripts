@@ -95,16 +95,16 @@ Yeah. To me, that you know, that's my opinion. But I work in graphic arts. I can
 Okay. I just, you know, I want to know what it is before I go any further. I want to know what it is I'm looking at. So that's your best guess, huh?
 
 [00:27:32] Caller 2:  
-Yeah, I was wondering if you're going to have Harlan on. I'm working a couple blocks where she lives.
+Yeah, I was wondering if you're going to have Harlot on. I'm working a couple blocks where she lives.
 
 [00:27:39] Art Bell:  
-Harlan?
+Harlot?
 
 [00:27:40] Caller 2:  
 Yeah.
 
 [00:27:41] Art Bell:  
-It's been a while. I might have Harlan on again, but she pretty well said what she wanted to say. I don't know there would be value to having her on for another hour or two, saying hail Satan and that sort of thing.
+It's been a while. I might have Harlot on again, but she pretty well said what she wanted to say. I don't know there would be value to having her on for another hour or two, saying hail Satan and that sort of thing.
 
 [00:27:53] Caller 2:  
 Well, yeah, I could see that. All right. Well, I just figured I'd let you know what I thought.
@@ -149,7 +149,7 @@ I'm sure you would.
 But you know, it's just one of those things. You go, oh, really? Uh-oh.
 
 [00:29:10] Caller 3:  
-Also, the way you're setting up the table for the pictures, I haven't had a chance to look at them, and I'm no expert. I'm just a college student, but I think so. I don't. I don't know the way. The way you're setting up seems like they're either in South Korea or I mean North Korea or Iraq, from the way you're setting it up.
+Also, the way you're setting up the table for the pictures, I haven't had a chance to look at them, and I'm no expert. I'm just a college student, but I think so. I don't. I don't know the way. The way you're setting up seems like they're either in South Korea or I mean North Korea or Iraq, from the way you're setting it up. But that's just a guess.
 
 [00:29:26] Art Bell:  
 Well, I have no comment. I can't comment.
@@ -635,7 +635,13 @@ We're at the bottom of the hour, and I want a break here. And now, isn't this in
 You know, I really do wonder sometimes how long they are going to leave me on the air. We just keep pushing the envelope a little farther and a little farther, and it'll be kind of interesting to see when the envelope tears. All right, here we go. Here comes Peter Davenport once again from the UFO Reporting Center in Seattle. And as we began to discuss at the bottom of the hour, he had an initial report from this apparent civil service employee, a public relations type, who admitted yes there had been an incident at Bangor, but then when KOMO TV called him to check on the report, he apparently denied it to them. Correct, Peter?
 
 [01:00:04] Peter Davenport:  
-That is my understanding at this time. All like it's rumor at this stage, but it's a reliable rumor as far as I know. And also, as if things don't happen fast enough in this business, Art, I just took a call from the gentleman over in Poulsbo, Washington, whose voice our listeners just heard in the last audio cut.
+That is my understanding at this time. All like it's rumor at this stage, but it's a reliable rumor as far as I know.
+
+[01:00:10] Art Bell:  
+Uh-huh.
+
+[01:00:11] Peter Davenport:  
+And also, as if things don't happen fast enough in this business, Art, I just took a call from the gentleman over in Poulsbo, Washington, whose voice our listeners just heard in the last audio cut.
 
 [01:00:23] Art Bell:  
 Yes.
@@ -1031,7 +1037,7 @@ Absolutely not. But we did find out after you know the house was kind of active,
 I hear you. Now that is creepy. That is really creepy.
 
 [01:16:05] Caller 6 (Sandy):  
-It just made it just makes the hair stand up, you know. I'm used to it now, but it used to just make my hair stand up.
+Isn't it? It just made- It just makes the hair stand up, you know. I'm used to it now, but it used to just make my hair stand up.
 
 [01:16:10] Art Bell:  
 Well, I'm not. So, play it one last time. Hit it one last time. I want to listen very carefully.
@@ -1070,10 +1076,16 @@ The minute the leader is over, then this comes on, and then whatever your daught
 Right. It's like it just moved everything over, and this voice was just there.
 
 [01:17:10] Art Bell:  
-Well, I would have totally, totally, freaked out. In fact, I would have called. Did you get in touch with anybody? Did you consult an exorcist?
+Well, I would have totally, totally, freaked out. In fact, I would have called.
+
+[01:17:15] Caller 6 (Sandy):  
+I did.
+
+[01:17:16] Art Bell:  
+Did you get in touch with anybody? Did you consult an exorcist?
 
 [01:17:19] Caller 6 (Sandy):  
-No, I just played it for a couple of days of calling a Catholic priest or something, you know, to rid the house of this entity. But I ended up just getting really mad, and I just stood there and I just said, you know, you leave us alone. When you start paying rent on this house, then you can haunt it. But until then, leave us alone. And my kids just like mom. But I did not want my kids all sleeping on the couches because they were afraid of their rooms and that kind of thing.
+No, I contemplated for a couple of days of calling a Catholic priest or something, you know, to rid the house of this entity. But I ended up just getting really mad, and I just stood there and I just said, you know, you leave us alone. When you start paying rent on this house, then you can haunt it. But until then, leave us alone. And my kids just like mom. But I did not want my kids all sleeping on the couches because they were afraid of their rooms and that kind of thing.
 
 [01:17:49] Art Bell:  
 I don't blame them.
@@ -1418,10 +1430,16 @@ Ah, yes.
 And my theory is that actually it's just going to be a construction of the New World Order.
 
 [01:41:58] Art Bell:  
-So that that that then your theory is that they are of Earth and they are being
+So then your theory is that they are of Earth and they are being-
 
 [01:42:04] Caller 12 (Jack):  
-No. I believe no. I believe that there has been alien aliens that came to Earth, but I think they're not really interested because we're not very interesting. But I think the governments taking some of that technology and they're going to put to their own use to impose a New World Order.
+No. I believe that they have-
+
+[01:42:05] Art Bell:  
+No?
+
+[01:42:06] Caller 12 (Jack):  
+I believe that there has been alien- aliens that came to Earth, but I think they're not really interested because we're not very interesting. But I think the governments taking some of that technology and they're going to put to their own use to impose a New World Order.
 
 [01:42:21] Art Bell:  
 Well, they sure aren't doing much of a very good job of it just yet. Right. And the world is in more disorder than ever. If there's any new world order out there, even at a subterranean level politically, then what the hell's going on in India?
@@ -2767,8 +2785,8 @@ Sir, I.
 [02:36:07] Caller 28:  
 Okay, four days ago, Mexico had to close its schools in its major cities because temperatures there in the morning reached over 118 degrees.
 
-[02:36:16] Art Bell:  
-Yep, I can verify what you're saying. In fact, several were killed by it. Let me tell you something before you go on. We got plenty of time. Don't worry. Do you know that here in the desert where I am right now, I live near Death Valley, and that is one of the hottest spots in our nation, right?
+[02:36:15] Art Bell:  
+Hundred and eighteen. Hundred and eighteen degrees. Yep, I can verify what you're saying. In fact, several were killed by it. Let me tell you something before you go on. We got plenty of time. Don't worry. Do you know that here in the desert where I am right now, I live near Death Valley, and that is one of the hottest spots in our nation, right?
 
 [02:36:37] Caller 28:  
 Right.
@@ -2909,18 +2927,18 @@ This is it. All right. I've been living this for 10 years. You get it? I've been
 But I mean, how can you absolutely know this is it?
 
 [02:41:56] Caller 29 (Doctor Strange Groove):  
-Because I got a hundred prophecies stacked in my ceiling in my room telling me the warning. You get it?
+Because I got a hundred prophecies stacked to my ceiling in my room telling me the warning. You get it?
 
 [02:42:01] Art Bell:  
-You-
+You do?
 
 [02:42:02] Caller 29 (Doctor Strange Groove):  
-Yes.
+Yes. I sent you some stuff.
 
 [02:42:03] Art Bell:  
 That must be kind of messy.
 
-[02:42:04] Caller 29 (Doctor Strange Groove):  
+[02:42:06] Caller 29 (Doctor Strange Groove):  
 I sent you some stuff. Strange groove. But here it is. The warning. The comet will come past the sun. Part will break off. Part will go in towards the sun. Another part will hit the moon, and another part will scrape our atmosphere, causing the illumination. The warning.
 
 [02:42:23] Art Bell:  

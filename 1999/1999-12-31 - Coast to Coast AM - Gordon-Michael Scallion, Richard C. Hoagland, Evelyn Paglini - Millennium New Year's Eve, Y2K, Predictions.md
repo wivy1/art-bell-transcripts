@@ -2719,10 +2719,7 @@ Yes, I did.
 He said the whole part of Columbus lost power at twelve oh two, and they immediately said it's not Y2K related.
 
 [03:34:13] Caller 15 (Brother Billy):  
-Oh, it's just a coincidence.
-
-[03:34:17] Caller 15 (Brother Billy):  
-I do have a prediction I want to give you, but first I want to say I would really like to have you bring on a couple of guests, Sir Laurence Gardner. Familiar?
+Oh, it's just a coincidence. I do have a prediction I want to give you, but first I want to say I would really like to have you bring on a couple of guests, Sir Laurence Gardner. Familiar?
 
 [03:34:28] Art Bell:  
 Sir Laurence Gardner?
@@ -3330,10 +3327,7 @@ I got a prediction for you.
 You do. Where are you?
 
 [03:58:55] Caller 22 (Todd):  
-I'm going across Illinois. I'm a truck driver.
-
-[03:58:58] Caller 22 (Todd):  
-My name's Todd.
+I'm going across Illinois. I'm a truck driver. My name's Todd.
 
 [03:58:59] Art Bell:  
 Okay. And what do you predict for the year 2000?
@@ -4995,7 +4989,7 @@ Is that your final answer?
 Yeah. I don't know. I know it's not the name though.
 
 [04:41:43] Art Bell:  
-It's still my hundred. I know.
+It's still my hundred.
 
 [04:41:46] Caller 36:  
 What's the name?
@@ -5529,10 +5523,7 @@ Oh no! You want to take a guess?
 Doesn't ring a bell.
 
 [05:01:52] Art Bell:  
-No?
-
-[05:01:55] Art Bell:  
-One hundred is safe. You give up?
+No? My hundred is safe. You give up?
 
 [05:01:59] Caller 41:  
 I hate to, but...
@@ -5543,14 +5534,20 @@ That's a yes?
 [05:02:03] Caller 41:  
 I can't identify that one.
 
-[05:02:07] Art Bell:  
-All right. Man, I play it all the time.
+[05:02:05] Art Bell:  
+All right.
 
-[05:02:12] Caller 41:  
-Yeah.
+[05:02:08] Caller 41:  
+Oh.
 
-[05:02:13] Art Bell:  
-Well, good try, sir.
+[05:02:10] Art Bell:  
+Man, I play it all the time.
+
+[05:02:11] Caller 41:  
+"The Happening."
+
+[05:02:12] Art Bell:  
+Yeah. Well, good try, sir.
 
 [05:02:15] Caller 41:  
 Well, it was amazing. See you later.
@@ -7173,16 +7170,22 @@ Yeah, based on the Night People theme. And I think it'll be very popular with th
 Well, Ramona might certainly do something like that, but when it comes to me and clothing, if I didn't have Ramona, I'd be wearing the same thing every day.
 
 [06:05:55] Caller 53 (Barney):  
-Well, so would I if I didn't have my.
+Well, so would I if I didn't have my w-
 
 [06:05:58] Art Bell:  
-Well, that's an interesting prediction. It's number seventy-five, by the way.
+Well, that's an-
+
+[06:05:59] Caller 53 (Barney):  
+I think- I think we'll be-
+
+[06:05:59] Art Bell:  
+That's an interesting prediction. It's number seventy-five, by the way.
 
 [06:06:02] Caller 53 (Barney):  
-Oh, thank you. All right.
+Oh, thank you.
 
 [06:06:04] Art Bell:  
-So we'll see.
+All right. So we'll see.
 
 [06:06:06] Caller 53 (Barney):  
 Thank you, Art.

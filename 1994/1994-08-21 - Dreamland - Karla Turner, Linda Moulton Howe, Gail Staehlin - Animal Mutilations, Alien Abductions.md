@@ -980,8 +980,8 @@ Dr. Turner, thanks for doing the show.
 [01:07:12] Karla Turner:  
 Yeah, you're very welcome.
 
-[01:07:13] Caller 2 (Jim):  
-Art?
+[01:07:12] Caller 2 (Jim):  
+Art? Art?
 
 [01:07:14] Art Bell:  
 Yes.
@@ -989,7 +989,25 @@ Yes.
 [01:07:14] Caller 2 (Jim):  
 First of all, I had a question for you. I just was curious. I listened to the last couple of shows you've done last couple of weeks, and you always seem to hint at a- you always seem to ask your guests about the creator. What is your personal theory as to the creator bit?
 
-And as for your guest, Doctor Turner, what exactly are we talking about as far as the numbers go for this kind of this phenomenon? And is it happening worldwide? I mean, outside the country, and is there research being done in other countries?
+And as for your guest-
+
+[01:07:32] Art Bell:  
+Yes.
+
+[01:07:32] Caller 2 (Jim):  
+Doctor Turner-
+
+[01:07:33] Karla Turner:  
+Yes.
+
+[01:07:35] Caller 2 (Jim):  
+What exactly are we talking about as far as the numbers go for this kind of this phenomena? And is it happening worldwide? I mean, outside the country?
+
+[01:07:45] Karla Turner:  
+Yes.
+
+[01:07:45] Caller 2 (Jim):  
+And is there research being done in other countries?
 
 And also, I had a couple of theories that I wanted to run by you. The implant thing, being of organic materials that aren't otherworldly, wouldn't that- isn't the best? I mean, I buy into the theory that that's just simply so they're not detected.
 
@@ -1007,8 +1025,11 @@ And of course, you've heard the story of the person who did use a video camera s
 [01:09:08] Art Bell:  
 Mm-hmm.
 
+[01:09:09] Karla Turner:  
+You know.
+
 [01:09:10] Art Bell:  
-You know, what about getting the help of a third person, literally handcuffing yourself to the bed?
+What about getting the help of a third person, literally handcuffing yourself to the bed?
 
 [01:09:15] Karla Turner:  
 I have one. One person right now has become- has reached that point where they have tried tying themselves to their- her- to her husband, or to the bed, and it doesn't seem to make any difference.
@@ -1517,7 +1538,7 @@ Not a thing.
 Not a thing.
 
 [01:36:40] Karla Turner:  
-Not-
+Not a thing.
 
 [01:36:40] Art Bell:  
 No, no more abductions in this country than in France?

@@ -2096,10 +2096,10 @@ Oh, it was a nightmare, and I'm rushed because I know there's a time frame and a
 There is a time frame. Hold on, I'll come back if there's really an end to this story. This is Midnight.
 
 [01:45:08] Caller 18 (James):  
-I was just rambling on there, and you kind of caught me off guard. Okay. Okay.
+I was just rambling on there, and you kind of caught me off guard. I've been holding for -
 
-[01:45:13] Art Bell:  
-But now here you are, so you've got to finish up your story.
+[01:45:12] Art Bell:  
+Okay. Okay, but now here you are, so you've got to finish up your story.
 
 [01:45:17] Caller 18 (James):  
 Okay. Well, this girl, she seemed to try to warn me to stay off this road, to stay away from the church. And now that we're actually seeing this little girl that was from my nightmares standing on the porch of this abandoned church, flailing around at 2 or 3 o'clock in the morning when there are no houses in the area. There's no houses on this road. It's just a little side road that this church happens to reside on now. What is a five or six year old girl who just- It's just unnatural.

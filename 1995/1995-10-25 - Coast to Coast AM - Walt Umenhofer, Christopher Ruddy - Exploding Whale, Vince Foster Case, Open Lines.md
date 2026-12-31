@@ -967,7 +967,13 @@ It was torn. And apparently the expert said, "Anytime you have a document, quest
 Sure.
 
 [00:55:47] Christopher Ruddy:  
-So already you have a prima facie case, as the English expert said, of suspicion. Then you look at the note, and first of all, the note. If you look at the note, which we have a photocopy of, and we had a huge blowup of it, right? And compare it, you can see that it is not a match. That the way he, the stroke structures are done, the flow, the slant of the letters is not the same.
+So already you have a prima facie case, as the English expert said, of suspicion. Then you look at the note, and first of all, the note. If you look at the note, which we have a photocopy of, and we had a huge blowup of it.
+
+[00:56:03] Art Bell:  
+Right.
+
+[00:56:03] Christopher Ruddy:  
+And compare it, you can see that it is not a match. That the way he, the stroke structures are done, the flow, the slant of the letters is not the same.
 
 [00:56:14] Art Bell:  
 So then, from a clear handwriting expertise point of view, which is a good science, it's a forgery.
@@ -985,10 +991,16 @@ Well, if I was Ken Starr,
 Yeah,
 
 [00:58:23] Christopher Ruddy:  
-I realized I had a forgery. I would realize immediately that there's a strong likelihood, as it was said at the conference today, that this is a murder. You have a much stronger case that it was a murder. If it was just a simple suicide, they wouldn't have gone to the plight to cover it up.
+I realized I had a forgery. I would realize immediately that there's a strong likelihood, as it was said at the conference today, that this is a murder. You have a much stronger case that it was a murder. If it was just a simple suicide, they wouldn't have gone to this length to cover it up.
 
 [00:58:38] Art Bell:  
-Either way, though, it's a president stopping story, possibly. In other words, obstruction of justice. Obstruction of justice, and that will take a president out of office every time if he was aware of it.
+Either way, though, it's a president stopping story, possibly. In other words,
+
+[00:58:45] Christopher Ruddy:  
+It's obstruction of just-
+
+[00:58:46] Art Bell:  
+Obstruction of justice, and that will take a president out of office every time if he was aware of it.
 
 [00:58:53] Christopher Ruddy:  
 Well, whether he was aware of it or not, you know, Nixon wasn't apparently aware of the burglary. Apparently, this administration, maybe the Clintons aren't aware of much that goes on.

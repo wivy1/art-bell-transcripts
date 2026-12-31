@@ -86,10 +86,22 @@ So what's going on?
 Yeah, had a bunch of rain the last two weeks.
 
 [00:15:01] Art Bell:  
+You want-
+
+[00:15:02] Caller 2:  
+Bunch of mosquitoes now.
+
+[00:15:03] Art Bell:  
 What do you think the temperature was where I am here today?
 
 [00:15:09] Caller 2:  
-Fahrenheit, I wouldn't even know because I'll make a guess. 79.
+Fahrenheit, I wouldn't even know because-
+
+[00:15:12] Art Bell:  
+Oh, make a guess.
+
+[00:15:14] Caller 2:  
+79.
 
 [00:15:16] Art Bell:  
 It was 106.
@@ -395,7 +407,7 @@ Oh, I know he's. He got shot up real bad, or his company got shot up real bad th
 Well, he was a reporter for CNN until a few days ago.
 
 [00:26:36] Caller 6 (Barry):  
-I thought he was always a reporter for ABC, and he was back on.
+I thought he was always a reporter for ABC, and he was back on ABC tonight.
 
 [00:26:39] Art Bell:  
 No, actually, no. He was a reporter for CBS.
@@ -2852,7 +2864,7 @@ Oh yes.
 And hallucinogens were one, and I am in perfect agreement with you. If you go to Central Mexico and you observe the mushroom cults and the curanderos, they've been doing this for thousands of years, and they don't have drug addiction down there. And these people use these hallucinogens in ways that benefit society. So this whole thing about, you know, I mean, there and there are different classes of drugs. Somebody who gets.
 
 [02:57:27] Art Bell:  
-And I am not. I don't want to encourage anybody to use a hallucinogenic, but generally hallucinogens are not addictive in the sense that narcotics. Our understanding of the way narcotics are.
+And I am not. I don't want to encourage anybody to use a hallucinogenic, but generally hallucinogens are not addictive in the sense that narcotics. Our understanding of the way narcotics are addictive.
 
 [02:57:38] Neil Slade:  
 Yeah, the chemistry in the brain of tryptamine derivatives, and by that we're talking about LSD and mushrooms, like the gentleman was just talking about. There's a certain class of chemicals. They can't be lumped together with chemicals like cocaine and heroin and opium. There's, you know, you can't generalize about drugs.
@@ -3176,7 +3188,7 @@ All right, good. West of the Rockies, you're on the air with Neil Slade at Coast
 Oh my gosh, what happened?
 
 [03:14:40] Art Bell:  
-Well, I didn't push the button. Now I have.
+Well, I didn't push the button. Now I have. So you're on the air.
 
 [03:14:42] Caller 25 (Mary):  
 Okay. This is Mary from Northern California near Chico.

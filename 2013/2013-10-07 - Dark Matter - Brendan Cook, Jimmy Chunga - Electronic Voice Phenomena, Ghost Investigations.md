@@ -326,13 +326,16 @@ And I'm sorry. What are they called again, please?
 It's the SB as in Bravo. S as in Sam. B as in Bravo. Number seven. SB7 Spirit Box. And it's from, I think-
 
 [00:37:21] Brendan Cook:  
-I'm not sure the manufacturer.
+I'm not sure the manufacturer on that.
 
 [00:37:23] Jimmy Chunga:  
 ITC or something.
 
+[00:37:24] Brendan Cook:  
+Yeah.
+
 [00:37:24] Art Bell:  
-Doesn't matter. They'll find it. They'll find it. We'll find it. The SB7 spirit box.
+Doesn't matter. They'll find it. They'll find it. We'll find it. The S B, Sugar Baker seven spirit box.
 
 [00:37:31] Jimmy Chunga:  
 Exactly,
@@ -1301,25 +1304,37 @@ Yes,
 Yeah,
 
 [01:29:56] Brendan Cook:  
-And it's attached to specifically the daughter.
+And it's attached to specifically the daughter. And-
 
 [01:30:02] Art Bell:  
 How do you know? How do you know that?
 
 [01:30:03] Jimmy Chunga:  
-The daughter is grown, by the way. Not a little girl, but a woman in her early thirties.
+The daughter is grown, by the way. Not a little girl, but-
+
+[01:30:05] Brendan Cook:  
+Yeah, yeah, we're not-
+
+[01:30:07] Jimmy Chunga:  
+A woman in her early thirties.
 
 [01:30:08] Brendan Cook:  
-Right.
+Right. And give you an idea, like-
 
 [01:30:09] Art Bell:  
 How do you know it's attached to her?
 
-[01:30:12] Brendan Cook:  
-Do you want to explain that?
+[01:30:13] Brendan Cook:  
+Do you want to explain this, or sh-
 
 [01:30:14] Jimmy Chunga:  
-I just. I don't know if I should. You know, I'll be as vague as I can without violating the privacy of the family. The father of the family suffered a violent death. Was found out on the street with a bullet in his head. Police ruled it a suicide. They don't feel it's a suicide. They said he had, you know, no pun intended. He had some personal demons, and shortly after his death, that's when the paranormal problems started happening with the family. They thought it was attached to the house they were in, so they moved, and it kept happening. And now they're in a new location. The kids are, you know, this this the daughter of the man who was killed. She has her own children now, and they're all mortified in this house. I have two hours of interviews of these people just sobbing and begging for help. And you know, Brendan was in the master bedroom of you know where this woman sleeps, and had objects thrown at him. We have, and this is the real giveaway here. Brendan, who you've known for years, Art, came to me and said, "I want to get the hell out of here."
+It-
+
+[01:30:14] Brendan Cook:  
+I just, I don't know if I should.
+
+[01:30:17] Jimmy Chunga:  
+You know, I'll be as vague as I can without violating the privacy of the family. The father of the family suffered a violent death. Was found out on the street with a bullet in his head. Police ruled it a suicide. They don't feel it's a suicide. They said he had, you know, no pun intended. He had some personal demons, and shortly after his death, that's when the paranormal problems started happening with the family. They thought it was attached to the house they were in, so they moved, and it kept happening. And now they're in a new location. The kids are, you know, this this the daughter of the man who was killed. She has her own children now, and they're all mortified in this house. I have two hours of interviews of these people just sobbing and begging for help. And you know, Brendan was in the master bedroom of you know where this woman sleeps, and had objects thrown at him. We have, and this is the real giveaway here. Brendan, who you've known for years, Art, came to me and said, "I want to get the hell out of here."
 
 [01:31:24] Brendan Cook:  
 I did, and here's the reason because Art and we've talked about this, and we can talk about it later. EVP is not normally heard at the time. I mean, it's not when you record this. It's not normally heard. You go back and you listen.
@@ -2120,10 +2135,7 @@ Is anyone here? Does anyone want to talk to me?
 Ooh, that's awfully clear. Very, very clear. There was blood.
 
 [02:09:19] Brendan Cook:  
-And again, it's clear it's a kid.
-
-[02:09:21] Brendan Cook:  
-I mean, it's...
+And again, it's clear it's a kid. I mean, it's...
 
 [02:09:22] Art Bell:  
 I know.
@@ -3139,10 +3151,16 @@ Hello.
 Hello. Yes.
 
 [03:10:25] Caller 7:  
-Yes. My question is, you guys are talking a lot of about like the EVPs and stuff like that. My question is like the physical. Like, have you guys had anything physically happen to you and Aiko? Yeah, like that.
+Yes. My question is, you guys are talking a lot of about like the EVPs and stuff like that. My question is like the physical. Like, have you guys had anything physically happen to you and like, uh-
+
+[03:10:40] Jimmy Chunga:  
+Yeah.
+
+[03:10:41] Caller 7:  
+Like that.
 
 [03:10:42] Art Bell:  
-The answer is clearly yes. I mean, we just heard that Brendan had things thrown at him and hit him in the head, and on and on and on. Right?
+The answer is clearly yes. I mean, we just heard that Brendan had things thrown at him and hit him in the head, and on and on and on. Right, Brendan?
 
 [03:10:49] Jimmy Chunga:  
 I've been scratched three times on my side, on my ribs.

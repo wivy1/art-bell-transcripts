@@ -146,13 +146,31 @@ Within four years, humanity.
 Yeah, and you know something else? I'm wondering. This is conspiracy theory, I know, but you know, I'm kind of thinking about The X-Files. I know I watched an episode dealing with the bees, and then I start thinking about all these microbiologists that have died, and it's funny how that's like amazing, and yet there's no accounting for all these scientists, that microbiologists that have died, and I start looking at that, I start connecting the dots, and I start wondering, geez, this just all, I mean, I don't know, it's crazy.
 
 [00:22:02] Art Bell:  
-Well, I'm not sure. I'm not sure they're connectable dots, but certainly we have lost a disproportionate number of microbiologists, scientists. We have lost a lot of our bees, and in fact, what 60% nationwide, I think 27, 28 states now, something like that. So something awful is going on, and it involves the environment. Now, I don't want to suggest. Yes, I do. Look, the political conservatives in America are not really wild about environmental concerns. So, you know, I'll leave it for you to judge those who mention this disaster and those who don't, and what their motives might or might not be.
+Well, I'm not sure. I'm not sure they're connectable dots, but certainly we have lost a disproportionate number of microbiologists, scientists. We have lost a lot of our bees, and in fact, what 60% nationwide, I think 27, 28 states now, something like that. So something awful is going on, and it involves the environment. Now, I don't want to suggest. Yes, I do. Look, the political conservatives in America-
+
+[00:22:33] Caller 5:  
+Mm-hmm.
+
+[00:22:34] Art Bell:  
+Are not really wild about environmental concerns.
+
+[00:22:37] Caller 5:  
+Mm-hmm.
+
+[00:22:39] Art Bell:  
+So, you know, I'll leave it for you to judge those who mention this disaster and those who don't, and what their motives might or might not be.
 
 [00:22:49] Caller 5:  
 Well, Art, the one that I guess I was following this in the internet, Shani is taking a look at this, and I don't place much faith in Shani. And I don't know; it's scary. And I, God, I hope that they get a lock on this because if they don't, we might just start facing getting used to eating. I mean, having bread and water, all our food crops, just about everything, is affected.
 
 [00:23:17] Art Bell:  
-Well, we've got climate change obviously going on. That's going to affect agriculture. The disappearance of the bees should have become complete and permanent. We'll sort of finish it off anyway.
+Well, we've got climate change obviously going on. That's going to affect agriculture.
+
+[00:23:22] Caller 5:  
+Mm-hmm.
+
+[00:23:23] Art Bell:  
+The disappearance of the bees, should it become complete and permanent, will sort of finish it off anyway.
 
 [00:23:30] Caller 5:  
 Art, one other thing: What do you make of the microbiologists? I mean, that is just-it's mind-boggling. What do you make of that?

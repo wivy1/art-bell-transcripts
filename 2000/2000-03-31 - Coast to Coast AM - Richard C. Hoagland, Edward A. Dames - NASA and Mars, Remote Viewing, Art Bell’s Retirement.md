@@ -394,10 +394,16 @@ Because many times I lay out lines and you don't read. But here you are easily o
 Right?
 
 [00:25:32] Richard C. Hoagland:  
-He says actually, David canceled plans to be here today. I think is just a small expression of his strong support of the people here and the work they do. Thank you, David. Then he says in this paragraph. Listen closely. This is a key paragraph, folks. He did not have to say this.
+He says actually, David canceled plans to be here today. I think is just a small expression of his strong support of the people here and the work they do. Thank you, David. Then he said in this paragraph-
+
+[00:25:42] Art Bell:  
+Listen closely. This is a key paragraph, folks.
+
+[00:25:44] Richard C. Hoagland:  
+He did not have to say this.
 
 [00:25:45] Art Bell:  
-I know.
+I know. Go ahead.
 
 [00:25:46] Richard C. Hoagland:  
 This is the key thing. Dan Goldin is telling everybody, everyone listening right now. Dan Goldin is talking to you to tell you what's really been going on in the following sentences. He said, and I quote, "I'd also like to acknowledge Admiral Inman, head of the JPL Oversight Committee at Caltech.
@@ -799,10 +805,10 @@ Listen, last night, Ingo, I asked Ingo this about the scariest remote viewing he
 Well, first of all, incidentally or tangentially, that was not East Germany. That was Russia. It was away in the hinterlands of Russia. I remember that mission. It was an underground biological warfare test center where political prisoners from the gulags were being used as subjects.
 
 [01:28:19] Art Bell:  
-He may have
+He may have changed-
 
 [01:28:20] Ed Dames:  
-They knew they went that once they went down they never came back out.
+Once they went down, they never came back out.
 
 [01:28:22] Art Bell:  
 He may have changed the place for some. You know, he didn't want to say the place. It doesn't matter. The real point I was trying to get to was a transference question. In other words, he found that almost unbearable, unbearable. And if you remote view, for example, a murder or something horrible, Ed is is you find that to be true that the transference can be almost unbearable if it's that bad.
@@ -1024,10 +1030,10 @@ So those are physical worlds. Just because they're a little bit different in ter
 You know, I've talked earlier tonight about my career. What about yours, Ed? I'd like to get a kind of a bead on where you're going from here. What you see. What lies ahead for Ed Dames? What projects? I certainly know that you're on the medical aspect of AIDS and cancer, a worthy endeavor indeed. What else lies ahead for you? You think?
 
 [02:02:22] Ed Dames:  
-I honestly don't know, Art. I know that the most important thing in an individual's life is one's soul. That I it's been a long road to get to that knowledge, and knowledge stops there. There's no more need for knowledge for me after I've you know after I personally have reached that point. What good is knowledge? The growth of one's soul is important in terms of down where the rubber meets the road in a three-dimensional world, you know how do you foster the development and the growth of the soul, and that is that's where I'm at now. And I don't know what the rules are necessarily. So, but it doesn't deal with knowledge.
+I honestly don't know, Art. I know that the most important thing in an individual's life is one's soul. That I it's been a long road to get to that knowledge, and knowledge stops there. There's no more need for knowledge for me after I've you know after I personally have reached that point. What good is knowledge? The growth of one's soul is important in terms of down where the rubber meets the road in a three-dimensional world, you know how do you foster the development and the growth of the soul, and that is that's where I'm at now. And I don't know what the rules are necessarily. So, but it doesn't deal with knowledge, Art.
 
-[02:03:23] Art Bell:  
-It's not a clear picture for you then.
+[02:03:21] Art Bell:  
+So it's not- It's not a clear picture for you then.
 
 [02:03:24] Ed Dames:  
 No, I just know that knowledge. It's time where knowledge has served me well personally. I can't speak for others, and the idea of gaining any more knowledge drops out of the picture. It's more of it's other things now. Things that I'm learning in another way. So I don't know where I'm going. I like to teach, and there's a new career here. You know, I like the idea of saving lives. You know, always harbor the idea personally of being a doctor, and was a premed student at one one point, but it was too boring for me.

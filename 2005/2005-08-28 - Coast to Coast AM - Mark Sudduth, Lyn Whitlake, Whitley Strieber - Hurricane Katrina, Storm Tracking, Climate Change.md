@@ -428,7 +428,13 @@ From the population of New Orleans being what, 600,000, 700,000 in the city?
 I believe so. That's a very good estimate for sure. There's some 30,000 to 50,000 people. However, again, from what I'm seeing on the local news channels down here, at least 30,000 people who have taken shelter inside the Superdome.
 
 [00:39:35] Art Bell:  
-Yeah, the supposed shelter of last resort. Right. Can I ask you? Do you know anything about the Superdome? For example, I've heard that they can't use the lower portions of it, because they could conceivably flood. So I wonder how many people they can actually hold there.
+Yeah, the supposed shelter of last resort.
+
+[00:39:40] Mark Sudduth:  
+Right.
+
+[00:39:40] Art Bell:  
+Can I ask you? Do you know anything about the Superdome? For example, I've heard that they can't use the lower portions of it, because they could conceivably flood. So I wonder how many people they can actually hold there.
 
 [00:39:53] Mark Sudduth:  
 Well, I saw the news footage that everybody was playing down on the field, and maybe they'll move them up later. But the footage I saw, there was kids playing right there on the football field. So
@@ -869,7 +875,13 @@ Yes, oh yes, of course.
 I haven't heard of anything. You know, recently.
 
 [01:14:11] Art Bell:  
-You would think going on somewhere, considering the amount of monetary damage and lost lives and all the rest of it, that would be some kind of high priority. And since those old days of you know dropping stuff in the clouds, there'd be something new. But you say no.
+You would think going on somewhere, considering the amount of monetary damage and lost lives and all the rest of it, that would be some kind of high priority. And since those old days of you know dropping stuff in the clouds, there'd be something new.
+
+[01:14:24] Lyn Whitlake:  
+Mm-hmm.
+
+[01:14:25] Art Bell:  
+But you say no.
 
 [01:14:25] Lyn Whitlake:  
 Well, I'm not. That doesn't mean there's nothing going on.
@@ -878,7 +890,7 @@ Well, I'm not. That doesn't mean there's nothing going on.
 That's right.
 
 [01:14:29] Lyn Whitlake:  
-I've heard of.
+Nothing that I've heard of, no.
 
 [01:14:30] Art Bell:  
 That's right. That's right. Well, you're way west in Lake Charles. I take it that really large as it is, this hurricane is not going to affect you at all, or will there be minor effects where you are or what?
@@ -1175,10 +1187,16 @@ Well, that's usually when they do intensify.
 Why?
 
 [01:40:51] Whitley Strieber:  
-From well, the reason is that the cooler the air in the upper atmosphere drops lower, and when that happens, the warm air billowing up from below is more in conflict with.
+From well, the reason is that the cooler the air in the upper atmosphere drops lower, and when that happens,
 
-[01:41:06] Art Bell:  
-Oh, I've got it.
+[01:41:02] Art Bell:  
+Uh-huh.
+
+[01:41:02] Whitley Strieber:  
+The warm air billowing up from below is-
+
+[01:41:05] Art Bell:  
+Is more in conflict with- Oh, I've got it.
 
 [01:41:07] Whitley Strieber:  
 Yeah, yeah, and that happens during the early hours of the morning. And unfortunately, because so the carbon dioxide and methane that's now in Earth's atmosphere in large quantities holds heat closer to the ground. Heat isn't radiating into the stratosphere the way it used to, and this is a result of which the upper atmosphere is much colder than it used to be. And this is why when this storm started, we were warning that it was going to happen very quickly. That it was, and in fact, it went from a Category 3 to a Category 5 to a Category 4 to Category 5 very quickly.
@@ -1343,7 +1361,7 @@ Absolutely, because the not so much Manhattan, but Brooklyn is at jeopardy. If a
 I don't know that that's going to be the case, Whitley. They did lower it to a 4. It's at one-
 
 [01:56:57] Whitley Strieber:  
-Let's see what happens after in the morning.
+Well, let's see what happens after in the morning before we-
 
 [01:57:00] Art Bell:  
 You seem to be suggesting that you believe there could be a strengthening. God, how could that happen?
@@ -1703,7 +1721,13 @@ No, no, no, no. That's not the price of gas, I guess, but the price of you know 
 Well, what I was trying to say is that all the gasoline, after it's refined, is put in pipelines and sent to regional centers. And if anything happens with that pipeline, or the refinery shuts down for even a day, maybe three days, your gas is going to go up $0.50 a gallon.
 
 [02:25:43] Art Bell:  
-$0.50. Immediate. Yeah, they're saying that about 600,000 barrels is pumped every single day. So holy nitro.
+A half dollar a gallon.
+
+[02:25:44] Caller 5:  
+And that's immediate.
+
+[02:25:45] Art Bell:  
+Yeah, they're saying that about 600,000 barrels is pumped every single day. So holy nitro.
 
 [02:25:56] Caller 5:  
 This I just I cannot sleep right now. I know I've got things I have to do tomorrow, but I just I cannot go to bed this morning.
@@ -2831,13 +2855,13 @@ I thought that was. I thought we talked about it a minute ago. I had a couple of
 Sounds like you're outside in the wind.
 
 [03:26:41] Caller 25:  
-I well, and I'm in Pensacola, Florida, and you can hear it.
+I well, and I'm in Pensacola, Florida, and you can hear it. We're 200 miles-
 
 [03:26:45] Art Bell:  
 I can hear it.
 
 [03:26:46] Caller 25:  
-Miles, we're 200 miles from New Orleans.
+We're 200 miles from New Orleans.
 
 [03:26:47] Art Bell:  
 Yeah, so you're getting a pretty brisk breeze right now.

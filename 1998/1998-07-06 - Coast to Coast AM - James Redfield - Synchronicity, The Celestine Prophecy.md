@@ -1058,7 +1058,7 @@ Well, listen. Bottom of the hour, James. You want a little more?
 Sure. Let's go.
 
 [01:37:49] Art Bell:  
-All right. Good. Stay right there. This is Coast to Coast AM. James Redfield is
+All right. Good. Stay right there. This is Coast to Coast AM. James Redfield is my guest.
 
 [01:38:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
@@ -1373,13 +1373,13 @@ And I thought you'd like that. I wouldn't use the name that you're going to name
 I'm not afraid of it, Chupacabra.
 
 [02:14:03] Caller 10 (Lizard the Fiddler):  
-Yes, sir. Now this is the conclusion I drew. I would like to have some people from South Bend call. Of course, we didn't get a report on something like this. I'm scared. I got a big old husky
+Yes, sir. Now this is the conclusion I drew. I would like to have some people from South Bend call. Of course, we didn't get a report on something like this. I'm scared. I got a big old husky malamute.
 
 [02:14:15] Art Bell:  
-Let us...
+Well, now, let us-
 
 [02:14:16] Caller 10 (Lizard the Fiddler):  
-I'm scared to let him out of the yard now.
+I'm almost scared to let him out in the yard now.
 
 [02:14:16] Art Bell:  
 Okay, let us ask you: Was there a South Bend newspaper article about it?
@@ -1496,13 +1496,13 @@ Good for you. Take care. Yeah, I meant to comment on that. I saw Armageddon with
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:20:37] Art Bell:  
-It's now
+It's-
 
 [02:20:38] Ross Mitchell (recording):  
-Again. Here's Art.
+Now again, here's Art.
 
 [02:20:39] Art Bell:  
-Thank you. It certainly is. Is what I was going to say. Interrupting my announcer as usual. Brilliant, huh? Good morning, everybody. Listen, with regard to the studio cam, I've got three cameras here that will take pictures of me about every 30 seconds. Sometimes I turn them off. You know, instead of sitting in front of a camera for five hours, every now and then I turn them off, you know, and for a little privacy, for whatever you imagine I might want to have privacy for. Most of the time, though, I leave them on, so I'll try and leave them on more, and I'll turn them on again here in a moment. But every now and then I get email when I turn them off. My God, my mailbox fills up with, "Well, your camera's not updating." Well, that means I've turned it off. Occasionally, I do that. Anyway, welcome back. We're in open lines. Anything you want to talk about? Fair game. East of the Rockies, you're on the air. Good morning.
+Thank you. "It certainly is" is what I was going to say. Interrupting my announcer as usual. Brilliant, huh? Good morning, everybody. Listen, with regard to the studio cam, I've got three cameras here that will take pictures of me about every 30 seconds. Sometimes I turn them off. You know, instead of sitting in front of a camera for five hours, every now and then I turn them off, you know, and for a little privacy, for whatever you imagine I might want to have privacy for. Most of the time, though, I leave them on, so I'll try and leave them on more, and I'll turn them on again here in a moment. But every now and then I get email when I turn them off. My God, my mailbox fills up with, "Well, your camera's not updating." Well, that means I've turned it off. Occasionally, I do that. Anyway, welcome back. We're in open lines. Anything you want to talk about? Fair game. East of the Rockies, you're on the air. Good morning.
 
 [02:21:40] Caller 13 (George):  
 Yes. Hello. My name is George.
@@ -2003,7 +2003,7 @@ I've been thinking about doing that, just to see what I would get on you know 60
 You will experience about a 300% improvement.
 
 [02:35:43] Caller 19 (Fred):  
-Okay, I'm going to have to try that, though. But I tell you though, the commercial does not do the radio justice.
+Okay, I'm going to have to try that. But I tell you though, the commercial does not do the radio justice.
 
 [02:35:49] Art Bell:  
 I try.
@@ -2390,16 +2390,22 @@ No, no, you're getting guests mixed up.
 Okay.
 
 [02:50:40] Art Bell:  
-Now the pathogen story came from Ed Dames.
+The pathogen story came from Ed Dames.
 
 [02:50:43] Caller 27 (Ken):  
-Ed Day.
+Ed Dames.
 
 [02:50:44] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:50:44] Caller 27 (Ken):  
-All right. Okay. Okay. Well, with the increase of the UV rays, let me get right. Simple. One thing that I haven't really heard anything about was a biological subject of melanin and how it deals with UV rays and how it converts it actually into what is it? Vitamin C?
+All right. Okay. Okay. Well, with the increase of the UV rays, let me get-
+
+[02:50:48] Art Bell:  
+Right.
+
+[02:50:49] Caller 27 (Ken):  
+Simple. One thing that I haven't really heard anything about was a biological subject of melanin and how it deals with UV rays and how it converts it actually into what is it? Vitamin C?
 
 [02:51:07] Art Bell:  
 Really?
@@ -3164,10 +3170,10 @@ Like one might have the foreskin clipped,
 Similar.
 
 [03:18:03] Art Bell:  
-Mm-hmm. Do you-
+Mm-hmm. Um...
 
 [03:18:04] Caller 40:  
-Um... have the scars on my little fingers, as do my brothers and sisters.
+I do have the scars on my little fingers, as do my brothers and sisters.
 
 [03:18:08] Art Bell:  
 Send me a picture of your scars.

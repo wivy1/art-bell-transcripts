@@ -104,7 +104,13 @@ Okay.
 And that 12 million tires, when we burn them and we burn them through our process, we will break down the gas streams and we will strip off certain things. We go in with a tire that is shredded. We take the wire off. We recycle the wire. The wire that we'll receive off those 12 million tires is going to be several thousand tons that will be recycled. It's high grade wire, and will be put back into. It's going to be actually 18,000 tons and be put back into the market as high grade steel.
 
 [00:13:08] Art Bell:  
-So, so there's really that much steel in there. Holy mackerel! No, and of course you have what belted tires. You've got a wire. It's kind of a wire mesh or something, isn't it?
+So, so there's really that much steel in there. Holy mackerel!
+
+[00:13:11] Stan Abrams:  
+No.
+
+[00:13:12] Art Bell:  
+And of course you have what, belted tires? You've got a wire. It's kind of a wire mesh or something, isn't it?
 
 [00:13:17] Stan Abrams:  
 That's correct. And it comes out in the shredding process.
@@ -269,7 +275,7 @@ Three SUVs, 2.9 trucks, seven vans, or one semi. That's how much emissions we'd 
 All right, so you're going to be a full-fledged commercial power-producing facility. I would assume, and that's always a bad thing to do. That you would have no problem whatsoever, putting your electricity on the grid.
 
 [00:19:37] Stan Abrams:  
-You're correct, 100. Great assumption. We're going to sell all but our parasitic load, which is the load we'll use on site for whatever industry we're going to have next to us. The rest of it will go to the grid.
+You're correct, 100%. Great assumption. We're going to sell all but our parasitic load, which is the load we'll use on site for whatever industry we're going to have next to us. The rest of it will go to the grid.
 
 [00:19:49] Art Bell:  
 You use that which you use. You refer to as parasitic.
@@ -620,7 +626,19 @@ Well, is there enough there in other states, and in fact, in every state, is fed
 No, it can be done anywhere, and there are enough waste streams everywhere in the world, including small Caribbean islands. They're probably more needed there than even in the United States because their power costs are so high, and they have no place to put their waste.
 
 [00:42:04] Art Bell:  
-So basically, it's garbage to gold. Well, well, I lead to gold. It's garbage to gold. Gold, gold power.
+So basically, it's garbage to gold.
+
+[00:42:07] Stan Abrams:  
+Well.
+
+[00:42:08] Art Bell:  
+Well, like lead to gold.
+
+[00:42:09] Stan Abrams:  
+Yeah.
+
+[00:42:09] Art Bell:  
+It's garbage to gold. Gold, gold power.
 
 [00:42:11] Stan Abrams:  
 You got it. No, it's really good. And you know, I hope people will get on our website and talk to us.
@@ -782,7 +800,13 @@ In the Himalayas, some of the expeditions take us several weeks to actually get 
 Well, there's a fair amount of risk then attendant with your work, isn't there?
 
 [00:55:34] Paul Mayewski:  
-Ah, there's a lot of risk in crossing the street in a city too. Well, like anything else, there is a certain amount of risk, but we have been involved in this for years. We try to be very careful.
+Ah, there's a lot of risk in crossing the street in a city too.
+
+[00:55:39] Art Bell:  
+Well.
+
+[00:55:40] Paul Mayewski:  
+Like anything else, there is a certain amount of risk, but we have been involved in this for years. We try to be very careful.
 
 [00:55:46] Art Bell:  
 I'm sure you do. What then? What do we learn from ice cores? I mean, we're having this giant argument in the modern world right now about the state of our climate and our atmosphere, and whether we're undergoing or about to undergo some sort of a more permanent change in the weather that will that could conceivably change the Earth's weather, perhaps even in our lifetimes, some say. And whether we have a hand, whether man has a hand in it, or whether it's just a natural cyclical event, or one that's enhanced by the hand of man, do you have any thoughts on that process, that controversy?
@@ -950,13 +974,19 @@ Mount Everest is definitely high enough, and it also has flat regions in it, whi
 I understand that academically, what I'm about to ask you is perhaps better not answered because of the controversial nature of it. But is it your personal belief, with all the work that you've done, that we could reasonably be very close to a threshold event?
 
 [01:20:00] Paul Mayewski:  
-Yes, I think it depends what a threshold event means and how big a response that we could have, and what's meant by close. And that all sounds as if I'm pushing it away.
+Yes, I think it depends what a threshold event means and how big a response that we could have, and what's meant by close. And that all sounds as if I'm pushing it away, but-
 
 [01:20:11] Art Bell:  
-But I'd push it away too. Well, very controversial.
+I'd push it away too.
+
+[01:20:13] Paul Mayewski:  
+Well-
+
+[01:20:13] Art Bell:  
+Very controversial.
 
 [01:20:14] Paul Mayewski:  
-I think we've complicated the climate system more than it has ever been complicated in the last several tens or hundreds of thousands of years, if not longer. And we shouldn't be surprised if we find a big change occurring over several year periods. For example, and I'm not saying that this is because of human activity, but one of the big things that's happened in the last 100 years is that the frequency of El Niño has increased in the 1990s.
+I think it's- we've complicated the climate system more than it has ever been complicated in the last several tens or hundreds of thousands of years, if not longer. And we shouldn't be surprised if we find a big change occurring over several year periods. For example, and I'm not saying that this is because of human activity, but one of the big things that's happened in the last 100 years is that the frequency of El Niño has increased in the 1990s.
 
 [01:20:43] Art Bell:  
 Oh yes.
@@ -1373,10 +1403,10 @@ Right. A lot of people here don't understand that in Australia, many parts of Au
 Yes, and this is a country that I think probably 20 years ago didn't have that law, and people rarely even wore sunglasses, so they've definitely identified this problem. And I think they're perhaps more concerned because they live so close to the very large ozone hole. There are ozone holes in the Arctic too, and they affect the high latitudes of the Northern Hemisphere.
 
 [02:06:58] Art Bell:  
-Sure.
+Sure. When-
 
 [02:06:59] Paul Mayewski:  
-Oh, not quite as dramatic.
+They're not- not quite as dramatic.
 
 [02:07:00] Art Bell:  
 When you were in the Antarctic, what kind of precautions are required of those who are on that?
@@ -1643,7 +1673,7 @@ Sure.
 Doc, about four or five years ago, the NOVA television series on PBS did a show where they followed around some of these ice core scientists to watch what they do. Were you a part of that group?
 
 [02:39:48] Paul Mayewski:  
-Yes.
+Yes. Yeah.
 
 [02:39:49] Caller 4:  
 Okay, so you're familiar with what I'm talking about. Yeah, you've dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last 7,000 or 8,000 years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if I were- Oh, the whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked 4 or 5 degrees, it would still be happy vacation weather compared to what happened in the past?

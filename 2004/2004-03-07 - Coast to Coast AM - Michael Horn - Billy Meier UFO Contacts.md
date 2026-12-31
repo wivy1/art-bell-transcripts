@@ -456,13 +456,13 @@ The Billy Meier case, the biggest probably in the world, biggest UFO contact cas
 Well, I'd agree with you. Especially the joke here, if you will, is he's done it all with the proverbial one arm, not tied behind his back, but one arm missing. You know, I'd like to just.
 
 [00:47:04] Art Bell:  
-How did he lose his arm, Michael?
+How did he lose his arm, by the way?
 
 [00:47:06] Michael Horn:  
-Well, okay. He was told 10 years before he was going to lose it by the Plejaren that he would lose his arm. There was nothing they could do about it, and it was just one of those things that was going to happen. He should prepare himself for it. So, in the myriad of occupations he's had in various places throughout Europe and the Middle East, he was a bus driver in Turkey, on a narrow street, and he had his arm hanging out the window.
+Well, okay. He was told 10 years before he was going to lose it by the Plejaren that he would lose his arm. There was nothing they could do about it, and it was just one of those things that was going to happen. He should prepare himself for it. So, in the myriad of occupations he's had in various places throughout Europe and the Middle East, he was a bus driver in Turkey, on a narrow street, and he had his arm hanging out the window, and you know-
 
 [00:47:27] Art Bell:  
-And you know, that would do it.
+That would do it.
 
 [00:47:29] Michael Horn:  
 It did it, and it's not a pleasant story. But suffice it to say, that's how he lost the arm. But you know, while I tell all this, and I'm talking about the skeptics and their failure to even come close to duplicating, they've made a very large mistake because by being so obstinate and unprofessional, and quite frankly unethical, they just create more attention for the case. And ultimately, both CFI West and the Amazing Randi are going to have to pay if they're honorable people. They're going to have to pay the money they claim to have put up for the challenge, but Randi recently sent an email. He's now withdrawing from the argument. He's letting other people do it. So, there's really a reason for all this. And before we get onto it, I wanted to take one more moment, if I could, on the sound evidence, because there is something here so that anybody that's sitting out there, and I've you know I've gotten a few emails here. I'm watching, and you know some are oh you know this is nonsense, and I'm thinking well that's a great argument, but how do you address it? Now, here's the thing in the sound analysis that Wendelle Stevens had done. He's here's the following: Jim Dilettoso, the research consultant, takes samples of the noise on these tapes to a man named Peter to men named Peter Gimer and Rick Coupland of Micor in San Francisco. They perform tests in the audible range from 20 hertz to 2,000 hertz.

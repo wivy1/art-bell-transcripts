@@ -227,10 +227,22 @@ Yeah, exactly. Anyway, that kind of hit me as I watched it, as the possibly the 
 I think you're going to be interested in Dreamland this coming Sunday. I've got Dr. Brian O'Leary, a former Apollo scientist astronaut, and though he did not go on a mission, he was slated to go on the Mars mission that we canceled. He was indeed a full astronaut, and I think you'll find it fascinating.
 
 [00:34:46] Caller 4 (Tim):  
-Terrific. One other quick question: I've ordered your book, so if you answer in the book, don't tell me because I don't want to know anything about it, and of course I don't want anyone else to know if they haven't read it themselves. But have you ever felt personally led in any direction as far as the guests that you have on or topics you want to cover? When I say led, I mean
+Terrific. One other quick question: I've ordered your book, so if you answer in the book, don't tell me because I don't want to know anything about it, and of course I don't want anyone else to know if they haven't read it themselves. But have you ever felt personally led in any direction as far as the guests that you have on-
+
+[00:35:04] Art Bell:  
+Yes.
+
+[00:35:05] Caller 4 (Tim):  
+Or topics you want to cover?
+
+[00:35:06] Art Bell:  
+Yes.
+
+[00:35:06] Caller 4 (Tim):  
+When I say led, I mean like-
 
 [00:35:07] Art Bell:  
-Yes. Well, not. I don't know. All right, sir. Thank you. Not necessarily led by the hand of God, if that's the way you were going, and I think you were. I am led by curiosity. I am led by intuition, and I am led by-I hope-pragmatic-a journey toward facts. Now, not all facts, as I say in my intro to Dreamland, not all things are so easily put in a box. You know, you can't just put them in a box. They're not always scientifically verifiable, and they're certainly not always wrong. In the case of Gordon-Michael Scallion, I have pursued him because of the many private conversations we've had, because I think he is 100% sincere. Now, he could also be wrong, okay? But I'm telling you, he's sincere. I'm pretty good over the years, you know, at talking to guests and judging people's credibility. It doesn't mean that I can be without error in that regard. But I guess I've said this before, and I'll say it again easily now. If there is such a thing as, and you saw Nightline the other night, didn't you? If there is such a thing as the real McCoy, from a psychic or intuitive point of view, Scallion's it. That's my absolute judgment. That doesn't mean I'm saying he's it, I'm saying if there is a real McCoy, he's the one. Now, what I started to tell you before I lost my train of thought earlier was that I'm pursuing a guest. I wonder if I really have that. Well, all right, I'll tell you. It is the major military rank, major, who actually started the army's psychic program, and since the Nightline program the other night, he is now willing to come forward, and I don't have it locked up yet, but I bet I managed to get it. So stand by for that one too. As you know, the military service, CIA is, in fact, using psychics. They continue to do so, and have been doing so for 20 years. And the major who began the army's program has contacted me. On the first-time caller line, you're on the air. Hello.
+Yes. Well, not- I don't know. All right, sir. Thank you. Not necessarily led by the hand of God, if that's the way you were going, and I think you were. I am led by curiosity. I am led by intuition, and I am led by-I hope-pragmatic-a journey toward facts. Now, not all facts, as I say in my intro to Dreamland, not all things are so easily put in a box. You know, you can't just put them in a box. They're not always scientifically verifiable, and they're certainly not always wrong. In the case of Gordon-Michael Scallion, I have pursued him because of the many private conversations we've had, because I think he is 100% sincere. Now, he could also be wrong, okay? But I'm telling you, he's sincere. I'm pretty good over the years, you know, at talking to guests and judging people's credibility. It doesn't mean that I can be without error in that regard. But I guess I've said this before, and I'll say it again easily now. If there is such a thing as, and you saw Nightline the other night, didn't you? If there is such a thing as the real McCoy, from a psychic or intuitive point of view, Scallion's it. That's my absolute judgment. That doesn't mean I'm saying he's it, I'm saying if there is a real McCoy, he's the one. Now, what I started to tell you before I lost my train of thought earlier was that I'm pursuing a guest. I wonder if I really have that. Well, all right, I'll tell you. It is the major military rank, major, who actually started the army's psychic program, and since the Nightline program the other night, he is now willing to come forward, and I don't have it locked up yet, but I bet I managed to get it. So stand by for that one too. As you know, the military service, CIA is, in fact, using psychics. They continue to do so, and have been doing so for 20 years. And the major who began the army's program has contacted me. On the first-time caller line, you're on the air. Hello.
 
 [00:37:56] Caller 5:  
 Yeah, yes, sir. Is this the Art Bell show?
@@ -350,7 +362,7 @@ Good morning, Art.
 Hi.
 
 [00:48:46] Caller 7 (Mike):  
-How are you doing?
+How you doing this morning?
 
 [00:48:47] Art Bell:  
 I'm just fine.
@@ -374,7 +386,7 @@ Okay. Well, you caught me on when we were talking about that Bigfoot last night.
 Boy Scouts are Bigfoot food, sir.
 
 [00:49:22] Caller 7 (Mike):  
-By whose by whose rights?
+By whose rights?
 
 [00:49:24] Art Bell:  
 They eat them, and they spit the merit badges out and gobble them down.
@@ -383,7 +395,7 @@ They eat them, and they spit the merit badges out and gobble them down.
 Who said that?
 
 [00:49:29] Art Bell:  
-I did. mean, it's obvious, you know. Boy Scouts are young, tender, and they're in the woods.
+I did. I mean, it's obvious, you know. Boy Scouts are young, tender, and they're in the woods.
 
 [00:49:35] Caller 7 (Mike):  
 Yeah, well,
@@ -2514,7 +2526,13 @@ Well, from Reno.
 Cool.
 
 [02:34:24] Caller 37:  
-Way out there, I heard Ross Mitchell about 5:15 in the morning talking about Barbara Vucanovich not running for re-election. Got him for about a half an hour, kind of scratchy, but it was definitely Reno.
+Way out there, I heard Ross Mitchell about 5:15 in the morning talking about Barbara Vucanovich not running for re-election. Got him for about a half an hour, kind of scratchy-
+
+[02:34:34] Art Bell:  
+Yep.
+
+[02:34:34] Caller 37:  
+But it was definitely Reno.
 
 [02:34:35] Art Bell:  
 Yep.

@@ -1464,10 +1464,10 @@ Are you sure of that?
 It was on the news. On it was on KFWB News 98 when they went to the Washington D.C.
 
 [02:06:07] Art Bell:  
-Boy, I showed somebody sent me that story. That's I hadn't really actually heard that. Yeah, our government was
+Boy, I showed somebody sent me that story. That's I hadn't really actually heard that. That's kind of odd.
 
 [02:06:12] Caller 7 (Rob):  
-Really serious about not anyone ever taking pictures of that area.
+Yeah, our government is really serious about not anyone ever taking pictures of that area.
 
 [02:06:16] Art Bell:  
 All right, I appreciate the call. Thank you. Well, I don't know. That's one I hadn't heard, but I do like the fact, sir, think that it is more than just a little strange that the agency that made so much fun of, and some of it not in fun at all, of those who talked about Cydonia, mainly Richard, really laid into him at times. are actually the consultants on the movie. Hello, what's wrong with this picture? First-time caller line, you're on the air. Hi.

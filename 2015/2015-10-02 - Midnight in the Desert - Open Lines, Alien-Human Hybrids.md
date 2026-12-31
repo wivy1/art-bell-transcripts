@@ -741,7 +741,7 @@ Okay. They're not here invade the planet. They're not here. It was basically to 
 Well, I mean, you would have to say your son certainly has alien blood in his veins, right?
 
 [00:43:32] Caller 10:  
-She is half alien. Her mother is a human being. Her mother was actually born in Oahu, Hawaii. Her father
+She is half alien. Her mother is a human being. Her mother was actually born in Oahu, Hawaii. Her father is just-
 
 [00:43:43] Art Bell:  
 Sounds like the president's story.
@@ -1452,7 +1452,7 @@ It's a fascinating experience, you know. That's for darn sure.
 Are you there in the military or as a civilian?
 
 [01:13:22] Caller 19 (Jaffe):  
-I've been working here since 2002 as a professional elf.
+I've been working here since 2002 as a professional elf. That's-
 
 [01:13:30] Art Bell:  
 Seriously?
@@ -1818,13 +1818,25 @@ And then what? Anyway, as she was walking along, during the ghost tour, she felt
 Okay.
 
 [01:23:19] Caller 21 (Stan):  
-And as she turned around, I'm trying to help her along. She's very nervous. There was nothing there, but there was a candle that appeared to be lit that nobody else saw. Absolutely nobody else saw.
+And as she turned around, I'm trying to help her along. She's very nervous. I'm sorry.
+
+[01:23:24] Caller 21 (Krista):  
+There was nothing there, but there was a candle that appeared to be lit,
+
+[01:23:33] Art Bell:  
+Okay.
+
+[01:23:33] Caller 21 (Krista):  
+That nobody else saw. Absolutely nobody else saw.
 
 [01:23:37] Art Bell:  
 Okay.
 
-[01:23:38] Caller 21 (Stan and Krista):  
-So it was basically a ghost candle. And supposedly, in the specific this the specific house, that that was what happened. People would see the specific candle being lit, but
+[01:23:38] Caller 21 (Stan):  
+So it was basically a ghost candle.
+
+[01:23:41] Caller 21 (Krista):  
+And supposedly, in this specific house, that was what happened. People would see the specific candle being lit, but no one actually lit the candle.
 
 [01:23:55] Art Bell:  
 Okay. You were on a- You said you- Okay, you said you were on a tour right?
@@ -2664,13 +2676,13 @@ That after death stuff. What happens to people when they die?
 It's the biggest question for all of mankind. There's no question about it, and I try to do shows that attempt to answer that question. It's not answered yet for me, not absolutely. You know, there are some people I really envy them who have faith. You know, they have such absolute faith that you know there will be paradise or heaven or whatever waiting for them. And I envy that.
 
 [01:57:42] Caller 31 (Tom):  
-I have had a number of experiences. Actually talking to the dead. They
+I have had a number of experiences. Actually talking to the dead. They sort of show up in my-
 
 [01:57:49] Art Bell:  
 Well, then you know more. You know more than I do.
 
 [01:57:51] Caller 31 (Tom):  
-My imagination.
+In my imagination.
 
 [01:57:53] Art Bell:  
 Yeah, you know more than I do. If you've talked to the dead, you're ahead of me.
@@ -2826,10 +2838,10 @@ Hey, how you doing, Art?
 I'm doing okay. Where are you?
 
 [02:05:13] Caller 33 (Ryan):  
-I didn't know this was overseas. I'm
+I didn't know this was overseas. I'm actually in Pittsburgh.
 
 [02:05:14] Art Bell:  
-And actually, oh, Ryan, you're on the wrong line. Thank you, and have a good night. Sorry, those are the rules. And actually, I passed up other overseas callers because I had Ryan holding. So to whoever was trying to get in, give it another try, those folks, and I'll get you on. You know, as we're making rules, once again, in the Skype world, to get hold of this show, MITD51 for North America, and MITD55 for the rest of the world. Those rules are really important. Let us go to Jesse. Hi, Jesse.
+Ah, oh, Ryan, you're on the wrong line. Thank you, and have a good night. Sorry, those are the rules. And actually, I passed up other overseas callers because I had Ryan holding. So to whoever was trying to get in, give it another try, those folks, and I'll get you on. You know, as we're making rules, once again, in the Skype world, to get hold of this show, MITD51 for North America, and MITD55 for the rest of the world. Those rules are really important. Let us go to Jesse. Hi, Jesse.
 
 [02:05:57] Caller 34 (Jesse):  
 Hi. Oh my gosh, I've been listening to you for so long.

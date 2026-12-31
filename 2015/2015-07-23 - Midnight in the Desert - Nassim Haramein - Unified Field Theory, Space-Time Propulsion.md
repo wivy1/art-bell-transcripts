@@ -237,7 +237,7 @@ Yes.
 The ones throwing the tomatoes, what were they saying?
 
 [00:38:50] Nassim Haramein:  
-They tried to dismiss the mathematics and the equation, and you know,
+They tried to dismiss the mathematics and the equation, and you know, but the equa-
 
 [00:38:57] Art Bell:  
 Was that-was-wait, wait, wait. Was that before or after it was measured and it was verified?
@@ -549,13 +549,13 @@ That's right. And this is why NASA has been testing this drive and got positive 
 NASA has been testing this drive.
 
 [01:08:35] Nassim Haramein:  
-Absolutely, NASA has been testing this drive. A gentleman called Sonny White at NASA, that's running a specific program in which NASA is trying to produce a warp drive. Came across the EM drive, which this physicist, which was an excellent, is an excellent physicist, couldn't get anybody to test because many scientists said this violates the laws of motion. It's impossible, so it's got to be a hoax. So nobody would test it. Finally,
+Absolutely, NASA has been testing this drive. A gentleman called Sonny White at NASA, that's running a specific program in which NASA is trying to produce a warp drive. Came across the EM drive, which this physicist, which was an excellent, is an excellent physicist, couldn't get anybody to test because many scientists said this violates the laws of motion. It's impossible, so it's got to be a hoax. So nobody would test it. Finally-
 
 [01:09:09] Art Bell:  
-I would test.
+Oh, for goodness sakes.
 
-[01:09:11] Nassim Haramein:  
-Yeah, it was. It took him years, like some 10 years. Finally, the Chinese tested it with positive results, and now finally NASA tested it with positive result, and it does what it says. It does. It does produce thrust without expelling anything off the back end. This is why physicists said violates the laws of motion. That for any action, you have to have a reaction or equal or the other way around, and so you know, but when the NASA and this is really important when NASA published the result of their test,
+[01:09:10] Nassim Haramein:  
+I would test- Yeah, it was. It took him years, like some 10 years. Finally, the Chinese tested it with positive results, and now finally NASA tested it with positive result, and it does what it says. It does. It does produce thrust without expelling anything off the back end. This is why physicists said violates the laws of motion. That for any action, you have to have a reaction or equal or the other way around, and so you know, but when the NASA and this is really important when NASA published the result of their test,
 
 [01:09:53] Art Bell:  
 Yes,
@@ -588,10 +588,16 @@ Well, there's no minor matter at all. In fact, if you were in space, you would j
 That's right.
 
 [01:11:00] Art Bell:  
-Oh, so
+Oh.
+
+[01:11:00] Nassim Haramein:  
+So-
+
+[01:11:01] Art Bell:  
+Well-
 
 [01:11:01] Nassim Haramein:  
-Well, but if you're pushing against the quantum vacuum, you see, because that's even in space where it seems like there's nothing. At the very fine level, there's all this energy that's present in the structure of space-time itself. Actually, we can't find anywhere where there is not this electromagnetic energy. And what NASA said, and it's very significant.
+But if you're pushing against the quantum vacuum, you see, because that's even in space where it seems like there's nothing. At the very fine level, there's all this energy that's present in the structure of space-time itself. Actually, we can't find anywhere where there is not this electromagnetic energy. And what NASA said, and it's very significant.
 
 [01:11:26] Art Bell:  
 Could it be dark matter?
@@ -917,7 +923,13 @@ Right.
 And by very large organizations, private organizations, and you know. And they're planning on doing this with rockets, which is not really feasible. It would take thousands of rocket trips to put on Mars even a small community. But if you are able to control gravity or you have gravity control, I mean, you could do trips within a few minutes to Mars, and you could easily. When you have this type of technology, when you have this type of power of control, you can do all sorts of things that makes absolutely no sense with anything less. For instance, you can transport large amount of water. You can transport all kinds of materials. You can even capture materials that are floating around, like for instance in the asteroid belt, and bring them to where you need them, and so on.
 
 [01:45:09] Art Bell:  
-Yeah, and you can go back and get your rocket keys you left on Earth if you. Let's go to the phone lines. There's so many people. You're on the air with Nassim. Hi.
+Yeah, and you can even go back and get your rocket keys you left on Earth if you-
+
+[01:45:14] Nassim Haramein:  
+That's right.
+
+[01:45:15] Art Bell:  
+Let's go to the phone lines. There's so many people. You're on the air with Nassim. Hi.
 
 [01:45:19] Caller 2:  
 Hi, Roswells, Art.
@@ -1310,7 +1322,13 @@ Okay.
 Should I just go ahead and say it?
 
 [02:07:24] Art Bell:  
-No, you shouldn't. I am going to just pot you right down, and I am going to tell you that there is not enough time for you to do that. So, tick, tick, tick, tick. We'll be back. I'm Art Bell, and this is Midnight in the Desert.
+No, you shouldn't.
+
+[02:07:25] Caller 8 (Jimmy):  
+'Kay.
+
+[02:07:25] Art Bell:  
+I'm going to just pot you right down, and I'm going to tell you that there's not enough time for you to do that. So, tick, tick, tick, tick. We'll be back. I'm Art Bell, and this is Midnight in the Desert.
 
 [02:08:16] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Have you ever regretted sending an email and wish you could take it back? Or maybe you've worried about sending confidential information over email, especially after seeing the damage a large-scale email hack can cause, like the one that hit Sony Pictures last year. A new self-destructing email service called Dmail aims to eliminate those concerns. The introduction of a tool that allows you to better control your messages that are sent over Gmail. With Dmail, you can revoke access to any email at any time, and in a release arriving soon, you'll be able to stop recipients from forwarding your messages to others too. The idea for the new service comes from the team behind the social bookmarking service Delicious, a long-time web staple. Eventually, the team plans to make Dmail a freemium service, where some aspects will remain free for individuals, while power users and businesses will pay for other features.
@@ -1400,7 +1418,7 @@ They still pushed the button. I know it's remarkable. Yeah, I mean, there's you 
 Well, they found the Higgs particle, right?
 
 [02:18:08] Nassim Haramein:  
-They say they did, but that's the point. Is when you do the analysis at the end of the day, it's really unclear that they found anything.
+They say they did, but that's the point. Is when you do the analysis at the end of the day, it's really unclear that they found anything, right?
 
 [02:18:16] Art Bell:  
 Well, now they're looking for something they claim smaller than Higgs,

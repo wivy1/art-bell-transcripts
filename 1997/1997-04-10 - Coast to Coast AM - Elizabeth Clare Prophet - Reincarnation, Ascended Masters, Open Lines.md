@@ -584,10 +584,13 @@ And so we then decided to say, okay, we're going to choose life, not death. And 
 No, it's true they're not, and it's reasonable to ask why the Russians are doing this if they show, you know, if it's going to be war no more. So I tend to agree with you. Do you have any sense of when this might come, where it might start? I mean, do we look at Israel in the Middle East as so many people believe? Is there a way that people can know the time is drawing near?
 
 [00:57:39] Elizabeth Clare Prophet:  
-I think the time is drawing near, and I think while this time is drawing near, the most important means we have of change is transmutation by the violet flame of the Holy Spirit. And if you'd like, I'll be happy to give you an example of what a violet flame decree is about.
+I think the time is drawing near, and I think while this time is drawing near, the most important means we have of change is transmutation by the violet flame of the Holy Spirit. And if you'd like, I'll be happy to give you an example-
 
 [00:57:55] Art Bell:  
 Please.
+
+[00:57:55] Elizabeth Clare Prophet:  
+Of what a violet flame decree is about.
 
 [00:57:57] Art Bell:  
 Yes, please do.
@@ -836,16 +839,13 @@ Which speaks to me that she must have something going for herself to take this m
 Well, sir, as you well know, I've been in that bucket here recently too, and there's something I've noticed, and that is, and I wonder if you have, Elizabeth, that the media, for the most part, decides what the story is going to be, and then most times they don't let the facts get in their way of telling that story the way they want it to be. If they have decided that Elizabeth Clare Prophet or anybody else is a cult leader, by gosh, they're going to tell that story no matter what. Do you see that?
 
 [01:17:41] Elizabeth Clare Prophet:  
-Do I see that? I've seen it for years.
-
-[01:17:44] Elizabeth Clare Prophet:  
-Seen it for years.
+Do I see that? I've seen it for years. Seen it for years.
 
 [01:17:45] Art Bell:  
-Yeah,
+Yeah, that's right.
 
 [01:17:45] Elizabeth Clare Prophet:  
-That's right. I just don't pay any attention to it. I know who I am, where I'm going, and I know what I can do for people, and that's my passion and my mission.
+You know, I just don't pay any attention to it. I know who I am, where I'm going, and I know what I can do for people, and that's my passion and my mission.
 
 [01:17:54] Art Bell:  
 And your reason for being here is not so much to refute that. You've stopped doing that a long time ago. But merely to get your message out.
@@ -1613,10 +1613,7 @@ What that?
 She's not here now.
 
 [02:01:45] Caller 15 (Tony):  
-Oh,
-
-[02:01:47] Caller 15 (Tony):  
-Okay. Oh, I'm sorry. Well, how are you then tonight, Art?
+Oh, okay. Oh, I'm sorry. Well, how are you then tonight, Art?
 
 [02:01:49] Art Bell:  
 I'm fine.
@@ -1994,13 +1991,10 @@ We were told when we moved in that we belonged to her organization by the locals
 Why do you think the locals, just because you lived near there, would think you were a part of it?
 
 [02:30:44] Caller 22 (Louise):  
-Because we were from California, also,
-
-[02:30:47] Caller 22 (Louise):  
-And she moved from California.
+Because we were from California, also, and she moved from California.
 
 [02:30:48] Art Bell:  
-Well, there's a lot of people that moved from California out to my state and Montana and Idaho and all kinds of spacier places.
+Well, heck, there's a lot of people that moved from California out to my state and Montana and Idaho and all kinds of spacier places.
 
 [02:30:57] Caller 22 (Louise):  
 This is what occurred, and we saw the locals bankrupt at least a dozen businesses of people that came and moved from California and set up businesses there who were not associated with her, but the locals got became so paranoid that they felt that anybody from California.

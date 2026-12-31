@@ -296,7 +296,13 @@ It's I suppose
 You know we were each other's best friend. I don't have any friends.
 
 [00:36:53] Art Bell:  
-I suppose it's close. Yeah, it's probably the biggest test in life. You know, for those who live, I think it is.
+I suppose it's-
+
+[00:36:55] Bob Guccione:  
+No one close.
+
+[00:36:56] Art Bell:  
+Yeah, it's probably the biggest test in life. You know, for those who live, I think it is.
 
 [00:37:00] Bob Guccione:  
 Yes, I'm sure you're right.
@@ -591,7 +597,13 @@ And I'm talking with a couple of other groups. Very likely will represent shortl
 No, do it again: paradigm O-R-G?
 
 [01:08:43] Stephen Bassett:  
-No, paradigmrg. R-G. Yeah. Paradigm letter R letter G at aol dot com.
+No, paradigmrg.
+
+[01:08:47] Art Bell:  
+R-G?
+
+[01:08:48] Stephen Bassett:  
+Yeah. Paradigm letter R letter G at aol dot com.
 
 [01:08:51] Art Bell:  
 At aol dot com. Okay.
@@ -822,13 +834,19 @@ Plus, he also had access to files.
 That's correct. And so I interviewed him for I don't know six hours total, something like that. Tremendous amount of information on the air, but you know what? Since Colonel Corso, I don't want to say has gone into hiding, but he has stopped doing interviews. He's not talking to anybody. Why?
 
 [01:31:03] Stephen Bassett:  
-I am not privy to that, but it is not illogical. I can assure you. He gave a press conference down at Roswell. It went very well, but a few press there.
+I am not privy to that, but it is not illogical. I can assure you. He gave a press conference down at Roswell. It went very well.
+
+[01:31:13] Art Bell:  
+Mm-hmm.
+
+[01:31:13] Stephen Bassett:  
+Quite a few press there.
 
 [01:31:14] Art Bell:  
 Right. That's one
 
-[01:31:14] Stephen Bassett:  
-I had seen him, and I talked to him a little later.
+[01:31:15] Stephen Bassett:  
+First time that I had seen him, and I talked to him a little later.
 
 [01:31:17] Art Bell:  
 That's one of the interviews I did when he was there.
@@ -1308,10 +1326,16 @@ Why on earth, if you have an incredibly secret base that is dealing with the quo
 Right.
 
 [02:19:47] Stephen Bassett:  
-It's already under assault by the UFO community, right? Having its image raised,
+It's already under assault by the UFO community.
 
-[02:19:51] Art Bell:  
-right?
+[02:19:50] Art Bell:  
+Right.
+
+[02:19:51] Stephen Bassett:  
+Having its image raised.
+
+[02:19:52] Art Bell:  
+Right.
 
 [02:19:52] Stephen Bassett:  
 Why on earth, given all of that, would you want to? The last thing you'd want to do is so anger a number of the workers at that base, that they would seek redress by going out and getting an attorney and suing you.
@@ -1616,9 +1640,27 @@ Yeah.
 Some strong theories about some pretty fantastic stuff. I think, in general, particularly in the area of political action, I'm not a researcher, and I'm mostly focused in political action. As many people doing a lot of research and theorizing on this, and I love to do it, but it's not what I'm doing in terms of a formal way. I operate completely aside from anything of that type, because it's virtually beyond the control. It's certainly beyond my control, and it's beyond the control of anybody else that I know or work with. In the moment that I allow that to come into play, really, I'm now almost building strategy on pure speculation. There, that is the wild card. I mean, that is the joker in this deck, and at any time that card could be played. And that brings me to another question I'd like to throw at the RNC guy, and that is this: It's my view that the that when disclosure comes, and you know what my time schedule is, the party that's on the wrong side of this is ruined for a long time, and my question to them is: Are you prepared to completely sit this out and just spectate it, or pooh-pooh it and have it blow up in your face and be off to the sidelines for you know four or five, six elections, or are you to take a stand?
 
 [02:45:51] Art Bell:  
-Well, he was talking about manifestations, and I assume that he meant things like Phoenix and other very difficult to answer things. Things that occur, but
+Well, he was talking about manifestations, and I assume that he meant things like Phoenix and other-
+
+[02:45:57] Stephen Bassett:  
+Exac-
+
+[02:45:57] Art Bell:  
+Very difficult to answer things-
+
+[02:46:00] Stephen Bassett:  
+It could happen.
+
+[02:46:00] Art Bell:  
+Things that occur.
 
 [02:46:01] Stephen Bassett:  
+It could happen.
+
+[02:46:02] Art Bell:  
+But-
+
+[02:46:02] Stephen Bassett:  
 It's not part of my strategy now.
 
 [02:46:03] Art Bell:  
@@ -1805,13 +1847,16 @@ So they really don't have a sense of what's happening politically and media wise
 And that's why we have you. All right, Steve, hold on. We're at the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:53:32] Art Bell:  
-Well, all right, we'll get back to Steve Bassett and your questions in a moment. Back now to Stephen Bassett. Stephen, you've been a real trooper to stay with us as long as you have, and the lines are packed with people wanting to ask questions.
+Well, all right, we'll get back to Steve Bassett and your questions in a moment.
 
 [02:54:59] Art Bell:  
-I think the only one he missed is the wild card line, which is area code 702-727-1295. Back now.
+I think the only one he missed is the wild card line, which is area code 702-727-1295.
 
-[02:55:24] Stephen Bassett:  
-So let's take them on.
+[02:55:12] Art Bell:  
+Back now to Stephen Bassett. Stephen, you've been a real trooper to stay with us as long as you have, and the lines are packed with people wanting to ask questions. So-
+
+[02:55:25] Stephen Bassett:  
+Let's take them on.
 
 [02:55:26] Art Bell:  
 All right, let's take them on. First-time caller line, you're on the air with Steve Bassett and Art Bell. Good morning. Where are you, please?
@@ -1865,7 +1910,7 @@ Well, of course, no one person will ever be in that position, and though it's an
 Never say never.
 
 [03:00:00] Stephen Bassett:  
-I have thought about that issue many, many times, and I think most of the people in this field have at one time or another. There are unknowns here. There are some uncertainties. I liken it to a scenario. It's a hypothetical scenario, but I think it points it up pretty well. Let's go back to the time of Galileo, and let's imagine this may have even happened, but I'm making it up. But let's imagine Galileo goes to the top hierarchy of the Catholic Church, and he goes in with his telescope he's concocted, and basically what he's saying is, look, I've been looking through this thing, and I've discovered that Jupiter has moons around it. There seems to be moons around it, which means that it's probably a planet like ours, and that has all kinds of implications. And I want to tell you about this. You've got to know this, and I've got the smoking gun. It's this telescope. Look through this telescope, and you'll see. And I can almost see the head of a church saying to Galileo, Galileo, I can't do that. And Galileo would say, Why? He'd say, Because you know, if I look through that telescope, everything in the world will change forever. And so I'm not going to look through it, and everything will stay the same. And some degree, we're playing out the same exact scenario.
+Believe me, I have thought about that issue many, many times, and I think most of the people in this field have at one time or another. There are unknowns here. There are some uncertainties. I liken it to a scenario. It's a hypothetical scenario, but I think it points it up pretty well. Let's go back to the time of Galileo, and let's imagine this may have even happened, but I'm making it up. But let's imagine Galileo goes to the top hierarchy of the Catholic Church, and he goes in with his telescope he's concocted, and basically what he's saying is, look, I've been looking through this thing, and I've discovered that Jupiter has moons around it. There seems to be moons around it, which means that it's probably a planet like ours, and that has all kinds of implications. And I want to tell you about this. You've got to know this, and I've got the smoking gun. It's this telescope. Look through this telescope, and you'll see. And I can almost see the head of a church saying to Galileo, Galileo, I can't do that. And Galileo would say, Why? He'd say, Because you know, if I look through that telescope, everything in the world will change forever. And so I'm not going to look through it, and everything will stay the same. And some degree, we're playing out the same exact scenario.
 
 I think we've gotten to the point where the relationship between the people of this country and our government is every bit as important as the implications of this paradigm change. And it's complicated by the Cold War and what transpired there. When you factor these in, I have personally voted for pursuing this. I think, in some degree, all of what we've gone through, all of the research, all of the effort, all of the blind alleys, all of the indoctrination, the meetings, the press conferences, the conferences with it with the slideshows, everything else, all of this is a process, which in some sense is earning us the right to make this transition. Millions of people have been brought into play. Huge amounts of effort has been taking place. Much thought has gone into it. Perhaps the very act itself is taking us to the transition point, and it is totally appropriate. But if we try to operate from a guarantee of final result and try to calculate in advance whether how it's going to go, I'm afraid we will be frozen and will take no action whatsoever. And that's not the way human race.
 
@@ -1879,7 +1924,13 @@ If I had it, Art, I tell you, I would savor it. I would sit there and I would tw
 I know, but even you. I mean, I'm going back to your own words now. You said that if revelation comes outside of the present political construct in this country, it could have social implications or political implications that would be so severe for the government that you know we might bring a government down over it.
 
 [03:02:59] Stephen Bassett:  
-You're getting into some heavy stuff here. Let me tell you. Yeah, sure. One of the remember I told you about that government posture that sits in the middle of that encroaching circle. That government posture, which has evolved out of the Cold War, has like can be described in four catchphrases. This is the posture that has emerged from the Cold War into the 1990s. The posture of the government can be described by these phrases: Don't ask, don't tell. Need-to-know basis.
+You're getting into some heavy stuff here. Let me tell you.
+
+[03:03:02] Art Bell:  
+Yeah, sure.
+
+[03:03:03] Stephen Bassett:  
+One of the- remember I told you about that government posture that sits in the middle of that encroaching circle. That government posture, which has evolved out of the Cold War, has like can be described in four catchphrases. This is the posture that has emerged from the Cold War into the 1990s. The posture of the government can be described by these phrases: Don't ask, don't tell. Need-to-know basis.
 
 [03:03:25] Art Bell:  
 That's right.

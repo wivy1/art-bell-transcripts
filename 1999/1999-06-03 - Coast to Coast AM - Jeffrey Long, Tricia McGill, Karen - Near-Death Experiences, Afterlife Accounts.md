@@ -551,13 +551,19 @@ But oh, Tricia, what- Let's, for the sake of discussion, for either one of you, 
 I think she was a traditional, you know, like Baptist.
 
 [00:26:06] Art Bell:  
-Baptist, oh, Baptist, huh? All right, very strict beliefs.
+Baptist, oh, Baptist, huh?
+
+[00:26:08] Tricia McGill:  
+One of the-
+
+[00:26:08] Art Bell:  
+All right, very strict beliefs.
 
 [00:26:10] Tricia McGill:  
 Yeah, really, very traditional.
 
-[00:26:11] Art Bell:  
-Yeah, very traditional.
+[00:26:10] Art Bell:  
+Very strict. Yeah, very traditional.
 
 [00:26:12] Tricia McGill:  
 I mean, they don't bring up any other-
@@ -566,7 +572,13 @@ I mean, they don't bring up any other-
 So she dies-
 
 [00:26:14] Tricia McGill:  
-I know they don't bring up any other ideas. Other religions.
+Believe me, I know they don't bring up any other ideas.
+
+[00:26:16] Art Bell:  
+I betcha. So she dies-
+
+[00:26:17] Tricia McGill:  
+Other religions.
 
 [00:26:18] Art Bell:  
 She dies.
@@ -728,13 +740,16 @@ It was, you know, I felt that I was fed too much of this, you know, "Be careful 
 Punishing?
 
 [00:35:51] Karen:  
-Sorry?
+I'm sorry?
 
 [00:35:52] Art Bell:  
 Vengeful.
 
+[00:35:53] Tricia McGill:  
+Vengeful.
+
 [00:35:53] Karen:  
-Yeah. Well, thank you very much. Very vengeful. You know that, you know, if you didn't serve him right then you would go to hell, you know, and that, you know, believe in- and that Jesus was our Savior and all of this other stuff, and if you didn't, you know, then it was that fire and brimstone sort of reality that you were supposed to be facing, and I just didn't have that belief, you know, that God was that way, and that, you know, God was supposed to be this loving, you know, being.
+Yes. Thank you very much. Very vengeful. You know that, you know, if you didn't serve him right then you would go to hell, you know, and that, you know, believe in- and that Jesus was our Savior and all of this other stuff, and if you didn't, you know, then it was that fire and brimstone sort of reality that you were supposed to be facing, and I just didn't have that belief, you know, that God was that way, and that, you know, God was supposed to be this loving, you know, being.
 
 [00:36:25] Art Bell:  
 It's the same view. So in other words, you drifted away from Southern Baptism, and you sort of went where? Just to sort of your own counsel?
@@ -1040,13 +1055,19 @@ All right, once again, my guests, Doctor Jeff Long, Doctor Tricia McGill, and Ka
 Well, I just wondered how many of your listeners realize that as they are listening to this woman's tale, that she was already told by the beings in heaven, if you will, that she was dead. So basically, you're listening to a dead woman.
 
 [00:52:02] Art Bell:  
-Yeah.
+Yeah. Well-
 
 [00:52:02] Tricia McGill:  
 I mean, who better to tell somebody if they're going to live or die?
 
 [00:52:06] Jeffrey Long:  
-Dead, i.e., not to come back.
+Dead, i.e., not-
+
+[00:52:06] Tricia McGill:  
+People-
+
+[00:52:07] Jeffrey Long:  
+Not to come back.
 
 [00:52:07] Tricia McGill:  
 Yeah, that is in not getting to return.
@@ -1693,9 +1714,6 @@ Does an atheist get up there and go, "Damn"?
 [01:28:46] Karen:  
 I would assume so.
 
-[01:28:47] Art Bell:  
-I would assume.
-
 [01:28:48] Art Bell:  
 I see.
 
@@ -1739,7 +1757,7 @@ Right.
 Then when we die and we go to heaven, instead of being shown all these wonderful things, then what ends up happening to us is that we're sent back down to earth without the choice of making the decisions, you know, of what lessons we want to learn. New lessons are, you know, or it's basically the same lessons are forced upon us, but in a much more difficult way.
 
 [01:30:56] Art Bell:  
-In other words-
+In other words, like-
 
 [01:30:58] Karen:  
 We create our own hell.
@@ -1748,7 +1766,7 @@ We create our own hell.
 In other words, like-
 
 [01:30:59] Tricia McGill:  
-We create our own hell here on Earth.
+In other words, we create our own hell here on Earth.
 
 [01:31:01] Karen:  
 Right.
@@ -1979,7 +1997,16 @@ I wonder how many of your listeners would walk away from heaven. I mean, from- s
 I think most of us never imagined you could walk away from heaven. Karen, it's the top of the hour, and I'm going to say thank you and let my two guests answer questions in the next hour. But you've been fantastic, Karen.
 
 [01:43:10] Karen:  
-Thank you. Thank you. I don't know what to say, but I mean- for allowing me on your show.
+Thank you. Thank you very much for-
+
+[01:43:11] Art Bell:  
+I don't know what to say, but I mean-
+
+[01:43:12] Karen:  
+For allowing me on your show.
+
+[01:43:13] Art Bell:  
+Wel-
 
 [01:43:13] Tricia McGill:  
 Art, can you put her RealAudio up on your website for others to hear for a while?

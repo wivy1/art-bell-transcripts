@@ -294,7 +294,7 @@ Yes.
 "You do for him."
 
 [00:27:12] Art Bell:  
-All right, so then obviously the man is suggesting, the prophet, excuse me, is suggesting that those who do not clothe the nude and the rest of it are are bound here on earth as mere shadows of what they were, lurking near the place of their death. Heh. You better get out there and start doing some good stuff, folks. East of the Rockies, you're on the air. Hello,
+All right, so then obviously the man is suggesting, the prophet, excuse me, is suggesting that those who do not clothe the nude and the rest of it are are bound here on earth as mere shadows of what they were, lurking near the place of their death. Sheesh. You better get out there and start doing some good stuff, folks. East of the Rockies, you're on the air. Hello,
 
 [00:27:43] Caller 3 (Paul):  
 Art.

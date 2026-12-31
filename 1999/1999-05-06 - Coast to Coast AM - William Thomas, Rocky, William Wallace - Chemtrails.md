@@ -1883,7 +1883,13 @@ And against all of her doctors' wishes, we finally got one doctor to prescribe t
 And?
 
 [02:44:40] Caller 12 (Mike):  
-And now she's clearing up. She's coughing up all the phlegm and stuff and starting to get a little bit better. So we're going to fight against the doctors who just throw up their hands. They all want to apply their own hammer, though. The cardiologist wants to do an angiograph, the pulmonary specialist wants to put a laryngoscope in and take a look at her lungs from the inside.
+And now she's clearing up. She's coughing up all the phlegm and stuff and starting to get a little bit better. So we're going to fight against the doctors who just throw up their hands. They all want to apply their own hammer, though.
+
+[02:44:57] Art Bell:  
+Mm-hmm.
+
+[02:44:58] Caller 12 (Mike):  
+The cardiologist wants to do an angiograph, the pulmonary specialist wants to stick a laparoscope in and take a look at her lungs from the inside.
 
 [02:45:06] Art Bell:  
 Naturally.

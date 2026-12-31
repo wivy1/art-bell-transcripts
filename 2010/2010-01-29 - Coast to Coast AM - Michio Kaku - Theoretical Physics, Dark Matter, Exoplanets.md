@@ -118,10 +118,16 @@ Is the Earth then, in effect, capturing dark matter?
 Yeah, we hope to capture dark matter in a bottle. There are several large groups now.
 
 [00:20:07] Art Bell:  
-No, no, no, no. I'm asking if the Earth itself is capturing. You said we're sort of in a wind of dark matter, and you also said the Earth would the gravitational field would capture it or hold it.
+No, no, no, no. I'm asking if the Earth itself is capturing. You said we're sort of in a wind of dark matter-
+
+[00:20:14] Michio Kaku:  
+That's right.
+
+[00:20:15] Art Bell:  
+And you also said the Earth would - the gravitational field would capture it or hold it. So-
 
 [00:20:19] Michio Kaku:  
-So, if this has low energy, then we would actually capture it in the Earth. That is, there would be dark matter oscillating in the crust of the Earth right now, even as we speak.
+If this has low energy, then we would actually capture it in the Earth. That is, there would be dark matter oscillating in the crust of the Earth right now, even as we speak.
 
 [00:20:29] Art Bell:  
 Well, that would add more. We've got a break here. We'll be right back. That would add mass. I've got to think about that during the break. I'm Art Bell with Dr. Michio Kaku.
@@ -262,10 +268,16 @@ Professor, I'm curious. What are the latest statistics based on what we've disco
 That's right. We actually have an encyclopedia now. We have so much statistics. We have an encyclopedia of these extrasolar planets. About 400 of them so far observed orbiting other stars in the universe. Almost every star we look at, we find some Jupiter-like object orbiting around it. We find them at the rate of about once a week or once every two weeks. We discover a new Jupiter-sized planet. And as you correctly pointed out, our instruments are so crude and primitive, we can only pick out the Jupiters. We can't pick out the Earth-like planets yet. And that's where Kepler comes in. Kepler is designed to find maybe up to 600 Earth-like twins in outer space. The French have a CoRoT satellite. It actually picks up an object twice the size of the Earth. That's the world's record so far. The record is an object twice the size of the Earth, and it actually has water on it. This is amazing. It actually has water on it, but it's too hot to sustain life as we know it. It's steam basically. It's a steam planet, a planet with lots of hot steam circulating around. But it's about twice the size of the Earth, and so we're getting very close now to snagging a twin of the Earth. In fact, I think this year, this year or perhaps next year, when the first couple of results are announced, we may actually make the historic announcement that we have found a twin of the Earth in outer space with liquid water, about the same size as the Earth, with liquid oceans, and water is the universal solvent. That's the amniotic fluid of life. That's where DNA got off the ground because DNA dissolves in water. So yeah, wait for it. Sometime this year or next year, we could make this historic announcement. We have found a twin in space.
 
 [00:46:36] Art Bell:  
-I guess, boy, wouldn't that be something? I guess that's important for life to evolve as we know it or imagine it. But on these other planets and these other bodies, it's certainly possible for life to evolve not as we know it, right? But with different physics altogether, right?
+I guess, boy, wouldn't that be something? I guess that's important for life to evolve as we know it or imagine it. But on these other planets and these other bodies, it's certainly possible for life to evolve not as we know it-
+
+[00:46:53] Michio Kaku:  
+Right.
+
+[00:46:54] Art Bell:  
+But with different physics altogether.
 
 [00:46:56] Michio Kaku:  
-Well, they're not going to want to eat us or mate with us. I don't think because they're going to have different DNA and different molecules. However, they are probably going to be carbon based. Carbon has four bonds, and as a consequence, you can make graphite, diamonds, hydrocarbons, people out of carbon because it has a rich chemistry with four bonds, it's like Tinker Toys. You can make lots of Tinker Toys with an object with four joints on it. However, other chemicals with four bonds are kind of rare. Silicon has four bonds, but silicon's compounds, many of them, are not water soluble. You know, transistors are made out of silicon. Sand is made out of silicon. Many of the compounds are not water soluble. So, carbon is ideal. It's water soluble, and it has four bonds. And you string them together, and they're called proteins. So, life could have spontaneously been created, perhaps in the bottom of the oceans near volcano vents. That's one theory as to where life originally came from: volcano vents on the bottom of our oceans. And that may be repeated in outer space, but the DNA is going to be different. It's not going to be like our DNA. We're not going to want to eat them. They're not going to want to eat us. As a consequence.
+Right. Well, they're not going to want to eat us or mate with us. I don't think because they're going to have different DNA and different molecules. However, they are probably going to be carbon based. Carbon has four bonds, and as a consequence, you can make graphite, diamonds, hydrocarbons, people out of carbon because it has a rich chemistry with four bonds, it's like Tinker Toys. You can make lots of Tinker Toys with an object with four joints on it. However, other chemicals with four bonds are kind of rare. Silicon has four bonds, but silicon's compounds, many of them, are not water soluble. You know, transistors are made out of silicon. Sand is made out of silicon. Many of the compounds are not water soluble. So, carbon is ideal. It's water soluble, and it has four bonds. And you string them together, and they're called proteins. So, life could have spontaneously been created, perhaps in the bottom of the oceans near volcano vents. That's one theory as to where life originally came from: volcano vents on the bottom of our oceans. And that may be repeated in outer space, but the DNA is going to be different. It's not going to be like our DNA. We're not going to want to eat them. They're not going to want to eat us. As a consequence.
 
 [00:48:06] Art Bell:  
 Good. How do we ever, ever get there, or how do they ever get here? They're going to be so far away. They're going to be light years and light years away, unless we can breach the speed of light. It's just too far.

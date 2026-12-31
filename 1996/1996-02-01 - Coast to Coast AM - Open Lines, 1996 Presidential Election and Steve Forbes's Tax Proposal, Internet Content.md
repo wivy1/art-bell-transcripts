@@ -801,7 +801,7 @@ The only thing is, we don't know enough about Steve Forbes yet. Yesterday, he ca
 Actually, I would think that with the deregulation coming, microtech and that kind of investment is going to be better than ever. It's going to open that up wide as can be, and we are going to see things develop communication-wise, computer-wise, internet-wise over the next 10 years. Satellite television, wideband delivery systems that will just make what we have today look like junk. Of course, that's happening about six - every six months, anyhow. West of the Rockies, you're on the air. Hello.
 
 [00:50:08] Caller 7:  
-Hey, Art, let me turn on my radio.
+Hey, Art, let me turn down my radio.
 
 [00:50:09] Art Bell:  
 All right, thank you.
@@ -1625,10 +1625,16 @@ Koppel was trying to say, “Oh, what do you know about Bosnia? What do you know
 Sure,
 
 [01:24:39] Caller 15 (Tony):  
-You know, and so he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to earn as much as they can and go with it. And it's not right for for.
+You know, and so he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to earn as much as they can and go with it. And it's not right for-
 
 [01:24:58] Art Bell:  
-But there is there is it. Yes, wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
+But there is, there is a-
+
+[01:24:59] Caller 15 (Tony):  
+Him to be penalized for spending his own money on a campaign.
+
+[01:25:00] Art Bell:  
+Yeah, yes, but wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
 
 He has spent thus far $17 million. He's outspending his opponents on television by about three to one. Big money, really big money. Now -
 
@@ -2378,7 +2384,7 @@ Aloha, Art.
 Oh, Hawaii! How you doing?
 
 [01:45:32] Caller 22:  
-Doing this evening.
+How you doing this evening?
 
 [01:45:34] Art Bell:  
 Land of the to be same-sex marriages, huh?
@@ -2387,10 +2393,10 @@ Land of the to be same-sex marriages, huh?
 Well, no, that got blown out.
 
 [01:45:39] Art Bell:  
-That's not what I.
+That's not what I'm-
 
 [01:45:40] Caller 22:  
-Shut that down in the Senate.
+They shut that down in the Senate.
 
 [01:45:42] Art Bell:  
 It's not. Oh, but it's not done though.
@@ -3346,16 +3352,16 @@ Well, futures, of course, are very volatile. But I, what I'm watching carefully 
 Okay. Well, I have the cash prices too for all the, you know, whether it's bullion production or whether it's jewelry or fabrication or whatever they want.
 
 [02:29:26] Art Bell:  
-Right. Well, it's all right now. The, you know, gold is going up, and I'm trying to figure out why. Well,
+Right. Well, it's all right now. The, you know, gold is going up, and I'm trying to figure out why.
 
 [02:29:33] Caller 31 (Barb):  
-Here's an explanation in this morning's Wall Street. If you want to pick it up.
+Well, all right, here's an explanation in this morning's Wall Street. If you want to pick it up.
 
 [02:29:36] Art Bell:  
 Yeah, sure.
 
 [02:29:37] Caller 31 (Barb):  
-They're saying that the cost of to produce is borrowing it to hedge itself forward future production went up three months ago, and so that increased cost plus the lowered interest rates has caused gold go up. Well, I look at it differently. I think really they've not been mining much because it didn't bring much. So now the supplies are down, and that's going to boost it up. But the interesting thing is, the other day I happened to say to my person at one of the banks I deal with, "Hey, what do you hear about the new money?" Funny thing, we saw a video on it the other day. So I said, "Well, is it colored?" And they said, "No, it looks green until you hold it up under a light, and then you see the colors."
+They're saying that the cost of, to producers, of borrowing it to hedge or sell forward future production went up three months ago, and so that increased cost plus the lowered interest rates has caused gold go up. Well, I look at it differently. I think really they've not been mining much because it didn't bring much. So now the supplies are down, and that's going to boost it up. But the interesting thing is, the other day I happened to say to my person at one of the banks I deal with, "Hey, what do you hear about the new money?" Funny thing, we saw a video on it the other day. So I said, "Well, is it colored?" And they said, "No, it looks green until you hold it up under a light, and then you see the colors."
 
 [02:30:21] Art Bell:  
 Right.
@@ -3459,10 +3465,10 @@ Well, we we might we might not. Again, again, the tax would be being paid by U.S
 Yeah.
 
 [02:37:21] Caller 33:  
-And they basically do that to us right now, and have, and we've been running in trade deficits.
+And they basically do that to us right now, and have, and we've been running in trade deficits since 1980.
 
 [02:37:24] Art Bell:  
-Well, now I am in favor of doing what Clinton almost had the body parts to do, and that is raising import taxes here until they lower theirs. but
+Well, now I am in favor of doing what Clinton almost had the body parts to do, and that is raising import taxes here until they lower theirs. But I-
 
 [02:37:36] Caller 33:  
 Well, that that would be fine, but but it has a lot of long-term benefits. I mean, a 30%-

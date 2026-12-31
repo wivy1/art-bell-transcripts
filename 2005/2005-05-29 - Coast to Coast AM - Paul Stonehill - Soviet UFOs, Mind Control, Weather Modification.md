@@ -543,7 +543,13 @@ So you think the military, along with everybody else, is just monitoring it and 
 Nowadays, they may not even have enough money to monitor it, but they do know it's not theirs. Before, under the Soviet times, they had an excellent research, and I will try to bring it up. And in my book I covered quite a lot. The book I talk about, I should mention it, is something that I and Philip Mantle put together. It's called UFO USSR, and it's available now. And I'm very proud of the effort. We went after as many Soviet programs, research secret programs as possible, and we put down names, dates, incidents. And the more you know. Somebody reads about it, the more fascinating you become. How the Soviets paid attention to the UFO phenomenon. They wanted to know what's flying over their missiles, over their nuclear silos, over the nuclear power stations, and you also find out how the United States intelligence community wanted to find out also.
 
 [01:00:36] Art Bell:  
-Of course, they did, Paul. We had an incident, a very large incident in which discs appeared over and disabled some of our ICBM sites in this country. There was a similar story which I saw and I'll never forget about Russia, in which discs hovered above Russian ICBM sites and actually initiated launch sequences. Is that a true story?
+Of course, they did, Paul. We had an incident, a very large incident in which discs appeared over and disabled some of our ICBM sites in this country.
+
+[01:00:49] Paul Stonehill:  
+Mm-hmm.
+
+[01:00:50] Art Bell:  
+There was a similar story which I saw and I'll never forget about Russia, in which discs hovered above Russian ICBM sites and actually initiated launch sequences. Is that a true story?
 
 [01:01:08] Paul Stonehill:  
 The story is true. 1982, Ukraine, and I basically, you know, come down to it, a nuclear war, you know, could have been able to a nuclear war could have started any moment, and that's one of the most sinister cases, but by no means the only case of an-
@@ -777,7 +783,13 @@ I my opinion, yes. Based on I believe it's credible based on the information ava
 Right. In America, we had so-called Project Blue Book, whose conclusion, by the way, was that whatever these things were or are, they are not a threat to national security and to our nation. And every time I hear that, I laugh. I mean, how could something that flies at speeds we can't duplicate in our own skies not be a threat?
 
 [01:25:26] Paul Stonehill:  
-But then maybe we laugh, but maybe we don't know enough. You and I, because I gotta tell you, Stalin basically wanted to know the same, and he got one of the best Soviet scientists, like Sergei Korolyov and Keldysh, to study materials his Stalin's agents obtained from the United States about Roswell, about a few other incidents. We don't know what. I wish I had glanced at that pile of documents that Korolyov had in his disposal, and he had to give the answer to the dictator in a few days, and he did, based on his knowledge and research. Sergei Korolyov, one of the fathers of the Soviet space science, came to a conclusion that yes, UFOs exist. They exist. Yes, they fly over us quite frequently. No, they don't pose an immediate danger to the Soviet armed forces. We, but this is only a tip of the iceberg, because I know Stalin, based on my research, that Stalin studied the situation quite.
+But then maybe we laugh, but maybe we don't know enough. You and I, because I gotta tell you, Stalin basically wanted to know the same, and he got one of the best Soviet scientists, like Sergei Korolyov and Keldysh, to study materials his Stalin's agents obtained from the United States about Roswell, about a few other incidents. We don't know what. I wish I had glanced at that pile of documents that Korolyov had in his disposal, and he had to give the answer to the dictator in a few days, and he did, based on his knowledge and research. Sergei Korolyov, one of the fathers of the Soviet space science, came to a conclusion that yes, UFOs exist. They exist. Yes, they fly over us quite frequently. No, they don't pose an immediate danger to the Soviet armed forces.
+
+[01:26:15] Art Bell:  
+Huh.
+
+[01:26:16] Paul Stonehill:  
+We- but this is only a tip of the iceberg, because I know Stalin, based on my research, that Stalin studied the situation quite.
 
 [01:26:25] Art Bell:  
 And you know, he told Stalin this. How, since those files are sealed?
@@ -1526,10 +1538,28 @@ Well, Mr. Stonehill, Nikola Tesla was doing some experiments, I think, around th
 Mm-hmm.
 
 [02:43:01] Caller 17 (George):  
-And I'm wondering if that now also, I think, possibly a small antimatter meteor could have come down there. What are your views on that?
+And I'm wondering if that now also, I think, possibly a small antimatter meteor could have come down there.
+
+[02:43:11] Art Bell:  
+I think-
+
+[02:43:11] Caller 17 (George):  
+What are your views on that?
 
 [02:43:12] Paul Stonehill:  
-My views is that I list his research in the Tunguska chapter and what he was doing. Nikola Tesla. So I'm not against it, but I want people to make up their own mind.
+My views is that I list his research in the Tunguska chapter and what he was doing.
+
+[02:43:18] Caller 17 (George):  
+Nikola-
+
+[02:43:19] Paul Stonehill:  
+So I-
+
+[02:43:20] Caller 17 (George):  
+Nikola Tesla?
+
+[02:43:20] Paul Stonehill:  
+I'm not against it, but I want people to make up their own mind.
 
 [02:43:25] Art Bell:  
 Caller, I think you and I may have read the same book. There are those who speculate that it could have been a small bit of antimatter, just because of the nature of the explosion, the radiation observed, the defects in biological entities, observed the magnetic anomalies, just doesn't add up to be what they originally said it was. You agree with that, Paul?

@@ -287,7 +287,13 @@ And I'm calling to comment on Iraq.
 Yes.
 
 [00:31:29] Caller 5 (Tara):  
-My son just got back from over there. Thank goodness he was a Marine. And the it's not a conventional war. I don't think that we're going to be able to conquer or win this war on terror with conventional methods like we're doing. Our young women and men are over there now,
+My son just got back from over there. Thank goodness he was a Marine. And the it's not a conventional war. I don't think-
+
+[00:31:38] Art Bell:  
+No.
+
+[00:31:38] Caller 5 (Tara):  
+That we're going to be able to conquer or win this war on terror with conventional methods like we're doing. Our young women and men are over there now,
 
 [00:31:48] Art Bell:  
 Mm-hmm.
@@ -619,10 +625,16 @@ Yeah, I said, well, I don't know, 24, probably 20, somewhere in there, yeah.
 And then after a while, you knew all about the gossip of his life, and it's amazing what you can learn when people don't think that they're being listened to. The whole, you know, all the dirty laundry, huh?
 
 [00:48:16] Art Bell:  
-That's right. That's absolutely right. And if you have revenge-like emotions for somebody, and you have information on them, they might not want people to have. Why then, gee, that person's in a whole lot of trouble. So yeah, yeah, I did it. I can't even say I'm sorry. It was just fine. Now, what I did to him was not nearly so bad as what he did to me. Leave it at that. Anyway, we're here to talk about the various methods that can be used to do this, to gain information. And I know a lot of them are a lot more technologically complex than what I did.
+That's right. That's absolutely right. And if you have revenge-like emotions for somebody, and you have information on them, they might not want people to have. Why then, gee, that person's in a whole lot of trouble.
 
-[00:49:00] Roger Tolces:  
-Well, of course, you know the rate of development in the past few years, especially with the cell system coming online, has really changed the whole surveillance outlook.
+[00:48:34] Roger Tolces:  
+Mm-hmm. Yeah.
+
+[00:48:35] Art Bell:  
+So yeah, yeah, I did it. I can't even say I'm sorry. It was just fine. Now, what I did to him was not nearly so bad as what he did to me. Leave it at that. Anyway, we're here to talk about the various methods that can be used to do this, to gain information. And I know a lot of them are a lot more technologically complex than what I did.
+
+[00:48:59] Roger Tolces:  
+Mm-hmm. Well, of course, you know the rate of development in the past few years, especially with the cell system coming online, has really changed the whole surveillance outlook.
 
 [00:49:10] Art Bell:  
 I bet.
@@ -907,7 +919,7 @@ And somebody turned it over.
 Oh yes.
 
 [01:10:20] Roger Tolces:  
-What would you say? Would you say, well, that wasn't mine?
+You know, what would you say? Would you say, well, that wasn't mine?
 
 [01:10:22] Art Bell:  
 Well, I talked to an expert in this field who said actually the only safe thing to do is to burn your hard drive. We did another program with some kind of expert. He said virtually you'd have to burn your hard drive to make it safe before you sold whatever you wanted to sell of the rest of your computer.
@@ -2145,7 +2157,7 @@ Well, it shows like electrical shot. Now this is done over a period of like a fe
 Yes,
 
 [02:27:22] Caller 12 (Dave):  
-And that's what I was able to videotape. Now I'm fully employed. I work 11-hour days. My house is sits on over a half an acre, and you know I know where it's coming from, but I don't have the money to you know hire the expertise that Roger has or hire his services. I would like to, but I'm looking for somebody would like to expose this, and because I have probably 30 videotapes showing this evidence.
+And that's what I was able to videotape. Now I'm fully employed. I work 11-hour days. My house is sits on over a half an acre, and you know I know where it's coming from, but I don't have the money to you know hire the expertise that Roger has or hire his services. I would like to, but I'm looking for somebody would like to expose this, and because I have probably 30 videotapes showing this evidence that Roger has.
 
 [02:27:52] Art Bell:  
 Okay, but all right. But do you have evidence that goes beyond your convulsing or something like that? In other words, can you rule out a physiological explanation for what's happening to you?

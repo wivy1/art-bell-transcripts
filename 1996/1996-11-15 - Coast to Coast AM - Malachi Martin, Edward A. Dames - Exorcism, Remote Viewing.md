@@ -350,7 +350,13 @@ It does. It introduces a balance, not always listened to when you're 20 and 30, 
 Right, Father. The Pope recently said, surprisingly, shockingly, for a lot of Catholics and not for some, that evolution is more than just a theory, seeming to affirm the process of evolution, and that was quite a shock for many. Were you surprised?
 
 [00:30:22] Malachi Martin:  
-Not a bit. In my knowledge of the Holy Father, knowing what he is, now we better be very clear about this. This is a personal opinion of the Pope. It's not in any way connected with beliefs. He is, for various political as well as ideological reasons, in favour of regarding the the the the the. I want to call it what I think it is: the metaphysical myth of evolution, regarding it as a serious hypothesis. The reason I regard as a metaphysical myth is this: that we know that we have now reached the end of the fossil record. We know that there's no other fossil record to search any longer. And in that fossil record, since the time of Charles Darwin in 1850, we have not found one, but not one sign of evolution from the point of view of a missing link linking phylum to phylum, primate to primate. There's no such thing. It doesn't exist, and now we know it doesn't exist. So evolution is a nice myth because it explains things. But when you look for, as a scientist, for the proof of it, concrete proof, there ain't no proof there. That's specifically. So the Pope has made of his own an opinion like that, but he has a political reason as well as an ideological reason for making that statement.
+Not a bit. In my knowledge of the Holy Father, knowing what he is, now we better be very clear about this. This is a personal opinion of the Pope. It's not in any way connected with beliefs. He is, for various political as well as ideological reasons, in favour of regarding the the the the the. I want to call it what I think it is: the metaphysical myth of evolution, regarding it as a serious hypothesis. The reason I regard as a metaphysical myth is this: that we know that we have now reached the end of the fossil record. We know that there's no other fossil record to search any longer. And in that fossil record, since the time of Charles Darwin in 1850, we have not found one, but not one sign of evolution from the point of view of a missing link linking phylum to phylum, primate to primate. There's no such thing. It doesn't exist, and now we know it doesn't exist. So evolution is a nice myth because it explains things.
+
+[00:31:28] Art Bell:  
+Hmm.
+
+[00:31:29] Malachi Martin:  
+But when you look for, as a scientist, for the proof of it, concrete proof, there ain't no proof there. That's the difficulty. So the Pope has made of his own an opinion like that, but he has a political reason as well as an ideological reason for making that statement.
 
 [00:31:42] Art Bell:  
 What is the political reason?
@@ -2026,11 +2032,29 @@ Ah, one can only wonder.
 [02:13:15] Malachi Martin:  
 Yeah, one can only wonder. You wonder really, and there are 7 miles of archives beneath the Vatican.
 
+[02:13:21] Art Bell:  
+7 miles.
+
+[02:13:22] Malachi Martin:  
+7 miles.
+
 [02:13:22] Art Bell:  
-7 miles. 7 miles.
+7 miles.
 
 [02:13:23] Malachi Martin:  
-Yes, actually, it's done. It's a fantastic thing. Out when you go through it, as quickly as you go, the light starts, and the light behind you dies out. The light follows you wherever you go.
+Yes, actually,
+
+[02:13:24] Art Bell:  
+Wow!
+
+[02:13:24] Malachi Martin:  
+It's done. It's a fantastic thing, Art. When you go through it, as quickly as you go, the light starts, and the light behind you dies out.
+
+[02:13:32] Art Bell:  
+Oh, my.
+
+[02:13:33] Malachi Martin:  
+The light follows you wherever you go.
 
 [02:13:35] Art Bell:  
 That is incredible.
@@ -2426,7 +2450,7 @@ Same process, but be childlike. Not- You must be childlike in your trust, as you
 Ask him as a father, in other words.
 
 [02:22:35] Malachi Martin:  
-Ask him as a father and say, "You want me to give you glory. You want me to love you. I feel the urge. You've given me this instinct. Now show me how, because I do not know how."
+Ask him as a father and say, "You want me to give you glory. You want me to serve you. I feel the urge. You've given me this instinct. Now show me how, because I do not know how."
 
 [02:22:46] Caller 4 (Tim):  
 Okay. Thank you very much.

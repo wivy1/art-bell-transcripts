@@ -1285,10 +1285,10 @@ That's neat, and I like the title too. Good title.
 Yeah, it's The Quickening. I think traditionally would be defined as the first movement of a child in a mother's womb. So it could be a beginning, it could be an end. I really don't know. I'm not a prophet, but I can see what's going on. East of the Rockies, you're on the air with Richard Preston. Hello.
 
 [02:14:24] Caller 6 (Jeff):  
-Yes, this is Jeff from Pinson. Before I get to my comment, I'd like to wait.
+Yes, this is Jeff from Pinson. Before I get to my comment, I'd like to make-
 
 [02:14:28] Art Bell:  
-Jeff, hold on. Pinson, you can't just say that. Where is Pinson?
+Wait, Jeff, hold on. Pinson, you can't just say that. Where is Pinson?
 
 [02:14:31] Caller 6 (Jeff):  
 Pinson, Alabama.
@@ -1621,7 +1621,10 @@ Well, from real life experience, especially from reporting on the events that oc
 Exactly. First-time caller line, you're on the air with Richard Preston. Where are you, please?
 
 [02:35:08] Caller 12 (Dan):  
-This is Dan. I'm in Virginia, not too far from Reston, and I know the labs that you're talking about. The thing I wanted to bring up is that there's a possibility that you can use essential oils help protect against viruses and things. If you go back and look in the Bible, when the plague happened, they used lamb's blood, but there was essential oils mixed in with it, like frankincense and myrrh. And then there's a reference to it when the plague happened. There were the grave robbers who actually robbed the bodies, but they never caught the plague. And the reason why is is they were using essential oils, you know, to put on their body to protect them. All right. Well, is there?
+This is Dan. I'm in Virginia, not too far from Reston, and I know the labs that you're talking about. The thing I wanted to bring up is that there's a possibility that you can use essential oils help protect against viruses and things. If you go back and look in the Bible, when the plague happened, they used lamb's blood, but there was essential oils mixed in with it, like frankincense and myrrh. And then there's a reference to it when the plague happened. There were the grave robbers who actually robbed the bodies, but they never caught the plague. And the reason why is is they were using essential oils, you know, to put on their body to protect them.
+
+[02:35:59] Art Bell:  
+All right. Well, is there?
 
 [02:36:00] Richard Preston:  
 Well, I'm willing to try anything, but what I would try first would be antibiotics and vaccines.
@@ -1687,10 +1690,10 @@ There is no way we can know that for a fact, of course. But the answer has to be
 Yeah, that was the Michael Crichton novel that later became a film about a bug from outer space that that was handled with extreme measures of biocontainment, and finally, in the end of the book, the thing mutated, and the world was saved because the thing mutated into something different.
 
 [02:38:43] Art Bell:  
-I think it. Trying to remember, I think it might have been rain, like that.
+I think it. Trying to remember, I think it might have been rain or something like that.
 
 [02:38:48] Richard Preston:  
-Well, it went off back into space and began eating rubber, as I remember.
+Yeah. Well, it went off back into space and began eating rubber, as I remember.
 
 [02:38:52] Art Bell:  
 East of the Rockies, you're on the air with Richard Preston. Hello.
@@ -1846,7 +1849,7 @@ And it's talking about all the things that he predicted, and I was kind of skept
 Good for you. You should be.
 
 [02:48:17] Caller 16:  
-Well, yeah, but.
+Well, yeah, I am, but I'm watching-
 
 [02:48:19] Art Bell:  
 Oh, you. By the way, you might be interested to know this Sunday, you get Dreamland there on KERN, right?
@@ -2122,7 +2125,13 @@ No, I didn't say that.
 Well, the possibility of whether the considering of it.
 
 [03:04:06] Art Bell:  
-I said, with all the news in you know in the press right now, that I'm torn in my thinking between thinking the military ought not get them, or maybe I oughta go get one. I don't know.
+I said, with all the news in you know in the press right now,
+
+[03:04:10] Caller 22 (Ed):  
+Uh-huh.
+
+[03:04:11] Art Bell:  
+that I'm torn in my thinking between thinking the military ought not get them, or maybe I oughta go get one. I don't know.
 
 [03:04:20] Caller 22 (Ed):  
 Right. When are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things? I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
@@ -2362,12 +2371,18 @@ Yeah, yeah, I could kind of see where you're coming from, but what I'm getting a
 Yeah, but I don't think we are. See, I get into that. That is the one area that Richard and I disagree mightily on. If tomorrow President Clinton got on TV and announced that we had been for some time, let let me run the scenario by you. That we have been in contact with others for some time, and that some years ago we made a deal with these others that, in return for their technology, their help in certain areas, we would allow-this is just a scenario-we would allow some civilians to be abducted and experimented upon genetically. Now, how do you think the announcement of that kind of a deal would go down with the American public? Just give me your off-the-hip reaction here.
 
 [03:18:39] Caller 26 (Wolf):  
-Well, you know, I think delivery and rhetoric makes all the difference in the world, and they are masters at that. Well,
+Well, you know, I think delivery and rhetoric makes all the difference in the world, and they are masters at that. Not that I'm gonna-
 
-[03:18:46] Art Bell:  
-I want to-okay, try it right now. I mean, we made a deal to allow civilians to be abducted and experimented on, so we could get good weapons technology. Now let me hear you spin that one out, so it comes out right. Weapons technology. Be the president. Be the president, ladies and gentlemen.
+[03:18:45] Art Bell:  
+Well, I want to-okay, try it right now. I mean, we made a deal to allow civilians to be abducted and experimented on, so we could get good weapons technology. Now let me hear you spin that one out, so it comes out right.
 
-[03:19:04] Caller 26 (Wolf):  
+[03:19:00] Caller 26 (Wolf):  
+Hmm. Weapons technology.
+
+[03:19:01] Art Bell:  
+Be the president. Be the president. Ladies and gent-
+
+[03:19:03] Caller 26 (Wolf):  
 Weapons technology for citizens.
 
 [03:19:05] Art Bell:  
@@ -2376,8 +2391,8 @@ Yeah, yeah. Go ahead.
 [03:19:06] Caller 26 (Wolf):  
 Talk to me. Weapons technology for citizens.
 
-[03:19:09] Art Bell:  
-Yup. You got to spin that so it sounds good.
+[03:19:08] Art Bell:  
+Citizens. Yup. You got to spin that so it sounds good.
 
 [03:19:17] Caller 26 (Wolf):  
 The kind of person, the kind of person that would stand there and tell you anything but the truth, is participating in a game that has gone on for way too long. Now I think maybe you could agree with me on that.

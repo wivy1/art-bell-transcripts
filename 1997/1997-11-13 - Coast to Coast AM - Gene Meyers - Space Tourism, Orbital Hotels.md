@@ -257,7 +257,7 @@ So they would serve a sort of a dual purpose of cleaning the air for the station
 So you'd be getting gourmet homegrown food.
 
 [00:38:50] Gene Meyers:  
-Exactly right. On board, prepared for you at you know, in moments' notice. And then once you got the once you got three or four of the stations up there, then you would have complete stations that would be sort of farm stations. They would be all agricultural, and they would grow the food and recycle the waste from all the other stations, and then affect you know supply them with all their food. And then each of the rings could be from that point forward. These could be devoted to a specific cause. One would be completely turned over to tourism, and another might be devoted to manufacturing in orbit, and another might be you know satellite repair or whatever could be done to make money and to cover the cost of the station in orbit.
+Exactly right. On board, prepared for you at you know, in moments' notice. And then once you got the once you got three or four of the stations up there, then you would have complete stations that would be sort of farm stations. They would be all agricultural, and they would grow the food and recycle the waste from all the other stations, and in effect, you know, supply them with all their food. And then each of the rings could be from that point forward. These could be devoted to a specific cause. One would be completely turned over to tourism, and another might be devoted to manufacturing in orbit, and another might be you know satellite repair or whatever could be done to make money and to cover the cost of the station in orbit.
 
 [00:39:33] Art Bell:  
 How hard would it be to keep these stations on station, in orbit, in a specific orbit? I mean, these would be gigantic things. How hard would it be to keep them in place? You would need, I would think, some sort of occasional boost because orbits slowly decay.
@@ -662,7 +662,13 @@ And Carnival, in particular, since they're the largest one, they were quite intr
 Makes sense.
 
 [01:11:37] Gene Meyers:  
-And a contract like that might be, you know, fifty to a hundred million dollars a year, which would be a big chunk of money for them. And the at the other end, at the early end, we proposed to Carnival that the guy that owns Carnival is known as Micky Arison, right? And he also owns most of Pan American Airways, which was reactivated about a year ago down in Miami, and you remember the scene from the movie 2001 where the Pan Am space plane is flying up towards this big ring-shaped space station.
+And a contract like that might be, you know, fifty to a hundred million dollars a year, which would be a big chunk of money for them. And the at the other end, at the early end, we proposed to Carnival that the guy that owns Carnival is known as Micky Arison.
+
+[01:11:54] Art Bell:  
+Right.
+
+[01:11:54] Gene Meyers:  
+And he also owns most of Pan American Airways, which was reactivated about a year ago down in Miami, and you remember the scene from the movie 2001 where the Pan Am space plane is flying up towards this big ring-shaped space station.
 
 [01:12:11] Art Bell:  
 Oh, I do.

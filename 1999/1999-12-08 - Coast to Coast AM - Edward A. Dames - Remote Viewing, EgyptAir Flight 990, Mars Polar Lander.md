@@ -1364,10 +1364,22 @@ If it's meant to be found, it will be found.
 Okay. Well, that's a healthy attitude, I guess. First-time caller line. You are on the air with Major Ed Dames. Hi.
 
 [01:31:58] Caller 4 (Rosemarie):  
-Good morning, Art. My name is Rosemarie from Nova Scotia.
+Good morning, Art.
+
+[01:32:01] Art Bell:  
+Good-
+
+[01:32:01] Caller 4 (Rosemarie):  
+My name is Rosemarie from Nova Scotia.
+
+[01:32:04] Art Bell:  
+Nova Scotia.
+
+[01:32:05] Caller 4 (Rosemarie):  
+Mm-hmm.
 
 [01:32:05] Art Bell:  
-Nova Scotia. Yes. Excellent.
+Yes. Excellent.
 
 [01:32:06] Caller 4 (Rosemarie):  
 Yeah, I'd like to say thank you very much for your talk program.

@@ -1042,16 +1042,16 @@ Yeah.
 That the Philadelphia Experiment absolutely did occur?
 
 [00:57:08] Fred Bell:  
-I'm pretty sure it did, yeah. But we didn't call it any Philadelphia Experiment at the University of Michigan. We just called it experimentation. We didn't really have a name for it, you know. The name Philadelphia Experiment came later because the Eldridge, of course,
+I'm pretty sure it did, yeah. But we didn't call it any Philadelphia Experiment at the University of Michigan. We just called it experimentation. We didn't really have a name for it, you know. The name Philadelphia Experiment came later because the Eldridge, of course, went-
 
 [00:57:22] Art Bell:  
-Yes,
+Yes.
 
 [00:57:22] Fred Bell:  
-From Philadelphia,
+From Philadelphia to Norfolk.
 
 [00:57:23] Art Bell:  
-Yes, right. But what did you think that you were doing in Michigan?
+What- Yes, right. But what did you think that you were doing in Michigan?
 
 [00:57:27] Fred Bell:  
 I didn't really know. I mean, I was young, and here I'm a young kid. I was a student, you know. The transistor had just been invented, so I was playing with that, and you know, we hadn't wasn't being used practically, so I was just learning stuff. You know, we were in 1954. We were hooking oscilloscopes up to our heads and putting electrodes on our brains and playing with our brain waves. I mean, where's that coming from? In you know, 1954, when I'm just a kid, I don't know where it was. At that time, I didn't know what I was going to be. And later in life, I just knew I had to have my hands into everything. And my dad also is a scientist. He brought the London Bridge over and put it in Havasu City. He invented the alternator on the car.

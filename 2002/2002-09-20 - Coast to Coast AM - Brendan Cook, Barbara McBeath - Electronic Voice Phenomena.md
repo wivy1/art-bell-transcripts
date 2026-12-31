@@ -908,10 +908,13 @@ All right, let's try it. I'm dying to hear what one of these sounds like. So let
 All right, we had been contacted by a funeral director, who recently, within the last three months, started having activity in his home. He has lived in this home for several years, and this is just a recent occurrence. And he contacted us to come and do an investigation. And we, these are from the preliminary investigation. We will be going back there tomorrow to do a follow-up.
 
 [00:56:42] Art Bell:  
-So let me get this straight: a funeral director began having activity in his own home, like something perhaps followed him home. Followed him, right?
+So let me get this straight: a funeral director began having activity in his own home, like something perhaps followed him home.
+
+[00:56:50] Brendan Cook:  
+Followed him.
 
 [00:56:50] Barbara McBeath:  
-That's what I'm leaning towards. Has taken place.
+Right, that's what I'm leaning toward has taken place.
 
 [00:56:56] Art Bell:  
 And so he contacted GIS,
@@ -1577,7 +1580,19 @@ But it also may explain some of the attachment that this child has to the homeow
 Well, if it is a child, and this child is trapped in this plane, and this child is trapped with a funeral home director, what steps does the GIS take, or do you ever take, or have you thought of taking? I mean, this is so sad in some ways that you want this child to move on rather than being trapped in this plane. If that's the case, have you ever called anybody? I mean, I don't know, gee, a priest or somebody to try and assist this spirit of this child to move on.
 
 [01:36:36] Barbara McBeath:  
-No, but we there have been occasions when we have told them that they don't have to stay here. There was an occasion at one old torn down, well, rundown theater that's been torn down since, but that had a lot of ghost activity in it. A lot of children's voices we recorded, some that we've played on your shows. And there was one particular night I told them that they do not have to stay here. There's no reason for them to be in this building. Right. Right. They can go on.
+No, but we there have been occasions when we have told them that they don't have to stay here. There was an occasion at one old torn down, well, rundown theater that's been torn down since, but that had a lot of ghost activity in it. A lot of children's voices we recorded, some that we've played on your shows. And there was one particular night I told them that they do not have to stay here. There's no reason for them to be in this
+
+[01:37:12] Art Bell:  
+Right.
+
+[01:37:12] Barbara McBeath:  
+Building.
+
+[01:37:13] Art Bell:  
+Right.
+
+[01:37:13] Barbara McBeath:  
+They can go on.
 
 [01:37:15] Art Bell:  
 All right. Let's move to number 7. Again, same house, same. What have we got here?
@@ -1862,7 +1877,16 @@ Barber?
 Yeah, and it was recorded somewhere close to the barber shop that was inside this hotel.
 
 [01:50:14] Art Bell:  
-Oh, okay. Here we go. Yeah, that's pretty clear. That's a man's voice, right?
+Oh, okay. Here we go.
+
+[01:50:15] Jenny (recording):  
+You know that beam right there? Is that what you're talking about?
+
+[01:50:18] EVP recording:  
+Barber. Barber. Barber.
+
+[01:50:24] Art Bell:  
+Yeah, that's pretty clear. That's a man's voice, right?
 
 [01:50:26] Brendan Cook:  
 Yes.
@@ -2677,7 +2701,7 @@ Hey, buddy.
 [02:27:34] EVP recording:  
 Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay.
 
-[02:27:46] Art Bell:  
+[02:27:54] Art Bell:  
 Do you understand why that one hit me so?
 
 [02:27:57] Brendan Cook:  
@@ -3017,7 +3041,16 @@ Yeah. Hi. Actually, got to say I really like your show.
 Thank you.
 
 [02:41:10] Caller 14:  
-Yeah, we get we work late, so we get off a little late. Really, not to keep rehashing old things, but the fourteen. I agree with the last caller that I think it was inquisitive statement that the child might have been making on the track fourteen. Yes, but it sounds like now that's like I said I could be just wrong to everybody else. Sounds like the kids saying, I believe like they're back, like inquisitive like they're back again, so to speak. Because I think the what was thirteen wasn't thirteen saying something along the lines of get out.
+Yeah, we get we work late, so we get off a little late. Really, not to keep rehashing old things, but the fourteen. I agree with the last caller that I think it was inquisitive statement that the child might have been making on the track fourteen.
+
+[02:41:24] Art Bell:  
+Right.
+
+[02:41:24] Barbara McBeath:  
+Yes.
+
+[02:41:24] Caller 14:  
+But it sounds like- now that's, like I said, I could be just as wrong as everybody else. Sounds like the kid's saying, I believe like they're back, like inquisitive like they're back again, so to speak. Because I think the what was thirteen wasn't thirteen saying something along the lines of get out.
 
 [02:41:39] Barbara McBeath:  
 Yes, thirteen said.

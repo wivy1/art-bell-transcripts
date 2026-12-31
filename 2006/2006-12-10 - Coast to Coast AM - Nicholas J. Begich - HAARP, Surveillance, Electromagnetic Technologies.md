@@ -801,11 +801,14 @@ Well, then so did I. Sorry, Tim, Alberta, Canada, with Doctor Nick Begich.
 [02:30:20] Caller 17 (Tim):  
 Season's greetings, gentlemen.
 
+[02:30:22] Nicholas J. Begich:  
+Thank you.
+
 [02:30:22] Art Bell:  
 Thank you.
 
 [02:30:23] Caller 17 (Tim):  
-Thank you. That time of year. My question is about tracking. But hey, just before, if you can give me just one second, Art, when we went to commercial break, you said you're in the Philippines now. You went, you said ocean to ocean to ocean to ocean to ocean, right?
+That time of year. My question is about tracking. But hey, just before, if you can give me just one second, Art, when we went to commercial break, you said you're in the Philippines now. You went, you said ocean to ocean to ocean to ocean to ocean, right?
 
 [02:30:39] Art Bell:  
 Coast to coast to coast across oceans. Yeah,

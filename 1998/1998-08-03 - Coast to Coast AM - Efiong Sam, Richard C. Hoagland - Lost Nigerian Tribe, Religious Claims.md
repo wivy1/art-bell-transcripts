@@ -659,7 +659,13 @@ Yes, sir.
 Okay. Other people who were my great-great-grandparents, my father, the rest who were before us, knew the same. So he been passed from generation to generation till he actually manifests, you know, in person. So we just worship and believe he is the one.
 
 [01:03:15] Art Bell:  
-Uh huh. And he says he is the one.
+Uh huh.
+
+[01:03:16] Efiong Sam:  
+And-
+
+[01:03:16] Art Bell:  
+And he says he is the one.
 
 [01:03:18] Efiong Sam:  
 Yes.
@@ -1856,13 +1862,13 @@ Yes.
 And there's a program called the Brotherhood of the Cross and Star.
 
 [02:16:23] Art Bell:  
-That's what you know. What I got another fax like that, and I had a lady, and I don't know what happened to her, but she said what I was hearing was the Brotherhood of the Cross and Star. Is that correct?
+That's what- You know what? I got another fax like that, and I had a lady, and I don't know what happened to her, but she said what I was hearing was the Brotherhood of the Cross and Star. Is that correct?
 
 [02:16:35] Caller 12:  
 There's a program, right? That's a group here in Omaha. I guess they're a denomination or followers of, and it's Olumba Olumba Obu.
 
 [02:16:42] Art Bell:  
-Now I'm sorry. I'm sure I slurred it.
+Now I'm sorry. I'm sure I slaughtered it.
 
 [02:16:44] Caller 12:  
 No, it's Olumba twice.
@@ -2747,7 +2753,13 @@ And I've been receiving some revelations.
 How?
 
 [02:50:58] Caller 22 (Steve):  
-When God showed Himself to me, I made a commitment to Him.
+When God showed Himself to me,
+
+[02:51:00] Art Bell:  
+How?
+
+[02:51:00] Caller 22 (Steve):  
+I made a commitment to Him.
 
 [02:51:01] Art Bell:  
 How?
@@ -2813,10 +2825,10 @@ That's right. I mean, would you show up in some place?
 When Jesus walked on Earth, there was no air conditioning, nor were there flush toilets, to the best of my knowledge.
 
 [02:54:43] Caller 23:  
-That's right. That's because we hadn't invented them by then. So
+That's right. That's because we hadn't invented them by that time.
 
 [02:54:45] Art Bell:  
-Then, why would it be a necessary precursor to his return this time? That's silly.
+So then why would it be a necessary precursor to his return this time? That's silly.
 
 [02:54:53] Caller 23:  
 Well, I'm just saying that would be a concern of mine if I were God, and I would just think that, well, if somebody else were God, they would naturally have the same inclinations toward, you know, modern, comfortable, convenient.
@@ -3481,14 +3493,14 @@ Okay. You were asking the question about what God is, right?
 [03:18:12] Art Bell:  
 No, not really. Somebody called and said, "My mom and dad created me. So, who created God?"
 
-[03:18:22] Caller 32:  
-Yeah.
+[03:18:21] Caller 32:  
+I've heard- Yeah.
 
 [03:18:22] Art Bell:  
 That's what he asked.
 
 [03:18:23] Caller 32:  
-Okay. Okay. Okay. The next speaker after that said that God has always been. That's right.
+Okay. Okay. The next speaker after that said that God has always been. That's right. God-
 
 [03:18:30] Art Bell:  
 No, I said that.
@@ -3499,10 +3511,16 @@ Okay. God is spirit, and you cannot see spirit.
 [03:18:35] Art Bell:  
 What I said was that we are the ones who adhere to linear time.
 
-[03:18:40] Caller 32:  
-Right.
+[03:18:42] Caller 32:  
+Yes.
 
-[03:18:41] Art Bell:  
+[03:18:42] Art Bell:  
+Right?
+
+[03:18:42] Caller 32:  
+And-
+
+[03:18:42] Art Bell:  
 We operate by time. We live. We die.
 
 [03:18:45] Caller 32:  
@@ -3518,13 +3536,19 @@ With God, there is
 No time. That's what I said.
 
 [03:18:51] Caller 32:  
-He is eternal and spirit.
+And He is eternal and spirit.
 
 [03:18:52] Art Bell:  
-Well,
+Well, that's what I said.
 
 [03:18:53] Caller 32:  
-That's what I said. He created everything out of spirit, and what his purpose is in making mankind was for man to grow to be like him in spirit.
+And He created everything out of spirit,
+
+[03:18:56] Art Bell:  
+Mm.
+
+[03:18:57] Caller 32:  
+and what his purpose is in making mankind was for man to grow to be like him in spirit.
 
 [03:19:04] Art Bell:  
 Well, so far it's turned out to be a cruel joke.

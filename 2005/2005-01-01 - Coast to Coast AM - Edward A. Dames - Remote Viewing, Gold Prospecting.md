@@ -1363,7 +1363,13 @@ When it comes down to individuals, when we're dealing with an individual, whethe
 Well, I do know that people get very emotional about things. I get the emails from the listeners, and you know that they do say some of that. So,
 
 [01:33:30] Edward A. Dames:  
-Yeah, the gold and the predictions-they're very glamorous, and the people are watching those closely. But they're watching the missing children cases that we do for the wrong reason. And I don't care about taking hits in other arenas, but this is a very, as you know, missing children is a very, very important thing to me, and I just don't feel comfortable any longer talking about that publicly. We'll let whatever the press does with it; they can do that. Yes, we're bringing closure to a missing child's case in March when the snow melts in a particular area. Yes, we're going to roll up the BTK killer in Wichita, Kansas, and we will. I'm personally flying in to handle that one, but I'm not going to talk about it. I'm going. I'll just let you see the results.
+Yeah, the gold and the predictions-they're very glamorous, and the people are watching those closely. But they're watching the missing children cases that we do for the wrong reason. And I don't care about taking hits in other arenas, but this is a very, as you know, missing children is a very, very important
+
+[01:33:52] Art Bell:  
+'Course.
+
+[01:33:52] Edward A. Dames:  
+Thing to me, and I just don't feel comfortable any longer talking about that publicly. We'll let whatever the press does with it; they can do that. Yes, we're bringing closure to a missing child's case in March when the snow melts in a particular area. Yes, we're going to roll up the BTK killer in Wichita, Kansas, and we will. I'm personally flying in to handle that one, but I'm not going to talk about it. I'm going. I'll just let you see the results.
 
 [01:34:24] Art Bell:  
 Okay.
@@ -1753,7 +1759,19 @@ Oh yeah. When they take over, I'm gonna be mayor of Chicago. Lex Luthor ain't go
 They're in effect working on mind over matter.
 
 [01:56:23] Edward A. Dames:  
-Oh, and they're very good at it. See, they don't have the obstacles that we do in terms of our worldview. I digress for a moment. Dialectic materialism in the old in the erstwhile Soviet Union, because you have a different mindset, a different philosophy. You look at the world a different way. That means you have a different science. That means the science creates different technology, and so that's why I had such a hard time briefing at the White House and the National Security Council because that's what they used to do to say that the Soviets made this thing and they made that, where you get the not invented here syndrome. Well, we can't make it. How did they do it? Because they look at the world a different way, and they come up with different answers. Chinese have no prohibitions against mind over matter. Nothing is in the way of that. Qigong masters, and, Art, this is real. They can reach right through a glass bell jar and pull out an object.
+Oh, and they're very good at it. See, they don't have the obstacles that we do in terms of our worldview. I digress for a moment. Dialectic materialism in the old in the erstwhile Soviet Union, because you have a different mindset, a different philosophy. You look at the world a different way. That means you have a different science. That means the science creates different technology, and so that's why I had such a hard time briefing at the White House and the National Security Council because that's what they used to do to say that the Soviets made this thing and they made that, where you get the not invented here syndrome. Well, we can't make it. How did they do it? Because they look at the world a different way, and they come up with different answers. Chinese have no prohibitions against mind over matter. Nothing is in the way of that.
+
+[01:57:11] Art Bell:  
+Uh-huh.
+
+[01:57:11] Edward A. Dames:  
+Qigong masters,
+
+[01:57:12] Art Bell:  
+Uh-huh.
+
+[01:57:13] Edward A. Dames:  
+And, Art, this is real. They can reach right through a glass bell jar and pull out an object.
 
 [01:57:19] Art Bell:  
 Are you sure of that, Ed?
@@ -1891,7 +1909,7 @@ Enough to get a pretty good sense of what I'm dealing with before we go roll him
 I take it that being in a serial killer's mind would quickly, probably quickly, lead to his location and the ability to get him, wouldn't it?
 
 [02:05:42] Edward A. Dames:  
-No, no. Oh no. We have to use our traditional remote viewing methods-the same ones we teach our students. The same things. In fact, it's not a difficult thing. No, there. If you're in a person's mind, whether it's Saddam Hussein or Osama bin Laden or Mr. BTK, picking up the thoughts and the emotions. That's it. You need the physical descriptors of the culprit, the residence, primary workplace, those kinds of things too. The same old, you know, drudge work that we do as remote viewers. We need that stuff too to go find them, and that's not that difficult anymore. It used to be.
+No, no. Oh no. We have to use our traditional remote viewing methods-the same ones we teach our students. The same things. In fact, it's not a difficult thing. No, there. If you're in a person's mind, whether it's Saddam Hussein or Osama bin Laden or Mr. BTK, you're picking up the thoughts and the emotions. That's it. You need the physical descriptors of the culprit, the residence, primary workplace, those kinds of things too. The same old, you know, drudge work that we do as remote viewers. We need that stuff too to go find them, and that's not that difficult anymore. It used to be.
 
 [02:06:23] Art Bell:  
 All right.
@@ -2014,7 +2032,7 @@ Why? Would you feel it'll set off a gold rush or something?
 Absolutely. You know how many morons are actually out there?
 
 [02:16:07] Art Bell:  
-We're going to find out. And I don't know. What if they're not morons? What if they go and find gold?
+Well, we're going to find out. And I don't know. What if they're not morons? What if they go and find gold?
 
 [02:16:13] Caller 14:  
 Well, that's the thing. There's probably some honest people that will go out there and find gold. But you know that there's a lot of people that think, well, you know, I don't have to find gold. I just have to find a guy that finds the gold.
@@ -2104,7 +2122,7 @@ Yeah.
 Okay. Well, I had misremembered something. I thought you had you know had said that was specifically a no-no at that time.
 
 [02:20:38] Edward A. Dames:  
-A guardian angel. If I'm trying to gain an edge on you, that that appears to be not allowed. Otherwise, they just roll over.
+A guardian angel. If I'm trying to gain an edge on you, that that appears to be not allowed. Otherwise, they just roll over and-
 
 [02:20:45] Art Bell:  
 Okay. Well, that's where the rough line is, then, sir.

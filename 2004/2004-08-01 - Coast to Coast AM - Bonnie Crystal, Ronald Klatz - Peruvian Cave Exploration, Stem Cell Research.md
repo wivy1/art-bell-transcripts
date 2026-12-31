@@ -790,7 +790,25 @@ A stem cell is a pluripotent cell. It's a cell that can become anything that you
 Is it a cell before? In other words, it's just a like a blank cell that could.
 
 [01:10:37] Ronald Klatz:  
-It's more than a blank cell. It has everything in it. So all the genetic information it could become. And a bone cell, it could become a muscle cell, a heart cell, it could become a brain cell. It could become a piece of your eyeball, or your intestine, your hair.
+It's more than a blank cell. It has everything in it.
+
+[01:10:40] Art Bell:  
+So-
+
+[01:10:40] Ronald Klatz:  
+It has all the genetic information. It could become-
+
+[01:10:43] Art Bell:  
+And it-
+
+[01:10:44] Ronald Klatz:  
+A bone cell, it could become a muscle cell, a heart cell, it could become a brain cell.
+
+[01:10:49] Art Bell:  
+Huh.
+
+[01:10:50] Ronald Klatz:  
+It could become a piece of your eyeball, or your intestine, your hair.
 
 [01:10:52] Art Bell:  
 So then, is it a cell prior to an order going out for it to become something?
@@ -994,7 +1012,13 @@ There's a. You don't need many. You see, because you can amplify these cells in 
 What do you mean amplify? You mean grow?
 
 [01:18:25] Ronald Klatz:  
-You can grow them in a cell culture. You can grow these things by the billions in cell cultures. You do not need to abort any fetuses in order to make stem cells work. This whole argument about abortion is spurious.
+You can grow them in a cell culture. You can grow these things by the billions in cell cultures. You do not need to abort any fetuses in order to make stem cells work.
+
+[01:18:39] Art Bell:  
+Yeah, but is it-
+
+[01:18:39] Ronald Klatz:  
+This whole argument about abortion is spurious.
 
 [01:18:42] Art Bell:  
 Is it like a crop? In other words, once you get it going, can you continue to grow stem cells endlessly, or is there a limit from each new batch, or what?
@@ -1246,7 +1270,13 @@ It is,
 But it's never going to become a human being.
 
 [01:35:53] Ronald Klatz:  
-It never was a human being, nor does it have any potential to become a human being without incredible, extraordinary measures that would not occur in the United States or any place else, as far as I can tell, because it would be completely unethical to do this. Now, to do now to do what you're suggesting is called human cloning, which is a different animal altogether. You see, if you were to take
+It never was a human being, nor does it have any potential to become a human being without incredible, extraordinary measures that would not occur in the United States or any place else, as far as I can tell, because it would be completely unethical to do this. Now, to do now to do what you're suggesting is called human cloning, which is a different animal altogether.
+
+[01:36:20] Art Bell:  
+Um.
+
+[01:36:22] Ronald Klatz:  
+You see, if you were to take
 
 [01:36:23] Art Bell:  
 No, I don't know what you mean. What do you mean, I'm suggesting cloning?
@@ -1639,7 +1669,7 @@ Oh.
 Or they can call our office in Chicago at 773-347-1277. And we're doing this really at cost because we're trying to build a constituency of people who are going to demand technologies such as stem cell technologies and other anti-aging technologies to save your life, my life, and the lives of everyone we hold near and dear.
 
 [02:04:24] Art Bell:  
-Yeah, you sound like a pep rally person for your cause for sure. I mean, you're really solidly.
+Yeah, you sound like a pep rally person for your cause for sure. I mean, you're really solidly behind-
 
 [02:04:32] Ronald Klatz:  
 Well, I'm dying of an incurable disease, Art.

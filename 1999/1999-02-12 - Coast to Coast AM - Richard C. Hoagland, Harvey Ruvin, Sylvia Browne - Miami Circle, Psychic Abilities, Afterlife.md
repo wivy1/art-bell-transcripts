@@ -1260,10 +1260,16 @@ While we're- wonderful. While we're on the subject, Sylvia, I have pondered for 
 A spirit and a ghost.
 
 [02:05:42] Art Bell:  
-Well, in other words,
+Well, in other words-
 
-[02:05:43] Sylvia Browne:  
-In other words, a ghost is usually a malcontent. In other words,
+[02:05:44] Sylvia Browne:  
+Spirit-
+
+[02:05:44] Art Bell:  
+In other words-
+
+[02:05:45] Sylvia Browne:  
+Well, a ghost is usually a malcontent. In other words,
 
 [02:05:47] Art Bell:  
 No.

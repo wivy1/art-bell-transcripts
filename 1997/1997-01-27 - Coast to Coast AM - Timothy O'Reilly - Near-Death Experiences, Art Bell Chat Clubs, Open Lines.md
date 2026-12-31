@@ -1204,7 +1204,13 @@ James Oberg.
 Who is he?
 
 [01:53:48] Caller 11 (Steve):  
-Well, he was that he wrote about the about NASA. He used to work for NASA, and he wrote about the Soviet Union space program. He wrote some good books about that. Have you ever heard of James Oberg?
+Well, he was that he wrote about the about NASA. He used to work for NASA, and he wrote about the Soviet Union space program. He wrote some good books about that.
+
+[01:54:01] Art Bell:  
+Well-
+
+[01:54:01] Caller 11 (Steve):  
+You never heard of James Oberg?
 
 [01:54:02] Art Bell:  
 No, I'm sorry, I haven't.
@@ -2149,7 +2155,13 @@ I don't know. I think it's a magnetic pulsing that they're doing, but I'm not su
 Same kind of thing like a brushless motor. It keeps it turning like that top thing that you buy, and all those.
 
 [02:37:27] Art Bell:  
-The trick, though, with the Levitron is it's so delicately balanced in that magnetic field that how do you apply any force to it, magnetic or otherwise, without disturbing that balance?
+The trick, though, with the Levitron is it's so delicately balanced in that magnetic field-
+
+[02:37:34] Caller 24:  
+Right.
+
+[02:37:34] Art Bell:  
+Then how do you apply any force to it, magnetic or otherwise, without disturbing that balance?
 
 [02:37:40] Caller 24:  
 If you have like a vortex of- right in the center of it that turns, you're not pushing it to either side. You're actually just turning it because of the frictionless situation.
@@ -2176,7 +2188,19 @@ As opposed to television, I can go and repair everything in the house. I can wal
 Well, I appreciate that. Thank you.
 
 [02:38:27] Caller 24:  
-And I do care a lot about you. And I want you to know that the first night that I ever spoke to you was- I mean, not spoke to you, but listened to you- was while I was installing a brand new AM/FM stereo in my car, Thanksgiving night. And I'm going around putting in the stations, and I'm going, "Hey, wait a minute! This guy's on every part of the band. What the heck is going on here?" I thought that I had a problem with my selectivity.
+And I do care a lot about you. And I want you to know that the first night that I ever spoke to you was- I mean, not spoke to you, but listened to you-
+
+[02:38:34] Art Bell:  
+Yes, sir.
+
+[02:38:34] Caller 24:  
+Was while I was installing a brand new AM/FM stereo in my car,
+
+[02:38:38] Art Bell:  
+Oh.
+
+[02:38:38] Caller 24:  
+Thanksgiving night. And I'm going around putting in the stations, and I'm going, "Hey, wait a minute! This guy's on every part of the band. What the heck is going on here?" I thought that I had a problem with my selectivity.
 
 [02:38:49] Art Bell:  
 I see.

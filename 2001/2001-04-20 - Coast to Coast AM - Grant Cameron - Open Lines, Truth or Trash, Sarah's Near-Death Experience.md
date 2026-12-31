@@ -1955,7 +1955,7 @@ Hi, and I'd like to tell a story that happened about 10 years ago, and I was liv
 What were they drawings of?
 
 [01:58:31] Caller 9 (Claudia):  
-It had, well, one was like of the Sphinx and this man opening it up, the Sphinx, looking inside it. Another one would be, was alien ships.
+It had, well, one was like of the Sphinx and this man opening it up, the Sphinx, looking inside it. Another one would be, was alien ships, and, I mean-
 
 [01:58:46] Art Bell:  
 Really?
@@ -1964,7 +1964,7 @@ Really?
 Yeah, it was just tons and tons of- So I had drawn 12 poster size, and everyone that saw it was so shocked. They said, "You've got to show these to somebody," you know. So I had a friend when I was in Australia who knew the art professor of Sydney University, and I took him there, and I said, "Well, what do you think? What is this?" You know, because I never drew anything. I mean, not even stick people. And he had said-
 
 [01:59:14] Art Bell:  
-That's what I draw, stick with.
+That's what I draw, stick people.
 
 [01:59:16] Caller 9 (Claudia):  
 He had said that not even a draftsman could have drawn these as perfect. But anyway, that all the material in it-I mean, it is shocking to see. But anyway, he said that "you broke every rule and it worked." And he goes, "I don't know how you did it." And I told him.
@@ -3215,13 +3215,25 @@ All right. All right.
 They had gray heads. They had gray heads and very, very small ears, about the size of a quarter. And so anyway, they packed up the bags, or they-
 
 [02:41:52] Art Bell:  
-What was your job there? What were you there to do?
+What was your-
+
+[02:41:53] Caller 33 (Deek Richards):  
+Put the-
+
+[02:41:53] Art Bell:  
+What was your job there? What were you there to do? What-
 
 [02:41:56] Caller 33 (Deek Richards):  
 My job was to pick up the wrecker. I mean, excuse me. I'm very nervous here.
 
 [02:42:04] Art Bell:  
-No, I understand. And your job was to pick up what, the craft?
+No, I understand.
+
+[02:42:06] Caller 33 (Deek Richards):  
+And-
+
+[02:42:06] Art Bell:  
+Your job was to pick up what, the craft?
 
 [02:42:09] Caller 33 (Deek Richards):  
 Right. My job was to pick up the craft, and I had to- We couldn't use chains on this. They didn't want us to use chains or anything. It didn't take them long to get a government team there, and I mean, the flurry of activity was just incredible. I had to get the shovel off my wrecker, get underneath this thing, and dig. Now they had a radiation crew that came in there with a Geiger counter and was checking for radiation. Okay, and there was no radiation whatsoever.

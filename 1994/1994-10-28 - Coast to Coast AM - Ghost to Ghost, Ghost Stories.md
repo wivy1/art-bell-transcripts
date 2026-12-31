@@ -210,7 +210,7 @@ Okay. I have a story. A long time ago, when I was in my teens, I had a dream tha
 Sure.
 
 [00:24:45] Caller 4:  
-And there was a lady outside pouring water into a bird bath, and she waved and smiled at me, and she was a very beautiful lady. And I waved and smiled and said hi back, and I kept walking down the road. And there was a white picket fence. And as I walked down the road, the trees kind of made an arch, and as I walked through the arch, a tree's not a perfect arch, but just kind of an arch.
+And there was a lady outside pouring water into a bird bath, and she waved and smiled at me, and she was a very beautiful lady. And I waved and smiled and said hi back, and I kept walking down the road. And there was a white picket fence. And as I walked down the road, the trees kind of made an arch, and as I walked through the arch of trees, not a perfect arch, but just kind of an arch.
 
 I woke up and I felt pure pleasure. I just felt great, and I got up. I smoked a quarter of a cigarette and got a drink of water. Went back to bed.
 
@@ -1900,7 +1900,7 @@ And the next one kind of has to do with an angel.
 Yes.
 
 [02:07:56] Caller 26 (Therese):  
-Although I never saw the angel, we had a big Inauguration Day storm here a couple years ago, and trees were blown down. And I live in an area where there's a lot of really old-growth trees and stuff, really big firs, and they don't have much of a root system, and many went down. And about three weeks after that, we had another bad windstorm, and I was so frightened. My heart was pounding, and everything. And I had just read a book called Where Angels Walk.
+Although I never saw the angel, we had a big Inaugural Day storm here a couple years ago, and trees were blown down. And I live in an area where there's a lot of really old-growth trees and stuff, really big firs, and they don't have much of a root system, and many went down. And about three weeks after that, we had another bad windstorm, and I was so frightened. My heart was pounding, and everything. And I had just read a book called Where Angels Walk.
 
 [02:08:21] Art Bell:  
 Yes.

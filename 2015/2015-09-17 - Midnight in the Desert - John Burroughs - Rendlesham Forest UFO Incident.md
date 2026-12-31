@@ -1050,7 +1050,7 @@ Do you say on the- yeah. Okay, there's you know there's those large triangles th
 Oh, I sure did.
 
 [01:30:21] Caller 1 (Joe):  
-Okay, well they're powered by something. I believe they're ours, and what's got me was you mentioned the '80s, and based on the molten salt reactor experiments at Oak Ridge, and which was based off the aircraft reactor experiments. Could this be the- We're- And like I said, we're talking heavy radiation possibilities. What I'm trying to say is, is this part of the black ops later on that powered these things?
+Okay, well they're powered by something. I believe they're ours, and what's got me was you mentioned the '80s, and based on the molten salt reactors at the experiments at Oak Ridge, and which was based off the aircraft reactor experiments. Could this be the- We're- And like I said, we're talking heavy radiation possibilities. What I'm trying to say is, is this part of the black ops later on that powered these things?
 
 [01:30:53] John Burroughs:  
 I would, I honestly couldn't give you an answer on that. What I believe the black ops had to do and the SAP programs had to do more with frequencies and the radars and all that and the EM fields, which under my hypnosis that does come up. That what we're doing to the EM fields, which affect the Earth itself, and you know, out even outside the Earth parameters. I think that had more to do with it than the actual, you know, what you're talking about. But anything's possible, and you know, if you have any information, you know, down the line that you can tie that in, I'd be interested to know about it.

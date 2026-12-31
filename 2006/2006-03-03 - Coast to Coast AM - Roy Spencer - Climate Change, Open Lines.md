@@ -284,7 +284,13 @@ All right. Exactly, Doctor. What is that going to mean if you're right, and what
 What will it mean?
 
 [00:29:24] Art Bell:  
-Yes, sir. In other words, in another 20 or 30 years, in what different way, for example, will we be living if you're right, and how differently might we be living if Doctor Hansen's correct?
+Yes, sir. In other words, in another 20 or 30 years -
+
+[00:29:26] Roy Spencer:  
+Mm-hmm.
+
+[00:29:26] Art Bell:  
+In what different way, for example, will we be living if you're right, and how differently might we be living if Doctor Hansen's correct?
 
 [00:29:36] Roy Spencer:  
 Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in 30 years. But I, I, you know, I would predict modest warming enough that we could, little enough to where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another 50 or 60 years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
@@ -743,7 +749,13 @@ Yeah, I mean, so in a sense, I guess I'm agreeing with you.
 All right. On the culture, the climate at NASA, you know,
 
 [01:03:34] Roy Spencer:  
-For the most part, NASA is a very open organization. Okay they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I never had any overt pressure when I was at NASA about what I could and couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame them. I'm glad I'm not in their position and trying to decide what to do.
+For the most part, NASA is a very open organization. Okay they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge.
+
+[01:03:48] Art Bell:  
+Yes.
+
+[01:03:49] Roy Spencer:  
+They're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I never had any overt pressure when I was at NASA about what I could and couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame them. I'm glad I'm not in their position and trying to decide what to do.
 
 [01:04:43] Art Bell:  
 And so NASA would advise you to say, "I'm sorry, Senator, policy is not my field."
@@ -1258,7 +1270,19 @@ Well, if you're gonna do a demon, then do a demon the right way, brother. There,
 Art, do not mock Satan.
 
 [01:37:08] Art Bell:  
-I wouldn't mock Satan. I never mock Satan. I need. I'm mocking you. You, buddy, I'm mocking you. You need to do something like this so you can sound like the real McCoy.
+I wouldn't mock Satan.
+
+[01:37:10] Caller 7 (Oscar):  
+Now, Art -
+
+[01:37:10] Art Bell:  
+I never mock Satan.
+
+[01:37:11] Caller 7 (Oscar):  
+I need to tell you -
+
+[01:37:11] Art Bell:  
+I'm mocking you. You, buddy, I'm mocking you. You need to do something like this so you can sound like the real McCoy.
 
 [01:37:19] Caller 7 (Oscar):  
 Art, I need to tell you who my latest victim's going to be.
@@ -1711,13 +1735,10 @@ Well, that makes sense to me because the Bible states that the direction of hell
 Ha ha! Being air vents of hell, huh?
 
 [02:00:26] Caller 14:  
-Well,
-
-[02:00:26] Caller 14:  
-I mean, well,
+Well, I mean, look -
 
 [02:00:27] Art Bell:  
-They kind of bring hell, don't they?
+Well, they kind of bring hell, don't they?
 
 [02:00:28] Caller 14:  
 Hey, listen to that one recording that you have that you play over and over again.

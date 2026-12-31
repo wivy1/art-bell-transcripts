@@ -548,7 +548,13 @@ The blowtorch. Yeah, we got a weird incident here. A couple of well, last month 
 Yes.
 
 [00:35:14] Caller 9 (Pete):  
-And happen to look up, just hear the roar of the jet roaring over, and happen to look up. It was cloudy day, about the high cloud base. Comes out a craft. Now I've seen fighter jets and everything before, but this wasn't anything like that. It was more of a disc shape. Don't want to sound cliche, but it was more of a disc shape. And as it was, it was almost moving away from the Air Force craft, but happened to start hovering and actually moving back towards its original where it originally started from.
+And happen to look up, just hear the roar of the jet roaring over, and happen to look up. It was cloudy day, about the high cloud base. Comes out a craft. Now I've seen fighter jets and everything before, but this wasn't anything like that. It was more of a disc shape. Don't want to sound cliche, but it was more of a disc shape. And as it was, it was almost moving away from the Air Force craft, but happened to start hovering and actually moving back
+
+[00:35:46] Art Bell:  
+Hmm.
+
+[00:35:47] Caller 9 (Pete):  
+towards its original where it originally started from.
 
 [00:35:50] Art Bell:  
 And it was shaped?
@@ -919,8 +925,8 @@ So in essence, there are indeed spiritual overtones here.
 [00:50:32] Art Bell:  
 But not necessarily specific religious ones at all. Just spiritual.
 
-[00:50:35] William A. Tiller:  
-Any way, specific religious ones.
+[00:50:34] William A. Tiller:  
+Not in any way specific religious ones.
 
 [00:50:37] Art Bell:  
 I've got it. One last thing. These meditators that you had, where'd you get them?
@@ -1739,7 +1745,13 @@ I mean, it's a huge. I mean, the issue our measurement accuracy is 0.01. To have
 You've measured it, yes.
 
 [01:45:25] William A. Tiller:  
-We've measured it, and then we thought, okay, let's use the Baltimore and Bethesda sites as control sites for these first three. So we had the equipment running there, but no IIEDs, and within two months, the same kind of phenomenon was occurring there. That we get exponentially changing pH, increasing to one pH unit up, and then it turns out we were contacted by people in Europe. First, a group young people in the UK, and then a group three months later in Milan, Italy. And so we decided, okay, we told them what equipment to buy, and we said, just gather background data. We'll use it as control sites for the U.S. sites. It turns out then that within three weeks, in a site near London, England, the pH went up by one full pH unit. And when the Milan site came online three months later, and they did the same sort of thing. It turns out the pH went up one pH unit within one week. So now the entanglement has stretched 6,000 miles from the Payson site. So it was an incredible kind of result. And what it seems to be is that it seems to go much more when the individuals are excited and positive about the work. It goes extremely well.
+We've measured it, and then we thought, okay, let's use the Baltimore and Bethesda sites as control sites for these first three. So we had the equipment running there, but no IIEDs, and within two months, the same kind of phenomenon was occurring there. That we get exponentially changing pH, increasing to one pH unit up, and then it turns out we were contacted by people in Europe. First, a group young people in the UK, and then a group three months later in Milan, Italy. And so we decided, okay, we told them what equipment to buy, and we said, just gather background data. We'll use it as control sites for the U.S. sites. It turns out then that within three weeks, in a site near London, England, the pH went up by one full pH unit. And when the Milan site came online three months later, and they did the same sort of thing. It turns out the pH went up one pH unit within one week.
+
+[01:46:34] Art Bell:  
+Yikes.
+
+[01:46:34] William A. Tiller:  
+So now the entanglement has stretched 6,000 miles from the Payson site. So it was an incredible kind of result. And what it seems to be is that it seems to go much more when the individuals are excited and positive about the work. It goes extremely well.
 
 [01:47:01] Art Bell:  
 Well, that's the force of intent, right?

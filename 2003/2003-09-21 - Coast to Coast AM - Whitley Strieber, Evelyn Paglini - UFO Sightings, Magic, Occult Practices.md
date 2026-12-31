@@ -260,7 +260,7 @@ No,
 And he was wondering if it was, you know, similar here, and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
-Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the helicopter, the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
+Art, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the helicopter, the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
 
 [00:26:10] Art Bell:  
 Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
@@ -464,10 +464,13 @@ Maybe.
 [00:41:23] Whitley Strieber:  
 Yeah. I mean, I just don't see it as being a mind control thing.
 
-[00:41:26] Whitley Strieber:  
-But then again, feel free inside myself.
+[00:41:27] Art Bell:  
+But then again, Whit-
 
-[00:41:28] Art Bell:  
+[00:41:27] Whitley Strieber:  
+Feel too free inside myself.
+
+[00:41:29] Art Bell:  
 Yeah, but Whitley, if it was a mind control thing in quotes, and it was a good one, you-you wouldn't know it.
 
 [00:41:36] Whitley Strieber:  
@@ -1823,7 +1826,19 @@ Okay.
 All right. All right. Thank you very much, Evelyn. What is the meaning of a pentagram? What what what is a pentagram, and what when you see them, and you do see them from time to time?
 
 [02:02:52] Evelyn Paglini:  
-Well, it is the four cardinal points. It represents earth, air, fire, and water, and then spirit. It also represents the five physical senses, capped by the sixth sense or the opening of the crown chakra. When it is pointed up, it is the symbol of the pentacle, and in Wiccan terms, it is their symbol. When it is reversed, and it is two points up, that is considered, unfortunately, today's date, modern technology would call it the horn god or the symbol for Satanism. And so, when you are calling upon the dark forces, then you would use it in reverse.
+Well, it is the four cardinal points. It represents earth, air, fire, and water.
+
+[02:03:04] Art Bell:  
+Really?
+
+[02:03:04] Evelyn Paglini:  
+And then spirit.
+
+[02:03:05] Art Bell:  
+Ah.
+
+[02:03:05] Evelyn Paglini:  
+It also represents the five physical senses, capped by the sixth sense or the opening of the crown chakra. When it is pointed up, it is the symbol of the pentacle, and in Wiccan terms, it is their symbol. When it is reversed, and it is two points up, that is considered, unfortunately, today's date, modern technology would call it the horn god or the symbol for Satanism. And so, when you are calling upon the dark forces, then you would use it in reverse.
 
 [02:03:42] Art Bell:  
 Is Satan real?
@@ -2560,7 +2575,7 @@ Yes, I am.
 So in other words, it's the it's a play. It's not the place at all. And so that if he lost it when he left that other place, then he lost it because of something that he believed that wasn't necessarily true, and he just lost faith or what?
 
 [02:40:21] Evelyn Paglini:  
-He shut down. And so what he has to do is to reconnect. He has to reinforce himself, re-empower himself. Something must have gone on in his life that has made him question himself, and therefore he has shut down his abilities. But he can recap them. That's why I asked if he was proficient in meditation.
+He shut down. And so what he has to do is to reconnect. He has to reinforce himself, re-empower himself. Something must have gone on in his life that has made him question himself, and therefore he has shut down his abilities. But he can re-tap them. That's why I asked if he was proficient in meditation.
 
 [02:40:43] Art Bell:  
 Yes.

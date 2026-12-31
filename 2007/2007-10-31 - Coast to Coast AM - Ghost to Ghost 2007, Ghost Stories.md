@@ -1219,7 +1219,13 @@ Because in the mirror, I could see him sit up, and I can visually, you know, see
 Yeah.
 
 [01:30:13] Caller 21:  
-But this guy and I knew this guy was he was stuck because he realized and I realized I felt horrible because we got paid a lot of money just to put this machine on this guy and then bring him back to the funeral home, pack him nice, and put him in an ambulance to be put into nitrogen. And the thing is, is I actually had to coerce him to go because he was going to stay. He was going to stay in the funeral home. And my dad, I really haven't told the story to anybody, but my dad asked me. He goes, "What's he goes What's wrong with you?" I said, "What we did tonight was wrong." I said, "This man is what he's expecting of this cryonics is is not. I know for sure is not going to work, because and he's stuck. He was
+But this guy and I knew this guy was he was stuck because he realized and I realized I felt horrible because we got paid a lot of money just to put this machine on this guy and then bring him back to the funeral home, pack him in ice, and put him in an ambulance to be put into-
+
+[01:30:27] Art Bell:  
+Right.
+
+[01:30:28] Caller 21:  
+Nitrogen. And the thing is, is I actually had to coerce him to go because he was going to stay. He was going to stay in the funeral home. And my dad, I really haven't told the story to anybody, but my dad asked me. He goes, "What's he goes What's wrong with you?" I said, "What we did tonight was wrong." I said, "This man is what he's expecting of this cryonics is is not. I know for sure is not going to work, because- and he's stuck. He was stuck.
 
 [01:30:52] Art Bell:  
 Obviously this man thought it was going to work.
@@ -1405,7 +1411,13 @@ Okay, fine. This happened when I was about 21 years old. I had just been back fr
 Right,
 
 [01:51:03] Caller 26 (Andrew):  
-Like the sun had come into the room, and simultaneously, the sound of chimes or a ringing sound of lattes or chimes suddenly became apparent, and I was terrified, absolutely terrified. I had never been so scared in all my life. Possibly in Vietnam was the only other time. And I opened up my eyes for a split second, and there's a piece of paper floating in the air, and I said, "Oh my God!" I said, "I know I'm not imagining this. This is real." And I jumped out of the bed, ran out of the bed to the next room, turned on the light, and my heart is jumping up and down. And my grandmother comes hobbling in from her bedroom with a cane and says, "Andrew, Andrew, what's wrong?" And I said, "Grandma, I just had a terrifying dream." She said, "Turn the light on and sleep with the light on. It's going to be okay." So I go back to the room. On the floor is a piece of paper, and on the paper is handwriting that I asked several of my aunts and uncles, and they said it was my uncle's handwriting. He had been dead for about six seven months.
+Like the sun had come into the room, and simultaneously, the sound of chimes or a ringing sound of lattes or chimes suddenly became apparent, and I was terrified, absolutely terrified. I had never been so scared in all my life. Possibly in Vietnam was the only other time. And I opened up my eyes for a split second, and there's a piece of paper floating in the air, and I said, "Oh my God!" I said, "I know I'm not imagining this. This is real." And I jumped out of the bed, ran out of the bed to the next room, turned on the light, and my heart is jumping up and down. And my grandmother comes hobbling in from her bedroom with a cane and says, "Andrew, Andrew, what's wrong?" And I said, "Grandma, I just had a terrifying dream." She said, "Turn the light on and sleep with the light on. It's going to be okay." So I go back to the room. On the floor is a piece of paper, and on the paper is handwriting that I asked several of my aunts and uncles, and they said it was my uncle's handwriting.
+
+[01:52:09] Art Bell:  
+Wow.
+
+[01:52:09] Caller 26 (Andrew):  
+He had been dead for about six seven months.
 
 [01:52:12] Art Bell:  
 And what was written there?

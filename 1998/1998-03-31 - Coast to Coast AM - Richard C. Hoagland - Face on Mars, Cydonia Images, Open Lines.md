@@ -2272,6 +2272,9 @@ Yes, Steve.
 [03:02:34] Richard C. Hoagland:  
 Can barely hear you.
 
+[03:02:35] Caller 15 (Steve):  
+Hi.
+
 [03:02:35] Art Bell:  
 Yeah, I can barely hear him too. Steve, you're going to have to yell into that phone.
 
@@ -2300,13 +2303,16 @@ Well, that was kind of weird. He hung up, Richard. Now that was pretty weird. I 
 Hello, Art. Hello. Oh, fantastic! And hello, Richard. I have one comment I would like for you to elaborate on. I used to have this giant telescope, and I was looking at the moon, and I saw a tube that went into a square box. It had a gear inside of it, and went off with three other tubes. And I looked at for a half hour, and I tell you what, that gear was moving. And the only thought that came to my mind was a mining operation. Can you elaborate on that?
 
 [03:04:20] Art Bell:  
-Well, you've got a telescope better than any I know.
+Well, you've got a telescope better than any I know of.
 
 [03:04:22] Richard C. Hoagland:  
 I was going to say that's one heck of a telescope.
 
 [03:04:25] Art Bell:  
-Yeah. Can I come and look through it?
+Yeah.
+
+[03:04:25] Richard C. Hoagland:  
+Can I come and look through it?
 
 [03:04:28] Art Bell:  
 I don't know of anything that does that.
@@ -2525,19 +2531,28 @@ Bring me the guy. Bring me. Do you have any proof?
 Well, I have him.
 
 [03:14:59] Art Bell:  
-You have him. But you don't have him.
+You have him.
+
+[03:14:59] Caller 18 (Hayden):  
+Mm-hmm.
+
+[03:14:59] Art Bell:  
+But you don't have him.
 
 [03:14:59] Caller 18 (Hayden):  
 I can't guarantee that he would want to talk on the radio about it.
+
+[03:15:06] Art Bell:  
+Well-
 
 [03:15:06] Richard C. Hoagland:  
 Well, we could use your voice changer on him.
 
 [03:15:09] Caller 18 (Hayden):  
-Well, that's an idea.
+Well, that's an idea. That's an idea.
 
 [03:15:13] Art Bell:  
-That's an idea. I mean, these allegations are all well and fine, but you know what do they mean until someone comes forward and says, "So and so, naming so and so, told me to rearrange the following data."
+I mean, these allegations are all well and fine, but you know what do they mean until someone comes forward and says, "So and so, naming so and so, told me to rearrange the following data."
 
 [03:15:29] Caller 18 (Hayden):  
 Right. Uh huh. Well, as he said, and there was a look of genuine dismay on his face. He said, "My signature is on those reports."

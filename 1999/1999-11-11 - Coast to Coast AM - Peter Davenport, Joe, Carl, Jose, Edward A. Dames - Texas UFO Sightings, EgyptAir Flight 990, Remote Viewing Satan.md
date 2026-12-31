@@ -1263,7 +1263,7 @@ Because it can see everything else, Art. It has no problem avoiding anything. An
 Well, if that's what it was, it's scaring the hell out of flight crews.
 
 [01:30:40] Edward A. Dames:  
-Well, it would. It really will scare the hell out of a potential enemy because in its Bombay, or it's a delivery system for nuclear weapons. So it's a lot more scarier to a potential enemy. Art.
+Well, it would. It really will scare the hell out of a potential enemy because in its bomb bay, or it's a delivery system for nuclear weapons. So it's a lot more scarier to a potential enemy. Art.
 
 [01:30:53] Art Bell:  
 I hear that. All right, we're going to cover a million things tonight, Ed. But you predicted a biological attack in New York. Specifically, you mentioned Shea Stadium. Remember that?
@@ -1909,7 +1909,7 @@ All right.
 Correct.
 
 [02:21:44] Art Bell:  
-All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the first one. Now, GRV is not for everybody, is it, Ed?
+All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the first one. Now, TRV is not for everybody, is it, Ed?
 
 [02:22:19] Edward A. Dames:  
 No, it requires dedication and commitment to master the intermediate skills, skills that would essentially allow you to solve the problem of what brought like 990 down, or what that object was that your pilots earlier reported, that will require at least four months of instruction. It's 10 hours of instruction on both the tapes. We are offering $70 off the price last year's price of those tapes to as an incentive to buyers. So we want we've sold about 12,000 copies of tapes. So we have a lot of people out there who are on the same sheet of music. This is a standardized procedure. It's not a close your eyes, lay lay down, relax, and tell me what you see type of thing. It's very rigorous. Your eyes are open.

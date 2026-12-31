@@ -1465,7 +1465,7 @@ Well-
 And you know.
 
 [01:29:06] Charles L. Moore:  
-Of course, we have the-
+Of course, we have this teaching which comes-
 
 [01:29:07] Caller 8:  
 I'm not going to argue your point because you seem to be set in your ways.
@@ -1788,7 +1788,7 @@ Hello.
 [01:49:19] Caller 11:  
 As ZZ Top would say, you're bad. You're nationwide.
 
-[01:49:23] Art Bell:  
+[01:49:22] Charles L. Moore:  
 All right.
 
 [01:49:23] Caller 11:  
@@ -2677,8 +2677,8 @@ Good. All right. Well, we've got one final hour to go, and I wouldn't resist for
 [02:40:05] Charles L. Moore:  
 That's a real good idea.
 
-[02:40:08] Art Bell:  
-Oh my God!
+[02:40:08] Caller 19 (Brian):  
+Oh, God!
 
 [02:40:09] Charles L. Moore:  
 Not a bad place to look for it. Now, let me say-
@@ -2693,9 +2693,18 @@ Are you there?
 You're there.
 
 [02:40:16] Caller 19 (Brian):  
-I'm here. Oh my God! Well, first, can I say one thing?
+Yeah, I'm here. Oh, God! Well-
+
+[02:40:18] Charles L. Moore:  
+First-
+
+[02:40:18] Caller 19 (Brian):  
+Can I say one thing?
 
 [02:40:20] Charles L. Moore:  
+Yeah.
+
+[02:40:20] Art Bell:  
 Sure.
 
 [02:40:20] Caller 19 (Brian):  
@@ -2713,8 +2722,14 @@ Art knows something about this sort of business.
 [02:40:56] Caller 19 (Brian):  
 I guess all I can say is, you know, what do you think, Father? Art, Father.
 
-[02:41:02] Caller 19 (Brian):  
-Well, what do you think?
+[02:41:02] Charles L. Moore:  
+Well-
+
+[02:41:02] Art Bell:  
+Well, I-
+
+[02:41:03] Caller 19 (Brian):  
+What do you think?
 
 [02:41:03] Art Bell:  
 Father, I'm going to let you comment because a thousand lines have come to mind that I have appropriately squashed already, so-

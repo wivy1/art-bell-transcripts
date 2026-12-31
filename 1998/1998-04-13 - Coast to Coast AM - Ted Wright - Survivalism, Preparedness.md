@@ -1295,7 +1295,13 @@ Right.
 And at the time it was occurring, I can assure you, all the local stations in the area, were giving all kinds of calm assurances that everything was all right and nothing was out of control and all the rest of it because I was there.
 
 [01:21:14] Ted Wright:  
-There are 2,500 lawsuits pending, 30 of which have already been settled secretly. So you know, yes, yes, documented. Send you documentation. Now the thing to remember also at Three Mile Island, they had no potassium iodide, and they didn't start making it until the fifth day. They rushed 250,000 bottles of the stuff, and it got there. It would have been there too late had there been a serious accident. And what happened at Three Mile Island was, and it will happen again and again and again. The political faction, the engineering faction, the plant, leasey faction, and the politicians all were arguing with each other. Each one said, "No, we can't do that. It's bad for politics. We can't do that. We won't get any more money appropriated. We can't do that. It'll scare the public, and so on and so forth." And remember, it was the governor of the state who declared the evacuation order. But by the time he'd given it, 80,000 people had already left on their own.
+There are 2,500 lawsuits pending, 30 of which have already been settled secretly. So you know-
+
+[01:21:22] Art Bell:  
+Really?
+
+[01:21:23] Ted Wright:  
+Yes, yes, documented. Send you documentation. Now the thing to remember also at Three Mile Island, they had no potassium iodide, and they didn't start making it until the fifth day. They rushed 250,000 bottles of the stuff, and it got there. It would have been there too late had there been a serious accident. And what happened at Three Mile Island was, and it will happen again and again and again. The political faction, the engineering faction, the plant, leasey faction, and the politicians all were arguing with each other. Each one said, "No, we can't do that. It's bad for politics. We can't do that. We won't get any more money appropriated. We can't do that. It'll scare the public, and so on and so forth." And remember, it was the governor of the state who declared the evacuation order. But by the time he'd given it, 80,000 people had already left on their own.
 
 [01:22:26] Art Bell:  
 Oh well, there were a lot of smart people out there, and they knew better.
@@ -1424,7 +1430,13 @@ Somebody has written here from Fort Wayne, Indiana, asking, "Art, enjoy the show
 Right.
 
 [01:34:12] Art Bell:  
-But I have a hot tub. Ted. Now, traditionally, people with hot tubs, and I was one of them, treated the water. It was horrible. I had to do it all the time with chemicals, which would cause you to sneeze and hack when you'd go in the hot tub, and to keep the you know the right pH balance and all the rest of that baloney. I'd use chemicals. Then I went to a fair out here, and lo and behold, here's this brand new system that uses hydrogen peroxide and an ultraviolet lamp. This hydrogen peroxide is slowly run by this UV radiation, and then added to the water. And I have never in my life seen anything like it. It's the most pure sparkling water you've ever seen in your whole life. You never have to empty it, refill it. You have no smell of chemicals. This water is so pure, it does something to the water molecule. I really don't know the technology behind it, but I mean, you can put this in your eyes, and it's that pure. I would presume it would be drinkable, would it?
+But I have a hot tub. Ted. Now, traditionally, people with hot tubs, and I was one of them, treated the water. It was horrible. I had to do it all the time with chemicals, which would cause you to sneeze and hack when you'd go in the hot tub,
+
+[01:34:31] Ted Wright:  
+Right.
+
+[01:34:31] Art Bell:  
+And to keep the you know the right pH balance and all the rest of that baloney. I'd use chemicals. Then I went to a fair out here, and lo and behold, here's this brand new system that uses hydrogen peroxide and an ultraviolet lamp. This hydrogen peroxide is slowly run by this UV radiation, and then added to the water. And I have never in my life seen anything like it. It's the most pure sparkling water you've ever seen in your whole life. You never have to empty it, refill it. You have no smell of chemicals. This water is so pure, it does something to the water molecule. I really don't know the technology behind it, but I mean, you can put this in your eyes, and it's that pure. I would presume it would be drinkable, would it?
 
 [01:35:22] Ted Wright:  
 I wouldn't do it.
@@ -1442,7 +1454,7 @@ Well, I was thinking of drinking it, but you said no, huh?
 I wouldn't. You know, if it can be established clearly that it's safe, that isn't going to affect the body in any way, I'm scared about these peroxides and radiations and things like this, which do wonderful things for swimming pools and that. I've been in them. I'm a swimmer myself, but I want to drink water that I know is safe. But I also fill up the detergent bottles and things like that for personal hygiene and saving my precious water.
 
 [01:36:28] Art Bell:  
-Well, this factor from Fort Wayne wanted to know the best way to store large amounts of drinking water.
+Well, this faxer from Fort Wayne wanted to know the best way to store large amounts of drinking water.
 
 [01:36:35] Ted Wright:  
 The best way to store large amounts of drinking water is to have a good, clean container to put in. It's the same rule as a computer: garbage in, garbage out.
@@ -2126,7 +2138,19 @@ Well, that would depend on how big the room was, I guess, unless you had some so
 You have to have. This is it, correct? I answered this, Art, with there has to be a system of exchanging the air, whether it be an electrical system, providing there's electricity, you have a generator, or whether you use a manual system, which are very simple to construct, where you exchange the air at least once every four hours, because you don't you have no way of knowing when the oxygen level drops to a serious state. You just go to sleep, so you need to have provisions for air exchange every four hours.
 
 [02:05:38] Art Bell:  
-Okay. She asked about water. You know, you talked about storing in a cold or a cool, dark place. If you do that, what are the expectations for how long it's going to be good?
+Okay. She asked about water.
+
+[02:05:41] Ted Wright:  
+Water will store in-
+
+[02:05:42] Art Bell:  
+You know, you talked about storing in a cold or a cool, dark place.
+
+[02:05:47] Ted Wright:  
+Right.
+
+[02:05:48] Art Bell:  
+If you do that, what are the expectations for how long it's going to be good?
 
 [02:05:51] Ted Wright:  
 Indefinite.
@@ -3518,7 +3542,13 @@ But sheep is a good term. Sheep or sheeple.
 All right.
 
 [02:56:23] Caller 33 (Louis):  
-And they sat down and they scratched their head and they wondered, how are we going to control all these people? How are we going to make them do what we want them to do?
+And they sat down and they scratched their head and they wondered, how are we going to control all these people?
+
+[02:56:29] Art Bell:  
+Mm-hmm.
+
+[02:56:29] Caller 33 (Louis):  
+How are we going to make them do what we want them to do?
 
 [02:56:31] Art Bell:  
 Yes.
@@ -3599,7 +3629,13 @@ Like what?
 Oh, he asked him what he was doing as the Dalai Lama.
 
 [02:59:31] Art Bell:  
-Really? What's your favorite movie, Dolly?
+Really?
+
+[02:59:32] Caller 34 (Sianna):  
+Yeah.
+
+[02:59:33] Art Bell:  
+What's your favorite movie, Dolly?
 
 [02:59:35] Caller 34 (Sianna):  
 Well, we're going to talk about Seven Years in Tibet because in I know that you've seen it. You've mentioned it.

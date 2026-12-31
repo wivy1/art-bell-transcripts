@@ -467,10 +467,16 @@ Well, I appreciate that.
 I've been following very close. Are you planning on having Robert Morning Sky back on your show in the near future?
 
 [00:34:15] Art Bell:  
-Yes. I'll soon. No, no, no.
+Yes.
+
+[00:34:15] Caller 6 (Mark):  
+How soon?
+
+[00:34:16] Art Bell:  
+No, no, no. Soon.
 
 [00:34:18] Caller 6 (Mark):  
-Soon. Soon. And one more thing. How about Thomas Van Flandern? He made this comment about Hale-Bopp, the third tail, having sodium or ocean water. There was no follow-up on that. Very interesting.
+Soon. And one more thing. How about Thomas Van Flandern? He made this comment about Hale-Bopp, the third tail, having sodium or ocean water. There was no follow-up on that. Very interesting.
 
 [00:34:30] Art Bell:  
 Ah, he will probably come back in conjunction, I would imagine, with Richard Hoagland, who will be on soon.
@@ -686,22 +692,28 @@ I know.
 Would you? Would you want to know? Is the question.
 
 [00:42:00] Caller 8 (Mary):  
-Well, I'm listening to the to your radio station, so I guess that.
+Well, I'm listening to the to your radio station, so-
+
+[00:42:04] Art Bell:  
+Uh-huh.
+
+[00:42:05] Caller 8 (Mary):  
+I guess that-
 
 [00:42:06] Art Bell:  
-Well, yep. But are you going to be listening next hour?
+I guess that. Well, yep. But are you going to be listening next hour?
 
 [00:42:08] Caller 8 (Mary):  
 Yes, I will all night long.
 
 [00:42:11] Art Bell:  
-All right, thank you very much. Have a good night, Ed.
+All right, thank you very much.
 
-[00:42:14] Caller 8 (Mary):  
-Yep, you too.
+[00:42:13] Caller 8 (Mary):  
+Okay, have a good night, Art. Thanks.
 
-[00:42:15] Art Bell:  
-Thank you. Coming up next is PSI TECH's Major Ed Dames. And finally, we are about to know what the great discontinuity is. Now, of course, we're not going to lead off the show with that, so don't expect to hear that right away. You know, I don't work that way. We are going to, for the sake of the new audience, educate them just a little bit about what remote viewing is and what it is not. At any rate, the one you've been waiting for, Major Ed Dames, next. This is Coast to Coast AM.
+[00:42:14] Art Bell:  
+Yep, you too. Thank you. Coming up next is PSI TECH's Major Ed Dames. And finally, we are about to know what the great discontinuity is. Now, of course, we're not going to lead off the show with that, so don't expect to hear that right away. You know, I don't work that way. We are going to, for the sake of the new audience, educate them just a little bit about what remote viewing is and what it is not. At any rate, the one you've been waiting for, Major Ed Dames, next. This is Coast to Coast AM.
 
 [00:43:26] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.

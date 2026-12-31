@@ -245,7 +245,19 @@ And then they had to also deal with questions about the other media networks tha
 Oh yeah, and then on top of that, what happened was the media quickly started. I mean, I was with people, and they were writing their headlines. In fact, one woman from a college newspaper said Jerry Springer couldn't have done a better show. And in fact, the CNN producer who dealt with Rick Theis and said what he could get back into the auditorium.
 
 [00:25:51] Art Bell:  
-Oh, by the way, you and I were talking about different people. I was talking about a darker man. In fact, I believe a black man who was interviewed by CNN after the event.
+Oh, by the way, you and I were talking about different people.
+
+[00:25:55] Marshall Barnes:  
+Uh-huh.
+
+[00:25:55] Art Bell:  
+I was talking about a darker man. In fact,
+
+[00:26:00] Marshall Barnes:  
+Oh, okay, yeah.
+
+[00:26:00] Art Bell:  
+I believe a black man who was interviewed by CNN after the event.
 
 [00:26:04] Marshall Barnes:  
 Oh yeah, there was no black guy that was taken out of the auditorium by force.
@@ -257,7 +269,13 @@ Yeah, okay. All right. So we were talking about different people.
 Right. Okay. Yeah. But the CNN producer that had dealt with Rick Theis and let him go back into the auditorium after the show was over, with he said, "Well, it's daytime TV, you know, and you know that's what happens." You know, but he-they were all in shock.
 
 [00:26:30] Art Bell:  
-Well, what would you imagine the reaction in Baghdad to be? What would you imagine the reaction in Washington?
+Well,
+
+[00:26:30] Marshall Barnes:  
+Completely in shock.
+
+[00:26:31] Art Bell:  
+What would you imagine the reaction in Baghdad to be? What would you imagine the reaction in Washington?
 
 [00:26:37] Marshall Barnes:  
 Well, Saddam Hussein, I'm sure, loved it. I mean, I'm sure he loved it. But see, the thing that he has to realize is this: just because there was a bunch of protest and some people were saying we shouldn't go to war and all that kind of stuff over this thing, he's got to realize is this: is that the majority of people in that auditorium pretty much want him dead. In other words, the CIA said, "Look, we're going to do a wet operation where we're going to have some guys go in there in the middle of the night and we're going to rig his vehicle so that when he you know goes for a drive the next time the axles go out and he wrecks and gets killed or something.
