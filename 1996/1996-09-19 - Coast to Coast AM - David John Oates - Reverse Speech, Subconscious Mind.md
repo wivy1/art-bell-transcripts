@@ -536,7 +536,7 @@ Yeah. One of the things you see in reverse speech is past conversations repeated
 I mean, she had some very emotional issues with the men that she was involved with. She came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or possessive.
 
 [00:31:05] David John Oates:  
-And now we'll play it in reverse, and he says, "Damn, you're lost. Never see lovers."
+And now we'll play it in reverse, and he says, "Damn your lust. Never see lovers."
 
 [00:31:10] Art Bell:  
 Wait a minute. Wait a minute. Say that again.
@@ -1646,7 +1646,19 @@ Thanks, Art. I really like speaking to you.
 Well, I mean, there just is no escape for them, and if the truth is to be revealed, they're out of the game.
 
 [01:22:41] David John Oates:  
-Well, the fact is, this technology is out there now. People know about it, and my greatest, my fondest dream is that people around the country will begin to play tape backwards. We have reversing machines here. If anyone's interested, but the way this technology is going to go is that there is a massive worm of support because this is so real, and the United States and indeed the entire world needs this so badly. We have gone so far off track, you know, we are lying and stealing and cheating, and it's just become such a part of life that we have to come back to the way of truth. We have to get on it. There's no other way.
+Well, the fact is, this technology is out there now. People know about it, and my greatest, my fondest dream is that people around the country will begin to play tape backwards. We have reversing machines here. If anyone's interested, but the way this technology is going to go is that there is a massive worm of support because this is so real, and
+
+[01:23:08] Art Bell:  
+Mm-hmm.
+
+[01:23:08] David John Oates:  
+The United States and indeed the entire world needs this so badly. We have gone so far off track, you know, we are lying and stealing and cheating, and it's just become such a part of life
+
+[01:23:21] Art Bell:  
+Yep.
+
+[01:23:21] David John Oates:  
+That we have to come back to the way of truth. We have to get on it. There's no other way.
 
 [01:23:27] Art Bell:  
 Well, this would do it.
@@ -3140,10 +3152,10 @@ So I don't see how the courts can...
 I well, I think it's obvious. I mean, if you look at what the inability of the court in Hawaii to come up with any reason why it should not be, and their challenge back to the state to either come up with a reason why it should not be, or in effect saying it will be, then I think you're going to see the U.S. Supreme Court with the exact same problem.
 
 [02:44:21] Caller 17 (Nonpartisan Tim):  
-That's right. That's right. Like it or not, I think ultimately the courts are going to decide that homosexuals have the same right to yes.
+That's right. That's right. Like it or not, I think ultimately the courts are going to decide that homosexuals have the same right to form a-
 
 [02:44:30] Art Bell:  
-But for me, the answer will remain not. I will not like it.
+Yes. But for me, the answer will remain not. I will not like it.
 
 [02:44:35] Caller 17 (Nonpartisan Tim):  
 No, I won't like it either. I personally don't like the whole idea of any couple being able to reap all kinds of special benefits because they decide to get married.

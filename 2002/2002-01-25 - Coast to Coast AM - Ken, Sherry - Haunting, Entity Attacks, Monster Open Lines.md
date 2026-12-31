@@ -1508,7 +1508,7 @@ Meatballs, you call them?
 Yeah, they're meatballs. These are chunks of walrus meat, and it's wrapped up in walrus hide and it looked to me like a mummy, but it was heavy and very frozen. You could tell.
 
 [01:18:05] Art Bell:  
-How are you able to tell the age? How do you determine?
+How are you able to tell the age? How do you discern?
 
 [01:18:08] Caller 2 (Chuck):  
 Well, the way we can tell, and I got a video of all this. You know, I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is 2,000 years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
@@ -2314,7 +2314,7 @@ A Nissan.
 All right.
 
 [01:52:09] Caller 8 (Jay):  
-And I had just come around the corner, and there was a rig off to the side of the road. You know, when I drove by him, and he was just sitting there. And when I drove by him, he blew his truck horn. It, you know, which I thought was kind of strange. So I looked back, and I just saw him, like, you know, just brr, and he made the sound. And I looked around, and I'm like, "Oh, this is weird. I don't know what he's doing, you know. And I had I looked ahead, and all of a sudden, in the middle of the road was a. I just saw the black outline of it, and it looked just like the thing that I forget his name. That guy had found a UFO when I think it was Washington, and the alien attacked him.
+And I had just come around the corner, and there was a rig off to the side of the road. You know, when I drove by him, and he was just sitting there. And when I drove by him, he blew his truck horn. It, you know, which I thought was kind of strange. So I looked back, and I just saw him, like, you know, just brr, and he made the sound. And I looked around, and I'm like, "Oh, this is weird. I wonder what he's doing," you know. And I had I looked ahead, and all of a sudden, in the middle of the road was a. I just saw the black outline of it, and it looked just like the thing that I forget his name. That guy had found a UFO when I think it was Washington, and the alien attacked him.
 
 [01:52:45] Art Bell:  
 Ah, Doctor Reed.
@@ -3466,14 +3466,23 @@ No, I don't think so. Why? Why do you ask?
 [02:49:21] Caller 19:  
 Well, my father's Native American, and we had polk fish every year until I was like six years old.
 
-[02:49:29] Caller 19:  
-Polk fish is fish that has been buried in the permafrost
+[02:49:30] Art Bell:  
+Um, and?
+
+[02:49:32] Caller 19:  
+Polk fish is fish that has been buried in the permafrost for
 
 [02:49:37] Art Bell:  
-For oh oh
+Oh. Oh!
 
 [02:49:39] Caller 19:  
-6 to 12 months, and then it's eaten the next season. But anyways, I had a we. I grew up in a house that had headstones out lining our garden in our front yard, and so we had very interesting entities around the house. And I swore I had an imaginary friend named Lou. And when I turned 18, I met her in Alaska. She's my cousin.
+6 to 12 months.
+
+[02:49:41] Art Bell:  
+Right.
+
+[02:49:41] Caller 19:  
+And then it's eaten the next season. But anyways, I had a we. I grew up in a house that had headstones out lining our garden in our front yard, and so we had very interesting entities around the house. And I swore I had an imaginary friend named Lou. And when I turned 18, I met her in Alaska. She's my cousin.
 
 [02:50:15] Art Bell:  
 Really?

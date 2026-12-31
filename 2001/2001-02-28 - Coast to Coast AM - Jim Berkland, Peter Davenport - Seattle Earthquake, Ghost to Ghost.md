@@ -1356,13 +1356,13 @@ Do me a favor. Next time you're in the house, instead of asking is there anybody
 Oh boy, yeah, I just might.
 
 [01:25:48] Art Bell:  
-Yeah, and good luck to you, and thank you very much for the story and the tape too. Oh my goodness. Now, the young man had a tape recorder and a blank tape, and caught that. Now you tell me what was that? What did we hear? I think we heard something from the other side. I think we heard something from an entity. Could we understand it? No, but the way it sounded, I'm not sure we would want to understand it. And I was kind of joking about asking anything further because if I got that kind of answer, I know the GIS folks do this kind of thing every day. But there's no way in the world that I would have proceeded past getting that answer. East of the Rockies, you're on the air.
+Yeah, and good luck to you, and thank you very much for the story and the tape too. Oh my goodness. Now, the young man had a tape recorder and a blank tape, and caught that. Now you tell me what was that? What did we hear? I think we heard something from the other side. I think we heard something from an entity. Could we understand it? No, but the way it sounded, I'm not sure we would want to understand it. And I was kind of joking about asking anything further because if I got that kind of answer, I know the GIS folks do this kind of thing every day. But there's no way in the world that I would have proceeded past getting that answer. East of the Rockies, you're on the air. Hi.
 
-[01:26:36] Caller 5 (Bob):  
-Hi, Art.
+[01:26:37] Caller 5 (Bob):  
+Art?
 
 [01:26:38] Art Bell:  
-Yes,
+Yes.
 
 [01:26:38] Caller 5 (Bob):  
 How you doing? Bob from Philadelphia.
@@ -1929,7 +1929,13 @@ There's somebody there.
 Yep.
 
 [02:00:32] Caller 10:  
-So anyway, so she tells me what's been happening in the five months. They had not told anyone this, and since they had moved in, they especially in the evening, after they'd put their young daughter to bed, they would hear somebody walking in the upstairs hall. And originally, of course, they would think that their daughter had gotten up and was walking around, and so they'd holler up the stairs like good parents. And then somebody'd go up to put her back to bed, and she'd be sound asleep.
+So anyway, so she tells me what's been happening in the five months. They had not told anyone this, and since they had moved in, they especially in the evening, after they'd put their young daughter to bed, they would hear somebody walking in the upstairs hall. And originally, of course, they would think that their daughter had gotten up and was walking around, and so they'd holler up the stairs like good parents. And then somebody'd go up to put her back to bed.
+
+[02:00:59] Art Bell:  
+Sure.
+
+[02:00:59] Caller 10:  
+And she'd be sound asleep.
 
 [02:01:00] Art Bell:  
 Sure.
@@ -2043,7 +2049,13 @@ Than black than the room itself.
 I understand.
 
 [02:06:24] Caller 11 (Mark):  
-And it had I really couldn't make out any features initially because it had like a loose fitting dark black shroud. Oh, great around it.
+And it had I really couldn't make out any features initially because it had like a loose fitting dark black shroud.
+
+[02:06:36] Art Bell:  
+Oh, great.
+
+[02:06:37] Caller 11 (Mark):  
+Around it.
 
 [02:06:38] Art Bell:  
 Yeah.
@@ -2439,7 +2451,13 @@ And we figured we were all so smart, ha ha ha. Well, my buddy dared me for $100 
 That was a Canadian hundred dollars, I guess.
 
 [02:27:49] Caller 17:  
-Yeah, like I was hoping it would have been American, but it was a Canadian. And a hundred bucks is a hundred bucks. So I'm like, all right, you're on. I didn't think nothing of it. And so I was like, yeah, whatever. I get up there, I'm just shaking. I can feel this. It's like dark, and I can see the shadows moving. I'm like, it's just trick of the car lights. I get up, and I put my foot in. I'm about 2 feet in, and I see the shadow come towards me, and I get all icy. I'm all cold, and this bird just flies right over my head. I'm out of there like a bat out of heck, because I'm terrified of birds. And I go booking back to the car, and they're all laughing at me. I'm like, okay, whatever. And we go, we end up going back home because it's late and everyone's tired. So we drop everybody, everyone off, and we go to my buddy's place, and he's way up in the west end of the city, in what we like to call the ghetto part. It's like the poorer side of town. And we're watching the videotape, and we're watching the videotape of when I go into the house.
+Yeah, like I was hoping it would have been American, but it was a Canadian. And a hundred bucks is a hundred bucks. So I'm like, all right, you're on. I didn't think nothing of it. And so I was like, yeah, whatever. I get up there, I'm just shaking. I can feel this. It's like dark, and I can see the shadows moving. I'm like, it's just trick of the car lights. I get up, and I put my foot in. I'm about 2 feet in, and I see the shadow come towards me, and I get all icy. I'm all cold, and this bird just flies right over my head. I'm out of there like a bat out of heck, because I'm terrified of birds. And I go booking back to the car, and they're all laughing at me. I'm like, okay, whatever. And we go, we end up going back home because it's late and everyone's tired. So we drop everybody, everyone off, and we go to my buddy's place, and he's way up in the west end of the city, in what we like to call the ghetto part. It's like the poorer side of town.
+
+[02:28:42] Art Bell:  
+Mm-hmm.
+
+[02:28:42] Caller 17:  
+And we were watching the videotape, and we're watching the videotape of when I go into the house.
 
 [02:28:50] Art Bell:  
 Yes.

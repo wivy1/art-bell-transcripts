@@ -875,7 +875,7 @@ Okay. And I know that you can know God, and this is basically how it's done. Whe
 Okay. Well, I'm envious of you that you know this. I wish I did.
 
 [01:37:54] Caller 12 (Ken):  
-And you can. It's available to all. It says who's whoever will. So it's a matter of your will.
+And you can. It's available to all. It says "whosoever will." So it's a matter of your will.
 
 [01:38:03] Art Bell:  
 Okay.
@@ -1227,7 +1227,7 @@ Evil is propagating at three major frequencies. The first frequency that evil is
 How do you know this, man?
 
 [02:20:37] Caller 23 (Dan):  
-I've spoken to extraterrestrials and their leader, who is Satan. Satan is the leader of the extraterrestrials. So in antiquity, when it was decided whether we should time travel or not, the good said no, we should not go there. Evil said why not and went there. When it was decided whether we were going to have animal human hybrids, and all types of scientific experiments with no boundaries. Evil went there, and evil became more powerful than good. Evil is infinite. Now, evil is also used to administer justice. So, in the last days here on Earth, evil is coming from all around the universe. The reptilians and the grays to execute vengeance, which is sometimes merciful. If you're going to starve to death or die a slow death, it might be better to go quickly. And vengeance, evil is kind of the judge, jury, and executioner. And we're all going to die.
+I've spoken to extraterrestrials and their leader, who is Satan. Satan is the leader of the extraterrestrials. So in antiquity, when it was decided whether we should time travel or not, the good said no, we should not go there. Evil said why not and went there. When it was decided whether we were going to have animal human hybrids, and all types of scientific experiments with no boundaries. Evil went there, and evil became more powerful than good. Evil is infinite. Now, evil's also used to administrate justice. So, in the last days here on Earth, evil is coming from all around the universe. The reptilians and the grays to execute vengeance, which is sometimes merciful. If you're going to starve to death or die a slow death, it might be better to go quickly. And vengeance, evil is kind of the judge, jury, and executioner. And we're all going to die.
 
 [02:21:41] Art Bell:  
 Okay. Well, we'll have to hold it there. Well, on that cheery little note, yes, of course we are, but I thought it was always vengeance, wasn't that part of what the Lord said would be His? I don't know. Wildcard line three, JD in Omaha.

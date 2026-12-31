@@ -1909,16 +1909,16 @@ All right, the pyramids.
 The pyramids were built by extraterrestrials from Orion and Sirius B. Hebrews did not build it. Sorry, they didn't build it.
 
 [02:27:07] Art Bell:  
-All right,
+All right. Well-
 
 [02:27:08] Alex Collier:  
 They didn't build what's underneath it either.
 
 [02:27:09] Art Bell:  
-You have thoroughly disturbed the force. Let's go to the phones.
+You have thoroughly disturbed the force. Let's go to the phones, and-
 
 [02:27:13] Alex Collier:  
-Well, I just wait a minute. I want to address one more issue.
+Well, I just- Wait a minute. I want to address one more issue.
 
 [02:27:16] Art Bell:  
 Sure.

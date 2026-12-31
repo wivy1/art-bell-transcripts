@@ -1237,7 +1237,7 @@ Yeah, and you know I you know like I said, I called you last. I worked night, so
 Well, it's as well.
 
 [02:11:33] Caller 15:  
-Well,
+Well, I tell you what, you know-
 
 [02:11:33] Art Bell:  
 I'm sorry to say that, but it really is as well. I mean, that's one of the most.
@@ -1749,8 +1749,18 @@ So that's what really made it for me.
 I know. And then the thing that got to me was, I think more than anything, that it is not a sort of a road that we may go down.
 
 [02:38:55] Caller 23 (Dave):  
-Yeah, that's right. It sounded very certain that it is the one we're going to do. So Yeah, very tough.
+Yeah, that's right. It sounded very certain that it is the one we're going to do. So-
 
+[02:38:59] Art Bell:  
+Yeah.
+
+[02:39:00] Caller 23 (Dave):  
+Very tough.
+
+[02:39:01] Art Bell:  
+Mm-hmm.
+
+[02:39:02] Caller 23 (Dave):  
 The other item was the losing the two meters and seventy centimeter band. I heard a couple of guys talking on the local repeater here about that, and I was kind of interested about it. And I think there's supposed to be something coming up in QST about that. So,
 
 [02:39:22] Art Bell:  

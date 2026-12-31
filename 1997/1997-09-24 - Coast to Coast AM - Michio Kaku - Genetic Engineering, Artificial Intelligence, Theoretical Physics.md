@@ -1259,7 +1259,19 @@ You're implying that gravity is a push caused by the bending of space, not a pul
 That's right. It's a push. Objects move when they're pushed, and it's actually the bending of space which is pushing the objects, and that's why if an ant tries to walk on a crumpled sheet of paper, it's impossible, right? And that's because it's being jostled by space itself. That is the sheet of paper. Now we can't see it because our eyeballs, okay, our eyeballs are also three-dimensional, and it's three dimensions that's being curved. If you had four-dimensional eyes, you could then see very clearly that its space is being curved. But unfortunately, we don't have four-dimensional eyes, and we can't see it. So for the most part, it's invisible.
 
 [01:58:00] Art Bell:  
-All right, from London, Ontario, Canada. This question: What about the speed of light with a ten-dimensional multiverse? Is then our speed of light just a maximum constant wave made up of other dimensional waves interfering either destructively or constructively?
+All right, from London, Ontario, Canada. This question:
+
+[01:58:06] Michio Kaku:  
+Mm-hmm.
+
+[01:58:06] Art Bell:  
+What about the speed of light with a ten-dimensional multi-universe?
+
+[01:58:11] Michio Kaku:  
+Mm-hmm.
+
+[01:58:11] Art Bell:  
+Is then our speed of light just a maximum constant wave made up of other dimensional waves interfering either destructively or constructively?
 
 [01:58:22] Michio Kaku:  
 Well, I know what he's getting at. I know he would like to say that we can go faster than the speed of light in other dimensions.
@@ -2243,7 +2255,7 @@ Third-generation hydrogen bombs are designer hydrogen bombs. They can be used fo
 Do you see any way that there could be use by a national entity of a nuclear device that would not eventually lead to a fuller, more complete nuclear exchange?
 
 [02:49:41] Michio Kaku:  
-Well, I think that's one of the great problems. Is that well, you know, like I said, I was in Russia a year and a half ago, and I met my counterparts in the Russian Academy of Sciences, and they've seen that nuclear weapons helped to bankrupt their country. You know, they spent their national wealth building these things, and it broke the bank. It broke their country. Their country fell apart as a consequence. And now their lakes are polluted. Murmansk is polluted with nuclear reactors. Semipalatinsk is polluted. Huge areas of Siberia are polluted with nuclear radiation, much worse than in the United States, and that's the price you pay for reaching for this kind of power, right? And now, as I mentioned before, we have some of it missing, which of course is another cause for concern. But when you mix nationalism with nuclear weapons, you get into big trouble.
+Well, I think that's one of the great problems. Is that well, you know, like I said, I was in Russia a year and a half ago, and I met my counterparts in the Russian Academy of Sciences, and they've seen that nuclear weapons helped to bankrupt their country. You know, they spent their national wealth building these things, and it broke the bank. It broke their country. Their country fell apart as a consequence. And now their lakes are polluted. Sverdlovsk is polluted with nuclear reactors. Semipalatinsk is polluted. Huge areas of Siberia are polluted with nuclear radiation, much worse than in the United States, and that's the price you pay for reaching for this kind of power, right? And now, as I mentioned before, we have some of it missing, which of course is another cause for concern. But when you mix nationalism with nuclear weapons, you get into big trouble.
 
 [02:50:33] Art Bell:  
 Yes, you do. All right, Doctor, hold on. We've got only one more segment to go. You've really done very, very well. We're going to go the whole way, obviously, from the high desert threatened by a hurricane. This is Coast to Coast AM.

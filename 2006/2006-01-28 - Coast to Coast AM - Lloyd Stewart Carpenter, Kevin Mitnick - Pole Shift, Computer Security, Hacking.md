@@ -41,7 +41,7 @@ Exactly, and some other people believe that you know around 2850 B.C. when King 
 All right. Well, there's some - the reason for optimism in some of what you've said there, because obviously mankind did not become extinct at that point. So, so tell me, what is your belief regarding what the physical effects of a pole shift would be if it happened tomorrow?
 
 [00:08:08] Lloyd Stewart Carpenter:  
-Well, the biggest concern is that there will probably be a reversal of the magnetic fields at the same time. I'm more concerned about there being a reversal of the magnetic field than I am about a polar shift, because if the magnetic field reverses with it, it will affect everything electrical on Earth. Peter Warlow said that electrical things won't work anymore. Basically, we'll have 15% of the energy, and it'll slowly get back to its normal self. But everything, all the poles, will be opposite. So everything we have electrical on this Earth won't necessarily work. Now, more modern naysayers of Peter Warlow say that it's far more serious than that. That actually, car engines will catch on fire.
+Well, the biggest concern is that there will probably be a reversal of the magnetic fields at the same time. I'm more concerned about there being a reversal of the magnetic field than I am about a polar shift, because if the magnetic field reverses with it, it will affect everything electrical on Earth. Peter Warlow said that electrical things won't work anymore. Basically, it will have 15% of the energy, and it'll slowly get back to its normal self. But everything, all the poles, will be opposite. So everything we have electrical on this Earth won't necessarily work. Now, more modern naysayers of Peter Warlow say that it's far more serious than that. That actually, car engines will catch on fire.
 
 [00:08:53] Art Bell:  
 Oh.
@@ -2047,11 +2047,11 @@ Right.
 [02:15:35] Caller 4 (Eric):  
 My question to Kevin Mitnick is, can you hear me, Kevin? First of all.
 
-[02:15:40] Art Bell:  
-Okay.
+[02:15:39] Kevin Mitnick:  
+Yeah.
 
-[02:15:41] Caller 4 (Eric):  
-My question to you is, have you done any research into a quantum computing, or look to any of the certain types of security aspects that seem to be possible with the using quantum mechanics to make computers more secure and more user friendly?
+[02:15:40] Caller 4 (Eric):  
+Okay. My question to you is, have you done any research into a quantum computing, or look to any of the certain types of security aspects that seem to be possible with the using quantum mechanics to make computers more secure and more user friendly?
 
 [02:15:59] Art Bell:  
 All right. Well, I, you know, I wasn't aware that quantum computers had yet existed on Earth. They're theoretical, I think, Kevin.

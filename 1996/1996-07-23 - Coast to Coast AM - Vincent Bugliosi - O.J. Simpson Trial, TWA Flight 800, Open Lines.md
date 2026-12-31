@@ -91,7 +91,13 @@ Well, yeah, but but but for the wrong reasons. In the suicide note, Simpson deni
 Right.
 
 [00:08:20] Vincent Bugliosi:  
-Incidentally, I have the. I was able to get a hold of the audio of that 32-minute interrogation, and I've transcribed it, and it's in an appendix of the book. It's the only book on the Simpson case that has the interrogation in it, where he admits dripping with blood on the night of these murders has no idea how he got cut, but in that interrogation he also denies guilt, and the prosecutors, you're right, they kept that out. They kept that out. All of that because they didn't. This is what they said, and you can't make this up. It's too far out to make up. Darden says it in his book. They didn't want the jury to hear Simpson denying guilt without us taking the witness stand. But aren't the jury already knew that Simpson had denied guilt? I mean, they knew he pled not guilty. That's why they were having a trial for Pete's sake. I mean, if the guy had confessed, if he had pled guilty, there would not have been a trial. You're going to keep out extremely powerful evidence like this just to prevent the jury from hearing something that they already know. That's mind-boggling. And this is the mentality of these prosecutors. Good people, the good guys lost here. This is the mentality of these people who are representing the state in the Simpson case. And people wonder why this guy's out in the golf course with a smile on his face. You're going to keep out, for instance, the passport, the cheap disguise, several fresh changes of underclothing, and the fact that Cowlings has all this money on him, which Simpson gave him all this cash because he's denying guilt. Because he's denying guilt. I mean, the jury doesn't know that he's denying guilt. Why are they having a trial? It's mind-boggling.
+Incidentally, I have the. I was able to get a hold of the audio of that 32-minute interrogation, and I've transcribed it, and it's in an appendix of the book. It's the only book on the Simpson case that has the interrogation in it, where he admits dripping with blood on the night of these murders has no idea how he got cut, but in that interrogation he also denies guilt, and the prosecutors, you're right, they kept that out. They kept that out. All of that because they didn't. This is what they said, and you can't make this up. It's too far out to make up. Darden says it in his book. They didn't want the jury to hear Simpson denying guilt without us taking the witness stand.
+
+[00:08:55] Art Bell:  
+Mm.
+
+[00:08:55] Vincent Bugliosi:  
+But Art, the jury already knew that Simpson had denied guilt. I mean, they knew he pled not guilty. That's why they were having a trial for Pete's sake. I mean, if the guy had confessed, if he had pled guilty, there would not have been a trial. You're going to keep out extremely powerful evidence like this just to prevent the jury from hearing something that they already know. That's mind-boggling. And this is the mentality of these prosecutors. Good people, the good guys lost here. This is the mentality of these people who are representing the state in the Simpson case. And people wonder why this guy's out in the golf course with a smile on his face. You're going to keep out, for instance, the passport, the cheap disguise, several fresh changes of underclothing, and the fact that Cowlings has all this money on him, which Simpson gave him all this cash because he's denying guilt. Because he's denying guilt. I mean, the jury doesn't know that he's denying guilt. Why are they having a trial? It's mind-boggling.
 
 [00:09:45] Art Bell:  
 All right. What about the civil trial? Now, all of this that didn't come out in that trial will come out. Will it not in the civil trial?
@@ -217,10 +223,22 @@ Saying something about his cutting himself on the cellular phone, the media was 
 All right. The fact. In did the prosecutors try the tactics that you fault them for, because they were dealing with a jury system that's made up primarily of sympathizers to OJ and people who are not, quote, "average citizens," end quote. In other words, people who can take you know several months off work to attend a trial.
 
 [00:24:19] Vincent Bugliosi:  
-Well, I don't really know what that means because if these people weren't the brightest people in the world, which your question may imply, that's all the more reason why you offer conventional evidence like flight. You know, after he was being charged with these murders, he took off. The fact that he cut himself and has no idea how he got got cut. The fact that he writes a suicide note. I mean, you know, when you're charged with murder, if you're innocent, you're going to be blazing mad that you're being charged. Desperately want to prove your innocence, find out who murdered the mother of your two children. Instead, he becomes very passive and he writes this farewell letter that reads exactly like a suicide note. He refers to himself as a lost person. These things are incompatible with innocence. So, in answer to your question, that's all the more reason why they should have offered these conventional items of evidence. I'm not saying they shouldn't have offered DNA, but not to the exclusion of these conventional.
+Well, I don't really know what that means because if these people weren't the brightest people in the world, which your question may imply, that's all the more reason why you offer conventional evidence like flight. You know, after he was being charged with these murders, he took off. The fact that he cut himself and has no idea how he got got cut. The fact that he writes a suicide note. I mean, you know, when you're charged with murder, if you're innocent, you're going to be blazing mad that you're being charged. Desperately want to prove your innocence, find out who murdered the mother of your two children. Instead, he becomes very passive and he writes this farewell letter that reads exactly like a suicide note. He refers to himself as a lost person. These things are incompatible with innocence. So, in answer to your question, that's all the more reason why they should have offered these conventional items of evidence. I'm not saying they shouldn't have offered DNA, but not to the exclusion of these conventional pieces of evidence.
 
 [00:25:09] Art Bell:  
-All right, let's talk about DNA for a second. All these other issues aside, right? I'm just an average person talking most, but I understand numbers. Why didn't the DNA evidence alone convict him?
+All right, let's talk about DNA for a second. All these other issues aside-
+
+[00:25:13] Vincent Bugliosi:  
+Right.
+
+[00:25:13] Art Bell:  
+I'm just an average person, talk show host.
+
+[00:25:15] Vincent Bugliosi:  
+Right.
+
+[00:25:15] Art Bell:  
+But I understand numbers. Why didn't the DNA evidence alone convict him?
 
 [00:25:20] Vincent Bugliosi:  
 Okay, now that again we get into absolute extreme incompetence here. The defense every time, every time they made an argument to explain away incriminating evidence, the prosecution either did not respond at all, which is virtually unprecedented, or they responded in a very anemic fashion. The main pieces of evidence in this case, other than that that tape that I just told you, you give me a hundred hours and a yellow pad, I would have convicted him on that 32-minute interrogation alone. But the main item of evidence against Simpson was his blood was at the murder scene. Okay, there was blood on the rear gate, which was also his.

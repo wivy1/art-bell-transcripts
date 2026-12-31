@@ -1046,7 +1046,7 @@ Or I guess I could call you Strikes, but that doesn't sound right.
 Right.
 
 [01:13:09] Art Bell:  
-Thunder.
+Thunder sounds best.
 
 [01:13:09] Thunder Strikes:  
 And everybody calls me either Thunder or Gunny. Those that really know me closely and intimately.
@@ -1055,7 +1055,13 @@ And everybody calls me either Thunder or Gunny. Those that really know me closel
 Gunny, huh?
 
 [01:13:14] Thunder Strikes:  
-Yeah. If I said to you that you not only have your left and your right eye, your normal awareness eye, but everyone's very aware of the third eye, which is in the forehead. But when you're asleep and dreaming at night, or do you not see? And in fact, we describe dream time as rapid eye movement. Your eyes are moving, but your eyelids are closed. So, how is it possible? What are you seeing with? Well, that's the fifth eye, which approximately is in the top of the soft spot of a baby's head when it's born.
+Yeah.
+
+[01:13:14] Art Bell:  
+All right.
+
+[01:13:17] Thunder Strikes:  
+If I said to you that you not only have your left and your right eye, your normal awareness eye, but everyone's very aware of the third eye, which is in the forehead. But when you're asleep and dreaming at night, or do you not see? And in fact, we describe dream time as rapid eye movement. Your eyes are moving, but your eyelids are closed. So, how is it possible? What are you seeing with? Well, that's the fifth eye, which approximately is in the top of the soft spot of a baby's head when it's born.
 
 [01:13:45] Art Bell:  
 Is it really?
@@ -1637,7 +1643,19 @@ Oh, jeez.
 More friendly, and can you give a basic description of the thing you were doing at the time? What was the event that you were experiencing at the moment?
 
 [01:47:52] Caller 1 (Sarah):  
-Oh, jeez, I'm trying to think. I think I see them from both sides. I honestly haven't ever really paid attention to that, but a lot of times it just happens late at night when I'm sitting at the computer. I notice a lot when I'm sitting at the computer and usually only at night. And a lot of times lately, just the past few nights actually, laying in bed, like I'll see little flashes out of the corner of my eye and I look and nothing's there.
+Oh, jeez, I'm trying to think. I think I see them from both sides. I honestly haven't ever really paid attention to that, but a lot of times it just happens late at night when I'm sitting at the computer. I notice
+
+[01:48:03] Thunder Strikes:  
+Uh-huh.
+
+[01:48:03] Caller 1 (Sarah):  
+a lot when I'm sitting at the computer and usually only at night. And a lot of times lately, just the past few nights actually, laying in bed, like I'll see little flashes out of the corner of my eye and I look and nothing's there.
+
+[01:48:14] Thunder Strikes:  
+Right.
+
+[01:48:15] Caller 1 (Sarah):  
+And-
 
 [01:48:15] Thunder Strikes:  
 Those sound like the shadow beings or the shadow people.
@@ -1838,7 +1856,13 @@ And about two weeks ago, I had a dream that I was flying around and a guy was ch
 Mm-hmm.
 
 [01:53:26] Caller 2 (Karen):  
-And I've also had visions that I'm standing there watching some people and they see me. But other than that, when I was a child, I used to speak to some being. I have not seen shadow people, but yet I have seen gold, golden light beings that fly around the room.
+And I've also had visions that I'm standing there watching some people and they see me. But other than that, when I was a child, I used to speak to some being. I have not seen shadow people,
+
+[01:53:40] Thunder Strikes:  
+Okay.
+
+[01:53:40] Caller 2 (Karen):  
+but yet I have seen gold, golden light beings that fly around the room.
 
 [01:53:45] Thunder Strikes:  
 Those are what we call the Tunkashila, which literally means the ancestor spirit beings of benevolence, the guidance.
@@ -2321,10 +2345,22 @@ I agree because see, you got to realize fear. Like I said before, fear is the un
 Well, it's kind of interesting if you look at what people have sent us in terms of pictures. Do you have a computer, ma'am?
 
 [02:10:41] Caller 5:  
-Yes, I do, but I had to go offline in order to use the phone. So I saw the first four, but I've been listening.
+Yes, I do, but I had to go offline in order to use the phone.
+
+[02:10:44] Art Bell:  
+Yeah, I hear you. All right. Well-
+
+[02:10:44] Caller 5:  
+So I saw the first four, but I've been listening to you.
 
 [02:10:46] Art Bell:  
-All right. Well, then know this. I would say right now it's about 60-40 as we've looked at these bad to good.
+All right. Well, then know this. I would say right now it's about 60-40 as we've
+
+[02:10:52] Thunder Strikes:  
+Yep.
+
+[02:10:52] Art Bell:  
+looked at these bad to good.
 
 [02:10:54] Thunder Strikes:  
 You got it. I would say the same thing.
@@ -3197,7 +3233,13 @@ Yeah. And it's been described as a grim reaper. You know something's interesting
 Yeah.
 
 [02:35:56] Thunder Strikes:  
-You'll see that when they carbon date- when they date those, that you're dating when the shadow beings first began to appear. You'll see that same amorphous type shape that we've got right here on our modern-day computer screen. You'll also see the energy of stalking death. I mean, there's one in Canyon de Chelly that's virtually like this one on my screen.
+You'll see that when they carbon date- when they date those,
+
+[02:36:00] Art Bell:  
+Yeah.
+
+[02:36:00] Thunder Strikes:  
+that you're dating when the shadow beings first began to appear. You'll see that same amorphous type shape that we've got right here on our modern-day computer screen. You'll also see the energy of stalking death. I mean, there's one in Canyon de Chelly that's virtually like this one on my screen.
 
 [02:36:19] Art Bell:  
 So in other words, if you see something like that, it's stalking you.

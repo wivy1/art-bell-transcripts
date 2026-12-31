@@ -185,7 +185,7 @@ Right?
 Okay.
 
 [00:30:46] Caller 4 (Gerald):  
-So I was in excruciating pain. I said, "That's it. I want it done." So I went into the emergent, into the operating room. Few hours later, and all of a sudden, my beard or whatever started to come out of through my top of my body, like my shoulders and my head area.
+So I was in excruciating pain. I said, "That's it. I want it done." Excuse me. So I went into the emergen- into the operating room. Few hours later, and all of a sudden, my spirit or whatever started to come out of- through my top of my body, like my shoulders and my head area.
 
 [00:31:07] Art Bell:  
 When did this occur? When you were actually under the knife?
@@ -601,7 +601,7 @@ I think the show is going to be interesting tonight, Art.
 No doubt. I know that we've tasked you with a number of projects which we're going to get into tonight. But you know, I want to task you with one if I can.
 
 [00:47:50] Edward A. Dames:  
-Sure.
+Shoot.
 
 [00:47:50] Art Bell:  
 I mean, the most incredible story that I've had in a while now, and I get some pretty incredible stories, would be this pulsing X-ray story from Jupiter. Now, it's not just me. I mean, I could have added these words on my own after reading the story. You know, scientists are puzzled at a gigawatt signal coming from the north pole of Jupiter. That's interesting enough by itself. Imagining without the scientific scientific quotes I've got, there might be some natural explanation for this. But God, in this NASA thing, they're using words like beacon. Beacon is used. Now, that's an important word, beacon. And let's see, what else do they use? ET type signal. That's an important phrase too. And you know, it's from the mouths babes here at NASA. In other words, what the hell is on Jupiter sending out a regular signal. Now there's a good project for you, Ed.

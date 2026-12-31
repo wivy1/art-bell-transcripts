@@ -445,7 +445,37 @@ How did you know what I was going to do?
 Could turn out any sort of little drug at all, and that drug turned up to be hurting people. In other words, is there a legitimate reason for something like the FDA to exist?
 
 [01:16:48] Harry Browne:  
-We wish there were. We wish that the FDA had the power to make these decisions correctly. But the fact is that whenever you turn anything over to the government, it becomes a political issue, and everything is decided on the basis of politics rather than science, on the basis of morality or anything else. Everything becomes a political issue. And let me give you an example. You're an FDA commissioner, and there's some drug that you're trying to decide whether you should approve. One person on your staff says, "Well, you know, they sell this thing in Europe. They've been selling it for a year. They've had no problems whatsoever." Another person on your staff says, "Well, but you never know. In a year or two, somebody might come up with a side effect and die. And if that happens, they will drag you before Congress. They will pillory you. The press will will crucify you. You'll lose your job. This, that, and the other thing. And so you keep it off the market another couple of years. And what happens during those couple of years? 20,000 people die because that life-saving medicine was not available. Because you know that if you keep it off the market and people die, no one will ever hold you accountable. But
+We wish there were. We wish that the FDA had the power to make these decisions correctly. But the fact is that whenever you turn anything over to the government, it becomes a political issue, and everything is decided on the basis of politics rather than science, on the basis of morality or anything else. Everything becomes a political issue. And let me give you an example. You're an FDA commissioner.
+
+[01:17:12] Art Bell:  
+Mm-hmm.
+
+[01:17:12] Harry Browne:  
+And there's some drug that you're trying to decide whether you should approve.
+
+[01:17:16] Art Bell:  
+Mm-hmm.
+
+[01:17:17] Harry Browne:  
+One person on your staff says, "Well, you know, they sell this thing in Europe. They've been selling it for a year. They've had no problems whatsoever." Another person on your staff says, "Well, but you never know. In a year or two, somebody might come up with a side effect and die. And if that happens, they will drag you before Congress. They will pillory you. The press will crucify you.
+
+[01:17:37] Art Bell:  
+Sure.
+
+[01:17:37] Harry Browne:  
+You'll lose your job.
+
+[01:17:39] Art Bell:  
+Sure.
+
+[01:17:39] Harry Browne:  
+This, that, and the other thing.
+
+[01:17:40] Art Bell:  
+Mm-hmm.
+
+[01:17:41] Harry Browne:  
+And so you keep it off the market another couple of years. And what happens during those couple of years? 20,000 people die because that life-saving medicine was not available. Because you know that if you keep it off the market and people die, no one will ever hold you accountable. But
 
 [01:17:55] Art Bell:  
 Then there was-
@@ -1135,13 +1165,37 @@ All right, all right, all right, all right. So you're left of Bill Clinton. Good
 Okay. Well, first of all, you said that big business is using government to impose its way upon us, and I agree with you. In many cases, that's true. Big business is milking the taxpayer dry. Archer Daniels Midland gets a subsidy. It seems like in every bill that passes in Congress, whether it's to do away with discrimination or something to do with health care or whatever it may be, there's always a subsidy in there for certain companies. And the answer is to take government out of the picture. Then you say big business will dominate us directly. But you don't have to do business with big business. You can refuse to buy from any company that you want to. You cannot refuse to buy from the government. When the government says you're going to pay this tax, you pay the tax. When the government says you must provide family leave for your employees, you must provide it, even if your employees want something more with their employee money than family leave. You are given no choice when the government makes the decisions. But when big business makes bad decisions, you just simply say, I'm not going to buy from those people anymore.
 
 [02:22:10] Caller 10:  
-We have to buy from somebody and we have to work for somebody. They would have absolutely even the greater control rather than the government, which is controlled 95% by big business and an influence 5% by the voter. We wouldn't even have that electoral slight influence over big business. We would be total dictatorship of the CEOs by the CEOs.
+We have to buy from somebody and we have to work for somebody. They would have absolutely even the greater control rather than the
 
-[02:22:33] Art Bell:  
-All right, caller.
+[02:22:17] Harry Browne:  
+Who is they?
 
-[02:22:33] Harry Browne:  
-The question is: You say they would have this control over us. Who is they? You're talking as though General Motors and Ford and Chrysler get together and decide exactly what the automobile market is going to be. That Microsoft and WordPerfect and all of its competitors get together and impose something upon you. They don't. They're struggling against each other and they're competing with each other to try to get you to buy from them. A Ford is very unhappy when you buy a General Motors car. Microsoft is very upset when you buy WordPerfect instead of Microsoft Word. Federal Express gets very, very antsy when you start doing business with UPS.
+[02:22:17] Caller 10:  
+Government, which is controlled 95% by big business
+
+[02:22:21] Harry Browne:  
+Who is they?
+
+[02:22:21] Caller 10:  
+And is influenced 5% by the voter. We wouldn't even have that electoral slight influence over big business. We would be
+
+[02:22:27] Harry Browne:  
+Who is they?
+
+[02:22:27] Caller 10:  
+A total dictatorship of the CEOs by the CEOs.
+
+[02:22:31] Art Bell:  
+All right, caller. All right, caller. Caller, the question is-
+
+[02:22:34] Harry Browne:  
+You say they would have this control over us. Who is they? You're talking as though
+
+[02:22:38] Art Bell:  
+Right.
+
+[02:22:39] Harry Browne:  
+General Motors and Ford and Chrysler get together and decide exactly what the automobile market is going to be. That Microsoft and WordPerfect and all of its competitors get together and impose something upon you. They don't. They're struggling against each other and they're competing with each other to try to get you to buy from them. A Ford is very unhappy when you buy a General Motors car. Microsoft is very upset when you buy WordPerfect instead of Microsoft Word. Federal Express gets very, very antsy when you start doing business with UPS.
 
 [02:23:09] Caller 10:  
 We have no-

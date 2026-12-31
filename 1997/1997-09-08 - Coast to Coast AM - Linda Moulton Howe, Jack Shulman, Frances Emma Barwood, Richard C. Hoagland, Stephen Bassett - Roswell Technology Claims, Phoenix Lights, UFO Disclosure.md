@@ -113,7 +113,13 @@ According to him, he felt that there was a lot of misinformation based on specul
 Okay, so this is the consultant's story. Has he ever indicated to you if he had any knowledge of which crash site, because there have been many, and which specific date that the particular technology, extraterrestrial technology, at the base of the semiconductor industry, which craft at which location it was removed from?
 
 [00:26:01] Jack Shulman (recording):  
-Well, yes, he has. I do believe he was referring to the what has been called the alleged crash that was memorialized at the 50th anniversary of the Roswell, New Mexico, crash site in, I believe it was in mid... Early July. ...of 1947, an outsider within a few miles of an airbase that's adjacent to Roswell, New Mexico. And I believe that in fact site and a site a little distant from it, something like a half a mile distant, represented two locations that the military found devices at. Apparently and according to the consultant, one of the sites had devices that were intact. That site's never really been reported to the public. The other site had devices which in fact were quite badly damaged as a result of some form of a collision or a crash, perhaps a geographical crash with the mountainside or something along that line.
+Well, yes, he has. I do believe he was referring to the what has been called the alleged crash that was memorialized at the 50th anniversary of the Roswell, New Mexico, crash site in, I believe it was in mid... Was it -
+
+[00:26:20] Linda Moulton Howe (recording):  
+Early July.
+
+[00:26:21] Jack Shulman (recording):  
+Yeah, early July, of 1947, outside or within a few miles of an airbase that's adjacent to Roswell, New Mexico. And I believe that in fact site and a site a little distant from it, something like a half a mile distant, represented two locations that the military found devices at. Apparently and according to the consultant, one of the sites had devices that were intact. That site's never really been reported to the public. The other site had devices which in fact were quite badly damaged as a result of some form of a collision or a crash, perhaps a geographical crash with the mountainside or something along that line.
 
 [00:26:58] Linda Moulton Howe (recording):  
 Did he have any understanding from anybody in the Defense Department or military or intelligence, in retrospect in history, about what might have occurred to have two extraterrestrial vehicles come down near Corona and Roswell?
@@ -203,7 +209,7 @@ Including some forms of metals that are similar to some- to iridium, magnesium. 
 So they can-
 
 [00:35:55] Jack Shulman (recording):  
-From what the gentleman told me, that the experts who've analyzed the materials have decided that they were decidedly artificial, meaning they were probably constructed from actual matter, but they have been in some way formed into non-naturally occurring matter structures, not unlike something like a buckyball or you know the nano tubes that have been speculated about or the buckminsterfullerene, very unusual non-natural matter, but resemblingly structured matter that we do find in the universe, someplace like the moon.
+From what the gentleman told me, that the experts who've analyzed the materials have decided that they were decidedly artificial, meaning they were probably constructed from actual matter, but they have been in some way formed into non-naturally occurring matter structures, not unlike something like a buckyball or you know the nano tubes that have been speculated about or the buckminsterfullerene, very unusual non-natural matter, but resemblingly structured matter that we do find in the universe, someplace like the bucky-
 
 [00:36:28] Linda Moulton Howe (recording):  
 And that relates to the phrase arranged in a microscopic array, much more complicated than even now we humans have ever been able to assemble.

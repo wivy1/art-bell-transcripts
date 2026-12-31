@@ -440,7 +440,16 @@ And he accumulated something like three thousand hours. One of the neat things w
 And Ken, you can pick it up if you would.
 
 [00:46:58] Ken Johnston:  
-Well, that's exactly right. I had one of my friends at Boeing had told me about the book about Mars, the Monuments of Mars, and we had talked many times about my interest in Mars after having read it, and then just by chance another associate called me and said, Hey, the guy that looked looked in town tonight. Why don't you go down and see him? Well, I did that. I got a little little letter of introduction, hoping that would get me back in the back in the chance to meet him and get him to sign the book. And there's a young lady out here that works with us, Donna Ekman, when she looked at my letter, which I had introduced myself saying that for a period of time I was the supervisor of the data and photo control department at the Lunar Sample Processing Lab at the Lunar Research Laboratory, and I had a lot of pictures and things like that. She she said, "Don't move. You're who we've been looking for." And that was kind of a shock. I did get to meet Richard there, and they came out to my house and took a look at some of the pictures. And it was kind of exciting because I found out they had been dealing with pictures from our archives. think hours of the American people getting eighth, ninth, and tenth generation prints, which kind of grainy and not really clear. Fine for somebody who just wants a pretty picture to hang on a wall, but not really great for doing the kind of detailed analysis they were doing. But when they saw my stuff, which was first generation, ran off of the original negative. The guys just went absolutely wild. So that's where it all started.
+Well, that's exactly right. I had one of my friends at Boeing had told me about the book about Mars, the Monuments of Mars, and we had talked many times about my interest in Mars after having read it, and then just by chance another associate called me and said, Hey, the guy that looked looked in town tonight. Why don't you go down and see him? Well, I did that. I got a little little letter of introduction, hoping that would get me back in the back in the chance to meet him and get him to sign the book. And there's a young lady out here that works with us, Donna Ekman, when she looked at my letter, which I had introduced myself saying that for a period of time I was the supervisor of the data and photo control department at the Lunar Sample Processing Lab at the Lunar Research Laboratory, and I had a lot of pictures and things like that. She she said, "Don't move. You're who we've been looking for." And that was kind of a shock. I did get to meet Richard there, and they came out to my house and took a look at some of the pictures. And it was kind of exciting because I found out they had been dealing with pictures from our archives. I say "ours," the American people, getting eighth, ninth, and tenth generation prints, which kind of grainy and not really clear. Fine for somebody who just wants a pretty picture to hang on a wall, but not really great for doing the kind of detailed
+
+[00:48:14] Richard C. Hoagland:  
+Yeah.
+
+[00:48:14] Art Bell:  
+Sure.
+
+[00:48:14] Ken Johnston:  
+Analysis they were doing. But when they saw my stuff, which was first generation, ran off of the original negative. The guys just went absolutely wild. So that's where it all started.
 
 [00:48:24] Art Bell:  
 All right, you headed the data and photo control department for a period of time. You had these photographs at home, Ken.
@@ -1184,16 +1193,28 @@ All right, let let me stop you.
 There's no solid evidence for that leap.
 
 [01:44:29] Art Bell:  
-Caller. Caller. Caller. Hold on for a second. Respond to what Ken Johnston said. He was a guy on the inside. Here's a guy who had film changed on him, a film showing an anomaly suddenly gone. He had orders to destroy photographs. How do you respond to that?
+Caller. Caller. Caller. Hold on for a second. Respond to what Ken Johnston said. He was a guy on the inside. Here's a guy who had film changed on him, a film showing an anomaly suddenly gone. He had orders to destroy photographs. How do you respond to that? I mean-
 
 [01:44:47] Caller 1:  
-I mean, I wanted to respond to that destroying of the photographs. An agency had a big misunderstanding about that. What he said is that he was told to destroy the extraneous copies of photographs. He kept. He said he kept the master set of copies and all the ones that were working copies that were no longer needed, he was told to destroy. Now, what's wrong with that? That's perfectly natural for anybody.
+I wanted to respond to that destroying of the photographs.
+
+[01:44:49] Art Bell:  
+An agency-
+
+[01:44:49] Caller 1:  
+You guys had a big misunderstanding about that.
+
+[01:44:52] Art Bell:  
+Oh?
+
+[01:44:52] Caller 1:  
+What he said is that he was told to destroy the extraneous copies of photographs. He kept. He said he kept the master set of copies and all the ones that were working copies that were no longer needed, he was told to destroy. Now, what's wrong with that? That's perfectly natural for anybody.
 
 [01:45:10] Richard C. Hoagland:  
-Well, I'm not going to put you in touch with any library.
+Well, I'm not going to put you in touch with any libraries.
 
-[01:45:13] Art Bell:  
-All right, yeah, no, that's not perfectly natural, and what occurred is not at all perfectly. I don't know where they came up with that. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
+[01:45:12] Art Bell:  
+All right. All right, yeah, no, that's not perfectly natural, and what occurred is not at all perfectly- I don't know where he came up with that. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:45:22] Caller 2:  
 Yep, Art. Would it be all right to mention a book?

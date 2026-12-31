@@ -1396,10 +1396,22 @@ And remember that alien from Venus.
 Yes.
 
 [01:43:19] Caller 11 (Jerry):  
-That visits the Pentagon. Well, I have met in the past. I saw Suebi a year ago. As one of these aliens that look like that, you know, dark hair, nice looking, light complexion,
+That visits the Pentagon. Well, I have met in the past - this'll soon be a year ago - one of these aliens that look like that, you know, dark hair,
+
+[01:43:30] Art Bell:  
+Yes.
+
+[01:43:30] Caller 11 (Jerry):  
+Nice looking,
+
+[01:43:31] Art Bell:  
+Right.
+
+[01:43:31] Caller 11 (Jerry):  
+Light complexion.
 
 [01:43:32] Art Bell:  
-Right?
+Right.
 
 [01:43:33] Caller 11 (Jerry):  
 And he knew he was 21 years old. He knew everything about my encounters. Very, "Oh well, so what? Better you than me," real snotty attitude. And then they have an attitude towards humans, which I gathered through all three of these. Like we're their property, and they have no respect for. And also, I get the impression that not so much with the one that infiltrated the Mormon Church, but the other two, like they really don't respect our God. And that would explain why they have sex with us, which, you know, technically, when they're having sex with people that are married, or even if they're not married, that's fornication or adultery.

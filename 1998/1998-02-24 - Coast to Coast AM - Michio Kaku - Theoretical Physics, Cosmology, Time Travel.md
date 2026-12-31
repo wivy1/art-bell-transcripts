@@ -116,7 +116,13 @@ And in fact, Isaac Newton in his masterpiece Principia even mentions the fact th
 Well, I'm trying to grasp that the space.
 
 [00:17:29] Michio Kaku:  
-I'm sitting in a chair, and the reason why I'm sitting in a chair is because space is pushing me down on the chair, and space is being bent by the Earth.
+I'm sitting in a chair, and the reason why I'm sitting in a chair is because space is pushing me down on the chair,
+
+[00:17:37] Art Bell:  
+Right.
+
+[00:17:37] Michio Kaku:  
+and space is being bent by the Earth.
 
 [00:17:39] Art Bell:  
 That's the part that I can't grasp. Space is being bent by the Earth.
@@ -1247,7 +1253,19 @@ I wonder if occasionally negative matter is in some way released and goes shooti
 Yeah, well, that's what would happen if you had a chunk of it. It would fly up at 32 feet per second squared, and it would leave the Earth's orbit very rapidly and drift in space, where of course gravity becomes attenuated by the inverse square law.
 
 [01:28:25] Art Bell:  
-But if something got in its way, like airplane in flight, for example, what would the effect be?
+But if something got in its way,
+
+[01:28:28] Michio Kaku:  
+Mm-hmm.
+
+[01:28:29] Art Bell:  
+Like an airplane in flight, for example,
+
+[01:28:32] Michio Kaku:  
+Right.
+
+[01:28:32] Art Bell:  
+What would the effect be?
 
 [01:28:34] Michio Kaku:  
 See, I don't know. You see, we have only the barest equations that allow for negative matter. How it interacts electromagnetically, we don't know. We don't know its electromagnetic properties, and that's what happened if you bumped into it. If you bumped into it, your electrons bump into its electrons, and then the electromagnetic force takes over. So we really don't know at that point. It's still quite hypothetical. However, the interesting thing is that this is the gasoline for a time machine. No, in the movie Back to the Future, they used plutonium in a DeLorean, and we now know that plutonium is not enough. You know, my mentors at Harvard were the ones who built the atomic bomb, and even that is not enough for an engine for a DeLorean to take you backwards in time, you really need either the power of a black hole or negative matter. One of the two.

@@ -1538,13 +1538,13 @@ The same thing I said in the last program. I put as our PSI TECH Millennial Proj
 Well, that'll set off a race.
 
 [01:51:37] Edward A. Dames:  
-Maybe it will, but I when you think about it, those that stone, the writing on those those stones, those I get I don't know how many pieces they're in, but those stuff that is probably the most important
+Maybe it will, but I when you think about it, those that stone, the writing on those those stones, those I get I don't know how many pieces they're in, but those sto- That is probably the most important
 
 [01:51:48] Art Bell:  
 Writing in the world
 
 [01:51:49] Edward A. Dames:  
-Writing in, yeah, in in in in in the world, yeah, very close to it.
+Writing in, yeah, in the world, yeah, very close to it.
 
 [01:51:56] Art Bell:  
 Do you have any idea, as a concept, of what would occur or might occur should it be opened?

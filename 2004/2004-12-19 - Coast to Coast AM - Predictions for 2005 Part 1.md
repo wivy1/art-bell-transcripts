@@ -2319,16 +2319,22 @@ Fayetteville, North Carolina.
 Fayetteville, huh? And your prediction, which will be number 37.
 
 [01:56:45] Caller 40 (Chris):  
-I believe there's going to be a biological release instead of a truck bomb or a nuclear bomb going off. I believe these guys are going to simply get on a plane and infect theirself with something and bring it over here, and there's no way we're going to detect it till it's too late.
+I believe there's going to be a biological release instead of a truck bomb or a nuclear bomb going off.
+
+[01:56:54] Art Bell:  
+Mm-hmm.
+
+[01:56:54] Caller 40 (Chris):  
+I believe these guys are going to simply get on a plane and infect theirself with something and bring it over here, and there's no way we're going to detect it till it's too late.
 
 [01:57:04] Art Bell:  
 Yes, I'm reading a book right - So you think there's going to be a biological attack, right?
 
 [01:57:11] Caller 40 (Chris):  
-Yes, yes.
+Yes, I believe-
 
 [01:57:11] Art Bell:  
-Okay, thank you. I'm reading a book right now that suggests some terrorists get hold of the smallpox. You know, there is a little bit left here and there, and that they manage to get hold of a stock of smallpox and then genetically managed to mix it with HIV, and then attack the West Coast of the U.S. specifically with a satellite that dispenses it. You know, as it comes across the atmosphere of Southern California, it just sort of sprays out this horrid, horrid little mixture that gives you one big surprise right away within 10 days or so, and then another surprise a couple of years later. West of the Rockies. You're on the air. Hello.
+Yes. Okay, thank you. I'm reading a book right now that suggests some terrorists get hold of the smallpox. You know, there is a little bit left here and there, and that they manage to get hold of a stock of smallpox and then genetically managed to mix it with HIV, and then attack the West Coast of the U.S. specifically with a satellite that dispenses it. You know, as it comes across the atmosphere of Southern California, it just sort of sprays out this horrid, horrid little mixture that gives you one big surprise right away within 10 days or so, and then another surprise a couple of years later. West of the Rockies. You're on the air. Hello.
 
 [01:57:59] Caller 41 (Julie):  
 Hello. It's Julie calling from Vancouver.

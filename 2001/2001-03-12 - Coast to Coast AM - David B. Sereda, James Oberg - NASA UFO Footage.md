@@ -1118,7 +1118,7 @@ Exactly. Actually, you're correct. Now, what water does is it breaks down under 
 Right.
 
 [01:35:37] David B. Sereda:  
-Now, could that be a benevolent sign that the water gods from Sirius could they be? And again, there have been many sightings which I have been able to document of UFOs off the coast of Hawaii and South America, scooping up water in their craft and flying up and above the Earth. Could they be trying to heal our atmosphere, our help, give us buy us more time by producing more ozone in this fashion?
+Now, could that be a benevolent sign that the water gods from Sirius could they be? And again, there have been many sightings which I have been able to document of UFOs off the coast of Hawaii and South America, scooping up water in their craft and flying up and above the Earth. Could they be trying to heal our atmosphere, or help give us- buy us more time by producing more ozone in this fashion?
 
 [01:36:01] Art Bell:  
 Well, I know it's something we're concerned with. There are a lot of people who believe that the incredible HAARP experiments that are going on right now are also an earthly attempt to try to affect some sort of cure of the atmosphere as well.

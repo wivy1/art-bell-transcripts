@@ -1082,7 +1082,7 @@ But this object that you've just been quoting about, what the RAF is talking abo
 Ah, yes, I know. And I again, I don't mean in any way to worry you, but you know that same Wave Rider fax that was up there that caused you so much grief. It made a prediction about a triangular craft observed headed from the British area toward America across the North Atlantic. It predicted that.
 
 [01:03:32] Robert O. Dean:  
-Mm-hmm. Well, I think it's happening all the time, Art. These big black triangles have been spotted now for quite a number of years. I'm sure you're familiar with the famous flap that went on some years back in the Hudson Valley. Hynek and Philip Imbrogno wrote a beautiful book called Night Siege about these gigantic black triangles that were hovering all over the Hudson Valley. This one gigantic object covered over the Indian Point nuclear reactor for over an hour.
+Mm-hmm. Well, I think it's happening all the time, Art. These big black triangles have been spotted now for quite a number of years. I'm sure you're familiar with the famous flap that went on some years back in the Hudson Valley. Hynek and Philip Imbrogno wrote a beautiful book called Night Siege about these gigantic black triangles that were hovering all over the Hudson Valley. This one gigantic object hovered over the Indian Point nuclear reactor for over an hour.
 
 [01:04:04] Art Bell:  
 Ah.

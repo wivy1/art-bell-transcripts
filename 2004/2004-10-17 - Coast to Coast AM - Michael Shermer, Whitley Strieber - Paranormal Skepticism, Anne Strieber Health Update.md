@@ -1942,10 +1942,16 @@ So you like agnostic?
 Yeah.
 
 [01:57:02] Art Bell:  
-Well, that's you know, there's hope then, I suppose. If most humans, but
+Well, that's you know, there's hope then, I suppose. If most humans in the w-
 
 [01:57:08] Michael Shermer:  
-Listen, no, I mean I'm not. I don't mean by agnostic. I'm waiting for more evidence because it could go either way. I mean that that I'm saying there will never be any evidence to support it. One to support the claim that there is or is not a god, one way or the other. It's not a scientific, testable problem. It's a faith
+But listen, no, I mean I'm not. I don't mean by agnostic, "I'm waiting for more evidence because it could go either way."
+
+[01:57:15] Art Bell:  
+Oh.
+
+[01:57:15] Michael Shermer:  
+I mean that that I'm saying there will never be any evidence to support it. One to support the claim that there is or is not a god, one way or the other. It's not a scientific, testable problem. It's a faith
 
 [01:57:27] Art Bell:  
 At the moment.
@@ -2779,13 +2785,13 @@ Okay.
 This is a religion that bases all their beliefs on scientific proof, and it's been in existence since the 1800s. I just wondered if he's familiar with that and what he thinks about that.
 
 [02:39:45] Michael Shermer:  
-Do you mean like the Theosophical Society and Anthroposophy?
+Do you mean like the Theosophical Society and Anthroposophy and -
 
 [02:39:49] Caller 19 (Jean):  
 No, I mean the National Spiritualist Association of Churches.
 
 [02:39:54] Michael Shermer:  
-Huh.
+Uh huh.
 
 [02:39:55] Caller 19 (Jean):  
 They and they, one of their principles is they affirm the existence and personal identity of individuals after they die, and they also affirm that communication is possible through mediumship.

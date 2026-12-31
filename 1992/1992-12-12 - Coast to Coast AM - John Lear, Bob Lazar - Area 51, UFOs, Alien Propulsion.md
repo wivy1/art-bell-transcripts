@@ -80,7 +80,7 @@ Sightings last night. Did a little segment on angels, and I hate starting on thi
 About that,
 
 [00:15:05] Art Bell:  
-Well, it relates in a sense because if that many people can believe in angels, I would think that also a very, very high percentage could believe that these UFOs are more than just something unidentified.
+Well, yeah, it relates in a sense because if that many people can believe in angels, I would think that also a very, very high percentage could believe that these UFOs are more than just something unidentified.
 
 [00:15:19] John Lear:  
 No,
@@ -1439,7 +1439,7 @@ Well, that's a good question.
 You did something like that and could turn it on. Sit in a chair, and there's really I don't see any way of going back. But theoretically, there should be.
 
 [02:05:52] Art Bell:  
-I did ask John this, and let me try it on you. He couldn't answer it. Said I ought to ask you. If you could, first of all, could a biological entity pass through a black hole without being disrupted or something? And if so, what would be on the other side, Bob?
+Uh-huh. I did ask John this, and let me try it on you. He couldn't answer it. Said I ought to ask you. If you could, first of all, could a biological entity pass through a black hole without being disrupted or something? And if so, what would be on the other side, Bob?
 
 [02:06:08] Bob Lazar:  
 I don't know, and I don't believe anyone does know. There just isn't enough information about black holes to come up with that answer. As a guess, you know, you look at it from a physical standpoint. The gravitational tidal forces entering the black hole should absolutely obliterate anything that even comes near it. But you know, stranger things have happened, and maybe not. So, so really, who knows?
@@ -2692,7 +2692,13 @@ Right. Nor have I. Is that it, sir?
 Yeah. Thanks.
 
 [03:29:29] Art Bell:  
-All right. Thank you. John, you just have to wonder where some of this stuff comes from. Yeah. All right. Let me see here. Wildcard line three. You're on the air, Coast to Coast AM with Art Bell and John Lear. Hi.
+All right. Thank you. John, you just have to wonder where some of this stuff comes from.
+
+[03:29:35] John Lear:  
+Yeah.
+
+[03:29:36] Art Bell:  
+All right. Let me see here. Wildcard line three. You're on the air, Coast to Coast AM with Art Bell and John Lear. Hi.
 
 [03:29:43] Caller 28 (Barry):  
 Good morning, Art and John. A very entertaining show.

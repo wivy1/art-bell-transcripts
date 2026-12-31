@@ -1079,13 +1079,13 @@ It was seven years ago in your show that I said disease would take us down. That
 You did say that, yes.
 
 [01:18:40] Edward A. Dames:  
-It's so difficult to pin down time using remote viewing, you can see what's over there, but you can't determine the distance allegorically. It's difficult, so that's why limiting these predictions. It's actually just forecast. I'm not a prophet. You simply use remote viewing to turn your attention to the next topic of interest. In this case, catastrophes.
+It's so difficult to pin down time using remote viewing, you can see what's over there, but you can't determine the distance allegorically. It's difficult, so that's why limiting these predictions. It's actually just forecast. I'm not a prophet. You simply use remote viewing to turn your attention to the next topic of interest. In this case, catastrophes. And the way-
 
 [01:19:04] Art Bell:  
-But it's like so many things began to happen at once, Ed.
+But it's like so many things began to happen at once, Ed. It is like-
 
 [01:19:09] Edward A. Dames:  
-It's what I call a confluence of events. Yes, a confluence of events, an ending in this geophysics, this big geophysical show, where the Earth tilts and there's a whole bunch of inundation, just like the inundations that took out those cities that are now 2,200 feet under water off the coast of Cuba and other places.
+It's what I call a confluence of events. Yes, a confluence of events, an ending in this geophysic- this big geophysical show, where the Earth tilts and there's a whole bunch of inundation, just like the inundations that took out those cities that are now 2,200 feet under water off the coast of Cuba and other places.
 
 [01:19:29] Art Bell:  
 All right, let's go back to Nibiru or Planet X or whatever people want to call it these days. This is indeed a planet that comes by on a regular basis, 11,000, 13,000 years, whatever it is, and how much stock do you put in the fact that she's coming around the bend?
@@ -1553,7 +1553,19 @@ No, it's a fleck of either metal or dust on the camera lens.
 Well, that was one of the possibilities.
 
 [01:50:02] Edward A. Dames:  
-Yeah, it's not in the sky. See, when we go into a problem as expert remote viewers, we never assume anything. Now we might have our individual biases. For instance, oh boy, I would like for that to be a UFO, or I hope it's you. But once that pen hits the paper, when we do our thing, ego, analysis, assumptions, preconceived notions, out the window. So we can be disappointed. It can be neutral. It can be just what we thought it was, but we're not going to know what it is unless.
+Yeah, it's not in the sky. See, when we go into a problem as expert remote viewers, we never assume anything. Now we might have our individual biases.
+
+[01:50:10] Art Bell:  
+Mm-hmm.
+
+[01:50:10] Edward A. Dames:  
+For instance, oh boy, I would like for that to be a UFO, or I hope it's you.
+
+[01:50:13] Art Bell:  
+Yeah, yeah.
+
+[01:50:14] Edward A. Dames:  
+But once that pen hits the paper, when we do our thing, ego, analysis, assumptions, preconceived notions, out the window. So we can be disappointed. It can be neutral. It can be just what we thought it was, but we're not going to know what it is unless.
 
 [01:50:30] Art Bell:  
 Well, when your ego goes rolling out the window, it must destroy half the block.

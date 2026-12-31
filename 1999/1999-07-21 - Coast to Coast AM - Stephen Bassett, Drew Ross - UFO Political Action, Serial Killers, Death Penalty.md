@@ -797,7 +797,7 @@ Well, you know,
 On the one hand, but-
 
 [01:24:52] Drew Ross:  
-But the thing is that I want to make it more pleasant for them. And you're right in the sense that the time that they'd be in isolation would be more pleasant. But the time in which they were out, if any of these people would get out, I'm not talking about serial killers, but people who've committed one violent crime often get out. The time that would that they would be out would actually probably they'd rather have your system unless you're going to kill them all. You'd probably they'd probably have rather your system than mine because I would be monitoring them. They would be you know the stuff of their rights in terms of a privacy would be gone because we'd be watching them. We'd be their behavior would have to be monitored. They would be and the steps out of that isolation would be very progressive and slow. That they'd go from instead of maximum security, medium security, minimum security camp, and out there'd be a lot more ranges of slowly moving that person out so we can watch them and see what they're going to do. So that it's not a matter of what they say to the parole board, of what they say to someone, or just the expiration of their sentence, which is what really scares me.
+That's the thing is that I want to make it more pleasant for them. And you're right in the sense that the time that they'd be in isolation would be more pleasant. But the time in which they were out, if any of these people would get out, I'm not talking about serial killers, but people who've committed one violent crime often get out. The time that would that they would be out would actually probably they'd rather have your system unless you're going to kill them all. You'd probably they'd probably have rather your system than mine because I would be monitoring them. They would be you know the stuff of their rights in terms of a privacy would be gone because we'd be watching them. We'd be their behavior would have to be monitored. They would be and the steps out of that isolation would be very progressive and slow. That they'd go from instead of maximum security, medium security, minimum security camp, and out there'd be a lot more ranges of slowly moving that person out so we can watch them and see what they're going to do. So that it's not a matter of what they say to the parole board, of what they say to someone, or just the expiration of their sentence, which is what really scares me.
 
 [01:25:52] Art Bell:  
 Yes.
@@ -815,7 +815,13 @@ The high-profile people are going to be in isolation.
 Look, if-
 
 [01:26:28] Drew Ross:  
-Are going to be holed up forever. I'm talking about the ones that don't make the papers.
+Are going to be holed up forever. I'm talking-
+
+[01:26:31] Art Bell:  
+All right.
+
+[01:26:31] Drew Ross:  
+About the ones that don't make the papers.
 
 [01:26:32] Art Bell:  
 All right, let's talk about the one you just specified. Let's talk about the guy who goes into a 7-Eleven and puts a bullet through some poor little teenager who's there working late at night. Why should that person not forfeit their life for that act?
