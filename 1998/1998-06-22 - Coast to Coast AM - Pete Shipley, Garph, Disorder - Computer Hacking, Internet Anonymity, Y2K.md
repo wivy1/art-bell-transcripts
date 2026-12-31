@@ -2501,10 +2501,16 @@ Oh yeah. I wish I knew what all this meant.
 Well, we're still running FTP, SSH, SMTP, web server, POP, and off. As far as the lower ports, we're running Apache 1.2.5, which one of our friends says upgrade.
 
 [02:35:07] Keith Rowland:  
-Yeah. Well, yeah. There's everything has got new versions coming out every day, and it's it is almost a full-time job just monitoring all the stuff that's
+Yeah. Well, yeah. There's everything has got new versions coming out every day, and it's it is almost a full-time job just monitoring all the stuff that's available.
 
 [02:35:15] Art Bell:  
-Have a question. Hold it, everybody. Hold it. Hold. Stop that. Hold it, everybody. Hold it. Hold. I have a question. How do they know all these things about us, Keith?
+I have-
+
+[02:35:15] Keith Rowland:  
+By the way, if anybody's online, would you get on-
+
+[02:35:16] Art Bell:  
+Listen, I have a question. Hold it, everybody. Hold it. Hold. Stop that. Hold it, everybody. Hold it. Hold. I have a question. How do they know all these things about us, Keith?
 
 [02:35:26] Keith Rowland:  
 Well, you can go out and interrogate the server and ask and see what kind of responses you get from various queries. All of the different internet servers that are on the different servers are on different port numbers. You can go out there and query those ports and see if you get a response. And if you do, then you know that server is running on it. Art?
@@ -3008,10 +3014,16 @@ D. C-A-L-L. Spell it again.
 C-A-L-L-D-A-N.
 
 [02:47:55] Art Bell:  
-D-A-N. Calldan. Calldan. Calldan.
+D-A-N. Calldan. Calldan.
+
+[02:47:56] Caller 14:  
+Yeah.
+
+[02:47:57] Art Bell:  
+Calldan.
 
 [02:47:58] Caller 14:  
-The.
+They, um-
 
 [02:47:58] Art Bell:  
 When was this?
@@ -4001,16 +4013,16 @@ Yes. I'll tell you what. There's a national show called On Computers, and they w
 Yup.
 
 [03:34:20] Caller 23:  
-And it's totally awesome. But here's what I told them: the Y2K solution with an Art Bell twist. The according to Alan Greenspan, who is a programmer,
+And it's totally awesome. But here's what I told them: the Y2K solution with an Art Bell twist. The Y2K, according to Alan Greenspan, who is a programmer,
 
 [03:34:35] Art Bell:  
 Yes,
 
 [03:34:36] Caller 23:  
-They to save space, they only use
+They, to save space, they only use last-
 
 [03:34:38] Art Bell:  
-Sir, yeah, we know the last two digits.
+Sir, we- yeah, we know the last two digits.
 
 [03:34:41] Caller 23:  
 Yeah, and guess what?

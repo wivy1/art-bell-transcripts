@@ -680,10 +680,10 @@ Okay, the prophecy suggests that those people who have have left of the old path
 Mother Earth.
 
 [01:28:45] Robert Morning Sky:  
-Mother Earth, exactly. What I'm going to suggest is that the promises made and the people that will survive are those who one respect Mother Earth, respect the women in their lives who are in touch with their female aspect. And I'm not saying one excludes the male, but one needs to be in touch with that female aspect. And we need to remember what this entire experiment is about-that it is about compassion, it is about caring, it's about all those traits that we normally assign to a woman. For example, destruction is generally personified as male, creation as female. That's men are
+Mother Earth, exactly. What I'm going to suggest is that the promises made and the people that will survive are those who one respect Mother Earth, respect the women in their lives who are in touch with their female aspect. And I'm not saying one excludes the male, but one needs to be in touch with that female aspect. And we need to remember what this entire experiment is about-that it is about compassion, it is about caring, it's about all those traits that we normally assign to a woman. For example, destruction is generally personified as male, creation as female. That's-
 
-[01:29:34] Art Bell:  
-From Mars, women are from.
+[01:29:33] Art Bell:  
+Men are from Mars, women are from-
 
 [01:29:35] Robert Morning Sky:  
 Oh, you know that that kind of thing. But essentially, the exactness as much as I can get. Those who remember the importance of the female essence in our existence.

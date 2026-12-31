@@ -761,7 +761,7 @@ Well, I'm not. I'm not a religious person. Is the answer?
 Is the answer? But so then you. But still, scientifically, you have to deal with the fact of the Bible and.
 
 [00:58:08] James Gardner:  
-And not only that are.
+And not only that, Art-
 
 [00:58:10] Art Bell:  
 So just do it straight on. I mean, do you think this was just cooked up and changed over the ages, and it's just a bunch of stories?
@@ -1550,7 +1550,13 @@ Okay.
 And where are you, Brian?
 
 [01:52:22] Caller 13 (Brian):  
-I'm in Canada, in a city called Winnipeg. Okay. In a province.
+I'm in Canada, in a city called Winnipeg.
+
+[01:52:26] Art Bell:  
+Okay. I-
+
+[01:52:27] Caller 13 (Brian):  
+In a province-
 
 [01:52:28] Art Bell:  
 Yes.
@@ -2159,10 +2165,10 @@ But what I think is also interesting is the idea that you know that the communic
 It certainly is true.
 
 [02:34:40] James Gardner:  
-And
+And I think-
 
-[02:34:41] Art Bell:  
-I think as people suggest, the Bible code is there.
+[02:34:40] Art Bell:  
+It could be there as people suggest the Bible code is there.
 
 [02:34:44] James Gardner:  
 Well, that in effect that the laws of nature could contain a subtext, a program, a kind of DNA.
@@ -2260,11 +2266,11 @@ I really appreciate it.
 [02:37:25] Caller 23 (Jeff):  
 So thank you very much.
 
-[02:37:26] Art Bell:  
-Thank you. Take care.
+[02:37:26] James Gardner:  
+Thank you.
 
-[02:37:27] Art Bell:  
-East of the Rockies, you're on the air with James Gardner. Good morning.
+[02:37:26] Art Bell:  
+Right. Take care. East of the Rockies, you're on the air with James Gardner. Good morning.
 
 [02:37:31] Caller 24:  
 Good morning, George. Good morning, James.
@@ -2342,10 +2348,25 @@ This is Leah calling from San Diego, listening to you on KOGO.
 Yes, ma'am.
 
 [02:39:59] Caller 25 (Leah):  
-I have a comment and a question for James. I believe in God, and I also believe that God created evolution. I don't think there's any conflict there whatsoever. I believe that there is a divine order to the universe. I believe that there is a possibility there is life elsewhere. I don't know, but it's possible. I think that the Bible is mainly allegory and parables with some history mixed in. I believe Jesus is a divine being, but I don't necessarily believe that religion is necessary. You can believe in God without even having a religion. I don't think God requires that.
+I have a comment and a question for James. I believe in God, and I also believe that God created evolution. I don't think there's any conflict there whatsoever. I believe that there is a divine order to the universe. I believe that there is a possibility there is life elsewhere. I don't know, but it's possible. I think that the Bible is mainly allegory and parables with some history mixed in. I believe Jesus is a divine being, but I don't necessarily believe that religion is necessary. You can believe in God without even having a religion.
+
+[02:40:31] Art Bell:  
+Well, I-
+
+[02:40:31] Caller 25 (Leah):  
+I don't think God requires that.
 
 [02:40:32] Art Bell:  
-I don't think I don't know if James can allow for a divine individual like Jesus and can you, James?
+I don't think I don't know if James can allow for a divine individual like Jesus, and-
+
+[02:40:40] Caller 25 (Leah):  
+Thank you.
+
+[02:40:42] Art Bell:  
+Can you, James?
+
+[02:40:43] James Gardner:  
+Well, I-
 
 [02:40:43] Caller 25 (Leah):  
 And I have a question.

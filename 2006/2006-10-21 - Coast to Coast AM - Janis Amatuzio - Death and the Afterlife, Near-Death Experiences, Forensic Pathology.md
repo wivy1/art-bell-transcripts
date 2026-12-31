@@ -161,25 +161,25 @@ Since then I've been kind of pathetic. You know, I like I have a like I see thin
 [00:17:48] Art Bell:  
 All right. Well, we'll hold it at those two, and email me the 17 others, or for that matter, the total list of 19. 19 miracles is a lot. I was not a gazillion miles from anywhere. I was exactly 65 miles from Las Vegas, which is definitely, definitely somewhere. Going to Wildcard Line Four in Ann Arbor, Michigan. You're on the air.
 
-[00:18:12] Caller 4:  
+[00:18:12] Caller 4 (Tim):  
 Hi, Art. When I was younger, I would use the cloak of invisibility a few times, walking up on a group of people, and I would be there for several minutes, three to five minutes, and then I would make myself known, and they would say things like, "Where'd you come from?"
 
 [00:18:31] Art Bell:  
 All right, Tim, stop now. If you really can do that, like the last caller or the previous caller, tell her. Tell everybody. How do you do it?
 
-[00:18:40] Caller 4:  
+[00:18:40] Caller 4 (Tim):  
 Well, I would just have a mindset that I wouldn't be able to be seen when I walk up on the group of people, and it just worked, I guess.
 
 [00:18:54] Art Bell:  
 Well, I've heard this from people, and now I'm really curious. Maybe we can get some people in the audience to try it. So you're telling me, you just sort of set up your own mindset, saying to yourself, "Look these people are not going to be able to see me."
 
-[00:19:10] Caller 4:  
+[00:19:10] Caller 4 (Tim):  
 Correct.
 
 [00:19:11] Art Bell:  
 And you concentrated as hard as you could on that, and sure enough, they didn't see you.
 
-[00:19:16] Caller 4:  
+[00:19:16] Caller 4 (Tim):  
 Correct. Yeah, and it was rather interesting, and I've also had an experience where I would - I was in a car and I was driving a couple people in my car, and I had the mindset that these people won't be able to move. And all of a sudden, the person next to me in the rider side stiffened up and said, "I can't move. I can't move." You know, different things like that. I mean, these things are possible. You know,
 
 [00:19:45] Art Bell:  

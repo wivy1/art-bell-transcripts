@@ -2390,7 +2390,19 @@ Right.
 Certainly I didn't expect it to be cut and pasted the way that one was.
 
 [02:59:25] Caller 25 (Tiki):  
-Well the promos the week before I told my wife that when I had seen you on the promos I figured it was going to be a stand up you know show because I didn't know they were going to use that but I think the second art thought as well he jumped right forward saying that right I think that's the whole purpose for tonight
+Well the promos the week before I told my wife that when I had seen you on the promos I figured it was going to be a stand-up, you know, show, because I've come to expect-
+
+[02:59:33] Stanton Friedman:  
+Well, like I say, I didn't know they were going to use that, but-
+
+[02:59:37] Caller 25 (Tiki):  
+I think the second Art saw it as well, he jumped right forward saying that- right.
+
+[02:59:42] Art Bell:  
+Well, yes, I did.
+
+[02:59:42] Caller 25 (Tiki):  
+I think that's the whole purpose for tonight.
 
 [02:59:44] Art Bell:  
 What I said was- yes, it is. What I said was that it was obvious that Stan's comments were not directly relevant to what we were seeing, so he had to have made them in the blind and they had to have been patched in.

@@ -284,10 +284,16 @@ Because they're afraid people will be corrupted by it.
 All right, all right, that may well be, but let's for a second imagine the Vatican actually has a photograph of the crucifixion. Now, if they really have that, I well, I guess I'm trying to imagine why they would suppress it, because it would give so many people religion. But the answer must be that in order to release that, they would have to release, I suppose, the total information on how they got it, wouldn't they?
 
 [00:41:32] John Chambers:  
-Well, and they also might be afraid that something like a chronovisor would prove that the kind of standard Catholic, I don't know, standard Catholic version of what took place was not quite true. I think they were maybe a little afraid that this that there are that they've distorted things have been distorted through the centuries, and yet they, of course, pass down give us so much as know, black and white doctrine,
+Well, and they also might be afraid that something like a chronovisor would prove that the kind of standard Catholic, I don't know, standard Catholic version of what took place was not quite true. I think they were maybe a little afraid that this that there are that they've distorted things have been distorted through the centuries, and yet they, of course, pass down give us so much as, you know, black and white doctrine.
 
 [00:42:01] Art Bell:  
-Dogma. Okay, well, Father Ernetti warned that, and I'm quoting here: "The machine can produce universal tragedy." What do you imagine he might have meant by that?
+Okay, well-
+
+[00:42:01] John Chambers:  
+Dogma.
+
+[00:42:02] Art Bell:  
+Okay, well, Father Ernetti warned that, and I'm quoting here: "The machine can produce universal tragedy." What do you imagine he might have meant by that?
 
 [00:42:10] John Chambers:  
 I think here, I think he really, really think he meant, Art, that bad guys could get a hold of such a machine and run the world and ruin the world. I think he meant that, and it seems to me that's a real probability. That's one of the things that makes this story, Ernetti story, kind of I wouldn't say convincing, but makes it gives it
@@ -375,10 +381,16 @@ No, no. Here's an interesting question for you. If you were to be able to see a 
 Oh, I would agree. You know, I think that there's all kinds of, you know, many people say that all sorts of problems with time travel. Maybe it's possible, but there may be all sort of overwhelming and an overwhelmingly large number of reasons why we should never do it.
 
 [00:50:55] Art Bell:  
-Which is again why, even if this man, who I, you know, I'm leaning toward. I mean, here we've got a physicist who consulted with how many other physicists in the world?
+Which is again why, even if this man, who I, you know, I'm leaning toward. I mean, here we've got a physicist who consulted with how many other physicists in the world, by the way?
 
 [00:51:05] John Chambers:  
-Well, he claimed it. Well, 12, and I don't. 12. We don't know very much about that, really. You mentioned you read something from another article de Matos, the Portuguese. I'm not sure another physicist, and we know he had something to do with him, but we don't know very much about that, really. And all of these people, these physicists denied. I think they all denied, or not exactly denied ever having anything to do with the Chronovisor, but they sort of didn't reply to their messages and had gone on vacation when they were approached about this. Oh, gee, I don't know much about that.
+Well, he claimed he- Well, 12, and I don't-
+
+[00:51:08] Art Bell:  
+12.
+
+[00:51:09] John Chambers:  
+We don't know very much about that, really. You mentioned you read something from another article de Matos, the Portuguese. I'm not sure another physicist, and we know he had something to do with him, but we don't know very much about that, really. And all of these people, these physicists denied. I think they all denied, or not exactly denied ever having anything to do with the Chronovisor, but they sort of didn't reply to their messages and had gone on vacation when they were approached about this. Oh, gee, I don't know much about that.
 
 [00:51:38] Art Bell:  
 Gee, that sounds just like my own government here.
@@ -846,22 +858,28 @@ Maybe, but I again I throw your question at you. How does one go about that?
 Okay. In order to be able to develop the consciousness to be able to travel in time requires much discipline. It is something that's held within a person.
 
 [01:14:20] Art Bell:  
-Okay, and you're telling me, cutting to the chase, you're telling me this is an inherent ability of human beings to do in their own. It's done in your mind.
+Okay, and you're telling me, cutting to the chase, you're telling me this is an inherent ability of human beings to do-
 
-[01:14:30] Caller 3:  
-Every single person on earth can be apprised of it, can be told how to do it, and they can fully function doing it.
+[01:14:28] Caller 3:  
+Yeah.
+
+[01:14:28] Art Bell:  
+In their own- It's done in your mind.
+
+[01:14:31] Caller 3:  
+Yeah. Every single person on earth can be apprised of it, can be told how to do it, and they can fully function doing it.
 
 [01:14:37] Art Bell:  
 And where did you travel in time?
 
 [01:14:40] Caller 3:  
-Where did I travel to the or
+Where did I travel to? The Akash-
 
 [01:14:42] Art Bell:  
-When the
+Or when?
 
 [01:14:43] Caller 3:  
-The yeah? How can you say it? It's like choosing words very carefully when you start to speak about it. Like I said, the universe is a space place continuum.
+The Akash- Yeah. How can you say it? It's like choosing words very carefully when you start to speak about it. Like I said, the universe is a space place continuum.
 
 [01:14:56] Art Bell:  
 Okay, fine, but
@@ -1473,10 +1491,10 @@ And- Anyway, okay, so-
 But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at 60 seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm 42 now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
 
 [01:46:32] Art Bell:  
-Well, I haven't figured out yet what you mean by speeding up. Speeding up. Okay,
+Well, I haven't figured out yet what you mean by speeding up. Speeding up.
 
 [01:46:37] Caller 12 (Gilbert):  
-To this point, I don't know how fast a video recorder per se, when you speed it up, is played on fast forward, and you watch a video on fast forward, pertain to watching it regularly.
+Okay, to this point, I don't know how fast a video recorder per se, when you speed it up, is played on fast forward, and you watch a video on fast forward, pertain to watching it regularly.
 
 [01:46:50] Art Bell:  
 You mean
@@ -1742,10 +1760,10 @@ You've seen and worked on them.
 What you are asking about, everything is based on the theory of Tesla.
 
 [01:58:49] Art Bell:  
-Ah, yes, Tesla
+Ah, yes, Tesla.
 
-[01:58:50] Caller 15 (Robert):  
-Had these theories. He was by far in advance of Einstein. The first time the Americans tried, this was the Philadelphia experiment. Tesla had backed out by that point.
+[01:58:49] Caller 15 (Robert):  
+Tesla had- Tesla had these theories. He was by far in advance of Einstein. The first time the Americans tried, this was the Philadelphia experiment. Tesla had backed out by that point.
 
 [01:59:02] Art Bell:  
 Well, well, now the Philadelphia experiment was not an experiment about time travel.
@@ -2000,7 +2018,7 @@ The two that I have that I brought home, I have one that's probably the white on
 I have thoughts, and I thank you. I don't know. My thoughts are that maybe we're onto something here. That, if true, obviously would be really bad. Ah, when I begin to get a lot of email and a lot of communication on something as odd as this, I pull back a little bit and I sort of wait and see if it seems real or whether there's a piling on going on out there or whether it's real phenomena we're talking about. And I'm trying. I'm at that stage with all that all the communication on this subject that I've been getting, I can't yet tell you that I understand what's going on, but I can tell you that before this call, I was closely following this story in terms of how much communication I'm getting on it. It's a worrisome amount. That I'll tell you. First-time caller line, you're on the air. Good morning.
 
 [02:11:33] Caller 17 (Don):  
-Yes, all right.
+Yes, Art.
 
 [02:11:34] Art Bell:  
 Yes.
@@ -2009,10 +2027,10 @@ Yes.
 How you doing? This is Don from Georgia.
 
 [02:11:36] Art Bell:  
-Georgia, all right.
+Georgia, all right. Yes, sir.
 
-[02:11:38] Caller 17 (Don):  
-Yes, sir. I just want to relay experience I had. I guess about six years ago, I was working a job where I was working from 6 in the evening to 6 in the morning.
+[02:11:37] Caller 17 (Don):  
+Ah, yeah. I just want to relay experience I had. I guess about six years ago, I was working a job where I was working from 6 in the evening to 6 in the morning.
 
 [02:11:46] Art Bell:  
 My kind of job.
@@ -2087,10 +2105,10 @@ When she came home, I met her in the garage. I wanted to discuss that, you know,
 Yes.
 
 [02:14:02] Caller 17 (Don):  
-And she said, well, they were in a restaurant and they was discussing the movie Vanilla Sky. And it was I hadn't seen the movie, but it was like some kind of spiritual thing there or whatever. And they said, "Let's do this thing where we can think about our loved ones and see if they can feel us." I see what
+And she said, well, they were in a restaurant and they was discussing the movie Vanilla Sky. And it was I hadn't seen the movie, but it was like some kind of spiritual thing there or whatever. And they said, "Let's do this thing where we can think about our loved ones and see if they can feel us." I said, "Well, I'll be."
 
-[02:14:18] Art Bell:  
-I'll be. That's some story.
+[02:14:20] Art Bell:  
+That's some story.
 
 [02:14:21] Caller 17 (Don):  
 Yes, it is.
@@ -2177,13 +2195,25 @@ And I noticed that the dog was about 15, 20 feet ahead of me, and she veered off
 Now this was this was along with you said the sky like turned to jelly.
 
 [02:20:22] Caller 19:  
-The sky, no, just the area around there, Art.
+The sky, no, just the area around there, Art. In other words, it was dusk.
 
 [02:20:25] Art Bell:  
-In other words, in other words, your vision became like it was dusk. All right, but yeah,
+All right, in other words, your vision became like it was dusk. All right, but-
 
 [02:20:30] Caller 19:  
-Beyond that, the air seemed to think thicken in that general area, almost sort of like almost like jelly-like. See, was kind of in Louisiana and New Orleans, we have a lot of fog,
+Yeah.
+
+[02:20:30] Art Bell:  
+Beyond that, the- wh-
+
+[02:20:31] Caller 19:  
+The air seemed to thicken in that general area.
+
+[02:20:35] Art Bell:  
+Okay.
+
+[02:20:35] Caller 19:  
+Almost sort of like almost like jelly-like. See, was kind of in Louisiana and New Orleans, we have a lot of fog,
 
 [02:20:43] Art Bell:  
 Right,

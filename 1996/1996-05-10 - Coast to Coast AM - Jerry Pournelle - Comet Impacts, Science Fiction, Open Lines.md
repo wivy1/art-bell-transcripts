@@ -1412,7 +1412,19 @@ Yes.
 Okay, let me turn off my two radios. I had country and western here in Birmingham, and you picking it up out of San Antonio, 1200.
 
 [01:30:00] Art Bell:  
-Can you listen country and west? How can you listen to country and western me at the same time, sir? How can you listen to country and western and me at the same time?
+Can you listen country and west? How can you listen to country and western me at the same time?
+
+[01:30:04] Caller 10:  
+Sir?
+
+[01:30:05] Art Bell:  
+How can you
+
+[01:30:05] Caller 10:  
+Oh.
+
+[01:30:06] Art Bell:  
+Listen to country and western and me at the same time?
 
 [01:30:08] Caller 10:  
 I was fixing a lot of cigarette today, nicotine.
@@ -2009,7 +2021,13 @@ Well, look.
 Come on now, come on now. Improve on it, sir.
 
 [01:52:41] Caller 19:  
-I know. If you're going to criticize, don't criticize unless you can improve. Yeah, go ahead and improve. Give us an ending. Well,
+I know. If you're going to criticize, don't criticize unless you can improve.
+
+[01:52:44] Art Bell:  
+Yeah, go ahead and improve. Give us an ending.
+
+[01:52:48] Caller 19:  
+Well, maybe when-
 
 [01:52:48] Art Bell:  
 Use your imagination.
@@ -2300,10 +2318,10 @@ Would you stand next to a five-foot egg while it while the hoax hatched?
 No.
 
 [02:01:10] Art Bell:  
-No.
+No. Yeah, I wouldn't either.
 
-[02:01:12] Caller 24 (Nonpartisan Tim):  
-Yeah, I wouldn't either. Good talking to you.
+[02:01:14] Caller 24 (Nonpartisan Tim):  
+Good talking to you, Art.
 
 [02:01:15] Art Bell:  
 All right, take care. How many of you would be willing to stand? You know, as it began to crack open, and the first hairy protrusions began to be apparent. And then a claw comes out. First-time caller line, you're on the air. Hello. Hello, hello. Going once, twice, three times. East of the Rockies, you're on the air.
@@ -2567,7 +2585,13 @@ Well, you know, here's the thing about it. The thing about other peop-this quote
 OPM.
 
 [02:16:39] Caller 31 (Charlie Liberal):  
-Okay. We, the government basically has the authority to spend a certain given amount of money. Other people's money. Well, you can say that, but the thing is
+Okay. We, the government basically has the authority to spend a certain given amount of money.
+
+[02:16:49] Art Bell:  
+Other people's money. Other peop-
+
+[02:16:50] Caller 31 (Charlie Liberal):  
+Well, you can say that, but the thing is, how-
 
 [02:16:51] Art Bell:  
 I just did.
@@ -2585,13 +2609,37 @@ The question is, how are we going to spend it? Are we going to spend it investin
 Well, when you spend it on the military to some degree, you ensure the elderly are taken care of, Charles.
 
 [02:17:17] Caller 31 (Charlie Liberal):  
-Well, I think when you spend it on the elderly, you make sure they're taken care. But that's what the problem. And the problem is, is that you know it's amazing they can talk about other people's money. But the thing about it is that when you talk about elderly, or you're talking about the handicap, or you're talking about young people trying to get an education, those are positive investments. And those, and this is what conservatives don't. When they think about an investment, they think about an investment in stock or whatever. They don't think about investing in people. They don't think about being compassionate toward people. They are not, and the conservatives are just not people oriented. And we happen to be people oriented, and we're not going to change. What?
+Well, I think when you spend it on the elderly, you make sure they're taken care. But that's what the problem. And the problem is, is that you know it's amazing they can talk about other people's money. But the thing about it is that when you talk about elderly, or you're talking about the handicap, or you're talking about young people trying to get an education, those are positive investments. And those, and this is what conservatives don't. When they think about an investment, they think about an investment in stock or whatever. They don't think about investing in people. They don't think about being compassionate toward people. They are not, and the conservatives are just not people oriented. And we happen to be people oriented, and we're not going to change, and-
 
-[02:17:57] Art Bell:  
-Yeah, but what liberals do that conservatives object to, is that no matter what the problem is, the solution is throwing money at it.
+[02:17:56] Art Bell:  
+Well, what- yeah, but what liberals do that conservatives object to, is that no matter what the problem is, the solution is throwing money at it.
 
 [02:18:06] Caller 31 (Charlie Liberal):  
-Oh, I don't know if that's necessarily true. I think that's a lie that the conservatives have been saying for years. No, it's true. It's not throwing money at it. But the thing is, is that we are not afraid to spend money if you can get a positive result. And I think the conservatives basically believe that people should just be left out in the cold.
+Oh, I don't know if that's necessarily true. I think that's-
+
+[02:18:09] Art Bell:  
+Is.
+
+[02:18:09] Caller 31 (Charlie Liberal):  
+A lie that the conservatives
+
+[02:18:10] Art Bell:  
+No, it's true.
+
+[02:18:10] Caller 31 (Charlie Liberal):  
+Have been saying for years.
+
+[02:18:11] Art Bell:  
+No, it's true.
+
+[02:18:11] Caller 31 (Charlie Liberal):  
+It's not throwing money at it. But the thing is, is that we are not afraid to spend money
+
+[02:18:17] Art Bell:  
+I know.
+
+[02:18:17] Caller 31 (Charlie Liberal):  
+If, if, if you can get a positive result. And I think the conservatives basically believe that people should just be left out in the cold.
 
 [02:18:27] Art Bell:  
 Yeah, but Charlie, Charlie, the difference is that, Charlie, the difference is that liberals, even when you've got a program that we can all stand back and say, it's failed, it's not working, the money's going down a black hole, the liberals, their solution is to throw more money at it in the hopes that more money might cause it.
@@ -2774,7 +2822,13 @@ I, well, okay.
 Okay.
 
 [02:31:21] Art Bell:  
-Okay. All right. Thank you. Now I'm not sure. Now does Cheyenne call my Easter Wester? Cheyenne call both lines, 1-800-618-8255, or if you can't get that one from Cheyenne, call 1-800-825-5033. Not exactly sure which line is active in Cheyenne, one of the two. East of the Rockies, you're on the air. Hello.
+Okay.
+
+[02:31:22] Caller 35 (Robert):  
+All right.
+
+[02:31:23] Art Bell:  
+Thank you. Now I'm not sure. Now does Cheyenne call my Easter Wester? Cheyenne call both lines, 1-800-618-8255, or if you can't get that one from Cheyenne, call 1-800-825-5033. Not exactly sure which line is active in Cheyenne, one of the two. East of the Rockies, you're on the air. Hello.
 
 [02:31:46] Caller 36 (Louis):  
 Yeah, this Louis from Louisiana.
@@ -3770,7 +3824,13 @@ Every day, and he's shown signs of wanting to walk up to me. Hasn't quite done i
 That's improvement.
 
 [03:09:07] Art Bell:  
-But he sits there now calmly instead of running into walls. That's good improvement. And he listens to me.
+But he sits there now calmly instead of running into walls. That's good improvement.
+
+[03:09:11] Caller 50:  
+Good.
+
+[03:09:12] Art Bell:  
+And he listens to me.
 
 [03:09:13] Caller 50:  
 Well, good. Bless his little heart. He'll warm up after a while.

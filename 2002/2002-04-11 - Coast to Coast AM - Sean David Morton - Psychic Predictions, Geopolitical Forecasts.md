@@ -2045,7 +2045,7 @@ Twenty thousand. Do you think they'll have a bad like effect on like the economy
 All right, Sean, you wanted to.
 
 [02:40:51] Sean David Morton:  
-I was kind of hoping we could send NSYNC to outer space and not bring them down.
+I was kind of hoping we could send NSYNC to outer space and not bring them down. Can we do that?
 
 [02:40:54] Art Bell:  
 And not bring them back.
@@ -2057,7 +2057,13 @@ I don't know. I think it's I don't comment. I think it's a fun question, but I m
 And there are also people who would wish you to be left out there as well.
 
 [02:41:11] Sean David Morton:  
-Yeah, me too. Me too. Believe me, I'm sure. But I yeah. I think NASA should lose. I mean, my opinion is I think NASA should totally loosen up. It is a civilian space agency, and if people are willing to pay money to support our space program and get us out into space and complete the International Space Station and international research, I think it should.
+Yeah, indeed. Yeah, I-
+
+[02:41:12] Art Bell:  
+Me too. Me too, believe me.
+
+[02:41:14] Sean David Morton:  
+I'm sure. But I yeah. I think NASA should lose. I mean, my opinion is I think NASA should totally loosen up. It is a civilian space agency, and if people are willing to pay money to support our space program and get us out into space and complete the International Space Station and international research, I think it should.
 
 [02:41:30] Art Bell:  
 Well, that certainly is a Russian attitude. I don't know why we can't get loose ourselves about it.
@@ -2375,7 +2381,7 @@ Yep.
 Interesting moment. And I think if they you know if the world, if the U.S. and the Israelis decide he is of no further use, that he won't be around very much longer.
 
 [02:53:59] Sean David Morton:  
-Well, that was the that was a prediction of the coming crisis in the Middle East. I saw the removal of Ehud. It's very difficult because whether or not it's a political assassination in him being removed instead of PLO or physical assassination is difficult to see. But he'll be taken out as a player, and I made that prediction on December 26th. Ariel Sharon is not going to back down. I don't see any solution to this conflict until maybe October. I mean, there's going to be no talks of any kind until October. Back in October of 2000,
+Well, that was the that was a prediction of the coming crisis in the Middle East. I saw the removal of Arafat. It's very difficult because whether or not it's a political assassination in him being removed instead of PLO or physical assassination is difficult to see. But he'll be taken out as a player, and I made that prediction on December 26th. Ariel Sharon is not going to back down. I don't see any solution to this conflict until maybe October. I mean, there's going to be no talks of any kind until October. Back in October of 2000,
 
 [02:54:25] Art Bell:  
 Then the current mission by Powell is useless.

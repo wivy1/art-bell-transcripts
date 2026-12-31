@@ -202,7 +202,13 @@ Six months.
 Yeah, maybe.
 
 [00:16:50] Caller 2 (Joe):  
-Come on, that's better than us. So that's why I mentioned about energy. Can you at least ask the listeners to send energy my way, like you did with the weather? And good things. Wish good things for Joe.
+Come on, that's better than us.
+
+[00:16:52] Art Bell:  
+Mm-hmm.
+
+[00:16:52] Caller 2 (Joe):  
+So that's why I mentioned about energy. Can you at least ask the listeners to send energy my way, like you did with the weather? And good things. Wish good things for Joe.
 
 [00:17:01] Art Bell:  
 Well, I will do that, Joe. I wish you good things, but I'm not going to do a mass experiment right now. Sorry. My mass experiments are on hiatus while I consider it. I'm thinking about it. West of the Rockies, you're on the air. Hi.
@@ -1411,7 +1417,7 @@ Right.
 If that were true, do you, you know, as a scholar and as an educated person, do you really believe that it would take several months for the water to recede from the highest peaks?
 
 [01:26:29] Charles L. Moore:  
-Certainly would. The thing is-
+Certainly would. The thing is that-
 
 [01:26:31] Caller 8:  
 Why do you say that?
@@ -1834,7 +1840,13 @@ All right, let me read this to you, Father.
 Yes.
 
 [01:53:14] Art Bell:  
-Art, I've located the verse in the book of Revelation which mentions the burning mountain. It's Revelations 8:8-9. Yeah. "And the second angel sounded his trumpet, and as it were a great mountain burning with fire was cast into the sea, and the third part of the sea became blood, and the third part of the creatures which were in the sea and had life died, and the third part of the ships were destroyed." He goes on. It gets better. 10. "And the third angel sounded, and there fell a great star from heaven, burning as it were a lamp, and it fell upon the third part of the rivers, and upon the fountains of waters. And the name of the star is called Wormwood."
+Art, I've located the verse in the book of Revelation which mentions the burning mountain. It's Revelations 8:8-9.
+
+[01:53:24] Charles L. Moore:  
+Yeah.
+
+[01:53:25] Art Bell:  
+"And the second angel sounded his trumpet, and as it were a great mountain burning with fire was cast into the sea, and the third part of the sea became blood, and the third part of the creatures which were in the sea and had life died, and the third part of the ships were destroyed." He goes on. It gets better. 10. "And the third angel sounded, and there fell a great star from heaven, burning as it were a lamp, and it fell upon the third part of the rivers, and upon the fountains of waters. And the name of the star is called Wormwood."
 
 [01:54:07] Charles L. Moore:  
 There you go.
@@ -2047,13 +2059,13 @@ Yes.
 Did it hit you like a brick falling on your head, or did you assimilate it slowly and sort of prove it to yourself one little proof at a time?
 
 [02:07:20] Charles L. Moore:  
-Well, let me say this: I read his book long before I met him, *The Twelfth Planet*. I read that right after it came out, and I don't remember how long ago that was. It was quite a while.
+Well, let me say this: I read his book long before I met him, *The Twelfth Planet*. I read that right after it came out, and I don't remember how long ago that was. It was a long, long-
 
 [02:07:32] Art Bell:  
-Quite a while.
+Quite a while. Mm-hmm.
 
 [02:07:32] Charles L. Moore:  
-And I didn't understand it at all. I read the whole thing through, and I put it aside and said, "Oh, that's interesting." And that was about it. But then a good friend of ours came by here, Doctor Ed, and invited Zecharia Sitchin to town, and a big turnout came, and I went. And after listening to him talk, I said, "Wait a minute! I think I read that book. I think I better read it again." And I went and read it again, and it hit me like a ton of bricks. And instead of being scandalized or upset, I said, "Well, that makes sense." And everything's been making better sense ever since.
+Quite a while. And I didn't understand it at all. I read the whole thing through, and I put it aside and said, "Oh, that's interesting." And that was about it. But then a good friend of ours came by here, Doctor Ed, and invited Zecharia Sitchin to town, and a big turnout came, and I went. And after listening to him talk, I said, "Wait a minute! I think I read that book. I think I better read it again." And I went and read it again, and it hit me like a ton of bricks. And instead of being scandalized or upset, I said, "Well, that makes sense." And everything's been making better sense ever since.
 
 [02:08:17] Art Bell:  
 Now, here's an interesting question that you're not going to be able to answer, but maybe part of it. Somebody writes, "What is the name of the liberal bishop who agreed with him?" Meaning, you, you're not obviously going to give the name, but would you characterize the bishop you spoke to as liberal?
@@ -2765,10 +2777,10 @@ Who kicked him out for it?
 Who was, yeah, excommunicated, and-
 
 [02:45:05] Charles L. Moore:  
-Yeah, well, I've seen Sai Baba twice.
+Yeah, well, I've seen Sai Baba twice, so-
 
-[02:45:09] Caller 20 (Robert):  
-So would you have- I just listening to your response to the listener previously about lust is envy? It seemed to me to be a rather interesting position that the church would excommunicate a man for spreading what he believed to be just a compassionate experience with a wider audience through his books. And I understand he has a radio program in Italy, although I haven't heard it. Would you have any further comment on that?
+[02:45:10] Caller 20 (Robert):  
+Would you have- I just listening to your response to the listener previously about lust is envy? It seemed to me to be a rather interesting position that the church would excommunicate a man for spreading what he believed to be just a compassionate experience with a wider audience through his books. And I understand he has a radio program in Italy, although I haven't heard it. Would you have any further comment on that?
 
 [02:45:38] Charles L. Moore:  
 Well, I am not very pleased with the church in the matter of excommunication, and I am certainly not pleased with the church in the matter of the Inquisition, and excommunication is a tool of the Inquisition, and the Inquisition is giving God a bad reputation, and so consequently, whenever the church resorts to these means, I feel that it's operating outside its constitution.
@@ -3053,7 +3065,13 @@ Pasadena, yes, sir.
 Art, was it the New Times article you're referring to? Is that the paper here in L.A. by any chance?
 
 [03:05:22] Art Bell:  
-No, it's Phoenix.
+No, it's-
+
+[03:05:22] Caller 24:  
+No.
+
+[03:05:23] Art Bell:  
+It's Phoenix.
 
 [03:05:24] Caller 24:  
 Okay. The website is really great, by the way. I'd love to-
@@ -3139,8 +3157,8 @@ And my being and my essence is that I am the point of node, which is the referen
 [03:09:38] Art Bell:  
 Well, look, I'm not sure what all this is, but sir, listen to me for a second.
 
-[03:09:42] Caller 25 (Mario):  
-Can I ask Father a question?
+[03:09:41] Caller 25 (Mario):  
+Okay. Can I ask Father a question?
 
 [03:09:43] Art Bell:  
 Yes, listen to me.

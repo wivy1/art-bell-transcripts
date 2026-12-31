@@ -3866,7 +3866,7 @@ In a way, if it's been a while since I've read it, but it was it's very interest
 Well, there's nothing wrong. Nothing wrong with doubting somebody who says they became a wolf. I mean, you can doubt that.
 
 [02:51:08] Caller 26 (Ed):  
-No, I understand that. Yet, but. I enjoy your show very much, and I just wondered I had thought maybe I had missed it if you had ever brought up the subject with Whitley. So I just
+No, I understand that. Yet, but. I enjoy your show very much, and I just wondered I had thought maybe I had missed it if you had ever brought up the subject with Whitley. So I just thought I-
 
 [02:51:20] Art Bell:  
 Absolutely not. But I'll tell you what, now that you have said this, I will.

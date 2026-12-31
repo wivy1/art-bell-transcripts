@@ -924,13 +924,22 @@ I'm calling from Springfield, Illinois. Hey, Art. Hey, John.
 Hey, John.
 
 [02:03:17] Caller 9 (John):  
-I got two questions for you. Have you heard anything about this the same strain of norovirus from the cruise ships that is? It's like there's outbreak in 17 states.
+I got two questions for you. Have you heard anything about this the same strain of norovirus from the cruise ships that is? It's like there's outbreaks in 17 states.
+
+[02:03:25] Art Bell:  
+Oh, yes.
 
 [02:03:27] John Jay Harper:  
-I sure have. And what there was just an outbreak in different. Was it there was some community that had an outbreak of that? Wasn't it? Was it a school
+I sure have. And what there was just an outbreak in different. Was it there was some community that had an outbreak of that? Wasn't it? Was it a school or-
 
 [02:03:38] Caller 9 (John):  
-Or no? It's hotels. There were they cleaned all contact surfaces and closed the places. But my second question would be, children under two. I've been hearing that doctors are going against prescribing antibiotics for like earaches because it's they're building up their immunity or it's affecting their immunity to it.
+No, it was hotels.
+
+[02:03:39] John Jay Harper:  
+Hotels, the Hilton, wasn't it?
+
+[02:03:40] Caller 9 (John):  
+There were they cleaned all contact surfaces and closed the places. But my second question would be, children under two. I've been hearing that doctors are going against prescribing antibiotics for like earaches because it's they're building up their immunity or it's affecting their immunity to it.
 
 [02:03:55] John Jay Harper:  
 Well, yes. If you start, you know, loading yourself up too early, for example, with Tamiflu, there's some data that suggests that's not the ideal thing. You want to wait right where there's an outbreak, and then you want to take it, you know, every day until that outbreak period passes. Remember what I said. It's going to come in three waves from statistical work that we've done. You're going to see the first wave, which will be relatively mild, probably in a spring of a year. Then about six to nine months later, you're going to see the second wave, that historically has been that has taken the most lives. Then there'll be a third light dusting to kind of mop up the people that you know it didn't get the first time. If you'll pardon my straightforwardness, but you know these things are going to come like that, and I would say that you wait until you know you're really dealing with something before you load your system up.

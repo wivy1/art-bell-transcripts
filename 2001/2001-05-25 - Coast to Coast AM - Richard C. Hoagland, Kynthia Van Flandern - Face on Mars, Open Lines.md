@@ -1007,10 +1007,10 @@ No, they didn't.
 We had to threaten them with a damn lawsuit-
 
 [01:09:13] Art Bell:  
-Well-
+Well, the- okay. Right.
 
 [01:09:14] Richard C. Hoagland:  
-for 20 years. The only reason they keel over is because the political forces above and beyond the NASA headquarters, at the White House level, I'm telling you tonight,
+after 20 years. The only reason they keel over is because the political forces above and beyond the NASA headquarters, at the White House level, I'm telling you tonight,
 
 [01:09:26] Art Bell:  
 Okay,
