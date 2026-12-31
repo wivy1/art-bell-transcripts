@@ -878,25 +878,37 @@ They're actually, actually pretty good pets.
 What do you think about this man who's got? Are your rats the size of cats?
 
 [01:17:36] Caller 17:  
-No, they can get. I've never heard of one getting quite that big. The people I know that have rats, I've heard them getting about the size of a chihuahua, maybe maybe
+No, they can get. I've never heard of one getting quite that big. The people I know that have rats, I've heard them getting about the size of a chihuahua, maybe-
 
 [01:17:47] Art Bell:  
-Chihuahua,
+Chihuahua.
+
+[01:17:48] Caller 17:  
+Three-
+
+[01:17:48] Art Bell:  
+Wow!
 
 [01:17:48] Caller 17:  
 Maybe 2 or 3 pounds.
 
-[01:17:49] Art Bell:  
-Wow! I suppose if you put them on Science Diet or something.
+[01:17:50] Art Bell:  
+Wow!
+
+[01:17:50] Caller 17:  
+Um, but-
+
+[01:17:51] Art Bell:  
+I suppose if you put them on Science Diet or something.
 
 [01:17:54] Caller 17:  
-Well, it really depends on what you feed them. They
+Well, it really depends on what you feed them. They actually-
 
-[01:17:56] Art Bell:  
-Actually-that's what I mean.
+[01:17:57] Art Bell:  
+That's what I mean.
 
 [01:17:58] Caller 17:  
-They prefer dry dog food. Actually,
+They prefer dry dog food, actually.
 
 [01:18:00] Art Bell:  
 Really,
@@ -2700,10 +2712,10 @@ $1 billion, right?
 Yes, $1 billion from Muammar Gaddafi,
 
 [02:45:46] Art Bell:  
-And he wants to bring $1 billion in.
+Yeah, he wants to bring $1 billion in.
 
 [02:45:48] Caller 40 (Jeff):  
-Yes, and I would like to allege that this is a payoff for TWA 800, and the Downing.
+Yes, and I would like to allege that this is a payoff for TWA 800, and the downing of-
 
 [02:45:56] Art Bell:  
 No, it couldn't be because they were talking about this. Remember back when? You remember back when Farrakhan went over there?
@@ -3441,10 +3453,22 @@ Financial help, taxpayers' dollars that go to support and prop up and pull out o
 Well, sometimes it just plain helps it out. If you help out big business, wouldn't you think it would be true that big business would then provide more jobs?
 
 [03:15:38] Caller 48:  
-Well, we see that jobs are going out of the country, so we know what big business when they get
+Well, we see that jobs are going out of the country, so we know what big business when they get-
 
-[03:15:43] Art Bell:  
-So big and record. Wait a minute now, Mr. Clinton is claiming that he's created 10 million jobs. Where'd they come from?
+[03:15:44] Art Bell:  
+But wait a minute, b-
+
+[03:15:44] Caller 48:  
+So big and-
+
+[03:15:45] Art Bell:  
+Wait a minute now, Mis-
+
+[03:15:45] Caller 48:  
+Reckless.
+
+[03:15:46] Art Bell:  
+Wait a minute now, Mr. Clinton is claiming that he's created 10 million jobs. Where'd they come from?
 
 [03:15:53] Caller 48:  
 I don't know. Maybe they're service jobs. I don't know where those jobs are, where they came from, or anything like that. Maybe they're part-time jobs. I live near McDonnell Douglas. They want to turn full-time jobs into part-time jobs for the workers. It's I don't know. Why do I try to appeal to a right winger to have a heart to care about the country to stop wanting to have it all. I mean, why try?

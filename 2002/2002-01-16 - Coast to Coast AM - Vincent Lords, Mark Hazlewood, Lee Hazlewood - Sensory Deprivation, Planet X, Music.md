@@ -1001,16 +1001,22 @@ You know, it's kind of eerie. I had a guest last night. I don't know if you happ
 Hi, how are you?
 
 [00:57:24] Art Bell:  
-Oh, I'm okay. Yeah, good.
+Oh, I'm okay. Yeah.
+
+[00:57:26] Lee Hazlewood:  
+Good.
+
+[00:57:26] Art Bell:  
+So that-
 
 [00:57:26] Lee Hazlewood:  
 Good.
 
 [00:57:27] Art Bell:  
-That's a one second here.
+That's-
 
-[00:57:29] Lee Hazlewood:  
-Good morning, Mark.
+[00:57:27] Lee Hazlewood:  
+One second here. Good morning, Mark.
 
 [00:57:30] Mark Hazlewood:  
 How you doing, Dad?
@@ -1085,22 +1091,37 @@ That's right.
 everybody's named Debbie. I wasn't really hunting for names when they were born, but anyway. And so Phaedra exists. She's an exact copy of Samantha, and oh boy, she's something.
 
 [01:02:00] Art Bell:  
-Well, bless your heart. Thanks for coming on.
+Lee, bless your heart. Thanks for coming on.
 
 [01:02:02] Lee Hazlewood:  
-Thank you,
+Thank you.
 
 [01:02:03] Art Bell:  
-And thanks for answering those very important questions. All right. Good night. Oh God. All right, bye. All right. So there was your dad, Mark.
+And thanks for answering those very important questions.
 
-[01:02:12] Art Bell:  
-Well, so you hear him? Well, you know, when we named Mark, we weren't thinking about any special names. We just sort of slapped them down.
+[01:02:05] Lee Hazlewood:  
+All right.
+
+[01:02:06] Art Bell:  
+Good night.
+
+[01:02:07] Lee Hazlewood:  
+Oh God.
+
+[01:02:08] Art Bell:  
+All right, bye. All right. So there was your dad, Mark. Well, so you hear him? "Well, you know, when we named Mark, we weren't thinking about any special names. We just sort of slapped them down."
 
 [01:02:19] Mark Hazlewood:  
 Well, that's about it. I mean, everybody that's named Bill or John or Mark in school always had another one of the same name.
 
 [01:02:27] Art Bell:  
-But Phaedra, that's awesome. Yeah, that's what you're talking about here. You know, it would be so easy to dismiss, and a lot of people do. They say, "Oh, you know, utter baloney." The problem I have with easily dismissing this is that we keep finding these ruins, like off the coast of Cuba, buildings, highways, pyramidal shapes. Now, off the coast of India, all over the world, we're beginning to find these things that would indicate that they were here and then gone, and unfortunately, the timelines work out just about right for it being something that comes round about every this often.
+But Phaedra, that's awesome.
+
+[01:02:29] Mark Hazlewood:  
+Yeah.
+
+[01:02:30] Art Bell:  
+That's what you're talking about here. You know, it would be so easy to dismiss, and a lot of people do. They say, "Oh, you know, utter baloney." The problem I have with easily dismissing this is that we keep finding these ruins, like off the coast of Cuba, buildings, highways, pyramidal shapes. Now, off the coast of India, all over the world, we're beginning to find these things that would indicate that they were here and then gone, and unfortunately, the timelines work out just about right for it being something that comes round about every this often.
 
 [01:03:14] Mark Hazlewood:  
 Yeah, there's plenty of ecological, archaeological
@@ -1535,10 +1556,16 @@ Where are you, sir?
 Oh, this is I'm Jamie from La Quinta.
 
 [01:37:59] Art Bell:  
-La Quinta.
+La Quinta. All right.
 
 [01:38:00] Caller 1 (Jamie):  
-La Quinta, California. All right. Yeah, I heard about this back in 1994. This is when I first heard about this Planet X thing.
+La Quinta, California.
+
+[01:38:01] Art Bell:  
+All right.
+
+[01:38:03] Caller 1 (Jamie):  
+Yeah, I heard about this back in 1994. This is when I first heard about this Planet X thing.
 
 [01:38:10] Mark Hazlewood:  
 Where from?
@@ -1973,10 +2000,10 @@ I agree and I disagree. In other words, I believe absolutely what he says indivi
 So then, in some substance, you disagree with that caller.
 
 [02:03:11] Mark Hazlewood:  
-Like I said, I agree. He thought he
+Like I said, I agree and disagree with him.
 
-[02:03:14] Art Bell:  
-Yes, but you're saying it's kind of a cop out in a way. You're saying yeah, sure, you can avoid it individually because you can conclude it's real and get to a safe place. He was saying the planetary mechanics would actually change and it would never happen. So that's a point of fairly significant disagreement.
+[02:03:13] Art Bell:  
+He thought he- Yes, but you're saying it's kind of a cop out in a way. You're saying yeah, sure, you can avoid it individually because you can conclude it's real and get to a safe place. He was saying the planetary mechanics would actually change and it would never happen. So that's a point of fairly significant disagreement.
 
 [02:03:32] Mark Hazlewood:  
 Right. That is true. But it all boils down to the individual. I mean, if you change your consciousness and perhaps don't even prepare, there's a greater chance you'll get lucky, and while the majority perish around you, you are still there. You, in some way or fashion,
@@ -2105,7 +2132,13 @@ Yeah, I suppose so.
 So, just as a reference, chapter 18, page 198 of The Coming Global Superstorm says just that.
 
 [02:08:53] Art Bell:  
-Well, well, you know, here's an interesting moment for us, Mark. There are those who accuse you of stealing their ideas or their work. That's one of the criticisms that comes at you, right? This is correct. And but you know, I just I can't figure out really whose work you're stealing because Zecharia Sitchin said the same stuff. The Hopi elders have said the same stuff. There are all kinds of groups out there that are saying this kind of stuff, and so I don't exactly get it. It's like whose material is this really? It's all kinds of people's material, right?
+Well, well, you know, here's an interesting moment for us, Mark. There are those who accuse you of stealing their ideas or their work. That's one of the criticisms that comes at you, right?
+
+[02:09:13] Mark Hazlewood:  
+This is correct.
+
+[02:09:14] Art Bell:  
+And but you know, I just I can't figure out really whose work you're stealing because Zecharia Sitchin said the same stuff. The Hopi elders have said the same stuff. There are all kinds of groups out there that are saying this kind of stuff, and so I don't exactly get it. It's like whose material is this really? It's all kinds of people's material, right?
 
 [02:09:46] Mark Hazlewood:  
 I reference over 50 people in my book, and I point a hundred different directions to spread the blame of this. I mean, it's coming. These ideas are coming from our collective consciousness into the most sensitive people, the intuitive and scientists, and people who have you know secretive ancient texts like within the Vatican, et cetera. I mean, this is.
@@ -2153,7 +2186,19 @@ All right. Listen, hold on. We'll be right back, and we'll take more calls.
 Boy, everything these days just scares the hell out of you, doesn't it? This included. Okay, Mark, here you are once again. You ready?
 
 [02:20:39] Mark Hazlewood:  
-You know, just to follow up on your "Can you imagine being a trucker?" Yeah. I'm sitting here with two men and my son. They just came over to support me. They're truckers. Huh. One is 280 pounds. One is 320 pounds.
+You know, just to follow up on your "Can you imagine being a trucker?"
+
+[02:20:46] Art Bell:  
+Yeah.
+
+[02:20:47] Mark Hazlewood:  
+I'm sitting here with two men and my son. They just came over to support me. They're truckers.
+
+[02:20:54] Art Bell:  
+Huh.
+
+[02:20:55] Mark Hazlewood:  
+One is 280 pounds. One is 320 pounds.
 
 [02:20:58] Art Bell:  
 Well, then they know exactly what I just said.
@@ -2365,11 +2410,8 @@ Here's another thing to chew on, Mark. Did you know that NASA recently proposed 
 [02:34:31] Mark Hazlewood:  
 Oh, I remember that.
 
-[02:34:33] Caller 13:  
-This is a serious proposal,
-
-[02:34:34] Art Bell:  
-And I gathered it all back together last night. I remembered when somebody fast blasted me that a large body of some sort, something really, it would have to be something really big, would be directed near the Earth, just very close, maybe a brush with the Earth's atmosphere, that close. Something that would knock the Earth out of its present orbit, take it a little further away from the sun. It would have to be most carefully engineered, lest you make a mistake and you know knock us like a pool cue onto the other side of the room. But just nudge our orbit away so that we don't all fry from the global warming that they see coming, and then when things got better, the plan would be to bring another monster, something or another, close to Earth and knock us back where we're supposed to be. Now the average person could say, I see a few holes in this idea. Even the average guy could say that, but it's an honest to God plan that NASA has.
+[02:34:33] Art Bell:  
+This is a serious proposal, and I gathered it all back together last night. I remembered when somebody fast blasted me that a large body of some sort, something really, it would have to be something really big, would be directed near the Earth, just very close, maybe a brush with the Earth's atmosphere, that close. Something that would knock the Earth out of its present orbit, take it a little further away from the sun. It would have to be most carefully engineered, lest you make a mistake and you know knock us like a pool cue onto the other side of the room. But just nudge our orbit away so that we don't all fry from the global warming that they see coming, and then when things got better, the plan would be to bring another monster, something or another, close to Earth and knock us back where we're supposed to be. Now the average person could say, I see a few holes in this idea. Even the average guy could say that, but it's an honest to God plan that NASA has.
 
 [02:35:37] Caller 13:  
 My idea is, why would they even be considering something like that?

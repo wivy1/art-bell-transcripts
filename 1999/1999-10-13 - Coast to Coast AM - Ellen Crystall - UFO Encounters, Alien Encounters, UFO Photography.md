@@ -1349,7 +1349,13 @@ But what in the around? Let's see. 1980, I started in Pine Bush. The ships actua
 You don't think it's because you yelled at them?
 
 [01:38:32] Ellen Crystall:  
-No, I didn't yell at them at that point. Took me a few years to get up the nerve to yell at them. In 1984, the ships actually returned full force to Pine Bush, and Harry at that time had moved to Florida, so he wasn't even around. So I thought, I don't want to see the stuff myself. I don't want. I was living in New Jersey. I don't want to drive every night myself. So why don't I put an ad in the paper and advertise? But you know, if anybody wants to see UFOs in Lower New York State, they can get in touch with me.
+No, I didn't yell at them at that point.
+
+[01:38:34] Art Bell:  
+Oh, I see. All right.
+
+[01:38:36] Ellen Crystall:  
+Took me a few years to get up the nerve to yell at them. In 1984, the ships actually returned full force to Pine Bush, and Harry at that time had moved to Florida, so he wasn't even around. So I thought, I don't want to see the stuff myself. I don't want. I was living in New Jersey. I don't want to drive every night myself. So why don't I put an ad in the paper and advertise? But you know, if anybody wants to see UFOs in Lower New York State, they can get in touch with me.
 
 [01:39:06] Art Bell:  
 So, in other words, you actually began to conduct tours.
@@ -2752,6 +2758,9 @@ Uh-huh.
 
 [03:07:30] Caller 8 (Al):  
 And what I learned from listening to your program, Art, was that in the orbits of the Starchild, there were very few bumpsies that which you normally would expect to see the extraocular muscles attached. And what I read in the New Orleans newspaper about the Starchild, and from what I heard in your program, the type of eye that Ellen is describing, is the type of eye you would expect to see on an anatomically complete Starchild, if the osteological information is correct.
+
+[03:07:58] Art Bell:  
+All right.
 
 [03:07:58] Ellen Crystall:  
 What's a Starchild?

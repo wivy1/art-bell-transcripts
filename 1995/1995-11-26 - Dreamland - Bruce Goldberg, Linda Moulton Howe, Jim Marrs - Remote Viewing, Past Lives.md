@@ -806,10 +806,31 @@ Let me say the problem here. You know, I'm asked this a lot. You can imagine eve
 All right, then let's keep it out of the capitalistic, materialistic realm for a second and stay with Fritz's question. Okay. In other words, give us a good headline in the next six months, year, somewhere.
 
 [01:06:33] Bruce Goldberg:  
-I don't, I don't do that because I, I, I'm sort of like when you asked earlier, Linda, how about no private research with, with, out of, about remote viewing, as they call it. I don't do research. I do clinical things when a patient of mine tells me, doctor, and I'm really concerned about whether she's going to meet Mr. Right, or whether she's going to get fired from her job, or whether her kid's going to get tuberculosis. That's what I do in progressives. I don't say, oh, by the way, can we forget about your personal problems while you come home? No, I understand. Let's let's read off what's going to happen in the L.A.
+I don't, I don't do that because I, I, I'm sort of like when you asked earlier, Linda, how about no private research with, with, out of, about remote viewing, as they call it. I don't do research. I do clinical things when a patient of mine tells me, doctor, and I'm really concerned about whether she's going to meet Mr. Right, or whether she's going to get fired from her job, or whether her kid's going to get tuberculosis.
+
+[01:06:50] Art Bell:  
+All right.
+
+[01:06:50] Bruce Goldberg:  
+That's what I do in progressions. I don't say, oh, by the way, can we forget about your personal problems while you come home?
+
+[01:06:54] Art Bell:  
+No, I understand.
+
+[01:06:55] Bruce Goldberg:  
+Let's read off what's going to happen in the L.A.
+
+[01:06:57] Art Bell:  
+Okay.
+
+[01:06:57] Bruce Goldberg:  
+Times next week.
+
+[01:06:58] Art Bell:  
+All right.
 
 [01:06:58] Bruce Goldberg:  
-Times next week. See, I don't do that.
+See, I don't do that to begin with.
 
 [01:06:59] Art Bell:  
 That makes sense. Yeah, you're helping people at a personal.
@@ -1345,7 +1366,7 @@ Very good. There's also an NBC movie for television on UFOs on Monday night, by 
 Boy, I'll tell you, that's it. Brings another good question, Doctor. Whether it's your field, or ufology, or whatever it is, we are being now. I've been doing this show for years, or a show like it, but we're being all of a sudden inundated.
 
 [01:37:21] Bruce Goldberg:  
-Yeah. As a matter of fact, it's- well, of course, you know, the media mentality is if it's hot, just keep doing it until it dies out. But I wrote you in that little fax I sent you earlier that I did a taping for the Gabrielle National Talk Show, yes, talk show, and the topic was angels, and they had me on because I also am an expert in that. And it'll be aired a couple of weeks in which I'll be talking about some of my patient cases who had angelic experiences in dreams, and they actually manifested to it. In one case, a woman saved her mother's life by using the information that her angels gave her. But going back to the question, which is a very good one, in reality, what that person is saying is exactly what I'm saying, as well as what quantum physics says, is that there is no certainty out there. Your mind does create reality. The thoughts, our thoughts, are electromagnetic radiation. That is the wavelength of what we call the soul or spirit is like a TV or radio signal. That's what electromagnetic radiation is. And in fact, as I gave you the example before about the friction experiment. If you don't observe it, it doesn't exist. That's what we're saying. So when patients come to see me here in Los Angeles, what I do is I help them lay out, or I ask them the right questions in trance to have them lay out their future alternatives, and then they can choose and be programmed for their ideal options. So if your life is miserable now, and a lot of listeners out there will fit to this category, where there are a lot of things going on in their lives that are not happy, it doesn't mean that you are you have to suffer in this state for the rest of this lifetime or for eternity. You simply have to get your act together by accessing your higher self, perceiving the other options out there, retraining your mind so that instead of thinking about your cup being half full or not a drop in it, your cup is overflowing, so to speak, and that's the empowerment and the and that's why I always go against the gloom and doomers, whether it be in economics and politics or in the metaphysical field, because what they're doing is sending out the energy that says, "Hey, guys, life sucks and then you die," and I got a real problem with that.
+Yeah. As a matter of fact, it's- well, of course, you know, the media mentality is if it's hot, just keep doing it until it dies out. But I wrote you in that little fax I sent you earlier that I did a taping for the Gabrielle National Talk Show, yes, talk show, and the topic was angels, and they had me on because I also am an expert in that. And it'll be aired a couple of weeks in which I'll be talking about some of my patient cases who had angelic experiences in dreams, and they actually manifested to it. In one case, a woman saved her mother's life by using the information that her angels gave her. But going back to the question, which is a very good one, in reality, what that person is saying is exactly what I'm saying, as well as what quantum physics says, is that there is no certainty out there. Your mind does create reality. The thoughts, our thoughts, are electromagnetic radiation. That is the wavelength of what we call the soul or spirit is like a TV or radio signal. That's what electromagnetic radiation is. And in fact, as I gave you the example before about the friction experiment. If you don't observe it, it doesn't exist. That's what we're saying. So when patients come to see me here in Los Angeles, what I do is I help them lay out, or I ask them the right questions in trance to have them lay out their future alternatives, and then they can choose and be programmed for their ideal options. So if your life is miserable now, and a lot of listeners out there will fit to this category, where there are a lot of things going on in their lives that are not happy, it doesn't mean that you are you have to suffer in this state for the rest of this lifetime or for eternity. You simply have to get your act together by accessing your higher self, perceiving the other options out there, retraining your mind so that instead of thinking about your cup being half full or not a drop in it, your cup is overflowing, so to speak, and that's the empowerment and the optimism, and that's why I always go against the gloom and doomers, whether it be in economics and politics or in the metaphysical field, because what they're doing is sending out the energy that says, "Hey, guys, life sucks and then you die," and I got a real problem with that.
 
 [01:39:14] Art Bell:  
 Well, so yeah, but if enough people think life sucks, then you die. That could become reality

@@ -1751,7 +1751,7 @@ Yeah.
 You know, there are these great secret chambers that man that you talked about, Malachi Martin, mentioned, that are beneath. Secrets are held and kept for generation after generation after generation. Now, that doesn't sound too open to me.
 
 [01:42:07] Caller 17 (Joe):  
-Well,
+Well, I don't know.
 
 [01:42:08] Art Bell:  
 Just casually looking at it, I mean, they're kept secrets, sir.

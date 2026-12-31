@@ -1034,7 +1034,7 @@ The answer is yes. But more than likely, there are. The way it breaks down is th
 These dimensions would be immediately below the physical?
 
 [02:11:08] Gordon-Michael Scallion:  
-The it'd be if we will below or above. I guess you need a relative point, but let's just
+The it'd be if we will below or above. I guess you need a relative point, but let's just say that-
 
 [02:11:15] Art Bell:  
 Immediately adjacent to.

@@ -1208,10 +1208,10 @@ So in other words, Bill Gates would be president.
 Well, whoever they've got in there that's sitting at that polished desk, he's not president now. But in the event that the president and the vice president,
 
 [01:14:39] Art Bell:  
-Everybody dies,
+And everybody dies. Then he would-
 
-[01:14:40] Philip Hoag:  
-Then in the constitutional succession is, you know, whoever's sitting in that chair is going to take over command and make decisions.
+[01:14:41] Philip Hoag:  
+In the constitutional succession is, you know, whoever's sitting in that chair is going to take over command and make decisions.
 
 [01:14:46] Art Bell:  
 Boy, what must that be like? I mean, Mount Weather is gigantic, right?

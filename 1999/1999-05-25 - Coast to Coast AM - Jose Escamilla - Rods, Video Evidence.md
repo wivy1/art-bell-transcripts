@@ -268,10 +268,16 @@ Okay, John Bro developed a technique where you shoot into the sun and you hide t
 Yes.
 
 [00:19:05] Jose Escamilla:  
-And these guys have been working closely with them for the last few years, and I was with them. And I swear to God, Art, one of the shots that I sent you that the people are going to see is a rod that comes from inside the apartment where we were at, which was Adrian's apartment, and it's a translucent thing, and then it just zips by in two frames, and then I zoom into the lower right corner, and then you can see the little undulation membrane thing, you know, it's illuminated by the sun, and these guys have captured some of the most incredible footage. We're producing, we're co-producing a couple of videos. I'm doing Rods Three, which is going to include a lot of their footage and some of the newer stuff from Mexicali, Mexico, which you know the little mariachi dude and the other little kids that are - have rods flying by. But we're also doing a video called Sky Monsters, which was a title.
+And these guys have been working closely with them for the last few years, and I was with them. And I swear to God, Art, one of the shots that I sent you that the people are going to see is a rod that comes from inside the apartment where we were at, which was Adrian's apartment, and it's a translucent thing, and then it just zips by in two frames, and then I zoom into the lower right corner, and then you can see the little undulation membrane thing, you know, it's illuminated by the sun, and these guys have captured some of the most incredible footage. We're producing, we're co-producing a couple of videos. I'm doing Rods Three, which is going to include a lot of their footage and some of the newer stuff from Mexicali, Mexico, which you know the little mariachi dude and the other little kids that are - have rods flying by. But we're also doing a video called Sky Monsters, which was a title that -
 
 [00:19:56] Art Bell:  
-Sky Monsters. That's a great title.
+Sky Monsters.
+
+[00:19:57] Jose Escamilla:  
+Sky Monsters.
+
+[00:19:58] Art Bell:  
+That's a great title.
 
 [00:19:59] Jose Escamilla:  
 The Invisible Invasion, and these guys have not only captured rods, but they've also captured amoeba-looking craft. They've captured typical UFO stuff.
@@ -1093,7 +1099,13 @@ And yeah, I have several things. One, first off, I'd like to give my thanks to y
 Yes, sir. Have you seen the video?
 
 [01:09:18] Caller 3 (Jonathan):  
-Yes, I have, and it's a really great video. And I had a couple questions for - hold them real quick. Let's see. One was, it seems like a lot of them move pretty fast, and a lot of times you have to slow the video down to really get a good look at, you know, what they are and stuff. And I was wondering if you'd be able to seeing them, like in real life or something, if you'd be able to distinguish that they were actually rods and not just a regular - like -
+Yes, I have, and it's a really great video. And I had a couple questions for -
+
+[01:09:26] Art Bell:  
+Jose.
+
+[01:09:26] Caller 3 (Jonathan):  
+For him real quick. Let's see. One was, it seems like a lot of them move pretty fast, and a lot of times you have to slow the video down to really get a good look at, you know, what they are and stuff. And I was wondering if you'd be able to seeing them, like in real life or something, if you'd be able to distinguish that they were actually rods and not just a regular - like -
 
 [01:09:54] Art Bell:  
 Okay, I think the answer to that is yes, but you'll be able to see them after the video.

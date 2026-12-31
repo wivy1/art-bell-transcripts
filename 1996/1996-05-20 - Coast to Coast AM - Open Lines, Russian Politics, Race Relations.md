@@ -811,7 +811,7 @@ Who knows? Let's see. But I mean, the I guess the gist of this book was discussi
 And
 
 [01:01:19] Caller 13:  
-You know, 60 billion rubles a year just for environmental abuse. And you know, it goes on and on and on. about Chernobyl, and I don't know if you knew this or not, but you remember the pictures on TV. You see the, you know, you saw the people in the suits going in and out, and the foreign minister that was in charge of, or the scientific supervisor for that site, stated that every one of them are dead now that you saw on TV between five and seven thousand, and anyone that was exposed more than a half an hour to that radiation at the site is now dead.
+You know, 60 billion rubles a year just for environmental abuse. And you know, it goes on and on and on. Goes on about Chernobyl, and I don't know if you knew this or not, but you remember the pictures on TV. You see the, you know, you saw the people in the suits going in and out, and the foreign minister that was in charge of, or the scientific supervisor for that site, stated that every one of them are dead now that you saw on TV between five and seven thousand, and anyone that was exposed more than a half an hour to that radiation at the site is now dead.
 
 [01:02:04] Art Bell:  
 Well, I heard that, but I also heard that those who were exposed in a wider way, while there has been an increase in some kinds of cancer, mainly in children, that they have not had the kind of cancer rates they thought or expected or should have had as a result of that kind of contamination. But nationwide, I mean, forget Chernobyl. The real contamination is occurring because of pollution. So serious, so serious that 40% of the children are born with birth defects. Can you imagine that? In areas of industrial pollution, 40%, mostly mental defects. Their population is dying. Their country is dying. One woman said, "It is democracy. It's killing us." So what do you think they'll do next month when they have the elections? West of the Rockies, you're on the air. Good morning.
@@ -1816,7 +1816,13 @@ Are you part Irish?
 I'm a European American.
 
 [01:43:12] Caller 26 (Paul):  
-European American. Okay. So what gives you the right to say what you're going in my country?
+European American. Okay.
+
+[01:43:13] Caller 25 (Jim):  
+You know, several mixtures.
+
+[01:43:14] Caller 26 (Paul):  
+So what gives you the right to say what should go on in my country?
 
 [01:43:19] Caller 25 (Jim):  
 Well, I don't understand your point.

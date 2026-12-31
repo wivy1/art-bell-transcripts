@@ -391,17 +391,23 @@ No, it was not commercial. I was able to resolve it with the binoculars, and it 
 [00:29:47] Caller 4:  
 Okay, so it was small, but you know, what I seen this morning was, you know, I was having trouble with the sun where I was catching. If you know where the second set of aerials is up on Black Mountain,
 
-[00:29:58] Art Bell:  
-I do. It's-
+[00:29:59] Art Bell:  
+I do.
 
-[00:29:58] Caller 4:  
-The ones that would be west toward you, toward Potosi. Yeah,
+[00:29:59] Caller 4:  
+It's the ones that would be west toward you, toward Potosi.
 
-[00:30:01] Art Bell:  
-I've been there.
+[00:30:02] Art Bell:  
+Yeah, I've been there.
 
-[00:30:02] Caller 4:  
-Okay, you've been there. Yeah, probably so. So, but yeah, I saw what you seen, but what I saw was really it was more a flat, gray, kind of silver look.
+[00:30:03] Caller 4:  
+Okay, you've been there.
+
+[00:30:04] Art Bell:  
+Yeah.
+
+[00:30:04] Caller 4:  
+Yeah, probably so. So, but yeah, I saw what you seen, but what I saw was really it was more a flat, gray, kind of silver look.
 
 [00:30:16] Art Bell:  
 Yeah, well, it did look silver.

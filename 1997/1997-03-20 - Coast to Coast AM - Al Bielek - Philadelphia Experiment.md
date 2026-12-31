@@ -424,10 +424,10 @@ Okay.
 I don't even know the name of the ship. In fact, I don't know if we ever were told what the name of the ship was. But see, at that point, I had become part of the experiment. I had become part of it in January 1940. This test was actually in September 1940. And of course, when I was part of that experiment, I was dead. I was not Al Bielek. It was my original family name, Edward Cameron, because I had been born as Edward Cameron on the 4th of August 1916, and brother Duncan in May of 1917.
 
 [00:26:15] Art Bell:  
-All right. So you worked on that project then, from January through September, when they did the experiment of 1940.
+All right. So you worked on that project then, from January through September, when they did the experiment of 1940, and-
 
 [00:26:23] Al Bielek:  
-And we continued working after that.
+Yes, and we continued working after that.
 
 [00:26:25] Art Bell:  
 What were you doing? Were you a labor person, setting up coils, building things, or what were you doing?

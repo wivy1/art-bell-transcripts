@@ -491,7 +491,19 @@ Yes, sir. Thank you. Anyway, my you know, first question was that I was wonderin
 Well, let me tell you. By by, I'm in regular contact with Richard C. Hoagland. He's a fellow researcher and has become a friend over the last couple of years, and I'm a great admirer of Richard's work. I think that Richard C. Hoagland has done incredibly important and courageous work against an enormous amount of opposition in drawing attention to these extraordinary anomalies on the surface of Mars and to certain anomalies on the Moon and to anomalies concerning our exploration of those worlds. And by FedEx this morning, I received an amazing package of material from Richard C. Hoagland concerning star alignments over the key landing sites on the Moon and at the time of the orbital mission to Mars. I think it would be I can highly recommend. I'm not going to reveal what these computer printouts show me because this is Richard C. Hoagland's work and it's his research and I think that Richard himself should talk about this. But what I can tell you is that it suggests a stunning series of links, not only in terms of the physical appearance of the monuments, but also in terms of astronomical alignments and in terms of the very secretive exploration of these worlds by our organisations here in the United States, by our scientists. A stunning series of alignments and connections have been shown to me in these computer printouts that Richard C. Hoagland has prepared. I am more and more convinced that there is something very, very peculiar going on, and that there is indeed a terrestrial connection, as Richard puts it, between with the these anomalous structures on Mars. The material that I'm looking at is quite stunning, and I hope that, Art, that you'll have Richard on to talk about this at some point.
 
 [01:07:04] Art Bell:  
-Of course, he wanted me to have you on; almost demanded it, and it's well that I did. And I should tell you, since I had you on, last I have Professor Stanley McDaniel on, and the professor revealed new studies which are showing that in some cases the odds of the structures on Mars being anything but, in other words, being some sort of normal formation, the odds against that are literally now millions, millions.
+Of course, he wanted me to have you on; almost demanded it, and it's well that I did. And I should tell you, since I had you on, last I have Professor Stanley McDaniel on, and the professor revealed new studies which are showing that in some cases the odds of the structures on Mars being anything but, in other words, being some sort of normal formation-
+
+[01:07:37] Graham Hancock:  
+Mm.
+
+[01:07:38] Art Bell:  
+The odds against that are literally now millions-
+
+[01:07:41] Graham Hancock:  
+Yes.
+
+[01:07:41] Art Bell:  
+Millions to one.
 
 [01:07:42] Graham Hancock:  
 Well, I would agree with him. And looking at the star maps that are presently in front of me, concerning the locations of those structures and concerning the landing sites for the moon missions as well, I think that we're looking at something quite extraordinary here. And I think it's very, very urgent that this work be taken further. I everything suggests to me that there is a connection between the structures on Mars and the structures at Giza in Egypt, and that this connection is deep and mysterious, and that there are people today in America, the powers that be who have financed the space exploration and who have kept large aspects of this secret from the public who are aware of this.

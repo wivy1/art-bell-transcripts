@@ -488,7 +488,13 @@ Yeah, I understand that. I support defend the constitution because I was in the 
 Or whatever,
 
 [00:40:58] Caller 6 (Jason):  
-And obey orders from time to time as may be given. That's an oath that we take.
+And obey orders from time to time as may be given.
+
+[00:41:01] Art Bell:  
+Lawful order, yeah.
+
+[00:41:02] Caller 6 (Jason):  
+That's an oath that we take.
 
 [00:41:03] Art Bell:  
 So, okay, goodbye, court martial. You asked my opinion. They joined the service. They held their hand up. They don't want to do what they're ordered to do. Then goodbye.
@@ -1687,7 +1693,7 @@ Yeah, but you know, we've been talking about you know the way things go. I've tu
 Let's-
 
 [01:49:00] Caller 23:  
-Get 'em to key in, talk about some of the things. By the way, your Dreamland on nanotechnology is rockin' my world, and everyone else is like you know.
+Get 'em to key in, talk about some of the things. By the way, your Dreamland on nanotechnology is rockin' my world, and everyone else's that I, you know, talk to.
 
 [01:49:07] Art Bell:  
 Well, in February, we're going to come out with a big issue of the newsletter devoted to nanotechnology and a lot of photographs.
@@ -2299,10 +2305,10 @@ Considering our present moral code, all of the moral handwringing and hypocrisy,
 No, I'm referring to it's not the government's job to be into death any more than it is into a lot of the rest of our personal lives. People want to do themselves in. There's a multitude ways to do that. You don't need the government help.
 
 [02:12:51] Caller 29 (Carl):  
-Well, since the government is
+Mm-hmm. Mm-hmm. Well, since the government is, uh, into-
 
 [02:12:54] Art Bell:  
-Why hold it, hold it, hold it. Wait, why would you want to go to a euthanasia clinic?
+Why- wai- hold it, hold it, hold it. Wait, why would you want to go to a euthanasia clinic?
 
 [02:13:00] Caller 29 (Carl):  
 Well, you know, one thing I've always remembered since about 1975. You might recall the movie Soylent Green.
@@ -3070,10 +3076,10 @@ When was that?
 I was there from '84 to '88.
 
 [02:40:03] Art Bell:  
-'84 to '88. Just showing Charlie's Angels. Well, all right, sir. Thank you very much. All
+'84 to '88. Just showing Charlie's Angels. Well, all right, sir. Thank you very much.
 
 [02:40:08] Caller 36 (Chris):  
-Righty.
+All righty.
 
 [02:40:09] Art Bell:  
 Take care. No, I'm not going to do it. And I really, really, really hate turning these things down all the time. You know, makes me feel like a poop. But I have learned that. I have learned that I don't like TV, and I don't like going out and doing shows in front of audiences and that kind of thing. It's just it's a quirk of mine, and I am best when I am in my own element. I am best when I am not thinking, for example, about a big audience out there. You know, I don't do that, even though I know there's a lot of radio stations and millions of people. I block it out, and it's sort of like I talk to you one at one at a time, or like I'm talking to one person. But when the reality, it's like I went on vacation. I was talking to somebody about this yesterday. I went on vacation to Mazatlan. When I did, I went down to LAX. When I flew into LAX, and I looked out the airplane window down at Los Angeles below me. It totally freaked me out. I said, "I'm on the air there." Oh man, how do I do it? And it freaked me out. And then at LAX, I had a lot of time. You know, you always have time at LAX, unfortunately. So I went out, you know, and smoked my cigarette, sitting in front of LAX, and I was watching the people. They were running, most of them, and moving very fast. And I just sat there quietly next to the ashtray, exiled from those inside because I wanted to smoke and I didn't want to go to their glass enclosure, stupid glass enclosure. So I watched, and there were millions of people, and I sat there and I thought, how do I do it? You know, if I had to really see these people, I couldn't do it. And so when I'm in front of an audience, or I realize, or I begin to think about the size of the audience, it totally screws me up. And it doesn't take much. And a camera in here, that'd do it. Screw me up totally. So I don't do it. I just sort of live within my world and my own little zone of comfort here, and try not to think about it all. And then it works. And if I think about it or over intellectualize it, which is something I tend to do, it it gets me, bites me right in the butt. First-time caller line, you're on the air.

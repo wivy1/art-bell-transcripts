@@ -145,7 +145,13 @@ I bet they are.
 Yeah, for exactly the same reasons. So we do guarantee confidentiality, but we will also give the people who initially contact us a full report. And given the fact that they give us permission, we will publish that report too for the benefit of the public, and we will publish it on our website also.
 
 [00:17:58] Art Bell:  
-What may I ask? Maybe you cannot totally answer, but I can try. What made NIDS decide to jump in this heavily? I mean, this is really a heavy commitment. We're talking big bucks here and big facilities, and just a giant commitment. Why? Why? In other words, why the sudden shift from the very private-you know, secret is the wrong word-confidential investigations that have been going on to a more public stance like this?
+What may I ask? Maybe you cannot totally answer, but I can try. What made NIDS decide to jump in this heavily? I mean, this is really a heavy commitment. We're talking big bucks here and big facilities, and just a giant commitment. Why?
+
+[00:18:17] Colm Kelleher:  
+Definitely.
+
+[00:18:18] Art Bell:  
+Why? In other words, why the sudden shift from the very private-you know, secret is the wrong word-confidential investigations that have been going on to a more public stance like this?
 
 [00:18:30] Colm Kelleher:  
 Well, we've come to the situation after three years or three and a half years of working at a low level, under the radar, so to speak. We've been accumulating a lot of data in the different areas that we're interested in, and we feel we're now at the stage where we have a certain level of expertise and experience, where we could apply that experience to a much broader menu of cases, and that's exactly what we're intending to do. Because part of obviously our mission is not only research but also public education and public information. So there's a two-edged sword here. We're doing the research, but we're also interested in interacting with the public.
@@ -2266,7 +2272,7 @@ Do you remember what he called it?
 It was a. Well, he called it a fungus, and that's exactly what it is. And you know, whether you believe it or not, I've had I don't know how many legitimate wire reports of a new fungus on the African continent, that has reemerged, they're saying anyway. The scientists are saying it has reemerged. That at one time killed two-thirds of all the crops in Africa.
 
 [02:55:46] Caller 15 (Robert):  
-Okay, because
+Mm-hmm. Okay, because, uh-
 
 [02:55:48] Art Bell:  
 I'm not saying that's Dames's fungus, but there is a fungus there.

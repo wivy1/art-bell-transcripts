@@ -1141,7 +1141,7 @@ Yeah, that's true.
 All right, I appreciate the call, sir. Thank you. That's not good. That's not good. I know the exact smell he's talking about, and I'm sure you do too. You've smelled burned hair, haven't you? It's awful. But to have your hair self-ignite- that's a really strong sign. Wildcard line, you're on the air.
 
 [01:10:04] Caller 14 (Andy):  
-Hi, Art. This is Andy from Margate, Florida.
+Hi, Art. This is Andy from Largo, Florida.
 
 [01:10:06] Art Bell:  
 Hello, Andy.

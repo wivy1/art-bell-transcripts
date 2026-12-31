@@ -656,10 +656,16 @@ Well. Once again, these are hypothetical questions that that are really tough to
 Sure. Sure. In other words, if they have the ability to control our thoughts, control our actions, then they could either, I suppose, propel us towards something awful. Although one cannot imagine what earthly reason they would have for doing that, I would think that they would propel us toward. Gee, I don't know. Their own, whatever their goals are.
 
 [01:20:45] David Jacobs:  
-Yeah, it's also certainly possible that as second class species, we would be living under the control of these aliens, and not our own governments anymore. That that control would shift. But who knows? I do not understand, and I don't really know what the change is either. And I it's something that that so many people have talked to me about. Nobody knows. The change could be that the change of ownership of the planet.
+Yeah, it's also certainly possible that as second class species, we would be living under the control of these aliens, and not our own governments anymore. That that control would shift. But who knows? I do not understand, and I don't really know what the change is either. And I it's something that that so many people have talked to me about. Nobody knows. The change could be that, the change of ownership of the planet, so to speak.
 
 [01:21:18] Art Bell:  
-Yeah, yeah, exactly. The change of ownership of the planet. What better way to take over a planet than what we've been talking about tonight? You don't need the big guns. You don't need the big anything. You just slowly substitute us for them, and I refer to the hybrids until there are sufficient numbers of them to simply accomplish what they want to accomplish. Boom.
+Yeah, yeah, exactly. The change of ownership of the planet. What-
+
+[01:21:22] David Jacobs:  
+Right.
+
+[01:21:22] Art Bell:  
+better way to take over a planet than what we've been talking about tonight? You don't need the big guns. You don't need the big anything. You just slowly substitute us for them, and I refer to the hybrids until there are sufficient numbers of them to simply accomplish what they want to accomplish. Boom.
 
 [01:21:48] David Jacobs:  
 Exactly right. Now there have been disturbing things about this that I've heard for years and years, and I could never quite figure out how or why or what. But this certainly might play a part in it. People have been told sometimes that in the future you're going to have a task. In the future, you'll know when the task—you have to do the task, and they will tell them sometimes what the task is, and a lot of people have told me this off-the-wall story that they will be standing on a sidewalk while a group of angry or disturbed or confused or frightened humans are running down the street, and their job is to manage crowd control. Is to say everything is okay, everything is fine. Just keep moving in this direction.

@@ -1061,7 +1061,7 @@ Gotcha.
 Now the cruise itself. What we feel is that there are going to be a lot more hands that go in the air. That if you say to somebody, "Look, we're going to get you up and get you back safely, and in the meantime, you're going to be in a safe environment, and you're going to take a cruise around the Moon and back."
 
 [01:37:48] Art Bell:  
-Around the Moon?
+Around the Moon and back?
 
 [01:37:50] Robert Bigelow:  
 That's right.

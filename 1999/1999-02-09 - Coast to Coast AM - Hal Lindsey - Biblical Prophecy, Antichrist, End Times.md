@@ -1079,10 +1079,10 @@ So, what are they getting? Are they getting little?
 I think it's if you can't beat them, join them.
 
 [01:17:14] Art Bell:  
-Well, are they getting sort of little hints of a reality that they haven't fully grasped, but
+Well, are they getting sort of little hints of a reality that they haven't fully grasped, but isn-
 
 [01:17:21] Hal Lindsey:  
-This can quite well be true. They may
+This could quite well be true. They may-
 
 [01:17:25] Art Bell:  
 Then do they deserve to be listened to?
@@ -3320,10 +3320,10 @@ By the way, I would perform your wedding, though I don't agree with you.
 Well, I'm glad to hear that.
 
 [03:11:07] Hal Lindsey:  
-That is not something that's one of the critical issues of the Word of God. I would just say, though, that my own faith, which is based on what it says, is that man was created
+That is not something that's one of the critical issues of the Word of God. I would just say, though, that my own faith, which is based on what it says, is that man was created directly,
 
 [03:11:22] Art Bell:  
-Directly,
+Directly.
 
 [03:11:23] Hal Lindsey:  
 And that he is not the product of some evolutionary chain. And by the way, if you're going to appeal to science, then the science of DNA is heavily proving that man didn't evolve. In fact, it's making evolution smart a bit.

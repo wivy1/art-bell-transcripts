@@ -167,7 +167,13 @@ No, no, antibiotics, and they are developing resistance to certain chicken disea
 Well, I think that's a government statement, but I do know for a fact that the women with their houseplants, they were just, and they started doing it in Colombia and in Peru. You know, the word gets out. Who's got the best houseplants?
 
 [00:26:14] Art Bell:  
-Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2-foot-long rats. Wildcard line, you're on the air. Hi.
+Well-
+
+[00:26:14] Caller 2:  
+You know?
+
+[00:26:15] Art Bell:  
+Of course, and if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2-foot-long rats. Wildcard line, you're on the air. Hi.
 
 [00:26:41] Caller 3 (Tony):  
 How you doing, Art?
@@ -1106,10 +1112,22 @@ I think it's probably Iraq, Art.
 Well, you know that you know the real problem. Let's say that somebody managed to actually attack a U.S. city or a water supply or sprayed in the night or whatever they did, and we were attacked. How would we know who attacked us?
 
 [01:26:04] Edward A. Dames:  
-You'd have to depend upon intelligence agencies, including the FBI, internal intelligence. That's the only thing you could do. Of course, as remote viewers, we could track down. You can't run from or hide from this technology, from technical remote viewing. But it just takes a long time, and by the time you identify the culprits or perpetrators, they've moved, and then you only have one intelligence source that would be TRV telling you that this country over here did that. You need more than one
+You'd have to depend upon intelligence agencies, including the FBI, internal intelligence. That's the only thing you could do. Of course, as remote viewers, we could track down. You can't run from or hide from this technology, from technical remote viewing. But it just takes a long time, and by the time you identify the culprits or perpetrators, they've moved, and then you only have one intelligence source that would be TRV telling you that this country over here did that.
+
+[01:26:40] Art Bell:  
+Technical remote view-
+
+[01:26:40] Edward A. Dames:  
+You need more than one.
 
 [01:26:41] Art Bell:  
-Technical remote viewing. That's what you call it. All right, Dear Art and Ed, this is from Tom in Fort Wayne, Indiana. I'd like to know if remote viewing was used during the Gulf War. Answer is I can answer that. Yes. In particular, he says though, I heard rumors that remote viewing was used to target a bunker that was thought to be a command and control center, even housing Saddam himself. In fact, it turned out to be housing civilians, and of course, you'll recall the tragic results were televised by the Iraqis for all the world to see. Ed?
+Technical remote viewing. That's what you call it.
+
+[01:26:44] Edward A. Dames:  
+Mm-hmm.
+
+[01:26:44] Art Bell:  
+All right, Dear Art and Ed, this is from Tom in Fort Wayne, Indiana. I'd like to know if remote viewing was used during the Gulf War. Answer is I can answer that. Yes. In particular, he says though, I heard rumors that remote viewing was used to target a bunker that was thought to be a command and control center, even housing Saddam himself. In fact, it turned out to be housing civilians, and of course, you'll recall the tragic results were televised by the Iraqis for all the world to see. Ed?
 
 [01:27:15] Edward A. Dames:  
 No. If we target Saddam Hussein, we're going to describe the bunker that he is in at the time that we target him. Whether or not the flyboys miss their target is up to them. You know, it's up to what they do with the intelligence. We're not going to give false data or erroneous data to a targeting team.
@@ -1367,7 +1385,7 @@ Oh my God!
 And there's more. It's- it is right around the corner, Art. That's why I'm saying this. You know, I'm going to have to dig in soon, and I'll tell you what that means.
 
 [01:48:35] Art Bell:  
-I really, really, really don't like it when my own program scares me. It's been doing that lately because we have had a number of guests who have said roughly thing that that we are now, and this is true, of course. We are entering solar cycle 23, and we are in scientists now believe what's called the rapid ascension phase of solar cycle 23. We have already had a number of ejecta. We've had a number of X-class flares, which are the largest there are. And no matter what a caller argued with me yesterday, I've got several articles here from scientists that believe this is going to be the largest solar active solar cycle in recorded history. I mean, this is mainstream science that's beginning to say this, Ed.
+I really, really, really don't like it when my own program scares me. It's been doing that lately because we have had a number of guests, Ed, who have said roughly the same thing, that we are now, and this is true, of course. We are entering solar cycle 23, and we are in scientists now believe what's called the rapid ascension phase of solar cycle 23. We have already had a number of ejecta. We've had a number of X-class flares, which are the largest there are. And no matter what a caller argued with me yesterday, I've got several articles here from scientists that believe this is going to be the largest solar active solar cycle in recorded history. I mean, this is mainstream science that's beginning to say this, Ed.
 
 [01:49:26] Edward A. Dames:  
 Well, it looks like there's going to be a precursor event, and this, I'm going to talk about timelines in a minute, and a number of other things associated with this. And it is scary. It is very scary. The precursor event is going to be sort of a shot across the bow, and it's very easy to see why religious people like Malachi Martin and others talk about this in a religious sense, because it is a predictable thing in terms of the collective unconscious. In fact, people will begin massively to have dreams about these kinds of things as this huge event comes up over the horizon. But, but, uh-
@@ -1613,7 +1631,7 @@ Okay. Great.
 So, but that is why we talked about having shelters that were deep, that and this puts a whole new spin. This discontinuity puts a whole new spin on things.
 
 [02:16:42] Art Bell:  
-Here's one thing I think we should really cover. Again, Father Malachi Martin, three days of darkness. The discontinuity when you did not know what it was, Major. You said it might be a spiritual or religious event. You sort of nailed down for us tonight what the actual physical event or geophysical event is going to be. But you know what? That still doesn't really rule out the possibility of it also being same time a spiritual event, or orchestrated by what we regard as God, and again referring to this fact sent to me by the father of the 11-year-old, who said the Almighty will simply arrange clouds in the sky to read game over, the view of one who plays a lot of Nintendo. But that says it pretty clearly, and so you cannot rule out, can you, the possibility that this is that you've nailed down with remote viewing the geophysical event, but you can't rule out the fact that it's connected to what Father Malachi Martin speaks of.
+Here's one thing I think we should really cover. Again, Father Malachi Martin, three days of darkness. The discontinuity when you did not know what it was, Major. You said it might be a spiritual or religious event. You sort of nailed down for us tonight what the actual physical event or geophysical event is going to be. But you know what? That still doesn't really rule out the possibility of it also being at the same time a spiritual event, or orchestrated by what we regard as God, and again referring to this fax sent to me by the father of the 11-year-old, who said the Almighty will simply arrange clouds in the sky to read game over, the view of one who plays a lot of Nintendo. But that says it pretty clearly, and so you cannot rule out, can you, the possibility that this is that you've nailed down with remote viewing the geophysical event, but you can't rule out the fact that it's connected to what Father Malachi Martin speaks of.
 
 [02:17:51] Edward A. Dames:  
 I don't know if I'm saying I'm suggesting that there's an intelligent agency that is in it for the probably whoever planted us here in the first place.
@@ -2228,7 +2246,13 @@ Probably so. I don't know how thick, though. I think it's got to be pretty thick
 Oh, you've been thinking about that yourself.
 
 [02:57:33] Edward A. Dames:  
-Yeah, I've actually been doing some research, and lead lining is, of course, used in research in actual research researchers with radioactivity. But again, we don't know whether we're dealing with fast protons or gamma or X-rays and how much lead we need. So I don't have although I'd rather just go with in order trying to try to not to second guess or suss out the science. I'd rather just look at what the survivors are doing through time and do that.
+Yeah, I've actually been doing some research, and lead lining is, of course, used in research, in actual research-
+
+[02:57:42] Art Bell:  
+Sure it is.
+
+[02:57:42] Edward A. Dames:  
+researchers with radioactivity, so- but again, we don't know whether we're dealing with fast protons or gamma or X-rays and how much lead we need. So I don't have although I'd rather just go with in order trying to try to not to second guess or suss out the science. I'd rather just look at what the survivors are doing through time and do that.
 
 [02:58:07] Art Bell:  
 Okay.
@@ -2408,7 +2432,13 @@ It is great.
 Get them while they're down, kind of deal.
 
 [03:10:44] Edward A. Dames:  
-Well, it's there's a plan out there. Alla alienation. I mean, there's only so many of them. Let's hypothetically speak for a moment. Suppose there were just so many of them. You know. Go ahead.
+Well, it's there's a plan out there. À la "Alien Nation." I mean, there's only so many of them. Let's hypothetically speak for a moment. Suppose there were just so many of them.
+
+[03:10:54] Art Bell:  
+You know-
+
+[03:10:55] Edward A. Dames:  
+Go ahead.
 
 [03:10:56] Art Bell:  
 I'm sorry, I didn't mean to interrupt you. No, go ahead.
@@ -2462,7 +2492,19 @@ I'm in Western Massachusetts.
 Okay.
 
 [03:13:13] Caller 24:  
-I was listening to your show the other night when you had Doctor Kaku on, and yes, spoke a little bit about the class one and class two and class three type civilizations. On the doorstep. Well, we're really not even on the doorstep now. But say, for instance, you couldn't get a lead-lined room, or a bunch of car batteries, or some blankets from X-ray labs at a hospital, or something. I'm thinking maybe I don't have any business asking this question.
+I was listening to your show the other night when you had Doctor Kaku on, and-
+
+[03:13:19] Art Bell:  
+Yes.
+
+[03:13:21] Caller 24:  
+spoke a little bit about the class one and class two and class three type-
+
+[03:13:28] Art Bell:  
+Civilizations.
+
+[03:13:29] Caller 24:  
+Right. We're just getting on the doorstep. Well, we're really not even on the doorstep now. But say, for instance, you couldn't get a lead-lined room, or a bunch of car batteries, or some blankets from X-ray labs at a hospital, or something. I'm thinking maybe I don't have any business asking this question.
 
 [03:13:53] Art Bell:  
 No, it's a reasonable question. As a matter of fact, when you go to the dentist, we all know they protect your private parts and put this big lead-lined thing over you.

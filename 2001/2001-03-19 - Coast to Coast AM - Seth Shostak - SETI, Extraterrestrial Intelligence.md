@@ -1384,7 +1384,13 @@ Right.
 Okay. You pick it up and you hit the right frequency and you say, My God, hey, there's a signal here. All right. Well, it takes you 10 minutes to confirm that with the second telescope in England, all right? And now you say, well, it's beginning to look good. Now this happens, that sort of scenario up to that point happens you know a couple of times a night, so hardly anybody's paying any attention at that point. But then more tests are made, and it's beginning to look better, right? Now you're beginning to pay attention, but within an hour or something like that, that star is out of your range. Now what do you do? Do you call up the newspapers and say, you know, for all we're good to go on the Nobel Prize.
 
 [01:25:18] Art Bell:  
-No, no, no, no, no. You call another telescope. Maybe you call somebody with a radio telescope that moves.
+No, no, no, no, no.
+
+[01:25:19] Seth Shostak:  
+Not yet.
+
+[01:25:20] Art Bell:  
+You call another telescope. Maybe you call somebody with a radio telescope that moves.
 
 [01:25:26] Seth Shostak:  
 Well, in fact, at that point you probably wouldn't. What you'd say is, well, this is the most interesting thing we've ever seen, but we're going to wait till tomorrow, you know, until 24 hours the Earth rotates and that star comes back into your field of view and check it out again.

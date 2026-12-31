@@ -2192,10 +2192,10 @@ But certainly I'm not going to give Whitley any guarantee.
 Well, that would have slowed me down too.
 
 [02:41:26] Roger Leir:  
-The gentleman who just called our last caller and ordered and an answer to his last question, if he thinks that he has something in his body and he really wants to know, for heaven's sakes, go out and get an X-ray taken and
+The gentleman who just called, our last caller, in order t- in answer to his last question, if he thinks that he has something in his body and he really wants to know, for heaven's sakes, go out and get an X-ray taken.
 
 [02:41:46] Art Bell:  
-Then talk to you.
+And then talk to you.
 
 [02:41:46] Roger Leir:  
 Yeah, then if there's something there, or if there's not, he wants to send me the X-ray. I'm happy to look at it.

@@ -182,10 +182,16 @@ Boy, I don't know, but something sure is going on. It might be appropriate that 
 Sure.
 
 [00:14:27] Michael Curta:  
-And that was the start of it. And apparently just before midnight on the evening of January 10th, the morning of January 11th, Peter actually received this call from the Summit County Sheriff's Office, reported a blue fireball, and Summit County is due west of Denver, the Breckenridge area of Colorado, right along I-70. And shortly thereafter, Colorado Springs Police Department also called reporting the same thing. What's interesting about this is the report from the Springs, and also the other reports that we got from individuals down in the Springs that had called us. They stated that this object came out of the Southwest and was heading Northeast, which is very unusual for meteors. As you know, they usually come out of the Northeast. And they reported it went right over the city. There was an incredible sonic boom that was heard. We've gotten reports from a lady here that Peter reported to me that had stuff knocked off shelves because of this sonic boom. Edward Burke, one of our section directors down in the Springs, called me and stated while he did not see the object, he certainly heard the sonic boom and it was quite loud. Immediately on the heels of this, three helicopters took off from Fort Carson Army Base, which is located on the southern side of Colorado Springs, in between Peterson Air Force Base and Cheyenne Mountain, and they were flying blacked out, headed northeast in the general direction that this object went. They had no running lights on them whatsoever, witnesses tell us. And Jack Murphy, the curator of the Natural History Museum here in Denver, who's been trying to find a piece of this so-called meteor, laid down a 100 square mile footprint over the Black Forest area, which is north and east of Colorado Springs, which is about a 40 square mile area of a very hilly and densely wooded area where he believes this object came down. Apparently, this woman that has her son, I believe it is, had contacted Peter last Sunday, and Peter immediately called me about it, and we've been trying to follow up with him ever since. With without any real luck.
+And that was the start of it. And apparently just before midnight on the evening of January 10th, the morning of January 11th, Peter actually received this call from the Summit County Sheriff's Office, reported a blue fireball, and Summit County is due west of Denver, the Breckenridge area of Colorado, right along I-70. And shortly thereafter, Colorado Springs Police Department also called reporting the same thing. What's interesting about this is the report from the Springs, and also the other reports that we got from individuals down in the Springs that had called us. They stated that this object came out of the Southwest and was heading Northeast, which is very unusual for meteors. As you know, they usually come out of the Northeast. And they reported it went right over the city. There was an incredible sonic boom that was heard. We've gotten reports from a lady here that Peter reported to me that had stuff knocked off shelves because of this sonic boom. Edward Burke, one of our section directors down in the Springs, called me and stated while he did not see the object, he certainly heard the sonic boom and it was quite loud. Immediately on the heels of this, three helicopters took off from Fort Carson Army Base, which is located on the southern side of Colorado Springs, in between Peterson Air Force Base and Cheyenne Mountain, and they were flying blacked out, headed northeast in the general direction that this object went. They had no running lights on them whatsoever, witnesses tell us. And Jack Murphy, the curator of the Natural History Museum here in Denver, who's been trying to find a piece of this so-called meteor, laid down a 100 square mile footprint over the Black Forest area, which is north and east of Colorado Springs, which is about a 40 square mile area of a very hilly and densely wooded area where he believes this object came down. Apparently, this woman that has her son, I believe it is, had contacted Peter last Sunday, and Peter immediately called me about it, and we've been trying to follow up with him ever since without any real luck.
 
 [00:16:50] Peter Davenport:  
-That was a good report that he sent us. I think
+That was a good report
+
+[00:16:52] Michael Curta:  
+Yep.
+
+[00:16:52] Peter Davenport:  
+That he sent us, I think.
 
 [00:16:53] Michael Curta:  
 Very good report, and we're trying to follow up with him on that to find out. He believes that this object came down somewhere in the Black Forest area also, and apparently drove out to the area where they think it came down and ran into some military personnel that had the area cordoned off.
@@ -869,7 +875,7 @@ All right, let me give you another scenario. The way this whole NASA and subcont
 God, who pays for all this?
 
 [01:16:07] Mark J. Carlotto:  
-Which is pretty amazing. The point is
+Which is pretty amazing. The point is that-
 
 [01:16:09] Art Bell:  
 Who pays for all this?
@@ -878,7 +884,7 @@ Who pays for all this?
 Well, we all do. But the point is this: that this is a perfect opportunity for them to take some preview images. This is not the highest resolution situation. We're looking at images that are probably more like 10 meters rather than a meter in resolution. So you won't be seeing eyelashes, but you're going to be getting confirming pictures. This is a perfect opportunity to take those preview images clandestinely, if you want. I'll use that term. I don't like to use it, but let me use it.
 
 [01:16:40] Art Bell:  
-Sorry.
+It's all right.
 
 [01:16:40] Mark J. Carlotto:  
 And so that these things can be reviewed offline, and NASA can then figure out what they're going to do with it. Goldin can look at these pictures and say, Yeah, this is what I need to pitch a manned program to Mars, and he can line up his ducks, perhaps like he did with the meteorite announcement back two years ago.
@@ -2102,7 +2108,13 @@ And the emails I've been getting, but it just seemed to me. I mean, I don't know
 Your own mother?
 
 [02:34:08] Caller 15 (Michael Hemmingson):  
-You know, my own mother. She's a great fan of yours, and she's probably listening right now.
+You know, my own mother.
+
+[02:34:10] Art Bell:  
+See?
+
+[02:34:10] Caller 15 (Michael Hemmingson):  
+She's a great fan of yours, and she's probably listening right now.
 
 [02:34:12] Art Bell:  
 Well, that probably means she's involved.
@@ -2204,7 +2216,7 @@ Yeah.
 So that at the very least, you would see the guy in the black suit with the.
 
 [02:38:08] Caller 15 (Michael Hemmingson):  
-Or at least as a deterrent, you know. Well.
+Or at least as a deterrent, you know. They're like, well, you know.
 
 [02:38:11] Art Bell:  
 Do you favor conspiracies? Do you sort of move in those circles?

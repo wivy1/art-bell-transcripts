@@ -427,7 +427,7 @@ Can't believe they're trying to dupe you into agreeing with conceding to the Fre
 Yeah, I'm. I'm not real hot on it. I mean, I'm. I'm considering it. I'm considering it. I guess the way I did the demands of the Unabomber to be published.
 
 [00:47:02] Caller 9:  
-But it's completely different here. The Freemans are breaking the law, trespassing.
+But it's completely different. Here, the Freemen are breaking the law, trespassing.
 
 [00:47:09] Art Bell:  
 Well, they're breaking the law, so in allowing, not allowing themselves by force of arms to be served.

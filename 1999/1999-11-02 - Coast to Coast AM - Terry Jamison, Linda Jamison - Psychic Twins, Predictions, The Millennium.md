@@ -1756,7 +1756,7 @@ Hi, Jeff from Colorado Springs, Colorado.
 Hi, Jeff.
 
 [01:45:45] Caller 17 (Jeff):  
-Hello ladies and Nart. I just had a question for you, and pardon me if you've already covered it. But when will the truth about Roswell come out from a very world-renowned public official?
+Hello ladies and Art. I just had a question for you, and pardon me if you've already covered it. But when will the truth about Roswell come out from a very world-renowned public official?
 
 [01:46:00] Art Bell:  
 All right. Actually, that question winds into the other question the person asked that we did not really answer, and that question was about ET contact.

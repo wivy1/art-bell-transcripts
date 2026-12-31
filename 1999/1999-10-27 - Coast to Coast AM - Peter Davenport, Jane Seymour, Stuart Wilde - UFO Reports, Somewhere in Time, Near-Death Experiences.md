@@ -578,7 +578,7 @@ They're not vortices of wind. They're not. They're not people wandering around w
 Mm
 
 [01:03:27] Stuart Wilde:  
-And now they're talking in mathematical terms. Not far from the Avery crop circle this year, which was the most astounding crop circle that's ever been, was another one that actually portrayed Necker's cube. The Necker's cube, as I'm sure many of your listeners would know, is a cube that turns itself inside out. So when you look at Necker's cube, it's a regular cube, and if you pull the back corner of it, it flips inside out. And so it's a way of like talking to people in these geometric fractal terms. And I've got a feeling that the whole UFO thing comes from that same idea, you know?
+And now they're talking in mathematical terms. Not far from the Avebury crop circle this year, which was the most astounding crop circle that's ever been, was another one that actually portrayed Necker's cube. The Necker's cube, as I'm sure many of your listeners would know, is a cube that turns itself inside out. So when you look at Necker's cube, it's a regular cube, and if you pull the back corner of it, it flips inside out. And so it's a way of like talking to people in these geometric fractal terms. And I've got a feeling that the whole UFO thing comes from that same idea, you know?
 
 [01:04:01] Art Bell:  
 Yes, but why make it cryptic? In other words, if they are messages intended for us, and I'm not sure that's what you're saying, why make it cryptic? Why not write straighten up and fly right, or else, or you know, whatever?
@@ -941,7 +941,7 @@ Yes.
 Or are you talking about an OBE, or are they...
 
 [01:26:22] Stuart Wilde:  
-No, I'm talking about an NDE now, a near-death experience. But you're entranced, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole, you know?
+No, I'm talking about an NDE now, a near-death experience. But you're in trance, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole, you know?
 
 [01:26:49] Art Bell:  
 Yes. Oh yes.

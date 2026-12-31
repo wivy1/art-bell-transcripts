@@ -3251,7 +3251,13 @@ You know, so we're all standing back at that point because this thing is loose. 
 I'd be way back.
 
 [02:21:09] Mel Waters:  
-And you know, we're watching this seal, and again, that's the only way I could describe because it looked like a seal to me. Then I felt well. I just felt I was in the presence of something extraordinary, something beyond extraordinary, something like I don't know. I'm not a religious man, but it felt in that category of having a religious thing there. This was just such a stunning thing to witness.
+And you know, we're watching this seal, and again, that's the only way I could describe because it looked like a seal to me.
+
+[02:21:16] Art Bell:  
+Human eyes.
+
+[02:21:17] Mel Waters:  
+And then I felt- well, I just felt I was in the presence of something extraordinary, something beyond extraordinary, something like I don't know. I'm not a religious man, but it felt in that category of having a religious thing there. This was just such a stunning thing to witness.
 
 [02:21:39] Art Bell:  
 Well, something that far from our understanding would appear to be magic or religion or whatever you want to call it. I'm sure. Yeah. So what did what God's name happened to this thing?

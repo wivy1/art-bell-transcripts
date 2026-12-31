@@ -1339,7 +1339,7 @@ Well, it's just something weird to talk about that I did.
 Well, that's why I have the weird line open.
 
 [01:16:07] Caller 12:  
-Right, right.
+Right, right. That's-
 
 [01:16:10] Art Bell:  
 So you can't tell me?

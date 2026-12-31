@@ -1001,7 +1001,19 @@ All right. And what we do is we have machines that create extremely high amounts
 That's a lot of power.
 
 [01:58:27] Caller 5:  
-Yes, like I said, at the ham operator, you can really grasp what that level actually is. Yeah. Okay. And a frequent problem that's been complained of for oh as long as we've ever had these systems has been frequent headaches of being around the area too long. And even so long as if someone works too many hours of like a euphoric delusion and sometimes even really yes and even so far as a almost like a hallucinogenic effect. And the machines regularly cycle on the off hours of production on weekends. And a couple of the security personnel has made statements that they've seen. How should I put it? An apparition.
+Yes, like I said, as a ham operator, you can really grasp what that level actually is.
+
+[01:58:31] Art Bell:  
+Yeah.
+
+[01:58:32] Caller 5:  
+Okay. And a frequent problem that's been complained of for oh as long as we've ever had these systems has been frequent headaches of being around the area too long. And even so long as if someone works too many hours of like a euphoric delusion and sometimes even-
+
+[01:58:50] Art Bell:  
+Really?
+
+[01:58:51] Caller 5:  
+Yes, and even so far as a almost like a hallucinogenic effect. And the machines regularly cycle on the off hours of production on weekends. And a couple of the security personnel has made statements that they've seen. How should I put it? An apparition.
 
 [01:59:11] Art Bell:  
 An apparition.
@@ -1217,7 +1229,13 @@ Yeah, very thin air.
 Yeah, indeed.
 
 [02:04:36] Caller 6 (Ann):  
-It was about 11:30 at night. Had been visiting some friends in Breckenridge and was on my way home in my four-wheel drive truck. Right. It was a very quiet evening. No moonlight yet. Nice fresh snowfall. You know how quiet it gets in the mountains or the desert after a rain or a snow.
+It was about 11:30 at night. Had been visiting some friends in Breckenridge and was on my way home in my four-wheel drive truck.
+
+[02:04:42] Art Bell:  
+Right.
+
+[02:04:42] Caller 6 (Ann):  
+It was a very quiet evening. No moonlight yet. Nice fresh snowfall. You know how quiet it gets in the mountains or the desert after a rain or a snow.
 
 [02:04:50] Art Bell:  
 I do indeed.
@@ -1238,10 +1256,16 @@ Right.
 Now this may sound crazy. My former husband was a pilot and we owned numerous aircraft, so I was accustomed to seeing lots of different kinds of aircraft. I figured it was some sort of an aircraft that had a sign behind it, like Eat at Joe's or something. It was illuminated, or you know, Ski Breckenridge. The only problem with that was there were no houses, no roads, or anything from where I was at, way over to the other side of the Continental Divide, on where Leadville is. There's nothing.
 
 [02:05:31] Art Bell:  
-There wouldn't be a lot of people seeing me at the time.
+So there wouldn't be a lot of people seeing the advertising.
 
 [02:05:33] Caller 6 (Ann):  
-You got it exactly. All right. Well, so I come back across the switchback, and I'm coming back around. I figure, well, it's got. I see it again, and I figure it's got to be a helicopter because it's basically in the very same position as that before. Come back around the switchback again, and it's still there. So I stop my truck. I get out of my truck, put the emergency brake on. I'm standing there looking at this. I go, my God, this is a UFO. It looked like a saucer or a hat, and it had these rotating red lights that went around it.
+You got it exactly.
+
+[02:05:34] Art Bell:  
+Yeah. All right.
+
+[02:05:35] Caller 6 (Ann):  
+Well, so I come back across the switchback, and I'm coming back around. I figure, well, it's got. I see it again, and I figure it's got to be a helicopter because it's basically in the very same position as that before. Come back around the switchback again, and it's still there. So I stop my truck. I get out of my truck, put the emergency brake on. I'm standing there looking at this. I go, my God, this is a UFO. It looked like a saucer or a hat, and it had these rotating red lights that went around it.
 
 [02:06:03] Art Bell:  
 Holy smokes!
@@ -1523,7 +1547,13 @@ You dig up those pictures, get some copies made, and get them to me.
 So I'll do exactly that.
 
 [02:23:48] Art Bell:  
-And do it with the story too about how you got them. All right. Okay. All right, thank you. Sometimes you see photographs like that whether you've seen them somewhere or not on TV are extremely important when you have the chain of custody to go with it, Mike. This man's relative really, really sent these from Area 51. That's a really important story. Here's something for your consideration. Hi, Art. With your many emails, you may not get this. I'll surprise Brian. I'm not one for calling into radio shows, so instead, I'm going to write as accurately as possible my account of this chilling tale. My story was told to me by a dear friend about 10 years ago. The memory may be a bit fuzzy on the exact details. To this day, it still sends a rush of chills up my spine because it was told third hand and in confidence. I'm protecting the identity of the woman this experience happened to, where she worked, and the identity of my friend. In our community, we have a popular sports bar that has a very nice dining area for great food. Many people go there just around the lunch hour to eat, visit with friends, and watch sporting events. My friend Sharon, not her real name, was an office manager in a clinic. Was told this story by her coworker who came to her completely distraught after hearing it from yet another worker, Evelyn, not her real name, was a sensitive, very shy, religious type person, a kind woman, gentle. She decided one day to take a quick lunch at the sports bar, which was located close to office. They served a wonderful lunch and had a long counter with bar stools, which made it easy to eat and return back to work. On this particular day, Evelyn sat at lunch counter. As she was eating her lunch and sipping on coffee, she struck up a pleasant conversation with who she thought was just a nice gentleman sitting to her right. They exchanged pleasantries and chit chat. As she finished the last sip of coffee, he said something that sent a shock wave through her entire system. He began telling her aspects and personal information about her life that no one knew. He told her exactly where she lived and that he'd been watching her and knew everything about her whole life. Well, she rapidly began to gather her belongings, pay the bill, and split fast as she could. And as she whirled off the bar stool, terrified, she looked into his eyes, and his eyes had disappeared, replacing them empty pools of light. He said, "We're everywhere, and we're not going away. We know about all of you. This was not some enlightened being bringing her love. She described it rather as a menacing force. It's on." Robin. Now that would do you in, wouldn't it? Can you imagine sitting there? Can you imagine sitting there, having somebody tell you about your whole life, and then that they're everywhere, whoever in the hell they are, and then having the eyes disappear, completely disappear, into simple, empty pools of light. What did she encounter? West of the Rockies. You're on the air. Hello.
+And do it with the story too about how you got them. All right?
+
+[02:23:52] Caller 7:  
+Okay.
+
+[02:23:53] Art Bell:  
+All right, thank you. Sometimes you see photographs like that whether you've seen them somewhere or not on TV are extremely important when you have the chain of custody to go with it, Mike. This man's relative really, really sent these from Area 51. That's a really important story. Here's something for your consideration. Hi, Art. With your many emails, you may not get this. I'll surprise Brian. I'm not one for calling into radio shows, so instead, I'm going to write as accurately as possible my account of this chilling tale. My story was told to me by a dear friend about 10 years ago. The memory may be a bit fuzzy on the exact details. To this day, it still sends a rush of chills up my spine because it was told third hand and in confidence. I'm protecting the identity of the woman this experience happened to, where she worked, and the identity of my friend. In our community, we have a popular sports bar that has a very nice dining area for great food. Many people go there just around the lunch hour to eat, visit with friends, and watch sporting events. My friend Sharon, not her real name, was an office manager in a clinic. Was told this story by her coworker who came to her completely distraught after hearing it from yet another worker, Evelyn, not her real name, was a sensitive, very shy, religious type person, a kind woman, gentle. She decided one day to take a quick lunch at the sports bar, which was located close to office. They served a wonderful lunch and had a long counter with bar stools, which made it easy to eat and return back to work. On this particular day, Evelyn sat at lunch counter. As she was eating her lunch and sipping on coffee, she struck up a pleasant conversation with who she thought was just a nice gentleman sitting to her right. They exchanged pleasantries and chit chat. As she finished the last sip of coffee, he said something that sent a shock wave through her entire system. He began telling her aspects and personal information about her life that no one knew. He told her exactly where she lived and that he'd been watching her and knew everything about her whole life. Well, she rapidly began to gather her belongings, pay the bill, and split fast as she could. And as she whirled off the bar stool, terrified, she looked into his eyes, and his eyes had disappeared, replacing them empty pools of light. He said, "We're everywhere, and we're not going away. We know about all of you. This was not some enlightened being bringing her love. She described it rather as a menacing force. It's on." Robin. Now that would do you in, wouldn't it? Can you imagine sitting there? Can you imagine sitting there, having somebody tell you about your whole life, and then that they're everywhere, whoever in the hell they are, and then having the eyes disappear, completely disappear, into simple, empty pools of light. What did she encounter? West of the Rockies. You're on the air. Hello.
 
 [02:27:30] Caller 8:  
 Hello there. How you doing tonight, Arthur?
@@ -1832,10 +1862,22 @@ I, you know, it's funny. It since then, and like I said, I never saw anything, y
 Is the person who was with you at the time still alive?
 
 [02:38:00] Caller 10:  
-David Schultz was his name. We were childhood friends. Like I said, we used to. Yes, he's still with us. He. I haven't seen him in years.
+David Schultz was his name. We were childhood friends. Like I said, we used to-
+
+[02:38:03] Art Bell:  
+Yeah, is he still with us?
+
+[02:38:05] Caller 10:  
+He- I haven't seen him in years.
 
 [02:38:08] Art Bell:  
-Too bad. It would be really nice to have him come forward and corroborate that story.
+Too bad. It would —
+
+[02:38:10] Caller 10:  
+Yeah.
+
+[02:38:10] Art Bell:  
+— be really nice to have him come forward and corroborate that story.
 
 [02:38:15] Caller 10:  
 Well, thought about you know since we live in the internet age and everything of trying to get a hold of him one day. But well, maybe he'll hear this and he'll email me.
@@ -1928,10 +1970,10 @@ In a you must get to talk to MRI technicians all the time.
 Yes, I do. And since I've heard you the last couple nights, I'm gonna interview some of the technicians and some of the engineers who work on it. The engineers working on one here in New York tomorrow, and find out if he's there alone at nighttime at 2 in the morning, and see what he if he has any experiences to tell.
 
 [02:53:15] Art Bell:  
-If I were you know, maybe about lunchtime, I'd take one of these guys out and buy him a beer or two and see what you can get from him. I mean, it's not something they're automatically going to offer up. You're kind of going to have to pry it out of them. Right, right.
+If I were you know, maybe about lunchtime, I'd take one of these guys out and buy him a beer or two and see what you can get from him. I mean, it's not something they're automatically going to offer up. You're kind of going to have to pry it out of them.
 
-[02:53:31] Caller 11 (Tom):  
-But there is some therapeutic means. I'm involved in magnetic field therapy. I don't know if you remember Dr. William Philpott.
+[02:53:30] Caller 11 (Tom):  
+Right, right. But there is some therapeutic means. I'm involved in magnetic field therapy. I don't know if you remember Dr. William Philpott.
 
 [02:53:38] Art Bell:  
 Oh, listen, I'm very familiar with magnetic therapy. Sure, of course. I would imagine it could work either way, really. And you would have to know what you're doing to make it work the right way and do something good for you. That there are a lot of people who sent me. I have a bad back, and they've sent me magnet little lashups to wear, and it helps, definitely.
@@ -1943,7 +1985,13 @@ Yeah, there's some therapeutic because the positive side of magnet is not harmfu
 Mm-hmm.
 
 [02:54:18] Caller 11 (Tom):  
-It's been known for a long time. It also makes you lose weight because if there's inflammation or water buildup, it will get rid of it. Is the second thing, and the third thing, it brings oxygen, cells, tissue or tenants that normally doesn't get oxygen. Yes. It normalizes the cell.
+It's been known for a long time. It also makes you lose weight because if there's inflammation or water buildup, it will get rid of it. Is the second thing, and the third thing, it brings oxygen, cells, tissue or tenants that normally doesn't get oxygen.
+
+[02:54:31] Art Bell:  
+Yes.
+
+[02:54:32] Caller 11 (Tom):  
+Normalizes the cell.
 
 [02:54:33] Art Bell:  
 Yes, I believe all of that is true. So you can imagine what a size of the one you just described in this 60,000-pound unit would do. You get these guys talking, and you call me back, all right?
@@ -2132,7 +2180,13 @@ Yeah, and it was pretty interesting what happened. I watched for about another 1
 Yes.
 
 [03:03:39] Caller 13:  
-So I went to bed and laying there, still thinking about it, and I then I just thought, well, you're just getting way into this UFO stuff. You must, yes. I just said, I'm going to go to sleep, and at that moment that I just said I was going to go to sleep, this very intense seems very loud. It seemed very loud to me. A sound that penetrated my whole room. I thought it had to have been going through the whole house and waking up my parents. Everything,
+So I went to bed and laying there, still thinking about it, and I then I just thought, well, you're just getting way into this UFO stuff too much.
+
+[03:03:51] Art Bell:  
+Mm-hmm. Yes.
+
+[03:03:52] Caller 13:  
+I just said, I'm going to go to sleep, and at that moment that I just said I was going to go to sleep, this very intense seems very loud. It seemed very loud to me. A sound that penetrated my whole room. I thought it had to have been going through the whole house and waking up my parents. Everything,
 
 [03:04:13] Art Bell:  
 But it was just you.

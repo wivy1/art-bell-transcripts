@@ -1768,7 +1768,13 @@ I'm in a parking lot in Cincinnati, Ohio. I'm in a truck.
 Just hanging out in the parking lot. All right.
 
 [02:32:29] Caller 20 (Duncan):  
-Yeah, doing a layover. Okay. To answer your question, the first question, the most evil thing I've ever done. I was a firebug when I was a kid, so I set a couple apartment buildings on fire.
+Yeah, doing a layover. Okay. To answer your question, the first question, the most evil thing I've ever done. I was a firebug when I was a kid, so-
+
+[02:32:40] Art Bell:  
+Really?
+
+[02:32:41] Caller 20 (Duncan):  
+I set a couple apartment buildings on fire.
 
 [02:32:43] Art Bell:  
 Oh my God!

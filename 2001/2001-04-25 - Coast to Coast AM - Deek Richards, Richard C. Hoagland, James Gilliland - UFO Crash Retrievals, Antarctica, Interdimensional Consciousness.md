@@ -755,7 +755,13 @@ And it just looked like some kid had drew a design on there. End of story.
 You mean sort of like just a scribble design?
 
 [00:29:46] Deek Richards:  
-Yeah, well, I'm sorry, I don't have the vocabulary to put this into words. You know, and still to this day, still to this day, it gets- you know, it upsets me when I speak about the body.
+Yeah, well, I'm sorry, I don't have the vocabulary to put this into words. You know, and still to this day.
+
+[00:29:54] Art Bell:  
+All r-
+
+[00:29:54] Deek Richards:  
+Still to this day, it gets- you know, it upsets me when I speak about the body.
 
 [00:29:58] Art Bell:  
 Could you take a-
@@ -911,7 +917,13 @@ No, the beings come out of a door.
 A door. All right. So this was a separate opening, unintended opening, we'll say.
 
 [00:34:08] Deek Richards:  
-Yes, because the trees- I'm assuming. I'm just assuming that the trees caused it. Okay, and there was no burn marks or nothing like that.
+Yes, because-
+
+[00:34:08] Art Bell:  
+Again.
+
+[00:34:09] Deek Richards:  
+The trees- I'm assuming. I'm just assuming that the trees caused it. Okay, and there was no burn marks or nothing like that.
 
 [00:34:15] Art Bell:  
 All right, and you did get one look, sort of up in there at one point.

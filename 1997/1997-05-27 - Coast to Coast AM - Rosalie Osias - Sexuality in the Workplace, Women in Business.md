@@ -787,7 +787,7 @@ And I've always, well, I can't think of a job that I've ever had where I have no
 And have you done so to the degree Rosalie described?
 
 [01:18:43] Caller 5:  
-Well, the little bit that I've heard so far, I can only go on my own experience that yes, you can use it to your benefit. You can come across kindly and nicely, and we all like flattery, and basically that's what. Of course, I've never had to work with senators, so I don't know. Politicians.
+Well, the little bit that I've heard so far, I can only go on my own experience that yes, you can use it to your benefit. You can come across kindly and nicely, and we all like flattery, and basically that's what. Of course, I've never had to work with senators, so I don't know. Politicians might be a lot worse.
 
 [01:19:06] Art Bell:  
 Now there's a very, very interesting question, Rosalie, of the various career fields that are out there, from the private sector, business, banks, senators. Is there any difference to the kind of response you will get to the kind of overtures for career advancement that you propose?

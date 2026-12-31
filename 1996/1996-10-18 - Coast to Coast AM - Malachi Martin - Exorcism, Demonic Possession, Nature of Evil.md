@@ -287,10 +287,7 @@ And it's not-it's not isolated, my God.
 I know it's not isolated politically, Doctor. I look around and I see no sense to what is going on. We have lost our way.
 
 [00:34:46] Malachi Martin:  
-We have lost our way. There's no doubt about that.
-
-[00:34:48] Malachi Martin:  
-Could I stick in something at this moment, Art? Could I make a remark?
+We have lost our way. There's no doubt about that. Could I stick in something at this moment, Art? Could I make a remark?
 
 [00:34:52] Art Bell:  
 You may indeed.
@@ -964,10 +961,7 @@ But before his body hit the water, he had repented. There's always that. You nev
 Has that happened to you?
 
 [01:48:36] Malachi Martin:  
-Yes, it has happened to me. It has happened to me, and it's very distressing. And then I've been asked to go to see people who are possessed by their husband or their wife or their brother or sister, and come away empty-handed. Somebody told me to go to hell.
-
-[01:48:57] Malachi Martin:  
-Literally.
+Yes, it has happened to me. It has happened to me, and it's very distressing. And then I've been asked to go to see people who are possessed by their husband or their wife or their brother or sister, and come away empty-handed. They simply told me to go to hell. Literally.
 
 [01:48:58] Art Bell:  
 Literally.
@@ -978,8 +972,8 @@ Literally.
 [01:49:00] Art Bell:  
 Well, that would be one pretty good sign, wouldn't it? I mean, it's just not something you do. Tell a priest to go to hell.
 
-[01:49:06] Malachi Martin:  
-It is very discouraging. Very discouraging, and they do it with great hate. Great hate.
+[01:49:04] Malachi Martin:  
+It would. It's very, very discouraging. Very discouraging, and they do it with great hate. Great hate.
 
 [01:49:12] Art Bell:  
 Well, as I say, wouldn't that be a very clear sign?
@@ -1270,7 +1264,7 @@ That's right, Eva. But I must be frank with you. Once you admit Christ as having
 Well, He was a Jew.
 
 [02:14:14] Art Bell:  
-Eva, Emma, Emma, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an exorcist.
+Eva, Eva, Eva, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an exorcist.
 
 [02:14:23] Caller 1 (Eva):  
 What I'm saying is that I don't eschew Yeshu. I just don't want to leave it on that note. I am not. I mean, this much I accept about Christ the Man and and what a wonderful,
@@ -1318,10 +1312,7 @@ Yes.
 The demon can move from the possessed to the exorcist?
 
 [02:18:03] Malachi Martin:  
-Yes.
-
-[02:18:05] Malachi Martin:  
-Yes. Yes. Yes. Yes. Yes. Yes. That's the danger. That if you can't, you can't have any truck with this unless you're in control.
+Yes. Yes. Yes. Yes. Yes. Yes. Yes. That's the danger. That if you can't, you can't have any truck with this unless you're in control.
 
 [02:18:17] Art Bell:  
 Do you remember doing exorcisms in which you weakened?
@@ -1738,16 +1729,16 @@ That's what I affirm.
 But if you have that protection, fine and dandy. God bless you. I'll pray for you.
 
 [02:41:41] Caller 4:  
-Thank you, Father. I hope...
+Thank you, Father.
 
 [02:41:42] Malachi Martin:  
-You go right ahead.
+And hope you go right ahead.
 
 [02:41:43] Caller 4:  
-You... Sounds like you...
+You- Sounds like you had a great deal more-
 
-[02:41:45] Malachi Martin:  
-You can't you can't expel these demons except in His name.
+[02:41:44] Malachi Martin:  
+Because you can't expel these demons except in His name.
 
 [02:41:49] Caller 4:  
 That's affirming to hear you say that. I would like to just read two scriptures, Art, that are... One of them is one of my favorite verses in this area. Another one that just...
@@ -1876,10 +1867,7 @@ When that's diminished and diminished and diminished, then that's why I speak ab
 Of your life essence or energy.
 
 [02:50:00] Malachi Martin:  
-Yeah, yeah. You you can't you can't give it to somebody else.
-
-[02:50:02] Malachi Martin:  
-You know, you give something which is of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
+Yeah, yeah. You can't give it to somebody else. You know, you give something which is of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
 
 [02:50:28] Art Bell:  
 So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's...
@@ -2160,14 +2148,26 @@ Has she always been retarded?
 [03:15:21] Caller 7 (Rita):  
 As far as yes, as far as he knows, she was born that way, and she's got like the mentality of a five-year-old.
 
-[03:15:31] Caller 7 (Rita):  
+[03:15:31] Malachi Martin:  
+Mm-hmm. Mm-hmm.
+
+[03:15:32] Caller 7 (Rita):  
 That's what the doctors have said. Now I've seen her as normal as you and I. I mean, I don't know how you are, but I mean,
 
 [03:15:38] Malachi Martin:  
-Yeah, you can presume her normal.
+Yeah, you can presume we're normal.
+
+[03:15:39] Art Bell:  
+Yeah.
+
+[03:15:41] Caller 7 (Rita):  
+But I mean-
+
+[03:15:41] Malachi Martin:  
+Art and myself.
 
 [03:15:43] Caller 7 (Rita):  
-Yeah, but she, she, see, my daughter pretends to vomit, and she'll just go off.
+She- see, my daughter pretends to vomit, and she'll just go off.
 
 [03:15:48] Malachi Martin:  
 Yeah,
@@ -2836,7 +2836,13 @@ You are wonderful.
 Why don't we crown it up and finish it up?
 
 [03:50:54] Art Bell:  
-So we shall stay right there. Relax. It'll be several minutes. We'll be back to you. Okay. Doctor Malachi Martin is my guest, and I've got a couple of questions. One concerning something called the Guf. When we come back, you're listening to the CBC Radio Network. I'm Art Bell.
+So we shall. Stay right there. Relax. It'll be several minutes. We'll be back to you.
+
+[03:50:58] Malachi Martin:  
+Okay.
+
+[03:50:59] Art Bell:  
+Doctor Malachi Martin is my guest, and I've got a couple of questions. One concerning something called the Guf. When we come back, you're listening to the CBC Radio Network. I'm Art Bell.
 
 [03:52:25] Art Bell:  
 Good morning. I'm Art Bell. My guest is Dr. Malachi Martin, and we'll get back to him in just a moment.

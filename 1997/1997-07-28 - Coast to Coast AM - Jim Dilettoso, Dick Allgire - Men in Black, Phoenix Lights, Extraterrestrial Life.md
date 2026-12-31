@@ -3006,7 +3006,7 @@ I would. I would just think it'd be nice to get these guys off the air. It's jus
 Well, all right, thank you. I'm not interested in listening to that. There's too much of that going on, and the ham bands should be. There's no reason why you can't have a lot of fun on the ham bands, but there is a certain protocol with regard to ham radio that is sadly missing in a lot of the communications going on these days, and I don't really care to spotlight it. If anything, I would hope that it would let up. West of the Rockies, you're on the air. Good morning.
 
 [02:48:38] Caller 36:  
-Yes, sir. My voice have a partially paralyzed throat. In the 1800s, there was a spaceship that crashed in Texas. I used to have the article, and nobody ever investigates that.
+Yes, sir. My voice is- I have a partially paralyzed throat. In the 1800s, there was a spaceship that crashed in Texas. I used to have the article, and nobody ever investigates that.
 
 [02:49:03] Art Bell:  
 Where in Texas?

@@ -950,7 +950,7 @@ No,
 But they've made a deal and they know it, don't they?
 
 [01:18:59] Malachi Martin:  
-Sure, they know it. Then you see, odd, the terrible thing about it, that if you make the deal and live up to it, here's the thing that gives a chill to my spine, and probably is what you're talking about in your case. If you are totally faithful, put it like that, to your agreement, if you're totally faithful to it, you will be helped by the demon to a certain degree or a great degree. He will ferment you. It will ferment you. It will help you. It will enlighten you. You will get light. You will get solutions, and you suffer. Now your end may be miserable.
+Sure, they know it. Then you see, odd, the terrible thing about it, that if you make the deal and live up to it, here's the thing that gives a chill to my spine, and probably is what you're talking about in your case. If you are totally faithful, put it like that, to your agreement, if you're totally faithful to it, you will be helped by the demon to a certain degree or a great degree. He will ferment you. It will ferment you. It will help you. It will enlighten you. You will get light. You will get solutions, and you will prosper. Now your end may be miserable.
 
 [01:20:14] Art Bell:  
 Well, Father, there's a lot of people out there right now who are probably quaking as they listen to this because they're doing well one way or the other, and I'm sure at some point in their life they've said to themselves they thought, you know, I'd just about do anything to have the following.

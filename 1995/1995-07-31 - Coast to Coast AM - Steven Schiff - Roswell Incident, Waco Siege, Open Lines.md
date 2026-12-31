@@ -510,7 +510,13 @@ Right. A an associate of Mr. Santilli, and it's my understanding that that this 
 Right,
 
 [00:38:48] Steven Schiff:  
-Will be available. Well, available, maybe available now on videocassette. That's not a joke. I think they might be. It may be selling it right now.
+Will be available. Well, available, maybe available now on videocassette. That's not a joke. I think they might be
+
+[00:38:55] Art Bell:  
+It may be.
+
+[00:38:56] Steven Schiff:  
+Selling it right now.
 
 [00:38:56] Art Bell:  
 That's right.
@@ -1125,10 +1131,10 @@ I trust. I trust. I should add this because one of the accusations has been, if 
 Either way, Congressman, most people I think would say, whether it was firearms or whether it was child molestation, nothing for 90 people or more to die for.
 
 [01:25:59] Steven Schiff:  
-Well, the issue is how did they handle the case when they got the case? And given the fact that it's being stated that a lot had to be done for the benefit of the children, you have to ask: from the beginning raid to the final attempt to end the siege with tear gas, was this really done with the idea of protecting children? I mean, although there's all these claims
+Well, the issue is how did they handle the case when they got the case? And given the fact that it's being stated that a lot had to be done for the benefit of the children, you have to ask: from the beginning raid to the final attempt to end the siege with tear gas, was this really done with the idea of protecting children? I mean, although there's all these claims that-
 
 [01:26:28] Art Bell:  
-That what Janet Reno said, we're doing it for the children.
+That's what Janet Reno said. We're doing it for the children.
 
 [01:26:32] Steven Schiff:  
 Well, you know, the bottom line for the children was it couldn't have been much worse for them the way it came out.

@@ -1102,13 +1102,13 @@ And that is what drives the plate. And he's right about that. That force is the 
 Now I would like I'm trying to this is a theater of the mind radio, and so here we've got this iron core, and if it shifts to one side, then it puts pressure on the magma universally or specifically.
 
 [01:18:45] Dorian Weisel:  
-I almost see it more like we're talking about spinning objects, and there's a slight wobble, there's a slight out aroundness about the object itself.
+I almost see it more like we're talking about spinning objects, and there's a slight wobble, there's a slight out-of-roundness about the object itself.
 
 [01:18:54] Art Bell:  
-Yeah,
+Yeah, that's what Gordon said.
 
-[01:18:54] Dorian Weisel:  
-That's Gordon. It has to do a little release of the stresses that accumulate in the in the you know accumulated revolutions of the spin, and so it relocates itself, and because we're not in a true round environment, it can't get to perfect center. So this is something that would happen repetitively over very long periods of time, and there's a lot of reasons esoterically, if you will, to believe that now is a time that is is is it fits, and and Gordon is just feeling something that someone else in a different vein would talk about in a religious sense or something else, but it's an accumulate. You call it the quickening.
+[01:18:55] Dorian Weisel:  
+It has to do a little release of the stresses that accumulate in the in the you know accumulated revolutions of the spin, and so it relocates itself, and because we're not in a true round environment, it can't get to perfect center. So this is something that would happen repetitively over very long periods of time, and there's a lot of reasons esoterically, if you will, to believe that now is a time that is is is it fits, and and Gordon is just feeling something that someone else in a different vein would talk about in a religious sense or something else, but it's an accumulate. You call it the quickening.
 
 [01:19:34] Art Bell:  
 I do, and I feel it.

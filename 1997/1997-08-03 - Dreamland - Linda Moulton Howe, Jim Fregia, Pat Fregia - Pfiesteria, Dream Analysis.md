@@ -290,10 +290,10 @@ Interesting.
 There's a tribe of Indians in Indonesia. Is that correct, Jim?
 
 [00:41:46] Jim Fregia:  
-Yes. The Sanai.
+Yes.
 
 [00:41:47] Pat Fregia:  
-Is that correct? And they train their children to do this at a very, very early age.
+The Senoi, is that correct? And they train their children to do this at a very, very early age.
 
 [00:41:52] Art Bell:  
 Okay, well train me. How do you control your dreams?
@@ -1427,10 +1427,28 @@ I have one more question.
 Oh no, let's tackle that one first. How do you know? How do you know if you're having a dream or an out-of-body experience?
 
 [02:21:36] Pat Fregia:  
-By the sense of realness that you come up with. If you wake up and you can't tell whether it's a dream or an out-of-body experience, it's usually not a body experience.
+By the sense of realness that you come up with. If you wake up and you can't tell whether it's a dream or an out-of-body experience, it's usually an out-of-body experience.
 
 [02:21:46] Caller 8 (Nancy):  
-Well, it felt real. It felt real. It felt great. Yes, it did. I can remember what I can remember seeing things, but not ever touching down anywhere. But the angels were real. I could.
+Well, it felt -
+
+[02:21:47] Art Bell:  
+Ooh.
+
+[02:21:47] Caller 8 (Nancy):  
+It felt real, I mean -
+
+[02:21:48] Pat Fregia:  
+'Cause it is so real.
+
+[02:21:49] Caller 8 (Nancy):  
+It felt great. It felt -
+
+[02:21:50] Pat Fregia:  
+Yes.
+
+[02:21:51] Caller 8 (Nancy):  
+Yes, it did. And I can remember what I can remember seeing things, but not ever touching down anywhere. But the angels were real. I could.
 
 [02:21:59] Pat Fregia:  
 You will usually feel a sensation of wind, or hear a sensation of movement in your ears. You will have almost all of your senses alerted, rather than like most of our dreams. It's like looking at a moving picture.
@@ -1793,7 +1811,7 @@ And that's why how I got my figure of 60% accuracy. Yeah. Some of these 40% that
 Wow.
 
 [02:44:58] Caller 12 (Anna):  
-I've been really amazed, especially since the birth of my godson, her child, that I was a Lamaze partner to, and I was in the delivery room and all that business. And at age, I'd say eight months in the womb, I was sharing dreams with this child, and he was sharing dreams with his mother. And we would take separate dream diaries and do surveys, call each other on the phone, and compile this list of about 50% accuracy. Yes, we heard the baby last night, and it just-it's been such a rewarding experience. But now the baby is four and a half years old, and he's a godson. Don't get me wrong, but he has a very active mind, and I live oh maybe 400 miles away from her now. And let's just say that quite often I will find myself on a playground in the dream. Joey wants to play with Susanna, Aunt Nana, and I don't want to be there. You know, I'm having other dreams. It's kind of like somebody, you know, dialing up the operator and say, "Can I please cut in?"
+I've been really amazed, especially since the birth of my godson, her child, that I was a Lamaze partner to, and I was in the delivery room and all that business. And at age, I'd say eight months in the womb, I was sharing dreams with this child, and he was sharing dreams with his mother. And we would take separate dream diaries and do surveys, call each other on the phone, and compile this list of about 50% accuracy. Yes, we heard the baby last night, and it just-it's been such a rewarding experience. But now the baby is four and a half years old, and he's a godsend. Don't get me wrong, but he has a very active mind, and I live oh maybe 400 miles away from her now. And let's just say that quite often I will find myself on a playground in the dream. Joey wants to play with Susanna, Aunt Nana, and I don't want to be there. You know, I'm having other dreams. It's kind of like somebody, you know, dialing up the operator and say, "Can I please cut in?"
 
 [02:45:57] Pat Fregia:  
 Yes.

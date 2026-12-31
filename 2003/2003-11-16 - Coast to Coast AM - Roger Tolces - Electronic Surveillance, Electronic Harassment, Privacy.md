@@ -1791,7 +1791,7 @@ Definitely not.
 No, huh?
 
 [02:06:26] Roger Tolces:  
-No, they do it by numbers anyway. The banks they expect to have a certain element of losses. You know, to them it's just the cost of doing business. But the people that get crushed and whose credit reports go south and their credit becomes destroyed. I mean, they're the real victims.
+No. No, they do it by numbers anyway. The banks they expect to have a certain element of losses. You know, to them it's just the cost of doing business. But the people that get crushed and whose credit reports go south and their credit becomes destroyed. I mean, they're the real victims.
 
 [02:06:41] Art Bell:  
 Oh yes, yeah. So we need to develop much better defenses against this sort of thing, and it seems like the other side is winning. In other words, technology is moving much faster than people like yourself, who might be in place to prevent this kind of thing.

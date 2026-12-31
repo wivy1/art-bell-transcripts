@@ -50,7 +50,7 @@ Absolutely, that's part of the nature of developing weapons technology. Is the i
 HAARP is an acronym for what?
 
 [00:08:08] Nicholas J. Begich:  
-High Frequency Active Auroral Research Project. And you know when you think about. First of all, high frequency is a bit of a misnomer in this sense. I mean, the initial stimulus for the ionosphere, which is we're going to talk about the ARJ effect, but this is an area well above the Earth's surface, is in the high frequency range. But it has a much broader capability. And as we get into the more technical areas, we can cover that later tonight. But it's got a very broad range of frequency that it covers. It's essentially a very large radio frequency transmitter on the ground that has just some very unique characteristics to it. As we go through, we'll talk about
+High Frequency Active Auroral Research Project. And you know when you think about. First of all, high frequency is a bit of a misnomer in this sense. I mean, the initial stimulus for the ionosphere, which is we're going to talk about the areas they affect, but this is an area well above the Earth's surface, is in the high frequency range. But it has a much broader capability. And as we get into the more technical areas, we can cover that later tonight. But it's got a very broad range of frequency that it covers. It's essentially a very large radio frequency transmitter on the ground that has just some very unique characteristics to it. As we go through, we'll talk about
 
 [00:08:47] Art Bell:  
 Where is this project physically located?

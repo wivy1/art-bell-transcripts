@@ -1116,7 +1116,13 @@ A corkscrew and a pocket knife.
 And a pocket knife, which I mean, it was a large corkscrew. You know, it was like for a big, you know, for wine.
 
 [01:13:12] Art Bell:  
-You know, I, you, but see, you're really, you're kind of proving my point. I know they're banning knives and all the rest of it, but there are more than 50 ways to kill an American. You can snap their neck. You can make a shank and stab them. You can put a telephone cord around their neck. I don't know. There's a million different ways, and that's the one approach that I'm not quite satisfied is going to have any meaningful effect whatsoever. Take knives away from the first-class passenger. You know, I'm sorry. I just, I'd rather see the bulkhead and door fortified so nobody could get through. There's a lot of other things. Maybe this idea of the caller who said, you know, a little thing that the captain could flip and put everybody to sleep behind him. I don't know, but I just horrifying as that is, present circumstances given, I just don't think that that's going to work. And here's somebody who probably knows about that. He's a police officer, and they've seen people killed in lots of ways. You are a police officer in New York City.
+You know, I, you, but see, you're really, you're kind of proving my point. I know they're banning knives and all the rest of it, but there are more than 50 ways to kill an American. You can snap their neck. You can make a shank and stab them. You can put a telephone cord around their neck. I don't know. There's a million different ways, and that's the one approach that I'm not quite satisfied is going to have any meaningful effect whatsoever. Take the steak knives away from the first-class passenger. You know-
+
+[01:13:42] Caller 18 (Tori):  
+I agree.
+
+[01:13:42] Art Bell:  
+I'm sorry. I just, I'd rather see the bulkhead and door fortified so nobody could get through. There's a lot of other things. Maybe this idea of the caller who said, you know, a little thing that the captain could flip and put everybody to sleep behind him. I don't know, but I just horrifying as that is, present circumstances given, I just don't think that that's going to work. And here's somebody who probably knows about that. He's a police officer, and they've seen people killed in lots of ways. You are a police officer in New York City.
 
 [01:14:15] Caller 19 (Joe):  
 Yes, I am.

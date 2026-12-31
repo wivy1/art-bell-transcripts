@@ -454,7 +454,10 @@ Their answer is to pass laws against machines, guns. You know, they don't know h
 [00:38:22] Caller 8:  
 Yeah, I know, and they've got us all hornswoggled. Here in Oregon, there's an initiative this year up where they're going to try and stop the livestock ranchers-horses, cows, whatever, emus, ostriches-from grazing within 100 yards of a stream.
 
-[00:38:40] Caller 8:  
+[00:38:40] Art Bell:  
+Mm.
+
+[00:38:41] Caller 8:  
 You know, to protect the quality of the water and the fish and all that. Well, if the people and these are the environmentalists, and you know, they're what their aim, I think, is a good thing, but they're making laws that are going to create bureaucrats to maintain a certain restriction on a certain group of people, and okay, let's take the ranchers, and they're maybe a little conservative, and they don't like marijuana, so they got laws against marijuana, and we're all passing laws against each other.
 
 [00:39:13] Art Bell:  
@@ -905,12 +908,21 @@ Listen, if Hale-Bopp does come in and head toward Earth,
 Excuse me. Oh,
 
 [00:58:24] Art Bell:  
-If Hale-Bopp, yes, does come in and head toward Earth, could we use you like as a stringer? And now to our New Jersey astronomer and the view from New Jersey. Absolutely, that kind of thing. All right.
+If Hale-Bopp, yes, does come in and head toward Earth, could we use you like as a stringer? And now to our New Jersey astronomer and the view from New Jersey.
+
+[00:58:34] Caller 15 (Scott):  
+Absolutely.
+
+[00:58:34] Art Bell:  
+You know, that kind of thing. All right.
 
 [00:58:35] Caller 15 (Scott):  
 I would be glad to.
 
-[00:58:36] Caller 15 (Scott):  
+[00:58:36] Art Bell:  
+All right.
+
+[00:58:37] Caller 15 (Scott):  
 I was referring to UFO sightings, however.
 
 [00:58:39] Art Bell:  
@@ -1492,6 +1504,9 @@ Oh, very. We're going to have a lot of fun.
 [01:16:40] Art Bell:  
 What does werewolf fun entail?
 
+[01:16:44] Caller 22 (Baja):  
+Uh...
+
 [01:16:45] Art Bell:  
 Or should I not ask?
 
@@ -1822,7 +1837,10 @@ If you were forced to lean toward one of the above, which would you lean towards
 [01:32:46] Caroline Davies:  
 Okay, I would lean toward Zecharia Sitchin's idea of the Anunnaki, of the you know combinations of beings and the genetic work that was going on at that time.
 
-[01:33:02] Caroline Davies:  
+[01:33:02] Art Bell:  
+Mm-hmm.
+
+[01:33:03] Caroline Davies:  
 It's a real wild guess, Art. I mean, don't...
 
 [01:33:05] Art Bell:  
@@ -2079,6 +2097,9 @@ Okay, well, golly, after hearing that, it makes me feel a little more comfortabl
 
 [01:51:55] Art Bell:  
 Of course, many people, sir, have said that. And whether there is a relationship to what is in Egypt and what is on Mars, I don't know. I kind of have this feeling, Caroline, there is. I lean toward that. What I can see on Mars the face, the artifacts, the pyramidal shapes they seem to have a relationship to what's here on Earth.
+
+[01:52:19] Caroline Davies:  
+Mm-hmm.
 
 [01:52:19] Art Bell:  
 It seems somewhat unmistakable to me. And you combine that with the recent news about the meteorite and the fact that there was some form of microbial life on Mars, millions of years ago, and it doesn't seem much of a stretch to me to imagine there was a higher life form on Mars at one time.
@@ -2890,11 +2911,23 @@ Yes.
 [02:33:33] Caller 37:  
 I was on a cruise with my wife, Taylor Caldwell, in 1979, and we went to Giza, and of course she didn't come with me. And I started to climb up to the King's Chamber, and then I saw the tunnel open to the Queen's Chamber, so I snuck down and you know it's only about four feet high, and I just snuck in there, or sneaked in there to put it in better English. And I got there to the Queen's Chamber, and I went into my lion posture, which is what I do my meditation, and I left my body.
 
+[02:34:03] Caroline Davies:  
+Mm.
+
 [02:34:03] Caller 37:  
 And I don't know how long I was gone, but all I know is when I came back, I thought, gee, I gotta get out of here, and I literally floated back through the tunnel. And when I got there, they were locking the pyramid up because I felt I should get back to my wife.
 
-[02:34:16] Caller 37:  
-And my wife was a very spiritual person. She's written a book about the Atlantis way back when she was 12, and we're planning a trip to the pyramids. Arthur, why don't you come with us?
+[02:34:16] Caroline Davies:  
+Mm-hmm.
+
+[02:34:17] Caller 37:  
+And my wife was a very spiritual person. She's written a book about the Atlantis way back when she was 12.
+
+[02:34:23] Caroline Davies:  
+Mm-hmm.
+
+[02:34:23] Caller 37:  
+And we're planning a trip to the pyramids. Arthur, why don't you come with us?
 
 [02:34:27] Art Bell:  
 Well, I'm going to the pyramids, sir, in October.
@@ -3725,10 +3758,10 @@ Hi. First-time caller.
 Yes, sir. Where are you?
 
 [03:07:13] Caller 51:  
-Hayward,
+Hayward, California.
 
 [03:07:13] Art Bell:  
-California. All right.
+Hayward. All right.
 
 [03:07:15] Caller 51:  
 I started listening when you were away on vacation.

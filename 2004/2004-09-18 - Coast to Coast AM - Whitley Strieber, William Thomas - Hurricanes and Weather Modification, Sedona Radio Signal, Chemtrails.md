@@ -1844,16 +1844,22 @@ Are we? Is that still in force? What's the deal?
 It is in force, but a few years ago in November, and I'm not sure the exact date, but within the last five years, it was revamped. Let's modify that if we made the last eight years it was revamped. I know this for a fact, and again it's in the book. I have to read my own book. It was revamped and said, "Oh no, you have to get permission, not from the local dog catcher, as the original law read." It said you can get permission from any city official, but this time, no, from everyone affected. And I don't know if the caller has been notified. I certainly haven't by phone or in writing whether I want these experiments to take place. But the law says thou may not do this unless you get permission from everyone affected. And in fact, Art, you'll recall down at Alamogordo, down in New Mexico, Los Alamos, they had they were going to do a test some years back. I was down there at the time, and there was a huge public outcry because they had to go public and say, "Is this all right? Do you want us to do this?" And guess what the answer was.
 
 [02:42:54] Art Bell:  
-What were they saying they were going to do?
+What were they saying they were going to do? Spray them?
 
 [02:42:57] William Thomas:  
-Spraying. They were going to release some simulants. They said not to worry, just a little biological simulant.
+They were going to release some simulants. They said not to worry, just a little biological simulant.
 
 [02:43:02] Art Bell:  
 And they what are you telling me? They asked the people.
 
 [02:43:05] William Thomas:  
-They published it in a newspaper because this was the new law, and the people said, "No, we don't think so."
+They published it in a newspaper because
+
+[02:43:07] Art Bell:  
+Yes.
+
+[02:43:07] William Thomas:  
+This was the new law, and the people said, "No, we don't think so."
 
 [02:43:11] Art Bell:  
 Well,

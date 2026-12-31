@@ -2953,13 +2953,25 @@ Yes,
 Are the number of mainstream theologians who, as Mike has been saying all night, have grappled with this successfully and want to know.
 
 [02:40:04] Art Bell:  
-If all of this is true, then Brookings was wrong then and is wrong now. Because I don't think that much has changed.
+If all of this is true, then Brookings was wrong then and is wrong now.
+
+[02:40:10] Michael Heiser:  
+It's a matter of degree.
+
+[02:40:10] Art Bell:  
+Because I don't think that much has changed.
 
 [02:40:12] Michael Heiser:  
 It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are people who would react the way Brookings does. I mean, that is a no-brainer. I mean, it's just they're going to be that way.
 
 [02:40:29] Richard C. Hoagland:  
-All right. Question is how much. If the world hasn't changed since 1950, what the heck are we doing here?
+All right. If the world-
+
+[02:40:30] Michael Heiser:  
+The question is how much.
+
+[02:40:31] Richard C. Hoagland:  
+If the world hasn't changed since 1950, what the heck are we doing here?
 
 [02:40:36] Art Bell:  
 If you're, if you are our government, or you know, it's hard to be that. But if you're somebody very high up in government, and you're reading the Brookings report, and you're considering what your policy is going to be, or in fact, maybe is

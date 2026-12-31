@@ -742,7 +742,13 @@ Yes, but all things have a have an event horizon.
 Correct.
 
 [01:07:15] Charles Ostman:  
-The point being that if you could contrive that as an event, it would, in a sense, allow you to neutralize the gravitational field around you. You could float. In other words, it's one of several different implementations of an anti-gravity device. And lots of folks have been talking about this, and supposedly these guys in Finland claim they have done it. But they're
+The point being that if you could contrive that as an event, it would, in a sense, allow you to neutralize the gravitational field around you.
+
+[01:07:24] Art Bell:  
+Oh.
+
+[01:07:24] Charles Ostman:  
+You could float. In other words, it's one of several different implementations of an anti-gravity device. And lots of folks have been talking about this, and supposedly these guys in Finland claim they have done it, but who knows?
 
 [01:07:33] Art Bell:  
 They're talking about creating an artificial event horizon. Is that-
@@ -757,16 +763,22 @@ Blunderbuss.
 Blunderbuss. The minute you cross into the gravity realm, suddenly it's wide open. You can go almost anywhere and do what you want because I think that the laws of physics are much more flexible. I don't want to get into like hyperdimensional physics and all that.
 
 [01:08:48] Art Bell:  
-Okay. Does this mean you're talking about molecular manipulation?
+Okay. Does this mean you're talking about molecular manipulation? Yes.
 
 [01:08:53] Charles Ostman:  
-Yes. When you can begin to do that, you can then create the material choice. You specify. Imagine this. Now, here we're going to go ahead a couple of decades. I'm in an engineering lab. Instead of pulling up my AutoCAD three-dimensional drawing of some machine I'm trying to contrive, I fetch up a series of equations that represent some kind of a property that I wish I could invent a material to match.
+Correct.
+
+[01:08:55] Art Bell:  
+When you can begin to do that, you can then create-
+
+[01:08:58] Charles Ostman:  
+The material choice. You specify. Imagine this. Now, here we're going to go ahead a couple of decades. I'm in an engineering lab. Instead of pulling up my AutoCAD three-dimensional drawing of some machine I'm trying to contrive, I fetch up a series of equations that represent some kind of a property that I wish I could invent a material to match.
 
 [01:09:18] Art Bell:  
 Yes.
 
 [01:09:18] Charles Ostman:  
-Then the Finches engine, which is vastly smarter than we are right now, sort of anticipates this and says, "Okay, here's 10 or 12 nano options. Try this." And the nano assembler spews it out for me as an ingot or a sample piece, connected by design. That's what they're on. That's why there'd be folks out there looking at it and saying, "Well, we're getting kind of close. We want to have a second look." Now, this is one slice of a big hive,
+Then the sentience engine, which is vastly smarter than we are right now, sort of anticipates this and says, "Okay, here's 10 or 12 nano options. Try this." And the nano assembler spews it out for me as an ingot or a sample piece, connected by design. That's what they're on. That's why there'd be folks out there looking at it and saying, "Well, we're getting kind of close. We want to have a second look." Now, this is one slice of a big hive,
 
 [01:09:45] Art Bell:  
 But how far from that to these sentient beings you're talking about deciding on their own to create?
@@ -1084,7 +1096,7 @@ Would it be the autonomous, geographically defined nation state of today? No, I 
 No, I don't think so either.
 
 [01:30:13] Charles Ostman:  
-Here's my model about how things are and where they're going, and I spend an awful lot of time digesting. I mean, I've read every conceivable social, economic, science literature you can imagine, and this is why this is so. I see three layers. I see the general population, then a layer above that called government. Then a layer above that, which are the real power brokers, the major families, the major corporate entities that sort of by this sort of dark layer above that we don't really see, but we know they're there.
+Here's my model about how things are and where they're going, and I spend an awful lot of time digesting. I mean, I've read every conceivable social, economic, science literature you can imagine, and this is why this is so. I see three layers. I see the general population, then a layer above that called government, quote unquote. Then a layer above that, which are the real power brokers, the major families, the major corporate entities that sort of by this sort of dark layer above that we don't really see, but we know they're there.
 
 [01:30:41] Art Bell:  
 Well, you're describing today's situation.
@@ -2281,10 +2293,10 @@ Coming in the future, sometime when we can get this whole thing more together, y
 Is that possible, Charles?
 
 [02:28:07] Charles Ostman:  
-Well, this is what Storrs Hall's thing was all about. Storrs Hall, I'm sorry. He has this thing called the foglet theory, and he has this whole paradigm. These little nano mechanical gadgets are like dust particles themselves. They just drift around, and they're designed to sort of like encounter something and neutralize it. It could be microbes, it could be dust particles, it could be any number of things. That these foglets are sort of designed to encounter and then in some way make them less harmful than they currently are. He also, of course, has gone into quite a bit of theoretical concepts about how to have foglets that assemble on cue to a macro object that can sort of, you know, in a benign way do something neutralize something else that's undesirable. Nobody has done this yet, but at least the thinking has gone in that direction.
+Well, this is what Storrs Hall's thing was all about. Storrs Hall, I'm sorry. He has this thing called the foglet theory, and he has this whole paradigm. These little nano mechanical gadgets are like dust particles themselves. They just drift around, and they're designed to sort of like encounter something and neutralize it. It could be microbes, it could be dust particles, it could be any number of things. That these foglets are sort of designed to encounter and then in some way make them less harmful than they currently are. He also, of course, has gone into quite a bit of theoretical concepts about how to have foglets that assemble on cue to a macro object that can sort of, you know, in a benign way do something neutralize something else that's undesirable. Nobody has done this yet, but at least the thinking has gone to the direction of-
 
-[02:28:54] Art Bell:  
-The only problem with that, of course, and the thing that worries me is, here it is, ladies and gentlemen, the rug that eats food that gets spilled, little particles and dust and all the rest of it. But then somehow, 10 years later, something horribly goes wrong with the rug and it kills every living thing on it.
+[02:28:53] Art Bell:  
+In that direction. The only problem with that, of course, and the thing that worries me is, here it is, ladies and gentlemen, the rug that eats food that gets spilled, little particles and dust and all the rest of it. But then somehow, 10 years later, something horribly goes wrong with the rug and it kills every living thing on it.
 
 [02:29:13] Charles Ostman:  
 Well, this is the whole point, and I mean that might be kind of a comical example, but I can see where things like and I've had people come to me with all kinds of ideas. They want to have clothes where the cloth changes color like a chameleon.
@@ -3334,7 +3346,7 @@ there until I'm done with my folly to address the real issue.
 And this is perhaps part of the test that we're about to be tried by, I. E. And if you want to go into the religion, you know, one thing I will say about the prophecy and all this thing, I'm not a religious person by nature per se. I mean, I have my own personal internal spiritual belief system.
 
 [03:16:20] Art Bell:  
-Does generally come through.
+No, it's generally come through.
 
 [03:16:21] Charles Ostman:  
 I have read the Upanishad just briefly. I've read the Bible. I've looked at the Talmud and the Quran just to kind of get an overview to see you know what were these things all about? I know that there are certain common features, no matter how divergent or culturally different, by what lens their particular interpretation of the general rule system works. The rule systems themselves have certain common features, certain moral codes,

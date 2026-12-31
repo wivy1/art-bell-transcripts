@@ -1801,7 +1801,13 @@ Yes, sir.
 And I was curious. Well, perhaps you could use some underwater night vision if you were under there. Of course, being that they're blind, you don't have to worry about blinding them, like in some of the other deep-sea excavations. But I was curious; they retrieved a lot here recently, 7,000 feet near the thermal vents. And they've-they're really not all that pressure-sensitive if they don't have gas bladders. And being that they're not light-sensitive, with special species like I was saying, pharmaceuticals or geneticists might use for new drugs or whatever other agents, it would be pretty invaluable or would require special permission to retrieve such creatures?
 
 [02:04:53] Bonnie Crystal:  
-Well, there has been some retrieval of these creatures by various speleologists that study this. It's generally kept to a minimum for the study purposes, and usually they try to study these animals or plants in situ, which means that they try to study as much as possible down in the cave without taking it out of it. In the case of the new organisms that were found down in Lechuguilla that are maybe a possible cure for cancer, who knows? They have tried to cordon off this from the caving world, certain passages of Lechuguilla-
+Well, there has been some retrieval of these creatures by various speleologists that study this. It's generally kept to a minimum for the study purposes, and usually they try to study these animals or plants in situ, which means that they try to study as much as possible down in the cave without taking it out of it. In the case of the new organisms that were found down in Lechuguilla that are maybe a possible cure for cancer, who knows? They have tried to cordon off this from the caving world-
+
+[02:05:40] Art Bell:  
+Really?
+
+[02:05:40] Bonnie Crystal:  
+Certain passages of Lechuguilla-
 
 [02:05:41] Art Bell:  
 Really?

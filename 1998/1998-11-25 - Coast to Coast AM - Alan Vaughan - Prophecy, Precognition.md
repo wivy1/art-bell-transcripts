@@ -1390,7 +1390,13 @@ So that's yours anyway. Ninety-nine, either early or as late as December.
 Yeah, well, as I say, in December I'll take a closer look at this and see now what the current possibilities are.
 
 [01:46:01] Art Bell:  
-California is not falling in the ocean, but a lot of buildings.
+California's not falling in the ocean, but-
+
+[01:46:03] Alan Vaughan:  
+No, it's not.
+
+[01:46:04] Art Bell:  
+A lot of buildings may fall in.
 
 [01:46:05] Alan Vaughan:  
 Well, you know that whole thing was started by some by a geologist who wrote a book, a little pamphlet about Edgar Cayce's predictions. And what Cayce had said was that there will be inundation by earthquakes, meaning a lot of earthquakes. But the geologist put in the word "caused by," making it sound like a water inundation. And that started it. No, I don't think California is in any danger, whatever, falling into the sea. I think all those predictions have they just become part of the cult shared.
@@ -1492,7 +1498,19 @@ SOHO.
 Yes, exactly. So I think that's technically, of course, the satellite itself might be knocked out, but that'll give us a clue.
 
 [01:54:54] Art Bell:  
-Yeah, when SOHO goes suddenly silent, look out! Something's on the way. I guess. Well, I don't know what I'd do. I'd cry. I've got about six computers in the house, and I'd probably be running around looking for lead shielding or something.
+Yeah, when SOHO goes suddenly silent, look out!
+
+[01:54:58] Alan Vaughan:  
+Yeah, yeah.
+
+[01:54:58] Art Bell:  
+Something's on the way, I guess.
+
+[01:54:59] Alan Vaughan:  
+Well-
+
+[01:54:59] Art Bell:  
+I don't know what I'd do. I'd cry. I've got about six computers in the house, and I'd probably be running around looking for lead shielding or something.
 
 [01:55:07] Alan Vaughan:  
 Yeah. Well, if you turn them off, I think that's a big help.

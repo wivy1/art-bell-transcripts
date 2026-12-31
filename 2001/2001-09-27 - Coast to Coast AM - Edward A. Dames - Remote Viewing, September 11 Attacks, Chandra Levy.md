@@ -1856,7 +1856,13 @@ What would be pointless?
 Making money off of this. It seems like a lot of callers, but several-
 
 [02:09:00] Art Bell:  
-Well, no, no, no. Wait a minute. Now this is not some new introduction since 9/11. This is you've been selling this kit for what at about six or eight months or even longer. Okay.
+Well, no, no, no. Wait a minute. Now this is not some new introduction since 9/11. This is- you've been selling this kit for what, Ed, about six or eight months or-
+
+[02:09:10] Edward A. Dames:  
+Correct.
+
+[02:09:11] Art Bell:  
+Even longer. Okay?
 
 [02:09:12] Caller 18:  
 What do you? I guess what is he trying to accomplish? And I appreciate your show. I've listened to your show before, but I guess what is he trying to accomplish with this show tonight as far as what's happening around and around the country? And I'm only simple.

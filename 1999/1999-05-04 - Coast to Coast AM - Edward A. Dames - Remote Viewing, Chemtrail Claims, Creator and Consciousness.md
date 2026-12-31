@@ -489,10 +489,16 @@ It does. Prior to his discovery, we in the military used altered states, and tha
 You know, there's really something I wanted to ask about. Ingo Swann in '82. Yes, but even before that, what about certain types in India, for example? Didn't they really almost do remote viewing, Ed?
 
 [00:50:31] Edward A. Dames:  
-Absolutely, Art. But you have to understand that it was tailored for that particular culture, and the times that that culture was immersed in. For instance, a savant in India would not be able to describe the interior mechanisms of a nuclear weapon correctly. So that would be of no use to us. We would have to introduce someone like that who was a savant, a clairvoyant. We'd have to introduce him and educate him in what we wanted in terms of technology, and that would take many years. Where we, as trained technicians, I was a scientific and technical intelligence collection officer, was fairly familiar, at least in a general way, with weapons technology. So that when I remote viewed a nuclear weapon or a biological warfare plant, I could at least describe what I was viewing, rather than just say,
+Absolutely, Art. But you have to understand that it was tailored for that particular culture, and the times that that culture was immersed in. For instance, a savant in India would not be able to describe the interior mechanisms of a nuclear weapon correctly. So that would be of no use to us. We would have to introduce someone like that who was a savant, a clairvoyant. We'd have to introduce him and educate him in what we wanted in terms of technology, and that would take many years. Where we, as trained technicians, I was a scientific and technical intelligence collection officer, was fairly familiar, at least in a general way, with weapons technology. So that when I remote viewed a nuclear weapon or a biological warfare plant, I could at least describe what I was viewing,
+
+[00:51:35] Art Bell:  
+Mm.
+
+[00:51:35] Edward A. Dames:  
+Rather than just say,
 
 [00:51:36] Art Bell:  
-Yeah, that makes-
+Yeah, that makes sense.
 
 [00:51:37] Edward A. Dames:  
 A green glass or a glass full of green goo, something like that.

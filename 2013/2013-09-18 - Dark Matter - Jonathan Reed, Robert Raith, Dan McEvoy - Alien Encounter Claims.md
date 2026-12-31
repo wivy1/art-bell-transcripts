@@ -1138,7 +1138,13 @@ And what would you do? Who would you talk to? Who could you trust? What would yo
 Sure.
 
 [01:34:58] Jonathan Reed:  
-But when we called the MUFON people, they were excited. They were. They were very happy. They gave us good information to not to tell anybody else, not to talk about it. They wanted to meet me in a public place. They asked if I could bring some of the pictures if I had had them developed, and within a day I had them developed.
+But when we called the MUFON people, they were excited. They were-
+
+[01:35:02] Art Bell:  
+I bet they were.
+
+[01:35:02] Jonathan Reed:  
+They were very happy. They gave us good information to not to tell anybody else, not to talk about it. They wanted to meet me in a public place. They asked if I could bring some of the pictures if I had had them developed, and within a day I had them developed.
 
 [01:35:27] Art Bell:  
 Within a day, okay.
@@ -1750,7 +1756,13 @@ I have seen Freddie, and I when I first met Jonathan, Jonathan had called me. I 
 Way beyond mine too.
 
 [02:14:25] Robert Raith:  
-And, Art, he was distressed. He was very sick. He had lost a lot of weight. You could tell he was shaking. He was paranoid, and you know, and rightly so. And what I had done is, you know, I had stayed up there and talked to him for a few days. We stayed at a hotel. Then I took him back to my place and began to work with him. He had severe PTSD other problems and it took some time to really get to know the man and to work with him and to do my best to aid him. He refused any other outside help. He was quite terrified. He had obviously been being pursued and he had been physically abused and all kinds of horrific things. What I decided to do as he was talking to me because he said, you know, we need to document this and he had a lot of documentation, but he wanted to put it in a form that all of us could better understand. And so that's what he did. You know, I'm a ghostwriter, and I-that's one of the reasons. You know, he communicated with me that, and I had been involved in other projects concerning people in difficult situations.
+And, Art, he was distressed. He was very sick. He had lost a lot of weight. You could tell he was shaking. He was paranoid, and you know, and rightly so. And what I had done is, you know, I had stayed up there and talked to him for a few days. We stayed at a hotel. Then I took him back to my place and began to work with him. He had severe PTSD and other problems, and-
+
+[02:15:03] Art Bell:  
+I would imagine.
+
+[02:15:03] Robert Raith:  
+It took some time to really get to know the man and to work with him and to do my best to aid him. He refused any other outside help. He was quite terrified. He had obviously been being pursued and he had been physically abused and all kinds of horrific things. What I decided to do as he was talking to me because he said, you know, we need to document this and he had a lot of documentation, but he wanted to put it in a form that all of us could better understand. And so that's what he did. You know, I'm a ghostwriter, and I-that's one of the reasons. You know, he communicated with me that, and I had been involved in other projects concerning people in difficult situations.
 
 [02:16:01] Art Bell:  
 Okay. Well, the important thing to me is you saw Freddie.
@@ -2545,7 +2557,19 @@ You spoke to the pope.
 I stayed in the Vatican for four days.
 
 [03:01:29] Art Bell:  
-Holy smokes! No pun intended. Incredible. You were invited. You were invited to the Vatican.
+Holy smokes! No pun intended.
+
+[03:01:34] Jonathan Reed:  
+An incredible experience.
+
+[03:01:34] Art Bell:  
+You were invited? You were invited to the Vatican.
+
+[03:01:37] Jonathan Reed:  
+Yes. I-
+
+[03:01:38] Art Bell:  
+Okay.
 
 [03:01:38] Jonathan Reed:  
 I was invited for two reasons. One, I had met the past Pope when I was in the hospital in Mexico some years back, and he happened to be in Mexico. And he was visiting the hospital, and I had an opportunity to talk to him because I was sick in the hospital. Also, I had actually died for 19 minutes. And-

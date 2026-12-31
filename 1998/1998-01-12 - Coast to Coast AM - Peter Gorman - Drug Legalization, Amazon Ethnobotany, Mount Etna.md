@@ -497,7 +497,7 @@ I can't report on any of it. I mean, it's I've been told pretty straight up, you
 Yeah, and so you're paying. It you've got to pay attention.
 
 [00:53:17] Peter Gorman:  
-Oh, you know, there's no question. We're not talking about me. I'm not a single guy. I can be honest. I can be a journalist, but there are certain things you get privy to in a small place like the Amazon. It's small in terms of where the populace is, and in those places, you other people make the rules. And as much as I can disagree with policies of the U.S. government, as much as I will fight to change them, it still is the U.S. government where there is a certain, in the end, reasonableness for most of us. In other parts of the world, we don't have that. You know, and you don't have the luxury of being able to tell the government to jump in the lake and talk about it the next morning, and Peru is certainly one of those.
+Oh, you know, there's no question. We're not talking about me. I'm not a single guy. I can be honest. I can be a journalist, but there are certain things you get privy to in a small place like the Amazon. It's small in terms of where the populace is, and in those places, you other people make the rules. And as much as I can disagree with policies of the U.S. government, as much as I will fight to change them, it still is the U.S. government where there is a certain, in the end, reasonableness for most of us. In other parts of the world, we don't have that. You know, and you don't have the luxury of being able to tell the government to jump in the lake and talk about it the next morning, and Peru is certainly one of those places.
 
 [00:54:04] Art Bell:  
 Believe me, I understand. Why do you go to Peru? Why do you go to South America? Why?
@@ -938,7 +938,19 @@ I've never done a year, but two months last two months, three months last three.
 Does it really?
 
 [01:31:32] Peter Gorman:  
-Yeah. Oh, we'll see. It went up past the two-month line. It really, it's a real change. So, I'm excited. I'm going to be renting my sister-in-law's riverboat, one of the biggest riverboats in all of Peruvian Amazonia, about 120 feet long and 30 feet wide with three decks, and you know, I'm going to do some plant collecting out there and some fossil collecting and some artifact collecting and play with my kids and you know.
+Yeah.
+
+[01:31:33] Art Bell:  
+Oh, we'll see if a y-
+
+[01:31:33] Peter Gorman:  
+I mean, once I'm past the two-month line, it really, it's a real change.
+
+[01:31:38] Art Bell:  
+Huh.
+
+[01:31:39] Peter Gorman:  
+So, I'm excited. I'm going to be renting my sister-in-law's riverboat, one of the biggest riverboats in all of Peruvian Amazonia, about 120 feet long and 30 feet wide with three decks, and you know, I'm going to do some plant collecting out there and some fossil collecting and some artifact collecting and play with my kids and you know.
 
 [01:32:05] Art Bell:  
 Yeah, I know.

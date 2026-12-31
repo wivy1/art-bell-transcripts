@@ -1040,7 +1040,13 @@ Right, right.
 any earlier, lest you would have been the one chopped.
 
 [00:57:25] Caller 12:  
-That's true. You know, we thought of that. We thought, oh my God, you know, I'm glad we, you know, didn't go any further than the end of that porch. And but we were just terrified. I just, you know, stayed completely. I don't think we even went outside till, you know, the sun was completely up and it was warm. And
+That's true. You know, we thought of that. We thought, oh my God, you know, I'm glad we, you know, didn't go any further than the end of that porch. And but we were just terrified. I just, you know, stayed completely. I don't think we even went outside till, you know, the sun was completely up and it
+
+[00:57:40] Art Bell:  
+Yep.
+
+[00:57:40] Caller 12:  
+Was warm, and-
 
 [00:57:41] Art Bell:  
 These things impress you for all their- all your life, don't they?
@@ -1274,16 +1280,34 @@ It was funny. It was the same language that I heard in my mind. You know, so I
 You called-
 
 [01:05:51] Caller 14 (Tom):  
-called up Teresa right away. What happened, Teresa? She said, "Mom passed away about an hour and fifteen minutes ago, something like that." It was exactly the same time when.
+called up Teresa right away. What happened, Teresa? She said, "Mom passed away about an hour and fifteen minutes ago, something like that."
+
+[01:06:00] Art Bell:  
+Yep.
+
+[01:06:00] Caller 14 (Tom):  
+It was exactly the same time when-
 
 [01:06:03] Art Bell:  
-When you visited me, yes, in the middle of a busy but boring class.
+When you s-
+
+[01:06:03] Caller 14 (Tom):  
+She visited me in class-
+
+[01:06:04] Art Bell:  
+Yes, in the middle of a busy but boring class.
 
 [01:06:08] Caller 14 (Tom):  
-Yeah, civil procedure class, and it was just.
+Yeah, civil procedure class, and it was just-
 
 [01:06:12] Art Bell:  
-It was amazing. There's no question in your mind, is there, that that was your mother?
+There's no-
+
+[01:06:12] Caller 14 (Tom):  
+It was amazing because-
+
+[01:06:13] Art Bell:  
+There's no question in your mind, is there, that that was your mother?
 
 [01:06:15] Caller 14 (Tom):  
 No question, because I've never had an experience like that before. Since.
@@ -1292,7 +1316,7 @@ No question, because I've never had an experience like that before. Since.
 Yeah.
 
 [01:06:18] Caller 14 (Tom):  
-And it's just like she came and said, "Actually, when she visited me, it was about an hour and fifteen minutes after she had passed away, California time."
+And it's just like she came and said- Actually, when she visited me, it was about an hour and fifteen minutes after she had passed away, California time.
 
 [01:06:27] Art Bell:  
 I've got you.
@@ -2744,13 +2768,19 @@ No clouds, no nothing.
 Thunder and lightning inside the house?
 
 [02:14:31] Caller 29 (Lance):  
-Yeah, she saw the flashes going through the windows and so we kind of took this story like ho hum
+Yeah, she saw
+
+[02:14:32] Art Bell:  
+Okay.
+
+[02:14:32] Caller 29 (Lance):  
+The flashes going through the windows and so we kind of took this story like ho hum.
 
 [02:14:39] Art Bell:  
-Yeah, right.
+Yeah, right, sir.
 
 [02:14:39] Caller 29 (Lance):  
-Sir and yeah and so me and my friend was in the back room there where she used to stay and they had like a couch back there and kind of like a game room with a dartboard and we're standing there throwing darts and we're talking about yeah what do you think Jenny you think she's a little too much to drink or something during that night when she saw these clouds and this thunderstorm and stuff.
+And yeah, and so me and my friend was in the back room there where she used to stay and they had like a couch back there and kind of like a game room with a dartboard and we're standing there throwing darts and we're talking about yeah what do you think Jenny you think she's a little too much to drink or something during that night when she saw these clouds and this thunderstorm and stuff.
 
 [02:15:08] Art Bell:  
 Yes.
@@ -2792,7 +2822,13 @@ Yeah,
 Very bad. That's even worse than the darts.
 
 [02:16:22] Caller 29 (Lance):  
-Yeah, well, the wedding ended up just well, the wedding ended up pretty good, but the marriage didn't turn out too good. The marriage- oh, you know what you? Oh, I wanted to tell you. You know what you got to do tonight?
+Yeah, well, the wedding ended up just well, the wedding ended up pretty good, but the marriage didn't turn out too good.
+
+[02:16:27] Art Bell:  
+The marriage-
+
+[02:16:32] Caller 29 (Lance):  
+But anyway, oh, you know what you- Oh, I wanted to tell you. You know what you ought to do tonight?
 
 [02:16:35] Art Bell:  
 What's that?
@@ -3574,7 +3610,7 @@ Hi, Art. This is Marcy calling from Juneau, Alaska.
 Well, Juneau, Alaska. Hi, Marcy. How are you?
 
 [02:49:32] Caller 39 (Marcy):  
-I'm doing fine. My husband and I have just started watching your show, and we enjoyed a great deal.
+I'm doing fine. My husband and I have just started watching your show, and we enjoy it a great deal.
 
 [02:49:36] Art Bell:  
 Do you actually sit there and stare at the radio?
@@ -3588,6 +3624,10 @@ Oh, I see. All right.
 [02:49:47] Caller 39 (Marcy):  
 And I have a story that has a very good moral behind it: not to play with a Ouija board.
 
+[02:49:56] Art Bell:  
+Ah.
+
+[02:49:58] Caller 39 (Marcy):  
 My very best friend used to babysit in a house, and she babysat for years there. The house was always, you know, warm, happy home.
 
 And a new family moved into the home, and she was recommended to the family as babysitter, and she began babysitting for this new family, and the house began to change. It became a very gloomy house, you know. Things very odd things would go on. The dog would go crazy at you know any time.

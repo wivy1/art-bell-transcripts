@@ -1733,7 +1733,13 @@ Right.
 And it kept washing over me so strongly, and I finally, I said a word I can't repeat here, and I got up, opened the curtain, looked out at my car, said another word I can't repeat here, went back and sat down and started watching the news again. 30 seconds goes by. All of this begins washing over me again and again and again. I got angry with myself. I walked back over. I looked out the window. There was my car looking just fine. Here's a guy walking down the sidewalk out to toward my car. He gets in the car in front of mine, starts his engine, puts it in reverse, and slams into my car. I tell you, Dale, it scared me so badly that I sank to my knees. But I was mindful enough to get up and yell out, you know, open the sliding door and yell out, "Hey, I saw that. Got your license number," he said. "I'm stopping. I'm stopping," and that's all there was to it. But there was no question about it, Dale. Something was really telling me what about was about to happen, and then it happened. What? What was that?
 
 [02:06:38] Dale Graff:  
-Wonderful. This is exactly the kind of thing I address in Tracks in the Psychic Wilderness because I think this is really where most people can best benefit from opening up to their psi talents. I suspect that we all, at all times, are kind of scanning around to see what's coming our way in the future. In this case, you probably picked up the intention of the man, and you sensed what he would then be doing when he got into his car. It lurked for you. These are not uncommon things. The research literature is full of these types of little premonitions.
+Wonderful. This is exactly the kind of thing I address in Tracks in the Psychic Wilderness because I think this is really where most people can best benefit from opening up to their psi talents. I suspect that we all, at all times, are kind of scanning around to see what's coming our way in the future. In this case, you probably picked up the intention of the man, and you sensed what he would then be doing when he got into his car.
+
+[02:07:05] Art Bell:  
+Huh.
+
+[02:07:05] Dale Graff:  
+It was an alert for you. These are not uncommon things. The research literature is full of these types of little premonitions.
 
 [02:07:11] Art Bell:  
 Well, wait a minute. How could that man know that he was about to go out and hit my car?

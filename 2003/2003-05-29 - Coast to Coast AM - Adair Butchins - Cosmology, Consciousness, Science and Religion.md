@@ -2025,7 +2025,7 @@ Mm.
 to various events. But as you go up the intelligence ladder with animals, you become more and more free will because free will becomes very useful both to the victim and the predator.
 
 [02:43:09] Art Bell:  
-To the degree, actually, that in some mammals, particularly those that we keep as house pets, for example, there appears to be so much free will and identity that one might as easily assign the concept of a soul, if that's what it is,
+To the degree, actually, that in some mammals, particularly those that we keep as household pets, for example, there appears to be so much free will and identity that one might as easily assign the concept of a soul, if that's what it is,
 
 [02:43:25] Adair Butchins:  
 Oh, yes.

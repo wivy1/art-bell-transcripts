@@ -1508,7 +1508,7 @@ Christensen said these were mesas. Go down to the second image.
 They do look like mesas.
 
 [01:41:55] Richard C. Hoagland:  
-Yeah. Well, have you ever seen mazes with double walls?
+Yeah. Well, have you ever seen mesas with double walls?
 
 [01:41:58] Art Bell:  
 Well, in other words, if you look at the center one, there's a particularly striking outline that looks lower or more jagged or away from a little bit. Okay. It looks kind of like a mesa.

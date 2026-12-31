@@ -1577,10 +1577,22 @@ Yeah, a couple- almost a decade ago.
 You would think though that it would be somewhat inefficient in the sense that only a small portion of the solar cells covering a round battery would be exposed to the sun.
 
 [02:36:02] Caller 15:  
-You just leave them in the sun for an hour or two, for a couple more hours.
+Well, yeah, but you just leave them in the sun for an hour or two,
+
+[02:36:05] Art Bell:  
+No, I-
+
+[02:36:06] Caller 15:  
+Or a couple more hours and-
 
 [02:36:07] Art Bell:  
-No, I understand, sir. Thank you very much. I'm just saying it would be interesting, but inefficient design in that the battery, being round, I presume it was, would only have a very small percentage of it pointed at the sun at any given time. Whereas a flat- now they have some pretty interesting solar panels that will charge, oh, I don't know, nickel-metal hydride batteries, very efficient batteries, for example, and these solar panels will just fold up, kind of like a blanket, almost like a blanket. They're really, really interesting. Yeah, I'm beginning to get a lot of information on the goo in Texas. I'm calling it goo. It's not really. It's mold. From Kevin in Texas City, Texas: "Art, we are having homes completely gutted and rebuilt due to mold. Hygienists have also found a black carbon growth that isn't a health problem. Let me know if you want more info." Sure, I do. I had not heard about this until now. Black mold. I'll try and call it mold. International line, you're on the air. Hello.
+No, I under-
+
+[02:36:07] Caller 15:  
+No matter what.
+
+[02:36:08] Art Bell:  
+I understand, sir. Thank you very much. I'm just saying it would be interesting, but inefficient design in that the battery, being round, I presume it was, would only have a very small percentage of it pointed at the sun at any given time. Whereas a flat- now they have some pretty interesting solar panels that will charge, oh, I don't know, nickel-metal hydride batteries, very efficient batteries, for example, and these solar panels will just fold up, kind of like a blanket, almost like a blanket. They're really, really interesting. Yeah, I'm beginning to get a lot of information on the goo in Texas. I'm calling it goo. It's not really. It's mold. From Kevin in Texas City, Texas: "Art, we are having homes completely gutted and rebuilt due to mold. Hygienists have also found a black carbon growth that isn't a health problem. Let me know if you want more info." Sure, I do. I had not heard about this until now. Black mold. I'll try and call it mold. International line, you're on the air. Hello.
 
 [02:37:15] Caller 16:  
 Good evening.

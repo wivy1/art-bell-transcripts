@@ -1230,7 +1230,7 @@ I don't, I don't see that. Truthfully, we talked a little bit before about measu
 Yes.
 
 [01:52:03] Wil McCarthy:  
-And being an engineer, I tend to see things very much in that light. And as a science fiction writer, I try to project that belief into the future that absolutely there will be horrible things that happen that we can't predict. Every technology that we unleash on the world is going to have its good effects and its bad effects, and the bad effects are maybe harder to predict than the good effects. So we don't necessarily know what's going to bite us, or when, or how, and that's kind of a daunting concept. But we're not helpless either. We're not completely at the mercy of forces that are beyond our control. These things are under our control.
+And being an engineer, I tend to see things very much in that light. And as a science fiction writer, I try to project that belief into the future that absolutely there will be horrible things that happen that we can't predict. Every technology that we unleash on the world is going to have its good effects and its bad effects, and the bad effects are maybe harder to predict than the good effects. So we don't necessarily know what's going to bite us, or when, or how, and that's kind of a daunting concept. But we're not helpless either. We're not completely at the mercy of forces that are beyond our control. These things are under our control. We can-
 
 [01:52:44] Art Bell:  
 One of the great applications that would appear to be true with regard to manipulation of things at the atomic level would be the manipulation of magnetism. True?

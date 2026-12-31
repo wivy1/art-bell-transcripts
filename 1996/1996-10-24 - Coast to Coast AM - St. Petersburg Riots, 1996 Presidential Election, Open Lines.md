@@ -2140,16 +2140,16 @@ Sure.
 Back in prohibition was the only other time where we had drive-by shootings in this country. You've taken something, many substances, and you've made them like gold, to where now the average street bum on the street has something that he can fight the guy a couple streets over for,
 
 [01:45:08] Art Bell:  
-And
+Mm-hmm.
 
 [01:45:09] Caller 30 (Gordon):  
-It puts a lot of innocent people at risk.
+And it puts a lot of innocent people at risk.
 
 [01:45:13] Art Bell:  
-And
+Mm-hmm.
 
 [01:45:14] Caller 30 (Gordon):  
-As far as the borders, I believe that if we got rid of the welfare policy, just like young young mothers, if their teenage mothers, if they're having a problem with their family at home, the government says to them.
+And as far as the borders, I believe that if we got rid of the welfare policy, just like young mothers, if they're teenage mothers, if they're having a problem with their family at home, the government says to them.
 
 [01:45:28] Art Bell:  
 Welfare or not, sir, we remain an economic magnet. And if you doubt that, do a little travel down south.

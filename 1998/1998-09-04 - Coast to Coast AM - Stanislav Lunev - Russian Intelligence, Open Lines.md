@@ -647,7 +647,13 @@ Washington D.C.
 Oh no! No, it's very far from my place.
 
 [00:46:55] Art Bell:  
-All right, Stan. When? Let's see. How long did you live in Russia altogether? In Russia. Yep.
+All right, Stan. When? Let's see. How long did you live in Russia altogether?
+
+[00:47:06] Stanislav Lunev:  
+In Russia?
+
+[00:47:07] Art Bell:  
+Yep.
 
 [00:47:08] Stanislav Lunev:  
 All my life.
@@ -701,7 +707,7 @@ Yeah, we took a cruise to Russia, and I went to Moscow. Even I got to eat lunch 
 Actually, very little which was changed, and this example you provided with this young man. I am sorry about this once, but actually, this is hospitality Russian style,
 
 [00:50:16] Art Bell:  
-Hospitality Russian style. Up. So, early in your life, you were coming up just like I was. We're about same age, during the Cold War, the long Cold War. You and I, I was on this side, you were over there. Both of us living through the Cold War. Only, you were in the Soviet military, right?
+Hospitality Russian style. So, early in your life, you were coming up just like I was. We're about same age, during the Cold War, the long Cold War. You and I, I was on this side, you were over there. Both of us living through the Cold War. Only, you were in the Soviet military, right?
 
 [00:50:43] Stanislav Lunev:  
 Yes.
@@ -710,7 +716,13 @@ Yes.
 What rank were you? What did you do in the Soviet military?
 
 [00:50:49] Stanislav Lunev:  
-Last military rank, colonel. A colonel. I don't know why, but in America, military people prefer to say full colonel. Why? I don't know.
+Last military rank, colonel.
+
+[00:50:53] Art Bell:  
+A colonel?
+
+[00:50:53] Stanislav Lunev:  
+I don't know why, but in America, military people prefer to say full colonel. Why? I don't know.
 
 [00:50:59] Art Bell:  
 A full colonel.
@@ -1526,10 +1538,10 @@ You know that now there are no some kind of ideological disputes between Russian
 Here in America, America, American imperialism. Here in America, many people think we have two governments: that we have one secret government and one very public government. Do you believe that in Russia there are really two governments, one that we see with Boris Yeltsin sometimes, and another government behind the scenes that is still holding all the power?
 
 [02:05:41] Stanislav Lunev:  
-No, I don't think so, because this government, which you can see President Yeltsin and around him, is real government, corrupted, with criminals, but it's real government.
+No, I don't think so, because this government, which you can see President Yeltsin and around him, is real government, corrupted, connected with criminals, but it's real government.
 
 [02:05:56] Art Bell:  
-What is a real government? A real corrupted government.
+But it's a real government. A real corrupted government.
 
 [02:06:01] Stanislav Lunev:  
 Yes. And Yeltsin, by the way, a couple years ago, he need to recognize openly that just now Russia is a criminal state, and of course he didn't mention about himself, but everybody, include himself, in this criminal system.
@@ -1628,7 +1640,13 @@ You know, this hardline communists they never believed in ideas which will prono
 I'm going to ask you again: What should we watch for? What would be very dangerous in Russia if we saw a civil war? Would that be a very dangerous time for us here? If we saw the communists begin to take over and a coup d'état with Yeltsin out and Gorbachev in, or something like that, what would we watch for?
 
 [02:19:28] Stanislav Lunev:  
-Let's say that just now is necessary to watch what's going on in Russia very attentively because you know that Russian President Boris Yeltsin he is not good health. Actually, he is sick, tired and ill, and plus he has well-known very bad habit. Actually, he is drunk, and every other day something could be happened with him. But if it will happen with him now, it would be constitutional crisis in Russia. And keep in mind that according to Russian Constitution, he could be succeed by his prime minister only. But in current time, when he fired former prime minister Yank Piosan Sergei Kiriyenko two weeks ago, he tried to receive this parliament agreement for his old buddy, Mr. Chernomyrdin. But parliament rejected candidacy of Chernomyrdin, and just now there is no constitutional successor for president. And if something happened with Yeltsin, nobody will not replace him, and in time, without power, it's very good time for very strange people come to power.
+Let's say that just now is necessary to watch what's going on in Russia very attentively because you know that Russian President Boris Yeltsin he is not good health. Actually, he is sick, tired and ill, and plus he has well-known very bad habit. Actually, he is drunk, and every other day something could be happened with him. But if it will happen with him now, it would be constitutional crisis in Russia. And keep in mind that according to Russian Constitution, he could be succeed by his prime minister only. But in current time, when he fired former prime minister, young person, Sergei Kiriyenko two weeks ago,
+
+[02:20:30] Art Bell:  
+Mm-hmm.
+
+[02:20:30] Stanislav Lunev:  
+he tried to receive this parliament agreement for his old buddy, Mr. Chernomyrdin. But parliament rejected candidacy of Chernomyrdin, and just now there is no constitutional successor for president. And if something happened with Yeltsin, nobody will not replace him, and in time, without power, it's very good time for very strange people come to power.
 
 [02:21:07] Art Bell:  
 Yes, and that would be a very dangerous moment for the West.
@@ -2611,14 +2629,26 @@ Okay, welcome. That would be CKLW, I imagine.
 [03:22:52] Caller 23 (Howard):  
 Ah, right now I'm listening. No, CKLW don't carry you for the last hour. Right now I'm listening to you out of
 
-[03:22:59] Art Bell:  
-WLS. Where?
+[03:23:00] Art Bell:  
+WLS.
 
-[03:23:01] Caller 23 (Howard):  
+[03:23:00] Caller 23 (Howard):  
+Philadelphia.
+
+[03:23:01] Art Bell:  
+Where?
+
+[03:23:02] Caller 23 (Howard):  
 Philadelphia.
 
 [03:23:03] Art Bell:  
-Philadelphia. 1210. Man.
+Philadelphia.
+
+[03:23:03] Caller 23 (Howard):  
+1210.
+
+[03:23:04] Art Bell:  
+Man.
 
 [03:23:05] Caller 23 (Howard):  
 Oh, it's a big one. It reaches out there.
@@ -2759,10 +2789,10 @@ The obscurantism.
 So this it fits right into that same category.
 
 [03:29:32] Caller 25:  
-I called you the other night to tell you that the experiments that you're doing, when it's done for love and for the no personal aggrandizement for the betterment of humanity. That no negative repercussions will ever come of that, ever. And I must enhance that. I tell you that most sincerely. And I also want to say that as I've watched you grow, and in your popularity and in your success, you have become more and more humble, and that is a very, very good sign. And I compliment you. And well,
+I called you the other night to tell you that the experiments that you're doing, when it's done for love and for the no personal aggrandizement for the betterment of humanity. That no negative repercussions will ever come of that, ever. And I must enhance that. I tell you that most sincerely. And I also want to say that as I've watched you grow, and in your popularity and in your success, you have become more and more humble, and that is a very, very good sign. And I compliment you. And-
 
 [03:30:07] Art Bell:  
-thank you. In some ways, you really are correct. I'm more considerate. As a matter of fact, you know what? I don't even think it's proper that somebody in my position have any influence. And I do have influence, and that's wrong. I think it's wrong.
+Well, thank you. In some ways, you really are correct. I'm more considerate. As a matter of fact, you know what? I don't even think it's proper that somebody in my position have any influence. And I do have influence, and that's wrong. I think it's wrong.
 
 [03:30:29] Caller 25:  
 No,

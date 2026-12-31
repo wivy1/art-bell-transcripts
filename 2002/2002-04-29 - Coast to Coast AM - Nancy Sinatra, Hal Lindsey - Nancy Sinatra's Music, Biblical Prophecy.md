@@ -1397,7 +1397,13 @@ Yes, and this may be why the Book of Revelation calls it Mystery Babylon?
 Yeah, that's right. Maybe so, huh?
 
 [02:33:49] Hal Lindsey:  
-Yeah, because you know the first religion man ever followed was built around astrology, and on the plains of Shinar, and what became known as Babel, and that's where Babylon came from. But the first religion man ever had was built around the stars, the study of the stars, and it's interesting how that has been passed down, isn't it, from one religious system to another, and it's disturbing that you find it also resident within the Vatican.
+Yeah, because you know the first religion man ever followed was built around astrology, and on the plains of Shinar, and what became known as Babel, and that's where Babylon came from. But the first religion man ever had was built around the stars, the study of the stars, and it's interesting how that has been passed down -
+
+[02:34:17] Art Bell:  
+Isn't it?
+
+[02:34:18] Hal Lindsey:  
+From one religious system to another, and it's disturbing that you find it also resident within the Vatican.
 
 [02:34:26] Art Bell:  
 There is an increasing global anti-Semitism now, I mean, obviously there is, and it's really increasing quickly. That would be climbing the same hill,

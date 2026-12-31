@@ -3011,10 +3011,10 @@ No, I was nowhere near there.
 All right, caller, go ahead.
 
 [01:46:39] Caller 18:  
-Another thing too that you had said, which I thought was kind of interesting, was, and you said it to me, and I don't know if you're, if you feel, I don't know what you would say about it. I don't about the psychics. Remember, you said that they had kind of like forecasted or told you some things growing up. There was a couple times you had talked to them, and they said something to you about the timeline. Do you remember saying anything about that?
+Another thing too that you had said, which I thought was kind of interesting, was, and you said it to me, and I don't know if you're, if you feel, I don't know what you would say about it. I don't about the psychics. Remember, you said that they had kind of like forecasted or told you some things growing up. There was a couple times you had talked to them, and they said something to you about the timeline. Do you remember saying anything about that? Are you there?
 
-[01:47:07] Art Bell:  
-Are you there, man? Man.
+[01:47:08] Art Bell:  
+Man? Man.
 
 [01:47:09] Mike Marcum:  
 Huh?
@@ -3029,7 +3029,13 @@ Something about psychics?
 About psychics, and they kind of looked into your future, and they kind of there was like three different ones over a period of growing up years.
 
 [01:47:21] Mike Marcum:  
-No, basically I just asked them when I was going to die, and they all basically the same, roughly the same thing.
+No, basically I just asked them when I was going to die, and they all basically the same-
+
+[01:47:25] Caller 18:  
+Yeah, that was it, that-
+
+[01:47:27] Mike Marcum:  
+roughly the same thing.
 
 [01:47:28] Art Bell:  
 What did they say?

@@ -2592,7 +2592,7 @@ Now I'm gonna I'm yeah, I know. It's a backup. And anyway, then there's one othe
 Okay,
 
 [01:58:02] Art Bell:  
-I lived in a residential neighborhood in Las Vegas. I and a friend of mine built the cable system in Las Vegas, which was at that time was Times Mirror, and we built all the cable amps and the microwave shots, carsban microwave shots, and so forth and so on. So anyway, I had access to a lot of equipment.
+I lived in a residential neighborhood in Las Vegas. I and a friend of mine built the cable system in Las Vegas, which was at that time was Times Mirror, and we built all the cable amps and the microwave shots, CARS band microwave shots, and so forth and so on. So anyway, I had access to a lot of equipment.
 
 And I took a single a channel seven modulator. A channel seven modulator, which was really designed for cable use, and took a line amplifier, cable line amplifier, a big one, and opened that sucker all the way up. Put a dipole up about 25 feet, and went on the air on channel seven, full color and video, and we played movies, and we played movies and played movies, and you could see that sucker two miles away.
 

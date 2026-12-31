@@ -217,7 +217,13 @@ But I will say is that we did bring it upon ourselves
 By doing what?
 
 [00:27:34] Caller 2 (Sherry):  
-We just don't stay out of other people's business. We just always have to be there, and we people look to us to police the world, to fight their battles, to rebuild their cities after we tear them down for them. You I had my way, I would call every American citizen home, kick every non-citizen out, put the military on our borders, and start cleaning up our own backyard first. You know, I think we're tired. We're tired of putting on shoes made in Japan, waving flags made in China, getting in Japanese cars, getting Arab oil in it.
+We just don't stay out of other people's business. We just always have to be there, and we people look to us to police the world, to fight their battles, to rebuild their cities after we tear them down for them. You know, if I had my way,
+
+[00:27:53] Art Bell:  
+Yes.
+
+[00:27:53] Caller 2 (Sherry):  
+I would call every American citizen home, kick every non-citizen out, put the military on our borders, and start cleaning up our own backyard first. You know, I think we're tired. We're tired of putting on shoes made in Japan, waving flags made in China, getting in Japanese cars, getting Arab oil in it.
 
 [00:28:21] Art Bell:  
 Sherry,
@@ -346,10 +352,28 @@ If somebody comes after you to murder you or your family. What do you do?
 You battle.
 
 [00:31:30] Art Bell:  
-You battle. You battle. All right. Well, this is.
+Yeah, you-
 
 [00:31:31] Caller 3:  
-So they don't want to call it a war. Call it a know, and it's gone on since time, hasn't it?
+You battle.
+
+[00:31:31] Art Bell:  
+You battle. All right. Well-
+
+[00:31:32] Caller 3:  
+Yeah.
+
+[00:31:32] Art Bell:  
+This is-
+
+[00:31:32] Caller 3:  
+So they don't want to call it a war. Call it a battle. You know, and it's
+
+[00:31:37] Art Bell:  
+You just-
+
+[00:31:37] Caller 3:  
+Gone on since time, hasn't it?
 
 [00:31:38] Art Bell:  
 You just object to the word. Actually, I'm rather pleased that they're using the word war. To be honest with you, because in the past we've always used police action. Then we've had advisors, and you know we've called a lot of different things, operation this and operation that. Let's face it: when somebody blows away two 110-story buildings, hits the Pentagon, kills thousands of Americans, that's war.
@@ -780,7 +804,7 @@ Unfortunately,
 What do you know about Osama bin Laden?
 
 [01:08:14] David Hagberg:  
-Well, first of all, he's a bright guy. For some reason, and nobody really knows yet. I don't know if we'll ever know, but he's twisted this religion, Islam, so out of proportion to what. I mean, the Quran.
+Well, first of all, he's a bright guy. He's twisted for some reason, and nobody really knows yet. I don't know if we'll ever know, but he's twisted this religion, Islam, so out of proportion to what. I mean, the Quran.
 
 [01:08:30] Art Bell:  
 Well, you were saying though that he was a playboy. You know, he had.
@@ -2060,7 +2084,7 @@ Oh, a little tired.
 Yeah, I guess. Now I know what time you are, anyway. Yes.
 
 [02:48:32] Caller 17:  
-As the caller mentioned earlier, and I heard it mentioned to Ian. Not getting into numerology again, but about 9/11 being the date of Muhammad, the founder of the Muslim religions, birthday. I wanted to get your opinion on a belief that I have. I believe that bin Laden enjoyed the martyrdom bestowed upon him after Clinton's waste of you know all the missiles and money and manpower, so much so that he used this feigned self-suffering to create his own religion, separate and apart from the Islamic faith.
+As the caller mentioned earlier, and I heard it mentioned to Ian. Not getting into numerology again, but about 9/11 being the date of the original Muhammad, the founder of the Muslim religion's birthday. I wanted to get your opinion on a belief that I have. I believe that bin Laden enjoyed the martyrdom bestowed upon him after Clinton's waste of you know all the missiles and money and manpower, so much so that he used this feigned self-suffering to create his own religion, separate and apart from the Islamic faith.
 
 [02:49:25] Art Bell:  
 That's probably a pretty good point.

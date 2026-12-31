@@ -2603,7 +2603,7 @@ Okay.
 Pacific Coast Time.
 
 [02:13:55] Art Bell:  
-All right. And do you have, you know, a catalog?
+All right. And do you have, you know, a catalog of stuff?
 
 [02:14:01] Evelyn Paglini:  
 Yes, I have a free catalog. If anybody would send a dollar, I will send out my how-to catalog.

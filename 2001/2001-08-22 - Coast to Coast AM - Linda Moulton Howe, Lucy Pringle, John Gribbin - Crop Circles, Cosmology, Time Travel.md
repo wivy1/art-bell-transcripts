@@ -2562,7 +2562,7 @@ Yes.
 With your back, but anyway, about the little boy, the picture that was on your website with the black mask on the little boy.
 
 [03:07:37] Art Bell:  
-Oh, I must tell you, ma'am, I received an email-
+Oh, I must tell you, ma'am, I received an email from a-
 
 [03:07:41] Caller 24 (Rhonda):  
 That's what I wanted to know.
@@ -3207,7 +3207,13 @@ The one in England, the one with the four hundred and
 409 circles. Yes,
 
 [03:30:43] Caller 33 (Steve):  
-Correct. And it said that the larger circles were as big as 70 feet in diameter.
+Correct. And it said that the larger circles were as big as 70 feet-
+
+[03:30:48] Art Bell:  
+Yeah.
+
+[03:30:48] Caller 33 (Steve):  
+in diameter.
 
 [03:30:49] Art Bell:  
 Yeah, big.

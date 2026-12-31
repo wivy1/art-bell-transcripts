@@ -307,7 +307,7 @@ Yes. I just discovered you a couple of nights ago, actually, and this is the mos
 Thank you. Eclectic. It is true. I am... I... That's what this is. It's utterly different, and I never know where it's going to go, and that's all the fun of it.
 
 [00:34:57] Caller 3:  
-Well, I know it's like sort of it's a and conscious conscious dream of consciousness. If I can coin a term, but I too have a radio background, not on the air per se, but I've worked in radio in various capacities, and I wanted to say that I would I was aware of the 75th anniversary thing, and you obviously have such a great love of the medium. This is why you're so effective in it. So you said it may not be consequential to many listeners, but I do share the joy that you and your wife have in starting that new venture at such a historic time. And also, while I'm
+Well, I know it's like sort of it's a and conscious conscious dream of consciousness. If I can coin a term, but I too have a radio background, not on the air per se, but I've worked in radio in various capacities, and I wanted to say that I would I was aware of the 75th anniversary thing, and you obviously have such a great love of the medium. This is why you're so effective in it. So you said it may not be consequential to many listeners, but I do share the joy that you and your wife have in starting that new venture at such a historic time. And also, while I'm down-
 
 [00:35:37] Art Bell:  
 Well, that's what it is. It's an adventure.
@@ -1438,13 +1438,19 @@ I suppose you wear gloves.
 Now, I would like to ask you this,
 
 [01:33:34] Reginald E. Alton:  
-Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a briefcase was searched after three days, which alone is a bit late to search something after a violent death, a suicide, an alleged suicide. Then it was searched again about several days later. Then all of a sudden, these little bits were found.
+Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a briefcase was searched after three days, which alone is a bit late to search something after a violent death, a suicide, an alleged suicide. Then it was searched again about several days later.
+
+[01:33:59] Art Bell:  
+Then all of a sudden there it was, yeah.
+
+[01:34:00] Reginald E. Alton:  
+Then these little bits were found.
 
 [01:34:02] Art Bell:  
-Now there you are. Was it possible, or is it possible for you as a handwriting expert to determine whether this was done slowly and deliberately, or whether it was a rather fast attempt at a forgery? Is it possible?
+Now there you are. Was it possible, or is it possible for you as a handwriting expert to determine whether this was done slowly and deliberately, or whether it was a rather fast attempt at a forgery? Is it possible to-
 
 [01:34:19] Reginald E. Alton:  
-It was done slowly and deliberately. In my opinion, it is just like somebody copying a picture. The forger copies what he sees. He makes quite deliberate strokes, and then he deliberately adds little bits where it... where he's not got it quite right first time. It doesn't look written to me, which Foster's writing, which is open and easy and moves freely. Does. I don't think, by the way, that these differences are because the writer was under stress. They're not. I've seen many documents, many pieces of handwriting written under stress. I've seen a lot of handwriting by undergraduates who are under stress of various kinds: work stress, or emotional stress, or sexual stress, or something.
+It was slow- done slowly and deliberately. In my opinion, it is just like somebody copying a picture. The forger copies what he sees. He makes quite deliberate strokes, and then he deliberately adds little bits where it... where he's not got it quite right first time. It doesn't look written to me, which Foster's writing, which is open and easy and moves freely. Does. I don't think, by the way, that these differences are because the writer was under stress. They're not. I've seen many documents, many pieces of handwriting written under stress. I've seen a lot of handwriting by undergraduates who are under stress of various kinds: work stress, or emotional stress, or sexual stress, or something.
 
 [01:35:12] Art Bell:  
 Or, or stress that you probably produce for them.

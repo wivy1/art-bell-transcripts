@@ -695,10 +695,16 @@ Yeah, you're.
 Why could not our beloved Creator create something somewhere else?
 
 [00:46:52] Art Bell:  
-Well, he could, and the answer is, sir. The answer is he could, but the people who worship want to think that they are the only ones that were created. Right,
+Well, he could, and the answer is, sir. The answer is he could, but-
+
+[00:46:57] Caller 9:  
+Sure.
+
+[00:46:58] Art Bell:  
+But the people who worship want to think that they are the only ones that were created.
 
 [00:47:02] Caller 9:  
-But I mean that's kind of an angle on it, sir. You know,
+Right. But I mean that's kind of an angle on it, sir. You know,
 
 [00:47:06] Art Bell:  
 Well it's an angle. I
@@ -1237,7 +1243,13 @@ All right, get into that phone and speak up.
 Okay. Well, what I'm interested in is I missed your show yesterday, and I was wondering I didn't hear Linda Moulton Howe on on Sunday like I expected it.
 
 [01:03:57] Art Bell:  
-Well, that's too bad because she was on, and we repeated it last night. So you missed it not once but twice. That's terrible. Yes, it is.
+Well, that's too bad because she was on, and we repeated it last night. So you missed it not once but twice.
+
+[01:04:04] Caller 16:  
+That's terrible.
+
+[01:04:05] Art Bell:  
+Yes, it is.
 
 [01:04:06] Caller 16:  
 Okay. Second question is: If you're wiretapped,
@@ -3100,13 +3112,25 @@ All right, we're giving you an A plus then on your prediction. So the next time 
 Well, Art, you have a great show, and I love every minute of it.
 
 [02:06:15] Art Bell:  
-All right,
+All right, take-
 
 [02:06:15] Caller 35:  
-I never get in that much, so.
+But I never get in that much, so.
 
 [02:06:17] Art Bell:  
-Well, you're in now. It's very hard. Take advantage of the paranoid line. Bye. All right, goodbye. We're restricting that line just to paranoids. Wildcard line, you're on the air. Hello.
+Well, you're in now.
+
+[02:06:18] Caller 35:  
+It's very hard.
+
+[02:06:19] Art Bell:  
+Take advantage of the paranoid line.
+
+[02:06:20] Caller 35:  
+Bye.
+
+[02:06:21] Art Bell:  
+All right, goodbye. We're restricting that line just to paranoids. Wildcard line, you're on the air. Hello.
 
 [02:06:31] Caller 36 (Mike):  
 Art.
@@ -3115,7 +3139,13 @@ Art.
 Yes.
 
 [02:06:33] Caller 36 (Mike):  
-Oh, hi. Hi. Mike in Milwaukee, listening to you on WTMJ.
+Oh, hi.
+
+[02:06:33] Art Bell:  
+Hi.
+
+[02:06:34] Caller 36 (Mike):  
+Mike in Milwaukee, listening to you on WTMJ.
 
 [02:06:36] Art Bell:  
 Yes, Mike, you're gonna have to speak up, good and loud.
@@ -3160,13 +3190,19 @@ I referred to Area 51 and Roswell as well.
 Right, right. But as far as what is Vegas, about as close as you can get to a theater.
 
 [02:07:41] Art Bell:  
-For the moment, yes, that is true, and that's you know it's about a 120 mile round trip. So well,
+For the moment, yes.
+
+[02:07:43] Caller 36 (Mike):  
+Yeah.
+
+[02:07:43] Art Bell:  
+That is true, and that's, you know, it's about a 120 mile round trip. So-
 
 [02:07:46] Caller 36 (Mike):  
-I wouldn't make the trip.
+Well, I wouldn't make the trip.
 
 [02:07:48] Art Bell:  
-Oh, now is that a movie review?
+Well, oh, now is that a movie review?
 
 [02:07:51] Caller 36 (Mike):  
 It was. It was okay. It was an okay movie, but I don't know. I wouldn't drive 120 miles there to see it.
@@ -4089,7 +4125,13 @@ Thank you. I I am very, very worried. I have information pertaining to
 Turn your radio down now.
 
 [02:38:48] Caller 48:  
-Thank you. The moon. It is.
+Thank you.
+
+[02:38:49] Art Bell:  
+Mm-hmm.
+
+[02:38:51] Caller 48:  
+The moon. It is.
 
 [02:38:53] Art Bell:  
 I too have been concerned about the moon.
@@ -4184,7 +4226,13 @@ Yep. Yeah, I knew that. I mean, a lot of people have told me that.
 Yeah. Anyway, great show, fabulous, and I got to get back off so I can get back to work.
 
 [02:42:26] Art Bell:  
-All right, take your east of the Rockies. You're on the air. Hello. Hi, Oklahoma.
+All right, take care. East of the Rockies, you're on the air. Hello.
+
+[02:42:29] Caller 50:  
+Hi, Oklahoma.
+
+[02:42:30] Art Bell:  
+Yes.
 
 [02:42:31] Caller 50:  
 I was thinking about that. It was a shame about Doctor Morning Sky. I got one of his tapes and I really enjoyed it, but I thought it was something similar like wise people getting harmed like that and then other types of people, like they had a Japanese American or national, and his 13-year-old daughter, and they were laying prey for him and shot him in San Diego. And it was the guy that had the answer to Alzheimer's disease.
@@ -4394,13 +4442,13 @@ The closest I've come up with was is imagery, but that's actually G E R Y, and I
 So, are you doing a crossword puzzle?
 
 [02:50:51] Caller 53 (Ross):  
-No, this is something that's got a lot of people baffled and are not sure if it's maybe
+No, this is something that's got a lot of people baffled and are not sure if it's-
 
 [02:50:57] Art Bell:  
-There is no other exactly.
+Maybe there is no other.
 
 [02:50:59] Caller 53 (Ross):  
-Maybe there is no other word. I don't know if you've ever heard of this question, or or if any of the listeners out there might have the.
+Exactly. Maybe there is no other word. I don't know if you've ever heard of this question, or or if any of the listeners out there might have the.
 
 [02:51:09] Art Bell:  
 There's almost an e in everything else. Imagery. I don't know.

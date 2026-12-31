@@ -1419,12 +1419,18 @@ A marvelous, wonderful old actor, the original Mr. Belvedere, and
 Oh, okay,
 
 [01:46:39] Laurie Jacobson:  
-A night to remember the version of the Titanic.
+A Night to Remember, the version of the Titanic sinking
 
-[01:46:44] Art Bell:  
-Of course, yes. I really liked him. Yes, oh yes,
+[01:46:43] Art Bell:  
+Of course, yes. Yes.
 
-[01:46:45] Laurie Jacobson:  
+[01:46:44] Laurie Jacobson:  
+That I really liked, and
+
+[01:46:45] Art Bell:  
+Yes, oh yes.
+
+[01:46:46] Laurie Jacobson:  
 John Philip Sousa and lots of things. Well, he you know his spirit continued to haunt his old house and drive the new occupants crazy, and they finally had a séance with the very famous psychic Sybil Leek.
 
 [01:47:03] Art Bell:  
@@ -1833,10 +1839,10 @@ Yeah, it's not high on my list of jobs.
 I must be in a mood. Wildcard line, you're on the air with Laurie Jacobson. Hello.
 
 [02:15:51] Caller 2 (John):  
-Hi. Good evening, Laurie. And good evening, Laurie. This is John calling from Bel Air, and I thoroughly enjoy your show. I think it's a wonderful thing.
+Hi. Good evening, Art. And good evening, Laurie. This is John calling from Bel Air, and I thoroughly enjoy your show. I think it's a wonderful thing.
 
 [02:16:00] Art Bell:  
-Thank you, John.
+Thank you. Thank you, John.
 
 [02:16:01] Caller 2 (John):  
 And I have a theory, and then I have a question for Laurie. And my theory is, Laurie, do you think it is possible that ghosts, spirits, and hauntings may be recordings? Like, basically the universe around us. When we experience an incredible amount of emotion, physics teaches us that energy doesn't disappear. We can send energy out into the universe, and it can change forms, but it doesn't disappear. Do you think it is conceivable that, in the case of some of these more horrible, violent deaths, you know, the amount of energy, not just physical, but you know, the mind, the spirit, the amount of trauma that some of these unfortunate individuals experienced prior to being killed. Do you think that is what is just hanging around, that emotional energy, and perhaps gifted psychics and mediums can tune into energy that is around us all the time. I mean, maybe ghosts are around us all the time.
@@ -1871,11 +1877,11 @@ Well, then her answer is right in line. Definitely. All right, thank you. Very g
 [02:19:24] Caller 3 (Kathy):  
 Hello, King of Talk. How you doing? This is Kathy from Woodbridge, New Jersey.
 
-[02:19:27] Art Bell:  
-Hey, Kath.
+[02:19:28] Art Bell:  
+Hey, Kath. Number one on WABC again.
 
-[02:19:28] Caller 3 (Kathy):  
-Number one on WABC again. Oh, I hear you. I hear you shook, rattled, and rolled, and I'm so glad you and Ramona are okay.
+[02:19:31] Caller 3 (Kathy):  
+Oh, I hear you. I hear you shook, rattled, and rolled, and I'm so glad you and Ramona are okay.
 
 [02:19:36] Art Bell:  
 Boy, I'm telling you, never again do I want to feel that. Never, ever, ever, ever again.
@@ -2526,7 +2532,19 @@ He, in response to the question, "If time travelers from the future are here, wh
 It was, you know, what was happening to Carl toward the end was really remarkable. He, all his professional career, he really laid this kind of thing to waste. I mean, he really went after this sort of thing and just pooed it, you know. But then toward the end, he began to change in his views about what might be out there and what might be down here. Really strange. Toward the end of his life, he really began to modify his views and say things that. But I guess we all do that.
 
 [03:00:36] Caller 11 (John):  
-You know, the interesting thing, excuse me, about Doctor Sagan is that at the beginning of his career, he made his reputation as sort of one of the angry young men of science. Back in 1963, he co-wrote a book with a Russian astronomer named Iosif Shklovsky, and in this book, he commented that astronomical observations of the Martian moon Phobos seemed to indicate that it was not a natural object. So Doctor Sagan did go from one extreme to the other. He did. You're right during the course of his career.
+You know, the interesting thing, excuse me, about Doctor Sagan is that at the beginning of his career, he made his reputation as sort of one of the angry young men of science. Back in 1963, he co-wrote a book with a Russian astronomer named Iosif Shklovsky, and in this book, he commented that astronomical observations of the Martian moon Phobos seemed to indicate that it was not a natural object.
+
+[03:01:00] Art Bell:  
+Mm-hmm.
+
+[03:01:01] Caller 11 (John):  
+So Doctor Sagan did go from one extreme to the other.
+
+[03:01:05] Art Bell:  
+He did. You're right.
+
+[03:01:05] Caller 11 (John):  
+During the course of his career.
 
 [03:01:07] Art Bell:  
 You're absolutely right. Thank you very much. He's right. He did swing back and forth, but toward the end, he really said what was on his mind. Yes, that's not such a surprise. I mean, if you work for the USGS right now, for example, you probably have to take the official position that people who predict earthquakes are, you know, fakes, right? Or maybe something slightly lesser. Maybe you chuckle or you do whatever you do if you work for the USGS. If that's where your check is signed every week or two weeks or however often USGS people get paid, but after you retire, how frequently you begin expressing a very different sort of opinion about that kind of phenomena? You know, it's like you're set free. Wildcard line, you're on the air. Hi.
@@ -3078,10 +3096,10 @@ Yeah, it wasn't much. I managed to find it on the Pasadena USGS site. It has a l
 Oh, that's right.
 
 [03:26:33] Caller 21:  
-But there were two of them. From when I was looking at my watch, it looked like it was about 10:12 going into 10:13. Did you felt it?
+But there were two of them. From when I was looking at my watch, it looked like it was about 10:12 going into 10:13 when you felt it?
 
-[03:26:43] Art Bell:  
-Yeah.
+[03:26:42] Art Bell:  
+Yeah, something like that. Yeah.
 
 [03:26:43] Caller 21:  
 And there was one at 10:12:04, and there was one at 10:12:54.
@@ -3183,10 +3201,16 @@ Well, we. I remember always waiting. Of course, I was in radio in Anchorage at K
 Yeah, and I used to listen to you back when it was easy to get on, and back when you were mostly political in those days.
 
 [03:29:28] Art Bell:  
-Well, listen. Yeah, I'll tell you what. I'm sure at the end of my rope on that. I look at the coming political race, and I am so uninspired. Yeah, I can't tell you. Listen, if the show's over, tell everybody, you know, hey,
+Well, listen. Yeah, I'll tell you what. I'm sure at the end of my rope on that. I look at the coming political race, and I am so uninspired.
+
+[03:29:39] Caller 21:  
+Yeah.
+
+[03:29:40] Art Bell:  
+I can't tell you. Listen, the show's over, tell everybody, you know...
 
 [03:29:43] Caller 21:  
-Good night, Karen and Alan in Anchorage, by the way. While I'm saying this, and good night, America.
+Hey, good night, Karen and Alan in Anchorage, by the way. While I'm saying this, and good night, America.
 
 [03:29:47] Art Bell:  
 That's the way to do it, indeed. I'm Art Bell from the high, shaky American Southwest, high desert, 'night, all.

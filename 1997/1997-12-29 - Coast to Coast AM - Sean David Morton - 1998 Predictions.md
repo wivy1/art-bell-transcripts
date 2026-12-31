@@ -2330,7 +2330,7 @@ Okay, well, I think they'll make it this year, but that's-
 The Chiefs are not going to make- I think the Chiefs are the next most likely to make it myself.
 
 [03:03:13] Caller 20 (Chip):  
-Well, I'm going to do a hundred push-ups if they make it.
+Well, they- Oh, well, I'm going to do a hundred push-ups if they make it.
 
 [03:03:17] Art Bell:  
 Really?

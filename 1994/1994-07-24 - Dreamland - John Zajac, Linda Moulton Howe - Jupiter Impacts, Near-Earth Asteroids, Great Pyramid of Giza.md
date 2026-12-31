@@ -408,7 +408,7 @@ Let me ask you the question that I have asked others with regard to Shoemaker-Le
 [00:36:21] John Zajac:  
 The answer is absolutely not. However, that does not stop science from thinking they have the possibility to do it. There is a joint effort with the USSR at this time to build deep-space missile carrying atomic warheads. And although it's feasible, the realities of it are not. And let me tell you why.
 
-Number one is that - no reason to believe that we will see the thing coming at us long less advanced.
+Number one is that there is no reason to believe that we will see the thing coming at us long less advanced.
 
 Now, with Shoemaker, we saw this a year and a half in advance because it already made one close pass by Jupiter, and we saw that Jupiter's gravity then, you know, said no, you can't keep going and pulled it back in, and so we saw this happening. And the only question for the last year and a half was picking the date. Interestingly, science did not pick a set of dates so far apart. They kept picking July 20th and 21st, which - where I thought was very conspicuous, coincided with 25th landing of the first man on the moon. But as we know, it you know we came in here for almost just about a week from last Saturday know Thursday or Friday of this week. That's right. So so it was spread out further than we probably anticipated. We couldn't tell for sure the size of each of the objects because of their distance and so forth. But we were standing by ready and waiting because we had a year approximately a year and a half notice of the event because of its last close pass, which indeed caused it to break up into fragments.
 

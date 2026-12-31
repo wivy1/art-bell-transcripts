@@ -1160,13 +1160,13 @@ What do you weigh?
 All right. Well, I'm down from 293 to 178.
 
 [02:06:57] Art Bell:  
-Well, so that'd still be a pretty good sized rock. You're under.
+Well, so that'd still be a pretty good sized rock. You're underestimating-
 
 [02:06:59] Red Elk:  
 Well, I'm talking size wise, not weight wise.
 
 [02:07:02] Art Bell:  
-Right.
+Oh, I see. All right.
 
 [02:07:04] Red Elk:  
 And anyway, man, this thing was getting me ticked off, and boy, I got so darn mad at it. I started talking to it, and really lambasting the poor bugger.
@@ -2186,13 +2186,19 @@ What could you do?
 Well, first off, sir, don't fear. That's why they're there to make you fear. They get to suck that energy. It's staked on their sauce.
 
 [03:22:01] Art Bell:  
-You know. All right. Well, there you go, caller. He's basically saying the same thing he said about some of the shadow people. You'll recall that they right on. They take the energy. They take the fear, and they feed on it.
+You know. All right. Well, there you go, caller. He's basically saying the same thing he said about some of the shadow people. You'll recall that they-
+
+[03:22:11] Red Elk:  
+Right on.
+
+[03:22:12] Art Bell:  
+They take the energy. They take the fear, and they feed on it.
 
 [03:22:15] Caller 3:  
 What about the greys? Are they different?
 
 [03:22:18] Red Elk:  
-The greys, sir, in the first place, these little ones that everybody's seeing, those are what is it when you make something out of another human being? Where it comes, they're grown plants. They are not humans. They have no soul. They are literally made by the last of the true race, which look like them, are taller, lankier, much skinnier, bigger head.
+The greys, sir, in the first place, these little ones that everybody's seeing, those are-what is it when you make something out of another human being? Clones. And they're grown plants. They are not humans. They have no soul. They are literally made by the last of the true race, which look like them, are taller, lankier, much skinnier, bigger head.
 
 [03:22:43] Art Bell:  
 And they have no soul. These are created beings created by.

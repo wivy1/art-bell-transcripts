@@ -1481,7 +1481,7 @@ Well, it's a great strategy. I don't. I mean, the problem again, the problem, my
 How's that caller?
 
 [02:09:00] Caller 1:  
-The reverse of that. Then let's say instead of that that you take a certain amount of money, say you're willing to risk whether it's 10,000 or 20,000, whatever, and you go to your broker and put it in the coin. What they call it, where it's held by the banks in New York, the
+Well, then the reverse of that. Then let's say instead of that that you take a certain amount of money, say you're willing to risk whether it's 10,000 or 20,000, whatever, and you go to your broker and put it in the coin. What they call it, where it's held by the banks in New York, the
 
 [02:09:18] Andrew Gause:  
 Right.

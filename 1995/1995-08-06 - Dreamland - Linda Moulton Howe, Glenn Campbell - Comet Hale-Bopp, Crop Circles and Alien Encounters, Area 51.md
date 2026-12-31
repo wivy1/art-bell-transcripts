@@ -883,10 +883,10 @@ Of course, on the other hand, the F-117 is generally considered to be a big succ
 Indeed, but the fact that it was secret, the fact that it was non-existent, did that, was that really necessary? Did that give us the edge?
 
 [01:09:35] Art Bell:  
-Getting down to the nitty gritty, well, the F-117 certainly has, and did in the Iraq War.
+Getting down to the nitty gritty, well, the F-117 certainly has, and did in the Iraq War. But getting-
 
-[01:09:42] Glenn Campbell:  
-But could Saddam have it?
+[01:09:43] Glenn Campbell:  
+But could Saddam have reproduced it?
 
 [01:09:45] Art Bell:  
 Well, I don't know. Getting down to the nitty gritty, do you think Freedom Ridge should be available to the public, that the government was wrong to close it up, or do you understand the need for national security when it comes to developing aircraft?

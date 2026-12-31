@@ -2177,7 +2177,7 @@ Okay, because I check the earthquake report pretty frequently on the internet, a
 Well, they just began to get active.
 
 [02:40:10] Caller 22 (Mike):  
-I'll be done. Gone.
+I'll be doggone.
 
 [02:40:10] Art Bell:  
 All right.

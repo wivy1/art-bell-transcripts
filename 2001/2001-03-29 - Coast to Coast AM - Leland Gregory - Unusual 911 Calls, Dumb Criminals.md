@@ -3827,13 +3827,13 @@ Here we go.
 911 emergency.
 
 [01:52:23] Unknown Speaker 55 (recording):  
-Yes, I'd like to know the date and day today.
+Yes, I'd like to know the day and date today.
 
 [01:52:26] Unknown Speaker 54 (recording):  
 I'm sorry, you what?
 
 [01:52:27] Unknown Speaker 55 (recording):  
-The date and day today.
+The day and date today.
 
 [01:52:29] Unknown Speaker 54 (recording):  
 Okay, do you have an emergency?
@@ -4769,7 +4769,7 @@ All right. Be on the safe side. Here we go.
 Oh, hello. Could I ask for a request?
 
 [02:12:54] Unknown Speaker 64 (recording):  
-Sure.
+Sure. What?
 
 [02:12:55] Unknown Speaker 65 (recording):  
 Would you say something by the Case Brothers, Martin and Gibson?
@@ -5219,7 +5219,7 @@ No, I'm sorry. I don't- I must have hit the wrong button. I'm sorry.
 Okay, ma’am, do you have your 911 button on a one-button dial?
 
 [02:21:46] Unknown Speaker 76 (recording):  
-I don't. I didn't think I did, but I will put my look at it and turn it off if it is.
+I don't. I didn't think I did, but I will certainly look at it and turn it off if it is.
 
 [02:21:51] Unknown Speaker 75 (recording):  
 Okay. Were you like on a roller coaster or what?
@@ -5246,10 +5246,16 @@ Oh, that's absolutely excellent.
 I heard a lot of excited whoos. Now I've got some stories. Don't have audio tapes yet of other accidental callings of 911 where you hear excited whoos, and they're not on an amusement park ride.
 
 [02:22:16] Art Bell:  
-Really?
+Really? Oh!
 
 [02:22:17] Leland Gregory:  
-Oh. Oh. Yeah. Now you understand what I'm saying.
+Uh, yeah.
+
+[02:22:18] Art Bell:  
+Oh, oh, oh no!
+
+[02:22:18] Leland Gregory:  
+Yeah. Now you understand what I'm saying.
 
 [02:22:20] Art Bell:  
 Oh no!
@@ -5552,7 +5558,13 @@ He does, and my quote from him is, he said, "Leland, you're a lunatic." And I th
 No, I think I said the work you do is important.
 
 [02:31:29] Leland Gregory:  
-Oh, that's it. Let me write that down. "The work you do is important. We just don't know how."
+Oh, that's it.
+
+[02:31:30] Art Bell:  
+Yeah, yeah.
+
+[02:31:30] Leland Gregory:  
+Let me write that down. "The work you do is important. We just don't know how."
 
 [02:31:33] Art Bell:  
 No, we just don't know why.

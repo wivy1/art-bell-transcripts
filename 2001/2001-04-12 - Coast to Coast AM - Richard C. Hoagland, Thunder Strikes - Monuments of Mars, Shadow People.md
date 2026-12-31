@@ -1385,13 +1385,31 @@ While you were in the service, what career?
 I started out that way, and then I got blown out of a helicopter in the Tet Offensive, and that sort of ended that.
 
 [01:36:30] Art Bell:  
-Well, I was actually at Amarillo Air Force Base, and I picked up the red phone. We were a SAC base, and right. I picked up the red phone during the Cuban crisis and heard them announcing the rise in the DEFCON level.
+Well, I was actually at Amarillo Air Force Base, and I picked up the red phone. We were a SAC base, and-
+
+[01:36:40] Thunder Strikes:  
+Right.
+
+[01:36:41] Art Bell:  
+I picked up the red phone during the Cuban crisis and heard them announcing the rise in the DEFCON level.
 
 [01:36:49] Thunder Strikes:  
-Right, I remember that.
+Right.
 
 [01:36:50] Art Bell:  
-Oh, that's a memory. That was a hair-raising time, believe me.
+I remember that. And-
+
+[01:36:51] Thunder Strikes:  
+Uh-huh. That's something you remember vividly.
+
+[01:36:53] Art Bell:  
+That was a hair-raising time,
+
+[01:36:55] Thunder Strikes:  
+Yeah.
+
+[01:36:55] Art Bell:  
+Believe me.
 
 [01:36:55] Thunder Strikes:  
 Now that's real fear.

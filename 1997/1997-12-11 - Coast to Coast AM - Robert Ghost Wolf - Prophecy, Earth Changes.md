@@ -155,10 +155,10 @@ Yeah, basically, I was out elk hunting in Montana, and you know how hunters are-
 Everybody gets there and tells each other lots of lies. They got like more tales than you can believe.
 
 [00:24:50] Robert Ghost Wolf:  
-Sure, one guy shot an elk, must weigh thirty-two tons. You know, but what's been going on there is again this is directly in line with the Hopi prophecies, which has got to do with the fact that they were out hunting and they have a problem in Montana right now in that mountain lions are hunting the hunters. We're not saying that they're coming across them in a field or there's an accidental encounter. We're saying that they're actually stalking the hunters. They've had three incidences in the last 30 days here last week, but they had three incidences there nobody was killed, but there was some attacks made. Mountain lions
+Sure, one guy shot an elk, must weigh thirty-two tons. You know, but what's been going on there is again this is directly in line with the Hopi prophecies, which has got to do with the fact that they were out hunting and they have a problem in Montana right now in that mountain lions are hunting the hunters. We're not saying that they're coming across them in a field or there's an accidental encounter. We're saying that they're actually stalking the hunters. They've had three incidences in the last 30 days here last week, but they had three incidences there where nobody was killed, but there was some attacks made.
 
-[00:25:35] Art Bell:  
-Stalking.
+[00:25:34] Art Bell:  
+Mountain lions stalking?
 
 [00:25:36] Robert Ghost Wolf:  
 Yes, we're talking about the hunters would be stalking an elk, and hunters work you know in patterns going up a hill so they don't cross each other and wind up shooting each other. And what would happen is they would go up and they would see behind the footprints of the hunter that was tracking the elk, they would see in the footprints of the hunter the footprints of a puma. Now, now they've had a number of incidences even here in Spokane where there was an incident a few weeks ago where a mountain lion was in a schoolyard and they had like automatic doors.

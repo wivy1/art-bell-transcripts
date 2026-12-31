@@ -1265,7 +1265,13 @@ Yes, I know.
 But I just thought that was really interesting. Oh, and by the way, I never have thought that your voice sounds different on the phone as opposed to the radio.
 
 [01:20:49] Art Bell:  
-Really? Why people say that? Everybody says that.
+Really?
+
+[01:20:50] Caller 20 (Sky):  
+I don't know why people say that.
+
+[01:20:52] Art Bell:  
+Everybody says that.
 
 [01:20:53] Caller 20 (Sky):  
 I think it sounds identical.

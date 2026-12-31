@@ -238,7 +238,13 @@ Hello, Art Bell.
 Yes, sir.
 
 [00:30:42] Caller 4:  
-I listen to your program since May. in one night by accident.
+I listen to your program since May.
+
+[00:30:45] Art Bell:  
+Since May.
+
+[00:30:45] Caller 4:  
+I tuned in one night by accident.
 
 [00:30:47] Art Bell:  
 Well, a lot of people find me by accident.

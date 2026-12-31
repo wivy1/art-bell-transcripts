@@ -101,7 +101,13 @@ Then we have a photograph, you believe, of it as well, right?
 Absolutely. The videotape that I have and a website that we're going to put on a little later in the show shows the device that I have on the video with the President of the United States, and underneath the caption, he won the 2000 award for technology, National Medal of Technology.
 
 [00:36:02] Art Bell:  
-So, in other words, it's Dean Kamen sitting on the device. Sitting on Ginger. Sitting on Ginger next to President Clinton, right?
+So, in other words, it's Dean Kamen sitting on the device.
+
+[00:36:06] Robert Steensen:  
+Sitting on Ginger.
+
+[00:36:07] Art Bell:  
+Sitting on Ginger next to President Clinton, right?
 
 [00:36:10] Robert Steensen:  
 President Clinton, yes.
@@ -1505,7 +1511,7 @@ I went into the house. I got some water. I tried to clean up. I tried to calm do
 Sure.
 
 [02:04:39] Jonathan Reed:  
-And then I called another friend of mine, Gary, and I said, Call me. I need your help now. And I sat down and I tried to calm down.
+And then I called another friend of mine, Gary, and I said, Call me. I need your help now. And then I sat down and I tried to calm down.
 
 [02:04:50] Art Bell:  
 So like usual, you get answering machines everywhere when you went.
@@ -2264,7 +2270,19 @@ Yes. The information that you were talking about with the email verification ear
 Yes.
 
 [02:56:07] Dan Iaria:  
-I have that up on my website as well, so they can step down through that and take a look at how the process behind it. Art, yes, Jonathan just called me on my cell phone and said for you to try calling him again.
+I have that up on my website as well, so they can step down through that and take a look at how the process behind it.
+
+[02:56:15] Art Bell:  
+The process-
+
+[02:56:16] Dan Iaria:  
+Art?
+
+[02:56:16] Art Bell:  
+Yes.
+
+[02:56:17] Dan Iaria:  
+Jonathan just called me on my cell phone and said for you to try calling him again.
 
 [02:56:21] Art Bell:  
 All right, I'll try that in a few moments. We're coming up to a break. I want to finish with Dan, so we'll pick it all back up and put it back together. I hope at the bottom of the hour. So, Dan, may I ask you this? Beyond any shadow of a doubt, how convinced are you that all of this is absolutely real, Dan?

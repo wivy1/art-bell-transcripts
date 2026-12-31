@@ -1792,10 +1792,22 @@ Well, with only yeah, with only radio, you know, if we were to come on the air a
 Right, and it's easy to for things to vanish quickly and things to change quickly when you don't have instant worldwide... Now people have downloaded the pictures everywhere, and you know there's a way to for things like this to come out nowadays. And having teams of people working on it and working through, actually, you have a focal point. Or what I see is one of the most focal points in possibly history, if everybody worked together in the right way. You see what I'm saying?
 
 [02:35:42] Art Bell:  
-I agree. I agree. And I thank you for the call. Do you have any questions you want to?
+I agree.
+
+[02:35:43] Caller 15:  
+Right.
+
+[02:35:43] Art Bell:  
+I agree. And I thank you for the call. Do you have any-
+
+[02:35:45] Caller 15:  
+Thank you.
+
+[02:35:46] Art Bell:  
+Questions you want ans-
 
 [02:35:46] Caller 15:  
-I have one other thing to throw in because it's just it's kind of strange, but I know it goes along the whole thing. And it's another part of this that that people haven't been talking about much is that giant bird sightings are recently. There was even a program on some cable show about a giant bird sighting, and I saw myself in the middle of the city of Houston with other witnesses, a giant bird about 18 feet tall with about 22-foot wings. And then a couple weeks later, somebody told me about another thing about a giant bird that had actually attacked a dog or something up there in the Colorado somewhere or something. And I wonder if there's any response on that. That I looked all over the internet for different kinds of things. I found a lot of different things about in Missouri a giant bird with people.
+I do have one other thing to throw in because it's just it's kind of strange, but I know it goes along the whole thing. And it's another part of this that that people haven't been talking about much is that giant bird sightings are recently. There was even a program on some cable show about a giant bird sighting, and I saw myself in the middle of the city of Houston with other witnesses, a giant bird about 18 feet tall with about 22-foot wings. And then a couple weeks later, somebody told me about another thing about a giant bird that had actually attacked a dog or something up there in the Colorado somewhere or something. And I wonder if there's any response on that. That I looked all over the internet for different kinds of things. I found a lot of different things about in Missouri a giant bird with people.
 
 [02:36:38] Art Bell:  
 A lot of recent anomalies. Yes, Robert, you alluded to that anyway, in this area, that there had-

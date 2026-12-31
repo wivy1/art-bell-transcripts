@@ -891,7 +891,7 @@ If that's true, and I'm kind of putting 15 years of this investigation on the li
 So what you're saying is you are putting it all on the line, and you're saying this is so big that no radio show, no prediction by Richard C. Hoagland, will change the course of events, right?
 
 [01:07:24] Richard C. Hoagland:  
-I don't think so, and we're going to find out. And I'm that confident in the data. You know, again, we're not doing this with you know magicians in the back room. Although I do, I must say that we've had some interesting help in putting this analysis together. What's going to happen? We've had in the last couple of weeks some former NSA officials
+I don't think so, and we're going to find out. And I'm that confident in the data. You know, again, we're not doing this with you know magicians in the back room. Although I do, I must say that we've had some interesting help in putting this analysis together. What's going to happen? We've had in the last couple, three weeks some former NSA officials
 
 [01:07:44] Art Bell:  
 Really

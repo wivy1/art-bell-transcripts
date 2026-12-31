@@ -2684,7 +2684,7 @@ I get pictures in the forehead, without sound. Kind of a-
 Silent pictures.
 
 [02:20:40] Caller 40 (Stephen):  
-Yeah, true clairvoyant third eye kind of thing.
+Mm-hmm. Yeah, true clairvoyant third eye kind of thing.
 
 [02:20:44] Art Bell:  
 Got it. All right. Well, it is officially number 96.

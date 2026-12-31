@@ -227,7 +227,13 @@ Hello, Art.
 Yes.
 
 [00:24:53] Caller 3 (Pat):  
-This is Pat from Avon, New York. Hi. Southside of Rochester.
+This is Pat from Avon, New York.
+
+[00:24:56] Art Bell:  
+Hi.
+
+[00:24:56] Caller 3 (Pat):  
+We're just outside of Rochester.
 
 [00:24:57] Art Bell:  
 Hi, Pat.

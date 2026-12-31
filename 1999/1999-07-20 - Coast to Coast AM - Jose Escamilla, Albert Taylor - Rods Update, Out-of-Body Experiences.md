@@ -658,10 +658,16 @@ Will get us there if what you're saying is correct.
 Definitely, definitely. But you know, the thing is, is that even it's a lot easier to have a high reliability in a mechanical device that we create to transport us to a new location than with the out-of-body experience. The- it's not 100%. You can't do it every time, and it depends on whether you're going to be relaxed. So that makes it very difficult for laboratory conditions and things like that. So until some a new generation, or maybe we as a species are evolving to this point where maybe the children being born now are going to have this capability more than the generation my generation. He may- maybe we're going to evolve to a state where this is going to be very commonplace. We may be in transit, so we can't expect a lot out of it right now. What we can do is explore it and try to understand it as much as possible.
 
 [01:10:16] Art Bell:  
-All right, tell people out there if they want to try this. And yes, ladies and gentlemen, what you're about to hear, it's true. It can be done. You can leave your body. It's real, and this man can tell you how to do it. It begins frequently with a very discomforting paralysis, followed by a kind of a buzzing sound, a very loud buzzing sound that you'll hear as you're on the edge of sleep.
+All right, tell people out there if they want to try this. And yes, ladies and gentlemen, what you're about to hear, it's true. It can be done. You can leave your body. It's real, and this man can tell you how to do it. It begins frequently with a very discomforting paralysis, followed by a kind of a buzzing sound, a very loud buzzing sound that you'll hear as you're on the edge of sleep, or-
 
 [01:10:46] Albert Taylor:  
-Correct. And a vibration, a vibration.
+Correct. And a vibration,
+
+[01:10:48] Art Bell:  
+And a-
+
+[01:10:48] Albert Taylor:  
+A vibration.
 
 [01:10:49] Art Bell:  
 And a vibration. Yes, all of that. I've had that. I can't stand it. It makes me nauseous.
@@ -2023,13 +2029,28 @@ Except for the fact,
 Right.
 
 [02:15:46] Caller 5 (Lady Pythia):  
-If I may interrupt, Albert, I, you know, I've listened to the different things, ways that you've advised people, etc. When someone's disabled, it really depends upon the disability. If they're dealing with chronic pain, which I do, dear,
+If I may interrupt, Albert, I, you know, I've listened to the different things, ways that you've advised people, etc. When someone's disabled, it really depends upon the disability. If they're dealing with chronic pain, which I do,
+
+[02:16:04] Albert Taylor:  
+Mm-hmm.
+
+[02:16:04] Caller 5 (Lady Pythia):  
+Dear,
 
 [02:16:05] Art Bell:  
 Oh, yes.
 
 [02:16:05] Caller 5 (Lady Pythia):  
-Intractable even with pain meds, it makes it so much harder to astral project from the semi-near-sleep, pre-sleep, you know, the twilight state.
+Intractable even with pain meds, it makes it so much harder to astral project
+
+[02:16:11] Art Bell:  
+Mm-hmm.
+
+[02:16:12] Albert Taylor:  
+Right.
+
+[02:16:12] Caller 5 (Lady Pythia):  
+From the semi-near-sleep, pre-sleep, you know, the twilight state.
 
 [02:16:18] Albert Taylor:  
 Right.
@@ -2041,19 +2062,31 @@ But I'm curious whether or not you have ever talked to people about giving them 
 Mm-hmm.
 
 [02:16:40] Caller 5 (Lady Pythia):  
-Therefore, anything that's thought, you know, electrical impulses, they manifest in the realm of thought forms. And when I was teaching, I taught English at Kent State and Youngstown State for eight years. I had a number of students over the years. I mean, every single class, there were tons of students who had had really, really bad astral experiences and didn't know that that's what they were. And I would ask them different questions to distinguish between whether or not they were dream states or astral states. And I suggested to all of them, even one included a Catholic nun at the hospital, at a hospital, who kept getting taken to the same place in the astral where her father had died. Some suggestions for how she could change the scenario. But with my students, my primary thing to tell them was, you know, imagine your body as if it's like immersed or covered had a second layer of skin that's like blue-white light, and imagine yourself in a circle of blue-white light that turns into a sphere, and just remind yourself or affirm to yourself that you are protected by the light. You are in the light and protected by the light. And all students over those eight years who started adopting a protection mechanism before- they started doing that when-
+Therefore, anything that's thought, you know, electrical impulses, they manifest in the realm of thought forms. And when I was teaching, I taught English at Kent State and Youngstown State for eight years. I had a number of students over the years. I mean, every single class, there were tons of students who had had really, really bad astral experiences and didn't know that that's what they were. And I would ask them different questions to distinguish between whether or not they were dream states or astral states. And I suggested to all of them, even one included a Catholic nun at the hospital, at a hospital, who kept getting taken to the same place in the astral where her father had died. Some suggestions for how she could change the scenario. But with my students, my primary thing to tell them was, you know, imagine your body as if it's like immersed or covered had a second layer of skin that's like blue-white light,
+
+[02:17:47] Albert Taylor:  
+Mm-hmm.
+
+[02:17:47] Caller 5 (Lady Pythia):  
+And imagine yourself in a circle of blue-white light that turns into a sphere, and just remind yourself or affirm to yourself that you are protected by the light. You are in the light and protected by the light. And all students over those eight years who started adopting a protection mechanism before- they started doing that when they-
 
 [02:18:11] Art Bell:  
-They never had bad experience.
+Never had bad experience.
 
 [02:18:12] Caller 5 (Lady Pythia):  
 Exactly, they started doing that when they went to sleep at night.
 
 [02:18:16] Art Bell:  
-All right, I think that Albert would agree with you on that aspect of it.
+All right, I think that Albert would agree with you on that aspect of it. But-
 
 [02:18:21] Albert Taylor:  
-I think you should use any technique that you can to- that you feel safe.
+I think you should use any technique that you can to- that you
+
+[02:18:24] Art Bell:  
+Right.
+
+[02:18:24] Albert Taylor:  
+Feel safe.
 
 [02:18:25] Art Bell:  
 But you know what? I want to go back to what she said earlier.
@@ -2293,13 +2326,34 @@ I have a comment. When I was practicing yoga one time, I found myself rising out
 That's the advanced level that I was going- I was talking about. One of the easiest ways is the interrupted sleep technique, or through the sleep process. The advanced level is through meditation, and yogi or yoga meditation is part of that. So that is excellent that you were able to do that. I think if you can do it through meditation, then the sky's the limit. It truly is. That's what everyone I believe should try to aspire to and attain is the ability to do it through meditation and yoga.
 
 [02:31:34] Caller 9:  
-My only problem has been controlling where I go and what happens. I don't think I have much control.
+My only problem has been controlling
+
+[02:31:36] Albert Taylor:  
+Mm-hmm.
+
+[02:31:36] Caller 9:  
+Where I go and what happens. I don't seem to
+
+[02:31:38] Art Bell:  
+Right.
+
+[02:31:38] Caller 9:  
+Have much control.
 
 [02:31:40] Albert Taylor:  
-It takes practice.
+Takes practice.
+
+[02:31:41] Art Bell:  
+Hmm.
 
 [02:31:41] Caller 9:  
-Ah, okay, okay. Well, thank you. I have another quick comment. You were talking earlier about the afterlife and what happens when you die. Now, my belief, and I don't know if you would agree with this or not, is you end up what you think. Like if you believe in a heaven or hell, where you're going, that's where you end up. What do you think about that?
+Ah, okay, okay. Well, thank you. I have another quick comment. You were talking earlier about the afterlife and what happens when you die. Now, my belief, and I don't know if you would agree with this or not, is you end up what you think. Like if you believe in a heaven or hell,
+
+[02:31:58] Art Bell:  
+Sure.
+
+[02:31:58] Caller 9:  
+Where you're going, that's where you end up. What do you think about that?
 
 [02:32:01] Albert Taylor:  
 Well, I think a lot of things happen to us on the other side or in the non-physical that have to do with our belief systems. But those things aren't permanent. And in that afterlife situation, eventually, whatever the universal reality or truth of where we are is, that eventually filters through. And a lot of the things that we've taken in, or we believe that it's going to be like, eventually dissipates, and we get to see a clear picture or get a clear understanding of what that reality is all about.

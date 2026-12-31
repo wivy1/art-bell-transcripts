@@ -295,19 +295,37 @@ Yeah, feathers.
 What feathers?
 
 [00:32:06] Art Bell:  
-You just said feathers in gray.
+You just said feathers in parade-
 
 [00:32:08] Caller 2:  
-Feathers. What? The fezzes, the red cap, like in each.
+Fezzes.
+
+[00:32:08] Art Bell:  
+And wear the-
+
+[00:32:08] Caller 2:  
+Fezzes.
+
+[00:32:09] Art Bell:  
+What?
+
+[00:32:10] Caller 2:  
+The fezzes, the red cap, like in Egypt.
 
 [00:32:12] Art Bell:  
 Oh yes, yes, yes.
 
 [00:32:13] Caller 2:  
-The sorry.
+Yeah, the fezzes.
+
+[00:32:14] Art Bell:  
+Okay, I'm sorry.
+
+[00:32:15] Caller 2:  
+Not feathers.
 
 [00:32:16] Art Bell:  
-Feathers, feathers.
+Feathers.
 
 [00:32:16] Caller 2:  
 I'm not a member of the Shrine. I'm not a member of Scottish Rite, the York Rite, so I won't comment on that.
@@ -325,10 +343,10 @@ All right. So now see, it's not, it's not. But see, here is where I've got to st
 Oh, that that isn't true at all.
 
 [00:33:02] Art Bell:  
-How can you possibly know that?
+How can you possibly know that? I mean, you can say it.
 
-[00:33:03] Caller 2:  
-I mean, you can say it. Because I've talked to you. First of all, third degree Mason is part of the Scottish Rite.
+[00:33:04] Caller 2:  
+Because I've talked to you. First of all, 33rd degree Mason is part of the Scottish Rite.
 
 [00:33:10] Art Bell:  
 Yes.
@@ -1430,13 +1448,13 @@ They don't
 Well, they did the equivalent. They crucified the messenger.
 
 [01:11:56] Caller 8:  
-Let me tell you some secrets because I'm not a member of society. Tell me who I am. Lay
+Let me tell you some secrets because I'm not a member of society and nobody knows who I am.
 
-[01:12:00] Art Bell:  
-Go ahead.
+[01:11:58] Art Bell:  
+Tell me. Lay it out!
 
 [01:12:00] Caller 8:  
-Here it is. Jesus Christ was sent off by his family and the tribe that he lived in near Porto, which was a Roman Catholic-controlled area of Italy, and he was sent off to the Orient to learn about other things like Buddhism, Taoism, Hinduism, and on his travels and his learnings, he found out that the Romans had taken and destroyed the Alexandria Library.
+Go ahead. Here it is. Jesus Christ was sent off by his family and the tribe that he lived in near Porto, which was a Roman Catholic-controlled area of Italy, and he was sent off to the Orient to learn about other things like Buddhism, Taoism, Hinduism, and on his travels and his learnings, he found out that the Romans had taken and destroyed the Alexandria Library.
 
 [01:12:35] Art Bell:  
 Was this in the early life of Christ before we-
@@ -3602,7 +3620,13 @@ Oh, look, he deals- Chris Carter deals with the edge of reality. In other words,
 I do remember you telling that.
 
 [02:26:38] Art Bell:  
-Yeah, it's the truth. Oh no, I. But I mean, that's how close to the edge of reality, Mr. Carter dances.
+Yeah, it's the truth.
+
+[02:26:40] Caller 22:  
+Oh no, I-
+
+[02:26:41] Art Bell:  
+But I mean, that's how close to the edge of reality Mr. Carter dances.
 
 [02:26:45] Caller 22:  
 Oh, he really is. And how about the last episode of last year? Was that verbatim, word for word, Zecharia Sitchin or what?
@@ -4112,7 +4136,13 @@ Now, now, now, what is all of this moving toward?
 The new world order.
 
 [02:45:33] Art Bell:  
-Well, what happens to Satan raining? What happens? What happens to the gunpowder in the new world order?
+Well, what happens to-
+
+[02:45:35] Caller 27:  
+With Satan reigning.
+
+[02:45:36] Art Bell:  
+What happens? What happens to the gunpowder in the new world order?
 
 [02:45:39] Caller 27:  
 It's controlled by the Illuminati. They get it. See, they can do what they want with the guns. Everybody keeps the guns, but don't have gunpowder.
@@ -5156,16 +5186,40 @@ What's that?
 Do you say bend the rules?
 
 [03:12:21] Caller 31:  
-Yeah, bend the rules, which means Constitution and rights.
+Yeah, bend the rules.
+
+[03:12:22] Art Bell:  
+Mm-hmm.
+
+[03:12:22] Caller 31:  
+Which means the Constitution and the rights.
 
 [03:12:24] Art Bell:  
 Yes.
 
 [03:12:26] Caller 31:  
-I just I mean when I heard the for you're right, but when I heard the first time I was just saying to myself if this was my property and I had this kind of thing on my property and I wanted to go investigate it. It's my property, I know that, so I'm going to go.
+I just, I mean, when I heard the fir- You're right. But when I heard the first time, I was just saying to myself, if this was my property-
+
+[03:12:34] Art Bell:  
+Yeah.
+
+[03:12:35] Caller 31:  
+And I had this kind of thing on my property and I wanted to go investigate it. It's my property, I know that.
+
+[03:12:39] Art Bell:  
+Mm-hmm.
+
+[03:12:40] Caller 31:  
+So I'm gonna go do-
 
 [03:12:41] Art Bell:  
-Well, they look, they offered him a deal he couldn't refuse. They said, Mel. They were the private. You essentially you have two choices. You can lease this to us in perpetuity, or we can take it away from you. If we lease it, we'll pay you a bunch of money, and you can go down to Australia and live happily ever after.
+Well, they look, they offered him a deal he couldn't refuse. They said, Mel-
+
+[03:12:47] Caller 31:  
+They were the private-
+
+[03:12:48] Art Bell:  
+You essentially, you have two choices. You can lease this to us in perpetuity, or we can take it away from you. If we lease it, we'll pay you a bunch of money, and you can go down to Australia and live happily ever after.
 
 [03:13:01] Caller 31:  
 They were the people that were calling the.
@@ -5231,10 +5285,16 @@ How could one? How could one? Oh, you mean right where in your little area?
 Well, I'm talking about Minneapolis-St. Paul here.
 
 [03:14:24] Art Bell:  
-Yeah. Okay.
+Yeah.
 
 [03:14:25] Caller 32 (Rocky):  
-The guy who checked the chips. Right. Turns out that 85% of the chips didn't even have a date routine.
+Okay?
+
+[03:14:26] Art Bell:  
+The guy who checked the chips.
+
+[03:14:28] Caller 32 (Rocky):  
+Right. Turns out that 85% of the chips didn't even have a date routine.
 
 [03:14:34] Art Bell:  
 Well, that may well be.

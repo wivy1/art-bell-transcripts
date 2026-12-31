@@ -434,7 +434,19 @@ Yeah,
 There are going to be people listening to this program buying tickets to Borneo.
 
 [00:52:55] Neil Slade:  
-Well, you know, I just spoke with the with Lawrence Blair on the phone a couple hours ago. Yes, I called him in Bali, and he lives actually about 30 miles from me here, and I'm in Boulder, Colorado. And I talked with his producer, and I called Lawrence, and I wanted to get some more, you know, details that I didn't yet have on this doctor. And he's now he recently he's working on a new book and a movie about this particular individual who is absolutely remarkable. He recently had scientists we're talking about, you know, hard nosed scientists from the European community come and check the guy out and make sure there were no tricks, right, and that he that this was not sleight of hand. And he told me about some of the things that Dynamo Jack was doing in the presidents in the presence of the scientists.
+Well, you know, I just spoke with the with Lawrence Blair on the phone a couple hours ago.
+
+[00:53:03] Art Bell:  
+Yes.
+
+[00:53:03] Neil Slade:  
+I called him in Bali.
+
+[00:53:05] Art Bell:  
+Mm-hmm.
+
+[00:53:05] Neil Slade:  
+And he lives actually about 30 miles from me here in- up in Boulder, Colorado. And I talked with his producer, and I called Lawrence, and I wanted to get some more, you know, details that I didn't yet have on this doctor. And he's now he recently he's working on a new book and a movie about this particular individual who is absolutely remarkable. He recently had scientists we're talking about, you know, hard nosed scientists from the European community come and check the guy out and make sure there were no tricks, right, and that he that this was not sleight of hand. And he told me about some of the things that Dynamo Jack was doing in the presidents in the presence of the scientists.
 
 [00:53:55] Art Bell:  
 So they call him Dynamo Jack.
@@ -773,7 +785,25 @@ Yeah, I understand. Why don't we just allow immigration of you know thousands of
 That could be. That could do it.
 
 [01:08:54] Art Bell:  
-Anyway, it is amazing. I mean, what you're talking about is is simply amazing. All right, so fine. So it's so light up light bulbs.
+Anyway, it is amazing. I mean, what you're talking about is is simply amazing.
+
+[01:08:58] Neil Slade:  
+Yeah.
+
+[01:08:58] Art Bell:  
+All right, so fine.
+
+[01:08:59] Neil Slade:  
+So-
+
+[01:08:59] Art Bell:  
+He c-
+
+[01:08:59] Neil Slade:  
+so, so-
+
+[01:09:00] Art Bell:  
+light up light bulbs.
 
 [01:09:01] Neil Slade:  
 So you know the camera crew and Lawrence who is doing some you know observing, and then there's a woman with a microphone. Everyone's going well. That you know that looks interesting, but you know we're kind of skeptical.
@@ -794,13 +824,25 @@ This might burn a little. It's nothing. He says.
 Right.
 
 [01:09:38] Neil Slade:  
-And then he holds out his hand and you know like that picture on the Sistine Chapel where you know the two hands meet. Right. He gives Lawrence such a shock that he jumps back.
+And then he holds out his hand and you know like that picture on the Sistine Chapel where you know the two hands meet.
+
+[01:09:45] Art Bell:  
+Right.
+
+[01:09:46] Neil Slade:  
+He gives Lawrence such a shock that he jumps back.
 
 [01:09:49] Art Bell:  
 Jumps back. Yeah. There's no question about it. He got shocked.
 
 [01:09:52] Neil Slade:  
-Now, Simi, who is the who is holding the microphone, she's skeptical. You know, she says, "Wait, I don't believe this."
+Now, Simi, who is the-
+
+[01:09:53] Art Bell:  
+The sou- sound-
+
+[01:09:54] Neil Slade:  
+who is holding the microphone, she's skeptical. You know, she says, "Wait, I don't believe this."
 
 [01:09:58] Art Bell:  
 Right.
@@ -1052,7 +1094,13 @@ I don't-
 And so I bet he could use the million.
 
 [01:21:05] Neil Slade:  
-Possibly, I you know he mentioned to Lawrence, and I get this via the producer that he was starting to have bad dreams about all the publicity, and he really has no desire for fame or fortune. He is it's his ability is a purely frontal lobes cooperative, compassionate service, and this ties very much in with what Patch Adams was talking about last night. The true healer has does not have the thoughts of riches or fame or material desires. Right, and I, you know, I would, in my opinion, one of the reasons that this particular doctor is able to draw upon these powers is because they are very much integrated with the whole system of compassionate cooperative behaviors.
+Possibly, I you know he mentioned to Lawrence, and I get this via the producer that he was starting to have bad dreams about all the publicity, and he really has no desire for fame or fortune. He is it's his ability is a purely frontal lobes cooperative, compassionate service, and this ties very much in with what Patch Adams was talking about last night. The true healer has does not have the thoughts of riches or fame or material desires.
+
+[01:21:45] Art Bell:  
+Right.
+
+[01:21:45] Neil Slade:  
+And I, you know, I would, in my opinion, one of the reasons that this particular doctor is able to draw upon these powers is because they are very much integrated with the whole system of compassionate cooperative behaviors.
 
 [01:22:04] Art Bell:  
 Obviously, though he didn't exactly say it, the power that he has could be used to heal, or it could also be used if you wanted it to, at his level, to kill.
@@ -1793,10 +1841,28 @@ And it's been on the radio, and we did this in London and Scotland last month, a
 Okay.
 
 [02:15:22] Neil Slade:  
-And if you just take your fingers and just you know take your pointer finger and put it in between your ear and your eye on your temple. Okay. Right. If you go in one inch inside each temple, there it would be. That's where the amygdala is.
+And if you just take your fingers and just you know take your pointer finger and put it in between your ear and your eye on your temple.
 
-[02:15:37] Art Bell:  
-Oh. Okay.
+[02:15:29] Art Bell:  
+All right.
+
+[02:15:29] Neil Slade:  
+Okay.
+
+[02:15:30] Art Bell:  
+Right.
+
+[02:15:30] Neil Slade:  
+And if you go in one inch inside each temple,
+
+[02:15:33] Art Bell:  
+there it would be.
+
+[02:15:34] Neil Slade:  
+That's where the amygdala is. And you've got-
+
+[02:15:36] Art Bell:  
+Okay.
 
 [02:15:37] Neil Slade:  
 You got one amygdala for your left hemisphere of your brain.
@@ -2066,7 +2132,13 @@ All right.
 Years ago, I had an experience. Years ago, that up until tonight, after hearing your program, I thought that it was more supernatural. But now I'm wondering if it wasn't just physiological. I had some friends invited me up to the Blue Mountains in Northeast Oregon, and we had snowmobiled all night long, hundreds of miles all around the place. Well, not hundreds, very far, in the snow. And I'd lost the keys to my truck, and it was parked at my host's house. And I was very disturbed by this because I knew they'd have to drive me out of there, and it was going to be very hard for them to get me back. And they looked around with our snowmobile headlights for the keys, just to make me feel better. And we formed a circle, and we realized, you know, we weren't going to find them. But I really had to have them. And I and it was an overwhelming feeling that I suddenly came across me that my keys were right there, and with my boot I pushed the snow away from the ground right where I was standing. After I said, "I know my keys are right here," and there they were. We had been all over that night, and I still can't explain it. I was wondering if this was physiological, or what's your comment on that?
 
 [02:33:24] Neil Slade:  
-There's a couple ideas that come to mind. One is very often when we need something and our regular senses are ineffective, our higher paranormal senses take over. Right, and I often tell people, you know, if you're clicking your amygdala forward, and you really have the need to know something. Your paranormal abilities will click on for you. You don't have to do tricks. You don't have to prove them. When you need that paranormal ability, when you really need it, and you're clicked forward, they'll turn on, and you'll get what you need. And that sounds that's this sounds like exactly what happened in this instance. You ran out of regular alternatives. You did everything you can't could. The only thing you had left was the paranormal ability, which clicked on for you and got you what you needed at that point. I once had a very, very unusual incident similar to that. I was going out to my music lessons, and I was in. I you know I didn't plan ahead, and I was in kind of a rush, and I got outside my house after locking my front door, and I looked to see how much time I had to get to my lesson, and of course I left my watch inside the house. I looked at my wrist, and there was nothing there. Great. Well, I don't. I didn't have time to go back in and get my watch. I had to find a clock when I got to my student's lesson. So I got in my car and I drove about a half mile down the street, and I absentmindedly looked at my wrist again to see what time it was, and to my astonishment, my wristwatch was now on my wrist. And I needed, and so here was an instance where the materialization or telekinesis kicked in when I really needed a watch.
+There's a couple ideas that come to mind. One is very often when we need something and our regular senses are ineffective, our higher paranormal senses take over.
+
+[02:33:39] Art Bell:  
+Right.
+
+[02:33:40] Neil Slade:  
+And I often tell people, you know, if you're clicking your amygdala forward, and you really have the need to know something. Your paranormal abilities will click on for you. You don't have to do tricks. You don't have to prove them. When you need that paranormal ability, when you really need it, and you're clicked forward, they'll turn on, and you'll get what you need. And that sounds that's this sounds like exactly what happened in this instance. You ran out of regular alternatives. You did everything you can't could. The only thing you had left was the paranormal ability, which clicked on for you and got you what you needed at that point. I once had a very, very unusual incident similar to that. I was going out to my music lessons, and I was in. I you know I didn't plan ahead, and I was in kind of a rush, and I got outside my house after locking my front door, and I looked to see how much time I had to get to my lesson, and of course I left my watch inside the house. I looked at my wrist, and there was nothing there. Great. Well, I don't. I didn't have time to go back in and get my watch. I had to find a clock when I got to my student's lesson. So I got in my car and I drove about a half mile down the street, and I absentmindedly looked at my wrist again to see what time it was, and to my astonishment, my wristwatch was now on my wrist. And I needed, and so here was an instance where the materialization or telekinesis kicked in when I really needed a watch.
 
 [02:35:27] Art Bell:  
 That's never happened to me. Every time I look down when I forget my watch, and I do it all the time, it's a reflex when you wear a watch to look at it. My wrist has always been empty. My watch has never appeared. It's always where I left it by the bed.
@@ -2336,7 +2408,13 @@ I think the tendency is for people who do have these kind of powers, though, is 
 Fascinating. Really fascinating. All right, here we go again. First-time caller line. You're on the air with Neil Slade. Hi.
 
 [02:49:26] Caller 9 (Albert):  
-Hello, Mr. Bell. Hello, Mr. Slade. Hi. This is Albert calling from Toronto, listening on AM 610.
+Hello, Mr. Bell. Hello, Mr. Slade.
+
+[02:49:28] Neil Slade:  
+Hi.
+
+[02:49:29] Caller 9 (Albert):  
+This is Albert calling from Toronto, listening on AM 610.
 
 [02:49:33] Art Bell:  
 Yes, sir.
@@ -2810,13 +2888,25 @@ Oh no, I agree with that completely.
 Okay, so I was wondering too if Neil, if the if that clicking and turning off, if that would help with any know, abilities a person has, that has to have to do with the brain.
 
 [03:17:19] Neil Slade:  
-Well, there's a-
+Well, there's a- there's a part of-
 
 [03:17:22] Caller 17:  
-No, it's the same thing you just answered, kind of.
+I know it's the same thing you just answered, kind of.
 
 [03:17:24] Neil Slade:  
-Well, yeah. Let me go into a little more detail. There's a part of the brain called the thalamus, and it's like a valve in the brain. Now, normally, your senses are bringing in all kinds of information, all kinds of sensory information into your brain, and you have to filter out a certain amount of that, or you're so distracted you can't do any. You can't get anything done. One of the chemicals that helps to filter out this vast amount of information is serotonin, which is one of the neurotransmitters. If you don't have enough serotonin or dopamine, is another one in your brain. It's kind of like taking again a psychedelic drug, and you're overwhelmed with sensory information, and it becomes unpleasant. It's like getting the colors are too bright, and you're hearing voices. And this is a problem that schizophrenics have. They're hearing voices, and they are unable to focus and accomplish what they want to do. Right. Right. So probably one might be able to focus on changing the release of those neurotransmitters in the brain, so that you're able to filter out the information as it would normally be filtered out. You know, we know from the voluntary control studies at Menninger that one can actually affect the autonomic nervous system. You can consciously change blood flow. You can consciously change body temperature, heart rate, and it would follow that you probably change chemical makeup in the brain to a certain extent as well. This is why people take drugs like Prozac because they're trying to change the amount of chemical flow within the brain, and it would seem as though you could consciously, with practice, alter that chemistry, neurochemistry makeup in the brain as well, and then quiet things down so you're not getting sensory information overload.
+Well, yeah. Let me go into a little more detail. There's a part of the brain called the thalamus, and it's like a valve in the brain. Now, normally, your senses are bringing in all kinds of information, all kinds of sensory information into your brain, and you have to filter out a certain amount of that, or you're so distracted you can't do any. You can't get anything done. One of the chemicals that helps to filter out this vast amount of information is serotonin, which is one of the neurotransmitters. If you don't have enough serotonin or dopamine, is another one in your brain. It's kind of like taking again a psychedelic drug, and you're overwhelmed with sensory information, and it becomes unpleasant. It's like getting the colors are too bright, and you're hearing voices. And this is a problem that schizophrenics have. They're hearing voices, and they are unable to focus and
+
+[03:18:29] Art Bell:  
+That's right.
+
+[03:18:30] Neil Slade:  
+accomplish what they want to do.
+
+[03:18:31] Art Bell:  
+Right.
+
+[03:18:32] Neil Slade:  
+So probably one might be able to focus on changing the release of those neurotransmitters in the brain, so that you're able to filter out the information as it would normally be filtered out. You know, we know from the voluntary control studies at Menninger that one can actually affect the autonomic nervous system. You can consciously change blood flow. You can consciously change body temperature, heart rate, and it would follow that you probably change chemical makeup in the brain to a certain extent as well. This is why people take drugs like Prozac because they're trying to change the amount of chemical flow within the brain, and it would seem as though you could consciously, with practice, alter that chemistry, neurochemistry makeup in the brain as well, and then quiet things down so you're not getting sensory information overload.
 
 [03:19:44] Art Bell:  
 All right, listen here, my friend, the program is coming to a close. We're running out of time, quite literally, and so one last time, you've got books, you've got CDs, you've got lots of ways to continue this investigation. All of them available at an eight- the following number, 888, toll free number 888-331-7589. That's 888-331-7589. You have done a fantastic job tonight, Neil.

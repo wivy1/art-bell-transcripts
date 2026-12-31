@@ -2041,9 +2041,18 @@ Well, it's good for you.
 Yes, but I'm happy to do it. People like to get a little personalized.
 
 [01:43:27] Art Bell:  
-Oh, they really do. It makes it a kind of a collector's item, frankly. I love autographed books. I love them, and those are the ones that I generally end up keeping. All right, east of the Rockies, you're on the air with Mister Autograph, Neil Slade. Hello.
+Oh, they really do. It makes it a kind of a collector's item, frankly. I love autographed books. I love them, and those are the ones that I generally end up keeping. All right, east of the Rockies, you're on the air with Mister Autograph, Neil Slade.
+
+[01:43:44] Neil Slade:  
+Hello.
 
 [01:43:44] Caller 6 (Robert):  
+Hi.
+
+[01:43:45] Art Bell:  
+Hello.
+
+[01:43:45] Caller 6 (Robert):  
 Good morning. This is Robert from Toronto.
 
 [01:43:47] Art Bell:  

@@ -322,7 +322,7 @@ Even when they did that, they made it illegal, and then nobody could use it. The
 Is that right?
 
 [00:24:23] Willie Nelson:  
-Yeah, the paper that the Declaration of the Independence was written on was made out of hemp paper.
+Yeah, the paper that the Declaration of Independence was written on was made out of hemp paper.
 
 [00:24:29] Art Bell:  
 Yep, that one I knew about.

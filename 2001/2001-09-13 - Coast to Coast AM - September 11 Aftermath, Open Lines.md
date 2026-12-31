@@ -588,13 +588,13 @@ Good. Possibly, you may have flew near where we live. I think there's some real 
 Well, you've got that right. I don't think it's may have. I think that we have all the evidence we need right now to start passing out the nation's highest award for bravery. My God, what those men did!
 
 [00:38:27] Caller 13:  
-Absolutely. Find the wives of these people. Give them that that. I don't know. Do we have some sort of civilian medal?
+Absolutely. Find the wives of these people. Give them that- I don't know. Do we have some sort of civilian medal, something like that that we can give?
 
 [00:38:36] Art Bell:  
-Yes, we have. Yes, we do. We have the civilian equivalent of the Medal of Honor.
+Yes, we- yeah, we have the- yes, we do. We have the civilian equivalent of the Medal of Honor, yes.
 
-[00:38:40] Caller 13:  
-Yes, that's awesome. I love your show. I've thought of calling so many times. This is something that I had to call for. These guys, they're what we're all about. You know, they didn't.
+[00:38:41] Caller 13:  
+That's awesome. I love your show. I've thought of calling so many times. This is something that I had to call for. These guys, they're what we're all about. You know, they didn't.
 
 [00:38:54] Art Bell:  
 I hope they're what we're all about. I think it's the most positive thing that I've heard when you consider the American, you know the typical. Oh, America has no morality. America is being punished by God. I got a call like that earlier. But you look at what those men in that aircraft did. They had a series of cell phone calls. They knew one of the other planes had already been had collided with the or been driven into more likely that one of the Twin Towers. They knew what they were on their way for. They got in the back of the plane. They held a vote, and they rushed the terrorists. This is one of those reports that we know to be true, and I think it'll be certainly confirmed by the black box, which they're now, no doubt, listening very carefully to. The black box recovered earlier in the day today on Flight 93, and if it is proven to be true, and I fully expect it will, those people deserve to be honored with the highest honor we can possibly give. And if you want something to fill your heart with a little bit of joy when things are pretty bleak, you think about what those men did with their families on that plane. When they knew where they were going, they knew they were headed to Washington. You think about what they did. West of the Rockies, you're on the air. Good morning.
@@ -1010,10 +1010,16 @@ Exactly. Early on, they had Clancy on there about every half hour. They thought 
 I missed that.
 
 [01:07:05] Art Bell:  
-Yeah, oh, Tom Clancy was interviewed like crazy by CNN. Oh, wow! In the early hours, because it appeared just like something out of a movie or a book.
+Yeah, oh, Tom Clancy was interviewed like crazy by CNN.
 
-[01:07:12] Caller 19 (Mark):  
-Sure, you're right. He just about pictured it almost exactly, except for the horror of actually seeing it in my eyes.
+[01:07:08] Caller 19 (Mark):  
+Oh, wow!
+
+[01:07:09] Art Bell:  
+In the early hours, because it appeared just like something out of a movie or a book. Sure. You're right.
+
+[01:07:14] Caller 19 (Mark):  
+He just about pictured it almost exactly, except for the horror of actually seeing it in my eyes.
 
 [01:07:19] Art Bell:  
 Do you think it's over yet?
@@ -1847,13 +1853,13 @@ Okay.
 I'm sure that you've seen a clip of the people dancing in the streets about those horrible events.
 
 [01:59:16] Art Bell:  
-Yes,
+Yes, they were-
 
 [01:59:16] Caller 36:  
 That really just doesn't match. I'm sorry.
 
 [01:59:19] Art Bell:  
-No, that's right. We have a little delay here with such a long-distance call. Yes, I've seen them, and to add to it, there are people at networks, sir, who have been threatened with death should they continue to run them.
+No, that's all right. We have a little delay here with such a long-distance call. Yes, I've seen them, and to add to it, there are people at networks, sir, who have been threatened with death should they continue to run them.
 
 [01:59:32] Caller 36:  
 Unbelievable. Unbelievable. I just want to let you know, though, that that just doesn't match my experience here in Saudi Arabia. I've had more than 20 Saudis come up to me with tears in their eyes, wishing me and my family here and in the states better, go well. You know, we have to be very, very cautious. I know this is said over and over and over again, but it can't be said enough about overgeneralizing and tarring an entire race or people or religion or country with the same brush.

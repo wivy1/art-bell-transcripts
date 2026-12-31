@@ -1076,7 +1076,25 @@ So there's an area around the crop circle where everything seems to be photograp
 All right, so it's a photograph. It's an anomaly only consistent with the area of the crop circle.
 
 [01:58:02] Eltjo Haselhoff:  
-Yeah, it's like two different moments in time sort of merged into one single moment at the time of the shutter of the camera. It's the strangest artifact I've ever seen.
+Yeah, it's like two different moments in time
+
+[01:58:05] Art Bell:  
+Oh boy.
+
+[01:58:05] Eltjo Haselhoff:  
+sort of merged into one single moment at the time
+
+[01:58:08] Art Bell:  
+Wow.
+
+[01:58:08] Eltjo Haselhoff:  
+of the shutter of the camera.
+
+[01:58:09] Art Bell:  
+Wow. Wow.
+
+[01:58:10] Eltjo Haselhoff:  
+It's the strangest artifact I've ever seen.
 
 [01:58:12] Art Bell:  
 Do you possess that photograph?

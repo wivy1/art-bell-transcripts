@@ -2259,7 +2259,13 @@ Well, you travel by air. See, that's your personal choice. Ted Kaczynski didn't 
 Yeah, and you travel by air, right?
 
 [01:52:26] Caller 15 (Milan):  
-I travel by air, train, bus. I stay in the better hotels.
+I travel by air, train, bus.
+
+[01:52:28] Art Bell:  
+You p-
+
+[01:52:28] Caller 15 (Milan):  
+I stay in the better hotels.
 
 [01:52:29] Art Bell:  
 You do what? You pay cash.
@@ -2762,13 +2768,13 @@ Okay, I wasn't sure. I've been listening for a while.
 Yes, you're going to have to speak up good and loud. Where are you calling from, sir?
 
 [02:20:04] Caller 20 (David):  
-Ah, this David from Western Virginia.
+Ah, this David from Reston, Virginia.
 
 [02:20:06] Art Bell:  
 Okay.
 
 [02:20:07] Caller 20 (David):  
-And two questions. One, how much was a how much is your book at?
+And two questions. One, how much was- how much is your book, Ed?
 
 [02:20:11] Edmund Pankau:  
 Well, my books. There's several of them. My book, Check It Out, is $14.95. Hide It All and Disappear, or Hide Your Assets and Disappear, as they've now named it. I think $22.95, but on Amazon they've got it marked down $4 or $5 already.
@@ -3568,13 +3574,19 @@ Social security.
 Your social security number. Now, it was never intended for starters to be an identification number.
 
 [02:49:02] Art Bell:  
-It says it right there. It says it on it.
+It says it right there.
+
+[02:49:02] Edmund Pankau:  
+That's correct.
+
+[02:49:03] Art Bell:  
+It says it on it.
 
 [02:49:06] Caller 27:  
 What do you mean? It was.
 
 [02:49:07] Art Bell:  
-It says it on there, not to be used for identification or something.
+It says it on there, not to be used for identification or something like that.
 
 [02:49:11] Caller 27:  
 Well, there are people here who can't get a hunting fishing license
@@ -3589,10 +3601,16 @@ Without giving their you know, and there are people giving up their hunting and 
 Okay, well, that's the obvious question. Then, where is all this headed, Ed? With regard to social security, it's obviously being used as a identification number.
 
 [02:49:32] Edmund Pankau:  
-Well, it really is. And what's happened is the states and the government have jumped on the bandwagon, and they found that they can use this to enforce all the other laws. If they can identify you by name and social security number, then a they know where your paycheck is coming.
+Well, it really is. And what's happened is the states and the government have jumped on the bandwagon, and they found that they can use this to enforce all the other laws. If they can identify you by name and social security number, then A, they know where your paycheck is coming from.
 
 [02:49:50] Art Bell:  
-I'll tell you a little secret I know about in Nevada, and maybe you can confirm this. Not too many people know this, but they issue you a driver's license number here in Nevada, and if you know the secret code, the your driver's license number is convertible to your social security number.
+I'll tell you a little secret I know about in Nevada, and maybe you can confirm this.
+
+[02:49:54] Edmund Pankau:  
+Mm-hmm.
+
+[02:49:55] Art Bell:  
+Not too many people know this, but they issue you a driver's license number here in Nevada, and if you know the secret code, the your driver's license number is convertible to your social security number.
 
 [02:50:09] Edmund Pankau:  
 Oh yeah, well, 13 states actually use your social security number as your driver's license,
@@ -4023,16 +4041,34 @@ Hi, Ed. This is Larry in Fort Lauderdale. How you doing?
 Pretty good, Larry.
 
 [03:07:39] Caller 34 (Larry):  
-I have a comment and a question. Reference to those two center numbers in the Social Security. Don't look for them to be sequential. I know that they run odd. No, they're not. They run odd and even.
+I have a comment and a question. Reference to those two center numbers in the Social Security. Don't look for them to be sequential. I know that they run odd and even.
+
+[03:07:47] Edmund Pankau:  
+No, they're not.
+
+[03:07:48] Caller 34 (Larry):  
+They run odd and even.
 
 [03:07:49] Edmund Pankau:  
 You've got to have the code book. Each state has its own codes, and they're not sequential.
 
 [03:07:53] Caller 34 (Larry):  
-Right. They run odd and even, and it can throw you off. You got to have the book. Pardon me.
+Right. They run odd and even, and it can throw you off. The question was-
+
+[03:07:57] Edmund Pankau:  
+You got to have the book.
+
+[03:07:58] Caller 34 (Larry):  
+Pardon me?
 
 [03:07:59] Edmund Pankau:  
-You got to have the code book to know what they are.
+You got to have the code book
+
+[03:08:00] Caller 34 (Larry):  
+Correct.
+
+[03:08:00] Edmund Pankau:  
+to know what they are.
 
 [03:08:01] Caller 34 (Larry):  
 The question was this: Now that we're in the age of the internet, can the internet mail be traced? For instance, someone like that's trying to disappear, and they come up on the internet. Can PIs private investigators get into these ISPs and get information as easy as you can from the phone company? Are they pretty tight on that?

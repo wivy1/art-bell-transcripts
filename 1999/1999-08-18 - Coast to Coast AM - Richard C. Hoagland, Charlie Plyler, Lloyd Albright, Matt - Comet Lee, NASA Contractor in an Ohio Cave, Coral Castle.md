@@ -193,7 +193,19 @@ Yeah, but it's a roadside rest. It's one of those turnoffs off that highway as y
 Well, you know, I'm not sure we can connect all this.
 
 [00:17:13] Richard C. Hoagland:  
-No, no, I'm just saying what caught my attention in terms of a pattern. Then a few years later, a couple three years ago, when Pathfinder was about to land on Mars, one of the new computer programmers at the NASA Ames Research Center in California was found dead in Stanford. His body stuffed behind a fence, a few hours before the spacecraft ostensibly was going to make it to Mars, and the local investigation by the cops and all that said it was gang. Well, in fact, the details were a little more interesting, and there were some other officials associated with that project. So died in a very short period of time, under circumstances that frankly were never satisfactorily addressed. So when I saw this story, when it was forwarded to me as email a couple of days ago, the first thing I said was, Ah, here's a guy that did it right. Instead of telling anybody,
+No, no, I'm just saying what caught my attention in terms of a pattern. Then a few years later, a couple three years ago, when Pathfinder was about to land on Mars, one of the new computer programmers at the NASA Ames Research Center in California
+
+[00:17:30] Art Bell:  
+Yeah.
+
+[00:17:31] Richard C. Hoagland:  
+was found dead
+
+[00:17:33] Art Bell:  
+Mm-hmm.
+
+[00:17:33] Richard C. Hoagland:  
+in Stanford. His body stuffed behind a fence, a few hours before the spacecraft ostensibly was going to make it to Mars, and the local investigation by the cops and all that said it was gang. Well, in fact, the details were a little more interesting, and there were some other officials associated with that project. So died in a very short period of time, under circumstances that frankly were never satisfactorily addressed. So when I saw this story, when it was forwarded to me as email a couple of days ago, the first thing I said was, Ah, here's a guy that did it right. Instead of telling anybody,
 
 [00:18:10] Art Bell:  
 Yeah, he just took off.
@@ -2428,7 +2440,7 @@ The government, we don't know whether it's been back engineered from Roswell, wh
 Yes. Yes. Yes.
 
 [02:16:06] Richard C. Hoagland:  
-I think the technology has now matured across 30, 40, 50 years, and that we've got operational hyperdimensional electrogravitic vehicles, some of which show up on schedule to be photographed by the NASA shuttle for whatever reason. It's kind of looking at tests in Earth orbit. And what I want to do is to motivate, and everybody listening to my voice should want to motivate those in black ops guys who control that technology to go out and move this stuff out of the way.
+I think the technology has now matured across 30, 40, 50 years, and that we've got operational hyperdimensional electrogravitic vehicles, some of which show up on schedule to be photographed by the NASA shuttle for whatever reason. It's kind of looking at tests in Earth orbit. And what I want to do is to motivate, and everybody listening to my voice should want to motivate those in black ops guys who control that technology to go out and move this stuff out of the way. Simple.
 
 [02:16:38] Art Bell:  
 Right. All right. Well, hopefully, all we can do is pray that they are doing that. And if they really knew it was happening, I can't imagine they wouldn't be if they had the ability to do something about it.
@@ -2560,16 +2572,31 @@ No, we don't know.
 None of that adds up. And to add one last wacky - I guess you have lots of wacky callers, so occasionally
 
 [02:21:05] Art Bell:  
-Jump right in.
+Jump right in, sir.
 
 [02:21:06] Caller 1:  
-I practice sort of a kinesiological truth. It's like a form of dowsing, only using a more scientific technique.
+I practice sort of a kinesiological truth. It's like a form of dowsing, only
+
+[02:21:15] Richard C. Hoagland:  
+It's muscle tes-
+
+[02:21:15] Caller 1:  
+using a more scientific technique.
+
+[02:21:17] Art Bell:  
+Yeah.
 
 [02:21:17] Richard C. Hoagland:  
 It's muscle testing, right?
 
 [02:21:18] Caller 1:  
-Yeah, exactly. So I used it tonight during this whole conversation. I checked again and again and again, even using a second party, and I checked out you and Richard, and you both got a 10 out of 10 on truth.
+Yeah, exactly.
+
+[02:21:20] Art Bell:  
+Yeah.
+
+[02:21:20] Caller 1:  
+So I used it tonight during this whole conversation. I checked again and again and again, even using a second party, and I checked out you and Richard, and you both got a 10 out of 10 on truth.
 
 [02:21:32] Art Bell:  
 Oh yeah,
@@ -2966,7 +2993,13 @@ You want to bet the farm on it?
 No, I don't bet the farm on anything, Richard.
 
 [02:42:06] Richard C. Hoagland:  
-No, what I'm saying is, in this case, let's err on the side of caution and push and probe and get more images and find out what's really out there.
+No, no.
+
+[02:42:07] Art Bell:  
+I've been doing this too long now.
+
+[02:42:08] Richard C. Hoagland:  
+What I'm saying is, in this case, let's err on the side of caution and push and probe and get more images and find out what's really out there.
 
 [02:42:17] Art Bell:  
 If, Richard, if what you believe about Mr. Albright is true, then I believe we probably would have got exactly what we got tonight on the phone, and that is a man who sounded confused and intentionally wished to defuse.

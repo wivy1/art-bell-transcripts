@@ -1211,10 +1211,22 @@ Well, then let's see what you're saying about this war. I never did properly und
 Correct.
 
 [01:42:14] Art Bell:  
-Gee, what could be the reason? Well, maybe you just stated it you just you think we did the right thing and did it the wrong way or something no no no yeah but we do have control of the oil fields there right
+Gee, what could be the reason? Well, maybe you just stated it. You just- you think we did the right thing and-
+
+[01:42:20] Craig Winn:  
+No.
+
+[01:42:20] Art Bell:  
+Did it the wrong way or something? I mean, we-
+
+[01:42:21] Craig Winn:  
+No, no, no, no, no.
+
+[01:42:22] Art Bell:  
+Yeah, but we do have control of the oil fields there, right?
 
 [01:42:25] Craig Winn:  
-We we do and and unfortunately we are not redirecting the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I wanted to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
+We do, and unfortunately we are not redirecting the money intelligently. No, I think what we did in Iran was- Iraq was totally wrong. In fact, a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I wanted to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
 
 [01:43:19] Art Bell:  
 It is,
@@ -1226,10 +1238,16 @@ And I think there are places where it has to be used. But
 I'm just not properly understanding your proposed course course of action. I mean, you just couldn't go take those oil fields without a fight. So we're talking about war either way.
 
 [01:43:33] Craig Winn:  
-Well, the difference is monumental in terms of the cost and the consequence. But let's talk about what we did in Iraq because we did not go in to take control of the oil fields in Iraq. We went in to liberate Iraq and allegedly to protect America from the clear and present danger of weapons of mass.
+Well, the difference is monumental in terms of the cost and the consequence. But let's talk about what we did in Iraq because we did not go in to take control of the oil fields in Iraq. We went in to liberate Iraq and allegedly to protect America from the clear and present danger of weapons of mass destruction.
 
 [01:43:53] Art Bell:  
-All right, let's talk about that for a second. What was there a clear and present danger?
+All right, let's talk about that for a second.
+
+[01:43:55] Craig Winn:  
+Okay.
+
+[01:43:55] Art Bell:  
+What- was there a clear and present danger?
 
 [01:43:58] Craig Winn:  
 No. And by the way, all intelligence reports confirm that. Tenet, in his open addresses to the U.S. Senate, said that there is no chance that Saddam Hussein is going to use any of his weapons of mass destruction on the United States, unless he is provoked and cornered by American troops invading his country.
@@ -1511,19 +1529,25 @@ You know, Art, the reason that we had the nuclear standoff with the Russians, we
 That's right.
 
 [02:03:13] Craig Winn:  
-You know the reason that MAD worked?
+You know the reason that MAD worked? The Russians weren't-
 
 [02:03:15] Art Bell:  
-Sure, because it really was.
+Well, sure, because it really was. I mean-
 
 [02:03:17] Craig Winn:  
 The Russians weren't mad.
 
 [02:03:19] Art Bell:  
-Well,
+Well, that's right.
 
 [02:03:19] Craig Winn:  
-Thank you. There wasn't the Russians weren't. There was no part of communism that caused the Russians to say that if I if I die killing non-communists, I'm going to paradise to live with virgins.
+There wasn't- the Russians weren't- there was no part of communism-
+
+[02:03:23] Art Bell:  
+Yes.
+
+[02:03:23] Craig Winn:  
+That caused the Russians to say that if I die killing non-communists, I'm going to paradise to live with virgins.
 
 [02:03:33] Art Bell:  
 Yes, correct. And by the way, maybe you can settle that for us. We once heard a number, a specific number, with regard to the virgins one would potentially acquire going as a martyr. What is that number?
@@ -1628,7 +1652,22 @@ So all you'd end up is in a big waiting line.
 Big waiting line.
 
 [02:12:24] Art Bell:  
-All right, look, I'm going to open up the phone lines. I'm going to let some people ask you questions. All right, Craig. All right, here here they come. Well, wildcard line, you're on the air with Craig Winn. Good morning.
+All right, look, I'm going to open up the phone lines.
+
+[02:12:25] Craig Winn:  
+Terrible to laugh, but-
+
+[02:12:26] Art Bell:  
+I'm going to let some people ask you questions. All right, Craig?
+
+[02:12:28] Craig Winn:  
+Go ahead. Mm-hmm.
+
+[02:12:29] Art Bell:  
+All right, here they come. Well, wildcard line, you're on the air with Craig Winn. Good morning.
+
+[02:12:34] Caller 8:  
+Hello.
 
 [02:12:35] Art Bell:  
 Hi there.
@@ -1640,7 +1679,7 @@ Pleasure. Can you hear me?
 Oh, just fine.
 
 [02:12:37] Caller 8:  
-Okay, I just want to do a quick recap by mail. I'll take as little time as possible to explain to you why we're in Iraq, we need to go back to Operation Northwoods. Are you familiar with Operation Northwoods?
+Okay, I just want to do a quick recap, if I may. I'll take as little time as possible to explain to you why we're in Iraq, we need to go back to Operation Northwoods. Are you familiar with Operation Northwoods?
 
 [02:12:53] Art Bell:  
 Craig?
@@ -2258,10 +2297,22 @@ Go ahead.
 Can you hear me?
 
 [02:44:00] Art Bell:  
-Yes, I've got you.
+Yes, I'm-
+
+[02:44:00] Caller 14:  
+Okay.
+
+[02:44:00] Art Bell:  
+I've got you.
 
 [02:44:01] Caller 14:  
-Craig, words that you or Dr. Bob Maury said that a billion dollars would be spent out of Saudi Arabia and the United States to spread the Muslim religion, and this is two ways: by building mosques and educating prisoners in the United States, prisoners to be disciples, and if that is the case, how will the millions of illegal immigrants in the United States play a role in terrorizing the United States? And what role are they doing in federal penitentiaries? Is it the militant Muslims that they're educating, or which branch?
+Craig.
+
+[02:44:02] Craig Winn:  
+Yes.
+
+[02:44:03] Caller 14:  
+Was it you or Dr. Bob Maury said that a billion dollars would be spent out of Saudi Arabia and the United States to spread the Muslim religion, and this is two ways: by building mosques and educating prisoners in the United States, prisoners to be disciples, and if that is the case, how will the millions of illegal immigrants in the United States play a role in terrorizing the United States? And what role are they doing in federal penitentiaries? Is it the militant Muslims that they're educating, or which branch?
 
 [02:44:36] Craig Winn:  
 Well, 80% of mosques in America are funded by and staffed by the Fahd family foundations. Which the Quran that I read from the on jihad is a quotation out of that. The reason they go into to prisons is they find a very ideal audience. The Quran says that booty is lawful and good, and it says that killing non-Muslims is good. And so, if thievery is good and killing is good, and you get babes in paradise if you die, and you get to keep the booty if you live. You know, Islam is a pretty seductive religion if you're going into a prison.

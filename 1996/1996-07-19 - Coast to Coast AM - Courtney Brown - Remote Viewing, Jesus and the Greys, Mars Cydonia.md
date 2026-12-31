@@ -588,7 +588,7 @@ Right.
 We put down those two four digit random numbers. Now, we then go over to the remote viewer and we say, "Here is the target," and we tell the remote viewer those two four digit random numbers. Say, seven two seven five, five one three one.
 
 [01:10:57] Art Bell:  
-There is your target.
+There is your target. Go get it.
 
 [01:10:59] Courtney Brown:  
 That target, and the remote viewer writes those two four digit random numbers down.

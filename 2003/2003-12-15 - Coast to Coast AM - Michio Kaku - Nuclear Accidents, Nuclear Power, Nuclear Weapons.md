@@ -995,7 +995,7 @@ Perhaps centuries, and you know, it's still melting.
 Centuries?
 
 [01:18:58] Michio Kaku:  
-Hasn't stopped at all. The laws of physics keep on going.
+The action hasn't stopped at all. The laws of physics keep on going.
 
 [01:19:00] Art Bell:  
 I understand.

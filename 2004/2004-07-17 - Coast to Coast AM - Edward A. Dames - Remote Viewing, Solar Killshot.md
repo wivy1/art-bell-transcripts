@@ -959,7 +959,7 @@ Well, we live in an interesting moment when the New York Times is running about 
 Well, actually, I don't think it's going to happen that way. I think what's going to happen is we're going to get-it's like the Star Trek, the Enterprise. It's going to get hit by Klingon torpedoes to the point where the shields come down. Every time it gets hit, the shields go down a certain percentage, right?
 
 [01:20:30] Art Bell:  
-That's true.
+That's true. It depress- actually-
 
 [01:20:31] Edward A. Dames:  
 That's what's going to happen.
@@ -2021,10 +2021,16 @@ Meaning nothing will be. And actually, she's writing a book on.
 So she sees her own discontinuity, is what you're saying.
 
 [02:34:21] Caller 13:  
-Right. And I'm just like, I guess, average person. I mean, I have an open mind, but you know, I'm not a flake. But I have an open mind, and you know, I'm trying to see what's going on.
+Right. And I'm just like, I guess, average person. I mean, I have an open mind, but you know, I'm not a flake. But I have an open mind, and you know, I'm trying to maneuver my way around that.
 
 [02:34:29] Edward A. Dames:  
-Let me kind of take over here. What we're talking about the difference between psychics and remote viewers is one of rigor. Remote viewing is a way of bypassing its direct knowledge. It bypasses. It's a way of knowing without thinking. There's no overlay of personal biases or conditioned thought patterns allowed. There's no imagineering, no artistic license, just hard, cold, objective facts. Psychics can't do this. That's why information produced by psychics can't be used in life or death situations or where the use of deadly force is sanctioned. Psychics gravitate toward an experience which turns their information into crap. Remote viewers specialize in the production of very high value data, which disallows technical reasons, I won't elaborate on, a virtual experience of the target. So the remote viewing student is taught how to conduct an end run around the thinking process and creative imagination, and to distinguish and separate out those things from actual target-related data. Psychics can't do this; they have to be taught to do it. They don't know when, they don't know at what point, where their imagination crosses over and overlays the target-related data. There's no rigor, no structure. It's like them playing a piano without ever having learned music. It might sound good, but think of how much better it would sound if they learned the structure, and that's what we have.
+Let me kind of take over here.
+
+[02:34:32] Art Bell:  
+All right, go ahead.
+
+[02:34:32] Edward A. Dames:  
+What we're talking about the difference between psychics and remote viewers is one of rigor. Remote viewing is a way of bypassing its direct knowledge. It bypasses. It's a way of knowing without thinking. There's no overlay of personal biases or conditioned thought patterns allowed. There's no imagineering, no artistic license, just hard, cold, objective facts. Psychics can't do this. That's why information produced by psychics can't be used in life or death situations or where the use of deadly force is sanctioned. Psychics gravitate toward an experience which turns their information into crap. Remote viewers specialize in the production of very high value data, which disallows technical reasons, I won't elaborate on, a virtual experience of the target. So the remote viewing student is taught how to conduct an end run around the thinking process and creative imagination, and to distinguish and separate out those things from actual target-related data. Psychics can't do this; they have to be taught to do it. They don't know when, they don't know at what point, where their imagination crosses over and overlays the target-related data. There's no rigor, no structure. It's like them playing a piano without ever having learned music. It might sound good, but think of how much better it would sound if they learned the structure, and that's what we have.
 
 [02:35:57] Art Bell:  
 How many people with psychic ability, have intentionally sought you out to apply that discipline to it and improve what they do?
@@ -2051,10 +2057,10 @@ Thank you.
 Yes, Mr. Dames, you mentioned a term earlier, rapture, and I was wondering if you knew that Jesus Christ stated prophetically that the sun would be darkened and that the stars would fall from heaven. Do you believe, sir, that you're seeing the same thing?
 
 [02:37:43] Art Bell:  
-All right-
+All right, fair enough.
 
 [02:37:44] Caller 14:  
-Fairness. And that Jesus was perhaps a remote viewer.
+And that Jesus was perhaps a remote viewer.
 
 [02:37:48] Art Bell:  
 All right, all right, hold it right there. Let's see. Does in other words, is it all coinciding biblically, Ed, for you?

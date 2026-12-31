@@ -1703,10 +1703,10 @@ So am I. If you put up a big antenna with lots of bare wire, and a windstorm com
 Right.
 
 [02:07:30] Art Bell:  
-So that kind of theory, I think. The
+So that kind of theory, I think, same-
 
 [02:07:32] Donald Wulfinghoff:  
-I'm I have to confess that that is one of many things that I don't know about.
+The- I'm- I have to confess that that is one of many things that I don't know about.
 
 [02:07:38] Art Bell:  
 Okay, West of the Rockies, you are on the air with Donald Wulfinghoff. Hi,

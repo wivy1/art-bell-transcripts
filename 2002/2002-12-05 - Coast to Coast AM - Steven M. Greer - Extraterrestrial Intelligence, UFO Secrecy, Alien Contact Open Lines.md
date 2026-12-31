@@ -2271,16 +2271,16 @@ But the shoe, the point of the boot of the Louisiana on that map,
 Yes,
 
 [02:24:34] Caller 18:  
-Was cut off, and that's been years ago. So I said, "Well, Louisiana, we're losing some of the ground around the waters and all." So this is a map that was years ahead. But anyway, so they knew.
+Was cut off, and that's been years ago. So I said, "Well, Louisiana, we're losing some of the ground around the waters and all." So this is a map that was years ahead. But anyway, I walked up-
 
 [02:24:55] Art Bell:  
-You believe that there's doom coming for Louisiana?
+So then you believe that there's doom coming for Louisiana?
 
 [02:25:00] Caller 18:  
-Yeah, yeah. They were
+Yeah, yeah. They were already-
 
 [02:25:02] Art Bell:  
-Or at least that was the boot part of Louisiana.
+Or at least the boot part of Louisiana.
 
 [02:25:04] Caller 18:  
 Yeah, the boot part was gone.

@@ -896,16 +896,16 @@ Right, perfect.
 This is one chance in four. So what you have to do is you start putting these numbers together. You the probabilities, however improbable any one event is, that improbability has to be multiplied by the next improbability, and then the next improbability is multiplied.
 
 [01:40:04] Art Bell:  
-All right, so you've got
+All right, so you've got one-
 
 [01:40:05] Richard C. Hoagland:  
-One and on and on and on.
+On and on and on and on.
 
 [01:40:06] Art Bell:  
-One in four, and it hit just like it hit. I agree with you. All right, now here's what I'm going to say to you in response to your building theory. Ah, it is.
+One in four, and it hit just like it hit. I agree with you. All right, now here's what I'm going to say to you in response to your building theory. Ah, it is- if-
 
-[01:40:17] Richard C. Hoagland:  
-It's not even a theory. It's just it's a disquieting feeling.
+[01:40:18] Richard C. Hoagland:  
+Well, it's not even a theory. It's just it's a disquieting feeling.
 
 [01:40:22] Art Bell:  
 All right.

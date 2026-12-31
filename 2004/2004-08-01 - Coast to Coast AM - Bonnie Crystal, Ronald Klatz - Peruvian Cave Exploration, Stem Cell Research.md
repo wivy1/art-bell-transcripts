@@ -1168,10 +1168,10 @@ Not easily, Art.
 We'll try.
 
 [01:28:58] Ronald Klatz:  
-I will try, but the amazing thing to me is that you have essentially a an incredible breakthrough technology that will change all of medicine as we know it. That every other major country in the world is racing headlong in funding as fast and as hard as it can to bring into reality countries such as England, France, Italy.
+I will try, but the amazing thing to me is that you have essentially a an incredible breakthrough technology that will change all of medicine as we know it. That every other major country in the world is racing headlong in funding as fast and as hard as it can to bring into reality countries such as England, France, Italy, Israel.
 
 [01:29:26] Art Bell:  
-Now, let me. Some of the countries you just named are every bit as Christian as are we.
+Now, wait a minute. Some of the countries you just named are every bit as Christian as are we.
 
 [01:29:34] Ronald Klatz:  
 Yes, they are. And the British government just about a month and a half ago opened a stem cell research center using embryonic stem cells and funding it to the tune of $30 million, which for the Brits is you know a good chunk of change because their healthcare system is not nearly as well endowed as ours. The Indians. Indians have, you know, the nation of India has a big stem cell research project going. The Australians have announced huge stem cell projects. Even Harvard Medical School, excuse me, Harvard University is in the process of trying to privately fund a $100 million research center for stem cell research because that's how promising this technology is. Realize, stem cells have the potential; have already shown the ability to reverse diabetes.

@@ -1624,7 +1624,7 @@ Oh, okay. I heard about you, Claire, and it provoked hours of conversation on th
 I'm—in a few days, I'll be 57.
 
 [01:20:09] Art Bell:  
-57, right. When did you begin to get ill?
+57, almost. All right. When did you begin to get ill?
 
 [01:20:16] Claire Sylvia:  
 I was diagnosed. Well, my first symptoms were in 1982. I'm a dancer, and I found it difficult suddenly to be dancing as much as I had been. Walking up small inclines, I get short of breath, and this went on and progressed for about a year until I finally went to the doctors and was diagnosed with something called PPH, primary pulmonary hypertension. Which turns out it is that is a rare lung disease, which eventually causes the heart, the right side of the heart, to go into failure.
@@ -1969,7 +1969,7 @@ And I had to retrain my whole mind, my thinking, that well, no, you've got to tr
 Realizing that you had abilities restored that you wouldn't even know about. Yeah, like a baby, I suppose, trying something for the first time again. Wow. Now, the remarkable part of your story is, I don't know. Let's see, two lungs and a heart. That probably represents about a third. And I'm just guessing. I'm not a doctor. I don't know, but it seems like about a third of everything that is in you, major organ wise, at least.
 
 [01:47:30] Claire Sylvia:  
-Yeah, it's a big mass of tissue.
+Yeah, it's a big mass of tissue. Yeah.
 
 [01:47:32] Art Bell:  
 So, you actually then began to have the story goes cravings of a young teenage boy. Is that true?

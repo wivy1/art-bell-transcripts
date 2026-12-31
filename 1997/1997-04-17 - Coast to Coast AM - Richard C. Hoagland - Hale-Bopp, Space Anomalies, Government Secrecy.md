@@ -1292,7 +1292,7 @@ Do you know of any engineering group that went and did a failure analysis on the
 And couldn't.
 
 [01:45:43] Richard C. Hoagland:  
-And they couldn't. This is why I am extraordinarily skeptical.
+And they couldn't. Anyway, this is why I am extraordinarily skeptical when I-
 
 [01:45:49] Art Bell:  
 So you think they were ordered not to go out?
@@ -2111,10 +2111,10 @@ It's true.
 But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. The fact that Ted Koppel says nice things about me, that Arthur Clarke says nice things about me, that Bob Jastrow says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue as to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark.
 
 [02:38:00] Art Bell:  
-Yeah. How do you think that got to Mr. Koppel?
+Yeah. How do you think that got to Mr. Koppel? In other words-
 
 [02:38:03] Richard C. Hoagland:  
-I know exactly how.
+Oh, I know exactly how.
 
 [02:38:05] Art Bell:  
 How? Well, tell us. How?

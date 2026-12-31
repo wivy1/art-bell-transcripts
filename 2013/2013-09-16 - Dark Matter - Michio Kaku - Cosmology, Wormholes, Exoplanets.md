@@ -1790,10 +1790,10 @@ Oh, okay.
 So, no, not safe.
 
 [03:04:49] Caller 11 (Carl):  
-Yeah, because that's what I thought. I thought they had sealed it up. I knew the area around it was still dangerous, but and of course, what's inside was dangerous. But it sounds like the thing is a almost a waste old time bomb. We it is
+Yeah, because that's what I thought. I thought they had sealed it up. I knew the area around it was still dangerous, but and of course, what's inside was dangerous. But it sounds like the thing is almost, in a way, still a time bomb waiting to go off.
 
 [03:05:07] Art Bell:  
-It well it is a time bomb, and not in the way you think of a time bomb. You think of a time bomb eventually, essentially going off right. Well, this bomb is capable of going off or of leaking, of poisoning our planet for I don't know how long, thousands of years. I would suppose thousands of years. And now we have Japan to worry about Fukushima, and I do worry. You know, I understand that TEPCO is not telling us everything. I worry that there are some very serious things that TEPCO has not told us. I worry about the effect the water that is washing over these reactor cores, and that's what they're doing to keep them cool, try to keep them from you know heading for. Well, I guess it's on the other side of the world, so they'd be headed for this side of the world, wouldn't they? The China syndrome, backwards. Well, that's almost us, huh? You're on the air. Hello there.
+It is- Well, it is a time bomb, and not in the way you think of a time bomb. You think of a time bomb eventually, essentially going off right. Well, this bomb is capable of going off or of leaking, of poisoning our planet for I don't know how long, thousands of years. I would suppose thousands of years. And now we have Japan to worry about Fukushima, and I do worry. You know, I understand that TEPCO is not telling us everything. I worry that there are some very serious things that TEPCO has not told us. I worry about the effect the water that is washing over these reactor cores, and that's what they're doing to keep them cool, try to keep them from you know heading for. Well, I guess it's on the other side of the world, so they'd be headed for this side of the world, wouldn't they? The China syndrome, backwards. Well, that's almost us, huh? You're on the air. Hello there.
 
 [03:06:09] Caller 12:  
 Art, it is an unbelievable pleasure to be on your first show back. Welcome to Sirius XM.
