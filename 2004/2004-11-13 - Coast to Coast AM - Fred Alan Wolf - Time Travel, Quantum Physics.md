@@ -1105,7 +1105,7 @@ We were talking about this grandfather paradox.
 Yes,
 
 [01:36:29] Fred Alan Wolf:  
-If you do that and you go back in time and you tell your grandparents or you tell you know you get your grandparents not to marry or whatever you do to them and they don't and they really don't get married, then what you've just done is to create a parallel universe in which you're in, and now you've left one universe, literally disappeared from it, and appeared in the universe where you were born, and you appeared in the universe where you're not going to be born, and there's no second you there to deal with.
+If you do that and you go back in time and you tell your grandparents or you tell you know you get your grandparents not to marry or whatever you do to them and they don't and they really don't get married, then what you've just done is to create a parallel universe in which you're in, and now you've left one universe, literally disappeared from it, and have appeared in the universe where you were born. And you've appeared in the universe where you're not going to be born, and there's no second you there to deal with.
 
 [01:37:02] Art Bell:  
 And what would have happened to all your knowledge, the knowledge you had acquired up until that?
