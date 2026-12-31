@@ -113,16 +113,22 @@ It's very messy early on because countries that go through this process aren't t
 I had an opportunity to go to Bangkok once as well, and there about 40% of the policemen who direct traffic in the street have lung disease. Lung disease.
 
 [00:12:27] Roy Spencer:  
-Have what?
+I'm sorry, have what?
 
 [00:12:28] Art Bell:  
 Lung disease.
 
 [00:12:30] Roy Spencer:  
-Huh.
+Uh-huh.
 
 [00:12:30] Art Bell:  
-About 40% or better. That's incredible. And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50% a man's hand, and you look at the possibilities, no, the probabilities with climate modeling or whatever, do you and Dr. Hansen disagree on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
+About 40% or better. That's incredible.
+
+[00:12:32] Roy Spencer:  
+That's a lot.
+
+[00:12:33] Art Bell:  
+And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50% a man's hand, and you look at the possibilities, no, the probabilities with climate modeling or whatever, do you and Dr. Hansen disagree on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
 
 [00:13:30] Roy Spencer:  
 I think he believes that the climate system is more sensitive to extra CO2 than I believe it is. Probably by, I'm guessing, but let's say maybe at least a factor of two. And of course, then you've got people who think that there are these tipping points where you know the system is really sensitive beyond some point and it warms uncontrollably. I basically do not believe in that theory. But then you know this is an area of science that we don't have perfect knowledge of, so it's almost like anything is possible.
@@ -2089,10 +2095,10 @@ Yes.
 Could it be true?
 
 [02:13:58] Caller 20:  
-It is. But
+It is. But I- my reason-
 
 [02:13:59] Art Bell:  
-My. Western Coast AM censored in a major Canadian city.
+Coast to Coast AM censored in a major Canadian city.
 
 [02:14:03] Caller 20:  
 It's shocking.

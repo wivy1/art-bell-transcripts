@@ -107,10 +107,10 @@ It was just the two of you.
 Correct.
 
 [00:03:12] Art Bell:  
-And you saw something looming. What directly? Did it run right out in front of you, or did it just sort of loom up in front of you?
+And you saw something looming. What, direct- Did it run right out in front of you, or did it just sort of loom up in front of you?
 
 [00:03:17] Caller 1 (Rob):  
-It like I thought it was a deer at first, start because you know, and it just walked out, but then it squatted down. Like I don't know, like you know, and then that's when we just hit it. So.
+It, like- I thought it was a deer at first, Art, because you know, and it just walked out, but then it squatted down. Like I don't know, like you know, and then that's when we just hit it. So.
 
 [00:03:31] Art Bell:  
 All right. It walked out in front of the road, squatted down. That's all the time you had. You slammed on the brakes. I take it.
@@ -407,19 +407,25 @@ It does not sound as though you've hit anything human. Obviously.
 No, it's that it can't be human by the hands and feet. So I'm not worried about that. But you know, I don't. Do you have maybe there's a law like if you go out and poach a deer or something, you know, you're going to get arrested. Maybe if you hit something that's, you know, you can get arrested for.
 
 [00:09:48] Art Bell:  
-Do they don't normally arrest you for hitting a deer, do they?
+They don't normally arrest you for hitting a deer, do they?
 
 [00:09:51] Caller 1 (Rob):  
 No, no. But I mean, if you go out and poach a deer or a bear,
 
 [00:09:55] Art Bell:  
-Oh, if you're poaching, they're going to arrest you, right?
+Oh, if you're poaching-
 
-[00:09:56] Caller 1 (Rob):  
-Yeah.
+[00:09:55] Caller 1 (Rob):  
+They're going to arrest you, right?
 
 [00:09:56] Art Bell:  
-Maybe this animal comes under that category. Well, if it is a Bigfoot, they I don't think there are any laws specifically yet that cover anything that happens to a Bigfoot, as far as I know. So
+Yeah.
+
+[00:09:57] Caller 1 (Rob):  
+Maybe this animal-
+
+[00:09:58] Art Bell:  
+Comes under that category. Well, if it is a Bigfoot, they I don't think there are any laws specifically yet that cover anything that happens to a Bigfoot, as far as I know. So
 
 [00:10:10] Caller 1 (Rob):  
 I don't know. That's why I didn't call or report it or anything.
@@ -491,10 +497,16 @@ Don't.
 I was thinking just give it to you. Be done with it.
 
 [00:12:44] Art Bell:  
-I have no idea what I would do with it, Rob. I need to get an expert involved in this. So, one-
+I have no idea what I would do with it, Rob. I need to get an expert involved in this. So, one obvious-
 
 [00:12:50] Caller 1 (Rob):  
-Obvious. I don't want like a lot of people up because it's a remote area. But if you get a lot of people, the neighbors are nosy around here. Yes. It's just going to spread like wildfire, you know.
+I don't want like a lot of people up because it's a remote area. But if you get a lot of people, the neighbors are nosy around here, then-
+
+[00:12:59] Art Bell:  
+Yes.
+
+[00:13:00] Caller 1 (Rob):  
+It's just going to spread like wildfire, you know.
 
 [00:13:03] Art Bell:  
 So you're mostly worried that you're going to get in trouble, I guess, right?
@@ -542,7 +554,13 @@ No, no way.
 Not a bear.
 
 [00:13:46] Caller 1 (Rob):  
-A bear, a bear smells a lot better, all right? And it doesn't. I didn't know. I come across a bear before, you know. There's no way this is a bear.
+A bear smells a lot better, Art. Yeah. So, and it doesn't have that-
+
+[00:13:51] Art Bell:  
+I wouldn't know.
+
+[00:13:52] Caller 1 (Rob):  
+I come across a bear before, you know. There's no way this is a bear.
 
 [00:13:57] Art Bell:  
 Then you realize how potentially serious what you're telling me is.
@@ -737,7 +755,13 @@ You know, I don't think so. We really went through this with another case, and i
 I hit it awful hard, and it almost put the car to a dead stop. That you know.
 
 [00:19:41] Art Bell:  
-I know. I understand that. But in any case, as you have described it is an absolute accident. So, I think the potential for you to be in trouble is very small indeed. Rob, listen. You proceed with that if you would. I'll be in touch with you tomorrow, and we'll follow up on the story. Okay. Okay. All right. Bless your heart for coming on tonight, Rob, and say hi to your wife for me. All right.
+I know. I understand that. But in any case, as you have described it is an absolute accident. So, I think the potential for you to be in trouble is very small indeed. Rob, listen. You proceed with that if you would. I'll be in touch with you tomorrow, and we'll follow up on the story. Okay?
+
+[00:20:00] Caller 1 (Rob):  
+Okay.
+
+[00:20:00] Art Bell:  
+All right. Bless your heart for coming on tonight, Rob, and say hi to your wife for me. All right.
 
 [00:20:05] Caller 1 (Rob):  
 Okay.
@@ -812,10 +836,10 @@ Well, if you have something that big, I don't see how you could maneuver it arou
 If the guy is offering to send me airline tickets to come out there and get this thing, which of course, yeah, I can see me trying to get that on a United flight. You know.
 
 [00:29:13] Caller 2 (Frances):  
-Oh, Carvel, and that'll get along well.
+Oh, Carvel, and that'll get along well. Okay.
 
-[00:29:16] Art Bell:  
-Okay. Somehow, though, I believe his story. Thank you very much.
+[00:29:18] Art Bell:  
+Somehow, though, I believe his story. Thank you very much.
 
 [00:29:20] Caller 2 (Frances):  
 Thank you.
@@ -875,7 +899,13 @@ She is something else. There's no question.
 Something else, and the thing about it is, is like 10 years later, I was walking through the living room, and one of my relatives was watching Montel Williams, and she said that, she said, well, what happened is, is God is a forgiving God, but he, you know, you'll have to go right back and start all over.
 
 [00:30:38] Art Bell:  
-Yeah, well, you're probably like a little fish, that a fisherman catches and looks at and goes, This one's going back, back in the water again, and so I have a feeling that's probably what happens. It's probably what happens anyway, but it's probably in that case rather immediate. East of the Rockies, you're on the air. Good morning. Hello. Hello.
+Yeah, well, you're probably like a little fish, that a fisherman catches and looks at and goes, This one's going back, back in the water again, and so I have a feeling that's probably what happens. It's probably what happens anyway, but it's probably in that case rather immediate. East of the Rockies, you're on the air. Good morning.
+
+[00:30:59] Caller 4:  
+Hello?
+
+[00:31:00] Art Bell:  
+Hello.
 
 [00:31:00] Caller 4:  
 How are you doing?

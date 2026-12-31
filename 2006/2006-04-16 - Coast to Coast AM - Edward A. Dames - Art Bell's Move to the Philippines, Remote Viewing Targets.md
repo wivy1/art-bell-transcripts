@@ -635,10 +635,10 @@ No.
 We have to be on the ground and actually interact. So, in addition to, for instance, I've got to- I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
 
 [00:51:57] Art Bell:  
-Well, over
+Well-
 
 [00:51:58] Edward A. Dames:  
-This breakthrough.
+Over this breakthrough.
 
 [00:51:58] Art Bell:  
 Well, it's going to take nailing one, as I said, to prove what you're saying.
@@ -1250,13 +1250,13 @@ And result in contact, and that's I really believe that that's what may happen.
 So then, then what, Ed? Crop circles are a measure of our intelligence. In other words, when we can finally predetermine where one is going to appear, that will be a communication to them that we have arrived.
 
 [01:24:48] Edward A. Dames:  
-At that's right, that we've arrived at a level of consciousness that's required by the Federation for contact. It means that we've evolved. Evolution takes place in the mind. You know, the body.
+At that's right, that we've arrived at a level of consciousness that's required by the Federation for contact. It means that we've evolved. Evolution takes place in the mind. You know, the body-
 
 [01:24:58] Art Bell:  
-I believe that
+I believe that.
 
 [01:24:59] Edward A. Dames:  
-Really does it. Doesn't evolve. It's evolution's up there, and I think that those acts by doing that will result in contact. And I really hope when that happens that they are not the Ferengi.
+Really doesn't evolve. It's evolution's up there, and I think that those acts by doing that will result in contact. And I really hope when that happens that they are not the Ferengi.
 
 [01:25:15] Art Bell:  
 I hope they're not too.

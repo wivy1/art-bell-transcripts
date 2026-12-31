@@ -191,7 +191,19 @@ Yep.
 So what happens is instead of a slow, steady burn like a solid rocket engine would do, you're getting a rapid burn in a tight area, and what you have is a hand grenade.
 
 [00:18:34] Art Bell:  
-That's exactly right. And my metal models tend to shrapnel. Yes, sir. I don't know how I lived through the experience. I have no idea.
+That's exactly right.
+
+[00:18:36] David Adair:  
+And, uh-
+
+[00:18:37] Art Bell:  
+And my metal models tend to-
+
+[00:18:38] David Adair:  
+Shrapnel.
+
+[00:18:40] Art Bell:  
+Shrapnel, yes, sir. I don't know how I lived through the experience. I have no idea.
 
 [00:18:44] David Adair:  
 Well, I tell you what, Art. That's see, you were destined to do something like that, and you learned from it. And I guess divine intervention came down and said, protected yourself from yourself.
@@ -239,7 +251,13 @@ I see.
 That really has nothing to do with space, and people go, "Well, you know, that's kind of clear as mud." So I can give you an example. In the Apollo days, the astronauts went out to the moon and back. I know some people don't believe that, but they did.
 
 [00:23:10] Art Bell:  
-Stay good and close to the phone for me, David. Okay. Don't have a wonderful connection here. Do we're going to have a big brouhaha about the moon tomorrow night, whether we went or not?
+Stay good and close to the phone for me, David.
+
+[00:23:12] David Adair:  
+Okay.
+
+[00:23:13] Art Bell:  
+We don't have a wonderful connection here. Do- we're going to have a big brouhaha about the moon tomorrow night, whether we went or not.
 
 [00:23:19] David Adair:  
 Right.
@@ -932,10 +950,10 @@ It's going to get worse.
 Yeah.
 
 [01:04:26] David Adair:  
-But it's well, we'll get off tangent. I better go back. Yeah, let's try.
+But it's- well, we'll get off tangent. I better go back and-
 
-[01:04:31] Art Bell:  
-I want to find out how you got to Area 51.
+[01:04:30] Art Bell:  
+Yeah, let's try. I want to find out how you got to Area 51.
 
 [01:04:33] David Adair:  
 Okay, so with Hawking's help there, now I've got somewhat of a field stabilization for five seconds. Let me explain to you what a fusion containment engine can do, and why I wanted to go that route. There's only see Hawking was working on black hole theorems,
@@ -1094,10 +1112,22 @@ And it fires up. And Stephen was right about something. He said I'm not sure abo
 No.
 
 [01:15:44] David Adair:  
-Kind hard.
+Kind of hard.
 
 [01:15:46] Art Bell:  
-I have seen slow mo pictures of rifle bullets leaving muzzles, but I, you know, I've never seen one. No, of course not. Not a regular bullet.
+I have seen slow mo pictures
+
+[01:15:48] David Adair:  
+Right.
+
+[01:15:48] Art Bell:  
+of rifle bullets leaving muzzles, but I, you know, I've never seen one. No, of course not.
+
+[01:15:55] David Adair:  
+Right.
+
+[01:15:55] Art Bell:  
+Not at regular speed.
 
 [01:15:56] David Adair:  
 Well, that's why it's like trying to see this thing.
@@ -1535,7 +1565,13 @@ David, I'm curious. What kind of reaction did you get when you told this story?
 Well, one of the senators came up to me and says, "In the name of God, which one of these things do we tackle first? Let's see. You're standing on top of an alien engine inside an Air Force base that doesn't exist, and with a twin engine that you built that matches the alien craft engine. I went, "Yeah, it's three different ones. Which one you want to pick and work on first, Val? You know, I personally don't care whether people believe me or not. I lived it. I know it. And the paper trail that satisfied Congress, and here I am.
 
 [01:55:31] Art Bell:  
-Well, the only thing I know for sure is they're lying their butts off about Area 51. Right, there's a photograph. I've got it.
+Well, the only thing I know for sure is they're lying their butts off about Area 51.
+
+[01:55:37] David Adair:  
+Right.
+
+[01:55:38] Art Bell:  
+There's a photograph. I've got it.
 
 [01:55:39] David Adair:  
 Right.
@@ -1643,7 +1679,13 @@ So you think there is an entirely second level space program, all black.
 You know that's really difficult for me to buy. But then I look back and want to stumble across, and I don't know what to think anymore. In order for them to do that, they can't use any conventional engines. You can't be using liquid fuel, solid. You see these things; my guy, you know, two states away, you can see a plume of these rockets taking off out of the cape. So if they are going to come in and go in, they got to be having an entirely different type of technology. It's very possible they back engineered this thing. I looked at it long enough. You understand? They've had 27 years to work on it. They could very well have developed engines like that. And boy, that really hurts. If it's like I'm working with sticks and stones out here, and you got a big state-of-the-art machine shop, you know that's the way would be happening. The rest of us are fumbling around with liquid fuel technology engines, and here they've got stuff light speed capable engines. I mean, that's really not right.
 
 [02:00:44] Art Bell:  
-All right, David. We're at the top of the hour. When we come back, I would love to let the audience ask you some questions. It's about time for that. I mean, that's a most incredible story. Absolutely incredible. Sure.
+All right, David. We're at the top of the hour. When we come back, I would love to let the audience ask you some questions.
+
+[02:00:50] David Adair:  
+Okay.
+
+[02:00:50] Art Bell:  
+It's about time for that. I mean, that's a most incredible story. Absolutely incredible. Whew!
 
 [02:00:56] David Adair:  
 Ah well, I've lived it, so it doesn't seem that big a deal to me.
@@ -1700,13 +1742,31 @@ When I was 17 and 18. I won two major awards. One from the Navy Science Cruiser 
 Ah,
 
 [02:06:07] Caller 1:  
-Right. Regional Science Fair for containment of a fusion using a using instead of just the magnetic bottles that were around at the time. All right. Using shock waves.
+Right. Regional Science Fair for containment of a fusion using a using instead of just the magnetic bottles that were around at the time.
+
+[02:06:17] David Adair:  
+All right.
+
+[02:06:18] Caller 1:  
+Using shock waves.
 
 [02:06:19] David Adair:  
 Oh, that's neat.
 
 [02:06:20] Caller 1:  
-And I worked with a professor, with a doctor, was a research at Standard Oil of Indiana. Okay. Research lab was in Whiting, Indiana, at the time. Doctor R. E. Proops. He was working only as a front for Standard Oil to exchange business exchange industrial secrets. He was German. He worked on the atomic bomb. Sounds familiar. And he's deceased since March of '83. But he and I worked very closely. He secured patents, international patents in German, for me, and we worked on this project from 1967, '68 to '69. I know what you went through. I never got as far as you got.
+And I worked with a professor, with a doctor, was a research at Standard Oil of Indiana.
+
+[02:06:29] David Adair:  
+Oh, gotcha.
+
+[02:06:29] Caller 1:  
+The research lab was in Whiting, Indiana, at the time. Doctor R. E. Proops. He was working only as a front for Standard Oil to exchange business exchange industrial secrets. He was German. He worked on the atomic bomb in Germany.
+
+[02:06:51] David Adair:  
+Sounds familiar.
+
+[02:06:53] Caller 1:  
+And he's deceased since March of '83. But he and I worked very closely. He secured patents, international patents in German, for me, and we worked on this project from 1967, '68 to '69. I know what you went through. I never got as far as you got.
 
 [02:07:20] Art Bell:  
 So you believe him, caller?
@@ -2942,16 +3002,46 @@ Man, you got an intelligent audience out there.
 East of the Rockies, you're on the air with David Adair. Good morning.
 
 [03:18:32] Caller 16:  
-Good morning, David and Art. You just, I answered one of my questions about a book. Is any of the books you could recommend to us, and yours isn't available yet?
+Good morning, David and Art. You just answered one of my questions about a book. Is any of the books you could recommend to us, since yours isn't available yet?
 
 [03:18:40] David Adair:  
 I just mentioned one.
 
 [03:18:41] Caller 16:  
-Right, I just mentioned one. I was wondering if there's any other books you could recommend to us.
+Right, I just mentioned one. I was wondering if there's any other books you could
 
 [03:18:44] David Adair:  
-Recommend to us. Yeah, there's a book that NASA ironically puts out. It's called Shuttles at Work. Shuttles at Work. Right, and it explains. I think you'll find a lot of some stuff in the microgravity processing arena. Right. The commercial sectors are working. That's an excellent book. There's another old book. Gosh, I don't know if you can find it anymore. It was printed by AAAS, the American Association for Advancement of Science, the cornerstone of our science world here. They produced a book called This Future of Energy. Future of energy. Yeah, the future of energy, and in that book, it was printed way back in 1971, but they may have a copy of it. But excuse me, it's printed 73, and the date is significant because about third way through that book, guess what, Art? He got a diagram of my engine.
+Yeah.
+
+[03:18:44] Caller 16:  
+recommend to us.
+
+[03:18:46] David Adair:  
+Yeah, there's a book that NASA ironically puts out. It's called Shuttles at Work.
+
+[03:18:55] Caller 16:  
+Shuttles at Work?
+
+[03:18:55] David Adair:  
+Right, and it explains.
+
+[03:18:56] Caller 16:  
+Okay.
+
+[03:18:58] David Adair:  
+I think you'll find a lot of interesting stuff in the microgravity processing arena.
+
+[03:19:03] Caller 16:  
+Right.
+
+[03:19:04] David Adair:  
+The commercial sectors are working. That's an excellent book. There's another old book. Gosh, I don't know if you can find it anymore. It was printed by AAAS, the American Association for Advancement of Science, the cornerstone of our science world here. They produced a book called This Future of Energy.
+
+[03:19:29] Caller 16:  
+Future of Energy?
+
+[03:19:30] David Adair:  
+Yeah, the future of energy, and in that book, it was printed way back in 1971, but they may have a copy of it. But excuse me, it's printed 73, and the date is significant because about third way through that book, guess what, Art? He got a diagram of my engine.
 
 [03:19:47] Art Bell:  
 Really?

@@ -779,7 +779,7 @@ Yeah, there are people saying they clocked it at 98. You know, I was at the stat
 Yeah, because we're you know we're way at the west end here of town, and it comes right off that mountain over there.
 
 [00:44:53] Art Bell:  
-Yeah, I know. Funnels right down. It's very dangerous. Well, this is the worst I've seen. Thank you. Okay, take care. So we're undergoing some sort of change-a change in which not just the kind of weather you're hearing that I had here today, that we had here, but weather that's going to be different everywhere. In some places, perhaps that are normally violent, it will not be as violent. That's also one possibility. As a matter of fact, we've got a storm chaser coming on. There was a report on CNN the other day that were actually fewer tornadoes. Now, that means a big change. First-time caller line, you're on the air. Good morning.
+Yeah, I know. Funnels right down. It's very dangerous. Well, this is the worst I've seen. Thank you. Okay, take care. So we're undergoing some sort of change-a change in which not just the kind of weather you're hearing that I had here today, that we had here, but weather that's going to be different everywhere. In some places, perhaps that are normally violent, it will not be as violent. That's also one possibility. As a matter of fact, we've got a storm chaser coming on. There was a report on CNN the other day that were actually fewer tornadoes. Now, that means a big change. First-time caller line, you're on the air. Good morning. Evening.
 
 [00:45:30] Caller 14:  
 Hello, Art.
@@ -3095,10 +3095,10 @@ It could be. Listen, what a pleasure it has been to have you on the program. Eve
 It sure is, and it's a wonderful website to explore. And you're going to end up bookmarking part of it, Warren. Thank you for being here. Good luck, and listen, listen. Since you've got a cell phone, one of these nights when you're out there and you're really into something hot. Let's arrange a way for you to get through to me.
 
 [03:51:06] Warren Faidley:  
-Absolutely, I'll be happy to do a live broadcast from out there any old time. You just let me know and we'll
+Absolutely, I'll be happy to do a live broadcast from out there any old time. You just let me know and we'll work that out.
 
 [03:51:12] Art Bell:  
-Yeah, that's absolutely wild. You know my producer's number, right?
+Yeah, that'd be absolutely wild. You know my producer's number, right?
 
 [03:51:15] Warren Faidley:  
 Absolutely, I'll give them a call and we'll set it up.

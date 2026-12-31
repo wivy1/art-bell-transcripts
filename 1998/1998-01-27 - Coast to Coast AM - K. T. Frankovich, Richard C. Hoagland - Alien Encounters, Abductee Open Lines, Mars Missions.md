@@ -104,10 +104,22 @@ Oh, it changes. There were several stages where there would actually be abductio
 Any sexual experiments?
 
 [00:03:36] Caller 1:  
-Oh yeah, yeah, yeah, yeah.
+Oh yeah, yeah.
+
+[00:03:37] Art Bell:  
+Yeah.
+
+[00:03:38] Caller 1:  
+Yeah.
 
 [00:03:38] Art Bell:  
-You think you've got some a little, little, little, yes, running around.
+You think you've got some, a little-
+
+[00:03:44] Caller 1:  
+Progeny.
+
+[00:03:45] Art Bell:  
+Little, little, yes, running around?
 
 [00:03:47] Caller 1:  
 They've told me I have, but I've never seen it, and I don't know if I believe them.
@@ -326,7 +338,7 @@ Take care.
 Take care. So there you have it. Yes, Kyoto. Quite a shock to the system. I mean, when I was there, the exchange rate was about 85 yen to the dollar, 86, I think. And I recall getting, I think, two Cokes, and two beers, at the airport in Tokyo. And I believe the bill was $38. So, it's rough way to go. Wildcard line, you're on the air. Hi.
 
 [00:10:57] Caller 4 (Jason):  
-Oh, I'm sorry, Art. Need you do that to me? Let me kill my radio.
+Oh, I'm sorry, Art. Knew you'd do that to me. Let me kill my radio.
 
 [00:11:00] Art Bell:  
 Ah, kill it.
@@ -335,10 +347,10 @@ Ah, kill it.
 It's.
 
 [00:11:02] Art Bell:  
-Yeah, we answer the phone right away. We don't scream.
+Yeah, we answer the phone right away. We don't screen.
 
 [00:11:04] Caller 4 (Jason):  
-I know. I'm just. I was in bed. This is Jason in San Diego.
+I know, I know. I'm just- I was in bed. This is Jason in San Diego.
 
 [00:11:07] Art Bell:  
 Yes, sir.
@@ -1610,10 +1622,10 @@ That was a reversal.
 All right, hang tight. We'll be back to you after the top of the fund in Albuquerque, New Mexico. Richard, the following fax in: "I share Richard C. Hoagland's shock over NASA's sudden decision to terminate all activities related to human exploration beyond low Earth orbit. But please be advised that Richard is wrong about the date on which Lunar Prospector arrived on the moon. It went into orbit early on the 11th, not the 9th. My guess is the decision was political, just like the Glenn announcement, NASA and the White House want to focus our attention on the International Space Station. When Clinton talked about the quote, 'vast ocean of space,' end quote, last night, he failed to mention that we have no plan to leave the safe harbor of Earth orbit." That's Bill Mellberg, author of Moon Missions. Richard.
 
 [01:37:06] Richard C. Hoagland:  
-Mm-hmm. Well, all right. They launched on the sixth, and it was a three-day orbit to the moon. And I have not checked actually when they got there, but let's assume for a minute that that you know, Mr. Mellberg is accurate. No, Berg,
+Mm-hmm. Well, all right. They launched on the sixth, and it was a three-day orbit to the moon. And I have not checked actually when they got there, but let's assume for a minute that that you know, Mr. Mellberg is accurate. All right?
 
-[01:37:24] Art Bell:  
-Right?
+[01:37:23] Art Bell:  
+Mellberg, right.
 
 [01:37:24] Richard C. Hoagland:  
 And my interesting suspicion here is that if he is accurate, then this was a preemptive strike. In other words, what you got to remember is that the Prospector mission is supposed to be scouting the Moon for Moonbase, scouting the Moon for resources.
@@ -1970,10 +1982,16 @@ Okay, well I'll look his thing on that. My other point, then I'll hang up.
 Well, I take it you're not that familiar with David Oates' work.
 
 [02:00:53] Caller 6 (Sebastian):  
-Every time I go on Art's webpage, I always want to access it, and I'm always listening to him live. And you know, you got to take live versus you know research and all that. But you know, I'm interested. I'm skeptical, however. All right.
+Every time I go on Art's webpage, I always want to access it, and I'm always listening to him live. And you know, you got to take live versus you know research and all that. But you know, I'm interested. I'm skeptical, however.
+
+[02:01:04] Art Bell:  
+All right.
+
+[02:01:05] Caller 6 (Sebastian):  
+Um-
 
 [02:01:05] Art Bell:  
-Question.
+Question?
 
 [02:01:06] Caller 6 (Sebastian):  
 Yeah, my other point is is that if Bill Clinton, you say you know like 33 degrees, and you go on about this, if he can like plan this all perfectly, you this is kind of funny. You would think that he could at least plan his thing with Monica Lewinsky a little better, not get caught. If he's that smart, you just think that.
@@ -2111,10 +2129,16 @@ I'm glad to have you doing this tonight. It is high time.
 Yes, sir.
 
 [02:10:45] Caller 7 (Brad):  
-And yeah, Dick, I have a question. I have not been hearing anything about this quarantine that's going on. I mean, like this is a surprise to me. Was to me too.
+And yeah, Dick, I have a question. I have not been hearing anything about this quarantine that's going on. I mean, like this is a surprise to me.
 
-[02:11:00] Richard C. Hoagland:  
-And well, Gannett ran it, I think, in the last couple of days. And one of my excellent sources, who I would, you know, I like acknowledging people, but I would like to preserve this source potentially for other useful tidbits. So I will not mention them on the air tonight. But it's we have a very efficient, very effective, very vigilant team out there, and they funnel important data and intelligence back to us. And as soon as it came across my fax machine, I zipped it over to Art because I thought he might be interested, and I was right.
+[02:10:59] Art Bell:  
+Was to me too.
+
+[02:11:00] Caller 7 (Brad):  
+And-
+
+[02:11:01] Richard C. Hoagland:  
+Well, Gannett ran it, I think, in the last couple of days. And one of my excellent sources, who I would, you know, I like acknowledging people, but I would like to preserve this source potentially for other useful tidbits. So I will not mention them on the air tonight. But it's we have a very efficient, very effective, very vigilant team out there, and they funnel important data and intelligence back to us. And as soon as it came across my fax machine, I zipped it over to Art because I thought he might be interested, and I was right.
 
 [02:11:33] Caller 7 (Brad):  
 Well, you know, this is quite nerve wracking for those of us who are hoping for a Mars mission.
@@ -2337,7 +2361,10 @@ Hello. Good morning, gentlemen. This is Curtis from Lakewood.
 Yes, sir.
 
 [02:28:50] Caller 12 (Curtis):  
-This might be low, of course, but I was curious what the meanings on the Mars rover, the swastika, and the skull and crossbones mean, and what's it's playing all this. And I'll hang up and listen. All right.
+This might be a little off course, but I was curious what the meanings on the Mars rover, the swastika, and the skull and crossbones mean, and what's its play in all this. And I'll hang up and listen.
+
+[02:29:01] Art Bell:  
+All right.
 
 [02:29:02] Richard C. Hoagland:  
 Well, see, what we need to do, Art, is a show where we basically do the politics that we figured out from the Pathfinder, and I would prefer not to get into that tonight because it's so deep and so complex, and we're in the process of assimilating our data. We've had people, as you know, in the archives, looking at NASA history and the history of what happened after World War II and the formations and the creation of JPL. Goes back to a lot of Jim.
@@ -2445,7 +2472,13 @@ My honest answer is I do not know. Up until this news story from Gannett came in
 No, it does not. Wildcard line, your turn with Richard C. Hoagland. Hello.
 
 [02:39:33] Caller 14 (Dan):  
-Hello, Art. This is Dan in Virginia. Hi, Richard. Hi there. There's three things that I would like you to help me tie together. My first premise is that we're going to war, possibly not to get Saddam, but there's underground bases there that we may be after. Is my main premise, and I wanted to ask you about that. And then secondly, you got the prophecies that you know refer to Babylon, which is Iraq, you know, in the current term.
+Hello, Art. This is Dan in Virginia. Hi, Richard.
+
+[02:39:35] Richard C. Hoagland:  
+Hi there.
+
+[02:39:36] Caller 14 (Dan):  
+There's three things that I would like you to help me tie together. My first premise is that we're going to war, possibly not to get Saddam, but there's underground bases there that we may be after. Is my main premise, and I wanted to ask you about that. And then secondly, you got the prophecies that you know refer to Babylon, which is Iraq, you know, in the current term.
 
 [02:40:07] Richard C. Hoagland:  
 Yes.

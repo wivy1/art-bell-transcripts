@@ -56,7 +56,7 @@ Oh, well, that's the irony. This is Monday when Jim called me, and what I was wo
 So it's one...
 
 [00:08:28] Karl Grossman:  
-On August 18th of 1999. Cassini, with its 72.3 pounds of plutonium dioxide, is NASA isn't stopped, and there's a big effort now to try to stop NASA, and people should join in. In my judgment, isn't stopped. They're going to have this Cassini probe come hurtling back at the Earth for a gravity assist maneuver.
+On August 18th of 1999. Cassini, with its 72.3 pounds of plutonium dioxide, is- if NASA isn't stopped, and there's a big effort now to try to stop NASA, and people should join in. In my judgment, isn't stopped. They're going to have this Cassini probe come hurtling back at the Earth for a gravity assist maneuver.
 
 [00:08:50] Art Bell:  
 In other words, they're going to use Earth as a slingshot, gravity wise, to launch Cassini toward what?
@@ -230,7 +230,7 @@ Okay. The guy begins, "Hi, I'm calling in regards to the accident on Wednesday i
 Yes.
 
 [00:23:45] Karl Grossman:  
-Aboard, when the Air Force issued the destruct command after the initial explosion, they did so to reduce the possibility of the public determining that there was indeed a plutonium fuel cell. They reduced everything matter when they issued the destruct sequence, which means that the 20 pounds of plutonium went airborne at 20,000 feet off the coast of Florida on Wednesday during a failed Titan launch of the Vortex. That plutonium has now passed over the majority of the East Coast. This is the single largest nuclear accident in the history of the United States. Its risks for public safety are unprecedented, and there are major media sources that are reporting this. They're reporting the accident, but they're not including the critical piece of information the public needs to be aware of, and that is there was an RTG power device, and the Air Force chose to detonate it after the initial explosion, thus ensuring the plutonium went to particulate and was dispersed atmospherically across the East Coast. I hate to be the bearer of bad news, but like I say, I'm a project engineer. We have all been affected by this, and I hope that you or somebody in your organization can help get the word out. Please get out on the Internet, contact for our newspapers, contact everybody you can, because this has to get out. There are three more Vortex launches scheduled. Thank you very much.
+Aboard, when the Air Force issued the destruct command after the initial explosion, they did so to reduce the possibility of the public determining that there was indeed a plutonium fuel cell. They reduced everything to particulate matter when they issued the destruct sequence, which means that the 20 pounds of plutonium went airborne at 20,000 feet off the coast of Florida on Wednesday during a failed Titan launch of the Vortex. That plutonium has now passed over the majority of the East Coast. This is the single largest nuclear accident in the history of the United States. Its risks for public safety are unprecedented, and there are major media sources that are reporting this. They're reporting the accident, but they're not including the critical piece of information the public needs to be aware of, and that is there was an RTG power device, and the Air Force chose to detonate it after the initial explosion, thus ensuring the plutonium went to particulate and was dispersed atmospherically across the East Coast. I hate to be the bearer of bad news, but like I say, I'm a project engineer. We have all been affected by this, and I hope that you or somebody in your organization can help get the word out. Please get out on the Internet, contact for our newspapers, contact everybody you can, because this has to get out. There are three more Vortex launches scheduled. Thank you very much.
 
 [00:25:14] Art Bell:  
 And that was the entire message.
@@ -269,7 +269,7 @@ Well, I can certainly imagine that such call would be made to an organization li
 Yeah.
 
 [00:26:43] Art Bell:  
-Dispersed at 20,000 feet, the plutonium it says in here, in the in this transcript, went airborne at 20,000 feet off the east coast. Now, if that had occurred, take it you've done some looking into this in some way or another. Wouldn't Geiger counters be going nuts? Wouldn't people have been warned? Wouldn't all kinds of things be occurring depending on what the winds were? Do we know what the conditions were? Where this stuff might have gone? Usually there's an onshore breeze, not all the time, but usually. So what have you found out, Karl?
+Dispersed at 20,000 feet, the plutonium it says in here, in the in this transcript, went airborne at 20,000 feet off the east coast. Now, if that had occurred, Karl, I take it you've done some looking into this in some way or another. Wouldn't Geiger counters be going nuts? Wouldn't people have been warned? Wouldn't all kinds of things be occurring depending on what the winds were? Do we know what the conditions were? Where this stuff might have gone? Usually there's an onshore breeze, not all the time, but usually. So what have you found out, Karl?
 
 [00:27:28] Karl Grossman:  
 Well, I've been on this ever since you know I heard the tape, trying to see. This is raw information. The question is whether it can be corroborated. It's also a question of whether there are agencies within our government straight enough, independent enough, honest enough to tell us the truth. I what think the first thing that has to be established, and I've been trying to establish it, is what's called a footprint in this type of situation. The meteorological conditions at that time on August 12th, which would determine where, if indeed there was a plutonium RTG, where the plutonium fell out, as to determining then how it fell out. I mean, whether, in fact, the RTG, if there was an RTG, was broken up and the plutonium ended up as respirable particles of vapor and where it might have landed. I mean, what were the weather conditions? The weather conditions were good at 7:30 in the morning, so we're not talking onshore breezes that generally build up in the afternoon. So it might have gone into the ocean. It could have gone to the Bahamas or 20,000 feet is kind of. I mean, it is. I was just on a jet coming back from Europe. At 37,000 to 25,000 feet, isn't that high? But it's high enough. This stuff is heavy metal. Plutonium dioxide, it's heavy metal. But still, it's taken by the winds and it can fall out with the rain or can fall out just naturally. The big problem on the on this issue. I mean, I've spoken to so many people, including, for example, speaking of whistleblowers, Alan Kohn. He, for many years, 30 years, was a NASA career official, was their emergency operations officer for a number of nuclear launches at the Cape. He's one of the people I've spoken to on this issue, and he doesn't know, but he just thinks that there are circumstances here in terms of the actions being taken by the government. It's a huge search at this point that's underway for debris from this thing.
@@ -668,7 +668,19 @@ Doctor. Yeah. So Dr. Sharp was actually the one that was in charge of this woman
 It's not-it's not important that you.
 
 [00:52:37] Tricia McGill:  
-It's not important, but anyway, the doctor actually heard all of this, and because she'd heard it so many times before, her curiosity was piqued. So she crawled out on the ledge to see if there was really, in fact, a tennis shoe there, with the right color and the right shape, and that everything was exactly the way the woman described. There was no way this woman could have floated. I mean, could have seen that or known about that tennis shoe because somebody probably dropped it from the roof. Now these are the kinds of things that I really take you know very seriously.
+It's not important, but anyway, the doctor actually heard all of this, and because she'd heard it so many times before, her curiosity was piqued. So she crawled out on the ledge to see if there was really, in fact, a tennis shoe there,
+
+[00:52:51] Art Bell:  
+Wow.
+
+[00:52:52] Tricia McGill:  
+With the right color and the right shape, and that everything was exactly the way the woman described.
+
+[00:52:56] Art Bell:  
+Wow. And it was right there?
+
+[00:52:57] Tricia McGill:  
+There's no way this woman could have floated. I mean, could have seen that or known about that tennis shoe because somebody probably dropped it from the roof. Now these are the kinds of things that I really take you know very seriously.
 
 [00:53:09] Art Bell:  
 I take them very seriously as well.
@@ -1610,7 +1622,13 @@ And you got that right.
 Oh yes, but I want the audience to get it. So if you could summarize.
 
 [01:52:48] Tricia McGill:  
-Okay, basically, according to this situation, NDEs can be induced using this dissociative drug, and the kinds of things that they have are very similar, according to this study, of course, to an NDE. For example, they talk about leaving the body or feelings that you're separated from the body, going into a They even talk about that. Common hallucinations include landscapes, people, including partners and parents, teachers and friends, and even religious and sometimes mythical figures, including angels and that sort of thing.
+Okay, basically, according to this situation, NDEs can be induced using this dissociative drug, and the kinds of things that they have are very similar, according to this study, of course, to an NDE. For example, they talk about leaving the body or feelings that you're separated from the body, going into a tunnel. They even talk about that.
+
+[01:53:17] Art Bell:  
+Oh.
+
+[01:53:17] Tricia McGill:  
+Common hallucinations include landscapes, people, including partners and parents, teachers and friends, and even religious and sometimes mythical figures, including angels and that sort of thing.
 
 [01:53:30] Art Bell:  
 Really?

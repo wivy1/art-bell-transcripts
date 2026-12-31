@@ -763,8 +763,8 @@ Could you take a-
 [00:29:59] Deek Richards:  
 Because it's freaking me out.
 
-[00:29:59] Art Bell:  
-A piece of paper and in your mind's eye, and could you draw something that would approximate it?
+[00:30:00] Art Bell:  
+Could you take a piece of paper and in your mind's eye, and could you draw something that would approximate it?
 
 [00:30:07] Deek Richards:  
 I could, I could.
@@ -1118,7 +1118,13 @@ I've seen a lot of-
 I mean, they bought it in on a truck.
 
 [00:41:02] Art Bell:  
-Yeah, I've seen a lot of weird stuff on the interstates. It's always covered with tarp, and you always go,
+Yeah, I've seen a lot of weird stuff-
+
+[00:41:04] Deek Richards:  
+Yeah.
+
+[00:41:04] Art Bell:  
+On the interstates. It's always covered with tarp, and you always go,
 
 [00:41:07] Deek Richards:  
 But, Art-
@@ -2036,7 +2042,13 @@ Oh, please.
 No, no, no.
 
 [01:24:12] Art Bell:  
-Are you serious? They had just begun their winter down there. This-
+They had just be-
+
+[01:24:12] Richard C. Hoagland:  
+I'm serious!
+
+[01:24:13] Art Bell:  
+They had just begun their winter down there. This-
 
 [01:24:16] Richard C. Hoagland:  
 These are highly paid contract workers. They- the U.S. government pays a fortune to screen them.
@@ -2860,6 +2872,9 @@ Yeah. But anyhow,
 [02:05:54] Art Bell:  
 Is there any way the pilot could have missed it?
 
+[02:05:56] James Gilliland:  
+No.
+
 [02:05:56] Paul:  
 No. They wait till the last minute to just suddenly veer out of the way.
 
@@ -2885,10 +2900,25 @@ Well, you know, this depends again if it's a weekend and if people are coming up
 Did you- 20 or 30? Did you see- And I should really say the same thing to Doctor Greer sometime. Did you see Independence Day, the both of you?
 
 [02:08:28] Paul:  
-Oh yeah, yes.
+Oh yeah.
+
+[02:08:28] James Gilliland:  
+Yes.
 
 [02:08:29] Art Bell:  
-You did. Do you remember the group on top of the building that was waving and screaming and yelling and "UFO, land here! Land here," you know. Yeah. "Come save Earth." All the rest of it. They held up signs, and as I recall, they were the first group that were destroyed by the Independence Day craft, right? Now, have you ever, as a group, wondered about that? I mean, after all, you are inviting things in about which you don't know a great deal, or at least certainly didn't in the beginning, and still may not.
+You did. Do you remember the group on top of the building that was waving and screaming and yelling and "UFO, land here! Land here,"
+
+[02:08:38] Paul:  
+Yes.
+
+[02:08:38] Art Bell:  
+You know.
+
+[02:08:39] Paul:  
+Yeah.
+
+[02:08:40] Art Bell:  
+"Come save Earth." All the rest of it. They held up signs, and as I recall, they were the first group that were destroyed by the Independence Day craft, right? Now, have you ever, as a group, wondered about that? I mean, after all, you are inviting things in about which you don't know a great deal, or at least certainly didn't in the beginning, and still may not.
 
 [02:09:04] Paul:  
 Do you want to take that one, James?
@@ -2939,10 +2969,10 @@ Yeah, we filmed that one.
 You have not yet answered my question. In other words, inviting these things in as you are, isn't there the slightest concern that you might not be inviting something that will be happy with you when it gets there?
 
 [02:10:13] James Gilliland:  
-I, personally, I've experienced them firsthand, so I don't have a problem with that. And I also know these other ones are looking after me.
+I, personally, I've experienced them firsthand, so I don't have a problem with that. And I also know these other ones are looking after me, the benevolent ones.
 
 [02:10:21] Art Bell:  
-The best- so no, no negative experiences?
+So no, no negative experiences?
 
 [02:10:24] Paul:  
 It's an energy thing, Art. You know, when they- when you're connecting with a ship, even, and when they light up, there's a pulse of energy that comes down that literally tingles your whole body and just- it creates an excitement that I can only explain as like you'd see a child with a new toy riding a bike for the first time, a six-year-old kid or whatever. The level of excitement that goes through you and just the rush of real positive energy is just incredible. And in the one that James filmed here about, well, I guess it was about two weeks ago now, you can even see these pulses of this energy coming off of it and they're hitting me directly. And I'm outside building a campfire.

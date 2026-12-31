@@ -136,10 +136,16 @@ I'm up and about most of the time that you're on. In any event, you about the go
 Yeah.
 
 [00:25:52] Caller 2:  
-You cut that short. I think you better mention that they're swooped up that tube at 300 miles an hour. But the inventor has a foam cushion to you mean they live. You mean they
+You cut that short. I think you better mention that they're swooped up that tube at 300 miles an hour. But the inventor has a foam cushion to-
+
+[00:26:05] Art Bell:  
+You mean they l-
+
+[00:26:05] Caller 2:  
+To soften the-
 
 [00:26:06] Art Bell:  
-You mean they live?
+You mean they- you mean they live?
 
 [00:26:07] Caller 2:  
 Oh yeah. The purpose of the doggone thing is to transfer from areas. transfer gophers from areas where they're not wanted.

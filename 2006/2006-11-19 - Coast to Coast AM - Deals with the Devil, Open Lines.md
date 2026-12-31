@@ -576,10 +576,16 @@ Yeah, that's right.
 Well, the first time they hit us, the World Trade Center, rather, was in 1993, and it took 8 years for them to hit us again on 9/11. So the argument that it's been 5 years and we haven't had another attack here doesn't necessarily. I don't see where that means that us we're keeping them busy over there.
 
 [01:13:26] Art Bell:  
-Well, it doesn't. It doesn't absolutely mean it, but certainly 9/11, the success from their point of view of 9/11, would encourage them to hit us harder with something else, perhaps a nuclear or biological weapon, something like that.
+Well, it doesn't. It doesn't absolutely mean it, but certainly 9/11, the success from their point of view of 9/11, would encourage them to hit us harder with something else,
 
-[01:13:43] Caller 13 (Tara):  
-Well, wouldn't that maybe possibly take longer than eight years? You know, what the five-year timeline and us not having been hit yet-it's like that doesn't necessarily mean that there's nothing out there waiting to happen that they just haven't come to fruition yet.
+[01:13:39] Caller 13 (Tara):  
+Exactly.
+
+[01:13:40] Art Bell:  
+Perhaps a nuclear or biological weapon, something like that.
+
+[01:13:42] Caller 13 (Tara):  
+Exactly. Well, wouldn't that maybe possibly take longer than eight years? You know, what the five-year timeline and us not having been hit yet-it's like that doesn't necessarily mean that there's nothing out there waiting to happen that they just haven't come to fruition yet.
 
 [01:14:01] Art Bell:  
 Oh, you're absolutely right.
@@ -755,7 +761,7 @@ That's true. But that also brings to the point: was there ever, ever a deal? Bec
 Well, if you feel comfortable in the fact that you don't have an actual signed contract, then if it comforts you, that's good. But I mean, I really think a deal's a deal. So I guess you know, at the appropriate moment, you'll find out.
 
 [01:27:12] Caller 15 (Chris):  
-Yeah, I suppose.
+Yeah, I suppose I will.
 
 [01:27:14] Art Bell:  
 In the meantime, I would just say enjoy life.
@@ -1547,7 +1553,13 @@ Yeah, yeah, exactly. And then I finally just went f you to that man, to that thi
 Really?
 
 [02:00:43] Caller 19 (Ray):  
-Yeah, really, very strange, but I'll tell you one thing: I would rather be in the hospital for three or four days at a time than have that guy have a hand on me. And it's very strange because it just started out as a joke. The Creator isn't a joke to me.
+Yeah, really, very strange, but I'll tell you one thing: I would rather be in the hospital for three or four days at a time than have that guy have a hand on me. And it's very strange because it just started out as a joke.
+
+[02:00:59] Art Bell:  
+Mm-hmm.
+
+[02:00:59] Caller 19 (Ray):  
+You know, the Creator isn't a joke to me.
 
 [02:01:02] Art Bell:  
 Yeah, but that's like joking about bombs while you're in line to board an aircraft. You know,
@@ -2126,7 +2138,13 @@ No, I understand that. I have been thinking about it for quite a while.
 Maybe it is like buying a used car. Anyway, I recommend against it, or that you at least give it more thought. But then there is always another school of thought, Vince, and that is that once you've actually thought of doing this, you in essence have already done it.
 
 [02:27:31] Caller 24 (Vincent):  
-I understand that. Wholeheartedly.
+I understand that.
+
+[02:27:33] Art Bell:  
+Oh.
+
+[02:27:33] Caller 24 (Vincent):  
+Wholeheartedly.
 
 [02:27:35] Art Bell:  
 You do?

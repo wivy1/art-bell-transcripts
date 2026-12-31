@@ -460,10 +460,7 @@ Yes, I did.
 Isn't she a beauty?
 
 [00:37:42] Caller 11:  
-What size shoe do you wear?
-
-[00:37:44] Caller 11:  
-I love you, Art.
+What size shoe do you wear? I love you, Art. You're the best.
 
 [00:37:46] Art Bell:  
 Very funny, sir.

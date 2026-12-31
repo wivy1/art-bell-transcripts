@@ -1398,6 +1398,9 @@ Does he? Does Joe think that soul travel, in any way, relates to remote viewing,
 [01:51:54] Art Bell:  
 OBEs. I don't know if he considers it soul travel, but that's a hell of a question.
 
+[01:51:59] Caller 4 (Trey):  
+Thank you.
+
 [01:51:59] Joseph McMoneagle:  
 What you're asking is really about two different things, and they're very specific. They're very different. I actually came to the Monroe Institute and spent 14 months with Bob Monroe while he taught me how to control my out of bodies for obvious reasons. I was then used to access different things with the out-of-body state as well as using remote viewing. They're really different in that remote viewing is a mental state where you're actually sitting at a table and talking to a monitor, and you can actually discuss the target, and you know you're in the room talking about a target somewhere else. The out-of-body state is you leave your body and you actually go to the target, and all of the senses that you have access to, to include the psychic sense, is available in the out-of-body state. So, in some respects, the remote viewing is really, really easy in comparison. While out of body, however, the detail that you can obtain is incredibly advanced. In other words, you can actually walk up to a device or an object sitting on a table and push your face down inside it, and then recreate it to scale, and know inherently what it does.
 

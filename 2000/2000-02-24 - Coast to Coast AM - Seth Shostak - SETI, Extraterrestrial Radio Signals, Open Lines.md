@@ -74,7 +74,7 @@ Well, I thought there would be problems akin to Y2K. I think I called you in Dec
 Yes.
 
 [00:15:59] Caller 1:  
-And said people checking compliance for January 1st should also check for February 29th compliance. And I suppose
+And said people checking compliance should look for January 1st should also check for February 29th compliance. And I suppose
 
 [00:16:11] Art Bell:  
 Most of the software actually that checks for Y2K, if you used it, also checked for leap year compliance.

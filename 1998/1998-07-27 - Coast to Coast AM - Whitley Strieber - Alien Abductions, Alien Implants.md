@@ -422,7 +422,7 @@ That's right.
 But getting back to the thing with the, it frightened me, and therefore I took these actions, which I did a few the radio and a few other things, and then I got a hold of myself and said, Earl, take some action here.
 
 [00:27:00] Art Bell:  
-are just-you're right, Earl. These are just basic things that everybody should do. You should be prepared. Obviously, the power is something that could go off, whether it's Y2K or whatever else it is-hurricanes, rotten weather. We're having plenty of that across the U.S. Any of it, any of it can happen, and anybody who doesn't do basic preparation is out of their mind. On the wild card line, you're on the air. Good morning.
+These are just- you're right, Earl. These are just basic things that everybody should do. You should be prepared. Obviously, the power is something that could go off, whether it's Y2K or whatever else it is-hurricanes, rotten weather. We're having plenty of that across the U.S. Any of it, any of it can happen, and anybody who doesn't do basic preparation is out of their mind. On the wild card line, you're on the air. Good morning.
 
 [00:27:29] Caller 6:  
 Good morning.

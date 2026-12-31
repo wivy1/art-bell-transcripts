@@ -1733,10 +1733,10 @@ You know, I've got to say that even going forward in hops, going forward in hops
 [01:48:22] Michael Marcum:  
 Yeah. Well, I mean, the foolish looking back on the foolish thing I done. I mean, basically was I didn't wear a Faraday cage when I jumped into it. I didn't think I needed one.
 
-[01:48:32] Art Bell:  
-I guess...
+[01:48:33] Art Bell:  
+I guess you-
 
-[01:48:33] Michael Marcum:  
+[01:48:34] Michael Marcum:  
 I know better now, so...
 
 [01:48:36] Art Bell:  

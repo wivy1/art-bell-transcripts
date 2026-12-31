@@ -200,13 +200,13 @@ We first ran a story by Gary Null in the magazine, and it was a kind of roundup 
 When I spoke with Bob, he said that you needed more than the hydrazine; you needed a vitamin to go with it as well.
 
 [00:11:38] Kathy Keeton:  
-Vitamin K.
+Yeah, vitamin K.
 
 [00:11:39] Art Bell:  
-Vitamin
+Vitamin K.
 
 [00:11:40] Kathy Keeton:  
-C. Which I eventually located after much trial and tribulation.
+Which I eventually located after much trial and tribulation.
 
 [00:11:44] Art Bell:  
 All right, there's a million people out there this morning listening, saying, "All right, here's something I think I'd like to do." What would you say to people that?
@@ -2176,10 +2176,10 @@ Oh, I'll bet they're more likely to be night people, doctor. But that would be f
 Vampires, the subject we're talking about right now, psychic vampires and possibly otherwise, with Dr. J. Gordon Melton. I'm Art Bell. We'll get back to the doctor in a moment. Listen to this. Vampire, no doubt. Now listen. Giving up the fight. You see there? Victim, tattooed right across the forehead. Back now to Dr. J. Gordon Melton. Doctor, how does the traditional religious community view the whole subject of vampirism?
 
 [01:44:40] J. Gordon Melton:  
-I think that most of them would probably not view it, not
+I think that most of them would probably not view it.
 
 [01:44:45] Art Bell:  
-View it at all, right?
+Not view it at all, right?
 
 [01:44:46] J. Gordon Melton:  
 Right. I mean, it's one of those topics that seems to have pretty well dropped out of the mainland religious community's consideration, due in large part to the 17th and 18th century vampire controversy in Western Europe.
@@ -4720,10 +4720,22 @@ A long time. You know, I really really not talk about because your people are th
 It is. But I want to know. I'm honestly asking, how long do you think you've been alive?
 
 [03:14:06] Caller 39:  
-All right, I respect you. I don't particularly want to open a long time, and longer than any body would normally be around. I could give you the date, but
+All right, I respect you. I don't particularly want to open- A long time, and longer than anybody would normally-
 
-[03:14:17] Art Bell:  
-No, that's all right. Yeah, I can see you don't want to give that. So instead, I will ask. You obviously
+[03:14:15] Art Bell:  
+Live.
+
+[03:14:15] Caller 39:  
+Be around. And I could give you the date, but-
+
+[03:14:18] Art Bell:  
+No, that's all right.
+
+[03:14:19] Caller 39:  
+Yeah, let's-
+
+[03:14:20] Art Bell:  
+I can see you don't want to give that. So instead, I will ask. You obviously
 
 [03:14:24] Caller 39:  
 Yeah, you lose credibility whenever you

@@ -124,8 +124,11 @@ I stayed. There's a hotel right across the street from there.
 [00:22:38] Art Bell:  
 That's right.
 
+[00:22:39] Gordon-Michael Scallion:  
+And, um-
+
 [00:22:40] Art Bell:  
-And something most people don't know because they never pan the camera around there.
+Something most people don't know because they never pan the camera around there.
 
 [00:22:43] Gordon-Michael Scallion:  
 Yeah. And I went down and I wanted to get a ticket to go in. You know, like normal people would go in. And this gentleman comes over to me. Definitely an Egyptian, and looks at me, and hands me this ticket. I think he is looking for a donation because everybody's looking for money in that country.
@@ -539,7 +542,13 @@ and so, it's the sun going through a much larger cycle than the than its 22-year
 More cycles within cycles.
 
 [01:08:02] Gordon-Michael Scallion:  
-Exactly. Yeah, and in the Great Pyramid, they left that there as a marker to let people know for themselves and let them know when there was going to be changes in their land. So they knew it was coming, and they also wanted to let future generations know when it would happen again. So they knew the cycle was about 12,000 years. About every 12,000 years, there is an alteration of the Earth's magnetic field of some level. Sometimes it's a complete flip. Sometimes it's very small. Sometimes it doesn't occur.
+Exactly. Yeah, and in the Great Pyramid, they left that there as a marker to let people know for themselves and let them know when there was going to be changes in their land. So they knew it was coming, and they also wanted to let future generations know when it would happen again. So they knew the cycle was about 12,000 years. About every 12,000 years, there is an alteration of the Earth's magnetic field of some level.
+
+[01:08:32] Art Bell:  
+Mm-hmm.
+
+[01:08:33] Gordon-Michael Scallion:  
+Sometimes it's a complete flip. Sometimes it's very small. Sometimes it doesn't occur.
 
 [01:08:38] Art Bell:  
 But generally triggered by or precipitated by the sun.
@@ -1795,13 +1804,16 @@ I knew you must have read the Denver Post article.
 No, I didn't. But oh,
 
 [02:51:20] Art Bell:  
-You ought to read it then. It's on the website now. It's a real winner. All right. It's not a pot shot. It's like shotgun blast.
+You ought to read it then. It's on the website now. It's a real winner.
+
+[02:51:25] Caller 7 (Ron):  
+All right.
+
+[02:51:25] Art Bell:  
+It's not a pot shot. It's like shotgun blast.
 
 [02:51:28] Caller 7 (Ron):  
-Oh, okay.
-
-[02:51:30] Caller 7 (Ron):  
-Those longtime listeners know your stance on that. Know you had nothing to do with that. It was just something that was thrown at you. So what I predict is going to happen here in the year 2000 is that the real truth about Hale-Bopp is going to come out, and I actually think that probably you and the major might be the ones to be the media or the forum to present that truth.
+Oh, okay. Us longtime listeners know, you know, know your stance on that. Know you had nothing to do with that. It was just something that was thrown at you. So what I predict is going to happen here in the year 2000 is that the real truth about Hale-Bopp is going to come out, and I actually think that probably you and the major might be the ones to be the media or the forum to present that truth.
 
 [02:51:57] Art Bell:  
 All right, sir. I appreciate the call. Thank you. We've got to go. We'll be right back.
@@ -1996,7 +2008,13 @@ Well, but suppose there is a bigger clock. Suppose there is an absolute clock. S
 The new one. They've got-
 
 [03:08:21] Richard C. Hoagland:  
-New one, and that you have a watch, and you discover somewhere, some week, some day, that your watch is off. Let's say by four hours compared to the absolute clock, and you reset your watch
+New one, and that you have a watch, and you discover somewhere, some week, some day, that your watch is off. Let's say by four hours compared to the absolute clock.
+
+[03:08:32] Art Bell:  
+Mm-hmm. Right.
+
+[03:08:32] Richard C. Hoagland:  
+And you reset your watch
 
 [03:08:35] Art Bell:  
 Yeah.
@@ -2089,10 +2107,7 @@ Yes, there were.
 Can you be a little more explicit on that?
 
 [03:11:30] Art Bell:  
-Well, if I could find it...
-
-[03:11:33] Art Bell:  
-Nothing serious, nothing that would cause them to shut down. But I think a couple of sensors or something or another due to Y2K quit working and Wait a minute, here. Let me see if I can find it. I'm sure you'd be. Yeah, here it is. Let's see. It says the anticipated first bite from the Y2K bug was barely felt Saturday as computers around the world silently made the transition from 1999 2000, lights stayed on in Asia, and Eastern Russia's nuclear plants ran without a hitch. In Japan, the failure of a computer linked to a nuclear plant monitoring device wasn't considered serious enough to shut the plant down, but they say it's still too early to assess the impact. So, there is a little something there in Japan.
+Well, if I could find it... Nothing serious, nothing that would cause them to shut down. But I think a couple of sensors or something or another due to Y2K quit working and Wait a minute, here. Let me see if I can find it. I'm sure you'd be. Yeah, here it is. Let's see. It says the anticipated first bite from the Y2K bug was barely felt Saturday as computers around the world silently made the transition from 1999 2000, lights stayed on in Asia, and Eastern Russia's nuclear plants ran without a hitch. In Japan, the failure of a computer linked to a nuclear plant monitoring device wasn't considered serious enough to shut the plant down, but they say it's still too early to assess the impact. So, there is a little something there in Japan.
 
 [03:12:21] Caller 8 (David):  
 Interesting. Well, I'm about to get on a 747 headed for Detroit.
@@ -2581,10 +2596,7 @@ All right, my friend. Thank you.
 Thank you very much. Happy New Year.
 
 [03:30:52] Art Bell:  
-Good day, mate. That's Melbourne, Australia, where it's what 6 at night and well into the end of the New Year. Can't hear you, Boris.
-
-[03:31:06] Art Bell:  
-Speak up. What did you say is in the air? First-time caller line, you're on the air. Hello.
+Good day, mate. That's Melbourne, Australia, where it's what 6 at night and well into the end of the New Year. Can't hear you, Boris. Speak up. What did you say is in the air? First-time caller line, you're on the air. Hello.
 
 [03:31:11] Caller 14 (Mitch):  
 Yeah. Hi. This is Mitch from Columbus, Ohio.
@@ -3378,13 +3390,22 @@ Okay. Where are you?
 I am in Orlando, Florida.
 
 [04:00:47] Art Bell:  
-Orlando, yes, sir. Orlando, yes.
+Orlando, yes, sir.
+
+[04:00:48] Caller 23:  
+Orlando.
+
+[04:00:49] Art Bell:  
+Yes.
 
 [04:00:49] Caller 23:  
 And we did not get any of the stuff with Gordon-Michael Scallion tonight.
 
-[04:00:58] Caller 23:  
-Ah, are you going to repeat that any time soon?
+[04:00:55] Art Bell:  
+Ah.
+
+[04:00:55] Caller 23:  
+Are you going to repeat that any time soon?
 
 [04:00:59] Art Bell:  
 Oh, I'm sure we will. And of course, it'll be available on the net if you do. You have a computer?
@@ -4101,10 +4122,7 @@ Why do you make me- I'm not going to write that down.
 Well, I'm sorry. I just thought-
 
 [04:23:49] Art Bell:  
-That's not a prediction.
-
-[04:23:50] Art Bell:  
-That's a sure thing.
+That's not a prediction. That's a sure thing.
 
 [04:23:51] Caller 29:  
 Well, yeah, that's the kind of predictions that people predict.
@@ -4430,7 +4448,10 @@ Are you good?
 [04:32:49] Caller 32:  
 I'm not terribly good, but I'm not bad.
 
-[04:32:54] Caller 32:  
+[04:32:54] Art Bell:  
+Well-
+
+[04:32:55] Caller 32:  
 Does that make sense?
 
 [04:32:56] Art Bell:  
@@ -4737,7 +4758,7 @@ Oh. From
 My youngest niece and thing, at least.
 
 [04:37:30] Art Bell:  
-My youngest listener.
+From my youngest listener.
 
 [04:37:31] Caller 34:  
 Yeah.
@@ -5145,10 +5166,7 @@ How did he do that? I mean, was it sort of like a six-point earthquake?
 Well, no, I can't say exactly what point it's going to be, but she just freaks out. She did it last time, and she did it again tonight.
 
 [04:46:35] Art Bell:  
-Okay, a dog predicts earthquakes.
-
-[04:46:39] Art Bell:  
-I mean, when? How soon?
+Okay, a dog predicts earthquakes. I mean, when? How soon?
 
 [04:46:43] Caller 38:  
 Within the next few weeks. And I predict you will be the king of the next big pizza chain across the United States. And the other thing is, if you would have run an ABBA CD,
@@ -7341,7 +7359,7 @@ Well, I hope not.
 Nah. I think you're right about Chechnya, but I don't think you're right about the new world order.
 
 [06:13:18] Caller 57 (Olan):  
-Well, thank you very much for-
+Well, thank you very much for doing this.
 
 [06:13:22] Art Bell:  
 Nevertheless, your prediction is registered number seventy-eight.

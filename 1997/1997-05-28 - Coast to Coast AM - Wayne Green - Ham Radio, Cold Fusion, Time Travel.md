@@ -608,10 +608,10 @@ That's a good point.
 So I'm not sure if they're ever going to release that. But I, you know, just serendipitously, the mechanic who prepared her plane for that, installed the cameras and the higher power engines and the extra wing tanks, was a good friend of my father's, and he came over to dinner before the flight and told us what was going on, and so I knew about it before she left.
 
 [00:35:48] Art Bell:  
-Wow. And he said what that they installed stealth cameras of some sort to-
+Wow. And he said what that they installed stealth cameras of some sort-
 
 [00:35:56] Wayne Green:  
-Take pictures of Truk Island.
+Right. To take pictures of Truk Island.
 
 [00:35:58] Art Bell:  
 Truk Island.
@@ -2336,13 +2336,13 @@ Yeah.
 Right.
 
 [01:59:42] Caller 5:  
-See, the properties of the fullerene was it had diamond like strength, but it had flexibility. Say like solder, so you can have this, so you can make a really large inductor, which can hold a lot of current, and therefore you can create a power supply that can have this long-lasting effect. Hook, make one of these little things, put one of these little things in your backyard, totally get off the power grid, and you know what? And if in order for you to transfer that electrical energy without having a loss of power, you don't hook wires directly to the coil. What you do is you have a.
+See, the properties of the fullerene was it had diamond like strength, but it had flexibility. Say like solder, so you can have this, so you can make a really large inductor, which can hold a lot of current, and therefore you can create a power supply that can have this long-lasting effect. Hook, make one of these little things, put one of these little things in your backyard, totally get off the power grid, and you know what? And if in order for you to transfer that electrical energy without having a loss of power, you don't hook wires directly to the coil. What you do is you have a-
 
 [02:00:20] Art Bell:  
-All right, sir, we're going to
+All right, sir, we're going to-
 
 [02:00:21] Caller 5:  
-transformer action.
+Use the transformer action.
 
 [02:00:23] Art Bell:  
 All right, we've got the idea. I fully understand the idea, and I appreciate your call. Everybody off the power grid, their own little machine. Everybody with a little machine, feeding all the power they need to their house. Likely in our lifetimes, Wayne.
@@ -3341,10 +3341,10 @@ Well, I didn't get a how-to book like Art said. He got a book saying.
 Well, of course you're not going to get a how-to book. It is absolutely illegal to have one.
 
 [02:35:04] Caller 8:  
-Oh. Well,
+Oh. Well, then what do you do with it when you get it?
 
 [02:35:07] Wayne Green:  
-the how-to book is one is one that I have available, called a bioelectrifier book.
+The how-to book is one that I have available, called a bioelectrifier book.
 
 [02:35:14] Art Bell:  
 Yep.

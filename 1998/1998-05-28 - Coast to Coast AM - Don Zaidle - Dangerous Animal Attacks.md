@@ -545,10 +545,28 @@ Yes.
 And just really pathetic looking.
 
 [00:36:39] Don Zaidle:  
-Well, yeah, because see, man is also a predator carnivore, or actually he is a omnivore, but in for the we actually eat more meat, I think, than we do vegetable matter, at least an equal amount of it. At least those among us who are normal do. And so, therefore, I think it's pretty safe to classify man as a carnivore. There are those who try to make their oh no, man's a primate, and primates are vegetarians. Well, that's a crock too. No less an authority than Dr. Jane Goodall, who is also quite anthropomorphic much of the time, has acknowledged and documented that chimpanzees are they engage in organized hunts for meat. They eat other chimpanzees. They eat smaller monkeys. They eat bush pigs, small bushbuck, and they eat human babies.
+Well, yeah, because see, man is also a predator carnivore, or actually he is a omnivore, but in for the we actually eat more meat, I think, than we do vegetable matter, at least an equal amount of it. At least those among us who are normal do. And so, therefore, I think it's pretty safe to classify man as a carnivore. There are those who try to make their oh no, man's a primate, and primates are vegetarians. Well, that's a crock too. No less an authority than Dr. Jane Goodall, who is also quite anthropomorphic much of the time, has acknowledged and documented that chimpanzees are they engage in organized hunts for meat. They eat other chimpanzees. They eat smaller monkeys. They eat bush pigs, small bushbuck,
+
+[00:37:35] Art Bell:  
+Would dogs-
+
+[00:37:35] Don Zaidle:  
+And they eat human babies.
 
 [00:37:37] Art Bell:  
-Would human babies? Would dogs revert to that behavior? Honey, they're like wolves, aren't they? They would hunt in the wild. They'd hunt packs, wouldn't they?
+Would- oh, human babies.
+
+[00:37:38] Don Zaidle:  
+Yes.
+
+[00:37:38] Art Bell:  
+Would dogs revert to that behavior? Hunt- they, they're like wolves, aren't they? They would hunt in-
+
+[00:37:44] Don Zaidle:  
+Packs.
+
+[00:37:44] Art Bell:  
+In the wild. They'd hunt in packs, wouldn't they?
 
 [00:37:46] Don Zaidle:  
 They hunt on city streets in packs.
@@ -593,7 +611,13 @@ So size is doesn't make any difference. Well, and just on that note, you know, a
 I've heard they make great pets.
 
 [00:39:08] Don Zaidle:  
-Oh yeah, you know what? Will kill your child in its crib and eat its face off.
+Oh yeah, and you know what?
+
+[00:39:10] Art Bell:  
+What?
+
+[00:39:10] Don Zaidle:  
+They'll kill your child in its crib and eat its face off.
 
 [00:39:13] Art Bell:  
 What?
@@ -717,19 +741,19 @@ Well, so it really is as you say then, and as this story that I read at the begi
 No, no. Once see that's the politically correct explanation. There are three basic reasons for these increases in animal attacks. The first reason is there are more animals. Period. Of all kinds, all across this country, there are dozens upon dozens upon dozens of urban and suburban communities having problems with white-tailed deer. You know, decimating yards, wandering around in playgrounds, yada yada yada. They're overpopulated in the extreme. There is also a reciprocal increase in predatory species. Everything from raccoons to coyotes to bears to you name it. And I'm going to tell you a coyote story or two here in just a moment.
 
 [00:50:54] Art Bell:  
-I have. I am in coyote country. Okay.
+I have. I am in coyote country.
 
 [00:50:56] Don Zaidle:  
-Well, you're pretty close to Lake Tahoe, I've got a real good story for you.
+Okay, well, you're pretty close to Lake Tahoe, so I've got a real good story for you.
 
 [00:51:01] Art Bell:  
 Actually, I'm closer to death. I'm about 20 miles from Death Valley.
 
 [00:51:04] Don Zaidle:  
-Okay,
+Okay, well-
 
 [00:51:04] Art Bell:  
-Well we're in the serious desert here, and I can. Well,
+And we're in the serious desert here, and I can-
 
 [00:51:07] Don Zaidle:  
 Relative to where I am, you're close to Lake Tahoe.
@@ -1553,7 +1577,13 @@ And I studied these pictures, and I looked at these pictures, and I read the sto
 First of all, Joe, I do not rely on the tabloids as the sources for my information. First, that's first and foremost. Secondly, as far as the eagle attacking the child, are you familiar with one of the early archaeological finds that's been labeled the Taung Baby?
 
 [01:40:45] Art Bell:  
-Joe, I'll tell you what, Joe. I really thank you for coming on the program. We're gonna have to break it off. We're here at the bottom of the hour, and we'll continue with that story after the break. But, Joe, thank you very much. Thank you, Joe.
+Joe, I'll tell you what, Joe. I really thank you for coming on the program. We're gonna have to break it off. We're here at the bottom of the hour, and we'll continue with that story after the break. But, Joe-
+
+[01:40:53] Don Zaidle:  
+Joe, thank you very much.
+
+[01:40:54] Art Bell:  
+Thank you, Joe.
 
 [01:40:54] Caller 5 (Joe):  
 All right, thank you.
@@ -1706,7 +1736,13 @@ And that thing just tore him to shreds in quicker than they could. All his frien
 I don't make this stuff up.
 
 [01:46:45] Caller 6 (Ben):  
-Yeah, no, exactly, and so. Yeah, news killed a message. So why is anybody going to get angry about?
+Yeah, no, exactly, and so-
+
+[01:46:47] Don Zaidle:  
+Bad news, kill the messenger.
+
+[01:46:48] Caller 6 (Ben):  
+So why is anybody going to get angry about-
 
 [01:46:49] Art Bell:  
 All right, well, yeah, but all right, thank you very much, caller. What I understand where he was coming from. He was saying, yeah, maybe these things happen, but they're one in a gazillion. They're not common. They're very uncommon. That was the stress.
@@ -1949,7 +1985,13 @@ Step outside, then. What I was wanting to ask him is, I'll give you real kind of
 Yeah, that's pretty much standard pack predator behavior. If you know, if you're not getting too close to their kill, or if there's no kill around, if you're not presenting a plausible predation opportunity, then yeah, that's that sounds like pretty well normal behavior.
 
 [02:07:53] Art Bell:  
-I've got something I want you to listen to. I'm not going to make comment on it beyond that. I'm just going to have you listen and see if you can tell me what this is. All right. All right. See if you recognize this. Any idea what that might be?
+I've got something I want you to listen to. I'm not going to make comment on it beyond that. I'm just going to have you listen and see if you can tell me what this is, all right?
+
+[02:08:00] Don Zaidle:  
+All right.
+
+[02:08:01] Art Bell:  
+See if you recognize this. Any idea what that might be?
 
 [02:08:32] Don Zaidle:  
 Well, there's some sounds in there that sound a little bit like a feline.
@@ -1988,7 +2030,13 @@ But I saw this cat kill snakes that had a hard time dragging.
 Mm-hmm.
 
 [02:09:31] Caller 11 (Chris):  
-It was really weird. But the main thing I wanted to talk to you about is I've been working in dog training for a long time, and it's strange to me how over time I keep having weird experiences with wild animals. I don't know if it's a matter of learning body language or learning how to position myself. People like to go to the zoo with me because I can make the lion roar every time I go. Right, looking at him right.
+It was really weird. But the main thing I wanted to talk to you about is I've been working in dog training for a long time, and it's strange to me how over time I keep having weird experiences with wild animals. I don't know if it's a matter of learning body language or learning how to position myself. People like to go to the zoo with me because I can make the lion roar every time I go.
+
+[02:09:58] Don Zaidle:  
+Right.
+
+[02:09:58] Caller 11 (Chris):  
+By looking at him right.
 
 [02:10:00] Don Zaidle:  
 Okay, yeah, exactly. See, I experience the same thing because I have observed animals and you know striven to learn not necessarily how to communicate with them, but how they communicate with each other.
@@ -2015,7 +2063,13 @@ Well, yeah, in the early stages, yes, I went through that. I was I trained dogs,
 I train in Schutzhund, so
 
 [02:11:08] Don Zaidle:  
-Okay, okay, okay. There's some of that. Yeah, all right. Well, at any rate, as far as the yeah yeah, you're right, you know. There. I swear, at the local zoo here, there is this one orangutan that would marry me in a heartbeat. She comes up to that every time I walk in. She comes up to that glass enclosure and she makes little kissy faces at me and she tries to reach out and then caress me and all this other stuff. She's either in love with me or she thinks that I'm her long lost uncle. But the point is, I can through my body language, I can signal a predatory intent. I can signal a challenge. I can signal submissiveness. I can signal benign behavior or whatever, and the animals pick up on that and they respond to it.
+Oh, okay, okay.
+
+[02:11:08] Caller 11 (Chris):  
+There's some of that.
+
+[02:11:10] Don Zaidle:  
+Yeah, all right. Well, at any rate, as far as the yeah yeah, you're right, you know. There. I swear, at the local zoo here, there is this one orangutan that would marry me in a heartbeat. She comes up to that every time I walk in. She comes up to that glass enclosure and she makes little kissy faces at me and she tries to reach out and then caress me and all this other stuff. She's either in love with me or she thinks that I'm her long lost uncle. But the point is, I can through my body language, I can signal a predatory intent. I can signal a challenge. I can signal submissiveness. I can signal benign behavior or whatever, and the animals pick up on that and they respond to it.
 
 [02:11:59] Art Bell:  
 Well, it's true. I mean, like with a dog, for example, you can get down on all fours, put your butt up in the air, and start wiggling, and they will. That's playtime.
@@ -2522,7 +2576,7 @@ Yeah,
 I try to suppress my instincts and let my reason rule in those circumstances. And I don't do what my instincts tell me to do.
 
 [02:34:13] Art Bell:  
-Okay. Well, that's good. Wildcard line, you're on the Don Zaidle. Hello.
+Okay. Well, that's good. Wildcard line, you're on the air with Don Zaidle. Hello.
 
 [02:34:20] Caller 16 (Dagney):  
 Hi, this is Dagney calling from Chicago at WLS, which is the ABC radio station.

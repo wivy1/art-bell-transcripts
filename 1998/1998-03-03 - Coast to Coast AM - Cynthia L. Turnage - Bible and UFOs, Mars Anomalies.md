@@ -908,6 +908,12 @@ Well, we just we determined that there is a thin atmosphere because the lunar mo
 Now, why could that not have been? We know that there is some gravity on the moon. What is it? An eighth gravity? I think they say or something.
 
 [00:41:15] Cynthia L. Turnage:  
+Mm.
+
+[00:41:15] Art Bell:  
+An eighth?
+
+[00:41:15] Cynthia L. Turnage:  
 Like that.
 
 [00:41:16] Art Bell:  
@@ -1385,7 +1391,13 @@ I understand, and I'm not trying to argue, and I'm not trying to be argumentativ
 Are you? What are you talking about?
 
 [01:06:37] Caller 2:  
-I'm just saying that you're saying these things that are so outlandish to me. And again, I'm not trying to be argumentative or critical. I'm just saying that you're taking something because there, because the lunar module drifted. That there must be air is to me like saying that because a boat floats, you can walk on water.
+I'm just saying that you're saying these things that are so outlandish to me. And again, I'm not trying to be-
+
+[01:06:43] Cynthia L. Turnage:  
+About me?
+
+[01:06:43] Caller 2:  
+Argumentative or critical. I'm just saying that you're taking something because there, because the lunar module drifted. That there must be air is to me like saying that because a boat floats, you can walk on water.
 
 [01:06:56] Art Bell:  
 All right. I appreciate the call and that you're you are going to face some of that. I mean, you've got to realize, Cynthia, that what you are saying is pretty outlandish.
@@ -2108,10 +2120,16 @@ All right, we'll get right to. We'll get right to praying mantis.
 That's what they say. They look like it's the praying mantis. But back to the sex organs. The girl said that they were exactly like a human male, and reptiles. I don't think they have scales on the actual organ itself, so I would think that that would be the case in the reptilian.
 
 [01:39:58] Caller 15:  
-Okay, just wondering.
+Okay, just wondered.
 
 [01:40:00] Art Bell:  
-All right, very much. All right, yes, you're welcome. Good straight questions, good straight answers. East of the Rockies, you're on the air with Cynthia Turnage. Hi.
+All right.
+
+[01:40:00] Caller 15:  
+Thank you very much.
+
+[01:40:01] Art Bell:  
+All right, yes, you're welcome. Good straight questions, good straight answers. East of the Rockies, you're on the air with Cynthia Turnage. Hi.
 
 [01:40:09] Caller 16 (Mary):  
 Hi. I'm really enjoying your show. This is Mary in Houston.
@@ -2368,11 +2386,23 @@ Yes, sir. I got a question for you. How did the moon ring without an atmosphere?
 [01:48:28] Art Bell:  
 Well, ah, now that's seismic.
 
-[01:48:31] Cynthia L. Turnage:  
-That's a good point.
+[01:48:30] Cynthia L. Turnage:  
+That's a good point! That's a good point!
 
 [01:48:32] Art Bell:  
-Well, not necessarily. That's seismic ringing, and I don't think you need atmosphere. You would need certainly. There is no sound, as they say, nobody can hear you scream in space. But the sensors were actually physically attached to the moon, and so they were hearing the resonance. The resonance. Yeah, that's correct.
+Well, not necessarily. That's seismic ringing, and I don't think you need atmosphere. You would need certainly. There is no sound, as they say, nobody can hear you scream in space. But the sensors were actually physically attached to the moon, and so they were hearing the-
+
+[01:48:51] Caller 19 (Robert):  
+The resonance.
+
+[01:48:52] Art Bell:  
+The resonance.
+
+[01:48:53] Cynthia L. Turnage:  
+Yeah.
+
+[01:48:53] Art Bell:  
+That's correct.
 
 [01:48:53] Cynthia L. Turnage:  
 That's probably it.
@@ -2726,7 +2756,13 @@ Yes.
 And you thump it, it does not continue to resonate. Well, it goes thump.
 
 [02:03:19] Caller 24:  
-No, everything has a resonance. Everything. Yes, it may be more complex. It may be less complex.
+No, everything has a resonance. Everything.
+
+[02:03:22] Art Bell:  
+Yes.
+
+[02:03:22] Caller 24:  
+It may be more complex. It may be less complex.
 
 [02:03:24] Art Bell:  
 Yeah, but hours and hours. Especially if they look. This looks. This is not a wild.
@@ -3008,7 +3044,13 @@ By the way, when is that number good?
 It's good right now. They can be calling it right now.
 
 [02:15:10] Art Bell:  
-Really? All right, then give it once more.
+Really?
+
+[02:15:11] Cynthia L. Turnage:  
+Mm-hmm.
+
+[02:15:12] Art Bell:  
+All right, then give it once more.
 
 [02:15:13] Cynthia L. Turnage:  
 Okay, it's 1-800-905-8367.

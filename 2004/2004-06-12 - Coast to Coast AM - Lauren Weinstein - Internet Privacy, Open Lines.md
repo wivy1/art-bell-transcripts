@@ -1430,10 +1430,16 @@ Implants?
 Which was sort of a science fictiony thing a few years ago, but isn't anymore. And
 
 [01:56:27] Art Bell:  
-Well, I know they put them in pets, right? So that you can get your pet back if it's lost. That seems like a benign application of it, but a
+Well, I know they put them in pets.
+
+[01:56:29] Lauren Weinstein:  
+Right. And they-
+
+[01:56:30] Art Bell:  
+So that you can get your pet back if it's lost. That seems like a benign application of it, but-
 
 [01:56:36] Lauren Weinstein:  
-Laudable purpose indeed.
+A laudable purpose indeed.
 
 [01:56:38] Art Bell:  
 Yes, but
@@ -1457,7 +1463,13 @@ I don't think that's true.
 Oh, I'm simply making a suggestion. I'm not saying I believe, you know, that that should happen. I'm just saying, if personal identification was universal, then maybe they could not have done what they did. I or maybe on the other hand, everything can be broken. All codes can be broken. They say you argue with that a little bit, but you know, everything can be pirated. It seems like
 
 [01:59:02] Lauren Weinstein:  
-Not only can you not necessarily trust the mechanism of the identification, and that leads into biometrics too. If you want to talk about that, fingerprints and scans and things like that,
+Not only can you not necessarily trust the mechanism of the identification, and that leads into biometrics too. If you want to talk about that, fingerprints-
+
+[01:59:11] Art Bell:  
+Sure, sure.
+
+[01:59:12] Lauren Weinstein:  
+And eye scans and things like that.
 
 [01:59:13] Art Bell:  
 Sure.
