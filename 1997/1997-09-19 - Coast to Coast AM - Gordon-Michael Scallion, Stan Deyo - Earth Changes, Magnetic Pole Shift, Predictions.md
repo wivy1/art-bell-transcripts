@@ -863,7 +863,13 @@ Oh yeah, I it was thousands upon thousands of dollars that I had spent, and then
 Well, that's what I was going to ask. Was there any way to control it, or did it just come on irresistibly without any way to lessen it or stop it, or in other words, totally uncontrollable?
 
 [01:12:03] Gordon-Michael Scallion:  
-Uncontrollable. There was up until 1982. It was it would just happen at the most unopportunous times. It would just happen. And then in 1982, through the meeting of a doctor, our two gentlemen came to see me, and I didn't know at the time, but one of them was a doctor, and came and these were men probably in their late sixties or seventies, and dressed in business suits, and they sought me out and said that they were given my name, and I kept saying, well, who gave you my name? Nobody knows who I am or where I am, and they said, well, we know that you can do things. We know that you can communicate with spirit." And I said, "I have no idea what you're talking about because I didn't know the language. I only knew that I was having these experiences, and I certainly wasn't telling anybody about it. Especially, you know, my family knew nothing about this. Nor did anybody. You know, the only people who knew anything about this up until '82 were people who were that I was paying money to. You know, the physicians and the practitioners and the counselors. And they, he kept encouraging me, and he probably was the catalyst for developing a kind of control because he sat down with me and he said, 'Look, it. He says my friend here has got a problem. He says I know if you just hold his hand and you do this and this, you'll be able. And I said, I had no idea what he was talking about, and I really just wanted them to leave. But you know, one of the men looked just so tired and frail, and the other one was just was so had so much compassion that neither of them represented a threat to me. It's just that it my own personal ego was being shaken. You know, the thought that somehow I could help somebody where I was at the point where I said I'm seeing things that I can't control, I can't stop, I can't help any, I can't help myself. I certainly can't help anyone else.
+Uncontrollable. There was up until 1982. It was it would just happen at the most unopportunous times. It would just happen. And then in 1982, through the meeting of a doctor, our two gentlemen came to see me, and I didn't know at the time, but one of them was a doctor, and came and these were men probably in their late sixties or seventies, and dressed in business suits, and they sought me out and said that they were given my name, and I kept saying, well, who gave you my name? Nobody knows who I am or where I am.
+
+[01:12:43] Art Bell:  
+Sure.
+
+[01:12:44] Gordon-Michael Scallion:  
+And they said, "Well, we know that you can do things. We know that you can communicate with spirit." And I said, "I have no idea what you're talking about because I didn't know the language. I only knew that I was having these experiences, and I certainly wasn't telling anybody about it. Especially, you know, my family knew nothing about this. Nor did anybody. You know, the only people who knew anything about this up until '82 were people who were that I was paying money to. You know, the physicians and the practitioners and the counselors. And they, he kept encouraging me, and he probably was the catalyst for developing a kind of control because he sat down with me and he said, 'Look, it. He says my friend here has got a problem. He says I know if you just hold his hand and you do this and this, you'll be able. And I said, I had no idea what he was talking about, and I really just wanted them to leave. But you know, one of the men looked just so tired and frail, and the other one was just was so had so much compassion that neither of them represented a threat to me. It's just that it my own personal ego was being shaken. You know, the thought that somehow I could help somebody where I was at the point where I said I'm seeing things that I can't control, I can't stop, I can't help any, I can't help myself. I certainly can't help anyone else.
 
 [01:14:01] Art Bell:  
 Sure.
@@ -884,10 +890,10 @@ And then you did it. How many of these between '82 and '89?
 We were doing about six a day, seven days a week, between '82 and '91. And then there were some larger groups that we did, like once a month we'd do a very large group where we might have 50 people and we would simply go around the room for you know one question kind of a response. I was limited no more than about 45 minutes in an altered state.
 
 [01:17:19] Art Bell:  
-Yeah, I was going to ask. Even then, was it taking a physical toll?
+Yeah, I was going to ask. Even then, was it taking a physical toll then?
 
-[01:17:22] Gordon-Michael Scallion:  
-Then, no, no. In fact, there were some benefits to me at that time. I was sleeping better. The headaches went away. The daily headaches from '79, that first experience, up until the time I started working with people, the main pressure headaches went away, and my health just rebounded. And I was warned at the time that you know that I should limit this, but you know the list would get longer and longer, and
+[01:17:23] Gordon-Michael Scallion:  
+No, no. In fact, there were some benefits to me at that time. I was sleeping better. The headaches went away. The daily headaches from '79, that first experience, up until the time I started working with people, the main pressure headaches went away, and my health just rebounded. And I was warned at the time that you know that I should limit this, but you know the list would get longer and longer, and
 
 [01:17:57] Art Bell:  
 Hard to refuse.
@@ -1409,7 +1415,13 @@ New England gets pretty chopped up along the Connecticut River. It returns back 
 Do you have any idea why the events which were in the more out years have quickened so so that we're looking now at mere months before we're into the middle of it?
 
 [02:39:07] Gordon-Michael Scallion:  
-I think there are two things that that happen and there are things that are happening in the world that are trying to adjust it. I think we did something technologically as far not only us but I think we would have to look at Russia too. We did something in the '80s with weather research, trying to control weather, and I think we unleashed stuff there that we it's probably scared the powers to be and they agreed both the U.S. and Russia agreed to stop it. But there was other you know projects that were going on where they were just trying to alter or control, you know, it seems to be our destiny to try to control nature instead of you know working with nature. I think these things set into motion things that that move faster. I also think that the number of just the pure number of conflicts in the world at any given moment, we've got 40 you know skirmishes or wars going on in the world. I think you know it's the crescendo. We're building the crescendo. So I think technologically we made mistakes, and I think that consciously we just did not heed the warnings. We just we all said we want to stop it, but we weren't willing to make the sacrifices to stop it.
+I think there are two things that that happen and there are things that are happening in the world that are trying to adjust it. I think we did something technologically as far not only us but I think we would have to look at Russia too. We did something in the '80s with weather research, trying to control weather, and I think we unleashed stuff there that we it's probably scared the powers to be and they agreed both the U.S. and Russia agreed to stop it. But there was other you know projects that were going on where they were just trying to alter or control, you know, it seems to be our destiny to try to control nature instead of you know working with nature. I think these things set into motion things that that move faster. I also think that the number of just the pure number of conflicts in the world at any given moment, we've got 40 you know skirmishes or wars going on in the world.
+
+[02:40:09] Art Bell:  
+That's right.
+
+[02:40:10] Gordon-Michael Scallion:  
+I think you know it's the crescendo. We're building the crescendo. So I think technologically we made mistakes, and I think that consciously we just did not heed the warnings. We just we all said we want to stop it, but we weren't willing to make the sacrifices to stop it.
 
 [02:40:26] Art Bell:  
 All right, we might have time for one more wildcard line. You're on the air with Gordon-Michael Scallion. Good morning.

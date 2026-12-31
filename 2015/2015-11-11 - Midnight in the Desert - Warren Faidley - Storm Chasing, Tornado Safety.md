@@ -1010,10 +1010,10 @@ I mean, you look up anywhere; they've all got their climate problems. But Oklaho
 Oh, yeah.
 
 [01:51:28] Caller 9:  
-Repeatedly. I mean-
+Repeatedly. I mean, it is- it is Tornado Alley.
 
 [01:51:29] Art Bell:  
-Again and again and again, more and more. Listen, do you blame your earthquakes on fracking? Is there fracking going on in the area?
+Again and again and again. Poor Moore. Listen, do you blame your earthquakes on fracking? Is there fracking going on in the area?
 
 [01:51:40] Caller 9:  
 Yes, there is. There is fracking going on the area, and, Art, I couldn't agree more with that, and you know I don't try to hop on those bandwagons all the time, but I mean we had like five earthquakes, you know, in the last like 15 years, and then major ones anyway, like significant ones you could feel, and then all of a sudden 2013, you had like I think it was like 100 and-I'm not-I don't have the exact numbers, but it was like 100, over 100 earthquakes from May to June-

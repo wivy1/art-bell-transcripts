@@ -496,10 +496,10 @@ And I just want to respond to, or possibly two of his statements over the course
 Were we able to communicate with it?
 
 [00:53:24] Victor:  
-This is another issue that is fraught with ambiguity. But let me finish the comment about the about microbes. All the evidence suggests that these beings are biologically inert in relation to our ecosystem. They might as well be a petri dish. And the statement that I made, which again was secondhand information, background information. But the comment that I made, seeking to explain the last partition between the interviewer and the being, and is seeking to explain the sort of lackadaisical hygienic standards of the medical team was that there's a half-hearted by now attempt to minimize microbial contamination of the beings because the microbes and various other biological entities can form colonies within these being systems. Operate. Their physiology operates in a way that is symbolically similar, let us say, to human physiology, but does not appear to include the normal biological-
+This is another issue that is fraught with ambiguity. But let me finish the comment about the about microbes. All the evidence suggests that these beings are biologically inert in relation to our ecosystem. They might as well be a petri dish. And the statement that I made, which again was secondhand information, background information. But the comment that I made, seeking to explain the last partition between the interviewer and the being, and is seeking to explain the sort of lackadaisical hygienic standards of the medical team was that there's a half-hearted by now attempt to minimize microbial contamination of the beings because the microbes and various other biological entities can form colonies within these being systems. Operate. Their physiology operates in a way that is symbolically similar, let us say, to human physiology, but does not appear to include the normal biological functions.
 
 [00:55:10] Art Bell:  
-Okay, Victor. Victor, Victor, Victor, Victor, Victor, Victor. Can you hear me?
+Okay, Victor. Victor, we're- Victor, Victor, if you can- Victor, Victor, Victor, can you hear me?
 
 [00:55:16] Victor:  
 Yes.
@@ -660,8 +660,8 @@ Clear, no. But I believe in an overarching sense these beings have been here bef
 [01:07:48] Art Bell:  
 Well, okay, let me try this. What you're saying might lead some to believe that they are, in fact, the architect of the human race. Is that without-
 
-[01:08:00] Victor:  
-Is the architect is not a term I would use, but in the sense that you mean it, I believe I would agree. Yeah.
+[01:07:59] Victor:  
+That is- The architect is not a term I would use, but in the sense that you mean it, I believe I would agree. Yeah.
 
 [01:08:09] Art Bell:  
 All right, you have told us that the Department of Naval Intelligence is the DNI. Can you enlighten us at all as to the rest of the coding at the bottom?
@@ -1742,10 +1742,10 @@ You know, you can have a conversation.
 I know this guy's an idiot. Who would call him?
 
 [02:46:38] Art Bell:  
-Without calling people morons and all the rest of it, we don't need to.
+Without calling people morons and all the rest of it, we don't need to do that.
 
 [02:46:41] Caller 2:  
-One of the smartest people. I used to be a hater of God. I used to be a pagan like this guy. Guess what? Jesus Christ is the smartest person I've ever met in my entire life.
+Jesus is one of the smartest people. I used to be a hater of God. I used to be a pagan like this guy. Guess what? Jesus Christ is the smartest person I've ever met in my entire life.
 
 [02:46:50] Art Bell:  
 All right, sir. I appreciate the testimony, but not the name calling. You want to? Do you want to address this, Sean? He's off the line now. You know, he is representative of what a lot of people will say. They might not be as mean spirited about it, and you've got to wonder about these so-called Christians who come hurling names and are so mean spirited, it doesn't seem so Christian to me. But do you want to address the religious side of this? The religious people out there who are saying Sean Morton, false prophet, liar, blah blah blah.
@@ -1956,7 +1956,7 @@ Santa Monica, close to Los Angeles, so you can fit into that fifth chakra region
 Okay.
 
 [03:07:20] Caller 5:  
-Can you give us something very, very specific within the next six months? I mean,
+Can you give us something very, very specific within the next six months? I mean, I'm talking date.
 
 [03:07:26] Sean David Morton:  
 Yeah, I'll give you a bunch of specific stuff.

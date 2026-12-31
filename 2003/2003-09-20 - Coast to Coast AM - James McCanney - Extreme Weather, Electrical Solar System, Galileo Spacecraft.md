@@ -1454,7 +1454,7 @@ I know
 Fell off my chair.
 
 [01:59:45] Art Bell:  
-Not just Robert, but I interviewed a bunch of Hopi elders. I mean, these are really would he help arrange? These are really serious, really serious people. I it was a show to suffer through in a way because I had to have a translator, but it was worth doing. And what they had to say about comets would stand the hair on the back of your neck straight up.
+Not just Robert, but I interviewed a bunch of Hopi elders. I mean, these are really- which he helped arrange. These are really serious, really serious people. I it was a show to suffer through in a way because I had to have a translator, but it was worth doing. And what they had to say about comets would stand the hair on the back of your neck straight up.
 
 [02:00:08] James McCanney:  
 I have a

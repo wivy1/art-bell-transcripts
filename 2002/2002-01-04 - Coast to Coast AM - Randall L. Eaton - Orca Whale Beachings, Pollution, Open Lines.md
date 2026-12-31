@@ -1618,7 +1618,13 @@ Oh yes.
 I loved it.
 
 [01:45:00] Art Bell:  
-You know, we do, as you well know, because you are a listener to the program. I was talking about this earlier. I do some pretty strange things, admittedly. Nah. Well, you know, but certain group of people take it in a certain way. You know, the same people that are burning Harry Potter's books, they take it in a certain way, and they call up a radio station and they say, "It's the devil! You're reading. Somebody's advocating the devil and the dark side at night."
+You know, we do, as you well know, because you are a listener to the program. I was talking about this earlier. I do some pretty strange things, admittedly.
+
+[01:45:08] Caller 17 (Mary):  
+Nah.
+
+[01:45:11] Art Bell:  
+Well, you know, but certain group of people take it in a certain way. You know, the same people that are burning Harry Potter's books, they take it in a certain way, and they call up a radio station and they say, "It's the devil! You're running- Somebody's advocating the devil and the dark side at night."
 
 [01:45:27] Caller 17 (Mary):  
 Well, if they don't like the Harry Potter books, why do they buy them?
@@ -2017,10 +2023,10 @@ Ah, yes.
 Sure. They would be. They would. Well, that's you know that's what politicians have to do. You know, when it gets down to a close election, they have to go down and they have to lobby the people that are on the fence that haven't quite made their decision yet, virtually right up till the moment when the vote is cast.
 
 [02:00:58] Caller 25:  
-Yes, and part of my efforts would be to get them to believe that religious people are stupid, and I would do that by getting black-haired know-it-alls to say a lot of stupid things.
+Yes, and part of my efforts would be to get them to believe that religious people are stupid, and I would do that by getting blockhead know-it-alls to say a lot of stupid things.
 
-[02:01:20] Art Bell:  
-And yes, actually, I could think of some of them that you might be even thinking of yourself right now. There have been some remarkably stupid things said by people that we've looked at as religious leaders in recent days, in fact.
+[02:01:16] Art Bell:  
+Hmm. And yes, actually, I could think of some of them that you might be even thinking of yourself right now. There have been some remarkably stupid things said by people that we've looked at as religious leaders in recent days, in fact.
 
 [02:01:37] Caller 25:  
 Well, not necessarily the religious leaders, but the religious people that those individuals encounter.

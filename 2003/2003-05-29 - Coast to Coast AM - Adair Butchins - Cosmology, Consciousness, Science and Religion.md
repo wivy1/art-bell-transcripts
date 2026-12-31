@@ -868,7 +868,13 @@ As the universe expands, it gets cooler.
 Correct.
 
 [01:20:59] Adair Butchins:  
-Right, and as it gets cooler, motion tends to stop, and eventually, the background temperature is now about three degrees Kelvin, three degrees above absolute zero. As the universe expands, things will get cooler and cooler. All the stars will radiate. Everything will just stop, and in the end, there will be nothing left but black holes, white, black dwarfs. There will be no life, no stars, nothing. Yes, the complete endless vista of
+Right, and as it gets cooler, motion tends to stop, and eventually, the background temperature is now about three degrees Kelvin, three degrees above absolute zero. As the universe expands, things will get cooler and cooler. All the stars will radiate. Everything will just stop, and in the end, there will be nothing left but black holes, white, black dwarfs. There will be no life, no stars, nothing.
+
+[01:21:37] Art Bell:  
+Yes.
+
+[01:21:37] Adair Butchins:  
+Just a complete endless vista of
 
 [01:21:41] Art Bell:  
 Nothing,
@@ -877,10 +883,10 @@ Nothing,
 Dead stars.
 
 [01:21:43] Art Bell:  
-No, virtually nothing, though. I mean, at all.
+No, virtually nothing, though. I mean, all will-
 
 [01:21:45] Adair Butchins:  
-That is called the heat death.
+Yeah, that is called the heat death.
 
 [01:21:49] Art Bell:  
 That is called the heat death?
@@ -1750,13 +1756,25 @@ No, no, I'm not talking about free will. I'm talking about specific saying this 
 Yeah, she's talking about exactly the same thing I was talking about earlier, Adair. That is,
 
 [02:28:56] Adair Butchins:  
-Oh, yes, yes.
+Oh, yes, yes, yes.
 
 [02:28:56] Art Bell:  
-The projection of it. And you can mix it up with prayer if you want to.
+The projection-
+
+[02:28:57] Adair Butchins:  
+About-
+
+[02:28:58] Art Bell:  
+The projection of- And you can mix it up with prayer if you want to.
 
 [02:29:03] Caller 7:  
 Okay, you know that's what I call it.
+
+[02:29:03] Art Bell:  
+It's really-
+
+[02:29:04] Caller 7:  
+I mean-
 
 [02:29:04] Art Bell:  
 Yeah, it's the same thing. Thank you, thank you, dear. It's the same thing, and there are, and I would suggest some reading to you, Adair, with regard to the experiments going on at Princeton. I mean, we all like science. With respect to this, it's kind of hush-hush stuff to some degree, but it is-it is in fact going on. There have been a number of studies, very scientific studies, about the power of prayer. Some of those, I would imagine, you'd be aware of or would have heard of, using control groups

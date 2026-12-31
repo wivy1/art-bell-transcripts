@@ -186,7 +186,13 @@ I felt something enter me. I mean, my- the body. I mean, the bed. Like, yes. I m
 Okay, you were- so I'm clear here, you were trying to have an out-of-body experience?
 
 [00:14:26] Caller 1 (Allison):  
-I had an out-of-body experience the night before that I did not try for. It just happened to me.
+I had an out-of-body experience-
+
+[00:14:28] Art Bell:  
+You did have one.
+
+[00:14:28] Caller 1 (Allison):  
+The night before that I did not try for. It just happened to me.
 
 [00:14:32] Art Bell:  
 Hoo hoo. Lots-

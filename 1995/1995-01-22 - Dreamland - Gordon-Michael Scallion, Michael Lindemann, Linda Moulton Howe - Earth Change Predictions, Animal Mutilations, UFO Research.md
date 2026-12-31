@@ -706,7 +706,7 @@ And I would just say that I think that we share a goal, which I know that our Dr
 Excellent. All right, Linda. Where, with regard to animal mutilations, having established that you know it's not predators, where do you go next? Where does the research head from here?
 
 [01:08:04] Linda Moulton Howe:  
-One of the big problems is how do we make the link between the evidence of technology interacting with plants and animals and what is the technology, and who is applying the technology? Well, that has been all of our frustrations, and we do have eyewitnesses. And one of the goals that I'm going to have in the next year is to try to have more documentation of eyewitnesses who, in the past, have said, "I'll tell you off the record, but I won't go on film or in some public record."
+Mm-hmm. One of the big problems is how do we make the link between the evidence of technology interacting with plants and animals and what is the technology, and who is applying the technology? Well, that has been all of our frustrations, and we do have eyewitnesses. And one of the goals that I'm going to have in the next year is to try to have more documentation of eyewitnesses who, in the past, have said, "I'll tell you off the record, but I won't go on film or in some public record."
 
 One of the benefits of something like Dreamland, of ISCNI, of increasing very straight reporting about unusual phenomena, is that more and more people are beginning to feel comfortable to say, "Well, look, if this will help someone else to report, then I will go on the record." And if, even though this may not be hard proof, if I can get four, let's say, of the seven people who have talked to me about their either broad daylight or total conscious night encounters with beams of light in which they have seen animals go up, or the discs that they've seen in pastures and they've been reluctant to talk about, I think at least it's building a stronger circumstantial link.
 
@@ -1328,7 +1328,13 @@ Well, let's - you know what we have to notice is that weather in general is beco
 Okay, then okay, Michael. Then the and this is important to me. The extreme is real. I sit here as a talk host, reporting on this kind of thing all the time. I say, hey, look, the weather is stranger now. The earthquakes are more now, but I'm never sure, Michael. And I know that you do this kind of work. So, in other words, when we say it is getting more extreme, we're right?
 
 [01:56:49] Michael Lindemann:  
-Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures. Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these changes. So we don't know yet whether this really points to disaster.
+Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures.
+
+[01:57:00] Art Bell:  
+Yes.
+
+[01:57:00] Michael Lindemann:  
+Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these changes. So we don't know yet whether this really points to disaster.
 
 But we have to say if, for example, human behavior is contributing as it may be to the so-called global warming effect, and there are people who say that's not really happening. I happen to think it is, Art. But it's up for grabs. We don't have proof. Okay, so we have to just say, well, okay. How does the data fall today? In my book, the data says we are contributing to the changing climate toward more extreme, and we should behave ourselves in a way that would ameliorate that. That's what I would say.
 

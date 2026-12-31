@@ -1556,7 +1556,13 @@ That would be what? What are? Give me an example of elementals.
 Okay, earth, air, fire, and water. In fact, speaking of it, in your book, The Quickening, you have no idea how sure and right you are, because I have found that since March, the elements have been called into action, and we are going to see all of these elements firing for at least the next 15 months, so there is going to be so much destruction that is going to be caused by the elements. But when you are doing magic, you can call upon the forces of these elements, and you can use their forces and vibrations in, like, say, binding down an action, or sending a spell through the air to its target by using fire to dissolve or to destroy something, by controlling the emotions, okay, of love with water. Again, you can use the elements; they are in pure form. But that person who wants to use it negatively is going to use that same binding action of earth to stop you from gaining ground, from achieving a level.
 
 [01:54:54] Art Bell:  
-Evelyn, I knew. It was when I wrote The Quickening. It was a knowing. I just absolutely knew what our future was. I knew that things were speeding up. I knew that the weather was changing. I knew that socially and spiritually and every aspect of human life was racing along at an exponentially increasing pace. And I just knew that in every fiber of my being, and that's why I wrote that book.
+Evelyn, I knew. It was when I wrote The Quickening. It was a knowing.
+
+[01:55:02] Evelyn Paglini:  
+Yes.
+
+[01:55:02] Art Bell:  
+I just absolutely knew what our future was. I knew that things were speeding up. I knew that the weather was changing. I knew that socially and spiritually and every aspect of human life was racing along at an exponentially increasing pace. And I just knew that in every fiber of my being, and that's why I wrote that book.
 
 [01:55:25] Evelyn Paglini:  
 That's why I said you were sure.

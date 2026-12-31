@@ -1212,9 +1212,9 @@ Wow.
 Exactly. But it's very fast. It's very, very quick. It's very rapid fire, rapid fire, rapid fire. And I have to tell them very, very often to slow down, slow down. I have not processed it yet because they're going too quick. Their frequency is way too fast. See, they have to slow themselves down to a level that I'm able to receive it. They mentally do it because the spirit world-it's all thought. It's all done with thought. So when they come down to this earth level, they slow themselves down to my level, and they start transmitting these thoughts to me or these visions.
 
 [01:21:13] Art Bell:  
-If we were to receive word from one of these research projects, like the one you talked about, that actually there's been a path of communication electronically established with the other side, and the world would suddenly collectively realize there absolutely is another side.
+If we were to receive word from one of these research projects, like the one you talked about, that actually there's been a path of communication electronically established with the other side, and the world would suddenly collectively realize there absolutely is another side. How-
 
-[01:21:35] Art Bell:  
+[01:21:35] James Van Praagh:  
 And you'd see the government run and scramble to license it and take over and monopolize it. You watch. You know what I'm saying? Regulate, regulate, regulate.
 
 [01:21:43] Art Bell:  
@@ -2385,12 +2385,12 @@ You're welcome.
 Thank you.
 
 [01:53:27] Art Bell:  
-You bet. Very weird. Wildcard line, you're on there with James Van Praagh. Hello.
+You bet. Very weird. Wildcard line, you're on the air with James Van Praagh. Hello.
 
 [01:53:33] Caller 6 (Carol):  
 Hi, Art. Hi, James.
 
-[01:53:35] Art Bell:  
+[01:53:35] James Van Praagh:  
 Hello there.
 
 [01:53:35] Caller 6 (Carol):  
@@ -2739,7 +2739,7 @@ Okay, she's around.
 Yeah, he's still alive.
 
 [01:59:54] Art Bell:  
-All right. Thank you very much, caller. Boy, direct hit. West of the Rockies, you're on there with James Van Praagh. Hello.
+All right. Thank you very much, caller. Boy, direct hit. West of the Rockies, you're on the air with James Van Praagh. Hello.
 
 [02:00:01] Caller 8:  
 Oh, good morning, Art.
@@ -3605,11 +3605,8 @@ Yes.
 [02:21:59] Art Bell:  
 Well, I find it comforting that he can still be talking about baseball.
 
-[02:22:02] Caller 13 (Barbara):  
-Oh yeah,
-
-[02:22:04] James Van Praagh:  
-They do, they do.
+[02:22:02] James Van Praagh:  
+Oh yeah. They do, they do.
 
 [02:22:05] Art Bell:  
 Maybe there's NFL on the other side.

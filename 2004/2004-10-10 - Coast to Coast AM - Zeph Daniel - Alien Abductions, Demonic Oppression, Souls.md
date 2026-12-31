@@ -424,7 +424,13 @@ Yeah, they're ahead of me.
 Yeah, you know, I got a bunch of funny messages last night. People saying, "Hey, that's my damn gold. You better not set foot anywhere near it."
 
 [00:39:34] Caller 9:  
-Well, this farm's been in my family for several decades, going back to the '20s and '30s.
+Well, this farm's been in my family for several decades.
+
+[00:39:38] Art Bell:  
+Okay.
+
+[00:39:38] Caller 9:  
+Going back to the '20s and '30s.
 
 [00:39:40] Art Bell:  
 Send me an email with the address.

@@ -331,6 +331,10 @@ Right.
 [00:42:49] John Kierein:  
 And people wouldn't even listen to Hubble, who discovered the redshift, and he said it wasn't Doppler, and it's a very difficult hurdle to overcome.
 
+[00:42:58] Art Bell:  
+All right.
+
+[00:42:58] John Kierein:  
 One of the main objections that they have is that they think that the Compton effect should cause the galaxies to be blurred. You know,
 
 [00:43:06] Art Bell:  

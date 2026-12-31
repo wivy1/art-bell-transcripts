@@ -565,7 +565,7 @@ Well, there's tens of thousands of movies available for Beta too, but they don't
 Well, now Apple is making record numbers of computers. They're up in the they're jump around between one, two, and three along with IBM and Compaq.
 
 [00:50:06] Art Bell:  
-Well, look, there were a lot of people, Sony and Sony, making record numbers of beta machines now, and they're pretty much in junk heaps.
+Yeah. Mm-hmm. Well, look, there were a lot of people, Sanyo and Sony, making record numbers of beta machines now, and they're pretty much in junk heaps.
 
 [00:50:14] Caller 8 (James):  
 But even aside from that, someone who loves electronics as much as you and loves to deal with things should have one. I think you must be on the cutting edge. All the internet nerds have Macintoshes.

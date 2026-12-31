@@ -521,7 +521,7 @@ Do you believe in the concept of creation?
 Boy, you know that's something. I guess I'm just going to pass on, Art. I wouldn't know whether.
 
 [00:36:45] Art Bell:  
-Okay, all right, that's fine. But you know, if anything, in my mind, this makes your research and your reports more credible, because if I thought you were coming at it from a religious point of view, you know, I would detect strong motive, which would be all right. I would just want to know that it's that you're coming at this from a straight on medical view, having answered a couple of really tough questions I just asked at you, and so that frames your research in a more credible way for me personally.
+Okay, all right, that's fine. But you know, if anything, in my mind, this makes your research and your reports more credible, because if I thought you were coming at it from a religious point of view, you know, I would detect strong motive, which would be all right. I would just want to know that it's that you're coming at this from a straight on medical view, having answered a couple of really tough questions I just tossed at you, and so that frames your research in a more credible way for me personally, Doc.
 
 [00:37:16] Melvin Morse:  
 Well, I tried to do that. I tried to start with what these children told me about being at the point of death. Well, Art, we went even further than that. When I started my research, we thought that a drug, an anesthetic agent called halothane, probably caused the experience.

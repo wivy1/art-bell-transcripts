@@ -2678,10 +2678,10 @@ Hi, Art. This is David from Ohio.
 Yes, David.
 
 [03:19:33] Caller 27 (David):  
-Question for your guest. Over the course of the show, I've been a little bit bothered by some of your comments about other UFO researchers, and you know how they're not up to par. They're not up to nothing.
+Question for your guest. Over the course of the show, I've been a little bit bothered by some of your comments about other UFO researchers, and you know how they're not up to par. They're not up to snuff.
 
 [03:19:49] Stanton Friedman:  
-No, they're lying about their credentials. Is my concern.
+No, they're lying about their credentials is my concern.
 
 [03:19:53] Caller 27 (David):  
 Uh huh. My question is, how do you see the infighting that seems to be so prevalent in the UFO researcher community? Isn't it becoming so much more of a detraction that it seems that nobody can actually get anywhere because everybody's always telling, about everybody else being. Well, he's not really telling the truth, et cetera, et cetera. You know what I'm saying?

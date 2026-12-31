@@ -500,7 +500,7 @@ Well, I told you that to let you know. So when I get a premonition about somethi
 Yeah.
 
 [00:37:33] Caller 12 (Tim):  
-It's going to be operational in early of 2007. This thing is designed to create nano black holes, and I know this because I woke up with a dream of the Earth being swallowed about three or four months ago, and I didn't know what was going on. And I so I did some research and gradually found more information, more information, and led me to this learning about the super collider. And I think that's what I saw. I don't think the Earth is going to be swallowed in 2007, but the chain of
+It's going to be operational in early of 2007. This thing is designed to create nano black holes, and I know this because I woke up with a dream of the Earth being swallowed about three or four months ago, and I didn't know what was going on. And I so I did some research and gradually found more information, more information, and led me to this learning about the super collider. And I think that's what I saw. I don't think the Earth is going to be swallowed in 2007, but the chain of events-
 
 [00:38:09] Art Bell:  
 I know that's what I just wrote down. I wrote down CERN black hole swallows Earth.
@@ -1057,13 +1057,13 @@ Absolutely, he's a Gray, Manley a Gray.
 Okay, I'll go along with that, and that would be quite a revelation. But I bet it's going to be a bonk.
 
 [01:08:56] Caller 23 (Al):  
-Well, I've heard some quite a few shows where, you know, you talked about alien civilizations and alien abductions and quite a bunch of few things. So, you know, I think, I think, you know, that it will reveal itself this upcoming year. You know, I know it sounds bizarre, but
+Well, I've heard some quite a few shows where, you know, you talked about alien civilizations and alien abductions and quite a bunch of few things. So, you know, I think, I think, you know, that it will reveal itself this upcoming year. You know, I know it sounds bizarre, but I think it will come back.
 
 [01:09:21] Art Bell:  
-Is he is he going to, sir? Is he going to announce this, or is he going to be outed, or would it be
+Is he is he going to, sir? Is he going to announce this, or is he going to be outed, or would it be-
 
 [01:09:27] Caller 23 (Al):  
-He will be outed?
+He will be outed.
 
 [01:09:27] Art Bell:  
 He'll be outed, right?
@@ -1141,10 +1141,10 @@ Good. I'd like to say a couple things first. Thank you for shutting that woman d
 That's a little helpful. Well, I know, but he was-I think he was going past the signaling part of it in knowing what they would do. There are people who are pretty good at that kind of thing.
 
 [01:14:29] Caller 26 (Frenchie):  
-Okay, my prediction is going to be that Art Bell-that would be you, sir-is going to stop being a pansy about this mass consciousness thing, and you're going to start using it yourself in your program to try to get things done, like for instance, securing the border, stop abortions, have some UFO sightings over the White House-little things like that. You know, use
+Okay, my prediction is going to be that Art Bell-that would be you, sir-is going to stop being a pansy about this mass consciousness thing, and you're going to start using it yourself in your program to try to get things done, like for instance, securing the border, stop abortions, have some UFO sightings over the White House-little things like that. You know, use it to your advantage.
 
 [01:15:00] Art Bell:  
-Can tell you right now, I can tell you right now, buddy, that you're off in Fruit Loopville yourself, because I am committed not to use it unless we're virtually looking at the end of the world.
+Oh, I can tell you right now, I can tell you right now, buddy, that you're off in Fruit Loopville yourself, because I am committed not to use it unless we're virtually looking at the end of the world.
 
 [01:15:14] Caller 26 (Frenchie):  
 Yeah, but if you use it for good things, I mean, a UFO over the White House isn't a bad thing. Securing the border is a good thing. Okay.
@@ -2160,10 +2160,7 @@ She's 22 and you're 61. A 39-year difference.
 That's it.
 
 [02:13:33] Caller 50 (Neil):  
-38 years' difference.
-
-[02:13:33] Caller 50 (Neil):  
-Well, there's hope-
+38 years' difference. Well, there's hope-
 
 [02:13:35] Art Bell:  
 Yeah, I know.

@@ -761,10 +761,28 @@ Very interesting, because here's a fellow that takes Hydergine to increase his I
 What is Hydergine?
 
 [00:52:57] Aaron C. Donahue:  
-Hydergine is a nerve growth factor. It mimics a nerve growth factor, and it actually is an antioxidant that crosses the brain blood barrier. And according to the neuroendocrine theory of aging, this particular drug will halt aging in the brain. And this is in part the reason why I'm not aging normally. I'm at least 15 years younger than I should be, and because I take very good care of my brain.
+Hydergine is a nerve growth factor. It mimics a nerve growth factor, and it actually is an antioxidant that crosses the brain blood barrier. And according to the neuroendocrine theory of aging, this particular drug will halt aging in the brain. And this is in part the reason why I'm not aging normally. I'm at least 15 years younger
+
+[00:53:20] Art Bell:  
+Mm-hmm.
+
+[00:53:20] Aaron C. Donahue:  
+Than I should be, and
+
+[00:53:23] Art Bell:  
+All right, what-
+
+[00:53:23] Aaron C. Donahue:  
+Because I take very good care of my brain.
 
 [00:53:24] Art Bell:  
-It's as you went into three years of total seclusion, remote viewing pi, and
+It says you went into three years of total seclusion
+
+[00:53:27] Aaron C. Donahue:  
+Yeah.
+
+[00:53:27] Art Bell:  
+Remote viewing pi, and
 
 [00:53:28] Aaron C. Donahue:  
 Took massive doses of Hydergine.

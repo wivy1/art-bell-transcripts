@@ -792,7 +792,13 @@ Yeah, we're pretty well known down in those that neck of the woods. Sue, you are
 Remember, this is family radio.
 
 [00:59:32] Sue Watson:  
-I know. Well, immediately when you were saying it again, I just almost want to laugh. I mean, I want to laugh because those are the most preposterous descriptions of what we saw. It was a vehicle that was flying over our house very slowly. It was not separated in any kind of. It was not flares. It was no. It was a solid unit. It was a aircraft with lights around it that was very much together and very close and very, very, very large. And again, just assuming that everybody was going to be able to tell us on the news. We did not feel like we were anyone special that night, that we thought everyone was going to be talking about it and that it was going to be something that was going to be explained on the ten o'clock news. I mean, that is so how we felt we weren't fearful.
+I know. Well, immediately when you were saying it again, I just almost want to laugh. I mean, I want to laugh because those are the most preposterous descriptions of what we saw. It was a vehicle that was flying over our house very slowly. It was not separated in any kind of. It was not flares. It was no. It was a solid unit. It was a aircraft with lights around it that was very much together and very close and very, very, very large. And again, just assuming that everybody was going to be able to tell us on the news. We did not feel like we were anyone special that night, that we thought everyone was going to be talking about it and that it was going to be something that was going to be explained on the ten o'clock news. I mean, that is so how we felt.
+
+[01:00:28] Art Bell:  
+Well, so-
+
+[01:00:28] Sue Watson:  
+We weren't fearful at all.
 
 [01:00:29] Art Bell:  
 Okay, Sue, how was the follow-up coverage? I mean, they did finally, of course, cover it. There's so many weird things about the media reaction to the Phoenix Lights, and we'll talk about that once Sue's gone, but I'm curious about the local coverage there in Phoenix. Obviously, by the next day, it was too big a story for Phoenix to be ignoring.

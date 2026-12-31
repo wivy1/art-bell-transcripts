@@ -847,7 +847,25 @@ Right.
 Would I have to change that?
 
 [01:25:04] H. Paul Shuch:  
-Well, you might probably want to move the antenna just a little bit up and down. In elevation. Off the Clarke Belt, change your elevation only because the Clarke Belt is pretty heavily polluted. We've got a lot of stuff out there. Sir Arthur Clarke is one of the technical advisors to the SETI League, and bless him, he told me you're going to have to give up watching the Clarke Belt satellites, and he was willing to make that concession because if you crank the antenna away from the Clarke Belt, all of a sudden the noise level drops. And the beautiful thing about looking at the sky is that you will find stars, no matter where you point. In any direction, there are stars, and anywhere there are stars, we now know there are planets, and anywhere there are planets, there's a chance that one or more may be habitable. And if there are habitable planets, one or more of them may harbor a radio-using civilization.
+Well, you might probably want to move the antenna just a little bit up and down.
+
+[01:25:09] Art Bell:  
+In elevation.
+
+[01:25:09] H. Paul Shuch:  
+Off the Clarke Belt.
+
+[01:25:10] Art Bell:  
+I see.
+
+[01:25:10] H. Paul Shuch:  
+Change your elevation only because the Clarke Belt is pretty heavily
+
+[01:25:15] Art Bell:  
+Noisy.
+
+[01:25:15] H. Paul Shuch:  
+Polluted. We've got a lot of stuff out there. Sir Arthur Clarke is one of the technical advisors to the SETI League, and bless him, he told me you're going to have to give up watching the Clarke Belt satellites, and he was willing to make that concession because if you crank the antenna away from the Clarke Belt, all of a sudden the noise level drops. And the beautiful thing about looking at the sky is that you will find stars, no matter where you point. In any direction, there are stars, and anywhere there are stars, we now know there are planets, and anywhere there are planets, there's a chance that one or more may be habitable. And if there are habitable planets, one or more of them may harbor a radio-using civilization.
 
 [01:26:00] Art Bell:  
 How much work would I have to do, Doctor, to take my little 3.8-meter dish? I can certainly change elevation easily on it, so I can get out of the Clarke Belt radiation noise level. No problem there.

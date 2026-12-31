@@ -1081,7 +1081,7 @@ Wow.
 On the B-52s, we carried four of them in a clip in rack in the forward part of the bomb bay. They were they would most of the weapon was actually parachute. They would when you dropped them out of the B-52, they had a humongous parachute. They would drop out, and these things would, you know, would land with the parachute behind them, and they would you know land fairly softly, and then they would sit on the ground for anywhere from 60 seconds to probably a minute and a half, and basically just tick, and that would allow the aircraft time to get away before going off.
 
 [01:10:53] Art Bell:  
-Oh, that's right. You don't want to be above the bomb you just dropped.
+Oh, that's right. You don't want to be above the bomb you just dropped, do you?
 
 [01:10:56] Dale Brown:  
 Yeah. If they landed just without the parachute, they would probably just break apart. They were designed to land softly. Some of the short range attack missile, which isn't in service anymore, but that had a contact fuse on it, where once it hit the ground, or once it descended through a certain altitude, it would go off in the air. Then it had a backup fuse, where once it hit something, it would actually go off.
@@ -1359,8 +1359,8 @@ Yeah, absolutely.
 [01:34:36] Art Bell:  
 All right, hold it right there. I suppose somebody could sort of fake their way through the psych tests, you know, based on the inner knowledge that you know this is never really going to happen. So I don't know if that could happen. But Dale, did you ever have moments whether you wondered if one of your other crew members, when it really came down to it, couldn't do it?
 
-[01:35:15] Dale Brown:  
-That incident, we actually copied the actual message, and the message directed us to taxi to the hold line and await the order to launch.
+[01:35:14] Dale Brown:  
+We had- When that incident, we actually copied the actual message, and the message directed us to taxi to the hold line and await the order to launch.
 
 [01:35:28] Art Bell:  
 Yes.

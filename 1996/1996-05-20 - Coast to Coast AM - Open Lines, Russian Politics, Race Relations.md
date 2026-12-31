@@ -1645,28 +1645,31 @@ We're all the same species. We're just-
 That's right, but we're not all the same race.
 
 [01:31:19] Caller 24 (Curtis):  
-We're the same species, but we're just different races. But I don't see why we can't work together as the collective. Nobody's just a good one. We
+We're the same species, but we're just different races. But I don't see why we can't work together as the collective, homogeneous team.
 
 [01:31:23] Caller 23 (Douglas):  
-Couldn't work together.
+Nobody said we couldn't work together.
 
 [01:31:24] Caller 24 (Curtis):  
-That's you have a psychological problem, sir. You're
+That's- You have a psychological problem, sir.
 
 [01:31:27] Caller 23 (Douglas):  
-Repeating yourself.
+You're repeating yourself.
 
 [01:31:28] Caller 24 (Curtis):  
-I'm not repeating. You're not Listening. Yes, you've
+I'm not repeating. You're not listening to me.
 
 [01:31:30] Caller 23 (Douglas):  
-Already said that about four times.
+Yes, you've already said that about four times.
 
 [01:31:32] Caller 24 (Curtis):  
 Well, why don't you why don't you commit it to memory? Why can't you're not asking my question? Why can't we work together? What's the difference?
 
+[01:31:39] Caller 23 (Douglas):  
+I already told you. Your question is a rhetorical question.
+
 [01:31:39] Caller 24 (Curtis):  
-I think the difference is your consciousness, your environment-that's the way you were raised.
+I think the difference is you're a product of your environment. That's the way you were raised.
 
 [01:31:43] Caller 23 (Douglas):  
 We could work together, but
@@ -1678,7 +1681,13 @@ First of all, you're an adult. You know from right from wrong.
 What?
 
 [01:31:47] Caller 24 (Curtis):  
-You heard me. You know from right from wrong. You're not better than me or anybody else. Your blood is red. You breathe air. How the hell are you better than anybody else?
+You heard me. You know from right from wrong.
+
+[01:31:48] Caller 23 (Douglas):  
+No, I didn't hear you.
+
+[01:31:49] Caller 24 (Curtis):  
+You're not better than me or anybody else. Your blood is red. You breathe air. How the hell are you better than anybody else?
 
 [01:31:55] Caller 23 (Douglas):  
 Oh, I'm smarter than you.

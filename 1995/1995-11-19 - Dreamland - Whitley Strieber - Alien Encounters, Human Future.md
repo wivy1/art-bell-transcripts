@@ -753,22 +753,28 @@ Huh. That is. I wonder when we graduate to companionship status.
 I think I think we're we we've just started to take off finally, and and and or abandoning all of our old mythologies, and coming face to face with what's going to turn out to be the most extraordinary friendship,
 
 [00:56:17] Art Bell:  
-Almost the almost the premise of 2001. Almost,
+Almost the almost the premise of 2001.
 
-[00:56:25] Whitley Strieber:  
-But even less mythological than that. I think it's going to be incredibly personal. That this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist.
+[00:56:24] Whitley Strieber:  
+Almost, but even less mythological than that. I think it's going to be incredibly personal. That this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist.
 
 [00:56:42] Art Bell:  
 All right. On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC.
 
 [00:57:20] Art Bell:  
-Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created."
+Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created." And-
 
 [00:57:32] Whitley Strieber:  
 Yeah, I think that's something like that.
 
 [00:57:34] Art Bell:  
-Something like that, huh? All right. And one other fact. Whitley might be able to answer this for me. I've heard that if you have been abducted once, then you'll be kept track of, or in all likelihood, you will, for the rest of your life. Is that, do you think, a general truth?
+Something like that, huh?
+
+[00:57:35] Whitley Strieber:  
+Yeah.
+
+[00:57:36] Art Bell:  
+All right. And one other fax. Whitley might be able to answer this for me. I've heard that if you have been abducted once, then you'll be kept track of, or in all likelihood, you will, for the rest of your life. Is that, do you think, a general truth?
 
 [00:57:52] Whitley Strieber:  
 Well, I think that in my own life, the evidence I see of that is that wherever I go, and this has been documented not only by me but by many other people, it's in many lives. Walking under streetlights, driving under them, they will go out. Electronic appliances are affected by my presence. There's even a an organization in England for people who have this phenomenon around them, and there has to be a reason for it. I mean, I think we must be giving off some kind of a signal, and my guess is this would be why.
@@ -1133,7 +1139,7 @@ Well, it's certainly better than I visited the aliens, and all I got was this lo
 Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe is a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
 
 [01:22:29] Art Bell:  
-All right, look, I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?
+All right, look, I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you've- Or do you have numbers to give out, or-
 
 [01:22:41] Whitley Strieber:  
 What do I want to plug?

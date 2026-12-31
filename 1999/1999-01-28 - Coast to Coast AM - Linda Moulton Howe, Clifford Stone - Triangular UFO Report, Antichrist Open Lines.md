@@ -796,7 +796,13 @@ Of course, they are.
 The housewife, for example, spends as much time doing housework as she did 100 years ago. Nothing has changed. It's all the same. The only thing that has changed is the amount of time that people spend thinking about things that have absolutely nothing to do with nothing.
 
 [01:11:47] Art Bell:  
-And that-that is your mission in life. That's your mission in life. In other words, these eventually will be your subjects.
+And that-
+
+[01:11:48] Caller 4:  
+And that's it, is occupying people with nothing.
+
+[01:11:48] Art Bell:  
+That is your mission in life. That's your mission in life. In other words, these eventually will be your subjects.
 
 [01:11:56] Caller 4:  
 Well, no, it's not subjects. I have no. I have no ability to follow for people to follow me. People will just eventually fall apart. I heard a couple nights on your show, some lady called in and said people are walking around like zombies.
@@ -1060,7 +1066,7 @@ Yes.
 So what do you expect?
 
 [01:23:45] Caller 5:  
-Okay. Also, I just like to say that I am in the-
+Okay. Also, I just like to say that I am in the medi-
 
 [01:23:48] Art Bell:  
 I think I'm scaring my caller more than my caller scaring me.
@@ -1357,10 +1363,10 @@ I'm almost at this point more interested in why you think - why, no, not why you
 Well, I don't worship the devil. I kind of work for him. I'm in his advertising department.
 
 [01:30:45] Art Bell:  
-You're in his.
+You're in his-
 
 [01:30:46] Caller 9 (Mike):  
-I really do have a one of the ball caps with the word Satan on the hit on the top and all that.
+I really do have a- one of the ball caps with the word Satan on the he- on the top and all that.
 
 [01:30:52] Art Bell:  
 Oh no, I believe you. I just
@@ -2359,10 +2365,16 @@ I'll shoot you an email or something, probably to your
 Yeah. That's a way to do. That's a way to do. I mean, you've just got to understand that we get fooled from.
 
 [02:00:22] Caller 17 (Ethan):  
-Oh, definitely, yeah, definitely, and I'm sure people try and call in and advertise and things like that. If I could, I just wanted to give a quick shout out to a couple of my friends who also listen to the show. Haystacks and
+Oh, definitely, yeah, definitely, and I'm sure people try and call in and advertise and things like that. If I could, I just wanted to give a quick shout out to a couple of my friends who also listen to the show.
+
+[02:00:32] Art Bell:  
+All right.
+
+[02:00:32] Caller 17 (Ethan):  
+Haystacks and Scot-
 
 [02:00:33] Art Bell:  
-Wait a minute, I missed the name. Who?
+Who? Wait a minute, I missed the name. Who?
 
 [02:00:36] Caller 17 (Ethan):  
 Haystacks Calhoun Jr. in Florida and Scotto up in Michigan, and they are both listening to you right now. I believe so.

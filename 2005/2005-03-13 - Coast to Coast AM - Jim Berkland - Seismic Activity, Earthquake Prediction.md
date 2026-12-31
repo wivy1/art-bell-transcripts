@@ -1546,7 +1546,13 @@ No. And I found a similar. Now, had I been the county or city geologist for San 
 Right.
 
 [01:47:54] Jim Berkland:  
-Right on down. So good money after bad, and people could accept fires because they had the big one in Chicago and Baltimore, and best-run city can have a fire, so they focused on the fire and absolutely minimized the deaths. And that happened many, many other times in many other places. And I've started. You normally see you can graph it. It starts low, as you were saying, and then it steadily increases day after day, and then finally it gets sort of asymptotic. It kind of flattens out. Well, in the case of San Francisco, it started very high, and then it ended up very low, made a big L, and totally unrealistic. It hasn't had you know you don't see patterns like that.
+Right on down. So good money after bad.
+
+[01:47:57] Art Bell:  
+Hmm.
+
+[01:47:58] Jim Berkland:  
+And people could accept fires because they had the big one in Chicago and Baltimore, and best-run city can have a fire, so they focused on the fire and absolutely minimized the deaths. And that happened many, many other times in many other places. And I've started. You normally see you can graph it. It starts low, as you were saying, and then it steadily increases day after day, and then finally it gets sort of asymptotic. It kind of flattens out. Well, in the case of San Francisco, it started very high, and then it ended up very low, made a big L, and totally unrealistic. It hasn't had you know you don't see patterns like that.
 
 [01:48:38] Art Bell:  
 There's something weird with these death tolls, Jim. Hold tight, we're at the bottom of the hour. Jim Berkland is my guest, and we're talking about the earth below us-the earth we all walk on. Have you ever been in a really big earthquake? As I said earlier, it is the most hard to deal with event you'll ever go through because you have totally, absolutely, no control over it whatsoever. None. It's going to happen to you.

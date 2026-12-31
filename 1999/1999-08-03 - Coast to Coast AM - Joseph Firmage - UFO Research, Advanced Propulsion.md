@@ -205,7 +205,13 @@ Indeed, that's dangerous. Joe, hold it right there. We've got a break. We'll be 
 Yeah, I think so. I think that one of the things that I'm most confident of in the overall hypotheses that I've been articulating in writings and speeches and such is the idea that what phenomenon is in play in our skies now has been in play for thousands of years. It's the same phenomenon. So the thing that we should be perhaps thinking about as much as any other facet of modern debate over the nature of UFOs, such as abductions or whatever, we should be reminding ourselves that these phenomena have been going on for more than 50 years, and they must, in fact, have some significant relation to cultural myths, spiritual traditions, and other types of events in human history that are fairly well recorded. When the blinders of physics theories are swept away, what happens is not only transformations of what we think our future may ultimately be like, but also what our history has been like as well. So from my perspective, it is very important to be highly respectful of spiritual traditions, of philosophical thought over hundreds and hundreds of years to inform a better understanding of what it is exactly that we've been seeing in our skies.
 
 [00:38:14] Art Bell:  
-So how again? Coming back to the question, ISSO's approach to this is going to-
+So how again? Coming back to the question-
+
+[00:38:18] Joseph Firmage:  
+Mm.
+
+[00:38:18] Art Bell:  
+ISSO's approach to this is going to-
 
 [00:38:22] Joseph Firmage:  
 Okay. So we are studying four things at ISSO. First, is we're studying new physics theories that will give us insight into ways to create breakthrough propulsion systems.
@@ -450,8 +456,8 @@ Well, that's true.
 [00:59:44] Joseph Firmage:  
 In certain respects, we are strange in the sense that we have denied the evidence for remarkable phenomena simply because we have no theory to explain the unexplained phenomenon. I have been guilty of that in my past. Many scientists have been guilty of that in their past, and it's something we need to ultimately rid ourselves of from the scientific process. We need to understand that there will almost surely always be anomalies that we do not get. We don't understand them until they're researched, interpreted, and ultimately understood. This- the UFO phenomenon is certainly one of those, and for me it's one of the most interesting. The French report goes through specific histories of UFO sightings in France and elsewhere on the planet. It discusses the alternative explanations for these types of events. It considers various interpretations of remarkable explanations, such as: Are these things purely consciousness versus is there some strong evidence of materiality to the phenomenon? And they come to conclusions that are very, very similar to the conclusions that I come to. Namely, we're dealing with a real phenomenon that is tangible. Its origin is unknown. The most efficient explanation would have something to do with extraterrestrial visitation.
 
-[01:01:37] Art Bell:  
-How do you think this report is going to be greeted by the academic and scientific community in this country?
+[01:01:36] Art Bell:  
+Hmm. How do you think this report is going to be greeted by the academic and scientific community in this country?
 
 [01:01:46] Joseph Firmage:  
 It will be greeted with silence from people who are on the fence. It will be greeted with scorn from people who are intransigent. It will be greeted with open arms for those who are ready to begin having a serious discussion about this remarkable possibility. I personally think, again, that what perhaps it will serve to accomplish, more than anything else, is motivating the next group to come forward, wherever that group may be, in whatever country, in whatever discipline of study, to come forward and start to talk about some of the remarkable ideas that we should really be talking about.

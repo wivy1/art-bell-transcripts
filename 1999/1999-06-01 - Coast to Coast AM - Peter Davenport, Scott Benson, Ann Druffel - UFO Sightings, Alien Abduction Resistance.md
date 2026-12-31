@@ -1758,7 +1758,13 @@ Well, see, that's really interesting, Ann, because a lot of people who study and
 Well, you have to protect yourself before you go out. You have to know what out-of-body means and do it only in the daytime. I would advise because at night there are unwholesome entities hovering in the dark. They seem to like the dark. That's why most abductions occur at night.
 
 [01:44:52] Art Bell:  
-They also like closets. I'm convinced of that. I never go to sleep with my closet door open ever. Ever since I was a little boy, first remember I always closed my closet. I cried for my closet to be closed before I go to bed, and I still do that today. Closet monsters. Wildcard line. You're on the air with Ann Druffel and Art Bell. Hi.
+They also like closets. I'm convinced of that. I never go to sleep with my closet door open ever. Ever since I was a little boy, first remember I always closed my closet. I cried for my closet to be closed before I go to bed, and I still do that today.
+
+[01:45:07] Ann Druffel:  
+Yes.
+
+[01:45:08] Art Bell:  
+Closet monsters. Wildcard line. You're on the air with Ann Druffel and Art Bell. Hi.
 
 [01:45:11] Caller 9:  
 Hello.

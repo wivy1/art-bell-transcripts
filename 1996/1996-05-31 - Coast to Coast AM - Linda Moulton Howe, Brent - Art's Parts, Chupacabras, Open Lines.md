@@ -2701,7 +2701,13 @@ Yes, sir.
 Ah, Friday morning's program. There was a gentleman called in, gave another name for chupacabra, and said it was in the Bible about a bloody, two very bloody opposing societies. Do you recall the name he gave? That it started with the C.
 
 [03:08:15] Art Bell:  
-No, I don't. I'm sorry. Maybe he'll call back in.
+No, I don't. I'm sorry.
+
+[03:08:17] Caller 39 (Ken):  
+Oh.
+
+[03:08:18] Art Bell:  
+Maybe he'll call back in.
 
 [03:08:19] Caller 39 (Ken):  
 I hope. I hope he does. I certainly hope he does because I'd like some more information on that. That is so. That this chupacabra thing is so intriguing. I got a friend that's following this on his internet.

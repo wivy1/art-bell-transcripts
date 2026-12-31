@@ -362,13 +362,25 @@ I have a tape. Jay Leno on a jet-powered motorcycle going down the street. I'm b
 That's Globe front page.
 
 [00:49:14] Robert Steensen:  
-That's Globe front page, and that's the price-
+That's Globe front page, and that's the price of a house, probably.
 
-[00:49:18] Art Bell:  
-Of a house probably.
+[00:49:19] Art Bell:  
+Well, I-
 
 [00:49:19] Robert Steensen:  
-Well, you want to actually hear it? I could actually cue it up and I'll rewind it in the meantime. What? You can hear it jet-powered motorcycle. It's amazing.
+You want to actually hear it? I could actually-
+
+[00:49:21] Art Bell:  
+Wh-
+
+[00:49:22] Robert Steensen:  
+Cue it up and, hey, you know what? I'll rewind it in the meantime.
+
+[00:49:25] Art Bell:  
+What? What?
+
+[00:49:26] Robert Steensen:  
+You can hear a jet-powered motorcycle. It's amazing.
 
 [00:49:28] Art Bell:  
 Yeah, I tell you, actually, what you ought to do is rewind during the break to the Dean Kamen thing because that's what I'm going to want to play again.
@@ -1379,7 +1391,7 @@ Maybe. Anyway,
 Anyway, there it is, hovering in midair. You're taking photographs of it.
 
 [01:55:40] Jonathan Reed:  
-I took all the photographs I had of the-
+I took all the photographs I had of everything.
 
 [01:55:44] Art Bell:  
 A lot of people ask, how could you? I mean, you were in bad condition, Doctor. How could you have been in decent enough condition to get such good, well focused, well lighted photographs?
@@ -1637,10 +1649,16 @@ I imagine not. What did you do? Take it out of the freezer and bring it back int
 No, I just took him out to the garage-
 
 [02:18:35] Art Bell:  
-And opened the freezer. And-
+And opened the freezer?
 
 [02:18:36] Jonathan Reed:  
-Opened the freezer. And I took it out and laid it on the table and showed him.
+And opened the freezer and-
+
+[02:18:37] Art Bell:  
+And I bet-
+
+[02:18:38] Jonathan Reed:  
+Took it out and laid it on the table and showed him.
 
 [02:18:41] Art Bell:  
 Oh. And so after he exclaimed, which I can imagine, he exclaimed, "What did you do?"
@@ -2213,7 +2231,10 @@ Okay. `www.aliendestiny.com`, and you have a document of authentication of the p
 Yes, it's on there.
 
 [02:50:24] Robert Raith:  
-Talk a little bit about the UFO.
+Talk a little bit, Dan, about the-
+
+[02:50:25] Dan Iaria:  
+It's actually in the area of the UFO.
 
 [02:50:27] Art Bell:  
 Talk about what, Robert?

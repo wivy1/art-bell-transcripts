@@ -1207,7 +1207,13 @@ If you wish to believe that. What do you want to say about the Illuminati?
 Well, I was just wondering if you had any insight onto what was going on because I've been reading that book for a while.
 
 [01:12:30] Art Bell:  
-Well, then you should have insight. What did the book teach you?
+Well, then you should have insight.
+
+[01:12:31] Caller 6 (Rick):  
+Well-
+
+[01:12:31] Art Bell:  
+What did the book teach you?
 
 [01:12:33] Caller 6 (Rick):  
 The book is just teaching me a lot of weird stuff.
@@ -1506,8 +1512,14 @@ Hey, Art.
 [01:21:41] Art Bell:  
 Hey, sir.
 
+[01:21:41] Caller 11:  
+Is this Art?
+
+[01:21:42] Art Bell:  
+Yes.
+
 [01:21:42] Caller 11:  
-Yes. Earlier, you were talking about the movie Seven.
+Yeah. Earlier, you were talking about the movie Seven.
 
 [01:21:44] Art Bell:  
 Yes.
@@ -1849,13 +1861,31 @@ Sure.
 It you know, Mr. I think in Russia it's Mr. Levitt, I think it is.
 
 [01:38:02] Art Bell:  
-Levitt.
+Lebed.
 
 [01:38:03] Caller 13 (Tim):  
-Levitt, yeah. he I guess he's the one who's going to take over when Boris Yeltsin goes under the blade. I guess.
+Lebed, yeah.
+
+[01:38:03] Art Bell:  
+Yes. Mm-hmm.
+
+[01:38:04] Caller 13 (Tim):  
+He- I guess he's the one who's going to take over when Boris Yeltsin goes under the blade. I guess.
 
 [01:38:09] Art Bell:  
-Well, actually, the transfer of power has already occurred, and Mr. Yeltsin is in the hospital, and Mr. Lebed will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
+Well, actually, the transfer of power has already occurred, and-
+
+[01:38:12] Caller 13 (Tim):  
+Oh.
+
+[01:38:12] Art Bell:  
+Mr. Yeltsin is in the hospital.
+
+[01:38:15] Caller 13 (Tim):  
+Hmm.
+
+[01:38:15] Art Bell:  
+And Mr. Lebed will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
 
 [01:38:29] Caller 13 (Tim):  
 Is it true that one of Mr. Levitt's icons is Francisco Franco?

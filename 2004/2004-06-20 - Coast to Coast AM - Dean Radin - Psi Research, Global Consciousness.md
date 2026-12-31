@@ -2040,7 +2040,10 @@ Thousand to one. Oh, that's, that's, no, that's very good. All right, Dean, hold
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:04] Art Bell:  
-I wonder how many of you remember the expression "tickling the tail of the tiger." It's an interesting expression, tickling the tail of the tiger. Do you remember that? Well, I think we'll ask a question about that in a moment. Dean Radin is here. You know that tale of the tiger? I think referred to when a scientist who was harmed mortally got two radioactive weapon-grade radioactive elements too close together, and that's tickling the tail of that tiger. But I meant it in this case, Dean. I mean, do you ever wonder what kind of door you're walking through with this research? It might be tickling the tail of the tiger at some point. I don't know.
+I wonder how many of you remember the expression "tickling the tail of the tiger." It's an interesting expression, tickling the tail of the tiger. Do you remember that? Well, I think we'll ask a question about that in a moment. Dean Radin is here.
+
+[02:11:29] Art Bell:  
+You know that tail of the tiger? I think referred to when a scientist who was harmed mortally got two radioactive weapon-grade radioactive elements too close together, and that's tickling the tail of that tiger. But I meant it in this case, Dean. I mean, do you ever wonder what kind of door you're walking through with this research? It might be tickling the tail of the tiger at some point. I don't know.
 
 [02:12:00] Dean Radin:  
 Well, I think every new, every time we try to find out something about the way nature works, we're taking a risk.

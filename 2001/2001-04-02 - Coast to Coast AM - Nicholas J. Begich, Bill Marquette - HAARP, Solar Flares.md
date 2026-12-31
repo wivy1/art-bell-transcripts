@@ -950,7 +950,13 @@ Why? Why do you need the northern latitudes, doctor?
 Well, it's where the magnetic lines of force intersect the planet, and one of the objectives is the closer you are to that, the more easy it is to influence with less power. In other words, to get those higher distances and to transfer that energy through the atmosphere, you want to be as close to the magnetic lines of force as you can be, and you also have to have available large amounts of energy. Alaska tends to have both, so we're ideally suited. And the idea of deploying a weapon system on U.S. soil versus in orbit and a satellite-based system is certainly more desirable. And Alaska has been pegged for the new missile defense system, which actually its construction will violate the ABM treaty.
 
 [01:57:48] Art Bell:  
-Well, I saw the other day we had a successful missile test, and they blew something out of the air. Is that all kind of? If what you're saying is true about these weapons, ultimately, then what are we doing working on these kinetic things?
+Well, I saw the other day we had a successful missile test, and they blew something out of the air.
+
+[01:57:53] Nick Begich:  
+Right.
+
+[01:57:53] Art Bell:  
+Is that all kind of- If what you're saying is true about these weapons, ultimately, then what are we doing working on these kinetic things?
 
 [01:58:02] Nick Begich:  
 These are, you know, these the idea of them advancing this. I think that's really the cover story. Certainly, they're going to probably even build it and deploy it. But the real systems that are going to work are not going to be ground to air missiles. And the number of misses in the sequence of tests, and one of the leading scientists on that project abandoned it, and it was revealed in the U.S. media that this woman abandoned it because they were manipulating the test so that they couldn't miss. And you know, I got an interesting piece of material that was sent to me on missile defense because it is being considered here, and it's entitled "NN National Missile Defense Core Messages." And this is what all of the people working in procurement and various aspects of the program here in Alaska are being told to say. And it's essentially their talking points or their key messages that they want out there. And when you look at, you know, how this is being postured and what's being considered, this is an event that is violating a treaty that has stabilized world peace for the last over 20 years. And the ABM treaty, unilaterally being abandoned by this administration, is going to create all kinds of problems, which have already started to reveal themselves, and we were saying this long ago, but it's this whole perception management, the way they script the messages. No one's free to really say what's on their mind. They can only say what's handed them in script form. That's a pretty sad state of mind.
@@ -1283,7 +1289,7 @@ And they do. I mean, the one on the Cape, it can observe aircraft in Europe.
 Uh-huh.
 
 [02:16:52] Caller 8 (Rick):  
-Okay. Now, what's weird? I've been on the Cape, you know, most of my life, and the weather patterns have really shifted. And there's a like a 30-degree spread where we don't get any weather here on the Cape. We get it, you know, on the islands south of us, Martha's Vineyard, Nantucket,
+Uh-huh. Okay. Now, what's weird? I've been on the Cape, you know, most of my life, and the weather patterns have really shifted. And there's a like a 30-degree spread where we don't get any weather here on the Cape. We get it, you know, on the islands south of us, Martha's Vineyard, Nantucket,
 
 [02:17:15] Art Bell:  
 Right.
