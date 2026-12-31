@@ -977,10 +977,10 @@ It is, unfortunately. But you know what, Art? We could not have gotten the talen
 It's true.
 
 [01:33:39] Edward A. Dames:  
-So it is. I mean, this one thing I can say about Los Angeles that it's loaded
+So it is. I mean, this one thing I can say about Los Angeles that it's loaded with the b-
 
 [01:33:45] Art Bell:  
-Ed, when I first got the tape. I frankly expected a pretty good, fairly professional tape from you because I know that's the kind of work you do. But I didn't expect the kind of quality that I got. I mean, I said, "Wow, somebody really did quite a production here. This is very well done."
+I was really shocked, Ed, when I first got the tape. I frankly expected a pretty good, fairly professional tape from you because I know that's the kind of work you do. But I didn't expect the kind of quality that I got. I mean, I said, "Wow, somebody really did quite a production here. This is very well done."
 
 [01:34:05] Edward A. Dames:  
 And we poured a lot of money into it.
@@ -1196,7 +1196,7 @@ Oh my God! You never said that before.
 No, I haven't.
 
 [01:50:13] Art Bell:  
-To gain of the robots on Mars.
+To gain the attention of the robots on Mars. Is-
 
 [01:50:18] Edward A. Dames:  
 Yeah, all of the military, all of my military background really comes to play here. I was a science and technology officer. My job was to discern how foreign systems operate. When we could not defeat these high technology systems, I went for the operator, the human being inside them, or the human being deep under the ground that controlled them. Right?
@@ -1580,10 +1580,10 @@ Oh. Hi. This is Chris in Chicago.
 Yes. Hi, Cliff.
 
 [02:21:34] Caller 1 (Chris):  
-So I've been sort of a spontaneous remote viewer. I wasn't trained or anything, you know, for some time. And while some years ago, I was made aware of a large object in the orbit of Mars. This is not one of the moons. This is something else, something artificial. And this thing, whatever it is, sees everything that comes and goes in the area in the vicinity of the planet. And it was through that that I was made aware of some of the of our space shots. You know when they were by when they were sent was it to Mars? I predicted you know the exact date that they would show there. And it was through this thing. I don't know how whatever it is. Circling
+So I've been sort of a spontaneous remote viewer. I wasn't trained or anything, you know, for some time. And while some years ago, I was made aware of a large object in the orbit of Mars. This is not one of the moons. This is something else, something artificial. And this thing, whatever it is, sees everything that comes and goes in the area in the vicinity of the planet. And it was through that that I was made aware of some of the of our space shots. You know when they were by when they were sent was it to Mars? I predicted you know the exact date that they would show there. And it was through this thing. I don't know how.
 
-[02:22:27] Art Bell:  
-Ed, then let us ask you about spontaneous remote viewers. Whenever we do a show like this, there are people who call up and say, "I'm a spontaneous remote viewer." Can that really be? Can they really accurately, without the protocols and the disciplines, understand and interpret properly what they're seeing?
+[02:22:25] Art Bell:  
+Whatever it is, huh? Circling. Ed, that- let us ask you about spontaneous remote viewers. Whenever we do a show like this, there are people who call up and say, "I'm a spontaneous remote viewer." Can that really be? Can they really accurately, without the protocols and the disciplines, understand and interpret properly what they're seeing?
 
 [02:22:47] Edward A. Dames:  
 No, not accurately. That can't be done. But spontaneous ESP, of course, everybody has an innate ability, and some people are born naturals. But they still need to be reined in and have this rigor to become all stars and professionals. With regard to this gentleman's perception, the extrasensory perception about an object in the orbit around Mars, he is correct. If you remember, I mentioned before that the Russians actually hired PSI TECH in 1990 to determine what caused the loss of the Phobos 2 spacecraft, and this was the second in a series of Mars missions.
@@ -2450,7 +2450,13 @@ Okay. All right. Well, it was worth a try for all our lives.
 All right. Thank you. Wildcard line. You're on the air with Major Ed Dames. Hi.
 
 [03:12:43] Caller 17 (Larry):  
-Hi, Art. Hi, Mr. Dames. Hi. This is Larry in Spokane.
+Hi, Art. Hi, Mr. Dames.
+
+[03:12:44] Edward A. Dames:  
+Hi.
+
+[03:12:45] Caller 17 (Larry):  
+This is Larry in Spokane.
 
 [03:12:47] Art Bell:  
 Yes, sir.
@@ -2510,7 +2516,7 @@ There's something big out there, Art, and I can't put my finger on it. It's too 
 Kind of like
 
 [03:15:33] Edward A. Dames:  
-I'm popping out, of course, but I don't know. I don't know what we're facing here. It's exciting. I you know I like excitement as much as the next guy, but I don't enjoy knowing that that many people are going to die, so that's tempered. The excitement's tempered with that knowledge.
+I'm copping out, of course, but I don't know. I don't know what we're facing here. It's exciting. I you know I like excitement as much as the next guy, but I don't enjoy knowing that that many people are going to die, so that's tempered. The excitement's tempered with that knowledge.
 
 [03:15:52] Art Bell:  
 Sure. All right, we're way out at the end of the program here, Ed, and every line, of course, is jammed. But the time is limited, so I want to one more time give you an opportunity to give out the phone number and the address to be sure we've got the address right.
