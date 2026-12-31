@@ -246,12 +246,12 @@ Oh no, absolutely.
 So there's no question about it. No, has absolutely nothing to do with that. This is an entirely separate topic, sir. In fact, the last experiment we did do the other day, Rush used the word miraculous.
 
 [00:34:43] Caller 3 (Steve):  
-Right.
+Right. Exactly.
 
 [00:34:44] Art Bell:  
 Meaning miracle with regard to his hearing. There is no way on God's green earth that somebody with a cochlear implant, just minutes after having it activated, could conduct a cell telephone conversation. No way. No way. It takes months and months and months and months before they can even begin to put together the sounds they are hearing with anything that is anywhere close to intelligible.
 
-[00:35:11] Jim Larranaga:  
+[00:35:11] Caller 3 (Steve):  
 Absolutely.
 
 [00:35:12] Art Bell:  
@@ -261,7 +261,13 @@ And so, what happened and is happening now with Rush, his words, not mine. His w
 Right.
 
 [00:35:40] Art Bell:  
-It's born of their caution as well as mine. I don't know what hell I'm doing.
+It's born of their caution as well as mine.
+
+[00:35:43] Caller 3 (Steve):  
+Absolutely.
+
+[00:35:43] Art Bell:  
+I don't know what hell I'm doing.
 
 [00:35:45] Caller 3 (Steve):  
 No. Well, and I agree with you. I agree with you. But my only point is this: I think the whole Rush thing proved that where you weren't actually influencing, you know, the cochlea in his ear, you were actually influencing the event of him recovering his hearing.

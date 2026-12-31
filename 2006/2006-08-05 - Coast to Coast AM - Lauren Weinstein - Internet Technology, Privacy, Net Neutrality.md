@@ -254,7 +254,7 @@ And I agree with you completely regarding Seth and SETI. Wondering, has he ever 
 Yes, I brought that up, sir. I brought it up with Seth, and his comments at the time were, "I'm going to have to take a look at that." And with regard to that and other things of that sort, he generally says, "Well, I'm going to have to do a little research." Now, again, in fairness to Seth, he's a really nice guy, and I really think that he's being honest with us because I don't think he knows. But does he go out of his way? Wait, wait a second, sir. Does he go out of his way to study whether we might have already been visited or whether we might already have received signals? I don't think so, based on his answers.
 
 [00:36:01] Caller 5:  
-Right. Well, then there was Buzz Aldrin. George played that piece one night, and Buzz is apparently interviewed by the BBC back in the early '90s.
+Mm-hmm. Right. Well, then there was Buzz Aldrin. George played that piece one night, and Buzz is apparently interviewed by the BBC back in the early '90s.
 
 [00:36:14] Art Bell:  
 Yes.

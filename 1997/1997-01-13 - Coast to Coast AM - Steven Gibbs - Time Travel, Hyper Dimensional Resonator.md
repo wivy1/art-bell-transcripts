@@ -2380,10 +2380,10 @@ Oh.
 That's interesting. All right. Okay. Thank you very much. Listen, Steven, we're coming to the top of the hour here. Are you real tired, or can you do one more hour?
 
 [01:48:20] Steven Gibbs:  
-I'm going to have to let you go pretty soon because it's 4 o'clock here, and I got to get to sleep.
+I'm going to have to let you go pretty soon because it's 4 o'clock here, and I got to get to-
 
-[01:48:28] Art Bell:  
-Sleep, sleep. Well, listen, my friend. Thank you. Thank you. I appreciate your being here, and we'll do it again sometime, okay?
+[01:48:26] Art Bell:  
+Sleep. Sleep, sleep. Well, listen, my friend. Thank you. Thank you. I appreciate your being here, and we'll do it again sometime, okay?
 
 [01:48:37] Steven Gibbs:  
 Sure. Sounds great.
@@ -3120,17 +3120,17 @@ Well, if you're disappointed, sir, I'd be glad to put you on hold and take a cou
 [02:37:10] Caller 22:  
 No, I'm ready. I'm in Southern California.
 
-[02:37:12] Steven Gibbs:  
+[02:37:12] Art Bell:  
 Go ahead.
 
 [02:37:14] Caller 22:  
 First of all, I like to talk a little bit about you know Area 51. And have you read the book by? It was put out by Ben Rich, and it's called Skunk Works. You know.
 
 [02:37:29] Art Bell:  
-Yes,
+Yes, I have.
 
 [02:37:29] Caller 22:  
-I have Lockheed programs.
+Lockheed programs?
 
 [02:37:32] Art Bell:  
 Yes, I have.

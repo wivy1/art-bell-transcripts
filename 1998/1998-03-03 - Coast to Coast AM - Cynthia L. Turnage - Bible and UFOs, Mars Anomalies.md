@@ -1618,14 +1618,14 @@ Well, plus there's tidal waves that occur during that pole shift. If you read th
 [01:13:41] Art Bell:  
 All right, first-time caller line, you're on the air with Cynthia Turnage. Good morning.
 
-[01:13:45] Cynthia L. Turnage:  
+[01:13:45] Caller 6:  
 Good morning.
 
 [01:13:46] Art Bell:  
 Hi, turn your radio off, sir.
 
 [01:13:48] Caller 6:  
-I did.
+Hi. I did.
 
 [01:13:48] Art Bell:  
 Okay, where are you?
