@@ -896,13 +896,19 @@ Absolutely.
 So that's what you're operating. Well, what I'm very concerned about this tipping point thing, because to a degree, professor, I'm kind of like everybody else. 1,000 years, you know, my children, their children, all will be okay, pretty much. Although you say there'll be trouble around 2050, but 1,000 years-that's a long way off. You're not going to get people motivated to change their lifestyles in any way at all with that kind of talk. But if you're saying something is going to happen pretty soon, you might motivate them.
 
 [01:14:10] Peter Ward:  
-Well, it looks like pretty soon is certainly happening. If we look at the number of hot years, and if we look at the effect between this heat and the hurricane cycles, again, even though way off in the future the globally warmed world is very calm, getting there is another story. And again, the Atlantic hurricane forecast I just saw coming out is for another bang bang year. I think we got muddled to sleep last year. There were fewer than expected.
+Well, it looks like pretty soon is certainly happening. If we look at the number of hot years, and if we look at the effect between this heat and the hurricane cycles, again, even though way off in the future the globally warmed world is very calm, getting there is another story. And again, the Atlantic hurricane forecast I just saw coming out is for another bang bang year. I think we got lulled to sleep last year. There were fewer than expected.
 
 [01:14:37] Art Bell:  
 That's right.
 
 [01:14:38] Peter Ward:  
-And people say, "Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
+And people say, "Aha, it's over. We got through that."
+
+[01:14:40] Art Bell:  
+That's right.
+
+[01:14:42] Peter Ward:  
+The other thing I keep finding about this whole global warming debate that's so troubling is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
 
 [01:14:54] Art Bell:  
 I know, that's our press.

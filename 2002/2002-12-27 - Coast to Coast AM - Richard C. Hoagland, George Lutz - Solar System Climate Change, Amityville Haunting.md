@@ -2228,10 +2228,10 @@ Well, by then they certainly did.
 We gave it back to the bank. Couldn't stomach the idea of selling it to another family.
 
 [02:19:06] Art Bell:  
-You know, that's another thing that I think the audience should understand. There have been allegations over the years that this was a hoax, that some was some big money-making affair on your part. So you lost the house. You had to give the house back to the bank. And while people have made millions, I guess, on the book and the movie and whatever all else has come out about Amityville, the History Channel, I forget, or ABC I can't recall which one, said. Look, the Lutzes may have made a grand total of $300,000 minus, no doubt, attorneys' fees and a lot of other stuff.
+You know, that's another thing that I think the audience should understand. There have been allegations over the years that this was a hoax, that some was some big money-making affair on your part. So you lost the house. You had to give the house back to the bank. And while people have made millions, I guess, on the book and the movie and whatever all else has come out about Amityville, the History Channel, I forget, or ABC I can't recall which one, said. Look, the Lutzes may have made a grand total of $300,000 minus, no doubt, attorneys' fees and a lot of other stuff. So-
 
 [02:19:42] George Lutz:  
-No, I think the $300,000 would be the expendable after the taxes and all the rest.
+No, I think the $300,000 would be the spendable after the taxes and all the rest.
 
 [02:19:48] Art Bell:  
 And even after attorneys.

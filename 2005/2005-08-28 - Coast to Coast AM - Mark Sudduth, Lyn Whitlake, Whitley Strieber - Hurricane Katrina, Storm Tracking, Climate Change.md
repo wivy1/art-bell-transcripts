@@ -2240,7 +2240,7 @@ Obligations at work, but they released me of that obligation. But as people in L
 Yeah.
 
 [02:50:29] Caller 11 (Brenda):  
-All these one and two people in a car-they could have taken so many people out, but everybody was just panicked. By the time that announcement was made, they didn't have a chance.
+All these one and two people in a car-they could have taken so many people out, but everybody was just frantic. By the time that announcement was made, they didn't have a chance.
 
 [02:50:38] Art Bell:  
 Well, I can't imagine the political dynamics that were behind this. I knew that it was a very incredibly, incredibly tough call. They have never evacuated a city of this size ever in all of our history that I know of, and the implications of doing it alone are staggering. I mean, they know that a certain amount of death and destruction and a lot of things will occur when you order an evacuation of you know of this magnitude. They know that, so it's a hard decision to make. And as you pointed out, there was one made before that may have brought additional pressure to bear here. But I sure as hell would not have wanted to be the person making that decision. Would you?

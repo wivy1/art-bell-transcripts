@@ -329,13 +329,13 @@ This is John in Atlanta.
 Hi, John.
 
 [00:32:18] Caller 3 (John):  
-Got a question and a request for a particular guest you might like to have on.
+Got a question and a request for a particular guest you might like to have on your-
 
 [00:32:25] Art Bell:  
 Sure.
 
-[00:32:27] Caller 3 (John):  
-So, you read an article a couple weeks ago about the sun's solar wind ceasing for a period of time, and I looked all over the internet.
+[00:32:26] Caller 3 (John):  
+Show. You read an article a couple weeks ago about the sun's solar wind ceasing for a period of time, and I looked all over the internet.
 
 [00:32:37] Art Bell:  
 Flat stopped.
@@ -464,7 +464,7 @@ So people have an idea of scale. That's one-third of all the trees in France.
 Yes. In this one blow by blow, two storms back to back. No one disputes the polar wind shift data, but as always, there is argument about whether it's a result of a natural perturbation in the Earth's climate cycles, or directly linked to human-produced greenhouse gases that have been pouring into the atmosphere from industry since the 1970s. But scientists reported that if winters continue to be more warm than normal, quote, it would be enough to convince most scientists that the changes are human-induced, that they are not going to go away, and that they may be an indicator of even bigger changes to come. Unquote. And here are some recent global warming facts. 1998 was the warmest year on record globally, 1999 was the second warmest year on record for both the United States and England. The Earth warmed one degree Fahrenheit between 1900 and 2000. The Earth is projected to get 2 to 6 degrees Fahrenheit warmer by 2100. Ocean levels rose 4 to 10 inches between 1900 and 2000. Ocean levels will rise at least 18 to possibly 36 inches higher by 2100.
 
 [00:47:03] Art Bell:  
-Oh my!
+Oh, my, my!
 
 [00:47:04] Linda Moulton Howe:  
 In December, various scientific reports confirmed that 40% of the Arctic North Pole ice has melted in the past 30 years. That ice melt is diluting some Atlantic Ocean currents, which could end up affecting the North Atlantic Drift, which brings warm water from the tropics to the British Isles and Eur-

@@ -619,7 +619,13 @@ But hanging out with her outside of the show, I mean, that's her. I mean, what y
 What you see is what you get. So you went on- you went to Las Vegas after the show, right?
 
 [00:30:30] Brittany Petros:  
-With a group, yeah.
+Uh-huh.
+
+[00:30:30] Art Bell:  
+With a group?
+
+[00:30:31] Brittany Petros:  
+Yeah.
 
 [00:30:31] Art Bell:  
 And she was in that group?
@@ -1945,7 +1951,7 @@ Yeah, in the way it was, what I write about in Tabloid Baby are is how it starte
 Since they're so you know since they're so popular, Burt, and they depict that sort of story, isn't there kind of a negative bounce that has people eventually thinking that's this is what America is all about. That we've become a tabloid nation.
 
 [01:51:57] Burt Kearns:  
-Well, I've got to tell you,
+Well, I've got to tell you, I think-
 
 [01:51:59] Art Bell:  
 We have, huh?

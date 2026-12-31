@@ -503,16 +503,22 @@ Well, that was part number two. When in the state, can or do you still experienc
 I wouldn't say the full spectrum, but even Roberts talked about this. Things like the sex drive, you still can experience something like that. He talked about it in his first book where he came out of body, and it was overwhelming to him.
 
 [00:49:12] Art Bell:  
-Well, this is sounding better.
+Well, this is sounding better. So you still-
 
-[00:49:13] Albert Taylor:  
-So you still not completely sterile,
+[00:49:15] Albert Taylor:  
+Not completely sterile.
 
 [00:49:16] Art Bell:  
-But without a body, how do you experience sex drive?
+But without a body-
+
+[00:49:18] Albert Taylor:  
+Mm-hmm.
+
+[00:49:19] Art Bell:  
+How do you experience sex drive?
 
 [00:49:21] Albert Taylor:  
-Oh man, we just opened up a can of worms. I have to tell you, one of the things people ask me about, and I have not talked about this on any on your show or any other show, and they talk about something that is called astral sex. Have you ever heard the term?
+Oh man, Art, we just opened up a can of worms. I have to tell you, Art, one of the things people ask me about, and I have not talked about this on any on your show or any other show, and they talk about something that is called astral sex. Have you ever heard the term?
 
 [00:49:37] Art Bell:  
 No, but I like the sound of it.
@@ -1490,7 +1496,13 @@ That is, yeah. Well,
 And I wonder, did I make it?
 
 [02:03:25] Albert Taylor:  
-I think you were there at the doorstep, like numerous people have been. I think it's wonderful, Keith. I really do. Because that because what you're doing is you're reconfirming to me why I'm even doing this. Because I'm only doing this to help other people understand that they have the capability to do it themselves. So you listen, and then you have this experience. Was that your first time?
+I think you were there at the doorstep, like numerous people have been. I think it's wonderful, Keith. I really do. Because that because what you're doing is you're reconfirming to me why I'm even doing this. Because I'm only doing this to help other people understand that they have the capability to do it themselves.
+
+[02:03:44] Caller 1 (Keith):  
+Right.
+
+[02:03:44] Albert Taylor:  
+So you listen, and then you had this experience. Was that your first time?
 
 [02:03:47] Caller 1 (Keith):  
 Absolutely. Prior to that, I had a full experience, even similar to that. It was so real, and so I, you know, it was incredible.
@@ -1829,7 +1841,19 @@ Yeah. I don't know. My mother is in her seventies. I like to think she's a good 
 All right. Here comes the public again. Are you ready? All right. First-time caller line. You're on the air with Albert Taylor. Hi.
 
 [02:17:32] Caller 4:  
-The question I have is: about 10 years ago, I had an experience, and what I had was I fell asleep after a real rough, hard night. I just moved into a home, and I was very, very half asleep, half awake when I heard a loud noise at the back door. Well, you know how you want to get up, but you really don't.
+The question I have is: about 10 years ago, I had an experience.
+
+[02:17:36] Albert Taylor:  
+Mm-hmm.
+
+[02:17:37] Caller 4:  
+And what I had was I fell asleep after a real rough, hard night.
+
+[02:17:43] Albert Taylor:  
+Mm-hmm.
+
+[02:17:43] Caller 4:  
+I just moved into a home, and I was very, very half asleep, half awake when I heard a loud noise at the back door. Well, you know how you want to get up, but you really don't.
 
 [02:17:54] Art Bell:  
 Hmm.
@@ -2261,7 +2285,31 @@ How's this? Is this better?
 Well, into the mouthpiece, yeah.
 
 [02:47:34] Caller 10:  
-Okay. Albert, you were talking about these spirit guides not being evil, and I had an experience when I was in the Air Force that kind of really scared me. And my mother has done exactly what you're talking about for a really long time. And I used to ask her about it. She never would talk to me about it until I grew up. And I wrote her a letter once and asked her if it was okay to do this because I was unsure. She said, "Yes, it's fine." So I was stationed in Wyoming at the time, and I decided that I was going to do this and go home. So I laid down in my bed and I concentrated on home really bad. And the next thing I know, I'm sitting up out of my body, and a buddy of mine walked through the bathroom that we shared because I lived in a dormitory, and it's like somebody grabbed me by the back of the head and just pulled me back down. And it scared me so bad I said I'd never do this again. Well, I had this experience about like a month later where I was sleeping and I dreamt that I floated up out of my body about two feet, and from the corner of the right-hand corner of the room, this thing, it was black. That's all I know. Attacked me, and we started rolling around in the air and wrestling. And it wouldn't talk to me with its mouth, but it would, I guess, I could hear its thoughts. I don't know how it was communicating to me, but it was, and it was telling me that it was going to get into my body. Well, it scared me. It scared me really bad, and eventually, I sunk down into my body, and I woke up thinking I had a really bad dream. Until I sat up at the end of my bed, I saw that creature, and he was laughing at me. And I mean, this was four years ago, and I've seen him since then. I'll see him in the house. I'll see him in the basement.
+Okay. Albert, you were talking about these spirit guides not being evil, and I had an experience when I was in the Air Force that kind of really scared me. And my mother has done exactly what you're talking about for a really long time. And I used to ask her about it. She never would talk to me about it until I grew up. And I wrote her a letter once and asked her if it was okay to do this because I was unsure. She said, "Yes, it's fine." So I was stationed in Wyoming at the time, and I decided that I was going to do this and go home. So I laid down in my bed and I concentrated on home really bad. And the next thing I know, I'm sitting up out of my body.
+
+[02:48:22] Albert Taylor:  
+Mm-hmm.
+
+[02:48:23] Caller 10:  
+And a buddy of mine walked through the bathroom that we shared because I lived in a dormitory, and it's like somebody grabbed me by the back of the head and just pulled me back down. And it scared me so bad I said I'd never do this again. Well, I had this experience about like a month later where I was sleeping and I dreamt that I floated up out of my body about two feet, and from the corner of the right-hand corner of the room, this thing, it was black. That's all I know. Attacked me, and we started rolling around in the air and wrestling. And it wouldn't talk to me with its mouth, but it would, I guess, I could hear its thoughts. I don't know-
+
+[02:49:05] Albert Taylor:  
+Mm-hmm.
+
+[02:49:06] Caller 10:  
+How it was communicating to me, but it was, and it was telling me that it was going to get into my body. Well, it scared me. It scared me really bad, and eventually, I sunk down into my body, and I woke up thinking I had a really bad dream. Until I sat up at the end of my bed, I saw that creature, and he was laughing at me.
+
+[02:49:26] Albert Taylor:  
+Hmm.
+
+[02:49:27] Caller 10:  
+And I mean, this was four years ago, and I've seen him since then.
+
+[02:49:32] Albert Taylor:  
+Mm-hmm.
+
+[02:49:33] Caller 10:  
+I'll see him in the house. I'll see him in the basement.
 
 [02:49:37] Albert Taylor:  
 So you see him whether you're in the paralysis or not. You see him just walking around.
@@ -2450,7 +2498,16 @@ Well, if you were, let's excuse me. Let's say you left your body and you want to
 Right.
 
 [02:56:18] Albert Taylor:  
-If they were deceased and you were thinking about them, they would come to you. You would see their spirit. So that would be one way of verifying what's going on. If they were living, you would be drawn to them.
+If they were deceased and you were thinking about them, they would come to you.
+
+[02:56:22] Art Bell:  
+Hmm.
+
+[02:56:22] Caller 12:  
+Okay.
+
+[02:56:22] Albert Taylor:  
+And you would see their spirit. So that would be one way of verifying what's going on. If they were living, you would be drawn to them.
 
 [02:56:31] Caller 12:  
 There would be no danger involved if they were not living.

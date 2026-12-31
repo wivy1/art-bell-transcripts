@@ -885,10 +885,10 @@ Oh yeah, I know.
 It's very-
 
 [00:45:07] Caller 7 (Bert):  
-20 million.
+You got 20 million.
 
 [00:45:07] Art Bell:  
-Very tempting. All right, sir, thank you very, very much for the call. And here's another one that I really like. I should have used that as one of my tunes. Maybe some night we'll do that. That'd be a lot of fun, wouldn't it? All right, we'll be right back.
+It's very tempting. All right, sir, thank you very, very much for the call. And here's another one that I really like. I should have used that as one of my tunes. Maybe some night we'll do that. That'd be a lot of fun, wouldn't it? All right, we'll be right back.
 
 [00:47:44] Art Bell:  
 Here's another one that's driving me nuts, absolutely crazy. There's something about this tune, not this part, but the clincher line, whatever people in music call it. This part.
@@ -1876,7 +1876,7 @@ No, I haven't.
 It is an unbelievable sensory experience that you would just-I mean, you could die for.
 
 [01:46:31] Bruce Friedrich:  
-Well-
+Well, you know-
 
 [01:46:31] Art Bell:  
 All right.
@@ -1885,7 +1885,7 @@ All right.
 They now have-
 
 [01:46:34] Art Bell:  
-Now, so Kobe beef, as I said, is massaged by Japanese gals and maybe guys, even, but mostly gals. This is that these cattle have all the room you want. They are fed the very best. They're even given beer, and then they are hand massaged. All right. So you couldn't ask for a better life for a steak. You just couldn't ask for a better life.
+Now, so Kobe beef, as I said, is massaged by Japanese gals and maybe guys, even, but mostly gals. This is- these cattle have all the room you want. They are fed the very best. They're even given beer, and then they are hand massaged. All right. So you couldn't ask for a better life for a steak. You just couldn't ask for a better life.
 
 [01:46:55] Bruce Friedrich:  
 Sounds good.
@@ -2488,7 +2488,7 @@ I wouldn't blame people for burning every McDonald's to the ground.
 Oh, good lord, that's horrible.
 
 [02:22:59] Bruce Friedrich:  
-I'm sorry that you disagree with me.
+You know, if- I'm sorry that you disagree with me, Art.
 
 [02:23:00] Art Bell:  
 No, no, see, that's no, no, no. I absolutely, you've really gone over the line now.
@@ -3778,7 +3778,7 @@ Hey, Bruce. Bruce! This one's for you.
 A vegetable, Bruce. Vegetable. Good morning, everybody. We'll get back to open lines for the balance of this hour in just a moment. God, I'm so stuck on this record. I just like I just discovered it.
 
 [03:20:18] Art Bell:  
-Why am I so stuck on this?
+Why am I so stuck on this record?
 
 [03:20:51] Art Bell:  
 You know what else it is? It's the range in his voice. I just found out tonight. This is a group called the Babys. The Babys.

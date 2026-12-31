@@ -206,10 +206,10 @@ Well, at that moment you only weigh 100 pounds, so your muscles are designed and
 So it's like you're Superman.
 
 [00:14:58] David Adair:  
-You have tremendous strength. You jump
+You have tremendous strength. You jump clear-
 
 [00:14:59] Art Bell:  
-That's exactly how Superman did what he did in the old Superman movies, right? I mean, Krypton was a real heavy place, very dense, very dense,
+Superman. That's exactly how Superman did what he did in the old Superman movies, right? I mean, Krypton was a real heavy place, very dense, very dense,
 
 [00:15:10] David Adair:  
 Like Jupiter.
@@ -1406,7 +1406,7 @@ Right, I hadn't had so I, you know, I didn't know what was going to happen. I ha
 Why?
 
 [01:23:03] David Adair:  
-Well, that's what I asked. I said, "How come?" He said, "He said, well, they're gonna want to," he said, "This is going to ask things and get real involved in your life, and it's going to be a problem for you." That's all he would say. And I was sitting there going, "What is this about?" So the he said, particularly if a black plane shows up, it will be a real problem for you. It will be called DOD. And I went, "What is DOD?" You know, he goes, "Department of Defense." Well, we were there for a couple hours, and this black DC-9 comes in, and I asked, "Wow, where's the white bunny head?" Nobody hardly got that joke. Remember back in that time, Hugh Hefner Playboy would fly his black DC-9.
+Well, that's what I asked. I said, "How come?" He said, "He said, well, they're gonna want to," he said, "This is going to ask things and get real involved in your life, and it's going to be a problem for you." That's all he would say. And I was sitting there going, "What is this about?" So the he said, particularly if a black plane shows up, it will be a real problem for you. It will be called DOD. And I went, "What is DOD?" You know, he goes, "Department of Defense." Well, we were there for a couple hours, and this black DC-9 comes in, and I asked, "Wow, where's the white bunny head?" Nobody hardly got that joke. Remember back in that time, Hugh Hefner Playboy would fly his black DC-9 around?
 
 [01:23:45] Art Bell:  
 Yes, I do. I do.

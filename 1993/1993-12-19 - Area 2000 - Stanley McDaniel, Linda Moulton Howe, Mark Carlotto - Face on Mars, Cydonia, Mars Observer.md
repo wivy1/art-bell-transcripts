@@ -109,7 +109,7 @@ Hello?
 Hi, Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
 
 [00:14:09] Linda Moulton Howe:  
-I have experienced that personally in my investigations of the animal mutilations for 15 years. I have experienced having people look at the hard data that showed that an incision in an animal was not cut with predators' teeth, that it actually was cut with high heat, and still insist that it had to be Clostridium bacteria. It is a form of denial that is not logical, but it exists, and it has happened in other sciences as well.
+I have experienced that personally in my investigations of the animal mutilations for 15 years. I have experienced having people look at the hard data that showed that an excision in an animal was not cut with predators' teeth, that it actually was cut with high heat, and still insist that it had to be Clostridium bacteria. It is a form of denial that is not logical, but it exists, and it has happened in other sciences as well.
 
 [00:14:40] Art Bell:  
 Well, not only is it not logical, Linda, but it's also not scientific. How did these people call themselves scientists and block facts?

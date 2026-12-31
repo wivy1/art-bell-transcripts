@@ -1432,10 +1432,22 @@ I do have another question for you. Do you mind?
 No. Go ahead.
 
 [01:19:09] Caller 9 (Nathan):  
-Okay. When we decide actually to send a probe to Mars and explore it, do they have any landing sites that are picked? I would imagine that the pyramids of Elysian or whatever they're called would be one major site, or those pyramids where the -
+Okay. When we decide actually to send a probe to Mars-
+
+[01:19:12] Art Bell:  
+Yes.
+
+[01:19:13] Caller 9 (Nathan):  
+And explore it-
+
+[01:19:15] Art Bell:  
+Yeah.
+
+[01:19:15] Caller 9 (Nathan):  
+Do they have any landing sites that are picked? I would imagine that the pyramids of Elysian or whatever they're called would be one major site, or those pyramids where the -
 
 [01:19:22] Art Bell:  
-Cydonia, sir, Cydonia is the region.
+Cydonia, sir, Cydonia is the region where the-
 
 [01:19:25] Caller 9 (Nathan):  
 Oh, Cydonia?

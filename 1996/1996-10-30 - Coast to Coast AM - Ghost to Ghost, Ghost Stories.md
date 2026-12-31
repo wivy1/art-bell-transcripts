@@ -1272,8 +1272,18 @@ And
 The adrenaline suddenly pumping real hard.
 
 [01:04:59] Caller 14 (Tom):  
-Real hard, real hard, and it lasted maybe a minute or so.
+Real hard, real hard,
 
+[01:05:00] Art Bell:  
+Yep.
+
+[01:05:00] Caller 14 (Tom):  
+And it lasted maybe a minute or so.
+
+[01:05:02] Art Bell:  
+Uh-huh.
+
+[01:05:02] Caller 14 (Tom):  
 The air looked a little swirly. It seemed swirly. I don't know if I really saw it or was just feeling it or what.
 
 [01:05:08] Art Bell:  

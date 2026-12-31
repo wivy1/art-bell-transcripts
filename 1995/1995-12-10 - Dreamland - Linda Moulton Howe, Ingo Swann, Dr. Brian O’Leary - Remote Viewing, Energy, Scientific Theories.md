@@ -268,7 +268,13 @@ Physicist.
 Yes. Well, why don't you tell us about it? Are you willing to tell us about that, Doctor?
 
 [00:18:14] Dr. Brian O'Leary:  
-Sure, I'll tell you a little bit about it. It was I was sitting opposite a total stranger. It was the last day of a training or workshop. This one happened to be Lifespring, and it was my first experience at trying out some of these exercises to get a person into a state of blissful meditation. And so that kind of perked me and got me into a state, and I started to I was sitting opposite a total stranger who gave me the name of a man, his age, and the fact he was from Allentown, Pennsylvania, and I was supposed to have this person guest start talking about him. This woman who was a total stranger knew the man very well. So I started describing him, and I said he was a journalist and meteorologist, and he liked to spend a lot of time on Maui and lost his wife by death.
+Sure, I'll tell you a little bit about it. It was I was sitting opposite a total stranger. It was the last day of a training or workshop. This one happened to be Lifespring, and it was my first experience at trying out some of these exercises to get a person into a state of blissful meditation.
+
+[00:18:32] Art Bell:  
+Mm-hmm.
+
+[00:18:32] Dr. Brian O'Leary:  
+And so that kind of perked me and got me into a state, and I started to I was sitting opposite a total stranger who gave me the name of a man, his age, and the fact he was from Allentown, Pennsylvania, and I was supposed to have this person guest start talking about him. This woman who was a total stranger knew the man very well. So I started describing him, and I said he was a journalist and meteorologist, and he liked to spend a lot of time on Maui and lost his wife by death.
 
 [00:19:01] Art Bell:  
 All of which happened to be true.
@@ -970,7 +976,7 @@ Yes, I'm calling from San Diego.
 San Diego, yes, sir.
 
 [01:18:41] Caller 7:  
-Yes. Can you expand on the themes of what Neil Armstrong spoke about it a few years back about the universe, and can you tell us about the new comet?
+Yes. Can you expand on the themes of what Neil Armstrong spoke about a few years back about the universe, and can you tell us about the new comet?
 
 [01:18:49] Art Bell:  
 I would. Well, we already asked about the comet, but with regard to Neil Armstrong, Doctor O'Leary, he has made so many statements that seem sort of halfway out on a limb. You know, there are things that we will discover that will boggle our mind, and he said these kinds of things at the White House from an astronaut who's been there. What do you make of Neil Armstrong?

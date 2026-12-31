@@ -603,7 +603,7 @@ Oh, Art, there are no dumb questions.
 Where the hell is the cloud? And I'm talking about the cloud. Everybody talks about the cloud. Well, obviously, the cloud can be nothing more than super servers somewhere. Where's the cloud? What's the cloud?
 
 [01:29:38] Jim Elvidge:  
-The cloud that I'm referring to. You mean-
+The cloud that I'm referring to, you mean the-
 
 [01:29:40] Art Bell:  
 No.
