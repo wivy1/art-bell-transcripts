@@ -467,7 +467,7 @@ Major, you've no idea. I've looked forward to this very much. Art made me his co
 Huh?
 
 [00:38:32] Malachi Martin:  
-Really?
+He really did.
 
 [00:38:32] Edward A. Dames:  
 Two of us. I hope we have the same key. Had a ball around our foot.
@@ -1122,7 +1122,13 @@ Doctor, may I ask you this?
 Sure.
 
 [01:13:23] Art Bell:  
-Could Ed's understanding or enlightenment protect him against possession?
+Could Ed's understanding or enlightenment
+
+[01:13:27] Malachi Martin:  
+Yes.
+
+[01:13:27] Art Bell:  
+Protect him against possession?
 
 [01:13:33] Malachi Martin:  
 It could, given merely the words he has used and the phrases he has used and what he has said, I find no trace of the things that betray the innate weakness, or vanity, or pride, or self-reliance. I find a godliness in it, and that is one of the keys to it. He should be protected against it because the grace, our supernatural grace, is there. And all I'm doing is saying that that has been with him apparently all along because he started his own career as a young man and then getting into the dark corners and getting the light to see the lurking dangers that were there, to be able to detect an angel of light, which is really the shadow itself pretending and trying to deceive him. So yes, the answer is yes. He can do that with impunity, but then that would mean that if I were to be fully and completely thorough in that answer, I'd have to sit down with Ed and say to him, "All right, now tell me how you pray and how you think and how you behave and how you live and your morality itself." And I have no intention of doing that to Ed because he wouldn't do it to me in public anyway.
@@ -1184,8 +1190,8 @@ Wow.
 [01:19:12] Malachi Martin:  
 But the- an answer to Art Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you'll forgive that. But it's-
 
-[01:19:42] Edward A. Dames:  
-No need to forgive that.
+[01:19:41] Edward A. Dames:  
+Nah, no need to forgive that.
 
 [01:19:43] Malachi Martin:  
 Yeah, but
@@ -1194,7 +1200,7 @@ Yeah, but
 I'm also a simple Christian.
 
 [01:19:45] Malachi Martin:  
-Yeah, I and basically it's a great simplicity, and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really, really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
+Yeah, I don't- and basically it's a great simplicity, and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really, really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
 
 [01:20:30] Art Bell:  
 I find that remarkable. You both apparently agree on the general nature of the middle ground. With-
@@ -1245,7 +1251,7 @@ The more lives that a soldier has taken, there seems to be a storage area. It's 
 Absolutely,
 
 [01:22:53] Edward A. Dames:  
-Because they take in a human life.
+Because they've taken a human life.
 
 [01:22:55] Malachi Martin:  
 And from the from the, could I say this and be understood? Because I want to be understood by you. Looking at it from the inside, it's logical. I mean, it's almost an necessary consequence.
@@ -1563,7 +1569,13 @@ Then
 Never ceases.
 
 [01:46:19] Art Bell:  
-Okay, with respect then to marriage for priests as an option.
+Okay, with respect then to marriage for priests-
+
+[01:46:24] Malachi Martin:  
+Yes.
+
+[01:46:24] Art Bell:  
+As an option.
 
 [01:46:26] Malachi Martin:  
 Well, I'll tell you, if life goes on as it's going at the present moment. I do not see. Well, let me explain that. If the pressures continue to mount on this matter, and they are mounting every year, especially in America
@@ -1608,10 +1620,19 @@ Population. Much, much less. What is mounting is this idea that it's a human rig
 That was going to be my next question: a net loss for all of those in the church.
 
 [01:49:30] Malachi Martin:  
-Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to- we used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
+Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to- we used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer.
+
+[01:50:09] Art Bell:  
+Oh yes.
 
 [01:50:09] Malachi Martin:  
-And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
+And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God.
+
+[01:51:37] Art Bell:  
+Mm.
+
+[01:51:38] Malachi Martin:  
+The closeness is something unbelievable, Art. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
 
 [01:51:47] Art Bell:  
 So then there would be a degree of loss in that area.
@@ -1685,7 +1706,7 @@ Yes.
 That's a different question completely. I must say, it's a trap into which I've seen so many so-called eminent bishops, theologians fall that they finally reduce them to saying, just because you have testicles, you can become a priest.
 
 [01:57:07] Malachi Martin:  
-You know, it comes down to that, because you ask them why. There was one man to give you an example of the difficulty, and it does illustrate for our listeners. There was one bishop who was very adamant, but he's an Anglican bishop, but a very celibate man and a very good bishop, by the way. He's in Canada, and he finally was blatteringly reduced to saying that no, unless you're male, you can't be a priest, and that determines your ability to become a priest. Of course, which is a dreadful conclusion, because then reduces the whole question of priesthood to physical things. And there's nothing wrong with the physical things, except one would have thought it was a higher reason that you became a priest.
+You know, it comes down to that, because you ask them why. There was one man to give you an example of the difficulty, and it does illustrate for our listeners. There was one bishop who was very adamant, but he's an Anglican bishop, but a very celibate man and a very good bishop, by the way. He's in Canada, and he finally was splutteringly reduced to saying that no, unless you're male, you can't be a priest, and that determines your ability to become a priest. Of course, which is a dreadful conclusion, because then reduces the whole question of priesthood to physical things. And there's nothing wrong with the physical things, except one would have thought it was a higher reason that you became a priest.
 
 [01:57:45] Art Bell:  
 Well, what is the higher reason? In other words, why may a woman not be a priest?
@@ -1747,7 +1768,10 @@ On the air, doctor, or off the air?
 [02:03:59] Malachi Martin:  
 Both. I really have no. I would, by the way, I don't think you see. I'm looking at his replacement, and the replacements are awful in my book.
 
-[02:04:11] Malachi Martin:  
+[02:04:12] Art Bell:  
+Well-
+
+[02:04:12] Malachi Martin:  
 The possible replacement, you see, there is now a race. Anybody coming from Rome nowadays who tells you the truth and who speaks the Roman language of what they're talking about, they're all talking about one thing and one thing only: the conclave.
 
 [02:04:23] Art Bell:  
@@ -2276,10 +2300,10 @@ Yes, sir.
 My name's Mike. Father Martin. Fascinating. I have a question for you.
 
 [02:18:01] Malachi Martin:  
-Yes, Mike. Suppose
+Yes, Mike.
 
 [02:18:02] Caller 3 (Mike):  
-There were extraterrestrial visit to the Earth that was
+Suppose there were extraterrestrial visit to the Earth that was
 
 [02:18:08] Malachi Martin:  
 Yes.
@@ -3559,7 +3583,7 @@ But the present pope is always- is almost groveling with them in the good sense 
 Oh.
 
 [02:49:47] Malachi Martin:  
-It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, Joan, because I think that it-
+It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and there's the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, Joan, because I think that it-
 
 [02:50:06] Caller 14 (Joan):  
 Yeah.

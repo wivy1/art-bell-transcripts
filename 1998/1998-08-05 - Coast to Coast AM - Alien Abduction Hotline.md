@@ -1081,10 +1081,10 @@ They have their own agendas. I don't. You know, we know of them. They know of us
 Illian,
 
 [01:30:11] Caller 8 (David):  
-Ewian. I think you would spell it E-W-I-A-N. You as close as you could get.
+Ewian. I think you would spell it E-W-I-A-N. You as close as you could get. Ewian.
 
-[01:30:20] Art Bell:  
-Ewian. All right. All right. Well, look. I really appreciate your call. Thank you. Huh. So I was speaking to a disembodied entity who had grabbed our friend David there, who will now not remember a word of this. West of the Rockies, you're on the air. Hello,
+[01:30:21] Art Bell:  
+All right. All right. Well, look. I really appreciate your call. Thank you. Huh. So I was speaking to a disembodied entity who had grabbed our friend David there, who will now not remember a word of this. West of the Rockies, you're on the air. Hello,
 
 [01:30:52] Caller 9 (Matthew):  
 Art Bell.

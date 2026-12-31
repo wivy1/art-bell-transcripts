@@ -1153,7 +1153,10 @@ No, that's quite true. They came within just literally minutes or seconds of lau
 [01:28:28] Caller 6 (Chad):  
 Yeah, they said Yeltsin had the briefcase in his hand, opened and ready to fire.
 
-[01:28:32] Joel Skousen:  
+[01:28:32] Art Bell:  
+Yeah.
+
+[01:28:33] Joel Skousen:  
 The Russians are very paranoid. They're very xenophobic. The shootdown of the KAL airline, you know, with Representative McDonald aboard, and that showed how paranoid these boys are out there. They really don't, and part of that is because the West is acting in ways which is not normal, and they cannot believe that anybody is truthful because they know they're cheating to beat the band.
 
 [01:28:54] Caller 6 (Chad):  
@@ -1241,7 +1244,7 @@ Okay, good night.
 Take care. That way, people can go get hard copies.
 
 [01:33:26] Joel Skousen:  
-But you'll notice, Art, that there was an effort by the press to undermine that and to actually make it appear.
+But you'll notice, Art, that there was an effort by the press to undermine that and to actually make it appear that that was not the policy.
 
 [01:33:32] Art Bell:  
 Well, I read you. Yeah, that's right. I read you that. I had that part. What I didn't have was the second part regarding Bell's comments that Keith has now found.

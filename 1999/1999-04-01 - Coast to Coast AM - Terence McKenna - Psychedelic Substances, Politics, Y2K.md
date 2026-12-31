@@ -888,7 +888,13 @@ Well, I think the word quagmire comes to mind. I also think that Belgrade may be
 Same here.
 
 [01:50:21] Terence McKenna:  
-Choose your fights carefully.
+Choose your-
+
+[01:50:24] Art Bell:  
+Your fights.
+
+[01:50:25] Terence McKenna:  
+Fights carefully.
 
 [01:50:26] Art Bell:  
 Well, I also think that some of the people who make these decisions, these goodwill decisions to go and bomb until there is peace, should be required themselves to do some of the heavy lifting. But they just make the intellectual decisions and spew out the orders to those who must go and do the work.

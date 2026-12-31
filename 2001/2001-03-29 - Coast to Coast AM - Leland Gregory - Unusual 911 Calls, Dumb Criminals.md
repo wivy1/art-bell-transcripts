@@ -2258,10 +2258,16 @@ Well, moments of stress.
 Exactly. Communications breakdown. Like another one was a lady called and the operator said, "911, what's your emergency?" And the woman said, "I heard some shots fired at the brown house on the corner." And the operator said, "Ma'am, do you have an address?" And she said, "No, I'm wearing a blouse and slacks."
 
 [01:13:10] Art Bell:  
-Yeah, well, under stress, really strange things do happen to normal people. No question about it.
+Yeah, well, under stress, really strange things do happen to
 
-[01:13:16] Leland Gregory:  
-Speaking of stress, there was one gentleman called, and the operator said, "911, what's your fire or emergency?" He said, "You've got to help me. My marijuana plants are burning."
+[01:13:13] Leland Gregory:  
+Uh-huh.
+
+[01:13:13] Art Bell:  
+normal people. No question about it.
+
+[01:13:15] Leland Gregory:  
+Well- speaking of stress, there was one gentleman called, and the operator said, "911, what's your fire or emergency?" He said, "You've got to help me. My marijuana plants are burning."
 
 [01:13:30] Art Bell:  
 That must have been America's dumbest criminals.

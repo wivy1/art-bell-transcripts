@@ -355,7 +355,7 @@ More than super consciousness. You can merge with a thought. You don't have to t
 So tonight, it's about, hey guys, the near-death experience is the way to start stabilizing your life. It's a way that you don't have to die or be afraid to go find out what happens, how it works, and if you can start from being dead and move back to where you are right now, you can not only change your life in the course of your life, you can take control of that life and be able to be in a place to help other people who are not as confident or who didn't take the opportunity to go seek this information. I mean, I'm a guy, and I'm no swami or guru or anything, but I've been through three near-death experiences, and each one of them has a uniqueness to it, but it has a commonality to it.
 
 [00:29:21] Art Bell:  
-Well, Dannie, and I've talked to a number of people, interviewed a number of people in recent weeks, who have talked to me about precognition, telekinesis, the various powers that appear to be in all of us, but only turned or, in effect, switched on in some very few of us. Some people believe you can develop these powers if you know how to do it, but in your case, there are some naturals out there who appear to be born with psychic abilities. There's no question about what you can do. I've seen it demonstrated. I'm a believer, and I don't frequently make a statement like that. But apparently, something happened to your brain when you were hit by lightning.
+Well, Dannion, I've talked to a number of people, interviewed a number of people in recent weeks, who have talked to me about precognition, telekinesis, the various powers that appear to be in all of us, but only turned or, in effect, switched on in some very few of us. Some people believe you can develop these powers if you know how to do it, but in your case, there are some naturals out there who appear to be born with psychic abilities. There's no question about what you can do. I've seen it demonstrated. I'm a believer, and I don't frequently make a statement like that. But apparently, something happened to your brain when you were hit by lightning.
 
 [00:30:12] Dannion Brinkley:  
 Absolutely. I never, Art. I'm like you. Remember, I'm like you. I'm a very. I study things, and I'm trying to understand whether people have this ability within them. I have no doubt because when I got struck by lightning, I never heard of it, never thought of it. And I had pretty good instincts about survival and things like that, but not like what I have now and what I've gained and grown and learned about being perspect being perceptive about things.
@@ -514,7 +514,7 @@ I would pull it down the street, and I because you know I have to do my stuff, w
 Basically, once you've died, you can explain to somebody what they are about to go through.
 
 [00:42:50] Dannion Brinkley:  
-To go through and share the joy about what it's about. Having three near-death experiences under really horrendous conditions and a lot of physical and mental anguish and pain, I guess is the only way I've chosen to grow. I mean, you have to hit me that hard. But everything I know about the spiritual nature of us and that we don't die, just like you were there this last time, I pay dearly to know what I'm what I tell people. And I'm not trying to make myself any more important than anybody. But, who?
+To go through and share the joy about what it's about. Having three near-death experiences under really horrendous conditions and a lot of physical and mental anguish and pain, I guess is the only way I've chosen to grow. I mean, you have to hit me that hard. But everything I know about the spiritual nature of us and that we don't die, just like you were there this last time, I pay dearly to know what I'm what I tell people. And I'm not trying to make myself any more important than anybody. But whew!
 
 [00:43:23] Art Bell:  
 Dannion, do you remember? Just before we went. Actually, I have one other question first. Do you have a website address?
@@ -1043,7 +1043,7 @@ It's two months ago.
 Yep.
 
 [01:30:22] Dannion Brinkley:  
-It's not a million years ago. It's two months ago. But here's what was the neatest thing. When I came back into recovery and after recovery, and I looked at all this. You know, I was thinking about okay, is this hallucination? And I'm like everybody else. I'm like you aren't. Regardless, there are things that happen in the brain and chemistry and things that happen. But I've been through so much. I know how to set a standard, so I can watch it. As I'm watching this, I know it's not an hallucination.
+It's not a million years ago. It's two months ago. But here's what was the neatest thing. When I came back into recovery and after recovery, and I looked at all this. You know, I was thinking about okay, is this hallucination? And I'm like everybody else. I'm like you, Art. Regardless, there are things that happen in the brain and chemistry and things that happen. But I've been through so much. I know how to set a standard, so I can watch it. As I'm watching this, I know it's not an hallucination.
 
 And as I come back and I recover, and I'm in the room, I could see a blue and silver light in the room, and then it would turn golden, and it wasn't some great dark color, but I could see it in the room. And I would think about it and look at it from different perspectives because the pain would reduce. And as I would relax and bathe in it each night, as I would bathe in it, I would become aware that there was more than one of me, multidimensional, that there is more than one of me functioning on different levels of consciousness, as actively as I'm functioning here-and I kept trying to figure out how could this happen. The people's prayers are. While I was recovering and going through near-death experiences, and always, you know, having a near-death experience, and then going through what you saw me going through, you get yourself in a world of, you know, it's not a very-it's a wondrous place, but it gets complicated when you're trying to understand your spiritual, emotional self, and what you see with these massive beings of masters and great teachers, and where a host had gathered, and I was there gathering too. It was though from the 22nd, I mean from September 17th at 7:05 p.m. and struck by the lightning to September 17th and 1977, having brain surgery exactly where that lightning in it had entered my head, or just on the opposite side. I had come to the gathering. I had come to where we were looking at it, and I don't feel like I'm anything special in it, but I know that's what it was. And this, the time now is set, and as we look at the 30 years and the things that we were talking about earlier in the prediction, they're setting themselves rapidly.
 
@@ -1051,7 +1051,7 @@ And as I come back and I recover, and I'm in the room, I could see a blue and si
 All right, here's here. Yeah, they're setting themselves rapidly. Your predictions were very dire. I read them earlier.
 
 [01:33:06] Dannion Brinkley:  
-Some of them were pretty good, now aren't?
+Some of them were pretty good now, Art.
 
 [01:33:08] Art Bell:  
 Yeah. Not only have they come true, the majority of them have come true. We're in the end stages, Dannion. Look, you know the book I wrote.
@@ -1350,7 +1350,13 @@ Am I on?
 You're on.
 
 [02:00:42] Caller 1:  
-Yes. Well, thanks for taking my call. Mr.
+Okay.
+
+[02:00:42] Art Bell:  
+Yes.
+
+[02:00:43] Caller 1:  
+Well, thanks for taking my call, Mr. Bell.
 
 [02:00:45] Art Bell:  
 Sorry for that difficulty. Switch in the wrong position here, computer.
@@ -1404,13 +1410,19 @@ As a welcome home, brother.
 But I had a really astonishing experience, and so much of what I didn't have anything quite as dramatic as you, but I did have that life review where I got to feel what everybody I harmed felt, and that was really horrifying. I reached that moment of real despair over that one.
 
 [02:02:21] Dannion Brinkley:  
-Been there, done that, brother, three times in a row.
+Been there, done that, brother,
+
+[02:02:23] Caller 1:  
+Yeah.
+
+[02:02:23] Dannion Brinkley:  
+Three times in a row.
 
 [02:02:24] Caller 1:  
-Wow,
+Wow, I know, there's-
 
 [02:02:25] Dannion Brinkley:  
-I know. There's. I'm getting better though.
+I'm getting better though.
 
 [02:02:27] Caller 1:  
 Right. The fear of death after that was gone, and it was you know freak accident that I not well as we know there are no accidents really.
@@ -1914,10 +1926,16 @@ Oh, thanks, Kathy.
 I bless you for what you do with terminal patients, and God, I just. Are you still working with Doctor Moody?
 
 [02:22:00] Dannion Brinkley:  
-Yeah, we are. Interviewed with him and working with him.
+Yeah, and we-
+
+[02:22:00] Caller 4 (Kathy):  
+I've seen you interviewed with him and working with him.
+
+[02:22:03] Dannion Brinkley:  
+Well, uh-
 
 [02:22:03] Caller 4 (Kathy):  
-Well, our books have meant so much to me as yours.
+His books have meant so much to me as yours have.
 
 [02:22:06] Dannion Brinkley:  
 Well, I talk to Raymond on a regular basis, and you know we explore some things together, and we have differences, opinions of other things, but
@@ -2115,7 +2133,7 @@ It's time for you to become a volunteer now.
 And I have the time.
 
 [02:28:46] Dannion Brinkley:  
-Compassion. You can find the time.
+I mean, that's what compassion- You can find the time.
 
 [02:28:49] Caller 6 (Kathy):  
 I have it.

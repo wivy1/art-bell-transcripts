@@ -797,7 +797,13 @@ There's no question about it. You hit that one on the nose. Hold on, we are at t
 Predicted the Northridge earthquake. Why don't you roll over some of your other hits?
 
 [00:58:42] Sean David Morton:  
-I predicted in the actually that exact same newsletter the Los Angeles and Malibu fires, and I'm actually only starting with I'm only starting with the stuff that's actually printed in the newsletter. I'm not going back to when I predicted and I took prayer groups up to Mount Shasta in October of 1989 when I had written letters to a number of organizations. I didn't have a publication then, but the San Francisco earthquake in 1989 that was October 17th, the Loma Prieta earthquake, the Kobe earthquake, which was a year later. I was in Japan, in Osaka specifically. Also, when I was touring Japan, I also predicted the resignation of Prime Minister Hosokawa when I was there, and he actually that made most of the major newspapers in Japan. The eruption of Montserrat that was a big one. That was at the Whole Life Expo here in Los Angeles, and then again in the newsletter, I hit the fires in Reno, the fires and the floods in Reno, two years in a row. Now all of this is well documented, yeah, one way or the other. It's in the newsletter, and the reason that I the reason I print the newsletter is so that you'll have a record of exactly where it was, when the date was, when it went out to people, so that it's not just some airy-fairy thing like your grandma says. Well, I knew that was going to happen. Sure, sure, sure, which happens so much, or people that you know go back into their books and you know and change predictions or change dates for predictions, et cetera, et cetera. Not that time is not a malleable thing, and not that that things haven't changed. I mean, I think the greatest thing about 1998, and I've been saying this since I started doing this a long time ago, is that we'll finally be able to, well, not completely discount, but at least get over a lot of the stuff that Edgar Cayce was saying about 1998, that the West Coast was going to fall into the ocean and that Colorado was going to be a new seaport, et cetera, et cetera. Edgar Cayce's prophecies and predictions had a validity to them, but I it is my belief, obviously, that the planet that we live on is very much a hologram, is very much something that we all create with the force and the power of our mind, which is what quantum physics is finding out now. And if I did not think that by doing this kind of work that these things could not be changed, you know, I'd be living up in Idaho somewhere with a, you know, in a shack with a gun, and you know, not doing this at all.
+I predicted in the actually that exact same newsletter the Los Angeles and Malibu fires, and I'm actually only starting with I'm only starting with the stuff that's actually printed in the newsletter. I'm not going back to when I predicted and I took prayer groups up to Mount Shasta in October of 1989 when I had written letters to a number of organizations. I didn't have a publication then, but the San Francisco earthquake in 1989 that was October 17th, the Loma Prieta earthquake, the Kobe earthquake, which was a year later. I was in Japan, in Osaka specifically. Also, when I was touring Japan, I also predicted the resignation of Prime Minister Hosokawa when I was there, and he actually that made most of the major newspapers in Japan. The eruption of Montserrat that was a big one. That was at the Whole Life Expo here in Los Angeles, and then again in the newsletter, I hit the fires in Reno, the fires and the floods in Reno, two years in a row. Now all of this is well documented, yeah, one way or the other. It's in the newsletter, and the reason that I the reason I print the newsletter is so that you'll have a record of exactly where it was, when the date was, when it went out to people, so that it's not just some airy-fairy thing like your grandma says. Well, I knew that was going to happen.
+
+[01:00:00] Art Bell:  
+Sure, sure, sure.
+
+[01:00:02] Sean David Morton:  
+And which happens so much, or people that you know go back into their books and you know and change predictions or change dates for predictions, et cetera, et cetera. Not that time is not a malleable thing, and not that that things haven't changed. I mean, I think the greatest thing about 1998, and I've been saying this since I started doing this a long time ago, is that we'll finally be able to, well, not completely discount, but at least get over a lot of the stuff that Edgar Cayce was saying about 1998, that the West Coast was going to fall into the ocean and that Colorado was going to be a new seaport, et cetera, et cetera. Edgar Cayce's prophecies and predictions had a validity to them, but I it is my belief, obviously, that the planet that we live on is very much a hologram, is very much something that we all create with the force and the power of our mind, which is what quantum physics is finding out now. And if I did not think that by doing this kind of work that these things could not be changed, you know, I'd be living up in Idaho somewhere with a, you know, in a shack with a gun, and you know, not doing this at all.
 
 [01:01:08] Art Bell:  
 Writing manifestos.
@@ -833,7 +839,25 @@ Okay.
 According to Webster's dictionary, a prophet is one who utters divinely inspired revelations. That's it. Divinely inspired key phrase.
 
 [01:02:55] Sean David Morton:  
-Well, that's Webster's. That's not exact. That's not the Hebrew definition. That's just the that's the modern English definition of it. The Hebrew definition is actually a singer of righteousness or a teacher of righteousness. And you know, I, for some reason, we got started on this on the show. Maybe I should just call myself something a lot less threatening, like a futurist. But you know, obviously, it just makes everybody insane and everybody crazy. I think Gordon-Michael Scallion calls himself that. Yeah, that would be probably easier. It would probably easier to just say I'm I am an Earth sensitive, who you know, and I'd also like to. I mean, early on the show, because I'll be mentioning him throughout the show. The group of people that come together, that sort of focus around the newsletter. You know, Robert Egan, my Nostradamus scholar. You know, who we jokingly call Nostrababus. You know, Robert's had some very bad health problems this year. He's had some gout. He's had some very high medical bills. He's had a heart attack, but you know he just keeps plowing through because he's so dedicated to the work. You know, I want to talk about Stacy Dean, who is a wonderful astrologer who lives in Las Vegas. I want to talk about Serena Wright, who's another astrologer that works with us. But you know, I want to...
+Well, that's Webster's. That's not exact. That's not the Hebrew definition. That's just the that's the modern English definition of it. The Hebrew definition is actually a singer of righteousness or a teacher of righteousness. And you know, I, for some reason, we got started on this on the show. Maybe I should just call myself something a lot less threatening, like a futurist. But you know, obviously, it just makes everybody insane and everybody crazy about-
+
+[01:03:17] Art Bell:  
+I think Gordon-Michael Scallion calls himself that.
+
+[01:03:19] Sean David Morton:  
+Yeah, that would be-
+
+[01:03:20] Art Bell:  
+Futurist.
+
+[01:03:20] Sean David Morton:  
+Probably easier. It would probably easier to just say I'm I am an Earth sensitive, who you know, and I'd also like to-
+
+[01:03:27] Art Bell:  
+Yeah.
+
+[01:03:27] Sean David Morton:  
+I mean, early on the show, because I'll be mentioning him throughout the show. The group of people that come together, that sort of focus around the newsletter. You know, Robert Egan, my Nostradamus scholar. You know, who we jokingly call Nostrababus. You know, Robert's had some very bad health problems this year. He's had some gout. He's had some very high medical bills. He's had a heart attack, but you know he just keeps plowing through because he's so dedicated to the work. You know, I want to talk about Stacy Dean, who is a wonderful astrologer who lives in Las Vegas. I want to talk about Serena Wright, who's another astrologer that works with us. But you know, I want to...
 
 [01:04:04] Art Bell:  
 So these are all people who contribute?
@@ -875,7 +899,13 @@ And because of the fact that even quantum physics is now telling us that the obs
 Correct.
 
 [01:08:05] Sean David Morton:  
-That in fact we live in a holographic universe where thought is the thing. That thoughts are things. That that is that if you change the mind, you change everything else. That comes from that. Everything else is just a shadow, of that universal spiritual soul reality. And if you can change that, you can change the timeline. I you know I can tell you that there's a timeline, where you know the government was shattering and there was all sorts of a lot of major changes going on that didn't happen. I think because a lot of people got angry in 1994 and voted a lot of people out and changed certain aspects of the government and you know so a lot of things that were going to occur are now have been softened have been lessened. The greatest example of this would be for example, Jose Arguelles. Jose Arguelles wrote a book called The Mayan Factor in the 1980s. He said that if 144,000 people could get together on August 16th, 17th, and 18th of 1987, which was the Harmonic Convergence, that all of the Mayan prophecies would be pulled down by a factor of 10. That they would still occur, but they would not be anywhere near as severe. And of course, millions of people got together for the Harmonic Convergence and prayed for each other and came together in love and grace and joy, and all these incredible things happened. And I literally think that the timeline changed in '87. It changed again in '93 when we had when I was the only person out here in California, it seemed, that was saying, "Look, California is not going to drop into the ocean. We're going to have a big quake very late '93, early part of '94. Everything's going to be okay." I mean, I had friends literally moving out of town, moving to New Mexico, moving to Colorado, moving to Nevada, and I said, "Look, I'm still here. Everything's going to be fine. I live right on top of this. I'm sensitive to the phenomenons. Matter of fact, I'm. I was getting a major headache in my eye here working on the maps tonight. But that's the you know that's the gist of it. If I didn't think it could be changed, the best news that we could hear is that mankind's future and destiny is now in its own hands. The worst news we can hear is that mankind's future and destiny is now in his own hands. Yeah, that's the good and the bad stuff. And actually, there were just two other ones that I wanted to mention because you once again had something to do with this.
+That in fact we live in a holographic universe where thought is the thing. That thoughts are things. That that is that if you change the mind, you change everything else. That comes from that. Everything else is just a shadow, of that universal spiritual soul reality. And if you can change that, you can change the timeline. I you know I can tell you that there's a timeline, where you know the government was shattering and there was all sorts of a lot of major changes going on that didn't happen. I think because a lot of people got angry in 1994 and voted a lot of people out and changed certain aspects of the government and you know so a lot of things that were going to occur are now have been softened have been lessened. The greatest example of this would be for example, Jose Arguelles. Jose Arguelles wrote a book called The Mayan Factor in the 1980s. He said that if 144,000 people could get together on August 16th, 17th, and 18th of 1987, which was the Harmonic Convergence, that all of the Mayan prophecies would be pulled down by a factor of 10. That they would still occur, but they would not be anywhere near as severe. And of course, millions of people got together for the Harmonic Convergence and prayed for each other and came together in love and grace and joy, and all these incredible things happened. And I literally think that the timeline changed in '87. It changed again in '93 when we had when I was the only person out here in California, it seemed, that was saying, "Look, California is not going to drop into the ocean. We're going to have a big quake very late '93, early part of '94. Everything's going to be okay." I mean, I had friends literally moving out of town, moving to New Mexico, moving to Colorado, moving to Nevada, and I said, "Look, I'm still here. Everything's going to be fine. I live right on top of this. I'm sensitive to the phenomenons. Matter of fact, I'm. I was getting a major headache in my eye here working on the maps tonight. But that's the you know that's the gist of it. If I didn't think it could be changed, the best news that we could hear is that mankind's future and destiny is now in its own hands. The worst news we can hear is that mankind's future and destiny is now in his own hands. So-
+
+[01:10:10] Art Bell:  
+Yeah.
+
+[01:10:11] Sean David Morton:  
+That's the good and the bad stuff. And actually, there were just two other ones that I wanted to mention because you once again had something to do with this.
 
 [01:10:17] Art Bell:  
 All right.
@@ -2123,13 +2153,31 @@ Oh yes.
 We're all using some new computer systems. Part of them were done by TRW, and the other ones were done by Morton Thiokol and the computer systems were defective that they were putting in these planes, and they didn't want to admit they'd basically been ripped off by a contractor, which is why we had a series of what almost 20 of these planes. The only thing that was similar about them was this particular computer part that was defective that was placed in them. At the same time, there's a lot of beam weaponry stuff that's going on. Whether or not it's the actual weather modification that is either space based or possibly lunar based, but I'm telling you, this whole next year, especially the first four months of the year, you are going to see the biggest air disasters and air crashes ever. It's just as a matter of fact that what I was touching on a little bit is that the air disasters and air terrorism is going to get so bad that there's actually going to be a federal agency that's going to be established just to control the movement of people, and it's going to have a you know it's going to restrict the movement a movement of people, and it's going to be this next year you're going to see people get so fed up with the airlines and what's going on with not only them going bankrupt but the restrictions on the airlines that they're going to start resorting to buses and cars and trains anything so they don't have to fly a plane because the aeronautic infrastructure of the United States is crumbling. And when I talk about that terrorism as well, that I mean an open possibility of this is that a gang or some sort of organized crime cartel or some terrorist organization gets their hands on a couple of parakeet or Stinger missiles, and you know with a case of those things you could basically hold the entire aeronautic infrastructure of the United States hostage virtually indefinitely.
 
 [02:52:44] Art Bell:  
-There is a report that 100 suitcase nukes are missing. When do you see the first nuclear device used in anger? Well, let me rephrase that.
+There is a report that 100 suitcase nukes are missing. When do you see the first nuclear device used in anger?
+
+[02:52:53] Sean David Morton:  
+Um-
+
+[02:52:54] Art Bell:  
+Well, let me-
+
+[02:52:55] Sean David Morton:  
+Not for-
+
+[02:52:55] Art Bell:  
+Let me rephrase that.
 
 [02:52:56] Sean David Morton:  
-That's a long way off. The next, a long way off.
+That's a long way off.
+
+[02:52:57] Art Bell:  
+The next, the next. A long way off. Good.
+
+[02:52:59] Sean David Morton:  
+Yeah.
 
 [02:52:59] Art Bell:  
-Good. All right, east of the Rockies, you're on the air, Sean David Morton. Hi.
+All right, east of the Rockies, you're on the air with Sean David Morton. Hi.
 
 [02:53:03] Caller 15 (Al):  
 Oh, hello.
@@ -2267,10 +2315,10 @@ The reason,
 As far as the Oslo peace accords go, I mean, you know, they'll the peace should last until the year 2000.
 
 [02:58:58] Caller 18:  
-The reason I'm worried.
+And the reason I'm worried-
 
-[02:58:59] Sean David Morton:  
-Hypothetically,
+[02:58:58] Sean David Morton:  
+Technically, hypothetically.
 
 [02:59:00] Caller 18:  
 The reason I'm more worried now because since now the Arabs are making peace with Iran, you know, and all those countries are going to go against Israel.

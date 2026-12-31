@@ -404,19 +404,19 @@ Well, you've got to admit this is an incredible situation. However, you look at 
 Okay,
 
 [00:21:47] Art Bell:  
-You're NASA guy. All right, I'm Joe Blow from the Washington Post, sir, and I'd like to ask if this doesn't possibly mean that we are Martian descendants. You know, I'd be a Richard C. Hoagland informed a questioner.
+You're NASA guy. All right, I'm Joe Blow from the Washington Post, sir, and I'd like to ask if this doesn't possibly mean that we are Martian descendants. You know, I'd be a Richard Hoagland-informed questioner.
 
 [00:22:03] Richard C. Hoagland:  
-Oh, that's way
+Oh, that's way too speculative.
 
 [00:22:04] Art Bell:  
-Too speculative, and and that's how you'd answer-way too speculative. Oh,
+Quisling. And that's how you'd answer? Way too speculative?
 
 [00:22:08] Richard C. Hoagland:  
-Of course. I mean, we don't even know there's life on Mars. All right,
+Oh, of course. I mean, we don't even know there's life on Mars. All-
 
 [00:22:11] Art Bell:  
-All right. Then let's try the easier one, sir. Does this mean life is likely on Mars now or then?
+All right, all right. Then let's try the easier one, sir. Does this mean life is likely on Mars now or then?
 
 [00:22:19] Richard C. Hoagland:  
 It increases the probability. That's why we have a very comprehensive program.
@@ -1414,13 +1414,13 @@ Well, there are people who would make that decision, who would have information 
 Well, I would not be part of that, and I think it would be foolhardy and self-inflicting, really, because there's no way to use a nuclear weapon on this planet that makes any sense even militarily anymore because of the fallout, you know, we learned it. You know, the American we killed more Americans with nuclear weapons than the Soviets ever did. We blew up several hundred bombs in Nevada, a number more in the South Pacific, and the fallout was all on us. And the Soviets, of course, did the same thing to their own people.
 
 [01:12:18] Art Bell:  
-Oh
+Oh yes.
 
 [01:12:18] Harvey Wasserman:  
-Yes, at Semipalatinsk and the other test areas.
+At Semipalatinsk and the other test areas.
 
 [01:12:21] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:12:23] Harvey Wasserman:  
 We need to learn from that. That you know, there are limits to what this planet can take and to what we as human beings can withstand.
@@ -1561,10 +1561,16 @@ Absolutely. I mean, you have to. This is hard to envision. You know, we can't. S
 Right?
 
 [01:24:25] Harvey Wasserman:  
-You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you know slows down neutrons, and so boron is mixed in with the liquid that's in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential containing the.
+You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you know slows down neutrons, and so boron is mixed in with the liquid that's in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential, containing the reactor.
 
 [01:24:52] Art Bell:  
-And you're telling me it got to within three. It went through 6 inches of this stuff.
+And you're telling me it got to within three-
+
+[01:24:54] Harvey Wasserman:  
+Three-eighths.
+
+[01:24:54] Art Bell:  
+It went through 6 inches of this stuff?
 
 [01:24:57] Harvey Wasserman:  
 Yes.
@@ -1573,7 +1579,7 @@ Yes.
 Oh my God.
 
 [01:24:58] Harvey Wasserman:  
-And I'm not making. I can't make that up, or I could not make that up and get away with it. They three eighths of an inch. It was buckled. It was, you know, hey, we were awful close, and Al Qaeda could not had that gone, Al Qaeda could not have done a better job of wiping out the Great Lakes than the Davis-Besse nuclear plant on its own steam there, and so that's why you know we're saying look, nuclear power, if it ever had come to fruition, is obsolete. It's expensive. It doesn't work. It's dangerous. It's a ticking time bomb for terrorists. The fastest growing source of new electricity in the world today is wind power. Has been for a number of years. It's safe, clean, cheap, reliable. Here, now available. It's a ten billion dollar.
+And I'm not making- I can't make that up, Art. I could not make that up and get away with it. They three eighths of an inch. It was buckled. It was, you know, hey, we were awful close, and Al Qaeda could not had that gone, Al Qaeda could not have done a better job of wiping out the Great Lakes than the Davis-Besse nuclear plant on its own steam there, and so that's why you know we're saying look, nuclear power, if it ever had come to fruition, is obsolete. It's expensive. It doesn't work. It's dangerous. It's a ticking time bomb for terrorists. The fastest growing source of new electricity in the world today is wind power. Has been for a number of years. It's safe, clean, cheap, reliable. Here, now available. It's a ten billion dollar.
 
 [01:25:42] Art Bell:  
 Oh, by the way, hey, I saw this giant article in the other room. I'll have to go grab it up. That was sent to me by a fellow ham operator about these incredible, gigantic wind generators that they're putting up on the coast of Great Britain.
@@ -1831,13 +1837,13 @@ No, you you you. Really, we're in a huge transition here.
 Even if it's quadrupling every year, still it's got. When you talk about economies, the oil economy, it's got a long way to go, Harvey.
 
 [01:38:47] Harvey Wasserman:  
-It does, but you have to remember also that there are political dimensions to this, and we are not going to continue to be dependent on the Middle East politically. We can't sustain it militarily. It's extremely expensive, and you wind up with situations, you know, with crazy people flying airplanes into World Trade Centers. I mean, we're not going to have the political. Well, we're
+It does, but you have to remember also that there are political dimensions to this, and we are not going to continue to be dependent on the Middle East politically. We can't sustain it militarily. It's extremely expensive, and you wind up with situations, you know, with crazy people flying airplanes into World Trade Centers. I mean, we're not going to have the political-
 
-[01:39:10] Art Bell:  
-We're kissing the butts of the Saudis who hate our guts right now.
+[01:39:09] Art Bell:  
+Well, we're kissing the butts of the Saudis who hate our guts right now.
 
 [01:39:13] Harvey Wasserman:  
-That's correct,
+That's correct. And so-
 
 [01:39:13] Art Bell:  
 Basically to keep getting oil.
@@ -2415,11 +2421,11 @@ See now, here's one thing. Here's one thing where you're going to be
 [02:09:46] Art Bell:  
 Caller. Caller, he's probably right about that. In other words, I'll bet too that you don't see another nuclear plant built.
 
-[02:09:54] Caller 1 (Brian):  
-Well, why do you think so much money is being put into plant life extensions? Well, that's why.
+[02:09:55] Caller 1 (Brian):  
+Well, why do you think so much money is being put into plant life extensions? It's-
 
 [02:10:00] Harvey Wasserman:  
-That's because they know no one's going to build any new ones.
+Well, that's why. That's because they know no one's going to build any new ones.
 
 [02:10:02] Caller 1 (Brian):  
 Yeah, and it's cheaper. And when you claim that plant is too expensive, when you claim nuclear is too expensive, it's because people like you have made us jump through ridiculous hoops.
@@ -2593,10 +2599,10 @@ Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you
 Right. It was March 28th.
 
 [02:22:40] Caller 3:  
-Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50-mile radius? How many years until they see? Well,
+Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50-mile radius? How many years until they see-
 
 [02:22:50] Harvey Wasserman:  
-See, that's the. I'm glad you asked it because that's the problem of calculating the impact of radiation. Now, if a child is in, if you have an embryo, and the mother ingests some radiation or is exposed to rays or gamma or X-rays, the effect can be instantaneous, leading to spontaneous abortion, stillbirth, and so on. If the person is good in good health and they get a small dose, they may never be affected. If they're in vulnerable health and get a substantial dose, and depending on what you know, strontium will go one place, cesium another, iodine another. You know, there's tremendous random effects that are unpredictable. You can have well, leukemia is notorious for coming up quickly, and within a year or two, you can have leukemia surfaced. Hard tumors generally take longer. And you know, but there's so much we don't know about the effects of radiation and the health, but it really has a lot to do with age, a lot to do with your state of health, and exactly what hits you when and where. But like I say, in an adult, even leukemia can come in a year or two, and the heart can take 20.
+Well, see, that's the- I'm glad you asked it because that's the problem of calculating the impact of radiation. Now, if a child is in, if you have an embryo, and the mother ingests some radiation or is exposed to rays or gamma or X-rays, the effect can be instantaneous, leading to spontaneous abortion, stillbirth, and so on. If the person is good in good health and they get a small dose, they may never be affected. If they're in vulnerable health and get a substantial dose, and depending on what you know, strontium will go one place, cesium another, iodine another. You know, there's tremendous random effects that are unpredictable. You can have well, leukemia is notorious for coming up quickly, and within a year or two, you can have leukemia surfaced. Hard tumors generally take longer. And you know, but there's so much we don't know about the effects of radiation and the health, but it really has a lot to do with age, a lot to do with your state of health, and exactly what hits you when and where. But like I say, in an adult, even leukemia can come in a year or two, and the heart can take 20.
 
 [02:24:00] Art Bell:  
 Yeah, it's pretty quick. You know, Harvey, it's a funny thing, but I'm-I'll be 58 next month, and when I was in school, you know, it was duck and cover time, and we all contemplated the possibility of nuclear exchange with Russia and Armageddon, the real end of the world, nuclear winter, and all the rest of it. We thought about that a lot because it was a real possibility, and then it went away for a while, and now it's back again.
@@ -2620,13 +2626,13 @@ But what we do have is something somewhat well. It is more insidious in a way be
 Well, correct.
 
 [02:25:10] Harvey Wasserman:  
-And so, but now we have you know people flying airplanes into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And and and you're framing it very
+And so, but now we have you know people flying airplanes into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And suicide bombers-
 
 [02:25:23] Art Bell:  
-Well, yes. So that's what I mean. In a way, it's back.
+You're framing it very well, yes. So that's what I mean. In a way, it's back.
 
 [02:25:25] Harvey Wasserman:  
-It is back in a way. I mean, we're not going to have the ICBMs flying against New York and Moscow, but we're having another form of insanity that is seems to be more likely to happen. I mean, I personally never believed that there would be a nuclear war, and many other people didn't believe it either. But now, because I believed ultimately that the U.S. and the Soviet Union would be rational, but we don't have that luxury anymore. We don't have rational people out there playing these games and making these threats, and so it becomes a more, in many ways, a more stable situation.
+It is back in a way. I mean, we're not going to have the ICBMs flying against New York and Moscow, but we're having another form of insanity that is seems to be more likely to happen. I mean, I personally never believed that there would be a nuclear war, and many other people didn't believe it either. But now, because I believed ultimately that the U.S. and the Soviet Union would be rational, but we don't have that luxury anymore. We don't have rational people out there playing these games and making these threats, and so it becomes a more, in many ways, a less stable situation.
 
 [02:25:56] Art Bell:  
 Well, and also the difference is that in those days, as you point out, wrong as we thought they were, they were rational and not suicidal in the Soviet Union, and that carried us through. But now we've got again. Let me come back to it. People like Saddam Hussein, and we all know the UN inspectors were kicked out, so they could, as quickly as possible, build biological and nuclear weapons to kill us, Harvey. That's going on in Iraq right now. We all know damn well it's going on. Yeah,
@@ -2643,13 +2649,19 @@ No, we're not going to. I have no. I don't have an answer, and there are no easy
 [02:27:06] Art Bell:  
 Uh huh. All right, let's move on. West of the Rockies, you're on the air with Harvey Wasserman. Hello.
 
-[02:27:12] Caller 4:  
-Yeah. Hello. God bless Harvey Wasserman, and God bless Art Bell too. Thank you. Hey,
+[02:27:13] Caller 4 (Robert):  
+Yeah. Hello. God bless Harvey Wasserman, and God bless Art Bell too.
 
-[02:27:17] Harvey Wasserman:  
-We'll both thank you.
+[02:27:17] Art Bell:  
+Thank you.
 
-[02:27:20] Caller 4:  
+[02:27:18] Caller 4 (Robert):  
+This is Robert.
+
+[02:27:18] Harvey Wasserman:  
+Hey, well, we'll both thank you.
+
+[02:27:21] Caller 4 (Robert):  
 From Northern Cal. Yeah. What's the deal with using neutron bombs? I heard that neutron bombs didn't have any radioactive fallout. Is that true, Harvey?
 
 [02:27:32] Harvey Wasserman:  
@@ -2700,7 +2712,7 @@ Yeah, right. Well, the problem is the fallout goes over the radar and comes ever
 [02:28:50] Art Bell:  
 Yeah. All right. Anything else, caller?
 
-[02:28:52] Caller 4:  
+[02:28:52] Caller 4 (Robert):  
 I guess that's it. Thank you very much.
 
 [02:28:54] Harvey Wasserman:  
@@ -2864,10 +2876,10 @@ This this will do Solar Business at `aol.com`.
 And I will send you back my article, and I'll tell you how to get my little book, The Last Energy War, and we'll have a conversation.
 
 [02:39:17] Art Bell:  
-Well, tell me now how to get your book. Well,
+Well, tell me now how to get your book.
 
 [02:39:19] Harvey Wasserman:  
-Actually, they should write people who want my book, The Last Energy War. It's only 6 bucks. It's about utility deregulation. Can write me at Solar Business at dot com, and I will I'll tell you how I'll write you back, and if you got a credit card or want to send me a check, that'd be great. And it's only 6 bucks, and it's a good little book on.
+Well, actually, they should write- People who want my book, The Last Energy War (it's only 6 bucks, it's about utility deregulation) can write me at Solar Business at AOL dot com, and I will I'll tell you how I'll write you back, and if you got a credit card or want to send me a check, that'd be great. And it's only 6 bucks, and it's a good little book on.
 
 [02:39:37] Art Bell:  
 So you're distributing this yourself?

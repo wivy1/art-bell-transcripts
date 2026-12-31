@@ -575,10 +575,16 @@ Does it seem somewhat neglectful to you, Doctor, that nobody asks these question
 Well, I think like a lot of the other press people there, it was kind of, if I could hear the tittering that was going on, it seemed to be a ludicrous response from the media. That was my feel, and I thought that was one of the saddest comparisons. I remember clearly in 1947 when General Ramey explained what the what's now called the coverup, the disinformation explanation, that we all accepted it as gospel. I had, you know, just been in the Air Corps, and when a general said something, we saluted and said, "Aye aye, sir." There was no question about at all. Here was a West Pointer, a man of high integrity, and there was no question, not from the press at all as to are you sure or anything like that. Now-
 
 [01:10:29] Jaime Shandera:  
-Bond, clarify, though. He didn't say that in that office that day, did he? When you were
+Bond, clarify, though. He didn't say that in that office that day, did he? When you were taking the-
 
 [01:10:34] J. Bond Johnson:  
-No, no, that was but that's what you read the day when he had the next day, right? Within a couple of hours or so, he went on the radio and made that announcement. And when that happened, the next morning, the paper came out and it picked up that story that the general had made this explanation. And as far as I know, there was no discussion around the city room or among my peers at all as to any follow-up. In other words, once it was spoken, that was it, and we went on to the next story. Now compare that today, how if a general says something, the next day they tear it apart, and it just fuels the fire now. And I think that's one of the things that's sad to me is the erosion of integrity in the government.
+No, no, that was- but the next day, when-
+
+[01:10:36] Jaime Shandera:  
+That's what you read that he had the next day, right?
+
+[01:10:39] J. Bond Johnson:  
+Within a couple of hours or so, he went on the radio and made that announcement. And when that happened, the next morning, the paper came out and it picked up that story that the general had made this explanation. And as far as I know, there was no discussion around the city room or among my peers at all as to any follow-up. In other words, once it was spoken, that was it, and we went on to the next story. Now compare that today, how if a general says something, the next day they tear it apart, and it just fuels the fire now. And I think that's one of the things that's sad to me is the erosion of integrity in the government.
 
 [01:11:26] Art Bell:  
 Well, we all agree with you there. So you took these photographs. I take it you? They'd fell farewell to the general and headed back to your to the Fort Worth Star.
@@ -1151,7 +1157,7 @@ Well, you know, Charles Moore, who was involved in the mogul balloon projects, w
 Where were these balloons to be launched from?
 
 [01:55:20] Jaime Shandera:  
-I think it was coming out of White Sands.
+I think they were coming out of White Sands.
 
 [01:55:21] Art Bell:  
 White Sands.
@@ -1961,7 +1967,7 @@ Yes, this is Nick in Sarasota, Florida.
 Hi.
 
 [02:48:46] Caller 7 (Nick):  
-Actually, Art, I'm a degree engineer myself and also a ham radio operator. But I find this conversation most interesting. I'm most impressed with how thoroughly your guest has investigated this situation. No, this is the kind of investigative reporting I like to hear. Thank you. My question is, you stated that the bodies that were found a week later and they were somewhat decayed. Are you saying that the people who are reporting they saw live aliens there are wrong?
+Actually, Art, I'm a degreed engineer myself and also a ham radio operator. But I find this conversation most interesting. I'm most impressed with how thoroughly your guest has investigated this situation. No, this is the kind of investigative reporting I like to hear. Thank you. My question is, you stated that the bodies that were found a week later and they were somewhat decayed. Are you saying that the people who are reporting they saw live aliens there are wrong?
 
 [02:49:10] Art Bell:  
 Okay, that's good. Good question. Six days later, to be specific, if memory serves, the bodies in the craft were located. Was there, to the best of your knowledge, Jaime, anything alive?
@@ -2003,7 +2009,7 @@ Yeah. Sure. First of all, if you accept the premise for a moment that a control 
 You can't buy it. All right. What about the all famous or infamous alien autopsy? What do you make of that?
 
 [02:51:39] Jaime Shandera:  
-Well, first of all, you know, I started in business back in around 1964, and I was shooting film on were those three minutes, the 100-foot rolls, and so forth.
+Well, first of all, you know, I started in the business back in around 1964, and I was shooting film on cameras that were those three minutes, the 100-foot rolls, and so forth.
 
 [02:51:48] Art Bell:  
 Yes.

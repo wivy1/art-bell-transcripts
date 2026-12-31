@@ -242,10 +242,10 @@ You're absolutely right.
 But so if they had taken this picture of this mesa yesterday or the day before, and it had shown nothing, it was just a hole, I would not have been fazed in the slightest because you can't undo the mathematical matrix in which this thing is embedded. It was Sir Arthur Eddington who, in the early part of this century, said to his fellow British astronomers, he said, "Gentlemen, you do not have a science unless you can express it in mathematics." And what we now have over the last 20 years is a succeeding cascade of rigorous mathematics that demonstrate that whoever did this there on Mars knew an extraordinary amount of geometry, math, and science that we are only beginning to rediscover. And we have extrapolated those numbers, that math model, to the whole solar system. That's the basis of my hyperdimensional physics conversations. We found planets and the sun doing things according to the mathematics we've uncovered at Cydonia. So, to me, at one level, the face is irrelevant to the discussion and has been for probably the last eight or nine years since I did my thing at the UN. Notwithstanding that it's not irrelevant, what I was expecting when we got this new image was not that we would quote confirm there's life on Mars because they already know there was life. Okay? I was looking for what does it mean? What do the guys who did this, if we can peer back through the eons of erosion that have attacked this thing to where I'm astonished that there is as much of it left as there is. What were they trying to say? What was this monumental work of art, on the scale of a mile and a half tall and a mile wide and almost 1,000 feet high? What was so important that they had to do this? And we have had intimations over the last several years, over the last nine years. And as Kynthia worked with her models over and over again, I mean, she was a skeptic. Art, Kynthia, tell them how hard I had to work to get you to finally realize from your own efforts what you were dealing with. Kynthia,
 
 [00:26:14] Kynthia:  
-Oh, you know what convinced me was sculpting this over and over again, Art. First of all, you know how a forensic science artist works, where they reconstruct something. Well, as I sculpted this over and over again, it was very clear to me that there is a basic structure. First of all, the plateau that the face sits on is symmetrical. However, when you look at the structure of the two sides, and you look at the like if you were let's say the skeleton or the skull shape, you begin to notice certain things. And I want to back up here for a moment because Richard was talking about that the face is one unit in a complex, in a larger complex. Now, when you look at any complete work, each unit reflects the whole. And when you look at Cydonia, the city overall, it's not a symmetrical city. None of the structures are symmetrical. We are looking at a culture that is highly sophisticated, and the geometry that's inherent in it is not just put out there in a very simplistic symmetrical way. There is nothing in Cydonia is symmetrical. Why would we imagine that the face itself would be symmetrical? That is where everybody is tripping up. They're going and they're looking at this new image and they're saying, "Oh, it's not symmetrical. Ah, it's not a face." However, if you look at each half, then you see a different story.
+Oh, you know what convinced me was sculpting this over and over again, Art. First of all, you know how a forensic science artist works, where they reconstruct something. Well, as I sculpted this over and over again, it was very clear to me that there is a basic structure. First of all, the plateau that the face sits on is symmetrical. However, when you look at the structure of the two sides, and you look at the like if you were let's say the skeleton or the skull shape, you begin to notice certain things. And I want to back up here for a moment because Richard was talking about that the face is one unit in a complex, in a larger complex. Now, when you look at any complete work, each unit reflects the whole. And when you look at Cydonia, the city overall, it's not a symmetrical city. None of the structures are symmetrical. We are looking at a culture that is highly sophisticated, and the geometry that's inherent in it is not just put out there in a very simplistic symmetrical way. There is nothing in Cydonia is symmetrical. Why would we imagine that the face itself would be symmetrical? That is where everybody is tripping up. They're going and they're looking at this new image and they're saying, "Oh, it's not symmetrical. Ah, it's not a face." However, if you look at each half, then you see a different story. And-
 
 [00:28:06] Art Bell:  
-And what do you see?
+What do you see?
 
 [00:28:08] Kynthia:  
 Well, here if you go to my homepage, I've just put up in not in the fanciest terms, but a link to an article called "Two-faced," and there you will see Mayan art, which is actually a two faces right at the top there of that page. If you hit the link that says "Two-faced" on my page, it will take you to a page called Two Face, and I'm going to describe this for the people who can't see it on the web. This is Mayan sculpture heads, which was it was a when they would depict a head, it was of royalty, it was something important, and these this sculpture is actually, in fact, there are two of them there. It's actually split right down the center. On one side is one side of a face, very different than the other side.
@@ -1088,7 +1088,13 @@ So they're not taking their cue from us.
 Right, obviously.
 
 [01:11:08] Richard C. Hoagland:  
-If this is mandated, if we are going to Mars, boys and girls, all right, then at some point, as I said the other night, you got to get pregnant. You got to put this data out there. You have to let the debate rage, the war rage as it's doing. The NASA detractors, you know, get their best shot. Oh, it's all just the mesa, boys and girls. Go home. Go away. Nothing here. All right. And then the political structure will step in with the next data point. There's going to be another shoe dropping. All right. I was told, and I unfortunately cannot reveal who it was that specifically ordered this face image to be taken and posted.
+If this is mandated, if we are going to Mars, boys and girls, all right, then at some point, as I said the other night, you got to get pregnant. You got to put this data out there. You have to let the debate rage, the war rage as it's doing. The NASA detractors, you know, get their best shot. Oh, it's all just the mesa, boys and girls. Go home. Go away. Nothing here. All right. And then the political structure will step in with the next data point. There's going to be another shoe dropping. All right. I was told, and I unfortunately cannot reveal who it was that specifically ordered this face image to be taken-
+
+[01:11:43] Art Bell:  
+Mm-hmm.
+
+[01:11:44] Richard C. Hoagland:  
+And posted.
 
 [01:11:44] Art Bell:  
 Yes.
@@ -1097,7 +1103,19 @@ Yes.
 But I'm telling you, it's damn high in this U.S. government.
 
 [01:11:50] Art Bell:  
-Well, damn high. You know, whoever look, whoever it is, thank you. We've got the photo.
+Well-
+
+[01:11:50] Richard C. Hoagland:  
+Damn high.
+
+[01:11:51] Art Bell:  
+You know, whoever-
+
+[01:11:51] Richard C. Hoagland:  
+And it was not in NASA.
+
+[01:11:52] Art Bell:  
+Look, whoever it is, thank you. We've got the photo. That's-
 
 [01:11:56] Richard C. Hoagland:  
 Those are the people we should be thanking tonight, not NASA.

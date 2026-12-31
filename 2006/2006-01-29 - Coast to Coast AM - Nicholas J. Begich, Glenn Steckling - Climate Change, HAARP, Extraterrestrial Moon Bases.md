@@ -233,7 +233,7 @@ Do you believe that a pole shift would be the end of life down to the cellular l
 You know, I don't think so because we know we've had them every 750,000 years, and so you can look at the geologic record and you can see, you know, changes, but not total, you know, total starting over.
 
 [00:24:37] Art Bell:  
-But a real bad day for the pole.
+But a real bad day for the pla-
 
 [00:24:38] Nicholas J. Begich:  
 Yeah, a real bad day for everyone. You know, the thing about all of this too is this: we don't know when exactly that is, and certainly we're in the frame of time where it can occur, given the geologic record, full reversal. But we absolutely know there's a pole shift taking place at an accelerating rate, and there's no disputing it. The science proves it. The implications of that, you know, everyone wants to argue about. It's like arguing climate change.
@@ -1095,7 +1095,13 @@ It tends to attract the fringe element, and that's enough for the rest of the pe
 Correct.
 
 [01:41:21] Art Bell:  
-However, I've seen something myself, Glenn. Completely inexplicable. Actually, I've seen something twice, and so many humans have had that experience. So many.
+However, I've seen something myself, Glenn. Completely inexplicable. Actually, I've seen something twice.
+
+[01:41:27] Glenn Steckling:  
+Mm-hmm.
+
+[01:41:28] Art Bell:  
+And so many humans have had that experience. So many.
 
 [01:41:32] Glenn Steckling:  
 Yes.
@@ -1128,10 +1134,16 @@ They did, and they did it again in '65.
 And there are photographs of all that.
 
 [01:44:10] Glenn Steckling:  
-Absolutely, we have photographs.
+Absolutely.
+
+[01:44:10] Art Bell:  
+We have photographs.
+
+[01:44:11] Glenn Steckling:  
+So-
 
 [01:44:11] Art Bell:  
-It's a damned thing. We just don't.
+It's the damnedest thing. We just don't-
 
 [01:44:14] Glenn Steckling:  
 So if our officials are not going to relay the information, then what do you do? You go amongst the people, and we do that normally too. If we talk to a government and we find that government doesn't want to embrace our freedoms and democratic ideals, we go to the people and hope that it works in through the back door.
@@ -1230,12 +1242,18 @@ Well, I've been doing this quite a long time, and actually, the question and ans
 All right. Well, in a moment, you'll have a chance to do exactly that. I am not an astronomer, so I can't answer this question. But maybe Glenn can. And Glenn, what I'm curious about is Earth-based telescopes. Now, I understand that our government could conceivably control, for example, what man saw while he was on the moon. Our government could conceivably, certainly, control what our probes and satellites have shown, because that's their territory. But you know, there's a lot of telescopes, Earth-based telescopes at universities and learning centers, and observatories around the world. And what I'm asking you is, some of them are very powerful. Are they powerful enough to see things on the moon, which is relatively close, that would give up the ball game?
 
 [01:56:43] Glenn Steckling:  
-I believe absolutely so. I mean, on good seeing conditions, with a 12 and a half inch reflector, or a machine that's even a little bit larger, or depending on the model refractor that you have, watching the moon and recording it. I have a very good friend in Phoenix, a gentleman by the name of Allen. He was a witness to one of these UFOs touching down on the Adamski property, and he may be one of your callers. But he has a very sophisticated telescope system that's hooked up through video through the television, and he watches and photographs it quite diligently. And he has some extremely interesting.
+I believe absolutely so. I mean, on good seeing conditions, with a 12 and a half inch reflector, or a machine that's even a little bit larger, or depending on the model refractor that you have, watching the moon and recording it. I have a very good friend in Phoenix, a gentleman by the name of Allen. He was a witness to one of these UFOs touching down on the Adamski property, and he may be one of your callers. But he has a very sophisticated telescope system that's hooked up through video through the television, and he watches and photographs it quite diligently. And he has some extremely interesting photographs.
 
 [01:57:17] Art Bell:  
-Well, if guys with 12-inch telescopes can do it, then what about the University of Hawaii, where they have a telescope that'll knock your socks right off? I mean, it would eat that twelve-incher and not even burp.
+Well, if guys with 12-inch telescopes can do it, then what about the University of Hawaii, where they have a telescope that'll knock your socks right off? I mean, it would eat that twelve-incher and not even burp. So-
 
 [01:57:29] Glenn Steckling:  
+Actually-
+
+[01:57:30] Art Bell:  
+So-
+
+[01:57:30] Glenn Steckling:  
 Actually, I was a guest in Maui up there to the Air Force Observatory many years ago, and I had to obtain a security and DoD clearance for that. And you would be amazed at the photographs they have.
 
 [01:57:42] Art Bell:  
@@ -1584,7 +1602,7 @@ I'm a photographer, and those - I'd stake my life that a lot of those pictures w
 All right. What about that? I mean, that's a pretty good topic, Glenn. There are there's a big group of people out there, a big group who think we never went to the moon, and they've got all kinds of evidence they'll cite.
 
 [02:11:55] Glenn Steckling:  
-Well, absolutely. I'm familiar with that as well, and then I'm going to have to say, let's look at the other side of the equation. When we look at photographs and motion picture footage of the lunar orbiter flying over the lunar surface, the LEM down on the ground. In fact, you could, you were able with a telescope to watch the LEM land on the moon, and also when it came back out. So obviously, if you're pointed at the moon and you see the LEM take off, that's rather takes it out of the realm of studio.
+Well, absolutely. I'm familiar with that as well, and then I'm going to have to say, let's look at the other side of the equation. When we look at photographs and motion picture footage of the lunar orbiter flying over the lunar surface, the LEM down on the ground. In fact, you could, you were able with a telescope to watch the LEM land on the moon, and also when it came back out. So obviously, if you're pointed at the moon and you see the LEM take off, that's rather takes it out of the realm of studio. Also-
 
 [02:12:26] Art Bell:  
 Well, well, maybe.
@@ -1857,10 +1875,10 @@ The best thing to do then is to contact a person in that particular country. Som
 But isn't all of this really rather easily dealt with by those who aren't ready for all of this to come out yet? I mean -
 
 [02:27:19] Glenn Steckling:  
-If they don't want to give it to you, they won't give it to you. Or for instance, no.
+Well, if they don't want to give it to you, they won't give it to you. Or for instance-
 
 [02:27:22] Art Bell:  
-But I'm saying even if you get it from some country, it doesn't necessarily mean that it's the holy grail that suddenly everybody buys it all. We don't get anything that hard. We have countries that open up. France did some interesting things. South American countries are doing some interesting things. Mexico is.
+I'm- no, but I'm saying even if you get it from some country, it doesn't necessarily mean that it's the holy grail that suddenly everybody buys it all. We don't get anything that hard. We have countries that open up. France did some interesting things. South American countries are doing some interesting things. Mexico is.
 
 [02:27:42] Glenn Steckling:  
 Yeah.

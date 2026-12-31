@@ -665,7 +665,31 @@ My prediction is basically a mass awakening, like, or you know, so everyone's ju
 Mass awakening. Yeah, but there would have to be an event that would precede that, some kind of, some sort of event that would occur. I think that would cause people to sort of awaken.
 
 [00:51:34] Caller 13 (Josie):  
-Well, I mean, I feel like since we're kind of approaching the ion belt, we're slowly becoming more psychically aware of things. I mean, like you look at TV shows; like there's more ghost shows on, conspiracy shows. You know, like Jesse Ventura and stuff. And so, I think people are becoming more and more accepting of it, and they're less like, "Oh, that's not; that's just BS."
+Well, I mean, I feel like since we're kind of approaching the ion belt, we're slowly becoming more psychically aware
+
+[00:51:43] Art Bell:  
+Mm.
+
+[00:51:43] Caller 13 (Josie):  
+Of things. I mean, like you look at TV shows; like there's more ghost shows on,
+
+[00:51:48] Art Bell:  
+Mm-hmm.
+
+[00:51:48] Caller 13 (Josie):  
+Conspiracy shows. You know,
+
+[00:51:50] Art Bell:  
+That's true.
+
+[00:51:50] Caller 13 (Josie):  
+Like Jesse Ventura and stuff. And so, I think people are becoming more and more accepting of it, and
+
+[00:51:55] Art Bell:  
+Mm-hmm.
+
+[00:51:55] Caller 13 (Josie):  
+They're less like, "Oh, that's not; that's just BS."
 
 [00:51:59] Art Bell:  
 Okay. Well, I guess that could do it. All right. Thank you very much for the call. That's prediction number 12: a mass awakening, and I think that could happen. But I think that it would take more than just more TV shows about this. I think it would take some really truly major event, and I would love to see it myself. And you never know. Maybe, maybe. Let's go to the international line. I think you're on the air. Good morning. Where are you calling from? And first name, please.

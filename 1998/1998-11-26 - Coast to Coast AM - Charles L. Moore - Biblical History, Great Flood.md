@@ -1540,9 +1540,15 @@ There's some tapes out there by this one minister called the Day of the Nephilim
 Nephilim?
 
 [01:31:40] Caller 9:  
-Yeah, the beings having sex with human beings and creating giants.
+Yeah, the beings having sex with human beings.
 
-[01:31:45] Charles L. Moore:  
+[01:31:44] Charles L. Moore:  
+Uh-huh.
+
+[01:31:44] Caller 9:  
+And creating giants, I think.
+
+[01:31:46] Charles L. Moore:  
 That's right. That's the story of the descent of Azazel on Mount Hermon.
 
 [01:31:50] Caller 9:  
@@ -2173,10 +2179,10 @@ Yes.
 And it will turn you into a curdled mass of fear unless you do with it what it's supposed to do, which is to manifest it.
 
 [02:10:38] Caller 14 (Karen):  
-Right. In other words, when you understand things and you have certain knowing, you should share it and not just keep it to yourself or manipulate it in the wrong ways, because it will, like-
+Right. In other words, when you understand things and you have certain knowing, you should share it and not just keep it to yourself or manipulate it in the wrong ways, because it will, like, well-
 
-[02:10:48] Charles L. Moore:  
-Yes.
+[02:10:49] Charles L. Moore:  
+Yes. But I would give-
 
 [02:10:49] Caller 14 (Karen):  
 It'll burn you up good.

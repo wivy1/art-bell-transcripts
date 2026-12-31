@@ -660,7 +660,13 @@ You are convinced we crawled out of the muck.
 Well, actually, not we. You might suggest our ancestors, which were the microbes that live on the planet.
 
 [00:47:01] Art Bell:  
-Well, I mean, no, as opposed to Adam and Eve being plucked down, yeah, and tossed out.
+Well, I mean, no, as opposed to Adam and Eve being plucked down-
+
+[00:47:04] Harry Braun:  
+Yes.
+
+[00:47:05] Art Bell:  
+and tossed out.
 
 [00:47:06] Harry Braun:  
 Generally, most people in the scientific community buy into the evolutionary perspective of things. Remember, evolution simply means change. That's all it means.
@@ -1201,7 +1207,13 @@ Whereas if you've probably seen these movies where a person's walking around all
 Of course.
 
 [01:12:07] Harry Braun:  
-That's what gasoline does. Right. The carbon in gasoline is what causes the fuel upon an accident to literally stick to you like glue and burn your skin off.
+That's what gasoline does.
+
+[01:12:08] Art Bell:  
+Right.
+
+[01:12:09] Harry Braun:  
+The carbon in gasoline is what causes the fuel upon an accident to literally stick to you like glue and burn your skin off.
 
 [01:12:17] Art Bell:  
 All right. What would happen if a industrial size hydrogen plant blew up? Just as a general question.
@@ -1351,10 +1363,16 @@ It will take 10 years, all right, to get that oil. And there's not much of it in
 So we just keep sucking from the Middle East.
 
 [01:17:43] Harry Braun:  
-Well, maybe, no, no, no. We don't want to do that.
+Well, no.
+
+[01:17:43] Art Bell:  
+Maybe, maybe Russia.
+
+[01:17:44] Harry Braun:  
+No, no, no. We don't want to do that. We're spending-
 
 [01:17:45] Art Bell:  
-I know, but Harry, hold on. We're at the top of the hour. We'll pick up right here when we get back.
+Well, I know, but Harry, hold on. We're at the top of the hour. We'll pick up right here when we get back.
 
 Harry Braun is here from Sustainable Partners Inc. We're talking hydrogen viability of hydrogen. The switch, actually to hydrogen, how it would be done, what it would take, and what kind of world we would have if we did it, whether it's really viable. We'll continue with that in a moment.
 
@@ -1622,7 +1640,13 @@ Okay.
 But to get it to do that outdoors is virtually impossible.
 
 [01:27:31] Art Bell:  
-And this could be take today's average car. All right. How much money would it cost in mass production to convert today's automobiles, or even most of the automobiles on the road today. That's even a better question. To hydrogen.
+And this could be- Take today's average car.
+
+[01:27:36] Harry Braun:  
+Mm-hmm.
+
+[01:27:36] Art Bell:  
+All right? How much money would it cost in mass production to convert today's automobiles, or even most of the automobiles on the road today. That's even a better question. To hydrogen.
 
 [01:27:48] Harry Braun:  
 Well, if you look, it would be very similar to what it costs to convert the car to natural gas from gasoline, and those have those conversion kits have been around for quite some time now. You're looking probably in the range of $1,500 to $2,000 per vehicle to convert the vehicle.
@@ -2343,7 +2367,13 @@ Would we stop all medical research?
 No, I'm not saying stop medical research. But tell me, can you tell me more? What you would think the side effects would be? How could this affect everything?
 
 [02:05:31] Harry Braun:  
-Well, we're talking. Yeah, we're talking about being able to correct diseases like cancer, for example, on a molecular scale that doesn't involve chemotherapy, that involves very precise molecule against molecule kind of approaches, which fundamentally eliminates the disease from the body.
+Well, we're talking-
+
+[02:05:31] Caller 11:  
+As far as-
+
+[02:05:32] Harry Braun:  
+Yeah, we're talking about being able to correct diseases like cancer, for example, on a molecular scale that doesn't involve chemotherapy, that involves very precise molecule against molecule kind of approaches, which fundamentally eliminates the disease from the body.
 
 [02:05:50] Caller 11:  
 Right, but what is the catch? Because there's always a catch.
@@ -2391,7 +2421,13 @@ Yes, I'm going to be thinking that. Well, I don't think, I really don't think I'
 All right. Well, you call me in 50 years, all right?
 
 [02:07:16] Caller 11:  
-I will. I will say the same thing.
+I will!
+
+[02:07:18] Art Bell:  
+All right.
+
+[02:07:18] Caller 11:  
+And I will say the same thing.
 
 [02:07:20] Art Bell:  
 All right, all right, very good. Yes, we'll look for you in 50 years. Wildcard line, you're on the air. Hello,
@@ -2439,13 +2475,19 @@ Why can't you take that liquid hydrogen, put the tank on top of this temperature
 Well, that's a good question. I'm not qualified to answer that particular question because I haven't studied what exactly you're proposing. But I can assure you that as this, as the country moves from an oil economy to a hydrogen economy, you're going to have all of the engineers that work in the automotive and aerospace and energy industries all focusing on how to optimize that system.
 
 [02:08:52] Caller 12 (Steve):  
-Yeah, well, with the liquid nature or hydrogen on top, it seems to me you'd have below zero temperatures. With 55 degrees underground, you got to build, dig the well anyway to get water supply.
+Yeah, well, with the liquid nitr- or hydrogen on top, it seems to me you'd have below zero temperatures. With 55 degrees underground, you got to build, dig the well anyway to get water supply.
+
+[02:09:00] Harry Braun:  
+Yeah.
 
 [02:09:01] Harry Braun:  
 Yeah.
 
-[02:09:02] Caller 12 (Steve):  
-And if you connect your heat pump into the cold temperatures from the liquid hydrogen, and go to a solar hot water heater, you basically wipe out all your electrical needs. And you know you're almost creating a perpetual motion electric generator, plus your fuel for your car.
+[02:09:03] Harry Braun:  
+Yeah, you got-
+
+[02:09:03] Caller 12 (Steve):  
+And if you, if you connect your heat pump into the cold temperatures from the liquid hydrogen, and go to a solar hot water heater, you basically wipe out all your electrical needs. And you know you're almost creating a perpetual motion electric generator, plus your fuel for your car.
 
 [02:09:21] Art Bell:  
 Now the power companies are not going to like that.

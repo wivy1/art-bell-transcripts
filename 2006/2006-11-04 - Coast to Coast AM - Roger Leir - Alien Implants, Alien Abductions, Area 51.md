@@ -866,13 +866,19 @@ Yes, unqualified. Yes, is the answer to that question. We have certain physical 
 No, that's fine. If they've done the work for you, then fine.
 
 [01:29:57] Roger Leir:  
-They've done it. I've got the reports. I published it. You know, if you don't believe it, that's fine. Don't shoot.
+They've done it. I've got the reports. I published it. You know, if you don't believe it, that's fine. Don't shoot the messenger.
 
 [01:30:03] Art Bell:  
 No, I do believe it.
 
 [01:30:04] Roger Leir:  
-No, I mean the folks out there.
+No, I mean-
+
+[01:30:05] Art Bell:  
+So they-
+
+[01:30:06] Roger Leir:  
+The folks out there.
 
 [01:30:07] Art Bell:  
 Well, no, I think most of them that are in this audience are smart enough to believe it if we say it is so. That these objects have come back with what differences that define them as not earthly?
@@ -1499,11 +1505,8 @@ I have loads of stuff. I mean, loads of memories, loads.
 [02:30:07] Art Bell:  
 Well, in that case, the Intruders Foundation would be where you'd want to go. It's you know impossible over the phone, obviously, to make that kind of call for the doctor to make that kind of call, other than to say, "Get it looked at." In Tennessee, Jay, you're on with Doctor Leir.
 
-[02:30:23] Roger Leir:  
-Yes.
-
-[02:30:24] Caller 15 (Jay):  
-Hello. I'd like to thank both of you for talking to me right now.
+[02:30:23] Caller 15 (Jay):  
+Yes. Hello. I want to thank both of you for talking to me right now.
 
 [02:30:29] Art Bell:  
 Sure.

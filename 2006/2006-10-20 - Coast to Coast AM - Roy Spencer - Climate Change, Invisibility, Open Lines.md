@@ -698,10 +698,10 @@ Just I've been seeing it a lot lately. I don't know what causes it. Just like I'
 A version of yourself. I kind of like that.
 
 [01:19:32] Caller 10:  
-It's pretty scary.
+It's pretty scary. I don't know.
 
 [01:19:35] Art Bell:  
-I don't know. Well, it is kind of scary, and I wonder if it means if it's kind of a warning to you that something or another is about to happen, as though your time shifted a little bit. I don't know. Anyway, interesting stuff. You're the first person who has ever said to me. I looked around and saw a version of myself. That's definitely a new one. Anybody else experience anything like that? From Manila in the Philippines, Southeast Asia? I'm Art Bell. Yes, ladies and gentlemen, we are getting close to Halloween, and in an absolute tradition, I will be here on Halloween, and we will do what we call Ghost to Ghost. Very tradition, a big tradition on this radio program. I'm Art Bell. More of all of you in a moment. Thanks to the wonder of call screening. I can say, well, it's the devil himself, J.C. I think it's J.C. Excuse me. Yeah, hello.
+Well, it is kind of scary, and I wonder if it means if it's kind of a warning to you that something or another is about to happen, as though your time shifted a little bit. I don't know. Anyway, interesting stuff. You're the first person who has ever said to me. I looked around and saw a version of myself. That's definitely a new one. Anybody else experience anything like that? From Manila in the Philippines, Southeast Asia? I'm Art Bell. Yes, ladies and gentlemen, we are getting close to Halloween, and in an absolute tradition, I will be here on Halloween, and we will do what we call Ghost to Ghost. Very tradition, a big tradition on this radio program. I'm Art Bell. More of all of you in a moment. Thanks to the wonder of call screening. I can say, well, it's the devil himself, J.C. I think it's J.C. Excuse me. Yeah, hello.
 
 [01:21:13] J.C.:  
 How dare you call me the devil when you know that you are the devil, the devil's mouthpiece?
@@ -1043,7 +1043,7 @@ And look at how this is why you are so deceptive, Mister Bell, because you could
 I'm sure that Robin would say that lesbianism is simply as natural to her as heterosexuality. Well, I won't say is to you because you don't want anything to do with sex, but to most other people, J.C.
 
 [01:30:25] J.C.:  
-I'm implying against my heterosexuality, my manliness.
+But then you are implying against my heterosexuality, my manliness. I'm all man!
 
 [01:30:30] Art Bell:  
 Well, no, you said you don't.
@@ -1631,16 +1631,16 @@ Yeah, that was fun.
 The reason I called is I think if I was invisible, I'd get behind some of those closed government doors and see what's really going on.
 
 [01:50:55] Art Bell:  
-Oh yes. A caller earlier said it, you know. Somebody said there's no - oh, it was J.C. - said there's no Area 51. He's absolutely wrong. There is, and to be able to just go across where it says lethal force will be used - they've got a sign like that up there if you go beyond this point - and to just tromp along invisibly and really go see for yourself what they've got there, boy, wouldn't that be a -
+Oh yes. A caller earlier said it, you know. Somebody said there's no - oh, it was J.C. - said there's no Area 51. He's absolutely wrong. There is, and to be able to just go across where it says lethal force will be used - they've got a sign like that up there if you go beyond this point - and to just tromp along invisibly and really go see for yourself what they've got there, boy, wouldn't that be a kick?
 
 [01:51:18] Caller 18 (Debbie):  
-Do we really want to know? Like you were talking about earlier, you know, if there's nothing we can do about any of this that's going on, do we?
+But do we really want to know? Like you were talking about earlier, you know, if there's nothing we can do about any of this that's going on, do we really want to know?
 
 [01:51:27] Art Bell:  
-I - no, I want to know. I do want to know.
+I - no, I want to know. I do want to know. I really do.
 
 [01:51:30] Caller 18 (Debbie):  
-Do you really do?
+Do you really?
 
 [01:51:31] Art Bell:  
 Yes, I do. I want to know. I want to know what's inside those hangars. I would like to stroll right past, you know, all the guard gates and the whatever all else they've got for security and take a look. Just take a look, not do anything untoward. Just take a look, so I would know.
@@ -1820,7 +1820,7 @@ How do you like your new working hours?
 They are a bit different, but the way I arrange it, Alan, is we've got nice mini blinds and curtains, and I darken it down in here, and you wouldn't know the difference.
 
 [02:00:40] Caller 22 (Alan):  
-Yeah, I was wondering what J.C. looked like. You know, I keep when I hear him, I picture. Remember the late Michael Jeter?
+Yeah, I was wondering what J.C. looked like. You know, I keep - you know, when I hear him, I picture - remember the late Michael Jeter? He was -
 
 [02:00:47] Art Bell:  
 There's some things, Alan, that you don't want to know. That might be one of them.
@@ -2105,10 +2105,10 @@ Wow!
 Oh, it's wonderful.
 
 [02:14:01] Art Bell:  
-I have never talked to. I've talked to a person who lived in a missile silo, but you're the first coal mine
+I have never talked to. I've talked to a person who lived in a missile silo, but you're the first coal mine -
 
 [02:14:06] Caller 25 (Remo):  
-Missile silo. I would, if you know someone who wants to trade, I'd swap right now.
+Oh God, I wish I had a missile silo. I would, if you know someone who wants to trade, I'd swap right now.
 
 [02:14:13] Art Bell:  
 Your coal mine for a missile silo. All right. Well, it's out in the air. You never know.

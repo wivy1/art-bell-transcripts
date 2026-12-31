@@ -542,10 +542,10 @@ Yes, sir.
 Anyway, Jesus has said the cup of iniquity is full, and this is preordained that this call got through
 
 [00:41:10] Art Bell:  
-Very quickly, sir.
+Very quickly, sir. We're at the-
 
 [00:41:12] Caller 9:  
-Okay, very quickly, and he will withhold judgment until March 10th. Look for a very large earthquake to hit the Spokane, Washington area March 10th.
+Yeah. Okay, very quickly, and he will withhold judgment until March 10th. Look for a very large earthquake to hit the Spokane, Washington area March 10th.
 
 [00:41:22] Art Bell:  
 All right, I've got that down. Hope it doesn't happen. It's right in line with a prediction of many others regarding the middle of March, a sort of a window for something big to occur, probably somewhere along the west coast. I'm Art Bell from the High Desert. You're listening to Coast to Coast AM. We're about to traverse the entire globe, go to Australia for a few hours, and talk with somebody named Robert Bruce.
@@ -737,7 +737,7 @@ This was in Australia.
 In Australia, a five-year-old boy. What kind of problems was he having?
 
 [01:00:02] Robert Bruce:  
-Frequent manifestations, occult manifestations around him, I should say, paranormal, not occult. Lots of poltergeist activity, ghostly shapes around the house, night terrors, the full bet, learning disorders, speech disorders, lots of physical stuff as well.
+Frequent manifestations, occult manifestations around him, I should say, paranormal, not occult. Lots of poltergeist activity, ghostly shapes around the house, night terrors, the full bit, learning disorders, speech disorders, lots of physical stuff as well.
 
 [01:00:23] Art Bell:  
 Oh, brother! So I take it that you were sort of a last resort. People would do a lot of other things, wouldn't they, before they'd come to somebody like you?
@@ -770,7 +770,7 @@ Do you have any idea why it picked this boy?
 No, this is very hard to work out. You can look at karma and things like that. Anything you like. I mean, this boy came from a fairly clean, living household. You know, non-drinking, non-smoking. This normal people.
 
 [01:02:15] Art Bell:  
-I want to get the whole story. We're at the half-hour mark, so hold on, stay right there, and we'll come back and we'll talk about the 5-year-old boy and then, apparently, what happened to you. Exorcism is a very, very dangerous business.
+All right, I want to get the whole story. We're at the half-hour mark, so hold on, stay right there, and we'll come back and we'll talk about the 5-year-old boy and then, apparently, what happened to you. Exorcism is a very, very dangerous business.
 
 [01:04:39] Art Bell:  
 It is, and on the other side of the world, we're speaking with Robert Bruce, who's written a couple of very interesting books. One about astral dynamics, and the other about to be out on the market, *Practical Psychic Self-Defense*. He's way down in Australia, and he's an expert in these matters. Quite obviously, we're in the middle of a story about a five-year-old child. We'll get back to that in a moment. Just a brief bit of news for you: the sun is going berserk again, and I mean really berserk. You should see the line of M-class flares that are occurring, and they're talking about the possibility of a large X-class flare. So when we should be on the downside of things, the star that gives us all life is really going crazy up there right now.
@@ -1073,7 +1073,7 @@ Yes, I think there are lower dimensional levels, very negative levels, where the
 You have never taken any money for helping anybody.
 
 [01:33:55] Robert Bruce:  
-No, I've never been able to do that, honey. It would be like me taking money from my children for loving them. It's just so, I'm a very compassionate man, and I just can't bring myself to do it.
+No, I've never been able to do that, Art. It would be like me taking money from my children for loving them. It's just so, I'm a very compassionate man, and I just can't bring myself to do it.
 
 [01:34:09] Art Bell:  
 All right, I'm beginning to get a lot of questions by computer, and from Alberta, Canada. How can Robert, and can Robert, distinguish between demonic possession and psychiatric illness like schizophrenia and other psychoses? In other words, if you are in the presence of somebody displaying these remarkably similar maladies. Can you distinguish, Robert, between the two?
@@ -1109,7 +1109,7 @@ Yes, I have. I've been into them several times. Yeah, I've visited friends who'v
 How many different areas in astral travel are you aware of? Personally aware of areas that, and I know you're an expert in astral travel. How many areas are you aware of? In other words, I guess I'm asking you about the nature of the other side, or at least as much of it as you understand.
 
 [01:38:58] Robert Bruce:  
-Well, the traditional view of the astral planes being broken up into several major levels, and then each of those with multiple levels beneath them, seems fairly accurate from my explorations of it. Especially if you look at the surface skins. Have you got a copy of my book, Art?
+Well, the traditional view of the astral planes being broken up into several major levels, and then each of those with multiple levels beneath them, seems fairly accurate from my explorations of it. Especially if you look at the surface skins. Have you got a copy of my book handy?
 
 [01:39:15] Art Bell:  
 I do not. I'm sorry to say. I would like to have a copy of your book, though, very much.
@@ -1118,7 +1118,13 @@ I do not. I'm sorry to say. I would like to have a copy of your book, though, ve
 Okay, Dalani's got four copies. I said.
 
 [01:39:22] Art Bell:  
-I see. All right.
+I see.
+
+[01:39:23] Robert Bruce:  
+Yeah.
+
+[01:39:23] Art Bell:  
+All right.
 
 [01:39:24] Robert Bruce:  
 Anyway, if you look at the back cover, I had an artist take out of my mind what the sixth astral plane, as quite a high-level plane, actually looks like-the surface skin of it. But if you imagine an infinite space covered with intersecting grid lines, making an infinite number of squares, and each square contains a pattern. In the centre is imagine it's like this is all blue, deep blue, and in the centre of there's like floating there is a pattern which is like a huge lotus flower, a four petal gold flower, with like a violet coloured jewel in the centre, and some other little bits. But that's basically what it is, repeated over and over again. Now that's a basic astral plane level. Now if you penetrate that, you're in OBE state. You dive down and penetrate that. Doesn't matter wherever you penetrate, the astral plane skin will take you to a particular area inside of it. It is an amazing phenomenon and it's quite repeatable.
@@ -1400,7 +1406,13 @@ Sydney, Australia. All right. So, in other words, let's see. Now we're going all
 Ah, yes, I do. How well do you perform non-verbal communication? As I understand, Monroe described it as manipulating the M band. The M band. Sorry, yeah.
 
 [02:11:48] Robert Bruce:  
-I'm not sure what you mean. Can you elaborate a little bit? Can you elaborate on that?
+I'm not sure what you mean. Can you elaborate a little bit?
+
+[02:11:51] Caller 10:  
+Sorry?
+
+[02:11:52] Robert Bruce:  
+Can you elaborate on that?
 
 [02:11:54] Caller 10:  
 Ah well, I was asked by some friends to ask this question. I don't know exactly what they meant. I guess I don't know. They said to mention the M band.
@@ -1679,7 +1691,7 @@ Yes, yes. If you could email me at my website, go to `www.astraldynamics.com`, o
 Okay, we've got a link on our site, `artbell.com`.
 
 [02:33:22] Robert Bruce:  
-Yes, and go to my site and email myself on my webmaster, and he'll forward it to me. I can put you in touch with somebody in the states. He's very, very good at breaking that kind of an attack. I've worked with this lady for some years now. She's excellent.
+Yes, and go to my site and email myself or my webmaster, and he'll forward it to me. I can put you in touch with somebody in the States who's very, very good at breaking that kind of an attack. I've worked with this lady for some years now. She's excellent.
 
 [02:33:38] Art Bell:  
 Robert, I was honored to have interviewed many times a man named Father Malachi Martin, who was very close to the Vatican, very high up in the Vatican, and he was an exorcist. He has now passed away. However, during the time that we interviewed, that we spoke, he spoke many times of the, in his opinion, increasing amount of evil, and here on earth. And he was suggesting that he was not suggesting, but saying that in his view, for example, in the area in which he practiced in New York, evil had risen about 800% during the time that he's been watching it and participating in trying to rid people of it, would you concur with that?

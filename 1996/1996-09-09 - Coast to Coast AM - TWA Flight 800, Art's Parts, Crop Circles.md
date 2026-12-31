@@ -946,7 +946,13 @@ Let's see.
 Yeah, of course. You know that could.
 
 [01:04:21] Caller 11 (Lonnie):  
-The beacon switch is com... The beacon switch is completed. The plane collides with the mountain, leaving only one survivor who is quietly murdered by the Medevac flight surgeon on board the military helicopter sent to rescue Miss Shelley Kelly.
+The beacon switch is com... The beacon switch is completed. The plane collides with the mountain, leaving only one survivor who is quietly murdered by the Medevac flight surgeon on board the military helicopter-
+
+[01:04:35] Art Bell:  
+Oh, jeez.
+
+[01:04:35] Caller 11 (Lonnie):  
+Sent to rescue Miss Shelley Kelly.
 
 [01:04:37] Art Bell:  
 Oh, that doesn't sound like Time at all.
@@ -2550,7 +2556,7 @@ Oh.
 And a lot of times, so you know, I could get in big trouble.
 
 [02:15:23] Caller 29 (Steve):  
-Yeah, that's true. Okay, I'll try it there. Yeah, because we change your page around so often that
+Yeah, that's true. Okay, I'll try it there. Yeah, because we change your page around so often that some-
 
 [02:15:30] Art Bell:  
 Every day we change it every day.
@@ -2718,7 +2724,7 @@ No, I ain't going to say that's Reagan's fault.
 All right. Well, look, I-
 
 [02:19:28] Caller 30 (John):  
-Talking about Reagan was going through the- working on the unions.
+But I'm talking about Reagan was going through the- working on the unions.
 
 [02:19:32] Art Bell:  
 Yeah.
@@ -3177,7 +3183,13 @@ I pay into 401(k). I do all everything I need to do, but I also have go to colle
 What are you talking about? What kind of crap?
 
 [02:38:40] Caller 33 (Ben):  
-Well, look. If I had that extra $700 a month, I could invest that. I could be making way more interest than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
+Well, look. If I had that extra $700 a month, I could invest that. I could be making way more interest-
+
+[02:38:44] Caller 32 (Socialist from Kansas City):  
+Okay, one thing you're exaggerating-
+
+[02:38:46] Caller 33 (Ben):  
+Than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
 
 [02:38:56] Caller 32 (Socialist from Kansas City):  
 Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the ditch,

@@ -140,7 +140,13 @@ And so he put me- kept me in an end of a ward I think which was like an intensiv
 Well, you know, in a way, you did have stress, or maybe you didn't regard it as stress, but you were giving a very, very important presentation. That is stress.
 
 [00:09:28] Gordon-Michael Scallion:  
-Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the laundry list of things that went through my mind at the time.
+Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear, and-
+
+[00:09:42] Art Bell:  
+Sure.
+
+[00:09:43] Gordon-Michael Scallion:  
+And really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the laundry list of things that went through my mind at the time.
 
 [00:10:06] Art Bell:  
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.

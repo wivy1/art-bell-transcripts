@@ -209,10 +209,10 @@ No, no, no. It's been much longer than that.
 Oh, it has?
 
 [00:24:45] Art Bell:  
-Oh, yes, but he's great.
+Oh, yes, but he's great. You're right.
 
-[00:24:46] Caller 2 (Bob):  
-You're right.
+[00:24:47] Caller 2 (Bob):  
+I'm thinking this-
 
 [00:24:47] Art Bell:  
 He's a dynamite interview.
@@ -638,16 +638,16 @@ And, and-
 Now, of course, we also have to consider some of the no goes, like the DARPA vehicle challenge, and that's going to have another run next year. But we will see where that goes. That was a very ambitious project, and I think a lot of the people who got into that really discovered how hard it is to make your wonderful idea fly in the real world.
 
 [00:52:36] Art Bell:  
-Why do you think DARPA funded that? I mean, do you really think they were looking for, you know, just fielding for new ideas? Because they ought to be far ahead of anything that was launched into that.
+Why do you think DARPA funded that? I mean, do you really think they were looking for, you know, just fielding for new ideas? Because they ought to be far ahead of anything that was launched into that field.
 
 [00:52:50] Charles Shults III:  
 Oh, sure. If you think about it, what did it cost them? They didn't have to pay off.
 
-[00:52:56] Art Bell:  
-Well-
+[00:52:55] Art Bell:  
+Not much. Well, no.
 
 [00:52:56] Charles Shults III:  
-No. They published some documents. They wrote some reports up. They issued a challenge. Many other people spent their money developing this.
+They published some documents. They wrote some reports up. They issued a challenge. Many other people spent their money developing this.
 
 [00:53:04] Art Bell:  
 I wonder. I wonder how far along DARPA, in fact, knows we are.
@@ -686,10 +686,16 @@ Oh.
 We could even move them to higher orbits and do research from much higher vantage points.
 
 [00:55:35] Art Bell:  
-So it would be relatively very inexpensive to pick up virtual sandbags on the moon and bring them back to even low, well, not low Earth orbit,
+So it would be relatively very inexpensive to pick up virtual sandbags on the moon-
+
+[00:55:42] Charles Shults III:  
+That's right.
+
+[00:55:42] Art Bell:  
+And bring them back to even low, well, not low Earth orbit, perhaps-
 
 [00:55:46] Charles Shults III:  
-Moderate height, medium Earth orbit,
+Well, moderate height, medium Earth orbit.
 
 [00:55:48] Art Bell:  
 And it would be so much cheaper doing it from the moon and back, not having to you know escape Earth's gravity. That would make it financially feasible.
@@ -914,10 +920,10 @@ Well, maybe I'm missing something here, Sir Charles. But the shuttle about to re
 And that's one of the major stumbling blocks at this point. There have been many things suggested, but nobody has yet said this is what we're going to do. There have been projects. For instance, the Shuttle-C was proposed long ago, and it was never carried out. That was a basically a carrier. It was a heavy cargo carrier that would launch with no people on board, but just take heavy loads into orbit and leave them there. Realize every time we launch a shuttle, we're bringing back a huge piece of hardware, and if we were smart about it, we'd be leaving a huge piece of hardware in orbit for the cost of the launch and bringing back just the people and experiments.
 
 [01:15:32] Art Bell:  
-Yeah, I did a program with a man who thought that the external tanks at a relatively small cost in additional fuel could be instead of dumped into the ocean or whatever, go ahead and take them up into space, and there are endless uses. In fact, you could build a space station out of the damn things if you wanted to. But we
+Yeah, I did a program with a man who thought that the external tanks at a relatively small cost in additional fuel could be instead of dumped into the ocean or whatever, go ahead and take them up into space, and there are endless uses. In fact, you could build a space station out of the damn things if you wanted to. But we-
 
 [01:15:55] Charles Shults III:  
-Yes, you can. Yes, you can.
+Yes, you can. Yes, you can. But there's-
 
 [01:15:57] Art Bell:  
 You agree with that?
@@ -1121,7 +1127,19 @@ All right.
 And we have multiple, multiple copies of these things all over the Spirit site.
 
 [01:37:01] Art Bell:  
-Okay, a very basic question, and I just want to challenge you on this because that's it's what everybody says, and that's why I'm going to ask this question. Look, have you consulted with yourself very carefully to make sure that you're not the victim of seeing what you want to see? We all know you can look at clouds and you can see various pictures and things in them, and as you can look at the images from the rovers close up, and pretty soon begin to see things that your mind wants to see. In other words, you are convinced way beyond all of that. This is fact. This is not what the mind wants to see.
+Okay, a very basic question, and I just want to challenge you on this because that's it's what everybody says, and that's why I'm going to ask this question. Look, have you consulted with yourself very carefully to make sure that you're not the victim of seeing what you want to see? We all know you can look at clouds and you can see various pictures and things in them, and as you can look at the images from the rovers close up, and pretty soon begin to see things that your mind wants to see. In other words-
+
+[01:37:36] Charles Shults III:  
+Oh, well, yeah.
+
+[01:37:36] Art Bell:  
+You are convinced-
+
+[01:37:37] Charles Shults III:  
+We're-
+
+[01:37:37] Art Bell:  
+Way beyond all of that. This is fact. This is not what the mind wants to see.
 
 [01:37:42] Charles Shults III:  
 Certainly, and I can tell you why. One of the first things that I would do is I would run the images by other people who had no clue what I was showing them.
@@ -1325,7 +1343,13 @@ They were really concerned about it, and, you know, I thought about that when it
 Well, you know, most of the organisms on Earth we haven't identified yet. I mean, you can pick up a cup of dirt and find thousands of organisms that no one has ever seen or identified or characterized before. We are only scratching the surface on the organisms that are here on Earth. And also be aware that when you're in a space station, the conditions are extremely different. The walls tend to sweat. There's a lot of moisture sometimes. Temperatures are different from what you'd find on the Earth, and some of those conditions are ideal for the growth of organisms such as a mildew or a fungus. So it probably wasn't something new. It was probably something we simply haven't recognized before, and it found itself very much at home up there and grew like mad. We may never know what it was, and it's probably common all over our planet. Or conversely, it could be something that changed its form, mutated. There is more radiation above the planet than on the planet, and perhaps it was something that was very common, and it mutated into a different form.
 
 [01:55:03] Art Bell:  
-Were you at all- Were you concerned at all when the-
+Were you at all-
+
+[01:55:03] Charles Shults III:  
+We do.
+
+[01:55:04] Art Bell:  
+Were you concerned at all when the-
 
 [01:55:07] Charles Shults III:  
 No, I wasn't.

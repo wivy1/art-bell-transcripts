@@ -169,10 +169,16 @@ Now listen. Speaking speaking of, I was right. I fulfilled the prophecy that the
 Yes. Last we spoke, it's been quite a while. Your wife, you said, would be back with you shortly. Now, a great deal of time has passed. Has she run back?
 
 [00:27:54] Caller 3 (J.C.):  
-My wife. You are you are confusing the issue. She is my servant. She is a disciple of mine. Edna, I can't get into it because it's complicated. But first, what I need to do is I need to call and I need to-
+My wife. You are you are confusing the issue. She is my servant. She is a disciple of mine. Edna, I can't get into it because it's complicated. But first, what I need to do is I need to call and I need to bring-
 
 [00:28:08] Art Bell:  
-Is Edna? Is Edna back home or not?
+Is Edna-
+
+[00:28:09] Caller 3 (J.C.):  
+What?
+
+[00:28:09] Art Bell:  
+Is Edna back home or not?
 
 [00:28:12] Caller 3 (J.C.):  
 Edna's still on the highways of this nation. We're close to getting her back.

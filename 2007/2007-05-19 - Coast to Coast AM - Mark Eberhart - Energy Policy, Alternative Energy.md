@@ -46,7 +46,13 @@ Boggy Creek.
 Boggy Creek? No, I don't offhand. I'm sorry, but that's all right. Go ahead.
 
 [00:09:09] Caller 1 (Virgil):  
-That's one of the Bigfoot movies. Anyhow, the wife and I were working a dairy down in the north of Baton Rouge, Louisiana, and there was one morning I had to go out and get those cows in out of the pasture after going and seeing that movie, and we had an old cow that was called Sleepy that did not come up. And Mr. Bell, it was so darn foggy you couldn't see them. Couldn't see your hands in front of your face. I'm out there hunting those cows, yeah. And old Sleepy come up behind me, nudged me in the back, and said, "Ooh!" I beat the cows to the barn. I guarantee it scared me so bad. I come in that barn, and the wife looked at me and said, "What's wrong with you?" And I said nothing, and I just fell completely down.
+That's one of the Bigfoot movies. Anyhow, the wife and I were working a dairy down in the north of Baton Rouge, Louisiana, and there was one morning I had to go out and get those cows in out of the pasture after going and seeing that movie, and we had an old cow that was called Sleepy that did not come up. And Mr. Bell, it was so darn foggy you couldn't see the- couldn't see your hand in front of your face. And I'm out there hunting those cows.
+
+[00:09:36] Art Bell:  
+Yeah.
+
+[00:09:37] Caller 1 (Virgil):  
+And old Sleepy come up behind me, nudged me in the back, and said, "Ooh!" I beat the cows to the barn. I guarantee it scared me so bad. I come in that barn, and the wife looked at me and said, "What's wrong with you?" And I said nothing, and I just fell completely down.
 
 [00:09:59] Art Bell:  
 Well, there have been a few times in my life I can say that I have been. How about the rest of you? How many times have you been scared so badly that you virtually fell down or went down to your knees? There have been a few times in my life, you know, heart attack stuff. Movies never really got to me. I've never been a person to particularly be affected by, you know, by a movie and then be scared later. I suppose I've had a few bad dreams, but there are several times in my life that I'd actually make a good question for the audience where I've been virtually scared out of my wits. Wild card line, you're on the air. Good evening.

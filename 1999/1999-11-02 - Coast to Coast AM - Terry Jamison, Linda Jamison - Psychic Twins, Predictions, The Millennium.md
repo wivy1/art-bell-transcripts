@@ -1694,7 +1694,13 @@ Okay, and another question would it be okay to ask if you have any lucky numbers
 We don’t do numbers.
 
 [01:42:32] Art Bell:  
-No, no. All right. Thank you very much. No, we're not doing any personal readings, sir.
+No, no. All right. Thank you very much.
+
+[01:42:34] Caller 14 (Jay):  
+Thank you.
+
+[01:42:34] Art Bell:  
+No, we're not doing any personal readings, sir.
 
 [01:42:37] Art Bell:  
 Thank you though.

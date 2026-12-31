@@ -826,7 +826,13 @@ There are a lot of people that first off want to just drop out of society. They'
 Oh, are you right!
 
 [00:57:22] Edmund Pankau:  
-Has literally doubled the suicide rate, and it's most obvious in Australia and New Zealand because they've been exposed to our technology in a couple years, where we've had 20 years to get used to it.
+Has literally doubled the suicide rate, and it's most obvious in Australia and New Zealand.
+
+[00:57:30] Art Bell:  
+Really?
+
+[00:57:30] Edmund Pankau:  
+Because they've been exposed to our technology in a couple years, where we've had 20 years to get used to it.
 
 [00:57:37] Art Bell:  
 So Australians and what was the other?
@@ -2206,7 +2212,13 @@ The legislators, you know, our congressmen, they pass this.
 All right, thank you very much for the call. That's incredible. I had not heard that.
 
 [02:18:53] Edmund Pankau:  
-Yeah. Well, I after my last show with you, Art, I got thousands of calls from people asking about student loans, and they're all suffering the same thing. It's one of the biggest disgraces and one of the biggest black eyes we have in this country, is that you know people go and they get these student loans, they believe they're going to get an education, they get nailed by a fly-by-night company, they don't get the education, and then they're stuck with the bill anyway.
+Yeah. Well, I after my last show with you, Art, I got thousands of calls from people asking about student loans, and they're all suffering the same thing. It's one of the biggest disgraces and one of the biggest black eyes we have in this country, is that you know people go and they get these student loans, they believe they're going to get an education, they get nailed by a fly-by-night company.
+
+[02:19:15] Art Bell:  
+Hmm.
+
+[02:19:16] Edmund Pankau:  
+They don't get the education, and then they're stuck with the bill anyway.
 
 [02:19:20] Art Bell:  
 Wow. When I purchased the property I have now and the house that I have now, Ed,

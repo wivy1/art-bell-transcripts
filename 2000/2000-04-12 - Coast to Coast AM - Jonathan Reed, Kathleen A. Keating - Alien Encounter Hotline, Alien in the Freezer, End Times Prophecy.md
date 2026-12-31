@@ -1145,7 +1145,13 @@ A grown child, yes.
 Grown child. How did you handle TV as your child was growing up?
 
 [00:56:39] Kathleen Keating:  
-It was pretty much guarded as far as what she watched. She was a reader, which helped. But then again, books aren't what they should be either. I know that she got into her grandmother's collection of stories, and they were a little too adult for her. You know, and it was like, well, why are you reading in the middle of the night? Type of thing. That they'd hook her in, hook line and sinker, you know.
+It was pretty much guarded as far as what she watched. She was a reader, which helped. But then again, books aren't what they should be either. I know that she got into her grandmother's collection of stories, and they were a little too adult for her, you know.
+
+[00:56:56] Art Bell:  
+Oh.
+
+[00:56:56] Kathleen Keating:  
+And it was like, well, why are you reading in the middle of the night? Type of thing. That they'd hook her in, hook line and sinker, you know.
 
 [00:57:04] Art Bell:  
 Let me ask this: you had an encounter with the Antichrist. You know the name of the Antichrist.

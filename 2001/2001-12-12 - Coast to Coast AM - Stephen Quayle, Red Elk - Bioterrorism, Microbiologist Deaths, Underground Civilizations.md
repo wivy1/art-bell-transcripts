@@ -383,7 +383,13 @@ I mean, this sounds like Captain Trips stuff.
 Oh, I know. You know, see, it's almost in the realm of the unbelievable. It's so far out that the human mind cannot embrace it.
 
 [00:35:58] Art Bell:  
-Maybe not before the 11th of September, but I'm not so sure so many people feel that way anymore.
+Maybe not before the 11th of September, but-
+
+[00:36:00] Stephen Quayle:  
+Correct.
+
+[00:36:01] Art Bell:  
+I'm not so sure so many people feel that way anymore.
 
 [00:36:04] Stephen Quayle:  
 Well, when you talk about biological warfare, I actually have talked to a lot of people. A lot of people call and say, "Oh, I think the worst is over yet." And when I ask them why they say that, they can't answer that. And you know what? It all boils down to, it's not. I know the worst is over. They say I hope the worst is over, and my answer to them is, "Then, but what if it isn't?" You see, again, have these scientists not been murdered? Have this outbreak not spread? Had all these events? Had Walker not made the statement? Again, independently, sure, he's a low man on the totem pole. But when you've got the lowest man on the totem pole, let's say he's the scum of the earth, whatever he is classified or categorized, when he starts to say words that advisers to Vladimir Putin have said, I take note because I know there's no way he knows what she knows because there's no way he heard what she said.
@@ -703,8 +709,8 @@ Always.
 [00:52:01] Art Bell:  
 And what about beyond Lucifer's underground world?
 
-[00:52:05] Red Elk:  
-Number the number three from center one,
+[00:52:04] Red Elk:  
+All right. The number three from center, one, two.
 
 [00:52:10] Art Bell:  
 Two, three.
@@ -1319,7 +1325,13 @@ So then, you have just told everybody where Mel's Hole is.
 Well, basically, you're allowed to walk up, pass a fence, this gate. It's yellow and it's made of steel, and if you bypass it per chance, once you hit the dirt road, turn around, go slow. You pass maybe three houses on the right, and then you will see this little bridge that you passed over going, and look up your right. It's right there. I wouldn't wisely park there. That's where the those people that where do they call rangers? Every dang time a ranger came by, as I'd be parked there, it wasn't long before I had company. They have radios, and they and I know a couple of rangers that are retiring because they said they're not policemen anymore. They're tired of being policemen.
 
 [01:30:29] Art Bell:  
-Well, why like what's going on? Why has our military covered it? Why
+Well, why-
+
+[01:30:29] Red Elk:  
+Don't like what's going on.
+
+[01:30:31] Art Bell:  
+Why has our military covered it? Why
 
 [01:30:35] Red Elk:  
 It also includes the Draconians and some of the black activity going down between the mixes of us and them.
@@ -2327,10 +2339,22 @@ Well,
 If there could even be one.
 
 [02:25:40] Red Elk:  
-You understand? He was born in moccasins. I was born in street shoes. This man knows traditional healing ways that I'm unaware of. All I know is if I need to know that. Well, I call him up and he tells me what to do.
+You understand? He was born in moccasins. I was born in street shoes. This man knows traditional healing ways that I'm unaware of. All I know is if I need to know that-
+
+[02:25:54] Art Bell:  
+Well, I-
+
+[02:25:54] Red Elk:  
+And I call him up and he tells me what to do.
 
 [02:25:57] Art Bell:  
-Okay. All right. Well, I should speak to
+Okay. All right. Well, I should-
+
+[02:25:58] Red Elk:  
+Yes, I-
+
+[02:25:58] Art Bell:  
+I should speak to you.
 
 [02:25:59] Red Elk:  
 If you and I will speak afterwards.

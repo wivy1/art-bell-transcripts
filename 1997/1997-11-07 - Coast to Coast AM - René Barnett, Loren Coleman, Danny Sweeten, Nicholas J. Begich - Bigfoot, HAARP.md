@@ -485,10 +485,16 @@ That'll definitely slow up a protest.
 It'll end it real quick. But they, you know, they can do all of those things. But it depends on how they're operating it. And what we know from the latest research is, you can create a number of effects in terms of behavior, being happy, being sad, enamel switching, as quickly as switching a light switch.
 
 [01:00:04] Art Bell:  
-What about fear? Could they produce?
+What about fear? Could they produce-
 
 [01:00:06] Nicholas J. Begich:  
-Absolutely, they can. They can create a highly agitated state. They could create a fear state using the same system. Because when you look at the brainwave patterns of people who are in those states of consciousness, if you can drive a signal in that more or less reproduces it, the brain will entrain or lock onto those signals, more or less mirror them if the energy is correctly administered.
+Absolutely.
+
+[01:00:07] Art Bell:  
+They can produce-
+
+[01:00:07] Nicholas J. Begich:  
+They could create a highly agitated state. They could create a fear state using the same system. Because when you look at the brainwave patterns of people who are in those states of consciousness, if you can drive a signal in that more or less reproduces it, the brain will entrain or lock onto those signals, more or less mirror them if the energy is correctly administered.
 
 [01:00:30] Art Bell:  
 Okay, Doctor. Now, having heard all this, the military denies HAARP is a weapon. Correct?

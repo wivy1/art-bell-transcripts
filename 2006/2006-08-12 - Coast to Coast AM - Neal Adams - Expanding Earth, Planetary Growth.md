@@ -350,8 +350,14 @@ You know, the design of roller coasters and that sort of thing. And there is a v
 [00:45:13] Neal Adams:  
 And there's, you know, in the amusement parks, we use gravity. I mean, every roller coaster that's ever made is really essentially a gravity ride. You take people up to a very high place and you drop them. Only when you drop them, you drop them in a spiral or a spin or an up and down. And when they get to the bottom, of course, you use a certain amount of mechanics. But essentially, it's called a gravity ride. So there's one use of science. It's a drop.
 
-[00:45:39] Art Bell:  
-It's a drop. Yeah. All right. Well. Okay. So somehow or another, you have come to a belief with respect to the dinosaurs. Now,
+[00:45:38] Art Bell:  
+Mm-hmm. It's a drop. Yeah.
+
+[00:45:40] Neal Adams:  
+Yeah.
+
+[00:45:41] Art Bell:  
+All right. Well. Okay. So somehow or another, you have come to a belief with respect to the dinosaurs. Now,
 
 [00:45:50] Neal Adams:  
 Well, I wouldn't necessarily call it a belief. I mean, I'm nor am I the first one to do this. A guy named Samuel Warren Carey in the '60s made it very, very clear. He's a geologist from Australia that it was his view when you know when about 40 years ago the scientific community came to the conclusion that all the continents were all on one island on one side of the Earth and they broke and that island broke apart in the Atlantic and spread apart and became the continents that we know now. That is essentially scientific dogma.
@@ -557,15 +563,33 @@ Now, when if this first occurred to me, it first occurred to me as a realistic t
 Okay, well, no, all of that's true. I mean, I've read the science behind it, so I know you're right about that. But if the Earth was at one time a quarter in size, what it is right now, there ought to be some good solid science to tell us that. Shouldn't -
 
 [01:07:15] Neal Adams:  
-Well, there is. I mean, if you right now we're talking about dinosaurs that are four times the size of an elephant. An elephant can only walk. An elephant, for example, is structured in such a way that he can't turn his head from side to side without turning his upper body from side to side. Why? Because his head would snap off or his neck would break. You can't be that size. Now, if you study all of science, you learn certain things. And I study engineering and lots of other things. For example, you can't build a building over ten stories tall with stone and wood. It'll collapse. You need iron and steel. In fact, that's how we got tall buildings. We got iron and steel, something that is much more dense than stone and wood. Bones, the bones of dinosaurs that are five times the size of our animals today, are equally as dense and no more than the bones of animals today. Well, that's a scientific proof. Is somebody going to look at that as being definitive? Probably not, because what happens is people in one science rarely study the facts in another science. So a geologist isn't necessarily going to go to paleontology and medicine to get facts to bring back as their evidence, or even go to physics and bring.
+Well, there is. I mean, if you right now we're talking about dinosaurs that are four times the size of an elephant. An elephant can only walk. An elephant, for example, is structured in such a way that he can't turn his head from side to side without turning his upper body from side to side. Why? Because his head would snap off or his neck would break. You can't be that size. Now, if you study all of science, you learn certain things. And I study engineering and lots of other things. For example, you can't build a building over ten stories tall with stone and wood. It'll collapse. You need iron and steel. In fact, that's how we got tall buildings. We got iron and steel, something that is much more dense than stone and wood. Bones, the bones of dinosaurs that are five times the size of our animals today, are equally as dense and no more than the bones of animals today. Well, that's a scientific proof. Is somebody going to look at that as being definitive? Probably not, because what happens is people in one science rarely study the facts in another science. So a geologist isn't necessarily going to go to paleontology and medicine to get facts to bring back as their evidence, or even go to physics and bring it back.
 
-[01:08:34] Art Bell:  
-As a matter of fact, actually, not only do they not study other sciences, they actively do not study other sciences because frequently it causes some sort of problem with their own theory.
+[01:08:33] Art Bell:  
+Well, as a matter of fact, actually, not only do they not study other sciences, they actively do not study other sciences because frequently it causes some sort of problem with their own theory.
 
 [01:08:47] Neal Adams:  
-Let's go one step further. They don't even speak the same language. You notice that the language I'm speaking to you is regular English. I could have fallen for the trap as I was studying for this of learning all the really complicated words and the Latin and the six-syllable words and the complicated. I don't do that. For example, when I talk about rifts in the ocean, I call them pull-aparts. Pull-aparts. I call them pull-aparts because people understand that it's a clear thing. Somebody in physics would understand that, and somebody in geology would understand it. What happens between the sciences is they speak a different language. You can see it if you ever hear them talking. Hear a geologist talk to a physicist. What happens is you can see the eyes go dead in this guy over here because two sentences in, he doesn't understand half the words. Even though he's a brilliant scientist, he doesn't get it, and so they don't really communicate. And if they don't communicate, and what I discovered 40 years ago was, if I'm going to figure out what this is all about and how this works, I'm going to have to study everything. Now, again, amusement park design and all the rest of it. You understand things about force and torque and things like that. If you have a dinosaur that's four times the size of, say, an elephant, it can't operate in this gravity for exactly the reasons that we just spoke about. The forces are too great; it can't deal. And somebody in geology and somebody in physics isn't necessarily going to go and say, "Well, that's proof." In engineering, practical engineering, but that's what I've done. So I studied it from every possible point of view: how things work. Here you have.
+Let's go one step further. They don't even speak the same language. You notice that the language I'm speaking to you is regular English. I could have fallen for the trap as I was studying for this of learning all the really complicated words and the Latin and the six-syllable words and the complicated. I don't do that. For example, when I talk about rifts in the ocean, I call them pull-aparts.
 
-Think of this as a history. You have a smaller planet. You have no deep oceans at all. They've all closed up. In other words, you've gone backward in time, and all the oceans close up, just the way they say they opened up. What you have is you have shallow seas on the land that are maybe as much as a half mile deep, and in some cases even a little bit more. But essentially, the middle of North America is covered with water. The Rocky Mountains don't exist. The middle of Europe is covered with water, and Asia, and so you have shallow seas on the land. But you have the availability for dinosaurs to go wherever they want as they evolve from reptiles into dinosaurs. What is the choice that they're going to make on a smaller planet when the seasons begin to change? As they begin to change, as you move out from reptiles, you're going to have a reason for reptiles to become dinosaurs. They're going to sense the change, and they're going to be perhaps in the beginning the weaker of the reptiles. So they're going to be more easily chased away. So they're going to go a little bit north, away from the equator, where the bigger reptiles-I mean, they had crocodilians back in those days that were 26 feet long, drag you under the water and kill you. So you have these smaller reptiles that are moving to the north, and easily they can go to the south. Of course, they don't want to go across no man's land where the crocodilians are, so they kind of circle around. They go to the south when the weather changes. As time goes by, and their legs get bigger, and they become bigger, and they become more powerful, they can easily make these treks from the north to the south, and they can go as far as they want. And the reptiles just stay in the middle. They, that were the, in a sense, the masters of the earth for about 60 million years, have to turn over the crown to the new dinosaurs, who can migrate hemispherically, go from the north to the south, and we find their bones in the north and the south.
+[01:09:09] Art Bell:  
+Pull-aparts, huh?
+
+[01:09:09] Neal Adams:  
+I call them pull-aparts because people understand that. It's a clear thing. Somebody in physics would understand that, and somebody in geology would understand it. What happens between the sciences is they speak a different language. You can see it if you ever hear them talking. Hear a geologist talk to a physicist. What happens is you can see the eyes go dead in this guy over here because two sentences in, he doesn't understand half the words. Even though he's a brilliant scientist, he doesn't get it, and so they don't really communicate. And if they don't communicate, and what I discovered 40 years ago was, if I'm going to figure out what this is all about and how this works, I'm going to have to study everything. Now, again, amusement park design and all the rest of it. You understand things about force and torque and things like that. If you have a dinosaur that's four times the size of, say, an elephant, it can't operate in this gravity for exactly the reasons that we just spoke about. The forces are too great; it can't deal. And somebody in geology and somebody in physics isn't necessarily going to go and say, "Well, that's proof." In engineering, practical engineering, but that's what I've done. So I studied it from every possible point of view: how things work. Here you have.
+
+Think of this as a history. You have a smaller planet. You have no deep oceans at all. They've all closed up. In other words, you've gone backward in time, and all the oceans close up, just the way they say they opened up. What you have is you have shallow seas on the land that are maybe as much as a half mile deep, and in some cases even a little bit more. But essentially, the middle of North America is covered with water. The Rocky Mountains don't exist. The middle of Europe is covered with water, and Asia, and so you have shallow seas on the land. But you have the availability for dinosaurs to go wherever they want as they evolve from reptiles into dinosaurs.
+
+[01:11:01] Art Bell:  
+Yeah.
+
+[01:11:01] Neal Adams:  
+What is the choice that they're going to make on a smaller planet when the seasons begin to change? As they begin to change, as you move out from reptiles, you're going to have a reason for reptiles to become dinosaurs. They're going to sense the change, and they're going to be perhaps in the beginning the weaker of the reptiles. So they're going to be more easily chased away. So they're going to go a little bit north, away from the equator, where the bigger reptiles-I mean, they had crocodilians back in those days that were 26 feet long, drag you under the water and kill you.
+
+[01:11:35] Art Bell:  
+Mm-hmm.
+
+[01:11:36] Neal Adams:  
+So you have these smaller reptiles that are moving to the north, and easily they can go to the south. Of course, they don't want to go across no man's land where the crocodilians are, so they kind of circle around. They go to the south when the weather changes. As time goes by, and their legs get bigger, and they become bigger, and they become more powerful, they can easily make these treks from the north to the south, and they can go as far as they want. And the reptiles just stay in the middle. They, that were the, in a sense, the masters of the earth for about 60 million years, have to turn over the crown to the new dinosaurs, who can migrate hemispherically, go from the north to the south, and we find their bones in the north and the south.
 
 [01:12:18] Art Bell:  
 We do.
@@ -616,10 +640,10 @@ Right.
 The other thing is if you're trapped in the place that you live. Okay, let's say it's either the north or the south. You have a disadvantage if you have long legs. For example, if you go out into a field and you see cows, you'll notice that cows will fall asleep at night, especially as the weather gets bad. Standing up, why? Because they have this little tiny tail, and the head has these thick neck muscles, and the head can droop, but it won't fall down, and it spreads its legs. A dinosaur has a very long tail and a very long neck, generally, and a head at the end of it. If it gets cold, okay, and has to go to sleep, it will lie on the ground, and if the ground is cold, it will die. It can't survive. The advantage of the all the advantages of the dinosaurs through their history started to disappear. All the advantages to the mammals through history became advanced, and as one became advanced, the others disappeared, and at a culminating point, where mammals began to be aggressive and eat the eggs of the dinosaurs, and the dinosaurs couldn't migrate, stopped migrating, their populations dwindled rapidly, and the loss of their eggs, because of the new mammals that became aggressive, stopped their continued population of the earth. Whereas the birds continued on, and the reptiles of all things continued on just as well.
 
 [01:19:14] Art Bell:  
-Neal, what do you -
+Well, Neal, what do you - what -
 
 [01:19:14] Neal Adams:  
-What killed the dinosaurs?
+It's the Earth that killed the dinosaurs.
 
 [01:19:16] Art Bell:  
 Neal, what do you believe separated the land masses?
@@ -1302,7 +1326,13 @@ You expatriate, you. Good to talk to you. Listen to me.
 Good to talk to you, sir. What's up?
 
 [02:33:44] Caller 14:  
-I'm so happy you have somebody talking about dinosaurs. Okay, now dinosaurs. We have evidence that the dinosaurs in Antarctica hibernated during the winter. Dinosaurs, in my opinion, were the crown of creation. If they had another 5 to 7 million years, they already had a binocular vision, opposable thumbs. They would be having their iPods and stuff today.
+I'm so happy you have somebody talking about dinosaurs.
+
+[02:33:48] Art Bell:  
+Mm-hmm.
+
+[02:33:49] Caller 14:  
+Okay, now dinosaurs. We have evidence that the dinosaurs in Antarctica hibernated during the winter. Dinosaurs, in my opinion, were the crown of creation. If they had another 5 to 7 million years, they already had a binocular vision, opposable thumbs. They would be having their iPods and stuff today.
 
 [02:34:14] Neal Adams:  
 I think you're probably right.
@@ -1326,10 +1356,16 @@ Hi, Danny.
 I'm a very longtime listener, and congratulations on your move to the Philippines. I've been there myself. It's been a month, about 30 years ago, and had a couple weeks off. I was playing music and hung out on the South China Sea up there north of San Fernando, and was amazed at just how beautiful the Filipino people are, and what a beautiful country. And I've never forgotten it, and I hope to come back one day.
 
 [02:35:56] Art Bell:  
-Okay, that said, Neal, do you have? I'm sorry. Do you have a question for Neal?
+Okay, that said, Neal, do you have - I'm sorry.
+
+[02:35:58] Caller 15 (Danny Borters):  
+Yes, I - yes, I do.
+
+[02:35:59] Art Bell:  
+Do you have a question for Neal?
 
 [02:36:00] Caller 15 (Danny Borters):  
-Yes, I do. I picked up the phone when I heard him - heard you referring about the duckbill platypus bones in Antarctica. And this kind of my question to you was posed by an earlier caller about Immanuel Velikovsky's books. And I can set your mind at ease. His books are really about recent history. He basically he's a PhD in geology, astrophysics, and astronomy, and what he basically did was embark on a journey, much as Donnelly did before he wrote his 1880 book Atlantis: The Antediluvian World, and visited very many you know remote parts of the Earth. And his theory was that there were basically two major events, both which happened within the last 10,000 years, where Venus was a comet at the time, you know, wasn't stationary, and it was the first event which triggered the great flood. It passed close to the Earth, and turned it on its axis, and then there was a second event. And he basically tied it all in with Greek mythology, and you know, showed scientifically how some of the things that have been recorded in history, in the Bible, the manna from heaven. The second event was while the Israelites were fleeing Egypt, and explained how these large objects passing by the Earth, turned the Earth on its axis, and so that's a very interesting reading, and certainly nothing that would, you know, interfere with your theory, which is you know much more expanded in time and in scope.
+Yes, I do. I picked up the - I picked up the phone when I heard him - heard you referring about the duckbill platypus bones in Antarctica. And this kind of my question to you was posed by an earlier caller about Immanuel Velikovsky's books. And I can set your mind at ease. His books are really about recent history. He basically he's a PhD in geology, astrophysics, and astronomy, and what he basically did was embark on a journey, much as Donnelly did before he wrote his 1880 book Atlantis: The Antediluvian World, and visited very many you know remote parts of the Earth. And his theory was that there were basically two major events, both which happened within the last 10,000 years, where Venus was a comet at the time, you know, wasn't stationary, and it was the first event which triggered the great flood. It passed close to the Earth, and turned it on its axis, and then there was a second event. And he basically tied it all in with Greek mythology, and you know, showed scientifically how some of the things that have been recorded in history, in the Bible, the manna from heaven. The second event was while the Israelites were fleeing Egypt, and explained how these large objects passing by the Earth, turned the Earth on its axis, and so that's a very interesting reading, and certainly nothing that would, you know, interfere with your theory, which is you know much more expanded in time and in scope.
 
 [02:37:45] Neal Adams:  
 Well, considering that Venus is about the size of the Earth, to describe it as a comet is probably not very good, and since its orbit seems to be a fixed orbit, I probably would kind of negate that too. So, I guess scientifically, you'd kind of have to say that's a little difficult to swallow.

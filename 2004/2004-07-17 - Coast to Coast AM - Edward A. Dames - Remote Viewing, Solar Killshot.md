@@ -1370,13 +1370,25 @@ No, you asked me personally as an individual. I- and, you know, I'd stake my lif
 Yeah.
 
 [01:54:02] Edward A. Dames:  
-You don't say. Well, sir, you know they may. It looks like they may be flanking us to the north, and then on the other hand, they may be cutting off a logistics tail, and then a head on. He already knows all that. You don't do that. You have to put it on. You have to put your bars on the line and say they're coming this way. So that's the environment in which I grew and developed, and so I'd like to make really sure I'm right, but sometimes we're wrong. This time, it's so complex. All I can say is the kill shot's coming. These are the areas we think are safe, but this is what's going to happen, and the dynamics and the mechanics are unprecedented. So if I would be the first one to tell you I'm not gonna I don't understand the geophysics behind what's coming.
+You don't say. Well, sir, you know they may. It looks like they may be flanking us to the north, and then on the other hand, they may be cutting off a logistics tail, and then a head-on-
+
+[01:54:11] Art Bell:  
+He already knows all that.
+
+[01:54:12] Edward A. Dames:  
+You don't do that. You have to put it on. You have to put your bars on the line and say they're coming this way. So that's the environment in which I grew and developed, and so I'd like to make really sure I'm right, but sometimes we're wrong. This time, it's so complex. All I can say is the kill shot's coming. These are the areas we think are safe, but this is what's going to happen, and the dynamics and the mechanics are unprecedented. So if I would be the first one to tell you I'm not gonna I don't understand the geophysics behind what's coming.
 
 [01:54:50] Art Bell:  
 Well, you have always talked and told us about the need to live underground, which would certainly, for a time at least, I suppose, be the mode that would be the safest in view of what you're talking about here. Yes.
 
 [01:55:02] Edward A. Dames:  
-In terms of heat, yes, and in terms of the winds that would follow, either a sunburst or that's a lot of plasma pushing atmosphere around, or a real axis shift, the Earth's axis shifting, and there's a time delay, and we talked about this before, winds picking up to 300 miles an hour. Those two things, it would be advantageous to be underground or in a cement bunker or something, or in a slot canyon that would protect you from heat and wind for a period of a few weeks,
+In terms of heat, yes, and in terms of the winds that would follow, either a sunburst or that's a lot of plasma pushing atmosphere around-
+
+[01:55:11] Art Bell:  
+You bet.
+
+[01:55:11] Edward A. Dames:  
+Or a real axis shift, the Earth's axis shifting, and there's a time delay, and we talked about this before, winds picking up to 300 miles an hour. Those two things, it would be advantageous to be underground or in a cement bunker or something, or in a slot canyon that would protect you from heat and wind for a period of a few weeks,
 
 [01:55:33] Art Bell:  
 And allow you to live on to this wonderful Mad Max world, where, well, like in all the movies we've seen, everybody fends for themselves, and people are on motorcycles with machine guns and ray guns and all kinds of things.

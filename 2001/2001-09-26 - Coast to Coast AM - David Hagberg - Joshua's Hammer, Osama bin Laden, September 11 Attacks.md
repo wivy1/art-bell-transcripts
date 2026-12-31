@@ -124,7 +124,7 @@ Bye, bye. Coming up on the bottom of the hour. I'm Art Bell. This is Coast to Co
 Philadelphia freedom, New York freedom, L.A. freedom, San Francisco freedom. I have a feeling that a lot of people don't much like freedom anymore. I really do get that feeling. A lot of people don't like freedom anymore. They should go somewhere and experience what its absence is like. I've been there. It's kind of strange. It's unsettling. Actually, it's scary. Anyway, stay right where you are. We'll be right back. There is much more to do this half hour, and a great guest for you next half hour.
 
 [00:23:04] Art Bell:  
-All right, just a couple of side notes here before we push forward. Number one, if you want to see the book that I'm talking about, my wife bought this for me at Albertsons here in Pahrump, and I don't suppose her anymore. I don't know. Joshua's Hammer. I'm holding it up on my webcam picture. If you go to `artbell.com`, but I've got another reason for you to go to `artbell.com`, not just my webcam picture. There is something that's been going on with the sun now, our sun, you know, the big bright one in the sky, for I don't know, last week or two. That is absolutely astounding. I mean, absolutely astounding. And so, if you will go to my website, I've had Keith put up a picture that I can't recall. I can't recall seeing the sun like this before. We're currently having a gigantic, and I mean gigantic, solar storm. The sun spit out an X flare, and it came directly at Earth. And we're currently having a gigantic storm. But I have not seen the sun in this shape in a long time. I don't think I've ever quite seen it like this. This is astounding. And so, under what's new, I had Keith put today's satellite picture of our sun and the sunspots across the sun. Normally, it's just a nice, smooth, pretty much smooth orange ball, as seen from satellite about 1 million miles out in space. We've got a satellite that looks right at the sun. Well, take a look at today's photograph. Boy, is that a troubled sun! Boy, did NASA miss it? We have not peaked in the sun cycle. In fact, the numbers that we have now are higher than I've ever seen them. Higher than they were at the supposed peak of this sun cycle, so something I want to call your attention to. Take a look at this photograph of the sun; it will blow you away. It's on it's at `artbell.com`, and right under what's new, I think it just says. Let me see what it says. It simply says under what's new. It simply says today's sun image. Click on that, and it will render the satellite photograph of today's sun, and it's amazing. That is one troubled sun. Believe me. So be ready for anything from that side. East of the Rockies, you're on the air. Good morning.
+All right, just a couple of side notes here before we push forward. Number one, if you want to see the book that I'm talking about, my wife bought this for me at Albertsons here in Pahrump, and I don't suppose there are any more. I don't know. Joshua's Hammer. I'm holding it up on my webcam picture. If you go to `artbell.com`, but I've got another reason for you to go to `artbell.com`, not just my webcam picture. There is something that's been going on with the sun now, our sun, you know, the big bright one in the sky, for I don't know, last week or two. That is absolutely astounding. I mean, absolutely astounding. And so, if you will go to my website, I've had Keith put up a picture that I can't recall. I can't recall seeing the sun like this before. We're currently having a gigantic, and I mean gigantic, solar storm. The sun spit out an X flare, and it came directly at Earth. And we're currently having a gigantic storm. But I have not seen the sun in this shape in a long time. I don't think I've ever quite seen it like this. This is astounding. And so, under what's new, I had Keith put today's satellite picture of our sun and the sunspots across the sun. Normally, it's just a nice, smooth, pretty much smooth orange ball, as seen from satellite about 1 million miles out in space. We've got a satellite that looks right at the sun. Well, take a look at today's photograph. Boy, is that a troubled sun! Boy, did NASA miss it? We have not peaked in the sun cycle. In fact, the numbers that we have now are higher than I've ever seen them. Higher than they were at the supposed peak of this sun cycle, so something I want to call your attention to. Take a look at this photograph of the sun; it will blow you away. It's on it's at `artbell.com`, and right under what's new, I think it just says. Let me see what it says. It simply says under what's new. It simply says today's sun image. Click on that, and it will render the satellite photograph of today's sun, and it's amazing. That is one troubled sun. Believe me. So be ready for anything from that side. East of the Rockies, you're on the air. Good morning.
 
 [00:25:29] Caller 2 (Sherry):  
 Good morning.
@@ -935,26 +935,26 @@ Just you know, like the size of a small city. The Monaco, Monaco are the same th
 [01:23:20] Art Bell:  
 Well,
 
-[01:23:21] David Hagberg:  
-I want that.
+[01:23:22] David Hagberg:  
+You want that?
 
-[01:23:22] Art Bell:  
-I went Super. I went Super Bowl last year.
+[01:23:23] Art Bell:  
+I went Super- I went to Super Bowl last year.
 
-[01:23:25] David Hagberg:  
-Yeah, and they put those pictures.
+[01:23:26] David Hagberg:  
+Yeah, and they took those pictures?
 
-[01:23:26] Art Bell:  
-They scanned every face that moved through the aisle. And
+[01:23:27] Art Bell:  
+They scanned every face that moved through the aisle.
 
-[01:23:29] David Hagberg:  
-They make you feel spooky.
+[01:23:30] David Hagberg:  
+And they make you feel spooky?
 
-[01:23:30] Art Bell:  
-They did. Violated
+[01:23:31] Art Bell:  
+They did.
 
 [01:23:32] David Hagberg:  
-Big Brother.
+Violated. Big Brother.
 
 [01:23:32] Art Bell:  
 Yeah, it did. I got home and that news was breaking, and I said, "Wow."
@@ -1400,7 +1400,13 @@ Just a note before we get into this: the sunspots are caused by electromagnetism
 Okay. Anyway.
 
 [02:00:31] Caller 7:  
-From okay, all the emotion that's going on in Earth right now, it can cause Earth changes. Okay, David.
+From- okay, all the emotion that's going on on Earth right now,
+
+[02:00:36] David Hagberg:  
+There's a bunch of it.
+
+[02:00:36] Caller 7:  
+It can cause Earth changes. Okay, David.
 
 [02:00:38] David Hagberg:  
 Yes, ma'am.
@@ -1415,7 +1421,7 @@ Okay, you know you're exactly right, and I think it's all it's like if there's U
 My my,
 
 [02:02:18] David Hagberg:  
-That's because they don't checks and paper money is worthless. I mean, you know, paper trails, electronic transfers, on everything is it's a cash society and a $100 bill rules. That's the leading instrument everywhere in the world. It's the same in Saudi Arabia, any of those places, Iraq, you name it. If you want to get something done, you can give them all the riyals or whatever the currency is of that country. Give an American $100 bill and you're there. You've got it.
+That's because they don't have checks and paper money is worthless. I mean, you know, paper trails, electronic transfers, on everything is it's a cash society and a $100 bill rules. That's the leading instrument everywhere in the world. It's the same in Saudi Arabia, any of those places, Iraq, you name it. If you want to get something done, you can give them all the riyals or whatever the currency is of that country. Give an American $100 bill and you're there. You've got it.
 
 [02:02:49] Art Bell:  
 But David, that's something you can understand. Americans can understand that they still want money. They want to sell their oil. That's good. That's probably not somebody who's going to use an atomic weapon. What scares the hell out of us about Osama is he's already shown us. He just wants us dead, and that's hard to deal with.
@@ -1532,7 +1538,7 @@ You know, I thought it was a golden moment when they grounded all of the crop du
 Yep. Yep. Yep. Yep. But there's an upside of this. I mean, we're looking at the glass half full rather than half empty, aren't we? Isn't it really neat, gentlemen, that we are living in a society where we actually-I mean-the biggest thing we do is lock our car door in a parking lot of the supermarket. Isn't it? Maybe it's time for a wake-up call or something. But in my way of thinking, that's pretty-that's pretty damn neat.
 
 [02:09:06] Art Bell:  
-It is. Hold on. Will you good to go one more?
+It is. Hold on. We'll- you good to go one more?
 
 [02:09:09] David Hagberg:  
 Absolutely. If I get about five minutes, I want to go make cup of coffee.
@@ -1634,19 +1640,28 @@ Which was the ID of one of the planes, right?
 That's right.
 
 [02:15:38] Art Bell:  
-Okay. Q33
+Okay.
 
 [02:15:39] David Hagberg:  
-Base New York.
+Q33 base New York?
+
+[02:15:39] Caller 10 (Ian):  
+And-
 
 [02:15:42] Caller 10 (Ian):  
 Q33 space New York.
 
 [02:15:44] David Hagberg:  
-All space New York.
+Oh, space New York. Okay.
 
-[02:15:44] Caller 10 (Ian):  
-Okay. You type that in. You go to about a 48 font.
+[02:15:45] Caller 10 (Ian):  
+Mm-hmm.
+
+[02:15:45] David Hagberg:  
+Right.
+
+[02:15:46] Caller 10 (Ian):  
+You type that in. You go to about a 48 font.
 
 [02:15:49] Art Bell:  
 Right.
@@ -1820,7 +1835,7 @@ Well, it's real easy. What they have, I'm trying to think what they're called, m
 Wow!
 
 [02:27:18] David Hagberg:  
-The guy in Karachi has just earned $1,000 plus the commission. The guy in New York has just out $1,000 in his pocket, but he knows that sooner or later somebody in New York will want to send $1,000 to say, let somebody in Saudi Arabia, and so he'll make his money. And it evened out over the long run, and no tax laws, no nothing. It's a real easy system,
+The guy in Karachi has just earned $1,000 plus the commission. The guy in New York is just out $1,000 in his pocket, but he knows that sooner or later somebody in New York will want to send $1,000 to say, let somebody in Saudi Arabia, and so he'll make his money. And it evened out over the long run, and no tax laws, no nothing. It's a real easy system,
 
 [02:27:40] Art Bell:  
 And that's pervasive?
@@ -1937,16 +1952,16 @@ Wonderful. All right, here we go. First-time caller line. You're on the air with
 Oh yes, David. I'm in Santa Barbara, California, and I remember you mentioning a few hours ago a connection to Santa Barbara, California, and also you mentioned a town. I think it was Bowling Lawn or Bowling Green on the East Coast.
 
 [02:39:14] Art Bell:  
-So your question is, what is the connection, or yes,
+So your question is, what is the connection, or what?
 
 [02:39:16] Caller 14:  
-Yes, sir, that is correct.
+Yes. Yes, sir, that is correct.
 
 [02:39:18] Art Bell:  
 Okay, he's in Santa Barbara.
 
 [02:39:19] David Hagberg:  
-There's, I'm not telling anybody else's book. Yes, I am, but there's a book, a nonfiction book by Yossef Bodansky. It's called Bin Laden: The Man Who Declared War on America. This came out maybe three or four years ago, and in it he talks about the bin Laden organization connection. And he had, it's one of my primary research sources. He didn't have a lot of information, but he just said, I think it was Garden City, New Jersey, Santa Barbara, California, and maybe one or two other cities that were where bin Laden banking, where bin Laden money. Now, not the bin Laden family, but Osama bin Laden, where he had some connections. But they're so tenuous and so well done that we have been able to seize or freeze very little of his actual operating funds until now. So it's not information that I, you know, went out to Santa Barbara let's say and sat down with a bank manager and researched. It's something that and Bodansky is a very well-respected historian.
+There's, I'm not touting anybody else's book. Yes, I am, but there's a book, a nonfiction book by Yossef Bodansky. It's called Bin Laden: The Man Who Declared War on America. This came out maybe three or four years ago, and in it he talks about the bin Laden organization connection. And he had, it's one of my primary research sources. He didn't have a lot of information, but he just said, I think it was Garden City, New Jersey, Santa Barbara, California, and maybe one or two other cities that were where bin Laden banking, where bin Laden money. Now, not the bin Laden family, but Osama bin Laden, where he had some connections. But they're so tenuous and so well done that we have been able to seize or freeze very little of his actual operating funds until now. So it's not information that I, you know, went out to Santa Barbara let's say and sat down with a bank manager and researched. It's something that and Bodansky is a very well-respected historian.
 
 [02:40:28] Art Bell:  
 All right, let's-
@@ -2171,7 +2186,7 @@ Oh, brother.
 Yeah, brother. I know. I said I'm going to start writing the book I'm working on right now. It's called The Twenty-Third Psalm. A cross between The Exorcist and The Manchurian Candidate, and that should get people going.
 
 [02:53:18] Art Bell:  
-All right, you stand the line.
+All right, you stay on the line.
 
 [02:53:19] David Hagberg:  
 I will,

@@ -506,7 +506,13 @@ So yeah, they had infections on them. So I waited for the third one, and all ten
 All right, so thank thank thank you very very much, and you're exactly right. You know, I've heard that organs that perhaps are not available here may be available overseas. And I suppose if you really, really needed one, as in you'll die without it, that might be something you would consider doing. I don't know, but I guess there's a lot going on with that. I understand why we have the very strict regulations that we have, and they make sense. Unless you need an organ, and then I think you'll probably go get it in you know any way you can. Wildcard line, you're on the air.
 
 [00:36:25] Caller 14:  
-Hello, Art. Hey, I was wondering, do they have chemtrails in other countries other than the United States?
+Hello, Art. Greetings.
+
+[00:36:26] Art Bell:  
+Hi.
+
+[00:36:27] Caller 14:  
+Hey, I was wondering, do they have chemtrails in other countries other than the United States?
 
 [00:36:32] Art Bell:  
 Yes.
@@ -1586,7 +1592,7 @@ And basically, that's about it.
 You know, doctor, I take quite a number of international flights between Southeast Asia and the U.S. Between Europe and the U.S. And I've sort of come to the conclusion that it's impossible to take these flights without coming down with something fairly serious. What would you do on an? I've actually thought about wearing a mask on the plane, but then of course everybody's going to be looking at you with a sort of a an eye, like what does he have? So you tend not to do that. I mean, what would you do?
 
 [02:04:05] Gary C. Ridenour:  
-Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying-
+Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the NIOSH N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying-
 
 [02:04:33] Art Bell:  
 My goodness.

@@ -2666,10 +2666,16 @@ This is exactly what I was hoping would happen, Art. Is that we would connect so
 Exactly. All right, first-time caller line. You're on the air with Boris Said. Hello.
 
 [03:02:39] Caller 21 (Lou):  
-Hello. Thank you for taking my call. I'm from Las Vegas. My name is Lou, and I would like to ask you if the information that you will discover will destroy the financial institutions around the world, like money, would you release that information?
+Hello. Thank you for taking my call. I'm from Las Vegas. My name is Lou, and I would like to ask you if the information that you will discover will destroy the financial institutions around the world, like money,
+
+[03:02:57] Art Bell:  
+Hmm.
+
+[03:02:58] Caller 21 (Lou):  
+Would you release that information?
 
 [03:03:01] Art Bell:  
-You know, that's a well. Well, actually, the question goes deeper. It's a good question, but the information that might be discovered, should they come upon the Hall of Records, would tip over so many paradigms, Boris. That I've always wondered if it really would ever get released.
+Um, you know, that's a- Well, actually, the question goes deeper. It's a good question, but the information that might be discovered, should they come upon the Hall of Records, would tip over so many paradigms, Boris. That I've always wondered if it really would ever get released.
 
 [03:03:18] Boris Said:  
 Well, you know, here's the thing: we're living in the information age, right?
@@ -3047,10 +3053,16 @@ And the East West Shrine Game, and they basically they raise money so that any c
 Well, if we had Richard Hoagland here, he'd rip you to shreds.
 
 [03:16:02] Caller 26 (Scott):  
-Oh, there's all I know. There's all kinds of people that that go back and forth on this.
+Oh, there's all ki- I know there's all kinds of people that go back and forth on this.
 
 [03:16:07] Boris Said:  
-What do you think? What do you think about Lincoln's claim that not the president, but Lincoln, who wrote "Holy Blood, Holy Grail," his claim that the Masonic Order was founded to preserve the knowledge of where the descendants of Christ were.
+What do you think?
+
+[03:16:07] Caller 26 (Scott):  
+I just-
+
+[03:16:08] Boris Said:  
+What do you think about Lincoln's claim that not the president, but Lincoln, who wrote "Holy Blood, Holy Grail," his claim that the Masonic Order was founded to preserve the knowledge of where the descendants of Christ were.
 
 [03:16:23] Caller 26 (Scott):  
 I think that's probably stretching it a bit. I think that there was a good book, and at this hour of the morning, the name just escapes me, but they talk about maybe it derived out of the Knights Templar who were destroyed by the Knights Hospitaller under Philip the Fair back in France in the early 1300s, and that the reason it was so secret was that they were literally having to protect their lives, and so they made sure there were lots of rituals as far as modes of recognition and handshakes and everything, because literally there was a writ for their warrant for their arrest, and you know if they were captured, at least in France, they were executed. In most of the other countries, they weren't, but in some countries, they were. That was one speculation. I don't know. I just think it grew out of the operative masons, and they had their lodges where operative masons met, and as the stonemasonry trade decreased. I just think that they needed to bring in speculative people who were not actual masons. But masonry basically teaches a lesson. They take a moral application and they tie it to a lesson of a tool like a the 24-inch gauge is emblematical of the 24 hours of the day, where it's divided into three part equal parts for eight hours for the for devotion to God, eight hours to family, eight hours to your usual vocation. I mean that's the type of thing that that I've ever grown up with. So I read some of these books and I have a whole lot of them in my library about you know just these wild things that go on. I've joined all kinds of organizations to go. Gosh darn it! You know what? I've been in this organization now for 15 years. I've never seen that.

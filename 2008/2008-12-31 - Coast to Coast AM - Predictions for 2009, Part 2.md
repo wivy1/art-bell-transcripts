@@ -115,7 +115,7 @@ You, your family as well. Thank you, sir.
 Take care. And I think we need to take a break. Do we need to take a break? We do, right? No, oh no, we don't. Good. How about that? You know, somehow these things just escape my mind when I get on the air. I sometimes I forget breaks altogether and just blow them off. Probably age. Wildcard line, you're on the air. Hello.
 
 [00:11:01] Caller 3 (Avi):  
-Yes. So I'm so glad to be able to talk with you tonight. You know, you are the only guy since 1994 that I've really enjoyed spending my evenings with.
+Yeah, so, Art, I'm so glad to be able to talk with you tonight. You know, you are the only guy since 1994 that I've really enjoyed spending my evenings with.
 
 [00:11:13] Art Bell:  
 Really? Well, that's very flattering, but worrisome.
@@ -2794,19 +2794,22 @@ In other words, do I still think we're experiencing peak oil. Is that the questi
 Ah, yes.
 
 [01:54:52] Art Bell:  
-Yes, I think that the people who have said that we're producing as much as we're ever likely to produce, which I guess delineates the peak, are correct, and that we are producing as much as we're ever going to produce. Now, there's a little dip, obviously, because of supply and demand. Demand has slacked off at the moment significantly because of the financial crisis. But I still think we're at or near peak oil.
-
-[01:55:19] Caller 43:  
-Yes.
+Yes, I think that the people who have said that we're producing as much as we're ever likely to produce, which I guess delineates the peak, are correct, and that we are producing as much as we're ever going to produce. Now, there's a little dip, obviously, because of supply and demand. Demand has slacked off at the moment significantly because of the financial crisis. But I still think we're at or near peak oil. Yes?
 
 [01:55:21] Caller 43:  
-Well, here's my prediction. I predict that the mainstream media will admit that peak oil is a reality.
+Well, here's my prediction. I predict that the mainstream media will admit that peak oil is reality.
 
 [01:55:31] Art Bell:  
 Do you think they've been in denial?
 
 [01:55:36] Caller 43:  
-Yeah, I mean they don't really talk about it. I mean anybody can go out like on Wikipedia and look it up. Yeah, they can compare the discovery of oil to production of oil and realize we're at we're halfway through the global amount.
+Yeah.
+
+[01:55:38] Art Bell:  
+Hmm.
+
+[01:55:38] Caller 43:  
+I mean they don't really talk about it. I mean anybody can go out like on Wikipedia and look it up. Yeah, they can compare the discovery of oil to production of oil and realize we're at we're halfway through the global amount.
 
 [01:55:59] Art Bell:  
 I'd say that's right. What do you think will happen to oil prices now? It's very interesting what has occurred. You know, the oil's down what, 60, 70%, something like that. Currently at about $42 a barrel.

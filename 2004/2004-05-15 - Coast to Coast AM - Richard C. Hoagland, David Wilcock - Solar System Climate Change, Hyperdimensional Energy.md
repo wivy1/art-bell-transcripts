@@ -76,8 +76,8 @@ Altering the data.
 [00:16:25] Art Bell:  
 In other words, to show-
 
-[00:16:27] Richard C. Hoagland:  
-Their experiment, which received a positive result, actually perceived a negative result, and he was so incensed when his department would do nothing about this egregious violation of every science ethic, if not moral ethic, one can imagine.
+[00:16:26] Richard C. Hoagland:  
+Making it appear that their experiment, which received a positive result, actually perceived a negative result, and he was so incensed when his department would do nothing about this egregious violation of every science ethic, if not moral ethic, one can imagine.
 
 [00:16:44] Art Bell:  
 He resigned over that.
@@ -368,7 +368,19 @@ Actually, it hit $3 a gallon in Santa Barbara, $3.09 or something horrible like 
 For full service, it went over $4.07 last night.
 
 [00:36:58] Art Bell:  
-Yeah, I heard that. I forget where that was. It California somewhere? Los Angeles, L.A., over $4. Well, it's going to get worse, and it's going to get worse, and it's going to get a lot worse. And people, I don't think all of them grasp the real place this is going to go. I mean, this country runs on oil. All the things you buy, all of them, just about are transported by vehicles that burn fossil fuels to get them from here to there.
+Yeah, I heard that. I forget where that- Was it California somewhere?
+
+[00:37:02] Richard C. Hoagland:  
+It was Los Angeles.
+
+[00:37:03] Art Bell:  
+L.A.?
+
+[00:37:04] Richard C. Hoagland:  
+Yep.
+
+[00:37:04] Art Bell:  
+Over $4. Well, it's going to get worse, and it's going to get worse, and it's going to get a lot worse. And people, I don't think all of them grasp the real place this is going to go. I mean, this country runs on oil. All the things you buy, all of them, just about are transported by vehicles that burn fossil fuels to get them from here to there.
 
 [00:37:28] David Wilcock:  
 That's correct.
@@ -383,10 +395,16 @@ Art, I just look at this coincidence, and I cannot believe it's coincidence. It 
 Yeah, well, that's what I've always said. Just give me even a toy, something.
 
 [00:38:29] Richard C. Hoagland:  
-So Gene has that. He had that, and I wanted that for my Washington presentations. And I'm still going to get that because it wasn't just that he had it; he had access to it through other people who have done the actual research. So this is a incredibly stupid and last. All this is done is to alert everyone what the stakes really are tonight. I mean, just watch your TV screen and imagine a world where all we have to look forward to is more terrorism, higher prices, more American kids dying in places where we don't want them dying.
+So Gene has that. He had that, and I wanted that for my Washington presentations. And I'm still going to get that because it wasn't just that he had it; he had access to it through other people who have done the actual research. So this is a incredibly stupid and last. All this has done is to alert everyone what the stakes really are tonight. I mean, just watch your TV screen and imagine a world where all we have to look forward to is more terrorism, higher prices, more American kids dying in places where we don't want them dying.
 
 [00:39:10] Art Bell:  
-Deterioration of the environment. Yeah, the environment.
+Deterioration of the environment.
+
+[00:39:11] Richard C. Hoagland:  
+Reasons that are very obscure.
+
+[00:39:12] Art Bell:  
+Yeah, the environment.
 
 [00:39:13] Richard C. Hoagland:  
 Environment going to hell in a handbasket. The oceans, the atmosphere. You know, larger cases of greenhouse warming as we pour, you know, the last gas of fossil fuel into the air in an effort to keep us at some, you know, standard of living. That is the resource downward spiral I discussed the other night with George, and the reason that I wanted this audience to reach out and get me to a position to testify in front of the President's Space Commission. Well, one of the things that's happening as part of our East Coast trip in the next few weeks, I have set up a personal meeting and discussion with a key individual on the President's Space Commission. And what struck me in our conversation-this was before I actually talked to Gene-and the reason I called Gene is because I thought, okay, let's do this as a one-two punch. Let's bring these conversations into the same arena. When I talked with the commissioner, what struck me was how he was more apocalyptic than I had been on the air the other night when I talked about the resource box and how the President's space vision is our last best hope, provided we reach out and do it the smart way, the intelligent way, which involves some of the technologies and physics that Mallove had access to, and when this commissioner was talking to me, he said, he says Dick, I think this is our last chance. If we don't do it this time, we will never do it because the resources won't be there, the political will will not be there. We will be swallowed up by this monster of everybody stuck in the same room, firing in the dark at each other over a few scraps of food. I mean, my basic metaphor that I used on the air the other night, and that's what was going to bring us together in that meeting, and it was based on that meeting that I called up Gene and I said, let us think of a way to bring what you know is possible now to Washington to show people who are honest but ignorant that there is a way out of this trap. There's a way out of this box while we have time. And tonight he's not with us anymore.
@@ -932,7 +950,13 @@ Actually, they almost lost it. They also, and this was not reported, they had ma
 Yes, yes,
 
 [01:23:13] Richard C. Hoagland:  
-And we talked about the DePalma experiments in the N machine, right? If you rotate a conductor at high speed, even in the presence of no magnetic field, it develops a charge at the rim, and you can pull electron current off the rim if you put a connector between the pole and the rim. So it kind of works like a lawn sprinkler. Yeah, this goes back to Faraday in 1835, back to the 19th century physics again, which is called a homopolar generator and does not conform to any known physics.
+And we talked about the DePalma experiments in the N machine, right? If you rotate a conductor at high speed, even in the presence of no magnetic field, it develops a charge at the rim, and you can pull electron current off the rim if you put a connector between the pole and the rim. So this-
+
+[01:23:33] David Wilcock:  
+Yeah, it kind of works like a lawn sprinkler.
+
+[01:23:35] Richard C. Hoagland:  
+Yeah, this goes back to Faraday in 1835, back to the 19th century physics again, which is called a homopolar generator and does not conform to any known physics.
 
 [01:23:46] Art Bell:  
 Well, they obviously got far more than they expected.
@@ -1013,16 +1037,16 @@ I was asking David about Earth for a good reason. Well, aside from the fact that
 Do you want the long answer or the short answer?
 
 [01:30:38] Art Bell:  
-I'll always vote for the when it comes to you, Richard. Just don't even.
+I'll always vote for the sh- When it comes to you, Richard, just don't even-
 
 [01:30:43] Richard C. Hoagland:  
 And then you wonder why people ask if we have a feud going on.
 
 [01:30:49] Art Bell:  
-Short answer. All right.
+Short answer, Richard.
 
 [01:30:50] Richard C. Hoagland:  
-Do you remember the film Forbidden Planet?
+All right. Do you remember the film Forbidden Planet?
 
 [01:30:53] Art Bell:  
 Oh, so well.
@@ -1199,10 +1223,16 @@ Right. Just play along.
 Okay. Well, I can do that. I think that the Mars experience is a cautionary tale for what human beings have done over and over and over again, which is to basically kill themselves off. I think we're looking at the end product of a cataclysmic war, which round up with literal destruction of some members of the ancient solar system, and when that happened, this physics which used to work like a well-oiled machine, like a perfectly tuned Accutron watch, became broken. Now, here's where you have to understand a little bit of how the physics works. It isn't the static geometry. In other words, we're not looking at tetrahedrons and planets with you know vertices poking out through the crust. We're looking at resonance patterns in the ether, mediating the energy between dimensions. So it's kind of like sound waves or any other kind of waveform. You get what are called standing wave patterns, and those patterns can look solid, but in fact they're all energy. They're just basically patterns of energy in empty space.
 
 [01:42:28] Art Bell:  
-Well, that sounds an awful lot like David was describing the empty space that we're going to be bumping into.
+Well, that sounds an awful lot like David was describing, the Russian theory that we're going to be bumping into.
 
-[01:42:34] Richard C. Hoagland:  
-I'm talking about the space of the solar system. Yes, forget the galaxy and just think about the solar system. The nine plus maybe two more planets orbiting around the sun with little satellites orbiting around them, as they wheel around each other, these energy patterns caused by the spinning of each of the massive planets cause David's ripples in the pond. That's an excellent analogy. All right, but imagine if you had moving ripples on a stationary pond where you have overlapping rings, you would have interference patterns. You'd have constructive and destructive interference. If everything was perfectly positioned and timed and spinning at the right synchronized rate, it would all be like one extraordinary orchestra of music, something like the most amazing cantata or symphony ever written, where there was not one discordant note. But what happens if you eliminate a major section of the orchestra, blow it up, all right? You wind up with discordance. You wind up with waves that interfere as opposed to constructively reinforce. And the solar system in my model that we're living in is a broken solar system following the catastrophe, the war that resulted in the disappearance of the guys on Mars, who eventually were a tiny fragment of us that appeared here. If that's true, if we're living in the decayed ruins of the former glory of a system that worked perfectly, that was perfectly in tune, then the physics is broken, and these periodic catastrophes are these upwellings and massive energy increases and all the other things that we're seeing are not part of the normal functioning of the system. They're because it's broken, and we must use our knowledge of this physics while we have time to figure out how to fix it on the one place where we are still living, which is namely planet Earth.
+[01:42:33] Richard C. Hoagland:  
+But the empty space I'm talking about is- I'm talking about the space of the solar system.
+
+[01:42:38] Art Bell:  
+Yes.
+
+[01:42:38] Richard C. Hoagland:  
+Forget the galaxy and just think about the solar system. The nine plus maybe two more planets orbiting around the sun with little satellites orbiting around them, as they wheel around each other, these energy patterns caused by the spinning of each of the massive planets cause David's ripples in the pond. That's an excellent analogy. All right, but imagine if you had moving ripples on a stationary pond where you have overlapping rings, you would have interference patterns. You'd have constructive and destructive interference. If everything was perfectly positioned and timed and spinning at the right synchronized rate, it would all be like one extraordinary orchestra of music, something like the most amazing cantata or symphony ever written, where there was not one discordant note. But what happens if you eliminate a major section of the orchestra, blow it up, all right? You wind up with discordance. You wind up with waves that interfere as opposed to constructively reinforce. And the solar system in my model that we're living in is a broken solar system following the catastrophe, the war that resulted in the disappearance of the guys on Mars, who eventually were a tiny fragment of us that appeared here. If that's true, if we're living in the decayed ruins of the former glory of a system that worked perfectly, that was perfectly in tune, then the physics is broken, and these periodic catastrophes are these upwellings and massive energy increases and all the other things that we're seeing are not part of the normal functioning of the system. They're because it's broken, and we must use our knowledge of this physics while we have time to figure out how to fix it on the one place where we are still living, which is namely planet Earth.
 
 [01:44:41] David Wilcock:  
 We actually have a way to do that that does not violate national security, does not reveal any unforeseen technological advances, but which could actually reduce or eliminate a lot of the problems that we're having.
@@ -1343,22 +1373,22 @@ Try and explain to me how pyramids, properly placed, and I presume operating wit
 Well, that's not what-
 
 [01:56:00] Art Bell:  
-Otherwise dissonant.
+Otherwise discordant.
 
 [01:56:00] Richard C. Hoagland:  
 That's not what Zahi was trying to do.
 
 [01:56:02] Art Bell:  
-Well, Zahi-
+Well, I-
 
-[01:56:03] Richard C. Hoagland:  
-Was trying to do was-
+[01:56:02] Richard C. Hoagland:  
+Zahi was trying to do was-
 
 [01:56:03] Art Bell:  
-I know what Zahi. I know what Zahi was.
+I know what Zahi- I know what Zahi was. Now, what I'm asking is-
 
 [01:56:06] Richard C. Hoagland:  
-What I'm asking is, can I finish where we were going?
+Well, let me- Can I finish where we were going?
 
 [01:56:09] Art Bell:  
 Yes.
@@ -1892,13 +1922,19 @@ Well, we're out here really dancing on the edge. In my opinion,
 According to Gene Mallove in that last conversation, and again, I'm thinking how incredibly prescient the things he said and the things I said in that last conversation, because where Gene was when he died is that current physics, including quantum mechanics, relativity, zero point, all of it is garbage. It's bunk, complete garbage, Art. And what replaces it is something akin to what David and I have been talking about tonight, and this was from Mallove himself. And the proof of this is in the experiments conducted by reputable, exquisitely genius-level people, who have actual equipment and technology that is available to be seen on videos or in person, and certainly funded for development. And cannot get a dime of funding. In fact, his entreatment to me in our conversation was, "Dick, if you know of anybody who has an extra $10,000 or $20,000 to put into our nonprofit foundation so we can fund some of these critical experiments and keep these people alive, please let them know." And I said to him, and this is incredibly ironic. I said, "Gene, you need to come back on Coast and tell the country yourself what you've got in that drawer." And he said, "I would love to." And of course, two days later, he can't do it.
 
 [02:27:12] Art Bell:  
-All right, but it is important that we. I don't know. I felt when we started down the Burisch trail, Richard. You've looked into that. No,
+All right, but it is important that we. I don't know. I felt when we started down the Burisch trail, Richard. You've looked into that.
 
-[02:27:20] Richard C. Hoagland:  
-I have looked at Burisch, and I think it's complete disinformation.
+[02:27:19] Richard C. Hoagland:  
+No, I have looked at Burisch, and I think it's complete disinformation.
 
 [02:27:22] Art Bell:  
-Okay, I think it is complete nonsense.
+Okay.
+
+[02:27:22] Richard C. Hoagland:  
+I think it is complete nonsense.
+
+[02:27:23] Art Bell:  
+I do too.
 
 [02:27:25] Richard C. Hoagland:  
 It is. It is more noise. It's. It's like when you get to the end part of this game, Art.

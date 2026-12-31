@@ -1354,7 +1354,7 @@ Okay, well I could almost jump in on that one. There was an examination done, wh
 Right. Well, our you know skin is pliable, even though the face and skin texture of Freddy was somewhat tough, like almost like a pig skin or a hide to it. As you moved it, it would not necessarily go back in place exactly like it was prior, just like our skin.
 
 [01:13:35] Art Bell:  
-Exactly. So that would account for the slight change. And in fact, I would be surprised if there was not a change after an examination where you literally pry the mouth open.
+Exactly. So that would account for the slight change. And in fact, I would be surprised if there was not a change after an examination where you literally pried the mouth open.
 
 [01:13:47] Jonathan Reed:  
 Right.
@@ -1372,7 +1372,7 @@ Where are you?
 I'm in Louisville, Kentucky.
 
 [01:13:56] Art Bell:  
-Okay, you two will have to yell at us.
+Okay, you, too, will have to yell at us.
 
 [01:13:58] Caller 6:  
 Okay, is that better?

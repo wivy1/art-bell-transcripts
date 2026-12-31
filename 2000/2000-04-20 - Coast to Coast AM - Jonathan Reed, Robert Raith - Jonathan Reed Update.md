@@ -55,8 +55,20 @@ And barking wildly, and I didn't think much of it at the time. But soon after th
 [00:05:38] Art Bell:  
 She was over a rise from you, correct?
 
-[00:05:42] Jonathan Reed:  
-She was totally out of sight. All right, over a rise, probably close to 300, 400 feet in front of me.
+[00:05:41] Jonathan Reed:  
+She was totally out of sight.
+
+[00:05:42] Art Bell:  
+All right.
+
+[00:05:43] Jonathan Reed:  
+Over a rise,
+
+[00:05:43] Art Bell:  
+Yeah, and you could just-
+
+[00:05:44] Jonathan Reed:  
+Probably close to 300, 400 feet in front of me.
 
 [00:05:47] Art Bell:  
 Oh, okay.
@@ -146,7 +158,13 @@ Hovering in midair approximately 38 inches off of the ground.
 You got the guts and you walked up and touched that thing.
 
 [00:10:40] Jonathan Reed:  
-Yes, I heard this at first. I heard this sound, this harmonic sound through the woods. I at first thought it was another hiker or camper, and I thought these guys can help me because I really needed some help because I was so sick, I could barely move, and I was excited about the fact that maybe this was another camper. I ran to where this sound was, and I could not find anything at first. Finally, out of the woods, I saw what looked like a mirage, like a shimmering shape through the trees, right, where the trees actually looked like they were bending a little bit in the light, but in fact what I was looking at was the other side. On the other side of this grove of trees was this object, and I finally got strength enough to walk up to it, take a look, and actually fell against this hovering craft. And as I did so, I burned my hand like you would burn it if you touched dry ice. It was extremely cold.
+Yes, I heard this at first. I heard this sound, this harmonic sound through the woods. I at first thought it was another hiker or camper, and I thought these guys can help me because I really needed some help because I was so sick, I could barely move, and I was excited about the fact that maybe this was another camper. I ran to where this sound was, and I could not find anything at first. Finally, out of the woods, I saw what looked like a mirage, like a shimmering shape through the trees.
+
+[00:11:17] Art Bell:  
+Right.
+
+[00:11:17] Jonathan Reed:  
+Where the trees actually looked like they were bending a little bit in the light, but in fact what I was looking at was the other side. On the other side of this grove of trees was this object, and I finally got strength enough to walk up to it, take a look, and actually fell against this hovering craft. And as I did so, I burned my hand like you would burn it if you touched dry ice. It was extremely cold.
 
 [00:11:44] Art Bell:  
 Gotcha.
@@ -155,7 +173,13 @@ Gotcha.
 And its consistency was that of like granite or marble, hard as stone, shiny with a- almost a fibrous look underneath the shiny surface, but absolutely solid, as I first thought.
 
 [00:12:02] Art Bell:  
-And you took photographs not only of this alien with the we thought fatal wound, but of the obelisk as well. Yeah, we have those photographs on the website tonight, as we have had them before, and you can see this creature, folks, and you can see the obelisk. At any rate, you remained there for a period of time. Finally, you decided to take this creature with you. Why did you do that, by the way?
+And you took photographs not only of this alien with the we thought fatal wound, but of the obelisk as well.
+
+[00:12:09] Jonathan Reed:  
+Yes.
+
+[00:12:09] Art Bell:  
+And we have those photographs on the website tonight, as we have had them before, and you can see this creature, folks, and you can see the obelisk. At any rate, you remained there for a period of time. Finally, you decided to take this creature with you. Why did you do that, by the way?
 
 [00:12:28] Jonathan Reed:  
 Well, at first, what I was thinking is, could I hide this, hide it away from the animals that frequented this area, so that maybe I could come back and we could take it somewhere and have somebody look at this, because it was quite obviously not something that you'd see every day.
@@ -413,7 +437,7 @@ With ongoing problems being followed, with ongoing problems with computers being
 Yeah, so would I. Robert, how have you fared through this? Have you suffered any of the same problems Dr. Reed has?
 
 [00:28:32] Robert Raith:  
-I've some threats, but a lot of problems with any kind of communication that I have-telephone, cell phone, computer, everything. When I got back from Laughlin, I found that somebody had taken, had broken into my place, basically, and taken the top of my computer off and messed around inside. So it's an ongoing problem with these people. What they're looking for or how they're doing it-it's psychological, and it's done to create such incredible amounts of stress.
+I've some threats, but a lot of problems with any kind of communications that I have-telephone, cell phones, computer, everything. When I got back from Laughlin, I found that somebody had taken, had broken into my place, basically, and taken the top of my computer off and messed around inside. So it's an ongoing problem with these people. What they're looking for or how they're doing it-it's psychological, and it's done to create such incredible amounts of stress.
 
 [00:29:12] Art Bell:  
 Maybe they think one of you has evidence that you have not yet talked about or turned over or made public.
@@ -451,14 +475,17 @@ There's phone number 1-800-905-8367, 1-800-905-8367.
 [00:30:39] Art Bell:  
 And it covers in excruciating detail all of the things that fit in between this story that we've compacted together tonight, and there's a very great deal to be put in there to fill in the blanks. That's in the book, right?
 
+[00:30:54] Jonathan Reed:  
+Yeah.
+
 [00:30:54] Robert Raith:  
-That's in the book, and the emails, thousands of them, are thousands have been overwhelmingly in support. This information, you know, there's a lot of armchair investigators and all this posturing and nonsense.
+That's in the book, and the emails, thousands of them, Art, thousands have been overwhelmingly in support. This information, you know, there's a lot of armchair investigators and all this posturing and nonsense.
 
 [00:31:08] Art Bell:  
 I know.
 
 [00:31:09] Robert Raith:  
-Daniel Sheehan talked about how there's so much insight in the UFO community. We're not there to speak to them. We're here to speak to the heart and the mind of the people. And in Laughlin, it was overwhelming. The people just loved it. They were completely supportive, and it was absolutely fantastic.
+Daniel Sheehan talked about how there's so much infighting in the UFO community. We're not there to speak to them. We're here to speak to the heart and the mind of the people. And in Laughlin, it was overwhelming. The people just loved it. They were completely supportive, and it was absolutely fantastic.
 
 [00:31:29] Jonathan Reed:  
 All right, we spoke in Laughlin to over 700 people.
@@ -557,10 +584,10 @@ I'm with you there. Well, all right. So all of this is in your book. Again, it's
 Not yet.
 
 [00:37:18] Art Bell:  
-Okay. Well, what has he done?
+Okay. Well-
 
 [00:37:19] Jonathan Reed:  
-Can I give out the website address?
+Soon to be done. Can I give out the website address?
 
 [00:37:22] Art Bell:  
 Yes, you may.
@@ -632,7 +659,13 @@ Oh, successor. Excuse me.
 Art, I want to say thank you so very much for giving me the opportunity to come out from behind the rock to tell my truth, and for giving me the opportunity to do this with your listeners. Thank you so very much.
 
 [00:39:19] Art Bell:  
-Doctor, thank you. Good luck to you, and Robert, to you as well. Both of you in Japan, you're going to enjoy that.
+Doctor, thank you. Good luck to you, and Robert, to you as well. Both of you
+
+[00:39:23] Robert Raith:  
+Thank you, Art.
+
+[00:39:23] Art Bell:  
+In Japan, you're going to enjoy that.
 
 [00:39:24] Jonathan Reed:  
 Yes, and we'll be in touch, Art.

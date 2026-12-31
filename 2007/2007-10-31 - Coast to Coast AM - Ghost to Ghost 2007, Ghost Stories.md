@@ -70,13 +70,28 @@ Was this occurring when you were asleep, or
 It could just occur at any time. We could just be sitting there at that time, you know, the early '80s. We were sitting there watching some MTV or something, just sitting around hanging out, and all of a sudden, I just I said, "Hey, look, guys!" And I pulled down my shirt, and then right behind my neck is these rake marks, you know. And then it caught my like I say that show, you know, was that narrator, and they showed this same similar incident to this guy that was just in like Boston, and you know, just you know,
 
 [00:10:54] Art Bell:  
-So how did it result? Did it just go away? It
+So how did it result? Did it just go away or what?
 
 [00:10:56] Caller 2 (Raul):  
-Finally, when we moved from that duplex, it just went away. And then finally, as years went on, my people would say, "Yeah, you were a victim of a like a stigmata," and I didn't even know what that was.
+It finally, when we moved from that duplex, it just went away.
+
+[00:11:00] Art Bell:  
+Hmm.
+
+[00:11:00] Caller 2 (Raul):  
+And then finally, as years went on, my people would say, "Yeah, you were a victim of a like a stigmata," and I didn't even know what that was.
+
+[00:11:07] Art Bell:  
+Mm-hmm. Well-
 
 [00:11:07] Caller 2 (Raul):  
-You know, I didn't know about all this stuff, and so I listened. Started listening to your show, and then I started hearing more about it, and I think, you know, one of these days, I'm going to call Art. I'm going to do it. Sure enough, I get in the first call.
+You know, I didn't know about all this stuff, and so I listened. Started listening to your show.
+
+[00:11:12] Art Bell:  
+Uh-huh.
+
+[00:11:12] Caller 2 (Raul):  
+And then I started hearing more about it, and I think, you know, one of these days, I'm going to call Art. I'm going to do it. Sure enough, I get in the first call.
 
 [00:11:20] Art Bell:  
 This was, well, the second call. This was your night then. Scratches. Wonder what that could be. Not to say for sure that it's a ghost, but human scratches on the body just suddenly appearing, barely felt when they occur, but then turning up as big welts. East of the Rockies, good morning. You're on the air.
@@ -271,10 +286,10 @@ Well, sometimes insects can set them off, you know.
 Oh no, this was this wasn't set that sensitive. Like
 
 [00:24:12] Art Bell:  
-It had to be a person walking by or a car.
+Okay.
 
-[00:24:16] Caller 5:  
-But I think this was the way of the cat saying goodbye, and I'm okay because it had been hit by a car the day before.
+[00:24:13] Caller 5:  
+It had to be a person walking by or a car. But I think this was the way of the cat saying goodbye, and I'm okay because it had been hit by a car the day before.
 
 [00:24:22] Art Bell:  
 Oh, I'm sorry. You know, it could be various things appear to us, and I'm not sure if our brain makes the connection because it wants to make the connection because we want to be able to say goodbye. We want to be able to say I love you or one last thing, and so sometimes. Our brain makes that connection. Sometimes, perhaps there is a little more to it. East, make that west of the Rockies. You're on the line, Era. Good morning.
@@ -337,7 +352,13 @@ Okay, so what finally happened? Did you did it just stop or what?
 No, when I turned into the doorway, real fast, like there was this thing that I can't describe to anybody, but I have drawn pictures of it. To
 
 [00:27:58] Art Bell:  
-Okay, we'll try. You're going to have to give it a try. This thing, yes, non-human thing. I guess if it was human, you wouldn't say thing, would you?
+Okay, we'll try. You're going to have to give it a try. This thing-
+
+[00:28:02] Caller 6 (Candy):  
+Yes.
+
+[00:28:03] Art Bell:  
+Non-human thing. I guess if it was human, you wouldn't say thing, would you?
 
 [00:28:08] Caller 6 (Candy):  
 No, it was unearthly. I have no formal description of how to put into words what it looked like, but it was red.
@@ -697,10 +718,10 @@ I don't like dolls.
 That's why we do these programs. Thank you very much. We do them because these things really do happen. I've had, and I won't go into details, but I've had a few cursed things like dolls sent to me, and some pretty strange stuff happened. People come into the possession of something like what she was just talking about-that doll-and they don't know what to do with it, and so they end up. In the old days, when I was doing a five-day, six-day a week show, they'd send them to me, and they would tell me this, whatever it is, I won't go into what it was, is cursed. Well, mistakenly, I did keep something for a few days, and what a mistake that was. Good morning, West of the Rockies. You're on the air.
 
 [00:48:05] Caller 11:  
-Hello, I'm calling about a man under a table. Okay,
+Hello, I'm calling about a man under a table in Bishop, California.
 
 [00:48:09] Art Bell:  
-Turn your radio off for me, sir. That's number one.
+Okay, turn your radio off for me, sir. That's number one.
 
 [00:48:14] Caller 11:  
 Yeah, I'm calling about a ghost in Bishop, California, under a bed, under a table.
@@ -1194,8 +1215,8 @@ Well, you know that's going through my head. I was like, "Well, is he dead?"
 [01:29:23] Art Bell:  
 Well, if you're having that kind of conversation,
 
-[01:29:26] Caller 21:  
-I'm sorry.
+[01:29:23] Caller 21:  
+As I- when I look over my shoulder- I'm sorry?
 
 [01:29:26] Art Bell:  
 If you're having that kind of conversation, I'd be turning around or something. I mean,
@@ -1453,10 +1474,10 @@ I just turned off the radio.
 Okay, again, I'm hearing a lot of clicking. Where are you calling from?
 
 [01:53:16] Caller 27:  
-I'm calling from my house in San Francisco,
+I'm calling from my house in San Francisco, California.
 
 [01:53:18] Art Bell:  
-California. San Francisco, okay.
+San Francisco, okay.
 
 [01:53:20] Caller 27:  
 I'm taking it upstairs where the receiver is. I was calling to tell him the story about this place I used to live in. It was in San Jose.
@@ -1996,7 +2017,7 @@ Okay, here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend 
 Yes.
 
 [02:33:58] Caller 41:  
-Boy, oh boy, it scared me every day like that. I mean, it was something else. It was boy, you know. I guess I'm getting some payback because the thing is, after she was visiting her boyfriend, she and it was this was as it was getting dark too. You know, it was just getting starting to get dark when we went. Anyway, she starts to look for me right, and I hear her calling me, and I go, oh my gosh, what am I going to do, you know? And so I come up out of this hole, you know the hole there, and boy, she was scared to death. She saw me coming out of that hole, and it was something else. The boy, she turned really white. I felt so bad. She was so mad at me after that.
+Boy, oh boy, it scared the living daylights out of me. It was something else. It was boy, you know. I guess I'm getting some payback because the thing is, after she was visiting her boyfriend, she and it was this was as it was getting dark too. You know, it was just getting starting to get dark when we went. Anyway, she starts to look for me right, and I hear her calling me, and I go, oh my gosh, what am I going to do, you know? And so I come up out of this hole, you know the hole there, and boy, she was scared to death. She saw me coming out of that hole, and it was something else. The boy, she turned really white. I felt so bad. She was so mad at me after that.
 
 [02:34:47] Art Bell:  
 Yeah, don't. Moral of that story is: do not lie in others' graves. Listen, everybody, that's going to do it for Ghost to Ghost '07. Some pretty good ones along the way. It has been my pleasure, and who knows? Perhaps Oh Eight will do this again. From the High Desert and the Great American Southwest. I'm Art Bell. Have a great night.

@@ -327,7 +327,13 @@ It's structured to create a partnership between government and citizens.
 I know.
 
 [00:37:44] Stephen Bassett:  
-And to put the government in a servile role. And I'm saying since that's the way it's supposed to be, then that's what you have to demand.
+And to put the government in a servile role. And I'm saying since that's the way it's supposed to be,
+
+[00:37:48] Art Bell:  
+Yeah.
+
+[00:37:48] Stephen Bassett:  
+Then that's what you have to demand.
 
 [00:37:50] Art Bell:  
 Right, but here's the one thing I'll give you: you put enough money in the right pockets, and you'll pry the secret loose. Now that I believe.

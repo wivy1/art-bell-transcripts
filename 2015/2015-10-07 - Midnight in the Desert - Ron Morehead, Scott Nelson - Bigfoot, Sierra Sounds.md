@@ -644,7 +644,7 @@ Oh yes, it seems like it is. At least it has been for me. I really sometimes go 
 All right. Well, I'm going to play this next one, and then again we'll talk about it and come back, and then perhaps play it yet again. Here we go. I think.
 
 [00:55:39] Art Bell:  
-Oh, that was very, very, very different. I don't know where to start. What do you think we were hearing there?
+Oh, that was very, very, very different. I don't know where to start. What do you think we were hearing there? Scott?
 
 [00:55:50] Ron Morehead:  
 Oh, can we chime in on that?
@@ -653,10 +653,46 @@ Oh, can we chime in on that?
 Yeah, sure. Anybody, any time. I don't care.
 
 [00:55:54] Ron Morehead:  
-I think. Well, I just I give you that one because it sounds like they've got rhythm. The thing was really cold. It was a cold night, very cold, and he might have just been trying to stay warm. I don't know what the deal was. I thought I'd give you that one just because it's. I don't know what he was trying to do. I don't know if you know, Scott. Have you analyzed that one at all?
+I think-
+
+[00:55:55] Scott Nelson:  
+Yeah.
+
+[00:55:55] Ron Morehead:  
+Well, I just- I gave you that one because it sounds like they've got rhythm. The thing was really cold. It was a cold night, very cold, and he might have just been trying to stay warm. I don't know what the deal was. I thought I'd give you that one just because it's. I don't know what he was trying to do.
+
+[00:56:13] Art Bell:  
+Well, wh-
+
+[00:56:13] Ron Morehead:  
+I don't know if you know, Scott.
+
+[00:56:14] Art Bell:  
+All right, wh-
+
+[00:56:15] Ron Morehead:  
+Have you analyzed that one at all?
 
 [00:56:16] Art Bell:  
-All right, wait, wait, wait, wait, wait, wait, wait. Before you start, that sound that we heard that was like, or clicking, or I can't duplicate the sound, but was that a sound produced by the creature, or was he banging on something?
+All right, wait, wait, wait.
+
+[00:56:16] Scott Nelson:  
+Ron, was that-
+
+[00:56:17] Art Bell:  
+Wait.
+
+[00:56:17] Scott Nelson:  
+Well, was that your tape, Ron?
+
+[00:56:17] Art Bell:  
+Just- wait. Hold- wait, wait, wait. Before you start,
+
+[00:56:20] Scott Nelson:  
+Okay.
+
+[00:56:20] Art Bell:  
+That sound that we heard that was like, or clicking, or I can't duplicate the sound, but was that a sound produced by the creature, or was he banging on something?
 
 [00:56:33] Ron Morehead:  
 I don't know. We didn't see him doing whatever he was doing. He was slapping. I think he was slapping on himself. He might be slapping on a rock. I don't know.
@@ -962,13 +998,13 @@ In the creatures, not that I would, not that I would have made a notation of, th
 All right. Well, might have been a little fear in the male's voice after getting raked up and down by the female. All right, we've got another recording here. This is called Rocks Two, whatever that means.
 
 [01:16:26] Ron Morehead:  
-That mean? Can I say something about that?
+That mean- can I say something about that?
 
 [01:16:27] Art Bell:  
 Yep, please.
 
 [01:16:28] Ron Morehead:  
-It's basically what they do when they first come around. They will crack rocks. They will whoop. They will make sounds like that to, I think, as a code to another one. Again, if the people who are wanting the encounter just sit still, they will come closer and do more.
+Yeah, it's basically what they do when they first come around. They will crack rocks. They will whoop. They will make sounds like that to, I think, as a code to another one. Again, if the people who are wanting the encounter just sit still, they will come closer and do more.
 
 [01:16:44] Art Bell:  
 Okay.
@@ -1474,7 +1510,13 @@ You do.
 The oh no, I forgot what it was. I saw on Facebook here that you might be doing a couple shows, some Bigfoot conventions and whatnot in the next year. I was wondering if there's anything you wanted to talk about there. And then I had an opportunity to sit down with Bob Gimlin a few years ago. And when you talk to Bob, of course, he was the other half of the Patterson footage. Bob was there with Roger when they got that footage there. When you talk to Bob, you know he's kind of iffy as to whether or not that encounter was something he wished had happened in his life. He's had a lot of negativity come of the publicity and whatnot. Of course, he's made up for it in recent years. But overall, he kind of has said that you know he wished if he had it all over to do again that it didn't happen to him just because of that. How do you feel? What if you had it to do all over again? What if you have done the recordings and brought them forward and all of that, or what do you wish you'd kind of kept it to yourself? And thank you.
 
 [01:54:53] Ron Morehead:  
-No, I sure. Thanks for the question, but no, I would do just what I'm doing. At the time, I didn't know that I'd be doing this. Believe me, Al Berry, who is deceased now, but he's the one who talked me into just start talking about it because I could get my. Well, we were invited. He got out because he wrote the book, so the word got out, and the people that were involved in it got out. So we started talking about it. But I would do it again. It was a very exciting time. It's a very exciting time still for me. I've traveled, as you know, all over the world researching this phenomenon, and it's something I think we need to know. I need to know more, but I think I've got some ideas that are very compelling.
+No, I-
+
+[01:54:54] Art Bell:  
+Sure.
+
+[01:54:55] Ron Morehead:  
+Thanks for the question, but no, I would do just what I'm doing. At the time, I didn't know that I'd be doing this. Believe me, Al Berry, who is deceased now, but he's the one who talked me into just start talking about it because I could get my. Well, we were invited. He got out because he wrote the book, so the word got out, and the people that were involved in it got out. So we started talking about it. But I would do it again. It was a very exciting time. It's a very exciting time still for me. I've traveled, as you know, all over the world researching this phenomenon, and it's something I think we need to know. I need to know more, but I think I've got some ideas that are very compelling.
 
 [01:55:36] Art Bell:  
 It's really good that you came on this particular show because we've got spectacular audio, so people can hear this, particularly with headphones, in super fidelity. And so I'm glad you came here. With reference to, he asked you about shows, by the way.
@@ -1723,7 +1765,7 @@ And the map and all that.
 Yeah, I would leave it to the family, as you know, the person Bugs has passed away, and, I really, really, really feel that it's up to the family to decide whether to release the map or whatever.
 
 [02:07:09] Caller 5:  
-Have you heard the same thing out there that many of us have heard about the NSA showing up at his door with your map and making them take him to the graves of the Bigfoots that he?
+Have you heard the same thing out there that many of us have heard about the NSA showing up at his door with your map and making them take him to the graves of the Bigfoots that he supposedly shot and buried?
 
 [02:07:19] Art Bell:  
 No, because my map, is. Let's put it this. I don't want to talk about this, sir. I'm sorry.
@@ -1891,13 +1933,13 @@ Right?
 If you will, but the difference in these tapes is that this is language by the human definition of it. We can call those other things whale utterances if you want. You know we can call that language if you want, but it's not language by the human definition of it. Whereas these utterances are articulated exactly in the same way that we that humans do.
 
 [02:14:58] Caller 8:  
-Yeah, the way I understood the study though was that they could take any book in any language, and take all the words out of that book, throw them in, and then they start counting how many ands, buts, or this is that.
+Yeah, the way I understood the study though was that they could take any book in any language, and take all the words out of that book, throw them in, and then they start counting how many ands, buts, ors, thises, thats.
 
 [02:15:12] Scott Nelson:  
-Yes, well yes.
+Yes, well, yes.
 
-[02:15:14] Caller 8:  
-And then the least frequent word to make an arc.
+[02:15:13] Caller 8:  
+The most frequent word and then the least frequent word to make an arc.
 
 [02:15:16] Art Bell:  
 Okay, gentlemen, we've got to hold it there. We're at a break. Sorry about that. We don't have many breaks on this program. It's mostly content, but we do have one for everybody to relax every hour. This is Midnight in the Desert. I'm Art Bell.
@@ -1997,19 +2039,43 @@ I just don't believe this. I just don't believe that my Lord would allow these b
 You're going to hang up. What a chicken!
 
 [02:25:34] Caller 10 (Kurt):  
-Oh no, I won't hang up. If you want me to stay on, I'll.
+Oh no, I won't hang up. If you want me to stay on, I'll-
 
-[02:25:37] Art Bell:  
-I do. I want you to stay on. Don't say something like that and then just hang up. That's rude. Okay, I know.
+[02:25:38] Art Bell:  
+I do. I want you to stay on. Don't, don't-
 
-[02:25:43] Caller 10 (Kurt):  
-I'll. I just don't believe them. I think they're lying. I think they're full of crap.
+[02:25:39] Caller 10 (Kurt):  
+Sure.
+
+[02:25:40] Art Bell:  
+Say something like that and then just hang up. That's rude.
+
+[02:25:42] Caller 10 (Kurt):  
+Okay.
+
+[02:25:42] Art Bell:  
+Anyway-
+
+[02:25:42] Caller 10 (Kurt):  
+I know. I'll st- I just don't believe them. I think they're lying. I think they're full of crap.
 
 [02:25:47] Art Bell:  
-Okay, period. Okay, hold on, hold on. Let them respond.
+Okay.
 
-[02:25:50] Ron Morehead:  
-No reason for spending a 40 years of my life chasing this stuff.
+[02:25:48] Ron Morehead:  
+What would be-
+
+[02:25:48] Caller 10 (Kurt):  
+Period.
+
+[02:25:48] Ron Morehead:  
+What would be our reason for-
+
+[02:25:48] Art Bell:  
+Okay, hold on, hold on. Let them respond.
+
+[02:25:49] Ron Morehead:  
+What would be my reason for spending 40 years of my life chasing this stuff?
 
 [02:25:53] Art Bell:  
 Yeah. How about that?

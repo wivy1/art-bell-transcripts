@@ -126,7 +126,13 @@ Oh, it doesn't use that much power. It used high voltage, 200 million volts for 
 No, you say continuously evacuated. I understand particle beam weapons are much more effective in space where.
 
 [00:14:53] Al Bielek:  
-Oh, this was intended for ground use on the surface. Right. In space, they don't have that problem. That's very true. In any case, that was only one of the things he worked on. He also worked on a death ray system demonstrated in 1938-39 at White Sands Proving Grounds. And our friend had those notes for a number of years till they were taken, shall we say, by the government. Found out he had them in private holding, and they were removed.
+Oh, this was intended for ground use on the surface.
+
+[00:14:57] Art Bell:  
+Right.
+
+[00:14:57] Al Bielek:  
+In space, they don't have that problem. That's very true. In any case, that was only one of the things he worked on. He also worked on a death ray system demonstrated in 1938-39 at White Sands Proving Grounds. And our friend had those notes for a number of years till they were taken, shall we say, by the government. Found out he had them in private holding, and they were removed.
 
 Now he left RCA, then had more time to spend on this project and his own laboratory work. But he was still very active. And in 1940, the successful tests, and then he went on to prepare the battleship for a test at a later date.
 
@@ -705,10 +711,22 @@ Yes, and furthermore, the project, though it was scuttled by the Navy in '43, wa
 But in any case, the first one was completed, and he built a new system at the Navy, having solved the problem. In '53, they had a new test on another ship, and there was no personal side effects. Was declared a success finally, and of course they reclassified the project again and put it under the code name Project Phoenix.
 
 [01:21:34] Art Bell:  
-All right, an obvious question now: Yeah, if we have this capability now, invisibility, why not? Why are we building stealth aircraft? Why are we putting special skins on aircraft and corners that are non-reflective of radar and that sort of thing if we have technology that will do that, or is it still to the degree that you could not fit it, for example, reasonably on an airplane?
+All right, an obvious question now.
+
+[01:21:36] Al Bielek:  
+Yep.
+
+[01:21:37] Art Bell:  
+If we have this capability now, invisibility, why not? Why are we building stealth aircraft? Why are we putting special skins on aircraft and corners that are non-reflective of radar and that sort of thing if we have technology that will do that, or is it still to the degree that you could not fit it, for example, reasonably on an airplane, or-
 
 [01:21:59] Al Bielek:  
-Or no, they've long since solved that problem. We'll fit it to aircraft. It's on used on the B-1 bomber, the B-2, which is a stealth bomber.
+No, they've long since solved that problem.
+
+[01:22:02] Art Bell:  
+Well-
+
+[01:22:02] Al Bielek:  
+Fit it for aircraft. It's on used on the B-1 bomber, the B-2, which is a stealth bomber.
 
 [01:22:06] Art Bell:  
 Using this technology is being used for stealth?
@@ -1187,10 +1205,22 @@ All right, stay right there. Al Bielek, my guest. We'll be back.
 Line one, you're on the air with Al Bielek in Las Vegas. Hi.
 
 [02:00:54] Caller 9:  
-Yes, Mr. Bell. Thank you for having me on. I just caught this on my way home. Ran home real quick to get it. So if this is a stupid question that's already been asked, I was just kind of curious. And I'll hang up and take the answer on the air, on my radio. Did President Kennedy's death have anything to do with this? I'm sorry. And Fort Hood. The assassination of President Kennedy was that involved with the government? Any part of this experiment with either bringing him back or not?
+Yes, Mr. Bell. Thank you for having me on. I just caught this on my way home. Ran home real quick to get it. So if this is a stupid question that's already been asked, I was just kind of curious. And I'll hang up and take the answer on the air, on my radio. Did President Kennedy's death have anything to do with this?
+
+[02:01:13] Al Bielek:  
+I'm sorry.
+
+[02:01:13] Caller 9:  
+And for-
+
+[02:01:14] Al Bielek:  
+President whose?
+
+[02:01:15] Caller 9:  
+The assassination of President Kennedy was that involved with the government? Any part of this experiment with either bringing him back or-
 
 [02:01:23] Al Bielek:  
-Secret knowledge.
+Not to my knowledge.
 
 [02:01:24] Caller 9:  
 Okay. And as for going into the future, is his death ever solved?
@@ -1337,7 +1367,7 @@ Okay,
 And I find that I know Max Dresden, who was John von Neumann's graduate student. I was with him at the University of Kansas, and he talked about being at the von Neumann funeral in 1957, sir.
 
 [02:06:27] Al Bielek:  
-What's a funeral?
+There was a funeral.
 
 [02:06:29] Caller 12:  
 Yeah, and I have heard of Dr. Friedman, who was at the Linear Collider out at Stanford. I've heard him speak, and he seems like a very credible person. I have spoken with him just very briefly, but I've been to a couple of his lectures. He seems very credible. And thirdly, I'd like to point out something that it is possible to distort space-time, but you need something that has a very, very large mass, such as a black hole. So I have to say this, sir, that I don't.
@@ -1657,10 +1687,10 @@ Thank you.
 All right. Thank you. Out of state, you're on the air with Al Bielek. Where are you calling from, please?
 
 [02:33:21] Caller 22:  
-We're in Washington. In Washington.
+Seattle, Washington.
 
-[02:33:23] Art Bell:  
-All right. Go ahead.
+[02:33:22] Art Bell:  
+In Washington. All right. Go ahead.
 
 [02:33:23] Caller 22:  
 How are you doing tonight?
@@ -1681,28 +1711,22 @@ I have a few questions for Al. First off, are you familiar with William Cooper?
 Oh yes.
 
 [02:33:37] Caller 22:  
-And do you agree with most of what he says? Do you agree with it?
-
-[02:33:40] Al Bielek:  
-So far, with a lot of what I've heard,
-
-[02:33:42] Caller 22:  
-Do you say?
+And do you agree with most of what he says, which agrees so far with a lot of what I've heard you say?
 
 [02:33:43] Al Bielek:  
-I agree with much of what he says, in terms of the political sense, I think his information has been basically very accurate. And there is some dispute, of course. He is the one that has pushed the theory and the idea based on the films that he has shown that Mr. Greer, the driver, was the man who, in ultimately, assassinated President Kennedy. There were others who fired shots. There's no question of that. I believe Cooper is the villain.
+I agree with much of what he says, in terms of the political sense, I think his information has been basically very accurate. And there is some dispute, of course. He is the one that has pushed the theory and the idea based on the films that he has shown that Mr. Greer, the driver, was the man who, in ultimately, assassinated President Kennedy. There were others who fired shots. There's no question of that.
 
-[02:34:08] Caller 22:  
-Right.
+[02:34:06] Caller 22:  
+I've seen Cooper's films.
 
 [02:34:08] Al Bielek:  
-And again, Greer definitely pulled the trigger.
-
-[02:34:11] Caller 22:  
 Right.
 
+[02:34:08] Caller 22:  
+And again, Greer definitely pulled the trigger.
+
 [02:34:11] Al Bielek:  
-Now, even if you go back to the 1963 photos published from the original Zapruder films in Life magazine, you can clearly see, though they're not enhanced, you can see that the driver had his hands off the wheel and the Secret Service man in the right seat had his hand on the wheel. That even shows in the originals of Zapruder films published by Life magazine, but nevertheless, there is still some dispute as to whether or not Greer was the final and ultimate assassin. There are others who claim there was somebody on the knoll who fired the fatal shot, because there was more than one shot came in at that low angle.
+Right. Now, even if you go back to the 1963 photos published from the original Zapruder films in Life magazine, you can clearly see, though they're not enhanced, you can see that the driver had his hands off the wheel and the Secret Service man in the right seat had his hand on the wheel. That even shows in the originals of Zapruder films published by Life magazine, but nevertheless, there is still some dispute as to whether or not Greer was the final and ultimate assassin. There are others who claim there was somebody on the knoll who fired the fatal shot, because there was more than one shot came in at that low angle.
 
 [02:34:46] Art Bell:  
 All right, caller. Thank you. Al, you know, they just buried John Connally, and there are a lot of people who wanted the fragments in Connally's body examined. The family of Governor Connally did not.

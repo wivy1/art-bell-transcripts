@@ -1532,7 +1532,13 @@ Well, I think it's wonderful. I anytime we get anything, I think it's a it's alw
 Not get anything
 
 [01:43:13] Barbara McBeath:  
-Video and not have anything. I spent hours looking for it.
+Video and not have anything.
+
+[01:43:15] Art Bell:  
+I suppose.
+
+[01:43:16] Barbara McBeath:  
+You spend hours looking for it.
 
 [01:43:18] Art Bell:  
 I mean, but how many times is this sobering to you? I mean, when you I mean God, when you bring back that groaning and you sit down around the table and you listen to that. It's got to be. How can it not be disconcerting for you? Is what I'm trying to ask. I guess.

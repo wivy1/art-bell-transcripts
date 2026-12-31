@@ -500,7 +500,13 @@ Yeah, it was basically the people develop better and better approaches to doing 
 All right, I'm not frightened easily, but I want to read you this story. It comes from the Washington Post, Thursday, November 21st, and this one hit me squarely between the eyes. Here it is: Scientists at Rockville are to announce this morning, that date, that they plan to create a new form of life in a laboratory dish. A project that raises ethical and safety issues, but also promises to illustrate fundamental mechanics of living organisms. J. Craig Venter, the gene scientist with a history of pulling off unlikely successes, and Hamilton O. Smith, a Nobel laureate, are behind the plan. Their intent is to create a single-celled, partially man-made organism with the minimum number of genes necessary to sustain life. If the experiment works, the microscopic man-made cell will begin feeding and dividing to create a population of cells unlike any previously known to exist. To ensure safety, Smith and Venter said the cell will be deliberately hobbled. Interesting word. Render it incapable of infecting people, it will also be strictly confined, and designed, in fact, to die if it does manage to escape into the environment. More worrisome than the risk of escape, they acknowledge, is that the project could lay the scientific groundwork for a new generation of biological weapons, a risk that may force them to be selective about publishing technical details. But they said the project could also help advance the nation's ability to detect and counter existing biological weapons. Put another way, professor, they are creating life. Are they not?
 
 [00:53:53] Jon Beckwith:  
-They haven't done it yet, and I think it's there's a lot of the publicity stunt. It seems to me in this presentation, particularly the picking up on biological weapons. Clearly, they're trying to latch on to the current concern in the country and then rouse interest in their project. I think one interesting thing is Venter, who was one of the two head of one of the two groups that did decipher the human genome. Once they had the genome information, he called a press conference and said the amazing maybe amazing statement, and I'll paraphrase because there's one word in there I don't want to use exactly. But he said, "We really don't know squat, even though we have all this information. We, in a sense, we really don't know what we're doing. We still have a lot to learn."
+They haven't done it yet, and I think it's- there's a lot of- it's a publicity stunt, it seems to me, in this presentation,
+
+[00:54:01] Art Bell:  
+Really think so?
+
+[00:54:01] Jon Beckwith:  
+particularly the picking up on biological weapons. Clearly, they're trying to latch on to the current concern in the country and then rouse interest in their project. I think one interesting thing is Venter, who was one of the two head of one of the two groups that did decipher the human genome. Once they had the genome information, he called a press conference and said the amazing maybe amazing statement, and I'll paraphrase because there's one word in there I don't want to use exactly. But he said, "We really don't know squat, even though we have all this information. We, in a sense, we really don't know what we're doing. We still have a lot to learn."
 
 [00:54:41] Art Bell:  
 Gee, that builds a lot of confidence in me personally. This story actually scared me for you know a number of reasons. One is they say it would be let's just sort of go with it for a second and say they actually do this and they create this thing and somehow it finds a way not to die, gets loose and finds a way not to die. You know, life sort of clings to life, doesn't it? And so, who knows? It might, as one caller said in the last hour, it might change so that it doesn't respond to being hobbled and die quickly when it hits the atmosphere out of the petri dish or something awful. I mean, it just seems we're taking leaps that we perhaps ought not be taking, or at least not without public debate of some sort.
@@ -917,7 +923,19 @@ Mm-hmm. I remember a movie, and I can't recall the name of it. It really doesn't
 Oh yeah.
 
 [01:33:58] Art Bell:  
-Do you remember that movie? And then they were going to drop a nuclear weapon, cauterize the whole thing. I wonder if something like that is actually somewhere deeply, perhaps five levels under the White House, you know, in a library somewhere, as a plan that we might have to take. I mean, if you were scientifically consulted and you were facing some sort of horrible organism, and asked for your opinion on what best to do in a situation like that,
+Do you remember that movie?
+
+[01:33:59] Jon Beckwith:  
+Dustin Hoffman.
+
+[01:34:00] Art Bell:  
+And then they were going to drop a nuclear weapon,
+
+[01:34:03] Jon Beckwith:  
+Mm-hmm.
+
+[01:34:04] Art Bell:  
+cauterize the whole thing. I wonder if something like that is actually somewhere deeply, perhaps five levels under the White House, you know, in a library somewhere, as a plan that we might have to take. I mean, if you were scientifically consulted and you were facing some sort of horrible organism, and asked for your opinion on what best to do in a situation like that,
 
 [01:34:28] Jon Beckwith:  
 I think I'll pass on that one. I'm not really an infectious disease expert, so I'm not sure whether we need to drop atomic weapons.

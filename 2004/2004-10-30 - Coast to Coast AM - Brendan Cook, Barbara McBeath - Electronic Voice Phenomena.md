@@ -698,10 +698,10 @@ That's right. Another quick question too.
 Yes.
 
 [00:41:11] Caller 14 (Al):  
-You can have Evelyn Paglini on any time in the future.
+You gonna have Evelyn Paglini on any time in the future?
 
 [00:41:15] Art Bell:  
-Course, I'm going to have Evelyn on. She is a real witch.
+Of course, I'm going to have Evelyn on. She is a real witch.
 
 [00:41:19] Caller 14 (Al):  
 Well, she's trying to help me with a lost love of mine. So.
@@ -2818,7 +2818,7 @@ Oh, yeah.
 That's really the only video I could think that somebody might call disturbing.
 
 [02:44:31] Art Bell:  
-Well, I mean, to a lot of people, seeing an apparition or hearing an apparition's voice is disturbing. I don't care what it says; they're just not used to it. I mean, you two are used to going after and hearing these sorts of things. Most people aren't. All right. Yes, number nineteen.
+Mm-hmm. Well, I mean, to a lot of people, seeing an apparition or hearing an apparition's voice is disturbing. I don't care what it says; they're just not used to it. I mean, you two are used to going after and hearing these sorts of things. Most people aren't. All right. Yes, number nineteen.
 
 [02:44:50] Brendan Cook:  
 All right. Now this one. This was at a business in Evanston, Wyoming, and the employees that were in this that were working in this business late at night, would hear people walking around the floor. That, that, you know, they'd go search for them and wouldn't find anybody.

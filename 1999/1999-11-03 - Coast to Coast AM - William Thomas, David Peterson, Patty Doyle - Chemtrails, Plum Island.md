@@ -761,7 +761,13 @@ Right? All right. Now, Patty, you said there was a website, a government website
 Yes, I can. I can. It was the website for the United States Animal Health Association, and it is a government website. And I most certainly will as soon as the show is over.
 
 [01:12:53] Art Bell:  
-All right, get it to a webmaster. Simply send it to webmaster at artbell dot com. Webmaster at artbell dot com. All right, please continue, Will. Anything else, Patty should be talking about?
+All right, get it to a webmaster. Simply send it to webmaster at artbell dot com.
+
+[01:13:00] Patty Doyle:  
+Okay.
+
+[01:13:01] Art Bell:  
+Webmaster at artbell dot com. All right, please continue, Will. Anything else, Patty should be talking about?
 
 [01:13:08] William Thomas:  
 Two things. First, it's incredible the lab is denying work on birds. Birds are one of the most common vectors of animal diseases. If you're studying exotic animal diseases, you must be experimenting and studying birds. You must, by definition. Patty might mention a little problem, not so little actually, in Long Island Sound as we speak, with the lobsters and a certain finfish. That again, it seems to be pointing fingers to an as yet unidentified bacteria in waters adjacent to Plum Island. Patty?

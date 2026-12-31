@@ -218,16 +218,10 @@ But
 Larry, I'm telling you, I'm telling you, be careful, be careful what you say.
 
 [00:23:30] Larry Wilson:  
-Well, we'll we will we'll be glad to do it for as long as supplies last.
+Well, we'll be glad to do it for as long as supplies last. And-
 
-[00:23:34] Art Bell:  
-And
-
-[00:23:34] Larry Wilson:  
-Yeah,
-
-[00:23:36] Art Bell:  
-All right.
+[00:23:35] Art Bell:  
+Yeah. All right.
 
 [00:23:37] Larry Wilson:  
 Now now back to the story.
@@ -667,7 +661,7 @@ Yes.
 So
 
 [00:49:44] Art Bell:  
-He doesn't.
+He doesn't sound-
 
 [00:49:44] Caller 1 (John):  
 That's my one question. Is like if if God says you're not going to know when it's going to happen, you're pretty much saying we should all be ready because you know when it's going to happen. That's my first question.
@@ -980,9 +974,6 @@ I doubt it.
 
 [01:01:03] Art Bell:  
 All right, we'll pick up on that in just a moment. We're at the bottom of the hour. If you have questions for Larry Wilson, we've got another half hour.
-
-[01:01:57] Unknown Speaker 1:  
-Wilson.
 
 [01:02:47] Art Bell:  
 I call it the quickening. Gordon-Michael Scallion calls it intuitiveness. Larry Wilson calls it biblical prophecy. Others just call it science. But all of these seem to be pointing in the same direction. In a moment, more of Larry Wilson.
@@ -1507,13 +1498,19 @@ And the guy told her that this was child abuse.
 Yeah.
 
 [01:52:31] Caller 11 (Midiana):  
-You know, I just the judge
+You know, I just- I mean-
 
 [01:52:32] Art Bell:  
-Warned her that if she did not start speaking English, he would call it child abuse and remove the child from the home.
+The judge warned her that if she did not start speaking English, he would call it child abuse and remove the child from the home.
 
 [01:52:39] Caller 11 (Midiana):  
-Right. Well, She was apparently she knew some English, but she was trying Spanish first because-
+Right.
+
+[01:52:39] Art Bell:  
+Yes, I know.
+
+[01:52:39] Caller 11 (Midiana):  
+Well, she was- apparently she knew some English, but she was trying Spanish first because-
 
 [01:52:44] Art Bell:  
 Oh no, no, no! Her English was quite good. I heard her.
@@ -1594,10 +1591,7 @@ All right.
 See you later, Art.
 
 [01:55:37] Art Bell:  
-Have a good, have a good night, sir.
-
-[01:55:45] Art Bell:  
-Yeah, well, someday I suppose it will end. I'll snap myself out of this. I suppose. You know, it's just that so much of it weaves together. That's what's bothering me. I mean, Mike, who sent me the fax, has got it right. It too much of this is weaving together. You know, we're going to do. Since we're on the subject, anyway, we're going to do a special issue of our newsletter. On the quickening. That's in the planning stages right now. Knows I've got enough material for it, don't I?
+Have a good night, sir. Yeah, well, someday I suppose it will end. I'll snap myself out of this. I suppose. You know, it's just that so much of it weaves together. That's what's bothering me. I mean, Mike, who sent me the fax, has got it right. It too much of this is weaving together. You know, we're going to do. Since we're on the subject, anyway, we're going to do a special issue of our newsletter. On the quickening. That's in the planning stages right now. Knows I've got enough material for it, don't I?
 
 [01:56:53] Art Bell:  
 Well, I really just really needed this. This comes from Diane, listening to KMPC in Los Angeles, and it's a follow-up. Yesterday, yesterday, Diane sent us a story about two men who broke into a mortuary. This is really awful in Los Angeles, and stole a bunch of computers and this and that, but while they were in the mortuary, they had sex with two of the dead female bodies in the mortuary. And there is nothing to charge them with other than the break-in, I suppose, and stealing whatever they stole, because there is no law. See if you believe this: there is no law that says sex with the dead is illegal. Now, Diane is sending me a fax saying that on the half-hour news, this last half hour, KMPC reported that one of these individuals is the great nephew of a very important person here in America. And before I put this on the air, I want some verification of it elsewhere. I hope that you understand, Diane. So, you know, if somebody in L.A., please don't fax me. Call me. In fact, what I'll do is open a line for L.A. and see if I can get independent verification of this. And if I can, we'll get it on on the air right after the top of the hour news. This is the gosh darnest story I have ever seen, and here it is again, apparently still in the news in Los Angeles. So. Diane, thank you for keeping me up to date, and you've been largely on target. I've got a name here of one of these people, and you're not going to believe who he is related to. My God, what a story! So, anybody with information on this before I get it on the air, call me now from Los Angeles, please at 1-800-618-8255. I want confirmation of this, please, during the top of the hour news, the next five minutes. So I'm going to go go searching for L.A. only at 1-800-618-8255 L.A. only on that number for about five minutes. Here, we'll be right back. In most markets,
@@ -1822,7 +1816,7 @@ Right.
 Yeah, you know I understand that, but do you know? I you see, I live here near Las Vegas. I lived in Las Vegas for many years, and they do that. It's not because he's the chief of police that he got it, from my understanding.
 
 [02:14:59] Caller 16 (Rich):  
-But he didn't claim it. The illegally, if he would have claimed it,
+But he didn't claim it, see. He- illegally, if he would have claimed it, that-
 
 [02:15:03] Art Bell:  
 No. But he doesn't have to. What I'm saying is, if you're a high roller, Caesars and other casinos in Las Vegas do that all the time. It's not. It's just for people who are high rollers.
@@ -1981,10 +1975,16 @@ Yeah, you sound young. How old are you?
 I'm 24.
 
 [02:27:49] Art Bell:  
-24. I don't know if I'm a good person. I hope I am, but you know, I'm a person, and I have things and regrets in my life, and things that I've done in my life that I'm sorry for, and I'll bet even at 24 you do too. We all do.
+24. I don't know if I'm a good person. I hope I am, but you know, I'm a person, and I have things and regrets in my life, and things that I've done in my life that I'm sorry for, and I'll bet even at 24 you do too.
+
+[02:28:05] Caller 18 (Gwen):  
+Oh, yeah.
+
+[02:28:05] Art Bell:  
+We all do.
 
 [02:28:06] Caller 18 (Gwen):  
-But you learn from.
+But you learned from-
 
 [02:28:07] Art Bell:  
 Yeah, hopefully you do, and I think that I have, but gee whiz, you know, looking around me right now, we're in some horrible degeneration, and it's got to be stopped or else.
@@ -2020,7 +2020,13 @@ Correctness. Yes, it is, isn't it?
 Yeah, it's terrible here. Listen, if Colin Powell can run as a Republican, then why not Walter Mondale or Mike Dukakis? I mean, if you're not dead set against raising taxes, as far as I'm concerned, you're for them. And if you're not dead set against illegal immigration, you're for it. And those are the two big issues in this coming election.
 
 [02:32:05] Art Bell:  
-And if you're not dead set against stopping gun control, then I agree. Then you're for it.
+And if you're not dead set against stopping gun control, then you're-
+
+[02:32:09] Caller 19:  
+I agree.
+
+[02:32:09] Art Bell:  
+Then you're for it.
 
 [02:32:11] Caller 19:  
 I agree.

@@ -265,7 +265,19 @@ That's correct.
 But what I'm saying is, even if the reality were that you did occasionally concentrate on political targets, you would tell me that you didn't.
 
 [00:31:39] Edward A. Dames:  
-That's negative. I would never lie to you. I never lied to the American public. I would, if I could not tell you for reasons, then I would say. You would just say I can't talk about it, but I would not lie to you.
+That's negative. I would never lie to you.
+
+[00:31:41] Art Bell:  
+Really?
+
+[00:31:41] Edward A. Dames:  
+I never lied to the American public. I would, if I could not tell you for reasons, then I would say-
+
+[00:31:47] Art Bell:  
+You would just say, "I can't talk about it."
+
+[00:31:48] Edward A. Dames:  
+But I would not lie to you.
 
 [00:31:49] Art Bell:  
 All right, all right, all right. Good enough. I appreciate that. It's just that that's you know I would imagine our own politicians listening to this would potentially be frightened out of their socks.
@@ -426,13 +438,19 @@ Okay. The parts are are actually they're land based, earth based. They're not al
 Okay.
 
 [00:46:59] Edward A. Dames:  
-And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, "How have you gotten a hold of alien technology?" And the scientist says, "Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, "Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
+And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, "How have you gotten a hold of alien technology?" And the scientist says, "Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, "Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that slipped back in time. Art's Parts are from a time machine.
 
 [00:48:00] Art Bell:  
 Really?
 
-[00:48:00] Edward A. Dames:  
-Yes, I like that. Yeah, it's about 11 or 12 years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, '85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien. Must be, right?
+[00:48:01] Edward A. Dames:  
+Yes.
+
+[00:48:02] Art Bell:  
+I like that.
+
+[00:48:03] Edward A. Dames:  
+Yeah, it's about 11 or 12 years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, '85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien. Must be, right?
 
 [00:49:23] Art Bell:  
 Sure. Automatically. Sure.
@@ -909,10 +927,10 @@ Now there have been very, very enigmatic things happen at U.S. bases, but they r
 Well, let me tell you a little story about Gordon Cooper, the astronaut, he said that he was at Edwards Air Force Base when a military film team was filming something or another, regular duty, and they were out on a flight line and they saw a craft come down, three legs extend, the damn thing landed on the ground, they kept rolling, they had film of it. This is Gordon Cooper now, and they started moving toward this craft. It rose into the air, the three landing wheels or whatever it was extended into the craft, and it just shot straight up. Well, they had all this on film. They sent it to Washington, according to Cooper, where it disappeared for all time.
 
 [01:35:58] Edward A. Dames:  
-Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for quite a while. What aliens use are are something very, very different on, and it doesn't look like that.
+Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for quite a while. What aliens use are are something very, very different on, and it doesn't look like that. Doesn't look like a machine.
 
-[01:36:19] Art Bell:  
-Doesn't look. It's a good point, and after all, it did come down at Edwards, which is an Air Force base.
+[01:36:20] Art Bell:  
+It's a good point, and after all, it did come down at Edwards, which is an Air Force base.
 
 [01:36:24] Edward A. Dames:  
 That's correct.
@@ -1182,13 +1200,13 @@ That's rather tautological when you think about it, because how would we know? R
 Gordon-Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
 
 [01:53:52] Edward A. Dames:  
-No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in terms of the next 100 years is grim as hell. There is nothing bright about it.
+No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and humans, we see as linear. We don't- We are- What we perceive as remote viewers vis-à-vis the future of the Earth in terms of the next 100 years is grim as hell. There is nothing bright about it.
 
 [01:54:17] Art Bell:  
-What do you
+What do you s-
 
-[01:54:17] Edward A. Dames:  
-Except say that our children's children will have to rebuild the planet, and that's a it's a character building opportunity for them.
+[01:54:18] Edward A. Dames:  
+Except to say that our children's children will have to rebuild the planet, and that's a it's a character building opportunity for them.
 
 [01:54:26] Art Bell:  
 Do you have children?
@@ -1308,7 +1326,7 @@ Well, the way it's worked out is that Kihei, the area where I'm in, is the faste
 By the way, your phone is terrible.
 
 [02:05:55] Caller 1 (Dan):  
-Hang on one second, please. I've got. All right, I think this is a little bit better.
+Hang on one second, please. I've got. All right, I think this is a little bit better, isn't it?
 
 [02:06:00] Art Bell:  
 Oh, never call me on those things.
@@ -1404,10 +1422,10 @@ Sounds very genuine. I believe that from just listening that he believes what he
 Okay, let me stop you, okay, and tell you that prior to the show, I did do quite a bit of research. He supplied me with the material. Former CIA chief Stansfield Turner said, "Yes, absolutely, this is real." That's chief former chief CIA.
 
 [02:09:30] Caller 1 (Dan):  
-We're willing that they're doing it,
+Real in that they're doing it, but-
 
 [02:09:31] Art Bell:  
-But really, no, no, real, no, no, no. What he said was that, for example, they had one PSI type guy who described in very great detail, facilities in the Soviet Union. This then was verified by assets on the ground in the Soviet Union, secret installations. He described in detail, and they then later.
+Really, no, no, real, no, no, no. What he said was that, for example, they had one PSI type guy who described in very great detail, facilities in the Soviet Union. This then was verified by assets on the ground in the Soviet Union, secret installations. He described in detail, and they then later.
 
 [02:09:56] Caller 1 (Dan):  
 That's
@@ -1599,12 +1617,18 @@ The only cries I've been hearing, I mean, the White House audibly gasped yesterd
 Yeah. Oh no. I think it comes down to who's going to be gasping last, and I guarantee you, I'm already making my celebration party for November 5th. You're invited because we're going to completely dominate this. Not only do we think we can beat Bob Dole, but we're going to take back the House. I think it's very doable.
 
 [02:17:52] Art Bell:  
-Well, I've been saying right along. I don't think Bob Dole can beat Bill Clinton, but one thing's for damn sure that Bill.
+Well, I've been saying right along. I don't think Bob Dole can beat Bill Clinton, but one thing's for damn sure, that Dole- Bill-
 
 [02:17:59] Caller 3 (Charlie):  
-Let me ask you a question. Bill
+Then why- Let me ask you a question.
 
 [02:18:00] Art Bell:  
+Bill Clinton-
+
+[02:18:00] Caller 3 (Charlie):  
+If you-
+
+[02:18:01] Art Bell:  
 Bill Clinton can beat Bill Clinton.
 
 [02:18:02] Caller 3 (Charlie):  

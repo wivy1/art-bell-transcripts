@@ -2875,7 +2875,7 @@ I was driving an older car, which sat much higher, and I could see the whole ins
 A driverless.
 
 [04:19:38] Caller 32 (Stu):  
-So I burned out of there and got about to 110 and a quarter mile, I think. And I went through an S turn, taking my life in my hands, and lost sight of the Chevy partway through the turn. It was still after me. Well, I waited for his lights to reappear, but they never did. So after about a mile or so, I turned around and went back. I checked all up and down that stretch of road where I last seen him.
+So I burned out of there and got about to 110 in a quarter mile, I think. And I went through an S turn, taking my life in my hands, and lost sight of the Chevy partway through the turn. He was still after me. Well, I waited for his lights to reappear, but they never did. So after about a mile or so, I turned around and went back. I checked all up and down that stretch of road where I last seen him.
 
 [04:20:08] Art Bell:  
 No, now wait a minute. Now you risked your life doing 100 miles an hour to get away from this thing, and you turned around and went back?

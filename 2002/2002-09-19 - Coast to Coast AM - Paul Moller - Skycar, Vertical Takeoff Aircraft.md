@@ -473,7 +473,13 @@ So then you're saying the Wankel engine was the answer?
 The Wankel engine was the answer. It's interesting. The Wankel engine really never found a home other than in some limited sports cars from Mazda. But I think it was always waiting for this kind of technology because there is no other engine that would be cost-effective. You can put a turbine in, but it'd be extremely expensive.
 
 [00:57:37] Art Bell:  
-I owned a Mazda Wankel engine car. I had one for years, and you know what the really interesting thing was that I found out about it. I'm always one of those nuts who puts a compass right up front, you know, so I see which way I'm going because I hardly know. So I always put a compass on my cars, always, and I put a compass on that one, and I found out the Wankel engine produces a magnetic field, and it would permanently freeze my compass toward the Wankel engine over a period of time, and finally froze that thing toward the Wankel engine. Have you ever noticed that about the Wankel?
+I owned a Mazda Wankel engine car. I had one for years, and you know what the really interesting thing was that I found out about it. I'm always one of those nuts who puts a compass right up front, you know, so I see which way I'm going because I hardly know. So I always put a compass on my cars, always, and I put a compass on that one, and I found out the Wankel engine produces a magnetic field.
+
+[00:58:03] Paul Moller:  
+Is that right?
+
+[00:58:04] Art Bell:  
+And it would permanently freeze my compass toward the Wankel engine over a period of time, and finally froze that thing toward the Wankel engine. Have you ever noticed that about the Wankel?
 
 [00:58:15] Paul Moller:  
 No, no, I've never had that condition. We have, of course, any of the electronics we have in the vehicle are extremely heavily shielded because of the dangers of any kind of magnetic fields, whether it's from the engine,
@@ -1490,7 +1496,7 @@ It could be. It's an interesting thought.
 All right, let's go to the phone and see what's out there. First-Time Caller line, you're on the air with Dr. Paul Moller. Hi.
 
 [02:19:12] Caller 9:  
-Hello. I've enjoyed every minute of the show tonight.
+Hello. I've enjoyed every minute of the show tonight, Art.
 
 [02:19:14] Art Bell:  
 Thank you.

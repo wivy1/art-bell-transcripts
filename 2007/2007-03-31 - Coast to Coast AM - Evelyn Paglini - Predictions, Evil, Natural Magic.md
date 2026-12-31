@@ -519,7 +519,13 @@ Okay. All right.
 And again, babe, everything that you have been saying in The Day After Tomorrow and your book, The Coming Global Superstorm, that's what's going on.
 
 [00:46:48] Art Bell:  
-Well, yeah, you know, as the weather changes now, obviously, in areas where there should be moisture, there is not. So that means you're going to get all kinds of perfect conditions for fire. And if you've got somebody or somebodies out there, as you just talked about, willing to set them, then you're going to get a lot of fire. So you see a year of fire ahead.
+Well, yeah, as the wea-
+
+[00:46:48] Evelyn Paglini:  
+Yes.
+
+[00:46:49] Art Bell:  
+You know, as the weather changes now, obviously, in areas where there should be moisture, there is not. So that means you're going to get all kinds of perfect conditions for fire. And if you've got somebody or somebodies out there, as you just talked about, willing to set them, then you're going to get a lot of fire. So you see a year of fire ahead.
 
 [00:47:09] Evelyn Paglini:  
 I see the next 18 months, not just the next year ahead. The next 18 months, I'm seeing nothing but fires, and I don't like it. I'm really worried because, like I said, there's a deliberateness to some of them. Now, I'll tell you what we talked about also a year ago, which I have gotten so many letters and so many emails from people that heeded when I talked about the economy and what was going to be happening to housing, and especially those who had adjustable rate mortgages.
@@ -888,13 +894,19 @@ Damn many stories. That's what I'm saying. That to me, that seems purely evil. A
 And that's what I'm getting, Art. I'm getting more of it on the rise. I'm getting more children that are going to be harmed by not only other children, by adults, and it's bothering me.
 
 [01:13:27] Art Bell:  
-I can understand that.
+I can understand that. It bothers me a lot, too.
 
 [01:13:29] Evelyn Paglini:  
-It bothers me because there's nothing I can do. There's nothing. There's nothing I can do to stop it. I don't know what to do about it.
+Because there's nothing I can do. There's nothing. There's nothing I can do to stop it. I don't know what to do about it.
 
 [01:13:36] Art Bell:  
-And it seems like without a warning. Once they start down this road of being interested in children, there are many mental health professionals that say there is no way to stop them. They will continue to do it again and again and again and again. And if you keep them in jail for 10 years and let them out, or 20 years and let them out, they will do it again.
+And it seems like once-
+
+[01:13:36] Evelyn Paglini:  
+Except put out a warning.
+
+[01:13:38] Art Bell:  
+Once they start down this road of being interested in children, there are many mental health professionals that say there is no way to stop them. They will continue to do it again and again and again and again. And if you keep them in jail for 10 years and let them out, or 20 years and let them out, they will do it again.
 
 [01:13:58] Evelyn Paglini:  
 Yes, they will.

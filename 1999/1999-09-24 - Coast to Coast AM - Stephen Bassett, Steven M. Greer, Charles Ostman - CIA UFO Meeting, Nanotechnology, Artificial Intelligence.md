@@ -2011,13 +2011,13 @@ Okay.
 And what about? Does anybody know what's going on with the Pacifica Network?
 
 [02:56:11] Art Bell:  
-Last I heard, they were kind of back in biz as it used to be. Well,
+Last I heard, they were kind of back in biz as it used to be.
 
 [02:56:19] Caller 6:  
-I think they have a website at www...
+Well, I think they have a website at W W dot Pacifi-
 
-[02:56:20] Art Bell:  
-No, no, no, no, no! Don't give that out, please. Everybody who wants to find it can find it. I'm sorry, I just don't allow web addresses to be given out without previewing them, and I know that what you're giving out, I'm sure, is just fine. But I don't do that. I've been burned too many times, and I'm not sending people off to a site that has material on it that is objectionable and awful. I'm sure your intentions are good, and you meant well. But last I heard, with regard to the Pacifica controversy, it had generally been settled at least for a while, and everybody was back to work. And so there you are, Wildcard Line. You're on the air. Hi.
+[02:56:23] Art Bell:  
+No, no, don't. No, no. Uh-uh. Don't give that out, please. Everybody who wants to find it can find it. I'm sorry, I just don't allow web addresses to be given out without previewing them, and I know that what you're giving out, I'm sure, is just fine. But I don't do that. I've been burned too many times, and I'm not sending people off to a site that has material on it that is objectionable and awful. I'm sure your intentions are good, and you meant well. But last I heard, with regard to the Pacifica controversy, it had generally been settled at least for a while, and everybody was back to work. And so there you are, Wildcard Line. You're on the air. Hi.
 
 [02:57:03] Caller 7 (Michael):  
 Hi.

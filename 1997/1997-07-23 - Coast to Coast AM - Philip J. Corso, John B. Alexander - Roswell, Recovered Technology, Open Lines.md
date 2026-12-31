@@ -224,13 +224,19 @@ It was in transit.
 All right.
 
 [00:27:56] Philip J. Corso:  
-I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, "Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second." I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
+I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast.
+
+[00:28:14] Art Bell:  
+Mm-hmm.
+
+[00:28:15] Philip J. Corso:  
+And I told the sergeant, "Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second." I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
 
 [00:28:28] Art Bell:  
 And what do you recall seeing? You say you saw a body, Colonel.
 
 [00:28:32] Philip J. Corso:  
-I saw an extraterrestrial, skinny arms, skinny legs, under 5 feet, had a fairly large head-not large, but compared to the body, it was large-and the eyes. They were slanted eyes, no nose, no mouth, no ears, and it was floating in some liquid, and it was a gray color. And that's what I saw. Then I merely dismissed it. I figured I don't know what it is until I can corroborate it with intelligence. Maybe later. And later on, I was able to prove what it was.
+I saw an extraterrestrial, skinny arms, skinny legs, under 5 feet, had a fairly large head-not large, but compared to the body, it was large-and the eyes. They were slanted eyes, no nose, no mouth, no ears, and it was floating in some liquid, and it was a gray color. And that's what I saw. Then I merely dismissed it. I figured I don't know what it is until I can corroborate, like in intelligence. Maybe later. And later on, I was able to prove what it was.
 
 [00:29:02] Art Bell:  
 Do you know what that liquid was?
@@ -794,13 +800,13 @@ Yeah.
 So I would think that at that moment you probably thought that's exactly what was in the cabinet.
 
 [01:02:47] Philip J. Corso:  
-Yeah. Well, I had three drawer cabinet, Mosler safe, and the top drawer was I used to General Trudeau used to kid me and says that's of course those junk drawer.
+Yeah. Well, I had three drawer cabinet, Mosler safe, and the top drawer was I used to General Trudeau used to kid me and says, "That's Corso's junk drawer."
 
 [01:02:57] Art Bell:  
 Yeah.
 
 [01:02:58] Philip J. Corso:  
-And the UFOs fly in and out of that drawer, and because when I lay these artifacts on the table, they look like junk. So he took he laughed about that and said, "Of course, it's junk pile."
+And the UFOs fly in and out of that drawer, and because when I'd lay these artifacts on the table, they'd look like junk. So he took he laughed about that and said, "My- Corso's junk pile."
 
 [01:03:12] Art Bell:  
 What was in your junk pile, Colonel?
@@ -1499,7 +1505,7 @@ Well, I discussed that with Hermann Oberth, the German. I think it's in a book, 
 All right. If you had items from a crashed UFO in your office, did you at any time consider the possibility that there was potential danger, radiation, whatever else, on handling these materials?
 
 [01:45:30] Philip J. Corso:  
-Well, we considered that on the chip and an integrated circuit, like I told you, that we might be unleashing something on the world which we didn't understand. You see, Art, I'm not. I tell a lot of people, don't think that we were so intelligent that we knew what we were doing all the time. We didn't know what these things would do and how they would end up. Even fiber optics, we never knew how that would work. We didn't even know if it was wires at the time.
+Well, we considered that on the chip and an integrated circuit, like I told you, that we might be unleashing something on the world which you di- we didn't understand. You see, Art, I'm not. I tell a lot of people, don't think that we were so intelligent that we knew what we were doing all the time. We didn't know what these things would do and how they would end up. Even fiber optics, we never knew how that would work. We didn't even know if it was wires at the time.
 
 [01:45:54] Art Bell:  
 Yes, sir.
@@ -2025,7 +2031,7 @@ John McClellan of Arkansas was one of the senators.
 He mentioned him, yes.
 
 [02:17:45] Caller 5:  
-I thought he did. He later said John McCawley, but John McClellan was on the un-American committee.
+I thought he did. He later said John McCormack, but John McClellan was on the un-American committee.
 
 [02:17:53] Art Bell:  
 Yes, un-American activities.

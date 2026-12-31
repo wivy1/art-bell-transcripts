@@ -178,10 +178,16 @@ Yeah, they probably they were since 1947 have been the big cheese.
 Yeah.
 
 [00:26:49] Caller 3:  
-I am concerned about President Bush supporting these matrícula cards against the FBI advice. I mean,
+I am concerned, though, about President Bush supporting these matrícula cards against the FBI advice. I mean, this is-
 
 [00:26:55] Art Bell:  
-I understand. I heard, but can you imagine? Just going back for a second, sir. Can you imagine back in the days of J. Edgar Hoover, if somebody had walked into his office and said, "Look, J. Edgar, there's going to be this guy you're going to have to report to from now on,"
+I understand. I heard, but can you imagine? Just going back for a second, sir.
+
+[00:26:59] Caller 3:  
+Yeah.
+
+[00:26:59] Art Bell:  
+Can you imagine back in the days of J. Edgar Hoover, if somebody had walked into his office and said, "Look, J. Edgar, there's going to be this guy you're going to have to report to from now on,"
 
 [00:27:11] Caller 3:  
 He'd just get out his secret file.
@@ -873,10 +879,7 @@ Well, you're certainly displaying intent.
 Yes, and once you do this with your heart and your soul, then never, never look at it again, because if you do, you're almost saying that you don't believe that God can handle the problem.
 
 [01:12:38] Art Bell:  
-I see.
-
-[01:12:39] Evelyn Paglini:  
-Lack of faith.
+I see. Lack of faith.
 
 [01:12:40] Evelyn Paglini:  
 So, for all those people out there, make yourself a prayer box, and put your worries and your concerns, whether it be financial, whether it be about your family and your loved ones, put those concerns and those worries into a prayer box
@@ -2000,6 +2003,12 @@ But when you make yourself the empty vessel and you make yourself one with all t
 [02:15:11] Caller 15:  
 That's always the best way to go.
 
+[02:15:11] Evelyn Paglini:  
+And the vessel will be filled.
+
+[02:15:13] Caller 15:  
+Mm-hmm.
+
 [02:15:15] Art Bell:  
 All right,
 
@@ -2008,6 +2017,9 @@ I said that's always the best way to go - to be open and not put yourself into t
 
 [02:15:21] Evelyn Paglini:  
 Leave yourself outside.
+
+[02:15:22] Caller 15:  
+Mm-hmm.
 
 [02:15:23] Art Bell:  
 Okay, sir. Thank you very much for the call. Take care. So, a person really can do that. They can find out what their life should be, or what their proper path is in life. Is that right?
@@ -2556,7 +2568,13 @@ You know, I'm the one who really calls her a witch. If asked to describe herself
 That's what I'd like to hear. Thank you, Art, for that.
 
 [02:46:23] Art Bell:  
-You're very welcome. I mean, how would you describe yourself, Evelyn?
+You're very welcome. I mean-
+
+[02:46:24] Caller 24:  
+Yep.
+
+[02:46:24] Art Bell:  
+How would you describe yourself, Evelyn?
 
 [02:46:26] Evelyn Paglini:  
 Well, you're right in calling me a witch. I am a strega, which is an Italian witch. That is the way I have been raised in the strega or the Genesian tradition.
