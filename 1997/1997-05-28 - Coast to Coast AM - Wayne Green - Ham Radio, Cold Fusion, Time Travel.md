@@ -203,7 +203,7 @@ I want a geostationary satellite.
 Okay. They've got them pretty close to that. They've got them that are circling around in a fixed path.
 
 [00:12:25] Art Bell:  
-Right. I know, but I want a real one. I mean, I you and I both know, Wayne. Do you have any idea? You take the average television satellite.
+Right. I know, but I want a real one. I mean, you and I both know, Wayne. Do you have any idea? You take the average television satellite.
 
 [00:12:34] Wayne Green:  
 Mm-hmm.

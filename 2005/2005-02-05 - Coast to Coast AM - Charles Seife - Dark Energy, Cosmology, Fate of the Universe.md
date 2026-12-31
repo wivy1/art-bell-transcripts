@@ -1074,7 +1074,7 @@ They're absolutely huge. They are, let's see, a supernova is what in terms of en
 Are we talking, perhaps, by the way, about the collision of black holes producing gamma ray bursts of that sort, or what are the best guesses?
 
 [01:20:00] Charles Seife:  
-That's a very good guess, or the creation of black holes in some fashion. It has to be an extraordinarily energetic event, and the collapse of matter into a black hole is energetic. All of a sudden, a star collapses, sets the universe rippling. That it creates gravitational waves that ripple throughout the universe. In fact, a spacecraft that should go up sometime in the next decade, if the budgets go right, would be able to detect that sort of collision. And at the same time, it releases gamma radiation, X-rays that are so bright that can be seen from half a universe away.
+That's a very good guess, or the creation of black holes in some fashion. It has to be an extraordinarily energetic event, and the collapse of matter into a black hole is energetic. All of a sudden, a star collapses, sets the universe rippling. That - it creates gravitational waves that ripple throughout the universe. In fact, a spacecraft that should go up sometime in the next decade, if the budgets go right, would be able to detect that sort of collision. And at the same time, it releases gamma radiation, X-rays that are so bright that can be seen from half a universe away.
 
 [01:20:39] Art Bell:  
 So again, prior to the Big Bang, you're suggesting one alternative is there was nothing. Hard as that is to grasp.
