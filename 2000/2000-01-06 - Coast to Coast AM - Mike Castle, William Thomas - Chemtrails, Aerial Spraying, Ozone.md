@@ -62,10 +62,16 @@ Sure.
 And from the plume. Well, this wasn't one of those because there was just one spot in the sky that had two jet aircraft at high altitude, just mysteriously come apart or come together at this one point. Well, that was not a contrail. That was the other thing.
 
 [00:08:49] Art Bell:  
-A chem- a chemtrail. What we're calling chemtrails. It was a chemtrail.
+A chem-
 
-[00:08:54] Mike Castle:  
-Yeah, there was no question. And some very, very severe weather followed that just east of where I seen that, as I spoke to Richard Hogan about it, he in fact pointed that out. No, that there was some really bad stuff that happened in north and east, or excuse me, northwestern Ohio, and then along the Great Lakes. Just half of that entire sequence. Of course, I only seen one.
+[00:08:50] Mike Castle:  
+And just after that-
+
+[00:08:51] Art Bell:  
+Some kind of chemtrail. What we're calling chemtrails, for lack of a better-
+
+[00:08:53] Mike Castle:  
+It was a chemtrail. Yeah, there's no question. And some very, very severe weather followed that just east of where I seen that, as I spoke to Richard Hogan about it, he in fact pointed that out. No, that there was some really bad stuff that happened in north and east, or excuse me, northwestern Ohio, and then along the Great Lakes. Just half of that entire sequence. Of course, I only seen one.
 
 [00:09:19] Art Bell:  
 All right. Well, that's all it really takes. You've seen one that was obviously not a real contrail, but some sort of chemtrail, for lack of a better phrase. Now, you've done an awful lot of environmental work for, I guess, all your life or your adult life.
@@ -230,10 +236,16 @@ Yes, it is.
 And you think jet exhaust might be one contributive cause?
 
 [00:21:19] Mike Castle:  
-I think it may be one contributive. Yes, one thing that in fact could be greatly damaging the ozone layer, and if that's known, obviously somebody's going to try to repair that hole of those rips. And I think that's where this comes in with the chemtrails. It's just a real large in the sky spackling job, trying to patch these holes up. That's what I think on.
+I think it may be one contributive. Yes, one thing that in fact could be greatly damaging the ozone layer, and if that's known, obviously somebody's going to try to repair that hole of those rips. And I think that's where this comes in with the chemtrails. It's just a real large in the sky spackling job, trying to patch these holes up. That's what I think's going on.
 
 [00:21:46] Art Bell:  
-Well, then, okay, fine. I guess I could understand that these compounds, iron compounds, bacteria, might go up, and in some way, would they, in fact, or would there have to be more components to repair the ozone, or would these iron compounds and bacteria have a positive effect in the ozone layer?
+Well, then-
+
+[00:21:46] Mike Castle:  
+Using-
+
+[00:21:46] Art Bell:  
+Then, okay, fine. I guess I could understand that these compounds, iron compounds, bacteria, might go up, and in some way, would they, in fact, or would there have to be more components to repair the ozone, or would these iron compounds and bacteria have a positive effect in the ozone layer?
 
 [00:22:06] Mike Castle:  
 Yes, they would, because in fact, would tend to degrade the very thing that's causing the ozone to react with these compounds, I.e., ethylene dibromide, CFCs. Excuse me, CFCs, anything that in fact would be considered to be causative of depleting the ozone, reacting with ozone at that altitude, and those two things that I mentioned that Bill Thomas in fact found are bacteria using an anaerobic strain, meaning it in fact will degrade various types of materials without air, and of course there's not a lot of air up there.
@@ -518,7 +530,13 @@ I certainly would. I certainly would, and I think Richard Hoagland and along wit
 That would be the other job, I guess.
 
 [00:47:30] Mike Castle:  
-Well, yeah, yeah, we have to look around, but I think it can in fact be there can be a strategy developed on how to do this. All we use is jet.
+Well, yeah, yeah, we have to look around, but I think it can in fact be there can be a strategy developed on how to do this.
+
+[00:47:39] Art Bell:  
+Uh-huh.
+
+[00:47:39] Mike Castle:  
+All we need is the jet.
 
 [00:47:40] Art Bell:  
 Okay, if somebody has a jet, and there are lots of people who are listening to me right now who own Lear jets. In fact, when I stopped up in Colorado on the way to the Somewhere in Time reunion, there was a Lear eighty sitting there, and I went inside and talked to the pilot who knew me. So there's people listening with Lear jets. How would they or Richard or how do you think we ought to do this?
@@ -590,7 +608,7 @@ I have. They have not. Excuse me.
 You have not talked to him.
 
 [00:52:00] Mike Castle:  
-I have not talked.
+I have not talked to him.
 
 [00:52:01] Art Bell:  
 Well, you sure should be talking to him. Listen, I would like to keep you around another half hour and let you answer a couple of questions from listeners. Would you do that?
@@ -847,10 +865,19 @@ That happened. That happened two nights in a row. We were in the same part of th
 Well, if you could get details of that to somebody like Peter Gersten, who is an attorney and files Freedom of Information requests, I would bet that we could pry that information loose and find out what it was.
 
 [01:06:33] Caller 4:  
-Yes, sir. I will email you or mail or get that information to Mike somehow. All right.
+Yes, sir. I will email you, Art Bell, or get that information to Mike somehow.
 
 [01:06:39] Art Bell:  
-Have a good night. Thank you. And let me give Mike's email address again because a lot of what's really going to happen, Mike, is going to happen in your email box. So his email address is e, all lowercase now. E-K-I-M-C-A-S-T-L-E. That's ekimcastle at Yahoo dot com. And so if you have an access to an aircraft that would do what needs to be done, and the altitude we would need to get to would be what about 33,000 at least?
+All right.
+
+[01:06:40] Caller 4:  
+Have a good-
+
+[01:06:40] Mike Castle:  
+All right. Good night.
+
+[01:06:41] Art Bell:  
+Thank you. And let me give Mike's email address again because a lot of what's really going to happen, Mike, is going to happen in your email box. So his email address is e, all lowercase now. E-K-I-M-C-A-S-T-L-E. That's ekimcastle at Yahoo dot com. And so if you have an access to an aircraft that would do what needs to be done, and the altitude we would need to get to would be what about 33,000 at least?
 
 [01:07:12] Mike Castle:  
 Yes. Then thirty one, thirty. I say 35,000 feet. Obviously, that's all in the area where you have to in fact file a flight plan to go through there.
@@ -1274,7 +1301,13 @@ That's right.
 [01:48:27] Art Bell:  
 All right. So we're on it. Thank you, gentlemen.
 
-[01:48:29] Art Bell:  
+[01:48:30] Mike Castle:  
+Okay, good night.
+
+[01:48:30] William Thomas:  
+Thank you.
+
+[01:48:31] Art Bell:  
 Good night, all.
 
 [01:48:44] Art Bell:  
@@ -1596,13 +1629,13 @@ Well, how could our bodies not be a direct reflection and product of the state o
 Exactly. Yeah, it's very scary, and hope people wake up. And maybe what's going on with the spraying here? They're trying different experiments because I know it's different each time. If you've seen Strange Universe that show, there's video footage of this green goo all over the place.
 
 [01:59:23] Art Bell:  
-Oh, I saw that.
+Oh, I saw that. Yes.
 
 [01:59:24] Caller 9 (Robert):  
-Yes, that was amazing.
+Green- That was amazing. That woke me up when I saw that.
 
 [01:59:26] Art Bell:  
-That woke me up when I saw. Well, whatever it is, I would agree with the two gentlemen I had on earlier that it's a crisis response of some kind. I mean, we can speculate about what it is: biowarfare, inoculation, an attempt to remediate what's going on with the ionosphere. I don't know. I have no idea what it is, but there is some sort of crisis response going on right now, and that's what these chemtrails or whatever it is you want to call them. That's what, at least in part, what they are
+Well, whatever it is, I would agree with the two gentlemen I had on earlier that it's a crisis response of some kind. I mean, we can speculate about what it is: biowarfare, inoculation, an attempt to remediate what's going on with the ionosphere. I don't know. I have no idea what it is, but there is some sort of crisis response going on right now, and that's what these chemtrails or whatever it is you want to call them. That's what, at least in part, what they are
 
 [02:00:01] Caller 9 (Robert):  
 Exactly. Remember when Ronald Reagan? Most people think it's UFOs, which it could be, and he said weapons. If we're threatened by something from space coming down, and the whole world was affected,
