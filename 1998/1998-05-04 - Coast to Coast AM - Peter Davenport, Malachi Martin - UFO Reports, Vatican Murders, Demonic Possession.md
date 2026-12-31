@@ -1246,8 +1246,8 @@ Hi, Ron.
 [01:32:28] Malachi Martin:  
 Hi, Ron.
 
-[01:32:29] Caller 3 (Ron):  
-Hi, Father Martin. I had a question. You said that you believe that the Antichrist is alive in the world today.
+[01:32:28] Caller 3 (Ron):  
+Hi. Hi, Father Martin. I had a question. You said that you believe that the Antichrist is alive in the world today.
 
 [01:32:36] Malachi Martin:  
 Yes, I do.
@@ -1409,7 +1409,13 @@ Good morning. Where are you, sir?
 Really, this is Ron in Los Angeles.
 
 [01:37:29] Art Bell:  
-Hi, Ron. You're going to have to yell at us a little. You're not too strong.
+Hi, Ron.
+
+[01:37:30] Malachi Martin:  
+Hi, Ron.
+
+[01:37:30] Art Bell:  
+You're going to have to yell at us a little. You're not too strong.
 
 [01:37:32] Caller 5 (Ron):  
 Sorry.
@@ -1433,7 +1439,13 @@ Yes.
 Never explained to me, and I have a paradox for you. You said, "Look to the sky."
 
 [01:37:47] Malachi Martin:  
-Yes, that was in one particular period of last year.
+Yes, that was
+
+[01:37:48] Caller 5 (Ron):  
+Okay.
+
+[01:37:48] Malachi Martin:  
+In one particular period of last year.
 
 [01:37:51] Caller 5 (Ron):  
 Last year, '97. Christmas Eve, Christmas night, a halo in the sky.
@@ -1448,10 +1460,16 @@ Mm-hmm.
 There was a possibility that there would be some sign in the skies. There wasn't.
 
 [01:38:09] Caller 5 (Ron):  
-You saw halo.
+Yeah, I saw a halo.
 
 [01:38:11] Malachi Martin:  
-Yes, there was, but it wasn't. It wasn't the sign I was looking for.
+Yes, there was,
+
+[01:38:11] Caller 5 (Ron):  
+Christmas Eve.
+
+[01:38:11] Malachi Martin:  
+But it wasn't. It wasn't the sign I was looking for.
 
 [01:38:15] Caller 5 (Ron):  
 You were looking for?
@@ -1469,13 +1487,19 @@ I don't think so. And the sign I'm looking for is not of that kind.
 Would have been unmistakable.
 
 [01:38:27] Malachi Martin:  
-Unmistakable.
+Oh, unmistakable.
 
 [01:38:29] Caller 5 (Ron):  
 Well, that's my paradox. What was it?
 
 [01:38:31] Malachi Martin:  
-Well, well, Ron, I'd rather wait until we will see it because it will be in the skies in these years. It hasn't come yet.
+Well, well, Ron, I'd rather wait until we will see it because it will be in the skies
+
+[01:38:37] Caller 5 (Ron):  
+Mm-hmm.
+
+[01:38:38] Malachi Martin:  
+In these years. But it hasn't come yet.
 
 [01:38:41] Caller 5 (Ron):  
 Okay.
@@ -1643,13 +1667,13 @@ Oh, I see.
 It is a movie. West of the Rockies. You're on the air with Father Malachi Martin. Hello.
 
 [01:46:06] Caller 7 (Ron):  
-Hello. This is Ron from Vancouver Island.
+Hello. This is Ron from Vancouver. And-
 
-[01:46:09] Art Bell:  
-Hi.
+[01:46:08] Malachi Martin:  
+Hi, Ron.
 
-[01:46:10] Caller 7 (Ron):  
-And I'd just like to say, it's an honor talking to you, Father. Actually, the very first time you came on, I forget when it was, if months ago, was the very first time I started listening to Art Bell, and I've been an Art Bell fan ever since.
+[01:46:09] Caller 7 (Ron):  
+Hi. And I'd just like to say, it's an honor talking to you, Father. Actually, the very first time you came on, I forget when it was, if months ago, was the very first time I started listening to Art Bell, and I've been an Art Bell fan ever since.
 
 [01:46:27] Malachi Martin:  
 Good.
@@ -1664,7 +1688,7 @@ Yes.
 Very good.
 
 [01:46:31] Caller 7 (Ron):  
-And I was wondering, this business about the cloning, I really don't think there would if they would clone, it wouldn't really matter, because didn't wasn't Christ's truth power spiritual and didn't indeed come from God Himself.
+And I was wondering, this business about the cloning, I really don't think there would- if they would clone, it wouldn't really matter, because didn't- wasn't Christ's true power spiritual, and didn't it indeed come from God Himself?
 
 [01:46:52] Malachi Martin:  
 Well, well, yes. Christ was God. Is God.
@@ -1868,7 +1892,10 @@ Yes, this is Ron from Vancouver again.
 Hello, Ron.
 
 [01:59:22] Malachi Martin:  
-Hello, Ron.
+Hi, Ron.
+
+[01:59:22] Caller 8 (Ron):  
+Hello.
 
 [01:59:23] Art Bell:  
 Oh, you were on earlier, Ron.
@@ -1889,7 +1916,19 @@ What question is that?
 Is the sign in the sky that Father is supposed to see? Is that a sign of a cross?
 
 [01:59:37] Art Bell:  
-Well, I think you're not going to get your answer. At least, if I read his comments earlier, you will know it when you see it. In the meantime, relax. First-time caller line. Yeah, there you are, first-time caller line. You're on the air with Father Malachi Martin. Hello.
+Well, I think you're not going to get your answer. At least, if I read his comments earlier, you will know it when you see it. In the meantime, relax.
+
+[01:59:49] Malachi Martin:  
+Uh-huh.
+
+[01:59:49] Art Bell:  
+First-time caller line.
+
+[01:59:50] Malachi Martin:  
+Yes, relax.
+
+[01:59:51] Art Bell:  
+Yeah, there you are, first-time caller line. You're on the air with Father Malachi Martin. Hello.
 
 [01:59:55] Caller 9 (Eric):  
 Yes, this is Eric in Houston.
