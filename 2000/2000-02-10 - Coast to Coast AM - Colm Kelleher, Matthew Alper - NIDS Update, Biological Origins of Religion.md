@@ -2058,7 +2058,7 @@ Yes.
 I asked an ordered question and I received an ordered response.
 
 [02:27:09] Matthew Alper:  
-Oh yeah, well we're programmed in a very organized way, meant to make us survivable. The you know, and and actually there is there even is a an order to the universe because yes the universe does seem to follow all matter and energy do seem to follow these very particular laws called the laws of thermodynamics. They're the laws of nature. Does that necessarily imply, however, that there's some kind of conscious force out there that's guiding all of this?
+Oh yeah, well we're programmed in a very organized way, meant to make us survivable. The you know, and and actually there is there even is a an order to the universe because yes, the universe does seem to follow- all matter and energy do seem to follow these very particular laws called the laws of thermodynamics. They're the laws of nature. Does that necessarily imply, however, that there's some kind of conscious force out there that's guiding all of this?
 
 [02:27:36] Caller 5:  
 Yeah,
