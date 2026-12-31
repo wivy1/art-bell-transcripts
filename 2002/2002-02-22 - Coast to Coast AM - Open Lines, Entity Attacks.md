@@ -223,7 +223,13 @@ Right in front of that truck, I literally had to stand up out of the seat becaus
 Well, all right. How much of it could you make out?
 
 [00:31:00] Caller 4 (Frank):  
-Quite a bit. This thing was about 6, 7 feet in length. It was on all fours. Right. It had no tail.
+Quite a bit. This thing was about 6, 7 feet in length. It was on all fours.
+
+[00:31:07] Art Bell:  
+Right.
+
+[00:31:08] Caller 4 (Frank):  
+It had no tail.
 
 [00:31:10] Art Bell:  
 No tail.
@@ -379,10 +385,22 @@ Yeah, disappeared completely. But I don't know. Just like the most frightening v
 And it was a very rapid shaking that began as she moved backwards.
 
 [00:36:41] Caller 5 (Dustin):  
-Yeah, just like I don't know, like Almost like a vibration. Like a vibration. Yes.
+Yeah, just like I don't know, like-
+
+[00:36:43] Art Bell:  
+Almost like a vibration?
+
+[00:36:44] Caller 5 (Dustin):  
+Like a vibration. Yes.
 
 [00:36:47] Art Bell:  
-Oh man. Yeah. I appreciate the call, sir. Thank you. It reminds me a little bit of that incident in the state of Washington. Do you remember the description of by Jonathan Reed, Doctor Jonathan Reed of the alien? Do you remember the description of the alien when it was encountering the dog? Somehow or another, when he began to describe what he had seen, it sounded an awful lot like that to me. Then, of course, that poor dog literally turned inside out on itself as shaking, this vibration, very rapid back and forth vibration continued. It's kind of like the caller just described, huh? Anyway, great to have you on board. This is Friday night, Saturday morning into the weekend with Coast to Coast AM, open lines all the way. I'm Art Bell. Stay right where you are. Good morning. Open lines, leaning toward entity attacks for the night, but breaking news now has anthrax, maybe in Atlanta. Civilian workers at a U.S. Army Reserve Command headquarters found a bag containing white powder on Friday. Initial tests, and they are only initial right now, but they do anthrax again. You know that mysterious rash. I'm beginning to get fast blasts from people saying they're reading stories saying now it's beginning to affect adults as well. Interesting, interesting, interesting. East of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Gone like the wind. Wildcard line, you're on the- Oh, maybe not. Hello there. Hello there. Somebody is there somehow. Oh. Oh. Wonder what's going on with my telephone system. I can hear somebody there. Is there somebody there? Going once, going twice, gone. First-time caller line. You're on the air.
+Oh man.
+
+[00:36:48] Caller 5 (Dustin):  
+Yeah.
+
+[00:36:51] Art Bell:  
+I appreciate the call, sir. Thank you. It reminds me a little bit of that incident in the state of Washington. Do you remember the description of by Jonathan Reed, Doctor Jonathan Reed of the alien? Do you remember the description of the alien when it was encountering the dog? Somehow or another, when he began to describe what he had seen, it sounded an awful lot like that to me. Then, of course, that poor dog literally turned inside out on itself as shaking, this vibration, very rapid back and forth vibration continued. It's kind of like the caller just described, huh? Anyway, great to have you on board. This is Friday night, Saturday morning into the weekend with Coast to Coast AM, open lines all the way. I'm Art Bell. Stay right where you are. Good morning. Open lines, leaning toward entity attacks for the night, but breaking news now has anthrax, maybe in Atlanta. Civilian workers at a U.S. Army Reserve Command headquarters found a bag containing white powder on Friday. Initial tests, and they are only initial right now, but they do anthrax again. You know that mysterious rash. I'm beginning to get fast blasts from people saying they're reading stories saying now it's beginning to affect adults as well. Interesting, interesting, interesting. East of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Gone like the wind. Wildcard line, you're on the- Oh, maybe not. Hello there. Hello there. Somebody is there somehow. Oh. Oh. Wonder what's going on with my telephone system. I can hear somebody there. Is there somebody there? Going once, going twice, gone. First-time caller line. You're on the air.
 
 [00:39:22] Caller 6:  
 Hello.
@@ -466,10 +484,16 @@ He's a great guy.
 Yeah, he's a great guy, and he said, you know, after these experiences, one thing that we psychiatrists have thoroughly noted is that people absolutely lose their fear of dying. And I think I brought up your name, and he cited you as a prime example.
 
 [00:46:01] Dannion Brinkley (recording):  
-Because John knows me, we've you know what? Everybody, well, you laugh, Art. People know I stand for what I stand for, and no matter how crazy I appear to be, I'm very methodical about achieving this. I have before me, right in front of me, a grant proposal, an RFA grant proposal, Art, to the National Institute for Health for a two-year project and a budget of $200,000 to take the centers that I wrote about in my books and what they told me to do. That I have the a grant proposal in front of me now to go to the National Institute for Health in combination with the Veterans Administration to fund and finance the study of the centers with Larry Dossey as the lead prime researcher and Beverly Rubik and a couple of other and the ex head of the National Institute for Health Wayne Jonas on a board of review of this study. Wow. I mean, here it is. Here's all 260 pages filled out and ready.
+Because John knows me, we've you know what? Everybody, well, you laugh, Art. People know I stand for what I stand for, and no matter how crazy I appear to be, I'm very methodical about achieving this. I have before me, right in front of me, a grant proposal, an RFA grant proposal, Art, to the National Institute for Health for a two-year project and a budget of $200,000 to take the centers that I wrote about in my books and what they told me to do. That I have the a grant proposal in front of me now to go to the National Institute for Health in combination with the Veterans Administration to fund and finance the study of the centers with Larry Dossey as the lead prime researcher and Beverly Rubik and a couple of other and the ex head of the National Institute for Health Wayne Jonas on a board of review of this study.
 
-[00:47:03] Art Bell (recording):  
-So I know you're pursuing exactly what you were told to pursue. I remember one day being with you, Dan, in a quiet moment. We were talking about some of your IRS difficulties, and one of the funniest things I think I ever heard you say was, you know, you said, "Well, what the hell are they going to do to me? Kill me? I mean, kill me? I'll tell the IRS I welcome death."
+[00:46:57] Art Bell (recording):  
+Wow.
+
+[00:46:57] Dannion Brinkley (recording):  
+I mean, here it is. Here's all 260 pages filled out and ready. So-
+
+[00:47:04] Art Bell (recording):  
+I know you're pursuing exactly what you were told to pursue. I remember one day being with you, Dan, in a quiet moment. We were talking about some of your IRS difficulties, and one of the funniest things I think I ever heard you say was, you know, you said, "Well, what the hell are they going to do to me? Kill me? I mean, kill me? I'll tell the IRS I welcome death."
 
 [00:47:27] Dannion Brinkley (recording):  
 Yeah, but I'm not. Don't be afraid.
@@ -582,14 +606,20 @@ I believe him.
 [00:52:15] Art Bell:  
 Oh well, I absolute- thank you. I absolutely believed Colonel Corso as well. Now there was a remarkable man for whom nobody has any explanation. Nobody shoots any big holes in what the colonel said. What the colonel said stands. He is now, of course, passed away, as you probably know. But fortunately, he wrote a book about what he did before he passed. And I've never heard any challenge to any of that which he claimed. Not a shred. Wildcard line, you're on the air. Hello.
 
-[00:52:55] Caller 9:  
+[00:52:57] Caller 9:  
 Hello, Art.
 
-[00:52:58] Art Bell:  
-Yes, that.
+[00:52:57] Art Bell:  
+Hello. Yes, that would be-
 
 [00:52:58] Caller 9:  
-Yeah, you kind of dropped out there a second. I thought the phones were going bad again. Uh huh. Yeah. Before I get to my entity story, I just wanted to mention real quick. You probably got a lot of with this subject matter. You probably got a lot of Bible believers listening. You know, I just wanted to throw this out there for them.
+Yeah, you kind of dropped out there a second. I thought the phones were going bad again.
+
+[00:53:01] Art Bell:  
+Uh-huh.
+
+[00:53:02] Caller 9:  
+Yeah. Before I get to my entity story, I just wanted to mention real quick. You probably got a lot of with this subject matter. You probably got a lot of Bible believers listening. You know, I just wanted to throw this out there for them.
 
 [00:53:13] Art Bell:  
 I have a lot of Bible believers listening every night, sir.
@@ -1015,7 +1045,25 @@ Wait a minute. Wait a minute. Wait a minute. And who is the father of lies? Who 
 It could be the same Lord.
 
 [01:07:50] Caller 11 (J.C.):  
-No. What? It could be the same Lord. He. He. Father of lies. But you see, if he allows these lies to be told. No. No. No.
+No. What?
+
+[01:07:52] Art Bell:  
+It could be-
+
+[01:07:52] Caller 11 (J.C.):  
+The same Lord!
+
+[01:07:53] Art Bell:  
+He- he lets-
+
+[01:07:54] Caller 11 (J.C.):  
+Father of lies.
+
+[01:07:55] Art Bell:  
+But you see, if he allows these lies to be told-
+
+[01:08:00] Caller 11 (J.C.):  
+No. No. No.
 
 [01:08:01] Art Bell:  
 Yes. Yes. Yes.
@@ -1063,7 +1111,13 @@ He's from morons who don't know how. Morons don't have the spiritual adapt.
 You see, J.C., I let people say whatever they want to say on my program, and that includes heaven help us, even you.
 
 [01:09:32] Caller 11 (J.C.):  
-Listen, I have a right to say what I'm saying. The people who the parade of moronic, imbecilic people on your program every night is pathetic. Is it? You're and you're back to Bigfoot already the other night, please, Mister Bell.
+Listen, I have a right to say what I'm saying. The people who the parade of moronic, imbecilic people on your program every night is pathetic.
+
+[01:09:41] Art Bell:  
+Is it?
+
+[01:09:42] Caller 11 (J.C.):  
+You're and you're back to Bigfoot already the other night, please, Mister Bell.
 
 [01:09:47] Art Bell:  
 Well, what's your take on Bigfoot, J.C. Since we've got you here?
@@ -2002,7 +2056,13 @@ Yes, it would.
 Hey, another thing. I was thinking of going camping up at Area 51. Is there still activity up there by you?
 
 [01:43:21] Art Bell:  
-Listen to me. Okay. When you go up to that area, you're going to get in trouble.
+Listen. Listen to me.
+
+[01:43:23] Caller 21 (Michael):  
+Okay.
+
+[01:43:23] Art Bell:  
+When you go up to that area, you're going to get in trouble.
 
 [01:43:28] Caller 21 (Michael):  
 Well, I mean, I'll stay out of that. The no-trespass area, but I want to be in that area.
@@ -3063,7 +3123,13 @@ Well, the where it was supposedly landing was somewhere in the mall area, where 
 Could you discern whether it was coming from the ground going up or up going down?
 
 [02:19:07] Caller 27 (Blair):  
-Well, the problem was, is the sun was over my left shoulder where it was headed, and I couldn't see it extend any further out beyond one of the chemtrails that seemed to be intersecting. All right. It was just it was too bright, and but it was more. I could definitely make out where it touched ground.
+Well, the problem was, is the sun was over my left shoulder where it was headed, and I couldn't see it extend any further out beyond one of the chemtrails that seemed to be intersecting.
+
+[02:19:20] Art Bell:  
+All right.
+
+[02:19:20] Caller 27 (Blair):  
+It was just it was too bright, and but it was more. I could definitely make out where it touched ground.
 
 [02:19:26] Art Bell:  
 No, I've got it. Thank you very much. We're on to something here. Now, I don't know where it's going, but I know that, and I can confirm for you that I've had 50, 100 reports of what that man just said. It's something new, and it's something unexplained, and that's all we can call it at the moment. It could be, you can imagine, this could be some sort of military something or another. It could have something to do with the weather experimentation, and that's a WAG, which is a wild-ass guess. I have no idea if that's what it is, but we are certainly onto the fact that these things are now being seen, and that they're real, and that they are something. This many people cannot be wrong. So something new is going on out there. East of the Rockies, you're on the air. Hello. Going once. Going twice. Go on. West of the Rockies, you're on the air. Good morning.
@@ -3105,7 +3171,13 @@ Yeah, well, at the time, it was in the newspapers. There, you know, and these pe
 And stay good and close to the phone for me.
 
 [02:21:42] Caller 28:  
-Yeah, okay. I had to put in my two cents' worth, and I said, well, I said, you know, it's people were saying like, well, they didn't believe in such things, and I said, well, I said those teenagers killed a family, and they said that's why they did it, and I said, so I kind of tend to, you know, put a little credence to what they're saying. I said maybe not in a Hollywood vampire sort of a bat kind of a flying way, but I said there are some odd people that do some real weird things. Yes, there are. So an older man's voice immediately came on, and he said, I've been waiting to hear from you. He said, I've been waiting. He said, I am what you're talking about, and I thought, right, yeah, this is somebody. He's just awake at night, just like me, surfing around on the channels and listening. Well, I started to ask him a few questions, and he said, "Well, before I answer any questions, you're going to have to do something for me." And I says, "Yeah, what would that be?" And he said, "You're going to have to close your eyes and listen to what I'm saying." And I thought, right. So I left my eyes open, and I says, "Yeah, okay." He says, "He says I said close your eyes," and I said, "In other words, like you knew, you know." And the gist of the matter was-
+Yeah, okay. I had to put in my two cents' worth, and I said, well, I said, you know, it's people were saying like, well, they didn't believe in such things, and I said, well, I said those teenagers killed a family, and they said that's why they did it, and I said, so I kind of tend to, you know, put a little credence to what they're saying. I said maybe not in a Hollywood vampire sort of a bat kind of a flying way, but I said there are some odd people that do some real weird things.
+
+[02:22:17] Art Bell:  
+Yes, there are.
+
+[02:22:17] Caller 28:  
+And so an older man's voice immediately came on, and he said, I've been waiting to hear from you. He said, I've been waiting. He said, I am what you're talking about, and I thought, right, yeah, this is somebody. He's just awake at night, just like me, surfing around on the channels and listening. Well, I started to ask him a few questions, and he said, "Well, before I answer any questions, you're going to have to do something for me." And I says, "Yeah, what would that be?" And he said, "You're going to have to close your eyes and listen to what I'm saying." And I thought, right. So I left my eyes open, and I says, "Yeah, okay." He says, "He says I said close your eyes," and I said, "In other words, like you knew, you know." And the gist of the matter was-
 
 [02:23:08] Art Bell:  
 You closed your eyes.

@@ -167,7 +167,13 @@ It's got to be pretty great. I mean, there is NASA. There's the United States go
 All it has to be is the right guy at the right place at the right time with a screwdriver. Because if you're dealing with civilian programs, let's take the U.S. and the British on this latest mission for example, where scientists would be loath to even begin prior to the concept of terrorism to think that civilian spacecraft headed out there where there's nothing of monetary value and nothing of social value.
 
 [00:14:57] Art Bell:  
-Well, it's pure science. Well,
+Well.
+
+[00:14:57] Richard C. Hoagland:  
+It's pure science.
+
+[00:14:58] Art Bell:  
+Well,
 
 [00:14:59] Richard C. Hoagland:  
 You know, no one would even think of the idea of sabotage. Therefore, there's no security.
@@ -206,9 +212,15 @@ And they you know put alternate power on and air conditioning and all that. Well
 Pretty incredible.
 
 [00:16:16] Richard C. Hoagland:  
-There were iron filings, newspapers, bits of glass, all kinds of bizarre junk, garbage, and there was no way that this stuff could get through the filters because the filters are micron-sized screens. Well, all right.
+There were iron filings, newspapers, bits of glass, all kinds of bizarre junk, garbage, and there was no way that this stuff could get through the filters because the filters are micron-sized screens
 
 [00:16:29] Art Bell:  
+Well, all right.
+
+[00:16:29] Richard C. Hoagland:  
+In the air hoses.
+
+[00:16:30] Art Bell:  
 All right. Horrid as that is,
 
 [00:16:31] Richard C. Hoagland:  
@@ -266,10 +278,28 @@ But as you know, when it was en route, three days before it got to Mars in 1993,
 Yes, I recall that.
 
 [00:17:24] Richard C. Hoagland:  
-Yes, and no one ever heard from it.
+Yes, and no one ever heard from it again.
 
 [00:17:26] Art Bell:  
-But okay, but that's bad news on one mission. That I mean, my God, Richard, we're talking about Richard. Where was the security? Vision from Russia.
+But okay, but that's bad news on one mission.
+
+[00:17:31] Richard C. Hoagland:  
+Bad?
+
+[00:17:31] Art Bell:  
+I mean, my God, Richard,
+
+[00:17:32] Richard C. Hoagland:  
+Execrable!
+
+[00:17:32] Art Bell:  
+We're talking about, we're talking about- I mean,
+
+[00:17:34] Richard C. Hoagland:  
+Where was the security, Art?
+
+[00:17:34] Art Bell:  
+Missions from Russia, from the U.S.
 
 [00:17:36] Richard C. Hoagland:  
 Wait, wait, wait. Where was the security?
@@ -635,10 +665,10 @@ But that is not consistent with the other things you've said.
 Because the money is not equal, Art.
 
 [00:35:24] Art Bell:  
-Well, even so, Richard, the reporting back of microbial life existing on Mars would be, I mean, gigantic news, and would lead to the rest of it. So why aren't you consistently saying this was sabotaged? Because
+Well, even so, Richard, the reporting back of microbial life existing on Mars would be, I mean, gigantic news, and would lead to the rest of it. So why aren't you consistently saying this was sabotaged?
 
 [00:35:41] Richard C. Hoagland:  
-We're comparing apples and oranges. If we had an $800 million mission and it went splat, then I'd say aha. But the fact is that these things are incredibly difficult. I mean, look how close Pathfinder came to disaster, and it was in a $150 million range. All right, that was you know Goldin's faster, better, cheaper. Now I will totally admit that there is some logic to what you're saying, and if there is a cabal that wants to keep us from ever knowing that there's even a microbe alive on Mars,
+Because we're comparing apples and oranges. If we had an $800 million mission and it went splat, then I'd say aha. But the fact is that these things are incredibly difficult. I mean, look how close Pathfinder came to disaster, and it was in a $150 million range. All right, that was you know Goldin's faster, better, cheaper. Now I will totally admit that there is some logic to what you're saying, and if there is a cabal that wants to keep us from ever knowing that there's even a microbe alive on Mars,
 
 [00:36:10] Art Bell:  
 Yes,
@@ -725,7 +755,19 @@ And for what reason?
 Well, all right. If you have radar, you probe beneath the surface.
 
 [00:39:22] Art Bell:  
-Yes, I'm trapping you, Richard. I'm going. Yes, I am. I'm going back to it. That's a high level. That's a high level. If they had it removed, it was because they would have seen the Martian cities.
+Yeah, see, I'm trapping you, Richard.
+
+[00:39:24] Richard C. Hoagland:  
+No, you're not.
+
+[00:39:24] Art Bell:  
+I'm going- Yes, I am.
+
+[00:39:25] Richard C. Hoagland:  
+No.
+
+[00:39:25] Art Bell:  
+I'm going back to- That's a high level. That's a high level. If they had it removed, it was because they would have seen the Martian cities.
 
 [00:39:33] Richard C. Hoagland:  
 That's right.
@@ -2513,7 +2555,7 @@ This point was made in Wisconsin, very several different ways.
 Okay,
 
 [02:20:49] Caller 3:  
-Right. You know, which means that one of the reasons that people hate you, Richard, and sad to say, you aren't, which I'm never going to be used to hearing you as a guest host, but. You guys, you're sitting right there in the forefront, poised to shatter the world's religious belief system, and you know, kind of come forward and give answers to people that are looking for them. So that's why I believe that you know most religious fanatics are afraid of you.
+Right. You know, which means that one of the reasons that people hate you, Richard, and sad to say, you, Art, which I'm never going to be used to hearing you as a guest host, but. You guys, you're sitting right there in the forefront, poised to shatter the world's religious belief system, and you know, kind of come forward and give answers to people that are looking for them. So that's why I believe that you know most religious fanatics are afraid of you.
 
 [02:21:17] Art Bell:  
 Mm-hmm.
@@ -2666,16 +2708,25 @@ Suspicious.
 What makes that? What made that happen? Why the interregnum? And why now can a president be poised to maybe return us there? Is it possible there's a?
 
 [02:28:45] Art Bell:  
-Well, I don't. I don't see how we've improved much. Look what's going on around the world. Buildings are blowing up. We're having a war on terrorism. I mean, it's not looking good in the killing category.
+Well, I don't. I don't see how we've improved much. Look what's going on around the world. Buildings are blowing up. We're having a war on terrorism. I mean, it's not looking
+
+[02:28:53] Richard C. Hoagland:  
+No. No.
+
+[02:28:53] Art Bell:  
+Good in the killing category.
 
 [02:28:54] Richard C. Hoagland:  
-Maybe there are other factors we're not aware of.
-
-[02:28:57] Richard C. Hoagland:  
-This is all speculation.
+Maybe there are other factors we're not aware of. This is all speculation.
 
 [02:28:58] Art Bell:  
-It certainly is. But since we're out here on a limb, I thought, what the hell? Might as well go all the way out.
+It certainly is.
+
+[02:28:59] Richard C. Hoagland:  
+Total speculation.
+
+[02:28:59] Art Bell:  
+But since we're out here on a limb, I thought, what the hell? Might as well go all the way out.
 
 [02:29:02] Richard C. Hoagland:  
 But if we're dealing with human beings, if we're dealing with, I mean, what did we do? The Soviet Union, the United States, but to meddle in every other nation and to basically control them or try to control them as our puppets in the bigger war. Suppose that kind of game has been going on with this planet because of things out there that we have no conception of as yet.

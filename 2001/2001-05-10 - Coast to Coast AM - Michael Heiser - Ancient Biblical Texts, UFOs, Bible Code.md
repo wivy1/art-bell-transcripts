@@ -242,7 +242,7 @@ Well, speaking of that, look at Suzanne Somers from Three's Company.
 Yeah.
 
 [00:35:23] Caller 3 (Jason):  
-Looks as fine as the day she was on that show. Still in, she like 52 or something.
+Looks as fine as the day she was on that show still. Isn't she like 52 or something?
 
 [00:35:27] Art Bell:  
 I well, and there's some potion, and some know about it, and some don't. That's what I think.
@@ -1396,17 +1396,23 @@ Well, if it says the Bible Code will save, and it came out of the book of Daniel
 [02:10:53] Michael Heiser:  
 Why? Why would you need the Bible code to tell you that?
 
-[02:10:56] Caller 5 (Mike):  
-Yeah. Why would you need that?
+[02:10:56] Art Bell:  
+Yeah.
+
+[02:10:57] Caller 5 (Mike):  
+Why would you need that?
 
 [02:10:58] Michael Heiser:  
 Yeah.
 
-[02:10:59] Caller 5 (Mike):  
-Well, I mean, the book. There's probably 100 verses
+[02:10:58] Art Bell:  
+Mm-hmm.
 
-[02:11:01] Michael Heiser:  
-Say that.
+[02:10:59] Caller 5 (Mike):  
+Well, I mean, the book was made to be-
+
+[02:10:59] Michael Heiser:  
+There's probably 100 verses say that.
 
 [02:11:01] Art Bell:  
 Wasn't there something about all these golden idols being destroyed to send you that little message not to go whoring after other gods?
@@ -1478,10 +1484,22 @@ Well, basically, it was having to spend hundreds of hours doing textual criticis
 Okay, there you are, east of the Rockies. You're on the air with Michael Heiser. Hi.
 
 [02:16:06] Caller 7:  
-Hello, Michael. I heard a preacher on the radio who talks a lot about chemtrails say that there were no dinosaurs.
+Hello, Michael. I heard a preacher on the radio who talks a lot about chemtrails
+
+[02:16:11] Michael Heiser:  
+Mm-hmm.
+
+[02:16:11] Caller 7:  
+Say that there were no dinosaurs.
 
 [02:16:14] Michael Heiser:  
-And or what the two of those have to do with each other?
+Mm-hmm.
+
+[02:16:14] Caller 7:  
+And, uh, for a-
+
+[02:16:15] Michael Heiser:  
+I wonder what the two of those have to do with each other.
 
 [02:16:17] Art Bell:  
 Yeah, I don't either.
@@ -1655,13 +1673,25 @@ Yeah. So there you are.
 Uh, yeah, I would say probably not. But you know, if you compare the again the accepted text, the Masoretic text of Genesis 5, the genealogies, and you put that up against the another version, the Septuagint, there are variations in the names. There are some gaps. So you know that I don't believe that. In other words, I think they're deliberately chosen for sure to list because we're not dealing with a strict chronology here. But whether that means something, you know, prophetic, I would think if you're gonna do a prophecy in the Old Testament, if you're God and you want to tell people that the Messiah is coming. You do something like Isaiah 53, where nobody's going to miss it. Okay, you don't need to encode that.
 
 [02:31:37] Art Bell:  
-The Messiah is coming. We'll do. Yeah, yeah,
+"The Messiah is coming" will do.
+
+[02:31:38] Michael Heiser:  
+Yeah.
+
+[02:31:39] Art Bell:  
+Uh-huh.
 
 [02:31:39] Michael Heiser:  
-That'll do.
+Yeah, that'll do.
 
 [02:31:40] Art Bell:  
-All right. That'll do. On the international line, you're on the air with Mike Heiser. Hi, where are you?
+All right.
+
+[02:31:40] Michael Heiser:  
+That'll do.
+
+[02:31:41] Art Bell:  
+On the international line, you're on the air with Mike Heiser. Hi, where are you?
 
 [02:31:46] Caller 10:  
 I'm in Melbourne, Australia. Good evening, gentlemen. How are you?
@@ -2468,7 +2498,7 @@ But they do-they do have a definite hierarchy, and there are those who rule, and
 Well, there's just two other things I want to tell you. First of all, I want to thank you very, very much for introducing me to one of my absolute favorite music groups, and that's Cusco.
 
 [03:11:53] Art Bell:  
-Oh, I so much of their music. Yes.
+Oh, I use so much of their music. Yes.
 
 [03:11:56] Caller 19 (Lynn):  
 Oh, I just absolutely love it, and also, I hope that there is a special place in hell for the people that abandon or mistreat their animals.
@@ -2879,7 +2909,13 @@ Yeah, and next time you have him on, I'm wondering if you could ask him about th
 Ah, we did ask him about that, sir, and he said, "We didn't break it. With regard to slowing down light, we didn't really slow it down." So, that's his position, as I last recall it. Wildcard line, you're on the air.
 
 [03:27:23] Caller 24:  
-Hi, Art. Hello. Two quick questions, please.
+Hi, Art.
+
+[03:27:24] Art Bell:  
+Hello.
+
+[03:27:24] Caller 24:  
+Um, two quick questions, please.
 
 [03:27:26] Art Bell:  
 Sure.

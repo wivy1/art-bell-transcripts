@@ -1175,10 +1175,22 @@ To any aliens, you know, hey, look, this is what we look like. There's a picture
 Wouldn't it, in effect, I guess we have to back up a little bit. In the movie Contact, you may recall that there was a debate raging about whether anybody with technology sufficiently advanced to make us look like we're an ant hill would be, by definition, a friend or foe? Is it fair to conclude that with scientific advancement far beyond ours, there would be social advancement in what we would consider a positive direction? Is that reasonable to conclude, or is that unsafe to conclude?
 
 [01:19:08] Seth Shostak:  
-Yeah, that I don't know. A lot of people have said that. Carl Sagan himself has said that, but it may just be whistling in the dark. I mean, I think that a lot of people of the 19th century, for example, if you could suddenly transport them to the end of the 20th century, you know, contemporary times, they might be amazed by our technology, but they would probably think that our manners and general cultural behavior, where we're considerably inferior to their own. Yeah, yes, indeed. Yeah,
+Yeah, that I don't know. A lot of people have said that. Carl Sagan himself has said that, but it may just be whistling in the dark. I mean, I think that a lot of people of the 19th century, for example, if you could suddenly transport them to the end of the 20th century, you know, contemporary times, they might be amazed by our technology, but they would probably think that our manners and general cultural behavior were considerably inferior to their own.
+
+[01:19:34] Art Bell:  
+Yeah, yes, indeed.
+
+[01:19:35] Seth Shostak:  
+Yeah, and so-
 
 [01:19:36] Art Bell:  
-And so we're talking about the days of the family unit and children supporting their parents and doing all the things that you would think would be civilized.
+We're talking about the days of the family unit and-
+
+[01:19:39] Seth Shostak:  
+Right.
+
+[01:19:39] Art Bell:  
+Children supporting their parents and doing all the things that you would think would be civilized.
 
 [01:19:44] Seth Shostak:  
 Yeah, so I'm not sure that they get more civilized, but I think maybe what you're getting at is, you know, maybe it's dangerous to send greeting cards into space.
@@ -1390,14 +1402,14 @@ Right. Well, I mean, I've already said that I don't think they are here, and I t
 [01:33:44] Art Bell:  
 Right. And here's what I would say: that you are an incredibly important portion of the bet, and without you, it wouldn't be much of a bet at all, in my opinion. In other words, SETI is very, very important, and I don't think we can conclude that contact will occur in any specific way. And listening for contact seems to me to be a no-brainer. I mean, whatever else you do, optically looking for things, even assuming they might be here, looking for them here, you still listen. Why would you do only one thing, to the exclusion of others? Wouldn't make sense, would it?
 
-[01:34:26] Seth Shostak:  
-Nope. I agree with you 100.
+[01:34:24] Seth Shostak:  
+Nope. I agree with you 100%.
 
 [01:34:27] Art Bell:  
-All right. East of the Rockies, you're on the with Seth and Art. Good morning.
+All right. East of the Rockies, you're on the air with Seth and Art. Good morning.
 
 [01:34:32] Caller 2:  
-Yeah. Okay. I hope I'm loud enough. Hi, Seth.
+Yeah. Okay. I hope I'm loud enough. Hi, Seth and Art.
 
 [01:34:34] Art Bell:  
 You're fine. Where are you?
@@ -1421,10 +1433,10 @@ And, Art, I had gotten those flowers for my wife. They were all over the house.
 I know.
 
 [01:34:47] Caller 2:  
-Fantastic. Keep on busy for weeks.
+Fantastic. Kept 'em busy for weeks.
 
-[01:34:48] Art Bell:  
-Great deal.
+[01:34:47] Art Bell:  
+I keep telling people it's a great, great deal.
 
 [01:34:50] Caller 2:  
 Okay. Well, you know, if your program would be looking for, if they're already here, you'd be they'd be talking back home, wouldn't they?
@@ -1436,10 +1448,22 @@ Yeah. Well, you wouldn't pick them up if they were broadcasting from Earth becau
 No, but they would be broadcasting back to them on Earth. So there's one way to look at it.
 
 [01:35:10] Seth Shostak:  
-Yes. That's I suppose that's right.
+Yes. That's I suppose that's right. Yes.
 
-[01:35:14] Caller 2:  
-Yes. So by finding a signal to them, a signal to them, you know. But my question is, two questions I have. One is on the receivers you're using, and the other is on the frequencies. All right. Now, if you're looking in the two gigahertz range, if I'm not mistaken, in fact, we're all hams talking here. By the way, okay. There isn't an awful lot of stuff on two gigahertz that's not point-to-point communication on this planet.
+[01:35:13] Caller 2:  
+So by finding a signal to them, you know. But my question is, two questions I have. One is on the receivers you're using, and the other is on the frequencies.
+
+[01:35:21] Art Bell:  
+All right.
+
+[01:35:22] Caller 2:  
+Now, if you're looking in the two gigahertz range, if I'm not mistaken, in fact, we're all hams talking here, by the way.
+
+[01:35:29] Art Bell:  
+Okay.
+
+[01:35:31] Caller 2:  
+There isn't an awful lot of stuff on two gigahertz that's not point-to-point communication on this planet.
 
 [01:35:37] Art Bell:  
 Correct.
@@ -2363,7 +2387,7 @@ Gordon Moore, who's the co-founder of the Intel Corporation, you've probably hea
 Oh yes.
 
 [02:35:09] Seth Shostak:  
-Yeah, the corporation, and the fourth guy up your way, actually got the name Paul Allen.
+Yeah, the corporation, and the fourth guy's a guy up your way, actually, a guy by the name of Paul Allen.
 
 [02:35:16] Caller 11 (Donna):  
 My goodness.
@@ -2534,7 +2558,13 @@ I've been waiting a long time.
 Well, here you are. Where are you?
 
 [02:42:31] Caller 13 (Lynette):  
-I'm in Flagstaff, Arizona. Okay. This is Lynette, and my question for Seth was: This is really an amateurish question, I'm sure, but couldn't an extraterrestrial civilization transmit a message or a signal via one of the quasars or pulsars, kind of like piggybacking that signal, a natural signal.
+I'm in Flagstaff, Arizona.
+
+[02:42:33] Art Bell:  
+Okay.
+
+[02:42:33] Caller 13 (Lynette):  
+This is Lynette, and my question for Seth was: This is really an amateurish question, I'm sure, but couldn't an extraterrestrial civilization transmit a message or a signal via one of the quasars or pulsars, kind of like piggybacking that signal, a natural signal.
 
 [02:42:58] Seth Shostak:  
 Yeah, you know that's not such a crazy idea at all. Actually, I mean the quasars are you know really distant galaxies. They're typically billions of light years away, and they're just galaxies that are eating things in their central regions. But the pulsars aren't so far away. Pulsars are just stars that have blown up and died in our galaxy, so they're just sort of corpses sitting around. And they're very natural things, but you can imagine that a sophisticated civilization might say, "Hey, look, we want to get somebody's attention. So why don't we send a space probe over to this pulsar over here, and put a big transmitter in front of it. And we know they're going to be looking at this pulsar because it's an interesting astronomical object."
@@ -2543,10 +2573,19 @@ Yeah, you know that's not such a crazy idea at all. Actually, I mean the quasars
 It's like a lighthouse.
 
 [02:43:39] Seth Shostak:  
-It's like a lighthouse. It is a tourist attraction for astronomers, so they'll be looking at it, and we'll just put our signal there on top of it, and so they'll see us by looking here. You know, that's a good idea. Maybe we should be looking in the directions of pulsars.
+It's like a lighthouse. It is a tourist attraction for astronomers, so they'll be looking at it, and we'll just put our signal there on top of it, and so they'll see us by looking here.
+
+[02:43:48] Art Bell:  
+Hmm.
+
+[02:43:48] Seth Shostak:  
+You know, that's a good idea. Maybe we should be looking in the directions of pulsars.
+
+[02:43:51] Art Bell:  
+Hmm.
 
 [02:43:52] Caller 13 (Lynette):  
-You're not already.
+You're not already?
 
 [02:43:55] Seth Shostak:  
 It hasn't been done too often. No, in fact, in my mind, there really hasn't been a systematic search in the direction of pulsars. And but it has been suggested. I think it's a good idea.

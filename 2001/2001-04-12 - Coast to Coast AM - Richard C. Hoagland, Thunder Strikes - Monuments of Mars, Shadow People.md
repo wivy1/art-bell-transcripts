@@ -737,7 +737,13 @@ Yes, my mother's mother was a very, very powerful medicine woman, and especially
 Why and why do you know? How do you know about- You heard me read those emails, right?
 
 [00:53:31] Thunder Strikes:  
-Yes, I did. I found them very, very intriguing. All right. I think I've definitely. In fact, I know I've definitely got some answers for some of these people. To do so is quite interesting. So the first thing I need to say, Mr. Bell, is that I came into this journey and in learning about knowledge from these elders that are called Twisted Hairs, and the center of that elders' group are a group of very, very old and wise men and women that are called the Zero Chiefs. They spent their time studying the universe, studying the mysteries of the universe. Discovered the sigma value of nine, and really unveiled the true nature of zero, the universe. They were talking about dark matter and black holes and what have you before science was even invented, much less you know went that direction.
+Yes, I did. I found them very, very intriguing.
+
+[00:53:34] Art Bell:  
+All right.
+
+[00:53:34] Thunder Strikes:  
+And I think I've definitely- In fact, I know I've definitely got some answers for some of these people. To do so is quite interesting. So the first thing I need to say, Mr. Bell, is that I came into this journey and in learning about knowledge from these elders that are called Twisted Hairs, and the center of that elders' group are a group of very, very old and wise men and women that are called the Zero Chiefs. They spent their time studying the universe, studying the mysteries of the universe. Discovered the sigma value of nine, and really unveiled the true nature of zero, the universe. They were talking about dark matter and black holes and what have you before science was even invented, much less you know went that direction.
 
 [00:54:23] Art Bell:  
 No doubt, using some other kind of language.
@@ -1517,7 +1523,19 @@ Uh huh. Okay. For the rest of you, in as a matter of fact, very soon now we're g
 Go to your website and go to Thunder Strikes section.
 
 [01:45:46] Art Bell:  
-Well, actually, to tonight's to program and then tonight's guest. Program. Then tonight's guest info. That would be you, and then you'd see the name Thunder Strikes. And then when my webmaster gets them up there, in the next, oh, 10 minutes at least, okay, we'll all be able to look together, and I'd be very curious what it is people have been seeing. In the meantime, I'd like to go to the phones, and I'm going to think about the fact that they're our creation.
+Well, actually, to tonight's- to Program, and then tonight's gue-
+
+[01:45:50] Thunder Strikes:  
+Program.
+
+[01:45:51] Art Bell:  
+Then tonight's guest info.
+
+[01:45:52] Thunder Strikes:  
+Tonight's guest.
+
+[01:45:53] Art Bell:  
+That would be you, and then you'd see the name Thunder Strikes. And then when my webmaster gets them up there, in the next, oh, 10 minutes at least, okay, we'll all be able to look together, and I'd be very curious what it is people have been seeing. In the meantime, I'd like to go to the phones, and I'm going to think about the fact that they're our creation.
 
 [01:46:12] Art Bell:  
 First-time caller line, you're on the air with Thunder Strikes. Hello.
@@ -1541,10 +1559,16 @@ Hello. I'm a fairly new caller. I commend you on the great job you're doing. I r
 Oh, thank you.
 
 [01:46:27] Caller 1 (Sarah):  
-Actually, I have a question because I have quite a few things that do happen to me, but this is like only the second time I've heard about this, and I'm really curious as to whether this could be shadow people or ghosts that I'm experiencing. Because I always just figured it was ghosts.
+Actually, I have a question because I have quite a few things that do happen to me, but this is like only the second time I've heard about this, and I'm really curious as to whether this could be shadow people or ghosts that I'm experiencing. Because I always just figured it was ghosts, but now-
 
-[01:46:44] Art Bell:  
-It might be hard to discern. Yes. Yes. What do we- What do you see?
+[01:46:45] Art Bell:  
+It might be hard to discern, yes. So-
+
+[01:46:47] Caller 1 (Sarah):  
+Yes.
+
+[01:46:47] Art Bell:  
+What do we- What do you see?
 
 [01:46:48] Caller 1 (Sarah):  
 Well, I haven't ever actually saw a person, but I do see outlines. I see a lot of movement, especially once it gets late at night. I'm on the computer. I see flashes of light by the corners of my eyes and shadows by the corners of my eyes.
@@ -1943,10 +1967,10 @@ What is that?
 Well, you got to understand. If you were raised in the world I was raised in as a child, I learned that everything around me in nature was a part of me, and that even anything that we create in industry or technology, the computer is nothing but a projected image in technology of the way our basic inner brain mind functions. The brain's simply a transmitter-receiver station of the mind.
 
 [01:58:56] Caller 3 (John):  
-Yeah, well, I've always been close to animals and shellfishing,
+Yeah, well, I've always been close to animals and shellfishing, and-
 
 [01:59:00] Thunder Strikes:  
-And so we have an absolute interconnection, interdependence, and interreliability with all forms of all other things. It's a sacred law, and there are water, wind, earth, fire, and you know, spirit energies that exist in the fourth dimension, and therefore they can become very, very present in our dimension. There's also those kinds of energies that exist in the fifth dimension, meaning primarily in dream time. And those dream beings can force you into a shadow dream. If you're in a shadow dream, it's like you're looking at yourself on a television set. You're not in contextual presence in the dream. When you have that kind of dream, you need to train yourself to wake up, go to the bathroom, go get a drink of water.
+Yes. And so we have an absolute interconnection, interdependence, and interreliability with all forms of all other things. It's a sacred law, and there are water, wind, earth, fire, and you know, spirit energies that exist in the fourth dimension, and therefore they can become very, very present in our dimension. There's also those kinds of energies that exist in the fifth dimension, meaning primarily in dream time. And those dream beings can force you into a shadow dream. If you're in a shadow dream, it's like you're looking at yourself on a television set. You're not in contextual presence in the dream. When you have that kind of dream, you need to train yourself to wake up, go to the bathroom, go get a drink of water.
 
 [01:59:50] Caller 3 (John):  
 Right.
@@ -2464,11 +2488,11 @@ For like ten-
 [02:14:47] Thunder Strikes:  
 She speaks better English than I do, Art.
 
-[02:14:48] Caller 7:  
+[02:14:51] Caller 7:  
 Thank you.
 
-[02:14:50] Thunder Strikes:  
-I speak kind of Texas, you know.
+[02:14:51] Thunder Strikes:  
+I speak kind of Texan, you know.
 
 [02:14:53] Art Bell:  
 So you really want to see these beings?
@@ -2609,9 +2633,15 @@ That I'm the president of `keepandbeararms.com`. It's the largest gun owners' ho
 Ah, all the things we learn as the program comes on.
 
 [02:17:45] Thunder Strikes:  
-Oh yeah, I'm a very, very avid Second Amendment,
+Oh yeah.
 
-[02:17:47] Art Bell:  
+[02:17:45] Art Bell:  
+And the eight-
+
+[02:17:46] Thunder Strikes:  
+I'm a very, very avid Second Amendment-
+
+[02:17:48] Art Bell:  
 And good for you. And the 800 number?
 
 [02:17:51] Thunder Strikes:  
