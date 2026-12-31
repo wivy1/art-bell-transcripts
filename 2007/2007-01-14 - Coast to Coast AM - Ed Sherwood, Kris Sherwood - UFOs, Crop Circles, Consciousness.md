@@ -1268,7 +1268,13 @@ Are you insinuating that I am stupid?
 It's clear why Edna left you, and I wouldn't use that word, but I wouldn't, I wouldn't, I wouldn't stop you from using it.
 
 [02:08:21] Caller 13 (J.C.):  
-Well, Mister Bell, I've never been so insulted by you in my entire life as I stand tonight. You that would be postulator on, you send attack cats after me, and now you're insulting my intelligence.
+Well, Mister Bell, I've never been so insulted by you in my entire life as I stand tonight. You-
+
+[02:08:27] Art Bell:  
+That would be-
+
+[02:08:27] Caller 13 (J.C.):  
+Have an impostulator on, you send attack cats after me, and now you're insulting my intelligence.
 
 [02:08:31] Art Bell:  
 That would be insultated, buddy. Later. You know, I'm asked a lot of times if JC is real, and he is. He is real. I've had private emails from JC. I've had private emails from Edna over the years, and I know it's difficult to envision that anybody like that really does exist on the face of the earth, and makes it through more than a week with that kind of blood pressure, but apparently he does. Let's go to the wild card line and say hello in Alberta, Canada. Mark, you're on the air.

@@ -2246,10 +2246,10 @@ Fine.
 How you doing, Jaime? It's very interesting what you've been discussing and revealing to American public. I've got four items, very brief. I just want to state them, and then you can answer my list off the air. Did you look into the credibility of the testimony of Barney Barnett? One. Do you know who any of the University of Pennsylvania students were that were on site before recovery personnel arrived? And in regards to the MJ12 documents, who does MJ12 report to, or what? And what parts of our government does it exclude?
 
 [03:12:41] Art Bell:  
-That's a lot of questions. Hold on there, please, All right. Let's see. Your first question again was.
+That's a lot of questions. Hold on there, please. Jaime?
 
-[03:12:53] Caller 11:  
-Well, let's work backwards here.
+[03:12:46] Jaime Shandera:  
+All right. Let's see. Your first question again was- Well, let's work backwards here.
 
 [03:12:54] Art Bell:  
 Yeah, let's take them one at a time, caller. In the proper chronology, what was your first question, please?

@@ -1294,10 +1294,16 @@ And I realized I was laying close enough to the edge of the bed that there's no 
 So you're-
 
 [02:08:48] Caller 13:  
-But I've always found a way to dismiss it because the dog slipped out tonight.
+But I've always
 
-[02:08:52] Art Bell:  
-Yeah. Well, wait a minute. Let's go back to the waterbed for a second. You're telling me.
+[02:08:49] Art Bell:  
+Yeah, you're-
+
+[02:08:49] Caller 13:  
+Found a way to dismiss it until the dogs flipped out tonight.
+
+[02:08:51] Art Bell:  
+Yeah, you're- Yeah. Well, wait a minute. Let's go back to the waterbed for a second. You're telling me.
 
 [02:08:57] Caller 13:  
 Oh no, I don't have a waterbed now.

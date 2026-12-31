@@ -377,7 +377,13 @@ Hmm.
 A guided missile cruiser, all East Coast units and an air wing that from what I've heard,
 
 [00:26:15] Art Bell:  
-Okay. Let us yeah. Let us suppose this is all true. Why? What sudden interest do you think there would be in the Pacific region for us?
+Well, okay. Let us-
+
+[00:26:16] Caller 5 (Billy):  
+Air Guard air wing.
+
+[00:26:17] Art Bell:  
+Yeah. Let us suppose this is all true. Why? What sudden interest do you think there would be in the Pacific region for us?
 
 [00:26:23] Caller 5 (Billy):  
 The rumor that I've got is Taiwan.

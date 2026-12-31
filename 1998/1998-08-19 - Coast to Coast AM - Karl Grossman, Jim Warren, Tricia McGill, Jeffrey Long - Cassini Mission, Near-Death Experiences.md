@@ -682,8 +682,8 @@ Wow. And it was right there?
 [00:52:57] Tricia McGill:  
 There's no way this woman could have floated. I mean, could have seen that or known about that tennis shoe because somebody probably dropped it from the roof. Now these are the kinds of things that I really take you know very seriously.
 
-[00:53:09] Art Bell:  
-I take them very seriously as well.
+[00:53:08] Art Bell:  
+Very seriously. I take them very seriously as well. So-
 
 [00:53:12] Tricia McGill:  
 And I've had two recent NDEs that I think are incredible, and I don't know that we have time for me.

@@ -1812,7 +1812,7 @@ Look, if Dr. Day had preached what she's preaching now at San Francisco General,
 [01:59:49] Lorraine Day:  
 That's correct. You can't do that in mainstream medicine, and you don't need to. You can learn whatever you need to learn to make people well without going to medical school. Everything I learned about being healthy, I learned out of medical school.
 
-[02:00:04] Art Bell:  
+[02:00:04] Caller 8:  
 Yeah.
 
 [02:00:04] Lorraine Day:  

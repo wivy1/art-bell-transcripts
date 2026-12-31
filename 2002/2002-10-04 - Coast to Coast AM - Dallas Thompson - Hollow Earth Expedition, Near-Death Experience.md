@@ -2621,10 +2621,28 @@ Just like the Grays. Some people think the Grays are cone, too.
 Yeah. All right. I'd like to subject you to questions from the audience.
 
 [01:47:44] Dallas Thompson:  
-Okay. Hey, Lisa's not in trouble, is she?
+Okay.
+
+[01:47:44] Art Bell:  
+All right?
+
+[01:47:45] Dallas Thompson:  
+Hey, Lisa's not in trouble, is she?
 
 [01:47:47] Art Bell:  
-I haven't made that determination yet. Am I sharing too much? Hold on a second, Dallas. First-time caller line. You're on the air with Dallas Thompson. Hello.
+I haven't made that determination yet.
+
+[01:47:49] Dallas Thompson:  
+Am I sharing too much, or-
+
+[01:47:50] Art Bell:  
+Fully, fully, Dallas. Hold on a sec, Dallas.
+
+[01:47:51] Dallas Thompson:  
+Okay.
+
+[01:47:52] Art Bell:  
+First-time caller line. You're on the air with Dallas Thompson. Hello.
 
 [01:47:55] Caller 7:  
 Yeah.
@@ -4628,7 +4646,13 @@ Does that mean the actual handwriting of Byrd?
 The actual, it's actually been he typed, he handwritten one, and there's one that's typed. I have the one that's typed, and it's phenomenal. And there's a few other Hollow Earth researchers that have it.
 
 [02:37:13] Art Bell:  
-Okay, that's remarkable stuff to really. It's a great opportunity for the audience.
+Okay, that's remarkable stuff to read.
+
+[02:37:15] Dallas Thompson:  
+It really is.
+
+[02:37:16] Art Bell:  
+I mean, it's a great opportunity for the audience.
 
 [02:37:18] Dallas Thompson:  
 It really is. I'm looking to make some movies. Like I said, I ask all people to contact me if my mail is full.

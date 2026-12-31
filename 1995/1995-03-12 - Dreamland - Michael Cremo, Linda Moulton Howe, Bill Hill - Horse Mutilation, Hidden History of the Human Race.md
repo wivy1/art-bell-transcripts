@@ -1280,13 +1280,13 @@ Well, I'm sure you do, but I mean, how many? How many? How many have you seen?
 I have not seen any myself.
 
 [01:32:10] Art Bell:  
-Same deal with me. So at least they've got to be fairly rare, right?
+Same deal with me. So at least they've got to be fairly rare.
 
 [01:32:14] Michael Cremo:  
-Uh-huh.
+Right.
 
 [01:32:15] Art Bell:  
-All right. Wildcard line, you're on the air with Michael Cremo. Hi.
+Uh-huh. All right. Wildcard line, you're on the air with Michael Cremo. Hi.
 
 [01:32:18] Caller 13:  
 Yeah, I'm calling from KOGO.

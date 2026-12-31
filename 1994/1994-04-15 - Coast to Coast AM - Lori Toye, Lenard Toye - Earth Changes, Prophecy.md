@@ -805,7 +805,13 @@ I have one comment, one question. I did not hear the first hour. One comment is 
 All right, that's a good one. Is that part of the equation, Lori?
 
 [00:56:06] Lori Toye:  
-Thermonuclear war. I'm sure it plays a major portion in all of this. And you know, when you're working with prophecies, a lot of times we don't understand what they meant until they actually happen. And I think that in looking at prophecies, when you get like a prophetic statement, and you're analyzing it and you're looking at, oh gosh, what does this mean? Usually, sometimes you have to wait for it to happen before you even understand it that it has happened.
+Thermonuclear war?
+
+[00:56:07] Art Bell:  
+Yep.
+
+[00:56:08] Lori Toye:  
+I'm sure it plays a major portion in all of this. And you know, when you're working with prophecies, a lot of times we don't understand what they meant until they actually happen. And I think that in looking at prophecies, when you get like a prophetic statement, and you're analyzing it and you're looking at, oh gosh, what does this mean? Usually, sometimes you have to wait for it to happen before you even understand it that it has happened.
 
 But that is contained in some of the prophecies of our world prophecies. We have a world map coming out this spring.
 

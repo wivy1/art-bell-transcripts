@@ -1064,10 +1064,10 @@ Oh.
 They are the masters of communication, but within their system, their communication was very weak.
 
 [00:54:40] Art Bell:  
-I understand. And
+I understand.
 
 [00:54:42] John Draper:  
-So it was not. It was not uncommon, if you used the right telephone company jargon, to just simply get the regular old operator to do things for you and put you up on certain lines.
+And so it was not. It was not uncommon, if you used the right telephone company jargon, to just simply get the regular old operator to do things for you and put you up on certain lines.
 
 [00:54:53] Art Bell:  
 Mm-hmm. Yeah, I get that. I can imagine that's absolutely true.

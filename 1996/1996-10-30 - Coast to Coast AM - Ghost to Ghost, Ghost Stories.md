@@ -838,7 +838,7 @@ Yeah, he lived with us.
 Okay.
 
 [00:48:21] Caller 10 (Adam):  
-Both of my grandparents.
+Both of my grandparents did.
 
 [00:48:21] Art Bell:  
 I see. All right.

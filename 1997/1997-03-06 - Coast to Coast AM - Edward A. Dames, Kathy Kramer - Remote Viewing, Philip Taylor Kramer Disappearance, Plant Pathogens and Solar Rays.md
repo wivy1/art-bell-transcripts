@@ -1309,7 +1309,13 @@ Mm-hmm.
 And also on another show, he said this global economic crash was going to be by the end of 1997. Now he says summer '98. And also, if 80% of us are going to be wiped out, what's the point of him being on internet to teach all these young people remote viewing?
 
 [02:05:52] Art Bell:  
-All right, all right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?
+All right.
+
+[02:05:53] Caller 2:  
+They won't be-
+
+[02:05:54] Art Bell:  
+All right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?
 
 [02:06:22] Edward A. Dames:  
 No, just re-listen To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to this, and that is, yes, I am. I am. I'll be on the internet in '98 Because all bets are off in mid '98, and especially at the end of '98, we just don't know what's going to happen, and we don't have any real timelines after the end of '98.

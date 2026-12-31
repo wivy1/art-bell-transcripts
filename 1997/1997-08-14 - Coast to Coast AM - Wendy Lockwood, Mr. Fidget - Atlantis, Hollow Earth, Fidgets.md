@@ -4344,7 +4344,13 @@ Well, well-
 No big deal.
 
 [03:09:30] Mr. Fidget:  
-From a manufacturer's perspective, Art, it would be very imprudent for me to recommend somebody smoke and drive, and even to let that comment go by. Although, really, I
+From a manufacturer's perspective, Art, it would be very imprudent for me to recommend
+
+[03:09:35] Art Bell:  
+Of course, of course.
+
+[03:09:35] Mr. Fidget:  
+Somebody smoke and drive, and even to let that comment go by. Although, really, I
 
 [03:09:39] Art Bell:  
 Yeah, I'll tell you one thing for sure, though, it's a damn sight easier to drop a fidget in your lap than it is a cigarette.

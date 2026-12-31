@@ -762,7 +762,25 @@ I am indeed.
 The Hawaii- the guy from Hawaii about changing the ocean-that really was a very interesting. And this one is too.
 
 [01:42:20] Art Bell:  
-Oh, by the way, while we're on the subject of the ocean, pretty much if you take a look, the North Pole is melting. Oh, literally, literally, the North Pole is melting. It's changing the salinity of the water near it, and you know, if water is such a big factor as we think it is, I'm sorry, if water is as big a factor as we think it is, then surely ice at the north, entire part of the world changing into water, is going to be significant.
+Oh, by the way, while we're on the subject of the ocean, pretty much if you take a look, the North Pole is melting.
+
+[01:42:26] Stephan A. Schwartz:  
+Oh.
+
+[01:42:26] Art Bell:  
+I mean, literally, literally, the North Pole is melting. It's changing the salinity of the water near it.
+
+[01:42:34] Stephan A. Schwartz:  
+Absolutely.
+
+[01:42:34] Art Bell:  
+And, uh-
+
+[01:42:36] Stephan A. Schwartz:  
+Greenland is melting. It's melting-
+
+[01:42:36] Art Bell:  
+You know, if water is such a big factor as we think it is, I'm sorry, if water is as big a factor as we think it is, then surely ice at the north, entire part of the world changing into water, is going to be significant.
 
 [01:42:51] Stephan A. Schwartz:  
 It's going to be a huge effect. It's causing a change in the pH of the water. It's going to raise the water. It's going to dilute. Part of the result of diluting the salinity of the water is the breakdown of the world ocean current that carries, for instance, warm water up along France and England and Scotland.
