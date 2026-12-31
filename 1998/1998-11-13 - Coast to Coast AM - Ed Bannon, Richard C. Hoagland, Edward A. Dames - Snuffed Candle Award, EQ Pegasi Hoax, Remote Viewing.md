@@ -1550,7 +1550,7 @@ All right. Is it Teflon?
 Yeah.
 
 [01:54:00] Caller 5:  
-Actually, it's interesting that I've got through tonight and that you're, Art, having this program this evening. Today is the first day that I've tried to make some attempts and contacts regarding a dream that I had about a week ago and a vision when I awoke regarding some situations. I really wouldn't want to get into those since they would affect a vast majority of people. I'm just curious, Ed, if you are currently working on any remote viewing regarding domestic terrorism and in lieu of the fact that there's some activity regarding Iraq currently underway, is there anything that has got your attention as what you might be seeing in the aspects of remote viewing regarding this country, as far as terrorism goes?
+Actually, it's interesting that I've got through tonight and that you're, Art, having this program this evening. Today is the first day that I've tried to make some attempts and contacts regarding a dream that I had about a week ago and a vision when I awoke regarding some situations. I really wouldn't want to get into those since they would affect a vast majority of people. I'm just curious, Ed, if you are currently working on any remote viewing regarding domestic terrorism and in lieu of the fact that there's some activity regarding Iraq currently underway, is there anything that has got your attention as far as what you might be seeing in the aspects of remote viewing regarding this country, as far as terrorism goes?
 
 [01:54:56] Edward A. Dames:  
 No, we are not currently working a terrorism project. The last time we did a search for those kinds of things, we were concerned about the possibility of nuclear terrorism, and that's how we ended up describing the next use of a weapon in what turns out to be the Korean Peninsula. So the answer is no, we're not currently working a terrorism problem, and I don't have any projections vis-a-vis the war that's about to begin in the Middle East.
@@ -1901,7 +1901,7 @@ No, it is an AIDS vaccine itself.
 An inoculation, yes.
 
 [02:14:00] Caller 9:  
-Okay, and this is my comment. I think Ed is doing a major disturbance to the world and people of the earth because it's not going to be an inoculation. It does have to do with money. It goes- I'm not a Bible thumper, and I don't have complete faith in that. But I do believe in self-affirm prophecy, and things like that. And it does. What it has to do with is people's love of money. If you can control money, you can control everybody.
+Okay, and this is my comment. I think Ed is doing a major disservice to the world and people of the earth because it's not going to be an inoculation. It does have to do with money. It goes- I'm not a Bible thumper, and I don't have complete faith in that. But I do believe in self-fulfilling prophecy, and things like that. And it does. What it has to do with is people's love of money. If you can control money, you can control everybody.
 
 [02:14:27] Art Bell:  
 Okay. Well, what are you basing this on?

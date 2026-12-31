@@ -892,7 +892,7 @@ Okay. Well, I've got two analysts in San Diego now who have set up, who have set
 So in other words, let me stop you. Most of this is done and used for therapy, for bringing things out that help people deal with their own problems.
 
 [00:57:35] David John Oates:  
-Yes, that is correct. It's well, it's used in therapy is just monumental. I mean, in one half an hour session, you can get right to the source and cause of any person's problem. Also cases, you really can as a diagnostic tool alone, without getting into the chain side. But diagnostically, it is stunningly accurate, probably too accurate for some people.
+Yes, that is correct. It's well, it's used in therapy is just monumental. I mean, in one half an hour session, you can get right to the source and cause of any person's problem. Also cases, you really can as a diagnostic tool alone, without getting into the change side. But diagnostically, it is stunningly accurate, probably too accurate for some people.
 
 [00:58:00] Art Bell:  
 All right. Have you had this? Is a natural question. Psychiatrists, people who do therapy of varying kinds.
@@ -2086,7 +2086,7 @@ Oh yes, I did. And we're going to start with this conference now with, he's talk
 There have been no computer resets that plagued us earlier in the mission, and there have been no significant communication problems that also we had some difficulties with earlier.
 
 [02:14:53] David John Oates:  
-This is an amusing reversal to start off with. The simple says, "Make your fingers sore." I imagine him typing on the keyboard, trying to correct all these problems. Made your fingers sore. Made your fingers sore.
+This is an amusing reversal to start off with. It simply says, "Make your fingers sore." I imagine him typing on the keyboard, trying to correct all these problems. Made your fingers sore. Made your fingers sore.
 
 [02:15:04] Art Bell:  
 Yeah, yeah, they were doing a lot of that.
@@ -2545,10 +2545,28 @@ Oh wow!
 They often dig the hill and they shake the loose dirt. Okay, there you go.
 
 [02:36:14] David John Oates:  
-Well, well, well. And people say you can't find information in this. We just had one live on the air right then. And I just got an email about finesse as well. And finesse is a term used by people who play bids, wits, or spades-probably a card game. When you finesse, you trick someone into playing what they think is their winning card. This way, the transaction is performed, and they play a card which the offends assumes will put them in a better position. So it's trickery.
+Well, well, well. And people say you can't find information in this. We just had one live on the air right then. And I just got an email about finesse as well. And finesse is a term used by people who play bids, wits, or spades-probably a card game.
+
+[02:36:32] Art Bell:  
+Yeah.
+
+[02:36:32] David John Oates:  
+When you finesse, you trick someone into playing what they think is their winning card. This way, the transaction is performed, and they play a card which the offense assumes will put them in a better position. So it's-
+
+[02:36:43] Art Bell:  
+Yeah.
+
+[02:36:44] David John Oates:  
+It's trickery.
 
 [02:36:45] Art Bell:  
-Of the sort, sure. Of the sort, you're squeaking your way around.
+Of the sort, sure.
+
+[02:36:46] David John Oates:  
+Of the sort, yeah.
+
+[02:36:47] Art Bell:  
+You're squeaking your way around.
 
 [02:36:49] David John Oates:  
 That's true. God, good, good, good description. And adding to your chat club, I'm also going to be in the San Francisco chat club on August 31. So you might want to make note of that one as well.

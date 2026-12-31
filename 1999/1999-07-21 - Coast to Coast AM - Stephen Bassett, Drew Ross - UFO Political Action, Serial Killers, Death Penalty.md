@@ -1013,7 +1013,13 @@ Well, I have to tell you that I have had problems with the insanity defense as w
 Sure.
 
 [01:48:22] Drew Ross:  
-But the fact of the matter is, is it's very, very difficult, and you get into startling issues of how ill- What do you do when the person is very ill, but also kind of diabolical in a way that they're both to use a layman's term, they're both evil and ill? They're bad and mad. What do you- what about what in that case? And that is not infrequent. I mean, that happens. I've seen it. And so, you know, I'm telling you how the insanity defense works, and it does serve a purpose in the sense that there's sort of an intuitive understanding that there's some people that are so ill that what they did was not murder in the way that we think of murder.
+But the fact of the matter is, is it's very, very difficult, and you get into startling issues of how ill- What do you do when the person is very ill, but also kind of diabolical in a way that they're both to use a layman's term, they're both evil and ill? They're bad and mad.
+
+[01:48:42] Art Bell:  
+Mm-hmm.
+
+[01:48:42] Drew Ross:  
+What do you- what about what in that case? And that is not infrequent. I mean, that happens. I've seen it. And so, you know, I'm telling you how the insanity defense works, and it does serve a purpose in the sense that there's sort of an intuitive understanding that there's some people that are so ill that what they did was not murder in the way that we think of murder.
 
 [01:49:04] Art Bell:  
 All right. And I think, you know, on that note, we - listen, I've got a break on the clock. Sorry. Bottom of the hour. We'll be right back.
@@ -1277,7 +1283,25 @@ Ethics and stuff.
 Frontal lobotomies.
 
 [02:10:53] Drew Ross:  
-Right, frontal lobotomy story would certainly come back into question. And the other question is just how effective can that be? I'm not a neurosurgeon, but I think there's issues there. The second thing is drugs. The person would have to still take the drug after they left.
+Right, frontal lobotomy story would certainly come back into question. And the other question is just how effective can that be? I'm not a neurosurgeon, but I think there's issues there.
+
+[02:11:02] Art Bell:  
+All right, Doctor-
+
+[02:11:02] Drew Ross:  
+The second thing is drugs-
+
+[02:11:03] Art Bell:  
+Again, Doctor-
+
+[02:11:03] Drew Ross:  
+Is the person would have to still take the drug-
+
+[02:11:05] Art Bell:  
+Doctor.
+
+[02:11:05] Drew Ross:  
+After they left.
 
 [02:11:06] Art Bell:  
 Doctor, it's the top of the hour. Hold on, we'll be right back. This is Coast to Coast AM.
@@ -1565,7 +1589,13 @@ Here's why. The first thing I want to tell you, Art, or ask you is please to bri
 All right, that's kind of the opposite of the argument I was making, and the doctor was agreeing with a little while ago. But is there a trend to that that overdoes it, doctor? That overprescribes these drugs as just an easy out?
 
 [02:44:36] Drew Ross:  
-Well, this has been a big controversy. I'm not a child psychiatrist, but I think that like many situations in psychiatry, there is probably areas in which there is overdiagnosis and areas in which is underdiagnosis. In which it's not. A lot of times we worry in terms of the underdiagnosis of kids that are inattentive but not behavior problems. In other words, they're not troublemakers. They're not real hyperactive or real fidgety, but they aren't able to attend very well. They often don't get identified because they're not making trouble in the classroom. On the other hand, we also worry about situations in which you have high-achieving parents that expect the child to be high-achieving, and sometimes will get latched on to the idea of a diagnosis and medication treatment because their child, for whatever reason, is performing at B level, and they want - expect the child to be A level, and there may not be a diagnosis, and we worry about situations in which those kids get treated. So I think there's pockets of both. I think there's pockets of overdiagnosis. I think there's pockets of underdiagnosis, and I also think, you know, that it's hard with a lot of schools to sometimes be able to tailor things for the needs of these kids, and sometimes we, you know, again, it's this continuing debate of do we wind up falling back on medication too much? And of course, the healthcare system is asking for doctors to do things quicker, less frequent visits, less time. And with children, you want to spend time not only with the children but also with the parents as well, and if possible, with the teacher. So, it's a complicated area. I don't want to make a sweeping opinion, but I think there's a bit of both underdiagnosis and overdiagnosis in those cases.
+Well, this has been a big controversy. I'm not a child psychiatrist, but I think that like many situations in psychiatry, there is probably areas in which there is overdiagnosis and areas in which is underdiagnosis. In which it's not. A lot of times we worry in terms of the underdiagnosis of kids that are inattentive but not behavior problems. In other words, they're not troublemakers. They're not real hyperactive or real fidgety, but they aren't able to attend very well. They often don't get identified because they're not making trouble in the classroom.
+
+[02:45:05] Art Bell:  
+Right.
+
+[02:45:05] Drew Ross:  
+On the other hand, we also worry about situations in which you have high-achieving parents that expect the child to be high-achieving, and sometimes will get latched on to the idea of a diagnosis and medication treatment because their child, for whatever reason, is performing at B level, and they want - expect the child to be A level, and there may not be a diagnosis, and we worry about situations in which those kids get treated. So I think there's pockets of both. I think there's pockets of overdiagnosis. I think there's pockets of underdiagnosis, and I also think, you know, that it's hard with a lot of schools to sometimes be able to tailor things for the needs of these kids, and sometimes we, you know, again, it's this continuing debate of do we wind up falling back on medication too much? And of course, the healthcare system is asking for doctors to do things quicker, less frequent visits, less time. And with children, you want to spend time not only with the children but also with the parents as well, and if possible, with the teacher. So, it's a complicated area. I don't want to make a sweeping opinion, but I think there's a bit of both underdiagnosis and overdiagnosis in those cases.
 
 [02:46:15] Art Bell:  
 East of the Rockies, you're on the air with Dr. Drew Ross. Hi.
@@ -1690,8 +1720,8 @@ Yes.
 [02:54:30] Drew Ross:  
 Which guy sexually assaulted another inmate who may have done a minor crime.
 
-[02:54:34] Art Bell:  
-Yeah, whatever.
+[02:54:33] Art Bell:  
+Or what- yeah, whatever.
 
 [02:54:35] Drew Ross:  
 Right. So that's what you're- I just want to be clear what we're talking about.
@@ -1700,7 +1730,7 @@ Right. So that's what you're- I just want to be clear what we're talking about.
 That's what we're talking about.
 
 [02:54:38] Drew Ross:  
-And-
+And, uh, so I-
 
 [02:54:39] Art Bell:  
 And he's making that argument, saying capital punishment works.

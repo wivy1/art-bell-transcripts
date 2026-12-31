@@ -290,7 +290,7 @@ I'll be happy to do it, and I promise to come.
 I do think you know the weight is on them. In other words, they really need to produce the evidence that they're talking about here because it doesn't seem to be producible elsewhere.
 
 [00:36:39] Michael Horn:  
-Pretty hard when you've got CFI West and the Amazing Randi backing down, failing to meet the challenge, and now claiming the case isn't a hoax, how are these guys going to back it up? Well, maybe they're going to be very inventive.
+Pretty hard when you've got CFI West and the Amazing Randi backing down, failing to meet the challenge, and now claiming the case isn't a hoax, how are these guys going to back it up? Well, maybe they're going to be very inventive. But -
 
 [00:36:50] Art Bell:  
 Exactly. Where did the Amazing -
@@ -392,13 +392,19 @@ No. I mean, it's helping, but no. As a matter of fact, I had created a fitness p
 Okay, that was not your main business.
 
 [00:42:46] Michael Horn:  
-No, I hope to make. I want to go around and lecture on it. But here's another thing, Art. I'm coming out just so you know, and I wasn't even going to mention this. I come out in a month with a song album of 12 songs.
+No, I hope to make. I want to go around and lecture on it. But here's another thing, Art. I'm coming out just so you know, and I wasn't even going to mention this. I come out in a month with a song album of 12 songs. Have written songs -
 
 [00:42:54] Art Bell:  
 Oh, a song album, Michael. I gotta go. We're out of time.
 
 [00:42:57] Michael Horn:  
-I love it. Thanks, Art.
+I love it.
+
+[00:42:57] Art Bell:  
+All right.
+
+[00:42:57] Michael Horn:  
+Thanks, Art.
 
 [00:42:58] Art Bell:  
 Take care. That's Michael Horn, the American representative for Billy Meier. And remember, if you want that email address to finish that email, I know you're writing. It's on his website. We've got a link up there to his website. We'll be right back.
@@ -674,13 +680,31 @@ Oh well, there are many possibilities, but I mean, I guess I want to stick with 
 No, it's not usual. No, and let's go to the next one.
 
 [00:58:24] Art Bell:  
-Yeah, further down. Fine.
+Yeah, let's -
+
+[00:58:24] Scott Stevens:  
+Further down.
+
+[00:58:24] Art Bell:  
+Fine.
 
 [00:58:25] Scott Stevens:  
 We're looking at a late July evening in 2004.
 
 [00:58:28] Art Bell:  
-What do you want me to? Oh, further down on the same page. Yeah, yeah. The best squares. Okay.
+What do you want me to - oh, further down on the same page?
+
+[00:58:30] Scott Stevens:  
+Yeah.
+
+[00:58:30] Art Bell:  
+Okay.
+
+[00:58:31] Scott Stevens:  
+Yeah, let's just -
+
+[00:58:31] Art Bell:  
+The best squares. Okay.
 
 [00:58:32] Scott Stevens:  
 Stick with this.
@@ -689,7 +713,7 @@ Stick with this.
 Okay.
 
 [00:58:34] Scott Stevens:  
-And these squares will manifest themselves in all kinds of clouds. They can be low-level cumulus clouds, you know, altocumulus clouds, or alto cirrus, or even higher up in the cirrus clouds that we just looked at. They'll manifest themselves in all of those varieties, and it just looks like somebody's come along and taken a stamp and just cut out chunks of these clouds, and for no reason at all would you expect to see these hard right angles or long.
+And these squares will manifest themselves in all kinds of clouds. They can be low-level cumulus clouds, you know, altocumulus clouds, or alto cirrus, or even higher up in the cirrus clouds that we just looked at. They'll manifest themselves in all of those varieties, and it just looks like somebody's come along and taken a stamp and just cut out chunks of these clouds, and for no reason at all would you expect to see these hard right angles or long, running -
 
 [00:59:05] Art Bell:  
 What about wind patterns? I mean, couldn't high-level winds shear and do weird things like this and take something that is you know a normal sort of puffy cloud, and turn it into something with, as you point out, right angles?
@@ -1493,16 +1517,34 @@ We forecast from the trend and not from the specifics.
 Where was this photograph taken from?
 
 [01:44:22] Scott Stevens:  
-This was taken from the GOES-10. Did you?
+This was taken from the GOES-10. The G -
 
 [01:44:26] Art Bell:  
-GOES-10. Okay. GOES-10. Yeah, we've got I think two GOES satellites for the U.S. One for the east and one for the west. Is that correct?
+GOES-10. Okay.
+
+[01:44:26] Scott Stevens:  
+GOES-10, yeah.
+
+[01:44:27] Art Bell:  
+Yeah, we've got I think two GOES satellites for the U.S. One for the east and one for the west. Is that correct?
 
 [01:44:33] Scott Stevens:  
 10 and 12. 10 is west and 12 is east.
 
 [01:44:35] Art Bell:  
-Yeah, there it goes. All right, so there you go. And this photograph is impossible. It's not possible.
+Yeah, there you go, folks.
+
+[01:44:35] Scott Stevens:  
+12's the newer one.
+
+[01:44:36] Art Bell:  
+All right, so there you go. And this photograph is impossible.
+
+[01:44:39] Scott Stevens:  
+Yeah.
+
+[01:44:39] Art Bell:  
+It's not possible.
 
 [01:44:41] Scott Stevens:  
 It. There are so many, and there are these kind of shapes when Hurricane Ivan was coming ashore. Art.
@@ -1532,10 +1574,10 @@ Well, listen, the title of your web page is weatherwars.info, right?
 Right.
 
 [01:45:43] Art Bell:  
-Weather Wars dot. So what you're saying is, you said that was our guys, the ones that clobbered that hurricane. Now I'm
+Weather Wars dot. So what you're saying is, you said that was our guys, the ones that clobbered that hurricane. Now -
 
 [01:45:50] Scott Stevens:  
-I'm hoping it was our guys. I'm hoping.
+I'm - I'm hoping it was our guys. I'm hoping.
 
 [01:45:53] Art Bell:  
 Yeah.
@@ -2030,7 +2072,7 @@ You know what our blue skies used to be like. I mean, how beautiful it is out he
 Most sure
 
 [02:16:07] Scott Stevens:  
-Sky - and it doesn't happen anymore. Very few days can I say with certainty in a forecast sunny. There are not many of those anymore. And I'll even say - and this has become rather blatant since that August afternoon. You know, we'll start with blue skies, and then we'll the contrails will generate high clouds.
+Sky - and it doesn't happen anymore. Very few days can I say with certainty in a forecast sunny. There are not many of those anymore. And I'll even say - and this has become rather blatant since that August afternoon. You know, we'll start with blue skies, and then we'll - the contrails will generate high clouds. I've said that.
 
 [02:16:28] Art Bell:  
 Have you said that? Oh, you have.
@@ -2804,16 +2846,34 @@ In November, I had chemtrails above my house for nearly two hours. The sky looke
 Okay, Scott,
 
 [02:51:49] Scott Stevens:  
-That's something that was a surprise for me. And in taking a digital camera out and shooting these trails, is that these orbs would show up. And I'm not the only one to point them out. There's numerous other websites that are focused on that on those orbs and their possible reasons for being in and around these trails. But I'm not finding them in the pictures around regular commercial flights that are not doing.
+That's something that was a surprise for me. And in taking a digital camera out and shooting these trails, is that these orbs would show up. And I'm not the only one to point them out. There's numerous other websites that are focused on that on those orbs and their possible reasons for being in and around these trails. But I'm not finding them
+
+[02:52:10] Art Bell:  
+All right.
+
+[02:52:10] Scott Stevens:  
+In the pictures around regular commercial flights that are not doing it.
 
 [02:52:14] Art Bell:  
-Gotcha. All right, Scott, we're coming to the end of the program now. You would like people, if possible, when they, after all, a million eyes in the night and in the day can take pictures of the anomalies that you've described and shown us tonight.
+Gotcha. All right, Scott, we're coming to the end of the program
+
+[02:52:17] Scott Stevens:  
+Mm-hmm.
+
+[02:52:17] Art Bell:  
+Now you would like people, if possible, when they, after all, a million eyes in the night and in the day can take pictures of the anomalies that you've described and shown us tonight.
 
 [02:52:29] Scott Stevens:  
-I want to see them,
+I want to see them.
 
 [02:52:29] Art Bell:  
-And you'd like to see the pictures. Where do they send them?
+And you'd like to see the pictures.
+
+[02:52:30] Scott Stevens:  
+I want to see -
+
+[02:52:31] Art Bell:  
+Where do they send them?
 
 [02:52:33] Scott Stevens:  
 On the website, we've got links, so you can email. We will, I will get a physical address. So if it's on tape or on CD, we'll get a post office box so we can get that. I don't have one right now.

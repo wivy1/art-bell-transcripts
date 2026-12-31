@@ -783,7 +783,13 @@ Wow.
 Now, where we're going with this is as we're barreling down this road toward the point that the ancients called the shift of the ages or zero point or whatever it is, and
 
 [01:02:49] Art Bell:  
-It will be preceded by obvious emotional changes. Now, I just threw that in because we're out of time, so hold tight. We'll come back after the top of the hour. Oh my,
+It will be preceded by obvious emotional changes. Now, I just threw that in because we're out of time.
+
+[01:02:56] Gregg Braden:  
+Yeah.
+
+[01:02:56] Art Bell:  
+So hold tight. We'll come back after the top of the hour. Oh my,
 
 Gregg Braden is my guest. You're listening to Coast to Coast AM.
 
@@ -838,7 +844,13 @@ So that was one thing. The magnetics are shifting very quickly. Researchers divi
 Really.
 
 [01:10:21] Gregg Braden:  
-And what the researchers actually said, they were reluctant to say this in front of public audiences. They say there's something happening there that we've never witnessed, so we don't have a precedent. We don't have anything to compare it to. They say we may be witnessing the birth of something new in our solar system that we've never seen before, as we watch this massive bulge growing on this quadrant of the sun. And the third thing you've already mentioned earlier are these tremendous electromagnetic impulses that are leaving the sun, and we detected for the first time full cycle in January. There was another one, actually two of them in tandem in March, and then another one that's just been reported within the last day or so.
+And what the researchers actually said, they were reluctant to say this in front of public audiences. They say there's something happening there that we've never witnessed, so we don't have a precedent. We don't have anything to compare it to. They say we may be witnessing the birth of something new in our solar system that we've never seen before, as we watch this massive bulge growing on this quadrant of the sun.
+
+[01:10:47] Art Bell:  
+My.
+
+[01:10:48] Gregg Braden:  
+And the third thing you've already mentioned earlier are these tremendous electromagnetic impulses that are leaving the sun, and we detected for the first time full cycle in January. There was another one, actually two of them in tandem in March, and then another one that's just been reported within the last day or so.
 
 [01:11:10] Art Bell:  
 The last day or so, indeed. Earlier this evening, CNN reported a massive solar flare. As a matter of fact, they said it was of the proportions that knocked out the power grid in Canada some many years ago, and compared it to that. Now, whether it hits us head on or not, they haven't quite got that figured out yet. There was another massive solar flare, and they gave great warnings about how it was going to do this and that, and it sort of missed Earth.

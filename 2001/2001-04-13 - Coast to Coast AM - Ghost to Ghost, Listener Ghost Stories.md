@@ -376,7 +376,7 @@ Yeah, full regalia, buckskins, the hat, the pistols, just terrified me.
 You mean just came right up to you?
 
 [00:28:13] Caller 6:  
-He came into my office.
+He came into my office, stood in front of my desk.
 
 [00:28:14] Art Bell:  
 Full form, not wispy or anything like a ghost, but just solid human?
@@ -1042,10 +1042,16 @@ Hi.
 Hello. Okay. Just wanted to say here, I currently live in a house that has a couple of things in it since we've lived here.
 
 [01:05:55] Art Bell:  
-Now you live there now?
+Now you live-
+
+[01:05:56] Caller 13 (Matt):  
+Yep.
+
+[01:05:56] Art Bell:  
+There now?
 
 [01:05:57] Caller 13 (Matt):  
-Yeah, currently. Yeah, but it's always been here. House is about 20 years old, so it was built new. We moved in new. Nothing's ever happened, but something's always here.
+Yep, currently. Yep. It's always been here. House is about 20 years old, so it was built new. We moved in new. Nothing's ever happened, but something's always here.
 
 [01:06:10] Art Bell:  
 What do you mean? What kind of something?
@@ -1105,7 +1111,7 @@ Like seriously, went in the room and you know that disgusting smell when hair's 
 I certainly do.
 
 [01:07:45] Caller 13 (Matt):  
-Yeah. Well, that was the smell in the room, and I'm saying, "well, what are you talking about?" He goes, "well, I was reading my book, and all of a sudden my hair started catching on fire." So.
+Yeah. Well, that was the smell in the room, and I'm saying, "well, what are you talking about?" He goes, "well, I was reading my book, and all of a sudden my hair started catching on fire." So he-
 
 [01:07:55] Art Bell:  
 Oh, that's a strong clue.
@@ -1537,7 +1543,13 @@ Yes. Good morning, Art.
 Good morning.
 
 [01:33:23] Caller 20:  
-Yes, I am calling from Lorain, Ohio, which is about 30 miles west of Cleveland, and I'm listening to WTAM.
+Yes, I am calling from Lorain, Ohio.
+
+[01:33:26] Art Bell:  
+Yes.
+
+[01:33:26] Caller 20:  
+Which is about 30 miles west of Cleveland, and I'm listening to WTAM.
 
 [01:33:31] Art Bell:  
 Yes, sir.
@@ -1663,13 +1675,25 @@ In all, I think something like 50, 55 people just murdered brutally in this one 
 Oh, I can indeed.
 
 [01:42:23] Caller 22 (Leonard):  
-So one Saturday afternoon, me and some of my buddies had had a couple of beers, and we were thinking, "Oh, what kind of trouble can we get into?" We thought we'd go and, "Hey, let's go look at that old house, investigate it, see what we can see."
+So one Saturday afternoon, me and some of my buddies had had a couple of beers, and we were thinking, "Oh, what kind of trouble can we get into?" We thought we'd go and, "Hey, let's go look at that old house, investigate it-"
+
+[01:42:37] Art Bell:  
+Yeah.
+
+[01:42:37] Caller 22 (Leonard):  
+"See what we can see."
 
 [01:42:38] Art Bell:  
-Let's go catch some ghosts, Bubba.
+Let's go catch us a ghost, Bubba.
 
-[01:42:40] Caller 22 (Leonard):  
-Exactly. All right, all right. So we get out there and we're looking around the house. It's just decrepit, falling down, just in terrible disrepair. We go back out around to where the old slave quarters were. These little falling-down cabins and whatnot. We get close to this one cabin.
+[01:42:41] Caller 22 (Leonard):  
+Exactly right.
+
+[01:42:42] Art Bell:  
+All right, all right.
+
+[01:42:43] Caller 22 (Leonard):  
+So we get out there and we're looking around the house. It's just decrepit, falling down, just in terrible disrepair. We go back out around to where the old slave quarters were. These little falling-down cabins and whatnot. We get close to this one cabin.
 
 [01:43:03] Art Bell:  
 Yes.

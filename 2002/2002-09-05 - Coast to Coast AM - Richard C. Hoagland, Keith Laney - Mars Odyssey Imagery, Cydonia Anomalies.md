@@ -2681,7 +2681,7 @@ It was done by government machines. So if this is a hoax, this is a legal case w
 Yeah, if you could ever figure out who they are.
 
 [01:39:34] Richard C. Hoagland:  
-Well, look at Enron. Look at WorldCom. You know, there are ways in the legal system. Peter and I have been discussing for months now how to bring a case on behalf of the American people, so this kind of trickery and nonsense stops. You can't do this with impunity. This is an arrogance if it's a hoax, of unimaginable proportions, trashing, in principle, the quest to find out the truth about our neighborhood, our heritage, and our future, and it must end.
+Well, look at Enron. Look at WorldCom. You know, there are ways in the legal system. Peter and I have been discussing for months now how to bring a case on behalf of the American people, so this kind of chicanery and nonsense stops. You can't do this with impunity. This is an arrogance if it's a hoax, of unimaginable proportions, trashing, in principle, the quest to find out the truth about our neighborhood, our heritage, and our future, and it must end.
 
 [01:40:04] Art Bell:  
 Now, Keith, you and Richard, you both been getting cyber attacks.
@@ -3040,8 +3040,8 @@ That's what we're saying.
 [01:52:39] Richard C. Hoagland:  
 And they're claiming it's real, and we now have three different versions that have changed over the space of the last month. This requires a congressional or a legal investigation. This is a non-trivial claim we're making tonight. Somebody's acting with us big time.
 
-[01:52:55] Art Bell:  
-So then, who do you go to?
+[01:52:53] Art Bell:  
+I know that. So- so then- So then, who do you go to?
 
 [01:52:57] Richard C. Hoagland:  
 Well, on our website at `enterprisemission.com`, if you can get in, because there's a lot of people looking tonight.

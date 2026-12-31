@@ -968,10 +968,10 @@ That's kind of reptilian.
 Maybe not a reptilian, huh? So, 10 fingers. Here I'm looking at it at the picture, and I almost passed out. I almost fainted in the store because there's the being, and I had totally forgotten about it, and there it is, staring me face to face.
 
 [00:38:38] Art Bell:  
-Why?
+Boy.
 
 [00:38:38] Caller 10 (Philip):  
-If anyone else has ever experienced that.
+And I'm just curious if anyone else has ever experienced that.
 
 [00:38:41] Art Bell:  
 Well, no, but imagine what it could do on a piano. 10 fingers. Whoo-hoo! Wildcard line, you're on the air. Hello.
@@ -992,16 +992,10 @@ Probably even in a truck, huh?
 Yep, I am.
 
 [00:39:03] Art Bell:  
-Wait a minute, prove it. Let's hear it.
-
-[00:39:04] Caller 11 (Randy):  
-Yeah,
-
-[00:39:07] Art Bell:  
-All right, that'll do.
+Wait a minute, prove it. Let's hear it. Yeah, all right, that'll do. The smoking gun.
 
 [00:39:10] Caller 11 (Randy):  
-The smoking gun. I was up in Missouri last year, and I saw a winged aircraft with no windows and no tail fins, and it was flying about, oh, I'd say about 30 feet off the ground, and doing about 70 miles an hour at the tops.
+Okay. I was up in Missouri last year, and I saw a winged aircraft with no windows and no tail fins, and it was flying about, oh, I'd say about 30 feet off the ground, and doing about 70 miles an hour at the tops.
 
 [00:39:29] Art Bell:  
 When you say winged, that brings to mind more of a bird than a plane.
@@ -1316,13 +1310,22 @@ Well, I think that the woman's voice you hear on that tape is a trusted assistan
 Right.
 
 [00:57:30] Steven M. Greer:  
-I've said for years this is not for the faint of heart, but I also remind people that not a single Disclosure Project witness, and we have people who even into the '90s had top secret SCI special compartmented intelligence clearances. None of them have gotten a phone call saying, "Be quiet and don't talk about this." Now, I have continued to get these sort of things, where it says, "Stop what you're doing," but we're simply not going to respond to that. Now, let's say, you know, one of the if you analyze this carefully, what you have to conclude is that the group that has phoned this in and have done other things cannot be operating under legal, constitutional authority. No, if they wanted me to stop this, they could just slap an order on me. Well, you know, hey, John Ashcroft or Dick Cheney can come and say, "Hey," and they can issue and do an in camera proceeding and muzzle me. Right. Good luck.
+I've said for years this is not for the faint of heart, but I also remind people that not a single Disclosure Project witness, and we have people who even into the '90s had top secret SCI special compartmented intelligence clearances. None of them have gotten a phone call saying, "Be quiet and don't talk about this." Now, I have continued to get these sort of things, where it says, "Stop what you're doing," but we're simply not going to respond to that. Now, let's say, you know, one of the if you analyze this carefully, what you have to conclude is that the group that has phoned this in and have done other things cannot be operating under legal, constitutional authority. No, if they wanted me to stop this, they could just slap an order on me. Well, you know, hey, John Ashcroft or Dick Cheney can come and say, "Hey," and they can issue and do an in camera proceeding and muzzle me.
+
+[00:58:22] Art Bell:  
+Right.
+
+[00:58:23] Steven M. Greer:  
+Good luck.
 
 [00:58:24] Art Bell:  
+Has it-
+
+[00:58:24] Steven M. Greer:  
 I'll go to jail first.
 
 [00:58:25] Art Bell:  
-Doctor. Has it occurred to you that they understand you're a really good person to you know go to a witness, somebody who's really seen something or worked in their career, their government career in a sensitive area, and really know something? They know you're a good person to get that information from people, and maybe they know that there is you know there are some people yet out there who are about ready to start talking. We're all getting a little older, doctor.
+Doctor, has it occurred to you that they understand you're a really good person to you know go to a witness, somebody who's really seen something or worked in their career, their government career in a sensitive area, and really know something? They know you're a good person to get that information from people, and maybe they know that there is you know there are some people yet out there who are about ready to start talking. We're all getting a little older, doctor.
 
 [00:58:51] Steven M. Greer:  
 Yeah, there are some people. We have 450 of these witnesses.
@@ -1895,10 +1898,16 @@ Were real, and I think that what was being said, though, I think the message bei
 But you're telling me, Doctor, that they knocked down ICBMs that had been test launched. They knocked them down,
 
 [02:08:40] Steven M. Greer:  
-Intercepted them, yes. And in fact, if you look at the testimony of Mr. Salas and of Lieutenant Colonel Arneson, they say that at one Strategic Air Command facility, that there were 16 separate intercontinental ballistic missiles that were taken offline and rendered unlaunchable one morning. As an as a now, interestingly, in the Soviet Union, the same thing happened.
+Intercepted them, yes. And in fact, if you look at the testimony of Mr. Salas and of Lieutenant Colonel Arneson, they say that at one Strategic Air Command facility, that there were 16 separate intercontinental ballistic missiles that were taken offline and rendered unlaunchable one morning. As an as a now, interestingly,
+
+[02:09:03] Art Bell:  
+Doctor, hold it right there.
+
+[02:09:04] Steven M. Greer:  
+In the Soviet Union, the same thing happened.
 
 [02:09:05] Art Bell:  
-Hold it right. That's what I heard. Hold it right there.
+Hold it right- That's what I heard. Hold it right there.
 
 [02:09:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2139,10 +2148,16 @@ Well, it's always very subtle, but yeah, it was threatening, and I was taken to 
 And it ended amicably.
 
 [02:42:11] Steven M. Greer:  
-It ended amicably. Subsequently, about a month later, I was at another retreat up in the Rockies, and that this group tried to entice me into joining. This I was offered a board seat on the covert group that deals with this. I was offered enormous sums of money, enormous access to technology. I said no, thank you. They then went to my wife, God bless her, and tried to convince her to convince me. She thought they were charming. I said they were rogues, and I said no, thank you. And that's where we left it. And then within about 30 days of me saying absolutely not, I'm not going to do this. I'm going to stay an independent free agent for the truth. Every kind of defamation of my character, up to and including claims that I wasn't actually a medical doctor, appeared on the internet. So you can only imagine the kind of nightmare my life has been since 1992. First, and
+It ended amicably. Subsequently, about a month later, I was at another retreat up in the Rockies, and that this group tried to entice me into joining. This I was offered a board seat on the covert group that deals with this. I was offered enormous sums of money, enormous access to technology. I said no, thank you. They then went to my wife, God bless her, and tried to convince her to convince me. She thought they were charming. I said they were rogues, and I said no, thank you. And that's where we left it. And then within about 30 days of me saying absolutely not, I'm not going to do this. I'm going to stay an independent free agent for the truth. Every kind of defamation of my character, up to and including claims that I wasn't actually a medical doctor, appeared on the internet. So you can only imagine the kind of nightmare my life has been since 1992.
+
+[02:42:59] Art Bell:  
+First-
+
+[02:42:59] Steven M. Greer:  
+But, um-
 
 [02:43:00] Art Bell:  
-Now and now threats and now telephone threats.
+And now, and now threats and now telephone threats.
 
 [02:43:04] Steven M. Greer:  
 Right, but you know what? We're going to just keep on keeping on because I think the people need to know the truth. I believe in a good future for humanity, no matter how difficult the current birth pangs of a of our transition may be. And if we all pull together, we'll be able to see the future of our dreams.
@@ -2184,13 +2199,25 @@ Well, I don't expect that.
 I don't expect it, and I think that it's a very good and believe me, for a journal like the World Affairs Journal, which is as I mentioned read by virtually every head of state and foreign minister in the world, to personally invite me to do a special 5,000-word article on this issue is unprecedented.
 
 [02:47:52] Art Bell:  
-Well, as you know, Peter Jennings is Canadian. I read a story in the first hour of the program tonight entitled "Canadian Skies Abuzz," well, buzz with UFOs en route to a record year. More sightings of UFOs in Canada this year than in recorded history. That's something.
+Well, as you know, Peter Jennings is Canadian. I read a story in the first hour of the program tonight entitled "Canadian Skies Abuzz," well, buzz with UFOs en route to a record year. More sightings of UFOs in Canada
+
+[02:48:04] Steven M. Greer:  
+Correct.
+
+[02:48:04] Art Bell:  
+This year than in recorded history. That's something.
 
 [02:48:09] Steven M. Greer:  
-Well, I just had a senior minister with the Canadian government contact me. Is this something that I won't say who it is?
+Well, I just had a senior minister with the Canadian government contact me. Is this something that-
+
+[02:48:13] Art Bell:  
+Oh.
+
+[02:48:13] Steven M. Greer:  
+I won't say who it is.
 
 [02:48:15] Art Bell:  
-Oh,
+Oh.
 
 [02:48:15] Steven M. Greer:  
 But a very. I mean, we're talking a major player and a G7, G8 country who is extremely interested in this subject, particularly as it pertains to the environment and the energy and propulsion systems that we're working on. And so, I would say that there is some very good movement north of the border. There is some very good movement within Congress, by the way, with people we've met with. And so, what we have to say is that yeah, look, it's an uphill battle. You know, there is a Goliath out there. Maybe we're David. I don't know, but we're going to try. You know, the fact of the matter is, this is the deck we've been dealt, and we got to deal with it the best we can.

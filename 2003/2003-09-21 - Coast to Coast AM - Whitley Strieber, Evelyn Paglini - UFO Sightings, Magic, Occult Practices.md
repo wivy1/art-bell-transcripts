@@ -80,7 +80,19 @@ Oh, okay. What does it show? We don't have it, so describe it.
 What it shows is a circular, very, very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
 
 [00:08:49] Art Bell:  
-So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared, it disappeared, it morphed, you know, all that stuff.
+So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared,
+
+[00:09:02] Whitley Strieber:  
+Well, look-
+
+[00:09:02] Art Bell:  
+It disappeared,
+
+[00:09:03] Whitley Strieber:  
+Look at the-
+
+[00:09:03] Art Bell:  
+It morphed, you know, all that stuff.
 
 [00:09:05] Whitley Strieber:  
 Yeah, look at the abduction stories. What the UFO investigators don't like to tell you is, people's dead. The dead show up with aliens all the time. We don't have any idea of what this thing is.
@@ -657,7 +669,13 @@ Oh.
 And this is the gentleman that tried to solve Kobe Bryant's problem.
 
 [00:57:00] Art Bell:  
-Oh, oh, that man.
+Oh.
+
+[00:57:01] Evelyn Paglini:  
+Oh.
+
+[00:57:01] Art Bell:  
+That man.
 
 [00:57:02] Evelyn Paglini:  
 Yeah, Yuri.
@@ -747,10 +765,10 @@ Oh.
 And they're worried about hijacking.
 
 [01:01:27] Art Bell:  
-Well,
+Well, sure, sure.
 
 [01:01:27] Evelyn Paglini:  
-Sure. Worried about things sabotage.
+Worried about things sabotage.
 
 [01:01:29] Art Bell:  
 Sure.
@@ -1140,13 +1158,13 @@ Whether you know it or not, you are on a ride. This is this is very interesting 
 Well, first of all, I do not do rituals for others. What I do is teach them how to do it for themselves.
 
 [01:28:33] Art Bell:  
-And that was the question, and we were in the middle of explaining how to do that. So let's rock right through it.
+And that was the question, and we were in the middle of explaining how to do that. So let's rock right through it again.
 
-[01:28:38] Evelyn Paglini:  
-Before I do that, I have to preface something.
+[01:28:37] Evelyn Paglini:  
+Now, before I do that, I have to preface something.
 
 [01:28:41] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:28:41] Evelyn Paglini:  
 Number one, this is for those people who either have a person in mind, a relationship that is already going, and they want to take it to the next level. I need balance here, Art. I do not want people where they are going to try and force another person to become a robot and to love them and be with them against their will. This is not what magic is for.
@@ -1236,10 +1254,16 @@ He needs you. He wants you. He desires you. He cannot live without you. He needs
 Oh yes.
 
 [01:34:03] Evelyn Paglini:  
-Okay. After a half an hour to 45 minutes of always not feeling what you want to feel, how you feel toward that person, but how you want that person to respond and to act toward you. That's very important.
+Okay. After a half an hour to 45 minutes of always not feeling what you want to feel, how you feel toward that person, but how you want that person to respond and to act toward you.
 
-[01:34:22] Art Bell:  
-Isn't a person likely to overdo it? I mean, you gave us cautions there. You don't want to end up, you said, with a robot. But when you're visualizing a love and you have a passion, and you-that's almost what you're going to wish, isn't it? It's almost what you're going to visualize. It's almost what you're going to project. Don't you have to be awfully careful? I mean, how-if you do it wrong, how wrong can it go?
+[01:34:20] Art Bell:  
+Mm-hmm.
+
+[01:34:20] Evelyn Paglini:  
+That's very important.
+
+[01:34:21] Art Bell:  
+Mm-hmm. Isn't a person likely to overdo it? I mean, you gave us cautions there. You don't want to end up, you said, with a robot. But when you're visualizing a love and you have a passion, and you-that's almost what you're going to wish, isn't it? It's almost what you're going to visualize. It's almost what you're going to project. Don't you have to be awfully careful? I mean, how-if you do it wrong, how wrong can it go?
 
 [01:34:52] Evelyn Paglini:  
 You're not going to do it wrong because if you're coming from love, if you're coming from spirit, if you're coming from essence and balance, then what you are going to say to that person is that when you come to me, there is safety, there is goodness, there is protection, there is understanding, there is humor. In other words, you're drawing that person to you because you care, because you know you love them, and you want them to not have fear of being in love with you. So it's not going to go wrong unless you are forcing that individual.

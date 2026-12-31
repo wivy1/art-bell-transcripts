@@ -162,7 +162,13 @@ Right.
 You know, and the sun had gone down, of course, in the west, so it could not have been the sun. It had to be a fire, or as you mentioned, a crash, or something like that. Anyway, it was apparently pretty much directly ahead of where you were headed on that only road you were on to get out of there, right?
 
 [00:15:09] Travis Walton:  
-Right, and closer we got, I could see that there was a break in the trees ahead, where the light was shining across the road. I said, "Mike, hurry up and get up there and see what it is," because by then, you know, all of us had noticed it. And so we bounced along and went on up there. I mean, it was curious, but it wasn't all that alarming at first. But we burst into the clearing, man, it was bam! It just hit us right between the eyes. It was unmistakable. Allen yelled out, "It's a flying saucer!" Just
+Right, and closer we got, I could see that there was a break in the trees ahead, where the light was shining across the road. I said, "Mike, hurry up and get up there and see what it is," because by then, you know, all of us had noticed it. And so we bounced along and went on up there. I mean, it was curious, but it wasn't all that alarming at first. But we burst into the clearing, man, it was bam! It just hit us right between the eyes. It was unmistakable.
+
+[00:15:36] Art Bell:  
+Mm-hmm.
+
+[00:15:36] Travis Walton:  
+Allen yelled out, "It's a flying saucer!" Just-
 
 [00:15:39] Art Bell:  
 Oh, did he really?
@@ -1055,7 +1061,7 @@ So you have to explain why it's neither extreme. In my view, this these glimpses
 Right, caller.
 
 [01:36:46] Caller 4:  
-That sounds great. And one more quick question, if I can. Did he, Travis? Did you see any more people up there with you, or is it just you?
+That sounds great. And one more quick question, if I can. Did he- Art, Travis, did you see any more people up there with you, or is it just you?
 
 [01:36:55] Art Bell:  
 Okay.
@@ -1190,10 +1196,10 @@ So if anything, you got a health benefit.
 Possibly. I mean it could be a coincidence that I'm healthy, but you know I never never missed a day of work except for funerals and things. You know.
 
 [01:42:55] Art Bell:  
-Hazleton, Pennsylvania. Your turn with Travis Walton.
+Hazleton, Pennsylvania. Your turn with Travis Walton. Hi.
 
-[01:43:01] Caller 7:  
-Hi, hi. Good to both of you. Very interesting. I missed the very beginning of the show. Where did this happen?
+[01:43:02] Caller 7:  
+Hi. Good to both of you. Very interesting. I missed the very beginning of the show. Where did this happen?
 
 [01:43:10] Travis Walton:  
 It happened south of Heber-Overgaard, Arizona.
@@ -1274,13 +1280,13 @@ And a really neat skywatch with some special equipment.
 How is it dealing with celebrity? Somebody mentioned that earlier, and this of course is going to be with you all your life. How have you dealt with it since the incident? Are you patient with people or is it really rough? Are you eating dinner a lot of times? Somebody comes up and wants an autograph or what have you?
 
 [01:48:01] Travis Walton:  
-Yeah, you just wash your hands, and they want to shake your hand. They are meeting.
+Yeah, you just washed your hands, and they want to shake your hand. There, I'm eating!
 
 [01:48:04] Art Bell:  
-Always,
+Always, yeah.
 
 [01:48:05] Travis Walton:  
-No, actually, I have total patience for that. I totally understand. You know, one thing that you know, Doctor Harder, right after it happened, put me on the phone with Betty Hill, and I got some advice from her about that, about not letting it change you.
+No, no, actually, I have total patience for that. I totally understand. You know, one thing that you know, Doctor Harder, right after it happened, put me on the phone with Betty Hill, and I got some advice from her about that, about not letting it change you.
 
 [01:48:23] Art Bell:  
 Mm-hmm.
@@ -1340,10 +1346,22 @@ How are you doing, Art? It's Grizz on TuneIn Chat. I want to say hi to everybody
 Yes, sir.
 
 [01:51:18] Caller 9 (Grizz):  
-And my question is, what did the alien smell like? What was the ship? What did it smell like? No one ever describes that.
+And my question is, what did the alien smell like? What was the ship?
+
+[01:51:22] Art Bell:  
+Hmm.
+
+[01:51:22] Caller 9 (Grizz):  
+What did it smell like? No one ever describes that.
 
 [01:51:25] Art Bell:  
-Right, you're absolutely right. It's a good question.
+Right, you're absolutely right.
+
+[01:51:26] Travis Walton:  
+Well, actually, it's a-
+
+[01:51:26] Art Bell:  
+It's a good question.
 
 [01:51:29] Travis Walton:  
 Go ahead.
@@ -1352,7 +1370,7 @@ Go ahead.
 Yeah, go ahead.
 
 [01:51:31] Travis Walton:  
-Now, a lot of people do have a description of the smell, and that's actually a pretty common question that people wonder about that. But I don't recall the sense of smell, and normally when you have an intense emotional experience that the smell is very intimately linked with memory. But in my case, I other than the feeling very stale and humid, it may be that the atmosphere in there was so strange it wasn't appropriate for a human. Obviously, because the human-looking guy that came in was wearing a helmet, and unless that was for some other reason,
+No, a lot of people do have a description of the smell, and that's actually a pretty common question that people wonder about that. But I don't recall the sense of smell, and normally when you have an intense emotional experience that the smell is very intimately linked with memory. But in my case, I other than the feeling very stale and humid, it may be that the atmosphere in there was so strange it wasn't appropriate for a human. Obviously, because the human-looking guy that came in was wearing a helmet, and unless that was for some other reason,
 
 [01:52:11] Art Bell:  
 You said stale and humid. So obviously, it's not like you felt air. Obviously, you were breathing air, but you didn't feel air moving at all. It was just sort of a very dank environment.
@@ -1744,10 +1762,10 @@ Yes, indeed. Some might say stupid. I mean, yeah.
 See, I say I felt like this was my own irrational impulse. They say, well, if they can control you, they can make you think it's your idea.
 
 [02:26:27] Art Bell:  
-You.
+Hear, hear.
 
 [02:26:27] Travis Walton:  
-I guess they got a point there too.
+And I guess they got a point there too.
 
 [02:26:30] Art Bell:  
 Claude, you're on the air with Travis Walton.

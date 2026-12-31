@@ -65,7 +65,13 @@ That is false. Absolutely. And this was a statement made by the Air Force in 196
 Well, why do you think they chose a policy of lying about it?
 
 [00:04:35] Robert Salas (recording):  
-Well, that's a good question, and I think I I can't answer it. I'd like to have the government answer. I'd like to have the Air Force answer why they're covering these incidents up, and because I think the public has a right to know. Right. They have a right to know that there's very strange and unexplained things that have happened involving UFOs, which are obviously not of this planet.
+Well, that's a good question, and I think I I can't answer it. I'd like to have the government answer. I'd like to have the Air Force answer why they're covering these incidents up, and because I think the public has a right to know.
+
+[00:04:57] Linda Moulton Howe (recording):  
+Right.
+
+[00:04:58] Robert Salas (recording):  
+They have a right to know that there's very strange and unexplained things that have happened involving UFOs, which are obviously not of this planet.
 
 [00:05:13] Linda Moulton Howe (recording):  
 And the manufacturer of the missiles? Did they go over them, and-
@@ -88,11 +94,8 @@ Asking for assistance in doing an evaluation, and they said this was a to use th
 [00:06:19] Linda Moulton Howe (recording):  
 And has the military of the United States accepted that as a benign warning, or has there been an effort to be at conflict with this presence?
 
-[00:06:31] Robert Salas (recording):  
-Well,
-
-[00:06:34] Robert Salas (recording):  
-I have no way of knowing what what the military is thinking about this. All I can say is that our government has has made an effort to to get rid of nuclear weapons on a worldwide basis, and I salute them for that and all the other countries that have cooperated in in reducing the presence of nuclear weapons and nuclear testing. I think that's a worthy effort that we have to continue.
+[00:06:35] Robert Salas (recording):  
+Well, I have no way of knowing what the military is thinking about this. All I can say is that our government has has made an effort to to get rid of nuclear weapons on a worldwide basis, and I salute them for that and all the other countries that have cooperated in in reducing the presence of nuclear weapons and nuclear testing. I think that's a worthy effort that we have to continue.
 
 [00:07:07] Linda Moulton Howe (recording):  
 Right, and you've come forward on this because another person had filed Freedom of Information Act request on this incident.
@@ -131,10 +134,10 @@ I think so too.
 The Air Force, when they closed Blue Book, said UFOs never have been, and are not now a threat to national security. Obviously, they lied.
 
 [00:09:30] Linda Moulton Howe:  
-Yes, and this is what is bothering this man who served underground in the missile silos. But on the other hand, if the government of the United States and other governments were up against unknowns that had the ability to not only close down their missile systems, but as my own brother, who was stationed at Malmstrom in 1975, told me, to selectively change targeting information on the tape of the missiles, and they had no way to stop this. I can understand being in the government's position and not wanting to go to the public and say we have something we can't control here. On the other hand, whatever this intelligence is, it does not seem, at least at this point, to be operating with some kind. I do not think of malevolent intent. In fact, this man himself said that in conversation with some other officers later on that he had the impression that there was a distinct that the his other officers had the distinct impression that there was a message here from whatever this intelligence was that we should not be playing around with nuclear warfare and missiles. That is speculation at this point, but nevertheless he made the statement that we have changed radically in the last 15 years.
+Yes, and this is what is bothering this man who served underground in the missile silos. But on the other hand, if the government of the United States and other governments were up against unknowns that had the ability to not only close down their missile systems, but as my own brother, who was stationed at Malmstrom in 1975, told me, to selectively change targeting information on the tape of the missiles, and they had no way to stop this. I can understand being in the government's position and not wanting to go to the public and say we have something we can't control here. On the other hand, whatever this intelligence is, it does not seem, at least at this point, to be operating with some kind, I do not think, of malevolent intent. In fact, this man himself said that in conversation with some other officers later on that he had the impression that there was a distinct that the his other officers had the distinct impression that there was a message here from whatever this intelligence was that we should not be playing around with nuclear warfare and missiles. That is speculation at this point, but nevertheless he made the statement that we have changed radically in the last 15 years.
 
-[00:10:53] Art Bell:  
-We're way out of time. I want you to stay on the line for a moment. All right?
+[00:10:51] Art Bell:  
+All right, Linda. We're way out of time. I want you to stay on the line for a moment. All right?
 
 [00:10:57] Linda Moulton Howe:  
 Sure.
@@ -152,4 +155,4 @@ KOMO News 1000 with Paul Harvey, The Rest of the Story at eight, noon and on you
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:13:39] Art Bell:  
-Once again, here I am. My God, that's a big story. There is a man who was in a missile silo, and a UFO appeared, and shut down our intercontinental ballistic missiles. That's a very serious story. I just spoke with that man during the break. Thanks to Linda who got me the number, and I'm going to be interviewing him tomorrow night on Coast. So if you want to hear more about that incident, put a little bookmark, buy something or another to remind you to listen to Coast to Coast AM tomorrow night, beginning at 11 o'clock Pacific time, and we will interview that gentleman, or more accurately, re-interview him. We're about to go to Peter Davenport, who's got breaking.
+Once again, here I am. My God, that's a big story. There is a man who was in a missile silo, and a UFO appeared, and shut down our intercontinental ballistic missiles. That's a very serious story. I just spoke with that man during the break. Thanks to Linda who got me the number, and I'm going to be interviewing him tomorrow night on Coast. So if you want to hear more about that incident, put a little bookmark by something or another to remind you to listen to Coast to Coast AM tomorrow night, beginning at 11 o'clock Pacific time, and we will interview that gentleman, or more accurately, re-interview him. We're about to go to Peter Davenport, who's got breaking.

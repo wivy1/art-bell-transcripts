@@ -518,7 +518,13 @@ Oh sure.
 And he said, and it's written that during the end times, that God would take away that supernatural fear and they'd all turn on man. So I just thought it was kind of odd that that gentleman brought up that after I just got through reading that book about
 
 [00:34:31] Art Bell:  
-How about this one Robert Ghost Wolf was on the show saying that he has information indicating that large cats mountain lions are beginning to stalk hunters.
+How about this one Robert Ghost Wolf was on the show saying that he has information indicating that large cats, mountain lions,
+
+[00:34:40] Caller 9:  
+Mm-hmm.
+
+[00:34:40] Art Bell:  
+Are beginning to stalk hunters.
 
 [00:34:45] Caller 9:  
 Isn't that turning the tables?
@@ -908,7 +914,13 @@ Okay, and they call me back the next day with all the arrangements, and on Janua
 What did they tell you? You were being interviewed for.
 
 [00:53:59] Stanton Friedman:  
-Well, the show about abductions. What I was told actually was that Dick Clark Productions had this really in bad shape program. They were hired to make it okay, if you will. And remember, now the show was broadcast on the twentieth. That's a very, very short interval, as you can imagine, for a network show that's committed. In other words, being advertised already, I guess. Oh yes. I hadn't seen any of the ads. I thought I knew that Yvonne Smith, whom I respect, was going to be on the show. That she had been interviewed. I met nobody else when I was there. The actual filming was done in Burbank in somebody's home being used as a studio. And, of course, the one outfit I heard mentioned was Dick Clark Productions. Now, Dick Clark's been around even longer than I have been around, as you know. And I'd never thought of them as particularly a sleazebag outfit. After all, he hands out money with that McMahon, you know. Sure. So, my feeling there had been some quiet noise on the internet in the week or so earlier than that about a show that wasn't well defined at all, and the rumbling was, well, we respectable UFO people shouldn't go on such a show. We'll teach the producers that they have to treat us properly. And I responded on the internet. This is before I accepted right? That look. Television is about money. It's about deadlines. It's not about truth. If I don't go on, if the good guys don't go on, the bad guys will, and there's certainly no shortage of them in ufology. That that is my viewpoint. That I've done a lot of television shows. You rarely, except when you're on absolutely live, and even then you don't get full control of anything. For that horrible alien autopsy program, remember that one?
+Well, the show about abductions. What I was told actually was that Dick Clark Productions had this really in bad shape program. They were hired to make it okay, if you will. And remember, now the show was broadcast on the twentieth. That's a very, very short interval, as you can imagine, for a network show that's committed. In other words, being advertised already, I guess. Oh yes. I hadn't seen any of the ads. I thought I knew that Yvonne Smith, whom I respect, was going to be on the show. That she had been interviewed. I met nobody else when I was there. The actual filming was done in Burbank in somebody's home being used as a studio. And, of course, the one outfit I heard mentioned was Dick Clark Productions. Now, Dick Clark's been around even longer than I have been around, as you know. And I'd never thought of them as particularly a sleazebag outfit. After all, he hands out money with that McMahon, you know. Sure. So, my feeling there had been some quiet noise on the internet in the week or so earlier than that about a show that wasn't well defined at all, and the rumbling was, well, we respectable UFO people shouldn't go on such a show. We'll teach the producers that they have to treat us properly. And I responded on the internet. This is before I accepted the chore.
+
+[00:55:30] Art Bell:  
+Right.
+
+[00:55:31] Stanton Friedman:  
+That, look, television is about money. It's about deadlines. It's not about truth. If I don't go on, if the good guys don't go on, the bad guys will, and there's certainly no shortage of them in ufology. That that is my viewpoint. That I've done a lot of television shows. You rarely, except when you're on absolutely live, and even then you don't get full control of anything. For that horrible alien autopsy program, remember that one?
 
 [00:56:02] Art Bell:  
 You didn't like that, did you?
@@ -1409,7 +1421,7 @@ Five hours. You know that's 25 hours a week of people. That's an awful lot of pu
 Hey Stan, how hard would it be to make an atomic bomb?
 
 [01:43:41] Stanton Friedman:  
-Well, you know, interesting. The theory is basically straightforward. If you get the difficulty, comes and two ends, and it's not fully appreciated that one of the key things of the atomic bomb, for example, was learning to machine explosives, masses of explosive around pieces of fissionable material. Each of them less than a critical mass. If you push them together, explosives have to be machined very carefully. That's not a job I would want. Secondly, the hardest part is to get the fissionable material, uranium, you're not going to make a bomb out of. You got to get uranium-235, very highly enriched,
+Well, you know, interesting. The theory is basically straightforward. If you get the difficulty, comes and two ends, and it's not fully appreciated that one of the key things of the atomic bomb, for example, was learning to machine explosives, masses of explosive around pieces of fissionable material. Each of them less than a critical mass. If you push them together, explosives have to be machined very carefully. That's not a job I would want. Secondly, the hardest part is to get the fissionable material. Natural uranium you're not going to make a bomb out of. You got to get uranium-235, very highly enriched,
 
 [01:44:21] Art Bell:  
 Bomb grade.
@@ -1460,7 +1472,7 @@ We've got a lot of missing by the pound.
 Well, yeah. What? Frankly, if you were to ask what's the biggest threat to mankind in the world today, I would, without hesitation, say all that nuclear material around the Soviet Union and the guys who are guarding it not getting paid because now suddenly you have a way for your crazies, if you will, to try to get access where they wouldn't have to take this large industrial development.
 
 [01:51:18] Art Bell:  
-You wouldn't even have to really cause the fissile material, bomb grade certainly, to explode. You could put it surround it with dynamite and just blow the thing.
+You wouldn't even have to really cause the fissile material, bomb grade certainly, to explode. You could put it surround it with dynamite and just blow the thing, couldn't you?
 
 [01:51:31] Stanton Friedman:  
 Well, you know how much poisoning you're going to get. There are all kinds of things that are pretty dangerous if you know how to deliver them. And frankly, some of the biological stuff that Saddam is supposed to have and that others have been working on is equal.
@@ -2447,7 +2459,7 @@ Yeah, that's what they did. And, you know, my mistake, I guess. Although, as I s
 I think all so easily lost. I mean, it takes a long time for you to get all the degrees and to put in all those years of good work, and then something like this happens. And as that last, a caller earlier said that someone tunes in and then they see this for the first time,
 
 [03:00:20] Stanton Friedman:  
-And we just on legitimate shows. It happens, you know, from Nightline and other shows where bad stuff is done. And yeah, there is no question that there is a lot of I'll call it wasteland about UFOs. Good, bad, or indifferent. Not just abductions either. Roswell has been mistreated, if you will, as a story, greatly on television. You know, just a simple How come nobody shows the headlines, full page wide, from the other newspapers like Chronicle or B? They show the Roswell paper and make it sound like nothing else happening in a small little town in southern New Mexico. Well, it was a much bigger story in Los Angeles on the Herald Express than it was in Roswell. That is bigger headline, more complex about that.
+And we just on legitimate shows. It happens, you know, from Nightline and other shows where bad stuff is done. And yeah, there is no question that there is a lot of I'll call it wasteland about UFOs. Good, bad, or indifferent. Not just abductions either. Roswell has been mistreated, if you will, as a story, greatly on television. You know, just a simple How come nobody shows the headlines, full page wide, from the other newspapers like Chronicle or B? They show the Roswell paper and make it sound like nothing else happening in a small little town in southern New Mexico. Well, it was a much bigger story in Los Angeles on the Herald Express than it was in Roswell. That is, bigger headlines, more complex about that.
 
 [03:01:09] Art Bell:  
 I've rarely heard you comment on abductions at all. I was almost surprised to see you as an expert on abduction on the show.

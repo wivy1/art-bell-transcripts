@@ -524,13 +524,19 @@ On the radio.
 Okay.
 
 [00:38:32] Joel Martin:  
-On the radio.
+Yes, on the radio.
 
 [00:38:33] Art Bell:  
 And so you say, sure, bring him on.
 
 [00:38:36] Joel Martin:  
-Sure. That's what I said. Okay. I said, well, what they'll do is sue me, and they'll make me better known than I am. It's a regional show. It covers Long Island, parts of New York. What are you going to do with it?
+Sure. That's what I said.
+
+[00:38:38] Art Bell:  
+Okay.
+
+[00:38:39] Joel Martin:  
+I said, well, what they'll do is sue me, and they'll make me better known than I am. It's a regional show. It covers Long Island, parts of New York. What are you going to do with it?
 
 [00:38:47] Art Bell:  
 Yeah, that's an attitude.
@@ -563,10 +569,22 @@ All right, so you put Bill Weber on the air, and what does Weber say?
 Weber says, "We sat down over several bottles of alcohol, made it up, made the whole cockamamie story up. We just made it up, just like that." And he said I have to put this on the record because if I don't put this on the record, then I have no basis to go to court, you know, and maybe this will embarrass him, just as you said, and that's exactly what happened. He did make a settlement. He made a settlement for this the simple reason that he didn't want to have it.
 
 [00:39:43] Art Bell:  
-You're talking. You're saying George Lutz made a settlement, or accepted a settlement. I don't know.
+You're talking. You're saying George Lutz made a settlement,
+
+[00:39:46] Joel Martin:  
+Right.
+
+[00:39:47] Art Bell:  
+Or accepted a settlement.
+
+[00:39:47] Joel Martin:  
+Yes. George- Accepted a-
+
+[00:39:49] Art Bell:  
+I don't know. Whatever.
 
 [00:39:50] Joel Martin:  
-Whatever. Accepted a settlement. Yeah, that's right. You said it exactly right. And I'm looking at the transcript now. Now I've never listened to the program itself. I've read the transcript of the interview, but I never listened to it. And the reason I never listened to it, I'll tell you right now. And somebody's going to say, "Oh, you're making it up." If anybody wants to do that in my old neighborhood, meet me anywhere. You know, because I tell you, I have a lot of bad qualities. Lying is not one of them. I don't think the paranormal is something you fool around with, and I don't think that when you're talking to the public, you should, as you said at the opening, that you need to be unethical. If something is not genuine, you say so.
+Accepted a settlement. Yeah, that's right. You said it exactly right. And I'm looking at the transcript now. Now I've never listened to the program itself. I've read the transcript of the interview, but I never listened to it. And the reason I never listened to it, I'll tell you right now. And somebody's going to say, "Oh, you're making it up." If anybody wants to do that in my old neighborhood, meet me anywhere. You know, because I tell you, I have a lot of bad qualities. Lying is not one of them. I don't think the paranormal is something you fool around with, and I don't think that when you're talking to the public, you should, as you said at the opening, that you need to be unethical. If something is not genuine, you say so.
 
 [00:40:27] Art Bell:  
 That's right.
@@ -929,7 +947,13 @@ I certainly do, and there's no question that government intelligence agencies wi
 God. Okay, let's go back to the incident, if you want to call it that, in Paris. What do we now know about this device? If anything, where did it end up? Was the knowledge retrieved? What? What was? I mean,
 
 [01:08:04] William Birnes:  
-All we know is this: that this particular non-official cover officer for the CIA was waiting in a hotel room. This was after this scholar's body, this person's body was removed. Yes, Malachi Martin shows up and basically takes possession. It was like it's not a disc. It was an oddly shaped flat object that could be read by something. So whether we actually had the technology to read it, because he said you couldn't put it in a computer, and this was long, and this was before floppy disk drives were that common.
+All we know is this: that this particular non-official cover officer for the CIA was waiting in a hotel room. This was after this scholar's body, this person's body was removed.
+
+[01:08:18] Art Bell:  
+Yes.
+
+[01:08:19] William Birnes:  
+Malachi Martin shows up and basically takes possession. It was like it's not a disc. It was an oddly shaped flat object that could be read by something. So whether we actually had the technology to read it, because he said you couldn't put it in a computer, and this was long, and this was before floppy disk drives were that common.
 
 [01:08:43] Art Bell:  
 Okay,
@@ -1007,7 +1031,13 @@ Just his word.
 Okay. Do you have any separate? You just said no. Any separate evidence at all that Malachi Martin was involved with the CIA? Anything beyond that man's word?
 
 [01:13:06] William Birnes:  
-It's that person's word, but among the stories he was telling about how deep and pervasive the CIA and our intelligence agencies are, it's not just the CIA; it's DPMA and other kinds of DIA and other kinds of three-letter agencies that he said that over the course of 60 years that the pervasiveness of the intelligence community is such that people you turn on the television and you see a news commentator whom you believe to be others really like either a centrist or really a liberal person. Right, that person's a listening post.
+It's that person's word, but among the stories he was telling about how deep and pervasive the CIA and our intelligence agencies are, it's not just the CIA; it's DPMA and other kinds of DIA and other kinds of three-letter agencies that he said that over the course of 60 years that the pervasiveness of the intelligence community is such that people you turn on the television and you see a news commentator whom you believe to be others really like either a centrist or really a liberal person.
+
+[01:13:42] Art Bell:  
+Right.
+
+[01:13:42] William Birnes:  
+That person's a listening post.
 
 [01:13:44] Art Bell:  
 Oh, I know. Here's what I will say that will support a little bit what you're saying. Generally, I do know for a fact that scholars, people who lecture internationally, high, highly placed individuals in private society, are indeed frequently approached by the CIA to do little jobs for them. If somebody's going into Burma, they might want to know the condition of an airport or you know, or runway, or some sort of infrastructure information. I know that these contacts are made by the CIA, and these people are used in this way. So, to that degree, I can verify that goes on. And but that it went on with Malachi Martin, Father Malachi Martin.
@@ -1199,10 +1229,22 @@ It would make sense because either a) they never planned to take the polygraph t
 This is a private document, though. It's not for the public. It was a private contract between Lutz and Weber, so the public wouldn't know about the polygraph test. It was solely in the contract. It just makes no sense. It's like if I call Stephen King and say, "Hey, Stephen King, I want you to write this fake book about ghosts," and he says, "Okay," and I say, "And then I want you to do a polygraph test, claiming the story is real." And if you fail the polygraph test, which we all know you will, because we're making this story up. Then you lose out on all the money. How about that? Doesn't make sense.
 
 [01:39:51] Joel Martin:  
-No, it doesn't. But nothing in the story makes sense. Frankly, very, very little makes sense. There's no reason to doubt Bill Weber either. I mean, you can go either way with it. The truth is, you can't. It's it, you know, it's left hand or right hand. You know, which way you want to go, left or right. I mean, I can't argue with you. George Lutz, I know, was caught in a number of mistruths over the years. That doesn't mean that the whole thing is a fraud, but it was.
+No, it doesn't. But nothing in the story makes sense. Frankly, very, very little makes sense. There's no reason to doubt Bill Weber either. I mean, you can go either way with it. The truth is, you can't. It's it, you know, it's left hand or right hand. You know, which way you want to go, left or right. I mean, I can't argue with you. George Lutz, I know, was caught in a number of mistruths over the years. That doesn't mean that the whole
+
+[01:40:16] Caller 3:  
+Such as?
+
+[01:40:16] Joel Martin:  
+Thing is a fraud, but it was.
 
 [01:40:18] William Birnes:  
-Also, George Lutz. All also, just to the caller, George Lutz breached the contract. He simply sold the book rights. He sold the book rights out under Bill Weber, so that was a fact. Weber had to sue to get a settlement.
+Also, George Lutz. All also, just to the caller, George Lutz breached the contract. He simply sold
+
+[01:40:25] Caller 3:  
+No, he didn't sign it.
+
+[01:40:26] William Birnes:  
+The book rights. He sold the book rights out under Bill Weber, so that was a fact. Weber had to sue to get a settlement.
 
 [01:40:34] Joel Martin:  
 That's right. So you're saying the same thing.
@@ -1213,8 +1255,8 @@ They had no contract.
 [01:40:38] Joel Martin:  
 No, nobody said they did.
 
-[01:40:39] Caller 3:  
-They just didn't.
+[01:40:38] Caller 3:  
+He didn't- The Lutzes didn't.
 
 [01:40:40] Art Bell:  
 Well, you would never have a contract outlining a fraud.
@@ -1529,13 +1571,13 @@ Yeah, it probably would have been one of my last guesses for part-time work for 
 Well, no different than Al Sharpton and a lot of other you know notable figures.
 
 [01:52:26] Joel Martin:  
-Yeah, didn't you have movie stars during World War II who were working in secret for the government that way, and who was the TV cook who was doing it also? The one that yeah,
+Yeah, didn't you have movie stars during World War II who were working in secret for the government that way, and who was the TV cook who was doing it also? The one with that-
 
-[01:52:36] William Birnes:  
-Julia Child,
+[01:52:35] William Birnes:  
+Julia, Julia Child.
 
 [01:52:37] Joel Martin:  
-Julia Child.
+Julia Child?
 
 [01:52:38] William Birnes:  
 I mean, who was?

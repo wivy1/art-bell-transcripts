@@ -1505,10 +1505,10 @@ Doesn't it?
 Yeah.
 
 [01:40:37] Richard C. Hoagland:  
-Now, Sean O'Keefe is supposed to be a bean counter. You know, he's supposed to be an accountant. He was the Secretary of the Navy. He was.
+Now, Sean O'Keefe is supposed to be a bean counter. You know, he's supposed to be an accountant. He was the Secretary of the Navy. He was deputy-
 
 [01:40:43] Art Bell:  
-I was going to ask you which side you know the roosters or which side the bean counters were on, because that's the problem.
+I was going to ask you which side you know the roosters or which side the bean counters were on, because that'd be important.
 
 [01:40:49] Richard C. Hoagland:  
 Okay, the roosters are the ones that crow about things.
@@ -2540,7 +2540,7 @@ May I ask a media kind of question?
 Oh sure, go ahead.
 
 [02:38:11] Art Bell:  
-Since they released this photograph on Friday, this last Friday, they're so sharp, they're so fascinating, they're so interesting. That why are you not on CNN right now, or why have you not been on CNN since the release, or Combs show, or you know, I don't know, whatever. In other words, why hasn't the mainstream media since Friday gone? Oh, gee, look, new photographs. These really are very interesting. Let's get Mr. Hoagland or somebody on and get the wild stuff. Why aren't they doing that?
+Since they released this photograph on Friday, this last Friday, they're so sharp, they're so fascinating, they're so interesting. That why are you not on CNN right now, or why have you not been on CNN since the release, or Koppel's show, or you know, I don't know, whatever. In other words, why hasn't the mainstream media since Friday gone? Oh, gee, look, new photographs. These really are very interesting. Let's get Mr. Hoagland or somebody on and get the wild stuff. Why aren't they doing that?
 
 [02:38:46] Richard C. Hoagland:  
 I think it's because we can only hold one thought in our media at one time now, and everybody is focused on Sharon and Arafat, the possibility of World War III,
@@ -3599,12 +3599,9 @@ Thank you.
 All right, thank you very much. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [03:40:43] Caller 7 (Don):  
-Yes.
+Yes. Hi.
 
 [03:40:44] Art Bell:  
-Hi.
-
-[03:40:44] Richard C. Hoagland:  
 Hi.
 
 [03:40:44] Caller 7 (Don):  
@@ -3620,10 +3617,10 @@ And I want to tell you both of you guys do a great job.
 Thank you.
 
 [03:40:52] Caller 7 (Don):  
-I think because
+Um-
 
 [03:40:53] Richard C. Hoagland:  
-We enjoy what we're doing.
+I think it's because we enjoy what we're doing.
 
 [03:40:55] Art Bell:  
 Yeah,

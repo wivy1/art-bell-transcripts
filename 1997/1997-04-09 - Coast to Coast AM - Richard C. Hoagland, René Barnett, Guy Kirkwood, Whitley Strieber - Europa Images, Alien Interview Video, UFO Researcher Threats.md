@@ -31,10 +31,10 @@ I actually heard somebody say there may be more water on Europa than there is on
 Actually, if you do a volume calculation, Europa is about the size of our moon, 2,000 miles across. The ocean is supposed to be on the order of 60 miles deep. So if you do a volume calculation, the oceans on the Earth are only a few miles deep. The deepest site is the Mariana's Trench, which is about 5 miles. You take the surface area, take the volume, you do all that simple high school stuff of you know solid geometry, and it turns out that the oceans of Europa probably have more volume. There's more water on Europa tonight than there is all over the Earth. What Nightline did not get into, they had a really intriguing discussion. They had three scientists. They had Dr. Greeley, who was the geologist on the team, one of the geologists. They had Wes Huntress, who's deputy administrator for NASA and headquarters for space science, who's very aggressively pursuing missions now to Europa, and they had Richard Berendzen, former head of the American University and now an astronomer in the astronomy department at the American University in Washington D.C.
 
 [00:02:57] Art Bell:  
-Yes,
+Yes, I've interviewed him.
 
-[00:02:57] Richard C. Hoagland:  
-I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept 17 years ago, you could see Wes Huntress really gulp. But they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, "Well, how exactly do you, by remote control, go down through several miles of ice?" And Huntress kind of let the cat out of the bag when he said, "Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
+[00:02:58] Richard C. Hoagland:  
+Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept 17 years ago, you could see Wes Huntress really gulp. But they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, "Well, how exactly do you, by remote control, go down through several miles of ice?" And Huntress kind of let the cat out of the bag when he said, "Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
 
 [00:03:58] Art Bell:  
 Good question.
@@ -438,7 +438,10 @@ So, in other words, they went and shopped the networks and that sort of thing?
 [00:26:32] Whitley Strieber:  
 Yeah, I think they probably did. In any case, that that was not to be. Whether for what reason, I have no idea. I think it would have probably been a very successful special. But and anyone who tries to get television films and books and so forth out in this area knows that it gets special treatment. So goodness only knows why they didn't succeed.
 
-[00:26:56] Whitley Strieber:  
+[00:26:56] Art Bell:  
+Mm-hmm.
+
+[00:26:59] Whitley Strieber:  
 In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like me. I mean, I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Leavy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
 
 [00:27:35] Art Bell:  
@@ -502,13 +505,13 @@ Okay.
 So Jess is a remarkable case. Alice Leavy is also a remarkable case. Alice had an implant removed from her by Dr. Renan Bleier, who you talked to earlier today.
 
 [00:30:39] Art Bell:  
-Oh.
+Oh, yeah.
 
 [00:30:39] Whitley Strieber:  
-And that implant was studied through the auspices of the National Institute for Discovery Sciences in Las Vegas. The study was done at New Mexico Tech, and it was found to be a basically a little piece of iron clad in a complex group of minerals, and the iron was highly magnetized. It was considered by the material scientists who studied it to be essentially unremarkable. The problem was, what was it doing deep in this woman's calf muscle, and why was it that that it there was absolutely no scar or anything on the surface? The only evidence of the object was her awareness of her having been a close encounter witness or ductee.
+And that implant was studied through the auspices of the National Institute for Discovery Sciences in Las Vegas. The study was done at New Mexico Tech, and it was found to be a basically a little piece of iron clad in a complex group of minerals, and the iron was highly magnetized. It was considered by the material scientists who studied it to be essentially unremarkable. The problem was, what was it doing deep in this woman's calf muscle, and why was it that that it there was absolutely no scar or anything on the surface? The only evidence of the object was her awareness of her having been a close encounter witness or abductee.
 
 [00:31:30] Art Bell:  
-No scar where something entered.
+No scar where it- something entered.
 
 [00:31:32] Whitley Strieber:  
 No, and no no point of entry visible. And the object showed up on X-ray and was subsequently removed by Doctor Leir. So the mystery there is the fact that the object existed.
@@ -772,7 +775,16 @@ Guy, is there anything else that you would like to say? I really appreciate you 
 Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting close to the action source when when you see such things coming about, they apparently are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when you elicit this type of a reaction now, you know you're starting to hit home.
 
 [00:48:27] Art Bell:  
-That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. You think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. The reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their so-called bosses, if you will.
+That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. You think that's a reasonable possibility? I mean, after all, you're-
+
+[00:48:40] Guy Kirkwood:  
+I'm afraid this is a tragic truth.
+
+[00:48:42] Art Bell:  
+Tragic truth. The reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described.
+
+[00:49:02] Guy Kirkwood:  
+So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their so-called bosses, if you will.
 
 [00:49:48] Art Bell:  
 Guy, when you saw this disc that you got the photograph of, was there any doubt in your mind about what you were seeing?
@@ -1090,7 +1102,22 @@ I can actually see that in the still.
 Yes. Well, that has been described to me from time to time by my readers, who have people who have had very close looks at visitors once in a great while, and used to be one of the things that I used for verification, because it's not something that's been described anywhere in the UFO literature, to my knowledge, or if it has been, it's been in very obscure places.
 
 [01:08:39] Art Bell:  
-Listen, my friend, we're coming to the top of the hour. As you know, I've got a brand new book out called The Quickening. The Quickening. I shouldn't mess with the title. And you reviewed it for me. Yes, I did. And I really, really want to thank you for that review with Whitley, a video that is going to be shown on Strange Universe Monday. They're going to devote the entire program to it. It is supposed to be. It is alleged to be an interrogation of a alien being, an EBE. I'm not sure what you would call it, a being from elsewhere. And we're talking to Whitley about that. So, Whitley, let's get back to it. You said the overwhelming sense you had or feeling was one of sadness. Yes, the way it was being treated.
+Listen, my friend, we're coming to the top of the hour. As you know, I've got a brand new book out called The Quickening. The Quickening. I shouldn't mess with the title. And you reviewed it for me.
+
+[01:08:50] Whitley Strieber:  
+Yes, I did.
+
+[01:08:51] Art Bell:  
+And I really, really want to thank you for that review with-
+
+[01:08:55] Art Bell:  
+With Whitley, a video that is going to be shown on Strange Universe Monday. They're going to devote the entire program to it. It is supposed to be. It is alleged to be an interrogation of a alien being, an EBE. I'm not sure what you would call it, a being from elsewhere. And we're talking to Whitley about that. So, Whitley, let's get back to it. You said the overwhelming sense you had or feeling was one of sadness.
+
+[01:09:25] Whitley Strieber:  
+Yes.
+
+[01:09:26] Art Bell:  
+The way it was being treated.
 
 [01:09:27] Whitley Strieber:  
 Well, if it if it if it's a real video, then it's of course it represents a great trinity because it means that our country has failed in it in a deeply fundamental way to address the presence of aliens in this world appropriately,
@@ -1234,10 +1261,10 @@ Oh, watch for it.
 Yeah, watch for it, because this light has been described by occasional readers who have been very close in contact with the visitors in situations where there appeared to be some kind of thought transference going on, which is what it was said was attempting to happen here. And I was rather surprised to see that little light, because if it's a hoax, it's a hoax perpetrated by someone who knows this. This the descriptions descriptions of the close encounter experience so intimately that that they that that it must be a hoax perpetrated by people who are very well aware of the of the of a lot of the hidden details of that experience.
 
 [01:20:31] Art Bell:  
-So in other words, boy, you see a lot of things on both sides confirming and denying. Yeah,
+So in other words, boy, you see a lot of things on both sides confirming and denying.
 
 [01:20:36] Whitley Strieber:  
-Well I do, and that's not unusual, Art, because you know the whole structure of the close encounter experience, in fact of the whole UFO experience, is to lead mankind deeper and deeper, not into a moment of catharsis, but deeper and deeper into question, and it is constantly putting us in the position of facing questions that we can't stand, but that we also can't answer, and it is amazing that questions like that almost they make the mind grow. It's almost as if there's someone out there trying to induce a sort of psychological evolution in humankind or a kind of breakthrough.
+Yeah, well I do, and that's not unusual, Art, because you know the whole structure of the close encounter experience, in fact of the whole UFO experience, is to lead mankind deeper and deeper, not into a moment of catharsis, but deeper and deeper into question, and it is constantly putting us in the position of facing questions that we can't stand, but that we also can't answer, and it is amazing that questions like that almost they make the mind grow. It's almost as if there's someone out there trying to induce a sort of psychological evolution in humankind or a kind of breakthrough.
 
 [01:21:23] Art Bell:  
 Yeah.

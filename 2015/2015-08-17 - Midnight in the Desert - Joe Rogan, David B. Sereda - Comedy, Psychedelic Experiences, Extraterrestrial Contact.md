@@ -793,13 +793,13 @@ Yeah, my dad was getting his. You know, we're Canadians who moved to Berkeley in
 And in the following days, beings identified the Pleiades star system, not using the name Pleiades. They were very tall and kind, and they paralyzed me in the very you know famous classic case of sleep paralysis, and started showing me how their craft worked, and you know at right at that pivotal time in 1967, '68, my mom was divorcing my dad because-
 
 [00:50:29] Art Bell:  
-You know I was going to go back to you telling your parents. I mean that's really something to do, mom, dad. I'm in contact with others, and then I suppose once you were out of earshot, they were asking each other, "Did you drop them?" "No, honey. Did you drop them?" Wondering about you. How did they take it?
+You know I was going to go back to you telling your parents. I mean that's really something to do, mom, dad. I'm in contact with others, and then I suppose once you were out of earshot, they were asking each other, "Did you drop him?" "No, honey. Did you drop him?" Wondering about you. How did they take it?
 
 [00:50:48] David B. Sereda:  
 Well, actually, my mom did drop me. She rolled me off the dining room table. She finally told me only a few years ago.
 
 [00:50:56] Art Bell:  
-Was it me? What was this? Well, obviously, far after you told them that.
+Was it imme- What was this- Well, obviously, far after you told them that.
 
 [00:51:01] David B. Sereda:  
 Yeah. Oh, yeah. I mean, it's no, they dropped me before when I was only a few, you know, weeks old. When my mom was changing the diapers, she didn't think babies at that age would roll over. And I rolled over and hit the floor, and she raced me to the hospital.
@@ -934,7 +934,7 @@ Would, when it was operating. Because you see, the way a crystal oscillator work
 Right?
 
 [01:04:53] David B. Sereda:  
-And the free the way you cut crystal and its size, and you excite electrons in it within a certain amount of voltage and current, you generate different frequencies in the crystal. So the crystal is responsible for the frequency. So whenever you have two oscillators at the same frequency, you have communication. So if everybody's listening to you on an FM band, a frequency modulated band, and they all tune their quartz oscillators via their technology to that frequency, we're all together, all hearing Art Bell. Now, that's only part of radio. The other part of radio was we used to use tubes to amplify the signal because it's so weak with these crystal oscillators, so that you could actually hear something.
+And the fre- the way you cut crystal and its size, and you excite electrons in it within a certain amount of voltage and current, you generate different frequencies in the crystal. So the crystal is responsible for the frequency. So whenever you have two oscillators at the same frequency, you have communication. So if everybody's listening to you on an FM band, a frequency modulated band, and they all tune their quartz oscillators via their technology to that frequency, we're all together, all hearing Art Bell. Now, that's only part of radio. The other part of radio was we used to use tubes to amplify the signal because it's so weak with these crystal oscillators, so that you could actually hear something.
 
 [01:05:42] Art Bell:  
 Well, transistors perform the same function with less noise.
@@ -1584,10 +1584,10 @@ I hear you. Are you really in a truck?
 You really are.
 
 [02:00:53] Caller 7 (Brian):  
-Yes, sir. Hey, before Art, I'm in Texas. This show is phenomenal. David's brilliant. I've been thinking about this for a long time. I have my own hypothesis of communication via quantum entanglement, and I've been thinking for a long time about global warming and how radio frequency and the bombardment of radio frequency atmosphere is affecting our climate and our polar shifts because of the heat and the magnetism of our radio frequency. So being able to cut down on our frequency pollution and communicate via quantum entanglement is key. Now, he was talking about DNA transistors, which will eventually allow us to be able to create our first quantum computers. Now, that is one way to start, but I'm more of a in the theory that we are capable of being able to communicate via quantum physics biologically. When he was speaking about
+Yes, sir. Hey, before Art, I'm in Texas. This show is phenomenal. David's brilliant. I've been thinking about this for a long time. I have my own hypothesis of communication via quantum entanglement, and I've been thinking for a long time about global warming and how radio frequency and the bombardment of radio frequency atmosphere is affecting our climate and our polar shifts because of the heat and the magnetism of our radio frequency. So being able to cut down on our frequency pollution and communicate via quantum entanglement is key. Now, he was talking about DNA transistors, which will eventually allow us to be able to create our first quantum computers. Now, that is one way to start, but I'm more of a in the theory that we are capable of being able to communicate via quantum physics biologically. When he was speaking about our aura-
 
 [02:01:58] Art Bell:  
-Okay, well, that actually you are. Hold on, hold on. You're completely in sync with him. That's actually what he's talking about: is communication with alien beings through biological methods. I believe that is correct, right, David?
+Okay, well, that actually you are- Hold on, hold on. You're completely in sync with him. That's actually what he's talking about: is communication with alien beings through biological methods. I believe that is correct, right, David?
 
 [02:02:13] David B. Sereda:  
 Well, I'm using both. I'm taking the frequency of the star, which most of it you can't hear because it's below the speaker and the human brain's ability. I transmit it from a sacred geometry coil under my bed into my body, and then, you know, when I don't do it, I don't have these experiences, and when I do do it, I have the experiences. So I know it works, and many of my users know it works. But the question is, how do you explain it, and how do you prove it?
@@ -1623,28 +1623,40 @@ Huh?
 Interesting, David.
 
 [02:03:33] David B. Sereda:  
-Well, see, that's just it. I started there. Like, I took the wavelengths of the crop circles, the real ones, and you can calculate those frequencies easily. It's just the speed of light divided by the distance around the circle, and re and you got to use good resolution. You can't just use feet. You got to go right down to, you know, millimeters would be really good to get super accurate frequencies. And look at the numbers. And when you look at the numbers, you go, these are either harmonic numbers they're transmitting, or non harmonic numbers. And that's a whole other part of my work that I discovered this music scale in the Great Pyramid that is far more harmonic than our modern music scale that we use today. And you can do this with distortion testing to prove it. So, I mean, there are examples of induction and consciousness everywhere, everywhere. There is. There's the case of the dolphins. There's in.
+Well, see, that's just it. I started there. Like, I took the wavelengths of the crop circles, the real ones, and you can calculate those frequencies easily. It's just the speed of light divided by the distance around the circle, and re and you got to use good resolution. You can't just use feet. You got to go right down to, you know, millimeters would be really good to get super accurate frequencies. And look at the numbers. And when you look at the numbers, you go, these are either harmonic numbers they're transmitting, or non harmonic numbers. And that's a whole other part of my work that I discovered this music scale in the Great Pyramid that is far more harmonic than our modern music scale that we use today. And you can do this with distortion testing to prove it. So, I mean, there are examples of induction and consciousness everywhere, everywhere. There is. There's the case of the dolphins. There's in-
 
 [02:04:28] Art Bell:  
-Okay.
+Okay. I-
 
 [02:04:28] David B. Sereda:  
-William Gazecki.
+William Gazecki's movie,
 
 [02:04:29] Art Bell:  
-Can I ask you something,
+Can I ask you something, David?
 
 [02:04:30] David B. Sereda:  
-The Quest for the Truth. The little ball of white comes up to the guy in the tractor, and he falls asleep.
+The Crop Circles: The Quest for the Truth. The little ball of white comes up to the guy in the tractor, and he falls asleep.
 
 [02:04:35] Art Bell:  
-Right.
+Right. David-
 
 [02:04:35] David B. Sereda:  
-You see it happen. It injected his brain and put him into a trance.
+You see it happen.
+
+[02:04:36] Art Bell:  
+David-
+
+[02:04:36] David B. Sereda:  
+It inducted his brain and put him into a trance.
 
 [02:04:39] Art Bell:  
-Right. Got it. Can I ask you a question? When the pyramid was functioning, capstone on there and everything, and the pyramid was functioning,
+Right. Got it. Can I ask you a question? When the pyramid
+
+[02:04:42] David B. Sereda:  
+Yeah.
+
+[02:04:42] Art Bell:  
+was functioning, capstone on there and everything, and the pyramid was functioning,
 
 [02:04:45] David B. Sereda:  
 Yeah.
@@ -1801,10 +1813,10 @@ Okay, Austin, Texas, your turn with David Sereda.
 Hello, hey, hey, Art, hey, David. I was checking out David's website, and he has a course that he's offering. I wanted to ask, what's the average time of contact once you take your course.
 
 [02:13:31] David B. Sereda:  
-What do you mean? The average time of contact. It's.
+What do you mean, the average time of contact? It's-
 
 [02:13:35] Art Bell:  
-Do you mean?
+And do you mean-
 
 [02:13:36] Caller 11:  
 I mean, what's the average time before you make contact with any entity?

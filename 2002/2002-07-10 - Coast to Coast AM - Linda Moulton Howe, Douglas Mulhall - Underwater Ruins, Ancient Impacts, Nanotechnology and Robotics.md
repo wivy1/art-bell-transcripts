@@ -191,7 +191,7 @@ Today, I was also able to talk with geologist Dr. Manuel Iturralde from the Cuba
 I have been working with the data provided by Paulina already for three months, and I have been observing the side-scan sonar images, also the video images, plus some samples recovered from different places within the area where the megalithic stones are, and also from an area located to the south of this region. My impression is first that the structures that are in the megalithic area at this 600 to 700 meter depth, I cannot explain these structures by any geological means right now. So I am not sure that I can find a geological explanation for the origin of these structures.
 
 [00:18:38] Linda Moulton Howe (recording):  
-So the structures, excuse me, just so it's unclear, the structures don't fit into any natural explanation currently?
+So the structures- Excuse- Just so's I'm clear, the structures don't fit into any natural explanation currently?
 
 [00:18:48] Manuel Iturralde-Vinent (recording):  
 Yeah, this is that geologically, I mean naturally, I cannot give a logical explanation now. So I am not telling that they are artificial, but what I say is that right now I don't have a good explanation as to the origin by natural cause of these structures.

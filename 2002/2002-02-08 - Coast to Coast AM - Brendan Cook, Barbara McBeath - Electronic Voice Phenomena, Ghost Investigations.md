@@ -385,10 +385,10 @@ Oh.
 And well, ordinarily you'd say, "So what?" Well,
 
 [00:36:35] Art Bell:  
-I wouldn't say, "So what?" I wouldn't say that,
+I wouldn't say, "So what?" I wouldn't say that.
 
 [00:36:38] Caller 5:  
-Especially since Paul Bern just happened to be a little bit dead at the time.
+Yeah. Especially since Paul Bern just happened to be a little bit dead at the time.
 
 [00:36:43] Art Bell:  
 Right. I would never say so what to that. I would say get me the hell out of here. Anyway, go ahead.
@@ -628,12 +628,18 @@ We get a lot of children. I've been really surprised at the amount of children.
 Do you get more children by percentage, than you include in the material that you send for a given show?
 
 [00:54:50] Brendan Cook:  
-Probably, yeah.
+Probably.
 
 [00:54:51] Barbara McBeath:  
-Okay, so.
+Yes.
 
-[00:54:54] Art Bell:  
+[00:54:51] Art Bell:  
+Uh-huh.
+
+[00:54:52] Barbara McBeath:  
+I'd say so.
+
+[00:54:53] Art Bell:  
 Uh-huh. Well, what do you think that says about the nature of death? And in other words, if you die, are you a child for evermore, or until a reincarnation, if that is what is to be, or are you eternally a child?
 
 [00:55:12] Barbara McBeath:  
@@ -1234,10 +1240,10 @@ I don't consider it bad. No.
 Or maybe I let me try that a different way. Has anything bad ever happened to you?
 
 [01:35:32] Barbara McBeath:  
-No, I.
+No, I don't-
 
-[01:35:32] Art Bell:  
-That's an awful long pause.
+[01:35:33] Art Bell:  
+Well, that's an awful long pause.
 
 [01:35:34] Barbara McBeath:  
 Well, I'm trying to think back if I would consider the only bad thing, negative thing that I experienced was an odor that rushed at me one time, but I was unprepared for it. But that's about the worst thing.
@@ -1984,7 +1990,7 @@ Okay, number one, the voice that you recorded that said "get out." You did make 
 Yes.
 
 [02:20:12] Caller 9 (Marcia):  
-And what have you found?
+And what have you found out?
 
 [02:20:14] Barbara McBeath:  
 Many times we won't get a reply.

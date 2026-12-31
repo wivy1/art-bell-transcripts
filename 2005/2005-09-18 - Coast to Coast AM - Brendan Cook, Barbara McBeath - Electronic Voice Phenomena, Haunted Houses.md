@@ -122,7 +122,13 @@ See, my theory is that the particles in the air, when the wind blows across it, 
 Well, what is your theory about what puts the electricity there when there's no wind at all?
 
 [00:29:58] Caller 4 (Rob):  
-I really did. I didn't know if you had a way of testing it or not, but it sounds like you've done all the testing.
+I really did. I didn't know if you had a way of testing it or not, but -
+
+[00:30:01] Art Bell:  
+Oh yeah.
+
+[00:30:02] Caller 4 (Rob):  
+It sounds like you've done all the testing.
 
 [00:30:04] Art Bell:  
 Oh yeah. Well, not as much as I would like. Thank you very much. Not as much as I would like to do, but that which I have done is rather conclusive. It's there all the time, cloudy day, clear day, windy day, calm day, doesn't matter. Now there is more when you have clouds with electrical activity in them, obviously, in fact, dangerously more. But of course, I've got that all grounded out for safety. First-time caller line, you're on the air. Hi.
@@ -194,13 +200,19 @@ Okay. Well, let me get to my story then.
 Please do.
 
 [00:32:52] Caller 6:  
-My grandmother passed away about five years ago. Just after she passed away, I went to see a psychic and the young and what this she was a shaman. I mean, she was an old black lady. She worked for the probation department. She never had a job as a psychic. She just basically had the gift, and she was able to have people come in and on the side and just sort of make predictions. Well, for years and years, ever since I was growing up, I used to give my grandmother teddy bears for Christmas. Every Christmas, she get a teddy bear. Teddy bear. I think you know where this is going. I sat down with this lady, and I was just grief stricken. I sat down, and the first thing I did when I sat down, she said, "Don't say anything." That's how I knew she was sort of telling the truth. She, I said nothing to her, and she just started writing down on a piece of paper, just start writing and writing. She had about a page and a half, and the first thing she started reading off from that piece of paper was, "Your grandmother thanks you for the teddy bear." Now it goes on.
+My grandmother passed away about five years ago. Just after she passed away, I went to see a psychic and the young and what this she was a shaman. I mean, she was an old black lady. She worked for the probation department. She never had a job as a psychic. She just basically had the gift, and she was able to have people come in and on the side and just sort of make predictions. Well, for years and years, ever since I was growing up, I used to give my grandmother teddy bears for Christmas. Every Christmas, she get a teddy bear. Teddy bear. I think you know where this is going. I sat down with this lady, and I was just grief stricken. I sat down, and the first thing I did when I sat down, she said, "Don't say anything." That's how I knew she was sort of telling the truth. She, I said nothing to her, and she just started writing down on a piece of paper, just start writing and writing. She had about a page and a half, and the first thing she started reading off from that piece of paper was, "Your grandmother thanks you for the teddy bear."
+
+[00:33:58] Art Bell:  
+Hmm. Now, I -
+
+[00:33:59] Caller 6:  
+Now it goes on.
 
 [00:34:00] Art Bell:  
-I okay.
+I - okay.
 
 [00:34:00] Caller 6:  
-Go ahead.
+All right, go ahead.
 
 [00:34:01] Art Bell:  
 I think there's no question. There are people with that gift, and there are a lot of fakes out there, a lot of charlatans. But there are people with the real gift.
@@ -1619,13 +1631,10 @@ No question about it. No question about it. So, we're about to take a break. But
 Yes.
 
 [01:53:51] Brendan Cook:  
-Pictures, videos.
-
-[01:53:53] Art Bell:  
-Well, we have all sorts of stuff.
+Oh yes. Pictures, videos. Well, we have all sorts of stuff.
 
 [01:53:54] Art Bell:  
-`ghostpix.com`. That's G-H-O-S-T-P-I-X.
+Uh-huh. `ghostpix.com`. That's G-H-O-S-T-P-I-X.
 
 [01:54:00] Brendan Cook:  
 That's correct.
@@ -2045,7 +2054,13 @@ Yeah, it's definitely a little bit negative.
 Yeah, a little bit negative. Blood.
 
 [02:15:46] Brendan Cook:  
-I do want to mention some horrible yes about this.
+I do want to mention something -
+
+[02:15:46] Art Bell:  
+Cold. Horrible. Yes?
+
+[02:15:48] Brendan Cook:  
+Real quick about this.
 
 [02:15:49] Art Bell:  
 Yes.

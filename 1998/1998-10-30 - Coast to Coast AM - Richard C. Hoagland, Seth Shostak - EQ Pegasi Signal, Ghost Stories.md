@@ -107,7 +107,13 @@ No, no, no. Wait a minute. Let's see. Again, the amateur, the one that faxed me,
 He says, "I have a 1.5-meter dish."
 
 [00:20:35] Art Bell:  
-No, no, 4.5. All right, I'm reading here. 4.5 meters or about half the size of the one used by that engineer.
+No, no, 4.5.
+
+[00:20:37] Richard C. Hoagland:  
+All right, well-
+
+[00:20:38] Art Bell:  
+I'm reading here. 4.5 meters or about half the size of the one used by that engineer.
 
 [00:20:43] Richard C. Hoagland:  
 Okay.
@@ -912,4 +918,7 @@ All right, Seth. Thanks a million. We'll do a show again soon.
 Okay, great.
 
 [01:16:36] Art Bell:  
-Thanks for getting up in the middle of the night with us. That's the real McCoy, there, Seth Shostak of SETI. We'll be right back.  Well, all right. I apologize to my caller on the wildcard line. I'm going to keep you on hold through the top of the hour news, which is rapidly approaching. Send me a bill. We'll pay your phone bill. So sorry about that. So hang in there. There was no way I could not do what I just did, and if only Seth had been where we last interviewed him a couple times ago at Arecibo, I think we'd have our answer right now. In all, if you want to know what's going on, you'll go to my website. You will also go to my website to see this incredible photograph, and it is an incredible photograph of this obvious American native in the fire. Fits in perfectly for the night. There's no question about that. And all of the information that you can read on my site, on the GeoCities site, which is linked, and if you can't get into my site, which is `www.artbell.com`, then by all means try Richard C. Hoagland's site, which is `enterprisemission.com`. But whatever you do, get up there. Mildly interesting, at the very least. I'm Art Bell. This is Coast to Coast AM.
+Thanks for getting up in the middle of the night with us. That's the real McCoy, there, Seth Shostak of SETI. We'll be right back.
+
+[01:16:51] Art Bell:  
+Well, all right. I apologize to my caller on the wildcard line. I'm going to keep you on hold through the top of the hour news, which is rapidly approaching. Send me a bill. We'll pay your phone bill. So sorry about that. So hang in there. There was no way I could not do what I just did, and if only Seth had been where we last interviewed him a couple times ago at Arecibo, I think we'd have our answer right now. In all, if you want to know what's going on, you'll go to my website. You will also go to my website to see this incredible photograph, and it is an incredible photograph of this obvious American native in the fire. Fits in perfectly for the night. There's no question about that. And all of the information that you can read on my site, on the GeoCities site, which is linked, and if you can't get into my site, which is `www.artbell.com`, then by all means try Richard C. Hoagland's site, which is `enterprisemission.com`. But whatever you do, get up there. Mildly interesting, at the very least. I'm Art Bell. This is Coast to Coast AM.

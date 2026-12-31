@@ -68,13 +68,19 @@ Yes, sir. I do. I would. I would really like to do that sometime. Yes.
 Ooh, not me.
 
 [00:17:22] Caller 1:  
-Well, in a way, you know, I'm your age now.
+Well, I-
 
-[00:17:30] Art Bell:  
-Okay.
+[00:17:23] Art Bell:  
+Not me.
+
+[00:17:24] Caller 1:  
+In a way, you know, I'm your age now, okay?
+
+[00:17:29] Art Bell:  
+Yes.
 
 [00:17:30] Caller 1:  
-Yeah. I'm 52 now, and I have seen some things that I can I have no answers for. I really do long to really understand the truth, but the truth is very hard to find.
+I'm 52 now, and I have seen some things that I can I have no answers for. I really do long to really understand the truth, but the truth is very hard to find.
 
 [00:17:43] Art Bell:  
 It sure is.
@@ -374,12 +380,12 @@ Very frequently now.
 Oh, you just sort of launch into what they call gibberish.
 
 [00:36:46] Caller 6 (Travis):  
-Well, yes, because that's what it sounds like.
+Well, yes, because that's what it sounds like. But-
 
-[00:36:48] Art Bell:  
-But can you give me a sample of it?
+[00:36:49] Art Bell:  
+Can you give me a sample of it?
 
-[00:36:51] Art Bell:  
+[00:36:54] Art Bell:  
 Sounds like gibberish to me, but on the other hand, it sounds like somewhat coherent gibberish. That phrase doesn't even work, but I- I mean, it does sound like something.
 
 [00:37:08] Caller 6 (Travis):  
@@ -515,7 +521,13 @@ Michael, is the integration of man and machine inevitable?
 You have to say it is because it's been going on for some time. Fact is that bionics extends back to 1958 with the first implanted pacemakers.
 
 [00:48:24] Art Bell:  
-Well, of course that's right. Yes, but
+Mm-hmm.
+
+[00:48:25] Michael Fumento:  
+So-
+
+[00:48:25] Art Bell:  
+Well, of course that's right. Yes, but-
 
 [00:48:27] Michael Fumento:  
 And now it's as you've already pointed out, it's clearly a lot more advanced than putting somebody than putting a little thing inside somebody's chest to make sure that their heart keeps beating normally.
@@ -1178,7 +1190,7 @@ Well, again, you know, I have to point out the specificness of biotech. I have t
 Yeah.
 
 [01:42:10] Michael Fumento:  
-I to point out what you already know so well that if the biotech people do step on it, the media will be all over them. The environmental groups will be all over them. The lawyers will be all over them. There are all of these things that apply to biotech, fairly or otherwise.
+I have to point out what you already know so well that if the biotech people do step on it, the media will be all over them. The environmental groups will be all over them. The lawyers will be all over them. There are all of these things that apply to biotech, fairly or otherwise.
 
 [01:42:29] Art Bell:  
 All right. Well, look, there's a lot of controversy out there right now. Maybe you can clear it up for me, Michael, about things that have been biotechnology changed or I don't know, improved or whatever. There's all these improved vegetables, more shelf time, all the rest of it, and great controversy about whether irradiation is really an appropriate thing to do or whether it's healthy for people. People are distrustful of it. Is it your impression that everything that's out there has been approved and is safe?
@@ -1820,10 +1832,16 @@ Michael Fumento.
 Oh, good. Unfortunately, just as I was asking if you were connected, we were disconnected. So I don't know how much of the question you missed, but I got the caller here, and the real question was, Michael, you're very pro this technology. That's obvious. The caller wants to know if you're connected with Monsanto or you know some big, big company like that, or some any connection at all to perhaps the making some company that makes vaccines, or do you have any industrial connections we should know about?
 
 [02:23:51] Michael Fumento:  
-No, my salary comes entirely through Hudson Institute, which does get corporate money, but they don't get corporate money from
+No, my salary comes entirely through Hudson Institute, which does get corporate money, but they don't get corporate money from-
 
 [02:23:59] Art Bell:  
-Okay, but they're so they're a biotech company. Okay, let's understand then. They're a think tank, Michael.
+Okay, but they're- so they're a-
+
+[02:24:00] Michael Fumento:  
+Not a single biotech company.
+
+[02:24:01] Art Bell:  
+Okay, let's understand then. They're a think tank, Michael?
 
 [02:24:04] Michael Fumento:  
 Yeah.
@@ -2102,10 +2120,16 @@ I just hope.
 Actually, no, no, hold on, caller. I want the answer. Is that a yes or a no? Do we have the ability to do that now or not, Michael?
 
 [02:38:35] Caller 11:  
-Can we?
+Can we challenge-
 
 [02:38:35] Michael Fumento:  
-At this point, I would guess not. No, it's you know you yourself.
+At this point, I would guess not. No, it's-
+
+[02:38:38] Art Bell:  
+Thank you.
+
+[02:38:38] Michael Fumento:  
+You know, you yourself mentioned-
 
 [02:38:39] Caller 11:  
 Can we challenge the people that are listening, you know, that might have some influence to try to bring that topic up and spread it and push it so that people could maybe have some awareness?
@@ -2113,11 +2137,23 @@ Can we challenge the people that are listening, you know, that might have some i
 [02:38:49] Art Bell:  
 Yes.
 
-[02:38:50] Caller 11:  
-You know, that's one thing. Not to make excuses, but to move forward with the solution. Yeah, that way.
+[02:38:51] Caller 11:  
+You know, that's what's important,
+
+[02:38:51] Michael Fumento:  
+Well, I think one thing they-
+
+[02:38:52] Caller 11:  
+Not to make excuses, but to move forward with a solution.
+
+[02:38:54] Michael Fumento:  
+Yeah.
+
+[02:38:54] Art Bell:  
+Yeah, that way somebody's-
 
 [02:38:55] Michael Fumento:  
-Something we should be aware of is that BioShield, while budgeted at about $6 billion, the money is not going through as quickly as it should be. Congress has better things to do, like that pork barrel highway project.
+One thing they should be aware of is that BioShield, while project- while budgeted at about $6 billion, the money is not going through as quickly as it should be. Congress has better things to do, like that pork barrel highway project.
 
 [02:39:08] Caller 11:  
 That's right. You know, that's what I'm getting at. We don't need to talk about whether they do, but if they don't, you know, the real thing is to get the message out and to get some awareness and to maybe change some people's attitudes about it so that it becomes a priority.
@@ -2282,7 +2318,16 @@ Okay, they go to- going to punch it up to make sure that I can give you exactly 
 Okay.
 
 [02:44:47] Michael Fumento:  
-I think it is. Well, here we go. It's `www.clinicaltrials`, all one word, .gov. Okay.
+I think it is. Well-
+
+[02:44:50] Art Bell:  
+Well, I- you know what?
+
+[02:44:50] Michael Fumento:  
+Here we go. It's `www.clinicaltrials`, all one word, .gov.
+
+[02:44:58] Art Bell:  
+Okay.
 
 [02:44:59] Caller 13:  
 Thanks so much. Big fan of the show, Art.
@@ -2393,10 +2438,22 @@ People should understand, though, Michael. Just because there are clinical trial
 Yes, right. When I talk about the importance of clinical trials, I'm simply saying that they're advanced enough that we're no longer talking about a petri dish, or we're no longer talking about a lab rat that we're now testing in humans. But the bottom line is, most things in say phase one of phase of the three phases, they fail. Most drugs that even make it into phase one fail. So the fact that it's in clinical trials, you're right. First of all, you probably won't get in.
 
 [02:52:24] Art Bell:  
-All right, listen, Michael. We're to try. No, no, we could go on and on. Really, we could. This has been a blast. We'll have you back. I guarantee we'll have you back. Take care. All right.
+All right, listen, Michael.
+
+[02:52:24] Michael Fumento:  
+It's worth a try.
+
+[02:52:25] Art Bell:  
+No, no, we could go on and on.
+
+[02:52:26] Michael Fumento:  
+Yeah.
+
+[02:52:26] Art Bell:  
+Really, we could. This has been a blast. We'll have you back. I guarantee we'll have you back. Take care, all right?
 
 [02:52:32] Michael Fumento:  
-Okay. Thank you. Good night.
+Okay. Thank you.
 
-[02:52:34] Art Bell:  
-There is only so much time in one program, but oh, I'm sure we'd have had hours and hours of calls from Michael Fumento, and I'm sure I'll see your reaction. Want to react? `artbell@mindspring.com` or `artbell@aol.com`. But for right now, I'm Art Bell off the air. Good night.
+[02:52:32] Art Bell:  
+Right. Good night. There is only so much time in one program, but oh, I'm sure we'd have had hours and hours of calls from Michael Fumento, and I'm sure I'll see your reaction. Want to react? I'm `artbell@mindspring.com` or `artbell@aol.com`. But for right now, I'm Art Bell off the air. Good night.

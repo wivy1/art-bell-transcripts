@@ -1604,7 +1604,13 @@ Do you ever see a movie called The Devil's Advocate, Ed?
 I saw the trailers, but I didn't see-
 
 [02:24:24] Art Bell:  
-Oh, you really got to see the movie. I would like- not that I want to ruin the end of it for you, but this guy thought he had it made in his encounter with the devil. However, at the very end, something was said, and the devil had the final word. The devil's final words were, "Ah, ego, my favorite sin."
+Oh, you really got to see the movie.
+
+[02:24:26] Edward A. Dames:  
+I would like-
+
+[02:24:26] Art Bell:  
+Not that I want to ruin the end of it for you, but this guy thought he had it made in his encounter with the devil. However, at the very end, something was said, and the devil had the final word. The devil's final words were, "Ah, ego, my favorite sin."
 
 [02:24:47] Edward A. Dames:  
 Yeah, it sounds like a good movie.
@@ -1844,7 +1850,7 @@ What makes you a Christian? And what about the Bible?
 I believe in Jesus Christ, and He is my role model. His mind is my role model.
 
 [02:34:54] Art Bell:  
-But that's not good enough for you as a caller.
+But that's not good enough for you, is it, caller?
 
 [02:34:56] Caller 10:  
 No, I didn't. I'm not.
@@ -1861,8 +1867,11 @@ Yes, you are. I mean, you said it in a way. When you said, "If you don't believe
 [02:35:07] Caller 10:  
 Well, I asked that based on if you're going to say you're a Christian, what are you basing it on?
 
+[02:35:14] Edward A. Dames:  
+I answered you.
+
 [02:35:14] Art Bell:  
-He answered that.
+Well, he answered that.
 
 [02:35:16] Caller 10:  
 Right, but I'm saying if you're going to say that you're a Christian to start with-
@@ -1937,13 +1946,31 @@ Okay.
 One of the main objectives of the MKULTRA program was the creation and, excuse me, and manipulation of hypno-programmed assassins. Perhaps these kids are Manchurian high schoolers. Who was Harris's psychiatrist? Dick Helms, the head of the CIA under Nixon, is quoted as saying that he wished he had a cell of children that he could raise from infancy to adulthood, mold them. That's rather chilling. And I'll go one step further before I conclude. I think maybe there's a possibility these Columbines and these Oklahoma, excuse me, Oklahoma City fireworks shows are really little American Reichstag fires, creating chaos to basically terrorize the American populace into welcoming a fascist police state. The apparatus is already in place. There's so much disinformation on radio, television, print, Internet. We have virtual reality. We have holograms, electromagnetic weaponry, HAARP. I'll tell you one thing: if the scientific military complex can manipulate the weather, they're certainly doing so, and they're not telling us.
 
 [02:38:15] Art Bell:  
-Well, I don't disagree with anything so far. Listen, but we do have to wrap. No, no, we got to wrap it up. Give me the Zappa thing.
+Well, I don't disagree with any of it so far.
+
+[02:38:17] Caller 11:  
+And I just have a couple more things.
+
+[02:38:18] Art Bell:  
+Listen, but we do have to wrap. No, no, we got to wrap it up.
+
+[02:38:21] Caller 11:  
+All right, I'm wrapping it up now.
+
+[02:38:21] Art Bell:  
+Give me the Zappa thing.
 
 [02:38:22] Caller 11:  
 All right. Well, the technology I think is at such a level right now, you could fake the second coming of Christ reasonably, and half of Mississippi, Alabama, and Texas would fall on their knees, praying to a giant hologram. Maybe Oral Roberts was right. Maybe there was a 900-foot-tall Jesus. Now, this is all basically conjecture on my part.
 
 [02:38:39] Art Bell:  
-All right, it's Zappa time. Zappa time.
+All right, it's Zappa time.
+
+[02:38:40] Caller 11:  
+But-
+
+[02:38:41] Art Bell:  
+Zappa time.
 
 [02:38:42] Caller 11:  
 But-
@@ -1952,13 +1979,19 @@ But-
 Zappa time.
 
 [02:38:43] Caller 11:  
-I'm saying that I'm basically using my imagination to connect seemingly random events, which, random or organized, still add up to the same basic scenario. Well, the Bill of Rights, or in the words of the Bill of Rights.
+I'm saying that I'm basically using my imagination to connect seemingly random events, which, random or organized, still add up to the same basic scenario.
+
+[02:38:52] Art Bell:  
+Well, last-
+
+[02:38:52] Caller 11:  
+Bye-bye, Bill of Rights, or in the words of the-
 
 [02:38:53] Art Bell:  
 Last chance for Zappa.
 
 [02:38:55] Caller 11:  
-Right, Austin, Texas, whoever you are.
+Good night, Austin, Texas, whoever you are.
 
 [02:38:58] Art Bell:  
 Okay. Actually, a lot of what he said was pretty good.

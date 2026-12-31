@@ -350,7 +350,7 @@ Yes.
 Listen, one addition to all of this, Linda. I'm reading here. It's an article about the same report. In this one, it says medical explanations cannot account for near-death experiences, according to the results of the biggest prospective study to date. Patients who were resuscitated after clinical death, however, patients who reported an NDE were more likely to die soon afterwards.
 
 [00:38:53] Linda Moulton Howe:  
-Yes, this was one of the more remarkable and not understood aspects, because it's a very big, complicated-
+Yes, this was one of the more remarkable and not understood aspects, because it's a very big, complicated study.
 
 [00:39:01] Art Bell:  
 Well, they understand a little bit of it. They think that perhaps it's because they're no longer afraid to die.
@@ -365,7 +365,7 @@ Oh, this is incredible! This is this whole thing-the interview with Pam Reynolds
 Well, this story. When you read the whole Lancet article, which I have, and when you read that sentence, our results show that medical factors cannot account for occurrence of NDE. That is a surprisingly firm statement in a journal, a medical journal, the Lancet. Now, if you can't come up with medical factors, you are into the area of what has been called transcendence. And transcendence is that description that people have of being out of their body, looking down, seeing bodies, being able to describe tubes, describe corners, describe where that man put his watched his false teeth be put.
 
 [00:40:44] Art Bell:  
-I don't want to use the word soul or spirit.
+Well, he doesn't want to use the word soul or spirit.
 
 [00:40:47] Linda Moulton Howe:  
 That's right.
@@ -1285,7 +1285,7 @@ After a while, it's just like another box.
 Just like another box. Yeah, I got you. All right. Well, thank you very much. It's like asking a bank teller, what's it like having that much money? Even though it's not your money, you're laying hands on you know just zillions of dollars. What's it like? And you know it's kind of like most tellers will say, big deal, just like more paper. East of the Rockies, you're on the air. Hello.
 
 [01:29:19] Caller 11 (Kathy):  
-Hi, Art. It's Kathy from Woodbridge, New Jersey.
+Hi, Art. It's Kathy from Woodbridge, New Jersey. How you doing?
 
 [01:29:20] Art Bell:  
 Hi, Kathy.
@@ -1756,10 +1756,7 @@ I mean, that's up to 7 feet. That's like covering people's windows and stuff.
 Yes, I have old photos of our home where the driveway has like 10 foot on each side.
 
 [01:44:06] Art Bell:  
-That's a really serious storm.
-
-[01:44:08] Art Bell:  
-All right. Well, listen. I appreciate your call, and I'll check for some numbers in Buffalo here, and we'll talk to some people who are really under all 7 feet of this, can you imagine? You're probably wondering who they ticked off up there.
+That's a really serious storm. All right. Well, listen. I appreciate your call, and I'll check for some numbers in Buffalo here, and we'll talk to some people who are really under all 7 feet of this, can you imagine? You're probably wondering who they ticked off up there.
 
 [01:45:54] Art Bell:  
 Yes, indeed. Morning, everybody. We're doing predictions. We're talking about some incredible stuff. The predictions are awfully dark, but it's been a very dark year, so maybe we should expect that. I don't know. At any rate, we'll get back to all of it in a moment. All right. I got a million people from Buffalo who fast blasted me and were perfectly willing to talk about the snow. I chose Carol after one other brief conversation, which somehow that terminated. I then picked Carol, and she's I think in the outskirts of Buffalo or something or another. Is that right, Carol?
@@ -2557,10 +2554,10 @@ That's an interesting idea. Soul in the blood,
 As it is fluid, you know.
 
 [02:13:04] Art Bell:  
-Yeah, yeah. No, I understand, and
+Yeah, yeah. No, I understand.
 
 [02:13:05] Caller 26 (James):  
-I think that it might explain like poltergeist activities and teenage girls and-
+And I think that it might explain like poltergeist activities and teenage girls and-
 
 [02:13:10] Art Bell:  
 Ah, what about the fact? What about the lady I interviewed?
@@ -2683,7 +2680,13 @@ Maybe you're seeing a sunspot explode.
 Yeah, well, I did say it before they showed it. It was a sunburst. That's what they called it over the Pacific Ocean, and that you know it the like the flash you know from a nuclear explosion. That's what I you know I.
 
 [02:17:56] Art Bell:  
-Well, I know this. I know that if you're out on the ocean, there is a phenomena that occurs at about sunset, just at the very moment that, as you look at the very far horizon, and if it's very clear, just as the sun drops, the instant it drops below the sea level, you can see this incredible green flash. Sometimes, every now and then, is that what you're talking about?
+Well, I know this. I know that if you're out on the ocean, there is a phenomena that occurs at about sunset, just at the very moment that, as you look at the very far horizon, and if it's very clear, just as the sun drops, the instant it drops below the sea level, you can see this incredible green flash.
+
+[02:18:22] Caller 28 (Jamie):  
+Mm-hmm. Exactly.
+
+[02:18:22] Art Bell:  
+Sometimes, every now and then, is that what you're talking about?
 
 [02:18:25] Caller 28 (Jamie):  
 Yeah. Well, it was exactly, and it was like a bunch of octagon rays coming.
@@ -3556,10 +3559,10 @@ Keep your TV running. Anything you want.
 Yeah, yeah. Okay. These things just never happen, though. You hear so much about them, and they even have conventions where people take their secret boxes, you know, and they claim to have more output than input, and they take these secret black boxes, and they all put them on a table, and they all sort of rumor about talking about each other's invention, and frankly, I don't think any of them have it yet. But you never know. You've got to always hold out the possibility that somewhere somebody like that man really has done it, but I'll not be holding my breath. First-
 
 [02:43:35] Caller 40:  
-Hello there.
+Hello?
 
 [02:43:36] Art Bell:  
-Turn your radio, turn, sir. Turn your radio off.
+Hello there. Turn your radio, turn, sir. Turn your radio off.
 
 [02:43:39] Caller 40:  
 Yeah, I turn it off. Please don't hang up. I'm trying for three months.

@@ -1166,7 +1166,7 @@ Yes, you're right, absolutely.
 Do you believe that the Russian military and the Russian leadership still plans to wage war against the United States?
 
 [01:25:43] Stanislav Lunev:  
-Come on, okay, I'm sorry, because it's well known for me, well known for specialists. Of course, it's not known for American public why I don't know. But let's say that recently, couple only couple months ago, Russian strategic air force command had very, very big field exercises, and in time of these manoeuvring during several weeks, Russian military command trained military personnel for the future war against the United States of America.
+Come on, okay, I'm sorry, because it's well known for me, well known for specialists. Of course, it's not known for American public why I don't know. But let's say that recently, couple only couple months ago, Russian strategic air force command had very, very big field exercises, and in time of this manoeuvring during several weeks, Russian military command trained military personnel for the future war against the United States of America.
 
 [01:26:27] Art Bell:  
 All right.
@@ -1598,7 +1598,13 @@ Look at America and approximately the same situation in Russia.
 Yes, it's true. What should America watch for? What, as we look at Russia and we watch the changes in Russia, what would be most dangerous?
 
 [02:08:42] Stanislav Lunev:  
-Very good question, but what America needs to do in these situations? Let's say America needs to know what is going on in foreign countries, let's say in Russia, in former Soviet Union, and to recognize difference between promises and real situation, and try to understand how to push some unknown responsible people to fulfill their promises made officially and get a lot of money for this under these promises, billions of dollars, and of course to prepare itself for the protection against possible danger and possible attacks from hostile and non-friendly countries to improve American national security system and to concentrate its system against for the protection against most important dangers for this country.
+Very good question, but what America needs to do in these situations? Let's say America needs to know what is going on in foreign countries, let's say in Russia, in former Soviet Union, and to recognize difference between promises and real situation.
+
+[02:09:10] Art Bell:  
+Yes.
+
+[02:09:11] Stanislav Lunev:  
+And try to understand how to push some unknown responsible people to fulfill their promises made officially and get a lot of money for this under these promises, billions of dollars, and of course to prepare itself for the protection against possible danger and possible attacks from hostile and non-friendly countries to improve American national security system and to concentrate its system against for the protection against most important dangers for this country.
 
 [02:09:57] Art Bell:  
 Stan, we're at the top of the hour. If you would like to stay on, we can do one more hour. Many people would like to talk to you. That's up to you.
@@ -1670,7 +1676,7 @@ Yes, but keep in mind one more point: that according to Russian Constitution, if
 So the guy,
 
 [02:23:02] Stanislav Lunev:  
-Guy who was fired by Yeltsin and destroyed politically, and actually according to Russian Constitution, he needs to be acting president, but nobody from Russian government doesn't want to recognize this fact. And of course, if you return back to two weeks ago, it was serious news from Moscow that Yeltsin signed his letter for resignation. And of course, when somebody from Yeltsin office found Article 117.5 in his own constitution, he explained it to Yeltsin that if something happened with him, he would be replaced by Pjosen, which was fired by Yeltsin. Of course, after this, Yeltsin immediately stepped back and said, "No, no, no intentions," and I didn't sign nothing.
+Guy who was fired by Yeltsin and destroyed politically, and actually according to Russian Constitution, he needs to be acting president, but nobody from Russian government doesn't want to recognize this fact. And of course, if you return back to two weeks ago, it was serious news from Moscow that Yeltsin signed his letter for resignation. And of course, when somebody from Yeltsin office found Article 117.5 in his own constitution, he explained it to Yeltsin that if something happened with him, he would be replaced by person, which was fired by Yeltsin. Of course, after this, Yeltsin immediately stepped back and said, "No, no, no intentions," and I didn't sign nothing.
 
 [02:24:05] Art Bell:  
 Do you believe he did?
@@ -1724,7 +1730,7 @@ Yes, because Russian people who are actually sick and tired from the normal life
 All right, wildcard line. You're on the air with Stan and Art. Good morning.
 
 [02:26:20] Caller 11:  
-Yes, I think before we talk about learning more about the Soviet Union, I think we've got to learn more about how the American government, both the open and the secret government, and the corporate media, which interlocks with the military-industrial complex, subjects us to this kind of disinformation and propaganda. There's a book. One is called Unreliable Sources. Another is Manufactured Consent by Noam Chomsky, and he says we're probably in Cold War issues the most brainwashed people in the world because in other countries they sort of know they're getting the official line, but here it comes down as the Art Bell program or as a 60 Minutes, and we don't see this propaganda. And there, I think what is going on here is a classic case of what is brought out in his book "Unreliable Sources." How so-called defectors have been used by the Central Intelligence Agency to scaremonger, to create this kind of phony threats, whether it's in Central America or the Soviet Union, to justify massive military budgets. Former CIA, just like David.
+Yes, I think before we talk about learning more about the Soviet Union, I think we ought to learn more about how the American government, both the open and the secret government, and the corporate media, which interlocks with the military-industrial complex, subjects us to this kind of disinformation and propaganda. There's a book. One is called Unreliable Sources. Another is Manufactured Consent by Noam Chomsky, and he says we're probably in Cold War issues the most brainwashed people in the world because in other countries they sort of know they're getting the official line, but here it comes down as the Art Bell program or as a 60 Minutes, and we don't see this propaganda. And there, I think what is going on here is a classic case of what is brought out in his book "Unreliable Sources." How so-called defectors have been used by the Central Intelligence Agency to scaremonger, to create this kind of phony threats, whether it's in Central America or the Soviet Union, to justify massive military budgets. Former CIA, just like David.
 
 [02:27:24] Art Bell:  
 All right, I'll tell you what, sir. I think we hold it, hold it, hold it. We hold it, hold it. Stop, stop. Pause. Take a deep breath. We've got the thrust of your question. What you're saying to Stan is that you believe he is spreading propaganda and disinformation to create a threat to feed the military-industrial complex, ensuring it continues to get its money to build weapons systems isn't that right?

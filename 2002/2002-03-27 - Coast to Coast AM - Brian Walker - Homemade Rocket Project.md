@@ -104,7 +104,7 @@ Yeah. I mean, there's a big `ABCNews.com` story, which I've had on the website f
 Hi, Art. How are you doing?
 
 [00:32:44] Art Bell:  
-I'm doing oogie.
+I'm doing okay.
 
 [00:32:45] Caller 4 (Steve):  
 This is Steve from Tucson.
@@ -824,7 +824,7 @@ You're just trying to go.
 I just want to stay going straight. That's the secret here. Is I just want to go straight. I don't want to go cartwheeling off.
 
 [01:14:07] Art Bell:  
-Yeah, yeah, I've seen a lot of the NASA launched rockets cartwheel off, and you know many, many, many rockets have cartwheeled off, and so you think this will prevent that?
+Yeah, yeah, I've seen a lot of the NASA launched rockets cartwheel off, and you know many, many, many rockets have cartwheeled off, and so you think this will prevent that eventuality?
 
 [01:14:17] Brian Walker:  
 Well, yeah, the three things using the guided assisted launch. For instance, if you've ever launched a small model rocket, like a little Estes rocket or something, when you don't use the guide rod and you just set on the ground, it doesn't, you know, it'll cartwheel everywhere. But you put it up that.
@@ -1589,7 +1589,13 @@ No, I probably will forego that. You know, I mean, I wanted to have my little ch
 There goes half my reason for coming.
 
 [01:50:48] Brian Walker:  
-Well, hey, if you can organize and still have them come along, that I won't. I won't. Let me put that.
+Well, hey, if you can organize and
+
+[01:50:50] Art Bell:  
+Just kidding.
+
+[01:50:50] Brian Walker:  
+Still have them come along, that I won't stop them. I won't stop them. Let me put it that way.
 
 [01:50:54] Art Bell:  
 I'm just kidding you. All right. Have you really taken time with your bride-to-be, and you've really sat down and? Does she speak enough English to, or do you speak enough Russian so that you can have a serious heart to heart?
@@ -1832,13 +1838,25 @@ Yes, yes, yes.
 You know, I could do it either one or two different ways. One of one way is to have an exclusive deal and do a televised network launch coverage.
 
 [02:01:54] Art Bell:  
-Well, for God's sake, if you do that, have a radio clause in there for me.
+Well, for God's sakes, if you do that, have a radio clause in there for me, eh?
 
 [02:01:58] Brian Walker:  
 Well, you know, there'll be two different areas there. But to tell you the truth, I kind of got to a point where I just started pulling away from making any decisions like that because right now I am totally autonomous. This is my project. I don't solicit funds from individuals.
 
 [02:02:13] Art Bell:  
-Yeah, but it may be, let's face it, that a major network would offer you big dollars to do it. And after all, dollars are dollars. Oh sure, development money, that's rocket money.
+Yeah, but it may be, let's face it, that a major network would
+
+[02:02:17] Brian Walker:  
+Oh, sure.
+
+[02:02:18] Art Bell:  
+Offer you big dollars to do it. And after all, dollars are dollars, and
+
+[02:02:22] Brian Walker:  
+Oh, sure, sure.
+
+[02:02:23] Art Bell:  
+Development money, that's rocket money.
 
 [02:02:24] Brian Walker:  
 That's it. I just don't want to right now be put under the additional pressure of someone saying you got to go.
@@ -2582,7 +2600,13 @@ Okay, thank you, Art. Thank you, Brian. I wish you good luck and Godspeed.
 Thank you.
 
 [02:37:51] Art Bell:  
-Yeah, Godspeed. Always say that. West of the Rockies, you're on the air with Brian Walker. Hello.
+Yeah, Godspeed.
+
+[02:37:52] Brian Walker:  
+Thank you.
+
+[02:37:52] Art Bell:  
+Always say that. West of the Rockies, you're on the air with Brian Walker. Hello.
 
 [02:37:55] Caller 12 (Brian):  
 Hello, Brian.

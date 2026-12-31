@@ -94,10 +94,16 @@ Well, I don't need that, sir.
 Yeah, I understand. Still, nevertheless, watch this, hon, and you just walk right over.
 
 [00:08:40] Kevin Warwick:  
-No, you're right. I think that was the point, though. I mean, we showed some applications. Once you're linked to a computer in that way, then anything the computer can do, you can kick it into life. So it's you know, you could launch missiles or serve food. I mean, you do anything really, right?
+No, you're right. I think that was the point, though. I mean, we showed some applications. Once you're linked to a computer in that way, then anything the computer can do, you can kick it into life. So it's you know, you could launch missiles or serve food. I mean, you do anything, really.
 
-[00:08:59] Art Bell:  
-I know that you have plans to implant a chip here in a couple of more weeks, or actually a doctor I guess will implant a chip. Yeah, this is pretty damn serious stuff. You're going to implant this to interact with your nervous system.
+[00:08:58] Art Bell:  
+Uh-huh. Great. I know that you have plans to implant a chip here in a couple of more weeks, or actually a doctor I guess will implant a chip.
+
+[00:09:07] Kevin Warwick:  
+Yeah, a surgeon.
+
+[00:09:07] Art Bell:  
+But this is pretty damn serious stuff. You're going to implant this to interact with your nervous system.
 
 [00:09:13] Kevin Warwick:  
 Exactly, it is a lot more serious this time, and it's a surgeon, a neurosurgeon this time. In fact, there's a team of three of them that will be carrying it out.
@@ -139,13 +145,13 @@ and took a drink and put it back down. Could the computer, with the chip that yo
 Not the whole lot. No, no way. I think in the future that's the sort of thing we would be looking for. But to be honest, we're going to the nervous fibres in your left arm, the median nerve. There's something like 10,000 nerve fibres, and we'll only be picking up information on a very small fraction of those. So I think you'd need a lot more of that. But I would guess in the future that's where we're going. Yeah, that would be just the sort of thing to look for.
 
 [00:12:25] Art Bell:  
-All right, you are experimenting on yourself. Why? Why? Why not get some eager college students? I mean, you have access to so many of them. Why?
+All right, you are experimenting on yourself. Why? Why? Why not get some eager college students? I mean, you have access to so many of them. Why yours-
 
 [00:12:36] Kevin Warwick:  
 Oh, there's a lot of volunteers as well, and you'd be surprised.
 
-[00:12:39] Art Bell:  
-Exactly.
+[00:12:38] Art Bell:  
+Exactly. Exactly.
 
 [00:12:40] Kevin Warwick:  
 Well, I want to find out myself. I think one aspect of this is the mental side because we're sending signals on the nervous system. They okay, they go off to fingers and so on, but they also go up to the brain. Now, in the simplest way, we can look at sensory input. When you feel something, when you touch something, so we can look at recording those signals and then playing them down again. Will it be like a phantom touch? But what we want to do, and this is where it's not quite so medical, maybe, is put different sensory input onto my nervous system. The robots we play with have ultrasonic inputs, like a bat senses the world. We want to try feeding that information down onto my nervous system. I want to know what that feels like to have another sense, a different sense. Can we make use of it?
@@ -379,10 +385,16 @@ Just as a matter of simple curiosity, you said you're going to use an old 486 to
 To be honest, I think it doesn't matter which. The interface is all sorted out, so the actual computer is really the one that's nearest me. Perfectly frank, but the technology in terms of what we're using is in a sense not such a critical thing. So I was maybe being a trifle a little bit flippant. The actual terminal can be a very, very simple thing. It can be even simpler than that an old fashioned.
 
 [00:29:35] Art Bell:  
-You could be a dummy terminal.
+You could be a dummy terminal, right?
 
 [00:29:36] Kevin Warwick:  
-It could be a dummy terminal. Yeah, it's just serving as a pickup point and an entry to as a storage device and as an entry to the internet.
+It could be a dummy terminal. Yeah, it's just-
+
+[00:29:38] Art Bell:  
+Uh-huh.
+
+[00:29:38] Kevin Warwick:  
+It's just serving as a pickup point and an entry to as a storage device and as an entry to the internet.
 
 [00:29:47] Art Bell:  
 But again, you know, Professor. Again, the unknown quantity here is when you actually attach to the nervous system, you can't truly be sure how much of a connection you're going to get, and you really, really could get a lot more of a connection than you anticipate. Now I don't know what the consequences of that might be. How much time have you spent thinking about that?
@@ -766,7 +778,13 @@ Oh yeah, the Spielberg one.
 And I know that you're in the field a little bit, and I would like to ask you about this. I'm, I watch computers, you know, double in speed every 18 months, whatever it is, and so we're rapidly going down a highway that is going to take us. I'm not sure where, but it seems to me at some possibility, at some point there is a possibility that computers would become aware of self.
 
 [00:54:32] Kevin Warwick:  
-Oh yeah, no question. Yes, I think we one of so cyborgs is one of my interest. Robots is the other. And here in at Reading, we build a lot of robots. And when you see a computer as a brain of a robot, and the robot moves around and interacts with the world and changes what it does and learns and adapts, there's no question in my mind that the robot, the computer, is aware of itself. If it's sending out signals in a different way to a human, but nevertheless...
+Oh yeah, no question. Yes, I think we-
+
+[00:54:34] Art Bell:  
+Really?
+
+[00:54:35] Kevin Warwick:  
+We, one of- So cyborgs is one of my interest. Robots is the other. And here in at Reading, we build a lot of robots. And when you see a computer as a brain of a robot, and the robot moves around and interacts with the world and changes what it does and learns and adapts, there's no question in my mind that the robot, the computer, is aware of itself. If it's sending out signals in a different way to a human, but nevertheless...
 
 [00:55:03] Art Bell:  
 Yeah, perhaps.
@@ -928,10 +946,10 @@ Oh well, yeah, maybe. Yeah, you just can't until you do something in science. Yo
 In which case, it's not. It's not going to be you and your wife on his and hers operating tables at the same time. You're going to have the operation first, correct?
 
 [01:06:29] Kevin Warwick:  
-That's right.
+That's right, yeah.
 
 [01:06:30] Art Bell:  
-Yeah, I see. So your wife will have an opportunity to view how it goes.
+I see. So your wife will have an opportunity to view how it goes.
 
 [01:06:34] Kevin Warwick:  
 That's right. She didn't like the look of it, and but we really know we really want to sending signals from nervous system to nervous system, and it's and when we're doing that, okay, there's the basic communication. But perhaps the most exciting thing is the more emotional type of signals, anger and shock, pain. If we send a pain signal from my nervous system to her nervous system, will she feel? But she's a woman, so she probably won't feel anything. Whereas I'll be in extreme pain. Will it be different? We don't know. And of course, if she is looking out the window and she sees an attractive young man and starts to get excited, then I'm going to know about that. So, but what will I make of it?

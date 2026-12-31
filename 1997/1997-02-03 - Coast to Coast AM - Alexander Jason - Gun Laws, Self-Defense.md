@@ -725,7 +725,7 @@ Hi, I'm a police officer from Wisconsin. My first name is Chris.
 Yes, Chris.
 
 [01:04:52] Caller 1 (Chris):  
-I just, I don't want to have a question, I have a comment, and I want to say I think we should illustrate to the listeners that owning a gun has responsibility, and that we have taken effect that police officers are trained on how to use a gun.
+I just, I don't want to have a question, I have a comment, and I want to say I think we should illustrate to the listeners that owning a gun has responsibility, and that we have to take in effect that police officers are trained on how to use a gun.
 
 [01:05:06] Art Bell:  
 Yes.
@@ -1229,7 +1229,13 @@ So that's the kind of thing you want to avoid. And if you shoot somebody in a si
 So what you say when the police arrive really is of prime importance.
 
 [01:35:01] Alexander Jason:  
-Just keep it to the minimum. Don't don't tell him what kind of ammunition you have. Oh, I only use Black Talons because I know they're the better. I only use this, and I have my super duper night sights here. And I had I I saw him when he was coming in the window. I waited just till I got a good shot. You just I. You tell the truth, which is if you're going to shoot somebody, it's because your life is threatened.
+Just keep it to the minimum. Don't don't tell him what kind of ammunition you have. Oh, I only use Black Talons because I know they're the best. Or I only use this, and I have my super duper night sights here. And I had him, I-
+
+[01:35:10] Art Bell:  
+Yeah.
+
+[01:35:10] Alexander Jason:  
+I saw him when he was coming in the window. I waited just till I got a good shot. You just say, I- You tell the truth, which is if you're going to shoot somebody, it's because your life is threatened.
 
 [01:35:20] Art Bell:  
 All right, Wildcard Line, you're on the air with Alex Jason. Hi.
@@ -1943,7 +1949,7 @@ You know.
 So the fact of the matter is, I believe the .22 is the weapon of choice for professional assassins. Is that true or a myth?
 
 [02:14:03] Alexander Jason:  
-It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what they get trained on in school, whatever their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
+It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what they get trained on in school, whatever their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. See, a silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
 
 [02:14:48] Art Bell:  
 All right, Wildcard Line, you're on the air with Alex Jason in San Francisco. Hi, where are you?

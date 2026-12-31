@@ -425,10 +425,16 @@ Yeah. Yeah.
 I have some issues with it, but I mean, I'm all for helping people. Of course, who isn't?
 
 [00:25:11] Art Bell:  
-Well, there are a lot of people out there who send me email and say, "Art, you know, this whole discussion is so dumb because clones are nothing more than twins." Oh, how wrong they are! They don't even begin to understand the implications of what can be done with cloning. Twins are a natural occurrence. This means you could just take a little bit of hank of hair and a whatever you know, and create another you, a younger but precisely another you, and then you could begin to tamper with the genes, and make a smarter you, a dumber you, a servant you, an organ availability you. There are so many places that we can go with.
+Well, there are a lot of people out there who send me email and say, "Art, you know, this whole discussion is so dumb because clones are nothing more than twins." Oh, how wrong they are! They don't even begin to understand the implications of what can be done with cloning. Twins are a natural occurrence. This means you could just take a little bit of hank of hair and a whatever you know, and create another you, a younger but precisely another you, and then you could begin to tamper with the genes, and make a smarter you, a dumber you, a servant you, an organ availability you. There are so many places that we can go with clo-
 
 [00:25:53] Caller 7 (Evelyn):  
-Answer me. That's right. That's right. Just check out Revelation 11:11.
+A nastier- a nastier me.
+
+[00:25:55] Art Bell:  
+That's right. That's right.
+
+[00:25:57] Caller 7 (Evelyn):  
+Just check out Revelation 11:11.
 
 [00:26:01] Art Bell:  
 And what would I say? Without quoting it directly, what's 11:11?
@@ -1715,15 +1721,15 @@ I would love to have a copy of that.
 I'm going to get you a copy of that.
 
 [01:46:49] Art Bell:  
-Are you really adamant?
+Are you really? I'd love that.
 
 [01:46:49] James Van Praagh:  
 Yes, I will get you a copy of that.
 
-[01:46:49] Art Bell:  
-Yes, indeed.
+[01:46:50] Art Bell:  
+Oh, thank you. Yes, indeed.
 
-[01:46:49] James Van Praagh:  
+[01:46:51] James Van Praagh:  
 It's the most incredible spirit photograph I've ever seen.
 
 [01:46:53] Art Bell:  
@@ -1940,7 +1946,7 @@ All right.
 Great.
 
 [01:59:16] Caller 12:  
-I have a question about cremation. I'm planning on being cremated. My wife and I are both, and have our ashes spread in our favorite places that we grew up. Does that make?
+I have a question about cremation. I'm planning on being cremated. My wife and I are both, and have our ashes spread in our favorite places that we grew up. Does that make any-
 
 [01:59:26] James Van Praagh:  
 That's exactly what I'm planning on.
@@ -2009,10 +2015,10 @@ Mm-hmm. Wildcard line, you're on the air with James Van Praagh, hello.
 Hi, good morning, James.
 
 [02:01:32] James Van Praagh:  
-Morning.
+Morning. Hi.
 
 [02:01:32] Caller 13:  
-Hi. Hi. You mentioned earlier that spirits can rip or attach themselves to the aura. I wonder if you ever came across a situation like this. Let's say someone's fairly, you know, just coming into life, like in their twenties, right? And it really isn't alcohol, or possibly could be alcohol or drugs, or maybe not. And all of a sudden, let's say, you know, they have the job and they're planning to get married, and all of a sudden there's this hit or this attack from something so foreign and alien that the thoughts in their minds aren't even theirs anymore, and they're thrown into this where they realize that from this moment on that their lives are going to be different. It's just going to be, how can I put this? That something has entered into them. They can still function, but the marriage, the job, their whole life now is basically moment by moment lived, knowing that there's another presence inside them, and everything that they've cherished is basically stolen away from them. Do you think is this ever resolved on this plane of existence? Because you mentioned the cleansing of the aura. When all of that fails, and you realize that you're basically living a life that's really not your own. From that point of attack, your life has now become going onto a different track that you have no control over. Is this ever resolved here?
+Hi. You mentioned earlier that spirits can rip or attach themselves to the aura. I wonder if you ever came across a situation like this. Let's say someone's fairly, you know, just coming into life, like in their twenties, right? And it really isn't alcohol, or possibly could be alcohol or drugs, or maybe not. And all of a sudden, let's say, you know, they have the job and they're planning to get married, and all of a sudden there's this hit or this attack from something so foreign and alien that the thoughts in their minds aren't even theirs anymore, and they're thrown into this where they realize that from this moment on that their lives are going to be different. It's just going to be, how can I put this? That something has entered into them. They can still function, but the marriage, the job, their whole life now is basically moment by moment lived, knowing that there's another presence inside them, and everything that they've cherished is basically stolen away from them. Do you think is this ever resolved on this plane of existence? Because you mentioned the cleansing of the aura. When all of that fails, and you realize that you're basically living a life that's really not your own. From that point of attack, your life has now become going onto a different track that you have no control over. Is this ever resolved here?
 
 [02:03:01] James Van Praagh:  
 Well, you know, again, it could be many, many things. Number one, could be I have to say that the possibility is not just spiritual attachment. It could also be a chemical attachment. It could be a chemical thing. It could be something going on physically to the brain. There could be an imbalance as well. I mean, I can't say that a general statement that it's just a spirit attachment. Let's say it is a spiritual attachment. Number one, I think that that person has number one if they're aware of that. They're aware that things are very differently going on with them. Number one is the awareness that they have, so they can do something about that.
@@ -2036,7 +2042,13 @@ Honest.
 Each individual situation.
 
 [02:04:28] Art Bell:  
-All right. Thousands of people are fast blasting me, and I've got to bring the subject up with you. I think we talked about shadow people, didn't we? Did we ever talk about shadow people?
+All right. Thousands of people are fast blasting me, and I've got to bring the subject up with you.
+
+[02:04:33] James Van Praagh:  
+Good, good, good, good.
+
+[02:04:34] Art Bell:  
+I think we talked about shadow people, didn't we? Did we ever talk about shadow people?
 
 [02:04:38] James Van Praagh:  
 I think we might have last year.
@@ -2468,19 +2480,22 @@ I will. Thank you. I wondered if you could explain a little bit about the differ
 You know, they get out of the way so that so an entity can actually... Right, trance mediumship. Right. Well, you know, again, I mean, it's hard to say this because I know some wonderful physical mediums who do trance work. You know, like attracts like, and if you're working from a high vibration of energy and a loving energy, you will attract that. I personally have gone into trance, but I do not like it. And the reason I don't like it is because I'm a control freak. I like to be in control. I'm on the physical earth. I want to stay on the earth. There's no reason for me to walk out of the earth this time. I'm really leery of those who do trance. I'm sorry to say, I'm very leery. And I must, when someone goes into trance, I must hear what that message, the nuances of that message are, in order to know if that person is real or it's their ego getting through and doing that. Because I've seen so much of that where it's ego. But I also must say to you, there is some overshadowing of spirit where there could be. You have to listen to the truth of that message, what it sounds like. As far as evil trance work, I really don't know what you mean by evil per se. When they go into trance.
 
 [02:30:45] Art Bell:  
-All right. Listen, we're rapidly running out of time, but I want to cover a couple of things. Your new book is, I guess, in bookstores now.
+All right. Listen, we're rapidly running out of time, but I want to cover a couple of things.
+
+[02:30:51] James Van Praagh:  
+Yep.
+
+[02:30:51] Art Bell:  
+Your new book is, I guess, in bookstores now.
 
 [02:30:55] James Van Praagh:  
-Right now.
+Right now. Yep.
 
 [02:30:55] Art Bell:  
 `amazon.com`, all the usual suspects.
 
 [02:30:58] James Van Praagh:  
-That's right.
-
-[02:30:58] Art Bell:  
-Heaven and Earth. Yep.
+That's right. Heaven and Earth. Yep.
 
 [02:31:00] Art Bell:  
 How do you like this book compared to your first?

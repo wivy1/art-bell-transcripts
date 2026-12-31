@@ -194,7 +194,25 @@ Oh, I wouldn't doubt it.
 It could be. I think the philosophy is that if they're that unethical in pursuing that type of research, then they don't have any particular credibility in terms of the results.
 
 [00:10:25] Art Bell:  
-Well, the Scandinavian countries, with regard to a lot of things, have very different laws. I mean, for example, it is legal to assist in suicide in some of those countries. It's just plain legal. It's a practiced everyday thing. They do it. And so-
+Well, the Scandinavian countries, with regard to a lot of things, have very different laws. I mean, for example, it is legal to assist in suicide in some of those countries.
+
+[00:10:37] Tricia McGill:  
+Mm-hmm.
+
+[00:10:38] Art Bell:  
+It's just plain legal. It's a practiced everyday thing.
+
+[00:10:41] Tricia McGill:  
+Right.
+
+[00:10:41] Art Bell:  
+They do it.
+
+[00:10:42] Jeffrey Long:  
+Uh-huh.
+
+[00:10:43] Art Bell:  
+And so-
 
 [00:10:44] Tricia McGill:  
 Doctor Kevorkian, I know where you can go.
@@ -407,7 +425,13 @@ Go right ahead.
 Visitors who didn't, or listeners who didn't-
 
 [00:18:32] Art Bell:  
-It is a long, intricate, articulate story.
+It is a long, intricate, articulate
+
+[00:18:34] Tricia McGill:  
+It's long.
+
+[00:18:34] Art Bell:  
+story, but-
 
 [00:18:35] Tricia McGill:  
 But I'll make it as fast as I can.
@@ -416,7 +440,13 @@ But I'll make it as fast as I can.
 All right.
 
 [00:18:37] Tricia McGill:  
-Sarah was bicycling home from a volunteer position at a church in the evening. She was hit by a pickup truck traveling around 50 miles an hour. She and the bike were slammed against the truck, and she was thrown 60 feet into the air. Had major physical damages. Next thing she knew, she was floating. She noticed a hum and then sort of a pinprick of light way off in the distance, and she was just in this void. And then she saw first what she considered to be a demonic creature surrounded by flames with huge eyes and teeth, and it started running towards her. And she just didn't know what to do. She told me she just froze in fear, and the thing went right through her. And as it went through her, it was laughing, and it popped kind of out of her back, is the way she put it. Two more creatures with different colors came by, and she just stood her ground, and the same thing happened. Then the next thing she saw was a tunnel. She went into the entrance of the very black tunnel, and she could see there were doorways on both sides. She popped into the first doorway. Actually, she was sort of sucked into it, as she called it. And she saw a traditional form of hell, the fire and brimstone torture type. And she looked at everything and was quite repulsed, and said, "Well, I'm out of here." And she left. At the same time, she noticed that she'd lost her astral body, and she'd become a blue-white sort of a star, what she called herself.
+Sarah was bicycling home from a volunteer position at a church in the evening. She was hit by a pickup truck traveling around 50 miles an hour. She and the bike were slammed against the truck, and she was thrown 60 feet into the air. Had major physical damages. Next thing she knew, she was floating. She noticed a hum and then sort of a pinprick of light way off in the distance, and she was just in this void. And then she saw first what she considered to be a demonic creature surrounded by flames with huge eyes and teeth, and it started running towards her. And she just didn't know what to do. She told me she just froze in fear.
+
+[00:19:18] Art Bell:  
+Sure.
+
+[00:19:19] Tricia McGill:  
+And the thing went right through her. And as it went through her, it was laughing, and it popped kind of out of her back, is the way she put it. Two more creatures with different colors came by, and she just stood her ground, and the same thing happened. Then the next thing she saw was a tunnel. She went into the entrance of the very black tunnel, and she could see there were doorways on both sides. She popped into the first doorway. Actually, she was sort of sucked into it, as she called it. And she saw a traditional form of hell, the fire and brimstone torture type. And she looked at everything and was quite repulsed, and said, "Well, I'm out of here." And she left. At the same time, she noticed that she'd lost her astral body, and she'd become a blue-white sort of a star, what she called herself.
 
 [00:20:09] Art Bell:  
 That's right. That's right.
@@ -488,7 +518,7 @@ So what gives here? I asked Sarah immediately upon getting these emails. I said,
 Good question.
 
 [00:23:12] Tricia McGill:  
-She looked very blank. "No." "Did you even hear anybody ever talk about it?" "No." "Do you care about it?" "No." In other words, no, no, no, no.
+And she looked very blank. "No." "Did you even hear anybody ever talk about it?" "No." "Do you care about it?" "No." In other words, no, no, no, no.
 
 [00:23:21] Art Bell:  
 I got you.
@@ -1112,7 +1142,13 @@ Okay. So anyway, so my grandfather was one of my guides to help me, you know, be
 Do you remember having a sense of curiosity? I mean, once you had been told, shown that you had died, did you have a normal human curiosity or not at all?
 
 [00:54:35] Karen:  
-No, yeah, actually, there was because what I wanted to know first was basically what had happened to my grandparents. I wanted to, you know, I had always had this idea that, you know, that when you pass on, when you die, that you're going to meet up with, you know, with your family members and my grandparents from my father's side, you know, were very dear to me, just as my grandfather, you know, from my mom's side was. But I wanted to know where they were, you know, and I wanted to know when I would be able to meet with them. And I was told at that time that they were actually in another level. And I think that this is kind of interesting about it too. I don't remember exactly. This seems more like a- from what I can recall, they were in another solar system. Okay, they were in another galaxy of sorts. But I didn't get a picture or anything of what that was, and my memory on it isn't so clear any longer. I'm hoping to go through some sort of a hypnosis so that I can remember that better.
+No, yeah, actually, there was because what I wanted to know first was basically what had happened to my grandparents. I wanted to, you know, I had always had this idea that, you know, that when you pass on, when you die, that you're going to meet up with, you know, with your family members, and-
+
+[00:54:53] Art Bell:  
+Right.
+
+[00:54:54] Karen:  
+And my grandparents from my father's side, you know, were very dear to me, just as my grandfather, you know, from my mom's side was. But I wanted to know where they were, you know, and I wanted to know when I would be able to meet with them. And I was told at that time that they were actually in another level. And I think that this is kind of interesting about it too. I don't remember exactly. This seems more like a- from what I can recall, they were in another solar system. Okay, they were in another galaxy of sorts. But I didn't get a picture or anything of what that was, and my memory on it isn't so clear any longer. I'm hoping to go through some sort of a hypnosis so that I can remember that better.
 
 [00:55:40] Art Bell:  
 Okay.
@@ -1373,7 +1409,13 @@ Right.
 But that most wouldn't. And my mom was just sobbing so much, and I walked away from that. I didn't know how to deal with that.
 
 [01:07:18] Art Bell:  
-Your emotion was just overwhelming. In other words, your own funeral was too much for you.
+Your emotion was just overwhelming.
+
+[01:07:20] Karen:  
+Yeah.
+
+[01:07:20] Art Bell:  
+In other words, your own funeral was too much for you.
 
 [01:07:22] Karen:  
 Yeah. And I saw my husband, and he was far more upset than I realized that he would ever be. But again, I knew that he was going to be okay. And then I saw my son, and at seven and eight months old, you know, they don't realize what's going on. And he was sitting there laughing and, you know, giggling and playing and everything. And you know, it hit me: He doesn't realize anything, and he's not ever going to remember who I am. And he wasn't- I'm sorry.
@@ -1961,9 +2003,9 @@ Yeah, I'll say.
 Really.
 
 [01:41:35] Art Bell:  
-So I have never heard of an NDE where I don't want to minimize this in any way, but where if the person complained enough, they went back. That is what we're talking about here, really, isn't it?
+So I have never heard of an NDE where I don't want to minimize this in any way, but where if the person complained enough, they went back. That is what we're talking about here, really, isn't it? In other words, you-
 
-[01:41:54] Jeffrey Long:  
+[01:41:55] Jeffrey Long:  
 An NDE where she was told that her time was up, that she needed to stay there, and yet you know, unlike other NDEs where they're told, "Your time's not up," Karen's time was up. She was really ready to make the transition, but she's here today, Art, and talking with you.
 
 [01:42:11] Karen:  

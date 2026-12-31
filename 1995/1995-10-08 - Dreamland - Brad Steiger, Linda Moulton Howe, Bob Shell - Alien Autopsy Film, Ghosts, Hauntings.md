@@ -684,7 +684,19 @@ Poorly advised, but I did stick my fingers into it, and it was a tingly, tingly 
 Kind of like I've got on my spine. Brad, hold me there for just a second. Oh boy, if that doesn't raise the hackles on the back of your huh, tingly, huh?
 
 [00:48:42] Art Bell:  
-The hand into an entity in a tingling feeling. Now, see, you must have been in the classic Steiger mode because there's no way in the world that I'd put my hand inside any entity.
+Hand into an entity and a tingling feeling.
+
+[00:48:46] Brad Steiger:  
+Mm-hmm.
+
+[00:48:46] Art Bell:  
+Um.
+
+[00:48:47] Brad Steiger:  
+Mm-hmm.
+
+[00:48:48] Art Bell:  
+Now, see, you must have been in the classic Steiger mode because there's no way in the world that I'd put my hand inside any entity.
 
 [00:48:55] Brad Steiger:  
 But I have this insatiable curiosity.
@@ -821,7 +833,7 @@ Wonderful.
 We were delighted. I mean, they started with the first printing of a nearly 150,000 on it. So-
 
 [00:59:38] Art Bell:  
-Holy-
+Holy smokes!
 
 [00:59:38] Brad Steiger:  
 So the, the schools are- and this is what her because again, she you know, with her educational background and ministerial background, she was delighted that we're reaching the young people that way too.
@@ -1054,7 +1066,13 @@ Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. E
 It certainly is. My guest, the incredible, world famous Brad Steiger,
 
 [01:16:10] Brad Steiger:  
-Psychologically, or who brought in discordant energies that really raised Cain. And I've had this happen with Phi Beta Kappas. I've had this happen with Dean's List A students, who again thought intellectually they were superior to all this nonsense, yes, and just were almost psychologically destroyed. So I say, don't play around with it.
+Psychologically, or who brought in discordant energies that really raised Cain. And I've had this happen with Phi Beta Kappas. I've had this happen with Dean's List A students, who again thought intellectually they were superior to all this nonsense-
+
+[01:16:27] Art Bell:  
+Yes.
+
+[01:16:27] Brad Steiger:  
+And just were almost psychologically destroyed. So I say, don't play around with it.
 
 [01:16:35] Art Bell:  
 Suppose somebody said, "All right, fine. I take it seriously. I want to try to examine this world as Brad Steiger and others have done. I want a serious approach to it. How do you then advise them? We're not going to party it up, but we do want to try a séance or we do want to try a Ouija board or something like that." Then what would you say?
@@ -1460,7 +1478,13 @@ Well, the lady said something about you were present when the weather was change
 Yeah, well, I was present a number of times when, like a powerful shaman, I've seen shamans do it as well. But Paul Twitchell had that ability to seemingly reach up and arrange the thermostat the way he wanted to, to change from rain to sun or vice versa, depending upon. He was a remarkable man, and I really felt as though I was privileged to know him at a very important developmental time of my life, and I've included material about him in a couple new books that will be coming out. As a matter of fact,
 
 [01:34:36] Art Bell:  
-Brad, I've got to ask you about something real serious, very serious. I have been watching over many years now, and because of the nature of the work I do, you know, I'm on top of the news every day. Right. I have never in my life seen as many volcanic eruptions, as many earthquakes, as many hurricanes. I believe we're down to P in the.
+Brad, I've got to ask you about something real serious, very serious. I have been watching over many years now, and because of the nature of the work I do, you know, I'm on top of the news every day.
+
+[01:34:47] Brad Steiger:  
+Right.
+
+[01:34:47] Art Bell:  
+I have never in my life seen as many volcanic eruptions, as many earthquakes, as many hurricanes. I believe we're down to P in the.
 
 [01:34:58] Brad Steiger:  
 That's right.
@@ -1640,8 +1664,11 @@ Mm-hmm.
 [01:42:23] Caller 6:  
 And there is a strong belief amongst the Hopi Indians and other Indian tribes that this Hale-Bopp could be a fulfillment of their prophecy.
 
-[01:42:30] Brad Steiger:  
-Oh, exactly. You have - what tribe are you?
+[01:42:31] Art Bell:  
+Oh, exactly.
+
+[01:42:31] Brad Steiger:  
+And you have - what tribe are you?
 
 [01:42:34] Caller 6:  
 I am just researching.
@@ -1740,7 +1767,13 @@ Try this on for size. I'll let it haunt you the way it has haunted me.
 All right, by the way-
 
 [01:47:22] Art Bell:  
-There is a friend of mine, the son of Bill Lear, John Lear. I'm sure you've heard the name.
+There is a friend of mine, the son of Bill Lear, John Lear. I'm sure-
+
+[01:47:27] Brad Steiger:  
+Yeah.
+
+[01:47:27] Art Bell:  
+You've heard the name.
 
 [01:47:27] Brad Steiger:  
 Yes, I know John.

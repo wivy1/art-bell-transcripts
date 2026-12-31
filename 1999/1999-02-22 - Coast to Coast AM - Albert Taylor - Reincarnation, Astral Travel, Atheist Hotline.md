@@ -1606,10 +1606,22 @@ Measurable and repeatable.
 That's correct. Measurable and repeatable as long as someone else also has experienced the same thing at the same time in the same place.
 
 [01:15:33] Albert Taylor:  
-And I can totally relate to what he's saying because when I was when I had I've been having night paralysis all my life since I was five. I didn't know anybody else outside of the few members of my family were having night paralysis. It shocked me that when I actually wrote it down and actually got brave enough to tell people about it, that they were coming out of the woodwork all over the globe telling me about.
+And I can totally relate to what he's saying because when I was when I had I've been having night paralysis all my life since I was five. I didn't know anybody else outside of the few members of my family were having night paralysis. It shocked me that when I actually wrote it down and actually got brave enough to tell people about it, that they were coming out of the woodwork
 
-[01:15:57] Art Bell:  
-That's how it began on this program. In fact, people started calling me up long before I met you, Al, and said, I'm having this paralysis at night, and one person said it. Then gazillions of people. I couldn't stop the calls, and that's when I began to get interested. That then, of course, I met you. We got connected, and away we went.
+[01:15:55] Art Bell:  
+Yep.
+
+[01:15:55] Albert Taylor:  
+All over the globe telling me about these-
+
+[01:15:56] Art Bell:  
+Oh, that's how it began on this program. In fact, people started calling me up long before I met you, Al,
+
+[01:16:03] Albert Taylor:  
+Mm-hmm.
+
+[01:16:03] Art Bell:  
+And said, I'm having this paralysis at night, and one person said it. Then gazillions of people. I couldn't stop the calls, and that's when I began to get interested. That then, of course, I met you. We got connected, and away we went.
 
 [01:16:20] Albert Taylor:  
 Right.
@@ -1810,7 +1822,7 @@ Because well, the fact that I went to a friend's house and I didn't know what wa
 No no no.
 
 [01:23:05] Albert Taylor:  
-I wouldn't have been able to even. Oh, you mean in just the actual?
+I wouldn't have been able to even. Oh, you mean in just the astral?
 
 [01:23:07] Art Bell:  
 No no no. Let me put it this way: because you have never gone to hell doesn't mean there isn't a hell.
@@ -1948,13 +1960,13 @@ Oh yeah,
 You know,
 
 [01:34:23] Albert Taylor:  
-I was. I mean, I was
+I was. I mean, I was skeptical about it,
 
-[01:34:25] Caller 6 (Bob):  
-Skeptical,
+[01:34:27] Caller 6 (Bob):  
+Yeah.
 
-[01:34:25] Albert Taylor:  
-Skeptical about it, extremely skeptical. I matter of fact, when someone suggested that I was having out of body experiences, I told them they were nuts. I said I don't believe in that stuff, and the only thing that I had was I knew I was having this night paralysis often, and I thought, okay, well if I'm having these so called out of body experiences as you say, then it'll be easy for me to go back and find out what it is or if that's really it. I was shocked that the first time that I knew I actually tried and was thinking about this in that paralysis state, that the actual the experience that followed after the night paralysis permanently changed my life. I never in a million years would have ever believed in any of this. So I totally understand anyone, even after you hear me, even after you read my book, who's skeptical, because I think I would still be skeptical if I hadn't had the experience myself.
+[01:34:27] Albert Taylor:  
+Extremely skeptical. I matter of fact, when someone suggested that I was having out of body experiences, I told them they were nuts. I said I don't believe in that stuff, and the only thing that I had was I knew I was having this night paralysis often, and I thought, okay, well if I'm having these so called out of body experiences as you say, then it'll be easy for me to go back and find out what it is or if that's really it. I was shocked that the first time that I knew I actually tried and was thinking about this in that paralysis state, that the actual the experience that followed after the night paralysis permanently changed my life. I never in a million years would have ever believed in any of this. So I totally understand anyone, even after you hear me, even after you read my book, who's skeptical, because I think I would still be skeptical if I hadn't had the experience myself.
 
 [01:35:17] Caller 6 (Bob):  
 By the way, I've written a book, 500 pages. No one's ever read it, but me. But I've written one. I have a couple other questions. Is my soul and I know you're not an expert, but you know, to the best of your knowledge, is my soul the same thing as my spirit? What is the difference between my soul and my spirit?
@@ -2008,10 +2020,16 @@ Well, I don't look at it as having a soul when you're born. I think a soul is so
 Can your soul or your spirit manipulate physical matter in any way, shape, or form?
 
 [01:40:09] Albert Taylor:  
-I would say there are a lot of limitations to it. I would say that's more than probable, impossible.
+I would say there are a lot of limitations to it.
+
+[01:40:10] Caller 6 (Bob):  
+Like when you're in an out-of-body, can you open a door?
+
+[01:40:11] Albert Taylor:  
+I would say that's more than probable, impossible.
 
 [01:40:14] Caller 6 (Bob):  
-Impossible that you could.
+Impossible that you could do it?
 
 [01:40:15] Albert Taylor:  
 I would say it is. I have. I haven't been. It's very difficult to run tests on an individual soul and have it do stuff for us. But I would think because one thing that kind of interests me is, do you remember the great Kreskin, Art?
@@ -2236,7 +2254,13 @@ Okay. I'm glad I got through. I've been listening to the show, and I've been lis
 The problem that I have, caller, with what I think you believe is that you believe in a fearful, vengeful God. In other words, that if you do something wrong, I don't know, break one of the commandments, whatever, you're going down to the fiery pit, and God is going to cast you out.
 
 [01:54:32] Caller 8:  
-Well, no, it's not. It's not. It. Well, that's what getting saved or born again means. You accept. You know, a lot of people don't believe Jesus walked the earth, or you know, stuff like that. You know, what I would say to somebody is, I wasn't here when the dinosaurs walked the earth. You know what I mean? It's kind of like that. I believe that one must be born to get saved. God is a forgiving God, and when you turn your life over to Him, yeah. I mean, it's been.
+Well, no, it's not. It's not. It. Well, that's what getting saved or born again means. You accept. You know, a lot of people don't believe Jesus walked the earth, or you know, stuff like that. You know, what I would say to somebody is, I wasn't here when the dinosaurs walked the earth. You know what I mean? It's kind of like that. I believe that one must be born to get saved. God is a forgiving God, and when you turn your life over to Him-
+
+[01:54:56] Art Bell:  
+Yep.
+
+[01:54:56] Caller 8:  
+I mean, it's been such-
 
 [01:54:57] Art Bell:  
 I know we're very familiar with all of this. Thank you.

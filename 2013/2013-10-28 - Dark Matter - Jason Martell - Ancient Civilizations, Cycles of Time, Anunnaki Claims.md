@@ -129,7 +129,7 @@ Yes. Uh huh. Okay. So, what is your theory? Was life in what way was life seeded
 Well, my best guess, you know, really, is that we seem to be in some type of a large cycle that is creating life here on Earth to evolve to a certain state and then drop out of this evolutionary state and kind of forget everything. So, you know, when we speak of life in general, that's kind of a broader topic that I'll bypass for tonight and go right to the human evolution, if you don't mind.
 
 [00:29:49] Art Bell:  
-Not-
+That's fine.
 
 [00:29:50] Jason Martell:  
 And you know, this is a really interesting topic, Art, because this is what led me to my research. Is I wanted to figure out where do we come from? Who is the oldest culture that has led up to us, and that led me into the Sumerian culture and Planet X and the Anunnaki, which is a good topic for us to touch on. But you know, from a higher level, still, I started to realize that there seems to be a larger cycle of time that all the ancients were aware of, and we know of it. We just don't understand it. We hear things called the Golden Age or the Dark Ages, or why there's the division of the heavens into 12 parts into these zodiacal symbols. Well, it seems that the ancients were aware of some knowledge and used a system of time based on astronomical movements, which is just now starting to come into our comprehension in modern times.
@@ -330,13 +330,13 @@ Well, you know, confirm is again-it's a hypothesis, and there's evidence there t
 I'm using your word.
 
 [00:51:53] Jason Martell:  
-Yeah, yeah. When we look at the evidence and things that we've pulled out of the Sumerian descriptions of their tales, we have very clear descriptions of them creating us in their image and after their likeness, just like the Bible says. But in some of these Sumerian texts, it's a lot more elongated. There is a text specifically talking about how the Adam was created, and it wasn't Adam as in that's your name,
+Yeah, yeah. When we look at the evidence and things that we've pulled out of the Sumerian descriptions of their tales, we have very clear descriptions of them creating us in their image and after their likeness, just like the Bible says. But in some of these Sumerian texts, it's a lot more elongated. There is a text specifically talking about how the Adam was created, and it wasn't Adam as in that's your name, Adamu.
 
 [00:52:23] Art Bell:  
-Adamu, the Adam.
+The Adam.
 
 [00:52:25] Jason Martell:  
-Correct. The word Adamu is a plural in Hebrew for worker. So the Sumerian texts actually explain that one of these gods that came here, they called them Anunnaki, and that's a term used throughout the Sumerian texts to refer to their gods Anunnaki. That just simply means those who from heaven come to earth. One of their texts explains how a very specific Anunnaki, she was a chief medical officer. Her name was Ninhursag, and she actually created the first working Adam. There were two or three versions that didn't function, where the arm in one didn't work, another the kidney didn't function, and they actually have cylinder seal descriptions, little pictograms, little scenes that go along with these texts, and you see her holding up a small being, and she's saying, "I've done it." In the background, what appear to be tubes and vases on a shelf. Could this be a primitive representation of an in vitro fertilization? I don't know.
+The Adam, correct. The word Adamu is a plural in Hebrew for worker. So the Sumerian texts actually explain that one of these gods that came here, they called them Anunnaki, and that's a term used throughout the Sumerian texts to refer to their gods Anunnaki. That just simply means those who from heaven come to earth. One of their texts explains how a very specific Anunnaki, she was a chief medical officer. Her name was Ninhursag, and she actually created the first working Adam. There were two or three versions that didn't function, where the arm in one didn't work, another the kidney didn't function, and they actually have cylinder seal descriptions, little pictograms, little scenes that go along with these texts, and you see her holding up a small being, and she's saying, "I've done it." In the background, what appear to be tubes and vases on a shelf. Could this be a primitive representation of an in vitro fertilization? I don't know.
 
 [00:53:29] Art Bell:  
 Was there a pictorial of her?
@@ -786,7 +786,13 @@ It's kind of like thinking of a pool table with all the balls on the table scatt
 Kind of whiz by it, right? And so, you know, there's been this model being calculated for quite a while now that shows, you know, there's probably something out there that's affected our orbit of the planets in the past. And now, as we look into this extrasolar, a Planet X, is there another large body within our system? What do we do? We go ahead and demote Pluto to not being a planet. I don't agree with that, but you know, it is an interesting thought that we are now using extremely advanced telescopes. We have one out there now called the Spitzer Telescope. Actually, I think it was originally called SIRTF and they renamed it the Spitzer. So either one of those names would bring it up. SIRTF or Spitzer. If you Google it, this telescope is amazing. It's sitting out in space and it's able to temperature regulate itself, where it sits at a temperature just below freezing. And other telescopes that we have out there, like Hubble and the IRAS, R I R A S, excuse me. Most of these other telescopes are not able to penetrate these large dust clouds where, when we start to look really deep into space, there are certain areas where there's these you know dark cloudy masses and we can't see through them. However, these new telescopes, like the Spitzer, are completely infrared, so they're able to calibrate themselves to the temperature of this dust cloud and just penetrate right through it using infrared, essentially a heat signature. So we're starting to get detail and see all these new suns and different solar systems, and there is a large likelihood, Art, that we will actually identify a rogue planet that fits the Nibiru model within the next 10 years. That's actually viewable and trackable within our solar system. At that point, then it becomes a little more interesting to go, hmm, well, you're saying that there's this planet four to eight times the size of Earth, and we're tracking its orbit, and it's going to come into the inner part of the solar system or be near us in 200 years. Interesting. We should keep an eye on it.
 
 [01:45:51] Art Bell:  
-Keep an eye on it, Jason. That would be an ELE event, probably. If it got close, if it got close, an ELE. An ELE. It's definitely an ELE. I mean, I don't know if it'd be another great flood, or if a hunk of the planet would break off, or we'd assume a new orbit that ended up changing the temperature on Earth by about 100 degrees. Something awful like that is definitely possible.
+Keep an eye on it, Jason. That would be an ELE event, probably. If it got close, if it got close.
+
+[01:45:58] Jason Martell:  
+An ELE.
+
+[01:45:59] Art Bell:  
+An ELE. It's definitely an ELE. I mean, I don't know if it'd be another great flood, or if a hunk of the planet would break off, or we'd assume a new orbit that ended up changing the temperature on Earth by about 100 degrees. Something awful like that is definitely possible.
 
 [01:46:18] Jason Martell:  
 It is a possibility, but you know, there's really nothing that anyone can do at that level. If something's going to, if there's going to be an ELE event like Deep Impact, what am I going to do to worry about it, or even you know, research something like that? If it's going to happen, it's going to happen. Where I find it interesting, Art, is the fact that you know there seems to be another angle to the just the catastrophe side.
@@ -840,7 +846,7 @@ You actually have something called a Sumerian rocket, don't you?
 Well, I not myself, but yes, there's an actual term called a shem, and the Sumerian descriptions explain how the gods, the Anunnaki, had these large ships where they somehow a small piece called the shem would detach and come down to Earth. That's how the gods descended to Earth. Was on this shem, and it looks just like a rocket capsule, just like what we would do today in a return capsule coming back to Earth. The little triangular-shaped tip, and it wasn't just the Sumerians. Now, if it was just them, it'd be like, well, that's coincidental. But various other cultures, even in India, the Buddha would be ascending or descending in something called a stupa, which again looks like this triangular shaped kind of a pod. So yeah, it's a really interesting paradox there, Art, that a lot of the mislabeled pieces of evidence have either been put on a shelf and called something inappropriate, where it's not, you know, it's an insect instead of a plane, or they're just not able to classify what it is.
 
 [01:56:54] Art Bell:  
-Jason, don't if what you say is true, if these cycles come back again and again and again, again, wouldn't you think that we better get our space program going again quickly?
+Jason, don't- if what you say is true, if these cycles come back again and again and again, wouldn't you think that we better get our space program going again quickly?
 
 [01:57:08] Jason Martell:  
 I do, I do, but for various reasons, you know, I think the threat of us having to leave the planet because of some catastrophe is less likely. I think the idea that, as we were mentioning before the break, there's a galactic community. I think I'd be much more interested in being able to interact with beings that are not from Earth. Let me give you an example. You know, I love my pets, and they rely on me for everything. I feed them, I give them you know their house, and I give them love, and they must look at me in such awe. I'm this being that gives them everything, and I'm playing with laptops, and I Skype them, and they're like, "How does he talk to me through this thing?" Right? But they don't understand.
@@ -1007,7 +1013,7 @@ Anyway, I'm finding your show so interesting tonight.
 Thank you.
 
 [02:13:58] Caller 1 (Margie):  
-I was wondering. I read like the Torah or the Five Books of Moses, and a lot of things in that talk of the Nephilim and that the Anakites are part of the Nephilim, and they ate supposedly, as it says, and all the people they saw were of great size, and we look like grasshoppers to ourselves, and so we must have looked to them. But also, one of the things when they had sent scouts ahead when they were out in the desert, twelve tribes, the country that we traversed and scouted is one that devours its settlers. So you know, even in the Torah, or I don't know if that's even mentioned in the Old Testament. I was lucky enough to speak with a savant who was able to tell me, and so point blank, that the record number of things that were repeated in the Bible, blood was 447 times, chosen was 123, and the word "seed" was 280. It's just interesting that there's so many little clues, and I'm wondering whether the Nephilim would be coming in on the Nibiru or.
+I was wondering. I read like the Torah or the Five Books of Moses, and a lot of things in that talk of the Nephilim and that the Anakites are part of the Nephilim, and they ate supposedly, as it says, and all the people they saw were of great size, and we look like grasshoppers to ourselves, and so we must have looked to them. But also, one of the things when they had sent scouts ahead when they were out in the desert, twelve tribes, the country that we traversed and scouted is one that devours its settlers. So you know, even in the Torah, or I don't know if that's even mentioned in the Old Testament. I was lucky enough to speak with a savant who was able to tell me, and so point blank, that the record number of things that were repeated in the Bible, blood was 447 times, chosen was 123, and the word "seed" was 280. It's just interesting that there's so many little clues, and I'm wondering whether the Nephilim would be coming in on the Nibiru or Elenin.
 
 [02:15:11] Art Bell:  
 All right, that's certainly a fair question. We'll take that, Jason.
@@ -1136,8 +1142,17 @@ Why do you think it's shortening because of the expansion?
 [02:25:29] Caller 4 (David):  
 Well, you had that notion yourself with the quickening. We seem to see that we're advancing towards another ice age pretty quick, and we just got out of the last one, and that hadn't happened before. So I'm just suspecting.
 
-[02:25:45] Jason Martell:  
-Well, one, oh, sir, please continue.
+[02:25:46] Art Bell:  
+Mm-hmm.
+
+[02:25:47] Jason Martell:  
+Well, one-
+
+[02:25:48] Caller 4 (David):  
+But-
+
+[02:25:49] Jason Martell:  
+Oh, sir, please continue.
 
 [02:25:52] Caller 4 (David):  
 No, actually, I'd like to have your opinion on.
@@ -1206,7 +1221,19 @@ Well, okay, it has to do with slavery. Okay, speaking of chromosomes, because no
 Well, I actually love the caller's comment and question, and answer it this way. There's an excellent 12-hour mini-series by Steven Spielberg called Taken, and it shows the involvement and even Art's obviously a playoff in there with driving around in his trailer with the genetic little girl, which I'm sure you're familiar with. But Taken is an excellent series that shows these lineages, you know, the lineage track through an abduction channel, and who knows? But I mean, I think something like Taken is an excellent documentary that sheds light into that type of a question. Because
 
 [02:30:54] Art Bell:  
-Well, I mean, to be fair, it wasn't a documentary; it was actually fiction, right?
+Well, I mean,
+
+[02:30:55] Jason Martell:  
+Yeah, some-
+
+[02:30:56] Art Bell:  
+to be fair,
+
+[02:30:56] Jason Martell:  
+Okay.
+
+[02:30:56] Art Bell:  
+it wasn't a documentary; it was actually fiction, right?
 
 [02:30:59] Jason Martell:  
 You're right. Right. I shouldn't use I. I use the word documentary loosely because they used tangible references like you.
@@ -1812,10 +1839,16 @@ All right. We'll have to hold it there, I'm afraid. Jason, we are absolutely out
 I totally understand.
 
 [03:08:59] Art Bell:  
-It's gone. I want to thank you for being here. Do you have any place you want to refer anybody to? I noticed you haven't written a book yet, so you haven't been.
+It's gone. I want to thank you for being here. Do you have any place you want to refer anybody to? I noticed you haven't written a book yet, so you haven't been s- Go ahead.
 
 [03:09:09] Jason Martell:  
-I do have a book. It's called Knowledge Apocalypse. It's available on Amazon. Knowledge Apocalypse. My final note would just be that it was an honor to be on your show, and I hope to be back when I fill you in on expeditions we're doing in twenty four two, twenty four two. Jeez, 2014. Teen, my God, I can't say that number.
+I do have a book. It's called Knowledge Apocalypse.
+
+[03:09:12] Art Bell:  
+Ah.
+
+[03:09:12] Jason Martell:  
+It's available on Amazon. Knowledge Apocalypse. My final note would just be that it was an honor to be on your show, and I hope to be back when I fill you in on expeditions we're doing in twenty four two, twenty four two. Jeez, 2014. Teen, my God, I can't say that number.
 
 [03:09:27] Art Bell:  
 It's a long show.

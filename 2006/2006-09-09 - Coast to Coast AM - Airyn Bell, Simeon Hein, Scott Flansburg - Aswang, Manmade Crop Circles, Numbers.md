@@ -360,7 +360,19 @@ Hey, Art. This is Doc.
 Yes, Doc.
 
 [00:31:29] Caller 5 (Doc):  
-I'm a long haul trucker on 65 heading into Indianapolis. Got a question for you: I've had three different experiences over a 10-year period of seeing three different ghosts. Two of the three, in no uncertain terms, when they appeared, and they actually knew that I could see them, they got this went bug-eyed with their mouth flying open as if I had scared them, or as if they had committed some horrible, broken some rule. You see what I'm saying? And then they were instantly.
+I'm a long haul trucker on 65 heading into Indianapolis. Got a question for you: I've had three different experiences over a 10-year period of seeing three different ghosts. Two of the three, in no uncertain terms, when they appeared, and they actually knew that I could see them, they got this went bug-eyed with their mouth flying open as if I had scared them,
+
+[00:31:59] Art Bell:  
+Mm-hmm.
+
+[00:31:59] Caller 5 (Doc):  
+or as if they had committed some horrible, broken some rule. You see what I'm saying?
+
+[00:32:06] Art Bell:  
+Mm-hmm. I know -
+
+[00:32:06] Caller 5 (Doc):  
+And then they were instantly -
 
 [00:32:08] Art Bell:  
 Yeah, I know. Listen, I know exactly what you're saying, and the same thing applies to - and probably applies to both ghosts, or whether you want to call them ghosts, or you want to call them shadow people, or whatever they are. In those instances where listeners have described roughly what this man just did, that there was sort of shock on both sides. There would appear to be, and this again has been the topic of the last couple of weeks. There appears to be a lowering or a lifting, if you will, of the veil between this dimension and some other dimension. And I use these terms loosely. I don't know that it's a dimensional anything that we're seeing shift and change, and we're beginning to get glimpses of things that we have never seen before. And I have no idea what these things are, but as this gentleman pointed out, many times when they see us, they appear to be as shocked as we are when we see them. On the international line. You are on the air. Hi.
@@ -429,7 +441,13 @@ No, I was not. I was not. I was telling you I was aware of the- Hello, sir. You'
 You don't want to talk about the issues, but you want to talk about flying saucers. I understand.
 
 [00:37:11] Art Bell:  
-He hung up. See, I was giving him a perfect opportunity to speak, but he just hung up. You all heard it. That's an attempt to make me look rude. Well, I didn't hang up, sir. You hung up. I was simply saying I was aware of the bombing. Now, the bombing by the FBI. I was simply going to make the distinction that no, I certainly wasn't aware that the FBI did it. Well, sorry, Bud, that one didn't work. A wild card line. You're on the air. Hello. Hello. Hello.
+He hung up. See, I was giving him a perfect opportunity to speak, but he just hung up. You all heard it. That's an attempt to make me look rude. Well, I didn't hang up, sir. You hung up. I was simply saying I was aware of the bombing. Now, the bombing by the FBI. I was simply going to make the distinction that no, I certainly wasn't aware that the FBI did it. Well, sorry, Bud, that one didn't work. A wild card line. You're on the air. Hello.
+
+[00:37:46] Caller 8 (Deborah):  
+Hello?
+
+[00:37:46] Art Bell:  
+Hello, w- Hello?
 
 [00:37:47] Caller 8 (Deborah):  
 Hello. This is Deborah from Festus, Missouri.
@@ -611,7 +629,13 @@ Yeah, and it's really -
 Is that what you're saying? We've been off by one, that actually zero is a digit?
 
 [00:58:57] Scott Flansburg:  
-It's the digit, and you know, look at Roman numerals, Art. The last number system that was popular on the Earth before this system that came out of India was the Roman numerals, and they used letters for numbers, and the first six letters of the Roman numeral system are I, V, X, L, C, D, which is 1, 5, 10, 50, 100, and 500. And if you met me a couple thousand years ago as a human calculator, you'd have thrown letters at me, not numbers. And it's not possible for the human mind to calculate with letters translating to numbers. And if you add up the first six letters of the Roman numeral system, it adds up exactly to 6, 6, 6.
+It's the digit, and you know, look at Roman numerals, Art.
+
+[00:59:00] Art Bell:  
+The digit.
+
+[00:59:01] Scott Flansburg:  
+The last number system that was popular on the Earth before this system that came out of India was the Roman numerals, and they used letters for numbers, and the first six letters of the Roman numeral system are I, V, X, L, C, D, which is 1, 5, 10, 50, 100, and 500. And if you met me a couple thousand years ago as a human calculator, you'd have thrown letters at me, not numbers. And it's not possible for the human mind to calculate with letters translating to numbers. And if you add up the first six letters of the Roman numeral system, it adds up exactly to 6, 6, 6.
 
 [00:59:42] Art Bell:  
 Oh God! All right, both of you, Scott Flansburg and Dr. Simeon Hein, hold tight. Those of you who have not yet done so, go to `coasttocoastam.com`. Not only take a look at the aswang, but definitely take a look at this crop circle. Take a look at the numbers, and we'll talk about it. A man-made crop circle dissected numerically by Scott Flansburg, and all those effects. I'm Art Bell.
@@ -1029,8 +1053,8 @@ Yeah, I'm not totally convinced by those particular studies. I mean, as Colin me
 [01:39:08] Art Bell:  
 All right, Doctor Hein, listen, we're at a break point, and I'm going to let you go. I've held you over a little bit, and because I wanted to get all of this out, you've certainly stumbled into something very serious, Doctor Hein. I don't know what, and I don't think you know what just yet, but you've stumbled into something very serious, and I want to thank you for appearing on tonight's show.
 
-[01:39:27] Simeon Hein:  
-Take care.
+[01:39:25] Simeon Hein:  
+Well, thanks very much. Take care.
 
 [01:39:27] Art Bell:  
 All right, thank you, and take care, Doctor Simeon Hein. When we come back, Scott - we'll continue with Scott Flansburg, the Human Calculator. This is incredible stuff when you think about it. From Manila in the Philippines, I'm Art Bell. Sure is. My guest is Scott Flansburg, otherwise known as the Human Calculator, the 2001 Guinness World Record fastest human calculator. As a matter of fact, his brain works in ways that we can't even really consider, and so we'll explore that a little bit with him in a moment. I'm Art Bell. This is Coast to Coast AM. Three really gigantic topics that I want to cover with Scott Flansburg. One is September 11, 2001. Another is the Mayan calendar, and a third is numerical patterns in the Bible. That's a lot to cover in one segment, but let's try it. Scott, why did they pick September 11, 2001?
@@ -1285,7 +1309,13 @@ Hi.
 I have two questions. First of all, and I don't want to come across as skeptical because I love numerology and I'm fascinated by everything that your guest is saying. But you know, America definitely has a predilection for pop culture and sort of over-the-top events and movies, and I couldn't help but notice a couple of years after 9/11, there was a documentary on the making of The Towering Inferno, and my jaw dropped when the revelation was made that that movie was completed on September 11th, 1974. Well, and I'm wondering if that isn't the taking the lead from Contact, my favorite movie, and Occam's Razor: the simplest explanation is sometimes the best. Maybe that was the inspiration.
 
 [02:05:44] Scott Flansburg:  
-It could be. I'd never, I did not hear that until you just said that. I never knew that. And Contact is a great movie, and it's you know the first contact from these ETs is numbers. If you remember the movie, they do the prime numbers, and so I really that's why I feel that numbers are so such a powerful language.
+It could be. I'd never, I did not hear that until you just said that. I never knew that. And Contact is a great movie, and it's you know the first contact from these ETs is numbers. If you remember the movie,
+
+[02:05:59] Caller 11:  
+Yes.
+
+[02:05:59] Scott Flansburg:  
+they do the prime numbers, and so I really that's why I feel that numbers are so such a powerful language.
 
 [02:06:07] Caller 11:  
 And that leads me to my second question. You had said that it might be interesting to do a Bible code search with the proper algorithm by taking a zero and placing it in front of a person's social security number, and I was wondering why that why the social security number? Why wouldn't it be perhaps more revealing if in a related way to the way that you see numerical patterns in Roman numerals if you were to take the numeric equivalents of the letters in everyone's name and do a search based on some sort of a number string, you know, based on the position of the letter in the alphabet of someone's native language, rather than a social security number?
@@ -1390,7 +1420,7 @@ Well, I studied that for a little while because the number seven is obviously a 
 But see, what you're really just saying right now, Scott, is that there are coincidences, you know, and you have to pick between what you think is a coincidence and what really has some profound numerical meaning.
 
 [02:17:53] Scott Flansburg:  
-Well, well, the human mind is a powerful tool, and you know, I just think that we can make it anything we want to. It seems like a coincidence, but it's really us just you know going off. So I'm not going to go there, Art. I'm not going to use.
+Well, well, the human mind is a powerful tool, and you know, I just think that we can make it anything we want to. It seems like a coincidence, but it's really us just you know going off. So I'm not going to go there, Art. I'm not going to use the word -
 
 [02:18:07] Art Bell:  
 All right, Scott. I won't force you there. All right, stand by. We're -

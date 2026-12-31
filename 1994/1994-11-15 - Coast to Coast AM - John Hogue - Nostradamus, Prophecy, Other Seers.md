@@ -1383,7 +1383,13 @@ Memphis.
 Memphis, Tennessee. All right.
 
 [02:04:11] Caller 9:  
-I had a question about a quatrain that Memphis is. Well, the term Memphis is in it. I don't know which Memphis, but it talks about the great Hercules, the great Mercury of Hercules. It - and it mentions the words of fleur-de-lis. The road will be greatly improved. I do not have the century and number. Yeah, but I wondered if you remembered it.
+I had a question about a quatrain that Memphis is. Well, the term Memphis is in it. I don't know which Memphis, but it talks about the great Hercules, the great Mercury of Hercules. It - and it mentions the words of fleur-de-lis. The roads will be greatly improved. I do not have the century and number.
+
+[02:04:37] John Hogue:  
+Yeah, I'd have to-
+
+[02:04:37] Caller 9:  
+But I wondered if you remembered it.
 
 [02:04:39] John Hogue:  
 Oh, not offhand. There's over 1,000 of them, but I do remember the reference to Memphis, and so far, I think it's probably one of Nostradamus's classical allusions to modern Egypt, rather than Memphis on the Mississippi,
@@ -1392,10 +1398,16 @@ Oh, not offhand. There's over 1,000 of them, but I do remember the reference to 
 Sounds like you're safe.
 
 [02:04:58] Caller 9:  
-Well,
+Well, thank you.
 
 [02:04:59] Art Bell:  
-Thank you. Thank you very much for the call. I suppose anything, any any word or city name in modern day uttered by Nostradamus is going to be a cause for worry.
+Thank you-
+
+[02:05:00] Caller 9:  
+Okay.
+
+[02:05:00] Art Bell:  
+Very much for the call. I suppose anything, any any word or city name in modern day uttered by Nostradamus is going to be a cause for worry.
 
 [02:05:12] John Hogue:  
 Yes, yes, I would say that the difficulty with Nostradamus is that he has created clearly and consciously a very obscure device, and he's done that to keep the controversy of his prophecies going for centuries. And I would say that it's worked. It's worked, and ultimately, it can be if used rightly.
@@ -2092,10 +2104,10 @@ I just I wondered if.
 I mean, I get that question a lot. Did O.J. do it? Well, I think at least my study of prophecy is focused on more matters that affect us all personally, like the movements of leaders, of political and religious changes and earth changes.
 
 [02:51:35] Art Bell:  
-Is it is it some somehow bad bad karma to use prophecy for lesser things? Well,
+Is it is it some somehow bad bad karma to use prophecy for lesser things?
 
 [02:51:45] John Hogue:  
-Well, an example. My I might be able to answer by an example. I mean, there's what often happens to great visionaries of prophets is that they sometimes when they've made truly successful and authentic predictions, there's a temptation for them to get into the gin mill of spinning out predictions by the dozen for a lot of tabloidal papers. I used to keep for years a log of the New Year's predictions for each year of the National Enquirer, just and then check to see if any of them came true. And I mean, the sequence of accuracy was just pure chance. If anything happened, it seemed very few ever were fulfilled.
+Well, an ex- well, an example might- I might be able to answer by an example. I mean, there's what often happens to great visionaries of prophets is that they sometimes when they've made truly successful and authentic predictions, there's a temptation for them to get into the gin mill of spinning out predictions by the dozen for a lot of tabloidal papers. I used to keep for years a log of the New Year's predictions for each year of the National Enquirer, just and then check to see if any of them came true. And I mean, the sequence of accuracy was just pure chance. If anything happened, it seemed very few ever were fulfilled.
 
 And one of the people who I feel is truly authentic, who's kind of fallen for that rut, is Jeane Dixon. And I mean, she definitely authentically predicted many remarkable things. But in 1988, end of '88, she made a whole bunch of predictions for '89, and almost all of them would be dreadfully wrong, except for one that was quite right. She said that the Berlin Wall would be sold as souvenirs.
 
@@ -2122,13 +2134,13 @@ Or disinterpretation. The blind believers who will just pull out anything. I mea
 But the other side of the coin of fanaticism is the blind debunker, the people who will come into the subject of Nostradamus with their conclusions already made, and then just trying to find bits and pieces here that they can cram up their own conclusions.
 
 [02:54:35] Art Bell:  
-The Phil Klass of predictions, or
+The Phil Klass of predictions.
 
 [02:54:38] John Hogue:  
-The James Randi of
+Or the James Randi of-
 
 [02:54:39] Art Bell:  
-Yes, that's right, James Randi.
+Yes, yeah, that's right, James Randi.
 
 [02:54:41] John Hogue:  
 Yeah.
@@ -2251,10 +2263,16 @@ And you told me which which of the books is it? The first one that's selling, yo
 Well, this is actually happening with both books. It's like the poor printers can't keep up with it. They- as soon as they get into the bookstores, they go. So, if you don't find it in your bookstore, the other thing you do is just order- have them. They're on the computers.
 
 [03:02:29] Art Bell:  
-You can go down to B- B. Dalton, or whatever, and or-
+You can go down to B- B. Dalton, or whatever, and-
+
+[03:02:31] John Hogue:  
+Or-
+
+[03:02:32] Art Bell:  
+They'll-
 
 [03:02:32] John Hogue:  
-Any any bookstore that has a computer access to any warehouse of books, and you can back order them. They're- you know they're rushing as fast as they can to keep them in print, to- in the bookstores, that is. But if you follow the 1-800 number, you're sure to get one on order.
+Or any bookstore that has a computer access to any warehouse of books, and you can back order them. They're- you know they're rushing as fast as they can to keep them in print, to- in the bookstores, that is. But if you follow the 1-800 number, you're sure to get one on order.
 
 [03:02:53] Art Bell:  
 All right, good. You have not seen the television program you're going to be on this Friday, correct?

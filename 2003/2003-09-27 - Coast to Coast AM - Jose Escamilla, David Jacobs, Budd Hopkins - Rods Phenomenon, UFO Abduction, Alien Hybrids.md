@@ -148,7 +148,10 @@ Right.
 [00:15:59] Jose Escamilla:  
 And there was a tank shooting shells. This tank shoots off a round. The guy sits down. This rod comes into frame from a far-off distance. It's not a bug close to the lens. It's not a camera artifact. Not a lens artifact. And there are a few things that you have to address on CCD artifacts too. But we'll go into that later. This thing flies by as slow as a bird does. It's not an insect. It's not a bird. It's a rod.
 
-[00:16:26] Jose Escamilla:  
+[00:16:24] Art Bell:  
+Mm-hmm.
+
+[00:16:24] Jose Escamilla:  
 And I mean, we have stuff. You know, we have rods coming in and out of the ocean. We've got stuff, NASA footage, of rods entering Earth.
 
 [00:16:35] Art Bell:  
@@ -215,7 +218,13 @@ I've spent all my money on putting together a public company. Next year we're go
 Well, that's pretty cool.
 
 [00:19:37] Jose Escamilla:  
-It's got to happen. I mean, this is the next step because the argument that we're having right now with these people would not happen if I would have been allowed to present my goods in the right perspective. Well, I'm not sure networks have not allowed me to.
+It's got to happen. I mean, this is the next step because the argument that we're having right now with these people would not happen if I would have been allowed to present my goods in the right perspective.
+
+[00:19:45] Art Bell:  
+Well, I'm not as sure-
+
+[00:19:45] Jose Escamilla:  
+Networks have not allowed me to.
 
 [00:19:49] Art Bell:  
 You see, I'm not as sure about that, Jose. I look at the photograph and I try to ask myself, all right, look, how? And I did before I even called you on the phone. I said, how? I understand that there can be differences at lower shutter speeds, but what I don't understand how is how the artifact can become an exact rod, an exact rod, and maybe even at higher shutter speeds.
@@ -346,26 +355,38 @@ Right.
 [00:29:55] Jose Escamilla:  
 He's been filming aviation videos, not even related to rods, and he captures some incredible rods flying past airplanes on the other side of these planes. I had some Bearcat footage that he was going to send me, and I was going to put it on the website tonight, but I haven't received it yet. But you know, the thing is, our the bottom line is: look, ground already covered, and insects can emulate rods. And like I told you, damning you know, damning evidence. But you know,
 
+[00:30:21] Art Bell:  
+Well, emulate-
+
+[00:30:21] Jose Escamilla:  
+A lot more to it than this.
+
 [00:30:22] Art Bell:  
-Well, emulate
+Emulate. Boy, these are-
 
 [00:30:23] Jose Escamilla:  
-More to it than this.
+A lot more to it.
 
-[00:30:24] Art Bell:  
-Emulate. Boy, these are right on the money. I mean, it's not like they're close. These are right on the money. The little delicate membranes.
+[00:30:23] Art Bell:  
+These are right on the money. I mean, it's not like they're close. These are right on the money. The little delicate membranes.
 
-[00:30:29] Jose Escamilla:  
-We have in high shutter setting doing the same thing. So what do we have here?
+[00:30:28] Jose Escamilla:  
+And then we have them in high shutter setting doing the same thing. So what do we have here?
 
 [00:30:33] Art Bell:  
 Well,
 
 [00:30:33] Jose Escamilla:  
-And we have footage of rods in high shutter settings with insects and dragonflies and birds. So what are we dealing with here? So you know, if it's a camera CCD artifact, then you know Sony and a lot of other camera people have to recall their cameras because there's a defect. They're not giving us true.
+And we have footage of rods in high shutter settings with insects and dragonflies and birds. So what are we dealing with here? So you know, if it's a camera CCD artifact, then you know Sony and a lot of other camera people have to recall their cameras because there's a defect. They're not giving us true optics.
 
-[00:30:50] Art Bell:  
-Well, I'm not sure. This is something that bothers the average person taking you know pictures of a family picnic. So I'm.
+[00:30:49] Art Bell:  
+Well, I'm not sure-
+
+[00:30:50] Jose Escamilla:  
+And I don't believe that.
+
+[00:30:51] Art Bell:  
+This is something that bothers the average person taking you know pictures of a family picnic. So I'm.
 
 [00:30:56] Jose Escamilla:  
 But that's why I told people don't shoot it normal or auto setting because you're going to get the wrong thing. Shoot it the highest shutter setting. Get your manual out. I mean, I've drilled it over and over again, and believe me, rods become rods, insects become insects, birds become birds.
@@ -989,7 +1010,7 @@ But the point is this: now, supposing this happens to you when you're a nine-yea
 I'd have said yes.
 
 [01:44:02] David Jacobs:  
-Right, and a lot of this kind of effect comes out in people saying, you know, I've known aliens all my life, and and they're just wonderful, and I just love them, and they love
+Right, and a lot of this kind of effect comes out in people saying, you know, I've known aliens all my life, and and they're just wonderful, and I just love them, and they love me.
 
 [01:44:14] Art Bell:  
 You're right, you're absolutely right. I've had more of those than I can tell you about, and they seem so totally far out. And I've had women on the program talking about-I swear to you-sex with aliens and real serious about it.
@@ -1537,8 +1558,14 @@ Yes.
 [02:33:48] Caller 1 (Peggy):  
 And about it was like about four or five of them. They came and took me away.
 
-[02:33:54] Art Bell:  
-Do you remember? Do you remember in what manner they came and what manner you left? In other words, how did physically occur?
+[02:33:56] Art Bell:  
+Do you remem-
+
+[02:33:57] Caller 1 (Peggy):  
+And I remember just-
+
+[02:33:57] Art Bell:  
+Do you remember in what manner they came and what manner you left? In other words, how did physically occur?
 
 [02:34:01] Caller 1 (Peggy):  
 They came and picked me up and carried me off like you know a gang of them came and picked me carried me off and then I don't remember anything after that. The next thing I remember is being brought back by the same group and put back into bed the same way I was.
@@ -1862,13 +1889,19 @@ Well, it's sort of like Paul having a thorn in his side, and if you read the New
 Yes.
 
 [02:45:43] Caller 2 (Mary):  
-And he just goes on with his life, spreading the good news.
+And he just goes on with his life,
 
 [02:45:49] Art Bell:  
-So
+So-
 
-[02:45:50] Caller 2 (Mary):  
-It so I feel like I've been chosen. I feel like I've been chosen to bring out what's going on, just like you've been chosen, Art, and just like Budd Hopkins and Whitley Strieber, and all of us have been chosen to be the messengers of what's going on. So
+[02:45:49] Caller 2 (Mary):  
+Spreading the good news.
+
+[02:45:52] Art Bell:  
+So it-
+
+[02:45:52] Caller 2 (Mary):  
+So I feel like I've been chosen. I feel like I've been chosen to bring out what's going on, just like you've been chosen, Art, and just like Budd Hopkins and Whitley Strieber, and all of us have been chosen to be the messengers of what's going on. So
 
 [02:46:07] Art Bell:  
 Well, all right, let me try you out. Let's try you out on this one then, if you really feel that way. David Jacobs is fairly alone in thinking that this might not be so good for us, you know, as in humanity, that the plans and the objectives they have for us and for human the human race might not be so good. What do you think?

@@ -250,7 +250,13 @@ The press conference itself was so bad.
 Yeah.
 
 [00:21:59] Art Bell:  
-That it's like it was intended to cause people to go, "What a bunch of clowns!" It's true. Right. In fact, it had an amplifying effect. It absolutely did. No, no question about it. And so then there are a lot of people who believe that there's a consortium within or outside of the government that keeps information from even the very highest levels, the president, perhaps some presidents, for example, even the current president. You think that could be true?
+That it's like it was intended to cause people to go, "What a bunch of clowns!" It's true.
+
+[00:22:06] Chris Carter:  
+Right. In fact, it had an amplifying effect.
+
+[00:22:08] Art Bell:  
+It absolutely did. No, no question about it. And so then there are a lot of people who believe that there's a consortium within or outside of the government that keeps information from even the very highest levels, the president, perhaps some presidents, for example, even the current president. You think that could be true?
 
 [00:22:34] Chris Carter:  
 I don't know. I mean, I have so little faith in people's ability to keep a secret, to execute anything flawlessly. I believe in conspiracies, but I have a sort of sneaking suspicion that conspiracies are impossible because of human nature.
@@ -1111,7 +1117,10 @@ So that's synchronicity for you. And so now it's ticking, right?
 Yes, it is.
 
 [01:27:12] Uri Geller:  
-You've got to be honest. You know, you've got to think now.
+Good. You've got a fixed watch. You know, you've got a fixed watch now.
+
+[01:27:12] Caller 2 (Rick):  
+Now, now to be honest with you, it began to tick, and-
 
 [01:27:15] Art Bell:  
 Wait a minute, sir. Hold it. One at a time. One at a time. Caller.
@@ -1453,10 +1462,16 @@ Yes, but I didn't ask you. Would you? I said, could you?
 Yes. Oh, yeah, yeah. If I get on television, and you know, I know that I have 15 or 20 or 30 million viewers. I mean, some of my performances are watched by 48 million people. I just came back from Japan. Tens and tens of millions of people watched me. Obviously, it's the same thing like you and your listeners did to the rain. You unite millions of minds together, and when that a huge surge of energy materializes, and that power can influence votes. Of course, it can be done.
 
 [01:45:13] Art Bell:  
-Chris, that power-should we be using it? Do you believe that we should be using it for environmental reasons? For
+Uri, that power-should we be using it? Do you believe that we should be using it for environmental reasons? For
 
 [01:45:26] Uri Geller:  
-Absolutely, yes. Yes, I am very concerned about, you know, the destroying of planet Earth.
+Absolutely.
+
+[01:45:27] Art Bell:  
+Yes.
+
+[01:45:27] Uri Geller:  
+Yes, I am very concerned about, you know, the destroying of planet Earth.
 
 [01:45:35] Art Bell:  
 So am I.
@@ -1567,10 +1582,10 @@ Did you really?
 Yeah, as an honor, you know. And my passport is number one. No one ever got a Mexican passport without being born in Mexico. I would rather give that passport back to them and get some royalties.
 
 [01:52:54] Art Bell:  
-I was going to say,
+I was going to say, yes.
 
 [01:52:55] Uri Geller:  
-Yes, out of the oil coming out of the sea there, but again, I knew when I had enough. I want to be with my family today. I live in a small village with my wife and my children and my friends.
+Out of the oil coming out of the sea there, but again, I knew when I had enough. I want to be with my family today. I live in a small village with my wife and my children and my friends.
 
 [01:53:11] Art Bell:  
 I understand.
@@ -1726,7 +1741,7 @@ Insects, and that was torn from the outside. The glass on the table was on the f
 They're not really different things, though, are they?
 
 [02:05:52] Uri Geller:  
-But they happened. Are this thing occurred to me? What am I going to hide it? Am I going to avoid talking about it because other people will make fun out of me.
+But they happened, Art. This thing occurred to me. What am I going to hide it? Am I going to avoid talking about it because other people will make fun out of me.
 
 [02:06:03] Art Bell:  
 No, and I think this all this power and all these things we're talking about come from one single source, whatever that is.
@@ -2032,7 +2047,13 @@ That are aimed at cities. As we speak, we mentioned it in the beginning of the p
 We did India, Pakistan, just test.
 
 [02:22:46] Uri Geller:  
-Let's talk about here, home. There are silos that are loaded with nuclear weapons. Absolutely, there are submarines underwater with nuclear weapons. There are airplanes with nuclear weapons in Siberia. There are moving trucks with nuclear weapons,
+Let's talk about here, home. There are silos that are loaded with nuclear weapons.
+
+[02:22:53] Art Bell:  
+Absolutely.
+
+[02:22:53] Uri Geller:  
+There are submarines underwater with nuclear weapons. There are airplanes with nuclear weapons in Siberia. There are moving trucks with nuclear weapons,
 
 [02:23:02] Art Bell:  
 All waiting to be used.
@@ -2296,7 +2317,13 @@ Right.
 And it's interesting how many years ago.
 
 [02:33:41] Art Bell:  
-Uri! Yeah, we're out of time.
+Uri!
+
+[02:33:41] Uri Geller:  
+Yeah.
+
+[02:33:41] Art Bell:  
+We're out of time.
 
 [02:33:42] Uri Geller:  
 Okay, I love you.

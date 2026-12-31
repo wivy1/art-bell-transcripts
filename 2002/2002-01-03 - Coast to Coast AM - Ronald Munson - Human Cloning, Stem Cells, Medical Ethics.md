@@ -56,10 +56,16 @@ But the music, you could do completely. You could make that complete stereo if y
 No, what you're talking about is compromise.
 
 [00:15:39] Caller 1 (Larry):  
-Well, and I say,
+Well-
 
 [00:15:40] Art Bell:  
-Phooey on compromise. In television, I want full stereo.
+And I say phooey on compromise.
+
+[00:15:41] Caller 1 (Larry):  
+In television-
+
+[00:15:42] Art Bell:  
+I want full stereo.
 
 [00:15:43] Caller 1 (Larry):  
 In television, they cheat because, especially in television, they don't allow you know total right and left separation too much.
@@ -68,7 +74,13 @@ In television, they cheat because, especially in television, they don't allow yo
 Well, but I don't give a damn about television. I more or less hate television. I don't want anything to do with it. Why? I want to be in stereo. The more I think about it, the more I know I want to be in stereo.
 
 [00:16:00] Caller 1 (Larry):  
-I heard you on an FM station in Atlanta, and that's when I decided three years ago. But that bumper music, you definitely need it to be in stereo. There you are. There you are. You see, you need to be.
+I heard you on an FM station in Atlanta, and that's when I decided three years ago. But that bumper music, you definitely need it to be in stereo.
+
+[00:16:08] Art Bell:  
+There you are. There you are. You see?
+
+[00:16:09] Caller 1 (Larry):  
+I think you need to be.
 
 [00:16:10] Art Bell:  
 All right. I appreciate the comments. Thank you very much. But no compromises here. You know, if they can't, if I happen to be, if I were in stereo, and somebody is too lazy to hook up two channels, and too bad. When they realize they're hearing half a debate, then they can go damn well hook up the other channel. East of the Rockies, you're on the air. Hello.
@@ -158,10 +170,10 @@ Well, that's another thing. You know, we've been lucky for the last two years, m
 And the beach.
 
 [00:18:34] Caller 2:  
-The beach is literally about a mile and a half away from my house, and it's all national park land, so it's completely protected and pristine.
+The beach is literally about a mile and a half away from my house, and it's all national park land, so it's completely protected and pristine, and-
 
 [00:18:42] Art Bell:  
-And how expensive Virgin Islands expensive? For example, as expensive as Hawaii to live in?
+Yes. Are the Virgin Islands expensive? For example, as expensive as Hawaii to live in?
 
 [00:18:52] Caller 2:  
 I, you know, I was in Hawaii a few years ago, and that's a beautiful place too. I would say comparable. I mean, St. John, for example, you're looking if you like if you wanted to rent a house for a year and you wanted to get something that was relatively nice. You're looking at you know, $2,000 a month, you know, and that's really not and that's really not going to get you. You know, that's really not going to get you the top of the line. But somebody like you, Art, you could just buy the whole island.
@@ -818,7 +830,13 @@ More than.
 It is like a pile of building material.
 
 [00:56:42] Art Bell:  
-Okay, so that's more descriptive of DNA. And this right. This would be the actual materials that the DNA instructs.
+Okay, so that's more descriptive of DNA. And this-
+
+[00:56:46] Ronald Munson:  
+That's right.
+
+[00:56:47] Art Bell:  
+This would be the actual materials that the DNA instructs.
 
 [00:56:51] Ronald Munson:  
 That's right.
@@ -881,7 +899,7 @@ Once you've got the wire, there's a limited number of things that you can do wit
 Right.
 
 [00:59:03] Ronald Munson:  
-But if you take the step back in this analogy, the steel, the unformed steel of the stem cells, and the wire or the adult stem cells,
+But if you take the step back in this analogy, the steel, the unformed steel are the stem cells, and the wire are the adult stem cells,
 
 [00:59:14] Art Bell:  
 It's what it becomes.
@@ -2015,7 +2033,7 @@ All right, Professor, hold it right there. To some degree, I'm playing devil's a
 Subject is cloning and stem cells, and where all of this science is going and what we're doing with it and what we might do with it and what we shouldn't do with it. It's absolutely fascinating stuff. We'll get right back to it, and it is a wonderful world, isn't it?
 
 [02:34:33] Art Bell:  
-Night, as always, is open lines, and I'm as always open to suggestions of any special line that you think would be particularly interesting, informative, and/or entertaining to do. And we have ever so many possibilities. So if you would like to suggest one, as always, you are welcome to do it. I have a couple of thoughts, which I'm not sure I should carry through with, but I will accept suggestions by email at `artbell@mindspring.com`. That's `artbell@mindspring.com` or `artbell@aol.com`. Professor Ronald Munson's book is "Raising the Dead: Social and Ethical Issues in Organ Transplantation." And if your interest has been piqued tonight with all of this, and I can't imagine it has not, then you surely might want to read this book. You can get it at `Amazon.com`. "Raising the Dead." Interesting title. Did you pick the title, Professor, or did your publisher?
+Tomorrow night, as always, is open lines, and I'm as always open to suggestions of any special line that you think would be particularly interesting, informative, and/or entertaining to do. And we have ever so many possibilities. So if you would like to suggest one, as always, you are welcome to do it. I have a couple of thoughts, which I'm not sure I should carry through with, but I will accept suggestions by email at `artbell@mindspring.com`. That's `artbell@mindspring.com` or `artbell@aol.com`. Professor Ronald Munson's book is "Raising the Dead: Social and Ethical Issues in Organ Transplantation." And if your interest has been piqued tonight with all of this, and I can't imagine it has not, then you surely might want to read this book. You can get it at `Amazon.com`. "Raising the Dead." Interesting title. Did you pick the title, Professor, or did your publisher?
 
 [02:35:46] Ronald Munson:  
 I picked the title.
@@ -2378,10 +2396,10 @@ Yes. Okay.
 I'm sorry.
 
 [02:53:03] Art Bell:  
-Okay, now that you do know who we mean, then this sort of thing must really scare the hell out of you. I mean, does?
+Okay, now that you do know who we mean, then this sort of thing must really scare the hell out of you. I mean-
 
 [02:53:11] Ronald Munson:  
-I mean, can you imagine a more unlikely group of people to set out to clone? I mean, this is everyone's nightmare, and I think that they represent the and play into the hands of every critic of cloning and stem cell technology.
+It does. I mean, can you imagine a more unlikely group of people to set out to clone? I mean, this is everyone's nightmare, and I think that they represent the and play into the hands of every critic of cloning and stem cell technology.
 
 [02:53:27] Art Bell:  
 Yeah, Professor, this is awful. Listen, I'm going to have you back.

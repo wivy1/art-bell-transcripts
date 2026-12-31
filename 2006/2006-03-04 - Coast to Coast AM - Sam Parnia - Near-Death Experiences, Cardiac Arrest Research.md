@@ -64,6 +64,9 @@ Not more than 150 feet above my head. Now, could it have been a stealth balloon?
 [00:16:25] Caller 1 (Mike):  
 Well, you see, the more of those things you see flying around, then then the less likely you are to be, what's the word? Surprised by an actual accidental sighting of a genuine top secret aircraft.
 
+[00:16:45] Art Bell:  
+Hmm. Well-
+
 [00:16:46] Caller 1 (Mike):  
 What do you think?
 
@@ -374,7 +377,7 @@ Well, then tell me-
 Yes.
 
 [00:29:47] Art Bell:  
-What what it is you're doing here. What is your mission? Why are you here? And how are we doing?
+What it is you're doing here. What is your mission? Why are you here? And how are we doing?
 
 [00:29:54] Caller 5 (Commander Ashtar):  
 Thank you for asking.
@@ -997,6 +1000,9 @@ It challenges everything I believe, and therefore I'm going to put it up on the 
 [01:14:51] Sam Parnia:  
 Absolutely.
 
+[01:14:53] Art Bell:  
+That's-
+
 [01:14:55] Sam Parnia:  
 That's the easy way out.
 
@@ -1277,10 +1283,10 @@ Aha. Oh, isn't that something? The love part of the brain.
 Any part, any sensation that we have, any experience that we have.
 
 [01:44:43] Art Bell:  
-We can identify where it is stimulated and sort of reproduce it
+We can identify where it is stimulated and sort of reproduce it artificially.
 
 [01:44:47] Sam Parnia:  
-Artificially. Reproduce it artificially.
+Reproduce it artificially.
 
 [01:44:49] Art Bell:  
 Wow.

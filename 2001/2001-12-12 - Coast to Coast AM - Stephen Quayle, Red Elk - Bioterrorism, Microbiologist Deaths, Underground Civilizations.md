@@ -122,10 +122,22 @@ Right.
 Somehow got into Pakistan or who knows where. And then I started hearing that Somalia might be the new base for Al Qaeda. So this isn't over, huh?
 
 [00:12:30] Stephen Quayle:  
-This is not over. You know, again, these events that are taking place with the top weapons, you know, biological, biophysicists and biologists, molecular biologists. This is like the who's who in the world are.
+This is not over. You know, again, these events that are taking place with the top weapons, you know, biological, biophysicists and biologists, molecular biologists. This is like the who's who in the world, Art.
 
 [00:12:43] Art Bell:  
-I hear you. What's going on? What do you think is going on? I mean, the scientists are being-is they're disappeared, which probably means dead, or they're found murdered. Too many of them. Something's going on.
+I hear you. What's going on? What do you think is going on?
+
+[00:12:46] Stephen Quayle:  
+Here's what I think.
+
+[00:12:46] Art Bell:  
+I mean, the scientists are being- they're disappeared, which probably means dead, or they're found murdered. Too many of them.
+
+[00:12:52] Stephen Quayle:  
+Right.
+
+[00:12:53] Art Bell:  
+Something's going on.
 
 [00:12:54] Stephen Quayle:  
 Well, listen, and it's not only in the U.S. in the Australian animal health labs, which is basically a cover for their bioweapons development program. Today, we found another guy. His name was Set Van Nugen. He I take it he's Vietnamese, but a 15-year veteran microbiologist supposedly goes into a room filled with nitrogen gas, and they said you know it was just an accident. I don't think so, especially when you figure out the fact that Dr. Vladimir Pasechnik-that's the gentleman, the Russian I told you about, who figured out how to aerosolize this stuff-he was basically murdered on the 21st. I've got a who's when murdered when type thing. Okay.
@@ -314,25 +326,31 @@ Yeah, and so I see what they have to do, but again, my whole position with them 
 Right.
 
 [00:29:09] Stephen Quayle:  
-It's free, and I'm just going to probably put the whole book on the web or CD because I don't believe we have time to print. That's how imminent this thing may be. But they can go to `www.breathenoevil.com`.
+It's free, and I'm just going to probably put the whole book on the web or CD because I don't believe we have time to print. That's how imminent this thing may be. But they can go to www, Breathe No Evil, B-R-E-A-T-H-E, no evil dot com.
 
-[00:29:23] Art Bell:  
+[00:29:26] Art Bell:  
 And I think we've got a link up. I hope we do anyway.
 
 [00:29:29] Stephen Quayle:  
-Yeah, I don't think you do because I wasn't uploading.
+Yeah, I don't think you do because I wasn't up last time.
 
-[00:29:32] Art Bell:  
-That's right. This was a last-minute scheduling. So right, Keith, if you're listening out there, link, please. Give the link again.
+[00:29:31] Art Bell:  
+No, I- That's right. This was a last-minute scheduling. So-
+
+[00:29:35] Stephen Quayle:  
+Right.
+
+[00:29:36] Art Bell:  
+Keith, if you're listening out there, link, please. Give the link again.
 
 [00:29:41] Stephen Quayle:  
 `www.breathenoevil.com`.
 
-[00:29:41] Art Bell:  
-Okay, we'll get a link up. Thank you.
+[00:29:45] Art Bell:  
+Okay, we'll get a link up.
 
 [00:29:47] Stephen Quayle:  
-And the reason I'm saying that is because people need to understand that again they need to be like detectives almost to be starting to put these things together for themselves. You can draw attention to them. I can draw attention to them. All those who speak of these things. But what they've got to understand is this: is that the mainstream press will not deal with issues like this because the mainstream press pretty much is told what to cover. And we could argue about who tells them what to cover. But by not covering, I would say the significant facts and significant events, you've got to say, boy, somebody doesn't want them to deal with this stuff.
+Thank you. And the reason I'm saying that is because people need to understand that again they need to be like detectives almost to be starting to put these things together for themselves. You can draw attention to them. I can draw attention to them. All those who speak of these things. But what they've got to understand is this: is that the mainstream press will not deal with issues like this because the mainstream press pretty much is told what to cover. And we could argue about who tells them what to cover. But by not covering, I would say the significant facts and significant events, you've got to say, boy, somebody doesn't want them to deal with this stuff.
 
 [00:30:27] Art Bell:  
 Yeah, but if you were yourself in the government, in charge of making a decision about, for example, you knew there. Let's say again, we'll pick on L.A. You knew there was going to be an attack on L.A. And we don't know that, folks. But you knew L.A. was the target, and it was going to be aero- aerosolized. Thank you, aerosolized Ebola. What kind of decision would you make, Stephen?
@@ -896,7 +914,13 @@ There is no death, not yet.
 Uh-huh. But there is a hell. There is a place where a soul of this sort, if it virtually sentenced itself to this place, would go.
 
 [01:01:50] Red Elk:  
-This is correct. There's some that don't belong there, and there's some in the seven heavens above us that don't belong there. And on the great day, that judgment day, that there's going to be a big surprise, and the people that don't belong in this torment, they're going to kick themselves in the rear, and some of those that are, voila, lying along up there, are number one, two, and they said they're going to get kicked and kicking themselves too because they're gone.
+This is correct. There's some that don't belong there, and there's some in the seven heavens above us that don't belong there. And on the great day, that judgment day, that there's going to be a big surprise, and the people that don't belong in this torment, they're going to kick themselves in the rear, and some of those that are tra-la-la-ing along up there, in number one, two, and-
+
+[01:02:16] Art Bell:  
+Heaven, yeah.
+
+[01:02:16] Red Elk:  
+Place up there, they're going to get kick- kicking themselves too because they're gone.
 
 [01:02:21] Art Bell:  
 Well, now, see, I don't understand that because that would mean to me that the Great Spirit or God has goofed. In other words, he's put them in a place, or his will of their causing them to have judgment about themselves is putting them in the wrong place. I mean, it just doesn't seem. It seems like a bureaucratic error.
@@ -1550,7 +1574,7 @@ Well, I'm pretty sure. My brother, you and I are close to the same age, and I'm 
 You really want to see the flip? And how do you advise your daughter and your granddaughter? What do you tell them?
 
 [01:51:28] Red Elk:  
-My daughter, my friend, is a lot like the non-believers that are listening to me now. You know, first off all, Dad, you're not a medicine man, and yet I'm the first one she runs to when she has a great need, a new car or whatnot. Make it happen, Pop. You know.
+My daughter, my friend, is a lot like the non-believers that are listening to me now. You know, first of all, Dad, you're not a medicine man, and yet I'm the first one she runs to when she has a great need, a new car or whatnot. Make it happen, Pop. You know.
 
 [01:51:44] Art Bell:  
 Really?
@@ -1976,10 +2000,28 @@ All right, there was your problem.
 What?
 
 [02:10:57] Red Elk:  
-You tried. You tried. You tried to make yourself do it. You the trick to learning how to levitate is to make it so enjoyable it becomes real, and you just accept it. You know. We I'm flying. You jump under the couch or onto the mattress. We I'm flying, and bang, we I'm flying. We I'm flying, and until it just becomes a game, and it's not trying to do a thing.
+You tried. You tried. You tried to make yourself do it. You- The trick to learning how to levitate-
+
+[02:11:07] Art Bell:  
+Yes.
+
+[02:11:08] Red Elk:  
+Is to make it so enjoyable it becomes real, and you just accept it. You know. Whee, I'm flying! You jump under the couch or onto the mattress. Whee, I'm flying! And bang, whee, I'm flying! Whee, I'm flying! And until it just becomes a game, and it's not trying to do a thing.
 
 [02:11:28] Art Bell:  
-And one of those times, you're saying you're up there, you're gonna really scare the daylights out of you. You're gonna really fly.
+And one of those times, you're saying-
+
+[02:11:31] Red Elk:  
+You're up there.
+
+[02:11:32] Art Bell:  
+You're gonna really fly.
+
+[02:11:32] Red Elk:  
+And it'll scare the daylights out of you.
+
+[02:11:34] Art Bell:  
+You're gonna really fly.
 
 [02:11:36] Red Elk:  
 You're gonna stay there. Still, it might be one second or two seconds, like my grandson.

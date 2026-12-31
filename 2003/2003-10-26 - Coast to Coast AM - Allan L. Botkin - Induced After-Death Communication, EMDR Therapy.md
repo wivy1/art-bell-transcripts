@@ -989,7 +989,7 @@ So when that started happening, about 15% of the time, these guys left the offic
 Go back to patient zero for you. What happened? I mean, what happened? Tell me about it.
 
 [01:13:37] Allan L. Botkin:  
-Okay, it's a wonderful story, and it's the subject of it's. I will discuss it in my book. Hopefully, I'll have a book deal soon.
+Okay, it's a wonderful story, and it's the subject of- it's- I will discuss it in my book, hopefully, and I'll have a book deal soon.
 
 [01:13:50] Art Bell:  
 Okay, well, he came in complaining of what?
@@ -2240,7 +2240,19 @@ I don't know either, but you know, it sounded like he had some tears, and someti
 And you're telling me that this experience will relieve that to the point that you wouldn't relive it with the intensity he was reliving that.
 
 [02:33:38] Allan L. Botkin:  
-Right, right. Now, sometimes ADCs that occur spontaneously are not complete. In other words, there not all issues are resolved with sometimes a brief spontaneous ADC, and with the eye movement though you can continue through that process until all issues get resolved. But it also sounds like when he brought up that image, it sounded like that image was still bothering him a lot. Now I would strongly suggest that he go to `emdr.com` and go to an EMDR therapist that would help him reduce the intensity of that that awful image that he has to live with. Number one. So number two is my website. I and Dr. Craig Hogan have a website on IADC induced after death communications, and that's `www.induced-adc.com`. So if you have any interest in connecting with a therapist for that procedure, go to that website and you'll get information. The problem, I'm also in the process of training as many other mental health professionals as I can to get this technique out to more people. But as of right now, the only trained IADC therapists with experience are all in the Chicago area, and I hope I can change that and get it out to you know the East Coast and the West Coast and so on. I've trained some other people in other parts of the country, but they're just they're kind of new at it, and hopefully with continued support for me, you know, they can, you know, get a little more confidence with it.
+Right, right. Now, sometimes ADCs that occur spontaneously are not complete.
+
+[02:33:43] Art Bell:  
+Uh-huh.
+
+[02:33:43] Allan L. Botkin:  
+In other words, there- not all issues are resolved with sometimes a brief spontaneous ADC.
+
+[02:33:49] Art Bell:  
+Right.
+
+[02:33:50] Allan L. Botkin:  
+And with the eye movement though you can continue through that process until all issues get resolved. But it also sounds like when he brought up that image, it sounded like that image was still bothering him a lot. Now I would strongly suggest that he go to `emdr.com` and go to an EMDR therapist that would help him reduce the intensity of that that awful image that he has to live with. Number one. So number two is my website. I and Dr. Craig Hogan have a website on IADC induced after death communications, and that's `www.induced-adc.com`. So if you have any interest in connecting with a therapist for that procedure, go to that website and you'll get information. The problem, I'm also in the process of training as many other mental health professionals as I can to get this technique out to more people. But as of right now, the only trained IADC therapists with experience are all in the Chicago area, and I hope I can change that and get it out to you know the East Coast and the West Coast and so on. I've trained some other people in other parts of the country, but they're just they're kind of new at it, and hopefully with continued support for me, you know, they can, you know, get a little more confidence with it.
 
 [02:35:20] Art Bell:  
 All right, doctor, let's continue on the phones here and see what we get. Wildcard line, you're on the air with Doctor Botkin. Hello.
@@ -2252,7 +2264,19 @@ Hello, thank you. I'll be brief. We're running out of time. Great show, Art.
 Thank you.
 
 [02:35:32] Caller 13:  
-I have been studied from a very early age because I happen to have been gifted with all of the clairvoyant, telepathic, psychokinesis, you name it, gifts. But I've also had an extremely traumatic life, and in fact, without my name in the records, I've been documented. I was severely sexually abused and tortured for double-digit years, which I have survived, and I will tell you just a few things. It can be physically proven. These the there are things that happen. I mean, the trance state you mentioned, whereby they put me on a treadmill, and immediately I left my body. I mean, I find it hard to stay in my body, but I left my body. My heart rate stopped. Everything stopped. It was like I was dead, but I wasn't dead. And, Art, I remember calling you oh ages ago and talking about how I would put my hands under the taps that were supposed to feel that there was a human hand underneath it, and then they would turn on, but they wouldn't turn on. I could stand in front of electric doors; they wouldn't turn on if I wasn't in my body. And I just also wanted to say that there's some fantastic work coming out of Britain. I don't know if you know about the late Sir Oliver Lodge and the work that's carrying on there, using basically the concept that radio waves and television, well, the radio waves and the speed of light are similar, and that using a medium, the two, the sort of technological world can meet the spiritual world. And I have.
+I have been studied from a very early age because I happen to have been gifted with all of the clairvoyant, telepathic, psychokinesis, you name it, gifts. But I've also had an extremely traumatic life, and in fact, without my name in the records, I've been documented. I was severely sexually abused and tortured for double-digit years, which I have survived, and I will tell you just a few things. It can be physically proven. These the there are things that happen. I mean, the trance state you mentioned, whereby they put me on a treadmill, and immediately I left my body. I mean, I find it hard to stay in my body, but I left my body. My heart rate stopped. Everything stopped. It was like I was dead, but I wasn't dead. And, Art, I remember calling you oh ages ago and talking about how I would put my hands under the taps that were supposed to feel that there was a human hand underneath it, and then they would turn on, but they wouldn't turn on. I could stand in front of electric doors; they wouldn't turn on-
+
+[02:36:47] Art Bell:  
+Yeah.
+
+[02:36:47] Caller 13:  
+If I wasn't in my body.
+
+[02:36:49] Art Bell:  
+Yes.
+
+[02:36:49] Caller 13:  
+And I just also wanted to say that there's some fantastic work coming out of Britain. I don't know if you know about the late Sir Oliver Lodge and the work that's carrying on there, using basically the concept that radio waves and television, well, the radio waves and the speed of light are similar, and that using a medium, the two, the sort of technological world can meet the spiritual world. And I have.
 
 [02:37:17] Art Bell:  
 Well, that's a good takeoff point right there, Doctor. That the technological world can meet the spiritual world. Now, it seems to me that with what you're doing with ADCs, you have the opportunity to create that meeting.

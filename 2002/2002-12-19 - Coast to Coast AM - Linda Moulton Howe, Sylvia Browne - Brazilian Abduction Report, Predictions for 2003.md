@@ -962,7 +962,7 @@ Well, you see, I'm enough of a scientific bent that I do, and this is absolutely
 How much do you hold back? I mean, in
 
 [01:18:50] Sylvia Browne:  
-Never, never.
+Never. Mm-mm. Never.
 
 [01:18:51] Art Bell:  
 You don't?
@@ -1676,19 +1676,19 @@ Again, you have considered and absolutely reject the concept that it could be al
 Oh God, yes, absolutely. I know it's true.
 
 [02:09:12] Art Bell:  
-All right, folks. All right, Contacting Your Spirit Guide. I assume `amazon.com`, all the usual suspects, yeah. With us on,
+All right, folks. All right, Contacting Your Spirit Guide. I assume `amazon.com`, all the usual suspects, bookstores, that kind of thing.
 
-[02:09:20] Sylvia Browne:  
-And you know, it's put out through Hay House.
+[02:09:19] Sylvia Browne:  
+Mm-hmm. Yeah, they just put this on, and you know, it's put out through Hay House.
 
 [02:09:24] Art Bell:  
 Hay House. All right.
 
 [02:09:25] Sylvia Browne:  
-Okay.
+Mm-hmm.
 
 [02:09:26] Art Bell:  
-We've got a link up, folks. If you would like to get to the book, we make it very easy for you on my website. Tonight's program guest Sylvia's name. It'll be right there. All right, let's go to the phones a little bit. First-time caller line. You're on the air with Sylvia Browne. Hello, where are you, please?
+Okay. We've got a link up, folks. If you would like to get to the book, we make it very easy for you on my website. Tonight's program guest Sylvia's name. It'll be right there. All right, let's go to the phones a little bit. First-time caller line. You're on the air with Sylvia Browne. Hello, where are you, please?
 
 [02:09:42] Caller 1 (Sean):  
 Hi, my name is Sean.
@@ -2528,7 +2528,13 @@ That's her new book. That's the CD. That's what it's all about.
 Contacting Your Spirit Guide, and it's not a big book, but it also has a CD with it, and it shows you exactly how to do it.
 
 [02:38:14] Art Bell:  
-And when you have contacted your spirit guide, Sylvia, what advantage to you is what comes to you as a result of that?
+And when you have contacted your spirit guide, Sylvia,
+
+[02:38:18] Sylvia Browne:  
+Mm-hmm.
+
+[02:38:18] Art Bell:  
+What advantage to you is what comes to you as a result of that?
 
 [02:38:25] Sylvia Browne:  
 Well, I think it just makes your whole psychic ability better. It just makes you know that there is a companion along the way that is there for you. I think it just shows you that God doesn't leave you down here, also on a wider scale. That you're not alone in this world. That God does send his minions of angels and guides, and they are here to nudge you along the way. It's just like you were saying earlier: the things that you had a gut level feeling, the I know for a fact that it was your guide. You may think it's just your; it could be part of your psychic ability, but it's also your guide.

@@ -278,13 +278,19 @@ My name is Michael.
 Yes, Michael.
 
 [00:34:46] Caller 4 (Michael):  
-Oh, I'm sorry. I didn't know. I thought you were like holding me for a second.
+Oh, I'm sorry. I didn't know. I thought you were like holding me for a second. Art-
 
 [00:34:50] Art Bell:  
-Michael, we don't have a screener. When you hear my voice, you're on the air. That's it. Yeah,
+Michael, we don't have a screener. When you hear my voice, you're on the air. That's it.
 
 [00:34:54] Caller 4 (Michael):  
-I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. It really hits me every day, and that and I see it in people's lives. You know, it's like I see it in the way people live their lives. You know.
+Yeah, I should have known that.
+
+[00:34:56] Art Bell:  
+Mm.
+
+[00:34:56] Caller 4 (Michael):  
+I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. It really hits me every day, and that and I see it in people's lives. You know, it's like I see it in the way people live their lives. You know.
 
 [00:35:14] Art Bell:  
 What like what? I mean, what are you talking about exactly?
@@ -550,11 +556,26 @@ Art, let me turn down my radio.
 [00:50:53] Art Bell:  
 Turn it off, actually.
 
+[00:50:54] Caller 8:  
+Okay.
+
 [00:50:55] Art Bell:  
-All the way off. Just I'm doing fine.
+All the way off. Just click-
+
+[00:50:56] Caller 8:  
+How you doing?
+
+[00:50:56] Art Bell:  
+I'm doing fine.
 
 [00:50:57] Caller 8:  
-Question for you, Art. If Colin Powell doesn't have a problem with Clinton being Commander in Chief, how come you do? I mean, in his book, he said he kind of respected the man for how much he can retain, and even though he didn't agree with what he did in Vietnam, he still thinks that he was an okay guy. He thought he was, you know, pretty on the ball.
+Question for you, Art.
+
+[00:50:59] Art Bell:  
+Mm.
+
+[00:50:59] Caller 8:  
+If Colin Powell doesn't have a problem with Clinton being Commander in Chief, how come you do? I mean, in his book, he said he kind of respected the man for how much he can retain, and even though he didn't agree with what he did in Vietnam, he still thinks that he was an okay guy. He thought he was, you know, pretty on the ball.
 
 [00:51:18] Art Bell:  
 I have, well, I don't. He can say whatever he wants. I mean, I guess Colin Powell would have his opinion, and I would have mine. Mr. Clinton is the consummate politician. He is the best campaigner I've ever seen, and that's about as far as I can go in finding any praise.
@@ -984,6 +1005,9 @@ Now. Now, I
 [01:09:45] Caller 12 (Leslie):  
 They were-you know-her muscle tone was limp. She was blue. Yeah. The reflexes didn't respond, and they checked her, you know, at 1, 5, and 10 minutes, and at 20 minutes she started moving, and all the doctors said it was a miracle.
 
+[01:09:57] Art Bell:  
+Mm-hmm.
+
 [01:09:58] Caller 12 (Leslie):  
 They had no explanation for it at all.
 
@@ -1066,10 +1090,16 @@ In Ohio, in a truck. Okay. Okay.
 Basically, what I have to say is, I think right now there should only be four people going to Bosnia: Clinton, Bob Dole and Gingrich and one other. I want Jane Fonda to go to see what really happens in warfare.
 
 [01:17:21] Art Bell:  
-Well, maybe she could report for Ted's network. Oh
+Well, maybe she could report for Ted's network.
 
 [01:17:24] Caller 15:  
-Yeah, well I have a feeling that if she goes, she probably protests enough where it wouldn't happen. You know, I mean it would embarrass Clinton to death to have her next to him. Well, I think they need to go on a mind sweeping detail.
+Oh yeah, well, I have a feeling that if she goes, she probably protests enough where it wouldn't happen. You know, I mean it would embarrass Clinton to death to have her next to him.
+
+[01:17:34] Art Bell:  
+Well-
+
+[01:17:34] Caller 15:  
+I think they need to go on a minesweeping detail.
 
 [01:17:37] Art Bell:  
 Think about it. All right, thank you very much for the call and the wish. The thing about Jane Fonda and all the Jane Fondas out there right now is that they have had a role reversal. In other words, you recall Jane on the AK-47 up in North Vietnam. Remember that shot where she was actually on an AK-47, like she was going to shoot down American aircraft. That was really something. But now we've got a president ordering American men into harm's way. And I don't know about you, but I haven't heard one word yet from Jane Fonda, or is it Jane Fonda Turner? East of the Rockies, you're on the air. Hi.
@@ -1369,16 +1399,16 @@ Well, I bet CNN is still running it.
 Oh, they'll probably play it all day tomorrow.
 
 [01:39:38] Art Bell:  
-All right.
-
-[01:39:39] Caller 20 (Jake):  
-Thank you.
-
-[01:39:39] Art Bell:  
-Thank you very much.
+All right. Thank you. Thank you very much.
 
 [01:39:40] Caller 20 (Jake):  
-I had one other thing to say. I appreciate you telling exactly where to find these? Oh, your your bulletin board. Yeah, yes. Pictures. Yes, I downloaded a skull off of that one time.
+I had one other thing to say. I appreciate you telling exactly where to find these- Oh, your bulletin board, to find these pictures.
+
+[01:39:50] Art Bell:  
+Yeah, oh yes. Uh-huh. Yes.
+
+[01:39:52] Caller 20 (Jake):  
+I downloaded a skull off of that one time.
 
 [01:39:55] Art Bell:  
 Oh, Max, Max. That's Max.
@@ -1627,10 +1657,28 @@ Being in Japan, I think you know what that means.
 Well, it sounds kind of sounds like you're about to hand me a beer. For all you do.
 
 [01:46:53] Caller 23:  
-But anyway, it's good to see that you're a good icon of change that people can like, you know, rally around. I am. Just one question is basically, once the quickening speeds up and things fall apart,
+But anyway, it's good to see that you're a good icon of change that people can like, you know, rally around.
+
+[01:47:02] Art Bell:  
+I am?
+
+[01:47:03] Caller 23:  
+Just one question
+
+[01:47:04] Art Bell:  
+Right.
+
+[01:47:04] Caller 23:  
+Is basically, once the quickening speeds up
+
+[01:47:08] Art Bell:  
+Yes.
+
+[01:47:08] Caller 23:  
+And things fall apart,
 
 [01:47:10] Art Bell:  
-Yes,
+Yes.
 
 [01:47:11] Caller 23:  
 Will you still broadcast?
@@ -2025,8 +2073,11 @@ Well, the only person who could really do it would be Daniel Ortega, and he's in
 [01:58:41] Caller 25 (John):  
 Yeah. Well, anyway, I hope they get you back on the air.
 
+[01:58:45] Art Bell:  
+Well, give-
+
 [01:58:45] Caller 25 (John):  
-Well, I'm about to lose you here.
+They're gonna- I'm about to lose you here in about-
 
 [01:58:47] Art Bell:  
 Well, all right, you give them a call.
@@ -2488,28 +2539,37 @@ So then.
 930.
 
 [02:19:24] Art Bell:  
-Some fella called earlier and said we weren't on. So they.
+Some fella called earlier and said we weren't on. So they must-
 
 [02:19:26] Caller 32 (Judy):  
 I know. You know. I'm really sorry. Oklahomans really aren't all that smart sometimes.
 
-[02:19:33] Art Bell:  
-You mean his name
+[02:19:32] Art Bell:  
+You mean- You mean he was just-
 
-[02:19:34] Caller 32 (Judy):  
-Really Steve?
+[02:19:33] Caller 32 (Judy):  
+Is his name really Steve?
+
+[02:19:34] Art Bell:  
+You mean-
+
+[02:19:35] Caller 32 (Judy):  
+Did he ever say that?
 
 [02:19:35] Art Bell:  
-Did he ever say that? Do you mean he was just flat wrong?
+Do you mean he was just flat wrong?
 
 [02:19:38] Caller 32 (Judy):  
 Yeah, I'm sorry.
 
-[02:19:40] Art Bell:  
-I think he just got the wrong station.
+[02:19:41] Caller 32 (Judy):  
+I think he just got the wrong station, maybe? I don't know.
 
-[02:19:42] Caller 32 (Judy):  
-Maybe I don't know. I catch you from San Antonio until 3 o'clock, and then I go to WKY.
+[02:19:44] Art Bell:  
+I see.
+
+[02:19:44] Caller 32 (Judy):  
+I catch you from San Antonio until 3 o'clock, and then I go to WKY.
 
 [02:19:49] Art Bell:  
 I see.
@@ -2707,10 +2767,22 @@ Hi there. This is Mike from Peoria.
 Hello, Mike.
 
 [02:24:58] Caller 34 (Mike):  
-Well, I to to put things on a little happier note here. I really did have to grit my teeth for a minute there about the guy with the government death things, death and everything. But
+Well, I to to put things on a little happier note here. I really did have to grit my teeth for a minute there about the guy with the government-
+
+[02:25:08] Art Bell:  
+Death
+
+[02:25:08] Caller 34 (Mike):  
+You know.
+
+[02:25:09] Art Bell:  
+Things?
+
+[02:25:09] Caller 34 (Mike):  
+The death and everything. But I'm gonna-
 
 [02:25:10] Art Bell:  
-The the Cavorkian chamber, memorial chambers.
+The Kevorkian chamber, memorial chambers.
 
 [02:25:16] Caller 34 (Mike):  
 Yeah, I had to kind of grit my teeth on that. I think there's a lot of people in the world that got it a lot worse than us.
@@ -2905,13 +2977,19 @@ Ah, so in the southern part of Alaska, they're having snow.
 Well, that would make sense because the jet stream has come south. So it would make sense that Juneau would be getting dumped on. And by the way, we're going on the air, or we did in Juneau. I don't know which. I think we're going on the air, real soon in Juneau with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juneau.
 
 [02:33:37] Caller 35:  
-Well, this is by Catchcan.
+Well, this is by Ketchikan.
 
 [02:33:39] Art Bell:  
-Catchcan, okay. Then
+Ketchikan, okay.
+
+[02:33:40] Caller 35:  
+Uh-huh.
+
+[02:33:41] Art Bell:  
+Mm-hmm.
 
 [02:33:41] Caller 35:  
-Thorne Bay is kind of remote little area. My son is homesteading up there.
+Then Thorne Bay is kind of remote little area. My son is homesteading up there.
 
 [02:33:48] Art Bell:  
 Well, you can still do that. They probably got a lot more moisture because they're near the water. Any, anyway, what about the baby?

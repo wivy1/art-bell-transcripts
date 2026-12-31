@@ -1000,7 +1000,13 @@ Well, my goodness, I got through. Art, how are you?
 Quite well, sir. Thank you.
 
 [00:57:11] Caller 18 (Jim):  
-Good. In 22 years' time, I hope to be making my predictions on the Asia Bell show. So I had to throw that in. That's my right. This is Jim in Sinking Spring, Pennsylvania. I was one of your predictors from last year, and I got a half a ding. I got the event right, and I got the location wrong.
+Good. In 22 years' time, I hope to be making my predictions on the Asia Bell show. So I had to throw that in.
+
+[00:57:21] Art Bell:  
+That's quite all right.
+
+[00:57:21] Caller 18 (Jim):  
+This is Jim in Sinking Spring, Pennsylvania. I was one of your predictors from last year, and I got a half a ding. I got the event right, and I got the location wrong.
 
 [00:57:31] Art Bell:  
 Remind me.
@@ -1365,7 +1371,13 @@ All right.
 But they're working with alias identities.
 
 [01:23:19] Art Bell:  
-Okay. Okay. All right. At least I've got something to write down now. Thank you.
+Okay.
+
+[01:23:20] Caller 26 (Davida):  
+Okay.
+
+[01:23:20] Art Bell:  
+All right. At least I've got something to write down now. Thank you.
 
 [01:23:22] Caller 26 (Davida):  
 Thank you.
@@ -1987,7 +1999,13 @@ Very interesting and a positive kind of prediction. I mean, normally people are 
 Well, I'm sorry.
 
 [01:46:30] Art Bell:  
-No, no, no, no, no. Not be sorry.
+But-
+
+[01:46:30] Caller 35 (Tim):  
+It's just how I feel.
+
+[01:46:30] Art Bell:  
+No, no, no, no, no. Not to be sorry.
 
 [01:46:32] Caller 35 (Tim):  
 It's just how I feel, and that's not to say we're not going to have tropical depressions. It's not to say we're going to have rain, and who knows about floods? You know how Texas is with floods. But you know the hurricanes have a tendency to die off occasionally, and they just turn into big waterfalls.
@@ -2275,7 +2293,13 @@ Okay.
 The prediction actually is that I feel that California is going to have one of the lowest fire damage years this millennium, I'd say.
 
 [01:58:41] Art Bell:  
-Really? That'd be nice for a change.
+Really?
+
+[01:58:41] Caller 42 (Ben):  
+They're actually-
+
+[01:58:41] Art Bell:  
+That'd be nice for a change.
 
 [01:58:43] Caller 42 (Ben):  
 Yes, and I was thinking just that. And you actually, I think probably San Diego County and Imperial County are going to see quite a measure of rainfall, maybe even record. Now here's the problem: places like Texas, for the last few years, have been flooded. They're going to change into a drought. The drought in the southeast could continue, and then the warning I have is probably for people of Kansas, Nebraska, northern Oklahoma, Missouri, and Iowa: the tornadoes this spring are going to be monstrous, and for some reason in my head I just keep thinking Wichita needs to really watch out.
@@ -2898,7 +2922,7 @@ Good morning.
 Good morning, sir.
 
 [02:26:44] Caller 56:  
-Good morning, Art. Listen, I hate to be doom and gloom, and I-
+Art. Good morning, Art. Listen, I hate to be doom and gloom, and I seri-
 
 [02:26:48] Art Bell:  
 That's all right. We just joined the bunch here.
@@ -3126,7 +3150,7 @@ Yeah, the easiest thing a kid could do is bring a gun to school.
 Yeah. All right. Thank you very much, and take care. So, more school shootings, number fifty-seven. Let's go west of the Rockies and say you're on the air. Hi.
 
 [02:33:20] Caller 60 (Richard):  
-Hi, Richard, in Las Vegas.
+Hi, Richard, in Las Vegas, and-
 
 [02:33:22] Art Bell:  
 Yes, Richard.

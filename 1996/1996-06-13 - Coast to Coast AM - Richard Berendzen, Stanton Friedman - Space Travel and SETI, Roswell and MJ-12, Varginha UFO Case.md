@@ -74,7 +74,13 @@ And so it's a second generation star. Now we don't know what generation star tha
 What are the odds? I'm going to ask it the other way around. What are the odds that we are alone?
 
 [00:13:29] Richard Berendzen:  
-Well, I have been one of the people for a long time who's been saying that in the vastness of our enormous universe, given all the multitudes of astronomical objects that we know about, to assume that we are the only beings that have ever been or could ever be seems to me preposterous. It's just difficult to imagine. Now, it is possible, however, that life could have arisen elsewhere and not have become intelligent enough to communicate off of its planet. There are a number of biologists who point out that out of the billions of species that have come into being on our planet, as far as we know, only one human beings are capable of communicating off of the planet. Chimpanzees and dolphins and whales and many have their own languages, but they can't communicate off the planet. So, if those kind of odds apply elsewhere, even if there is life, communicating with it might be very difficult. Do you consider? Of course, we're just extrapolating.
+Well, I have been one of the people for a long time who's been saying that in the vastness of our enormous universe, given all the multitudes of astronomical objects that we know about, to assume that we are the only beings that have ever been or could ever be seems to me preposterous. It's just difficult to imagine. Now, it is possible, however, that life could have arisen elsewhere and not have become intelligent enough to communicate off of its planet. There are a number of biologists who point out that out of the billions of species that have come into being on our planet, as far as we know, only one human beings are capable of communicating off of the planet. Chimpanzees and dolphins and whales and many have their own languages, but they can't communicate off the planet. So, if those kind of odds apply elsewhere, even if there is life, communicating with it might be very difficult.
+
+[00:14:21] Art Bell:  
+Do you consider-
+
+[00:14:21] Richard Berendzen:  
+But of course, we're just extrapolating from our knowledge.
 
 [00:14:23] Art Bell:  
 Sure. Do you consider it possible that intelligent life could or would form without forming what we know of as an industrial scientific civilization? In other words, at some level, they could form and simply never find a need nor a want for that sort of thing and exist differently.
@@ -2334,8 +2340,17 @@ In Clovis, California. I'm the G Man. I'm thinking about changing my moniker bec
 [03:11:33] Stanton Friedman:  
 Tell me more. I'm not sure. I've heard a lot of theories of time.
 
-[03:11:35] Caller 10 (Doug):  
-Yeah. Art, about six months ago, some guy called you, and he sounded really deranged, and that's all he got out was, "Art, you're going to hear about the common sense theory of time," and you asked him to explain it, and ever since then, I've thought about it, and I've actually got a common sense theory of time. Well, if you can give it to us, I really want to talk to you about.
+[03:11:36] Art Bell:  
+Yeah.
+
+[03:11:37] Caller 10 (Doug):  
+Art, about six months ago, some guy called you, and he sounded really deranged, and that's all he got out was, "Art, you're going to hear about the common sense theory of time," and you asked him to explain it, and ever since then, I've thought about it, and I've actually got a common sense theory of time.
+
+[03:11:53] Art Bell:  
+Well, if you can give it to us-
+
+[03:11:54] Caller 10 (Doug):  
+I really want to talk to you about it.
 
 [03:11:55] Art Bell:  
 Well, all right, if you can give it to us quickly, go ahead.
@@ -2347,7 +2362,13 @@ Well, basically, I don't know. I have written some things down, and things come 
 Okay, you're going to have to get it out here, sir, or we got to go.
 
 [03:12:06] Caller 10 (Doug):  
-Sir, basically, it's so complicated, but all right, it's very simple. I'll have to write you. I'm sorry.
+Sir, basically, it's so complicated, but-
+
+[03:12:12] Art Bell:  
+All right-
+
+[03:12:12] Caller 10 (Doug):  
+It's very simple. I'll have to write you. I'm sorry.
 
 [03:12:14] Art Bell:  
 All right, I'll look forward to that then. Wildcard line, you're on the air with Stanton Friedman. Hello.

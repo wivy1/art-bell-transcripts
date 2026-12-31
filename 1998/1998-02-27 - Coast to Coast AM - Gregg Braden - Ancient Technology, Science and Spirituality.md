@@ -824,10 +824,10 @@ All right, Gregg, listen. We're at the bottom of the hour.
 Sure.
 
 [00:57:18] Art Bell:  
-Pull out your notes
+Pull out your notes because-
 
 [00:57:19] Gregg Braden:  
-Because I've got them right here.
+I've got them right here.
 
 [00:57:20] Art Bell:  
 All right. When we come back, we'll discuss the specifics of what genetic change has been documented. It's going to be an interesting point-counterpoint kind of night. I'm Art Bell, and this is Coast to Coast AM.
@@ -1396,10 +1396,13 @@ Thomas, you're going to have to yell at us. I almost
 Thomas from Oklahoma.
 
 [01:40:50] Art Bell:  
-That's much better. Hi, Thomas.
+That's much better.
 
-[01:40:52] Caller 1 (Thomas):  
-Yeah. Well, first of all, Art, you're doing a great service to mankind.
+[01:40:51] Gregg Braden:  
+Hi, Thomas.
+
+[01:40:51] Caller 1 (Thomas):  
+Yeah. Yeah, well, first of all, Art, you're doing a great service to mankind.
 
 [01:40:56] Art Bell:  
 Thank you.
@@ -1653,7 +1656,7 @@ We are, and there's something else that's happening on the flip side.
 [01:57:30] Art Bell:  
 Hold that on the flip side of the news. We'll talk about it. Stay right there. This is Coast to Coast AM.
 
-[01:58:09] Ross Mitchell (recording):  
+[01:58:03] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:58:15] Art Bell:  
@@ -1798,7 +1801,13 @@ Molecules of Emotion.
 I've heard of it. I have not read it personally.
 
 [02:06:03] Caller 4 (Dan):  
-Well, I highly recommend it because she's made the connection between she's been able to measure the changes in molecules through emotion, and she's a researcher at Georgetown University, Department of Physiology and Biophysics, and she's on Bill Moyers' PBS program, Healing and the Mind, sure, and also a book that he's written.
+Well, I highly recommend it because she's made the connection between she's been able to measure the changes in molecules through emotion, and she's a researcher at Georgetown University, Department of Physiology and Biophysics, and she's on Bill Moyers' PBS program, Healing and the Mind.
+
+[02:06:24] Gregg Braden:  
+Sure.
+
+[02:06:25] Caller 4 (Dan):  
+And also a book that he's written.
 
 [02:06:27] Gregg Braden:  
 I believe she may be referencing some work by a woman named Valerie Hunt, who was one of the pioneers in this field. And again, this is modern science coming about through the back door.
@@ -1819,7 +1828,7 @@ Two two other points, real quick. I think essentially what the fundamental basel
 All right, Dan, thank you. And you would I take it certainly agree with that.
 
 [02:08:00] Gregg Braden:  
-I would. All right, certainly.
+I would, Art, certainly.
 
 [02:08:02] Art Bell:  
 All right, east of the Rockies, you're on the air with Gregg Braden. Hi.
@@ -2164,7 +2173,13 @@ Uh-huh.
 I've never seen arms and legs regenerated. What I've seen documented in the open literature are internal organs.
 
 [02:27:05] Art Bell:  
-The reason that I ask this is because if we can actually modify our genetic structure, right, that should be possible.
+The reason that I ask this is because if we can actually modify our genetic structure,
+
+[02:27:13] Gregg Braden:  
+Right.
+
+[02:27:14] Art Bell:  
+That should be possible.
 
 [02:27:14] Gregg Braden:  
 I believe a hundred percent. I've never seen it documented in the West. I've seen it suggested in the East, and in the West, what I have seen are internal organs that are supposed to be removed that essentially grow back again. And in light of the etheric template or the vibratory template that remains, I would expect to see that. We don't expect to see it, so maybe that's why we don't see it that much in the West.
@@ -2248,7 +2263,13 @@ Hi. This is Rick in Seattle. How you doing, Art? Hi, Gregg.
 Good morning, Rick.
 
 [02:31:13] Caller 11 (Rick):  
-Good morning. Yeah, great show. I like the world colors that I really like the kind of positive way you're looking at things and helping to educate us both of you, gentlemen.
+Yeah.
+
+[02:31:13] Art Bell:  
+Good morning.
+
+[02:31:14] Caller 11 (Rick):  
+Yeah, great show. And like the one caller said, I really like the kind of positive way you're looking at things and helping to educate us both of you, gentlemen.
 
 [02:31:21] Gregg Braden:  
 Thank you.
@@ -2275,10 +2296,16 @@ All right, we're not going to have time to get into this. We've got material her
 Can I? I'd like just in response to that. What I'd like to say, and again, Rick is your name?
 
 [02:32:36] Art Bell:  
-He's already off. Okay, we're out.
+He's already off 'cause we're out-
+
+[02:32:37] Gregg Braden:  
+Okay, what-
+
+[02:32:37] Art Bell:  
+We're out of time.
 
 [02:32:38] Gregg Braden:  
-What the ancient traditions say to us, Art, is that as we simply honor one another in life, honor our relationship to the world, to our Earth, we've already addressed that spiritual aspect. We've already shifted bodily frequencies, and wherever Earth is taking us, and whatever is happening is already accounted for simply by living life in the presence of one another and honoring one another in life, and that's a whole technology unto itself.
+Well, what the ancient traditions say to us, Art, is that as we simply honor one another in life, honor our relationship to the world, to our Earth, we've already addressed that spiritual aspect. We've already shifted bodily frequencies, and wherever Earth is taking us, and whatever is happening is already accounted for simply by living life in the presence of one another and honoring one another in life, and that's a whole technology unto itself.
 
 [02:33:06] Art Bell:  
 All right, Gregg. Now, to get a free copy of Gregg's newsletter, you can call 1-800-637-5222. To get either one of his books or the available videotapes, you can call 1-800-243-1438. And Gregg, it has been an absolute pleasure having you on the program.
