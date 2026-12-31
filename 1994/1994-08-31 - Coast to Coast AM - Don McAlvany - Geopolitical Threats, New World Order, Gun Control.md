@@ -520,10 +520,10 @@ Okay, that's a problem they've got. They've got newsletters out there which are 
 
 Then they've got the fax machine, and high high tech is certainly a weapon the establishment will use to enslave us. But it's a double-edged sword.
 
-[00:55:56] Art Bell:  
+[00:55:46] Art Bell:  
 You bet.
 
-[00:55:57] Don McAlvany:  
+[00:55:46] Don McAlvany:  
 When they do some kind of mendacity - these guys don't function well except in the dark. Okay, they do their dastardly deeds in the darkness, and suddenly they try to do something, and people with fax machines back in Washington fax it out, and it goes out to a few hundred, a few thousand, 10,000, 100,000, 50,000, and before you know it, and then there's like, like, you know, when they drop the nuclear bomb, and there's this gigantic rush of wind in one direction, and the wind goes back in the other direction. Then all of a sudden you got hundreds of thousands of faxes going back again to Washington, and so they cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than faxes and so forth.
 
 So the so-called - the people who believe - I don't like the word conservative anymore. I'm not a conservative. I'm a believer in traditional values. I believe in biblical values. I believe in family values. I believe in the Constitution. I believe in those values which made America great, and there are millions and millions of Americans out there that do, and they're getting informed by all of these things from your talk show to my newsletter to the faxes to the computer networks and so forth. And this is one of the reasons I think that the Clintonistas and their establishment bosses are panicked and are moving so fast, they know that the sleeping giant is beginning to wake up. They are beginning to panic, and so they're beginning to move faster and faster. And boy, you said it right. There is a collision coming.
@@ -682,24 +682,24 @@ Well, I have a whole section in here on urban self-sufficiency and what you need
 
 If boy, I tell you what, if you live in the city, and this goes on to another area of self-sufficiency, firearm self-sufficiency is essential. Look at those poor idiots out in Los Angeles. Forgive me if you were not one of those idiots, but who were so ill prepared during the Los Angeles riots, they didn't have enough food to get through a weekend. They didn't have enough gasoline in their car to get out of town. They thought they could go to the local fast food place or the grocery stores, but they were either burned down, shut down. The employees didn't show up for work.
 
-[01:13:35] Art Bell:  
+[01:13:46] Art Bell:  
 That's right.
 
-[01:13:35] Don McAlvany:  
+[01:13:46] Don McAlvany:  
 And they hovered behind doors with baseball bats as the marauders came down the streets because they weren't armed. Now-
 
-[01:13:42] Art Bell:  
+[01:13:52] Art Bell:  
 The thread of civilization is very tenuous and very thin, isn't it?
 
-[01:13:46] Don McAlvany:  
+[01:13:56] Don McAlvany:  
 Indeed, it is. Indeed, it is.
 
 And and so, firearm self-sufficiency is. I think it's very important for you and I. We live in the country. We may want to hunt. We may want to protect our family. We, you know, as Thomas Jefferson said, you may even need those firearms for protection against tyranny and tyrants one day. But it's even more important if you live in the city and that you know how to use them. And so every family ought to have a minimum of a rifle, a shotgun, and a pistol.
 
-[01:14:11] Art Bell:  
+[01:14:22] Art Bell:  
 You bet.
 
-[01:14:12] Don McAlvany:  
+[01:14:22] Don McAlvany:  
 Every woman ought to have a can of number ten pepper mace that she carries with her all the time. By the way, here's a little clue: if you want to, if if if you don't want to carry number ten pepper mace, everybody ought to have a big, gigantic family-size can of Dow oven cleaner, and just leave it in your front seat. You spray somebody in the eyes with that; they'll probably never see again. But if it's you against them and they're trying to kill you or rape you, it's probably worth it. Very low profile, but you can shoot it fifteen or twenty feet. No extra charge for that one. Number ten pepper mace is great. A policeman I was going through a firearms training school down in Texas, and this policeman told me about it. And then we got some, and this friend of mine accidentally shot me in the face with very dumb friend I might add. And let me tell you something, it really works. I went out and I bought a can for all of my family. I said, "This is really great." After I stopped weeping and crying and got out of pain, so there.
 
 There's a whole lot of things you need to do if you live in the city, and you need to, you know, there's there's. This is an oversimplification, but we live in the red, yellow, or green zones. In the green zone, I'm totally relaxed. I'm pretty totally relaxed sitting out here in my mountains right now. When I'm walking around in Denver, I'm pretty much operating in the yellow zone or the red zone. That's right, and that means you're cautious. You're looking around. My friends in New York City, I mean, it's like the ones that are street smart. It's like they got radar that's going 360 degrees, and they're looking all the time. They're always conscious of their surroundings and who's watching them, and so forth, and they're always ready to bolt, fight, jump in a car, do something. And if you're going to live in the city, then you're going to have to be willing to live in the yellow and the red zone.
@@ -750,10 +750,10 @@ No, I don't think a test is going to go good. I think I think whereas we've had 
 
 The political left control the levers of power in this country, but they only have about 5, 6, 7, 10% of the population at most. Now on the other side, we've got 5 or 10% of the population, and I hope it's closer to 10, but it might be 5. Who knows? Who who who are constitutionalists? Who are traditionalists? Who are patriotics?
 
-[01:19:50] Art Bell:  
+[01:20:01] Art Bell:  
 Right.
 
-[01:19:50] Don McAlvany:  
+[01:20:01] Don McAlvany:  
 Many of them are of the so-called hated Christian right that the Clintonistas are attacking now. I'm a Christian. I'm a Christian conservative traditionalist, and I'm not ashamed of it. But they're attacking people like us.
 
 Okay, and so our side has 5 or 10%. Now, unfortunately, in the middle are the 80 to 90% of the sheeple, the sheep, the people who don't think. The masses. Every civilization which is in decline has the great majority who don't think, and so the balance of power either goes between our 5 or 10% or their 5 or 10%. The difference is they control all the levers of power right now, and we don't. We do we do not control power in the United States. Our side, but we have made major inroads in the communications area and the homeschooling area.
@@ -938,13 +938,13 @@ Yeah, but on the other hand, Navy SEALs all over the country. Larry Pratt, head 
 
 So I think we know that the between the National Guard and various areas of the U.S. military, they are preparing preparing to use them in the coming gun confiscation. Obviously, 2,500 ATF agents and even 10,000 FBI agents can't confiscate 200 million firearms from 75 million Americans. So the military, whether it's U.S., UN, National Guard, or some combination of all the above, has to be used. So that communiqué you just got, whether we can confirm it, whether you or you'll know, you'll know in a few weeks if it's true.
 
-[01:38:26] Art Bell:  
+[01:38:30] Art Bell:  
 All right.
 
-[01:38:27] Don McAlvany:  
+[01:38:31] Don McAlvany:  
 They're working on that all over the country.
 
-[01:38:28] Art Bell:  
+[01:38:32] Art Bell:  
 All right, here's a good follow-up question. Or after all this, to ask you this question is good. Would your guest advise faxes somebody staying in the United States or moving offshore somewhere?
 
 [01:38:45] Don McAlvany:  
@@ -994,10 +994,10 @@ Look, Gulliver traveled through the land of the Lilliputians. Remember, Gulliver
 
 86,000 pages of regulations were passed last year. Tens of thousands of regulations. They filled 86,000 pages of the Federal Register to implement 2,500 new laws that were passed by the Congress. I'm talking in '93, similar amount in '92, probably larger amount this year in '94. And these laws, rules, and regulations carry criminal as well as civil penalties. Based on those regulations, in the last 12 months, 250,000 Americans have had their assets seized.
 
-[01:44:21] Art Bell:  
+[01:44:25] Art Bell:  
 Mm-hmm.
 
-[01:44:22] Don McAlvany:  
+[01:44:25] Don McAlvany:  
 And so, what we're seeing is we're like Gulliver. They're just totally wrapping us up and mummifying us. And when it's all over, guess what? We're slaves. We're like the folks who lived in Nazi Germany or in Russia.
 
 [01:44:35] Art Bell:  
@@ -1233,21 +1233,21 @@ But I will also say this: just as we kept poking Saddam Hussein in the eye with 
 
 But I'm saying that there's something strange because there's other communists, including Iran, which is now getting nuclear weapons, and we've decided to poke the sharp stick in North Korea's eye.
 
-[02:06:11] Art Bell:  
+[02:06:28] Art Bell:  
 Mm.
 
-[02:06:11] Don McAlvany:  
+[02:06:28] Don McAlvany:  
 Why? Do we want another war? Is it another one of these operation distraction type things?
 
 But I remember the Korean War. I'm old enough to remember the Korean War, and you get, you get in a war with North Korea. Let me tell you something. Those guys are tough.
 
-[02:06:23] Art Bell:  
+[02:06:40] Art Bell:  
 You bet.
 
-[02:06:23] Don McAlvany:  
+[02:06:40] Don McAlvany:  
 That's not like fighting Iraq.
 
-[02:06:24] Art Bell:  
+[02:06:41] Art Bell:  
 You bet, Don. Make another prediction for me. When are we likely to see another atomic weapon detonated in anger?
 
 [02:06:52] Don McAlvany:  

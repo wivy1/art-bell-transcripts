@@ -111,10 +111,10 @@ Yeah.
 [00:08:30] Caller 1 (Virginia):  
 And he said, "Well, why?" And I said, "Well, we need to get back to the house." And right when I said we have to go, I heard this man's voice clearly. I mean, just like I can hear you now. I heard him say, "No, not yet."
 
-[00:08:48] Art Bell:  
+[00:08:50] Art Bell:  
 No, not yet.
 
-[00:08:50] Caller 1 (Virginia):  
+[00:08:51] Caller 1 (Virginia):  
 No, not yet. And I thought, "What?" You know, I was like between him and my son, and like I said, I call it being in mommy mode, and I just I went anyway, you know, and I kept thinking, you know, I should run right up there and check this guy, you know, try to help him, but I just I don't know how to explain the feeling that you have as a mother. I did not want my son involved in anything.
 
 [00:09:25] Art Bell:  
@@ -153,25 +153,25 @@ Floating.
 [00:11:56] Caller 1 (Virginia):  
 It's sort of. It's kind of hard to explain.
 
-[00:11:57] Art Bell:  
+[00:12:00] Art Bell:  
 When you say materialized, a fully materialized, as in a solid human being, or sort of-
 
-[00:12:02] Caller 1 (Virginia):  
+[00:12:04] Caller 1 (Virginia):  
 No.
 
-[00:12:03] Art Bell:  
+[00:12:05] Art Bell:  
 Okay.
 
-[00:12:03] Caller 1 (Virginia):  
+[00:12:06] Caller 1 (Virginia):  
 No.
 
-[00:12:04] Art Bell:  
+[00:12:06] Art Bell:  
 I've got it.
 
-[00:12:05] Caller 1 (Virginia):  
+[00:12:07] Caller 1 (Virginia):  
 But very clear though.
 
-[00:12:06] Art Bell:  
+[00:12:08] Art Bell:  
 Yes.
 
 [00:12:09] Caller 1 (Virginia):  
@@ -327,16 +327,16 @@ Yes, like the cats I have. Yeah,
 [00:17:12] Caller 2 (Eric):  
 And she just would she just hated to go in there. She would go in for about a second and just head right back out again. And the one exception to that is every now and then, over the years, she would catch a mouse, and she would take it into the bedroom, and she would kill it there, and she would shake it so vigorously that blood, it's kind of gross, but it would splatter against this one particular wall. It was always in the same place.
 
-[00:17:38] Art Bell:  
+[00:17:40] Art Bell:  
 Oh, great!
 
-[00:17:39] Caller 2 (Eric):  
+[00:17:41] Caller 2 (Eric):  
 So I'd come home-
 
-[00:17:39] Art Bell:  
+[00:17:42] Art Bell:  
 Mouse blood.
 
-[00:17:41] Caller 2 (Eric):  
+[00:17:43] Caller 2 (Eric):  
 Yeah, and I'd come home, and of course I wouldn't be too happy about that.
 
 [00:17:46] Art Bell:  
@@ -345,16 +345,16 @@ No.
 [00:17:47] Caller 2 (Eric):  
 But anyways, after I'd been in that house for a few years, I started experimenting with OBEs. I'd been listening to your show by then for a while and
 
-[00:17:58] Art Bell:  
+[00:18:00] Art Bell:  
 Out-of-body experiences, yeah.
 
-[00:17:59] Caller 2 (Eric):  
+[00:18:02] Caller 2 (Eric):  
 Yes, Albert Taylor. There was a-
 
-[00:18:00] Art Bell:  
+[00:18:03] Art Bell:  
 Yeah, oh yes. Yes, he laid out the groundwork for how to do an OBE.
 
-[00:18:05] Caller 2 (Eric):  
+[00:18:08] Caller 2 (Eric):  
 Yes. And actually, I got his books and a few others. I think Bill Buhlman's books.
 
 [00:18:14] Art Bell:  
