@@ -707,7 +707,7 @@ Oh, absolutely.
 As I've ever heard in my whole life. I mean, just really serious stuff. And I thought it might be fun one night, maybe this night, because you're such an expert in the area to open up the lines to specifically to those stories, just the way we do on Ghost to Ghost, except to get your comment on them because normally, I'm here and my jaw's dropping and I don't have the first inkling of what to say to people except, "Holy smokes" or something, its equivalent.
 
 [01:03:59] Brad Steiger:  
-Or what was it, Billy Batson used to say, "Holy moly" or whatever before he turned into Captain Marvel.
+Or what was it Billy Batson used to say, "Holy moly" or whatever before he turned into Captain Marvel?
 
 [01:04:05] Art Bell:  
 Whatever it is, you can say on radio.
