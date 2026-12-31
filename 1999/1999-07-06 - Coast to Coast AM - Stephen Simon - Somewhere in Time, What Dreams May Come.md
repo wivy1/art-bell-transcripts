@@ -685,7 +685,7 @@ Yes, it will, and I'm very much looking forward to it. 19 years.
 19 years. All right. There are some calls, and I also I want to ask you. By the way, I never knew you did Smokey and the Bandit.
 
 [01:05:41] Stephen Simon:  
-Well, I can't take credit for producing Smokey and the Bandit. That was done by a man named Mort Engelberg. But I was running Rastar at that time, and when the script came in, I was its champion, and we got it made at Universal, and that's what got- Ray promoted me to being the head of the company. And I must tell you, it seems like that's Stephen Simon. The first thousand years.
+Well, I can't take credit for producing Smokey and the Bandit. That was done by a man named Mort Engelberg. But I was running Rastar at that time, and when the script came in, I was its champion, and we got it made at Universal, and that's what got- Ray promoted me to being the head of the company. And I must tell you, it seems like that's Stephen Simon: The First Thousand Years.
 
 [01:06:04] Art Bell:  
 Yeah, that kind of launched you, didn't it? I mean, anytime you spend $4 million on a film and gross $200 million, everybody listens.

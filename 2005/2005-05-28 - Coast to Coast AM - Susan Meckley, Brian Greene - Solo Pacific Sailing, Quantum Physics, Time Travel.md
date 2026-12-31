@@ -621,7 +621,7 @@ Do you think that, given enough years, in addition to the life he had, that he m
 You know, it's hard to say. There was much about the universe that we simply didn't know by, say, the 1950s. We didn't understand the forces that hold the nucleus of an atom together. We didn't understand a tremendous amount about the force that allows radioactive processes to take place, and all of these things that we have really gained insight into since his passing have aided the search for this unified theory. And I think we are hot on the trail today. But I think you know to hope that Einstein would have been able to do that in the '50s, or even if he lived until the '60s, I think even that would have been too much for him.
 
 [00:52:41] Art Bell:  
-All right, maybe you can get this to us in a way that a layman would understand. But here's the question: if somebody tomorrow were to discover this equation, perhaps no bigger than your thumb, that would unify everything-the theory of everything. I think it's called.
+All right, maybe you can get this to us in a way that a layman would understand. But here's the question: if somebody tomorrow were to discover this equation, perhaps no bigger than your thumb, that would unify everything-the theory of everything, I think it's called.
 
 [00:52:58] Brian Greene:  
 Yep.
