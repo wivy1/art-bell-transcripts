@@ -1710,13 +1710,16 @@ No, actually, I found that when I'm with my mate, I usually blurt things out, an
 Pillow talk.
 
 [01:23:17] Caller 32 (Sean):  
-No, not necessarily. Just you know, walking around the house, we're talking with one any one of the five cats, and I'll just blurt something out to her, and so she'll kind of look at me strangely. And-
+No, not necessarily. Just you know, walking around the house, we're talking with one, any one-
+
+[01:23:22] Art Bell:  
+Okay.
+
+[01:23:22] Caller 32 (Sean):  
+of the five cats, and I'll just blurt something out to her, and so she'll kind of look at me strangely. And-
 
 [01:23:28] Art Bell:  
 All right, good enough. But again, I hope that prediction does not come true. I fear it might. There are already indications that, with the dollar weakening as it is, there may be movement to other currencies. And to see the world begin to center on another currency other than the U.S. dollar. That would definitely be what you would have to call the beginning of the end for the heyday of America, wouldn't it? Not to say, I suppose, that we could not rise once again if we began doing the right things, but to see oil traded with a different currency would be a very worrisome sign indeed. Well, okay, east of the Rockies, happy new year. You're on the air.
-
-[01:24:12] Caller 33 (Dan):  
-Anyone in the live cast? And I was just-
 
 [01:24:14] Art Bell:  
 Hello.
