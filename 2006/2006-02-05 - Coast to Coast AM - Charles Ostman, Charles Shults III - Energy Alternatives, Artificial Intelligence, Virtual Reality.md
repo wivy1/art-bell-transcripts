@@ -347,7 +347,7 @@ Gee, second or third, fourth look, it wasn't quite how we saw it to be. This is 
 Yeah, but you know, Charles, oil wells are beginning to dry up. I mean, that's happening. They are. There are a few strange people out there who say, "Oh no, look, they're refilling." But you know, actually, they don't seem to be, Charles. They don't fill up at the rate.
 
 [00:24:20] Charles Ostman:  
-And this is where it gets very complicated. By the way, a very good book and a very smart guy to listen to. If you don't like me, to all go listen to this fellow. His name is Matthew Simmons. I've talked to him a number of times. He's probably one of the top energy analysts.
+And this is where it gets very complicated. By the way, a very good book and a very smart guy to listen to. If you don't like me at all, go listen to this fellow. His name is Matthew Simmons. I've talked to him a number of times. He's probably one of the top energy analysts.
 
 [00:24:34] Art Bell:  
 And what does he say?

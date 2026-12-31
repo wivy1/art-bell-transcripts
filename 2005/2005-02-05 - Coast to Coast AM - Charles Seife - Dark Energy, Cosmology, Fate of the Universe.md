@@ -1650,7 +1650,7 @@ Yeah, it was a very interesting book. I don't agree with all of what he said. In
 Well, what if dark matter itself is part of that theorem?
 
 [02:08:38] Charles Seife:  
-Well, dark matter is going to be part of a unifying theorem, and in fact, the candidates like string theory for the unified theorem do produce natural candidates for the dark matter that's unknown. That's part of what is getting all these people so excited in the next decade, we may actually figure out what particle is responsible for dark matter. And if we find out, we can extend what's known as the Standard Model, which is known to not be sufficient to explain everything. And once you extend that model, you might be on the edge of a unified theory.
+Well, dark matter is going to be part of a unifying theorem, and in fact, the candidates like string theory for the unified theorem do produce natural candidates for the dark matter that's unknown. That's part of what is getting all these people so excited. In the next decade, we may actually figure out what particle is responsible for dark matter. And if we find out, we can extend what's known as the Standard Model, which is known to not be sufficient to explain everything. And once you extend that model, you might be on the edge of a unified theory.
 
 [02:09:21] Art Bell:  
 All right, hold it right there. We're at the top of the hour. Charles Seife is my guest, and when we come back, it's going to be up to all of you. This is the kind of guy who you can look at straight in the eye and ask, "How high is the sky?" and he'll proffer an answer. So it should be interesting. Lots of questions. Lots and lots of questions. I'm sure you've got them. You know the numbers. Here we are.
