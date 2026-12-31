@@ -1493,10 +1493,22 @@ Oh, I think there are frauds in every single field, not only mediumship, but I t
 Well, in mediumship, what do you think the percentage of frauds might be?
 
 [01:21:52] James Van Praagh:  
-It's hard to say. I mean, the people that are out there with psychic stores, I really am leery of all those. I really am. I'm sorry to say, but I'm very leery. Tarot card readers out there with the
+It's hard to say. I mean, the people that are out there with psychic stores, I really am leery of all those. I really am. I'm sorry to say, but I'm very leery.
+
+[01:21:59] Art Bell:  
+You mean the -
+
+[01:22:00] James Van Praagh:  
+Tarot card readers out there with the -
 
 [01:22:02] Art Bell:  
-Fully licensed psychic, guaranteed to know what the future holds.
+The fully licensed psychic,
+
+[01:22:03] James Van Praagh:  
+Yeah.
+
+[01:22:04] Art Bell:  
+guaranteed to know what the future holds.
 
 [01:22:06] James Van Praagh:  
 Yeah, yeah, yeah. I'm very leery, very skeptical. There are some people that you know. I'm not naming names. There are people out there that I know that are on television that are have an ability, but they don't have any bit of compassion with the work they do, or compassion for the people they're working for, and just that's the way they are. That's just the way they are.

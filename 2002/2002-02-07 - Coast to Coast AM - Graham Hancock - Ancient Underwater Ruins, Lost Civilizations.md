@@ -1065,10 +1065,16 @@ Believe it or not, although India has fabulous coasts and a very long coastline,
 Yeah, I understand that these were shark-infested waters.
 
 [01:43:47] Graham Hancock:  
-Well, it's not only that. It's just that the scuba diving as a culture has never really developed in India. There is commercial diving, but there's no-I mean, people who are diving to free anchors and bring up salvage and so on. But there's no leisure diving. So immediately, anybody diving in India has huge problems of supply, getting compressors, getting tanks, all of this kind of thing.
+Well, it's not only that. It's just that the scuba diving as a culture has never really developed in India. There is commercial diving, but there's no-I mean, people who are diving to free anchors and bring up salvage and so on. But there's no leisure diving. So immediately, anybody diving in India has huge problems of supply, getting compressors, getting tanks, all of this-
+
+[01:44:08] Art Bell:  
+Mm.
+
+[01:44:08] Graham Hancock:  
+Kind of thing.
 
 [01:44:09] Art Bell:  
-Yes,
+Yes.
 
 [01:44:09] Graham Hancock:  
 You just can't do it. And as soon as you start to do it, it's referred back to the government, and they say, "Well, why do you want to dive?" And they quite strictly control their waters. So it took a very long time to just get permission to dive there, and then because there are no logistics and no facilities, it was necessary for India's National Institute of Oceanography to go there also to bring in a portable compressor so that we could have air in our tanks.
@@ -1484,7 +1490,25 @@ It was a period of 10,000 years between 17,000 and 7,000 years ago, and that's w
 Exactly right. Exactly right. So that's what I meant when I said one sort of supports the other in a way.
 
 [02:18:31] Graham Hancock:  
-Yes, very, very much so, and the dating supports. And you know, I mean, to raise a name that everybody has heard, which is the name of Atlantis. You know, what is these. I don't know how it is in America, but in Britain, if you talk about Atlantis, you're automatically considered to be mad. You don't need to do anything else to qualify for the madhouse. Just say the word Atlantis, and they'll put you in it. However, it's a very that's a very irrational view of Atlantis. What's intriguing about the Plato story of Atlantis is that he actually puts a date on it, which very few myths do. He said that it happened 9,000 years before the story reached the Greeks, and that takes us back to 9,600 BC, which is 11,600 years ago, and that's smack in the middle of one of the big episodes of sea level rise at the end of the ice age.
+Yes, very, very much so, and the dating supports. And you know, I mean, to raise a name that everybody has heard, which is the name of Atlantis. You know, what is these. I don't know how it is in America, but in Britain, if you talk about Atlantis, you're automatically considered to be mad. You don't need to do anything else to qualify for the madhouse. Just say the word Atlantis, and they'll put you in it. However, it's a very that's a very irrational view of Atlantis. What's intriguing about the Plato story of Atlantis is that he actually puts a date on it, which very few myths do. He said that it happened 9,000 years before the story reached the Greeks, and that takes us back-
+
+[02:19:14] Art Bell:  
+Ah.
+
+[02:19:15] Graham Hancock:  
+To 9,600 BC-
+
+[02:19:17] Art Bell:  
+Right.
+
+[02:19:17] Graham Hancock:  
+Which is 11,600 years ago-
+
+[02:19:19] Art Bell:  
+Right.
+
+[02:19:19] Graham Hancock:  
+And that's smack in the middle of one of the big episodes of sea level rise at the end of the ice age.
 
 [02:19:23] Art Bell:  
 So-
@@ -1778,7 +1802,13 @@ Hi. This is Mike from Amargosa calling.
 Yes, sir.
 
 [02:43:16] Caller 21 (Mike):  
-I wanted to say something about earthquakes in two of the areas that Graham described in India.
+I wanted to say something about earthquakes in two of the areas that Graham described-
+
+[02:43:22] Graham Hancock:  
+Mm-hmm.
+
+[02:43:22] Caller 21 (Mike):  
+In India.
 
 [02:43:23] Graham Hancock:  
 Yeah.
@@ -1787,13 +1817,13 @@ Yeah.
 In October, there was a 0.6 earthquake in the ocean, 50 kilometers from Pondicherry.
 
 [02:43:31] Graham Hancock:  
-Yep.
+Yep. That's in the east- on the east coast of India, yeah.
 
-[02:43:32] Caller 21 (Mike):  
-That's in the east on the east coast of India.
+[02:43:34] Caller 21 (Mike):  
+Yeah, southeast.
 
-[02:43:34] Graham Hancock:  
-Yeah. Yeah, southeast. Yeah.
+[02:43:35] Graham Hancock:  
+Yeah.
 
 [02:43:35] Caller 21 (Mike):  
 And it, I happened to be around 150 kilometers from there at the time, so I can tell you for sure there was an earthquake.
@@ -2122,8 +2152,11 @@ They seem to attract or concentrate kinetic or magnetic energies. Now, if you kn
 [03:03:49] Graham Hancock:  
 I'm getting into an area that's out of my depth here.
 
-[03:03:51] Caller 27 (David):  
-Yeah. Okay, the Great Wall. Okay, here's one: the Great Wall of China. Could that not have been built as a water break?
+[03:03:51] Art Bell:  
+Yeah, and-
+
+[03:03:52] Caller 27 (David):  
+Okay, the Great Wall. Okay, here's one: the Great Wall of China. Could that not have been built as a water break?
 
 [03:03:56] Graham Hancock:  
 I think very unlikely. I've walked the Great Wall of China, and I don't think it was a water break at all.

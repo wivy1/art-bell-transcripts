@@ -226,7 +226,19 @@ It's amazing the number of people who come to visit.
 Listen, I want to pass along a quick message that comes to you from everybody in the Grassy Knoll. That's a chat room on AOL. It says on behalf of everybody in the Grassy Knoll, Richard C. Hoagland is under a sentence of death, life, or whatever we can give him for every answer that goes any longer than two minutes.
 
 [00:11:24] Richard C. Hoagland:  
-The Grassy Knoll chat room. Okay. Anyway, John stopped by and we were discussing Mars. Right. This is why it's a segue. And he pointed out something very intriguing and very disturbing, which gets back to why the Japanese may not trust us. Remember during one of the early shows when we were talking about the April 5th photos and we were matching the fingerprints on the raw data.
+The Grassy Knoll chat room. Okay.
+
+[00:11:30] Art Bell:  
+Yeah.
+
+[00:11:31] Richard C. Hoagland:  
+Anyway, John stopped by and we were discussing Mars.
+
+[00:11:35] Art Bell:  
+Right.
+
+[00:11:35] Richard C. Hoagland:  
+This is why it's a segue. And he pointed out something very intriguing and very disturbing, which gets back to why the Japanese may not trust us. Remember during one of the early shows when we were talking about the April 5th photos and we were matching the fingerprints on the raw data.
 
 [00:11:52] Art Bell:  
 That's right.
@@ -397,10 +409,10 @@ Even with the great highways and so forth they have in L.A., they would probably
 Well, given that a small object, you know, a few tens of feet across, would be the equivalent of a 30 to 50 megaton airburst,
 
 [00:26:46] Art Bell:  
-And
+Hmm.
 
 [00:26:47] Richard C. Hoagland:  
-That would effectively eliminate several million people. Even in an all-out mass panic, you're not going to kill several million people. So the numbers there don't wash. But this is all the downside. The good side is, and this is what I want to talk about tonight. I have just published on the web this very extensive fifty-page hyperdimensional paper.
+And that would effectively eliminate several million people. Even in an all-out mass panic, you're not going to kill several million people. So the numbers there don't wash. But this is all the downside. The good side is, and this is what I want to talk about tonight. I have just published on the web this very extensive fifty-page hyperdimensional paper.
 
 [00:27:04] Art Bell:  
 I know.
@@ -1336,10 +1348,10 @@ Okay.
 And you can send more than a dollar, guys. In fact, you can send up to what? $720, I think, is allowed by state law.
 
 [01:17:26] Art Bell:  
-Yeah, but even if that's all you sent was a. Oh my God!
+Yeah, but even if that's all you sent was a buck or something.
 
 [01:17:29] Richard C. Hoagland:  
-If just the people listening were to send $1, say this is for God, country, and honesty.
+Oh my God! If just the people listening were to send $1, say this is for God, country, and honesty.
 
 [01:17:35] Art Bell:  
 Yep.
@@ -1373,7 +1385,7 @@ Right?
 [01:21:28] Richard C. Hoagland:  
 Of Susan Terebey, this young astrophysicist in Pasadena, who set up her own corporation, the Extrasolar Research Corporation, and got a grant from NASA to basically look for planets around other stars. Well, she found, as part of her Hubble observing time, this funny little spark of light at the end of a long streak in a dust cloud of a double star system located about 450 light years away in Taurus, called I think TMC-1, or Taurus Molecular Cloud Number One. And what we've done in the paper is using Susan Terebey's discovery layout when they, I mean, they are giving her everything in the kitchen sink to verify her discovery in the next couple of months, beginning in August. All right, they're giving her more Hubble time, they're giving her time on Keck, they're giving her time on infrared telescopes. I mean, they're making everything available to Susan Terebey to verify that this is a planet. By the way, this is the same agency which is not taking any more pictures of Cydonia. Just want to put that on the record. Okay. So one of the things we're proposing in the paper is that if Susan is looking at this object and trying to verify that it is a runaway planet, there are certain signatures in her data which will become apparent as she takes information from the various telescopes that will either support or refute the hyperdimensional model as applied to that kind of planetary system. And so we laid out those parameters in this paper, and they're there on the website. We then extended this to astronomy observations that could be made by NASA and/or their subcontractors of major objects in this solar system, particularly the giant outer planets, Saturn, Jupiter, Uranus, and Neptune.
 
-What is probably not well known by most people, but they can know it if they go to the web, is that those four outer planets, the big guys, are all glowing. Remember the old textbook astronomy definition of a planet, Art, that a planet shown by reflected light and stars shown by internal energy.
+What is probably not well known by most people, but they can know it if they go to the web, is that those four outer planets, the big guys, are all glowing. Remember the old textbook astronomy definition of a planet, Art, that a planet shone by reflected light and stars shone by internal energy?
 
 [01:23:36] Art Bell:  
 Yes.
@@ -1696,7 +1708,13 @@ All right, you ready for some calls?
 I'm ready.
 
 [01:37:51] Art Bell:  
-Here it comes. Wildcard Line, you're on the air with Richard C. Hoagland. Hi. Hello. Hi, where are you?
+Here it comes. Wildcard Line, you're on the air with Richard Hoagland. Hi.
+
+[01:37:56] Caller 1 (Jeannie):  
+Hello?
+
+[01:37:56] Art Bell:  
+Hi, where are you?
 
 [01:37:58] Caller 1 (Jeannie):  
 I'm Jeannie from Sunrise, Florida, and I'm listening to you on WFTL, which I guess stands for W Fort Lauderdale.
@@ -2451,7 +2469,7 @@ All right, my friend. As usual, it's not really goodbye, but until next time.
 Or as they say in Paris, au revoir.
 
 [02:11:43] Art Bell:  
-I do say that, Richard. Thank you.
+They do say that. Richard, thank you.
 
 [02:11:45] Richard C. Hoagland:  
 Thanks, Art.

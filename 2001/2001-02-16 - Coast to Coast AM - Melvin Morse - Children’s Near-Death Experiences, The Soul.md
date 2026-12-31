@@ -68,7 +68,13 @@ Oh, you're kidding.
 Yeah, it's you know it's bad for you to have your heart stop beating, Art. Now a lot of it depends. You know, if in the operating room your heart stops beating really quickly, that's you know they can just put the paddles on and restart it, but if you're talking about in the field, now the Seattle area for adults has one of the highest success rates, and I think their success rate is in the 5% or 10% range.
 
 [00:08:26] Art Bell:  
-5% or 10%. Yeah, but it is not good to have your heart stop beating. Well, you know, then that's really something the American public should know because if you watch movies and TV, you'd figure that at least you've got a 50-50 or better shot, according to television and the movies.
+5% or 10%.
+
+[00:08:26] Melvin Morse:  
+But- yeah, but it is not good to have your heart stop beating, that's for sure.
+
+[00:08:27] Art Bell:  
+But that's a high rate. Well, you know, then that's really something the American public should know because if you watch movies and TV, you'd figure that at least you've got a 50-50 or better shot, according to television and the movies.
 
 [00:08:42] Melvin Morse:  
 Well, here's a better way to look at it. Art, at Seattle Children's Hospital, where you know we resuscitate children from a four-state area. You know the Idaho, Montana, Alaska, etc.
@@ -464,19 +470,25 @@ The God of the Bible.
 The God of the Bible.
 
 [00:34:56] Melvin Morse:  
-Oh gosh, no. Well, I think that's what I'm saying.
+Oh gosh, no. Well, I didn't want to say-
 
 [00:34:59] Art Bell:  
-What was that?
+Gosh, what was that? Was that "gosh, no"?
 
 [00:35:00] Melvin Morse:  
-Gosh, no.
+"Gosh, no" so quickly, but I-
 
-[00:35:00] Art Bell:  
-So quickly. No, that's fine. Are you saying "gosh, no"?
+[00:35:02] Art Bell:  
+No, that's fine. Are you saying "gosh, no"?
 
 [00:35:04] Melvin Morse:  
-Yeah, no. I think that the God of the Bible is more. You know, that was just you know that's you know the Bible. I'm sure you are aware was a series of books written by human beings over you know several hundred period of time and you know mostly is you know just you know shows what their internal spiritual life was like but you know no no I don't think that there's a you know that God is some sort of male being that is you know watching our every moves or anything like that.
+Yeah, no.
+
+[00:35:04] Art Bell:  
+Okay.
+
+[00:35:05] Melvin Morse:  
+I think that the God of the Bible is more. You know, that was just you know that's you know the Bible. I'm sure you are aware was a series of books written by human beings over you know several hundred period of time and you know mostly is you know just you know shows what their internal spiritual life was like but you know no no I don't think that there's a you know that God is some sort of male being that is you know watching our every moves or anything like that.
 
 [00:35:36] Art Bell:  
 You saw the movie Contact, right?
@@ -776,7 +788,13 @@ Sure. Why not? I mean, of course. You know, the actual imagery of the experience
 Oh yes, yes, I've interviewed Dr. Rawlings.
 
 [00:51:39] Melvin Morse:  
-Well, then you know he's right from the Bible Belt. Yes, a great percentage of his patients have a very literal belief in heaven and hell, so of course that's the imagery that would be reflected on them.
+Well, then you know he's right from the Bible Belt.
+
+[00:51:41] Art Bell:  
+Yes, he is.
+
+[00:51:41] Melvin Morse:  
+A great percentage of his patients have a very literal belief in heaven and hell, so of course that's the imagery that would be reflected on them.
 
 [00:51:49] Art Bell:  
 But you say that. But okay, let me briefly review Sarah's NDE. Sarah was a church volunteer, a young lady. Sarah was on her way home from church. She was riding her bicycle, and she got hit at high speed from the rear. She was clinically dead for a long time. She was the sweetest little thing you can imagine, a believer with faith, and she went to hell. In part, at least, she went to hell, doctor.
@@ -785,7 +803,7 @@ But you say that. But okay, let me briefly review Sarah's NDE. Sarah was a churc
 Now, well, in her mind, I mean, she went to the hell that she knew of her own personal psychology. I don't get hung up on the individual elements of the experience. Art,
 
 [00:52:37] Art Bell:  
-I'm trying not to, but I've never-
+I'm trying not to, but I've heard-
 
 [00:52:38] Melvin Morse:  
 Yeah. When you look cross-culturally, let's just take step back from her experience. We went to Japan. We heard over 400 Japanese near-death experiences. I worked with a psychiatrist at the University of Tokyo.
@@ -1253,16 +1271,13 @@ Absolutely, and remote viewing is well established. No one, you know, well, agai
 So now, do you think that your research, as you have articulated it tonight, removes the fear of dying?
 
 [01:21:19] Melvin Morse:  
-Oh, absolutely. I'm not afraid to die.
+Oh, absolutely. I'm not afraid to die. First of all-
 
-[01:21:21] Art Bell:  
-First of all, why?
-
-[01:21:22] Melvin Morse:  
-I mean, if you think there's going to be a brief little a spurt of consciousness and then blackness,
+[01:21:22] Art Bell:  
+Why? I mean, if you think there's going to be a brief little spurt of consciousness and then blackness, in other words, that-
 
 [01:21:30] Melvin Morse:  
-Another- one piece of information that I've learned from children that you know we haven't really talked about that is that something that is so important to you accompanies you and helps you with the dying experience and you know, with children, you see this so dramatically. You know, they'll tell you that either maybe it was their blankie, maybe it was a pet who died.
+There's one piece of information that I've learned from children that you know we haven't really talked about that is that something that is so important to you accompanies you and helps you with the dying experience and you know, with children, you see this so dramatically. You know, they'll tell you that either maybe it was their blankie, maybe it was a pet who died.
 
 [01:21:53] Art Bell:  
 Yes.
@@ -1931,10 +1946,10 @@ Yeah, east of the Rockies. You're on the air with Dr. Melvin Morse. Hi. Hello. G
 Hello.
 
 [02:00:55] Art Bell:  
-Yes, hello. I see you are there.
+Yes, hello. I see you are there. Barely.
 
 [02:00:57] Caller 3 (Shane):  
-Bear late here.
+I'm here.
 
 [02:00:57] Art Bell:  
 Yes.
@@ -2366,16 +2381,22 @@ Doctor.
 Yeah, boy, I'm going to pass on that. Art, I think that's way that's outside my area of expertise.
 
 [02:26:47] Caller 6 (Michael):  
-Well, actually, no, it doesn't really require any expertise because if you make the assumption that mankind was produced by evolution, and they have...
+Well, actually, no, it doesn't really require any expertise because if you make the assumption that mankind was produced by evolution, and therefore-
+
+[02:26:56] Melvin Morse:  
+Yeah, that is my-
 
 [02:26:56] Art Bell:  
-Yeah, let's find out. Let's find out if you do, right, Doctor.
+No, let's find out. Let's find out if you do, right, Doctor? You are-
 
 [02:26:59] Melvin Morse:  
 Absolutely, I think that we evolved.
 
+[02:26:59] Art Bell:  
+Evolution. Evolution. All right.
+
 [02:27:01] Caller 6 (Michael):  
-All right, all right. Okay, with that assumption on the table, then we must also assume that there's a possibility that evolution has occurred elsewhere in the universe, and that it may have occurred at a much earlier date than it occurred here, and therefore there may be beings with much more sophisticated technology than we have on this planet.
+All right. Okay, with that assumption on the table, then we must also assume that there's a possibility that evolution has occurred elsewhere in the universe, and that it may have occurred at a much earlier date than it occurred here, and therefore there may be beings with much more sophisticated technology than we have on this planet.
 
 [02:27:21] Art Bell:  
 All right, hold it there, caller.
@@ -2432,7 +2453,13 @@ Well, that didn't get there by accident.
 Yeah, but I don't know why that would negate the concept of evolution. It just pushes evolution back a few you know million years or billion years or what have you. And when you look at like I was saying before the break, the Christian de Duve, Nobel Prize-winning molecular biologist, he says that there is an imperative in the universe to evolve towards conscious life. So you know, not just that we evolve, but that you know specifically that we evolve towards conscious life. So if that's true, then I think it is reasonable that we have evolved you know in multiple places throughout the universe. I'm not sure why that you know, I'm not sure. The leap I don't understand is you know is why that then sort of solidifies the Bible's.
 
 [02:33:36] Art Bell:  
-Oh, I'm with you there. I there may have been some further crashing point that we missed unfortunately that would have gone in that direction, but I don't see how, from where he went. Yeah, yeah, west of the Rockies. You're on the air with Dr. Melvin Morse. Hi.
+Oh, I'm with you there. I there may have been some further crashing point that we missed unfortunately that would have gone in that direction, but I don't see how, from where he went.
+
+[02:33:46] Melvin Morse:  
+Yeah.
+
+[02:33:47] Art Bell:  
+Yeah, west of the Rockies. You're on the air with Dr. Melvin Morse. Hi.
 
 [02:33:50] Caller 7:  
 Good morning, Art.
