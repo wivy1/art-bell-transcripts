@@ -593,13 +593,19 @@ Oh yeah. Ha. I had that. That caught my mind many times.
 I mean, it might be just plain old karma. And so, in other words, this guy ruined jobs for you. Well, that that is indeed seriously damaging. So that's why you are now without job, without home, more or less on the move.
 
 [00:40:36] John Draper:  
-Well, sort of. I've actually been invited to quite a few places, and I am considering taking up some invitations on these places. And I'm at the moment just enjoying my freedom of being able to travel around and not have any particular place that I have to go to. Freedom
+Well, sort of. I've actually been invited to quite a few places, and I am considering taking up some invitations on these places. And I'm at the moment just enjoying my freedom of being able to travel around and not have any particular place that I have to go to.
 
 [00:40:57] Art Bell:  
-Is good. Freedom is good, isn't it, John?
+Freedom is good. Freedom is good, isn't it, John?
 
 [00:40:58] John Draper:  
-Yeah, I am enjoying the freedom, and I'm making the best of it.
+Yeah, I am enjoying the freedom, and-
+
+[00:41:01] Art Bell:  
+And we'll-
+
+[00:41:02] John Draper:  
+I'm making the best of it.
 
 [00:41:03] Art Bell:  
 John, John, hold on. We're at the top of the hour. Just hang in there. We'll be right back. This is CBC.
@@ -854,10 +860,10 @@ You are absolutely. You are absolutely a pure amateur.
 Oh, I was. I was a pure hacker. I was the hacker.
 
 [00:48:31] Art Bell:  
-Well, amateur as opposed to professional, I suppose. When you turn around, start selling this stuff, and
+Well, amateur as opposed to professional, I suppose. When you turn around, start selling this stuff, and then you're a pro.
 
-[00:48:36] John Draper:  
-Then you're. In that context, yeah, I guess you're right.
+[00:48:35] John Draper:  
+Okay. In that context, yeah, I guess you're right.
 
 [00:48:38] Art Bell:  
 Yeah.
@@ -869,7 +875,7 @@ So, at this point, I- Woz was selling these things.
 You-
 
 [00:48:48] John Draper:  
-And I remember him putting a little note inside the little blue box, saying he he has the whole world in his hands. One of the things that was did with the box was he called the Vatican and asked to talk to the Pope.
+And I remember him putting a little note inside the little blue box, saying he he has the whole world in his hands. One of the things that Woz did with the box was he called the Vatican and asked to talk to the Pope.
 
 [00:49:09] Art Bell:  
 Really?
@@ -1061,13 +1067,13 @@ They are the masters of communication, but within their system, their communicat
 I understand. And
 
 [00:54:42] John Draper:  
-So it was not. It was not uncommon, if you used the right telephone company, dark, to just simply get the regular old operator to do things for you and put you up on certain lines.
+So it was not. It was not uncommon, if you used the right telephone company jargon, to just simply get the regular old operator to do things for you and put you up on certain lines.
 
 [00:54:53] Art Bell:  
-Yes. I yeah I get that. I can imagine that's absolutely true. Because
+Mm-hmm. Yeah, I get that. I can imagine that's absolutely true.
 
 [00:54:59] John Draper:  
-Back in those days, it was not a problem.
+Because back in those days, it was not a problem.
 
 [00:55:01] Art Bell:  
 Okay. So you could do that, and then you could jump in on the middle of anybody.
@@ -1100,13 +1106,13 @@ So I guess the phone company read the Esquire article. They probably went cracke
 In a very big way.
 
 [00:56:14] Art Bell:  
-Yeah, oh, I can imagine. In other words, you were a bunch of
+Yeah, oh, I can imagine. In other words, you were a bunch of-
 
 [00:56:17] John Draper:  
 That would be the understatement of the year.
 
 [00:56:19] Art Bell:  
-You were like a natt on a natt on Bell's butt, so to speak.
+You were like a gnat on Bell's butt, so to speak.
 
 [00:56:24] John Draper:  
 Yeah.
@@ -1322,10 +1328,10 @@ No, he didn't. He said he was very methodical and very businesslike. He says, "W
 Yeah.
 
 [01:03:11] John Draper:  
-So they went through the discovery process, and they discovered that they had some my equipment, and they were looking to possess it. So they had
+So they went through the discovery process, and they discovered that they had some of my equipment, and it was illegal for me to possess it. So they had me.
 
 [01:03:20] Art Bell:  
-Any. They had you on possession.
+They had you on possession.
 
 [01:03:21] John Draper:  
 Yeah.
@@ -1912,10 +1918,16 @@ Yeah.
 So to get him off my back, I said, "Look, you know, I don't want to do this, but just to get you off my back, I'll do it just one time, Martha. You know." And he says, "Well, can I try it now on this on this payphone?" He unfortunately picked the place, you know. As he says, "Can you meet me at this restaurant at such and such a time and place?" And what happened was he made prior arrangements for the FBI to have a phone tap.
 
 [01:20:53] Art Bell:  
-Oh God! All right, look, you two, caller, hold on the line. We've got a newscast coming up. I'll hold you on, okay? Okay. All right, stay there, and Captain, you stay where you are, all right? I'm right
+Oh God! All right, look, you two, caller, hold on the line. We've got a newscast coming up. I'll hold you on, okay?
+
+[01:21:01] Caller 2 (Steve):  
+Okay.
+
+[01:21:01] Art Bell:  
+All right, stay there, and Captain, you stay where you are, all right?
 
 [01:21:05] John Draper:  
-Here.
+I'm right here.
 
 [01:21:06] Art Bell:  
 All right, and so are we, and we will continue after this break. Captain Crunch, Captain Crunch, the amazing, back shortly. My guest is Captain Crunch, otherwise known as John Draper. In his honor, the honor accorded to an old con.
@@ -4390,17 +4402,17 @@ I actually didn't hear that part. I, I, well, you know, the operator earlier fro
 [02:34:17] Art Bell:  
 Yeah, but she- Thank you. She did say though that if they suspect, they let it go through, but they turn it over to security. Is what she said. Is that right, John?
 
-[02:34:27] Caller 25 (Mike):  
-Yeah, they well, except Captain said, when when she detects something funny going on, she just punches
+[02:34:28] John Draper:  
+Yeah, they- Well, like the operator said, when she detects something funny going on, she just punches in a code.
 
-[02:34:36] Art Bell:  
-In a code. Yeah, and that nails a line.
+[02:34:37] Art Bell:  
+Yeah, okay. And that nails a line?
 
-[02:34:39] Caller 25 (Mike):  
-I'm sure it identifies the line somehow. Marks it, as it were.
+[02:34:39] John Draper:  
+I'm sure it identifies the line somehow.
 
-[02:34:45] Art Bell:  
-First-time caller line. You're on the air with Captain Crunch. Hello.
+[02:34:42] Art Bell:  
+Hmm. Marks it, as it were. First-time caller line. You're on the air with Captain Crunch. Hello.
 
 [02:34:49] Caller 26 (Dave):  
 Hello.
@@ -5445,29 +5457,41 @@ Good morning. This is Mr. White, area code six zero two. And I basically want to
 [03:05:42] Art Bell:  
 All right, good question.
 
-[03:05:45] Caller 39 (Mr. White):  
-Yeah. Well, computers are complicated things. Software is complicated thing. There are many, many, many ways of writing a program, and a program can be written one way and can be written a totally different way, and have a totally different, and have yet the same behavior, but maybe inside have it be totally different. Computers a very complicated thing.
+[03:05:45] John Draper:  
+Yeah. Well, computers are complicated things. Software is complicated thing. There are many, many, many ways of writing a program, and a program can be written one way and can be written a totally different way, and have a totally different, and have yet the same behavior, but maybe inside have it be totally different. Computers are very complicated things.
 
 [03:06:09] Art Bell:  
 No matter what we do, our privacy is going to continue to be eroded, isn't it?
 
-[03:06:14] Caller 39 (Mr. White):  
+[03:06:14] John Draper:  
 Yeah, and there's going to be some thing inside that computer, or I mean, some program inside that computer that that may not behave right. Maybe some fluke, maybe some glitch, cause that program to branch off to somewhere else.
 
 [03:06:30] Art Bell:  
 Mm-hmm. It happens, yes.
 
-[03:06:32] Caller 39 (Mr. White):  
+[03:06:32] John Draper:  
 So it's really hard to have something totally secure.
 
 [03:06:39] Art Bell:  
-Well, and it's going to get increasingly hard. The complexity
+Well, and it's going to get increasingly hard. People are-
 
-[03:06:42] Caller 39 (Mr. White):  
-Of machines increase. It's that seems to be the trend. It's going to get worse.
+[03:06:42] John Draper:  
+As complexity of machines increase, it's- that seems to be the trend.
+
+[03:06:47] Art Bell:  
+Mm-hmm.
+
+[03:06:47] John Draper:  
+It's going to get worse.
 
 [03:06:48] Art Bell:  
-Chaos theory eventually. Yeah. All right. Wildcat line, you're on the air with Captain Crunch. Hello.
+Chaos theory eventually.
+
+[03:06:51] John Draper:  
+Yeah.
+
+[03:06:52] Art Bell:  
+All right. Wildcat line, you're on the air with Captain Crunch. Hello.
 
 [03:06:55] Caller 40:  
 Hello.
@@ -5812,10 +5836,10 @@ No, these are collect calls to me. My answering machine and everything picked it
 All right, now listen to what he says. I think he's okay.
 
 [03:13:35] John Draper:  
-Let me say that. Let me say something here now. A lot of the new equipment that the phone company is installing allow you to be able to have speech detection on collect calls. What
+Let me say that. Let me say something here now. A lot of the new equipment that the phone company is installing allow you to be able to have speech detection on collect calls.
 
-[03:13:49] Art Bell:  
-Do you mean?
+[03:13:50] Art Bell:  
+What do you mean?
 
 [03:13:51] John Draper:  
 Well, when you make a collect call now on some phones, especially some of the phones that are in the prisons that only allow you to make collect calls, it's possible to fool those machines and to get to accept your call.

@@ -1490,13 +1490,25 @@ I do.
 [02:20:02] Bill Sweet:  
 We've talked about it from time to time. Yes, we knew that there were good and bad consequences to this, and it can drive you crazy. In fact, the article that I was mentioned from U.S. News and World Report on this research of the brain.
 
-They would ask people, "Would you kill your child?" And of course, immediately the brain they would go crazy. No, no, no. Then they gave them a scenario. Well, what about this? What if you were in Germany during World War II, and the Germans were coming in, you were Jewish people,
+They would ask people, "Would you kill your child?" And of course, immediately the brain they would go crazy. No, no, no. Then they gave them a scenario. Well, what about this? What if you were in Germany during World War II,
+
+[02:20:28] Art Bell:  
+Mm-hmm.
+
+[02:20:28] Bill Sweet:  
+And the Germans were coming in, you were Jewish people,
 
 [02:20:32] Art Bell:  
-And
+Mm-hmm.
 
 [02:20:33] Bill Sweet:  
-The whole town was huddled in a underneath the house in a basement, and you had a child that was crying, and you knew that the only way you couldn't be found by those soldiers was if you covered the child's mouth and smothered and had to kill it, because if you didn't kill that child, everybody would be killed. Then would you kill your child? And then the brain activity went crazy. You had all these conflicts and everything, just incredible. But the point was, is that there was that there are situations where things have to be done for the greater good.
+And the whole town was cuddled in a- underneath the house in a basement, and you had a child that was crying, and you knew that the only way you couldn't be found by those soldiers was if you covered the child's mouth and smothered and had to kill it, because if you didn't kill that child, everybody would be killed.
+
+[02:20:48] Art Bell:  
+Yes.
+
+[02:20:48] Bill Sweet:  
+Then would you kill your child? And then the brain activity went crazy. You had all these conflicts and everything, just incredible. But the point was, is that there was that there are situations where things have to be done for the greater good.
 
 [02:21:02] Art Bell:  
 Okay, that really does suggest the possibility that they ran into something.
@@ -1827,13 +1839,13 @@ Maybe you do
 Because what happens in research is that it seems that you're able to get these things to work a few times, and then the resistance out there in consciousness, the defense mechanisms of the mind, et cetera, get to work and don't let it happen again because then it can be proven. It's okay you can have this happen once or twice or something, but if you could actually prove there's a law operating here in consciousness, well, they don't want that. Then the secret's out, the jig's up, and so.
 
 [02:40:15] Art Bell:  
-Believe me, Bill, I went over that threshold long before I got to eleven. I went way over that threshold, Bill. I saw it working. I I
+Believe me, Bill, I went over that threshold long before I got to eleven. I went way over that threshold, Bill. I saw it working. I-
 
 [02:40:25] Bill Sweet:  
 Consistently.
 
 [02:40:26] Art Bell:  
-Oh yeah.
+Oh yeah. I-
 
 [02:40:27] Bill Sweet:  
 And that is what is remarkable about what you're saying. I think that there has to be something that big, enough people working on it to actually push it over, because we find in all parapsychologists will tell you this that it's hard to replicate something after a certain point. You get too many people thinking about it or interfering with it or whatever. But maybe it all does tie together in the sense that mass consciousness may be the one thing we'll be able to show has a paranormal effect, and we hope that also has some spiritual effects for good too. It may be the one thing. If we get everybody thinking in a certain way, we hope in a good way, then we can see things happen that are undeniable and if and consistently. You've given me the idea that maybe more parapsychologists should be on the radio broadcasting around the world, get everybody to cooperate with them.

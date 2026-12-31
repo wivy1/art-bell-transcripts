@@ -488,10 +488,16 @@ It was. That would be my estimate because me and my wife and you know couldn't p
 Have you been going back down to the fallout shelter to check on it?
 
 [00:12:28] Caller 1 (Rob):  
-We got more hair samples. That's about it. I'm not. I'm not too concerned about it. You know, I just want to get rid of it.
+We got more hair samples. That's about it.
+
+[00:12:33] Art Bell:  
+Huh.
+
+[00:12:34] Caller 1 (Rob):  
+I'm not too concerned about it. You know, I just want to get rid of it.
 
 [00:12:38] Art Bell:  
-Don't.
+Yeah.
 
 [00:12:39] Caller 1 (Rob):  
 I was thinking just give it to you. Be done with it.

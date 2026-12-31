@@ -1156,7 +1156,13 @@ And interestingly, Jesus of Nazareth is seen as an important spiritual teacher, 
 I know.
 
 [01:03:52] Hank Wesselman:  
-These are folks who believe that it's possible for people to learn how to go into these alternate realities, whether through hallucinogenic plants or through physiological and psychological techniques, which were pioneered essentially by indigenous people,
+These are folks who believe that it's possible for people to learn how to go into these alternate realities, whether through hallucinogenic plants or through physiological and psychological techniques, which
+
+[01:04:05] Art Bell:  
+Right.
+
+[01:04:05] Hank Wesselman:  
+Were pioneered essentially by indigenous people,
 
 [01:04:08] Art Bell:  
 Like the sweat lodge.

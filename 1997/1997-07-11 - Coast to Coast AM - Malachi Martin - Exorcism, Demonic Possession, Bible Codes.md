@@ -2977,11 +2977,11 @@ Right. Well, you know if God populated this planet with humans, is there the pos
 [03:04:57] Malachi Martin:  
 Yes, the any information we have, which is very sparse anyway, any evidence we have, Nick, about this restricts living beings to the this galaxy and this particular planet in this galaxy.
 
-[03:05:22] Caller 16 (Nick):  
-I see. So so
+[03:05:23] Caller 16 (Nick):  
+I see. So, so the Nephilim-
 
-[03:05:23] Malachi Martin:  
-Then, the evidence that, but that doesn't mean that's complete, but as far as we know, and then as regards the beings, we think we're now the UFOs as we call them, and I'm not saying that derisively, like the green men from Mars or something like that. I'm saying it, but they. I think that so far the evidence is that it's demonic in origin.
+[03:05:24] Malachi Martin:  
+It does limit us to that, but that doesn't mean that's complete, but as far as we know, and then as regards the beings, we think we're now the UFOs as we call them, and I'm not saying that derisively, like the green men from Mars or something like that. I'm saying it, but they. I think that so far the evidence is that it's demonic in origin.
 
 [03:05:50] Caller 16 (Nick):  
 I see now.

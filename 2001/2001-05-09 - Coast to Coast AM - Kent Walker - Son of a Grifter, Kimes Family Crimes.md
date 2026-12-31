@@ -3095,13 +3095,25 @@ Well, we were talking about the mortality of the soul. Soul dying does not survi
 That's right.
 
 [03:17:24] Caller 22 (Dan):  
-That's right. That the only one that said that. See, Jesus did never say that, and so. But when I point this out to people, they get very very upset,
+That's right. That the only one that said that. See, Jesus did never say that, and so. But when I point this out to people,
+
+[03:17:32] Art Bell:  
+They get-
+
+[03:17:32] Caller 22 (Dan):  
+They get very, very upset.
 
 [03:17:34] Art Bell:  
-Angry. Yeah. Oh,
+Angry.
 
 [03:17:35] Caller 22 (Dan):  
-I know. But we shouldn't be. We should have real solace in this, knowing that where were you in 1840?
+Yep.
+
+[03:17:35] Art Bell:  
+Yeah. Oh, I know.
+
+[03:17:35] Caller 22 (Dan):  
+Yep. But we shouldn't be. We should have real solace in this, knowing that where were you in 1840?
 
 [03:17:44] Art Bell:  
 Well, you know,
@@ -3113,19 +3125,25 @@ Where were you in 2000? You know,
 Yeah, you know, you know, in a way, the big sleep isn't that bad a notion. It isn't that bad, really.
 
 [03:17:54] Caller 22 (Dan):  
-But do you remember
+But do you remember Martha told Jesus-
 
 [03:17:55] Art Bell:  
-every night when you go to bed, you get a little slice of death, right?
+Every night when you go to bed, you get a little slice
+
+[03:17:59] Caller 22 (Dan):  
+Right.
+
+[03:17:59] Art Bell:  
+Of death, right?
 
 [03:18:00] Caller 22 (Dan):  
-Right, right,
+Right, right.
 
 [03:18:00] Art Bell:  
 And it's not that bad.
 
 [03:18:01] Caller 22 (Dan):  
-No,
+No. If you are unconscious.
 
 [03:18:02] Art Bell:  
 And so if that's what awaits, well, it's the worst scenario, but it's not that bad.
@@ -3170,9 +3188,9 @@ Oh, you've been hearing about that too, have you?
 It was yeah. It was a network radio feed. I heard it once, and that was it.
 
 [03:19:59] Art Bell:  
-Yes, I know. I've heard about the story bubbling under, and it hasn't really hit the big news yet. But everybody better get ready for it. There is a story coming out of that part of the country that horses are beginning to lose their foals. Now, I don't know if
+Yes, I know. I've heard about the story bubbling under, and it hasn't really hit the big news yet. But everybody better get ready for it. There is a story coming out of that part of the country that horses are beginning to lose their foals. Now, I don't know if it's-
 
-[03:20:20] Caller 23 (John):  
+[03:20:21] Caller 23 (John):  
 Those things are pampered.
 
 [03:20:22] Art Bell:  

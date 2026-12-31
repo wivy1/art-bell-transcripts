@@ -613,7 +613,13 @@ Yes.
 With regard to what's posted, and if your listeners want to go to those links, that
 
 [00:54:37] Art Bell:  
-For those who don't, this is radio. Why don't you either go ahead and read the email aloud now, or just give me the gist of it?
+For those who don't, this is radio.
+
+[00:54:40] Joseph A. Resnick:  
+Yeah.
+
+[00:54:40] Art Bell:  
+Why don't you either go ahead and read the email aloud now, or just give me the gist of it?
 
 [00:54:45] Joseph A. Resnick:  
 Okay. The gist of it: several weeks ago, a Peregrine Falcon was found within the continental United States, and the Peregrine Falcon was found to be carrying the avian flu, and it was dead. Now, there's some conjecture as to how the thing got here. Folks up at Plum Island think it may have come over the poles. Some other folks think it may have come in on a ship from Asia. Nobody knows.
@@ -1342,7 +1348,7 @@ Guy?
 I mean, it's not all chirping birds. There's got to be concerns here. You heat up the ionosphere enough to burn up an ICBM, or all ICBMs coming in,
 
 [01:34:30] Joseph A. Resnick:  
-Guys. This might be a good time to digress for a second and go back and talk about putting a hole in the ionosphere -
+Guys. This might be a good time to digress for a second and go back and talk about putting a hole in the ionosphere and-
 
 [01:34:38] Art Bell:  
 Okay.

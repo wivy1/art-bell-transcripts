@@ -1888,10 +1888,10 @@ How about you?
 Well, yeah. I mean, it's definitely a bizarre. I mean, it's something very bizarre. It does not. It's not definitely not a plane, and it's not any bird that you know
 
 [02:35:07] Art Bell:  
-That we know of that
+That we know of.
 
 [02:35:08] Peter von Puttkamer:  
-We know of. So you know, it's hard to say just on first.
+That we know of. So you know, it's hard to say just on first.
 
 [02:35:12] Art Bell:  
 And of course, if it's behind that building, as it actually would appear to be in the photograph, it's monstrous. Anyway, onward. We've got what you call or what is called Yowie.

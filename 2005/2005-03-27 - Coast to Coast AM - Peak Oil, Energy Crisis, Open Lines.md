@@ -2733,10 +2733,10 @@ And as you know that, and of course the nuclear refine. In fact, we're building 
 Oh, well.
 
 [02:39:28] Caller 30:  
-The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and
+The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and that's another-
 
 [02:39:36] Art Bell:  
-That's another. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air. Hello.
+All right. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air. Hello.
 
 [02:41:02] Caller 31:  
 Hello.
@@ -2865,7 +2865,7 @@ And solar getting down to under a buck a watt.
 Ah, oh yes, and the solar paint and all the rest of it. I suppose there's a bit of a race on. I mean, technology could save us, but we almost have to, you know, proceed here as though it won't, even though it might. Then again, it might not, and so a prudent, careful, conservative person proceeds as though there might not be a miracle.
 
 [02:44:56] Caller 32 (Jim):  
-No, I would agree, and I've been acting along those lines personally, I was a little kid during the two oil shocks in the '70s, and I didn't like the way things were. I mean, just
+No, I would agree, and I've been acting along those lines personally, I was a little kid during the two oil shocks in the '70s, and I didn't like the way things were. I mean, just being-
 
 [02:45:10] Art Bell:  
 Man, it was awful. I mean, people were not at all civilized with each other. They were fighting. They were short tempered. They it was pretty bad. And it seems to me that society since then has become less tolerant, less civil, right?
