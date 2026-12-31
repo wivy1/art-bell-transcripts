@@ -1867,7 +1867,7 @@ Rush- I don't know. Art, can I talk a little bit about? I missed. I missed your 
 Yes, I did for 2 hours. Yes.
 
 [02:21:19] Caller 25:  
-Well, I missed her two hours. No, I woke up at midnight. She wasn't on at midnight.
+Well, I missed her. Two hours? No, I woke up at midnight. She wasn't on at midnight.
 
 [02:21:24] Art Bell:  
 Oh yes, she was. You must be down in Phoenix.
