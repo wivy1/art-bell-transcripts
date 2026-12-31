@@ -455,10 +455,10 @@ But I can also imagine that it would potentially be dangerous for the viewer.
 Well, it could be. But let me ask you this: the rabbis teach that there's a common everyday experience that's actually very close to prophecy, which we all have.
 
 [00:57:24] Art Bell:  
-Which is. Oh, dreaming?
+Which is?
 
-[00:57:26] Stan Tenen:  
-Dreams, particularly lucid dreams, are considered in Jewish tradition, and this is just a symbolic number, to be one sixtieth part of prophecy.
+[00:57:25] Stan Tenen:  
+Called dreaming. Dreams, particularly lucid dreams, are considered in Jewish tradition, and this is just a symbolic number, to be one sixtieth part of prophecy.
 
 [00:57:34] Art Bell:  
 What is lucid dreaming?
@@ -539,13 +539,25 @@ I think that it would be arrogant of me to say that there's any soul that's perm
 No, I hate to say this, Stan, but I think that if every American were to suddenly have this experience, 90% of us would be lost in the nether world and utter vegetables when we came back.
 
 [01:11:39] Stan Tenen:  
-That's the Pardes. That's why the story of Rabbi Akiva and his three companions is to tell us what happens if we think we're ready, but we're not quite ready.
+That's the Pardes. That's why the story of Rabbi Akiva and his three companions
+
+[01:11:45] Art Bell:  
+Yeah, exactly.
+
+[01:11:45] Stan Tenen:  
+Is to tell us what happens if we think we're ready,
+
+[01:11:47] Art Bell:  
+Exactly.
+
+[01:11:47] Stan Tenen:  
+But we're not quite ready.
 
 [01:11:48] Art Bell:  
-Exactly. But
+Exactly. Um,
 
 [01:11:50] Stan Tenen:  
-I'm not going to judge other people on that. I know people that I would never have guessed would be as spiritually open and advanced as they turned out to be when I first saw them. And I know other people who are high and mighty and have all kinds of credentials. And as far as I can tell, maybe it's just my limitation, but they don't appear to know much at all.
+But I'm not going to judge other people on that. I know people that I would never have guessed would be as spiritually open and advanced as they turned out to be when I first saw them. And I know other people who are high and mighty and have all kinds of credentials. And as far as I can tell, maybe it's just my limitation, but they don't appear to know much at all.
 
 [01:12:07] Art Bell:  
 Well, okay, ready or not, I still have to say again: if you were actually able to produce a videotape with the geometric patterns, you might be producing something extremely dangerous for somebody to view. And even somebody who is not ready might view it and sitting there in some level of concentration on these geometric patterns, they might slip into a place they can't come back from.
@@ -659,10 +671,22 @@ It means that we all can share an enjoyable and fulfilling life together.
 So again, encapsulated, those who have had NDEs or have experienced soul travel or some other form of meditation that gives them great insight or abilities, even abilities they come out of it able to prophesize or whatever, are in effect stumbling into it, bumbling into it. And what you have is you have discovered a woven ability to actually enter this state at will through codes in the Bible. That sums it up.
 
 [01:22:07] Stan Tenen:  
-Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
+Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that it's a tested formula. It's not somebody's
+
+[01:22:26] Art Bell:  
+Yeah.
+
+[01:22:26] Stan Tenen:  
+Rube Goldberg machine,
+
+[01:22:27] Art Bell:  
+Right.
+
+[01:22:27] Stan Tenen:  
+Which may or may not work.
 
 [01:22:28] Art Bell:  
-All right,
+All right.
 
 [01:22:29] Stan Tenen:  
 No nothing wrong with Rube Goldberg machines, but they're not hard to trans. They're not easy to translate.
@@ -878,7 +902,13 @@ That may well be.
 I'm not trying to criticize, defend, or promote the stories in the Bible, and the patterning that I'm talking about is not directly related to the stories that we all know and either love or hate, depending on how you feel about the Bible. I'm saying that as a scientist, I examined the document, and I found woven into it, and I use the word woven because I think the text actually was woven, woven into it, patterns that I recognized, and I looked for an explanation for them, and the explanation I'm finding is pretty far fetched. If you haven't looked into this for yourself, I obviously it's far fetched. If it weren't far fetched, we'd all know about it already, and it is something I don't think people should believe. I think they should check out what I'm saying. On our website, there's actually a statement of the relationship of the three Abrahamic covenants, Judaism, Christianity, and Islam, to something I call the car-passing trick, and the point I make is don't believe any of this unless you do the experiments for yourself, and these are not necessarily scary experiments any more than normal dreaming would be scary, or normal daydreaming or fantasizing would be scary. Obviously, people can do crazy things in any context, but there are simple things you can do to demonstrate for yourself whether or not there is a basis for what I'm saying. And while I haven't reached the heights of any of these things, I've done some of these simple experiments.
 
 [01:48:27] Art Bell:  
-All right, give us an example. All right, give us an example.
+All right, give us an example.
+
+[01:48:28] Stan Tenen:  
+And they have convinced me.
+
+[01:48:29] Art Bell:  
+All right, give us an example.
 
 [01:48:31] Stan Tenen:  
 Well, the car passing trick, which I've discussed at length in other contexts, is based on an understanding of the relationship of the three Western covenants, whether you believe them or not. The Jewish covenant is basically based on the study of the Torah of the Hebrew Bible, the Jewish tradition emphasizes learning. Which, if we wanted to be a little negative, we could call head tripping. If we wanted to be more positive, we could talk about it being logical. The Christian covenant, I believe, I'm not insulting Christians to say, is based on passion and compassion, and nurturing, and nourishing, and giving, and working in the world. The Christian community isn't that intense on studying, certainly not the Hebrew Bible, and even the Christian Bible isn't always what the Christian community does. Christians are known for their passion and their compassion. Islam literally means to yield, to submit to Allah, to let go, to give up. When you have a clear understanding of what you want and are interested in the Jewish covenant. When you back that up with hard work in the world, what the Easterners would call dharma, I think I may be using that wrong. And then after you put in all this clear work and planning and all this hard work, you let go and yield to nature or to life or to God, depending on your beliefs. Then things happen. Look, if you're house hunting, you get an idea of what kind of house you want.
@@ -1541,13 +1571,7 @@ Oh, I don't have them. I just learned it that way myself. It would be 6378. I go
 Some I learned something in doing commercials and giving out numbers. Some people respond well to the letters, and other people don't respond at all well to them. And so, if you're going to do that sort of thing, you're best off giving out both. It would be 888-422-6378. Correct?
 
 [02:41:44] Stan Tenen:  
-I believe that's correct.
-
-[02:41:46] Art Bell:  
-Six
-
-[02:41:46] Stan Tenen:  
-Three seven eight M E R U. The reason I use the letters is because that's the way I could remember it.
+I believe that's correct. Six three seven eight M E R U. The reason I use the letters is because that's the way I could remember it.
 
 [02:41:53] Art Bell:  
 I understand, but everybody has it.
@@ -2057,7 +2081,19 @@ Okay, but that doesn't mean that we haven't landed, and we've been getting photo
 True, but you know, maybe the pattern's being broken simply because Richard has stumbled onto this thing.
 
 [03:15:39] Art Bell:  
-Okay, that would. Okay, sir, sir, sir. Even that would be reasonable for Richard to have said. Okay, he would have, in other words, acknowledged that we are there and said, "I believe that the reason it didn't occur on the twentieth was because we exposed the pattern." I could have swallowed that if he had come on and said, "I was wrong. We're on Mars, and here's why I think we landed on Mars on the fourth."
+Okay, that would-
+
+[03:15:40] Caller 17 (Chris):  
+And they're worried about-
+
+[03:15:40] Art Bell:  
+Okay, sir, sir, sir.
+
+[03:15:41] Caller 17 (Chris):  
+Yes.
+
+[03:15:41] Art Bell:  
+Even that would be reasonable for Richard to have said. Okay, he would have, in other words, acknowledged that we are there and said, "I believe that the reason it didn't occur on the twentieth was because we exposed the pattern." I could have swallowed that if he had come on and said, "I was wrong. We're on Mars, and here's why I think we landed on Mars on the fourth."
 
 [03:16:05] Caller 17 (Chris):  
 Yeah.

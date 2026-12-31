@@ -1362,7 +1362,7 @@ It's not really a Geiger counter.
 What is it really?
 
 [01:48:01] Dianne Arcangel:  
-It's a meter. It's oh it's a long name. I can't think of it right now. But there are these...
+It's a meter. It's oh it's a long name. I can't think of it right now. But there are these meters.
 
 [01:48:08] Art Bell:  
 Do you know what it's measuring?
@@ -1950,13 +1950,19 @@ Right.
 Well, that is an interesting question, isn't it? In other words, if the original dreams were all comforting in some way, I don't know that I've ever heard of such a thing where they've suddenly become, you know, scary, disturbing, whatever. That's interesting. What do you think, Dianne?
 
 [02:17:47] Dianne Arcangel:  
-I would ask disturbing in what way? What's disturbing about them to you?
+I would ask disturbing in what way? What's disturbing about them to you, Cindy?
 
 [02:17:52] Art Bell:  
-I don't think she wanted to answer that. I - she's gone, but I really don't think she wanted to get any details about them.
+I don't think she wanted to answer that. I -
+
+[02:17:54] Dianne Arcangel:  
+Okay.
+
+[02:17:54] Art Bell:  
+She's gone, but I really don't think she wanted to get any details about that, but -
 
 [02:17:57] Dianne Arcangel:  
-Okay. Yeah, I would have to know more information in order to help her.
+Okay. All right. Yeah, I would have to know more information in order to help her.
 
 [02:18:02] Art Bell:  
 Okay, the international line. You're on the air with Dianne Arcangel. Hi.
@@ -2006,8 +2012,14 @@ Yes. Hello. Again. We'd rather not. All we want to do -
 [02:20:52] Caller 6:  
 It's not a last name. It's my - it's two names. First and middle. I go by my two names.
 
-[02:20:59] Art Bell:  
-Got it. Yeah, got it.
+[02:20:57] Art Bell:  
+Oh, okay.
+
+[02:20:59] Caller 6:  
+Got it?
+
+[02:21:00] Art Bell:  
+Yeah, got it, got it.
 
 [02:21:02] Caller 6:  
 Okay, I have some extremely intense information that is like it's gonna set all of what you're saying just like at another level. And it's phenomenal stuff, I have to say.

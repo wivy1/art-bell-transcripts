@@ -935,7 +935,13 @@ It's a different- I can't give you her last name. She's a former patient.
 Is that that prophetic Diana?
 
 [01:08:53] Art Bell:  
-Well, no, we protect the last names of... What can we do for you?
+Well, no, we protect the last names of...
+
+[01:08:56] Caller 5:  
+Oh.
+
+[01:08:56] Art Bell:  
+What can we do for you?
 
 [01:08:57] Caller 5:  
 I said she was a prophet. Okay. First, I want to make a comment on the quake. I looked it up in my Rand McNally, and Sakhalin Island is located the northern tip of Japan.
@@ -958,7 +964,7 @@ Or maybe just as unimportant.
 Do you have a question?
 
 [01:09:24] Caller 5:  
-Okay, my question, Dr. Goldberg. Everyone talks about the devastating New Madrid quake. Could you give us your prediction on that?
+Okay, my question, Dr. Goldberg. Everyone talks about the devastating New Madrid quake. Could you give us your prediction on that one?
 
 [01:09:32] Art Bell:  
 No, all right, thank you. You don't predict, do you?
@@ -970,10 +976,10 @@ No.
 Not that kind of prediction.
 
 [01:09:36] Bruce Goldberg:  
-I can predict this call is ended.
+I can predict this call is ended, though.
 
 [01:09:37] Art Bell:  
-So her yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
+So her- Yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
 
 [01:09:48] Caller 6 (Bonnie):  
 Hi, Art. This is Bonnie from Clear Lake.
@@ -1009,13 +1015,22 @@ Man was born again.
 We'll find out. Just, just be patient. I'm a very patient man. I waited. Well, I started doing this in 1977. That was 23 years before the year 2000. So I can wait another 5 years.
 
 [01:10:28] Caller 6 (Bonnie):  
-Well, I have bad feelings about you. I don't like you. Well, that's
+Well, I have bad feelings about you. I don't like you.
 
 [01:10:31] Bruce Goldberg:  
-Okay.
+Well, that's okay.
 
-[01:10:31] Art Bell:  
-All right, Bonnie. Thank you. We appreciate that. Yeah, hold on, Doctor Goldberg. That's what makes the world go round. I don't like you. That's not exactly a fact-based challenge. Come
+[01:10:31] Caller 6 (Bonnie):  
+Bye.
+
+[01:10:32] Art Bell:  
+All right, Bonnie. Thank you.
+
+[01:10:33] Bruce Goldberg:  
+I wish you success.
+
+[01:10:34] Art Bell:  
+We appreciate that. Yeah, hold on, Doctor Goldberg. That's what makes the world go round. I don't like you. That's not exactly a fact-based challenge. Come
 
 [01:10:47] Art Bell:  
 To my mind, there's a principle in science that has fairly recently been brought to light, and have to forgive me, I can't think of the term that is used for it. You'll probably recognize what I'm talking about. It's when the examiner or the scientist affects the results just somehow by his presence, or-
@@ -1488,7 +1503,7 @@ Get all that?
 Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to other types of social science in the process of testing and how social science social science areas such a participatory bias. So I thought that was
 
 [01:46:12] Bruce Goldberg:  
-Well. Also, don't forget, social sciences as in behavioral sciences are really not really scientific because that you can't. They're not repeatable. They don't have the same fault rules that physics and chemistry and medicine and pharmacology do. So, but the point is that even when you take a really ultra hard no science like physics and let's say biology, if you will, it doesn't mean anything because if I'm not there to watch you dissect a frog when you were in high school, it never happened.
+Well. Also, don't forget, social sciences as in behavioral sciences are really not really scientific because that you can't. They're not repeatable. They don't have the same fault rules that physics and chemistry and medicine and pharmacology do. So, but the point is that even when you take a really ultra hard-nosed science like physics and let's say biology, if you will, it doesn't mean anything because if I'm not there to watch you dissect a frog when you were in high school, it never happened.
 
 [01:46:33] Art Bell:  
 All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is my guest.

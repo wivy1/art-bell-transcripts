@@ -1351,10 +1351,16 @@ Dot net.
 I'm sure we've got a link up. I'm sure we do.
 
 [01:46:16] Ronald Klatz:  
-As a matter of fact, last time I was on the show and we connected to you. It was incredible. We just got so much traffic through our website.
+As a matter of fact, last time I was on the show and we connected to you. It was incredible. We just
+
+[01:46:22] Art Bell:  
+Uh-huh.
+
+[01:46:23] Ronald Klatz:  
+Got so much traffic through our website.
 
 [01:46:24] Art Bell:  
-Can imagine.
+I can imagine.
 
 [01:46:24] Ronald Klatz:  
 And the important thing that I'd like to just say one last thing: commercial, not very commercial, because we're not commercial. We're nonprofit. But what I'd really like the listeners to do is I'd like them to join the American Academy of Anti-Aging Medicine. We're a society that's open to the general public. Our goal is to make the American Academy of Anti-Aging Medicine the next American Heart Association, because if we have enough enough members of the general public, we will be able to redirect the focus of research in Washington, the $15 billion or so that are spent on medical research, on scientific research, and direct it towards things that count, that that will count within our lifespan. I mean, it's you know, research on the snail darter and on you know, you know, these kind of interesting but not necessarily critical issues are important. But realize the government is only spending $1 million or less on clinical anti-aging medical research.
@@ -1555,10 +1561,7 @@ Well, maybe it's kind of like those government programs that are kind of like do
 Wasn't it Ronald Reagan who wanted to name a submarine the Corpus Christi?
 
 [01:58:16] Art Bell:  
-I believe so. Oh, my God.
-
-[01:58:22] Art Bell:  
-So there's no, there's really no stopping it.
+I believe so. Oh, my God. So there's no, there's really no stopping it.
 
 [01:58:27] Ronald Klatz:  
 It's only there's only controlling it, Art. There's only controlling. See that we're rushing headlong into the future. This is the future of medicine, and it's not far distant future. It's like tomorrow's future. The best we can hope for is to control the future. If we don't take control of it, if somebody doesn't have a vision for the way it should be, then God help us all. And even if the world was to develop according to someone's vision, you know, let's talk about my vision for a second, which I think is a kind of a happy, you know, bright future. You know, even if the you know if the public was to embrace that vision itself, it would still be a massive undertaking to try and achieve that goal. But if we go forward with our eyes closed, hanging on with our nails to the edge of our chair, then disaster is the inevitable consequence.
@@ -1960,7 +1963,7 @@ The fact is that the that conception takes place at all is something of a miracl
 All right.
 
 [02:33:38] Caller 4 (Brian):  
-Count his blessings. Anyway, question A, and if you like this one, maybe it'll give me a chance to ask the second one. It seems that if we're going to approach aging as a pathology, there are three ways to view it: as something that can be prevented, something that can be arrested in its progress, or something that can be reversed. And the first two seem fairly likely. The last one, reversing the aging process, is something that I guess Art and I are in a similar age bracket, and...
+Count his blessings. Anyway, question A, and if you like this one, maybe you'll give me a chance to ask the second one. It seems that if we're going to approach aging as a pathology, there are three ways to view it: as something that can be prevented, something that can be arrested in its progress, or something that can be reversed. And the first two seem fairly likely. The last one, reversing the aging process, is something that I guess Art and I are in a similar age bracket, and...
 
 [02:34:16] Art Bell:  
 Mm-hmm.
@@ -1981,10 +1984,19 @@ We have an ex-president, Ronald Reagan, who is in the advanced stages of Alzheim
 No, unfortunately, that's not the way it works, Art.
 
 [02:35:27] Art Bell:  
-No,
+No?
 
-[02:35:27] Ronald Klatz:  
-birthdays. There is a thing. There's a bias. There's a very severe bias that occurs in medicine for those people who are wealthy. I call it rich man's disease. Think of think of Nixon for a second. If you recall, about two weeks before Nixon had his stroke, which ultimately killed him, he was on Larry King, and he did about four hours' worth of interview, and two hours of it was aired. And this fellow was sharp as a tack at age. Oh, absolutely. Okay, and that was two weeks before he died of a massive stroke. Well, what happened when he had the stroke? He was rushed to Cornell Medical Center, which was just a few blocks from his home in Manhattan, and he was seen by this very capable or this very prodigious, prestigious rather, gray-haired department head, who's the head of the department and who hasn't really practiced medicine in the last 10 years, 20 years, 30 years. But you see, if you're a rich individual, if you're a wealthy individual, you're taken care of by the top men, and the top men are politically top men. They're not the mavericks who are on the cutting edge. And so even the president of the United States gets the very best health care that your local HMO will provide. I know because I've taken care of people in Congress and I've seen what they get. It's shocking. This advanced, completely far forward advanced medicine is essentially considered experimental, and the only people who get it are people who search it out or who happen to be part of an experimental test group.
+[02:35:27] Caller 4 (Brian):  
+His birthday's in a couple of days.
+
+[02:35:28] Ronald Klatz:  
+There is a thing. There's a bias. There's a very severe bias that occurs in medicine for those people who are wealthy. I call it rich man's disease. Think of think of Nixon for a second. If you recall, about two weeks before Nixon had his stroke, which ultimately killed him, he was on Larry King, and he did about four hours' worth of interview, and two hours of it was aired. And this fellow was sharp as a tack at age, what was his age?
+
+[02:36:02] Art Bell:  
+Oh, absolutely.
+
+[02:36:03] Ronald Klatz:  
+Okay, and that was two weeks before he died of a massive stroke. Well, what happened when he had the stroke? He was rushed to Cornell Medical Center, which was just a few blocks from his home in Manhattan, and he was seen by this very capable or this very prodigious, prestigious rather, gray-haired department head, who's the head of the department and who hasn't really practiced medicine in the last 10 years, 20 years, 30 years. But you see, if you're a rich individual, if you're a wealthy individual, you're taken care of by the top men, and the top men are politically top men. They're not the mavericks who are on the cutting edge. And so even the president of the United States gets the very best health care that your local HMO will provide. I know because I've taken care of people in Congress and I've seen what they get. It's shocking. This advanced, completely far forward advanced medicine is essentially considered experimental, and the only people who get it are people who search it out or who happen to be part of an experimental test group.
 
 [02:37:17] Art Bell:  
 I've got you, caller. I liked your first question. Do you have a short second one?
@@ -2002,7 +2014,13 @@ Well, teratomas are really scary tumors because that's exactly true. They have a
 How much research, Doctor Klatz, is going on behind closed doors, not public research, going on in private labs in the kind of area that you?
 
 [02:38:42] Ronald Klatz:  
-Not enough. And if there is any massive project underway, they have included me in on it. I wish they did. All right. I wish there was such. Well, in a way, I wish there was. From an academic point of view, from a political point of view, I probably wish there wasn't. But I haven't seen, you know, the clandestine laboratories or spoken with the people who are working in them.
+Not enough. And if there is any massive project underway, they haven't clued me in on it. I wish they did.
+
+[02:38:54] Art Bell:  
+All right.
+
+[02:38:54] Ronald Klatz:  
+I wish there was such. Well, in a way, I wish there was. From an academic point of view, from a political point of view, I probably wish there wasn't. But I haven't seen, you know, the clandestine laboratories or spoken with the people who are working in them.
 
 [02:39:10] Art Bell:  
 Do you think they are out there, though? Some of them.
@@ -2082,10 +2100,13 @@ Yes, it is. It's how we elect presidents. You know, we check our wallet, right, 
 The only catch is we would like to link it to enlightenment, so that it becomes enlightened self-interest And that not mere selfishness.
 
 [02:46:26] Art Bell:  
-Yes. Well. All right. Then this question: How do your guests feel that religion and spirituality will be affected by the existence or the use of anti-aging technology? Will there be a backlash by the traditional mainstream religions? So will be people become more spiritual, or would they tend to become less so? Doctor Howard, this is your your yeah, right.
+Yes. Well. All right. Then this question: How do your guests feel that religion and spirituality will be affected by the existence or the use of anti-aging technology? Will there be a backlash by the traditional mainstream religions? So will be people become more spiritual, or would they tend to become less so?
 
-[02:46:53] Vernon A. Howard:  
-This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand,
+[02:46:49] Ronald Klatz:  
+Doctor Howard, this is your bailiwick.
+
+[02:46:51] Vernon A. Howard:  
+Yeah, right. This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand,
 
 [02:47:45] Art Bell:  
 Yes.
@@ -2374,10 +2395,16 @@ What does it do, Doctor?
 Deprenyl is was originally developed. Well, it is marketed in the United States as an anti-Parkinson's drug, but it has some other interesting side effects. It has a beneficial effect on depression. It protects the brain. It's a neurotrophic agent, and that means it protects the brain from toxic damage that occurs with aging, and it may be able to help revitalize some of the brain cells are not dead, but are kind of in a resting state, or in a you know, in a that have been damaged, that are you know, that can be rehabilitated and can be rejuvenated. And so, Deprenyl has very profound anti-aging effects in dogs and in rats, and we think that it may have some profound that may have some anti-aging effects in people. We don't know yet because it hasn't been studied in people for that effect. But it certainly is a good drug for Parkinson's disease. May work for Alzheimer's.
 
 [03:09:40] Art Bell:  
-Why has it been banned?
+Okay, well, why has it been banned?
 
-[03:09:41] Ronald Klatz:  
-No, no. The thing that the caller is calling about is a liquid form, yes, which is being marketed outside, you know, by mail order.
+[03:09:42] Ronald Klatz:  
+No, no. The thing that the caller is calling about is a liquid form.
+
+[03:09:47] Art Bell:  
+Yes.
+
+[03:09:47] Ronald Klatz:  
+Which is being marketed outside, you know, by mail order.
 
 [03:09:52] Art Bell:  
 Oh, yeah, that's what he's talking about.

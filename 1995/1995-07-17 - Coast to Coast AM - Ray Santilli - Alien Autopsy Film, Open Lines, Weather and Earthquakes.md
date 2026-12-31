@@ -1537,13 +1537,13 @@ I was born and raised in Las Vegas. I've been up here for two years now, and I'm
 Yeah, I know.
 
 [01:32:05] Caller 20 (Rick):  
-And then people are like, "Well, I thought you grew up in Las Vegas." It's like, you know what? You're right, but it feels hotter. I mean, it, it just feels hot to me since I'm, I'm, you know, haven't been used to.
+And then people are like, "Well, I thought you grew up in Las Vegas." It's like, you know what? You're right, but it feels hotter. I mean, it, it just feels hot to me since I'm, I'm, you know, haven't been used to it for a long time.
 
 [01:32:14] Art Bell:  
 Well, remember that in San Francisco, you've got a lot of humidity that Las Vegas does not have.
 
 [01:32:19] Caller 20 (Rick):  
-Yeah, but not as bad.
+Yeah, yeah, but not as bad.
 
 Number two, being that I have been up for two, I have been up here for two years. Correct me if I'm wrong, but there have been no earthquakes. I have not felt an earthquake since I've been up here, and I really, and I've talked to some other people been here longer. It's been dead up here. There's absolutely nothing going on up here, and I wonder-
 
@@ -2002,7 +2002,7 @@ Well, they need Geraldo Rivera there to open it all up. Thank you very much for 
 West of the Rockies, you're on the air.
 
 [01:52:45] Caller 27 (Phil):  
-Oh my goodness, I got through.
+Oh my goodness, I got through. Let me get my radio here.
 
 [01:52:47] Art Bell:  
 Yes, you did. Turn it off and tell us where you are.
@@ -3519,7 +3519,13 @@ And then I think I read on the internet on one of the Art Bell pages somebody wh
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.
 
 [03:00:59] Caller 43 (Danny):  
-Well, I felt it was kind of, I don't know, anticlimactic. I guess I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
+Well, I felt it was kind of, I don't know, anticlimactic. I guess I was hoping for something more-
+
+[03:01:07] Art Bell:  
+Alien? More alien?
+
+[03:01:08] Caller 43 (Danny):  
+Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens. Who knows?
 
 [03:01:23] Art Bell:  
 Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess that's what makes the world go round.

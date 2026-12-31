@@ -2967,7 +2967,7 @@ You know, the only person I, the only people I feel that are going to vote Repub
 Really, and why is that?
 
 [02:29:42] Caller 32 (Socialist from Kansas City):  
-Because the right wing is very sophisticated in their use of words. They use it as magic. They manipulate the unaware, the populace in this country that can't can't can't follow their shenanigans day in and day out, floored. Can't even remember, you know.
+Because the right wing is very sophisticated in their use of words. They use it as magic. They manipulate the unaware, the populace in this country that can't can't can't follow their shenanigans day in and day out, floored. Can't even remember, you know, from day to day.
 
 [02:30:07] Caller 33 (Ben):  
 Well, the first problem is you're running on an assumption that all the right wing is rich. That's a baseless assumption. I mean, how do I know it's a baseless assumption?
@@ -2979,10 +2979,22 @@ I didn't say that. I said that anybody votes anybody votes for the right is eith
 The problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
 
 [02:30:40] Caller 32 (Socialist from Kansas City):  
-I'll tell you, I don't know about this big daddy stuff, but I know that right after the depression, there was extreme, terrible poverty, and the only way to help these people, the old, the sick, and the weak, and the ordinary, was for government to step in. Well, capitalism sure wasn't going to do it. The thing that pulled us out of the depression was war.
+I'll tell you, I don't know about this big daddy stuff, but I know that right after the depression, there was extreme, terrible poverty, and the only way to help these people, the old, the sick, and the weak, and the ordinary, was for government to step in.
+
+[02:30:54] Caller 33 (Ben):  
+Look.
+
+[02:30:54] Caller 32 (Socialist from Kansas City):  
+Capitalism sure wasn't going to do it.
+
+[02:30:55] Caller 33 (Ben):  
+The thing that pulled us out of the depression was war.
+
+[02:30:56] Caller 32 (Socialist from Kansas City):  
+Oh, capitalism would do all right for maybe-
 
 [02:30:58] Caller 33 (Ben):  
-It was had nothing to do with the socials programs that pulled us. That that you know were invented during that time. It was pure war that that pulled us out.
+It was- had nothing to do with the socialist programs that pulled us. That that you know were invented during that time. It was pure war that that pulled us out.
 
 [02:31:07] Caller 32 (Socialist from Kansas City):  
 I got news for you, buddy. There was soil erosion all through this nation. The banking systems, the financial systems, couldn't hold up. They still wouldn't hold up if it wasn't government standing behind them. Then

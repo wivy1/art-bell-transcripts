@@ -1460,7 +1460,13 @@ That's going-
 Hey, we can even do the Nazi question if you-
 
 [01:28:34] Art Bell:  
-Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the Third Reich era about UFOs and all kinds of strange things.
+Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the Third Reich era about-
+
+[01:28:45] Bryce Zabel:  
+Mm-hmm.
+
+[01:28:45] Art Bell:  
+UFOs and all kinds of strange things.
 
 [01:28:48] Bryce Zabel:  
 You bet. In fact, I'll tell you that as we were shooting the pilot film, NBC gave us an order for six backup scripts, and so one of the backup scripts that we wrote was an episode called "Hostile Convergence" about the Socorro, New Mexico landing of 1964, where a police officer named Lonnie Zamora had actually seen something land, and our explanation for what landed in Socorro, New Mexico, was a Nazi saucer in that script, and interestingly enough, of all the crazy, odd, bizarre ideas that I have floated and hope to float in the future past studio and network executives, this was the one where they said, "Well, nobody could ever believe that. How could you say that? That's just too outrageous." And so, there will be no Nazi saucers on Dark Skies.
@@ -1702,14 +1708,11 @@ Hi, Art. Just want to say you got a great show, Bryce. I like your show.
 [01:38:47] Bryce Zabel:  
 Thanks very much.
 
-[01:38:48] Art Bell:  
-You bet.
-
 [01:38:48] Caller 13 (Jeff):  
-Well, the last guy kind of took my thunder, but that's okay. I've been a big X-Files fan ever since it started.
+You bet. Well, the last guy kind of took my thunder, but that's okay. I've been a big X-Files fan ever since it started.
 
-[01:38:54] Art Bell:  
-Huh.
+[01:38:54] Bryce Zabel:  
+Uh-huh.
 
 [01:38:54] Caller 13 (Jeff):  
 I have practically every episode on tape. I plan on taping every episode of yours, regardless to whether it gets me into any type of legal, you know, problems, but I don't really care.
@@ -1813,7 +1816,7 @@ Thank you.
 [01:44:36] Caller 14 (David):  
 And my question to Bryce is: I was wondering if he had heard or been familiar with remote viewing and was planning to incorporate that subject into his show.
 
-[01:44:46] Bryce Zabel:  
+[01:44:46] Art Bell:  
 Ah.
 
 [01:44:46] Caller 14 (David):  
@@ -4118,13 +4121,13 @@ Over 250.
 So, in other words, you're a money grubbing alien.
 
 [03:06:07] Caller 48:  
-No, I want to. I just want to make my books get make my books known and get off the planet. I'm not interested in a lot of money.
+No, I want to- I just want to make my books known and get off the planet. I'm not interested in a lot of money.
 
 [03:06:15] Art Bell:  
 So you take no compensation for your books.
 
 [03:06:18] Caller 48:  
-No, I've been copywriting my books for 20 years. I put all money into it, and I've never got a cent from it. They're all copyrighted. They're for the people after I pass away, of this planet.
+No, I've been copyrighting my books for 20 years. I put all money into it, and I've never got a cent from it. They're all copyrighted. They're for the people after I pass away, of this planet.
 
 [03:06:29] Art Bell:  
 After you pass away.
@@ -4457,16 +4460,16 @@ Yeah. As a matter of fact, we just, as you know, mentioned that, so I'm sure tha
 Right. Well, I've got some updated information and that that personal video that I'm going to send you with a bunch of other kind of mind blowing stuff. But anyway,
 
 [03:17:12] Art Bell:  
-I can barely hear you, dear.
+I can barely hear you, dear. You got a very poor con-
 
 [03:17:13] Caller 52 (Nisa):  
 Oh, I'm sorry.
 
 [03:17:14] Art Bell:  
-Oh, see-
+Oh, see, the-
 
 [03:17:14] Caller 52 (Nisa):  
-It must be this phone.
+It must be this phone. I need one of-
 
 [03:17:15] Art Bell:  
 No, no. See, the phone is fine. It's just that you got to talk. Your chin doesn't talk. Your mouth talks.
@@ -4496,7 +4499,7 @@ So I don't think-
 Well, maybe they've been coming down for 20 years.
 
 [03:17:52] Caller 52 (Nisa):  
-Well, maybe they have, or and you know, they have. They did war games out at the base, so I thought, well, what the heck? Maybe it's something out there, but it wasn't, and so maybe this has just been happening all along, and people weren't awake to see it, or they didn't report it. I don't know, but I think it's the same thing.
+Well, maybe they have, or may- and you know, they have- they did war games out at the base, so I thought, well, what the heck? Maybe it's something out there, but it wasn't, and so maybe this has just been happening all along, and people weren't awake to see it, or they didn't report it. I don't know, but I think it's the same thing.
 
 [03:18:08] Art Bell:  
 Well, it may be, and slowly they may be taking us over, like in Dark Skies. Each time one lands, more people fall victim. Well, I don't know if "victim" is the right word. They become...
@@ -4583,7 +4586,7 @@ Okay.
 Turn your radio off.
 
 [03:20:01] Caller 54:  
-I will. Right. Say, I was wondering. Let's see. I've come across some pretty startling information as far as alien encounters, and you know their part in our history and who they actually are,
+I will. Right. Say, I was wondering. Let's see. I've come across some pretty startling information as far as alien encounters, and you know their part in our history and who they actually are and where they're actually from.
 
 [03:20:18] Art Bell:  
 And where did you get? Where did you get this startling information?

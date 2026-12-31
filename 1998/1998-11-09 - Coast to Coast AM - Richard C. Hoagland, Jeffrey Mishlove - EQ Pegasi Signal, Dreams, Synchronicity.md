@@ -2044,7 +2044,13 @@ Okay. I'd like to ask the doctor what his opinion is on the validity of the comm
 Now, that's unusual.
 
 [02:17:07] Jeffrey Mishlove:  
-I think you can have positive experiences with the Ouija board. It's a very powerful tool. You can also, I know of people who have had highly negative experiences with Ouija board, very real, but they just brought in.
+I think you can have positive experiences with the Ouija board. It's a very powerful tool. You can also, I know of people who have had highly negative experiences with-
+
+[02:17:18] Caller 11 (John):  
+Yeah.
+
+[02:17:18] Jeffrey Mishlove:  
+Ouija board, very real, but they just brought in-
 
 [02:17:22] Caller 11 (John):  
 I believe that's their attitude.
@@ -2052,7 +2058,7 @@ I believe that's their attitude.
 [02:17:23] Art Bell:  
 I'm one of the persons who's had a negative.
 
-[02:17:26] Jeffrey Mishlove:  
+[02:17:26] Caller 11 (John):  
 Oh, are you?
 
 [02:17:27] Art Bell:  
@@ -2065,7 +2071,19 @@ Yeah.
 And there are people who have silly experiences. They just get in touch with their own subconscious. So I think ultimately the question isn't what tool you're using, but what is the attitude and the state of mind with which you approach the tool.
 
 [02:17:42] Caller 11 (John):  
-Exactly. I mean, when I sit down to play, I'm to the point where I can play by myself now, and that thought didn't scare me at all. You know, you're supposed to play with two people, and I'm I guess evolved is a good word for it. I'm able to play by myself.
+Exactly. I mean, when I sit down to play, I'm to the point where I can play by myself now.
+
+[02:17:46] Jeffrey Mishlove:  
+Mm-hmm.
+
+[02:17:47] Caller 11 (John):  
+And that-
+
+[02:17:47] Art Bell:  
+Mm.
+
+[02:17:47] Caller 11 (John):  
+Thought didn't scare me at all. You know, you're supposed to play with two people, and I'm I guess evolved is a good word for it. I'm able to play by myself.
 
 [02:17:56] Art Bell:  
 Boy, I'd caution. I- you know, if you leave the front door of your house open, you can't be sure who's gonna walk in.

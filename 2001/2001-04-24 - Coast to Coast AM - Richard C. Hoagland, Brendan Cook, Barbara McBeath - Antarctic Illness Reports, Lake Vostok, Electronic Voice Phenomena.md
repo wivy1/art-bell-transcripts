@@ -608,7 +608,7 @@ And I think it's very difficult for people to be able to comprehend how it would
 Right.
 
 [00:41:12] Barbara McBeath:  
-Consciousness. Consciousness without- we are so physical it limits us so much.
+Consciousness without- we are so physical it limits us so much.
 
 [00:41:22] Art Bell:  
 All right, let's give everybody an example of what we're talking about. We've got a lot of examples here, so I think I'm ready, if you're ready.
@@ -704,7 +704,7 @@ No, no, we never have children or young people with us.
 Understandable. Let me hear that again. Oh, there you have it on a totally empty tape. That's what kids do, they repeat words. And that's just, you know what? That's just as troubling. That, that a child- why would a child be held on Earth? Why would a child's spirit or soul be held on Earth?
 
 [00:45:19] Brendan Cook:  
-You know, we, and especially with a deal in this, we have found that a lot of the voices that we do get are children, and it's just amazing to see the majority of them being children.
+You know, we, and especially with the doing this, we have found that a lot of the voices that we do get are children, and it's just amazing to see the majority of them being children.
 
 [00:45:30] Art Bell:  
 Doesn't make sense.
@@ -1050,7 +1050,7 @@ I don't know, but we have occasions where sometimes there will be like two or th
 A geek ghost! I can't believe it. I just absolutely can't believe it. I've never heard a laugh like that on Earth when I didn't grimace. I mean, we've all heard a laugh like this. Listen. That just cracks me up.
 
 [01:18:29] Barbara McBeath:  
-It does me too. I get caught it off guard.
+It does me too. Like it caught it off guard.
 
 [01:18:35] Art Bell:  
 Well, see, if you have a sense of humor on the other side, you know. Again, I'm going to ask: Do you think that these entities, these ghosts, whatever they are, are able to see us and our world as we now see it, except that we are unable to touch them, be aware of their presence under most circumstances, or obviously hear them? Or do you think they're mostly off in some other realm, just bursting through every now and then?
@@ -1179,7 +1179,7 @@ I recorded this voice within 10 minutes of the- that first one, and what took pl
 And it's very animated too, just like the first one.
 
 [01:36:32] Art Bell:  
-Yeah. Wait a minute here. I where I should go here one more time. You have to listen to them several times. That's what it sounds like, right? "I like him." All right, let's- We've got so many to get through here. This next one, number eleven.
+Yeah. Wait a minute here. Back where I should go here. One more time. You have to listen to them several times. That's what it sounds like, right? "I like him." All right, let's- We've got so many to get through here. This next one, number eleven.
 
 [01:36:54] Brendan Cook:  
 All right, this one we recorded on an investigation that we were called to by the local Fox affiliate here in Utah, and they'd asked us to investigate this military fort that's called Fort Douglas in Salt Lake.
@@ -1329,10 +1329,10 @@ I don't either.
 How can you capture an atom? How can you capture air?
 
 [01:45:06] Art Bell:  
-I don't know. Get a jar and put a top on it. You've got capture air.
+I don't know. Get a jar and put a top on it. You've got captured air.
 
-[01:45:11] Barbara McBeath:  
-You know, I mean.
+[01:45:10] Barbara McBeath:  
+Right. You know, I mean.
 
 [01:45:13] Art Bell:  
 Now there might be some way in the electromagnetic world to perhaps trap one of them.
@@ -1407,10 +1407,10 @@ Well, Brad Steiger is a good friend of mine, and he's told repeatedly a very dra
 I don't believe so. I believe that things that do physical harm are an evil spirit that has never had a body.
 
 [01:48:41] Art Bell:  
-Why not just-
+Why not just evil person?
 
 [01:48:41] Barbara McBeath:  
-Evil and has never lived?
+And has never lived, and-
 
 [01:48:43] Art Bell:  
 Yes, yes, but on Earth here we have saints and we've got sinners and we've got serial murderers, so why mightn't we not have a similar dispersal of interesting human, former human types on the other side?
@@ -1584,7 +1584,10 @@ All right.
 We were talking about somebody that we used to go out and do ghost investigations with, and Barbara had said, "Good, she can keep herself busy." And directly after, we were in a cemetery when we recorded this, and directly after she says that, you hear a voice say, "Good, she can come down here."
 
 [02:08:20] Art Bell:  
-Ha ha ha ha! Oh oh oh oh oh! Oh great, here we go. Keep it fast, baby.
+Ha ha ha ha! Oh oh oh oh oh! Oh great, here we go.
+
+[02:08:24] Barbara McBeath (recording):  
+Keep herself busy.
 
 [02:08:25] EVP recording:  
 Yeah.
@@ -1682,11 +1685,11 @@ Exactly.
 [02:15:35] Art Bell:  
 All right. Well, I don't blame you for the little disclaimer at the end. Here we go.
 
-[02:15:39] EVP recording:  
-Come with us. You're not welcome to go here at your home. Me.
+[02:15:39] Barbara McBeath (recording):  
+Don't come with us. You're not welcome to go. Here at your home.
 
-[02:15:49] Art Bell:  
-Oh, dandy. Do you sit after- during these sessions? When you find these, you must talk about what you think that whatever it is you found meant, whether it was in the context of what was going on at the time.
+[02:15:48] Art Bell:  
+Face me. Oh, dandy. Do you sit after- during these sessions? When you find these, you must talk about what you think that whatever it is you found meant, whether it was in the context of what was going on at the time.
 
 [02:16:07] Brendan Cook:  
 Yes, we do.
@@ -2031,10 +2034,10 @@ Exactly.
 And so people have questions or things they want to submit to you because a lot of people after these programs go out and try it themselves, and some of them are getting these things, and so I presume some people are sending them to you.
 
 [02:46:17] Brendan Cook:  
-We have, in fact, after the last show we did, we had a few people send in some EVPs that they had recorded after we had been on the show. And what would be interesting is if we get together and do another show, is maybe play a couple of them for you. Just so-
+We have, in fact, after the last show we did, we had a few people send in some EVPs that they had recorded after we had been on the show. And what would be interesting is if we get together and do another show, is maybe play a couple of them for you. Just so other people are-
 
 [02:46:34] Art Bell:  
-Another other people somebody would get one then and send it to you to have a chance to have it here on the show.
+So, in other words, somebody who would get one then and send it to you would have a chance to have it here on the show.
 
 [02:46:39] Brendan Cook:  
 Yeah.

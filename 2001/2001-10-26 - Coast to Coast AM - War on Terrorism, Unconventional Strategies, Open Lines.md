@@ -979,7 +979,13 @@ Well,
 Especially you know, I mean, this started a while ago. This isn't the first incident that Bin Laden and group.
 
 [00:51:52] Art Bell:  
-No, oh no, many, many, the barracks, the Cole, lots of things. Exactly, sure, and we can know for sure there will be more. But nuking,
+No, oh no, many, many, the barracks, the Cole, lots of things.
+
+[00:51:56] Caller 14 (Stu):  
+Exactly.
+
+[00:51:57] Art Bell:  
+Yes, sure, and we can know for sure there will be more. But nuking-
 
 [00:52:00] Caller 14 (Stu):  
 And I just feel like you know, how far does it have to go? How I mean, how close does it have to get to your backyard before you know people finally realize that you know we need to do something and do it now?
@@ -3564,8 +3570,8 @@ All right, we'll particularly bear that one in mind. I don't think you can go fr
 [02:35:27] Art Bell:  
 You certainly are. Fascinating program. Actually, a lot of really significantly good ideas tonight. Really good ideas.
 
-[02:35:59] Art Bell:  
-In Tucson. Tucson Al says, "Hey, our telemarketers find everyone. This is a fast list. They do find everyone. Telemarketers do tell Bin Laden he's won an all-expense-paid trip to Mecca and just pick him up at the airport." Gee, Al, where'd you hear about that one? First-time caller line here on the air.
+[02:36:01] Art Bell:  
+Al in Tucson. Tucson Al says, "Hey, Art. Telemarketers find everyone." This is a Fast Blast. They do find everyone. Telemarketers do. "Tell Bin Laden he's won an all-expense-paid trip to Mecca and just pick him up at the airport." Gee, Al, where'd you hear about that one? First-time caller line, you're on the air.
 
 [02:36:26] Caller 47:  
 Art?

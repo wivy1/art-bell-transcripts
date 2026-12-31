@@ -517,13 +517,25 @@ So the point is that if there's a lot of paranoia about the UFO phenomenon, ther
 All right, you almost speak as though there is not a government cover-up. We're close to the top of the hour.
 
 [00:44:05] Budd Hopkins:  
-Oh no, no, no, there is one absolutely. But there's a big difference between complicity and some kind of a deal that where the government or some branch thereof is quote unquote allowing the aliens to abduct thousands and thousands and thousands of our citizens daily.
+Oh no. No, no, no.
+
+[00:44:07] Art Bell:  
+There is one.
+
+[00:44:08] Budd Hopkins:  
+Absolutely. But there's a big difference between complicity and some kind of a deal that where the government or some branch thereof is quote unquote allowing the aliens to abduct thousands and thousands and thousands of our citizens daily.
 
 [00:44:22] Art Bell:  
 So, in other words, you think the government may understand that it is here and that they are here and even have evidence of that, but not really know what the story is themselves?
 
 [00:44:31] Budd Hopkins:  
-Absolutely, I think that their knowledge is far more extensive, I'm sure, whatever branch this is, than my knowledge or anyone else's. But the point is, what can they do about it? You know, it's I used this example again and again.
+Absolutely. I think that they-
+
+[00:44:32] Art Bell:  
+Ah.
+
+[00:44:34] Budd Hopkins:  
+Their knowledge is far more extensive, I'm sure, whatever branch this is, than my knowledge or anyone else's. But the point is, what can they do about it? You know, it's I used this example again and again.
 
 If all a president can say is, "Ladies and gentlemen, they're here and they're flying around. They can outfly anything we have, and they're taking our people on these one and two and three-hour abduction events, medical experiments, sperm and ovum samples being taken. They erase people's memories. We have no idea what it's ultimately leading to. Whether it's going to be friendly or not, we don't know what this is all about. There's nothing we could do about it. Thank you. Good night. We'll talk about it when we hear more."
 
@@ -817,10 +829,10 @@ And it's less than 200 years.
 Huh. Well, the issue would be if some kind of statement could be made that would be official about this. That would be big news.
 
 [01:02:24] Art Bell:  
-Maybe this caller would like to comment on the paradox problem, since you seem familiar with what is
+Yeah, maybe this caller would like to comment on the paradox problem, since you seem familiar with what is-
 
 [01:02:30] Caller 4:  
-No paradox if there's non-interference.
+Well, there is no paradox if there's non-interference.
 
 [01:02:33] Art Bell:  
 All right, good enough. All right, I've got to run, caller.
@@ -1869,14 +1881,14 @@ Right now.
 [01:51:21] Art Bell:  
 All right, and tell us where you're calling from.
 
-[01:51:23] Caller 16:  
-Good evening. Hello.
+[01:51:24] Caller 16:  
+Hello.
 
 [01:51:24] Art Bell:  
 Yes, hello. Tell us where you're calling from, sir.
 
 [01:51:27] Caller 16:  
-Sacramento, but I they won't publish or they won't broadcast your stations. I got 780 in San Francisco. It's not very clear.
+Sacramento, but I'm- they won't publish or they won't broadcast your stations. I got 780 in San Francisco. It's not very clear.
 
 [01:51:35] Art Bell:  
 All right.
@@ -2126,8 +2138,11 @@ All right, Jackie, you're hard to hear. Get close to the phone and ask a questio
 [02:00:56] Caller 22 (Jackie):  
 Okay, can you hear me now?
 
-[02:00:57] Art Bell:  
+[02:00:57] Budd Hopkins:  
 Yeah, we can. What's up, Jackie?
+
+[02:00:57] Art Bell:  
+Yes. That's better.
 
 [02:00:58] Caller 22 (Jackie):  
 Hi, Budd.
@@ -2139,7 +2154,13 @@ Hi.
 I was just wondering if you noticed any significant trends in UFOs, like in the things that they're doing.
 
 [02:01:07] Budd Hopkins:  
-Trends, changes. Well, yes, in the sense that new things are coming to light all the time, and we don't know whether they're a new trend or whether they've been going on for a long time.
+Trends, changes.
+
+[02:01:08] Art Bell:  
+Mm-hmm.
+
+[02:01:09] Budd Hopkins:  
+Well, yes, in the sense that new things are coming to light all the time, and we don't know whether they're a new trend or whether they've been going on for a long time.
 
 This particular thing I'm going to mention, I think, has been going on a long time, and that is the UFO occupants seem very interested in how we form relationships, and I just dealt with a couple who are about to get married, and they're in their 20s. And when they first met, exactly a year ago, they realized that they knew one another. They didn't know how, but they knew a lot about each other, and there were some amazing connections. I mean, for instance, one of them remembered that the other had a birthmark on his chest.
 

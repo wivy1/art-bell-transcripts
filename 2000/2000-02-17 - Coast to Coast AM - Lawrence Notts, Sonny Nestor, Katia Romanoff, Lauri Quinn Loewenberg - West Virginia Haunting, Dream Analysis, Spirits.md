@@ -413,10 +413,10 @@ Yeah,
 And this wasn't the normal thing, but that was the third occasion, and I don't know, and I still wouldn't identify it, and only last week my girlfriend John she wanted to leave early. She got spooked, so we left early, and I I don't know, but
 
 [00:17:01] Art Bell:  
-Sounds like Lawrence has lost just about everybody close to him in his life over this thing. Is that? Well,
+Sounds like Lawrence has lost just about everybody close to him in his life over this thing. Is that-
 
-[00:17:10] Sonny Nestor:  
-There might. I kept trying to find out about a professor, a woman that was a professor up here at West Virginia University had died after a time that I think I might have a story wrong, but these people that were there that Sunday that I left, my hat.
+[00:17:09] Sonny Nestor:  
+Well, there might- I kept trying to find out about a professor, a woman that was a professor up here at West Virginia University had died after a time that I think I might have a story wrong, but these people that were there that Sunday that I left, my hat.
 
 [00:17:30] Art Bell:  
 Yes,
@@ -2087,16 +2087,16 @@ And that she has on a couple of occasions awakened me, you know, from that condi
 How do you feel when she awakens you? Do you remember? Do you feel any of the emotion?
 
 [01:58:59] Art Bell:  
-Well, my wife is usually up before I am, so I'm used to my wife awakening me.
+Well, my wife is usually up before I am, so I'm used to my wife awakening me, and-
 
 [01:59:03] Katia Romanoff:  
-Ah,
+Ah.
 
 [01:59:04] Art Bell:  
-So because
+So, hmm.
 
 [01:59:07] Katia Romanoff:  
-That would be interesting to see what you're feeling, what residue is coming into your waking, because you're not supposed to interrupt a dreamer. Of course, we do it in sleep labs all the time, because we want to know what they're dreaming.
+Because that would be interesting to see what you're feeling, what residue is coming into your waking, because you're not supposed to interrupt a dreamer. Of course, we do it in sleep labs all the time, because we want to know what they're dreaming.
 
 [01:59:21] Art Bell:  
 Well, I'm not certain that the laughter or the moaning or the crying or whatever emotion comes out is because a dream is going on. I don't know that to be true. I just know it's happening.
@@ -2129,10 +2129,10 @@ Very well written. Tornadoes in dreams are symbols of mental torment. Something 
 Yes.
 
 [02:06:54] Katia Romanoff:  
-And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him. There's someone-
+And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him. There's someone he wants to get-
 
 [02:07:04] Art Bell:  
-Yeah, that's what I would expect to hear in standard dream interpretation.
+Okay, that's what I would expect to hear in standard dream interpretation.
 
 [02:07:07] Katia Romanoff:  
 Right.
@@ -2186,7 +2186,7 @@ All right.
 a rocky time of transition for the planet. What exactly is happening?
 
 [02:09:04] Art Bell:  
-Exactly. All right.
+Exactly. All right. Well-
 
 [02:09:05] Lauri Quinn Loewenberg:  
 All the cosmic influences are influencing our website.
@@ -3353,10 +3353,10 @@ No, no. There, there. Between what occurred to me and what you have just describ
 Well, yeah, okay, but I mean, just the whole idea about mapping the future, so to speak, like you go down the road, you map.
 
 [03:12:37] Art Bell:  
-Yeah, yeah, I get the spirit of every everything you said. Yeah,
+Yeah, oh yeah, I get the spirit of everything you said, sure.
 
 [03:12:40] Caller 9 (Wolfe):  
-Is an out-of-body experience, or can it be actually traveling the future also, or would you call it that?
+Yeah, well, is an out-of-body experience, or can it be actually traveling the future also, or would you call it that?
 
 [03:12:48] Art Bell:  
 Here's what I would say: that everybody that I have spoken with regarding out of body astral travel, whatever you want to call it, says that there is not linear time nor space, as we know it in within the dimensions that we now live, so that when you're out of that, seeing the future, seeing time as depicted with this wonderful analogy of the road and what's down the road, would be entirely possible. That's all I can tell you, and that's all I know. And it was not at all like what happened to me. And only a Canadian can be laid back enough to tell a story the way he told it. And so, you know, I pushed back, and there I was in the back, and then I pushed up, and I was up on top, and then I was on the front near the headlights, and you know, sort of matter-of-factly, if you will. Canadians are so laid back about things. Me, I would have totally freaked out, completely freaked out if that happened to me. I never could have described it that way.

@@ -325,7 +325,7 @@ And when you did, it did not follow.
 No.
 
 [00:26:08] Art Bell:  
-All right. All right. Well, I really thank you for the story. There's one for you right I got this idea because I was so affected by the young lady who called. Oh, I don't know, a few nights ago, and she was talking about an attack. She's going to send photos. They should be here soon, too. She's got to get them kinked or something. Anyway, hands left on the arms, hand marks, a bruise, hand marks, matching a hand on the arm and the thighs. You know, a really serious attack while she was in bed. Wildcard line, you are on the air. Hi.
+All right. All right. Well, I really thank you for the story. There's one for you right away. I got this idea because I was so affected by the young lady who called. Oh, I don't know, a few nights ago, and she was talking about an attack. She's going to send photos. They should be here soon, too. She's got to get them Kinko'd or something. Anyway, hands left on the arms, hand marks, a bruise, hand marks, matching a hand on the arm and the thighs. You know, a really serious attack while she was in bed. Wildcard line, you are on the air. Hi.
 
 [00:26:47] Caller 3 (Dean):  
 Hello, sir. How are you doing tonight?
@@ -346,7 +346,13 @@ You spoke of Atlantis and perhaps the discovery of Atlantis off Cuba, in fact, a
 Yeah, I mean, both stories are amazing. The Cuba story, in my opinion, because it took the press so long to finally get it. But the Mars story, but the part that again that's getting me is if Mars is going to heat up that much, how come the news today didn't have any speculation on you know what happens to the old third rock from the sun here?
 
 [00:27:29] Caller 3 (Dean):  
-Well, sir, if you remember when they discovered that the ice caps were melting at an extreme rate? In fact, they reported from that one boat. Well, ironically, about five or six years ago, I was in Anchorage, Alaska, and there was a little glacier I used to visit quite often. And for about 20 years, up and on, I used to watch this glacier. And for almost, in fact, I got a helicopter coming over my house right now. But ironically, I had watched this glacier only recede about half an inch each year, and then I one year, I think it was 1995.
+Well, sir, if you remember when they discovered that the ice caps were melting at an extreme rate? In fact, they reported from that one boat.
+
+[00:27:34] Art Bell:  
+Oh, yeah.
+
+[00:27:35] Caller 3 (Dean):  
+Well, ironically, about five or six years ago, I was in Anchorage, Alaska, and there was a little glacier I used to visit quite often. And for about 20 years, up and on, I used to watch this glacier. And for almost, in fact, I got a helicopter coming over my house right now. But ironically, I had watched this glacier only recede about half an inch each year, and then I one year, I think it was 1995.
 
 [00:27:52] Art Bell:  
 Hey, wait a minute,
@@ -700,7 +706,7 @@ That's how it always begins. By the way, what kind of phone are you on?
 I am on a cordless.
 
 [00:44:38] Art Bell:  
-Can you get?
+Can you get a-
 
 [00:44:38] Caller 8 (Ronald):  
 Like me to go to a corded?
@@ -712,7 +718,13 @@ Yeah, would you please?
 Okay, hold on.
 
 [00:44:41] Art Bell:  
-Let's demonstrate to everybody how much nicer. Hello, are you there? Oh, see, that's so much nicer.
+Let's demonstrate to everybody how much nicer.
+
+[00:44:43] Caller 8 (Ronald):  
+Hello, are you there?
+
+[00:44:44] Art Bell:  
+Oh, see, that's so much nicer.
 
 [00:44:45] Caller 8 (Ronald):  
 Is that better?
@@ -924,14 +936,14 @@ Yeah, yeah. You know we would just sit around drinking and stuff and talk about 
 [00:54:29] Art Bell:  
 Selling your soul.
 
-[00:54:31] Caller 10:  
-And
+[00:54:30] Caller 10:  
+And we tried to do it.
 
-[00:54:32] Art Bell:  
+[00:54:30] Art Bell:  
 And may I ask? May I ask? You what?
 
 [00:54:34] Caller 10:  
-Oh yeah, yeah. We'd you know we'd like.
+Oh yeah, yeah. We'd, you know, we'd like actually-
 
 [00:54:35] Art Bell:  
 You tried to do it.
@@ -1003,16 +1015,16 @@ Yeah, this was like I've never seen a red this red in my life, and I was laying 
 It didn't work.
 
 [00:58:19] Caller 10:  
-No, it did not work. I thought for sure if I said Jesus save me, you know, and
+No, it did not work. I thought for sure if I said Jesus save me, you know, and protect me.
 
-[00:58:24] Art Bell:  
-Protect me, it would vanish or something.
+[00:58:25] Art Bell:  
+It would vanish or something.
 
 [00:58:26] Caller 10:  
 Yeah, and that did not work.
 
-[00:58:28] Art Bell:  
-All right, so then what?
+[00:58:27] Art Bell:  
+Instead it kept coming. All right, so then what?
 
 [00:58:30] Caller 10:  
 Well, what happened was, what made it disappear was it literally punched me in my stomach so hard that I woke up and I fell out of my bed onto the floor, and I felt physical pain for like at least a good minute and a half after I was wide awake. And I moved out of there and to a different state, and it hasn't happened since.
@@ -1828,7 +1840,13 @@ But
 It's again. I've been listening to the program the last 15 years, and I was inclined to call because this is true. I can't believe it. I mean, only happened once. It happened twice, and it's very, very, very. I wasn't scared. It's just wife is petrified.
 
 [01:32:00] Art Bell:  
-Would have done the trick for me. What's it like listening to other people with you know somewhat similar stories? Well, must be strange. I mean, I'm sure a lot of people think this only happens to them, and maybe in the movies.
+Would have done the trick for me. What's it like listening to other people with you know somewhat similar stories?
+
+[01:32:09] Caller 16 (Paul):  
+Well-
+
+[01:32:09] Art Bell:  
+Must be strange. I mean, I'm sure a lot of people think this only happens to them, and maybe in the movies.
 
 [01:32:14] Caller 16 (Paul):  
 Oh no! Again, I remember I used to be a assistant pastor in the church.
@@ -2899,7 +2917,13 @@ My story is I know it's late, but it's kind of lengthy because it entails many y
 Well, try and boil it down.
 
 [02:15:58] Caller 26 (Rick):  
-I will boil it down. Okay. It started when I was eight. I was staying with my grandparents for a weekend, and this was up in Massachusetts. And when I lived up there, and I was on their couch one night sleeping. My sister was in the bedroom. We would switch out. You know, one night she'd sleep in the bed, and one night I'd sleep in the bed. And I was laying there in bed one night, and it was you know it was probably you know one, two, three o'clock in the morning.
+I will boil it down.
+
+[02:15:59] Art Bell:  
+Okay.
+
+[02:15:59] Caller 26 (Rick):  
+It started when I was eight. I was staying with my grandparents for a weekend, and this was up in Massachusetts. And when I lived up there, and I was on their couch one night sleeping. My sister was in the bedroom. We would switch out. You know, one night she'd sleep in the bed, and one night I'd sleep in the bed. And I was laying there in bed one night, and it was you know it was probably you know one, two, three o'clock in the morning.
 
 [02:16:29] Art Bell:  
 Right?
@@ -3301,10 +3325,10 @@ Well, I well, there are others who you know call out the name Jesus or something
 I don't know either, but I mean I was so scared. Like I said, I was only 14, and my brother lived in Iowa. And you know I just started hitchhiking out of there. I moved out. I said, "Mom, I have to leave."
 
 [02:34:09] Art Bell:  
-That was it. That was enough for you, huh? That
+That was it. That was enough for you, huh?
 
 [02:34:10] Caller 29 (Connie):  
-I when I seen that, and then upstairs it was raining, and my mom said, "Did you guys close the upstairs window in the apartment upstairs?"
+That- I- when I seen that, and then upstairs it was raining, and my mom said, "Did you guys close the upstairs window in the apartment upstairs?"
 
 [02:34:19] Art Bell:  
 Yes.
@@ -3457,10 +3481,16 @@ Right.
 So I'm startled. I get shook. I said, okay, you know what? You're not bugging me. I'm gonna go back to bed. I go back to bed and there's a butcher knife in my pillow.
 
 [02:38:18] Art Bell:  
-There's a butcher knife in your pillow. The same one he took. Oh man.
+There's a butcher knife in your pillow?
 
-[02:38:22] Caller 30 (Shelly):  
-And then.
+[02:38:20] Caller 30 (Shelly):  
+The same one he took.
+
+[02:38:20] Art Bell:  
+Oh my God. Oh man.
+
+[02:38:21] Caller 30 (Shelly):  
+Mm-hmm. And then-
 
 [02:38:23] Art Bell:  
 I'd be so out of there.

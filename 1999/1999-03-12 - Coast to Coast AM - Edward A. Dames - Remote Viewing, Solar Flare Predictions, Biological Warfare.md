@@ -140,7 +140,13 @@ All the kinds of ideas in the press and the conspiracies and the possibilities w
 I see.
 
 [00:12:13] Edward A. Dames:  
-That would interfere with this process. So we want to keep the new remote viewer in the blind. So when someone trains to do this by themselves, they select a target. They have a target pool that they're interested in as individuals. But when they work as a new trainee, they pull one of those targets that only have a number on it, and they that they do not associate with a known target, so that the information stays pure. In fact, our accuracy rates as trainees are 80%, that is, there's a 20% error rate. But as a team, the accuracy rate on the mutually corroborating data, where two viewers say the same thing, two viewers that worked a problem and come up with the same information, that's 100%. That's the kind of information we used in the military, the 100% information when matters of life or death prevailed.
+That would interfere with this process.
+
+[00:12:15] Art Bell:  
+I see.
+
+[00:12:15] Edward A. Dames:  
+So we want to keep the new remote viewer in the blind. So when someone trains to do this by themselves, they select a target. They have a target pool that they're interested in as individuals. But when they work as a new trainee, they pull one of those targets that only have a number on it, and they that they do not associate with a known target, so that the information stays pure. In fact, our accuracy rates as trainees are 80%, that is, there's a 20% error rate. But as a team, the accuracy rate on the mutually corroborating data, where two viewers say the same thing, two viewers that worked a problem and come up with the same information, that's 100%. That's the kind of information we used in the military, the 100% information when matters of life or death prevailed.
 
 [00:13:12] Art Bell:  
 In the beginning, what kind of targets was the military interested in, or is that something you still cannot speak about?
@@ -163,8 +169,8 @@ My job was to actually orchestrate intelligence collection missions, and I would
 [00:15:29] Art Bell:  
 What made you leave the military, Ed? Why did you leave?
 
-[00:15:35] Edward A. Dames:  
-Freedom to do what I wanted to do, and to a certain degree, I was it was personal reasons. I was not happy with the number of lives that we were taking the for the reasons that we were taking them.
+[00:15:34] Edward A. Dames:  
+Freedom. Freedom to do what I wanted to do, and to a certain degree, I was it was personal reasons. I was not happy with the number of lives that we were taking the for the reasons that we were taking them.
 
 [00:15:47] Art Bell:  
 Mm-hmm.
@@ -275,7 +281,7 @@ So people in the islands can take some comfort in the fact that you're there.
 They can take some comfort if yes, if they trust remote viewing and they actually they can only trust remote viewing if they do it themselves and know that it works. If they do that, then they can take a great deal of solace in being here. Don't leave if you live in Hawaiian Islands.
 
 [00:25:07] Art Bell:  
-You know, so many psychics and visionaries. When people from the islands call, it happened just the other night. And of course, the people in Hawaii always ask, "Well, what about Hawaii? Never talk about Hawaii." And usually, there's a long period of silence, and the psychic says something like, "Well, that's because it's not going to be there." You know, it's not good news for Hawaii, but for a change, it's good news. You're saying Hawaii will at least fare better than average.
+Hmm. You know, so many psychics and visionaries. When people from the islands call, it happened just the other night. And of course, the people in Hawaii always ask, "Well, what about Hawaii? Never talk about Hawaii." And usually, there's a long period of silence, and the psychic says something like, "Well, that's because it's not going to be there." You know, it's not good news for Hawaii, but for a change, it's good news. You're saying Hawaii will at least fare better than average.
 
 [00:25:41] Edward A. Dames:  
 Much better than average, yes. We've moved, Art, based upon information that we were downloading from the matrix using our tools, our problem solving tools. Up two years ago, we began planning our move here, and we have just completed it.
@@ -938,13 +944,13 @@ That happened, and the Israelis are still they right now as we speak. They're in
 Right.
 
 [01:08:38] Edward A. Dames:  
-And they're still in there attacking Israel oppositions. So that's their counter attack. I need to just tangentially mention to you. I wanted to do a couple of cross checks vis-a-vis biological warfare, and so I ran as a technical remote viewing cue the idea of the next bio weapon.
+And they're still in there attacking Israel oppositions. So that's their counter attack. I need to just tangentially mention to you. I wanted to do a couple of cross checks vis-a-vis biological warfare, and so I ran as a technical remote viewing cue the idea of the next bioweapon attack. Okay?
 
-[01:08:59] Art Bell:  
+[01:09:01] Art Bell:  
 Okay.
 
-[01:09:00] Edward A. Dames:  
-Okay. To work that-
+[01:09:01] Edward A. Dames:  
+To work that-
 
 [01:09:02] Art Bell:  
 Yes.
@@ -1328,7 +1334,7 @@ Aeolium from the Greek god's name Aeolus, who was the Greek god of winds. These 
 Well, you know, I think they're real too, and he's able to document what appears to be intelligent movement. Now we don't really see these things, but at certain camera speeds and shutter speeds, you see them.
 
 [01:29:19] Edward A. Dames:  
-Well, we know how to capture-
+Well, we know how to capture them.
 
 [01:29:19] Art Bell:  
 You can record them. You can actually record them.
@@ -1558,14 +1564,14 @@ I see. So, and these also these windows are strictly for looking, but not necess
 [01:47:00] Edward A. Dames:  
 No, they are strictly they're strictly for looking. They're just windows. They this technology that appears to be in use by many civilizations does not lend itself toward rematerialization somewhere. I don't discount that, but maybe instead of being a you know a thousand years ahead, you have to be 100,000 years ahead to be able to do that. I don't know. I'm very happy with what we found, but it is a communications exchange medium and a remote sensing medium, and not a rematerialization portal.
 
-[01:47:36] Caller 1:  
-I see.
+[01:47:37] Caller 1:  
+I see. Do you think we-
 
-[01:47:37] Edward A. Dames:  
-Or a teleportation portal?
+[01:47:38] Edward A. Dames:  
+Or a teleportation portal.
 
 [01:47:40] Caller 1:  
-Do you think we'll learn that ability to look into other realities?
+Mm-hmm. Do you think we'll learn that ability to look into other realities?
 
 [01:47:45] Edward A. Dames:  
 I've discussed this with my vice president in the last couple of days, and that's certainly a goal. I don't know if it'll happen on our watch, but I mean the easiest way to do that would be once we're able to communicate to exchange information with some of these races, to be able to learn how to use the standardized procedure, and it does involve a technology. By the way, it isn't strictly a mind type of out-of-body experience. It is a there's a technology involved. It is very advanced. Maybe we maybe they can give it to us. I mean, what harm would that be?

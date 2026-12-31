@@ -437,7 +437,13 @@ Yes, indeed, simply because of the way that the creature, as with other paranorm
 Right.
 
 [00:36:48] Scott Corrales:  
-They seem to run a course of 12 months to 18 months. They appear, they kill animals, they create a sensation, then the sightings either end abruptly, or they peter out, before being well ignored by the media and ignored by the peasantry. Actually, wild. And this is exactly what happened to West Virginia's Mothman back in the '60s. It appeared for exactly 13 months before disappearing. Was never seen again in the area.
+They seem to run a course of 12 months to 18 months. They appear, they kill animals, they create a sensation, then the sightings either end abruptly, or they peter out, before being well ignored by the media and ignored by the peasantry after a while.
+
+[00:37:08] Art Bell:  
+Hmm.
+
+[00:37:09] Scott Corrales:  
+And this is exactly what happened to West Virginia's Mothman back in the '60s. It appeared for exactly 13 months before disappearing. Was never seen again in the area.
 
 [00:37:18] Art Bell:  
 So then, might these creatures be? Here's another explanation: dimensional.
@@ -680,7 +686,7 @@ There was a period of time, though, when people here stopped laughing, at least 
 Well, that's certainly the healthy response. I think once people have been subjected to the phenomenon or know people who've suffered losses on account of it, or may have even had sightings.
 
 [01:00:20] Art Bell:  
-Americans really don't know. The truth of the matter is that when you go down into Mexico, the trip of recovery is not at all treated the way it is here. We laugh, we joke, we make songs like the one I played, we make T-shirts and all the rest of it, and for that matter, some of that may be going on in Mexico. But the average Mexican is not humored at all by these stories, are they?
+Americans really don't know. The truth of the matter is that when you go down into Mexico, the Chupacabra is not at all, not at all treated the way it is here. We laugh, we joke, we make songs like the one I played, we make T-shirts and all the rest of it, and for that matter, some of that may be going on in Mexico. But the average Mexican is not humored at all by these stories, are they?
 
 [01:00:47] Scott Corrales:  
 No, simply because of the periodicity of these things. These things have happened before; they've always happened. Certainly, a country like Mexico has had this centuries-old tradition about shapeshifters, elementals, the naguales, as they're called. And this is not a laughing matter. People have always feared the village sorcerer, the village witch, the person who can quote unquote shed their skin and assume an animal form. So we can dismiss these things as folklore or just something for the anthropologist to write his PhD dissertation on. But this is something that people have always considered part and parcel of the reality, and in fact, this is something that Spanish investigator Salvador Freixedo has said for years. We have so many words in the vocabulary of every single country for elves, fairies, pixies, vampires, etc. So many words for creatures that ostensibly do not exist in every single language that it does make one wonder why we have all these words for things that are often dismissed as childish or just being the product of fantasy or what have you.
@@ -917,7 +923,7 @@ I have been following the Chupacabra mystery with great interest for the last th
 Right.
 
 [01:19:56] Caller 4 (Fritz):  
-So fast, of course, Archie had a lot to do with your program to give it the exposure, and that's of course positive because the world would never know. It took Pickford 30 years to grab up front, and here the Chupacabra comes in three years so fast. Now I'm myself going through the process of elimination, but it's very difficult from the living room to do that. Now it seems, in my opinion, there's definitely an intelligence dropping the chupacabra from country to country. And I want to ask Scott the question: Is how is it possible that it can be dropped? Is there any evidence now? Video. I mean, a lot of people have video cameras nowadays. Is there possibility they'll do set a ring of watches out with video cameras to see how these this mystery moves around? And if there's a connection with UFO, because everything points to it, but of course that's just speculation.
+So fast, of course, Art, you had a lot to do with your program to give it the exposure, and that's of course positive because the world would never know. It took Bigfoot 30 years to grab up front, and here the Chupacabra comes in three years so fast. Now I'm myself going through the process of elimination, but it's very difficult from the living room to do that. Now it seems, in my opinion, there's definitely an intelligence dropping the chupacabra from country to country. And I want to ask Scott the question: Is how is it possible that it can be dropped? Is there any evidence now? Video. I mean, a lot of people have video cameras nowadays. Is there possibility they'll do set a ring of watches out with video cameras to see how these this mystery moves around? And if there's a connection with UFO, because everything points to it, but of course that's just speculation.
 
 [01:20:48] Scott Corrales:  
 You know, I believe that in January of '96, there was a project set up in Puerto Rico to somehow involve a network of night vision equipment and camcorders to be triggered at a certain time, and I'm not sure what the outcome of that project was, but certainly efforts have been made in that direction. Now, however, one of the main complaints, though, that's been echoed, I think, since the situation started, is why don't people have more camcorders in Puerto Rico, et cetera? And I think the main contention here is yes, people have as much access to still cameras, camcorders, what have you, but it's not a shutterbug society.

@@ -803,13 +803,19 @@ And I think they already own the place.
 Oh, the problem is, what are you going to find out? They all- what are what can you do about it? They already own the place.
 
 [01:06:30] Derrel Sims:  
-I think they're already here, and they're pretty much doing whatever they want. And it's one of the things that I'm doing in my research, and this doesn't have anything to do with first. It has to do with another corporation known as Saber.
+I think they're already here, and they're pretty much doing whatever they want. And it's one of the things that I'm doing in my research, and this doesn't have anything to do with first. It has to do with another corporation I own, Saber, and-
 
 [01:06:44] Art Bell:  
-All right, well, you better explain both.
+All right, well, you better explain both. What-
 
 [01:06:46] Derrel Sims:  
-Okay. First is is a the scientific and medical study for the evidence that I've uncovered for 34 years.
+Okay.
+
+[01:06:46] Art Bell:  
+What is First?
+
+[01:06:46] Derrel Sims:  
+First is the scientific and medical study for the evidence that I've uncovered for 34 years.
 
 [01:06:54] Art Bell:  
 All right.
@@ -1067,7 +1073,7 @@ Yes.
 Is it? Is there some relationship to that kind of fluorescence?
 
 [01:28:56] Derrel Sims:  
-We have we've not found that out at this time. What we're doing right now is taking 22 samples that we do have from abductees and testing them. We have a biochemist, Evelyn, that does our work for us, and she is struggling as we all are because of the lack of funding to be able to really get out there and do what we need to be doing, but in this case, to touch a little bit on the fluorescence and how I found it. One of the things that we found about cattle mutilations many years ago, it was reported that some of the cattle had fluoresced when someone accidentally got a black light near them, and then some of the cattle that later fluoresced apparently were mutilated, which indicated that if that story is true, that they in fact were marked. Well, that's not how I found the fluorescence. How I found the fluorescence, and this is this will be real good for our detractors and debunkers and attackers of hypnosis. Found the first fluorescent finding from a young man who regressed back to age five to his first event, and he kept crying because he said they don't like me. He said I'm doing everything they want me to do, and they kept crying and crying about why he just couldn't understand why they didn't like him. And the funny thing about it was, for me, was that his father had painted a beautiful black light picture all over his wall as a child, and he had a little black light there next to his bed because the kid was always afraid, and he couldn't understand why. Of course, aliens coming in your room at night picking you up-it might illustrate that.
+We have we've not found that out at this time. What we're doing right now is taking 22 samples that we do have from abductees and testing them. We have a biochemist, Evelyn, that does our work for us, and she is struggling as we all are because of the lack of funding to be able to really get out there and do what we need to be doing, but in this case, to touch a little bit on the fluorescence and how I found it. One of the things that we found about cattle mutilations many years ago, it was reported that some of the cattle had fluoresced when someone accidentally got a black light near them, and then some of the cattle that later fluoresced apparently were mutilated, which indicated that if that story is true, that they in fact were marked. Well, that's not how I found the fluorescence. How I found the fluorescence, and this is this will be real good for our detractors and debunkers and attackers of hypnosis. I found the first fluorescence finding from a young man who regressed back to age five to his first event, and he kept crying because he said they don't like me. He said I'm doing everything they want me to do, and they kept crying and crying about why he just couldn't understand why they didn't like him. And the funny thing about it was, for me, was that his father had painted a beautiful black light picture all over his wall as a child, and he had a little black light there next to his bed because the kid was always afraid, and he couldn't understand why. Of course, aliens coming in your room at night picking you up-it might illustrate that.
 
 [01:30:39] Art Bell:  
 That'll do it.
@@ -1925,7 +1931,7 @@ Thank you. And I've never told you. You have this for me. I've been listening to
 I appreciate it, sir. Thank you. Pretty wild story, Derrel.
 
 [02:26:50] Derrel Sims:  
-Yes, we had a situation in which literally 200 conscripts of the Iranian army on the second day of the Iran-Iraq War, were all abducted at the same time. Now these were all professional people-doctors, lawyers-they're all officers. The amazing thing about it is nine UFOs came over on the second day of the Iran-Iraq War, and they thought that what those things up there were some secret objects that we had crafted, we had sold the Iraqis to use against them. So they started firing our Hawk missiles at them, and were not able to hit them.
+Yes, we had a situation in which literally 200 conscripts of the Iranian army on the second day of the Iran-Iraq War, were all abducted at the same time. Now these were all professional people-doctors, lawyers-they're all officers. The amazing thing about it is nine UFOs came over on the second day of the Iran-Iraq War, and they thought that what those things up there were some secret objects that we had, craft that we had sold the Iraqis to use against them. So they started firing our Hawk missiles at them, and were not able to hit them.
 
 [02:27:33] Art Bell:  
 Good God!
@@ -2555,7 +2561,7 @@ Boy,
 I said they're using the eggs and sperm of other people.
 
 [03:11:22] Art Bell:  
-I understand, and just using her in tubes either now wouldn't matter. West of the Rockies, you're on the air with Derrel Sims. Hi,
+I understand, and just using her, and tubes tied or not wouldn't matter. West of the Rockies, you're on the air with Derrel Sims. Hi,
 
 [03:11:29] Caller 15:  
 Hi. Didn't expect to get through, so was a little nervous here. My story is, I woke up one morning and I woke up with a nosebleed, completely paralyzed from the waist down.

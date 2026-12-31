@@ -62,10 +62,16 @@ Right, and we drop dead on the newsroom floor off too often.
 Yeah, in my case why it's just a head a header right into my desk here you know with a very dramatic clunk on the air and that'd be about it right so I think you did make indeed a wise decision now there are some interesting things happening between what was your business and what is my business now broadcasting and television and television news and the various types of magazine shows that are on television and now even with newspapers around the country, things are changing, and the line between news and entertainment and information that may or may not be true is all beginning to get blurred. It's occurred most particularly in the last few years. Did you, prior to your retirement, begin to notice that?
 
 [00:13:08] Phillip H. Krapf:  
-In my at the Los Angeles Times, I didn't really see too much of it. No, I've seen more of it since I've retired and it's been five years. I have seen it in television, but well,
+In my at the Los Angeles Times, I didn't really see too much of it. No, I've seen more of it since I've retired and it's been five years. I have seen it in television, but-
 
 [00:13:24] Art Bell:  
-Television, of course, is leading the way, right? But even in my media, it certainly is occurring, and now, I guess in New York more than Los Angeles, it is occurring in the newspaper industry. Now, when you read the L.A. Times of today, and I'm sure you want to be careful here, so maybe I ought not make it the L.A. Times. When you read any big city newspaper today, do you sort of cringe at some of what's covered, like the, you know, the presidential sex scandals and so forth?
+Well, television, of course, is leading the way.
+
+[00:13:27] Phillip H. Krapf:  
+Right.
+
+[00:13:28] Art Bell:  
+But even in my media, it certainly is occurring, and now, I guess in New York more than Los Angeles, it is occurring in the newspaper industry. Now, when you read the L.A. Times of today, and I'm sure you want to be careful here, so maybe I ought not make it the L.A. Times. When you read any big city newspaper today, do you sort of cringe at some of what's covered, like the, you know, the presidential sex scandals and so forth?
 
 [00:13:57] Phillip H. Krapf:  
 I'm very disappointed in the way it's been covered. Yes, I find it almost bordering on disgraceful.
@@ -233,7 +239,19 @@ I don't think so either. All right, bye bye. By the way, do you, from time to ti
 No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a job like that, a place like that, you better know who you are, and because it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for, oh, let's see, probably almost four years.
 
 [00:25:50] Art Bell:  
-Phillip, a lot of times it is like a death in the family when people retire, particularly from that kind of a job. Right, it's they die. I mean, they just sort of roll over and die. Right, thankfully that has not happened to you, obviously.
+Phillip, a lot of times it is like a death in the family when people retire, particularly from that kind of a job.
+
+[00:25:56] Phillip H. Krapf:  
+Right.
+
+[00:25:56] Art Bell:  
+It's- they die. I mean, they just sort of roll over and die.
+
+[00:25:59] Phillip H. Krapf:  
+Right.
+
+[00:26:00] Art Bell:  
+Thankfully that has not happened to you, obviously.
 
 [00:26:01] Phillip H. Krapf:  
 Not yet.
@@ -275,7 +293,7 @@ No, huh? Okay. Now I have not heard this story, audience. So we're going to hear
 Well, something happened to me. It was last June, and I was very surprised to find myself a an abductee.
 
 [00:27:45] Art Bell:  
-Abductee,
+An abductee.
 
 [00:27:45] Phillip H. Krapf:  
 Like all, like so many of the others who have been claiming for many, many years, they have been abductees, and that I poo pooed, and that the mainstream press basically ignored.
@@ -757,8 +775,14 @@ No, no, no watch at all. I simply estimated the time that I was there. Since the
 [00:50:12] Art Bell:  
 I take it somebody who was an editor in the city desk of the L.A. Times, you probably get a paper gratis, don't you?
 
+[00:50:20] Phillip H. Krapf:  
+Uh, n-
+
+[00:50:21] Art Bell:  
+No?
+
 [00:50:21] Phillip H. Krapf:  
-No, no,
+No.
 
 [00:50:22] Art Bell:  
 You don't. Really?
@@ -908,13 +932,31 @@ The these people were wearing these creatures were wearing kind of robes. I don'
 I think so.
 
 [00:56:23] Phillip H. Krapf:  
-Wearing as a Roman senator, exactly. Yeah,
+Yeah, wearing as a Roman senator.
+
+[00:56:25] Art Bell:  
+Mm-hmm. Exactly. O-
+
+[00:56:26] Phillip H. Krapf:  
+Yeah, some-
 
 [00:56:26] Art Bell:  
 Like a toga.
 
 [00:56:27] Phillip H. Krapf:  
-Yeah, something like that. And so I was provided with that and a pair of slippers, and we went to we took a little trip, a little walk, and we ended up in the boardroom, and they told me that I was there for boardroom. It was like typical American boardroom, very futuristic one. But there was a nice big table and some very comfortable chairs around it, and we all sat down. And I was told that yes, you're aboard a spaceship, and yes, the stories are true that we have been doing this for any number of years, and in all that time, of the tens of thousands of contacts they have had, they have never intentionally or unintentionally harmed anyone. And that I was, I said, "Well, why? Why am I here?" One of my first questions.
+Yeah, something like that. And-
+
+[00:56:29] Art Bell:  
+Huh.
+
+[00:56:30] Phillip H. Krapf:  
+So I was provided with that and a pair of slippers, and we went to we took a little trip, a little walk, and we ended up in the boardroom, and they told me that I was there for-
+
+[00:56:41] Art Bell:  
+Boardroom?
+
+[00:56:42] Phillip H. Krapf:  
+It was like typical American boardroom, very futuristic one. But there was a nice big table and some very comfortable chairs around it, and we all sat down. And I was told that yes, you're aboard a spaceship, and yes, the stories are true that we have been doing this for any number of years, and in all that time, of the tens of thousands of contacts they have had, they have never intentionally or unintentionally harmed anyone. And that I was, I said, "Well, why? Why am I here?" One of my first questions.
 
 [00:57:17] Art Bell:  
 Right.
@@ -977,10 +1019,16 @@ Yeah, you were targeted.
 Yes, I actually was because they knew something about me, and I felt that well, since they know something about me, there was that certainly that possibility that I was targeted, and then I found out that yes, I had been targeted.
 
 [01:00:08] Art Bell:  
-And so there are other. It would be your feeling then that there are other prominent people in what areas? Journalism, broadcasting, every,
+And so there are other. It would be your feeling then that there are other prominent people in what areas? Journalism, broadcasting-
 
 [01:00:19] Phillip H. Krapf:  
-Almost every, government, almost every field of human endeavor. You name it: government, religion, arts, science, medicine, journalism, broadcasting, perhaps. And there are a lot of people around the world now with some very, very big secrets.
+Every- almost every-
+
+[01:00:20] Art Bell:  
+Government?
+
+[01:00:21] Phillip H. Krapf:  
+Almost every field of human endeavor. You name it: government, religion, arts, science, medicine, journalism, broadcasting, perhaps. And there are a lot of people around the world now with some very, very big secrets.
 
 [01:00:44] Art Bell:  
 That's true. There are
@@ -989,10 +1037,10 @@ That's true. There are
 Yes, and they are shifting. Whereas before, they used to take anonymous people simply because they were studying the body itself, and any person would do. So they try to keep it a low profile,
 
 [01:00:59] Art Bell:  
-As we would study a lab animal,
+As we would study a lab animal, perhaps.
 
 [01:01:01] Phillip H. Krapf:  
-Perhaps. Yes, and so anybody would do. And but they said that that phase is now over, and the
+Yes, and so anybody would do. And but they said now that phase is now over, and the-
 
 [01:01:08] Art Bell:  
 Well, then this is a very, very important question, Phillip. It would be your view then that there are probably world leaders, people in very high places, who have gone through what you have gone through, and they're keeping their mouths shut.
@@ -1343,10 +1391,10 @@ Fair answer. That's a fair enough answer, sure. All right. One more from Campbel
 They did not. They told me that they have one meal every 36 hours. We're talking here about Earth hours, of course, because they describe their planet. Their planet is like I forget exactly how much larger than Earth. It's a little bit farther away from their sun than ours is, so the heat is about the same. Their rotation or revolution-I forget which one that would be. Their days are 55 hour Earth hours long. Their years are approximately 1,000 Earth days long. I think I put this on the calculator one time, and I figured out that they have 400 and some 55 Earth hour days in their year, and I think I figured out. I'm getting a little groggy here. I've been up since six o'clock this morning. Where was I going with this thing?
 
 [01:26:35] Art Bell:  
-Well, you were just referencing their time to our time, and yeah,
+Well, you were just referencing their time to our time, and-
 
-[01:26:39] Phillip H. Krapf:  
-Yeah,
+[01:26:38] Phillip H. Krapf:  
+Yeah. Yeah.
 
 [01:26:39] Art Bell:  
 Okay. And I listen. I appreciate your staying up. This is such an important story. One last question: Did they provide you with food, sustenance, or anything during the time you were there?

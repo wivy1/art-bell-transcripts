@@ -1704,7 +1704,13 @@ Yeah.
 Oh yeah. I've you actually kind of started a little bit of a Twitter feud on the DM chat hashtag on Twitter because of it, but it has been quite hilarious. So good work. You've gained some points. I defended last night's guest when Matthew, the Sunday school teacher, ripped into her. I said that she's actually a really good lawyer as well, and I heard from a reliable source how good of a lawyer she was.
 
 [01:55:00] Art Bell:  
-Okay. Well, thank you very much for the call, and have a great night. Let's go to where is this anyway? Sacramento, possibly. Yes. Hello.
+Okay. Well, thank you very much for the call, and have a great night. Let's go to where is this anyway? Sacramento, possibly?
+
+[01:55:09] Caller 15 (Ray):  
+Hello, Art?
+
+[01:55:10] Art Bell:  
+Yes. Hello.
 
 [01:55:12] Caller 15 (Ray):  
 Hi, this is Ray in Citrus Heights. First of all, I want to tell you I have over 35 years' experience in both law enforcement and insurance fraud investigation, and your guest sounds totally credible. I believe every word she said.

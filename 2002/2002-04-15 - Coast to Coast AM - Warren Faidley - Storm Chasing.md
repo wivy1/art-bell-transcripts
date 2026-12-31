@@ -227,10 +227,10 @@ Oh, on your Impala?
 Yeah, I got a classic Impala.
 
 [00:21:11] Art Bell:  
-Oh, I'm sorry.
+Oh, I'm sorry to hear that.
 
 [00:21:11] Caller 4 (Jason Crow):  
-You heard it too bad. You know that that wasn't wind, Art. I kind of akin it to the devil's breath. That was
+Didn't hurt it too bad. You know that that wasn't wind, Art. I kind of akin it to the devil's breath. That was
 
 [00:21:19] Art Bell:  
 Yeah.
@@ -724,11 +724,17 @@ Well, we don't depend on TV. You'd hear us, sir. Believe me.
 [00:43:08] Caller 12:  
 Well, no, my of my radio antenna is also up there.
 
-[00:43:12] Art Bell:  
-Oh, yes. Well, so
+[00:43:11] Art Bell:  
+Oh. Oh.
+
+[00:43:12] Caller 12:  
+Yes.
+
+[00:43:13] Art Bell:  
+Well.
 
 [00:43:13] Caller 12:  
-Just want to let you know everybody was going nuts in the Reno airport because all the flights from Las Vegas, everybody was just sitting there.
+So I just want to let you know everybody was going nuts in the Reno airport because all the flights from Las Vegas, everybody was just sitting there.
 
 [00:43:19] Art Bell:  
 I know.
@@ -839,7 +845,7 @@ Yeah. Yeah. It was. I mean, horrendous.
 It was terrible.
 
 [00:46:22] Art Bell:  
-Did you lose anything, or you said about half your rooftops?
+Did you lose anything, or you said about half your roof tiles?
 
 [00:46:26] Caller 14:  
 No, I'm pretty lucky on that. I've heard about some winds we could get around here, but nothing like this. And everything I got in mind, I built it to stay down.
@@ -863,10 +869,22 @@ Take care. It would also depend on the individual area you were in, but you can 
 Hey, Art.
 
 [00:46:59] Art Bell:  
-Yes, sir. Charles. Where are you?
+Yes, sir.
+
+[00:46:59] Caller 15 (Charles):  
+Charles.
+
+[00:47:00] Art Bell:  
+Where are you?
 
 [00:47:01] Caller 15 (Charles):  
-I'm in Tecopa Hot Springs, right over the border from you, 32 miles southwest.
+I'm in Tecopa Hot Springs,
+
+[00:47:03] Art Bell:  
+Tecopa.
+
+[00:47:03] Caller 15 (Charles):  
+Right over the border from you, 32 miles southwest.
 
 [00:47:05] Art Bell:  
 Yes, sir.
@@ -941,7 +959,19 @@ That wasn't real.
 No, but either it's going to fall.
 
 [00:48:13] Art Bell:  
-Yeah, you do what you can. I guess that was heroic, very heroic of you. Not maybe too smart, but heroic.
+Yeah, you do what you can. I guess that was
+
+[00:48:15] Caller 15 (Charles):  
+Yeah.
+
+[00:48:15] Art Bell:  
+Heroic, very heroic of you.
+
+[00:48:17] Caller 15 (Charles):  
+Well-
+
+[00:48:17] Art Bell:  
+Not maybe too smart, but heroic.
 
 [00:48:18] Caller 15 (Charles):  
 No, not too smart. I have never been too smart. But this tree, I swear, I could you could see it being uprooted 2 or 3 inches each time, and I thought it was going to go completely over.
@@ -2342,13 +2372,13 @@ Good morning, across everywhere. My guest is Warren Faidley. He's a storm chaser
 Okay, once again, Warren Faidley is here. Warren, just before we go to the phones, take me through step by step, in some detail, take me through one of your scariest experiences. I mean, what you did, how you did it, where you went, the whole thing.
 
 [03:06:24] Warren Faidley:  
-Well, the first thing that comes to mind is the hail. A lot of people think, well, you know, probably an experience with a tornado. I mean, even Hurricane Andrew was scary at times. But when I think of sheer terror, when I think of actually really, really, really being afraid, it would have to be a storm,
+Well, the first thing that comes to mind is the hail. A lot of people think, well, you know, probably an experience with a tornado. I mean, even Hurricane Andrew was scary at times. But when I think of sheer terror, when I think of actually really, really, really being afraid, it would have to be a hailstorm.
 
 [03:06:46] Art Bell:  
-Yeah,
+Yeah, hail.
 
-[03:06:46] Warren Faidley:  
-Hail. And you know, you're talking about a softball-sized hailstone.
+[03:06:47] Warren Faidley:  
+And you know, you're talking about a softball-sized hailstone.
 
 [03:06:50] Art Bell:  
 Did you say softball?
@@ -3095,10 +3125,16 @@ Oh yeah, you know I've seen tornadoes come down and they'll form and just dissip
 And most of the density or the darkness in a tornado is from what it picks up, dirt and such, isn't it?
 
 [03:49:49] Warren Faidley:  
-No, actually, that's usually condensation. What we refer to as a condensation funnel. Of course, once it touches down, it may ingest some of that dirt. And I've seen them. You know, matter of fact, there was a tornado a few years ago that went through. I believe it was Wichita, Kansas, that went through a guess where they have some kind of a garden, and apparently the tornado turned pink momentarily. Some of the witnesses said when it went through the flowers. So, a lot of the wow with the terrain and what it's hitting, you know, I've seen them go over red clay of Texas, and the base will be kind of a reddish color. The sun may be shining on them a certain way, and they may take on kind of a or
+No, actually, that's usually condensation. What we refer to as a condensation funnel. Of course, once it touches down, it may ingest some of that dirt. And I've seen them. You know, matter of fact, there was a tornado a few years ago that went through. I believe it was Wichita, Kansas, that went through a guess where they have some kind of a garden, and apparently the tornado turned pink momentarily. Some of the witnesses said when it went through the flowers. So, a lot of it has-
+
+[03:50:14] Art Bell:  
+Wow!
+
+[03:50:15] Warren Faidley:  
+With the terrain and what it's hitting, you know, I've seen them go over red clay of Texas, and the base will be kind of a reddish color. The sun may be shining on them a certain way, and they may take on kind of a-
 
 [03:50:25] Art Bell:  
-If it's over water, it could be a blue tornado.
+Or if it's over water, it could be a blue tornado.
 
 [03:50:28] Warren Faidley:  
 Well, yeah, land water spouts. I you know I've got pictures here of them over water, and they are actually kind of blue. But that may just be the background and the contrast that makes them look that way.

@@ -608,7 +608,7 @@ Yeah.
 Squarely applied to how that happened. Okay. To some extent.
 
 [01:13:53] Fred Alan Wolf:  
-I mean, even that's a difficult thing to model exactly. In fact, when the first one went off, they weren't sure. So now thought they were going to ignite the whole atmosphere.
+I mean, even that's a difficult thing to model exactly. In fact, when the first one went off, they weren't sure. Some of them thought they were going to ignite the whole atmosphere.
 
 [01:14:03] Art Bell:  
 That's true. That's true. No, where I was going was, are theoretical physicists like yourself beginning to put together mathematical models that would begin to lead us down some of the avenues you're talking about,
@@ -620,7 +620,7 @@ Yeah, absolutely.
 Oh, really?
 
 [01:14:18] Fred Alan Wolf:  
-Oh, sure. We're doing it every day. When I when you if you go online and you want to if you go to my `stardrive.org` website, you'll find there's a whole flock of work that's being mentioned there on mathematical models and scientific physics models for a lot of very outrageous ideas right now.
+Oh, sure. Sure. We're doing it every day. When I when you if you go online and you want to if you go to my `stardrive.org` website, you'll find there's a whole flock of work that's being mentioned there on mathematical models and scientific physics models for a lot of very outrageous ideas right now.
 
 [01:14:43] Art Bell:  
 Do you think that faster-than-light travel would or could be possible? And if so, obviously with the name of your website, I would imagine that you've thought of these things. How would it be done? How could it be done?
@@ -1642,7 +1642,7 @@ Yes, they were. Yes, they were copper in color, and there were some other landsc
 Reddish.
 
 [02:01:29] Kent:  
-Reddish. Yes, yes, definite, definitely. And they were-I mean-they were high-resolution photographs. I mean, you could plainly see that they were-you know-that they were taken like if you took a picture of a of the Washington Monument with a 35-millimeter camera. That's how clear it was. And you know, it was plainly taken over an aerial from an aerial shot.
+Yes, yes, definite, definitely. And they were-I mean-they were high-resolution photographs. I mean, you could plainly see that they were-you know-that they were taken like if you took a picture of a of the Washington Monument with a 35-millimeter camera. That's how clear it was. And you know, it was plainly taken over an aerial from an aerial shot.
 
 [02:01:56] Art Bell:  
 And this official clearly said, "We don't need the American people to see these."

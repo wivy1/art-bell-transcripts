@@ -1346,10 +1346,16 @@ Or at the very least yourself and neighbors,
 Or at least yourself and neighbors in 250,000 years of contamination. But at least genetics has this going for it. First of all, we have animals. We can perfect techniques on animals, and yes, it's true that humans are not identical with animals, and so on. But at least we can know. You know, as you point out, the dangers of cloning. One of the dangers of cloning, we already know why we don't want to try it with humans right now. We know how many disasters were associated with producing cloned animals, and we're not willing to take the risk of producing that many dead or deformed babies in order, perhaps, to get one cloned.
 
 [01:39:35] Art Bell:  
-Monsters. Not a price for one pet. Actually, monsters, right?
+Monsters.
+
+[01:39:35] Ronald Munson:  
+Not a price we want to pay.
+
+[01:39:36] Art Bell:  
+Actually, monsters, right?
 
 [01:39:38] Ronald Munson:  
-Absolutely, absolutely, monsters. We're not willing to pay that.
+Absolutely, absolutely, monsters. We're not willing to pay that price.
 
 [01:39:41] Art Bell:  
 And if you think there's a debate with the right-to-life people right now, you ain't seen nothing yet. If you start producing mistakes on the way to a human clone, there are going to be people that will die for this, right?

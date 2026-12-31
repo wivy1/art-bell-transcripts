@@ -37,7 +37,13 @@ Little Rock, indeed.
 Yeah.
 
 [00:04:59] Art Bell:  
-Okay. What? Actually, you can tell us. Other than a secret base, you're in Ohio, someplace, right? Right. You're not near Toledo, are you?
+Okay. What? Actually, you can tell us. Other than a secret base, you're in Ohio, someplace, right?
+
+[00:05:05] Marshall Barnes:  
+Right.
+
+[00:05:06] Art Bell:  
+You're not near Toledo, are you?
 
 [00:05:07] Marshall Barnes:  
 No.
@@ -223,10 +229,10 @@ That's right.
 They became part of the boat, and I believe something went wrong with this electromagnetic field. And even for a split second, and it could have happened because of the pulsing nature of the force field. It could have happened maybe in like one particular area or another, but as opposed to like the entire ship. But something could have happened where affected those guys in one particular area. you know, for a split second, and you know they fell right into the boat. It could have been some kind of a surge of traveling along the deck in a particular spot, or maybe some kind of an arc or something. Who, you know, I don't know, you know, because hey, I haven't conducted the thing, and I haven't talked anybody who supposedly was there and saw what happened.
 
 [00:19:03] Art Bell:  
-But that
+So it-
 
 [00:19:04] Marshall Barnes:  
-That would be a good explanation.
+But that is- that would be a good explanation. Now, Al Bielek-
 
 [00:19:06] Art Bell:  
 It disrupted. You're suggesting it disrupted the molecular structure of everything for just an instant, long enough for somebody to become part of the solid ship. What a horrible thought!
@@ -727,10 +733,10 @@ But not not with respect to UFOs. It did not. Well, it came up with respect to r
 Right, and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. One one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
 
 [00:55:28] Art Bell:  
-But a believer in what
+But a believer in what? Stealth aircraft?
 
-[00:55:30] Caller 5 (David):  
-Stealth stealth aircraft? A believer that there are machines piloted by someone from somewhere else.
+[00:55:31] Caller 5 (David):  
+A believer that there are machines piloted by someone from somewhere else.
 
 [00:55:41] Art Bell:  
 Well, now see, that's where you lose me. Why does it have to be from somewhere else? It might be, but I would say the odds are better that it's some sort of black project. And Marshall, that's what you talked about earlier-that you saw something as well that, in effect, blinked out. And it would make sense to me that if the Philadelphia experiment occurred, they wouldn't drop that technology. There's no way in hell they'd continue the research. And if you allowed that many years of research, I would imagine today we can literally cloak. Would you imagine that to be true?
@@ -1186,10 +1192,10 @@ All right.
 Because the field the what they supposedly had was at least three fields, okay, that were rotating and they were feeding into each other. They were pulling electromagnetic fields feeding into each other, and they were rotating at different angles, okay. And
 
 [01:18:41] Caller 13:  
-And that's what
+And that's what we-
 
 [01:18:41] Marshall Barnes:  
-We that's part of the story, yeah.
+That's always- that's been part of the story, yeah.
 
 [01:18:43] Caller 13:  
 That's right, and that's what we call turning it into itself.
@@ -1197,8 +1203,11 @@ That's right, and that's what we call turning it into itself.
 [01:18:46] Marshall Barnes:  
 Right?
 
-[01:18:46] Caller 13:  
-Which turns the wave into itself.
+[01:18:47] Caller 13:  
+We turn the wave into itself.
+
+[01:18:48] Marshall Barnes:  
+Right.
 
 [01:18:48] Art Bell:  
 All right, now I understand. I couldn't picture it from a single source.
@@ -1378,10 +1387,10 @@ Yeah, he was no more than 10 feet away from me, and I couldn't find him. And the
 Well, more or less.
 
 [01:32:45] Caller 14:  
-Okay. John,
+Okay.
 
 [01:32:46] Art Bell:  
-Men showed up a few minutes later.
+Yawn. Men showed up a few minutes later.
 
 [01:32:48] Caller 14:  
 Right, and they took me. They took me to a building and threatened me. I'm afraid my phones are tapped, and that's all I can say. But my friend John, his family is on a crusade trying to find him, and he hasn't been heard from since.
@@ -2185,7 +2194,19 @@ I know. Yeah, you've got to wonder what the ultimate taxpayer tab is for Charles
 Well, I would just urge whoever whoever his employer is to seek him out and can him.
 
 [02:10:52] Art Bell:  
-Yeah, clamp down on this guy. Take care of him for all right. Thank you very much for the call. Take care. Surely, government employees cannot have that much free time. What did I just say? That can't be true. First-time caller line, you're on the air.
+Yeah, clamp down on this guy.
+
+[02:10:54] Caller 27:  
+Yeah.
+
+[02:10:54] Art Bell:  
+Take care of him for- all right. Thank you
+
+[02:10:56] Caller 27:  
+Thanks, Art.
+
+[02:10:56] Art Bell:  
+Very much for the call. Take care. Surely, government employees cannot have that much free time. What did I just say? That can't be true. First-time caller line, you're on the air.
 
 [02:11:11] Caller 28:  
 Hi, Art. How are you doing?
@@ -3328,13 +3349,10 @@ I can believe that, but the important thing. I went to sleep tonight, and when I
 He was talking about no turning an energy force back on itself. That's what he was talking about. Yes, the world will be run from Pahrump Nevada. The world will pay homage to Pahrump Nevada. The whole world will look for leadership and direction to Pahrump Nevada. The world is doomed.
 
 [02:52:57] Art Bell:  
-On the first-time caller line, first-time callers call area 702-727-1222.
+On the first-time caller line, you're- First-time callers call area 702-727-1222.
 
-[02:53:05] Caller 43 (Gary):  
-Oh, Gary,
-
-[02:53:07] Art Bell:  
-Two things are wrong. One, your radio is on, and two, you can't use your last name on the air.
+[02:53:06] Art Bell:  
+Oh, Gary, two things are wrong. One, your radio is on, and two, you can't use your last name on the air.
 
 [02:53:10] Caller 43 (Gary):  
 Oh, okay. Well, I'm Gary then.
@@ -3372,14 +3390,14 @@ Yeah, this is Gary. I'm in the middle of.
 [02:53:54] Art Bell:  
 All right. Goodbye. East of the Rockies, you're on the air. Hello.
 
-[02:53:57] Caller 44 (Charles):  
-Hi,
+[02:53:58] Caller 44 (Charles):  
+Hi, Art. Charles.
 
-[02:53:58] Art Bell:  
-You are Charles. Hello, Charles. There is someone who knows how to give his first name.
+[02:53:59] Art Bell:  
+Hello, Charles. There is someone who knows how to give his first name. Thank you.
 
-[02:54:02] Caller 44 (Charles):  
-Thank you. Yeah, that was pretty simple. Hey, you know, I like your idea about this cable horn, but don't you think that you're going to get quite a bit of accusations from these about the antichrist thing?
+[02:54:04] Caller 44 (Charles):  
+Yeah, that was pretty simple. Hey, you know, I like your idea about this cable horn, but don't you think that you're going to get quite a bit of accusations from these about the antichrist thing?
 
 [02:54:21] Art Bell:  
 Well, I've been getting that right along.
@@ -3745,13 +3763,7 @@ Well.
 Anyway, Margot Kidder was abducted by aliens.
 
 [03:07:39] Caller 50 (Jill):  
-Right. And he was going on about saying, oh, okay, and he was saying, she kept saying, I just had this gut feeling, and she says I've been listening to your show for so long, and she says, and I just really like your show, and he says, well, I really appreciate your call, but I really think you need to call Art Bell he's the one who deals with aliens and abductions. And she says, "Well, this isn't Art Bell."
-
-[03:08:04] Art Bell:  
-And
-
-[03:08:05] Caller 50 (Jill):  
-He says, he says, "no, this isn't Art Bell." And she says, "Oh, I'm really sorry. You probably hate me. I was really trying to call Art Bell."
+Right. And he was going on about saying, oh, okay, and he was saying, she kept saying, I just had this gut feeling, and she says I've been listening to your show for so long, and she says, and I just really like your show, and he says, well, I really appreciate your call, but I really think you need to call Art Bell, 'cause he's the one who deals with aliens and abductions. And she says, "Well, this isn't Art Bell?" And he says, "No, this isn't Art Bell." And she says, "Oh, well, I'm really sorry. You probably hate me. I was really trying to call Art Bell."
 
 [03:08:12] Art Bell:  
 I see. Well, I don't think that's what happened to Margot Kidder, though. We've not heard the entire story yet, but she is under psychiatric care at the moment, and it's really kind of a sad story.
@@ -4108,10 +4120,10 @@ What have you done to make them better?
 Well, I've tried to understand my first myself in relationship to everything around me, and to you know, and infinity, and the whole thing, you know, and to make myself better, I try to learn the truth,
 
 [03:15:19] Art Bell:  
-And then
+Well-
 
 [03:15:20] Caller 53:  
-Act on it.
+And then act on it.
 
 [03:15:21] Art Bell:  
 All right, very good. Well, a search for the truth is important, and that's the only way it's going to get better. If people on a personal, one-on-one basis endeavor to make things better. And I will watch for you having some effect on what I otherwise observe to be a quickly deteriorating situation. East of the Rockies, you're on the air. Hi.

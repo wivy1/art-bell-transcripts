@@ -139,6 +139,9 @@ Ah, very well. Thank you.
 [00:24:29] Caller 2:  
 I've been listening to your show, and I got the guys at work here in Washington here, KVI, listening, and yeah, you're excellent.
 
+[00:24:38] Art Bell:  
+Thank-
+
 [00:24:38] Caller 2:  
 I wanted to bring up that I haven't heard you talk too much about the power surge that we had.
 
@@ -146,10 +149,7 @@ I wanted to bring up that I haven't heard you talk too much about the power surg
 Oh, that was really something. The one here in the West, where as about the whole western third of the U.S. went.
 
 [00:24:52] Caller 2:  
-Exactly.
-
-[00:24:53] Caller 2:  
-I came home that night and I ran to the fridge and grabbed the beer and I was listening to you and I went out on the deck. And this is really strange. And it looked like I saw. It was almost like three meteors or meteors with vapor trails on them.
+Exactly. I came home that night and I ran to the fridge and grabbed the beer and I was listening to you and I went out on the deck. And this is really strange. And it looked like I saw. It was almost like three meteors or meteors with vapor trails on them.
 
 [00:25:10] Art Bell:  
 Really?
@@ -478,7 +478,7 @@ Well, I mean-
 It's not killing a human being.
 
 [00:35:35] Caller 6 (Mark):  
-Well, an alien is a rare thing. Why would you want to destroy the-
+Well, an alien is a rare thing. Why would you want to destroy the alien?
 
 [00:35:41] Art Bell:  
 Well, I didn't. I'm not suggesting that it should have been. I'm- and nor am I affirming that what is in this letter is accurate or inaccurate. I have no way of knowing, but I imagine then it engendered a hell of a lot of fear, and you've got to remember we were at the beginning of the nuclear age then, right?
@@ -2210,10 +2210,7 @@ And I work third shift at a hospital, and the area that I work in used to be lik
 Does it endanger the patients?
 
 [01:38:56] Caller 24 (Kim):  
-No, no.
-
-[01:38:57] Caller 24 (Kim):  
-We work in a department. We don't really deal with patients.
+No, no. We work in a department. We don't really deal with patients.
 
 [01:39:00] Art Bell:  
 This guy sent me a list the other night. Did you happen to hear it of ways that you can hurry the death of the earth?
@@ -3583,10 +3580,7 @@ Hello, can you hear me?
 I do indeed.
 
 [02:35:48] Caller 40:  
-Good.
-
-[02:35:49] Caller 40:  
-I wasn't sure my communication device was compatible with your system.
+Good. I wasn't sure my communication device was compatible with your system.
 
 [02:35:53] Art Bell:  
 It is. Where are you from?

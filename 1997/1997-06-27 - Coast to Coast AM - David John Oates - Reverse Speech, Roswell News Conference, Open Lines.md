@@ -1378,7 +1378,7 @@ Right.
 It's called The Day After Roswell. I'm sure you've heard of it.
 
 [01:34:41] David John Oates:  
-Yeah.
+Yeah, I've heard of it.
 
 [01:34:41] Art Bell:  
 Okay. In his book, Colonel Corso talks about get this shielding our space vessels and satellites from electromagnetic pulse weapons from EBEs. That's extraterrestrials, extra biological entities, actually.

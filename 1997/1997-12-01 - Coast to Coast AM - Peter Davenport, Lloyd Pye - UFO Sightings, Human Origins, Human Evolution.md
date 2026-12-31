@@ -446,7 +446,13 @@ And the little phone rings. We're meditating. We're asking for guidance. You kno
 Yes.
 
 [00:38:15] Caller 4 (Deb):  
-And we're asking for guidance. My cell phone rings. We pick it up. It's this guy John calling me to let me know that Dreamland is on. I had never heard of Dreamland. So anyway, taking a minute of your time. We love you. Thank you for letting me vent. And by the way, it's so cool talking to you.
+And we're asking for guidance. My cell phone rings. We pick it up. It's this guy John calling me to let me know that Dreamland is on. I had never heard of Dreamland. So anyway-
+
+[00:38:24] Art Bell:  
+My dear-
+
+[00:38:24] Caller 4 (Deb):  
+Taking enough of your time. We love you. Thank you for letting me vent. And by the way, it's so cool talking to you.
 
 [00:38:30] Art Bell:  
 Thank you, and take care. Oh my goodness, I wouldn't like that one bit. Somebody walks up to you and makes a comment out of nowhere, leaves the name John, and then somebody who would have absolutely no way of knowing your cell phone number calls you up, just offhandedly one day about Dreamland. Very weird. Wildcard line, you're on the air. Good morning.
@@ -932,7 +938,7 @@ Well, that's the last one at 65 million years ago, the Cretaceous extinction tha
 What are those?
 
 [01:18:53] Lloyd Pye:  
-Any well, one of them is called the Triassic. That was the first big one, the Permian at 225, wiped out most, like 90, 95%. But the point is, at the end of each time, here's what you get in the fossil record: you have a few thousand years where nothing happens. It's just sort of nothing going on. Earth is allowed to sort of restabilize itself, and then suddenly species begin to appear like popcorn, just like they did in the first time they came, which was the Cambrian explosion. And Darwin has really have to dance around the Cambrian explosion and all these other things, because what happens is this: suddenly, in a very, very short time, the ecological niches are being refilled by fully formed, ready to go males, females, predators, prey, armor, fangs, whatever. At every level, they come whole cloth, ready to go, ready to reproduce. And what I call it in the book, what I say, and I know that this is going to make it a chuckle out of you. I say it's like cosmic dump trucks are out there, and they get the word that hey, life needs a new batch of. I mean, Earth needs a new batch of life.
+Any well, one of them is called the Triassic. That was the first big one, the Permian at 225, wiped out most, like 90, 95%. But the point is, at the end of each time, here's what you get in the fossil record: you have a few thousand years where nothing happens. It's just sort of nothing going on. Earth is allowed to sort of restabilize itself, and then suddenly species begin to appear like popcorn, just like they did in the first time they came, which was the Cambrian explosion. And Darwinists really have to dance around the Cambrian explosion and all these other things, because what happens is this: suddenly, in a very, very short time, the ecological niches are being refilled by fully formed, ready to go males, females, predators, prey, armor, fangs, whatever. At every level, they come whole cloth, ready to go, ready to reproduce. And what I call it in the book, what I say, and I know that this is going to make it a chuckle out of you. I say it's like cosmic dump trucks are out there, and they get the word that hey, life needs a new batch of. I mean, Earth needs a new batch of life.
 
 [01:20:03] Art Bell:  
 Now you're back to creationism.
@@ -986,7 +992,13 @@ Okay.
 The missing link.
 
 [01:23:22] Lloyd Pye:  
-Yes. Okay. Here we go. If you if we forget all what we've just talked about, the beginnings of life and all that, and you move into humanity, how did we get here? Let's talk about that. What we're told by anthropologists is that we developed from a series of creatures that lived on Earth that are called prehumans. That's what they call them. There are two fundamental kinds. There are the Australopithecines, and then there are the early homos. Now, homo in scientific terms means man, so that that explains why they're trying to signify that we're becoming more meant. The Australopithecines start at around 4 million years ago. Forget 4 billion when life came. Now we're down to 4 million, 4 million, and that starts with Australopithecus afarensis, which is the kind that Lucy, we all have heard about Lucy, Lucy in the Sky with Diamonds.
+Yes. Okay. Here we go. If you if we forget all what we've just talked about, the beginnings of life and all that, and you move into humanity, how did we get here? Let's talk about that. What we're told by anthropologists is that we developed from a series of creatures that lived on Earth that are called prehumans. That's what they call them. There are two fundamental kinds. There are the Australopithecines, and then there are the early homos. Now, homo in scientific terms means man, so that that explains why they're trying to signify that we're becoming more men. The Australopithecines start at around 4 million years ago. Forget 4 billion when life came. Now we're down to 4 million.
+
+[01:24:07] Art Bell:  
+Million.
+
+[01:24:08] Lloyd Pye:  
+4 million, and that starts with Australopithecus afarensis, which is the kind that Lucy, we all have heard about Lucy, Lucy in the Sky with Diamonds.
 
 [01:24:16] Art Bell:  
 Sure, sure.
@@ -1034,7 +1046,25 @@ I imagine so, but that's been the case up to now. And you know, I knew what I wa
 Okay, hominoids.
 
 [01:33:34] Lloyd Pye:  
-Well, actually, if you don't mind, why don't we finish the pre-human fossil record because I was making the missing link connection, sure, and I'm near to doing that. If you look at Australopithecines and the four homos that we are told lead into us, that we evolve from, and that are sequentially leading toward us, you don't see a human bone in there at all. They all look, as I was saying, they have sloping foreheads. All of them. If you look, Art, seriously at the pictures, if you cut those pictures up, if you take the four Australopithecines, the four homos leading up to Cro-Magnons to humans, and you take all nine pictures and you put them on a desk and you shuffle them and you bring in any third, fourth, fifth, sixth grader, whatever, and you say pick out the one that doesn't fit, every one of them will move the human one aside. It's that obvious to anybody. Their foreheads slope back. They have these huge brow ridges, these huge round night vision eyes, these very, very large nasal openings, these mouths that stick off their faces.
+Well, actually, if you don't mind, why don't we finish the pre-human fossil record because I was-
+
+[01:33:39] Art Bell:  
+Go right ahead.
+
+[01:33:39] Lloyd Pye:  
+Making the missing link-
+
+[01:33:41] Art Bell:  
+Sure.
+
+[01:33:41] Lloyd Pye:  
+Connection-
+
+[01:33:42] Art Bell:  
+Sure.
+
+[01:33:42] Lloyd Pye:  
+And I'm near to doing that. If you look at the four Australopithecines and the four homos that we are told lead into us, that we evolve from, and that are sequentially leading toward us, you don't see a human bone in there at all. They all look, as I was saying, they have sloping foreheads. All of them. If you look, Art, seriously at the pictures, if you cut those pictures up, if you take the four Australopithecines, the four homos leading up to Cro-Magnons to humans, and you take all nine pictures and you put them on a desk and you shuffle them and you bring in any third, fourth, fifth, sixth grader, whatever, and you say pick out the one that doesn't fit, every one of them will move the human one aside. It's that obvious to anybody. Their foreheads slope back. They have these huge brow ridges, these huge round night vision eyes, these very, very large nasal openings, these mouths that stick off their faces.
 
 [01:34:43] Art Bell:  
 In other words, it would have required macro evolution, which you say is absolutely impossible.

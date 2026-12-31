@@ -448,13 +448,19 @@ So you know, and I tell them, look, you know, you can do that with something tha
 I mean, you hardly ever hear of leaks. I mean, never.
 
 [01:30:15] Steven Greer:  
-Yeah, yeah.
+Yeah, yeah, of course, but you-
 
 [01:30:16] Art Bell:  
-You know, an Apple gets left in a bar somewhere, but beyond that, you know, there's a bullet. There's a bullet on the table with your name.
+You know, an Apple gets left in a bar somewhere, but beyond that, you know, there's a bullet.
 
-[01:30:22] Steven Greer:  
-That you know, for all our vaunted technology, and this is one of the things I was talking with a lot of these folks about at this meeting out in this island in the Pacific is that yes, we have some cool communication devices and smartphones and computers, but guess what? We're plugging them into a coal-fired power grid that is this creaky thing that is from the late 1800s and early 1900s in terms of its concept. So I said, you know, we're on the one hand we have one foot sort of in the future with the internet and all these electronics, but our most of our balance is tilted into this early industrial age fossil fuel world that really should have run its course many, many decades ago. And
+[01:30:19] Steven Greer:  
+Exactly.
+
+[01:30:20] Art Bell:  
+There's a bullet on the table with your name.
+
+[01:30:20] Steven Greer:  
+Yeah, but here's the problem, is that, you know, for all our vaunted technology, and this is one of the things I was talking with a lot of these folks about at this meeting out in this island in the Pacific is that yes, we have some cool communication devices and smartphones and computers, but guess what? We're plugging them into a coal-fired power grid that is this creaky thing that is from the late 1800s and early 1900s in terms of its concept. So I said, you know, we're on the one hand we have one foot sort of in the future with the internet and all these electronics, but our most of our balance is tilted into this early industrial age fossil fuel world that really should have run its course many, many decades ago. And
 
 [01:31:06] Art Bell:  
 So it hasn't.
@@ -526,13 +532,31 @@ Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 
 Actually. I think that most of our wars have been about oil, right? And what are we supposed to be aware of? What was that? The military-industrial, what was it? You know, complex. That's it. Military-industrial complex. So if we have free energy, then we don't need oil, and we can't have any wars anymore. Those are about something else, and it's always about oil. So I don't know. I'm confused. I don't see, Doctor. How we're going to come out of this? And you're welcome to explain with a soft landing. But go right ahead.
 
 [01:41:12] Steven Greer:  
-Well, it's relative. I'm comparing this transition or soft landing to sort of an existential terminus where we run up, you know, where it's Mad Max under the Thunderdome. We're fighting over the last barrel of oil, and we have both polar ice caps have disappeared, and vast areas of the landmasses are underwater, et cetera, and so on. So, you know, which is going to be harder? I mean, if I think if we came together as a people and said, "Look, this is something we need to disclose-the fact we're not alone in the universe-we need to figure out how to make peaceful contact with these civilizations. We haven't talked about that, and we have to figure out how to bring these technologies that have been bottled up for so long, that are at the root of the secrecy behind UFOs, out in a way that is as least disruptive as possible." Now, my view on this, and this is something which, of course, people would disagree with me on, is that we have to do it because it's the only possible out. I mean, my farm here in Virginia runs on solar, but it's not a practical solution for the average person because it's enormously expensive. It's the largest private solar farm in Virginia.
+Well, it's relative. I'm comparing this transition or soft landing to sort of an existential terminus where we run up, you know, where it's Mad Max under the Thunderdome. We're fighting over the last barrel of oil, and we have both polar ice caps have disappeared, and vast areas of the landmasses are underwater, et cetera, and so on. So, you know, which is going to be harder? I mean, if I think if we came together as a people and said, "Look, this is something we need to disclose-the fact we're not alone in the universe-we need to figure out how to make peaceful contact with these civilizations. We haven't talked about that, and we have to figure out how to bring these technologies that have been bottled up for so long, that are at the root of the secrecy behind UFOs, out in a way that is as least disruptive as possible." Now, my view on this, and this is something which, of course, people would disagree with me on, is that we have to do it because it's the only possible out. I mean, my farm here in Virginia runs on solar, but it's not a practical solution for the average person because it's enormously expensive. It's the largest
+
+[01:42:22] Art Bell:  
+Sure is.
+
+[01:42:23] Steven Greer:  
+Private solar farm in Virginia.
 
 [01:42:25] Art Bell:  
-I do the same thing here. Yeah, very expensive.
+I do the same thing here.
+
+[01:42:27] Steven Greer:  
+Yeah.
+
+[01:42:27] Art Bell:  
+I know. Very expensive.
 
 [01:42:28] Steven Greer:  
-Yeah, and so, but I'm trying to walk the walk to the extent I can. But I think that if you're looking at the planet and you're looking strategically down the road, not the next quarterly return report at Goldman Sachs, but I'm looking, you know, 5, 10, 20, 30 years down. That if we began to bring this information and technology out in a way that focused on the energy generation component and not the propulsive part, but by propulsion, I'm talking about the anti-grav stuff. All right. All right. So now this gets into this whole controversy. I had a meeting some a couple years ago in Washington, and the head of the euphemistically called the future technologies of the Air Force, this colonel, which means technologies they already have, and he got into this discussion with me about the weaponization of these delivery systems where you're going very, very fast using this kind of gravity control technology that we have in classified projects. By the way, a lot of the so-called UFOs that people see zipping around near Edwards and Nellis Air Force Base, so-called Area 51, are actually and up there in Provo at the Dugway Proving Grounds, those are actually man-made EMGs electromagnetic gravitic.
+Yeah, and so, but I'm trying to walk the walk to the extent I can. But I think that if you're looking at the planet and you're looking strategically down the road, not the next quarterly return report at Goldman Sachs, but I'm looking, you know, 5, 10, 20, 30 years down. That if we began to bring this information and technology out in a way that focused on the energy generation component and not the propulsive part, but by propulsion, I'm talking about the anti-grav stuff.
+
+[01:43:02] Art Bell:  
+Oh, yes.
+
+[01:43:02] Steven Greer:  
+Because- All right, so now this gets into this whole controversy. I had a meeting some a couple years ago in Washington, and the head of the euphemistically called the future technologies of the Air Force, this colonel, which means technologies they already have, and he got into this discussion with me about the weaponization of these delivery systems where you're going very, very fast using this kind of gravity control technology that we have in classified projects. By the way, a lot of the so-called UFOs that people see zipping around near Edwards and Nellis Air Force Base, so-called Area 51, are actually and up there in Provo at the Dugway Proving Grounds, those are actually man-made EMGs electromagnetic gravitic.
 
 [01:43:49] Art Bell:  
 By the way, Doctor, were you shocked beyond belief when the government recently said Area 51 is real?
@@ -559,7 +583,13 @@ Haven't seen the signs that say lethal force authorized? You don't go past that.
 Oh, I know. Yeah, I've been out there, and you don't. And so obviously, you get the same thing in the outback of in you know at Pine Gap in Australia. In fact, I'm looking at a fantastic photograph of Pine Gap right now that a guy who worked there just sent to me last week, and you know what? What you find is that there are all these sort of facilities that don't get talked about a lot. And then, of course, you know, 40 years after the heyday of Area 51, which was back in the '60s, by the way, the government says, "Oh, well, it does exist." Well, yeah, okay. So by the time they acknowledge it, it's probably everything's been moved of any critical criticality.
 
 [01:45:22] Art Bell:  
-Maybe I don't know. It's all underground anyway. Yeah, there's so many mind games going on that who knows?
+Maybe. Maybe, I don't know.
+
+[01:45:26] Steven Greer:  
+It's all underground anyway.
+
+[01:45:27] Art Bell:  
+Yeah, there's so many mind games going on that who knows?
 
 [01:45:30] Steven Greer:  
 It's all underground. Everything important is underground. Nothing's above the surface. If it's important, it's subterranean.
@@ -568,7 +598,13 @@ It's all underground. Everything important is underground. Nothing's above the s
 Have you ever, Doctor, had anybody tell you where the beings from the crash at Roswell, are they or were they at 51, or were they sent out to Ohio, or you know where?
 
 [01:45:54] Steven Greer:  
-Well, the ones first of all, there was apparently one that lived, and okay, and the most that particular being was moved, from my understanding, to various bases over the years, and I have a witness who actually saw it at Camp Peary in Virginia, believe it or not. Yeah, okay, so who actually on a deathbed confessional, and in the video which we have talked about this, but of course the others being deceased, and I know that the and subsequently there were a number of kind of Tesla coil types, type EMP electromagnetic pulse weapons that were developed between 1945 and the '60s that were able to target these vehicles when they would be in this dimension. We can talk about this if you wish, and would be able to hit them. And so at Fort Huachuca, if you go to Arizona and you go to Tombstone, there's a place called Fort Huachuca, which is actually Army Intelligence headquarters, and there is an underground facility there. A man that's on my team had worked in there, and there were he reported that there were nine separate ET craft and various bodies that have been autopsied that were in storage there. So I think it's been dispersed, and over the years, has been in a number of locations.
+Well, the ones first of all, there was apparently one that lived, and okay, and the most that particular being was moved, from my understanding, to various bases over the years, and I have a witness who actually saw it at Camp Peary in Virginia, believe it or not.
+
+[01:46:16] Art Bell:  
+Really?
+
+[01:46:16] Steven Greer:  
+In a- Yeah, okay, so who actually on a deathbed confessional, and in the video which we have talked about this, but of course the others being deceased, and I know that the and subsequently there were a number of kind of Tesla coil types, type EMP electromagnetic pulse weapons that were developed between 1945 and the '60s that were able to target these vehicles when they would be in this dimension. We can talk about this if you wish, and would be able to hit them. And so at Fort Huachuca, if you go to Arizona and you go to Tombstone, there's a place called Fort Huachuca, which is actually Army Intelligence headquarters, and there is an underground facility there. A man that's on my team had worked in there, and there were he reported that there were nine separate ET craft and various bodies that have been autopsied that were in storage there. So I think it's been dispersed, and over the years, has been in a number of locations.
 
 [01:47:17] Art Bell:  
 Okay, move back for a second to a soft landing. I mean, as I mentioned, if there was a little black box at the corner of your house and you had an energy source that would keep you going, keep your house warm and toasty in the winter and cool in summer and all the rest of it, it would take care of your energy needs. I just don't see how you get a soft landing.
@@ -648,13 +684,37 @@ Yes. Well, if my group could develop something that I could get independently te
 Okay. All right. So let's get it on the record. Do you have that information now?
 
 [01:55:09] Steven Greer:  
-Well, you know, it's hard for me to say if I have that information. Here's what I will tell you. I have a lot of I have a disc with a lot of confiscated patents and information on it that was given to me by someone who was being courted by the CIA. And are any of those systems that would actually work as advertised, I don't know because a, I'm not an engineer, and b, I don't have a laboratory to put these things to the test, and that's the whole problem. It's a chicken egg issue. The people who I know who have had some of these systems end up getting intimidated, and the- now here's a true story that people say it's apocryphal, but it's absolutely true. There's a man that is a physicist who was at Lawrence Berkeley Labs, and he had, and I know the CIA doesn't like me to say this, but he had a barium titanate crystal, with and he had a voltage wire wrapped around it and voltage going into it, and at a certain frequency, resonant frequency, and an output signal that was 10 times more wattage, real power than the input. Well, in comes some goons, and he was not patenting this. He was doing an experiment at Lawrence Berkeley Labs, which is in the Bay Area. And in come these guys. They confiscate his system. They actually take him and put him in a mental hospital and put him on a Thorazine drip, and do all kinds of stuff. Now, this man is one of the sweetest people you'd ever meet. But you know, is he going to try to pull this stunt by himself again? No. This is why we're telling people we're trying to put the people together to create an energy research lab where we can do this as safely as we can. But that's being observed on the internet in real time, and I think that that's a very different approach to how most people would develop a technology like this,
+Well, you know, it's hard for me to say if I have that information. Here's what I will tell you. I have a lot of I have a disc with a lot of confiscated patents and information on it that was given to me by someone who was being courted by the CIA. And are any of those systems that would actually work as advertised, I don't know because a, I'm not an engineer, and b, I don't have a laboratory to put these things to the test, and that's the whole problem. It's a chicken egg issue. The people who I know who have had some of these systems end up getting intimidated, and the- now here's a true story that people say it's apocryphal, but it's absolutely true. There's a man that is a physicist who was at Lawrence Berkeley Labs, and he had, and I know the CIA doesn't like me to say this, but he had a barium titanate crystal, with and he had a voltage wire wrapped around it and voltage going into it, and at a certain frequency, resonant frequency, and an output signal that was 10 times more wattage, real power than the input. Well, in comes some goons, and he was not patenting this. He was doing an experiment at Lawrence Berkeley Labs, which is in the Bay Area. And in come these guys. They confiscate his system. They actually take him and put him in a mental hospital and put him on a Thorazine drip, and do all kinds of stuff. Now, this man is one of the sweetest people you'd ever meet. But you know, is he going to try to pull this stunt by himself again? No. This is why we're telling people we're trying to put the people together to create an energy research lab where we can do this as safely as we can. But that's being observed on the internet in real time, and I think that
+
+[01:56:57] Art Bell:  
+No, I-
+
+[01:56:58] Steven Greer:  
+That's a very
+
+[01:56:58] Art Bell:  
+Yeah.
+
+[01:56:58] Steven Greer:  
+Different approach to how most people would develop a technology like this, and I actually think that-
 
 [01:57:02] Art Bell:  
-And I actually the Thorazine says,
+Well, the Thorazine says, "Shh."
 
 [01:57:06] Steven Greer:  
-Yeah. Well, the Thorazine just says, you know, he's in a stupor. You know, I mean, it's a terrible drug. But I think that this is how you know suppression has happened in a million different ways. And as I look at it, if we're going to make a difference into the future, we're going to have to figure out how to not make these same mistakes over and over again.
+Yeah. Well, the Thorazine just says, you know,
+
+[01:57:09] Art Bell:  
+Shh.
+
+[01:57:10] Steven Greer:  
+He's in a stupor.
+
+[01:57:13] Art Bell:  
+Yeah.
+
+[01:57:13] Steven Greer:  
+You know, I mean, it's a terrible drug. But I think that this is how you know suppression has happened in a million different ways. And as I look at it, if we're going to make a difference into the future, we're going to have to figure out how to not make these same mistakes over and over again.
 
 [01:57:33] Art Bell:  
 Can we?

@@ -74,7 +74,7 @@ I know.
 I bet you this. There's a bunch of unchanging going to happen to both of us with this stuff Robert's doing.
 
 [00:04:28] Art Bell:  
-All right, let's get down to it. My God, Robert, what have you found?
+All right, let's get down to it. My God, Robert, what have you found? And, um-
 
 [00:04:33] Dannion Brinkley:  
 Art, let me first say how I got into this.
@@ -326,16 +326,19 @@ But they can always go to Dannion dot com and.
 Okay, that was another one. Okay, you don't have the photographs.
 
 [00:16:38] Robert Ghost Wolf:  
-He's got nice pictures of himself.
+He's got nice pictures of himself up there.
+
+[00:16:39] Art Bell:  
+Yeah, yeah.
 
 [00:16:40] Dannion Brinkley:  
-Yeah, yeah. I mean, I got them all around. So just put me up for a moment.
+Yeah, I mean, I got them all around. So just put me up for a moment.
 
 [00:16:44] Art Bell:  
-All right, Monarch.
+All right.
 
-[00:16:46] Dannion Brinkley:  
-You know what? Think about it. Zahi has no idea where it came from.
+[00:16:45] Dannion Brinkley:  
+Come on, Art. You know what? Think about it. Zahi has no idea where it came from.
 
 [00:16:51] Art Bell:  
 He must have totally freaked out.
@@ -461,16 +464,28 @@ Middle America? I'm in the Southwest. He says Middle America, right, Robert?
 We're going to say it's Middle America.
 
 [00:22:47] Art Bell:  
-Thank you. If there are people digging out here for enough stuff as it is,
+Thank you.
+
+[00:22:48] Dannion Brinkley:  
+And it's there, Art.
+
+[00:22:49] Art Bell:  
+There's n- there are people digging out here for enough stuff as it is.
 
 [00:22:52] Dannion Brinkley:  
 Well, I mean, you know, what would they do if they went over there?
 
 [00:22:56] Art Bell:  
-These artifacts, folks, when you looked at them, they would rob it and desecrate it. Yeah, they'd be robbed and desecrated.
+These artifacts, folks, when you looked at them-
 
-[00:23:02] Robert Ghost Wolf:  
-So we're not going to reveal the specific location until we get you down there with a camera, Art.
+[00:22:58] Dannion Brinkley:  
+They would rob it and desecrate it.
+
+[00:23:01] Art Bell:  
+Yeah, they'd be robbed and desecrated. So we're not going to reveal the specific location.
+
+[00:23:05] Robert Ghost Wolf:  
+Not until we get you down there with a camera, Art.
 
 [00:23:08] Art Bell:  
 These hieroglyphics, Dan, when you took them to Zahi and he read them, what did he say? What?
@@ -1384,7 +1399,13 @@ Oh, absolutely, and it's absolutely from the era of Ptolemy, which would be the 
 Where do you go now with regard to investigation? In other words, you've got to do dating, carbon dating, and the other work.
 
 [01:14:45] Robert Ghost Wolf:  
-We're doing carbon dating. We're doing translations. We have some pieces, photographs of some pieces, off right now to the University of Jerusalem. Really, we've brought in some people who on the Kabbalah, which is where some of the explanations that are up on your site-I don't know if we got them up on our site yet-but it's where some of those explanations came from. Because in some of the, especially the Hebrew stones, there's a discrepancy as to whether they're speaking about Yeshua ben Joseph, which would be Jesus the Christ, or they're speaking about Moses, or perhaps his brother Aaron. And there's one stone in there in particular where it's obvious. It is. I mean, as we come down to, I believe number sixteen.
+We're doing carbon dating. We're doing translations. We have some pieces, photographs of some pieces, off right now to the University of Jerusalem.
+
+[01:14:55] Art Bell:  
+Really?
+
+[01:14:56] Robert Ghost Wolf:  
+We've brought in some people who were authorities on the Kabbalah, which is where some of the explanations that are up on your site-I don't know if we got them up on our site yet-but it's where some of those explanations came from. Because in some of the, especially the Hebrew stones, there's a discrepancy as to whether they're speaking about Yeshua ben Joseph, which would be Jesus the Christ, or they're speaking about Moses, or perhaps his brother Aaron. And there's one stone in there in particular where it's obvious. It is. I mean, as we come down to, I believe number sixteen.
 
 [01:15:55] Art Bell:  
 Got it.

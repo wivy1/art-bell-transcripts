@@ -1349,6 +1349,12 @@ That's correct. When you consider that everything is composed of matter, includi
 But I always thought there was a delta, a difference between biological matter, which is a vessel for the soul, and matter, matter. You know, the rock.
 
 [01:37:41] David Scott:  
+Mm-hmm.
+
+[01:37:41] Art Bell:  
+The des-
+
+[01:37:41] David Scott:  
 Absolutely, I understand what you're asking, and it is quite a stretch, I guess, for most people to believe that matter, such as a rock, has a spirituality to it. But let me say this: it doesn't have the spirituality of a sentient being like you and I. But it is composed of spiritual matter. Does that make sense?
 
 [01:38:05] Art Bell:  

@@ -1150,8 +1150,11 @@ You gentlemen, do you gentlemen agree with that?
 [01:31:57] Ken Johnston:  
 We have a similar alignment here on some of these ancient sites on Earth.
 
-[01:32:02] Art Bell:  
-That's right. Do you agree though with his assessment with regard to Mars?
+[01:32:02] Richard C. Hoagland:  
+That's right.
+
+[01:32:03] Art Bell:  
+Do you agree though with his assessment with regard to Mars?
 
 [01:32:06] Ken Johnston:  
 Well, I just heard it for the first time, Art, and I haven't run the numbers, but if things can line up-
@@ -1430,7 +1433,19 @@ Well, you're a geologist. You have now about 24 hours to take a look at these th
 Let me, let me briefly just explain something to the listeners, very quickly how I came across these things. Richard asked, told me, he said, I've got some photos. You need to look at these photos on the Ames site on the computer. When I got an opportunity to look, I couldn't find them. We've already heard about that. I said, Richard, what's going on? There's nothing up there to look at. There's no Twin Peaks. He says, look, he said, you're right. He said, so he produced the stuff. So the photos that I'm looking at are exactly the same photos that are on his website. That's all I've had access to.
 
 [01:48:43] Art Bell:  
-All right, these photographs were, according to Richard, on the Mars Pathfinder site. Yes. And for what period of time were they there, Richard?
+All right, these photographs were, according to Richard, on-
+
+[01:48:47] Ron Nicks:  
+That's right.
+
+[01:48:48] Art Bell:  
+The Mars Pathfinder site.
+
+[01:48:51] Ron Nicks:  
+Yes.
+
+[01:48:51] Art Bell:  
+And for what period of time were they there, Richard?
 
 [01:48:55] Richard C. Hoagland:  
 A few hours. What I'd like to do is to take my portable phone and go downstairs and play you about a minute thirty piece of tape from Doctor Peter Smith from the press conference, the official Pathfinder press conference on the 22nd, which was three days ago on Tuesday, when they said they got communication back with Pathfinder and it downloaded its latest data. And he described these super resolution views of the North Twin Peak. And it's important that we get that on the record because there will be people claiming that I'm making this up, that we have basically done something with these pictures or whatever. You need to know that this was officially released by NASA, and then in an unprecedented move, Art, these photographs have disappeared from all archives. No one can find them. They don't exist officially. Yet they do exist, which raises, in my mind, some pretty interesting political questions.
@@ -1928,7 +1943,13 @@ Well, in a nutshell, what we just finished in the last segment was the fact that
 Yes.
 
 [02:12:25] Ron Nicks:  
-And about a third of it is rock, and about two-thirds of it is atmosphere. Now, why they would apply a technique like they've got that is obviously highly sophisticated and worthwhile to most of the mostly the atmosphere and not to the rock when they could have lowered that frame just a little bit, indeed, and picked up those features that you can where you can see the color changes and the linearity vertical and horizontal.
+And about a third of it is rock, and about two-thirds of it is atmosphere. Now, why they would apply a technique like they've got that is obviously highly sophisticated and worthwhile to most of the mostly the atmosphere and not to the rock when they could have lowered that frame just a little bit,
+
+[02:12:44] Art Bell:  
+Indeed.
+
+[02:12:45] Ron Nicks:  
+And picked up those features that you can where you can see the color changes and the linearity vertical and horizontal.
 
 [02:12:51] Art Bell:  
 Yes, sir.
@@ -1937,7 +1958,13 @@ Yes, sir.
 On that peak,
 
 [02:12:52] Richard C. Hoagland:  
-Ron, let me stop you there. Yes, Peter Smith in the clip I played at the press conference was bragging about this picture.
+Ron, let me stop you there.
+
+[02:12:53] Ron Nicks:  
+Yes.
+
+[02:12:54] Richard C. Hoagland:  
+Peter Smith in the clip I played at the press conference was bragging about this picture.
 
 [02:12:59] Ron Nicks:  
 Yeah,
@@ -3179,16 +3206,34 @@ Well, yeah, there were a couple of deaths involved with NASA.
 Yes, yes, that's true. He questioned the deaths. That is quite a bit short of accusing anybody of murder.
 
 [03:10:26] Caller 9 (Jack):  
-Okay, and about your hyper physics, and all that stuff. What references do you have for your listeners to follow up on this stuff? I mean, you never quite list any books or people that are involved in.
+Okay, and about your hyper physics, and all that stuff. What references do you have for your listeners to follow up on this stuff? I mean, you never quite list any books or people that are involved in any kind of publications.
 
-[03:10:40] Art Bell:  
+[03:10:42] Art Bell:  
 You're now referring to hyperdimensional physics, right?
 
 [03:10:44] Caller 9 (Jack):  
 Hyperdimensional physics. Yeah, whatever.
 
 [03:10:46] Richard C. Hoagland:  
-Have you read my book, sir? Are you a physicist? Are you a physicist? Have you read my book?
+Have you read-
+
+[03:10:47] Art Bell:  
+All right.
+
+[03:10:47] Richard C. Hoagland:  
+Have you read my book, sir?
+
+[03:10:49] Caller 9 (Jack):  
+Are you a physicist?
+
+[03:10:49] Richard C. Hoagland:  
+Monuments of Mars.
+
+[03:10:51] Caller 9 (Jack):  
+Are you a physicist?
+
+[03:10:52] Richard C. Hoagland:  
+Have you read my book?
 
 [03:10:52] Art Bell:  
 It's a fair question. Have you read his book, caller?

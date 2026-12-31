@@ -639,7 +639,7 @@ All right, John, hold it right there. We've got a break at the bottom of the hou
 Photo arrive in Geneva Monday for a last-ditch effort.
 
 [00:56:47] Art Bell:  
-Now back to John Rhodes. John, I know I'm skipping around a lot, but when I have somebody who's an expert on underground, I've got a lot of questions, and I know that you've heard about this. I have a good friend, John, who built a porch here in Pahrump, Nevada, other side of the valley. When he sank a big beams into the ground in order to do this. After he built it, he had such a bad hum, John, that he could not sleep at night in his house. That's how bad it was. He ended up having to reconstruct, redo the whole thing in a different way. Something was being picked up and transmitted into his home from underground. What have you heard about this?
+Now back to John Rhodes. John, I know I'm skipping around a lot, but when I have somebody who's an expert on underground, I've got a lot of questions, and I know that you've heard about this. I have a good friend, John, who built a porch here in Pahrump, Nevada, other side of the valley. When he sank big beams into the ground in order to do this. After he built it, he had such a bad hum, John, that he could not sleep at night in his house. That's how bad it was. He ended up having to reconstruct, redo the whole thing in a different way. Something was being picked up and transmitted into his home from underground. What have you heard about this?
 
 [00:57:30] John Rhodes:  
 Well, I know that the underground hum that's been heard, like in Taos,
@@ -763,18 +763,30 @@ It does.
 I've went and bought a particular book on cryptic writing from past centuries, trying to decipher some of the information.
 
 [01:07:05] Art Bell:  
-All right, all right, all right. Listen, on the air, John. It's a good opportunity. If somebody like that or anybody else wants to get hold of you, or maybe you've, have you written a book, John?
+All right.
+
+[01:07:05] Caller 1:  
+And-
+
+[01:07:06] Art Bell:  
+All right, all right. Listen, on the air, John. It's a good opportunity. If somebody like that or anybody else wants to get hold of you, or maybe you've, have you written a book, John?
 
 [01:07:17] John Rhodes:  
 Well, no, the book's in the works. I've just made a recent. I mean, we'll get into a little bit more if you want. But-
 
 [01:07:24] Art Bell:  
-All right, then let me try this avenue. If they want to get hold of you and get you information,
+All right, then let me try this avenue. If they want to get hold of you-
+
+[01:07:27] John Rhodes:  
+Okay.
+
+[01:07:27] Art Bell:  
+And get you information,
 
 [01:07:28] John Rhodes:  
 Okay. This is what you do. First of all, if it's something that you're really, really frightened of somebody interfering or intercepting, the way to do this is to take it and fully register it and heavily insure it. This way, if it's ever missing in the mail accidentally, then you stand to make a little bit of money from it.
 
-[01:07:46] Caller 1:  
+[01:07:46] Art Bell:  
 Sure.
 
 [01:07:46] John Rhodes:  

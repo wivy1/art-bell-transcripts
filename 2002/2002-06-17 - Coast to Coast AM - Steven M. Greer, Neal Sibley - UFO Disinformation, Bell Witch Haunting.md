@@ -46,7 +46,13 @@ Yeah, this would be an excellent way of doing that. And in fact, you know that R
 How credible?
 
 [00:10:41] Steven M. Greer:  
-This man was very credible, extremely credible, and his testimony has been corroborated to me by other people. I have a man who is an Air Force officer, special investigations, who knew of this plan. I have a gentleman who has been read into "quote unquote" other technologies that can simulate these kinds of events. You know, and when I first heard it, you know, with this paper I wrote, you know, I opened it talking about, gee, what if somebody at this time last year came and gave you the scenario of what happened on nine eleven? Most people, even if you were, you know, a writer for a TV show or a novel would have checked. Too far out. Too far out. Yeah, yeah, just too far out. This is crazy. And when I first started hearing these things, I said, "Oh, come on." Then I met a man, a very interesting gentleman, whose testimony has also been corroborated by others, who was quote read into, and that's the term used in the military, a very top secret technology that involved electronic warfare systems that could literally involve the control of people's awareness, their state of awareness, and their experiences, and that these have been used to induce what some people would call abductions, things that look like an extraterrestrial experience but are hoaxes. This is not to say that people haven't had actual extraterrestrial contact. It's just to say that there's a whole lot of disinformation that's been put out there. And one insider told me back in 1994, after I met with President Clinton's first CIA director, that in fact this whole thing is is hidden in plain sight, and that the activity that's been going on is if you expose sort of this Wizard of Oz phenomenon, I call it, where there's some people behind some curtains pulling a lot of levers, deceiving people. That no one would believe it. That the deception is a more implausible though true explanation than having people believe it's actually all extraterrestrial. So there's an enormous amount of disinformation, and I liken it to taking a you know you have a few gold nuggets of extraterrestrial events that have happened and not a few but a large number, but those have been hidden by covering them, laying on top of them, literally tons and tons of fool's gold, and unfortunately not enough people have been doing assays of this thing, and I think it's a big problem.
+This man was very credible, extremely credible, and his testimony has been corroborated to me by other people. I have a man who is an Air Force officer, special investigations, who knew of this plan. I have a gentleman who has been read into "quote unquote" other technologies that can simulate these kinds of events. You know, and when I first heard it, you know, with this paper I wrote, you know, I opened it talking about, gee, what if somebody at this time last year came and gave you the scenario of what happened on nine eleven? Most people, even if you were, you know, a writer for a TV show or a novel would have rejected-
+
+[00:11:17] Art Bell:  
+Too far out. Too far out.
+
+[00:11:19] Steven M. Greer:  
+Yeah, yeah, just too far out. This is crazy. And when I first started hearing these things, I said, "Oh, come on." Then I met a man, a very interesting gentleman, whose testimony has also been corroborated by others, who was quote read into, and that's the term used in the military, a very top secret technology that involved electronic warfare systems that could literally involve the control of people's awareness, their state of awareness, and their experiences, and that these have been used to induce what some people would call abductions, things that look like an extraterrestrial experience but are hoaxes. This is not to say that people haven't had actual extraterrestrial contact. It's just to say that there's a whole lot of disinformation that's been put out there. And one insider told me back in 1994, after I met with President Clinton's first CIA director, that in fact this whole thing is is hidden in plain sight, and that the activity that's been going on is if you expose sort of this Wizard of Oz phenomenon, I call it, where there's some people behind some curtains pulling a lot of levers, deceiving people. That no one would believe it. That the deception is a more implausible though true explanation than having people believe it's actually all extraterrestrial. So there's an enormous amount of disinformation, and I liken it to taking a you know you have a few gold nuggets of extraterrestrial events that have happened and not a few but a large number, but those have been hidden by covering them, laying on top of them, literally tons and tons of fool's gold, and unfortunately not enough people have been doing assays of this thing, and I think it's a big problem.
 
 [00:13:06] Art Bell:  
 Here's a question for you, Doctor. You know, and I certainly believe that UFOs are really, on occasion, extraterrestrial craft visiting Earth. So,
@@ -142,7 +148,25 @@ Well, I don't know that that's necessarily the case. I think there are a lot of 
 So maybe maybe I'm sure. Yeah, but yeah, still,
 
 [00:31:50] Steven M. Greer:  
-In other words, there's an umbrella of a protection that extends around some of this at this point that didn't exist 5 or 10 years ago, when quite frankly, three people I know working on this issue with me were murdered, and I think that you know it's a very serious issue to begin to entertain what has to be put in place, and I think we've got a lot of that in place, but I think where the world is vulnerable and where our leadership, both military and civilian leadership, are vulnerable, is is the contagion of hysteria that could attend certain events. And and what my sole purpose in discussing this at this point, as far out as it may seem, is because I've seen too much evidence. I've talked to too many independent corroborating insiders who've seen parts of this quote plan, and including this gentleman that we brought to Washington in '97, who had literally sat in on planning sessions where this deceptive plan had been in great detail discussed. That I think that it's very important that people understand that knowledge is very powerful. That the value of a surprise deception is reduced by being able to discuss it, and I think that's why we're doing it. Okay, and quite frankly, I think that's why we're being allowed to do it because there are a lot of folks. You know, remember after I met with CIA Director Woolsey, I was two separate people told me that a third of this so-called MJ12 group or secret group were supportive of what we were wanting to do.
+In other words, there's an umbrella of a protection that extends around some of this at this point that didn't exist 5 or 10 years ago, when quite frankly, three people I know working on this issue with me were murdered, and I think that you know it's a very serious issue to begin to entertain what has to be put in place, and I think we've got a lot of that in place, but I think where the world is vulnerable and where our leadership, both military and civilian leadership, are vulnerable, is is the contagion of hysteria that could attend certain events. And and what my sole purpose in discussing this at this point, as far out as it may seem, is because I've seen too much evidence. I've talked to too many independent corroborating insiders who've seen parts of this quote plan, and including this gentleman that we brought to Washington in '97, who had literally sat in on planning sessions where this deceptive plan had been in great detail discussed. That I think that it's very important that people understand that knowledge is very powerful. That the value of a surprise deception is-
+
+[00:32:59] Art Bell:  
+Yes.
+
+[00:32:59] Steven M. Greer:  
+Is reduced by being able to discuss it.
+
+[00:33:02] Art Bell:  
+Well, then-
+
+[00:33:02] Steven M. Greer:  
+And I think that's why we're doing it.
+
+[00:33:04] Art Bell:  
+Okay.
+
+[00:33:04] Steven M. Greer:  
+And quite frankly, I think that's why we're being allowed to do it because there are a lot of folks. You know, remember after I met with CIA Director Woolsey, I was two separate people told me that a third of this so-called MJ12 group or secret group were supportive of what we were wanting to do.
 
 [00:33:18] Art Bell:  
 Then could it be that I serve? I serve a useful purpose.
@@ -181,7 +205,13 @@ Fascinating.
 And this was a man who stuck his neck way back there. I mean, you know, I was a 5-year-old kid when he said that.
 
 [00:35:56] Art Bell:  
-So then, if you read between those lines, what do you read? The secrecy surrounding the UFO, being kept secret, or that whole thing is a threat to national security. Not the UFOs, but the secrecy is a threat. Right. Was so read between the lines. What does he mean?
+So then, if you read between those lines, what do you read? The secrecy surrounding the UFO, being kept secret, or that whole thing is a threat to national security. Not the UFOs, but the secrecy is a threat.
+
+[00:36:11] Steven M. Greer:  
+Right.
+
+[00:36:11] Art Bell:  
+Was- so read between the lines. What does he mean?
 
 [00:36:14] Steven M. Greer:  
 What he's saying is that the people, such as President Eisenhower, who we now know through the testimony of Brigadier General Lovekin, who's a Disclosure Project witness, and others, were being kept in the dark. That the people in the national military command authority, the people who are in senior levels of the Pentagon that I have personally briefed, who have been appalled at what they have been denied access to, I personally briefed to one of the heads of intelligence for the Joint Chiefs of Staff, who was told he didn't have a need to know after he located a compartmented MJ12 operation, and I mean these things are a threat to the national security because of the element of deception that can take place, but also because they don't know what they're dealing with when they inadvertently come across these things, and they aren't adequately briefed. And often, very dangerous actions are taken. So, the extreme secrecy surrounding this and the sort of extreme compartmentalization, way beyond a normal black project.
@@ -1176,9 +1206,10 @@ Oh, okay. So, did it?
 Well, that's interesting. In 1935, the Bell family still owned your your folks still owned the farm.
 
 [01:31:02] Art Bell:  
-Stop. The Bell family, that Bell family, still owned the farm.
+Stop. The Bell family, that Bell family, still owned the farm. Okay.
 
-Okay, that Bell family,
+[01:31:07] Neal Sibley:  
+Yeah, that, that Bell family.
 
 [01:31:09] Art Bell:  
 Fine.
@@ -1367,7 +1398,13 @@ Please don't. Just don't take me there. The fact of the matter is, this thing ha
 Well, I had, shall we say, some disturbing experiences.
 
 [01:42:25] Art Bell:  
-All right, hold it, hold it, hold it, hold it. Right, disturbing experiences. Yeah, hold it right there. I'm Art Bell from the High Desert. This is Coast.
+All right, hold it.
+
+[01:42:26] Neal Sibley:  
+Now-
+
+[01:42:26] Art Bell:  
+Hold it, hold it, hold it. Right, disturbing experiences. Yeah, hold it right there. I'm Art Bell from the High Desert. This is Coast.
 
 [01:44:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2285,10 +2322,19 @@ Yes.
 I you know you see a lot of things going on today. That one guy, he's got a program where he speaks to the dead. It's a primetime program.
 
 [02:38:19] Art Bell:  
-John.
+John Edward.
 
-[02:38:19] Caller 2:  
-I've seen it. Yeah, yeah, I've seen that. And let me warn you right off the bat. I know, I know that they're demons that this guy's talking to.
+[02:38:19] Neal Sibley:  
+I've seen it.
+
+[02:38:20] Caller 2:  
+Yeah, yeah, I've seen that. And-
+
+[02:38:22] Neal Sibley:  
+And let me warn you right here.
+
+[02:38:22] Caller 2:  
+Right off the bat, I know, I know that they're demons that this guy's talking to.
 
 [02:38:28] Neal Sibley:  
 Yeah, and it’s strictly forbidden in the Bible.
@@ -2378,10 +2424,13 @@ Have you, you know, there's a lot of people, Neal, who would not speak of this. 
 That's correct.
 
 [02:40:41] Art Bell:  
-Even even within their family. So, what makes you think, and have you investigated the current descendants?
+Even even within their family. So, what makes you think, and have you investigated the current descendants? I mean, as in, at least-
 
-[02:40:50] Art Bell:  
-I mean, as in, maybe you need to do that. Get away from me! I'm real serious about that, Neal.
+[02:40:52] Neal Sibley:  
+Maybe you need to do that.
+
+[02:40:55] Art Bell:  
+Get away from me! I'm real serious about that, Neal.
 
 [02:40:59] Neal Sibley:  
 Well, you can understand why they. Here was the problem. Once you can imagine the wild stories that were reported in the newspaper that weren't accurate.
@@ -2390,13 +2439,13 @@ Well, you can understand why they. Here was the problem. Once you can imagine th
 Yeah.
 
 [02:41:09] Neal Sibley:  
-Okay, and it just got wilder and wilder and wilder, and and they were doing everything in their power
+Okay, and it just got wilder and wilder and wilder, and and they were doing everything in their power to-
 
 [02:41:15] Art Bell:  
-Yeah to stop it. I know. Right.
+Yeah, to stop it. I know.
 
-[02:41:17] Neal Sibley:  
-So they just they did not speak of it. In fact, in 1934, when Doctor Bell released his book, many of the family members were very disturbed about it.
+[02:41:16] Neal Sibley:  
+Right. So they just they did not speak of it. In fact, in 1934, when Doctor Bell released his book, many of the family members were very disturbed about it.
 
 [02:41:25] Art Bell:  
 I can imagine. Sure.

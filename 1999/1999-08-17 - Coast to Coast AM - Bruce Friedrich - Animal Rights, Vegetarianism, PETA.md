@@ -987,12 +987,18 @@ And all of us should be working toward, we feel, a more compassionate and a more
 Oh, like a circus. What about- what about domestic pets?
 
 [01:00:52] Bruce Friedrich:  
-Well, that goes. Then you sort of have to ask yourself: Is this in the best interest of the animal? I think that you know, going back to our analogy about marriage, is it in the best interest of both of the partners?
+Well, that goes. Then you sort of have to ask yourself: Is this in the best interest of the animal? I think that you know, going back to our analogy about marriage, is it in the best interest of both of the partners? Yeah.
 
 [01:01:02] Art Bell:  
 Well, here I would argue that yes, it is.
 
 [01:01:04] Bruce Friedrich:  
+Exactly.
+
+[01:01:05] Art Bell:  
+In-
+
+[01:01:06] Bruce Friedrich:  
 Exactly. And I think with domestic animals, not only is it in the best interest of the parties involved, but there's also the factor that I think people who have companion animals naturally understand that animals, and they hopefully can extend this to cows and pigs and chickens and primates and other animals. Animals have a capacity for pain, a capacity for joy, for love. Animals are interesting creatures in their own right.
 
 [01:01:30] Art Bell:  
@@ -1861,7 +1867,13 @@ Sounds good.
 And if I well, does it really? In other words, if I were to bring you Kobe beef, would you be comfortable eating it?
 
 [01:47:02] Bruce Friedrich:  
-Of course not. Animals have rights, and animals have inherent interests, and animals, like human beings, deserve not to be eaten. The reality is that, you know, going back to the concept of democracy that I started on earlier, it's a concept of the social contract. Again, you have the right to swing your fist, but that right is limited. You have limits on your rights wherever they conflict with the rights of others to be free from, for example, being hit by your fist. And what we're saying is that animals also have a right to be free from exploitation at the hands of human beings, and that includes slaughterhouses, and that includes factory farms, and circuses, and rodeos, and laboratories. We extend this basic right to all human beings, and we should also be extending this basic right to all beings who have interests, and certainly at the very least, we know that biologically, physiologically, mammals, birds, and fish all have biologically and physiologically the same pain response mechanisms that human beings do, and they therefore have the same right not to be eaten.
+Of course not. Animals have-
+
+[01:47:04] Art Bell:  
+See?
+
+[01:47:04] Bruce Friedrich:  
+Rights, and animals have inherent interests, and animals, like human beings, deserve not to be eaten. The reality is that, you know, going back to the concept of democracy that I started on earlier, it's a concept of the social contract. Again, you have the right to swing your fist, but that right is limited. You have limits on your rights wherever they conflict with the rights of others to be free from, for example, being hit by your fist. And what we're saying is that animals also have a right to be free from exploitation at the hands of human beings, and that includes slaughterhouses, and that includes factory farms, and circuses, and rodeos, and laboratories. We extend this basic right to all human beings, and we should also be extending this basic right to all beings who have interests, and certainly at the very least, we know that biologically, physiologically, mammals, birds, and fish all have biologically and physiologically the same pain response mechanisms that human beings do, and they therefore have the same right not to be eaten.
 
 [01:48:00] Art Bell:  
 So you don't even eat fish?
@@ -2527,7 +2539,7 @@ Right, but that's what's happening, Art.
 Listen to this. Listen, listen, listen, Bruce. You know what that is? That's Native American stuff.
 
 [02:25:43] Bruce Friedrich:  
-I understand that.
+I understand that, Art.
 
 [02:25:44] Art Bell:  
 Do you? And what did they do? And what do they still do when they have the opportunity? When there were buffalo around, they killed buffalo and they ate buffalo. And Native Americans are as close to the original rhythm of the earth as you can get.
@@ -2866,13 +2878,19 @@ Yeah. And-
 So?
 
 [02:42:00] Caller 11 (Larry):  
-Well, he did it again. He just said the leanest meat you can get is 30% fat, and that's a pile of bull. It's almost impossible to find meat that's anywhere near 30% fat anymore. The lean meat is 20% fat maximum, and the extra lean meat is 10%.
+Well, he did it again. He just said the leanest meat you can get is 30% fat, and that's a pile of bull. It's almost impossible to find meat that's anywhere near 30% fat anymore. The lean meat is 20% fat maximum, and the extra lean meat is 10% fat maximum.
 
 [02:42:16] Art Bell:  
 You know what? You're absolutely right because I've seen that on the labels in the grocery stores.
 
 [02:42:21] Bruce Friedrich:  
-Well, and you see 2% milk. You see milk labeled 2%, and if you read the calorically, that milk is 30% or more fat. It's a calorie thing as opposed to a weight thing. So what people really need to do is monitor their caloric intake.
+Well, and-
+
+[02:42:22] Caller 11 (Larry):  
+Mm-hmm.
+
+[02:42:22] Bruce Friedrich:  
+You see 2% milk. You see milk labeled 2%, and if you read the calorically, that milk is 30% or more fat. It's a calorie thing as opposed to a weight thing. So what people really need to do is monitor their caloric intake.
 
 [02:42:34] Art Bell:  
 Yeah, but we're talking about-
@@ -3190,9 +3208,15 @@ No, we would make sure that it was because of this conversation. We would make s
 Well, listen, if I was willing to try whatever it is, you would foist off on me as something I should be eating? Then why wouldn't you try my Kobe beef, which had been massaged?
 
 [02:58:05] Bruce Friedrich:  
-It's a false equation, though.
+Well, it's a-
 
-[02:58:05] Art Bell:  
+[02:58:06] Art Bell:  
+When you're willing-
+
+[02:58:06] Bruce Friedrich:  
+It's a false equation, though, isn't it, Art?
+
+[02:58:08] Art Bell:  
 When you're willing to cut that deal, then we'll both give it a shot. Bruce, thanks.
 
 [02:58:11] Bruce Friedrich:  

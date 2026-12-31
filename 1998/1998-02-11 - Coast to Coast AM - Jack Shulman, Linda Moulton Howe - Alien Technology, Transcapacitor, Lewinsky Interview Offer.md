@@ -116,7 +116,13 @@ Bad vibe.
 I tried. I wire everything in the house, so I know how it works. And nothing. Now it's now you're cooking. Now everything's on.
 
 [00:24:45] Art Bell:  
-Yeah, you know, I'm the same way. I've got my entire house wired, and I'm the only one who knows where all the wires are. It's.
+Yeah, you know, I'm the same way. I've got my entire house wired, and I'm the only one who knows where all the wires are.
+
+[00:24:50] Caller 2:  
+Yes.
+
+[00:24:50] Art Bell:  
+It's-
 
 [00:24:51] Caller 2:  
 I program everything, the clocks, the whole place, you know, and I have two rabbits, two older, they're 6-year-old rabbits.
@@ -1063,11 +1069,14 @@ All right, you two, hold on right there. We'll be back after the bottom of the h
 [01:42:48] Art Bell:  
 I bid you all good morning. Again, you might compare the transcapacitor. You might set up the following analogy that if a transistor operates in a yes and a no, a two states, the transcapacitor operates in all states in between the maybes, the gray areas. It makes decisions at levels that a transistor never even considered, and that is where the conversation left off. Manner of measuring those various voltages, Jack and Linda Moulton Howe, you're both back on the air.
 
+[01:43:32] Linda Moulton Howe:  
+All right.
+
 [01:43:32] Jack Shulman:  
-All right, Linda, I can complete the answer for you. I actually been holding my breath there, Art, all during that. By the way,
+You know, Linda, I can complete the answer for you. I actually been holding my breath there, Art, all during that. By the way, speaking-
 
 [01:43:41] Linda Moulton Howe:  
-Speaking what measures this voltage?
+What measures this voltage?
 
 [01:43:45] Jack Shulman:  
 Well, we're using a conventional TTL accumulator with a quadrature architect, what's called a quadrature signal analysis circuit. It's similar to a phase loop lock. Suffice to say, without going too elaborately into the technical details, we're able to cause a emission from each device, not unlike a radio transmission. You've got to understand that devices that operate at this speed are really operating at the speeds of radio wavelengths.
@@ -1205,10 +1214,10 @@ And he was director of the integrated circuit department at Bell Labs.
 Later on, and he also was the head, essentially, of the project within which the transistor was allegedly invented by Bell Labs.
 
 [01:59:13] Linda Moulton Howe:  
-And that he made.
+And that he may or-
 
 [01:59:14] Jack Shulman:  
-And he may. And he's a footnote in that project too, which is sort of dramatic in that his role was gradually distanced, and at the time of his murder, almost completely written out of that project's history.
+And he's a footnote in that project too, which is sort of dramatic in that his role was gradually distanced, and at the time of his murder, almost completely written out of that project's history.
 
 [01:59:29] Linda Moulton Howe:  
 Well, he's almost a huge story unto himself. And before we get off on that sidebar, what I would like to follow because I have been very curious, and I've been reading a lot, trying to understand this issue of history and where science may have left off and extraterrestrial technology began. In your article, you created a color picture of what you call, quote, "the real transistor test rig," unquote, without a ground plate housing.
@@ -1268,10 +1277,22 @@ No, Linda. One of the things that's bothering me about the path that you're purs
 Okay. Well, you seem to concede that there might be some things that, whereas Linda suggested, not quite right.
 
 [02:08:19] Jack Shulman:  
-No, I didn't say anything of the sort. What I said was that when we were discussing this before the break, what I said was that Linda was incorrect in suggesting that the image on the chalkboard that Bill Shockley drew was an energy diagram alone. Because in fact, I knew Bill Shockley, and I can tell you from talking to him that that was in fact not just a diagram of energy levels, and it is reflected in his language over and over again in what he has written.
+No, I didn't say anything of the sort.
+
+[02:08:21] Linda Moulton Howe:  
+We're-
+
+[02:08:21] Jack Shulman:  
+What I said was that when we were discussing this before the break, what I said was that Linda was incorrect in suggesting that the image on the chalkboard that Bill Shockley drew-
+
+[02:08:33] Art Bell:  
+Was a transistor.
+
+[02:08:33] Jack Shulman:  
+Was an energy diagram alone. Because in fact, I knew Bill Shockley, and I can tell you from talking to him that that was in fact not just a diagram of energy levels, and it is reflected in his language over and over again in what he has written.
 
 [02:08:52] Linda Moulton Howe:  
-It's-
+It's describing-
 
 [02:08:52] Jack Shulman:  
 Now the patent that... May I finish? The patent that was filed by Bardeen and Brattain refers to the device depicted in the photograph, which if you look at the 1963 article in Scientific American, written by I believe originally authored by Walter Brattain, he describes it as that's not a transistor as you and I know it. That's his precise language. Well, the problem that we have here is you can file with the U.S. Patent Office a description of a of almost anything, and so long as it does not violate a previously filed patent, it does not have to work. It does not have to do anything. It could be filed strictly to control some aspect of it. It is nothing more than the granting of a license by the U.S. government for whatever parts that represent that patent that are combined together to give you control over it. That does not mean that you have, in fact, patented the transistor. You could be patenting something similar to the transistor, similar enough to prevent anyone else from being able to build a transistor until you had figured out how it works.
@@ -1280,7 +1301,16 @@ Now the patent that... May I finish? The patent that was filed by Bardeen and Br
 So we're just talking about words here.
 
 [02:10:12] Jack Shulman:  
-No names. Well, in fact, in the patent office, that's true.
+No.
+
+[02:10:12] Linda Moulton Howe:  
+Well, Jack-
+
+[02:10:12] Art Bell:  
+Names.
+
+[02:10:12] Jack Shulman:  
+In fact, in the patent office, that's true.
 
 [02:10:14] Linda Moulton Howe:  
 Jack, in fairness here, my issue is just trying to get clarity on what is a very complex subject.

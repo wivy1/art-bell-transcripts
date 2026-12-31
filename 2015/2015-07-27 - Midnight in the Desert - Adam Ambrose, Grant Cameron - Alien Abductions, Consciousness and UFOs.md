@@ -180,7 +180,13 @@ Okay.
 So now this craft is sitting about 30 feet away from me. I see a door. I don't know how else to explain it. A pretty small, like a hatch, open, and there was this opening in the craft. And the next thing I remember, I saw a bright flash of light. And I don't remember seeing a like a being get out of the craft through the hatch. But after the bright flash of light dissipated, there was a translucent ball. There was actually three of them, and there was I could see inside it. There was a being Inside each one, and they floated. They floated over the grass toward us. Now I was standing toward the back of the playground near the fence, so there was children surrounding it. You know, there were ones in the back, way back. So I had a good view, like front-on view. And the next memory is that this translucent ball just kept moving up closer and closer to me. Now, at some point in here, as it was moving closer and closer, it got quiet. It got really eerily just quiet. All you know, the kids that were yelling stopped, and I could see around me that they were frozen, like statues. They were switched off, and I couldn't move either. I had this frozen state that came over me. I was paralyzed.
 
 [00:17:23] Art Bell:  
-I completely understand. And by the way, Grant, feel free to ask a question at any point during this. You want?
+I completely understand.
+
+[00:17:24] Adam Ambrose:  
+The only-
+
+[00:17:25] Art Bell:  
+And by the way, Grant, feel free to ask a question at any point during this you want.
 
 [00:17:30] Grant Cameron:  
 Okay,
@@ -860,7 +866,13 @@ Yeah, and it's this us versus them that we are that it's the outsiders that are 
 Yes, yes, yes.
 
 [01:19:31] Grant Cameron:  
-It used to be the, you know, the Vietnamese, and then it was the, you know, the Chinese, and then it was the Russians, and it's this idea. It's this the message that the aliens are bringing is a oneness message, and it's the message that we are all one, that we're all leaves on the same tree, and not the idea that this, the message that is being promoted in communism is this survival of the fittest, rape, pillage, and steal whatever you can. Whoever's got the most toys wins. It's this growth thing. And David Bohm, this physicist, great physicist, who was not a UFO guy, basically said he didn't think we were going to make it because basically what you have is a model where you need growth all the time, and the growth will keeps going, keeps going, and now you've got China starting to have this high growth and India, and eventually David Bohm says we're going to run out of resources. Well, whether we destroy the planet.
+It used to be the, you know, the Vietnamese, and then it was the, you know, the Chinese, and then it was the Russians, and it's this idea. It's this the message that the aliens are bringing is a oneness message, and it's the message that we are all one, that we're all leaves on the same tree, and not the idea that this, the message that is being promoted in communism is this survival of the fittest, rape, pillage, and steal whatever you can. Whoever's got the most toys wins. It's this growth thing. And David Bohm, this physicist, great physicist, who was not a UFO guy, basically said he didn't think we were going to make it because basically what you have is a model where you need growth all the time, and the growth will keeps going, keeps going, and now you've got China starting to have this high growth and India, and eventually David Bohm says we're going to run out of resources.
+
+[01:20:18] Art Bell:  
+Well-
+
+[01:20:18] Grant Cameron:  
+Whether we destroy the planet-
 
 [01:20:20] Art Bell:  
 Well, yeah, I'm not an optimist. I don't like the way things are going. Hold tight, Grant. We're at a break point. You can relax for a bit. Take five, as they say. I'm Art Bell, and this is Midnight in the Desert.
@@ -1146,7 +1158,7 @@ That they're intruders. They're really not evil, but they're just intruding in o
 Okay. Listen, I've got a wormhole message here from Doug in Michigan who wants to ask you this. All right. All right. He says, "Grant, one of the big things that aliens always seem to show abductees is how we are destroying our planet. That would indicate to me the aliens are very likely us from the future."
 
 [01:39:11] Grant Cameron:  
-Ah, possible. I mean, if you take a look at quantum physics, there is no time and space. I mean, it's all a deck of cards on top of each other. I mean, so time and space. I, you know, we're getting into hypotheticals that are hard to really answer. I mean, it could be. That was the message from Rendlesham Forest that Jim Penniston got through his touching the craft. The fact that this was future coming back. I mean, it's highly possible. But I, my guess would be that there really is no time and space. That if you talk to Julia Assante, who from Columbia who's done some work on this. She basically says that you can basically talk with your future lives and past lives and have a meeting. And so this idea of time and space, a lot of this is illusion. Physical world is illusion. Time and space are illusion. We believe a lot of stuff that really the aliens are showing us. This really isn't true. When you start looking at what they're doing, we start realizing that we've sort of got some beliefs that maybe need changing. And that's why I'm just saying you've got to start looking at what the experiencers are saying. They're telling us some important stuff about what's going on. That you can go through walls. That you can that telepathy is true. That you know you can you people are getting downloads. They're getting information. They're getting inventions and stuff like that. I think we start got to start looking at this kind of stuff, and maybe it's true that there is some sort of threat. But I think it's more profitable to look at these what the experiencers are actually.
+Ah, possible. I mean, if you take a look at quantum physics, there is no time and space. I mean, it's all a deck of cards on top of each other. I mean, so time and space. I, you know, we're getting into hypotheticals that are hard to really answer. I mean, it could be. That was the message from Rendlesham Forest that Jim Penniston got through his touching the craft. The fact that this was future coming back. I mean, it's highly possible. But I, my guess would be that there really is no time and space. That if you talk to Julia Assante, who from Columbia who's done some work on this. She basically says that you can basically talk with your future lives and past lives and have a meeting. And so this idea of time and space, a lot of this is illusion. Physical world is illusion. Time and space are illusion. We believe a lot of stuff that really the aliens are showing us. This really isn't true. When you start looking at what they're doing, we start realizing that we've sort of got some beliefs that maybe need changing. And that's why I'm just saying you've got to start looking at what the experiencers are saying. They're telling us some important stuff about what's going on. That you can go through walls. That you can that telepathy is true. That you know you can you people are getting downloads. They're getting information. They're getting inventions and stuff like that. I think we start got to start looking at this kind of stuff, and maybe it's true that there is some sort of threat. But I think it's more profitable to look at these what the experiencers are actually saying.
 
 [01:40:42] Art Bell:  
 Look, I was just asking if you had a sliver of you that had doubts. If there was a little bit of you that
@@ -1358,19 +1370,31 @@ Well, it depends how much they want to know about it. Because once you open the 
 Can you really trust regression? I mean, there's a lot of controversy around that.
 
 [01:55:42] Grant Cameron:  
-Well, I mean, physical. I mean, just our ordinary. I say we have a problem with our ordinary reality believing a lot of stuff that really isn't true. Sure, I mean, there's going to be a problem with regression. This idea of people being led, but a lot of regression. Most people who remember stuff from the abduction stuff have never been regressed. The same as most people who are abducted didn't happen when they're sleeping. It happens during the day. So we have all these sort of impressions that people are getting these bad images from regression, and very few people are regressed. Almost nobody's regressed. Most of the stuff that you hear is people remembering it without regression.
+Well, I mean, physical. I mean, just our ordinary. I say we have a problem with our ordinary reality believing a lot of stuff that really isn't true. Sure, I mean, there's going to be a problem with regression. This idea of people being led, but a lot of regression-
+
+[01:55:56] Art Bell:  
+Yes.
+
+[01:55:57] Grant Cameron:  
+Most people who remember stuff from the abduction stuff have never been regressed. The same as most people who are abducted didn't happen when they're sleeping. It happens during the day. So we have all these sort of impressions that people are getting these bad images from regression, and very few people are regressed. Almost nobody's regressed. Most of the stuff that you hear is people remembering it without regression.
 
 [01:56:21] Art Bell:  
 Okay. All right. Douglas on Skype. You're on the air.
 
 [01:56:24] Caller 5 (Douglas):  
-Hello, Art. I was wondering about past life-
+Hello, Art.
 
 [01:56:26] Art Bell:  
-I can barely. Okay, that's better.
+I can barely-
+
+[01:56:26] Caller 5 (Douglas):  
+I was wondering about past life-
+
+[01:56:28] Art Bell:  
+Okay, that's better.
 
 [01:56:28] Caller 5 (Douglas):  
-We were talking about that just now. You practically answered my question, but I was wondering about past life regression and how that might relate in the abduction, and also what they may think about the world the way it is now. It's kind of a mess.
+Like we were talking about that just now. You practically answered my question, but I was wondering about past life regression and how that might relate in the abduction, and also what they may think about the world the way it is now. It's kind of a mess.
 
 [01:56:45] Art Bell:  
 Yeah, it's kind of a mess. All right. Well, you so you know you've got a big hum on your Skype thing or your whatever you're connected to. You've got a big hum on it. Anyway, yes. Well, Grant, again, past life and abduction seems to be connected.
@@ -1382,7 +1406,13 @@ I believe it's connected. I mean, I may be wrong, but I believe there's a connec
 All right, North Hollywood, California. You're on the air with Grant.
 
 [01:57:39] Caller 6:  
-Oh, hi, Art. Thank you so much. I just want to say first off that in the entire UFO community, this whole After Dark community, you are the only one that I really trust. That you're coming on here to do a good job and find the truth. That's honest.
+Oh, hi, Art. Thank you so much. I just want to say first off that in the entire UFO community, this whole After Dark community, you are the only one that I really trust. That you're coming on here to do a good job and find the truth.
+
+[01:57:52] Art Bell:  
+Thank you.
+
+[01:57:53] Caller 6:  
+That's honest.
 
 [01:57:53] Art Bell:  
 Thank you.
@@ -1825,10 +1855,10 @@ That's Art saying this, not Grant.
 Okay, so you're saying that is there a nation on the earth that is absolutely evil, where women do not mourn for their children who die in war? Is there a nation that we should bomb out of existence because they're totally evil?
 
 [02:27:03] Art Bell:  
-I don't know if that's what he's saying. Well,
+I don't know if that's what he's saying.
 
 [02:27:05] Grant Cameron:  
-Well, if you're going to make that analogy with other planets, is there something on this Earth where we had, you know, we had the Japanese who were totally evil, and we dropped two atomic bombs on them, and then suddenly the evil evaporated, and suddenly they're great guys, and we're trading with them, and they're our friends. Evil changes from time to time. We have this impression that we put evil on a nation, on a and then we have a right to go and bomb them and kill them. And I'm saying there really is no evil nation. There is no nation. There are people who do good and bad things, and for whatever reasons. But there are no evil nations where everybody in that nation is evil.
+Well, well, if you're going to make that analogy with other planets, is there something on this Earth where we had, you know, we had the Japanese who were totally evil, and we dropped two atomic bombs on them, and then suddenly the evil evaporated, and suddenly they're great guys, and we're trading with them, and they're our friends. Evil changes from time to time. We have this impression that we put evil on a nation, on a and then we have a right to go and bomb them and kill them. And I'm saying there really is no evil nation. There is no nation. There are people who do good and bad things, and for whatever reasons. But there are no evil nations where everybody in that nation is evil.
 
 [02:27:44] Art Bell:  
 Grant. Grant.

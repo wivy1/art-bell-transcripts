@@ -440,16 +440,16 @@ All right, I'm with you, but your the high point of your argument was we went th
 Very quickly,
 
 [00:19:37] Art Bell:  
-And sure they got radiation, but
+And sure they got radiation, but not enough to-
 
 [00:19:40] Richard C. Hoagland:  
-Not much. And the film. Let me get to the film because this is the
+And the film. Let me get to the film because this is the-
 
-[00:19:43] Art Bell:  
-Okay.
+[00:19:42] Art Bell:  
+Well, before you- Yeah, okay. All right.
 
 [00:19:43] Richard C. Hoagland:  
-All right, this is the thing that I know most about that I've never talked about.
+This is the thing that I know most about that I've never talked about.
 
 [00:19:46] Art Bell:  
 The film. All right.
@@ -569,7 +569,13 @@ So you would think that would be the most important. You know, it's funny, Wayne
 Wait, wait, wait. How can dust in that? One of the things that they did not put on the show that I think would have been very compelling was a demonstration in the laboratory of what happens to dust when you evacuate all of the air, and it turns to like stone, and you can bounce a steel ball off of it, and you cannot make a footprint or a tire print. And tire prints,
 
 [00:25:35] Art Bell:  
-You're saying the footprint, tire print. Okay, so you're saying the footprints and the tire prints could not have been
+You're saying the footprints-
+
+[00:25:35] Wayne Green:  
+I love the tire prints.
+
+[00:25:36] Art Bell:  
+You're saying- Okay, so you're saying the footprints and the tire prints could not have been
 
 [00:25:39] Wayne Green:  
 Not on the. There shouldn't be any dust where there's no air or anything like that.
@@ -1909,10 +1915,10 @@ The field maintaining the field is not an issue. It's not an issue at all.
 So I could wait until interest rates got real high, go buy a CD, have you suspend me for a while, just age a few days, come out and collect all kinds of interest.
 
 [01:59:11] David Anderson:  
-Ah, there you go. Ah, you know, there's an experiment I haven't thought about trying yet. Actually, many we had many many ideas along those lines, but we better not go there. Actually, we really want to.
+Ah, there you go. Ah, you know, there's an experiment I haven't thought about trying yet. Actually, we have many, many ideas along those lines, but we better not go there. Actually, we really hope that-
 
 [01:59:22] Art Bell:  
-I don't mind going there at all. I mean, stocks, for example, a little risky. CD is a pretty sure thing, right?
+Oh, no, I don't mind going there at all. I mean, stocks, for example, a little risky. CD is a pretty sure thing, right?
 
 [01:59:29] David Anderson:  
 Yeah.

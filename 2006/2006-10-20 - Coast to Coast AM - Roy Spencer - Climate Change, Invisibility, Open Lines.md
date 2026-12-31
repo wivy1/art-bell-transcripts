@@ -152,7 +152,13 @@ Well, no, but we do have existing plants that can be brought back online. And wh
 Well, that's certainly true. Now, the only sort of kink in the whole idea of nuclear power plants sprouting up all over the place would be this damn terrorism business. I think nuclear plants, particularly as we make them in the United States and the Western world, are just fine, unless you consider somebody who actually wants to damage one, and has the means to do so. In other words, willful damage.
 
 [00:34:02] Roy Spencer:  
-Right. Yeah. And I'm not an expert in that risk and how well that risk can be mitigated. I do know that most of the nuclear waste or from spent fuel has been stored in the containment buildings that the reactors are actually in, and those containment buildings, you know, they're kind of dome shaped concrete structures. I'm told that those are supposed to be able to withstand the direct hit from a jet aircraft flying directly into it. So, and you know, between that and just security, the heavy security around these areas, it seems like that's a problem that could be pretty much solved. But you know, we live in a risk-averse society, don't we? I mean, everyone is trying to avoid risk without ever talking about benefits.
+Right. Yeah. And I'm not an expert in that risk and how well that risk can be mitigated. I do know that most of the nuclear waste or from spent fuel has been stored in the containment buildings that the reactors are actually in, and those containment buildings, you know, they're kind of dome shaped concrete structures. I'm told that those are supposed to be able to withstand the direct hit from a jet aircraft flying directly into it. So, and you know, between that and just security, the heavy security around these areas, it seems like that's a problem that could be pretty much solved. But you know, we live in a risk-adverse society, don't we? I mean, everyone is trying to avoid risk-
+
+[00:34:52] Art Bell:  
+It's true.
+
+[00:34:52] Roy Spencer:  
+Without ever talking about benefits.
 
 [00:34:55] Art Bell:  
 It is true. It is absolutely true. And God knows we need energy, and we need cheap energy, and our economy depends on that. People don't understand how closely energy is tied to all the rest of the economy and the price of almost everything. Everything, and by the way, it is notably interesting to me that the closer the election gets, the cheaper oil seems to be. Now, that could be a gigantic coincidence, I suppose, but it always happens. Every time we get near an election, the price of oil falls. You notice that?
@@ -546,13 +552,13 @@ Well, see, the one we just had Sunday was the second one we've had in as many mo
 Do you worry at all that the one of the islands, if not more, could suddenly, well, I don't know, sink?
 
 [01:07:40] Caller 7 (Storm):  
-Highly unlikely, Art. These are more like seamounts than anything else, gradually built up by volcanic activities. There's a five-mile stretch over on the Big Island by volcano, which is really the dangerous of slipping, which I understand has happened quite a few times through the eons. But the possibility of the entire island dropping, not all that good. The volcanoes over here have a rather unusual characteristic to them. One is that the reason they don't go boom is because they have a low silicone content to the lava, that means there's no massive buildup of gas behind a crystallization in between eruptions.
+Highly unlikely, Art. These are more like sea mounds than anything else, gradually built up by volcanic activities. There's a five-mile stretch over on the Big Island by volcano, which is really the dangerous of slipping, which I understand has happened quite a few times through the eons. But the possibility of the entire island dropping, not all that good. The volcanoes over here have a rather unusual characteristic to them. One is that the reason they don't go boom is because they have a low silicone content to the lava, that means there's no massive buildup of gas behind a crystallization in between eruptions.
 
 [01:08:24] Art Bell:  
-Right, right.
+Right.
 
 [01:08:25] Caller 7 (Storm):  
-That's the reason they don't explode, as opposed.
+Right. That's the reason they don't explode, as opposed.
 
 [01:08:28] Art Bell:  
 Right, but what? But what I, you know, I listened to the seismologists talking about this earthquake, and what they said was that it was the weight - that's the weight of the volcanoes on the earth beneath the ocean - that caused that earthquake. And you know, if you think darkly, well, you can imagine that the weight of the islands could suddenly sort of cause a breakdown below, and then.
@@ -1088,16 +1094,28 @@ You think a great deal of yourself, don't you?
 I do.
 
 [01:31:30] Art Bell:  
-How do you know, J.C., that God approves of the kind of I don't know nasty rhetoric that you spew every time you get God?
+How do you know, J.C., that God approves of the kind of, I don't know, nasty rhetoric that you spew every time you get-
 
-[01:31:38] J.C.:  
-Because God, I speak to God directly.
+[01:31:36] J.C.:  
+It's not nasty! God- because God-
+
+[01:31:39] Art Bell:  
+J.C.
+
+[01:31:39] J.C.:  
+I speak to God directly.
 
 [01:31:41] Art Bell:  
 Oh, right.
 
 [01:31:42] J.C.:  
-Yes, I do. How do you think I got the New Revelation, Mister Bell?
+Yes, I do.
+
+[01:31:43] Art Bell:  
+Right.
+
+[01:31:43] J.C.:  
+How do you think I got the New Revelation, Mister Bell?
 
 [01:31:47] Art Bell:  
 I haven't seen the New Revelation. That is,
@@ -1514,7 +1532,13 @@ I know he's tried to disguise his voice. I actually thought about imitating a re
 A lot of people think he's Phil Hendrie. I don't think so.
 
 [01:45:27] Caller 17 (Rob):  
-Yeah, he's very closed off. I don't believe in a god that would maliciously create existence that would have even a hell at that. I think everybody has a chance to better themselves in so many ways.
+Yeah, he's very closed off.
+
+[01:45:29] Art Bell:  
+Hmm.
+
+[01:45:30] Caller 17 (Rob):  
+I don't believe in a god that would maliciously create existence that would have even a hell at that. I think everybody has a chance to better themselves in so many ways. Well, okay, my question-
 
 [01:45:38] Art Bell:  
 But you have to wonder about a god that would create J.C. though and turn him loose.
@@ -1522,11 +1546,11 @@ But you have to wonder about a god that would create J.C. though and turn him lo
 [01:45:42] Caller 17 (Rob):  
 I've met similar people. He's got a character, a personality trait that could fall under the seven. I think there's seven, is it not? In psychology?
 
-[01:45:52] Art Bell:  
-Yes.
+[01:45:51] Art Bell:  
+At least. Yes.
 
 [01:45:53] Caller 17 (Rob):  
-Yes, and he's very close. He stayed stuck. I can almost tell you about religion. I don't want to put anybody down, but he's not even willing to believe that there are other planets or the possibility of other existences out there. He would say, "Oh, it's from hell." And let alone invisibility. Ooh, that's too much. It's too much for those minds.
+Yes, and he's very close. He stayed stuck. I can almost tell you what religion. I don't want to put anybody down, but he's not even willing to believe that there are other planets or the possibility of other existences out there. He would say, "Oh, it's from hell." And let alone invisibility. Ooh, that's too much. It's too much for those minds.
 
 [01:46:11] Art Bell:  
 You know, invisibility. I've been thinking it would really turn the world on its tail. I mean, you could never be sure that you were alone. You could never be sure that you had privacy. You could never be sure of anything if invisibility becomes. Maybe there should be a law against it.

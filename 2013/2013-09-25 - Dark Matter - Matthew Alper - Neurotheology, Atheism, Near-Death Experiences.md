@@ -1418,7 +1418,13 @@ But he is extraordinary, and if he doesn't make you think, then you're brain dea
 [02:07:17] Caller 1:  
 Well, the United States, you know, is still in its own way, you know, highly religious in a very straight creationist way. I think for about what 60%, 70% of the population. So that's only to be expected. But you know, I enjoy the way that he forces us to think about different areas, parts of our brain, ways we interact, and to challenge. You know, if you're not challenged, that'll be the end of us if we don't you know keep challenging ourselves to consider these issues.
 
-But I wanted to push him a little on the question of you know this sort of Buddhist way of looking at things, the oneness of all things. You know, every single particle and wave that makes up existence as we know it, at least the visible universe, at one point, if you know take it back to the so-called Big Bang, was all together. Every bit was all together in one infinitesimally small point, something like 10^-40 in terms of you know the size of a something so small and so united. So, in other words, I hope you'll meditate on that concept and answer me this: when it comes to the Big Bang, was it either? For me, it came down to either two ways to go. Either you have-
+But I wanted to push him a little on the question of you know this sort of Buddhist way of looking at things, the oneness of all things. You know, every single particle and wave that makes up existence as we know it, at least the visible universe, at one point, if you know take it back to the so-called Big Bang, was all together. Every bit was all together in one infinitesimally small point, something like 10^-40 in terms of you know the size of a something so small and so united. So, in other words, I hope you'll meditate on that concept and answer me this: when it comes to the Big Bang-
+
+[02:08:25] Matthew Alper:  
+Mm-hmm.
+
+[02:08:25] Caller 1:  
+Was it either- For me, it came down to either two ways to go. Either you have-
 
 [02:08:30] Art Bell:  
 Matthew, you're breathing hard in the phone.
@@ -1859,7 +1865,13 @@ atheism as the national religion.
 Exactly. Okay. All right. Back to the phone. So wherever you can manage to get the book, get it. Barnes & Noble, whatever. You're on the air with Matthew Alper. Hello. Hello. Hello. Hello. Hello.
 
 [02:31:18] Caller 4:  
-Oh yeah. Well, thanks for taking my call.
+Oh yeah.
+
+[02:31:18] Art Bell:  
+Well-
+
+[02:31:19] Caller 4:  
+Thanks for taking my call.
 
 [02:31:20] Art Bell:  
 You're very welcome.
@@ -2158,8 +2170,14 @@ Hey.
 [02:43:53] Caller 7:  
 Hey. I just have one question.
 
-[02:43:54] Art Bell:  
-Okay, turn your radio off, please. Come on, everybody. When I answer the phone, you know, I mean you can hear the show when you're on the phone, so turn the radio down when you get through. Okay, go ahead.
+[02:43:53] Art Bell:  
+Hey. Okay, turn your radio off, please.
+
+[02:43:58] Caller 7:  
+Okay, yeah.
+
+[02:43:58] Art Bell:  
+Come on, everybody. When I answer the phone, you know, I mean you can hear the show when you're on the phone, so turn the radio down when you get through. Okay, go ahead.
 
 [02:44:09] Matthew Alper:  
 Up.
@@ -2378,16 +2396,22 @@ Every time I hear hello, I don't know if it's me or not.
 Right, I understand.
 
 [03:00:02] Caller 10:  
-Okay, I'm not an atheist, but I, you know, take Pascal's bet. I'm pretty much an agnostic, though. Catholic in his 40s and all that. Here's my question for Matthew about the life and life force, because I actually sat with my father-in-law as he passed away, and one minute you could tell he's not dead yet.
+Okay, I'm not an atheist, but I, you know, take Pascal's bet. I'm pretty much an agnostic, though. Catholic in his 40s and all that. Here's my question for Matthew about the life and life force, because I actually sat with my father-in-law as he passed away, and one minute you could tell he's not dead yet. Next minute-
 
 [03:00:26] Art Bell:  
-Matthew, if you can avoid breathing into phone-
+Matthew, if you can avoid breathing into the phone real heavily,
 
 [03:00:30] Matthew Alper:  
 Sorry, sorry.
 
-[03:00:30] Art Bell:  
-That'll help. Okay, and so your dad passed.
+[03:00:31] Art Bell:  
+That'll help.
+
+[03:00:32] Caller 10:  
+Okay.
+
+[03:00:33] Art Bell:  
+And so your dad passed.
 
 [03:00:35] Caller 10:  
 Yeah, my father-in-law. He was passing away. One minute it's like we're all gathered around. The next minute everybody's like, oh, he's not here anymore. Goodbye.

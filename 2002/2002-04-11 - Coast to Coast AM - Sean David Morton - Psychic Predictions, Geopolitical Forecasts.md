@@ -125,10 +125,16 @@ Could this be the core fluctuating and activating underwater volcanic action and
 Yeah, sure could.
 
 [00:28:56] Caller 2:  
-And that's why it's appearing to be global warming that is melting the polar caps.
+And that's why it's appearing to be global warming that is melting the polar caps. Now-
 
-[00:29:02] Art Bell:  
-Now, well, bear in mind the big report on the polar caps on Mars melting. Yup. Right. So that would suggest an even more external influence. I'm not saying that's the case. We could have things going on inside the planets, on both planets, but looks like an external influence to me.
+[00:29:03] Art Bell:  
+Well, bear in mind the big report on the polar caps on Mars melting.
+
+[00:29:09] Caller 2:  
+Yup.
+
+[00:29:09] Art Bell:  
+Right? So that would suggest an even more external influence. I'm not saying that's the case. We could have things going on inside the planets, on both planets, but looks like an external influence to me.
 
 [00:29:20] Caller 2:  
 This is just a hunch. Now, quickly, I just wanted to broach this. I'm following the Middle East as the whole world is.
@@ -137,7 +143,13 @@ This is just a hunch. Now, quickly, I just wanted to broach this. I'm following 
 Yep.
 
 [00:29:28] Caller 2:  
-This could be heading eventually to the tripwire for the entrance to the Antichrist, because what would the world give after they've wrung their hands and they're sweating bullets and they've spent all their money and they've done all they can politically? What would they give or give up collectively to bring peace? Peace. What will they? Now, I wish Malachi Martin was here. Father Malachi Martin. I miss that man so dearly.
+This could be heading eventually to the tripwire for the entrance to the Antichrist, because what would the world give after they've wrung their hands and they're sweating bullets and they've spent all their money and they've done all they can politically? What would they give or give up collectively to bring peace?
+
+[00:29:48] Art Bell:  
+Peace, yeah.
+
+[00:29:48] Caller 2:  
+What will they? Now, I wish Malachi Martin was here. Father Malachi Martin. I miss that man so dearly.
 
 [00:29:55] Art Bell:  
 I do too.
@@ -152,10 +164,16 @@ Well, I think we're going to get to see it in our lifetimes.
 Oh yes, soon I think. Yeah, I'm not fearful of it, Art.
 
 [00:30:14] Art Bell:  
-No, I'm not either. But you know, what will come will come, and you and I are not going to change that, whether it's the magnetic poles flipping or whether it's you know World War III that breaks out in the Middle East. Nothing we're going to do about it, probably. Now, having said that, I withdraw what I just said. Maybe there is something we can do about it. Now, I do not read this as my having made any decision. Do you hear me? I repeat this. Do not read this as my having made any decision with respect to some giant mental exercise like we did with the doctor the other night and his daughter Elizabeth, and have done in the past. The other night was shocking, wasn't it? You know, in a way, it was shocking that the result was so fast. You know, we had a guest on whose daughter is very ill and in the hospital with a brain tumor, and we sent this blast of energy, and within 30 minutes, two people in the hospital room said, "My God, the light that showed up," and they wouldn't elaborate beyond that, but that's what they said. Totally, all unsolicited. In fact, you should be well aware that my guest was unaware that I, until just prior to showtime, from a friend knew that his daughter was even ill, so he didn't know any of that was coming, and none of that was set up, or any of the rest of it. He didn't know, and I didn't know until about 10 minutes before the show because I got a call from a friend. So that was an amazing demonstration, in a way, a shock, because it worked yet again, but in a way, not a shock. Now, when you look at world events, under what circumstance would I unleash all of your minds on doing something about world peace or the Middle East? Well, the answer to that question is probably if I saw it really, truly spiraling out of control, then I suppose if you appear to be inevitably headed toward a world war, then trying something of that magnitude becomes absolutely justified. I'm not sure we're at that place yet, and do not read into this that I have made any decision to do that because I have not. But those circumstances would certainly push me into thinking about its use in that area. Leery as I am of it, west of the Rockies, you're on the air. Hello. Hi.
+No, I'm not either. But you know, what will come will come, and you and I are not going to change that, whether it's the magnetic poles flipping or whether it's you know World War III that breaks out in the Middle East. Nothing we're going to do about it, probably. Now, having said that, I withdraw what I just said. Maybe there is something we can do about it. Now, I do not read this as my having made any decision. Do you hear me? I repeat this. Do not read this as my having made any decision with respect to some giant mental exercise like we did with the doctor the other night and his daughter Elizabeth, and have done in the past. The other night was shocking, wasn't it? You know, in a way, it was shocking that the result was so fast. You know, we had a guest on whose daughter is very ill and in the hospital with a brain tumor, and we sent this blast of energy, and within 30 minutes, two people in the hospital room said, "My God, the light that showed up," and they wouldn't elaborate beyond that, but that's what they said. Totally, all unsolicited. In fact, you should be well aware that my guest was unaware that I, until just prior to showtime, from a friend knew that his daughter was even ill, so he didn't know any of that was coming, and none of that was set up, or any of the rest of it. He didn't know, and I didn't know until about 10 minutes before the show because I got a call from a friend. So that was an amazing demonstration, in a way, a shock, because it worked yet again, but in a way, not a shock. Now, when you look at world events, under what circumstance would I unleash all of your minds on doing something about world peace or the Middle East? Well, the answer to that question is probably if I saw it really, truly spiraling out of control, then I suppose if you appear to be inevitably headed toward a world war, then trying something of that magnitude becomes absolutely justified. I'm not sure we're at that place yet, and do not read into this that I have made any decision to do that because I have not. But those circumstances would certainly push me into thinking about its use in that area. Leery as I am of it, west of the Rockies, you're on the air. Hello.
 
-[00:32:45] Caller 3 (Lisa):  
-Hi. My name is Lisa. I'm in Salt Lake City, Utah.
+[00:32:44] Caller 3 (Lisa):  
+Hi.
+
+[00:32:45] Art Bell:  
+Hi.
+
+[00:32:46] Caller 3 (Lisa):  
+My name is Lisa. I'm in Salt Lake City, Utah.
 
 [00:32:48] Art Bell:  
 Hello, Lisa.
@@ -194,7 +212,13 @@ Well, I'm not. But how do you know that celibacy, which is, you know, the way th
 Oh, definitely.
 
 [00:33:31] Art Bell:  
-Men too, and the drives on all of the rest of that. I don't think it really changes. Some are successfully able to suppress it and live the life that they avowed, and in some others, right? You know,
+Men too, and the drives on all of the rest of that. I don't think it really changes. Some are successfully able to suppress it and live the life that they avowed, and in some others-
+
+[00:33:45] Caller 3 (Lisa):  
+Right.
+
+[00:33:47] Art Bell:  
+You know-
 
 [00:33:47] Caller 3 (Lisa):  
 But, Art, I don't think the problem is celibacy.
@@ -203,7 +227,7 @@ But, Art, I don't think the problem is celibacy.
 Well, yeah. Well, why?
 
 [00:33:51] Caller 3 (Lisa):  
-The problem is pedophilia.
+I think the problem is pedophilia.
 
 [00:33:54] Art Bell:  
 Well, yeah, but are you sure? Are you sure that a wait a minute now that a deprivation of a sexual anything at all doesn't bring on, you know, as well as those who will go out and seek a heterosexual relationship, other odd things. I mean, celibacy is so unusual that you just can't rule it out as one cause or part of it.
@@ -773,7 +797,13 @@ Okay.
 And this is what it does. I'm looking. What I'm saying is that during the next break, I'll scan it in. I don't know if you want me to send it to you or if you want me to send it to Keith Rowland or not to put on the website, but because I also sent.
 
 [01:14:53] Art Bell:  
-Well, send it to Keith so everybody can see it. Now Keith is in Northern California at the moment, but he always has access to a computer, so. Is it just Keith? Well, send it to webmaster at `artbell.com`.
+Well, send it to Keith so everybody can see it. Now Keith is in Northern California at the moment, but he always has access to a computer, so-
+
+[01:15:01] Sean David Morton:  
+Right. Is it just Keith?
+
+[01:15:02] Art Bell:  
+Well, send it to webmaster at `artbell.com`.
 
 [01:15:05] Sean David Morton:  
 Okay, webmaster at artbell. Okay, you'll have it by the next break, and I'll be able to just put it up there, and you'll be able to see the, you know, because this book goes back a ways, and in essence, what it was saying is that when the book was actually printed, the North Pole specifically was in the Canadian Basin, and electromagnetic North was sorry. The report is actually from the '60s. The book was published in '92. As of 1992, the electromagnetic pole was at Borden, between Borden and Meagan, Canada, near Cape St. Walworth.
@@ -788,10 +818,16 @@ And that there were only at that time there's only about what were they saying a
 It's going to move into Alaska pretty quickly.
 
 [01:15:48] Sean David Morton:  
-Only 688 miles separate the two poles until further research is conducted. Exactly when the break and rapid acceleration of the magnetic pole towards the geographic pole will occur is unknown. So, of interest, Psalm 46: God is our refuge and strength, a very present help in trouble. Therefore, we will not fear, though the earth should change, and though the mountains slip into the heart of the sea, though its waters roar and foam, though the mountains quake at its swelling pride. Psalm 46. So that's just something else I came up with for you here. So all right,
+Only 688 miles separate the two poles until further research is conducted. Exactly when the break and rapid acceleration of the magnetic pole towards the geographic pole will occur is unknown. So, of interest, Psalm 46: God is our refuge and strength, a very present help in trouble. Therefore, we will not fear, though the earth should change, and though the mountains slip into the heart of the sea, though its waters roar and foam, though the mountains quake at its swelling pride. Psalm 46. So that's just something else I came up with for you here. So-
 
-[01:16:21] Art Bell:  
-All right. Anyway, back to Operation Foresight. Right. This is serious stuff.
+[01:16:20] Art Bell:  
+All right. All right. Anyway, back to Operation Foresight.
+
+[01:16:25] Sean David Morton:  
+Right.
+
+[01:16:25] Art Bell:  
+This is serious stuff.
 
 [01:16:26] Sean David Morton:  
 Okay. So here we are. So I'm having dinner with a friend of mine who was a very famous intuitive and healer in New York City, and she puts me on the phone with this colonel that she'd been working with at the Pentagon, just for to make up a name. We'll just call her Colonel Pam as an idea.
@@ -1325,10 +1361,16 @@ How can it crash that much?
 The last two weeks of May.
 
 [01:50:20] Art Bell:  
-How can it go that much further? And now I know, Texas.
+How can it go that much further? And now I know techs are weak, but-
 
 [01:50:23] Sean David Morton:  
-Oh, my God! The bottom line of this equation is the Nasdaq going to 693. That's the worst news.
+Oh, are you kid-
+
+[01:50:24] Art Bell:  
+My God!
+
+[01:50:24] Sean David Morton:  
+The bottom line of this equation is the Nasdaq going to 693. That's the worst news.
 
 [01:50:30] Art Bell:  
 693? 693?
@@ -1607,10 +1649,10 @@ Hold it right there. We'll pick up on it after the break. I'm Art Bell. Good mor
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:31] Art Bell:  
-Boy, there's a lot of breaking news out there. There has apparently been a military coup. The military has taken over in Venezuela. The president is out, and whatever form of government is out, it's now in the military's hands. That's one. Now I'm getting word that there's been, and I would like to authenticate this, another earthquake in Afghanistan, Kabul, Afghanistan. Can anybody confirm that for me, please? And if so, does anybody know what magnitude? Just lots of breaking news, all of it relevant. Seems like, anyway, with what we're discussing, I've got a really good question for Sean in a moment. Okay, once again, here is Sean David Morton. Okay, Sean, a lot of interesting breaking news right now. I have not yet confirmed this earthquake in Kabul. Wait a minute. Yes, I am confirming it with enough. 5.6 to 5.8 just occurred in Afghan. Oman,
+Boy, there's a lot of breaking news out there. There has apparently been a military coup. The military has taken over in Venezuela. The president is out, and whatever form of government is out, it's now in the military's hands. That's one. Now I'm getting word that there's been, and I would like to authenticate this, another earthquake in Afghanistan, Kabul, Afghanistan. Can anybody confirm that for me, please? And if so, does anybody know what magnitude? Just lots of breaking news, all of it relevant. Seems like, anyway, with what we're discussing, I've got a really good question for Sean in a moment. Okay, once again, here is Sean David Morton. Okay, Sean, a lot of interesting breaking news right now. I have not yet confirmed this earthquake in Kabul. Wait a minute. Yes, I am confirming it with enough. 5.6 to 5.8 just occurred in Afghan- Oh my.
 
 [02:16:39] Sean David Morton:  
-East of Kabul, on the Afghan-Pakistan border.
+East of Kabul, on the Afghan-Pakistan border?
 
 [02:16:41] Art Bell:  
 Near Kabul is all I can give you right now. All right. So, you know, we have dropped a lot of interesting bombs on Afghanistan. And my question is, do you think there's any relationship between the war going on there, what we're doing, and the incredible number of earthquakes right there? I mean, I know they're in a fairly hot zone, but-
@@ -1877,10 +1919,10 @@ You got to say where. I mean, you say Phoenix. A lot of people in Phoenix are li
 Anybody? It's actually it's all on the website as to where to go. You can actually call our eight hundred number, the 888-452-7999. But I'm in Phoenix on April 27th. I'll be in New York City at the American Conference Center on May 11th and 12th. I'm teaching phase one and phase two of Spiritual Remote Viewing. I'll be in San Francisco on the 18th of May. On June 7th, I'm going to be in. I'm actually giving a lecture in Salt Lake City, and then I'm doing a seminar on June 8th in Salt Lake City. June 22nd, I'm in Seattle, Washington. I'm actually going to be talking to the Seattle Chat Club up there.
 
 [02:31:16] Art Bell:  
-Boy, you're really traveling a lot. And then
+Boy, you're really traveling a lot.
 
-[02:31:18] Sean David Morton:  
-July 13th, I'm in Boston for an SRV. You ready for this? July 19th. Hey.
+[02:31:17] Sean David Morton:  
+Yeah, and then July 13th, I'm in Boston for an SRV. You ready for this? July 19th. Hey.
 
 [02:31:25] Art Bell:  
 What? What? What? I'm hearing beeps.

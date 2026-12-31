@@ -68,13 +68,25 @@ Well, perhaps if he did it in his own.
 So you're sad that Saddam is toast.
 
 [00:08:24] Caller 2 (Michael):  
-In some way, yes. Because I'm trying to be rational here. I'm not trying to. I know this is going to be a very emotional issue for everybody on all sides.
+In some way.
+
+[00:08:25] Art Bell:  
+Yes?
+
+[00:08:26] Caller 2 (Michael):  
+Because I'm trying to be rational here. I'm not trying to. I know this is going to be a very emotional issue for everybody on all sides.
 
 [00:08:32] Art Bell:  
-You are saying that secretly Saddam was actually interfacing with the aliens, and so
+But I mean, you are saying that secretly Saddam was actually interfacing with the aliens, and so
 
 [00:08:39] Caller 2 (Michael):  
-Semi-secretly, he was semi-public about it.
+Semi-secretly.
+
+[00:08:40] Art Bell:  
+I see.
+
+[00:08:40] Caller 2 (Michael):  
+He was semi-public about it.
 
 [00:08:42] Art Bell:  
 I see.
@@ -1421,7 +1433,13 @@ This was an exercise conducted in the Reagan White House, headed up by Colonel O
 So you're telling me this was not originally for wrong-thinking Americans, politically disagreeable people, to be tossed into.
 
 [01:29:10] Harry Helms:  
-Not originally, but of course you can house a right-thinking or wrong-thinking person, just as easily.
+Not originally, but of course-
+
+[01:29:12] Art Bell:  
+Ah.
+
+[01:29:13] Harry Helms:  
+You can house a right-thinking or wrong-thinking person, just as easily. In-
 
 [01:29:18] Art Bell:  
 Sure.

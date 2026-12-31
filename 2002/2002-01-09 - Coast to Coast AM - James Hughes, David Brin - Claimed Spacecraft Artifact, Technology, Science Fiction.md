@@ -415,10 +415,16 @@ Yes.
 And so I guess you're probably regretting not having done it right on the spot, or were you insulted?
 
 [00:23:55] James Hughes:  
-No, I wanted a certified check, and he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to the bank. You know, right. And the deal should have gone through then.
+No, I wanted a certified check, and he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to the bank, you know.
+
+[00:24:09] Art Bell:  
+Right.
+
+[00:24:09] James Hughes:  
+And the deal should have gone through then. But-
 
 [00:24:14] Art Bell:  
-But boy, I tell you, life will give you ups and downs, huh?
+Boy, I tell you, life will give you ups and downs, huh?
 
 [00:24:17] James Hughes:  
 Yes.
@@ -1051,7 +1057,13 @@ Bottle it.
 Yeah, bottle it.
 
 [00:51:02] David Brin:  
-Yeah, sell it. Give it to everybody so everybody can make these copies.
+Sell it.
+
+[00:51:03] Art Bell:  
+Yeah, I-
+
+[00:51:03] David Brin:  
+Give it to everybody so everybody can make these copies.
 
 [00:51:05] Art Bell:  
 Well, I know that before it existed, you wrote about something like the internet as fiction, and I wonder if you did it then, if you sort of just dropped us into a society where there was this incredible connection between everybody.
@@ -1339,10 +1351,10 @@ Well, there's one school of thought that would say that such a generation of hap
 And I would love to see what percentage of the population actually ascribes to that. I'll bet it's about 0.000001%.
 
 [01:11:32] Art Bell:  
-I think you'd be really surprised. I asked one night on this program if you could have something that would not really, as we understand it, be human, but would be very happy to be doing what it's doing, fulfilled in its life, doing what it's doing, have no other wants or nor needs other than making you happy. We're talking essentially about a biological robot engineered genetically. It could be done. Would you have such? Would you buy and pay for such a being? Well,
+I think you'd be really surprised. I asked one night on this program if you could have something that would not really, as we understand it, be human, but would be very happy to be doing what it's doing, fulfilled in its life, doing what it's doing, have no other wants or nor needs other than making you happy. We're talking essentially about a biological robot engineered genetically. It could be done. Would you have such? Would you buy and pay for such a being? And-
 
 [01:12:04] David Brin:  
-You're talking about a shmoo.
+Well, you're talking about a shmoo.
 
 [01:12:05] Art Bell:  
 And you would be, well, whatever. And you would be surprised how many people, a high percentage, said hell yes.
@@ -2280,10 +2292,10 @@ Hey, how you doing? My name's Ken. I'm calling from Lexington.
 Yes, sir.
 
 [02:11:17] Caller 3 (Ken):  
-And my question to your guest and to you, Art, too, it has to do with Bentwaters. Ah,
+And my question to your guest and to you, Art, too, it has to do with Bentwaters.
 
 [02:11:24] Art Bell:  
-Yes.
+Ah, yes.
 
 [02:11:24] Caller 3 (Ken):  
 It seems that there's a lot of evidence there, as far as radar witnesses, documentation, and a lieutenant colonel who's the deputy commander actually puts out a report. What's the take on that? I mean, what was the Air Force thinking, or why? You know, where's the angle on that? Plus, it's not went anywhere. It seems like it just they popped it up. They put all this stuff up, and then you know nobody's stirred it or you know done anything with it.
@@ -2298,7 +2310,7 @@ Well, actually, you're going to have to inform me about this, Art.
 Oh, my goodness.
 
 [02:12:03] David Brin:  
-Well, it might be that I know it under a different name, but...
+So it might be that I know it under a different name, but let's hear it.
 
 [02:12:05] Art Bell:  
 No, no, no, no. Bentwaters is correct. You know, it would. We really can't take the time right now to lay out the whole Bentwaters affair for him. We just can't do it. But there were people like the Lieutenant Colonel that he spoke of. They had this close encounter in the woods. I mean, with beings and the whole ball of wax and witnesses and the Lieutenant Colonel and all the rest of it. And it's a very famous case. It's a

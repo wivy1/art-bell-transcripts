@@ -1609,19 +1609,19 @@ And they were they came to the conclusion via remote viewing that a meteor was g
 Okay, so in other words, he took something he heard at work, combined it with something that he was, that he came up with in a conversation and more with this lady,
 
 [01:34:44] Matt:  
-Right?
+Right, and-
 
 [01:34:44] Art Bell:  
-Over the internet,
+Over the internet.
 
 [01:34:46] Matt:  
-And he misinterpreted the stress from his divorce and reprojected that into the feelings of the meteor striking.
+And he misinterpreted the stress from his divorce and reprojected that into this feelings of the meteor striking.
 
 [01:34:53] Art Bell:  
 Okay, and that's what you got during that hour.
 
 [01:34:55] Matt:  
-Well, I've got a lot more information, but if you, I mean, I can go over what I have it all written down, so I can go through what I've read.
+Well, I've got a lot more information, but if you, I mean, I can go over what he- I have it all written down, so I can go through what I've written down.
 
 [01:35:01] Art Bell:  
 Well, if you want to hit the high critical points, go ahead.
@@ -2086,7 +2086,7 @@ We got the most bizarre reading in Coral Castle, and I need to talk to some expe
 You mean bizarre GPS readings, location wise or altitude wise, or what?
 
 [01:54:00] Richard C. Hoagland:  
-Both.
+Both. Both.
 
 [01:54:01] Art Bell:  
 Both.
@@ -2098,10 +2098,28 @@ And varying within the castle.
 Really?
 
 [01:54:05] Richard C. Hoagland:  
-And this is consistent with my model of hyperdimensional physics, and what Leedskalnin was doing when he moved. But this is not something that.
+And this is consistent with my model of hyperdimensional physics, and what Leedskalnin was doing when he moved the- But this is not something to trivially-
 
 [01:54:15] Art Bell:  
-Did you take? Excuse me. Did you take the same GPS equipment outside and at some distance from the castle to confirm the anomaly within?
+Did you take? Excuse me. Did you take the same GPS equipment outside
+
+[01:54:21] Richard C. Hoagland:  
+Yeah.
+
+[01:54:21] Art Bell:  
+And at some distance
+
+[01:54:22] Richard C. Hoagland:  
+Of course.
+
+[01:54:22] Art Bell:  
+From the castle
+
+[01:54:23] Richard C. Hoagland:  
+Absolutely.
+
+[01:54:23] Art Bell:  
+To confirm the anomaly within?
 
 [01:54:25] Richard C. Hoagland:  
 You got it.

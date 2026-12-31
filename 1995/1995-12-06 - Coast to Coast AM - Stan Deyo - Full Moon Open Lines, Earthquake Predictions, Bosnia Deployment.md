@@ -2100,7 +2100,7 @@ Just a second. I'm just pulling up today's map.
 Okay. Because that is where we would look for the next action. Would be somewhere in the Indian Ocean, probably.
 
 [02:14:50] Stan Deyo:  
-A heat zone is developing underneath that welling I was telling you about. There's a temperature inversion, a drop just north of there, surrounding that, and a heat inversion going up the other way, starting right where that bubble was, slightly to the left of it. That means that there could be quake activity building there. It's not too serious yet. It's not. It's not a big one. South America, holy cow! Boy, look down the east, southeast coast. That's Argentina. On the right side, the east side of it is lighting up, but I don't see any dark areas, so it may not convert yet. California, Baja California has a white spot indicating a temperature rise off the tip of it, and to the west, about 600 miles, a tight zone. North of that, up to San Francisco, is a cooling, indicating that there is pressure between the two. Probably Los Angeles is where the conversion could take place. Also, another one off Oregon, a hot hotspot building, cooling down. Sorry, that's off Washington. Down at Oregon, it's a hotspot, right on land, and then slightly south and west of that is a cool spot indicator. Might be some minor quakes up there shortly.
+A heat zone is developing underneath that welling I was telling you about. There's a temperature inversion, a drop just north of there, surrounding that, and a heat inversion going up the other way, starting right where that bubble was, slightly to the left of it. That means that there could be quake activity building there. It's not too serious yet. It's not. It's not a big one. South America, holy cow! Boy, look down the east, southeast coast. That's Argentina. On the right side, the east side of it is lighting up, but I don't see any dark areas, so it may not convert yet. California, Baja California has a white spot indicating a temperature rise off the tip of it, and to the west, about 600 miles, a tight zone. North of that, up to San Francisco, is a cooling, indicating that there is pressure between the two. Probably Los Angeles is where the conversion could take place. Also, another one off Oregon, a hotspot building, cooling down. Sorry, that's off Washington. Down at Oregon, it's a hotspot, right on land, and then slightly south and west of that is a cool spot indicating there might be some minor quakes up there shortly.
 
 [02:15:58] Art Bell:  
 Okay, Stan. I know I don't have you for a long time. I would like to ask you how can people see what you're seeing.
@@ -2616,7 +2616,7 @@ That's me.
 All right, and what do you have to say?
 
 [02:37:06] Caller 38:  
-It's this. Actually, what I really think it is, it's this band here in Columbia, the Flying Scully MacAttack. They're just rocking so hard. They're blasting everyone all over the world with their sound.
+It's this. Actually, what I really think it is, it's this band here in Columbia, the Flying Scully MacAttack. They're just rocking so hard. They're blasting everyone all over the world with their sounds.
 
 [02:37:18] Art Bell:  
 All right, sir. Thank you. That was a sneaky little plug. Wildcard line, you're on the air.

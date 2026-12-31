@@ -596,7 +596,7 @@ I have a little dedication for you. I've been trying to get through to you for o
 Oh my!
 
 [01:02:15] Caller 9:  
-Every night, and I'm an insomniac, all because of you. Excuse my rhythm. I've decided to beat to Art Bell, the man from Po Rum. He's a treat. I indulge myself from Po Rum, Po Rose, Rum. I lay awake at night just to hear others dump their opinions and concerns to Art Bell and Po Rum.
+Every night, and I'm an insomniac, all because of you. Excuse my rhythm. I've decided to speak to Art Bell, the man from Pahrump. He's a treat. I indulge myself from Pahrump, pa-ro-rump. I lay awake at night just to hear others dump their opinions and concerns to Art Bell and Pahrump.
 
 [01:02:49] Art Bell:  
 Oh, okay. Stop. Stop there. I, I, you'll, I very much appreciate that. But generally, we don't do poems or singing.
@@ -2092,10 +2092,10 @@ From Bakersfield. My name is Rafael.
 KZR. All right.
 
 [02:00:39] Caller 22 (Rafael):  
-Yep. The thing is that never, never, none of the people that discussed about the effects. I mean, for instance, if in a couple of homosexuals, if one dies, the other one gets nothing, no rights. Or if one goes to the hospital, the other one doesn't have any right to visit, things like that. They never touch that. They only went for the thing about God or things like that. To start with, marriage is not a religious thing. Marriage has been with men forever. Communists to get married, Chinese to get married, and they're not Christian. Well,
+Yep. The thing is that never, never, none of the people that discussed about the effects. I mean, for instance, if in a couple of homosexuals, if one dies, the other one gets nothing, no rights. Or if one goes to the hospital, the other one doesn't have any right to visit, things like that. They never touch that. They only went for the thing about God or things like that. To start with, marriage is not a religious thing. Marriage has been with men forever. Communists do get married, Chinese do get married, and they're not Christian.
 
 [02:01:24] Art Bell:  
-What about the fax that I just had that said a lot of primitive, relatively primitive, pre-technological cultures have been discovered that have extended families, multiple people involved in what appears to be a marriage, and their family values are fine.
+Well, what about the fax that I just had that said a lot of primitive, relatively primitive, pre-technological cultures have been discovered that have extended families, multiple people involved in what appears to be a marriage, and their family values are fine.
 
 [02:01:40] Caller 22 (Rafael):  
 Right, also that. But for instance, even the Aborigines in Australia, very primitive society, have marriage.

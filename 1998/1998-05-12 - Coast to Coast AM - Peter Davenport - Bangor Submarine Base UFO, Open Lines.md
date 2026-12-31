@@ -1058,13 +1058,19 @@ Okay. Anytime. Uh-huh. Oh, Sandy.
 Rich, eh?
 
 [01:16:45] Art Bell:  
-If I, I'll tell you, and then what follows. In other words, what you've got on there is you've got yeah. What
+If I, I'll tell you, and then what follows. In other words, what you've got on there is you've got-
 
 [01:16:49] Caller 6 (Sandy):  
-Conductor is my daughter's voice?
+What- yeah, what comes after is my daughter's voice.
 
 [01:16:51] Art Bell:  
-I understand. I heard that. But there's the leader is what you're talking about. There's nothing on the leader.
+I understand. I heard that. But-
+
+[01:16:53] Caller 6 (Sandy):  
+Yes.
+
+[01:16:53] Art Bell:  
+I- there's the leader is what you're talking about. There's nothing on the leader.
 
 [01:16:57] Caller 6 (Sandy):  
 Yeah.
@@ -2741,16 +2747,16 @@ Mostly fish and junk.
 Fish and junk food.
 
 [02:35:16] Caller 27:  
-Well, not junk food. All right.
+Well, not junk food, just-
 
 [02:35:21] Art Bell:  
-Well, thanks for the guilt.
+All right. Well, thanks for the guilt.
 
 [02:35:23] Caller 27:  
-Yeah.
+Yeah. Bye-bye.
 
 [02:35:23] Art Bell:  
-Bye. I'll see you later. Wildcard line, you're on the air. Hello.
+I'll see you later. Wildcard line, you're on the air. Hello.
 
 [02:35:30] Caller 28:  
 Hello, Mr. Bell.

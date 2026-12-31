@@ -793,7 +793,13 @@ To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first-time ca
 It is my guest Sir Charles Shults III. This is interesting. Kim writes from Manhattan, Kansas. It is wrong to extrapolate that life on Mars implies abundant life everywhere. It could be that we're just in a unique center of life in the universe, and life can be found only near Earth. So there you have it. If even if there is life on Mars, there are a lot of people who are going to think that the Earth is the center of everything, and the only reason it's found on Mars is because it's here on Earth. I think it's very important you know who you're listening to. Sir Charles Shults worked at Martin Marietta Aerospace for 10 years, and he did a lot of weapons systems research, computer-based automated test equipment, wrote nuclear EMP test software for the Pershing II missile system. Worked on the Patriot, the Copperhead tank killer, advanced tank attack helicopter systems. Charles has performed research under grant on nuclear fusion. He was knighted, received a long-term grant for his present research on robotics and artificial intelligence. He's written many technical publications and magazine articles on space, astronomy, the atmosphere, and space resource development. I mean, this is a man of a lot of accomplishments, and so I wonder how you get from that, Sir Charles, to the kind of work you've done here on whatever this big secret is.
 
 [01:29:14] Charles Shults III:  
-Research in robotics and trying to build simulators, and researching the things that NASA is doing, so that the robotics and simulation can be as realistic as possible. And in the course of analyzing the data and making these discoveries,
+Research in robotics and trying to build simulators, and researching the things that NASA is doing, so that the robotics and simulation can be as realistic as possible.
+
+[01:29:22] Art Bell:  
+Mm.
+
+[01:29:22] Charles Shults III:  
+And in the course of analyzing the data and making these discoveries,
 
 [01:29:25] Art Bell:  
 You found this stuff
@@ -972,11 +978,14 @@ So that in itself shows that it's worth investing in the effort. And once it get
 [01:40:56] Art Bell:  
 There was a book called Sunstroke in which such a device was sent into space, and of course, inevitably the failsafes went bad. It wandered and began frying people on the Earth as it wandered. Any legitimate concerns in that area, or would everything be okay?
 
-[01:41:14] Art Bell:  
+[01:41:14] Charles Shults III:  
 Well, we all love a good disaster flick.
 
+[01:41:17] Art Bell:  
+That's right.
+
 [01:41:17] Charles Shults III:  
-That's right. Actually, the chance of that can be reduced to near zero by making your receiver on the ground half of your circuit. That way, it will only work when it's aimed at the receiver. And so, there's a solution to that problem right at the outset.
+But actually, the chance of that can be reduced to near zero by making your receiver on the ground half of your circuit. That way, it will only work when it's aimed at the receiver. And so, there's a solution to that problem right at the outset.
 
 [01:41:32] Art Bell:  
 So you're really thinking nothing could go wrong.
@@ -1051,10 +1060,10 @@ All right, hold it right there. This is a lot to contemplate. Why do you think w
 Good morning. I'm Art Bell. My guest is Sir Charles Shults, and we've got in a moment. I'm going to try. We've got news on Anne Strieber. I think I'm going to be able to get Whitley on the phone here in a moment, and it's more serious than we first thought. So stay right where you are, and let me see what I can do. I'm going to ask Sir Charles to be patient with us for a moment. At the top of the program tonight, I told you that Whitley Strieber was to be with us, but he was not because his wife Anne collapsed. I mean, I called him, and that's all I heard was, "Art, I can't go on the air. My wife Anne has collapsed," and that was it. The connection broke. We had word from Richard Strieber, his brother, that Anne is stable and possibly had had a diabetic reaction of some sort. Well, that was very early information. Now, a couple of hours, I guess, have passed. A little better than a couple of hours, actually, and I believe that we have Whitley Strieber on the phone. So let's find out what's going on. Here is my co-author and my very good friend, Whitley Strieber. Hey, Whit.
 
 [01:49:41] Whitley Strieber:  
-Hey, Art. All right.
+Hey, Art. How are you?
 
 [01:49:42] Art Bell:  
-What really happened?
+All right. What really happened?
 
 [01:49:44] Whitley Strieber:  
 What has happened is this: Anne had very suddenly and absolutely, with no warning and no symptoms whatsoever, a severe stroke tonight.
@@ -1311,8 +1320,14 @@ Really?
 [02:04:02] Charles Shults III:  
 I built a small scale model that could refine iron from red earth using nothing but sunlight and hydrogen gas, and the thing is small and light enough you can pick it up and carry it around.
 
-[02:04:15] Art Bell:  
-So yes, tell me more about that. What?
+[02:04:16] Art Bell:  
+Um-
+
+[02:04:16] Charles Shults III:  
+So-
+
+[02:04:16] Art Bell:  
+Yes, tell me more about that. What-
 
 [02:04:18] Charles Shults III:  
 In fact, what I will do is post a number of images on my site. I've got some information on that and some of the experiments that I've done. I'm going to post that on my site so everyone can have a look at that, and it's very easy duplicate.
@@ -1470,10 +1485,10 @@ So one would think that people capable of that sort of technology would absolute
 [02:17:06] Charles Shults III:  
 Yes, they would.
 
-[02:17:09] Charles Shults III:  
-But they're not doing it.
+[02:17:10] Art Bell:  
+But they're not doing it!
 
-[02:17:10] Charles Shults III:  
+[02:17:13] Charles Shults III:  
 And that's one of the most frustrating things about the whole issue.
 
 [02:17:14] Art Bell:  
@@ -1486,13 +1501,13 @@ Thank you. This is George in Austin, 590 KLBJ.
 Hi, George.
 
 [02:17:24] Caller 10 (George):  
-Yeah, I had a question about wind and technologies using like large progressive surfaces to harvest wind over large geographic areas that would be pinnacleized, I guess, into turbines. And the statistics I've seen on those are quite rivaled out of like hydroelectric.
+Yeah, I had a question about wind and technologies using like large progressive surfaces to harvest wind over large geographic areas that would be pinnacleized, I guess, into turbines. And the statistics I've seen on those, uh, quite rival that of, like, hydroelectric.
 
-[02:17:42] Charles Shults III:  
+[02:17:44] Charles Shults III:  
 Okay, so what is your question?
 
-[02:17:44] Caller 10 (George):  
-Would you have you heard anything about this type of technology or anyone that is building scales to test it?
+[02:17:46] Caller 10 (George):  
+What do you- Have you heard anything about this type of technology or anyone that is building scales to test it?
 
 [02:17:52] Charles Shults III:  
 I know that they have a number of large scale wind farms and turbines, and I know they also have a number of test pilot situations for solar in the deserts that use turbines as generators. The wind farms seem to do well in certain areas and not very well in others, and a lot of them economically have been on a losing basis. If you lose the government subsidies that keep them running, they tend to go out of business rather rapidly. As far as doing the same thing with a solar collector in a desert, that can be done on a short-term basis. The only problem is storing the power. It has to be used now because there really aren't very good storage methods for it.
@@ -1579,16 +1594,16 @@ And part of it is probably due to the space charge that is carried in the atmosp
 Could be.
 
 [02:24:42] Charles Shults III:  
-And so it may be operating in a resonating mode. Now, as to what you could do with it, try putting a small light bulb across the thing and see if it operates. It. It'll probably.
-
-[02:24:51] Art Bell:  
-It does.
-
-[02:24:52] Charles Shults III:  
-It just.
+And so it may be operating in a resonating mode. Now, as to what you could do with it, try putting a small light bulb across the thing and see if it operates it. It'll probably-
 
 [02:24:53] Art Bell:  
-It does more than it actually does more than operate it. The first few I tried, it just blew.
+It does.
+
+[02:24:54] Charles Shults III:  
+It just- What, glow dimly?
+
+[02:24:55] Art Bell:  
+It does more than- It actually does more than operate it. The first few I tried, it just blew.
 
 [02:24:59] Charles Shults III:  
 Right. If you had a higher voltage bulb, or a couple of dropping resistors, or let's say three bulbs in series.

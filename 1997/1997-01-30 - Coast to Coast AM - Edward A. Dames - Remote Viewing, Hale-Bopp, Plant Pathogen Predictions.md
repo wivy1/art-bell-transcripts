@@ -616,7 +616,7 @@ Well, either one or both would be very important, certainly to the Kramers to kn
 We'll take that one first.
 
 [00:57:18] Art Bell:  
-And and to remote viewing, and I would think you had to have some self-interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.
+And and to remote viewing, and I would think you ought to have some self-interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.
 
 [00:57:35] Ed Dames:  
 Well, I think that the damage. I don't know what good it would do to expose someone who's already gotten away with what they got away with, but they certainly exposed the lack of prescience and foresight at the Farsight Institute. And but nevertheless, we'll do that for you, Art.
@@ -1192,7 +1192,7 @@ I just want to just in a generic sense just go back on this Hale-Bopp thing agai
 All right.
 
 [01:47:13] Ed Dames:  
-I want to- Comets, they're not connected historically, and in the collective human psyche with ETs or UFOs, but with the heavens or heaven. Large comets have always been historically harbingers of things to come and great change, especially in China. This one is coming with succor or relief for the Earth. We're very anthropocentric. We're not taking care of our own mother. The molecules that make up our bodies are coming are coming from that soil that we're standing on. So we're like cells that became cancerous. It's not that we're not supposed to be here. We're destroying our parent body. Essentially, we have abnormally proliferated, and we've outrun Earth's inability to cope with it with its problems. And the doctor has to be called in for assistance. And help is on its way. So, as a pat statement, I you know I wanted to remind you of that.
+I want to- Comets, they're not connected historically, and in the collective human psyche with ETs or UFOs, but with the heavens or heaven. Large comets have always been historically harbingers of things to come and great change, especially in China. This one is coming with succor or relief for the Earth. We're very anthropocentric. We're not taking care of our own mother. The molecules that make up our bodies are coming are coming from that soil that we're standing on. So we're like cells that became cancerous. It's not that we're not supposed to be here. We're destroying our parent body. Essentially, we have abnormally proliferated, and we've outrun Earth's innate ability to cope with it with its problems. And the doctor has to be called in for assistance. And help is on its way. So, as a pat statement, I you know I wanted to remind you of that.
 
 [01:48:06] Art Bell:  
 When did you find this?

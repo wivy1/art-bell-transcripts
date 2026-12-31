@@ -931,7 +931,7 @@ That's correct because the government's not doing anything to stop it. Even the 
 How many cases in Europe of mad cow human variety? That's where I want to go now. Have they thus far had confirmed?
 
 [01:08:30] Lorraine Day:  
-Well, they only admit to about 84 to 90 cases, but they know that that have died. All right, but they know of many more that are infected. But I can tell you this: they're not. They never report those things. Over at a major hospital, not far from where I live, the University Medical Center, when they had a lot of Gulf War victims in there, they were only reporting. Apparently, according to somebody on the inside, they were only reporting about 10% of those as Gulf War syndrome when they died.
+Oh, well, they only admit to about 84 to 90 cases, but they know that that have died. All right, but they know of many more that are infected. But I can tell you this: they're not. They never report those things. Over at a major hospital, not far from where I live, the University Medical Center, when they had a lot of Gulf War victims in there, they were only reporting. Apparently, according to somebody on the inside, they were only reporting about 10% of those as Gulf War syndrome when they died.
 
 [01:09:06] Art Bell:  
 I know.
@@ -970,7 +970,7 @@ So even animals then that are naturally meant to eat beef, predators.
 Yeah.
 
 [01:10:23] Art Bell:  
-Can.
+Can g-
 
 [01:10:24] Lorraine Day:  
 If they eat infected meat, yes, they can. Right, but again, you have to go back to where it started. It started in animals that were being fed other animals when the animals are supposed to be vegetarians. You just can't do it. See again what the factory farmers have done is they have violated a natural law, which is you cannot make vegetarian animals into meat eaters and have them stay healthy.
@@ -2511,10 +2511,16 @@ Yes, stool. So it was intestine. So I went in and had a bunch of tests done, the
 Well, I'm not a doctor, but I don't think you should get blood in your stool from beer.
 
 [02:36:06] Lorraine Day:  
-No, well that's not that's very an ulcer.
+No, well, that's not- that's very unusual.
+
+[02:36:08] Caller 15 (Missing Learjet Tim):  
+Well, unless it's an ulcer.
+
+[02:36:10] Lorraine Day:  
+What?
 
 [02:36:10] Caller 15 (Missing Learjet Tim):  
-Like the alcohol, maybe the alcohol in the beer is triggering an ulcer.
+Like the alcohol, maybe the alcohol in the beer is triggering an ulcer, or maybe not.
 
 [02:36:14] Lorraine Day:  
 Well, but if you had an ulcer, let me tell you, if you have an ulcer in your stomach, the alcohol can dehydrate you and help cause an ulcer in your stomach. But you don't have bright red blood in your stool. What you will have is like black tarry stools because by the time the blood gets to the end of your intestine, it will turn dark, and so it won't be bright red. Bright red blood, if you have bright red blood in your stool, that's something that's lower down, and so if you're having some problem lower down in your intestine, that's triggered by the alcohol. That's a very unusual thing. But if you have found that that happens each time, then of course the logical thing to do would be stop drinking the beer.

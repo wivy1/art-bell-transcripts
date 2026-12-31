@@ -385,7 +385,7 @@ Oh,
 I think I'd say something. Well, I don't know a lot about it, but then, but then let's talk about that. That. And I think it would be just a pitch and switch kind of operation from George very, very slick. He doesn't need to be pinned down because he's already got all the money in the world and all the support of his party in the world. So he's not going to feel the pressure to be pinned down like someone who's struggling to get the nomination, like McCain or others. So it's going to be much harder to pin down the big boys.
 
 [00:44:32] Stephen Bassett:  
-I think it's also important to note that many of the debates, particularly at the state, house, and senate level, are in fact more like town hall meetings. And people in the audience are asking questions and can get command of the microphone. There will actually be some town hall meetings with respect to the presidential and vice presidential debates. So it's not as if the media is always in between the audience and the candidates. There will be plenty of opportunities to ask these questions if people are willing to do it. And the point is, I think Arnold is fair to say that if a candidate was up on the stage with Al Gore and Bill Bradley with a stated, open position on the UFO ET question, you know that some of the media, even if we're talking about a media debate, are going to ask her about that issue. And if she is asked, that means the other candidates must respond as well.
+I think it's also important to note that many of the debates, particularly at the state, house, and senate level, are in fact more like town hall meetings. And people in the audience are asking questions and can get command of the microphone. There will actually be some town hall meetings with respect to the presidential and vice presidential debates. So it's not as if the media is always in between the audience and the candidates. There will be plenty of opportunities to ask these questions if people are willing to do it. And the point is, I think, Art, it's fair to say that if a candidate was up on the stage with Al Gore and Bill Bradley with a stated, open position on the UFO ET question, you know that some of the media, even if we're talking about a media debate, are going to ask her about that issue. And if she is asked, that means the other candidates must respond as well.
 
 [00:45:22] Heather Anne Harder:  
 Correct, and especially the listening audiences here in New Hampshire, because I think New Hampshire has the most contact with candidates up front. You have town hall meetings, you have high school gatherings where there is nothing between you and the candidate, and this is a place where you can really pin people down to hear how they feel about issues, even if they don't like it.
@@ -735,10 +735,10 @@ By the way, Steve, you've missed only one. We only have nine questions. We need 
 Oh, there's going to be more. This list will probably expand to 30 or 40 questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
 
 [01:20:38] Richard C. Hoagland:  
-He was a real member of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
+He was a real member of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question.
 
-[01:20:49] Stephen Bassett:  
-All the time. Now, but let's not forget that there's still plenty going on in the UFO movement that will generate new questions. And one of those things, obviously, is Peter has been continuing lawsuits, and it's been a while. I wonder if you could give us an update of where the current lawsuits are, and if you've got any ideas for any immediate new ones.
+[01:20:48] Stephen Bassett:  
+Sure. It's done all the time. Now, but let's not forget that there's still plenty going on in the UFO movement that will generate new questions. And one of those things, obviously, is Peter has been continuing lawsuits, and it's been a while. I wonder if you could give us an update of where the current lawsuits are, and if you've got any ideas for any immediate new ones.
 
 [01:21:07] Art Bell:  
 Right.
@@ -1480,10 +1480,10 @@ Sure. Tricky kind of scenario. But here's my problem with it. Okay. If that's wh
 Well, remember, you're talking about they as if there's only options in this pie. There are warring camps. There's most of everybody, which are the quote good guys, the ones that still believe in the NASA Charter. Then there's a tiny group, maybe just two or three people, who know something more interesting, and they're the ones who can dictate things to happen. And the good guys don't even know that it's happened because they're not in the loop.
 
 [02:05:49] Art Bell:  
-So then, what you're really telling the bomb is then that a private group has found something that NASA didn't want found. Is that well about right?
+So then, what you're really telling the bomb is then that a private group has found something that NASA didn't want found. Is that about right?
 
-[02:05:58] Richard C. Hoagland:  
-That the secret group in NASA didn't want found.
+[02:05:57] Richard C. Hoagland:  
+Well, the- that the secret group in NASA didn't want found.
 
 [02:06:00] Art Bell:  
 Yeah, exactly.

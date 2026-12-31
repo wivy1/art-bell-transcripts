@@ -1973,10 +1973,16 @@ Okay, well, in some ways, I don't see how the belief in a rapture and check this
 Okay. First of all, the rapture does not say that people are killing themselves. The rapture says that God comes to take them away.
 
 [02:24:58] Art Bell:  
-That's true. Although although the end effect is roughly the same physically,
+That's true.
+
+[02:24:59] John Milor:  
+So-
+
+[02:24:59] Art Bell:  
+Although the end effect is roughly the same physically.
 
 [02:25:03] John Milor:  
-with the exception that committing suicide is starkly against Scripture.
+With the exception that committing suicide is starkly against Scripture.
 
 [02:25:08] Art Bell:  
 That's true.

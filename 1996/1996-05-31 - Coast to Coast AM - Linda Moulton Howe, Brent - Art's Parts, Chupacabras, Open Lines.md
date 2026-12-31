@@ -553,10 +553,10 @@ All right, Brent, are you there?
 Yes. Good evening.
 
 [01:02:52] Art Bell:  
-Good evening. Hi,
+Good evening.
 
 [01:02:53] Linda Moulton Howe:  
-Brent.
+Hello, Brent.
 
 [01:02:54] Brent:  
 Hi.
@@ -672,7 +672,10 @@ The other thing I looked at was the materials that were reported on the outside 
 Right.
 
 [01:11:07] Brent:  
-And they're kind of commonplace, but they serve very well as an ablative shield. very inexpensive unit, the way it's been described, and it's kind of curious how it's put together. It is curious.
+And they're kind of commonplace, but they serve very well as an ablative shield. very inexpensive unit, the way it's been described, and it's kind of curious how it's put together.
+
+[01:11:23] Art Bell:  
+It is curious.
 
 [01:11:24] Brent:  
 Yes, yes.
@@ -861,7 +864,7 @@ Good morning.
 Hi.
 
 [01:25:00] Caller 2 (Reggie):  
-My name is Reggie. I'm calling from Vallejo about- I'm calling concerning the dating of the aluminum pieces that you have. The possibility, well, I'm thinking of in pre-Columbian art, forgeries are identified by taking the cross section and measuring the thickness of a patina, which is the effect of the environment on the material. So if you're electron microc microc
+My name is Reggie. I'm calling from Vallejo about- I'm calling concerning the dating of the aluminum pieces that you have. The possibility, well, I'm thinking of in pre-Columbian art, forgeries are identified by taking the cross section and measuring the thickness of a patina, which is the effect of the environment on the material. So if your electron microc- microcs-
 
 [01:25:33] Art Bell:  
 Micropsky, I can't say it either.
@@ -1035,7 +1038,13 @@ This is the Kansas Corn-servative, Art.
 Yes, sir.
 
 [01:34:46] Caller 6 (Kansas Corn-servative):  
-Linda. Yeah. Would it be possible to take some aluminum and put it in a centrifuge and spin it up to about 100 gs and melt it down at that 100 g and see what kind of a density we could get out of it?
+Linda?
+
+[01:34:47] Linda Moulton Howe:  
+Yeah.
+
+[01:34:47] Caller 6 (Kansas Corn-servative):  
+Would it be possible to take some aluminum and put it in a centrifuge and spin it up to about 100 gs and melt it down at that 100 g and see what kind of a density we could get out of it?
 
 [01:34:59] Linda Moulton Howe:  
 Well, that would certainly be an interesting experiment to do. Do you know anyone who's done that?
@@ -1097,8 +1106,11 @@ It is true.
 [01:37:00] Caller 7:  
 So any other advanced civilization would presumably be further down the road than us.
 
+[01:37:04] Linda Moulton Howe:  
+Mm-hmm.
+
 [01:37:05] Art Bell:  
-So again, your guess is that it is of elsewhere,
+So again, your guess, sir, is that it is of elsewhere?
 
 [01:37:10] Caller 7:  
 Obviously.
@@ -1134,7 +1146,13 @@ And to follow up,
 No kidding.
 
 [01:39:24] Caller 9:  
-He is the renowned for the Roswell investigations. He's talked to everybody there, and I'm having him up here in Great Falls for a lecture. And I've talked to the man extensively. It just seems like he'd be your best bet to try and coalesce who this mystery man might be.
+He is the renowned for the Roswell investigations. He's talked to everybody there, and I'm having him up here in Great Falls for a lecture.
+
+[01:39:36] Linda Moulton Howe:  
+Mm-hmm.
+
+[01:39:37] Caller 9:  
+And I've talked to the man extensively. It just seems like he'd be your best bet to try and collate who this mystery man might be.
 
 [01:39:46] Linda Moulton Howe:  
 If we-
@@ -1254,7 +1272,7 @@ And-
 I asked that is because one eighty six is like 186,000 miles per second, like the speed of light, the speed of sound, and it's like pi.
 
 [01:46:52] Linda Moulton Howe:  
-But there is no number in my report that is 1.86. That's what-
+But there is no number in my report that is 1.86. That's what I'm say-
 
 [01:46:56] Caller 11 (Bob):  
 Okay, I thought I heard you say that.
@@ -2344,7 +2362,13 @@ Jeanne Tripplehorn has my attention lately. Did you see her in Waterworld?
 I haven't seen Waterworld.
 
 [02:53:23] Art Bell:  
-Oh, really? Gonna have to. I'm bucking popular criticism of it and saying I really liked Waterworld.
+Oh, really?
+
+[02:53:24] Caller 32 (Matt):  
+Gonna have to-
+
+[02:53:25] Art Bell:  
+I'm bucking popular criticism of it and saying I really liked Waterworld, and-
 
 [02:53:32] Caller 32 (Matt):  
 I'm gonna have to check that one out now.
@@ -2421,8 +2445,11 @@ Hello.
 [02:56:01] Caller 34 (Mark):  
 How are you doing this morning?
 
+[02:56:02] Art Bell:  
+Fine.
+
 [02:56:03] Caller 34 (Mark):  
-Fine. I've been listening to the Roswell discussions.
+I've been listening to the Roswell discussions.
 
 [02:56:06] Art Bell:  
 Yes, sir.
@@ -2887,13 +2914,13 @@ I think I got what your chupacabra is.
 You must have a chupacabra telephone.
 
 [03:18:01] Caller 45 (James):  
-Well, it's a it's a
+Well, it's a wolv-
 
 [03:18:03] Art Bell:  
 Sounds like all the blood's been sucked out of it.
 
 [03:18:06] Caller 45 (James):  
-Hello, Wolverine-like reptile. It's a bird chaser.
+Hello? It's a wolverine-like reptile. It's a bird chaser.
 
 [03:18:10] Art Bell:  
 All right, thank you. It's horrible phone. I can't even understand you. West of the Rockies, you're on the air. Hello.

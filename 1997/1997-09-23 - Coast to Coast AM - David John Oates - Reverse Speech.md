@@ -320,7 +320,7 @@ And again.
 Money get our funds. I shall be rewarded.
 
 [00:14:50] David John Oates:  
-Can you hear that one?
+Can you hear that one okay?
 
 [00:14:51] Art Bell:  
 I hear it, but it's not clear.
@@ -2085,7 +2085,7 @@ Yeah. Be honest, and that just speaks for itself. Another. They're going to do a
 David, are you sure you're not just being kind to me? I have yet to hear the first incongruent reversal on me.
 
 [01:28:32] David John Oates:  
-Honestly, I really didn't find them. I really did not find incongruent reversals on you.
+Honestly, Art, I really didn't find them. I really did not find incongruent reversals on you.
 
 [01:28:38] Art Bell:  
 I'm not that good, David.

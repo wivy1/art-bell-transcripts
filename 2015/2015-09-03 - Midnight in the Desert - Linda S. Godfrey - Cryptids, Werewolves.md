@@ -512,7 +512,13 @@ You remember 9/11, of course, right?
 Mm-hmm. Oh, yes, yes.
 
 [01:00:03] Art Bell:  
-Okay. Everybody does.
+Okay.
+
+[01:00:04] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:00:04] Art Bell:  
+Everybody does.
 
 [01:00:06] Linda S. Godfrey:  
 Yep. Sadly.
@@ -1463,10 +1469,16 @@ That's all right. Just get good and close to whatever your device is.
 Okay, it's this tablet here.
 
 [01:59:34] Art Bell:  
-Okay, well, you find the little hole in the tablet and you're talking to that.
+Okay, well, you find-
+
+[01:59:36] Caller 9 (Nathan):  
+Okay.
+
+[01:59:36] Art Bell:  
+The little hole in the tablet and you talk into that.
 
 [01:59:38] Caller 9 (Nathan):  
-Sorry, sorry. Is that better?
+Oh, I'm sorry, sorry. I- Is that better?
 
 [01:59:39] Art Bell:  
 Much better, yes.

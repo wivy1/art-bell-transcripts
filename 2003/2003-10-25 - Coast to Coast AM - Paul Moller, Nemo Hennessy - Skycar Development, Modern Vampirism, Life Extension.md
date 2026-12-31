@@ -602,7 +602,13 @@ And yet it's still after they solved the initial seal problems, was a very relia
 Do you think that the seals seal problems that the early Wankel had were the reason? Was that the reason that it didn't take off in commercial development as it should have?
 
 [00:59:09] Paul Moller:  
-Well, it was that, and it was also not very good manage sports car. You may not have noticed that because you maybe weren't paying attention to it, but it did get about 20, 25% less mileage, which was significant to a lot of people, particularly in the '70s when it was introduced. Of course, it was a very bad timing in the middle of the '70s, coming out with an engine that was getting 25% pure, you know, poor mileage, was a really downside because people were standing in line to get gasoline. That's different today. We don't pay as much attention to gasoline, and also the mileage is very much increased. So I think the RX-8 is going to be a real big winner, and I think it's great. It's coming along right at this time to provide credibility for the engine.
+Well, it was that, and it was also not very good mileage. The sports car- You may not have noticed that because you maybe weren't paying attention to it, but it did get about 20, 25% less mileage.
+
+[00:59:22] Art Bell:  
+Right.
+
+[00:59:22] Paul Moller:  
+Which was significant to a lot of people, particularly in the '70s when it was introduced. Of course, it was a very bad timing in the middle of the '70s, coming out with an engine that was getting 25% pure, you know, poor mileage, was a really downside because people were standing in line to get gasoline. That's different today. We don't pay as much attention to gasoline, and also the mileage is very much increased. So I think the RX-8 is going to be a real big winner, and I think it's great. It's coming along right at this time to provide credibility for the engine.
 
 [00:59:55] Art Bell:  
 Good, because I'm sure commercial development of that engine is got to be a good thing for you, one way or the other, right?
@@ -698,13 +704,19 @@ So it's the average person out there who's the guy that supports us and we need 
 Well, there was a day that maybe a broker told me this or something that you could have invested $500 in Sony, and of course you and all your relatives, for as long as you can see down the timeline, would be rich and comfortable. So maybe the Skycar is something like that. Who knows?
 
 [01:09:18] Paul Moller:  
-Yeah, you can say that. I can't. Oh, I'm nothing.
+Yeah, you can say that. I can't.
 
-[01:09:22] Art Bell:  
-Well, I just comments
+[01:09:20] Art Bell:  
+Oh!
 
-[01:09:23] Paul Moller:  
-In favor of it.
+[01:09:21] Paul Moller:  
+I'm not allowed-
+
+[01:09:21] Art Bell:  
+Well, I just-
+
+[01:09:22] Paul Moller:  
+To make comments in favor of it.
 
 [01:09:23] Art Bell:  
 Well, that's right. You own the company, I guess, huh?
@@ -1205,7 +1217,13 @@ Absolutely.
 Oh, you do. You do with cancellation?
 
 [01:46:00] Paul Moller:  
-Absolutely. When I knock the noise out, I knock all of the acoustical energy out. It's like you know, if you're throwing a rock at me, I throw a rock back at you and hit in the center, and that's the energy is gone, and that's the energy that would hurt your ears.
+Absolutely. When I knock the noise out, I knock all of the acoustical energy out. It's like you know, if you're throwing a rock at me, I throw a rock back at you-
+
+[01:46:07] Art Bell:  
+Oh.
+
+[01:46:08] Paul Moller:  
+And it hits dead in the center, and that's the energy is gone, and that's the energy that would hurt your ears.
 
 [01:46:12] Art Bell:  
 No kidding.
@@ -1910,16 +1928,22 @@ Yes.
 Okay. What it amounts to is that once you learn the trick of being able to be out of body, then there is the possibility of taking a body when it is no longer being occupied. If you follow me.
 
 [02:24:33] Art Bell:  
-Oh, I-
+Oh, I do.
 
 [02:24:35] Nemo Hennessy:  
 So fundamentally, the people who we view as being the successful ones-
 
 [02:24:40] Art Bell:  
-No, no, no. You know, let me just slide something in here. I've talked to a lot of out of body type people, you know, who actually teach out of body, right?
+No, no, no. You know, let me just slide something in here.
+
+[02:24:43] Nemo Hennessy:  
+Sure.
+
+[02:24:43] Art Bell:  
+I've talked to a lot of out of body type people, you know, who actually teach out of body, right?
 
 [02:24:47] Nemo Hennessy:  
-Yeah.
+Yes.
 
 [02:24:48] Art Bell:  
 And one of the things that they say, and maybe you would want to challenge this, is that when you're out of body, there is zero possibility, no possibility, that some other entity or form could take your body whilst you're away. They say it's impossible. Now it sounds to me like you're saying, oh, but it is possible.

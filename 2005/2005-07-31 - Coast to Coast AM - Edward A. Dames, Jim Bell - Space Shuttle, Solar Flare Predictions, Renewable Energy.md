@@ -162,7 +162,7 @@ It could indeed make it back, but the what I'm saying is this: on this, these el
 I know, I see them.
 
 [00:22:23] Edward A. Dames:  
-Point exactly to
+That point exactly to
 
 [00:22:25] Art Bell:  
 Right.
@@ -171,7 +171,19 @@ Right.
 This harbinger event.
 
 [00:22:27] Art Bell:  
-I know that much acknowledged, though. Yeah, Ed, is it possible? Is it possible? Even though it seems, I grant you, unlikely given what's already happened, but is how possible is it that it could be wrong?
+I know. That much acknowledged, though-
+
+[00:22:29] Edward A. Dames:  
+Yeah.
+
+[00:22:29] Art Bell:  
+Ed-
+
+[00:22:30] Edward A. Dames:  
+And-
+
+[00:22:30] Art Bell:  
+Is it possible? Is it possible? Even though it seems, I grant you, unlikely given what's already happened, but is how possible is it that it could be wrong?
 
 [00:22:43] Edward A. Dames:  
 I would put probably an 80% to 85% likelihood, based upon my own 21 years of experience in error rates, I'd say there's a maximum of 15% that it would be wrong. Max.
@@ -324,10 +336,10 @@ Yep. In terms of human potential, there's a lot of force to use, but we don't do
 Okay, assuming one was a survivor of this catastrophe in the world afterwards, would remote viewing continue to be an important skill?
 
 [00:31:17] Edward A. Dames:  
-Absolutely.
+Absolutely. Because-
 
-[00:31:18] Art Bell:  
-I'm trying to help you sell here. Is what I'm.
+[00:31:19] Art Bell:  
+See, I'm trying to help you sell here, is what I'm doing.
 
 [00:31:20] Edward A. Dames:  
 Yeah, absolutely. It'll help you find water. It will help you find food, right?
@@ -848,10 +860,10 @@ And basically they use that money. But I did give the example of the energy serv
 Well, if anything, they would have-
 
 [01:00:46] Jim Bell:  
-They published that this building.
+But they published, they published that this building-
 
 [01:00:48] Art Bell:  
-They have the opposite.
+They'd have the opposite.
 
 [01:00:49] Jim Bell:  
 But they published that this building. But there's good people. There's good people in SDG&E too. It's not. It was not.
@@ -1691,7 +1703,7 @@ There
 No no question about that. And nobody should be doing that. And we should, you know, it's not to me. It's not about revenge, but it's certainly about getting those people off the street. We don't want.
 
 [01:33:20] Art Bell:  
-Yeah, okay, all.
+Yeah, okay to all of that, but I-
 
 [01:33:21] Jim Bell:  
 We don't want mess like that running around.

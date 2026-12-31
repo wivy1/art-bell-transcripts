@@ -762,11 +762,17 @@ What's that?
 [01:03:44] Todd Robbins:  
 All gone. There you go.
 
-[01:03:45] Art Bell:  
-All right. So you washed it down. You said with New York City water. Ha ha ha. Funny, dangerous, and then I heard another crunch.
+[01:03:47] Art Bell:  
+All right.
+
+[01:03:47] Todd Robbins:  
+Yeah.
+
+[01:03:48] Art Bell:  
+So you washed it down. You said with New York City water. Ha ha ha. Funny, dangerous, and then I heard another crunch.
 
 [01:03:56] Todd Robbins:  
-Yeah, because you know it's hard to get it all down in one swallow. That was pretty fast and everything. So, but I still got a few little pieces in the teeth there.
+Mm-hmm. Yeah, because you know it's hard to get it all down in one swallow. That was pretty fast and everything. So, but I still got a few little pieces in the teeth there.
 
 [01:04:10] Art Bell:  
 Ah,
@@ -1860,13 +1866,13 @@ Does that help you, caller?
 Yeah, yeah. I had a guy I knew ate a light bulb once, but it was lit. You ever do lit bulbs?
 
 [02:11:18] Todd Robbins:  
-No,
+No, because-
 
 [02:11:18] Art Bell:  
 No.
 
-[02:11:18] Todd Robbins:  
-Chances are, as soon as you bite into it, it's going to go out. And but you still have electricity flowing through there, and it can be a little. I like to make it shocking for the audience, not shocking for me.
+[02:11:20] Todd Robbins:  
+Chances are, as soon as you bite into it, it's going to go out. And you- But you still have electricity flowing through there, and it can be a little. I like to make it shocking for the audience, not shocking for me.
 
 [02:11:31] Art Bell:  
 Okay, I'll tell you a story. I'll tell you a story, Todd. And this is the truth. When I was pretty young, after I got out of the Air Force, I went to work for a while as an electrician's apprentice. And I worked for this older guy, and I swear what I'm about to tell you is true. He was kind of a crusty old guy, and he could take two fingers, lick them and put them across 110 volts, and tell me, okay, that's 110. Lick them again, put it on the next one. That's the 220.

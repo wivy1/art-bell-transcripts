@@ -163,10 +163,16 @@ Give me an example of socialized automation.
 We assign the industrial robots a hypothetical hourly wage, and then tax those hypothetical hourly wages.
 
 [00:20:26] Art Bell:  
-We - wait a minute. We assign a hypothetical world hourly wage for everybody in the world, whether-
+We - wait a minute. We assign a hypothetical world hourly wage-
+
+[00:20:30] Caller 3:  
+Hourly wage.
+
+[00:20:31] Art Bell:  
+For everybody in the world, whether-
 
 [00:20:33] Caller 3:  
-Oh, robots, industrial robots.
+No, robots, industrial robots.
 
 [00:20:35] Art Bell:  
 Oh, just robots.
@@ -412,7 +418,7 @@ And nobody around, so I gets out of my truck, and the lights are - I'm supposed 
 You thought you were going to get abducted?
 
 [00:34:28] Caller 7:  
-Well, you know, I wasn't taking no chances. All right, let me tell you what happened.
+Well, you know, I wasn't taking no chances, Art. Let me tell you what happened.
 
 [00:34:31] Art Bell:  
 Yeah.
@@ -430,7 +436,7 @@ Never saw it again.
 So-
 
 [00:34:47] Caller 7:  
-Check this out. I was so scared.
+Now check this out. I was so scared.
 
 [00:34:49] Art Bell:  
 Yes.
@@ -1260,7 +1266,7 @@ Absolutely true, but you made me think of something.
 Is the oil a finite resource, or are you-
 
 [01:54:10] Howard Bloom:  
-Absolutely, oil is. I mean, no. This I can't say absolutely because there is an expert. I believe his name is Thomas Gold. He's- Lynn Margulis, is probably one of the greatest living biologists alive today. Thinks that he has a point, and Gold thinks that the whole dinosaur theory of oil is wrong, and that oil is not made of the compressed sinking carcasses of the previous creatures and old plants. That, in fact, in the same way that carbon-based molecules show up in interstellar clouds, hot interstellar clouds, cold interstellar clouds, on asteroids and comets, and almost everywhere we look, in the same way the Earth is generating carbon-based compounds and is basically oozing oil. But one way or the other, I wouldn't count on that. I give that.
+Absolutely, oil is. I mean, no. This I can't say absolutely because there is an expert. I believe his name is Thomas Gold. He's- Lynn Margulis, is probably one of the greatest living biologists alive today. Thinks that he has a point, and Gold thinks that the whole dinosaur theory of oil is wrong, and that oil is not made of the compressed sinking carcasses of the previous creatures and old plants. That, in fact, in the same way that carbon-based molecules show up in interstellar clouds, hot interstellar clouds, cold interstellar clouds, on asteroids and comets, and almost everywhere we look, in the same way the Earth is generating carbon-based compounds and is basically oozing oil. But one way or the other, I wouldn't count on that. I give that a one in a hundred chance.
 
 [01:54:57] Art Bell:  
 I don't think so. I mean, I've talked to a number of people, and really, it does not seem as though oil fields are refilling.
@@ -1272,7 +1278,13 @@ No, and it doesn't seem that way to me either. And I really think these alternat
 And it's the one thing he was really right about.
 
 [01:55:26] Howard Bloom:  
-Oh, he was so right; it was ridiculous. And guess under whom? Well, I shouldn't be asking all these questions. I'm supposed to be the guest. But the fact is that under his watch, these enormous wind turbines were developed. Wind turbine technology. Now, guess where we get all of our wind turbines these days for wind farms? We get them from Denmark. We get them from Scandinavia. Why? Because Ronald Reagan pulled the money out of these alternative energy explorations. If this guy who's just invented a spray-on solar stuff is for real, and he does come from a legitimate scientific source, then we've had a problem because our solar cells, up till now, including the one that powered Helios, that giant airship that I was talking about, only operated about 6% efficiency. They only squeeze about 6% of the sun's light into energy.
+Oh, he was so right; it was ridiculous. And guess under whom? Well, I shouldn't be asking all these questions. I'm supposed to be the guest. But the fact is that under his watch, these enormous wind turbines were developed. Wind turbine technology. Now, guess where we get all of our wind turbines these days for wind farms? We get them from Denmark. We get them from Scandinavia. Why? Because Ronald Reagan pulled the money out of these alternative energy explorations. If this guy who's just invented a spray-on solar stuff is for real, and he does come from a legitimate scientific source, then we've had a problem because our solar cells, up till now, including the one that powered Helios, that giant airship that I was talking about, only operated about 6% efficiency.
+
+[01:56:12] Art Bell:  
+Right.
+
+[01:56:12] Howard Bloom:  
+They only squeeze about 6% of the sun's light into energy.
 
 [01:56:16] Art Bell:  
 That's right.
@@ -1761,7 +1773,7 @@ Hey, just a little dispute with you, Howard. I agree with everything you're sayi
 Right?
 
 [02:36:29] Caller 17:  
-They're diesel electric. They're only 1,700 tons. It wouldn't even cruise missiles. Maybe could attack a carrier or something, but I don't think our cities would be in danger of that.
+They're diesel electric. They're only 1,700 tons. It wouldn't even- Cruise missiles maybe could attack a carrier or something, but I don't think our cities would be in danger of that.
 
 [02:36:42] Howard Bloom:  
 Well, are we talking about the same submarines? Are we talking about the Agosta 90Bs?
@@ -1812,10 +1824,10 @@ Range on underwater is only 250 miles.
 Well, you've got the full range of the. It's a 10,000 nautical mile, which is 11,000 mile range.
 
 [02:38:03] Caller 17:  
-Not for the missiles. That's why I disagree on the cruise missiles. Even the Tomahawk can only go.
+Not for the missiles. See, that's what I disagree on is the cruise missiles. Even the Tomahawk can only go 1,100-
 
 [02:38:08] Howard Bloom:  
-The cruise missiles only have a range of 135 miles. But the ship. What have you got in terms of the range of the submarine itself?
+No, the cruise missiles only have a range of 135 miles. But the ship. What have you got in terms of the range of the submarine itself?
 
 [02:38:17] Caller 17:  
 Oh, itself. Well, that's what I'm saying. The itself, it's going to be diesel electric, so it's going to have to go on diesel power. It's not going to be able to go around the world. No diesel submarine really can.

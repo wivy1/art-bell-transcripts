@@ -386,7 +386,7 @@ John, Bob got his hands on element 116, crucial to the operation, I guess, of th
 That's the fuel.
 
 [00:49:55] Art Bell:  
-Yeah, the fuel. And did he remember? You don't have to answer these things if you don't want to. But did he bring that to your home?
+Yeah, the fuel. And did he- You remember, you don't have to answer these things if you don't want to. But did he bring that to your home?
 
 [00:50:05] John Lear:  
 No, it was at his house.
@@ -545,7 +545,13 @@ Yes. Apollo 17 landed in the Taurus-Littrow area, which is extremely dangerous. 
 All of this, an Apollo mission, our space program in general, how much would have to be hidden? Now, of course, it is worth mentioning that we have not gone back to the moon, not with men, as one would have expected by now, or Mars, or anything else. It's like, it's kind of like, I don't know. It's like we're being kept home.
 
 [01:02:28] John Lear:  
-Right. We were told to stay away, and we were given that edict by the aliens. They said, "You will not come back here." And I'm not sure which particular Apollo series it was. Is well, look, we've got these Saturn Vs. It's going to be hard to tell the public. And they said, "Well, okay, run one or two more, and that's it." And Apollo 17 was the last one. And the excuse that NASA gave was, "Well, we don't have any more funding. We can't do it." And they have, you know, the three remaining Saturn Vs, fueled, ready to go, and they were 18, 19, and 20.
+Right. We were told to stay away, and we were given that edict by the aliens. They said, "You will not come back here." And I'm not sure which particular Apollo series it was. Is well, look, we've got these Saturn Vs. It's going to be hard to-
+
+[01:02:47] Art Bell:  
+Yeah.
+
+[01:02:47] John Lear:  
+tell the public. And they said, "Well, okay, run one or two more, and that's it." And Apollo 17 was the last one. And the excuse that NASA gave was, "Well, we don't have any more funding. We can't do it." And they have, you know, the three remaining Saturn Vs, fueled, ready to go, and they were 18, 19, and 20.
 
 [01:03:04] Art Bell:  
 This threat that stopped us, John. What was the or else part?
@@ -620,7 +626,7 @@ The government, the cover-up is so firmly in place now that it's not a threat to
 Doesn't matter.
 
 [01:17:48] John Lear:  
-I mean, who? How many people are we talking to? It doesn't matter. People listen to it and think it's interesting and go on their business.
+Uh-huh. I mean, who? How many people are we talking to? It doesn't matter. People listen to it and think it's interesting and go on their business.
 
 [01:17:56] Art Bell:  
 Well, that's true.
@@ -926,7 +932,7 @@ Huh. Well, let's see. Now you're gonna test me. I do remember there were brick w
 You know, I don't know too much about that, and I didn't follow it closely. The one thing that I did read was that apparently somebody found something. The FAA found something at Boeing in Seattle in the production line of the 737, and there was going to be an investigation of what in the world all that stuff was that was not conforming to the drawings, and you know reason why it was there, and I didn't hear a thing after that. Now-
 
 [01:51:00] Art Bell:  
-Well, you would know a lot more about contrails than the average person, being a commercial pilot. Probably, somehow or another, you'd know a lot about contrails. And has there been in recent years something in contrails that is abnormally normal? That's different.
+Well, you would know a lot more about contrails than the average person, being a commercial pilot. Probably, somehow or another, you'd know a lot about contrails. And has there been in recent years something in contrails that is "Abby Normal"? That's different.
 
 [01:51:18] John Lear:  
 Well, you know, I'm not trying to cast aspersions on the people who study the contrails, but you know, contrails are contrails. There's so many airplanes in the sky that you know I don't see anything, and I've looked at a lot of these crisscrossing contrails, and I think, well, you know, maybe, but you know, I just it didn't become a part of my interest.
@@ -1139,10 +1145,16 @@ That's right.
 Yes, all the best.
 
 [02:12:53] Art Bell:  
-Just wish him all the best, huh? You wouldn't.
+Just wish him all the best, huh? You wouldn't-
 
 [02:12:56] John Lear:  
-It's not my decision. All I told you is what I would do. Yeah. Those guys, you know, the retired military officers that you know want to get this out, you know, all the best. I'm just glad it's not my decision. I know what they went through. I know the you know all the stuff that and the reasons why it should be done, and you know I wish him all the best.
+It's not my decision. All I told you is what I would do. Now-
+
+[02:13:00] Art Bell:  
+Yeah.
+
+[02:13:00] John Lear:  
+those guys, you know, the retired military officers that you know want to get this out, you know, all the best. I'm just glad it's not my decision. I know what they went through. I know the you know all the stuff that and the reasons why it should be done, and you know I wish him all the best.
 
 [02:13:17] Art Bell:  
 Okay. Wildcard line, you're on the air with John Lear. Good morning. Hello.
@@ -1610,7 +1622,13 @@ Just pick up the phone.
 All right, hang on.
 
 [02:37:06] Art Bell:  
-Geez, we're going to go on a radio show. You don't use those things. All right.
+Geez, we're going to-
+
+[02:37:07] Caller 11:  
+Yeah.
+
+[02:37:07] Art Bell:  
+go on a radio show. You don't use those things. All right.
 
 [02:37:10] Caller 11:  
 Yeah, I was just wondering if Art, you know, John might have any idea as to maybe why there's so much government opposition to the NRA.
@@ -1631,10 +1649,16 @@ Instead of being shipped off on some train, you know, to some work farm or to be
 Okay, that's you know, in a way, that's a point, John. In a way, in other words, a certain part of the human race, if they really thought that we were everything that you described, would want to fight, you know, to the last drop of blood. I mean,
 
 [02:38:13] John Lear:  
-For our soul.
+For our soul?
 
 [02:38:15] Art Bell:  
-I guess against being continued to experimented on. In other words, we would want to be free. We would want to not imagine there are those experimenting on us and dabbling with us, and we would fight the bastards and kill them. You know, that's kind of what he was saying.
+I guess against being-
+
+[02:38:19] John Lear:  
+Their soul.
+
+[02:38:19] Art Bell:  
+continued to experimented on. In other words, we would want to be free. We would want to not imagine there are those experimenting on us and dabbling with us, and we would fight the bastards and kill them. You know, that's kind of what he was saying.
 
 [02:38:37] John Lear:  
 Well, first of all, it's not our soul; it's theirs. So you might have temporary use of it, but it belongs to them.

@@ -867,7 +867,7 @@ To some degree, you make your own luck as well as you can create your own destin
 Okay, well, this is not something that it seems like you just go to your local library and you know tools for good luck and how to cast spells and witchcraft and all the rest of it. If you wanted to learn this, and if you were willing to regard this as a natural thing, not not a not an abnormal type of thing that's really wicked in some way, but as part of the natural world, and you wanted to begin to experiment with this, how would you begin? How would you start to learn?
 
 [01:11:57] Evelyn Paglini:  
-The most important thing is to get a good foundation, and that would be to learn meditation and visualization. The development of the mind is foremost. Once that is accomplished, now you can enter into the knowledge of, let's say, candle burning, the psychology of color and its use. Then you can go into, as I had mentioned before, imitative and sympathetic magic. From then you can, if you really want to continue and you want to grow, then you're going to get involved with how to set up an altar, how to cast a circle, how to use your instruments and your tools, how to do evocation and summoning, how to call in the elements, the forces, and the vibrations, how to use the spirits of those elements, and then of course to go into other dimensions, and then to be able to use other spirits and entities in those dimensions and in those planes of existence in order to assist you.
+The most important thing is to get a good foundation, and that would be to learn meditation and visualization. The development of the mind is foremost. Once that is accomplished, now you can enter into the knowledge of, let's say, candle burning, the psychology of color and its use. Then you can go into, as I had mentioned before, imitative and sympathetic magic. From then you can, if you really want to continue and you want to grow, then you're going to get involved with how to set up an altar, how to cast a circle, how to use your instruments and your tools, how to do evocation and summation, how to call in the elements, the forces, and the vibrations, how to use the spirits of those elements, and then of course to go into other dimensions, and then to be able to use other spirits and entities in those dimensions and in those planes of existence in order to assist you.
 
 [01:13:11] Art Bell:  
 Is there anything wrong with using magic to your own benefit, not just in the protective sense, for example, but in the enrichment sense?
@@ -2209,10 +2209,19 @@ So not only what as you're healing yourself, you have to be you have to be more 
 It's like taking a shower, honey. Once you remove a negativity and you start to open yourself and blossom, if you walked outside, you'd catch a cold. So you have to towel dry and put something on. The removal of the negativity is one thing. You forgot to do the second. You forgot to put the shield up.
 
 [02:22:39] Caller 5 (Tammy):  
-Well, they don't tell you that, Neola.
+Well, they don't tell you that in yoga.
+
+[02:22:41] Evelyn Paglini:  
+Well-
+
+[02:22:41] Caller 5 (Tammy):  
+No.
 
 [02:22:42] Evelyn Paglini:  
 Put up the shield of protection immediately.
+
+[02:22:44] Art Bell:  
+All right.
 
 [02:22:45] Caller 5 (Tammy):  
 Okay, thank you so much, and I will.
@@ -2533,19 +2542,13 @@ Huh.
 And apparently, this young man has the talent to do so, unless he is doing a parlor trick.
 
 [02:39:03] Art Bell:  
-Yeah, yeah, okay. Wildcard line, you're on the air with Dr. Evelyn Paglini.
+Yeah, yeah, okay. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Hello. No, that stupid button. Now you're on the air. Hi. Hello. Going once.
 
-[02:39:08] Caller 10:  
-Hello.
-
-[02:39:09] Art Bell:  
-Hello. No, that stupid button. Now you're on the air.
-
-[02:39:12] Caller 10:  
+[02:39:16] Caller 10:  
 Hi.
 
-[02:39:14] Art Bell:  
-Hello. Going once. Yes. Hello, sir.
+[02:39:16] Art Bell:  
+Yes. Hello, sir.
 
 [02:39:18] Caller 10:  
 Yeah, I have a question for Evelyn.

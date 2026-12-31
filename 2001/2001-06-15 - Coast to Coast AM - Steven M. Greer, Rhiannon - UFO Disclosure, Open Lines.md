@@ -140,6 +140,12 @@ I had a meeting with the head of intelligence for the Joint Chiefs of Staff coup
 Oh my!
 
 [00:19:14] Steven M. Greer:  
+So, now-
+
+[00:19:14] Art Bell:  
+Oh my!
+
+[00:19:15] Steven M. Greer:  
 Yes, sir. Now here's the deal: there are most of the people, 99 plus percent of everyone in the government, in the military, the CIA, even the NSA, they don't know about this subject. They don't have access to it. It's that compartmented, and our leaders are also denied. Clinton was routinely denied information on this, and this is why I had to end up briefing his first CIA director, James Woolsey. What this means is that we, the people, have to correct a very serious malady, illness in our body politic. And you know, a wonderful and heroic man of our leader of our country, President Eisenhower, had warned us about this, and no one paid any attention. You know, and he said- I'm quoting. I hate to read the people, but this is in the front of my book. But I just love this quote. President Eisenhower, January of '61, said, "In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex. The potential for the disastrous rise of misplaced power exists and will persist. We must never let the weight of this combination endanger our liberties or democratic processes. We should take nothing for granted. Only an alert and knowledgeable citizenry can compel the proper meshing of the huge industrial and military machinery of defense with our peaceful methods and goals, so that security and liberty may prosper together."
 
 [00:20:49] Art Bell:  
@@ -344,7 +350,7 @@ Yes, if in charge, you mean people who can facilitate a venue and opening the do
 That's what I mean.
 
 [00:41:23] Steven M. Greer:  
-So that more and more of these insiders can come forward and establish this to the world. Yes, because will the ultimate ones controlling it? No, but we have an alternate. I hate to say we have an alternate government plan here, but we do. I mean, I will. I don't want to overstate what we're doing, but when I when you read between the lines with who I've been meeting with for eight years and what we're doing, there are hundreds and hundreds of people behind this. If the members of Congress would allow open hearings with the world's cameras there, the world would know the truth. They know the technologies. Do I have people I'm working with today that can build you a UFO? Absolutely yes.
+So that more and more of these insiders can come forward and establish this to the world. Yes, because will the ultimate ones controlling it? No, but we have an alternate. I hate to say we have an alternate government plan here, but we do. I mean, I will. I don't want to overstate what we're doing, but when I when you read between the lines with who I've been meeting with for eight years and what we're doing, there are hundreds and hundreds of people behind this. If the members of Congress would allow open hearings with the world's cameras there, the world would know the truth. They'd know the technologies. Do I have people I'm working with today that can build you a UFO? Absolutely yes.
 
 [00:42:02] Art Bell:  
 Doctor, hold on. We'll be right back. It's the top of the hour. We'll have a surprise guest for you in this coming hour. Doctor Steven Greer is my guest.

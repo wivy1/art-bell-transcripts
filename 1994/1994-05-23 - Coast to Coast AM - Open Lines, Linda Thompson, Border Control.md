@@ -295,7 +295,7 @@ Four.
 I don't know that for sure. I think 4 o'clock.
 
 [00:12:49] Caller 5:  
-Yeah, five hours. Hey, that's good. The beer baron did something good for once. We lost two really okay talk show hosts just because. Well, this is my own head. I don't believe in coincidence. We lost two really good talk show hosts supporting Linda Thompson and what she's doing. I would like to see everyone call into Thompson and tell her, "I stand behind you if you'll give up the gun part."
+Yeah, five hours. Hey, that's good. The beer baron did something good for once. We lost two really okay talk show hosts just because. Well, this is my own head. I don't believe in coincidence. We lost two really good talk show hosts supporting Linda Thompson and what she's doing. I would like to see everyone call Linda Thompson and tell her, "I stand behind you if you'll give up the gun part."
 
 [00:13:12] Art Bell:  
 What happened to these talk show hosts?
@@ -534,7 +534,7 @@ Okay.
 [00:27:39] Caller 7 (Bob):  
 Very similar, but I think it plugs a few holes that the ultimatum resolution has in it. It provides for a constitutional method by passing an amendment, essentially amending the Constitution, which part of that would be to eliminate every amendment after the Tenth Amendment, while still providing for the good provisions that were provided by many of those amendments.
 
-For example, it says in the Repeal Amendment that there shall never be slavery. Things of that nature, but it still gets rid of a lot of the underhanded things that have been passed in the name of these more recent amendments to the Constitution, and it would essentially dissolve the federal government, but it would provide a method for re-instituting the federal government immediately, and it would eliminate all of the extraneous agencies such as the FEMA and the EPA and the BATF and the IRS and et cetera et cetera.
+For example, it says in the Refounding Amendment that there shall never be slavery. Things of that nature, but it still gets rid of a lot of the underhanded things that have been passed in the name of these more recent amendments to the Constitution, and it would essentially dissolve the federal government, but it would provide a method for re-instituting the federal government immediately, and it would eliminate all of the extraneous agencies such as the FEMA and the EPA and the BATF and the IRS and et cetera et cetera.
 
 I think if you sit down and read it, when you'll get it, you'll see it. It's a blueprint.
 
@@ -3838,13 +3838,13 @@ Yes, the moon is quite full tonight, isn't it?
 Oh yes.
 
 [02:36:07] Caller 47 (Jeff):  
-Yeah. A couple things. I guess the pressure might be on you. A couple times you may have flipped under the pressure of the moon. The flower company sells carnations, right?
+Yeah. A couple things. I guess the pressure might be on you. A couple times you may have slipped under the pressure of the moon. The flower company sells carnations, right?
 
 [02:36:20] Art Bell:  
-Miniature carnations.
+Miniature carnations, yes.
 
 [02:36:21] Caller 47 (Jeff):  
-Okay, yeah, it happened right after the gold rose commercial, and kind of mentioned that they sold roses.
+Miniature carna- Okay, yeah, it happened right after the gold rose commercial, and kind of mentioned that they sold roses.
 
 [02:36:27] Art Bell:  
 Oh.

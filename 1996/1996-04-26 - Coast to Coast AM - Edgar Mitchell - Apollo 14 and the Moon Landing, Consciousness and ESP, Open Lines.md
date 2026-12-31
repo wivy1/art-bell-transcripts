@@ -1873,7 +1873,7 @@ Really?
 That trying to get some of these ideas down on film because that's a modern modern way to do it and into computers, into multimedia approaches. If any of your readers or listeners are interested in that and in helping getting involved, we could get them involved with that one too.
 
 [02:11:28] Art Bell:  
-And they would contact you at the same.
+And they would contact you at the same address?
 
 [02:11:30] Edgar Mitchell:  
 Well, no, I've got a number for that. You can contact me, but the best thing is to go directly to interested in getting involved to North Tower Films, which is 415-868-1452.
@@ -2056,13 +2056,31 @@ And so you just told them about it.
 Why? I'll tell anybody who asks.
 
 [02:27:41] Art Bell:  
-Plow forward. Obviously, there was a report last night, Doctor. Last night, scientists it says are now calculating that asteroid 433, known as Eros, will wander into Earth's orbit. Now it's not a minor little asteroid. It is the size of Manhattan. Scientists are saying eventually a collision with Earth is likely. Maybe not for 1 million years, but and that's a long time. But they calculate it will probably occur. Now of course that's far larger than the one supposedly took out the dinosaurs. 50%
+Plow forward. Obviously, there was a report last night, Doctor. Last night, scientists it says are now calculating that asteroid 433, known as Eros, will wander into Earth's orbit. Now it's not a minor little asteroid. It is the size of Manhattan. Scientists are saying eventually a collision with Earth is likely. Maybe not for 1 million years, but and that's a long time. But they calculate it will probably occur. Now of course that's far larger than the one supposedly took out the dinosaurs.
 
 [02:28:18] Edgar Mitchell:  
-Probability.
+50% probability.
 
 [02:28:19] Art Bell:  
-50%, half and half. Well, all right, that's a big probability. And it's also not the only asteroid out there. Now potentially one day something's going to come along that will do to us what was done to the dinosaurs.
+50%.
+
+[02:28:20] Edgar Mitchell:  
+Yeah.
+
+[02:28:20] Art Bell:  
+Half and half. Well, all right, that's a big probability.
+
+[02:28:23] Edgar Mitchell:  
+That's a pretty good-sized probability.
+
+[02:28:24] Art Bell:  
+And it's also not the only asteroid out there.
+
+[02:28:27] Edgar Mitchell:  
+Yep.
+
+[02:28:27] Art Bell:  
+Now potentially one day something's going to come along that will do to us what was done to the dinosaurs.
 
 [02:28:32] Edgar Mitchell:  
 Quite possibly.
@@ -2621,10 +2639,10 @@ How worried was NASA that you might bring? I know there was a period of isolatio
 Well, we had three three weeks, and we were the last flight to be post flight quarantined. We were also the first flight to be pre-flight quarantined, so we had a double dose of it, both before and after. We were.
 
 [03:17:33] Art Bell:  
-Why the pre-flight? Was that to
+Why the pre-flight? Was that to avoid-
 
 [03:17:34] Edgar Mitchell:  
-Well? That was because on Apollo 13, Ken Mattingly was exposed to Charlie Duke's measles, sorry, son's measles.
+Well, that was because on Apollo 13, Ken Mattingly was exposed to Charlie Duke's measles, sorry, his son's measles.
 
 [03:17:41] Art Bell:  
 Oh, that's right.

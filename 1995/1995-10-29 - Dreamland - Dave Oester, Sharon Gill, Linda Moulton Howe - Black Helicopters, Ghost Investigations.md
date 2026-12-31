@@ -1074,7 +1074,7 @@ Terrible idea.
 I think you could probably expect about the worst. I know that out here in Oregon, a lot of places are built on Indian burial ground, sacred ground, and we don't know exactly where these places were. But the people whose homes are on this hallowed ground do experience some very strange phenomena.
 
 [01:16:13] Dave Oester:  
-Well, even worse than that, Noah, we had a nuclear plant built up here along the Columbia River.
+Well, even worse than that, we had a nuclear plant built up here along the Columbia River.
 
 [01:16:19] Art Bell:  
 Oh no!

@@ -1213,19 +1213,31 @@ Live from Caesars Palace.
 Yeah, live from Caesars.
 
 [01:20:32] Sean David Morton:  
-Actually, let's let me do this. Let me just let's dispense with Osama bin Laden once and for all here. All right, and I'll tell you what I've got on him, and then we'll be done with him because we've just talked about him so much. Very interesting because the astrological chart for Osama bin Laden for July 30th, 1957, cast for 12 p.m. in Jeddah, Saudi Arabia. Very interesting. I mean, does show his death and demise coming up. I had figured that entire Afghanistan thing and much of the Afghan thing would be finished as of February. The biggest thing you have to look for as far as what's going on with Al Qaeda and the whole terrorist network is you got to watch Egypt and assassination attempts against Mubarak in Egypt. They've just actually burned down a number of Christian churches in Egypt, so it's very much getting out of hand there. And most of the money and the really fanatical followers outside of Afghanistan and Pakistan are Egyptian. So that's one of the things you have to watch as far as Bin Laden goes. Looking specifically looking at his chart, the guy totally thinks he's a god. He truly believes himself to be some kind of Messiah. Control, power, manipulation, completely ruthless. He's got a whole series of things in Virgo. I also believe that he was gone; that he was actually out of the section of Pakistan where we're hunting for him before the first bomb actually came in. The specific times for him, and there's two probable futures here.
+Actually, let's let me do this. Let me just let's dispense with Osama bin Laden once and for all here. All right, and I'll tell you what I've got on him, and then we'll be done with him because we've just talked about him so much. Very interesting because the astrological chart for Osama bin Laden for July 30th, 1957, cast for 12 p.m. in Jeddah, Saudi Arabia. Very interesting. I mean, does show his death and demise coming up. I had figured that entire Afghanistan thing and much of the Afghan thing would be finished as of February. The biggest thing you have to look for as far as what's going on with Al Qaeda and the whole terrorist network is you got to watch Egypt and assassination attempts against Mubarak in Egypt. They've just actually burned down a number of Christian churches in Egypt, so it's very much getting out of hand there. And most of the money and the really fanatical followers outside of Afghanistan and Pakistan are Egyptian. So that's one of the things you have to watch as far as Bin Laden goes. Looking specifically looking at his chart, the guy totally thinks he's a god. He truly believes himself to be some kind of Messiah. Control, power, manipulation, completely ruthless. He's got a whole series of things in Virgo. I also believe that he was gone; that he was actually out of the section of Pakistan where we're hunting for him before the first bomb actually came in. The specific times for him, and there's two probable futures here in regard to-
 
 [01:22:01] Art Bell:  
-And where do you believe he is now?
+Where do you believe he is now?
 
 [01:22:03] Sean David Morton:  
-Right now, I think he's in. I think that he's gone into- Let me see if I can say it. Kyrgyzstan, and I think that he's near. He's in a specific area called Pamir. It's a little bit. It's probably about 300 miles south of Tajikistan. But he's going to move. He's actually north and east of where everybody thinks he is now. I don't know what the hell they're doing in Tora Bora, but he's moved up into Kyrgyzstan. I'm saying it right here.
+Right now, I think he's in. I think that he's gone into- Let me see if I can say it. Kyrgyzstan, and I think that he's near. He's in a specific area called Pamir. It's a little bit. It's probably about 300 miles south of Tajikistan. But-
+
+[01:22:21] Art Bell:  
+Okay.
+
+[01:22:21] Sean David Morton:  
+He's going to move. He's actually north and east of where everybody thinks he is now. I don't know what the hell they're doing in Tora Bora, but he's moved up into Kyrgyzstan, if I'm saying it right. Kyr- actually-
 
 [01:22:33] Art Bell:  
 Well, they think they cut off his escape routes and pinned him in Tora Bora.
 
 [01:22:37] Sean David Morton:  
-It's not true because I don't think he's there. I think he was. I think he left before the first bomb dropped. And the two times that he's going to be the most vulnerable. And as I said, there's two probabilities and timelines here to watch between January 19th and about February 8th of 2002 is when he's going to be vulnerable. His biggest thing is that they finally managed to actually freeze most of his money. His money was mixed in. If you know, of course the Bin Laden family has had a lot of, you know, they're a construction family. It's a very large family. They've had direct associations with the Rockefellers.
+It's not true because I don't think he's there. I think he was. I think he left
+
+[01:22:41] Art Bell:  
+Okay.
+
+[01:22:41] Sean David Morton:  
+Before the first bomb dropped. And the two times that he's going to be the most vulnerable. And as I said, there's two probabilities and timelines here to watch between January 19th and about February 8th of 2002 is when he's going to be vulnerable. His biggest thing is that they finally managed to actually freeze most of his money. His money was mixed in. If you know, of course the Bin Laden family has had a lot of, you know, they're a construction family. It's a very large family. They've had direct associations with the Rockefellers.
 
 [01:23:12] Art Bell:  
 It's Saudi money.

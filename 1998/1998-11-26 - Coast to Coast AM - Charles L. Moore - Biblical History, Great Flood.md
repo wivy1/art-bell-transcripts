@@ -750,14 +750,20 @@ Can you imagine that? A third less ice. So what do you suppose that might mean?
 [00:37:39] Caller 7:  
 Well, and the chunks that are breaking off are big. I heard someplace that-
 
-[00:37:42] Art Bell:  
-Bigger than what the Titanic hit.
+[00:37:43] Art Bell:  
+There's-
 
-[00:37:45] Caller 7:  
-Yeah.
+[00:37:43] Caller 7:  
+bigger than what the Titanic hit.
 
 [00:37:45] Art Bell:  
-Oh, much bigger. And there's even yet a bigger one getting ready to break off. All right, got to break it off here. We'll be back at the top of the hour with a Catholic priest who knows all about Zecharia Sitchin's work. I'm Art Bell, and this is Coast to Coast AM.
+Yeah. Ther- Oh, much bigger.
+
+[00:37:47] Caller 7:  
+Yeah.
+
+[00:37:47] Art Bell:  
+And there's even yet a bigger one getting ready to break off. All right, got to break it off here. We'll be back at the top of the hour with a Catholic priest who knows all about Zecharia Sitchin's work. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:39:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -1570,7 +1576,13 @@ Father Malachi Martin also has been saying to keep your eyes firmly upon the sky
 He knows the secret of Fatima, and guess what?
 
 [01:35:17] Art Bell:  
-That's it. The bolide.
+It's-
+
+[01:35:17] Charles L. Moore:  
+That's it.
+
+[01:35:18] Art Bell:  
+the bolide.
 
 [01:35:18] Charles L. Moore:  
 Bolide.
@@ -2657,7 +2669,13 @@ And everybody makes money. And somewhat of a religious experience for you, eh?
 Well, not just a religious experience. I'm just wondering. You know, well, maybe is it bad? Is it good? I don't know. Maybe-
 
 [02:38:06] Art Bell:  
-I'm dying to make a comment here, but not while a good father is around. Listen, you want to hold on? We'll pick up on this. We'll hold you over. This is Coast to Coast AM.
+I'm dying to make a comment here, but not while a good father is around.
+
+[02:38:10] Caller 19 (Brian):  
+Okay.
+
+[02:38:11] Art Bell:  
+Listen, you want to hold on? We'll pick up on this. We'll hold you over. This is Coast to Coast AM.
 
 [02:38:57] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages.

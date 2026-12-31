@@ -158,7 +158,19 @@ Yeah, yeah, it's just also sad. He is choosing right now, and of course the way 
 And have you noticed, Sean, that in recent photographs of Bill Clinton when he is not sitting in the Oval Office with makeup, his face is really blotchy and he really looks like he's going through terrible stress?
 
 [00:10:11] Sean David Morton:  
-Well his health is going to go. I mean it's the major predictions that I'd made initially all the way back in 1992 when I predicted his election that I predicted that Ross Perot would re-enter the presidential race that Perot would get 22% of the vote that Clinton would win with approximately 42% of the vote. This was when I wrote the Millennium Factor in September of '92, that I predicted that he would not finish out his presidency. And it's very interesting because a number of unusual points are ganging up on him. And just to review as to what's happening, we have never in the history of the Republic ever ever had a president who has been inaugurated on what is called a void of course moon ever finish his term of office. Now, a void of course moon is when the moon leaves the major aspects of one sign, it has a period of time of sometimes minutes, but sometimes several hours, and where it's sort of floating free, so to speak, where it's not affected to any other sign. Right, and then it moves into the aspects of the next sign. Right, exactly 12 noon on January 22nd, which is when his inauguration was, he had the exact same aspects when he took the inauguration as Nixon did in 1973, and as Kennedy did in 1961. Now, once again, we have never in the history of the republic ever had a president survive what's called a political smooth. In other words, finish out his term of office.
+Well his health is going to go. I mean it's the major predictions that I'd made initially all the way back in 1992 when I predicted his election that I predicted that Ross Perot would re-enter the presidential race that Perot would get 22% of the vote that Clinton would win with approximately 42% of the vote. This was when I wrote the Millennium Factor in September of '92, that I predicted that he would not finish out his presidency. And it's very interesting because a number of unusual points are ganging up on him. And just to review as to what's happening, we have never in the history of the Republic ever ever had a president who has been inaugurated on what is called a void of course moon ever finish his term of office. Now, a void of course moon is when the moon leaves the major aspects of one sign, it has a period of time of sometimes minutes, but sometimes several hours, and where it's sort of floating free, so to speak, where it's not aspected to any other sign.
+
+[00:11:10] Art Bell:  
+Right.
+
+[00:11:10] Sean David Morton:  
+And then it moves into the aspects of the next sign.
+
+[00:11:12] Art Bell:  
+Right.
+
+[00:11:12] Sean David Morton:  
+Exactly 12 noon on January 22nd, which is when his inauguration was, he had the exact same aspects when he took the inauguration as Nixon did in 1973, and as Kennedy did in 1961. Now, once again, we have never in the history of the republic ever had a president survive what's called a void of course moon. In other words, finish out his term of office.
 
 [00:11:36] Art Bell:  
 When you say survival, you mean political survival.
@@ -356,7 +368,13 @@ Here was my initial prediction about a Gore presidency. Now Gore, we also talked
 Well, there is no way, is there, for Al Gore to escape the same terrible tint that you're and picture that you're painting about the president?
 
 [00:28:15] Sean David Morton:  
-No, and you may try to distance himself from it. Well, he's trying to do it now, and as I said, he is trying to. He's already he and the Congress actually have divided themselves over Clinton's foreign policy, making separate decisions and separate statements, saying we are not with the president with what he is doing with Israel because he wants the Oslo peace accords to actually work and of course Gingrich and Gore are very much with the hardline you know the hardliners the Itzhak Israel Netanyahu gang that basically want to throw the Oslo peace accords out the window and of course they are now saying that well we're distancing ourselves from Clinton and actually I you know now that he's got the Israelis angry with him and you've got Hillary now standing up saying well I think the Palestinians should have a homeland yeah that wasn't remarkable it wasn't he's a lot of trouble I mean at least you don't want to get the Israelis mad at you they have a lot of power in the media they've got a lot of power as far as intelligence gathering goes I don't think it was any mistake whatsoever, and then on the same day that the Monica Lewinsky story broke, Clinton was sitting in the White House defending himself with Yasser Arafat sitting in the Oval Office. I remember that. So you know that was a real tie into all of that. So that's where I think it's going to go. I think once again, watch. You know, he's got a ways to go still, but everything as far as foreign policy is going to go is just going to come up and bite him in the backside, as they say. And with a Gore presidency, you know, he's the one I think we really have to watch out for as far as.
+No, and you may try to distance himself from it. Well, he's trying to do it now, and as I said, he is trying to. He's already he and the Congress actually have divided themselves over Clinton's foreign policy, making separate decisions and separate statements, saying we are not with the president with what he is doing with Israel because he wants the Oslo peace accords to actually work and of course Gingrich and Gore are very much with the hardline you know the hardliners the Itzhak Israel Netanyahu gang that basically want to throw the Oslo peace accords out the window and of course they are now saying that well we're distancing ourselves from Clinton and actually I you know now that he's got the Israelis angry with him and you've got Hillary now standing up saying well I think the Palestinians should have a homeland.
+
+[00:29:01] Art Bell:  
+Yeah, that wasn't remarkable, wasn't-
+
+[00:29:03] Sean David Morton:  
+He's- I mean, he's in a lot of trouble. I mean, at least you don't want to get the Israelis mad at you they have a lot of power in the media they've got a lot of power as far as intelligence gathering goes I don't think it was any mistake whatsoever, and then on the same day that the Monica Lewinsky story broke, Clinton was sitting in the White House defending himself with Yasser Arafat sitting in the Oval Office. I remember that. So you know that was a real tie into all of that. So that's where I think it's going to go. I think once again, watch. You know, he's got a ways to go still, but everything as far as foreign policy is going to go is just going to come up and bite him in the backside, as they say. And with a Gore presidency, you know, he's the one I think we really have to watch out for as far as.
 
 [00:29:47] Art Bell:  
 Okay, Gore would fill out the president's term.
@@ -647,7 +665,7 @@ Now here's the third process for this, and people don't mention this, but here i
 I know.
 
 [01:00:16] Sean David Morton:  
-And let's say, for example, that the Earth gets caught in a you know a cosmic radiation storm, or there is a solar flare or plume that could severely damage or harm life on Earth. One possible use of the HAARP Project would be to be actually create a force field, if you will, in the ionosphere that could conceivably protect the planet from some kind of cosmic radiation storm. That's another interesting another use that they can actually harden the ionosphere, creating a lens, if you will, that can actually block certain types of harmful cosmic radiation from actually getting the earth.
+And let's say, for example, that the Earth gets caught in a you know a cosmic radiation storm, or there is a solar flare or plume that could severely damage or harm life on Earth. One possible use of the HAARP Project would be to be actually create a force field, if you will, in the ionosphere that could conceivably protect the planet from some kind of cosmic radiation storm. That's another interesting another use that they can actually harden the ionosphere, creating a lens, if you will, that can actually block certain types of harmful cosmic radiation from actually hitting the earth.
 
 [01:00:51] Art Bell:  
 I wonder if that is actually an unstated goal.

@@ -216,10 +216,10 @@ This is Jenny again. It was for me. It was a great opportunity. I think it was a
 You made it all the way through. It is absolutely amazing to me that you made it through, or as I said, that anybody at all did. Can you? What would you say was the worst moment, both of you, for you individually? The absolute worst moment.
 
 [00:12:57] Jennifer LaVoie:  
-I think you saw my worst moment.
+I think you saw my worst moment. I think that-
 
 [00:12:59] Art Bell:  
-It wasn't. Oh, they caught it then.
+It was on- Oh, they caught it then.
 
 [00:13:00] Jennifer LaVoie:  
 Yeah, they definitely caught my worst moment. I mean, you definitely didn't see all of it, but that whole day for me was just. I was really sick. I had finally. I drank so much of the brown, dirty pond scum water the day before, and it just did not sit with my stomach. I was extremely sick, and you know, it's not fun when you really have to go to the bathroom and you have a harness on, and you're just not feeling yourself, and I was just so sick, and then you know the whole climbing thing-it was just so much more than I had ever thought. And even the number one, even the winning team Eco-Internet, said, you know, we thought this was going to be a quick, you know, run through the caves and run back to the beach.
@@ -432,7 +432,13 @@ You know when it happened so fast that I mean there was nothing, I mean literall
 How close was that to it's all over?
 
 [00:26:34] Kalin Olson:  
-Really close. I mean, I think probably the closest. Yeah, yeah, because that was a very critical part of the race. I mean, your boat is everything. We had a long ways to go in that boat, and yeah. So.
+Really close. I mean, I think-
+
+[00:26:37] Jennifer LaVoie:  
+Probably the closest.
+
+[00:26:38] Kalin Olson:  
+Yeah, yeah, because that was a very critical part of the race. I mean, your boat is everything. We had a long ways to go in that boat, and yeah. So.
 
 [00:26:48] Art Bell:  
 And did that patch hold up for the rest of the whole thing?
@@ -536,8 +542,11 @@ Why would they let you do that in the middle of the night?
 [00:30:10] Jennifer LaVoie:  
 That wasn't really considered a danger, like a dark zone.
 
+[00:30:15] Art Bell:  
+Oh, really?
+
 [00:30:15] Kalin Olson:  
-Oh, yeah, there's no real dark zones. You know, they don't want to stop the race.
+Yeah, there's no real dark zones. You know, they don't want to stop the race.
 
 [00:30:19] Jennifer LaVoie:  
 Yeah, they're not gonna. Yeah, especially right there. I mean, believe me, there's nowhere to sleep up where we were. And they had light. You know, they had lights as much as you could. We had our headlamps on, and but you know what? I'm glad it was dark because after seeing that on TV, I'm like, oh my god, I cannot believe I did that.
@@ -774,16 +783,28 @@ Did limousines take you from passport control to passport control?
 Oh, absolutely. Yeah. You know, it just it made I'm just like amazed at the comments and just the stupidity of people, but you know what? I think I've had about almost probably almost 500 emails ever since the show aired, and people are so awesome. I mean, they're so proud of us, and you know what? It's all that matters is what we think. You know, we know that we finished the race, and we're proud of ourselves, and hey, man, we're going to do it again.
 
 [00:39:19] Art Bell:  
-What was, you are-
+What was- You are?
+
+[00:39:21] Kalin Olson:  
+Oh, yeah.
 
 [00:39:21] Jennifer LaVoie:  
 Absolutely.
 
 [00:39:21] Art Bell:  
-That was going to be one of my last questions. Oops. No, that's fine. We're getting short on time anyway. Would you really do that again?
+That was going to be one of my last questions.
+
+[00:39:24] Jennifer LaVoie:  
+Oops.
+
+[00:39:25] Art Bell:  
+No, that's fine. We're getting short on time anyway. Would you really do that again?
+
+[00:39:29] Kalin Olson:  
+I can't wait.
 
 [00:39:29] Jennifer LaVoie:  
-I can't wait.
+Oh, yeah.
 
 [00:39:30] Art Bell:  
 New Zealand. It's New Zealand next, isn't it?
@@ -831,13 +852,19 @@ I'm so excited! I mean, that's that would just be another awesome. We're not int
 Well, yeah, but if they send you to Eastern Africa, that is really, really dangerous. I was there. The Big Five are there. I mean, you can be in the middle of sort of shrub brush, and you can have elephants all the way around you, and there's nowhere to run.
 
 [00:40:20] Jennifer LaVoie:  
-Oh my God! Well, they had elephants in California too on our bike trail.
+Oh my God! Well, they had elephants in California too.
+
+[00:40:23] Kalin Olson:  
+Yeah, there were wild elephants on our bike trail.
 
 [00:40:26] Art Bell:  
 Really?
 
 [00:40:26] Jennifer LaVoie:  
-That was pretty freaky.
+Yeah, it was pretty freaky.
+
+[00:40:26] Kalin Olson:  
+Yeah.
 
 [00:40:28] Art Bell:  
 What were your impressions of Mark Burnett? He seems such a sweetheart on the regular Survivor, you know. But even on Eco-Challenge, he seems like a nice guy. But my God, the torture he directs!
@@ -933,7 +960,7 @@ But he did. He did. He went on and on about. Oh, let's see. I was called a wacko
 A kook, a kook.
 
 [00:53:15] Carla Wills-Brandon:  
-Well, but that's his shtick. So I, you know, like I said, I didn't get real rattled, and I did get some information.
+Well, but that's his shtick. So I, you know, like I said, I didn't get real rattled, and I did get some information out of it.
 
 [00:53:21] Art Bell:  
 Actually, it's usually not his shtick. His shtick usually is to try to get people like you to undress if possible.
@@ -1373,7 +1400,13 @@ Yes. And some people also report that after a passing, they will sense the loved
 Were they able to give you any description at all?
 
 [01:33:18] Carla Wills-Brandon:  
-Yes, my husband saw something pastel and filmy and swirling color leave his father's body. My cousin shared that she saw something like a vapor, blue-gray vapor. I have found accounts of this, historical accounts of this, several of them, descriptions of seeing something leaving the body that's sort of bluish, grayish in color. Hospice workers have reported this. I received a couple of accounts from nurses. So sometimes people will actually see something leave the body. Other times there will be a sense that something's leaving the body. I have a very curious friend in Russia. He's a physicist, and he's trying to measure this. We'll see what happens in the future. But yes, this has been reported.
+Yes, my husband saw something pastel and filmy and swirling color leave his father's body. My cousin shared that she saw something like a vapor, blue-gray vapor.
+
+[01:33:32] Art Bell:  
+Mm-hmm.
+
+[01:33:32] Carla Wills-Brandon:  
+I have found accounts of this, historical accounts of this, several of them, descriptions of seeing something leaving the body that's sort of bluish, grayish in color. Hospice workers have reported this. I received a couple of accounts from nurses. So sometimes people will actually see something leave the body. Other times there will be a sense that something's leaving the body. I have a very curious friend in Russia. He's a physicist, and he's trying to measure this. We'll see what happens in the future. But yes, this has been reported.
 
 [01:34:13] Art Bell:  
 All right. Well, let's see how you do with this one. If you're a regular listener to the show, maybe you know what I'm about to talk about. If not, it will come as quite a surprise to you. But back in the 1800s, in a very respected medical journal, a doctor conducted a study on weighing patients at death, and when I say weighing patients, I mean scientifically, carefully weighing them at the actual instant of death. Have you ever heard of that?

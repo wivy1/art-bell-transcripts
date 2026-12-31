@@ -322,7 +322,13 @@ Well,
 Hello.
 
 [00:32:52] Caller 5 (Gina):  
-Oh, yeah, Art. Hi. This is Gina from Pasadena, and I'm lucky. I managed to get through twice. I'm amazed.
+Hello again, Art.
+
+[00:32:53] Art Bell:  
+Hi.
+
+[00:32:54] Caller 5 (Gina):  
+This is Gina from Pasadena, and I'm lucky. I managed to get through twice. I'm amazed.
 
 [00:32:59] Art Bell:  
 That's good.
@@ -1056,7 +1062,13 @@ Well, just just the people who don't belong here, really.
 I see.
 
 [01:11:05] Caller 15 (Todd):  
-And the second part is about the gene to get rid of the violence.
+And the second part is-
+
+[01:11:06] Art Bell:  
+Yes.
+
+[01:11:07] Caller 15 (Todd):  
+About the gene to get rid of the violence.
 
 [01:11:11] Art Bell:  
 Yes.
@@ -2908,10 +2920,10 @@ No,
 No. So you are absolutely correct. I mean, if the government ever truly became tyrannical, in a sense that caused enough people to believe it to be so, then yeah, you know, there'd probably be a revolution. But that time, obviously, is not now, and the issues are not present to cause people to revolt.
 
 [02:46:12] Caller 46 (Tim):  
-But even in that case, my point is, there's always going to be people that are going to be in support of the government, no matter how tyrannical it becomes, and they're going to call the revolters outlaws and whackos. That's
+But even in that case, my point is, there's always going to be people that are going to be in support of the government, no matter how tyrannical it becomes, and they're going to call the revolters outlaws and whackos and-
 
 [02:46:24] Art Bell:  
-Right.
+That's right.
 
 [02:46:24] Caller 46 (Tim):  
 All the things we're hearing now. So
@@ -3097,7 +3109,13 @@ Yeah,
 It even looks a little like Charles Bronson.
 
 [02:54:18] Caller 50 (Matt):  
-It does. There's. I was thinking Christian Slater. They already have an FBI guy, Simon and Schuster apparently has have retained one of the big FBI boyouts guys on the case. To apparently, a book's going to be out real fast, probably within a month or two.
+It does. There's. I was thinking Christian Slater. They already have an FBI guy, Simon and Schuster apparently has- have retained one of the big FBI
+
+[02:54:36] Art Bell:  
+Boy, I'll tell you.
+
+[02:54:37] Caller 50 (Matt):  
+Guys on the case to- Apparently a book's going to be out real fast, probably within a month or two.
 
 [02:54:43] Art Bell:  
 Well, awful as it sounds to imagine, I thought the fax that I just got said it all. What if you went 200 years into the future and you picked up a history book and there was the Unabomber depicted as a hero?
@@ -3226,7 +3244,7 @@ What if the president does something like that?
 Well, then I guess the militias would get very upset. I've got even a better what if for you. There are several organizations that would like added to the present anti-terrorism bill a provision that would be anti-militia. You want a good what if? I'll give you one. What if the government passed somehow an anti-militia bill? Well, within the realm of possibility, then you'd really have something to fight about, wouldn't you? There are several organizations, in case you didn't know it, who are lobbying to have an anti-militia provision put in the so-called anti-terrorist bill. What do you think would happen if such a thing was passed and signed by the president? There's a what-if for you. Think about that one a little bit. First-time caller line, you're on the air.
 
 [03:02:55] Caller 53 (Brian):  
-Bert, I can't hardly believe this.
+Art, I can't hardly believe this.
 
 [03:02:57] Art Bell:  
 Well, you can believe it.
@@ -3726,10 +3744,10 @@ And the head on the left controlled the left side of the body. And what amazed m
 Do the heads independently think?
 
 [03:15:46] Caller 57:  
-Yes, yes,
+Yes. Yes. Yes, and they were-
 
 [03:15:48] Art Bell:  
-Yes. And really, I mean, you swear on the Bible and the TV Guide of daytime television, this is true.
+Really? I mean, you swear on the Bible and the TV Guide of daytime television, this is true.
 
 [03:15:56] Caller 57:  
 I do, and I am a religious person, and that's why I was so amazed.

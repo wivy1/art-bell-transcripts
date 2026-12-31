@@ -1112,7 +1112,19 @@ Okay, and then they stopped it up real quick because they thought it might be ba
 Okay.
 
 [02:07:06] Caller 12 (Claudette):  
-Now that's something that Ahmed told us on the tour, and so I'm thinking maybe the ancients had a way of dealing with waste. Maybe they built pyramids to cover waste. Maybe that's what the Serapeum is. Maybe the bulls pulled all the waste and they built pyramids over it. And by the way, I when I was there, I am a sculptor, and I did think that the stones were poured and sculpted on the pyramid.
+Now that's something that Ahmed told us on the tour, and so I'm thinking maybe the ancients had a way of dealing with waste.
+
+[02:07:20] Art Bell:  
+That we don't?
+
+[02:07:20] Caller 12 (Claudette):  
+Maybe they built pyramids to cover waste.
+
+[02:07:22] Art Bell:  
+Mm-hmm.
+
+[02:07:23] Caller 12 (Claudette):  
+Maybe that's what the Serapeum is. Maybe the bulls pulled all the waste and they built pyramids over it. And by the way, I when I was there, I am a sculptor, and I did think that the stones were poured and sculpted on the pyramid.
 
 [02:07:42] Art Bell:  
 All right. Do you have a question for Doctor Pilkey?

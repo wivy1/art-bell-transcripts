@@ -167,10 +167,10 @@ I broke out my Reader's Digest Great World Atlas.
 Yeah.
 
 [00:30:14] Caller 3 (Bob):  
-And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375-mile-diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's made that circle.
+And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375-mile-diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's possibly-
 
-[00:30:55] Art Bell:  
-Made that circle, yes.
+[00:30:54] Art Bell:  
+And made that circle, yes.
 
 [00:30:56] Caller 3 (Bob):  
 Right, that's possibly what sunk, you know, or the dinosaurs. Now, if you look at the Gulf of Mexico, I don't think the Gulf of Mexico was there at that time, because if you track, if the meteor struck there, and you track it, the Gulf of Mexico to the northeast,
@@ -745,8 +745,11 @@ It may have been thinking that you were shooting a game of some sort.
 [01:17:07] Dan:  
 Right, and it was looking for the game.
 
+[01:17:08] Robert W. Morgan:  
+Right.
+
 [01:17:08] Art Bell:  
-Oh,
+Oh.
 
 [01:17:09] Robert W. Morgan:  
 And that has happened.
@@ -755,7 +758,7 @@ And that has happened.
 Oh, has it really? You mean a Bigfoot will steal your kill?
 
 [01:17:17] Robert W. Morgan:  
-Yes, this has happened in the state of Washington. While I was in Cougar, Washington, a very similar incident happened to a Marine that was on leave, and he shot an elk. And-
+Yes. Yes, this has happened in the state of Washington. While I was in Cougar, Washington, a very similar incident happened to a Marine that was on leave, and he shot an elk. And-
 
 [01:17:30] Art Bell:  
 The Bigfoot took it?
@@ -815,10 +818,10 @@ Trueseekers.
 All right, tell me something, Dan. Would you have reported this if you had been alone?
 
 [01:20:26] Dan:  
-I'm sorry. Would I have reported it if?
+I'm sorry. Would I have reported it if it-
 
 [01:20:27] Art Bell:  
-In other words, if you had been alone when this occurred, instead of with another police officer, would you have reported this?
+Yeah. In other words, if you had been alone when this occurred, instead of with another police officer, would you have reported this?
 
 [01:20:33] Dan:  
 No.
@@ -938,7 +941,7 @@ Hmm.
 I have the feeling that they are the body ancestors to ourselves. They are the prototype that is so perfectly adapted to this earth. And then what has happened is there have been mutations or whatever, whatever causes these genetic changes to happen.
 
 [01:24:09] Art Bell:  
-And along came humans.
+And whoa, along came humans.
 
 [01:24:11] Robert W. Morgan:  
 Yeah, and along came humans, and they-

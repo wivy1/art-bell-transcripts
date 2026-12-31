@@ -317,10 +317,10 @@ Well, okay, fine.
 Oh no, no, I'm sorry, I'm sorry, I'm sorry. I was talking about Amalek. No, you mean Ahmadinejad's statement.
 
 [01:09:02] Art Bell:  
-Yes, yes, yes. Oh
+Yes, yes, yes.
 
 [01:09:03] John Hogue:  
-Well, no. Well, here, here again. Here we go back.
+Oh, well, no. Well, here, here again. Here we go back.
 
 [01:09:05] Art Bell:  
 It wasn't retracted. I never heard any retraction.
@@ -332,19 +332,37 @@ Yeah, it was. The problem is a lot of things. A lot of things never get into the
 I know that.
 
 [01:09:16] John Hogue:  
-And it was retracted. See, I do my work. Thank God for the internet because I can actually go everywhere. I can actually hear what people are saying in Iran, and I can also hear what they're propagating too, both sides. The thing is that it's called everything. The Middle East is complicated in that everybody's got a piece of righteous indignation, and they're all kind of sticking it to each other too. For okay,
+And it was retracted. See, I do my work. Thank God for the internet because I can actually go everywhere. I can actually hear what people are saying in Iran, and I can also hear what they're propagating too, both sides. The thing is that it's called everything. The Middle East is complicated in that everybody's got a piece of righteous indignation, and they're all kind of sticking it to each other too. For-
 
 [01:09:44] Art Bell:  
-I watch Al Jazeera, John, and I never saw any. I never heard about any retraction.
+Okay, well, I watch Al Jazeera,
+
+[01:09:47] John Hogue:  
+Yes.
+
+[01:09:47] Art Bell:  
+John, and I never saw any-
+
+[01:09:48] John Hogue:  
+So do I.
+
+[01:09:48] Art Bell:  
+I never heard about any retraction.
 
 [01:09:50] John Hogue:  
 But that was years. Have you been watching it for the last 10 years?
 
 [01:09:54] Art Bell:  
-Not for 10 years, no. Yeah,
+Not for 10 years, no.
 
 [01:09:56] John Hogue:  
-No, no, it's there. I mean, I.
+Yeah. No, no,
+
+[01:09:57] Art Bell:  
+So-
+
+[01:09:57] John Hogue:  
+It's there. I mean, I-
 
 [01:09:58] Art Bell:  
 Okay, all right. Where? Tell me when was the retraction made, and where can I read about it?
@@ -383,19 +401,49 @@ Yes.
 Basically launch their 250 to 300 nuclear weapons at any... all and anyone who was taking them down. So and there's another important thing. I mean, it's not. I'm sure a lot of people are getting pissed. Excuse me. I'm sure a lot of people are being upset with what I'm saying because it sounds, it comes across as simplistic. But I've written a 135,000-word book on this to try to explain these difficult issues. That a lot of this is coming from the past trauma of a passive dealing with the Holocaust.
 
 [01:15:32] Art Bell:  
-You know, if you can break this down in simple language or the simplest language you can, rather, I know you can go off into Nostradamus and biblical quoting. You know, yeah, keep it simple is right.
+You know, if you can break this down in simple language or the simplest language you can,
+
+[01:15:38] John Hogue:  
+Yes.
+
+[01:15:38] Art Bell:  
+Rather, I know you can go off into Nostradamus and biblical
+
+[01:15:42] John Hogue:  
+I'll keep it simple.
+
+[01:15:43] Art Bell:  
+Quoting. You know, okay, yeah, keep it simple is right.
 
 [01:15:45] John Hogue:  
-Keep it simple. The Holocaust, people did not do enough to prevent it. So now, people are trying to prevent what they view as a coming Holocaust. But in fact, in the action, may actually bring one on.
+Keep it simple here.
+
+[01:15:46] Art Bell:  
+All right.
+
+[01:15:47] John Hogue:  
+The Holocaust, people did not do enough to prevent it. So now, people are trying to prevent what they view as a coming Holocaust. But in fact, in the action, may actually bring one on.
 
 [01:16:01] Art Bell:  
 Well, won't Israel view America's cozying up to Iran as the worst possible thing that could happen? I mean, they're kind of depending on us to be their partners in taking down any sort of nuclear capability that the Iranians may have.
 
 [01:16:18] John Hogue:  
-Well, I can totally understand if I were a small country with a superpower watching my back. I mean, I can't fault. And we got to remember when you say Israel, because we all do this in America, Israel is not just one monolithic thing. There are upwards to 62 to 63% of the Israeli population that, when Netanyahu was really rattling the saber, were telling him, "No, we don't want to go to war." And it got so bad that even some of his highest cabinet members, including his former head of Mossad, actually publicly went out and castigated him, saying this whole concept of attacking Iran is idiotic. And I tell you, in Israel, they just don't do that. It's the leaders coming that out out like that. It was huge shock. But there's a lot of people in Israel that don't see this as the solution. But as actually, there are a lot of people in Israel who actually recognize what I'm saying is that to prevent a second Holocaust, there are leaders in Israel that are doing all the wrong things to actually make it happen by pushing war and pushing fear and not. So,
+Well, I can totally understand if I were a small country with a superpower watching my back. I mean, I can't fault. And we got to remember when you say Israel, because we all do this in America, Israel is not just one monolithic thing. There are upwards to 62 to 63% of the Israeli population that, when Netanyahu was really rattling the saber, were telling him, "No, we don't want to go to war." And it got so bad that even some of his highest cabinet members, including his former head of Mossad, actually publicly went out and castigated him, saying this whole concept of attacking Iran is idiotic. And I tell you, in Israel, they just don't do that. It's the leaders coming that out out like that. It was huge shock. But there's a lot of people in Israel that don't see this as the solution. But as actually, there are a lot of people in Israel who actually recognize what I'm saying is that to prevent a second Holocaust, there are leaders in Israel that are doing all the wrong things to actually make it happen by pushing war and pushing fear and not-
+
+[01:17:32] Art Bell:  
+Well, so-
+
+[01:17:33] John Hogue:  
+Yeah.
 
 [01:17:33] Art Bell:  
-John, if Israel attacks, would that be the beginning in your view or the view of Nostradamus? I don't as the beginning of Armageddon
+John, if Israel attacks, would that be the beginning in your view or the view of Nostradamus,
+
+[01:17:41] John Hogue:  
+I don't-
+
+[01:17:41] Art Bell:  
+As the beginning of Armageddon?
 
 [01:17:43] John Hogue:  
 For the prophetic record. Israel, I don't think will attack. What I think will happen, though, is people underestimate just what Barack Obama will do. If right now we're in a period which I did describe in the book astrologically, a period where diplomatic breakthroughs are possible between now and 2014. You're going to see a period where it looks like it could be solved, but there are forces on all three sides. I mean, they're even throwing eggs at Rouhani when he came home for talking to Americans. There are forces on all three sides that want this war to happen, and because of their religious and sometimes political geopolitical views, they need this war to happen, and so they're going to try to sabotage this work on peace.
@@ -1156,7 +1204,7 @@ Yes.
 It is beyond the city of the gaudy lights. It is the hump city, hump, rump, Pahrump.
 
 [02:30:04] John Hogue:  
-Our excellence is the rump. Ted Nostradamus in 1655.
+"Our excellence is the rump," said Nostradamus in 1655.
 
 [02:30:11] Art Bell:  
 Are there actually? Can you actually give me a location that you can that Nostradamus would consider safe, or you consider safe?
@@ -1342,7 +1390,16 @@ You're my editor.
 Anything, anything else, caller?
 
 [02:38:41] Caller 8 (Derek):  
-Right, just like, just like we don't exactly have a republic right now, but exactly think we are a republic.
+Right, just like, just like we don't exactly have a republic right now, but
+
+[02:38:44] John Hogue:  
+Exactly.
+
+[02:38:45] Caller 8 (Derek):  
+We think we are a republic.
+
+[02:38:47] Art Bell:  
+Right.
 
 [02:38:47] Caller 8 (Derek):  
 Yes, my second question is, you know, somebody I think tried to ask you a question similar before, but the way I would like to put it is, what percentage of your prophecies is from discernment and research, and what percentage is from divination, meditation, or visions?

@@ -1698,9 +1698,15 @@ Oh brother, oh brother.
 Yep.
 
 [01:32:33] Art Bell:  
-You are describing what thousands of people have now described to me. We got off on this kick. Somebody sent in an email and said, I'll tell you exactly what he said because it's going to jive, I think, with what you're talking about. He said, "You know, Art, for years I've seen what appear to be creatures, but I only catch a tiny glimpse of them in my peripheral vision. You know, I catch the movement, I see the movement, and it began that way. But Art, you know, something's changing because now I'm beginning to see these almost featureless human creatures, just like you described, Professor. But now I can see them straight on."
+You are describing what thousands of people have now described to me. We got off on this kick. Somebody sent in an email and said, I'll tell you exactly what he said because it's going to jive, I think, with what you're talking about. He said, "You know, Art, for years I've seen what appear to be creatures, but I only catch a tiny glimpse of them in my peripheral vision. You know, I catch the movement, I see the movement, and it began that way. But Art, you know, something's changing because now I'm beginning to see these almost featureless human creatures, just like you described,
 
-[01:33:14] Art Bell:  
+[01:33:10] Hank Wesselman:  
+Yep.
+
+[01:33:10] Art Bell:  
+Professor. But now I can see them straight on."
+
+[01:33:14] Hank Wesselman:  
 That's it.
 
 [01:33:15] Art Bell:  
@@ -2393,10 +2399,16 @@ It is absolutely inaccurate, doctor. And furthermore, Doctor Baugh last night po
 Well, do you think that all of the dinosaur fossils are fakes?
 
 [02:14:45] Art Bell:  
-Yeah, that's right.
+Yeah, that's very g-
 
 [02:14:45] Caller 9:  
-No, no, no. The fossils are real. Yeah, the only reason they could be fossilized in the first place is to be buried under a worldwide flood deep enough to where the bacteria could not get to it. We have millions and billions of bison, and not a single fossil. There was no flood when the bison were killed off.
+No, no, no. The fossils are real.
+
+[02:14:48] Hank Wesselman:  
+Yeah.
+
+[02:14:48] Caller 9:  
+But they- The only reason they could be fossilized in the first place is to be buried under a worldwide flood deep enough to where the bacteria could not get to it. We have millions and billions of bison, and not a single fossil. There was no flood when the bison were killed off.
 
 [02:15:03] Hank Wesselman:  
 Oh, we've got lots of fossil bison.

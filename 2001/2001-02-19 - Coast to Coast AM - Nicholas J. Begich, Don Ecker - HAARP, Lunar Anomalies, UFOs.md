@@ -1307,16 +1307,22 @@ Well, I do. I mean, your argument there is very good. We have incredible abiliti
 Well, you've got to ask yourself. After 25 years and 20 billion 1960s dollars, we don't go to the Moon, and when we do go back, it's the Department of Defense that goes back, Art, and take over 2 million photographs. Incidentally, how many of those have you seen online?
 
 [02:03:52] Art Bell:  
-Not many, actually.
+Not that many, actually.
 
 [02:03:54] Don Ecker:  
-And completely remap and rephotograph the entire moon now
+And completely
+
+[02:03:55] Art Bell:  
+Thank you.
+
+[02:03:56] Don Ecker:  
+Remap and rephotograph the entire moon. Now-
 
 [02:03:59] Art Bell:  
-For what exactly?
+For what?
 
 [02:04:00] Don Ecker:  
-What were they looking for? I mean, the only reason that makes sense to me. And when I was in Vietnam, I was involved with intelligence gathering. Why do you go back and rephotograph a place several times? You want to see what, if anything, changed about this? Is, for example, are there new buildings in there? Have they moved trucks or tanks in there? New buildings? Are they setting up a facility for troops or whatever?
+Exactly. What were they looking for? I mean, the only reason that makes sense to me. And when I was in Vietnam, I was involved with intelligence gathering. Why do you go back and rephotograph a place several times? You want to see what, if anything, changed about this? Is, for example, are there new buildings in there? Have they moved trucks or tanks in there? New buildings? Are they setting up a facility for troops or whatever?
 
 [02:04:29] Art Bell:  
 All of that would be a really big problem. Any of that would be a big problem on the moon. All right, let's take a few calls and bounce things around. First-time caller line, you are on the air with Don Ecker. Hi.
@@ -2069,10 +2075,10 @@ Mm-hmm.
 Now, is there any way to verify that? No, no, not unless one of the astronauts would finally break their silence about what they actually saw up there. However, there have been anomalous reports about Aldrin and Armstrong when they first touched down, being observed by unidentified craft from the rim of craters surrounding their landing site. There have been rumors about that for a very long time.
 
 [02:52:34] Art Bell:  
-And the astronauts, to be honest, have had a terrible time of it: broken marriages, alcohol, alcoholism, all kinds of really serious problems. That now, why would this have happened? Well, it's a good question because to qualify to be an astronaut in the first place, you have to be a very well-balanced, tested, psychologically screened person. All
+And the astronauts, to be honest, have had a terrible time of it: broken marriages, alcohol, alcoholism, all kinds of really serious problems. That now, why would this have happened? Well, it's a good question because to qualify to be an astronaut in the first place, you have to be a very well-balanced, tested, psychologically screened person. All- among other-
 
 [02:52:59] Don Ecker:  
-and don't forget a majority, a lot of those early astronauts were test pilots. The bottom line, Art, is that almost all of them-not all of them, but almost all of them-were military officers on detached status to NASA, and they all had to sign an agreement. And had they have talked about something they weren't supposed to talk about, they could have been fined, jailed for up to 10 years, and they would have lost all pay and benefits.
+And don't forget a majority, a lot of those early astronauts were test pilots. The bottom line, Art, is that almost all of them-not all of them, but almost all of them-were military officers on detached status to NASA, and they all had to sign an agreement. And had they have talked about something they weren't supposed to talk about, they could have been fined, jailed for up to 10 years, and they would have lost all pay and benefits.
 
 [02:53:25] Art Bell:  
 And a lot of them have said things that are obviously intended to be read, you know, as though you were reading between the lines.

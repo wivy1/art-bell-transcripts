@@ -227,7 +227,13 @@ Yeah, I heard that too.
 Did you?
 
 [00:25:48] Whitley Strieber:  
-Yeah, they. You know, people are threatened by it, and some of them are. I don't know. There's almost a hostility, like when we were with Matt Lauer, and when I remember when I was pre-interviewing with Matt Lauer's producer, nothing I said would get through. I know. And remember, this was after those terrible storms that had occurred in Europe. It just was like talking to a wall. You know, I have on my website this thing called, which I devised, called a Superstorm Watch. It's a and it's updated weekly. And basically, what I did was I took four key points, data points, which you can, which the information from which, when added together, would tell us whether or not the climate was destabilizing. And the problem basically is this: the more polar ice melts on both poles, and the warmer the temperature gets close to the poles, the more likely it is the sudden climate change is going to occur. Because they had that UN report that Michio Kaku talked about, Linda referred to.
+Yeah, they. You know, people are threatened by it, and some of them are. I don't know. There's almost a hostility, like when we were with Matt Lauer, and when I remember when I was pre-interviewing with Matt Lauer's producer, nothing I said would get through. I know. And remember, this was after those terrible storms that had occurred in Europe. It just was like talking to a wall. You know, I have on my website this thing called, which I devised, called a Superstorm Watch. It's a and it's updated weekly. And basically, what I did was I took four key points, data points, which you can, which the information from which, when added together, would tell us whether or not the climate was destabilizing. And the problem basically is this: the more polar ice melts on both poles, and the warmer the temperature gets close to the poles, the more likely it is the sudden climate change is going to occur. Because they had that UN report that Michio Kaku talked about.
+
+[00:27:02] Art Bell:  
+Sure.
+
+[00:27:03] Whitley Strieber:  
+Linda referred to it.
 
 [00:27:04] Art Bell:  
 Sure.
@@ -731,7 +737,13 @@ That's a man who must know, must have had experience with intelligent machines w
 Of course.
 
 [01:15:42] Whitley Strieber:  
-And so when he said that, if I was, I would deceive you. I thought even at the time, my God, he looks human. What is this? Nothing is there but a bunch of wires.
+And so when he said that, if I was, I would deceive you.
+
+[01:15:48] Art Bell:  
+That's right.
+
+[01:15:49] Whitley Strieber:  
+I thought even at the time, my God, he looks human. What is this? Nothing is there but a bunch of wires.
 
 [01:15:55] Art Bell:  
 Well, that's right.
@@ -953,10 +965,22 @@ That actually, caller, he's not real good at marketing. I can attest.
 Okay. Okay. And real quick, when you talk about secrecy and the government, you know, perhaps you should, you know, be more forthcoming. Let me ask you a question. Why should we? Why should we, after supposedly being lied to for years from the government, why should we want to have them tell us the truth? When they've lied to us for years and years and years, who cares what the government says, Whitley? Because your experiences are real. So why would we need a government to tell us? Oh, okay, Whitley.
 
 [01:31:46] Art Bell:  
-Well, sir, as you point out, though the government has lied to us nearly always. It's what they do. They keep secrets, and so if they actually told you the truth, how would you know it was the truth?
+Well, sir, as you point out, though the government has lied to us nearly always. It's what they do. They keep secrets, and so if they ever-
+
+[01:31:54] Caller 2:  
+Right.
+
+[01:31:54] Art Bell:  
+If they actually told you the truth, how would you know it was the truth?
 
 [01:31:57] Caller 2:  
-They asked my questions. So why do we go round about having losses against the government or in the other cases that you have? Why do we care what the government? Why would the government give a blessing to this when we are already experiencing that? That's all I'm saying. Why would people put this much effort into trying to pry the truth out of the government who's lied before, and then they're going to say, oh, oh yeah, you guys are always right.
+Yes, that's my question. So-
+
+[01:31:59] Art Bell:  
+But I want-
+
+[01:31:59] Caller 2:  
+Why do we go round about having losses against the government or in the other guests that you have on? Why do we care what the government? Why would the government give a blessing to this when we are already experiencing that? That's all I'm saying. Why would people put this much effort into trying to pry the truth out of the government who's lied before, and then they're going to say, oh, oh yeah, you guys are always right.
 
 [01:32:24] Whitley Strieber:  
 Well, well, all right. I have a very simple desire. The reason I don't like secrecy is this: where the secrecy starts, the republic stops. When I go into the voting booth, I want to know what I'm doing, and I can't know that unless I know what's actually going on. I'll give you an example. If you look at CNN evening news on the networks, at the New York Times, you will see a lot about the Ariel Sharon election, right? And everything will be skewed towards the Palestinians are trying to still work with them. What they will not be saying is that the United States sent a battery of Patriot missiles to Israel a few days ago, on ostensibly just an exercise. Probably thinking they're going to need them with this election, and that Iraq asked Jordan to let it move artillery into Jordan. That there are troop movements and military alerts occurring all over the Middle East. That we don't get told. You can find it on the internet. I mean, you can find the you can find it not only on the internet but now in legitimate news sources it's there, but it's not in general circulation, which is where it should be. That's what I mean, and therefore we don't get to know what's actually happening. And if it does blow up in the Middle East in the next few weeks, it'll come as a surprise to most Americans, and it shouldn't be that way.
@@ -1283,10 +1307,16 @@ Yes, right. Wait, uh, don't, uh, don't say that Art said that. That's inaccurate
 Yeah, I guess I didn't think anything. There was anything in The Key about souls being eaten, but
 
 [01:58:22] Art Bell:  
-Oh, there was the one thing about nuclear war and what happened to souls, wasn't?
+Oh, there was the one thing about nuclear war and what happened to souls, wasn't there?
 
 [01:58:27] Whitley Strieber:  
-Yeah, well, there is a definite implication that souls can be in jeopardy. But of course, I mean, the Bible's been telling us that for quite a while. It's not new in that sense.
+Yeah, well, there is a definite implication that souls can be in jeopardy.
+
+[01:58:34] Art Bell:  
+Yeah.
+
+[01:58:34] Whitley Strieber:  
+And- but of course, I mean, the Bible's been telling us that for quite a while. It's not new in that sense.
 
 [01:58:41] Art Bell:  
 That's true.

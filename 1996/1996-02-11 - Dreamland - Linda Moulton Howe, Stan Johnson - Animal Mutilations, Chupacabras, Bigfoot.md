@@ -29,18 +29,28 @@ Es así cuando se para aquí da un salto.
 It's just that way when he just stood right here and then he just jumped.
 
 [00:02:34] José Miguel Agosto (recording):  
-Saltó esta vez.
+Saltó esta verja.
 
 [00:02:34] Unknown Speaker 1 (recording):  
 Jump over the cyclone, fence.
 
 [00:02:36] José Miguel Agosto (recording):  
-Y se internó en ese pastizal alejado al taller.
+Y se internó en este pastizal aledaño al taller.
 
 [00:02:40] Unknown Speaker 1 (recording):  
 And he hid itself way up there by the grass.
 
-This appearance that I saw him, my wife also saw him the same day around two o'clock in the and four o'clock the same day in the afternoon.
+[00:02:45] José Miguel Agosto (recording):  
+De esta aparición que tuvo aquí, que mi esposa lo ve ese mismo día a las dos de la tarde.
+
+[00:02:50] Unknown Speaker 1 (recording):  
+After this appearance that I saw him, my wife also saw him the same day around two o'clock in the afternoon.
+
+[00:02:57] José Miguel Agosto (recording):  
+Two o'clock. De two or four o'clock.
+
+[00:03:00] Unknown Speaker 1 (recording):  
+Between two and four o'clock the same day in the afternoon.
 
 [00:03:03] Madelyne Tolentino Maldonado (recording):  
 Paraba al frente mía,
@@ -259,7 +269,13 @@ On the grass.
 A month later, in September, a computer technician named Juan Murati was walking to his car at five o'clock in the afternoon when he was frightened by a different creature.
 
 [00:06:43] Juan Murati (recording):  
-I have I have the feeling someone was looking at me, right? I take a glance and I see it, and I see the red beak eyes, and I see the chupacabra, and I got you know worried and scared. So I kept looking to the car. I didn't want to show the animal. I had fear, so I kept walking. Then I took a second look, and I see right over there the other one, the the dry branch. Oh yeah. He was right there, and was sitting upright, not hanging down, upright. What sitting on that branch? Branch, yes, upright. No, he wasn't on hanging down like the like the bat was going up upright. Then he was all black and non-reflective black, like a bat, you know, but non-reflective. But the eyes were really round. It was like a red Coca Cola can, but really reflective, very glassy. The eyes.
+I have I have the feeling someone was looking at me, right? I take a glance and I see it, and I see the red big eyes, and I said, "El chupacabra," and I got you know worried and scared. So I kept looking to the car. I didn't want to show the animal. I had fear, so I kept walking. Then I took a second look, and I see right over there the other one, the the dry branch. Oh yeah. He was right there, and was sitting upright, not hanging down, upright.
+
+[00:07:14] Linda Moulton Howe (recording):  
+What, sitting on that branch?
+
+[00:07:16] Juan Murati (recording):  
+Branch, yes, upright. No, he wasn't on hanging down like the like the bat was going up upright. Then he was all black and non-reflective black, like a bat, you know, but non-reflective. But the eyes were really round. It was like a red Coca Cola can, but really reflective, very glassy. The eyes.
 
 [00:07:39] Linda Moulton Howe (recording):  
 All right.
@@ -270,10 +286,16 @@ What you're saying is that that whatever it was appeared black.
 Non-reflective black.
 
 [00:07:49] Linda Moulton Howe (recording):  
-Except for the eyes. The eyes. They were like a red on a Coca Cola can.
+Except for the eyes.
+
+[00:07:50] Juan Murati (recording):  
+The eyes. They-
+
+[00:07:51] Linda Moulton Howe (recording):  
+They were like a red on a Coca Cola can.
 
 [00:07:53] Juan Murati (recording):  
-For a ketchup bottle, but really glassy, very reflective. Eyes. Then I really got scared, you know. So I kept walking without showing the animal. I had fear. What? I keep walking to the car. Then I hear this sound, blah blah blah blah blah. I look again, and he's flying away.
+Or a ketchup bottle, but really glassy, very reflective. Eyes. Then I really got scared, you know. So I kept walking without showing the animal. I had fear. What? I keep walking to the car. Then I hear this sound, blah blah blah blah blah. I look again, and he's flying away.
 
 [00:08:11] Linda Moulton Howe:  
 And, Art, about a month and half after that sighting, a long enough time to not say there was a direct link. He's the man who found one of his pit bulls, a male, with two puncture marks in the side of its neck. I've seen the videotape. The dog is still alive. It was loud and barking when I was there. But the two holes did not ooze any blood or any fluid. And then the week before I was there, one of his female dogs also suffered some puncture marks in her neck. And his entire home and where the dogs are is enclosed by approximately an eight-foot-high chain cyclone fence, all the way around the property.
@@ -851,10 +873,10 @@ Uh huh.
 I've never lived in town. I always knew there was something, something out there. My wife and I talked right out in the yard in the summertime, and we, hey, something, something's around. What is it? Something, you know, and we'd look up at the stars, and we'd wonder what was going on. Now, when I went into the fifth dimension, there was a fruit tree growing there, a big, melon like fruit hanging down like a honeydew melon.
 
 [00:32:58] Art Bell:  
-And
+Hmm?
 
 [00:32:58] Stan Johnson:  
-I asked them if that was good to eat, and they said yes. It was hanging right pretty down to the ground, and I said they asked me if I wanted them to pick me one. I said absolutely not. I want to pick it. I picked and ate it, and it did taste like a honeydew melon.
+And I asked them if that was good to eat, and they said yes. It was hanging right pretty near down to the ground, and I said they asked me if I wanted them to pick me one. I said absolutely not. I want to pick it. I picked and ate it, and it did taste like a honeydew melon.
 
 [00:33:14] Art Bell:  
 All right.
@@ -1102,16 +1124,16 @@ They have to.
 Why?
 
 [00:41:43] Stan Johnson:  
-Because, well, let's say, yippee, teen boat out here on a still lake of water. Somebody rocks one of them boats. That'll start a chain reaction, and it'll interfere with all these other boats. Anything that'll interfere with this planet will interfere with one of these other planets, it'll keep going and it'll cause everyone else in trouble. And we've done interfered. We've done rocked our boat.
+Because, well, let's say, you put eighteen boats out here on a still lake of water. Somebody rocks one of them boats. That'll start a chain reaction, and it'll interfere with all these other boats. Anything that'll interfere with this planet will interfere with one of these other planets, it'll keep going and it'll cause everyone else in trouble. And we've done interfered. We've done rocked our boat.
 
 [00:42:08] Art Bell:  
 We've rocked our boat, huh?
 
 [00:42:09] Stan Johnson:  
-We've knocked it off its axis by all the underground explosions and
+We've knocked it off its axis by all the underground explosions and all that stuff.
 
 [00:42:15] Art Bell:  
-All that stuff. Well, we've been doing that. The French, most recently, that's for sure. All right, Stan, stand by, and we'll be right back to you. You're listening to Dreamland.
+Well, we've been doing that. The French, most recently, that's for sure. All right, Stan, stand by, and we'll be right back to you. You're listening to Dreamland.
 
 We all know that information is what it's all about. And look, if you want to be plugged into the latest, hottest, hard data on UFOs, I've got something for you. Get a pen, get a paper. It's called UFO News World Report. It is just brimming with the information you're looking for. UFO News searches the world to objectively cover the whole alien spectrum, from sightings, encounters to alleged abduction.
 
@@ -1175,10 +1197,10 @@ Yes, Lexington, Kentucky.
 Kentucky, yes, sir.
 
 [00:44:04] Caller 2:  
-Yes. I was wondering if your guest was familiar with the Patterson film and if he could comment with us, sir.
+Yes. I was wondering if your guest was familiar with the Patterson film and if he could comment whether-
 
 [00:44:10] Stan Johnson:  
-Where's that? So I know him. I knew him for years.
+Yes, sir. Where's that? So I know him. I knew him for years.
 
 [00:44:13] Caller 2:  
 Is that an actual picture, photograph, and movie of it?
@@ -1241,7 +1263,7 @@ Odd.
 But whatever it's made out of.
 
 [00:46:25] Art Bell:  
-Well, it's quite a story you've got. Instead of Sasquatch, as the facts are said, being a remnant still on this plane in this dimension with us, you're telling us Sasquatch has a whole other world in another dimension, that there are connections to aliens and all the rest of it. Right?
+Well, it's quite a story you've got. Instead of Sasquatch, as the faxer said, being a remnant still on this plane in this dimension with us, you're telling us Sasquatch has a whole other world in another dimension, that there are connections to aliens and all the rest of it. Right?
 
 [00:46:45] Stan Johnson:  
 That's right. He was. He came. Like I say, he. Now they live just on other planets and mostly in other dimensions in the fifth dimension, but we are in the third dimension ourselves. Science tells us that.
@@ -2166,10 +2188,16 @@ Right.
 And yet he began his lecture by saying that only those that believe in the Lord Jesus Christ are worthy of this knowledge, and Sasquatch can only trust those who accept, who are Christian, in other words, and a few of us there are not. We're not Christian.
 
 [01:28:44] Art Bell:  
-Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I would give much the same answer. I feel the same way. I'm not. I do too,
+Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I would give much the same answer. I feel the same way. I'm not-
 
 [01:28:56] Caller 18:  
-But it. But at the time, that is what he said at the lecture. I mean, who knows? You know, I'm not. And I agree with a lot of the other callers. I he has his own experiences, and I want to respect that. But as you've said, he's just tying all of these things together, and it's troublesome. And-
+But I do too, but it- but at the time, that is what he said at the lecture. I mean, who knows?
+
+[01:29:01] Art Bell:  
+I see.
+
+[01:29:02] Caller 18:  
+You know, I'm not. And I agree with a lot of the other callers. I he has his own experiences, and I want to respect that. But as you've said, he's just tying all of these things together, and it's troublesome. And-
 
 [01:29:18] Art Bell:  
 Too many baskets.

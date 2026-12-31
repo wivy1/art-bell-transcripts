@@ -4641,7 +4641,13 @@ Yeah, it's incredible to see it that far south.
 What's occurring is really quite something to behold, sir.
 
 [02:26:38] Caller 14 (Matt):  
-Yes, it is. Thank you.
+Yes, it is.
+
+[02:26:38] Art Bell:  
+Thank you.
+
+[02:26:38] Caller 14 (Matt):  
+I appreciate it.
 
 [02:26:39] Art Bell:  
 Take care. It is. And as my guest the other night said, and as I've been telling you actually for years, I am absolutely convinced that the activity on the sun is having a great effect on our magnetic field, and that's having an effect on us. So, in other words, put another way, the sun's activity is having a profound effect on human activities, and things are certainly quickening, and things are certainly pretty wild out there right now, and that will continue while this sun cycle continues out of control. Wildcard line, you're on the air. Hello.

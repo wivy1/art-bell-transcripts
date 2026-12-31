@@ -220,10 +220,10 @@ It was supplied with oxygen. He had oxygen. It was an oxygen-equipped plane.
 Gotcha.
 
 [00:28:28] Caller 2:  
-And he was out on a routine flight. He was out testing a carburetor and they couldn't even prop up the plane.
+And he was out on a routine flight. He was out testing a carburetor and they put a new prop on the plane.
 
 [00:28:34] Art Bell:  
-All right, but again, what did they suggest the cause of the crash was and why?
+Gotcha. All right, but again, what did they suggest the cause of the crash was and why?
 
 [00:28:39] Caller 2:  
 Okay, according to them, according to the Air Force, they said it was hypoxia. They thought that he went up too far and either his oxygen cord got tangled or it got cracked or whatever. He blacked out. But the interesting thing, if you read this report, in the report itself, in a detailed overview of the flight,
@@ -400,7 +400,7 @@ Well, okay, they had a. The issue was up, and it was brought up by the Gnostics.
 But I mean, why would they, particularly then, and they were certainly very strict, you will admit then, why would they even consider and have a vote on something that they would consider preposterous?
 
 [00:34:00] Caller 3:  
-Well, some of the Gnostics were bringing it into the Christian churches and stating as if it was apostolic doctrine, but it was not. It was not originally taught by the apostles. There's no evidence in history for that. This is revisionist history that's going on, and there's been ample evidence to go against this. If these people check it out, but I just want to say one thing. The last guest you had on that talked about Origen. Origen did not teach it. He even condemned the idea of the transmigration of the soul when he wrote to Celsus. And your guest said it's Celtic.
+Well, some of the Gnostics were bringing it into the Christian churches and stating as if it was apostolic doctrine, but it was not. It was not originally taught by the apostles. There's no evidence in history for that. This is revisionist history that's going on, and there's been ample evidence to go against this. If these people check it out, but I just want to say one thing. The last guest you had on that talked about Origen. Origen did not teach it. He even condemned the idea of the transmigration of the soul when he wrote to Celsus. And your guest said that Celsus-
 
 [00:34:32] Art Bell:  
 Just out of curiosity, what is your belief with regard to our soul?
@@ -1102,7 +1102,7 @@ Here we go. He said, and this is 1918 when this man wrote this. He said, "An unh
 Wow, it's happening.
 
 [01:38:30] John Hogue:  
-Yes, it's happening now. I've been saying for years that we would begin to see it as a mass media acknowledgement by '98, '99, and that we begin to see the droughts that Nostradamus talked about at the climetric of 48 degrees latitude. That's basically a couple famous prophecies that he's saying that on this latitude there'd be a tremendous drought, and we're seeing signs of that as a symptom of what happens in the central continental grain fields of Europe, Asia, and America, North America, during this at this latitude, where most of our grain belts in the northern hemisphere are, and that of course triggers some other rather dire warnings that we have to prevent, and that are the prophecies about a global famine that could happen. Some of the astrological prophecies show the next windows to be after 2010, primarily in the 2020s and '30s. We have to stop these. We have to make Nostradamus wrong, or at least this interpretation. And one need not use Nostradamus or any prophet to see that there's something very, very strange and runaway and out of control about our climate.
+Yes, it's happening now. I've been saying for years that we would begin to see it as a mass media acknowledgement by '98, '99, and that we begin to see the droughts that Nostradamus talked about at the climacteric of 48 degrees latitude. That's basically a couple famous prophecies of his, his saying that on this latitude there'd be a tremendous drought, and we're seeing signs of that as a symptom of what happens in the central continental grain fields of Europe, Asia, and America, North America, during this at this latitude, where most of our grain belts in the northern hemisphere are, and that of course triggers some other rather dire warnings that we have to prevent, and that are the prophecies about a global famine that could happen. Some of the astrological prophecies show the next windows to be after 2010, primarily in the 2020s and '30s. We have to stop these. We have to make Nostradamus wrong, or at least this interpretation. And one need not use Nostradamus or any prophet to see that there's something very, very strange and runaway and out of control about our climate.
 
 [01:39:54] Art Bell:  
 Well, there's no question about it. I don't even think anybody's arguing anymore. The top meteorological person in the U.S. and Britain, they both made a statement saying that climate change is now accelerating, and that they believe firmly it's man's hand that is aiding this change, not necessarily the cause of it, but accelerating the change.
@@ -1720,7 +1720,7 @@ But at any rate, this Angolmois character really got me going. I mean, I took th
 Yeah.
 
 [02:25:23] Caller 7 (Andre):  
-And so I seem to think that it's somebody from that's going to be from Turkey that might come out, as opposed to somebody from the far far east, like a Mongol, like a Genghis Khan or something, because Suleiman was called the Magnificent. And I was wondering what you thought about that. Well, then I tried to place the time of it for the seventh month because he's kind of obscure. I noticed in Nostradamus he leaves in that particular quatrain he left the word and out. He doesn't say like 1999 and seven months. He just says seven months. So it makes you wonder. Well, something might happen for seven months from this guy. I'm wondering about these contrails and chemtrails. Like I'm up in Reno here. When I was in L.A. I couldn't see it, but I've been seeing them spray in patterns. I mean, I've been taking a log now for like two months.
+And so I seem to think that it's somebody from that's going to be from Turkey that might come out, as opposed to somebody from the far far east, like a Mongol, like a Genghis Khan or something, because Suleiman was called the Magnificent. And I was wondering what you thought about that. Well, then I tried to place the time of it for the seventh month because he's kind of obscure. I noticed in Nostradamus he leaves in that particular quatrain he left the word and out. He doesn't say like 1999 and seven months. He just says seven months. So it makes you wonder. Well, something might happen for seven months from the sky. I'm wondering about these contrails and chemtrails. Like I'm up in Reno here. When I was in L.A. I couldn't see it, but I've been seeing them spray in patterns. I mean, I've been taking a log now for like two months.
 
 [02:26:10] John Hogue:  
 Okay, well, well, you know, before you go too far, let's catch a few of your many interesting comments. Yeah, I mean the non mil nefs son non non nefs moi. You know that's the first line, and yeah, it's very jerky in a classic Nostradamus ellipsis game where he drops all important linking words. It leaves it open to interpretation. I pulled my hair out for 20 years dealing with that. So it does leave it open. The it's a very interesting interpretation about Suleiman. It's important for people to understand that Nostradamus, when he talks about the East, there's a good chance he's also talking about the Near East because his prophecies, as far as his remote viewing is concerned, get more and more detailed the closer you get to southern France. They get more vague and less numerous when you go beyond. So that is something to consider. But it's a real minefield to try to untangle Nostradamus.

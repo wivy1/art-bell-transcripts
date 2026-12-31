@@ -1294,7 +1294,7 @@ And they- there was a big letter-writing campaign on the internet, on all the sc
 Yeah.
 
 [01:35:54] Michael Cremo:  
-Which made these people even more angry. So then they went to the FCC.
+Which made these people even more angry. So then they went to the FCC. Federal Communications-
 
 [01:36:00] Art Bell:  
 They went to the FCC?

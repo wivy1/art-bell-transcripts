@@ -158,7 +158,7 @@ Say again, please.
 Maybe they could wire you up and use you like the cat.
 
 [00:27:34] Caller 3:  
-Well, I am the cat. I'm the cat born in the year of the dog. On the cub, so I'm a crabby cat.
+Well, I am the cat. I'm the cat born in the year of the dog. On the cusp, so I'm a crabby cat.
 
 [00:27:43] Art Bell:  
 You know, somebody else will pass it along to me, and I'll get it on the air for you. I don't know what the current age restrictions are. I have a feeling the herniated disc probably would keep you out, but you certainly could give it a try. You could give it a shot. You know, it's funny thing. I was in the Air Force, of course, for four years, and I had my turn in the Far East here in the Far East. That's how I'm so familiar with the Far East and Southeast Asia. I spent a lot of time over here. In fact, I spent 10 years on the island of Okinawa, very similar climate to the Philippines where I am now. And after I got out of the military, I spent a lot of years considering whether I wanted to go back in or not. There were a lot of things about it that I really loved. I just really loved. So, what the current age restrictions are for the military? It's probably changing, would be my guess, and you might have a chance of getting in. They are getting a little desperate. East of the Rockies, you're on the air. Hi,
@@ -696,10 +696,16 @@ Well, they keep saying not. No, I found some new ideas that seem very promising,
 All right, let me ask you: Are you talking about SETI?
 
 [01:07:40] Caller 9 (William):  
-Yeah, yeah, you're, yeah, you're right, SETI. I'm mispronouncing it. I'm sorry.
+Yeah, yeah, you're, yeah, you're right, SETI.
+
+[01:07:43] Art Bell:  
+Oh, okay.
+
+[01:07:43] Caller 9 (William):  
+I'm mispronouncing it. I'm sorry.
 
 [01:07:45] Art Bell:  
-That's all right.
+All right. That's all right.
 
 [01:07:47] Caller 9 (William):  
 But here's my thinking about it: If someone is so advanced that they've already figured out anti-gravity to be able to visit the Earth, then they're not using radio waves or anything remotely resembling radio waves to communicate with. Because if I tried to call you and using radio waves, it would take 20 billion years for a radio wave to go across the universe, and 20 billion years for it to come back. Well, if they figured out anti-gravity, then they're communicating with gravity waves, and somebody has -
@@ -714,10 +720,16 @@ Hi, Art. This is Mark at Fallon, Nevada.
 Yes, sir.
 
 [01:09:31] Caller 10 (Mark):  
-Hey, I lived in Tucson about 11 years ago. I wanted to ask you if you think this might have been an abduction. I was driving down Sandario Road, mile sixty-two. That's dark in the road at a dip, translucent. I'd say orange. Probably 30 feet at the top, 30 feet high, 20 feet at the top. It was an inverted triangle, translucent. Went through the jet. My car died. I lost 17 minutes. I was going to my girlfriend's house at the time, and got to her house. Called the Air Force. Nothing was in the air. Nothing at all, whatsoever. She noticed a little bloody spot in the back of my neck. It's like a little V, and it's now a cute little white scar behind my right ear. Now I've tried calling other people and talking to this and that and the other thing, and nobody's ever been able to give me an explanation or anything, or if there's ever been an amnesia event that looked like that that anybody's ever experienced.
+Hey, I lived in Tucson about 11 years ago. I wanted to ask you if you think this might have been an abduction. I was driving down Sandario Road, mile sixty-two. That's dark in the road at a dip, translucent. I'd say orange. Probably 30 feet at the top, 30 feet high, 20 feet at the top. It was an inverted triangle, translucent. Went through the jet. My car died. I lost 17 minutes. I was going to my girlfriend's house at the time, and got to her house. Called the Air Force. Nothing was in the air. Nothing at all.
+
+[01:10:09] Art Bell:  
+Mm-hmm.
+
+[01:10:10] Caller 10 (Mark):  
+Whatsoever. She noticed a little bloody spot in the back of my neck. It's like a little V, and it's now a cute little white scar behind my right ear. Now I've tried calling other people and talking to this and that and the other thing, and nobody's ever been able to give me an explanation or anything, or if there's ever been an amnesia event that looked like that that anybody's ever experienced.
 
 [01:10:34] Art Bell:  
-How do you know that you had 17 missing minutes?
+Mm-hmm. How do you know that you had 17 missing minutes?
 
 [01:10:37] Caller 10 (Mark):  
 Well, my friend, I had my watch on, and I look when I looked at the thing, I looked down at my watch, and it was like, okay, I'm late, and the car died, and it. The last thing I remember was kind of rolling up out of an arroyo, and the next thing I looked back down, it was a wind-up watch. It wasn't electronic. It was a Bulova, and there it was. And -

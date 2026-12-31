@@ -920,7 +920,7 @@ So in other words, whatever. I just bear with me because some of this is pretty 
 It sounds pretty wild, but it's you know it's all documented. That's the good part about it.
 
 [01:12:44] Art Bell:  
-Well, you know, if all of this is so well documented as to be ironclad, then why aren't you ironclad right now?
+Uh-huh. Well, you know, if all of this is so well documented as to be ironclad, then why aren't you ironclad right now?
 
 [01:12:54] John Hutchison:  
 Well, I'm not ironclad. I'm sort of open and don't have much.
@@ -1763,7 +1763,7 @@ Oh, they didn't see it.
 You didn't see it.
 
 [01:52:02] John Hutchison:  
-Those situations. I got sponsored for 130,000 US, and sponsored by Germany for 130,000. And
+One of those situations. I got sponsored for 130,000 US, and sponsored by Germany for 130,000. And
 
 [01:52:08] Art Bell:  
 That's indeed significant.
@@ -2447,13 +2447,7 @@ Yeah, maybe that would work.
 Yeah,
 
 [02:18:57] John Hutchison:  
-Wouldn't that be fun?
-
-[02:18:58] Art Bell:  
-But
-
-[02:18:59] John Hutchison:  
-They are good tapes. There's no tomfoolery here. There.
+Wouldn't that be fun? But they are good tapes. There's no tomfoolery here. There.
 
 [02:19:02] Art Bell:  
 Well, yeah, it's not much money not to prove what you claim is the truth. Four hours. It's a long time. All right.

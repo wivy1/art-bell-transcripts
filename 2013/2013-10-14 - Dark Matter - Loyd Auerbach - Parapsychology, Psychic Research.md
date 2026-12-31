@@ -364,7 +364,13 @@ Yes.
 That happens too. And the research process that is used by Windbridge, for example, and it's kind of an outgrowth of the work of Gary Schwartz. It's now Dr. Julie Beischel who does it. You know, it removes even the feedback element. There's no feedback that the medium gets from the sitter whatsoever. In fact, the medium only gets the first name of the person they're supposed to contact, and the sitter is supposed who doesn't even hear what the response is at that point is supposed to mentally try to tell their uncle Harry, please go talk to the medium because we're doing this right now. So there's a kind of a separation, and it's a it's more than a double-blind experiment. It's something like a quintuple blind experiment at this point.
 
 [00:37:55] Art Bell:  
-I mean, we're talking about two things here: one, being able to connect to a loved one on the other side, and two, verifying there is an another side.
+I mean, we're talking about two things here: one, being able to connect to a loved one on the other side,
+
+[00:38:01] Loyd Auerbach:  
+Right.
+
+[00:38:01] Art Bell:  
+And two, verifying there is an another side.
 
 [00:38:05] Loyd Auerbach:  
 Well, and there is an element that one aspect that is very difficult for us to parse out, and that is that it you know if it's something for example, if something you knew-if you asked about Ramona and asked the questions of the medium, and the medium gave you the answers, and you were immediately, well, that's correct. The fact that you knew the answers and you're sitting right there is a problem, because what if the medium is actually just picking it up from you? The medium might be fairly sincere and may actually believe.
@@ -607,7 +613,13 @@ Yes and no. Yes and no. My colleague Ed May was the director, program director o
 What do you know? What do you know? What do you know about?
 
 [00:58:13] Loyd Auerbach:  
-Actually not as much as people think it is. It's pretty interesting that when I was reading their accounts, the accounts of these, one of whom was the guy was the second in command of the KGB when it when the Soviet Union fell. They, I mean, they did a lot of psychic research, and in fact, in the Chechnya war, there were trained psychics like remote viewers in the tanks, in some of the tanks on the front line.
+Actually not as much as people think it is. It's pretty interesting that when I was reading their accounts, the accounts of these, one of whom was the guy was the second in command of the KGB when it when the Soviet Union fell.
+
+[00:58:27] Art Bell:  
+Right.
+
+[00:58:28] Loyd Auerbach:  
+They, I mean, they did a lot of psychic research, and in fact, in the Chechnya war, there were trained psychics like remote viewers in the tanks, in some of the tanks on the front line.
 
 [00:58:38] Art Bell:  
 Wow!
@@ -619,7 +631,7 @@ So they had people, and they've used psychics for law enforcement too, within th
 Okay, let's go back for a second to the Russians having remote viewers in tanks. Now that's really you would not have expected, or I wouldn't have expected they went to that extent.
 
 [00:59:48] Loyd Auerbach:  
-Well, you know, if you have
+Well, you know, if you have a psychic-
 
 [00:59:49] Art Bell:  
 So was somebody in there saying, "Look, instead of where we're going, turn 270 degrees. You know, we've got an enemy over there." How did that work? Do you know?
@@ -688,10 +700,22 @@ All right. So basically, are we talking about an amplifier?
 Not necessarily an amplifier for psychic ability, but a power source that could be adapted to weaponry or other things that the mind, you know, somebody's psychic ability would fuel.
 
 [01:03:11] Art Bell:  
-All right, define psychic weaponry. I'm trying to understand. I mean, I understand a guy sitting in a tank saying, "Go that away," but psychic.
+All right, define psychic weaponry. I'm trying to understand. I mean, I understand a guy sitting in a tank saying, "Go that away," but psychic weaponry?
 
 [01:03:20] Loyd Auerbach:  
-Well, you mentioned the word "amp." Missed the word "amp." Amplifier. Amplifier is one of the things they're trying to do. The other is that they were trying to make weapons of psychics. So the idea is that, and there was there were habit experiments where people have tried to stop the heart of a frog, or you know, we've seen science fiction movies where people have tried to kill someone psychically,
+Well, you mentioned the word "amp." Missed the word "amp." Amplifier. Amplifier is one of the things they're trying to do.
+
+[01:03:25] Art Bell:  
+That's right. Uh-huh.
+
+[01:03:26] Loyd Auerbach:  
+The other is that they were trying to make weapons of psychics. So the idea is that, and there was there were habit experiments where people have tried to stop the heart of a frog, or
+
+[01:03:37] Art Bell:  
+Uh-huh.
+
+[01:03:37] Loyd Auerbach:  
+You know, we've seen science fiction movies where people have tried to kill someone psychically,
 
 [01:03:42] Art Bell:  
 Right,
@@ -1237,10 +1261,16 @@ Yeah. So being in Northern California, you can't help but be interested in wine,
 Wow! All right, it is my experience that we are told most things that we love that really, really taste good, delicious, and you crave them-they're not good for you.
 
 [01:44:22] Loyd Auerbach:  
-Well, in chocolate's case, that is not true. Chocolate is the most craved substance on the planet. That's by all polls, apparently.
+Well, in chocolate's case, that is not true.
+
+[01:44:25] Art Bell:  
+Really?
+
+[01:44:25] Loyd Auerbach:  
+Chocolate is the most craved substance on the planet. That's by all polls, apparently.
 
 [01:44:29] Art Bell:  
-I believe that. I believe it.
+Oh, I believe that. I believe it.
 
 [01:44:31] Loyd Auerbach:  
 And you know, maybe the sugar in it's not good for you. Although, if you have really dark chocolate, you don't get a lot of sugar to begin with. But the chocolate itself-every study that has been coming out of chocolate of cacao has shown positive benefits, health benefits for people. And where it's bad is if you eat too much of it, which is the same for anything, for that matter.

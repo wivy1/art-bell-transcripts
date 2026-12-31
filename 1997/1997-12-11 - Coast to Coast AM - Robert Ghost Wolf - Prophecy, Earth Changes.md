@@ -389,7 +389,7 @@ But it's a matter of discerning and trusting your soul, because when you go ther
 I'd kind of like to know what fasting does, and we're at the top of the hour here, so we'll break off and we'll jump back into this as we come back. Robert Ghost Wolf is my guest, and I would warn those of you who are not ready for heavy information, it might be time to tune out.
 
 [00:41:40] Art Bell:  
-Now again, here, once again, here I am. Good morning, everybody. My guest today is Robert. He's an American of mixed, and he is here to bring a message that, frankly, yeah. But from the way he sort of gave us a preamble up here, I think it's going to be very of the sort. I would warn you about. Okay, and when I say that, I mean it. No doubt, will be disturbing information. So if that bothers you might want to take this opportunity to out tune. That's right, tune out, and have the children safely sequestered. And while we're on that subject, there's a little something I've got here. I mentioned it earlier, and I'm going to mention it one more time because it is the funniest thing that I think I've ever heard my whole life. A policeman, an officer in Buffalo, and I began an email communication. He knew I was a 911 dispatcher, and he sent me the funniest 911 call that I have ever heard in my whole life. I guess from Buffalo, and there is so much bad language in it that there is no way it could be aired without destroying the integrity. The integrity, without destroying the riotous nature of the call itself. It was integral to the reason it was funny. One of the reasons it was funny, and this thing is, I'm telling you will, you know, in this day and age of bad news, and there's a lot of it. Every now and then you've got to kick back and laugh a little bit, or you'll cry, and this will cause you to kick back and laugh a lot. So since I can't play it on the air, what I've done is I've put it on the website with a great warning about the bad language. It is in the RealAudio format, which means you can download it and save it if you want to. Play it again and again. It's worth playing again and again for your friends, or just simply listen to it on the website. That's `www.artbell.com`, and it is the first item in the new area. So look for it. Go up there right now and look for it. I'm telling you, it is absolutely a riot. I wish I could play it on the air, but it would just lose everything if you took language out. God, that was funny. That's item one. Item two, before we get back to Robert Ghost Wolf, is as you know, I have a stupendous website, and I think everybody out there should know that the relationship between this program and the website is sort of a semi-official one. In other words, the network nor myself derive any income at all from the website. The website began long ago with, well, actually, let me ask ye master of the website, the current incarnation of our website, that would be `www.rfl.com`. This is Keith Rowland. Keith.
+Now again, here, once again, here I am. Good morning, everybody. My guest today is Robert. He's an American of mixed, and he is here to bring a message that, frankly, yeah. But from the way he sort of gave us a preamble up here, I think it's going to be very of the sort. I would warn you about. Okay, and when I say that, I mean it. No doubt, will be disturbing information. So if that bothers you might want to take this opportunity to out tune. That's right, tune out, and have the children safely sequestered. And while we're on that subject, there's a little something I've got here. I mentioned it earlier, and I'm going to mention it one more time because it is the funniest thing that I think I've ever heard my whole life. A policeman, an officer in Buffalo, and I began an email communication. He knew I was a 911 dispatcher, and he sent me the funniest 911 call that I have ever heard in my whole life. I guess from Buffalo, and there is so much bad language in it that there is no way it could be aired without destroying the integrity. The integrity, without destroying the riotous nature of the call itself. It was integral to the reason it was funny. One of the reasons it was funny, and this thing is, I'm telling you will, you know, in this day and age of bad news, and there's a lot of it. Every now and then you've got to kick back and laugh a little bit, or you'll cry, and this will cause you to kick back and laugh a lot. So since I can't play it on the air, what I've done is I've put it on the website with a great warning about the bad language. It is in the RealAudio format, which means you can download it and save it if you want to. Play it again and again. It's worth playing again and again for your friends, or just simply listen to it on the website. That's `www.artbell.com`, and it is the first item in the new area. So look for it. Go up there right now and look for it. I'm telling you, it is absolutely a riot. I wish I could play it on the air, but it would just lose everything if you took language out. God, that was funny. That's item one. Item two, before we get back to Robert Ghost Wolf, is as you know, I have a stupendous website, and I think everybody out there should know that the relationship between this program and the website is sort of a semi-official one. In other words, the network nor myself derive any income at all from the website. The website began long ago with, well, actually, let me ask ye master of the website, the current incarnation of our website, that would be `www.artbell.com`. This is Keith Rowland. Keith.
 
 [00:45:06] Keith Rowland:  
 Good morning.
@@ -1147,11 +1147,17 @@ All right, you did very well. Stand by, Robert. Thank you. I intentionally, I ju
 [02:06:02] Art Bell:  
 Well, here I am, and I think I just want to hear a little bit of this and sort of recover a little bit. Here's somebody who just faxed me. Hi, Art, from today's news right before your broadcast. Our winds in the valley yesterday translated into incredible Santa Ana winds in California, and gusts of 110 to 125 miles per hour were recorded today. By the way, I saw that blue pyramid on CBS. I didn't connect it to yours because it was just an up tilted piece of ice shaped just like a pyramid, but the report nevertheless was an interesting quickening report because it was all about how the glaciers in Alaska have retreated to unprecedented levels never before seen. It was scary, very scary. I presume you know what you're hearing. This is Ghost Dance by Cusco. All right, let's proceed. Let me give you some more information. Not only have we totally murdered my website, `www.artbell.com`, don't bother, it's dead. But the Ghost Lodge website is dead, and I don't just mean down because of traffic, I mean dead. I understand that Robert had about 40 phone lines available for his material. He told me during the break that it died too. And I gave out the number for my book just before the top of the hour, and all I can get is a busy. So, this is the- this is the night technology died. Oh, my God. Anyway, we're going to get to your calls. I think that now is the appropriate thing to do. What a night! I've spent some strange and unusual nights in radio, and this one goes down right near the top of the list. The Institute of Holistic Theology is accredited by the American Association of Drugless Practitioners Certification and Accreditation Board. For more information, call 1-800-949-HEAL. All right. What a strange night. I'm going to give you the numbers. Go ahead and write them down. And here's what you can do. If you cannot get through tonight, it's that kind of a night. Just write them down and give you know give it a try during the day. To get Robert Ghost Wolf's materials, you call 1-800-905-8367. Let me give it to you again. Write it down, please. 1-800-905-8367. With regard to my books, you're welcome to give it a try at 1-800-864-7991. That's 1-800-864-7991. And I don't know. This has just been a rough night on technology. Robert, welcome back.
 
-[02:12:02] Robert Ghost Wolf:  
-How are you? Still in there?
+[02:12:04] Robert Ghost Wolf:  
+How are you?
 
-[02:12:07] Art Bell:  
-Well, we're still broadcasting. Yeah, yeah, right. Hello there. I hope we are. It really has been strange. I have never seen this much go down ever. I understand that your lines actually went down for a while.
+[02:12:05] Art Bell:  
+Uh-
+
+[02:12:05] Robert Ghost Wolf:  
+Still in there? Well, we're still broadcasting.
+
+[02:12:08] Art Bell:  
+Yeah, yeah, right. Hello there. I hope we are. It really has been strange. I have never seen this much go down ever. I understand that your lines actually went down for a while.
 
 [02:12:21] Robert Ghost Wolf:  
 Well, I think it's pretty much the same thing as yours. You know, it's hard for me here because where I am is not where the phone banks are, and what we're talking about with me is it's national phone banks, so one rolls over into another, and they're just getting busy signals.
@@ -1205,10 +1211,16 @@ Yeah, does that make sense?
 Oh yeah, makes perfect sense.
 
 [02:14:17] Art Bell:  
-All right, all right. Thank you very much for the call. Wildcard line, you're on with Robert Ghost Wolf.
+All right, all right. Thank you very much for the call. Wildcard line, you're on with Robert Ghost Wolf. Hello.
 
 [02:14:23] Caller 2:  
-Hello, pleasure. Hi, Art. Hi, Robert. Calling from Indian Springs. I got a couple questions. If the Star People are privy to the coming disasters, why haven't, in your opinion, Robert, the Star People repaired or prevented the coming thunders altogether, saving them a lot of work? Then I got another question.
+Pleasure. Hi, Art. Hi, Robert. Calling from Indian Springs.
+
+[02:14:26] Robert Ghost Wolf:  
+Hello.
+
+[02:14:27] Caller 2:  
+I got a couple questions. If the Star People are privy to the coming disasters, why haven't, in your opinion, Robert, the Star People repaired or prevented the coming thunders altogether, saving them a lot of work? Then I got another question.
 
 [02:14:41] Robert Ghost Wolf:  
 They have intervened. They've intervened many times. A lot of the fireballs that we see in the sky, the green lights, the blue lights, right, that go through the sky, these have all been sent here to help us protect our atmosphere and help things.
@@ -1366,8 +1378,14 @@ The people or the beasts?
 [02:20:13] Caller 5 (Gordon):  
 The people, the Indian.
 
-[02:20:17] Robert Ghost Wolf:  
-They were here. Okay, I don't think it was even records of the fact that maybe 500 years ago they were still hunting mastodons in New Mexico.
+[02:20:16] Robert Ghost Wolf:  
+Yeah, they were here.
+
+[02:20:18] Caller 5 (Gordon):  
+Okay, so you don't think it was passed on-
+
+[02:20:19] Robert Ghost Wolf:  
+There's even records of the fact that maybe 500 years ago they were still hunting mastodons in New Mexico.
 
 [02:20:28] Caller 5 (Gordon):  
 Okay. The second is I am from Canada originally, and I spent some time with the Kaska and the Tahltan Indian. I don't know if you're familiar with them.
@@ -1421,7 +1439,13 @@ No, I'm trying to clarify. I'm sorry. I'm trying to communicate a lot. Like I sa
 What was the first question?
 
 [02:22:36] Caller 6 (David):  
-Okay, that was it. What did you get my fax? Okay, never mind. You got my fax. I'm just wondering if you paid attention to it. Just because in itself it's important. What I'm really trying to say is that I know you're going to cut me off because I'm involved in radio, and you're thinking that I'm not saying anything.
+Okay, that was it. What did you get my fax? Okay, never mind. You got my fax. I'm just wondering if you paid attention to it. Just because in itself it's important. What I'm really trying to say-
+
+[02:22:46] Art Bell:  
+Uh-huh.
+
+[02:22:47] Caller 6 (David):  
+Is that I know you're going to cut me off because I'm involved in radio, and you're thinking that I'm not saying anything.
 
 [02:22:52] Art Bell:  
 You're not yet.
@@ -1502,7 +1526,10 @@ Robert, stand by. Everybody, stand by. This is Coast to Coast AM.
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:27:23] Art Bell:  
-Once again, here I am. I have never seen such a pun intended, of technological destruction in the path of a radio program before, but we do have our website backup. My site is back up at `www.artbell.com`. There is a riotous 911 call that you've got to download and listen to, or just listen to it on the site. It is hilarious. It contains some very severe language, so be warned. But it could only be put up that way, so keep it away from the children. But I think you'll find it to be a riot. It was sent to me by a police officer in Buffalo, New York. It's a riot, and then of course Keith came on earlier, and you can vote for the Webby's. We have been nominated, I guess, for the what would you call it the Oscars, the Academy Awards of web pages, and you can vote. So we're hoping you will vote for us, and we're hoping the website will stay up. Anyway, it is back up right now at `www.artbell.com`. Now back to Robert Ghost Wolf and our caller. Caller, what else can we do for you?
+Once again, here I am.
+
+[02:29:57] Art Bell:  
+I have never seen such a web, pun intended, of technological destruction in the path of a radio program before, but we do have our website back up. My site is back up at `www.artbell.com`. There is a riotous 911 call that you've got to download and listen to, or just listen to it on the site. It is hilarious. It contains some very severe language, so be warned. But it could only be put up that way, so keep it away from the children. But I think you'll find it to be a riot. It was sent to me by a police officer in Buffalo, New York. It's a riot, and then of course Keith came on earlier, and you can vote for the Webby's. We have been nominated, I guess, for the what would you call it the Oscars, the Academy Awards of web pages, and you can vote. So we're hoping you will vote for us, and we're hoping the website will stay up. Anyway, it is back up right now at `www.artbell.com`. Now back to Robert Ghost Wolf and our caller. Caller, what else can we do for you?
 
 [02:31:18] Caller 8 (Andy):  
 Okay, I'm sorry. What I was saying, what I was trying to get at, was the not the Gnostic texts of the Nag Hammadi state that one of the things in the very beginning of it is it states that these are intended to have been discovered at the ending times or whatever you want to call it. The point I'm making is one of the Gnostic tenets that we're talking about was that the world is continually falling, quote unquote. Not in the sense of not in the sense most people think of, but it is gaining a density and the density can be measured in terms of time. As it grows more dense, it gains time, it gains stuff, it gains amount of people, procreation, things like this. And it's very interesting to me when you look back at the time in which these things were written and hidden and didn't surface until now, that there was no way that these people could have known at least by conventional methods that we would be living in a world in which the times of life had increased so much, the rapidity, the sheer amount of stuff that we produce, the sheer amount of people on this planet, and what it talks about in the text, at least in some places, is one of the things it says about it. And I think this is what's really important. At least what I'm trying to call about is that what's important is it's not real. It's not just a matter of changing the way we physically act. We have to take it. The quote I believe is actually, you have, you were once one, but you have made yourself two. But now that you are two, what will you do? We have to bring ourselves back. We have to step away from the polarity that we have created in our own lives in our own psyches.

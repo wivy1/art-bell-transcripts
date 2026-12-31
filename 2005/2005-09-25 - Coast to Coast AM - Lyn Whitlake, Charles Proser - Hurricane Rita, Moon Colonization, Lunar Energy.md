@@ -1601,7 +1601,7 @@ Hi there.
 Firstly, I'd like to say that I've been listening to your show since I was about a junior in high school, and that's about 11 years. And now that you're only on twice a month, I appreciate you more than ever.
 
 [01:55:02] Art Bell:  
-I'll bless your.
+Oh, bless your heart. Thank you.
 
 [01:55:03] Caller 8:  
 So, secondly, I'd like to ask your guest. Now that, to put it mildly, I'm having a little trouble in trusting the federal government to provide for our best interests.
@@ -1832,13 +1832,19 @@ I don't know that I'm the technologist to do this. I'd love to do it to make mor
 I personally know some rich people, as you put it, Chip, who are working on, for example, hotels in space.
 
 [02:15:19] Charles Proser:  
-Yes, I know the person you're speaking of. I don't know him personally, but I know he's in Vegas.
+Yes, I know the person you're speaking of.
+
+[02:15:21] Art Bell:  
+Uh-huh.
+
+[02:15:21] Charles Proser:  
+I don't know him personally, but I know he's in Vegas.
 
 [02:15:23] Art Bell:  
-He well, as a matter of fact, yeah.
+He- well, as a matter of fact, yes.
 
 [02:15:25] Charles Proser:  
-There's also Jeff Bezos, Paul Allen.
+Yeah, there's also Jeff Bezos, Paul Allen, Elon Musk.
 
 [02:15:28] Art Bell:  
 And these people are actively working in that direction.

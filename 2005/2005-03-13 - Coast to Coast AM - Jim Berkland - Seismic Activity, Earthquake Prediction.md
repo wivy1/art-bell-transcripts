@@ -53,7 +53,13 @@ Really?
 Yeah.
 
 [00:11:58] Art Bell:  
-Well, that's also what Willie does, not on vegetable oil, but on biodiesel. The whole concept is fascinating, and if it really can be done, then come on, let's think about it a little bit. It would help the American farmer, right? Tremendously. It would help all of us because we need not chase after all this very expensive, both in terms of money and lives, foreign oil. And we can begin doing it right now. I mean, right now. If you're a trucker, there's not a thing in the world. If there is any drawback to some of these diesel mixtures, it's that in cold weather, or if you let it sit for a very long time, it might congeal in some way. But in the case of a truck driver, you know where that truck is constantly in use. No problem, fill her up. West of the Rockies, you're on the air. Hi.
+Yeah. Well, that's-
+
+[00:11:59] Caller 1 (Phil):  
+Yeah.
+
+[00:11:59] Art Bell:  
+That's also what Willie does, not on vegetable oil, but on biodiesel. The whole concept is fascinating, and if it really can be done, then come on, let's think about it a little bit. It would help the American farmer, right? Tremendously. It would help all of us because we need not chase after all this very expensive, both in terms of money and lives, foreign oil. And we can begin doing it right now. I mean, right now. If you're a trucker, there's not a thing in the world. If there is any drawback to some of these diesel mixtures, it's that in cold weather, or if you let it sit for a very long time, it might congeal in some way. But in the case of a truck driver, you know where that truck is constantly in use. No problem, fill her up. West of the Rockies, you're on the air. Hi.
 
 [00:12:55] Caller 2:  
 Hi, Art.
@@ -1957,7 +1963,19 @@ Yes. Mm-hmm.
 And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So they're in that solid core, reacting to the liquid core and mantle, apparently they're spinning in different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then -
 
 [02:18:15] Art Bell:  
-The sonic boom registering 2.7.
+Then the sonic booms
+
+[02:18:16] Jim Berkland:  
+Oh, yeah.
+
+[02:18:16] Art Bell:  
+Registering
+
+[02:18:17] Jim Berkland:  
+Yes.
+
+[02:18:17] Art Bell:  
+2.7.
 
 [02:18:18] Jim Berkland:  
 Now, a P wave is really a sound wave traveling through the Earth, and it's a push-pull like a slinky. You have a in one hand and give it a jolt, and you can see the wave passing longitudinally through the slinky, and it's the compression rarefaction. So, when the sound wave hits the ground, it's like an explosion, really, and so P waves mostly form underground and come out to the Earth's surface, and then you can hear them in the deep, low-frequency rumble.
@@ -2215,7 +2233,7 @@ But look at come to my website. Visit my website and subscribe to my newsletter,
 No, wait. So anyway, that's an important question. This is an important question for your own credibility, and you're saying it's right around 70%, right?
 
 [02:29:15] Jim Berkland:  
-Yeah.
+Yes.
 
 [02:29:16] Art Bell:  
 That's a big item. Does that answer your question, caller?
@@ -2272,13 +2290,19 @@ Rocking through the night this night with Jim Berkland. He predicts earthquakes,
 It's PO Box 1926. That was four years before I was born. 1926. Glen Ellen, G-L-E-N E-L-L-E-N, California, and the zip is 95442.
 
 [02:36:31] Art Bell:  
-And you personally put them all in the envelope and lick those envelopes shut.
+And you personally put them all in the envelope and lick
+
+[02:36:34] Jim Berkland:  
+Yep.
+
+[02:36:35] Art Bell:  
+Those envelopes shut.
 
 [02:36:36] Jim Berkland:  
 Yes, I'm the one. It took me about three months that last time.
 
 [02:36:41] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:36:42] Jim Berkland:  
 But that was for free. When I asked for a couple of bucks, the numbers go way down.
@@ -2635,16 +2659,28 @@ Yeah. Hi there, and good morning to you, gentlemen. Thank you for taking my call
 Sure.
 
 [02:52:02] Caller 24:  
-I wanted to ask Jim about when they dig into. Actually, I'm really sensitive to Earth's movements. I've had multiple injuries, and that's one of the reasons. Plus, I've lived on the West Coast, and I've felt earthquakes, and I've been over in Europe, and I know the feeling in the big cities with the underground and what like the trains and that that are underground. And when they tunnel underground like that, and they're putting an underground tunnel, does that have any effect elsewhere on the Earth? Like if there's tunnelling going on, would that be
+I wanted to ask Jim about when they dig into. Actually, I'm really sensitive to Earth's movements. I've had multiple injuries, and that's one of the reasons. Plus, I've lived on the West Coast, and I've felt earthquakes, and I've been over in Europe, and I know the feeling in the big cities with the underground and what like the trains and that that are underground. And when they tunnel underground like that, and they're putting an underground tunnel, does that have any effect elsewhere on the Earth? Like if there's tunnelling going on, would that be-
 
 [02:52:38] Jim Berkland:  
-Not miles away? Not miles away. In the county building, we're on the seventh floor, and all the women, especially, began to complain they were feeling earthquakes. Well, it turns out they were building the electric rail and the jackhammers out in the street, really vibrating up the columns of the building a few, you know, 50 yards away, and vibrating the building. And so, after they finished the jackhammers, the little microquakes ended.
+Not miles away.
+
+[02:52:40] Caller 24:  
+Not miles away?
+
+[02:52:40] Jim Berkland:  
+In the county building, we're on the seventh floor, and all the women, especially, began to complain they were feeling earthquakes. Well, it turns out they were building the electric rail and the jackhammers out in the street
+
+[02:52:53] Art Bell:  
+Really?
+
+[02:52:53] Jim Berkland:  
+Were vibrating up the columns of the building a few, you know, 50 yards away, and vibrating the building. And so, after they finished the jackhammers, the little microquakes ended.
 
 [02:53:05] Art Bell:  
 So, and there are people though that are also sensitive in the way she described, aren't there?
 
 [02:53:11] Jim Berkland:  
-No doubt.
+Right. No doubt.
 
 [02:53:14] Art Bell:  
 Is there one single place where these people report their feelings, Jim?

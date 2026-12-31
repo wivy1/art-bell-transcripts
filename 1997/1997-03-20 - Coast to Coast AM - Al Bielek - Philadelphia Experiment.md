@@ -140,7 +140,19 @@ And according to the textbooks, the lines of force go from the north pole to the
 Okay.
 
 [00:11:01] Al Bielek:  
-And they interconnect in a more or less linear manner, which is not true, because there is apparatus exists today to prove that the magnetic field of the north pole does not cross over and to the south pole or vice versa, there is a wall in the middle called the Bloch wall, where the two fields intermingle, and this is actually observable with the proper equipment. It's not observable by using the old tried and true method of iron filings, because what you do when you use iron filings is you magnetize each one of those little pieces of iron, and they all become magnets in a line, and they all line up like there was no external field.
+And they interconnect in a more or less linear manner, which is not true, because there is apparatus exists today to prove that the magnetic field of the north pole does not cross over and to the south pole or vice versa, there is a wall in the middle called the Bloch wall, where the two fields intermingle.
+
+[00:11:20] Art Bell:  
+Mm-hmm.
+
+[00:11:21] Al Bielek:  
+And this is actually observable with the proper equipment. It's not observable by using the old tried and true method of iron filings, because what you do when you use iron filings is you magnetize each one of those little pieces of iron.
+
+[00:11:34] Art Bell:  
+Mm.
+
+[00:11:35] Al Bielek:  
+And they all become magnets in a line, and they all line up like there was no external field.
 
 [00:11:39] Art Bell:  
 That's true.
@@ -1367,7 +1379,13 @@ Right.
 I'm Dr. John von Neumann. I said you couldn't be. We just left him about an hour or so ago. He's a much younger man. He looked at us a little bit sternly and in his typical brogue, says, "Gentlemen, I am the same Dr. von Neumann you knew in 1943. This is 1943. It's 1983, and you're at Montauk, Long Island. Welcome," or something to that effect. Well, we didn't believe him. We thought he was a bit off his rocker, whoever he was.
 
 [01:22:36] Art Bell:  
-Yeah, of course. All right, that's a great place for a cliffhanger. Al, hold on, relax, grab a cup of something. We'll be back to you shortly. You're listening to what I think is a historic interview. He's about 70 now, venerable. Al Bielek. I'm Art Bell. This is CBC.
+Yeah, of course.
+
+[01:22:37] Al Bielek:  
+But-
+
+[01:22:38] Art Bell:  
+All right, that's a great place for a cliffhanger. Al, hold on, relax, grab a cup of something. We'll be back to you shortly. You're listening to what I think is a historic interview. He's about 70 now, venerable. Al Bielek. I'm Art Bell. This is CBC.
 
 [01:23:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

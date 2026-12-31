@@ -788,7 +788,13 @@ Right.
 Tell me about this photograph. It's a pretty intriguing photograph, I must say, and I'll hold it up for those who are watching on the web.
 
 [01:20:31] Jim Marrs:  
-Well, I'll be the first to tell you that this is not an Independence Day craft. This, in all probability, is a temperature inversion, but I published that because this Jim Cuffel brought that to me, showed me to me. It was such a just an intriguing looking photograph. He took that in the skies near Antioch, Illinois, on November the 10th, 1996, and it was just an intriguing photograph. But I wanted to include that to show what kind of things are up there that we don't often see and could mistake for a UFO. Because I'm sure you'll agree with me. There undoubtedly there are some hoaxes and there are some misinterpretations of natural phenomena.
+Well, I'll be the first to tell you that this is not an Independence Day craft. This, in all probability, is a temperature inversion, but I published that because this Jim Cuffel brought that to me, showed me to me. It was such a just an intriguing looking photograph. He took that in the skies near Antioch, Illinois, on November the 10th, 1996, and it was just an intriguing photograph. But I wanted to include that to show what kind of things are up there that we don't often see and could mistake for a UFO. Because I'm sure you'll agree with me. There undoubtedly there are some hoaxes and there are some misinterpretations
+
+[01:21:14] Art Bell:  
+Oh yes.
+
+[01:21:14] Jim Marrs:  
+Of natural phenomena.
 
 [01:21:15] Art Bell:  
 Oh yes,

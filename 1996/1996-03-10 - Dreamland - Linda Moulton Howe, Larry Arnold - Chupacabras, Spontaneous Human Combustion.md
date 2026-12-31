@@ -680,7 +680,7 @@ There are two ways. They can go to the local bookstore and either purchase it of
 Oh, really?
 
 [01:11:38] Larry Arnold:  
-The price of the book at either location is $24.95. It is hardcover, handline art, photographs, as you said. It's in excess of 500 pages, actually, when you count the front matter.
+The price of the book at either location is $24.95. It is hardcover, has line art, photographs, as you said. It's in excess of 500 pages, actually, when you count the front matter.
 
 [01:11:48] Art Bell:  
 All right.

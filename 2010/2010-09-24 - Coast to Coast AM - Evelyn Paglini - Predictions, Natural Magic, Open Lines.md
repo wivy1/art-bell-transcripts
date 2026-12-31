@@ -137,7 +137,13 @@ Thank you.
 I wanted to actually, I wanted to talk about something else, but I wanted to make a quick comment, if I may, about the situation with the newborn, when I hear that story, I don't so much hear-I mean, it is obviously a miracle of some sorts-but what I hear is shocking ignorance of the medical community in this case, you know, in their attitude towards newborns. Perhaps, maybe, you know, what they said there was no detectable heartbeat. Maybe that just means that whatever instrumentation they were using is not sufficient for newborns in natural childbirth.
 
 [00:33:30] Art Bell:  
-Maybe, but this was a neonatal unit in Australia, you know, in you know, with the latest of everything, and
+Maybe, but this was a neonatal unit in Australia, you know, in you know, with the latest of everything,
+
+[00:33:38] Caller 4 (Angelina):  
+Yeah.
+
+[00:33:38] Art Bell:  
+And-
 
 [00:33:39] Caller 4 (Angelina):  
 Exactly, maybe it's not appropriate for newborns. Maybe what they what MDs think. I'm sorry for cutting you off, but maybe what MDs think of as being, you know, high tech and you know, blah blah blah, is not appropriate for on newborns. In new natural childbirth, they generally do immediately put the baby right on the mother's breast, so that the baby, who's heard her heartbeat for nine months, can hear the mother's heartbeat immediately as soon as they're born, and that stimulates it. And it's not uncommon in natural childbirth for a baby that's you know somewhat unresponsive as soon as it comes out, when it's put on the mother's chest, it immediately kicks in, or soon you know warms up and kicks in, and you know comes to what we term as to life. Maybe we need to apply different, or MDs need to apply different standards to infants. How about that theory? You know.
@@ -443,7 +449,7 @@ No, we don't.
 I hate to be that flip, but you know,
 
 [01:01:57] Evelyn Paglini:  
-He's a glutton.
+See, the glut is so-
 
 [01:01:57] Art Bell:  
 In the old days, Evelyn, when we had you know economic boom times, and then I mean, there's a business cycle, you know, up and down and up and down. I understand that, but in the old days when we'd be down, a president would come on TV and say, "Well, the basic American economy is sound." I can't say that anymore. It's not sound. We don't have industry to be employing these people anymore. So
@@ -509,7 +515,7 @@ And so,
 Well,
 
 [01:05:52] Evelyn Paglini:  
-Besides,
+Besides that, I-
 
 [01:05:52] Art Bell:  
 I went out. Our flu season here is opposite of the U.S. We've already been through it, and I did. We all did here in the house- go out and get flu shots. How do you feel about the flu shots?
@@ -1341,11 +1347,17 @@ Okay.
 [02:08:40] Evelyn Paglini:  
 And for it to happen that quickly, that to me was reinforcing what was being said. You were given an option, and it said, "If you stay, things are going to get worse." And so maybe your path was for that time not to be here.
 
-[02:08:57] Caller 11 (Joe):  
-Huh.
+[02:08:55] Caller 11 (Joe):  
+Uh-huh.
 
 [02:08:57] Evelyn Paglini:  
-You made the choice, and so you set other things in motion.
+You made the choice.
+
+[02:08:59] Caller 11 (Joe):  
+Okay.
+
+[02:08:59] Evelyn Paglini:  
+And so you set other things in motion.
 
 [02:09:03] Art Bell:  
 Well, to some degree, I don't agree with the fact that there is no—there is coincidence. There is coincidence, but not day after day after day after day, right?
@@ -1354,16 +1366,16 @@ Well, to some degree, I don't agree with the fact that there is no—there is co
 No, and the woman was very specific to her.
 
 [02:09:18] Art Bell:  
-Yeah, yeah.
-
-[02:09:20] Art Bell:  
-So let's go to the whatever it is. I guess West of the Rockies, perhaps?
-
-[02:09:28] Art Bell:  
-Or no, first-time caller line. How about that? You're on the air.
+Yeah, yeah. So let's go to the whatever it is. I guess West of the Rockies, perhaps? Or no, first-time caller line. How about that? You're on the air.
 
 [02:09:32] Caller 12 (Brittany):  
-Hi, this is Brittany. I'm 20 years old, and I have really bad panic attacks, and I have anxiety attacks. I have a job, and it's hard for me to make friends. The only people that I'm friends with are 30 years older than me, and I've never had a boyfriend. And I just want to know if I'm going to be okay. I'm always scared, and I worry constantly. You know, if I'm ever going to be okay.
+Hi, this is Brittany.
+
+[02:09:33] Art Bell:  
+Hi.
+
+[02:09:34] Caller 12 (Brittany):  
+I'm 20 years old, and I have really bad panic attacks, and I have anxiety attacks. I have a job, and it's hard for me to make friends. The only people that I'm friends with are 30 years older than me, and I've never had a boyfriend. And I just want to know if I'm going to be okay. I'm always scared, and I worry constantly. You know, if I'm ever going to be okay.
 
 [02:09:59] Evelyn Paglini:  
 Okay, these are personal questions, and I do not like to get into personal questions on the air. If you have a paranormal question or a pest question about magic,

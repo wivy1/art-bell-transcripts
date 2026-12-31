@@ -140,7 +140,13 @@ And many of those people are never left the United States. They were mobilized b
 You don't want to make a statement about what you believe in that with regard to whether it was deliberate or accidental.
 
 [00:13:12] William Thomas:  
-It's an open question to me, and I've done reams of research and wrote a book with 130 pages of footnotes, and to this day, I don't know why the American military would want to deliberately infect its own troops. I do know they were playing with this stuff back in the '80s with U.S. Marines and Air Force volunteers.
+It's an open question to me, and I've done reams of research and wrote a book with 130 pages of footnotes, and to this day, I don't know why the American military would want to deliberately infect its own troops.
+
+[00:13:27] Art Bell:  
+I can tell you-
+
+[00:13:27] William Thomas:  
+I do know they were playing with this stuff back in the '80s with U.S. Marines and Air Force volunteers.
 
 [00:13:33] Art Bell:  
 I can tell you this. I read this last hour. Eight veteran combat pilots from the Connecticut Air National Guard. That's almost actually a quarter of the 103rd Fighter Wing have just resigned to protest a requirement that they be inoculated with a controversial anthrax vaccine.
@@ -883,7 +889,7 @@ Paul Harvey mentioned a disease that they were finding around the nuclear power 
 We've seen quite a few illnesses around Savannah River, Hanford, other places. I don't have a direct-well, yes, I do. As a matter of fact, part of this Gulf War illness syndrome can be traced directly to depleted uranium munitions used and still harming Iraqi children. For example, we have a similar illness from radiation poisoning around the nuclear facilities that you just mentioned. So perhaps that is one tie in the depleted uranium in the Gulf War and around these nuke plants.
 
 [01:11:05] Art Bell:  
-All right, I guess what we better do is take a minute of time waning here. You do have one book for sale. We've got that listed on the website, but you've done such a service tonight. I really want to force you into promoting your book a little bit. What is your current book?
+All right, I guess what we better do is take a minute, with time waning here. You do have one book for sale. We've got that listed on the website, but you've done such a service tonight. I really want to force you into promoting your book a little bit. What is your current book?
 
 [01:11:23] William Thomas:  
 Well, I have several books, including Scorched Earth and Bringing the War Home is my latest big book. Both are available from Earth Pulse Press. Dr. Nick Begich. He can be reached toll free at 1-888, 1-888-690-1277.

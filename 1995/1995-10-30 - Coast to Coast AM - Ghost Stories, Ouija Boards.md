@@ -234,16 +234,22 @@ Oh, am I?
 This is east of the Rockies.
 
 [00:33:59] Caller 2:  
-Oh,
+Oh, I'm sorry.
 
-[00:33:59] Art Bell:  
-I'm. The number you want to call is 1-800-618-8255.
+[00:34:00] Art Bell:  
+The number you want to call is 1-800-618-8255.
 
 [00:34:06] Caller 2:  
 Hold on, I don't even have a pen.
 
-[00:34:06] Art Bell:  
-Well, that's the number. All right. So thank you very much for the call, and I'll repeat it again: 1-800-618-8255. West of the Rockies, east of the Rockies, it's 1-800-825-5033. Again, east, you're on the air. Hi.
+[00:34:07] Art Bell:  
+Well, that's the number.
+
+[00:34:09] Caller 2:  
+All right.
+
+[00:34:09] Art Bell:  
+So thank you very much for the call, and I'll repeat it again: 1-800-618-8255. West of the Rockies, east of the Rockies, it's 1-800-825-5033. Again, east, you're on the air. Hi.
 
 [00:34:27] Caller 3 (Tony):  
 Yes, sir. This is Tony from Pueblo. Listen to on KCSJ.
@@ -390,10 +396,7 @@ Well, you've been recommended, and is the only thing I've heard about you is tha
 Well, I'll take judgment on that after you've listened for about a week.
 
 [00:39:22] Caller 4 (Casey):  
-Okay.
-
-[00:39:23] Caller 4 (Casey):  
-Is it 2 o'clock Eastern time now? I don't know if you're on tape delay or-
+Okay. Is it 2 o'clock Eastern time now? I don't know if you're on tape delay or-
 
 [00:39:28] Art Bell:  
 Well, no, it's coming up on midnight, the actual beginning of Halloween where I am. So I'm on Pacific time, and I believe in Detroit, even though it doesn't seem like you guys ought to be. You're on Eastern time, right?
@@ -615,10 +618,22 @@ Doing guy stuff.
 Yeah. And I was sitting there, and I, watching my smoke from my cigarette go up, and all of a sudden I see a face kind of appear into it. You know the smoke going up into the air,
 
 [00:48:54] Caller 5:  
-And I ask my friend, you know, "You see it?" And he's like, "Yeah," and it smiled kind of, and then it smiled. Yeah, it just smiled.
+And I ask my friend, you know, "You see it?" And he's like, "Yeah," and it smiled kind of, and then-
 
-[00:49:07] Art Bell:  
-Now I could understand people blow smoke rings. Yeah, I could even understand blowing a face, but I can't understand it smiling.
+[00:49:04] Art Bell:  
+It smiled?
+
+[00:49:05] Caller 5:  
+Yeah, it just smiled, and then-
+
+[00:49:06] Art Bell:  
+Now I could understand people blow smoke rings.
+
+[00:49:09] Caller 5:  
+Yeah.
+
+[00:49:09] Art Bell:  
+I could even understand blowing a face, but I can't understand it smiling.
 
 [00:49:13] Caller 5:  
 Yeah, it just kind of formed into a face. The strangest thing I've ever... I still get shivers now.
@@ -1026,10 +1041,16 @@ Yeah, I got a quick one for you.
 All right.
 
 [01:12:03] Caller 9:  
-Back in the '50s, my mom was seeing a gentleman in her school. She was a junior in high school. They were, I guess, they were really in love with each other. This, that, and the other thing. And one night, she was sleeping and she just kind of stirred in bed and she woke up and saw him standing in the room, her bedroom. "What are you doing here?" And he just kind of faded away. No. And the next day, she found out he was killed in a car accident.
+Back in the '50s, my mom was seeing a gentleman in her school. She was a junior in high school. They were, I guess, they were really in love with each other. This, that, and the other thing. And one night, she was sleeping and she just kind of stirred in bed and she woke up and saw him standing in the room, her bedroom. "What are you doing here?" And he just kind of faded away.
 
-[01:12:32] Art Bell:  
-So. Oh, there's a lot of stories like that. There's a lot of stories. Thank you very much. Now, you see, I believe we had Brad Steiger on a couple of weeks ago, and actually, we've been kind of doing the warm-up to Halloween for some time now. But there are many, many stories like that. It seems when many die, the energy that is us, the energy that may be our soul, our essence, whatever it is you want to call it, you give your own name to it, has something that it must say to somebody that it has left behind. It must say it, and somehow that energy, either still here on Earth or from elsewhere, finds its way back long enough to assure the person that it loves, or to pass a message that must be passed, information that a loved one must have, and somehow the energy makes it back. Don't ask me. I just do talk shows.
+[01:12:27] Art Bell:  
+No.
+
+[01:12:29] Caller 9:  
+And the next day, she found out he was killed in a car accident, so-
+
+[01:12:33] Art Bell:  
+Oh, there's a lot of stories like that. There's a lot of stories. Thank you very much. Now, you see, I believe we had Brad Steiger on a couple of weeks ago, and actually, we've been kind of doing the warm-up to Halloween for some time now. But there are many, many stories like that. It seems when many die, the energy that is us, the energy that may be our soul, our essence, whatever it is you want to call it, you give your own name to it, has something that it must say to somebody that it has left behind. It must say it, and somehow that energy, either still here on Earth or from elsewhere, finds its way back long enough to assure the person that it loves, or to pass a message that must be passed, information that a loved one must have, and somehow the energy makes it back. Don't ask me. I just do talk shows.
 
 East of the Rockies, you're on the air. Hello.
 
@@ -1263,10 +1284,7 @@ And I was budging and just pulling and pushing, and we tried everything to get t
 Sure.
 
 [01:30:46] Caller 12:  
-And she's, you know, starting to cry again, saying, "Do it, do it, do it." And so the mother walks in, and she's like, "You know, calm down, calm down." Well, she said, and then the little girl said, "No, he wants me to open it." So my friend picked her up, and she slid it open
-
-[01:31:05] Caller 12:  
-With not not even a budge. It was just like she could have used her pinky.
+And she's, you know, starting to cry again, saying, "Do it, do it, do it." And so the mother walks in, and she's like, "You know, calm down, calm down." Well, she said, and then the little girl said, "No, he wants me to open it." So my friend picked her up, and she slid it open with not- not even a budge. It was just like she could have used her pinky.
 
 [01:31:10] Art Bell:  
 Yeah.
@@ -1552,8 +1570,17 @@ Oh my God.
 [01:46:04] Caller 15 (Linda):  
 And at that time, as 13 years old, I was only about 5'1".
 
+[01:46:09] Art Bell:  
+Mm.
+
 [01:46:09] Caller 15 (Linda):  
-I didn't know how I was going to get out of here. I remember screaming. And I felt something around my feet, a pressure, not any, nothing, you know, that was grabbing onto me, but some kind of pressure that lifted me up out of that dirt.
+I didn't know how I was going to get out of here. I remember screaming.
+
+[01:46:12] Art Bell:  
+Mm.
+
+[01:46:13] Caller 15 (Linda):  
+And I felt something around my feet, a pressure, not any, nothing, you know, that was grabbing onto me, but some kind of pressure that lifted me up out of that dirt.
 
 And I was at a dead run, and I didn't stop until I got to the other side of the cemetery, and my friends were there, and I was covered with dirt, and I was covered with all these, which I assume probably were termites, bugs that were all over me. And I never, to this day, have been in the cemetery. I'm 48 years old, and I've never been back in the cemetery to this day.
 
@@ -2043,10 +2070,7 @@ I love it.
 Excellent.
 
 [02:09:38] Caller 20 (Samantha):  
-Yes. Well, I just thought I'd tell you a few flower stories about my mother. One time I was talking to her.
-
-[02:09:48] Caller 20 (Samantha):  
-She died in 1982.
+Yes. Well, I just thought I'd tell you a few flower stories about my mother. One time I was talking to her. She died in 1982.
 
 [02:09:49] Art Bell:  
 I'm sorry.

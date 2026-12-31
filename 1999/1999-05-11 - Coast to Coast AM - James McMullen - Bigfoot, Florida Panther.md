@@ -334,7 +334,7 @@ Hi, Art. This is Matthew from Everett, Washington.
 Hello.
 
 [00:14:48] Caller 6 (Matthew):  
-KOMO 1000.
+Listening to KOMO 1000.
 
 [00:14:49] Art Bell:  
 Yes, sir.
@@ -346,7 +346,7 @@ I just had a quick question for you.
 Sure. Fire away.
 
 [00:14:52] Caller 6 (Matthew):  
-That's your time machine.
+'Bout your time machine.
 
 [00:14:54] Art Bell:  
 Oh, yes.
@@ -1699,7 +1699,7 @@ Good evening, Art.
 Good evening.
 
 [01:55:24] Caller 15 (Peter):  
-Peter.
+This is Peter.
 
 [01:55:24] Art Bell:  
 Peter, you're going to have to yell at us a little bit. Where are you?
@@ -1708,7 +1708,13 @@ Peter, you're going to have to yell at us a little bit. Where are you?
 Well, I'm in Yakima, Washington.
 
 [01:55:28] Art Bell:  
-All right. Oh yes, sir.
+All right.
+
+[01:55:28] Caller 15 (Peter):  
+KIT.
+
+[01:55:29] Art Bell:  
+Oh yes, sir.
 
 [01:55:30] Caller 15 (Peter):  
 Tell you what, I've got a couple of facts that you've kind of touched on, and I think maybe you don't know, or at least would like to know.
@@ -1720,7 +1726,7 @@ All right.
 Clark County, Washington, passed a law about oh my gosh, it must have been at least 20 years ago that it is illegal to shoot a Sasquatch and kill it.
 
 [01:55:49] James McMullen:  
-Over there?
+I'll be darned.
 
 [01:55:51] Caller 15 (Peter):  
 Yeah, Clark County, Washington. That's when you're leaving Portland, Oregon. You drive into Washington. That's the county you hit, Vancouver.
@@ -1741,7 +1747,19 @@ Well, at the time that I read when the law first went into effect, they were cur
 Ape Cave?
 
 [01:56:29] Caller 15 (Peter):  
-Yeah, which is in Ape Canyon, and there had been some sightings there years past. And I think Clark County merely determined that since we don't know what this critter is, that we, and since it seems to be somewhat humanoid, you know, why would somebody want to shoot it? I mean, capture it maybe, but don't kill it. And they actually passed that law. To kill it- Still on the book.
+Yeah, which is in Ape Canyon, and there had been some sightings there years past. And I think Clark County merely determined that since we don't know what this critter is, that we, and since it seems to be somewhat humanoid, you know, why would somebody want to shoot it? I mean, capture it maybe, but don't kill it.
+
+[01:56:49] James McMullen:  
+Yeah.
+
+[01:56:50] Caller 15 (Peter):  
+And they actually passed that law. And that's
+
+[01:56:52] James McMullen:  
+To kill one.
+
+[01:56:53] Caller 15 (Peter):  
+Still on the books.
 
 [01:56:55] Art Bell:  
 And it's still on the books?
@@ -1924,7 +1942,13 @@ This was night, you know.
 Is it night?
 
 [02:13:10] Caller 17 (Eric):  
-So yeah, it was nighttime, and I, you know, I heard deer, like I said, and I've heard other things, but this just, you know, it scared the bejeebies out of me.
+So yeah, it was nighttime, and I-
+
+[02:13:12] Art Bell:  
+Much worse.
+
+[02:13:12] Caller 17 (Eric):  
+You know, I've heard deer, like I said, and I've heard other things, but this just, you know, it scared the bejeebies out of me.
 
 [02:13:17] Art Bell:  
 Yeah, that's much worse. Nighttime is much, much worse.

@@ -229,13 +229,13 @@ Okay.
 So we can get a connection without this noise.
 
 [00:22:06] Kevin D. Randle:  
-I'm sitting quietly because you-
+I'm sitting quietly
 
 [00:22:10] Art Bell:  
-I believe-
+I believe you.
 
 [00:22:10] Kevin D. Randle:  
-Mentioned the thumping noise.
+Because you mentioned the thumping noise.
 
 [00:22:11] Art Bell:  
 I believe you.
@@ -244,7 +244,13 @@ I believe you.
 I think it's the NSA personally.
 
 [00:22:14] Art Bell:  
-I blame most things on them, actually. So it could be. Could be.
+I blame most things on them, actually. So
+
+[00:22:18] Kevin D. Randle:  
+But-
+
+[00:22:18] Art Bell:  
+It could be. Could be.
 
 [00:22:20] Kevin D. Randle:  
 But I've tried to make sure everything is stable.

@@ -44,7 +44,13 @@ Oh yeah, but I was you had mentioned the bees too earlier, did you?
 Yeah, that's right, birds and bees. All right, what about the bees?
 
 [00:12:00] Caller 1 (Treetop):  
-Well, I haven't found any shortage of bees where I've normally seen them from year to year down in that area. We're a high agricultural area, you know. You would think that if it had anything to do with biological farming or pesticides, you know, we would be in grave danger of less bees. But we seem to be flourishing down there. Just don't give you enough.
+Well, I haven't found any shortage of bees where I've normally seen them from year to year down in that area. We're a high agricultural area, you know. You would think that if it had anything to do with biological farming or pesticides, you know, we would be in grave danger of less bees. But we seem to be flourishing down there. I just was
+
+[00:12:24] Art Bell:  
+Hmm.
+
+[00:12:24] Caller 1 (Treetop):  
+Gonna give you an up-
 
 [00:12:25] Art Bell:  
 Well, I guess there are certain areas where the bees remain, but the areas where they're hard hit, and that now includes I don't know what the last I heard was 23 states or more. They're virtually gone. Just gone. And as far as I know, I have heard no. Now somebody out there may update me, but I've heard no update. I've heard a lot of guesses, educated guesses by educated people, but nothing nailed down as to why they're gone and where they are. Wildcard line, you're on the air.
@@ -323,10 +329,10 @@ Boilingpitsofsewage at yahoo.com, and they deleted the original Edna Pringle ema
 Yeah.
 
 [00:29:07] Caller 5 (J.C.):  
-He created boilingpitsofsewage at yahoo.com, and then so people can get in contact with me because very soon God is going to rise up an army of Christian martyrs and soldiers. And
+He created boilingpitsofsewage at yahoo.com, and then so people can get in contact with me because very soon God is going to rise up an army of Christian martyrs and soldiers. And I-
 
 [00:29:19] Art Bell:  
-I, J.C., how do you feel when you close your eyes and you think about Edna zipping along at about 80 miles an hour on a Harley somewhere?
+J.C., how do you feel when you close your eyes and you think about Edna zipping along at about 80 miles an hour on a Harley somewhere?
 
 [00:29:27] Caller 5 (J.C.):  
 I feel nothing but pure rage and anger that one so close to me and so close to Jesus could be ripped away and pornographized by your listeners. I feel anger and I feel rage and I feel hatred of the devil. I wanted to step on them and say, "Get behind me, Satan! You are you are a defeated foe."
@@ -407,10 +413,28 @@ Thankfully, we were past. Interesting. I was actually. I'm surprised to get thro
 I see. But now, now you're through. So, so go right ahead.
 
 [00:31:48] Caller 6 (Phil):  
-Yeah. Well, I haven't even really heard much of what your program was talking about. I was calling to really test to see if the number would work. So here I am. My name's Phil.
+Yeah. Well, I haven't even really heard much of what your program was talking about. I was calling to really test to see if the number would work.
+
+[00:31:59] Art Bell:  
+Uh-huh.
+
+[00:31:59] Caller 6 (Phil):  
+So here I am. My name's Phil.
 
 [00:32:01] Art Bell:  
-Phil, the number works. You know, 1-800 boiling pits of sewage.
+Phil, the number works.
+
+[00:32:03] Caller 6 (Phil):  
+Yep.
+
+[00:32:03] Art Bell:  
+You know,
+
+[00:32:04] Caller 6 (Phil):  
+Yes, sir.
+
+[00:32:04] Art Bell:  
+1-800 boiling pits of sewage.
 
 [00:32:06] Caller 6 (Phil):  
 Yes.
@@ -425,7 +449,13 @@ Well, no. I, I now that I, now that I have you here, or
 Yes,
 
 [00:32:17] Caller 6 (Phil):  
-You have me. Yes, I just wanted to compliment you on your show. It's really fairly recently that I began listening, and I find you and all the people who do Coast to Coast really quite intriguing, interesting, and mostly very respectful of people who differ. And of course, case in point would be our friend who just departed the phone line there.
+You have me.
+
+[00:32:18] Art Bell:  
+Yeah.
+
+[00:32:18] Caller 6 (Phil):  
+No, I just wanted to compliment you on your show. It's really fairly recently that I began listening, and I find you and all the people who do Coast to Coast really quite intriguing, interesting, and mostly very respectful of people who differ. And of course, case in point would be our friend who just departed the phone line there.
 
 [00:32:41] Art Bell:  
 Yes,
@@ -1036,6 +1066,9 @@ Six years later. God, really?
 [01:36:11] Lynne McTaggart:  
 And now he published this, and there was a huge, huge furor because what they what it was universally interpreted to mean that we can go back and change the past. So I was really interested in this, and I started looking at a lot of studies like this. And people like Dean Radin and many others have run all kinds of studies. There have been all those REG experiments too, where they've used they've done things where they've run the equipment, and in this case, audio equipment, and they've asked people to listen to the tapes after they've been run, and then they've measured the effects and found that the people listening to them had an effect, had some sort of retro effect in changing them.
 
+[01:37:00] Art Bell:  
+Woof!
+
 [01:37:01] Lynne McTaggart:  
 And I kept wondering about the mechanism for this. This is just really strange. And actually, Dean Radin and he has a counterpart in Holland, a guy called Dick Bierman, who have done a lot of interesting stuff about this. And what he's found is that they've done they've done he did a thing called a Markov chain looking at REG studies. He wanted to see whether or not this mind influence is operating back backward, and what he did was he ran a bunch of REG studies, and then he did a thing called a Markov chain, which is a mathematical analysis of how its output changes over time. And he found he tried three different models of intention. You know, first one was like forward time, like the mind pushes the REG in one direction. The second was as a what he called a precognitive influence, which is the mind works out the precise moment to hit the REG and it's you know to get a certain effect.
 
@@ -1094,10 +1127,22 @@ Well, I get you know I get two kinds of responses. I think among frontier physic
 Let me ask you a question that you don't have to answer, but if we were to take two groups and two sick plants, and we had one group just, oh, perhaps with masters, let's say, at meditation and so forth, concentrate on healing plant A, while plant B, given the same degree of illness or whatever degradation, was prayed for by a group of fundamentalist Christians and praying that this plant would be healed in the name of Jesus. What would you expect the results to be? You want to even put your hand in that water?
 
 [01:45:50] Lynne McTaggart:  
-Okay, I might get a bit off. I would probably say that the people who are the master healers would have a greater effect for this reason. We're talking about intention, and we're not talking about you know prayer or handing this to God.
+Okay, I might get a bit off. I would probably say that the people who are the master healers would have a greater effect for this reason. We're talking about intention, and we're not talking about
+
+[01:46:09] Art Bell:  
+Yes.
+
+[01:46:09] Lynne McTaggart:  
+You know, prayer or handing this to God.
 
 [01:46:11] Art Bell:  
-Well, but sometimes we are talking about prayer. Many of the studies,
+Well, but sometimes we are talking about prayer.
+
+[01:46:13] Lynne McTaggart:  
+We are, right.
+
+[01:46:13] Art Bell:  
+Many of the studies-
 
 [01:46:15] Lynne McTaggart:  
 In my sense, I'm talking about a something originating from man. And what I would say is that what I've learned from my research is that the most powerful effects occur from people sending intention who have learned a lot and are highly controlled, and they're using certain mind states, et cetera, et cetera. So now, in the other sense, though, depending on your beliefs, and if you believe that there is a higher force and that force is going to help, then you could say that you know that Jesus is the more powerful force.

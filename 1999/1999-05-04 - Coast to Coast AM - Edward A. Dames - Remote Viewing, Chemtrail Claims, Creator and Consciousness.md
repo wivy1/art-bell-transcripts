@@ -1271,7 +1271,7 @@ Apparently not. It appears that he is such a diffuse thing that it's all over an
 Why do you get such a specific, total collective answer with regard to the Creator, and yet a specific entity answer when you talk about Satan?
 
 [01:53:17] Edward A. Dames:  
-Well, Satan is just an angel, not much far removed in the grand scheme of creation from an organism like man. Whereas the Creator created the angels. Remember, what we're dealing with at the laboratory level now. It is interesting. Again, there's a convergence now of these epistemological, philosophical questions that, because of the technologies that were, you could call them, instead of developmental technologies, revelational technologies, because we're using that kind of remote viewing to leapfrog way over existing technologies. So, in our new division in PSI TECH, which we call Transluminonics, it's a new division of PSI TECH. We have several laboratories.
+Well, Satan is just an angel, not much far removed in the grand scheme of creation from an organism like man. Whereas the Creator created the angels. Remember, what we're dealing with at the laboratory level now. It is interesting. Again, there's a convergence now of these epistemological, philosophical questions that, because of the technologies that were, you could call them, instead of developmental technologies, revelational technologies, because we're using technical remote viewing to leapfrog way over existing technologies. So, in our new division in PSI TECH, which we call Transluminonics, it's a new division of PSI TECH. We have several laboratories.
 
 [01:54:08] Art Bell:  
 That's a new name. What? Trans-

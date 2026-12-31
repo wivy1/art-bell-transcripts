@@ -143,13 +143,19 @@ I can hear the southern accent in you. No question about it.
 Yes, but no, I'm basically retired. My job was to go out to different dimensions and sort of scout them out and see basically how they different.
 
 [00:11:18] Art Bell:  
-You sound a little young to be retired. But of course, who am I to talk?
+You sound a little young to be retired.
+
+[00:11:21] Caller 1 (Robert):  
+I've had reju-
+
+[00:11:21] Art Bell:  
+Of course, who am I to talk?
 
 [00:11:24] Caller 1 (Robert):  
-I've had rejuvenation,
+I've had rejuvenation, so.
 
-[00:11:26] Art Bell:  
-So rejuvenation.
+[00:11:27] Art Bell:  
+Rejuvenation.
 
 [00:11:29] Caller 1 (Robert):  
 Yes.
@@ -992,16 +998,16 @@ I thought I just should share it with you, and maybe you can ask me.
 And how weird it must be to think that you are going to do it. I mean, this is something that lies in your fairly immediate future.
 
 [00:35:57] Caller 5 (Bob):  
-No, no, no. I have white hair in the person I met, so I think it's probably 30 years. Yeah,
+No, no, no. I have white hair in the person I met, so I think it's probably 30 years.
 
 [00:36:04] Art Bell:  
-Well, 30 years, but there's 30 years are cosmically is a, you know, it's a blink in time. There's nothing. It's nothing.
+Yeah, well, 30 years, but there's 30 years are cosmically is a, you know-
 
-[00:36:12] Caller 5 (Bob):  
-All right.
+[00:36:08] Caller 5 (Bob):  
+Yeah.
 
-[00:36:12] Art Bell:  
-Well, listen. Thank you very, very much for calling.
+[00:36:08] Art Bell:  
+It's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
 
 [00:36:15] Caller 5 (Bob):  
 Okay.
@@ -1097,10 +1103,16 @@ That's correct. And I didn't even, honestly, I did not even recognize what I was
 And so, where did you? You're back in private life. Where did you take that research from that point, or how did you proceed from that point?
 
 [00:44:48] David Anderson:  
-Well, we probably spent. I spent probably a good part of, I would say, 8 to 10 years doing nothing but trying to refine that mathematical model, doing a lot of different research, a lot of different development, and I think the biggest milestone for me was I finally reached a point, I think in the early 1990s, where I realized that some types of time control technology were achievable today. And at that point, I began to fund and launch the Time Travel Research Center in 1995. Okay,
+Well, we probably spent. I spent probably a good part of, I would say, 8 to 10 years doing nothing but trying to refine that mathematical model, doing a lot of different research, a lot of different development, and I think the biggest milestone for me was I finally reached a point, I think in the early 1990s, where I realized that some types of time control technology were achievable today. And at that point, I began to fund and launch the Time Travel Research Center in 1995.
 
 [00:45:20] Art Bell:  
-You keep saying time control technology. Define for me what you mean by that.
+Okay, you keep saying time control technology.
+
+[00:45:25] David Anderson:  
+Yes.
+
+[00:45:25] Art Bell:  
+Define for me what you mean by that.
 
 [00:45:27] David Anderson:  
 Time control is interesting because anytime you tell somebody you're working in space-time, statistical physics, the first thing they always joke about is so your mission is to build a time machine. And I won't deny that that's a key focus and a passion for all of us here. But the initial application of our technology will be not for sending somebody through space and time. It'll be more for applications in everyday life. One of our key focus areas is in medical applications.
@@ -2528,7 +2540,13 @@ You're asking me.
 A mouse, more or less. In other words, how can you resist that temptation?
 
 [02:32:45] David Anderson:  
-I believe personally. I believe that the use of animals for testing, provided it is for a greater good, be it for animals or people or otherwise, yes. Reckless use of animals for scientific testing is something that just isn't very politically.
+I believe personally. I believe that the use of animals for testing, provided it is for a greater good, be it for animals or people or otherwise, is good.
+
+[02:32:57] Art Bell:  
+Yes.
+
+[02:32:57] David Anderson:  
+I mean, reckless use of animals for scientific testing is something that just isn't very politically.
 
 [02:33:03] Art Bell:  
 You're pretty sensitive to the issue.
@@ -2885,7 +2903,7 @@ Thank you.
 A question for you, Doctor Anderson. I'm one of those poorly educated persons that does have a scientific curiosity, and I've been recently, the last three years or so, and indulging myself in scaring the hell out of my cat and neighbors with doing some capacitive discharge and microwave RF plasma generation experiments. And I'm familiar, pretty thoroughly familiar, with the anomalous energy effects that happen when you get down to using high-energy fields or having high-energy events. I was just wondering, one question, if you can answer it or not, is your field generator an extension of the work done by William Hooper? If you're familiar with him, he did work on what he called the rotational field generators. He did a mechanical one that had coils and magnets. He also did an all-electric one that was just like a specially wound coil.
 
 [03:04:43] David Anderson:  
-Yeah, I'm a little bit familiar with his work, not completely, but again, what I'd say is that no, the answer to your question is no. It's not based on his work, and maybe even more importantly, the rotational magnetic field we induce, we believe at least, and then again from the number of callers that are asking the question, I'm beginning to wonder. But we believe that it's important, but mostly for a stability issue, and it's not at the core of what we're using to create the material.
+Yeah, I'm a little bit familiar with his work, not completely, but again, what I'd say is that no, the answer to your question is no. It's not based on his work, and maybe even more importantly, the rotational magnetic field we induce, we believe at least, and then again from the number of callers that are asking the question, I'm beginning to wonder. But we believe that it's important, but mostly for a stability issue, and it's not at the core of what we're using to create the technology.
 
 [03:05:10] Caller 13:  
 Ah, it's a container relic, pretty much so. Another question I had, and I know this is getting into the area of you know, epistemology actually, because I think a lot of the problems I have, and maybe other listeners as well have, with understanding a lot of the concepts being discussed, is that we have Newtonian definitions for quantum answers that we're getting to the questions that we have, such as like time travel, and to me, to my understanding, I don't see how people can separate the space component of the continuum when they talk about time travel. I, for instance, Art asked, is there anything that you've speculated that may be an insurmountable obstacle as far as the future possibility of actual transporting something or an entity or a living person through time to the past or to the future, and the problem that I see with that is that what is going to be your reference point? I mean, for example, if you were to actually send something physically back in time just one hour ago, you'd also have to move it through the spatial component of the space-time continuum to have it reexist or instantaneously exist on the same place on the Earth. Like the Earth is rotating 1,000 miles an hour on its axis; it's got its orbital velocity, and then the entire galaxy is rotating, and then the local super group, local clusters, moving towards Virgo supercluster at million.

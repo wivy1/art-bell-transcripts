@@ -378,13 +378,13 @@ Not human, and you couldn't see his eyes, and it frightened me so, so much. I wa
 Observers might have said you passed out.
 
 [00:29:07] Caller 4 (Vicky):  
-Oh, okay, I passed when I well when I woke up the next morning because instantly I was gone. When I woke up the next morning, I remember I jumped out of my bed because of the amount of noise. I was really angry at my neighbors for not coming down. Or I live sort of like in townhouses and saying why is there so much noise? And I thought they should come to help me. So I wanted to know what could make that amount of noise. And I ran to my living room and I saw that my door was still locked from the inside. And then I turned and I saw my fireplace, and that's where whatever came from. My fireplace and what they had on was very strange.
+Oh, okay, I passed when I well when I woke up the next morning because instantly I was gone. When I woke up the next morning, I remember I jumped out of my bed because of the amount of noise. I was really angry at my neighbors for not coming down. Or I live sort of like in townhouses and saying why is there so much noise? And I thought they should come to help me. So I wanted to know what could make that amount of noise. And I ran to my living room and I saw that my door was still locked from the inside. And then I turned and I saw my fireplace, and that's where whatever came from. My fireplace and what they had on was very strange. They had on-
 
 [00:29:46] Art Bell:  
 Well, that'll help all the little kids waiting for Santa to descend.
 
 [00:29:49] Caller 4 (Vicky):  
-It sounds strange, but that's the way they entered.
+I know, but that- It sounds strange, but that's the way they entered.
 
 [00:29:52] Art Bell:  
 Yeah. Oh, great.
@@ -1387,7 +1387,13 @@ Either that or don't cotton to. I mean, no reflection on you, but you know every
 Yeah, that's true. And then let's get back to the one about the Mormon Church.
 
 [01:44:37] Art Bell:  
-Very quickly, yes. So that's very shocking, I.
+Very quickly, yes.
+
+[01:44:38] Caller 11 (Jerry):  
+Okay.
+
+[01:44:38] Art Bell:  
+So that's very shocking. I-
 
 [01:44:40] Caller 11 (Jerry):  
 Ah, you go on the website on your computer, and you get in that, and you'll find out. You put in the word alien, UFO.

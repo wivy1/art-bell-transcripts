@@ -794,21 +794,19 @@ Did this thing appear and disappear, Whitley? Or was could you? Did you have eye
 No. Oh, I darted around. They all were moving so fast I couldn't see them. I mean, I could see them, but only for seconds, and I didn't have much of a field of vision. Unless I couldn't move my head, I couldn't move anything. And I heard this voice off to the side saying this. Then this blue creature that looked like a gigantic-it was almost frog-like. It was strange, with a blue uniform, a lot of flaps on it, like a jumpsuit of some kind, kind of like a working suit. Comes up and starts to open a box that has a needle in it, and by this time I'm starting to shriek, and I get to, I yell out something along the lines of "You're going to ruin a beautiful mind. You're going to ruin my mind" because it's getting ready to stick this thing in the side of my head, which it does do.
 
 [01:07:46] Art Bell:  
-Ruin your night. It's going to ruin mind.
+Ruin your night. It's going to ruin your life.
 
 [01:07:48] Whitley Strieber:  
-Mind. I said mind.
+Mind! Mind, I said mind, not-
 
 [01:07:49] Art Bell:  
-Oh mind.
+Oh, mind. Okay.
 
 [01:07:50] Whitley Strieber:  
-Okay. Mind. Oh no. My night is done. It was ruined already.
+Mind. Oh no. My night is done. It was ruined already. That night was ruined.
 
 [01:07:54] Art Bell:  
-That night was ruined.
-
-I was going to say, hold on, Whitley. We do have a break here. We've got lots of time on satellite radio, but occasional breaks. Insect eyes. I don't like the sound of that. Big insect eyes and blue. Not a good color. I'm Art Bell and this is Dark Matter with Whitley Strieber.
+Yeah, I was going to say, hold on, Whitley. We do have a break here. We've got lots of time on satellite radio, but occasional breaks. Insect eyes. I don't like the sound of that. Big insect eyes and blue. Not a good color. I'm Art Bell and this is Dark Matter with Whitley Strieber.
 
 [01:10:29] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -1008,25 +1006,31 @@ Well, let me tell you a story, because that's how I live and how I communicate i
 Sure, sure.
 
 [01:30:58] Whitley Strieber:  
-Okay, I am sitting in my office one day. Phone rings. It's my agents, William Morris Agency in New York. They say there is a man desperately trying to get a hold of you, Mr. Strieber. And I thought to myself, he said he's a member of the public, and I thought, you know, I'm pretty well hidden. If this guy has found my literary agency, he's trying real hard, and there must be. He says it's terribly important, and he's desperate. Right. So I call him. He tells me this story. He and his wife are in their bedroom, I mean in their living room, their old dog is asleep on the hearth. Night, 10 o'clock or so at night. Suddenly, the dog becomes very agitated, and the dog needs to go out again. The second time, very unusual for this dog. The wife takes the dog out as she's opening the front door. She sees a fireball race off across the sky and disappear beyond the pine trees around their house. She turns back to her husband and says, "I just saw a plane going down in flames. You're going to get a call because he's with the FAA."
+Okay, I am sitting in my office one day. Phone rings. It's my agents, William Morris Agency in New York. They say there is a man desperately trying to get a hold of you, Mr. Strieber. And I thought to myself, he said he's a member of the public, and I thought, you know, I'm pretty well hidden. If this guy has found my literary agency, he's trying real hard, and there must be. He says it's terribly important, and he's desperate.
+
+[01:31:26] Art Bell:  
+Right.
+
+[01:31:26] Whitley Strieber:  
+So I call him. He tells me this story. He and his wife are in their bedroom, I mean in their living room, their old dog is asleep on the hearth. Night, 10 o'clock or so at night. Suddenly, the dog becomes very agitated, and the dog needs to go out again. The second time, very unusual for this dog. The wife takes the dog out as she's opening the front door. She sees a fireball race off across the sky and disappear beyond the pine trees around their house. She turns back to her husband and says, "I just saw a plane going down in flames. You're going to get a call because he's with the FAA."
 
 [01:32:07] Art Bell:  
 Right.
 
 [01:32:08] Whitley Strieber:  
-At that moment, their little seven-year-old boy comes running downstairs, saying, "Mommy, Daddy, Mommy, Daddy!" Little blue men. Note this: little blue men. Familiar? I'd seen them. Little blue men, same guys came into my room, and they had Bobby, his older brother, with them, and he said to tell you he's all right. This is why this desperate father had made this call. The boy, the older boy, the teenager had died in an auto accident the week before. He wanted to know, and he asked me, "Can you tell me if anyone else has ever had an experience remotely like this? Do I have any reason to believe this?" And I said to him, "I have, and many others have. It's ordinary."
+At that moment, their little seven-year-old boy comes running downstairs, saying, "Mommy, Daddy, Mommy, Daddy!" Little blue men. Note this: little blue men. Familiar? I'd seen them. Little blue men, same guys came into my room, and they had Bobby, his older brother, with them, and he said to tell you he's all right. This is why this desperate father had made this call. The boy, the older boy, the teenager had died in an auto accident the week before. He wanted to know, and he asked me, "Can you tell me if anyone else has ever had an experience remotely like this? Do I have any reason to believe this?" And I said to him, "I have, and many others have. It's ordinary." And-
 
 [01:32:56] Art Bell:  
-And this is going to be disturbing to so many people on so many levels,
+This is going to be disturbing to so many people on so many levels, because-
 
-[01:33:00] Whitley Strieber:  
-Because so many levels.
+[01:33:01] Whitley Strieber:  
+On so many levels.
 
-[01:33:02] Art Bell:  
-Yeah,
+[01:33:03] Art Bell:  
+Yeah. That's right.
 
-[01:33:03] Whitley Strieber:  
-It means this: the soul is real. There is an afterlife, and not only that, we aren't alone in it. That all of these cherished beliefs we have about heavens and hells, or the Bill Maher conceit that this is it, and we don't have to worry about it anymore when we die, we're dead, we're just pieces of meat. All of that, all of it, both the believers and the non-believers, it's all out the window. Because the truth is, we do have an afterlife, but we don't know a thing about it, we don't have the straight story in any way. In my opinion, judging from what I have seen and heard myself, and seen and heard from thousands of other witnesses, that's the truth of it.
+[01:33:04] Whitley Strieber:  
+It means this. It means this: the soul is real. There is an afterlife, and not only that, we aren't alone in it. That all of these cherished beliefs we have about heavens and hells, or the Bill Maher conceit that this is it, and we don't have to worry about it anymore when we die, we're dead, we're just pieces of meat. All of that, all of it, both the believers and the non-believers, it's all out the window. Because the truth is, we do have an afterlife, but we don't know a thing about it, we don't have the straight story in any way. In my opinion, judging from what I have seen and heard myself, and seen and heard from thousands of other witnesses, that's the truth of it.
 
 [01:34:01] Art Bell:  
 All right, that's a big wow. Hold it right there. I'll do the break, and we'll come back. That's a good place to break, or a bad place, depending on how you look at it. Wow, there is an afterlife, but not the one we've been taught about. All right, the Senta Ally Bluetooth Speaker. Not an easy transition from Whitley. This is a remarkable product. It's hard to sell because it's hard to describe in a sense. It's about 9 inches long, and there is a lot packed into that 9 inches. It's just remarkable. It's a speaker, all right, and much more. But think of it as a speaker that will produce sound that is wonderful. If you're used to hearing, you know, your little cell phone or your tablet or whatever, pretty tinny audio, right? But you've got all your favorite music there. So if you don't have headphones on, how are you going to hear the music properly? This is the answer right here. the Senta Ally Bluetooth. That's right, Bluetooth speaker. When you get it, you can mate it up with whatever you want. Your cell phone, your tablet. It's even got a built-in FM radio, by the way. It's got rechargeable batteries. It will last about, get this, folks, 10 hours. So you mate it up with your cell phone, and all of a sudden, just like that, that fast, your favorite music is coming out of the Senta Ally, and it sounds like I don't know. It sounds like a big hi-fi stereo, and it's just this little thing that you can carry. In fact, it comes with a carrying case. So Bluetooth to anything you want. Built-in FM radio. That's just sort of a gigantic bonus, and it works wirelessly with whatever you've got, including a satellite radio. Anything else you can name that might have Bluetooth connectivity, and if it doesn't, there's a little 1/8-inch cord you can plug in from whatever it is, like a say a satellite radio, and then you're all set. You will get this, and you will show it to one of your friends, and I guarantee you that friend will go. I want one, or I'm going to take that one, and I'll pay you for it. It's $69.95. It's that good. The Senta Ally Bluetooth Speaker. You should call the C. Crane Company right this minute and order one. Trust me on this. You'll be the hit of any gathering you're around. You know, you show it to people, they go berserk. The number is 1-800-522-8863. I'm going to give you the number again and again. You can call it right now and order the Senta Ally Bluetooth Speaker. 1-800-522-8863. C. Crane Company. All right, with us tonight is Whitley Strieber, and his story is, you know, on the one hand, I want to say like no other, and really it is like no other. Except Whitley's telling you, and I'm telling you, that many others have experienced some portion of or what he did. So it's not as uncommon as you think, but it is scary. This is Dark Matter.
@@ -1395,7 +1399,13 @@ So I go to the doctor. He says he thinks it's a little cyst. I do not think it's
 Yeah, we'll get to that in a moment. You've also had instances, have you not, Whitley, where your ear will suddenly turn beet red?
 
 [02:23:19] Whitley Strieber:  
-It turned on at the Southwest Research Institute in San Antonio in the presence of the director of materials science, Dr. William Mallow. Right. Oh, it happened.
+It turned on at the Southwest Research Institute in San Antonio in the presence of the director of materials science, Dr. William Mallow.
+
+[02:23:29] Art Bell:  
+Right.
+
+[02:23:29] Whitley Strieber:  
+He saw it happen.
 
 [02:23:30] Art Bell:  
 Right.
@@ -1503,10 +1513,10 @@ Well, first of all, the money illusion. Here's my take on that. Yes, I made a ni
 Right.
 
 [02:32:13] Whitley Strieber:  
-Nobody bought Solving the Communion Enigma, and nobody will, because it's by Whitley Strieber. I'm hoping that people will be interested enough in Alien Hunter to buy it. It's a wonderful book. I'm hoping they will change their minds and buy Alien Hunter and realize that just because you're telling the truth doesn't mean you should be tuned out. It means you should be tuned in. In any case, I lost the cabin. I went bankrupt. I have spent many years past the money, and I'm still telling this story, and I won't stop. because what happened to me, the way I was rejected, made me furious, and I'm just not going to stop.
+Nobody bought Solving the Communion Enigma, and nobody will, because it's by Whitley Strieber. I'm hoping that people will be interested enough in Alien Hunter to buy it. It's a wonderful book. I'm hoping they will change their minds and buy Alien Hunter and realize that just because you're telling the truth doesn't mean you should be tuned out. It means you should be tuned in. In any case, I lost the cabin. I went bankrupt. I have spent many years past the money, and I'm still telling this story, and I won't stop. because what happened to me, the way I was rejected, made me furious, and I'm just not going to stop. Because-
 
 [02:33:11] Art Bell:  
-It put me too. Make me very angry.
+It would me too. Make me very angry.
 
 [02:33:13] Whitley Strieber:  
 Yeah, absolutely. I mean, you remember in the old days, I would come on that show on your show, literally, desperate to do something that would make a little bit of money so that I could keep my roof over my head. I mean, we went from being wealthy, wealthy writer. That I write Communion, that lasts for a few years, and the whole thing is in a shambles because I wrote Communion. I'm the communion man. I'm the rectal probe man. I am the laughing stock. How ironic!
@@ -1535,11 +1545,8 @@ Strieber. Strieber. Whitley Strieber.
 [02:37:24] Whitley Strieber:  
 Look, do I really need to talk to him if he can't even pronounce my name?
 
-[02:37:27] Art Bell:  
-I'm sorry.
-
-[02:37:28] Caller 1:  
-I'm sorry.
+[02:37:27] Caller 1:  
+I'm sorry, I'm sorry.
 
 [02:37:30] Whitley Strieber:  
 Well, try it. Say Strieber, and I'll answer.
@@ -1548,13 +1555,31 @@ Well, try it. Say Strieber, and I'll answer.
 Strieber.
 
 [02:37:34] Whitley Strieber:  
-You can't even. You don't want to say it. Well, so what's your question?
+You can't even-
+
+[02:37:34] Caller 1:  
+Mr. Strieber.
+
+[02:37:35] Whitley Strieber:  
+You can't even, you don't want to say it. Well, so what's your question?
 
 [02:37:39] Caller 1:  
 I'm one of these people that have never had one of these experiences, and I'm kind of curious. Is there a specific type of person that has them, or can anybody have them, or how do you go about?
 
 [02:37:51] Whitley Strieber:  
-Well, that's actually a reasonable question, and I stand corrected because I thought that you were going to come after me, and that's a very good question, and I have part of an answer. Okay. And this is what it is: that when you get a large group of these people together, you find out something very interesting about them. They're all very mild-mannered. The ones I've had take IQ tests are generally pretty smart. They're generally not all that well educated. In other words, they don't have college degrees, et cetera, and so forth. So they're bright people, kind of in the ordinary walk of life, and they're mild people. They're not the kind of people you would expect to have a fight. I'm one of the more belligerent ones, actually. But in any case, that would be one thing. And another thing is this, and this, we noticed this when we were getting going working with the letters. We'd make long lists of the names of these people, and there were an awful lot of Irish and Scottish type names in there. And we found that the groups of people who this happened most often to were people of Celtic descent, people of Native American descent,
+Well, that's actually a reasonable question, and I stand corrected because I thought that you were going to come after me.
+
+[02:37:57] Art Bell:  
+No, no.
+
+[02:37:57] Whitley Strieber:  
+And that's a very good question, and I have part of an answer.
+
+[02:38:02] Caller 1:  
+Okay.
+
+[02:38:02] Whitley Strieber:  
+And this is what it is: that when you get a large group of these people together, you find out something very interesting about them. They're all very mild-mannered. The ones I've had take IQ tests are generally pretty smart. They're generally not all that well educated. In other words, they don't have college degrees, et cetera, and so forth. So they're bright people, kind of in the ordinary walk of life, and they're mild people. They're not the kind of people you would expect to have a fight. I'm one of the more belligerent ones, actually. But in any case, that would be one thing. And another thing is this, and this, we noticed this when we were getting going working with the letters. We'd make long lists of the names of these people, and there were an awful lot of Irish and Scottish type names in there. And we found that the groups of people who this happened most often to were people of Celtic descent, people of Native American descent,
 
 [02:39:12] Art Bell:  
 Very interesting,
@@ -2052,7 +2077,13 @@ Christopher Walken did, yeah. He played somebody in the movie. It wasn't me, but
 Did you get? By the way, did you get to consult on that?
 
 [03:12:14] Whitley Strieber:  
-I wrote a script. They basically threw it over their shoulders and made a movie. There are a couple of scenes in it that I actually are. Yeah, I wasn't. I thought the movie had a good, some good points, but they messed up the special effects, in my opinion. I don't think the effects were very good, and Christopher Walken's over-the-top performance was meant to mock me, and I knew that, and I found that very annoying.
+I wrote a script. They basically threw it over their shoulders and made a movie. There's a couple of scenes in it-
+
+[03:12:22] Art Bell:  
+They always do.
+
+[03:12:22] Whitley Strieber:  
+That are, that I actually, uh... Yeah, I wasn't. I thought the movie had a good, some good points, but they messed up the special effects, in my opinion. I don't think the effects were very good, and Christopher Walken's over-the-top performance was meant to mock me, and I knew that, and I found that very annoying.
 
 [03:12:44] Art Bell:  
 You're on the air with Whitley Strieber. Good evening.
@@ -2151,7 +2182,13 @@ I get it. Yeah,
 And he said to me, "It's done with sound." And I listened to the tape, and I remember now being extremely happy about what I heard. I do not remember what I said on the tape.
 
 [03:19:09] Art Bell:  
-Okay, quick question for you on behalf of this. Right, missing time on behalf of this last caller. He also said something at the back of his neck. There was something.
+Okay, quick question for you on behalf of this-
+
+[03:19:12] Whitley Strieber:  
+That's missing time.
+
+[03:19:13] Art Bell:  
+Right, missing time. On behalf of this last caller. He also said something at the back of his neck. There was something.
 
 [03:19:20] Whitley Strieber:  
 Yeah, that sounds like an implant. And yeah, it does. You know, if it's bothering him, and if he still got it in there and it's irritating him, go to the doctor and say to the doctor, "I've got something in my neck. Fix it." You know.

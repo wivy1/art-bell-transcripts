@@ -1236,10 +1236,16 @@ Yeah.
 The second thing I would do is give all of mankind 100% empathy. Whatever they did to someone else, they felt. And how could you be mean or cruel or go to war or kill if you felt how you made?
 
 [01:06:29] Art Bell:  
-Well, I am told that when you have an NDE and you experience a full life review, that that is exactly what you do. You feel the emotions of everybody that you have ever, you know, done a bad deed to, and that's going to be a heavy trip.
+Well, I am told that when you have an NDE and you experience a full life review, that that is exactly what you do. You feel the emotions of everybody that you have ever, you know, done a bad deed to, and that's
 
-[01:06:46] Caller 20:  
-Maybe it's a latent life lesson, or our beginning lesson.
+[01:06:45] Caller 20:  
+Maybe it's-
+
+[01:06:45] Art Bell:  
+Going to be a heavy trip.
+
+[01:06:47] Caller 20:  
+Maybe it's a late-in-life lesson, or our beginning lesson.
 
 [01:06:49] Art Bell:  
 What I've always been curious about is why are only a very select few who have NDEs given this incredible knowledge, while the rest of us are left to wonder if it is really so? I appreciate your call. Thank you very much. Having an NDE seems like an unfair amount of information for that person to absolutely have. Now, of course, we have them on the program; they tell us all about it here. But there's always going to be a shred of doubt, right? No matter how many stories you hear, there's always going to be a scintilla of doubt for many, and that seems so unfair that only a few would have that absolute experience. A wild card line. You're on the air. Hello.
@@ -2052,16 +2058,52 @@ That is what, according to Kevin Randle. Who- have you had him on your show?
 Yes.
 
 [01:42:03] Caller 34 (Matt):  
-Okay. He mentions it in one of his books. He talks to officers, not just pilots, but navigators, yes, the GCI, ground controlled intercept people, intel officers, everybody. The majority of officers on the base felt that that is what happened. Only a minority felt that the aircraft had gone into the lake intact, and they found nothing-no wreckage, no bodies, no nothing. And they did not. Taught normally in military aircraft crashes, they tell the family members what the last words of the crew were before the incident.
+Okay. He mentions it in one of his books. He talked to officers, not just pilots, but navigators,
+
+[01:42:11] Art Bell:  
+Yes.
+
+[01:42:11] Caller 34 (Matt):  
+The GCI, ground controlled intercept people, intel officers, everybody. The majority of officers on the base felt that that is what happened. Only a minority felt that the aircraft had gone into the lake
+
+[01:42:25] Art Bell:  
+Well-
+
+[01:42:26] Caller 34 (Matt):  
+Intact, and they found nothing-no wreckage, no bodies, no nothing.
+
+[01:42:30] Art Bell:  
+Let m-
+
+[01:42:30] Caller 34 (Matt):  
+And they did not ta- Normally in military aircraft crashes, they tell the family members what the last words of the crew were
+
+[01:42:39] Art Bell:  
+Yes.
+
+[01:42:39] Caller 34 (Matt):  
+Before the incident.
 
 [01:42:40] Art Bell:  
-Yes,
+Yes.
 
-[01:42:40] Caller 34 (Matt):  
-They did not tell the presumed widow of the pilot or the parents of the backseat or anything.
+[01:42:41] Caller 34 (Matt):  
+They did not tell the presumed widow of the pilot
 
-[01:42:48] Art Bell:  
-Well, let me extend your idea a little bit. Assuming that other planes are lost in chases after UFOs and that sort of thing, if I, sir, were a Air Force public relations guy, I'd say something like an F-15 was lost today in a training exercise over such and such Air Force Base.
+[01:42:44] Art Bell:  
+In this case.
+
+[01:42:44] Caller 34 (Matt):  
+Nor the parents of the backseater
+
+[01:42:46] Art Bell:  
+Mm.
+
+[01:42:47] Caller 34 (Matt):  
+Anything.
+
+[01:42:47] Art Bell:  
+Mm-hmm. Well, let me extend your idea a little bit. Assuming that other planes are lost in chases after UFOs and that sort of thing, if I, sir, were a Air Force public relations guy, I'd say something like an F-15 was lost today in a training exercise over such and such Air Force Base.
 
 [01:43:09] Caller 34 (Matt):  
 That's what they would say. That's what they said after one crashed in New York State in 1954.

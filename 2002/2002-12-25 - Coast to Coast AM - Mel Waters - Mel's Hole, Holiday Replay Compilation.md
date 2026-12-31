@@ -458,7 +458,7 @@ They got me right through there. I got the red carpet treatment.
 You were the king of the hole, no doubt about it.
 
 [00:17:42] Mel Waters:  
-That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration. It was great.
+That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration there. It was great, and-
 
 [00:18:00] Art Bell:  
 How many $250,000 payments did they actually come through with?
@@ -644,7 +644,13 @@ Yeah, yeah. I mean, they were very unique, and this was kind of a little folk ar
 What is the point though?
 
 [00:27:24] Mel Waters:  
-Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle? That was the thing. I mean, this was a very personal item there that would you know I had a another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
+Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle?
+
+[00:27:30] Art Bell:  
+Hmm.
+
+[00:27:30] Mel Waters:  
+That was the thing. I mean, this was a very personal item there that would you know I had a another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
 
 [00:27:44] Art Bell:  
 Makes no sense.
@@ -1298,16 +1304,13 @@ I mean, you know, it's funny, Art. You look at some things and you don't put two
 Yeah.
 
 [00:49:12] Mel Waters:  
-What the heck? That's a dime. What are you, you know, going boo-hoo about your dime? Until you realize Roosevelt was alive.
+What the heck? That's a dime. What are you, you know, going boo-hoo about your dime? Until you realize Roosevelt was alive then.
 
 [00:49:19] Art Bell:  
-Well, it all, it finally all drove it home to me.
-
-[00:49:21] Art Bell:  
-All right.
+Well, it all, it finally all drove it home to me. All right. All right.
 
 [00:49:22] Mel Waters:  
-Again, that was me too. I had these things in my hand. I did little soldering around them and stuff. I mean, you know, so don't feel bad.
+Well, again, that was me too. I had these things in my hand. I did little soldering around them and stuff. I mean, you know, so don't feel bad.
 
 [00:49:30] Art Bell:  
 All right, now let in view of time here. Okay,
@@ -1427,10 +1430,10 @@ So I says, "can you in your gathering and in your research and your studies have
 Well, then it's obvious to me that they knew your reputation, right? They knew the whole story of the hole and the real motivation for inviting you down there, aside from the herbs and the rest of it, was that they had a hole of their own.
 
 [00:52:37] Mel Waters:  
-Well, the hole itself, and we're going to get into the hole, I guess deeply, for a lack of a better term. But now
+Well, the hole itself, and we're going to get into the hole, I guess deeply, for a lack of a better term. But-
 
 [00:52:46] Art Bell:  
-You're guilty.
+Now you're guilty.
 
 [00:52:46] Mel Waters:  
 I'm sorry, Art, but basically the hole is not on their property.
@@ -1671,6 +1674,9 @@ Well, if it's been modified, it's been modified, I'm going to say, long before t
 
 [01:02:35] Art Bell:  
 To do it.
+
+[01:02:36] Mel Waters:  
+Mm-hmm.
 
 [01:02:36] Art Bell:  
 And it looks like there was something that should be latching to this hole from above.
@@ -2024,7 +2030,13 @@ And so it was. It was one of those. You know, it's probably Richard Hoagland's s
 Okay, well, again, what did these locals? What was the lore that they told you about the hole? What
 
 [01:13:47] Mel Waters:  
-Well, again, one of the older Basque men that I talked to, and this was practically as I was heading out of town, told me that was a very to him he felt it was a very spiritual place, but he knew that the thing from his youth that it was there exactly the way it is, and he was in his late 80s, so I'm assuming he's known it for 70 years, so he's known it at least from the '30s, and from what he tells me, it's been there as long as the Basque had been in that part of the country, and that goes well into the 1800s. It has existed like that. To be honest, the Native Americans that I talked to were aware of it, but they did not want to deal with it. They did not want to oh interact with it. Is that a good word? That's a word. All they would do is pick some of the various plants that I needed that were in the general vicinity of it, because I wanted very specific ones that I had recommended, and they knew of them.
+Well, again, one of the older Basque men that I talked to, and this was practically as I was heading out of town, told me that was a very to him he felt it was a very spiritual place, but he knew that the thing from his youth that it was there exactly the way it is, and he was in his late 80s, so I'm assuming he's known it for 70 years, so he's known it at least from the '30s, and from what he tells me, it's been there as long as the Basque had been in that part of the country, and that goes well into the 1800s. It has existed like that. To be honest, the Native Americans that I talked to were aware of it, but they did not want to deal with it. They did not want to oh interact with it. Is that a good word?
+
+[01:14:45] Art Bell:  
+That's a word.
+
+[01:14:46] Mel Waters:  
+All they would do is pick some of the various plants that I needed that were in the general vicinity of it, because I wanted very specific ones that I had recommended, and they knew of them.
 
 [01:14:58] Art Bell:  
 All right, are they now growing some of these plants in the vicinity of this hole?
@@ -2126,7 +2138,13 @@ Water. What's going to happen to a human being down there? What properties are g
 Okay, what did this man say his motivation was for wanting to go into the hole? I mean, obviously
 
 [01:19:02] Mel Waters:  
-He was just a young, stupid, you know, and it's probably late twenties, early thirties fellow that wanted to go into it. He said, "This is going to be a great adventure. I want to go in here. I want to see what's going on." But he wasn't thinking with his brain.
+He was just a young-
+
+[01:19:05] Art Bell:  
+Stupid.
+
+[01:19:05] Mel Waters:  
+Headstrong, you know, in his probably late twenties, early thirties fellow that wanted to go into it. He said, "This is going to be a great adventure. I want to go in here. I want to see what's going on." But he wasn't thinking with his brain.
 
 [01:19:19] Art Bell:  
 Well, there are obviously a lot of people like that, Mel, because I had two of them in the first hour of the program, and they said they would love to be lowered into such a hole. And this one, if anything, this one sounds more attractive.
@@ -2561,7 +2579,7 @@ I'd be way back.
 And you know we're watching this seal, and again, that's the only way I could describe it because it looked like a seal to me.
 
 [01:36:30] Art Bell:  
-She went on,
+Human eyes.
 
 [01:36:31] Mel Waters:  
 And then I felt, well, I just felt I was in the presence of something extraordinary, something beyond extraordinary, something like I don't know. I'm not a religious man, but it felt in that category of having a religious thing there. This was just such a stunning thing to witness.
@@ -2855,10 +2873,16 @@ Not that you produced anyway. I think.
 Well, nothing that I have done. There are no Mel's Hole diaper pails or anything like that. I mean, to me,
 
 [01:53:20] Art Bell:  
-Mel's Hole diaper pail. Who's on that one?
+Mel's Hole diaper pail. Who thought that one up?
 
 [01:53:25] Mel Waters:  
-Well, I mean, you know, they will commercialize everything in the world, and I have no part of this. This has been just an extraordinary ride for me. Okay, it's been like nothing I could have ever imagined in anyone's life. To go where I've been, to be where I was, to go up, to go down, to be in the presence of such a an amazing thing, and my only goal is to leave a permanent record of what happened.
+Well, I mean, you know, they will commercialize everything in the world,
+
+[01:53:29] Art Bell:  
+Yeah.
+
+[01:53:29] Mel Waters:  
+And I have no part of this. This has been just an extraordinary ride for me. Okay, it's been like nothing I could have ever imagined in anyone's life. To go where I've been, to be where I was, to go up, to go down, to be in the presence of such a an amazing thing, and my only goal is to leave a permanent record of what happened.
 
 [01:54:02] Art Bell:  
 Well, how closely are you willing to identify the location of this new hole?
@@ -3406,6 +3430,9 @@ What around the whole thing?
 [02:12:15] Mel Waters:  
 The whole thing, everything has collapsed around it. In fact, all there is around the site of the cabin is piles of wood dust.
 
+[02:12:25] Art Bell:  
+Wow.
+
 [02:12:25] Mel Waters:  
 Wood dust.
 
@@ -3914,10 +3941,10 @@ Oh yes,
 That's what was recorded.
 
 [02:35:00] Art Bell:  
-Oh, isn't that
+Oh, isn't that interesting?
 
 [02:35:01] Mel Waters:  
-Bloops and bleeps and stuff? That's all that was on a tape. I used to like those bloops and bleeps because they used to help me sleep. You know, I would turn it in between like a shortwave channel.
+Bloops and bleeps and stuff. That's all there was on a tape. I used to like those bloops and bleeps because they used to help me sleep. You know, I would turn it in between like a shortwave channel.
 
 [02:35:09] Art Bell:  
 Do you have that recording?
@@ -3959,7 +3986,13 @@ And what I was told is that you know that these creatures inhabit the earth and 
 Well, I already like these little guys. If they use radio, they're my-
 
 [02:36:37] Mel Waters:  
-Are they your kind of people? There, gotcha. Okay, now the Basque were warned about the ice that we sent down.
+Are they your kind of people there?
+
+[02:36:39] Art Bell:  
+You betcha.
+
+[02:36:40] Mel Waters:  
+Okay, now the Basque were warned about the ice that we sent down.
 
 [02:36:48] Art Bell:  
 What? What kind of warning?
