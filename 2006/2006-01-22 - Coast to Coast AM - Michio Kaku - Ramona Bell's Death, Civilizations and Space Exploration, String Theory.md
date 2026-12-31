@@ -639,7 +639,19 @@ You'd think so, but after 9/11, you know, MIT, Stanford, they were all howling a
 But we got smart.
 
 [01:23:44] Michio Kaku:  
-Right. We got smart. And the other advantage that our educational system has is that it does allow the so-called genius to thrive. See, Bill Gates as a kid probably would not have done very well in China at all. While in this country, the Maverick, the Iconoclast, the Richard Feynman, the Bill Gates, they are allowed to flourish.
+Right.
+
+[01:23:44] Art Bell:  
+We got smart.
+
+[01:23:44] Michio Kaku:  
+And the other advantage that our educational system has is that it does allow the so-called genius to thrive. See, Bill Gates as a kid probably would not have done very well in China at all. While in this country,
+
+[01:23:57] Art Bell:  
+Right.
+
+[01:23:57] Michio Kaku:  
+The Maverick, the Iconoclast, the Richard Feynman, the Bill Gates, they are allowed to flourish.
 
 [01:24:01] Art Bell:  
 So you assign a really big a quotient of importance to our individual entrepreneur, like -

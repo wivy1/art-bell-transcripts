@@ -479,10 +479,16 @@ Yeah.
 Yeah, or less.
 
 [00:31:21] Art Bell:  
-So everybody knows everybody's business. Pretty much. Yeah. Anyway, yeah.
+So everybody knows everybody's business.
+
+[00:31:24] Mike Rogers:  
+Pretty much, yeah.
+
+[00:31:24] Art Bell:  
+Just about anyway, yeah.
 
 [00:31:25] Mike Rogers:  
-It was in that respect. It was your typical small town.
+It was your- in that respect, it was your typical small town.
 
 [00:31:28] Art Bell:  
 Sure. Travis was gone a total of how many days?

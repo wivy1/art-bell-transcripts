@@ -115,13 +115,31 @@ And he said, "Well, why?" And I said, "Well, we need to get back to the house." 
 No, not yet.
 
 [00:08:51] Caller 1 (Virginia):  
-No, not yet. And I thought, "What?" You know, I was like between him and my son, and like I said, I call it being in mommy mode, and I just I went anyway, you know, and I kept thinking, you know, I should run right up there and check this guy, you know, try to help him, but I just I don't know how to explain the feeling that you have as a mother. I did not want my son involved in anything.
+No, not yet. And I thought, "What?" You know, I was like between him and my son, and like I said, I call it being in mommy mode, and I just I went anyway, you know, and I kept thinking, you know, I should run right up there and check this guy, you know, try to help him, but I just I don't know how to explain the feeling that you have as a mother. I did not want my son-
 
-[00:09:25] Art Bell:  
-No, of course not. And so then, what did you do?
+[00:09:24] Art Bell:  
+Involved in anything.
+
+[00:09:25] Caller 1 (Virginia):  
+No.
+
+[00:09:26] Art Bell:  
+Of course not. And so-
+
+[00:09:27] Caller 1 (Virginia):  
+No.
+
+[00:09:27] Art Bell:  
+Then, what did you do?
 
 [00:09:29] Caller 1 (Virginia):  
-Well, without breaking into a dead run, we went back to the beach house. I called 911. Right. Put my son on the couch. The fire truck went roaring by. I will say they have great response time. Beach Patrol, city, county, everybody was there, and so I got my son situated, and I went back down there. Beach patrol told me that they hadn't even attempted CPR, and that I shouldn't feel bad about that at all. That I hadn't, you know, because they didn't try. He had been in the water too long, and yes, he was definitely dead. And they, you know, of course, took my entire life history. And we stood there and talked for a while, and a search and rescue guy and one of the other cops pulled the guy up out of the water, and you know, and laid him on the beach, and I went home. Well, nothing like this has ever happened to me, and you know there I was alone. And when I got back to the beach house, my son was sound asleep, and I made a couple of phone calls. I'm sure I sounded hysterical to these people.
+Well, without breaking into a dead run, we went back to the beach house. I called 911.
+
+[00:09:36] Art Bell:  
+Right.
+
+[00:09:37] Caller 1 (Virginia):  
+Put my son on the couch. The fire truck went roaring by. I will say they have great response time. Beach Patrol, city, county, everybody was there, and so I got my son situated, and I went back down there. Beach patrol told me that they hadn't even attempted CPR, and that I shouldn't feel bad about that at all. That I hadn't, you know, because they didn't try. He had been in the water too long, and yes, he was definitely dead. And they, you know, of course, took my entire life history. And we stood there and talked for a while, and a search and rescue guy and one of the other cops pulled the guy up out of the water, and you know, and laid him on the beach, and I went home. Well, nothing like this has ever happened to me, and you know there I was alone. And when I got back to the beach house, my son was sound asleep, and I made a couple of phone calls. I'm sure I sounded hysterical to these people.
 
 [00:10:46] Art Bell:  
 Sure.
