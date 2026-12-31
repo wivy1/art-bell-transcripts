@@ -2149,8 +2149,8 @@ And from one of the administrators there on the side, you know, I'm not going to
 [02:15:16] Art Bell:  
 Yeah, same thing, huh? And what about in recent-
 
-[02:15:20] Disorder:  
-I'm talking about Air Force.
+[02:15:19] Disorder:  
+...talking about NASA. I'm talking about Air Force.
 
 [02:15:21] Art Bell:  
 All right. Well, look, we didn't talk about anybody. Recently, the FBI site got hacked.
@@ -2369,6 +2369,9 @@ It's like pulling a quarter out of somebody else's ear.
 That's simple, huh?
 
 [02:21:46] Pete Shipley:  
+Yeah.
+
+[02:21:46] Disorder:  
 Yeah.
 
 [02:21:46] Art Bell:  
@@ -2636,7 +2639,7 @@ Well, I work for a local phone company here.
 Uh huh.
 
 [02:40:13] Caller 11 (Hank):  
-And I've been hearing some interesting news items about a person going around as Garph.
+And I've been hearing some interesting news items about a person going around as Garph. And I'm just wondering-
 
 [02:40:19] Disorder:  
 Can you speak up, Hank?
@@ -2649,6 +2652,9 @@ Yeah. Okay. It's hard for them to hear you, Hank.
 
 [02:40:25] Pete Shipley:  
 Yell!
+
+[02:40:25] Art Bell:  
+He's been-
 
 [02:40:26] Disorder:  
 Or Art, if you could repeat the question.
@@ -2693,13 +2699,13 @@ All right. So he's hacking into the phone company. Is that right?
 Garph is not a phone guy.
 
 [02:41:00] Caller 11 (Hank):  
-I mean, I'm just wondering-
+I mean, I'm just wondering what-
 
 [02:41:00] Disorder:  
 Hypothetically.
 
 [02:41:01] Caller 11 (Hank):  
-What the deal with this guy is.
+What the- what the deal with this guy is.
 
 [02:41:03] Art Bell:  
 All right. He said, "What's the deal with this guy? Do any of you know?"
@@ -2959,8 +2965,11 @@ Hello.
 [02:46:55] Art Bell:  
 Hello.
 
-[02:46:56] Caller 14:  
-Hello. I'm I've been affected by hackers before. My boyfriend was arrested by NASA agents. OIG.
+[02:46:56] Pete Shipley:  
+Hello.
+
+[02:46:57] Caller 14:  
+I'm, um, I've been affected by hackers before. My boyfriend was arrested by NASA agents. OIG.
 
 [02:47:04] Art Bell:  
 Your boyfriend was arrested by NASA agents.
@@ -3694,23 +3703,38 @@ Hi, Roy in Winnipeg,
 [03:16:01] Art Bell:  
 Winnipeg, Manitoba.
 
+[03:16:02] Caller 19 (Roy):  
+Eh, Canada.
+
 [03:16:02] Disorder:  
 Oh, another freaking Canadian.
 
 [03:16:04] Caller 19 (Roy):  
-You betcha. Sorry,
+You betcha, eh?
 
-[03:16:06] Disorder:  
-We're just saying hi to our friend Euphoria, Mister FBI Payroll up top.
+[03:16:05] Disorder:  
+Sorry, we're just saying hi to our friend Euphoria, Mister FBI Payroll up top.
 
-[03:16:13] Garph:  
+[03:16:13] Pete Shipley:  
 We're saying this because he just called us on the call waiting.
 
 [03:16:16] Art Bell:  
-FBI Payroll. All right. Anyway, look. Go ahead and ask her. Ask her a question.
+FBI Payroll, huh? All right.
 
-[03:16:23] Caller 19 (Roy):  
-I've been on a scrambled crossword puzzle or something.
+[03:16:18] Disorder:  
+Yeah.
+
+[03:16:19] Art Bell:  
+Anyway, anyway, look. Go ahead and ask your-
+
+[03:16:21] Caller 19 (Roy):  
+I get the-
+
+[03:16:22] Art Bell:  
+Ask your question.
+
+[03:16:22] Caller 19 (Roy):  
+I get the feeling I've been on a scrambled crossword puzzle or something.
 
 [03:16:26] Art Bell:  
 Yeah.
@@ -4111,8 +4135,8 @@ All right. All right. The question is, his wife is getting a computer to work at
 [03:37:10] Garph:  
 Probably not.
 
-[03:37:12] Pete Shipley:  
-Go ahead.
+[03:37:10] Disorder:  
+Garph, go ahead.
 
 [03:37:14] Garph:  
 Who's got who?
@@ -4121,7 +4145,7 @@ Who's got who?
 Go ahead. Anybody answer it who wants to?
 
 [03:37:19] Garph:  
-Probably not. If the guest and the caller didn't say specifically what was being done, but what is being done? Are you still there?
+Probably not. If, um- The guest didn't- the caller didn't say specifically what was being done, but what is being done? Are you still there?
 
 [03:37:30] Art Bell:  
 Yeah. No. Well, I heard it. In other words, his wife works for a company, and as many people are doing these days, they're going to give her a computer and let her do her job from home instead of taking up office space. And the question is, is there any risk to the company's files if she goes online?
@@ -5726,7 +5750,7 @@ Good morning.
 Good morning.
 
 [04:51:07] Caller 53 (John):  
-This is John in Rochester, New York.
+This is John in Rochester, New York, 1280 WHTK.
 
 [04:51:09] Art Bell:  
 Yes, sir.

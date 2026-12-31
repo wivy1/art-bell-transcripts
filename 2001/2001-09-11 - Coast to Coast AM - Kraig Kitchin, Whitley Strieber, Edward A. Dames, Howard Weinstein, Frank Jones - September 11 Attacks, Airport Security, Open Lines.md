@@ -1240,10 +1240,10 @@ At present, yes.
 All right. You've been pressed into how many interviews during the day?
 
 [01:32:19] Frank Jones:  
-I have, I lost count after the mishlap dozen.
+I have, I lost count after the initial half dozen.
 
-[01:32:25] Art Bell:  
-All right. In your capacity, Frank, what is it you can tell us about what happened today that you think we should know, or what is yet to happen?
+[01:32:24] Art Bell:  
+Mm-hmm. All right. In your capacity, Frank, what is it you can tell us about what happened today that you think we should know, or what is yet to happen?
 
 [01:32:35] Frank Jones:  
 Well, I am fortunate enough to be the principal for ODC Consulting Limited. We have endeavored for 12 years to provide a very fine edge in tactical consulting, special operations, security, and training, not only domestically but around the world. We function in a number of roles and capacities to proactively head off threats of this type for our clients, and we consult for government entities, diplomatic entities, as well as corporate entities.
@@ -1720,7 +1720,13 @@ Long gone, far away. I involved myself in what you would call SAG. Your military
 And what is it that they will draw from this that they really need?
 
 [02:10:15] Caller 26 (Kat):  
-They need to be more behind the country rather than listening to all the propaganda they have been taught in school. They need to understand that this is something that must be protected, and it's like the old people who formerly formed the country said. You must fight for liberty, or you lose it.
+They need to be more behind the country rather than listening to all the propaganda they have been taught in school. They need to understand that this is something that must be protected, and it's like the old people who formerly formed the country said.
+
+[02:10:37] Art Bell:  
+All right, sir.
+
+[02:10:37] Caller 26 (Kat):  
+You must fight for liberty, or you lose it.
 
 [02:10:45] Art Bell:  
 All right, I appreciate your call. But in the traditional sense of fighting for our liberties, I don't think what just happened applies. Although I think the fighting is ahead.

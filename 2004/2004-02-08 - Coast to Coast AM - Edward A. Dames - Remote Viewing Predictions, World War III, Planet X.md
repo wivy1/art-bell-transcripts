@@ -2219,10 +2219,10 @@ So are you saying you do get returns? You do get information on this. You just d
 Correct. It we have to use allegory. We can't even use metaphor or analogy in this case. We have to use allegories to attempt to deal with what we're getting. It's just incomprehensible.
 
 [02:26:06] Art Bell:  
-So anything that you run up against that's beyond our realm of understanding, you're not going to get. You're just not going to get. I mean,
+So anything that you run up against that's beyond our realm of understanding, you're not going to get. You're just not going to get. I mean, y-
 
 [02:26:14] Edward A. Dames:  
-Because we don't have remote viewing can perceive any pattern in terms of your brain, but because your brain's wired a certain way, this isn't necessarily a software limitation in terms of knowledge base. It's mostly, I think, a hardware limitation. This bicameral brain that we have.
+Yeah, because we don't have- it- remote viewing can perceive any pattern in terms of your brain, but because your brain's wired a certain way, this isn't necessarily a software limitation in terms of knowledge base. It's mostly, I think, a hardware limitation. This bicameral brain that we have.
 
 [02:26:31] Art Bell:  
 Yes.

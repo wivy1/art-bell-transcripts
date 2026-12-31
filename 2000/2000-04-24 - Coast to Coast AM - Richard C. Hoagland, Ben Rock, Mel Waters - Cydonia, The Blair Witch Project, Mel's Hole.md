@@ -743,10 +743,16 @@ Yeah, I want. I want it to be. I want it when I died, my body was supposed to be
 And I take it your real reason, if I were to ask you for that, is because of the dog story.
 
 [00:29:11] Mel Waters:  
-Absolutely, and it was just such a strange thing. I have, you know, I have talked to people about what the hole actually is. I mean, not the people that know what it is, but you know.
+Absolutely. Absolutely, and it was just such a strange thing. I have, you know, I have talked to people about what the hole actually is. I mean, not the people that know what it is, but you know.
 
 [00:29:30] Art Bell:  
-And there are speculated. There are people who know what it is.
+And there are people-
+
+[00:29:31] Mel Waters:  
+Speculated.
+
+[00:29:32] Art Bell:  
+There are people who know what it is?
 
 [00:29:33] Mel Waters:  
 Oh, absolutely! But you know, I cannot go to you know the people that had my property and say, look, why don't you just fess up there and tell me what it is? They're not going to tell me.
@@ -860,7 +866,7 @@ Were these government employees?
 I had at the property. I had both civilian and military people that were there.
 
 [00:33:25] Art Bell:  
-Yeah, that would.
+Yeah, that would figure.
 
 [00:33:25] Mel Waters:  
 But I've got to tell you something. I mean, you know, I was in the army many, many years ago, and I you know I know what a green you know, uniform looks like, and you know and the fatigues and so forth. But I've got to tell you something. When I'm thinking about it, there, I couldn't tell you which army they were.

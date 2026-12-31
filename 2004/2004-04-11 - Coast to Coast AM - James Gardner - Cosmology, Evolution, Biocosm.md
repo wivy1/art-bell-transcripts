@@ -125,7 +125,13 @@ Just give me. Just slow down.
 Okay.
 
 [00:17:28] Art Bell:  
-What did he say that knocked off your socks?
+What did he say that knocked-
+
+[00:17:30] Caller 4:  
+He said-
+
+[00:17:30] Art Bell:  
+Off your socks?
 
 [00:17:31] Caller 4:  
 He said that the planes basically, because they were all trying, the pilots were trying to figure out how could those planes do what they did, and he-
@@ -323,22 +329,46 @@ And you get me pissed off, but I still love you. But I'm probably going to get y
 Roosevelt.
 
 [00:29:01] Caller 7 (Kathy):  
-Did lie to us. Oh no, it was Mr. LBJ and the Gulf of Tonkin. Well, don't get. I know how you. I know how you are,
+Did lie to us. Oh no, it was Mr. LBJ-
+
+[00:29:04] Art Bell:  
+LBJ. Oh.
+
+[00:29:04] Caller 7 (Kathy):  
+And the Gulf of Tonkin.
+
+[00:29:05] Art Bell:  
+Well, don't get-
+
+[00:29:05] Caller 7 (Kathy):  
+I know how you- I know how you are about him.
 
 [00:29:07] Art Bell:  
-But that'll set me off.
+That'll set me off.
 
 [00:29:08] Caller 7 (Kathy):  
 But he is a bastard.
 
-[00:29:09] Art Bell:  
-He was a bastard. Okay. Well, look, hey, I have no, but even
+[00:29:10] Art Bell:  
+Um-
+
+[00:29:10] Caller 7 (Kathy):  
+And he was a bastard.
+
+[00:29:11] Art Bell:  
+I-
+
+[00:29:11] Caller 7 (Kathy):  
+Okay?
+
+[00:29:11] Art Bell:  
+Well, look, hey, I have no, but even
 
 [00:29:14] Caller 7 (Kathy):  
-I will not get any boys killed.
+I will not get any boys killed under-
 
 [00:29:16] Art Bell:  
-Okay, Kathy. But even LBJ, and I believe that by his micromanaging the Vietnamese conflict and actual missions to North Vietnam by our pilots, got a lot of people killed. Even that president, I wouldn't accuse of intentionally allowing a mass attack on the United States with foreknowledge. No, no, ma'am, I wouldn't say that.
+Okay, Kathy. But even LBJ, and I believe that by his macromanaging the Vietnamese conflict and actual missions to North Vietnam by our pilots, got a lot of people killed. Even that president, I wouldn't accuse of intentionally allowing a mass attack on the United States with foreknowledge. No, no, ma'am, I wouldn't say that.
 
 [00:29:38] Caller 7 (Kathy):  
 But we still have a right to question all, and there are like a list
@@ -2000,7 +2030,13 @@ Yeah, yeah, and I'm I guess I want to make sure I'm not dismissive of them. I si
 But in the sense that you haven't taken a harder look,
 
 [02:22:32] James Gardner:  
-I haven't. No, and I think that one of the jobs of somebody who proclaims themselves to be scientifically focused is to always keep an open mind on topics that might seem very outlandish from the point of view of traditional science, because often those are the very areas that have been the most fruitful.
+I haven't. No.
+
+[02:22:33] Art Bell:  
+Yeah.
+
+[02:22:34] James Gardner:  
+And I think that one of the jobs of somebody who proclaims themselves to be scientifically focused is to always keep an open mind on topics that might seem very outlandish from the point of view of traditional science, because often those are the very areas that have been the most fruitful.
 
 [02:22:55] Art Bell:  
 I mean, it is not so wild as to imagine that if we had a creator that was an intelligence that's capable of you know eclipsing light years and interdimensionally traveling or who knows what, that they would check back on there.

@@ -1130,7 +1130,7 @@ This is Art?
 Yes, it is.
 
 [00:54:05] Caller 13:  
-Oh, well, it doesn't sound like Art. You got screen calls or what?
+Oh, well, it doesn't sound like Art. You guys screen calls or what?
 
 [00:54:09] Art Bell:  
 No, I don't screen calls.
@@ -3837,13 +3837,13 @@ Just one point, everybody. The Bible is a very nice story, but don't take it so 
 All right, thank you. East of the Rockies, you're on the air.
 
 [02:27:49] Caller 94:  
-Destroy the oligopoly and kill the Mason.
+Destroy the oligopoly and kill the Masons.
 
 [02:27:52] Art Bell:  
 Oh, now don't say that to a 99th. West of the Rockies, you're on the air.
 
 [02:27:57] Caller 95 (TJ):  
-Hi there, this is ultra conservative TJ from San Clemente. Just a reminder that gun control is hitting what you aim at.
+Hi Art, this is ultra conservative TJ from San Clemente. Just a reminder that gun control is hitting what you aim at.
 
 [02:28:03] Art Bell:  
 Ah, it certainly is. As a matter of fact, it's in the Supreme Court right now, and they're going to take a look at Brady. First-time caller line, you're on the air.
@@ -3897,7 +3897,7 @@ Love your taste in music and happy birthday to you.
 Thank you, and have a, have a good morning. First-time caller line, you're on the air. No, east of the Rockies, you're on the air.
 
 [02:29:27] Caller 100 (Robert):  
-Robert, Berdakapla, Oil, New Orleans. Happy fifty one, and may you have fifty one more. God bless America.
+Robert, murder capital of the world, New Orleans. Happy fifty one, and may you have fifty one more. God bless America.
 
 [02:29:32] Art Bell:  
 Thank you, my friend. West of the Rockies, you're on the air.

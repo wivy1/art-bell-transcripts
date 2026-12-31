@@ -466,7 +466,7 @@ Here is the catch: when the entity was there, and I, the piercing was from a syr
 A syringe.
 
 [00:33:38] Caller 5:  
-A syringe. It was an actual physical syringe. I could feel and see. I turned on the lighter, and there was three like marks that you would get, like when you have like a tetanus shot. And there was small amounts of blood.
+A syringe. It was an actual physical syringe. I could feel and see. I turned on the light, Art, and there was three like marks that you would get, like when you have like a tetanus shot. And there was small amounts of blood.
 
 [00:33:53] Art Bell:  
 Whoa!
@@ -1663,7 +1663,7 @@ Oh no, sir! Of course not. This is what happened, sir. Even I don't believe it, 
 Uh-huh.
 
 [01:26:33] Caller 16 (Paul):  
-I'm so big. However, it went through right through the door. Entity. It went right through the door. I'm looking right at it, and it's coming right towards me. And just about, I'm getting ready to leap on it because I thought it was someone who's, you know, broken the house.
+I'm so big. However, it went through right through the door. Entity. It went right through the door. I'm looking right at it, and it's coming right towards me. And just about, I'm getting ready to leap on it because I thought it was someone who's, you know, broke in the house.
 
 [01:26:52] Art Bell:  
 Yeah, of course.
@@ -2248,7 +2248,13 @@ Yes, sir.
 Okay.
 
 [01:51:16] Caller 20:  
-I'm calling from Victorville, California. It's kind of a comical story, not to make light of the subject. But one evening, we've seen shadows and culpers and things in our peripheral vision at times in the house talking. And one evening, my mom went to sleep, and she said she was in a real deep sleep that night. For some reason, she's usually a light sleeper, and when she had woken up in the morning, she felt some soreness and sensitivity around one of her eyes. I believe it was the left one.
+I'm calling from Victorville, California. It's kind of a comical story, not to make light of the subject. But one evening, we've seen shadows and culpers and things in our peripheral vision at times in the house.
+
+[01:51:29] Art Bell:  
+Yes, sir.
+
+[01:51:29] Caller 20:  
+Knockings. And one evening, my mom went to sleep, and she said she was in a real deep sleep that night. For some reason, she's usually a light sleeper, and when she had woken up in the morning, she felt some soreness and sensitivity around one of her eyes. I believe it was the left one.
 
 [01:51:44] Art Bell:  
 Around her eye, yes,

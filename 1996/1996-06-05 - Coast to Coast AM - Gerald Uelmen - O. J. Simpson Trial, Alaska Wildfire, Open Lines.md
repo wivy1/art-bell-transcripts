@@ -2123,13 +2123,19 @@ Yes.
 Jeez, now I'm not going to lose any sleep here, you know, if there's about this chupacabra thing.
 
 [02:28:31] Art Bell:  
-Well, you must be-
+Well, you must be lo-
 
 [02:28:32] Caller 30 (Ben):  
 But-
 
 [02:28:32] Art Bell:  
-It's what, two twenty-five in California, so you're losing sleep now.
+It's what, two twenty-five in California, so you're losing sleep-
+
+[02:28:35] Caller 30 (Ben):  
+It-
+
+[02:28:35] Art Bell:  
+Now, at-
 
 [02:28:35] Caller 30 (Ben):  
 Yeah. Art, I don't know what I'm doing up right now, but yeah. So there have been reports in California?
@@ -2485,19 +2491,19 @@ I know. Well, look, the reason is simple. It's not an insidious plot to keep inf
 [02:45:21] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:45:24] Caller 36:  
+[02:45:24] Caller 36 (Anthony):  
 Hello, Art.
 
 [02:45:24] Art Bell:  
 Hello.
 
-[02:45:25] Caller 36:  
-Hi. Yes, from San Mateo,
+[02:45:25] Caller 36 (Anthony):  
+Hi. Anthony from San Mateo, California.
 
 [02:45:29] Art Bell:  
-California. Talking, sir. Sir, you're going to have to talk into your phone.
+Talk into- Sir. Sir, you're going to have to talk into your phone.
 
-[02:45:32] Caller 36:  
+[02:45:32] Caller 36 (Anthony):  
 Yes. I just wanted to tell you that the woman from Salt Lake City, also, just in case she had a premonition, is that also her religion is from. Golob, which is from the Mormons, is from outer space.
 
 [02:45:55] Art Bell:  
@@ -2537,7 +2543,13 @@ You know,
 Has the has the chupacabra made its debut in Albuquerque yet?
 
 [02:46:51] Caller 37:  
-No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or 10 days ago, and that's about it. But you know, maybe these things are smart.
+No, uh-uh.
+
+[02:46:52] Art Bell:  
+Mm-hmm.
+
+[02:46:53] Caller 37:  
+I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or 10 days ago, and that's about it. But you know, maybe these things are smart.
 
 [02:47:13] Art Bell:  
 Well, they must be to evade.

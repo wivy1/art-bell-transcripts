@@ -299,9 +299,21 @@ Well, there's one way of looking at histories that suggests that from time to ti
 The opposite is also true, Whitley. If they're not so friendly, it certainly would be easy for them to direct one of these great dark rocks coursing through space in our direction and end life. Just a simple little orbit change-that's all it would take.
 
 [00:26:36] Whitley Strieber:  
-But then again, you know, you think that throughout the history of the planet, there's every evidence that this- when it's happened, it's happened kind of at random. When I was working on *The Secret School*, one of the most interesting things that happened was memories of a series of visions that were that suggested that impacts were central to the whole process of evolution on Earth, because what in the past has happened when they've occurred is that afterwards, instead of you'd think that after one of these tremendous disasters, when life was just almost totally wiped out, that what would come next would be things building up from the failure level and simple creatures starting all over again from scratch. That's not how it works.
+But then again, you know, you think that throughout the history of the planet, there's every evidence that this- when it's happened, it's happened kind of at random. When I was working on *The Secret School*, one of the most interesting things that happened was memories of a series of visions that were that suggested that impacts were central to the whole process of evolution on Earth, because what in the past has happened when they've occurred is that afterwards, instead of you'd think that after one of these tremendous disasters, when life was just almost totally wiped out, that what would come next would be things building up from the cellular level and-
+
+[00:27:25] Art Bell:  
+Mm-hmm.
+
+[00:27:26] Whitley Strieber:  
+Simple creatures starting all over again from scratch.
 
 [00:27:29] Art Bell:  
+Crawling-
+
+[00:27:29] Whitley Strieber:  
+That's not how it works.
+
+[00:27:30] Art Bell:  
 Crawling out of the ocean again. You know the prophets. When you look at the prophets like Lori Toye and others, it is their view that when this asteroid hits, sadly, I'm sitting here, I think, in Pahrump, in southern Nevada, at- according to the prophets, Ground Zero.
 
 [00:27:47] Whitley Strieber:  
@@ -1315,7 +1327,7 @@ Curious what it would be like if an asteroid hit the Earth? NBC will be showing 
 I did 24 lectures in 27 days. I think it was. It was interesting.
 
 [02:08:16] Art Bell:  
-Yeah, I don't actually. How do you do that?
+Yeah, I don't- actually, how do you do that?
 
 [02:08:19] Whitley Strieber:  
 I don't know. I just did it, but I couldn't tell you how you do it. There were so many people out there. It was wonderful. I would- sometimes I would be traveling, you know, overnight, and it would mean that I slept very little in a- in like a 48-hour period. But when I would get to the bookstore and see it filled with hundreds of people, it was. I had enough energy to go on easily. It was really wonderful.

@@ -791,7 +791,7 @@ Right.
 You know, it was almost like that. I mean, it looked like you just see this field and this three dimensional, you know, image just floating inside of the field.
 
 [01:03:27] Art Bell:  
-John-
+John, I-
 
 [01:03:27] David B. Sereda:  
 Is that correct, John?
@@ -1255,7 +1255,13 @@ Florida, Texas. They've been up on your site recently. I mean, there's no way th
 The only two possibilities are some sort of I don't know a lighter-than-air ship or clearly we're defying gravity. What I saw looked very, very solid, but I could have been fooled. It could have been a lighter-than-air craft. But as you point out, they're everywhere. They're over our interstates. They seem that's something that puzzles me. And maybe you have one of you has an answer. I mean, if you had a secret craft, you wouldn't fly the damn thing over the major interstate highways of America.
 
 [01:44:04] David B. Sereda:  
-Yeah, I mean, I skydive out at Perris Valley, California, and these guys are pretty strict out there as far as UFO phenomena. And because they recognized who I am, one of them, the owners of the drop zone, came up to me and said they had a huge UFO come right over the. It's like the house where a lot of the skydivers spend the night, and they went outside and this thing was dead silent and it was massive. She said it must have been a mile across. And these are non-believers. These are all military people who like to have fun skydiving on the weekend. And why, you know, why if it's one of ours, what's it doing over a drop zone?
+Yeah, I mean, I skydive out at Perris Valley, California, and these guys are pretty strict out there as far as UFO phenomena. And because they recognized who I am, one of them, the owners of the drop zone, came up to me and said they had a huge UFO come right over the. It's like the house where a lot of the skydivers spend the night, and they went outside and this thing was dead silent and it was massive. She said it must have been a mile across. And these are non-believers. These are all military people who like to have fun skydiving on the weekend.
+
+[01:44:37] Art Bell:  
+Hmm.
+
+[01:44:37] David B. Sereda:  
+And why, you know, why if it's one of ours, what's it doing over a drop zone?
 
 [01:44:42] Art Bell:  
 Exactly, John.
@@ -1264,7 +1270,13 @@ Exactly, John.
 Yes, it's interesting to mention the power sources. Could it be zero point energy?
 
 [01:44:49] David B. Sereda:  
-Well, see, zero point energy to me is when you reduce the mass gravity effect down to zero, you're actually requiring less and less energy to move about, and that's when you start tapping into the zero point energy field itself. Now, what is there's a recent physics paper for those real techies out there, written by Don Hotson, called "Dirac's Equation and the Sea of Negative Energy." It's in two parts. It's the most stunning paper. It was rejected by mainstream physics, and I always look at the papers by the big names like Dirac that are rejected because mainstream physics knew how to break the speed of light, how to get a spaceship to even levitate, and that would mean they have the answers, and I should be reading their work. But they obviously haven't figured that out. So I read this paper, and this is a top, top nuclear physicist, and in this paper, he talks about all matter being born out of a singularity called the sea of negative energy. See, matter. I'll use a spiritual model here to explain how matter is born into duality and also the actual, you know, subatomic level. And keep it simple. You know, I'll keep it short and simple.
+Well, see, zero point energy to me
+
+[01:44:51] John Hutchison:  
+Mm-hmm.
+
+[01:44:52] David B. Sereda:  
+Is when you reduce the mass gravity effect down to zero, you're actually requiring less and less energy to move about, and that's when you start tapping into the zero point energy field itself. Now, what is there's a recent physics paper for those real techies out there, written by Don Hotson, called "Dirac's Equation and the Sea of Negative Energy." It's in two parts. It's the most stunning paper. It was rejected by mainstream physics, and I always look at the papers by the big names like Dirac that are rejected because mainstream physics knew how to break the speed of light, how to get a spaceship to even levitate, and that would mean they have the answers, and I should be reading their work. But they obviously haven't figured that out. So I read this paper, and this is a top, top nuclear physicist, and in this paper, he talks about all matter being born out of a singularity called the sea of negative energy. See, matter. I'll use a spiritual model here to explain how matter is born into duality and also the actual, you know, subatomic level. And keep it simple. You know, I'll keep it short and simple.
 
 You know, you go back to the Garden of Eden and Adam and Eve are told not to partake of the knowledge of good and evil. For in the day you do, you'll surely die. Well, when you take in good and evil, good and evil is a conflict, which is actually a duality. It's positive and negative energy. And alleged- I mean, if you imagine the angelic kingdom is in a state of singularity or oneness, there is no duality there. There is no conflict. Duality falls into a lower dimension, and in that ignorant state, it becomes physical. Now, without getting too philosophical, basically what happens is, if millions of people take in the knowledge of good and evil, they each define egotistically what is good and what is evil, and they're always different. So we always end up fighting.
 

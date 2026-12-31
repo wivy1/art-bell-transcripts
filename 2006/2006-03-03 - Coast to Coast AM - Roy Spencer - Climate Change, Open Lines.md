@@ -518,10 +518,10 @@ I'm sure you're correct. But I recall watching who I thought was a very good met
 Yeah, well, that's happened. That typically happens more in the Pacific. There's been, you know, that's where the biggest hurricanes, and of course they're called typhoons there, have occurred. You know, with those rapid pressure drops and the lowest pressures ever recorded. But remember, it hasn't been that many years that they've been flying into these things and measuring these pressures. I think we really don't know how many tropical storms there were before, let's say around 1970, when we were starting to get more routine satellite data.
 
 [00:48:45] Art Bell:  
-That's very
+That's very good point.
 
 [00:48:45] Roy Spencer:  
-Because it's a big ocean out there.
+You know, because it's a big ocean out there.
 
 [00:48:47] Art Bell:  
 Sure is. I've been through many a typhoon on Okinawa, and yes, they get to be very large. Of course, they have a lot more ocean to cross before they strike, and so if the conditions are right, they can get absolutely ridiculously violent.
@@ -530,7 +530,13 @@ Sure is. I've been through many a typhoon on Okinawa, and yes, they get to be ve
 Yeah, well, that's also typically a warmer ocean. The Western Pacific is typically warmer than the Western Atlantic.
 
 [00:49:09] Art Bell:  
-Is it? Is it fair to characterize hurricanes and typhoons as the Earth's air conditioner? In other words, they convert warm ocean water and toss it into the atmosphere. In essence, and the whole and it's a kind of a cooling process.
+Is it? Is it fair to characterize hurricanes and typhoons as the Earth's air conditioner? In other words, they convert warm ocean water and toss it into the atmosphere. In essence, and the whole- and it's a kind of a
+
+[00:49:23] Roy Spencer:  
+Yeah.
+
+[00:49:23] Art Bell:  
+Cooling process?
 
 [00:49:24] Roy Spencer:  
 It's basically one of the modes by which the excess heat that builds up at the surface of the Earth is transported away from the surface and up into the atmosphere, where that excess energy can then be lost to outer space in the form of heat radiation. So, yeah, it's like part of the air conditioning process, like you said. If you want to put it in those terms, it's one of the modes by which the atmosphere moves heat away from the surface and keeps the surface of the Earth at a habitable temperature for us. If it weren't for weather, the effects of weather and water, especially water vapor evaporating from the surface, the average surface temperature over the whole Earth, averaged over the whole Earth, poles and to the tropics, the average would be about 135 to 140 degrees Fahrenheit.
@@ -1069,7 +1075,7 @@ Yeah, good good good good question. What what I feel is that you have a lot of p
 Well, they do seem to be gagged. I mean, if you listened carefully to Dr. Spencer in between words and the way he said things when he talked about, in quotes, the rules. Yeah, I mean, yeah,
 
 [01:27:44] Caller 3:  
-Exactly.
+Yeah, exactly.
 
 [01:27:45] Art Bell:  
 You know, they're to some degree gagged. I guess they can say the science unless their particular science points to something too dire, and then shouldn't talk about it.
@@ -1207,7 +1213,13 @@ I don't know. I think my belief is that we're just an insignificant part of this
 I agree with that. Listen to me when I say that I feel in every bone in my body. There's a profound change coming. That's no. I claim no psychic intuition. I don't claim any of that. I just. I'm very rarely wrong about these kinds of things when I feel them this strongly and for this long. Almost inevitably, I'm correct. Now, maybe it'll turn out, and I hope that I'm wrong. I really hope I'm wrong because I don't want the world shaken in a way that it, you know, perhaps can't recover from. I don't want that. I just feel it coming, and I guess the need to share it with you all. West of the Rockies, you're on the air. Good morning.
 
 [01:34:25] Caller 6 (Lewis):  
-Hello, Art. Hi. Art, this is Lewis in Colorado, and I wanted to ask you about the picture on your webcam. Is that an old picture of Abydos, or did you get a new cat?
+Hello, Art.
+
+[01:34:26] Art Bell:  
+Hi.
+
+[01:34:27] Caller 6 (Lewis):  
+Art, this is Lewis in Colorado, and I wanted to ask you about the picture on your webcam. Is that an old picture of Abydos, or did you get a new cat?
 
 [01:34:38] Art Bell:  
 That's an old picture of Abydos.
@@ -1390,10 +1402,16 @@ Actually, actually, sir, actually, we're at a solar minimum right now, right, ri
 At this very moment, yes. Over the last decade,
 
 [01:41:11] Art Bell:  
-Well, there have been some, yeah, there have been some very, very unusual events on the sun. Now, you may recall we had what some scientists believe was an X48 flare. Now, that's beyond the ability, way beyond the ability of our satellites even to measure. So they were guessing at how big that was. Now, if a flare like that were to be Earth directed, oh my God, what would have what have it come? Oh,
+Well, there have been some, yeah, there have been some very, very unusual events on the sun. Now, you may recall we had what some scientists believe was an X48 flare. Now, that's beyond the ability, way beyond the ability of our satellites even to measure. So they were guessing at how big that was.
+
+[01:41:33] Caller 8 (John):  
+Absolutely.
+
+[01:41:33] Art Bell:  
+Now, if a flare like that were to be Earth directed, oh my God, what would have what have it come?
 
 [01:41:43] Caller 8 (John):  
-It could be absolutely catastrophic.
+Oh, it could be absolutely catastrophic.
 
 [01:41:44] Art Bell:  
 Yeah,
@@ -1579,7 +1597,13 @@ True, true, but if we incrementally start at least to move that direction a litt
 I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First-time caller, line. You're on the air. Top of the morning.
 
 [01:53:00] Caller 12:  
-Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for a lot of the listeners who are doubtful about the reasons behind the climate change.
+Morning, Art.
+
+[01:53:01] Art Bell:  
+Hi.
+
+[01:53:02] Caller 12:  
+It's fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for a lot of the listeners who are doubtful about the reasons behind the climate change.
 
 [01:53:12] Art Bell:  
 All right.
@@ -1921,10 +1945,7 @@ And after the show, I went home and I Googled it every way I could think of, and
 I can tell you that hypnotists can clearly make people think they're experiencing that, and I know that our brains are capable of directing things like marks on our body and other physical manifestations because of the strength of what the brain is concentrating on. So, I mean, all of that is true. What right words to insert in Google to get the needed result? I can't help you with it all.
 
 [02:08:36] Caller 17:  
-I definitely agree with you. I was just hoping to have something to tell people. No, look, there it is.
-
-[02:08:41] Art Bell:  
-It really happened.
+I definitely agree with you. I was just hoping to have something to tell people. "No, look, there it is. It really happened."
 
 [02:08:44] Art Bell:  
 There are many, many more examples, sir, of people that have had, for example, religious claimed phenomena. You know, marks on the body that originate with some faith belief, even bleeding. I mean, all of these things have happened. Wildcard line, you're on the air. Hi. Hello.
@@ -2008,7 +2029,13 @@ Good morning, Art. I'm actually calling from that small piece of hell that the s
 Yes. Actually, calling from hell.
 
 [02:11:02] Caller 19:  
-No, Lubbock, Texas. Lubbock. And I do believe that my future mother-in-law is an alien.
+No, Lubbock, Texas.
+
+[02:11:03] Art Bell:  
+Lubbock.
+
+[02:11:06] Caller 19:  
+And I do believe that my future mother-in-law is an alien.
 
 [02:11:09] Art Bell:  
 All right.
@@ -2389,7 +2416,13 @@ And if you travel outside the U.S., you can really see it.
 I bet. Yeah, I've I was stuck in a Catholic household for many, many years, so I've had that side of it and seen so much of it that by the time I came out, I was like, "Get me the far. What is the farthest thing away from it right now?" And I'm working towards that someday. Hopefully, I'll just be out in a mountain tending my crops.
 
 [02:23:27] Art Bell:  
-I almost hit the button. All right, all right. Thanks for calling. Yeah, take care. Well, you know, I guess it's fair to say that religions have contributed more to wars than anything else. More of the wars have been about seems like religion differences in basic faith and ideology. Yeah. West of the Rockies, you're on the air. Good morning.
+I almost hit the button. All right.
+
+[02:23:29] Caller 23:  
+All right, thanks a lot, dude.
+
+[02:23:29] Art Bell:  
+All right. Thanks for calling. Yeah, take care. Well, you know, I guess it's fair to say that religions have contributed more to wars than anything else. More of the wars have been about seems like religion differences in basic faith and ideology. Yeah. West of the Rockies, you're on the air. Good morning.
 
 [02:23:53] Caller 24:  
 Hi, Art. At the University of Washington chemistry midterm had a bonus question. They said, "Is hell exothermic, giving off heat, or endothermic, absorbing heat?"

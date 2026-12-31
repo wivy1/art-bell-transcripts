@@ -248,10 +248,22 @@ Is it man or is it nature? Well, at this point, it's not as relevant as the fact
 All right. Well, almost every living thing on the planet, human-wise, knows what happened this last year with hurricanes, Doctor. Now, I'm afraid I view that as just a warm-up. No pun intended, just a warm-up, and I think that in the next several years, we're going to see a lot worse than we saw, and it was terrifying.
 
 [00:25:40] Nicholas J. Begich:  
-I think it. I think I agree absolutely, and you know we've said it, and you've said it. You know, in the '80s, where the '90s doubled, you know, and dwarfed what happened in the '80s, and this century is already dwarfing the '90s. But the reality is, even if you assume man was fully responsible, and we stopped, all the experts say if we stopped everything dealing with fossil fuels and the contribution, it take 100 years to stabilize. But when you add in natural releases of energy and increased energy being displaced on the planet, all of those things combined, there is no reversal at this point. It's only a recognition of the reality of climate change, the reality of Earth changes generally, and the smart issue is to not dispute so much the cause as to say, how do we deal with agricultural changes? How do we deal with what's happening? I mean, here we're seeing it. We've lost-
+I think it. I think I agree absolutely, and you know we've said it, and you've said it. You know, in the '80s, where the '90s doubled, you know, and dwarfed what happened in the '80s, and this century is already dwarfing the '90s. But the reality is, even if you assume man was fully responsible, and we stopped, all the experts say if we stopped everything dealing with fossil fuels and the contribution, it take 100 years to stabilize. But when you add in natural releases of energy and increased energy being displaced on the planet, all of those things combined, there is no reversal at this point. It's only a recognition of the reality of climate change, the reality of Earth changes generally, and the smart issue is to not dispute so much the cause as to say, how do we deal with agricultural changes? How do we deal with what's happening? I mean, here we're seeing it.
+
+[00:26:32] Art Bell:  
+Oh, I know.
+
+[00:26:33] Nicholas J. Begich:  
+We've lost-
 
 [00:26:33] Art Bell:  
-I now forget the argument. Just forget whether it's manmade or cyclical. Who cares? It's happening, so we have to react to it if we want to stay alive.
+I know. Forget the argument. Just forget whether it's manmade or cyclical.
+
+[00:26:36] Nicholas J. Begich:  
+Right.
+
+[00:26:36] Art Bell:  
+Who cares? It's happening, so we have to react to it if we want to stay alive.
 
 [00:26:41] Nicholas J. Begich:  
 Exactly, and like here in Alaska, the spruce forest, and you remember how they are in south central Alaska. They're beautiful.
@@ -615,7 +627,7 @@ Yes.
 Some of which even extend, Glenn, into its being a relay station. Brace yourself - for souls.
 
 [01:05:06] Glenn Steckling:  
-Well, there can be all kinds of speculation. I, at this stage of the game, have dealt with the NASA photographs that my father collected due to his association when he went to lecture before 22 scientists at Goddard Space Flight Center in '67. Actually, it was a invitation along with the Pentagon as well thereafter, and I've seen the microfiche and the volumes of photographs where you go through and then you order the photographs and they come in 8 by 10s or 20 by 15s and then you go through them high quality pictures and then you can start to pick out things like clouds and formations and areas that appear to be under construction and so there's a great deal of information and I don't believe the government hides that from us it just requires a curiosity factor and a diligence on our part to go and look for it.
+Well, there can be all kinds of speculation. I, at this stage of the game, have dealt with the NASA photographs that my father collected due to his association when he went to lecture between tw- before 22 scientists at Goddard Space Flight Center in '67. Actually, it was a invitation along with the Pentagon as well thereafter, and I've seen the microfiche and the volumes of photographs where you go through and then you order the photographs and they come in 8 by 10s or 20 by 15s and then you go through them high quality pictures and then you can start to pick out things like clouds and formations and areas that appear to be under construction and so there's a great deal of information and I don't believe the government hides that from us it just requires a curiosity factor and a diligence on our part to go and look for it.
 
 [01:06:04] Art Bell:  
 All right. Now listen to me, folks. We've put some photographs. Glenn has put some photographs up on the `coasttocoastam.com` website. Now, Glenn, what I want you to do is knock my socks off, and I want to invite the audience to go up and take a look at these photographs as well. And if I can see anything like you have described that people have seen, or even anything that I can truly regard as artificial, then I'm going to be with you, Glenn. Let's go through them and see what we've got. Okay.

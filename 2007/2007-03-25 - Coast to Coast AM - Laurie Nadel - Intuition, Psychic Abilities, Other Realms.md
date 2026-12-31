@@ -49,7 +49,7 @@ And they just they stay there just above the horizon, or do they move?
 They move, but they don't really go any higher than about three fingers if you put it out in front of you. And it's really strange. One pops up, then another one, then another one, and then another one. Probably about seven or eight of them. They kind of spread out across the sky, and then they move from west to east. Really, really weird. And the thing-
 
 [00:17:39] Art Bell:  
-You've been seeing these lights for two years?
+It is weird. And you've been seeing these lights for two years?
 
 [00:17:41] Caller 1 (Steve):  
 For two years, probably a half a dozen or so times.
@@ -58,7 +58,19 @@ For two years, probably a half a dozen or so times.
 Okay, so not every night.
 
 [00:17:49] Caller 1 (Steve):  
-No, no, no, no, not every night. Because I live right below the Bootheel of Missouri, and looking south would be the Memphis airport, and it's probably 100 miles away. The thing about it is, these are not like aircraft lights, and they don't move like aircraft. They just sort of hover there and then slowly slide across the horizon. The reason I'm calling you is, I had a dream after you did that last experiment, the consciousness experiment, trying to call them in.
+No, no, no, no, not every night. Because I live right below the Bootheel of Missouri, and looking south would be the Memphis airport.
+
+[00:17:57] Art Bell:  
+Right.
+
+[00:17:57] Caller 1 (Steve):  
+And it's probably 100 miles away. The thing about it is, these are not like aircraft lights, and they don't move like aircraft. They just sort of hover there and then slowly slide across the horizon.
+
+[00:18:09] Art Bell:  
+No, that's weird.
+
+[00:18:09] Caller 1 (Steve):  
+But the reason I'm calling you is, I had a dream after you did that last experiment, the consciousness experiment, trying to call them in.
 
 [00:18:18] Art Bell:  
 Yes.
@@ -854,7 +866,19 @@ Number of years ago, I there was a report on a local CBS station of they call it
 No.
 
 [01:46:41] Laurie Nadel:  
-No, I don't know either. But yet, you have this circuitry, if you will. You have this blueprint, an operating system, and that intelligence that designed it and that runs it cannot be broken down. That consciousness cannot be broken down into matter, and yet it exists. Now, the assumptions of Western science, reductionism, of course, is that everything can be reduced into matter and components of matter, and the subject of consciousness is threatening to many, because it violates that assumption. So when we go into areas of remote viewing or consciousness research, and you have the kind of mainstream scientific view that these studies results in the lab statistically significant findings are really artifacts because that can't possibly happen because it can't be explained through the five physical senses and reductionist principles. To me, that's kind of like saying, well, if you tried to measure water in a sieve, you would then blame the water and say that the water doesn't exist because it runs through the sieve. Instead of saying maybe we need to design another way of measuring water, we are trying to measure something scientifically using protocols that really were not designed to measure something that is of its very nature nonphysical, and indestructible. And the circuitry-I mean, the most universal example, I think, is the circuitry that lives within us, that helps us to be healthy, that helps us to run as a bioorganism, and that also is capable of acquiring and holding information and synthesizing information and solving problems, coming up with solutions, those are not electrons, and that consciousness remains intact when the physical organism leaves. I truly believe that.
+No, I don't know either. But yet, you have this circuitry, if you will. You have this blueprint, an operating system, and that intelligence that designed it and that runs it cannot be broken down. That consciousness cannot be broken down into matter, and yet it exists. Now, the assumptions of Western science, reductionism, of course, is that everything can be reduced into matter and components of matter, and the subject of consciousness is threatening to many, because it violates that assumption. So when we go into areas of remote viewing or consciousness research, and you have the kind of mainstream scientific view that these studies results in the lab statistically significant findings are really artifacts because that can't possibly happen because it can't be explained through the five physical senses and reductionist principles. To me, that's kind of like saying, well, if you tried to measure water in a sieve, you would then blame the water and say that the water doesn't exist because it runs through the sieve. Instead of saying maybe we need to design another way of measuring water.
+
+[01:48:08] Art Bell:  
+Huh.
+
+[01:48:08] Laurie Nadel:  
+We are trying to measure something scientifically using protocols that really were not designed to measure something that is of its very nature nonphysical, and indestructible. And the circuitry-I mean, the most universal example, I think, is the circuitry that lives within us, that helps us to be healthy, that helps us to run as a bioorganism, and that also is capable of acquiring and holding information and synthesizing information and solving problems, coming up with solutions, those are not electrons, and that consciousness remains intact when the physical organism leaves.
+
+[01:48:58] Art Bell:  
+Have you-
+
+[01:48:58] Laurie Nadel:  
+I truly believe that.
 
 [01:49:00] Art Bell:  
 Yes, have you looked at the various evidences for communication with the other side? Gee, there's all kinds of beyond anecdotal, in my opinion. For example, recordings that are done that seem to catch voices that come from who knows where.

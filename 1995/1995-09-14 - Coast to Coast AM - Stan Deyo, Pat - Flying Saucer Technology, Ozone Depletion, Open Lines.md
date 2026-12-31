@@ -1192,7 +1192,7 @@ Well, the volcano, as I just told you, for the last since '83, January 3rd, 1983
 But how long does that stuff stay up there? That's the question.
 
 [01:41:17] Caller 13:  
-Well, it mixes it well. So far today, we've had kind of no winds around the Big Island down here, and we have a phenomenon called vog, and it's been hanging around, making it makes it look like Los Angeles, unfortunately, until the trade winds come. And we're talking hundreds of times more pollutants into the air from not only from Kilauea but there's other volcanoes around the Ring of Fire. There was one that went off down in the South Pacific a couple months ago, making a new island, and there's just plenty of them. See, these are just like you say, pounds. No comparison to hundreds of tons every day.
+Well, it mixes it well. So far today, we've had kind of no winds around the Big Island down here, and we have a phenomenon called vog, and it's been hanging around, making it makes it look like Los Angeles, unfortunately, until the trade winds come. And we're talking hundreds of times more pollutants into the air from- not only from Pinatubo, but there's other volcanoes around the Ring of Fire. There was one that went off down in the South Pacific a couple months ago, making a new island, and there's just plenty of them. CFCs are just, like you say, thousands of pounds. No comparison to hundreds of tons every day.
 
 [01:42:05] Art Bell:  
 In other words, okay. Well, I appreciate the call, obviously, from the large island of Hawaii. He's saying that he's saying, in essence, what a lot of conservatives argue-that what man does is just absolutely nothing compared to what Mother Nature is doing. How do you argue with that, Pat?

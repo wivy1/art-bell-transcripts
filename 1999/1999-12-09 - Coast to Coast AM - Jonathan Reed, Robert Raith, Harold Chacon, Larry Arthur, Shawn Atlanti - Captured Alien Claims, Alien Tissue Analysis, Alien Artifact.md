@@ -38,13 +38,13 @@ Yeah, I've spoken to you once before when we talked about something to do with C
 Yes.
 
 [00:32:04] Caller 1:  
-And I've been looking into Faculty X. You recall what that is, by Jancy Reed?
+And I've been looking into Faculty X. You recall what that is, by chance? You've read the book?
 
 [00:32:10] Art Bell:  
-No. Nope.
+No. Nope. Faculty X.
 
-[00:32:11] Caller 1:  
-Faculty X. It had to do with the ability for precognitive senses and perceptions beyond the norm, outside our regular occurrence of knowledge and reality.
+[00:32:13] Caller 1:  
+It had to do with the ability for precognitive senses and perceptions beyond the norm, outside our regular occurrence of knowledge and reality.
 
 [00:32:21] Art Bell:  
 I deal with that almost on a nightly basis.
@@ -2287,10 +2287,10 @@ I headed home thinking I'm going to take this thing somewhere. I went to the ran
 Mm-hmm.
 
 [02:41:53] Jonathan Reed:  
-You know, this is the closest thing I could go to so I could get help.
+You know, this is the closest thing I could go to where I could get some help.
 
-[02:41:57] Art Bell:  
-An authority, yes.
+[02:41:56] Art Bell:  
+Some kind of authority. An authority, yes.
 
 [02:41:58] Jonathan Reed:  
 Right, and there was no one there.

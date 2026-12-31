@@ -606,7 +606,19 @@ Just picked this story up tonight off `msnbc.com`. Headline: Two shipments of de
 It's a major oops-and one has to wonder if it's really an oops, or if it's a, you know, or if there is something a little bit more malignant behind it. First of all, why would the World Health Organization, through laboratories in the United States, by the way, this all came out of the U.S. Why they would send to 4,000 different laboratories a virus sample? Originally, these virus samples were supposed to be used for calibrating viral laboratories around the world, so the you know to test them to see that they had adequate proficiency in detecting you know one virus or another.
 
 [01:01:44] Art Bell:  
-Right. I want to be clear on this. In the story, it says they sent the killer influenza virus as part of a routine test kit. Yes. Now that that implies just what you said, but it shouldn't have been the really horrible form of. No. It shouldn't have been this virus at all, right?
+Right. I want to be clear on this. In the story, it says they sent the killer influenza virus as part of a routine test kit.
+
+[01:01:53] Ronald Klatz:  
+Yes.
+
+[01:01:53] Art Bell:  
+Now that implies just what you said, but it shouldn't have been the really horrible form of-
+
+[01:01:59] Ronald Klatz:  
+No, they-
+
+[01:02:00] Art Bell:  
+It shouldn't have been this virus at all, right?
 
 [01:02:01] Ronald Klatz:  
 No. They never send pathological viruses as part of their test. These are innocuous viruses that they send as part of their test. And it's interesting that these supposedly, and again, you know, my sources are the internet, just like everyone else.
@@ -756,10 +768,7 @@ Get in a car and go.
 Well, I would certainly, I would strongly consider. I would either consider hunkering down and staying where I was, and not coming in contact with too many people.
 
 [01:14:55] Art Bell:  
-If there was a deliberate spread of Marburg in Chicago, or for that matter, any major U.S. city, you know, with a very dense central population, as our cities have, and it was intentionally spread in places like subways.
-
-[01:15:12] Art Bell:  
-And I don't know. You can just imagine how horrible it really could be. I, I, for example, here's a question: How long? You might not know the answer to this. How long might Marburg virus last on a surface? Typically,
+If there was a deliberate spread of Marburg in Chicago, or for that matter, any major U.S. city, you know, with a very dense central population, as our cities have, and it was intentionally spread in places like subways, and I don't know. You can just imagine how horrible it really could be. I, I, for example, here's a question: How long? You might not know the answer to this. How long might Marburg virus last on a surface? Typically,
 
 [01:15:26] Ronald Klatz:  
 I have no idea what the latency of it, what what its capacity is for maintaining viability on a on a you know on a on a non bio on a non living surface.
@@ -1662,13 +1671,10 @@ Yes.
 Meaning, meaning they would be meaning you'd have to go to the doctor to get a prescription for apples.
 
 [02:18:23] Ronald Klatz:  
-Well, if you wanted the active ingredient in apples, yes, indeed. If you wanted to buy high potency vitamin C, you would need a prescription for it. You do now, by the way, in several European countries because of the existing codex rules. And this is being pushed forward by the pharmaceutical industry, brother, and by the total control power people who want to essentially control everyone's health destiny, and it flies in the face of DSHEA, which has given us tremendous freedoms with regard to nutritional and personal health issues in the United States. And the FDA has come along and stated publicly that they intend to harmonize their rules in accordance with Codex. So, if Codex passes for all of Europe, it would essentially ban any high dose nutrient, 5,000 nutrients that are available in health food stores all over the United States would be considered illegal in Europe.
+Well, if you wanted the active ingredient in apples, yes, indeed. If you wanted to buy high potency vitamin C, you would need a prescription for it. You do now, by the way, in several European countries because of the existing codex rules. And this is being pushed forward by the pharmaceutical industry, brother, and by the total control power people who want to essentially control everyone's health destiny, and it flies in the face of DSHEA, which has given us tremendous freedoms with regard to nutritional and personal health issues in the United States. And the FDA has come along and stated publicly that they intend to harmonize their rules in accordance with Codex. So, if Codex passes for all of Europe, it would essentially ban any high dose nutrient, 5,000 nutrients that are available in health food stores all over the United States would be considered illegal in Europe if Codex passes.
 
 [02:19:34] Art Bell:  
-Well, doctor, doctor,
-
-[02:19:36] Art Bell:  
-We already hear of SWAT teams batting down the doors of health food stores around the country. You see these weird stories of this stuff going on, right?
+Well, doctor, doctor, we already hear of SWAT teams batting down the doors of health food stores around the country. You see these weird stories of this stuff going on, right?
 
 [02:19:46] Ronald Klatz:  
 Yes.
@@ -1763,10 +1769,16 @@ And I've given them up because I just- I can't take the risk.
 Ma'am, there you are.
 
 [02:23:59] Caller 1:  
-Thank you, Art. And I think the guy that left you that note is just a very unevolved, probably a teenager. That's
+Thank you, Art. And I think the guy that left you that note is just a very unevolved, probably a teenager. That's-
 
 [02:24:05] Art Bell:  
-Yeah, but you know it. Yeah, it just indicates, I guess, what mindsets are out there, and some of them are very evil and very hateful. And when you know when these when these people are in positions of, why do you think these? Do you think, first of all, Doctor, that an abnormal number of microbiologists and scientists have been murdered, or is it just somebody keeping, you know-
+Yeah, but you know, it-
+
+[02:24:07] Caller 1:  
+I know.
+
+[02:24:08] Art Bell:  
+Yeah, it just indicates, I guess, what mindsets are out there, and some of them are very evil and very hateful. And when you know when these when these people are in positions of, why do you think these? Do you think, first of all, Doctor, that an abnormal number of microbiologists and scientists have been murdered, or is it just somebody keeping, you know-
 
 [02:24:35] Ronald Klatz:  
 Good records?
@@ -2263,7 +2275,7 @@ I agree with you too.
 Industry is holding it back because it would put them under.
 
 [02:51:21] Art Bell:  
-Whoa, whoa, whoa! He just agreed with you, man.
+Whoa, whoa, whoa! He just agreed with you, ma'am.
 
 [02:51:23] Caller 9:  
 Oh, excellent, excellent.

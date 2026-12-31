@@ -2180,13 +2180,25 @@ That's right.
 You know it's good on VHF, so you know the local ham operator on two meters and other VHF frequencies, he's going to have a ball. But nevertheless, a solar flare can wipe out. A few years ago, was it Canada?
 
 [01:58:01] Art Bell:  
-Exactly. Actually, it took down the power grid.
+It took down-
+
+[01:58:01] Harold Ort:  
+Forget exactly-
+
+[01:58:02] Art Bell:  
+Actually, it took down the power grid.
 
 [01:58:04] Harold Ort:  
 Yeah, yeah, took down the power grid.
 
 [01:58:05] Art Bell:  
-That's right, Canada. And these- this flare we had was quite a bit larger. That was an X9 flare that took down the power grid in Canada.
+Eastern Can-
+
+[01:58:05] Harold Ort:  
+That's right.
+
+[01:58:06] Art Bell:  
+Canada. And these- this flare we had was quite a bit larger. That was an X9 flare that took down the power grid in Canada.
 
 [01:58:14] Harold Ort:  
 Right, and this is a 14. Although now they say with this one, Art, it was going just the other day around the backside of the sun.

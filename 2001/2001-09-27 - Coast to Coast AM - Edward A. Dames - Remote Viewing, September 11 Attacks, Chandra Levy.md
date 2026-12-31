@@ -434,10 +434,10 @@ Sir, it was propaganda.
 Yeah, `zmag.org` website.
 
 [00:27:04] Art Bell:  
-No, no, no, no, no.
+No, no, no, no, no. Don't-
 
 [00:27:05] Caller 6:  
-Okay, but
+Oh, okay. But I'm only saying-
 
 [00:27:06] Art Bell:  
 Don't even know that. Look, it was propaganda. We propagandize our people like every other nation on earth.

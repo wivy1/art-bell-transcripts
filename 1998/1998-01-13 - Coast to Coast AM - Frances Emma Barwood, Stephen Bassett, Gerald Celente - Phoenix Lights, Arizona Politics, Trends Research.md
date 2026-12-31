@@ -1148,7 +1148,13 @@ There's no new paradigm. This is a typical boom bust cycle. The cycle has busted
 All right, let me take the other side for a second. Look, the market went down over 500 points not long ago. Everybody said it was doomsday. Well, it wasn't. The market came back. The market has had several mini crashes. You know, 200 plus points recently. The doomsayers all come out, and it bounces back. So so far, even though it's down from its highs, it's bounced back. Gerald,
 
 [02:04:47] Gerald Celente:  
-Exactly. And by the way, I was on the Cavuto report, Fox Network, the day of the crash, the day after the crash. I was on MSNBC the day of the crash. Right. And what we said was, the market's not going to collapse. This is not a stock market issue. This is a currency issue. The world is awash with cheap currencies, Art. They're not worth the paper they're printed on. That's what this devaluation means. And what devaluation means is that all of these Asian countries now, first of all, their debt, if it was whatever it was, if their currencies went down 50%, their debt increased 50%. Number two, the product that they sell us is going to be 50% cheaper for them to sell to us,
+Exactly. And by the way, I was on the Cavuto report, Fox Network, the day of the crash, the day after the crash. I was on MSNBC the day of the crash.
+
+[02:04:57] Art Bell:  
+Right.
+
+[02:04:57] Gerald Celente:  
+And what we said was, the market's not going to collapse. This is not a stock market issue. This is a currency issue. The world is awash with cheap currencies, Art. They're not worth the paper they're printed on. That's what this devaluation means. And what devaluation means is that all of these Asian countries now, first of all, their debt, if it was whatever it was, if their currencies went down 50%, their debt increased 50%. Number two, the product that they sell us is going to be 50% cheaper for them to sell to us,
 
 [02:05:37] Art Bell:  
 And 50% cheaper for us to buy.

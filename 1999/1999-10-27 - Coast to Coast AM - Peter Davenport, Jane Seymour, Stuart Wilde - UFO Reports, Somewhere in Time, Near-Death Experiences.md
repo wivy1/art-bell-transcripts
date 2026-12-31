@@ -872,13 +872,19 @@ You know, your experiences really parallel pretty much those of Whitley Strieber
 Yeah, I've read some of his books, not all of them, but I think that if you try to penetrate their world, they penetrate your world. You know.
 
 [01:22:24] Art Bell:  
-Well, that brings us to another topic about the Grays. Now, I've interviewed Dr. David Jacobs, who wrote The Threat.
+Well, that brings us to another topic about the Grays. Now, I've interviewed Dr. David Jacobs, who wrote The Threat. Doctor-
 
 [01:22:33] Stuart Wilde:  
-Doctor McDiviston, right?
+He's a magnificent writer.
 
 [01:22:34] Art Bell:  
-Yeah, Doctor Jacobs does not think that the Grays are warm, fuzzy, little, lovable creatures who have our best interests in mind. No, quite the contrary. And so I wonder what you think about.
+Yeah, Doctor Jacobs does not think that the Grays are warm, fuzzy, little, lovable creatures who have our best interests in mind.
+
+[01:22:42] Stuart Wilde:  
+No.
+
+[01:22:43] Art Bell:  
+Quite the contrary. And so I wonder what you think about.
 
 [01:22:47] Stuart Wilde:  
 Well, I would follow his theory completely.
@@ -1142,13 +1148,13 @@ Well, you know why they do that, don't you? They dust your computer to find out 
 Oh right. Well anyway, I just didn't know what it was, but I mean here I am. And that's what it was. So now I'm this law abiding citizen. I don't have any bombs in my computer. And I suppose they found something. Yeah, you know it could be anything. Like I had incense in there.
 
 [01:42:40] Art Bell:  
-All incense.
+Oh, incense?
 
 [01:42:41] Stuart Wilde:  
-You like Indian incense, you know? Because sometimes I light that and I meditate and pray.
+Yeah, like Indian incense, you know? Because sometimes I light that and I meditate and pray, and-
 
 [01:42:45] Art Bell:  
-And that might have been it,
+That might have been it.
 
 [01:42:46] Stuart Wilde:  
 And it could have been it. But it's like, hey, I think it was my goodness me. Here I'm, just an ordinary Joe, you know, going out of Albuquerque, and I'm there for half an hour with these people while they dust in my computer, you know. But anyway, that band of energy that I was talking about is this sort of nastiness, this fascist influence that is permeating the world. But beyond that is the celestial influence. But you know, perhaps we have to go through a bit of darkness and go through this whole millennium changeover before we create a world of goodness and kindness and love.
@@ -1748,19 +1754,19 @@ Yeah, it's like a buzzing sound.
 Yeah, let it buzz. Just go with it. And then if you're out there and you see anything really, really gruesome, because you know the whole interdimensional world, the closest interdimensional domains are sometimes very demonic or very gruesome, but they're only as powerful as you are scared. So if you're not scared of them, you know, like if you look something in the eye, like I've seen things that, like, look like twenty-foot-high monsters with green fangs.
 
 [02:27:54] Caller 4:  
-Yeah, I've had that experience too. Have you?
+Mm-hmm. Yeah, I've had that experience too.
 
 [02:27:56] Stuart Wilde:  
-Yeah.
+Have you? Yeah.
 
 [02:27:57] Caller 4:  
 And I was so terrified and I was fascinated at the same time. It was like dragons with fire coming out of their mouths with three heads.
 
 [02:28:06] Art Bell:  
-Well, he says if you're not afraid, you can't be hurt.
+Well, he says if you're not afraid, you can't be hurt. So-
 
 [02:28:09] Stuart Wilde:  
-So you can't. And the name of the game is to step forward and go bug off, you know. And they'll pop like a soap bubble.
+You can't. And the name of the game is to step forward and go bug off, you know. And they'll pop like a soap bubble.
 
 [02:28:15] Art Bell:  
 You know. I have a question for you. You're in America now, where the Art Bell program thrives, and this kind of information flows. And The X-Files is a big hit, and all of this is going on, and we're having all of these sightings, and you know people are just sort of into all of this now because it's happening. But what about the more reserved British?
@@ -1826,10 +1832,16 @@ Yes.
 What is it?
 
 [02:30:58] Caller 5 (Nathan):  
-I believe he stems from a sister society, or maybe from the society of the Theosophical Society, founded back in 1875 by a woman named Helen Blavatsky. Stuart, are you
+I believe he stems from a sister society, or maybe from the society of the Theosophical Society, founded back in 1875 by a woman named Helen Blavatsky.
+
+[02:31:09] Art Bell:  
+Stuart,
+
+[02:31:10] Caller 5 (Nathan):  
+And-
 
 [02:31:10] Art Bell:  
-Are you a member of a secret society?
+Are you, are you a member of a secret society?
 
 [02:31:13] Stuart Wilde:  
 I'm not a member of a secret society. I have my own society, and I'm not a member of the Theosophists. Though I do respect that organization, and I have read the works of Blavatsky.
@@ -2198,7 +2210,19 @@ How's that?
 I think it's a little bit more deeper than that. For some reason, I don't know why. I can't explain it.
 
 [02:50:58] Stuart Wilde:  
-Well, like for example, that experience of yours, sir. Right. You know, next time it happens, go with it, because something somewhere is trying to show you that you have a transdimensional personality. You know, a being. You're more than you think you are, and that's really the nature of all of my writings, is to tell people, hey, okay, it's a bit spooky and scary, maybe, but then sometimes sitting still in the same spot, you know, watching a ball game gets spooky and scary as well, because hey, there's a light out there that's trying to get us to learn more about ourselves.
+Well, like
+
+[02:50:58] Art Bell:  
+Deeper-
+
+[02:50:58] Stuart Wilde:  
+For example, that experience of yours, sir, right?
+
+[02:51:00] Art Bell:  
+Excuse me.
+
+[02:51:01] Stuart Wilde:  
+You know, next time it happens, go with it, because something somewhere is trying to show you that you have a transdimensional personality. You know, a being. You're more than you think you are, and that's really the nature of all of my writings, is to tell people, hey, okay, it's a bit spooky and scary, maybe, but then sometimes sitting still in the same spot, you know, watching a ball game gets spooky and scary as well, because hey, there's a light out there that's trying to get us to learn more about ourselves.
 
 [02:51:29] Caller 9:  
 Right.

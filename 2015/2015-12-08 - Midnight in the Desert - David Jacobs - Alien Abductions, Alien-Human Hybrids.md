@@ -821,7 +821,7 @@ And-
 How tall are they?
 
 [01:39:21] David Jacobs:  
-So-
+So, the ta-
 
 [01:39:23] Caller 3:  
 Thank you, Art.

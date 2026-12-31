@@ -612,7 +612,7 @@ And boom! And that's probably one of the most famous current earthquakes that sh
 I guess I want to ask this: Do you think there is some sort of direct connection, or do you think it's a causal relationship? In other words, earthquake goes, it causes a rupture or the beginning of something in a volcano, or do you think there's some sort of direct connection with underground magma?
 
 [00:33:28] Charles Watson:  
-Well, it's kind of a symbiotic relationship. Sometimes the volcano just gets active, and it produces earthquakes. Sometimes the earthquakes get strong. Other times, strong earthquakes cause the volcano to get active. You know, you remember the Mammoth Lakes thing, is that you can get swarms happening without really a lot of magma moving.
+Well, it's kind of a symbiotic relationship, Art. Sometimes the volcano just gets active, and it produces earthquakes. Sometimes the earthquakes get strong. Other times, strong earthquakes cause the volcano to get active. You know, you remember the Mammoth Lakes thing, is that you can get swarms happening without really a lot of magma moving.
 
 [00:33:52] Art Bell:  
 Could there ever be such a thing as a geological a domino falling? In other words, could it ever really get going, and there would just be many, many severe things that would all set each other off in a ever increasing sort of cascade?
@@ -2758,7 +2758,7 @@ Also, about that About Dr. Pepsi or almost Dr. Pepsi.
 Yes.
 
 [02:20:04] Caller 27:  
-I was just wondering what what why you put that that lady Nancy on? She was so antagonistic. Why you would have brought actually called her to let her grind?
+I was just wondering what what why you put that that lady Nancy on? She was so antagonistic. Why you would have brought- actually called her to let her grind her axe?
 
 [02:20:14] Art Bell:  
 Well, she's because she sent a fax, and she was grinding an axe, and I wanted to hear what happened would would happen when she ground her axe on Miss Pepsi, and so I heard.
@@ -2842,7 +2842,7 @@ But anyway, I'm my name is Lewis. I'm from San Diego. I've been listening for a 
 I am not.
 
 [02:24:23] Caller 28 (Lewis):  
-Okay,
+Okay, well, there's-
 
 [02:24:24] Art Bell:  
 What did you see, sir?
@@ -3175,7 +3175,7 @@ The your opening theme. I've been trying to find it, but I can't seem to. What g
 All right. It's just go out and get the soundtrack to the movie Midnight Express.
 
 [02:42:07] Caller 35 (Kevin):  
-Kiddo.
+Okie-doke.
 
 [02:42:08] Art Bell:  
 That'll do it.

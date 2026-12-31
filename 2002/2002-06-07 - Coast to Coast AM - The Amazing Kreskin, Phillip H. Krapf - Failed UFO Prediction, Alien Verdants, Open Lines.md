@@ -1858,7 +1858,13 @@ I really want to know.
 All right, here it comes. Some some people will never know this, and so I'll see if I can describe it. The second I saw Ramona, all those you know, a decade ago, better than the very second I knew and she knew. I mean, it didn't need words. It was just an absolute instant, without question, knowing. There you are, my God. There you are. Where have you been? You know, you say to yourself, I suppose, but it's that powerful, and it has never changed. Now, I'm not sure how it relates to reincarnation, and I'm not even certain that I believe in reincarnation. I think I lean toward reincarnation as an answer, as an answer to what may occur to us. I I don't buy into the, we never graduate. I'm not in that class, you know, that we just reincarnate endlessly forever. That seems, without reason to me. Not that I am to understand everything, but it doesn't seem reasonable to me. If incarnations are to mean something, then there must be progress, not just endless karma and endless incarnation. So I don't think I believe that, but I do tend toward believing in reincarnation. And maybe sometimes you find your soulmate, and sometimes you don't find your soulmate. All I can tell you is this: when you do find your soulmate, you'll have no questions about it. You won't have to ask. You won't have to wonder. It will hit you like a ton of bricks, and it will never leave. So that it's that kind of knowing, and that's the only way I can think to explain it. East of the Rockies, you're on the air. Hello.
 
 [01:48:53] Caller 13 (Tim):  
-Hi, Art. Hi. Tim in St. Louis on KTRS.
+Hi, Art.
+
+[01:48:54] Art Bell:  
+Hi.
+
+[01:48:55] Caller 13 (Tim):  
+Tim in St. Louis on KTRS.
 
 [01:48:57] Art Bell:  
 Yes, sir.
@@ -1867,7 +1873,7 @@ Yes, sir.
 I had a few things. Could you imagine? Like I think the White House probably would have been history if it wasn't for people on board having cell phones.
 
 [01:49:07] Art Bell:  
-I think that's pretty good. A pretty good estimation, sir.
+I think that's pretty good. A pretty good estimation, sir. Yeah.
 
 [01:49:11] Caller 13 (Tim):  
 I certainly think the other people would have liked a chance to be heroes and know what their fate was going to be.

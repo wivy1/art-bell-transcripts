@@ -869,16 +869,34 @@ Yeah, this is Steve in San Francisco.
 Hello, Steve. How are you?
 
 [00:40:38] Caller 3 (Steve):  
-Oh, pretty good. Yeah, I got a ghost story. I've got to kind of set the stage for it a little bit. All right. I bought this turn-of-the-century house that was kind of run down. Actually, it was owned by an old man and never used to see him. Everything used to be closed up, and my wife really liked the house, and so.
+Oh, pretty good. Yeah, I got a ghost story. I've got to kind of set the stage for it a little bit, but-
+
+[00:40:44] Art Bell:  
+All right.
+
+[00:40:45] Caller 3 (Steve):  
+I bought this turn-of-the-century house that was kind of run down. Actually, it was owned by an old man and never used to see him. Everything used to be closed up, and my wife really liked the house, and so.
 
 [00:40:56] Art Bell:  
 Is this in San Francisco?
 
 [00:40:58] Caller 3 (Steve):  
-Ah, it's just outside. All right. And so anyway, we saw somebody going up, or she did, going up to the house, and he, you know, was dressed in a suit and looked like a real estate agent. So she caught him, and he goes, "Yeah, the guy's going to sell the house." So we ended up making an offer and we bought the house. And we kept noticing it was really rundown, had old wiring in it, and there wasn't many lights. So it was really kind of a dark, dark house anyway. And we used to feel like somebody was, you know, following us. And you'd turn around and you'd get like a glimpse of something, you know, moving real quick away, but you never really saw it.
+Ah, it's just outside.
+
+[00:41:00] Art Bell:  
+All right.
+
+[00:41:01] Caller 3 (Steve):  
+And so anyway, we saw somebody going up, or she did, going up to the house, and he, you know, was dressed in a suit and looked like a real estate agent. So she caught him, and he goes, "Yeah, the guy's going to sell the house." So we ended up making an offer and we bought the house. And we kept noticing it was really rundown, had old wiring in it, and, you know, wasn't many lights. So it was really kind of a dark, dark house anyway. And we used to feel like somebody was, you know, following us.
+
+[00:41:31] Art Bell:  
+Yeah.
+
+[00:41:31] Caller 3 (Steve):  
+And you'd turn around and you'd get like a glimpse of something, you know, moving real quick away, but you never really saw it, so-
 
 [00:41:37] Art Bell:  
-So corner of the eye kind of deal.
+Corner of the eye kind of deal.
 
 [00:41:38] Caller 3 (Steve):  
 Yeah, kind of the corner of the eye. You know, kind of a shadow that would just kind of disappear.

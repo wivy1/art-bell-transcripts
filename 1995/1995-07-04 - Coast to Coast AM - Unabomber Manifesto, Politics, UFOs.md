@@ -115,16 +115,13 @@ Of some kind where, you know, he does- he kind of does something that looks okay
 Well, I bet you he's already telling them please don't ask.
 
 [00:35:39] Caller 1 (Miriana):  
-Right.
-
-[00:35:40] Caller 1 (Miriana):  
-Don't ask. On this is a change of subject, but on your Alien Line, thank you. I was trying for days to get it in, but one person called in and it piqued my curiosity. You can answer this off the air. He asked you if they are, if some of them were real, and whether you thought they were, and you said a few of them really gave you the heebie-jeebies.
+Right. Don't ask. On- this is a change of subject, but on your Alien Line, thank you. I was trying for days to get it in, but one person called in and it piqued my curiosity. You can answer this off the air. He asked you if they are, if some of them were real, and whether you thought they were, and you said a few of them really gave you the heebie-jeebies.
 
 [00:36:01] Art Bell:  
 I did say that.
 
 [00:36:02] Caller 1 (Miriana):  
-You could elaborate on a couple, or maybe give me an idea.
+If you could elaborate on a couple, or maybe give me an idea.
 
 [00:36:05] Art Bell:  
 Okay. Well. Well. All right. You know, not really. I mean, you had to hear it. I've had the Alien Line open, I don't know, the last year maybe half dozen times, I would say, and a couple of those times, a couple called in that sounded, frankly, real. I mean, either they were great actors, or they were aliens. Who knows? Who knows? I just open the alien line, and I see what I get. But yeah, there were a couple that giving you the particulars wouldn't be easy, you know. The actual things they said - it was more the way they said it, and the sound of the voice, and the sincerity, and all the rest of it.
@@ -1385,6 +1382,12 @@ Yes, they do.
 [01:49:49] Art Bell:  
 They've got receivers that go down to 100 hertz.
 
+[01:49:54] Caller 19 (Dennis):  
+Hmm.
+
+[01:49:55] Art Bell:  
+Hmm.
+
 [01:49:55] Caller 19 (Dennis):  
 Well, the man that I talked to said that they didn't have anything.
 
@@ -1586,6 +1589,9 @@ I'm sure in their view it does. You know they're not intending to desecrate anyt
 
 [02:17:29] Caller 21 (Richard):  
 Mm-hmm.
+
+[02:17:30] Art Bell:  
+Um.
 
 [02:17:32] Caller 21 (Richard):  
 Actually, I was just calling to see if you had heard it, and also to say I really enjoy the show, and I'm waiting with bated breath for our station to pick up Dreamland.
@@ -2713,10 +2719,7 @@ Hi.
 My gosh.
 
 [03:41:37] Art Bell:  
-My gosh.
-
-[03:41:39] Caller 34 (Jackie):  
-Oh my gosh! I'm on the air.
+My gosh. Oh my gosh! I'm on the air.
 
 [03:41:40] Caller 34 (Jackie):  
 Oh no.
@@ -2730,8 +2733,8 @@ I am calling from the Mesa-Phoenix area.
 [03:41:46] Art Bell:  
 Mesa-Phoenix, yes, KFYI.
 
-[03:41:49] Caller 34 (Jackie):  
-Ah, yeah. I guess that's yeah for your information and all that.
+[03:41:48] Caller 34 (Jackie):  
+Yes. Ah, yeah. I guess that's yeah for your information and all that.
 
 [03:41:55] Art Bell:  
 Pretty cool call letters for a talk station, you know.

@@ -276,13 +276,25 @@ Yes.
 You think they may have been- had a little peyote with their beer, and-
 
 [00:35:35] Caller 3 (Roland):  
-Well, I don't know. Sounds pretty strange to me. But in regard to the business about Great Britain and that country,
+Well, I don't know. Sounds pretty strange to me. But-
+
+[00:35:38] Art Bell:  
+Yeah.
+
+[00:35:39] Caller 3 (Roland):  
+In regard to the business about Great Britain and that country,
 
 [00:35:45] Art Bell:  
-Or Europe,
+Or Europe, actu-
 
 [00:35:45] Caller 3 (Roland):  
-Reaching over, yeah, how's that?
+Freezing over.
+
+[00:35:46] Art Bell:  
+Yeah.
+
+[00:35:47] Caller 3 (Roland):  
+How's that?
 
 [00:35:47] Art Bell:  
 Europe, actually, yes,
@@ -1625,7 +1637,7 @@ Yeah, I got a couple things to talk about. First, to start with the ocean. We ha
 Yes,
 
 [01:37:37] Caller 21 (Morris):  
-And it makes it cold enough so you can go swimming, cold but bearable.
+And it makes it enough so you can go swimming, cold but bearable.
 
 [01:37:43] Art Bell:  
 Right.
@@ -2531,7 +2543,13 @@ That would be unpleasant. Now, why would you think that the orbits of Mars and t
 Well, maybe it has to do with magnetism. Maybe it happens with all the planets.
 
 [02:16:07] Art Bell:  
-Well, but it doesn't seem to. We watch them on a regular basis, and they rarely swap places relative to what they're in orbit about.
+Well, it doesn't-
+
+[02:16:08] Caller 30 (Tom):  
+Maybe it-
+
+[02:16:08] Art Bell:  
+But it doesn't seem to. We watch them on a regular basis, and they rarely swap places relative to what they're in orbit about.
 
 [02:16:14] Caller 30 (Tom):  
 But have they swapped places?

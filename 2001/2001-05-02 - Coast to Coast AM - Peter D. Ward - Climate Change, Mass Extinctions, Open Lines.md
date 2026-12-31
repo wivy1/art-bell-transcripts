@@ -410,13 +410,19 @@ You know, it might even be a joint U.S.-Russian project, because if you could di
 That's true.
 
 [00:41:20] Art Bell:  
-And you know, we have no idea what's going on. So now, now if they could actually do that, who would suffer? Now we do okay because we get more rain, as you said.
+So-
+
+[00:41:20] Caller 5 (John):  
+And you know, we have no idea what's going on.
+
+[00:41:23] Art Bell:  
+So now, now if they could actually do that, who would suffer? Now we do okay because we get more rain, as you said.
 
 [00:41:29] Caller 5 (John):  
-You'd also get more tornadoes, and you'd also get more disruption in the weather.
+You'd also get more tornadoes, and you'd also get more disruption in weather, and also-
 
-[00:41:32] Art Bell:  
-Absolutely, but we'd get that rain.
+[00:41:30] Art Bell:  
+Oh, definitely. Absolutely, but we'd get that rain.
 
 [00:41:34] Caller 5 (John):  
 You'd also- the other thing too is you get a heck of a lot more wind.
@@ -2294,7 +2300,7 @@ Will.
 Or can we? But here's my question. To get through Iceball Earth, early human may have been semi-aquatic, an aquatic ape. Now my question is, are you, Professor Ward, aware of the loess deposits? The stratigraphists have searched them, looked at them in high Asia, and that they've been gathering from a wind-blown dust for over 2.4 million years, and that these layers predict that we will have continued slow creeping warming from the current 48 degrees Fahrenheit up to 72 degrees Fahrenheit in the next 8,000 years before the next downturn. Are you aware of that, sir?
 
 [03:02:21] Peter D. Ward:  
-Well, I certainly know about the layers you're talking about in some areas in China. It's hundreds of feet thick. However, everybody that I know about who thinks about climate change understands that much of the ice ages are based, as you know, on Milankovitch, Mr. Milankovitch, and his orbital parameters. And no one that I know predicts that it's going to get that warm. That sort of warmth was reserved not for what's going on naturally, but what's going on through man-made fossil fuels in the atmosphere.
+Well, I certainly know about the loess you're talking about in some areas in China. It's hundreds of feet thick. However, everybody that I know about who thinks about climate change understands that much of the ice ages are based, as you know, on Milankovitch, Mr. Milankovitch, and his orbital parameters. And no one that I know predicts that it's going to get that warm. That sort of warmth was reserved not for what's going on naturally, but what's going on through man-made fossil fuels in the atmosphere.
 
 [03:02:48] Art Bell:  
 All right, let's try this one from Steve in Eureka. It is my understanding, Professor, that regular magnetic pole shifts are recorded in the geologic record.

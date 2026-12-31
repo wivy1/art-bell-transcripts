@@ -1572,13 +1572,25 @@ Ah, actually, you're right. They do.
 They're totally cool people, and I you know I have a lot of connections with a lot of people that were you know into a lot of heavy things, and they are some of the most fun people.
 
 [01:55:13] Art Bell:  
-Ah, well, I know they are, and I know they have senses of humor, and every now and then I see these large down the street. Well, in my town, let's put it that way. Ah, in my town there are two houses of actual repute because it's legal here, right? And I've seen large helicopters that could only be military helicopters landing down there, Roger. So yes, they have
+Ah, well, I know they are, and I know they have senses of humor, and every now and then I see these large down the street. Well, in my town, let's put it that way. Ah, in my town there are two houses of actual repute because it's legal here, right? And I've seen large helicopters that could only be military helicopters landing down there.
+
+[01:55:39] Roger Tolces:  
+Yeah.
+
+[01:55:39] Art Bell:  
+Roger.
+
+[01:55:39] Roger Tolces:  
+Yep.
+
+[01:55:39] Art Bell:  
+So yes, they have-
 
 [01:55:40] Roger Tolces:  
 Secret mission.
 
 [01:55:41] Art Bell:  
-They're like the yeah, secret mission. They're just like the rest of us, and that includes a sense of humor and sex drive.
+They're like the re- yeah, secret mission. They're just like the rest of us, and that includes a sense of humor and sex drive.
 
 [01:55:46] Roger Tolces:  
 Yeah. Before I forget about it, I want to throw this one out there. See if anybody knows about it. I have a harassment victim, and she went away from her car, and when she came back to her car, somebody had left a red baseball cap, and on and I've got pictures of this baseball cap now because we visited and looked at it firsthand. On the back of the cap is embroidered, "We deny that we exist," and on the front of the cap is a man's profile with the top half of his head hinged and flipped open, with a microwave antenna sticking out of his skull.

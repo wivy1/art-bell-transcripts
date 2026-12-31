@@ -545,7 +545,7 @@ No, I haven't.
 Why not?
 
 [00:28:53] Caller 8:  
-For fear of being called a kook, or they're not real.
+For fear of being called a kook, or they're not real. But-
 
 [00:28:59] Art Bell:  
 All right. Well, you won't get that from me. So
@@ -878,10 +878,16 @@ Yes, we do.
 Well, the severe flooding for the Midwest and the Northeast is only the beginning. As the year progresses, these tornadoes will gain in intensity. I'm seeing clusters of them. I'm looking for, and, Art, I don't want this to be right, but I am picking up an F4 or an F5. I mean, very destructive tornadoes with winds in excess of 250 miles an hour. These tornadoes are going to defy the rules. They're going to be doing things they have not done before.
 
 [00:49:36] Art Bell:  
-Many, many of the weather patterns are right now defying the rules. And I actually want to move backwards: air, earth, fire, and water. You said that you sensed a much higher activity or energy level in these elements. Yeah, they
+Many, many of the weather patterns are right now defying the rules. And I actually want to move backwards: air, earth, fire, and water. You said that you sensed a much higher activity or energy level in these elements. Is that-
 
 [00:49:55] Evelyn Paglini:  
-They happened about two years ago, Art, and I had mentioned it on air with you. I said that the elements have been called into action. I didn't understand why I used that word, but later, when I was going into the altar over the months that had progressed, it was as if the elements were telling me that they were going to unleash their forces by combining the elements together in order to cleanse the earth. It's like there was a rage going on within the planet, within the forces of nature, and it wanting to cleanse or rid the earth, teaching it a lesson somehow.
+Yeah, they- they happened about two years ago, Art, and I had
+
+[00:49:58] Art Bell:  
+Huh.
+
+[00:49:58] Evelyn Paglini:  
+Mentioned it on air with you. I said that the elements have been called into action. I didn't understand why I used that word, but later, when I was going into the altar over the months that had progressed, it was as if the elements were telling me that they were going to unleash their forces by combining the elements together in order to cleanse the earth. It's like there was a rage going on within the planet, within the forces of nature, and it wanting to cleanse or rid the earth, teaching it a lesson somehow.
 
 [00:50:40] Art Bell:  
 Well, we use the term Mother Nature in a pretty cavalier way. Is there a Mother Nature? Is there a spirit, or what would you? How would you describe? Is there really a Mother Nature?
@@ -2174,7 +2180,10 @@ That's what I kind of thought it was because after a few times of this, I realiz
 So you will notice gender changes that will happen as you look into the mirror, especially when you are requesting within your mind to see past lives.
 
 [01:56:46] Caller 13:  
-Yeah, and I want to tell you when I see the older one, I just break away from it instantly because it just scares me. But my question is: is there ever a point where you're when you're seeing this? Do they are they ever able to? Well, for instance, one time when I was seeing the face of the young woman, she was beautiful. At one point, she smiled at me, and that shocked me so much because I wasn't smiling into the mirror. Yeah,
+Yeah, and I want to tell you when I see the older one, I just break away from it instantly because it just scares me. But my question is: is there ever a point where you're when you're seeing this? Do they are they ever able to? Well, for instance, one time when I was seeing the face of the young woman, she was beautiful. At one point, she smiled at me, and that shocked me so much because I wasn't smiling into the mirror. And-
+
+[01:57:19] Art Bell:  
+Yeah. Yeah.
 
 [01:57:20] Evelyn Paglini:  
 That was because the essence of that spirit was able to do so.
@@ -2959,8 +2968,11 @@ Do you? Can you distinguish the difference so I can like counter?
 [02:27:09] Evelyn Paglini:  
 Can I distinguish what, ma'am?
 
+[02:27:11] Art Bell:  
+Well-
+
 [02:27:11] Caller 30 (Judy):  
-Can you do you pick up the vibe on like what the difference is so that I could try to like do psychic self-defense? Or that's not enough for a family?
+Can you- do you pick up the vibe on like what the difference is so that I could try to like do psychic self-defense? Or that's not enough for a family?
 
 [02:27:19] Evelyn Paglini:  
 To me, if I were you, if you were in a negative cycle, then it would be cleansing and protection because you're not going after an individual who has perpetrated it. But because it's been a long, so long, I would do psychic self-defense. You don't have to know who the person is. That person could be living or dead, and they will receive the karma that they have caused to others.

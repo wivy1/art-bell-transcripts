@@ -2670,7 +2670,13 @@ Oh, that's interesting.
 And I don't know how they're going to do it, but that is breaking at this hour. SOHO, they say, will get a look at the far side of the sun. Can you imagine how that would occur?
 
 [02:59:49] Roy A. Tucker:  
-Oh, let me think now. SOHO right now is in one of the librational points. I think it's some libration point that's between us on a line between us and the sun, and it's hard to see how they would be able to do that unless they were like going to move it into a different orbit that would carry it over behind the sun. But that's not likely because it was sort of designed, as far as the radio transmitters and such, to be sort of close up, like 1 million miles away or so. Could it possibly be they were referring to the Ulysses spacecraft by chance?
+Oh, let me think now. SOHO right now is in one of the librational points. I think it's some libration point that's between us on a line between us and the sun, and it's hard to see how they would be able to do that unless they were like going to move it into a different orbit that would carry it over behind the sun. But that's not likely because it was sort of designed, as far as the radio transmitters and such, to be sort of close up, like 1 million miles away or so.
+
+[03:00:21] Art Bell:  
+Mm-hmm.
+
+[03:00:22] Roy A. Tucker:  
+Could it possibly be they were referring to the Ulysses spacecraft by chance?
 
 [03:00:26] Art Bell:  
 No, no, it's SOHO. It's SOHO.

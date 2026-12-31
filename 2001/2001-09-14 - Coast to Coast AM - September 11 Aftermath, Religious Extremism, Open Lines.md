@@ -494,7 +494,25 @@ Yeah. Well, I mean, it was just something I wanted to bring up because, like I s
 Oh, it'll be mentioned more and more now. I appreciate your call. Thank you very much. Of course, it'll be mentioned a lot. People are very quick to say it's time for war and slow to contemplate its consequences. But even after you contemplate its consequences, I cannot imagine a situation that would more clearly call for killing in retribution, to put it succinctly and flatly and bluntly to you. Even after you think about what it means, what it really means. This is something we have to do. Wildcard line, you're on the air. Hello.
 
 [00:29:38] Caller 9:  
-Hi, Art, a longtime fan. It's not what I'm calling about, but I, yeah, I thought years ago when communism bit the bullet and hit the dirt, that fundamentalism was the thing that we would need to watch out the most for, and I think not just in foreign countries, but in our own land. The point I was trying to make with that, Art, was that an amazing article. It's neither. It's neither. They're neither fun or very deeply mental. I have to say that. What I'm really calling about is intelligence or the lack of it. You have to be proud of our intelligence people in the last couple of days, for how quickly they tuned in on phone calls to Bin Laden and picked up people and put the pieces together. And I'm wondering.
+Hi, Art, a longtime fan. It's not what I'm calling about, but I, yeah, I thought years ago when communism bit the bullet and hit the dirt, that fundamentalism was the thing that we would need to watch out the most for.
+
+[00:29:53] Art Bell:  
+Mm-hmm.
+
+[00:29:53] Caller 9:  
+And I think not just in foreign countries, but in our own land.
+
+[00:29:56] Art Bell:  
+Point I was trying to make with that ar- it- was that an amazing article or what?
+
+[00:29:59] Caller 9:  
+It's neither. It's neither. They're neither fun or very deeply mental. I have to say that. What I'm really calling about is intelligence or the lack of it.
+
+[00:30:09] Art Bell:  
+Mm-hmm.
+
+[00:30:09] Caller 9:  
+You have to be proud of our intelligence people in the last couple of days, for how quickly they tuned in on phone calls to Bin Laden and picked up people and put the pieces together. And I'm wondering if-
 
 [00:30:28] Art Bell:  
 Well, you have to imagine, sir, that the entire almost the entire force of the FBI, the CIA, and every other single investigatory type three letter agency has been turned this. I mean, it's massive.
@@ -2087,10 +2105,22 @@ That part would be good.
 Okay.
 
 [02:11:10] Caller 33 (John):  
-Everything that goes on behind that door, though, there's what they're doing now is pretty much fine, and there's been a number of people gone on the air of various TV networks that actually have expertise in this area. And what we'd all like to maybe let your readers and your people visiting your website and listening to your show know is that intelligence overseen by our government is truly our best defense. It's our outer perimeter. While we're sleeping at night, these people are working hard, albeit it's expensive to prevent these things before they even get to our soil. And it was at the end of the Cold War that there was a number of people in the political arena and in Congress were trying to de-emphasize or even dismantle intelligence.
+Everything that goes on behind that door, though, there's what they're doing now is pretty much fine, and there's been a number of people gone on the air of various TV networks that actually have expertise in this area. And what we'd all like to maybe let your readers and your people visiting your website and listening to your show know is that intelligence overseas by our government is truly our best defense. It's our outer perimeter. While we're sleeping at night, these people are working hard, albeit it's expensive to prevent these things before they even get to our soil.
+
+[02:11:45] Art Bell:  
+Mm-hmm.
+
+[02:11:46] Caller 33 (John):  
+And it was at the end of the Cold War that there was a number of people in the political arena and in Congress were trying to de-emphasize or even dismantle intelligence.
 
 [02:11:53] Art Bell:  
-Well, actually, they did dismantle intelligence by to the tune of about half, I think, during the Carter administration, and that clearly needs to be built back up again.
+Well, actually, they did dismantle intelligence.
+
+[02:11:56] Caller 33 (John):  
+Sure.
+
+[02:11:57] Art Bell:  
+By- to the tune of about half, I think, during the Carter administration, and that clearly needs to be built back up again.
 
 [02:12:05] Caller 33 (John):  
 Yes, sir. And this could be part of why we saw what happened this week. The other thing, and maybe, and this is more in the political realm, is that we've seen the past eight years of bungling of our foreign policy, and particularly, we did stir up a couple of those hornet's nests overseas. For all we know, this may have been retaliation for that.
@@ -2594,7 +2624,13 @@ Oh yes.
 What a stunningly arrogant and prejudiced comment. Both of those men, before they ran their mouth, should have thought maybe they had a gay doctor somewhere in their life that helped them or their kids save their life or get them through a sickness.
 
 [02:39:25] Art Bell:  
-I know it's incredible. What they said is incredible. I've seen them do this before. I've seen them level outrageous stuff at outrageous moments just to get attention. In my opinion, it's just to get the headlines. They know how to do it. They know how to create the headlines. They say something so incredible, So, so the media's so damn angry, and they get headlines. And they've done this a number of times.
+I know it's incredible. What they said is incredible. I've seen them do this before. I've seen them level outrageous stuff at outrageous moments just to get attention. In my opinion, it's just to get the headlines. They know how to do it. They know how to create the headlines. They say something so incredible, so, so- that makes you so damn angry.
+
+[02:39:48] Caller 40 (Andy):  
+Mm-hmm.
+
+[02:39:49] Art Bell:  
+And they get headlines. And they've done this a number of times.
 
 [02:39:51] Caller 40 (Andy):  
 Well, it's disgusting. Say, I never had a cat, and I got a kitten in June. And I'm going to tell you, Art, cats- I swear to God- they can read your mind. I love my cat. She's so affectionate, and she knows exactly what I'm thinking.

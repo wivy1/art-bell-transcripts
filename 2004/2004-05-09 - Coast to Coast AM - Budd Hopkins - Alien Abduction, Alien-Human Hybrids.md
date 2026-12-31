@@ -118,10 +118,10 @@ Yeah, we have a lot more power than Saddam ever.
 Ah, you wouldn't? Would do you think you would have seen a scandal? I mean, in all the years, my friend, that Saddam tortured people, how many newspapers, and magazines, and press or broadcast of any kind whatsoever covered one minute of it?
 
 [00:15:35] Caller 2 (Bruce):  
-Well,
+Well, certainly not very many in the United States.
 
 [00:15:35] Art Bell:  
-Certainly not very many in the United States. And what would your answer be to that?
+And what would your answer be to that?
 
 [00:15:39] Caller 2 (Bruce):  
 Certainly not very many publications or news outlets covered it in the United States because they didn't want to.
@@ -430,7 +430,7 @@ And yeah, war is not.
 And our side does it too. Who's kidding who? But how in the hell did these pictures get out?
 
 [00:31:36] Caller 6 (Linda):  
-All right, that was also said that those pictures shouldn't have been to the public because they don't have the mentality or the emotional experience to understand what war is about.
+All right, that was also said that those pictures shouldn't have been to the public because they don't have the mentality or the emotional experience to understand what war is about. They've never been through a war.
 
 [00:31:46] Art Bell:  
 What has happened to our whole security apparatus that something like this could happen? I mean, talk about mismanagement and screw up. Holy smokes!
@@ -466,10 +466,10 @@ Yeah, and I mean, you know, I mean, you go all the way back to the election, you
 You know, you see it coming from the Democrats.
 
 [00:35:18] Caller 7:  
-I, you know, not really, but you know, it's always the lesser of two evils, you know. But the whole part of-
+I, you know, not really, but you know, it's always the lesser of two evils, you know. But the whole part of the situation-
 
 [00:35:27] Art Bell:  
-Maybe something needs to be done to change that. I mean, since when do we have to choose between the lesser of evils?
+Maybe something needs to be done to change that. I mean, since when do we have to choose between the lesser of evils? Can't we-
 
 [00:35:34] Caller 7:  
 Well, it's been that way for a long time, but I agree, it should change.

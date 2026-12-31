@@ -420,10 +420,10 @@ And and they do every day.
 Yeah. Well, if you watch, there was actually an episode on The Twilight Zone of that same exact incident, where a guy from the Civil War was found in the desert by a driver buying a car. Remember that one?
 
 [00:33:05] Art Bell:  
-Yes, I do. Yeah,
+Yes, I do.
 
 [00:33:06] Caller 2:  
-That just rang a bell.
+Yeah, that just rang a bell. Thank-
 
 [00:33:07] Art Bell:  
 I think all kinds of things open and close, and I do think there are time travelers, and I think we experience them from time to time.
@@ -687,7 +687,7 @@ How much is the Big Kahuna?
 Oh, sold. I mean, I mean, could the Big Kahuna sit majestically on my front lawn without licensing?
 
 [00:53:51] Ky Michaelson:  
-Oh yeah, it's when you'll send it up is when the problems start. Actually, the problems really don't start until you really go into space above 100,000 feet is when you start dealing with.
+Oh yeah, it's when you'll send it up is when the problems start. Actually, the problems really don't start until you really go into space above 100,000 feet is when you start dealing with, you know, the federal agencies.
 
 [00:54:04] Art Bell:  
 We'll get to that. We'll get to all that. But I mean, I could buy a Big Kahuna, and would it come? And I'd have to put it together, I suppose.
@@ -1571,7 +1571,19 @@ Well, of course they do. And now, and they normally we would call down to Reno a
 Wow.
 
 [01:39:40] Ky Michaelson:  
-And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I said, "Because it's on our list. It's something we have to do. If we don't, it's a $100,000 fine." And he says, "This is-this is a quote from him." He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me. Yeah. But I mean, it was the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
+And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I says, "Because it's on our list. It's something we have to do. If we don't, it's a $100,000 fine."
+
+[01:40:04] Art Bell:  
+That's a lot of-
+
+[01:40:04] Ky Michaelson:  
+And he says, this is a quote from him. He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me.
+
+[01:40:15] Art Bell:  
+Yeah.
+
+[01:40:15] Ky Michaelson:  
+You know, but I mean, it was the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
 
 [01:40:29] Art Bell:  
 It all, I mean, pushing through the red tape and all the rest of this to get-I mean, why in the world do you actually want to be the first private citizen to put a rocket into space? Why? I mean-
@@ -1715,16 +1727,16 @@ Oh, we know we're going to show them up.
 But I mean, that's what maybe that's what their motive is-that they know it can be done, and they don't want somebody out there, some Tom, Dick, Harry, or Ky.
 
 [01:48:13] Ky Michaelson:  
-Well, of course they know it can be done, and you know we need to be regulated. I mean, there's got to be a certain-you know-some
+Well, of course they know it can be done, and you know we need to be regula- I mean, there's got to be a certain- You know, licensing... license a car.
 
-[01:48:20] Art Bell:  
-Regulation. Listen, I agree.
+[01:48:18] Art Bell:  
+Some regulation. I- Listen, I agree.
 
 [01:48:20] Ky Michaelson:  
-Some regulation.
+You know, we have to have a license to make sure... are doing it.
 
-[01:48:21] Art Bell:  
-Hold on, Ky. Ky, hold on. We've got to take a break. Be right back.
+[01:48:20] Art Bell:  
+Some regulation. Hold on, Ky. Ky, hold on. We've got to take a break. Be right back.
 
 [01:50:38] Art Bell:  
 Ky Michaelson is my guest, an internationally known stuntman, rocket builder. He's the guy who built most of the rockets for *October Sky*, which was one of the best movies I've ever seen. He's really something. He's people jumping off buildings and building rockets on wheelchairs and bicycles and you name it. He's built a lot of rockets. Now he's building one that's going space and coming back. We'll get right back to him.
@@ -2330,7 +2342,7 @@ Absolutely. And I'm a big kid too. I played with all the same toys you guys did 
 Fun stuff.
 
 [02:16:24] Caller 5:  
-Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport, and it's level to put that sucker in. I wonder what your opinion on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
+Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport and a split-level to put that sucker in. I wonder what your opinion on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
 
 [02:16:58] Art Bell:  
 Yeah, I was pretty far off
@@ -2381,7 +2393,13 @@ Oh yeah, and then I mean, air's pretty thin. But our goal is to launch right fro
 What are the problems in launching from a balloon as opposed to the ground?
 
 [02:18:53] Ky Michaelson:  
-The problem is, is to I mean, the thing it gets into the air current, you know, the wind, the currents, and it's gone. And then before you know it, you're sitting over a bunch of houses. I mean, you just it's a tough deal.
+The problem is, is to I mean, the thing it gets into the air current, you know, the wind, the currents, and it's gone. And then before you know it, you're sitting over a bunch of houses. I mean, you just-
+
+[02:19:03] Art Bell:  
+So in other words, you're-
+
+[02:19:03] Ky Michaelson:  
+It's a tough deal.
 
 [02:19:04] Art Bell:  
 I see. So in other words, you're not controlling the launch, obviously, when you're that far up.
@@ -2444,10 +2462,10 @@ We're looking at like a four years where we'd be up for four years.
 Yeah, getting something up to geosynchronous orbit, twenty two five upper with twenty three whatever it is. That's a whole lot more expensive, right?
 
 [02:21:04] Ky Michaelson:  
-That's a all new game. You know, that's an all new game. In fact, once
+That's a all new game. You know, that's an all new game.
 
 [02:21:10] Art Bell:  
-You're out there, really, once you're out there, you're just step away from the moon, aren't you?
+In fact, once you're out there, really, once you're out there, you're just step away from the moon, aren't you?
 
 [02:21:15] Ky Michaelson:  
 Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing it, you know.
@@ -2723,16 +2741,16 @@ All right, here we go. First-time caller line, you're on the air with Ky Michael
 Hello, Ky. My name is Chris. By the way, Art, thank you so much for the Moody Blues. It brings back a lot of memories of doing observing stars and that with Moody Blues in the background. I'm kind of curious, Ky. This one that's going up now is this one you hope to keep up for four years?
 
 [02:37:17] Ky Michaelson:  
-Oh no, no, first next one. No, first we want to prove to the government that we build a propulsion system and a you know an airframe and all the electronics that we can do this. And you know once you do that, that's a big step. But you know we've launched four other rockets up to this point, right now where we're at. So, you know, we have a record. We're not just talkers, and we were just out there, you know, like I mentioned before, just a few weeks ago. I mean, unfortunately, the fans got the best of us out there.
+Oh no, no, first next one. No, first we want to prove to the government that we build a propulsion system and a you know an airframe and all the electronics that we can do this. And you know once you do that, that's a big step. But you know we've launched four other rockets up to this point, right now where we're at. So, you know, we have a record. We're not just talkers, and we were just out there, you know, like I mentioned before, just a few weeks ago. I mean, unfortunately, the sand got the best of us out there.
 
 [02:37:43] Caller 13 (Chris):  
 Sure.
 
 [02:37:43] Ky Michaelson:  
-But we have a we have a we're ready to launch another rocket. We have all the hardware; it's all together. We're licensed, and we're going back out again. So, so you hope.
+But we have a we have a we're ready to launch another rocket. We have all the hardware; it's all together. We're licensed, and we're going back out again. So-
 
-[02:37:53] Caller 13 (Chris):  
-Is it possible to see this when you finally do launch another?
+[02:37:52] Caller 13 (Chris):  
+So, do you hope- Is it possible to see this when you finally do launch that other one?
 
 [02:37:56] Ky Michaelson:  
 Yeah, as a matter of fact, Discovery is doing my life story. They're doing a and the Learning Channel. They're doing a one-hour show on me.
@@ -2843,10 +2861,10 @@ Well, no. I said ballistic missile. Now, what is the difference? A ballistic mis
 Right, right.
 
 [02:41:26] Art Bell:  
-And you know,
+And, uh-
 
 [02:41:27] Ky Michaelson:  
-From off America. Now, you know, it's all guided stuff.
+You know, from off America. Now it's all guided stuff.
 
 [02:41:30] Art Bell:  
 Yeah. Well, you know, we're doing this thing now where we've got programs to stop ballistic missiles. They say in flight, and they claim a couple of successes. Now, do you think it's going to be possible to actually stop a full, full-on thrust ballistic missile in flight?

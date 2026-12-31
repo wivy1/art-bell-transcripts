@@ -2657,10 +2657,10 @@ Is this Art Bell?
 Yes, turn your radio off, please.
 
 [02:20:05] Caller 26:  
-It's off,
+It's off, sir.
 
 [02:20:06] Art Bell:  
-Sir. That's good. All right, where are you?
+That's good. All right, where are you?
 
 [02:20:08] Caller 26:  
 I am in Santa Maria, California, sir. I'm calling in regards to the Green light or whatever fell from the sky.
@@ -3647,10 +3647,22 @@ No, but I saw a-
 Mike.
 
 [02:53:23] Caller 40 (Mike):  
-I saw a green fireball.
+I saw a green-
+
+[02:53:24] Art Bell:  
+Mike.
+
+[02:53:25] Caller 40 (Mike):  
+Fireball that looked exactly like what you're talking about.
 
 [02:53:25] Art Bell:  
-This isn't Mike. Mike. Mike. Mike. Mike. This is my alien line. You're violating the integrity of my alien line.
+This is an- no. Mike. Mike. Mike. Mike. Mike.
+
+[02:53:29] Caller 40 (Mike):  
+Yeah.
+
+[02:53:29] Art Bell:  
+This is my alien line. You're violating the integrity of my alien line.
 
 [02:53:34] Caller 40 (Mike):  
 Oh, I couldn't get through any other way.

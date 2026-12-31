@@ -1559,7 +1559,13 @@ Okay. My question, Howard, is now that you've presented this very lovely scenari
 Yeah. Good question.
 
 [02:19:22] Howard Bloom:  
-It's a very good question. And again, two weeks after 9/11, one of my Islamic friends came to me, and he said, "You pointing at me as if I'm the government of the United States-a little unlikely. You have to do the following immediately: you have to wipe out the nuclear facilities in Iran, Syria, Libya, Iraq, and North Korea and Pakistan.
+It's a very good question. And again, two weeks after-
+
+[02:19:24] Art Bell:  
+Well, give me a good answer.
+
+[02:19:25] Howard Bloom:  
+Two weeks after 9/11, one of my Islamic friends came to me, and he said, "You pointing at me as if I'm the government of the United States-a little unlikely. You have to do the following immediately: you have to wipe out the nuclear facilities in Iran, Syria, Libya, Iraq, and North Korea and Pakistan.
 
 [02:19:49] Art Bell:  
 That's a pretty big bite.

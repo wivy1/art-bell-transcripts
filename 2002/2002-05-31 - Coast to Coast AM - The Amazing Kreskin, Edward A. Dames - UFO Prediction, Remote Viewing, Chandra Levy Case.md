@@ -611,7 +611,7 @@ That's roughly accurate. That was a bad analytical call on my case. I'll tell yo
 Yes,
 
 [00:44:25] Edward A. Dames:  
-And that's what the only reason why we took it on. Actually, the only public service work that we do is on missing and exploited children. So we broke away. That's Project Golden Eye. The Technical Reviewing Institute has a project called Operation Golden Eye, and it's looking for missing abducted children who are on the National Center for Missing.
+And that's what the only reason why we took it on. Actually, the only public service work that we do is on missing and exploited children. So we broke away. That's Project Golden Eye. The Technical Remote Viewing Institute has a project called Operation Golden Eye, and it's looking for missing abducted children who are on the National Center for Missing.
 
 [00:44:51] Art Bell:  
 I'm aware you do that, but you did you took it on anyway.
@@ -1550,7 +1550,7 @@ You know, I'm really sticking my neck out on this, Art.
 Well, it's not like your neck hadn't been out before.
 
 [01:45:03] Edward A. Dames:  
-No, it hasn't. I'm really sticking it out this time. Now, if you do the calculations on theoretical Marduk or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
+No, it hasn't. I'm really sticking it out this time. Now, if you do the calculations on theoretical Marduk or Nemesis, it comes in like a bat out of hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
 
 [01:45:41] Art Bell:  
 Oh, that that is early.

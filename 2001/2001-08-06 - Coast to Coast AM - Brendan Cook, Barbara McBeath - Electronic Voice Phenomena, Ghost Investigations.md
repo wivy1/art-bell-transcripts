@@ -953,13 +953,19 @@ But well, okay, and I suppose the media has contributed to that.
 Yes, Hollywood movies and ghost stories, and they're always portrayed as something evil and wicked.
 
 [01:05:08] Art Bell:  
-Well, if I thought my house was haunted, I had heard things and seen things, and then I invited you all over, and you came up with that. The next call would be to a priest. I'm serious. All right,
+Well, if I thought my house was haunted, I had heard things and seen things, and then I invited you all over, and you came up with that. The next call would be to a priest. I'm serious.
+
+[01:05:19] Barbara McBeath:  
+Well-
+
+[01:05:19] Art Bell:  
+All right, let-
 
 [01:05:20] Barbara McBeath:  
-They're able to see it on video and actually hear a voice that's recorded from their location that the haunting has taken place. It gives a more human aspect, really.
+When they're able to see it on video and actually hear a voice that's recorded from their location that the haunting has taken place. It gives a more human aspect, really.
 
 [01:05:33] Art Bell:  
-All right, on to number two.
+Mm-hmm. All right, on to number two.
 
 [01:05:37] Barbara McBeath:  
 This one might be a little confusing. There's four different voices here. Brendan had told us we were in a cemetery and we were sitting in our lawn chairs and just kind of relaxing. And Brendan had told us about something that he had done, and you'll hear my voice first, and it says, "You're just a little busybody, aren't you?" And Roger didn't know who I was talking about. And the next voice you'll hear is his saying "who," and then the ghost voice says "Brendan."
@@ -2555,7 +2561,13 @@ Yeah, and a lot of this instrumental transcommunication, which kind of falls int
 Oh, that's really interesting. Because Ed Dames had something to say about television the other night. Okay, there you go, caller. Nothing apparently in this country, but in Europe they're doing a lot.
 
 [02:24:40] Caller 13 (Christopher):  
-Well, the reason I called is I was referring to a book I'd read about some guy here in the United States that had he was he had the ability to communicate with the other side through television. People would actually come up and you know you could see their images on the screen. So I saw pictures that were purported to be ghost people that were you know he puts it on a place where there's no station, of course, and there's just static. Then after a while he summons them and they appear and he actually had pictures of them.
+Well, the reason I called is I was referring to a book I'd read about some guy here in the United States that had he was he had the ability to communicate with the other side through television. People would actually come up and you know you could see their images on the screen. So I saw pictures that were purported to be ghost people that were you know he puts it on a place where there's no station, of course, and there's just static.
+
+[02:25:05] Barbara McBeath:  
+The static and the white noise.
+
+[02:25:06] Caller 13 (Christopher):  
+Then after a while he summons them and they appear and he actually had pictures of them.
 
 [02:25:11] Art Bell:  
 Oh boy, that really is essentially the same theory, isn't it?
@@ -2937,6 +2949,9 @@ Nor might you even want to. I understand. Wildcard line, you're on the air with 
 
 [02:38:36] Caller 20:  
 Hi. I was wanting to talk to them. I believe we got some stuff in our house. We've been hearing noises and stuff like that.
+
+[02:38:46] Barbara McBeath:  
+Mm-hmm.
 
 [02:38:47] Art Bell:  
 You know what? I can hear noises on your voice right now. I'm serious.

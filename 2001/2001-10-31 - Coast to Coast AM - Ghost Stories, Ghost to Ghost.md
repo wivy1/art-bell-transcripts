@@ -2167,15 +2167,21 @@ And it went away.
 Yeah, yeah. I mean, at one point, I mean, I was so seriously depressed that I, and it's going to sound bad. It's going to sound really bad, but it's the absolute truth. I asked the devil to help me to-
 
 [01:43:01] Art Bell:  
-Do you really?
+Do you-
 
-[01:43:02] Caller 21 (Mark):  
-I do.
+[01:43:01] Caller 21 (Mark):  
+Really-
 
 [01:43:02] Art Bell:  
-You think the devil helped you?
+Do you-
 
-[01:43:04] Caller 21 (Mark):  
+[01:43:02] Caller 21 (Mark):  
+I- I'm-
+
+[01:43:03] Art Bell:  
+Do you think the devil helped you?
+
+[01:43:07] Caller 21 (Mark):  
 He was offering to help. He something came walking down the stairs, and I absolutely prayed for it to go away. I just, I.
 
 [01:43:16] Art Bell:  

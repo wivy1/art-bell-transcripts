@@ -353,7 +353,13 @@ And Europe, another thing, exactly.
 So everybody knows that the change inside, one way or the other, whether they say it because of their political beliefs or don't say it because of their political beliefs, they know something's up with the weather, Whitley, and it gives you the jeebies. That's all there is to it.
 
 [00:33:44] Whitley Strieber:  
-What's changed politically is that now we have an administration that has made a commitment that nothing is changing and nothing is happening when any anyone can see that that's not true. That's basically what's happened, and they've done it because they basically want to protect companies from having to spend money to clean up their emissions. That is the reason for it.
+What's changed politically is that now we have an administration that has made a commitment that nothing is changing and nothing is happening when any anyone can see that that's not true. That's basically what's happened, and they've done it because they basically want to protect companies from having to spend money to clean up their emissions.
+
+[00:34:09] Art Bell:  
+Yeah.
+
+[00:34:09] Whitley Strieber:  
+That is the reason for it.
 
 [00:34:10] Art Bell:  
 Yes.
@@ -731,7 +737,13 @@ But so you add that many more to get to how many? 20?
 20 factors, and that does what to the math?
 
 [00:58:59] Guillermo Gonzalez:  
-Well, if you give a conservative 10% to each of the first 13, which are primarily astrophysical, then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Light up a number of stars in the galaxy, 10 to the 11, that gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe. I can't say that we're alone.
+Well, if you give a conservative 10% to each of the first 13, which are primarily astrophysical.
+
+[00:59:07] Art Bell:  
+Mm-hmm.
+
+[00:59:08] Guillermo Gonzalez:  
+Then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Multiply that by the number of stars in the galaxy, 10 to the 11th. That gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe. I can't say that we're alone.
 
 [00:59:38] Art Bell:  
 I'm still. You went through the numbers very quickly.
@@ -1899,10 +1911,16 @@ And the Kalam cosmological argument, which is a philosophical argument for the i
 Right.
 
 [02:20:50] Guillermo Gonzalez:  
-That made the first cause. I think the arguments there are very strong today in the cosmological argument.
+That made the first cause. I think the arguments there are very strong today in the cosmological argument for the exis-
 
 [02:20:57] Caller 5:  
-Well, again, there are arguments, and I guess what frustrates me, and I do. I do have a doctorate from the University of Chicago in psychology, and I was at the Divinity School there as well, so it's psychology and religious studies.
+Well, again, there are arguments, and I guess what frustrates me, and I do-
+
+[02:21:00] Guillermo Gonzalez:  
+Yeah.
+
+[02:21:00] Caller 5:  
+I do have a doctorate from the University of Chicago in psychology, and I was at the Divinity School there as well, so it's psychology and religious studies.
 
 [02:21:09] Guillermo Gonzalez:  
 Okay.

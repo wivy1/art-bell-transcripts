@@ -3091,8 +3091,11 @@ Robert Monroe actually told me that story before he passed away. I interviewed h
 [02:33:15] Albert Taylor:  
 Yeah. So we're only limited with- there's- we're only limited by our own limit- the limitations we set for ourselves. We can evolve to achieve incredible heights and experiences. And I agreed with everything he had to say.
 
+[02:33:30] Art Bell:  
+I know you did.
+
 [02:33:30] Albert Taylor:  
-I. I'm not sure he was disputing anything.
+I'm not sure if he was disputing anything.
 
 [02:33:32] Art Bell:  
 No, he really wasn't. West of the Rockies, You're on the air with Dr. Albert Taylor. Hi.

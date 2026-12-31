@@ -842,7 +842,7 @@ No, see, I did think I heard that,
 And he also said and they milk it. So you took you omitted the beginning and the end. So in a way, you might have taken the reversal out of context. And I've had about 98% of the people that I talk to hear very much what I hear. And I mean, I believe I can state with metaphysical certitude that the Area 51 call is a fake. And matter of fact, or on the second time a guy called, and when you said when you are when you said you didn't know my name, listen to it.
 
 [00:36:03] Art Bell:  
-No, Ken, we're out of time now. It's the top of the hour. I think you have major point. Thank you. I'm going to have to take both of you off right now. We have got a break right here, and we're already behind schedule. But I did want to get that done, and I think it points out a couple of really, really interesting things. And one of them was that when I was told what to listen to, I heard that. How about you all out there? More research. I'm Art Bell, and this is Coast to Coast AM. Now, back to David John Oates. David, we're way behind schedule here, but way behind. But I thought, you know, that was worth doing. And in the one instance, it was quite clear. I could as easily hear what he said as what you said.
+No, Ken, we're out of time now. It's the top of the hour. I think you have made your point. Thank you. I'm going to have to take both of you off right now. We have got a break right here, and we're already behind schedule. But I did want to get that done, and I think it points out a couple of really, really interesting things. And one of them was that when I was told what to listen to, I heard that. How about you all out there? More research. I'm Art Bell, and this is Coast to Coast AM. Now, back to David John Oates. David, we're way behind schedule here, but way behind. But I thought, you know, that was worth doing. And in the one instance, it was quite clear. I could as easily hear what he said as what you said.
 
 [00:37:07] David John Oates:  
 Yep. Well, you know, it's the whole problem of the illusion of sounds, both forwards and backwards. Now, if you can do the same thing with a section of forward speech, listen to it over and over again, just one or two seconds, and your ears will switch and hear different things. You know, we've validated that ourselves many times, and in point of fact, I'd like people at home to try that, and it's one of the reasons why I'm so conservative in my documentation. I-
@@ -1990,7 +1990,7 @@ At very different levels of the agency.
 No, I'm with you.
 
 [01:40:47] Richard C. Hoagland:  
-That's the thing we've got. It's the Gestalt. And when you say certain, no, I am not certain. Please do not interpret my enthusiasm for this as certainty. What it is is apprehension that we're going to be given the shaft once again. Because if anything, what this is revealing is that the Doctor Malin, who's you know, talking to Linda in forward speech about numbers and orbits and you know misdistances, is not the same Malin who secretly is worshipping a goddess and thinks he's going to go meet the father in the light when he flies over the face of Cydonia.
+That's the thing we've got. It's the Gestalt. And when you say certain, no, I am not certain. Please do not interpret my enthusiasm for this as certainty. What it is is apprehension that we're going to be given the shaft once again. Because if anything, what this is revealing is that the Doctor Malin, who's you know, talking to Linda in forward speech about numbers and orbits and you know miss distances, is not the same Malin who secretly is worshipping a goddess and thinks he's going to go meet the father in the light when he flies over the face of Cydonia.
 
 [01:41:19] Art Bell:  
 Okay.
@@ -2961,7 +2961,7 @@ And I think that that might every now and then when a metaphor comes in, that mi
 Yep.
 
 [02:23:31] Caller 2 (Paula):  
-I had a bunch of reversals more than David had, but you know I can understand maybe why he didn't put some of them on there, and maybe he didn't find some of the same ones. But I had heal with the instead of heal heal defeat or whatever, but I had the word heal, you know, in there, and I also had one that said now weep with Harry, and he was crying. And now weep with Harry of something about the looseness of spiritual life, and there was quite a few that you know that might have been something to interpret too. So that might not be one that he wanted to put on the air.
+I had a bunch of reversals more than David had, but you know I can understand maybe why he didn't put some of them on the air, and maybe he didn't find some of the same ones. But I had heal with the instead of heal heal defeat or whatever, but I had the word heal, you know, in there, and I also had one that said now weep with Harry, and he was crying. And now weep with Harry of something about the looseness of spiritual life, and there was quite a few that you know that might have been something to interpret too. So that might not be one that he wanted to put on the air.
 
 [02:24:04] Art Bell:  
 Exactly. I -
@@ -2988,7 +2988,7 @@ Yeah, but on the other side of the coin, David says that very emotional moments 
 Well, they well if they are if your forward speeches like when he was saying the fire the house is on fire, he said that clearly. But when persons crying, they're kind of you know their voice jumps up and down.
 
 [02:24:34] Art Bell:  
-Yeah, it's true. All right, thank you very much. It's true. Again, I'm just. I guess I'm just saying that. In the early shows that we did with David, the reversals were not metaphoric at all, and they were clear. They were easy to understand, and they related directly to what was being said forward. For example, the Cydonia reversal. Yes, oh, I love that one. You bet I did. It was very clear to me, and it demonstrated, I guess, to an invite that reverse speech that there really is something to it. But when you get down to these interpretive statements, I think people are more easily able to say, "What a bunch of BS," and just mentally reject it. That's all I'm saying. East of the Rockies, you're on the air.
+Yeah, it's true. All right, thank you very much. It's true. Again, I'm just. I guess I'm just saying that. In the early shows that we did with David, the reversals were not metaphoric at all, and they were clear. They were easy to understand, and they related directly to what was being said forward. For example, the Cydonia reversal. Yes, oh, I love that one. You bet I did. It was very clear to me, and it demonstrated, I guess, to a neophyte that reverse speech that there really is something to it. But when you get down to these interpretive statements, I think people are more easily able to say, "What a bunch of BS," and just mentally reject it. That's all I'm saying. East of the Rockies, you're on the air.
 
 [02:25:28] Caller 3 (John):  
 Hi, Art. How are you today?

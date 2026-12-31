@@ -43,7 +43,13 @@ Maybe perhaps then you can explain. I have some friends that are ardent conserva
 Well, in many cases, we are close. We, the Libertarian Party, holds similarities to both the Republicans and Democrats. We are similar to Republicans in that they profess to want a smaller government, and they are fiscally conservative. They want people to retain control of their own money and their own investments. Where we differ is in social rights, and this is where we fall more in line with the Democrats, who are socially liberal, who feel that people ought to be allowed to do whatever they want with their life, as long as they are not hurting someone else. And so, libertarians basically take the best from both parties and try to offer that back to the people.
 
 [00:10:14] Art Bell:  
-Did you hear what I said at the beginning of the program about why I became a libertarian? Because I began not to see a difference between the way presidents would govern and people in office would govern. Campaigning, that's one thing, but then achieving office and actually doing it something else again.
+Did you hear what I said at the beginning of the program about why I became a libertarian? Because I began not to see a difference between the way presidents would govern and people-
+
+[00:10:23] Michael Badnarik:  
+Right.
+
+[00:10:23] Art Bell:  
+In office would govern. Running, that's one thing, but then achieving office and actually doing it something else again.
 
 [00:10:30] Michael Badnarik:  
 That's true, and one thing that libertarians have never done is raised people's taxes. We have an economic problem in the United States right now. Many people are out of work. The people who are working are concerned about being out of work. The free trade agreements that our government has established is causing an economic environment which sends jobs out of the country, making it less likely that they will return.
@@ -519,13 +525,25 @@ But curiously, the Mayas believed a new cosmic cycle will begin in the year 2012
 Oh,
 
 [01:11:49] Maurice Cotterell:  
-Now that's interesting because although there's no scientific evidence to support that, they may have been telling us that although the magnetic flip occurred in 750 A.D., causing infertility and decline of the Mayan civilization, and a mini ice age and drought, and crop failure, and so on. It wiped out the Mayans, but that's when this internal heating of the planet may have begun. So they may have been in possession of better information than we have at this time, and that's probably the case. So whether or not something's going to happen in 2012 is difficult to say. The reference to 2012 occurs in the books of Chilam Balam or the books of the Jaguar, the books of the Sun, because the Jaguar was a metaphor for the Sun. It was a golden Sun with a brown spot. And in the books of Chilam Balam, which is a 17th-century document, translated by Ralph Roys in the 20th century, it says that in the year 2012 there will be infertility and famine, and that seems to fit in with the magnetic reversal.
+Now that's interesting because although there's no scientific evidence to support that, they may have been telling us that although the magnetic flip occurred in 750 A.D., causing infertility and decline of the Mayan civilization, and a mini ice age and drought, and crop failure, and so on. It wiped out the Mayans, but that's when this internal heating of the planet may have begun. So they may have been in possession of better information than we have at this time, and that's probably the case. So whether or not something's going to happen in 2012 is difficult to say. The reference to 2012 occurs in the books of Chilam Balam or the books of the Jaguar, the books of the Sun, because the Jaguar was a metaphor for the Sun. It was a golden Sun with a brown spot. And in the books of Chilam Balam, which is a 17th-century document, translated by Ralph Roys in the 20th century, it says that in the year 2012 there will be infertility and famine.
+
+[01:12:54] Art Bell:  
+Hmm.
+
+[01:12:54] Maurice Cotterell:  
+And that seems to fit in with the magnetic reversal.
 
 [01:12:57] Art Bell:  
 Certainly does
 
 [01:12:58] Maurice Cotterell:  
-Infertility because of a disruption in fertility hormones and crop failure due to mini ice age and so on, lowered temperatures. So, it all makes sense. It's all logical. And if we go down to Palenque now and look at the ceremonial center, we realise that they encoded this information in their treasures, and it raises a question straight away: Why would any civilisation encode this super scientific information into their treasures?
+Infertility-
+
+[01:12:59] Art Bell:  
+Yeah.
+
+[01:12:59] Maurice Cotterell:  
+Because of a disruption in fertility hormones and crop failure due to mini ice age and so on, lowered temperatures. So, it all makes sense. It's all logical. And if we go down to Palenque now and look at the ceremonial center, we realise that they encoded this information in their treasures, and it raises a question straight away: Why would any civilisation encode this super scientific information into their treasures?
 
 [01:13:28] Art Bell:  
 Yeah, it ought to be big, bold headlines for the next to come along.
@@ -893,7 +911,13 @@ And your soul voltage starts to go up because you wouldn't kick somebody because
 So, if we had knowledge, Maurice, from one life to the other, then the trip to heaven would be too easy.
 
 [02:06:55] Maurice Cotterell:  
-It would be too easy. But those who are on the spiritual path are inherently aware that there is something else we carry from one life to another, samskaras, tiny bits of information, and this is why some children are born as prodigies, like Mozart. They come back from the last life and they can immediately play a piano at the age of five and things like that. Now, samskaras, although the soul is still electromagnetic energy, it carries a modulation, if you like, from the last life, and it's a bit like I try to use the analogy of a loaf of bread. A loaf of bread tastes the same because it's got the same ingredients, whether it's a round loaf or a flat loaf or a square loaf. But it can carry information. If it's a round loaf, we could say it resembles the letter O. If it's a long loaf, we could say it represents the letter I. So information is contained, can be contained, on the soul, as the same way as it can on a loaf. It's like having a ping-pong ball or a golf ball or a ball with spikes on it. It's the same energy, but it's been shaped so characteristically by its previous incarnation, or it died so tragically in the previous incarnation that it takes that energy with it into the next. And we know there's something more. People listening to your show, these are the exceptional people. They're looking for answers. They've got questions. They're interested in life. They're interested in what life's all about. They know there must be more. They've all been here before. There are millions out there not listening to this broadcast. They're not interested. They're young, low voltage souls. They can't relate to it. They think everybody else is crazy because they can't see what's in front of their eyes.
+It would be too easy. But those who are on the spiritual path are inherently aware that there is something else we carry from one life to another, samskaras, tiny bits of information, and this is why some children are born as prodigies, like Mozart.
+
+[02:07:12] Art Bell:  
+Yes.
+
+[02:07:12] Maurice Cotterell:  
+They come back from the last life and they can immediately play a piano at the age of five and things like that. Now, samskaras, although the soul is still electromagnetic energy, it carries a modulation, if you like, from the last life, and it's a bit like I try to use the analogy of a loaf of bread. A loaf of bread tastes the same because it's got the same ingredients, whether it's a round loaf or a flat loaf or a square loaf. But it can carry information. If it's a round loaf, we could say it resembles the letter O. If it's a long loaf, we could say it represents the letter I. So information is contained, can be contained, on the soul, as the same way as it can on a loaf. It's like having a ping-pong ball or a golf ball or a ball with spikes on it. It's the same energy, but it's been shaped so characteristically by its previous incarnation, or it died so tragically in the previous incarnation that it takes that energy with it into the next. And we know there's something more. People listening to your show, these are the exceptional people. They're looking for answers. They've got questions. They're interested in life. They're interested in what life's all about. They know there must be more. They've all been here before. There are millions out there not listening to this broadcast. They're not interested. They're young, low voltage souls. They can't relate to it. They think everybody else is crazy because they can't see what's in front of their eyes.
 
 [02:08:38] Art Bell:  
 All right, Maurice, hold it right there. We're at the top of the hour. We're going to go to the phone shortly, and the high voltage souls will stick with us. I'm Art Bell.

@@ -753,13 +753,19 @@ I hear you. Yes.
 Oh my gosh, that was amazing! I got through. I'm actually ready to take on somebody who believes in Planet X because I'm all set to do it. So hopefully we don't move on to something else. Can we talk about this some more?
 
 [00:37:57] Art Bell:  
-I don't know. I Planet X line is ringing.
+I don't know. I- the Planet X line is ringing, so I'll-
 
 [00:38:01] Caller 8:  
-So yeah, answer it. Well, I'll hang up because I'm calling over there too.
+Yeah, answer it.
 
-[00:38:05] Art Bell:  
-No, no, no. Don't.
+[00:38:02] Art Bell:  
+All right, yeah.
+
+[00:38:03] Caller 8:  
+Well, I'll hang up because I'm calling over there too.
+
+[00:38:04] Art Bell:  
+No, no. No, no, no. Don't.
 
 [00:38:06] Caller 8:  
 I mean, I'll call. I'll hang up on the line because I was calling you on the phone too. So I was.
@@ -2023,7 +2029,7 @@ And I had the great privilege of calling the night that the last interview with 
 Yes,
 
 [01:27:13] Caller 22 (Stephen):  
-And I was I spoke him that that night, and it somewhat changed my life. I was young then and very stupid and new agey and pretty deluded, and that one conversation put me on track, and I'll forever owe him that. May he rest in peace. But one thing, Art, one thing disturbs me. You and he alluded toward the end of the interview that you guys had had some kind of a private talk.
+And I was I spoke him that that night, and it somewhat changed my life. I was young then and very stupid and new agey and pretty deluded, and that one conversation put me on track, and I'll forever owe him that. May he rest in peace. But one thing, Art, one thing just irks me. You and he alluded toward the end of the interview that you guys had had some kind of a private talk.
 
 [01:27:45] Art Bell:  
 That is correct
@@ -2032,10 +2038,10 @@ That is correct
 About things coming into our solar system.
 
 [01:27:53] Art Bell:  
-Well, no, not exactly. We yeah,
+Well, no, not exactly. We-
 
 [01:27:56] Caller 22 (Stephen):  
-You remember, but you know,
+Yeah, you remember, but you know what-
 
 [01:27:58] Art Bell:  
 I remember, but it's not as you remember. Not about things coming into our solar system, although we did speak of that many times. No, Father Martin confided in me about things involving the third secret, and I don't discuss those because they were given to me in confidence, and what he said to the public, I think, was sufficient, and that was whatever you think it is going to be. It is going to be much worse than that. The worst thing you can imagine that could happen to the planet, it's going to be worse than that. And he gave me some knowledge that goes beyond that, which I'm not going to discuss because it was given to me in confidence. So there you have it, Manila Thrilla. Hi.

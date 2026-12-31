@@ -155,7 +155,13 @@ You know, they threw it out. Remember this too. Remember this, sir. There's a lo
 I'll get my shovel ready.
 
 [00:21:03] Art Bell:  
-All right. You have a good night, sir. Good night. Yeah. Yeah. BPL broadband over the power lines. The death knell for shortwave listening and information from outside the USA.
+All right. You have a good night, sir. Take care.
+
+[00:21:04] Caller 3:  
+Good night.
+
+[00:21:05] Art Bell:  
+Yeah. Yeah. BPL broadband over the power lines. The death knell for shortwave listening and information from outside the USA.
 
 [00:21:21] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.

@@ -577,7 +577,7 @@ Thank you very much. Take care. No, not made up. Unfortunately, these things are
 Hi. How are you doing?
 
 [00:36:33] Art Bell:  
-I'm doing okay. Extinguish your radio.
+I'm doing okay. Extinguish your radio, and-
 
 [00:36:35] Caller 8:  
 I did.
@@ -1168,7 +1168,7 @@ Fine.
 Good. Got a story about a glowing tombstone. Up in Michigan. Oh, it's really good. Up in Michigan, you know, each town has their little local legends. There was a story about off at 100th Street out in Byron Center. There's this little cemetery, and they say, "Well, there's a glowing tombstone in it." And I remember in high school going out here, and yeah, you'd see it glow. And through the years, it had vandals. One year, some kids took the stone. Well, the Post Farm family that maintains the yard replaced the headstone, and my friend Mark that still lives up there said every year around Halloween, there's a big attraction, a big group of people that go out there. But anyway, it only glows during a full moon on a clear night. Sounds crazy. Well, I had vacation 3 years ago, and when I went up there,
 
 [01:10:58] Art Bell:  
-Wait a minute, wait a minute, let me understand this. They replaced the headstone?
+Now this is- Wait a minute, wait a minute, let me understand this. They replaced the headstone?
 
 [01:11:01] Caller 14 (Andy):  
 Mm-hmm.
@@ -1633,7 +1633,13 @@ Hi. This is Leonard in Seattle, listening to you on KOMO.
 Hi, Leonard.
 
 [01:40:50] Caller 22 (Leonard):  
-Hi. Oh man, I'm like, I want to tell you. All right. This was about '88, '89, when I was in high school. I grew up in Alabama, about, oh, a good hour and a half drive outside of my hometown. There was this old plantation house, kind of decrepit, falling down, disrepair, way out in the middle of nowhere. You had to go down a dirt road for quite some time to get to it. Sure, there was a kind of a story that everybody had heard surrounding this place, that when the- Sherman, I think it was, one of the Northern generals, was coming down and they were freeing slaves in a lot of the plantation houses. This one family was very adamant and against the idea of having their slaves freed, and actually decided that they were going to- they would kill them rather than see them freed.
+Hi. Oh man, I'm like, I want to tell you. All right. This was about '88, '89, when I was in high school. I grew up in Alabama, about, oh, a good hour and a half drive outside of my hometown. There was this old plantation house, kind of decrepit, falling down, disrepair, way out in the middle of nowhere. You had to go down a dirt road for quite some time to get to it.
+
+[01:41:18] Art Bell:  
+Sure.
+
+[01:41:19] Caller 22 (Leonard):  
+There was a kind of a story that everybody had heard surrounding this place, that when the- Sherman, I think it was, one of the Northern generals, was coming down and they were freeing slaves in a lot of the plantation houses. This one family was very adamant and against the idea of having their slaves freed, and actually decided that they were going to- they would kill them rather than see them freed.
 
 [01:41:44] Art Bell:  
 Wow!
@@ -1900,10 +1906,7 @@ Yeah, it's really freaky. We had similar type things with our daughter. I don't 
 Well, then it's obvious what she was seeing, isn't it?
 
 [01:50:57] Caller 24 (Marie):  
-She was seeing something.
-
-[01:50:58] Caller 24 (Marie):  
-And when she was about two, we'd watch the movie *FairyTale*. We had an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. She's still-
+She was seeing something. And when she was about two, we'd watch the movie *FairyTale*. We had an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. She's still-
 
 [01:51:26] Art Bell:  
 Children.
@@ -1969,7 +1972,13 @@ And I mean, I just froze. I didn't know what to think. And I sort of, the next d
 And he's trapped.
 
 [01:54:03] Caller 25:  
-He's trapped. And so, this was not too far, not too long after I'd come home, and I did make some trips back. And I was assuming that I thought he was a POW somewhere. That's what it's. That's what it sounded like. Yeah. Yeah, and so I'd made a couple trips. I didn't really tell people what I was doing because I didn't want to get locked up.
+He's trapped. And so, this was not too far, not too long after I'd come home, and I did make some trips back. And I was assuming that I thought he was a POW somewhere.
+
+[01:54:27] Art Bell:  
+That's what it- That's what it sounded like, yeah.
+
+[01:54:29] Caller 25:  
+Yeah, and so I'd made a couple trips. I didn't really tell people what I was doing because I didn't want to get locked up.
 
 [01:54:40] Art Bell:  
 Clear thinking. So anyway, so we don't have a lot of time. So what happened?
@@ -1993,13 +2002,13 @@ Yeah. And-
 Your brother was alive. You found him in Vietnam, and he was in a coma.
 
 [01:55:44] Caller 25:  
-And we bring him home. After we get him out of the hospital, at home he was still- I mean, he never completely recovered. But we, I cared for him at home. The day we got home, and we're getting Daniel up into his room, there was a- sorry, I'm getting emotional just thinking about this. There was a mug that Daniel's made from a grandfather when we were in grade six or something, and it was sitting on Daniel's nightstand, and it was full of hot grape Kool-Aid, and the significance of that was that Daniel and I would drink hot. We loved it, and we used to pretend that we were drinking coffee. Like yeah,
+And we bring him home. After we get him out of the hospital, at home he was still- I mean, he never completely recovered. But we, I cared for him at home. The day we got home, and we're getting Daniel up into his room, there was a- sorry, I'm getting emotional just thinking about this. There was a mug that Daniel's made from a grandfather when we were in grade six or something, and it was sitting on Daniel's nightstand, and it was full of hot grape Kool-Aid, and the significance of that was that Daniel and I would drink hot. We loved it, and we used to pretend that we were drinking coffee like Grandpa.
 
 [01:56:46] Art Bell:  
-I know exactly what you're talking about.
+Yeah, I know exactly what you're talking about. So-
 
 [01:56:49] Caller 25:  
-So and yeah, so a couple years later, oh, oh, five years ago, Daniel died, and I was- so I was going to sell the house. I had listed it for sale, and anyway, I got a call from the realtor lady. She was a basket case.
+And yeah, so a couple years later, oh, oh, five years ago, Daniel died, and I was- so I was going to sell the house. I had listed it for sale, and anyway, I got a call from the realtor lady. She was a basket case.
 
 [01:57:14] Art Bell:  
 I only got a few seconds.
@@ -2491,7 +2500,13 @@ I was living with a girlfriend of mine at the time, and this one house is a sing
 Closet.
 
 [02:14:31] Caller 31:  
-And then every time I'd hear voices standing by the front door, or somebody'd hear voices standing in the back room, and we'd go outside, nothing, dark, can't see anything. Get a flashlight, don't see nothing. Right. I'd call her on the phone when I was out on the road, and she'd say, "Hold on a minute, somebody's in the bathroom." Then she'd say, "I just heard a toilet flush. I'm the only one in the house." Because her kids would be over at her mom's at the time or something, or the weird things like that would happen all the time. And we'd parked one night about a block away from the house, and we just watched the house, and we just saw shadows moving inside the house. There was, you could see the lights from the next-door neighbor shining through the windows, and you just see shadows roaming back and forth across the house. And it was like, ooh, needless to say, we didn't stay there very long. We ended up moving to another house across town.
+And then every time I'd hear voices standing by the front door, or somebody'd hear voices standing in the back room, and we'd go outside, nothing, dark, can't see anything. Get a flashlight, don't see nothing.
+
+[02:14:44] Art Bell:  
+Right.
+
+[02:14:45] Caller 31:  
+I'd call her on the phone when I was out on the road, and she'd say, "Hold on a minute, somebody's in the bathroom." Then she'd say, "I just heard a toilet flush. I'm the only one in the house." Because her kids would be over at her mom's at the time or something, or the weird things like that would happen all the time. And we'd parked one night about a block away from the house, and we just watched the house, and we just saw shadows moving inside the house. There was, you could see the lights from the next-door neighbor shining through the windows, and you just see shadows roaming back and forth across the house. And it was like, ooh, needless to say, we didn't stay there very long. We ended up moving to another house across town.
 
 [02:15:19] Art Bell:  
 You know, let me tell you something. There are haunted houses. I really haven't said this before, but there are haunted houses here in Pahrump, Nevada. In fact, there are references to them on the World Wide Web.

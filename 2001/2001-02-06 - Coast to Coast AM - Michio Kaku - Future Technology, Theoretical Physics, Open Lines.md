@@ -1940,7 +1940,13 @@ Slowly, I think the public has to then translate that into legislation to begin 
 How long do we have?
 
 [02:26:37] Michio Kaku:  
-Well, I think global warming now is accelerating much faster than previously thought. Five years ago, people made projections that were still oh, 50 years away from any problem. Five years later, who would have thought that we would see a 50% decrease in the polar ice cap region of the North Pole? I mean, who would have thought that we're now talking about a timescale for the breakup of large chunks of Antarctica, I never thought I'd see that in my lifetime. And already on the web, scientists are beginning to do calculations now as to the rate of disintegration of the South Pole. This is incredible.
+Well, I think global warming now is accelerating much faster than previously thought.
+
+[02:26:43] Art Bell:  
+Mm-hmm.
+
+[02:26:43] Michio Kaku:  
+Five years ago, people made projections that were still oh, 50 years away from any problem. Five years later, who would have thought that we would see a 50% decrease in the polar ice cap region of the North Pole? I mean, who would have thought that we're now talking about a timescale for the breakup of large chunks of Antarctica, I never thought I'd see that in my lifetime. And already on the web, scientists are beginning to do calculations now as to the rate of disintegration of the South Pole. This is incredible.
 
 [02:27:12] Art Bell:  
 So then our science progresses exponentially, but the degradation of our planet is also exponential. I wonder which one arrives first: the problem or the solution?

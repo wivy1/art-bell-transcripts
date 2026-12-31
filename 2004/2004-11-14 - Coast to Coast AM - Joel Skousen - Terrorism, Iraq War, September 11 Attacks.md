@@ -1384,7 +1384,7 @@ We did, and it wasn't the first time we antagonized the entire Slavic world when
 You mean that genocide wasn't really happening?
 
 [01:58:24] Joel Skousen:  
-The genocide was done by KLA and made to look like Serbs. That's been very well documented, Art.
+The genocide was done by KLA and made to look like Serbians. That's been very well documented, Art.
 
 [01:58:31] Art Bell:  
 All right, Wildcard line, you're on the air with Joel Skousen. Hello.
@@ -1543,7 +1543,7 @@ It's just strange that that had happened, you know, because like I said, I lived
 All right, so, Joel, what does that mean to you? That-
 
 [02:03:23] Joel Skousen:  
-That's actually been documented that the tower was closed off for access to everyone, supposedly for special type of maintenance, and I think that's when the-
+Well, that's actually been documented that the tower was closed off for access to everyone, supposedly for special type of maintenance, and I think that's when the exp-
 
 [02:03:33] Art Bell:  
 Explosives were planted?
@@ -1551,8 +1551,8 @@ Explosives were planted?
 [02:03:33] Joel Skousen:  
 The thermite charges were placed in the bottom of the towers.
 
-[02:03:36] Art Bell:  
-All right. Is there any way, Joel, that you can imagine that somebody snuck in these thermite charges, planted them, got them all set to go, in league with the terrorists that were going to drive airplanes into them, without our government being totally involved?
+[02:03:35] Art Bell:  
+Thermite charges. All right. Is there any way, Joel, that you can imagine that somebody snuck in these thermite charges, planted them, got them all set to go, in league with the terrorists that were going to drive airplanes into them, without our government being totally involved?
 
 [02:04:01] Joel Skousen:  
 Well, there's just it's almost impossible to think of a scenario where that whereby the terrorists could have gotten the entire administration and security and otherwise of the World Trade Center to accede to a demand to shut the place down. It would have to been a spectacular inside job. It's literally

@@ -841,6 +841,9 @@ Yes.
 [01:20:57] Brendan Cook:  
 A lot of the times, yes.
 
+[01:20:59] Art Bell:  
+Huh.
+
 [01:20:59] Barbara McBeath:  
 I recorded a child's voice one time. I was fooling with my tape recorder, and I recorded a little child say, "Can you talk with it?"
 
@@ -923,7 +926,16 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 Which at the moment is doing nothing more or less than listening to the voices of the dead. That's right. I know the voices of the dead, but what else? We'll be right back. Like to remind everybody that you can email me. Yes, that wonderful electronic method of getting from here to there. You may email me at `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com`. Or you can also email me `artbell@aol.com`. Two methods. You may also fast blast me, and that's available on the website up near the webcam somewhere or another. You hit fast blast, and you can type a question to me during the course of the show. It's a very interesting way to get immediate input from the audience. And here is one from Chris in Monticello, Iowa, and it is: Hey, you two, have you ever encountered something that was truly dark, evil, and just plain bad all around?
 
 [01:28:08] Barbara McBeath:  
-I really cannot say that we have. We've been into locations where there's a an oppressive, heavy feeling. I have never experienced anything that fit that description.
+I really cannot say that we have. We've been into locations where there's a an oppressive, heavy feeling.
+
+[01:28:19] Art Bell:  
+Mm-hmm.
+
+[01:28:19] Barbara McBeath:  
+I have never experienced anything that-
+
+[01:28:26] Art Bell:  
+That fit that description?
 
 [01:28:27] Barbara McBeath:  
 No.
@@ -1162,28 +1174,40 @@ And then you'll hear Brendan radio back and tell me to hold on a second, Barbara
 [01:38:35] Art Bell:  
 All right.
 
-[01:38:38] EVP recording:  
-Brendan. Hold.
+[01:38:38] Barbara McBeath (recording):  
+Brendan.
+
+[01:38:40] EVP recording:  
+Brendan.
+
+[01:38:42] Art Bell:  
+Hold.
 
 [01:38:43] Brendan Cook (recording):  
 Hold on a second, Barbara.
 
-[01:38:47] EVP recording:  
-Clear. Brendan. Brendan.
+[01:38:48] Art Bell:  
+Clear.
+
+[01:38:49] EVP recording:  
+Brendan. Brendan.
 
 [01:38:51] Art Bell:  
 Oh, no question about it, and a young woman's voice at that. Listen very carefully. This is a good one. This is a very good one.
 
-[01:38:59] EVP recording:  
+[01:38:59] Barbara McBeath (recording):  
 Brendan.
 
-[01:39:00] Brendan Cook (recording):  
+[01:39:02] EVP recording:  
+Brendan.
+
+[01:39:05] Brendan Cook (recording):  
 Hold on a second, Barbara.
 
-[01:39:06] EVP recording:  
-Brendan.
+[01:39:09] EVP recording:  
+Brendan. Brendan.
 
-[01:39:10] Art Bell:  
+[01:39:12] Art Bell:  
 Well, that's no radio voice, that's for sure.
 
 [01:39:15] Barbara McBeath:  

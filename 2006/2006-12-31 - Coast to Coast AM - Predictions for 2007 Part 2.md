@@ -46,13 +46,13 @@ I'm pretty psychic. I tell my family all kinds of stuff, and they sit and laugh 
 I don't laugh at these things. I, in fact, I'm, you know, I wanted to ask because I'm really hoping that the majority of the audience tonight does dig down into their psychic center to give us these predictions, and if they do, we're going to do really well.
 
 [00:08:44] Caller 1 (Nancy):  
-Yes, I hope. I hope everybody really psychs into it. I have a lot of predictions, but I can only say one, so that's mine for the.
+Yes, I hope. I hope everybody really psychs into it. I have a lot of predictions, but I can only say one, so that's mine for the year.
 
 [00:08:51] Art Bell:  
 That's it. Just give us your best shot. All right, dear. Thank you.
 
 [00:08:54] Caller 1 (Nancy):  
-You're welcome.
+Okay. You're wel-
 
 [00:08:54] Art Bell:  
 Take care. And oh, sorry, I didn't mean to cut you off. Listen, just one more item before I progress. There is a picture for the new year up there right now. That is my little souvenir. That's actually it's a picture of myself and Airyn. You'll recognize the background as my office, my little broadcast area here in Nevada. And so there you have it, folks. I called her my little souvenir last night, just joking, and she said, "No, I'm not a souvenir. That's like a take home." And I said, "Well, what did I just do? I just brought you home, right?" She said, "No, I'm not a souvenir," and she isn't indeed. Although she's more than I deserve. She's really a sweetheart. That's Airyn, and actually, her strictly her name is it's A I R Y N for those of you who might be wondering about that. And again, the way she got that name is it was supposed to be Irene with the traditional spelling of Irene, and most Filipinos have Americanized first names. However, the German priest who baptized her changed the spelling of Irene to A I R Y N, which would be sort of the German spelling, I guess, of Irene. And I look at it. Even other Filipinos look at it and say Aaron, so I sort of nicknamed her Aaron, and she likes it, and so that's what I call her. And there she is in her little Eskimo outfit. Even 70 degrees, keeping the house at 70 or 72, is still cold for her. Now she doesn't normally wear that around the house, but I told you. I think I mentioned the other night that she she was she she's got this really cute little Eskimo outfit. We had seen a movie called Snow Walker. If you get an opportunity, I actually ballyhooed that movie the night we watched. I think I told you about it when I was in the Philippines. And if you get a chance, see it. It's a remarkable movie, and the little Eskimo gal in Snow Walker. At one point, this little gal and a fella had crashed in an airplane. It's one of those survival movies. It was a wonderful one, by the way. Snow Walker, don't forget it. It's an older movie, and she was referring to a little animal that they could catch and eat to stay alive. And she just kind of took two fingers along the ground and went like that to demonstrate it, and that just tickled Airyn to death. And so that's kind of a private little joke between us, Eskimo, west of the Rockies. Ryan in Malibu, California. You are on the air.
@@ -1099,10 +1099,7 @@ Yes. Which causes that you know they send back 265 billion a year to their famil
 Yeah. I'm not against having Mexicans come to the U.S. and work. We really do need them. They do an awful lot of good agricultural work for us. I said this last night. I'm going to say it again tonight. That doesn't mean we cannot secure our borders. We can have our cake and eat it too. I just wish that we'd get to the eating part. We need to secure the borders. I'm really I'm really on board with that.
 
 [01:11:05] Caller 24 (John):  
-But if the police in Mexico can't secure their own states, that's why I'm seeing the domino effect of the increase and just coming and doubling. Man, happy New Year, Art.
-
-[01:11:13] Art Bell:  
-Thank you.
+But if the police in Mexico can't secure their own states, that's why I'm seeing the domino effect of the increase and just coming and doubling. Man, happy New Year, Art. Thank you.
 
 [01:11:14] Art Bell:  
 Happy New Year to you as well, sir. Thank you very, very much for the call. By the way, coming up after midnight, I am going to let my new wife, Airyn, say a few words to you. I have no idea what she'll say, but I'm going to let her say a few words of greeting in the new year. This is what her third day in the United States. She comes from a rather remote area of Mindanao, and so she went from that all her life. She's a schoolteacher, you know, and she went from that to six months in Manila, which was courtesy of me. You know, in the condominium, I took her from Manila to Manila, and I did that for a number of reasons. One of them, of course, is that I could get a broadcast line there, and that kind of helped her out a little bit in making the jump to what she has now done in coming to the United States. But my goodness, from where she was to where she is now is a remarkable change, and that's an understatement, believe me. So she's three days in the USA, and I'll be kind of interested myself to see what she has to say. Totally unplanned. We'll see what she says. She promised she would say a few words. First-time caller line, Bosco in South Texas. You're on the air.
@@ -1153,13 +1150,19 @@ Can tell you right now, I can tell you right now, buddy, that you're off in Frui
 Yeah, but if you use it for good things, I mean, a UFO over the White House isn't a bad thing. Securing the border is a good thing. Okay.
 
 [01:15:22] Art Bell:  
-Yeah, but see, the reason that I'm not using it, sir, if not yet clear to you, is because I don't understand how the power works. Now, let's take your examples. A UFO over the White House could go wrong in a lot of ways. For example, we could shoot it down. The White House is very sensitive about unknown flying objects over the White House, they don't like it. They have missiles ready to shoot. You know, so that could go wrong. And what was the other one you said? The border.
+Yeah, but see, the reason that I'm not using it, sir, if not yet clear to you, is because I don't understand how the power works. Now, let's take your examples. A UFO over the White House could go wrong in a lot of ways. For example, we could shoot it down. The White House is very sensitive about unknown flying objects over the White House, they don't like it. They have missiles ready to shoot-
+
+[01:15:47] Caller 26 (Frenchie):  
+Well-
+
+[01:15:49] Art Bell:  
+You know, so that could go wrong. And what was the other one you said? The border.
 
 [01:15:53] Caller 26 (Frenchie):  
-Yeah, but the thing is, if you shoot it over the White House, how do you cover that up?
+Yeah, but the thing is, if you shoot it over the White House, how do you cover that up? Right?
 
 [01:15:58] Art Bell:  
-Right. Well, you don't. But suppose that would start a war with, you know, some other superior race of folks.
+Well, you don't. But suppose that would start a war with, you know, some other superior race of folks.
 
 [01:16:09] Caller 26 (Frenchie):  
 You know, you do A mass conscious thing, consciousness thing where nobody gets shot down and no wars get started. You know what I'm saying?
@@ -2031,7 +2034,13 @@ Long time ago.
 Yes.
 
 [02:09:05] Caller 48 (Rob):  
-So I'm on politics tonight. Okay. And I will say that the vice president will resign, and the president will nominate his brother Jeb to replace him.
+So I'm on politics tonight.
+
+[02:09:09] Art Bell:  
+Okay.
+
+[02:09:09] Caller 48 (Rob):  
+And I will say that the vice president will resign, and the president will nominate his brother Jeb to replace him.
 
 [02:09:21] Art Bell:  
 Yeah, you know, I can see. I can see the reasoning behind that. An awful lot of people would be awfully angry.

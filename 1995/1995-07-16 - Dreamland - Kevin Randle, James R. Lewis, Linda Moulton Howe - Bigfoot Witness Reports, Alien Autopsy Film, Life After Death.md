@@ -452,13 +452,7 @@ I know. But I've been in a continuous physical life.
 Yes. Well, you know, again, it's, it's a question of-
 
 [00:27:54] Art Bell:  
-I mean, I really might answer it. I could say a year ago, since I lead such a structured life, at this time I was doing this program.
-
-[00:28:02] James R. Lewis:  
-True.
-
-[00:28:02] Art Bell:  
-But if you were to ask me what were you doing on your 45th birthday of your last life, there is no way I'm coming up with an answer. Well, well, I shouldn't say that. You you might, or a hypnotist might, but I can't.
+I mean, I really might answer it. I could say a year ago, since I lead such a structured life, at this time I was doing this program, 'cause that's true. But if you were to ask me what were you doing on your 45th birthday of your last life, there is no way I'm coming up with an answer. Well, well, I shouldn't say that. You you might, or a hypnotist might, but I can't.
 
 [00:28:17] James R. Lewis:  
 Right. Well, we we have we have clues to what we may have done, you know, at various stages in this life.
@@ -930,8 +924,8 @@ Oh, yes.
 [01:03:33] James R. Lewis:  
 But when an angel does something, the people in the book say God did such and such and so and so. Even though they describe the angel as doing it, they always ascribe ascribe what the angel you know accomplishes to the Almighty, and the focus is never on the angel per se, and you know the focus on angels is, I think, from a traditional religious point of view, kind of problematic because you're taking taking the attention away from God and you're focusing it on God's agents.
 
-[01:04:08] Art Bell:  
-And that is indeed what you believe. Angels are God's agents, not spirits that have once been earthbound.
+[01:04:07] Art Bell:  
+Mm-hmm. And that is indeed what you believe angels are, God's agents, not spirits that have once been earthbound.
 
 [01:04:14] James R. Lewis:  
 Well, I think that there's a lot of confusion in contemporary angel literature. In tradition, angels were a separate order of creation. Yes, and that that's very clear in our in the Western religious tradition.

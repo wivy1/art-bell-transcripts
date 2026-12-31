@@ -1329,7 +1329,7 @@ See we have all this big folderol about people coming in. Not that I don't love 
 You're exactly right.
 
 [02:09:52] Sylvia Browne:  
-And
+And that's exactly-
 
 [02:09:53] Art Bell:  
 Exactly right. Same deal, Sylvia, with veterans.

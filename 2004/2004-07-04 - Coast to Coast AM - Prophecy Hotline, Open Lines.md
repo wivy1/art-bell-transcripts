@@ -25,7 +25,13 @@ I haven't talked with you since the lady was on about Planet X, so I'm very hono
 I've been a long time ago.
 
 [00:18:52] Caller 1:  
-Yeah, Art, I'm 53, and I'm somewhat of private person. I wrote a song about you about three years ago, and people are just tugging at me to get it to you. It's called Area 51, my Raygun, and it's a fun song. So I'm going to get that off to your email.
+Yeah, Art, I'm 53.
+
+[00:18:55] Art Bell:  
+Okay.
+
+[00:18:55] Caller 1:  
+And I'm somewhat of private person. I wrote a song about you about three years ago, and people are just tugging at me to get it to you. It's called Area 51, my Raygun, and it's a fun song. So I'm going to get that off to your email.
 
 [00:19:10] Art Bell:  
 Okay, I mean, you know, save it, send it as a WAV or a, you know, whatever, an MP3.

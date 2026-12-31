@@ -1007,10 +1007,10 @@ Okay.
 Won't argue with that.
 
 [01:43:37] Art Bell:  
-All right. We have this thing called the internet now, which you're going to need a computer to get on. And the internet is an incredible, absolutely astounding source of information at your fingertips. I mean, I don't think anybody can argue that.
+All right. We have this thing called the internet now, which you're going to need a computer to get on. And the internet is an incredible, absolutely astounding source of information at your fingertips. I mean, I don't think anybody can argue that. Why-
 
 [01:43:56] John Zerzan:  
-Why? Can argue that.
+Can argue that.
 
 [01:43:57] Art Bell:  
 Okay. Good.
