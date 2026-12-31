@@ -39,8 +39,8 @@ Want to take a ride? From the high desert and the great American Southwest. This
 [00:18:26] Art Bell:  
 Have you ever heard this song? He's right. It'll stand the hairs up on the back of your neck. Hi everybody, this is Midnight in the Desert. I'm Art Bell. After years and years, it's wild to be back. This is a test show only. We're not going to have a guest, but we've got all of you, and so I'm hoping that you have lots to say. I mean, as I said, if anything you want to say is fine. I mean, that's it. No call screener. I never screen calls. I don't believe in it. Screens out a lot of good stuff, and I mean all of you. If I screen calls, you know, I miss good stuff. I think some of the better stuff we've ever had, frankly, is you know, if it called some other show would have been screened out. As well, this one's a nutcase. Dump. And sometimes they are, but a lot of times they're radio gold, as I've been told. One last time, if I might, with the way to call the public number is 952-225-5278, and then the two very important ones is Skype calls. In the North American realm, the U.S. and Canada, it's MITD51. You can do it from your phone, folks. MITD51, or your computer, and then overseas, anywhere outside North America, it's MITD55. And I hope some of you out there, way out there, you know, in I don't know, Japan, Thailand, it's kind of not a good time of night for you know for Europe. Something like four in the morning or five in the morning or something like that. Although I suppose somebody might have stayed up. So anywhere outside North America, you're going to have a pretty easy time because I'm keeping that line open for you. Outside North America, MITD55. All right, I don't see a reason to delay. Remember, I want to hear from you what you want to hear. Let us go to the first line I punched and say hello there. It's midnight. You're on the air.
 
-[00:20:47] Caller 1 (Jim):  
-Here. Really, I'm first?
+[00:20:48] Caller 1 (Jim):  
+Really, I'm first?
 
 [00:20:50] Art Bell:  
 You're first.
@@ -355,7 +355,7 @@ Ah, it's going pretty well.
 Good.
 
 [00:39:10] Art Bell:  
-Oh, who am I?
+Oh, who have I-
 
 [00:39:11] Caller 3 (Tracy):  
 Welcome back!
@@ -1015,13 +1015,13 @@ Thank you. I just want to say, for start, it's a honor to speak to you.
 Oh, thank you. It's honor. Okay, honor to speak to you too. Now we've got all that out of the way. We're kind of asking people two questions tonight. One is, do we sound okay?
 
 [01:06:25] Caller 8 (Nathan):  
-We sound great. We sound fantastic.
+You sound great. You sound fantastic.
 
 [01:06:27] Art Bell:  
 So it's clear and all that stuff.
 
 [01:06:30] Caller 8 (Nathan):  
-Yeah, I'm listening on my earphones, and I sound great.
+Yeah, I'm listening on my earphones, and you sound great.
 
 [01:06:34] Art Bell:  
 Okay. The second question is, what would you like to see this program talk about?
@@ -1498,10 +1498,10 @@ And of course, like the I know Father Malachi Martin passed away, but I agree wi
 Sorry,
 
 [01:28:19] Caller 11 (Michelle):  
-I like when you had him on.
+I liked when you had him on.
 
 [01:28:21] Art Bell:  
-All right, thank you very much, Redacted. Do you remember Father Malachi Martin?
+All right, thank you very much. Redacted, do you remember Father Malachi Martin?
 
 [01:28:25] Heather Wade:  
 Oh, I do very clearly. His stories about the perfectly possessed would make my blood run cold, but I couldn't stop listening.
@@ -1555,10 +1555,10 @@ The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved m
 Midnight in the Desert is a wild trek across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:04] Art Bell:  
-That is the ticket. No question about it. Actually, there are several tickets to ride. 952-225-5278. Of course, if you're on Skype, North America calls in at MITD51. Put that in your phone. MITD51. And then you don't have to be buddies. We don't have to connect. You can put that in and then go to your list and call it. It'll work. Or if you're overseas, if you're outside North America, that means America and Canada, you can call MITD55. MITD55 from the rest of the world. Once again, we're back with Redacted. Redacted, welcome back. Did you hear that? Yes, Redacted.
+That is the ticket. No question about it. Actually, there are several tickets to ride. 952-225-5278. Of course, if you're on Skype, North America calls in at MITD51. Put that in your phone. MITD51. And then you don't have to be buddies. We don't have to connect. You can put that in and then go to your list and call it. It'll work. Or if you're overseas, if you're outside North America, that means America and Canada, you can call MITD55. MITD55 from the rest of the world. Once again, we're back with Redacted. Redacted, welcome back. Did you hear that news piece, Redacted?
 
 [01:39:54] Heather Wade:  
-About head transplants.
+About head transplants?
 
 [01:39:57] Art Bell:  
 Well, there was that, yes, and that's worthy of a I guess question or two. But also about the people who thought they had a non-human child.
@@ -1687,7 +1687,7 @@ Oh, actually. Yeah, no, I think it's true, and there are people doing research i
 Yeah. Yeah. Oh. All right, all right. I know a lot of other people want to get to you. Just wanted to welcome you back. It's so good to hear your voice, and thank you for coming back.
 
 [01:45:42] Art Bell:  
-All right, thank you, my friend. I'm going to hang up now, and I hope it doesn't dump Redacted. So, Redacted, are you there? Oh, see, why is it doing that? Somebody has to teach me how I hang up on an additional caller that I've got on Skype. I can add them, no problem, but then somehow Redacted gets hung up on Redacted. Are you back?
+All right, thank you, my friend. I'm going to hang up now, and I hope it doesn't dump Redacted. So, Redacted, are you there? Oh, see, why is it doing that? Somebody has to teach me how I hang up on an additional caller that I've got on Skype. I can add them, no problem, but then somehow Redacted gets hung up on. Redacted, are you back?
 
 [01:46:09] Heather Wade:  
 Yes, this is the joy of live radio.
@@ -2278,7 +2278,7 @@ And His Holiness looked up and thought. He looked down and thought the crowds th
 Obviously, well, that's an amazing story. I really want to thank you for you know for calling tonight, especially all the way from Thailand. That's an incredible call. Thank you.
 
 [02:19:25] Caller 19 (Charlie):  
-Well, thank you for allowing me in. And as I say, I've been fighting. And 15 minutes to get the system here to respond.
+Well, thank you for allowing me in. And as I say, I've been fighting two hours and 15 minutes to get the system here to respond.
 
 [02:19:36] Art Bell:  
 Thank you for the fight. We'll look forward to hearing from you again.

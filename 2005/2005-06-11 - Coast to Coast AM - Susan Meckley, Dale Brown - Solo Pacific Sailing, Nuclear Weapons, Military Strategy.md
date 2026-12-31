@@ -982,7 +982,13 @@ Yeah, yeah, I definitely believe that nuclear war is not only possible but very 
 That's right.
 
 [01:03:55] Dale Brown:  
-On a very limited nuclear attack, somebody could order a nuclear attack and then promise the other side that that was a response that attack brings us to parity. Yes, it was a bolt out of the blue. Yes, it was unprovoked. All this and that, but now we're equal, and I promise I'm going to stop. And if you're smart, you won't retaliate. And I believe I truly believe that in the case of the United States, we would not retaliate.
+On a very limited nuclear attack, somebody could-
+
+[01:03:58] Art Bell:  
+No-
+
+[01:03:58] Dale Brown:  
+Order a nuclear attack and then promise the other side that that'll be- that was a response. That attack brings us to parity. Yes, it was a bolt out of the blue. Yes, it was unprovoked. All this and that, but now we're equal, and I promise I'm going to stop. And if you're smart, you won't retaliate. And I believe I truly believe that in the case of the United States, we would not retaliate.
 
 [01:04:29] Art Bell:  
 Okay, that was going to be my next question. We should discuss that book a little bit. I thought it was an awesome book, by the way.
@@ -1456,7 +1462,7 @@ And that's what I want. I want people to react to the characters, and I don't wa
 Oh well, you sure manage. I mean, it's like if I if I'm anywhere near, I and I'm always near. Every other day, when they renew- restock books down at the store, I'm there that day to look over the books. And if I see Dale Brown, that's like automatic. I just pick it up, no matter what else. I don't even. I can just look at your name and I just yeah, Dale Brown.
 
 [01:41:56] Dale Brown:  
-That means a lot to me, Art. I mean, I've been. I mean, I don't want this turn into a mutual love society here, but I have listened to you for so long, and you're, I'm just riveted to your show. And there are certain times that when I listen to your show, it's the worst possible time because you don't want to be in a dark room, you don't want to be by yourself, you don't want to be out someplace and then listen to your show because you're scared to death the rest of the night.
+That means a lot to me, Art. I mean, I've been. I mean, I don't want this to turn into a mutual love society here, but I have listened to you for so long, and you're- you know, I'm just riveted to your show. And there are certain times that when I listen to your show, it's the worst possible time because you don't want to be in a dark room, you don't want to be by yourself, you don't want to be out someplace and then listen to your show because you're scared to death the rest of the night.
 
 [01:42:23] Art Bell:  
 Hey, Dale, you're like where are you? You're-

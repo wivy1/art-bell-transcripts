@@ -1261,10 +1261,16 @@ Well, when the sun eventually burns out.
 Well, by then we ought to be a type, you know, like three.
 
 [00:58:23] Caller 14 (Mike):  
-Well, Type III exactly. So we'll just move to a different sun. So in effect-
+Well, Type III exactly. So we'll just move to a different sun. So in effect, it might-
 
 [00:58:28] Art Bell:  
-But see, you've left out a number of things here, like for example, so only four. Only you're four.
+But see, you've left out a number of things here, like for example, suppose-
+
+[00:58:32] Caller 14 (Mike):  
+Well, there's only four.
+
+[00:58:33] Art Bell:  
+Uh-huh. Only your four.
 
 [00:58:34] Caller 14 (Mike):  
 Oh, okay.
@@ -2479,7 +2485,13 @@ I want to talk about the porno industry that is responsible for the atrocities i
 What?
 
 [01:54:11] Caller 31 (J.C. Webster III):  
-The reason they're responsible, they are the ones who need to be held responsible, not our brave men and women and our glorious administration. It is the pornography industry that has filled their minds with debauchery and perversion that brought them. And it's another reason why we shouldn't have women in combat because they go
+The reason they're responsible, they are the ones who need to be held responsible, not our brave men and women and our glorious administration.
+
+[01:54:17] Art Bell:  
+The-
+
+[01:54:17] Caller 31 (J.C. Webster III):  
+It is the pornography industry that has filled their minds with debauchery and perversion that brought them. And it's another reason why we shouldn't have women in combat because they go
 
 [01:54:26] Art Bell:  
 What?

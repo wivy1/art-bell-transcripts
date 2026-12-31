@@ -429,10 +429,10 @@ I yeah, I went out there. I was solely going to just go to the mailbox and eat a
 That's what you should have done.
 
 [00:20:08] Caller 14 (Shane):  
-That's what I wanted to do, and you're right. I should have because here's what happened. I go out there. I rented a car in Las Vegas. Took the car out there. Talked to people in Rachel, Nevada, to get the coordinates to know how to go out there. So I go out there, and about 30 miles before you get to the actual place, you start seeing signs of stuff coming up, and I'm getting excited. Well, I get to the mailbox. Well, there's other people there, and they start waving at me, and I, honest to God, was not paying attention, and I hear the screaming. Well, they're screaming because I suddenly crossed the line. Well, at this point, I'm like, I don't know what to do. I can't turn around. I didn't want to draw more attention to myself, so I keep going.
+That's what I wanted to do, and you're right. I should have because here's what happened. I go out there. I rented a car in Las Vegas. Took the car out there. Talked to people in Rachel, Nevada, to get the coordinates to know how to go out there. So I go out there, and about 30 miles before you get to the actual place, you start seeing signs of stuff coming up, and I'm getting excited. Well, I get to the mailbox. Well, there's other people there, and they start waving at me, and I, honest to God, was not paying attention, and I hear the screaming. Well, they're screaming because I suddenly crossed the line. Well, at this point, I'm like, I don't know what to do. I can't turn around. I didn't want to draw more attention to myself, so I keep going, and -
 
 [00:20:58] Art Bell:  
-Now wait a minute. You're in a vehicle.
+Now wait a minute. You're in a vehicle?
 
 [00:21:00] Caller 14 (Shane):  
 Yes.
@@ -1794,7 +1794,7 @@ And so, you know, they were actually business people, you know, business ladies.
 Wait, wait, wait, wait, wait.
 
 [01:04:39] Caller 28 (Manila Thrilla):  
-It's a man.
+It's a man. I'm like -
 
 [01:04:40] Art Bell:  
 Wait, it's a man. So who's the man? Portia?
@@ -2955,7 +2955,7 @@ Ed.
 I'll say it's true, but I'm sure it was a hallucination.
 
 [01:41:45] Art Bell:  
-Well. Okay. All right. So what say you, caller?
+Well. Okay. All right. So what say you, caller? Truth?
 
 [01:41:50] Caller 41 (Marvin):  
 From my perspective, at least, it did happen, and I've.
@@ -3075,7 +3075,19 @@ Hey, Art. I'm calling from Washington D.C. I got a story for you.
 Absolutely, go ahead.
 
 [01:46:28] Caller 43 (Jim):  
-My first wife and I, we lived in a house on top of the hill next to Arlington Cemetery here, and there were some nights when she seemed to be harassed by these unseen energies. She would like sit up in bed and swat at them and yell at them, and it was a fairly common occurrence. And one night, just after I'd gone to bed, she was already asleep. She sat up, started yelling at them, swatting at them like that, and she was completely unresponsive to me. I couldn't get her to stop or, you know, acknowledge me or anything.
+My first wife and I, we lived in a house on top of the hill next to Arlington Cemetery here, and there were some nights when she seemed to be harassed by these unseen energies. She would like sit up in bed and swat at them and yell at them.
+
+[01:46:42] Art Bell:  
+Right.
+
+[01:46:42] Caller 43 (Jim):  
+And it was a fairly common occurrence. And one night, just after I'd gone to bed, she was already asleep. She sat up, started yelling at them, swatting at them like that, and she was completely unresponsive to me. I couldn't -
+
+[01:46:55] Art Bell:  
+Wow.
+
+[01:46:56] Caller 43 (Jim):  
+Couldn't get her to stop or, you know, acknowledge me or anything.
 
 [01:46:59] Art Bell:  
 You couldn't see a thing.
@@ -3492,7 +3504,25 @@ I'm in Mount Pleasant, North Carolina.
 Excellent. Okay. Well, the jury listens.
 
 [01:56:51] Caller 46 (Ryan):  
-Okay. About 20 years ago, I lived in Raleigh, North Carolina, and I'm a musician, but I was working in a sign shop at the time, and this guy walked in one day, and he asked, "How big can you make signs?" And I mean, that's a really general question. I'm like, "Well, I don't know how big you need to make it." And he's like, "Well, I've got kind of an odd request." I said, "Okay, well, what is it?" He says, "I want to communicate with aliens, and I want to make some symbols that'll go on the side of a mountain." And he had my attention immediately.
+Okay. About 20 years ago, I lived in Raleigh, North Carolina, and I'm a musician, but I was working in a sign shop at the time, and this guy walked in one day, and he asked, "How big can you make signs?" And I mean, that's a really general question. I'm like, "Well, I don't know how big you need to make it."
+
+[01:57:15] Art Bell:  
+Uh-huh.
+
+[01:57:16] Caller 46 (Ryan):  
+And he's like, "Well, I've got kind of an odd request." I said, "Okay, well, what is it?" He says, "I want to communicate with aliens."
+
+[01:57:27] Art Bell:  
+Hmm.
+
+[01:57:27] Caller 46 (Ryan):  
+"And I want to make some symbols that'll go on the side of a mountain." And -
+
+[01:57:34] Art Bell:  
+Wow.
+
+[01:57:34] Caller 46 (Ryan):  
+He had my attention immediately.
 
 [01:57:37] Art Bell:  
 I'm sure.

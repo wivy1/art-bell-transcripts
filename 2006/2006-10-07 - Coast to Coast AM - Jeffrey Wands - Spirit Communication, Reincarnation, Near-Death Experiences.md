@@ -203,10 +203,16 @@ Thank you.
 I spoke to you last month. If you remember, if you felt as comfortable in the Philippines as you did America.
 
 [00:25:58] Art Bell:  
-In most ways, yes. I'm still, of course, as that British fellow was talking about assimilating to the culture here, of course. But okay.
+In most ways, yes. I'm still, of course, as that British fellow was talking about assimilating to the culture here, of course. But -
 
 [00:26:07] Caller 4:  
-But my question is, I'm sorry.
+Okay. But my question is -
+
+[00:26:08] Art Bell:  
+And the -
+
+[00:26:08] Caller 4:  
+I'm sorry.
 
 [00:26:09] Art Bell:  
 That's all right. I was just going to add that the rotten, rotten, stinking letter that somebody wrote that Filipino hate letter, of course, has made things a little difficult for me here. They tend to murder journalists a lot over here, and so it's a little uncomfortable from that perspective. Otherwise, I love it here.
@@ -344,7 +350,7 @@ I, you know, that last caller, I just want to take just a little bit exception t
 Seoul.
 
 [00:35:46] Caller 7:  
-And in both places he's going to talk about the North Korean.
+And in both places he's going to talk about the North Korean situation.
 
 [00:35:49] Art Bell:  
 Well, I can't blame the Japanese, sir. I mean, my God, if I mean look back at what happened in 1962 when the Russians decided they were going to put a short and medium-range ballistic missiles armed with nukes in Cuba, aimed at us, what 90 miles away?
@@ -425,10 +431,10 @@ Welcome to the program, buddy. How are you doing?
 Good. Thank you, and congratulations on your happiness coming.
 
 [00:42:30] Art Bell:  
-Oh, thank you very much. It was a bit of a surprise, but well,
+Oh, thank you very much. It was a bit of a surprise, but -
 
 [00:42:34] Jeffrey Wands:  
-You know, there's no accidents, so
+Well, you know, there's no accidents, so -
 
 [00:42:36] Art Bell:  
 That's what I'm told. And this definitely was no accident. Anyway, welcome to the program. This is exactly the kind of program I love doing. And the first question here I see I actually want to ask, which is, what is a... All programs that we do come with pre-programmed questions. I rarely follow them all, but some of them are pretty good. What is a soul map, Jeffrey?
@@ -515,7 +521,13 @@ I see. In other words, what you conquer in one life, you don't carry forth to th
 Exactly, and that's how the soul evolves.
 
 [00:48:29] Art Bell:  
-And at is it? Many have described it as a school, one from which you eventually graduate.
+And at is it? Many have described it as a school, one from which you -
+
+[00:48:34] Jeffrey Wands:  
+I would call it -
+
+[00:48:34] Art Bell:  
+Eventually graduate?
 
 [00:48:36] Jeffrey Wands:  
 Yes, I would call it a full-time university.
@@ -617,13 +629,13 @@ All right. I'm going to ask a couple of stupid questions, Jeffrey. For one, when
 When I saw her, she was coming through where she was translucent, where I could see her in the room, and I could look through her. I've had other instances where we've had full where I'll see a full apparition, where I will actually see a person in full form.
 
 [00:55:11] Art Bell:  
-I would think you said you were six.
+I would think - you said you were six?
 
 [00:55:13] Jeffrey Wands:  
 Yeah.
 
 [00:55:14] Art Bell:  
-I would think that would just scare the hell out of us.
+I would think that would just scare the hell out of a six-year-old.
 
 [00:55:17] Jeffrey Wands:  
 It didn't because she was very friendly and she was like trying to calm me because I was about to get killed for doing what I was doing at that time.
@@ -708,7 +720,13 @@ You know, I'm 61 years old now, and so when you get to be that age, and in and a
 But interspersed in the middle of all that were these incredible tragedies that have occurred in my life, and I won't detail those. Most of you know what a lot of them have been, and just terrible tragedy. And it actually got to the point for both Ramona and myself that when things got going too good, too well, if you will, we just got to the point where we waited for the other shoe to drop, knowing inevitably that the other shoe was going to drop. Jeffrey, welcome back. Does that have a ring to it?
 
 [01:04:02] Jeffrey Wands:  
-Oh, absolutely. Absolutely, truth. It's proof in the pudding, as I always say. From the point of the fact that yes, you went through these terrible things, okay, but I definitely, and I've talked to this with people, I find it to be when people do move on, and you know, you went through a terrible thing in losing your wife, they have an effect on us in the sense that they direct us from where they've gone, where your wife, you know, was making sure that you got another part of your life back.
+Oh, absolutely. Absolutely.
+
+[01:04:04] Art Bell:  
+It's the truth.
+
+[01:04:05] Jeffrey Wands:  
+It's proof in the pudding, as I always say. From the point of the fact that yes, you went through these terrible things, okay, but I definitely, and I've talked to this with people, I find it to be when people do move on, and you know, you went through a terrible thing in losing your wife, they have an effect on us in the sense that they direct us from where they've gone, where your wife, you know, was making sure that you got another part of your life back.
 
 [01:04:30] Art Bell:  
 And you know it's not just that. I mean, there was a series, Jeffrey, of on the one hand just wonderful things followed by absolutely tragic things, and something happened to my son. A lot of people are asking about that. I do have a son by previous marriage, and I'm not going to talk about that because it's a very tragic situation. But anyway, he's with his mom, and I just don't have any more to say about that at the moment. But a lot of tragedy involved there, and other aspects of my life. Just as far down as you can go, and as far up as you can go, Jeffrey. And do the two walk hand in hand, the ups and the downs?

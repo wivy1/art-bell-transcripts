@@ -350,7 +350,7 @@ And I assumed everyone had these experiences. I didn't think it was that unusual
 No, of course that would be the case. In fact, for it to be otherwise would be suspect. In other words, anybody who had these, what you know, normal people would call powers, would not be suspect of them at all in until they suddenly realized, maybe in the principal's office, that this is not normal.
 
 [00:36:36] Barry Taff:  
-Right, and he began questioning me. He said, "Well, that I sneaked in the girls' bathroom, that I look up her dress.
+Right, and he began questioning me. He said, "Well, did I sneak in the girls' bathroom? Did I look up her dress?
 
 [00:36:42] Art Bell:  
 Yeah,
@@ -467,10 +467,10 @@ I, you know, I would think that other people would be really, really, really unc
 Well, you know, more so along that line of thinking. I scared off some of my best friends when I was in early college, undergraduate college. Friend, my neighbor and I traded off driving to school because we shared a lot of the classes and time schedules. So one day we're driving in his car. He had a Plymouth Barracuda,
 
 [00:45:20] Art Bell:  
-'68?
+Mm-hmm.
 
-[00:45:21] Barry Taff:  
-Barracuda, and so we're driving and suddenly I said, "Stop the car!" And he goes, "Why?" I said, "Just stop." And he said, "Why? I don't know. We'll be late." I said, "Look, we're going to get an accident. A woman in a red '66 T-Bird is going to T-bone us. She's going to have beige interior. She's going to have black hair, you know, like in a beehive. This is, you know, the 60s." And I said, "Your car is going to be pretty badly damaged." He goes, "Are you out of your mind?" And I said, "Just stop the car." No, let's sit here and just veg out for 10 minutes, or listen to the radio, or go get something to drink-you know, get a nice tea or something. He wouldn't do it, so I buckled the old-fashioned shoulder belts they had then that weren't integrated into the seat belt. And within a few minutes, there was the accident. We were broadsided, and we weren't hurt, but the car was damaged. Damaged, and that was the end of our friendship. Right there, it was over.
+[00:45:20] Barry Taff:  
+'68 Barracuda, and so we're driving and suddenly I said, "Stop the car!" And he goes, "Why?" I said, "Just stop." And he said, "Why? I don't know. We'll be late." I said, "Look, we're going to get an accident. A woman in a red '66 T-Bird is going to T-bone us. She's going to have beige interior. She's going to have black hair, you know, like in a beehive. This is, you know, the 60s." And I said, "Your car is going to be pretty badly damaged." He goes, "Are you out of your mind?" And I said, "Just stop the car." No, let's sit here and just veg out for 10 minutes, or listen to the radio, or go get something to drink-you know, get a nice tea or something. He wouldn't do it, so I buckled the old-fashioned shoulder belts they had then that weren't integrated into the seat belt. And within a few minutes, there was the accident. We were broadsided, and we weren't hurt, but the car was damaged. Damaged, and that was the end of our friendship. Right there, it was over.
 
 [00:46:13] Art Bell:  
 Oh my God, and it was as described all the way.
@@ -488,13 +488,19 @@ That I made it happen.
 You probably thought that you planned the damn thing.
 
 [00:46:33] Barry Taff:  
-I set it up.
+That I set it up.
 
 [00:46:34] Art Bell:  
-Yeah. Oh my goodness.
+Yeah.
+
+[00:46:35] Barry Taff:  
+Mm-hmm.
+
+[00:46:36] Art Bell:  
+Oh my goodness.
 
 [00:46:37] Barry Taff:  
-That actually never entered his mind. He, all I ever got from him was that it scared him severely enough where he didn't want to be around somebody who was going to tell him things that were going to happen that he didn't know of.
+No, that actually never entered his mind. He, all I ever got from him was that it scared him severely enough where he didn't want to be around somebody who was going to tell him things that were going to happen that he didn't know of.
 
 [00:46:47] Art Bell:  
 Well, look, I know a couple of. I know one person like yourself. He's Dannion Brinkley.
@@ -632,7 +638,13 @@ It's beyond the normal, so it's paranormal. And I think that there is a connecti
 Well, when you move into whether it was the entity case or any other ghost or poltergeist case, and you move in as an investigator, do you find that your abilities aid you? I would imagine the answer to that would be probably yes. But does it skew scientific objectivity?
 
 [01:07:57] Barry Taff:  
-I really am not interested in a subjective approach to this subject at all because it doesn't lend any more credible information to the- it doesn't add any more data to our base in the sense of psychics are you know great in the proper environment and the proper perspective and their information could be very helpful in certain situations, but when you're investigating ghosts, even if you could confirm and validate what it is they're talking about-names, places, and dates-which of course can be done with enough, you know, research-that it could mean that they're just somehow-it's retrocognition. They're sensing the past. They're sensing it clairvoyantly at a distance. That doesn't prove they're in communication with whatever energy entity phenomena is there. And I'm more interested as a scientist to physically document the phenomenon in terms of like thermal imaging and optical imaging and you know microwave imaging and
+I really am not interested in a subjective approach to this subject at all because it doesn't lend any more credible information to the- it doesn't add any more data to our base in the sense of psychics are you know great in the proper environment and the proper perspective and their information could be very helpful in certain situations, but when you're investigating ghosts, even if you could confirm and validate what it is they're talking about-names, places, and dates-which of course can be done with enough, you know, research-that it could mean that they're just somehow-it's retrocognition. They're sensing the past. They're sensing it clairvoyantly at a distance. That doesn't prove they're in communication with whatever energy entity phenomena is there. And I'm more interested as a scientist to physically document the phenomenon in terms of like thermal imaging and optical imaging and
+
+[01:08:49] Art Bell:  
+Yes.
+
+[01:08:49] Barry Taff:  
+You know, microwave imaging and audio recor-
 
 [01:08:50] Art Bell:  
 Hard science.
@@ -908,7 +920,7 @@ And your life's on the line if you make an error in judgment or someone else doe
 Yeah,
 
 [01:36:28] Barry Taff:  
-Died an instant.
+You die in an instant.
 
 [01:36:29] Art Bell:  
 That's true.
@@ -1397,7 +1409,7 @@ They might, but that was included in the study. In other words,
 I don't think they had the technology in those days to really deal with that adequately, which might be why, but also animals being much smaller in their, you know, physical structure might have it. Might be such a marginal or
 
 [02:18:55] Art Bell:  
-Hard to measure in
+Hard to measure, in other words.
 
 [02:18:56] Barry Taff:  
 Right. Almost, but again, with current technology and our greater understanding of, you know, physiology, both human and animal, we might be able to look at this data with a different perspective and get a greater insight on it.

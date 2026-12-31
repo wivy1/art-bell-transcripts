@@ -2244,7 +2244,7 @@ Mm-hmm. Maybe her attitude is that the chupacabra is of the devil.
 Oh no, she had a reason. Because she told me that I had to stay after class because I'd said this. So after class I went to her and she said that if you live in Mexico and you cheat on your wife, you're considered a goat. So if you're a goat sucker, it's like, well, it's kind of disgusting.
 
 [01:49:57] Art Bell:  
-Well, that is not, in fact, what's going on in Mexico. So she had it wrong. Period. It is not those who cheat who end up with the two little holes in their neck. What's going on in Mexico is real. And though there are a lot of jokes going around about it, the fact of the matter is there is a creature out there killing sheep, goats, chickens, and now, unfortunately of late, people. And it is attacking them. And there has been all kinds of veterinary evidence to indicate that these animals have all the blood taken from them. A lot of people said, "Well, it's just a bat." Well, without getting too gory, bats bite next and then effectively lap what blood comes out up. That's what that's how a bat does it. Vampire bat, and there are vampire bats. This is a whole new problem. This involves a creature's having all of the blood removed from their bodies by whatever this damn thing is. Imagination, no. I have seen and have videotape of literally hundreds of animals that they have examined. Some not. Some they've just shaved and looked for the marks and found the two marks. Typically, there are two marks on the outside of the neck and inside four marks. Now figure that one out if you will. On my alien immortal line, you're on the air. Hello. Well, you would have been. Too bad. A wild card line. You're on the air. Good morning.
+Well, that is not, in fact, what's going on in Mexico. So she had it wrong. Period. It is not those who cheat who end up with the two little holes in their neck. What's going on in Mexico is real. And though there are a lot of jokes going around about it, the fact of the matter is there is a creature out there killing sheep, goats, chickens, and now, unfortunately of late, people. And it is attacking them. And there has been all kinds of veterinary evidence to indicate that these animals have all the blood taken from them. A lot of people said, "Well, it's just a bat." Well, without getting too gory, bats bite necks and then effectively lap what blood comes out up. That's what that's how a bat does it. Vampire bat, and there are vampire bats. This is a whole new problem. This involves a creature's having all of the blood removed from their bodies by whatever this damn thing is. Imagination, no. I have seen and have videotape of literally hundreds of animals that they have examined. Some not. Some they've just shaved and looked for the marks and found the two marks. Typically, there are two marks on the outside of the neck and inside four marks. Now figure that one out if you will. On my alien immortal line, you're on the air. Hello. Well, you would have been. Too bad. A wild card line. You're on the air. Good morning.
 
 [01:51:45] Caller 30 (Wendy):  
 Yes. Hi. This is Wendy in California.
@@ -3243,31 +3243,31 @@ Well, that's all right.
 Your good close personal friend Paul in Odessa, Texas.
 
 [02:43:21] Art Bell:  
-Thank you, Paul.
+Thank you, Paul. Well,
 
 [02:43:22] Caller 44 (Paul):  
-Well,
+All right?
 
 [02:43:22] Art Bell:  
 Thank you for defending me. Who was it?
 
 [02:43:26] Caller 44 (Paul):  
-What I wouldn't I wouldn't say anything against Jim Bohannon for lover money.
+What I wouldn't I wouldn't say anything against Jim Bohannon for love or money.
 
 [02:43:31] Art Bell:  
-I see. All right.
-
-[02:43:32] Caller 44 (Paul):  
-Have a good night.
-
-[02:43:33] Art Bell:  
-Thank you. Take care.
+I see. All right. Have a good night. Thank you. Take care.
 
 [02:43:34] Caller 44 (Paul):  
 I wouldn't tattle on him.
 
 [02:43:35] Art Bell:  
-Goodbye. Bye. Oh look, if people aren't taking shots at you, you're not doing anything. Whether it's Jim or Tom or Michael or any of them, look, I I really I don't go after others. I don't need to. They feel a need to come after me. That's fine. I don't care. I'm not doing what they're doing. I don't want to do what they're doing. They have a certain kind of talk radio they're doing, and I have a certain kind I'm doing. There are going to be people who don't like what I'm doing, and people who don't like what they're doing. I try to do different things. I'm just absolutely convinced that talk radio, if it continues along the same old, well-worn, tired path of doing nothing but bashing and mashing the government and being as anti-government as it can be, not that that's not sometimes a proper thing to do, because it is. But just day after day after day, the drumbeat goes on of nothing but politics and anti-government. To me, after a while, that gets boring, and I could not do it for five hours a night. There are other things in life to talk about. Sometimes just to have fun. Sometimes to talk to aliens or immortals. Sometimes to do truth or trash. Sometimes to have people on with weird theories. Sometimes to have guests on that push the envelope. Sometimes just to have fun. In other words, talk radio to me. Ultimately, if it is going to survive, is going to have to become more of a reflection of life in general. And I've said this over the air many times, and I'll say it once more. In your life, how many hours a day at the office or at home do you spend with your wife or husband, or coworkers, talking about politics, bashing the Clinton administration? I'm no friend of this Bill Clinton, but he is. And to sit around and spend all my time bashing him or his administration is not my idea of a good time. To spend all my time bashing government in general and blaming everything on government is not my idea of truthfulness. Oh, it's easy, and it's a populist kind of thing to do. But the fact of the matter is, in my view, we are the government. We are. And what's going on in America right now is more of a reflection of us than it is of those people elected to office. I know that goes down a little hard, huh? So in a lot of ways, the enemy is us. Go take a good look in the mirror. So I don't-I just don't want to travel down the same road that everybody else travels down. I'm not going to do it, and if that causes them to come after me, who cares? Who cares? I'm too old to care. I guess. On my alien immortal line, you're on the air.
+Goodbye.
+
+[02:43:36] Caller 44 (Paul):  
+Bye.
+
+[02:43:38] Art Bell:  
+Oh look, if people aren't taking shots at you, you're not doing anything. Whether it's Jim or Tom or Michael or any of them, look, I I really I don't go after others. I don't need to. They feel a need to come after me. That's fine. I don't care. I'm not doing what they're doing. I don't want to do what they're doing. They have a certain kind of talk radio they're doing, and I have a certain kind I'm doing. There are going to be people who don't like what I'm doing, and people who don't like what they're doing. I try to do different things. I'm just absolutely convinced that talk radio, if it continues along the same old, well-worn, tired path of doing nothing but bashing and mashing the government and being as anti-government as it can be, not that that's not sometimes a proper thing to do, because it is. But just day after day after day, the drumbeat goes on of nothing but politics and anti-government. To me, after a while, that gets boring, and I could not do it for five hours a night. There are other things in life to talk about. Sometimes just to have fun. Sometimes to talk to aliens or immortals. Sometimes to do truth or trash. Sometimes to have people on with weird theories. Sometimes to have guests on that push the envelope. Sometimes just to have fun. In other words, talk radio to me. Ultimately, if it is going to survive, is going to have to become more of a reflection of life in general. And I've said this over the air many times, and I'll say it once more. In your life, how many hours a day at the office or at home do you spend with your wife or husband, or coworkers, talking about politics, bashing the Clinton administration? I'm no friend of this Bill Clinton, but he is. And to sit around and spend all my time bashing him or his administration is not my idea of a good time. To spend all my time bashing government in general and blaming everything on government is not my idea of truthfulness. Oh, it's easy, and it's a populist kind of thing to do. But the fact of the matter is, in my view, we are the government. We are. And what's going on in America right now is more of a reflection of us than it is of those people elected to office. I know that goes down a little hard, huh? So in a lot of ways, the enemy is us. Go take a good look in the mirror. So I don't-I just don't want to travel down the same road that everybody else travels down. I'm not going to do it, and if that causes them to come after me, who cares? Who cares? I'm too old to care. I guess. On my alien immortal line, you're on the air.
 
 [02:47:06] Caller 45:  
 Hello, Mister Art Bell. This is your alien friend.

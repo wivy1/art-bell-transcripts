@@ -290,7 +290,7 @@ Absolutely. And you know, and here's the thing about all that. And this is the i
 Yes.
 
 [00:28:52] Nicholas J. Begich:  
-And then you start to see people like William Cohen when he was commenting on weapons of mass destruction or national terrorism back in '97 at the University of Georgia. He talked about environmental weapons that terrorists would possess that would manipulate earthquakes, volcanic eruptions, and climate using electromagnetic waves. And he said that at the University of Georgia, and he was I think, he was lecturing with actually Senators Lugar and Nunn at the time.
+And then you start to see people like William Cohen when he was commenting on weapons of mass destruction, international terrorism back in '97 at the University of Georgia. He talked about environmental weapons that terrorists would possess that would manipulate earthquakes, volcanic eruptions, and climate using electromagnetic waves. And he said that at the University of Georgia, and he was I think, he was lecturing with actually Senators Lugar and Nunn at the time.
 
 [00:29:18] Art Bell:  
 All right. By way of the HAARP experiment and other stuff, we probably don't know about, Doctor. There's no question about the fact that governments are intensely interested in weather control. Now, you can either take the view that they are, in fact, controlling the weather, or that somebody in the in a private Situation Room meeting at the White House said, "Look, here's the here are the real facts. We're in deep crap. We need to do something." And HAARP at least has the possibility to perhaps control the weather. So, do you think that privately, secretly, our government is saying we are in deep stuff here, and we need a way to get a handle on it. Let's give more money to the people at HAARP or whatever.
@@ -1777,6 +1777,9 @@ I understand. International line, you're on the air with Glenn Steckling. Good m
 
 [02:21:26] Caller 9 (Cole):  
 Good morning, Art, and hi, Glenn. This is Cole from Ontario.
+
+[02:21:30] Glenn Steckling:  
+Yes.
 
 [02:21:30] Art Bell:  
 Yes, sir.

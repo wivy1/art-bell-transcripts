@@ -209,7 +209,13 @@ I'm in Los Angeles, right?
 Los Angeles. My advice would be stay on a different frequency.
 
 [00:23:59] Bruce Goldberg:  
-Well, my of course, but my point is that my point is to choose the ideal frequency and stay on that one rather than just say staying off. Just say then staying off all the others. You have to know where you're coming from. You have to know the- you have to have a scorecard with the players on there.
+Well, my of course, but my point is that my point is to choose the ideal frequency,
+
+[00:24:05] Art Bell:  
+I know. Yeah.
+
+[00:24:07] Bruce Goldberg:  
+And stay on that one rather than just say staying off. Just say then staying off all the others. You have to know where you're coming from. You have to know the- you have to have a scorecard with the players on there.
 
 [00:24:15] Art Bell:  
 Sure.
@@ -379,7 +385,7 @@ Now, actually, I tell you, Marcia Clark does not have degrees in psychology. I g
 Well, she thinks she does.
 
 [00:39:39] Bruce Goldberg:  
-Although, although you should see her topless. They'll pick up the Enquirer. But anyway, the idea.
+Although, although you should see her topless, though. Pick up the Enquirer. But anyway, the idea.
 
 [00:39:45] Art Bell:  
 Are you serious? Do they have a top- topless picture of Marcia?
@@ -391,7 +397,19 @@ Oh sure, yeah, yeah. It's censored, but yeah.
 It's incredible.
 
 [00:39:51] Bruce Goldberg:  
-Make something, sure. This is before she got her briefs, but the point here about dreams, what dreams are physiologically, the idea was idea was like real hard science, and what dreams are. When you have a dream, it doesn't matter what the theme is. The dream that you're having is actually a remnant of anywhere between 30 and 50 fragments of dreams. They really do mean nothing.
+Big topic, sure. This is before she got her briefs, but-
+
+[00:39:57] Art Bell:  
+I see.
+
+[00:39:58] Bruce Goldberg:  
+The point here about dreams, what dreams are physiologically. See, I deal with like real hard science.
+
+[00:40:04] Art Bell:  
+Mm-hmm.
+
+[00:40:05] Bruce Goldberg:  
+And what dreams are. When you have a dream, it doesn't matter what the theme is. The dream that you're having is actually a remnant of anywhere between 30 and 50 fragments of dreams. They really do mean nothing.
 
 Now, when they do actually come true, like a precognitive dream, or when you re-dream about a past experience that actually documents and lays out as a past life regression, that's fine. You're getting a nice scenario coming in. But most dreams are just absolute nothing. But you might say the mind doodling at night. They really don't mean- They're not necessarily the heart's want. I mean, that's-
 
@@ -528,10 +546,22 @@ Yes.
 The man. Do you know the book Abduction by John Mack?
 
 [00:51:33] Art Bell:  
-I talked to Dr. Mack not long ago here on the air. So yes, I know all about that.
+I talked to Dr. Mack
+
+[00:51:35] Bruce Goldberg:  
+Okay.
+
+[00:51:35] Art Bell:  
+Not long ago here on the air. So yes, I know all about that.
 
 [00:51:38] Bruce Goldberg:  
-Yes. Well, there was a case that apparently got by him, and I don't know the details of that particular situation, but I have never run into that. I mean, I've been on so many television shows with patients of mine, radio and TV shows, that if anybody was trying to dupe me, or whether it be one of these organizations, like a certain one in Buffalo, New York, that we both, I'm sure, know very well, who like to plant people in places like that or research laboratories to try to say, oh, guess what, this is a magician and the whole thing's a scam, you know.
+Right.
+
+[00:51:38] Art Bell:  
+Yes.
+
+[00:51:38] Bruce Goldberg:  
+Well, there was a case that apparently got by him, and I don't know the details of that particular situation, but I have never run into that. I mean, I've been on so many television shows with patients of mine, radio and TV shows, that if anybody was trying to dupe me, or whether it be one of these organizations, like a certain one in Buffalo, New York, that we both, I'm sure, know very well, who like to plant people in places like that or research laboratories to try to say, oh, guess what, this is a magician and the whole thing's a scam, you know.
 
 But I have never had that. I've been doing this for over 20 years, and boy, I'll tell you, I'm a real target if anybody wants to try to do that. Boy, you know, I mean, I'm very public with this.
 
@@ -678,10 +708,19 @@ Hi. This is John from San Diego.
 Yes, John.
 
 [01:00:39] Caller 2 (John):  
-I got a question for Dr. Goldberg. Goldberg. It's Goldberg, and welcome, Welcome. I'm sorry. I apologize.
+I got a question for Dr. Goldwood.
+
+[01:00:42] Art Bell:  
+Goldberg.
+
+[01:00:43] Bruce Goldberg:  
+It's Goldberg, and welcome to- welcome, KOGO.
+
+[01:00:45] Caller 2 (John):  
+I'm sorry. I apologize.
 
 [01:00:47] Bruce Goldberg:  
-Sorry.
+It's all right.
 
 [01:00:47] Caller 2 (John):  
 I have a question about nightmarish dreams. The question is that when someone has a nightmarish dream one night and wake up the next morning having this nightmarish dream continue on and on and on and on until it becomes a memory at time.
@@ -693,7 +732,13 @@ Wait a minute, caller. I have a question. When you say continues on, you have th
 Well, what what this dream I had in a nightmarish dream is that it happened in a nighttime and it has to do with things with the army.
 
 [01:01:29] Art Bell:  
-Okay, I repeat, caller. I don't need to know the content of the dream, but does it continue or does it repeat?
+Okay, I repeat, caller. I don't need to know the content of the dream,
+
+[01:01:32] Caller 2 (John):  
+Right.
+
+[01:01:33] Art Bell:  
+But does it continue or does it repeat?
 
 [01:01:36] Caller 2 (John):  
 It repeats itself over and over and over like a memory.
@@ -1078,10 +1123,10 @@ So, what I'm saying is that you can think of anything you want to, but if you pr
 All right, caller, you had a question about the light people.
 
 [01:23:41] Caller 7:  
-Yes, it seems like I was wondering what you thought of Shirley MacLaine's writing. It seems I think she wrote about light people. Yes,
+Yes, it seems like I was wondering what you thought of Shirley MacLaine's writing. It seems I think she wrote about light people.
 
 [01:23:48] Bruce Goldberg:  
-Well, Shirley MacLaine really wrote about, you know, driving in Peru with no hands too. But Shirley MacLaine brought a lot of people into the field, and I thank her for that.
+Yes, well, Shirley MacLaine really wrote about, you know, driving in Peru with no hands too. But Shirley MacLaine brought a lot of people into the field, and I thank her for that.
 
 However, her writings really weren't dealing with light people so much as the classic out-of-body experience that she experienced in the Andes in South America, and basically what she was doing was reporting things that other people have reported. So there really isn't anything new or unusual about Shirley MacLaine's experience, except that it happened to Shirley MacLaine, the national film star.
 

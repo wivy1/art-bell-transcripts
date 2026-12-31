@@ -961,7 +961,13 @@ Oh yeah, are you sure about this? He's
 Listen to me.
 
 [01:25:44] Art Bell:  
-All right, no, I'm going to stop you because I'm going to tell you something else first. Because you were out of the country, you don't know this happened. This last Friday evening on NBC's Dateline, guess who was on? Edgar Mitchell, Apollo 14 astronaut. Guess what he said?
+All right, no, I'm going to stop you because I'm going to tell you something else first. Because you were out of the country, you don't know this happened. This last Friday evening on NBC's Dateline, guess who was on?
+
+[01:25:58] Dannion Brinkley:  
+Who?
+
+[01:25:59] Art Bell:  
+Edgar Mitchell, Apollo 14 astronaut. Guess what he said?
 
 [01:26:03] Dannion Brinkley:  
 They're liars.
@@ -994,10 +1000,10 @@ Well, he tells it straight up,
 Oh my.
 
 [01:27:47] Dannion Brinkley:  
-as straightforward as you'll ever hear it on Paranormal Borderline. And I'm really proud because these are the issues that once we start opening up our consciousness and we realize how controlled that we are. Just like what you're talking about the money. The money has to be able to devalue the United States. They're going to have blue bills and let's see, greenbacks, bluebacks, and redbacks. And that's so that our money can stay domestic. That you can't transfer your money unless you change it into the different kinds of currency. And I mean, that was a part of the vision that I saw. But I really think that the biggest problem they're all going to have, especially those who try to control us and take our rights, like HMOs. You know, I've got this big thing about HMOs and managed care, because I think it's literally the most horrendous thing that's going to happen to our moms and dads, and I fight against it. But they forget this art.
+as straightforward as you'll ever hear it on Paranormal Borderline. And I'm really proud because these are the issues that once we start opening up our consciousness and we realize how controlled that we are. Just like what you're talking about the money. The money has to be able to devalue the United States. They're going to have blue bills and let's see, greenbacks, bluebacks, and redbacks. And that's so that our money can stay domestic. That you can't transfer your money unless you change it into the different kinds of currency. And I mean, that was a part of the vision that I saw. But I really think that the biggest problem they're all going to have, especially those who try to control us and take our rights, like HMOs. You know, I've got this big thing about HMOs and managed care, because I think it's literally the most horrendous thing that's going to happen to our moms and dads, and I fight against it. But they forget this, Art.
 
 [01:28:40] Art Bell:  
-Boy, Dannion, I'm telling you, if Neil Armstrong says what you say, he's going to say it's going to blow everything wide open.
+Boy, Dannion, I'm telling you, if Neil Armstrong says what you say he's going to say, it's going to blow everything wide open.
 
 [01:28:47] Dannion Brinkley:  
 Tell me about it. And that's why I wanted to get it out, and I wanted to be it on. And I don't know if they know I'm telling everybody, but I wanted it to be on the Art Bell Show. I wanted it to be that I saw this, I was there, I have a part of what's going to be on the show is about me. But when I saw him and what he does, I'm really proud to be a part. I'm really proud to tell your listeners that if you want to see the most ultra-conservative guy,
@@ -1223,6 +1229,9 @@ West of the Rockies, you're on the air with Dannion Brinkley.
 Hello, this is Sharon from Santa Barbara.
 
 [01:44:24] Art Bell:  
+Hi, Sharon.
+
+[01:44:24] Dannion Brinkley:  
 Hi, Sharon.
 
 [01:44:25] Caller 2 (Sharon):  

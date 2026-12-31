@@ -2441,7 +2441,7 @@ Well, it was a busy ark.
 Okay, let's get one that just got weaned. Okay, here we have a pers-
 
 [02:10:55] Caller 12:  
-Oh, he just got weaned.
+Oh, just got weaned.
 
 [02:10:56] Kent Hovind:  
 He's looking. This guy's looking for any excuse to be skeptical of God's word.
@@ -2677,25 +2677,31 @@ Maybe you'll think I've got a pretty good hunch why our Creator, who I believe i
 [02:22:08] Art Bell:  
 Okay.
 
-[02:22:08] Kent Hovind:  
-I don't know if I follow the question. First, I would.
+[02:22:10] Kent Hovind:  
+I don't know if I follow the question. First, I would-
 
 [02:22:12] Caller 14:  
 Why would he start a new hominid species with if he's going to use a single individual in a two-gender system like in this planet among hominids? Why would he start with a male instead of a female?
 
 [02:22:26] Kent Hovind:  
-Well, he made man from the dust and then he made Eve from his rib. So he started with two. I don't understand that.
+Well, he took- he made man from the dust and then he made Eve from his rib. So he started with two. I don't understand that.
 
 [02:22:31] Caller 14:  
 Okay, start with a male.
 
 [02:22:33] Art Bell:  
-Oh no, there was- he was there first, right? I mean, Adam was there first.
+Well, no, there was-
+
+[02:22:34] Caller 14:  
+'Cause males have-
+
+[02:22:34] Art Bell:  
+He was there first, right? I mean, Adam was there first.
 
 [02:22:37] Caller 14:  
 Males have XY.
 
-[02:22:40] Art Bell:  
+[02:22:40] Kent Hovind:  
 Uh-huh.
 
 [02:22:41] Caller 14:  
@@ -2750,13 +2756,19 @@ Because the lower rib is the only bone in the human body that'll grow back if it
 Very interesting point, isn't it?
 
 [02:24:00] Kent Hovind:  
-Yeah, very, very-
+Yeah, very inter-
 
 [02:24:01] Art Bell:  
-Very interesting.
+Very, very interesting.
 
 [02:24:02] Kent Hovind:  
-Yeah, I don't think our creator was our ancestor, though. That sounds like Mormon doctrine that they teach, but I would disagree strongly with that. But yeah, I do believe in our creator, and I think he did make man first. And yeah.
+Yeah, I don't think our creator-
+
+[02:24:02] Art Bell:  
+Very.
+
+[02:24:03] Kent Hovind:  
+I don't think our creator was our ancestor, though. That sounds like Mormon doctrine that they teach, but I would disagree strongly with that. But yeah, I do believe in our creator, and I think he did make man first. And yeah.
 
 [02:24:14] Art Bell:  
 I love spare ribs. West of the Rockies, you're on the air with Dr. Kent Hovind. Hi.

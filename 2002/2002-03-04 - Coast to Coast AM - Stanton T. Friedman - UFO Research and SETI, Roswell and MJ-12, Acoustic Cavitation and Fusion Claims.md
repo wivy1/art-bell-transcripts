@@ -68,10 +68,16 @@ So is this automatically put in your- You have a little box you put the-
 Gray basket.
 
 [00:13:50] Art Bell:  
-Your gray basket. Yes.
+Your gray basket.
 
 [00:13:51] Stanton T. Friedman:  
-Well,
+Yeah.
+
+[00:13:51] Art Bell:  
+Yes.
+
+[00:13:51] Stanton T. Friedman:  
+Well, yeah.
 
 [00:13:52] Art Bell:  
 Or is it bubbling at the top of the gray basket? I mean.
@@ -449,7 +455,13 @@ Not easy, not easy at all.
 No, huh?
 
 [00:37:34] Stanton T. Friedman:  
-No, no, and you could put tanks of acetone around. Yeah, good neutron shielding.
+No, no, and you could put tanks of acetone around.
+
+[00:37:38] Art Bell:  
+I know. Yeah, I guess-
+
+[00:37:39] Stanton T. Friedman:  
+Good neutron shielding.
 
 [00:37:40] Art Bell:  
 Yes, you could.
@@ -707,7 +719,19 @@ And you could directly observe planets around all the stars in the neighborhood.
 Yeah, they could be on their way to Star Trek Q status. You know, by then,
 
 [00:57:21] Stanton T. Friedman:  
-Yeah, sure. So I only worry about the neighborhood. All right. You know, that's the first thing. Second thing is not only do we represent a threat in terms of you know kids with nuclear weapons to play with, but we also may be a valuable resource. Let's face it, genetic variety. There's 10,000 varieties of sorghum, one grain on this planet. Look at the people. You know, you take a herd of prize cattle; they may all have the same father, but you look at our varied genetics for people and for plants and for animals. All kinds of good stuff. And also, we've learned to do something that, if I'd said this 50 years ago, you'd say I was crazy. Maybe some of your people think I am. Anyway, that's another story. But we've learned to mix and match, so to speak, genes from one species onto another.
+Yeah.
+
+[00:57:22] Art Bell:  
+Sure.
+
+[00:57:22] Stanton T. Friedman:  
+So I only worry about the neighborhood.
+
+[00:57:25] Art Bell:  
+All right.
+
+[00:57:25] Stanton T. Friedman:  
+And you know, that's the first thing. Second thing is not only do we represent a threat in terms of you know kids with nuclear weapons to play with, but we also may be a valuable resource. Let's face it, genetic variety. There's 10,000 varieties of sorghum, one grain on this planet. Look at the people. You know, you take a herd of prize cattle; they may all have the same father, but you look at our varied genetics for people and for plants and for animals. All kinds of good stuff. And also, we've learned to do something that, if I'd said this 50 years ago, you'd say I was crazy. Maybe some of your people think I am. Anyway, that's another story. But we've learned to mix and match, so to speak, genes from one species onto another.
 
 [00:58:16] Art Bell:  
 Yeah, we're heavily endeavoring in that area.
@@ -1130,10 +1154,10 @@ Yes,
 And they're a little shaky about this, and so it's been a topic of discussion on UFO UpDates, one of the better interest groups. And so, in order to have them avoid legal problems, I'm ready to take them on because they called me a plagiarizer at one point. Now, my name isn't on the report,
 
 [01:21:26] Art Bell:  
-So you're not
+So you're not-
 
 [01:21:27] Stanton T. Friedman:  
-Counterfeiter. I didn't counterfeit.
+A counterfeiter. I didn't counterfeit.
 
 [01:21:29] Art Bell:  
 Yeah, it doesn't sound like you're plagiarizing. You are selling somebody else's work here.
@@ -1631,7 +1655,7 @@ Well, CSICOP certainly is the psi cop.
 Oh, you mean the CSICOP thing?
 
 [01:57:37] Stanton T. Friedman:  
-CSICOP. Okay, you want to call him that?
+CSICOP. Okay, you want to call him that? All right.
 
 [01:57:40] Art Bell:  
 They sent me this beautiful Snuffed Candle Award, signed by the late Steve Allen.
@@ -1838,10 +1862,10 @@ Well, sir, if these are your theories, that's fine. But we should do that in ope
 Well, yes. The Coral Castle area where they lifted such heavy objects.
 
 [02:10:54] Stanton T. Friedman:  
-Yeah,
+Yeah. I don't know how they did it.
 
 [02:10:55] Caller 3:  
-I don't know how they did it. Well, I've done this little trick with my children some years back, and it's a fun and a cute little thing to do. It'll get you started on that. What we would do is have a some person sit on a chair. You can have a heavy person, and I had just young children. Can do it with adults too. It doesn't have to be children, but you have them stand at the four corners of the chair and place their left hand on the shoulder on the right shoulder of the person opposite them, and put their right hand on the head of the person that's on the chair. It can be a heavy weight. It doesn't have to be a person. It can be a block of cement. And then, just so that they operate in unison, you have them count to ten out loud, and then at ten they move their hand down to the corner of the chair that they're standing by, and I say lift so that they're again just doing it in unison, then they lift, and it's amazing that they can lift a very, very heavy object very easy. It seems to be nothing.
+All right. Well, I've done this little trick with my children some years back, and it's a fun and a cute little thing to do. It'll get you started on that. What we would do is have a some person sit on a chair. You can have a heavy person, and I had just young children. Can do it with adults too. It doesn't have to be children, but you have them stand at the four corners of the chair and place their left hand on the shoulder on the right shoulder of the person opposite them, and put their right hand on the head of the person that's on the chair. It can be a heavy weight. It doesn't have to be a person. It can be a block of cement. And then, just so that they operate in unison, you have them count to ten out loud, and then at ten they move their hand down to the corner of the chair that they're standing by, and I say lift so that they're again just doing it in unison, then they lift, and it's amazing that they can lift a very, very heavy object very easy. It seems to be nothing.
 
 [02:12:09] Art Bell:  
 And what principle do you believe is at work here? That-
@@ -1961,13 +1985,19 @@ Yes, sir.
 It's always great when Stan's on. I was wondering since you had a recent show, which I thought was pretty interesting, the Hutchison effect from John Hutchison, a fellow Canadian, and I wonder if Stan has heard about that. Particularly since it, since apparently the effect he found focuses on a high frequency, high voltage, pulsating microwave field to apparently levitate matter, and not only that, plastic and liquids.
 
 [02:16:01] Stanton T. Friedman:  
-No, sounds very exciting. I mean, I've heard about magnetic fields lifting frogs if you get a high enough one because there's electrically conducting fluid in there, you know, salt water if you will. That's what most of us are made out of, pretty much. No, where's Hutchison from?
+No, sounds very exciting. I mean, I've heard about magnetic fields lifting frogs if you get a high enough one-
+
+[02:16:07] Art Bell:  
+Yes.
+
+[02:16:07] Stanton T. Friedman:  
+Because there's electrically conducting fluid in there, you know, salt water if you will. That's what most of us are made out of, pretty much. No, where's Hutchison from?
 
 [02:16:16] Caller 5 (Gary):  
 The Vancouver area, I believe.
 
 [02:16:19] Stanton T. Friedman:  
-Other end of the country from me.
+Other end of the country from me. No, I haven't heard-
 
 [02:16:21] Caller 5 (Gary):  
 It's very interesting because he apparently had people from the aerospace companies, Boeing, and various people, and he also had people apparently from Los Alamos Labs at one time up there observing what he did, and they said this effect at some points extended 300 feet out from his apparatus.
@@ -2135,22 +2165,28 @@ Did they really?
 Yes, I've got copies of the articles.
 
 [02:21:50] Art Bell:  
-Ammo dump blew up.
+Ammunition dump blew up. Fortunately, nobody-
 
 [02:21:52] Stanton T. Friedman:  
-Well, it was seen from 100 miles away. You got to say so.
+Well, it was seen from 100 miles away. You got to say some-
 
 [02:21:55] Art Bell:  
-You got to say something. Yeah, I suppose so.
+You got to say something. Yeah, I suppose so. Our government lie-
 
 [02:21:57] Stanton T. Friedman:  
-Unfortunately, nobody was hurt. What the heck?
+And fortunately, nobody was hurt. What the heck?
 
 [02:21:59] Art Bell:  
-Yeah, our government lie? Never, huh?
+Yeah.
+
+[02:22:00] Stanton T. Friedman:  
+Hey.
+
+[02:22:00] Art Bell:  
+Our government lie? Never, huh? Listen, we're-
 
 [02:22:02] Stanton T. Friedman:  
-Listen, we're going to give you a great SETI line.
+I gotta give you a great SETI line.
 
 [02:22:04] Art Bell:  
 All right.

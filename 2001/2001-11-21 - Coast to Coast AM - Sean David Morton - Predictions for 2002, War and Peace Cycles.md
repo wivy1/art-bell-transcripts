@@ -800,7 +800,7 @@ Yeah, actually, I talked to you in the air a couple of times on two meters aroun
 Oh yes.
 
 [00:41:44] Caller 10:  
-Yeah, you were doing some descent testing. I helped.
+Yeah, you were doing some desense testing. I helped.
 
 [00:41:48] Art Bell:  
 Oh, oh, I remember. Yes, sir. Thank you very much. Thank you very much, and thank you for calling.
@@ -1100,7 +1100,7 @@ Well, because he always changes his. I mean, nobody's ever going to collect that
 Well, moving the goalposts.
 
 [00:58:10] Sean David Morton:  
-Yeah, he moves the goalposts. He moves the line. He changes the experiment. He has total control over whatever's in whatever safety is. It's impossible.
+Yeah, he moves the goalposts. He moves the line. He changes the experiment. He has total control over whatever's in whatever safe he is- It's impossible.
 
 [00:58:18] Art Bell:  
 Would you like to challenge him? I mean, I give you that opportunity right now. The word will get back to Randi. You want to challenge him?
@@ -1118,7 +1118,13 @@ Well, sure, you know, I'll take him on. I, you know, I'm good enough at this tha
 You want his million.
 
 [00:58:38] Sean David Morton:  
-Yeah. I mean, he'll never get it, and he'll put you through a bunch of hoops. But you know, as I said, he just he keeps changing the experiment. I know. The idea behind this is is to see whatever he's he has in his safe, and
+Yeah. I mean, he'll never get it, and he'll put you through a bunch of hoops. But you know, as I said, he just he keeps changing the experiment, but-
+
+[00:58:44] Art Bell:  
+I know.
+
+[00:58:44] Sean David Morton:  
+The idea behind this is is to see whatever he's he has in his safe, and
 
 [00:58:49] Art Bell:  
 I'd be glad to moderate once again. I make that offer.
@@ -2063,7 +2069,13 @@ Yes.
 And to we Native Americans, that's a sign of a coming war and b this fault line again becoming active because of the different things.
 
 [02:26:51] Sean David Morton:  
-Yeah, you're absolutely right. Yeah, I think that the biggest places to watch. I'm just looking at the map right now as you just watch, you know, as to watch is to watch earthquake activity in Tennessee, Nashville, all the way up into Ohio, Indiana. You know, I was on TV last September talking about my seeing a big activation of earthquakes in the Kentucky, Ohio, Indiana, all the way over the Illinois area. I mean, this whole center part. The biggest thing right now, there's two. Not to get off your question, the two biggest thing that I want people to pay attention to is that between now and the two biggest headlines you're going to see as far as earth changes are going to be very substantial earthquakes in the east. We're talking about Maine, New York, and Pennsylvania, and these are big quakes. These are going to be. We're looking at between three to six months, so between now and the spring of next year, I'm taking up a huge amount of earthquake activity in oh geez, in upstate New York. I mean, just I don't know what it is about New York; it just keeps getting pounded over and over and over. Sorry?
+Yeah, you're absolutely right. Yeah, I think that the biggest places to watch. I'm just looking at the map right now as you just watch, you know, as to watch is to watch earthquake activity in Tennessee, Nashville, all the way up into Ohio, Indiana. You know, I was on TV last September talking about my seeing a big activation of earthquakes in the Kentucky, Ohio, Indiana, all the way over the Illinois area. I mean, this whole center part. The biggest thing right now, there's two. Not to get off your question, the two biggest thing that I want people to pay attention to is that between now and the two biggest headlines you're going to see as far as earth changes are going to be very substantial earthquakes in the east. We're talking about Maine, New York, and Pennsylvania, and these are big quakes. These are going to be. We're looking at between three to six months, so between now and the spring of next year, I'm taking up a huge amount of earthquake activity in oh geez, in upstate New York. I mean, just I don't know what it is about New York; it just keeps getting pounded over and over and over.
+
+[02:27:57] Caller 14:  
+It's Hillary.
+
+[02:27:58] Sean David Morton:  
+Sorry?
 
 [02:27:59] Caller 14:  
 It's Hillary.

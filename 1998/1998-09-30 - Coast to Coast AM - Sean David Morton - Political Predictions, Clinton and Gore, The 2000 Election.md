@@ -1303,10 +1303,22 @@ And they listened to your show in the car.
 And that's how I found you?
 
 [01:54:04] Sean David Morton:  
-Yeah, and he hands the license back to me. He says, "I don't know where you're going to go, but you know, you better get home because Art Bell's looking for you on the radio. And if you're that guy," he says, "we like listening to you on the radio and get out of here." So you saved me from a ticket. I wanted to say thank you.
+Yeah, and he hands the license back to me. He says, "I don't know where you're going to go, but you know, you better get home because Art Bell's looking for you on the radio. And if you're that guy," he says, "we like listening to you on the radio and-
 
-[01:54:17] Art Bell:  
-No, so he didn't give you a ticket?
+[01:54:14] Art Bell:  
+Oh.
+
+[01:54:14] Sean David Morton:  
+Get out of here." So you saved me from a ticket.
+
+[01:54:15] Art Bell:  
+And so he-
+
+[01:54:16] Sean David Morton:  
+I wanted to say thank you.
+
+[01:54:16] Art Bell:  
+He did- No, so he didn't give you a ticket?
 
 [01:54:19] Sean David Morton:  
 No, he didn't give me a ticket. He handed me back the license, said, "We like listening to your show."
@@ -2156,7 +2168,7 @@ Hi. Good morning, Art. I enjoyed your-
 You're going to have to speak up, ma'am.
 
 [04:17:39] Caller 11 (Betty):  
-I'm sorry. I enjoyed your little excerpt this morning on the Today Show.
+I'm sorry. Said I enjoyed your little excerpt this morning on the Today Show.
 
 [04:17:43] Art Bell:  
 Oh, thank you.
@@ -2168,7 +2180,7 @@ My name is Betty, and I am from Reno.
 Okay.
 
 [04:17:47] Caller 11 (Betty):  
-And my question for Sean is, he briefly touched upon the earth changes thing that's going to be happening, like from Mexico to Houston in that area, hurricane or whatever, some phenomena, and-
+And my question for Sean is, he briefly touched upon the earth changes thing that's going to be happening, like from Mexico to Houston in that area, hurricane or whatever, some phenomena, and I-
 
 [04:18:05] Sean David Morton:  
 The hurricane that goes like counterclockwise that goes up to Mexico.
@@ -2275,11 +2287,11 @@ Okay.
 [04:22:10] Caller 13:  
 I didn't want to tell too many people, but I've remote viewed Slave Lake. You'll have to get a map out and look at that, Art, where Slave Lake is.
 
-[04:22:19] Art Bell:  
-All right.
+[04:22:19] Sean David Morton:  
+Okay.
 
 [04:22:19] Caller 13:  
-The elevation is about 4,700 feet.
+All right? The elevation is about 4,700 feet.
 
 [04:22:23] Sean David Morton:  
 You mean in Alberta?
@@ -2288,13 +2300,19 @@ You mean in Alberta?
 Yes.
 
 [04:22:24] Sean David Morton:  
-Okay.
+Okay. No, I-
 
-[04:22:24] Caller 13:  
+[04:22:25] Caller 13:  
 And I'm wondering about that.
 
 [04:22:26] Sean David Morton:  
-All of Western Canada. All of Western Canada is going to be fine. As a matter of fact, the whole western area of Canada actually gets warmer as the central part of the United States actually gets colder during the winter times. And as I said, the western I believe politically that the western part of Canada eventually, when the major collapse of the Canadian economy occurs, is going to become well economically and politically a portion of what's called the North American Union or a state of the United States or what's called the-
+All of Western Canada. All of Western Canada is going to be fine.
+
+[04:22:28] Caller 13:  
+Okay.
+
+[04:22:28] Sean David Morton:  
+As a matter of fact, the whole western area of Canada actually gets warmer as the central part of the United States actually gets colder during the winter times. And as I said, the western I believe politically that the western part of Canada eventually, when the major collapse of the Canadian economy occurs, is going to become well economically and politically a portion of what's called the North American Union or a state of the United States or what's called the-
 
 [04:23:01] Caller 13:  
 When will that happen, though? What year? Is this after 2000 or before?
@@ -2807,6 +2825,9 @@ Thank you.
 
 [04:53:40] Caller 18 (Anthony):  
 I have a question. I was wondering. I don't know if you've ever had a chance to see this or desired to see it. Is it possible that the Dalai Lama will ever be able to return home?
+
+[04:53:51] Art Bell:  
+Hmm.
 
 [04:53:53] Sean David Morton:  
 To tell you the truth, I don't know. And the real problem is to tell you the long term that the nefarious red Chinese thinking- they've kidnapped the Panchen Lama, who is a little boy, who is the Panchen Lama. You have the Dalai Lama and the Panchen Lama. The Panchen Lama is the Moon Lama, whereas the Dalai Lama is the Sun Lama. And how the progression of the Dalai Lama, who is the leader, the secular and spiritual leader of Tibet, is chosen, is that the Panchen Lama has to choose the spiritual candidate, or is the one who recognizes the spiritual energy in who is ever going to succeed the Dalai Lama. The red Chinese kidnapped the real Panchen Lama, this poor little boy who's nine years old, possibly killed him, and then have replaced him with their version of the Panchen Lama, so that when this Dalai Lama dies, the red Chinese will be able to control the succession of who will eventually become the Dalai Lama. That's how far in the future that they're thinking for their conquest of Tibet, along with allowing the Red Chinese to go into Tibet to have as many wives they want, have as many kids as they want. So within 20 years, they are breeding the Tibetans out of existence. So years from now, we'll say, "Well, give Tibet back to Tibetans," and the Chinese will say, "Well, what Tibetans? It's all Chinese now." It just gives you an idea of the long-term range upon which the Red Chinese think and why they're so dangerous. Because all the plans that they're laying today are for a war that's going to take place against the United States about 15 or 20 years from now.

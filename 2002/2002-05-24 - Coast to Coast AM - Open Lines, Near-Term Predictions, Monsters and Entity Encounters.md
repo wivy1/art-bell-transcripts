@@ -1183,13 +1183,19 @@ Well, if I find something new or something, I'll fax you or email you.
 All right, please keep us informed. A call from Kokomo, where this hum is going on. It's pretty weird, and it's to the point where people are moving away, and so you know when that begins to occur, obviously you get the attention of politicians who want to know what the hell's going on. It just, you know, I take his idea, but it just doesn't seem geologically sound to imagine something would resonate through a building, then down into the earth and be radiated that far. You never know, stranger things. West of the Rockies, you're on the air. Good morning.
 
 [01:15:29] Caller 12:  
-Oh, hi, Art. Hi. Wow, wow, it's great to talk to you. It's been years.
+Oh, hi, Art.
+
+[01:15:30] Art Bell:  
+Hi.
+
+[01:15:30] Caller 12:  
+Wow, wow, it's great to talk to you. It's been years.
 
 [01:15:33] Art Bell:  
 Oh, years, huh?
 
 [01:15:34] Caller 12:  
-I've been trying to get through for years.
+I've been trying to get through for-
 
 [01:15:35] Art Bell:  
 That's too long between calls.
@@ -1528,10 +1534,16 @@ What earthquake are you referring to?
 The last one last week, Southern California, five point something.
 
 [01:34:14] Art Bell:  
-Oh, I don't know. I forget. I don't know that I even knew which fault line it was. Okay.
+Oh, I don't know. I forget. I don't know that I even knew-
+
+[01:34:17] Caller 14:  
+Oh.
+
+[01:34:17] Art Bell:  
+Which fault line it was, so I-
 
 [01:34:19] Caller 14:  
-Okay. Well, I believe this one's going to be north to south, and it's going to be a little higher than that.
+Okay, okay. Well, I believe this one's going to be north to south, and it's going to be a little higher than that.
 
 [01:34:24] Art Bell:  
 Uh-huh.
@@ -1543,7 +1555,13 @@ Yeah.
 All right. So a prediction, perhaps for as early as tomorrow, but very quickly for a California earthquake, well, or a earthquake.
 
 [01:34:33] Caller 14:  
-And earthquake, yes, and yeah, it's going to be.
+And earthquake, yes, and then-
+
+[01:34:35] Art Bell:  
+Okay.
+
+[01:34:35] Caller 14:  
+Yeah, it's going to be-
 
 [01:34:36] Art Bell:  
 All right. Can I ask you how this came to you?
@@ -2005,10 +2023,10 @@ Oh, absolutely.
 All right.
 
 [01:56:09] Caller 18:  
-So what happened was
+So what happened was that he look-
 
 [01:56:10] Art Bell:  
-Please describe as best you can for us what you saw.
+Describe, please describe as best you can for us what you saw.
 
 [01:56:14] Caller 18:  
 Okay, the cloak had every color of the leaves that surrounded it in the most brilliant gold colors. The black was not a black, which is like of the color strobe. It was an infinite color of black. By the way.
@@ -2119,10 +2137,16 @@ She was beautiful, and you know what? I don't know what happened. We had a lapse
 Well, you had an experience, didn't you? And it may take hypnotic regression to find out what happened. But boy, oh boy! After what you've told me, I think I'd want to know.
 
 [02:00:43] Caller 18:  
-Well, you know, I ran into an Indian gal not too long after that, and she had said that, and she was from that area, and their Indian cultures have been there for thousands of years, and she was like the only person that I did tell because I said, "Can you tell me what this might have been that I had seen?" She was a maid at one of the resorts up there, and never saw her before, never saw her after, and she said, "Well, what you've described, you know, they talk about nakivas and stuff, and generally the only people that see those are the shamans, and they haven't seen them for generations and for thousands of years, they have not been around, but they call them the keepers of if they're like a guard that stands guard between dimensional levels. Don't exactly recall the.
+Well, you know, I ran into an Indian gal not too long after that, and she had said that, and she was from that area, and their Indian cultures have been there for thousands of years, and she was like the only person that I did tell because I said, "Can you tell me what this might have been that I had seen?" She was a maid at one of the resorts up there, and never saw her before, never saw her after, and she said, "Well, what you've described, you know, they talk about nakivas and stuff, and generally the only people that see those are the shamans, and they haven't seen them for generations and for thousands of years, they have not been around, but they call them the keepers of if they're like a guard that stands guard between dimensional levels.
+
+[02:01:34] Art Bell:  
+Huh.
+
+[02:01:35] Caller 18:  
+Don't exactly recall the way she said it.
 
 [02:01:36] Art Bell:  
-Yeah, the way it's going right now with dimensions, we need guards because all hell-
+You know, the way it's going right now with dimensions, we need guards because all hell-
 
 [02:01:40] Caller 18:  
 Yes, sir.

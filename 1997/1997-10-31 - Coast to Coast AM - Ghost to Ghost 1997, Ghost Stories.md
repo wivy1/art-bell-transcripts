@@ -1177,7 +1177,13 @@ And I, you know, got my nest made and I'm laying there, you know, just going off
 And it's still going on. Let me guess.
 
 [01:49:15] Caller 12:  
-Yeah, our daughter was laying on the bed and laying on the floor. They had she had an overnight friend come over. My wife was sitting there on the computer playing on the computer, and she kept hearing my daughter say, "We can leave my foot alone." Ha ha! And she thought this.
+Yeah, our daughter was laying on the bed and laying on the floor. They had she had an overnight friend come over. My wife was sitting there on the computer playing on the computer, and she kept hearing my daughter say, "We can leave my foot alone."
+
+[01:49:28] Art Bell:  
+Ha ha!
+
+[01:49:29] Caller 12:  
+And she thought this young lady-
 
 [01:49:30] Art Bell:  
 You've got a ghost with a foot fetish.

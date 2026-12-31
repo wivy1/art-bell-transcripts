@@ -1831,16 +1831,28 @@ Ruined forever from meat or how? You know, I've. How did that happen for you any
 Well, I read a book called Diet for a Small Planet by Frances Moore Lappé, and she's the one who makes the argument based on environmental grounds. She says, "Look, you put 20 calories into an animal, you get one calorie out. It's vastly inefficient."
 
 [01:45:23] Art Bell:  
-Fine, that's inefficient. A lot of things are inefficient. Doesn't make them bad.
+So fine, it's inefficient. A lot of things are inefficient. Doesn't make them bad.
 
 [01:45:26] Bruce Friedrich:  
-Animals raised for food, they produce 230 times as much excrement as the entire human population. They don't have waste treatment systems. We feed, as I said earlier, more than 80% of our crops. We feed the animals. If you certify that your crops are going to be fed to animals, you can dump pesticides and herbicides onto them that you couldn't dump onto them if you were going to be feeding those crops to human beings.
+Animals raised for food, they produce 230 times as much excrement as the entire human population. They don't have waste treatment systems. We feed, as I said earlier, more than 80% of our crops we feed to animals. If you certify that your crops are going to be fed to animals, you can dump pesticides and herbicides onto them that you couldn't dump onto them if you were going to be feeding those crops to human beings.
 
 [01:45:47] Art Bell:  
 Yeah, that seems stupid.
 
 [01:45:48] Bruce Friedrich:  
-And that again, that pollutes our groundwater. It erodes our topsoil. Environmentally, raising animals for food is the worst thing we do in this society.
+And that again, that pollutes our groundwater. It erodes our topsoil.
+
+[01:45:52] Art Bell:  
+Right.
+
+[01:45:52] Bruce Friedrich:  
+Environmentally,
+
+[01:45:53] Art Bell:  
+Right.
+
+[01:45:53] Bruce Friedrich:  
+raising animals for food is the worst thing we do in this society.
 
 [01:45:55] Art Bell:  
 Well, actually, the way we do it, I agree with you. In North Carolina, they've got a real problem with pigs and all the runoff into the ocean and the terrible things that's producing in the estuaries and all the rest of it.
@@ -2155,7 +2167,7 @@ Okay, I'm for that.
 It is such a violent reality for this animal that we really have few disagreements with the Humane Society of the United States, a wonderful organization that works on animal welfare.
 
 [02:05:41] Art Bell:  
-For example, I really abhor the use of animals for commercial experimentation involving the in some new makeup or whatever in God's name they're doing, but on the other hand, if they're able to experiment on animals and come up with a spinal cord a cure for people who've severed their spinal cords, then that is proper stewardship.
+For example, I really abhor the use of animals for commercial experimentation involving the in some new makeup or whatever in God's name they're doing, but on the other hand, if they're able to experiment on animals and come up with a spinal cord a cure for people who've severed their spinal cords, then that is proper stewardship, Bruce.
 
 [02:06:06] Bruce Friedrich:  
 But it's a false equation, Art. We spend more than 99% of our research money we spend on trying to find cures for things when, according to our own Surgeon General, 90% of this disease is lifestyle related. We need to spend more money on prevention. It's also the case that animal research costs both human and animal lives every year. I mean, look at protease inhibitors for AIDS. They were shelved for six years because of faulty animal experimentation, and a lot of people died very miserable AIDS deaths as a result. The polio vaccine shelved for 10 years because of faulty experimentation on animals. Tobacco research, for goodness' sake, tobacco still doesn't cause lung cancer in dogs and chickens, and consequently, the tobacco company executives get up and say the evidence is inconclusive. The list goes on and on and on. And I can tell you, based on having worked in a shelter for homeless families for more than six years, that people have very long waiting lists and get bumped off of drug treatment programs and rehabilitation programs very quickly for the minorest of violations. And in the meantime, we're spending hundreds of millions of dollars to study the effects of cocaine and alcohol and tobacco on animals. We know the effects on human beings. Why on earth are we doing this nonsense?

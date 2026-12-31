@@ -3484,13 +3484,19 @@ Boy, that is freaky.
 And I'm having the same like I've had it at least 20 times. This dream -
 
 [02:20:18] Art Bell:  
-I think that is significant, and I'm.
+I think that is significant, and I'm -
 
 [02:20:23] Caller 63 (Dan):  
-It's very great. It goes along, and I recognize the area, but I can't tell you where it is.
+It's very strange.
+
+[02:20:23] Art Bell:  
+I think it goes along with -
+
+[02:20:24] Caller 63 (Dan):  
+And I recognize the area, but I can't tell you where it is. You know what I mean?
 
 [02:20:28] Art Bell:  
-You know, it goes along with what we've been hearing tonight. I, that's chilling. I think that's chilling. A repetitive dream, 20 times or more. A man with a chainsaw cutting down trees to prevent the public from getting to him. Perhaps blocking a town or an area in Canada because of something as serious as the bird flu. That's a definite trend tonight. First-time caller line, you're on the air.
+And it goes along with what we've been hearing tonight. I, that's chilling. I think that's chilling. A repetitive dream, 20 times or more. A man with a chainsaw cutting down trees to prevent the public from getting to him. Perhaps blocking a town or an area in Canada because of something as serious as the bird flu. That's a definite trend tonight. First-time caller line, you're on the air.
 
 [02:20:57] Caller 64 (Rich):  
 Hi.
@@ -3559,7 +3565,7 @@ This is good. This could. This could be, or I could segue into something to do w
 Come on now, we need an honest to goodness thought out prediction.
 
 [02:24:00] Caller 65:  
-Okay, here is what it is. We're going to be hearing that BSE is in our milk supply or suspected to be. That would be what is it, bovine spongiform?
+Okay, here is what it is. We're going to be hearing that BSE is in our milk supply or suspected to be. That would be what is it, bovine spongiform encephalopathy?
 
 [02:24:11] Art Bell:  
 Mad cow.
@@ -3568,7 +3574,7 @@ Mad cow.
 Yeah, he said that. I can't believe it.
 
 [02:24:13] Art Bell:  
-Mad cow.
+That's right. Mad cow.
 
 [02:24:14] Caller 65:  
 Happy New Year. Yes, right. And the reason I suspect this is because I have too much time on my hands, and I call these 800 numbers on my milk carton, and I say, "Okay, it's organic, and these cows never met a pesticide, and blah blah blah." And but where do they roam? Where do they? What is they? You know, where's their pasture? You know,

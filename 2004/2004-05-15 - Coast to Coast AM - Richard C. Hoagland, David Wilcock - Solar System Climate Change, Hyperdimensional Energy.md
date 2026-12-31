@@ -521,10 +521,10 @@ Yes.
 This is Gene's last editorial, which is so incredibly prescient. It's almost like he knew he wasn't going to be with us.
 
 [00:50:11] Art Bell:  
-Read.
+Read it.
 
 [00:50:11] Richard C. Hoagland:  
-I'm sitting here holding it in my lap, reading it again.
+And I'm sitting here holding it in my lap, reading it again.
 
 [00:50:14] Art Bell:  
 Go ahead and read it.
@@ -866,7 +866,16 @@ Yes.
 Jupiter.
 
 [01:18:09] David Wilcock:  
-Oh man, Jupiter is just incredible. There is this donut-shaped cloud of energy that goes around in the orbit of the moon Io, which is the closest moon to Jupiter. This cloud didn't even show up at all as of 1974. As of 1979, there's this donut luminous cloud showing up around Jupiter, and then between 1979 to 1995, the cloud becomes 200% brighter and denser. At the same time, the moon Io becomes 1,000% higher in its ionosphere, which is where the charged energy goes. It was originally measured in 1973 at between 30 and 60 miles. In 1996, it was at 555 miles. That was from Dr. Louis Frank from NASA. The surface of Io is actually three times hotter than the surface of Mercury. Okay, now Mercury is right next to the Sun, but here's Io hanging out around Jupiter, three times hotter than the surface of Mercury, and it increased in its temperature by over 200% between 1979 and 1998. That's not counting the volcanoes, right?
+Oh man, Jupiter is just incredible. There is this donut-shaped cloud of energy that goes around in the orbit of the moon Io, which is the closest moon to Jupiter. This cloud didn't even show up at all as of 1974. As of 1979, there's this donut luminous cloud showing up around Jupiter, and then between 1979 to 1995, the cloud becomes 200% brighter and denser. At the same time, the moon Io becomes 1,000% higher in its ionosphere, which is where the charged energy goes. It was originally measured in 1973 at between 30 and 60 miles. In 1996, it was at 555 miles. That was from Dr. Louis Frank from NASA. The surface of Io is actually three times hotter than the surface of Mercury. Okay, now Mercury is right next to the Sun, but here's Io hanging out around Jupiter, three times hotter than the surface of Mercury, and it increased in its temperature by over 200% between 1979 and 1998. And then-
+
+[01:19:27] Richard C. Hoagland:  
+That's not counting the volcanoes.
+
+[01:19:29] Art Bell:  
+Boy.
+
+[01:19:29] David Wilcock:  
+Right.
 
 [01:19:30] Art Bell:  
 Boy, oh, boy! Are you beginning to see a commonality here, folks?
@@ -1076,7 +1085,13 @@ And he's been there for 20 years, trying to figure out this incredible super sci
 Right?
 
 [01:31:32] Richard C. Hoagland:  
-And they've now figured out that the reason they vanished is because they created this incredible technology that could materialize out of nothing, just consciousness,
+And they've now figured out that the reason they vanished is because they created this incredible technology that could materialize out of nothing,
+
+[01:31:43] Art Bell:  
+Mm-hmm.
+
+[01:31:43] Richard C. Hoagland:  
+Just consciousness,
 
 [01:31:44] Art Bell:  
 Thought.
@@ -1529,13 +1544,19 @@ Well, maybe and maybe not. What if most of these pyramids were built after somet
 That's a viable idea.
 
 [02:04:28] Art Bell:  
-Possibility.
+Possibility, I suppose.
 
 [02:04:29] Richard C. Hoagland:  
 Very viable idea.
 
 [02:04:30] David Wilcock:  
-Yeah. Now, see, they learned about it too late, whereas we know about it now.
+Yeah.
+
+[02:04:30] Richard C. Hoagland:  
+Now-
+
+[02:04:30] David Wilcock:  
+See, they learned about it too late, whereas we know about it now.
 
 [02:04:34] Richard C. Hoagland:  
 Or they were prevented by all the nonsense and chicanery that's going on now, and where you keep killing people off to try to introduce the way physics really works. Remember, 100 years ago, if we were having this conversation tonight, Art, we wouldn't be having the same conversation. We would be surrounded by this technology, this physics, this knowledge, and it would be ample time to do major, huge, important things to even out the music so the planet does not flip.
@@ -1964,10 +1985,10 @@ Yes, of course.
 William Reich was the was one. He was a medical doctor, and he got into something called orgone energy, which was never really understood. He tried to get Einstein to take it seriously, and there was some conversation there. And Einstein did not really duplicate a key experiment, and so ultimately passed. But the fact is that the people that Gene has worked with in the lab that he set up has done stunning confirmation of almost everything that William Reich wrote about. And you know what happened to Reich in the 1940s? They ultimately arrested him, locked him in prison, and killed him.
 
 [02:28:36] Art Bell:  
-And of course, Tesla. Tesla has to go-
+And of course, Tesla. Tesla has to-
 
 [02:28:39] Richard C. Hoagland:  
-Back to Tesla.
+There we go back to Tesla.
 
 [02:28:40] Art Bell:  
 Tesla has to mix into all of this.

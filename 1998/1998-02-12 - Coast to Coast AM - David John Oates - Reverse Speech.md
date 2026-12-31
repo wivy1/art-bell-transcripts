@@ -194,10 +194,10 @@ Okay.
 And for those who missed it says, "What's that?"
 
 [00:16:54] Art Bell:  
-Yeah, what's that? Give it to me at regular speed again. Okay.
+Yeah, what's that? Give it to me at regular speed again.
 
-[00:17:01] David John Oates:  
-And listen, let me do something interesting just to illustrate a point here. I'm going to run it forwards and backwards, and I want you to notice the forward. She says, "Uga," a definite G, but when you reverse it, where's a G gone? When you're looking into a, see, lot of people will sometimes they will try to analyze the letters and the words phonetically and try to reverse that.
+[00:16:58] David John Oates:  
+Okay. And listen, let me do something interesting just to illustrate a point here. I'm going to run it forwards and backwards, and I want you to notice the forward. She says, "Uga," a definite G, but when you reverse it, where's a G gone? When you're looking into a, see, lot of people will sometimes they will try to analyze the letters and the words phonetically and try to reverse that.
 
 [00:17:21] Art Bell:  
 Right.
@@ -329,10 +329,16 @@ If he were to be asked today, Mrs. Clinton, do you think he would admit that he 
 No, absolutely not. And he shouldn't, you know. We've been married for 22 years, Matt, and I have learned a long time ago that the only people who count in any marriage are the two that are in it.
 
 [00:24:09] David John Oates:  
-Now she sounds quite confident forward, but in the reversal, you can actually hear some emotional pain there. Backwards, she says, "I am so used," and you can hear the pain in her voice. I am so used.
+Now she sounds quite confident forward, but in the reversal, you can actually hear some emotional pain there. Backwards, she says, "I am so used," and you can hear the pain in her voice.
+
+[00:24:19] Hillary Clinton (recording):  
+I am so used.
 
 [00:24:21] Art Bell:  
-Wow. I am so used.
+Wow.
+
+[00:24:21] Hillary Clinton (recording):  
+I am so used. I am so used.
 
 [00:24:24] David John Oates:  
 Okay.
@@ -341,10 +347,13 @@ Okay.
 I am so- Boy, you sure can.
 
 [00:24:27] David John Oates:  
-Yeah. Do you want here? Let's run that one one more time. I am so used.
+Yeah. Do you want- Here, let's run that one more time.
 
-[00:24:33] Art Bell:  
-I am so used. I am so used. God, you can hear that so clearly.
+[00:24:31] Hillary Clinton (recording):  
+I am so used. I am so used. I am so used.
+
+[00:24:35] Art Bell:  
+God, you can hear that so clearly.
 
 [00:24:37] David John Oates:  
 Yeah, I know. My heart wrenched out when I heard that one. I've been a lot of people asking to play Hillary to present the other side of the story. So there we go.
@@ -497,12 +506,18 @@ Yes, I do.
 Our president speaks in that sort of language in reverse.
 
 [00:30:04] David John Oates:  
-Horrifying, isn't it? That here he is. This is about a minute before his official, emphatic denial, where he was pounding the podium. You know, I did not do this. And interestingly enough, on that actual section, even though it was highly emotional, I found no reversals that I could quote. There is one up on my site, but I wouldn't want to play it on the air. Incidentally, my site address for those who want to go there, all these reversals are up there. Is `www.reversespeech.com`,
+Horrifying, isn't it? That here he is. This is about a minute before his official, emphatic denial, where he was pounding the podium. You know, I did not do this. And interestingly enough, on that actual section, even though it was highly emotional, I found no reversals that I could quote. There is one up on my site, but I wouldn't want to play it on the air. Incidentally, my site address for those who want to go there, all these reversals are up there. Is `www.reversespeech.com`. That's-
 
-[00:30:34] Art Bell:  
-Which also is available through my website as a link right now. Right, as it always is.
+[00:30:38] Art Bell:  
+Which also is available through my website as a link right now.
 
 [00:30:42] David John Oates:  
+Right, yes.
+
+[00:30:42] Art Bell:  
+As it always is.
+
+[00:30:44] David John Oates:  
 Yeah, there's a link from your site. So here we have a reversal with a very appropriate word bleeped out. This occurred a minute before his emphatic denial.
 
 [00:30:52] Bill Clinton (recording):  
@@ -1046,10 +1061,10 @@ I don't know, but it was very clear.
 Extremely clear.
 
 [00:54:27] Art Bell:  
-We'll get a lot of interpretation from the audience. Oh,
+We'll get a lot of interpretation from the audience, no doubt.
 
 [00:54:29] David John Oates:  
-I'm sure you will, and I've actually playing these deliberately just to let people call in with their own thoughts on it.
+Oh, I'm sure you will, and I've actually playing these deliberately just to let people call in with their own thoughts on it.
 
 [00:54:37] Art Bell:  
 Or better yet, to fax you directly, and your fax number is
@@ -1565,7 +1580,13 @@ It is Major Ed Dames.
 Oh really?
 
 [01:20:18] Art Bell:  
-Oh yeah. You need to call the network tomorrow. Okay. At the four-hour program we did with Major Dames this week.
+Oh yeah. You need to call the network tomorrow.
+
+[01:20:21] David John Oates:  
+Okay.
+
+[01:20:21] Art Bell:  
+Get the four-hour program we did with Major Dames this week.
 
 [01:20:25] David John Oates:  
 Okay.
@@ -2330,16 +2351,28 @@ I do. I was hoping to grab one, act—
 Yeah. Well, I have it there. I'll give it to you.
 
 [01:54:57] David John Oates:  
-And the reversal says, "Please to be your friend." Please to be my friend.
+And the reversal says, "Please to be your friend."
 
-[01:55:06] Art Bell:  
-Please to be my friend. Okay. Okay. Go take a look at the photographs of David. By the way, he does not look like he sounds.
+[01:55:02] Unknown Speaker 3 (recording):  
+Please to be my friend. Please to be my friend.
+
+[01:55:06] David John Oates:  
+Okay?
+
+[01:55:07] Art Bell:  
+Okay. Go take a look at the photographs of David. By the way, he does not look like he sounds.
 
 [01:55:13] David John Oates:  
 Oh, really?
 
 [01:55:14] Art Bell:  
-No, no, no, no. You sound like a hairless Aussie beach boy.
+No, no.
+
+[01:55:15] David John Oates:  
+Ah.
+
+[01:55:15] Art Bell:  
+No, no. You sound like a hairless Aussie beach boy.
 
 [01:55:22] David John Oates:  
 Oh, really?

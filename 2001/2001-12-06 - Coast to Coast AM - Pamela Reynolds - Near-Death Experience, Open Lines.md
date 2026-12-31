@@ -317,7 +317,13 @@ Where it's much warmer than where you are, as well.
 I know. Everywhere where it should be cold, it's warmer than it is here.
 
 [00:25:49] Caller 6 (Brandi):  
-There's usually snow up there by now on the mountains. And there's nothing.
+There's usually snow up there by now on the mountains.
+
+[00:25:52] Art Bell:  
+Mm-hmm.
+
+[00:25:52] Caller 6 (Brandi):  
+And there's nothing.
 
 [00:25:54] Art Bell:  
 Our weather is changing, huh?
@@ -1154,7 +1160,7 @@ It was in the circle of Willis, a place where my physician tells me that a very 
 Why I don't know where that is. I mean, is that towards the central part of your brain?
 
 [00:55:13] Pamela Reynolds:  
-Right in the middle of the brain.
+Mm-hmm. Right in the middle of the brain.
 
 [00:55:14] Art Bell:  
 In the middle of the brain.
@@ -1526,7 +1532,13 @@ Well, here's a strange question for you: How can they drain your blood without y
 I don't know. I really don't know, and I could be confused about.
 
 [01:09:30] Art Bell:  
-No, not necessarily, because I think you know in mortuaries. I don't want to get too morbid, but they drain the blood there without the heart pumping. So obviously there must be a way to do it. I'm not a medical expert, so there must be a way to do it. So they cool you off, and then they drain all your blood,
+No, not necessarily, because I think you know in mortuaries. I don't want to get too morbid, but they drain the blood there-
+
+[01:09:36] Pamela Reynolds:  
+Right.
+
+[01:09:37] Art Bell:  
+Without the heart pumping. So obviously there must be a way to do it. I'm not a medical expert, so there must be a way to do it. So they cool you off, and then they drain all your blood,
 
 [01:09:45] Pamela Reynolds:  
 Mm-hmm.
@@ -2942,7 +2954,13 @@ Plug, plug. All right. Where do you think she went?
 I think she went to well. You know, we say that that she went some. We don't. We call it maybe somewhere, but I don't get she went anywhere. I get that she went everywhere and nowhere into what is real reality. We call the physical universe reality, but it's the physicists say it's an illusion because you have all these atoms that are filled with space.
 
 [02:10:13] Art Bell:  
-No, no. It's listen. We'll cut it off there, but it's a very good point. In other words, we tromping around Earth doing whatever we do every day, we think of this as reality, but the sense that I got from listening to you, Pam, was that there was a much greater reality, a much heightened sense of consciousness and reality where you were than here?
+No, no. It's listen. We'll cut it off there, but it's a very good point. In other words, we tromping around Earth doing whatever we do every day, we think of this as reality, but the sense that I got from listening to you, Pam, was that there was a much greater reality, a much heightened sense of consciousness and reality-
+
+[02:10:35] Pamela Reynolds:  
+Precisely.
+
+[02:10:36] Art Bell:  
+Where you were than here?
 
 [02:10:37] Pamela Reynolds:  
 Precisely.

@@ -41,7 +41,13 @@ Hey, Art, it's interesting that you brought up the shadow people.
 Yeah.
 
 [00:22:58] Caller 1 (Trey):  
-About two or three months ago, I was sitting outside smoking on my porch, typing on BellGab as usual, and I looked across myself, across the parking lot, and saw what looked like maybe a 7 or 8 foot tall shadow of a person, just sort of like melded into the ground.
+About two or three months ago, I was sitting outside smoking on my porch, typing on BellGab as usual.
+
+[00:23:04] Art Bell:  
+Uh huh.
+
+[00:23:06] Caller 1 (Trey):  
+And I looked across myself, across the parking lot, and saw what looked like maybe a 7 or 8 foot tall shadow of a person, just sort of like melded into the ground.
 
 [00:23:16] Art Bell:  
 Yeah.
@@ -2769,16 +2775,16 @@ Yeah, so I wonder, you know, like people who see these, maybe they might want to
 I don't really want to be unfriendly, but I also don't want to be a victim.
 
 [02:33:23] Caller 30 (Dale):  
-Right, exactly. If they're pests, you know, it seems like we have a better mouse trap we could try. But if we want to be friendly with them, what kind of things might they want? Music, pretty pictures, or
+Right, exactly. If they're pests, you know, it seems like we have a better mouse trap we could try. But if we want to be friendly with them, what kind of things might they want? Music, pretty pictures, um...
 
-[02:33:37] Art Bell:  
-Whatever it is, I'd be glad to hand it over.
+[02:33:35] Art Bell:  
+Hmm. Oh, whatever it is, I'd be glad to hand it over.
 
-[02:33:39] Caller 30 (Dale):  
-That was my thought.
+[02:33:37] Caller 30 (Dale):  
+Interesting. Anyway, that was my thought.
 
 [02:33:40] Art Bell:  
-Thank you very much. As I said, whatever it is, I'd be more than happy to hand it over to not have to see them again. Thank you. Let's see. Kirkfield, Ontario, is that correct?
+All right, thank you very much. As I said, whatever it is, I'd be more than happy to hand it over to not have to see them again. Thank you. Let's see. Kirkfield, Ontario, is that correct?
 
 [02:33:54] Caller 31 (Terry):  
 That's correct, Art.

@@ -1591,16 +1591,22 @@ And let us know, you know, what they used to do to keep prisoners in line. You k
 Gotta put you on edge a little bit. So how many of you went in?
 
 [01:34:38] Brendan Cook:  
-It was all five of us.
+It was all five of us, yeah.
+
+[01:34:38] Barbara McBeath:  
+Five of us.
 
 [01:34:39] Art Bell:  
-Yeah, five. All right. When you go into a big place like a prison, for example, do you the five of you? Do you disperse? How do you do it? Are you all spread up?
+Five. All right. When you go into a big place like a prison, for example, do you the five of you? Do you disperse? How do you do it? Are you all split up?
 
-[01:34:51] Barbara McBeath:  
-Yeah, we have walkie talkies to keep in touch with each other, keep in contact with one another.
+[01:34:49] Barbara McBeath:  
+Yes. We disperse. Yeah, we have walkie talkies to keep in touch with each other, keep in contact with one another.
+
+[01:34:58] Art Bell:  
+Uh huh.
 
 [01:34:59] Brendan Cook:  
-Uh huh. I mean, in a place that's this massive and this huge, you have to do that. I mean, you can't have all five people sitting in maximum security when you've got you know a good three-fourths of the prison that's still empty that nobody's covering.
+I mean, in a place that's this massive and this huge, you have to do that. I mean, you can't have all five people sitting in maximum security when you've got you know a good three-fourths of the prison that's still empty that nobody's covering.
 
 [01:35:13] Art Bell:  
 Uh huh.

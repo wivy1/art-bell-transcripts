@@ -38,7 +38,7 @@ Okay, do you remember the field of time?
 Well, there are many, many views on that, and many still view it as kind of like a river, not one that cannot be breached in forward or reverse, but nevertheless like a river.
 
 [00:14:42] Caller 1:  
-Well, basically, though, the precept is that all points in time exist simultaneously. In other words, my birthday, September 30th, 1968, the moment of my birth still exists as we speak. If you die 100 years from your birth, that moment exists at the same time that your birth exists. It's all within a field of time.
+Well, basically, though, the precedence is that all points in time exist simultaneously. In other words, my birthday, September 30th, 1968, the moment of my birth still exists as we speak. If you die 100 years from your birth, that moment exists at the same time that your birth exists. It's all within a field of time.
 
 [00:15:16] Art Bell:  
 All right. Let's. I don't think I'm going to grasp it, but let's say let's just let's go go with what you're saying. How does that affect abortion?

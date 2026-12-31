@@ -1536,8 +1536,11 @@ You're obviously calling for one of four reasons.
 [01:12:11] Caller 15:  
 What are my reasons?
 
-[01:12:13] Caller 15:  
-Well, I might have had an ulterior motive here.
+[01:12:13] Art Bell:  
+Well?
+
+[01:12:14] Caller 15:  
+I might have had an ulterior motive here.
 
 [01:12:17] Art Bell:  
 Really?
@@ -3392,7 +3395,13 @@ You are?
 Yes, sir.
 
 [02:22:37] Art Bell:  
-And what do you shift into?
+And what do you shi-
+
+[02:22:38] Caller 62:  
+I, uh-
+
+[02:22:38] Art Bell:  
+Shift into?
 
 [02:22:42] Caller 62:  
 Dildos.

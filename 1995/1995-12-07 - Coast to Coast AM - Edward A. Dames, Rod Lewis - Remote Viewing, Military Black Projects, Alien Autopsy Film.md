@@ -1141,7 +1141,7 @@ Yes, I am.
 All right. Well, again, thank you for being up at this hour. Here's a fact, referring to you. How does this guy know he's not dabbling in the occult? He seems to think it's some kind of high tech. How does he know this? Isn't it just refined fortune telling?
 
 [01:46:46] Dr. Rod Lewis:  
-Well, as a matter of fact, we were just going to comment on that because Ed Dames or Mr. Dames, Major Dames, used the term "a cult," and he said that this scared a lot of people. And he also alluded to that he was able to train these natural psychics using very specific techniques.
+Well, as a matter of fact, we were just going to comment on that because Ed Dames or Mr. Dames, Major Dames, used the term "occult," and he said that this scared a lot of people. And he also alluded to that he was able to train these natural psychics using very specific techniques.
 
 [01:47:05] Art Bell:  
 Yes.
@@ -1846,7 +1846,7 @@ Well, unfortunately, I think most of them are probably not aware because they ar
 Yes,
 
 [02:27:18] Dr. Rod Lewis:  
-And we hear about things like the Talisman and these different phenomenon, Area 51, and I think in case of a national emergency, like a cataclysm of some type, that they're they have these underground tunnels, they have air air freight. They have ways to move most of the really important personnel and really important quote stuff to these safe areas. And I think that's what they would do.
+And we hear about things like the Taos Hum and these different phenomenon, Area 51, and I think in case of a national emergency, like a cataclysm of some type, that they're they have these underground tunnels, they have air air freight. They have ways to move most of the really important personnel and really important quote stuff to these safe areas. And I think that's what they would do.
 
 [02:27:45] Art Bell:  
 All right. That having been said, the one person who probably ought to know certainly alluded to the fact that he knows is Major Dames. Correct?

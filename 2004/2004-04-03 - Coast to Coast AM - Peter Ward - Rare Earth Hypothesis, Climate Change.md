@@ -735,10 +735,16 @@ It wouldn't seem so. I mean, we're the grain belt now, and the grain is shipped 
 Well, it depends. Again,
 
 [01:16:08] Art Bell:  
-Or no, they could go south. Actually, they could go south. They could go south,
+Or no, they could go south, actually.
+
+[01:16:09] Peter Ward:  
+They could go south.
+
+[01:16:10] Art Bell:  
+Yeah, they could go south.
 
 [01:16:11] Peter Ward:  
-Especially again. The funny thing about global warming is global warming could make Europe colder.
+Especially if, again, you're - the funny thing about global warming is global warming could make Europe colder.
 
 [01:16:16] Art Bell:  
 Yeah,

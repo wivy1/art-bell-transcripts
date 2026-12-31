@@ -383,10 +383,22 @@ Well, they actually have cleaned up Denver, by the way, a little bit.
 Yes, they have.
 
 [00:51:11] Art Bell:  
-It used to be awful, but yes, it's quite a bit better at the moment.
+It used to be awful, but-
+
+[00:51:12] Kevin Ryerson:  
+Yes.
+
+[00:51:12] Art Bell:  
+It's quite a bit better at the moment.
 
 [00:51:14] Kevin Ryerson:  
-They have, correct. Those, to me, those kinds of efforts, you know, that are acknowledged there, for instance, are where people are becoming psychic or emotionally sensitive, you know, to what's occurring around them. You know, we don't have to wait until these huge calamities that occur.
+They have.
+
+[00:51:15] Art Bell:  
+Incredible.
+
+[00:51:15] Kevin Ryerson:  
+And those, to me, those kinds of efforts, you know, that are acknowledged there, for instance, are where people are becoming psychic or emotionally sensitive, you know, to what's occurring around them. You know, we don't have to wait until these huge calamities that occur.
 
 [00:51:29] Art Bell:  
 However, let me add this: the tornado in Oklahoma City.
@@ -494,13 +506,7 @@ Oh my God! And I got to- If you're going to have a heart attack, that'd be it. W
 Okay.
 
 [01:05:37] Art Bell:  
-First-time caller line, you're on the air with Kevin Ryerson.
-
-[01:05:40] Caller 1 (David):  
-Hi.
-
-[01:05:41] Art Bell:  
-Hello.
+First-time caller line, you're on the air with Kevin Ryerson. Hi. Hello.
 
 [01:05:42] Caller 1 (David):  
 Hello.
@@ -510,6 +516,9 @@ Yes, hello.
 
 [01:05:43] Caller 1 (David):  
 Good evening, Mr. Ryerson and Art Bell.
+
+[01:05:44] Kevin Ryerson:  
+Yes.
 
 [01:05:45] Art Bell:  
 Yes, sir.
@@ -2008,8 +2017,8 @@ Could it be that I'm blocking myself in some way, or is there some, or am I just
 [02:22:41] Art Bell:  
 No, no, that's a very interesting question. In other words, very interesting, Kevin. In my case, I was extremely lucky, or fortunate, or karma was right, or you know, who knows what's aligned out there. But I am doing exactly what I want to be doing. For other people like this lady, her life is driving her in one direction, but it is not working.
 
-[02:23:06] Kevin Ryerson:  
-Well, I think that what it is is that it's the way the talent expresses itself. For instance, in a way, just being on the show here, there's a certain entertainment value that has to be in every program.
+[02:23:05] Kevin Ryerson:  
+Mm-hmm. Well, I think that what it is is that it's the way the talent expresses itself. For instance, in a way, just being on the show here, there's a certain entertainment value that has to be in every program.
 
 [02:23:19] Art Bell:  
 Absolutely.

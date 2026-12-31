@@ -392,7 +392,7 @@ Well, what actual time is it there now? Do you know?
 It is 4:50 on Thursday afternoon.
 
 [00:34:05] Art Bell:  
-Time.
+Time travel.
 
 [00:34:06] Caller 6 (Annie):  
 I know it's weird when we talk to our relatives stateside. We always have to look up at the clock and count ahead or backwards and figure out what time they're at. We've gotten quite a few calls from them at 3 or 4 in the morning, and they didn't realize what the time change was.
@@ -659,10 +659,10 @@ Yeah, no, Linda. You know, I really can't. If I tell you honestly, if I was in t
 And it's very clear that prions really are truly a mystery. I have been talking with researchers on the West Coast and the East Coast and in the Midwest who are trying to track for the CDC any cases that fall into the prion category. They are on the lookout for anything that might be a match to the shape of the prion in Europe that is the BSE prion shape. As far as I know, talking with medical people, the BSE protein has not shown up in humans or animals in the United States. If these sheep from Vermont in two to three years, if they turn out to have BSE, they will be the first animals in the world outside of England and Europe. And they are at this point. I think that's why they're holding the door open that it could be scrapie, and it could be some strange cross-species transfer of that chronic wasting disease, which is prion. It does affect animals in North America.
 
 [01:00:12] Art Bell:  
-Linda, I'm told that-
+Linda, I'm told this-
 
 [01:00:13] Linda Moulton Howe:  
-Spread.
+And it spread.
 
 [01:00:13] Art Bell:  
 I'm told these prions. Correct me if I'm wrong, but if you burn the carcass of an animal, burn it, you don't destroy the prions.

@@ -346,10 +346,16 @@ And I had a similar kind of experience there. Really, there was probably 100 peo
 Sure.
 
 [00:35:45] Randall L. Eaton:  
-And I was in a state of bliss just to be near an orca whale. I didn't say anything. I didn't do anything different than anybody else. But that orca broke out of his performance, swam straight across the pool, came up out of the water, held himself up out of water with his fluke, and squirted a fine spray of water over my face. The only person he squirted in the audience. Now, afterwards, the trainer came up to me. Then he went back and completed his show. And afterwards, a trainer came to me and said, "Why did he do that to you?" I mean, he knew that orca very, very well. And we started a wonderful friendship at that point. And eventually, did a lot of work with him and with Haida too. And I simply told him, I said, "You know, I had these experiences with orca whales. Somehow, he was sensitive to my awareness of him, and he responded accordingly." And I've had those kinds of experiences with other creatures. What I'm telling you here is that a lot of what we get back from the world has to do with our expectations. I've had elephants, you know, put their whether it was in Asia, in Nepal, or whether it was at the Portland Zoo, I've had elephants put their trunks over my nose and breathe with me in synchrony for five minutes while we held eye to eye contact. I call it conspiracy. It means breathing together, conspiring with elephants. But that's what it is. And why does it happen? I've seen other people walk right up, do all the same things I did, and it never happened to them. When I was in Asia helping this woman study elephant behavior, she wanted to become the Jane Goodall of elephants, and I didn't. I had no particular ambitions. I had great admiration for the elephants and great love for them, but my ego wasn't involved in that work. And when an elephant would bow to me, literally bow to me, it would get down and do what the-
+And I was in a state of bliss just to be near an orca whale. I didn't say anything. I didn't do anything different than anybody else. But that orca broke out of his performance, swam straight across the pool, came up out of the water, held himself up out of water with his fluke, and squirted a fine spray of water over my face. The only person he squirted in the audience. Now, afterwards, the trainer came up to me. Then he went back and completed his show. And afterwards, a trainer came to me and said, "Why did he do that to you?" I mean, he knew that orca very, very well. And we started a wonderful friendship at that point. And eventually, did a lot of work with him and with Haida too. And I simply told him, I said, "You know, I had these experiences with orca whales. Somehow, he was sensitive to my awareness of him, and he responded accordingly." And I've had those kinds of experiences with other creatures. What I'm telling you here is that a lot of what we get back from the world has to do with our expectations. I've had elephants, you know, put their whether it was in Asia, in Nepal, or whether it was at the Portland Zoo, I've had elephants put their trunks over my nose and breathe with me in synchrony for five minutes while we held eye to eye contact. I call it conspiracy. It means breathing together, conspiring with elephants. But that's what it is. And why does it happen? I've seen other people walk right up, do all the same things I did, and it never happened to them. When I was in Asia helping this woman study elephant behavior, she wanted to become the Jane Goodall of elephants, and I didn't. I had no particular ambitions. I had great admiration for the elephants and great love for them, but my ego wasn't involved in that work. And when an elephant would bow to me, literally bow to me, it would get down and do what the mahout called-
 
 [00:37:44] Art Bell:  
-I think you're doing very important work, Doctor. We are out of time.
+I think you're doing very important work, Doctor. We are-
+
+[00:37:47] Randall L. Eaton:  
+Yes.
+
+[00:37:48] Art Bell:  
+Out of time.
 
 [00:37:49] Randall L. Eaton:  
 Okay.
@@ -1534,7 +1540,13 @@ But you don't exactly tread straight down the constitutional ground when you tre
 Yeah, it's constitutional law.
 
 [01:42:41] Art Bell:  
-Oh, sure it is. The MIBs are really constitutional champions, aren't they?
+Oh, sure it is. The MIBs are really constitutional-
+
+[01:42:44] Caller 16:  
+And, uh-
+
+[01:42:45] Art Bell:  
+Champions, aren't they?
 
 [01:42:46] Caller 16:  
 Well, if it's not in the interest of the United States, we're not there.

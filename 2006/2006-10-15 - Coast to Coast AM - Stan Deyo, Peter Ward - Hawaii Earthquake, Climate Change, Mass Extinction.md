@@ -1130,10 +1130,16 @@ Right?
 Mm-hmm.
 
 [02:04:52] Caller 11 (Ken):  
-So, if how tall would that? How tall is the atmosphere? In other words, I guess.
+So, if- how tall would that- how tall is the atmosphere, in other words, I guess.
 
 [02:04:56] Peter Ward:  
-Oh, the atmosphere itself is really strange stuff. Great question. Most of it's really low down. I mean, that's why if you go to the highest point in Hawaii, get up there to 14,000 feet, you are at an atmospheric pressure that is significantly less. The atmosphere itself, the gas molecules extend all the way up to 50, 60, 70 miles, but most of it is in the bottom 20,000 feet or so. So we really airplanes, for instance, fly way up in areas that humans would readily die. So most of it squashed way down low, and that's something that we get a sense that the atmosphere goes up hundreds of miles. It doesn't.
+Oh, the-
+
+[02:04:56] Art Bell:  
+Oh.
+
+[02:04:56] Peter Ward:  
+The atmosphere itself is really strange stuff. Great question. Most of it's really low down. I mean, that's why if you go to the highest point in Hawaii, get up there to 14,000 feet, you are at an atmospheric pressure that is significantly less. The atmosphere itself, the gas molecules extend all the way up to 50, 60, 70 miles, but most of it is in the bottom 20,000 feet or so. So we really airplanes, for instance, fly way up in areas that humans would readily die. So most of it squashed way down low, and that's something that we get a sense that the atmosphere goes up hundreds of miles. It doesn't.
 
 [02:05:39] Caller 11 (Ken):  
 Yeah, I was always wondering how tall. Because when I took my scuba class, they always said that at sea level it's 14.7. I was wondering how tall that little square inch would have to be of air.
@@ -1397,7 +1403,7 @@ Long time ago now, buddy.
 Downtown. Yeah. You know, I've listened to a lot of things go on your shows for a lot of years, and a lot of people predicting a lot of bad things happening. And I just think this is one more person or a group of persons that are predicting things that they don't have the basic enough data to prove that there. Well, I believe there is global warming, but I don't think that all this catastrophe is in the offing for the Earth, if you ask me.
 
 [02:29:21] Art Bell:  
-Where do you think the global warming is headed? If not to a catastrophic?
+Where do you think the global warming is headed, if not to a catastrophic event?
 
 [02:29:25] Caller 20 (Dan):  
 I just think it's a natural function that the Earth is going to be able to take care of itself as it has throughout history. When in years, if you go back several hundred or several thousand years, when the Earth was basically full of volcanoes and there wasn't the modern equipment to fight forest fires, so they would just burn for months at a time, putting all these pollutants into the air. Where was global warming then, as opposed to this secular revolution of the heating and the cooling of the oceans, and if global warming is taking effect now, why are we not in an El Niño every year? And if the ice caps, the polar ice caps, are melting, and who's to say that they didn't break off chunks of ice the size of Texas 200 years ago, and we didn't have satellites that could monitor that?

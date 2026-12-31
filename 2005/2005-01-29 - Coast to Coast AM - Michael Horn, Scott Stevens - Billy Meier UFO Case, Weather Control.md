@@ -1418,16 +1418,16 @@ Is there anything in the geography of the area? An obvious question that could a
 I'm laughing.
 
 [01:42:21] Art Bell:  
-Well, I'm sorry. It's.
+Well, I'm sorry. It's the only-
 
 [01:42:23] Scott Stevens:  
-Well, no, you have.
+Well, no, you have to.
 
 [01:42:23] Art Bell:  
 What else can you ask?
 
 [01:42:24] Scott Stevens:  
-To- Yeah, because that's the explanation you would like to come to. Is that there's a geographic, a local orographic reason for this, but there is not. And we go from west of Salt Lake, which is wide open desert, and then across the Salt Lake, across the mountains that border the Bear River Valley, and into Southern Idaho, and it's fairly high terrain, and there should have been a half or greater rainfall in those mountains.
+You have to. Yeah, because that's the explanation you would like to come to. Is that there's a geographic, a local orographic reason for this, but there is not. And we go from west of Salt Lake, which is wide open desert, and then across the Salt Lake, across the mountains that border the Bear River Valley, and into Southern Idaho, and it's fairly high terrain, and there should have been a half or greater rainfall in those mountains.
 
 [01:42:50] Art Bell:  
 This picture has under it October 17th, 2004, 2215 Zulu, 4:15 p.m. local, southeast Idaho slash northern Utah. And I'm telling you, folks, this one I absolutely buy. Something happened here. Now, Scott, is this are we seeing actual weather control here, or are we seeing an artifact of weather control?
@@ -2144,7 +2144,7 @@ You know, it's a different mindset on what's capable and what is. I think if we 
 All right, wildcard line. You're on the air with Scott Stevens. Hello.
 
 [02:21:51] Caller 2:  
-Yes, great show. And Scott, I think you're on the money. I believe the weather is being manipulated. I thought it was very interesting that the series of hurricanes over Florida happened right around election time, at which time FEMA came in and offered all of this money to help rebuild, and it looked very good politically. But the point that I wanted to make was this: if the weather, in fact, is being manipulated with the scalar wave technology, which some of our guests in the past have alluded to,
+Yes, all right. Great show. And Scott, I think you're on the money. I believe the weather is being manipulated. I thought it was very interesting that the series of hurricanes over Florida happened right around election time, at which time FEMA came in and offered all of this money to help rebuild, and it looked very good politically. But the point that I wanted to make was this: if the weather, in fact, is being manipulated with the scalar wave technology, which some of Art's guests in the past have alluded to,
 
 [02:22:24] Art Bell:  
 Certainly.

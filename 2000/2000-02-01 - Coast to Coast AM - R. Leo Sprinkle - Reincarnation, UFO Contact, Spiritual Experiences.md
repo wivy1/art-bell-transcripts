@@ -659,13 +659,16 @@ Well, that's an interesting view of it.
 It may well be that calibration now would show another increase in our level of awareness.
 
 [01:11:38] Art Bell:  
-Well, that's really an interesting view of the whole Y2K thing. In other words, so much so much concentration and concern about it may have produced a favorable result.
+Well, that's really an interesting view of the whole Y2K thing. In other words, so much concentration and concern about it
+
+[01:11:46] R. Leo Sprinkle:  
+Mm-hmm.
+
+[01:11:46] Art Bell:  
+may have produced a favorable result.
 
 [01:11:50] R. Leo Sprinkle:  
-Yes.
-
-[01:11:52] R. Leo Sprinkle:  
-Wouldn't that be a kick?
+Yes. Wouldn't that be a kick?
 
 [01:11:53] Art Bell:  
 Yeah, wouldn't that be a kick? I because there were people who said there were certain absolutes that would occur, that there were embedded chips and you know and electric company stuff and certain things were inevitable and yet they didn't happen.
@@ -1148,10 +1151,7 @@ Yeah. Are you familiar with the Jungian notion of the shadow inside ourselves, t
 Yeah, but I've never seen one like this.
 
 [01:46:07] Art Bell:  
-Ah, the monster is
-
-[01:46:09] Art Bell:  
-Availed.
+Ah, the monsters of the id.
 
 [01:46:09] R. Leo Sprinkle:  
 Well, I was wondering if in your meditations you can communicate with that aspect and see if you get more knowledge about, not only your own self but about society's shadow side.
@@ -2236,14 +2236,8 @@ No, actually, I don't. It was really dusty and camels-they're smelly and they sp
 [02:34:28] Caller 21 (Stan):  
 Yeah, I know. I've rode them before.
 
-[02:34:31] Art Bell:  
-Then they don't let you down until you pay the guy.
-
-[02:34:34] Art Bell:  
-You're like 15 feet in the air, you know.
-
-[02:34:36] Caller 21 (Stan):  
-And
+[02:34:30] Art Bell:  
+Right. Then they don't let you down until you pay the guy. You're like 15 feet in the air, you know, and-
 
 [02:34:37] Caller 21 (Stan):  
 Well, yeah, that they'll step on you if they don't like you.
@@ -2258,16 +2252,40 @@ I had a question. When you went to Egypt,
 Yes.
 
 [02:34:49] Caller 21 (Stan):  
-You now, when you lay down in the sarcophagus,
+You- now, when you lay down in the-
+
+[02:34:53] Art Bell:  
+Sarcophagus.
+
+[02:34:54] Caller 21 (Stan):  
+-cophagus.
 
 [02:34:54] Art Bell:  
-Sarcophagus, yes.
+Yes.
 
 [02:34:55] Caller 21 (Stan):  
 Now, was there like any type of like sound vibrating from the whole area that you were in at that time?
 
 [02:35:02] Art Bell:  
-The sound that I made resonated resonated came from you. In a way that I had never heard before. Does that help you? In other words, I made some sounds in the sarcophagus, and they came back to me in an echoey way,
+The sound that I made
+
+[02:35:05] Caller 21 (Stan):  
+Yeah.
+
+[02:35:05] Art Bell:  
+resonated, resonated in a-
+
+[02:35:07] Caller 21 (Stan):  
+Came from you.
+
+[02:35:08] Art Bell:  
+In a way that I had never heard before.
+
+[02:35:11] Caller 21 (Stan):  
+Huh.
+
+[02:35:11] Art Bell:  
+Does that help you? In other words, I made some sounds in the sarcophagus, and they came back to me in an echoey way,
 
 [02:35:19] Caller 21 (Stan):  
 Oh.

@@ -474,7 +474,13 @@ Well, when we talk about oceanic thunderstorms, and this is anywhere in the worl
 Right?
 
 [00:46:34] David Pares:  
-It's that you have light, variable winds aloft, and you have tremendous amounts of heated water beneath of it. So you've got tremendous amounts of water vapor that then stimulate these unstable conditions. And if you're in the Bermuda Triangle, which I've flown in there several times, it's hazier than all get out. I mean, you can hardly see the hand in front of your face. Now I'm exaggerating there, but in the case of like when we were flying down there, we were doing some TV shows. We had two aircraft take off within like five minutes of each other. It took us a half an hour to find each other, and they're identical aircraft with the same kinds of capabilities. It took us 20 minutes to locate each other in the sky. Then we shot the film and all this kind of stuff. But in addition to this, you see cloud structures. It gives phantom islands beneath, so that area is like very misgiving. And if you don't have a GPS, and if you're not an expert navigator, you're going to get lost. But in the case of these clouds, they will pop up very quickly because of these conditions. Now versus land-based thunderstorms, they
+It's that you have light, variable winds aloft, and you have tremendous amounts of heated water beneath of it. So you've got tremendous amounts of water vapor that then stimulate these unstable conditions. And if you're in the Bermuda Triangle, which I've flown in there several times, it's hazier than all get out. I mean, you can hardly see the hand in front of your face. Now I'm exaggerating there, but in the case of like when we were flying down there, we were doing some TV shows. We had two aircraft take off within like five minutes of each other.
+
+[00:47:07] Art Bell:  
+Right.
+
+[00:47:07] David Pares:  
+It took us a half an hour to find each other, and they're identical aircraft with the same kinds of capabilities. It took us 20 minutes to locate each other in the sky. Then we shot the film and all this kind of stuff. But in addition to this, you see cloud structures. It gives phantom islands beneath, so that area is like very misgiving. And if you don't have a GPS, and if you're not an expert navigator, you're going to get lost. But in the case of these clouds, they will pop up very quickly because of these conditions. Now versus land-based thunderstorms, they
 
 [00:47:43] Art Bell:  
 Okay. No, I get the difference. I would think then that Southeast Asia would be similar.
@@ -555,13 +561,19 @@ I mean, we could probably use a lot of other frequencies, but we have gotten the
 Got you, no problem. Part of it. Had to ask. Sorry.
 
 [00:54:05] David Pares:  
-Well, of course, of course. I and I understand that. That's why we have our websites, and that's why we have our Facebook, and we post there all the results of our experiments and what we're doing and things like that. But we don't give everything away.
+Well, of course, of course. I and I understand that. That's why we have our websites, and that's why we have our Facebook, and we post there all the results of our experiments and what we're doing and things like that.
+
+[00:54:16] Art Bell:  
+Okay.
+
+[00:54:16] David Pares:  
+But we don't give everything away.
 
 [00:54:18] Art Bell:  
 Right.
 
 [00:54:19] David Pares:  
-This is not. I mean, we are we do hold back some things that we've discovered. Okay. Anyway, so we replicated these things into the lab. We fired it up and we threw a laser between here. We had an act. We actually built our own interferometer, and what that did was give us a fringe pattern on our projection screen. We took pictures of it, and we began to notice when we had it off, the bloom would open, and when we turned it on, the bloom would close. And so we did some analysis on that, and we figured out what was the spacing characteristics there, how many nanometers that that actually turned out to be.
+Right. This is not. I mean, we are we do hold back some things that we've discovered. Okay. Anyway, so we replicated these things into the lab. We fired it up and we threw a laser between here. We had an act. We actually built our own interferometer, and what that did was give us a fringe pattern on our projection screen. We took pictures of it, and we began to notice when we had it off, the bloom would open, and when we turned it on, the bloom would close. And so we did some analysis on that, and we figured out what was the spacing characteristics there, how many nanometers that that actually turned out to be.
 
 [00:54:58] Art Bell:  
 What do you mean bloom?
@@ -867,7 +879,13 @@ Well, you know, here was a situation that I was trying to envision. How do I art
 Okay, Gary sent me a computer message here. I get them all the time through what we call the wormhole. Interestingly enough, it says it takes so much energy to lift a spacecraft. Where does that amount of energy come from, and not violate the rule that less energy in is more work energy out?
 
 [01:22:18] David Pares:  
-Well, this doesn't violate the rule in the sense that the warping of space. In essence, what we're doing is not unlike what the planet Earth does, what the Sun does. It alters the fabric of space in our solar system and throughout the universe. So it's just not this constant plane where everything exists. You actually have a compression field along the equator of the Earth and also the Sun. And if you look at from an astronomical point of view, you see all the planets aligned like a pizza pie. You know the central hub of the Sun, but that's all due. It's a very very you know slight force, but it was enough to align everything along the plane of the ecliptic. Now Pluto, being the oddball out there at 17.5 degrees off the plane of the ecliptic, could be a pick. Well, that's what the big debate has always been: is it a pickup piece of a comet, you know, bunch of ice out there, you know, and it just got into orbit? That's a possibility, but if you look throughout the universe, all the structures of solar systems are pretty much like our cookie cutter in that respect. But getting back into the actual question there, the verification of the essence of the fabric of space has been validated by the Gravity Probe B experiment. NASA conducts and you know government monies went into these things, and it shows that the frame drag around the Earth does actually exist,
+Well, this doesn't violate the rule in the sense that the warping of space. In essence, what we're doing is not unlike what the planet Earth does, what the Sun does. It alters the fabric of space in our solar system and throughout the universe. So it's just not this constant plane where everything exists. You actually have a compression field along the equator of the Earth
+
+[01:22:45] Art Bell:  
+Right.
+
+[01:22:45] David Pares:  
+And also the Sun. And if you look at from an astronomical point of view, you see all the planets aligned like a pizza pie. You know the central hub of the Sun, but that's all due. It's a very very you know slight force, but it was enough to align everything along the plane of the ecliptic. Now Pluto, being the oddball out there at 17.5 degrees off the plane of the ecliptic, could be a pick. Well, that's what the big debate has always been: is it a pickup piece of a comet, you know, bunch of ice out there, you know, and it just got into orbit? That's a possibility, but if you look throughout the universe, all the structures of solar systems are pretty much like our cookie cutter in that respect. But getting back into the actual question there, the verification of the essence of the fabric of space has been validated by the Gravity Probe B experiment. NASA conducts and you know government monies went into these things, and it shows that the frame drag around the Earth does actually exist,
 
 [01:23:51] Art Bell:  
 Sure,
@@ -876,10 +894,16 @@ Sure,
 And that the fabric of space is altered as due to mass. And so, for in our context of what we're looking at, is that we're in relative form and around the craft itself? We're just compressing the fabric of space in front of the craft, which then decompresses up and around and then pushes this thing forward.
 
 [01:24:15] Art Bell:  
-Okay, you still have something of an energy problem, right? Because you're going to be when you begin talking about something the size of, say, a flying saucer. You're going to generate have to generate a lot of continuous energy. Now,
+Okay, you still have something of an energy problem, right? Because you're going to be when you begin talking about something the size of, say, a flying saucer. You're going to generate have to generate a lot of continuous energy. Now, I don't know.
 
-[01:24:33] David Pares:  
-I don't based on weight and based on how much do you want to compress the fabric of space? Because this is an aggregate. In other words, for example, like we go 15 seconds, we go 30 seconds. The distance of linear displacement on the motors
+[01:24:34] David Pares:  
+Based on weight and based on how much do you want to compress the fabric of space?
+
+[01:24:40] Art Bell:  
+Right.
+
+[01:24:41] David Pares:  
+Because this is an aggregate. In other words, for example, like we go 15 seconds, we go 30 seconds. The distance of linear displacement on the motors
 
 [01:24:51] Art Bell:  
 That's true

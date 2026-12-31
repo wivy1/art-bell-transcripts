@@ -565,7 +565,7 @@ Okay, well let me tell them. see, my work, and we didn't really talk about this 
 
 I was tuning in using a Tibetan meditation technique to tune into the planet, and I would then get pockets of energy that would then come up from out of the earth.
 
-And at first, before I was writing the newsletter, I would write registered letters to the for most of each police department. They had an earthquake center here in Redondo Beach where I would then report what I was feeling to them, and then things would begin to occur. So I started publishing the newsletter, like specifically because I was having these visions, and I would begin writing the visions down. And I needed to publish the newsletter to be able to get the visions out there and then date them to give some validity to the things that I'm seeing.
+And at first, before I was writing the newsletter, I would write registered letters to the Hermosa Beach Police Department. They had an earthquake center here in Redondo Beach where I would then report what I was feeling to them, and then things would begin to occur. So I started publishing the newsletter, like specifically because I was having these visions, and I would begin writing the visions down. And I needed to publish the newsletter to be able to get the visions out there and then date them to give some validity to the things that I'm seeing.
 
 [00:52:21] Art Bell:  
 All right, I want to know a little bit about your background. You lived in a Tibetan monastery, and in fact, you lived in the Dalai Lama's compound, that's pretty wild stuff. How in the world did you get from that to where you are today?

@@ -137,7 +137,13 @@ I would, yes, I would start keeping those records.
 So Art, he said, the Defense Department's working 24 hours a day, around the clock, on this problem, as well as.
 
 [00:16:41] Art Bell:  
-Oh, I've got one for you, Linda. I've got one for you. With regard to the Y2K problem, the Russian Defense Ministry just announced that it will not go to work on the Y2K problem until the year 2000, and that includes all of their nuclear reactors as well. Something to think about.
+Oh, I've got one for you, Linda.
+
+[00:16:42] Linda Moulton Howe:  
+Yup.
+
+[00:16:43] Art Bell:  
+I've got one for you. With regard to the Y2K problem, the Russian Defense Ministry just announced that it will not go to work on the Y2K problem until the year 2000, and that includes all of their nuclear reactors as well. Something to think about.
 
 [00:17:02] Linda Moulton Howe:  
 Oh, and he said, Dr. Tagliaferri said he wouldn't even get in a plane between December and January of 1999 to 2000.
@@ -494,7 +500,25 @@ Beautiful, beautiful. I love that phrase. Life is nothing but one fork in the ro
 Well, that's what it is.
 
 [00:51:01] Phil Cousineau:  
-Doctor Jung, who coined this word that we keep mentioning, synchronicity, felt that they tend to occur right at crossroad moments. So you were really humming here with this. Another story from the book is just uncanny, like this. A woman writes to me that she is was a novelist several years ago, but she reached a crisis where she just couldn't write. She was completely stuck, and it's a horrible place to be. Block. It's a terrible, terrible writer's block. So she went to a writers' conference in North Carolina, and after getting the babysitter and taking time off and so on, she arrived a day early and immediately began to berate herself. Well, you can't get anything right. No matter, no wonder you can't even finish a book. And right then, right at that moment, and as Jung says, that's what this is. This is the moment when the synchronicities tend to happen when you're really vulnerable, right? She hears her name called out. Now her maiden name was Kate Bullard Adams. So here's Kate Bullard Adams at this conference hall, and she hears her maiden name shouted out. Kate Bullard. Kate Bullard has a stick stuck in her head.
+Doctor Jung, who coined this word that we keep mentioning, synchronicity, felt that they tend to occur right at crossroad moments.
+
+[00:51:09] Art Bell:  
+Mm-hmm.
+
+[00:51:10] Phil Cousineau:  
+So you were really humming here with this. Another story from the book is just uncanny, like this. A woman writes to me that she is was a novelist several years ago, but she reached a crisis where she just couldn't write. She was completely stuck, and it's a horrible place to be if -
+
+[00:51:29] Art Bell:  
+Blocks.
+
+[00:51:30] Phil Cousineau:  
+Creative. A terrible, terrible writer's block. So she went to a writers' conference in North Carolina, and after getting the babysitter and taking time off and so on, she arrived a day early and immediately began to berate herself. Well, you can't get anything right. No matter, no wonder you can't even finish a book. And right then, right at that moment, and as Jung says, that's what this is. This is the moment when the synchronicities tend to happen when you're really vulnerable, right?
+
+[00:51:56] Art Bell:  
+Mm-hmm.
+
+[00:51:57] Phil Cousineau:  
+She hears her name called out. Now her maiden name was Kate Bullard Adams. So here's Kate Bullard Adams at this conference hall, and she hears her maiden name shouted out. Kate Bullard. Kate Bullard has a stick stuck in her head.
 
 [00:52:11] Art Bell:  
 What?

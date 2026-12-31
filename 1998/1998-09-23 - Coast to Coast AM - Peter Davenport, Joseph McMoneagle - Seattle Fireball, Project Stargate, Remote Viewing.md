@@ -421,7 +421,7 @@ Oh, I think that's inevitable. That's on the horizon. I think it'll happen proba
 Yes.
 
 [00:36:52] Joseph McMoneagle:  
-One of the things we have to take into consideration is the very distinct possibility that it could be actually used by someone else on a third world nation. The situation has reached a point of criticality where, within the third world, there are probably three or four major factions that are vying for power, and a nuclear tactical nuclear weapon detonated on the borders of say Afghanistan, Iran would be paramount to starting a third world war within the third world, and I'm more afraid of that happening than I am having tactical nukes show up in continental United States.
+One of the things we have to take into consideration is the very distinct possibility that it could be actually used by someone else on a third world nation. The situation has reached a point of criticality where, within the third world, there are probably three or four major factions that are vying for power, and a nuclear tactical nuclear weapon detonated on the borders of say Afghanistan, Iran would be tantamount to starting a third world war within the third world, and I'm more afraid of that happening than I am having tactical nukes show up in continental United States.
 
 [00:37:42] Art Bell:  
 Yeah, well, as I listen to you, I'm trying to delineate between what you are conjecturing based on current events and what you may know based on what you have remote viewed. Or, can we nail that down? In other words, you have seen through remote viewing the use of a nuclear device, or am I stepping into ground here that you can't comment on?

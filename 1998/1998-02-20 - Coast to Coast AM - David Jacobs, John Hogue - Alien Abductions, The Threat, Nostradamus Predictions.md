@@ -79,7 +79,7 @@ Well, over 700, maybe 725, something like that.
 That's a lot of abduction cases. A lot of them.
 
 [00:08:47] David Jacobs:  
-Well, it's not so much that it's a lot. I spend a lot of time with each abductee, and I'm extremely careful in each session. And each session will last anywhere from one hour, which is rare, to three hours of hypnosis, and there's an hour beforehand of discussion, an hour afterwards. So the average person it stands about five hours here for each session that they come to, and so there's I'm very careful and very cautious. At least I hope I am, and so it's not it's really not a matter of quantity, although that's important because you get a sense of what's happening overall, but also there is a matter of quality as well.
+Well, it's not so much that it's a lot. I spend a lot of time with each abductee, and I'm extremely careful in each session. And each session will last anywhere from one hour, which is rare, to three hours of hypnosis, and there's an hour beforehand of discussion, an hour afterwards. So the average person spends about five hours here for each session that they come to, and so there's I'm very careful and very cautious. At least I hope I am, and so it's not it's really not a matter of quantity, although that's important because you get a sense of what's happening overall, but also there is a matter of quality as well.
 
 [00:09:30] Art Bell:  
 All right, look, in the world of non-abductees, and for the moment until I learn otherwise, I'm going to count myself in that group, particularly American non-abductees. Frankly, we are individualistic, rather greedy, mean bastards. We are a warlike people. We're about to prove it again next week. We are not easily subdued nor enslaved. We fight. We have guns, and frankly, most Americans would rather fight than switch. So when this integration occurs that you're talking about, I would think that America would be high on the list of non-cooperatives.
@@ -151,7 +151,19 @@ Yeah, right. You're right.
 They probably regard it only as the perish part.
 
 [00:16:02] David Jacobs:  
-This is a matter that, for me, in 20th century U.S. history, is as they say not the proper paradigm in which to study. It is something that they don't understand. That they almost all think is nonsense. And you see, the problem with the academic community is that when you say Doctor and Little Green Man, Mars, that sort of stuff, the first thing that goes to their mind is a rundown, like shuffling through a deck of cards of every conceivable psychological and psychiatric explanation that could cause these stories to come forward.
+This is a matter that, for me, in 20th century U.S. history, is as they say not the proper paradigm in which to study. It is something that they don't understand. That they almost all think is nonsense. And you see, the problem with the academic community is that when you say abduction, little green men,
+
+[00:16:22] Art Bell:  
+Yeah.
+
+[00:16:22] David Jacobs:  
+Mars, that sort of stuff,
+
+[00:16:23] Art Bell:  
+Yep.
+
+[00:16:24] David Jacobs:  
+The first thing that goes to their mind is a rundown, like shuffling through a deck of cards of every conceivable psychological and psychiatric explanation that could cause these stories to come forward.
 
 [00:16:34] Art Bell:  
 Of course, if Professor John Mack had not been successful in his fight, would you have been able to publish The Threat?
@@ -271,7 +283,13 @@ Oh, you did see that. Well, what are your comments?
 Well, you know, this was a staged event using actors. It was a scripted play, and it really did not relate to the abduction phenomenon as we know it. What we have here is sort of aliens who are laying siege to these poor people, and they're sort of running back and forth, running, wondering what's happening, and people are disappearing, and on and on and on. In actuality, the abduction phenomenon is a lot more subtle than this sort of clumsy business that we saw. And normally people are not engaged in long, involved conversations about what's happening to them at the time. And the reason is because the environment is controlled. People can't run. They can't grab the phone and dial 911 or go into the kitchen and get their machete out or something. They when the abduction begins, it's already too late for the people to do something. Usually,
 
 [00:28:20] Art Bell:  
-Well, here's what I really want to ask you about it. I mean, most of us have concluded, particularly with the running of the credits at the end and credits given to the actors playing Alien One and Alien Two, that this was not a real event. Right, da. But where does this kind of thing possibly fit into the larger conditioning, like the T-shirt with the alien on it and all the rest? Does it fit into that category?
+Well, here's what I really want to ask you about it. I mean, most of us have concluded, particularly with the running of the credits at the end and credits given to the actors playing Alien One and Alien Two, that this was not a real event.
+
+[00:28:36] David Jacobs:  
+Right.
+
+[00:28:37] Art Bell:  
+Duh. But where does this kind of thing possibly fit into the larger conditioning, like the T-shirt with the alien on it and all the rest? Does it fit into that category?
 
 [00:28:49] David Jacobs:  
 Well, I think it does, but you know what? You have to sort of kind of narrow down to the pursuit of the almighty dollar in these situations. UFOs get ratings. UFO people are intrigued by it. They're fascinated by it. They watch anything that has to do with it. Why?
@@ -286,7 +304,13 @@ Well, I think that number one, it's intrinsically interesting to humans the idea
 So what you're suggesting in your book, though, very strongly is that the payoff at the end may be more like a pink slip.
 
 [00:29:59] David Jacobs:  
-Well, I do think that. I think that this is a subject that we cannot just sort of float around and pardon the pun, just sort of looking at it from a la-di-da type of atmosphere attitude. I think we have to begin to look very, very seriously at exactly what is happening here. And you know, I've tried to answer a serious scientific question in this book, and pardon me for using scientific jargon when I mount this question to you. The question that I've tried to answer is, quote, "Just what the hell do you think they're here for?" End quote. Yeah, and when you look at it that way, and when you look at it very coolly. I think that this is a matter of enormous concern. We, I think that this is a matter of enormous concern. We have to take a step back and have cool heads prevail in this subject, and see just what the hell they are here for. Pardon my French.
+Well, I do think that. I think that this is a subject that we cannot just sort of float around and pardon the pun, just sort of looking at it from a la-di-da type of atmosphere attitude. I think we have to begin to look very, very seriously at exactly what is happening here. And you know, I've tried to answer a serious scientific question in this book, and pardon me for using scientific jargon when I mount this question to you. The question that I've tried to answer is, quote, "Just what the hell do you think they're here for?" End quote.
+
+[00:30:39] Art Bell:  
+Yeah.
+
+[00:30:40] David Jacobs:  
+And when you look at it that way, and when you look at it very coolly. I think that this is a matter of enormous concern. We, I think that this is a matter of enormous concern. We have to take a step back and have cool heads prevail in this subject, and see just what the hell they are here for. Pardon my French.
 
 [00:31:07] Art Bell:  
 All right. Well, let's try from this approach then. Let us for a second assume there is no secret government. There is nobody dealing with this threat in the government, the one we know and vote for, or the other one if there is one. Let's assume that none of that's going on. Then what advice do you have to everybody listening? How do we as a society start to deal with this?
@@ -298,7 +322,19 @@ Well, that's a $64,000 question.
 Well, is the $64,000 answer? It's over.
 
 [00:31:43] David Jacobs:  
-In a way, I just don't know how we can deal with it. And you might be right about that. The problem with that question, and that is the ultimate question, is not enough talent and energy and brainpower has been applied to that problem. People have not sat around systematically and tried to figure out what are the problems with getting at this, and if we can understand this, how can we stop it? And I think we're dealing with a multi-level problem here. One of the major problems is the fact that this is a clandestine kind of business going on here. Yes, it's secret, and it is an enormously successful secret program. We don't know who the vast majority, maybe 99.9%, of abductees are, and we may never know that. In fact, so stopping the phenomenon globally, and this is a global phenomenon, is going to take a Herculean effort. That I just don't know if we can do that.
+In a way, I just don't know how we can deal with it. And you might be right about that. The problem with that question, and that is the ultimate question, is not enough talent and energy and brainpower has been applied to that problem. People have not sat around systematically and tried to figure out what are the problems with getting at this, and if we can understand this, how can we stop it? And I think we're dealing with a multi-level problem here. One of the major problems is the fact that this is a clandestine kind of business going on here.
+
+[00:32:20] Art Bell:  
+Yes.
+
+[00:32:20] David Jacobs:  
+This is a- it's secret.
+
+[00:32:22] Art Bell:  
+Obviously.
+
+[00:32:22] David Jacobs:  
+And it is an enormously successful secret program. We don't know who the vast majority, maybe 99.9%, of abductees are, and we may never know that. In fact, so stopping the phenomenon globally, and this is a global phenomenon, is going to take a Herculean effort. That I just don't know if we can do that.
 
 [00:32:46] Art Bell:  
 Doctor. Though he hates it when I mention his name, I can't resist. John Lear is a good friend of mine. I interviewed John Lear as long ago as a decade, Doctor.
@@ -334,7 +370,13 @@ Hi, Art. This is Ron from Grand Junction, Colorado.
 All right, we're short on time.
 
 [00:35:13] Caller 4 (Ron):  
-Right, I just want to ask you, how can I talk to my friends and family who don't think I'm nuts, and do you have any hint when this program may be over?
+Right, I just want to ask you,
+
+[00:35:14] Art Bell:  
+So fire one-
+
+[00:35:15] Caller 4 (Ron):  
+How can I talk to my friends and family who don't think I'm nuts, and do you have any hint when this program may be over?
 
 [00:35:20] Art Bell:  
 No, that's a very, very good question. How can he talk to his friends and family about this topic reasonably?

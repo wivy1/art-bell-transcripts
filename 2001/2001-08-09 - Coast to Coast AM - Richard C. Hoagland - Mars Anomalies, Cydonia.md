@@ -3548,10 +3548,10 @@ Yup,
 You can go through the sequence. So again and again, the specifics of this model answers every. I would love to open Mars. We want to have 15 minutes, so we probably can't do it tonight. But I'll bet there isn't one question that could be posed about Mars now that this model cannot answer. That's how powerful and confident I am that we're really onto it.
 
 [02:28:53] Art Bell:  
-Well, do you think you're going to be able to get good peer review?
+Well, do you think you're going to be able to get good peer review? That's-
 
 [02:28:57] Richard C. Hoagland:  
-That's all a matter of the politics. If people out there really demand that there be honesty, and we know there are a lot of young Turks in the planetary science community who listen to your show, who look at our websites. All right, that's why we're putting this paper in PDF form so they can download it in the conventional format,
+It's all a matter of the politics. If people out there really demand that there be honesty, and we know there are a lot of young Turks in the planetary science community who listen to your show, who look at our websites. All right, that's why we're putting this paper in PDF form so they can download it in the conventional format,
 
 [02:29:15] Art Bell:  
 Sure.
@@ -3689,7 +3689,25 @@ You should have Robert Zubrin, and we should. In fact, you should have both of u
 Richard, what would a manned presence on Mars do for us?
 
 [02:33:50] Richard C. Hoagland:  
-Well, in the long term, if we're really going to allow subplanetary, if we're going to do dumb, stupid things, you know, if the climate's going to hell in a handbasket and chemtrails are a desperate effort to paper it over and keep it, you know, all us all fat and happy until it's too hot, it's our lifeboat. And I frankly think that NASA has been working on this for a long time quietly and gently, and we've published many.
+Well, in the long term, if we're really going to louse up planet Earth, if we're going to do dumb, stupid things, you know, if the climate's going to hell in a handbasket and chemtrails are a desperate effort to paper it over and keep it, you know, all-
+
+[02:34:02] Art Bell:  
+Yes.
+
+[02:34:02] Richard C. Hoagland:  
+Us all fat and happy-
+
+[02:34:03] Art Bell:  
+Yes.
+
+[02:34:03] Richard C. Hoagland:  
+Until it's too hot-
+
+[02:34:04] Art Bell:  
+Mm-hmm.
+
+[02:34:05] Richard C. Hoagland:  
+It's our lifeboat. And I frankly think that NASA has been working on this for a long time quietly and gently, and we've published many.
 
 [02:34:13] Art Bell:  
 That would imply they know, in all likelihood, or perhaps positively, or absolutely, we're going to need a lifeboat.

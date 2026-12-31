@@ -728,7 +728,19 @@ Which brings us to the interesting question of you know what is all this drug pr
 Yes, yes, yes.
 
 [01:08:26] Dennis McKenna:  
-Prohibition of consciousness, but we won't go right there right now. But is it unquestionably real? Well, here's the thing: I experience it as real. You know, so it's real in that sense. And if you think about it, everything that we experience is you know a hallucination in a certain way. Everything that we experience, you know, this is what our brains do: they construct a model of reality, and that's the reality that we live in, you know, we're in the hallucination. We're part of the movie that our brains are creating. So that's our reality. Is it real? Well, we experience it as real. Is it? Does it map onto, you know, the real world, the world that physics and everything else tells us is out there, which I call the unknowable real world? You know, and the physicists tell that the real world, as our instruments measure it, doesn't look anything like your subjective experience. But everybody is walking around with a subjective experience. That's a model that they're living in. That's a hallucination. And then when you bring drugs into the picture, I mean, basically what you're doing is changing the frequency a little bit. You're tweaking the neurochemistry just enough that you're getting different, you know, a different. You're looking at it through a different lens.
+Prohibition of consciousness, but
+
+[01:08:27] Art Bell:  
+Right.
+
+[01:08:28] Dennis McKenna:  
+We won't go right there right now. But is it unquestionably real?
+
+[01:08:32] Art Bell:  
+Real, yes.
+
+[01:08:33] Dennis McKenna:  
+Well, here's the thing: I experience it as real. You know, so it's real in that sense. And if you think about it, everything that we experience is you know a hallucination in a certain way. Everything that we experience, you know, this is what our brains do: they construct a model of reality, and that's the reality that we live in, you know, we're in the hallucination. We're part of the movie that our brains are creating. So that's our reality. Is it real? Well, we experience it as real. Is it? Does it map onto, you know, the real world, the world that physics and everything else tells us is out there, which I call the unknowable real world? You know, and the physicists tell that the real world, as our instruments measure it, doesn't look anything like your subjective experience. But everybody is walking around with a subjective experience. That's a model that they're living in. That's a hallucination. And then when you bring drugs into the picture, I mean, basically what you're doing is changing the frequency a little bit. You're tweaking the neurochemistry just enough that you're getting different, you know, a different. You're looking at it through a different lens.
 
 [01:09:56] Art Bell:  
 Well, okay, let's approach it from this direction. If a researcher like yourself came back from a trip and wrote in some peer-reviewed journal that he met aliens, they definitely were aliens or entities. He'd probably not be a credentialed researcher very much longer unless he had really good tenure.
@@ -746,7 +758,13 @@ Well, maybe crazy. This is what they were reporting. They to them, this was real
 That's right.
 
 [01:11:37] Dennis McKenna:  
-You know his grant, and finally he just being an honest scientist, you know, finally he threw up his hands and he said, "I can't make sense of this. I cannot discount it. But how do I report this to you know to a peer-reviewed journal?" I mean, he did report it, but always with the caveat that this is what people were reporting. He doesn't say it's real or not. He just says this is the observation. So that's honest science, I think.
+You know, his grant, and
+
+[01:11:38] Art Bell:  
+That's right.
+
+[01:11:39] Dennis McKenna:  
+Finally he just being an honest scientist, you know, finally he threw up his hands and he said, "I can't make sense of this. I cannot discount it. But how do I report this to you know to a peer-reviewed journal?" I mean, he did report it, but always with the caveat that this is what people were reporting. He doesn't say it's real or not. He just says this is the observation. So that's honest science, I think.
 
 [01:12:08] Art Bell:  
 Yes, doesn't this in a way describe some difference between Terence and yourself? In that you are reporting things as a scientist. Terence came back and said, "Man, here's what happens, and here's who you meet, and here's what you're going to see."
@@ -1067,7 +1085,7 @@ Oh, okay. I, it's not about the drug, but it's one of the things that we are hop
 Okay, I understand. So in other words, proof of the other side. I totally get it, and so, doctor, that's right. Whether the relief comes from French aftershave that you recognize, and therefore your mind puts together the fact that that's grandad, and I am so comforted, I feel so much better. Whether it comes from something like that, or one of these drugs that would suggest to somebody there is something else. Either way, the resulting answer is about the same, right?
 
 [01:42:25] Dennis McKenna:  
-Right, right. I mean, this is a phenomenon. This is something that she experienced, you know. So I don't discount that, and I don't. I don't say it proves that your grandfather was hanging around, or I say that it was a phenomenon. You know, the you probably heard of the UFO researcher J. Allen Hynek.
+Right, right. I mean, this is a phenomenon. This is something that she experienced, you know. So I don't discount that, and I don't. I don't say it proves that your grandfather was hanging around, or I say that it was a phenomenon. You know, the you probably heard of the UFO researcher J. Allen Hynek, right?
 
 [01:42:49] Art Bell:  
 Yes, of course.

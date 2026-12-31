@@ -74,7 +74,7 @@ That was cool.
 Support that.
 
 [00:04:10] Art Bell:  
-That was cool. And so, anyway, that was my mention in Wired and everybody. So a lot of people get it. In fact, prior to your coming on tonight, I had a call from somebody who said Wired is a very, very cool magazine. I mean, he really.
+That was cool. And so, anyway, that was my mention in Wired and everybody. So a lot of people get it. In fact, prior to your coming on tonight, I had a call from somebody who said Wired is a very, very cool magazine. I mean, he really loved it.
 
 [00:04:25] Alex Heard:  
 Well, I'm glad they like it. As you can imagine, we'll be covering Y2K a lot this year.
@@ -875,7 +875,7 @@ Right.
 Absolutely excellent. And so my folks can go down and read much more about you and your book, and even order it at `amazon.com` right through my website. Being wired is wonderful, huh?
 
 [00:45:57] Alex Heard:  
-It's fun. Tell me when the ghost picture is.
+It's fun. Tell me when the ghost picture is visible.
 
 [00:46:00] Art Bell:  
 It's there now.
@@ -1814,7 +1814,7 @@ Yeah, it's really nice. So far, you have to really enjoy it.
 All right, thank you.
 
 [01:29:52] Caller 2 (Michelle):  
-I was wondering, can I share a really short poltergeist story?
+Art, I was wondering, can I share a really short poltergeist story?
 
 [01:29:56] Art Bell:  
 Yes.
@@ -2494,11 +2494,14 @@ Oh yeah, oh yeah,
 [01:59:04] Art Bell:  
 Nearby.
 
-[01:59:04] Caller 6 (Richard):  
+[01:59:05] Alex Heard:  
+Yeah.
+
+[01:59:05] Caller 6 (Richard):  
 We was in it last night, so-
 
-[01:59:07] Alex Heard:  
-I'm sorry.
+[01:59:05] Alex Heard:  
+I've been there. I- I'm sorry.
 
 [01:59:08] Art Bell:  
 This is mid-January.
@@ -3100,6 +3103,9 @@ But anyway,
 [02:18:59] Art Bell:  
 All right. Here, hold on, ma'am. Hold on. Let me please put this on just so he can know this is what you are not supposed to step on. Now, Alex, can you hear that?
 
+[02:19:12] Caller 11 (Gina):  
+Mm-hmm.
+
 [02:19:13] Alex Heard:  
 I cannot hear it.
 
@@ -3107,7 +3113,7 @@ I cannot hear it.
 I can hear it.
 
 [02:19:16] Art Bell:  
-Oh, I see. Maybe my board-
+Oh, I see. Maybe my board op-
 
 [02:19:18] Caller 11 (Gina):  
 Very low drone.

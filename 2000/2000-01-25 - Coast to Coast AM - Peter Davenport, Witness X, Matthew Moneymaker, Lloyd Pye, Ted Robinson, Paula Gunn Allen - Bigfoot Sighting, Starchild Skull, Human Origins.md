@@ -611,7 +611,7 @@ Right?
 I talked to the first person who I believe the witness spoke to yesterday after he had had his sighting.
 
 [00:40:01] Art Bell:  
-Who was it?
+Who was that?
 
 [00:40:01] Peter Davenport:  
 He-
@@ -656,10 +656,10 @@ Absolutely.
 All right, then I will arrange to have you on separately, and I will thank Peter Davenport as always for all of this and for finding these gentlemen. Thank you, Peter.
 
 [00:42:31] Matthew Moneymaker:  
-Thank you, Art.
+Would I be able-
 
 [00:42:31] Peter Davenport:  
-It's been fun.
+Thank you, Art. It's been fun.
 
 [00:42:32] Matthew Moneymaker:  
 Would I be able to give the web address for the BFRO?
@@ -1886,13 +1886,16 @@ In other words, in other words, they just like earth chicks.
 Exactly, and vice versa. You know what happens, and so and then there's this.
 
 [02:09:22] Art Bell:  
-That's a straightforward answer, and it's actually, when you think about it, it's as good as any answer. If they're really here,
+That's a straightforward answer, and it's actually, when you think about it, it's as good as any answer.
 
 [02:09:29] Paula Gunn Allen:  
-Why not?
+Absolutely.
+
+[02:09:29] Art Bell:  
+If they're really here,
 
 [02:09:30] Paula Gunn Allen:  
-There's the deer women who are the Oniansansi, and I think the Oniansansi are very much like the Greys, and they hang out in Oklahoma and all the whole South.
+Why not? There's the deer women who are the Oniansansi, and I think the Oniansansi are very much like the Greys, and they hang out in Oklahoma and all the whole South.
 
 [02:09:43] Art Bell:  
 Yes,
@@ -2537,6 +2540,9 @@ Aliens?
 
 [02:51:46] Art Bell:  
 Sure.
+
+[02:51:46] Caller 4:  
+So naturally-
 
 [02:51:46] Lloyd Pye:  
 That is exactly what I believe and talk about in my book. So yes, that would have been my answer. And also his question presupposed that these hybrids are the result of sexual union, and it's I think very unlikely that that's the case. Even though there are many stories of actual sexual intercourse between aliens and human women, I think in producing the offspring-

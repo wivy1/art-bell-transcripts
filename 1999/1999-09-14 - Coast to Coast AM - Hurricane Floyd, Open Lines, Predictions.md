@@ -187,10 +187,10 @@ A totally unworthy prophet of God.
 In other words, you're an optimist.
 
 [00:08:12] Caller 2:  
-Yeah, I guess you could put it that way. I did.
+Yeah, I guess you could put it that way.
 
 [00:08:15] Art Bell:  
-All right, thank you very much for the call. Now I'm sorry, but yes, obviously, if I have a guest on the air who's made a specific prediction, then that is memorable as well as being memorialized. If you have just sent me a letter and said I am a prophet of God or something or another, and I make the following predictions, it may slip through the cracks. I'm sorry, that is the kind of volume of mail and communication I get from all of you out there, and I try to pay the best attention I can to it, but some of it does slip through my fingers. East of the Rockies, you're on the air. Tally-ho. Hello.
+I did. All right, thank you very much for the call. Now I'm sorry, but yes, obviously, if I have a guest on the air who's made a specific prediction, then that is memorable as well as being memorialized. If you have just sent me a letter and said I am a prophet of God or something or another, and I make the following predictions, it may slip through the cracks. I'm sorry, that is the kind of volume of mail and communication I get from all of you out there, and I try to pay the best attention I can to it, but some of it does slip through my fingers. East of the Rockies, you're on the air. Tally-ho. Hello.
 
 [00:08:55] Caller 3:  
 Hello.
@@ -421,7 +421,7 @@ Of course.
 Really? And a young woman who is not fertile fertile?
 
 [00:14:14] Caller 4 (Ten):  
-Of course, that's my job. I also do.
+Of course, that's my job. I also am-
 
 [00:14:20] Art Bell:  
 Do you ever remove fertility from the unworthy?
@@ -445,10 +445,16 @@ That's right. And I get lots of prayers about children.
 How do you do that, by the way, as a goddess? Do you just sort of close your eyes, squinch them together, and say, "Squeeze that tube shut."
 
 [00:14:44] Caller 4 (Ten):  
-No, I actually, what I'll do is I'll give her a case of acne, and then he doesn't like her.
+No, I actually, what I'll do is I'll give her a case of acne.
 
-[00:14:53] Art Bell:  
-That's just as it is. You are so bad.
+[00:14:52] Art Bell:  
+And that's-
+
+[00:14:52] Caller 4 (Ten):  
+And then he doesn't like her.
+
+[00:14:54] Art Bell:  
+That's just as- You are so bad.
 
 [00:14:57] Caller 4 (Ten):  
 You're bad. You're worse than I am.
@@ -535,7 +541,25 @@ Well, never. Never. Absolutely not.
 What kind of flying is that?
 
 [00:16:22] Caller 5:  
-Hell, what kind would you think if you were a passenger? You know, could have control of it. I'm just saying is on takeoff. It's a three minutes sterilization in the cockpit. Yes, eight minutes on the landing, and we try to do everything we can to make a safe journey for everyone. And that's all I wanted to say. Thank you.
+Hell, what kind would you think if you were a passenger? You know, gotta have control of it.
+
+[00:16:30] Art Bell:  
+I understand.
+
+[00:16:30] Caller 5:  
+What I'm saying is, on takeoff, it's a three-minute sterilization
+
+[00:16:34] Art Bell:  
+Yes.
+
+[00:16:34] Caller 5:  
+In the cockpit.
+
+[00:16:36] Art Bell:  
+Yes.
+
+[00:16:36] Caller 5:  
+Eight minutes on the landing, and we try to do everything we can to make a safe journey for everyone. And that's all I wanted to say. Thank you.
 
 [00:16:44] Art Bell:  
 All right, sir. I appreciate your saying. Well, the first officer who called a while ago did burst some balloons for me. No stewardesses ever in the cockpit ever. So I guess they have to go back and get their own coffee, huh? I wonder how the coffee gets. Maybe it comes in a little chute or something. And then this sterilized business. In other words, you're not allowed to talk about anything-the wife, the kids, nothing. Just the duty at hand, which is flying. And I suppose from the flying public's point of view, these are all good things. But it does seem like it, you know, takes a lot of the romance out of the way it used to be. But on the other hand, maybe we have fewer crashes. So I guess it's all right. We're watching the hurricane with you through the night tonight, and probably tomorrow too. We will have Whitley here for a short time tomorrow night, talking about the weather.

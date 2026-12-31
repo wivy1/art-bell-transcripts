@@ -130,7 +130,19 @@ A quick review of what we do. All ideas and things in the universe in time space
 Does this information that you get, Ed, come from the collective unconscious? Is that correct?
 
 [00:10:59] Edward A. Dames:  
-Well, I think that it's more than the collective unconscious, but we're really not sure. We have working hypotheses and we have models, but we do not have a theory. We'll leave that, as I've said in the past, to academics to develop a theory, and that's coming sooner or later, but we're not sure if the matrix is synonymous with the collective unconscious for other technical reasons that I don't want to go into. But this is a skill. What we do is a skill.
+Well, I think that it's more than the collective unconscious, but we're really not sure. We have working hypotheses and we have models, but we do not have a theory. We'll leave that, as I've said in the past, to academicians to develop a theory, and that's coming sooner or later.
+
+[00:11:16] Art Bell:  
+Mm-hmm.
+
+[00:11:16] Edward A. Dames:  
+But we're not sure if the matrix is synonymous with the collective unconscious for other technical reasons that I don't want to go into. But this is a skill.
+
+[00:11:27] Art Bell:  
+Then-
+
+[00:11:27] Edward A. Dames:  
+What we do is a skill.
 
 [00:11:29] Art Bell:  
 I understand that. Give me your best guess about how you're able to do what you do. If it is not the collective unconscious or conscious, what do you believe it is? Personally, what does Ed Dames think?
@@ -319,7 +331,19 @@ Think of a building or an office building. We can go in and occupy an office, ma
 If we were to go back in time, Ed, and we think of time, space, maybe this will help the audience. If you thought of it as sort of a noise level, you would see occasionally gigantic spikes in the noise level, and those would be events in time, like for example, World War II, giant event in time. The assassination of President Kennedy, big event in time. The Depression, a big event in time. The stock market crash preceding the Depression, big event in time. And so you would see great big spikes at each one of these points. Is that a fair way to look at it?
 
 [00:23:52] Edward A. Dames:  
-It's pretty fair. I think it's a good analogy. If you think in terms of let's say a spectrum analyzer or an oscilloscope, look at this. Look at square scope in front of you with all these spikes measuring some type of a signal. And in this case, we have the signals for all things in time space. And yes, they are bouncing around and jumping up and down like a normal signal would be expected to do. However, the big spikes - they don't jump up and down too much. They're fairly fixed and they only waver just a little bit. It's kind of like the noise down at the bottom is jumpy.
+It's pretty fair. I think it's a good analogy. If you think in terms of let's say a spectrum analyzer or an oscilloscope, look at this. Look at square scope in front of you with all these spikes measuring some type of a signal. And in this case, we have the signals for all things in time space. And yes, they are bouncing around and jumping up and down like a normal signal would be expected to do. However, the big spikes - they don't jump up and down too much. They're fairly fixed and they only waver just a little bit.
+
+[00:24:23] Art Bell:  
+It's kind of like-
+
+[00:24:23] Edward A. Dames:  
+All the noise down at the bottom-
+
+[00:24:24] Art Bell:  
+Yeah.
+
+[00:24:24] Edward A. Dames:  
+Is jumpy.
 
 [00:24:26] Art Bell:  
 It's kind of like SETI's long-awaited spike that doesn't go away from some other place. You know, the signal.
@@ -328,7 +352,13 @@ It's kind of like SETI's long-awaited spike that doesn't go away from some other
 Something like that.
 
 [00:24:34] Art Bell:  
-Yeah. There it is. Boom! Boom! Boom!
+Yeah.
+
+[00:24:34] Edward A. Dames:  
+Something like that.
+
+[00:24:35] Art Bell:  
+Boom! There it is. Boom! Boom! Boom!
 
 [00:24:37] Edward A. Dames:  
 Well, in this case, we felt that this would be a fun project, and we had always wanted to. In fact, we were thinking about doing a special study that we termed "Through His Eyes," Nostradamus' Quatrains. But we didn't have time. We're looking at some more strategically important and contemporary critical events. But we did want to do something fun, so we took on what we thought was a fun project.
@@ -1990,7 +2020,13 @@ It's going to be an interesting year, eh?
 Dig in.
 
 [01:55:32] Art Bell:  
-Dig in. Yes, good advice, I think. Dig in. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+Dig in. Yes.
+
+[01:55:32] Edward A. Dames:  
+Mm-hmm.
+
+[01:55:32] Art Bell:  
+Good advice, I think. Dig in. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [01:55:36] Caller 11 (Zini):  
 Hi. This is Zini from Kate, and I had two questions.
@@ -2010,8 +2046,14 @@ From Dallas.
 [01:55:43] Art Bell:  
 Dallas, Zini from Dallas, all right.
 
-[01:55:46] Caller 11 (Zini):  
-I'm sorry. Yeah, my first question was if there's an event like say you wanted to see your own child's death, could you actually be allowed to see it? And by seeing that, could you change it?
+[01:55:45] Caller 11 (Zini):  
+I'm sorry.
+
+[01:55:45] Art Bell:  
+That's okay. That's okay.
+
+[01:55:47] Caller 11 (Zini):  
+Yeah, my first question was if there's an event like say you wanted to see your own child's death, could you actually be allowed to see it? And by seeing that, could you change it?
 
 [01:56:01] Edward A. Dames:  
 We don't know.

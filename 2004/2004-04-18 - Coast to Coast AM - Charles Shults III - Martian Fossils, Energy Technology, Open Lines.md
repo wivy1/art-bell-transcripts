@@ -152,7 +152,13 @@ Really?
 But along those lines, I know a couple of people who work in the laboratories, and one on the rover team, and they agree with my findings.
 
 [00:13:58] Art Bell:  
-They do. Well, if they do, I mean that is then they should be able to at least march it up the line a little bit. This is too big, right?
+They do?
+
+[00:13:59] Charles Shults III:  
+Yes, they do.
+
+[00:13:59] Art Bell:  
+Well, if they do, I mean that is then they should be able to at least march it up the line a little bit. This is too big, right?
 
 [00:14:07] Charles Shults III:  
 Well, I would think so. I can only surmise that they have reasons of their own, whatever they may be. Perhaps they're trying to perform verification of their own. I don't know, but I would think that at this point it's very, very clear what the conclusions would be if they simply look at the data.
@@ -1862,7 +1868,19 @@ Hello.
 Yes, hello.
 
 [02:14:52] Caller 8:  
-Hi. Hi. Okay, this sort of ties into the story you're telling now. How much about autism I don't know that you know, but I'm calling. I started to call about your guest speaker last night in regards to the Cipro and things like that, and concerns that we should have about vaccinations. My
+Hi.
+
+[02:14:52] Art Bell:  
+Hi.
+
+[02:14:53] Caller 8:  
+Okay, this sort of ties into the story you're telling now. How much about autism I don't know that you know, but I'm calling. I started to call about your guest speaker last night in regards to the Cipro and things like that.
+
+[02:15:11] Art Bell:  
+Mm-hmm.
+
+[02:15:11] Caller 8:  
+And concerns that we should have about vaccinations. My son-
 
 [02:15:16] Art Bell:  
 I thought last night's guest was absolutely amazing.
@@ -1874,10 +1892,7 @@ Yeah, he was.
 In more ways than one.
 
 [02:15:24] Caller 8:  
-He was.
-
-[02:15:25] Caller 8:  
-To start, let me tell you, both my son and I have autism. My son is more severe.
+He was. To start, let me tell you, both my son and I have autism. My son is more severe.
 
 [02:15:31] Art Bell:  
 Autistic in what manner?

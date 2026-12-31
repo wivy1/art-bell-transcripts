@@ -117,7 +117,13 @@ Oh yeah.
 And so they get really nervous when they see things like lawn chairs going to that sort of altitude.
 
 [00:10:00] Mark Barry (recording):  
-Well, I'm a pilot myself, oh, and I know that there are many rules and regulations you have to follow to the T, and if you do just the slightest thing wrong in airspace, especially around LAX, you are going to hear about it. And so Larry really did some things wrong. In fact-
+Well, I'm a pilot myself.
+
+[00:10:02] Art Bell (recording):  
+Oh.
+
+[00:10:02] Mark Barry (recording):  
+And I know that there are many rules and regulations you have to follow to the T, and if you do just the slightest thing wrong in airspace, especially around LAX, you are going to hear about it. And so Larry really did some things wrong. In fact-
 
 [00:10:20] Art Bell (recording):  
 Had he thought of all this before?
@@ -755,7 +761,13 @@ No, I think that was obvious. I mean, they would have had the media-
 Of course.
 
 [00:41:22] Art Bell (recording):  
-Right there, and they didn't. Right. All they wanted to do was make sure the authorities were notified and that he could find himself a safe place to land. Is what it sounded like to me.
+Right there, and they didn't.
+
+[00:41:24] Mark Barry (recording):  
+That's right.
+
+[00:41:24] Art Bell (recording):  
+All they wanted to do was make sure the authorities were notified and that he could find himself a safe place to land. Is what it sounded like to me.
 
 [00:41:30] Mark Barry (recording):  
 Exactly, and you can tell he wasn't really in a hurry to get down. He was enjoying the view.
@@ -1276,16 +1288,22 @@ Well, I'm certainly impressed that he agreed to it.
 Well, he didn't initially agree.
 
 [01:15:50] Art Bell:  
-He didn't initially agree. No, but ultimately he did anyway.
+He didn't initially agree.
+
+[01:15:51] Gary E. Schwartz:  
+No, what happened was-
+
+[01:15:51] Art Bell:  
+But ultimately he did anyway.
 
 [01:15:53] Gary E. Schwartz:  
 What?
 
 [01:15:53] Art Bell:  
-Ultimately he did.
+Ultimately he did, obviously, and-
 
 [01:15:55] Gary E. Schwartz:  
-Did you know what happened was he insisted that he talk to me and he grilled me for two to three hours.
+Yeah, do you know what happened was he insisted that he talk to me and he grilled me for two to three hours.
 
 [01:16:02] Art Bell:  
 Well, I don't blame him.
@@ -1552,7 +1570,19 @@ All the computers, the eggs scattered around the world, reporting back to the co
 Yes.
 
 [01:31:17] Art Bell:  
-Did you see the graphs, Professor, of the 9/11 event? And did you see them begin to go off the chart four hours prior to the event itself, and then for hours after the event itself, these are random number computers reporting back. Really, we believe they believe monitoring consciousness, the mass consciousness out there, and the fact that they started to go off the graph four hours prior to the event is so incredibly intriguing and mind-boggling in what it suggests about space and time and all kinds of things that I just wonder how that how you reacted to all of that.
+Did you see the graphs, Professor, of the 9/11 event?
+
+[01:31:25] Gary E. Schwartz:  
+Yes.
+
+[01:31:26] Art Bell:  
+And did you see them begin to go off the chart four hours prior to the event itself, and then for hours
+
+[01:31:31] Gary E. Schwartz:  
+Right.
+
+[01:31:31] Art Bell:  
+After the event itself? These are random number computers reporting back. Really, we believe they believe monitoring consciousness, the mass consciousness out there, and the fact that they started to go off the graph four hours prior to the event is so incredibly intriguing and mind-boggling in what it suggests about space and time and all kinds of things that I just wonder how that how you reacted to all of that.
 
 [01:32:05] Gary E. Schwartz:  
 Well, one of the amazing discoveries that we report in the Afterlife Experiments book is that every now and then these mediums in the laboratory would literally see the future before it happened. We call them, you know, you've heard the term precognitive dreams or precognitive experiences.
@@ -1600,16 +1630,34 @@ Now you're cooking.
 Yes. When I've asked people how many people's grandparents brought daisies to the wedding, three people out of approximately 7,000 have said that their grandmothers brought daisies to the wedding.
 
 [01:35:34] Art Bell:  
-Right. That's why I say you're cooking. Yes. And that would stand the hair up on the back of my neck right away.
+Right.
+
+[01:35:35] Gary E. Schwartz:  
+This-
+
+[01:35:35] Art Bell:  
+That's why I say you're cooking.
+
+[01:35:36] Gary E. Schwartz:  
+Yes. And this case-
+
+[01:35:37] Art Bell:  
+That would stand the hair up on the back of my neck right away.
 
 [01:35:40] Gary E. Schwartz:  
-And in this particular case, you haven't heard anything yet. In this particular case, it turned out that for this sitter's grandmother, she literally wove the daisies into her daughter's hair, so it was meaningful.
+Yes. And in this particular case, you haven't heard anything yet. In this particular case, it turned out that for this sitter's grandmother, she literally wove the daisies into her daughter's hair, so it was meaningful.
 
 [01:35:50] Art Bell:  
 Oh my.
 
 [01:35:51] Gary E. Schwartz:  
-Then John says, he says, "The grandmother is showing me that she had two dogs, two large poodles, in fact, a black poodle and a white poodle, and the white poodle tore up the house." And now you ask, how many people had grandmothers that had two large dogs, two poodles, a black poodle and a white poodle, and the white poodle tore up the house?
+Then John says, he says, "The grandmother is showing me that she had two dogs, two large poodles, in fact, a black poodle and a white poodle, and the white poodle tore up the house." And now you ask, how many people had grandmothers that had two large dogs, two poodles, a black poodle and a white poodle,
+
+[01:36:09] Art Bell:  
+White poodle, yeah.
+
+[01:36:10] Gary E. Schwartz:  
+And the white poodle tore up the house?
 
 [01:36:11] Art Bell:  
 Yeah, right. Now, now the numbers are going off the chart.
@@ -1639,7 +1687,16 @@ No, no, no, no, no, no, no. This is now where we get to the part that was the co
 Yeah, but not under these kind of controlled-
 
 [01:36:57] Gary E. Schwartz:  
-Even under these kind of controlled conditions in our laboratory, they can do this. Okay. Let me tell you the surprise. For this particular sitter, he gets good 70, 80% accurate. Okay. I bring the sitter back to the sequestered area, right, where they're hidden, and now I bring in sitter number four. And John says, he says, I keep hearing the song "On the Good Ship Lollipop".
+Even under these kind of controlled conditions in our laboratory, they can do this. Okay. Let me tell you the surprise. For this particular sitter, he gets good 70, 80% accurate. Okay. I bring the sitter back to the sequestered area, right,
+
+[01:37:11] Art Bell:  
+Right.
+
+[01:37:11] Gary E. Schwartz:  
+Where they're hidden, and now I bring in sitter number four. And John says, he says, I keep hearing the song "On the Good Ship Lollipop".
+
+[01:37:22] Art Bell:  
+Huh.
 
 [01:37:22] Gary E. Schwartz:  
 And then he goes, "Hmm." And then he says, I'm hearing Sabrina, Sabrina, the Teenage Witch. And then he says to me, Gary, he said, "Did you bring a sitter in?" And I said, "Yes." Remember, he couldn't tell.
@@ -2525,7 +2582,19 @@ That's right.
 But what we forget is that our eyes only see a narrow spectrum of light. So, for example, we don't see infrared and we don't see ultraviolet. If we could see infrared and ultraviolet, we would discover that it's never dark. In fact, the universe is much brighter than what we see with our eyes. So, what happens theoretically when we die is that we're no longer constrained by our eyes, and that's the reason why we can see ever brighter light.
 
 [02:40:04] Art Bell:  
-Well, you know, and therefore I've talked to a lot of experimenters- sorry to interrupt- who have been using night vision equipment, which depends on the infrared,
+Well, you know-
+
+[02:40:06] Gary E. Schwartz:  
+And therefore-
+
+[02:40:06] Art Bell:  
+I've talked to a lot of experimenters- sorry to interrupt- who have been using night vision equipment, which
+
+[02:40:14] Gary E. Schwartz:  
+Mm.
+
+[02:40:14] Art Bell:  
+Depends on the infrared,
 
 [02:40:16] Gary E. Schwartz:  
 Right.

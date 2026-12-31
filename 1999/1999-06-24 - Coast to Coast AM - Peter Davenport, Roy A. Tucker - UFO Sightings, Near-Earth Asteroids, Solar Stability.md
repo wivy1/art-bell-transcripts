@@ -210,13 +210,22 @@ Yes, it just happened so so fast.
 Any memories, or just boom?
 
 [00:17:04] Brixon Price:  
-There weren't any memories. The last one I recall is looking at it and seeing it come over the house. Just, I was so tickled because I thought, great, I'm going to see it. It's going to come out into an open spot. I'll see the whole thing. And just as it was popping out into the open area, boom! It's pitch black.
+There weren't any memories. The last one I recall is looking at it and seeing it come over the house. Just, I was so tickled because I thought, great, I'm going to see it. It's going to come out into an open spot. I'll see the whole thing. And just as it was popping out into the open area, ba-boom! It's pitch black.
+
+[00:17:21] Art Bell:  
+Ba-boom!
 
 [00:17:23] Peter Davenport:  
-You found yourself then staring down into the woods, staring-
+You found yourself then staring down into the woods, staring down. Is that correct?
 
 [00:17:26] Brixon Price:  
-Yeah, I had to turn back around and look at where it was at before.
+Yeah, I had to turn back around
+
+[00:17:28] Peter Davenport:  
+Mm-hmm.
+
+[00:17:28] Brixon Price:  
+And look at where it was at before.
 
 [00:17:30] Peter Davenport:  
 Yeah.
@@ -1122,10 +1131,16 @@ Yeah. When I think of you know, somebody coming up with a realistic movie about 
 God, On the Beach. Yeah, as a matter of fact, I'm just you know, it's a funny thing. I'm rereading On the Beach, one of the best books in my opinion ever written.
 
 [01:10:49] Roy A. Tucker:  
-Yeah, Nevil Shute did a great job.
+Yeah, Nevil Shute did a great job on that.
 
 [01:10:51] Art Bell:  
-Right now, I'm rereading it right now. It's on my bedside right now. And On the Beach, for those of you who don't know, folks, is a sad, morbid tale of the end of humanity, with the southern latitudes being the last to go after a nuclear war, with radiation spreading and finally killing everybody. And you're telling me your scenario would be more like that?
+Right now, I'm rereading it right now. It's on my bedside right now.
+
+[01:10:55] Roy A. Tucker:  
+Mm-hmm.
+
+[01:10:56] Art Bell:  
+And On the Beach, for those of you who don't know, folks, is a sad, morbid tale of the end of humanity, with the southern latitudes being the last to go after a nuclear war, with radiation spreading and finally killing everybody. And you're telling me your scenario would be more like that?
 
 [01:11:17] Roy A. Tucker:  
 Yeah, I'm afraid so. Basically, let's talk about trying to divert a relatively small object, perhaps a couple of hundred meters in size.
@@ -2745,7 +2760,7 @@ You betcha. The amount of energy is just incredible at that rate. Remember that 
 Well, absolutely.
 
 [03:03:47] Roy A. Tucker:  
-And these long-period comets are one of the aspects of the impact threat that you really can't do much about. As far as trying to prevent the impact, we more or less confine those considerations to near-Earth objects because we'd have a chance with those. But if we were threatened by a long-period comet, our chances of successfully interceding in something like that pretty small.
+And these long-period comets are one of the aspects of the impact threat that you really can't do much about. As far as trying to prevent the impact, we more or less confine those considerations to near-Earth objects because we'd have a chance with those. But if we were threatened by a long-period comet, our chances of successfully interceding in something like that's pretty slight.
 
 [03:04:13] Art Bell:  
 Pretty small. That's really interesting. Now, when you say long-period comet, is it possible that a comet would begin coming toward us, a comet that we have never seen before? Doesn't mean it hadn't been around before, but maybe the last time around was, I don't know, 1 million years ago.
@@ -2775,7 +2790,7 @@ Oh no, it wouldn't disperse.
 No.
 
 [03:05:32] Roy A. Tucker:  
-Yeah, you. If it's basically a comet, you figure it's going to have a density pretty similar to ice.
+Yep. If it's basically a comet, you figure it's going to have a density pretty similar to ice.
 
 [03:05:39] Art Bell:  
 Oh.

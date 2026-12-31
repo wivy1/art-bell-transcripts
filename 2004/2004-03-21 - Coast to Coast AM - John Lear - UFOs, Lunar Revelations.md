@@ -1874,7 +1874,7 @@ What was that?
 That was the one where he's flying the P-51 over Kentucky, and he said, "You can't imagine how big this thing is. I'm climbing to get it," and then they found the wreckage of the P-51. It's a very famous incident. I'm trying to remember the exact name of it, but it was Thomas Mantell, and it was in Kentucky. And they found the remnants of the P-51 with damage. Whatever they shot at it, there was damage at the craft.
 
 [02:22:59] Art Bell:  
-Do you think that? I mean, we are getting more sophisticated weapons all the time, John. There's even some evidence that you know. I'm sure you've seen the STS-50 stuff. I'm sure you've seen some of the other STS video in which it appears as though somebody is shooting at a UFO and it makes impossible turns, avoiding this thing that's coming at it. I bet you've seen that video.
+Mm-hmm. Do you think that? I mean, we are getting more sophisticated weapons all the time, John. There's even some evidence that you know. I'm sure you've seen the STS-50 stuff. I'm sure you've seen some of the other STS video in which it appears as though somebody is shooting at a UFO and it makes impossible turns, avoiding this thing that's coming at it. I bet you've seen that video.
 
 [02:23:30] John Lear:  
 Yeah, I wish I had Bob Lazar's comment on it because you know, I was convinced that that was something other than ice particles. But boy, you couldn't sell that to Lazar. I mean, he just said no; those are ice particles.

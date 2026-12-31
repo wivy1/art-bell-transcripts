@@ -250,7 +250,13 @@ My comments, first of all, who's behind these kind of things? I'm with an organi
 Wait, wait. Are you connected to a government organization?
 
 [00:27:50] Caller 2 (Richard):  
-It's funded by the government. No, a private organization.
+It's funded by-
+
+[00:27:53] Art Bell:  
+By the government?
+
+[00:27:54] Caller 2 (Richard):  
+No, a private organization.
 
 [00:27:57] Art Bell:  
 It's funded all privately?
@@ -415,10 +421,10 @@ Yes, sir.
 I thought the doctor made a very revealing statement when he said, "If there wasn't a God, we'd be traveling through space at sixty thousand miles an hour a second, with no one in control." And I think that's revealing in the sense that people who people need something to feel that there's more to their lives than what they see in front of them, and
 
 [00:34:37] Art Bell:  
-Well, my comment to him, and I was playing devil's advocate a little bit last night. Poor choice of words, I guess. And I said, yeah, right. Well, isn't that what we've got pretty much? I mean, we're hurtling through space at that aforementioned speed, and it's pretty chaotic here. Yeah,
+Well, my comment to him, and I was playing devil's advocate a little bit last night. Poor choice of words, I guess. And I said, yeah, right. Well, isn't that what we've got pretty much? I mean, we're hurtling through space at that aforementioned speed, and it's pretty chaotic here.
 
 [00:34:56] Caller 4:  
-I just think it's you know people need to some people just need to believe in something other than what they see right in front of them.
+Yeah, I just think it's, you know, people need to- some people just need to believe in something other than what they see right in front of them.
 
 [00:35:02] Art Bell:  
 I know that, and it's and for that religion is a great thing.
@@ -484,7 +490,7 @@ Well, that's pretty wild to say the least. There, one thing he also said was tha
 No, just to the actually two dentists certified that it was a human child's tooth.
 
 [00:36:56] Caller 5 (Jack):  
-Well, Lord, as usual, there you got me scratching my head here.
+Well, Art, as usual, there you got me scratching my head here. So-
 
 [00:36:58] Art Bell:  
 All right, all right, scratch away and be safe on the road. East of the Rockies, you're on the air. Good morning.
@@ -592,10 +598,16 @@ Yeah, I didn't feel it.
 They get a lot of them there, but I'm telling you, if you look at the number of quakes in these two states, something is really, really, really moving around down there.
 
 [00:40:26] Caller 7 (Olin):  
-Well, I just heard on the radio news today that the moon is in an elliptical orbit, and it's going to be 20% brighter. And yeah,
+Well, I just heard on the radio news today that the moon is in an elliptical orbit, and it's going to be 20% brighter. And-
 
 [00:40:35] Art Bell:  
-That's right. That's right. That's what Jim Berkland also said. Another factor that weighs heavily on the probability of an earthquake. And by the way, the moon I think is full tonight and tomorrow. It's a, it's doing a lot of tugging right now.
+Yeah, that's right.
+
+[00:40:36] Caller 7 (Olin):  
+And-
+
+[00:40:36] Art Bell:  
+That's right. That's what Jim Berkland also said. Another factor that weighs heavily on the probability of an earthquake. And by the way, the moon I think is full tonight and tomorrow. It's a, it's doing a lot of tugging right now.
 
 [00:40:50] Caller 7 (Olin):  
 The gravitational attraction is strong because it's so close.
@@ -2112,7 +2124,10 @@ Hello.
 Hello, sir.
 
 [02:15:49] Caller 8:  
-I was curious. Do you think there's a connection between HAARP and what you're describing as like a floating radiogenic grid used and created by these chemicals? The big HAARP can be used to charge this grid.
+I was curious. Do you think there's a connection between HAARP and what you're describing as like a floating radiogenic grid used and created by these chemicals? You think HAARP can be used to charge this grid?
+
+[02:16:05] Art Bell:  
+Huh.
 
 [02:16:06] William Thomas:  
 I'm, oh, I'm not quite sure what you mean by.
@@ -2199,7 +2214,7 @@ Oh yeah, but you know, like I'm saying, you know, you mentioned that from the ch
 Well, all right, that's an opinion, and I guess you share that, Will, don't you?
 
 [02:20:14] William Thomas:  
-Oh, one more lie among many, and we can look to September 11th for a whole pack of lies. All right, I think it's all going to be coming out very soon. I'm very optimistic that this whole everything is about to fall down. All of these lies around September 11th, around the chemtrails. Ken Caldeira, by the way, Art, says himself that he believes he says there's rumors going around the scientific community that the U.S. government will come out this spring, this spring with an admission on chemtrails.
+Oh, one more lie among many, and we can look to September 11th for a whole pack of lies. Art, I think it's all going to be coming out very soon. I'm very optimistic that this whole everything is about to fall down. All of these lies around September 11th, around the chemtrails. Ken Caldeira, by the way, Art, says himself that he believes he says there's rumors going around the scientific community that the U.S. government will come out this spring, this spring with an admission on chemtrails.
 
 [02:20:43] Art Bell:  
 Really,
@@ -2427,7 +2442,7 @@ Um, real quick question. I was wondering, what did the if any, did the chemtrail
 Oh yes, thank you for mentioning that.
 
 [02:34:15] Caller 12 (Flip):  
-Yeah, the weather forecaster have to do with the bounce back on the weather forecaster have with
+Over the- yeah, the weather forecaster have to do with the bounce back on the weather forecaster have with- around-
 
 [02:34:21] Art Bell:  
 Yeah. Let me bring that up to Will. I don't know if you know about that story or not, Will. But
@@ -2451,16 +2466,16 @@ West of the Rockies, you're on the air with William Thomas. Hi.
 Hi. This is Ethan in Salt Lake City.
 
 [02:35:28] Art Bell:  
-Yes, sir.
+Yes, sir. Speaking of Salt Lake City.
 
 [02:35:29] Caller 13 (Ethan):  
 I know we got blanketed with something.
 
 [02:35:31] Art Bell:  
-Okay, did you happen to see any of the weather forecaster guys?
+Okay, did you happen to see any of the weather forecaster guys that-
 
 [02:35:36] Caller 13 (Ethan):  
-That it was really bizarre because our five-day outlook-he did this whole thing to project it all the way out to the closing ceremonies.
+It was really bizarre because our five-day outlook-he did this whole thing to project it all the way out to the closing ceremonies.
 
 [02:35:43] Art Bell:  
 You're right.
@@ -2637,10 +2652,10 @@ I can recall, Art, when you had Joyce Riley on, as courageous as she is about th
 All right, sir. I don't know if it reminds me of Nazi Germany, William.
 
 [02:46:56] William Thomas:  
-I'm afraid I do agree in that. I have heard people who lived through the Holocaust and the rise of Hitler. I'm using their words now, Art, to say this reminds them exactly. We're talking, of course, the anti-terror legislation, the drastic curtailment of human rights and freedoms in the United States. And you know, we were talking earlier, Art, about you know maybe this is a good thing after all.
+I'm afraid I do agree in that. I have heard people who lived through the Holocaust and the rise of Hitler. I'm using their words now, Art, to say this reminds them exactly. We're talking, of course, the anti-terror legislation, the drastic curtailment of human rights and freedoms in the United States. And you know, we were talking earlier, Art, about you know maybe this is a good thing after all, and-
 
 [02:47:20] Art Bell:  
-And well, we just don't know because we don't know what the stakes are, William. We're out of show. We're out of time. You've given your email address. People can go to your website through mine. You're going to get a million hits, a ton of information to deal with. I'm sure you're going to be on the air again soon with me. I've got something briefly. I need to get on the air in the last minute of the show, so I'm going to say, brother, thank you so much.
+Well, we just don't know because we don't know what the stakes are, William. We're out of show. We're out of time. You've given your email address. People can go to your website through mine. You're going to get a million hits, a ton of information to deal with. I'm sure you're going to be on the air again soon with me. I've got something briefly. I need to get on the air in the last minute of the show, so I'm going to say, brother, thank you so much.
 
 [02:47:43] William Thomas:  
 Art, it's been a real pleasure. Thank you very much for staying with this story.

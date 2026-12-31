@@ -632,13 +632,25 @@ I don't know means I don't know.
 Okay.
 
 [01:41:05] Michael Heiser:  
-Now, for your readers or your listeners, I think one of the better books on this is by a guy named Peter Enns. It's about you know the historical Adam, The Evolution of Adam, it's called. And as an Old Testament scholar like I am, I know Pete. You know he got into trouble for a neutral position on this, or actually one that favored the evolutionary argument. But his argument is actually text based, and that is he marshals a lot of evidence, and he's depending on the dissertation that somebody else wrote, in part, that the story of Adam is actually a deliberate parallel to the story of Israel. And if that's the case, then the whole point of the story of Adam might be, again, something literary, talking about the nation, using this story to parallel the history of the nation.
+Now, for your readers or your listeners, I think one of the better books on this is by a guy named Peter Enns. It's about you know the historical Adam, The Evolution of Adam, it's called. And as an Old Testament scholar like I am, I know Pete. You know he got into trouble for a neutral position on this, or actually one that favored the evolutionary argument. But his argument is actually text based, and that is he marshals a lot of evidence, and he's depending on the dissertation that somebody else wrote, in part, that the story of Adam is actually a deliberate parallel to the story of Israel. And if that's the case, then the whole point of the story of Adam might be, again, something literary, talking about the nation, using this story to parallel the history of the nation. Then you get involved-
 
-[01:41:58] Art Bell:  
-Then you get you mean metaphorical? It's a metaphorical thing.
+[01:41:59] Art Bell:  
+You mean metaphorical? It's a
+
+[01:42:01] Michael Heiser:  
+Yeah.
+
+[01:42:01] Art Bell:  
+Metaphorical thing?
 
 [01:42:02] Michael Heiser:  
-Yeah, I mean that. Right, and he-I think he does a good job of laying it out for the non-specialist. It's controversial. I like parts of what his argument says. I like, you know, I don't like other parts of it. But I think in this case, I don't think genetics lies. Obviously, I do think though that, and the people who are in the field will tell you this in the articles they produce that statistical genetics is still somewhat new because the genome isn't that recent. You know, they're still-it's a burgeoning field. So I think for this one, it's like 10, 20 years down the road, we may have something more conclusive. But either way, in terms of biblical scholarship or theology. I think this is something that can go either way, and I know that would upset a lot of people for different reasons. But again, for those of you who are Christians out there listening, I can say this because I do not take Romans 5 the same way most of you do. So we'll just leave it there, I guess. Then it becomes a theological argument.
+Yeah, I mean that. Right, and he-
+
+[01:42:03] Art Bell:  
+Hmm.
+
+[01:42:04] Michael Heiser:  
+I think he does a good job of laying it out for the non-specialist. It's controversial. I like parts of what his argument says. I like, you know, I don't like other parts of it. But I think in this case, I don't think genetics lies. Obviously, I do think though that, and the people who are in the field will tell you this in the articles they produce that statistical genetics is still somewhat new because the genome isn't that recent. You know, they're still-it's a burgeoning field. So I think for this one, it's like 10, 20 years down the road, we may have something more conclusive. But either way, in terms of biblical scholarship or theology. I think this is something that can go either way, and I know that would upset a lot of people for different reasons. But again, for those of you who are Christians out there listening, I can say this because I do not take Romans 5 the same way most of you do. So we'll just leave it there, I guess. Then it becomes a theological argument.
 
 [01:43:04] Art Bell:  
 Okay. Well, I mean, so when you get to the genetics, you would think the percentages would be way below what the MJ-12 document reader was able to achieve.
@@ -677,7 +689,19 @@ Again, you think it was metaphorical, really?
 No, no, I think that the context for the Bible is the context that produced it. In other words, it's not the Reformation. It's not the early church. It's not the Catholic Church. It's not this creed or that creed. The context that produced the Bible is the one that was around when the biblical writers were living and writing, and as a scholar, again as a close reader of the text in the original languages, what you have in Genesis is really, really close, very similar because of the common worldview to other ancient Near Eastern cosmologies. You know, they're not trying to teach us science. They're trying to teach us theological messaging that we have a creator. Here's who the creator is. It's Yahweh, the God of Israel. Humanity's here because he wants them here. We are his imagers. We're his representatives. That should work its way out into our lives in certain ways. They're not scientists. They live in a pre-scientific world, so the messaging isn't about science. Now, I don't think the theological messaging contradicts science, though. I am a theist. I am a someone who believes in a creator, and I can you know stack PhDs all night long of people in the hard sciences I personally know who would stand with me in belief in a creator. I don't think it overturns that apple cart at all. Now, now what's problematic about that with a lot of hearers, you know, people that would hear me, is that they're used to having their Bible filtered to them through a creed or a tradition. And I don't really I'm not antagonistic to creeds and traditions. I'm more apathetic toward them, and I'll grant you, I can say that because I've had the training, I know all the languages and all that stuff. But I have to be honest with people and say, look, this is the way I look at things. I take the Bible for what it is. I do believe there's a God. I believe in a Creator. I believe that the God is behind this thing we call the Bible. But we have to put it in its own context and ask ourselves what I think are reasonable questions. Why would God choose this time and place to do this? What's the point of it? What is He trying to message to us? And what is peripheral? Things like this. So I, you know, as a scholar, I'm very mainstream in that. But when it comes to, you know, people who you know don't work in the field, some things I say can bother them, and I understand why that is, but I just don't filter it.
 
 [01:48:02] Art Bell:  
-But I just don't filter people. A lot of my guests bother people. For example, I had a fellow on named Matthew Alper recently. Matthew wrote a book called "The God Part of the Brain." Have you ever heard of that?
+A lot of my guests bother people. A lot of my guests bother people. For example, I had a fellow on named
+
+[01:48:08] Michael Heiser:  
+You're kidding.
+
+[01:48:08] Art Bell:  
+Matthew Alper recently.
+
+[01:48:10] Michael Heiser:  
+Mm-hmm.
+
+[01:48:11] Art Bell:  
+Matthew wrote a book called "The God Part of the Brain." Have you ever heard of that?
 
 [01:48:17] Michael Heiser:  
 Oh yeah, yeah. And I've heard, you know, not the most recent show, but I've heard previous shows.
@@ -830,7 +854,7 @@ Caller,
 So you have faith in God, but in terms of a biological being, you need actual physical proof. Your faith in God is basically your proof that there is a creator, which you call God, correct? But if you need biological,
 
 [02:07:16] Michael Heiser:  
-I would not use the word faith. I would use the idea that there is a God is more reasonable. I don't really divorce reason and faith, you know, that much, and I mean some people do, some people don't. But I think faith without reason is pretty useless.
+No, I would not use the word faith. I would use the idea that there is a God is more reasonable. I don't really divorce reason and faith, you know, that much, and I mean some people do, some people don't. But I think faith without reason is pretty useless.
 
 [02:07:35] Caller 1:  
 Right. I mean, I look at faith as just something in your head, just something that you believe in, but there is no actual proof that faith-
@@ -854,7 +878,13 @@ It's actually a little hard. It's actually a little hard to make a really clean 
 Right. We have hypotheses, right, and then we build experiments or studies or research to prove the hypothesis is correct or not, right?
 
 [02:09:21] Michael Heiser:  
-Right. The science it's really nice. You know that that part of that process is repeatability.
+Right.
+
+[02:09:22] Caller 1:  
+That-
+
+[02:09:22] Michael Heiser:  
+With science, it's really nice. You know that that part of that process is repeatability.
 
 [02:09:28] Caller 1:  
 Right.
@@ -889,8 +919,14 @@ Okay, when I was 10, I lived in Culver City, California, and there was a giant c
 [02:12:04] Michael Heiser:  
 Yeah, yeah, yeah. It's ridiculous.
 
-[02:12:08] Caller 2:  
-Yeah, so it was all. So I would miles an hour.
+[02:12:07] Caller 2:  
+Yeah. So, and it was only going like-
+
+[02:12:09] Michael Heiser:  
+So I would-
+
+[02:12:09] Caller 2:  
+... miles an hour.
 
 [02:12:11] Michael Heiser:  
 Yeah, I believe you entirely. I mean, I believe you saw what you saw, and you're not making it up. My only question is, why would you conclude it's extraterrestrial? And again, because it's different. It's not what you'd normally see. But again, lots of people who know more about ufology than I do, you know, have gone through and cataloged all these sorts of objects and technology. I, you know, I really recommend for this one, triangle or otherwise, again, to go to my website `drmsh.com`, click on the quick links, and then look for my review of Marler's book on triangular UFOs. I pull out a lot of images again from patents and other technologies back into the really the turn of the century, the late 1890s, all the way up to today, for all the different shapes. And that doesn't mean that what you saw is not extraterrestrial. It just means that what you saw has a really good explanation that might compete with that.
@@ -1493,7 +1529,13 @@ Well, that's a design argument, and in fairness to the people who don't accept i
 That's right. Okay, you're on the air with Mike Heiser. Hello.
 
 [03:03:14] Caller 13:  
-Hi, Mike. Hi. I've really enjoyed the conversation. I guess I come from a very different kind of thinking. I'm from continental philosophy schools, like Jacques Derrida and some of the deconstructionist thinkers. So I guess I'm approaching all of your notions a little differently. But I guess I have a little problem with the point you made, where you said you're disturbed by the fact that people's path to belief makes no sense at all. It seems to me that by its very definition, is that. So you know, if you have faith in something, that's a path to belief that makes no sense. You are taking a leap.
+Hi, Mike.
+
+[03:03:16] Michael Heiser:  
+Hi.
+
+[03:03:17] Caller 13:  
+I've really enjoyed the conversation. I guess I come from a very different kind of thinking. I'm from continental philosophy schools, like Jacques Derrida and some of the deconstructionist thinkers. So I guess I'm approaching all of your notions a little differently. But I guess I have a little problem with the point you made, where you said you're disturbed by the fact that people's path to belief makes no sense at all. It seems to me that by its very definition, is that. So you know, if you have faith in something, that's a path to belief that makes no sense. You are taking a leap.
 
 [03:03:49] Michael Heiser:  
 I would agree if the path is full of unreasonable conclusions and arguments.
@@ -1514,10 +1556,10 @@ And I would agree that that's a good argument against it. I don't argue that God
 But if God's in our time, this is a radically different God than a traditional Christian God. Now we're talking about
 
 [03:06:35] Michael Heiser:  
-It might be radically different than the Christian thinkers you're thinking of or accustomed to. But I'll give you an example, and it gets really really-you sound like the guy that would enjoy this sort of reading. If you go up to William Lane Craig's homepage, he spends a lot of his career, frankly, on this God and time sort of thing, showing that hey, it's really kind of theologically scary to have God completely outside of time. And one of the arguments is just exactly what you said. Another one would be if God exists out of time, then how can he really empathize with our experience? And that has implications for things like prayer and whatnot. So, a lot of Christian theologians are not where you're putting them. Is
+It might be radically different than the Christian thinkers you're thinking of or accustomed to. But I'll give you an example, and it gets really really-you sound like the guy that would enjoy this sort of reading. If you go up to William Lane Craig's homepage, he spends a lot of his career, frankly, on this God and time sort of thing, showing that hey, it's really kind of theologically scary to have God completely outside of time. And one of the arguments is just exactly what you said. Another one would be if God exists out of time, then how can he really empathize with our experience? And that has implications for things like prayer and whatnot. So, a lot of Christian theologians are not where you're putting them, is the point...
 
 [03:07:20] Art Bell:  
-Is what? What makes you think he has anything to do with our experience at a macro level, anyway?
+What makes you think he has anything to do with our experience at a macro level, anyway?
 
 [03:07:27] Michael Heiser:  
 Again, that's just a theological statement, and you could approach it two ways. You could say, "Well, the Bible says that," and you know that that would be one argument. You know, the other way to look at it is reasoning from the analogy of ourselves, and that is, well, if I would have made things, it seems more reasonable that if I made something, I'd like to at least watch it, if not spend time with it, as opposed to not. And so, again, that's where the philosophical argument lands, and that's the ground on which it's fought.
@@ -1754,7 +1796,7 @@ Yeah.
 People are not wasting their time to think again, and I'm referring to what I call serious ufology here. I love going to UFO conferences, and I have colleagues in academia that ask me, "What in the world are you doing?" You know, what are you?
 
 [03:23:59] Art Bell:  
-They do they love you, Mike?
+Do they, do they love you, Mike?
 
 [03:24:01] Michael Heiser:  
 If they're patient enough to hear me out, yes. But I mean, I tell them, look, the people that listen to you know shows like this, you know, like Dark Matter, and of course, you know, Coast to Coast, and other shows. I mean, and go to these UFO conferences and are into this. I have found, my experience is that they are the most predisposed to having really good big picture question discussions, which ultimately you know fall into the religious category. You know, who are we? Why are we here? Is there a God? All this kind of stuff. And I've found a lot more predilection to really getting into you know discussions of some depth in that area, more so than church. I mean, that's just me. You know, I just I like going to those things for that reason. People really like to talk about this sort of stuff.

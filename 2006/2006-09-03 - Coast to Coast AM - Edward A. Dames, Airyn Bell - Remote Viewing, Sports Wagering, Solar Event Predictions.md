@@ -416,7 +416,13 @@ Well, what he was doing was going only for the winners and looking for only the 
 Oh, that's true.
 
 [00:53:53] Edward A. Dames:  
-That's true. He was winning a lot of money. So what he did as kind of a reward for my team's work in over the years in the field, and we'll talk more about that momentarily. After a workshop in Las Vegas that I conducted a couple of months ago, Brent sat down after hours and gave the team members a class on how to win parlays, how to win sports wagers. Okay. I wasn't very interested. I had other things to do. I went home. A few weeks ago, I get a call from David Rosetta, one of my team members. He says, "Ed, I went down and I used that technique." He flew down from Washington, Spokane, went to Las Vegas by himself. He said, "I filled up the pockets of my surplus Air Force jeans with hundred dollar bills until they couldn't hold anymore, about $20,000, and then I flew back home. So it works." I said, "Hey, that's great. Maybe we'll go down together." And I went back to work. A week later, at about one o'clock in the morning, I worked pretty late. Where, in fact, I was working on a missing teenager case. I get a call from Alex Dachar, and from San Francisco. Ed, I'm in Las Vegas with Joe Bush, my other team, another one of my team members. I just won $50,000.
+That's true. He was winning a lot of money. So what he did as kind of a reward for my team's work in over the years in the field, and we'll talk more about that momentarily. After a workshop in Las Vegas that I conducted a couple of months ago, Brent sat down after hours and gave the team members a class on how to win parlays, how to win sports wagers. Okay. I wasn't very interested. I had other things to do. I went home. A few weeks ago, I get a call from David Rosetta, one of my team members. He says, "Ed, I went down and I used that technique." He flew down from Washington, Spokane, went to Las Vegas by himself. He said, "I filled up the pockets of my surplus Air Force jeans with hundred dollar bills until they couldn't hold anymore, about $20,000, and then I flew back home. So it works." I said, "Hey, that's great. Maybe we'll go down together." And I went back to work. A week later, at about one o'clock in the morning, I worked pretty late. Where, in fact, I was working on a missing teenager case. I get a call from Alex Dachar, and from San Francisco. Ed, I'm in Las Vegas with Joe Bush, my other team- well, another one of my team members.
+
+[00:55:06] Art Bell:  
+Mm-hmm.
+
+[00:55:06] Edward A. Dames:  
+I just won $50,000.
 
 [00:55:08] Art Bell:  
 Oh my God!
@@ -575,10 +581,22 @@ Really? That's- okay, that's fun, Art. Just a second, let me make a note so I do
 All this nasty money making stuff.
 
 [01:13:12] Edward A. Dames:  
-Right, right. Yeah, you know, we're finishing up some other projects. This is that's a fun thing to do.
+Right, right. Yeah, you know, we're finishing up some other projects. This is a- that's a fun, fun thing to do.
 
 [01:13:16] Art Bell:  
-All right, well, have at it. I'd be extremely interested to see if you can pinpoint where I am, and if you can, you're welcome to say so on the air, and we'll see if you can do it. And then I also thought tonight might be an interesting night when we get around to the phones later, to let the audience suggest some possible remote viewing jobs for you.
+All right, well, have at it. I'd be extremely interested to see if you can pinpoint where I am.
+
+[01:13:23] Edward A. Dames:  
+Oh, we will.
+
+[01:13:23] Art Bell:  
+And you're- if you can, you're welcome to say so on the air, and we'll see if you can do it. And-
+
+[01:13:29] Edward A. Dames:  
+Oh.
+
+[01:13:30] Art Bell:  
+And then I also thought tonight might be an interesting night when we get around to the phones later, to let the audience suggest some possible remote viewing jobs for you.
 
 [01:13:41] Edward A. Dames:  
 Okay, I just keep in mind though that our primary focus, most of our resources, go into missing children cold cases.
@@ -911,10 +929,16 @@ Absolutely. Yeah, that's what we do. That's what we do.
 How much of an advantage, or is it a disadvantage? Does somebody with some kind of psychic ability have?
 
 [01:53:13] Edward A. Dames:  
-It is usually as much an advantage and disadvantage as someone, let's say, who is a martial artist in one style. Remember, this is a skill; it's a learned skill, and then tries to adapt to another one. Some people can do that fairly quickly, but it's difficult because your autonomic nervous system, in this example, is tuned to react in a certain way, and now you are being asked to do something else. Generally speaking, so it can be a disadvantage. What we want are people who know nothing about as psychic as a rock, like I was when I learned, you fresh meat.
+It is usually as much an advantage and disadvantage as someone, let's say, who is a martial artist in one style. Remember, this is a skill; it's a learned skill, and then tries to adapt to another one. Some people can do that fairly quickly, but it's difficult because your autonomic nervous system, in this example, is tuned to react in a certain way, and now you are being asked to do something else. Generally speaking, so it can be a disadvantage. What we want are people who know nothing- who are about as psychic as a rock, like I was when I learned.
+
+[01:53:46] Art Bell:  
+Mm.
+
+[01:53:47] Edward A. Dames:  
+You- fresh meat.
 
 [01:53:48] Art Bell:  
-Yeah.
+Yeah, fresh meat.
 
 [01:53:49] Edward A. Dames:  
 It's a boot camp.
@@ -1031,10 +1055,22 @@ Thank you.
 There is indeed a creature here that they call Aswang, and it is apparently a person, Ed, that can convert themselves into some kind of creature. I guess generally at night, but when I say that this is believed here, I don't mean it's just sort of a ha ha. The Aswang thing is, you know, a myth or a I don't know, you know, an old myth like a ghost story in the U.S. or the Bell Witch or something like that. I mean, when I say this is strongly believed here, we had a couple of hours of conversation about this, and it's not just a strong belief. It's so ingrained and so real that I want to know what it is. So, would that? I wonder if you'd be willing to take this Aswang thing on as a concept and tell me what you find.
 
 [02:03:36] Edward A. Dames:  
-It sounds like the equivalent of the Navajo shapeshifter. Yes, of course I would. Those things are always enticing. There, that's part of the fun of being a remote viewer, rather than looking for bodies and you know above or below ground or underwater. What the way we pursue something like this and my students know this. This is called a topical search where we're not quite sure what the question is. So we grab a reference to the in this case perhaps an English transliteration of the word a good one, and we attack the problem with about six remote viewing probes, six separate remote viewing sessions, and we see if there's any common denominator between in and amongst the six sessions. If there is, we turn the focus on that, and see what we're dealing with or whether it's purely a concept or whether it spans the idea of a real thing and a concept, or whatever we're dealing with. So I'd be glad to tackle it. I can do that myself.
+It sounds like the equivalent of the Navajo shapeshifter. Yes, of course I would. Those things are always enticing. There, that's part of the fun of being a remote viewer, rather than looking for bodies and you know above or below ground or underwater. What the way we pursue something like this and my students know this. This is called a topical search where we're not quite sure what the question is. So we grab a reference to the in this case perhaps an English transliteration of the word a good one, and we attack the problem with about six remote viewing probes, six separate remote viewing sessions, and we see if there's any common denominator between in and amongst the six sessions. If there is, we turn the focus on that, and see what we're dealing with or whether it's purely a concept or whether it spans the idea of a real thing and a concept, or whatever we're dealing with. So-
+
+[02:04:35] Art Bell:  
+Okay.
+
+[02:04:36] Edward A. Dames:  
+I'd be glad to tackle it. I can do that myself.
 
 [02:04:39] Art Bell:  
-Well, without the she was so utterly. I mean, we talked about this for a couple of hours, and she was so completely adamant about it that I really do want to know about it. And so I figure you're the guy to ask. All right, we've got a million phone calls waiting for you, and as usual, I cannot guarantee it will be friend or foe. It could can easily be either one. So let's see what awaits you. And don't forget that Aswang is your target, and I don't know whether you actually have to look at the Philippines. Whether this is something that we call, you know, that we know elsewhere in the world,
+Well-
+
+[02:04:39] Edward A. Dames:  
+Without the- without the team-
+
+[02:04:40] Art Bell:  
+She was so utterly- I mean, we talked about this for a couple of hours, and she was so completely adamant about it that I really do want to know about it. And so I figure you're the guy to ask. All right, we've got a million phone calls waiting for you, and as usual, I cannot guarantee it will be friend or foe. It could can easily be either one. So let's see what awaits you. And don't forget that Aswang is your target, and I don't know whether you actually have to look at the Philippines. Whether this is something that we call, you know, that we know elsewhere in the world,
 
 [02:05:12] Edward A. Dames:  
 No, no. We can handle it.
@@ -1184,7 +1220,13 @@ Hello.
 Hello.
 
 [02:13:33] Caller 12:  
-Hi. I heard that Mr. Ed Dames was the most credible of all the Coast to Coast guests, so it is a real pleasure to speak with you. I was wondering if you had plans to remote view the next presidential election because I'm 38 years old, and every single president has been a Clinton or a Bush, and I was wondering if that was going to keep going on.
+Hi. I heard that Mr. Ed Dames was the most credible of all the Coast to Coast guests, so it is a real pleasure to speak with you. I was wondering if you had plans to remote view the next presidential election because I'm 38
+
+[02:13:48] Art Bell:  
+Mm.
+
+[02:13:49] Caller 12:  
+years old, and every single president has been a Clinton or a Bush, and I was wondering if that was going to keep going on.
 
 [02:13:56] Edward A. Dames:  
 That's interesting. That's something we would do in the advanced workshop. That would be a fun type project there, because my team and I are two other than the fun stuff like the like we've talked about on the show heretofore. Frankly, that is so boring. I think I'd shoot myself before I would take on a project. It's so boring to remote view the next person, but other students, my students, like it. So we teach them how to do that.
@@ -1265,10 +1307,16 @@ Well, need if you don't have a garden, and if you have a garden, you have to pro
 I've always heard that if it all hits the fan, gold would be the negotiable bargaining chip. Do you think that would still be true, Ed?
 
 [02:17:34] Edward A. Dames:  
-I when it's too far into the scenario, even gold will not be a bargaining. It just it's just metal, yeah, and just metal. Food and anything.
+I when it's too far into the scenario, even gold will not be a bargaining- It's just a piece- it's just metal, yeah, and just metal.
 
-[02:17:45] Art Bell:  
-We've got very little amount of time. Caller, anything else?
+[02:17:43] Art Bell:  
+Mm-hmm.
+
+[02:17:43] Edward A. Dames:  
+Food and other things.
+
+[02:17:44] Art Bell:  
+Anything- very- we've got very little amount of time. Caller, anything else?
 
 [02:17:48] Caller 14 (Christie):  
 Well, one other thing. So if you can't have a garden outdoors, would it be like hydroponics? Would it be indoor potted garden?
@@ -1541,10 +1589,22 @@ Yeah, my name is John, and I'm calling from San Antonio. I have to say that it i
 It's an honor to have you.
 
 [02:31:51] Caller 22 (John):  
-Thank you, thank you, Mike. I had a question for Ed.
+Thank you, thank you. My- I had a question for Ed, and-
 
 [02:31:56] Art Bell:  
-Okay, I think he's back. Ed, are you there?
+Okay.
+
+[02:31:57] Caller 22 (John):  
+Sorry.
+
+[02:31:57] Art Bell:  
+I think he's back.
+
+[02:31:58] Caller 22 (John):  
+Sure.
+
+[02:31:58] Art Bell:  
+Ed, are you there?
 
 [02:31:59] Edward A. Dames:  
 I'm on my emergency number, and it looks like somebody didn't like that conspiracy theory stuff that I was going to tell you about.

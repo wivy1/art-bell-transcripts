@@ -2690,10 +2690,7 @@ Yeah, I, I've
 And I, I just, I'm curious as to why.
 
 [02:30:36] Art Bell:  
-No, I've got you.
-
-[02:30:38] Art Bell:  
-No, I've got you.
+No, I've got you. Yep. No, I've got you.
 
 [02:30:39] Benjamin Baruch:  
 You know, that's an interesting
@@ -2956,10 +2953,10 @@ Oh, I understand it.
 It's the truth.
 
 [02:45:09] Art Bell:  
-No, no, there are many in America who feel that when God was taken from the schools, when we began to, you know, draw this line,
+No, no, there are many in America who feel that when God was taken from the schools and when we began to, you know, draw this line and -
 
-[02:45:17] Caller 21 (Gwen):  
-That's when abortion went up. That's when a drug. There was a an age a group of people that are not believers that did a survey and found out that teen pregnancy went up about 800%. It began when all that happened.
+[02:45:15] Caller 21 (Gwen):  
+Right. So that's when abortion went up. That's when a drug. There was a an age a group of people that are not believers that did a survey and found out that teen pregnancy went up about 800%. It began when all that happened.
 
 [02:45:32] Art Bell:  
 So that was the turning point.

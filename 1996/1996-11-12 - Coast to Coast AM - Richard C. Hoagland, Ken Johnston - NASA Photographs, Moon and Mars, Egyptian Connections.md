@@ -823,11 +823,8 @@ Sure.
 [01:17:56] Richard C. Hoagland:  
 And I showed it at Ohio State, through Apollo 11, of course, Apollo 12, the landing south of the crater Copernicus. Apollo 13, which was launched at 13:13, and whose accident took place on the 13th, which was code named Aquarius and Odyssey. That was the call signs for the spacecraft, and whose patch signified a flying horse or three flying horses, Pegasus. Which, if you know your mythology, is really a code for Horus, the four Horus, the four sons of Horus, which of course are connected. Horus was the son of Osiris and Isis, i.e. Orion, and when Apollo 13 was originally designed to go to the moon, Horus, i.e. Pegasus, was located precisely on the lunar horizon of its projected landing site at the time it was supposed to land before the accident. And then Apollo 14, which had Leo precisely on the horizon, which of course is the Sphinx in Egypt at the base of the pyramid, and then Apollo 15, and 16, and 17, Apollo 16, for instance, whose lunar module was called Orion. Did you know that, Art?
 
-[01:19:23] Richard C. Hoagland:  
-Ah,
-
 [01:19:23] Art Bell:  
-No, I didn't.
+Uh, no, I didn't.
 
 [01:19:24] Richard C. Hoagland:  
 And on each of the Apollo missions, the lunar module was deliberately destroyed by NASA radio command. What they would do when the astronauts came back to the command module is they would disconnect the command module and the lunar module ascent stage, and then by radio command from Earth they would direct the lunar module to deorbit, to burn its rocket engines briefly, and then plop it back down on the moon surface to cause a shock wave, which would then be used to trigger the seismometers to measure moonquakes to basically give a kind of a CAT scan of the upper portions of the moon.
@@ -1052,7 +1049,7 @@ I know. Hang on a second. Hang on. I never said the Christian Coalition.
 You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on.
 
 [01:38:36] Art Bell:  
-Caller, let us be clear that-
+Well, caller, let us be clear that-
 
 [01:38:37] Richard C. Hoagland:  
 No, in fact, there was a columnist in Los Angeles-
@@ -1383,7 +1380,7 @@ What about it, Mr. Hoagland? Do you aspire to become a mason?
 [01:53:39] Richard C. Hoagland:  
 No.
 
-[01:53:41] Caller 5:  
+[01:53:41] Art Bell:  
 Okay.
 
 [01:53:42] Richard C. Hoagland:  
@@ -1581,7 +1578,13 @@ All right, caller.
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
-Again, again, there is a world leader, sir, sir, madam. I don't know what NASA's agenda is. All I know is the pattern of what they have done, which is to conceal what they're concealing, I don't think is a person. I think it is a process and a set of discoveries and a knowledge base that, if we were to all know about it and implement it, would change things for the better.
+Well, again, again, I don't-
+
+[02:03:35] Caller 11:  
+There is a world leader.
+
+[02:03:36] Richard C. Hoagland:  
+Sir, sir, madam. I don't know what NASA's agenda is. All I know is the pattern of what they have done, which is to conceal what they're concealing, I don't think is a person. I think it is a process and a set of discoveries and a knowledge base that, if we were to all know about it and implement it, would change things for the better.
 
 [02:04:00] Art Bell:  
 All right. Well, that's where your difference is, and you can see where she's coming from with her perspective. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
@@ -1692,13 +1695,13 @@ Well, that's the voltage.
 Yeah.
 
 [02:08:05] Richard C. Hoagland:  
-That's where the end machine and some of the rotating systems, you know,
+That's where the N machine and some of the rotating systems, you know,
 
 [02:08:09] Art Bell:  
 Mm-hmm.
 
 [02:08:09] Richard C. Hoagland:  
-that De Palma has been working with come in.
+that DePalma has been working with come in.
 
 [02:08:11] Caller 13 (Chris):  
 That's what I've been thinking about doing is building it using the sphere,
@@ -1707,7 +1710,13 @@ That's what I've been thinking about doing is building it using the sphere,
 Yeah.
 
 [02:08:14] Caller 13 (Chris):  
-and using a powerful motor to rotate it, and I think if I do that, I can generate a gravity field to surround it.
+and using a powerful motor to rotate it, and I figure if I do that,
+
+[02:08:18] Richard C. Hoagland:  
+There's a thing that-
+
+[02:08:19] Caller 13 (Chris):  
+I can generate a gravity field to surround it.
 
 [02:08:22] Richard C. Hoagland:  
 Well, the gravity aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.

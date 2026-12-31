@@ -959,7 +959,7 @@ Right. And that's it. And that's why it's a big decision because we had literall
 Do you have any idea how many did hear it?
 
 [01:16:44] Richard Picciotto:  
-I know a lot of people heard it. You know, we got a couple hundred people out. I've talked to a lot of people who heard it, you know, and you know, said thank God they heard it because they didn't know what was going on. You know, there were people that above me. I was on the 35th floor. There were people above me. I don't know how high the firemen got, because I wasn't up there. But I do know there was some, you know, some height in 35 into the 40s that heard the order and they evacuated.
+I know a lot of people heard it. You know, we got a couple hundred people out. I've talked to a lot of people who heard it, you know, and you know, said thank God they heard it because they didn't know what was going on. You know, there were people that above me. I was on the 35th floor. There were people above me. I don't know how high the firemen got, because I wasn't up there. But I do know there was some, you know, some higher than 35 into the 40s that heard the order and they evacuated.
 
 [01:17:17] Art Bell:  
 All right, so you started making your own way down, right?
@@ -2237,10 +2237,10 @@ They have to go, and you know, we could do it better, faster, and we had to get 
 Yeah, there's so many things about that day we're never going to know.
 
 [02:38:47] Richard Picciotto:  
-No, we're just never going to know. We're never going to find the bodies, and we're never going to know, except what was done to us.
+No.
 
-[02:38:55] Art Bell:  
-East of the Rockies, you're on the air with the chief. Hello. East of the Rockies, are you there? Going once, going twice, gone. West of the Rockies, you're on the air with the chief. Good morning.
+[02:38:48] Art Bell:  
+We're just never going to know. We're never going to find the bodies, and we're never going to know, except what was done to us. East of the Rockies, you're on the air with the chief. Hello. East of the Rockies, are you there? Going once, going twice, gone. West of the Rockies, you're on the air with the chief. Good morning.
 
 [02:39:08] Caller 13:  
 Good morning. I've heard stories where Bush has kind of ignored warnings about hijacking. And I'm wondering, do you think he's partly to blame because he didn't do more to get the security better in the airports before the attack happened?

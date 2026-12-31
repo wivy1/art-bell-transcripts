@@ -111,7 +111,7 @@ Well, I don't know. All right, well, fine. If you do that, fine. I don't know th
 That's what he did. But this morning, I'm giving you a chance to see what it is you would do.
 
 [00:20:56] Art Bell:  
-You know, I was thinking that guy said that everybody in the world should instantly be made to speak the same language, and I thought, you know, what guarantee is? You just automatically English, of course. Wrong. Probably be French. This is allegedly a true story. A man wanting to rob a downtown Bank of America in San Francisco walked into the branch and wrote, "This is a stickup, S-T-I-K-K-U-P. Put all your money, M-U-N-Y, in the bag." While standing in line waiting to give this note to the teller, he began to worry that someone might have seen him write the note and might call the police before he got up to the window. So he left the Bank of America, crossed the street to the Wells Fargo Bank. After waiting a few minutes in line, he hands this note to the Wells Fargo teller. She reads it, surmising from his spelling that he wasn't the brightest bulb in the harbor. She told him she could not accept this stick-up note because it was written on a Bank of America deposit slip, and that he'd either have to fill out a Wells Fargo deposit slip or go back to the Bank of America. Looking somewhat defeated, the man said, "Okay," and left. They arrested him just a few moments later, waiting in line at the Bank of America. First-time caller line, you're on the air. Hello.
+You know, I was thinking that guy said that everybody in the world should instantly be made to speak the same language, and I thought, you know, what guarantee is- You just automatically think English, of course. Wrong. Probably be French. This is allegedly a true story. A man wanting to rob a downtown Bank of America in San Francisco walked into the branch and wrote, "This is a stickup, S-T-I-K-K-U-P. Put all your money, M-U-N-Y, in the bag." While standing in line waiting to give this note to the teller, he began to worry that someone might have seen him write the note and might call the police before he got up to the window. So he left the Bank of America, crossed the street to the Wells Fargo Bank. After waiting a few minutes in line, he hands this note to the Wells Fargo teller. She reads it, surmising from his spelling that he wasn't the brightest bulb in the harbor. She told him she could not accept this stick-up note because it was written on a Bank of America deposit slip, and that he'd either have to fill out a Wells Fargo deposit slip or go back to the Bank of America. Looking somewhat defeated, the man said, "Okay," and left. They arrested him just a few moments later, waiting in line at the Bank of America. First-time caller line, you're on the air. Hello.
 
 [00:22:36] Caller 4:  
 Hello, Art.
@@ -1065,28 +1065,46 @@ Yeah.
 The smell was that bad.
 
 [00:56:43] Caller 18:  
-Yeah, no, I mean it scared him. Oh, oh, those things being around. But everybody out there knows they're out there, and nobody bothers them. And I mean, they're loud. 3:30 in the morning out there, they would wake everybody up because they're, you know, where some guy said that sounds like on the tape that you have where it sounds like he said a church steeple and someone yelling. Yes. No, no, no, that is a skunk ape.
+Yeah, no, I mean it scared him.
+
+[00:56:46] Art Bell:  
+Oh, oh.
+
+[00:56:46] Caller 18:  
+You know, those things being around. But everybody out there knows they're out there, and nobody bothers them. And I mean, they're loud. 3:30 in the morning out there, they would wake everybody up because they're, you know, where some guy said that sounds like on the tape that you have where it sounds like he said a church steeple and someone yelling.
+
+[00:57:09] Art Bell:  
+Yes.
+
+[00:57:09] Caller 18:  
+No, no, no, that is a skunk ape.
 
 [00:57:10] Art Bell:  
 Yeah.
 
 [00:57:11] Caller 18:  
-That is what they sound like. Yeah, this is the other one is a Bigfoot, but that is a skunk ape.
+That is what they sound like.
+
+[00:57:13] Art Bell:  
+Yeah, this is-
+
+[00:57:13] Caller 18:  
+The other one is a Bigfoot, but that is a skunk ape.
 
 [00:57:15] Art Bell:  
-Yeah, it's an authentic recording.
+Yeah, it's an authentic recording. And-
 
 [00:57:17] Caller 18:  
-And because that's exactly how they sounded out there at night of every night 3:30 in the morning.
+Because that's exactly how they sounded out there at night of every night 3:30 in the morning.
 
 [00:57:23] Art Bell:  
-And you're not afraid.
+And you're not afraid-
 
-[00:57:24] Caller 18:  
-Your clock.
+[00:57:25] Caller 18:  
+Can set your clock.
 
-[00:57:25] Art Bell:  
-You're not afraid of them.
+[00:57:26] Art Bell:  
+You're not afraid of them?
 
 [00:57:26] Caller 18:  
 Oh yeah, I moved back into town.
@@ -1098,10 +1116,16 @@ Oh, you did.
 Yeah,
 
 [00:57:29] Art Bell:  
-Because of the skunking.
+Because of the skunk ape?
 
 [00:57:31] Caller 18:  
-Oh yeah, this was and the guy across the street he packed up overnight and left. I mean, he was gone. You know, I'm sure if people were listening, you know, I wish they'd call in and let you know because I mean, everybody out there is seeing. And like one night, I called the police about it, and they just laughed at me.
+Oh yeah.
+
+[00:57:33] Art Bell:  
+This was after-
+
+[00:57:33] Caller 18:  
+And the guy across the street he packed up overnight and left. I mean, he was gone. You know, I'm sure if people were listening, you know, I wish they'd call in and let you know because I mean, everybody out there is seeing. And like one night, I called the police about it, and they just laughed at me.
 
 [00:57:49] Art Bell:  
 They did.
@@ -1224,16 +1248,22 @@ I'm all right, sir.
 Boy, I can see why most criminals are not terribly educated.
 
 [01:05:24] Art Bell:  
-Boy, you know, I guess you could be so nervous and so dumb, and a gun in your hand, and you scream, "Nobody move!" And your partner moves, and you have just issued the command, so you shoot the poor boy. Anyway,
+Boy, you know, I guess you could be so nervous and so dumb, and a gun in your hand, and you scream, "Nobody move!" And your partner moves, and you have just issued the command, so you shoot the poor-
+
+[01:05:37] Caller 20:  
+Boy.
+
+[01:05:38] Art Bell:  
+Anyway,
 
 [01:05:38] Caller 20:  
 The guy you don't need is your partner.
 
-[01:05:39] Art Bell:  
-Yeah,
+[01:05:40] Art Bell:  
+Yeah, that's right.
 
-[01:05:40] Caller 20:  
-That's right. Boy, well, I'll tell you, after hearing some of the calls tonight and your question, I can see why we're not at the divine steering wheel.
+[01:05:41] Caller 20:  
+Boy, well, I'll tell you, after hearing some of the calls tonight and your question, I can see why we're not at the divine steering wheel.
 
 [01:05:47] Art Bell:  
 Ah, that's actually you put your finger on the overall point of the question in the first place, but it continues nevertheless, and I'll bet you have an answer.
@@ -1284,7 +1314,13 @@ Right.
 And that would make me think, what was I thinking at the time that I cast Satan out of heaven and onto the earth, where my children are, in which all the harm and hell would come to them?
 
 [01:07:57] Art Bell:  
-Actually, being God and knowing everything is going to happen. Right. You said it yourself. Wouldn't that be kind of a feedback loop from which one would only emerge, doubting that one is God? I mean, if you know everything that's going to happen, and you can't change anything essentially because you're going to do it, are you really God, or are you just on somebody's puppet string?
+Actually, being God and knowing everything is going to happen, right? You said it yourself.
+
+[01:08:05] Caller 21:  
+Mm-hmm.
+
+[01:08:06] Art Bell:  
+Wouldn't that be kind of a feedback loop from which one would only emerge, doubting that one is God? I mean, if you know everything that's going to happen, and you can't change anything essentially because you're going to do it, are you really God, or are you just on somebody's puppet string?
 
 [01:08:23] Caller 21:  
 Boy, that's a good question.
@@ -1380,19 +1416,31 @@ Well, in a way.
 Since I have free will, I can play cards in the middle of the freeway, but I'm going to suffer the consequences. I can't blame that on God, and God wants us to choose Him willingly. If we don't, we suffer the consequences.
 
 [01:11:24] Art Bell:  
-That's the question, however.
+Uh-huh.
 
-[01:11:26] Caller 23 (Fritz):  
+[01:11:25] Caller 23 (Fritz):  
+That's not his fault.
+
+[01:11:25] Art Bell:  
+The question, however.
+
+[01:11:27] Caller 23 (Fritz):  
 What would I do if I was God?
 
 [01:11:27] Art Bell:  
-That is the question.
+That is the question, yes.
 
-[01:11:29] Caller 23 (Fritz):  
-What would you do?
+[01:11:30] Caller 23 (Fritz):  
+No, what do you-
 
-[01:11:29] Art Bell:  
-No, no, no, no. Do differently. Yeah, do differently.
+[01:11:30] Art Bell:  
+What would you do- No, no, no, no.
+
+[01:11:32] Caller 23 (Fritz):  
+Do different.
+
+[01:11:32] Art Bell:  
+Yeah, do differently, yes.
 
 [01:11:32] Caller 23 (Fritz):  
 I would speed up the whole process so we can get this fiasco we call life over with.
@@ -2958,9 +3006,15 @@ Well, actually, I was trying the first, I was trying the wildcard line on the ce
 You're on a cell phone though, right?
 
 [02:16:28] Caller 47 (Mike):  
-Yeah, I got you on the wildcard line. Yeah. Why do you hate cell phones?
+Yeah, I got you on the wildcard line.
 
-[02:16:33] Art Bell:  
+[02:16:31] Art Bell:  
+Yeah. Mm.
+
+[02:16:32] Caller 47 (Mike):  
+I bet you hate cell phones.
+
+[02:16:34] Art Bell:  
 Only because of the way they sound.
 
 [02:16:35] Caller 47 (Mike):  
@@ -3099,13 +3153,25 @@ Yeah, and in fact, that flashed in my mind when you asked the question. But I me
 The way I look at it, though, he's won for you know, let's simply say, several hundred years. I think it'd be my time to win.
 
 [02:23:38] Art Bell:  
-You may have noticed I have a South Park T-shirt on tonight. No, no, I do. Really, I do. Yeah, if you check my webcam, you'll see.
+You may have noticed I have a South Park T-shirt on tonight?
 
-[02:23:46] Caller 50 (Keith):  
-Okay,
+[02:23:42] Caller 50 (Keith):  
+No.
 
-[02:23:47] Art Bell:  
-They caught. All right, take care. You know, in fact, I should even see what it looks like. My wife and I tried to do something during the last break that did not work out. We have four cats, as you know or may not know. We have four. We own four cats, and we tried to each hold two cats, putting all four, squeezing all four close enough together to get them in the camera view. And I've got a wild cat, and we've got a new, totally crackers cat, you know Yeti, and then the other two, and all together, let's see, that'd probably be about. I'm guessing around 50 pounds of cats all together, and we tried it. We, but we just couldn't sit there long enough with four cats. Didn't work. It almost didn't work violently. In fact,
+[02:23:43] Art Bell:  
+No? I do.
+
+[02:23:44] Caller 50 (Keith):  
+Oh, really?
+
+[02:23:45] Art Bell:  
+I do, yeah. If you check my webcam, you'll see.
+
+[02:23:47] Caller 50 (Keith):  
+Okay. Thanks a lot.
+
+[02:23:48] Art Bell:  
+All right, take care. You know, in fact, I should even see what it looks like. My wife and I tried to do something during the last break that did not work out. We have four cats, as you know or may not know. We have four. We own four cats, and we tried to each hold two cats, putting all four, squeezing all four close enough together to get them in the camera view. And I've got a wild cat, and we've got a new, totally crackers cat, you know Yeti, and then the other two, and all together, let's see, that'd probably be about. I'm guessing around 50 pounds of cats all together, and we tried it. We, but we just couldn't sit there long enough with four cats. Didn't work. It almost didn't work violently. In fact,
 
 [02:26:38] Art Bell:  
 It's a Friday night, Saturday morning. Anything goes, kind of night. Open lines all the way, and we'll get right back to it.

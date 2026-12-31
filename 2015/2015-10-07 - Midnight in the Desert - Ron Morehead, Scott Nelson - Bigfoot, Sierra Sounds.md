@@ -380,7 +380,13 @@ A regular conversation.
 For a married couple, yes. You can hear a human say something in the background. What is that?
 
 [00:39:07] Ron Morehead:  
-That was Warren Johnson, who was basically the oracle up there for us until he passed away. And or unless he wasn't there and I was, then I would be the one that would call out to them or we tried to entice them. We at first we were intimidated by it because the sounds are pretty intimidating. But after a while, you realize they weren't gonna break through the shelter at us, and they knew we wasn't gonna shoot at them. We all had guns. We're hunters, a hunting camp.
+That was Warren Johnson, who was basically the oracle up there for us until he passed away. And or unless he wasn't there and I was, then I would be the one that would call out to them or we tried to entice them. We at first we were intimidated by it because the sounds are-
+
+[00:39:24] Art Bell:  
+Yes.
+
+[00:39:24] Ron Morehead:  
+Pretty intimidating. But after a while, you realize they weren't gonna break through the shelter at us, and they knew we wasn't gonna shoot at them. We all had guns. We're hunters, a hunting camp.
 
 [00:39:35] Art Bell:  
 Uh-huh.
@@ -1055,7 +1061,7 @@ Right.
 But the whooping sounds have different intonations and they're not meant directed at the humans that are present. I don't believe, and they are meant to some type of a signal to another one, and it isn't until they get past that stage that they start making their sounds.
 
 [01:19:38] Art Bell:  
-Okay, in this rock cracking audio that we have, is it one creature you believe cracking these rocks, or is it communicate? Are we hearing a communication back and forth? Are there two creatures involved?
+Okay, in this rock cracking audio that we have, is it one creature you believe cracking these rocks, or is it a communica- Are we hearing a communication back and forth? Are there two creatures involved?
 
 [01:19:52] Ron Morehead:  
 You're hearing two. There was two. There was back and forth. They were from different directions. I recorded that that night, and that's the night I actually got to see one, and you'd have one over here and then another one a couple hundred feet away, and they were either hitting rocks or banging wood.

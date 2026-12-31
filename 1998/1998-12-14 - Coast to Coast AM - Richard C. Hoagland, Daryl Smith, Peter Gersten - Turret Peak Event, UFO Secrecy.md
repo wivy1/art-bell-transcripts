@@ -1103,10 +1103,10 @@ Yes.
 Well, today I got an email from an individual who signs his name and underneath his name on an email he puts NASA some subcontractor. So I assume he speaks and is a representative of NASA. Not only that, on the distribution list of his emails is the NASA administrator, and he emailed me today, threatening, and I think he might even said he already had done that, downloaded the CAUS website, and was going to submit what I had written on there and posted on that to the Bar Association of Arizona to have me declared incompetent to practice law based on what's on my website.
 
 [01:06:30] Art Bell:  
-Oh, my goodness! And this is NASA talking.
+Oh, my goodness!
 
-[01:06:30] Peter Gersten:  
-This is two evidence where he signs his name as a NASA subcontractor, and also on the distribution list of the emails that he sent this to me is the administrator of NASA,
+[01:06:31] Peter Gersten:  
+And this is NASA talking. This is two evidence where he signs his name as a NASA subcontractor, and also on the distribution list of the emails that he sent this to me is the administrator of NASA,
 
 [01:06:44] Art Bell:  
 Goldin.
@@ -1324,8 +1324,11 @@ Like that, yes.
 [01:21:39] Peter Gersten:  
 Good evening.
 
-[01:21:42] Richard C. Hoagland:  
-Good evening, Peter.
+[01:21:41] Art Bell:  
+Good e-
+
+[01:21:41] Richard C. Hoagland:  
+Peter.
 
 [01:21:42] Peter Gersten:  
 Welcome, Richard.
@@ -2838,7 +2841,7 @@ This is Beth from Minnesota.
 Hello, Beth.
 
 [03:00:53] Caller 20 (Beth):  
-I want to clarify. You know, I listen to your program every night because I work at night, and I hear things, and sometimes I'm not sure if I'm hearing them correctly or remembering correctly. Did you not have? I think it was a prophet who was on who said that President Clinton was going to be the one to blow everything wide open on the UFO situation in America. And the government -
+And I want to clarify. You know, I listen to your program every night because I work at night, and I hear things, and sometimes I'm not sure if I'm hearing them correctly or remembering correctly. Did you not have? I think it was a prophet who was on who said that President Clinton was going to be the one to blow everything wide open on the UFO situation in America. And the government -
 
 [03:01:14] Art Bell:  
 I'm sure one time or another I did. Yes.

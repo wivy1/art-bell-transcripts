@@ -376,16 +376,13 @@ Yeah, and so I invite your audience to. I'd like to mention one other thing here
 Yes.
 
 [00:35:21] Caller 5 (Dan):  
-Because the Braille is does not have an identity. It does not have the variables in it which script or print does.
+Because the Braille is does not have an identity. It does not have the variables in it which script or print does. So, uh, I-
 
-[00:35:31] Art Bell:  
-So you're jumping around. You're jumping around a lot on me here. We started out with pyramids and more.
+[00:35:32] Art Bell:  
+You're jumping around. You're jumping around a lot on me here. We started out with pyramids and Mobius figure eights.
 
 [00:35:36] Caller 5 (Dan):  
-Right.
-
-[00:35:37] Caller 5 (Dan):  
-Okay. The project that I'm working on actually uses a form of Braille in it, and I'm hoping I'm getting ready to build model number two, and I'm hoping to tie this in to some high-tech accoutrements and the bridge between the pyramid energy and the other involves Braille codes, which are placed within the tubes of the pyramids.
+Right. Okay. The project that I'm working on actually uses a form of Braille in it, and I'm hoping I'm getting ready to build model number two, and I'm hoping to tie this in to some high-tech accoutrements and the bridge between the pyramid energy and the other involves Braille codes, which are placed within the tubes of the pyramids.
 
 [00:36:08] Art Bell:  
 Whoa!
@@ -1350,7 +1347,13 @@ Well, trying to get a fix on the movie, really. Be honest with you, it just boun
 Well, now, now, I don't want to give away the movie because a lot of people have yet to enjoy it or be disgusted by it, whatever the case is. But I guess I'm going to have to go see it soon. I can't hold out much longer.
 
 [01:37:22] Caller 12 (Dave):  
-I make you best. All right. Thank you.
+I think you best.
+
+[01:37:23] Art Bell:  
+All right.
+
+[01:37:24] Caller 12 (Dave):  
+Thank you.
 
 [01:37:24] Art Bell:  
 Thank you. Take care. So there's one who didn't like it. Well, it's like anything else. ID4 or any of the materials that I've received, or the inquiry, scientific inquiry. You know, there's always a critic for everything, and so you just do the best you can. And some are going to like whatever you do, and some are going to hate whatever you do. That's something I've learned doing this job. When you talk to millions of people at one time, no matter what you say, no matter what you do, there will be critics. There will be people who will not believe it. That's why I say, no matter what kind of smoking gun for the existence of aliens or anything else that you would come up with, we are now in a day and age where it's not going to be believed by everybody anyway. So you do what you can. West of the Rockies, you're on the air. Hi.
@@ -2010,8 +2013,11 @@ We, by the way, we're on in Tucson. You know, on KTUC.
 [02:04:48] Caller 24 (Tucson John):  
 Right, but you're not on the first hour there.
 
+[02:04:51] Art Bell:  
+Ah.
+
 [02:04:51] Caller 24 (Tucson John):  
-I'll pick you up at 11 o'clock. There, I can pick him up better out of Albuquerque than I can out of Phoenix.
+I pick you up at 11 o'clock there. I can pick 'em up better out of Albuquerque than I can out of Tucs- uh, Phoenix.
 
 [02:04:58] Art Bell:  
 I've got you.
@@ -2402,10 +2408,7 @@ Fantastic. A comment, if I may, about Independence Day.
 You certainly may.
 
 [02:24:45] Caller 30 (Dave):  
-As a tiger flick, that's going to be awful hard to compete with.
-
-[02:24:49] Caller 30 (Dave):  
-It was exciting, a little bit disappointing in a couple areas. One is the references to Roswell said it happened in the mid '50s, and we all know it was July 7th, 1947.
+As a tiger flick, that's going to be awful hard to compete with. It was exciting, a little bit disappointing in a couple areas. One is the references to Roswell said it happened in the mid '50s, and we all know it was July 7th, 1947.
 
 [02:25:01] Art Bell:  
 Yeah, we do.
@@ -2717,7 +2720,7 @@ This is Lynn, Fort Wayne, Indiana.
 Yes, sir.
 
 [02:34:24] Caller 34 (Lynn):  
-I taped that Wayne Green show you had of him and Bob Beck. My
+I taped that Warren Green show you had of him and Bob Beck. My
 
 [02:34:28] Unknown Speaker 1 (recording):  
 First-time callers call area 702-727-1222.
@@ -2786,13 +2789,19 @@ Right.
 And we kept telling him, Lenny, you know, sooner or later something's going to happen, but you know, you still got to live your life, I guess.
 
 [02:35:58] Art Bell:  
-Yeah. Okay. Well,
+Yeah. God, that's-
 
 [02:35:59] Caller 34 (Lynn):  
-Well, I thought I'd just pass that on, and I hope you can get Wayne Green back on there sometime.
+Okay, well, I thought I'd just pass that on, and I hope you can get Warren Green back on there sometime.
 
 [02:36:04] Art Bell:  
-That's Wayne Green. Have you looked into the protease inhibitors? Are they?
+That's Wayne Green. Have you looked-
+
+[02:36:06] Caller 34 (Lynn):  
+Wayne Green, I'm sorry.
+
+[02:36:06] Art Bell:  
+Have you looked into the protease inhibitors? Are they-
 
 [02:36:10] Caller 34 (Lynn):  
 Ah, he's taken God. He's taken about four different ones. His boyfriend was taking them, but they told him that with the machine, he can't take the medication, so he stayed off his medication, and he still they strap it to their ankles.

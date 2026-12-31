@@ -426,13 +426,19 @@ Well, I wonder. I wonder how they're going to keep the fungus on this side of th
 Well, maybe if it doesn't sail that way, we'll release a fungicide that'll destroy all the oranges in Florida.
 
 [00:41:16] Art Bell:  
-You would destroy our oranges if we destroy your hemp. I mean that-that's actually. I've got to be frank with you, sir. That sounds like a threat.
+You would destroy our oranges if we destroy your hemp?
 
-[00:41:28] Caller 6:  
-Well, what?
+[00:41:20] Caller 6:  
+Why not?
+
+[00:41:20] Art Bell:  
+I mean, that-that's actually- I've got to be frank with you, sir. That sounds like a threat.
+
+[00:41:27] Caller 6:  
+Hmm. Well, what?
 
 [00:41:29] Art Bell:  
-What do you mean?
+What do you mean, "Hmm"?
 
 [00:41:30] Caller 6:  
 Just stomp all over everyone else.
@@ -1686,7 +1692,13 @@ Yeah, it is. I mean, I have to say that there are some scientists that are invol
 First-time caller line, you're on the air with Pat Mooney in Canada.
 
 [02:03:21] Caller 16:  
-Well, yes. Good evening. I early. Good morning. I should say. Thanks for taking my call. I heard Dr. Vandana Shiva speak up in Canada, and she said that the Monsanto. She's a national, I mean international, known physicist, and she said that Monsanto wanted to own the essence of life, and that and that's what this was about. And she had urged people who live in cities and every place to start collecting seeds, and one of the things that she said was that even though people were dying with the famine, they always saved the seeds because the seeds was the essence of life.
+Well, yes. Good evening. Early good morning, I should say. Thanks for taking my call.
+
+[02:03:26] Art Bell:  
+Sure.
+
+[02:03:26] Caller 16:  
+I heard Dr. Vandana Shiva speak up in Canada, and she said that the Monsanto. She's a national, I mean international, known physicist, and she said that Monsanto wanted to own the essence of life, and that and that's what this was about. And she had urged people who live in cities and every place to start collecting seeds, and one of the things that she said was that even though people were dying with the famine, they always saved the seeds because the seeds was the essence of life.
 
 [02:03:57] Art Bell:  
 Of course.

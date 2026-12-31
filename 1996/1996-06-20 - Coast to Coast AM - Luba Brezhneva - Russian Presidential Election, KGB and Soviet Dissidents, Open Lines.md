@@ -58,10 +58,10 @@ So, but what what most important for me? It's not who will be the president, but
 Yes.
 
 [00:09:59] Luba Brezhneva:  
-Like any human being, he has his own shortcomings. Of course, for he is a teen soldier. His education, for me, and his political activity has been at the level of the military barracks. He lacks the modesty of a Marshal Zhukov, for example. I knew Marshal Zhukov very well, but he is more honest, smart, and decent than the rest. And that's something in the situation that will come very soon. It's not if he's not killed or in some way brought under control, and if Yeltsin lets him replace the people surrounding the president, then we can hope that General Lebed will be able to solve the main problems that Russia has, not only Russia but the whole world. I mean the nuclear situation. You know that in the former Soviet Union there are more than 6 million warheads right now. And the second is the problem is the corruption and crime. We cannot also rule out the possibility of a conflict between two strong personalities like Lebed and Yeltsin, and it seems to me that General Lebed isn't capable of compromise. Is the portrait of General Lebed like I see? By the way, General Lebed is the first in the whole history of Russia, the first military person who participates in the race for power. That Russia never had any experience with the, you know, professional military president or with any military dictator. All right,
+Like any human being, he has his own shortcomings. Of course, for he is a teen soldier. His education, for me, and his political activity has been at the level of the military barracks. He lacks the modesty of a Marshal Zhukov, for example. I knew Marshal Zhukov very well, but he is more honest, smart, and decent than the rest. And that's something in the situation that will come very soon. It's not if he's not killed or in some way brought under control, and if Yeltsin lets him replace the people surrounding the president, then we can hope that General Lebed will be able to solve the main problems that Russia has, not only Russia but the whole world. I mean the nuclear situation. You know that in the former Soviet Union there are more than 6 million warheads right now. And the second is the problem is the corruption and crime. We cannot also rule out the possibility of a conflict between two strong personalities like Lebed and Yeltsin, and it seems to me that General Lebed isn't capable of compromise. Is the portrait of General Lebed like I see? By the way, General Lebed is the first in the whole history of Russia, the first military person who participates in the race for power. That Russia never had any experience with the, you know, professional military president or with any military dictator.
 
 [00:11:44] Art Bell:  
-Let's take the best case situation, Luba. If General Lebed is successful and Mr. Yeltsin allows him to purge some of the corrupt officials in the government, there now, is it likely he will be the next president?
+All right, let's take the best case situation, Luba. If General Lebed is successful and Mr. Yeltsin allows him to purge some of the corrupt officials in the government, there now, is it likely he will be the next president?
 
 [00:12:02] Luba Brezhneva:  
 If he if he will survive, he'll I don't know because he has. It seems to me that he can be killed, murdered.
@@ -816,10 +816,10 @@ Yes, hello. You're on the air. We don't screen calls. Go.
 Okay. That's all. I finished.
 
 [01:08:56] Art Bell:  
-Yes, we have somebody else though. Oh,
+Yes, we have somebody else though. Are you-
 
 [01:08:58] Luba Brezhneva:  
-Okay, good.
+Oh, okay, good.
 
 [01:08:59] Art Bell:  
 Are you there?
@@ -1033,7 +1033,19 @@ It's in the Ural.
 Ural.
 
 [01:16:57] Luba Brezhneva:  
-Ural. Yes, it's in Magnitogorsk, Chelyabinsk. Okay,
+Ural. Yes, it's in-
+
+[01:16:58] Art Bell:  
+Ural Mountains.
+
+[01:16:59] Luba Brezhneva:  
+Magnitogorsk, Chelyabinsk.
+
+[01:17:01] Caller 11 (Strangelove):  
+Okay.
+
+[01:17:01] Luba Brezhneva:  
+Uh-huh.
 
 [01:17:01] Caller 11 (Strangelove):  
 Well, Chelyabinsk is sort of like Los Alamos here, and there's only about 120 metric tons of plutonium that is weapons grade in this former Soviet Union, and can burn it in their BN-600 reactor, the fast reactor up in Beloyarsk, and they have plans to build more fast reactors. And in our country, the Clinton administration decided to cancel the integral fast reactor, which would have burned all the weapons plutonium in our country. I was wondering if Yeltsin could have had the plant up and running last year, but the Duma was pressured by environmental groups and Greenpeace and all these other left-wing organizations. Do you have any thoughts on that?
@@ -1530,13 +1542,13 @@ Well, I'm a libertarian, and I just heard him, you know, talk about the seriousn
 Well, if you think Harry Browne is not viable, how and. well, I won't use his name. How in the heck do you think Jack Kevorkian would be viable?
 
 [02:10:36] Caller 21:  
-Why don't? But I think it'll be you know you're talking about the dark horse politics about Bill. I mean, there's no darker a horse than Jack Kevorkian.
+Well, I don't. But I think it'll be you know you're talking about the dark horse politics about Bill. I mean, there's no darker a horse than Jack Kevorkian.
 
 [02:10:47] Art Bell:  
-Well, you're right about that. Yeah, you're right. Yeah, there's no darker horse. No, nobody less likely to become fun.
+Well, you're right about that. Yeah, you're right. Yeah, there's no darker horse. No, nobody less likely to become-
 
-[02:10:52] Caller 21:  
-We need some laughter in the White House. Why not? Why not? Are you familiar with Jello Biafra?
+[02:10:50] Caller 21:  
+Yeah, we need, we need fun. We need some laughs in the White House. Why not? Why not? Are you familiar with Jello Biafra?
 
 [02:10:59] Art Bell:  
 Yes.
@@ -1604,7 +1616,10 @@ I believe Bill Cosby would be.
 Bill Cosby.
 
 [02:12:37] Caller 22 (Dick):  
-Yeah, I mean, he was a hospital corpsman in the Navy, who served with the Marines during the Vietnam War. He's got a doctorate in psychology, so he's a learned man. And I mean, if I would vote for him because I firmly believe that I am not racist at all. And if we were to put in a man like Bill Cosby, I mean, I think that bring a little humor to the White House.
+Yeah, I mean, he was a hospital corpsman in the Navy, who served with the Marines during the Vietnam War. He's got a doctorate in psychology, so he's a learned man. And I mean, if I would vote for him because I firmly believe that I am not racist at all. And if we were to put in a man like Bill Cosby, I mean, I think that-
+
+[02:13:07] Art Bell:  
+Bring a little humor to the White House.
 
 [02:13:09] Caller 22 (Dick):  
 Well, sometimes maybe that's what is needed too. You know.
@@ -1956,16 +1971,22 @@ Somebody just sent me this. Art, without virtuous citizens, there is no true dem
 Or this, James Madison, democracy presupposes the virtue of its individual citizens. You're damn right. Same answer. If the American people elect Bill Clinton, they are laughing at honor, honesty, civic responsibility, and the wisdom of our founding fathers. Why do you think I'm so depressed? You're exactly right, whoever you are, David. Thank you. Or this: Hi, Art. After the day I had, I thought I'd turn on my friend and get some respite from the arena. But it seems that your topic tonight is depressing you. Yes, you're exactly right. That's Diane down in L.A. She's you're right, Diane, and that tells you why I don't frequently do this. But the news and the events of the day have forced me into this. I mean, what's going on at the White House is astounding. This whole FBI thing is astounding. It is the most profound, horrible violation of rights that I've seen in a long time. And if you saw the Senate testimony yesterday, Diane, it can't be ignored. It has to be talked about. This is horrible, and the American people aren't even reacting. I mean, even Joe Biden. Joe, I'll defend a Democrat anytime Biden was astounded yesterday. Even if if the whole thing is a blunder, it's ineptitude, it's ignorance. It's on and on and on he went, and the American people are not are are not responding to this. They apparently don't know what's going on, and Bob Dole isn't telling them. Bob Dole is not using what is so obviously here right now, and he proffered sort of a weak little joke. That was the only reaction from Bob Bob Dole yesterday. And if Bob Dole isn't going to use something like this, then what kind of campaign can we expect out of Bob Dole? You tell me. As somebody else writes, if Bob Dole is a good man who can't win, and Bill Clinton is a bad man who will win, what does that make H. Ross Perot? My answer to you would be H. Ross Perot was kind of a crazy but good man who could have won. I knew at the time that I voted for Ross Perot that he was kind of kind of half crazy, and that he probably wouldn't last the term. But you know what I thought Mr. Perot would have done, and I'm sure he would have, is he would have gone to Washington like Mr. Smith, and he would have started bashing heads together, and he would have disturbed the force terribly, and I was really looking forward to that. Oh yeah, he'd have flown off the handle, and he probably really, really just stood Washington on its head for a year or two. But that's what Washington needs, and I'll tell you this: much as much respect as I have for Bob Dole, and he is an honorable man. He will not stand Washington on its head. Bob Dole's background is a long and honorable one of working inside the system. Mr. Clinton is the system. So, there is a difference between the two men. But the difference right now that makes makes me depressed is that Mr. Dole is not a campaigner. If he was, he'd be out there right now. This is the opportunity of a lifetime, and what do we get? A joke, a weak joke yesterday from Bob Dole. You think I'm wrong? Come on ahead. Let's talk about it. If you can pick apart what I'm saying logically, not emotionally, come ahead. I want to talk to you.
 
 [02:29:26] Art Bell:  
-West of the Rockies, you're on the air. Hello. Hi,
+West of the Rockies, you're on the air. Hello.
 
 [02:29:28] Caller 27 (Phil):  
-Art. Phil in Downey, California.
+Hi, Art. Phil in Downey, California.
 
 [02:29:30] Art Bell:  
 Hi, Phil.
 
 [02:29:30] Caller 27 (Phil):  
-I was going to just preface my main point by just suggesting that maybe your company could provide you with a couple of bodyguards going over there. I mean, you know, you must have made your company a couple of zillion dollars over the years. I think they could afford to give you a couple of bodyguards. Bodyguards. Bodyguards to you know to Moscow or to.
+I was going to just preface my main point by just suggesting that maybe your company could provide you with a couple of bodyguards going over there. I mean, you know, you must have made your company a couple of zillion dollars over the years. I think they could afford to give you a couple of bodyguards.
+
+[02:29:50] Art Bell:  
+Bodyguards?
+
+[02:29:51] Caller 27 (Phil):  
+Bodyguards to, you know, to Moscow or to-
 
 [02:29:54] Art Bell:  
 Yeah, I don't want to walk around with bodyguards. I you know I could do that. I had them up at the book signing, and I don't generally like that. I'll try to be. I mean, in Moscow, I am nobody. They're not going to know who I am. I'm an American, and look, I'll just take my chances and I'll play it safe. So,
@@ -1982,7 +2003,13 @@ You know, well, they can keep 10 paces behind you. You know, they're not going t
 But anyway, my main point was I had this strange feeling that the Republicans don't want to win this election somehow. I mean, you know, Bob Dole against this young, this this young guy. I don't know whether something to do with the new world order. They want him to win. Conspiracy between parties or something. I mean, I just have this just crazy feeling that they don't want to win, and I just can't put my finger on it.
 
 [02:30:48] Art Bell:  
-Well, I'm not sure I'd go that far. I think that what happened. I appreciate your call. I think what happened is Bob Dole is a good man. Bob Dole is an honest man. Bob Dole is a patriot. Bob Dole, in in and for a lot of people, earned what he has now. He did. He's put a lot of very hardworking, faithful years into this country. He's not always done what people like. He's compromised. That was his job. And it was sort of a tenure, almost a tenure kind of deal. Pat Buchanan was not going to win; was not going to be the nominee. When it came down to Pat Buchanan and Bob Dole, as it did, I knew at that moment where it was going. I knew Pat wasn't going to win, couldn't win, and I knew Bob Dole was going to. And that's when my depression began to set in long ago. So it accounts for my lethargic attitude now about the elections. I guess that's the right word, lethargic. I'm just not excited. In years past, elections past, and I've gone through a lot of them now in talk radio. I managed to get excited. Maybe I will yet, but I sure am not right now. East of the Rockies, you're on the air. Hello. Yes.
+Well, I'm not sure I'd go that far. I think that what happened. I appreciate your call. I think what happened is Bob Dole is a good man. Bob Dole is an honest man. Bob Dole is a patriot. Bob Dole, in in and for a lot of people, earned what he has now. He did. He's put a lot of very hardworking, faithful years into this country. He's not always done what people like. He's compromised. That was his job. And it was sort of a tenure, almost a tenure kind of deal. Pat Buchanan was not going to win; was not going to be the nominee. When it came down to Pat Buchanan and Bob Dole, as it did, I knew at that moment where it was going. I knew Pat wasn't going to win, couldn't win, and I knew Bob Dole was going to. And that's when my depression began to set in long ago. So it accounts for my lethargic attitude now about the elections. I guess that's the right word, lethargic. I'm just not excited. In years past, elections past, and I've gone through a lot of them now in talk radio. I managed to get excited. Maybe I will yet, but I sure am not right now. East of the Rockies, you're on the air. Hello.
+
+[02:32:34] Caller 28:  
+Hello, Art Bell?
+
+[02:32:35] Art Bell:  
+Yes.
 
 [02:32:35] Caller 28:  
 Oh, I'm calling about you and Barb, your conversation.
@@ -1997,19 +2024,25 @@ About Dewey.
 Ah, yes.
 
 [02:32:42] Caller 28:  
-She mentioned that Dewey didn't win, that Roosevelt did. That was between Truman.
+She mentioned that Dewey didn't win, that Roosevelt did. That was between Truman and Dewey.
 
 [02:32:49] Art Bell:  
-That that's that's correct. Well, the idea was the miracle.
+That that's that's correct. Well,
+
+[02:32:51] Caller 28:  
+Yeah.
+
+[02:32:51] Art Bell:  
+The idea was the miracle.
 
 [02:32:53] Caller 28:  
-I know,
+I know.
 
 [02:32:53] Art Bell:  
-I know,
+And-
 
 [02:32:54] Caller 28:  
-And I'm hoping for one.
+I know, and I'm hoping for one.
 
 [02:32:55] Art Bell:  
 Well, it will take, in my opinion, divine intervention.

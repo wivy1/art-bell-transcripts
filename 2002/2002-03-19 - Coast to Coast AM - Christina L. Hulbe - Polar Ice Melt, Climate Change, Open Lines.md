@@ -74,7 +74,13 @@ Hello.
 Yeah. Hi. You know, I was thinking that these findings are only startling to us because we don't have a historical precedent.
 
 [00:25:57] Art Bell:  
-No, of course we don't. Right. And we're sort of not supposed to. These things generally, you know, supposed to take millions of years in scale, and so any particular generation is not supposed to notice this stuff.
+No, of course we don't.
+
+[00:25:58] Caller 2:  
+Right.
+
+[00:25:58] Art Bell:  
+And we're sort of not supposed to. These things generally, you know, supposed to take millions of years in scale, and so any particular generation is not supposed to notice this stuff.
 
 [00:26:09] Caller 2:  
 Well, it sounds similar to a convection where the north would be like the top of a surface water, and the South Pole sounds like the bottom, and that the currents are convectioning water across the surface of the Earth like that.
@@ -148,7 +154,13 @@ Yes, sir.
 And I was going to I called and said that motor oil, you know, causes a car to run cooler. Well, we're taking all the oil out of the ground.
 
 [00:29:56] Art Bell:  
-Well, it causes it runs smoother. It stops the friction, which prevents heat. If you suddenly run out of oil, your engine heat it will go slamming against the right-hand side, of course, and you'll burn up your engine. So,
+Well, it causes it to run smoother. It stops the friction, which prevents heat. If you run out-
+
+[00:30:01] Caller 4 (Jay):  
+Right.
+
+[00:30:02] Art Bell:  
+If you suddenly run out of oil, your engine heat it will go slamming against the right-hand side, of course, and you'll burn up your engine. So,
 
 [00:30:11] Caller 4 (Jay):  
 And so what? You know, it may seem logical to me that if we're taking all this oil out of the ground, couldn't we be causing friction, which would cause heat, which is going to cause the earth to warm up?
@@ -558,10 +570,16 @@ Or both.
 It could very well be both. We don't really know. We know we're putting CO2 in the atmosphere. We know that the planet is warming. We can look at things like the greening of the Northern Hemisphere. We know that the density of vegetation and the growing season in the Northern Hemisphere has been increasing. We can look at the date of emergence of insects. All sorts of things are showing us that there are changes occurring. And you know, on some level, regardless of the cause of the change, it's happening. And we need to be aware of it, and we need to understand what we do in response to that. One of the things that's a big topic for West Antarctic research area that I really focus on a lot is sea level rise and how natural variability in the West Antarctic system could affect sea level in the future. And that's an important topic. But regardless of what happens with the Antarctic ice, we know that the planet is warming. We know that sea level is rising. That's happening because mountain glaciers all around the planet are melting, and it's happening because the surface layer of the ocean is warming, and therefore expanding. You know, if you live in Mauritius, it's bad news, and that. So while we need to try to put all these things into some global climate change perspective and into some you know decadal oscillation, millennial oscillation perspective, it's happening, and we need to be aware of it.
 
 [01:10:21] Art Bell:  
-All right, here's another one. The circulation of the North Atlantic conveyor transports warm tropical water north to the polar areas via the Gulf Stream, North Atlantic currents, once north, salty warm water cools and sinks to the bottom of the ocean. Process that draws more warm surface water from the south. The north-south conveyor is what keeps northern Europe far warmer than the Canadian provinces, or perhaps even Alaska, right at about the same latitude. Now, I read an article recently saying that they're measuring as much as perhaps a 40% slowing of the Gulf Stream. Right. If this stops, oh,
+All right, here's another one. The circulation of the North Atlantic conveyor transports warm tropical water north to the polar areas via the Gulf Stream, North Atlantic currents, once north, salty warm water cools and sinks to the bottom of the ocean. Process that draws more warm surface water from the south. The north-south conveyor is what keeps northern Europe far warmer than the Canadian provinces, or perhaps even Alaska, right at about the same latitude. Now, I read an article recently saying that they're measuring as much as perhaps a 40% slowing of the Gulf Stream.
+
+[01:10:56] Christina L. Hulbe:  
+Right.
+
+[01:10:56] Art Bell:  
+If this stops-
 
 [01:10:58] Christina L. Hulbe:  
-That's a phenomenal measurement. That's a result that so before I came here to Portland State, I spent three years working at NASA, and that's a result that was developed in the time I was there. It was very exciting. When we look at, as I, you know I've talked repeatedly now about the ice core record and about millennial scale oscillations and things like that. One of the key areas that we look to to explain global-scale changes in climate is the North Atlantic Ocean, and we do that because of what you've just described, what's called the thermohaline conveyor of the ocean. So we've got a lot of solar insolation. A lot of the sun's energy is focused in the tropical areas around the equator. The ocean water is warmed there. It travels north. As it travels north, it releases the heat. It gets cool, as you said. So one of the possible explanations for changes within the glacial climate that could explain these large-scale temperature variations, you know, several degrees, is changes in the rate of that North Atlantic water densification, changes in the rate at which that water is sinking, and it's a thing. It's been kind of colloquially called a salt oscillator. So essentially, that you have, you know, over centuries changes in the saltiness of the North Atlantic due to ocean circulation processes that change the rate of the deep water formation, the rate of the ocean circulation, and a thing that was observed using satellite observations of sea surface height was that there is some kind of natural oscillation in the North Atlantic. That when you have very vigorous Gulf Stream delivering a lot of warm water, a lot of warm salty water to the North Atlantic, the system kind of backs up. You get more water. You're supplying new salty warm water faster than it can cool, and densify, and sink, and that causes the circulation to slow down. And then eventually, that water starts to densify, starts to sink, and it reinvigorates the circulation. So I think what you've been reading about is probably that oscillation. So there are on decade time scales these changes in the rate of the circulation. It's not that the circulation is shutting down so much that there's some internal oscillation going on.
+Oh, this is- that's a phenomenal measurement. That's a result that so before I came here to Portland State, I spent three years working at NASA, and that's a result that was developed in the time I was there. It was very exciting. When we look at, as I, you know I've talked repeatedly now about the ice core record and about millennial scale oscillations and things like that. One of the key areas that we look to to explain global-scale changes in climate is the North Atlantic Ocean, and we do that because of what you've just described, what's called the thermohaline conveyor of the ocean. So we've got a lot of solar insolation. A lot of the sun's energy is focused in the tropical areas around the equator. The ocean water is warmed there. It travels north. As it travels north, it releases the heat. It gets cool, as you said. So one of the possible explanations for changes within the glacial climate that could explain these large-scale temperature variations, you know, several degrees, is changes in the rate of that North Atlantic water densification, changes in the rate at which that water is sinking, and it's a thing. It's been kind of colloquially called a salt oscillator. So essentially, that you have, you know, over centuries changes in the saltiness of the North Atlantic due to ocean circulation processes that change the rate of the deep water formation, the rate of the ocean circulation, and a thing that was observed using satellite observations of sea surface height was that there is some kind of natural oscillation in the North Atlantic. That when you have very vigorous Gulf Stream delivering a lot of warm water, a lot of warm salty water to the North Atlantic, the system kind of backs up. You get more water. You're supplying new salty warm water faster than it can cool, and densify, and sink, and that causes the circulation to slow down. And then eventually, that water starts to densify, starts to sink, and it reinvigorates the circulation. So I think what you've been reading about is probably that oscillation. So there are on decade time scales these changes in the rate of the circulation. It's not that the circulation is shutting down so much that there's some internal oscillation going on.
 
 [01:13:52] Art Bell:  
 They did theorize in that article though that it could lead to a stoppage, virtually.
@@ -966,10 +984,10 @@ Mm-hmm.
 These days, I watch a lot of that. I.
 
 [01:51:28] Art Bell:  
-The Fox News, sir, just did a big report on everything we've been talking about tonight on the Arctic
+The Fox News, sir, just did a big report on everything we've been talking about tonight on the Antarctic.
 
-[01:51:37] Caller 9:  
-On the really.
+[01:51:36] Caller 9:  
+Oh, on- on the- oh, really?
 
 [01:51:38] Art Bell:  
 Oh yes, Fox News just did a big report on that. So I don't know. You said you were conservative and a Republican. You might want to check that out. Fox News is doing reporting. In fact, actually, everybody is right now. You wonder if this is going to provide the needed shock to the political system. You know, this event will it provide the needed shock to the political system so that people like the professor will get more funding and we will begin to understand what is going on because it will affect us profoundly. It will affect us profoundly. A wild card line. You're on the air. Hello,
@@ -1005,7 +1023,7 @@ If I may,
 You may.
 
 [01:52:41] Caller 10 (the Sage):  
-I'll make this brief. The quickening is complete. We just almost decide now. We almost make a decision, and perhaps we'll talk again, Mr. Bell.
+I'll make this brief. The quickening is complete. We just all must decide now. We all must make a decision, and perhaps we'll talk again, Mr. Bell.
 
 [01:52:52] Art Bell:  
 All right. Take care. Well, all right. Fine. The quickening, in my opinion, is certainly not complete, and this process of acceleration that I described in that book is absolutely not complete. However, he points out we are maybe at a point of decision, and with that I agree. I think the decisions we make now, as we watch all of this occur, are critical indeed. East of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. You going to speak or not? No. Okay. Ciao. West of the Rockies, you're on the air. Good morning.
@@ -1083,7 +1101,13 @@ I have a couple of factors I'd like to throw into your conversation.
 Throw
 
 [01:54:52] Caller 12:  
-One is the solar cycle that occurs every 11,000 years, the oscillations that occur. If you've ever looked in a campfire at the when the embers are.
+One is the solar cycle that occurs every 11,000 years,
+
+[01:54:57] Art Bell:  
+Mm.
+
+[01:54:57] Caller 12:  
+The oscillations that occur. If you've ever looked in a campfire at the when the embers are.
 
 [01:55:05] Art Bell:  
 Actually, sir, the solar cycles of an 11-year cycle or. Eleven
@@ -1338,7 +1362,7 @@ Right? But I'm saying, you know, something will, you know, like that were to hap
 Oh, pretty much everywhere, sir. You should hear my callers from Alaska.
 
 [02:13:49] Caller 17 (Jim):  
-So yeah, well, I just got 3 feet of snow, I think, in Anchorage today. But
+So yeah, well, they just got 3 feet of snow, I think, in Anchorage today. But
 
 [02:13:53] Art Bell:  
 Finally, huh?
@@ -1636,10 +1660,13 @@ Oh, he's not a doctor. Oh, well, I've been misled. I'm sorry. I was wondering if
 Well, if I knew it, I'd be talking about it now, sir.
 
 [02:30:54] Caller 24 (David):  
-Oh, okay. And my other question is, have you seen the previews for the movie Signs by the guy who directed Sixth Sense?
+Oh, okay. And my other question is, have you seen the previews for the movie Signs by the guy who directed-
 
 [02:31:00] Art Bell:  
 Oh, of course.
+
+[02:31:00] Caller 24 (David):  
+Sixth Sense?
 
 [02:31:01] Art Bell:  
 Yeah, of course I have. As a matter of fact, tomorrow I'm going to have the executive producer of The Time Machine on. You know that movie they just released.

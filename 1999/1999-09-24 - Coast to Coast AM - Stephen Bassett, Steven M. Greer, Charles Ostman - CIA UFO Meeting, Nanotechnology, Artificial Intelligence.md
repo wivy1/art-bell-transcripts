@@ -271,7 +271,7 @@ Well, being told you have bad manners is very mild indeed compared to being told
 Well, look, I'm not the president, the CIA director. I'm a civilian who has done the best that I can do to get materials to these people, to give advisories and of how this should be taken forward. And we've done this patiently over many, many, many years now. All I'm saying is that at some point, the people have a right to demand because they are our representatives that action be taken. And if the people listening will actually pick up the phone, write a letter, and do this, you'll be surprised how this thing will begin to move forward. Because I have had so many people in Washington tell me that it is not until the public picks up an issue and then the media picks it up that anything is ever done about it, and it's a sad commentary. But in a way, perhaps that's how it's supposed to work.
 
 [00:36:56] Art Bell:  
-All right, Mr. Bassett. Now that Monica is history, more or less, what makes you think a flood of calls to the White House will get action from the president when we've not had it?
+All right, Mr. Bassett. Now that Monica is history, more or less, what makes you think a flood of calls to the White House will get action from the president when we've not had it to date?
 
 [00:37:07] Stephen Bassett:  
 The political press is primed. They, you know, since 1998, that show. One of the things that's happened is we have bugged them. They have been shoved this material. They have it. Nightline has it. Twenty has it. ABC, NBC, they all have this. But they're sitting there trying to decide what do we want to do. They are primed and ready to go, and there's nothing to distract them. Let me give you an idea of some of the things in play. What X-PPAC is doing, right? And again, all this stuff is at the X-PPAC site. You can find all this at the X-PPAC website, `x-ppac.org`. A concerted effort is being put together right now, has been for about 30 days, to hold a press conference, a major press conference in the main ballroom of the National Press Club in downtown Washington, in which five PhDs, three American astronauts, a former high-level official in NASA, are going to completely lay out the witness issue, the congressional hearing demands, as well as all of the political initiatives in play, in front of what will I guarantee be a packed ballroom of press, and make it absolutely impossible for them to dodge that issue. Very close to putting that together.
@@ -787,13 +787,19 @@ Sure.
 Could you take my DNA, attach it to a chip, create something that would go in there, basically instructed to kill that damn cancer?
 
 [01:15:07] Charles Ostman:  
-Well, actually, you're very close, but we're jumping ahead, so please forgive me. I'm trying to make this a logical progression. If I
+Well, actually, you're very close, but we're jumping ahead, so please forgive me. I'm trying to make this a logical progression, if I may.
 
 [01:15:13] Art Bell:  
 Well, I'm trying to understand why you would want to attach DNA to a chip.
 
-[01:15:17] Charles Ostman:  
-Okay, so the first question is by attaching the DNA to a chip, I can now what's called hybridization. I can hybridize other components of DNA in whatever sample I wash across that chip surface, which immediately tells me any kind of biological exposure event you had in your blood, any kind of physiological anomaly I'm searching for, any presence of drugs or anything else that might be interesting. I can find out right away precisely about you and only you.
+[01:15:18] Charles Ostman:  
+Okay, so-
+
+[01:15:18] Art Bell:  
+That's one.
+
+[01:15:19] Charles Ostman:  
+The first question is by attaching the DNA to a chip, I can now what's called hybridization. I can hybridize other components of DNA in whatever sample I wash across that chip surface, which immediately tells me any kind of biological exposure event you had in your blood, any kind of physiological anomaly I'm searching for, any presence of drugs or anything else that might be interesting. I can find out right away precisely about you and only you.
 
 [01:15:46] Art Bell:  
 Yeah, but you know what I see wrong with this whole thing?
@@ -1762,10 +1768,22 @@ Exactly.
 Oily testing.
 
 [02:31:11] Charles Ostman:  
-Well, and would there be biological agents immersed in the oil? Of course, but it would be a way to find out how to respond to an enemy attack.
+Well, and would there be biological agents immersed in the oil? Of course, but-
 
-[02:31:19] Art Bell:  
-They would say, and they would say harmless, so that we can respond.
+[02:31:17] Art Bell:  
+Mm-hmm.
+
+[02:31:17] Charles Ostman:  
+It would be a way to find out how to respond to an enemy attack.
+
+[02:31:20] Art Bell:  
+They would say-
+
+[02:31:20] Charles Ostman:  
+In my opinion.
+
+[02:31:21] Art Bell:  
+And they would say harmless, so that we can respond.
 
 [02:31:23] Charles Ostman:  
 Well, this is just my opinion, and it's just it's the only thing I can figure out that makes any sense to me personally.
@@ -2271,13 +2289,13 @@ How you doing? Hey, the question I have for you is, some of the shows that you'v
 Yes.
 
 [03:10:54] Caller 10 (Brian):  
-I did the laser thing with hell. I don't know what the hell thing was. the Frankenstein thing.
+I did the laser thing with- Hell, I don't know what the hell that thing was. The Frankenstein thing, right?
 
 [03:11:01] Art Bell:  
-Madman Marcum is what.
+Madman Marcum is what you're talking about, yes.
 
 [03:11:03] Caller 10 (Brian):  
-Yeah. Have you heard anything from him?
+Yeah. Have you heard anything from him, or-
 
 [03:11:05] Art Bell:  
 No. If I'd heard from Madman Marcum, he'd been on the air.

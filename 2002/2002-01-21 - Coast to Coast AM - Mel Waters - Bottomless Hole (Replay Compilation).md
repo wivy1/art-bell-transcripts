@@ -701,10 +701,16 @@ In other words,
 I'm just curious if you'd call a government agency to come out.
 
 [00:21:30] Art Bell:  
-But wouldn't radar return a hit from the sides of the hole and bounce around down?
+But wouldn't radar return a hit from the sides of the hole and bounce around down there?
 
-[00:21:36] Caller 5:  
-No, no, no. Curly directional radar. What? What? You what? Do you use when you're driving down the highway?
+[00:21:35] Caller 5:  
+No, no, no, no.
+
+[00:21:37] Art Bell:  
+No?
+
+[00:21:37] Caller 5:  
+Purely directional radar. What? What? You what? Do you use when you're driving down the highway?
 
 [00:21:43] Art Bell:  
 Well, you use radar, but that's-
@@ -1891,7 +1897,7 @@ Well, we talked about that over coffee with the guy that told me about the stone
 Yeah, this is your hole, not theirs.
 
 [01:06:13] Mel Waters:  
-And you know we're I mean you know very, very militant about that. And they say you know how can they do that here? The you know the truth is you know if they say a plane crashed on property, you know, and I don't have any evidence of that, but I mean you know I expect to see some smoke. But you know if they're telling people this is an accident scene, we've got to investigate. You know, FAA and all that business there.
+And you know we're I mean you know very, very militant about that. And they say you know how can they do that here? The you know the truth is you know if they say a plane crashed on property, you know, and I don't have any evidence of that, but I mean you know I expect to see some smoke. But you know if they're telling people this is an accident scene, we've got to do an investigation. You know, FAA and all that business there.
 
 [01:06:37] Art Bell:  
 All right, did they tell you what kind of airplane, civilian,
@@ -2800,13 +2806,19 @@ Yeah.
 Yeah.
 
 [01:44:08] Mel Waters:  
-I still want to know what's down there. I want some mechanism to know. I mean, my original line of inquiry really was, "Is this the deepest hole around?" I mean, that was my original question I put forward, and you know, I think I got an answer to that. But now I'd like to know what the heck is this thing. Now, so that's where I'm coming from now. And one way or another, I mean, I'm, I think I'm at the point where I'm open up. My beliefs are such that if we had a psychic look at it, a remote viewer, I don't whatever, that I would be willing to accept, you know, what they have to say about this. You know, if they looked into it and saw what was at the bottom or what was going on over there, I think at this point I can accept that. Boy, I tell you what, I've had accept in the last couple of days here. I can accept anything at this point.
+I still want to know what's down there. I want some mechanism to know. I mean, my original line of inquiry really was, "Is this the deepest hole around?" I mean, that was my original question I put forward, and you know, I think I got an answer to that. But now I'd like to know what the heck is this thing. Now, so that's where I'm coming from now. And one way or another, I mean, I'm, I think I'm at the point where I'm open up. My beliefs are such that if we had a psychic look at it, a remote viewer, I don't whatever, that I would be willing to accept, you know, what they have to say about this. You know, if they looked into it and saw what was at the bottom or what was going on over there,
+
+[01:44:51] Caller 24 (Flo):  
+Mm-hmm.
+
+[01:44:52] Mel Waters:  
+I think at this point I can accept that. Boy, I tell you what, I've had accept in the last couple of days here. I can accept anything at this point.
 
 [01:44:58] Art Bell:  
-All right,
+All right, thank you.
 
 [01:44:58] Caller 24 (Flo):  
-Thank you. I know a really good psychic, and I'm- I know I'm going to be asking her tomorrow.
+I know a really good psychic, and I'm- I know I'm going to be asking her tomorrow.
 
 [01:45:02] Art Bell:  
 All right, thank you.
@@ -2917,10 +2929,10 @@ Alaska. All right.
 Yeah, and just like to say that. Geez, I thought the days of "you'll just disappear" ended with the Reagan administration. And Art, I'm very disappointed that you will not be coming to Sitka on your Alaska cruise.
 
 [01:48:40] Art Bell:  
-Well,
+Well, I-
 
 [01:48:40] Caller 27 (Fred):  
-We're going to be missing out here.
+You're going to be missing out there.
 
 [01:48:42] Art Bell:  
 We're hitting quite a few cities, sir, but Sitka is not one of them. Sorry about that. East of the Rockies, you're on the air with Mel.

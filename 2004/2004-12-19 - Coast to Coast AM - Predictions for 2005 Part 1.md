@@ -62,19 +62,19 @@ But that'd be one big escalation, wouldn't it?
 It's something I've been thinking about for a long time, and I feel very strongly that that could happen.
 
 [00:11:11] Art Bell:  
-Certainly possible.
+Certainly possible. I -
 
 [00:11:13] Caller 1 (Nick):  
 I had one additional one, if you -
 
 [00:11:15] Art Bell:  
-No, no, no,
+No, no, no.
 
 [00:11:15] Caller 1 (Nick):  
 No, that's it. One -
 
 [00:11:16] Art Bell:  
-You heard the one-per-customer rule.
+No, no. You heard the one-per-customer rule.
 
 [00:11:19] Caller 1 (Nick):  
 Well, Art, it's great talking to you.
@@ -134,7 +134,7 @@ Yes, but as you -
 You can turn on and off.
 
 [00:14:07] Art Bell:  
-Yes.
+Yes, but -
 
 [00:14:07] Caller 2 (Casey):  
 And then there's also other types of inventions where water is combined with metal and will release hydrogen with no energy.
@@ -1049,7 +1049,7 @@ West of L.A. In August? You're going to pin it down, huh?
 Yep.
 
 [00:53:28] Art Bell:  
-So I want to ask you, how did this come to you? It is so specific - a 6.5 earthquake west of L.A. in August. Very specific. How did that come to you?
+So I want to ask you, how does this - how did this come to you? It is so specific - a 6.5 earthquake west of L.A. in August. Very specific. How did that come to you?
 
 [00:53:39] Caller 18 (Eddie):  
 I've been dreaming earthquakes for about 15, 20 years now, and I've hit on about probably five of them.
@@ -1094,7 +1094,7 @@ An on-air show.
 Rock and roll.
 
 [00:54:35] Caller 18 (Eddie):  
-So I'm born June 20th, 1954. So I've been listening to your voice. First time I heard you, I think I was probably, what, 17, something like that?
+So I'm born June 20th, 1954. So I've been listening to your voice. First time I heard you, I think I was probably, what, 17, something like that? Maybe?
 
 [00:54:46] Art Bell:  
 I'm getting a lot of that lately. All right, listen. Thank you very much.

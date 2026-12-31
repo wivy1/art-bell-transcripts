@@ -246,7 +246,7 @@ Yeah. Well, I don't think it's so much the fear, although that does enter into i
 Yeah, but there's a lot of fear about the listener and how they're going to react. I remember after my experience, I thought, do I say anything or don't I say anything? I finally decided to, but I was in great fear, Budd, about what people would think of me.
 
 [00:19:07] Budd Hopkins:  
-Yeah, that's true. Well, well, this is excuse me. I've just finished writing an article which I'll be publishing fairly soon out to the MUFON Journal, and the title is "Losing a Battle but Winning the War," something to that effect.
+Yeah, that's true. Well, well, this is excuse me. I've just finished writing an article which I'll be publishing fairly soon. I'll send to the MUFON Journal, and the title is "Losing a Battle but Winning the War," something to that effect.
 
 [00:19:23] Art Bell:  
 Yes.
@@ -543,7 +543,7 @@ If all a president can say is, "Ladies and gentlemen, they're here and they're f
 In other words, why say anything? You're just going to scare a whole bunch of people and call.
 
 [00:45:16] Budd Hopkins:  
-Without any, could you imagine being in the bond market when something like that dropped?
+Without any- Could you imagine being in the bond market when something like that drops?
 
 [00:45:19] Art Bell:  
 No, I cannot. Budd Hopkins, hold on. We're going to take a break. Top of the hour, then we'll come back and take phone calls. This is Dreamland on a Sunday evening. I'm Art Bell. My guest is Budd Hopkins, nation's premier UFO investigator. Get close to your telephone. Get ready because you're about to have an opportunity to speak
@@ -986,10 +986,16 @@ Okay.
 All right. On the toll-free line, you're on the air with Budd Hopkins. Good evening.
 
 [01:08:36] Caller 6 (Eric):  
-Hi. I'd like to.
+Hi. I'd like to-
 
 [01:08:38] Art Bell:  
-All right, hold on, sir. Don't do anything yet. Turn off your radio first. That's number one. Okay. All right. Now tell us where you're calling from.
+All right, hold on, sir. Don't do anything yet. Turn off your radio first. That's number one.
+
+[01:08:42] Caller 6 (Eric):  
+Okay.
+
+[01:08:43] Art Bell:  
+All right. Now tell us where you're calling from.
 
 [01:08:44] Caller 6 (Eric):  
 All right, my name is Eric, and I'm calling from Eugene, Oregon.
@@ -1636,7 +1642,19 @@ I didn't see that movie.
 Did you? Did you?
 
 [01:44:49] Caller 14:  
-But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Budd.
+But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed.
+
+[01:44:57] Budd Hopkins:  
+Mm-hmm.
+
+[01:44:58] Caller 14:  
+And they reported negative.
+
+[01:44:59] Budd Hopkins:  
+Mm-hmm.
+
+[01:45:00] Caller 14:  
+And I have another question for you, Budd.
 
 [01:45:02] Budd Hopkins:  
 Sure.
@@ -2280,7 +2298,7 @@ Oh yes, the lost squadron, Budd. You remember they thought they found it, and th
 Yeah, this is the one of the Bermuda Triangle issues. That story has been pretty much analyzed and discussed and explained away as series of genuine navigational mistakes, people caught in a storm, and there doesn't seem to be a big mystery attached to it. Now, other things have disappeared. There was a pilot who disappeared, Fred Valentich, off the coast of Australia in 1977, and he was last heard talking on the radio. I've heard the radio tape of, I mean, the broadcast to Melbourne Tower. That's a genuine case. The lost squadron, quote unquote, which did happen, seems to have a natural explanation, though. Unfortunately.
 
 [02:05:45] Art Bell:  
-All right. Well, I guess they say even wanting more, and you are. It's a full board we've got here. Budd, go ahead and give your address out one more time. Would you please?
+All right. Well, I guess they say leave 'em wanting more, and you are. It's a full board we've got here. Budd, go ahead and give your address out one more time. Would you please?
 
 [02:05:54] Budd Hopkins:  
 Okay. You can write to me care of IF, IF. That's Box 30233, New York, New York, 10011, and I can be reached there if you want information, a sample of the IF bulletin, information about subscriptions, or especially if you have something to report about personal experiences. We would like to hear from you, and thank you very much.

@@ -516,7 +516,7 @@ Well, basically, we should start with Doctor Leir. He's been my doctor for over 
 Uh huh.
 
 [00:56:52] General A:  
-And he spoke of the various things that he was involved in, in particular of recent implants from possible alien implantation. As a fact, he's made many, many tapes. I understand his tapes are just about sold out. Demand has been so huge. I myself have given certain people hundreds of these tapes, and I understand they're coming out more. That was my scratch my head type of meeting, saying, "Dr. Leir, come on, UFOs and all these things, you know, you're just pulling my leg." And I believed it halfway, and then I didn't believe it either. But with something of this nature, and what we're going to speak about tonight, I'm a complete believer in that which Derrel and Dr. Leir have been involved in. I was southeast. It was exactly 8:45 when I first saw it. I was further east than they were. That would be just about right. Another 30 seconds, 60 seconds, with the object would have approached Derrel as well as Dr. Leir.
+And he spoke of the various things that he was involved in, in particular of recent, the removal of these implants from possible alien implantations. As a matter of fact, he's made many, many tapes. I understand his tapes are just about sold out. Demand has been so huge. I myself have given certain people hundreds of these tapes, and I understand they're coming out more. That was my scratch my head type of meeting, saying, "Dr. Leir, come on, UFOs and all these things, you know, you're just pulling my leg." And I believed it halfway, and then I didn't believe it either. But with something of this nature, and what we're going to speak about tonight, I'm a complete believer in that which Derrel and Dr. Leir have been involved in. I was southeast. It was exactly 8:45 when I first saw it. I was further east than they were. That would be just about right. Another 30 seconds, 60 seconds, with the object would have approached Derrel as well as Dr. Leir.
 
 [00:58:05] Art Bell:  
 Yes.
@@ -693,7 +693,13 @@ There's a cleanup mission to clean up that which had occurred, and they'll proba
 So in other words, what was dismissed on California television locally as just a meteorite reentering was no meteorite, obviously at all, but was some sort of craft.
 
 [01:14:32] General A:  
-It was a nuclear-powered craft, nuclear-powered, without question. That came in, that was in trouble, and had landed there, had been repaired, had left, and they were cleaning up that which was left, probably nuclear waste, to the best of our knowledge.
+It was a nuclear-powered craft.
+
+[01:14:34] Art Bell:  
+A nuclear-power-
+
+[01:14:35] General A:  
+Uh, without question. That came in, that was in trouble, and had landed there, had been repaired, had left, and they were cleaning up that which was left, probably nuclear waste, to the best of our knowledge.
 
 [01:14:51] Art Bell:  
 So some sort of nuclear-powered craft had, I don't know if the right word is crashed, but perhaps crashed or at least landed there was repaired and then again took off from that location.
@@ -1989,7 +1995,7 @@ Right.
 Thank you.
 
 [02:39:46] Art Bell:  
-Thank you. Also, let me read this to you. From São Paulo, Brazil, an underground fire is smoldering and spreading underfoot in southeastern Brazil, and local firefighters are stumped over how to deal with it. Said Sergeant David Francisco de Souza, "It's complicated." He said, "We're talking about a subterranean fire, so you can saturate the land, but there's not much else you can do." It is causing headaches. It's causing nausea. Temperatures four inches below the ash-covered surface are reaching 140 degrees Fahrenheit. West of the Rockies, you're on the air.
+Thank you. Also, let me read this to you. From São Paulo, Brazil, an underground fire is smoldering and spreading underfoot in southeastern Brazil, and local firefighters are stumped over how to deal with it. Said Sergeant David Francisco de Souza, "It's complicated." He said, quote, "We're talking about a subterranean fire, so you can saturate the land, but there's not much else you can do." It is causing headaches. It's causing nausea. Temperatures four inches below the ash-covered surface are reaching 140 degrees Fahrenheit. West of the Rockies, you're on the air.
 
 [02:40:34] Caller 11:  
 Yeah, hi, Art.

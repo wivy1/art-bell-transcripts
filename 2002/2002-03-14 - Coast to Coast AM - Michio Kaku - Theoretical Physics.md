@@ -479,13 +479,19 @@ And he did a calculation that that a computer that rivaled the power of a comput
 Right?
 
 [00:29:33] Michio Kaku:  
-And I hit a light beam on it. I should light like a laser beam on it,
+And I hit a light beam on it. I shoot light like a laser beam on it,
 
 [00:29:37] Art Bell:  
 Right?
 
 [00:29:37] Michio Kaku:  
-Okay. The laser beam will then strike each atom and flip the spin. So an atom is like a spinning top. It either spins up or spins down. Right, spinning top. So it reverses the spin, spin up, spin down, spin up, spin down. It reverses the spin. It changes the spins.
+Okay. The laser beam will then strike each atom and flip the spin. So an atom is like a spinning top. It either spins up or spins down.
+
+[00:29:45] Art Bell:  
+Right.
+
+[00:29:45] Michio Kaku:  
+Spinning top. So it reverses the spin, spin up, spin down, spin up, spin down. It reverses the spin. It changes the spins.
 
 [00:29:51] Art Bell:  
 Right.
@@ -545,7 +551,13 @@ Now a quantum computer can begin to approach those speeds. Okay, and that's why 
 Yes.
 
 [00:33:39] Michio Kaku:  
-So maybe it's a good thing. However, if we have quantum computers and God knows when we'll have them, If we have quantum computers more than just seven atoms across, then we may be able to do computations that only the brain can compute at the present time. Our brain has as many neurons as there are stars in the Milky Way galaxy. We're talking about 100 billion neurons, or about 100 billion stars in the Milky Way galaxy. No computer can come close to that kind of intricate cellular network, and the only rival would be a quantum computer. So quantum computers may gradually begin to approach the power of human thought. Okay, and this is another reason why people are very much interested in this, because then we could solve lots of problems. We could send robots to the planets, for example, that would be more intelligent than they are now. Our present-day robots have the intelligence of a retarded cockroach. Think of a retarded cockroach, okay, with half a brain, lobotomized, retarded. That's the intelligence of our present-day robot being built at Stanford and MIT. They take about six hours to walk across the room. Six hours to walk across the room. Now, does that remind you of any of your relatives, any of your friends, long to walk across the room? Well, that's the intelligence of our robots built in our laboratories, and we put them on Mars. We're going to have a fleet of these robots on Mars in the next five years.
+So maybe it's a good thing. However, if we have quantum computers and God knows when we'll have them, If we have quantum computers more than just seven atoms across, then we may be able to do computations that only the brain can compute at the present time. Our brain has as many neurons as there are stars in the Milky Way galaxy. We're talking about 100 billion neurons, or about 100 billion stars in the Milky Way galaxy. No computer can come close to that kind of intricate cellular network, and the only rival would be a quantum computer. So quantum computers may gradually begin to approach the power of human thought. Okay, and this is another reason why people are very much interested in this, because then we could solve lots of problems. We could send robots to the planets, for example, that would be more intelligent than they are now. Our present-day robots have the intelligence of a retarded cockroach. Think of a retarded cockroach, okay, with half a brain, lobotomized, retarded. That's the intelligence of our present-day robot being built at Stanford and MIT. They take about six hours to walk across the room. Six hours to walk across the room. Now, does that remind you of any of your relatives, any of your friends, long to walk across the room?
+
+[00:35:00] Art Bell:  
+Yeah.
+
+[00:35:00] Michio Kaku:  
+Well, that's the intelligence of our robots built in our laboratories, and we put them on Mars. We're going to have a fleet of these robots on Mars in the next five years.
 
 [00:35:09] Art Bell:  
 Yes.
@@ -694,8 +706,8 @@ Cannot possibly contain the location of 100 billion neurons.
 [00:41:38] Art Bell:  
 Now, does that account for why they've actually, for example, removed half of a person's brain? And the person, the person is still functional. It seems impossible. There's supposed to be.
 
-[00:41:50] Michio Kaku:  
-That guy. There was a famous incident of a teenage girl who complained about headaches, and she went to the doctor, and the doctor found out she only had half a brain. She was fully functional with half a brain, and it made neurological history. It's written up in the textbooks.
+[00:41:49] Michio Kaku:  
+That's right. There was a famous incident of a teenage girl who complained about headaches, and she went to the doctor, and the doctor found out she only had half a brain. She was fully functional with half a brain, and it made neurological history. It's written up in the textbooks.
 
 [00:42:02] Art Bell:  
 Yeah, so doesn't that sort of underwrite what you just said?
@@ -884,10 +896,16 @@ Oh, by the way, I'm getting a lot of Fast Blast computer messages here as we're 
 That's right. People can chat on my web page.
 
 [00:54:54] Art Bell:  
-So I guess they're in there right now talking, and I imagine now that we have mentioned it, there's going to be a lot of people in there. That's `mkaku.org`. Yeah, m
+So I guess they're in there right now talking, and I imagine now that we have mentioned it, there's going to be a lot of people in there. That's `mkaku.org`.
 
 [00:55:03] Michio Kaku:  
-K a k u. Dot org. Right, it's a chat room there, so you can be in contact with other people who like to talk about these weird things.
+Yeah, `m-k-a-k-u.org`. Right.
+
+[00:55:05] Art Bell:  
+Okay.
+
+[00:55:05] Michio Kaku:  
+It's a chat room there, so you can be in contact with other people who like to talk about these weird things.
 
 [00:55:10] Art Bell:  
 And that's going on right now, folks. If you've got a computer, and we've got a link to `mkaku.org` on my website, if you want to go that direction, right under a Dr. Kaku's name. Okay. So back for a second to this internet because I wanted to finish up there. Here we have this professor getting ready to put the chip in. It's the first step. How do you look at the possibility of eventually humans interfacing directly with the internet?
@@ -1022,10 +1040,10 @@ Right. Right.
 Then you would, the surgery would have to replicate the neural structure of each neuron into silicon. So they would take out one silicon piece and one piece of neurons and duplicate it on another table, a piece of silicon.
 
 [01:03:50] Art Bell:  
-Kind of like transferring the contents of one hard drive to another. Right,
+Kind of like transferring the contents of one hard drive to another.
 
 [01:03:53] Michio Kaku:  
-And you would be conscious during this whole process. You would be wired up, so as parts of your brain are removed, there are wires connecting you to this other part of the brain. So half your brain is on the other side of the table, half your brain is inside your body, and you're conscious. You're fully conscious during this whole process.
+Right. And you would be conscious during this whole process. You would be wired up, so as parts of your brain are removed, there are wires connecting you to this other part of the brain. So half your brain is on the other side of the table, half your brain is inside your body, and you're conscious. You're fully conscious during this whole process.
 
 [01:04:09] Art Bell:  
 Kind of like Rush Limbaugh.
@@ -1157,7 +1175,13 @@ Yeah, traveling forwards in time can be done with a rocket ship by traveling nea
 Right.
 
 [01:10:13] Michio Kaku:  
-But you in the rocket ship only sense only sense that you've been in the rocket ship for about one minute. So it's like suspended animation, okay? Except without the freezing, but you have to get near the speed of light. So in the movie Time Machine, if you had a rocket ship that could then speed for 800,000 years, near the speed of light, and then land back on the Earth. For you, it would only have been maybe just one minute, but for the Earth, it would have been 800,000 years. So going forwards in time is not so difficult. Subatomic particles do this all the time. The question is, can you go backwards in time? Right. That's the killer. Okay. Now, if you go backwards in time, that requires a whirlpool, or what we physicists call a closed timelike curve. That's the scientific name for time travel. Okay. So if you see in the literature CTC, CTC is how we physicists talk about time travel, because of course we don't want to be deluged with all sorts of science fiction fans asking us questions. Now, if you could open up, for example, a black hole, or if you could amass enormous amounts of what is called negative energy, then you could open up a gateway by which you can then travel backwards in the past to perhaps meet your parents before you're born. And then, of course, the question is, what happens if you go backwards in time with a gun?
+But you in the rocket ship only sense only sense that you've been in the rocket ship for about one minute. So it's like suspended animation, okay? Except without the freezing, but you have to get near the speed of light. So in the movie Time Machine, if you had a rocket ship that could then speed for 800,000 years, near the speed of light, and then land back on the Earth. For you, it would only have been maybe just one minute, but for the Earth, it would have been 800,000 years. So going forwards in time is not so difficult. Subatomic particles do this all the time. The question is, can you go backwards in time?
+
+[01:10:49] Art Bell:  
+Right.
+
+[01:10:49] Michio Kaku:  
+That's the killer. Okay. Now, if you go backwards in time, that requires a whirlpool, or what we physicists call a closed timelike curve. That's the scientific name for time travel. Okay. So if you see in the literature CTC, CTC is how we physicists talk about time travel, because of course we don't want to be deluged with all sorts of science fiction fans asking us questions. Now, if you could open up, for example, a black hole, or if you could amass enormous amounts of what is called negative energy, then you could open up a gateway by which you can then travel backwards in the past to perhaps meet your parents before you're born. And then, of course, the question is, what happens if you go backwards in time with a gun?
 
 [01:11:33] Art Bell:  
 The paradox.
@@ -1387,7 +1411,13 @@ Yes.
 He thought that you could actually generate usable energy, energy that you could then use in your kitchen, for example, out of nothing. That nothing was a storehouse of vast amount of energy. Today we physicists call it zero point energy, and we can actually measure it in the laboratory. It's called the Casimir effect. It's very small in the laboratory. However, in outer space, there's a lot of it, and it's enough to push galaxies apart. So whether or not Tesla himself realized the full implications of this is not clear. Einstein did. Einstein actually put this term into his equations in 1917, and now we realize that this is perhaps the dominant form of energy in the universe. The matter you see around you is only a tiny fraction of the amount of dark energy that we see around us. So dark energy is another word for zero point energy, which is another word for Tesla's energy from nothing.
 
 [01:28:37] Art Bell:  
-So there, we saw dark energy. So then there is the possibility that he was actually doing what we're just beginning to come to grips with at the moment.
+So there is...
+
+[01:28:38] Michio Kaku:  
+Today we call it dark energy.
+
+[01:28:39] Art Bell:  
+So then there is the possibility that he was actually doing what we're just beginning to come to grips with at the moment.
 
 [01:28:46] Michio Kaku:  
 Well, he thought we could get usable energy, you know, like energy that would drive our refrigerators and our TV sets and things, right?
@@ -1420,7 +1450,7 @@ Yeah, unfortunately he did not have a team of lawyers to prevent Sarnoff and oth
 Indeed.
 
 [01:30:38] Michio Kaku:  
-So when you go to an MRI scan and the MRI technician says that they're going to put one T where it's a magnetic field around your brain, right?
+So when you go to an MRI scan and the MRI technician says that they're going to put one T worth of magnetic field around your brain, right?
 
 [01:30:46] Art Bell:  
 Right.
@@ -1540,7 +1570,13 @@ I would think the ideal person for that would be Stephen Hawking.
 Oh. Oh well, yes, indeed, Doctor. He makes a good point. In other words, I would imagine that once that technology would become available, the very few incredible brains like we have-right? We have so few, and that's a good question unto itself, really. We have Stephen Hawking, we had Einstein, we have you, and we have a few others, but they're the numbers are awfully small. Are we evolving, continuing to evolve as a human race, and why do we have so few Einsteins?
 
 [01:35:50] Michio Kaku:  
-Well, the human race as a race is probably not evolving at all anymore. Anyone can have children. Anyone can go across continents with an airplane. There are no more bottlenecks like Australia that would accelerate evolution. So our evolution has pretty much been stopped. What you see is what you're going to get 100 years from now, unless we tinker with our genes. Okay. However, if you take a look at Einstein's brain, which has been preserved, as you know, and scientists are now beginning to look at it very carefully, we find that there are anomalies in Einstein's brain. There was one part of the brain that deals with abstract thoughts, visualizations of abstract things like equations and things. Right. That was highly developed in Einstein's brain. Now, of course, it's difficult to you know make sense out of this information. But one part of Einstein's brain that dealt with very abstract thought, the kind of thinking that you need for equations and things, it's very developed in Einstein's brain, and the question is, was he born that way, or can you make yourself become like that? I'm of the opinion that you can develop it yourself.
+Well, the human race as a race is probably not evolving at all anymore. Anyone can have children. Anyone can go across continents with an airplane. There are no more bottlenecks like Australia that would accelerate evolution. So our evolution has pretty much been stopped. What you see is what you're going to get 100 years from now, unless we tinker with our genes. Okay. However, if you take a look at Einstein's brain, which has been preserved, as you know, and scientists are now beginning to look at it very carefully, we find that there are anomalies in Einstein's brain. There was one part of the brain that deals with abstract thoughts, visualizations of abstract things like equations and things.
+
+[01:36:31] Art Bell:  
+Right.
+
+[01:36:31] Michio Kaku:  
+That was highly developed in Einstein's brain. Now, of course, it's difficult to you know make sense out of this information. But one part of Einstein's brain that dealt with very abstract thought, the kind of thinking that you need for equations and things, it's very developed in Einstein's brain, and the question is, was he born that way, or can you make yourself become like that? I'm of the opinion that you can develop it yourself.
 
 [01:36:56] Art Bell:  
 You really think so?

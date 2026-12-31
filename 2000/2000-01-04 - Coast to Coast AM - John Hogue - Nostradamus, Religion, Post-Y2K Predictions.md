@@ -451,10 +451,10 @@ Yeah, hi. Art Bell?
 Yes.
 
 [00:38:29] Caller 4:  
-Yeah, I'll at least get my radio off. I'll turn it off.
+Yeah, let me get my radio off.
 
 [00:38:32] Art Bell:  
-Yes, it's very confusing if you don't do that.
+Oh, turn it off, yes. It's very confusing if you don't do that.
 
 [00:38:38] Caller 4:  
 I'd like to say that you're the best thing on the radio.
@@ -1360,7 +1360,13 @@ And the earth is a sinful place.
 Right, and it's so it's control, right? It keeps the masses from doing what they would otherwise do. It is suggested.
 
 [02:01:04] John Hogue:  
-Well, if you are for thousands of years telling people that the place that you live in is anti life and a bad place, don't you think that after a while people would get that ingrained in very subtle ways? And if there is a messianic prophetic tradition from both east and west that says the world has to be nearly destroyed and get really in a lot of trouble before a savior comes to save us from ourselves, Don't you think we might actually be subconsciously, collectively creating that prophecy?
+Well, if you are for thousands of years telling people that the place that you live in is anti life and a bad place, don't you think that after a while people would get that ingrained in very subtle ways? And if there is a messianic prophetic tradition from both east and west that says the world has to be nearly destroyed and get really in a lot of trouble before a savior comes to save us from ourselves,
+
+[02:01:29] Art Bell:  
+Yes, yes, yes.
+
+[02:01:30] John Hogue:  
+Don't you think we might actually be subconsciously, collectively creating that prophecy?
 
 [02:01:35] Art Bell:  
 Yes.
@@ -1453,22 +1459,28 @@ I have to break the programming here. Okay, hold on. We're going to go to the ph
 Well, I'll tell you, I interviewed Gordon Lightfoot, the man you're listening to right now, and I don't know if you happen to catch that interview, but it was remarkable, absolutely remarkable. I mean, all of a sudden you understood what you did not understand previously about the words to his songs. He was very frank, brutally frank. It was really interesting. Anyway, we've got John Hogue here, and he's causing lots of trouble, and we'll get back to that in a moment.
 
 [02:11:36] Art Bell:  
-My board operator in Columbia, Missouri at KFRU writes, Art, the Antichrist is OSHA. They're going to mandate a smoke-free environment for all Clear Channel/Jacor employees that work at home. Over my dead body. To which I hear a lot of you replying, "Yes, very soon." All right. Once again, here is John Hogue and the rock tossing caller. You may remove your rocks from the holster and proceed. Joy.
+My board operator in Columbia, Missouri at KFRU writes, Art, the Antichrist is OSHA. They're going to mandate a smoke-free environment for all Clear Channel/Jacor employees that work at home. Over my dead body. To which I hear a lot of you replying, "Yes, very soon." All right. Once again, here is John Hogue and the rock tossing caller. You may remove your rocks from the holster and proceed.
+
+[02:12:19] John Hogue:  
+Joy.
 
 [02:12:21] Caller 5:  
-Well, so we're all back then.
+Well, so we're all back then?
 
 [02:12:23] Art Bell:  
-No, yes, yeah.
+Oh, yes.
 
-[02:12:24] Caller 5:  
-Well, I'll tell you what. I'll try to touch on a couple other things, and then we'll talk about Nostradamus, and I'll leave you alone.
+[02:12:23] John Hogue:  
+Yes.
+
+[02:12:23] Caller 5:  
+Yeah. Well, I'll tell you what. I'll try to touch on a couple other things, and then we'll talk about Nostradamus, and I'll leave you alone.
 
 [02:12:31] Art Bell:  
 Okay.
 
 [02:12:32] Caller 5:  
-Sound almost reasonable? Dead Sea Scrolls. Well, I mean, I have other reasons besides just physical facts, but I mean, I can give you some information if you want it. Dead Sea Scrolls confirm that the Old Testament hasn't changed substantially in the last 2,000 years, so it would be kind of arrogant to assume the New Testament has.
+Sound almost reasonable? Dead Sea- Well, I mean, I have other reasons besides just physical facts, but I mean, I can give you some information if you want it. Dead Sea Scrolls confirm that the Old Testament hasn't changed substantially in the last 2,000 years, so it would be kind of arrogant to assume the New Testament has.
 
 [02:12:51] John Hogue:  
 Well, there's what about the inflections? You know, let's say you're right. Let's say you have. Let's say you have the actual scriptures, but do you have the pauses that Jesus gave? Do you have the moments of silence and the inflections? Without those, dead words can be applied in all kinds of ways. But even then, it's not enough for me.
@@ -1696,7 +1708,13 @@ Hi, is Art?
 Yep.
 
 [02:24:10] Caller 7 (Andre):  
-Hi. This is Andre. I don't know if you remember me. I sent you a CD that I made on Nostradamus.
+Hi.
+
+[02:24:10] Art Bell:  
+Hi.
+
+[02:24:10] Caller 7 (Andre):  
+This is Andre. I don't know if you remember me. I sent you a CD that I made on Nostradamus.
 
 [02:24:15] Art Bell:  
 I remember you, Andre.
@@ -1931,16 +1949,19 @@ All right.
 Okay, I'll get your address. You'll want to
 
 [02:43:31] John Hogue:  
-I want to comment on what you said.
-
-[02:43:33] Art Bell:  
-Thank you very much.
+I want to comment on what you said. Thank you very much.
 
 [02:43:34] Caller 9:  
-Oh, and there's a healthy jealousy too, and there's a little God in that.
+Oh, and there's a healthy jealousy too, and there's a little God in the Ten Commandments.
 
 [02:43:38] John Hogue:  
-No, no, I'm sorry, I cannot. There's no healthy fear or no healthy jealousy in my experience.
+No, no, I'm sorry, I cannot. There's no healthy fear or no healthy jealousy
+
+[02:43:43] Art Bell:  
+All right.
+
+[02:43:44] John Hogue:  
+In my experience.
 
 [02:43:45] Art Bell:  
 All right. Anyway, it would be interesting to get the two of you on together. That would be very entertaining.
@@ -1949,7 +1970,13 @@ All right. Anyway, it would be interesting to get the two of you on together. Th
 Yes.
 
 [02:43:50] Art Bell:  
-At any rate, bring him on. You wanted to comment? You said.
+At any rate,
+
+[02:43:51] John Hogue:  
+Bring him on.
+
+[02:43:51] Art Bell:  
+You wanted to comment, you said?
 
 [02:43:54] John Hogue:  
 You know, I can hear in some people. You know, I respect the sincerity of people who are in their beliefs. And again, I am not against the people. I am just against the beliefs, which I find in my own experience to be based on a lot of ignorance and fragmentary knowledge.
