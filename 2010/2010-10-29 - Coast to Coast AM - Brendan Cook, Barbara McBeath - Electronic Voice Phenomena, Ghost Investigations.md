@@ -243,7 +243,19 @@ Well, did either one of you on the occasion of the taping see anything this time
 No,
 
 [00:24:16] Brendan Cook:  
-No, I didn't see anything, but I did have this horrible, horrible smell in the basement. And that's actually where a couple of these voices were recorded in the basement. But it was just this-it's like nothing I've ever smelled before. It was musty but sour, and just almost made me nauseous. And you know, again, me being rational, that could have been anything, but it just kind of came on me like I had hit a wall. So that's a little different.
+No, I didn't see anything, but I did have this horrible, horrible smell in the basement. And that's actually where a couple of these voices were recorded in the basement. But it was just this-it's like nothing I've ever smelled before. It was musty but sour, and just almost
+
+[00:24:33] Art Bell:  
+Hmm.
+
+[00:24:34] Brendan Cook:  
+Made me nauseous.
+
+[00:24:35] Art Bell:  
+Hmm.
+
+[00:24:35] Brendan Cook:  
+And you know, again, me being rational, that could have been anything, but it just kind of came on me like I had hit a wall. So that's a little different.
 
 [00:24:45] Art Bell:  
 See, I don't like that.
@@ -525,7 +537,13 @@ No.
 No.
 
 [00:44:06] Art Bell:  
-You know, as in get out of here now, or you're going to the pokey?
+You know, as-
+
+[00:44:06] Brendan Cook:  
+No.
+
+[00:44:06] Art Bell:  
+As in get out of here now, or you're going to the pokey?
 
 [00:44:10] Brendan Cook:  
 No, not so much. We did have one. I would say probably seven years ago, who just didn't buy what we were doing. This was before anybody had really heard of people going to cemeteries and doing this.
@@ -537,10 +555,16 @@ Mm-hmm.
 He's just like, uh huh, I don't, I don't believe it. You guys need to leave. So,
 
 [00:44:28] Barbara McBeath:  
-You know, and some, you know, most towns will have a city ordinance about you've got to be out of a cemetery after a certain time. You know, usually the sun goes down.
+You know, and some, you know, most towns will have a city ordinance about you've got to be out of a cemetery after a certain time. You know, usually
+
+[00:44:35] Art Bell:  
+Right.
+
+[00:44:36] Barbara McBeath:  
+The sun goes down.
 
 [00:44:38] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:44:39] Barbara McBeath:  
 So,
@@ -561,7 +585,13 @@ Is it number four or number three?
 Ah, is it number three? Okay, yes, it is number three. I'm sorry.
 
 [00:45:06] Brendan Cook:  
-All right, now this one, I think what we're going to do is I'm not going to tell you what the voice itself says. All I'm going to say,
+All right, now this one, I think what we're going to do is I'm not going to tell you what the voice itself says.
+
+[00:45:11] Art Bell:  
+All right.
+
+[00:45:11] Brendan Cook:  
+All I'm going to say-
 
 [00:45:13] Art Bell:  
 I already know.
@@ -570,7 +600,13 @@ I already know.
 You can't cheat.
 
 [00:45:17] Brendan Cook:  
-Well, everybody else, but I do think it sounds like the same man as the previous clip, though. I will say that it sounds like the same voice, and all you're going to hear is my wife say, "Well, it turned on," and she's referring to a lamp that was in this area that just turned on by itself. And I say, "Well, it's dead now," meaning it doesn't turn back on. And then here comes this man's voice.
+Well, everybody else, but-
+
+[00:45:18] Art Bell:  
+Okay.
+
+[00:45:19] Brendan Cook:  
+I do think it sounds like the same man as the previous clip, though. I will say that it sounds like the same voice, and all you're going to hear is my wife say, "Well, it turned on," and she's referring to a lamp that was in this area that just turned on by itself. And I say, "Well, it's dead now," meaning it doesn't turn back on. And then here comes this man's voice.
 
 [00:45:41] Art Bell:  
 All right, I tell you what, I'm going to do. I'm going to bring up my fast blast. People who are near fast blast, do me a favor, and if you would please, as soon as you hear this, fast blast me what it is you're hearing, and we'll get at least a few, I suppose. And we're not going to tell you what we're hearing, so or what you should be hearing. So here we go. This is number three. Listen carefully.
@@ -786,10 +822,16 @@ Right.
 Right.
 
 [00:57:07] Brendan Cook:  
-You know, I've kind of wondered if the children's voices we record are all actually children, or are they people that are, you know, they're just choosing to come through like a child.
+You know, I've kind of wondered if the children's voices we record are all actually children, or are they people that are, you know, they're just choosing to come through as a child's voice.
 
-[00:57:20] Art Bell:  
-Yeah. Well, it's terribly bothering to me to hear them, and there's so many of them. Perhaps, perhaps when you pass on, you do have the opportunity to come back in the form that you wish and the age that you wish. Who knows? But you wouldn't think there would be a lot of choices on the immediate other side that trapped area.
+[00:57:18] Art Bell:  
+Sound like a child? Hmm.
+
+[00:57:20] Brendan Cook:  
+Yeah.
+
+[00:57:22] Art Bell:  
+Well, it's terribly bothering to me to hear them, and there's so many of them. Perhaps, perhaps when you pass on, you do have the opportunity to come back in the form that you wish and the age that you wish. Who knows? But you wouldn't think there would be a lot of choices on the immediate other side that trapped area.
 
 [00:57:49] Brendan Cook:  
 Well, Barbara, she's talked -
@@ -969,7 +1011,13 @@ All right. Now this one, this was recorded by my wife, and it was just my wife a
 I wonder if he was referring to in the one you just played, the first Wilshire. What you said. What the hell was that pound over there? Was it a pounding like pounding on the wall, or
 
 [01:06:27] Brendan Cook:  
-Yeah, yes, yeah.
+Yeah.
+
+[01:06:27] Barbara McBeath:  
+Yes.
+
+[01:06:28] Brendan Cook:  
+Yeah, it was.
 
 [01:06:28] Barbara McBeath:  
 There was a noise.
@@ -1146,7 +1194,13 @@ The reason I want to talk about it a little bit is because everybody could clear
 That's right. I mean, and that to me is easily the most fascinating part about this is when we get these contextual, intelligent responses that obviously are completely aware of what we're doing, even though we aren't. You know, of them being there, they're commenting on what we're doing, and I mean that to me is just so amazing, and it makes me even more think. You know, these are spirits. These are you know entities that used to have a body, lived, died, and for whatever reason, they're still here.
 
 [01:16:30] Art Bell:  
-I'd like to ask a question. When you're in a location like the theater, for example, how careful are you to make absolutely sure that nobody else is present, that there are not children hiding in the rafters somewhere? Not that I think that that would work, because you'd hear it. You'd know that that was, you know, what you were recording. You'd audibly hear it. But you are careful about that sort of thing, right?
+I'd like to ask a question. When you're in a location like the theater, for example, how careful are you to make absolutely sure that nobody else is present, that there are not children hiding in the rafters somewhere? Not that I think that that would work, because you'd hear it. You'd know that that was, you know, what you were recording. You'd audibly hear it. But-
+
+[01:16:54] Brendan Cook:  
+Right.
+
+[01:16:55] Art Bell:  
+You are careful about that sort of thing, right?
 
 [01:16:57] Brendan Cook:  
 No, absolutely.
@@ -1155,7 +1209,13 @@ No, absolutely.
 Yeah, I mean, most of the time, like when we go into a building, the owner or person that owns the location will open the door, let us in, and lock the door to make sure that we're safe inside.
 
 [01:17:16] Brendan Cook:  
-And we do when we're out. We control the location. We know who's there, and it's normally only you know the five of us, and then maybe the person that owns it. We never allow children with us. Anybody under 18, we even if the person that owns the location we're going to has a child that you know maybe is 14, we say well we can't do it unless we know that they're not going to be there. So, and in this case, in this theater, it was only I believe six of us, and it was probably 12, 1 o'clock in the morning when this was recorded. So I mean the theater was completely deserted, empty. There's you know, no chance that this was anybody else. You know, saying something that we just didn't know was there.
+And we do, when we're-
+
+[01:17:17] Art Bell:  
+Safe.
+
+[01:17:17] Brendan Cook:  
+When we're out, we control the location. We know who's there, and it's normally only you know the five of us, and then maybe the person that owns it. We never allow children with us. Anybody under 18, we even if the person that owns the location we're going to has a child that you know maybe is 14, we say well we can't do it unless we know that they're not going to be there. So, and in this case, in this theater, it was only I believe six of us, and it was probably 12, 1 o'clock in the morning when this was recorded. So I mean the theater was completely deserted, empty. There's you know, no chance that this was anybody else. You know, saying something that we just didn't know was there.
 
 [01:18:05] Barbara McBeath:  
 There's a different quality to these voices, also.
@@ -1443,13 +1503,25 @@ Catholic.
 Catholic.
 
 [01:44:12] Barbara McBeath:  
-We're all different.
+We're all-
+
+[01:44:12] Art Bell:  
+Okay.
+
+[01:44:13] Barbara McBeath:  
+Mm-hmm. We're all different.
 
 [01:44:15] Art Bell:  
 All right. So anyway, on to number fourteen. What is it?
 
 [01:44:19] Barbara McBeath:  
-Settlement is that. Well, this park is. They've brought in a lot of old historical homes into this park and different buildings from the pioneer days, and have made it a park. And they've experienced a lot of ghost activity in some of the buildings. And we were there on an investigation, and Brendan was in one of the houses, and he was by himself. And you're going to hear him say, "I'm going to walk down and try to find Brian, who was the head of this park." Look at. Let me look here. The timestamp is 8:23. So at 8:23, I'm leaving now, and you hear him close the door, and then a man says, "Get out."
+Um-
+
+[01:44:20] Art Bell:  
+Settlement. Is that settlement?
+
+[01:44:20] Barbara McBeath:  
+We were in- Well, this park is- They've brought in a lot of old historical homes into this park and different buildings from the pioneer days, and have made it a park. And they've experienced a lot of ghost activity in some of the buildings. And we were there on an investigation, and Brendan was in one of the houses, and he was by himself. And you're going to hear him say, "I'm going to walk down and try to find Brian, who was the head of this park." Look at. Let me look here. The timestamp is 8:23. So at 8:23, I'm leaving now, and you hear him close the door, and then a man says, "Get out."
 
 [01:45:07] Art Bell:  
 Number fourteen.
@@ -1941,16 +2013,22 @@ We've had five.
 You've had as many as five.
 
 [02:18:37] Brendan Cook:  
-Five. Yeah.
-
-[02:18:38] Brendan Cook:  
-Yeah.
+Five. Yeah. Yeah.
 
 [02:18:38] Art Bell:  
 That have all picked up the same EVP.
 
+[02:18:41] Barbara McBeath:  
+Yeah.
+
 [02:18:41] Brendan Cook:  
-Yeah. Yeah. And then what's more interesting is there's times where they don't. They could be side by side, and one picks up an EVP, the other one doesn't, and then they can be side by side, and they all pick it up.
+Yeah. And then what's
+
+[02:18:43] Art Bell:  
+Wow!
+
+[02:18:43] Brendan Cook:  
+More interesting is there's times where they don't. They could be side by side, and one picks up an EVP, the other one doesn't, and then they can be side by side, and they all pick it up.
 
 [02:18:54] Art Bell:  
 Wow. Eric in St. Louis says EVPs are probably electromagnetic and are being picked up on the coils of antenna and in microphones via induction. That's certainly possible. I have no answers, no answers, but lots of questions like the audience. Let I'll tell you what. Let's hold. No, we'll take Juan's call and then do a break.

@@ -1069,14 +1069,20 @@ Sure,
 [01:28:55] Richard C. Hoagland:  
 To Mr. Rosenthal, care of the Washington Post at one one five zero Fifteenth Street Northwest, Washington D.C. And he sent a copy to Mr. Robert G. Kaiser, who is the managing editor of the Washington Post.
 
+[01:29:12] Art Bell:  
+Mm-hmm.
+
 [01:29:12] Richard C. Hoagland:  
 Now it may be that Harry also works for the Post. He may be a feature writer for the Post, and he holds down two jobs.
 
 [01:29:20] Art Bell:  
 That may be.
 
-[01:29:22] Art Bell:  
-All right. Let me read you Mr. James' letter because this is the kind of tone and the elements that I think that anyone who's interested in sending a fax to Harry Rosenthal should follow. All right.
+[01:29:22] Richard C. Hoagland:  
+All right. Let me read you Mr. James' letter because this is the kind of tone and the elements that I think that anyone who's interested in sending a fax to Harry Rosenthal should follow.
+
+[01:29:34] Art Bell:  
+All right.
 
 [01:29:34] Richard C. Hoagland:  
 We don't want venom. We don't want vitriol.
@@ -1387,7 +1393,10 @@ Right, but back to the fire. So
 The inference in the report on Apollo 1 was that Gus Grissom again had screwed the pooch.
 
 [01:53:53] Art Bell:  
-Oh, that's screwed up.
+Oh, well, that's-
+
+[01:53:54] Richard C. Hoagland:  
+Screwed up.
 
 [01:53:54] Art Bell:  
 That’s absolutely insane. In other words...
@@ -1399,7 +1408,13 @@ But that’s what the innuendo is in the written report.
 So they left two bare wires there?
 
 [01:54:01] Richard C. Hoagland:  
-Well, let me finish.
+Well, let me fin-
+
+[01:54:02] Art Bell:  
+Did-
+
+[01:54:02] Richard C. Hoagland:  
+Let me finish.
 
 [01:54:02] Art Bell:  
 Yes.
@@ -1864,19 +1879,34 @@ Yes, buddy. It's it's. Thank you, caller Richard. It's more important than that.
 Well, if you stand back and you try to look at this objectively, what do we have? We have an agency, a government agency, that according to the First Amendment is getting a number of communications from citizens, from taxpayers, from
 
 [02:15:21] Art Bell:  
+Right.
+
+[02:15:21] Richard C. Hoagland:  
 Americans,
+
+[02:15:22] Art Bell:  
+Right.
 
 [02:15:23] Richard C. Hoagland:  
 Saying you're not doing certain things, or we're unsatisfied with what you are doing. Please tell us why you're not doing it, and if you are doing it and not letting us know about it, please correct that.
 
-[02:15:34] Richard C. Hoagland:  
+[02:15:35] Art Bell:  
+Mm-hmm.
+
+[02:15:35] Richard C. Hoagland:  
 In response, this government agency turns around and picks on a handpicked reporter for a major wire service.
 
 [02:15:43] Art Bell:  
-I agree with this.
+I agree with this, yes.
 
 [02:15:44] Richard C. Hoagland:  
-Feeds him managed information, deleting, sanitizing all the respondents, feeding him the worst of the worst.
+Feeds him managed information,
+
+[02:15:47] Art Bell:  
+Mm.
+
+[02:15:48] Richard C. Hoagland:  
+Deleting, sanitizing all the respondents, feeding him the worst of the worst.
 
 [02:15:53] Art Bell:  
 I agree.
@@ -2005,7 +2035,7 @@ The terminators, it is dawn in New York City.
 All right. All right.
 
 [02:21:49] Richard C. Hoagland:  
-Let me let me say one thing, Art.
+Let me say one thing, Art. All right?
 
 [02:21:51] Art Bell:  
 Sure.
@@ -2139,13 +2169,13 @@ Because Carl didn't leap. He obviously had done his homework, and I had not. And
 Well, Richard, he must have given you argument. If it ended, if the weekend ended on a note of dissension, he must have argued his points to you. What did he say?
 
 [02:32:12] Richard C. Hoagland:  
-You know, now this is going to sound funny, but really don't remember because to me the Kennedy to me the Kennedy thing was emotionally very wrenching. I remember where I was,
+You know, now this is going to sound funny, but I really don't remember because to me the Kennedy thing was emotionally very wrenching. I remember where I was. Everybody does.
 
 [02:32:23] Art Bell:  
-Everybody does.
+For everybody. Mm-hmm.
 
-[02:32:23] Richard C. Hoagland:  
-For everybody, but I felt it was one of those things where no matter how much we would argue, we'd never get to the bottom of it. That there was no evidence that we could put our fingers on that it would you know the records were sealed. The mindset of the country at that time was radically different. Now everybody's asking questions about everything. Thank God.
+[02:32:24] Richard C. Hoagland:  
+But I felt it was one of those things where no matter how much we would argue, we'd never get to the bottom of it. That there was no evidence that we could put our fingers on that it would you know the records were sealed. The mindset of the country at that time was radically different. Now everybody's asking questions about everything. Thank God.
 
 [02:32:45] Art Bell:  
 But but let me assure you, even if McVeigh is convicted and then finally executed after X number of appeals, there will still be people saying, "But where were the fingerprints on the key? Where were the fingerprints on the rental sheet and all the of it. They're going to be asking those questions until you and I are long gone.

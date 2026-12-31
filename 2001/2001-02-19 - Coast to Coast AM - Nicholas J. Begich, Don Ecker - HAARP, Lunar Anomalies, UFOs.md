@@ -29,7 +29,13 @@ Exactly, and this is one of the ideas that was you know that was one of the thin
 No, no, no. Just one quick note, and this is why everybody would naturally think it's HAARP. This is the frequency where HAARP has tested previously. Correct?
 
 [00:06:00] Nicholas J. Begich:  
-Absolutely. In fact, on March 27, 1999, it was tested at exactly 3.39 megahertz, which is the signal being reported today. Right. The other thing that we double-checked is we went back into the HAARP documents just to see what their spectrum allocations were, and they are allocated the spectrum between what would be 3.155 and 3.4, so it's right in the range that we're hearing the signal today. The other thing that's interesting is the over-the-horizon radar, which is one of the applications of HAARP, has an allocation of 3 to 30 megahertz, so it could be within that range.
+Absolutely. In fact, on March 27, 1999, it was tested at exactly 3.39 megahertz, which is the signal being reported today.
+
+[00:06:10] Art Bell:  
+Right.
+
+[00:06:10] Nicholas J. Begich:  
+The other thing that we double-checked is we went back into the HAARP documents just to see what their spectrum allocations were, and they are allocated the spectrum between what would be 3.155 and 3.4, so it's right in the range that we're hearing the signal today. The other thing that's interesting is the over-the-horizon radar, which is one of the applications of HAARP, has an allocation of 3 to 30 megahertz, so it could be within that range.
 
 [00:06:45] Art Bell:  
 Well, that's most of the shortwave band, but let me tell you something about this particular signal. During the daytime, when there is no propagation, essentially, in other words, when signals on this frequency really go nowhere, they don't begin to propagate until later at night. I was still hearing this. Now that that's some kind of line of sight, or I couldn't, if it was coming from Alaska, I couldn't imagine how I'd be hearing it all the way from Alaska during the daytime. Here at night, it's rock crushingly strong. I mean, it's really strong.
@@ -864,10 +870,16 @@ Something seems to shoot at it.
 Yes.
 
 [01:24:19] Don Ecker:  
-Now, I was told shortly after that broadcast on CNN that I had really angered a lot of people back in Washington. That that video, when I got my hands on that video and CNN ran it, that the next day, the channel that had been beamed down to Earth on had been encrypted. Later, NASA spokespersons like Jim Oberg went on the air and said, "Well, you know, the reason that the channel now is encrypted is to prevent protect medical privacy of the astronauts and what have you." That's you know,
+Now, I was told shortly after that broadcast on CNN that I had really angered a lot of people back in Washington. That that video, when I got my hands on that video and CNN ran it, that the next day, the channel that had been beamed down to Earth on had been encrypted. Later, NASA spokespersons like Jim Oberg went on the air and said, "Well, you know, the reason that the channel now is encrypted is to prevent protect medical privacy of the astronauts and what have you." That's-
 
 [01:24:54] Art Bell:  
-I remember that, and but I also remember what NASA said. It was they said ice crystals, yeah, which were being pushed around by positioning jets,
+You know, I remember that. And, but I also remember what NASA said it was. They said it was-
+
+[01:24:59] Don Ecker:  
+Ice crystals.
+
+[01:25:01] Art Bell:  
+Yeah, which were being pushed around by positioning jets.
 
 [01:25:05] Don Ecker:  
 Right,
@@ -1730,10 +1742,10 @@ Well, the point of the matter is, as far as the rolling object, I don't believe 
 What do you think it is?
 
 [02:33:39] Don Ecker:  
-I think it's machinery or equipment of some type, but I can't prove that. That's my speculation at this point. You know, it's much like I guess the entire UFO research arena. How tough is it to finally come up with the irrefutable smoking gun? Well, the problem is, as we stated earlier on the show, I think that we're butting our heads against something called national security. It's something that NASA or representatives in the government will not acknowledge. Well,
+I think it's machinery or equipment of some type, but I can't prove that. That's my speculation at this point. You know, it's much like I guess the entire UFO research arena. How tough is it to finally come up with the irrefutable smoking gun? Well, the problem is, as we stated earlier on the show, I think that we're butting our heads against something called national security. It's something that NASA or representatives in the government will not acknowledge.
 
 [02:34:16] Art Bell:  
-if we assume that it has something to do, you covered the Brookings report.
+Well, if we assume that it has something to do, you covered the Brookings report.
 
 [02:34:20] Don Ecker:  
 Yes.
@@ -1973,7 +1985,19 @@ No, the cases are that have always interested me, and the cases that I've follow
 All right. Wildcard line, you're on the air with Don Ecker. Good morning.
 
 [02:48:59] Caller 7:  
-Good morning, Art, and Don. Good morning. As usual, it's a pleasure to listen to your show, Art. Thank you. It's always illuminating, and you have one of the most soothing voices on talk radio. So I got two questions here, one for each of you. My question for you, I'll start with you, Art. My question for you is, did you get an email I sent you that I have some Polaroid shots of UFOs that were taken off the back of my boat, and I'm sending the originals to Stanton Friedman, who's going to try to analyze them because they're they were kind of there was a lot of glare and they didn't come out really well. I tried to enhance them and put them through a computer, and I sent you copies of them, and hoping that maybe that they might get posted on the website.
+Good morning, Art, and Don.
+
+[02:49:00] Don Ecker:  
+Good morning.
+
+[02:49:01] Caller 7:  
+As usual, it's a pleasure to listen to your show, Art.
+
+[02:49:04] Art Bell:  
+Thank you.
+
+[02:49:04] Caller 7:  
+It's always illuminating, and you have one of the most soothing voices on talk radio. So I got two questions here, one for each of you. My question for you, I'll start with you, Art. My question for you is, did you get an email I sent you that I have some Polaroid shots of UFOs that were taken off the back of my boat, and I'm sending the originals to Stanton Friedman, who's going to try to analyze them because they're they were kind of there was a lot of glare and they didn't come out really well. I tried to enhance them and put them through a computer, and I sent you copies of them, and hoping that maybe that they might get posted on the website.
 
 [02:49:43] Art Bell:  
 I am not recalling them right now. If you'll,
@@ -1997,13 +2021,31 @@ Yeah, I certainly do. Don, good morning,
 Good morning.
 
 [02:50:17] Caller 7:  
-Good work you're doing. Have you ever heard of the book "Someone Else Is on the Moon"? Oh, sure. Okay, yeah, those strange anomalies on the moon and whatnot.
+Good work you're doing. Have you ever heard of the book "Someone Else Is on the Moon"?
+
+[02:50:24] Don Ecker:  
+Oh, sure.
+
+[02:50:25] Caller 7:  
+Okay.
+
+[02:50:25] Don Ecker:  
+Sure.
+
+[02:50:25] Caller 7:  
+Yeah, those strange anomalies on the moon and whatnot.
 
 [02:50:28] Don Ecker:  
 George H. Leonard, yes, he was actually one of the very first to document a number of these anomalies back in the mid 1970s. His book came out in '76. It's virtually impossible to find a copy today, which is a shame.
 
 [02:50:45] Caller 7:  
-I still have a copy. Yes, so do I. Well, one thing I'd like to point out about the controversy of whether or not we went to the moon-that's tabloid stuff. That belongs in National Enquirer. I'm sure we went to the moon, and one of the reasons why is that we've bounced radar signals off the moon since the late '40s. The Russians shot some craft to the moon that crashed on the moon, and we followed them with our radar all the way down to the surface. So we could track very small objects all the way to the moon, and so could the Russians. Now, if we didn't go to the moon, and everybody saw the astronauts get in the spacecraft and launch, so we know they went up. Now, if they just went into orbit and hung there for a while and then pretended to go to the moon, you better believe that would have been a propaganda coup for the Russians if we came back.
+Well, I still have a copy.
+
+[02:50:46] Don Ecker:  
+Yeah, so do I.
+
+[02:50:47] Caller 7:  
+Well, the one thing I'd like to point out about the controversy of whether or not we went to the moon-that's tabloid stuff. That belongs in National Enquirer. I'm sure we went to the moon, and one of the reasons why is that we've bounced radar signals off the moon since the late '40s. The Russians shot some craft to the moon that crashed on the moon, and we followed them with our radar all the way down to the surface. So we could track very small objects all the way to the moon, and so could the Russians. Now, if we didn't go to the moon, and everybody saw the astronauts get in the spacecraft and launch, so we know they went up. Now, if they just went into orbit and hung there for a while and then pretended to go to the moon, you better believe that would have been a propaganda coup for the Russians if we came back.
 
 [02:51:30] Art Bell:  
 You know what? We're spending time arguing something we shouldn't be arguing. I agree with you. Don Ecker agrees with you. I think a better question would be for you, sir. Yeah, we went to the moon. Why haven't we been back?
@@ -2322,7 +2364,13 @@ I know.
 Didn't it surprise you that not only was the face the main feature of the story about Mars itself, but it was the face with relation to aliens? I mean, I just, I almost, I try to picture the NASA consultant finally figuring out what this was all about. How could NASA possibly have agreed to consult on a film that not only would be about the face, but about aliens?
 
 [03:14:25] Don Ecker:  
-Well, the only thing that blew me away. That makes sense, Art, is that they now. I don't know this one way or the other, but they must have gotten a huge consulting fee. You know, I wanted to point out that over the last 10 years,
+Well, the only thing-
+
+[03:14:26] Art Bell:  
+That blew me away.
+
+[03:14:27] Don Ecker:  
+That makes sense, Art, is that they- Now, I don't know this one way or the other, but they must have gotten a huge consulting fee. You know, I wanted to point out that over the last 10 years,
 
 [03:14:40] Art Bell:  
 For enough money, it's okay.
@@ -2346,7 +2394,19 @@ My guest is Don Ecker, and by the way, that signal on 3.39 is still there, and t
 Back now to Don Ecker, who is the UFO Magazine guy, and you know we haven't even mentioned that. If people want UFO Magazine, Don, how do they get it?
 
 [03:19:06] Don Ecker:  
-Well, there's a couple of ways. Number one, they can click on my link on your website, right at `www.ufomag.com`. Right. They can also call toll-free.
+Well, there's a couple of ways. Number one, they can click on my link on your website,
+
+[03:19:12] Art Bell:  
+Right.
+
+[03:19:12] Don Ecker:  
+At `www.ufomag`, M-A-G, `ufomag.com`.
+
+[03:19:19] Art Bell:  
+Right.
+
+[03:19:19] Don Ecker:  
+They can also call toll-free.
 
 [03:19:22] Art Bell:  
 Okay.
@@ -2553,7 +2613,19 @@ Right, because see, if we have not gone to the moon in reality, and they send a 
 Well, okay, I think this entire argument about whether we went to the moon or not is basically a straw man argument. I'm convinced there's no doubt we did go to the moon. Now if for no other reason, and Art had mentioned this at the very early part of the program, what Arthur C. Clarke, Sir Arthur Clarke, said about it, we put laser detectors up there that we could bounce laser beams off the moon. Now if we didn't go there, how would we have gotten those detectors up there? If for no other reason, I think that answered the question right there. And the second thing, somebody else had mentioned earlier in the program, had we have tried to lie about going to the moon, hoaxing going to the moon, back in 1969, 1970, at the height of the Cold War, where we were threatening the Russians and the Russians were threatening us with nuclear annihilation, believe me, they would have made it very plain to the globe that the Americans lied about this. So this whole argument, you know, Art, I've got to say, it's a bunch of BS.
 
 [03:29:28] Art Bell:  
-Well, there was also the waving flag, and you know, I thought if we were going to fake it, we would have a flag that was not waving. We wouldn't be that dumb. The wave occurred because, of course, of the motion of putting one pole into the other, and they had a wire out there so the flag could stand out. Sure, and so it waggled around, and people said, "Look, it's air." Yeah. Well, obviously, if you're going to fake something, you're going to do a better job than that, and it's not going to flap around at all.
+Well, there was also the waving flag, and you know, I thought if we were going to fake it, we would have a flag that was not waving. We wouldn't be that dumb. The wave occurred because, of course, of the motion of putting one pole into the other, and they had a wire out there,
+
+[03:29:46] Don Ecker:  
+Right, the wire.
+
+[03:29:46] Art Bell:  
+So the American flag could stand out.
+
+[03:29:47] Don Ecker:  
+Sure.
+
+[03:29:47] Art Bell:  
+And so it waggled around, and people said, "Look, it's air." Yeah. Well, obviously, if you're going to fake something, you're going to do a better job than that, and it's not going to flap around at all.
 
 [03:29:59] Don Ecker:  
 Ladies and gentlemen, believe me, we went to the moon.
@@ -2625,7 +2697,13 @@ That was one of my points that there was contact between the then Soviet Space A
 Well, look, if we had told them back then we found nothing. It was boring. It's rocks and some sand, and there's absolutely nothing on the moon. Well, the Russians would not have believed us. Look, if we told them we found signs of extraterrestrial life, the Russians would have beat feet to get to the moon.
 
 [03:35:01] Don Ecker:  
-The Russians sent one of the first unmanned lunar probes up there, and where did they send it? They sent it not to where they expected their cosmonauts to land, on the side that faces Earth. Right. They sent it to the back of the moon, to the far side of the moon, to thoroughly photograph it back there. Now, I have some additional information about that particular area, but I don't think we're going to have time tonight to get into it. But I can tell you this: that my sources indicate that there was some extraordinary things on the far side of the moon.
+The Russians sent one of the first unmanned lunar probes up there, and where did they send it? They sent it not to where they expected their cosmonauts to land, on the side that faces Earth.
+
+[03:35:16] Art Bell:  
+Right.
+
+[03:35:16] Don Ecker:  
+They sent it to the back of the moon, to the far side of the moon, to thoroughly photograph it back there. Now, I have some additional information about that particular area, but I don't think we're going to have time tonight to get into it. But I can tell you this: that my sources indicate that there was some extraordinary things on the far side of the moon.
 
 [03:35:41] Art Bell:  
 Okay, well, it wouldn't surprise me, and I think it would not surprise Sir Arthur Clarke as well, because he's theorized for a long time that an alien civilization might well use the moon as it was used in 2001, as kind of a, well, you're here now, so you're in space, so we are going to notice you, kind of deal, right?

@@ -593,7 +593,7 @@ Because I was part of this unit, special unit.
 And the mission of that special unit was what?
 
 [00:54:44] Frank Kaufmann (recording):  
-Oh, doing investigative work and so on. You see, this base here, you know, was one of the hottest bases in the world, and you had the Norton Bomb Site, you had 509. There was Los Alamos, and you had activities going on at White Sands and Holloman Air Force Base. So, it was we were involved in those security reasons or security activities, I should say.
+Oh, doing investigative work and so on. You see, this base here, you know, was one of the hottest bases in the world, and you had the Norden bombsight, you had the 509th. There was Los Alamos, and you had activities going on at White Sands and Holloman Air Force Base. So, it was we were involved in those security reasons or security activities, I should say.
 
 [00:55:12] John Kirby:  
 Well, you can certainly say that White Sands and Roswell were key bases.
@@ -635,7 +635,7 @@ Well, as much as I can remember, the craft was about oh maybe twenty twenty four
 Did you have the opportunity to look inside the craft, and did you see anything?
 
 [00:59:49] Frank Kaufmann (recording):  
-Well, very briefly, I got I looked inside, and I noted that there was one body was thrown up against the awaya, one body was half in the craft. Half in the craft, half out. It was split at the seam, and then we, one of the one of our people noticed that deterioration was setting in on the skin. So we ordered body bags and had them removed and sent to the base hospital.
+Well, very briefly, I got I looked inside, and I noted that there was one body was thrown up against the arroyo, one body was half in the craft. Half in the craft, half out. It was split at the seam, and then we, one of the one of our people noticed that deterioration was setting in on the skin. So we ordered body bags and had them removed and sent to the base hospital.
 
 [01:00:24] John Kirby (recording):  
 In Colonel Corso's book, he mentions that one of the creatures was shot. Do you agree with that?
@@ -3217,7 +3217,7 @@ Good guess.
 Say some time ago, somebody reported a couple of animals over in India killing and eating people.
 
 [03:11:18] Art Bell:  
-Yawn. Yes.
+Yeah? Yes?
 
 [03:11:23] Caller 29:  
 Well, anyway, I have a friend in business that just came back from India, and so I ask him. I says, "Is it true?"
@@ -3418,7 +3418,13 @@ So I just like to let you know that's what will be happening.
 All right. Thank you. There you have it, folks. 2012, they land. That's all he's allowed to say. That was really good the way they got him to say ain't and stuff. Very twentieth century ish. West of the Rockies, you're on the air.
 
 [03:15:53] Caller 31:  
-Hey, hello. Calling from Idaho Falls. It's the Trisbiterian here, 590.
+Hey, Art.
+
+[03:15:55] Art Bell:  
+Hello.
+
+[03:15:55] Caller 31:  
+Calling from Idaho Falls. It's the Trisbiterian here, 590.
 
 [03:16:00] Art Bell:  
 Yes, sir.

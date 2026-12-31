@@ -2232,7 +2232,16 @@ I have an update page that I could put that information out on.
 Okay, because they teach them, they take them to the mountains without anything. They know how to build fires with just wood, you know, and twigs. And they teach them what plants are edible, and even in your garden, you have weeds. I mean, not weeds. They're like watercress and different things that grow that you can eat.
 
 [01:49:54] Art Bell:  
-Yeah, and you better learn because if you go out there, for example, where I live here in the desert, and you pick the wrong thing and eat it, enough it'll kill you.
+Yeah, and you better learn because if you go out there, for example, where I live here in the desert, and you pick the wrong thing and eat it, it will-
+
+[01:50:00] Caller 7:  
+Yeah.
+
+[01:50:00] Lia Marie Danks:  
+Mm-hmm.
+
+[01:50:00] Art Bell:  
+It'll kill you. So-
 
 [01:50:01] Caller 7:  
 Well, see, you might get to a point where kids will be so hungry they'll want to pick up things.
@@ -2673,10 +2682,16 @@ I'm actually a systems engineer. I design telephone equipment and software. And 
 Well, ham radio, ham radio, even CB, but mostly ham radio, shortwave, will be a long-distance communication link.
 
 [02:10:47] Caller 11 (Rob Allen):  
-How long does that take for certification? That
+How long does that take for certification on that?
 
 [02:10:50] Art Bell:  
-Well, ham radio requires a license, but if there were a full-blown emergency, to hell with the license, you know. I mean, if you happen to have the equipment, you just use it. And I'm dispensing advice I ought not be dispensing here, but it's the obvious.
+Well, ham radio requires a license.
+
+[02:10:53] Caller 11 (Rob Allen):  
+Mm-hmm.
+
+[02:10:53] Art Bell:  
+But if there were a full-blown emergency, to hell with the license, you know. I mean, if you happen to have the equipment, you just use it. And I'm dispensing advice I ought not be dispensing here, but it's the obvious.
 
 [02:11:05] Caller 11 (Rob Allen):  
 All right.
@@ -2751,10 +2766,16 @@ What nationwide? What do you really expect?
 At least 15% to 35% failure.
 
 [02:14:18] Art Bell:  
-Oh my God! 15% to 35% failure.
+Oh my God! 15% to 35% failure. Yeah.
 
 [02:14:23] Caller 11 (Rob Allen):  
-Yeah, right. Now that doesn't sound like a whole lot until you start looking at the problem.
+Right.
+
+[02:14:23] Art Bell:  
+Rate.
+
+[02:14:23] Caller 11 (Rob Allen):  
+Now that doesn't sound like a whole lot until you start looking at the issue.
 
 [02:14:26] Art Bell:  
 Oh yes it does. Oh yes it does. Because Lia earlier in the program, I'm remembering something she said. She said complex systems rely on about where do you say, Lia? Nine

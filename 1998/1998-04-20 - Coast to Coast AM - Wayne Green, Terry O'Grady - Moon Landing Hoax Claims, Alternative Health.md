@@ -889,6 +889,9 @@ You don't mind your name being used, do you?
 [00:42:07] Terry O'Grady:  
 Not a bit.
 
+[00:42:08] Art Bell:  
+You're-
+
 [00:42:08] Wayne Green:  
 Hi, Terry.
 
@@ -2883,10 +2886,10 @@ And I bought every LP I could find about with Scott Joplin music, and I played t
 Yes.
 
 [01:59:39] Wayne Green:  
-And the more I played them, the more I said, "These guys aren't getting it. They don't get it. Don't gun it." And one day, I was down in New Orleans, and I'm coming back from a riverboat jazz concert, and about midnight, and I walk by this little bar. Sherry and I walk by this little dingy bar, there was piano music coming out. It was Scott Joplin, and I listened for a minute and I said, "Wow, we've got to go in." And we went in, and there was a youngster there called Scott Kirby, and he was playing Scott Joplin the way I heard it in my mind. So immediately brought him to New Hampshire, and we and I built a recording studio, the latest state-of-the-art recording studio, and recorded the entire Scott Joplin and put it out on four CDs in a set. And that has changed ragtime. At that when I first started, there was one ragtime festival in the country down in Missouri, in Sedalia, and now there are dozens of them, and they're over in Europe. And Scott Kirby is the star in all of these, and he has changed the way ragtime music is played because they're all of the big performers now are playing it the way Scott Kirby was playing it. But that was-I just fell in love immediately when I heard that.
+And the more I played them, the more I said, "These guys aren't getting it. They don't get it. Don't gun it." And one day, I was down in New Orleans, and I'm coming back from a riverboat jazz concert, and about midnight, and I walk by this little bar. Sherry and I walk by this little dingy bar, there was piano music coming out. It was Scott Joplin, and I listened for a minute and I said, "Wow, we've got to go in." And we went in, and there was a youngster there called Scott Kirby, and he was playing Scott Joplin the way I heard it in my mind. So immediately brought him to New Hampshire, and we and I built a recording studio, the latest state-of-the-art recording studio, and recorded the entire Scott Joplin and put it out on four CDs in a set. And that has changed ragtime. At that when I first started, there was one ragtime festival in the country down in Missouri, in Sedalia, and now there are dozens of them, and they're over in Europe. And Scott Kirby is the star in all of these, and he has changed the way ragtime music is played because they're all of the big performers now are playing it the way Scott Kirby was playing it. But that was-I just fell in love immediately when I heard that music.
 
-[02:01:13] Art Bell:  
-That is what you do; you fall in love. Now, what is it, do you suppose, in our brains that causes that to occur? I'm probably asking an impossible question, but you're Wayne Green, so what the hell?
+[02:01:12] Art Bell:  
+Right. That is what you do; you fall in love. Now, what is it, do you suppose, in our brains that causes that to occur? I'm probably asking an impossible question, but you're Wayne Green, so what the hell?
 
 [02:01:24] Wayne Green:  
 Well, we don't know, but we know. You know, it's like we know it when we see it. We know it when we hear it. We know what's good. You know, when I hear Gottschalk music, that's great. When I hear Nazareth music, that's great. Beethoven symphonies and so forth. Well, most of them are great, and you hear it and you feel it. And but like books, 99.9% of the classical music that's written isn't worth listening to once, much less twice. And 99% of the books aren't worth reading, but there are that little fraction in there that are just wonderful. Well, what I try to do is find those things. When I was publishing the leading music magazine in the country, that's what I was doing: is helping people. I was sharing my love of music with about 400,000 people.
@@ -2955,7 +2958,19 @@ Chicago area.
 Yes, sir.
 
 [02:02:56] Caller 7:  
-In fact, that a strange thing happened about the beginning of the show. The WLS went out for like twenty seconds, thirty seconds, completely. Just like completely, just shut down. I thought my radio had actually turned off.
+In fact, that a strange thing happened about the beginning of the show. The WLS went out for like twenty seconds, thirty seconds.
+
+[02:03:02] Art Bell:  
+Ooh.
+
+[02:03:02] Caller 7:  
+Completely. Just like-
+
+[02:03:03] Art Bell:  
+Ooh.
+
+[02:03:04] Caller 7:  
+Completely, just shut down. I thought my radio had actually turned off.
 
 [02:03:08] Wayne Green:  
 I wonder what I said.

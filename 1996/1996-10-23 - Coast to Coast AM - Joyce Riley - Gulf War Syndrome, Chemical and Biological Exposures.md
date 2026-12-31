@@ -275,7 +275,13 @@ I believe that it did to a certain extent. I do not believe that it totally prot
 All right.
 
 [00:30:00] Joyce Riley:  
-That went off during the Gulf War, the United States alarms, the American military, the colonels, etc., the commanders of the units said, "Oh, disregard those alarms; they're malfunctioning. Our equipment is not good." However, the checks had the state of the art equipment. When the check alarms went off, it was fully known by all the NBC NCOs, and I say NBC meaning the nuclear, biological, and chemical NCOs, that the check alarms were the gold standard. Check alarms went off. The checks told the Americans that is registered on the NBC logs, the nuclear, biological, and chemical logs of Schwarzkopf. Those are in the property or the responsibility of Central Command. He was the commander in chief. Central Command. We have logs showing, and these were previously classified and have been declassified. Logs showing that the check alarms were sounding. The American troops were told, "Do not go to MOP four. Don't worry about it. It's all a mistake." So the check alarm checks did go to MOP four. Now, the New York Times, Feldsteinen in his excellent article that just appeared, stated that the checks were in MOP four and they looked over and saw the military troops unprotected. They asked the question of what is going on, and the American commander said, "We don't want to panic our troops." Now, think about this, America.
+The alarms that went off during the Gulf War, the United States alarms, the American military, the colonels, etc., the commanders of the units said, "Oh, disregard those alarms; they're malfunctioning. Our equipment is not good." However, the Czechs had the state of the art equipment. When the Czech alarms went off, it was fully known by all the NBC NCOs, and I say NBC meaning the nuclear, biological, and chemical NCOs, that the Czech alarms were the gold standard. Czech alarms went off.
+
+[00:30:34] Art Bell:  
+Hmm.
+
+[00:30:34] Joyce Riley:  
+The Czechs told the Americans. That is registered on the NBC logs, the nuclear, biological, and chemical logs of Schwarzkopf. Those are in the property or the responsibility of Central Command. He was the commander in chief. Central Command. We have logs showing, and these were previously classified and have been declassified. Logs showing that the Czech alarms were sounding. The American troops were told, "Do not go to MOPP four. Don't worry about it. It's all a mistake." So the Czech alarm- Czechs did go to MOPP four. Now, the New York Times, Phil Shenon in his excellent article that just appeared, stated that the Czechs were in MOPP four and they looked over and saw the military troops unprotected. They asked the question of what is going on, and the American commander said, "We don't want to panic our troops." Now, think about this, America.
 
 [00:31:27] Art Bell:  
 I'm thinking that just appeared in the New York
@@ -1136,7 +1142,7 @@ Well, obviously George Bush had full knowledge of this. I will also say that Gen
 And the word is that a blood donated by Gulf War veterans is still in general circulation and is still being taken. Yes,
 
 [01:33:01] Joyce Riley:  
-That is correct. At every garden reserve unit on Saturdays now, at those UTA meetings, they are taking blood from Gulf War veterans. We have asked the American Association of Blood Banks to stop, and we are asking Gulf War veterans please voluntarily abstain from donating blood. We don't know if it's safe or not, and we believe that it probably is not.
+That is correct. At every Guard and Reserve unit on Saturdays now, at those UTA meetings, they are taking blood from Gulf War veterans. We have asked the American Association of Blood Banks to stop, and we are asking Gulf War veterans please voluntarily abstain from donating blood. We don't know if it's safe or not, and we believe that it probably is not.
 
 [01:33:20] Art Bell:  
 All right, Wildcard Line, you're on the air with Joyce Riley. Hello.

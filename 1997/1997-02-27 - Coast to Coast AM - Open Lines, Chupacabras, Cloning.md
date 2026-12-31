@@ -937,10 +937,7 @@ I don't know if he'd tell me.
 Would you stay home if he said something like that?
 
 [01:18:36] Caller 12:  
-Yeah, I probably would.
-
-[01:18:37] Caller 12:  
-Actually, he knew when we were going to get in a motorcycle accident too.
+Yeah, I probably would. Actually, he knew when we were going to get in a motorcycle accident too.
 
 [01:18:40] Art Bell:  
 Oh, really?
@@ -1773,7 +1770,7 @@ And I would eliminate all of the the the.
 Well, you'd have to be absolutely, but ma'am,
 
 [01:48:19] Caller 32:  
-Insane in the asylums.
+Completely insane in the asylums.
 
 [01:48:20] Art Bell:  
 Oh, insane!
@@ -4285,10 +4282,7 @@ Well, you don't have to look for it to see it. I mean, I was just driving along,
 There it is.
 
 [03:23:27] Caller 84:  
-Yeah, I got one more thing for you. Whatever happened with the Kramer case?
-
-[03:23:31] Art Bell:  
-Yeah.
+Yeah, I got one more thing for you. Whatever happened with the Kramer case? Yeah.
 
 [03:23:33] Art Bell:  
 We're going to have Kathy Kramer and Ed Dames on together March 6.

@@ -398,7 +398,13 @@ Well, see, but the you have not yet a proven it. You have not yet b been recogni
 Oh sure.
 
 [00:38:08] Art Bell:  
-Oh no. Oh no. No, no. No, no. I don't think so. Otherwise, you'd be dead.
+Oh no. Oh no. No, no.
+
+[00:38:10] Caller 5:  
+You don't think?
+
+[00:38:11] Art Bell:  
+No, no. I don't think so. Otherwise, you'd be dead.
 
 [00:38:13] Caller 5:  
 Well, I'll tell you what. I've had a lot of stuff happen in my life.
@@ -790,7 +796,7 @@ Mm-hmm.
 You mean it was picked up by a craft?
 
 [01:04:36] Edward A. Dames:  
-Well, craft. I used the term craft loosely. Right now, we can call the craft for a moment. Although I'm going to explain and and in detail what I mean by
+Well, craft. I used the term craft loosely. Right now, we can call the craft for a moment. Although I'm going to explain in detail what I mean by craft.
 
 [01:04:43] Art Bell:  
 So it was picked up by something.
@@ -982,10 +988,10 @@ So we we seem to it's okay to be able to burn and to incinerate 12 million head 
 All right. Again, going back to Sitchin and others, so many others, they've talked. You know, to me, it always resembled like a fable. This tenth planet, or maybe burned-out sun, or whatever it is that might be out there and might every now and then come by Earth and sort of do a reset, a giant reset, killing most life. And you know,
 
 [01:13:58] Edward A. Dames:  
-Dig out and reboot.
+Degauss and reboot.
 
 [01:14:00] Art Bell:  
-That dig out and reboot, yeah. And but you know, then there was this `abcnews.com` story that we had up on the website, suddenly signed to saying, "Well, by God, we may have found either a tenth planet or a burned-out sun. We're not sure which, and we're not ready to name it yet. But it's way, way out there, beyond the the orbit of Pluto." And I read that story. I went, "Oh my God! Maybe the myth is not a myth. It would really be useful for many of us to know if this, whatever it is, really is out there, and is on some long period rotation that brings it by our sun and our Earth, and wreaks havoc every 4,000 years, 3,600 years, whatever." Think you could look into that?
+That degauss and reboot, yeah. And but you know, then there was this `abcnews.com` story that we had up on the website, suddenly scientists saying, "Well, by God, we may have found either a tenth planet or a burned-out sun. We're not sure which, and we're not ready to name it yet. But it's way, way out there, beyond the the orbit of Pluto." And I read that story. I went, "Oh my God! Maybe the myth is not a myth. It would really be useful for many of us to know if this, whatever it is, really is out there, and is on some long period rotation that brings it by our sun and our Earth, and wreaks havoc every 4,000 years, 3,600 years, whatever." Think you could look into that?
 
 [01:14:49] Edward A. Dames:  
 We have already, Art, and I stand by. I stand by our earlier work. Here's that Sitchin is correct. He was a voice in the wilderness. But we see in our lifetime. and I can go into the background if you want. But long the long story made short is this: this body right now we're looking at the something 2001 KX76. That's international International Astronomical Union's label on something that may be a candidate for Nibiru or Marduk or this passing space body, this tenth planet, 2001 KX76, heading our way, and it is indeed going to cause Earth to tip, then to topple, and the biblical and the the the biblical one third of the fishes of this in the sea, one third of the plants on land, one third of the people on Earth will die. This is what causes it. This guy coming by and gets two swipes at us, right? One in the inbound, and one as it swings around the sun and comes back.
@@ -1593,7 +1599,7 @@ Ticking.
 It's an atomic clock.
 
 [01:56:00] Edward A. Dames:  
-I know it has to resynchronize with a national period standard.
+Mm-hmm. I know. It has to resynchronize with National Bureau of Standards, WWV.
 
 [01:56:04] Art Bell:  
 That's correct. That is exactly correct, and it appears to be still ticking at the moment.
@@ -1608,7 +1614,13 @@ No, no, no, no, no, no, no, no.
 Your preamp.
 
 [01:56:22] Art Bell:  
-And I have a lot of stuff in my preamp. No, no, no, Ed. No.
+Ed, I have a lot of stuff in here.
+
+[01:56:24] Edward A. Dames:  
+I know.
+
+[01:56:24] Art Bell:  
+My preamp? No, no, no, Ed. No.
 
 [01:56:27] Edward A. Dames:  
 Because your microphone has a magnet in it.
@@ -2076,7 +2088,7 @@ No, perfectly clear.
 All right. Here's
 
 [02:26:52] Edward A. Dames:  
-Twenty twenty.
+And hindsight's twenty twenty.
 
 [02:26:53] Art Bell:  
 Great. Okay. Well, then here's the reason I'm asking. The tooth from the core sample aside, which you have explained, there are, God, there are so many geologic findings, Ed, that would seem to suggest that man has been on Earth so much longer than everybody believes. That man has come and gone. Civilizations have come and gone. It would be then relatively easy, would it not, for a remote viewer to look back and either confirm or put to rest that whole argument?
@@ -2406,7 +2418,13 @@ All right, well Ed, we're coming to the end of it once again. Always absolutely 
 Pleasure is mine. I'm glad your back's going to get better, and I'm glad we had the opportunity to do that.
 
 [02:40:31] Art Bell:  
-All right, well you've got. I hope you've been making notes because we've been onto several very interesting things that we'll definitely make up the next program.
+All right, well you've got. I hope you've been making notes because we've been onto several very interesting things that will
+
+[02:40:37] Edward A. Dames:  
+We got the notes, and-
+
+[02:40:39] Art Bell:  
+Definitely make up the next program.
 
 [02:40:41] Edward A. Dames:  
 Watch your clocks.

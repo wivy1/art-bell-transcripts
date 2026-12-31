@@ -2731,9 +2731,18 @@ No, it's cool, it's cool. Look, if JCore does that, it's what they do. We're on 
 Yeah, or if the company owns it, and they say we want to establish our own network.
 
 [02:12:41] Art Bell:  
-Well, and that's why they would be doing it for money. So it's you know it's
+Well, and that's why they would be doing it for money.
 
-[02:12:46] Art Bell:  
+[02:12:41] Caller 16:  
+Mm-hmm.
+
+[02:12:42] Art Bell:  
+So it's, you know, it's all-
+
+[02:12:43] Caller 16:  
+Well, it's an interesting-
+
+[02:12:44] Art Bell:  
 It's all money-driven.
 
 [02:12:47] Caller 16:  

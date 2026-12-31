@@ -1049,10 +1049,7 @@ Yes, and I was in fact I swapped out the bulbs in this room, and it is just amaz
 Right.
 
 [01:35:54] Art Bell:  
-The new ones that I put in will last I don't know six times longer. They burn just as bright, and you can hold your hand on them. They're so cool, and they're using approximately one fifth.
-
-[01:36:07] Richard Heinberg:  
-That's one fifth the energy.
+The new ones that I put in will last I don't know six times longer. They burn just as bright, and you can hold your hand on them. They're so cool, and they're using approximately one fifth. That's one fifth the energy.
 
 [01:36:09] Richard Heinberg:  
 That's right.
@@ -1471,11 +1468,11 @@ So-
 [02:07:12] Richard Heinberg:  
 Well, you know, it's like I said, it's been a great party, and in some ways I think it's worth enjoying as it winds down. What we have, I mean, the automobile as art form. Sure.
 
-[02:07:23] Richard Heinberg:  
-I can appreciate that.
-
 [02:07:23] Art Bell:  
 Yes.
+
+[02:07:23] Richard Heinberg:  
+I can appreciate that.
 
 [02:07:25] Art Bell:  
 Yes, there is that. And so how much, even though the first couple of guests may have wandered to the door and be on the way out, the party's ending. For how much longer can we have a general expectation of the party rolling on?
@@ -1598,13 +1595,7 @@ Great.
 We are insane in this country. I mean, everything that you're talking about, we've known about since the '70s. Yet the country has not done what it needs to do. We just keep, you know, we're just so, we've had this lull of low prices, and, you know, we haven't had the motivation or the leadership at the government level to start, you know, decentralizing some of the local electric grid power so we don't rely on all these huge plants.
 
 [02:13:56] Art Bell:  
-Well, I don't know that enough of the audience is old enough, but some will be, to remember.
-
-[02:14:01] Richard Heinberg:  
-We did indeed.
-
-[02:14:02] Art Bell:  
-We had this crisis, and people began to change the way they think and the way they acted, and all kinds of things happened back during that gas crisis. But boy, did we forget about it fast! I mean, whoa, whoa!
+Well, I don't know that enough of the audience is old enough, but some will be, to remember. We did indeed. We had this crisis, and people began to change the way they think and the way they acted, and all kinds of things happened back during that gas crisis. But boy, did we forget about it fast! I mean, whoa, whoa!
 
 [02:14:15] Caller 11 (Ahab):  
 Well, it's almost, I mean, it really, the behavior of the industry in terms of supply and pricing, I mean, it makes me believe every conspiracy thing I've ever heard. I mean, it's almost like as soon as we got on track to getting away from a petro-economy, they cracked the valves open and dropped the prices down, and everybody kind of forgot about everything. The tax credits on renewable energy expired. They didn't get, you know, Congress let them lapse. I mean, I've got a 25-year-old Grumman stainless steel solar water heater that still works to this day. And, you know, but who in their right mind is going to spend a grand on a water heater, even if it lasts 25, 30 years? It's still going great. I don't know how long it's going to last. When you can go to, like, any big, you know, appliance depot type place and, you know, get a gas water heater for, you know, 200 bucks. The government has to get behind and put some incentives so people will make, you know, good choices for our long-term benefit.
@@ -1793,7 +1784,7 @@ Well, maybe I'm fortunate in where I live and the students that get attracted to
 Very good. East of the Rockies, you're on the air with Richard Heinberg. Hi.
 
 [02:23:37] Caller 13 (Tom):  
-Hi, this is Tom. I'm Lafayette, Indiana.
+Hi, Art. This is Tom, um, Lafayette, Indiana.
 
 [02:23:42] Art Bell:  
 Hey, Tom.
@@ -1835,16 +1826,22 @@ And they're expecting to sell all of them that they can build.
 I bet they will. Now, leave it to Ford. Do you think that's right, Richard? Have you heard of that?
 
 [02:24:29] Richard Heinberg:  
-You know, I haven't heard this. I knew that they were planning a hybrid SUV, but I hadn't heard the announcement that it had come out. So, well,
+You know, I haven't heard this. I knew that they were planning a hybrid SUV, but I hadn't heard the announcement that it had come out. So-
 
 [02:24:38] Art Bell:  
-They've got an SUV that'll get 60 miles to the gallon.
+Well, if they've got an SUV that'll get 60 miles to the gallon.
 
 [02:24:41] Richard Heinberg:  
 That's true. It's good news.
 
 [02:24:43] Art Bell:  
-They would have a really serious seller. Yep. West of the Rockies, you're on the air with Richard Heinberg. Hi.
+They would have a really serious seller.
+
+[02:24:46] Richard Heinberg:  
+Yep.
+
+[02:24:46] Art Bell:  
+West of the Rockies, you're on the air with Richard Heinberg. Hi.
 
 [02:24:50] Caller 14 (Elaine):  
 Hi, my name's Elaine. I'm on the Oregon coast.

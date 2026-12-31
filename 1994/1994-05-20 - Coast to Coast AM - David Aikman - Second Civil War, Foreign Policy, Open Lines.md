@@ -485,7 +485,7 @@ What is your question, sir?
 Well, the question here is in foreign policy, where these real severe things are taking place, the American people do want do not want the military used. Now, at the same time that this happens, they are closing up military bases now. This is with Time Magazine, and if they would print in Time Magazine, right, the amount of people, foreign people, foreign people that we have now, presently, undocumented foreign people in the United States. That's part of policy. I would buy the magazine. Secondly,
 
 [00:39:37] David Aikman:  
-Well, actually,
+Well, actually, Art-
 
 [00:39:37] Art Bell:  
 All right, thank you.
@@ -1169,7 +1169,7 @@ I'm telling you, David, I've got my ear pretty close all the time, and I realize
 Well, I'm glad to hear this kind of stuff because it's informative, and I'm learning a lot.
 
 [01:20:51] Art Bell:  
-Well, it is on our first-time caller line. You're on the air with David Aikman. Good evening.
+Well, it is. On our first-time caller line, you're on the air with David Aikman. Good evening.
 
 [01:20:56] Caller 15:  
 Hi. Good evening, sir.
@@ -3100,7 +3100,10 @@ Well, hello. This is the conservative nightmare.
 [02:58:57] Art Bell:  
 Oh, good lord.
 
-[02:58:58] Art Bell:  
+[02:58:59] Caller 45 (The Conservative Nightmare):  
+Um-
+
+[02:59:00] Art Bell:  
 It's like hearing from a dead person.
 
 [02:59:02] Caller 45 (The Conservative Nightmare):  
@@ -3744,16 +3747,22 @@ What I wanted to ask you about was. Now I know you don't. Well, early on, the fi
 Yes,
 
 [03:17:17] Caller 50 (Walter):  
-I was wondering what you thought of a couple of the issues that she stated in.
+I was wondering what you thought of a couple of the issues that she stated in that.
 
 [03:17:21] Art Bell:  
-Actually, I think she's almost right on with every issue. To be honest with you, there are all legitimate complaints. It is simply her conclusion and call for action I disagree with.
+Actually, I think she's almost right on with every issue. To be honest with you, they are all legitimate complaints. It is simply her conclusion and call for action I disagree with.
 
 [03:17:32] Caller 50 (Walter):  
 Right. Well, what would you suggest? Like the couple, like the-
 
 [03:17:36] Art Bell:  
-Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First-time caller line, you're on the air. Good morning.
+Well, I would think in the case-
+
+[03:17:37] Caller 50 (Walter):  
+The Federal Reserve Act being repealed.
+
+[03:17:38] Art Bell:  
+I'm going to- Okay, all right, I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First-time caller line, you're on the air. Good morning.
 
 [03:18:35] Caller 51:  
 Hi, Art. I was just wanted to comment about that guy. I was for Rostenkowski.
@@ -3916,13 +3925,13 @@ Yeah, Art.
 Yes, sir.
 
 [03:26:26] Caller 54:  
-Yeah, I.
+Yeah, I am-
 
 [03:26:27] Art Bell:  
 Why do you have your radio on, sir?
 
 [03:26:29] Caller 54:  
-I shut it off.
+I shut her off.
 
 [03:26:30] Art Bell:  
 Thank you. Where are you?
@@ -3934,10 +3943,10 @@ I'm in Phoenix, Arizona.
 All right.
 
 [03:26:35] Caller 54:  
-Yeah, I was listening to what you said about royalty, and that gets my ear up. I hate when Americans classify somebody like her. She was an all right gal, maybe, but we're not going with that overness in this country.
+Yeah, I was listening to what you said about royalty, and that gets my ire up. I hate when Americans classify somebody like her. She was an all right gal, maybe, but we're not going with that over on this side of the pond, you know?
 
 [03:26:56] Art Bell:  
-No, it is true. It is true. We don't have royalty, but in the sense or the way you feel about royalty, a lot of Americans, believe me, sir, felt that she was pretty close.
+In this country. No, it is true. It is true. We don't have royalty, but in the sense or the way you feel about royalty, a lot of Americans, believe me, sir, felt that she was pretty close.
 
 [03:27:07] Caller 54:  
 Well, I don't really believe that. You know, I think that's another thing of the press, and I think the stuff over on the other side of the pond there too is pretty crazy. I think the British are fed up.

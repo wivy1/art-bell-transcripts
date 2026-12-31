@@ -233,10 +233,10 @@ Was it fairly dark out?
 The light shining through the window there put some light on the onto him and under my woodpile. There, it was nighttime. It was three thirty in the morning around there.
 
 [00:12:29] Art Bell:  
-Did this creature make any? Did it startle when it realized you were looking at it, or it-
+Did this creature make any? Did it startle when it realized you were looking at it, or-
 
 [00:12:36] Witness X:  
-Didn't even see me. Art, I was. I stood there. I was just kind of in shock. I couldn't move. I just I was looking at him, and then I just I got kind of scared, I guess, fear of the unknown or whatever. And I jumped back in through my first door, and I slammed it. And I went in the other door, and I slammed it. And I sat down on the couch, and I was just shaking.
+It didn't even see me, Art. I was- I stood there. I was just kind of in shock. I couldn't move. I just I was looking at him, and then I just I got kind of scared, I guess, fear of the unknown or whatever. And I jumped back in through my first door, and I slammed it. And I went in the other door, and I slammed it. And I sat down on the couch, and I was just shaking.
 
 [00:13:04] Art Bell:  
 And how long did that last?
@@ -416,7 +416,7 @@ No, I'm not related to Alan Greenspan. I wish I could say I was.
 How'd you get a name like that?
 
 [00:26:22] Matthew Moneymaker:  
-It's actually an old German name. It was Geldsmacher, and it was translated
+It's actually an old German name. It was Geldsmacher, and it was translated into-
 
 [00:26:27] Art Bell:  
 Into money maker, huh?
@@ -548,7 +548,13 @@ Wow.
 So they would see something, but they might well regard it as a bear or something, or perhaps even a person. But search and rescue is usually in Alaska or the Yukon, looking in very desolate areas where, if there is a person out there, at risk of their lives because it's like 70 below zero or you know something like that. So you might imagine a few reports like that. Of course, you might imagine they don't report that kind of thing, too.
 
 [00:35:12] Matthew Moneymaker:  
-Well, let me ask you: Does the the agencies that that have that that would employ them for search and rescue, do they? You're saying they just go out looking and seeing if they can find people who need help, or they respond?
+Well, let me ask you: Does the the agencies that that have that that would employ them for search and rescue, do they? You're saying they just go out looking and seeing if they can find people who-
+
+[00:35:22] Art Bell:  
+N- well-
+
+[00:35:23] Matthew Moneymaker:  
+May need help, or they respond to calls?
 
 [00:35:25] Art Bell:  
 No, no. Normally they would, for example, somebody would call and say, "Oh my God, my husband is overdue. He was in a small plane, or he was out camping, and he was supposed to be in touch by now." Search and rescue. You know, here's the job. Go out and find the person. Here's where we think they might be. That kind of thing.
@@ -1784,10 +1790,10 @@ Mm-hmm.
 And so the chances are, if there's a story that's held on, it's factual. Anyway, I'm looking at these and going, there they are, and I'm not entirely certain some of those explanations Lloyd has given. He's given because of his background as a Western person. There's a lot of things in the skull I'm noticing that are much more reasonable, explained in terms of our stories.
 
 [02:03:34] Art Bell:  
-And you're saying that these stories, these abduction impregnation birth stories,
+And you're saying that these stories, these abduction impregnation birth stories, are in-
 
 [02:03:41] Paula Gunn Allen:  
-Are all over Native America. There's a whole cycle called abduction,
+They're all over Native America. There's a whole cycle called abduction cycle-
 
 [02:03:44] Art Bell:  
 Not just America, though.
@@ -1928,13 +1934,19 @@ Right, and having the reality of the myth emphasized in the way that we're tryin
 And that's what hit you, Doctor Allen, when you saw those photographs.
 
 [02:18:49] Paula Gunn Allen:  
-Yes, yes, because I mean it's like one time I was in a New Age bookstore and there was a book called The Hollow Earth, and it was about Admiral Byrd's expedition under.
+Yes, yes, because I mean it's like one time I was in a New Age bookstore and there was a book called The Hollow Earth, and it was about Admiral Byrd's expedition under the earth.
 
 [02:19:00] Art Bell:  
 I know the book, yes.
 
 [02:19:00] Paula Gunn Allen:  
-Yeah, and I'd been grown up being told that our people came from under the earth, and for some reason, because I've been educated in the Western world, of course, I always had the idea that that might be some kind of metaphor. Until I saw the title of that book, and then it dawned on me they were being absolutely straightforward.
+Yeah.
+
+[02:19:01] Art Bell:  
+Mm-hmm.
+
+[02:19:02] Paula Gunn Allen:  
+And I'd been grown up being told that our people came from under the earth, and for some reason, because I've been educated in the Western world, of course, I always had the idea that that might be some kind of metaphor. Until I saw the title of that book, and then it dawned on me they were being absolutely straightforward.
 
 [02:19:21] Art Bell:  
 Literal about-
@@ -2060,10 +2072,16 @@ Sure. Anybody that would like to contribute, it's to the Starchild Project, care
 All right, I know a bunch of people with a lot of money. $20,000 on the one hand is a lot of money. On the other hand, not.
 
 [02:26:16] Lloyd Pye:  
-Well, I've been thinking that for a long time, Art, and it just hasn't it hasn't manifested. So, well,
+Well, I've been thinking that for a long time, Art, and it just hasn't it hasn't manifested. So-
 
 [02:26:22] Art Bell:  
-What I'm saying, what I'm saying is
+Well, what I'm saying-
+
+[02:26:22] Lloyd Pye:  
+Step in and get it done-
+
+[02:26:23] Art Bell:  
+What I'm saying is-
 
 [02:26:24] Lloyd Pye:  
 More power to you.
@@ -2146,10 +2164,10 @@ Okay. The first hand, if we accept the hypothesis, you know, about how the skull
 Right.
 
 [02:29:10] Caller 1 (Calvin):  
-Okay. When you couple that fact with the fact that Lloyd said that the preliminary genetic analysis showed that it was a male, I believe he said it was male.
+Okay. When you couple that fact with the fact that Lloyd said that the preliminary genetic analysis showed that it was a male, I believe he said it was?
 
 [02:29:23] Lloyd Pye:  
-Yes,
+Male, yes.
 
 [02:29:24] Caller 1 (Calvin):  
 Yes. I have trouble accepting that hypothesis that something of extraterrestrial origin would show actual DNA of a kind familiar to us. Because

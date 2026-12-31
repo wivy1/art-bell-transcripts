@@ -373,10 +373,10 @@ I wouldn't either anymore. Not all of a sudden this happened over Colorado and e
 All right. Well, I appreciate your call. The trailer for Deep Impact shows a probably a thousand foot a tsunami breaking over New York, and the New York skyscraper is beginning to go down like so many dominoes in front of it. Which, of course, they would. West of the Rockies, you're on the air. Hi.
 
 [00:25:35] Caller 5 (Mark):  
-Well, hello there. Is this the wise wind jammer from the southwest? Well,
+Well, hello there. Is this the wise wind jammer from the southwest?
 
 [00:25:39] Art Bell:  
-I don't know. I don't deserve a title like that, but I'm in the Southwest. What’s going on?
+Well, I don't know. I don't deserve a title like that, but I'm in the Southwest. What’s going on?
 
 [00:25:43] Caller 5 (Mark):  
 I was just you were just mentioning the tsunamis. Yeah, I was just seeing those big buoy things that they have out there. You know, to let you know when they're headed our way.
@@ -658,7 +658,13 @@ This is the second time I've had a report like this. Somebody else said they wen
 Yeah, the guard shack was dark. I saw that. I could have spit on it. I was so close to it.
 
 [00:32:16] Art Bell:  
-Why didn't you keep going? I mean, if you were actually playing with sensors and you weren't getting any kind of reaction, you know what? Find hard to believe.
+Why didn't you keep going? I mean, if you were actually playing with sensors and you weren't getting any kind of reaction,
+
+[00:32:22] Caller 7 (Greg):  
+You know what?
+
+[00:32:22] Art Bell:  
+Which I find hard to believe.
 
 [00:32:24] Caller 7 (Greg):  
 As much as I wanted to, there was a feeling in the air that said, "Don't do it." Although I was a good 100 yards past the guard shack,
@@ -979,13 +985,13 @@ And in case when your guests do show up, I have a question.
 In case my guests,
 
 [00:48:25] Caller 12 (Darren):  
-like you, ask them.
+Like you to ask them.
 
 [00:48:26] Art Bell:  
-In case they show up, yeah. Hopefully,
+In case they show up, yeah.
 
 [00:48:29] Caller 12 (Darren):  
-they will.
+Hopefully they will.
 
 [00:48:30] Art Bell:  
 What would you ask? Maybe I can ask them.
@@ -1243,10 +1249,10 @@ That's a mainstream scientist. Say we don't know it all. We'll never know it all
 I'm not. I'm telling you that, you know, first of all, I welcome your suggestions. But the fact of the matter is, this program is going to continue to do what it has done, and that is to do all kinds of different things, including the people that you like, the hardcore scientists, and the fringy people. 'Cause I like them.
 
 [00:56:21] Caller 14:  
-You've made a success, so obviously you're doing something right. I'm just saying that. Yeah,
+You've made a success, so obviously you're doing something right. I'm just saying that re-
 
 [00:56:27] Art Bell:  
-you're saying I should change it.
+Yeah, you're saying I should change it.
 
 [00:56:28] Caller 14:  
 No, I'm saying you should have more real, fact-based balance. Recently, there was an article in a British journal. It wasn't Nature. It talked about gamma rays or fields or something, and real time travel isn't something you get from plugging a socket into a wall.
@@ -2496,10 +2502,10 @@ Oh yes,
 It was several years ago. We were able, using our surveillance satellites, to follow Terry Waite from hostage location to location.
 
 [02:30:07] Art Bell:  
-Wow. So we probably have capability that we can't even right now hint at, or even if you did know, you couldn't hint at. Yeah,
+Wow. So we probably have capability that we can't even right now hint at, or even if you did know, you couldn't hint at, I presume.
 
-[02:30:18] Ron Regehr:  
-As the saying goes, I'll tell you about it. Have to kill you.
+[02:30:19] Ron Regehr:  
+Yeah, as the saying goes, I'll tell you, but I'd have to kill you.
 
 [02:30:21] Derrel Sims:  
 Tell him something else. You can. There's something you can tell Ron that would be very useful at this point and answer this gentleman's question, and also open some things up here for Art and his listeners. And that is, you could see Terry Waite, and not just because of sight, but you could also see him because of his heat signature. And there are things that like that. And a good example of this is the mere fact that you can tell information concerning is a good example. The cattle disease it occurred in England. There's a different heat signature whenever those cattle are sick, and you can tell that.
@@ -2771,14 +2777,17 @@ The voicemail number is 281-587-5455. It also has a number on there for people t
 [02:41:01] Art Bell:  
 All right. Well, I wanted to get that in. Would you both like to do one more hour and take calls?
 
-[02:41:06] Ron Regehr:  
+[02:41:07] Derrel Sims:  
 Oh, absolutely.
 
-[02:41:07] Art Bell:  
-Oh, do it. All right.
+[02:41:07] Ron Regehr:  
+Sure.
+
+[02:41:08] Art Bell:  
+Oh, good. All right.
 
 [02:41:08] Ron Regehr:  
-Could I mention I'll be speaking at your chat club this May 16th?
+Yeah, could I mention I'll be speaking at your chat club this May 16th?
 
 [02:41:12] Art Bell:  
 You are.
@@ -2958,7 +2967,7 @@ Okay. The other question I had was for both of them. I find it kind of a little 
 So did we.
 
 [02:52:13] Caller 19 (Leonette):  
-And that you had to other phones. Art Bell. It's been said before that he was being used for disinformation, and I'm wondering, is it possible that either one or both of you are part of that disinformation?
+And that you had to go to other phones. Art Bell. It's been said before that he was being used for disinformation, and I'm wondering, is it possible that either one or both of you are part of that disinformation?
 
 [02:52:32] Art Bell:  
 Oh, good, good, good question. Hold on. It is a good question, you guys. After all, we've got one guy who was CIA and quit. We've got another who worked in the spy satellite business who quit, and a talk show host constantly being accused of being black ops. Now, how would you guys like to deny it?
@@ -2969,11 +2978,11 @@ First of all, I want to know when I'm going to get paid.
 [02:53:00] Art Bell:  
 Well, it's probably in cash.
 
-[02:53:03] Ron Regehr:  
-Okay,
+[02:53:04] Ron Regehr:  
+Okay, I'll-
 
-[02:53:04] Art Bell:  
-I'll. Secret drop point. I mean, we know how these things work.
+[02:53:05] Art Bell:  
+Secret drop point. I mean, we know how these things work.
 
 [02:53:08] Ron Regehr:  
 Small unmarked bills. I'll take them. I guess there's no way really to convince anybody that believes that we are.
@@ -3444,7 +3453,7 @@ This is an intelligence problem, is what I'm saying. They knew all along, and th
 You know more about this than you can say,
 
 [03:20:06] Derrel Sims:  
-But I could tell you, but I'd kill Ron. No, no, no, or at least break his arm. No, I really believe it. There's more to this story than this. Does not need to be left alone. There is, there was some very important reason that pilot did what he did, and went to the place he went. And if you look at that situation carefully, you'll find that there's a lot of knowledge there. Some of the finest minds, believe it or not, don't work for the United States government. Some of the finest people out there are listening to your program, and they can themselves with the same data, the same information, have access to all kinds of things and can come up with some pretty brilliant ideas. You don't have to work for the government have a GS rating to be able to think. A lot of these people can if they just have the data or know where to go get it.
+But I could tell you, but I'd have to kill Ron. No, no, no, or at least break his arm. No, I really believe it. There's more to this story than this. Does not need to be left alone. There is, there was some very important reason that pilot did what he did, and went to the place he went. And if you look at that situation carefully, you'll find that there's a lot of knowledge there. Some of the finest minds, believe it or not, don't work for the United States government. Some of the finest people out there are listening to your program, and they can themselves with the same data, the same information, have access to all kinds of things and can come up with some pretty brilliant ideas. You don't have to work for the government have a GS rating to be able to think. A lot of these people can if they just have the data or know where to go get it.
 
 [03:20:58] Art Bell:  
 Well, I'll tell you, we could do hours and hours and hours on this kind of thing. Yes. And but we can't because at least not this night because it's coming to a close. Program that is. I want to thank both of you and I want to have both of you back.

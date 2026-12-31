@@ -1105,7 +1105,7 @@ Yeah, that's the ones I saw.
 Okay.
 
 [00:56:13] Edwards Tape (recording):  
-Will you do us a favor? Senior EOD, we're looking. For about seven UFOs. We're looking for about seven UFOs. I'm going here. Look. Did he come from the other beach? Yes. No, he came from the northeast. He said it's at 8,000 feet. About 7 of them. They're red, white, and green flashing lights. They have been sighted visually. And they're climbing now. And we wonder if you're painting them. We're trying to get a cross-section. They're red. That's basically also the two towers, the George Towers. Section here. They're red, especially or a cross-section, also the two towers, the George tower, also, you know, Edwards tower, we wonder.
+Will you do us a favor? Senior EOD, we're looking. For about seven UFOs. We're looking for about seven UFOs. I'm going here. Look. Did he come from the northeast? Yes. No, he came from the- Yes. Uh, northeast. He said it's at 8,000 feet. About 7 of them. They're red, white, and green flashing lights. They have been sighted visually. And they're climbing now. And we wonder if you're painting them. We're trying to get a cross-section. They're red. That's basically also the two towers, the George Towers. Section here. They're red, especially or a cross-section, also the two towers, the George tower, also, you know, Edwards tower, we wonder.
 
 [00:57:06] Unknown Speaker 22 (recording):  
 Say, describe it for me.

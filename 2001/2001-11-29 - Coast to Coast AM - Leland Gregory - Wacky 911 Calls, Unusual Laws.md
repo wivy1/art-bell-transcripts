@@ -1880,7 +1880,13 @@ And somehow the robe came undone.
 Yeah, sure, right. Oh yeah, right. Sure. Actually, you know, at a critical time like that for the person making the call, it would be a close call between bleeding to death and making the call.
 
 [01:14:56] Leland Gregory:  
-There was a call like that, which there was a man, a person was walking by the house and they heard someone screaming from inside and moaning, and they yelled in, "Do you need, you know, are you okay? Yeah, I'm fine. I'm fine. Ow, ow. Now, are you okay? Yeah, I'm fine. Ow." And they said, "Look, I'm going to call the emer, you know, call the ambulance." No, don't, don't, don't. And they called anyway. And what happened was they found the man. He somehow had his unit stuck in the drain of the sink.
+There was a call like that, which there was a man, a person was walking by the house and they heard someone screaming from inside and moaning, and they yelled in, "Do you need, you know, are you okay? Yeah, I'm fine. I'm fine. Ow, ow. Now, are you okay? Yeah, I'm fine. Ow." And they said, "Look, I'm going to call the emer, you know, call the ambulance." No, don't, don't, don't.
+
+[01:15:18] Art Bell:  
+Uh-huh.
+
+[01:15:19] Leland Gregory:  
+And they called anyway. And what happened was they found the man. He somehow had his unit stuck in the drain of the sink.
 
 [01:15:28] Art Bell:  
 What?

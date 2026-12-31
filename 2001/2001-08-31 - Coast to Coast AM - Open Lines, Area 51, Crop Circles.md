@@ -64,16 +64,22 @@ Ah, you too.
 All right, see you later. We got it all in there. East of the Rockies, you're on the air. Hello.
 
 [00:17:16] Caller 2:  
-Art Bell. Hi. Hi, man.
+Art Bell. Hi.
+
+[00:17:17] Art Bell:  
+Hi.
+
+[00:17:17] Caller 2:  
+Man, a long time.
 
 [00:17:18] Art Bell:  
-A long time.
+Yes, sir.
 
-[00:17:18] Caller 2:  
-Yes, sir. I've just been absolutely astounded by these glyphs.
+[00:17:20] Caller 2:  
+I've just been absolutely astounded by these glyphs. Just-
 
-[00:17:26] Art Bell:  
-Just look. It doesn't get any better than this. It doesn't get any better. Everybody I've talked to, just about, has said these glyphs could not have been made on the ground. Period. Couldn't have been made on the ground. Last night's guest, Colm Kelleher, or was that that was the night before? Same thing. Could not have been made on the ground. I mean, a lot of really good people have looked into it. Too complex. Simply impossible. Maybe from the air, but that would mean our government's doing it because I don't think Frank in a Cessna has the ability that to you.
+[00:17:27] Art Bell:  
+Look. It doesn't get any better than this. It doesn't get any better. Everybody I've talked to, just about, has said these glyphs could not have been made on the ground. Period. Couldn't have been made on the ground. Last night's guest, Colm Kelleher, or was that that was the night before? Same thing. Could not have been made on the ground. I mean, a lot of really good people have looked into it. Too complex. Simply impossible. Maybe from the air, but that would mean our government's doing it because I don't think Frank in a Cessna has the ability that to you.
 
 [00:18:01] Caller 2:  
 No.

@@ -985,7 +985,13 @@ Well, that leap was an energy leap of 100 million from chemical explosions to th
 Yes, 100 million.
 
 [01:09:36] Michio Kaku:  
-The ratio is about 100 million. That was the leap to hydrogen bombs, and now we're talking about another leap, even bigger than that, to a black hole. Okay. Again, if you take the sun, compress it to about a mile across, that is a Schwarzschild radius or the event horizon of the sun. Then the sun would implode and become a black hole. Now the sun cannot do that. Gravity is not powerful enough to squeeze the sun to about a mile. Therefore, our sun will not become a black hole. Our sun will, when the sun dies, the sun will die basically as a white dwarf. It will not become a black hole. But larger stars, you know, 10 to 50 times larger than our sun, will in fact become black holes.
+The ratio is about 100 million. That was the leap to hydrogen bombs, and now we're talking about another leap, even bigger than that, to a black hole. Okay.
+
+[01:09:47] Art Bell:  
+Mm-hmm.
+
+[01:09:47] Michio Kaku:  
+Again, if you take the sun, compress it to about a mile across, that is a Schwarzschild radius or the event horizon of the sun. Then the sun would implode and become a black hole. Now the sun cannot do that. Gravity is not powerful enough to squeeze the sun to about a mile. Therefore, our sun will not become a black hole. Our sun will, when the sun dies, the sun will die basically as a white dwarf. It will not become a black hole. But larger stars, you know, 10 to 50 times larger than our sun, will in fact become black holes.
 
 [01:10:18] Art Bell:  
 You would need that much more mass.

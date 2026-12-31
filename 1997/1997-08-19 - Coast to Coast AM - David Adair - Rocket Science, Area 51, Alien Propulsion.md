@@ -278,7 +278,13 @@ Well, I'm certain we did, because where I was at the time, I knew von Braun when
 You met von Braun?
 
 [00:23:41] David Adair:  
-Oh yeah, many a time. And when I well, when Neil Armstrong was walking on the moon, I was leaned against Viola Armstrong's knees. That's his mother in her living room, and we watched Neil walk on the moon.
+Oh yeah, many a time. And when I well, when Neil Armstrong was walking on the moon, I was leaned against Viola Armstrong's knees. That's his mother in her living room, and we watched-
+
+[00:23:54] Art Bell:  
+Really?
+
+[00:23:55] David Adair:  
+Neil walk on the moon.
 
 [00:23:56] Art Bell:  
 Really?
@@ -1238,13 +1244,25 @@ It's kind of a rectangular type light with like louvers in it, and it's just rea
 Wait, wait, wait! Out of the floor came what?
 
 [01:21:07] David Adair:  
-Have you ever seen on a carrier when an elevator goes down on a hangar deck? You see these little the chains come up out of the floor.
+Have you ever seen on a carrier when an elevator goes down on a hangar deck? You see these little-
+
+[01:21:12] Art Bell:  
+Yes.
+
+[01:21:12] David Adair:  
+The chains come up out of the floor-
 
 [01:21:14] Art Bell:  
-Yes, yes. Guardrail. Is that what this thing is?
+Yes, yes.
+
+[01:21:14] David Adair:  
+That makes a little guardrail.
+
+[01:21:16] Art Bell:  
+Now-
 
 [01:21:16] David Adair:  
-So all these things came up, and I thought, I've never seen that before. I'm going, wow, that's neat. Wonder what that's for. By the time that the whole floor, this giant thing drops out from under. It's an elevator, and we're going down. And it's, I mean, it's a huge. How many? God, it's the biggest platform I've ever seen. And first thing I thought was, man, what in the world are they using to taking this thing down? Because you can't use cables or chains, you know, like an elevator. Sure enough, looked over there, and it's huge. Huge. Worm screws. A worm screw is the thing that turns the lipstick when women turn their lipstick, get the lipstick come out. That's a worm screw.
+That's what this thing did. So all these things came up, and I thought, I've never seen that before. I'm going, wow, that's neat. Wonder what that's for. By the time that the whole floor, this giant thing drops out from under. It's an elevator, and we're going down. And it's, I mean, it's a huge. How many? God, it's the biggest platform I've ever seen. And first thing I thought was, man, what in the world are they using to taking this thing down? Because you can't use cables or chains, you know, like an elevator. Sure enough, looked over there, and it's huge. Huge. Worm screws. A worm screw is the thing that turns the lipstick when women turn their lipstick, get the lipstick come out. That's a worm screw.
 
 [01:21:54] Art Bell:  
 All right, hold that thought. We're at a very critical juncture here, so we'll be back to you after the break. David Adair is my guest, and if you want to know the hangar he's talking about, take a look at the picture. In fact, grab it. The Area 51 picture that I've got up on the web right now. Before somebody grabs it from me, you'll see the center hangar he's talking about, right-hand side of the photograph. Absolutely incredible. This is CBC.
@@ -1544,13 +1562,19 @@ Finally, it's ruckus out in the hallway. Door opens up, and it is a big silhouet
 Yeah.
 
 [01:53:28] David Adair:  
-Named Curtis LeMay. LeMay came from Wright-Patterson Air Force Base. When he lost track of me in White Sands, he then figured out he pressed some people and found out where the rocket was downloaded at. So he shows up there, and wasn't for LeMay, I was still probably in Independence Day movie with Brent Spiner.
+Named Curtis LeMay. LeMay came from Wright-Patterson Air Force Base. When he lost track of me in White Sands, he then figured out he pressed some people and found out where the rocket was downloaded at. So he shows up there, and wasn't for LeMay, I was still be probably in Independence Day movie with Bruce Spinner.
 
 [01:53:49] Art Bell:  
-Huh. You know, if we don't get out much around here, that was a really uncomfortable statement for me. I could have been. Well, how did you get out?
+Uh-huh.
+
+[01:53:49] David Adair:  
+You know, if we don't get out much around here, so that was a really uncomfortable statement for me. I could have been the guy-
+
+[01:53:56] Art Bell:  
+Well, how did you get out? I mean, what-
 
 [01:53:57] David Adair:  
-I mean, LeMay took me home. You understand where LeMay's at. He's the former head of SAC, Strategic Air Command.
+LeMay took me home. You understand where LeMay's at. He's the former head of SAC, Strategic Air Command.
 
 [01:54:03] Art Bell:  
 That's right.
@@ -1970,10 +1994,28 @@ That's probably the ultimate end to the question for all critics.
 Certainly would be.
 
 [02:17:52] David Adair:  
-I am going to build it again. It's a matter of time. I'm just trying to get all my ducky's in a row in the corporate arena because it's going to be a different game this time. You have no fear of all of the men in black knocking on your door in the middle of the night. If they do, they come and get me and cart me off, and I'm gone. You know, they shoot me, I'm dead. I'm out of here. I go back to God. So, so what? That's a big deal. You know, it doesn't matter. All the time you hear on this planet, you're on, it's you're on loan anyhow.
+I am going to build it again. It's a matter of time. I'm just trying to get all my duckies in a row in the corporate arena because it's going to be a different game this time.
 
-[02:18:19] Art Bell:  
-Good point. Well, thank you, caller. That's incredible. West of the Rockies, you're on the air with David Adair. Hello.
+[02:18:02] Caller 3 (Wendell):  
+You have no fear of all of the men in black knocking on your door in the middle of the night?
+
+[02:18:06] David Adair:  
+If they do, they come and get me and cart me off, and I'm gone. You know, they shoot me, I'm dead. I'm out of here. I go back to God. So, so what? That's a big deal. You know, it doesn't matter. All the time you're here on this planet, you're on, it's you're on loan anyhow.
+
+[02:18:19] Caller 3 (Wendell):  
+Good point.
+
+[02:18:20] David Adair:  
+So I-
+
+[02:18:21] Art Bell:  
+Well, I-
+
+[02:18:21] David Adair:  
+I don't worry about it.
+
+[02:18:22] Art Bell:  
+I thank you, caller. Incredible. West of the Rockies, you're on the air with David Adair. Hello.
 
 [02:18:28] Caller 4:  
 Hi, Art. Hi, Doctor Adair.
@@ -2600,13 +2642,13 @@ Okay. Thank you.
 Thank you, caller. Take care. West of the Rockies, you're on the air with David Adair. Good morning.
 
 [02:57:48] Caller 11 (Terry):  
-Good morning, Art. Good morning, David. This is Terry in beautiful Northern California, listening to KSRO up here in Santa Rosa. And I've got to tell you, Art, I've been just thoroughly impressed with your show and the guest. And David has been the best one thus far that I've listened to over the.
+Good morning, Art. Good morning, David. This is Terry in beautiful Northern California, listening to KSRO up here in Santa Rosa. And I've got to tell you, Art, I've been just thoroughly impressed with your show and the guest. And David has been the best one thus far that I've listened to over the last few months.
 
 [02:58:10] Art Bell:  
 Glad you're enjoying it.
 
 [02:58:11] David Adair:  
-No, that's well comment because he's had some really heavy duty speakers on there.
+No, that's a whale of a comment because he's had some really heavy duty speakers on there.
 
 [02:58:17] Caller 11 (Terry):  
 Oh yeah, it's been a it's been quite a lineup. But I've got to say, your story has certainly caught my attention, and I sent artifacts requesting that you contact me about doing a movie deal, and in fact, I'd like to talk to you about doing the book deal as well. There's, I think we've got the best deal for authors going. So, if Art would pass that on to you, right?
@@ -3035,10 +3077,13 @@ One more comment. Thank you. I love your show. You know, it's very. It piques my
 Thank you, my friend. Take care.
 
 [03:18:20] Caller 15:  
-Bye, Art.
+All right. Bye, Art.
+
+[03:18:21] Art Bell:  
+Bye.
 
 [03:18:21] David Adair:  
-Bye, Art. I'll say one thing. Your callers. That's a smart bunch of callers.
+Bye, Art. I'll say one thing. Your callers. That's a smart bunch of callers out there.
 
 [03:18:25] Art Bell:  
 Oh, we do have a good group, sure.
@@ -3155,7 +3200,13 @@ Yeah. Hi, David. This is Frank in Seattle. I do some research for Richard Hoagla
 Well, then he's going to be on tomorrow night. You might want to know.
 
 [03:21:42] Caller 18 (Frank):  
-Well, I do know already about that because I'm in touch with them.
+Well, I do know already about that because-
+
+[03:21:44] Art Bell:  
+All right.
+
+[03:21:44] Caller 18 (Frank):  
+I've been in touch with him.
 
 [03:21:45] Art Bell:  
 All right.

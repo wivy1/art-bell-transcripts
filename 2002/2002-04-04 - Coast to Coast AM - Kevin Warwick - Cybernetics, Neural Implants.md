@@ -373,10 +373,10 @@ Yes, two mile long.
 2 miles of bees.
 
 [00:30:48] Art Bell:  
-Boy, I would put the pedal to the metal there, and I'd be through.
+Boy, I would put the pedal to the metal there, and I'd be through. Whoomph! Two miles!
 
 [00:30:53] Caller 4:  
-I whoomped. I had no idea what I was going through at the time.
+I had no idea what I was going through at the time.
 
 [00:30:56] Art Bell:  
 Oh my God!
@@ -529,7 +529,13 @@ Well, when you put it that way, no, I don't want to do it. I mean, if you call u
 True, true. It is my own business.
 
 [00:36:06] Art Bell:  
-So, well, see, all right. So, you, all right. So, for the rest of you there, think about it this way: if you preface it by saying, "Can I plug my business?", then you sort of put it out of bounds. If you say, "Well, you know, I work for so-and-so," then you've said something personal. Well, when you're saying, "Can I plug my business?", no, that's more like a commercial. West of the Rockies, you're on the air. Hello.
+So you- well, see,
+
+[00:36:07] Caller 6:  
+Okay.
+
+[00:36:07] Art Bell:  
+All right. So you- all right. So, for the rest of you there, think about it this way: if you preface it by saying, "Can I plug my business?", then you sort of put it out of bounds. If you say, "Well, you know, I work for so-and-so," then you've said something personal. Well, when you're saying, "Can I plug my business?", no, that's more like a commercial. West of the Rockies, you're on the air. Hello.
 
 [00:36:29] Caller 7:  
 Hi.
@@ -739,7 +745,19 @@ Norman.
 Right.
 
 [00:41:50] Art Bell:  
-So the Norman baby and pipe. Oh, all right. Listen, I'm out of time. I the show is over this hour. I've got to go, and we've got to get a call in to Great Britain, because he's gone and done it. Professor Warwick has gone and had the operation. Details coming up.
+So the Norman baby in a pipe. Oh, all right.
+
+[00:41:54] Caller 9 (Norman):  
+Well-
+
+[00:41:54] Art Bell:  
+Listen, I'm out of time. The show
+
+[00:41:57] Caller 9 (Norman):  
+Okay.
+
+[00:41:57] Art Bell:  
+Is over this hour. I've got to go, and we've got to get a call in to Great Britain, because he's gone and done it. Professor Warwick has gone and had the operation. Details coming up.
 
 [00:43:40] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -995,10 +1013,22 @@ I see.
 But people think all the operations all scheduled and it goes ahead and there's no problems with it. That wasn't quite the case.
 
 [01:07:23] Art Bell:  
-Well, you don't want to. I wouldn't use the term pneumatic drill. No, no, no. Operation, but
+Well, you don't want to thi- I wouldn't use the term pneumatic drill
+
+[01:07:26] Kevin Warwick:  
+No, no.
+
+[01:07:27] Art Bell:  
+In an operation, but-
 
 [01:07:28] Kevin Warwick:  
-Well, it's like a mini one, you know, pneumatic drill. But it was exciting being awake. I mean, having a general. I could have had a general, and but I think it was important for me to be awake during the operation.
+Well, it's like a mini one, you know.
+
+[01:07:30] Art Bell:  
+A small pneumatic drill. All right.
+
+[01:07:32] Kevin Warwick:  
+But it was exciting being awake. I mean, having a general. I could have had a general, and but I think it was important for me to be awake during the operation.
 
 [01:07:41] Art Bell:  
 And I'll bet your surgeon felt the same way too.
@@ -1862,13 +1892,13 @@ Thank you, Art. This is Deb from KSFO in Oakland, California.
 Oakland, yes.
 
 [02:12:52] Caller 10 (Deb):  
-And my question. Oh gosh, I have such respect for you. I swear, I've been walking around all day talking about I was going to listen to this program, talking to the first cyborg of the human race, and I just feel so honored. I know that sounds strange, but here we are.
+And my question. Oh gosh, I have such respect for you. I swear, I've been walking around all day talking about I was going to listen to this program, talking to the first cyborg of the human race, and I just feel so honored. I know that sounds strange, but here we are, you know?
 
 [02:13:07] Kevin Warwick:  
-You know, you're talking now. Yeah,
+You're talking now, yeah. Great.
 
 [02:13:09] Caller 10 (Deb):  
-Great. It's kind of great. So anyway, my question is: Are you? Do we know what frequency we would correspond with electro electronically or even electromagnetically? I mean, I know that scientists know what how we resonate, but I mean, are you being extra careful that you're buffering yourself or grounding yourself somehow, or that you don't get blown out?
+It's kind of great. So anyway, my question is: Are you? Do we know what frequency we would correspond with electro electronically or even electromagnetically? I mean, I know that scientists know what how we resonate, but I mean, are you being extra careful that you're buffering yourself or grounding yourself somehow, or that you don't get blown out?
 
 [02:13:37] Art Bell:  
 Yeah, yeah, it really is a good question, actually.
@@ -2189,7 +2219,13 @@ Yeah, I don't know. In the latter thing, I mean, the antlers point is a very goo
 If you wanted to be certain you were going to get a direct connection to the brain. Where would you do the hookup, doctor? Not saying that you will not with what you've done, because you might. But if you wanted to really ensure it, where would you go? The spine.
 
 [02:33:09] Kevin Warwick:  
-I yeah. I think going directly to the brain, you would tend to get itself, the brain itself. You get regions at the moment. So maybe you get a motor region. Maybe you get the region to do with memory and so on. So you're getting a certain aspect. So I guess that the top of the spine or something would be would look to be a good place to. You'd have to say that's probably the best place to go.
+I yeah. I think going directly to the brain, you would tend to get itself, the brain itself. You get regions at the moment. So
+
+[02:33:17] Art Bell:  
+Ah.
+
+[02:33:17] Kevin Warwick:  
+Maybe you get a motor region. Maybe you get the region to do with memory and so on. So you're getting a certain aspect. So I guess that the top of the spine or something would be would look to be a good place to. You'd have to say that's probably the best place to go.
 
 [02:33:37] Art Bell:  
 Or directly to the brain. In other words,
@@ -2288,13 +2324,19 @@ We'll report back.
 You remember the last time you and I spoke? We said once you're hooked up to the interface, just in the in terms of it reading you or the computer reading what's coming. Have you tried the old pain test yet? In other words, creating, you know, sticking yourself with a needle or something or another for and looking for the reaction.
 
 [02:36:31] Kevin Warwick:  
-Well, that's what we're up to at the moment. But to be honest, it's a needle in a haystack, if I can phrase it. I mean, literally a needle, because we have to find which where to actually bring about the pain. Because damn,
+Well, that's what we're up to at the moment. But to be honest, it's a needle in a haystack, if I can phrase it. I mean, literally a needle, because we have to find which where to actually bring about the pain. Because I-
 
 [02:36:44] Art Bell:  
-That's going to mean that you're going to have to sit there with a needle and go ah, there it is.
+Well, damn, that's going to mean that you're going to have to sit there with a needle and go-
+
+[02:36:49] Kevin Warwick:  
+That's it.
+
+[02:36:49] Art Bell:  
+Ah, there it is!
 
 [02:36:50] Kevin Warwick:  
-That's you've got it. Well, that's what we're up to. I mean, the one big advantage of using the hand is that there are so many sensory pickup points, the touch sensors and so on.
+That's- you've got it. Well, that's what we're up to. I mean, the one big advantage of using the hand is that there are so many sensory pickup points, the touch sensors and so on.
 
 [02:36:59] Art Bell:  
 So you're going to be sort of a human pincushion.
@@ -2459,10 +2501,13 @@ All right, thank you very much, Professor. It has been again. First of all, wow!
 Oh, for sure. Yeah. On the operation on my website, people can go and have a look at some of the pictures. But be beware, but the pictures of the operation and so on. That's `www.kevinwarwick.com`.
 
 [02:45:55] Art Bell:  
-We've got a link up.
+We've got a link up. So you can actually see
 
-[02:45:56] Art Bell:  
-So you can actually see the gory opening up, huh?
+[02:45:57] Kevin Warwick:  
+Oh, great.
+
+[02:45:57] Art Bell:  
+The gory opening up, huh?
 
 [02:46:00] Kevin Warwick:  
 That's right, and there's a photo gallery there, and you can go and see some pretty bloodthirsty pictures. Yeah,

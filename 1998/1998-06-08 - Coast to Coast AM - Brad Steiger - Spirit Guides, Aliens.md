@@ -26,7 +26,7 @@ Yeah. Yeah. Great to have you. So many books. So many books. You know where I wa
 That's not quite out yet.
 
 [00:04:18] Art Bell:  
-Not quite out. Was really new then, huh?
+Not quite out. Well, that's really new then, huh?
 
 [00:04:20] Brad Steiger:  
 Right. And we should also just one little thing because some of your people are saying, "Hey, I bought Guardian Angels and Spirit Guides 3 years ago." This is now the mass market. The little paperback size is coming out now. So that's so.
@@ -134,7 +134,19 @@ All right. You mentioned Native Americans. A very interesting thing is occurring
 No, no.
 
 [00:11:30] Art Bell:  
-And Robert Ghost Wolf, who's kind of an intermediary for me, is now talking to two Hopi elders that we can't name yet. They're going to be on the air. They asked to actually come on the air on the fifteenth of this month. And here's a good bone chiller for you. The reason they want to come on the air is that prophecy they say is going to manifest itself in July, not next this.
+And Robert Ghost Wolf, who's kind of an intermediary for me, is now talking to two Hopi elders that we can't name yet. They're going to be on the air. They asked to actually come on the air on the fifteenth of this month. And here's a good bone chiller for you. The reason they want to come on the air is that prophecy they say is going to manifest itself
+
+[00:11:54] Brad Steiger:  
+Mm-hmm.
+
+[00:11:54] Art Bell:  
+In July.
+
+[00:11:55] Brad Steiger:  
+Mm-hmm.
+
+[00:11:56] Art Bell:  
+Not next, this.
 
 [00:11:57] Brad Steiger:  
 This.
@@ -953,13 +965,7 @@ Can you really?
 I believe so, and we've done it many, many times with individuals and subjects, and come back with extraordinary information. Again, you know, probably it's not going to satisfy every living cynic on the planet. But I think if you're at all open, will accept the same type of evidence that would be found in a legal court of law to prove something is real. Then I say yes.
 
 [01:24:34] Art Bell:  
-All right, let's go to the phones. First-time caller line. You're on the air with Art Bell and Brad Steiger.
-
-[01:24:39] Caller 1:  
-Hello, hello.
-
-[01:24:40] Brad Steiger:  
-Hello?
+All right, let's go to the phones. First-time caller line. You're on the air with Art Bell and Brad Steiger. Hello, hello. Hello?
 
 [01:24:41] Caller 1:  
 Hello, Art?
@@ -1198,7 +1204,13 @@ And then it looks at different stress levels, and it's so accurate and so good t
 Well, all right. Now back to Brad Steiger. Brad, I wasn't kidding about this thing called the Truster. It's real and it works, and I wonder what's going to what would happen to our society if you knew if everybody knew that they had to tell everybody else the truth would it be a complete societal breakdown, do you suppose?
 
 [01:39:16] Brad Steiger:  
-Well, first of all, we give obeisance to that ideal every day. We say that oh, I know what we say. Ideal,
+Well, first of all, we give obeisance to that ideal every day. We say that-
+
+[01:39:22] Art Bell:  
+Oh, I know what we say.
+
+[01:39:22] Brad Steiger:  
+That is our ideal.
 
 [01:39:23] Art Bell:  
 That's right.
@@ -1228,10 +1240,10 @@ They tell it so often they believe it happened to them.
 That's right.
 
 [01:40:31] Brad Steiger:  
-To make a long story short, here in our wonderful little Iowa community, some years ago, there was a very wonderful woman who church every Sunday. The model-I mean, she was the ideal. She was to the point where you know I was making jokes about you know like you know if she says it, it's law. She would tell, and I heard her tell a story one time of an experience that happened to her, and everyone's laughing and everything because it's such an extraordinary experience. Well, of course, I travel a great deal, and it wasn't long before I heard the same story in another part of the country, and I realized it was an urban legend that she was projecting and saying it happened to her. Now I heard her do that again with another popular urban legend that was going the rounds, and when I suggested, not to her, but just to someone else, that she might not really have had that happen to her, I was nearly beheaded. I mean, it was as if I had insulted the, you know, Queen Elizabeth in the 16th century. You know, back in those days, she, the way she told it, the way she reacted, I think she might have thought it happened to her because it sounded good and she got attention. So one thing I've learned interviewing people, whether they said they see an angel or they see a UFO, and sometimes editors get after me because I say the person claimed it is alleged. They say just say it, that's more forceful. But what I have to say as a journalist is this is what this person claimed. It may well have happened. Now to me. 90% of the UFO experience is an aspect of the individual mystical experience. I think there's a physical part of it, maybe 10% or less. The rest is part of the individual mystical experience. So if it is an individual subjective experience, no one can really judge if it is true or false in an objective sense. Well, this is completely true in a subjective.
+To make a long story short, here in our wonderful little Iowa community, some years ago, there was a very wonderful woman who church every Sunday. The model-I mean, she was the ideal. She was to the point where you know I was making jokes about you know like you know if she says it, it's law. She would tell, and I heard her tell a story one time of an experience that happened to her, and everyone's laughing and everything because it's such an extraordinary experience. Well, of course, I travel a great deal, and it wasn't long before I heard the same story in another part of the country, and I realized it was an urban legend that she was projecting and saying it happened to her. Now I heard her do that again with another popular urban legend that was going the rounds, and when I suggested, not to her, but just to someone else, that she might not really have had that happen to her, I was nearly beheaded. I mean, it was as if I had insulted the, you know, Queen Elizabeth in the 16th century. You know, back in those days, she, the way she told it, the way she reacted, I think she might have thought it happened to her because it sounded good and she got attention. So one thing I've learned interviewing people, whether they said they see an angel or they see a UFO, and sometimes editors get after me because I say the person claimed it is alleged. They say just say it, that's more forceful. But what I have to say as a journalist is this is what this person claimed. It may well have happened. Now to me. 90% of the UFO experience is an aspect of the individual mystical experience. I think there's a physical part of it, maybe 10% or less. The rest is part of the individual mystical experience. So if it is an individual subjective experience, no one can really judge if it is true or false in an objective sense. It may be completely true in a subjective-
 
-[01:42:26] Art Bell:  
-This is, but this is more pragmatic than that. In other words, they say in the manual that comes with it, for example, that somebody who is psychotic and who believes every word they're saying, even though there's not a bit of truth to it, this person is not testable.
+[01:42:24] Art Bell:  
+Well, this is, you know, this is, but this is more pragmatic than that. In other words, they say in the manual that comes with it, for example, that somebody who is psychotic and who believes every word they're saying, even though there's not a bit of truth to it, this person is not testable.
 
 [01:42:45] Brad Steiger:  
 Okay.
@@ -1315,10 +1327,10 @@ I think that's really important that Australian Aborigines, American natives, re
 Yes.
 
 [01:44:58] Art Bell:  
-Wildcard line, you're on the air with Brad Steiger and Art Bell.
+Wildcard line, you're on the air with Brad Steiger and Art Bell. Hi.
 
 [01:45:02] Caller 5 (Paul):  
-Hi. A D minus. Whoa, that is something. I thought at least a C. This is Paul calling from KFYI, country down in Phoenix.
+A D minus? Whoa, that is something. I thought at least a C. This is Paul calling from KFYI, country down in Phoenix.
 
 [01:45:12] Art Bell:  
 Yes.
@@ -1483,13 +1495,19 @@ But I'm actually calling in because I had a question about time.
 Time?
 
 [01:55:13] Caller 7 (Diesel):  
-Mr. Bell, I do listen to your show frequently. In fact, I've become sort of attached to it. Lost a lot of sleep, so I do think of that. But I enjoy the-
+Mr. Bell, I do listen to your show frequently. In fact, I've become sort of attached to it. Lost a lot of sleep, so I do thank you for that. But I enjoy the show and-
 
 [01:55:21] Art Bell:  
-Is that the time? Is that the time question?
+Is that the time? Is that the time question, or-
 
 [01:55:24] Caller 7 (Diesel):  
-That is not the time question. Actually, the time question is: I've been noticing lately, we live in a digital age. I've been noticing lately on clocks when you know when things are sort of going right, it seems as though I walk into a room and there's a certain key combination of numbers, like 11:11, 10:23, like 1:23, 12:34, and it seems as though it only occurs when I'm sort of on a good vibe, if you know what I mean. I see it often. I notice it a lot. I you know I comment to it, you know, to my friends and stuff.
+That is not the time question.
+
+[01:55:25] Art Bell:  
+Oh.
+
+[01:55:25] Caller 7 (Diesel):  
+Actually, the time question is: I've been noticing lately, we live in a digital age. I've been noticing lately on clocks when you know when things are sort of going right, it seems as though I walk into a room and there's a certain key combination of numbers, like 11:11, 10:23, like 1:23, 12:34, and it seems as though it only occurs when I'm sort of on a good vibe, if you know what I mean. I see it often. I notice it a lot. I you know I comment to it, you know, to my friends and stuff.
 
 [01:56:03] Art Bell:  
 I understand.
@@ -1852,7 +1870,13 @@ Hi, Art. This is John from Philadelphia.
 Yes, sir.
 
 [02:25:30] Caller 13 (John):  
-And I would just like to know about the event. I'm one of your many blind listeners, which you do have many. And I wanted to know about the availability of books on tape for the blind. Oh, you know, Brad's and yours.
+And I would just like to know about the event. I'm one of your many blind listeners, which you do have many. And I wanted to know about the availability of books on tape for the blind.
+
+[02:25:42] Art Bell:  
+Oh.
+
+[02:25:42] Caller 13 (John):  
+You know, Brad's and yours.
 
 [02:25:45] Art Bell:  
 Well, my book, The Quickening, is going to be available shortly on tape. The first one I did, The Art of Talk, is already available on audio tape.

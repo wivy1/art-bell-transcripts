@@ -569,13 +569,25 @@ That's right. However, with growth factors that we're talking about, these hormo
 Flatten it out. One thing that we have not done much with, nor do we seem to understand very well, is cancer. Cancer is the out of control cellular growth that occurs at various places in the body. Is that a fair statement?
 
 [00:53:51] Ronald Klatz:  
-Yes, it is. It's a runaway growth of cells within the body. These cells lose their capacity to communicate with one another and to moderate their growth cycles, and they just grow out of control until they choke off the other cells. Eventually, they end up killing the organism that they live in because they're just, you know, they're drawing away too much of the nutrients and too much of the blood supply. Yes, too many other things are going on.
+Yes, it is. It's a runaway growth of cells within the body. These cells lose their capacity to communicate with one another and to moderate their growth cycles, and they just grow out of control until they choke off the other cells. Eventually, they end up killing the organism that they live in because they're just, you know, they're drawing away too much of the nutrients and too much of the blood supply.
+
+[00:54:17] Art Bell:  
+Yes.
+
+[00:54:18] Ronald Klatz:  
+Too many other things are going on.
 
 [00:54:19] Art Bell:  
 But is it not possible to speculate that as we get close to an understanding and or cure of cancer, we approach also immortality?
 
 [00:54:29] Ronald Klatz:  
-Well, it's interesting you mention that because that is a very fertile area of research right now in anti-aging because certainly cancer cells are immortal. They don't know when to stop. Exactly, and they go on forever, and so it's the cellular control mechanisms involved in cancer that are very exciting areas for those of us in anti-aging medicine to study, so that we can learn how to turn on and turn off the different cells of our body, and perhaps regrow new brain tissue, regrow new muscle tissue, regrow new organs, and also how they interrupt the process of cancer, how to turn off that cell, that runaway cell division,
+Well, it's interesting you mention that because that is a very fertile area of research right now in anti-aging because certainly cancer cells are immortal. They don't know when to stop.
+
+[00:54:42] Art Bell:  
+Exactly.
+
+[00:54:42] Ronald Klatz:  
+And they go on forever, and so it's the cellular control mechanisms involved in cancer that are very exciting areas for those of us in anti-aging medicine to study, so that we can learn how to turn on and turn off the different cells of our body, and perhaps regrow new brain tissue, regrow new muscle tissue, regrow new organs, and also how they interrupt the process of cancer, how to turn off that cell, that runaway cell division,
 
 [00:55:13] Art Bell:  
 Or better yet, just simply control and target the cellular reproduction.
@@ -1391,7 +1403,13 @@ A frog, another cow, or a chicken, or whatever you're in the mood to clone. And 
 That cow egg would then be implanted in.
 
 [02:03:10] Ronald Klatz:  
-No, no, the cow egg would be implanted in a cow. In a cow, and the cow would essentially give birth to whatever it is you wanted to grow up with.
+No, no, the cow egg would be implanted in a cow.
+
+[02:03:12] Art Bell:  
+In a cow?
+
+[02:03:13] Ronald Klatz:  
+And the cow would essentially give birth to whatever it is you wanted to grow up with.
 
 [02:03:18] Art Bell:  
 Wait a minute. The cow would give birth to a human being?
@@ -1421,7 +1439,13 @@ Well, in Dolly, what they took was they took a cell from a mammary gland.
 Uh-huh.
 
 [02:04:40] Ronald Klatz:  
-Okay, so that's why they call her Dolly, as in Dolly Parton. But I know that's where the name Dolly came from.
+Okay, so that's why they call her Dolly, as in Dolly Parton. But-
+
+[02:04:45] Art Bell:  
+I didn't know that.
+
+[02:04:46] Ronald Klatz:  
+That's where the name Dolly came from, yeah.
 
 [02:04:47] Art Bell:  
 No kidding.
@@ -1925,7 +1949,13 @@ Pretty close.
 Not to this degree.
 
 [02:40:11] Ronald Klatz:  
-No, you're right. You're right, Art, and that is another social issue and an opportunity for you know for harm to the individual. I mean, we live in a society that doesn't have a lot of anonymity left in it. Well, very concerned about that.
+No, you're right. You're right, Art, and that is another social issue and an opportunity for you know for harm to the individual. I mean, we live in a society that doesn't have a lot of anonymity left in it.
+
+[02:40:26] Art Bell:  
+Well-
+
+[02:40:26] Ronald Klatz:  
+I'm very concerned about that.
 
 [02:40:27] Art Bell:  
 You were very anti-law a little while ago, but I mean, we're going to have a 20 or 30 year period here where privacy, with regard to your own mortality and the diseases you might get, isn't going to be gone. Do there need to be interim laws preventing this kind of information from getting from people like you to insurance companies to the government?
@@ -1994,10 +2024,10 @@ And the but still, the promise of genetic research of becoming practical is that
 That's absolutely correct.
 
 [02:45:55] Art Bell:  
-Well, that's quite a promise. We better not.
+Well, that's quite a promise. We better not stop researching.
 
 [02:45:57] Ronald Klatz:  
-Everything has a genetic component to it, but how much of a genetic component? The point of the matter is, is that these, you know, if you can go in and control the metabolism of the cell, control the actual mechanisms of life.
+You see, everything has a genetic component to it, but how much of a genetic component? The point of the matter is, is that these, you know, if you can go in and control the metabolism of the cell, control the actual mechanisms of life.
 
 [02:46:10] Art Bell:  
 Yes, sir.
@@ -2126,7 +2156,13 @@ Well, they're getting a clue from you this morning, and some of it is frankly ve
 Well, I hope it's not too frightening. I hope that there is more of a message of hope than there is a message of fear in what I'm talking about.
 
 [02:54:34] Art Bell:  
-Well, there is both. There certainly is both. All right, a lot of people want to talk to you. East of the Rockies, you're on the air with Dr. Klatz. Hello. Hello. Where are you, sir?
+Well, there is both. There certainly is both. All right, a lot of people want to talk to you. East of the Rockies, you're on the air with Dr. Klatz. Hello.
+
+[02:54:41] Caller 5:  
+Hello.
+
+[02:54:42] Art Bell:  
+Where are you, sir?
 
 [02:54:43] Caller 5:  
 Columbus, Ohio.

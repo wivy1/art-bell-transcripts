@@ -2123,13 +2123,31 @@ That is no small step for Richard Hoagland.
 It is no small physics, of course. Why do you think it's so important that we reconnect with what Maxwell and those folks 100 years ago were trying to do? They were trying to invent this physics, reinvent it, rediscover it. And if something hadn't happened, which I'm beginning to strongly suspect was political, which was a deterrence to keep us from looking in all aspects of this set of possibilities, then we would be 100 years further down the road to gaining an upper hand in how to use this, how to create appropriate technologies that would utilize it, how to basically understand the changes that are occurring and view them in a different perspective psychologically than fearing change, you know. This is why I don't totally agree with your saying that everything is going to hell in a handbasket. I see an awful lot of very positive things that are breaking out. For one thing, I keep getting faxes from lots of people asking questions who never ask questions before.
 
 [02:31:45] Art Bell:  
-Well, you misinterpret what I say. I'm not saying everything's going to hell in a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you get to read my book.
+Well, you misinterpret what I say. I'm not saying everything's going to hell-
+
+[02:31:48] Richard C. Hoagland:  
+Good.
+
+[02:31:48] Art Bell:  
+In a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you ever-
+
+[02:31:57] Richard C. Hoagland:  
+All right.
+
+[02:31:57] Art Bell:  
+Get to read my book.
 
 [02:31:58] Richard C. Hoagland:  
-Well, if someone were to send me an autographed copy, I might consider.
+Well, if someone were to send me an autographed copy, I might get a chance to read it.
 
 [02:32:01] Art Bell:  
-I will send you an autographed copy, but no events in all categories of life, Richard, are getting faster at truly an exponential Now that includes some good things. It's not all bad. I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look.
+I will send you an autographed-
+
+[02:32:03] Richard C. Hoagland:  
+Hint, hint, hint.
+
+[02:32:03] Art Bell:  
+Copy. Don't worry. But no, events in all categories of life, Richard, are getting faster at truly an exponential rate. Now that includes some good things. It's not all bad. I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look.
 
 [02:32:31] Richard C. Hoagland:  
 Let me give you an example of why I talk about good things. If half the stuff on STS-80's tape now is ours.
@@ -2342,7 +2360,7 @@ Hal Weaver had applied to Dan Goldin and the hierarchy at NASA to hide in the sh
 No scientific value.
 
 [02:46:59] Richard C. Hoagland:  
-Now this is an outrage because Hubble is the only instrument in existence which could peer from Earth into the heart of this brilliant comet and could discern whether there is one object twirling on its axis or multiple objects, and as I've laid out in the last few minutes, if there are multiple objects, according to Van Platten and his calculations, it means that these objects, these comets, are formed by an extraordinary event in solar system history, et cetera, et cetera, et cetera, and the implications for astrophysics, for astronomy, geology, sociology, who we are, what's happened in the solar system, for everything, is profound. Now I cannot believe in real conscience that they're telling Tom the truth. I think they have taken this data, and it's one of those things that is being kept secret and away from the people who are paying for this mission.
+Now this is an outrage because Hubble is the only instrument in existence which could peer from Earth into the heart of this brilliant comet and could discern whether there is one object twirling on its axis or multiple objects, and as I've laid out in the last few minutes, if there are multiple objects, according to Van Flandern and his calculations, it means that these objects, these comets, are formed by an extraordinary event in solar system history, et cetera, et cetera, et cetera, and the implications for astrophysics, for astronomy, geology, sociology, who we are, what's happened in the solar system, for everything, is profound. Now I cannot believe in real conscience that they're telling Tom the truth. I think they have taken this data, and it's one of those things that is being kept secret and away from the people who are paying for this mission.
 
 [02:47:59] Art Bell:  
 Okay, Richard, at the possible expense of myself going out on a limb again, there are still reports coming in of very anomalous things occurring with regard to Hale-Bopp. I sent you a couple of faxes, I think, earlier tonight about it.

@@ -356,10 +356,34 @@ It was a way of showing. It was a way of showing. How ruthlessly people are cond
 Ruthless, yeah, that's right.
 
 [00:15:53] The Amazing Kreskin:  
-If people are conditioned, it was ruthless. This could have been done on a larger scale, Art, and that is the fear. I needed to tell you something.
+If people are conditioned-
+
+[00:15:54] Art Bell:  
+It was ruthless.
+
+[00:15:54] The Amazing Kreskin:  
+This could have been done on a larger scale, Art, and that is the fear. I needed to-
 
 [00:16:00] Art Bell:  
-Now let me tell you something. I needed. I needed. I had a lady from Channel 41 Television who was there and grabbed a quick interview with you, and she asked you because we played it on the air. She held the phone up to the recorder, and she said, "You know, some poor lady came down here and from Seattle." Let me finish. "And spent $600 coming down here." And you said, "Well, I didn't tell her to come down here."
+Tell you something. Now let me tell you something.
+
+[00:16:01] The Amazing Kreskin:  
+I needed to-
+
+[00:16:02] Art Bell:  
+I had a lady from Channel 41 Television who was there and grabbed a quick interview with you, and she asked you because we played it on the air. She held the phone up to the recorder, and she said, "You know, some poor lady came down here and from Seattle." Let me finish.
+
+[00:16:20] The Amazing Kreskin:  
+I remember very vividly.
+
+[00:16:21] Art Bell:  
+"And spent $600-"
+
+[00:16:23] The Amazing Kreskin:  
+Well, I-
+
+[00:16:23] Art Bell:  
+"Coming down here." And you said, "Well, I didn't tell her to come down here."
 
 [00:16:26] The Amazing Kreskin:  
 I did not tell her to come down.
@@ -368,7 +392,7 @@ I did not tell her to come down.
 Yeah,
 
 [00:16:27] The Amazing Kreskin:  
-In his apartment. And furthermore, if she stayed, she would have seen the phenomenon she was looking for.
+And furthermore, if she stayed, she would have seen the phenomena she was looking for.
 
 [00:16:32] Art Bell:  
 But the deception.
@@ -518,10 +542,16 @@ No. They, as a matter of fact, my last book that came out last year, based on my
 I sure did.
 
 [00:32:09] Phillip H. Krapf:  
-For the first time in history, we really have a chance for world peace. These two great armed camps have decided. You know they're not going to, you know, threaten each other and rattle their sabers every day.
+For the first time in history, we really have a chance for world peace. These two great armed camps have decided. You know they're not going to, you know, threaten each other and rattle their sabers every day against each other.
 
 [00:32:23] Art Bell:  
-It was certainly a step for mankind, no question. The wall came down. Yeah, the number of nuclear weapons is being reduced. It looked pretty good.
+It was certainly a step for mankind, no question. The wall came down.
+
+[00:32:26] Phillip H. Krapf:  
+Yeah. Right.
+
+[00:32:27] Art Bell:  
+The number of nuclear weapons is being reduced. It looked pretty good.
 
 [00:32:30] Phillip H. Krapf:  
 Right, and and they really felt that we were if we weren't going to be transformed, we weren't going to go through a transformation. But we certainly probably would be marching to the beat of a different drummer going into the new millennium. And then suddenly, you know, all of a sudden, all these old ethnic and religious hatreds started spilling up again, and and you know, and and they just became. I mean, wars breaking out all over, and killings, and all kinds of stuff going on. The '90s was really very, very violent, and you know, if anything, it looks like we were marching towards the, you know, Armageddon rather than, you know, marching towards peace. You know, rehabilitation.
@@ -530,22 +560,22 @@ Right, and and they really felt that we were if we weren't going to be transform
 It looks that way.
 
 [00:33:21] Phillip H. Krapf:  
-Yeah, and so yeah, they weren't happy, so they discussed that, and then, but actually, you know, I don't know if you're familiar, you're aware of it, but I don't know how much you read on the website, but last August, I got word that this is August 2001. So they had been discussing these issues in January of 2000, and they were going to make a decision then. Well, in August of 2001, I finally got word that they had decided that the contact will go ahead, and I was elated. Oh
+Yeah, and so yeah, they weren't happy, so they discussed that, and then, but actually, you know, I don't know if you're familiar, you're aware of it, but I don't know how much you read on the website, but last August, I got word that this is August 2001. So they had been discussing these issues in January of 2000, and they were going to make a decision then. Well, in August of 2001, I finally got word that they had decided that the contact will go ahead, and I was elated.
 
 [00:33:56] Art Bell:  
-Yes,
+Oh yes.
 
 [00:33:56] Phillip H. Krapf:  
-Because it was just-we came so close. They-they said, "Okay, it's going to go ahead," and it was supposed to start at the beginning of this year. And then 19 days later,
+Because it was just-we came so close. They-they said, "Okay, it's going to go ahead," and it was supposed to start at the beginning of this year. And then 19 days later, September-
 
 [00:34:06] Art Bell:  
-September,
+Kaboom!
 
 [00:34:06] Phillip H. Krapf:  
 September 11th happened.
 
 [00:34:08] Art Bell:  
-Kaboom! Yeah,
+Kaboom! Yeah, that's right.
 
 [00:34:08] Phillip H. Krapf:  
 And then they decided, okay, let's let's take a step, let's let's step back, keep them at arm's length for a little bit here, and see how things are going to shake out. You know, are we going to get through this thing, or are we going to incinerate ourselves?
@@ -608,10 +638,10 @@ I-I heard it on the Discovery Channel on one of those, I don't know, one of thos
 Still it's a bunch.
 
 [00:39:13] Phillip H. Krapf:  
-Yeah, yeah, it is an awful
+Yeah, yeah, it is an awful bunch.
 
-[00:39:14] Art Bell:  
-An awful. So then basically, their position would be if we go to that kind of horrible war, if mankind does
+[00:39:15] Art Bell:  
+So then basically, their position would be if we go to that kind of horrible war, if mankind does
 
 [00:39:24] Phillip H. Krapf:  
 Doesn't even have to be war,
@@ -803,7 +833,13 @@ That's pretty wild.
 But this gets you in the door and heard where perhaps others are not heard, except who might get through open lines on my show or something like that. Otherwise, they're not heard on a national basis or international.
 
 [00:52:17] Phillip H. Krapf:  
-That's true. My credentials. Open doors. They do they do help. Yeah, right. But again, it doesn't make me that much different from a lot of other people, except the fact that I wrote a couple of books and other people have not written.
+That's true. My credentials do-
+
+[00:52:22] Art Bell:  
+Open doors.
+
+[00:52:23] Phillip H. Krapf:  
+They do help. Yeah, right. But again, it doesn't make me that much different from a lot of other people, except the fact that I wrote a couple of books and other people have not written.
 
 [00:52:34] Art Bell:  
 Although maybe that's what the Verdants thought. Maybe the Verdants thought that you know we've done this so much and we get so little from it. Why not pick somebody whose voice will be heard?
@@ -1519,10 +1555,16 @@ Well, they- There's a lot of places to get them out here. Believe me.
 Yeah, I'm sure. That would be-
 
 [01:31:36] Caller 7 (John):  
-So anyway, the thing I wanted to discuss with you is, you know, I was obviously you know horrified by the events of nine eleven like everybody else. But funny enough, I was actually going to Paramount that morning
+So anyway, the thing I wanted to discuss with you is, you know, I was obviously you know horrified by the events of nine eleven like everybody else.
+
+[01:31:45] Art Bell:  
+Sure.
+
+[01:31:46] Caller 7 (John):  
+Funny enough, I was actually going to Paramount that morning.
 
 [01:31:48] Art Bell:  
-When
+Really?
 
 [01:31:49] Caller 7 (John):  
 When that whole thing went down. It was a horrible time, but you know, I've listened to you probably going on for about five or six years now, and I've heard every guest you know that you've had from every category, from Major Ed Dames to Whitley Strieber.
@@ -2199,10 +2241,10 @@ It's about dreams. People have been saying, you know, all this chaos that we're 
 Well, there are several possibilities here. One, you say you used to dream dreams that come true, right?
 
 [02:05:13] Caller 17:  
-All the time,
+All the time, yeah.
 
 [02:05:14] Art Bell:  
-Yeah. Yeah. Cool. I don't want to sound on the negative side of things here, but I too dream of things that many times come true, and a lot of people do. I think it's pretty common.
+Yeah. Cool. I don't want to sound on the negative side of things here, but I too dream of things that many times come true, and a lot of people do. I think it's pretty common.
 
 [02:05:26] Caller 17:  
 Yeah.
@@ -2538,10 +2580,10 @@ That's incredible.
 And I don't know how to explain it. I mean, it gives me chills because I can see it vividly today. The name of the boat and everything before she was even my mother.
 
 [02:19:09] Art Bell:  
-And
+And of course, all-
 
 [02:19:10] Caller 21 (Andre):  
-Of course, she even met my father.
+Before she even met my father.
 
 [02:19:11] Art Bell:  
 And of course, all of this. Yeah, I'm sure they just sat there. They knew all this, so they just sat there and their jaws hit their chests, huh?

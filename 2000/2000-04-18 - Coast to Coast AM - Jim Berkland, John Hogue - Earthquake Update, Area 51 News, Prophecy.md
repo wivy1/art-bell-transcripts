@@ -242,7 +242,19 @@ The quietest period I have ever seen has been the last three weeks. We've practi
 So is this quiet good?
 
 [00:18:19] Jim Berkland:  
-No, no. It's waiting for several shoes to drop all at once. It the last big one in Southern California was 1857 when the Fort Tejon quake hit on the day of the full moon on January 9th. Why fault? The ground moved 30 feet and took a 30-foot-diameter sheep corral and turned it into the letter S. Horizontal movement of 30 feet. Okay. And movement, the strain along the San Andreas suggests that we're up to about 25 feet right now, of strain relief needed, and a big quake is the way it operates down there.
+No, no. It's waiting for several shoes to drop all at once. It the last big one in Southern California was 1857 when the Fort Tejon quake hit on the day of the full moon on January 9th.
+
+[00:18:32] Art Bell:  
+Mm-hmm.
+
+[00:18:33] Jim Berkland:  
+Um-
+
+[00:18:35] Art Bell:  
+Why-
+
+[00:18:35] Jim Berkland:  
+Fault- the ground moved 30 feet and took a 30-foot-diameter sheep corral and turned it into the letter S. Horizontal movement of 30 feet. Okay. And movement, the strain along the San Andreas suggests that we're up to about 25 feet right now, of strain relief needed, and a big quake is the way it operates down there.
 
 [00:19:01] Art Bell:  
 If the San Andreas moved 25 feet, what would happen?
@@ -1208,10 +1220,22 @@ In the area of the time of May 10th, where he's expecting some quake perhaps to 
 Okay.
 
 [02:15:42] John Hogue:  
-And the prophecy is from Nostradamus. It was written in 1557. It says the sun 20 degrees into Taurus. That means May 10th. There will be a tremendous earthquake. A great theater filled with people will be ruined. The air, heaven, and earth will be dark and obscure when the unbelievers call on God and the saints. Now, in classic Nostradamus, it's very specific to a certain point, but it doesn't actually give the May 10th happens every year ad infinitum. So it could be any May 10th. What makes this interesting to me is that there are a whole number of prophecies where Nostradamus is speaking of major natural disasters and earthquakes happening in the spring or near Easter, yes, or and I've even read a few of them on earlier shows too.
+And the prophecy is from Nostradamus. It was written in 1557. It says the sun 20 degrees into Taurus. That means May 10th. There will be a tremendous earthquake. A great theater filled with people will be ruined. The air, heaven, and earth will be dark and obscure when the unbelievers call on God and the saints. Now, in classic Nostradamus, it's very specific to a certain point, but it doesn't actually give the May 10th happens every year ad infinitum. So it could be any May 10th. What makes this interesting to me is that there are a whole number of prophecies where Nostradamus is speaking of major natural disasters and earthquakes happening in the spring or near Easter.
+
+[02:16:31] Art Bell:  
+Yes.
+
+[02:16:31] John Hogue:  
+Or- and I've even read a few of them on earlier shows too.
 
 [02:16:35] Art Bell:  
-Be of the spring, April, May always seem to be problematic for these kinds of things. We were talking in the first hour about that.
+The spring, April, May
+
+[02:16:38] John Hogue:  
+Yep.
+
+[02:16:38] Art Bell:  
+Always seem to be problematic for these kinds of things. We were talking in the first hour about that.
 
 [02:16:43] John Hogue:  
 It was very interesting interpretation that Jim had about that, and it is true. There seems to be more of that. All there's other prophecies where Nostradamus perhaps had one fulfilled. Just to give you example, just this last year he talked about for several nights the earth will shake in the spring. Two great efforts together. Now the way he uses the old French it could mean quakes as well as war. He says Corinth and Ephesus. That's his way of saying Corinth for Greece, Ephesus for Eastern, no Western Turkey will swim in two seas. That means waves are rising, stirred up. War set in motion by two valiant in combat. Now there are two or three prophecies concerning Corinth and Ephesus, trembling in a quake for several days. Interestingly enough, last year in August and September, both Greece and Turkey suffered quakes, horrible quakes, yes, a number of quakes. And another euphemism called journalism, by the way, was the footage that came up every once in a while on the coast of Turkey, showing whole areas of towns being submerged by what they euphemistically called floods. However, they've remained submerged. It was a whole area of land that sank into the seas about 20 feet.
@@ -1361,7 +1385,13 @@ Well, the Native Americans, if they are to be trusted in this vein, are saying t
 Well, that's what I was about to say. They don't so much say the you know the steel carriage and all that are to blame. They talk about mankind's corruption. Have you heard that word from Native Americans?
 
 [02:42:51] John Hogue:  
-Yes, his lack. Yes, or his lack of spiritual harmony with the great existence, the great spirit. That everything should be in balance and in harmony. I mean, the myth of the Hopi says that in the creation there was the red brother and the white brother, and the red brother was supposed to be the monitor of the land. The white brother was supposed to journey off and discover new inventions and things and create buildings and technology, so to speak, to modernize the language. And then at some point the two would meet again. The white brother would come back, and if he had in his stone tablet a the sign of a cross, then he was the false white brother who had not learned his lessons and come to balance his understanding of objective science with the subjective wisdom of the Earth people, and he should be considered with great alertness and help him to find balance again. That's a very brief overview of a very long myth, but this is some of the basis of Hopi dogma or religion concerning that we have now entered what they call the potential for a the end of the fourth world. The world's been destroyed four times, and they talk about the Earth being round in their ancient prophecies, and that axis shifts have happened before.
+Yes, his lack of-
+
+[02:42:52] Art Bell:  
+The corruption of mankind?
+
+[02:42:53] John Hogue:  
+Yes, or his lack of spiritual harmony with the great existence, the great spirit. That everything should be in balance and in harmony. I mean, the myth of the Hopi says that in the creation there was the red brother and the white brother, and the red brother was supposed to be the monitor of the land. The white brother was supposed to journey off and discover new inventions and things and create buildings and technology, so to speak, to modernize the language. And then at some point the two would meet again. The white brother would come back, and if he had in his stone tablet a the sign of a cross, then he was the false white brother who had not learned his lessons and come to balance his understanding of objective science with the subjective wisdom of the Earth people, and he should be considered with great alertness and help him to find balance again. That's a very brief overview of a very long myth, but this is some of the basis of Hopi dogma or religion concerning that we have now entered what they call the potential for a the end of the fourth world. The world's been destroyed four times, and they talk about the Earth being round in their ancient prophecies, and that axis shifts have happened before.
 
 [02:44:19] Art Bell:  
 Well, I know that police departments, John, don't go to psychics to try and help solve murders until every other avenue they can even imagine has been exhausted. And I don't think NASA goes to the Native Americans until every other avenue scientifically they're able to explore to explain the change underway now has been explored.
@@ -1508,7 +1538,13 @@ Do you have an actual question?
 No, just love your show.
 
 [03:05:09] Art Bell:  
-You sang. You know, I wanted to sing you that. Oh man, this is getting too much. All right, thank you, ma'am, and don't sing, John. Don't you dare sing. Wildcard line, you're on the air with John Hogue. Hello.
+You sang.
+
+[03:05:11] John Hogue:  
+You know, I wanted to sing you that.
+
+[03:05:14] Art Bell:  
+Oh man, this is getting too much. All right, thank you, ma'am, and don't sing, John. Don't you dare sing. Wildcard line, you're on the air with John Hogue. Hello.
 
 [03:05:21] Caller 3 (Dave):  
 How you doing? This is Dave from San Jose, and I promise I don't have a song.
@@ -1604,13 +1640,22 @@ Okay, this is going to take you a little bit off subject here, but I think you'r
 Yes.
 
 [03:10:47] Caller 4 (Steve):  
-Now, there's a lot more. There's a bit more to this if you want to hear it, but I'm not sure.
+Now, there's a lot more, like there's a bit more to this if you wanted to hear it, but I'm not sure how far you want to go.
 
 [03:10:50] Art Bell:  
-No, I think we get the idea,
+No, I think we get the idea.
 
-[03:10:51] John Hogue:  
-And I'm sure you're exactly right. This is very well. The we're within 20 or 30 years of potentially seeing an area the size of India sliding off the other pole, the Antarctic, and if that were to happen, the oceans would rise between 15 to 20 feet. And this is far more likely a catastrophe than any May 5th, 2000, slide of the Earth's axis, and it's one we can perhaps stop if the people of the world can put their genius together to create new energy sources and technologies that don't pollute the air. We at least, even if it's not human induced, this climate situation, we are certainly one couldn't deny that we are contributing to this period of rapid warming. If we could at least stop that, we might slow this from happening. I can't imagine what's going to happen to the civilization if all the 70% of all the land where people live and make their food is underwater, so it and it could very much well happen. The warnings are there. This the double O decade is a lot like the 1930s were in the last century, a different problem but still a global potential disaster. The warnings of fascism were there; the people ignored them. The warnings of global warming and sustainability problems are there. For us in this decade, we can still make changes by getting more active in our governments and more active with our industries to be more responsible. We can do it with the internet. There was an amazing thing that happened up here. One company that was using old growth forest in the Amazon, I think it was one of the depots. I can't remember which. People- 50,000 emails came to them saying, "We're not going to come to your store anymore until you prove that you're not doing this anymore."
+[03:10:51] Caller 4 (Steve):  
+Uh-huh.
+
+[03:10:51] Art Bell:  
+And I'm sure you're exactly right. John?
+
+[03:10:54] Caller 4 (Steve):  
+This is very-
+
+[03:10:55] John Hogue:  
+Well, we're within 20 or 30 years of potentially seeing an area the size of India sliding off the other pole, the Antarctic, and if that were to happen, the oceans would rise between 15 to 20 feet. And this is far more likely a catastrophe than any May 5th, 2000, slide of the Earth's axis, and it's one we can perhaps stop if the people of the world can put their genius together to create new energy sources and technologies that don't pollute the air. We at least, even if it's not human induced, this climate situation, we are certainly one couldn't deny that we are contributing to this period of rapid warming. If we could at least stop that, we might slow this from happening. I can't imagine what's going to happen to the civilization if all the 70% of all the land where people live and make their food is underwater, so it and it could very much well happen. The warnings are there. This the double O decade is a lot like the 1930s were in the last century, a different problem but still a global potential disaster. The warnings of fascism were there; the people ignored them. The warnings of global warming and sustainability problems are there. For us in this decade, we can still make changes by getting more active in our governments and more active with our industries to be more responsible. We can do it with the internet. There was an amazing thing that happened up here. One company that was using old growth forest in the Amazon, I think it was one of the depots. I can't remember which. People- 50,000 emails came to them saying, "We're not going to come to your store anymore until you prove that you're not doing this anymore."
 
 [03:13:01] Caller 4 (Steve):  
 That's true.

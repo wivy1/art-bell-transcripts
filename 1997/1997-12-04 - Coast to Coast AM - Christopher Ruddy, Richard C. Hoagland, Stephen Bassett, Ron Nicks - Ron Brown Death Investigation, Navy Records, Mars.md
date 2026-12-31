@@ -1093,7 +1093,13 @@ But what he told me was that while some groups in the past have been able to tak
 This is Miller, right?
 
 [02:03:29] Stephen Bassett:  
-Yes, Miller is telling me that some groups that did take some documents were going to be destroyed and simply took them off the government's hands. Unfortunately, they have to get the agency's approval to do it, and if it's classified, you can't get them at all unless you file an FOIA. But now you're filing an FOIA against documents that are in a destruction pipeline, they aren't in the archives at all. They're actually out at the federal record center, all right. And guess what? We're in a box car headed there. What's her?
+Yes, Miller is telling me that some groups that did take some documents were going to be destroyed and simply took them off the government's hands. Unfortunately, they have to get the agency's approval to do it, and if it's classified, you can't get them at all unless you file an FOIA. But now you're filing an FOIA against documents that are in a destruction pipeline, they aren't in the archives at all. They're actually out at the federal record center, all right. And guess what? There's regional federal-
+
+[02:03:52] Richard C. Hoagland:  
+We're in a box car headed there.
+
+[02:03:53] Stephen Bassett:  
+What, sir?
 
 [02:03:54] Richard C. Hoagland:  
 Or in a box car headed there.

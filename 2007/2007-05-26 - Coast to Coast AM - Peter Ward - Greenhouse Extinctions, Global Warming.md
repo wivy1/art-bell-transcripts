@@ -920,7 +920,7 @@ I know they did.
 And they said, "Gee, he's talking about a new world order."
 
 [01:18:04] Peter Ward:  
-Well, black helicopters. The trouble is, how else are we going to do it? We're seeing what one country can do-the United States-in torpedoing absolutely necessary ways of cutting back on CO2. We've got to get. We got. We can't let it go past 475. I've heard that is the number. 500 at the most is really the tipping point at which CO2 crashes, and we can't get back. So the people I talk to say, if we get above about 500, the game's over. So our
+Well, black helicopters. The trouble is, how else are we going to do it? We're seeing what one country can do-the United States-in torpedoing absolutely necessary ways of cutting back on CO2. We've got to get. We got. We can't let it go past 475. I've heard that is the number. 500 at the most is really the tipping point at which CO2 crashes, and we can't get back. So the people I talk to say, if we get above about 500, the game's over. So our whole -
 
 [01:18:39] Art Bell:  
 Really?
@@ -932,7 +932,19 @@ Yeah, our whole business now is to make sure we don't surpass 500. We're at 380 
 When, if we don't change anything, Professor, when might we hit 500? Can we project that?
 
 [01:18:56] Peter Ward:  
-Yeah, if it's two per year, so in 50 years there's 100 right there, and it's 380, 480. So 50 years from now, if things continue as they continue, we hit just about 500, we're at the tipping point. But things aren't continuing at the same rate because again, with these new Chinese plants, I noticed that Canada, which thinks of itself as such a green country, up in Edmonton they have the oil shale project. They're turning oil rock or oil shale into oil, but at the same time they're discharging more carbon dioxide in a smaller area than any place on Earth.
+Yeah, if it's two per year, so in 50 years there's 100 right there, and it's 380, 480.
+
+[01:19:02] Art Bell:  
+380.
+
+[01:19:03] Peter Ward:  
+So 50 years from now, if things continue as they continue, we hit just about 500, we're at the tipping point. But things aren't continuing at the same rate because again, with these new Chinese plants, I noticed that Canada, which thinks of itself as such a green country, up in Edmonton they have the oil shale project. They're turning oil rock or oil shale into oil.
+
+[01:19:29] Art Bell:  
+Indeed.
+
+[01:19:29] Peter Ward:  
+But at the same time they're discharging more carbon dioxide in a smaller area than any place on Earth.
 
 [01:19:36] Art Bell:  
 All right, Professor, hold it right there. Professor Peter Ward is my guest, and we will be right back. Indeed, here I am. My guest is Professor Peter Ward. Now, tell you what I'd like to do. He's going to bring on perhaps the professor is staying with him at the moment, and we'll chat with him. But you know what I want to do? I want to line up a bunch of skeptics. I really do. Now, that doesn't mean that I want a bunch of screaming and yelling because that's not what I'm after. But if you have a legitimate skeptical point of view that you would like to argue, I'd really like to get you on the air. That's the only way we're going to get past some of this. And I understand that many of you are reluctant to call with a contrarian point of view, but I want you to. So, if you have a contrarian point of view, please get to your telephone, fill up the lines, and get ready. Professor Peter Ward, back in a moment.
@@ -1640,7 +1652,7 @@ Well, first, let me say he really seems he seems to have an agenda that he that 
 Well, okay, Professor, clearly nations are not agreeing on any of this right now, and I think that's probably what brought on the comment. Any mention of a one-world government is going to put people up in arms, of course. But any, I, I don't know, Professor, how do we? This is a one world problem, so
 
 [02:24:43] Peter Ward:  
-We've got. I mean, one world government may be the wrong way to say it. I certainly didn't mean to get people up in arms, but we're going to need a one-world solution, however it comes about.
+We've been, uh - I mean, one world government may be the wrong way to say it. I certainly didn't mean to get people up in arms, but we're going to need a one-world solution, however it comes about.
 
 [02:24:51] Art Bell:  
 There you go. Getting governments to agree on something or anything is nearly impossible, and it may take some sort of catastrophic event to cause that, if it can even be caused. Unfortunately, as far as the climate is concerned, by the time a truly catastrophic event clearly caused by it occurs, it'll be too late, won't it?
@@ -1658,7 +1670,7 @@ Thank you, Art. Appreciate you having me on.
 Certainly.
 
 [02:25:26] Caller 27 (Sam):  
-And I would be the first one to agree that we gotta we need to get our fossil fuels. However, I disagree with the professor, and the reason is because I've watched other presentations by other scientists, and there is one on the internet called the Global Warming Swindle. And I would challenge anybody to go to that. And
+And I would be the first one to agree that we gotta we need to get our fossil fuels. However, I disagree with the professor, and the reason is because I've watched other presentations by other scientists, and there is one on the internet called the Global Warming Swindle. And I would challenge anybody to go to that and watch -
 
 [02:25:52] Art Bell:  
 Have you seen that, Professor?

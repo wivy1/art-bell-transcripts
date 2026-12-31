@@ -71,10 +71,10 @@ That's right.
 You have to eat a lot of grease and a lot of food.
 
 [00:18:18] Art Bell:  
-Yeah, but why do you live there?
+Yeah, but why do you live there? That's right.
 
 [00:18:20] Caller 1 (Rattles):  
-That's right. Right now, there's no motor homes. There's no bugs. Very few people. It's pretty peaceful. Well, we got the HAARP project, though.
+Right now, there's no motor homes. There's no bugs. Very few people. It's pretty peaceful. Well, we got the HAARP project, though.
 
 [00:18:31] Art Bell:  
 Yeah, that's right. No, it is pretty peaceful up there. It's wild, and Alaskans are a wild people. They're really cool. I loved it in Alaska.
@@ -173,7 +173,13 @@ All right. Well, here's the story. Yes, I have. When I did the show with Steven 
 Oh, really? So you thought there was a fear of actual electric shock or some kind or something?
 
 [00:25:09] Art Bell:  
-No. Assuming the electromagnet functioned as designed, it would create a gigantic electromagnetic field, and I'm not sure that's a cool thing to do on your chest.
+No. Assuming the electromagnet functioned as designed, it would create a gigantic electromagnetic field,
+
+[00:25:18] Caller 2:  
+Okay.
+
+[00:25:18] Art Bell:  
+And I'm not sure that's a cool thing to do on your chest.
 
 [00:25:20] Caller 2:  
 Yeah. Now, and I was wondering, did I remember you saying something about you worked on the original microwave design? Were you part of some kind of engineering team? I don't know if that's something.
@@ -518,13 +524,19 @@ That's what it looks like.
 Well,
 
 [00:40:45] Caller 6:  
-Taking these pictures to other people.
+I've taken these pictures to other people.
 
 [00:40:47] Art Bell:  
 Well, is this clearly a dead body, or is it sort of looked like?
 
 [00:40:53] Caller 6:  
-It could be a statue, but it looks like it's sitting down or it's on laying on its side.
+It could be a statue,
+
+[00:40:55] Art Bell:  
+Yeah.
+
+[00:40:55] Caller 6:  
+But it looks like it's sitting down or lay- it's on- laying on its side.
 
 [00:41:00] Art Bell:  
 Uh huh.
@@ -2206,14 +2218,20 @@ No, I just don't know. If the rumors are there, you know, I wouldn't put. I don'
 [02:26:22] Art Bell:  
 All right, international line, you're on the air with Gerald Celente. Hello. Hello.
 
-[02:26:33] Caller 11:  
+[02:26:30] Caller 11:  
 Hello?
 
-[02:26:33] Art Bell:  
+[02:26:30] Art Bell:  
 Yes, hello.
 
+[02:26:31] Caller 11:  
+Hello?
+
+[02:26:32] Art Bell:  
+Hello!
+
 [02:26:33] Caller 11:  
-Hello? Hello? Are you guys there?
+Are you guys there?
 
 [02:26:34] Art Bell:  
 Ah, well, mostly.

@@ -1161,10 +1161,16 @@ All right. So usually, you know, when there's a button and it says "Don't press 
 Okay.
 
 [01:04:20] Art Bell:  
-I'm going to see if I can. I'm going to see if I can- My God, what is a mouse doing here? I wonder if it's your influence. I'm going to see if I can get a picture of this. Hold on. What in the world is a mouse doing in my?
+I'm going to see if I can. I'm going to see if I can- My God, what is a mouse doing here? I wonder if it's your influence. I'm going to see if I can get a picture of this. Hold on. What in the world is a mouse doing in my studio?
 
 [01:04:34] Deborah Moffitt:  
-You know, it's funny because we were infested by rats for two weeks.
+You know, it's funny because we were infested by rats
+
+[01:04:37] Art Bell:  
+Yeah.
+
+[01:04:37] Deborah Moffitt:  
+For two weeks.
 
 [01:04:38] Art Bell:  
 Yeah. Hold tight. Oh, now he's gone. Darn it! All right, where'd you go? I was just set to take a picture. He was just sitting right there. I'm sorry, Debbie. I'm really sorry. You're in the middle of the story, and I'm talking about a mouse. Where did he go? Okay, let's continue with the story, Debbie. I'll keep an eye out for the little guy.
@@ -1365,10 +1371,7 @@ All right, Deborah Moffitt. Hold on.
 Dark Matter Network News. This is Amy Martin. Flights to the San Diego International Airport resumed Wednesday afternoon after police took a gunman into custody that fired shots at a nearby apartment complex, posing a threat to air traffic, according to the Associated Press. Police Lieutenant Scott Wall says the domestic violence suspect walked out of the apartment complex Wednesday afternoon, ending a more than five-hour standoff with officers. Officers swarmed the building and exchanged gunfire with a man after responding to a domestic violence call. The Federal Aviation Administration lifted its orders barring all flights from landing after the gunman moved into a part of his apartment where he no longer posed a threat to air traffic. He surrendered shortly thereafter. Flights were diverted at San Diego International Airport for nearly four hours during the standoff. The apartment complex was near the airport's approach path. So far, no injuries have been reported. Extreme weather from El Niño could threaten to wash away corpses from Peruvian graveyards. A commission in Peru is calling for steps to be taken to prevent such an event, asking for bodies to be exhumed. About 1,000 corpses are scheduled to be relocated in preparation for this weather system in the coming months. The president of the commission said in a statement, during the El Niño phenomenon in 1998, rainwater gathered in the cemetery and finally overflowed, causing coffins and corpses to be washed away beyond the main square in the town. With warming sea surface temperatures, major flooding in Peru is expected. 9,000 people were killed in an El Niño event over 1982 and 1983, and 500 were killed in an El Niño that struck Peru over 1997 and '98. According to the World Meteorological Association, this season's El Niño is one of the four strongest El Niños to occur in over 65 years. Peru has set aside over $1 billion to prepare for El Niño's projected damages. According to Sweden's Civil Aviation Authority: A solar flare briefly disrupted flights after disabling air traffic control radars on Wednesday. In a statement made by the aviation authority, at 3:45 p.m., solar storms had disrupted the Earth's magnetic field, causing radar malfunctions here in Sweden. We had to close the airspace. Flights were delayed at Gothenburg, Malmö, and two Stockholm airports. Solar flares eject solar plasma consisting of protons, electrons, and alpha particles at high speeds, which can strike the Earth's atmosphere and disrupt magnetic fields. This phenomena is responsible for the Northern Lights, as well as magnetic storms that can disrupt the operation of satellite communications. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:22] Art Bell:  
-I want to take a second because I've never had anything like this happen before. Now I'm telling you, I you heard me when it happened. I just took a picture and I sent it to Keith. Now it's not of the mouse because the mouse is vanished, gone. Here's the way it came down, and it's just too weird. I mean, on my right, literally, on my right is a Denon CD player, right? And above that, I've got a special Denon machine that plays Keith or Keith's voice. I've got the evil Keith on my mind. We'll play Ross's voice. Feel free to you know like that when I hit a button. That's where the mouse was standing. Now that's directly in front of me, right next to me, and this mouse is sitting there, eyes open, looking at me, curious or something. I mean, why would a mouse get that close to a human and then just sit there and stare? I turned to my left to get my camera, and you know I started to open the camera app, and I turned back around and was gone. That was freaky. Let me tell you, that was freaky. That mouse, I'm going to name Abby. I need to do something with the name Abby. Oh God, I wonder where it is. What was weird about it is A, it was so close to me. B, it was it could have set off Ross's voice. It was just standing there, and C, it was staring at me. I'm telling you, I looked it right in the eyes. It looked at me. I know, too much, right? But it happened, and I had to get that off my chest. So anyway, I sent a picture to Keith of the equipment I'm talking about, and he's going to post it up there. I think so. You can take a look. You'll see how close this is to me. It's right here. I could have. Well, if I'd been fast and had the guts, I could have grabbed him with my hand. That's how close he was. But the little sucker was staring at me. All right, gathering back together. It's just weird. It's weird that it happens when I'm getting a story like this from Debbie.
-
-[01:19:45] Art Bell:  
-Hey, Debbie.
+I want to take a second because I've never had anything like this happen before. Now I'm telling you, I you heard me when it happened. I just took a picture and I sent it to Keith. Now it's not of the mouse because the mouse is vanished, gone. Here's the way it came down, and it's just too weird. I mean, on my right, literally, on my right is a Denon CD player, right? And above that, I've got a special Denon machine that plays Keith or Keith's voice. I've got the evil Keith on my mind. We'll play Ross's voice. Feel free to you know like that when I hit a button. That's where the mouse was standing. Now that's directly in front of me, right next to me, and this mouse is sitting there, eyes open, looking at me, curious or something. I mean, why would a mouse get that close to a human and then just sit there and stare? I turned to my left to get my camera, and you know I started to open the camera app, and I turned back around and was gone. That was freaky. Let me tell you, that was freaky. That mouse, I'm going to name Abby. I need to do something with the name Abby. Oh God, I wonder where it is. What was weird about it is A, it was so close to me. B, it was it could have set off Ross's voice. It was just standing there, and C, it was staring at me. I'm telling you, I looked it right in the eyes. It looked at me. I know, too much, right? But it happened, and I had to get that off my chest. So anyway, I sent a picture to Keith of the equipment I'm talking about, and he's going to post it up there. I think so. You can take a look. You'll see how close this is to me. It's right here. I could have. Well, if I'd been fast and had the guts, I could have grabbed him with my hand. That's how close he was. But the little sucker was staring at me. All right, gathering back together. It's just weird. It's weird that it happens when I'm getting a story like this from Debbie. Hey, Debbie.
 
 [01:19:46] Deborah Moffitt:  
 Yes.
@@ -1408,6 +1411,9 @@ You know that's very actually a very good point. A very good point. It seems lik
 
 [01:21:15] Deborah Moffitt:  
 Right.
+
+[01:21:16] Art Bell:  
+Um-
 
 [01:21:17] Deborah Moffitt:  
 Now, now when they moved down to downstairs with us in the master bedroom, the entity no longer wrote upstairs because no one was up there to see it.
@@ -2418,6 +2424,9 @@ So you actually really do believe in like there's evil out there. I mean,
 
 [02:17:56] Deborah Moffitt:  
 I lived with it. I know it exists.
+
+[02:17:58] Art Bell:  
+Yeah.
 
 [02:17:59] Caller 12:  
 Wow. Okay, there are bad humans and there are bad whatevers, but evil.

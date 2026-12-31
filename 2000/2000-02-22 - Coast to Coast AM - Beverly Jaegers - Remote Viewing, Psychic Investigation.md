@@ -605,10 +605,7 @@ Well, Challenger was another case in point. I didn't know that I was skipping ti
 So it's not even a barrier that you consciously break through when you remote view. If that's where it goes, that's where it goes.
 
 [00:28:23] Beverly Jaegers:  
-Yes. To be accurate, I mean we've been testing this for years, both ways. We started out doing reconstructing what happened during the crime, which is the work of the squad, and so we will be given certain items from the crime scene, and from that we will reconstruct what happened during the crime and possibly just before, because that might be evidential.
-
-[00:28:50] Beverly Jaegers:  
-It usually is.
+Yes. To be accurate, I mean we've been testing this for years, both ways. We started out doing reconstructing what happened during the crime, which is the work of the squad, and so we will be given certain items from the crime scene, and from that we will reconstruct what happened during the crime and possibly just before, because that might be evidential. It usually is.
 
 [00:28:50] Art Bell:  
 Okay, here's a tough one for you. I have heard from a number of remote viewers that they they who have worked with the police that they really can't stand doing that kind of work because you literally have to live that crime, that you literally remote view that crime, and it that takes so much out of you to do. I suppose it would, you know, vary depending on individuals. But to have to remote view a crime like that-
@@ -1895,7 +1892,10 @@ Hi, Beverly.
 Hello.
 
 [01:36:08] Caller 4 (Kathy):  
-Oh, I have a question that maybe you won't want to hear, but I'm going to ask it anyway. How do you turn it off? Control.
+Oh, I have a question that maybe you won't want to hear, but I'm going to ask it anyway. How do you turn it off?
+
+[01:36:15] Beverly Jaegers:  
+Control.
 
 [01:36:17] Art Bell:  
 You mean you mean once you've acquired, you've become sensitive or are sensitive? How do you get rid of it?
@@ -1940,10 +1940,10 @@ Yeah, bad.
 Well, I think maybe bad sticks out. So you've told people that things are going to happen, and then what?
 
 [01:40:30] Caller 4 (Kathy):  
-They happen, and I've lost a few friends and acquaintances that never talked to me again. Okay,
+They happen, and I've lost a few friends and acquaintances that never talked to me again.
 
-[01:40:37] Art Bell:  
-Beverly.
+[01:40:36] Art Bell:  
+Okay, Beverly.
 
 [01:40:39] Beverly Jaegers:  
 No, we get that question all the time. Obviously.
@@ -1955,7 +1955,7 @@ Oh, really?
 Obviously.
 
 [01:40:43] Art Bell:  
-Obviously. All right.
+Obviously, huh? All right.
 
 [01:40:44] Beverly Jaegers:  
 It's so common, but everybody who is going through this doesn't realize that he or she has cousins everywhere. They don't realize number one that they have any control over this, and that it can be shut off if it's not wanted.
@@ -2272,7 +2272,13 @@ What we've seen is that it's not going to be near as bad as some people are afra
 Oh yes.
 
 [01:54:22] Beverly Jaegers:  
-That's only common sense. But another thing that bothered is that all of the TV channels seem to be running back to back specials on death, doom, and disaster. And this creates a mindset where if you have this end in your head all the time, consistently, you're going to be looking behind yourself every minute to see something creeping up on you,
+That's only common sense. But another thing that bothered is that all of the TV channels seem to be running back to back specials on death, doom, and disaster. And this creates a mindset where if you have this dinned into your head all the time, consistently,
+
+[01:54:41] Art Bell:  
+Mm-hmm.
+
+[01:54:41] Beverly Jaegers:  
+You're going to be looking behind yourself every minute to see something creeping up on you,
 
 [01:54:46] Art Bell:  
 Yes,
@@ -2386,10 +2392,7 @@ True. One last thing: any update on that? Getting the audio or the video of that
 West Virginia.
 
 [02:04:02] Caller 9 (Andy):  
-West Virginia, yes, yes,
-
-[02:04:03] Caller 9 (Andy):  
-Yes.
+West Virginia, yes, yes, yes.
 
 [02:04:04] Art Bell:  
 No, the minute I get it, you know what I'll do? I'll make stills. I'll make AVI files, whatever it takes, and I'll get it on.

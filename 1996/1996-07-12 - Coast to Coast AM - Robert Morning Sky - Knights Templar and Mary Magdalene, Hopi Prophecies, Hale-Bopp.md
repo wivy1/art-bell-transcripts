@@ -1715,10 +1715,10 @@ Thank you very much.
 All right. Thank you. Let's see. First-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [02:06:29] Caller 26:  
-Yes. Hello. My only question is, I don't really see where the conflict is between the Bible or Christians and what Mr. Morning Sky is saying in terms of say if a Christian says that Jesus died, therefore he could have had children, he can't be a Christian because the Bible says that Jesus didn't die. He was he was dead for three days, but his physical body. The Bible says that
+Yes. Hello. My only question is, I don't really see where the conflict is between the Bible or Christians and what Mr. Morning Sky is saying in terms of say if a Christian says that Jesus died, therefore he could have had children, he can't be a Christian because the Bible says that Jesus didn't die. He was he was dead for three days, but his physical body would be walking around.
 
-[02:06:51] Art Bell:  
-He died and was resurrected. You know that is what it says.
+[02:06:49] Art Bell:  
+The Bible says, sir, that he died and was resurrected. You know that is what it says.
 
 [02:06:56] Caller 26:  
 Yeah, so it doesn't seem to be in conflict with having children or getting married.

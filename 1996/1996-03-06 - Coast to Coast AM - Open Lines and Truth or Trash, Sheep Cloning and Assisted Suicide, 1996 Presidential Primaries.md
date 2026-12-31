@@ -1789,13 +1789,19 @@ Man, that must have been a really a big temptation. I mean, there were a lot of 
 Yeah, now my friend still thanks me today that I talked him out of that.
 
 [01:45:44] Art Bell:  
-All right. Well, you fooled him, but good, Cy.
+All right. Well, you fooled him, but good, Cy. Thank you.
 
 [01:45:46] Caller 32 (Cy):  
-Thank you a lot, Art.
+Thanks a lot, Art.
 
 [01:45:47] Art Bell:  
-Yeah, take care. There you go, folks. The panel crashed big time on that one. I believe him. I believe him. I believe the story, and it could easily be. And why not? And as he said, and he even named the station early on. I remember what FM was doing. Yeah, sure, I remember those days. All right, on our Truth or Trash line, you're on the air. Hello.
+Yeah, ta-
+
+[01:45:47] Caller 32 (Cy):  
+Enjoy the show.
+
+[01:45:48] Art Bell:  
+Take care. There you go, folks. The panel crashed big time on that one. I believe him. I believe him. I believe the story, and it could easily be. And why not? And as he said, and he even named the station early on. I remember what FM was doing. Yeah, sure, I remember those days. All right, on our Truth or Trash line, you're on the air. Hello.
 
 [01:46:31] Caller 37 (Jim):  
 Yeah, how you doing, Art?

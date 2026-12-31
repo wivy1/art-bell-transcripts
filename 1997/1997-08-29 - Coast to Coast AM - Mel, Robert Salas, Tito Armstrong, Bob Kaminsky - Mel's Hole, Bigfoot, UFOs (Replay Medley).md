@@ -4193,7 +4193,13 @@ Impossible.
 Impossible?
 
 [03:26:37] Bob Kaminski:  
-It's absolutely impossible. Even if the power leading to the sites go down, these sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities, it's virtually impossible to shut down 10 sites.
+It's absolutely impossible. Even if the power leading to the sites go down, these sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities,
+
+[03:26:56] Art Bell:  
+Mm-hmm.
+
+[03:26:56] Bob Kaminski:  
+It's virtually impossible to shut down 10 sites.
 
 [03:26:59] Art Bell:  
 That's what I would think. All right, so you were responsible then for dispatching a team to Echo Company to go and find out what the hell happened.

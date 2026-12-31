@@ -315,7 +315,13 @@ I live in Saskatchewan, Canada.
 Ah.
 
 [00:49:49] Caller 6:  
-And on the CTV National News tonight, they said that the FBI had found an unexploded bomb. That's right. At the Unabomber's residence.
+And on the CTV National News tonight, they said that the FBI had found an unexploded bomb.
+
+[00:49:57] Art Bell:  
+That's right.
+
+[00:49:57] Caller 6:  
+At the Unabomber's residence.
 
 [00:50:00] Art Bell:  
 That's right.
@@ -324,7 +330,7 @@ That's right.
 And had to defuse it. So I guess he was.
 
 [00:50:03] Art Bell:  
-Plan planning on more.
+Planning on more.
 
 [00:50:05] Caller 6:  
 Yeah, apparently. You asked earlier if you figured the American people would support another Asian war or would be willing to participate.
@@ -459,9 +465,9 @@ Well, because one thing I heard just now on the CBS News we get hourly.
 Yes, sir.
 
 [00:56:57] Caller 8 (Jay):  
-Is that apparently they found. of the victims.
+Is that apparently they found names of the victims.
 
-[00:57:01] Art Bell:  
+[00:57:04] Art Bell:  
 Yes.
 
 [00:57:04] Caller 8 (Jay):  
@@ -879,10 +885,10 @@ Yeah,
 He's absolutely wrong. I mean, the Art Bell show is getting the message out better than any other medium I can think of at the moment.
 
 [01:19:25] Art Bell:  
-Maybe so, but it's because he killed Elizabeth.
+Maybe so, but it's because he killed, Elizabeth.
 
 [01:19:29] Caller 12 (Elizabeth):  
-That his message went out.
+That his message went out?
 
 [01:19:31] Art Bell:  
 Yep.
@@ -1697,7 +1703,7 @@ Yes.
 And I was wondering what HAARP had to do with that, because I've heard references made to HAARP.
 
 [01:49:08] Art Bell:  
-Nothing has nothing to do with.
+Nothing. Has nothing to do with HAARP.
 
 [01:49:09] Caller 19:  
 Has nothing to do with it.
@@ -1835,7 +1841,7 @@ Yes, I was in the Air Force on Okinawa. Then when I got out of the Air Force, I 
 Okay. Ah, one day you sat on the air. The you got an interview by reporter about existence of atomic warhead in Okinawa base.
 
 [01:54:44] Art Bell:  
-Well,
+Well, what-
 
 [01:54:46] Caller 21:  
 And you try to decline, but but you saw the B-52 descending over reporters' shoulders.
@@ -2172,7 +2178,11 @@ West of the Rockies, you're on the air. Good morning.
 [02:08:59] Caller 27 (Larry):  
 Hi, Art Bell.
 
-Hello. This is Larry from Bremerton. I'm a first-time caller.
+[02:09:00] Art Bell:  
+Hello.
+
+[02:09:01] Caller 27 (Larry):  
+This is Larry from Bremerton. I'm a first-time caller.
 
 [02:09:04] Art Bell:  
 Hi, Larry. What's on your mind?
@@ -2495,10 +2505,10 @@ Well, it's just a little diagram. You'll probably recognize it when you see it. 
 The Billings report?
 
 [02:18:56] Caller 30 (John):  
-I think that was the name of it. About the UFO guidelines from the late '50s or something.
+I think that was the name of it. About the UFO guidelines from the late '50s or something. Anyways, that statement is-
 
 [02:19:03] Art Bell:  
-Anyways, the statement. You certainly got me confused. I don't know what you're talking about.
+You certainly got me confused. I don't know what you're talking about.
 
 [02:19:08] Caller 30 (John):  
 No, the statement says they should keep it under wraps. What was the name of that?
@@ -2510,10 +2520,10 @@ Oh, you mean that civilization would be, destroyed by knowledge of a superior al
 Yeah. Well, I just want to say, first of all, things almost 40 years old. Things have changed a little bit. Not only would a flying saucer have to land, or. CNN would have to cover it in full, and you know there'd have to be a lot of covers for people to believe it as well.
 
 [02:19:39] Art Bell:  
-That's probably true. And even then, look, sir, CNN, well, it wasn't around then. All the networks covered man's going to the moon. Remember that?
+That's probably true. And even then, look, sir, CNN, well, it wasn't around then. All the networks covered man's going to the moon. You remember that?
 
 [02:19:49] Caller 30 (John):  
-Well, I didn't show it all.
+Well, they didn't show it all.
 
 [02:19:51] Art Bell:  
 And a lot of people don't for a second believe it.
@@ -2938,10 +2948,10 @@ Well, I live with that.
 Okay. Well, I understand how you feel about the Freemen in Montana, and I understand that they have overstepped their boundaries. But I also think that the basis behind what they're doing is correct. I mean, you know, the foreclosures and the taxes and things in this country are out of control, and I really feel that.
 
 [02:40:45] Art Bell:  
-Let me may ask you a question. You're in a truck, right?
+Let me- may I ask you a question? You're in a truck, right?
 
 [02:40:49] Caller 37 (Rita):  
-I am in a.
+I am in a lo-
 
 [02:40:50] Art Bell:  
 You're what?

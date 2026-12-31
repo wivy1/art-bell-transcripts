@@ -1646,13 +1646,25 @@ And they love to have fun on the weekend or nights.
 Really?
 
 [01:31:14] Harold Ort:  
-Some are licensed. Some are you know paid broadcast, just having fun. But some of the programming is very unique. Some of it's a little racy, you know. But what isn't today, you know? But anyway, that's yeah, very interesting stuff.
+Some are licensed. Some are you know paid broadcast, just having fun.
+
+[01:31:19] Art Bell:  
+Mm. Mm.
+
+[01:31:20] Harold Ort:  
+But some of the programming is very unique. Some of it's a little racy, you know. But what isn't today, you know? But anyway, that's yeah, very interesting stuff. Yep.
 
 [01:31:28] Art Bell:  
-Yep. And so you list every month what you've heard or what your people have heard. Yeah, readers. You have somebody that sends- puts this column together, or how does it work?
+And so you list every month what you've heard or what your people have heard. I assume you-
 
-[01:31:41] Harold Ort:  
-Yeah, Eddie puts it all together. Ed Teach puts it all together, and he compiles all of the reader loggings or reception, you know, reports. And we need more, of course. But you know what it is? You've got a magazine with, you know, 10 bazillion circulation out there, and you know you've got 15 or 20 people that are regular, what we call reporters, sending in material. They think, well, it's like, "I'll write my congressman." Nobody- you know, somebody else will do it. But that's not always the case. So we can use more, certainly.
+[01:31:36] Harold Ort:  
+Yeah, the readers.
+
+[01:31:37] Art Bell:  
+You have somebody that sends- puts this column together, or how does it work?
+
+[01:31:40] Harold Ort:  
+Yeah, Teach. Yeah, Eddie puts it all together. Ed Teach puts it all together, and he compiles all of the reader loggings or reception, you know, reports. And we need more, of course. But you know what it is? You've got a magazine with, you know, 10 bazillion circulation out there, and you know you've got 15 or 20 people that are regular, what we call reporters, sending in material. They think, well, it's like, "I'll write my congressman." Nobody- you know, somebody else will do it. But that's not always the case. So we can use more, certainly.
 
 [01:32:08] Art Bell:  
 Now is the FCC as intent on busting these people as they are in other areas of radio? Are they actively chasing after these pirates?

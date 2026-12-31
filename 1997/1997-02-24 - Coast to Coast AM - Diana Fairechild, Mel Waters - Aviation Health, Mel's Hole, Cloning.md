@@ -397,7 +397,19 @@ Ah ha! And so if a lot of people begin doing that, ah, I've got you.
 That's our little revolution.
 
 [00:33:35] Art Bell:  
-Little revolution. That's a good revolution, boy. These are some good, good, good ideas. Thank you. If the airline were here, if you were still employed, saying the things you're saying now.
+Little revolution. That's a good revolution, boy. These are some good, good, good ideas.
+
+[00:33:42] Diana Fairechild:  
+Thank you.
+
+[00:33:42] Art Bell:  
+If the airline were to hear- if you were still employed-
+
+[00:33:46] Diana Fairechild:  
+Mm-hmm.
+
+[00:33:46] Art Bell:  
+Saying the things you're saying now.
 
 [00:33:47] Diana Fairechild:  
 Mm-hmm.
@@ -1835,7 +1847,13 @@ How far is it from the access road where you were stopped to the hole?
 Oh gosh, you'd have to travel. Oh gosh, I would say it's from the access road. Kind of, it's very hilly ground over there, so you kind of have to go around all the low spots there. You might go about a mile and a half or more. You can't even see the little like valley that I'm in.
 
 [01:52:54] Art Bell:  
-Before you began dropping this monofilament line into the hole with a weight, you threw an entire refrigerator down. Yeah, down this hole, and then listened and listened and listened and never heard a thing.
+Before you began dropping this monofilament line into the hole with a weight, you threw an entire refrigerator down-
+
+[01:53:02] Mel Waters:  
+Yeah.
+
+[01:53:02] Art Bell:  
+Down this hole, and then listened and listened and listened and never heard a thing.
 
 [01:53:07] Mel Waters:  
 Nothing. Nothing. I mean, again, you know, the refrigerator. I didn't hear anything. I mean, I expected, you know, I mean, something that massive, you know, and that, you know, I expected something, but you know, I've thrown things there that I knew would make interesting sounds, like television tubes, picture tubes.
@@ -2195,7 +2213,7 @@ I would come back with a gun.
 Well-
 
 [02:10:53] Caller 11 (Philip):  
-And they haul in a bunch of people.
+And they haul in a bunch of trailers.
 
 [02:10:55] Art Bell:  
 Then you know what you'd be? You'd be a dead martyr. You take a gun up to a military checkpoint.

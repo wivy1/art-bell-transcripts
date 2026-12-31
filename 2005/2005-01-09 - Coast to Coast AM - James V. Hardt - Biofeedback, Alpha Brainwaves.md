@@ -752,7 +752,13 @@ Because it means that in some way there's time travel, precognition, something g
 Angels, demons.
 
 [00:42:36] Art Bell:  
-Angels, something's going on. Demons, if you wish, whatever.
+Angels.
+
+[00:42:37] Caller 14 (Pete):  
+Something's going on.
+
+[00:42:38] Art Bell:  
+Demons, if you wish, whatever.
 
 [00:42:39] Caller 14 (Pete):  
 Angel.
@@ -1619,7 +1625,13 @@ Okay, doctor, I had one very brief, unexpected, uncalled-for OBE. It was spectac
 Tell me about it.
 
 [01:22:50] Art Bell:  
-Well, I was in Paris, France, with my wife. Very romantic, and it happened in the hotel room in Paris. And I, all of a sudden, in one undefinable amount of time, just instantly, was up above Paris, way up above Paris, and I had the most joyful, wonderful, indescribable experience, and then, bam! I was right back in my body. Only time it's ever happened, but it was incredible. But still, doctor, I can't sit here and say that that makes me understand that there is life after death. That what I had was not a gift given to me by I don't know luck, where I was, my state of being at the time, whatever. But a product of my complex human brain. Nothing guaranteeing a life outside of.
+Well, I was in Paris, France, with my wife. Very romantic, and it happened in the hotel room in Paris. And I, all of a sudden, in one undefinable amount of time, just instantly, was up above Paris, way up above Paris, and I had the most joyful, wonderful, indescribable experience, and then, bam! I was right back in my body. Only time it's ever happened, but it was incredible. But still, doctor, I can't sit here and say that that makes me understand that there is life after death. That what I had was not a gift given to me by I don't know luck, where I was, my state of being at the time, whatever. But a product of my complex human brain.
+
+[01:23:46] James V. Hardt:  
+Mm-hmm.
+
+[01:23:47] Art Bell:  
+Nothing guaranteeing a life outside of the-
 
 [01:23:51] James V. Hardt:  
 I would agree, based on that.
@@ -1934,7 +1946,7 @@ Yeah. Yeah. Well, for example, on the website -
 I you know there was. I was going to ask, were there physical manifestations?
 
 [01:41:18] James V. Hardt:  
-Well, all of the elderly women came in with somewhat elevated blood pressure. When their alpha went up, their blood pressure went down. So there were physical manifestations, and also the brain is the master regulator. It regulates the digestion, the hormones, the endocrine system, and if it's not getting enough blood and oxygen, glucose and oxygen, it's not going to do its job properly, and the body is going to begin to misfunction, malfunction, fall apart. If you can restore the blood flow to the brain, the brain is going to re-regulate the body. So a lot of physical problems that are related to aging will begin to reverse.
+Oh, well, all of the elderly women came in with somewhat elevated blood pressure. When their alpha went up, their blood pressure went down. So there were physical manifestations, and also the brain is the master regulator. It regulates the digestion, the hormones, the endocrine system, and if it's not getting enough blood and oxygen, glucose and oxygen, it's not going to do its job properly, and the body is going to begin to misfunction, malfunction, fall apart. If you can restore the blood flow to the brain, the brain is going to re-regulate the body. So a lot of physical problems that are related to aging will begin to reverse.
 
 [01:41:56] Art Bell:  
 Well, surely the brain is important. For example, I decided that I was going to lose weight, and I did. It's just that simple. I said I'm taking this off, and I did. It was like magic. And then I said, okay, enough. And then that's where I stabilized. So, your brain can do these things. It is. It has. How much more capability do you think our brains have than we have yet discovered?
@@ -3005,7 +3017,7 @@ A lot of them said this is BS. I'm out of here. Others would say no, give it a c
 Ah.
 
 [02:37:43] James V. Hardt:  
-Because if and when they came back from that, all of their alpha levels were lower than before they went off on the month's meditation retreat. I mean, in camp.
+Because if and when they came back from that, all of their alpha levels were lower than before they went off on the month's meditation retreat. I mean, encampment.
 
 [02:37:51] Art Bell:  
 The fistfights sound more like it.
@@ -3020,7 +3032,7 @@ For Green Berets.
 Yeah, exactly. Okay, so then they went to the alpha training.
 
 [02:37:58] Art Bell:  
-Yeah.
+Yes.
 
 [02:37:58] James V. Hardt:  
 They took to it like ducks to water.
@@ -3302,10 +3314,22 @@ Okay, Julia. What's up?
 I wanted to know. First of all, I can't be hypnotized. Would that make a difference?
 
 [02:50:29] Art Bell:  
-Very actually, in a lot of ways, a very good question. There are people, doctor, who cannot be hypnotized, or at least it certainly seems so. In other words, they simply are not subjects that can be hypnotized. Would-
+Very actually, in a lot of ways, a very good question. There are people, doctor, who cannot be hypnotized, or at least it certainly seems so. In other words,
+
+[02:50:39] James V. Hardt:  
+Irrelevant.
+
+[02:50:40] Art Bell:  
+They simply are not subjects that can be hypnotized. Would-
 
 [02:50:45] James V. Hardt:  
-Totally irrelevant. Both Buddha and Sigmund Freud experimented with hypnosis when they were developing their systems. Both found it powerful. But in the end, they both Buddha and Freud excluded hypnosis from their system for the same reason. It put the locus of control somewhere else than in the conscious mind.
+Totally irrelevant. Both Buddha and
+
+[02:50:47] Art Bell:  
+Is it?
+
+[02:50:47] James V. Hardt:  
+Sigmund Freud experimented with hypnosis when they were developing their systems. Both found it powerful. But in the end, they both Buddha and Freud excluded hypnosis from their system for the same reason. It put the locus of control somewhere else than in the conscious mind.
 
 [02:51:03] Art Bell:  
 But hypnosis surely qualifies as a altered state.

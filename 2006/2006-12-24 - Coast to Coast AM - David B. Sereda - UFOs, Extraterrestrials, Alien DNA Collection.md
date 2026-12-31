@@ -578,7 +578,19 @@ Not as big as the one seen in Phoenix. In fact, this one, you know, it's tough t
 Yeah, I know
 
 [01:16:42] Art Bell:  
-An absolute state of shock, and I can tell you it was enough that the moon and the stars above me disappeared. But it wasn't just that. I saw the craft close enough so that I could see what appeared to be a metallic skin to it. So I don't know. I guess they appear in different sizes, different forms, different shapes. Although certainly in recent years the triangle has been very prolific.
+An absolute state of shock, and I can tell you it was enough that the moon and the stars above me disappeared. But it wasn't just that. I saw the craft close enough so that I could see what appeared to be a metallic skin to it.
+
+[01:17:00] David B. Sereda:  
+Mm.
+
+[01:17:00] Art Bell:  
+So I don't know. I guess they appear in different sizes, different forms, different shapes.
+
+[01:17:09] David B. Sereda:  
+Mm.
+
+[01:17:09] Art Bell:  
+Although certainly in recent years the triangle has been very prolific.
 
 [01:17:15] David B. Sereda:  
 The triangle has been very prolific, and I wonder. I once again, when you think of you know trigonometry, Pythagorean triangles, and the great pyramids and the triangular sides of the pyramids, if this is a sign of who they are. I mean -
@@ -670,7 +682,13 @@ But if we have anti-gravity, then we have this power source.
 Well, we have nuclear power sources that are radioactive that are powering some of these anti-gravity technologies. I mean, you look at the Betty Cash case. You look at Betty and Barney Hill. You see evidence of radiation burns. If an extraterrestrial was flying from another star system using an extra a radioactive power source, they would never get here. I mean, they would be mutated long before they arrived here. And if and I think there is evidence that we are using radioactive nuclear sources to power some of these experimental craft. But pure zero point energy with no harmful radiation that would be something that I don't think we have that yet. Not ourselves,
 
 [01:30:47] Art Bell:  
-David. Moving back for a second to NASA's search, I understand why NASA is looking outward. It's their job. That's what they're
+David. Moving back for a second to NASA's search, I understand why NASA is looking outward.
+
+[01:30:54] David B. Sereda:  
+Mm-hmm.
+
+[01:30:54] Art Bell:  
+It's their job. That's what they're
 
 [01:30:56] David B. Sereda:  
 Sure.
@@ -748,7 +766,13 @@ It's just not Los Angeles, not just the U.S. Take a look at the really populated
 I think that's one of the reasons there are so many extraterrestrials and UFO sightings here. I think disclosure needs to happen. I think it needs to be taken as seriously as global warming. It needs to be that serious. I mean, we have so much to gain from this if we take it seriously. And maybe, what if there is 10 species out there who want to steal our planet from us, but there is one who wants to give us the technology that will transform this place? But they can't get in. You know, what if they're fighting each other and they're knocking out the guy who wants to come down and help us? And some of the other spaceships are crashing on our Earth right now. I mean, there is some evidence of that going on. That there is a war going on out in space over this pearl, and that's what concerns me. I love this planet. I've given my life to this planet. I planted 1.3 million trees. I've done oil spill cleanup. I've done you know. I promoted sustainability. I spoke in Congress on helium three fusion. I fought for 10 years to get funding for helium three fusion. We had ten Nobel Prize winning physicists working with us. We had
 
 [01:40:03] Art Bell:  
-Maybe that's why we're on the moon and we're not being told about it. David, listen. I've had you for an hour and a half.
+Maybe that's why we're on the moon and we're not being told about it. David, listen.
+
+[01:40:07] David B. Sereda:  
+Mm-hmm.
+
+[01:40:07] Art Bell:  
+I've had you for an hour and a half.
 
 [01:40:09] David B. Sereda:  
 Yeah.
@@ -907,10 +931,10 @@ Hello.
 Hi. I have a question. I'm a photographer out of San Diego, and I just wanted to know, like, where because I've seen one before a couple of years ago, but this was before I was a photographer. I mean, where would you go, and what time of day would you go to see one and get a picture of one?
 
 [01:50:56] David B. Sereda:  
-A UFO,
+A UFO?
 
-[01:50:57] Art Bell:  
-A spacecraft.
+[01:50:56] Art Bell:  
+You mean a cra- a spacecraft?
 
 [01:50:58] Caller 10 (Andrew):  
 I yeah.

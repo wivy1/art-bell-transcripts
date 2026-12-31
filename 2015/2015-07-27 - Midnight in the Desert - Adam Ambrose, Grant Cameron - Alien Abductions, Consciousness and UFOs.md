@@ -1813,7 +1813,13 @@ Probably billions or trillions.
 So, what's the chance of you know them all being benevolent?
 
 [02:26:32] Art Bell:  
-As Richard C. Hoagland would say, it only takes one white crow. It only takes one nasty group or race of aliens to stomp on us like an anthill. That's Art saying this, not Grant.
+As Richard Hoagland would say, it only takes one white crow. It only takes one nasty group or race of aliens to stomp on us like an anthill.
+
+[02:26:44] Grant Cameron:  
+Okay, so-
+
+[02:26:44] Art Bell:  
+That's Art saying this, not Grant.
 
 [02:26:46] Grant Cameron:  
 Okay, so you're saying that is there a nation on the earth that is absolutely evil, where women do not mourn for their children who die in war? Is there a nation that we should bomb out of existence because they're totally evil?

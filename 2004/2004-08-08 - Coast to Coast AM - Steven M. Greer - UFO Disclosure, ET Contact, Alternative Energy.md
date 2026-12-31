@@ -1769,7 +1769,7 @@ They would say that it was something interdimensional.
 They would say it's metaphysical. Of course they would. But let me be more clear, if I can. When I say metaphysical, I mean how do you know you're not dealing with a spirit, for example?
 
 [01:57:35] Steven M. Greer:  
-Spirits don't have astral physical lights that lift up off the mountain and fly around and signal back and forth.
+Well, spirits don't have astral physical lights that lift up off the mountain and fly around and signal back and forth. I mean, this is not-
 
 [01:57:43] Art Bell:  
 They might. They might. I mean, look. I deal in other things on this program: ghosts, what are called shadow people, things that we truly can't explain, but millions of people are seeing. And there may be a wall between this life, and there may be another life, and there may be artifacts of that life, or maybe there's shadows and artifacts of this life. But
@@ -1955,7 +1955,13 @@ Down. And that it just wiped out the missile. Missile didn't know where it was, 
 All right, all right. And all this happened. You had outer zone and then inner zone failure. So something was there.
 
 [02:13:42] Caller 13 (John):  
-Absolutely. And in our case, we had sightings. I didn't see these things, but we scrambled. The first thing you scramble are a couple of APs from the launch control facility, which controls 10 of those Minuteman missiles. And you and they sent these APs out, and the boys, the men, you know, young men, reported seeing a saucer disc sitting over the silo with little lights or whatever around it. And there, you know, these are in the status of an excited utterance. The reaction was immediate. They again to look around for other teams that were close. All these missiles sit out there alone, and so they scrambled another team of this time actually analysts and people that could would be more qualified to judge what was going on out there. Left unattended, a nuclear missile out in the South Dakota prairie, and got this other team across the hills as fast they could in the night. And this second team, containing people that I actually knew personally, saw this object on the silo, and about at the same time, they were able to get a helicopter crew in, also carrying another team of analysts like myself out of the barracks at three o'clock in the morning, nine o'clock. I don't know what time it was-eleven o'clock or twelve o'clock at night-and they and they brought them in range of that. And you know what's so strange after all this time is that a year later, when this happened in Malmstrom Air Force Base, is now documented on those sites. That whole command crew had no knowledge of what had happened at Ellsworth.
+Absolutely. And in our case, we had sightings. I didn't see these things, but we scrambled. The first thing you scramble are a couple of APs from the launch control facility, which controls 10 of those Minuteman missiles. And you and they sent these APs out, and the boys, the men, you know, young men, reported seeing a saucer disc sitting over the silo with little lights or whatever around it.
+
+[02:14:15] Steven M. Greer:  
+Correct.
+
+[02:14:15] Caller 13 (John):  
+And there, you know, these are in the status of an excited utterance. The reaction was immediate. They again to look around for other teams that were close. All these missiles sit out there alone, and so they scrambled another team of this time actually analysts and people that could would be more qualified to judge what was going on out there. Left unattended, a nuclear missile out in the South Dakota prairie, and got this other team across the hills as fast they could in the night. And this second team, containing people that I actually knew personally, saw this object on the silo, and about at the same time, they were able to get a helicopter crew in, also carrying another team of analysts like myself out of the barracks at three o'clock in the morning, nine o'clock. I don't know what time it was-eleven o'clock or twelve o'clock at night-and they and they brought them in range of that. And you know what's so strange after all this time is that a year later, when this happened in Malmstrom Air Force Base, is now documented on those sites. That whole command crew had no knowledge of what had happened at Ellsworth.
 
 [02:15:33] Steven M. Greer:  
 That's right.

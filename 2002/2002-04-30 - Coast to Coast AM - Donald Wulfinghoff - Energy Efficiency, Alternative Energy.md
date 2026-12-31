@@ -53,10 +53,16 @@ Well, you too, you too. Think of the logistical nightmare.
 Okay, but let's make it real easy for them. If the liberals in this country could disarm Americans the way that they've disarmed the Canadians and the Australians,
 
 [00:26:25] Art Bell:  
-Ah, they're not going to disarm Americans. Oh, come on! That's the goal. We're no more going to give up our guns than the man in the moon.
+Ah, they're not going to disarm Americans.
+
+[00:26:27] Caller 2:  
+Oh, come on! That's the goal.
+
+[00:26:29] Art Bell:  
+We're no more going to give up our guns than the man in the moon.
 
 [00:26:32] Caller 2:  
-That's the agenda, Art. I mean,
+That's the agenda, Art. I mean, they-
 
 [00:26:33] Art Bell:  
 I know it's the agenda of some, but it ain't going to happen, sir. The Second Amendment is there for good reason.
@@ -113,7 +119,19 @@ Do you? You're not worried about the fact that with animals that they've cloned,
 Well, I just think if we were playing God, that you know, if God's all powerful, we're not going to be able to stop him, and it don't matter what we come up with.
 
 [00:30:10] Art Bell:  
-Well, let me ask you. Let me ask you this, sir. Let's imagine the lab where all of this is going on for a second. All right, wherever that turns out to be. If a monster is born, yeah, and you know that's just going to happen. I mean, they're not going to know right away. Just like the problems with Dolly showed up later. If we start birthing monsters, then what would you do with the monsters?
+Well, let me ask you. Let me ask you this, sir. Let's imagine the lab where all of this is going on for a second. All right?
+
+[00:30:17] Caller 3 (Jonathan):  
+Right.
+
+[00:30:17] Art Bell:  
+Wherever that turns out to be. If a monster is born,
+
+[00:30:23] Caller 3 (Jonathan):  
+Yeah.
+
+[00:30:23] Art Bell:  
+And you know that's just going to happen. I mean, they're not going to know right away. Just like the problems with Dolly showed up later. If we start birthing monsters, then what would you do with the monsters?
 
 [00:30:34] Caller 3 (Jonathan):  
 I don't know what I'd do, Art, but there is times.
@@ -623,7 +641,7 @@ And look back at the city, and just looking back at the city will do it. Listen,
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:09] Art Bell:  
-Yeah, and everyday people is really what it's all about. I mean, the larger global picture of our running out of energy. You know, there's no, simply no question about it. We're going to run out of energy, and it's going to get real expensive before we do run out of energy. Real expensive. There's going to be wars and all kinds of things fought about it. But in the meantime, you know, I'd really kind of like to concentrate on everyday people. By that, I mean, how's your power bill every month, huh? Gas prices are once again soaring, and your electric bill every month is getting out of control. It certainly is here and everywhere else. It's getting out of control, and people are getting shocked. I mean, it's a real shock to open that bill sometimes. Now, there are ways that you can stop that and at least you know cut it way, way, way down. And that's what I hope we can talk about some tonight because I know the global crisis, but you know eyes glaze over a little bit and people go, you know, right, it's going to be awful. G R, poor kids. In the meantime, you've got to pay a big electric bill and it's going to get a lot bigger and a big gas bill and all the rest of it. And there are ways right now that you can change that. And that's what this book really is all about: Energy Efficiency Manual. I want to know how to change that now. And even though I'm perhaps stupidly off the grid, I know how much it costs, and it's nice to be off the grid. Still, I know that I'm an energy pig, and I've got computers everywhere and lights, and I've got a washer and a dryer that's 10 years old, and a refrigerator that's just as old. And you know, I know there are new ways to do things, and you just have no idea how much energy you're using when your wife goes and turns on that dryer. I mean, there's all there's 20, 30, 40 amps suddenly going out the door, real quick. I mean, big time electricity. There are ways to change things in your home right now and cut your electric bill way down, and so you can be ahead of the game. And I want to talk a little bit about that. My guest is Donald Wulfinghoff, and he'll be right back. Earlier today, I went out to my solar wind room, you know where the electronic controls are, and I look and one I've got a pair of dual Trace inverters, really nice, big, gigantic inverters, and one's drawing 39 amps, and the other's drawing 37. And I asked my wife, "What are we doing?" And she said, "Well, I'm drying some clothes." Oh my God, that uses a lot of electricity. I'm really very interested in what we can all do in our homes to cut our electric bills. Don,
+Yeah, and everyday people is really what it's all about. I mean, the larger global picture of our running out of energy. You know, there's no, simply no question about it. We're going to run out of energy, and it's going to get real expensive before we do run out of energy. Real expensive. There's going to be wars and all kinds of things fought about it. But in the meantime, you know, I'd really kind of like to concentrate on everyday people. By that, I mean, how's your power bill every month, huh? Gas prices are once again soaring, and your electric bill every month is getting out of control. It certainly is here and everywhere else. It's getting out of control, and people are getting shocked. I mean, it's a real shock to open that bill sometimes. Now, there are ways that you can stop that and at least you know cut it way, way, way down. And that's what I hope we can talk about some tonight because I know the global crisis, but you know eyes glaze over a little bit and people go, you know, right, it's going to be awful. Gee, our poor kids. In the meantime, you've got to pay a big electric bill and it's going to get a lot bigger and a big gas bill and all the rest of it. And there are ways right now that you can change that. And that's what this book really is all about: Energy Efficiency Manual. I want to know how to change that now. And even though I'm perhaps stupidly off the grid, I know how much it costs, and it's nice to be off the grid. Still, I know that I'm an energy pig, and I've got computers everywhere and lights, and I've got a washer and a dryer that's 10 years old, and a refrigerator that's just as old. And you know, I know there are new ways to do things, and you just have no idea how much energy you're using when your wife goes and turns on that dryer. I mean, there's all there's 20, 30, 40 amps suddenly going out the door, real quick. I mean, big time electricity. There are ways to change things in your home right now and cut your electric bill way down, and so you can be ahead of the game. And I want to talk a little bit about that. My guest is Donald Wulfinghoff, and he'll be right back. Earlier today, I went out to my solar wind room, you know where the electronic controls are, and I look and one I've got a pair of dual Trace inverters, really nice, big, gigantic inverters, and one's drawing 39 amps, and the other's drawing 37. And I asked my wife, "What are we doing?" And she said, "Well, I'm drying some clothes." Oh my God, that uses a lot of electricity. I'm really very interested in what we can all do in our homes to cut our electric bills. Don,
 
 [01:03:11] Donald Wulfinghoff:  
 Well, there's lots of things we can do. Fortunately, let's. It's a good news, bad news situation. The good news is that you probably can reduce energy consumption in buildings. That's both residential and commercial buildings to about 10% to 20% on average of what we presently use.
@@ -830,10 +848,22 @@ Well, you would do that in a cold climate, although you're asking for trouble wi
 Oh, right. Extremely interesting. Now, I want to ask you about something else. It's really been on my mind. Someone told me that no matter where you are, even in the hottest climate, where I am here, that if you dig down in the ground to a certain level, there's going to be a constant temperature down there, and a pretty cool one at that compared to the above ground temperature, and that this is true everywhere under all circumstances. If you dig down x number of feet, I'm sure you'll tell me, you get to this cooler temperature, and you can you could put a heat exchange device in the earth and really get away with something. Is that true?
 
 [01:12:18] Donald Wulfinghoff:  
-Yes, that's the principle of the geothermal heat pump. It isn't quite as simple as just putting a heat exchanger down there. But if you go down about 12 feet anywhere in the United States,
+Yes, that's the principle of the geothermal heat pump. It isn't quite as simple as just putting a heat exchanger down there. But if you go down about 12 feet
+
+[01:12:29] Art Bell:  
+12 feet.
+
+[01:12:29] Donald Wulfinghoff:  
+Anywhere in the United States,
 
 [01:12:30] Art Bell:  
-12 feet, okay, 12 feet roughly, right?
+12 feet, okay.
+
+[01:12:31] Donald Wulfinghoff:  
+12 feet, roughly.
+
+[01:12:32] Art Bell:  
+Right.
 
 [01:12:32] Donald Wulfinghoff:  
 The temperature is going to be about 55 degrees. It doesn't matter whether you're in Minnesota or Florida or where you are. It'll vary by a couple of degrees,
@@ -1358,7 +1388,13 @@ It's kind of a wash because the efficiency advantage that you have in the fuel c
 I see.
 
 [01:44:04] Donald Wulfinghoff:  
-I mentioned that hydrogen is a transmission and storage medium. Well, it's really kind of troublesome in both capacities. I remember back in the '70s, before there was a Department of Energy, we were working with their predecessor agency on that. Problem with hydrogen is it's a very small molecule, so if you compress it and put it in a steel tank, it leaks out through the walls of the steel tank over time, and it embrittles the steel. At the same time, so you go to all sorts of contortions to try to contain hydrogen for whatever you want to use it for. And I remember the most bizarre thing was a metal matrix called lanthanum pentanickel, and this was basically a molecular sponge that would soak up and hold hydrogen. You can make canisters out of it, and then instead of your car being powered by gasoline, it would be powered by a canister of hydrogen. Right. And the advantage, of course, is that if you burn hydrogen, what's the combustion product? It's water. So, back at the end of the process, you get no pollution. Unfortunately, at the front end of the process, you have the pollution that it takes to make the hydrogen. So it's unpredictable. One of the things that's clear about technology is you can never predict the future. For example, I remember that when I was a kid, Popular Mechanics was saying in 20 years all our cars will be powered by gas turbines. Well, that never happened because gas turbines are horribly inefficient. What will be the future of fuel cells of the hydrogen economy? I don't know right now. However, if you run the numbers, it's a wash.
+I mentioned that hydrogen is a transmission and storage medium. Well, it's really kind of troublesome in both capacities. I remember back in the '70s, before there was a Department of Energy, we were working with their predecessor agency on that. Problem with hydrogen is it's a very small molecule, so if you compress it and put it in a steel tank, it leaks out through the walls of the steel tank over time, and it embrittles the steel. At the same time, so you go to all sorts of contortions to try to contain hydrogen for whatever you want to use it for. And I remember the most bizarre thing was a metal matrix called lanthanum pentanickel, and this was basically a molecular sponge that would soak up and hold hydrogen. You can make canisters out of it, and then instead of your car being powered by gasoline, it would be powered by a canister of hydrogen.
+
+[01:44:55] Art Bell:  
+Right.
+
+[01:44:56] Donald Wulfinghoff:  
+And the advantage, of course, is that if you burn hydrogen, what's the combustion product? It's water. So, back at the end of the process, you get no pollution. Unfortunately, at the front end of the process, you have the pollution that it takes to make the hydrogen. So it's unpredictable. One of the things that's clear about technology is you can never predict the future. For example, I remember that when I was a kid, Popular Mechanics was saying in 20 years all our cars will be powered by gas turbines. Well, that never happened because gas turbines are horribly inefficient. What will be the future of fuel cells of the hydrogen economy? I don't know right now. However, if you run the numbers, it's a wash.
 
 [01:45:39] Art Bell:  
 It's a wash. So you're basically then agreeing with my one guest. In other words, other fuel sources have to be used to create this. It's not a panacea within itself.
@@ -1673,7 +1709,10 @@ Yep.
 All right, here we go. East of the Rockies, you're on the air with Don.
 
 [02:05:54] Caller 9:  
-Hello, Don. And how are you?
+Hello, Don and Art.
+
+[02:05:55] Donald Wulfinghoff:  
+Hi there.
 
 [02:05:56] Art Bell:  
 Yes, sir.
@@ -1724,7 +1763,13 @@ Me?
 Yes, you.
 
 [02:07:49] Caller 10:  
-I'm sorry, I'm up in California. Okay, hanging upside down, listening to my CC Radio.
+I'm sorry, I'm up in California.
+
+[02:07:52] Art Bell:  
+Okay.
+
+[02:07:52] Caller 10:  
+Hanging upside down, listening to my CC Radio.
 
 [02:07:55] Art Bell:  
 Okay.
@@ -1910,7 +1955,13 @@ Yeah, it will.
 Its price- its price will rise, and people will respond to that rise in price. What I am concerned about is that our ability to respond if we don't start doing things right, won't be there. We won't be able to respond quickly enough.
 
 [02:24:50] Art Bell:  
-Okay, fine. We have the '70s. It was a terrible crisis. Long gas lines. All of a sudden, Japanese come along with small cars, energy efficient cars, compared to what we have been driving. Right. Then it all loosened up again, and now we've got big cars again, and big, big, low mileage type cars. You know, the 8, 10, 12 miles per gallon. They're out there, and we're allowing them to be out there again, and we're kind of getting loose on the regulations that we said we were going to impose about gas mileage and all the rest of it. So it's like we don't react except to crises.
+Okay, fine. We have the '70s. It was a terrible crisis. Long gas lines. All of a sudden, Japanese come along with small cars, energy efficient cars, compared to what we have been driving.
+
+[02:25:00] Donald Wulfinghoff:  
+Right.
+
+[02:25:01] Art Bell:  
+Then it all loosened up again, and now we've got big cars again, and big, big, low mileage type cars. You know, the 8, 10, 12 miles per gallon. They're out there, and we're allowing them to be out there again, and we're kind of getting loose on the regulations that we said we were going to impose about gas mileage and all the rest of it. So it's like we don't react except to crises.
 
 [02:25:28] Donald Wulfinghoff:  
 That is correct, and that's my big concern. I wish that we would do what is already required by law, which is to build our buildings in accordance with the energy codes that already exist throughout the United States.
@@ -2135,7 +2186,7 @@ That's a great idea.
 Good night, Don.
 
 [02:36:58] Donald Wulfinghoff:  
-Art has been a real pleasure.
+Art, it's been a real pleasure.
 
 [02:36:59] Art Bell:  
 Thank you very much. That's Don Wulfinghoff. I'm Art Bell from the High Desert. Y'all have a good night out there, and I'll see you tomorrow night. It's going to be an interesting night tomorrow night, by the way. Somebody who can, well, you wait till tomorrow night. You're just not going to believe it.

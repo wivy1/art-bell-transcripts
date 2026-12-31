@@ -755,10 +755,10 @@ That's right. No, that's exactly right. But it was later. It was when I looked b
 And what does your sister say?
 
 [01:12:24] Art Bell:  
-She hasn't made any comment on the book yet. I'm surprised. I had no idea you had heard from her.
+She hasn't made any comment on the book yet. I'm surprised. I had no idea you had heard from her. I'm surprised. She is- she's a very, very-
 
-[01:12:30] Brad Steiger:  
-I'm surprised. She is she's a very very very nice letter.
+[01:12:34] Brad Steiger:  
+Very nice letter.
 
 [01:12:36] Art Bell:  
 I'll be darned. The things you find out. When we come back, I'm going to return to a second for a second to Egypt because I've got a very very interesting fax here from Milwaukee with regard to the disappearance of people from the King's Chamber. How long has it been, Brad, since you were in Egypt? When was that?

@@ -72,8 +72,11 @@ While comets are coming toward us, and mysterious formations appear in cereal cr
 
 Okay. This man said that I could play this excerpt on Dreamland. He's asked to remain anonymous for now, but the details of his experience are so vivid that I think it is worth sharing with our audience. And keeping in mind, maybe we're hearing firsthand about real human encounters with these beings, and this may or may not help us in thinking about this alleged autopsy Santilli film.
 
-[00:12:08] Linda Moulton Howe:  
-All right. So here is a man from Florida. This is current, conscious encounter.
+[00:12:08] Art Bell:  
+All right.
+
+[00:12:09] Linda Moulton Howe:  
+So here is a man from Florida. This is current, conscious encounter.
 
 [00:12:15] Unknown Speaker 1 (recording):  
 Yes, 75%, 70% of of the encounters that I had, that what I saw, were, that what I was allowed to see, were primarily the little what I call drones or worker type. They're about three, three and a half feet tall, and they pretty much fit the description of generally what you'll see on television shows or magazines, which is the sort of big teardrop eyes, the pointed faces. I call them drones. I call them workers.

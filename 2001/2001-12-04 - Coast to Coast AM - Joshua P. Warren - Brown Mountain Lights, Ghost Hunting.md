@@ -869,7 +869,13 @@ I attribute that personally to anomalous magnetic geomagnetic effects in the are
 That's correct. Yes.
 
 [00:53:46] Art Bell:  
-Okay, so how do you feel? You know, I had a very, very interesting call in the hour prior to your coming on. I don't know whether you heard it or not, but a gentleman called and said, "If a million, a hundred thousand, or a million people, or a multitude of people were to be killed at once in some sort of catastrophic event, you know, a comet slamming into Earth or a big atomic blaster, whatever. Would they know what instantly would occur?" Obviously, they'd be so instantly dead. They would have probably, if they did have continued consciousness in any form, no idea of what had just happened to them. I suppose you could ask a question about a single individual dying that quickly as well as many, but it does go to what you think about the afterlife. Do you think the source of these sorts of deaths contribute to ghosts who, frankly, don't know they're dead?
+Okay, so how do you feel? You know, I had a very, very interesting call in the hour prior to your coming on. I don't know whether you heard it or not, but a gentleman called and said, "If a million, a hundred thousand, or a million people, or a multitude of people were to be killed at once in some sort of catastrophic event, you know, a comet slamming into Earth or a big atomic blast or whatever. Would they know what instantly would occur?" Obviously, they'd be so instantly dead. They would have probably, if they did have continued consciousness in any form, no idea of what had just happened to them.
+
+[00:54:28] Joshua P. Warren:  
+Mm-hmm.
+
+[00:54:30] Art Bell:  
+I suppose you could ask a question about a single individual dying that quickly as well as many, but it does go to what you think about the afterlife. Do you think the source of these sorts of deaths contribute to ghosts who, frankly, don't know they're dead?
 
 [00:54:50] Joshua P. Warren:  
 Yes, I certainly do. I feel like that. You know, if indeed we have a consciousness which transcends this physical body, then it makes sense that under some circumstances, when a death occurs, especially if it's fast or it's tragic, that there would be some level of confusion there. And of course, unfinished business is the classic way of viewing it.
@@ -1892,7 +1898,13 @@ All right. Well, there, Joshua, is a typical, a religious testimony.
 Mm-hmm.
 
 [02:24:13] Art Bell:  
-Pretty typical. And I've always wondered. And I don't mean to be. I don't want to blaspheme in any way, but I, you know, I wonder if it's the human will, using the name of God, that drives these things away, or seems to have effect on them, or if it's actually the name of God or Jesus that does the trick. I've often wondered, and I told my audience sometime next time you're affected by something like this, try say, try saying, be gone, in the name of talk host Art Bell. Right. Well, some lady tried that and it didn't work out real well for her at all. You have any thoughts on that?
+Pretty typical. And I've always wondered. And I don't mean to be. I don't want to blaspheme in any way, but I, you know, I wonder if it's the human will, using the name of God, that drives these things away, or seems to have effect on them, or if it's actually the name of God or Jesus that does the trick. I've often wondered, and I told my audience sometime next time you're affected by something like this, try say, try saying, be gone, in the name of talk host Art Bell.
+
+[02:24:54] Joshua P. Warren:  
+Right.
+
+[02:24:54] Art Bell:  
+Well, some lady tried that and it didn't work out real well for her at all. You have any thoughts on that?
 
 [02:25:02] Joshua P. Warren:  
 Well, you know, I hear lots of people who relate similar experiences where they have, you know, said the name of God or something along those lines, and that ends the activity.

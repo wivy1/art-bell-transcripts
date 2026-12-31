@@ -1733,19 +1733,28 @@ Well, you actually become part of the other space. It's a pretty wild concept, b
 Right.
 
 [02:41:57] Bob Lazar:  
-So with all these things interacting, this is how you can travel a great distance with essentially no time elapsing. First of all, you're bending space towards you. By doing that, you're actually slowing time. Not to say that this is a time machine; it's just a byproduct. Whenever you produce a gravitational field, whenever you're around an intense gravitational field, time slows. It's just.
+So with all these things interacting, this is how you can travel a great distance with essentially no time elapsing. First of all, you're bending space towards you. By doing that, you're actually slowing time. Not to say that this is a time machine; it's just a byproduct. Whenever you produce a gravitational field, whenever you're around an intense gravitational field, time slows. It's just the way it is.
 
 [02:42:26] Art Bell:  
-Bob, did Bob did you discern all of this yourself after long examine?
+Bob, did you discern all of this yourself after long examina-
+
+[02:42:29] Bob Lazar:  
+No, absolutely not.
+
+[02:42:31] Art Bell:  
+Oh no, this was-
 
 [02:42:31] Bob Lazar:  
-Oh no, this was
+Absolutely not.
 
 [02:42:32] Art Bell:  
 Okay. They gave you this then.
 
 [02:42:34] Bob Lazar:  
 Right.
+
+[02:42:34] Gene Huff:  
+Mm-hmm.
 
 [02:42:35] Art Bell:  
 All right, and so God, you've got. So then you're in the craft. Then your job, I guess, is to go back the gravity amplifier and the rest of it. They've already got disassembled and try and back engineer the thing or try to make it work with materials that we have here on Earth. Is that correct?

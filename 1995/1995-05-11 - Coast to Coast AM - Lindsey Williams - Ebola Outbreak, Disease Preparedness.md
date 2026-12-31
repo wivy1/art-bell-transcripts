@@ -1239,7 +1239,13 @@ Parsley tea.
 Okay, let's hold it there. You don't need to go through the whole list. Thank you. I would like to ask you what you know about antioxidants, Lindsey. They are kind of faddish right now, but you know they seem to work. So, what is this about antioxidants?
 
 [02:00:40] Lindsey Williams:  
-Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These free radicals, and I would highly recommend what our callologist talked about, and what you're advertising on your show tonight is excellent. I wouldn't be without it.
+Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These free radicals, and I would highly recommend what our caller just talked about, and what you're advertising on your show tonight-
+
+[02:01:10] Art Bell:  
+Mm-hmm.
+
+[02:01:10] Lindsey Williams:  
+Is excellent. I wouldn't be without it.
 
 And as far as the, I'm not going to mention a product name, but as far as the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
 
@@ -1371,7 +1377,7 @@ Hello. Good morning.
 Good morning.
 
 [02:16:26] Caller 7:  
-I was wondering, since the outbreak of Ebola, as I hear, have there been any more outbreaks in South Marlburg or Ebola Sudan?
+I was wondering, since the outbreak of Ebola Zaire, have there been any more outbreaks of Marburg or Ebola Sudan?
 
 [02:16:33] Art Bell:  
 All right. Lindsey.

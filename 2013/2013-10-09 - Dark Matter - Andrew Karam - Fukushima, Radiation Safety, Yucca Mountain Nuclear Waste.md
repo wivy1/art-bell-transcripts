@@ -1699,7 +1699,7 @@ So from that sense, a reactor like that could deliver power and probably economi
 [02:12:20] Art Bell:  
 Indeed. All right, hold it right there. We're going to take a break here and do a little bit of business.
 
-Fukushima nuclear disaster showed us once again that nuclear reactors are fundamentally dangerous. Not only do they cause significant damage to the environment, the health of the population, and national economies, the heavy financial cost of a meltdown is inevitably borne by the public, not the companies that design, build, and operate the plants. None of the world's 436 nuclear reactors are immune to human error, natural disaster, or any of the other serious incidents that could cause a disaster. Millions of people who live near nuclear reactors are at risk. Any thoughts on whom I depend? That.
+Fukushima nuclear disaster showed us once again that nuclear reactors are fundamentally dangerous. Not only do they cause significant damage to the environment, the health of the population, and national economies, the heavy financial cost of a meltdown is inevitably borne by the public, not the companies that design, build, and operate the plants. None of the world's 436 nuclear reactors are immune to human error, natural disaster, or any of the other serious incidents that could cause a disaster. Millions of people who live near nuclear reactors are at risk. Any thoughts on who might've penned that?
 
 [02:13:09] Andrew Karam:  
 Wow, this sounds like the point at which we should do the equivalent of animal, vegetable, or mineral. But I guess it would be like political, scientific, or other. But-
@@ -1823,7 +1823,13 @@ Actually, it's about if I remember right, there's about a 1% chance of dying in 
 I see. He mentioned something about a dynamo.
 
 [02:21:06] Andrew Karam:  
-Yeah. Oh, yeah. And let me just say one more thing about the risk in Misawa, and then I'll try to tackle the dynamo part. In Misawa, that's far enough away that the radiation dose rates by the time you get there, they just are not nearly as high as what I measured close by. So I would have some concerns about living close by. I really wouldn't worry about living in Misawa at all. And I should also say that close by would be if I was in the area that was the most heavily contaminated. You can go maybe 5 or 10 miles to the side of that, and the dose rates are back down to something that really is not that big a deal. So I cannot.
+Yeah. Oh, yeah. And let me just say one more thing about the risk in Misawa, and then I'll try to tackle the dynamo part. In Misawa, that's far enough away that the radiation dose rates by the time you get there, they just are not nearly as high as what I measured close by. So I would have some concerns about living close by. I really wouldn't worry about living in Misawa at all. And I should also say that close by would be if I was in the area that was the most heavily contaminated. You can go maybe 5 or 10 miles to the side of that, and the dose rates are back down to something that really is not that big a deal. And so I-
+
+[02:21:44] Art Bell:  
+Right.
+
+[02:21:45] Andrew Karam:  
+I cannot say this-
 
 [02:21:45] Art Bell:  
 That's kind of in the current state of the plant, though. I mean, we did discuss other things earlier, like you know, good old number four over there with all those rods and possible collapse and all of that sort of thing. You'd have to factor that into your thinking, I would imagine.
@@ -2212,10 +2218,10 @@ A little bit. What I know about it is that it was built. It went critical once, 
 Yeah, and they also had to pay out $4.5 billion in fraud claims.
 
 [02:41:49] Art Bell:  
-Okay,
+Oh my.
 
 [02:41:49] Andrew Karam:  
-That part I did not know.
+Okay, that part I did not know.
 
 [02:41:51] Caller 23 (Dale):  
 Okay, and this the construction company Stone and Webster is also the same construction company that built Fukushima.

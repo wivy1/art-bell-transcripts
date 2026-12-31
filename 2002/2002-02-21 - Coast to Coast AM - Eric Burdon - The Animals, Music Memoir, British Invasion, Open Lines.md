@@ -668,7 +668,13 @@ So what it comes down to is, I was wanting to know about like vampires. I love h
 Did you hear the story last night about vampires in Colombia?
 
 [00:36:08] Caller 8:  
-No, see, that's what I'm saying. Oh, see, that's they were talking about vampires last night in Colombia.
+No, see, that's what I'm saying. Oh, see, that's- They were talking about vampires last night.
+
+[00:36:11] Art Bell:  
+In Colombia.
+
+[00:36:12] Caller 8:  
+No.
 
 [00:36:12] Art Bell:  
 Yeah, in Colombia. In Colombia, there are roving bands of vampires right now that are stopping people on the street at gunpoint or knife point or whatever, and demanding blood from their throat.
@@ -1472,7 +1478,13 @@ Why, basically, because of the threat from Charlie Manson, I think.
 Charlie Manson?
 
 [01:39:02] Eric Burdon:  
-What Charles Manson took the White Album and made that his Bible, or was it Helter Skelter? Right, right. And made that his Bible, and used LSD to program his crew to do whatever he wanted to do. I would probably think that Charlie didn't do. I said he got his crew to do. I said, but he didn't, and he was a failed musician, you know, a failed artist.
+What Charles Manson took the White Album and made that his Bible, or was it Helter Skelter, right?
+
+[01:39:11] Art Bell:  
+Right.
+
+[01:39:12] Eric Burdon:  
+And made that his Bible, and used LSD to program his crew to do whatever he wanted to do. I would probably think that Charlie didn't do acid. He got his crew to do acid, but he didn't, and he was a failed musician, you know, a failed artist.
 
 [01:39:36] Art Bell:  
 When you see Charlie,
@@ -2129,10 +2141,52 @@ Yeah.
 The comments are: I've been researching Jimi's life and music and everything for pushing 25 years, and I thoroughly believe that Jimi was murdered. It's next to impossible for someone to drown themselves in red wine, and I just you know there's so such a focus on a lot of the drugs and so forth around Jimi's life, and every opportunity I get, I try to, if you will, resurrect some of Jimi's reputation. It doesn't bring him back, but he was such an incredible person, living out his potential that this narrow focus it seems to be pervasive. The other thing that I found out, and while I understand that Jimi experimented with heroin, he was not a junkie and was actually terrified of needles.
 
 [02:21:12] Eric Burdon:  
-I believe that's true, yes, sir. But you know, there was so much light around the guy, but he attracted so much darkness in those last days in London. And I, the first night he turned up to jam with me at Ronnie Scott's Club, right? He definitely, I definitely could smell it. He was okay, out of control. But the next night, as I say, he came back and he was totally straight. He was totally straight. So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um-
+I believe that's true.
+
+[02:21:15] Caller 14 (Brian):  
+Yes, sir.
+
+[02:21:15] Eric Burdon:  
+But you know, there was so much light around the guy, but he attracted so much darkness in those-
+
+[02:21:23] Caller 14 (Brian):  
+Right.
+
+[02:21:24] Eric Burdon:  
+Last days in London. And-
+
+[02:21:27] Caller 14 (Brian):  
+Mm.
+
+[02:21:28] Eric Burdon:  
+I, the first night he turned up to jam with me at Ronnie Scott's Club.
+
+[02:21:31] Caller 14 (Brian):  
+Right.
+
+[02:21:32] Eric Burdon:  
+He definitely, I definitely could smell heroin.
+
+[02:21:35] Caller 14 (Brian):  
+Mm.
+
+[02:21:36] Eric Burdon:  
+He was-
+
+[02:21:37] Caller 14 (Brian):  
+Okay.
+
+[02:21:37] Eric Burdon:  
+Out of control. But the next night, as I say, he came back and he was totally straight.
+
+[02:21:43] Caller 14 (Brian):  
+He was totally straight.
+
+[02:21:44] Eric Burdon:  
+So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um-
 
 [02:21:49] Caller 14 (Brian):  
-Mike and Major—my, my last thing here really quickly is that I've definitely experienced Jimi's spirit before, and I don't do drugs at all. Over the last thirty years, I've had some really more vivid and real than this world with Jimi. And my question to you is: Do you ever have you experienced Jimi's spirit being with you or coming to you and being connected with you?
+Like a major- My last thing here really quickly is that I've definitely experienced Jimi's spirit before, and I don't do drugs at all. Over the last thirty years, I've had some really more vivid and real than this world with Jimi. And my question to you is: Do you ever have you experienced Jimi's spirit being with you or coming to you and being connected with you?
 
 [02:22:19] Eric Burdon:  
 I've lived with it on a day-to-day basis since the day he died. Well, not since the day he died, but since the first day I ever saw him play.
@@ -2159,19 +2213,19 @@ Thank you.
 A Wildcard line, you're on the air with Eric Burdon. Good morning.
 
 [02:22:47] Caller 15:  
-It is such a pleasure to speak with both of you. What a show, Mr. Burdon.
+It is such a pleasure to speak with both of you. What a show, Mr. Bell.
 
-[02:22:51] Eric Burdon:  
+[02:22:51] Art Bell:  
 Thank you.
 
 [02:22:52] Caller 15:  
 Thank you so much. You guys, I have a question for Mr. Burdon. You were real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and...
 
-[02:23:13] Eric Burdon:  
+[02:23:13] Art Bell:  
 I know.
 
 [02:23:14] Caller 15:  
-Golly, well anyway, I had a question for Mr. Burdon. There,
+Golly, well anyway, I had a question for Mr. Burdon there.
 
 [02:23:20] Art Bell:  
 Go ahead.
@@ -2404,16 +2458,19 @@ And in fact, on my new album, which will be out in the next few weeks, I have a 
 [02:35:16] Art Bell:  
 Wow! I haven't heard any of that. Holy smokes! First-time caller line. You're on the air with Eric Burdon. Hi.
 
-[02:35:24] Art Bell:  
+[02:35:25] Eric Burdon:  
+Hi there.
+
+[02:35:26] Art Bell:  
 Hello.
 
-[02:35:26] Eric Burdon:  
+[02:35:27] Caller 18:  
 Good morning.
 
 [02:35:27] Art Bell:  
 Good morning.
 
-[02:35:27] Caller 18:  
+[02:35:28] Caller 18:  
 I'm calling from Medina, Ohio, and listening to WTAM out of Cleveland.
 
 [02:35:32] Art Bell:  
@@ -2579,10 +2636,10 @@ Well, all I know is, is I buy CDs. It takes me a half an hour to break into the 
 And scratches.
 
 [02:44:39] Eric Burdon:  
-Yeah,
+Yeah.
 
-[02:44:41] Art Bell:  
-I know. East of the Rockies, you're on the air with Eric Burdon. Good morning.
+[02:44:39] Art Bell:  
+Yeah. I know. East of the Rockies, you're on the air with Eric Burdon. Good morning.
 
 [02:44:45] Caller 20 (Jay):  
 Hello, Art. How you doing?

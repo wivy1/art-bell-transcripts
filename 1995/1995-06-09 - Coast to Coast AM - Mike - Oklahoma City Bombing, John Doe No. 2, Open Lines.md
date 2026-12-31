@@ -1068,13 +1068,7 @@ Well, all right. In other words, Mike, if you have two phones up, it would help 
 Excellent. I'm getting to that right now, Art.
 
 [01:15:01] Art Bell:  
-Okay, thank you. That
-
-[01:15:02] Mike:  
-Right
-
-[01:15:03] Art Bell:  
-Now. What, what it does is it cuts down the volume that we manage to get on the air, and it's a little marginal anyway. So that'll help a lot if you hang that other one up. In other words, did, to your knowledge, has the FBI taken the photograph of the person you believe is John Doe No. 2 into the rental agency?
+Okay, thank you. What it does is it cuts down the volume that we manage to get on the air, and it's a little marginal anyway. So that'll help a lot if you hang that other one up. In other words, did, to your knowledge, has the FBI taken the photograph of the person you believe is John Doe No. 2 into the rental agency?
 
 [01:15:24] Mike:  
 I, to my knowledge, I do not know. I know that they have taken photographs and done photo lineups, whether there be ones that we have, you know, provided them or ones from surveillance tapes. I do not know, but I know they have done photo lineups.

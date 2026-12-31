@@ -713,7 +713,13 @@ Yeah, the Reefer Madness 2.
 Yeah, that's right. Ooh, where do I get in these discussions? So in other words, it's most prevalent where there is water. Well, now where is there water? Well, there's water all up and down the East Coast, all up and down the West Coast, right? Not to mention the Gulf. So we've got lots of not to mention what?
 
 [00:59:01] Jeffrey Scott Holland:  
-Not to mention the Great Lakes, river streams, anywhere where these aquatic bacteria can take hold.
+Not to mention the Great Lakes, rivers,
+
+[00:59:03] Art Bell:  
+Sure.
+
+[00:59:04] Jeffrey Scott Holland:  
+Streams, anywhere where these aquatic bacteria can take hold.
 
 [00:59:11] Art Bell:  
 Okay, I guess I'm laughing because I don't want to cry. I mean, when I think about what you're actually saying, so you can geographically assign more of these cases near coastlines and water, even the Great Lakes, than you can to other areas of the country.
@@ -872,7 +878,7 @@ No.
 You sure?
 
 [01:09:49] Caller 2:  
-Hey, no, no banging.
+Hey, hey! No, no banging.
 
 [01:09:54] Art Bell:  
 All right. Thank you for the call.
@@ -893,7 +899,13 @@ Yes. Good evening.
 I appreciate this. I sent you an email tonight.
 
 [01:10:14] Art Bell:  
-Okay, you don't have a good audio, Barry. It's very bad. Yeah. Yeah. No, bad, bad, bad. What do you What are you on?
+Okay, you don't have a good audio, Barry. It's very bad.
+
+[01:10:19] Caller 3 (Barry):  
+Now?
+
+[01:10:19] Art Bell:  
+Yeah, no, bad, bad, bad. What are you on?
 
 [01:10:21] Caller 3 (Barry):  
 I'm actually running through my mixer and shotgun microphone.

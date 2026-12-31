@@ -645,7 +645,7 @@ In many ways, healthier than I was 20 years ago.
 Do you want to live forever?
 
 [00:54:50] Ray Kurzweil:  
-Well, I don't want to die, and I don't think I will get to the point where I want to die. But I would say that if everything stayed the same, and if our experiences stayed the same, and we're not able to expand our minds and our experiences, all of us, including myself, would ultimately get sort of profoundly bored. We'd develop a profound ennui.
+Well, I don't want to die, and I don't think I will get to the point where I want to die. But I would say that if everything stayed the same, and if our experiences stayed the same, and we didn't- we're not able to expand our minds and our experiences, all of us, including myself, would ultimately get sort of profoundly bored. We'd develop a profound ennui.
 
 [00:55:16] Art Bell:  
 Profoundly bored. I wonder how long.
@@ -816,7 +816,13 @@ Moore's law is really just one example of what I call the law of accelerating re
 That's what I'm asking about. Whether there's the equivalent.
 
 [01:14:18] Ray Kurzweil:  
-Well, it took us 15 years to sequence HIV. We sequenced SARS in 31 days. That's because we have a Moore's law for biology. The amount of genetic data that we're collecting and understanding, the price performance of genetic sequencing is doubling every year. We can now-I mean-we're not that far from being able to do a whole human genome for $1,000. That'll be feasible in a number of years. So we're really gaining power over our genes. We've in some simpler animals we've identified some aging genes in a particular worm. We manipulated these aging genes, and they lived five times longer, equivalent of a 500-year lifespan for human.
+Well, it took us 15 years to sequence HIV. We sequenced SARS in 31 days. That's because we have a Moore's law for biology. The amount of genetic data that we're collecting and understanding, the price performance of genetic sequencing is doubling every year. We can now-I mean-we're not that far from being able to do a whole human genome for $1,000. That'll be feasible in a number of years. So we're really gaining power over our genes. We've in some simpler animals we've identified some aging genes in a particular worm. We manipulated these aging genes, and they lived five times longer, you know.
+
+[01:15:04] Art Bell:  
+Wow.
+
+[01:15:04] Ray Kurzweil:  
+Equivalent of a 500-year lifespan for human.
 
 [01:15:07] Art Bell:  
 Right, right.
@@ -1884,7 +1890,7 @@ Well, I mean, we have, we have a long history of medical progress, and we've -
 And controversy.
 
 [02:46:05] Ray Kurzweil:  
-We've extended our lives tremendously, and we've overcome many diseases. And we, you know, the second bridge we talk about in Fantastic Voyage is really understanding very precisely each step in diseases like AIDS or heart disease and so on, and being able to attack them with very precise, smart weapons that are not indiscriminate. I mean, these old drugs that we're finding now that have these problems were not designed that way. They're really very blunt instruments that may have some benefit, but as we're finding out, have many side effects. These new drugs, done through rational drug design, where we can attack one precise enzyme or one antigen on the cell on the surface of a cancer cell, and so on, are much more precise. And it doesn't mean that every one of these will work. These are very powerful tools that will enable us to make very substantial progress. I mean, there are Luddite and reactionary fundamentalist reactions to progress in general. I mean, we can see that in the world today. You know, the biggest danger is you know, fundamentalism in general, trying to oppose progress and use technology against us, using sort of asymmetric warfare. You know.
+We've extended our lives tremendously, and we've overcome many diseases. And we, you know, the second bridge we talk about in Fantastic Voyage is really understanding very precisely each step in diseases like AIDS or heart disease and so on, and being able to attack them with very precise, smart weapons that are not indiscriminate. I mean, these old drugs that we're finding now that have these problems were not designed that way. They're really very blunt instruments that may have some benefit, but as we're finding out, have many side effects. These new drugs, done through rational drug design, where we can attack one precise enzyme or one antigen on the cell of a can- on the surface of a cancer cell, and so on, are much more precise. And it doesn't mean that every one of these will work. These are very powerful tools that will enable us to make very substantial progress. I mean, there are Luddite and reactionary fundamentalist reactions to progress in general. I mean, we can see that in the world today. You know, the biggest danger is you know, fundamentalism in general, trying to oppose progress and use technology against us, using sort of asymmetric warfare. You know.
 
 [02:47:25] Art Bell:  
 Yes, it is, I guess.

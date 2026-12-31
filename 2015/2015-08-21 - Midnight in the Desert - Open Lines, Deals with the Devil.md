@@ -175,7 +175,13 @@ Well, I went through a process that I thought was going to do that. I can't tell
 Well, okay. Why did you? And most importantly, why did you decide to make the deal?
 
 [00:13:53] Caller 3:  
-I don't know. I guess I was very young at the time, and I felt powerless, and I felt like maybe this would be an opportunity for me to get out of you know economic oppression and several other things that were that I saw as my future at that time. I had you know medical conditions and poverty and
+I don't know. I guess I was very young at the time, and I felt powerless,
+
+[00:13:58] Art Bell:  
+Mm-hmm.
+
+[00:13:58] Caller 3:  
+and I felt like maybe this would be an opportunity for me to get out of you know economic oppression and several other things that were that I saw as my future at that time. I had you know medical conditions and poverty and
 
 [00:14:14] Art Bell:  
 Now I get it.
@@ -532,10 +538,16 @@ Probably. I know it's been over 100.
 Oh my goodness!
 
 [00:29:19] Caller 5 (Lewis):  
-Yeah, it's been over 100, and you know the only thing that ever went wrong was just a quick bout of chlamydia, but that got taken care of.
+Yeah, it's been over 100, and you know the only thing that ever went wrong was just a quick bout of chlamydia, but that got taken care of real quick.
 
 [00:29:31] Art Bell:  
-Well, you know, listen to me. A clip, a quick bout of chlamydia is going to be nothing compared to what you're headed for. You know.
+Well,
+
+[00:29:32] Caller 5 (Lewis):  
+And I-
+
+[00:29:32] Art Bell:  
+You know, listen to me. A clip, a quick bout of chlamydia is going to be nothing compared to what you're headed for. You know.
 
 [00:29:41] Caller 5 (Lewis):  
 Oh yeah. Well,
@@ -556,7 +568,7 @@ No problem.
 There you go.
 
 [00:30:21] Caller 6 (James):  
-Well, Artie, it's really good to have you back on.
+Well, Art, it's really good to have you back on.
 
 [00:30:23] Art Bell:  
 Thank you. It's good to be here.
@@ -1071,8 +1083,14 @@ You're played until I fall asleep.
 [00:49:16] Art Bell:  
 I see. All right. Well, listen.
 
-[00:49:19] Caller 12:  
-Anyway, I hope I didn't bore your listeners too much.
+[00:49:18] Caller 12:  
+But I- Anyway, I hope I didn't bore
+
+[00:49:22] Art Bell:  
+Yeah.
+
+[00:49:22] Caller 12:  
+your listeners too much, but-
 
 [00:49:23] Art Bell:  
 No, no, no, no.
@@ -1790,10 +1808,10 @@ You were sneaky, so it was a now an ex-wife.
 An ex-wife, exactly.
 
 [01:13:22] Art Bell:  
-And
+Mm-hmm.
 
 [01:13:23] Caller 18 (Mark):  
-I don't wish that upon anyone.
+And I don't wish that upon anyone.
 
 [01:13:25] Art Bell:  
 No, and actually, the suffering that will go on for possibly the rest of your life will be just as deep and as bad as you might get otherwise.
@@ -2903,10 +2921,16 @@ And of course I did.
 Where did you hear that? Who told you that?
 
 [01:50:27] Art Bell:  
-Yeah, that
+Yeah, that-
 
 [01:50:27] Caller 31:  
-It was an old friend of ours we grew up with and partied with.
+It was
+
+[01:50:28] Art Bell:  
+Yep.
+
+[01:50:28] Caller 31:  
+an old friend of ours we grew up with and partied with, and, you know.
 
 [01:50:30] Art Bell:  
 You're talking to Michelle. You're talking to Michelle in Japan, just so you understand.
@@ -2948,19 +2972,22 @@ Yeah. Well, I didn't know exactly what I was doing. I just knew that I was willi
 Oh, my.
 
 [01:52:52] Caller 31:  
-I don't know.
+I don't know how.
 
 [01:52:53] Caller 30 (Michelle):  
 I'm with Art on that one. No Ouija boards.
 
 [01:52:54] Caller 31:  
-It's cardboard.
+You know, it's cardboard.
+
+[01:52:55] Caller 30 (Michelle):  
+Nope.
 
 [01:52:55] Art Bell:  
-Okay, so
+Okay, so-
 
 [01:52:56] Caller 31:  
-It was moving fully. It was pretty insane.
+But it was moving fully. It was pretty insane.
 
 [01:52:59] Art Bell:  
 All right. Well, it sounds insane, Michelle. Thank you, and thanks for helping with the interview. And so, my question to you is, how do you feel now about the fact that, well, your fate is sealed in blood, at that?

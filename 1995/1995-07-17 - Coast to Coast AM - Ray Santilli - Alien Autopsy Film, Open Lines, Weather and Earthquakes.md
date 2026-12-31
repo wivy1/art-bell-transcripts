@@ -1903,91 +1903,97 @@ All right, see you later. Again, my comment is: Why are these people in fear of 
 
 East of the Rockies, you're on the air.
 
-[01:50:05] Caller 26 (Casey):  
-Hi, Eric. Hello. I want to tell you this is Casey in Mo, Kansas City, Missouri, Clay County.
+[01:50:05] Caller 26:  
+Hi, Art.
+
+[01:50:06] Art Bell:  
+Hello.
+
+[01:50:06] Caller 26:  
+I wanted to tell you this is KCMO, Kansas City, Missouri, Clay County.
 
 [01:50:09] Art Bell:  
 Yes, ma'am.
 
-[01:50:10] Caller 26 (Casey):  
+[01:50:10] Caller 26:  
 Kearney, Missouri, is also in Clay County, and they did find bones down there today.
 
 [01:50:16] Art Bell:  
 They did.
 
-[01:50:17] Caller 26 (Casey):  
+[01:50:17] Caller 26:  
 And they're going to start digging again at 8 o'clock this morning.
 
 [01:50:20] Art Bell:  
 Now, see, the evening news said they had not found one bone.
 
-[01:50:23] Caller 26 (Casey):  
+[01:50:23] Caller 26:  
 Well, they showed it on our news here locally, and they showed two casket handles, and the casket was evidently wood, and it fell in on itself.
 
 [01:50:33] Art Bell:  
 Oh.
 
-[01:50:33] Caller 26 (Casey):  
+[01:50:33] Caller 26:  
 And they're going to have to take the bones out piece by piece.
 
 [01:50:36] Art Bell:  
 Oh.
 
-[01:50:37] Caller 26 (Casey):  
+[01:50:37] Caller 26:  
 They thought they were going to have to raise up the casket. They were going to put a couple blooms down there, but there wasn't anything to raise up.
 
 [01:50:42] Art Bell:  
 I wonder if they're going to be able to make a determination that Jesse was shot in the back or something.
 
-[01:50:47] Caller 26 (Casey):  
+[01:50:47] Caller 26:  
 Well, I don't know really. There, they said that there might- as many times as he was shot- that they might be able to find on the bones where he'd been shot.
 
 [01:50:57] Art Bell:  
 Either that, or it'll turn out to be Jimmy Hoffa.
 
-[01:50:59] Caller 26 (Casey):  
+[01:50:59] Caller 26:  
 But anyway, I just wanted to tell you what was the latest. They're going to start bring the bones out again at 8 o'clock this morning. We had media from all over the world up there, even selling T-shirts.
 
 [01:51:13] Art Bell:  
 Why, really?
 
-[01:51:14] Caller 26 (Casey):  
+[01:51:14] Caller 26:  
 Mm-hmm.
 
 [01:51:14] Art Bell:  
 Why are we doing this?
 
-[01:51:16] Caller 26 (Casey):  
+[01:51:16] Caller 26:  
 Well, they just want to put it to rest once and for all whether or not it was really him. One of our local newsmen erroneously called him Jesse Jackson today.
 
 [01:51:28] Art Bell:  
 Uh, hmm.
 
-[01:51:30] Caller 26 (Casey):  
+[01:51:30] Caller 26:  
 So, and I feel the same about Warren Christopher as you do.
 
 [01:51:33] Art Bell:  
 Really? I- there's something about that guy. God, he's just nothing but a mouthpiece, a tool. It's like he has no original thought. What he says about Bosnia makes me sick. Our policy about Bosnia makes me sick. I suppose you could say he's saying what he should say. It's what the president feels, but it's disgusting.
 
-[01:51:58] Caller 26 (Casey):  
+[01:51:58] Caller 26:  
 Mm-hmm. Looks like Charlie Chan to me.
 
 [01:52:00] Art Bell:  
 Yeah, thank you, thank you, thank you so much.
 
-[01:52:04] Caller 26 (Casey):  
+[01:52:04] Caller 26:  
 Okay.
 
 [01:52:04] Art Bell:  
 Clay County, Missouri, huh?
 
-[01:52:05] Caller 26 (Casey):  
+[01:52:05] Caller 26:  
 Yes, that's Kearney. That's northeast of here. I live in Kansas City North, which is on the north side of the river.
 
 [01:52:12] Art Bell:  
 Somehow, I would have been happier had they not found a thing.
 
-[01:52:16] Caller 26 (Casey):  
+[01:52:16] Caller 26:  
 Well, they had a lead shield. It was down about four feet. They had to get that out, and then they went on down six feet where they found this casket, and they did show the two handles, but the rest of it had fallen in on top of itself.
 
 [01:52:31] Art Bell:  

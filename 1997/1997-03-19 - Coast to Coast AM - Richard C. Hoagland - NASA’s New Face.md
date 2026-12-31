@@ -122,7 +122,13 @@ Very interesting.
 So I really doubt that there was a fire in the sense that you and I would, or the audience would think of it. What happened was there was a local thermal overheating. There may have been momentary combustion which put itself out, but because a spacecraft is such a limited environment, any, you know, fire or any combustion produces nasty byproducts that you don't want to breathe,
 
 [00:12:50] Art Bell:  
-Which is where they had a problem with wearing those masks, yeah, I understand two guys.
+Which is where they had a problem, I guess.
+
+[00:12:51] Richard C. Hoagland:  
+They- wearing those masks, yes.
+
+[00:12:53] Art Bell:  
+Yeah, I understand two got sick.
 
 [00:12:54] Richard C. Hoagland:  
 And it could have easily been contained because it basically would have snuffed itself out within a few seconds.

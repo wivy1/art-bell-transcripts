@@ -1630,19 +1630,37 @@ Well, that is a thought. The and as you said, what are the driving factors? The 
 Okay. Wildcard line, you're on the air with Professor Wolf. Hello.
 
 [02:22:52] Caller 10:  
-Hi. I just have a question about the time machine. If we assume that the time machine, once invented, lasts 1,000 years, like you said, and time travel could only exist within that 1,000-year period, in the exact moment we realize that the time machine is working, when someone from the future should they pop out of the time machine with like a bunch of upgrades for our machine? Therefore the first test that the time machine works would simply be just opening the door to see if someone's sitting there, right?
+Hi. I just have a question about the time machine. If we assume that the time machine, once invented, lasts 1,000 years,
+
+[02:23:01] Art Bell:  
+Mm-hmm.
+
+[02:23:01] Caller 10:  
+Like you said, and time travel could only exist within that 1,000-year period,
+
+[02:23:05] Art Bell:  
+Mm-hmm.
+
+[02:23:06] Caller 10:  
+In the exact moment we realize that the time machine is working, when someone from the future should they pop out of the time machine with like a bunch of upgrades for our machine? Therefore the first test that the time machine works would simply be just opening the door to see if someone's sitting there, right?
 
 [02:23:23] Art Bell:  
-Yeah,
+Yeah, I've got it.
 
 [02:23:24] Fred Alan Wolf:  
 Exactly.
 
 [02:23:24] Art Bell:  
-I've got it, professor.
+I've got it. Professor?
 
 [02:23:25] Fred Alan Wolf:  
-Yeah, yeah, that's it. Open the door, is somebody there? Because the whole idea of a time machine is it stretches the notion of time being just the immediate now.
+Yeah, yeah, that's it.
+
+[02:23:26] Art Bell:  
+What about that? I mean-
+
+[02:23:27] Fred Alan Wolf:  
+Open the door, is somebody there? Because the whole idea of a time machine is it stretches the notion of time being just the immediate now.
 
 [02:23:36] Art Bell:  
 I mean, that'd be like Bill Gates stepping out of the capsule with, oh, I don't know, Service Pack 2 before the platform even comes out.

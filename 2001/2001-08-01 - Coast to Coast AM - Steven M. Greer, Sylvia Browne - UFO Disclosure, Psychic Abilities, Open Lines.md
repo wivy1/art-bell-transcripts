@@ -65,10 +65,16 @@ And Art, you're 100% correct. I have multiple, not just one or two, multiple cor
 I knew it,
 
 [00:08:58] Steven M. Greer:  
-And that this is an extremely dangerous thing. The reason we just did an event here in Charlottesville, Virginia tonight, where we had about 1% of the population of this area show up, and we had a military guy there who worked for years with the Defense Intelligence Agency, John Maynard, and he's one of our witnesses that people can read about in this transcript of book or in the tape, and I think he's also excerpted on our website at `disclosureproject.org`, and he stood up in front of everyone, says, "Look, I was part of this secret government operation. I saw these satellite systems. I dealt with weapon systems and satellites that were pointed not towards the earth but out into space, and I was involved in events that, quite frankly, he said he wasn't proud of. But he's a man.
+And that this is an extremely dangerous thing. The reason we just did an event here in Charlottesville, Virginia tonight, where we had about 1% of the population of this area show up, and we had a military guy there who worked for years with the Defense Intelligence Agency, John Maynard, and he's one of our witnesses that people can read about in this transcript of book or in the tape, and I think he's also excerpted on our website at `disclosureproject.org`, and he stood up in front of everyone, says, "Look, I was part of this secret government operation. I saw these satellite systems. I dealt with weapon systems and satellites that were pointed not towards the earth but out into space.
+
+[00:09:36] Art Bell:  
+Hmm.
+
+[00:09:37] Steven M. Greer:  
+And I was involved in events that, quite frankly, he said he wasn't proud of. But he's a man.
 
 [00:09:42] Art Bell:  
-Now let's think about this. Why would you want to point a space-based weapon out into space?
+Gee, well, now let's think about this. Why would you want to point a space-based weapon out into space?
 
 [00:09:49] Steven M. Greer:  
 Well, they were, of course, tracking and targeting extraterrestrial vehicles. And one of the things that has become quite clear, if you look at the testimony of Colonel Arnison and also Bob Salas. By the way, in Los Angeles on Saturday, August 4th, Dr. Carol Rosin and Bob Salas, who Bob Salas was at the Malmstrom ICBM, intercontinental ballistic missile facility, he will be there with us at the Founders Church of Religious Science on Sixth Street, West Sixth Street in Los Angeles, and he is going to describe the event that took place there, where there were 16 to 18 intercontinental ballistic missiles taken offline and rendered unlaunchable. Now he says that he didn't think this was an act of hostility, but he was trying to tell us, please, don't blow up this beautiful planet. So, what we're seeing is increasing numbers of military people from diverse services corroborating the apparent interest and concern these extraterrestrials have in our weapons of mass destruction, and in particular, the placing of weapons in space. You know, we have a colonel, a full bird colonel, who later was with the Atomic Energy Commission, and who was given his assignment by Nathan Twining, the famous Colonel Twining.
@@ -92,7 +98,7 @@ Well, then we're being monitored very closely.
 Absolutely, and every single military guy that, if you read this testimony carefully, you will find that this is a phenomenon occurring all over the world. And one of the things I said to the colonel who was in charge of the Wright-Patterson facility that the Roswell remains were sent to is that when he asked me, "Do you think these could be a threat to the national security?" I said, "Well, obviously, if they have interstellar travel capability, they could terminate all of life on Earth in a nanosecond. They haven't done it, notwithstanding the stupid things we've done. To me, that's enough evidence to show that they're not nakedly hostile. The issue, though, is are we doing things that they're extremely concerned about, maybe even unhappy about, as we ruin our biosphere, as we put weapons in space, as we do things to target them? And unfortunately, we have testimony from people and very senior physicians, for example, at the Atlantic Command Facility in Norfolk, a man who had a top secret SCI clearance with zebra stripes, so he could be there during a thermonuclear war, where because the commander there didn't know what he was dealing with, he was ordering a massive extraterrestrial vehicle that came into our airspace back in 1981 to be forced down. And this thing was so powerful that it went from off the coast of Newfoundland to off the coast in Jacksonville, Florida, in basically the span of one radar sweep, it disappeared off of one radar and was on another one way down off of Jacksonville.
 
 [00:12:53] Art Bell:  
-Exactly. What sort of vehicle was he ordering to take such a?
+Exactly. What sort of vehicle was he ordering to take such a kind of vehicle down?
 
 [00:12:57] Steven M. Greer:  
 Yeah, well, well, but see, the poor man. I mean, this was an admiral. I'll give you the name of him. This was a four-star admiral. He was the commander in chief, Atlantic Command, CINC Atlantic Command.
@@ -193,8 +199,14 @@ Unlaunchable, totally unlaunchable.
 [00:25:37] Steven M. Greer:  
 I mean, in fact, I think they were offline pretty much all day long.
 
-[00:25:40] Art Bell:  
-With regard to the ones at Malmstrom Air Force Base, right? With regard to our ICBMs, was there anything common to the equipment that otherwise could have accounted for that failure? I wouldn't think so. I would think they'd be extremely independent, wouldn't they?
+[00:25:41] Art Bell:  
+With regard-
+
+[00:25:41] Steven M. Greer:  
+I know the ones at Malmstrom Air Force Base were taken offline.
+
+[00:25:43] Art Bell:  
+Right. With regard to our ICBMs, was there anything common to the equipment that otherwise could have accounted for that failure? I wouldn't think so. I would think they'd be extremely independent, wouldn't they?
 
 [00:25:54] Steven M. Greer:  
 That's right. And in fact, they are all independent, and one failing should never affect another one because they have redundancy of systems. And in fact, the Boeing officials who had manufactured these missiles were in the process of investigating it to find out what happened, and the Air Force stopped the investigation. We have a letter from this technician and scientist with Boeing stating that the Air Force interrupted the investigation because they didn't want this looked into any further.
@@ -1857,13 +1869,19 @@ Okay. Now, the way to tell, according to my buddy, and he kind of put it out to 
 Oh come on.
 
 [02:25:28] Caller 2:  
-I know. I said, okay, whatever. And one day I went back to his house, and we were there, and he said, look, there it is, and there was this big, you know, spaceship-like cloud. And I said, okay, whatever, you know, no big deal. But then I watched over the next two hours as this giant spaceship-shaped cloud opened up in the back, and there was a lever in the back, and I swear to you, I loved them.
+I know. I said, okay, whatever. And one day I went back to his house, and we were there, and he said, look, there it is, and there was this big, you know, spaceship-like cloud. And I said, okay, whatever, you know, no big deal. But then I watched over the next two hours as this giant spaceship-shaped cloud-
 
-[02:25:49] Art Bell:  
-A lever
+[02:25:45] Art Bell:  
+Yes.
 
-[02:25:50] Caller 2:  
-On it was like an opening in the back, like a hatch. And I watched over the next three hours as these little circular, you know, disc-like pieces of cloud came out, and it was so slow. And if you weren't paying attention, you'd have never noticed.
+[02:25:45] Caller 2:  
+Opened up in the back, and there was a lever in the back, and I swear to you, Art, I'm-
+
+[02:25:50] Art Bell:  
+A lever on it?
+
+[02:25:51] Caller 2:  
+It was like an opening in the back, like a hatch. And I watched over the next three hours as these little circular, you know, disc-like pieces of cloud came out, and it was so slow. And if you weren't paying attention, you'd have never noticed.
 
 [02:26:04] Art Bell:  
 All right, fine. So three hours you watched this, right?
@@ -2181,7 +2199,7 @@ It's divination, and that's condemned. But being prophet, that's a special gift 
 Well, how do you know there couldn't be egotistical prophets?
 
 [02:41:21] Caller 6:  
-Well, then they're false prophets. True prophets.
+Well, then they're false prophets. True prophets say-
 
 [02:41:23] Art Bell:  
 Edgar Cayce was a false prophet?
@@ -2484,9 +2502,15 @@ Proceed.
 All right.
 
 [02:48:32] Art Bell:  
-Speak. Now you're turning your radio on again, sir. Turn it off, please, or I'll have to leave. All right. All right. Go ahead.
+Speak. Now you're turning your radio on again, sir. Turn it off, please, or I'll have to leave the line.
 
-[02:48:40] Caller 10:  
+[02:48:38] Caller 10:  
+All right. All right.
+
+[02:48:40] Art Bell:  
+All right. Go ahead.
+
+[02:48:41] Caller 10:  
 I'm just wondering about you know the global warming thing you had on like a month ago, just before you went on vacation.
 
 [02:48:48] Art Bell:  

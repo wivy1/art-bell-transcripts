@@ -26,7 +26,13 @@ Hi, Art. How are you doing?
 I'm doing fine. Well, this should really be something. Everybody has been going gaga for some time now, over Dean Kamen's invention, a great, tightly held secret. It seems almost as big a secret as the Manhattan Project was. I mean, this thing is incredible, and yet they had seemingly a campaign going. Maybe Dean Kamen didn't. Someone did, putting IT or Ginger out there, just driving people insane and not telling them what it is. This invention that'll change the world somehow, or they'll build communities around it. Or you know, they've said all kinds of things about this invention, but they haven't said what the invention is. The popular notion on the internet is that this invention is a little scooter, and they've got pictures up all over. But that's not it, is it?
 
 [00:33:47] Robert Steensen:  
-No, well, no, no. I said, so, people. I'm Robert Steensen. I'm a private investigator, investigative reporter for television. I've been on for-
+No, well-
+
+[00:33:48] Art Bell:  
+No, no.
+
+[00:33:49] Robert Steensen:  
+I should tell people I am Robert Steensen. I'm a private investigator, investigative reporter for television. I've been known for-
 
 [00:33:54] Art Bell:  
 Slow down, slow, slow down. This is too fast. You're an investigative reporter. Your name is Robert Steensen. Steensen. How do you say it again?
@@ -143,12 +149,12 @@ You're looking at the videotape.
 Yeah, I'm going to be looking at the videotape. And he drives up on this device, and he goes up to the podium. And then he's at the microphone, and then from there you'll hear what he's saying.
 
 [00:37:53] Art Bell:  
-All right. Okay,
+All right.
 
 [00:37:54] Robert Steensen:  
-I'll cue it up right now.
+Okay, I'll cue it up right now.
 
-[00:37:58] Art Bell:  
+[00:37:55] Art Bell:  
 Here we go. This will be Dean.
 
 [00:38:01] Dean Kamen (recording):  
@@ -1079,7 +1085,7 @@ Yes. As far as I was concerned, I killed it.
 You looked down and-
 
 [01:35:02] Jonathan Reed:  
-Screamed at the same time that it did.
+And I screamed at the same time that it did.
 
 [01:35:04] Art Bell:  
 Was its skull open?
@@ -1553,7 +1559,7 @@ Actually, I didn't.
 You didn't.
 
 [02:05:48] Jonathan Reed:  
-At that point, I opened it up. I brushed it off, and I carried it into the house and put it in my rec room. And I got my video camera out and I videotaped-
+At that point, I opened it up. I brushed it off, and I carried it into the house and put it in my rec room. And I got my video camera out and I videotaped it.
 
 [02:06:00] Art Bell:  
 Just laying there, blood probably on the-
@@ -1724,7 +1730,13 @@ I took some of my photographs and I took some of the videotape, and I basically 
 Meanwhile, the alien's still in the freezer.
 
 [02:21:39] Jonathan Reed:  
-Meanwhile, the alien's in the freezer. All right. I think we need to add in here that there was people who represented themselves as MUFON members were not MUFON members, and never returned to the scene. Never returned my evidence, and basically after recalling and talking to MUFON people, told me that they had never talked to us.
+Meanwhile, the alien's in the freezer.
+
+[02:21:41] Art Bell:  
+All right.
+
+[02:21:41] Jonathan Reed:  
+And I think we need to add in here that there was people who represented themselves as MUFON members were not MUFON members, and never returned to the scene. Never returned my evidence, and basically after recalling and talking to MUFON people, told me that they had never talked to us.
 
 [02:22:02] Art Bell:  
 Well, then who the hell were they?
@@ -1940,10 +1952,10 @@ And it never objected when you closed the freezer on it.
 No, not once.
 
 [02:31:52] Art Bell:  
-What was it? Did it always appear conscious after that point? At any time when you opened the freezer, it-
+What was it? Did it always appear conscious after that point? At any time when you opened the freezer?
 
 [02:31:57] Jonathan Reed:  
-Seemed to actually start to regain some of its strength, and it became much more animated. In fact, wasn't afraid of me after a while, and I still was always a little bit afraid of it.
+It seemed to actually start to regain some of its strength, and it became much more animated. In fact, wasn't afraid of me after a while, and I still was always a little bit afraid of it.
 
 [02:32:13] Robert Raith:  
 Jonathan had told me too. You know, this information, such as the information in the book, is taken from 1,500 pages of documentation and information. Okay, and one of the things is the extraterrestrial was extremely strong. If Freddie indeed did not want to be in the freezer, I don't personally believe. When Jonathan has told me,

@@ -2374,10 +2374,10 @@ No, I'm not.
 I don't want to see you on television.
 
 [02:28:49] Art Bell:  
-I don't really want to be there, but you know, the the I'll tell you the reason that I didn't issue a no to CNN, and the reason was because it was going to be a kind of a crossfire deal between myself and James Randi, and I would really, really, really enjoy that. You know, I mean, be
+I don't really want to be there, but you know, the the I'll tell you the reason that I didn't issue a no to CNN, and the reason was because it was going to be a kind of a crossfire deal between myself and James Randi, and I would really, really, really enjoy that. You know, I mean-
 
 [02:29:09] Caller 14:  
-Good at it.
+You'd be good at it.
 
 [02:29:10] Art Bell:  
 I beg your pardon.
