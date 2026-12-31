@@ -268,7 +268,19 @@ I like to see your cat.
 I'm not bringing my cat to Portland.
 
 [00:11:39] Caller 3:  
-Okay. He needs to bring somebody to talk to him as an author. I'll just have to look at your book.
+Okay.
+
+[00:11:39] Art Bell:  
+Uh-huh.
+
+[00:11:40] Ken Goddard:  
+He needs to bring somebody to talk to him as an author.
+
+[00:11:40] Caller 3:  
+I'll just have to look ... picture.
+
+[00:11:43] Caller 3:  
+I'll just have to look at your book.
 
 [00:11:44] Art Bell:  
 All right, sir. Thank you. I'm not going to take my cat to Portland. I can't. I don't even like taking my cat down the street while we're on the subject.
