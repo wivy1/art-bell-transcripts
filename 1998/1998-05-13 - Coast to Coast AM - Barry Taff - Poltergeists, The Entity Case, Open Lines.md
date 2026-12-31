@@ -1399,6 +1399,9 @@ God.
 [02:04:22] Unknown Speaker 1 (recording):  
 Return to source. There's no room for you here. Leave. There's no room for you here. Leave.
 
+[02:04:41] Unknown Speaker 2 (recording):  
+Give me your life.
+
 [02:04:42] Art Bell:  
 Oh my God!
 
@@ -1412,13 +1415,19 @@ What? No, I didn't hear that part.
 Yeah, that was the last thing he said was "Give me your lives," and we thought what? And it was very hard to discern, but there was a resonance in his voice that was inexplicable. And the first thing you heard was like a howling. That was the first sine wave.
 
 [02:05:05] Art Bell:  
-Listen to me. That didn't even sound human. I mean, not even close. Now,
+Listen to me. That didn't even sound human.
+
+[02:05:08] Barry Taff:  
+No.
+
+[02:05:08] Art Bell:  
+I mean, not even close. Now-
 
 [02:05:09] Barry Taff:  
-People that analyzed the tape, two different firms said that we were basically being fooled. This was a machine we were recording. This was not a human because humans can't make sounds like this. And you know what do you make out of it? I mean that those strange sounds, and I mean you know we were there. I mean it was my microphone.
+People that analyzed the tape, two different firms said that we were basically being fooled. This was a machine we were recording. This was not a human because humans can't make sounds like this. And you know what do you make out of it? I mean that those strange sounds, and I mean you know we were there. I mean it was my microphone. It was my recor-
 
 [02:05:25] Art Bell:  
-Can you do me just rewind it just a little bit and play a little more of it, and then the end again? I want to
+Can you do me- Just rewind it just a little bit and play a little more of it, and then the end again? I want to
 
 [02:05:31] Barry Taff:  
 Okay.
@@ -1427,25 +1436,55 @@ Okay.
 hear where he said that.
 
 [02:05:33] Barry Taff:  
-Okay, let me see if I can just sort of give it a best shot. Rewind a little bit.
+Okay, let me see if I can-
 
-[02:05:38] Unknown Speaker 1 (recording):  
-Look at me. Turn to swords. There's no room for you here. Leave. There's no room for you
+[02:05:35] Art Bell:  
+Just sort of give it a best shot. Rewind a little bit.
 
-[02:06:04] Art Bell:  
-Man, that was a little disconcerting. Really, boy, do I have something you need to hear now? I interviewed Robert W. Morgan recently.
+[02:05:38] Barry Taff:  
+Look at me. All right.
+
+[02:05:50] Unknown Speaker 1 (recording):  
+Return to source. There's no room for you here. Leave. There's no room for you here. Leave.
+
+[02:06:09] Unknown Speaker 2 (recording):  
+Give me your life.
+
+[02:06:11] Unknown Speaker 1 (recording):  
+You cannot have our lives. Leave.
+
+[02:06:14] Art Bell:  
+Oh, man!
+
+[02:06:15] Barry Taff:  
+Okay. Well, that was a little disconcerting, to say the least.
+
+[02:06:16] Art Bell:  
+God, that was really weird. Boy, do I have something you need to hear now! I interviewed Robert W. Morgan recently.
 
 [02:06:24] Barry Taff:  
 Oh, the radio show DJ?
 
 [02:06:26] Art Bell:  
-No. Oh, no, the Bigfoot investigator.
+No.
+
+[02:06:27] Barry Taff:  
+Oh.
+
+[02:06:27] Art Bell:  
+No, the Bigfoot investigator.
 
 [02:06:28] Barry Taff:  
 Oh, okay.
 
 [02:06:29] Art Bell:  
-And he taped a Bigfoot. He's got a tape of a Bigfoot, and now that you played that, I think you should hear this. A lot of science was done on the recording you're about to hear, and it also was confirmed that it definitely was not a human voice. Take a little listening. Listen to this. See if you can make out what's said at the end here. Now listen. That's it. They repeated obviously what seemed to be speech at the very end. There. What'd you think of that?
+And he taped a Bigfoot.
+
+[02:06:32] Barry Taff:  
+Mm-hmm.
+
+[02:06:33] Art Bell:  
+He's got a tape of a Bigfoot, and now that you played that, I think you should hear this. A lot of science was done on the recording you're about to hear, and it also was confirmed that it definitely was not a human voice. Take a little listening. Listen to this. See if you can make out what's said at the end here. Now listen. That's it. They repeated obviously what seemed to be speech at the very end. There. What'd you think of that?
 
 [02:08:11] Barry Taff:  
 Well, pretty intriguing to say the least. It was. I mean, I've never. I think I've heard clips of that elsewhere, but it's. It doesn't sound very human.
@@ -2410,7 +2449,7 @@ No. What they're doing is, she thinks they're geneticists.
 [03:11:07] Art Bell:  
 Whatever they are, whoever they are, I would do something real qu—
 
-[03:11:13] Unknown Speaker 2 (recording):  
+[03:11:13] Unknown Speaker 3 (recording):  
 Call us toll-free at 1-800-618-8255.
 
 [03:11:21] Art Bell:  
@@ -2578,7 +2617,7 @@ Yes.
 [03:15:27] Art Bell:  
 All right, fire away.
 
-[03:15:31] Unknown Speaker 3 (recording):  
+[03:15:31] Unknown Speaker 4 (recording):  
 And now WABC presents the number one overnight radio show in New York City and America. Art Bell.
 
 [03:15:39] Art Bell:  
