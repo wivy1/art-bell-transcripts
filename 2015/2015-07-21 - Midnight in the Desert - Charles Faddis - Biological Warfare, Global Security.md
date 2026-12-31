@@ -257,10 +257,16 @@ I'll get right on that. Thank you very, very much. All the way from Honolulu, an
 Hey, Art, how you doing?
 
 [00:23:53] Art Bell:  
-I'm doing really well. Wells, thank you.
+I'm doing really well.
+
+[00:23:54] Caller 4:  
+Many Roswells.
+
+[00:23:55] Art Bell:  
+Thank you.
 
 [00:23:56] Caller 4:  
-I am familiar with many Republicans within my area, and haven't talked to them.
+I am familiar with many Republicans within my area, and having talked to them-
 
 [00:24:01] Art Bell:  
 You admit that, huh?
@@ -346,8 +352,8 @@ The comet Eridus. The comet Eridus. Earth is on a collision course with the come
 [00:28:28] Leo Ashcraft:  
 Last night on midnight in the desert, while speaking with Graham Hancock about possible past comet strikes on Earth, Art mentioned all the internet chatter about something headed towards us from space with a possible September impact. Both NASA and the Federal Emergency Management Agency have been preparing for a global catastrophe. NASA has launched its hypothetical asteroid impact scenario, while FEMA has begun stockpiling on emergency supplies. Is an asteroid Armageddon just around the corner? In a YouTube video, author Lynn Lyaz shares about a phone call with her friend who was given inside information about a 2.5-mile-wide comet, which is expected to hit the Earth between September 15 through the 28, 2015. She says that almost a year ago, the Foreign Minister of France three times, publicly announced at a White House press conference, a 500-day countdown to climate chaos, which will end on September 24, 2015. She says they know what is coming and they've already told you. Adding that chaos will erupt on this planet in September 2015. You can watch the full video at `artbell.com`. This is Dark Matter News. The conspiracy theories grew wilder as the massive military exercise grew closer. Some said food riots and martial law were coming to the United States. Dissidents would be assassinated. Walmart stores turned into prison camps. Foreign troops brought in to help. Jade Helm began last week, but so far no one has seemed to have seen any of the troops or the out-of-town conspiracy theorists who vowed to watch their every move. Closures of up to six Walmart stores around the country seem to add credence to these theories. Walmart claims that the stores have been closed for plumbing problems. However, several months after the closures, necessary permitting has not been applied for from the local municipalities. The timing of the closures and lack of real disclosure from Walmart hasn't helped the paranoia. Then the governor of Texas added to this paranoia by ordering the state's National Guard to monitor a weeks-long special operations training exercise called Jade Helm 15, involving 1,200 troops in seven states. Some people reportedly buried their guns so government troops couldn't take them away. Others stockpiled ammunition and supplies. A group called Counterjade Helm helped organize quasi-militias to keep track of troop movements. But while the wildest theories, like how the government is building re-education camps for Christians, libertarians, and other enemies of the state, may seem outlandish, the underlying fear is widespread. Some 60% of Americans see the government as a threat to individual liberty, according to a poll conducted by Rasmussen in May. The Army spent months trying to reassure people that the public would experience little disruption to their normal lives, aside from a slight increase in vehicle traffic and the limited use of military aircraft and its associated noise. Efforts to create a realistic exercise by having some troops conduct suspicious activity while dressed as civilians, and a map that labeled Texas and Utah as hostile territory played into the fears of people convinced the government is out to get them. Gary Franchi of the online Next News Network ominously warned his viewers, "This is by far the greatest public conditioning exercise in American history. Martial law may not happen this summer," Franchi intoned. "But some say that when the time comes, troops will be ready and trained to take over your town." For Dark Matter News, I'm Leo Ashcraft.
 
-[00:32:57] Ross Mitchell:  
-Silly love songs? But look around me and I is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
+[00:32:55] Ross Mitchell:  
+Wanna take a ride? From the high desert and the great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:12] Art Bell:  
 That's the way to do it. And Leo Ashcraft, our news guy, and this is really special news you're getting. Thank you. And with regard to Jade Helm fifteen, I've already decided I'm going to just, you know, I'm going to turn myself in and ahead of time, and that way I can become a trustee and slave the rest of you around. That's awful. All right. Coming up now. When do you ever hear a retired CIA? Won't like the term spy, but spy. Charles S. Faddis is a 20-year veteran of the CIA's clandestine service. That's a better word, right? Clandestine. He served throughout the Near East, South Asia, Southern Europe, conducted operations against rogue states, WMD smuggling networks, and the world's most dangerous terrorist organizations. So he can speak about a lot tonight. Took the first CIA team into Iraq in 2002 in advance of the invasion of Iraq. He retired in 2008 as the head of the CIA's WMD terrorism unit. Since his retirement, Faddis has written extensively. He is the author of three works of nonfiction, three novels, and dozens of articles and opinion pieces. He lives near Annapolis, Maryland, and continues to consult for the intelligence community. Prior to joining the CIA, he was a combat arms officer in the U.S. Army and a trial attorney. He's been married for 34 years. Congrats on that, and has four children. When he's not working or writing, he sails, makes wine and beer, travels, and reads extensively. He describes himself politically as a libertarian. Congratulations, me too, with a small L. He believes government has a vital role to play, but that it's too big, too intrusive, and too inefficient. He wants to cut the size of government, trim the size of the budget, and free the American people to pursue their own destinies. God bless you. Welcome to the program, Charles.
@@ -737,7 +743,7 @@ From the beginning of the negotiations, they stated as a precondition that they 
 Well, to carry the weapon that you and I are talking about-that we're probably going to keep building anyway, despite the agreement. Hold tight, right where you are. From the high desert, the great American Southwest. This is Midnight in the Desert, and I'm Art Bell.
 
 [01:20:56] Leo Ashcraft:  
-Doing alright. A little driving on a Saturday night. Come what may. Coming down the day away. For Dark Matter News, I'm Leo Ashcraft. Scientists have proven a robot can show a glimmer of consciousness. In an experiment, NAO robots were programmed to think two of them took dumbing pills to prevent them from speaking, while one had been given a placebo. They all tried to respond to a question about which robots took the pills, with one able to recognize its own voice and reason it could speak. While all of them tried to answer, only one was able to respond aloud by saying, "I don't know." It seemed to take a while to consider the question before standing up and answering. The robot that spoke recognized its own voice and said, "Sorry, I know now. I was able to prove that I was not given a dumbing pill." Its response demonstrates a basic level of self-awareness as well as good manners. The test also shows that the robot could understand a question as well as demonstrate reasoning and recognize its own voice. The last visible feature of a suburban Pittsburgh mall that appeared in George Romero's 1978 zombie classic Dawn of the Dead is being given a new life. A small footbridge from the Monroeville Mall will be removed and taken to the Senator John Heinz History Center in Pittsburgh. Romero has said he chose a mall for much of the film's undead action to serve as social commentary on mindless commercialism. The bridge will be packed up and moved on Wednesday. This is Dark Matter News.
+For Dark Matter News, I'm Leo Ashcraft. Scientists have proven a robot can show a glimmer of consciousness. In an experiment, NAO robots were programmed to think two of them took dumbing pills to prevent them from speaking, while one had been given a placebo. They all tried to respond to a question about which robots took the pills, with one able to recognize its own voice and reason it could speak. While all of them tried to answer, only one was able to respond aloud by saying, "I don't know." It seemed to take a while to consider the question before standing up and answering. The robot that spoke recognized its own voice and said, "Sorry, I know now. I was able to prove that I was not given a dumbing pill." Its response demonstrates a basic level of self-awareness as well as good manners. The test also shows that the robot could understand a question as well as demonstrate reasoning and recognize its own voice. The last visible feature of a suburban Pittsburgh mall that appeared in George Romero's 1978 zombie classic Dawn of the Dead is being given a new life. A small footbridge from the Monroeville Mall will be removed and taken to the Senator John Heinz History Center in Pittsburgh. Romero has said he chose a mall for much of the film's undead action to serve as social commentary on mindless commercialism. The bridge will be packed up and moved on Wednesday. This is Dark Matter News.
 
 [01:22:18] Unknown Speaker 2:  
 One of the hardest things I had to live through was knowing when Jared disappeared. I was part of that circle that he counted on, and I wasn't there for him.
@@ -1142,7 +1148,13 @@ All in Hilo. Hello.
 Yes. Go right ahead.
 
 [02:02:15] Caller 10:  
-Hi, okay. Hi, Charles and Art. We love you. Thanks for coming back. My question. Thank you for being on tonight. My question is kind of going back to the last callers, is where we talk about Pakistan has so many nuclear warheads. Are they signatory to the? I don't know the terms, but the world agreements where our inspectors go in and know where all of their warheads are.
+Hi, okay. Hi, Charles and Art. We love you. Thanks for coming back.
+
+[02:02:19] Art Bell:  
+Right, thank you.
+
+[02:02:20] Caller 10:  
+My question. Thank you for being on tonight. My question is kind of going back to the last callers, is where we talk about Pakistan has so many nuclear warheads. Are they signatory to the? I don't know the terms, but the world agreements where our inspectors go in and know where all of their warheads are.
 
 [02:02:47] Charles Faddis:  
 So the short answer in terms of people knowing where all their warheads are is no, and that's no matter what anybody is a signatory to, unless you're talking about sometimes when the U.S. and the Soviet Union were exchanging, were signing specific agreements, by and large nobody's going to tell you exactly where their nuclear warheads are because that's just a matter of national security. So the short, in regard to Pakistan, no, you're going to have to discover that by clandestine means where they are.
@@ -1163,10 +1175,10 @@ A big storm too. My goodness. He was CIA for many, many years. Now he aspires to
 Hi there.
 
 [02:05:40] Art Bell:  
-Hi. You're not like him.
+Hi. You're not like in the- you're-
 
 [02:05:41] Caller 11:  
-Montreal, Canada.
+Calling you from Montreal, Canada.
 
 [02:05:43] Art Bell:  
 Montreal. Okay.
@@ -1289,7 +1301,7 @@ Frank Baker appears to fit all the criteria for survival of partial spontaneous 
 Larry E. Arnold, in his 1995 book A Blaze, proposed a pseudo-scientific new subatomic particle, which he called pyrotron. Arnold also wrote that the flammability of a human body could be increased by certain circumstances, like increased alcohol in the blood. He also wrote that extreme stress could be the trigger that starts many combustions. This process may use no external oxygen to spread throughout the body. Others attribute these sudden combustions as paranormal phenomenon. For Dark Matter News, I'm Leo Ashcraft.
 
 [02:19:08] Ross Mitchell:  
-We might still have time. We might still get by. Every time I think about it, I want to cry. The bombs are different, and the kids keep coming. No way to be the easy time to be alone. To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD fifty one. That's MITD fifty one.
+To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD fifty one. That's MITD fifty one.
 
 [02:19:19] Art Bell:  
 We'd be glad to have you. No question about it. Ah, the desert and bombs. Keith Rowland is now taking on, by the way, the job of running all the commercials. We had another service that we tried, and they sort of got it wrong. So Keith, who, frankly, doesn't have much to do anyway, is doing it. I'm kidding. The guy is like a one-armed paper hanger. Really, really a busy guy. I've got something called the wormhole. They can, you know, you can fire me if you're a member of the time traveler group. You can fire me a message. Keith has done so. Hey, Art, could you please ask Mr. Faddis about suitcase nukes? That's a curiosity for me too. A, do they really exist? B, are they on the loose out there? That'll do.
@@ -1340,10 +1352,10 @@ All right. Okay.
 No, they're calling me to drink again. But you know, I work in communications, and basically that means whatever you see come out of a politician's mouth that's somewhat formulated, you know we would write.
 
 [02:21:49] Art Bell:  
-And
+Hmm.
 
 [02:21:50] Caller 14 (Romero):  
-There's going to be a few questions that your guest is going to be posed with right off the bat. And I never want to miss an opportunity to hard bomb right away.
+And there's going to be a few questions that your guest is going to be posed with right off the bat. And I never want to miss an opportunity to hardball him right away.
 
 [02:22:00] Art Bell:  
 Okay.
@@ -1379,10 +1391,10 @@ Well, I mean, I believe in the Second Amendment. I don't have any problem with r
 Okay. Cuba.
 
 [02:23:14] Charles Faddis:  
-I don't oppose the idea per se of normalizing relations with Cuba. You know, we have relations with communist China, Russia, all kinds of people. What I oppose is the attempt by this administration to paint the Cuban regime as somehow having changed its stripes. I mean, they haven't changed anything. So if you think it's better to have a diplomatic presence there, fine, say so. Don't try to paint it as something that
+I don't oppose the idea per se of normalizing relations with Cuba. You know, we have relations with communist China, Russia, all kinds of people. What I oppose is the attempt by this administration to paint the Cuban regime as somehow having changed its stripes. I mean, they haven't changed anything. So if you think it's better to have a diplomatic presence there, fine, say so. Don't try to paint it as something that it's not.
 
-[02:23:42] Art Bell:  
-It's not. Okay, Scott, Skype, you're on the air. It's midnight, and Charles is right here. Hi.
+[02:23:43] Art Bell:  
+Okay, Scott, Skype, you're on the air. It's midnight, and Charles is right here. Hi.
 
 [02:23:50] Caller 15 (Scott):  
 Oh, it's so great to hear you again, Art.
