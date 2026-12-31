@@ -254,10 +254,10 @@ All right. Would you explain to us? We are about to hear two Hopi elders, and we
 Basically, Art, there's already been a lot of controversy about these elders stepping out and speaking like this to the world, and they have had some threats made against them already. And so we are taking precautions to make sure that they're basically safe. I hope that people can understand this. And I also hope that people can understand that these people are not professional speakers or lecturers. So we're going to do the best we can to make this run smooth as soon as we get the phone lines hooked up again.
 
 [00:19:31] Art Bell:  
-All right, I think we are hooked up. I believe we are hooked up. At any rate, that is the explanation. There have been threats, and so we are going to call.
+All right, I think we are hooked up. I believe we are hooked up. At any rate, that is the explanation. There have been threats, and so we are going to call these people-
 
 [00:19:41] Robert Ghost Wolf:  
-People. It's very dangerous for something like this to happen, and also this is, you know, it's quite unusual for elders to be willing to come out and speak like this. The thing is that we've hit a point in our progression through these changes where it's important to get the news out. It's important for the children of the world. It's important for all of us to hear what they have been trying to say now for many, many years.
+It's very dangerous for something like this to happen, and also this is, you know, it's quite unusual for elders to be willing to come out and speak like this. The thing is that we've hit a point in our progression through these changes where it's important to get the news out. It's important for the children of the world. It's important for all of us to hear what they have been trying to say now for many, many years.
 
 [00:20:09] Art Bell:  
 All right, let's see if we can get the hookup going here. And I believe we're going to Phoenix, Arizona. And let's see if we have Grandfather Two on the line with us. Hello.
@@ -635,10 +635,10 @@ In the cities itself, what's going on? What you mentioned, yes, these are part o
 [Speaking Hopi]
 
 [01:30:55] Grandfather 2:  
-Even the children will go against their own parents. These are the things that has been taught that you know they're all going to start turning against their own parents, and that's what's happening. That's what you're seeing out there.
+Even the children will go against their own parents. These are the things that has been taught that you know they're all going to start turning against their own parents, and that's what's happening. That's what you're seeing out there happening.
 
 [01:31:13] Art Bell:  
-Happening, Grandfather. Yes, we are. Grandfather talked about corruption. Is it reasonable to ask this? Could this be happening to us also, because we have reached a fantastic level of technology and have changed from spiritual to materialistic human beings, where our technological knowledge exceeds our spiritual wisdom? Can you translate that?
+Grandfa- Yes, we are. Grandfather talked about corruption. Is it reasonable to ask this? Could this be happening to us also, because we have reached a fantastic level of technology and have changed from spiritual to materialistic human beings, where our technological knowledge exceeds our spiritual wisdom? Can you translate that?
 
 [01:31:51] Grandfather 1:  
 [Speaking Hopi]
@@ -1199,22 +1199,25 @@ Okay, because there's someone up here. I think you've got to talk to, pertain to
 I don't understand the position.
 
 [02:44:18] Caller 7 (Pat):  
-The position. He probably had a role, or what did he do? Was he a shaman, or just a craftsman, a farmer? It's very important to the.
+The position. He probably had a role, or what did he do? Was he a shaman, or just a craftsman, a farmer?
+
+[02:44:31] Robert Ghost Wolf:  
+Like most Hopis, he's a farmer.
+
+[02:44:31] Caller 7 (Pat):  
+It's very important to the-
 
 [02:44:33] Robert Ghost Wolf:  
-Like most,
+Like most Hopis-
 
 [02:44:34] Caller 7 (Pat):  
-Okay,
+To, uh- Oh, yeah.
 
 [02:44:35] Art Bell:  
-Sir, pause and get your answer, okay?
-
-[02:44:37] Robert Ghost Wolf:  
-Okay,
+Okay, sir. Sir, pause and get your answer, okay?
 
 [02:44:37] Caller 7 (Pat):  
-I'm sorry.
+Okay, I'm sorry.
 
 [02:44:38] Robert Ghost Wolf:  
 Most Hopis, he's a farmer.

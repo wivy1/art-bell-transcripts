@@ -572,16 +572,22 @@ Jim, you know you siphoned off 63 reports, and we got nothing from you.
 Richard, earlier in the day when I spoke to you, Richard, we spoke for some time, and you are contending that the ten o'clock footage is flares.
 
 [00:49:09] Caller 1 (Richard Motzer):  
-Yes, all is that.
+Yes, all-
 
 [00:49:09] Art Bell:  
-No, bear with me. I will flares, right?
+Is that- No, bear with me.
+
+[00:49:11] Caller 1 (Richard Motzer):  
+I will.
+
+[00:49:12] Art Bell:  
+Flares, right?
 
 [00:49:12] Caller 1 (Richard Motzer):  
 Yes, that's correct.
 
-[00:49:14] Art Bell:  
-Okay. I said, well, okay. Ah, where did the flares come from? Your response was the Arizona National Guard, correct?
+[00:49:13] Art Bell:  
+Am I correct? Okay. I said, well, okay. Ah, where did the flares come from? Your response was the Arizona National Guard, correct?
 
 [00:49:24] Caller 1 (Richard Motzer):  
 The Air National Guard put out a an AP press release-
@@ -724,11 +730,11 @@ In fact, when Captain Bienz called here today, she was very unhappy about the fa
 [00:55:34] Caller 1 (Richard Motzer):  
 Yes, some three weeks ago they reiterated on a local newscast that the Army National Guard did say it was flares. I have that tape.
 
-[00:55:44] Art Bell:  
-Okay, Richard, have you talked to Captain?
+[00:55:41] Art Bell:  
+Okay, Richard, have you talked to Captain Bienz?
 
 [00:55:44] Caller 1 (Richard Motzer):  
-No, I'm going to do that or have somebody do it. I have to delegate some responsibility.
+No, I'm going to do that or have somebody do it. I have to delegate some responsibility because-
 
 [00:55:49] Art Bell:  
 Okay, I've got to tell you honestly, Richard, that I have watched news coverage of events, and about half, or even better than half the time, it's totally inaccurate.
@@ -785,10 +791,10 @@ Okay, and I guess that answers Richard's question. Now let me bring Richard Hoag
 Wait a minute, I need to my reply back to Mister Hoagland.
 
 [00:58:54] Art Bell:  
-I see. All right, you take issue with that?
+I see. All right, you take issue with that, then?
 
-[00:58:56] Caller 1 (Richard Motzer):  
-Then we have a cell phone record from the gentleman who got a call from his buddy, who is the one that's only is the only one who filmed the actual V formation flight at Fifty Sixth Street and Carefree Highway. The timestamp on that call is 8:28. So that's a neat trick. That it is not over Phoenix at 8:22. It since it was all at the north part of the town, how it can be in Phoenix earlier than it was at Carefree? That's an interesting thing. We have a because it's a cell phone, we have a timestamp on that.
+[00:58:57] Caller 1 (Richard Motzer):  
+We have a cell phone record from the gentleman who got a call from his buddy, who is the one that's only is the only one who filmed the actual V formation flight at Fifty Sixth Street and Carefree Highway. The timestamp on that call is 8:28. So that's a neat trick. That it is not over Phoenix at 8:22. It since it was all at the north part of the town, how it can be in Phoenix earlier than it was at Carefree? That's an interesting thing. We have a because it's a cell phone, we have a timestamp on that.
 
 [00:59:30] Art Bell:  
 Oh, you two disagree with that? All right. Let me ask you both the following question, and I think it's a good one. The contention, whether it's earlier or later during this whole period of the sightings, 106 minutes in total. The contentious issue seems to be what can be seen from where. Am I correct?

@@ -447,7 +447,19 @@ That's right.
 Okay.
 
 [00:43:44] Steven Jacobson:  
-That deepens the state. Any repeating pattern is going to do that. Smoke. Any camera movement, any repeating pattern movement is going to do it, visual or audio. You notice in news broadcasting there are a number of techniques being used that are that add to the this hypnotic induction. You have with the newscaster, and in many newscasts, you have the repeating musical phrase that leads into the newscast itself. Right, repeating pattern. You have repeating graphics very often.
+That deepens the state. Any repeating pattern is going to do that. Smoke. Any camera movement, any repeating pattern movement is going to do it, visual or audio. You notice in news broadcasting there are a number of techniques being used that are that add to the this hypnotic induction. You have with the newscaster, and in many newscasts, you have the repeating musical phrase that leads into the newscast itself.
+
+[00:44:19] Art Bell:  
+Right.
+
+[00:44:20] Steven Jacobson:  
+Repeating pattern. You have-
+
+[00:44:21] Art Bell:  
+Right.
+
+[00:44:21] Steven Jacobson:  
+Repeating graphics very often.
 
 [00:44:22] Art Bell:  
 Right.
@@ -801,7 +813,13 @@ And our constitution.
 Well, wait a minute now. They are not the only things that represent wealth. Things represent wealth. If you go out and exchange that money you're talking about and get a car, then you have made a meaningful exchange.
 
 [01:13:57] Steven Jacobson:  
-Sure, but your medium of exchange that you're using, you're exchanging wealth for wealth. Now, for thousands of years, gold and silver was used as the medium of exchange. Yes, standard.
+Sure, but your medium of exchange that you're using, you're exchanging wealth for wealth. Now, for thousands of years, gold and silver was used as the medium of exchange.
+
+[01:14:08] Art Bell:  
+Yes.
+
+[01:14:08] Steven Jacobson:  
+Standard.
 
 [01:14:08] Art Bell:  
 I'm aware of.
@@ -1340,7 +1358,13 @@ I want to share something interesting with you. Back in '93, I stopped watching 
 Yes.
 
 [01:56:45] Caller 7 (Larry):  
-It changed my life because I started focusing, started reading books, I started getting into my spiritual life and consciousness and things like Robert Ghost Wolf talks about, and others. And it's it. And I guess what I would say is that since I stopped watching TV, that when I get together, meet with people my own age group, economic group, that what I find is that they're so caught up into the materialism, and they don't understand why my life is simplified, and I find it more and more difficult to relate to people. And when I do occasionally, like at the fitness club, I'll watch a commercial or a news break, whatever, I can't believe how fast it is and how confusing it is and how unsettling this to my very being. And I
+It changed my life because I started focusing, started reading books, I started getting into my spiritual life and consciousness and things like Robert Ghost Wolf talks about, and others.
+
+[01:56:54] Steven Jacobson:  
+Mm-hmm.
+
+[01:56:55] Caller 7 (Larry):  
+And it's it. And I guess what I would say is that since I stopped watching TV, that when I get together, meet with people my own age group, economic group, that what I find is that they're so caught up into the materialism, and they don't understand why my life is simplified, and I find it more and more difficult to relate to people. And when I do occasionally, like at the fitness club, I'll watch a commercial or a news break, whatever, I can't believe how fast it is and how confusing it is and how unsettling this to my very being. And I
 
 [01:57:26] Art Bell:  
 Caller, you've made the best call of the night, but we're out of time, Steven. We are utterly out of time, and we need, we really, really, really need a lot more time for your point to be driven home. But I'm beginning to get it here toward the end of the program.

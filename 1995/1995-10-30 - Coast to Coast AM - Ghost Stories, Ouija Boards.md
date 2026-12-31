@@ -615,9 +615,12 @@ And we were sitting there smoking cigarettes and talking back and forth.
 Doing guy stuff.
 
 [00:48:40] Caller 5:  
-Yeah. And I was sitting there, and I, watching my smoke from my cigarette go up, and all of a sudden I see a face kind of appear into it. You know the smoke going up into the air,
+Yeah. And I was sitting there, and I, watching my smoke from my cigarette go up, and all of a sudden I seen a face kind of appear into it. You know, the smoke going up into the air?
 
-[00:48:54] Caller 5:  
+[00:48:55] Art Bell:  
+Mm-hmm.
+
+[00:48:55] Caller 5:  
 And I ask my friend, you know, "You see it?" And he's like, "Yeah," and it smiled kind of, and then-
 
 [00:49:04] Art Bell:  

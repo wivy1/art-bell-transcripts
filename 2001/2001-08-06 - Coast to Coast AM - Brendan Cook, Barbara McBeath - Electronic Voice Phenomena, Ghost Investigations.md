@@ -941,10 +941,10 @@ And that's what I hear.
 Who was this? Somebody who had passed away?
 
 [01:03:48] Brendan Cook:  
-Well, actually, nobody has been reported who had passed away in this house. This lady had just contacted me one day and had, I mean, she was frantic when she had contacted me, saying, "I think my house is haunted." You know, how soon can you guys be here? I had tried getting some other ghost groups here, and no one would respond to her or get back with her. So she got a hold of us, and we came out that night. So,
+Well, actually, nobody has been reported who had passed away in this house. This lady had just contacted me one day and had, I mean, she was frantic when she had contacted me, saying, "I think my house is haunted." You know, how soon can you guys be here? I had tried getting some other ghost groups here, and no one would respond to her or get back with her. So she got a hold of us, and we came out that night.
 
 [01:04:12] Art Bell:  
-Was all haunting?
+So, was a haunting?
 
 [01:04:14] Barbara McBeath:  
 Yes, there had been activity in the house. They could hear doors shutting and steps going upstairs.
@@ -2411,7 +2411,22 @@ And?
 Well, I don't believe any of these, you know, have any of the reverse speech yet, but we do have some that do.
 
 [02:17:39] Art Bell:  
-All right, young lady. Very helpful. Thank you. I think you're right. Take care. She's got a very good ear. Yes, she does. She was dead right. East of the Rockies, you're on the air with the GIS folks.
+All right, young lady. Very helpful. Thank you. I think you're right.
+
+[02:17:41] Caller 9 (Karen):  
+Thank-
+
+[02:17:42] Art Bell:  
+Take care. She's got a very good ear.
+
+[02:17:44] Barbara McBeath:  
+Mm-hmm.
+
+[02:17:45] Brendan Cook:  
+Yes, she does.
+
+[02:17:45] Art Bell:  
+She was dead right. East of the Rockies, you're on the air with the GIS folks.
 
 [02:17:51] Caller 10:  
 Good morning, Art.

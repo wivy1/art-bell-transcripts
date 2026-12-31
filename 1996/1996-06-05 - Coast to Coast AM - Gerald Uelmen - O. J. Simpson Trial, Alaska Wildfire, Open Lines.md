@@ -623,7 +623,19 @@ Excuse me. How do you come to that conclusion? What What basis do you have for s
 Let's face it. the president. Well, the buck does stop with the president. I don't care if his wife was in charge of those firings. She was in the White House, and if she was doing it, anything done in the White House officially is under the president's control.
 
 [01:24:37] Art Bell:  
-They're not going to nail this president for those firings. You're talking about you talk. Wait a minute. You talk about the travel office firings?
+They're not going to nail this president for those firings. You're talking about-
+
+[01:24:41] Caller 7:  
+But...
+
+[01:24:41] Art Bell:  
+You talk-
+
+[01:24:41] Caller 7:  
+Yeah.
+
+[01:24:42] Art Bell:  
+Wait a minute. You talk about the travel office firings?
 
 [01:24:44] Caller 7:  
 Yeah.
@@ -981,10 +993,16 @@ I'm, you know something. This is what I don't like. You conservatives in the 198
 Truth is, he built up our military force to the point that the other side gave up.
 
 [01:40:06] Caller 13 (Charlie Liberal):  
-That's a bunch of baloney. The other side is, the other side was going to be, was going to go out probably. Maybe he quickened it by maybe two or three years at most, and that's according to military experts who commented on that situation, and he's gotten credit for that that he doesn't deserve. But
+That's a bunch of baloney. The other side is, the other side was going to be, was going to go out probably. Maybe he quickened it by maybe two or three years at most, and that's according to military experts who commented on that situation, and he's gotten credit for that that he doesn't deserve. But what he did-
 
 [01:40:22] Art Bell:  
-Had we can had we continued to go in the other direction? Wait a minute now. Had we continued to go in the other direction? Had the Carter plan for disassembly of the CIA and military continued? Well, then I'm sure the other side, instead of deciding to crumble, would have decided to fight.
+Had we con- had we continued to go in the other direction-
+
+[01:40:25] Caller 13 (Charlie Liberal):  
+But we c-
+
+[01:40:26] Art Bell:  
+Wait a minute now. Had we continued to go in the other direction? Had the Carter plan for disassembly of the CIA and military continued? Well, then I'm sure the other side, instead of deciding to crumble, would have decided to fight.
 
 [01:40:40] Caller 13 (Charlie Liberal):  
 They did not decide to crumble. They were.

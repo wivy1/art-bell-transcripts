@@ -1396,7 +1396,13 @@ Yeah, there's no need to review. Just start off where you left off.
 And one other question about Paul Smith's. I know it's coming out very shortly. I really look forward to the dowsing course. I bought that when I bought your course through your website.
 
 [02:13:14] Art Bell:  
-Dowsing. All right, we were talking about dowsing last night. That's an interesting question, Ed. Dowsers are real. They really do find water. How are they doing that, Ed? Is it have any relationship to?
+Dowsing. All right, we were talking about dowsing last night. That's an interesting question, Ed. Dowsers are real. They really do find water. How are they doing that, Ed? Is it- have any relationship-
+
+[02:13:27] Edward A. Dames:  
+Yeah.
+
+[02:13:27] Art Bell:  
+To what you-
 
 [02:13:28] Edward A. Dames:  
 It does have a relationship in your unconscious. What we call the unconscious part of mind, the thing that you have access to when you sleep and the moments of revelation, is directly hooked up to your autonomic nervous system, and it bypasses. It does a complete end run around the thinking mind. In fact, in remote viewing, you're taught one of the first things you're taught is not to think. You are not allowed to think because that mucks up the purity of the information. We have ways of teaching that that are quite easy to teach, believe it or not. But that's what dowsers are doing. They're allowing their unconscious to talk to their body without any thinking whatsoever, and unconscious has access to all information. It's that simple,

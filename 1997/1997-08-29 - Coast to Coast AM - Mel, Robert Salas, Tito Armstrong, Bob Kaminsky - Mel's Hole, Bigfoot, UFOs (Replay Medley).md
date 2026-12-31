@@ -1616,7 +1616,13 @@ Well, if I were you, I'd turn it on.
 I hope these folks are listening to Art Bell because everybody listens to Art Bell.
 
 [01:03:00] Art Bell:  
-Well, maybe if you're making a bad calculation because if they're not listening, you're going to be shot down.
+Well, maybe if you're making-
+
+[01:03:02] Caller 12 (Jimmy Joe):  
+Airspeed. I gotta get some airs-
+
+[01:03:04] Art Bell:  
+You're making a bad calculation because if they're not listening, you're going to be shot down.
 
 [01:03:09] Caller 12 (Jimmy Joe):  
 I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know, just oh, don't cut from me now because if he cuts that close, stay off. Stay off. He is a vortex from his engine, a Pratt and Whitney engine. We're going to just like twin tornadoes. If he gets too close, stay off, boy. Hold on there. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't going to get me. I'm bent damn Victor. Ain't going to get me there. They didn't get me over there. They're not going to get me over here now. Looks like some kind of rail gun coming out of that elevator. That flat area over there, the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing some. They're shooting at me now. Oh god, no, baby, I'm going in. I think I'm going in.

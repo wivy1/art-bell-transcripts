@@ -1835,10 +1835,10 @@ Well, I've been the- I've been the
 I remember stories-
 
 [02:52:17] Whitley Strieber:  
-Brunt of a lot of persecution, and because I'm still standing, it's always possible that someone will, of course, decide that I shouldn't be standing. Yeah, I mean, I remember
+Brunt of a lot of persecution, and because I'm still standing, it's always possible that someone will, of course, decide that I shouldn't be standing anymore.
 
-[02:52:28] Art Bell:  
-Stories about gas cans full of gas near.
+[02:52:26] Art Bell:  
+Yeah, I mean, I remember stories about gas cans full of gas near-
 
 [02:52:32] Whitley Strieber:  
 It was pretty intense when they drove us out of the cabin. We were attacked financially by Chemical Bank by their trying to get us to sign papers agreeing to pay more on a loan than we owed them, and then suing us when we wouldn't do that. And in the meantime, we money was withheld from us, and we had people putting cans of gasoline in the basement of the house. The police would not investigate, and finally, when the courts fantastically sided with the bank, even though I could show canceled checks to the effect that I had paid the loan on time, I left because I was scared to stay. It was too much for me. I felt that I was driven out of that house by an intentional, orchestrated act of persecution. And I'm, you know, I'm just one guy. I'm not going to fight that. I left.

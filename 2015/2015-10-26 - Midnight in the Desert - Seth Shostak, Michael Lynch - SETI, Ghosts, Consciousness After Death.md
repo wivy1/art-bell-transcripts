@@ -1385,7 +1385,25 @@ Well, you haven't told me yet what happened. Things that are so beyond coinciden
 Well, for example, I would mention something, and it would manifest itself in some totally unrelated way shortly thereafter. For example, I'd mention something to my wife, and it would happen. I would do something, and something would happen that's related, but no, no way they're connected. If that makes sense. But the second thing, the disturbing thing, is a couple of days ago, I went into our house. I was working in the backyard, and I couldn't find my wife. And I said, "That's strange. Where did she go?" And I went back in the kitchen, and she was sitting there. And I said, "Oh, where were you?" She says, "Well, I've been sitting here all the time." And I thought, well, that's odd. The next morning, I woke up, and for a brief second, I saw an entity standing beside me, and a brief fraction of a second later, was I. It was as if I reawoke. The fabric and the background changed, and that entity was gone.
 
 [01:48:47] Art Bell:  
-All right. Well, this is very weird. Yes, very weird indeed. All right. Well, thank you for the call and the story. Doctor, I had a recent experience. It was I don't know weeks before I actually began doing this program in July. That I'll describe to you briefly, and you can make of it what you will. I was working, and this is why he mentioned what he mentioned. I was working late at night on my computer, and I was doing research for this show coming up. You know, I knew I was about to be on the air in July, so sitting at my computer for hours, late at night after my family had long gone to bed, hours and hours in front of that computer, looking up stories and things, and all of a sudden, on my right, I saw what was a human figure shape, Doctor. And it started. It startled me really badly. It scared me, and I it blinked away, and I looked behind me. Why I don't know, but there it was behind me. At this point, I'm terrified. I mean, really terrified. I swung back to the left, and oh my God, it's right there to the left of me, and then gone, and it really didn't have, you know, appendages to it. But it was a human form: head, torso, something where the legs should be. I don't know what this thing was. I call it a shadow person. I guess we can call it whatever you want to call it. What is a shadow person anyway?
+All right.
+
+[01:48:47] Caller 1:  
+And-
+
+[01:48:48] Art Bell:  
+Well, this is-
+
+[01:48:48] Caller 1:  
+Very weird.
+
+[01:48:49] Art Bell:  
+Yes.
+
+[01:48:49] Caller 1:  
+But-
+
+[01:48:49] Art Bell:  
+Very weird indeed. All right. Well, thank you for the call and the story. Doctor, I had a recent experience. It was I don't know weeks before I actually began doing this program in July. That I'll describe to you briefly, and you can make of it what you will. I was working, and this is why he mentioned what he mentioned. I was working late at night on my computer, and I was doing research for this show coming up. You know, I knew I was about to be on the air in July, so sitting at my computer for hours, late at night after my family had long gone to bed, hours and hours in front of that computer, looking up stories and things, and all of a sudden, on my right, I saw what was a human figure shape, Doctor. And it started. It startled me really badly. It scared me, and I it blinked away, and I looked behind me. Why I don't know, but there it was behind me. At this point, I'm terrified. I mean, really terrified. I swung back to the left, and oh my God, it's right there to the left of me, and then gone, and it really didn't have, you know, appendages to it. But it was a human form: head, torso, something where the legs should be. I don't know what this thing was. I call it a shadow person. I guess we can call it whatever you want to call it. What is a shadow person anyway?
 
 [01:50:34] Michael Lynch:  
 Basically, a shadow person is what something that's absorbing light energy, and that's why they look like a shadow. They're darker. They're absorbing light, and they're not reflecting light.

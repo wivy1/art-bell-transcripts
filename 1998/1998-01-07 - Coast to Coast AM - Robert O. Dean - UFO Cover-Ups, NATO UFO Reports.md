@@ -1927,13 +1927,25 @@ They could shut me in a minute if they wanted to, Art.
 No question about it.
 
 [01:38:13] Robert O. Dean:  
-I mean, I could have an accident. I could heart attack, coronary.
+I mean, I could have an accident. I could have a-
+
+[01:38:15] Art Bell:  
+Heart attack.
+
+[01:38:16] Robert O. Dean:  
+Coronary.
 
 [01:38:17] Art Bell:  
-Yeah, you know, these things can be arranged.
+Yeah. Yep, yep.
 
-[01:38:19] Robert O. Dean:  
-I know. So I've concluded that apparently someone somewhere wants me to do what I'm doing. Now, there's a scientist in Connecticut that you probably have talked to, and I think you probably have interviewed, and that's Michael Wolf. Wolf. Wolf tells me that his connections tell him that they do know exactly what I'm doing, and they are supporting what I'm trying to do.
+[01:38:18] Robert O. Dean:  
+You know, these things can be arranged.
+
+[01:38:19] Art Bell:  
+I know.
+
+[01:38:20] Robert O. Dean:  
+So I've concluded that apparently someone somewhere wants me to do what I'm doing. Now, there's a scientist in Connecticut that you probably have talked to, and I think you probably have interviewed, and that's Michael Wolf. Wolf. Wolf tells me that his connections tell him that they do know exactly what I'm doing, and they are supporting what I'm trying to do.
 
 [01:38:45] Art Bell:  
 I'm not exactly surprised by that. I'm really not, and that that's the only logical answer. Otherwise, we would be talking about Robert O. Dean. You know, who unfortunately had a heart attack, deceased. Yeah, that's right. So that's exactly. Just the late Robert O. Dean. That's right. All right, first-time caller line. You're on the air with the current Robert O. Dean.

@@ -142,8 +142,8 @@ Pretty good, Eric.
 [00:22:09] Caller 4 (Eric):  
 Yeah, I have a event that happened to me about two years ago with missing time. And well, how it goes is that I'm a graveyard security guard, and at about one o'clock in the morning, I finished my book, so I go to my car to look for a new one. I switch on the dome light, and then all of a sudden, and all of a sudden, the light goes out. So I figured, okay, you know, the bulb just went out. Then I go back to my shack, and everything electrical is dead. And then I figured, okay, the fuse blown. No, and there's nothing I can do about it. So I'm sitting there reading, just reading my book, and then about an hour later, my supervisor comes up and says, "Where you been?" I'm like, "I've been here." He's like, "Bull. I've been trying to get hold of you over the Nextel for an hour."
 
-[00:23:09] Art Bell:  
-So you had one full hour disappear, huh?
+[00:23:07] Art Bell:  
+Hmm. So you had a- you had one full hour disappear, huh?
 
 [00:23:13] Caller 4 (Eric):  
 Yeah, I mean, I was just in my car, and then all of a sudden, everything went dead.

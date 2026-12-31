@@ -1861,16 +1861,16 @@ In the long term, yeah.
 But you would get a record.
 
 [01:49:21] Caller 21:  
-Yeah,
+Yeah.
 
 [01:49:21] Art Bell:  
-They know who
+There is no-
 
 [01:49:22] Caller 21:  
-You were. You wouldn't be saved.
+They know who you were. You wouldn't be safe, so-
 
 [01:49:24] Art Bell:  
-So. All right. Well, extremely interesting and somewhat pathetic.
+All right. Well, extremely interesting and somewhat pathetic.
 
 [01:49:28] Caller 21:  
 Yeah, it's too bad that one guy couldn't share what all he had done last Friday. I'm sure he's got a lot of stories to tell too.

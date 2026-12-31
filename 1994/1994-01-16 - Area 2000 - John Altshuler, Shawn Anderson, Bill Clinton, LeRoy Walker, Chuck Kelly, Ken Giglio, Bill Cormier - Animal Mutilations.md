@@ -883,7 +883,7 @@ All right, thank you. The first question I like. Was there anything in the hypno
 [01:20:51] John Altshuler:  
 Not really. I let the. Well, I will just tell you very briefly that that I've I've had really three episodes that have been fairly widely set apart in terms of time over the last four years. And I needn't really tell you who the hypnotherapists were, but I know that you recognize the names if I were to say them.
 
-Nonetheless, I will tell you that the experiences for me were not pleasant. They were, I would say, to put it mildly, traumatic enough for me that I swear I'd never do it again. I don't really recall. In fact, I recall everything that happened during the sessions, but not any outside information. will answer the second question by not it.
+Nonetheless, I will tell you that the experiences for me were not pleasant. They were, I would say, to put it mildly, traumatic enough for me that I swear I'd never do it again. I don't really recall. In fact, I recall everything that happened during the sessions, but not any outside information. I will answer the second question by not it.
 
 [01:21:54] Art Bell:  
 That's quite all right. We'll leave them intrigued. Line two. Good evening. You're on the air with Dr. Altshuler.
