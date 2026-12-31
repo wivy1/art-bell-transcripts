@@ -567,7 +567,7 @@ All over space.
 That's right, and so you don't imagine that a violation of Einstein's theory about not being able to exceed the speed of light- You rather imagine that some time in our distant future, or somebody else's present, it's already been achieved.
 
 [00:40:38] Gordon Cooper:  
-Well, even Einstein was modifying all his formulas when he was using time. When he went back, started using time as a variable rather than a constant. And so before he died, he was opening up his theories to greater and greater speeds.
+Well, even Einstein was modifying all his formulas when he was using time. When he went back and started using time as a variable rather than a constant. And so before he died, he was opening up his theories to greater and greater speeds.
 
 [00:40:57] Art Bell:  
 That's right, he was. All right, Gordon, hold on. We're at the top of the hour. You okay to go ahead?
