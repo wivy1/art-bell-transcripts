@@ -283,10 +283,16 @@ Okay.
 In every way. Okay. You can see the same. You can note and you see the same exact thing in the Apollo footage. First, you have Apollo 11, which is they're just shot against a black background. There's no mountains. There's nothing. Then Apollo 12, they conveniently point the camera at the sun in the first few seconds that they land on the moon, destroying the camera so we have no footage. Apollo 13, again, it goes awry and we have no footage from that because they never landed. Apollo 14. Now the production values have drastically improved in the two years between 11 and 14. 15, again, a huge leap in production values. 16, again, and 17 is just spectacular. I mean, the production values in 17 are just amazing. Each mission, the mountains are getting more complicated. Everything is getting more complicated because the crew is learning how to do things. They're learning how to work together, how to make the thing work and function better. And as far as
 
 [00:38:27] Art Bell:  
-And by crew, you mean the crew on the ground faking all this, right?
+And by crew, you mean the crew on the ground faking all this,
+
+[00:38:30] Jay Weidner:  
+Yeah.
+
+[00:38:30] Art Bell:  
+Right?
 
 [00:38:31] Jay Weidner:  
-Yeah, yeah, they're learning how to do it, and you can see each crew gets better.
+Yeah, yeah, they're learning how to do it, and you can see each production gets better.
 
 [00:38:34] Stanton Friedman:  
 How about the crew that sends the signals back?
@@ -294,11 +300,17 @@ How about the crew that sends the signals back?
 [00:38:37] Jay Weidner:  
 Well, I'm not talking about that. I'm talking about backgrounds.
 
-[00:38:40] Stanton Friedman:  
-If you transmit from the moon-
+[00:38:38] Stanton Friedman:  
+If you're transmitting from the moon-
+
+[00:38:40] Art Bell:  
+Hold on,
+
+[00:38:41] Jay Weidner:  
+I'm talking about-
 
 [00:38:41] Art Bell:  
-Hold on, let Stanton speak. Go ahead, Stan.
+Let Stanton speak. Go ahead, Stan.
 
 [00:38:54] Jay Weidner:  
 Sorry.
@@ -759,7 +771,13 @@ Okay, so that's not agreement. You think that's exactly what he did? You believe
 Yeah, I listened to your interviews all those years ago.
 
 [01:25:38] Art Bell:  
-Okay, all right. Well, Philip was pretty convincing. Stanton, what do you have to say about him?
+Yeah, okay, all right. Well, Philip-
+
+[01:25:40] Jay Weidner:  
+Okay.
+
+[01:25:41] Art Bell:  
+Philip was pretty convincing. Stanton, what do you have to say about him?
 
 [01:25:46] Stanton Friedman:  
 Well, I did meet him more than once, but I checked on him, and let me tell you some of the things I found. For one thing, he claimed in the book, The Day After Roswell, that he had been a member of the National Security Council under Eisenhower.
@@ -798,7 +816,19 @@ You know, if there's one thing they had was airplanes. Why would they put stuff 
 Right. I'm just trying to make a distinction between what you have proven are lies and what you speculate just couldn't be. But if you can prove one lie or two lies, then you can call it all into question. That I agree with.
 
 [01:30:02] Stanton Friedman:  
-I we did a radio program, you know about radio programs. I'm here, he's there, and the host is someplace else.
+I- we did a radio program, you know about radio programs. I'm here,
+
+[01:30:07] Art Bell:  
+A little.
+
+[01:30:07] Stanton Friedman:  
+He's there, and
+
+[01:30:08] Art Bell:  
+A little.
+
+[01:30:08] Stanton Friedman:  
+The host is someplace else.
 
 [01:30:09] Art Bell:  
 Yes, yes.
@@ -1122,10 +1152,28 @@ Well, they are true. There's stuff all over the moon, and anybody who sits and e
 Stanton, are you ready to agree with that?
 
 [01:55:46] Stanton Friedman:  
-Well, I'm ready to say that the lunar orbiters, the recent ones, have shown footprints on the moon, implying that we had been there and somebody had been there. Somebody with shoes and so forth.
+Well, I'm ready to say that the lunar orbiters, the recent ones, have shown footprints on the moon, implying that we had been there and somebody had been there.
 
-[01:55:58] Jay Weidner:  
-Well, yeah. Okay, I totally agree that people we went to the moon, so I'm not going to argue that point.
+[01:55:56] Art Bell:  
+Somebody with shoes.
+
+[01:55:56] Stanton Friedman:  
+And tracks and so forth.
+
+[01:55:58] Art Bell:  
+Mm-hmm.
+
+[01:55:58] Stanton Friedman:  
+Well, yeah.
+
+[01:55:59] Jay Weidner:  
+Yeah. Well, again,
+
+[01:56:00] Stanton Friedman:  
+Okay.
+
+[01:56:00] Jay Weidner:  
+I totally agree that people- we went to the moon, so I'm not going to argue that point.
 
 [01:56:04] Stanton Friedman:  
 Okay.

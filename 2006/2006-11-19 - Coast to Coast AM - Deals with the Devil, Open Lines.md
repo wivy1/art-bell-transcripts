@@ -2303,7 +2303,7 @@ But I don't know. Now I talked to Father Malachi Martin, and he didn't say anyth
 Hi, Art. I'm calling from California, and I just need to tell you that you don't have to actually sign a contract to sell your soul. You can sell your soul by the type of life you lead.
 
 [02:33:19] Art Bell:  
-That's exactly sort of what I was saying to Kathy there, I mean Tammy there. You can do this mentally. It doesn't have to be a thing signed in blood and all the rest of that. You don't like you see in the movies. That's silly.
+That's exactly sort of what I was saying to Kathy there, I mean Tammy there. You can do this mentally. It doesn't have to be a thing signed in blood and all the rest of that, you know, like you see in the movies. That's silly.
 
 [02:33:33] Caller 26 (John):  
 Well, you don't have to actually think. You know, I'm going to sell my soul. You could just go against God and do everything against God. You've automatically sold your soul.

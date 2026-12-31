@@ -1148,7 +1148,10 @@ Well, when you say on both sides of her memory, what do you mean?
 By that I mean whenever she is going to she can't remember. I can't allow her to remember what's going to happen, because if she does that, they're going to catch that instantaneously.
 
 [01:34:36] Art Bell:  
-So that means they know there's a trap.
+So that means-
+
+[01:34:37] Derrel Sims:  
+They know there's a trap. They know something's going on.
 
 [01:34:38] Art Bell:  
 That means no memory prior to the event and no memory after the event.
@@ -1280,7 +1283,7 @@ He gets taken by one of the two higher up beings that are there, and in his even
 My God!
 
 [01:42:18] Derrel Sims:  
-Now, why in the world would ask that if I already knew? And when he said, "Well, you know, he's very methodical and very scientific," he tries to give him a reasonable answer, and the being gets very upset, to say the very least. A Nordic, which is some people refer to as a human being type being of the this group, walks over and grabs Dale's head and holds it between his fingers, his hands.
+Now, why in the world would they ask that if they already knew? And when he said, "Well, you know, he's very methodical and very scientific," he tries to give him a reasonable answer, and the being gets very upset, to say the very least. A Nordic, which is some people refer to as a human being type being of the this group, walks over and grabs Dale's head and holds it between his fingers, his hands.
 
 [01:42:42] Art Bell:  
 Yes.
@@ -1538,7 +1541,13 @@ And I asked the question. I said, "Is there anything else that you saw, you sens
 They sent this back to you?
 
 [01:58:43] Derrel Sims:  
-No, she overheard it on the craft. Is that was her interpretation? Well, she does not know to this day whether she was right or correct because I never did tell her. But I'll tell you one thing. Stood hair up on the back of my neck.
+No, she overheard it on the craft. Is- that was her interpretation.
+
+[01:58:47] Art Bell:  
+All right.
+
+[01:58:48] Derrel Sims:  
+Well, she does not know to this day whether she was right or correct because I never did tell her. But I'll tell you one thing. Stood hair up on the back of my neck.
 
 [01:58:56] Art Bell:  
 Yeah, you seem to keep an awful lot of this very close to the vest. All right, Derrel, hold on. When we get back, we are going to take phone calls from a physician in the audience. Art, I hope that all out there, including M.D.s, psychiatrists, at all and psychologists are listening very carefully, and there is more involved here than a contacts that are transformative and designed to raise our consciousness. This is serious business, and it deserves the skills and serious evaluation that Derrel Sims and others of his caliber offer. Serious business indeed. Can you imagine sending a message to them? It's something I've wondered about for years. When we get back, we are going to open the phone lines. Derrel Sims is an expert in abduction and hard evidence. If you want or have something to say to him, now's the time. This is Coast to Coast AM.
@@ -1604,7 +1613,13 @@ The opposite. Yeah, that's the way I feel.
 So, in my view, you should find somebody in the kindest way. You know, when it comes to my brain or my head, somebody's going to be working on. They're going to be the best, or they're not going to be doing anything for me.
 
 [02:06:21] Caller 1 (Kathy):  
-You bet. Well, I'm just going to leave you some voicemail very soon.
+You bet. Well, I'll be trying to leave you some voicemail very soon.
+
+[02:06:22] Derrel Sims:  
+That's just the way it is.
+
+[02:06:24] Art Bell:  
+All right.
 
 [02:06:24] Derrel Sims:  
 Oh, please let me give you my.
@@ -1612,8 +1627,11 @@ Oh, please let me give you my.
 [02:06:32] Art Bell:  
 Be careful.
 
+[02:06:33] Caller 1 (Kathy):  
+Yeah.
+
 [02:06:33] Derrel Sims:  
-Yeah. Not my regular phone. Just my. You can contact me by email at derrel at holman dot net. That's D-E-R-R-E-L.
+Not my regular phone. Just my. You can contact me by email at derrel at holman dot net. That's D-E-R-R-E-L.
 
 [02:06:45] Caller 1 (Kathy):  
 Okay,
@@ -2039,10 +2057,19 @@ Wait a minute! Wait a minute! Something clear enough that you can actually see t
 See the beings sitting in the- inside the craft, apparently. So, and I've got several other photographs that- I've got some photographs are just going to blow your mind when you see them in the book. Being pictures of the aliens, it is my opinion that what we're going to see if we ever really quote unquote photograph one up close and we ever get it done and it can be done because I've got some techniques that I'm going to work on here very soon. I've got a benefactor said they would even help finance this project, but I think the beings can actually be photographed. I think you can actually photograph the abduction experience and not even let them know it.
 
 [02:37:10] Art Bell:  
-Well, I know people have tried to video record abduction.
+Well, I know-
+
+[02:37:10] Derrel Sims:  
+Including the abductee.
+
+[02:37:11] Art Bell:  
+People have tried to video record abduction.
 
 [02:37:13] Derrel Sims:  
-It won't work that way. It never has.
+It won't work that way. They'll-
+
+[02:37:15] Art Bell:  
+It never has.
 
 [02:37:16] Derrel Sims:  
 They'll spot it every time. It will. It will. You will never film an abduction that way.
@@ -2702,7 +2729,13 @@ But I also have a problem, Derrel, with your flat-out statement that these being
 Why would a demon abduct a two-month-old child?
 
 [03:19:56] Caller 19 (Magic Christian):  
-To do harm-that's that's his job. What if they? What about the ones that don't do harm? Well, if they don't, if they're not involved in actual harm to humans, then their role is deception.
+To do harm-that's his job.
+
+[03:19:59] Derrel Sims:  
+What if they- what about the ones that don't do harm?
+
+[03:20:03] Caller 19 (Magic Christian):  
+Well, if they don't, if they're not involved in actual harm to humans, then their role is deception.
 
 [03:20:08] Derrel Sims:  
 Okay. Well, I understand the demon part of it. Believe me, I understand that. But what we're dealing with here is something that is not demonic. I'm not saying that they're good or their intentions are. Their intentions in me are very questionable. I don't care who they are. But what we're dealing with here, and there again, we don't have time to go through anything like this here. But if you want to email me at and talk to me on email at derrel at holman dot net, I guarantee I'll be glad to debate the issue with you, and we've got a lot of things in common.

@@ -1244,7 +1244,7 @@ A quick comment on the Kokomo hum.
 Yes.
 
 [01:12:26] Caller 14 (Chris):  
-I don't actually live in Kokomo, but I stay here frequently, and I'd heard your you know brief program about it, and then I looked on your website and read a couple articles, and I don't hear it. But then one morning, oddly enough, just coming out of a sleep, I kind of thought maybe I heard the low frequency kind of.
+I don't actually live in Kokomo, but I stay here frequently, and I'd heard your you know brief program about it, and then I looked on your website and read a couple articles, and I don't hear it. But then one morning, oddly enough, just coming out of a sleep, I kind of thought maybe I heard the low frequency kind of pulsating.
 
 [01:12:49] Art Bell:  
 Well, there's people moving out of Kokomo. You know, they're moving out of town because.
@@ -1919,13 +1919,10 @@ Hello, Art.
 Yes.
 
 [01:38:11] Caller 24 (David):  
-Hi. This is David.
-
-[01:38:13] Art Bell:  
-Hi, Dave.
+Hi. This is David. Hi, you there?
 
 [01:38:14] Art Bell:  
-David, what are you doing with your phone there, buddy?
+Uh, David, you- what are you doing with your phone there, buddy?
 
 [01:38:17] Caller 24 (David):  
 Hello,
@@ -2349,8 +2346,8 @@ In a sense, yeah.
 [01:59:17] Art Bell:  
 So you,
 
-[01:59:18] Caller 27 (Keith):  
-You know, the last man on Earth.
+[01:59:17] Caller 27 (Keith):  
+I'd be, uh, you know, the last man on Earth.
 
 [01:59:20] Art Bell:  
 You would be sort of an Adam Appleseed,

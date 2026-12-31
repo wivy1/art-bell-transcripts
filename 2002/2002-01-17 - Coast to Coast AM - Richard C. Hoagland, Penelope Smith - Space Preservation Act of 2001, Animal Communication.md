@@ -402,10 +402,22 @@ Yes,
 All right, then what happens? Not only do you have the problem; the problem hasn't gone away, but you now have another problem.
 
 [00:25:10] Art Bell:  
-Well, if they have affected the problem, then they're geniuses. If they have done nothing to affect the problem, and it's really as bad as some of us imagine, then they're political dead meat. I mean, that's about what it comes down to. They're either heroes or they're
+Well, if they have affected the problem, then they're geniuses. If they have done nothing to affect the problem, and it's really as bad as some of us imagine, then they're political dead meat. I mean,
+
+[00:25:26] Richard C. Hoagland:  
+Yeah, well-
+
+[00:25:26] Art Bell:  
+That's about what it comes down to. They're either heroes or they're
 
 [00:25:30] Richard C. Hoagland:  
-Key thing I see is this concept of public trust. Remember what? Oh darn! My mind is going. You know.
+The key thing
+
+[00:25:31] Art Bell:  
+Out of there.
+
+[00:25:31] Richard C. Hoagland:  
+I see is this concept of public trust. Remember what? Oh darn! My mind is going. You know.
 
 [00:25:39] Art Bell:  
 And I don't mean to defend all this much secrecy in our government because they really, really overdo it. I mean, they've got things secret that are idiotic. So I don't mean to go around that side of the car.
@@ -435,10 +447,28 @@ So you have this runaway, and you know, Steve Bassett has talked about this at g
 Well, they already are.
 
 [00:26:49] Richard C. Hoagland:  
-Look at the Enron thing. The anger is not that Enron went bankrupt. The anger is that a few people basically made lifeboats for themselves and let everybody else sink with the Titanic, while telling them everything was okay. Have you read those Enron? You know,
+Look at the Enron thing. The anger is not that Enron went bankrupt. The anger is that a few people basically made lifeboats for themselves and let everybody else sink with the Titanic,
+
+[00:27:00] Art Bell:  
+Mm-hmm.
+
+[00:27:01] Richard C. Hoagland:  
+While telling them everything was okay.
+
+[00:27:03] Art Bell:  
+Mm-hmm.
+
+[00:27:04] Richard C. Hoagland:  
+Have you read those Enron, you know, memoranda?
 
 [00:27:06] Art Bell:  
-Every day, every day, Richard. I read about Enron every day.
+Every day, every day, Richard.
+
+[00:27:08] Richard C. Hoagland:  
+Yeah.
+
+[00:27:08] Art Bell:  
+I read about Enron every day.
 
 [00:27:09] Richard C. Hoagland:  
 Yeah. Well, that's a minuscule example of what could blow up in their faces on something like this.
@@ -1701,7 +1731,19 @@ Yes, but as a general rule, if you go to a zoo, is it a sad place from an animal
 Again, I find it the general energy when I go to many zoos to be very difficult to tolerate because many animals are unhappy. However, that's not the case with all animals. So I can find some animals that are okay being there, or have chosen that, or adapted to it, or are ambassadors to people. They regard it as their role, and actually are very compatible with people and friendly. And then you get- I've been in zoos where it's just about closing time, and the animals are going, "Yay! All the people are leaving." You know, so so you know it's a mixed bag, and definitely depends on their situation.
 
 [02:03:46] Art Bell:  
-Okay, I want to take some calls. Is that okay? All right. First-time caller line, you're on the air with Penelope Smith. Hello.
+Okay, I want to take some calls. Is that okay?
+
+[02:03:49] Penelope Smith:  
+Mm-hmm.
+
+[02:03:49] Art Bell:  
+All right.
+
+[02:03:50] Penelope Smith:  
+Yeah.
+
+[02:03:50] Art Bell:  
+First-time caller line, you're on the air with Penelope Smith. Hello.
 
 [02:03:53] Caller 1 (Roan):  
 Hi, Art.
@@ -1800,7 +1842,13 @@ She got it.
 Wildcard line, you're on the air with Penelope Smith. Hello.
 
 [02:12:23] Caller 2 (Cat):  
-Good morning, all. Good morning. This is Cat from near San Francisco.
+Good morning, all.
+
+[02:12:25] Art Bell:  
+Good morning.
+
+[02:12:26] Caller 2 (Cat):  
+This is Cat from near San Francisco.
 
 [02:12:28] Art Bell:  
 Yes.
@@ -1998,7 +2046,13 @@ There's a whole different way to live with smaller animals than people are accus
 Don't bother me; I won't bother you, kind of.
 
 [02:22:56] Penelope Smith:  
-Well, not even that. You can have a really good relationship. I'll give you a little story. I was sitting out in the woods meditating, and this fly landed on my hand, and of course it tickled. As the fly was walking across my hand, so I said to the fly, "Okay, if you can tickle me, walk on my hand, then you've got to let me touch you." And the fly kind of went whoa, as I was communicating with it, and I started I stroke the fly, and the fly flew away, and I thought, well, that's it. And the fly came back again. I said, okay, you tickle me, I stroke you, and we did this for like seven times with the fly going back and forth until he was in quite a state of ecstasy. We were in very deep communion with each other, and he went off, and it was like whoops, he was thinking, what am I going to tell the other flies? Are not going to believe me?
+Well, not even that. You can have a really good relationship. I'll give you a little story. I was sitting out in the woods meditating, and this fly landed on my hand, and of course it tickled. As the fly was walking across my hand, so I said to the fly, "Okay, if you can tickle me, walk on my hand, then you've got to let me touch you." And the fly kind of went whoa, as I was communicating with it, and I started I stroke the fly, and the fly flew away, and I thought, well, that's it. And the fly came back again. I said, okay, you tickle me, I stroke you, and we did this for like seven times with the fly going back and forth until he was in quite a state of ecstasy. We were in very deep communion with each other, and he went off, and it was like
+
+[02:23:38] Art Bell:  
+Whoops.
+
+[02:23:38] Penelope Smith:  
+He was thinking, "What am I going to tell- The other flies are not going to believe me."
 
 [02:23:42] Art Bell:  
 That's an incredible story. That's really true. You swear that's true.
@@ -2097,7 +2151,13 @@ Well, they would recognize it that he was there. What do you mean by respect it?
 Assuming that he staked out a non previously staked out territory, would they respect it? And generally,
 
 [02:27:18] Penelope Smith:  
-I'd have to find out by communicating with the wolves. Again, different things happen in different situations. Animals make individual decisions. Again, if you go just by following their habits and doing instinctual things, you don't always get it. You know, we think we can act like them and follow their rules. They know you're human. They know you operate in a different way. They check you out. You don't have to act like another animal. Act like a human and communicate to them as a fellow being who happens to be a human, and they'll respect you. I mean, he didn't need to do that, but that was his experiment. That's how he was communicating. You could communicate it to the wolves in a different way, that you were there and what place you wanted as your own.
+I'd have to find out by communicating with the wolves.
+
+[02:27:23] Art Bell:  
+All right.
+
+[02:27:23] Penelope Smith:  
+Again, different things happen in different situations. Animals make individual decisions. Again, if you go just by following their habits and doing instinctual things, you don't always get it. You know, we think we can act like them and follow their rules. They know you're human. They know you operate in a different way. They check you out. You don't have to act like another animal. Act like a human and communicate to them as a fellow being who happens to be a human, and they'll respect you. I mean, he didn't need to do that, but that was his experiment. That's how he was communicating. You could communicate it to the wolves in a different way, that you were there and what place you wanted as your own.
 
 [02:28:03] Art Bell:  
 Gotcha. First-time caller line. You're on the air with Penelope Smith. Hello.

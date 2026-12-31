@@ -227,7 +227,31 @@ Right.
 So when we're up against people who say marijuana is horrible, it's a very, very safe drug, and in fact, it's study after study finds that it's less harmful than alcohol. In fact, one study said it was 114 times less deadly than alcohol, and we're all very comfortable with alcohol. So I like to make that analogy so people can kind of change their mindset a little bit.
 
 [00:13:56] Art Bell:  
-Well, if we begin talking about alcohol and marijuana, alcohol is going to lose horribly in every category of people hurt, of people dead, of people, you name it, alcoholics, every single category. The booze is going to lose. Booze is going to lose. Yeah, so that brings me to something else. So, great amounts of it are safe. Is the answer across the board? You just don't die from it. I guess before I leave that, I should ask. Well, any other effects that you would name that would be on the negative side?
+Well, if we begin talking about alcohol and marijuana, alcohol is going to lose horribly in every category of people hurt, of people dead, of people, you name it, alcoholics, every single category. The booze is going to lose.
+
+[00:14:13] Sally Vander Veer:  
+Violent behavior.
+
+[00:14:15] Art Bell:  
+Booze is going to lose.
+
+[00:14:15] Sally Vander Veer:  
+Exactly.
+
+[00:14:16] Art Bell:  
+Yeah, so that brings me to something else.
+
+[00:14:20] Sally Vander Veer:  
+Okay.
+
+[00:14:20] Art Bell:  
+So, great amounts of it are safe is the answer, across the board. You just don't die from it.
+
+[00:14:25] Sally Vander Veer:  
+Yes. Right.
+
+[00:14:27] Art Bell:  
+I guess before I leave that, I should ask. Well, any other effects that you would name that would be on the negative side?
 
 [00:14:35] Sally Vander Veer:  
 Well, about 9% of people who use it can become addicted to it. Again, that's lower than any other drug. There can be a toxic buildup. So, if you are a long time smoker and a heavy smoker, it can build up in your system, and you can get ill. You know, you can lose your memory, right? So, if you smoke and have a normal, you know, day, you may not remember what you did that day. You can be paranoid depending on your strain or how you react to the-
@@ -437,7 +461,7 @@ Yes, I'm sure.
 And you might not want to smoke that. So there's a lot of safety that's involved in a higher price.
 
 [00:31:14] Art Bell:  
-It makes sense to me. Absolutely, makes sense to me. I would.
+It makes sense to me. Absolutely, makes sense to me. I would think-
 
 [00:31:18] Sally Vander Veer:  
 There's a lot of other things, good things, though. I mean, possession charges have gone down, obviously, right?
@@ -614,7 +638,19 @@ Yeah, yeah, but I will say that regulations are tightening on physicians in Colo
 But what does it matter in Colorado anymore? Because it's fully legal now.
 
 [00:38:29] Sally Vander Veer:  
-It's fully legal, but if you have a medical card, then you do not have to pay the recreational taxes. So you would pay the same amount that you pay to go to 7-Eleven or wherever it is. So there's a significant cost.
+It's fully legal, but if you have a medical card, then you do not have to pay the recreational taxes. So you would
+
+[00:38:36] Art Bell:  
+Ah.
+
+[00:38:36] Sally Vander Veer:  
+pay the same amount that you pay
+
+[00:38:39] Art Bell:  
+Ah.
+
+[00:38:39] Sally Vander Veer:  
+to go to 7-Eleven or wherever it is. So there's a significant cost savings.
 
 [00:38:42] Art Bell:  
 Well, no wonder they want to tighten up.
@@ -1883,10 +1919,10 @@ So I have a question. Now that Colorado has-
 Can I ask you a question first? Are you on a speakerphone, sir?
 
 [01:52:19] Caller 11 (Sean):  
-I am.
+I am. I'm sorry.
 
 [01:52:19] Art Bell:  
-I'm sorry. Okay, please get off the speakerphone and go to the phone itself for us, if you would.
+Okay, please get off the speakerphone and go to the phone itself for us, if you would.
 
 [01:52:25] Caller 11 (Sean):  
 Okay. I wonder if there'll be less people vaccinating babies now.
@@ -2018,7 +2054,7 @@ I think it's related to GMOs and that type of pushback from that.
 I do too.
 
 [02:02:09] Sally Vander Veer:  
-I don't think there's a place for GMOs in marijuana. There's a lot of genetics that can be done without entering into that realm, so I don't know what the future.
+I don't think there's a place for GMOs in marijuana. There's a lot of genetics that can be done without entering into that realm, so I don't know what the future is.
 
 [02:02:21] Art Bell:  
 He was kind of on another agenda there. Let's go to well. Let's see. How about Oklahoma? Hello.
@@ -2043,6 +2079,9 @@ Man, that's a tough question.
 
 [02:03:25] Caller 14 (JD):  
 We're really torn on this because we see that it's benefiting so many people, but at the same time, are we don't want to catch the bad rap just because we're innovators or you know want to be silent partners. We're looking at you know what we can do to basically help our people to help the United States because we don't look at marijuana as a bad thing. We look at as like peyote. That's what it is, you know.
+
+[02:03:55] Sally Vander Veer:  
+Mm-hmm.
 
 [02:03:56] Art Bell:  
 Yeah, but I'm not clear on, sir. I'm not totally clear on what you're asking. You're saying because you're on a reservation, you can grow marijuana legally. Is that correct?

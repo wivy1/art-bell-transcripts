@@ -498,7 +498,13 @@ And I, the man who approached me was elderly, and I assumed he was my grandfathe
 Right.
 
 [00:54:42] Richard Kieninger:  
-And he began to tell me quite a number of things, which maybe I believed or didn't believe at the time, because it sounded different than what I had been taught in school, and I've over a period of time quite a series of these gentlemen have shown up to you, and
+And he began to tell me quite a number of things, which maybe I believed or didn't believe at the time, because it sounded different than what I had been taught in school, and I've over a period of time quite a series of these gentlemen have shown up.
+
+[00:54:59] Art Bell:  
+To you.
+
+[00:55:00] Richard Kieninger:  
+And, uh-
 
 [00:55:00] Art Bell:  
 Not mystical, smoky, disappearing people and creatures, but real physical beings.
@@ -605,8 +611,14 @@ Who do you believe the creators to be?
 [01:04:59] Richard Kieninger:  
 Well, according to their cosmology, angels are the ones who gather together the necessary dust and what have you that's put out by the solar wind and into planets, the ones who then evolve life, step by step, from primitive one-celled plants and animals.
 
-[01:05:28] Art Bell:  
-Angels, right? Angels. Whereas in the Bible, it suggests there is a God. It does suggest there are angels, but that that God was the creator, not the angels.
+[01:05:27] Art Bell:  
+Angels. Angels.
+
+[01:05:29] Richard Kieninger:  
+Right. And, uh-
+
+[01:05:31] Art Bell:  
+Angels. Whereas in the Bible, it suggests there is a God. It does suggest there are angels, but that that God was the creator, not the angels.
 
 [01:05:40] Richard Kieninger:  
 So the head angel who will help develop this planet and this planet only is Jehovah.
@@ -735,10 +747,10 @@ Right.
 Now, you believe this. Your organization and the towns you have founded apparently teach this and believe this. And to a lot of people, that's going to sound like a cult.
 
 [01:12:22] Richard Kieninger:  
-Well, I don't know exactly. I've already written a book about the dangers of cults and how to identify them.
+Well, I don't know exactly. I've already written a book about the dangers of cults and how to identify them, so-
 
 [01:12:29] Art Bell:  
-So you have.
+You have.
 
 [01:12:30] Richard Kieninger:  
 Guess I know about that.
@@ -1742,13 +1754,13 @@ Oh, I didn't understand it that way. I thought it was a pull, a tug of war.
 Yeah, no, the wob— No, no, no, no, no, no. What they're seeing is the light being affected by the planet passing in front of the sun. A good size. Right now, they're talking about Jupiter-sized planets that they can detect. It's got to be a big planet.
 
 [02:27:04] Caller 8 (Bob):  
-Okay. Well, anyway, what I've come up with as a result of this. Also, they recently found the possibility of life on Mars. I wondered where that life went to, and why
+Okay. Well, anyway, what I've come up with as a result of this. Also, they recently found the possibility of life on Mars. I wondered where that life went to, and why did-
 
 [02:27:16] Art Bell:  
-everybody knows
+Undergr- Everybody knows.
 
 [02:27:18] Caller 8 (Bob):  
-why did it go extinct?
+Why did it go extinct? Either-
 
 [02:27:19] Art Bell:  
 Underground, sir.
@@ -2638,10 +2650,10 @@ Yes, sure they are. Well, I just wanted to call and say hi. I'm still listening 
 Thank you, my friend.
 
 [03:07:49] Caller 21 (Steve):  
-Okay, later.
+Okay.
 
-[03:07:56] Art Bell:  
-Yeah, yeah. WebTV is making advances, and they're doing very well. They're usually a step behind, but they really are making every effort to catch up with the new technologies. It's a race for those folks because, of course, they've got to download the software. They have to have provision in the WebTV unit, and then they have to download the software. And you know, it's a lot of work. West of the Rockies, you're on the air. Hi. No, first-time caller line. You're on the air. Hello.
+[03:07:50] Art Bell:  
+Later. Yeah, yeah. WebTV is making advances, and they're doing very well. They're usually a step behind, but they really are making every effort to catch up with the new technologies. It's a race for those folks because, of course, they've got to download the software. They have to have provision in the WebTV unit, and then they have to download the software. And you know, it's a lot of work. West of the Rockies, you're on the air. Hi. No, first-time caller line. You're on the air. Hello.
 
 [03:08:23] Caller 22:  
 Hey, Art, pal.

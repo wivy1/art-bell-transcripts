@@ -348,8 +348,20 @@ BC. Okay.
 [00:33:39] Caller 5 (Tremaine):  
 Yeah, this blue frog, he's probably got blue blood, I guess. So I've come to the conclusion she married a prince.
 
-[00:33:44] Art Bell:  
-Right. Wouldn't have been cool though if that criminal had been talked out of killing those people by the blue frog, man. That'd be a story.
+[00:33:45] Art Bell:  
+Well, I don't know why.
+
+[00:33:46] Caller 5 (Tremaine):  
+Anyhow.
+
+[00:33:47] Art Bell:  
+Wouldn't it have been cool, though, if that criminal had been talked out of killing those people by the blue frog, man?
+
+[00:33:52] Caller 5 (Tremaine):  
+Yeah.
+
+[00:33:52] Art Bell:  
+That'd be a story.
 
 [00:33:54] Caller 5 (Tremaine):  
 Let's see. I've got a prediction in a prophetic dream.
@@ -910,7 +922,13 @@ Oh, not at all, not at all. I've been awake since the age of seven, when I reali
 Now, what is it that causes you to, I don't know, wake up one day and say, "Whoa, man, I'm an angel." I mean, is it a mirror image or what?
 
 [01:02:38] Caller 12:  
-No, no. Actually, a figure appeared to me when I was about seven years old. Yes. And at first, I thought it looked like Moses or you know Jesus, but found out later that it was an image that my mind had used to describe the higher being of my own self, my the part of your soul that never leaves heaven.
+No, no. Actually, a figure appeared to me when I was about seven years old.
+
+[01:02:41] Art Bell:  
+Yes.
+
+[01:02:42] Caller 12:  
+And at first, I thought it looked like Moses or you know Jesus, but found out later that it was an image that my mind had used to describe the higher being of my own self, my the part of your soul that never leaves heaven.
 
 [01:02:56] Art Bell:  
 Well,

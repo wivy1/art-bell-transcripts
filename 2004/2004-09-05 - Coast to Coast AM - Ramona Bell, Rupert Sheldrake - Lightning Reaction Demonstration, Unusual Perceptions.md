@@ -280,7 +280,13 @@ I don't know. I just know that it was vivid. It was. I rarely have vivid dreams,
 And what do you think? Well, okay. What was it about?
 
 [00:37:21] Caller 6 (Kurt):  
-It was earthquake. It was an earthquake in, of all places, Phoenix, and as well San Diego. I was in the middle of I don't know how, but dreams do that. But I was in the middle of Phoenix, and it was the worst earthquake that I've ever seen in my life. And I was right in the middle of it. And as well, San Diego flashed. I flashed into San Diego somehow, and it was just as bad, if not worse. And I jumped out of my dream because it was so bad. I was like I yelled and woke up, and then I called my dad and told him about it because he said, "Oh, don't worry about nothing. It's probably just whatever." But it wasn't anything to worry about. But I'm telling you that I never seen nothing so bad. I pray nothing happens like that because
+It was earthquake. It was an earthquake in, of all places, Phoenix, and as well San Diego. I was in the middle of I don't know how, but dreams do that. But I was in the middle of Phoenix, and it was the worst earthquake that I've ever seen in my life. And I was right in the middle of it. And as well, San Diego flashed. I flashed into San Diego somehow, and it was just as bad, if not worse.
+
+[00:37:50] Art Bell:  
+Hmm.
+
+[00:37:51] Caller 6 (Kurt):  
+And I jumped out of my dream because it was so bad. I was like I yelled and woke up, and then I called my dad and told him about it because he said, "Oh, don't worry about nothing. It's probably just whatever." But it wasn't anything to worry about. But I'm telling you that I never seen nothing so bad. I pray nothing happens like that because
 
 [00:38:12] Art Bell:  
 Well, I hope you're wrong too. It's always worth asking people like this. Did your dream identify when?
@@ -373,7 +379,13 @@ Okay, they were doing some several different types of zigzags, patterns that are
 And were they producing dirty little chemtrails behind them?
 
 [00:41:28] Caller 8 (Richard):  
-Yeah, that's what it looked like. It was kind of not like a deep, real high contrail like you find about 30,000 feet. These are running about twenty twenty five thousand feet. And
+Yeah, that's what it looked like. It was kind of not like a deep, real high contrail like you find about 30,000 feet.
+
+[00:41:34] Art Bell:  
+Yes.
+
+[00:41:35] Caller 8 (Richard):  
+These are running about twenty twenty five thousand feet. And
 
 [00:41:38] Art Bell:  
 Then did the sky begin to mist up a little bit? And they did the did clouds form from this these patterns?
@@ -389,9 +401,6 @@ To talk with Art Bell, call the Wild card line at area code 775-727-1295. The fi
 
 [00:44:54] Art Bell:  
 That would be us, all right. Coming up, all the way from Great Britain is Rupert Sheldrake. Rupert Sheldrake studied natural sciences at Cambridge, philosophy at Harvard, received his PhD in biochemistry at Cambridge, and was a fellow of Clare College, Cambridge, and a research fellow of the Royal Society. Rupert is the author of more than 60 scientific papers and several books, based on the results of over 4,000 case histories, 2,000 questionnaires, 1,500 telephone interviews, and a decade of experiments into unusual and unexplained perceptiveness in humans. Sheldrake makes a compelling case that intuition, precognition, and telepathy are not paranormal, but in fact normal human functions, drawn from our biological past. He uses experiments with the sense of being stared at to advance his theory that the mind extends beyond the brain and actually connects with the images and beings that we perceive. For Sheldrake, once the influence of the mind is admitted to extend beyond the head, many puzzling phenomena, including telepathy, mind over matter, phantom limbs, and much more, all begin to make sense. In a moment, Rupert Sheldrake.
-
-[00:46:27] Caller 8 (Richard):  
-Us.
 
 [00:46:38] Art Bell:  
 Well, his books are "The Presence of the Past," "Dogs That Know When Their Owners Are Coming Home." We sure have talked about that one, huh? And *The Sense of Being Stared At*-an entire book about the sense of being stared at-and I think that's where I want to begin. Rupert, welcome to the program.
@@ -1570,7 +1579,13 @@ Break the connection. Oh, okay.
 Correct. Thank you.
 
 [02:44:29] Art Bell:  
-Yeah. Okay. That's very clear. All right. So, Professor Sheldrake, there are people who believe that curses can be put on people, that they can be spied upon psychically, they can be attacked psychically. There are people who specialize in stopping these attacks, and then of course, like this young lady, there are people who feel they are being attacked psychically. You care to comment on all of that pretty fringy stuff? But
+Yeah. Okay. That's very clear. All right. So, Professor Sheldrake, there are people who believe that curses can be put on people, that they can be spied upon psychically, they can be attacked psychically.
+
+[02:44:47] Rupert Sheldrake:  
+Hmm.
+
+[02:44:47] Art Bell:  
+There are people who specialize in stopping these attacks, and then of course, like this young lady, there are people who feel they are being attacked psychically. You care to comment on all of that pretty fringy stuff? But
 
 [02:45:04] Rupert Sheldrake:  
 Well, I think it's possible, and I think that you know, in traditional cultures, this has been a widespread thing. I mean, you go to Brazil or somewhere like that, and there's lots of people who think they've been cursed, and lots of people who hire people to do something about it.

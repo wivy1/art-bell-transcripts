@@ -771,19 +771,19 @@ You know, all these things are connected. What I can say is the scalar technolog
 [02:28:51] Art Bell:  
 All right, wild card line one. I think it's Carl in Spokane, Washington. You're on the air with Dr. Begich.
 
-[02:28:57] Caller 16:  
+[02:28:57] Caller 16 (Carl):  
 Hi there, Dr. Begich.
 
 [02:28:58] Nicholas J. Begich:  
 Hi.
 
-[02:28:59] Caller 16:  
+[02:28:59] Caller 16 (Carl):  
 How are you?
 
 [02:28:59] Nicholas J. Begich:  
 I'm doing good.
 
-[02:29:01] Caller 16:  
+[02:29:01] Caller 16 (Carl):  
 I would like to ask you if you are familiar with a network where citizens can be put on it and they're monitored. Their every move is monitored, and also, have you heard of anything that allows them to actually read people's mind? There's been a lot of discussion about that. I'm a-listening.
 
 [02:29:24] Nicholas J. Begich:  

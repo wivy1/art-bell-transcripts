@@ -1429,7 +1429,7 @@ And my basic question was, you know, this is all great. I've listened to all of 
 Art, would you like to answer that?
 
 [01:16:40] Caller 7 (John):  
-Looking for him.
+They're looking for him.
 
 [01:16:41] Art Bell:  
 Well, ask it again, caller, please.
@@ -2806,7 +2806,7 @@ And no matter what anybody says, I know what I saw and I know what I photographe
 Okay.
 
 [02:06:09] Jonathan Reed:  
-I'm not here to do that.
+You know, I'm not here to do that.
 
 [02:06:11] Art Bell:  
 Yeah, that's good enough.

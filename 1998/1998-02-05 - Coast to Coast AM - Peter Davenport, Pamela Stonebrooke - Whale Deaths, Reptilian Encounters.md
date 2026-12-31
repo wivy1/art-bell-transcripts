@@ -1724,13 +1724,31 @@ So, did you need to remain in a yin receptive state where he was dominant to you
 Yeah.
 
 [01:47:39] Pamela Stonebrooke:  
-No, I don't think that's necessarily the case. I think that it had nothing to do with sustaining a sensuality. But I think what really is the key here, and what I've found is a way to, in some way, control the interactions, and that is to present yourself as an equal in the interaction.
+No, I don't think that's necessarily the case.
+
+[01:47:42] Caller 1 (Marie):  
+Uh-huh.
+
+[01:47:42] Pamela Stonebrooke:  
+I think that it had nothing to do with sustaining a sensuality. But I think what really is the key here, and what I've found is a way to, in some way, control the interactions, and that is to present yourself as an equal-
+
+[01:48:00] Caller 1 (Marie):  
+Absolutely.
+
+[01:48:00] Pamela Stonebrooke:  
+In the interaction.
 
 [01:48:01] Caller 1 (Marie):  
 That's totally tantric.
 
 [01:48:03] Pamela Stonebrooke:  
-Exactly. Well, and the thing is, I didn't even put it together as that, but I realized that I've been able to control and stop my interactions by getting out of fear, presenting myself as an equal, not a victim, and really seeing that being through loving eyes, connecting with them. I mean, I,
+Exactly. Well, and the thing is, I didn't even put it together as that,
+
+[01:48:07] Caller 1 (Marie):  
+Uh-huh.
+
+[01:48:07] Pamela Stonebrooke:  
+But I realized that I've been able to control and stop my interactions by getting out of fear, presenting myself as an equal, not a victim, and really seeing that being through loving eyes, connecting with them. I mean, I,
 
 [01:48:23] Art Bell:  
 So it's like you're not going to rape me. We're going to rape each other.
@@ -3218,7 +3236,13 @@ Yeah. Caller, anything else?
 No, I've got to wait for your book to come out.
 
 [02:33:16] Art Bell:  
-Oh, well, thank you. All right, I'm really surprised and pleased that you are writing a book. I think it's great.
+All right.
+
+[02:33:17] Pamela Stonebrooke:  
+Oh, well, thank you.
+
+[02:33:18] Art Bell:  
+All right, I'm really surprised and pleased that you are writing a book. I think it's great.
 
 [02:33:22] Pamela Stonebrooke:  
 Well, thanks. Well, hopefully you'll do a little acknowledgement or something.
@@ -3269,31 +3293,49 @@ Yeah, and I would not, you know, I would not.
 Well, I understand that, but
 
 [02:34:28] Caller 16:  
-Look at another man.
+Even look at another man.
 
-[02:34:29] Art Bell:  
+[02:34:29] Pamela Stonebrooke:  
 Well, maybe you should play this tape for him then.
 
 [02:34:32] Caller 16:  
 What tape?
 
-[02:34:33] Art Bell:  
+[02:34:33] Pamela Stonebrooke:  
 The one you're making right now.
 
 [02:34:34] Caller 16:  
 Right now?
 
-[02:34:35] Art Bell:  
-Yes, on the air. So why does he?
+[02:34:35] Pamela Stonebrooke:  
+Yeah, on the air.
+
+[02:34:37] Art Bell:  
+So why does he-
 
 [02:34:38] Pamela Stonebrooke:  
 You wouldn't lie to Art Bell.
 
 [02:34:39] Art Bell:  
-Why does he obviously doesn't believe you? Why does he think this?
+Why does-
+
+[02:34:39] Pamela Stonebrooke:  
+He obviously doesn't believe you.
+
+[02:34:41] Art Bell:  
+Why does he think this?
 
 [02:34:41] Caller 16:  
-No, no, no, no, no, no. But seemingly extraordinary circumstances in my life, you know, like things happening at a certain time. Likely.
+No, no, no.
+
+[02:34:42] Art Bell:  
+No, no, no, no, no. Why-
+
+[02:34:43] Caller 16:  
+But seemingly extraordinary circumstances in my life, you know, like things happening at a certain time.
+
+[02:34:52] Art Bell:  
+Like-
 
 [02:34:52] Pamela Stonebrooke:  
 So you think you're having an interaction?

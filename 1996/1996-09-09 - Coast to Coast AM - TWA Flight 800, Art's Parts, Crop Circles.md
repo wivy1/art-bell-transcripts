@@ -346,7 +346,13 @@ Just hear me out, and you can.
 I'm listening.
 
 [00:34:07] Caller 5 (James):  
-You can make your judgment. This is just a thought. You know, people people read information on a point scale. Like you read a book, it could be in a twelve twelve point font or you know, smaller font. Right. We read on a really small scale.
+You can make your judgment. This is just a thought. You know, people people read information on a point scale. Like you read a book, it could be in a twelve twelve point font or you know, smaller font.
+
+[00:34:22] Art Bell:  
+Right.
+
+[00:34:22] Caller 5 (James):  
+We read on a really small scale.
 
 [00:34:24] Art Bell:  
 Right.
@@ -829,9 +835,18 @@ You're going what?
 I'm going to the Florida Community College at Jacksonville right now.
 
 [00:59:48] Art Bell:  
-Do they know they've got a vampire on board? I mean, I'm sorry, a werewolf.
+Do they know they've got a vampire on board?
 
-[00:59:53] Art Bell:  
+[00:59:52] Caller 10 (Maja):  
+No.
+
+[00:59:52] Art Bell:  
+I mean, I'm sorry, a werewolf.
+
+[00:59:54] Caller 10 (Maja):  
+No.
+
+[00:59:54] Art Bell:  
 Excuse me. No?
 
 [00:59:56] Caller 10 (Maja):  
@@ -1254,7 +1269,10 @@ Do you?
 Yes.
 
 [01:14:55] Art Bell:  
-Well, she looked a little like one in chains. Man, they had her all chained up earlier today. I saw that. Had a shackle.
+Well, she looked a little like one in chains. Man, they had her all chained up earlier today. I saw that.
+
+[01:15:01] Caller 15 (Antonio):  
+Had her shackled.
 
 [01:15:02] Art Bell:  
 She was once a, you know, a particularly striking woman. She was a very beautiful woman. She's, you know, you tell she's a little older now, but you can tell by her features that she was once incredible.
@@ -1767,10 +1785,19 @@ Well, you know those chupacabras.
 Yeah.
 
 [01:43:16] Caller 22 (Cletus):  
-Those chup, those little monkeys that eat people and things. You know.
+Those chup, those little monkeys that eat people and things?
+
+[01:43:19] Art Bell:  
+Yeah.
 
 [01:43:20] Caller 22 (Cletus):  
-Well, we listen to your pro. Well, she listens to your program more than I because I work days and she works all night because he's insane, right?
+Well, we listen to your pro. Well, she listens to your program more than I because I work days and
+
+[01:43:24] Art Bell:  
+Yeah.
+
+[01:43:24] Caller 22 (Cletus):  
+She's up all night because she's insane, right?
 
 [01:43:26] Art Bell:  
 Well, I mean that's what you say. Insanity is a matter of perspective, and maybe she isn't actually crazy.
@@ -2046,7 +2073,13 @@ Oh, you mean the parts?
 Yeah, the parts.
 
 [01:52:37] Art Bell:  
-All right. Well, look, just briefly. All right, fine. Briefly, and I mean briefly. What happened is it's been I don't know six months now ago or seven or eight whatever it is a long time ago. Somebody sent me some metal metal fragments that are alleged to have been from the Roswell crash of 1947 or Socorro, and actually that is one thing I don't identify, and that is the actual crash site specified in the letters for good reason. But they sent me all these metal pieces, and we have had them ever since then. We have been trying to determine what the hell they are. The ones sent me were bismuth and magnesium. Bismuth is a very strange element, and magnesium and layered. Nobody can duplicate it. Nobody knows what it is, and so forth and so on. So this has been ongoing now for months and months, and we put it through every conceivable test except a few left that we have yet to do, and we have let contrary to what it says in that. I said, you know, why would they write something like that? Talk show host hiding saucer parts. I couldn't. I picked that up earlier today, you know, out of the mail, and I looked at that and said, oh my God, look, it's a tabloid. But you know, now I'm told it isn't a tabloid. It's tabloid-like, anyway. Talk show host hiding saucer parts. Give me a break. Where would they get something like that? We have been so public with this, intentionally been so public with it. I mean, every result, every scientific result that we've received has been publicized up there for everybody to see. We've documented carefully every step we've taken, and you get a headline like that. Talk show host hiding saucer parts. That's really insulting. So I mean, you know, and in a nutshell, without giving you the specifics, which would take all night, I'm not going to do it. I'm not going to bore the audience to death with that. That's the gist of it. I've got these parts, and testing continues. So there. All right. By the way, this guy who wrote this article, sticking in my craw, this Nick Kelly, guest column, Nick Kelly, talk show host hiding saucer parts, Nick Kelly. I'd like to talk to Nick Kelly. Nick, I'd like to talk to you. Some expression you got there on your face, bud. I'm getting a lot of requests to repeat this, so I'm going to repeat it. It is a summary of the world. It's not very frequent that you can read something like this or ever get something like this, and I will put it up on the web. Everybody's asking me to do that. If we could shrink the Earth's population to a village, a Hillary village of about one hun-not about, but precisely 100 people-with all existing human ratios remaining the same, it'd look like this. There would be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. Now that puts it in perspective for you, doesn't it? 57 Asians, man, would we be a minority? 51 would be female, 49 male. 70 non-white, 30 white. 70 non-Christian, 30 Christian. 50% of the entire world's wealth would be in the hands of only six people, and all six of those would be citizens of the United States of America. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer malnutrition. One would be near death. One near birth. One would have only one would have a college education. No one would own a computer. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. Isn't that cool? And a good friend of mine, Jerry Luhine, sent that to me by email, and I thought you would enjoy that. Incidentally, my email address is `artbell@aol.com`. `Artbell@aol.com`. If you would like to send me a fax, you can do so by dialing area code 702-727-8499. 702-727-8499. Never, ever more than three pages, because it goes into memory first. Anything in excess of three pages is dumped before it prints. East of the Rockies, you're on the air. Hi. Hello.
+All right. Well, look, just briefly. All right, fine. Briefly, and I mean briefly. What happened is it's been I don't know six months now ago or seven or eight whatever it is a long time ago. Somebody sent me some metal metal fragments that are alleged to have been from the Roswell crash of 1947 or Socorro, and actually that is one thing I don't identify, and that is the actual crash site specified in the letters for good reason. But they sent me all these metal pieces, and we have had them ever since then. We have been trying to determine what the hell they are. The ones sent me were bismuth and magnesium. Bismuth is a very strange element, and magnesium and layered. Nobody can duplicate it. Nobody knows what it is, and so forth and so on. So this has been ongoing now for months and months, and we put it through every conceivable test except a few left that we have yet to do, and we have let contrary to what it says in that. I said, you know, why would they write something like that? Talk show host hiding saucer parts. I couldn't. I picked that up earlier today, you know, out of the mail, and I looked at that and said, oh my God, look, it's a tabloid. But you know, now I'm told it isn't a tabloid. It's tabloid-like, anyway. Talk show host hiding saucer parts. Give me a break. Where would they get something like that? We have been so public with this, intentionally been so public with it. I mean, every result, every scientific result that we've received has been publicized up there for everybody to see. We've documented carefully every step we've taken, and you get a headline like that. Talk show host hiding saucer parts. That's really insulting. So I mean, you know, and in a nutshell, without giving you the specifics, which would take all night, I'm not going to do it. I'm not going to bore the audience to death with that. That's the gist of it. I've got these parts, and testing continues. So there. All right. By the way, this guy who wrote this article, sticking in my craw, this Nick Kelly, guest column, Nick Kelly, talk show host hiding saucer parts, Nick Kelly. I'd like to talk to Nick Kelly. Nick, I'd like to talk to you. Some expression you got there on your face, bud. I'm getting a lot of requests to repeat this, so I'm going to repeat it. It is a summary of the world. It's not very frequent that you can read something like this or ever get something like this, and I will put it up on the web. Everybody's asking me to do that. If we could shrink the Earth's population to a village, a Hillary village of about one hun-not about, but precisely 100 people-with all existing human ratios remaining the same, it'd look like this. There would be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. Now that puts it in perspective for you, doesn't it? 57 Asians, man, would we be a minority? 51 would be female, 49 male. 70 non-white, 30 white. 70 non-Christian, 30 Christian. 50% of the entire world's wealth would be in the hands of only six people, and all six of those would be citizens of the United States of America. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer malnutrition. One would be near death. One near birth. One would have only one would have a college education. No one would own a computer. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. Isn't that cool? And a good friend of mine, Jerry Luhine, sent that to me by email, and I thought you would enjoy that. Incidentally, my email address is `artbell@aol.com`. `Artbell@aol.com`. If you would like to send me a fax, you can do so by dialing area code 702-727-8499. 702-727-8499. Never, ever more than three pages, because it goes into memory first. Anything in excess of three pages is dumped before it prints. East of the Rockies, you're on the air. Hi.
+
+[01:57:47] Caller 25:  
+Hi.
+
+[01:57:48] Art Bell:  
+Hello.
 
 [01:57:48] Caller 25:  
 I'm calling from San Antonio again, and I wanted to talk to you about flight 800.
@@ -3162,16 +3195,22 @@ I thought we already established that, buddy boy. You aren't creating money out 
 Oh, so you think you think that more government is better government? Is that what you're trying to tell me?
 
 [02:39:59] Caller 32 (Socialist from Kansas City):  
-Government is the only way that we can buffer the savageness of these predators that are capitalists. We've had experiences with it in the past. You know that. Look what they used to work the child and talk about unsafe conditions. The fatality on the workplace would be tenfold if it wasn't for government stepping in. In some respects, yes,
+Government is the only way that we can buffer the savageness of these predators that are capitalists. We've had experiences with it in the past. You know that. Look what they used to work the child and talk about unsafe conditions. The fatality on the workplace would be tenfold if it wasn't for government stepping in. You have to have government.
 
-[02:40:21] Caller 33 (Ben):  
-But it's not all.
+[02:40:19] Caller 33 (Ben):  
+In some respects, yes, but not all respects.
 
-[02:40:22] Caller 32 (Socialist from Kansas City):  
-This is a simplistic thing. It started with Reagan. Well, I earn my money. I, you know, I deserve all of it. I can take care of myself. It's society that we're supporting here. Family values, the village, the whole debt bit. You get it? That's what the election's about. All right,
+[02:40:21] Caller 32 (Socialist from Kansas City):  
+See, this is a simplistic thing. It started with Reagan. Well, I earn my money. I, you know, I deserve all of it. I can take care of myself. It's society that we're supporting here. Family values, the village, the whole debt bit. You get it? That's what the election's about.
 
 [02:40:37] Art Bell:  
-Listen. All right, listen, you two. We're gonna we're gonna have to hold it right there. And I I do want you to hear this. Appreciate the debate, but listen to her words. Very informative. If we ever get to it.
+All right, listen.
+
+[02:40:37] Caller 33 (Ben):  
+Support myself.
+
+[02:40:38] Art Bell:  
+All right, listen, you two. We're gonna we're gonna have to hold it right there. And I I do want you to hear this. Appreciate the debate, but listen to her words. Very informative. If we ever get to it.
 
 [02:41:18] Art Bell:  
 Ah, this is a bad song. Really is, but actually it's very catchy. She's even kind of cute sounding. Then you got to listen to what she says in the second part of the chorus, where she gets to sing. Now, listen to this, and you'll hear what that guy was talking about. Sounds like a. Sounds like a Spanish valley girl. That's it. Girl, don't you? East of the Rockies. You're on the air. Hello.

@@ -1748,7 +1748,13 @@ And it feels like a spiritual movement happening, and it's on an everyday basis,
 Mhm.
 
 [02:10:43] Caller 3:  
-And I was. I guess I was kind of wondering: Is it? Have you ever experienced anything similar to this, and I'm having dreams that are very, very like spiritual. Dreams of four horses coming to me on armors. All kinds of stuff has been pretty much happening. I'm young, and I really don't know what's going on.
+And I was. I guess I was kind of wondering: Is it? Have you ever experienced anything similar to this, and I'm having dreams that are very, very like spiritual.
+
+[02:10:58] Albert Taylor:  
+Mhm.
+
+[02:10:58] Caller 3:  
+Dreams of four horses coming to me on armors. All kinds of stuff has been pretty much happening. I'm young, and I really don't know what's going on.
 
 [02:11:10] Art Bell:  
 You know what I would ask you, ma'am? I would ask you. Certainly, you know how you feel, but you say you feel so much different than everybody else. How do you know how everybody else feels?
@@ -2096,10 +2102,7 @@ All right, east of the Rockies, you're on the air with Albert Taylor. Good morni
 Good morning.
 
 [02:35:44] Art Bell:  
-Hi there.
-
-[02:35:45] Art Bell:  
-Turn your radio off, please.
+Hi there. Turn your radio off, please.
 
 [02:35:46] Caller 9 (David):  
 I just did.
@@ -2112,6 +2115,9 @@ Good morning.
 
 [02:35:48] Caller 9 (David):  
 This is David from Dearborn, Michigan.
+
+[02:35:50] Art Bell:  
+Hi, Dave.
 
 [02:35:50] Albert Taylor:  
 Hello, David.
@@ -2128,7 +2134,7 @@ I was going to say the same thing as well.
 [02:36:00] Caller 9 (David):  
 Well, I work at night.
 
-[02:36:01] Art Bell:  
+[02:36:01] Albert Taylor:  
 Oh, okay.
 
 [02:36:02] Caller 9 (David):  
@@ -2366,10 +2372,16 @@ That's serious.
 Yeah, that is very much so.
 
 [02:53:06] Art Bell:  
-Do you believe we reincarnate? You obviously do that. We have many lives.
+Do you believe we reincarnate? You obviously do-
 
-[02:53:11] Albert Taylor:  
-We definitely reincarnate. Definitely, definitely, and up to hundreds of times, not just once, twice, three times.
+[02:53:10] Albert Taylor:  
+Oh, definitely.
+
+[02:53:11] Art Bell:  
+That we have many lives. We definitely reincarnate, huh?
+
+[02:53:12] Albert Taylor:  
+Definitely, definitely, and up to hundreds of times, not just once, twice, three times.
 
 [02:53:19] Art Bell:  
 With the aim being, why, in other words?

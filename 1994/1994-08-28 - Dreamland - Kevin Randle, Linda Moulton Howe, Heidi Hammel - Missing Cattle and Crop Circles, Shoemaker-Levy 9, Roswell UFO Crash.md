@@ -631,10 +631,10 @@ All right, now Representative Schiff in New Mexico is doing an investigation, an
 Well, from what Representative Schiff says, he's not looking into Roswell specifically, but looking into the government procedures, which is what the GAO would necessarily do, and I know that a number of people have been in communication with the GAO, supplying them with information and data, and suggesting where they would, where they should look. What I'm hoping is we will find some kind of documentation that will lead us in the right direction, and the GAO certainly has the powers to get toward, to that documentation. We've tried to suggest places for them to look, and I know others have done the same thing. So with their clout, there may be something coming down that would suggest something extremely unusual happened at Roswell.
 
 [00:50:00] Art Bell:  
-All right, very good. Back to the phones. First-time caller line, you're on the air with Kevin Randle. Hi. Hello there. No, you're not on the air. Let's go to another line. Toll-free line, you're on the air with Kevin Randle. Good evening. Hi,
+All right, very good. Back to the phones. First-time caller line, you're on the air with Kevin Randle. Hi. Hello there. No, you're not on the air. Let's go to another line. Toll-free line, you're on the air with Kevin Randle. Good evening.
 
 [00:50:14] Caller 3 (Greg):  
-This is Greg from Phoenix, Arizona. KFI.
+Hi, this is Greg from Phoenix, Arizona. KFYI.
 
 [00:50:16] Art Bell:  
 Yes, Greg.

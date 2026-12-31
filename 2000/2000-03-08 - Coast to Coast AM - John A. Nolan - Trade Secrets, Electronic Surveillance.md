@@ -1340,16 +1340,34 @@ What kind of offer?
 Well, let me tell you what this offer was. Are you familiar with Lourdes? Do you know what Lourdes is? Lourdes is a listening station that the Russians, or that the Soviets built back in the days of the Cold War, and put on the island of Cuba to listen to to intercept U.S. military and political
 
 [01:15:33] Art Bell:  
-Oh sure
+Oh, I'm sure.
 
 [01:15:33] John A. Nolan:  
-Telephone conversations up and down from the Gulf Coast up to Maine.
+Telephone
+
+[01:15:34] Art Bell:  
+I'm sure.
+
+[01:15:34] John A. Nolan:  
+Conversations up and down from the Gulf Coast
 
 [01:15:38] Art Bell:  
-Oh, I look. Okay. Never for one second did I doubt that that was there. Okay.
+Yeah.
 
-[01:15:44] John A. Nolan:  
-Now in the high point of the Cold War, there were about 1,200 people there, okay, Russians, mostly English speakers, who and some Spanish speakers, who would be intercepting voice communications along the eastern seaboard and up the Gulf Coast, up the Mississippi.
+[01:15:38] John A. Nolan:  
+Up to Maine.
+
+[01:15:38] Art Bell:  
+Oh, I- look.
+
+[01:15:39] John A. Nolan:  
+Okay?
+
+[01:15:39] Art Bell:  
+Never for one second did I doubt that that was there. Sure.
+
+[01:15:43] John A. Nolan:  
+Okay. Now in the high point of the Cold War, there were about 1,200 people there, okay, Russians, mostly English speakers, who and some Spanish speakers, who would be intercepting voice communications along the eastern seaboard and up the Gulf Coast, up the Mississippi.
 
 [01:16:06] Art Bell:  
 Yes.

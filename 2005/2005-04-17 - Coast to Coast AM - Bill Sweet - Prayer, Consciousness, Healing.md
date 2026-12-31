@@ -65,7 +65,10 @@ Hi, my name's Dan. I'm in Worland, Wyoming. I'm listening to you on XM. I used t
 Glad to have you. What's up?
 
 [00:25:15] Caller 2 (Dan):  
-Well, I don't know. I know you love cat stories, and I think I've got a good one. And I think it might even tie in with tonight's show. I used to have a friend, and she had a cat that, you know, kind of hung around, but we weren't real close or anything. Well, years go by, and I'm at a Indian sweat lodge meeting. I was invited to a ceremony,
+Well, I don't know. I know you love cat stories, and I think I've got a good one. And I think it might even tie in with tonight's show. I used to have a friend, and she had a cat that, you know, kind of hung around, but we weren't real close or anything. Well, years go by, and I'm at a Indian sweat lodge meeting. I was invited to a ceremony.
+
+[00:25:33] Art Bell:  
+Hmm.
 
 [00:25:34] Caller 2 (Dan):  
 And I was sitting at you know the medicine man that put it on. He was telling me, he was a good friend, and he was telling me you know don't expect a whole lot you know but enjoy the experience. And I was hoping to get a vision, and nothing came. And they do this in rounds, and there was eight of them. And I think it was on the fourth round. Out of nowhere, this cat came to me in a vision and said, "You know, I'm kind of down to my boys. Amber's left, and I've got no place to go. And could I come live with you?"
@@ -77,16 +80,22 @@ The cat said this?
 Yes, in my vision, he did.
 
 [00:26:02] Art Bell:  
-Did its little jowls move as it spoke? Or
+Did its little jowls move as it spoke? Or did it-
 
 [00:26:05] Caller 2 (Dan):  
-No, I just saw a face.
+No, I just saw a face, and I got a-
 
 [00:26:07] Art Bell:  
-And so this was totally mind to mind.
+So this was totally mind to mind.
 
 [00:26:10] Caller 2 (Dan):  
-I would say telepathy or something like that. You know, gotcha. So I thought, well, that was a strange little experience and all that. And after it was over, I was with a good friend, and he's like, "You want to? These kind of things. I don't know if you've ever been involved, but they kind of leave your head dinging a little, you know." And he said, "Did you like to come over and you know have some coffee and talk this over?" I said, "Well, I will, but first I got to go check on this deal." So I drove by where this girl used to live, and there was a cat sitting in the street, bigger than Dallas. And I pull up. I just opened up the passenger door. The cat jumped in, and he's been with me three years now.
+I would say telepathy or something like that, you know.
+
+[00:26:12] Art Bell:  
+Gotcha.
+
+[00:26:12] Caller 2 (Dan):  
+So I thought, well, that was a strange little experience and all that. And after it was over, I was with a good friend, and he's like, "You want to? These kind of things. I don't know if you've ever been involved, but they kind of leave your head dinging a little, you know." And he said, "Did you like to come over and you know have some coffee and talk this over?" I said, "Well, I will, but first I got to go check on this deal." So I drove by where this girl used to live, and there was a cat sitting in the street, bigger than Dallas. And I pull up. I just opened up the passenger door. The cat jumped in, and he's been with me three years now.
 
 [00:26:43] Art Bell:  
 Holy mackerel! Well, that's a serious story. That's really a serious story, man.
@@ -1005,19 +1014,19 @@ And the reason they thought this was important to do was is that they knew that 
 Well, Bill, is there any possibility that they were into perhaps a depth of some experiment that you were not aware of at the time they committed suicide?
 
 [01:43:41] Bill Sweet:  
-Well, my only answer to that is they were deeper in the experiments than the rest of us and understood them better than us. That isn't the answer, but I mean,
+Well, my only answer to that is they were deeper in the experiments than the rest of us and understood them better than us. That isn't the answer, but I mean they were really into-
 
 [01:43:49] Art Bell:  
-Were they documenting? Were they documenting what they were doing?
+Were they docu- Were they documenting what they were doing, Bill?
 
 [01:43:52] Bill Sweet:  
 Absolutely, they have published on a 400-page document called the Spindrift Papers. It almost sounds like the Spindrift Files, and it's their scientific research, the mathematics, and it goes into
 
 [01:44:06] Art Bell:  
-Okay, Bill.
+Okay, Bill. Toward-
 
 [01:44:07] Bill Sweet:  
-It's hard to read. It's hard to read documents.
+It's hard to read. It's a hard-to-read document. It's for the scientific mind.
 
 [01:44:10] Art Bell:  
 Yeah, Bill. Toward the end of this document, was there anything indicating they were into something that you had not previously known about. I'm trying to connect something to these suicides. So were they into some deep experiment at the end?
@@ -1192,7 +1201,13 @@ Well, they're actually wrong. I mean, it's hard thing to understand, but we we w
 All right. Well, how conclusive were the experiments of the Klingbeils?
 
 [01:58:33] Bill Sweet:  
-Our research was preliminary research that suggested that phenomena existed as a result of these experiments. The only way you could say something was conclusive is you can have a whole bunch of laboratories establish your experiments. So we were on our way to do that. Statistically, I would say nobody has a nobody has the smoking gun yet. Just
+Our research was preliminary research that suggested that phenomena existed as a result of these experiments. The only way you could say something was conclusive is you can have a whole bunch of laboratories establish your experiments. So we were on our way to do that. And actually-
+
+[01:58:50] Art Bell:  
+Statistically-
+
+[01:58:51] Bill Sweet:  
+I would say no- nobody has the smoking gun yet. Just a lot of-
 
 [01:58:55] Art Bell:  
 Statistically conclusive.
@@ -1691,14 +1706,17 @@ It makes one seem every bit as powerful as the other, or it makes it seem just a
 [02:30:29] Bill Sweet:  
 Whatever person learns about the research that we're doing and other people are doing, they can take the research and according to how they're put together and their moral makeup, they're going to use it for good or bad.
 
+[02:30:39] Art Bell:  
+Uh-huh.
+
 [02:30:39] Bill Sweet:  
-That's the danger of it.
+So that's the danger of it.
 
 [02:30:40] Art Bell:  
 Hi, you're on the air with Bill Sweet. Good morning.
 
 [02:30:43] Caller 14:  
-Good morning. I just have a quick theory on what I think happened. I think our two gentlemen here that had this incident were more than likely trespassing in a realm of consciousness, and I think it's a definite possibility that their consciousness were turned against them.
+Good morning, Art. I just have a quick theory on what I think happened. I think our two gentlemen here that had this incident were more than likely trespassing in a realm of consciousness, and I think it's a definite possibility that their consciousness were turned against them.
 
 [02:31:01] Art Bell:  
 They were trespassing. They were trespassing in a realm of consciousness.

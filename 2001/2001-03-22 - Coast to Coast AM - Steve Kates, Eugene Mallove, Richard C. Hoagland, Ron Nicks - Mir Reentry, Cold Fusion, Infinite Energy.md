@@ -1712,10 +1712,16 @@ Well, we've just-I know how he likes to do things. I will encourage that.
 We've already gone the official path, and we got a. Well, I'm thinking about it.
 
 [02:19:17] Eugene Mallove:  
-All right, I will. I promise you, I will on the air. I promise you, I will do this. I will write him a note tomorrow, which I would say that I recommend that you do go on the Art show, expound on all of your views about anything you wish, okay. My suggestion, of course, goes without saying that he should be the sole guest at that point. He doesn't need any music from anyone else other than yourself, Art. Okay, obviously, and even I'll keep my mouth shut pretty much.
+All right, I will. I promise you, I will on the air. I promise you, I will do this. I will write him a note tomorrow, which I would say that I recommend that you do go on the Art show, expound on all of your views about anything you wish, okay. My suggestion, of course, goes without saying that he should be the sole guest at that point. He doesn't need any music from anyone else other than yourself, Art. Okay, obviously.
 
-[02:19:43] Art Bell:  
-No, no, no. I want to get his view. I mean, what he's saying right now has implications for the entire human race.
+[02:19:42] Art Bell:  
+And even I'll keep my mouth shut pretty much.
+
+[02:19:43] Eugene Mallove:  
+No, no, no.
+
+[02:19:44] Art Bell:  
+I want to get his view. I mean, what he's saying right now has implications for the entire human race.
 
 [02:19:50] Eugene Mallove:  
 Of course, for the entire planet.

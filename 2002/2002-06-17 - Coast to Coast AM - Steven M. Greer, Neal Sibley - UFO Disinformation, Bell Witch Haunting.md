@@ -154,13 +154,22 @@ That's correct. I think you serve a useful purpose, and I think that there are g
 Doctor, if these are relatively benign beings, then why are we shooting at their craft?
 
 [00:33:52] Steven M. Greer:  
-You know, I asked back in the early '90s. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, "Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, "It's just that simple. It's that stupid and that arrogant and that simple." And I said, "Are you got to be kidding?" He says, "No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when you're back without the gentleman George Noory
+You know, I asked back in the early '90s. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, "Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, "It's just that simple. It's that stupid and that arrogant and that simple." And I said, "Are you got to be kidding?" He says, "No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when you're back without the gentleman George-
+
+[00:34:25] Art Bell:  
+Noory.
 
 [00:34:26] Steven M. Greer:  
-Noory hosted us, who who corroborated the these objects hovering over ICBMs and taking sixteen to twenty of them offline on a single evening. Oh
+Noory hosted us, who who corroborated the these objects hovering over ICBMs and taking
+
+[00:34:33] Art Bell:  
+Oh yes.
+
+[00:34:33] Steven M. Greer:  
+Sixteen to twenty of them offline on a single evening.
 
 [00:34:36] Art Bell:  
-Yes.
+Oh yes.
 
 [00:34:36] Steven M. Greer:  
 We have other people who have testified that when we tried to do certain things out in space, that they have not allowed us to do it because they didn't want these kind of weapons out there. Well, this might make some people very frustrated, and we're humans, and I think that there is a bit of a little bit of a tiff going on there that's not been supervised and looked at very thoroughly. And see, here's one of the dangers: is that these guys who are present at those events didn't feel that the extraterrestrials were hostile, but they were trying to send us a message about our hostility. But you could see how that could be misinterpreted in these hermetically sealed compartments that are only looking through this at this issue through sort of military colored glasses or conflict colored glasses, and this is why disclosure is so important. It's such a dangerous thing for this kind of extreme secrecy. You know, Roscoe Hillenkoetter, the first CIA director in 1960 or '61, wrote a letter after he left the position of CIA director, stating that the secrecy surrounding UFOs was a threat to the national security. He never said UFOs were a threat. He said the secrecy surrounding the subject was a threat to the national security.

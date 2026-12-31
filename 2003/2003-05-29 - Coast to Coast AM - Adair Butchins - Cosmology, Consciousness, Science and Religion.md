@@ -1525,7 +1525,19 @@ Yes.
 I'm not a physicist by profession or training, but several years ago I've been very intrigued by the question. I consulted with a specialist in the area of low temperature metaphysics at the local university. I was working on the philosophy of the problem. I was told that the concept of entropy is only valid cosmologically within a closed system. Could you please comment on the current status of that concept, and on what thinkers like Ilya Prigogine and other theorists currently believe about the status of the universe as a closed or open system, and I do have a follow-up question.
 
 [02:18:59] Adair Butchins:  
-Well, in fact, you couldn't get the idea of closed or open universe. Let's not get confused between whether the universe is hyperbolic or ellipsoidal. This is a different kind of closed and open. But the universe, there's nothing more closed than the universe. It is completely closed system. Regardless of its geometry, there's nothing extraneous coming into the universe. This is what it means by a closed system. In other words, if you pour hot water onto ice, the ice will melt. You won't get more ice forming and the water getting even hotter, unless you have a refrigerator or a kettle suddenly put in there. So, what it means is that entropy always increases in a closed system, and the universe is completely closed. There's nothing coming in from outside the universe to make to change it, unless, of course, you believe that God is going to do it.
+Well, in fact, you couldn't get the idea of closed or open universe. Let's not get confused between whether the universe is hyperbolic or ellipsoid. This is a different kind of closed and open. But the universe, there's nothing more closed than the universe. It is completely closed system. There's noth-
+
+[02:19:22] Caller 5 (Eric):  
+Regardless of its geometry?
+
+[02:19:24] Adair Butchins:  
+There's nothing extraneous coming into the universe. This is what it means by a closed system.
+
+[02:19:31] Caller 5 (Eric):  
+Okay.
+
+[02:19:31] Adair Butchins:  
+In other words, if you pour hot water onto ice, the ice will melt. You won't get more ice forming and the water getting even hotter, unless you have a refrigerator or a kettle suddenly put in there. So, what it means is that entropy always increases in a closed system, and the universe is completely closed. There's nothing coming in from outside the universe to make to change it, unless, of course, you believe that God is going to do it.
 
 [02:20:02] Caller 5 (Eric):  
 Well, my follow-up question concerns what amount of experimental evidence is there to support the concept that the universe is indeed closed, or is that endemic to the nature of the two geometries you mentioned.

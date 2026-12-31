@@ -793,10 +793,22 @@ Wait a minute. There's part of this story that I guess I don't understand. After
 Why we left Germany? Well, two reasons. And one reason, in my mind, because some of the predictions we were given were plausible, and I mean to state plausible that they could occur, and that things were going to change in this country drastically. You know, we were told that we'd have one of the youngest presidents since Kennedy elected. And this is all in 1990. People, we shared this with people in 1990, even the newspaper guy, and he put some of those out. Gulf War, all that.
 
 [00:32:55] Art Bell:  
-All right. So you had all these predictions, but why would that drive you out of Germany toward Georgia?
+All right. So you had all these predictions, but why would that drive you out of Germany
+
+[00:33:01] Vance Davis:  
+Well-
+
+[00:33:01] Art Bell:  
+Toward Georgia?
 
 [00:33:03] Vance Davis:  
-Well, towards actually, we're heading to Gulf Breeze. Gulf Breeze, visit a couple women, yeah, whom I married one of them. The interesting thing, in my mind, I felt that because I gave an oath in the military, and I talk about this in my talks, I felt that we had a domestic threat. Now we are given an oath that we will protect the Constitution and Bill of Rights from foreign and domestic enemies.
+Well, towards- actually, we were heading to Gulf Breeze.
+
+[00:33:05] Art Bell:  
+Gulf Breeze.
+
+[00:33:06] Vance Davis:  
+To visit a couple women, yeah, whom I married one of them. The interesting thing, in my mind, I felt that because I gave an oath in the military, and I talk about this in my talks, I felt that we had a domestic threat. Now we are given an oath that we will protect the Constitution and Bill of Rights from foreign and domestic enemies.
 
 [00:33:28] Art Bell:  
 Right,
@@ -3079,10 +3091,16 @@ Good.
 So he's waiting for it.
 
 [02:00:49] Art Bell:  
-Good. Well, if they can pass a law that will stop people from blocking abortion clinics, then there ought to be another one that would protect those religious people when they want to be off on their own exercising their right.
+Good. Well, if they can pass a law that will stop people from blocking abortion clinics, then there ought to be another one that would protect those religious people when they want to be off on their own exercising their right to worship.
 
 [02:01:00] Caller 21:  
-No, this is for people who go to church, and that they had to do this down in California because of homosexuals storming the churches.
+No, this is for people who go to church, and that they had to do this down in
+
+[02:01:06] Art Bell:  
+No, I'm- I understand.
+
+[02:01:06] Caller 21:  
+California because of homosexuals storming the churches.
 
 [02:01:11] Art Bell:  
 I understand.
@@ -3676,7 +3694,7 @@ I don't. I don't know that it would. I hadn't heard about it being implanted in 
 Well, I mean, it just goes in through the ear. You get the idea.
 
 [02:27:21] Caller 29:  
-Okay. Well, I mean
+Okay. Well, I mean, are you-
 
 [02:27:25] Art Bell:  
 A real long needle inserts it.

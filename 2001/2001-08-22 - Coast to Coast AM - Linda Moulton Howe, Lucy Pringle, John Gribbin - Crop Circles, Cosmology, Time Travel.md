@@ -3363,7 +3363,13 @@ Yeah, about eight days.
 Yeah, that's right.
 
 [03:33:30] Caller 34:  
-Did you see the ABC News article? I said about see about three times about those Turkish military jet fighters. It was ABC News article called "Strange Skies" and this was like a couple weeks ago before you went for your back when your back went out. Yes. And they were tailed for 30 minutes by UFOs.
+Did you see the ABC News article? I said about see about three times about those Turkish military jet fighters. It was ABC News article called "Strange Skies" and this was like a couple weeks ago before you went for your back when your back went out.
+
+[03:33:43] Art Bell:  
+Yes.
+
+[03:33:43] Caller 34:  
+And they were tailed for 30 minutes by UFOs.
 
 [03:33:46] Art Bell:  
 Yes.

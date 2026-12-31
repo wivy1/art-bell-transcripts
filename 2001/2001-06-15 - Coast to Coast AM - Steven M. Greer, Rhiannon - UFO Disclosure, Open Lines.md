@@ -980,10 +980,16 @@ Northwest history of saucers, aliens, and crop circles. We even had a crop circl
 Well, I'll tell you what.
 
 [01:37:54] Caller 4 (Roy):  
-Landed, and I want to get a copy of it to you as soon as I get it provided.
+Landed, and I want to get
+
+[01:37:55] Art Bell:  
+Tell you what.
+
+[01:37:55] Caller 4 (Roy):  
+A copy of it to you as soon as I get it provided.
 
 [01:37:57] Art Bell:  
-Well, that's number one. I was going to suggest you do that when it's available, and put contact information in it, and we'll bring you on there.
+Well, that's number one. I was going to suggest you do that when it's available, and put contact information in it, and we'll bring you on the air.
 
 [01:38:05] Caller 4 (Roy):  
 We'll all be there, and there's about 30 people. I've even got some of the Native Americans to come forward with their stories. When I went public and I requested, and I've got them in their native costumes. It'll be a very colorful book. It's going to be darned expensive for me to print up because of the color.

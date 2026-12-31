@@ -502,7 +502,13 @@ All right, now let's get up one more step here to 1982, when the Republican Nati
 Right.
 
 [00:30:37] James Collier:  
-So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from 7 o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have 1,000 ballots; they're given 2,000 ballots.
+So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the middle of the Everglades.
+
+[00:30:51] Art Bell:  
+Mm.
+
+[00:30:51] James Collier:  
+Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from 7 o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have 1,000 ballots; they're given 2,000 ballots.
 
 [00:31:44] Art Bell:  
 Why?
@@ -758,7 +764,7 @@ Or 10 bucks for the book, or 20 bucks for the tape.
 [00:44:57] James Collier:  
 And in the book, I describe it down to every scene, including the dialogue. So, if you don't get the tape, you can. It's very picturesque in the book.
 
-And then we went to Cincinnati. We got brought into there by Jim Condit, who you should have on your show too. He he's been doing. He's another investigator like myself, and has done some great work. And we videotaped the League of Women Voters there using tweezers to tweeze out a slate of candidates under threat of arrest. We were there, and we get brought that to the TV station, Channel Nine, the next day, and they ran it. And we went on WCKY radio, the Jan Mickelson show, the next day. And Jan's now on WHO in Des Moines, that big 50,000 watt. So people can call him and say, "Hey, is it true?" Anyway, he challenged the election supervisor, Alvera Radford, been there 20 years to deny it, and instead she resigned. And then Cincinnati Enquirer didn't write a word.
+And then we went to Cincinnati. We got brought into there by Jim Condit, who you should have on your show too. He he's been doing. He's another investigator like myself, and has done some great work. And we videotaped the League of Women Voters there using tweezers to tweeze out a slate of candidates under threat of arrest. We were there, and we get brought that to the TV station, Channel Nine, the next day, and they ran it. And we went on WCKY radio, the Jan Mickelson show, the next day. And Jan's now on WHO in Des Moines, that big 50,000-watter. So people can call him and say, "Hey, is it true?" Anyway, he challenged the election supervisor, Alvera Radford, been there 20 years to deny it, and instead she resigned. And then Cincinnati Enquirer didn't write a word.
 
 So and we've gone around the country, but now I'm telling people to go do it themselves. That's why I say get the book because it's like a blueprint of what because everyone said, well, what can we do? I don't want people to despair. What I'm telling people, and I'm now speaking everywhere I can get where people will bring me across this country now, that yes, you can solve this problem, and we can turn America back into what we thought it was anyway. Norman Rockwell was America.
 
@@ -1773,13 +1779,19 @@ Sure.
 All right. Here we go. East of the Rockies. You're on the air with James Collier. Hi.
 
 [01:23:19] Caller 11:  
-Good morning. I'll go to topic in just a few seconds, but I just want to praise you to the skies. For years, I've been waiting for a program that was like Long John Nebel's, that dabbled in Roswell and all the other good stuff, pyramids and so forth.
+Good morning. I'll go to topic in just a few seconds, but I just want to praise you to the skies. For years, I've been waiting for a program that was like Long John Nebel's, that dabbled in Roswell and all the other good stuff,
+
+[01:23:37] Art Bell:  
+Uh-huh.
+
+[01:23:37] Caller 11:  
+Pyramids and so forth.
 
 [01:23:38] Art Bell:  
-All right.
+All right. Well, thank you.
 
 [01:23:39] Caller 11:  
-Well, thank you. Very happy.
+Very happy.
 
 [01:23:40] Art Bell:  
 Where are you, by the way?

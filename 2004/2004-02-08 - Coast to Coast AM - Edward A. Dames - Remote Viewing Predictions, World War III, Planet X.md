@@ -134,10 +134,10 @@ All right. First question was, how is it that with our primitive technology we s
 Well, all right, let's review what he said. He said that we didn't have any aircraft, or they didn't have any aircraft because it was South Africa that were that had conventional arms on board. They had an experimental laser, a laser weapon on board, an experimental laser weapon. That's what they shot it down with. Did you catch that part?
 
 [00:24:33] Caller 3:  
-No, I picked it up at the middle. He was already on.
+No, I picked it up at the middle. He was already on, so I missed that part.
 
 [00:24:36] Art Bell:  
-I got okay. Yeah, it was an experimental laser because that's all they had in the air. Because there are other aircraft were diverted to a Russian presence off the coast.
+I gotcha. Okay. Yeah, it was an experimental laser because that's all they had in the air. Because their other aircraft were diverted to a Russian presence off the coast.
 
 [00:24:47] Caller 3:  
 Okay, and the second question is your second guests, the ones that recorded the dead.
@@ -407,19 +407,19 @@ It bothers me. Yeah, it bothers me. I think about it a lot. But you know, Ed Dam
 You don't.
 
 [00:37:40] Caller 8 (Greg):  
-And you know-
+And you know, he-
 
 [00:37:41] Art Bell:  
 No, you don't.
 
 [00:37:42] Caller 8 (Greg):  
-Yeah, he says a lot of suspect things. And yeah,
+Yeah, he says a lot of suspect things. And-
 
 [00:37:45] Art Bell:  
-I know. But you remember when he talked about the avian flu coming?
+Yeah, I know. But you remember when he talked about the avian flu coming?
 
 [00:37:48] Caller 8 (Greg):  
-Yeah.
+Yeah, but-
 
 [00:37:49] Art Bell:  
 The bird thing. Boom.
@@ -890,19 +890,37 @@ That'll do. Be sure you look at the blowup. All right.
 I already did.
 
 [01:09:53] Art Bell:  
-Oh, excellent. Excellent. Yeah. Okay. Well. Oh, you're all right.
+Oh, excellent. Excellent.
+
+[01:09:54] Edward A. Dames:  
+Yeah.
+
+[01:09:54] Art Bell:  
+Okay. Well. Oh, you're all right, Ed.
 
 [01:09:56] Edward A. Dames:  
 I just kind of figured it was a piece of dust or something like that.
 
 [01:09:58] Art Bell:  
-Well, I did probably a something wrong. You know, a pixel. There could be a million.
+Well, I did too.
+
+[01:09:59] Edward A. Dames:  
+Probably a- something wrong, you know.
+
+[01:10:01] Art Bell:  
+A pixel. There could be a million things.
 
 [01:10:03] Edward A. Dames:  
-Spurious radiation and the- and the equipment.
+Spurious radiation in the equipment, something.
 
 [01:10:04] Art Bell:  
-Something. Yeah, yeah, yeah. Yeah, could be. But I still want to know. All right. I you know I'm not sure where to jump here. This is also catastrophic that it's hard to know which one to lay first. However, why don't we begin at the beginning? I mean, World War Three, a nuclear world war. It says the eve of destruction is not far away.
+Yeah, yeah, yeah. Yeah, could be. But I still want to know.
+
+[01:10:09] Edward A. Dames:  
+I'll do it.
+
+[01:10:09] Art Bell:  
+All right. You know, I'm not sure where to jump here. This is all so catastrophic that it's hard to know which one to lay first. However, why don't we begin at the beginning? I mean, World War Three, a nuclear world war. It says the eve of destruction is not far away.
 
 [01:10:28] Edward A. Dames:  
 Well, let me get that out of the way.
@@ -2660,7 +2678,13 @@ Good morning, Mister Bell, and good morning, Mister Dames.
 Hi.
 
 [02:45:05] Caller 20:  
-Enjoy your show, Art. Thank you. What a vast variety, Mister Dames. I have a question that you probably could be the only person who could answer. An experience that happened to me seems to relate closest to what you're saying about remote viewing.
+Enjoy your show, Art.
+
+[02:45:06] Art Bell:  
+Thank you.
+
+[02:45:07] Caller 20:  
+What a vast variety. Mister Dames, I have a question that you probably could be the only person who could answer. An experience that happened to me seems to relate closest to what you're saying about remote viewing.
 
 [02:45:19] Edward A. Dames:  
 What was the first part of that, sir?
@@ -2753,7 +2777,16 @@ Okay. I have a question about the giant squid that Ed talked about, but-
 All right. What is the question?
 
 [02:48:49] Caller 22:  
-The question is, there's a phosphorus phosphorescent pigment that is found in minerals and also in some animals like lightning bugs and right, yeah, luciferase. Yeah, do squids have that same quality?
+The question is, there's a phosphorus phosphorescent pigment that is found in minerals and also in some animals like lightning bugs and-
+
+[02:49:01] Art Bell:  
+Oh.
+
+[02:49:01] Edward A. Dames:  
+Right, yeah, luciferase. It's a- yeah.
+
+[02:49:03] Caller 22:  
+Do squids have that same quality?
 
 [02:49:07] Art Bell:  
 Okay.

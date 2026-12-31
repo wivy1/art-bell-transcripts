@@ -704,7 +704,13 @@ You're going to be like shot out of a gun.
 Well, I'm going to launch with about four to five G's initially. Then it'll slacken off a little bit. Then it'll increase again. I'll experience a maximum of six G's.
 
 [00:57:39] Art Bell:  
-What is- That's a lot of G's. What's the- What? What actually? You said there's going to be a pneumatic launcher. Describe that. Your rocket is going to sit in something that's going to.
+What is- That's a lot of G's. What's the- What? What actually? You said there's going to be a pneumatic launcher. Describe that.
+
+[00:57:48] Brian Walker:  
+Well-
+
+[00:57:48] Art Bell:  
+Your rocket is going to sit in something that's going to fire-
 
 [00:57:51] Brian Walker:  
 No, it's going to have. There will be four around the main fuel tank.
@@ -1199,10 +1205,10 @@ Well, first of all, there's really not going to be a whole lot to see. I'm going
 But is not one of the points of going to see what it looks like from there?
 
 [01:20:49] Brian Walker:  
-Well, that's why. That's thanks to the modern world of digital electronics. I have eight digital camcorders with remote cameras built in at eight different parts of the rocket capsule and fuel tank. And in front of me in the capsule is a nice big flat display, liquid crystal.
+Well, that's why. That's thanks to the modern world of digital electronics. I have eight digital camcorders with remote cameras built in at eight different parts of the rocket capsule and fuel tank. And in front of me in the capsule is a nice big flat display, liquid crystal, you know.
 
 [01:21:10] Art Bell:  
-So you'll be able to see it on.
+So you'll be able to see it on a screen.
 
 [01:21:12] Brian Walker:  
 I'll be able to click to whatever camera I need to and see it.

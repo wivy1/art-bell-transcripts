@@ -138,7 +138,7 @@ Well, I don't know. This liberalism seems to be really catching fire. You know, 
 Anything can happen is exactly right. All right, I've got to take off. Thanks a million for the call.
 
 [00:26:29] Caller 1:  
-Okay, thanks. Nice talking with you.
+Okay, thanks. Nice talking with you, Art.
 
 [00:26:30] Art Bell:  
 Right, nice talking with you. And he said something, and I've never really said this because nobody's really even mentioned it. But did you know I don't vote straight Republican? I do not. There are, and I won't say who, but there are a couple of Democrats that I've voted for, and I just I don't do that. I don't vote anything straight. I study. I guess I conduct my voting the way I do my program. I try and study the issues. I am generally a conservative person, but I'm not lockstep with anybody's party or philosophy, and I try and study each issue in person as they come along and make my own independent decision. I don't see how anybody can do it. Well, of course you can do it another way, but I don't do that. Does that surprise you?
@@ -804,13 +804,25 @@ No, you're not rambling at all. In fact, you bring up a very legitimate point. I
 Yes.
 
 [01:13:22] Charles Duke:  
-And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. What I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
+And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. What I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that. My opinion, and I'm-
 
 [01:14:08] Caller 7:  
-And and I hope you're right, but I'm old enough to remember the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
+I hope you're right, but-
 
-[01:14:24] Art Bell:  
-Sure,
+[01:14:09] Charles Duke:  
+Pardon?
+
+[01:14:09] Caller 7:  
+I'm old enough to remember the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door.
+
+[01:14:14] Charles Duke:  
+Right.
+
+[01:14:16] Caller 7:  
+Now the motives were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But-
+
+[01:14:24] Charles Duke:  
+For sure.
 
 [01:14:24] Caller 7:  
 Eisenhower federalized the National Guard and the party was over.
@@ -2673,13 +2685,13 @@ It's kind of a fiction book, but I don't know. It's written like nonfiction. It'
 No, no, I'm not. It sounds like something I would enjoy, though.
 
 [02:44:38] Caller 34:  
-Yeah, it's a neat book. It's written by it says Leslie Watkins with David Ambrose and Christopher Miles, and this was written in '77. What
+Yeah, it's a neat book. It's written by it says Leslie Watkins with David Ambrose and Christopher Miles, and this was written in '77, and-
 
 [02:44:50] Art Bell:  
-What is basically the contention of it? Quickly, because that
+What is basically the contention of it? Quickly, because we're-
 
 [02:44:52] Caller 34:  
-The greenhouse effect was known some many years ago, and the scientists of the world met in Alabama, and they were trying to tell them about the carbon dioxide and the fluorocarbons being loosed in the air plus industrial pollution.
+That the greenhouse effect was known some many years ago, and the scientists of the world met in Alabama, and they were trying to tell them about the carbon dioxide and the fluorocarbons being loosed in the air plus industrial pollution.
 
 [02:45:09] Art Bell:  
 Huh.

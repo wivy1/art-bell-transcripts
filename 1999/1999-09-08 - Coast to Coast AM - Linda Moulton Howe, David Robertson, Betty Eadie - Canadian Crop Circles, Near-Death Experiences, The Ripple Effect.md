@@ -899,7 +899,13 @@ Well, you know, all of that is true. But for the person with the radio out there
 And they do.
 
 [01:42:16] Art Bell:  
-But they don't. They don't encounter it again, though.
+But they don't-
+
+[01:42:16] Betty Eadie:  
+They just-
+
+[01:42:17] Art Bell:  
+They don't encounter it again, though.
 
 [01:42:18] Betty Eadie:  
 They lose their power, their energy, and it weakens.
@@ -926,13 +932,13 @@ Right now, the reason why this earth is going through the tremendous change that
 I know.
 
 [01:44:10] Betty Eadie:  
-And so this is kind of a fearful day for many people because they have looked forward to this day, and some people with trepidation, with a tremendous amount of fear, and it's this is why I continue out there with my work, Art, because I want to help people overcome fear. I want to raise the vibrations. I want to dispel fear because fear and guilt are our heaviest energies. Fear, guilt, and of course shame, and that brings - that lowers us. That lowers self-worth. Everything goes to the lowest energy. For those that must believe in Satan, and Satan does exist as an energy of negativity,
+And so this is kind of a fearful day for many people because they have looked forward to this day, and some people with trepidation, with a tremendous amount of fear, and it's this is why I continue out there with my work, Art, because I want to help people overcome fear. I want to raise the vibrations. I want to dispel fear because fear and guilt are our heaviest energies. Fear, guilt, and of course shame, and that brings - that lowers us. That lowers self-worth. Everything goes to the lowest energy. For those that must believe in Satan, and Satan does exist as an energy of negativity, but-
 
 [01:45:01] Art Bell:  
 He does?
 
 [01:45:02] Betty Eadie:  
-Yes.
+Yes. And-
 
 [01:45:03] Art Bell:  
 As God exists,
@@ -1151,7 +1157,7 @@ Yeah, yeah, that definitely was.
 But what was amazing-
 
 [01:58:52] Art Bell:  
-Like having a burning bush go next to you.
+Like having a burning bush go next to you, and then-
 
 [01:58:54] Betty Eadie:  
 Oh, oh, absolutely. I expected the burning bush and the full wrath of God to land upon me, but I'll tell you, I could not come back. Not after experiencing that tremendous love. I couldn't. My spirit, my soul just cried out for something else, and I just could not come back.
@@ -1208,7 +1214,13 @@ Yes, I do. I absolutely do. After they showed me everything in heaven that they 
 Yes.
 
 [02:01:16] Betty Eadie:  
-Then, when, then I was told that I needed to return, and I came back, and I remember entering my body, which was the most horrible thing that ever happened to me. It was - my body was stiff. It was cold. It was clay-like. It was thick. In Embraced by the Light, I said it was like crawling into some dirty coveralls. You know, muddy, dirty coveralls. My spirit was absolutely repelled by the body. I felt free before, you know, as a spirit, I was free. I felt loved. I felt joy. I felt everything. That was wonderful. And then to come back into this body was horrid.
+Then, when, then I was told that I needed to return, and I came back, and I remember entering my body, which was the most horrible thing that ever happened to me. It was - my body was stiff. It was cold. It was clay-like. It was thick. In Embraced by the Light, I said it was like crawling into some dirty coveralls. You know, muddy, dirty coveralls.
+
+[02:01:49] Art Bell:  
+Hmm.
+
+[02:01:50] Betty Eadie:  
+My spirit was absolutely repelled by the body. I felt free before, you know, as a spirit, I was free. I felt loved. I felt joy. I felt everything. That was wonderful. And then to come back into this body was horrid.
 
 [02:02:10] Art Bell:  
 Well, then here's a good straight-on question for you. When I heard you when you began the interview, I had the sense that you almost wish you could die.

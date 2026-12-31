@@ -1232,10 +1232,28 @@ Right. When you start thinking in those terms,
 Right.
 
 [01:28:39] Neil Slade:  
-You're all of a sudden you're no longer processing frontal lobe's processes. You're processing the reptilian me me me types of behavior.
+You're all of a sudden you're no longer processing frontal lobe's processes. You're processing the reptilian me,
+
+[01:28:48] Art Bell:  
+Oh.
+
+[01:28:49] Neil Slade:  
+Me, me
+
+[01:28:49] Art Bell:  
+Oh, oh, okay.
+
+[01:28:50] Neil Slade:  
+Types of behavior.
 
 [01:28:51] Art Bell:  
-I see. So reptiles
+I see. So-
+
+[01:28:52] Neil Slade:  
+Reptiles-
+
+[01:28:53] Art Bell:  
+I've got you.
 
 [01:28:53] Neil Slade:  
 Reptiles lay eggs.
@@ -1244,7 +1262,13 @@ Reptiles lay eggs.
 I've got you.
 
 [01:28:55] Neil Slade:  
-So we use the analogy eggs, ego, greed, grab, suck.
+And so we use the analogy eggs, ego, greed,
+
+[01:29:01] Art Bell:  
+Yep.
+
+[01:29:01] Neil Slade:  
+Grab, suck.
 
 [01:29:03] Art Bell:  
 Thank you. Okay, that that does answer my question.

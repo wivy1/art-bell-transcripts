@@ -3346,37 +3346,37 @@ The process, where it all begins, the process of feeding cards into a computer i
 [03:27:39] Art Bell:  
 Yeah. Well, all right. Thank you. I know you're a Collier booster and a vote fraud person. And I know that's a track you keep going down repeatedly in call after call. And I'm only resistant to the degree that I think it is not as widespread as James Collier and obviously yourself feel that it is. It let me repeat, it does not need to be. It simply doesn't need to be. It would be an enormous job in the first place to have the kind of a level of fraud that you are suggesting occurs in elections. But more importantly, as I keep saying, they don't need to. It's all rigged anyway. The system ensures that. International line, you're on the air.
 
-[03:28:31] Caller 18 (Ross):  
+[03:28:31] Caller 18 (Ross Dowe):  
 It's Ross Dowe, Australia, with another little report for you.
 
 [03:28:33] Art Bell:  
 Ah, yes, sir. How's everything down under this morning?
 
-[03:28:37] Caller 18 (Ross):  
+[03:28:37] Caller 18 (Ross Dowe):  
 Well, it's evening here. Good morning.
 
 [03:28:39] Art Bell:  
 Sorry about that.
 
-[03:28:41] Caller 18 (Ross):  
+[03:28:41] Caller 18 (Ross Dowe):  
 That's okay. Australia, Melbourne. Sorry, Victoria, Australia has experienced a tornado, which we don't normally experience in Australia. It's a very rare event, if ever recorded before.
 
 [03:28:55] Art Bell:  
 Well, it is not rare here, but we have had more tornadoes this year than any year in my living memory.
 
-[03:29:02] Caller 18 (Ross):  
+[03:29:02] Caller 18 (Ross Dowe):  
 Yes, we normally get cyclones, which come off the ocean, which is up north. Now, Victoria is down the south part of Australia. A little place called Wonthaggi has had a little visit and was ripped up by a small tornado, which is a bit of an eye-opener for us, and we've got another little matter to ask you, but Art is that there's been recent reports about the Leonid meteor storm turning up on the 17th of November.
 
 [03:29:31] Art Bell:  
 Oh yes, it's going to be the biggest meteor storm in 33 years, or maybe even longer.
 
-[03:29:39] Caller 18 (Ross):  
+[03:29:39] Caller 18 (Ross Dowe):  
 What would happen to us all? It would probably cause a stock market crash, and we're in trouble.
 
 [03:29:44] Art Bell:  
 Well, it's strange you would say that because it is putting at risk about 500 satellites that transfer funds overnight as we sleep from market to market, and a lot of those satellites could suddenly go. Listen, can you hold on?
 
-[03:30:04] Caller 18 (Ross):  
+[03:30:04] Caller 18 (Ross Dowe):  
 Sure.
 
 [03:30:05] Art Bell:  

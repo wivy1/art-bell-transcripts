@@ -416,7 +416,7 @@ You never did that.
 No, I ended up getting busted before that.
 
 [00:25:26] Art Bell:  
-Okay, but you did do. I guess you got to do one exper or some experiments with one transformer wired up.
+Before that. Okay, but you did do. I guess you got to do one exper or some experiments with one transformer wired up.
 
 [00:25:36] Michael Marcum:  
 Yep. And well, basically these days I know to use some sort of ballast or whatever because if you short it out without a ballast, it’ll draw about 20 times what it’s rated for.
@@ -2385,10 +2385,10 @@ Basically, it more or less rides. Well, it's riding riding the center of the gra
 Wow. Wow, this whole thing is so incredible.
 
 [02:25:28] Michael Marcum:  
-And luckily, I guess, luckily, it's as far as stability goes. It's not dumping me in the middle of something, so that's actually good. That's actually why what I was worried about. Okay, are all these hamsters? Are they end up in? It's like are they end up in the middle of the parking lot or whatever? I mean, literally buried in the asphalt.
+And luckily, I guess, luckily, it's as far as stability goes. It's not dumping me in the middle of something, so that's actually good. That's actually why what I was worried about. Okay, are all these hamsters? Are they end up in? It's like are they end up in the middle of the parking lot or whatever? I mean, literally buried in the asphalt. So.
 
 [02:25:49] Art Bell:  
-So maybe when you die, madman, you'll walk through the pearlys, and there will be a whole bunch of hamsters and guinea pigs staring at you. Kenny, hello there, Kenny, wherever you are on Skype.
+Yeah. Maybe when you die, madman, you'll walk through the pearlys, and there will be a whole bunch of hamsters and guinea pigs staring at you. Kenny, hello there, Kenny, wherever you are on Skype.
 
 [02:26:07] Caller 12 (Kenny):  
 Hey, how's it going?

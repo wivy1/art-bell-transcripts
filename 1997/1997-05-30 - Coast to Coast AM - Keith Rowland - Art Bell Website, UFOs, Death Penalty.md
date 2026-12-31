@@ -848,10 +848,22 @@ And I took their logo off their website, and I doctored it up a little bit, kind
 Yes.
 
 [00:46:41] Keith Rowland:  
-And so that got posted up there, and we had it up there for the day, for 24 hours, and then we took it down. And then I took all of the email comments that you and I had collected, and I posted it on the page below this, and I put a link up there saying you know here was our April Fool's page joke with all the comments that we had, and I had you know probably 30, 40, 50 email messages of people describing the shock and disbelief and comments that they were making as they had read the page. And we put up that up there for about a week, and then I removed the link off of the homepage so that you couldn't see it anymore, but I did leave the page up on the website on the file server. And then
+And so that got posted up there, and we had it up there for the day, for 24 hours, and then we took it down. And then I took all of the email comments that you and I had collected, and I posted it on the page below this, and I put a link up there saying you know here was our April Fool's page joke with all the comments that we had, and I had you know probably 30, 40, 50 email messages of people describing the shock and disbelief and comments that they were making as they had read the page. And we put up that up there for about a week, and then I removed the link off of the homepage so that you couldn't see it anymore, but I did leave the page up on the website on the file server.
 
 [00:47:21] Art Bell:  
-You got a letter of thank you from the FBI, who really got a kick out of that down in San Diego, right?
+And then
+
+[00:47:22] Keith Rowland:  
+So-
+
+[00:47:22] Art Bell:  
+you got a letter of thank you from the FBI, who really got a kick out of that
+
+[00:47:26] Keith Rowland:  
+Yeah.
+
+[00:47:26] Art Bell:  
+down in San Diego, right?
 
 [00:47:27] Keith Rowland:  
 Approximately 30 days later, dated May the 9th, we got a letter sent to Myron, who is my partner in the operation here, who was the official name that was on the domain name at the time. And they wrote a letter to him, dear Mr. McLeod, on April the 1st, 1997. An altered news release depicting the official seal of the Federal Bureau of Investigation had been downloaded and altered to appear on the Art Bell website as an April Fool's joke. So they knew all about it here. Yes, your name appears as administrative contact for the Art Bell page. Please be aware, regardless of intention or the appearance of a disclaimer, misuse of the FBI name and/or seal without authorization of the FBI is punishable by law. Apparently, I should have asked permission. Although the aforementioned joke can no longer be reached via the home page, it is accessible at, and they give the direct address, and should be removed immediately to avoid further contact from the FBI. And they say they close with the U.S. Attorney's Office, San Diego, has also been appraised of this matter, apprised of this matter, and it's signed by Special Agent in Charge. So my plan was, okay, I will remove the April Fool's joke page and I will post their letter because now I no longer have to take it from their website. I actually posted the one they sent me, so. So
@@ -2098,11 +2110,11 @@ And the minute I do, it'll be up there.
 [01:51:00] Caller 34 (Bill):  
 Okay. And how about the Vatican building the observatory on Mount Graham? Have you heard anything about that?
 
-[01:51:06] Art Bell:  
-Of course, it's a fact. It's done.
+[01:51:05] Art Bell:  
+That's- Of course, it's a fact. It's done.
 
 [01:51:08] Caller 34 (Bill):  
-Yeah, I know. Well, what I'm
+Yeah, I know. Well, what I'm wanting to know-
 
 [01:51:10] Art Bell:  
 What's to hear? They control it.
@@ -2714,10 +2726,10 @@ I have a girlfriend who's blind, and her husband, who is a computer whiz. I mean
 I am.
 
 [02:24:46] Caller 47:  
-I think you underestimate yourself. You know more than I do. You're on the web, but I'm curious. Just I wish Keith. I could have caught when Keith was there, but if
+I think you underestimate yourself. You know more than I do. You're on the web, but I'm curious. Just I wish Keith. I could have caught when Keith was there, but if he's listening-
 
 [02:24:57] Art Bell:  
-He's listening, let's make it simple. What would you have asked?
+What would- Well, look, let's make it simple. What would you have asked?
 
 [02:25:00] Caller 47:  
 I would have asked. You know, considering I wonder first of all how many blind people are actually using the web. I don't know if she's. I know she uses it, but I think she goes through her husband. I don't think she actually does.

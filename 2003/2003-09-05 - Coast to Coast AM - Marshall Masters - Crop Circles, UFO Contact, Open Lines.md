@@ -424,6 +424,9 @@ Indeed, but the most advanced ones have always been in Britain or in that area.
 [00:37:54] Marshall Masters:  
 Yes, and I believe it's because England is specifically conducive to the formations of sophisticated crop circles. They tend to form over England's. England has a very large aquifer system, and these are very old farmlands. And it's just like you know, if you're a photographer, and you have a choice between Kodak film or something that they're using in China. You go for the Kodak film.
 
+[00:38:22] Art Bell:  
+Mm-hmm.
+
 [00:38:23] Marshall Masters:  
 All right, and so it's the same difference here. I think England is
 
@@ -653,10 +656,7 @@ Yes, we did.
 So maybe you're right. Maybe we are ready, and maybe the fact that we're ready means it's about to happen.
 
 [00:53:34] Caller 3:  
-Great, Art, and JC. If you get a chance, call in.
-
-[00:53:37] Caller 3:  
-Have a good one.
+Great, Art. And JC, if you get a chance, call in. Have a good one.
 
 [00:53:38] Art Bell:  
 Yeah, you have a good one too. Oh, by the way, do you remember Mel's Hole? How many of you remember Mel's Hole? After the whole Mel's Hole thing, somebody in humor-this is in humor-sent me this really funny sound. I have spent a long time laughing at this sound. It is Supposedly, the sound of a cat being, without ceremony, tossed in Mel's hole. And you just you got to listen to the sound. And then there's this second sound when the cat presumably gets down, you know, five or six thousand yards or something into the well. And there's this second little pathetic sound. Listen carefully. Here we go. Cat into Mel's well. There he goes. Now listen. People will inevitably send me email. Oh, that's so cruel. How could you put that on the air? Let's throw him in one more time. It's the second sound that gets me every time. Anyway, I just happened to find that earlier tonight. You're on the air, Coast to Coast AM, on the West of the Rockies line. Hi.
@@ -809,10 +809,16 @@ What did they tell me?
 That's right.
 
 [00:58:40] Caller 4:  
-Well, I had to make it down to the beach, way, way far away, about 4 miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So you know, I just wait. Right, and
+Well, I had to make it down to the beach, way, way far away, about 4 miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So, you know, I says, "Wait a minute."
 
-[00:59:06] Art Bell:  
-In the interest of time, try and answer my question. What did they tell you?
+[00:59:05] Art Bell:  
+All right. In the interest of time, try-
+
+[00:59:08] Caller 4:  
+Pardon?
+
+[00:59:08] Art Bell:  
+And answer my question. What did they tell you?
 
 [00:59:10] Caller 4:  
 Okay, all right. I'll cut right to the chase.
@@ -872,7 +878,13 @@ So you think that the guys in the triangular craft are not our friends?
 Guys and gals.
 
 [01:01:20] Art Bell:  
-Well, okay, guys and gals. And then the ones
+Well, okay, guys, I mean-
+
+[01:01:21] Caller 4:  
+Guys and gals.
+
+[01:01:21] Art Bell:  
+And the ones-
 
 [01:01:22] Caller 4:  
 Make that clear, because I
@@ -1732,10 +1744,16 @@ I think that they're not aware of the effect that they have on men, and that the
 Oh, I don't know about that. I think women are generally aware of the effect they have on men.
 
 [01:40:27] Caller 17 (Mary):  
-Well, in a general way, but not specifically. So I think that if men want their daughters to be safe, they ought to tell them how to protect themselves. I said they shouldn't shouldn't. But
+Well, in a general way, but not specifically. So I think that if men want their daughters to be safe, they ought to tell them how to protect themselves. I said they shouldn't-
 
 [01:40:41] Art Bell:  
-Generally, you think women? Expose themselves so much. Women? Oh, I've got it. All right, so women should women should cover up.
+But generally, you think women-
+
+[01:40:42] Caller 17 (Mary):  
+Expose themselves so much.
+
+[01:40:44] Art Bell:  
+Women sh- Oh, I've got it. All right, so women should cover up.
 
 [01:40:49] Caller 17 (Mary):  
 A little bit more.
@@ -1969,13 +1987,25 @@ Okay.
 I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my 30 years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within 10 feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. They had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation and then immediately, I would say within 30 seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
 
 [01:54:23] Art Bell:  
-You've got the
+You've got-
 
 [01:54:24] Caller 20 (Gary):  
-Wobbly effect was considered the only way physics can describe that.
+The wobbly effect was considered-
+
+[01:54:26] Art Bell:  
+You-
+
+[01:54:26] Caller 20 (Gary):  
+The only way physics can describe that aspect.
 
 [01:54:28] Art Bell:  
-You've got legitimate investigators on your case. Who?
+You've got legitimate investigators on-
+
+[01:54:30] Caller 20 (Gary):  
+Yes, I do.
+
+[01:54:31] Art Bell:  
+On your case. Who?
 
 [01:54:32] Caller 20 (Gary):  
 I have a Mister Jim Cross who was originally associated with MUFON and now is doing independent research.
@@ -2164,10 +2194,10 @@ Any doubt in your mind about what you saw?
 Well, I've never seen any military craft like that. So, but I always wondered what yours looked like. I kept hearing that you've seen some, but is that similar to what you saw?
 
 [02:01:30] Art Bell:  
-We have seen two. One was a triangular craft which flew directly over our heads. The other was a disc, a very bright silver disc in the contrail of an airplane, which then eventually moved off to the south at a very rapid pace. So we've seen two. One one was triangular, dark, stealthy, totally quiet, and impossible-you know-defying gravity. Yeah,
+We have seen two. One was a triangular craft which flew directly over our heads. The other was a disc, a very bright silver disc in the contrail of an airplane, which then eventually moved off to the south at a very rapid pace. So we've seen two. One one was triangular, dark, stealthy, totally quiet, and impossible-you know-defying gravity. So-
 
 [02:01:56] Caller 22 (Joanne):  
-That's what I thought this was, and I was sitting on the hood of my car, and people are driving by, and no one else is stopping, and it's like, okay, you know, I just wish someone else had seen it with me, but I still don't believe it was a military craft. I've never seen anything move like that, and I've seen Harriers do their vertical lift, and they're not silent. So,
+Yeah, that's what I thought this was, and I was sitting on the hood of my car, and people are driving by, and no one else is stopping, and it's like, okay, you know, I just wish someone else had seen it with me, but I still don't believe it was a military craft. I've never seen anything move like that, and I've seen Harriers do their vertical lift, and they're not silent. So,
 
 [02:02:17] Art Bell:  
 Well, I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
@@ -2473,7 +2503,13 @@ Oh, the cat.
 Yes,
 
 [02:20:00] Art Bell:  
-The cat. You mean? That poor cat. It's that second one that gets me.
+The cat. You mean-
+
+[02:20:10] Caller 27 (Mark):  
+That poor cat.
+
+[02:20:11] Art Bell:  
+It's that second one that gets me.
 
 [02:20:13] Caller 27 (Mark):  
 I know, huh?
@@ -2482,7 +2518,16 @@ I know, huh?
 Yeah.
 
 [02:20:15] Caller 27 (Mark):  
-The thing is, people say the poor cat. Well, you know what I say? Oh, poor hell!
+The thing is, people say, "The poor cat." Well-
+
+[02:20:18] Art Bell:  
+Yeah.
+
+[02:20:18] Caller 27 (Mark):  
+You know what I say? Oh, poor hell!
+
+[02:20:21] Art Bell:  
+Oh-ho.
 
 [02:20:21] Caller 27 (Mark):  
 When that cat gets down there, there's going to be hell to pay.
@@ -2675,8 +2720,11 @@ Ah, the object that SOHO took a photograph of was a winged object. Yes.
 [02:25:22] Caller 29 (Tony):  
 And winged object, you would think, would be like angelic.
 
+[02:25:27] Art Bell:  
+Hmm.
+
 [02:25:28] Caller 29 (Tony):  
-And if it's to believe. the belief might be in Jesus. It might be because if it's coming from constellation Pisces,
+And if it's to believe, the belief might be in Jesus. It might be because if it's coming from constellation Pisces,
 
 [02:25:39] Art Bell:  
 All of that might be. But I mean, if you're coming at this from the direction, I think you're coming at it from. Then you should also be well aware. The Bible says all this sort of stuff is wicked, evil nonsense.

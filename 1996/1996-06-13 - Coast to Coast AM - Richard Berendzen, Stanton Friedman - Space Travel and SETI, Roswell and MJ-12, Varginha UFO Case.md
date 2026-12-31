@@ -1124,7 +1124,13 @@ Absolutely, I mean nobody expected anything like that, and moreover, you know th
 What about the comet yet to come? I think in about a year, less than a year, a comet Hale-Bopp.
 
 [01:49:00] Richard Berendzen:  
-Actually, it's up there right now. It's difficult to see, but it can be seen, and I know you are quite a computer buff. There is a homepage for Hale-Bopp, and also the Sky and Telescope magazine has a homepage, and you can obtain the coordinates for it. And so anyone who's listening, who's an amateur astronomer and would like to take a look, you can find it. It is about seventh magnitude, which means that it is too difficult to be you can't see with your naked eye, but you can see it easily with a pair of binoculars. It is best seen, however, in about six or eight months. It'll be a delight, I think, by January or February of next year. And the current estimates are that it's going to totally outshine Hyakutake, which was pretty spectacular.
+Actually, it's up there right now. It's difficult to see, but it can be seen, and I know you are quite a computer buff.
+
+[01:49:08] Art Bell:  
+I am.
+
+[01:49:09] Richard Berendzen:  
+There is a homepage for Hale-Bopp, and also the Sky and Telescope magazine has a homepage, and you can obtain the coordinates for it. And so anyone who's listening, who's an amateur astronomer and would like to take a look, you can find it. It is about seventh magnitude, which means that it is too difficult to be you can't see with your naked eye, but you can see it easily with a pair of binoculars. It is best seen, however, in about six or eight months. It'll be a delight, I think, by January or February of next year. And the current estimates are that it's going to totally outshine Hyakutake, which was pretty spectacular.
 
 [01:49:50] Art Bell:  
 How bright do they guess, or would you guess, and there is a lot of guessing involved because you never know what kind of outgassing they're going to be doing, I guess.
@@ -1252,22 +1258,40 @@ Well, after all, I live near San Francisco. Doesn't everybody move from there to
 Yes,
 
 [01:58:47] Stanton Friedman:  
-And I travel all over the place anyway, and I'm near the American border, and I mention that because my post office box is in Maine, and people say, "Well, wait a minute, wait a minute. You said New Brunswick, you give out an address in Maine. What, you know, what's going on here?" Well, it's convenient and close, and Americans don't know postage is higher to Canada than
+And I travel all over the place anyway, and I'm near the American border, and I mention that because my post office box is in Maine, and people say, "Well, wait a minute, wait a minute. You said New Brunswick, you give out an address in Maine. What, you know, what's going on here?" Well, it's convenient and close, and Americans don't know postage is higher to Canada than-
 
 [01:59:06] Art Bell:  
-Sure
+Sure.
 
 [01:59:07] Stanton Friedman:  
-Is to the state. So it's a great place. I recommend it, not in the winter time, but University of New Brunswick and all that stuff.
+Than it is to the state. So it's a great place. I recommend it, not in the winter time, but University of New Brunswick and all that stuff.
 
 [01:59:14] Art Bell:  
 For about two months a year, it's nice.
 
 [01:59:17] Stanton Friedman:  
-Actually, for about five months a year. Five months a year. All right.
+Actually, for about five months a year,
 
-[01:59:21] Art Bell:  
-Look, there may be a lot of people who don't know who you are, Stan. You are well, of course. It's always possible. You are a nuclear physicist. Give us a little bit about your background.
+[01:59:18] Art Bell:  
+Five months a year.
+
+[01:59:19] Stanton Friedman:  
+It's nice.
+
+[01:59:20] Art Bell:  
+All right, look, there may be a lot of people who don't know who you are, Stan. You are-
+
+[01:59:25] Stanton Friedman:  
+Really?
+
+[01:59:26] Art Bell:  
+Well, of course, yeah, it's always possible. You are a nuclear physicist. Give us a little bit about your-
+
+[01:59:31] Stanton Friedman:  
+Okay.
+
+[01:59:32] Art Bell:  
+Your background.
 
 [01:59:33] Stanton Friedman:  
 Bachelor's and master's degrees in physics from the University of Chicago. Carl Sagan and I were classmates for 3 years, even though we're on opposite sides of the UFO fence. Then I've had a sort of weird career: 14 years in industry, working only on eventually canceled, very advanced, highly classified nuclear and space system development programs, things like nuclear airplanes, fission and fusion rockets, nuclear power plants for space. Little companies like General Electric, Westinghouse, General Motors, TRW Systems, Aerojet General. I was an itinerant physicist, as it turned out. I didn't intend to be, but that's what happened. I got interested in flying saucers in 1958, a long time ago, just by reading a book and then reading a bunch more books, and I'm a little slow. I gave my first lecture in 1967. I found I enjoyed it. The public liked it. Much more important to me, the professional groups to which I spoke-engineering societies, Los Alamos National Laboratory sections of the American Institute of Aeronautics and Astronautics-that sort of group responded so well that when the bottom fell out of the nuclear and space system business in 1970, I went full time as a speaker. I continued that until 1982. That I did a lot of nuclear consulting and stuff, and I kept up the lecturing, the writing, the investigating. Even got what you believe research grants for UFO investigation, Which were pretty rare back then.
@@ -1414,7 +1438,13 @@ And a couple comes up to me after a full house lecture and says, "Ever hear anyt
 Right.
 
 [02:12:03] Stanton Friedman:  
-And Bill had a story from an English actor, actually a Canadian, but he went. He lives in England. He's still alive. I talked to him a couple months ago. Hughie Green. He on the radio heard stories about a crashed flying saucer while heading toward Philadelphia from Los Angeles, when he got to Philadelphia, nothing. He could pin down the date: end of June, early July, 1947. Bill went to the University of Minnesota Library, started going through all the newspapers, and there was the story. A lot of people think because the article has been seen so many times on television that the story only appeared in the Roswell Daily Record, hardly one of the world's great newspapers. Matter of fact, probably the best newspaper in Roswell today because it's the only one. But anyway, actually, it appeared in the Chicago Daily News.
+And Bill had a story from an English actor, actually a Canadian, but he went. He lives in England. He's still alive. I talked to him a couple months ago. Hughie Green. He on the radio heard stories about a crashed flying saucer while heading toward Philadelphia from Los Angeles, when he got to Philadelphia, nothing. He could pin down the date: end of June, early July, 1947. Bill went to the University of Minnesota Library, started going through all the newspapers, and there was the story. A lot of people think because the article has been seen so many times on television that the story only appeared in the Roswell Daily Record, hardly one of the world's great newspapers. Matter of fact, probably the best newspaper in Roswell today because it's the only one. But anyway,
+
+[02:12:52] Art Bell:  
+Actually, it's a-
+
+[02:12:52] Stanton Friedman:  
+It appeared in the Chicago Daily News.
 
 [02:12:54] Art Bell:  
 Actually, it's a good newspaper. We're on the air in Roswell too.
@@ -1834,10 +1864,10 @@ I mean that's valuable stuff, and I better add that we have military satellites 
 The KH series.
 
 [02:47:39] Stanton Friedman:  
-Yeah, these guys are looking for reentries. You know, if it's somebody else's missile, you certainly want to know that. That's
+Yeah, these guys are looking for reentries. You know, if it's somebody else's missile, you certainly want to know that. But-
 
 [02:47:48] Art Bell:  
-Right.
+That's right.
 
 [02:47:48] Stanton Friedman:  
 So you could have an alert system, and we undoubtedly have a reward system. Anybody around the planet, hey, if something comes down, ours, theirs, anybody. Remember, you got to recover your own too, because you don't want the other guy to recover it.
@@ -2208,11 +2238,11 @@ I really don't know. I have daily contact with journalists out of Brazil. This i
 [03:10:19] Stanton Friedman:  
 Well, I may be pronouncing it wrong. It's V A R G I N H A.
 
-[03:10:27] Art Bell:  
+[03:10:28] Caller 9:  
 Varginha. Okay.
 
 [03:10:29] Stanton Friedman:  
-Yeah, Madogrosso, MG.
+Yeah, Mato Grosso, MG.
 
 [03:10:32] Caller 9:  
 Okay.

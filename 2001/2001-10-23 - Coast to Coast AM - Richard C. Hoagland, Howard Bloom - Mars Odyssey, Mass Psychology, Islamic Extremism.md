@@ -596,15 +596,15 @@ Maybe not, but this is a symbolic war.
 It is totally symbolic, and you know you got to read the piece. I mean, obviously, I can't expect you to believe me unless you read the documentation. But the most interesting thing about what we did was a few days after what we did was put on the web, Saddam Hussein, you know that other nasty guy, wrote a response to an email from someone who just sent him an email saying, "Why can't we all get along?" It's obviously propaganda. It's obviously his chance to tout the Arab cause, right? But he mentions in several places in his very long email, which is posted on several websites, the Crusades. It's like they've suddenly all gotten on the same page. They're taking this and they're saying it's a thousand-year-old thing between us, and it won't be over until one of us is dead.
 
 [00:43:29] Art Bell:  
-Yes, the message from Osama, delivered by one of his henchmen to Al Jazeera, was used that exact phrase. As yes,
+Yes, the message from Osama, delivered by one of his henchmen to Al Jazeera, was- used that exact phrase, as a matter of fact.
 
-[00:43:39] Richard C. Hoagland:  
-Al Zawahiri,
+[00:43:40] Richard C. Hoagland:  
+Yes, and Al Zawahiri
 
-[00:43:41] Art Bell:  
-Crusades
+[00:43:42] Art Bell:  
+Crusades.
 
-[00:43:42] Richard C. Hoagland:  
+[00:43:43] Richard C. Hoagland:  
 Is the more dangerous of the two. Art, he is the guy who really wants a holy jihad for the end of Armageddon. He wants to bring on Armageddon. He has said that, and
 
 [00:43:56] Art Bell:  
@@ -2115,16 +2115,22 @@ And we have to pull the drama off in a way that creates, you know, when you're a
 Maybe we drop leaflets saying all the virgins are gone.
 
 [02:44:56] Howard Bloom:  
-Well, or we drop leaflets claiming to be written by somebody who has actually been to paradise and has channelled himself back in some form through Amadi.
+Well, or we drop leaflets claiming to be written by somebody who has actually been to paradise and has channelled himself back
 
 [02:45:13] Art Bell:  
+Oh, that's-
+
+[02:45:13] Howard Bloom:  
+In some form through Amadi,
+
+[02:45:15] Art Bell:  
 That's good, Howard.
 
-[02:45:14] Howard Bloom:  
-Oh my God, there weren't seventy virgins here. This is a parched wasteland.
+[02:45:16] Howard Bloom:  
+And who says, "Oh my God, there weren't seventy virgins here. This is a parched wasteland."
 
-[02:45:17] Art Bell:  
-That's really good. I like that a lot. In fact, there were no women at all.
+[02:45:18] Art Bell:  
+That's good. That's really good. I like that a lot. In fact, there were no women at all.
 
 [02:45:25] Howard Bloom:  
 Right.

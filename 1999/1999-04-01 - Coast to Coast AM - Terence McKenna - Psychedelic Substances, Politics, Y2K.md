@@ -324,7 +324,7 @@ If DMT is indeed the coach that drives NDEs, then what does that tell us, if any
 Well, I thought a lot about that. If we take the evidence seriously, the DMT state seems to indicate some kind of hyperdimensional matrix that is actually inhabited by some kind of language-using form of energy that can at least relate to the presence of human beings. I've said maybe these were dead souls, an ecology of souls. This is certainly what shamans would claim. If that's true and can be verified by something as simple as a psychoactive drug experience that lasts 15 minutes, then we really scientifically at the end of the 20th century have been looking in all the wrong places. I think we have been looking in all the wrong places, and that the real frontier of science is the human mind and its potential. And we're not going to unlock that till we get over all this queasiness and hand-wringing on the issue of drugs and drug research and drug use and so forth and so on.
 
 [00:52:57] Art Bell:  
-Well, I guess you could either view the use of some of these hallucinogens as a peek at the other side, a peek at what lies beyond the physical, and truly lies beyond the physical. In other words, there are a lot of things that I believe our brains can do, after all, and I think it's Princeton and other prestigious universities - they're proving that the mind can affect random number generators. That we can do that. The proof is quite substantial, actually. But that's something that a conscious mind does. It's not something that a dead mind does. There are many other things that our living minds can do. For example, they can enable us to travel outside our bodies. I did it once. I know. Now it's true. You can, in effect, be outside your body. But I have not decided yet, Terence, whether that experience represents something that I will find after my mortal-
+Well, I guess you could either view the use of some of these hallucinogenics as a peek at the other side, a peek at what lies beyond the physical, and truly lies beyond the physical. In other words, there are a lot of things that I believe our brains can do, after all, and I think it's Princeton and other prestigious universities - they're proving that the mind can affect random number generators. That we can do that. The proof is quite substantial, actually. But that's something that a conscious mind does. It's not something that a dead mind does. There are many other things that our living minds can do. For example, they can enable us to travel outside our bodies. I did it once. I know. Now it's true. You can, in effect, be outside your body. But I have not decided yet, Terence, whether that experience represents something that I will find after my mortal-
 
 [00:54:08] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
@@ -2025,10 +2025,10 @@ Right.
 Well, you know, toad DMT source, right?
 
 [03:05:43] Terence McKenna:  
-Well, yeah, this is something we haven't mentioned maybe on the air.
+Well, yeah, this is something we haven't mentioned maybe on the air, but-
 
 [03:05:47] Caller 21 (Michael):  
-I thought maybe some- It's not too many toads left.
+I thought maybe you shouldn't men- It's not too many toads left.
 
 [03:05:52] Terence McKenna:  
 Well, we don't want to deplete the toads, but there are near relatives of DMT in some toads. Let's just put it like that.

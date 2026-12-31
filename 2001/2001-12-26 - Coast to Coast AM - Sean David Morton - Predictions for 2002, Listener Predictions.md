@@ -281,16 +281,22 @@ You mean our government? Our government will say something like, "The American p
 You got it.
 
 [00:25:31] Art Bell:  
-I love it. Goodbye, sir.
+I-
+
+[00:25:31] Caller 3:  
+I love it.
+
+[00:25:32] Art Bell:  
+Goodbye, sir.
 
 [00:25:33] Caller 3:  
-Thank you very much.
+Thank you very much. Good night, Art.
 
 [00:25:34] Art Bell:  
-Good night. You're welcome. Watch the sky. We don't have information on any specific part of the sky, but we do want we want you to keep your eyes on the sky. East of the Rockies, you're on the air. Hello.
+You're welcome. Watch the sky. We don't have information on any specific part of the sky, but we do want we want you to keep your eyes on the sky. East of the Rockies, you're on the air. Hello.
 
 [00:25:51] Caller 4:  
-Hello, how do I do?
+Hello, Art. How you doing?
 
 [00:25:52] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -407,16 +413,22 @@ I mean, we're already recessing at the moment, right?
 Yes, we are.
 
 [00:29:11] Art Bell:  
-Okay, I appreciate the call, sir. Thank you. Jeez, and they call him. You get upset that I call Ed Doctor Doom. What have we got so far? Two nuclear events. Then we've got a stock market prediction, and then Planet X. That would be really major. Then Wormwood, the biblical occurrence, would happen, and then a depression in Europe. And then, if that happened, the whole rest of the world. Not exactly upbeat so far, gang. Not exactly upbeat thus far. What's going on here? Is it going to be that bad a year? First-time caller line. You are on the air. Hello.
+Okay, I appreciate the call, sir. Thank you. Jeez, and they call him. You get upset that I call Ed Doctor Doom. What have we got so far? Two nuclear events. Then we've got a stock market prediction, and then Planet X. That would be really major. Then Wormwood, the biblical occurrence, would happen, and then a depression in Europe. And then, if that happened, the whole rest of the world. Not exactly upbeat so far, gang. Not exactly upbeat thus far. What's going on here? Is it going to be that bad a year? First-time caller line. You are on the air. Hello. Hello?
 
-[00:29:58] Caller 6 (Hank):  
-Hello. Good evening, Art. This is Hank from Phoenix.
+[00:29:59] Caller 6 (Hank):  
+Good evening, Art. This is Hank from Phoenix.
 
 [00:30:01] Art Bell:  
 Hello, Hank.
 
 [00:30:02] Caller 6 (Hank):  
-My prediction is yes, the United States will be in a full-blown depression by May 31st, 2002.
+My prediction is-
+
+[00:30:04] Art Bell:  
+Yes?
+
+[00:30:04] Caller 6 (Hank):  
+The United States will be in a full-blown depression by May 31st, 2002.
 
 [00:30:12] Art Bell:  
 Wow. Oh, hold on. Let me get this down. In depression by when? I'm sorry.
@@ -1910,10 +1922,10 @@ And of course, Art Bell has a link on his website to `delphiassociates.org`. 888
 There you go.
 
 [02:22:21] Art Bell:  
-Here we go. Indeed, first-time caller line. You're on the air with Sean David Morton.
+Here we go. Indeed, first-time caller line. You're on the air with Sean David Morton. Hi.
 
 [02:22:27] Caller 14 (Dean):  
-Hi, Art.
+Art?
 
 [02:22:27] Art Bell:  
 Yes,

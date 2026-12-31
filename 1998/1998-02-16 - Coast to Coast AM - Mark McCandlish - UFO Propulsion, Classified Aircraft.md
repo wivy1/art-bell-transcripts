@@ -101,7 +101,13 @@ Well, I've actually been inside the B-2 assembly facility at the Plant 42 Air Fo
 Hmm.
 
 [00:20:00] Mark McCandlish:  
-Of the signal, and so there has been some debate about that. There do seem to be some ways in which this can be ameliorated or fixed in terms of the way that the wings are shaped, or the way that the edge of the control surfaces are shaped, the kinds of paint and material that are applied to the outer surface of the aircraft, there are a lot of things that they can do. I mean, even some of the ideas that have been proposed sound like some of the stealth technology that you might have read about back in the '60s in Tom Swift novels, where they literally have receivers on one side of the aircraft to pick up the signal and transmit it out the other side of the aircraft, so it appears as though it's not even there. I mean, wow! Some of the things are as far fetched as that.
+Of the signal, and so there has been some debate about that. There do seem to be some ways in which this can be ameliorated or fixed in terms of the way that the wings are shaped, or the way that the edge of the control surfaces are shaped, the kinds of paint and material that are applied to the outer surface of the aircraft, there are a lot of things that they can do. I mean, even some of the ideas that have been proposed sound like some of the stealth technology that you might have read about back in the '60s in Tom Swift novels, where they literally have receivers on one side of the aircraft to pick up the signal and transmit it out the other side of the aircraft, so it appears as though it's not even there. I mean-
+
+[00:20:46] Art Bell:  
+Wow!
+
+[00:20:46] Mark McCandlish:  
+Some of the things are as far fetched as that.
 
 [00:20:49] Art Bell:  
 Well, you know that I saw something here in Nevada. I had a triangular object pass directly over my head at about 150 feet. It didn't fly, Mark. It was big. It was solid. It floated. That's the only word for it. Maybe doing all of 30 miles an hour, directly above me, and continued out across the valley. And I could have thrown a rock at this damn thing. And so that implies to me that we have propulsion systems that defy gravity. I don't know what else it implies. Unless this thing was from someplace else, then we have we've got anti-gravity. Do we have anti-gravity?
@@ -167,10 +173,16 @@ Well, you know, they do believe that, or at least many of the watchers who hang 
 Yes.
 
 [00:27:33] Mark McCandlish:  
-Now, I have talked to a number of people that believe that the more highly classified material and testing has been moved to either Northwestern Nevada or southwestern Idaho in that general area up there. In fact, I know of a personal friend who, as recently as 1992, actually had a sighting of a 600-foot-long V-shaped boomerang-like vehicle that apparently was having some kind of flight control problems and was hovering at a very strange angle near Cedarville, California, which is up in that same general area. In fact, if you drew a line from Redding, California, where I'm located, up through that part of the country, it would pass right through that same general area of northwestern Nevada and southwestern
+Now, I have talked to a number of people that believe that the more highly classified material and testing has been moved to either Northwestern Nevada or southwestern Idaho in that general area up there. In fact, I know of a personal friend who, as recently as 1992, actually had a sighting of a 600-foot-long V-shaped boomerang-like vehicle that apparently was having some kind of flight control problems and was hovering at a very strange angle near Cedarville, California, which is up in that same general area. In fact, if you drew a line from Redding, California, where I'm located, up through that part of the country, it would pass right through that same general area of northwestern Nevada and southwestern Idaho.
 
 [00:28:30] Art Bell:  
-Well, I'll tell you, test aircraft do crash. Now there have been a number of crashes near me, side of the mountain near me, and when it occurs, Mark, you don't get anywhere near it. Even if there's a road, a public road that goes near it, everything is completely cordoned and blocked off. They bring in these big vans. A lot of interesting things occur.
+Well, I'll tell you, test aircraft do crash. Now there have been a number of crashes near me,
+
+[00:28:38] Mark McCandlish:  
+Mm-hmm.
+
+[00:28:38] Art Bell:  
+Side of the mountain near me, and when it occurs, Mark, you don't get anywhere near it. Even if there's a road, a public road that goes near it, everything is completely cordoned and blocked off. They bring in these big vans. A lot of interesting things occur.
 
 [00:28:57] Mark McCandlish:  
 Sure.

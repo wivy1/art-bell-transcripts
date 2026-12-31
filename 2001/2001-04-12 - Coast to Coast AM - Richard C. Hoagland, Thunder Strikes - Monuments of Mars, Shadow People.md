@@ -1928,16 +1928,25 @@ There are protector spirits that protect the elementals, and those are not harmf
 Yeah,
 
 [01:56:24] Thunder Strikes:  
-They're mimics.
+They're mimers. They're mimickers.
 
 [01:56:25] Caller 3 (John):  
-Every single time.
+Every single time, yeah.
 
 [01:56:27] Art Bell:  
 Every single time, huh?
 
+[01:56:28] Thunder Strikes:  
+Yep.
+
 [01:56:28] Caller 3 (John):  
-Yep. And but the only thing I noticed in particular, I thought I was going to get robbed or something at first. You know, but it when it moved, it didn't make the branches crack.
+Yep. And but the only thing I noticed in particular, I thought I was going to get robbed or something at first.
+
+[01:56:34] Thunder Strikes:  
+Mm-hmm.
+
+[01:56:35] Caller 3 (John):  
+You know, but when it moved, it didn't make the branches crack.
 
 [01:56:44] Thunder Strikes:  
 That's correct because it's one with the forest.
@@ -2423,7 +2432,7 @@ Yeah.
 Well, hello and welcome.
 
 [02:13:26] Art Bell:  
-Yes,
+Yes, hello.
 
 [02:13:26] Caller 7:  
 Hi. How are you? I don't. I don't. I was just wondering what you would say to somebody who wanted to see shadow people.
@@ -2831,10 +2840,22 @@ Basically, it's the entire first shield of teachings, the first body of teaching
 All right, hold it right there then, and we'll be right back. I'm Art Bell. This is Coast to Coast AM. Don't forget, everybody, one more hour if your station gets it. If not, then you might ask for the pre-feeds. Every night we pre-feed three hours of the previous night's program, if your station has it.
 
 [02:21:58] Caller 10:  
-Maybe it was my fear that I was feeling, but I-
+Maybe it was my fear-
+
+[02:21:59] Thunder Strikes:  
+Yep. You bet.
+
+[02:22:00] Caller 10:  
+that I was feeling, but I-
 
 [02:22:01] Thunder Strikes:  
-It attached to you, hon, because it's part of your world. It's what you're, what you've assembled in your reality. It was a loved one.
+And it attached to you. It attached to you, hon, because it's part of your world. It's what you're-
+
+[02:22:05] Caller 10:  
+Yeah.
+
+[02:22:06] Thunder Strikes:  
+what you've assembled in your reality. It was a loved one.
 
 [02:22:09] Caller 10:  
 So you think it was just leftovers from my father's passing away?

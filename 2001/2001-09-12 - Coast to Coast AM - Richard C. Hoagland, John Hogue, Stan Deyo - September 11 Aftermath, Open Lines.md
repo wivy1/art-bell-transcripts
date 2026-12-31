@@ -408,13 +408,25 @@ Exactly. Exactly. So those two things tell me when I say the wrong side, I mean 
 All right.
 
 [00:46:58] Richard C. Hoagland:  
-So those two things indicate to me that there was some last-minute intervention, maybe on that exactly on that aircraft.
+So those two things indicate to me that there was some last-minute
+
+[00:47:03] Art Bell:  
+Intervention, maybe.
+
+[00:47:03] Richard C. Hoagland:  
+Problem on that- exactly, on that aircraft.
 
 [00:47:06] Art Bell:  
 Maybe, but that's a maybe. I you know
 
 [00:47:08] Richard C. Hoagland:  
-That that with the other one we absolutely know because we really took a vote.
+That- with the other one we absolutely know because
+
+[00:47:10] Art Bell:  
+We know.
+
+[00:47:10] Richard C. Hoagland:  
+We really took a vote.
 
 [00:47:11] Art Bell:  
 That's right. All right, Richard, I believe you have an announcement.
@@ -726,10 +738,10 @@ And it was kind of interesting, you know. Then we had a scare earlier that you k
 No, you wouldn't look like New York anymore. That's for sure.
 
 [01:08:43] Caller 9 (Steve):  
-And the thing about it too, it's like New York is such an international place. It's, I don't know. I mean, regardless of politics and lots of different things, obviously we are a target, and those two big trophies were a target, but it just seems like New York would be the one place the rest of the world wouldn't have a problem with. There is no racism, honestly, here. You know, we
+And the thing about it too, it's like New York is such an international place. It's, I don't know. I mean, regardless of politics and lots of different things, obviously we are a target, and those two big trophies were a target, but it just seems like New York would be the one place the rest of the world wouldn't have a problem with. There is no racism, honestly, here. You know, we don't riot over things.
 
 [01:09:10] Art Bell:  
-No too much of a melting pot for that. Much more too much of a melting pot for that. So there really isn't all that.
+No, too much of a melting pot for that. Much more too much of a melting pot for that. So there really isn't all that much racism.
 
 [01:09:16] Caller 9 (Steve):  
 And it just seems like what a weird target to be. You know, it's yeah, obviously we are the target.
@@ -963,7 +975,19 @@ That's what I thought.
 It is a fraud. I have looked through my computer graphics of all 36,000 words of everything Nostradamus ever said in prophecy. It is absolute fraud. It never was written in 1564, as it presumes in some of the indexes of this prophecy in Internet explanations.
 
 [01:24:10] Art Bell:  
-All right, let me ask you this, John. When I read it had, it sounded authentic. Now,
+All right.
+
+[01:24:10] John Hogue:  
+It is-
+
+[01:24:11] Art Bell:  
+All right.
+
+[01:24:11] John Hogue:  
+Yep.
+
+[01:24:11] Art Bell:  
+Let me ask you this, John. When I read it, it had- it sounded authentic. Now,
 
 [01:24:20] John Hogue:  
 Yes,
@@ -1087,10 +1111,16 @@ I'm sorry. I should have come back to you. I did put you on hold. I apologize. I
 That's correct because they want they're trying to follow what Bush is doing right now. He's meeting with a bunch of different countries right now and connecting up, making sure that they support us. Because what we're about to do, a lot of people will look at it just as bad as they are. Because there's going to be casualties. What we're going to do. If you remember Pearl Harbor, why the world looks at us, the Japanese attacked us. We used a new technology called the A-bomb on them, and it dropped them to their knees and it stopped it. If we do not do anything radical, it's going to happen again. Remember that building was attacked once, and we let it go. We said, okay, we're going to bring them back to justice, and look what happened now. They killed 50,000 Americans. We're going to have to send a message. We're going to have to tell the world that, hey, never do this to America, and this is what's going to happen to you. We're going to do something that the whole world's going to go, oh my God, they're serious.
 
 [01:31:28] Art Bell:  
-I,
+I-
 
 [01:31:28] Caller 12:  
-Bush is going to do. I do agree. Something incredibly serious, and the whole world's going to be just as scared and just as shaken about what we experienced just right now. Our country is going to take this ever from anyone ever again.
+That's what Bush is going to do.
+
+[01:31:29] Art Bell:  
+I do agree.
+
+[01:31:30] Caller 12:  
+He's going to do something incredibly serious, and the whole world's going to be just as scared and just as shaken about what we experienced just right now. Our country is going to take this ever from anyone ever again.
 
 [01:31:39] Art Bell:  
 Would you think that before we do anything at all, before we attack or whatever it is we're going to do, that we get a regular old declaration of war?
@@ -1453,10 +1483,10 @@ They're going to have to go in, find him, and take him out. Then after that, I c
 Oh no, no, and I totally agree. I mean, nuclear weapons, anything of that kind of mass should be left totally out of this.
 
 [01:59:08] Art Bell:  
-Yeah, but you know, to do the kind of damage that they did in New York, there, you would almost need a nuclear weapon.
+Yeah, but you know, to do the kind of damage that they did in New York, there, you would almost need a nuclear weapon. I-
 
-[01:59:14] Caller 17 (Jean):  
-I well, yeah, and I'm not even saying that we need to retaliate in kind as far as damage. I'm saying that what needs to be done for this kind of war is that we're going to have to go in on the ground. Bombing is fine, and we'll probably do that.
+[01:59:16] Caller 17 (Jean):  
+Okay. Yeah, well, yeah, and I'm not even saying that we need to retaliate in kind as far as damage. I'm saying that what needs to be done for this kind of war is that we're going to have to go in on the ground. Bombing is fine, and we'll probably do that.
 
 [01:59:28] Art Bell:  
 Yes.
@@ -1811,7 +1841,13 @@ I. It's actually, it's unimaginable. Except that you're, you know, you're absolu
 It's absolutely unbelievable. I can assure you that the whole country is stunned because we've also got 85 Australians, unfortunately, that are missing.
 
 [02:26:11] Art Bell:  
-85 Australians that that what were in the twin towers,
+85 Australians-
+
+[02:26:13] Caller 23:  
+Yes, in-
+
+[02:26:13] Art Bell:  
+That, what, were in the Twin Towers?
 
 [02:26:17] Caller 23:  
 Yes, some in the twin towers, but we know that a few of them were on those planes that actually crashed into the Pentagon and also the twin towers.
@@ -1994,10 +2030,10 @@ Of course it turned out to be nothing.
 But there is going to be a very great deal of that in the coming days. You know, a lot of copycat stuff around, and they know that any threat now is going to be taken very seriously. So there'll be a lot of nutcases out there trying to cause trouble.
 
 [02:35:55] Caller 25 (Vicki):  
-I know it's just trouble.
+I know. It's just-
 
 [02:35:59] Art Bell:  
-Is you've got to take them seriously.
+Trouble is, you've got to take them seriously.
 
 [02:36:00] Caller 25 (Vicki):  
 Yes, yes, and I just, you know, I want us to do something desperately, but I'd like, you said, I don't want a lot of innocent casualties.
@@ -2078,10 +2114,10 @@ And we were supposed to go in July, and I postponed it because of the heat.
 Well, you can't go now. That's for sure.
 
 [02:39:22] Caller 26 (Rita):  
-It's well, we were scheduled to go on Friday, and I spoke with the woman for the that put this package together today, and she said that today was the last day we could decide whether or not to change the other.
+It's well, we were scheduled to go on Friday, and I spoke with the woman for the that put this package together today, and she said that today was the last day we could decide whether or not to change the-
 
 [02:39:37] Art Bell:  
-You mean to say they will not, under the circumstances? Come on.
+Oh, brother. You mean to say they will not, under the circumstances? Come on.
 
 [02:39:43] Caller 26 (Rita):  
 Well, that's what I was surprised about. Since I had to decide today, so you know, either I go or not. And so I told her we would go ahead and go. And I'm really starting to feel uncomfortable again about doing this. My daughters are 12 and 14, and they're quite uncomfortable about the thought of getting on a plane at this time, which you know I am myself.

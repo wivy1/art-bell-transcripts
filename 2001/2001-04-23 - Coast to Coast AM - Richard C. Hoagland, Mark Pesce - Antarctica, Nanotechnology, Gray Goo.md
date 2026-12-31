@@ -485,13 +485,19 @@ Yep, yep, yep.
 So they have huge stores of salt at all the bases, for- to prevent dehydrating.
 
 [00:24:16] Art Bell:  
-Well, then why would they want the new doctor to fill pockets with salt? How much salt could you put in pockets anyway?
+Well, then why would they want the new doctor to fill pockets with salt?
 
-[00:24:22] Richard C. Hoagland:  
-You're getting out of the story.
+[00:24:18] Richard C. Hoagland:  
+And email-
+
+[00:24:19] Art Bell:  
+How much salt could you put in pockets anyway?
+
+[00:24:21] Richard C. Hoagland:  
+Well, you're getting out of the story.
 
 [00:24:23] Art Bell:  
-Oh.
+Oh. Sorry.
 
 [00:24:23] Richard C. Hoagland:  
 So the email came out and was picked up by the folks in New Zealand who are writing on the 70South board that we've sent everybody to. By the way, there's a whole story on Enterprise. If you want to see chronologically how this whole thing flows together, you go to `enterprisemission.com`.

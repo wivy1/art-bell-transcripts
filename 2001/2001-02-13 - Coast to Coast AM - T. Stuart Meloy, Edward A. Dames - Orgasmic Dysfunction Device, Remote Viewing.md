@@ -1337,16 +1337,28 @@ Not true.
 Not true.
 
 [01:39:02] Ed Dames:  
-Not true. That is not true. The reason that there's a whole set a whole history there that I'm that that that may or may not ever come to light, but that particular scenario is a good one. It's just as good as anything else. But there was a smaller incident that happened that really was the up the balance to threshold levels where Bobby Kennedy was actually instrumental in this. Bobby Kennedy was the one that convinced the Russians. It wasn't the calling the Russians bluff. The Russians really didn't think that John Kennedy was serious, because there was no really direct communication between the two leaders. Bobby Kennedy provided the middleman. Was the middleman for that? That's another story.
+Not true. That is not true. The reason that there's a whole set a whole history there that I'm that that that may or may not ever come to light, but that particular scenario is a good one. It's just as good as anything else. But there was a smaller incident that happened that really was the up the balance to threshold levels where Bobby Kennedy was actually instrumental in this. Bobby Kennedy was the one that convinced the Russians. It wasn't the calling the Russians bluff. The Russians really didn't think that John Kennedy was serious, because there was no really direct communication between the two leaders. Bobby Kennedy provided the middleman, was the middleman for that.
+
+[01:39:55] Art Bell:  
+I think that's right.
+
+[01:39:55] Ed Dames:  
+That's another story.
 
 [01:39:56] Art Bell:  
 Yeah, I do think that's right.
 
 [01:39:58] Ed Dames:  
-That's another story. When I want to intervention.
+That's another story. What I want to say is-
 
 [01:40:00] Art Bell:  
-Yeah, let's get to the intervention.
+Intervention. Yeah, let's get
+
+[01:40:01] Ed Dames:  
+Yeah.
+
+[01:40:01] Art Bell:  
+To the intervention.
 
 [01:40:02] Ed Dames:  
 The Navy was very was flummoxed because a lot some of the missiles, some of their submarine launched missile tests were failing again and again. Missile was coming up out was working fine out of the submarine, but the tests weren't going well. After that, 1,000 feet out of the tube, the missile punches breaks the surface of the water, and then about 1,000 feet later, has some real problems. Every time, well, that's not all that was there in out of the water. This tube, this missile, there was a glowing object. Many, many times for about oh upwards of a half a second, there was a glowing object that sometimes satellites would pick up during these missile tests, U.S. tests.

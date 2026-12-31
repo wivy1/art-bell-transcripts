@@ -1836,13 +1836,13 @@ You mean intelligent life?
 Yes, sir.
 
 [01:50:40] Richard C. Hoagland:  
-Yeah. Well, we're going to have problems anyway because science is look the way
+Yeah. Well, we're going to have problems anyway because science is- look, look. The way I look at this-
 
 [01:50:45] Art Bell:  
 Those are big ones. Those are really, really big ones.
 
-[01:50:48] Richard C. Hoagland:  
-So you've got JC calls you all the time. If JC were confronted tomorrow with evidence of a lunar civilization, do you think it would matter? Do you think it would matter a whit to him?
+[01:50:46] Richard C. Hoagland:  
+The way I look at this- so you've got JC calls you all the time. If JC were confronted tomorrow with evidence of a lunar civilization, do you think it would matter? Do you think it would matter a whit to him?
 
 [01:51:01] Art Bell:  
 No,
@@ -3557,10 +3557,22 @@ Yes,
 We have 17,923 views so far.
 
 [03:21:54] Art Bell:  
-Oh my! Now I've got. Hold on, we've got a caller, Richard, and then you. Caller, go.
+Oh my!
+
+[03:21:55] Richard C. Hoagland:  
+Now I've got-
+
+[03:21:56] Art Bell:  
+Caller- hold on, we've got a caller, Richard, and then you.
+
+[03:21:59] Richard C. Hoagland:  
+Okay.
+
+[03:22:00] Art Bell:  
+Caller, go.
 
 [03:22:00] Caller 19:  
-Thanks, Art. Thanks, Art. Very much, Richard. It's a pleasure. In addition to wondering, as I know Art must be, if we're ever going to find out actually where cats come from, my question for you, Richard, this is I was listening to the Steven Greer interview the other night, and this has been bugging me. And you're the perfect guy to run it by. Thinking back to the comments you had briefly earlier about the Book of Genesis, what if this is just my hypothesis? What if the information manipulators can't call them truth manipulators because the truth can't be manipulated? But the information manipulators. What if what they are afraid of is that the public finds out what they already know, which might be or is that the Bible, our understanding of religion, is true? Not that the truth flies in the face of religion, but our understanding of religion is actually true, and maybe that there's a judgment coming. I mean, Jesus. Everybody pretty much accepts that Jesus said, "You're going to do great things like I did, and you're going to do even bigger things than I did." I'm just wondering.
+Thanks, Art. Thanks, Art, very much. Richard, it's a pleasure. In addition to wondering, as I know Art must be, if we're ever going to find out actually where cats come from, my question for you, Richard, this is I was listening to the Steven Greer interview the other night, and this has been bugging me. And you're the perfect guy to run it by. Thinking back to the comments you had briefly earlier about the Book of Genesis, what if this is just my hypothesis? What if the information manipulators can't call them truth manipulators because the truth can't be manipulated? But the information manipulators. What if what they are afraid of is that the public finds out what they already know, which might be or is that the Bible, our understanding of religion, is true? Not that the truth flies in the face of religion, but our understanding of religion is actually true, and maybe that there's a judgment coming. I mean, Jesus. Everybody pretty much accepts that Jesus said, "You're going to do great things like I did, and you're going to do even bigger things than I did." I'm just wondering.
 
 [03:23:14] Richard C. Hoagland:  
 That's a very interesting perspective.

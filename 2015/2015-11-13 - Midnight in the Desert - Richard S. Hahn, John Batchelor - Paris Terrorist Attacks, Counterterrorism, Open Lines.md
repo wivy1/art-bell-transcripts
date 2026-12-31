@@ -575,10 +575,10 @@ And that's why I asked you if you saw anybody on the horizon who could do that.
 No, no, no, no! I look all the time.
 
 [00:58:31] Art Bell:  
-Well, then that's pretty tragic because this is going to wait
+Well, then that's pretty tragic because this isn't going to wait another eight years.
 
 [00:58:35] John Batchelor:  
-Another eight years. Heroes come out of crises. Ernest King, commander of the Pacific Fleet, 1941 to 1945.
+Well, now, no, Ar- Heroes come out of crises. Ernest King, commander of the Pacific Fleet, 1941 to 1945.
 
 [00:58:44] Art Bell:  
 They do tend to, I know.
