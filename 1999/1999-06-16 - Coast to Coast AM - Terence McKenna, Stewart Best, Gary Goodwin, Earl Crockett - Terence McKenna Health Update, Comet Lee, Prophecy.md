@@ -1737,7 +1737,7 @@ And I'm just kind of concerned because he talks about this King of Terror. But I
 Right.
 
 [02:24:14] Caller 4 (Andre):  
-But it also spells a Suleiman, and I did some anagramming and lexigramming with it. I came up with so many different things that it's like I'd almost rather like sit back and just see what's going to happen rather than try and say. And also, like you mentioned, in the year 1999, the seventh month. And actually, I've kind of noticed that it's not in there, and a lot of other people have translated it in the year 1999.
+But it also spells a Suleiman, and I did some anagramming and lexigramming with it. I came up with so many different things that it's like I'd almost rather like sit back and just see what's going to happen rather than try and say. And also, like you mentioned, in the year 1999, the seventh month. And actually, I've kind of noticed that it's not in there, and a lot of other people have translated it in the year 1999 and sev-
 
 [02:24:42] Art Bell:  
 Caller, caller, caller, caller. Hold on, we're at a break point.

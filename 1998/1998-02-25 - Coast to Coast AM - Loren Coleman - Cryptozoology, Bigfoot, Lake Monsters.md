@@ -1957,10 +1957,16 @@ With a lead-lined coffin.
 You wouldn't even want to consider what would have to be buried in a lead-lined coffin.
 
 [01:49:58] Caller 17:  
-Indeed. I just thought maybe he might have heard something about it. Good story.
+Indeed. I just thought maybe he might have heard something about it.
 
-[01:50:03] Art Bell:  
-Well, thank you. Yes, thank you. All right. Any final words for all the people out there who probably say this guy is a crackpot?
+[01:50:02] Loren Coleman:  
+Well, good story.
+
+[01:50:04] Caller 17:  
+Well, thank you.
+
+[01:50:05] Art Bell:  
+Yes, thank you. All right. Any final words for all the people out there who probably say this guy is a crackpot?
 
 [01:50:13] Loren Coleman:  
 Well, I think the evidence speaks for itself, and we're turning up, you know, 10 to 20 new mammals a year, and we have to just keep looking.

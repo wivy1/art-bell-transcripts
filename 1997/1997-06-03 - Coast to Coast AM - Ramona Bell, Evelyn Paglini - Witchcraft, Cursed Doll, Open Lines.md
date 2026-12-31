@@ -317,7 +317,7 @@ Civilian again, right?
 Mm-hmm.
 
 [00:35:54] Caller 1 (Jim):  
-You know, I still can't you know talk about some things, but I don't know that much anyway. I just took care of electricity, but anyway, now that I don't have that pressure on the Oscar Drewall. Go ahead and I'll also go ahead and tell some people about this. Maybe I'll contact Dr. Greer.
+You know, I still can't you know talk about some things, but I don't know that much anyway. I just took care of electricity, but anyway, now that I don't have that pressure on me, I figured, well, I'm- go ahead and- might as well go ahead and tell some people about this, and maybe I'll contact Dr. Greer.
 
 [00:36:09] Art Bell:  
 Well, maybe you ought to contact Dr. Greer, and maybe there are others who, among the 20 or 30, who no doubt are listening and who will now come forward, Jim.

@@ -1826,10 +1826,10 @@ P-I-X dot H-T-M-L. And then you can look at their photos right there.
 Okay. Well, he didn't have it right, did he?
 
 [02:13:54] Michael Horn:  
-I don't know. It was late.
+I don't know. It was late, so I'll give him-
 
 [02:13:55] Art Bell:  
-I'll get it. All right. I've got. I've got the.
+All right. I've got the photographs.
 
 [02:13:57] Michael Horn:  
 And you'll see. I think there's some cute photos there, but you'll notice that none of them are next to. Well, look.
@@ -2012,13 +2012,31 @@ You're able to utilize the energy of the entire Earth's atmosphere from the sunl
 This is a little, pardon me, but it's a small definition. These are people.
 
 [02:22:09] Art Bell:  
-It's a Michio Kakuism about the advance of civilization. They are going.
+It's a Michio Kakuism about the advance of civilization, so-
 
-[02:22:15] Michael Horn:  
-They're beyond this.
+[02:22:14] Michael Horn:  
+They are going- They're beyond this.
 
 [02:22:15] Art Bell:  
-They're beyond that. All right, caller, finish it off. Finish it off then. So he's saying yes. The answer is yes.
+They're beyond that. All right, caller-
+
+[02:22:17] Caller 3:  
+Okay-
+
+[02:22:18] Art Bell:  
+Finish it off.
+
+[02:22:18] Caller 3:  
+That's cool.
+
+[02:22:19] Art Bell:  
+Finish it off then. So he's saying yes.
+
+[02:22:20] Caller 3:  
+Okay, well-
+
+[02:22:21] Art Bell:  
+The answer is yes.
 
 [02:22:22] Caller 3:  
 Okay. Now what I want to know is if they have all this great technical and scientific and medical abilities, why didn't they just try to like regrow Billy's arm?

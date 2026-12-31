@@ -269,7 +269,13 @@ On the grass.
 A month later, in September, a computer technician named Juan Murati was walking to his car at five o'clock in the afternoon when he was frightened by a different creature.
 
 [00:06:43] Juan Murati (recording):  
-I have I have the feeling someone was looking at me, right? I take a glance and I see it, and I see the red big eyes, and I said, "El chupacabra," and I got you know worried and scared. So I kept looking to the car. I didn't want to show the animal. I had fear, so I kept walking. Then I took a second look, and I see right over there the other one, the the dry branch. Oh yeah. He was right there, and was sitting upright, not hanging down, upright.
+I have I have the feeling someone was looking at me, right? I take a glance and I see it, and I see the red big eyes, and I said, "El chupacabra," and I got you know worried and scared. So I kept looking to the car. I didn't want to show the animal. I had fear, so I kept walking. Then I took a second look, and I see right over there the other one, the the dry branch.
+
+[00:07:08] Linda Moulton Howe (recording):  
+Oh yeah.
+
+[00:07:09] Juan Murati (recording):  
+He was right there, and was sitting upright, not hanging down, upright.
 
 [00:07:14] Linda Moulton Howe (recording):  
 What, sitting on that branch?

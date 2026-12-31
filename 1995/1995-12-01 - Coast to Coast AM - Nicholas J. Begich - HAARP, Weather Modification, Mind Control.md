@@ -1916,13 +1916,25 @@ Yes.
 He's at his wits' end. The Bosnian foreign minister is real pale. I would have given my eye teeth to be an interpreter at these talks because they've had stuff rammed down their throat. Okay, so we're doing something that has nothing to do with helping anybody.
 
 [02:38:57] Art Bell:  
-Well, I'll tell you this: Richard Hoagland sent me a fax earlier in the day
+Well, I'll tell you this: Richard Hoagland sent me a fax earlier in the day and said-
 
 [02:39:02] Caller 20:  
-about the Roswell question.
+About-
+
+[02:39:03] Art Bell:  
+And said-
+
+[02:39:03] Caller 20:  
+Roswell in question-
 
 [02:39:05] Art Bell:  
-And well, the Roswell question connected with the Dayton results, and he simply said, "I told you so."
+And s-
+
+[02:39:05] Caller 20:  
+With the-
+
+[02:39:05] Art Bell:  
+Well, the Roswell question connected with the Dayton results, and he simply said, "I told you so."
 
 [02:39:12] Caller 20:  
 No, they. you know, the news media blackout, the whole thing is just really weird. I mean, the only quasi-interesting thing that Gore had to say was basically, if we don't help train them, then the Iranians will.

@@ -1558,10 +1558,22 @@ And then the photographer stands up on the stool to take our picture together, a
 Goes, "Damn!"
 
 [01:42:33] Paul Pearsall:  
-Dying. She says, "If he falls, I get his heart." So I don't need to make light of this, but transplant is a sacred thing.
+Dying. She says, "If he falls, I get his heart." So I don't need to make light of this, but-
+
+[01:42:42] Art Bell:  
+Well-
+
+[01:42:42] Paul Pearsall:  
+Transplant is a sacred thing.
 
 [01:42:43] Art Bell:  
-Yeah, I know, but I I you know in situations like that there has to still be humor. There's day-to-day life, and you're hoping for a heart, and so...
+Yeah.
+
+[01:42:44] Paul Pearsall:  
+And-
+
+[01:42:44] Art Bell:  
+I know, but I, you know, in situations like that there has to still be humor. There's day-to-day life, and you're hoping for a heart, and so I guess-
 
 [01:42:51] Paul Pearsall:  
 Especially in those units. I lived in that transplant unit. We call ourselves a tribe of the transplanted, and we would sit together late at night when the doctors wouldn't hear us because God forbid we would be referred to a psychiatrist. And these heart transplant patients would say, "We're going to tell you this story, but don't you tell anybody else, because there are heart transplant recipients out there who will hear this and say this guy is nuts." I've had anger from some of them.
@@ -2366,7 +2378,13 @@ About swinging through. So I think that-
 But you said nothing about the lungs.
 
 [02:38:15] Paul Pearsall:  
-Yeah, I think that there's a real so good rationale for what you're saying because I'm not so sure either that our model of the heart as just a pump is accurate either.
+Yeah, I think that there's a real so good rationale for what you're saying because-
+
+[02:38:19] Caller 3 (Susan):  
+Okay.
+
+[02:38:21] Paul Pearsall:  
+I'm not so sure either that our model of the heart as just a pump is accurate either.
 
 [02:38:24] Caller 3 (Susan):  
 No valve. Anyway, the other thing is, have you have you do you think that the Bach remedies out of England would be of any use for the people suffering from nightmares once they make their stories known and they're properly recorded as data and before their own system stabilizes, maybe they could be helped with those. And if that's not familiar, I can give you a couple quick references.

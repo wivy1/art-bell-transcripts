@@ -1452,13 +1452,25 @@ And so, when I turned my attention to this idea of Satan, what I describe can on
 As in evil.
 
 [01:48:03] Edward A. Dames:  
-No, don't. I came and say that cold
+No, don't. I can't even say that, Art.
 
 [01:48:05] Art Bell:  
-Not equaling evil. Cold equaling without emotion or without without emotions.
+Cold not equaling evil. Cold equaling-
 
-[01:48:09] Edward A. Dames:  
-Totally a-emotional. Completely a-emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I actually didn't establish an association between the term.
+[01:48:11] Edward A. Dames:  
+Without-
+
+[01:48:11] Art Bell:  
+Emotion.
+
+[01:48:12] Edward A. Dames:  
+Or without-
+
+[01:48:13] Art Bell:  
+Without emotion, without-
+
+[01:48:14] Edward A. Dames:  
+Without emotions. Totally a-emotional. Completely a-emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I actually didn't establish an association between the term.
 
 [01:48:39] Art Bell:  
 Well, you know, to a human being, Ed, a cold, beautiful, beautiful intellect, pure intellect, but utterly cold, would be evil. Would would it would seem evil? Because the only thing that gives us, with our intelligence, warmth is our emotion.

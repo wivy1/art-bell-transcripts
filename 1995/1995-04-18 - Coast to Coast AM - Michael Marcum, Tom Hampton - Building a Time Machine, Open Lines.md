@@ -2180,10 +2180,10 @@ Yeah.
 Yeah, book or, you know, some sort of just a technical manual or something like that. You know, or, well, theory manual.
 
 [01:19:46] Art Bell:  
-All right, there you go. Well,
+All right, there you go.
 
-[01:19:49] Michael Marcum:  
-Hector's. If I, I mean, there's all sorts of books out there like on this subject. So I don't know. That's like remains to be seen.
+[01:19:48] Michael Marcum:  
+Ah, well, it's, uh, heck, there's, uh, if I- I mean, there's all sorts of books out there like on this subject. So I don't know. That's like remains to be seen.
 
 [01:19:58] Art Bell:  
 Maybe if you on a larger scale get to try the experiment.

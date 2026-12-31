@@ -1506,12 +1506,16 @@ Blood of animals?
 That's a really good question. A really maybe a too good a question.
 
 [00:37:24] Morgan:  
-Mm-hmm. And blood from an animal will suffice with nothing else available, but it will not do the trick ultimately. Once you've had the taste of blood in your system, you need human blood,
+Mm-hmm. And blood from an animal will suffice with nothing else available, but it will not do the trick ultimately. Once you've had the taste of blood in your system, you need human blood.
 
 [00:37:37] Art Bell:  
-Brother.
+Mm, brother.
 
-Did you catch that caller?
+[00:37:38] Morgan:  
+Mm-hmm.
+
+[00:37:39] Art Bell:  
+Did you catch that, caller?
 
 [00:37:41] Caller 8 (Fred):  
 Yeah. Okay.

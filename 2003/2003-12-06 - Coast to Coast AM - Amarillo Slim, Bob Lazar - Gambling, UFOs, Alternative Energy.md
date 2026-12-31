@@ -2282,7 +2282,13 @@ That's better.
 I'm calling about the gravitational amplifier system. I'm interested in this because I'm a physics student, and I was thinking that kind of at the forefront of physics research now is kind of a push to detect gravitational waves, and which is a tough thing to do, and probably ultimately discover the gravitational particle, the graviton. And I was thinking about this three-pole system that you described as very directional, and maybe a gravitational current is involved. I was wondering if that maybe hints at why we can't figure out what is going on there. You have any thoughts on that?
 
 [02:21:12] Bob Lazar:  
-Well, this is more of the research I wanted to conduct while there. While I wanted to get down to the hardcore research and gravity and how the energy propagates by itself. And by the way, I don't believe there are gravitons. I don't believe there's particles involved. I don't believe it's even a wave-particle duality. You know, like light photons are. I you know I think this is well. It's it appears to be more of a wave effect and exactly how it propagates is, at least, I don't personally understand that. It almost seemed to propagate as microwaves did, since any time inside the craft, the gravity, the basic gravity wave was routed anywhere from the reactor to the amplifiers. It always traveled inside tuned pipes. So again, that implies at a specific frequency you should have some sort of gravitational effect if it's just a basic, you know, carrier wave of some sort. But you know that that doesn't appear to be true. So it's something. It's something more than that.
+Well, this is more of the research I wanted to conduct while there. While I wanted to get down to the hardcore research and gravity and how the energy propagates by itself. And by the way, I don't believe there are gravitons. I don't believe there's particles involved. I don't believe it's even a wave-particle duality. You know, like light photons are. I you know I think this is well. It's it appears to be more of a wave effect and exactly how it propagates is, at least, I don't personally understand that. It almost seemed to propagate as microwaves did, since-
+
+[02:21:54] Art Bell:  
+Hmm.
+
+[02:21:54] Bob Lazar:  
+Any time inside the craft, the gravity, the basic gravity wave was routed anywhere from the reactor to the amplifiers. It always traveled inside tuned pipes. So again, that implies at a specific frequency you should have some sort of gravitational effect if it's just a basic, you know, carrier wave of some sort. But you know that that doesn't appear to be true. So it's something. It's something more than that.
 
 [02:22:22] Art Bell:  
 Well, we know, don't we, that microwave can be carried in like oblong tubes, right? Waveguide.

@@ -1414,10 +1414,16 @@ That's enough, as you know, Art.
 Oh, wait a minute. No, no, nobody found him guilty on anything.
 
 [01:46:24] Caller 24 (Doctor Democrat):  
-Yes, they did. The committee. They found him
+Yes, they did. The committee. They found him-
 
 [01:46:26] Art Bell:  
-Three charges. No, no, no, no. No, the ethics committee is investigating Doc.
+No.
+
+[01:46:26] Caller 24 (Doctor Democrat):  
+Three charges.
+
+[01:46:27] Art Bell:  
+No, no, no, no. No, the ethics committee is investigating, Doc.
 
 [01:46:31] Caller 24 (Doctor Democrat):  
 No, Art. I beg to pardon with you.

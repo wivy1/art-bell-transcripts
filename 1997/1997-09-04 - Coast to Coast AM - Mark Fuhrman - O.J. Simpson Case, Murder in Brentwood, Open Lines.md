@@ -1433,7 +1433,25 @@ Oh, absolutely.
 You did.
 
 [02:29:37] Mark Fuhrman:  
-Oh yes, that was in the screenplay tapes for a fictional screenplay, and I'll bet you never guess what the name of the screenplay is. It's copyrighted. What is the name? Men against women. What a shock! Where did most of your information come from, sir? The media.
+Oh yes, that was in the screenplay tapes for a fictional screenplay, and I'll bet you never guess what the name of the screenplay is. It's copyrighted.
+
+[02:29:44] Art Bell:  
+What is the name? I-
+
+[02:29:44] Mark Fuhrman:  
+Men Against Women.
+
+[02:29:46] Art Bell:  
+Men-
+
+[02:29:46] Mark Fuhrman:  
+Men Against Women.
+
+[02:29:47] Art Bell:  
+Men against-
+
+[02:29:47] Mark Fuhrman:  
+What a shock! Where did most of your information come from, sir? The media.
 
 [02:29:52] Caller 6 (Michael):  
 Pardon me.

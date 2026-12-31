@@ -164,13 +164,13 @@ Well, I have no comment. I can't comment.
 I know.
 
 [00:29:29] Art Bell:  
-I don't even know what it is for sure. So you know, all of this is premature. But I think that it has some national security implications. It might have. Let me put it that way.
+I don't even know what it is for sure. So you know, all of this is premature. But I think that it has some national security implications. It might have. Let me put it that way, okay?
 
 [00:29:43] Caller 3:  
-Okay. That be an educated guess.
+That'd be an educated guess, so-
 
 [00:29:46] Art Bell:  
-So that's an educated. That's actually that's an uneducated guess.
+That's an educated- actually, that's an uneducated guess.
 
 [00:29:49] Caller 3:  
 Okay.

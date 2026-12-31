@@ -1022,10 +1022,16 @@ Well, we don't know. We don't even know why we dream. We don't know where dreams
 Yes,
 
 [01:53:22] Michio Kaku:  
-And also, yeah,
+And also-
+
+[01:53:23] Art Bell:  
+I'm-
+
+[01:53:23] Michio Kaku:  
+Yeah?
 
 [01:53:24] Art Bell:  
-I'm. I was going to say, I'm sorry. I, you know, we're worried now about the NSA
+I'm- I was going to say, I'm sorry. I, you know, we're worried now about the NSA
 
 [01:53:30] Michio Kaku:  
 Mm-hmm.

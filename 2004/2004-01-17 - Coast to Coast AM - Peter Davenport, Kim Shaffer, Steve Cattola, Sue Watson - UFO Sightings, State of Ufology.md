@@ -696,13 +696,19 @@ And we're just expecting we're going to hear exactly what it is on the news that
 All right, that tells me something right there. If the kids were waving at it, you don't do that unless something is really close, like a helicopter or an airplane is really low, so low you can almost look into the cockpit and see someone. I mean, that's when you start waving, right?
 
 [00:55:15] Sue Watson:  
-Right, right. It was just it was that it felt that close. It felt that you know exactly it was over us and we thought oh this is amazing and like you say it was kind of floating. It wasn't. There was no rush to it. You know, it was
+Right, right. It was just it was that it felt that close. It felt that you know exactly it was over us and we thought oh this is amazing and like you say it was kind of floating. It wasn't-
+
+[00:55:31] Art Bell:  
+Mm-hmm.
+
+[00:55:31] Sue Watson:  
+There was no rush to it. You know, it was going-
 
 [00:55:33] Art Bell:  
-No sound?
+And no sound?
 
 [00:55:35] Sue Watson:  
-Uh-huh.
+Huh?
 
 [00:55:35] Art Bell:  
 No sound.

@@ -86,7 +86,13 @@ Maybe they don't want to.
 Apparently, they don't want to, and I find that pretty amazing. They could easily override the blackout of information on the part of our-
 
 [00:23:10] Art Bell:  
-Well, they could, but perhaps if you watch, look, if you watch Star Trek, you know about the Prime Directive, and the Prime Directive seems to make absolute common sense, even though it comes from a science fiction series, and that is not to interfere in a you know a culture or a civilization many many many perhaps thousands or millions of years earlier than your own, and so maybe that's why they don't do it. Maybe they're just observing.
+Well, they could, but perhaps-
+
+[00:23:10] Caller 2 (Steve):  
+If they wanted to.
+
+[00:23:11] Art Bell:  
+If you watch, look, if you watch Star Trek, you know about the Prime Directive, and the Prime Directive seems to make absolute common sense, even though it comes from a science fiction series, and that is not to interfere in a you know a culture or a civilization many many many perhaps thousands or millions of years earlier than your own, and so maybe that's why they don't do it. Maybe they're just observing.
 
 [00:23:40] Caller 2 (Steve):  
 Well, if they wanted to, they could broadcast their presence, sitting safely in orbit, beaming down you know pictures of the craft and the crew members if they wanted to.
