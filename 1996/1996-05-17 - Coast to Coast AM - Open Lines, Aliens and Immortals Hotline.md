@@ -709,7 +709,13 @@ In other words, I-
 Well, I think they are treasons because I mean-
 
 [00:44:02] Art Bell:  
-But look, we are. We are. That's what I spent a lot of time in the first hour talking about. We're Americans. This is America. We don't create little kingdoms and fiefdoms within America. We don't do that.
+But look, we are. We are. That's what I spent a lot of time in the first hour talking about. We're Americans.
+
+[00:44:08] Caller 10:  
+True.
+
+[00:44:08] Art Bell:  
+This is America. We don't create little kingdoms and fiefdoms within America. We don't do that.
 
 [00:44:15] Caller 10:  
 But that's what they're doing, though, you know?
@@ -1588,10 +1594,16 @@ Have they looked for a physical cause?
 Oh yeah, they're genetic. Part of it's genetics. My dad gets them. My sisters get them. My son gets them.
 
 [01:18:21] Art Bell:  
-Yeah, they're
+Yeah, they're horrible.
 
 [01:18:22] Caller 21 (Kathy):  
-Horrible. Not like I do. But they increased in severity from about December until this past month. I've been getting them on almost a daily basis.
+Not like I do. But they increased in severity from about December until this past month.
+
+[01:18:30] Art Bell:  
+Mm-hmm.
+
+[01:18:30] Caller 21 (Kathy):  
+I've been getting them on almost a daily basis.
 
 [01:18:32] Art Bell:  
 Oh boy.

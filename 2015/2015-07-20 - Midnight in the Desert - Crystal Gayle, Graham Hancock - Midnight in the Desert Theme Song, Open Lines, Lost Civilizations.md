@@ -409,7 +409,13 @@ All right, I'm glad to have a London line. I'm glad to have you on it. And liste
 Yeah, you stood me up, Art.
 
 [00:43:03] Art Bell:  
-I know. I felt so godforsaken, guilty about that. I really did. I, so it's been so long. Here's where I want to start, if I can. This has been a lifelong, pretty much lifelong journey for you, and I guess I want to ask you how it began. In other words, what set you on this path?
+I know. I felt so godforsaken guilty about that.
+
+[00:43:07] Graham Hancock:  
+That's all right.
+
+[00:43:08] Art Bell:  
+I really did. I, so it's been so long. Here's where I want to start, if I can. This has been a lifelong, pretty much lifelong journey for you, and I guess I want to ask you how it began. In other words, what set you on this path?
 
 [00:43:26] Graham Hancock:  
 Yeah. Really, I got onto this path by what certainly felt like and seemed to be a series of accidents. I really had no interest in ancient mysteries at all. If we go back to the 1970s and 1980s, I was very much into current affairs. I was based in East Africa. I was based in Nairobi in Kenya. I was the East Africa correspondent for the Economist in the early 1980s, and that was a responsibility that took me regularly to the war-torn, famine-hit country of Ethiopia, right to the north of Kenya. It was on my beat, and I used to go there regularly as a journalist. And in Ethiopia, I stumbled across a non-current affairs story that Ethiopia claims to possess the lost Ark of the Covenant with all its powers, that it can still strike people dead, that it is still a thing of fire. And initially this just seemed to me at one level like a you know a fantastic claim being made by an obscure country in the Horn of Africa. And at the other level, there were intriguing elements about it that made me wonder what lay behind it and whether it-
@@ -421,7 +427,13 @@ Oh. Well, that was awfully quick. We lost him awfully quickly. And he was just t
 It's me. That connection to London doesn't sound so good anymore. We just got cut off there.
 
 [00:47:40] Art Bell:  
-We sure did. You sound fine right now.
+We sure did.
+
+[00:47:42] Graham Hancock:  
+Mm-hmm.
+
+[00:47:42] Art Bell:  
+You sound fine right now.
 
 [00:47:44] Graham Hancock:  
 Good. Well, let's carry on.
@@ -1278,10 +1290,10 @@ That's scary.
 And your interactions with other people, not from your own point of view, but from their point of view, and this can show you that you may not have been as kind and welcoming and nurturing and as positive an influence as you imagined you were.
 
 [02:26:59] Art Bell:  
-I was going to say, it's a frightening thing to go through as a review of your life.
+I was going to say, it's a frightening thing to go through as a review of your own life.
 
 [02:27:03] Graham Hancock:  
-Frightening thing to go through, and it's why ayahuasca is sometimes described as twenty years of psychotherapy in one night. And it's why people burst into tears in ayahuasca sessions because you suddenly get it from the other person's point of view that actually you hurt them really badly that time. Those words that you said, that you thought you know were perfectly justified, turned out to be a cruel attack on another person, and you see that from that other person's point of view. So what it's doing is it's not asking you to welter in self pity about how negatively you behaved in the past. It's saying, listen, this is the truth about you. You want to do something about it? Well, now you know the truth. You can.
+It's a very frightening thing to go through, and it's why ayahuasca is sometimes described as twenty years of psychotherapy in one night. And it's why people burst into tears in ayahuasca sessions because you suddenly get it from the other person's point of view that actually you hurt them really badly that time. Those words that you said, that you thought you know were perfectly justified, turned out to be a cruel attack on another person, and you see that from that other person's point of view. So what it's doing is it's not asking you to welter in self pity about how negatively you behaved in the past. It's saying, listen, this is the truth about you. You want to do something about it? Well, now you know the truth. You can.
 
 [02:27:44] Art Bell:  
 Wow.
@@ -1405,7 +1417,13 @@ Yes, Aloha. Art and Graham. My name is Pete.
 Hi, Pete.
 
 [02:42:37] Caller 3 (Pete):  
-Okay, here on the Big Island, we have an actual church of the ayahuasca, where they actually do ceremonies and stuff like that.
+Okay, here on the Big Island, we have an actual church of the ayahuasca.
+
+[02:42:42] Graham Hancock:  
+Mm-hmm.
+
+[02:42:42] Caller 3 (Pete):  
+Where they actually do ceremonies and stuff like that.
 
 [02:42:45] Graham Hancock:  
 Yeah, excellent. Which is again, you know, the Supreme Court has granted legal exemption for members of the ayahuasca churches to work with this extraordinary brew.

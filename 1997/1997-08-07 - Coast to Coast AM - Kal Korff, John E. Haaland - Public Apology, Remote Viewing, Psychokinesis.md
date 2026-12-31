@@ -1013,10 +1013,22 @@ Yes, and in fact, is is in operating in a mode that is not explainable in our no
 I am trying to arrange an interview with Dr. Puthoff.
 
 [01:06:06] John E. Haaland:  
-Well, Hal to me is one of the most extraordinary and the most far-reaching theoretical physicists today, and he is very busy and he's a very, very astute guy, and I think he's absolutely the person who can put words around this better than I can. But I believe me, right now, I think it'd be very hard for anyone to explain just how this happens, but the overriding outcome is it does happen, and that's why we've taken you know the simplest of those protocols and made it available for people simple to people to play with this thing we called inner eye, and if you look at the kind of work and I've talked to people who have gone past the Stanford programs in the '70s and when it got into the military, it became to be used for very specific target acquisition that is getting information for very specific reasons. I've never been involved with that type of remote perception. My interest in it has been that it is a phenomena that is not explainable by most contemporary science, and it is something that is replicable. It is something that occurs at one chance out of a billion, and when it does occur, it's indisputable. All right. In that sense, it's closest to something like creativity.
+Well, Hal to me is one of the most extraordinary and the most far-reaching theoretical physicists today, and he is very busy and he's a very, very astute guy, and I think he's absolutely the person who can put words around this better than I can. But I believe me, right now, I think it'd be very hard for anyone to explain just how this happens, but the overriding outcome is it does happen, and that's why we've taken you know the simplest of those protocols and made it available for people simple to people to play with this thing we called inner eye, and if you look at the kind of work and I've talked to people who have gone past the Stanford programs in the '70s and when it got into the military, it became to be used for very specific target acquisition that is getting information for very specific reasons. I've never been involved with that type of remote perception. My interest in it has been that it is a phenomena that is not explainable by most contemporary science, and it is something that is replicable. It is something that occurs at one chance out of a billion, and when it does occur, it's indisputable.
+
+[01:07:28] Art Bell:  
+All right.
+
+[01:07:28] John E. Haaland:  
+In that sense, it's closest to something like creativity.
 
 [01:07:31] Art Bell:  
-All right. The remote viewers that I have, they call themselves remote viewers, so I'll use that term when I'm referencing. Right. The ones I've interviewed have indicated that a person does not necessarily have to have a natural psychic ability to develop and use these disciplines and protocols, and just about anybody can achieve it.
+All right. The remote viewers that I have, they call themselves remote viewers, so I'll use that term when I'm referencing.
+
+[01:07:39] John E. Haaland:  
+Right.
+
+[01:07:40] Art Bell:  
+The ones I've interviewed have indicated that a person does not necessarily have to have a natural psychic ability to develop and use these disciplines and protocols, and just about anybody can achieve it.
 
 [01:07:59] John E. Haaland:  
 That is definitely the truth. All the work at Princeton shows you. In fact, they deliberately avoided anybody who made any claims of being psychic. The order: every person has this ability, and anybody can do it.
@@ -1142,7 +1154,13 @@ Yes.
 The hit rate goes up higher and higher, and you just get it's an amazing affinity. And whether you know, there's a possibility that all human minds are entangled, that we have this potential. And in fact, I think in Lewis Thomas's book, in the cell, you know, we have a tendency to be more like even more than insects, closely tied to each other, and that the human mind and consciousness, if that's were entangled, then clearly accessing each other's minds, working together in a team, has been demonstrated for a long, long time.
 
 [01:20:07] Art Bell:  
-Ooh, that's quite a concept, Doctor. When we get back after the break, I've got several things that I've got to accomplish. So you're going to get a good long break here at the top of the hour, and then I want to talk to you about psychokinesis, and I want to talk to you about the software program that you've got. Have you had any success in getting that software program back on your website? I think we're back. Right. It is now back. All right. Then I want to tell my audience the following: You need to go up to my website, folks. `www.artbell.com`. Scroll on down to Doctor Haaland's name, you will see a link there. Click on that link. You will go to his website, which is the PEAR Lab or PEAR. It's PEAR Inc. PEAR Inc. Labs. Excuse me, Lab, PEAR Inc.'s website, and there you will find a free piece of software. What is it called, Doctor?
+Ooh, that's quite a concept, Doctor. When we get back after the break, I've got several things that I've got to accomplish. So you're going to get a good long break here at the top of the hour, and then I want to talk to you about psychokinesis, and I want to talk to you about the software program that you've got. Have you had any success in getting that software program back on your website?
+
+[01:20:30] John E. Haaland:  
+I think we're back. Right. It is now back.
+
+[01:20:34] Art Bell:  
+All right. Then I want to tell my audience the following: You need to go up to my website, folks. `www.artbell.com`. Scroll on down to Doctor Haaland's name, you will see a link there. Click on that link. You will go to his website, which is the PEAR Lab or PEAR. It's PEAR Inc. PEAR Inc. Labs. Excuse me, Lab, PEAR Inc.'s website, and there you will find a free piece of software. What is it called, Doctor?
 
 [01:21:06] John E. Haaland:  
 ShapeChanger.
@@ -1474,8 +1492,20 @@ Active, right?
 [01:59:01] John E. Haaland:  
 And you can see that if you look at an individual like learning a simple computer game during the time they're learning it for the first 10 minutes, the brain is very very act the whole brain is very active. After they learn it, hardly anything is going on. In other words, there's a common tendency that when you're consciously making an effort, there's a great deal of action going on in the neurons. But once it becomes unconscious,
 
-[01:59:25] Art Bell:  
-In other words, are being established when you learn, and once you have learned, those pathways are already there.
+[01:59:26] Art Bell:  
+In other words, pathway-
+
+[01:59:27] John E. Haaland:  
+They handle it.
+
+[01:59:28] Art Bell:  
+Pathways are being established when you learn,
+
+[01:59:31] John E. Haaland:  
+Right.
+
+[01:59:31] Art Bell:  
+And once you've learned, those pathways are already there.
 
 [01:59:34] John E. Haaland:  
 Yes, and that that is as you know anybody who drives a car knows that, or anybody who's ridden a bike, how difficult it is to learn how to do it, and once you do it becomes unconscious.
@@ -1484,7 +1514,13 @@ Yes, and that that is as you know anybody who drives a car knows that, or anybod
 Right.
 
 [01:59:43] John E. Haaland:  
-And that same process is most likely occurring at every step of our learning, and it and what we're looking at is if it's done at a cellular level, it turns out it should be conserved throughout all living things. All right. So we're looking at a set of experiments with cells.
+And that same process is most likely occurring at every step of our learning, and it and what we're looking at is if it's done at a cellular level, it turns out it should be conserved throughout all living things.
+
+[01:59:58] Art Bell:  
+All right. Did-
+
+[01:59:58] John E. Haaland:  
+So we're looking at a set of experiments with cells.
 
 [02:00:00] Art Bell:  
 Did Princeton move in this direct direction of a research, or have you begun to move in this direction of research? And if so, what are the results?
@@ -2066,7 +2102,25 @@ Fascinating.
 I don't know. You know, again, this goes beyond science, but certainly into what you think about and feel. And as I often wonder, what caused the demise of the Soviet Union? There was a whole set of people thinking certain ways, and there was a coherent group of people, both in Russia, the United States, and everywhere, looking for concepts that would cause like world peace, and I think consciousness does affect reality, and outcomes can occur.
 
 [02:40:34] Art Bell:  
-So we may have thought that wall down, huh? That we may have felt it down. Well, doctor, we're at the top of the hour, and there's no way I'm going to let you get away. Okay. So stay right there. So we'll be right back to you. Doctor John E. Haaland is my guest. If you have questions, we'll be here. If you want the software, it will be there. But the net is very congested, trying to get to it right now. So patience, my friend. From the high desert, this is CBC.
+So we may have thought that wall down, huh?
+
+[02:40:37] John E. Haaland:  
+That we may have felt it down.
+
+[02:40:41] Art Bell:  
+Well, doctor, we're at the top of the hour, and there's no way I'm going to let you get away.
+
+[02:40:45] John E. Haaland:  
+Okay.
+
+[02:40:46] Art Bell:  
+So stay right there.
+
+[02:40:47] John E. Haaland:  
+All right.
+
+[02:40:47] Art Bell:  
+Relax. We'll be right back to you. Doctor John E. Haaland is my guest. If you have questions, we'll be here. If you want the software, it will be there. But the net is very congested, trying to get to it right now. So patience, my friend. From the high desert, this is CBC.
 
 [02:42:12] Art Bell:  
 And Dr. John E. Haaland, the fascinating Dr. Haaland, will be back in a moment. All right, once again, here is Dr. Haaland. Doctor, question for you. I have so many and so little time. This ability that we have been discussing, the Narrow area of investigation that you've moved in so far, and the larger possible applications as it is developed. Do you believe that this ability is something that we are gaining as we evolve, as evolution continues, or do you think that it is something that has always been there, and we are just now beginning to try to understand, hence develop?
@@ -2183,7 +2237,13 @@ Don't let that stop you from trying, though, caller. And if you manage it, I wan
 Well, I sort of tried a little bit, trying to just get a circular pattern, and I was concentrating pretty hard, and I thought I saw something, but I don't know if that was just my imagination, which I suspect it was.
 
 [02:50:00] Art Bell:  
-Well, look, don't get discouraged. Keep trying. I will definitely. All right, thank you. Fascinating. I suppose if somebody really did develop their talent to a great degree, something like that might be possible. Wildcard line, you're on the air with Doctor Haaland. Hi.
+Well, look, don't get discouraged. Keep trying.
+
+[02:50:05] Caller 15 (Matt):  
+Yeah. I will definitely.
+
+[02:50:06] Art Bell:  
+All right, thank you. Fascinating. I suppose if somebody really did develop their talent to a great degree, something like that might be possible. Wildcard line, you're on the air with Doctor Haaland. Hi.
 
 [02:50:21] Caller 16:  
 How you doing, Art?

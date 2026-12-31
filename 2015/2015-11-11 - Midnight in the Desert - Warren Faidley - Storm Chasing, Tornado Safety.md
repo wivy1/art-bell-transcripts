@@ -557,10 +557,10 @@ Now back to Warren and Warren. I want to ask you: This is you know for me becaus
 Well, unlike you know a tornado, you would associate with an actual thunderstorm, which is a little bit more, matter of fact, quite a bit more complex. Dust devils are really simple just rising thermals that get usually there's a little bit of wind that begins rotation and the air rises inside and voilà, there you got it. You've got a tornado, you've got a dust devil, and they can be quite intense. I know back in the nineteen, I think it was 1960s or ’70s, one of them crashed a refueling jet out here at the military base that flew into when it was landing. So they can be very destructive. They're very fun. I mean, when I was a kid, I used to ride my bicycle into them. I guess that would give you some idea of what I may be doing someday. But you know, that was it was a lot of fun as a kid getting inside. Especially if you got inside one, you could actually be inside the cylinder and look around and look up, and you know, it was kind of fun. I forgot that you asked me another question there, and I
 
 [01:20:04] Art Bell:  
-Well, you know, what actually forms them? They form and they go away just like regular tornadoes, except I don't know what powers them. It's just I guess
+Well, you know, what actually forms them? They form and they go away just like regular tornadoes, except I don't know what powers them. It's just, I guess-
 
 [01:20:15] Warren Faidley:  
-It's thermals. You know, generally when you have a hot day, you have the rising air, and usually there's almost always a little bit of wind associated that'll get them to rotate, and that's all they are. They're very simple, you know, creations. There's nothing really, really complex about them. They can be large and they can be destructive. You know, here out here in Tucson, a lot of times you'll have you know sheds that are carried away by
+Yeah, it's just thermals. You know, generally when you have a hot day, you have the rising air, and usually there's almost always a little bit of wind associated that'll get them to rotate, and that's all they are. They're very simple, you know, creations. There's nothing really, really complex about them. They can be large and they can be destructive. You know, here out here in Tucson, a lot of times you'll have you know sheds that are carried away by
 
 [01:20:38] Art Bell:  
 Oh yeah,
@@ -851,13 +851,13 @@ It's not so much of an, well, it is kind of an ask. Have you ever had anybody ca
 Hooded or robed? Ah, yes.
 
 [01:43:29] Caller 7 (Joe):  
-I'm talking about the taller ones, not necessarily
+I'm talking about the taller ones, not necessarily the-
 
 [01:43:31] Art Bell:  
-The hooded. Hooded, I've heard that.
+Yeah, hooded. Hooded, I've heard that.
 
-[01:43:35] Caller 7 (Joe):  
-Because this is something that happened to me a lot when I was a little kid, around four or five years old, and it was something that went on for quite a you know quite a while.
+[01:43:34] Caller 7 (Joe):  
+Yeah. Because this is something that happened to me a lot when I was a little kid, around four or five years old, and it was something that went on for quite a you know quite a while.
 
 [01:43:46] Art Bell:  
 Okay, did you hear Doctor Jacobs when I had him on twice? Actually,
@@ -956,16 +956,13 @@ Well, I don't know. I'm just glad to be here.
 Oh man, I'm sure everyone is. But anyways, I wanted to ask you about that missile launching and the other day in California, have you heard about it?
 
 [01:47:47] Art Bell:  
-Actually, yes, two of them. Actually, two Trident missiles were launched from a submarine. The one spectacular one occurred at night, and yeah, I everybody saw
+Actually, yes, two of them. Actually, two Trident missiles were launched from a submarine. The one spectacular one occurred at night, and yeah, I- everybody saw it.
 
 [01:48:01] Caller 8 (Mario):  
-Like I saw it too, and I recorded it. But to me, it almost looked like it was like almost like it was opening up a wormhole in the sky. You know, almost like another dimension at one point.
+Like I saw it too, and I recorded it. But to me, it almost looked like it was like almost like it was opening up a wormhole in the sky. You know, almost like another dimension at one point, before it changed multicolored.
 
 [01:48:11] Art Bell:  
 Well, I know it did.
-
-[01:48:13] Caller 8 (Mario):  
-Colored.
 
 [01:48:13] Art Bell:  
 Yep, it was pretty cool. I know, but it wasn't a wormhole. It was the launch of a Trident. Now, if you ever see Tridents getting launched en masse, it'll be like a wormhole opening for sure for all of us.

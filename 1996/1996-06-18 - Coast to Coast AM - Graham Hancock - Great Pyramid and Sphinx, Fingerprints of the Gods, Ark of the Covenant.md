@@ -61,10 +61,10 @@ I feel totally caught up and captivated and entranced by the mystery of the past
 Well, there might be some who would say that you, in fact, are all wrong. In fact, a lot of people, Graham, who have a lot at stake, you know, in the traditional paradigm.
 
 [00:08:19] Graham Hancock:  
-Oh.
+Mm.
 
-[00:08:21] Art Bell:  
-Entire lives and careers and theorems are built about the way it was supposed to be.
+[00:08:20] Art Bell:  
+Oh, entire lives and careers and theorems are built about the way it was supposed to be.
 
 [00:08:27] Graham Hancock:  
 Yes.
@@ -88,13 +88,19 @@ That was a joke. All right, Graham. Exactly what are the pyramids?
 Okay, let's first of all deal with the Egyptological orthodoxy. They tell us that the three great pyramids of Egypt are the tombs of three megalomaniac pharaohs, Khufu, Khafre, and Menkaure, three pharaohs of the fourth dynasty who ruled at around the period of 2500 BC. And they say that that's all they are - tombs and tombs only. They say that the Great Sphinx is a monumental statue that was carved to aggrandize the ego of one of those pharaohs, Pharaoh Khafre, and that the face of the Sphinx is carved in his image, and that it was created in 2500 BC. And if you look this matter up in any encyclopedia, or if you read it in any orthodox popular text, such as the National Geographic magazine, or the misleadingly named Time-Life Lost Civilizations series, you'll see the same tired old theory being regurgitated again and again, as though it were the revealed truth of God. And nobody ever tells us that that's all it is. It's just a theory. It's just the opinion of a few, a very few, by the way, scholars. It's just their opinion based on no facts whatsoever. The Egyptological notion that the Great Pyramids are tombs is purely and simply a matter of opinion. No burial of any pharaoh has ever been found inside those colossal and extraordinary monuments. They are completely bare. They contain no inscriptions whatsoever. They are stark, austere, and anonymous. They stand out there on the Giza Plateau, begging the intelligent and the curious to work out what they are. But they tell us one thing very definitely about themselves: that they were built by master astronomers and master engineers with skills and talents almost beyond human imagining. The Great Pyramid-
 
 [00:12:50] Art Bell:  
-Graham, you said that there was nothing in them - at least, no burial point.
+Graham, Graham, you said that there was nothing in them - at least, no burial point.
 
 [00:12:54] Graham Hancock:  
-No burials. No, no mummified body ever found.
+No burials.
+
+[00:12:55] Art Bell:  
+Fine.
+
+[00:12:55] Graham Hancock:  
+No, no mummified body ever found.
 
 [00:12:58] Art Bell:  
-All right.
+All right. What-
 
 [00:12:58] Graham Hancock:  
 No sarcophagus ever found.
@@ -187,13 +193,7 @@ With very fine and precise observations, you can note that the wobble is underwa
 Then one could almost make a structure with a tiny pinpoint hole in it, and on the precise time of the precise day, measure the point where the Sun hits.
 
 [00:24:21] Graham Hancock:  
-Yes.
-
-[00:24:21] Art Bell:  
-Of particular-
-
-[00:24:23] Graham Hancock:  
-You could. You can, and many ancient structures target the rising point of the Sun on the spring equinox. They point perfectly due east, and one of those structures is the Great Sphinx of Egypt. The Great Sphinx of Egypt is targeted perfectly due east. Its gaze sights the rising Sun on the spring equinox. In the New World, if you go to Chichén Itzá in the Yucatán, you will find an enormous pyramid, the pyramid of Kukulcán, which was one of the names of Quetzalcoatl. I went into this at some length in my previous book, Fingerprints of the Gods. And this wonderful step pyramid at Chichén Itzá is also an equinoctial marker because it is so set that on the day of the spring equinox, a wonderful effect of light and shadow is created, and a gigantic feathered serpent, which was the symbol of the civilizing deity Quetzalcoatl, is seen to undulate up and down the staircase of the pyramid. And therefore, even if you've lost touch with your calendar system, if there's been some great cataclysm and you've forgotten how to calculate your calendar, that monument will tell you when the spring equinox has occurred, and so also will the Sphinx? When the sun rises in direct alignment with the gaze of the Sphinx, it's the spring equinox. Now, for the ancients, they weren't just interested in the position that the sun rises along the horizon and it slowly changes north of east at the summer solstice, south of east at the winter solstice, perfectly due east at the spring equinox. They were also interested in the constellation, the group of stars that lay behind the sun at dawn on the spring equinox. It's a wonderful, marvelous, magical coincidence of our cosmic environment that 12 great constellations lie in the plane of the Earth's orbit around the sun, and these are the 12 constellations of the zodiac. Everybody knows about the zodiac. We all look at our horoscope every day.
+Yes. Of partic- You could. You can, and many ancient structures target the rising point of the Sun on the spring equinox. They point perfectly due east, and one of those structures is the Great Sphinx of Egypt. The Great Sphinx of Egypt is targeted perfectly due east. Its gaze sights the rising Sun on the spring equinox. In the New World, if you go to Chichén Itzá in the Yucatán, you will find an enormous pyramid, the pyramid of Kukulcán, which was one of the names of Quetzalcoatl. I went into this at some length in my previous book, Fingerprints of the Gods. And this wonderful step pyramid at Chichén Itzá is also an equinoctial marker because it is so set that on the day of the spring equinox, a wonderful effect of light and shadow is created, and a gigantic feathered serpent, which was the symbol of the civilizing deity Quetzalcoatl, is seen to undulate up and down the staircase of the pyramid. And therefore, even if you've lost touch with your calendar system, if there's been some great cataclysm and you've forgotten how to calculate your calendar, that monument will tell you when the spring equinox has occurred, and so also will the Sphinx? When the sun rises in direct alignment with the gaze of the Sphinx, it's the spring equinox. Now, for the ancients, they weren't just interested in the position that the sun rises along the horizon and it slowly changes north of east at the summer solstice, south of east at the winter solstice, perfectly due east at the spring equinox. They were also interested in the constellation, the group of stars that lay behind the sun at dawn on the spring equinox. It's a wonderful, marvelous, magical coincidence of our cosmic environment that 12 great constellations lie in the plane of the Earth's orbit around the sun, and these are the 12 constellations of the zodiac. Everybody knows about the zodiac. We all look at our horoscope every day.
 
 [00:26:16] Art Bell:  
 So there are many points of measurement, not just one.
@@ -283,10 +283,16 @@ Yeah, transporting blocks of stone weighing two and a half tons each minimum. Th
 Big.
 
 [00:38:30] Graham Hancock:  
-And the Egyptological view is that hundreds or thousands of men are gaily swarming all over the pyramid, hauling these blocks up and down. Well, when you- I tell you it's not possible. You can't even walk up and down it safely with just a couple of hundred people.
+And the Egyptological view is that hundreds or thousands of men are gaily swarming all over the pyramid, hauling these blocks up and down.
 
-[00:38:43] Art Bell:  
-Graham, you can tell me that. When you tell them that, that it's not-
+[00:38:38] Art Bell:  
+Well, when you lay- Yes.
+
+[00:38:38] Graham Hancock:  
+I can tell you it's not possible. You can't even walk up and down it safely with just a couple of hundred people.
+
+[00:38:42] Art Bell:  
+Well, y- Graham, you can tell me that. When you tell them that, that it's not poss-
 
 [00:38:46] Graham Hancock:  
 When I tell them that, they ignore it. This is why I- This is why we feel that the Egyptological establishment has to be bypassed. That it is no longer relevant to this debate. It has shown that it is not intellectually competent to deal with the staggering challenges that these monuments represent, and as we show in The Message of the Sphinx, Egyptology is also a deeply corrupt and dishonest discipline, which has been involved in most peculiar scams and scandals at the pyramids over the last 20 years, and which has not been honest with the public about certain matters that are taking place there, which has kept silent while the Sphinx and the three great pyramids have been hijacked by two powerful multimillionaires.
@@ -316,13 +322,13 @@ Yes, I mean they wouldn't be found in a concrete. It's a cool theory. It's inter
 All right, well, all right. So it couldn't have been poured, it couldn't have been hauled. How did they get there?
 
 [00:41:44] Graham Hancock:  
-Well, I think that the most honest answer to that question is this: we just don't know. Let's be open-minded about this. Let's not approach this monument with fixed ideas. Let's open it with, let's approach it with open minds and questions.
+Well, I think that the most honest answer to that question is this: we just don't know. Let's be open-minded about this. Let's not approach this monument with fixed ideas. Let's open it with, let's approach it with open minds and questions
 
 [00:42:01] Art Bell:  
-So what?
+So with all th- with-
 
-[00:42:02] Graham Hancock:  
-And let's try and resolve these questions. In order to do that, we first of all have to sweep away the dead hand of Egyptology and open the subject to rational debate from large numbers of people all around the world, people who bring different skills to bear on these monuments, engineers, architects, philosophers, astronomers, geologists, people from all walks of life who seriously have the capacity to study these monuments need to be brought there and need to consider these monuments. Can I mention that conference in the University of Delaware?
+[00:42:01] Graham Hancock:  
+in our minds, and let's try and resolve these questions. In order to do that, we first of all have to sweep away the dead hand of Egyptology and open the subject to rational debate from large numbers of people all around the world, people who bring different skills to bear on these monuments, engineers, architects, philosophers, astronomers, geologists, people from all walks of life who seriously have the capacity to study these monuments need to be brought there and need to consider these monuments. Can I mention that conference in the University of Delaware?
 
 [00:42:36] Art Bell:  
 Absolutely,
@@ -471,8 +477,8 @@ Well, one thing we know for sure is that licenses have been granted by the Egypt
 [00:58:27] Art Bell:  
 All right, Graham. Hold it.
 
-[00:58:29] Graham Hancock:  
-Was identified then.
+[00:58:28] Graham Hancock:  
+That chamber was identified then.
 
 [00:58:30] Art Bell:  
 All right, hold it right there. We'll be right back to you. Graham Hancock is my guest. Don't move.
@@ -595,10 +601,10 @@ We have been carefully laying out the science and the theory behind the incredib
 Hundreds of references that have come down to us in known Egyptian texts, in the ancient Egyptian Book of the Dead, in the so-called pyramid texts that were carved on the walls of later pyramids, not the pyramids of Giza, but pyramids from about 2,300 BC at Saqqara, south of Giza. The Book of what is in the Duat, the Coffin Texts, and others of these amazing ancient Egyptian funerary and rebirth texts tell us what will be found there. They tell us that it's an extraordinary secret that it concerns the wisdom of the gods Thoth and Osiris. And Thoth was the god of high magic and wisdom. They called him the Counter of the Stars. He was known in later times by the Greeks as Hermes. And a tradition passes down from the earliest times in ancient Egypt up to the present day. A tradition that was somehow picked out of the ether by that American psychic Edgar Cayce, who spoke of the Hall of Records of Atlantis concealed under the Sphinx. And I've been speaking, by the way, of this American multi-millionaire who's financing this so-called project at the Sphinx at the moment involving Florida State University. I have to tell you that this individual is a life member of the Association of Research and Enlightenment, which is the Edgar Cayce organization. And while I want to stress that I regard Edgar Cayce with the highest respect, and also the Association for Research and Enlightenment with the highest respect, but that doesn't mean that like any other organization, it doesn't have a few members who are loose cannons, particularly if they've got $100 million in the bank.
 
 [01:22:01] Art Bell:  
-This Edgar Cayce,
+Hmm.
 
 [01:22:02] Graham Hancock:  
-I'm going to tell you what the Egyptian texts tell us is in those chambers, but I need to just give a bit more background first.
+This Edgar Cayce- I'm going to tell you what the Egyptian texts tell us is in those chambers, but I need to just give a bit more background first.
 
 [01:22:08] Art Bell:  
 All right.

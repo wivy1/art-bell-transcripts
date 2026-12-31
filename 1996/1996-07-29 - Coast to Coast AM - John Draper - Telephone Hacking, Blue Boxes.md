@@ -4346,13 +4346,19 @@ No, I'm not kidding. He has this giant diesel generator now, and I think Madman'
 Well, I do, but you know he's not going to get in trouble, is he?
 
 [02:31:13] Art Bell:  
-No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's right, but I'm sure he's going to step through it. Escape,
+No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's right, but I'm sure he's going to step through it.
 
 [02:31:24] Caller 24:  
-Huh?
+Stargate, huh?
 
 [02:31:25] Art Bell:  
-So I want to get him on before he, you know.
+So I want to get him on before he-
+
+[02:31:27] Caller 24:  
+Oh.
+
+[02:31:27] Art Bell:  
+You know.
 
 [02:31:28] Caller 24:  
 Well, I had called him. You put his number on the air, and I called him up, and he told me about this. Well, I guess there's a code that can find out if you're being tapped. Do you know about that code?
@@ -4937,7 +4943,7 @@ Oh, good lord!
 Took me about a week to go through it all. Oh, I can process mail pretty fast and rapidly. I mean, I usually answer and respond to just about anybody that sends mail to me.
 
 [02:46:53] Art Bell:  
-Well, when will you see your mail after this, Captain? What is your? Do you have an actual? Obviously, you've got the web page, but do you have an email address?
+Well, wait till you see your mail after this, Captain. What is your? Do you have an actual? Obviously, you've got the web page, but do you have an email address?
 
 [02:47:01] John Draper:  
 Yeah, Crunch at Well dot com.

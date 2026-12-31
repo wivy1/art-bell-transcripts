@@ -941,16 +941,34 @@ I see.
 So this was my first question. Then she said, and this, as I said, was the 21st.
 
 [01:21:41] Art Bell:  
-Bearing in mind, this is a lieutenant.
+Bearing in mind, this is a lieutenant-
 
 [01:21:44] Sean David Morton:  
-No, this is a colonel. This is a-
+No, this is a colonel.
 
 [01:21:45] Art Bell:  
-Lieutenant colonel.
+Colonel.
+
+[01:21:45] Sean David Morton:  
+This is an honest-to-God colonel.
+
+[01:21:46] Art Bell:  
+I'm sorry.
 
 [01:21:46] Sean David Morton:  
-We went through a lieutenant colonel to speak to her. To this colonel was joking with us about odd, you spooky sites.
+We went-
+
+[01:21:47] Art Bell:  
+Okay, colonel.
+
+[01:21:47] Sean David Morton:  
+Through a lieutenant colonel to speak to her, who-
+
+[01:21:49] Art Bell:  
+To this colonel.
+
+[01:21:50] Sean David Morton:  
+Was joking with us about odd, you spooky sites.
 
 [01:21:52] Art Bell:  
 Do you know what agency?
@@ -968,19 +986,31 @@ Oh yeah. Oh yeah. Oh, you're- yeah, you're the kid with the camera that we shot 
 Yeah, that's why you know now you know that's going to be in your folder.
 
 [01:22:17] Sean David Morton:  
-I know it's in the well because they took my driver's license for God's sakes. You know the sheriff every time. You know Sheriff Lamaro every time we were out there. So the other things that she told me, and she said that this was not declassified, was that there were, and this was about two months ago. This was just
+I know it's in the well because they took my driver's license for God's sakes. You know the sheriff every time. You know Sheriff Lamaro every time we were out there. So the other things that she told me, and she said that this was not declassified, was that there were, and this was about two months ago. This was just when-
 
 [01:22:33] Art Bell:  
 Wait a minute. You're about to tell me something that is not declassified.
 
 [01:22:36] Sean David Morton:  
-No, this she said. This was not. This had been declassified.
+No, it's- This- She said this was not- This had been declassified.
 
 [01:22:39] Art Bell:  
-Oh, it had been. Look, we need really need to be straight on that.
+Oh, it had been. Look, we-
+
+[01:22:40] Sean David Morton:  
+Had been declassified.
+
+[01:22:40] Art Bell:  
+Need- really need to be straight on that.
+
+[01:22:42] Sean David Morton:  
+Right.
+
+[01:22:42] Art Bell:  
+Okay, go ahead.
 
 [01:22:43] Sean David Morton:  
-Okay, it had been declassified about two months ago. This was when Bush put together his whole shadow government scenario with, you know, Dick Cheney with his bureaucratic hobbits and genetically engineered orcs underground someplace. You know, that whole thing.
+This had been declassified about two months ago. This was when Bush put together his whole shadow government scenario with, you know, Dick Cheney with his bureaucratic hobbits and genetically engineered orcs underground someplace. You know, that whole thing.
 
 [01:22:55] Art Bell:  
 I know.

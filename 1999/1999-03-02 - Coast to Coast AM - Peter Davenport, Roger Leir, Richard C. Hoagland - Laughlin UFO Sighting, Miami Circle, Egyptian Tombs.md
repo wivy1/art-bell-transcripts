@@ -39,7 +39,7 @@ It was the International UFO Congress or Symposium, the eighth annual. This was 
 In Laughlin, Nevada. Now, the last place one would expect to have a UFO sighting is at a UFO conference, or maybe not. I don't know. But you guys had a UFO sighting, didn't you?
 
 [00:06:30] Roger Leir:  
-We certainly did, Art, and it was more than just an ordinary UFO sighting to me. As you know, I probably came aboard this subject as sort of the consummate scientific skeptic. Did a couple of things, wrote a few articles, medical researcher, and then started doing surgery for the removal of implants. Wound up writing a book, The Aliens and the Scalpel: Scientific Proof of Extraterrestrial Implants in Humans. And I had a couple of sightings, which you know about previously. And incidentally, those sightings were pretty exciting in themselves. But what we learned afterwards sort of indicated that they may be craft that you know belongs to us in some sort or black budget developed secret craft. I think you got that opinion too, didn't you, Art?
+We certainly did, Art, and it was more than just an ordinary UFO sighting to me. As you know, I probably came aboard this subject as sort of the consummate scientific skeptic. Did a couple of things, wrote a few articles, met a researcher, and then started doing surgery for the removal of implants. Wound up writing a book, The Aliens and the Scalpel: Scientific Proof of Extraterrestrial Implants in Humans. And I had a couple of sightings, which you know about previously. And incidentally, those sightings were pretty exciting in themselves. But what we learned afterwards sort of indicated that they may be craft that you know belongs to us in some sort or black budget developed secret craft. I think you got that opinion too, didn't you, Art?
 
 [00:07:31] Art Bell:  
 You mean what you saw in Laughlin?
@@ -117,10 +117,16 @@ We're in this gigantic hotel, about 25, 26 stories high, right on the western ba
 You ran.
 
 [00:15:16] Peter Davenport:  
-And I was outside, and I saw this group of I estimate 30 to 40 people just pressed up against the fence that prevents people from falling in the Colorado River. And they were all looking up. We were looking at about 80 degrees magnetic, at about 45 degrees up, I estimate, in rough round figures. In other words, these objects were somewhere across the Colorado River, I presume, over Arizona. What I first saw, I first mistook to be the belt in the Orion's Belt in that constellation. The stars were about that intensity, about that orientation. But off to the left of those three in a row were two more. Well, my attention was drawn to them, and I was trying to sort things out. It took me only about 10 or 15 seconds, and then I saw the two on the left move. And it's going to be very difficult for me to explain to our listeners the quality of the movement, which was so interesting. But I would equate it to what you see when you're bumped in the head and you see stars. That excuse me. That is the way. That is the manner. The quality in which these two stars, star-looking objects-
+And I was outside, and I saw this group of I estimate 30 to 40 people just pressed up against the fence that prevents people from falling in the Colorado River. And they were all looking up. We were looking at about 80 degrees magnetic, at about 45 degrees up, I estimate, in rough round figures. In other words, these objects were somewhere across the Colorado River, I presume, over Arizona. What I first saw, I first mistook to be the belt in the Orion's Belt in that constellation. The stars were about that intensity, about that orientation. But off to the left of those three in a row were two more. Well, my attention was drawn to them, and I was trying to sort things out. It took me only about 10 or 15 seconds, and then I saw the two on the left move. And it's going to be very difficult for me to explain to our listeners the quality of the movement, which was so interesting. But I would equate it to what you see when you're bumped in the head and you see stars. That excuse me. That is the way. That is the manner. The quality in which these two stars, star-looking objects, I should say-
 
 [00:16:30] Art Bell:  
-I know exactly what you're talking about. I've been cracked in the head like that, and it's sort of a surreal movement.
+I know exactly what you're talking about.
+
+[00:16:32] Peter Davenport:  
+Started moving. They were-
+
+[00:16:33] Art Bell:  
+I've been cracked in the head like that, and it's sort of a surreal movement.
 
 [00:16:39] Peter Davenport:  
 Yes, it's like watching tropical fish in an aquarium-how they dart and then stop and slow and turn and dart and
@@ -432,7 +438,7 @@ Simply ask him what the hell is this and who put it there, unless it was faked b
 Well, I'll tell you what Zahi'd probably say. If he was really pushed into a corner on anti-gravitic craft and technological stuff, he would say, "Well, just like we have Richard C. Hoagland, Robert Bauval, and Graham Hancock today, then we had lots of science fictiony, imaginative, fantasy-filled people then as well, but they were everyday Egyptians." That's what Zahi would say. I know he would.
 
 [00:45:29] Richard C. Hoagland:  
-Which you, of course, can concoct out of whole cloth Apache helicopter sitting in the ceiling of his temple. If you go to the website right now, if you log on to `artbell.com`
+Which, of course, concocted out of whole cloth an Apache helicopter sitting in the ceiling of his temple. If you go to the website right now, if you log on to `artbell.com`
 
 [00:45:38] Art Bell:  
 Yes.

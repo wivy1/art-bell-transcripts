@@ -80,13 +80,16 @@ Yes, over a very broad area. This actually was raised in discussion on national 
 What, what? Let's get a sense of the power levels that HAARP will eventually attain. This is going to get this project is going to get bigger and bigger and bigger and more powerful, right?
 
 [00:12:14] Nicholas J. Begich:  
-Yes, and this is a very important aspect because the effective radiated power of this system at its first phase, which is currently what's funded, is up to 1 billion watts of effective radiated power. That's a huge amount of energy. It really is.
+Yes, and this is a very important aspect because the effective radiated power of this system at its first phase, which is currently what's funded, is up to 1 billion watts of effective radiated power. That's a huge amount of energy.
+
+[00:12:28] Art Bell:  
+It really is.
 
 [00:12:30] Nicholas J. Begich:  
-And the eventual power levels that they would like to go, according to a technical document that we uncovered in our research, is up to 100 billion watts,
+And the eventual power levels that they would like to go, according to a technical document that we uncovered in our research, is up to 100 billion watts, which is-
 
 [00:12:38] Art Bell:  
-Which is 100 billion watts.
+100 billion watts.
 
 [00:12:40] Nicholas J. Begich:  
 An amount of energy that again, this is interesting because since we were on where we did a long show on this subject back over a year ago, we have had opportunity to get the other side, you know, in front of camera, in front of a microphone, where they got to say their side of the story. And what they acknowledge is that those power levels that many of the effects, particularly the weather modification effects that we've been so concerned about, could very likely occur.
@@ -533,7 +536,7 @@ You know, it could be related to HAARP. It could also be related to just the ove
 Exactly.
 
 [01:28:44] Nicholas J. Begich:  
-And so here you have this spoken about. But same time, when you think about the human body, what do we do in Western medicine? We look at the outside of the body, then we look at the body parts, and then we might do some blood tests and work, do some chemical workups, and we kind of stop. But if you think about the human body as energy, atoms, molecules, chemicals, compounds, body parts, and body, what you affect at an energy level can have a profound effect throughout the living system. And this is what HAARP is getting at. This is what these kinds of weapons technologies are getting at, and this is what what a lot of debate around the world taking place now about the effect of energy fields that we're immersed in within our modern society might be contributing to our overall ill health. Look at cancer increases. Look at all of the physiological kinds of problems and the psychological snapings, if you will, that that get reported from time to time. All again, you know, what's the cause? You know, is this contributing to that overall effect? And we believe it is, and we think there's plenty of evidence to support that. And now you have weapon systems that are being specifically designed to capitalize on that knowledge. HAARP happens to be a huge weapon system that has operating frequencies within that capability. And how we know this is from the HAARP planning contract documents measured off against an international Red Cross document that we cite within our book that talks about specific frequencies which are within the capability of HAARP for creating biological changes and creating a number of the weapons effects that we've spoken about beyond what's actually spoken about in the heart planning documents.
+And so here you have this spoken about. But same time, when you think about the human body, what do we do in Western medicine? We look at the outside of the body, then we look at the body parts, and then we might do some blood tests and work, do some chemical workups, and we kind of stop. But if you think about the human body as energy, atoms, molecules, chemicals, compounds, body parts, and body, what you affect at an energy level can have a profound effect throughout the living system. And this is what HAARP is getting at. This is what these kinds of weapons technologies are getting at, and this is what what a lot of debate around the world taking place now about the effect of energy fields that we're immersed in within our modern society might be contributing to our overall ill health. Look at cancer increases. Look at all of the physiological kinds of problems and the psychological snapings, if you will, that that get reported from time to time. All again, you know, what's the cause? You know, is this contributing to that overall effect? And we believe it is, and we think there's plenty of evidence to support that. And now you have weapon systems that are being specifically designed to capitalize on that knowledge. HAARP happens to be a huge weapon system that has operating frequencies within that capability. And how we know this is from the HAARP planning contract documents measured off against an international Red Cross document that we cite within our book that talks about specific frequencies which are within the capability of HAARP for creating biological changes and creating a number of the weapons effects that we've spoken about beyond what's actually spoken about in the HAARP planning documents.
 
 [01:30:18] Art Bell:  
 All right, Doctor, how about this one? We know that aircraft navigate in a variety of ways. Some of them with signals from the ground, some of them with backup signals, GPS type things from satellites. There have been an awful lot of aircraft accidents recently, and I have had a couple of private reports by email of people flying commercial aircraft to the far east, and as you know, when they do, they get very close to your coast there in Alaska, and they have had complete navigation system shutdowns.
@@ -587,7 +590,7 @@ Okay, this is Chris in Ashland, Oregon. Thanks for taking my call.
 Right.
 
 [01:35:59] Caller 1 (Chris):  
-And you covered some of the material I was interested in already about the behavioral effects and how the heart might act as a stressor, a biological stressor on human beings. And just carrying that a little further, one of the things that keeps on cropping up in the media over the last I don't know how many years are like the new levels of violence on the part of young children and heinous behavior on the part of young children, and whether there might be some correlation there in terms of younger organisms being more vulnerable to that kind of agitation and that kind of effect.
+And you covered some of the material I was interested in already about the behavioral effects and how the HAARP might act as a stressor, a biological stressor on human beings. And just carrying that a little further, one of the things that keeps on cropping up in the media over the last I don't know how many years are like the new levels of violence on the part of young children and heinous behavior on the part of young children, and whether there might be some correlation there in terms of younger organisms being more vulnerable to that kind of agitation and that kind of effect.
 
 [01:36:41] Art Bell:  
 Well, that's right. It's not just children either. If you drive the highways these days, there's almost no tolerance. People have almost no tolerance for each other anymore. It's like they're on a hair trigger.
@@ -884,7 +887,13 @@ That's- That's right.
 And unfortunately, or you know, I mean, from our perspective again, I mean, you know, we want to believe, and I think everyone wants to believe that our government's acting in our own best interest. The fact is, it doesn't work that way in all instances unless the population forces them to be accountable to something,
 
 [02:11:18] Art Bell:  
-They're interested in us. I'm not sure they're acting in our best interests. Yeah, exactly. First-time caller line, you're on the air with Dr. Nick Begich in Alaska. Hello.
+They're interested in us. I'm not sure they're acting in our best interests.
+
+[02:11:21] Nicholas J. Begich:  
+Yeah, exactly.
+
+[02:11:22] Art Bell:  
+First-time caller line, you're on the air with Dr. Nick Begich in Alaska. Hello.
 
 [02:11:25] Caller 5 (Bill):  
 Hello, this is Bill.

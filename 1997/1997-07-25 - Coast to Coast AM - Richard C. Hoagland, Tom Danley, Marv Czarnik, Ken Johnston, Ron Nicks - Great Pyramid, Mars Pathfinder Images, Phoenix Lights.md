@@ -1883,7 +1883,7 @@ Yep.
 And is no longer there, but is interestingly on this mirror site.
 
 [02:09:48] Richard C. Hoagland:  
-Now you're looking. You're supposed to go in that website and look for the archived images for Sol 18 to 19, which is the Martian day, are called sols. I have just been handed another fact, dear Richard. Picture number 81977_full.jpg is available still at NASA mirror site run by AT&T.
+Now you're looking. You're supposed to go in that website and look for the archived images for Sol 18 to 19, which is the Martian day, are called sols. I have just been handed another fax. Dear Richard, Picture number 81977_full.jpg is available still at NASA mirror site run by AT&T.
 
 [02:10:11] Art Bell:  
 Why, Richard, would such a high-resolution, interesting photograph be taken off the main site and placed, but still be on mirror sites? Thank God for the web.

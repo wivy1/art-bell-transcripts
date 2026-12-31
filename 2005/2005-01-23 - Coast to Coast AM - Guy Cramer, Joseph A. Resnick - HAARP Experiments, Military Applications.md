@@ -281,7 +281,13 @@ We call that an ice age.
 I've heard about this so-called failsafe. I hope that's right.
 
 [00:34:39] Caller 6 (Patrick):  
-Well, we call that an ice age, and you know, there's there during the more severe ice ages throughout history, there are corresponding core samples that show the magnetic field flip-flopping four or five times within a period of just a few years. And as you know, the Earth stabilizes to its new polarity, and so to tie this all together, I this is just a theory that I've discussed with a few people, or I don't have a lot to back it up, but that HAARP may be an attempt to be able to set up an artificial magnetic field to -
+Well, we call that an ice age.
+
+[00:34:41] Art Bell:  
+Mm-hmm.
+
+[00:34:41] Caller 6 (Patrick):  
+And you know, there's- there- during the more severe ice ages throughout history, there are corresponding core samples that show the magnetic field flip-flopping four or five times within a period of just a few years. And as you know, the Earth stabilizes to its new polarity, and so to tie this all together, I this is just a theory that I've discussed with a few people, or I don't have a lot to back it up, but that HAARP may be an attempt to be able to set up an artificial magnetic field to -
 
 [00:35:17] Art Bell:  
 To get us through it.
@@ -769,13 +775,25 @@ Anyway, you're saying that again. To be clear, here, folks, that a peregrine was
 Well, you left out an important part in the note that I sent you last night. You were talking about buttoning down and closing up. There's no need to do that. I think that's a little premature.
 
 [00:59:15] Art Bell:  
-Oh, not yet. But what I said is, if I see this getting loose in a human to human mode, that would be my inclination personally. You know, that's I have a wife who has asthma, can't afford to catch any kind of flu, much less a cold. So -
+Oh, not yet. But what I said is, if I see this getting loose in a human to human mode, that would be my inclination personally. You know, that's I have a wife who has asthma, can't afford to catch any kind of flu,
+
+[00:59:27] Joseph A. Resnick:  
+Sure.
+
+[00:59:27] Art Bell:  
+Much less a cold. So -
 
 [00:59:28] Joseph A. Resnick:  
 Absolutely.
 
 [00:59:29] Art Bell:  
-That would be button down time for us. Okay, let's turn then to the subject that I really have you here tonight for. And I read your bios. Is that a sufficient background for you scientifically, or should we know more before we begin with HAARP?
+That would be button down time for us. Okay, let's -
+
+[00:59:32] Joseph A. Resnick:  
+Right.
+
+[00:59:33] Art Bell:  
+Let's turn then to the subject that I really have you here tonight for. And I read your bios. Is that a sufficient background for you scientifically, or should we know more before we begin with HAARP?
 
 [00:59:47] Joseph A. Resnick:  
 Are you talking to me?
@@ -1069,7 +1087,13 @@ I think Guy would be able to track that.
 Oh, either one of you. What is the purpose of HAARP? We've got its name. What is it supposed to do?
 
 [01:17:30] Guy Cramer:  
-I would say primarily, it's probably there for ballistic missile defense. Really, heating up the ionosphere, charging it up. Any ballistic missile coming through that charged up ionosphere is essentially going to be fried, and I would say that's probably the primary purpose. Secondary purpose, which is probably used for more or less most of the time, is submarine communications, stimulating the ionosphere, so you get those extremely low frequency waves that can penetrate the ocean, the ocean floor.
+I would say primarily, it's probably there for ballistic missile defense.
+
+[01:17:36] Art Bell:  
+Really?
+
+[01:17:37] Guy Cramer:  
+Heating up the ionosphere, charging it up. Any ballistic missile coming through that charged up ionosphere is essentially going to be fried, and I would say that's probably the primary purpose. Secondary purpose, which is probably used for more or less most of the time, is submarine communications, stimulating the ionosphere, so you get those extremely low frequency waves that can penetrate the ocean, the ocean floor.
 
 [01:18:06] Art Bell:  
 Yes.
@@ -3127,10 +3151,10 @@ Okay. Is it actually two websites, or more than two, or one main one you want to
 Joe's got some websites there.
 
 [02:52:08] Joseph A. Resnick:  
-Yeah, they're on your site now. If people want to go look at this stuff, feel free.
+Yeah, they're on your site now. If people want to go look at this stuff, feel free to visit them.
 
 [02:52:12] Guy Cramer:  
-This would be the `superforce.com`.
+This would be the `superforce.com` site.
 
 [02:52:14] Art Bell:  
 So all the links that should be up there are up there.
@@ -3141,8 +3165,8 @@ Yes.
 [02:52:18] Guy Cramer:  
 Yes.
 
-[02:52:20] Art Bell:  
-Is there a great deal of information on that website about HAARP?
+[02:52:18] Art Bell:  
+Uh-huh. Is there a great deal of information on that website about HAARP?
 
 [02:52:25] Guy Cramer:  
 With the information discussed tonight, I believe so.

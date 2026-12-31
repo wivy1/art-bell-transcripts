@@ -416,18 +416,27 @@ All right.
 Help. Okay, it's only a couple of seconds, so just listen very carefully. That's you are programmed, and I'll run you are programmed and it in reverse. Did you get that?
 
 [00:35:01] Art Bell:  
-Sounded like a machine to me. No, I couldn't hear it very well. There was a lot of background noise.
+Sounded like a machine to me. No, I couldn't hear it very well.
 
-[00:35:05] Caller 6 (Ross Dowe):  
-I do have another one where a fellow called Harry Mason is talking about some scientists breaking ranks in the United States and telling people that they are working on Townsend Brown's electric. And when he says importance for the use of civil aircraft, which was their statement saying they broke ranks because of the importance for the use of civil aircraft, when that's reversed, he actually says, "Oh hell, this is to be used in war." Clear as a bell, I'll play that one. Five seconds.
+[00:35:04] Caller 6 (Ross Dowe):  
+No, there was a lot of background noise. I do have another one where a fellow called Harry Mason is talking about some scientists breaking ranks in the United States and telling people that they are working on Townsend Brown's electric. And when he says importance for the use of civil aircraft, which was their statement saying they broke ranks because of the importance for the use of civil aircraft, when that's reversed, he actually says, "Oh hell, this is to be used in war." Clear as a bell, I'll play that one. Five seconds.
 
-[00:35:44] Art Bell:  
-All right. Importance for the use of civil aircraft. Oh hell, this is to be used in war. I did. Yes, now I heard that.
+[00:35:37] Art Bell:  
+All right.
 
-[00:35:46] Caller 6 (Ross Dowe):  
+[00:35:38] Harry Mason (recording):  
+Importance for the use of civil aircraft. Oh hell, this is to be used in war.
+
+[00:35:44] Caller 6 (Ross Dowe):  
+Did you get that?
+
+[00:35:45] Art Bell:  
+I did. Yes, now I heard that.
+
+[00:35:47] Caller 6 (Ross Dowe):  
 And isn't that incredible?
 
-[00:35:48] Art Bell:  
+[00:35:49] Art Bell:  
 Yes, but no surprise, I'm afraid.
 
 [00:35:51] Caller 6 (Ross Dowe):  
@@ -539,10 +548,10 @@ Well, Art, thanks for having me, and congratulations on being number one.
 Number oneness is really nice. I'm going to Disneyland. Anyway, great to have you here. That's quite a background. I could spend a lot of time, actually, and I should, talking to you about even your other books here, Living Aloft: Human Requirements for Extended Spaceflight. You know, Doctor, there are many people who believe that we never went to the moon. And one of the things they cite as reason why we never went to the moon is because they say there would have been too much radiation, and it would have killed any sort of sun flare or anything. Would have killed everybody on board a spacecraft going to the moon. Once we were outside the Van Allen belt, is it? Any thoughts on that?
 
 [00:46:37] Albert A. Harrison:  
-Well, a couple of thoughts. Number one is, don't call me doctor. Please call me Al.
+Well, a couple of thoughts. Number one is, don't call me doctor. Please call me Al. I'll call you Art.
 
 [00:46:41] Art Bell:  
-Well, you have a doctor. But you're wait a minute. You have a doctor.
+Well, you have a doc- But you're- Wait a minute. You have a doctorate.
 
 [00:46:44] Albert A. Harrison:  
 Well, that's nice. I've had it a long time, so you can still call me Al.
@@ -551,10 +560,10 @@ Well, that's nice. I've had it a long time, so you can still call me Al.
 All right, Al.
 
 [00:46:48] Albert A. Harrison:  
-And not
+And, uh-
 
 [00:46:49] Art Bell:  
-Doctor Al.
+Doctor Al?
 
 [00:46:49] Albert A. Harrison:  
 And I'm not a medical doctor, but the stuff I've read is that doesn't convince me that one would get killed by radiation traveling to the moon.
@@ -881,10 +890,10 @@ There is, but I think it's fairly minimal and I spend a huge amount. I spend a h
 Yes.
 
 [01:25:52] Albert A. Harrison:  
-And my conclusion is probably not. Looking at what's going on on Earth now, it's fairly complicated set of arguments, but there's several prongs to it. One is that there's a shift towards democratic forms of government on Earth, and we know that democratic forms of government tend not to go to war, at least with other democratic forms of government. That usually there's some sort of an authoritarian state there. So as the world is becoming democratized, you might say the risks of war is going down. The second is that the British military historian John Keegan has argued very convincingly in one of his recent books, and unfortunately the title escapes me right now, that in fact the world is turning from war, and that within a couple hundred years war will be obsolete. A man by the name of Mueller makes the same argument, saying, "Look, lots of nations have already turned away from war." He calls it the process of Hollandization. More nations are turning away. The defeated nations in World War II being a good example, and he said that there's wide-scale recognition now that war is both methodologically ineffective and morally repugnant. As if this isn't enough, friends, there's mathematical studies of the survivability of nation states, and basically the very simple kind of explanation here is that countries that go around looking for trouble get themselves put out of business primarily by coalitions of other countries. Now, admittedly, this is based on human experience. We think that physical principles apply throughout the universe. We're starting to think that certain biological principles apply throughout the universe, and probably one of a very limited number of people who thinks that certain psychological and sociological principles may apply beyond our planet. But in my opinion, no.
+And my conclusion is probably not. Looking at what's going on on Earth now, it's fairly complicated set of arguments, but there's several prongs to it. One is that there's a shift towards democratic forms of government on Earth, and we know that democratic forms of government tend not to go to war, at least with other democratic forms of government. That usually there's some sort of an authoritarian state there. So as the world is becoming democratized, you might say the risks of war is going down. The second is that the British military historian John Keegan has argued very convincingly in one of his recent books, and unfortunately the title escapes me right now, that in fact the world is turning from war, and that within a couple hundred years war will be obsolete. A man by the name of Mueller makes the same argument, saying, "Look, lots of nations have already turned away from war." He calls it the process of Hollandization. More nations are turning away. The defeated nations in World War II being a good example, and he said that there's wide-scale recognition now that war is both methodologically ineffective and morally repugnant. As if this isn't enough, friends, there's mathematical studies of the survivability of nation states, and basically the very simple kind of explanation here is that countries that go around looking for trouble get themselves put out of business primarily by coalitions of other countries. Now, admittedly, this is based on human experience. We think that physical principles apply throughout the universe. We're starting to think that certain biological principles apply throughout the universe, and probably one of a very limited number of people who thinks that certain psychological and sociological principles may apply beyond our planet. But in my opinion-
 
 [01:28:02] Art Bell:  
-What that boils down to is, I think you're saying that
+Now, what that boils down to is, I think you're saying that
 
 [01:28:06] Albert A. Harrison:  
 I'm optimistic.
@@ -1111,8 +1120,11 @@ That's right.
 [01:54:33] Caller 9 (Jim):  
 My question is, if let's say for the argument that these are fallen angelic beings, wouldn't it be safe to say that these beings have been around since the creation of time and have had this plan to infiltrate the Earth with whatever agenda they have, and they would not make contact until it was safe to do so. You know that they have knowledge of the people who know of their true identity and could harm their plan ultimately.
 
+[01:55:06] Art Bell:  
+Hmm.
+
 [01:55:08] Albert A. Harrison:  
-All right. I think that's more up your alley than mine.
+Art, I think that's more up your alley than mine.
 
 [01:55:10] Art Bell:  
 Yeah, I'm not exactly sure how to answer that. My only point in suggesting the kind of communications I've had in about 20, 15 to 20 easily, is that it would be a totally unacceptable scenario, and they would be thought of as devils, and they'd be shot. They'd-
@@ -2405,7 +2417,7 @@ We have a slight delay, of course, and so we tend to step on each other a little
 Right. Go ahead.
 
 [03:18:55] Art Bell:  
-Uh, no, you. Well, I'll tell you what. You know what? My program is ending, and don't frequently get an opportunity to allow an Australian caller to have the honors. But
+Uh, no, you. Well, I'll tell you what. You know what? My program is ending, and I don't frequently get an opportunity to allow an Australian caller to have the honors. But
 
 [03:19:05] Caller 26 (Mark):  
 Ah, ripper!

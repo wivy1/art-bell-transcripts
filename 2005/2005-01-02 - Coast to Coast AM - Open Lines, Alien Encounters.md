@@ -1118,7 +1118,7 @@ Oh my goodness!
 And I'm like 3,000 miles away, and it had been years since I'd even seen the dog, and the dog was in this transition in this tunnel at this door.
 
 [01:11:23] Art Bell:  
-Oh man, what are the odds?
+Oh man, what are the odds? And -
 
 [01:11:25] Caller 9:  
 Tell me about it.
@@ -2279,13 +2279,13 @@ I get the picture.
 And he told me this. He said, "Oh yeah, they developed this. NASA developed this, and they gave it to the police departments. And they said, 'Oh no, they were going to give it to the public, and they decided not to.'"
 
 [02:04:58] Art Bell:  
-No kidding. I'm wondering.
+No kidding. I'm- I wonder-
 
-[02:05:01] Caller 18 (Dale):  
-Yeah, man.
+[02:04:59] Caller 18 (Dale):  
+Yeah. Yeah, man.
 
 [02:05:02] Art Bell:  
-Well, that's way cool.
+That- well, that's way cool.
 
 [02:05:04] Caller 18 (Dale):  
 You know, and he's like, I asked, and I said, "Oh yeah, we used it in our stock cars and won a lot of races and stuff. Made the car track true. Man, it's unbelievable."
@@ -2845,8 +2845,8 @@ It's strange and unexplainable. Did you tell people on shore about it?
 [02:37:26] Caller 25 (Ron):  
 I didn't. I went back to shore.
 
-[02:37:29] Art Bell:  
-I understand.
+[02:37:27] Art Bell:  
+No, I understand. I understand.
 
 [02:37:30] Caller 25 (Ron):  
 Yeah, but it wasn't like I was. I don't know. I wasn't trying to hide it. I wasn't. I just was calm about it, and it was just really strange to me. And for years and years, I didn't say anything. And I finally told a couple of my brothers, told them about it, and I told my mom and just you know. But it's not something that I go and tell- you know, talk about all the time. But it was just something that I am absolutely 100%, honest to God, know happened to me. These things do happen.

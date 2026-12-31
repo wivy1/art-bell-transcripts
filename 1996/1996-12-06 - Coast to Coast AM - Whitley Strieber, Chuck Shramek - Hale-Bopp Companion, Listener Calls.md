@@ -59,7 +59,13 @@ Chuck, how many photographs did you take?
 We we have you heard the early part of the show, Chuck?
 
 [00:01:36] Chuck Shramek:  
-No, I'm sorry, I fell asleep. I okay. I'll hear it later.
+No, I'm sorry, I fell asleep. I, I taped it.
+
+[00:01:38] Whitley Strieber:  
+Okay.
+
+[00:01:39] Chuck Shramek:  
+I'll hear it later.
 
 [00:01:40] Whitley Strieber:  
 Well, let me let me just for you and for the listeners who have not heard, let me reiterate a proposal I have. We were talking to a another amateur astronomer, Ivan Dryer, in L.A. who has been in that doing this for 45 years and is a real is very much of an expert in terms of the equipment he he possesses and
@@ -100,16 +106,16 @@ And they try to debunk it with that, and you know, the obvious, quick answer: it
 Yeah,
 
 [00:04:33] Chuck Shramek:  
-Yeah. There is, there is, there is a star there, but a couple of things. I went back, re-imaged the area, and there's, and I saw the star, and it's very dim there. Another thing is, is the pictures I took the 161 pictures. Some of they vary in exposure anywhere from one to five seconds. I was snapping all sorts of different times on there. In every case, that thing, the companion, is the same size, and a star would have grown in size. The the why
+Yeah. There is, there is, there is a star there, but a couple of things. I went back, re-imaged the area, and there's, and I saw the star, and it's very dim there. Another thing is, is the pictures I took the 161 pictures. Some of they vary in exposure anywhere from one to five seconds. I was snapping all sorts of different times on there. In every case, that thing, the companion, is the same size, and a star would have grown in size. The, the-
 
 [00:05:10] Whitley Strieber:  
-Would a star have grown in size?
+Why would a star have grown in size?
 
 [00:05:12] Chuck Shramek:  
-The exposure would have made the image grow larger and larger as the pixels sort of spread out there. Oh, I see.
+The exposure would have made the image grow larger and larger as the pixels sort of spread out there.
 
-[00:05:20] Whitley Strieber:  
-Yes,
+[00:05:19] Whitley Strieber:  
+Oh, I see. Yes.
 
 [00:05:20] Chuck Shramek:  
 With the length of exposure. And another thing I noticed, this is it's really something to see my to see, NASA and JPL actually go out of their way to debunk an amateur astronomer in Houston, Texas. I mean,
@@ -328,10 +334,19 @@ All right. Well, we are glad to hear it, and we will be in contact with you rega
 They're safe in many spots.
 
 [00:15:07] Art Bell:  
-That's good. Very smart guy. Thank you very much, Chuck.
+That's good.
+
+[00:15:07] Whitley Strieber:  
+Great.
+
+[00:15:08] Art Bell:  
+Smart guy. Thank you very much, Chuck.
 
 [00:15:10] Chuck Shramek:  
-Thank you, Art, and Whitley. Pleasure to talk to both of you. Pleasure to meet you.
+Thank you, Art, and Whitley. Pleasure to talk to both of you.
+
+[00:15:12] Whitley Strieber:  
+Pleasure to meet you.
 
 [00:15:13] Art Bell:  
 All right, there's the man who started it all, Chuck Shramek, and it sounds as though he's doing okay and back to work and so forth and so on. But I thought a lot of what he just said was rather quite revealing, and I think the people who say it was just a star really have got to examine his photographs of the same area taken under the same conditions, re-imaged where there is just a star and nothing even remotely like what he originally imaged. And then they've got if they can answer that, then they've got to answer at least five more photographs from various locations that seem to show the same thing. At any rate, there we are.
@@ -400,10 +415,16 @@ Once again, here I am. In Phoenix, the stonewalling and obfuscation by astronome
 Well, they nearly lit Galileo up, and I think you and I and people like us are very fortunate that burning at the stake is going out of fashion.
 
 [00:20:22] Art Bell:  
-Yeah, we'd all already
+Yeah, we'd all already be-
 
 [00:20:23] Whitley Strieber:  
-We'd charcoaled already be, absolutely, we'd be toast. I'd like to get back to this question: Is this the familiar visitors or not?
+We'd-
+
+[00:20:24] Art Bell:  
+charcoaled.
+
+[00:20:24] Whitley Strieber:  
+already be- absolutely, we'd be toast. I'd like to get back to this question: Is this the familiar visitors or not?
 
 [00:20:33] Art Bell:  
 Yes.
@@ -442,7 +463,13 @@ You're not alone in that. In two ways, a lot of people on Mount Shasta, and in t
 It's amazing how difficult it has been for me to find like people to speak with about this that have had personal experiences themselves. So it's been a real personal growth, and I'm writing a book because I channel with them currently also, and I've seen them physically and felt them physically. I will be explaining everything in my book.
 
 [00:24:28] Art Bell:  
-All right. Well, we'll look forward to that. I guess a lot of people who have these kinds of experiences, as you did, Whitley, feel compelled to relate them. I mean, you yeah, you did it. You wrote a book.
+All right. Well, we'll look forward to that. I guess a lot of people who have these kinds of experiences, as you did, Whitley, feel compelled to relate them. I mean, you-
+
+[00:24:39] Whitley Strieber:  
+Yeah.
+
+[00:24:40] Art Bell:  
+You did it. You wrote a book.
 
 [00:24:42] Whitley Strieber:  
 Absolutely. I did it because I just thought it was, you know, it was really a scary experience. But goodness, it was such a fun adventure too. I mean, I, I thought I thought the book would be popular. That's why I wrote it. I mean, I didn't know how popular certainly, but I had no idea that there would be all of this, all the condemnation that and sort of posturing that went on. Actually, was amazing, and I'm so I'm not surprised to see what's happening with the astronomical community. And it's interesting that there's never in that community there's been very little suggestion that this is connected with aliens in any way, at least not overtly. The response is the same because the object is unexpected, and that is the real problem. It's not that they're afraid of aliens; it's that they can't handle what they don't expect.
@@ -595,10 +622,10 @@ Okay, now let's average that down to 35,000 years for the fun of it, and that wo
 I think you mean 3,500 years.
 
 [00:32:34] Caller 4 (Mark):  
-Well, I believe Mr. Okay. Well, that's about the time of the that's a time frame of the Exodus, and there's an author out there called Immanuel Velikovsky that yeah, that's right,
+Well, I believe Mr. Okay. Well, that's about the time of the that's a time frame of the Exodus, and there's an author out there called Immanuel Velikovsky that-
 
 [00:32:44] Whitley Strieber:  
-An older author who wrote some extraordinary books.
+Yeah, that's right. An older author who wrote some extraordinary books.
 
 [00:32:48] Caller 4 (Mark):  
 Yeah, well, the last best one was 1950 Worlds in Collision.
@@ -846,8 +873,11 @@ Well, we'll begin to be able to see the comet with the naked eye rather easily i
 [00:49:13] Art Bell:  
 But sadly, we've got this period of blackout when it's going to be very frustrating.
 
-[00:49:18] Whitley Strieber:  
-Yeah, yeah, right. Until from it's until about January the 5th from Winard. Do you know when it goes?
+[00:49:18] Caller 8 (Michael):  
+Yeah.
+
+[00:49:19] Whitley Strieber:  
+Yeah, right. Until from- it's until about January the 5th from when, Art? Do you know when it- when it goes in-
 
 [00:49:26] Art Bell:  
 No, I don't know the precise dates. I know it's about to go away now.
@@ -985,13 +1015,25 @@ All right. What is- what is the simple explanation?
 The simple explanation is that it is something natural. We don't know what it is. Science can't explain things overnight. As a caller a moment ago said, we do have a culture and a society that is always eager for instant gratification and easy answers. And science, unfortunately, is a system that relies on checks and balances, replication of data.
 
 [00:58:04] Art Bell:  
-All right, listen. Things like that. All right, I think you've got most of it out. We're going to have to go. We're at a break point here.
+All right, listen, we're-
+
+[00:58:04] Caller 10:  
+And things like that.
+
+[00:58:05] Art Bell:  
+All right, I think you've got most of it out. We're going to have to go. We're at a break point here.
 
 [00:58:08] Caller 10:  
-I'd like to hear some responses.
+Sure. I'd like to hear some responses. Thank-
 
 [00:58:09] Art Bell:  
-All right, you certainly will. Thank you very much, Whitley. Sit tight. We'll be back for a final half hour. Okay. All right. Stay right there, everybody. You're listening to the American CBC Radio Network.
+All right, you certainly will. Thank you very much, Whitley. Sit tight. We'll be back for a final half hour.
+
+[00:58:13] Whitley Strieber:  
+Okay.
+
+[00:58:13] Art Bell:  
+All right. Stay right there, everybody. You're listening to the American CBC Radio Network.
 
 [00:58:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1089,8 +1131,11 @@ Yeah.
 [01:06:29] Whitley Strieber:  
 You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as some of this some of the natural observations that appear to be being made now. So it's a slightly different picture right now than it was then.
 
-[01:07:04] Caller 12:  
-All right, caller. I I am. I also I think like this information is like very important for just like you know the regular people out there to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.
+[01:07:04] Art Bell:  
+All right. Caller?
+
+[01:07:05] Caller 12:  
+I, I am. I also I think like this information is like very important for just like you know the regular people out there to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.
 
 [01:07:34] Art Bell:  
 All right. Well, I don't. I don't think that they're doing this in some great conspiratorial way.

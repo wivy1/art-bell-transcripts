@@ -101,10 +101,19 @@ Mm-hmm.
 I've never called a talk show. I got through to you that night, and I was an anti-war debater who was very, very concerned about the world war potential, questioning the motives of the war and whatnot. However, I was rather dismissed as kind of a naive young a younger naive kind of person. And my true question to you is if you can honestly look at your opinion, you know, and see how it's morphed over the past couple years, and just you know, I don't know, I don't know.
 
 [00:29:11] Art Bell:  
-I'd be glad to give you the evolution of my opinion. My opinion originally was that we should not go into Iraq, very strongly. When it was being debated, when we were working our way up toward the second invasion of Iraq, I was very, very strongly against it. Now, once it happened, once our soldiers were in Iraq, and that includes now, I'm afraid my opinion did morph. I'm not happy we went in. Still not happy we went in, but we're there. Our soldiers, our citizens, our fellow citizens are there. They're fighting for their lives, for our lives, for our freedom. And so, my opinion is we need to figure out a way to win this damn war and get our butts out of there. That's my opinion. We're there. Let's get the job done, whatever it takes to get it done, to stabilize that government in some way. Yes, we'll end up with bases in Iraq. It's a strategic situation. We all know there are reasons we went over there that were above and beyond weapons of possible mass destruction. Hell, we went there for the oil. Let's admit it. We went there for strategic reasons. We need a base in the Middle East. We need a place to station our troops and our supplies and our planes and so forth and so on. So we'll end up with permanent bases there for as long as there is a strategic reason to be there, and we've got to figure out a way to win. It's not simple, and I won't suggest it's simple. And I won't even suggest that I have that plan to win because I don't. I don't know how we're going to do it, but I know we can't stand another loss like Vietnam. John in New York on the wild card line, you're on the air. Hello, John. Hello, John.
+I'd be glad to give you the evolution of my opinion. My opinion originally was that we should not go into Iraq, very strongly. When it was being debated, when we were working our way up toward the second invasion of Iraq, I was very, very strongly against it. Now, once it happened, once our soldiers were in Iraq, and that includes now, I'm afraid my opinion did morph. I'm not happy we went in. Still not happy we went in, but we're there. Our soldiers, our citizens, our fellow citizens are there. They're fighting for their lives, for our lives, for our freedom. And so, my opinion is we need to figure out a way to win this damn war and get our butts out of there. That's my opinion. We're there. Let's get the job done, whatever it takes to get it done, to stabilize that government in some way. Yes, we'll end up with bases in Iraq. It's a strategic situation. We all know there are reasons we went over there that were above and beyond weapons of possible mass destruction. Hell, we went there for the oil. Let's admit it. We went there for strategic reasons. We need a base in the Middle East. We need a place to station our troops and our supplies and our planes and so forth and so on. So we'll end up with permanent bases there for as long as there is a strategic reason to be there, and we've got to figure out a way to win. It's not simple, and I won't suggest it's simple. And I won't even suggest that I have that plan to win because I don't. I don't know how we're going to do it, but I know we can't stand another loss like Vietnam. John in New York on the wild card line, you're on the air.
+
+[00:31:10] Caller 4 (John):  
+Hello?
+
+[00:31:10] Art Bell:  
+Hello, John. Hello, John.
+
+[00:31:13] Caller 4 (John):  
+Hello, Art?
 
 [00:31:14] Art Bell:  
-Hello, John. John is going once.
+John is going once.
 
 [00:31:16] Caller 4 (John):  
 Oh, can you hear me now?
@@ -155,7 +164,13 @@ Anyway, that's not why I called. I grew up in North Central Idaho, and you know,
 So how many?
 
 [00:35:13] Caller 5 (Mike):  
-By the length of football fields. Okay, and about a little over a football field away, across this dry meadow, were these two birds standing, and the grass was just at their breasts, their bellies. They looked like cranes, you know, or herons. They were a medium brown, long beaks, and they were like eating, you know, insects or frogs or something in the marsh. And they had to have stood at the shoulders at the back, at least six foot tall.
+By the length of football fields.
+
+[00:35:14] Art Bell:  
+Mm-hmm.
+
+[00:35:15] Caller 5 (Mike):  
+Okay, and about a little over a football field away, across this dry meadow, were these two birds standing, and the grass was just at their breasts, their bellies. They looked like cranes, you know, or herons. They were a medium brown, long beaks, and they were like eating, you know, insects or frogs or something in the marsh. And they had to have stood at the shoulders at the back, at least six foot tall.
 
 [00:36:00] Art Bell:  
 Oh my God!
@@ -545,10 +560,25 @@ It came out in May. It's been well, you know, I've got to say I put 30 years wor
 How has your book been greeted by your colleagues?
 
 [01:38:38] Bernard Haisch:  
-You know I don't really hold the book up to my colleagues and say here look at this because I realize that as I said when we started the interview 93% of the members of the National Academy of Sciences reject God so I assume probably 93% of my colleagues probably feel the same way so I don't put my book up in their face and say look what I wrote you know I kind of have gotten myself into enough hot water perhaps by writing it in the first place.
+You know I don't really hold the book up to my colleagues and say here look at this because I realize that as I said when we started the interview 93% of the members of the National Academy of Sciences reject God. So I assume
 
-[01:39:00] Bernard Haisch:  
-So I don't promote it among my professional colleagues.
+[01:38:49] Art Bell:  
+Mm-hmm.
+
+[01:38:49] Bernard Haisch:  
+Probably 93% of my colleagues probably feel the same way, so
+
+[01:38:52] Art Bell:  
+Mm-hmm.
+
+[01:38:52] Bernard Haisch:  
+I don't put my book up in their face and say, "Look what I wrote." You know, it's-
+
+[01:38:54] Art Bell:  
+Mm-hmm.
+
+[01:38:55] Bernard Haisch:  
+I kind of have gotten myself into enough hot water perhaps by writing it in the first place. So I don't promote it among my professional colleagues.
 
 [01:39:05] Art Bell:  
 So, but still, there must have been some feedback. Somebody must have sent you an email saying, "Hey, what happened to you?"
@@ -596,10 +626,7 @@ Yes, that's exactly correct. Yes.
 Well, I guess we're both in an area that you can only speculate about, but it really does inevitably lead to something so much greater than ourselves that it has to be a god. So why is it that scientists can't or won't make that little leap or big leap?
 
 [01:45:52] Bernard Haisch:  
-Well, I think that there is this, as I said before, this historic problem of the conflict between science and religion that goes back to back centuries to Galileo and Bruno and so on. There's also the problem that I think we need a more modern, up-to-date concept of God. I think the concept of God that we have in many religions is very anthropomorphic, and as such, it's been the source of a lot of conflict. It's been the source of a lot of abuse and misuse of powers. And I think that science is reacting to notions of God that are too simple to be true. That I think if we have a concept of God as an intelligence behind the universe, not one that microengineers life forms and creates a universe that is a you know a 6,000-year-old universe, that makes no sense at all.
-
-[01:46:43] Bernard Haisch:  
-I think it's possible to come up with a concept of God that even even a hardcore scientist would say, well, that's an acceptable idea. I may or may not believe that. In fact, I probably won't believe anything because as a scientist, I don't believe things. I insist on proof. But it's a possibility I will hold in mind. One that I think stands on equal logical ground with the idea that there is no God and that everything can be traced back to some kind of quantum fluctuation or inflation field. But where do those come from? So we're terra incognita here, and it cannot be proven one way or the other. And I'm not claiming in my book that I've proven anything. Only that there are two possibilities, and that you can accept whichever one you want. But you know, I think there's actually a slight edge for the possibility that there is an intelligence, and that has to do with the reports throughout the ages of mystics and the prayerful and spontaneous, exceptional human experiences people have had. People have communed with the with this intelligence throughout history, and that's part of our human knowledge. And I think to discard that and say, well, that's not scientific evidence, you can do that. But I think we'll discover in the century ahead that there is reality to those kinds of perceptions, and that there's much to be learned from that.
+Well, I think that there is this, as I said before, this historic problem of the conflict between science and religion that goes back to back centuries to Galileo and Bruno and so on. There's also the problem that I think we need a more modern, up-to-date concept of God. I think the concept of God that we have in many religions is very anthropomorphic, and as such, it's been the source of a lot of conflict. It's been the source of a lot of abuse and misuse of powers. And I think that science is reacting to notions of God that are too simple to be true. That I think if we have a concept of God as an intelligence behind the universe, not one that microengineers life forms and creates a universe that is a you know a 6,000-year-old universe, that makes no sense at all. I think it's possible to come up with a concept of God that even even a hardcore scientist would say, well, that's an acceptable idea. I may or may not believe that. In fact, I probably won't believe anything because as a scientist, I don't believe things. I insist on proof. But it's a possibility I will hold in mind. One that I think stands on equal logical ground with the idea that there is no God and that everything can be traced back to some kind of quantum fluctuation or inflation field. But where do those come from? So we're terra incognita here, and it cannot be proven one way or the other. And I'm not claiming in my book that I've proven anything. Only that there are two possibilities, and that you can accept whichever one you want. But you know, I think there's actually a slight edge for the possibility that there is an intelligence, and that has to do with the reports throughout the ages of mystics and the prayerful and spontaneous, exceptional human experiences people have had. People have communed with the with this intelligence throughout history, and that's part of our human knowledge. And I think to discard that and say, well, that's not scientific evidence, you can do that. But I think we'll discover in the century ahead that there is reality to those kinds of perceptions, and that there's much to be learned from that.
 
 [01:47:54] Art Bell:  
 Well, as quickly, Doctor, as science is now moving, maybe toward the quantum world, do you think it's possible that science may one day run right into God?
@@ -960,7 +987,7 @@ No, I've not. I don't have any particularly deep knowledge of Kabbalah. I did st
 All right, wildcard line one, Joe in Los Angeles. You're on with Dr. Haisch.
 
 [02:31:27] Caller 13 (Joe):  
-Yes, Mr. Haisch, I have a question concerning the incorruptibles, the saints that don't decay. Father Pio, stigmata and hypnosis, and maybe what what what we're having is to awaken. In other words, what I mean by awakening, when you take the hypnosis, right, and you imagine a cat scratching you, you cat is scratching. When take hypnosis and you put a person between two chairs and they're absolutely flat, and when you take a mother when she sees a child underneath a car, the mother develops superhuman strength and actually picks up the car with one hand and grabs the child and pulls the child out from under the car. I think what we have is maybe an awakening of consciousness that maybe the only limitation is the fact that we put limitations on our limitations. When we ever, if we could ever awaken to the fact that, like through hypnosis, that we have no limitations, you know, we have miracles. I mean, you got people that are basically the uncorruptibles in the Vatican that do not decay. You got Father Pio with the stigmata. You got people that could heal people from wheelchairs at just through the power of suggestion, but maybe even the power of God Himself. Maybe that.
+Yes, Mr. Haisch, I have a question concerning the incorruptibles, the saints that don't decay. Father Pinto, stigmata and hypnosis, and maybe what what what we're having is to awaken. In other words, what I mean by awakening, when you take the hypnosis, right, and you imagine a cat scratching you, you cat is scratching. When take hypnosis and you put a person between two chairs and they're absolutely flat, and when you take a mother when she sees a child underneath a car, the mother develops superhuman strength and actually picks up the car with one hand and grabs the child and pulls the child out from under the car. I think what we have is maybe an awakening of consciousness that maybe the only limitation is the fact that we put limitations on our limitations. When we ever, if we could ever awaken to the fact that, like through hypnosis, that we have no limitations, you know, we have miracles. I mean, you got people that are basically the uncorruptibles in the Vatican that do not decay. You got Father Pinto with the stigmata. You got people that could heal people from wheelchairs at just through the power of suggestion, but maybe even the power of God Himself. Maybe that.
 
 [02:32:47] Art Bell:  
 Okay, Joe, hold hold it there. We're way short on time. These kinds of things certainly have occurred, Doctor. You want to comment on them? I mean, they have occurred-seeming miracles.

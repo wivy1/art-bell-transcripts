@@ -86,7 +86,7 @@ Yes, I remember that.
 Have you now come to some terms? I understand that John Anthony West was over there and met with you. Is that true?
 
 [00:07:34] Zahi Hawass:  
-He came to see me, and I think if you talk to him again, maybe he will tell you what's happened between us. I think he understood now completely my side. You know, I told him, John, I don't really have anything against you personally. I'm not your enemy, as you said once in the internet. He said I'm his real enemy, and he said many other things that maybe I cannot say on your show. I told him, yes, if you will go to any university and convince them with your theory, come through this university and work. But you, as an individual, you know, if you open the pyramids, you know, amateurs and people who doesn't have degree in archaeology or scientist, you have billions of ideas that everyone will try to prove his theory, and that's not really fair, Art, for the pyramids and the things.
+He came to see me, and I think if you talk to him again, maybe he will tell you what's happened between us. I think he understood now completely my side. You know, I told him, John, I don't really have anything against you personally. I'm not your enemy, as you said once in the internet. He said I'm his real enemy, and he said many other things that maybe I cannot say on your show. I told him, yes, if you will go to any university and convince them with your theory, come through this university and work. But you, as an individual, you know, if you open the pyramids, you know, amateurs and people who doesn't have degree in archaeology or scientist, you have billions of ideas that everyone will try to prove his theory, and that's not really fair, Art, for the pyramids and the Sphinx.
 
 [00:08:30] Art Bell:  
 All right. Listen, a terrible, terrible tragedy, a second tragedy, occurred at Luxor, and I have information, Doctor Hawass, that it was really much worse than reported in the press. That there was raping and atrocities, terrible atrocities committed at Luxor, and I know that all of this has hurt the tourist industry in Egypt. Can you give me some idea of the impact this has had on the tourist industry in Egypt?
@@ -224,7 +224,19 @@ You know, they come to Giza all the time, and they do films. I give them permiss
 Right.
 
 [00:16:05] Zahi Hawass:  
-If I did ever try to stop him or doing anything, as a matter of fact, I will tell you something. I was on his side last month for something that I will not reveal now, but I protected him because I feel, you know, I am not this guy who will take advantage of anyone to do anything like that. I'm an archaeologist. You saw me working in the dirt. Yes, I had a meeting that that day with the minister, which I had to wear a suit. But you know, with my jeans and my hat in the pyramids, I search around every piece of sand. I try to reveal the truth, which is true. I thought I think always that I have a mission in my life, and the mission is to reveal the truth. I never blocked my mind of any idea.
+If I did ever try to stop him or doing anything, as a matter of fact, I will tell you something. I was on his side last month for something that I will not reveal now, but I protected him because I feel, you know, I am not this guy who will take advantage of anyone to do anything like that. I'm an archaeologist. You saw me working in the dirt.
+
+[00:16:30] Art Bell:  
+Yes, I did.
+
+[00:16:30] Zahi Hawass:  
+I had a meeting-
+
+[00:16:31] Art Bell:  
+I did.
+
+[00:16:31] Zahi Hawass:  
+That that day with the minister, which I had to wear a suit. But you know, with my jeans and my hat in the pyramids, I search around every piece of sand. I try to reveal the truth, which is true. I thought I think always that I have a mission in my life, and the mission is to reveal the truth. I never blocked my mind of any idea.
 
 [00:16:54] Art Bell:  
 All right, well, let's talk about that a little bit. In 1991, Dr. Dobecki, working with the John West team, undertook a series of seismic tests in the vicinity of the Sphinx. In one area, in front of the Sphinx and Valley Temples, his tests showed various tunnels and structures which have recently successfully been uncovered by yourself and your excavation team, Dr. Dobecki's studies also suggested the existence of a rectangular anomaly, possibly man-made, measuring a nine by twelve meters, about eleven meters beneath the paws of the Sphinx. Have you any intention of excavating this area as well in the near future?
@@ -764,7 +776,13 @@ Good morning, gentlemen.
 Where are you?
 
 [01:00:19] Caller 2 (Jason):  
-I am. I'm in San Diego. This is Jason from San Diego. Yes, always a pleasure, Art, and Dr. Hawass. I must say, in a very serious note, this is an honor to speak with you.
+I am. I'm in San Diego. This is Jason from San Diego.
+
+[01:00:23] Art Bell:  
+Yes.
+
+[01:00:24] Caller 2 (Jason):  
+Always a pleasure, Art, and Dr. Hawass. I must say, in a very serious note, this is an honor to speak with you.
 
 [01:00:29] Zahi Hawass:  
 Thank you very much.
@@ -854,7 +872,7 @@ Doctor Dobecki wants to go down 12 meters.
 Yes, 12 meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
 
 [01:06:44] Zahi Hawass:  
-Sure, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.
+Sure, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the Sphinx. Then maybe since the restoration is finished, maybe the opportunity can be there.
 
 [01:07:08] Art Bell:  
 Why was Doctor Schor's permit cancelled?
@@ -896,7 +914,13 @@ Yeah.
 But I don't know about the 1999. But it could happen. I don't know.
 
 [01:10:09] Caller 3 (Howard):  
-Well, it's important. They made arrangements about 10 years ago to be there, and then so it's going to be a very big event. Yeah, of course. Then, are you aware that there was an A&E program that, like, oh, there's a professor that says that there was pre-Columbian oceanic voyages by the Egyptians, and they were able to get herbs from Latin America, and then there was a German toxicologist, and also a Manchester Museum Egyptologist that confirmed that there was. They looked into the hair of these mummies in Venice and different parts of Europe, and then they found that there was cocaine, hashish, and tobacco in them. Are you aware of that?
+Well, it's important. They made arrangements about 10 years ago to be there, and then so it's going to be a very big event. Yeah?
+
+[01:10:16] Zahi Hawass:  
+Of course.
+
+[01:10:17] Caller 3 (Howard):  
+And then, are you aware that there was an A&E program that, like, oh, there's a professor that says that there was pre-Columbian oceanic voyages by the Egyptians, and they were able to get herbs from Latin America, and then there was a German toxicologist, and also a Manchester Museum Egyptologist that confirmed that there was. They looked into the hair of these mummies in Venice and different parts of Europe, and then they found that there was cocaine, hashish, and tobacco in them. Are you aware of that?
 
 [01:10:51] Zahi Hawass:  
 No, I. We did a conference five years ago in Denver, Colorado, with other scholars from South America and Mexico to prove any connection. But we did not really find any connection between the Egyptian and those people. But this idea that you are telling me, I never heard of it. This is the first time that I hear about it.

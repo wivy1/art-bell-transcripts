@@ -143,7 +143,13 @@ Exactly. I mean, you know, you can split some fine hairs here, and he does a rea
 Doctor, doctor, that's the same thing as an or the same effect as an EMP. Now an EMP is an electronic electromagnetic pulse.
 
 [00:34:53] Nicholas J. Begich:  
-Right, and that is what is described in some of these patents.
+Right.
+
+[00:34:54] Art Bell:  
+And that-
+
+[00:34:54] Nicholas J. Begich:  
+And that is what is described in some of these patents.
 
 [00:34:56] Art Bell:  
 Yes, but what I was going to say is previously to achieve that, I believe the theory, or in fact it may have been proven, is that you detonate a nuclear weapon at high altitude,
@@ -589,10 +595,28 @@ Sure, the ordering number and that number also has the mailing address on it whe
 Okay, I remember the last time we were on. Somehow, there were so many thousands of people calling that number, as there are going to be right now, that we people got even though we gave the number correctly, they got the number transposed in some horrid little way, that put phone calls massively into the 911 emergency system up there in Anchorage.
 
 [01:47:51] Nicholas J. Begich:  
-Well, actually, it was in Ketchikan Alaska. In Ketchikan Alaska. The state troopers' phone number, and that was inadvertent. Give that number one more time.
+Well, actually, it was in Ketchikan, Alaska.
 
-[01:47:59] Art Bell:  
-Oh, let me give it because I want people to be damn sure they've got it right. Area code 907-249-9111. Now I don't know that we can get it out any clearer than that, please, please everybody, be very, very careful. How you call? What I would like to do now is end the phase. I've almost kept you going here three hours without even opening the lines. Every one of them's ringing and has been since we began the program. So, would you mind taking some questions?
+[01:47:53] Art Bell:  
+In Ketchikan, Alaska. Oh.
+
+[01:47:54] Nicholas J. Begich:  
+The state troopers' phone number, and that was inadvertent. Give that number one more time.
+
+[01:48:00] Art Bell:  
+I'll give-
+
+[01:48:00] Nicholas J. Begich:  
+Sure don't want that to happen.
+
+[01:48:00] Art Bell:  
+Let me give it because I want people to be
+
+[01:48:03] Nicholas J. Begich:  
+You bet.
+
+[01:48:03] Art Bell:  
+Damn sure they've got it right. Area code 907-249-9111. Now I don't know that we can get it out any clearer than that, please, please everybody, be very, very careful. How you call? What I would like to do now is end the phase. I've almost kept you going here three hours without even opening the lines. Every one of them's ringing and has been since we began the program. So, would you mind taking some questions?
 
 [01:48:35] Nicholas J. Begich:  
 Let's. Let's do it. Let's go as long as you want. I'm up for it as long as you are.
@@ -1107,10 +1131,10 @@ Yes, I, I- in fact, I know I met him.
 He has a device that he says passes current, and he recommends it be done through the ankles or at the ankles. Maybe you're familiar with this. In alternating polarities, through the ankle and through the major arteries that pass through the ankle and through the blood, which he claims can neutralize viruses, perhaps even the AIDS virus, and that would be one application of the kind of thing that you were talking about earlier when you were talking about the positive effects. I would think could such a thing, doctor, be possible?
 
 [02:32:32] Nicholas J. Begich:  
-As a matter of fact, it could. In fact, I do know where he and I met. It was at a global sciences conference in Tampa, Florida, just about a month ago. And in fact, this is exactly what we're talking about. We're talking about electro medicine. The system that my friend in Finland is utilizing, incidentally, he was challenged by his equivalent of the FDA and sustained the challenge, so is able to be practiced in Finland. Is a system that uses a helium neon laser, which is a low intensity laser in the sense that it doesn't burn burn you, but it does break the skin resistance. And it also has around the tip of the laser an electrode that also sends a an electric current that resonates Harmonically with the laser. Now, what happens with this device that's unique is when you take the device and you move it across an acupuncture point. There's a distinct skin resistance differential. So at first, it acts as a receiver, and you move it across, and the electrode acts as a receiver. And when you hit the acupuncture point, you get an audible sound. Beep beep beep beep tells you you're right on the target. Then you flip a switch, reverse some, reverse it, and then you're sending the laser pulse and the electric current into that acupuncture point, which then has a profound effect. I mean, a much stronger effect than needling because you're actually pushing energy into the acupuncture grid and affecting and creating, in fact, chemical reactions and changes in rebalancing the body that actually lead to healing. Now he's used it in cardiovascular disease, treating diabetes, MS, a number of disorders. 12,000 patients he has treated with this system with very, very good success. In fact, as I said before the break, 600 of his former patients formed foundation to support him in his work. He lectures all over the world. He's trained technicians. This is leading edge science. This is a whole new concept in science that we're going to hear more and more about as time goes on. It's the subject of some of my own research in terms of reporting on this on science, talking about what new people on the scene are developing and bringing about in Europe and Asia is one of our main focuses for the next year or two. Once the HAARP issue is put behind, maybe
+As a matter of fact, it could. In fact, I do know where he and I met. It was at a global sciences conference in Tampa, Florida, just about a month ago. And in fact, this is exactly what we're talking about. We're talking about electro medicine. The system that my friend in Finland is utilizing, incidentally, he was challenged by his equivalent of the FDA and sustained the challenge, so is able to be practiced in Finland. Is a system that uses a helium neon laser, which is a low intensity laser in the sense that it doesn't burn burn you, but it does break the skin resistance. And it also has around the tip of the laser an electrode that also sends a an electric current that resonates Harmonically with the laser. Now, what happens with this device that's unique is when you take the device and you move it across an acupuncture point. There's a distinct skin resistance differential. So at first, it acts as a receiver, and you move it across, and the electrode acts as a receiver. And when you hit the acupuncture point, you get an audible sound. Beep beep beep beep tells you you're right on the target. Then you flip a switch, reverse some, reverse it, and then you're sending the laser pulse and the electric current into that acupuncture point, which then has a profound effect. I mean, a much stronger effect than needling because you're actually pushing energy into the acupuncture grid and affecting and creating, in fact, chemical reactions and changes in rebalancing the body that actually lead to healing. Now he's used it in cardiovascular disease, treating diabetes, MS, a number of disorders. 12,000 patients he has treated with this system with very, very good success. In fact, as I said before the break, 600 of his former patients formed foundation to support him in his work. He lectures all over the world. He's trained technicians. This is leading edge science. This is a whole new concept in science that we're going to hear more and more about as time goes on. It's the subject of some of my own research in terms of reporting on this on science, talking about what new people on the scene are developing and bringing about in Europe and Asia is one of our main focuses for the next year or two, once the HAARP issue is put behind us, certainly.
 
 [02:34:58] Art Bell:  
-You could call it acupuncture plus.
+Maybe you could call it acupuncture plus.
 
 [02:35:01] Nicholas J. Begich:  
 Yeah, I mean it's a most intriguing system because needling, first of all, to people in the states is is is yeah we kind of steer away from the needles.
@@ -1128,7 +1152,7 @@ All right, doctor, let's get back to the phones. They're all ringing. East of th
 Yeah, how you doing, Art? How you doing, Doctor Begich?
 
 [02:36:05] Nicholas J. Begich:  
-Great.
+Great, thanks.
 
 [02:36:05] Caller 11:  
 I've been trying to get to you all night. When y'all started taking calls.
@@ -1360,7 +1384,13 @@ Yeah.
 Now, a government that would do that and admit it, you know, decades later, I cannot imagine would hesitate in this modern day and age of looser ethics and morality to test whatever they need to test.
 
 [02:51:28] Nicholas J. Begich:  
-Yeah, and this, you know, we show in the book the CIA's testing of LSD on American service members without consent,
+Yeah, and this, you know, we show in the book the CIA's testing of LSD on American service members.
+
+[02:51:33] Art Bell:  
+Absolutely.
+
+[02:51:34] Nicholas J. Begich:  
+And without consent.
 
 [02:51:34] Art Bell:  
 Well documented.

@@ -240,7 +240,7 @@ By the day now, by the day, I'm beginning to get more and more reports that are 
 Yes, I agree. And before the break, Sergeant Stone said that as this huge, silent triangle hovered above them, their radios had static, but they could still communicate, and they call for help.
 
 [00:22:14] Clifford Stone (recording):  
-We went ahead and requested air support from Ramstein Air Force Base, and they scrambled some fighters to be on the ready to intercept if it crosses over into our territory because at this stage of the game it could go any place, and they were going to try to make an identification. I personally thought it wouldn't be any identification made, but they went to try to do that. I they scrambled the fighters to get them on station to where, if it crossed in, we could immediately lock on and make a determination as to whether they were their intentions were friendly or hostile. But we also could get some gun camera footage. Some of the aircraft came very close to the Fulda Gap. I'm sure a couple times even crossing over into it, taking some film footage of the craft.
+We went ahead and requested air support from Ramstein Air Force Base, and they scrambled some fighters to be on the ready to intercept if it crosses over into our territory because at this stage of the game it could go any place, and they were going to try to make an identification. I personally thought it wouldn't be any identification made, but they went to try to do that. They scrambled the fighters to get them on station to where, if it crossed in, we could immediately lock on and make a determination as to whether they were frie- their intentions were friendly or hostile. But we also could get some gun camera footage. Some of the aircraft came very close to the Fulda Gap. I'm sure a couple times even crossing over into it, taking some film footage of the craft.
 
 [00:23:09] Linda Moulton Howe (recording):  
 And it stayed stock still while the airplane did that?
@@ -514,7 +514,13 @@ Six, six. Oh, oh my!
 The month, the day, and the hour.
 
 [01:02:29] Art Bell:  
-And what? What are your plans? I mean, as the Antichrist, do you know what you plan to do? Do you have all this laid out in your mind, other than what you write on the internet?
+And what-
+
+[01:02:31] Caller 2:  
+Well, anyway-
+
+[01:02:31] Art Bell:  
+What are your plans? I mean, as the Antichrist, do you know what you plan to do? Do you have all this laid out in your mind, other than what you write on the internet?
 
 [01:02:40] Caller 2:  
 Well, what I write on the internet will eventually replace Christianity and all the other religion philosophy.

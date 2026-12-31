@@ -460,13 +460,25 @@ Absolutely, Art, and comes in so many ways. I mean, I'm also a nutrition counsel
 Oh, I'm really big on intention. Believe me, I'm big on intention, and we need to talk about that. But the second part of this thing that we were talking about is: can someone with evil intentions harm you in the dream state? And I want to ask about that. Is it a witch? Is it somebody in the black arts who would do you this harm? In other words, do they have to be in that state to get to you, somebody who is a witch or able to dabble in the black arts-is that what it's going to take, or can somebody who is a simple soul traveler but happens to at the moment hate your guts, able to do you harm in a dream state?
 
 [00:53:33] Nicole Sebastian:  
-Bingo! Anybody, Joe Blow-they could just have an obsession with you, a fantasy about you. They could also loathe you, be in love with you. It doesn't matter. Just a strong, strong thought and attitude about an individual can cause these.
+Bingo! Anybody, Joe Blow-they could just have an obsession with you, a fantasy about you. They could also loathe you, be in love with you. It doesn't matter. Just a strong, strong thought and attitude about an individual
+
+[00:53:48] Art Bell:  
+Mm-hmm.
+
+[00:53:49] Nicole Sebastian:  
+Can cause these things.
 
 [00:53:50] Michael Sebastian:  
 Correct.
 
 [00:53:51] Nicole Sebastian:  
-Yeah. So that's what Michael, you know, was saying. They don't even realize it half the time. People don't even know they're practicing black magic, Art, and they just are and causing all kinds, incurring all kinds of karma.
+Yeah.
+
+[00:53:52] Art Bell:  
+Oh, wow.
+
+[00:53:52] Nicole Sebastian:  
+So that's what Michael, you know, was saying. They don't even realize it half the time. People don't even know they're practicing black magic, Art, and they just are and causing all kinds, incurring all kinds of karma.
 
 [00:54:03] Art Bell:  
 Oh my, that's very disturbing. Particularly, I would add for a public figure, because you know there are potentially millions of people who know me, or know of me, or maybe even obsess about me. Not millions obsessing, but some. You know, by percentage. So, is a public figure just out of curiosity more? Should a public figure be more concerned about this sort of thing than the average person? Because there's going to be more people thinking about you, perhaps ill will. I don't know.
@@ -1006,7 +1018,13 @@ Okay, so astral hell is nothing but a remedial thing, kind of like getting sente
 That's a nice way of putting it.
 
 [01:40:02] Michael Sebastian:  
-Yeah, actually, it is. So then we get released.
+Yeah, actually, it is.
+
+[01:40:04] Nicole Sebastian:  
+Yeah.
+
+[01:40:04] Michael Sebastian:  
+So then we get released, and-
 
 [01:40:06] Nicole Sebastian:  
 And not everyone goes there either. Like I said, the most deranged or demented, you know, need to go to that place, but certainly not everybody.
@@ -1679,13 +1697,19 @@ Yes.
 So I had an experience like that, but I felt like it was a shadow person because I felt that hum, and I could see out of the corner of my eye, like I had sleep paralysis. I could see that there was almost like a presence there, but the more that I listen to you guys talk about this experience, it kind of feels like maybe it wasn't that. Do you guys have any experience with these people or experiences hearing from others about shadow people with the same type of, you know, the humming, the frequency? Because I'll never forget that humming. That's the one thing that confirmed to me that it was there was the hum.
 
 [02:33:25] Michael Sebastian:  
-Yeah, and the hum is really, it's that universal sound that we were talking about so far, and it's the HU, but at a real low level, it just feels like or vibrates like a hum. And even quantum physics talks about it. It's a zero point field. It says there's a low-level hum or you can hear it.
+Yeah, and the hum is really, it's that universal sound that we were talking about so far, and it's the HU, but at a real low level, it just feels like or vibrates like a hum. And even quantum physics talks about it. It's a zero point field. It says there's a low-level hum or HU.
+
+[02:33:49] Art Bell:  
+Mm-hmm.
+
+[02:33:49] Michael Sebastian:  
+You can hear it.
 
 [02:33:50] Art Bell:  
 Very profound.
 
 [02:33:52] Michael Sebastian:  
-Yeah,
+Yeah. Interesting, but-
 
 [02:33:54] Art Bell:  
 It's something you feel as much as hear.
@@ -2319,8 +2343,8 @@ Just thinking about it.
 [03:18:42] Art Bell:  
 I hear you.
 
-[03:18:44] Caller 19 (Steve):  
-Down on my bed. What would do that? Is that like, was I being attacked by an evil spirit or something, or what?
+[03:18:43] Caller 19 (Steve):  
+And I- down on my bed. What would do that? Is that like, was I being attacked by an evil spirit or something, or what?
 
 [03:18:52] Art Bell:  
 Okay, let's see what they say. Sometimes there is a jolting awake that feels as though you're falling out of the air. That's all I can offer up.
@@ -2449,7 +2473,16 @@ Oh, we have several URLs, but they all go to the same website, Art.
 Or `dreamteamcoaching.tv`.
 
 [03:27:06] Nicole Sebastian:  
-That's correct. Correct. They'll all get you to the same place.
+That's correct.
+
+[03:27:07] Michael Sebastian:  
+Correct.
+
+[03:27:08] Nicole Sebastian:  
+They'll all get you to the same place.
+
+[03:27:08] Art Bell:  
+Okay.
 
 [03:27:09] Art Bell:  
 All right. All right. And any books you would like to? I mean, you must have a favorite book you'd like to plug right now, right?

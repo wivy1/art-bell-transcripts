@@ -764,13 +764,31 @@ Huh?
 Dean Radin, is that who you're-
 
 [01:29:11] Ingo Swann:  
-No, I'm talking about- well, anyhow, I'll find his book here, and I'll give you the name in a second. But yeah, you, Mr. Bell, you have the completely right idea, and if everything's connected, then you find that insignificant surges within everything that's interconnected. That well, it's like in Star Wars, there's the Force out there, and there can be ripples in the Force, right?
+No, I'm talking about- well, anyhow, I'll find his book here, and I'll give you the name in a second. But yeah, you, Mr. Bell, you have the completely right idea, and if everything's connected, then you find that on significant surges within everything that's interconnected. That well, it's like in Star Wars, there's the Force out there, and there can be-
+
+[01:29:41] Art Bell:  
+Force.
+
+[01:29:41] Ingo Swann:  
+Ripples in the Force-
 
 [01:29:42] Art Bell:  
-Oh yes, yes,
+Yes.
+
+[01:29:42] Ingo Swann:  
+Right?
+
+[01:29:42] Art Bell:  
+Oh yes, yes.
 
 [01:29:43] Ingo Swann:  
-And ripples in the Force will affect even highly designed sensitive equipment.
+And-
+
+[01:29:43] Art Bell:  
+Well-
+
+[01:29:43] Ingo Swann:  
+Ripples in the Force will affect even highly designed sensitive equipment.
 
 [01:29:49] Art Bell:  
 Well, yes, exactly. And but here's one thing suggested from this: since the spikes began to go off the chart four hours prior to the event,
@@ -842,10 +860,22 @@ Well, this is very hypothetical. What I would
 Yes.
 
 [01:34:54] Ingo Swann:  
-Like to respond, and of course there are people who know more about the power of prayer than I do. But you know, to reverse a situation like that, you have to match the mass in the declining situation with the with a positive aspect. So that's a big deteriorating situation there. So you have to have a lot of prayer. You have to. Well, otherwise the energy has to be equal to the other energy in order to change it.
+Like to respond, and of course there are people who know more about the power of prayer than I do. But you know, to reverse a situation like that, you have to match the mass in the declining situation with the with a positive aspect. So that's a big deteriorating situation there. So you have to have a lot of prayer. You have to.
+
+[01:35:21] Art Bell:  
+Well, I-
+
+[01:35:21] Ingo Swann:  
+In other words, the energy has to be equal to the other energy in order to change it.
 
 [01:35:26] Art Bell:  
-Got you. So you're, but then by extension, it's easy to say that the power of many, many minds concentrating on one event or one outcome would be much greater than the power of one mind.
+Got you. So you're, but then by extension, it's easy to say that the power of many, many minds-
+
+[01:35:33] Ingo Swann:  
+Uh-huh.
+
+[01:35:33] Art Bell:  
+Concentrating on one event or one outcome would be much greater than the power of one mind.
 
 [01:35:40] Ingo Swann:  
 Oh yes, that's group prayer. The power of group prayer. There's a whole epic of this interest which took place in the '60s, which is more or less now been forgotten in many ways. But you know, hand holding hands across the United States, and you know it falls into this category.

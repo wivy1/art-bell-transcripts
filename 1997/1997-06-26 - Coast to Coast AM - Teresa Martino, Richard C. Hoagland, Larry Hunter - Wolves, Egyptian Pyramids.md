@@ -515,10 +515,10 @@ There was something about her that just seemed to me that she really needed to t
 Oh, I know.
 
 [00:28:58] Teresa Martino:  
-And that is not right because we're not. We're as much a part of the land as the wolves are. We're supposed to be.
+And that is not right because we're not. We're as much a part of the land as the wolves are, or anything else.
 
 [00:29:03] Art Bell:  
-We're supposed to be.
+We're supposed to be. We're supposed to be.
 
 [00:29:05] Teresa Martino:  
 Yeah,
@@ -527,9 +527,15 @@ Yeah,
 Teresa. And if we continue to move away, it is my heartfelt belief that we're headed for a disaster.
 
 [00:29:13] Teresa Martino:  
-Well, and what we have to do is decide to grow up enough that we look at what's wrong and we decide to change it, to just fix it, to do the best we can to fix it.
+Well, and what we have to do is decide to grow up enough that we look at what's wrong and we decide to change it, to just fix it.
 
 [00:29:22] Art Bell:  
+Mm-hmm.
+
+[00:29:22] Teresa Martino:  
+To do the best we can to fix it.
+
+[00:29:24] Art Bell:  
 Well, it's going to require sufficient numbers of people to come to this realization for anything real to happen. And I hate to be a pessimist, but I don't see that occurring.
 
 [00:29:34] Teresa Martino:  
@@ -886,8 +892,14 @@ Yeah, maybe it's our aura.
 [00:53:22] Teresa Martino:  
 More than my head.
 
-[00:53:22] Art Bell:  
-Maybe it's our aura. Maybe they can. Maybe it's just an instinctual sensing of your feelings and emotion and intentions. Telepathy is just a word.
+[00:53:23] Art Bell:  
+Maybe it's our aura.
+
+[00:53:24] Teresa Martino:  
+Yeah.
+
+[00:53:25] Art Bell:  
+Maybe they can. Maybe it's just an instinctual sensing of your feelings and emotion and intentions. Telepathy is just a word.
 
 [00:53:34] Teresa Martino:  
 Yeah.
@@ -1348,8 +1360,11 @@ Yeah,
 [01:14:59] Caller 7:  
 And he appears out of nowhere, and it's almost like he's a stealth dog.
 
+[01:15:06] Teresa Martino:  
+Uh-huh.
+
 [01:15:07] Art Bell:  
-Huh. All right, are wolves, Teresa, nocturnal?
+All right, are wolves, Teresa, nocturnal?
 
 [01:15:10] Teresa Martino:  
 Yeah, most of the time they are.
@@ -1487,7 +1502,19 @@ There are a couple of announcements that I want to make before. First of all, le
 Yes. Oh yes.
 
 [01:23:52] Richard C. Hoagland:  
-Only tonight, 36 hours after the midcourse correction, the last midcourse correction of this little spacecraft, a few million miles away from Mars, many, many millions of miles from Earth, NASA finally on its websites all over the world got around to posting the results of this midcourse burn yesterday morning, and the time lag is curious because all they've done on the website is to say we've done it, and they list the instantaneous in essence tracking data, which indicates that their maneuver was within 4% in one direction and 1% in another, and that data would have been achieved literally within an hour or so after the burn was made and the spacecraft turned around and recontacted the Earth. So, the gap of 36 hours in putting this on the website is very, very curious. Now, in part, this could be explained by everyone being diverted by the mere accident and you know drama going on upstairs. Sure. But even so, we're talking about a dedicated group of engineers who are working Pathfinder as their job, and I am you know a little bit baffled as to the reason for the gap. If things progress as advertised now, they are claiming and they actually have the map up on the website showing the target coordinate at 19.5 degrees and the center of the new ellipse from the tracking data of their last midcourse at 19.45 degrees, and they say they are on course to a morning landing at about 10 o'clock Pacific time on Mars on July 4th. Now, as you know, last week I very strongly indicated that we don't think that's going to happen.
+Only tonight, 36 hours after the midcourse correction, the last midcourse correction of this little spacecraft, a few million miles away from Mars, many, many millions of miles from Earth, NASA finally on its websites all over the world got around to posting the results of this midcourse burn yesterday morning, and the time lag is curious because all they've done on the website is to say we've done it, and they list the instantaneous in essence tracking data, which indicates that their maneuver was within 4% in one direction and 1% in another, and that data would have been achieved literally within an hour or so after the burn was made and the spacecraft turned around and recontacted the Earth. So, the gap of 36 hours in putting this on the website is very, very curious.
+
+[01:24:55] Art Bell:  
+Mm-hmm.
+
+[01:24:56] Richard C. Hoagland:  
+Now, in part, this could be explained by everyone being diverted by the Mir accident and you know drama going on upstairs.
+
+[01:25:05] Art Bell:  
+Sure.
+
+[01:25:06] Richard C. Hoagland:  
+But even so, we're talking about a dedicated group of engineers who are working Pathfinder as their job, and I am you know a little bit baffled as to the reason for the gap. If things progress as advertised now, they are claiming and they actually have the map up on the website showing the target coordinate at 19.5 degrees and the center of the new ellipse from the tracking data of their last midcourse at 19.45 degrees, and they say they are on course to a morning landing at about 10 o'clock Pacific time on Mars on July 4th. Now, as you know, last week I very strongly indicated that we don't think that's going to happen.
 
 [01:25:52] Art Bell:  
 Right.
@@ -2549,7 +2576,7 @@ They're being faxed to you now, Richard.
 Well, not faxed. No, they're being emailed to. They're being hopefully emailed to Keith Rowland, who will get them up on the website. So I want to tell everybody before we lose some of the affiliates here at the top of the hour to be checking my website because these photographs are going to be there. The ones you just heard described, showing evidence of illegal digging, serious illegal.
 
 [02:36:36] Larry Hunter:  
-We don't know if it's illegal. They could have permission and it's all secret. So be careful how we say illegal.
+Supposedly. We don't know if it's illegal. They could have permission and it's all secret. So be careful how we say illegal.
 
 [02:36:41] Art Bell:  
 Secret digging?
@@ -2560,8 +2587,11 @@ I don't know. I just don't want to say...
 [02:36:44] Art Bell:  
 Do you want to say secret? Is it safe to say secret digging?
 
-[02:36:48] Larry Hunter:  
-Well, it's certainly not been advertised. They're denying that they're doing it. Even the guy Sabri that I'm.
+[02:36:48] Richard C. Hoagland:  
+Well, it's certainly not been advertised.
+
+[02:36:50] Larry Hunter:  
+They're denying that they're doing it. Even the guy Sabri that I'm ref-
 
 [02:36:54] Art Bell:  
 Well, then I think the word secret works.

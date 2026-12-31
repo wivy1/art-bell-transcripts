@@ -134,7 +134,7 @@ No, I wouldn't do it for any price because it's a precursor to the mark of the b
 Ah, yeah, but what if you get hungry?
 
 [00:28:49] Caller 2:  
-Well, I'm going to starve. There's no reason to take the chip. People better.
+Well, I'm going to starve. There's no reason to take the chip. People better start-
 
 [00:28:54] Art Bell:  
 You would starve to death first.
@@ -260,10 +260,10 @@ Yep, but I mean, the Bible says a lot of things that aren't true and very contra
 Well, perhaps contradictory or not true from your perspective, or not true yet, perhaps.
 
 [00:33:33] Caller 4:  
-Well, maybe through my interpretation, because everyone interprets everything differently as it comes in. And I mean, I'm all right.
+Well, maybe through my interpretation, because everyone interprets everything differently as it comes in. And I mean, I'm not-
 
 [00:33:39] Art Bell:  
-Well, okay. So obviously, you're not afraid of the chip, are you?
+All right, well, okay. So obviously, you're not afraid of the chip, are you?
 
 [00:33:42] Caller 4:  
 No, I'm not afraid of the chip.
@@ -278,7 +278,13 @@ Maybe if they sent me some information in the mail, I might consider it. And I'd
 So, what would concern you the most?
 
 [00:33:59] Caller 4:  
-Basically, robbers cutting my arm off and bringing it to the ATM. How many? I mean, within five years, we could have an entire society of one-armed people walking around before they realize this chip wasn't working out.
+Basically, robbers cutting my arm off and bringing it to the ATM. How many? I mean, within five years, we could have an entire
+
+[00:34:08] Art Bell:  
+Yeah.
+
+[00:34:08] Caller 4:  
+Society of one-armed people walking around before they realize this chip wasn't working out.
 
 [00:34:12] Art Bell:  
 So,
@@ -287,7 +293,7 @@ So,
 I think it definitely increases the chances of a lot of crime and easy access to crime. Because I'm sure if you have the chip implanted, it's going to be pretty noticeable.
 
 [00:34:23] Art Bell:  
-So, you don't think people who want to steal from you would even think twice about, you know, at gunpoint, having you lay your arm across a wood board, and the big old axe comes out.
+So, you don't think people who want to steal from you would even think twice about, you know, at gunpoint, having you lay your arm across a wood board, and the big old axe comes down and-
 
 [00:34:35] Caller 4:  
 Absolutely not at all. If you look at the '80s and what people did to get raw cocaine, I think they did a lot worse than that for simply pennies of baking soda and cheap coke.
@@ -353,7 +359,7 @@ Yeah.
 Well, the Buddhists refer to the phenomena as the hungry ghost phenomena, and they think that -
 
 [00:36:39] Art Bell:  
-All right, I'm actually - I'm willing to consider this. You know, who else knew a lot about the dead would be the Egyptians. Egyptians. They know a lot more than we've figured out yet.
+All right, I'm actually - I'm willing to consider this. You know, who else knew a lot about the dead would be the Egyptians. They know a lot more than we've figured out yet.
 
 [00:36:49] Caller 5 (Ross):  
 Right.
@@ -772,8 +778,8 @@ Yes, and of course these are handy little instruments to have around just in cas
 [01:08:14] Lawrence M. Krauss:  
 Yeah.
 
-[01:08:18] Art Bell:  
-Travel. Then it seems to me like the bottom line of all this is you're saying, yeah, you know, maybe it is possible with enough power.
+[01:08:15] Art Bell:  
+Yeah. So, so time travel, then, it seems to me like the bottom line of all this is you're saying, yeah, you know, maybe it is possible with enough power.
 
 [01:08:28] Lawrence M. Krauss:  
 Well, yes, we haven't even. I mean, the kind of time, the kind of effects we've been talking about, clocks slowing down and speeding up,
@@ -821,10 +827,16 @@ Yeah,
 And you push down in the opposite hemisphere, you push really hard. Those two points can meet, and we could cut a little hole and sew it together and make a little tunnel, literally a shortcut from one place to another.
 
 [01:10:54] Art Bell:  
-I've come to observe, Professor, that people of your sort work with ants a lot in analogies. They really a lot.
+I've come to observe, Professor, that people of your sort work with ants a lot in analogies. They really have a lot of-
 
 [01:11:02] Lawrence M. Krauss:  
-Oldies but goodies. What can I say? In any case, that two-dimensional wormhole is sort of an analogy to what might exist in principle in the real universe. If you put a lot of energy and matter in one place, you curve space tremendously. And if you might imagine somewhere ostensibly very far away, a similar thing happens, and somehow this shortcut connects these two places, like Jodie Foster's wormhole in Contact. Now, it sounds nice. Now, the question is, could you actually build a wormhole? Well, the answer is, we know you cannot if normal matter and energy are all there is. In fact, calculations have been done to show that the problem is if you put a lot of matter and energy in one place, it's gravitationally attractive and it will collapse to form a black hole. We know that as gravitation will collapse. Okay, and we can prove that at either end of the wormhole, the mouth of the wormhole will collapse into a black hole out of which nothing can escape in a time shorter than it takes to go through the wormhole. So there are no traversable wormholes in nature, unless you have gravitationally repulsive material. Well, if you have that, you could fill the wormhole up with that kind of energy, and it would hold the mouth of the wormhole open. So you could create stable wormholes if you had gravitationally repulsive material. Now, what does all this have to do with time travel? Well, it turns out if you had a wormhole, you could have a time machine. If you had a traversable wormhole, and here's the way. It's going to sound like a used car salesman, so just bear with me here. If you're at one end of the wormhole, and you're just sitting there, okay, and you have a friend at the other end of the wormhole on the other side of the galaxy somewhere, okay, and you could - you look at a telescope, with a telescope, and you see her there at the other end of the wormhole. Okay,
+Well, you know, they're oldies but goodies. What can I say?
+
+[01:11:05] Art Bell:  
+Yeah.
+
+[01:11:06] Lawrence M. Krauss:  
+In any case, that two-dimensional wormhole is sort of an analogy to what might exist in principle in the real universe. If you put a lot of energy and matter in one place, you curve space tremendously. And if you might imagine somewhere ostensibly very far away, a similar thing happens, and somehow this shortcut connects these two places, like Jodie Foster's wormhole in Contact. Now, it sounds nice. Now, the question is, could you actually build a wormhole? Well, the answer is, we know you cannot if normal matter and energy are all there is. In fact, calculations have been done to show that the problem is if you put a lot of matter and energy in one place, it's gravitationally attractive and it will collapse to form a black hole. We know that as gravitation will collapse. Okay, and we can prove that at either end of the wormhole, the mouth of the wormhole will collapse into a black hole out of which nothing can escape in a time shorter than it takes to go through the wormhole. So there are no traversable wormholes in nature, unless you have gravitationally repulsive material. Well, if you have that, you could fill the wormhole up with that kind of energy, and it would hold the mouth of the wormhole open. So you could create stable wormholes if you had gravitationally repulsive material. Now, what does all this have to do with time travel? Well, it turns out if you had a wormhole, you could have a time machine. If you had a traversable wormhole, and here's the way. It's going to sound like a used car salesman, so just bear with me here. If you're at one end of the wormhole, and you're just sitting there, okay, and you have a friend at the other end of the wormhole on the other side of the galaxy somewhere, okay, and you could - you look at a telescope, with a telescope, and you see her there at the other end of the wormhole. Okay,
 
 [01:12:47] Art Bell:  
 Right.
@@ -1877,7 +1889,13 @@ Uh huh.
 What about when the ship? One thing. What about when the ship returns?
 
 [02:39:27] Lawrence M. Krauss:  
-Yeah, that's a very good question. Well, it's a very good question. In fact, what I'm going to tell you is even more strange. Okay. So be prepared. So when the ship's moving away, you look at it, and indeed it looks like that clock is slowing down compared to you. But you know, if you're sitting on the ship and you're looking back at the Earth, guess what you see? It looks like the clock on the Earth is traveling slow compared to your clock. It's completely reciprocal. So you might say, "well, if that's the case, how can anyone age faster or slower than anyone else?" It turns out that when the so when the ship is traveling in one direction, it's completely reciprocal. When it's traveling back, it's again completely reciprocal. But it turns out all of the aging happens when it turns around. So, you know, it is absolutely true that if you traveled out at near the speed of light for 100 years and then came back for 100 years, the person on the ground would have aged 200 years, and you wouldn't have aged hardly at all.
+Yeah.
+
+[02:39:27] Caller 8:  
+Would time then speed up again?
+
+[02:39:28] Lawrence M. Krauss:  
+That's a very good question. Well, it's a very good question. In fact, what I'm going to tell you is even more strange. Okay. So be prepared. So when the ship's moving away, you look at it, and indeed it looks like that clock is slowing down compared to you. But you know, if you're sitting on the ship and you're looking back at the Earth, guess what you see? It looks like the clock on the Earth is traveling slow compared to your clock. It's completely reciprocal. So you might say, "well, if that's the case, how can anyone age faster or slower than anyone else?" It turns out that when the so when the ship is traveling in one direction, it's completely reciprocal. When it's traveling back, it's again completely reciprocal. But it turns out all of the aging happens when it turns around. So, you know, it is absolutely true that if you traveled out at near the speed of light for 100 years and then came back for 100 years, the person on the ground would have aged 200 years, and you wouldn't have aged hardly at all.
 
 [02:40:25] Art Bell:  
 But -

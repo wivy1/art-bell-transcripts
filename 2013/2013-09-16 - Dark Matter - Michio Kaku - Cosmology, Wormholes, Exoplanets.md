@@ -98,7 +98,13 @@ We can teleport atoms, yes.
 Yes, we teleported photons. The world's record is, I think, 600 meters for teleporting photons, and we now can teleport atoms-cesium atoms, rubidium atoms. This is now something that we do in the laboratory.
 
 [00:31:32] Art Bell:  
-Okay. Well, let me just wait until they've really got it down before I volunteer for an entire body move. Here's what I wanted to ask you. The build-up to all this. Here's where it is, and this is going to take you out of your comfort zone a little bit. But boy, I was sitting here thinking about all of this, the quantum story you just told, and then I thought about twins. You know, people who were twins. You know, I've been off on this for years now. This consciousness kick. I think. I think, Professor, consciousness may be may have a quantum link. I know that's a terrible jump for you, but I have this feeling, and my example would be twins. Sometimes you've got a twin on one side of the world feeling pain when the other side of the you know the twin on the other side of the world has something awful happened to it, and I've just got this funny feeling. There's a quantum connection. What say you?
+Okay. Well, let me just wait until they've really got it down before I volunteer for an entire body move. Here's what I wanted to ask you.
+
+[00:31:45] Michio Kaku:  
+Mm.
+
+[00:31:45] Art Bell:  
+The build-up to all this. Here's where it is, and this is going to take you out of your comfort zone a little bit. But boy, I was sitting here thinking about all of this, the quantum story you just told, and then I thought about twins. You know, people who were twins. You know, I've been off on this for years now. This consciousness kick. I think. I think, Professor, consciousness may be may have a quantum link. I know that's a terrible jump for you, but I have this feeling, and my example would be twins. Sometimes you've got a twin on one side of the world feeling pain when the other side of the you know the twin on the other side of the world has something awful happened to it, and I've just got this funny feeling. There's a quantum connection. What say you?
 
 [00:32:36] Michio Kaku:  
 Well, you know some of the greatest minds of quantum mechanics, like Eugene Wigner, winner of the Nobel Prize, he helped to build the atomic bomb. He believed that the quantum theory proved that there has to be a cosmic consciousness, and the reason for that is as follows: when you do this measurement, you don't know whether an object is spin up or spin down till you look at it.
@@ -128,7 +134,13 @@ Right.
 When you open the box, the so-called wave function collapses, so it then degenerates into a live cat or a dead cat. Before it has a choice. Once you open the box, it's either dead or alive. So the observation process determined the fact that it exists in a certain state. So, even though this sounds bizarre, this is the way electrons work, and that's why we have laser beams. Laser beams are a direct consequence of this. You know why are laser beams so bizarre and so strange? It's precisely because the laser beam is a quantum effect.
 
 [00:34:57] Art Bell:  
-All right, but I hate this, but I still don't get how my opening the box and observing that the cat was alive helped the cat be alive. It's a 50-50 prop. It could have been dead too, right? And I observed that.
+All right, but I hate this, but I still don't get how my opening the box and observing that the cat was alive helped the cat be alive. It's a 50-50 prop. It could have been dead too, right? And-
+
+[00:35:12] Michio Kaku:  
+That's right.
+
+[00:35:12] Art Bell:  
+I observed that.
 
 [00:35:13] Michio Kaku:  
 That's right. It could have been dead as well, but the fact that when you open the box, you now know the state of the cat. Okay, that means that observation collapses the wave, so the wave is no longer oscillating between being dead and alive. The wave has to choose. The wave has to choose whether the cat is dead or alive.
@@ -779,9 +791,15 @@ Yep, it's that gamma radiation.
 Okay, radiation. So would could there be a project where the United States would dig under I don't know Ohio and we'd have some great underground shelter to try to continue humanity? Gee, just like a movie.
 
 [01:32:00] Michio Kaku:  
-Well, that's the only way of escape. You cannot go into outer space because it'll score the entire solar system. You know, the gamma ray burst is going to be huge. These are stars.
+Well, that's the only way of escape. You cannot go into outer space because it'll score the entire solar system. You know, the gamma ray burst is going to be huge. These are stars we're talking about.
 
 [01:32:12] Art Bell:  
+Besides, our space program-
+
+[01:32:14] Michio Kaku:  
+Yeah.
+
+[01:32:14] Art Bell:  
 Our space program isn't up to it anyway.
 
 [01:32:15] Michio Kaku:  
@@ -1352,16 +1370,16 @@ Well, right now, no. Just 2 years ago, there was some concern that maybe somethi
 If you thought that Yellowstone was going to go in a big way, what would you do?
 
 [02:24:03] Michio Kaku:  
-Well, if the signs are there, you know, politicians always say don't cause panic. You know, you'll cause disruption. But if it really does look like Yellowstone is getting ready for another super eruption, I think you should let the word out. People are going to have to evacuate. Look at Mount Vesuvius. The people there at Pompeii didn't have a chance. They had very little warning, and they were caught right there. You know, two thousand.
+Well, if the signs are there, you know, politicians always say don't cause panic. You know, you'll cause disruption. But if it really does look like Yellowstone is getting ready for another super eruption, I think you should let the word out. People are going to have to evacuate. Look at Mount Vesuvius. The people there at Pompeii didn't have a chance. They had very little warning, and they were caught right there. You know, two thousand years ago.
 
 [02:24:31] Art Bell:  
 Okay, let's put it this way: You're in New York, right?
 
 [02:24:34] Michio Kaku:  
-Right.
+Mm-hmm. Right.
 
 [02:24:35] Art Bell:  
-So, if Yellowstone went, would you be concerned in New York?
+Mm-hmm. So, if Yellowstone went, would you be concerned in New York?
 
 [02:24:41] Michio Kaku:  
 Well, definitely. First of all, the volcanic ash is going to go hundreds, thousands of miles, and of course there's going to be mass evacuations. People going to spontaneously get in their SUV and get out of the path as fast as they can. And we're going to be affected all the way in New York, definitely.

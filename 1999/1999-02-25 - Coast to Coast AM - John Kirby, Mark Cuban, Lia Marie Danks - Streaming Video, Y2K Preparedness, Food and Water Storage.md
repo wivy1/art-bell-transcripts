@@ -448,13 +448,25 @@ Let's say I'm going to a river. I mean, there are rivers available to millions o
 Okay, you've got two choices. You can boil it for at least 10 minutes, if you have the fuel, you know, to spare, and then strain it and probably survive drinking that. Or you can get a really good water purifier and run it through that. But water purifiers don't purify a whole lot of water. They're not nearly as much as plain filters.
 
 [00:28:29] Art Bell:  
-So then boiling will work. I mean, even polluted water.
+So then boiling will work. I mean, even polluted water, boiling-
 
 [00:28:33] Lia Marie Danks:  
-Well, it will not take out like heavy metals. You know, anything like that, no. But for a temporary survival thing, you might get by on it. If there's storage, if there's certain, I don't know, you know how bad the water is. The best thing is a really good filter.
+Well, it will not take out like heavy metals. You know, anything like that, no. But for a temporary survival thing, you might get by on it.
+
+[00:28:44] Art Bell:  
+Huh.
+
+[00:28:44] Lia Marie Danks:  
+If there's sewerage, if there's certain, I don't know, you know how bad the water is. The best thing is a really good filter.
 
 [00:28:51] Art Bell:  
-A really good filter. Well, how good does the filter have to be? I mean, you're right. I've seen these little countertop dealy flobbers that people get.
+A really good filter.
+
+[00:28:53] Lia Marie Danks:  
+Mm-hmm.
+
+[00:28:53] Art Bell:  
+Well, how good does the filter have to be? I mean, you're right. I've seen these little countertop dealy flobbers that people get.
 
 [00:29:00] Lia Marie Danks:  
 Well, they just take the chlorine out of your water, basically, and the bad smells and taste. And they're not equipped to take out, you know, heavy metals. Virus is one of the biggest problems: viral contamination.
@@ -472,7 +484,7 @@ No, but you can give good tips like you're giving right now.
 Yeah, I mean, just the best thing I can say about water is store as much as you can, and then get a filter just in case as a backup.
 
 [00:29:50] Art Bell:  
-Well, how likely is it, do you think, Lia, that we will be without water? What it what is water delivery to our faucets dependent on? Power?
+Well, how likely is it, do you think, Lia, that we will be without water? What is water delivery to our faucets dependent on? Power?
 
 [00:29:58] Lia Marie Danks:  
 Well, water delivery depends on electricity.

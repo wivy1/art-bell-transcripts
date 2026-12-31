@@ -1145,7 +1145,13 @@ Almost 50%,
 Almost half. That's right. That's really, really, really serious. That means you're on the right track, and that the rest of your theory could absolutely be true. What has kept you from getting a better engine that wouldn't go up in smoke, kicking the breaker as you put it earlier? Why not get you know go out and really get something that's going to crank for you?
 
 [00:50:43] James Cox:  
-Well, right now being retired on a pension, I don't have the funds to get the engine I need. They're about $1,600. These engines are used in the ultralight aircraft. They run. They're typically around 15 horsepower. There's one company called the Hirth engine. It weighs 28 pounds and puts out 15 horsepower. That would be a perfect.
+Well, right now being retired on a pension, I don't have the funds to get the engine I need. They're about $1,600. These engines are used in the ultralight aircraft. They run. They're typically-
+
+[00:50:56] Art Bell:  
+Oh, yes.
+
+[00:50:56] James Cox:  
+Around 15 horsepower. There's one company called the Hirth engine. It weighs 28 pounds and puts out 15 horsepower. That would be a perfect.
 
 [00:51:07] Art Bell:  
 And that's what you need, and that's all that's holding you up from going to a full-scale model.
@@ -2612,13 +2618,25 @@ The answer is absolutely yes. I have levitated heavy mass or lighter masses comp
 You have
 
 [01:59:16] James Cox:  
-Yes, I have. But only it's a single bolt system.
+Yes, I have. But only-
+
+[01:59:17] Art Bell:  
+Oh, James.
+
+[01:59:17] James Cox:  
+It's a single bolt system.
 
 [01:59:19] Art Bell:  
 But James, wait, wait, wait. Do you have video of your levitating?
 
 [01:59:24] James Cox:  
-Yes, it's in the videos that you can order.
+Yes, it's in the videos-
+
+[01:59:25] Art Bell:  
+Oh, my gosh.
+
+[01:59:26] James Cox:  
+That you can order.
 
 [01:59:28] Art Bell:  
 Really?
@@ -2627,10 +2645,10 @@ Really?
 Yes.
 
 [01:59:29] Art Bell:  
-I wish.
+I wish you-
 
 [01:59:30] James Cox:  
-Why do I do updates on the videos as I get new data?
+What I do is I do updates on the videos as I get new data.
 
 [01:59:32] Art Bell:  
 James, I wish you had sent a still photograph, at least if not an MPEG file, for me to put up on the website of.
@@ -2789,33 +2807,42 @@ Oh, sure. And if the two of you were to get together, it could happen. Dynamite!
 And plus, he knows how to.
 
 [02:05:57] Art Bell:  
-He's a successful entrepreneur. Absolutely, a brilliant mind. All right. East of the Rockies, you're on the air with James Cox. Hello.
+He's a successful entrepreneur. Absolutely, a brilliant mind.
 
-[02:06:06] Caller 2 (Carl):  
+[02:06:02] James Cox:  
+Yes.
+
+[02:06:02] Art Bell:  
+All right. East of the Rockies, you're on the air with James Cox. Hello.
+
+[02:06:06] Caller 2:  
 Hello.
 
 [02:06:07] Art Bell:  
 Hello.
 
-[02:06:09] Caller 2 (Carl):  
-Hello. How's it going tonight, guys?
+[02:06:08] James Cox:  
+Hello.
+
+[02:06:09] Caller 2:  
+How's it going tonight, guys?
 
 [02:06:10] Art Bell:  
 Good, good, sir. Where are you?
 
-[02:06:11] Caller 2 (Carl):  
+[02:06:11] Caller 2:  
 I'm calling from Denver, Colorado.
 
 [02:06:14] Art Bell:  
 Okay.
 
-[02:06:15] Caller 2 (Carl):  
+[02:06:15] Caller 2:  
 I was wanting to start off first of all by just letting you know, Art. I love your show. I this the greatest show I've ever heard. I just got to compliment you on that.
 
 [02:06:25] Art Bell:  
 Thank you.
 
-[02:06:26] Caller 2 (Carl):  
+[02:06:26] Caller 2:  
 I was just wanting to ask you though. When I ask this, I don't mean any disrespect, but just out of curiosity, what would make you want to try to make a backpack like this? Like, is there any certain thing that's happened to you in the past that made you want to try something like this? Or,
 
 [02:06:42] Art Bell:  
@@ -2834,7 +2861,13 @@ And there's another person out there, by the way, fellow by the name of Dean Kam
 IT
 
 [02:07:23] James Cox:  
-Or IT, and incidentally, his access to the media by just offering a name. I'm going to come out with something called IT. Nobody knew what it was. Maybe you need a name.
+Or IT, and incidentally, his access to the media by just offering a name. I'm going to come out with something called IT. Nobody knew what it was.
+
+[02:07:33] Art Bell:  
+Maybe you need a snappy name.
+
+[02:07:34] James Cox:  
+But boy, did he have access to the media.
 
 [02:07:36] Art Bell:  
 You need a snappy name.
@@ -2849,15 +2882,15 @@ Well, it's more than a scooter.
 Yeah, and I tell you, I have a lot of respect. He is my role model for the kind of entrepreneur I would love to be.
 
 [02:08:02] Art Bell:  
-Well, Carl, there you are, though. There's your answer. The real genesis of this occurred while he was sitting in that endless, horrid Southern California commute traffic.
+Well, caller, there you are, though. There's your answer. The real genesis of this occurred while he was sitting in that endless, horrid Southern California commute traffic.
 
-[02:08:11] Caller 2 (Carl):  
-The California traffic then is the answer, then.
+[02:08:11] Caller 2:  
+The California traffic then is the answer, then, huh?
 
 [02:08:13] Art Bell:  
 Yeah, yeah, and it's a good answer.
 
-[02:08:15] Caller 2 (Carl):  
+[02:08:15] Caller 2:  
 Okay, well, thank you.
 
 [02:08:15] Art Bell:  

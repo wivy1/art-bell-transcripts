@@ -1258,7 +1258,16 @@ Yes, Wayne.
 And I'm sitting here reading the Thursday, February 22nd edition of the Omaha World-Herald, the sports section, and they have an article that kind of confirms what Dr. Day is saying, that the state's planning a deer kill, and authorities hope to determine the extent of chronic wasting disease in western Nebraska. And according to the article, chronic wasting disease, as I understand it, is the same thing as mad cow disease. Is that right?
 
 [01:29:44] Lorraine Day:  
-That's correct. It is. Yes, that's right. The wasting disease is essentially the same thing as mad cow disease. By the way, on my website at `drday.com`, I have a whole section on mad cow disease for anybody who wants to go look at it. Yeah.
+That's correct. They-
+
+[01:29:45] Art Bell:  
+It is?
+
+[01:29:46] Caller 1 (Wayne):  
+Oh-
+
+[01:29:46] Lorraine Day:  
+Yes, that's right. The wasting disease is essentially the same thing as mad cow disease. By the way, on my website at `drday.com`, I have a whole section on mad cow disease for anybody who wants to go look at it. Yeah.
 
 [01:29:59] Caller 1 (Wayne):  
 All right. Anyway, the article says talking about a time limit when this was first discovered in the United States, the article says that Nebraska is the third state in which CWD has been identified in wild deer. The disease was first diagnosed in 1967 in a captive mule deer herd at the Colorado Division of Wildlife Research Facilities in Fort Collins. It was discovered in the wild in Colorado in 1981 and in Wyoming in 1985.
@@ -1912,7 +1921,13 @@ Frequent- frequently- Yeah, but a lot of times after they eat grass, they throw 
 Well, they can't. They may throw up, but they don't always throw up. I can tell you, grasses are the main things that make people well. Grasses, because they have the green and the chlorophyll.
 
 [02:01:59] Art Bell:  
-You are right about that. I mean, a cat will go berserk to get grass, and will chew on grass.
+You are right about that. I mean, a cat will go berserk to get grass,
+
+[02:02:02] Lorraine Day:  
+That's right.
+
+[02:02:03] Art Bell:  
+And will chew on grass.
 
 [02:02:04] Lorraine Day:  
 That's right. That's right. That's a clue for you.
@@ -1969,7 +1984,7 @@ They changed the diagnosis of deaths. I mean, on the death certificate,
 They don't necessarily change it. They just don't admit that's what it is.
 
 [02:03:22] Caller 10:  
-So, does anybody ever put down on a death certificate that a person died of the bovine?
+So, does anybody ever put down on a death certificate that a person died of the bovine disease?
 
 [02:03:29] Art Bell:  
 Yeah, would that be a career-ending death certificate, doctor?
@@ -2400,7 +2415,25 @@ That would not be very appetizing.
 Wouldn't suit me too well.
 
 [02:31:44] Lorraine Day:  
-No, but that's what happens in the fields, and they spray them repeatedly with pesticides. All she's doing is saying I don't want pesticides on my food, and of course it's much better for the soil because you know the soil is being wiped out by the way they're doing the farming. Right, right. So we are not treating the earth very well.
+No, but that's what happens in the fields, and they spray them repeatedly with pesticides. All she's doing is saying I don't want pesticides on my food, and of course
+
+[02:31:55] Caller 14 (Mark):  
+Yeah.
+
+[02:31:56] Lorraine Day:  
+It's much better for the soil because you know the soil is being wiped out
+
+[02:31:59] Caller 14 (Mark):  
+That- right.
+
+[02:32:00] Lorraine Day:  
+By the way they're doing the farming.
+
+[02:32:01] Caller 14 (Mark):  
+Right, right.
+
+[02:32:02] Lorraine Day:  
+So we are not treating the earth very well.
 
 [02:32:05] Caller 14 (Mark):  
 Yeah, I see. I see. Well, you know, we never discussed it from the point of view that we're talking about it. You're talking about it tonight.

@@ -264,7 +264,13 @@ Probably 45 minutes or so.
 45 minutes.
 
 [00:16:56] Karla Turner:  
-Yeah, probably somewhere around there. Depends on what time. We'd have to go back and look at, you know, measuring the times. We're just guessing because it was daylight when he went up there. It was almost dark when he turned around.
+Yeah, probably somewhere around there. Depends on what time. We'd have to go back and look at, you know, measuring the times. We're just guessing because
+
+[00:17:04] Art Bell:  
+Sure.
+
+[00:17:04] Karla Turner:  
+It was daylight when he went up there. It was almost dark when he turned around, and-
 
 [00:17:07] Art Bell:  
 So then, how did he digest all this?

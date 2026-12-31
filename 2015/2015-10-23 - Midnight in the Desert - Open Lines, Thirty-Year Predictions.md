@@ -848,10 +848,10 @@ Seriously.
 And there's a- it's a really funny story.
 
 [00:54:25] Art Bell:  
-You are aware, right, that Luke is not in the trailers for the new?
+You are aware, right, that Luke is not in the trailers for the new sh-
 
 [00:54:29] Caller 9 (Michelle):  
-That's what I heard.
+That's what I heard, yeah.
 
 [00:54:30] Art Bell:  
 Yeah. Mysteriously missing.
@@ -1809,7 +1809,7 @@ Actually, I'm in the Al Anbar province in Iraq, listening to you since I was a y
 For real, Dave?
 
 [01:36:44] Caller 21 (Dave):  
-No, for real. I'm a contractor now, but yeah, I'm still back out here. I did 27 years active duty, and that wasn't enough for me, so I'm back out here as a military contractor.
+No, for real. For real. I'm a contractor now, but yeah, I'm still back out here. I did 27 years active duty, and that wasn't enough for me, so I'm back out here as a military contractor.
 
 [01:36:58] Art Bell:  
 And you're really in Anbar Province?

@@ -756,10 +756,10 @@ Well, I don't know if you're talking in terms of the markets or the economy or b
 Well, obviously, these-you know-the government intervention to the degree we've done now is going to put it off for a while. So, I guess I'm wondering, how long? When might the next downward, significant downward move occur? Are we look this year, or have we put it off for a year? Technicians and support levels would be an interesting topic as well. I understand that people don't want to talk about that because we're falling below some very important support levels now. Do you believe in that sort of thing?
 
 [01:35:54] Michael J. Panzner:  
-You mean the what? The technical aspect?
+You mean the what? The technical aspect, or-
 
 [01:35:57] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. That's right.
 
 [01:35:58] Michael J. Panzner:  
 Well, yeah, I mean, I've always, in fact, perhaps it makes me a little bit more cognizant of the differences between, you know, fantasy and reality. But I've always been a market person. I've looked at, you know, the price tells all sometimes. And when many of these financial stocks, for example, Citibank, I think is somewhere around the $2 level. Well, I can tell you, I don't care what management says, what the government says, the stock price tells me that this company is in trouble. So I think that technical level, you know, price tells you a lot of, it gives you a lot of information. So, and you know, it's a psychological aspect. I mean, technicals, new price levels, they were very much a driver in bringing people into the boom days of the bull market. It's going to have this sort of mirror image rewind effect going down.

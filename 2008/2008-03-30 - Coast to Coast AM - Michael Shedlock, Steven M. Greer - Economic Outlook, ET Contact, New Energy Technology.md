@@ -146,7 +146,7 @@ Sure.
 And break it away from the economy. Now, it looks to me as though we're in trouble, Iraq or no Iraq. The way things are going with the banks, the way things are going with this home implosion, and the way things are going with oil, which is the backbone of virtually everything, Iraq or no Iraq, we're in trouble. Isn't that fair to say?
 
 [00:21:47] Michael Shedlock:  
-Oh, absolutely, that's fair to say. I mean, look at all the unfunded pension liabilities. Look at all of the Medicaid, Medicare package that was passed that we absolutely can't afford. Look at the rules and regulations that we have that prevent drugs being imported from Canada at cheaper prices. Look at the sweetheart deal that we made with the government made with some of the big pharmaceutical companies that essentially says there would be no group negotiation over prices on prescription drugs. I mean, all of these things add up to a big picture, and even on a smaller scale, we have things like building bridges to nowhere in Alaska, you know, where all the congressmen, you know, push through their pet projects for their own little district, and then on a well, you vote for mine, I'll vote for yours kind of thing. You got all these little projects, and you look at them and say, well, you know, that's only a billion here, but it's a billion here and it's a billion there, and you know,
+Oh, absolutely, that's fair to say. I mean, look at all the unfunded pension liabilities. Look at all of the Medicaid, Medicare package that was passed that we absolutely can't afford. Look at the rules and regulations that we have that prevent drugs being imported from Canada at cheaper prices. Look at the sweetheart deal that we made with the government made with some of the big pharmaceutical companies that essentially says there would be no group negotiation over prices on prescription drugs. I mean, all of these things add up to a big picture, and even on a smaller scale, we have things like building bridges to nowhere in Alaska, you know, where all the congressmen, you know, push through their pet projects for their own little district, and then on a well, you vote for mine, I'll vote for yours kind of thing. You got all these little projects, and you look at them and say, well, you know, that's only a billion here, but it's a billion here and it's a billion there, and you know, $50 million here-
 
 [00:23:01] Art Bell:  
 I know, you know, I know that these things make people angry, but they're still a small, very tiny part of the economy. Actually, even though they make people angry, the real big problem, it seems to me, is oil and the price of oil, because it's going to ultimately affect every single thing we buy, and that is the economy.
@@ -233,13 +233,19 @@ Better safe than sorry.
 Well, yeah, but he who loses least does best. You know, maybe there is no absolute winning option here. For I didn't mean to be giving myself a plug here, but if someone wants to get a hold of us at Sitka Pacific Capital Management, more than happy to address any individual concerns that people might have. Some people do that.
 
 [00:34:17] Art Bell:  
-You didn't mean to give a plug. That was a hell of an accident.
+Well, if you didn't mean to give a plug, that was a hell of an accident.
 
 [00:34:19] Michael Shedlock:  
-Well, it sure was. I didn't plan. What I meant was I didn't plan this coming in. But since you asked me what people can do, I'll take advantage of it.
+Well, it sure was. I didn't plan. What I meant was I didn't plan this coming in. But-
+
+[00:34:26] Art Bell:  
+It's all right.
+
+[00:34:26] Michael Shedlock:  
+Since you asked me what people can do, I'll take advantage of it. That's all.
 
 [00:34:30] Art Bell:  
-That's all. That's great.
+No, that's great.
 
 [00:34:31] Michael Shedlock:  
 And just generally just be prepared, lighten risk. But one thing for a lot of people out there, mortgages are resetting right now. A lot of them, and people that were in 3/1 ARMs a few years ago or 5/1 ARMs five years ago, those rates are resetting now. And people need to be aware of mortgage interest rate scams that are going on right now. I talked about one of them specifically which had to do with Citigroup, where they actually sent out letters to clients saying, "Your rate is going to reset higher in a couple of months, we're going to offer you this special deal here right now." I've got proof of this, documented proof on my site. So anybody that wants to see it can do a search for "Dear Citigroup customer," and you can you will find my post where I talked about this. But the actual fact is, because Treasury rates have fallen so much that when these ARMs reset, they're actually going to reset lower.
@@ -487,13 +493,13 @@ It's going to have to be done with some serious institutional and public support
 Doctor, a few years ago, the Wall Street Journal ran an article indicating that if hemp were legalized for its various purposes and then taxed by the U.S. government, the U.S. government would realize about $500 billion in tax revenue from it every year.
 
 [01:28:01] Steven M. Greer:  
-Right.
+Right. Right. Right.
 
-[01:28:02] Art Bell:  
-Right.
+[01:28:03] Art Bell:  
+But we have these-
 
 [01:28:03] Steven M. Greer:  
-I mean, there's a lot of things that could change. You know, Gregg Easterbrook in the New Republic, a very mainstream, policy wonkish sort of journal that I fall asleep reading every night, talked a couple years ago about the fact that if we only had applied the technologies we have today to our cars that have not been fully applied, nothing esoteric, and had fuel economy standards that equal that of Europe, we would be importing zero, zero Middle East oil, none.
+Well, I mean, there's a lot of things that could change. You know, Gregg Easterbrook in the New Republic, a very mainstream, policy wonkish sort of journal that I fall asleep reading every night, talked a couple years ago about the fact that if we only had applied the technologies we have today to our cars that have not been fully applied, nothing esoteric, and had fuel economy standards that equal that of Europe, we would be importing zero, zero Middle East oil, none.
 
 [01:28:35] Art Bell:  
 Wow.
@@ -716,7 +722,13 @@ Hi, Art. Good to hear you again.
 Thank you.
 
 [02:06:37] Caller 2 (Sheila):  
-I came home the other night about 11:30, and I have two like tall Italian cypress next to the garage, and they always complain when I come in, so you can hear them making noise. And I came through the garage door, and about the same time, I thought the birds were making noise again. But as it got louder, it this sounds kind of dumb, but it sounded like two people on a tandem bicycle, an old rickety tandem bicycle with springs and clanks and bangs, and it got louder and louder and louder. And I could once it got at the loudest point, it was like I think over my head, and I could actually feel it in my ears. And then it just kept going, and it just you know I could hear it as it went, and it was going quite fast. You know, it wasn't instantaneous or anything, but, and I just wondered if anybody else had ever heard anything like that.
+I came home the other night about 11:30, and I have two like tall Italian cypress next to the garage, and they always complain when I come in, so you can hear them making noise. And I came through the garage door, and about the same time, I thought the birds were making noise again. But as it got louder, it this sounds kind of dumb, but it sounded like two people on a tandem bicycle, an old rickety tandem bicycle with-
+
+[02:07:07] Steven M. Greer:  
+Right.
+
+[02:07:08] Caller 2 (Sheila):  
+With springs and clanks and bangs, and it got louder and louder and louder. And I could once it got at the loudest point, it was like I think over my head, and I could actually feel it in my ears. And then it just kept going, and it just you know I could hear it as it went, and it was going quite fast. You know, it wasn't instantaneous or anything, but, and I just wondered if anybody else had ever heard anything like that.
 
 [02:07:37] Steven M. Greer:  
 Not exactly like that, but I will tell you that last year we were at Joshua Tree National Park, and we have a contact site there where we had seen about a 200-foot-diameter disc go straight into the desert floor back in 1996. And we go there every year now. In fact, the public can come if they wish. We're training people, and I think we go there in November each year. But anyway, we were out there, and not exactly what you're describing, but there was a craft that came out of this plain, this desert area. It materialized about 15 feet over the group out of thin air, and it made the strangest sound we had ever heard. There was about 30 people there, and it went wow wow wow wow wow wow wow wow wow wow wow, and then got to the other side of our circle, and vanished. Literally, I mean, if I had stood on my chair and jumped up, I could have touched the underside of this thing. It happened very quickly, maybe over 10 seconds or something. But it was a very unusual sound once it was in our spatial dimension. And so, other people have experienced the very unusual sounds like that as these objects have come over at close range. Did you see anything, or was it just hearing it?
@@ -907,7 +919,7 @@ Good morning.
 I have this vision, or I don't know, it's just in my head. Is the energy source, the free energy source, magnetic in nature? I get this thing where I've just heard of the exabyte. You know about this, the digital storage that was created through the fiber optics.
 
 [02:27:39] Steven M. Greer:  
-Well, there's certainly a strong magnetic component to these systems. The ones that deal with the magnetic flux field, as it's been called, or the quantum flux field, and the potential that's in the space, the room you're sitting in. It's estimated that every cubic centimeter of space has enough energy to run the Earth for a day if we could learn how to tap into it. So, and it does have to do with magnetic spin and magnetic effects. Now, I'm not a physicist, and I'll pretend I'm just a country doctor from Virginia, but I will tell you that there is certainly a lot of magnetic anomalies associated with these energy systems, and also with the extraterrestrial vehicles. When we've had very close encounters, as I mentioned, we've even had our magnetic compasses demagnetized. In one case, up on Blanca Peak in Colorado, we had magnetic north shift to 160 degrees off magnetic north, and the compass stayed that way for over three weeks, and we have photographs of that. So there is certainly a significant magnetic effect from these energy systems, and that is part of the secret.
+Well, there's certainly a strong magnetic component to these systems. The ones that deal with the magnetic flux field, as it's been called, or the quantum flux field, and the potential that's in the space, the room you're sitting in. It's estimated that every cubic centimeter of space has enough energy to run the Earth for a day if we could learn how to tap into it. So, and it does have to do with magnetic spin and magnetic effects. Now, I'm not a physicist, and I don't pretend. I'm just a country doctor from Virginia, but I will tell you that there is certainly a lot of magnetic anomalies associated with these energy systems, and also with the extraterrestrial vehicles. When we've had very close encounters, as I mentioned, we've even had our magnetic compasses demagnetized. In one case, up on Blanca Peak in Colorado, we had magnetic north shift to 160 degrees off magnetic north, and the compass stayed that way for over three weeks, and we have photographs of that. So there is certainly a significant magnetic effect from these energy systems, and that is part of the secret.
 
 [02:28:50] Caller 8 (John):  
 Because I think it was five or six years, Japan created a magnetic engine that, you know, it will charge a battery.

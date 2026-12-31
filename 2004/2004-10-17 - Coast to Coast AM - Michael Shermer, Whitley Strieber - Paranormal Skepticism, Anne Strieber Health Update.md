@@ -2287,7 +2287,7 @@ But come on, everybody, let's root for the Sox.
 East of the Rockies, you're on the air with Dr. Shermer.
 
 [02:19:04] Caller 15 (Tony):  
-Oh, good morning, Mr. Bell.
+Oh, good morning, Mr. Art Bell.
 
 [02:19:05] Art Bell:  
 Hi there.
@@ -2494,10 +2494,10 @@ But to cheat, I've had experts on lie detection on the show too, and they say no
 No, it's actually easy to beat it with a system. I did a show on how to beat the lie detector test once. We brought in this ex cop who makes his living giving courses for mainly for defense attorneys and their clients on how to beat it. It's really easy to beat.
 
 [02:26:15] Art Bell:  
-It now?
+Is it now?
 
 [02:26:16] Michael Shermer:  
-Yeah, I probably I should probably shouldn't give you the technique.
+Yeah, I probably shouldn't give you the technique over the air.
 
 [02:26:18] Art Bell:  
 Well, why not? I'd love to know.
@@ -2638,7 +2638,7 @@ The theory is so well supported. Not just the fossil evidence, but particularly 
 Huh.
 
 [02:35:48] Michael Shermer:  
-And this is why this is one of the best arguments against the alien stories that we hear. They look hominid. They're not going to be hominid. They're not going to look like us. They're not going to look like primates.
+And this is why this is one of the best arguments against the alien stories that we hear. They look hominid. They're not going to be hominid. They're not going to look like us. They're not going to look like primates. They can't.
 
 [02:35:57] Art Bell:  
 But doesn't the mere fact of our existence alone, our existence, the fact that we evolved, however it happened, isn't that a good case for life being elsewhere?

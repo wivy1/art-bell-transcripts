@@ -2422,7 +2422,13 @@ Right.
 They in fact even offered to do it actually create one first time. They said I think for free they could create one, and after that it might cost the person wishing a particular weather phenomena. That's a pretty incredible claim to make.
 
 [02:51:02] James McCanney:  
-Right. So, but HAARP is a very interesting phenomenon, very controversial, of course. But to use it for something in outer space, you have to understand the magnitude of what you're dealing with. Just a small asteroid coming at us, HAARP is going to have zero effect.
+Right. So, but HAARP is a very interesting phenomenon, very controversial, of course. But to use it for something in outer space, you have to understand the magnitude of what you're dealing with.
+
+[02:51:17] Art Bell:  
+Sure.
+
+[02:51:17] James McCanney:  
+Just a small asteroid coming at us, HAARP is going to have zero effect.
 
 [02:51:23] Art Bell:  
 All right, Professor, we're out of time. Your latest book?

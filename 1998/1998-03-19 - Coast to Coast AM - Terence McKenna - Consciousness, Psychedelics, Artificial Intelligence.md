@@ -570,7 +570,7 @@ Do you find yourself fighting madness, Terence?
 Well, that was always the problem. In my case,
 
 [01:12:40] Art Bell:  
-You don't have to resort either chemicals or into-I remember reading, you know, prisoners who would be by themselves for years at a time in Vietnam, North Vietnam, during the Second World War, and they would devise methods of going into their own mind and fantasizing and doing all kinds of things that kept them sane.
+You don't have to resort either to chemicals or into- I remember reading, you know, prisoners who would be by themselves for years at a time in Vietnam, North Vietnam, during the Second World War, and they would devise methods of going into their own mind and fantasizing and doing all kinds of things that kept them sane.
 
 [01:13:08] Terence McKenna:  
 Well, I've got 3,000 books here with me and this internet connection, and I get about 100 email messages a day. So and then every once in a while I pack up and go off and give lectures and travel in airliners and go to parties and about 14 weeks out of the year, that's what I'm doing. But my natural inclination is to be a hermit, and I don't think I mentioned it. But this forest that surrounds me is a climax subtropical Polynesian rainforest that's just radiant and beautiful. So it's wonderful. I don't think I could live out here without the connection. That's why I spent so much effort to put it together with the connection. I think this is a model for the future. I think as you know, people in management positions not that I am, but people in management positions will realize they can live anywhere in the world with these high-speed connections, and they don't have to drive to the office in a skyscraper downtown. That's very retro, I think.
@@ -761,7 +761,7 @@ And most amazing to me, what these entities are trying to do is to teach a kind 
 That's what you are describing geometric entities, then.
 
 [01:49:34] Terence McKenna:  
-Yes, of a sort, and they the situation in the DMT flash seems to be of the nature of a language lesson, and they actually say, do what we are doing, attempt to do this, and of course the experience only lasts three to five minutes, and just as you're beginning to experiment with this, it fades away. Now I am, I mean I may not sound like a sane and rational person after that description, but I am. But I had this experience, and I've had it repeatedly, so I'm.
+Yes, of a sort, and they the situation in the DMT flash seems to be of the nature of a language lesson, and they actually say, do what we are doing, attempt to do this, and of course the experience only lasts three to five minutes, and just as you're beginning to experiment with this, it fades away. Now I am, I mean I may not sound like a sane and rational person after that description, but I am. But I had this experience, and I've had it repeatedly, so I'm wondering-
 
 [01:50:14] Art Bell:  
 How repeatedly, Terence?
@@ -902,7 +902,13 @@ Oh, just BC. Well, anyway, that will be a grand experiment, indeed. So I'm glad 
 Well, eventually, I think the drug thing will change because, for one reason, Europe is way out in front on this. European politics is not under the thumb of a right-wing fundamentalist agenda the way American politics is, and a lot of European social policy is actually made quite sensibly and not along ideological grounds. And the statistics, for instance, that Holland, with the loosest drug policy and legalized prostitution has both the lowest rate of heroin addiction and the lowest rate of AIDS infection in Europe. You know, public health officials, whether they are think of themselves as conservatives or liberals, have to live within their budgets. And when they see that certain policies cause certain problems to disappear, that frees up money for other things. And so the Dutch experiment-it's not well reported in America, but I think at the policy-making level, it's being looked at very closely.
 
 [02:18:35] Art Bell:  
-So they have not as much AIDS. They have not as much addiction. What about? I mean, you covered a very important point with respect to coffee. It's a drug of productivity. What about productivity? Has their productivity declined? Is there any record yet to go on? What do we know?
+So they have not as much AIDS. They have not as much addiction. What about? I mean, you covered a very important point with respect to coffee. It's a drug of productivity.
+
+[02:18:49] Terence McKenna:  
+Right.
+
+[02:18:49] Art Bell:  
+What about productivity? Has their productivity declined? Is there any record yet to go on? What do we know?
 
 [02:18:56] Terence McKenna:  
 I don't think. Well, I don't know. I can speak from being there, and I can say yes. But I think what you have to put up with is a whole society that is sort of like a college student's apartment. Have you been to Amsterdam?
@@ -1480,7 +1486,7 @@ We spent some time together down in Catemaco about five years ago at the entheog
 Yes, that was a wonderful time in the rainforest of Catemaco. I'm glad you're still trucking,
 
 [03:47:18] Caller 9:  
-Still working with the plants. And I have two questions. One, I was wondering if what do you feel about all of these mutating viruses and bacteria that seem to be manifesting all over the globe. And the second question, which is kind of bizarre, I think in many respects that to approach a lot of these viruses and bacterias with remedies or cures, you know, being a clinical herbalist, I sometimes look at all different forms of medicine, hallucinogenic botanical medicine, homeopathic medicine, and recently I've been wondering if you knew of anything concerning meteorites used as medicine. Specifically, like the Murchison meteorite that fell in Australia in 1969, it contains many organic molecules which are not found on Earth. And I'm wondering if you've ever, in your research or experience, have ever come across meteorites being used as medicine, especially meteorites that contain amino acids which are not part of the-
+Still working with the plants. And I have two questions. One, I was wondering if what do you feel about all of these mutating viruses and bacteria that seem to be manifesting all over the globe. And the second question, which is kind of bizarre, I think in many respects that to approach a lot of these viruses and bacterias with remedies or cures, you know, being a clinical herbalist, I sometimes look at all different forms of medicine, hallucinogenic botanical medicine, homeopathic medicine, and recently I've been wondering if you knew of anything concerning meteorites used as medicine. Specifically, like the Murchison meteorite that fell in Australia in 1969, it contains many organic molecules which are not found on Earth. And I'm wondering if you've ever, in your research or experience, have ever come across meteorites being used as medicine, especially meteorites that contain amino acids which are not part of the, you know, human-
 
 [03:48:40] Art Bell:  
 Yes, one might also though question whether some of the new and mutating viruses and bacteria are not being delivered by these healing meteorites. At any rate, what it is a very good question, Terence. We have all of these new little bugs that are turning against us in increasing numbers, with our ability to combat them decreasing at about the same rate. What's going on?
@@ -1492,10 +1498,10 @@ Well, one thing that's going on is we're disturbing habitats that have never bee
 As a matter of fact, Terence, they don't understand it. We have had objects coming down in Greenland, over El Paso, constantly over Colorado and Georgia, and the Bay Area. More things coming down with no good astronomical explanation whatsoever. And who knows what they're bringing with them?
 
 [03:51:00] Terence McKenna:  
-Yes, I think it's a problem. This little scare over the asteroid last week should bring people to awareness. I saw a page on the internet that showed the number of known objects in the inner solar system superimposed over the orbits of Mars, Venus, and Earth. And I'm telling you, it's a swarm. You look at that, and it looks like collision is inevitable. That anything else would be highly improbable. And then it's just a matter of the timescales. And meanwhile, as we say, the biota of the Earth is constantly challenged by the introduction of extraterrestrial material, both active and
+Yes, I think it's a problem. This little scare over the asteroid last week should bring people to awareness. I saw a page on the internet that showed the number of known objects in the inner solar system superimposed over the orbits of Mars, Venus, and Earth. And I'm telling you, it's a swarm. You look at that, and it looks like collision is inevitable. That anything else would be highly improbable. And then it's just a matter of the timescales. And meanwhile, as we say, the biota of the Earth is constantly challenged by the introduction of extraterrestrial material, both active and radioac-
 
 [03:51:46] Art Bell:  
-All a matter of time, Terence. All right, hold it right where you are, and we'll be back to do one final hour. Terence McKenna is my guest. This is Coast to Coast AM. I'm Art Bell. Don't touch that dial.
+It is all a matter of time, Terence. All right, hold it right where you are, and we'll be back to do one final hour. Terence McKenna is my guest. This is Coast to Coast AM. I'm Art Bell. Don't touch that dial.
 
 [03:54:54] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. A more liberal policy toward the Fidel Castro regime is right around the corner. More on the story from USA's Connie Lawn.
@@ -1676,7 +1682,7 @@ Hello, Terence. Hello, Art.
 Hi. Oh, you're weak too, boy. Weak phone connections. Yell at us, sir.
 
 [04:21:33] Caller 14:  
-Yell.
+I'll yell.
 
 [04:21:34] Art Bell:  
 Oh, that's better.
@@ -1886,16 +1892,13 @@ Oh yeah. The problem is, Art, I knew these guys too soon. I knew them so long ag
 All right, one last. I think we're almost out of time. Wildcard line, you're on the air with Terence McKenna. Where are you, please?
 
 [04:49:24] Caller 20:  
-Aloha, Art. I'm in Captain Cook. I'm actually about 1,000 feet north of 19.5, and I wanted to ask Terence a couple of questions. One was about cannabis and ibogaine, and the other was I wanted to thank him for at one time he was going to be a witness in my trial for the religious use of cannabis here in Kona. And yeah,
+Aloha, Art. I'm in Captain Cook. I'm actually about 1,000 feet north of 19.5, and I wanted to ask Terence a couple of questions. One was about cannabis and ibogaine, and the other was I wanted to thank him for at one time he was going to be a witness in my trial for the religious use of cannabis here in Kona. And-
 
 [04:49:49] Terence McKenna:  
-What is your question about cannabis and ibogaine?
+Yeah, what is your question about cannabis and ibogaine?
 
 [04:49:52] Caller 20:  
-Well, I'm interested in the fact, or what you think of the fact that they're the only two plants that are illegal to grow in the United States, and ibogaine
-
-[04:50:00] Art Bell:  
-Being a addiction interrupter.
+Well, I'm interested in the fact, or what you think of the fact that they're the only two plants that are illegal to grow in the United States, and ibogaine being a addiction interrupter.
 
 [04:50:03] Terence McKenna:  
 Well, ibogaine was made was put in that Schedule One in that week of hysteria back in. This was put in, including compounds later found not even to be active in human beings. I think it is a tremendous detriment and an indictment of the scientific establishment that it doesn't fight back more against medic against government. You know, in the Middle Ages, medical students would steal corpses off the gallows in order to get bodies to do dissections, which the church had forbidden. And where is the courage of science now, big science even, that it allows government to set the agenda in the area of exploring substances which affect the human mind?

@@ -95,7 +95,13 @@ This is an amazing day. There's no question about it. Everybody must be experien
 Well, you know this entry of whatever it is. Is there any way, Peter, that you can imagine something, a fireball, so described, or several of them, could take a minute to two minutes to traverse? I mean, I've seen meteors all my life. We all have, and I've even seen fireballs. But nothing that could ever approach enough time for someone, for example, as I read in the first hour, to call his family outside and say, "Come here and look at this."
 
 [00:05:32] Peter Gersten:  
-You know what a depressing thought is? That probably we're never going to get an explanation as to what this is. There are things that have been flying in the sky for at least 50 years that no one has explained. And after 50 years, don't you think we need an explanation? And here's something else: Do you think we're really going to find out what this is unless it decides to expose itself fully in the daylight? Openness.
+You know what a depressing thought is? That probably we're never going to get an explanation as to what this is. There are things that have been flying in the sky for at least 50 years that no one has explained. And after 50 years, don't you think we need an explanation? And here's something else: Do you think we're really going to find out what this is unless it decides to expose itself fully in the daylight?
+
+[00:05:55] Art Bell:  
+Well, the way-
+
+[00:05:55] Peter Gersten:  
+Openness.
 
 [00:05:56] Art Bell:  
 Yeah, the way things are going, it probably hit the power plant here in Pahrump.
@@ -326,10 +332,22 @@ November of 1997, November 14th, Friday night. You probably remember the inciden
 I recall. Yes,
 
 [00:24:28] Peter Davenport:  
-That was the incident that caused the Air Force out of Cheyenne Mountain to declare that it was a Proton- Russian Proton booster flying from east to west. Interestingly, that plunked down in the Pacific. It's going to be very interesting to see what their statement is about this incident. My sense of it, based on now about 15 messages I've listened to, is that we're dealing with something major, and it is not meteor. And there's been some very complex maneuvering of these objects take place, and they've again they've been seen by as far north as Oregon, Eugene, perhaps even Salem, Oregon on I-5 by a trucker.
+That was the incident that caused the Air Force out of Cheyenne Mountain to declare that it was a Proton- Russian Proton booster flying from east to west. Interestingly, that plunked down in the Pacific. It's going to be very interesting to see what their statement is about this incident. My sense of it, based on now about 15 messages I've listened to, is that we're dealing with something major, and it is not meteor. And there's been some very complex maneuvering of these objects take place, and they've again they've been seen by as far north as-
+
+[00:25:04] Art Bell:  
+Oregon.
+
+[00:25:04] Peter Davenport:  
+Eugene, perhaps even Salem, Oregon on I-5 by a trucker.
 
 [00:25:09] Art Bell:  
-And these are early days yet with regard to reports.
+And these are early days yet
+
+[00:25:11] Peter Davenport:  
+Yeah.
+
+[00:25:11] Art Bell:  
+With regard to reports.
 
 [00:25:12] Peter Davenport:  
 Yes, and I should mention that our answering service is filled up.
@@ -722,7 +740,13 @@ Well, we have reason to believe they're lying to us, don't we? Do you believe th
 No, I don't believe that.
 
 [00:55:08] Peter Gersten:  
-No, and you saw it. Do you think what you saw, the Department of Defense does not have information on whether it's ours, whether it's somebody else's, whether it's something else's? So they're lying. In other words, the presumption now is that we don't believe what they tell us, and we know for a fact. Besides the DoD lawsuit, we know whenever there's a major event, there's cover stories. It started way back with swamp gas. It goes flares, right? Flares.
+No, and you saw it. Do you think what you saw, the Department of Defense does not have information on whether it's ours, whether it's somebody else's, whether it's something else's? So they're lying. In other words, the presumption now is that we don't believe what they tell us, and we know for a fact. Besides the DoD lawsuit, we know whenever there's a major event, there's cover stories.
+
+[00:55:30] Art Bell:  
+Mm-hmm.
+
+[00:55:30] Peter Gersten:  
+It started way back with swamp gas. It goes flares, right? Flares.
 
 [00:55:37] Art Bell:  
 Oh yes.
@@ -944,7 +968,7 @@ Where with- And you're in Utah?
 I'm in Utah. Yeah.
 
 [01:14:22] Peter Davenport (recording):  
-And what direction were the lights coming from?
+Uh-huh. And what direction were the lights coming from?
 
 [01:14:25] Unknown Speaker 6 (recording):  
 Oh, see, which way were they coming from? We was going. I couldn't tell you because the roads turn and.
@@ -953,7 +977,7 @@ Oh, see, which way were they coming from? We was going. I couldn't tell you beca
 Okay.
 
 [01:14:31] Unknown Speaker 6 (recording):  
-We couldn't.
+We couldn't tell.
 
 [01:14:32] Peter Davenport (recording):  
 Yeah. So what did the lights do, and how did they act when you saw them?

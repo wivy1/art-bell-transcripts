@@ -2125,7 +2125,19 @@ Mm-hmm.
 So we had a good time.
 
 [02:30:08] Art Bell:  
-Well, I can see how up to a certain point you would be glad-handing each other because you'd be serving each other's purpose. But by the time you get past 6,000 years or whatever figure,
+Well, I can see how up to a certain point you would be glad-handing each other
+
+[02:30:16] Michael Cremo:  
+Yeah, because-
+
+[02:30:16] Art Bell:  
+because you'd be serving each other's purpose.
+
+[02:30:18] Michael Cremo:  
+Right.
+
+[02:30:18] Art Bell:  
+But by the time you get past 6,000 years or whatever figure,
 
 [02:30:23] Michael Cremo:  
 Then there might be some problems.
@@ -2152,7 +2164,7 @@ publication.
 Sure.
 
 [02:31:56] Michael Cremo:  
-And he said, you know, on closer examination, he felt he had been mistaken, and he felt that those human footprints were really dinosaur footprints that had been eroded to look like-
+And he said, you know, on closer examination, he felt he had been mistaken, and he felt that those human footprints were really dinosaur footprints that had been eroded to look like human-
 
 [02:32:08] Art Bell:  
 Human footprints. Fascinating.

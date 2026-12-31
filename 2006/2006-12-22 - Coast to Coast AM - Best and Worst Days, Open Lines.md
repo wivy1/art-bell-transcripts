@@ -229,7 +229,7 @@ But yeah yeah the doctor told me to wait three months for the antibodies to deve
 Communicating telepathically with your television?
 
 [00:36:30] Caller 4 (Nick):  
-Literally, yeah. And with other people in bars and stuff. Where I'm saying I was sober at the time when I experienced this, but I was like, you can you can you can feel the vibes before they even speak on the TV. You can you know what they're about to say, you know, and it was just-it was the most-it was the most pleasant feeling that he can experience. And when I was driving,
+Literally, yeah. And with other people in bars and stuff. Where I'm saying I was sober at the time when I experienced this, but I was like, you can you can you can feel the vibes before they even speak on the TV. You can you know what they're about to say, you know, and it was just-it was the most-it was the most pleasant feeling that he can experience. And when I was driving my car-
 
 [00:36:52] Art Bell:  
 So that was your best day, right?
@@ -1012,7 +1012,7 @@ Not at all. Better than 14 years, sir.
 Was that right? Did you have any children?
 
 [01:55:52] Art Bell:  
-No. Did no.
+No. We did not.
 
 [01:55:54] Caller 20 (Stan):  
 Yeah. Well, my wife and I-I'm sorry to say that we lived together for like maybe 14 years, and then after 10 years, you know, before that, I asked her to marry me. So I had 10 years with a wonderful woman.
@@ -1210,7 +1210,13 @@ Okay, I'm glad you're feeling better, except for your tongue. Well, anyway, ever
 Yeah, it's a crummy day, all right. Well, it's also a case in point in trying to, you know, she said she had that feeling first. So this program is a definite object lesson in trying to listen to yourself. Try and develop this little talent to just listen to yourself. You get the message. Most of us ignore it, sort of push it to the back of our brain. Sometimes it doesn't even rise to conscious realization. You have to work at it to let that happen. Let's go to Bradley in California. You're on the air.
 
 [02:17:29] Caller 27 (Bradley):  
-Hi, Art. I've been a religious listener for, I guess, close to a year now. When a friend introduced me to your program, and I listen every night, whether I'm awake or asleep. At any rate, as far as best and worst days go, quickly several best days. I guess I would have to start with the loss of a parent to divorce shortly after one to suicide on my birthday. Both of whom were alcoholics. A brother who I was real close with helped me with. I lost shortly after that to an accident. Those events were in the late '70s and '80s. Recently, a couple of years ago, I lost the last of my siblings to a sudden brain aneurysm. And after relocating a long distance a year ago, I was looking for a particular vehicle for a particular purpose, of which there are some available. And after finding a couple, I was unable to get a ride to look at one I decided on for a couple days in a row.
+Hi, Art.
+
+[02:17:30] Art Bell:  
+Hi.
+
+[02:17:30] Caller 27 (Bradley):  
+I've been a religious listener for, I guess, close to a year now. When a friend introduced me to your program, and I listen every night, whether I'm awake or asleep. At any rate, as far as best and worst days go, quickly several best days. I guess I would have to start with the loss of a parent to divorce shortly after one to suicide on my birthday. Both of whom were alcoholics. A brother who I was real close with helped me with. I lost shortly after that to an accident. Those events were in the late '70s and '80s. Recently, a couple of years ago, I lost the last of my siblings to a sudden brain aneurysm. And after relocating a long distance a year ago, I was looking for a particular vehicle for a particular purpose, of which there are some available. And after finding a couple, I was unable to get a ride to look at one I decided on for a couple days in a row.
 
 [02:18:30] Art Bell:  
 Okay, we don't have much time.

@@ -151,8 +151,8 @@ Yeah, they're right. They're diving into all of that now and looking into the is
 [00:19:05] Caller 2 (Dave):  
 I believe that's the answer to it because if it did come from a more advanced technology, obviously if you look back at our history, we didn't have things like titanium and all these other exotic alloys and metals. Just a few years ago, look how far we've advanced now. And if you think about an advanced civilization that would come along and develop some kind of aluminum, that would it would just you know, it's obvious.
 
-[00:19:31] Art Bell:  
-Listen, I'm to the stage this morning. Now it may all change tomorrow. Maybe there's something with these isotopes or something. But right now, I'm to the stage where I'm beginning to think that I've got something really weird on my hands. And then the next question is, what the hell am I going to do with it?
+[00:19:30] Art Bell:  
+I am to- Listen, I am to the stage this morning. Now it may all change tomorrow. Maybe there's something with these isotopes or something. But right now, I'm to the stage where I'm beginning to think that I've got something really weird on my hands. And then the next question is, what the hell am I going to do with it?
 
 [00:19:49] Caller 2 (Dave):  
 Well, I hope that if you do have something really weird, that would be used for the advancement of, you know, mankind instead of instead of you know defense or something like that. We could use it. Just think of all the mysteries that could be solved with something like this.
@@ -511,7 +511,13 @@ Yeah, you know those Roswell parts. The only thing that I can come up with, well
 Charles, I don't know.
 
 [00:58:13] Caller 6 (Charles):  
-I mean, I know you don't know. I'm just
+I mean,
+
+[00:58:13] Art Bell:  
+All I know is-
+
+[00:58:14] Caller 6 (Charles):  
+I know you don't know. I'm just-
 
 [00:58:15] Art Bell:  
 All I know is what I've reported to you as they send me. Now I'm going to have. I'll tell you what I'm going to do, Charles. I think that I'm going to have Linda Howe, depending on the report, I may have her on the program tomorrow night to give a report because this is beginning to get to me.
@@ -1637,13 +1643,19 @@ Well, I want this guy in Seattle to send me his phone number, which I'm sure he 
 [02:35:44] Caller 21 (Greg):  
 Yeah, I mean, it'd be interesting. There's a similarity there. Maybe Stephen King got his story from there. Who knows?
 
-[02:35:50] Art Bell:  
-Well,
+[02:35:51] Art Bell:  
+Well, I think-
 
-[02:35:50] Caller 21 (Greg):  
-I think story or something. A couple other things.
+[02:35:52] Caller 21 (Greg):  
+An old story or something.
 
 [02:35:53] Art Bell:  
+I think th-
+
+[02:35:53] Caller 21 (Greg):  
+Couple other things.
+
+[02:35:54] Art Bell:  
 Yes.
 
 [02:35:55] Caller 21 (Greg):  

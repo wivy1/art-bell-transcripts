@@ -206,10 +206,10 @@ All right, I'm going to have to ask you what is no doubt an impossible question,
 Yes, we of course have no direct measurements of rock dating. There are two methods in use. One is using cratering statistics, and this is a very difficult thing to do on Mars because, unlike most other surfaces in the solar system, Mars is dichotomous. That means that one hemisphere is saturated with craters so heavily that if you put another crater down anywhere, it would destroy craters already there. The other hemisphere is very sparse in cratering. This makes it really tough to do dating by estimating by counting craters, because obviously something happened to one hemisphere or the other. I think, in fact, that I have some good evidence as to what did happen. That Mars was the former moon of a planet that exploded, and we can date that event or the most recent such event to about 3.2 million years ago, and therefore the face object must be at least that old. 3.2. We've talked about this on an earlier show. The face is built right on the old Martian equator and has the correct orientation, right side up and along the nose along a north-south line, with respect to the former location of the Mars equator before this last cataclysm that Mars underwent, apparently at 3.2 million years ago. What's interesting about 3.2 million, as opposed to 3 billion or some other number, is this humanoid-looking face, and something significant happened on this planet 3 million years ago. Before that. We have only primate fossils.
 
 [00:31:30] Art Bell:  
-So, to sum up, a one-in-a-billion chance together that the face is anything else but a face. In other words, you're declaring it with all your profession to be not a natural object put there by some intelligent beings. Do you have any guesses, Doctor, about that?
+So, to sum up, a one-in-a-billion chance together that the face is anything else but a face. In other words, you're declaring it with all your profession to be not a natural object put there by some intelligent beings. Do you have any guesses, Doctor, about that? I mean, that's-
 
 [00:31:59] Richard C. Hoagland:  
-I mean, Tom. Tom loves guessing.
+Tom. Tom loves guessing.
 
 [00:32:02] Art Bell:  
 I know it's a terrible thing to ask, but it's an obvious question.
@@ -395,10 +395,7 @@ Actually, I try not to jump to any conclusions, even internally. My first reacti
 Well, I hope the American press has listened carefully to what you have said this morning, so that the real story might be told and the picture of the cat box might stop being circulated, and they might pick up on what we now know. Doctor, I really, really want to thank you for being on board this morning.
 
 [01:04:28] Tom Van Flandern:  
-My pleasure.
-
-[01:04:30] Tom Van Flandern:  
-I just add as a footnote that you don't. Although we have Richard and I and Mark Carlotto and others have these pictures on our sites for the convenience of, for example, your audience. You can go to the NASA JPL websites and get the original images. You can see that we at least haven't introduced any of these things we've been talking about.
+My pleasure. I just add as a footnote that you don't- Although we have Richard and I and Mark Carlotto and others have these pictures on our sites for the convenience of, for example, your audience. You can go to the NASA JPL websites and get the original images. You can see that we at least haven't introduced any of these things we've been talking about.
 
 [01:04:55] Art Bell:  
 Well said, Doctor. And again, I thank you for being here.
@@ -1475,7 +1472,7 @@ First off, Art, I sympathize with you on your back.
 Thank you.
 
 [02:24:38] Caller 4 (Michael):  
-Truck driver, and I sit on my butt a lot.
+I'm a truck driver, and I sit on my butt a lot.
 
 [02:24:41] Art Bell:  
 Yep.

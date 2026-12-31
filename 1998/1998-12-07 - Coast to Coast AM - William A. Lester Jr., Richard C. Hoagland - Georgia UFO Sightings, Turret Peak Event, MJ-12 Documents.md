@@ -243,7 +243,7 @@ Huh.
 Now I've not been able to confirm this from any other source. This is absolutely raw data, but the thing is so intriguing. Remember, we've been following all these alignments - the 19.5s and the 33s - and this goes over everybody's head on radio because you gotta see the data, you gotta see the computer plots to see what the stars look like when NASA is doing various things. Well, this current mission, the Endeavour mission to put up the ISS space station, is incredibly filled with all of these quote, "coincidental" alignments all over the solar system, which of course are not coincidences. And if you want to see the data, simply go to the website, go to your site, `artbell.com`, and look for my name, or go to `enterprisemission.com` and simply look at the latest postings on what's going on vis-a-vis the landing.
 
 [00:25:51] Art Bell:  
-All right. So to sum up, Richard, with-
+All right. So to sum up, Richard, with reg-
 
 [00:25:53] Richard C. Hoagland:  
 Sum up. Let me get to this EMP event. The EMP event took place at 2:37 Greenwich, right?

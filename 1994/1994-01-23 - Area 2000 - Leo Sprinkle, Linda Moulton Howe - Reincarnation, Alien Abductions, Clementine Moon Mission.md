@@ -241,7 +241,13 @@ From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 Good evening, welcome back. This, of course, is Area 2000. I'm Art Bell. My guest is Doctor Leo Sprinkle, and right now the subject is reincarnation, Doctor Sprinkle, with all the research you've done and all the studying you've done on this subject, how sure are you personally that reincarnation is a fact?
 
 [00:25:00] Leo Sprinkle:  
-I always give myself a little skeptical view about it. If I'm on a scale of 1 to 10, I'd say 9. A 9. Because I recognize the possibility that I may be wrong, that the process may be somewhat different than I envision it to be.
+I always give myself a little skeptical view about it. If I'm on a scale of 1 to 10, I'd say 9.
+
+[00:25:08] Art Bell:  
+A 9.
+
+[00:25:09] Leo Sprinkle:  
+Because I recognize the possibility that I may be wrong, that the process may be somewhat different than I envision it to be.
 
 But in terms of philosophy, in terms of impact upon a person's life, I'm very impressed with what happens when a person takes the philosophy of reincarnationism, because it seems as if it provides a person with a view of being a little more kind, a little more gentle towards others. Because whatever we send out-if we send out hate and violence-we're likely to get it back. If we send out love and compassion, we're likely to get that back.
 
@@ -315,7 +321,13 @@ Is there any documentation that you're aware of people who are able to affect an
 [00:31:36] Leo Sprinkle:  
 Yeah, there's some studies. Some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Home and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.
 
-I have seen. I've watched a woman who was working with Charles Honorton when he was still alive, and she was able mentally to move an object along a platform, you know, along like a desk or a piece of wood. Yes, it took a lot of energy, and she got tired of the. It's just like an athlete, and I have to practice several hours a day.
+I have seen. I've watched a woman who was working with Charles Honorton when he was still alive, and she was able mentally to move an object along a platform, you know, along like a desk or a piece of wood.
+
+[00:32:15] Art Bell:  
+Yes.
+
+[00:32:15] Leo Sprinkle:  
+It took a lot of energy, and she got tired of the. It's just like an athlete, and I have to practice several hours a day.
 
 And so, some of the Soviet, former Soviet, people have been able to produce effects of moving objects, but the movies, you know, where people are able to move cars and things like that, that doesn't seem to be within the realm of feasibility.
 
@@ -699,7 +711,11 @@ And then people said, No, they're not psychotic. They're not really crazy in the
 
 And then it was changed to, oh, these people had child abuse, and that's why they think they were abducted as a child.
 
-I had in 195, when I was 50 years old in 1980, I went through hypnosis with another psychologist, went back to what seemed to be a childhood experience of being on board craft. Well, then people say, oh, it must be child abuse. Well, sure, I was spanked by my dad, so must be that's the reason I had those experiences.
+[01:04:36] Art Bell:  
+Yeah.
+
+[01:04:37] Leo Sprinkle:  
+I had, in nineteen fif- when I was 50 years old in 1980, I went through hypnosis with another psychologist, went back to what seemed to be a childhood experience of being on board craft. Well, then people say, oh, it must be child abuse. Well, sure, I was spanked by my dad, so must be that's the reason I had those experiences.
 
 Then the most popular hypothesis now is fantasy-prone personality, and so that's the one that has been current for several years. Although several studies have now shown that those of us who claim to have UFO sightings, not only are we normal in the sense of psychological inventory results, but also we don't seem to be any more fantasy prone than others.
 
@@ -778,7 +794,7 @@ Timothy Good's book, *Above Top Secret*, shows some copies of forms from various
 I don't know if they have the final answer, but I suspect they have a lot better photographs.
 
 [01:11:30] Art Bell:  
-No, a lot more than we do. Well, one great theory, doctor, was always that look, our government is at best mostly inept, poor managers, a giant bureaucracy. There's no way this kind of secret could have been held for all this time, but I think the recent revelations about the injection of plutonium and so forth pretty well crashed that theory. To me, it's obvious they can indeed keep a secret if they want to.
+Know a lot more than we do. Well, one great theory, doctor, was always that look, our government is at best mostly inept, poor managers, a giant bureaucracy. There's no way this kind of secret could have been held for all this time, but I think the recent revelations about the injection of plutonium and so forth pretty well crashed that theory. To me, it's obvious they can indeed keep a secret if they want to.
 
 [01:11:57] Leo Sprinkle:  
 That depends on which part of the government one is talking about. It may well be that the government is, you know, it's not a monolithic structure according to political scientists, and there are lots of different factions and lots of different levels.
@@ -1177,7 +1193,13 @@ So, if I'm answering the caller's question appropriately, I think that all sourc
 All right. Very good. Line three. Good evening. You're on the air with Dr. Sprinkle.
 
 [01:41:52] Caller 6:  
-Good evening, Art. Good evening, Dr. Sprinkle. Good evening. Just as a side note, Pat McGuire was a professional elk hunter many years ago.
+Good evening, Art. Good evening, Dr. Sprinkle.
+
+[01:41:54] Leo Sprinkle:  
+Good evening.
+
+[01:41:55] Caller 6:  
+Just as a side note, Pat McGuire was a professional elk hunter many years ago.
 
 I do have a question, Doctor Sprinkle. I met you at the university in July of 1980. I was one of the three young men that came out to Pat's Ranch and camped there for a couple weeks.
 

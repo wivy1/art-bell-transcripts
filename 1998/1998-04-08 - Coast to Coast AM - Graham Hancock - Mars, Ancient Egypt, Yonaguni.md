@@ -185,7 +185,19 @@ Yes, the only problem is that there's 2.5 million blocks like that, and they're 
 Well, do you think if the age of these artifacts and now new ones, I believe, discovered south to the south,
 
 [00:36:17] Graham Hancock:  
-A very intriguing megalithic circle has been found in southern Egypt, somewhat south of Aswan, which has rather like a small version of Stonehenge in some ways, which has very precise astronomical alignments and which appears to be extremely old, perhaps as old as 6,500 years, perhaps older because you can't date stone. Again, what this shows is a heritage of astronomical and architectural knowledge in Egypt, which has previously been dismissed by Egyptologists as impossible.
+A very intriguing megalithic circle has been found in southern Egypt,
+
+[00:36:22] Art Bell:  
+Mm-hmm.
+
+[00:36:22] Graham Hancock:  
+Somewhat south of Aswan,
+
+[00:36:25] Art Bell:  
+Yes.
+
+[00:36:25] Graham Hancock:  
+Which has rather like a small version of Stonehenge in some ways, which has very precise astronomical alignments and which appears to be extremely old, perhaps as old as 6,500 years, perhaps older because you can't date stone. Again, what this shows is a heritage of astronomical and architectural knowledge in Egypt, which has previously been dismissed by Egyptologists as impossible.
 
 [00:36:50] Art Bell:  
 But the age of these things would tamper with a lot of what Egyptians believe as their personal paradigms, would it not?
@@ -203,10 +215,16 @@ Yes, it's very interesting. The Cayce readings indicate an opening of the Hall o
 Do you see that again? Now, the Great Pyramid, as you know, is being closed, and there has been quite a bit of talk about a possible tunnel. In fact, I believe there's some ground-penetrating radar indicating that indeed there is some sort of tunnel angling down toward beneath the Sphinx. And sure enough, there are chambers that they believe they've located beneath the Sphinx and so forth. You don't suppose during this eight-month period that they'll be looking, do you?
 
 [00:39:23] Graham Hancock:  
-Anything is possible, and I wouldn't be surprised if people are looking under the Sphinx and inside the pyramid because of course we have the question of the doorway inside the southern shaft of the Queen's Chamber in the Great Pyramid as well, which Zahi did indicate to me would be opened publicly this year, and specifically in September or October this year. It's, you know, we have to be, we just have to be sensible about this and realize that this is a site on which anything can happen, at any time, without the public knowing about it, because it's on the sovereign territory of a nation called Egypt, and that nation called Egypt, much though we may dislike it, has got the right to make up its mind what it does, and doesn't is not obliged to inform anybody. What Robert Bauval and I and John West have been trying to do is to widen this debate so that there is public awareness about it and so that the Egyptian government realizes that it really should, that it's in its interest.
+Anything is possible, and I wouldn't be surprised if people are looking under the Sphinx and inside the pyramid because of course we have the question of the doorway inside the southern shaft of the Queen's Chamber in the Great Pyramid as well, which Zahi did indicate to me would be opened publicly this year, and specifically in September or October this year. It's, you know, we have to be, we just have to be sensible about this and realize that this is a site on which anything can happen, at any time, without the public knowing about it, because it's on the sovereign territory of a nation called Egypt, and that nation called Egypt, much though we may dislike it, has got the right to make up its mind what it does, and doesn't is not obliged to inform anybody. What Robert Bauval and I and John West have been trying to do is to widen this debate so that there is public awareness about it and so that the Egyptian government realizes that it really should, that it's in its interest to listen to the public.
 
 [00:40:22] Art Bell:  
-All right, Graham. We are at the top of the hour, so hold tight, and I'd like to do one more hour if I could with you and let the audience ask you questions.
+All right, Graham. We are at the top of the hour, so hold tight, and I'd like to do one more hour if I could with you and let you-
+
+[00:40:29] Graham Hancock:  
+Sure.
+
+[00:40:29] Art Bell:  
+Let the audience ask you questions.
 
 [00:40:31] Graham Hancock:  
 Sure.

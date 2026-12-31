@@ -107,10 +107,25 @@ Well, I don't know, but it was on the front page of the New York Times. Strangel
 Now, further, as more of the UFO files began to be revealed. For example, in Hungary, the Minister of Defense decided that he must go public with some of these because it's become so urgent. So he began opening the top secret UFO files, and the reports are really pretty stunning. In fact, he himself had seen a UFO, and it was one of the reasons he wanted to reveal some of these long-suppressed and very hard-to-believe details. But around the time that these aliens landed in Voronezh, there were UFOs swarming over Hungary, and they seemed to be on some kind of surveillance thing related to military installations. They went from one military installation to another, and they seemed to check out their vehicles, their MiGs, and everything else. And when the guards tried to get rid of them, they put beams on them that made them sick. And it was just oh, just went on and on. Then further more material began to come out. And one of the most fascinating things is that the cosmonauts are all beginning to talk. The Ministry of Security of the Russian Federation has opened some of its files, and they said they see there's a detachment of observers from other worlds traveling in near Earth orbit. And what they have been able to reveal has come through one of the foremost cosmonauts. In fact, one of the pioneer cosmonauts. His wife has now got the recordings and the photographs and all kinds of details, and she came to America some years ago. And she just stunned the people when she gave a press conference because she opened the material and she showed, for example, that the Martian probe that the Soviets had sent to the Moon Phobos, had actually photographed a, well a 15-mile-long UFO, and
 
 [00:09:33] Art Bell:  
-Look, there is no question about that one. I've got it. I've got that photograph.
+Look, there is no question about that one. I've got it.
+
+[00:09:34] Sheila Ostrander:  
+Yeah.
+
+[00:09:35] Art Bell:  
+I've got that photograph.
+
+[00:09:35] Sheila Ostrander:  
+Yeah. Yeah.
 
 [00:09:37] Lynn Schroeder:  
-Yeah, you do. Good. Her name, by the way, was Colonel Marina Popovich, and her husband Victor Popovich, who is a very famous cosmonaut, and she was a jet pilot herself, and she also has a lot of stories that she's revealed, documented reports from other jet pilots, but also from cosmonauts. She has tapes that they play, of cosmonauts talking to the ground, who were in the space stations, all that sort of stuff, all coming out.
+You do. Good. Her name, by the way, was Colonel, is Colonel Marina Popov, and her husband-
+
+[00:09:43] Sheila Ostrander:  
+Popovich.
+
+[00:09:43] Lynn Schroeder:  
+Popovich. Victor Popovich, who is a very famous cosmonaut, and she was a jet pilot herself, and she also has a lot of stories that she's revealed, documented reports from other jet pilots, but also from cosmonauts. She has tapes that they play, of cosmonauts talking to the ground, who were in the space stations, all that sort of stuff, all coming out.
 
 [00:10:04] Art Bell:  
 I really would like to get my hands on some of that. Now, as you know, we've got a probe that's July 4th due to hit Mars, and I say hit Mars because it's going to go blasting in, and then go bouncing down on the Martian surface. Do you all think that probe is going to make it, or do you think something will go wrong?
@@ -263,7 +278,7 @@ Who were the research subjects? And in fact, one of the big fights that went on 
 Well, you almost wonder if they have not attempted long-distance killing that sort of thing. I've always wondered, for example, if it would not be possible, at a great distance, Saddam Hussein is not one of our favorite guys. All you would have to do is weaken one little blood vessel in the brain, and if you, and then, you know, he'd be gone. Now, I believe that even our government. In fact, I have an easier time these days believing that our government has engaged in this kind of research. This is not your area. You, I know, talk about Russia and the Iron Curtain and all that. But do either one of you know how much we have done in these areas?
 
 [00:22:41] Lynn Schroeder:  
-Yeah, we've done quite a bit. That was what was interesting, Dust. When you're talking about influencing somebody at a distance, it is the premier Russian experiment. They did it for 70 years, like that.
+Yeah, we've done quite a bit. That was what was interesting to us. When you're talking about influencing somebody at a distance, it is the premier Russian experiment. They did it for 70 years, like that.
 
 [00:22:51] Art Bell:  
 Remote influencing, right?
@@ -386,7 +401,7 @@ Right. There are some very nice people at Greenleaf who agreed to stay up if any
 Okay.
 
 [00:29:50] Lynn Schroeder:  
-And I hope they do. It's 1-800-905-8367. That's 800-905-8367. Three six seven, and they're waiting.
+And I hope they do. It's 1-800-905-8367. That's 800-905-8367, and they're waiting.
 
 [00:30:02] Art Bell:  
 And they're there now.
@@ -635,10 +650,16 @@ Oh no, he was a lovely person.
 Who were trying to do quite nice things. Learn to heal. Learn show the rapport. They call telepathy bio rapport. How we all have relationships that unconscious telepathy. How it would be good to understand that. Many other things. The use in dowsing, for example, was where they did use lasers to some extent. They had made it geology and dowsing, for example. That was done in Moscow, Leningrad, and then out in the field in all the great Russian resource areas. So there was a lot of the urge was practical. It was military on one hand, but it was also practical in other ways.
 
 [00:47:49] Caller 4 (Diana):  
-Okay. All right.
+Okay.
+
+[00:47:50] Lynn Schroeder:  
+So I-
 
 [00:47:50] Art Bell:  
-I don't know what your friend was doing, but I'm glad he was a nice guy because most...
+All right.
+
+[00:47:50] Lynn Schroeder:  
+I don't know what your friend was doing, but I'm glad he was a nice guy because most of the Russians we met were, too.
 
 [00:47:54] Caller 4 (Diana):  
 He was a lovely man. Thank you.
@@ -680,10 +701,10 @@ All right, ladies, I channeled God. Well, I am a great skeptic of channellers. I
 Well, I don't know about channeling God. I think that's a difficult question, and I have no idea who's doing that and who isn't. And very often, a lot of people say they are. And I think in all the wars I've ever heard about, each side thought they were getting through to God, and when he was on their, she was on their side. What I do think is certainly many people dip into knowledge that is.
 
 [00:50:54] Art Bell:  
-I'm going to ask you to get good and close to your phone. You're getting a little hard here.
+I've got to ask you to get good and close to your phone. You're getting a little hard to hear.
 
-[00:50:58] Lynn Schroeder:  
-Okay, I think a lot of people do are able to dip into knowledge that is outside their normal consciousness. If you want to call that going into the collective unconscious or picking up someone else's thought or being moved by spirit, I'm not sure we can tell the difference.
+[00:50:57] Lynn Schroeder:  
+Oh, sorry. I think a lot of people do are able to dip into knowledge that is outside their normal consciousness. If you want to call that going into the collective unconscious or picking up someone else's thought or being moved by spirit, I'm not sure we can tell the difference.
 
 [00:51:13] Art Bell:  
 I'm not sure we can either. Those of faith would tell you absolutely what they think. East of the Rockies, you're on the air with Sheila Ostrander and Lynn Schroeder. Hi.
@@ -730,8 +751,32 @@ So they these craft descriptions do match, and then I'm very interested in your 
 [00:54:00] Art Bell:  
 Well, all right. Let me broach another subject. Again, going back to the cosmonauts for a second, they're talking, and our astronauts hint at things. You know, they will make intriguing statements that seem to suggest there is more. That you know, things they have not told. In fact, a lot of our astronauts, frankly, have had lots of marital difficulties, alcoholism, things that would suggest they know things they can't tell, and it has affected them psychologically. What would be the chances of getting some cosmonauts who will talk to come over here and talk?
 
-[00:54:41] Lynn Schroeder:  
-Fantastic idea. I think you might get some because people in Russia are in hard times right now. Yes, they are. They sell their hockey uniforms, et cetera, et cetera. Yup, yup. Maybe you should invite them over. Invite one. Or get them on the web, anyway.
+[00:54:41] Sheila Ostrander:  
+Fantastic idea.
+
+[00:54:43] Lynn Schroeder:  
+I think you might get some because people in Russia are in hard times right now.
+
+[00:54:47] Art Bell:  
+Yes, they are.
+
+[00:54:47] Lynn Schroeder:  
+They sell their hockey uniforms, et cetera, et cetera.
+
+[00:54:50] Art Bell:  
+Yup, yup.
+
+[00:54:51] Lynn Schroeder:  
+Maybe you should invite them over.
+
+[00:54:52] Sheila Ostrander:  
+Invite one.
+
+[00:54:53] Lynn Schroeder:  
+Or get them on the web, anyway.
+
+[00:54:55] Sheila Ostrander:  
+Yeah.
 
 [00:54:55] Art Bell:  
 Well, if you could get me some names, I, you know, I'm in touch with a lot of people who have money, and they put on these UFO conferences, and I can tell you right now, that getting a cosmonaut who's willing to talk over here would not be hard. I could arrange it if you could get me some names.
@@ -770,7 +815,7 @@ I have a question first, and then I have a real quick comment. My question is, w
 Sure.
 
 [00:55:57] Caller 7 (Mike):  
-And I felt a tap on my shoulder. And my question is, is that just my mind acting, or could that have actually been happening? And then my comment is, are you like a song called The Highwayman?
+And I felt a tap on my shoulder. And my question is, is that just my mind acting, or could that have actually been happening? And then my comment is, Art, you like a song called The Highwayman?
 
 [00:56:12] Art Bell:  
 I do.
@@ -779,7 +824,13 @@ I do.
 Does that hit the spot, or what? I went out and I went and got that CD. That is one good song.
 
 [00:56:20] Art Bell:  
-Well, it's one of the reasons I interviewed Willie Nelson for 5 hours. What an incredible man! Yes, it hits the spot. Of course it does. Thank you. It's a song about reincarnation. I don't know if you gals have ever heard it.
+Well, it's one of the reasons I interviewed Willie Nelson for 5 hours.
+
+[00:56:24] Caller 7 (Mike):  
+Right.
+
+[00:56:24] Art Bell:  
+What an incredible man! Yes, it hits the spot. Of course it does. Thank you. It's a song about reincarnation. I don't know if you gals have ever heard it.
 
 [00:56:34] Lynn Schroeder:  
 Have heard it, yes.
@@ -926,7 +977,16 @@ Say it again.
 `superlearning@worldnet.att.net`.
 
 [01:00:52] Art Bell:  
-All right, program is over. Thank you both. Good night. We'll do it again sometime. Thank you very much. Take care. That's it, folks. I'm Art Bell, from the High Desert, in an area near Dreamland. Good night.
+All right, program is over. Thank you both. Good night. We'll do it again sometime.
+
+[01:00:56] Sheila Ostrander:  
+Thank you very much.
+
+[01:00:57] Lynn Schroeder:  
+Thank you very much.
+
+[01:00:58] Art Bell:  
+Take care. That's it, folks. I'm Art Bell, from the High Desert, in an area near Dreamland. Good night.
 
 [01:01:09] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see.

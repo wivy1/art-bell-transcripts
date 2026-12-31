@@ -225,12 +225,16 @@ Hi, Jerry.
 Say, I just wanted to put my two cents in on Sarah McClendon. Used to be a regular on the old Michael Jackson show.
 
 [00:38:25] Art Bell:  
-Yes, and
+Yes.
 
 [00:38:25] Caller 5 (Jerry):  
-She is a certifiable kook.
+And she is a certifiable kook.
 
-She really said some pretty outrageous things back in the '80s on that show that had no semblance of the truth. So I think there may be an improper alliance here with Richard Hoagland, who I think, at least from the times he's been on your show, sounds like he's definitely got something going.
+[00:38:28] Art Bell:  
+Oh, she is?
+
+[00:38:28] Caller 5 (Jerry):  
+And she really said some pretty outrageous things back in the '80s on that show that had no semblance of the truth. So I think there may be an improper alliance here with Richard Hoagland, who I think, at least from the times he's been on your show, sounds like he's definitely got something going.
 
 [00:38:45] Art Bell:  
 Well, Sarah McClendon, much as you may have just tried to take her down, is respected, sir, worldwide.
@@ -2119,7 +2123,7 @@ From Bakersfield. My name is Rafael.
 KZR. All right.
 
 [02:00:39] Caller 22 (Rafael):  
-Yep. The thing is that never, never, none of the people that discussed about the effects. I mean, for instance, if in a couple of homosexuals, if one dies, the other one gets nothing, no rights. Or if one goes to the hospital, the other one doesn't have any right to visit, things like that. They never touch that. They only went for the thing about God or things like that. To start with, marriage is not a religious thing. Marriage has been with men forever. Communists do get married, Chinese do get married, and they're not Christian.
+Yep. The thing is that never, never, none of the people that discussed it talk about the effects. I mean, for instance, if in a couple of homosexuals, if one dies, the other one gets nothing, no rights. Or if one goes to the hospital, the other one doesn't have any right to visit, things like that. They never touch that. They only went for the thing about God or things like that. To start with, marriage is not a religious thing. Marriage has been with men forever. Communists do get married, Chinese do get married, and they're not Christian.
 
 [02:01:24] Art Bell:  
 Well, what about the fax that I just had that said a lot of primitive, relatively primitive, pre-technological cultures have been discovered that have extended families, multiple people involved in what appears to be a marriage, and their family values are fine.
@@ -2317,13 +2321,13 @@ Well, it's not that I don't care. I mean, I am a caring individual. We're as Chr
 Well. I would think that an insurance, yeah, an insurance company would be well within its rights to take that risk as it assesses other risks when it insures.
 
 [02:07:12] Caller 23 (Mitch):  
-Right, it's a risky behavior, though, and
+Right, it's a risky behavior, though, and it leads-
 
 [02:07:14] Art Bell:  
-That isn't what we're discussing. Though we're discussing whether or not there should be marriage. Well,
+But that isn't what we're discussing, though. We're discussing whether or not there should be marriage.
 
 [02:07:19] Caller 23 (Mitch):  
-That's one of the. That's one of the. See, when you start giving legal imprimatur to a marriage between two people, you are putting your social compact behind it as well. I mean, it affects the whole fabric of society. Jay Sekulow, I don't know if you're familiar with him. He's a lawyer.
+Well, that's one of the- See, when you start giving legal imprimatur to a marriage between two people, you are putting your social compact behind it as well. I mean, it affects the whole fabric of society. Jay Sekulow, I don't know if you're familiar with him. He's a lawyer.
 
 [02:07:36] Art Bell:  
 Well, an insurance company presently has a right to assess a higher premium rate
@@ -2699,10 +2703,10 @@ That was savage, right in the meat.
 Yeah, you should have seen it Saturday.
 
 [02:20:59] Caller 27 (Chuck):  
-Oh,
+Oh, I bet.
 
 [02:20:59] Art Bell:  
-I about twice its normal size. All right, thank you very much.
+Was about twice its normal size. All right, thank you very much.
 
 [02:21:03] Caller 27 (Chuck):  
 Talk to you later.

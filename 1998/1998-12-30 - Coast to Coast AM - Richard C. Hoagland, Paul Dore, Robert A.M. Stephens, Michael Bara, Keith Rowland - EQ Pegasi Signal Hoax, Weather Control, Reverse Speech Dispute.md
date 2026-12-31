@@ -77,6 +77,12 @@ All right. Now,
 Mr. Dore, that is flatly and uncontestably not true. I had a friend of mine for 30 years in London attempt to get hold of you personally. Her name is Andromeda Williams. She sent you email. You emailed her back. I have your response, which I would like to read because it is very curious. It is very inconsistent in terms of your actions subsequent to what you told my friend, and I just think you ought to hear, you know, from the get-go that things are not as they are being portrayed. You said to her, "Dear Andromeda, thank you for your offer. I will not be taking this up as I am growing tired of the whole affair." This is on the seventeenth of November of this year. "I have no wish to perpetrate this hoax, perpetuate rather. My only wish was to find out who used my name and who used my CV to start this whole thing, since it caused me a great deal of harassment, which I do not find amusing."
 
 [00:05:44] Art Bell:  
+Did you-
+
+[00:05:44] Paul Dore:  
+Yes.
+
+[00:05:45] Art Bell:  
 Did you write that, Paul?
 
 [00:05:46] Paul Dore:  
@@ -109,8 +115,17 @@ Of course, yes. But the BBC also, removed my name from the story once I complain
 [00:07:30] Richard C. Hoagland:  
 That is also not true.
 
-[00:07:31] Art Bell:  
-It reads in the BBC story. It says the part-time astronomer, not you of course, who discovered the signals, which you claim is - was a hoax, and somebody used your name. Anyway, the BBC says that you posted the data on the internet, but would not reveal his identity. Now that implies that they should have said something like wishes to remain anonymous or something like that, but would not reveal his identity is the way it reads.
+[00:07:31] Paul Dore:  
+This is rubbish.
+
+[00:07:32] Art Bell:  
+It's-
+
+[00:07:32] Paul Dore:  
+True.
+
+[00:07:32] Art Bell:  
+It reads in the B- in the BBC story. It says the part-time astronomer, not you of course, who discovered the signals, which you claim is - was a hoax, and somebody used your name. Anyway, the BBC says that you posted the data on the internet, but would not reveal his identity. Now that implies that they should have said something like wishes to remain anonymous or something like that, but would not reveal his identity is the way it reads.
 
 [00:08:05] Paul Dore:  
 Yeah, the BBC also put a second story with my name and what was believed at the time to be my employer, which has got totally wrong because I hadn't updated my CV. Slightly unfortunate there. So I got them to remove that. I said that I'm not involved with this. But the editor of that story then subsequently appeared a week later on the Laura Lee Show and said, "His only regret was using my name."
@@ -130,8 +145,8 @@ Yes. But is that my fault?
 [00:08:54] Art Bell:  
 Well, I'm not. I have no idea.
 
-[00:08:57] Richard C. Hoagland:  
-May I say something?
+[00:08:56] Richard C. Hoagland:  
+Art, may I- may I say something?
 
 [00:08:57] Art Bell:  
 Yes, you may. Go ahead, Richard.
@@ -161,10 +176,10 @@ That's quite old.
 Isn't that a bit cheeky?
 
 [00:11:05] Art Bell:  
-Okay, do you still?
+Okay, do you- do you still?
 
 [00:11:07] Paul Dore:  
-A bit. If no, hang on. If that's cheeky, it's no more cheekier than taking my name and going on Art Bell show and saying you've got evidence that I'm the hoaxer. Now I want to see that evidence because you stated that and said sue me if he wants.
+Well, a bit. If no, hang on. If that's cheeky, it's no more cheekier than taking my name and going on Art Bell show and saying you've got evidence that I'm the hoaxer. Now I want to see that evidence because you stated that and said sue me if he wants.
 
 [00:11:21] Art Bell:  
 That is a fact.
@@ -485,16 +500,19 @@ It is important because Paul said that nobody that you never tried to get hold o
 Well, this is wrong. This is an error. It may take me till the next break to find it.
 
 [00:23:30] Paul Dore:  
-Can I?
+Can I just- sorry.
 
 [00:23:30] Richard C. Hoagland:  
-We'll find it. It's here.
+I will find it. It's here.
+
+[00:23:32] Paul Dore:  
+Can I just-
 
 [00:23:32] Art Bell:  
 All right. All right. So you do have it.
 
 [00:23:32] Paul Dore:  
-Say something.
+Can I just say something, please?
 
 [00:23:33] Art Bell:  
 Yes. Yes. You may, Paul. Go ahead.
@@ -995,10 +1013,10 @@ How is it relevant to the use of your name?
 Gentlemen.
 
 [00:37:09] Paul Dore:  
-No, you can't answer the question. You refuse to answer the question.
+No, you can't answer the question. You- you refuse to answer my question.
 
-[00:37:14] Richard C. Hoagland:  
-The use of your name.
+[00:37:12] Richard C. Hoagland:  
+How is it relevant to the use of your name?
 
 [00:37:15] Art Bell:  
 All right, let's pick up on that point when we get back.

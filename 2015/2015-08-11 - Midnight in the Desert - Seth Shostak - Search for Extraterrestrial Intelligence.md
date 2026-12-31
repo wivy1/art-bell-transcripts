@@ -586,10 +586,10 @@ I don't think so. No, nope, really don't.
 We do have to talk about you say you have written the protocols that would be used if a signal was detected, and we-I guess-when do the protocols kick in? How many people have to verify it before the protocols begin?
 
 [00:45:53] Seth Shostak:  
-Well, the protocols are simply, if you will, a code of good practice. It sounds like something for a code of good practice.
+Well, the protocols are simply, if you will, a code of good practice. It sounds like something for a television station or something.
 
-[00:46:00] Art Bell:  
-It does.
+[00:45:58] Art Bell:  
+Code of good practice? It does.
 
 [00:46:01] Seth Shostak:  
 Yeah, I mean, there's no force of law, and there have been protocols. They were set up during the NASA SETI days, so even back, you know, in the early '90s, these things had been drafted.
@@ -715,13 +715,19 @@ Thank you.
 But some of us, you know, having to go through the Art Bell withdrawal.
 
 [00:52:10] Art Bell:  
-Well, thank you. Where are you located, Mary?
+Well, thank you. Where are you-
+
+[00:52:11] Caller 1 (Mario):  
+Right now.
+
+[00:52:11] Art Bell:  
+Where are you located, Mar-
 
 [00:52:12] Caller 1 (Mario):  
 Okay, I'm calling from Niagara Falls, New York.
 
 [00:52:15] Art Bell:  
-Okay. Well, here's Seth. Go ahead.
+New York. Okay. Well, here's Seth. Go ahead.
 
 [00:52:18] Caller 1 (Mario):  
 Yes, Seth. Number one is I've been a big fan of the SETI@home software. I've been running it for years, and I recently stopped for a while, but that's beside the point. You guys started to address what I was about to ask. I see one of the problems is that while you're searching for a signal, if you're trying to get a signal from a star system that is say a million light years from here, well then you're betting on a civilization that is you know a hundred, you know a million years more advanced than us because it's going to take a million years for that signal to reach you.
@@ -1295,7 +1301,7 @@ Yeah, this is very detailed analysis.
 It really is.
 
 [01:25:47] Caller 8 (Plasmon Polariton):  
-It's really there in seven in four different pictures. That's on the raw data, and I'd like you know to dispense with the idea that this might just be somebody conjuring up an image in their reptilian brain because it's real.
+Yeah. It's really there in seven- in four different pictures. That's on the raw data, and I'd like you know to dispense with the idea that this might just be somebody conjuring up an image in their reptilian brain because it's real.
 
 [01:26:00] Art Bell:  
 Okay.
@@ -1799,13 +1805,13 @@ Very exciting. They don't use fractal antennas; it's kind of straightforward ant
 Okay. So many calls, so little time. Hello there. You're on the air with Seth. There you go. I'm sorry. I didn't have you turned up. Try again. Where are you calling from?
 
 [01:53:30] Caller 14:  
-I'm from Indianapolis, and I wanted to ask some kind of challenging questions.
+I'm from Indianapolis, and I wanted to ask some kind of challenging questions
 
 [01:53:34] Art Bell:  
 Okay.
 
 [01:53:35] Caller 14:  
-Seth.
+For Seth.
 
 [01:53:35] Art Bell:  
 All right.
@@ -1817,7 +1823,19 @@ I heard him on Larry King five years ago make a statement that to me was a bit i
 What do you say?
 
 [01:53:56] Caller 14:  
-Well, I can give you the exact quote. I think, my screen comes up here, but he said that he wanted to finally find out if Earth was a miracle or if it was actually just an accidental infection of life. And basically, he was saying, you know, by doing SETI, he would find out if we have an atheistic evolutionary origin or if God had to be involved for us to be the only ones there. Right, kind of like what Arthur C. Clarke said about how it was terrifying either way.
+Well, I can give you the exact quote. I think, my screen comes up here, but he said that he wanted to finally find out if Earth was a miracle or if it was actually just an accidental infection of life. And basically, he was saying, you know, by doing SETI, he would find out if we have an atheistic evolutionary origin or if God had to be involved for us
+
+[01:54:35] Art Bell:  
+Okay.
+
+[01:54:36] Caller 14:  
+To be the only ones there.
+
+[01:54:37] Art Bell:  
+All right.
+
+[01:54:37] Caller 14:  
+Kind of like what Arthur C. Clarke said about how it was terrifying either way.
 
 [01:54:43] Art Bell:  
 Caller, listen, we're at a break. I want you to hold on. Don't go anywhere, okay?

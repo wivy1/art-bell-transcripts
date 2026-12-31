@@ -209,7 +209,7 @@ The ALSEP experiments, powered by radioactive plutonium, radioisotope thermoelec
 Yes,
 
 [00:30:47] Richard C. Hoagland:  
-That plutonium in those casks would somehow suffer the fate of the article that you just read. And to seek to prevent that from happening, the Atomic Energy Commission, which is what the agency was then in charge of nuclear regulatory materials in this country, together with NASA, conducted an exhaustive series of tests. Many of which we saw in excruciating detail on slow motion film and all kinds of other things. They would take these casks and they would literally put them between two 70-ton diesel locomotives racing at seventy eighty miles an hour at each other, and they would smash the locomotives into each other with the cask in between, and nothing fractured, nothing broke, nothing was spilled. So they have designed these fuel casks to handle this plutonium in a way that is so close to foolproof, given the actual experimental evidence, that I really don't think that's a serious problem. And in counterpoint, I might remind everyone that during Apollo 13, because the astronauts looped around the moon in the lunar module and came home in it as a lifeboat, that ALSEP nuclear fuel cask on the outside stayed exactly where it was, and it re-entered the Earth's atmosphere somewhere, I believe, southwest of New Zealand. And NASA sent up sniffer aircraft, which of course we were concerned with, looking for radiation after the entry, and they found nothing. Okay, they were very sensitive. So, to me, this is not a serious concern. It is much more of another mechanism of attacking an agency that I think needs scrutiny and needs critique. But on this issue, I do not think that the concern is valid, given that we have a tremendous database and decades of proven performance, and the risk is so small as to be as close to zero as I-
+That plutonium in those casks would somehow suffer the fate of the article that you just read. And to seek to prevent that from happening, the Atomic Energy Commission, which is what the agency was then in charge of nuclear regulatory materials in this country, together with NASA, conducted an exhaustive series of tests. Many of which we saw in excruciating detail on slow motion film and all kinds of other things. They would take these casks and they would literally put them between two 70-ton diesel locomotives racing at seventy eighty miles an hour at each other, and they would smash the locomotives into each other with the cask in between, and nothing fractured, nothing broke, nothing was spilled. So they have designed these fuel casks to handle this plutonium in a way that is so close to foolproof, given the actual experimental evidence, that I really don't think that's a serious problem. And in counterpoint, I might remind everyone that during Apollo 13, because the astronauts looped around the moon in the lunar module and came home in it as a lifeboat, that ALSEP nuclear fuel cask on the outside stayed exactly where it was, and it re-entered the Earth's atmosphere somewhere, I believe, southwest of New Zealand. And NASA sent up sniffer aircraft, which of course we were concerned with, looking for radiation after the entry, and they found nothing. Okay, they were very sensitive. So, to me, this is not a serious concern. It is much more of another mechanism of attacking an agency that I think needs scrutiny and needs critique. But on this issue, I do not think that the concern is valid, given that we have a tremendous database and decades of proven performance, and the risk is so small as to be as close to zero as I can imagine.
 
 [00:32:42] Art Bell:  
 Well, Dan Goldin himself, though, was saying that if it was not so important, planetary science-
@@ -740,7 +740,13 @@ Nor am I. But I mean, we've got a big El Nino forming. We've got hot ocean tempe
 I didn't know that, but that's pretty cool for me. That's kind of morbid, but it's cool for me.
 
 [01:20:58] Art Bell:  
-Yeah. Anyway, there does seem to be a sort of a basic change in the weather out here in the desert. It's finally beginning to warm up a little bit, but we should be at 110 plus now, and we've been in the 80s. I mean, it's weird everywhere. Of course, you know about what's going on down in Texas.
+Yeah. Anyway, there does seem to be a sort of a basic change in the weather out here in the desert. It's finally beginning to warm up a little bit, but we should be at 110 plus now.
+
+[01:21:09] Lan Lamphere:  
+Yeah, I have to agree with that.
+
+[01:21:09] Art Bell:  
+And we've been in the 80s. I mean, it's weird everywhere. Of course, you know about what's going on down in Texas.
 
 [01:21:14] Lan Lamphere:  
 Yeah, yeah, Texas is. There should have been a lot more activity as far as the storm season in Texas than there was. I've been to Texas about seven to eight, maybe nine times this year, and most of the days that I were there were big bust days, and which is very unusual because the CAPE was on those days was very strong. The lifting index was very strong, and nothing happened. Which is, I mean, I'm not trying to start any type of you know panic or anything.
@@ -2183,7 +2189,7 @@ Yeah,
 And you've got to pass directly overhead, which you probably have around sometime between ten and one, you probably hear it.
 
 [02:42:07] Caller 19:  
-Yeah, I've tried to listen before with a squelcher, but down low it is just noise, and I don't hear much of anything. And so I didn't know if it was you know too weak of a signal to go through. No, they kind of figured something that far away would.
+Yeah, well, I've tried to listen before with the squelch all the way down, all I get is just noise, and I don't hear much of anything. And so I didn't know if it was you know too weak of a signal to go through. In other words, I kind of figured something that far away would come-
 
 [02:42:19] Art Bell:  
 Well, it depends on the pass. I mean, when Mir is more or less over you, or within degrees of over you, it's an extremely strong signal because there's nothing in the way. It's VHF. It's like the highest tower in the world.
@@ -2375,10 +2381,10 @@ Yes, I do.
 Oh man, and I don't care either. I had more fun with that.
 
 [02:49:52] Caller 21:  
-Yes, you could put that one in. People get so distressed.
+Yeah, so you could put that one in and-
 
-[02:49:55] Art Bell:  
-I mean, people have no sense of humor.
+[02:49:54] Art Bell:  
+People get so distressed. I mean, people have no sense of humor.
 
 [02:49:57] Caller 21:  
 I guess not.

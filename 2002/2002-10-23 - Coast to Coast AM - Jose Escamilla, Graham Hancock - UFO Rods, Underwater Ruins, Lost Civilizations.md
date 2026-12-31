@@ -248,7 +248,13 @@ Exactly. I have nothing to hide.
 All right.
 
 [00:39:34] Jose Escamilla:  
-And we have critics out there that still maintain it's an insect, but you know what? It's part of the deal. It's part of the thing that I had to go through in order to prove it is a real phenomenon. Here we have a forensic expert that said, "Look -"
+And we have critics out there that still maintain it's an insect, but you know what? It's part of the deal. It's part of the thing that I had to go through in order to prove it is a real phenomenon.
+
+[00:39:43] Art Bell:  
+All right.
+
+[00:39:43] Jose Escamilla:  
+And here we have a forensic expert that said, "Look -"
 
 [00:39:45] Art Bell:  
 Indeed. How do people contact you, Jose? Is there a way? Is there anything, by the way, in the waning moments here that you'd like to plug, including a way for people to get a hold of you?
@@ -912,7 +918,7 @@ Well, where virtually all traces or most traces are gone, then where is the lear
 Very good question. Very good question. I have to bring that down to the individual level because that's the only level that any individual can really speak on that. The learning is in our own individual lives, and in whatever life throws at us. A person may think that he is lucky to be born rich and prosperous. A person may feel that he is unlucky to be born poor and discriminated against. Yet it's possible that what we regard as a difficult life is the best preparation for what lies beyond, rather than an easy life. That's how it seems to me.
 
 [01:50:48] Art Bell:  
-And yet, these people who had perhaps these abilities to move rock with thought or spiritual whatever -
+And yet, these people who had perhaps these abilities to move rock with thought or spiritual whatever, they're -
 
 [01:50:59] Graham Hancock:  
 Something went wrong.
@@ -1020,7 +1026,7 @@ Mm-hmm.
 And that is a person who is far far divorced from reality and from the suffering and the agony that he is causing in the lives of all the people around those people who've been killed and beyond them in the lives of the nation as a whole and the world as a whole. That a human being can do this to a fellow human being,
 
 [01:55:31] Art Bell:  
-And those who brought the buildings down in New York.
+And those who brought the buildings down in New York. And those -
 
 [01:55:33] Graham Hancock:  
 And those who brought the buildings down in New York.

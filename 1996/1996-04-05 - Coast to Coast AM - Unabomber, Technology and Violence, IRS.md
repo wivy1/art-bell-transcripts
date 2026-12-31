@@ -531,13 +531,13 @@ No.
 What do you mean?
 
 [00:49:09] Caller 9:  
-Well, I got the right show.
+Have I got the right show?
 
-[00:49:11] Art Bell:  
+[00:49:12] Art Bell:  
 Yes.
 
 [00:49:12] Caller 9:  
-A cat by the name of Comet.
+You got a cat by the name of Comet.
 
 [00:49:14] Art Bell:  
 Well, he's here, but he won't talk to you. Yes, you have the right show.
@@ -1484,7 +1484,13 @@ This Jim from Houston, Texas.
 Hi, Jim.
 
 [01:35:35] Caller 23 (Jim):  
-I've been a cop for 17 years, and this stuff that they keep talking about, all this stuff like out in California and things like that, it kind of sets me to a certain extent. And I've been listening to you and listening to the comments of other people. You know, not all police officers are that way. There is few and far between. It seems like here lately, everybody's been videotaped. And
+I've been a cop for 17 years, and this stuff that they keep talking about, all this stuff like out in California and things like that, it kind of upsets me to a certain extent.
+
+[01:35:45] Art Bell:  
+Mm-hmm.
+
+[01:35:45] Caller 23 (Jim):  
+And I've been listening to you and listening to the comments of other people. You know, not all police officers are that way. There is few and far between. It seems like here lately, everybody's been videotaped. And
 
 [01:35:56] Art Bell:  
 Well, I was going to say we keep saying that these incidents and these type of police are very few and far between. The problem is they're the ones who keep getting caught on videotape. In fact, another beating was caught, I think, by a cop's in patrol car video camera.
@@ -3310,22 +3316,58 @@ Right, but on the
 Big Eimac, old Eimac tubes.
 
 [03:04:07] Caller 53 (Brian):  
-Sure. Oh yeah. Well, they're neat. I mean, I I don't I appreciate the kind of stuff, but I lost my sight in '66, and so microelectronics and solid state chips and all that kind of was out of the picture for me. And I've gotten into computers, but not on internet. And I really, really enjoy your show. A friend of mine bought me a radio and sent it out here in December, and I've started tuning in for the first time then. And I get you on KEX Portland, on KOMO in Seattle, and on K M Let's see K N P
+Sure. Oh yeah. Well, they're neat. I mean, I I don't I appreciate the kind of stuff, but I lost my sight in '66, and so microelectronics and solid state chips and all that kind of was out of the picture for me. And I've gotten into computers, but not on internet. And I really, really enjoy your show. A friend of mine bought me a radio and sent it out here in December, and I've started tuning in for the first time then. And I get you on KEX Portland, on KOMO in Seattle, and on K M- Let's see, K N P W.
 
 [03:04:45] Art Bell:  
-W K P N W
+KPNW.
 
 [03:04:46] Caller 53 (Brian):  
-KPNW in Eugene Springfield.
+KPNW in-
+
+[03:04:47] Art Bell:  
+In Eugene.
+
+[03:04:47] Caller 53 (Brian):  
+Eugene-Springfield.
 
 [03:04:48] Art Bell:  
-And
+Mm-hmm.
 
 [03:04:49] Caller 53 (Brian):  
-They you know varies the signal jumps around, so I pop over to one. But I'll tell you when I listen to you advertise that Sangean radio, I go. Yeah, I want one. I do. It's got a tape recorder and all. But this is weird. He sent me. I'm going to kick. It was a $300 gift. It's a Radio Shack. It's got the digital, but it doesn't have a beat frequency oscillator, so I can't tune in the sideband.
+And they, you know, varies, the signal jumps around, so I pop over to one. But I'll tell you when I listen to you advertise that Sangean radio, I go-
+
+[03:04:58] Art Bell:  
+Yeah, I want one.
+
+[03:04:59] Caller 53 (Brian):  
+I do.
+
+[03:05:00] Art Bell:  
+I understand.
+
+[03:05:00] Caller 53 (Brian):  
+It's got a tape recorder and all, but this one I got-
+
+[03:05:02] Art Bell:  
+Listen, we were-
+
+[03:05:02] Caller 53 (Brian):  
+He sent me. I'm not going to kick. It was a $300 gift. It's a Radio Shack. It's got the digital, but it doesn't have a beat frequency oscillator,
+
+[03:05:11] Art Bell:  
+Aw.
+
+[03:05:11] Caller 53 (Brian):  
+So I can't tune in the sideband.
 
 [03:05:13] Art Bell:  
-Oh, that's too bad. Listen, we got a call the other night talking about an immigrant invasion from Canada.
+Aw, that's too bad.
+
+[03:05:14] Caller 53 (Brian):  
+And-
+
+[03:05:14] Art Bell:  
+Listen, we got a call the other night talking about an immigrant invasion from Canada.
 
 [03:05:20] Caller 53 (Brian):  
 What?
@@ -3658,7 +3700,25 @@ You hear anything about that?
 Well, I've seen many stories about it. Is there something new?
 
 [03:13:46] Caller 56 (Diana):  
-Yes, there is. This is a scientist in France named Jean-Baptiste Rinaudo has been studying the shroud and he believes that the image on the shroud was caused by radiation from a nuclear explosion, and he said that he believed it is no older than the 14th century.
+Yes, there is. This is a scientist in France named Jean-Baptiste Rinaudo
+
+[03:13:53] Art Bell:  
+Mm-hmm.
+
+[03:13:53] Caller 56 (Diana):  
+Has been studying the shroud
+
+[03:13:55] Art Bell:  
+Yes.
+
+[03:13:55] Caller 56 (Diana):  
+And he believes that the image on the shroud was caused by radiation from a nuclear explosion, and he said that he believed it is no
+
+[03:14:05] Art Bell:  
+Right.
+
+[03:14:05] Caller 56 (Diana):  
+Older than the 14th century.
 
 [03:14:07] Art Bell:  
 That's not good news.

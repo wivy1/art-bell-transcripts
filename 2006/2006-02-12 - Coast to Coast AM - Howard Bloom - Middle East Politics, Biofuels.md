@@ -1469,7 +1469,7 @@ Within 48 hours."
 I'm well aware.
 
 [01:33:24] Howard Bloom:  
-Now, why would Tony Blair say such a thing if he didn't have such documents?
+Now, why would Tony Blair say such a thing if he didn't have such documents? And who would have fed it to him?
 
 [01:33:27] Art Bell:  
 Well, because he did have them.

@@ -13,7 +13,13 @@ Good evening, everybody. Welcome to Area 2000. I'm Art Bell, and you're now list
 Anyway, good evening. I've got a special surprise for you this evening. Linda Moulton Howe is in the studio with us. She's actually here in Las Vegas. Hi, Linda.
 
 [00:00:43] Linda Moulton Howe:  
-It's nice to be here, Art. And remember things evolve. You're planning to go into Dreamland with this, so it's not really so much a goodbye as it is sort of a twilight. No, one thing is shifting into something else.
+It's nice to be here, Art. And remember things evolve. You're planning to go into Dreamland with this, so it's not really so much a goodbye as it is sort of a twilight.
+
+[00:00:52] Art Bell:  
+No, it's-
+
+[00:00:52] Linda Moulton Howe:  
+One thing is shifting into something else.
 
 [00:00:54] Art Bell:  
 Exactly right, and we're looking forward to having you on Dreamland as well.
@@ -195,7 +201,7 @@ Well, it's a receiving stimulus of some sort, and I really because I'm not a rem
 That's one way.
 
 [00:15:48] Linda Moulton Howe:  
-That's how remote viewing began in the Defense Department. It's now, you know, the famous book.
+That's how remote viewing began in the Defense Department. It's now, you know, the famous book Out There.
 
 [00:15:54] Art Bell:  
 Can you tell us what's been documented?
@@ -414,6 +420,9 @@ Thank you. Take care.
 [00:33:46] Linda Moulton Howe:  
 Take care. See you, Michael.
 
+[00:33:47] Art Bell:  
+All right.
+
 [00:33:48] Michael Lindemann:  
 Hi, Linda. Thank you.
 
@@ -528,6 +537,9 @@ Instead of cowering someplace or becoming psychotic or some other outlandish rea
 
 [00:43:17] Michael Lindemann:  
 I think you're right. I think you're probably right about that.
+
+[00:43:20] Art Bell:  
+Um.
 
 [00:43:20] Michael Lindemann:  
 The question would be what next? You know, if saucers started to appear overhead, that might change things dramatically.
@@ -759,10 +771,10 @@ Just last November, we commemorated the 30th anniversary of the death of Preside
 Every one listening probably has their pet theory, but and some of those theories may well be true. But the fact is that the public conversation about President Kennedy's death remains absolutely confused and murky and untrue. It is shot through with disinformation. If you don't think we can keep a secret, ask yourself why have we never learned what actually happened to the Plaza?
 
 [01:01:27] Art Bell:  
-Well, that that is the mission of disinformation, isn't it? In other words, they pile on. For example, with Kennedy, if somebody stepped forward in a press conference said, "Here's the absolute truth. Here it is, and it was the absolute truth." Kennedy said, "One more thing.
+Well, that that is the mission of disinformation, isn't it? In other words, they pile on. For example, with Kennedy, if somebody stepped forward and had a press conference, said, "Here's the absolute truth. Here it is," and it was the absolute truth, it'd be just one more theory.
 
 [01:01:41] Michael Lindemann:  
-I was absolutely right." But the beauty of this information, it was Churchill put it like this: "When the truth isn't worth enough, you surrender to the king." A big man of words, Winston. Okay, the man, of course, as the leader of Britain during World War Two, knew that mistakes are made, and I think that those are exactly the stakes, Art, and they are the stakes with respect to the UFO question.
+That is absolutely right. That's the beauty of disinformation, it- you know, Winston Churchill put it like this: "When the truth is important enough, you surround the truth with a bodyguard of lies." That was his term, okay? the man, of course, as the leader of Britain during World War Two, knew that the stakes involved- and I think that those are exactly the stakes we're talking about, and they are the stakes with respect to the UFO question.
 
 If indeed our supposition is correct, that UFOs have the capacity in their very existence to topple what we mean by consensus reality. By God, those are high stakes. And yes, they will tell every kind of lie imaginable.
 
@@ -1294,7 +1306,13 @@ Or we're in somebody else's pantry.
 Yeah, right.
 
 [01:39:11] Art Bell:  
-Two is equally disturbing. Line two. Good evening. You're on the air with Michael Lindemann.
+Two is equally disturbing.
+
+[01:39:12] Michael Lindemann:  
+Lord.
+
+[01:39:13] Art Bell:  
+Line two. Good evening. You're on the air with Michael Lindemann.
 
 [01:39:16] Caller 3:  
 Hi, Michael Lindemann. I got three things. Two of them to do with UFO. January 30, 8:34 p.m. We had a mild quake here in Las Vegas, or motion-the water in the toilet was moving, and the lamps were moving, and my little iron thing that I have near my bed moved. That was at 8:34, and when that happens to that extent, usually they have five, at least a five in L.A.
@@ -1403,4 +1421,4 @@ Michael Lindemann, thank you, and I want to remind everybody: call tomorrow morn
 Remember to get Dreamland in your hometown. Contact your radio station, whatever your local radio station is, even here in Las Vegas, and tell them you want them to carry Dreamland. Take care till next week, everybody.
 
 [01:46:37] Unknown Speaker 3 (recording):  
-The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000. Approve.
+The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000. A pro-

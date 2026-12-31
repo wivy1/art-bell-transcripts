@@ -184,8 +184,8 @@ Well, it sounds like you're chewing over your own problem pretty well. I'm not s
 [00:35:04] Caller 3:  
 Yeah, I don't know if I might involuntarily use it in a negative fashion is my big fear.
 
-[00:35:13] Art Bell:  
-Well, remind me not to get on an airplane with you, and I don't know what to tell you except good luck. And you might want to go to a researcher if you really believe you can demonstrate this and give it a shot.
+[00:35:12] Art Bell:  
+Mm-hmm. Well, remind me not to get on an airplane with you, and I don't know what to tell you except good luck. And you might want to go to a researcher if you really believe you can demonstrate this and give it a shot.
 
 [00:35:25] Caller 3:  
 Okay, that's the only advice you have for me.
@@ -985,7 +985,7 @@ Actually, I don't.
 You're too young to remember that.
 
 [01:22:37] Art Bell:  
-I'm a little older than I thought. My wife just handed me a paper and said, "By the way, you're 58." Damn.
+I'm a little older than I thought. My wife just handed me a paper and said, "By the way, you're 58." Damn. I used to have it the other way.
 
 [01:22:43] Ronald Klatz:  
 Okay, but I'm sure you remember. You know, I'm sure you remember Viagra. Okay, here's. I'm sure you're young enough to remember Viagra.
@@ -1579,7 +1579,13 @@ We toss them right down the chute.
 Yeah.
 
 [01:55:30] Ronald Klatz:  
-Well, there are millions and millions of stem cells within the placenta, and so we don't have to do abortions to get stem cells. You can grow stem cells right from your fat. You know, when people have fat sucked out of them for lipos, for from liposuction for plastic surgery,
+Well, there are millions and millions of stem cells within the placenta.
+
+[01:55:34] Art Bell:  
+Okay.
+
+[01:55:34] Ronald Klatz:  
+And so we don't have to do abortions to get stem cells. You can grow stem cells right from your fat. You know, when people have fat sucked out of them for lipos, for from liposuction for plastic surgery,
 
 [01:55:45] Art Bell:  
 Stem cells in there, huh?

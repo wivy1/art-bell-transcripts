@@ -1704,7 +1704,37 @@ I heard Dr. Vandana Shiva speak up in Canada, and she said that the Monsanto. Sh
 Of course.
 
 [02:03:58] Caller 16:  
-And sometimes we talk about the antichrist being all these other places. I mean, I think that we need to look closer to home sometime and to be reeling. I'm gonna. I'm one of the things I'm gonna do tomorrow is that I'm gonna activate a phone tree that I have here in Seattle. I actually am calling from Seattle, and see if we can get some movement on this because democracy only works when we make it work, and that's it. And right now, we've been so stuck on the sex scandal in America is that they're slipping all of these things through. The sex scandal is a smokescreen. What's happening in America and people need to wake up and understand that this is a market. That if you really want to be in a free society, then you must be a participant in the government, and that we need to stop this.
+And sometimes we talk about the antichrist being all these other places. I mean, I think that we need to look closer to home sometime and to be reeling. I'm gonna. I'm one of the things I'm gonna do tomorrow is that I'm gonna activate a phone tree that I have here in Seattle. I actually am calling from Seattle, and see if we can get some movement on this because democracy only works when we make it work.
+
+[02:04:24] Art Bell:  
+That's right.
+
+[02:04:24] Caller 16:  
+And that's it. And right now, we've been so stuck on the sex scandal in America is that
+
+[02:04:29] Art Bell:  
+I know.
+
+[02:04:30] Caller 16:  
+They're slipping all of these things through.
+
+[02:04:32] Art Bell:  
+I know.
+
+[02:04:32] Caller 16:  
+The sex scandal is a smokescreen.
+
+[02:04:34] Art Bell:  
+I know.
+
+[02:04:35] Caller 16:  
+What's happening in America,
+
+[02:04:36] Art Bell:  
+I know. I'm so sick of it.
+
+[02:04:36] Caller 16:  
+And people, people need to wake up and understand that this is democracy. If you really want to be in a free society, then you must be a participant in the government, and that we need to stop this.
 
 [02:04:47] Art Bell:  
 Right on, lady. Thank you.

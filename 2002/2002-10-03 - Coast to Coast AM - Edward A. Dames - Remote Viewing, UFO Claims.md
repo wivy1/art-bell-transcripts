@@ -170,7 +170,10 @@ You might have imagined it, you know.
 Of course, that's possible, but I'm sure I didn't. It was so real, so real that shape in the darkness. It was the very essence of evil itself.
 
 [00:29:51] David Drake (radio drama recording):  
-There was an old man I knew of, a doctor Hesselius. I'd heard that he knew quite a good deal about the supposed supernatural manifestations which had taken place in the world. I went to him to see if he knew anything that might explain the events of the story Elaine had told us. It'll love us.
+There was an old man I knew of, a doctor Hesselius. I'd heard that he knew quite a good deal about the supposed supernatural manifestations which had taken place in the world. I went to him to see if he knew anything that might explain the events of the story Elaine had told us.
+
+[00:30:16] Art Bell:  
+It'll love this.
 
 [00:30:18] Unknown Speaker 2 (recording):  
 Yes, my good sir. What do you wish?
@@ -2365,16 +2368,22 @@ It'll just it'll have discussion, but it's not going to give you a date.
 Huh. So you could-that's something you could go after.
 
 [02:39:49] Edward A. Dames:  
-Oh, I would love to see what's out there in the matrix. If we mine the matrix for knowledge, which is the mother lode of all knowledge, that's what I teach people to do. Let's see what pops out. Now, if I did that, or any other trained remote viewer would do it, we would get the same thing on.
+Oh, I would love to see what's out there in the matrix. If we mine the matrix for knowledge, which is the mother lode of all knowledge, that's what I teach people to do. Let's see what pops out. Now, if I did that, or any other trained remote viewer would do it, we would get the same thing, Art. That's the point.
 
 [02:40:06] Art Bell:  
 Oh my God! Oh my God!
 
 [02:40:09] Edward A. Dames:  
-So it isn't just that.
+So it isn't just Ed Dames talking.
 
 [02:40:09] Art Bell:  
-I just did what I was talking about. I went to Yahoo and put in God return date.
+Hey, Ed. Hey, Ed. I just did what I was talking about. I went to Yahoo and put in God,
+
+[02:40:14] Edward A. Dames:  
+Uh-huh.
+
+[02:40:14] Art Bell:  
+Return, date.
 
 [02:40:16] Edward A. Dames:  
 Yeah.

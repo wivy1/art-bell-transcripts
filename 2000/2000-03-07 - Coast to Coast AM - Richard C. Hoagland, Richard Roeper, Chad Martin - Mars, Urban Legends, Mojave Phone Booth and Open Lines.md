@@ -875,13 +875,13 @@ In other words, he had been seduced by a woman who had carried the deadly virus 
 Yeah, but you know what? There again, there were early on in the '80s some people who allegedly, in fact, did spread the AIDS virus intentionally. I can think of a dentist that was alleged to have done that.
 
 [00:51:03] Richard Roeper:  
-Yep,
+Yep, dentist down in Florida.
 
-[00:51:03] Art Bell:  
-Dentist
+[00:51:04] Art Bell:  
+Yep.
 
-[00:51:03] Richard Roeper:  
-Down in Florida. Yep, who died, I think, as I recall, before all the trials were you know were played out. That you know he.
+[00:51:05] Richard Roeper:  
+Who died, I think, as I recall, before all the trials were you know were played out. That you know he.
 
 [00:51:09] Art Bell:  
 That's right.
@@ -926,10 +926,10 @@ Right. And how many of those are true?
 Yeah, those have been almost always untrue. But again, we have heard stories. I mean, just in the last couple of months, about hackers who have created trouble with major internet companies and have you know spread viruses where people have had their whole systems crash and that sort of thing. But most of the time, in those cases, are once again, it's my belief that the people spreading those stories are disgruntled ex-employees of companies or rivals of companies. So you'll see someone saying, you know, there's a lot of warnings about AOL, America Online, is one of the giants of the industry, and they're saying, "Don't get AOL 5.0 because if you install it, your computer's going to crash."
 
 [00:54:53] Art Bell:  
-Or
+Uh-huh. Uh-huh.
 
 [00:54:54] Richard Roeper:  
-Don't open this. Or if you see, and you know, again, I think you know they're trying to damage a company's reputation there.
+Or don't open this. Or if you see- and you know, again, I think you know they're trying to damage a company's reputation there.
 
 [00:55:01] Art Bell:  
 Or they'll have little things like, "Don't open Party Hardy" or "Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99% of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100% untrue, and they're interesting to listen to. Imagine waking up in the ice. Call 911.
@@ -1198,11 +1198,8 @@ Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East 
 [01:17:05] Art Bell:  
 Oh, it just has to be true. It has to be. From Three Men and a Baby, we all know there's a ghost in that movie because we've all heard it. And then about a month or two ago, somebody sent me the exact frame, the single one frame in which a little boy appears behind a curtain in Three Men and a Baby. I'm going to have Richard, who's written a book all about urban legends, go and look at this photograph now before he decides to blow this up.
 
-[01:17:40] Unknown Speaker 1:  
-Ooga
-
 [01:17:42] Art Bell:  
-Chaka, indeed. Because we've got the picture right here. So if this is not a ghost and this is an urban legend, then somebody has manufactured evidence of a high quality. In fact, if you'll go to my website right now and scroll down to Richard Roeper's name, you know you can read about his book there, and we've got a link to his book on Amazon, so forth and so on. But also, you will now see the photograph, the infamous photograph, apparently, of the ghost in Three Men and a Baby. We've got it up there right now. You'll see it by Richard's name. Go take a look. That would be my advice. Go take a look, and you tell me whether you think it's an urban legend or what you think it With us tonight, the Chicago Sun-Times, Richard Roeper, who has written a really cool book called Urban Legends, and by the way, in the book, he's got gazillions of urban legends that you can read all about, many more than we're going to have time to talk about tonight. So this would be like the Bible on urban legends, I guess. So if you want to be able to tell somebody they're full of it when they tell you the latest story, this is a book you want. And I had to hold it up on the webcam. I will do that here in a minute. Nice, really nice book. However, here we have a problem because, as you know, I've talked a lot about ghosts on this program. People have called and talked about Three Men and a Baby, a single frame supposedly of motion picture, showing a boy behind a curtain. Something that was not real, a ghost, a single frame, not as part of the movie. Now, I never believed it until a month or two ago when somebody sent me the photograph that you can now see by Richard Roeper's name of the boy behind the curtain. Richard, are you there?
+Ooga Chaka, indeed. Because we've got the picture right here. So if this is not a ghost and this is an urban legend, then somebody has manufactured evidence of a high quality. In fact, if you'll go to my website right now and scroll down to Richard Roeper's name, you know you can read about his book there, and we've got a link to his book on Amazon, so forth and so on. But also, you will now see the photograph, the infamous photograph, apparently, of the ghost in Three Men and a Baby. We've got it up there right now. You'll see it by Richard's name. Go take a look. That would be my advice. Go take a look, and you tell me whether you think it's an urban legend or what you think it With us tonight, the Chicago Sun-Times, Richard Roeper, who has written a really cool book called Urban Legends, and by the way, in the book, he's got gazillions of urban legends that you can read all about, many more than we're going to have time to talk about tonight. So this would be like the Bible on urban legends, I guess. So if you want to be able to tell somebody they're full of it when they tell you the latest story, this is a book you want. And I had to hold it up on the webcam. I will do that here in a minute. Nice, really nice book. However, here we have a problem because, as you know, I've talked a lot about ghosts on this program. People have called and talked about Three Men and a Baby, a single frame supposedly of motion picture, showing a boy behind a curtain. Something that was not real, a ghost, a single frame, not as part of the movie. Now, I never believed it until a month or two ago when somebody sent me the photograph that you can now see by Richard Roeper's name of the boy behind the curtain. Richard, are you there?
 
 [01:19:57] Richard Roeper:  
 I am here, Art.
@@ -1421,7 +1418,7 @@ What I'm told is that it's actually the letters S F X, and that somebody put tha
 That would be special effects, right?
 
 [01:30:18] Richard Roeper:  
-Exactly. So somebody was having a little fun just putting S F X for special effects, but ooh, a lot of religious groups got really bad about that. They said, "Look at Disney; they're trying to tell kids sex is good."
+Exactly. So somebody was having a little fun just putting S F X for special effects, but ooh, a lot of religious groups got really mad about that. They said, "Look at Disney; they're trying to tell kids sex is good."
 
 [01:30:28] Art Bell:  
 Another, another total. Just you'd like to find the people who do these things and wring their necks.
@@ -1439,10 +1436,16 @@ Yeah, the movie was called Eight Millimeter.
 Thank you, Eight Millimeter. Nicolas Cage.
 
 [01:31:11] Richard Roeper:  
-Yeah, and that really is one of the many examples of a fictional film that kind of takes an urban legend and says what if? And for years there have been stories going around about these supposed you know snuff movie. If the listeners don't know, is a movie with somebody who's actually killed in you know for real, not not as a dramatic effect. For somebody's
+Yeah, and that really is one of the many examples of a fictional film that kind of takes an urban legend and says what if? And for years there have been stories going around about these supposed you know snuff movie. If the listeners don't know, is a movie with somebody who's actually killed
 
-[01:31:30] Art Bell:  
-Perverted pleasure,
+[01:31:26] Art Bell:  
+Killed.
+
+[01:31:26] Richard Roeper:  
+In, you know, for real, not as a dramatic effect.
+
+[01:31:29] Art Bell:  
+For somebody's perverted pleasure.
 
 [01:31:31] Richard Roeper:  
 For somebody, yeah, and there are all kinds of stories about European snuff films, and even to this day, I'm hearing from people saying, "Oh, you're naive to think they don't exist." But in almost every case, like in every case I've been able to find, the supposed snuff movies are just repackaged versions of old horror movies, or they're elaborately staged ruses in which actors participate in this kind of grainy documentary that makes it look as if somebody was actually killed. But
@@ -1559,19 +1562,25 @@ That one I have heard, and that you know it's a funny one. It sounds a little bi
 So that one you you you cannot confirm nor deny that one.
 
 [01:38:48] Richard Roeper:  
-I cannot confirm that, although I hear Jesse Ventura might have been involved up there in that one in
+I cannot confirm that, although I hear Jesse Ventura might have been involved up there in that one in Minnesota.
 
-[01:38:52] Art Bell:  
-Minnesota. And then there's one that we've got to kill, and then we'll go to the. I lied a little. It's poor Richard Gere. oh
+[01:38:54] Art Bell:  
+And then there's one that we've got to kill, and then we'll go to the-
+
+[01:38:57] Richard Roeper:  
+Okay.
+
+[01:38:57] Art Bell:  
+I lied a little. It's poor Richard Gere.
 
 [01:39:00] Richard Roeper:  
-My gosh!
+Oh my gosh!
 
 [01:39:01] Art Bell:  
 The gerbil story about Richard Gere.
 
 [01:39:04] Richard Roeper:  
-Yeah, it's the longest relationship of his life has been with this gerbil. Poor Richard, this story's been going around for 20 years, and you know, there are so many people where they know the nurse was in the emergency room the day he was wheeled in with this gerbil in a very uncomfortable place. And I always say, oh gosh, well then put that nurse in touch with me. And of course, once again, that nurse doesn't exist because the story never happened. But man, that story's been on for about 15, 20 years,
+Yeah, it's the longest relationship of his life has been with this gerbil. Poor Richard, this story's been going around for 20 years, and you know, there are so many people who swear they know the nurse was in the emergency room the day he was wheeled in with this gerbil in a very uncomfortable place. And I always say, oh gosh, well then put that nurse in touch with me. And of course, once again, that nurse doesn't exist because the story never happened. But man, that story's been on for about 15, 20 years,
 
 [01:39:31] Art Bell:  
 And he must seriously suffer from that. I mean, that's a terrible story.
@@ -2802,10 +2811,22 @@ Yeah.
 And you're all alone, and it's nighttime, and it's dark, and here comes this thing toward you. I mean, you could imagine being I don't know disemboweled and left in the desert like a gutted cow.
 
 [02:25:23] Chad Martin:  
-Well, you know, actually, Art, you know, I'm not worried about that because of past experiences. I kind of knew what they were there for. I hope I don't sound like a nut, but I kind of knew what was going to happen. I asked for it, and then I decided I changed my mind, and it left me alone. But it's exactly so you you wished it there. Oh, from I've seen it before, and now there
+Well, you know, actually, Art, you know, I'm not worried about that because of past experiences. I kind of knew what they were there for. I hope I don't sound like a nut, but I kind of knew what was going to happen. I asked for it, and then I decided I changed my mind, and it left me alone. But it zigzagged-
+
+[02:25:40] Art Bell:  
+So you wished it there?
+
+[02:25:42] Chad Martin:  
+Oh, from- I've seen it before, and
 
 [02:25:45] Art Bell:  
-Are those. There are those. Chad, they would say two things: one, that you were a victim of exposure, that you had been out in the desert sun and cold too long, and you began to hallucinate.
+Now there are those-
+
+[02:25:45] Chad Martin:  
+Kind of getting tired of seeing it from a distance.
+
+[02:25:46] Art Bell:  
+There are those, Chad, they would say two things: one, that you were a victim of exposure, that you had been out in the desert sun and cold too long, and you began to hallucinate.
 
 [02:26:01] Chad Martin:  
 You yeah, I wouldn't buy that though.
@@ -3381,22 +3402,34 @@ Gonna have a tough time getting off the Chicago Sun-Times website because they d
 Oh, you're the one who faxed it to me.
 
 [02:51:49] Caller 14 (Dave):  
-Yeah,
-
-[02:51:51] Art Bell:  
-There's there's.
-
-[02:51:52] Caller 14 (Dave):  
-Oh,
+Yeah, there's, uh, there's, uh, towards-
 
 [02:51:52] Art Bell:  
-Here it is. Okay, it says the fall-winter, 1999 double issue of the Native American Journal can be viewed on the. A k w e.
+Oh, here it is. Okay, it says the fall-winter,
+
+[02:51:54] Caller 14 (Dave):  
+Yeah.
+
+[02:51:55] Art Bell:  
+1999 double issue of the Native American Journal can be viewed on the
+
+[02:52:00] Caller 14 (Dave):  
+Yeah.
+
+[02:52:00] Art Bell:  
+A K W E
 
 [02:52:02] Caller 14 (Dave):  
 Yeah.
 
 [02:52:04] Art Bell:  
-C k o n. Right. Press link of the American Indian Program website.
+C K O N
+
+[02:52:05] Caller 14 (Dave):  
+Right.
+
+[02:52:05] Art Bell:  
+Press link of the American Indian Program website.
 
 [02:52:08] Caller 14 (Dave):  
 And there's a and there's the website addresses follow. Did that come through on the fax?
@@ -3440,7 +3473,37 @@ Yes.
 I mean, NASA, you know, it is observing all this.
 
 [02:52:51] Art Bell:  
-Says Handsome Lake said, "They said the maple tree, leader of all trees, will begin dying from the top down." Yep. And nobody knows how to deal with it. So, what you're saying is true. In other words, NASA has run into an obvious brick wall with regard to climate change, which no longer can be explained by saying La Nina, El Nino, or any of those things, it's changed way beyond that already, and they damn well know it, and they can see it and document it, and they can't explain it
+Says Handsome Lake said, "They said the maple tree, leader of all trees, will begin dying from the top down."
+
+[02:52:58] Caller 14 (Dave):  
+Yep.
+
+[02:52:59] Art Bell:  
+And nobody knows how to deal with it. So, what you're saying is true. In other words, NASA has run into an obvious brick wall with regard to climate change, which no longer can be explained by saying La Nina,
+
+[02:53:13] Caller 14 (Dave):  
+Right.
+
+[02:53:13] Art Bell:  
+El Nino,
+
+[02:53:14] Caller 14 (Dave):  
+Right.
+
+[02:53:15] Art Bell:  
+Or any of those things.
+
+[02:53:16] Caller 14 (Dave):  
+Right.
+
+[02:53:16] Art Bell:  
+It's changed way beyond that already, and they damn well know it,
+
+[02:53:20] Caller 14 (Dave):  
+Mm-hmm.
+
+[02:53:20] Art Bell:  
+And they can see it and document it, and they can't explain it.
 
 [02:53:23] Caller 14 (Dave):  
 Because there is no way they would go to the- I mean, publicly,

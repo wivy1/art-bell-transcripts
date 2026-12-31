@@ -251,13 +251,16 @@ All right.
 Just keep your eyes open for it there, and it's still out on video, I think.
 
 [00:15:07] Art Bell:  
-So you think the thing was from Roswell, or reflecting Roswell, or yes, trying to tell us, look, this here's how it happens.
+So you think the thing was from Roswell, or reflecting Roswell, or-
 
-[00:15:18] Bruce Rux:  
+[00:15:13] Bruce Rux:  
 Yes.
 
-[00:15:19] Bruce Rux:  
-What they were doing, if you stop and look at all the particulars in that movie, it's got a lot of stuff that reflects accurately. First off, the elements of Project Twinkle, which was not even partially declassified for another five years.
+[00:15:14] Art Bell:  
+Trying to tell us, look, this- here's how it happens?
+
+[00:15:18] Bruce Rux:  
+Yes. What they were doing, if you stop and look at all the particulars in that movie, it's got a lot of stuff that reflects accurately. First off, the elements of Project Twinkle, which was not even partially declassified for another five years.
 
 [00:15:31] Art Bell:  
 I don't even know what Project Twinkle is.
@@ -1837,7 +1840,13 @@ All right, let's get it. Thank you very much, Bruce. Millennium is one heavy-dut
 Yes.
 
 [01:30:42] Art Bell:  
-No question about it. And she mentioned another. Are you keeping up on these? Have you seen them? Are you?
+No question about it.
+
+[01:30:43] Bruce Rux:  
+Mm-hmm.
+
+[01:30:44] Art Bell:  
+And she mentioned another. Are you keeping up on these? Have you seen them? Are you mar-
 
 [01:30:47] Bruce Rux:  
 I keep up on them as best I can. Yeah, I don't see every episode, but I do tune in periodically. Prey I have not yet heard of. I guess it just started.
@@ -1900,19 +1909,25 @@ Inspired me to,
 Huh? Do you have a question?
 
 [01:32:19] Caller 8 (Thomas):  
-Well, I guess, but you know, yes, I do. Or I have a comment for what's his name, Bruce Rux. Bruce, yes. Do you know that the lower levels? Well, I'm in the metaphysics. Lower level people, about 20%, can be conditioned and hypnotized to do these things. Like in India, they'll put a dagger on the table, and a lower level assassin will assassinate the person by the viewing into the knife, and they will pick it up. Now, how you think of that?
+Well, I guess, but you know, yes, I do. Or I have a comment for- what's his name?
+
+[01:32:25] Art Bell:  
+Bruce Rux.
+
+[01:32:25] Caller 8 (Thomas):  
+Bruce, yes. Do you know that the lower levels? Well, I'm in the metaphysics. Lower level people, about 20%, can be conditioned and hypnotized to do these things. Like in India, they'll put a dagger on the table, and a lower level assassin will assassinate the person by the viewing into the knife, and they will pick it up. Now, how you think of that?
 
 [01:32:52] Bruce Rux:  
-I don't know anything about it, so I really can't comment.
+I don't know anything about it, so I really couldn't comment.
 
 [01:32:54] Caller 8 (Thomas):  
-You can take a bowl. They do in Egypt and put love energy into it and heal people.
+Well, you can take a bowl. They do in Egypt and put love energy into it and heal people.
 
 [01:32:58] Art Bell:  
-All right.
+All right. Well-
 
-[01:32:59] Bruce Rux:  
-Well, it's beyond my research. My research is entirely in the actual documents. So you know, unless the CIA was well, if the CIA was studying it, and they might have been, I haven't seen any documents to that effect.
+[01:33:01] Bruce Rux:  
+It's beyond my research. My research is entirely in the actual documents. So you know, unless the CIA was well, if the CIA was studying it, and they might have been, I haven't seen any documents to that effect.
 
 [01:33:13] Art Bell:  
 All right. Let's see if my idea is going to work. Sometimes when I request a special line, it gets jammed with idiots, not what I asked for. So we'll try Hollywood line. Are you there?
@@ -2922,7 +2937,7 @@ Hold on, I'm trying to think what it was I was saying.
 The Parallax View and the assassination of Robert Kennedy.
 
 [02:16:01] Bruce Rux:  
-Oh well, yeah, The Parallax View, something like that was kind of happening, which is very interesting. It's an excellent movie. There was a corporation that Clay Shaw worked for. You remember the whole Jim Garrison Clay?
+Oh well, yeah, The Parallax View, something like that was kind of happening, which is very interesting. It's an excellent movie. There was a corporation that Clay Shaw worked for. You remember the whole Jim Garrison, Clay Shaw thing?
 
 [02:16:13] Art Bell:  
 Oh, I certainly do.

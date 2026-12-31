@@ -1199,7 +1199,19 @@ I would bet money, perhaps a pretty good chunk, that this man will get us involv
 Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and these other issues, he's he can't put his foot down anywhere and state his case on anything. But the issue on
 
 [01:18:18] Art Bell:  
-It is what I worry about most with this president. Not not his not his moral history, not his domestic policy, because the United States will survive Bill Clinton.
+It is what I worry about most with this president.
+
+[01:18:21] Caller 13 (Pagan Plinton):  
+Yeah.
+
+[01:18:21] Art Bell:  
+Not his moral history,
+
+[01:18:24] Caller 13 (Pagan Plinton):  
+Yeah.
+
+[01:18:24] Art Bell:  
+Not his domestic policy, because the United States will survive Bill Clinton.
 
 [01:18:29] Caller 13 (Pagan Plinton):  
 Oh, absolutely.
@@ -3124,10 +3136,16 @@ And it's so it's into some pretty weird areas. But I think you'll find it fascin
 Good. I'll try and get them. See if I can call in and get them to do that. I like to write science fiction. So I haven't got anything published yet. But UFOs are you know they're an interesting,
 
 [02:32:14] Art Bell:  
-Fascinating actually. Yes, give them a call and maybe they'll begin to carry it.
+Fascinating, actually. Yes.
+
+[02:32:16] Caller 38 (Paul):  
+I was think-
+
+[02:32:17] Art Bell:  
+Give them a call and maybe they'll begin to carry it.
 
 [02:32:19] Caller 38 (Paul):  
-I will. Also, okay. One thing, one comment I had is about the Linda Thompson thing.
+Mm-hmm. I will. Also, okay. One thing, one comment I had is about the Linda Thompson thing.
 
 [02:32:24] Art Bell:  
 Yes.

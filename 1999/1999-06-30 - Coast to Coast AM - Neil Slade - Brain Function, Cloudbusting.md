@@ -433,13 +433,19 @@ Yeah. History is filled with more advanced civilizations conquering less advance
 You remember the one they captured? That's all they wanted. They wanted us to die. Period. That was it. Now you could say that's advanced intelligence, or you could say that's no intelligence at all, based on our definition of intelligence. And we want to think intelligence equals good. Well, maybe it doesn't always.
 
 [00:29:31] Neil Slade:  
-Okay, there seems to be a game of leapfrog. I would say, you know, you'll have. It seems as though we're the more intelligent always eventually does a leapfrog and survives over the less intelligent. Hitler may have been very efficient at his negative types of things, but eventually he met his downfall by a more compassionate, cooperative, intelligent-
+Okay, there seems to be a game of leapfrog. I would say, you know, you'll have. It seems as though we're the more intelligent always eventually does a leapfrog and survives over the less intelligent. Hitler may have been very efficient at his negative types of things, but eventually he met his downfall.
+
+[00:30:04] Art Bell:  
+He did.
+
+[00:30:04] Neil Slade:  
+By a more compassionate, cooperative, intelligent-
 
 [00:30:08] Art Bell:  
 No, it is true.
 
 [00:30:09] Neil Slade:  
-Survived.
+Society.
 
 [00:30:10] Art Bell:  
 It is true.
@@ -526,10 +532,10 @@ Excuse me.
 You ever have a car with overdrive?
 
 [00:37:10] Neil Slade:  
-I got a five-speed.
+Well, I got a five-speed.
 
 [00:37:12] Art Bell:  
-But you want a five-speed? They used to have these overdrive things where you'd press the pedal to the metal and something else would kick in suddenly.
+But you- oh, a five-speed. Yeah, but they used to have these overdrive things where you'd press the pedal to the metal and something else would kick in suddenly.
 
 [00:37:20] Neil Slade:  
 Yeah.
@@ -1528,7 +1534,7 @@ And as far as the more serious question is concerned, if you've got yourself cli
 Oh, it happens. I mean, you will find that this happens. You know,
 
 [01:16:28] Caller 2 (Jim):  
-Do you have any documentation of that, or do you have any case histories of that, or?
+Do you have any documentation of that, or do you have any case histories of that, or any-
 
 [01:16:31] Neil Slade:  
 Well, I mean, this is the reports that we get. This is the reports that I get from people every day on my email, and these are reports that T.D. Lingo. I've got file cabinets in my basement of reports from his, oops, from the 305 long-term subjects that he had come through the brain lab.
@@ -2709,8 +2715,11 @@ Uh-huh.
 [02:17:58] Caller 13 (Eric):  
 And if you believe that maybe something happens to us after we die if we go on in some sort of like intelligent form.
 
+[02:18:04] Neil Slade:  
+Okay.
+
 [02:18:04] Art Bell:  
-Okay, well that's a good straight-on question.
+All right, well that's a good straight-on question.
 
 [02:18:06] Neil Slade:  
 Yes, I most definitely believe in awareness and consciousness outside the brain and body. However, and yeah, you know, I talked about talking with my friend Dave, who is deceased.

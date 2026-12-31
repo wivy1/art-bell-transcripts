@@ -419,10 +419,10 @@ Oh boy.
 I went on, we used to joke around when he came into my office and he'd say, "Where's Corso's junk file? Where's nut file?" Because the arms, I think, were my destiny. It looked like I picked them out of a wastebasket or something. And he used to kid about that, but then he'd also get serious and say, "Phil, we could change our lives, we could change the world." In one particular case, I didn't talk to the general. I had the integrated circuit chips about like a quarter, and I mentioned to him, I told him, "General, what happens? What's going to happen in the future if this chip, which was one of our most important thing we had, I said, number one, just about it integrates with the human brain." You know what he said? "Yes, Phil, that's a great danger, but let's hope that people coming after us will understand," he said. "But I doubt if it'll happen in our lifetime." Well, he died. I'm still here, and that is and they're working on that now. Now, in addition to that, when I started to go through the file, I found first thing I had was a piece of metal about the size of a postcard, and paper thin. But the atoms were lined in it, and this came from Livermore Lab, which was one laboratory we financed up in my team. And he called me in, and he said, "I'm making head of a team. You will get our engineers and even the German scientists." And did to assign two to my team, and they worked with me. So the job was to go around industry the first day, and see who was working on such items. So we did. We started going to industry.
 
 [01:13:00] Art Bell:  
-In other words, IBM, the big ones, who were working.
+In other words, IBM, the big ones, who were working on-
 
 [01:13:03] Philip J. Corso:  
-We went to well. These came in other factors. This particular one I'm talking about is a line of items. So one day, when we went to one of these industries and had a long, kind of like thing, and at the end of the day, right after supper, I motioned one of the German engineers, German scientists, I told him, "Why don't you take a walk with me?" I went to walk on it. What do you think? He said, "Colonel, if I believe everything I've heard today, I have to unlearn everything I've ever learned. So at times you might have to." He just stopped. He said, "I'll remember what you said." So from then on, and then on, Trudeau, when he assigned me as head of that team, made the statement, "This could be bigger than Los Alamos because it could make spaceships light as a feather, can be penetrated by radiation, cosmic action. No, no gunshots can penetrate it."
+We went to- well, these came in other factors. This particular one I'm talking about is alignment of atoms. So one day, when we went to one of these industries and had a long, I mean, tunnel-like thing, and at the end of the day, right after supper, I motioned one of the German engineers, German scientists, I told him, "Why don't you take a walk with me?" I went to walk on it. What do you think? He said, "Colonel, if I believe everything I've heard today, I have to unlearn everything I've ever learned. So at times you might have to." He just stopped. He said, "I'll remember what you said." So from then on, and then on, Trudeau, when he assigned me as head of that team, made the statement, "This could be bigger than Los Alamos because it could make spaceships light as a feather, can be penetrated by radiation, cosmic action. No, no gunshots can penetrate it."
 
 [01:14:01] Art Bell:  
 You're referring to the metal.
@@ -611,10 +611,10 @@ All right, Colonel. Hold it right there for a moment. We're going to take a brea
 You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:28:55] Art Bell:  
-That's who we are. What an incredible story! Otherworld technology retrieved and then seeded into American industry. That's what you're hearing, Colonel Corso. I'm Art Bell. We'll get back to him in a moment. In 1907, President Teddy Roosevelt commissioned a very famous artist to design the most beautiful gold coin in history. What a commission that must have been, huh? It became the Saint-Gaudens Double Eagle, and I don't know whether you've ever seen one, but oh, they're beautiful. Collectors, investors, for years have tried to glom onto them. Now listen to me closely. A long-time sponsor, David Hall's North American Trading, has purchased a large group of these at a very incredible price, mint state condition, graded as MS62 by PCGS. So you know what you're getting. And now, let me tell you what they're doing. It seems crazy. They're selling them to you at their cost. They will not be doing this very much longer, and the reason they're doing it, while you might think they're crazy as loons, there is madness behind their apparent craziness. They want you to understand what it feels like to hold an ounce of gold, nearly a full ounce of gold, which of course is contained in these coins, and see the beauty of the coins. And they know once you do, you'll be back for more. Therefore, the following offer: strictly one per family, and they mean that. We've had people trying to buy for other families and extended families, and they're not going for it. These are $445 each plus $9 shipping. That's it. If you want one or 1-800-359-4255. Let me give that to you slowly. 1-800-359-4255. North American Trading. Give me a minute to tell you about Ruthie and Larry Brown. You know I've given GMX my personal endorsement for a long time now. In fact, this month I think I begin my third year working with the Browns. I like their GMX water conditioner, and I guess you do too, because we've sure sold a bunch of them. But for all their success, the Browns are as real as their product. They have an office in their home in Colorado, talking to folks, sending information in GMX magnetic units all across America. GMX is the way to eliminate hard water problems. You know that ugly white buildup known as scale, calcium, alkali, whatever you want to call it. It is ugly and damaging to your plumbing. It's easy. No salt, no electricity, no ongoing costs. And GMX magnetic units come with a 90-day money-back, ironclad guarantee and a lifetime warranty. You really should give them a call at 1-800-406-0469. Once you've experienced the spectacular benefits of GMX magnetic water conditioning, you may want to go into business for yourself and Larry and Ruthie can help you. That's 1-800-406-0469. Tell them Art Bell told you to call. That's 1-800-406-0469. From Bill in Fairfield, California. When Colonel Corso told his story on CNN's Talkback Live, the older members of the audience were nodding their heads in approval, while the younger people appeared to be rolling their eyes in disbelief. To understand the Roswell cover-up, the reasons why it took years for individuals like Colonel Corso to come forward, you have to examine the facts in the context of post-war America. On this Independence Day weekend, I salute Colonel Corso and wish him well. I'm sure he must have agonized before coming forward, Colonel.
+That's who we are. What an incredible story! Otherworld technology retrieved and then seeded into American industry. That's what you're hearing, Colonel Corso. I'm Art Bell. We'll get back to him in a moment. In 1907, President Teddy Roosevelt commissioned a very famous artist to design the most beautiful gold coin in history. What a commission that must have been, huh? It became the Saint-Gaudens Double Eagle, and I don't know whether you've ever seen one, but oh, they're beautiful. Collectors, investors, for years have tried to glom onto them. Now listen to me closely. A long-time sponsor, David Hall's North American Trading, has purchased a large group of these at a very incredible price, mint state condition, graded as MS62 by PCGS. So you know what you're getting. And now, let me tell you what they're doing. It seems crazy. They're selling them to you at their cost. They will not be doing this very much longer, and the reason they're doing it, while you might think they're crazy as loons, there is madness behind their apparent craziness. They want you to understand what it feels like to hold an ounce of gold, nearly a full ounce of gold, which of course is contained in these coins, and see the beauty of the coins. And they know once you do, you'll be back for more. Therefore, the following offer: strictly one per family, and they mean that. We've had people trying to buy for other families and extended families, and they're not going for it. These are $445 each plus $9 shipping. That's it. If you want one or 1-800-359-4255. Let me give that to you slowly. 1-800-359-4255. North American Trading. Give me a minute to tell you about Ruthie and Larry Brown. You know I've given GMX my personal endorsement for a long time now. In fact, this month I think I begin my third year working with the Browns. I like their GMX water conditioner, and I guess you do too, because we've sure sold a bunch of them. But for all their success, the Browns are as real as their product. They have an office in their home in Colorado, talking to folks, sending information in GMX magnetic units all across America. GMX is the way to eliminate hard water problems. You know that ugly white buildup known as scale, calcium, alkali, whatever you want to call it. It is ugly and damaging to your plumbing. It's easy. No salt, no electricity, no ongoing costs. And GMX magnetic units come with a 90-day money-back, ironclad guarantee and a lifetime warranty. You really should give them a call at 1-800-406-0469. Once you've experienced the spectacular benefits of GMX magnetic water conditioning, you may want to go into business for yourself and Larry and Ruthie can help you. That's 1-800-406-0469. Tell them Art Bell told you to call. That's 1-800-406-0469. From Bill in Fairfield, California. When Colonel Corso told his story on CNN's Talkback Live, the older members of the audience were nodding their heads in approval, while the younger people appeared to be rolling their eyes in disbelief. To understand the Roswell cover-up, the reasons why it took years for individuals like Colonel Corso to come forward, you have to examine the facts in the context of post-war America. On this Independence Day weekend, I salute Colonel Corso and wish him well. I'm sure he must have agonized before coming forward. Colonel?
 
 [01:33:00] Linda Moulton Howe:  
-Me, Art, and I couldn't agree with your words more. He is truly an American hero, along with General Trudeau and many others at that period of time when it was so difficult to know exactly what to do with all the complexities we're talking about tonight. And before the Colonel continues with his fascinating story about the government's his R and D interest in the spiderweb, I wanted to quote from his book. And this had to do with the autopsies on the creatures that were retrieved from some crash somewhere in New Mexico. The medical report revealed that the creatures were enclosed within a one-piece protective covering, like a jumpsuit or outer skin, in which the atoms were aligned so as to provide a great tensile strength and flexibility. One examiner wrote that it reminded him of a spider's web, which appears very fragile but is in fact very strong.
+It's me, Art, and I couldn't agree with your words more. He is truly an American hero, along with General Trudeau and many others at that period of time when it was so difficult to know exactly what to do with all the complexities we're talking about tonight. And before the Colonel continues with his fascinating story about the government's his R and D interest in the spiderweb, I wanted to quote from his book. And this had to do with the autopsies on the creatures that were retrieved from some crash somewhere in New Mexico. The medical report revealed that the creatures were enclosed within a one-piece protective covering, like a jumpsuit or outer skin, in which the atoms were aligned so as to provide a great tensile strength and flexibility. One examiner wrote that it reminded him of a spider's web, which appears very fragile but is in fact very strong.
 
 [01:33:56] Art Bell:  
 Linda?
@@ -776,22 +776,28 @@ Yes, sir.
 And there, I didn't. It wasn't our deep project. They were our labs, and they were military thing. And I never did get a because I left after not too long after when General Trudeau retired, and six months later I did. But I shipped to them, and that was those two interesting little items. And the laser. Then the second most important thing after circuit that I think we did was our development lasers. A lot of people believe that the laser was started before. We did experiments before, yes, way back. But the thing blossomed and took hold on lasers in 1960, and even General Beach, who took him to space, made that remark in public.
 
 [01:40:34] Art Bell:  
-When you turn that device over,
+When you turned that device over-
 
 [01:40:37] Philip J. Corso:  
-I turn them over to Langmuir Electronic Labs.
+I turned them over to Monmouth Electronic Labs.
 
 [01:40:40] Art Bell:  
 Yes, sir.
 
 [01:40:41] Philip J. Corso:  
-Yeah.
+Yeah. On Long Island.
 
-[01:40:43] Art Bell:  
-Yes, over to Electronic Labs. And then also, did you then follow the progress of the back engine?
+[01:40:42] Art Bell:  
+On Long Island, yes.
+
+[01:40:43] Philip J. Corso:  
+They were our electronic labs. And then also-
+
+[01:40:48] Art Bell:  
+Did you then follow the progress of the back engineering of the device?
 
 [01:40:50] Philip J. Corso:  
-We were in South Alabama for a time, but then now. Also, another thing. I better inject this right now. Much as it seems now, when they read the book and all, that people think how important they're thinking, this was not my primary job. This was like a secondary job.
+Well, yes, I followed them for a time, but then- now, also, another thing. I better inject this right now. Much as it seems now, when they read the book and all, that people think how important they're thinking, this was not my primary job. This was like a secondary job.
 
 [01:41:07] Art Bell:  
 What was your primary job?
@@ -1124,10 +1130,10 @@ Were you also when you got to see the interview, sir? After it was all done, and
 No, I was not, because I testified before the MIA committees, and I stood in front of Senator Kerry and Senator McCain and others, and I told them. Now, the interview that I did when I talked to President Eisenhower on the prisoner issue, we agreed to cover the intelligence aspect on the of spies that they were feeding back, taking our boy's identity, and then getting the Russians about that identity and sending back that he was a states as a spy. We agreed to. But President Eisenhower never told me the color that the prisoners going to Russia. In fact, he gave me permission to put out the numbers, which I did in Associated Press and in speeches. I worked for large United Nations. Yet the newspapers took this sensational thing. Right now, we're hearing the prisoners going to Russia from the families. Of course, it never happened. So I have more experience in this type of reporting.
 
 [02:18:28] Art Bell:  
-I understand, Colonel. Earlier, I asked your co-author, Mr. Birnes, Bill Birnes, what kind of agony and thought process you went through before you came forward with all of this incredible.
+I understand, Colonel. Earlier, I asked your co-author, Mr. Birnes, Bill Birnes, what kind of agony and thought process you went through before you came forward with all of this incredible information.
 
 [02:18:43] Philip J. Corso:  
-Oh, it wasn't really agony. Explain why I decided to write the book.
+Oh, well, it wasn't really agony. Let me explain how- why I decided to write the book.
 
 [02:18:48] Art Bell:  
 Please.
@@ -1223,7 +1229,7 @@ It may have been like traveling inside the eye of a hurricane, but how did the p
 God, Linda, as I hear all this, I'm just sitting here shaking my head. It's all coming together.
 
 [02:35:37] Linda Moulton Howe:  
-It is, it is, and he, Colonel Corso says, somehow the pilots became part of the electrical storage and generation of the craft itself. They didn't just pilot or navigate the vehicle; they became part of the electrical circuitry of the vehicle. That kind of, in a way similar to the way you order a voluntary muscle to move, the vehicle was simply an extension of their own bodies because it was tied into their neurological systems in ways that even today we are just beginning to utilize. And the thing that they discovered in those tight-fitting suits is that the molecules of the fibers themselves were all oriented in the same way. And he speculated that when this whole craft system, the hands are in the panels, the craft is moving, it is lifted in a magnetic wave, and that both fibers all oriented helps make the entire system generate as a whole system without affecting these files.
+It is, it is, and he, Colonel Corso says, somehow the pilots became part of the electrical storage and generation of the craft itself. They didn't just pilot or navigate the vehicle; they became part of the electrical circuitry of the vehicle. That kind of, in a way similar to the way you order a voluntary muscle to move, the vehicle was simply an extension of their own bodies because it was tied into their neurological systems in ways that even today we are just beginning to utilize. And the thing that they discovered in those tight-fitting suits is that the molecules of the fibers themselves were all oriented in the same way. And he speculated that when this whole craft system, the hands are in the panels, the craft is moving, it is lifted in a magnetic wave, and that those fibers all oriented helped make the entire system generate as a whole system without affecting these pilots.
 
 [02:36:46] Art Bell:  
 Well, Linda, we are working on exactly that technology, rudimentary stages, albeit. But I've seen a number of specials on television about pilots literally thinking, not having to push buttons and pull levers and sticks and so forth and so on, but literally thinking commands.
@@ -1235,7 +1241,13 @@ That's right. And from Colonel Corso tonight, I hope everybody listening realize
 Okay.
 
 [02:39:02] William J. Birnes:  
-Hi, hi, Ms. Howe. I want to go back to this whole concept of this war going on inside the Beltway.
+Hi, Art.
+
+[02:39:03] Art Bell:  
+Hi. Hi, Mr. Birnes. Welcome back.
+
+[02:39:04] William J. Birnes:  
+I want to go back to this whole concept of this war going on inside the Beltway.
 
 [02:39:10] Art Bell:  
 Yes.
@@ -1267,8 +1279,8 @@ Please.
 [02:41:02] William J. Birnes:  
 Project Corona. Remember, as the colonel himself said on prime time, you had American surveillance overflights of the Soviet Union.
 
-[02:41:12] Philip J. Corso:  
-Yes.
+[02:41:12] Art Bell:  
+Oh, yes.
 
 [02:41:13] William J. Birnes:  
 You had them to the point while we were developing a redundant system, which was satellite surveillance, that we had no military satellites at that point. We're talking the late '50s. What did we have? NASA sending monkeys into space and it looked really cute on the Movietone News. What the Movietone News didn't show you was that the CIA went to Lockheed Skunk Works and said to Skunk Works, we're starting to get a bead on our surveillance overflight. The colonel himself said that one of the main reasons for U-2 flights was to draw the Soviet surface-to-air missiles fire to see when the missiles went hot, when the radar went hot, and could they shoot down our planes. We sacrificed a lot of pilots. Those are his words on prime time, just a couple of years ago, and this is documented again. People said, "Oh, who is this guy saying this? Who is this guy Corso?" It's found in the National Archives that everything that Corso was saying was documented in black and white, and it's at the Eisenhower Library even today. The very war, you've got a civilian space agency which has superseded the military space missions. But who's running it? The CIA is putting camera satellites in a civilian mission, taking photos of the Soviet Union and showing they could do it.

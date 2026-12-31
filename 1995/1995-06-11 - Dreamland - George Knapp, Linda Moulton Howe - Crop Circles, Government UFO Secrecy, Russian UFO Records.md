@@ -45,7 +45,7 @@ White sparks.
 Yeah.
 
 [00:07:13] Linda Moulton Howe (recording):  
-Coming off of the green color of a spotlight, and how big? And if you put your hand out at an arm's length distance and you compare to the size of this green light, how would you compare it, say, to your fingernail or the end of your finger?
+Coming off of the green color of a stoplight, and how big? And if you put your hand out at an arm's length distance and you compare to the size of this green light, how would you compare it, say, to your fingernail or the end of your finger?
 
 [00:07:28] Tom Blower (recording):  
 Oh, it was like the size of, yeah, like a golf ball.

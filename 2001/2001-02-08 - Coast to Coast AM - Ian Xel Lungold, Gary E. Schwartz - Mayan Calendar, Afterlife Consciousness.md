@@ -2303,7 +2303,13 @@ Yes.
 In other words, does it matter? Does the medium receive information more readily if the sitter has a deep connection?
 
 [02:44:52] Art Bell:  
-Well, I've just never heard of anybody having dreams of this sort before. I've never had that described to me of a dead person, a dead relative, evolving-obviously evolving-in the afterlife.
+Well, I've just never heard of anybody having dreams of this sort before. I've never had that described to me-
+
+[02:44:58] Gary E. Schwartz:  
+Well, I've-
+
+[02:44:59] Art Bell:  
+Of a dead person, a dead relative, evolving-obviously evolving-in the afterlife.
 
 [02:45:03] Gary E. Schwartz:  
 Well, I've heard this many times-
@@ -2576,7 +2582,13 @@ Right.
 The size of the electromagnetic field is monstrous.
 
 [02:59:08] Gary E. Schwartz:  
-No, are you sharing with us?
+Now-
+
+[02:59:08] Caller 8 (Joy):  
+Right.
+
+[02:59:09] Gary E. Schwartz:  
+Are you sharing with us-
 
 [02:59:10] Caller 8 (Joy):  
 1.5 in a single, you know, in a in one Tesla field, you know. And you're working with 42.58 megahertz that go along with the hydrogen.
@@ -2584,14 +2596,35 @@ No, are you sharing with us?
 [02:59:20] Art Bell:  
 I understand.
 
+[02:59:21] Gary E. Schwartz:  
+Right. Now you-
+
 [02:59:21] Caller 8 (Joy):  
 Yeah, so it's really fascinating.
 
 [02:59:23] Gary E. Schwartz:  
-Are you suggesting that you actually are able to see better in the presence of an MRI?
+Are you-
+
+[02:59:23] Art Bell:  
+All right.
+
+[02:59:24] Gary E. Schwartz:  
+Suggesting that you actually are able to see-
+
+[02:59:28] Caller 8 (Joy):  
+Well-
+
+[02:59:28] Gary E. Schwartz:  
+Better in the presence of an MRI?
 
 [02:59:30] Caller 8 (Joy):  
-Exactly. That's what I'm trying to say.
+Exactly.
+
+[02:59:31] Gary E. Schwartz:  
+Wow.
+
+[02:59:31] Caller 8 (Joy):  
+That's what I'm trying to say.
 
 [02:59:33] Gary E. Schwartz:  
 Oh my God! Listen, I don't usually say this, okay, but we are holding this conference called Celebrating the Living Soul in the Living Energy Universe, March 8th through 10th, okay, at the university. It's the first time ever, and we're going to be talking about all the science and survival of consciousness after death. We're going to be talking about our research in the Human Energy Systems Laboratory. We're going to have a medium present. You can find out about it at the website `livingenergyuniverse.com`. If there's any way that you could potentially attend this workshop, we would love it because we're deeply interested in the very phenomena that you are reporting, and I would love our audience to hear about this and also to show you what we're doing in the laboratory, because we've been recording 12 gigahertz signals coming off the body, and finding that the body actually generates very high frequency signals.
@@ -2792,7 +2825,7 @@ Right.
 And so, boy, if this is an imposter, this imposter is following my life and monitoring it because she is so accurate. It's amazing.
 
 [03:06:06] Art Bell:  
-All right,
+All right, appreciate the call.
 
 [03:06:06] Gary E. Schwartz:  
 Before you go away, by the way, could I just make a request?
@@ -3179,7 +3212,7 @@ My name's Leonard, and I'm calling from Ina and Thornydale area.
 Okay,
 
 [03:29:17] Caller 14 (Leonard):  
-Doctor, you had answered part of my question about the UFOs, but how about cross-species, who, say, are animals or pets and things?
+Doctor, you had answered part of my question about the UFOs, but how about cross-species, to, say, our animals or pets and things?
 
 [03:29:28] Gary E. Schwartz:  
 Oh boy, that's a wonderful, wonderful question.

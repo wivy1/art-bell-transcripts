@@ -811,7 +811,13 @@ Yeah, well, you certainly do hear a variety of things on this program, and I've 
 Well, if these subjects are not brought up in any form at all, then people don't expand their minds and think about things they normally wouldn't. Anyway, what's up otherwise?
 
 [00:41:00] Caller 9 (Danny):  
-Well, I was calling in regards to the end of the world, and I don't think it'll happen.
+Well, I was calling in regards to the end of the world,
+
+[00:41:03] Art Bell:  
+Yes.
+
+[00:41:03] Caller 9 (Danny):  
+And I don't think it'll happen.
 
 [00:41:06] Art Bell:  
 You don't?
@@ -1798,7 +1804,13 @@ Do you think then, just before the Russian president, in a moment of madness, pr
 Well, well, that's a good question. I guess it kind of gets back to what's supposed to be happening with us. If it's meant to be, I guess. That almost sounds like a cop-out, but I think that if it's meant to be, it's meant to be. I'm not going to really spend too much time worrying about it. So I don't know. One of the things I wanted to say to you very, very quickly. I'm sorry. Thank you very much for helping me get an A in my computer class. I did a presentation on BPL.
 
 [01:25:40] Art Bell:  
-Oh. Oh, did you really?
+Oh.
+
+[01:25:40] Caller 23:  
+And-
+
+[01:25:41] Art Bell:  
+Oh, did you really?
 
 [01:25:42] Caller 23:  
 Yeah, I want to thank you for helping me.
@@ -3250,19 +3262,31 @@ Yes.
 Where you put it in and you raise it half a degree per hour, it never notices.
 
 [02:22:06] Art Bell:  
-It never notices. That's what's happening with these people.
+It never notices until it's boiling.
 
-[02:22:09] Caller 40:  
-Go ahead.
+[02:22:07] Caller 40:  
+That's what's happening with these people. Go ahead.
 
 [02:22:10] Art Bell:  
-I said until it's boiling.
+No, I said until it's boiling.
 
 [02:22:11] Caller 40:  
-Yeah, and we're sort of we're getting really warm. We're in the hot tub, and these people that say it can't possibly happen, or the people that are saying it's not nearly warm enough yet. Well, you know, it's not something that can come from somewhere else. It's going to appear from the sky. It's right here, right now, and we're right up to our necks in it.
+Yeah, and we're sort of we're getting really warm. We're in the hot tub, and these people that say it can't possibly happen are the people that are saying it's not nearly warm enough yet.
+
+[02:22:19] Art Bell:  
+Mm-hmm. Well-
+
+[02:22:21] Caller 40:  
+Well, you know, it's not something that can come from somewhere else or it's going to appear from the sky. It's right here, right now, and we're right up to our necks in it.
 
 [02:22:28] Art Bell:  
-I couldn't agree more. Thank you very much. Whatever it is, it has already begun. A lot of things are underway right now, and it doesn't take a brain surgeon to see that they're underway right now. The changes that are occurring, as he pointed out, and I've tried to point out, are things that it's very hard to notice because we're living them day by day, by day, by day. But the weather is changing. Other things are changing at a rapidly increasing pace. Is just that we're not noticing. Well, some of us are. East of the Rockies, you're on the air. Hello.
+I couldn't agree more. Thank you very much.
+
+[02:22:30] Caller 40:  
+Yeah.
+
+[02:22:31] Art Bell:  
+Whatever it is, it has already begun. A lot of things are underway right now, and it doesn't take a brain surgeon to see that they're underway right now. The changes that are occurring, as he pointed out, and I've tried to point out, are things that it's very hard to notice because we're living them day by day, by day, by day. But the weather is changing. Other things are changing at a rapidly increasing pace. Is just that we're not noticing. Well, some of us are. East of the Rockies, you're on the air. Hello.
 
 [02:23:09] Caller 41 (Patrick):  
 Hey, Art.
@@ -3702,8 +3726,20 @@ Anyway, that when we would be at the crest of the wave, these were huge rolling 
 [02:38:42] Art Bell:  
 I can't even imagine.
 
-[02:38:44] Caller 47 (Douglas):  
-These were huge rolling waves that didn't break. And when we were at the crest of the wave, anyway, the bow of the ship would come out of the water as well as the stern, and the props would just you know make the whole ship shudder because they were still going.
+[02:38:43] Caller 47 (Douglas):  
+That didn't- These were huge rolling waves that didn't break.
+
+[02:38:47] Art Bell:  
+Mm-hmm.
+
+[02:38:48] Caller 47 (Douglas):  
+And when we were at the crest of the wave, anyway, the bow of the ship would come out of the water as well as the stern, and the props would just you know make the whole ship shudder,
+
+[02:38:59] Art Bell:  
+Right.
+
+[02:38:59] Caller 47 (Douglas):  
+Because they were still going.
 
 [02:39:00] Art Bell:  
 Got it.

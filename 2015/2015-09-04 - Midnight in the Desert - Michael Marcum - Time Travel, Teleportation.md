@@ -614,10 +614,16 @@ Oh yeah.
 They were, they were kind of- I mean, I guess I don't know if the local utility already reported the transformers stolen or whatever, but not as not just everybody has a transformer like a utility pole transformer sitting in their living room, so they're wondering. They're probably wondering what the heck is going on here.
 
 [00:40:41] Art Bell:  
-So they were able to look into. What did they do? Knock on your door. I mean, yeah,
+So they were able to look into. What did they do, knock on your door? I mean, how did-
 
 [00:40:45] Michael Marcum:  
-They came in with a search warrant, searching for a BB gun, and I guess I guess they were. I guess well, that was actually. I think if I remember right, the transformers were on the search warrant too. So what they were looking for, and well, they made no effort to hide them. So
+Yeah, they came in with a search warrant, searching for a BB gun.
+
+[00:40:47] Art Bell:  
+Oh. Oh.
+
+[00:40:49] Michael Marcum:  
+And I guess I guess they were. I guess well, that was actually. I think if I remember right, the transformers were on the search warrant too. So what they were looking for, and well, they made no effort to hide them. So
 
 [00:41:00] Art Bell:  
 Well, I don't know where you'd put them. I don't know where you'd put them anyway. They're too big.
@@ -860,7 +866,7 @@ Man, I'll tell you, if you're using square waves, I bet the ham operators heard 
 Well, that's that was the beauty of a warehouse. It was metal, so it acted as a Faraday cage.
 
 [00:49:30] Art Bell:  
-Did you wind all these electromagnets yourself?
+Okay. Did you wind all these electromagnets yourself?
 
 [00:49:33] Michael Marcum:  
 Yep.
@@ -1139,7 +1145,7 @@ Yeah, I mean, obviously, that stuff's not going to run, so-
 No, no. But where did it show up?
 
 [00:58:36] Michael Marcum:  
-Same place. I mean, the small scale, the low power tests, basically anywhere from a few feet to a few yards from where they disappeared.
+Same place. I mean, the small scale, the low power tests, basically anywhere from a few feet to a few yards from where they disappeared, so-
 
 [00:58:44] Art Bell:  
 So the higher the voltage and power, the further away they would go.
@@ -1361,13 +1367,13 @@ Well, from everybody else's point of view, for two years I didn't exist. I mean,
 Oh, I believe it. I trust me. I believe it. I searched for you. I looked for you, and you did not exist. It's true. So I, where to pick up on the story? All right. So now you're slowly beginning to remember. But at this point you don't have a home. You're what 800 miles away from where you ought to be, or where you started, and as your memory slowly comes back, I mean, what do you do? Do you go up to somebody's door, knock on the door, or wander into a town, or what?
 
 [01:14:29] Michael Marcum:  
-Yeah, eventually. Well, it's like it's like okay. Well, I just well, it's in the middle of a field. I figured okay, just maintain one direction. Eventually, you'll hit a road. Well, at least if I get a road, I'll have some idea where I am. Well, and what? Basically, long story short, I ended up meandering my way to Fairfield, which is well, it's not exactly a small town. It's just north of Cincinnati. So
+Yeah, eventually. Well, it's like it's like okay. Well, I just well, it's in the middle of a field. I figured okay, just maintain one direction. Eventually, you'll hit a road. Well, at least if I get a road, I'll have some idea where I am. Well, and what? Basically, long story short, I ended up meandering my way to Fairfield, which is well, it's not exactly a small town. It's just north of Cincinnati. So-
 
 [01:14:55] Art Bell:  
-Okay,
+Okay. Fairfield, Ohio.
 
 [01:14:56] Michael Marcum:  
-End up yeah, end up basically okay from Fairfield. It's like okay, I know where I am now. So, and long story short, I ended up going from Fairfield to a homeless shelter because keep in mind, well, after a few hours, it's like okay, oh, I remember my name now. So,
+End up- yeah, end up basically okay from Fairfield. It's like okay, I know where I am now. So, and long story short, I ended up going from Fairfield to a homeless shelter because keep in mind, well, after a few hours, it's like okay, oh, I remember my name now. So,
 
 [01:15:14] Art Bell:  
 Madman, did your ID? I mean, like, did you have your wallet with you? I presume you probably removed any metallic objects before you jumped. I would hope.
@@ -1724,11 +1730,14 @@ That would be the key to do, though, don't you think?
 [01:46:38] Michael Marcum:  
 Well, that's the problem stopping the thing stopping me from doing that. Though is I don't know how to go in reverse. I mean, the time. I mean, like I said, I can't go back before I turn this thing on. The best I could do is turn it. Like if I turn it on today, I can come back, go to tomorrow, and then come back to today. But I have to keep the thing on the whole time.
 
-[01:46:56] Caller 1 (Torch):  
-Is there any way you can send like information?
+[01:46:56] Art Bell:  
+Yeah.
 
-[01:46:58] Michael Marcum:  
-Energy. I can't do it. It can't be done.
+[01:46:56] Caller 1 (Torch):  
+Is there any way you could send, like, information?
+
+[01:46:57] Michael Marcum:  
+And that takes so much, that takes so much energy. I can't do it. It can't be done.
 
 [01:47:00] Art Bell:  
 Yeah, he was asking if there's any way you can send back information.
