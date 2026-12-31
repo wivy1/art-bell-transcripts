@@ -1195,7 +1195,7 @@ What can she do, Doctor?
 She must find a good priest.
 
 [02:11:45] Caller 1 (Eva):  
-Doctor, I would like to ask you a question.
+Doctor, there was- I would like to ask you a question.
 
 [02:11:48] Malachi Martin:  
 Sure.
@@ -1615,7 +1615,13 @@ Hi. Thank you for having me on your show, Art.
 Yes, sir. Where are you?
 
 [02:39:10] Caller 4:  
-I am in the Bay Area, California.
+I am in the Bay Area,
+
+[02:39:12] Art Bell:  
+All right.
+
+[02:39:12] Caller 4:  
+California.
 
 [02:39:13] Art Bell:  
 Yes, sir.
@@ -2716,7 +2722,7 @@ All right,
 Well-
 
 [03:43:46] Art Bell:  
-all right, all right. Let's let's try and explain that again. In the course of an exorcism, your spirit is drained, or a piece of you is lost forever. Is that about right?
+All right, all right. Let's try and explain that again. In the course of an exorcism, your spirit is drained, or a piece of you is lost forever. Is that about right?
 
 [03:43:57] Malachi Martin:  
 That's about it. You give out something you can't get back. Otherwise, you don't. You're no good. You're not effective. It's like the love you give your child, or your wife, or your husband, or your country, or a cause. If you really give love, you don't get it back.
@@ -3340,7 +3346,13 @@ An open door?
 It is an open door.
 
 [04:09:39] Art Bell:  
-Surely you cannot go into a room to perform an exorcism with fear that overcomes your ability to deal with the fight ahead.
+Surely you cannot go into a room to perform an exorcism with fear that overcomes your ability to deal with
+
+[04:09:47] Malachi Martin:  
+No.
+
+[04:09:47] Art Bell:  
+The fight ahead.
 
 [04:09:48] Malachi Martin:  
 No, you cannot, Art. You're absolutely right. You can't. Fear does open a door. It doesn't open a window. It makes you vulnerable. That's why I said that you can measure your love of God and trust in God by the amount of fear in your heart.
@@ -3454,7 +3466,7 @@ Good morning, Art.
 Yes.
 
 [04:13:53] Caller 14:  
-Good morning to the world, really.
+Heck, good morning to the world, really.
 
 [04:13:56] Malachi Martin:  
 That's right.
@@ -3480,11 +3492,8 @@ Yeah.
 [04:14:36] Caller 14:  
 But I wonder if it's possible to have a possession by, as you say, one generation to the next, with a spirit or a demon that has to be not considered really that malevolent. Someone more like-
 
-[04:14:55] Malachi Martin:  
-Well, you may not consider it so.
-
-[04:14:57] Art Bell:  
-The question is, can you be possessed and be, in effect, comfortable with that? Is that your question?
+[04:14:55] Art Bell:  
+Well, you may not consider it so. The question is, can you be possessed and be, in effect, comfortable with that? Is that your question?
 
 [04:15:02] Caller 14:  
 Yes, something like if my family went back to the Borgias.
@@ -3508,7 +3517,13 @@ You can have four children and love your children?
 Oh yes! Oh yes! Oh yes! Oh yes!
 
 [04:15:18] Art Bell:  
-And love those things in life? Certainly, yes.
+And love those
+
+[04:15:18] Malachi Martin:  
+You will-
+
+[04:15:18] Art Bell:  
+Things in life? Certainly, yes.
 
 [04:15:19] Malachi Martin:  
 Yes, but you will hand on something.
@@ -3625,9 +3640,9 @@ In the way you live your life.
 And the mechanism itself, which-
 
 [04:17:42] Caller 15:  
-A Scripture reference that I might look at, or-
+Is there a Scripture reference that I might look at, or-
 
-[04:17:46] Malachi Martin:  
+[04:17:46] Art Bell:  
 I beg your pardon?
 
 [04:17:47] Caller 15:  

@@ -256,10 +256,16 @@ And now, what's really neat is we. You know, over the years, how many children's
 All right.
 
 [00:36:43] Brendan Cook:  
-I mean, there are quite a few. Now, this first voice was recorded by a lady named Anna, and you're going to hear a man say, "I got this EVP at Sun Prairie, Wisconsin cemetery." Or no, excuse me, he doesn't say that. That's where he actually recorded this. It's in Wisconsin, old rural cemetery. You're going to hear a man. This is the investigator say, "If there's any children here, please speak loud and clear so that I may understand you." You're going to hear him kind of walking. Then you're going to hear him say, "I will be exiting your gravesite," and after that, you're going to hear a child say, and this is the EVP, say, "Mama doesn't want you here."
+I mean, there are quite a few. Now, this first voice was recorded by a lady named Anna, and you're going to hear a man say, "I got this EVP at Sun Prairie, Wisconsin cemetery." Or no, excuse me, he doesn't say that. That's where he actually recorded this. It's in Wisconsin, old rural cemetery.
+
+[00:37:05] Art Bell:  
+Mm-hmm.
+
+[00:37:05] Brendan Cook:  
+You're going to hear a man, and this is the investigator, say, "If there's any children here, please speak loud and clear so that I may understand you." You're going to hear him kind of walking. Then you're going to hear him say, "I will be exiting your gravesite," and after that, you're going to hear a child say, and this is the EVP, say, "Mama doesn't want you here."
 
 [00:37:25] Art Bell:  
-God. All right. Then all I'm going to do when I wanted to say, cut 1. So-
+God. All right. Then all I'm going to do when I want it is say, "Cut 1." So-
 
 [00:37:34] Unknown Speaker 2 (recording):  
 If there's any children here, please speak loud and clear so they may- I may understand. I will be exiting your gravesite.
@@ -830,13 +836,22 @@ They're coming home.
 Yeah, very clear. You know, in a lot of movies made about EVP, of course, the EVP for the purpose of a movie is never sufficient, and inevitably in the movies, the EVP turns into something much more tangible very quickly, and they're hopping out of phones or computers or something like that, and causing great discontent and trouble. Have you ever had any brush with anything that is like that?
 
 [01:08:40] Brendan Cook:  
-No, no, I haven't at all. The closest I've been- and this maybe goes back to what you brought up earlier about opening doors or something like that.
+No.
+
+[01:08:41] Barbara McBeath:  
+No.
+
+[01:08:41] Brendan Cook:  
+No, I haven't at all. The closest I've been- and this maybe goes back to what you brought up earlier about opening doors or something like that.
 
 [01:08:51] Art Bell:  
 Right,
 
 [01:08:52] Brendan Cook:  
 We do believe that we have had things follow us home from doing what we've done, and you know, I mean, I've lived in a house that was never haunted, and I did one investigation. And for a couple of weeks after that investigation, things started happening in my home, and then it just moved on, and that was the end of it.
+
+[01:09:11] Art Bell:  
+Yep. How is that-
 
 [01:09:11] Barbara McBeath:  
 There he is. Though they were kind of transient, probably in life. Curious, wanted to know. You know,
@@ -849,14 +864,22 @@ I actually, my wife was downstairs doing laundry. She was putting some clothes i
 
 Things like that. We had things moving around, you know, places that we had left them. They weren't there anymore, and then they'd show up in the exact same spot a little bit later.
 
-I mean, just you know, your average. Well, I don't want to say average, but it is your average haunting.
+I mean, just you know, your average. Well, I don't want to say average, but it is your average haunting stuff.
 
 [01:10:04] Barbara McBeath:  
 It's kind of typical of haunting things.
 
-We've had.
+[01:10:07] Art Bell:  
+And how did you-
 
-I mean, I think every one of us have had experiences, you know, something coming home with us.
+[01:10:08] Barbara McBeath:  
+We've had, you know, I mean, I think every one of us have had experiences, you know,
+
+[01:10:12] Art Bell:  
+Oh.
+
+[01:10:12] Barbara McBeath:  
+Something coming home with us.
 
 [01:10:14] Art Bell:  
 You too, Barbara.
@@ -1618,7 +1641,10 @@ That's what I mean.
 Crashing, yeah, the crashing and the animal noise. No, I did not hear any of that. But yes, the footsteps and the banging I heard. And being again kind of skeptical and trying to rationalize everything, I figured it's a really old house. It's extremely cold. You know, maybe the wood is settling somehow. That's what I'm hearing.
 
 [02:05:10] Barbara McBeath:  
-I told him wood settling, a house settling doesn't bang. Yeah,
+I told him wood settling, a house settling doesn't bang.
+
+[02:05:15] Brendan Cook:  
+Yeah.
 
 [02:05:15] Art Bell:  
 No, I wouldn't think so either. In addition, in the beginning, although it wasn't banging, in the beginning I could have sworn I heard a heartbeat, but who knows? It sounded almost like a heartbeat. All right, look, we're going to go to the phones. That's it for tonight in terms of the number of EVPs that we're going to play. But I'm sure there are lots and lots of questions from the audience. We'll begin with John in Lima, Ohio. John, welcome.
@@ -1854,7 +1880,7 @@ Really?
 Yeah, my- when I was a kid, I'm 32 years old, and when I was a kid, my mom is full Polish, and she taught us myself and my two brothers and sister taught us how to sing these songs for Christmas time and just to kind of get our heritage type thing. And I had to do a double take when I turned the radio on and I heard that playing. And then when you played it again, it was totally clear to me that the number 14, the female that's singing, she's singing a Christmas song, and then the second one, the male singing the Polish national anthem.
 
 [02:19:41] Art Bell:  
-What?
+What? Both in-
 
 [02:19:41] Brendan Cook:  
 And that's actually- it's interesting that you just mentioned that because I'm looking at my email here, and I have an email from somebody saying the exact same thing. Clip 14 and 15 is part of a Polish Christmas song. It actually spells it out.
@@ -1862,8 +1888,8 @@ And that's actually- it's interesting that you just mentioned that because I'm l
 [02:19:55] Art Bell:  
 Wow! Timely, also.
 
-[02:20:01] Caller 6 (Dan):  
-Really?
+[02:20:00] Barbara McBeath:  
+Yeah, really.
 
 [02:20:02] Art Bell:  
 That's something. All right. Well, you know, we frequently had questions about other languages, and so there you are. It really does come occasionally in other languages, although the bulk of EVPs seem to come in English, just occasionally you get them in other languages, and that certainly was a case. Wow, that's fascinating. All right, New Orleans, Louisiana, Natalie, you're on the air.
@@ -1946,6 +1972,9 @@ Okay, well, listen, thank you for the call. We just don't have a lot of time lef
 [02:29:15] Brendan Cook:  
 It's fairly common.
 
+[02:29:17] Barbara McBeath:  
+Mm-hmm.
+
 [02:29:18] Art Bell:  
 Was it?
 
@@ -1973,8 +2002,8 @@ Roger, Roger, and Jenny and Barry.
 [02:30:09] Brendan Cook:  
 Yeah, everybody at least once.
 
-[02:30:11] Barbara McBeath:  
-Over the years.
+[02:30:10] Barbara McBeath:  
+All- everybody has, over the years.
 
 [02:30:13] Art Bell:  
 Okay, all right, right there in Utah, along with you all, Red. Hello, Red.

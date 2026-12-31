@@ -59,10 +59,7 @@ And you get to talk to a lot of cab drivers, don't you? Because every day I talk
 I like to see a lot of America.
 
 [00:05:11] Art Bell:  
-And you do.
-
-[00:05:13] Art Bell:  
-Yes, this is a very, very, very, very busy man, folks.
+And you do. Yes, this is a very, very, very, very busy man, folks.
 
 [00:05:19] Kraig Kitchin:  
 Well, you are too, obviously, with the 480 or so affiliates. I did not realize how well your audience has become attuned to the internet and the means of it as a communication vehicle. I listened to you on Friday night, had a weekend with my family, and came to work on Monday, and saw thousands of emails, literally letters of support, of offering to help me, help you, and every anecdote in the world that might bring you back to a full-time position. And then a lot of them that understood the gravity of your situation and does think that maybe it is time for you to be able to enjoy a little retirement and privacy in your own life.
@@ -1391,7 +1388,13 @@ And because this is a subject that some friends and I have kicked around for sev
 Okay,
 
 [01:40:32] Caller 6:  
-And I'd like to present a little speculation to you and let you hear your take on it.
+And I'd like to present a little speculation to you and let you-
+
+[01:40:38] Brad Steiger:  
+Please do.
+
+[01:40:39] Caller 6:  
+Hear your take on it.
 
 [01:40:39] Brad Steiger:  
 Please do.
@@ -1816,11 +1819,20 @@ Yeah, in Phoenix. And we went for a walk to the store, just you know, just a blo
 [02:03:51] Art Bell:  
 Sure.
 
-[02:03:51] Caller 9 (Tim):  
+[02:03:52] Brad Steiger:  
+Surely.
+
+[02:03:52] Caller 9 (Tim):  
 Okay. All right. That's buzzing. I get this buzzing whenever I call you. Anyways.
 
 [02:03:56] Art Bell:  
-Just relax. Take a good deep breath.
+Just relax. Take a
+
+[02:03:58] Caller 9 (Tim):  
+Okay.
+
+[02:03:58] Art Bell:  
+Good deep breath.
 
 [02:03:59] Caller 9 (Tim):  
 There we go.
@@ -1955,10 +1967,10 @@ But you know, you can-I could definitely feel a weight go down on the corner of 
 But could you see a depression?
 
 [02:11:37] Caller 10 (Glenn):  
-No, I didn't ever see a depression. I could just feel it because you know it'd be dark in the room and everything. But you'd just feel this go down, you know. And it was really strange. And it turns out that's the actual corner of the bed that my grandfather used to always sit down on when he was taking off his shoes before he went to bed at night. And this was the same bed, same room, everything. It was really creepy. Yeah.
+No, I didn't ever see a depression. I could just feel it because you know it'd be dark in the room and everything. But you'd just feel this go down, you know. And it was really strange. And it turns out that's the actual corner of the bed that my grandfather used to always sit down on when he was taking off his shoes before he went to bed at night. And this was the same bed, same room, everything. It was really creepy. But-
 
 [02:11:59] Brad Steiger:  
-Well, again, it's your sensitivity, and whatever this is, I remember early on when I was in high school and staying with a friend, and well, you can sleep in this bed, and I was I rolled in and just sat there, and all of a sudden I felt you know an ice cold body next to me, and I jumped up and said, What is this? I'm not sleeping here, and then I found out that the person's mother had died in that bed you know a year or so before, but again, I could feel the coldness, I could feel the body there.
+Yeah, well, again, it's your sensitivity, and whatever this is, I remember early on when I was in high school and staying with a friend, and well, you can sleep in this bed, and I was I rolled in and just sat there, and all of a sudden I felt you know an ice cold body next to me, and I jumped up and said, What is this? I'm not sleeping here, and then I found out that the person's mother had died in that bed you know a year or so before, but again, I could feel the coldness, I could feel the body there.
 
 [02:12:38] Caller 10 (Glenn):  
 Man, oh man, well I tell you, I'm gonna rush out and get your book. It sounds really interesting.
@@ -2435,7 +2447,13 @@ Yeah, I just wanted to share a quick story. This happened in Hollywood, Californ
 Sure.
 
 [02:50:45] Caller 17 (Steve):  
-So we're, it was like you know we were sleeping on two couches you know passed out anyway. Needless to say, I woke up and I opened my eyes. What actually woke me up was my drummer on the other side of the room was talking in his sleep and babbling. That's what initially awakened me. At the same time, I saw what appeared to be, and it was one of those like you know almost strange times when you're not quite awake, you know. And anyway, but I saw what appeared to be this totally flipped me out. But it looked like it was a woman floating in the room, and she looked. It was like a greenish haze, and she was dressed in like 1800s garb, and she was floating in the room, and she was staring at my drummer across the room. And then all of a sudden, and I almost sat up, but I was just kind of like blinking, you know, laying there blinking. And then all of a sudden, she seemed to became become aware of the fact that I was awake and seeing her, and she whirled around and looked at me and then promptly vanished. Yeah, and at that point I sat up and let you know said a couple words I probably can't say on the radio. Huh. But at the same time, so did my drummer across the room.
+So we're, it was like you know we were sleeping on two couches you know passed out anyway. Needless to say, I woke up and I opened my eyes. What actually woke me up was my drummer on the other side of the room was talking in his sleep and babbling. That's what initially awakened me. At the same time, I saw what appeared to be, and it was one of those like you know almost strange times when you're not quite awake, you know. And anyway, but I saw what appeared to be this totally flipped me out. But it looked like it was a woman floating in the room, and she looked. It was like a greenish haze, and she was dressed in like 1800s garb, and she was floating in the room, and she was staring at my drummer across the room. And then all of a sudden, and I almost sat up, but I was just kind of like blinking, you know, laying there blinking. And then all of a sudden, she seemed to became become aware of the fact that I was awake and seeing her, and she whirled around and looked at me and then promptly vanished. Yeah, and at that point I sat up and let you know said a couple words I probably can't say on the radio.
+
+[02:51:54] Art Bell:  
+Uh-huh.
+
+[02:51:55] Caller 17 (Steve):  
+But- and at the same time, so did my drummer across the room. And-
 
 [02:51:59] Brad Steiger:  
 What was your feeling? Was this positive or negative encounter?
@@ -2651,7 +2669,7 @@ Hello.
 Hi, my name is Robert. Hi, how's it going?
 
 [02:58:43] Art Bell:  
-Fine, Robert.
+Fine, Robert. Where-
 
 [02:58:44] Caller 19 (Robert):  
 I love your show. I just wanted to let you know that.
@@ -2672,7 +2690,19 @@ And what I was going to tell you is, when I was about 18, I grew up in El Paso, 
 Really?
 
 [02:58:59] Caller 19 (Robert):  
-Yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there, nothing I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he wanted to know if I wanted to go over to Juarez, Mexico, and go drink, and I said, "Yeah, sure, fine, fine." He goes, "Well, bring your girlfriend along," and I said, "Oh, I don't have a girlfriend." He goes, "Oh, you don't?" And I said, "No," and I said, "No, but I'd like one," or something. I said, "Can you hook me up?" Kind of like a joke.
+Yeah, just as a kind of like a summer job.
+
+[02:59:02] Art Bell:  
+Uh-huh.
+
+[02:59:02] Caller 19 (Robert):  
+Like weed eating and that kind of thing.
+
+[02:59:04] Art Bell:  
+Uh-huh.
+
+[02:59:05] Caller 19 (Robert):  
+So a lot of weird things happen there, on and off, just little things here and there, nothing I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he wanted to know if I wanted to go over to Juarez, Mexico, and go drink, and I said, "Yeah, sure, fine, fine." He goes, "Well, bring your girlfriend along," and I said, "Oh, I don't have a girlfriend." He goes, "Oh, you don't?" And I said, "No," and I said, "No, but I'd like one," or something. I said, "Can you hook me up?" Kind of like a joke.
 
 [02:59:33] Art Bell:  
 In Juarez? Are you kidding?
@@ -2750,7 +2780,13 @@ Thank you.
 And we, you know, we know it goes on, and we wish you the best, and you know, our thoughts and prayers are always with you.
 
 [03:02:57] Art Bell:  
-Thank you, Brad. The book is Shadow World. It's the new book, but not the last book, obviously. Oh no, man's working on another one right now.
+Thank you, Brad. The book is Shadow World. It's the new book, but not the last book, obviously.
+
+[03:03:03] Brad Steiger:  
+Oh no.
+
+[03:03:04] Art Bell:  
+Man's working on another one right now.
 
 [03:03:05] Brad Steiger:  
 Oh yeah.

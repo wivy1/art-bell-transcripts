@@ -280,7 +280,13 @@ Yes, yes, head to toe.
 I would, I'd enjoy watching that actually.
 
 [00:25:47] Caller 5 (Donna):  
-Well, that'd be nice. I'll let you know. But anyway, when you told that story, or you-you said not a story, but you said one night that you thought if the bees were dying, their little bee bodies would be laying with the little bee legs up in the air.
+Well, that'd be nice. I'll let you know. But anyway, when you told that story, or you-you said not a story, but you said one night that you thought if the bees were dying, their little bee bodies would be laying with the little bee legs
+
+[00:26:01] Art Bell:  
+That's right.
+
+[00:26:01] Caller 5 (Donna):  
+Up in the air.
 
 [00:26:02] Art Bell:  
 That's right.
@@ -568,7 +574,19 @@ Excuse me?
 The wheel and all, Ezekiel.
 
 [00:36:03] Caller 8 (Arnold):  
-Oh no, no, that's not in Ezekiel 33. I, you know, I'm not sure what chapter that's in. Somewhere else, but that is Ezekiel. You know, yes. But in Ezekiel 33, Ezekiel is appointed by God to be a watchman, and I think it says something to the effect that when, you know, that when he sees the sword coming, he's supposed to warn the people. You know, he's supposed to blow the horn. I think it says, or something like that, or the trumpet.
+Oh no, no, that's not in Ezekiel 33. I-
+
+[00:36:07] Art Bell:  
+Okay.
+
+[00:36:07] Caller 8 (Arnold):  
+You know, I'm not sure what chapter that's in.
+
+[00:36:10] Art Bell:  
+Somewhere in Ezekiel, anyway.
+
+[00:36:11] Caller 8 (Arnold):  
+But that is Ezekiel. You know, yes. But in Ezekiel 33, Ezekiel is appointed by God to be a watchman, and I think it says something to the effect that when, you know, that when he sees the sword coming, he's supposed to warn the people. You know, he's supposed to blow the horn. I think it says, or something like that, or the trumpet.
 
 [00:36:35] Art Bell:  
 Gabe's horn. Yeah.
@@ -1820,10 +1838,10 @@ I'm kind of when that happens, I just it's water off a duck to me now. It doesn'
 All right, Bill in Saint Paul, Minnesota, you're on with Todd Standing.
 
 [02:23:25] Caller 19 (Bill):  
-Hey guys, first-time caller. I just had a weird experience with a Bigfoot when I went to visit my sister in Altadena, California, in 2000. I was actually going to the Star Wars convention in Pasadena, but I stayed with her in Altadena. The first night we got there, I slept on the couch, and about two three in the morning, I kind of woke up. I was moving around. I was on the couch, and I made eye contact with what looked to be it had to have been ten foot tall, and it looked like a Native American kind of male, and I was looking at me. I was terrified, and I was trying to close my eyes so maybe it wouldn't see me or you know make some contact. And it stood there, I guess, for another 30 to 60 seconds. And you know, I was kind of opening my eyes, kind of squinting, trying to see it. And again, like I said, it looked like a Native American, about you know nine to ten feet tall.
+Hey guys, first-time caller. I just had a weird experience with a Bigfoot when I went to visit my sister in Altadena, California, in 2000. I was actually going to the Star Wars convention in Pasadena, but I stayed with her in Altadena. The first night we got there, I slept on the couch, and about two three in the morning, I kind of woke up. I was moving around. I was on the couch, and I made eye contact with what looked to be it had to have been ten foot tall, and it looked like a Native American kind of male, and I was looking at me. I was terrified, and I was trying to close my eyes so maybe it wouldn't see me or you know make some contact. And it stood there, I guess, for another 30 to 60 seconds. And you know, I was kind of opening my eyes, kind of squinting, trying to see it. And again, like I said, it looked like a Native American, about you know nine to ten feet tall. Yeah.
 
 [02:24:22] Art Bell:  
-Yeah, I'm not clear. You were inside or outside?
+Okay, I'm not clear. You were inside or outside?
 
 [02:24:25] Caller 19 (Bill):  
 I was inside, right? And you go up the hill, and I don't know if that's the San Gabriel Mountains or something. It's been a while now, or what? You know, just right at the foothill of the mountains there. I think the Marx Brothers used to own it or something. I checked it out, did some internet research like the next day, and said that there's people that had seen Yetis and stuff up there. But yes, so I woke up and I was making contact with this, and I was inside sleeping on the couch, and it was looking in like it was trying to check out. You know, we are new to the area, so maybe just trying to figure out, you know, what we're doing there. You know, new people in his area there, right? So he just wanted to see what was going on, so he came checked it out, and like I said, I was squinting and I was trying to see it, just terrified. And after about you know 60 seconds, it just walked away, you know. And I was up for the next four or five hours, terrified. You know, I was on the couch, I couldn't get off the couch until my brother woke up in the morning with me, and you know, I'm telling him the story. And my sister said, you know, she's seen lots of weird stuff there, and she has since moved from that house because there's so much kind of weird stuff going on around there. So just kind of that was my encounter. Like I said, it didn't look like a beast of any kind. It looked like a native that was like nine to ten feet tall.

@@ -521,9 +521,15 @@ Okay, but when you say nuclear airplanes, in my mind, I think a replacement for 
 Yeah.
 
 [00:59:50] Art Bell:  
-Something that sort. That's feasible. You're saying?
+Something of that sort.
 
-[00:59:52] Stanton Friedman:  
+[00:59:51] Stanton Friedman:  
+Yeah.
+
+[00:59:52] Art Bell:  
+That's feasible, you're saying?
+
+[00:59:53] Stanton Friedman:  
 Yes, yes.
 
 [00:59:54] Art Bell:  
@@ -965,12 +971,24 @@ Well, again, it would depend on the circumstances. You know, if it's an intentio
 That would be a serious message.
 
 [01:31:07] Stanton Friedman:  
-Yeah, that would be a serious message indeed. But the point is, what's different between the SETI people and us, ufology types, at least in my case anyway. I shouldn't speak for everybody, though. I'm on the board of MUFON, and I think it's doing a lot of good stuff. Is that they think of us as the crown of creation, the equivalent of everybody else out there? There's a wonderful woman physicist in Europe, Beatriz Gato-Rivera, who points out that it's much more likely that we're like the gorillas in the nature preserve in Africa who have no idea at all of what's going around outside their preserve. And so we're not equals with 100 years of technology. And remember, if the signal is coming from 500 years away, a light years away. That means that a lot of years. That means they're
+Yeah, that would be a serious message indeed. But the point is, what's different between the SETI people and us, ufology types, at least in my case anyway. I shouldn't speak for everybody, though. I'm on the board of MUFON, and I think it's doing a lot of good stuff. Is that they think of us as the crown of creation, the equivalent of everybody else out there? There's a wonderful woman physicist in Europe, Beatriz Gato-Rivera, who points out that it's much more likely that we're like the gorillas in the nature preserve in Africa who have no idea at all of what's going around outside their preserve. And so we're not equals with 100 years of technology. And remember, if the signal is coming from 500 years away, a light years away. That means that... a lot of years, that-
 
 [01:32:02] Art Bell:  
+I mean, they're-
+
+[01:32:02] Stanton Friedman:  
+It left there five-
+
+[01:32:03] Art Bell:  
 They're way ahead of us. Yes, no question.
 
 [01:32:04] Stanton Friedman:  
+Yeah.
+
+[01:32:05] Art Bell:  
+Mm-hmm.
+
+[01:32:05] Stanton Friedman:  
 So I think that the fact that you know it's like the cargo cults in New Guinea. They didn't know what was going on outside of them until they saw the airplanes in World War II. There's a one a big major difference when Seth and I each gave Seth Shostak, who debated on your program.
 
 [01:32:24] Art Bell:  
@@ -1201,10 +1219,19 @@ Oh yeah.
 and many people have sort of had them and read a little bit of them. After all these years, can you tell all the people out there that what they're reading these MJ-12 documents are the real McCoy?
 
 [01:47:59] Stanton Friedman:  
-Well, okay, I can tell you that the original MJ-12 documents-the briefing for President-elect Eisenhower, this Cutler-Twining memo that I mentioned, yes-and the Forrestal- Truman-Forrestal letter.
+Well, okay, I can tell you that the original MJ-12 documents-the briefing for President-elect Eisenhower, this Cutler-Twining memo that I mentioned-
 
-[01:48:19] Stanton Friedman:  
-Now there's a whole bunch of documents that came through Tim Cooper that I have shown. As a matter of fact, in the chapter of my book, I show that a whole bunch of these are fraudulent.
+[01:48:09] Art Bell:  
+Yes.
+
+[01:48:10] Stanton Friedman:  
+And the Forrestal- Truman-Forrestal letter announcing the formation of, you know, telling him to go ahead with MJ-12.
+
+[01:48:17] Art Bell:  
+You know them to be the real-
+
+[01:48:18] Stanton Friedman:  
+I say they're the real thing. Now there's a whole bunch of documents that came through Tim Cooper that I have shown. As a matter of fact, in the chapter of my book, I show that a whole bunch of these are fraudulent.
 
 [01:48:30] Art Bell:  
 Okay.
@@ -1654,10 +1681,10 @@ Ah, well, the bias right there. Okay.
 Yeah, and another few words later, "I needed to repeat the study, the sexual abuse study, really, with a population that I could be sure had recovered false memories. Alien abduction seemed to fit the bill." And then she goes on. If she's talking about corroboration, which is a big issue in false memories, and then she says, since it was certain that the event hadn't happened, and provided further support for the hypothesis that people who recovered memories were creating false memories of events they had merely imagined, and she goes on from there.
 
 [02:19:19] Art Bell:  
-Well, okay. So the whole basic premise of her study was that these things just flat didn't happen. And
+Well, okay. So the whole basic premise of her study was that these things just flat didn't happen. And so-
 
 [02:19:25] Stanton Friedman:  
-Yeah, there was no evidence aliens don't exist.
+Yeah, there was no evidence. Aliens don't exist.
 
 [02:19:28] Art Bell:  
 Yes.
@@ -1848,14 +1875,20 @@ That's a possibility, and I have suggested that you know stay the heck. Why were
 [02:30:26] Art Bell:  
 I don't know. They had the hardware. They had everything they needed, as you point out, including the people. Why? Why? Good question.
 
-[02:30:34] Stanton Friedman:  
-Got an answer? To save money, supposedly, but the money was already spent. You know,
+[02:30:35] Stanton Friedman:  
+It was-
+
+[02:30:35] Art Bell:  
+Got an answer?
+
+[02:30:36] Stanton Friedman:  
+To save money, supposedly, but the money was already spent. You know,
 
 [02:30:40] Art Bell:  
-You know.
+So-
 
-[02:30:40] Stanton Friedman:  
-Doesn't cost any more to have the ships out there than any place else.
+[02:30:41] Stanton Friedman:  
+You know, doesn't cost any more to have the ships out there than any place else.
 
 [02:30:43] Art Bell:  
 All right. So, what do you say to those people who say we were told stop?

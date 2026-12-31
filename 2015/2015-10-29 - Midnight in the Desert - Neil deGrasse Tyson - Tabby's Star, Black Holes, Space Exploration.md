@@ -846,10 +846,16 @@ Right.
 It's not a committee. It's not someone up on high. So the fact that it got noticed told me that maybe when you combine the fact of how well Cosmos did appearing on Fox, not on you know not in the science ghetto channels of the upper dial, but Fox on Sunday night where everybody's home already. When you look at the success of Cosmos and the fact that I had, I mean, every morning I wake up and I look, do I have how many Twitter followers? 4.6 million Twitter followers. A lot. Should I remind these people that I'm an astrophysicist so they can still pull out if they need to? And look at the success of- it's not just me. Look at the success of the Big Bang Theory television show. It's the number one show on television in any genre. It's pulling down $330,000 per 30-second commercial. This is and these are though they be caricatures, their banter is legitimate science unfolding right before our eyes, and look. And we said earlier in the broadcast, look at the success of The Martian and Interstellar and Gravity. And you have a biopic on an astrophysicist called Stephen Hawking, where the lead actor wins the Academy Award. A biopic on Alan Turing with marquee actor Benedict Cabbage Patch. What's the guy's name?
 
 [01:28:55] Art Bell:  
-Well, my point is, all of this should somehow translate, you know, into the American people demanding that their that people who represent them start looking again at science, at space, at things that we
+Well, my point is, all of this should somehow translate, you know, into the American people demanding that their that people who represent them start looking again at science, at space, at things that we-
 
 [01:29:11] Neil deGrasse Tyson:  
-That's a completely rational thought. And I'm thinking, maybe delusionally, that the demographic who knows that are people who are 35 and under. These are the people who grew up with the iPhone and smartphones, and they know what value technology is to them, and they don't want to live without it. And these are the people who didn't necessarily become scientists, but they took science in high school and maybe even in college, and they liked it, and they want more of it, and they want to consume it in one way or another. And they so that is the community, in fact, who grew up with Bill Nye, the Science Guy, in their classroom. And so it's a different approach to science than what an older generation had seen or experienced, and this demographic, however, is not yet old enough to run the country, right? They're just coming into the age of, you know, none of them are on boards yet, or but some of them actually are self-made entrepreneur billionaires, right? And they see that they're one of them, right? How old is Elon Musk? You know, how old could he possibly be, or the founder of Twitter, or Facebook, or of any of these other sort of moguls, really? They all come from that demographic, and they know it's technologically driven. So, however delusional I am, I'm thinking that as they move up in the ranks, oh, by the way, they also lead the country in support for social causes, in the sense that if you ask who is a fan, who is a do you object to same sex marriage? Okay, the objection fraction is like 10% or 15% for the 35 and under, and it's like 80% for 65 and over.
+That's a completely
+
+[01:29:12] Art Bell:  
+Yes.
+
+[01:29:12] Neil deGrasse Tyson:  
+Rational thought. And I'm thinking, maybe delusionally, that the demographic who knows that are people who are 35 and under. These are the people who grew up with the iPhone and smartphones, and they know what value technology is to them, and they don't want to live without it. And these are the people who didn't necessarily become scientists, but they took science in high school and maybe even in college, and they liked it, and they want more of it, and they want to consume it in one way or another. And they so that is the community, in fact, who grew up with Bill Nye, the Science Guy, in their classroom. And so it's a different approach to science than what an older generation had seen or experienced, and this demographic, however, is not yet old enough to run the country, right? They're just coming into the age of, you know, none of them are on boards yet, or but some of them actually are self-made entrepreneur billionaires, right? And they see that they're one of them, right? How old is Elon Musk? You know, how old could he possibly be, or the founder of Twitter, or Facebook, or of any of these other sort of moguls, really? They all come from that demographic, and they know it's technologically driven. So, however delusional I am, I'm thinking that as they move up in the ranks, oh, by the way, they also lead the country in support for social causes, in the sense that if you ask who is a fan, who is a do you object to same sex marriage? Okay, the objection fraction is like 10% or 15% for the 35 and under, and it's like 80% for 65 and over.
 
 [01:30:59] Art Bell:  
 Right, right.
@@ -1013,13 +1019,16 @@ Hello.
 Hello, Sean.
 
 [01:48:21] Caller 1 (Sean):  
-Here. Hey, how's it going?
+Hey, Art. Hey, Art, how's it going?
 
 [01:48:23] Art Bell:  
 Fine.
 
-[01:48:23] Caller 1 (Sean):  
-Hey, it's an honor to be talking to you, Dr. Tyson.
+[01:48:23] Neil deGrasse Tyson:  
+Hey, hey.
+
+[01:48:24] Caller 1 (Sean):  
+So it's an honor to be talking to you, Dr. Tyson.
 
 [01:48:27] Neil deGrasse Tyson:  
 Oh, thank you. No, don't even. I'm just here to share knowledge.
@@ -1165,11 +1174,8 @@ Hello. I'd like to know what the nature of the edge of the universe is if there 
 [01:59:55] Neil deGrasse Tyson:  
 Yeah, that's a great question. So there's a little bit of confusion about that. So let me just straighten that out right now. We have what we speak of as the edge of the universe, but it's not an actual edge any more than your horizon at sea is an edge. It's just a horizon. It's a visible horizon beyond which we cannot see. All right, and that's this you know when you look at it, that's where the cosmic microwave background emanates from, and we have no reason to think that the universe doesn't continue well beyond that horizon for the same reasons that the ocean continues beyond your horizon when you're on a ship at sea. And this analogy is very potent for this case. So the question is, how much bigger than our horizon must the universe be? And there are people who have estimated this based on some plausible arguments. And forgive me, but I forgot the number. But some, maybe factors of tens larger, or possibly infinite. But we know it's bigger than our horizon. And so, in that sense, there's no edge where you get to the edge and fall off. Especially if the universe, the actual universe, is infinite. But our visible edge, that's just there, like any horizon at sea that you'd have if you viewed it from a ship's masthead.
 
-[02:01:24] Art Bell:  
-Cool.
-
 [02:01:24] Caller 4 (Chelsea):  
-Thanks.
+Cool. Thanks.
 
 [02:01:25] Art Bell:  
 All right. Thank you, Chelsea, and take care. Let's go outside the country to Carl. Hi.
@@ -1193,7 +1199,7 @@ Yeah.
 Okay. Cool. Thanks for calling in from abroad. So we're stuck in a paradigm of mind where when an event happens, you can go point. Oh, it happened right there. All right. But we're less we in our minds. We don't think of events happening at a time. In a coordinate, right? So the Big Bang happened everywhere, 13.7, 13.8 billion years ago. So you, so I can point to it, but I'm pointing backwards on the timeline to show you when it happened, and the when is no less legitimate than where when I'm localizing things in space and time for you. So everything you see participated in that expansion and continues to do so. And if we drop one of the dimensions of this analogy to perhaps shine a little better light on it, and you've probably heard this example before, you think of an expanding balloon. So now all space is now the surface of a balloon. The surface is expanding. If you inflate the balloon, and you say, "Well, where is the center of this expansion? Where is it coming from?" It's not on the surface of the balloon anymore. It is back through time. So you have to look in the time dimension back when the balloon was smaller, and then you can point to that exact moment in space and in time when the universe began.
 
 [02:03:26] Art Bell:  
-Okay. Very quickly to the phones. You're on the air. Hi. Hello.
+Okay. Very quickly to the phones. You're on the air. Hi. Hello. Go a-
 
 [02:03:32] Caller 6:  
 Hello.
@@ -1532,7 +1538,22 @@ Right.
 But otherwise, no. If it's changing direction, it's definitely not a satellite, it's something else, and who knows what it is? And by the way, I'm perfectly content looking up and saying, "Gee, I don't know what that is," and then you know try to figure out a way to figure it out. And that's a healthy posture. It's very different to say, "I don't know what that is, therefore it's intelligent aliens visiting us from another planet." You know, if you don't know what it is, there is no therefore that follows that sentence.
 
 [02:20:36] Art Bell:  
-Well, Doctor, exactly. Right. Do you have another question, caller?
+Well, Doctor-
+
+[02:20:37] Caller 11 (Michael):  
+Exac-
+
+[02:20:37] Neil deGrasse Tyson:  
+I don't know what it is.
+
+[02:20:38] Art Bell:  
+Right.
+
+[02:20:38] Caller 11 (Michael):  
+Mm-hmm.
+
+[02:20:39] Art Bell:  
+Do you have another question, caller?
 
 [02:20:42] Caller 11 (Michael):  
 Yes. Could the human body act as a capacitor, absorbing electricity and then discharging it, just like the Dark Lord in Star Wars?

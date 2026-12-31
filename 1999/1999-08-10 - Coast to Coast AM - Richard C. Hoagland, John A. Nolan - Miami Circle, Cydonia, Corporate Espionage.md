@@ -770,7 +770,13 @@ Yeah,
 And the product that you were attempting to gather information about is no longer on the shelves. How does that make you feel?
 
 [00:48:04] Art Bell:  
-Well, you're probably really angry person at that point. Really angry person. Yeah,
+Well, you're probably really angry person at that point.
+
+[00:48:08] John A. Nolan:  
+I would think.
+
+[00:48:08] Art Bell:  
+Really an angry person, yeah.
 
 [00:48:10] John A. Nolan:  
 I would think.
@@ -1076,7 +1082,13 @@ Yes.
 And you can gain pretty clear insights into that. The issue, of course, is that sadly, that really dwarfs the amount of loss that American businesses suffer at the hands of the literally thousands of companies that exist in the United States only for the purpose of serving as covers for action or covers that is say front organizations, on behalf of the People's Liberation Army, which of course owns virtually every business in the People's Republic of China.
 
 [01:14:24] Art Bell:  
-Which, by the way, there is another place where I went. I went to China and went up into Canton and on up into China. And what's really it? This was a couple of years ago, and it scared the Jesus, I mean, God, it scared me. I went up into the so-called economic area first, Shenzhen, and I have never, in all my life, and I, of course, I wasn't around during the mobilization for World War II, the industrial mobilization we went through, but seeing the old clips of it reminded me of what was going on there then, and it scared me. I mean, there were thousands and thousands of just thousands of trucks and commerce and factories. We went past 40 miles of nothing but factories on both sides, under construction. And a good friend of mine, Bob Crane, just went back, and he said, everything that was being worked on then is finished now. So if you were scared then, you ought to see it now. They're going to be, as within the next decade, an industrial nightmare for us, aren't they?
+Which, by the way, there is another place where I went. I went to China.
+
+[01:14:29] John A. Nolan:  
+Aha.
+
+[01:14:29] Art Bell:  
+And went up into Canton and on up into China. And what's really- It- This was a couple of years ago, and it scared the Jesus, I mean, God, it scared me. I went up into the so-called economic area first, Shenzhen, and I have never, in all my life, and I, of course, I wasn't around during the mobilization for World War II, the industrial mobilization we went through, but seeing the old clips of it reminded me of what was going on there then, and it scared me. I mean, there were thousands and thousands of just thousands of trucks and commerce and factories. We went past 40 miles of nothing but factories on both sides, under construction. And a good friend of mine, Bob Crane, just went back, and he said, everything that was being worked on then is finished now. So if you were scared then, you ought to see it now. They're going to be, as within the next decade, an industrial nightmare for us, aren't they?
 
 [01:15:37] John A. Nolan:  
 Yes, and that's absolutely true. If there's anything that the Chinese have done extraordinarily well, it's been to divert, copy, obtain, encourage, or otherwise transfer American and other Western technologies for the express purpose of building their economic infrastructure to guarantee that they will be able to achieve that regional and then later worldly hegemony that the Chinese have always been after. If they look at a long-range plan, they're not looking at it like an American corporate executive who is concerned with quarterly earnings and reports. What they're interested in is what will be on the horizon 10 years, 20 years, 50 years from now, 100 years from now. They can understand the long view. We don't have the art of the long view. No pun intended, but we just don't have that in American society today, and so we tend not to be able to recognize it. But taking those snapshots as you've just provided us is an excellent way of understanding that the Chinese have used our openness, if you will, and our desires to sell our products in other parts of the world to include selling the plants that make those products.
@@ -1232,7 +1244,13 @@ Everything that's coming. Everything that's coming up from below.
 Sure, because that's where their real threats are. I mean, they're watching the other guys all the time, of course, but they're also looking for new technologies that are going to change the face of their business. And arguably, Apple changed the face of American business with the introduction of the personal computer. Not that they have primacy now, but they certainly had a major impact. And could IBM have done some other things if IBM had paid a little bit more attention to Bill Gates? We wouldn't know who Bill Gates was. As an example.
 
 [01:31:28] Art Bell:  
-When you get down though to the nitty gritty of how this is actually done, yeah, then you're really talking about all the same things that you're talking about with regard to the old Soviet Union or whatever current level of military intelligence gathering we're doing. In other words,
+When you get down though to the nitty gritty of how this is actually done,
+
+[01:31:37] John A. Nolan:  
+Done.
+
+[01:31:38] Art Bell:  
+Yeah, then you're really talking about all the same things that you're talking about with regard to the old Soviet Union or whatever current level of military intelligence gathering we're doing. In other words,
 
 [01:31:52] John A. Nolan:  
 Certainly you're finding people who know what's going on, and then finding the ways in which you can cause them to tell you what it is that you need to have them give you. If a company would say, "Go out and get me everything and about this particular issue, and I don't care how you get it," then the chances are that you're going to step over certainly some ethical boundaries as well as some legal boundaries. We operate, as I said earlier, we're not interested in going to jail for any company,
@@ -1637,7 +1655,13 @@ From the movie The Conversation. So it's not a new treatment, but rather an olde
 Well, wasn't there an incident in which back during the kidnappings in Iran and so forth and so on, where some Russians were kidnapped, and I seem to recall the Russian intelligence services sent a whole bunch of body parts back to family members, to the kidnappers, and
 
 [02:09:48] John A. Nolan:  
-Indeed, and that was always a very profound lesson to get seven of your brother's fingers to somebody who was doing that. Yeah, the Russians were not going to play the games. The Israelis don't play the game very much. I mean, they play by their own rules. And you know, we might say, "Please let our people go. Please let our people go. We're going to file a diplomatic protest. We're going to send you a diplomatic note." Well, you know, that really doesn't bother a whole lot of people. What bothers them is if somebody takes directed actions against them, such as
+Indeed, and that was always a very profound lesson to get seven of your brother's fingers
+
+[02:09:55] Art Bell:  
+Mm-hmm.
+
+[02:09:56] John A. Nolan:  
+To somebody who was doing that. Yeah, the Russians were not going to play the games. The Israelis don't play the game very much. I mean, they play by their own rules. And you know, we might say, "Please let our people go. Please let our people go. We're going to file a diplomatic protest. We're going to send you a diplomatic note." Well, you know, that really doesn't bother a whole lot of people. What bothers them is if somebody takes directed actions against them, such as
 
 [02:10:26] Art Bell:  
 That's right.

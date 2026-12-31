@@ -510,10 +510,10 @@ That would be fun.
 All right, `unknowncountry.com` is Whitley's website. He told you how to find what you need to find regarding what we talked about tonight. Whitley, thank you.
 
 [00:42:18] Whitley Strieber:  
-When I search. Yeah. Good night.
+Buenas noches.
 
-[00:42:21] Art Bell:  
-We'll be back in a moment. When we do come back, be warned. We're going to be talking about magic, witchcraft. Coming next, Evelyn Paglini.
+[00:42:19] Art Bell:  
+Yeah. Good night. We'll be back in a moment. When we do come back, be warned. We're going to be talking about magic, witchcraft. Coming next, Evelyn Paglini.
 
 [00:43:02] Ross Mitchell (recording):  
 Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1329,7 +1329,7 @@ How was all of this knowledge? Even the specific knowledge about, for example, h
 I think it was through trial and error.
 
 [01:37:40] Art Bell:  
-In other words, just
+Mm-hmm. In other words, just look at-
 
 [01:37:45] Evelyn Paglini:  
 There are basic, again, basic natural instincts that people are going to want to follow, and as they developed the knowledge of nature and the elements, they started using that in order to get their desires. That's what magic is: the manipulation of energy forces, vibrations, in order to achieve your desired results.
@@ -1365,7 +1365,7 @@ Right.
 But it's the other percentage you got to worry about. The other 40%. And with a practitioner like me, that's what you got to worry about.
 
 [01:39:42] Art Bell:  
-There's no question about that. In other words, I could think you're phony as a two-dollar.
+There's no question about that. In other words, I could think you're phony as a two-dollar, three-dollar-
 
 [01:39:47] Evelyn Paglini:  
 Yeah, well, so did Yuri.
@@ -1763,7 +1763,16 @@ And I would suggest you go up there and look at it because it will not only rein
 If it became known that you were practicing the craft within the police department. What do you think would happen to you?
 
 [01:59:19] Caller 1:  
-Oh no, I live. I live in the Midwest. We're Bible Belt here. That would be it.
+Oh no, I live. I live in the Midwest. We're Bible Belt here. I-
+
+[01:59:23] Art Bell:  
+Uh-huh.
+
+[01:59:23] Caller 1:  
+That would be it.
+
+[01:59:24] Art Bell:  
+Uh-huh.
 
 [01:59:24] Caller 1:  
 I mean, people here are. Well, I don't want to say everybody, but a lot of people here are behind the times. And I hope you don't get a deluge of people calling because you know I don't mean to insult anybody whatsoever, but you know they're not as progressive here as other places.
@@ -2551,7 +2560,10 @@ Okay. It involved two metallic Band-Aid boxes. One was small and one big. Both w
 You're saying it's not the old shell game you were playing. You're saying the band aid really moved.
 
 [02:38:21] Caller 9 (Patrick):  
-It really moved, yeah. Teleportation, yeah.
+It really moved, yeah. And-
+
+[02:38:23] Evelyn Paglini:  
+Teleportation, yeah.
 
 [02:38:25] Art Bell:  
 All right, well, so Evelyn, there's a good question: magic, or what we think of as stage magic, and then magic, magic-is that kind of magic possible? The kind he just talked about, where there really is something that happens.

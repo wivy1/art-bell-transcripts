@@ -155,10 +155,16 @@ Hello, Art.
 Hi, Daniel.
 
 [00:35:04] Caller 5 (Daniel):  
-The ETs left us a book that predicts the future. It's called the Bible. A book of Daniel chapter 14 talks about the robbers. In the Hebrew, the word sounds like pirates, which is skull and bones. Talks about a vision, which is PNAC, the people for a new American century. In verse 18, it says that the war is going to escalate. Now, the Bush will stay in office a little longer. Nah, that's what it says in verse 18.
+The ETs left us a book that predicts the future. It's called the Bible. A book of Daniel chapter 14 talks about the robbers. In the Hebrew, the word sounds like pirates, which is skull and bones. Talks about a vision, which is PNAC, the people for a new American century. In verse 18, it says that the war is going to escalate. Now, the Bush will stay in office a little longer.
+
+[00:35:30] Art Bell:  
+Nah.
+
+[00:35:31] Caller 5 (Daniel):  
+That's what it says in verse 18.
 
 [00:35:32] Art Bell:  
-Look at anything. He's, you know, if it was possible, I think that America would have him go out early, and Obama.
+Nah, look, if anything, he's, you know, if it was possible, I think that America would have him go out early and Obama in as soon as possible.
 
 [00:35:39] Caller 5 (Daniel):  
 And then it says he'll retreat to the Crawford compound, which is called the fort of his own land. Says he'll stumble and fall, and then we'll go into hiding. Then a raiser of taxes, Barack Obama, will take over the White House, but he'll have a very short presidency before he's replaced by the antichrist, Bill Clinton. Daniel chapter 11.
@@ -809,10 +815,10 @@ And then it was mothballed as the Soviet Union broke up. But it just goes to sho
 Okay, let me come back for a moment to the sun. Again, we've had this period of absolute inactivity. 200 days with no sunspots is absolutely astounding.
 
 [01:46:31] Michio Kaku:  
-It's amazing.
+Well, it is rather unusual.
 
 [01:46:32] Art Bell:  
-And yet there have been some incredible solar winds that have come from elsewhere, not from our sun. They've come from elsewhere, and I guess when our sun is so quiet, we notice these other external events more easily. You once talked about the possibility of a sun or some other disturbance that could occur, creating essentially the death of everything in its path. Yes.
+It's amazing. And yet there have been some incredible solar winds that have come from elsewhere, not from our sun. They've come from elsewhere, and I guess when our sun is so quiet, we notice these other external events more easily. You once talked about the possibility of a sun or some other disturbance that could occur, creating essentially the death of everything in its path. Yes.
 
 [01:47:00] Michio Kaku:  
 Well, if the sun were to ever quote lose its temper unquote, we would be in big trouble.
@@ -1157,13 +1163,22 @@ And the center of Angels and Demons is the Large Hadron Collider in Geneva, Swit
 The Vatican
 
 [02:14:15] Michio Kaku:  
-To use the Large Hadron Collider to create antimatter is possible, but it is a very inefficient way to blow up the Vatican, as many physicists have pointed out to Dan Brown. Dynamite and a simple hydrogen bomb would do the trick.
+To use the Large Hadron Collider to create antimatter is possible, but it is a very inefficient way to blow up the Vatican.
+
+[02:14:23] Art Bell:  
+Um.
+
+[02:14:23] Michio Kaku:  
+As many physicists have pointed out to Dan Brown. Dynamite and a simple hydrogen bomb would do the trick.
+
+[02:14:30] Art Bell:  
+Um, well, I'm sure it would.
 
 [02:14:31] Michio Kaku:  
 You don't need the Large Hadron Collider.
 
 [02:14:32] Art Bell:  
-The Vatican is rather small, actually.
+And the Vatican's rather small, actually.
 
 [02:14:34] Michio Kaku:  
 Yeah, the amount of antimatter created by the Large Hadron Collider is extremely tiny. Again, you couldn't light a light bulb with the antimatter coming out of the Large Hadron Collider. It's a very thin beam of antimatter that'll be produced.
@@ -1253,12 +1268,18 @@ And my question is regarding the Neanderthals and the mammoths we spoke about ea
 Well, it's inevitable that many creatures that we grow up with as children, we are not going to be able to hand down those memories to our children, because they will go extinct, and they will only be found in zoos. And you can even count the population of many of the animals that we draw in our picture books as children, and we realize that our children will probably find that many of them are extinct. So some people have already claimed that perhaps we should preserve their DNA. And as you point out, when the breeding population gets low enough, they begin to inbreed, and in which case, recessive genes begin to come out. Inbreeding does bring out certain defects. For example, if you look at the Habsburg family of Austria, that governed much of Central Europe for about 400 years, you see defects in the mouth structure of the king, which was handed down from generation to generation. Was so bad that he could barely chew. He was deformed as a consequence of all the inbreeding within the Habsburg royal family of Austria.
 
 [02:20:53] Art Bell:  
-Or another example closer to home, perhaps for this caller, would be the Chinese fellow with a brain smaller than that of a lobotomized cockroach, who I believe tried to get a hug from a panda. There.
+Or another example closer to home, perhaps for this caller, would be the Chinese fellow with a brain smaller than that of a lobotomized cockroach, who I believe tried to get a hug from a panda there.
 
 [02:21:10] Michio Kaku:  
-Oh, that's right! Some idiot tried to bond with panda. These are wild animals, right? And they're territorial. Yeah,
+Oh, that's right! Some idiot tried to bond with a panda. These are wild animals, right? And they're territorial.
 
 [02:21:19] Art Bell:  
+Yeah.
+
+[02:21:19] Michio Kaku:  
+And-
+
+[02:21:20] Art Bell:  
 Really bit him. Okay, well, we really appreciate your call, all the way from China. Thank you very much. Let's go. Oh, I don't know. Let's go to Oregon and Neil. Good morning.
 
 [02:21:32] Caller 11 (Neil):  
@@ -1331,7 +1352,7 @@ I see.
 I wonder what she's thinking when she does that. Uh huh. Thinking that I'm enjoying my own image, or is she thinking I've found another one like myself? And I don't know. Interesting, anyway. I don't know when we attain that magic consciousness. I don't know if that if what I'm seeing when she does that is a reflection of that, or not. And I guess maybe we'll never know. Brooklyn brings Jan. Hi, you're on with Dr. Kaku.
 
 [02:31:57] Caller 13 (Jan):  
-Howdy! Thanks so much for making Coast to Coast so great. Thank you so much. My question is this: Have you ever checked the DNA of like a parrot? Like parrots can talk, and like but caterpillars turn into butterflies, and they even well. This you probably didn't do this, but reptilians supposed to become humans, vice versa. Have you ever done? Have different experiments done with the DNA of these things?
+Howdy! Thanks so much, Art, for making Coast to Coast so great. Thank you so much. My question is this: Have you ever checked the DNA of like a parrot? Like parrots can talk, and like but caterpillars turn into butterflies, and they even well. This you probably didn't do this, but reptilians supposed to become humans, vice versa. Have you ever done? Have different experiments done with the DNA of these things?
 
 [02:32:29] Michio Kaku:  
 Ah, yeah. In fact, most living organisms are being tested right now for their DNA, because each animal has a very unique way in which expressing themselves. Birds, for example, some species of birds live much longer than they should by rights. Some birds live to be older than humans, and we're beginning to understand that by looking at the genome of these birds. They have repair mechanisms for DNA damage that are quite interesting, really, and much more efficient than human repair mechanisms, and that's why some birds regularly outlive humans, including parrots. As I understand, people sometimes have a household parrot that outlives the whole family, and we now understand more or less why, because they have repair mechanisms. So aging, for example, is one thing that we study with animals, and different animals have different lifespans. And by analyzing their DNA, we're getting a better understanding of that. For example, crocodiles have no known finite lifespan. No one has ever seen a crocodile die of old age. Textbooks say that they only live to be 70 years of age. That's because the zookeeper died at age 70, and they just apparently live forever. They never age. They simply get bigger, and you don't see gigantic alligators in the wild, because of course accidents and they don't get enough food. But in a zoo, alligators and crocodiles don't die; they never age.

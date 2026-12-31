@@ -1409,10 +1409,10 @@ And the light was so incredibly bright that I could not see them.
 Wow! So in other words, you had a physical sense of all this, but no sight sense of it.
 
 [01:18:10] Pamela Reynolds (recording):  
-Well, not of my own body.
+Well, not of my own body, but I did see others.
 
 [01:18:11] Art Bell (recording):  
-Of your own body, others. I've got you. Okay.
+Of your own body. Oh, that's right. I've got you. Okay.
 
 [01:18:14] Pamela Reynolds (recording):  
 I was able to see others, but not myself.
@@ -1526,13 +1526,25 @@ Yeah, dead.
 Yes.
 
 [01:22:22] Art Bell (recording):  
-I mean, you knew you were dead. You were conscious of your situation. Now we talk a lot about
+I mean, you knew you were dead.
+
+[01:22:24] Pamela Reynolds (recording):  
+Yes, I did.
+
+[01:22:24] Art Bell (recording):  
+You were conscious of your situation. Now we talk a lot about-
 
 [01:22:27] Pamela Reynolds (recording):  
-And could have cared less.
+Absolutely. And could have cared less.
 
 [01:22:29] Art Bell (recording):  
-We talk a lot. Oh, really? We talk a lot about ghosts and stuff on this program, and a lot of people speculate that some people, you know, who die instantly might not know right away that they're even dead.
+We talk a lot. Oh, really? We talk a lot about ghosts and stuff on this program,
+
+[01:22:34] Pamela Reynolds (recording):  
+Right.
+
+[01:22:34] Art Bell (recording):  
+And a lot of people speculate that some people, you know, who die instantly might not know right away that they're even dead.
 
 [01:22:42] Pamela Reynolds (recording):  
 You know, I can see how that happens, but in my case, remember, I did have a clear understanding that I would have no heartbeat.

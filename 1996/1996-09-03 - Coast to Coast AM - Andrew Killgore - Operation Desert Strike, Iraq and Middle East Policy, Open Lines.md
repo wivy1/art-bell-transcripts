@@ -14,7 +14,7 @@ Thank you very much, Art.
 It's very nice of you to be willing to get up in the middle of the night like this. I've got a lot of questions about what has happened, but you're an old Middle East hand, so before I begin asking, just generally, what is your take on this?
 
 [00:08:19] Andrew Killgore:  
-Well, I think ought that the president, President Clinton, felt he had to act, had to had to do something.
+Well, I think, Art, that the president, President Clinton, felt he had to act, had to had to do something.
 
 [00:08:28] Art Bell:  
 Political.
@@ -3080,7 +3080,7 @@ And and Clyde.
 Clyde did it, and he's even there. There's there was a gal. Who was the gal?
 
 [03:15:03] Caller 36:  
-Oh, I forgot her name. She just trafficked.
+Oh, I forgot her name. She does traffic.
 
 [03:15:05] Art Bell:  
 So there you are. There's a whole group of people involved.

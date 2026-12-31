@@ -170,10 +170,10 @@ Now we're hopeful that there's no further damage and that this vasospasm will be
 All right. Well, there are many saying prayers. I believe because there sure are, you know, and I there's substantial reason to believe that the power of prayer really, really does work.
 
 [00:10:13] Whitley Strieber:  
-Well, Art, I could not agree with you more, and neither could Anne. Anne is a, you know, she's a she's what I would describe as a very profound Christian. She's extremely private about her religious beliefs, and I'm not going to talk about it because much because she says our website is for everybody, but she understands things that most of us don't about the whole thing and about miracles and what they all are and about prayer. And I know from my wife and from her brilliant explanations to me that why prayer works. And so yes, I know prayer works, and I want to. I know
+Well, Art, I could not agree with you more, and neither could Anne. Anne is a, you know, she's a she's what I would describe as a very profound Christian. She's extremely private about her religious beliefs, and I'm not going to talk about it because much because she says our website is for everybody, but she understands things that most of us don't about the whole thing and about miracles and what they all are and about prayer. And I know from my wife and from her brilliant explanations to me that why prayer works. And so yes, I know prayer works, and I want to-
 
 [00:10:55] Art Bell:  
-I know it works, Whitley, but I don't know why it works. If you know why, I'd like to know.
+I know, I know it works, Whitley, but I don't know why it works. If you know why, I'd like to know.
 
 [00:11:00] Whitley Strieber:  
 Well, when Anne comes back to us, we'd get her on the show, and she'll tell us.
@@ -239,10 +239,10 @@ That's what I think. I think it is.
 Yeah. Well, then it's not entirely random. There are forces, including our own brains, or God, as petitioned by our brains, who can change the outcome of things. I don't know. I'm still trying to figure it all out. I guess that's the great mystery. We're supposed to keep listen. Originally, a week ago, before the tragedy hit, you were to do to come on here and talk a little bit about something pretty strange. And it's what weird animal? Do you have a chance a second to talk about this thing?
 
 [00:19:46] Whitley Strieber:  
-I'd love to talk about it. I would love nothing better because it's you know to step away from the hospital for a moment. Right now, my wife is in superbly skilful hands, and there's nothing as the doctors have said to me and to Andrew. Guys, you feel like you need to be in control. You don't. You wouldn't want to fly the plane if you were a passenger. You wouldn't want to get in the pilot's seat, would you?
+I'd love to talk about it. I would love nothing better because it's you know to step away from the hospital for a moment. Right now, my wife is in superbly skilful hands, and there's nothing as the doctors have said to me and to Andrew. Guys, you feel like you need to be in control. You don't. You wouldn't want to fly the plane if you were a passenger. You wouldn't want to take the- get in the pilot's seat, would you?
 
 [00:20:13] Art Bell:  
-Well, you've probably been on what the hospital virtually for a week or something.
+Well, you've probably been, what, at the hospital virtually for a week or something?
 
 [00:20:18] Whitley Strieber:  
 Oh yeah, we're at the hospital most of the time, and we're but we you know we're right at the other end of the phone. We're 10 minutes away from the hospital, and yes, I would like to very much talk about some of those the fascinating stuff that's going on. The stuff we had back in May, a rancher in South Texas shot a strange animal, and it's unfortunate. I mean,
@@ -388,19 +388,37 @@ Wasn't that a side effect of cloning rumored? I remember that.
 Well, there, yeah, exactly. It has the look of a disease that's of a genetic disease, and that's why I think that this is a designer animal, and I think somebody, you know, this is a funny world we live in. I don't think there's any law against doing what this is, but I think there should be. And
 
 [00:33:59] Art Bell:  
-Would have been next words out of my mouth. Should be just turn loose a new animal on the world that's not equipped to handle the world.
+Would have been next words out of my mouth. Should be.
+
+[00:34:02] Whitley Strieber:  
+Yeah.
+
+[00:34:02] Art Bell:  
+Just turn loose a new, a bree- a new animal on the world-
+
+[00:34:08] Whitley Strieber:  
+Turn loose-
+
+[00:34:08] Art Bell:  
+that's not, not equipped to handle the world.
 
 [00:34:11] Whitley Strieber:  
 Right, and turn loose just to let them suffer and die. It's horrible.
 
 [00:34:15] Art Bell:  
-Well, okay, that's one very strong position.
+Well, okay, that's one very strong-
 
 [00:34:16] Whitley Strieber:  
-They have big teeth. They're supposed to be scary.
+They have big teeth. They're supposed to be scary. It's-
 
 [00:34:18] Art Bell:  
-Yeah, disgusting. Okay, that's one very strong possibility. A mutation, I suppose, might be another. But you wouldn't think three of them. Are there any other possibilities?
+Yeah.
+
+[00:34:19] Whitley Strieber:  
+Disgusting.
+
+[00:34:19] Art Bell:  
+Okay, that's one very strong possibility. A mutation, I suppose, might be another. But you wouldn't think three of them. Are there any other possibilities?
 
 [00:34:30] Whitley Strieber:  
 None that I could understand, and I mean, God knows if it has something to do with parallel universes or aliens or something like that. I have no idea. I'm, I would just that's out of my bailiwick in a sense. But the possibilities I can conceive of it are: this is in fact an animal that exists somewhere in the world that's somehow gotten into South Texas, and we'll find out what it is eventually. Or it is a designer animal, which is what I think that somebody should be punished for having created. Or it is a mutation that is not a viable mutation that is going to die out very quickly.
@@ -1340,7 +1358,7 @@ To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The fi
 It is. Good morning, the Hurtaks, J. J. Doctor J. J. Hurtak and his wife Desiree are my guests, and they'll be right back to answer your questions in a moment. Once again, the Hurtaks. Is there anything critical to the both of you that we should have touched on so far in the show and have not?
 
 [02:34:32] J. J. Hurtak:  
-I feel the studies on Mars are sister planet. They're very important. If we find one microbe that is good enough to trigger reappraisal of where we are in the universe, we've changed a whole new page. The second genesis of knowing where we are in the cosmic scheme of things is at our front door, and I feel the studies on Mars are going to be very, very important, along with the archaeological work that's being done to show that there's more to our past, as well as the future science that's going to show us there's a bridge to our future. We're at the stage of making a reappraisal, both past, present, and future.
+I feel the studies on Mars, our sister planet, they're very important. If we find one microbe that is good enough to trigger reappraisal of where we are in the universe, we've changed a whole new page. The second genesis of knowing where we are in the cosmic scheme of things is at our front door, and I feel the studies on Mars are going to be very, very important, along with the archaeological work that's being done to show that there's more to our past, as well as the future science that's going to show us there's a bridge to our future. We're at the stage of making a reappraisal, both past, present, and future.
 
 [02:35:16] Art Bell:  
 Good enough. All right. On my international line, you're on the air with the Hurtaks. Hello. Where are you calling from, please?
@@ -1361,28 +1379,28 @@ It's a very good question. Elizabeth Targ, who was very close to us, of course, 
 But what was interesting was that he received the grant to heal remotely a particular type of brain cancer, and that was exactly the cancer that he ended up dying from, even before or just at the very beginning of getting this grant. So it was a very interesting scenario. I'm glad that Daryl brought that up. It seems that we are operating on several levels of reality. I mean, we have the physical body that we're really familiar with, but there's other energy layers, other energy shells that are part of us, and I think, at least for the most part, we are being bombarded by a lot of different chemicals, a lot of different pollutants, a lot of even solar radiations that we're not even aware of. That I think is really conflicting with our harmonious system.
 
 [02:37:04] J. J. Hurtak:  
-Now, to look at this constructively, my colleagues and I working on what we call a medicine of light, and we found out that the human DNA does receive signals throughout the human system through levels of certain music orientation. Some would call this spiritual music; others would call this the higher music of the spheres, as it was referred to by the ancients. But definitely, there's a correlation between music healing and recharging, re-drafting the human system.
+Now, to look at this constructively, my colleagues and I working on what we call a medicine of light, and we found out that the human DNA does receive signals throughout the human system through levels of certain music orientation. Some would call this spiritual music; others would call this the higher music of the spheres, as it was referred to by the ancients. But definitely, there's a correlation between music healing and recharging, readapting the human system.
+
+[02:37:33] Art Bell:  
+All right.
 
 [02:37:33] Desiree Hurtak:  
-All right. The DNA is like a waveform. People are starting to realize that it's like a vibration, a wave, harmonic, and so it's very easy to pick up and to tune and to change. And I think people just need to work with this more, and they'll be able to see some profound healing.
+In fact, the DNA is like a waveform. People are starting to realize that it's like a vibration, a wave, harmonic, and so it's very easy to pick up and to tune and to change. And I think people just need to work with this more, and they'll be able to see some profound healing.
 
 [02:37:47] J. J. Hurtak:  
 So, if you go to the Journal of Alternative and Complementary Medicine for February of 2004, which is a leading journal, you will see there's an article that goes into the medicine of light, goes into the research that's being done by our medical colleagues, and we do have programs available for those interested seriously in where medicine, music, and vibrational research comes together.
 
 [02:38:07] Art Bell:  
-Okay, Darren.
+Okay, caller.
 
 [02:38:08] Caller 3 (Darren Curtis):  
-Yeah, I've been working with Susan Alexjander and musical DNA, and also exploring the work of Gariaev and his colleagues, of how our DNA operates as a
+Yeah, my music's been with- working with Susan Alexjander and musical DNA, and also exploring the work of Gariaev and his colleagues, of how our DNA operates as a quantum oscillator.
 
 [02:38:18] J. J. Hurtak:  
-That's right. We published their work in one of our journals called the Journal of Future History.
-
-[02:38:21] Caller 3 (Darren Curtis):  
-Thank you.
+That's right. We published their work in one of our journals called the Journal of Future History. Thank you.
 
 [02:38:22] Art Bell:  
-All right. Thank you very much. First-time caller line. You're on the air with the Hurtaks. Hi.
+Mm-hmm. All right. Thank you very much. First-time caller line. You're on the air with the Hurtaks. Hi.
 
 [02:38:27] Caller 4 (John):  
 Hi. This is John from calling from Pine Bush. I've worked with Jim and Desi on some environmental projects.
@@ -1472,7 +1490,13 @@ Oh, okay.
 Go ahead.
 
 [02:46:34] Caller 6:  
-Well, go ahead. Okay, wanted to explain several different things having to do with the not only the prophecies and how the Mayan visual over Mexico City all plays a part in what is being said. When you take a look at the July 11th, 1991 sighting over Mexico City with the eclipse and so on, and then you consider what is considered very most important crop drawing or crop glyph, whatever you want to call it, in Barbury Castle, July 17th, six days later in the UK, six days later on 1991. Then you'll also find it on July 23rd, six days later again. There was another crop glyph, and once again six days later, it was to signal how to handle the 666. July 17th, 1991, was the instructions on how to handle it.
+Well, d-
+
+[02:46:35] Art Bell:  
+Go- go ahead.
+
+[02:46:36] Caller 6:  
+Okay, wanted to explain several different things having to do with the not only the prophecies and how the Mayan visual over Mexico City all plays a part in what is being said. When you take a look at the July 11th, 1991 sighting over Mexico City with the eclipse and so on, and then you consider what is considered very most important crop drawing or crop glyph, whatever you want to call it, in Barbury Castle, July 17th, six days later in the UK, six days later on 1991. Then you'll also find it on July 23rd, six days later again. There was another crop glyph, and once again six days later, it was to signal how to handle the 666. July 17th, 1991, was the instructions on how to handle it.
 
 [02:47:46] Art Bell:  
 Are you aware of this?

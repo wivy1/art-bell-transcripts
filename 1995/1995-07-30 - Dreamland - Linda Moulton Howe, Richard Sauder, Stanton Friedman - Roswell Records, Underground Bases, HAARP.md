@@ -48,13 +48,19 @@ That's right.
 No record of it whatsoever. That to me is one of the bigger questions of where did the - we'll call it the inner sanctum, the secret government. Where did it begin to form, and how did it assume this kind of authority even that far back, to the point of destroying records, just almost at its own command without any record whatsoever?
 
 [00:07:21] Stanton Friedman (recording):  
-Well, remember that we're dealing with immediate post-Manhattan Project times. The government had already long since established, especially in New Mexico, procedures for dealing with highly classified matters, and that, you know, we're lucky that there's even reference to records of some sort on the Manhattan Project. Dr. Vannevar Bush, also involved in Majestic Twelve and other bazillion other things, noted in his oral history that that project, which in today's dollars would have cost about $20 billion, that during the life of that project there were weekly meetings between or of him, General Leslie Groves, Dr. Conant, and Secretary of War Stimson. There were no secretary, no agenda, no minutes. There weren't any records, and they ran that huge project that way. So, right, meaning
+Well, remember that we're dealing with immediate post-Manhattan Project times. The government had already long since established, especially in New Mexico, procedures for dealing with highly classified matters, and that, you know, we're lucky that there's even reference to records of some sort on the Manhattan Project. Dr. Vannevar Bush, also involved in Majestic Twelve and other bazillion other things, noted in his oral history that that project, which in today's dollars would have cost about $20 billion, that during the life of that project there were weekly meetings between or of him, General Leslie Groves, Dr. Conant, and Secretary of War Stimson. There were no secretary, no agenda, no minutes. There weren't any records.
+
+[00:08:10] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:08:11] Stanton Friedman (recording):  
+And they ran that huge project that way. So-
 
 [00:08:15] Linda Moulton Howe (recording):  
-That they were covering up almost as an inner sanctum government right from the beginning of the Manhattan Project.
+Right, meaning that they were covering up almost as an inner sanctum government right from the beginning of the Manhattan Project.
 
-[00:08:20] Stanton Friedman (recording):  
-Oh yeah, no question about it. And Roosevelt trusted these people, rightly so, I might add. I mean, there's never been any indication that there was any reason that he shouldn't have trusted them. He was busy with a little war to run, a big war to run, and we were getting kicked around at the early part of the war, especially when the Manhattan Project started. So it's understandable. What I'm saying is that you have to think in terms of a 1947 context, in which
+[00:08:19] Stanton Friedman (recording):  
+Oh yeah. Oh yeah, no question about it. And Roosevelt trusted these people, rightly so, I might add. I mean, there's never been any indication that there was any reason that he shouldn't have trusted them. He was busy with a little war to run, a big war to run, and we were getting kicked around at the early part of the war, especially when the Manhattan Project started. So it's understandable. What I'm saying is that you have to think in terms of a 1947 context, in which
 
 [00:08:45] Linda Moulton Howe (recording):  
 They had a precedent for the one of the most secret projects in U.S. history being totally covered up and run from the president's office. So continuing an alleged crashed disc and retrieval operation in the same manner would not be surprising.
@@ -183,13 +189,13 @@ Sure.
 Okay. There is a present series of quakes going on, and this relates to your work in the 7.0 range that would appear, or better, the latest being in Chile at 11 o'clock Eastern Time. Gordon-Michael Scallion predicts that such a series as is going on right now will culminate in California with a very large earthquake in the Palm Springs area. We could be on the verge of such an earthquake if all of this is correct. And I'm trying to get through to Gordon-Michael Scallion, but I thought I would ask you what you think.
 
 [00:26:49] Richard Sauder:  
-Well, I can tell you what I think. I understand, and am not a earth scientist. I don't have any type of degree in geology or a related field. Indeed, it does seem to be true that there has been an increasing- an increasingly large number of earthquakes around the planet in recent years. And Gordon-Michael Scallion may well be right. I don't know. I guess the proof will be in the pudding, and we'll all stand by. And if it goes bang one day in a big way, we'll say, huh?
+Well, I can tell you what I think. I understand, and am not a earth scientist. I don't have any type of degree in geology or a related field. Indeed, it does seem to be true that there has been an increasing- an increasingly large number of earthquakes around the planet in recent years. And Gordon-Michael Scallion may well be right. I don't know. I guess the proof will be in the pudding, and we'll all stand by. And if it goes bang one day in a big way, we'll say, uh-huh.
 
 [00:27:26] Art Bell:  
-Yeah, the trouble is, Scallion
+Yeah, the trouble is-
 
 [00:27:27] Richard Sauder:  
-Was right.
+Scallion was right.
 
 [00:27:28] Art Bell:  
 Yeah, that's right. But the proof would be in the rubble.
@@ -201,7 +207,13 @@ No doubt.
 No.
 
 [00:27:32] Richard Sauder:  
-And I guess the thing to do would be to scramble and hope that you're on top of the pile of rubble, and not only begin. Not only. I guarantee you, I'm not going to make a move to Southern California anytime soon.
+And I guess the thing to do would be to scramble and hope that you're on top of the pile of rubble, and not on the begi- uh, on the bottom.
+
+[00:27:40] Art Bell:  
+Not on the bottom.
+
+[00:27:41] Richard Sauder:  
+I guarantee you, I'm not going to make a move to Southern California anytime soon.
 
 [00:27:48] Art Bell:  
 Underground bases and tunnels. What in the world got you interested in such a thing, anyway?
@@ -285,13 +297,13 @@ But sure, AT&T has these. I've been told of another one in correspondence I rece
 That's good.
 
 [00:35:45] Richard Sauder:  
-And after my first appearance on your show, I received a whole flood of mail, and some of it very interesting, by the way. I do appreciate it. I do read it, and I answer most of it. It is on the crackpot side. I'll be truthful, and well,
+And after my first appearance on your show, I received a whole flood of mail, and some of it very interesting, by the way. I do appreciate it. I do read it, and I answer most of it. Some of it is, is on the crackpot side. I'll be truthful, and, uh-
 
 [00:36:07] Art Bell:  
-There is an element of that in underground bases and tunnels. Now-
+Well, there is an element of that in underground bases and tunnels. Now-
 
 [00:36:10] Richard Sauder:  
-Yeah.
+Yes.
 
 [00:36:11] Art Bell:  
 As a matter of fact, the beginning of your book really addresses that. The UFO community imagines or believes there to be a connection. How do you address that?
@@ -345,7 +357,7 @@ Richard, I'm getting to the point, frankly, where I doubt a very great deal of w
 [00:42:52] Richard Sauder:  
 Let me tell you something. As I said, I'm a social scientist. I have a bachelor's degree in sociology, a master's in Latin American studies, and a Ph.D. in political science.
 
-I took a research methods seminar at the University of Florida when I was doing my master's degree, and in the middle of a discussion one day, a one of my fellow graduate students expressed dismay at a certain United States government project which had involved, oh, I think, a fair amount of deception and fraud. And the professor stopped the class. Everything was so silent you could hear a pen drop. And he says, "Don't ever forget that governments lie. The United States government is a government, and it lies too."
+I took a research methods seminar at the University of Florida when I was doing my master's degree, and in the middle of a discussion one day, a one of my fellow graduate students expressed dismay at a certain United States government project which had involved, oh, I think, a fair amount of deception and fraud. And the professor stopped the class. Everything was so silent you could hear a pin drop. And he says, "Don't ever forget that governments lie. The United States government is a government, and it lies too."
 
 [00:43:43] Art Bell:  
 I mean, there simply is no question about it. Going back, it seems as far as 1947. I don't for one second buy this whole Roswell business. I mean, I think it is an insult for them to come out and say, "Well, no, the story essentially sticks- the balloon story- well, because these permanent, not to be destroyed records covering two full-"
@@ -720,6 +732,9 @@ Florida. All right.
 [01:08:29] Caller 2:  
 I'm there this weekend, and I'm almost afraid to say any more, except that I have three close relatives who were rather high officials with American Telephone Telegraph. Worked in a thing called the Filter Center in the Long Lines Division of AT&T. One was in construction, one was in personnel, and one was in technology.
 
+[01:08:54] Art Bell:  
+Mm.
+
 [01:08:54] Caller 2:  
 Two of them individually have explained to me in the past that there was a lot of underground construction. That all military communications during World War II went through the filter center. Nebraska, Iowa, and Illinois mostly was where the centers were, and that after World War II, other exotic things went through this filter center until the FTS of the Federal Telephone Service was built up more.
 
@@ -738,6 +753,9 @@ Oh, yes.
 Okay. This mountain, which in New Mexico and Arizona would be called more of a mesa, I believe, it's a very flat, low, long, flat hill, is run by the Commerce Department, and once you approach it and get off of Route 36, there is a sign which is very prominent. As the top says, Commerce Department, and then it says under that in small letters, National Oceanographic and Atmospheric Administration, National Telecommunications Research Institute, and it also has a reference to some kind of gravity observation or gravity research. All under the auspices of the Commerce Department, and there is an antenna field on top of this mesa or table mountain. And if you drive around on the backside, and there is a periphery dirt road that runs all around the periphery.
 
 On the backside, there are two huge microwave dishes. Very, very large.
+
+[01:11:15] Art Bell:  
+Mm-hmm.
 
 [01:11:15] Richard Sauder:  
 One pointed straight up, evidently to a geostationary satellite.
@@ -840,7 +858,6 @@ Yeah, I know, Richard. It's on the edge, but I mean, what about all these report
 [01:15:29] Richard Sauder:  
 Yeah, yeah. I am. You know, there's an anecdote in Whitley Strieber's latest book, which is entitled Breakthrough, which is fascinating. By the way, I recommend it to the audience. Should check it out.
 
-[01:15:44] Richard Sauder:  
 He and a friend was sitting in his family's cabin in upstate New York one afternoon or morning a number of years ago, and suddenly blood started pouring out of his friend's forehead. Actually, the forehead was bleeding through the pores. Very unusual. I actually spoke with Lou about this incident on the phone. Actually, he mentioned it to me in the course of very graciously consenting to provide a blurb for the cover of the second printing of my book.
 
 And I'm inclined to believe that that could easily be due to his friend being in the path of an ultrasonic beam, perhaps being employed for a subterranean excavation in the near vicinity of where Whitley Strieber was living at the time. I do, in my book, indicate that the Defense Nuclear Agency targeted upstate New York as one of the areas where they wanted to build very deep underground military installation back in the 1970s, and they may have done it.
@@ -1081,10 +1098,16 @@ Sure, I think you have to use what works, and looking for geophysical anomalies 
 By training and by inclination, that's what we do, and that's what I did. And I dug up quite a lot of, as it turned out. I, by no means, wish to say that this is the only way to approach the issue. There's more than one way to skin a cat.
 
 [01:33:25] Art Bell:  
-Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you've obtained a lot of information from the government. They must send it out by accident because it
+Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you've obtained a lot of information from the government. They must send it out by accident because-
 
-[01:33:40] Richard Sauder:  
-It it is. I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
+[01:33:39] Richard Sauder:  
+It, it, it, it is. I, I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom,
+
+[01:33:49] Art Bell:  
+Mm.
+
+[01:33:49] Richard Sauder:  
+Determined that the great unwashed masses could could could get that you know focus their eyeballs on if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
 
 [01:34:12] Art Bell:  
 You- you- you've wounded me, Richard. I'm a talk show host. I do a regular talk show during- during the week. I have to watch the O.J. Simpson.
@@ -1323,13 +1346,16 @@ Richard, we're running out of time. So, if you were to give everybody out there 
 I think this is the time for prayer, first of all.
 
 [01:58:23] Art Bell:  
-Oh, oh boy!
-
-[01:58:24] Art Bell:  
-Sorry, I don't mean to laugh.
+Oh boy!
 
 [01:58:24] Richard Sauder:  
-I, I, I don't say that. I don't say that because I think that the cause is lost. I say it's a time for prayer because I think it's the time when we, as individuals and as members of society, need to do a spiritual gut check. I think we also need to do more meditation in a quiet, prayerful, reverential way. This is advice, by the way, that I'm trying myself to follow in recent days, weeks, and months.
+I, I-
+
+[01:58:24] Art Bell:  
+Sorry, I don't mean to laugh. I-
+
+[01:58:25] Richard Sauder:  
+I don't say that. I don't say that because I think that the cause is lost. I say it's a time for prayer because I think it's the time when we, as individuals and as members of society, need to do a spiritual gut check. I think we also need to do more meditation in a quiet, prayerful, reverential way. This is advice, by the way, that I'm trying myself to follow in recent days, weeks, and months.
 
 I agree with you that we are living in a period of seemingly frantic change, when it's hard to understand what is happening, when it's becoming clear to more and more thinking people that so much has been kept secret from us, we have been lied to in so many ways and for so long, by the very people who told us that they had our best interest at heart, and we're beginning to find out that they are, not to put too fine a point on it, duplicitous and just very smooth and practiced liars, and maybe not much more than that.
 

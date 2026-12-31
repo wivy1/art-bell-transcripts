@@ -14,16 +14,28 @@ Thank you very much for having me back again, Art.
 I know that people should understand how much work you have to do to prepare for a night like tonight, when you're going to do Kathleen Willey, Dr. Malin, Major Ed Dames. How many hours go would go into?
 
 [00:03:59] David John Oates:  
-Well, well, this particular one was monumental because Ed Dames was the four hours of solid talk, probably, or at least 100 hours working. I did this one gradually over a period of three weeks, and I was very intense in the last week as the show time came up. But at least 100 hours. It's I mean, it sounds fairly simple just run a tape backwards and hear these phrases, but it's nowhere near that simple. They're very quick and sharp. It takes a lot of fine tuning of your ears and patience to find them. Then I'm very strict about which ones I document. I would say probably only about 30 or 40% of the reversals I actually document ever make it to air or to my website. I go through them one by one, checking off the syllable count and the consonant and the vowel sounds. Sometimes when I do a broadcast, people will email me and say, "Well, David, you missed this, this, this reversal or that reversal." But the fact is, I did find it. I just didn't think it was good enough to.
+Well, well, this particular one was monumental because Ed Dames was the four hours of solid talk, probably, or at least 100 hours working. I did this one gradually over a period of three weeks, and I was very intense in the last week as the show time came up. But at least 100 hours. It's I mean, it sounds fairly simple just run a tape backwards and hear these phrases, but it's nowhere near that simple. They're very quick and sharp. It takes a lot of fine tuning of your ears and patience to find them. Then I'm very strict about which ones I document. I would say probably only about 30 or 40% of the reversals I actually document ever make it to air or to my website. I go through them one by one, checking off the syllable count and the consonant and the vowel sounds. Sometimes when I do a broadcast, people will email me and say, "Well, David, you missed this, this, this reversal or that reversal." But the fact is, I did find it. I just didn't think it was good enough to actually get through.
 
 [00:05:03] Art Bell:  
-All right, let. I'll tell you what. You know the fellow who wanted to challenge you, David?
+All right, let- I'll tell you what. You know the fellow who wanted to challenge you, David?
 
 [00:05:08] David John Oates:  
 Yes.
 
 [00:05:10] Art Bell:  
-He has called the show. Oh, I don't know, two or three times since you were last on. Right. And I told him he had better send me some email with his phone number, and he hasn't done that. Right, but he did come on the air with some audio from the Area 51 caller.
+He has called the show. Oh, I don't know, two or three times since you were last on.
+
+[00:05:14] David John Oates:  
+Right.
+
+[00:05:15] Art Bell:  
+And I told him he had better send me some email with his phone number, and he hasn't done that.
+
+[00:05:19] David John Oates:  
+Right.
+
+[00:05:20] Art Bell:  
+But he did come on the air with some audio from the Area 51 caller.
 
 [00:05:25] David John Oates:  
 Right,
@@ -137,13 +149,13 @@ Yes, but I'm not certain yet. Okay. Give it to me at regular speed one more.
 Okay, here it is one more time, and then I'll tell you. What have we got?
 
 [00:12:42] Art Bell:  
-I don't want to. I don't have it down well.
+I don't want to ch- I don't have it down well enough.
 
 [00:12:45] David John Oates:  
-It simply says they will serve you with life, David. You can hear my name on the end of the reversal. Now we'll play it.
+Okay. It simply says they will serve you with life, David. You can hear my name on the end of the reversal.
 
 [00:12:52] Art Bell:  
-Let me see if I hear it.
+Now play it. Let me see if I hear it.
 
 [00:12:53] David John Oates:  
 Okay. Here we go.
@@ -713,7 +725,19 @@ Okay, let me- Okay, all right. Let's see. Show that the few that are left will b
 I heard it, but it was not clear.
 
 [00:29:45] David John Oates:  
-Yeah, I'm hearing "feel the heat" or "heal the feet." I mean, it's such a short phrase. It's really nothing. I would want to stake my reputation on that one. And you know, I mean, see what this highlights is this highlights the whole urgency that we need to have some serious accredited research into this. I think what I would love to do is get people like Ken and the thousands of other reverse speech people across the country. Let's get them all together in a consortium, a research body, to make this thing happen and to answer all these questions.
+Yeah, I'm hearing "feel the heat" or "heal the feet." I mean, it's such a short phrase.
+
+[00:29:49] Caller 1 (Ken):  
+Right.
+
+[00:29:49] David John Oates:  
+It's really nothing I would want to stake my reputation on that one.
+
+[00:29:53] Caller 1 (Ken):  
+But-
+
+[00:29:53] David John Oates:  
+And you know, I mean, see what this highlights is this highlights the whole urgency that we need to have some serious accredited research into this. I think what I would love to do is get people like Ken and the thousands of other reverse speech people across the country. Let's get them all together in a consortium, a research body, to make this thing happen and to answer all these questions.
 
 [00:30:17] Art Bell:  
 Well, I think the most important point Ken has made so far is that it could have been as easily heal the feet, in at least to my ear.
@@ -2127,11 +2151,11 @@ But you can't just ignore it.
 [01:45:32] Art Bell:  
 I'm not.
 
-[01:45:33] Richard C. Hoagland:  
-And say it doesn't mean anything.
+[01:45:32] Richard C. Hoagland:  
+You can't say it doesn't mean anything.
 
 [01:45:34] Art Bell:  
-I'm not doing that either.
+I'm not doing that either. I'm just saying, I'm just-
 
 [01:45:35] Richard C. Hoagland:  
 When you say you don't know, it must be taken in the context of all the other data, the celestial material, the other references to the goddess, her ships, you know. Now go to the next one, all right, David?
@@ -2236,10 +2260,16 @@ Well, I must admit we've got to wrap this up, but I've got to admit the statemen
 Well, remember, there's a lot of other objects, and they have the strip capability of laying down a 100-mile strip of pictures, a mile wide.
 
 [01:49:31] Art Bell:  
-I know, but when Malin was on, it was like one and fifty million shot or something, and now all of a sudden, no problem.
+I know, but when Malin was on, it was like one in fifty million shot or something,
 
-[01:49:36] Richard C. Hoagland:  
-State change. You're absolutely right.
+[01:49:34] Richard C. Hoagland:  
+Exactly.
+
+[01:49:35] Art Bell:  
+And now all of a sudden, no problem.
+
+[01:49:35] Richard C. Hoagland:  
+A dangerous state change. You're absolutely right.
 
 [01:49:37] Art Bell:  
 Yeah. So I think that is significant. About the rest of it, I don't know, I don't know. But Richard, I want to thank you for being here.

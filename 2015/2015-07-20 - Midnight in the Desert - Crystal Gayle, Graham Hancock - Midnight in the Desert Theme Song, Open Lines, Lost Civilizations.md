@@ -436,13 +436,13 @@ Yes, yes, absolutely. And if Ethiopia doesn't have the whole thing, it certainly
 If you had access to the lost Ark of the Covenant, would you hesitate to open it given the opportunity?
 
 [00:51:27] Graham Hancock:  
-Yeah, I'd absolutely hesitate to open it. I think we're looking at a piece of lost technology, and there are some indications that it has gone rogue. Rogue, rogue,
+Yeah, I'd absolutely hesitate to open it. I think we're looking at a piece of lost technology, and there are some indications that it has gone rogue. Um, that it-
 
-[00:51:41] Art Bell:  
-Rogue.
+[00:51:40] Art Bell:  
+Rogue? Rogue?
 
 [00:51:41] Graham Hancock:  
-That it kills its keepers. There is an old tradition in Ethiopia that a single monk is appointed as the guardian of the ark. Once he's appointed to that position, he can never leave the precincts of the chapel where the ark is kept. And I got to know a number of these guys over a period of several years. A number of them, because once appointed as guardian of the ark, their lifespan tends to be very short, like two years, and they develop cataracts over their eyes and they complain that the ark is doing this to them, but that it is their fate, their burden, their responsibility to be the keeper of the ark.
+Yeah, that it- rogue, that it kills its keepers. There is an old tradition in Ethiopia that a single monk is appointed as the guardian of the ark. Once he's appointed to that position, he can never leave the precincts of the chapel where the ark is kept. And I got to know a number of these guys over a period of several years. A number of them, because once appointed as guardian of the ark, their lifespan tends to be very short, like two years, and they develop cataracts over their eyes and they complain that the ark is doing this to them, but that it is their fate, their burden, their responsibility to be the keeper of the ark.
 
 [00:52:20] Art Bell:  
 That might imply some sort of radiation.
@@ -508,10 +508,7 @@ Yeah, that's right, and that's not my suggestion. What I'm doing there is pickin
 Dinosaurs.
 
 [01:06:14] Graham Hancock:  
-Dinosaurs. What they call the KT event, when what is calculated to be an asteroid about 10 kilometers in diameter smacked into the Earth in the Gulf of Mexico, created a global firestorm, destabilized the crust of the Earth, sent huge plumes of volcanic smoke rising into the upper atmosphere, changed the climate completely, and in the process rendered extinct the dinosaurs that had been the masters of our planet for you know hundreds of millions of years. Before that, now the view of science was that impacts on this scale, what you call extinction-level events, are very rare. That they happen approximately once every 100 million years. Although how anybody could seriously expect the universe to be as predictable as that, I cannot imagine.
-
-[01:07:10] Graham Hancock:  
-Like every 100 million years, the alarm clock rings.
+Dinosaurs. What they call the KT event, when what is calculated to be an asteroid about 10 kilometers in diameter smacked into the Earth in the Gulf of Mexico, created a global firestorm, destabilized the crust of the Earth, sent huge plumes of volcanic smoke rising into the upper atmosphere, changed the climate completely, and in the process rendered extinct the dinosaurs that had been the masters of our planet for you know hundreds of millions of years. Before that, now the view of science was that impacts on this scale, what you call extinction-level events, are very rare. That they happen approximately once every 100 million years. Although how anybody could seriously expect the universe to be as predictable as that, I cannot imagine. Like every 100 million years, the alarm clock rings.
 
 [01:07:13] Art Bell:  
 Yes.
@@ -701,10 +698,10 @@ Yeah. Well, you know, we have some bad guys on our side too. If we're going to t
 Oh no, we do. I agree.
 
 [01:29:18] Graham Hancock:  
-I really don't want to think of myself as a member of a particular nation. You know, I'm not. By the way, when I say that, I instantly realise there's a button that gets pressed. I am not in favour of one world government. Okay, I am not in favour of any bloody government. I hate government. Is an old phase of human activity. Our next phase is going to have a much smaller role for government. So when I say that I don't see the point of nationalism, I don't see why I should automatically owe allegiance to somebody else just because they happen to be born on the same piece of land as me. I'm not arguing for one world government. I'm arguing for an awakening of the human species where we realise for the first time our full potential, instead of allowing it to be harnessed and channeled and narrowed down by sectarian interests, which include, of course, death cults like ISIS.
+I really don't want to think of myself as a member of a particular nation. You know, I'm not. By the way, when I say that, I instantly realise there's a button that gets pressed. I am not in favour of one world government. Okay, I am not in favour of any bloody government. I hate government. Is an old phase of human activity. Our next phase is going to have a much smaller role for government. So when I say that I don't see the point of nationalism, I don't see why I should automatically owe allegiance to somebody else just because they happen to be born on the same piece of land as me. I'm not arguing for one world government. I'm arguing for an awakening of the human species where we realise for the first time our full potential, instead of allowing it to be harnessed and channeled and narrowed down by sectarian interests, which include, of course, death cults like ISIS. Yes, of this-
 
 [01:30:11] Art Bell:  
-Yes, of this,
+Mm-hmm.
 
 [01:30:12] Graham Hancock:  
 I can't bear the fact that that hideous death cult has stolen the name of an ancient Egyptian goddess. You know, it's appalling. But it is a death cult, and yes, it's using the internet. But many forces for love are also at work on the internet. So we have both sides.
@@ -1339,10 +1336,16 @@ Broadcasting from near the banks of the Upper Cumberland River, this is WTWW Leb
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:39:51] Art Bell:  
-And I'm the one called Art. Hi everybody, this is Midnight in the Desert. My guest is Graham Hancock, and this is good stuff. So let's go back to Graham. And Graham, I know it's going to be hard, but it's you know try to keep it short and.
+And I'm the one called Art. Hi everybody, this is Midnight in the Desert. My guest is Graham Hancock, and this is good stuff. So let's go back to Graham. And Graham, I know it's going to be hard, but it's-
 
-[02:40:09] Graham Hancock:  
-Sorry, like I say, I'm so brimming with new information. It's very difficult to keep it short, but I'll do my best.
+[02:40:06] Graham Hancock:  
+Yes.
+
+[02:40:06] Art Bell:  
+You know, try to keep it short and- We'll ha-
+
+[02:40:11] Graham Hancock:  
+Sorry, I love the show. I'm so brimming with new information. It's very difficult to keep it short, but I'll do my best.
 
 [02:40:19] Art Bell:  
 I can clearly hear that. All right, let's give it a try. Somewhere in California, it's midnight. You're on the air.
@@ -1404,8 +1407,11 @@ Yeah, excellent. Which is again, you know, the Supreme Court has granted legal e
 [02:42:56] Caller 3 (Pete):  
 Yep, they sure have. Okay, so my question is: is a in the ancient cultures and stuff like that, they used mushrooms and psychedelics and stuff like that. The neurological diseases that we seem to have now in our society, like Parkinson's and stuff like that.
 
+[02:43:15] Art Bell:  
+Mm-hmm.
+
 [02:43:15] Graham Hancock:  
-Yeah,
+Yeah.
 
 [02:43:16] Caller 3 (Pete):  
 Did they have it back then? Because I haven't really been able to find anything that shows anything that

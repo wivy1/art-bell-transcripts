@@ -803,16 +803,10 @@ If it is on its way out, just speculatively, Gerald, there's always going to be 
 We could go through also a dark age, as there's that vacuum there, and that's what we really fear right now.
 
 [00:53:08] Art Bell:  
-I mean, right now we're the only superpower really left. You know, we are
+I mean, right now we're the only superpower really left. You know, we are.
 
 [00:53:14] Gerald Celente:  
-Exactly.
-
-[00:53:15] Gerald Celente:  
-So if we go, then it's kind of chaotic out there.
-
-[00:53:19] Gerald Celente:  
-And that's what we're concerned about. This could be the beginning of a dark age, or we also have the opportunity of it becoming a renaissance. But nothing is going to change. It's not going to be technology that makes the change. Nothing's going to change until people change. These politicians don't fall out of the sky.
+Exactly. So if we go, then it's kind of chaotic out there. And that's what we're concerned about. This could be the beginning of a dark age, or we also have the opportunity of it becoming a renaissance. But nothing is going to change. It's not going to be technology that makes the change. Nothing's going to change until people change. These politicians don't fall out of the sky.
 
 [00:53:39] Art Bell:  
 When did you begin to conclude all of this? Because you weren't this negative on the economy before. I mean, to call you negative on the economy is understating almost the way you've come at it here. You're just not hopeful at all. So when did all? I mean, was it these the Enrons, the WorldComs?
@@ -1962,8 +1956,8 @@ Although they're economic threats. Now, let's say that India and Pakistan go to 
 [02:20:25] Gerald Celente:  
 Oh, this is what I said earlier about you know the trend old trends leading to a new world war. And talking about India and Pakistan, there's no question about it. But as far as you know, the old communist threat, you know, it's just not there right now. And as a matter of fact, I would make the case, and I know people really hate to hear this, is that the spending on military that this country has embarked on over the last well since the end of World War II is one of the major reasons why our standard of living continues to decline, and we're working so hard, because the money could only go just so many different places, and too much of it, as I see it, goes there. And I use this wonderful quote by you know General Eisenhower, which I'm sure you're familiar with, you know, warning the nation of the military-industrial complex taking over the country.
 
-[02:21:23] Art Bell:  
-West of the Rockies, you're on the air with Gerald Celente. Hello.
+[02:21:22] Art Bell:  
+Mm-hmm. West of the Rockies, you're on the air with Gerald Celente. Hello.
 
 [02:21:26] Caller 17:  
 Hi. Hello.
@@ -1972,7 +1966,13 @@ Hi. Hello.
 Hello.
 
 [02:21:28] Caller 17:  
-Hi. I'm listening to KIXW, Clear Channel in Hesperia, California. Actually, it's located in Victorville.
+Hi. I'm listening to KIXW, Clear Channel in Hesperia, California.
+
+[02:21:35] Art Bell:  
+Excellent.
+
+[02:21:35] Caller 17:  
+Actually, it's located in Victorville.
 
 [02:21:37] Art Bell:  
 All right. Welcome.

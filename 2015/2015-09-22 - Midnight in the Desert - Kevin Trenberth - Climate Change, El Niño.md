@@ -498,7 +498,13 @@ Well, how would you do it?
 So, what I would do is part of the problem is I think most of us we're so focused on technology, especially information technology. You know, I think we have to have a fusion reactor. I just we have to have fusion energy for the future.
 
 [01:29:48] Art Bell:  
-Right, that would be wonderful. It's just yeah, it's just not here yet. That's the problem, and I don't know how many years away it is. But you know, fusion would be wonderful, but is not here.
+Right, that would be wonderful.
+
+[01:29:49] Caller 3 (Ben):  
+I just don't see any other way around.
+
+[01:29:51] Art Bell:  
+It's just- yeah, it's just not here yet. That's the problem, and I don't know how many years away it is. But you know, fusion would be wonderful, but is not here.
 
 [01:29:59] Caller 3 (Ben):  
 Yeah, it's kind of like going to the moon, though. In 1961, when JFK said, you know, let's get there by the end of the decade.
@@ -653,7 +659,7 @@ Okay, but the next thing I want to touch on too is you know I, you know as a die
 But short- but shorter-lived, he said.
 
 [01:43:34] Caller 6 (Steve):  
-Right, right, shorter-lived. That means. But what I'm saying is,
+Right, right, shorter-lived. That means it- But what I'm saying is-
 
 [01:43:39] Kevin Trenberth:  
 Well, let me come back on that right. Let me come back on that right now because I actually come from New Zealand, and when I grew up, actually New Zealand had something like 50, or they got as high as 70 million sheep and another 10 million cows, and so New Zealand was in the unusual situation of being the only country where the emissions of methane were greater than the emissions of carbon dioxide at one point. I'm not sure whether that's still the case or not, but there's been a tremendous amount of research in New Zealand and also in North America to see whether you can make the gut of a cow more efficient and cut down on the methane emissions that come out of the rear end and things like that. But you know that's a side product of animal husbandry, and I don't know a great deal about it. But I don't know that you can do that much about it either. You can you know maybe do a little bit around the edges by changing the food.
@@ -785,10 +791,10 @@ No, I think there's a lot of things there that you've said that are not quite ri
 I'm reading from Shaviv's paper directly for three sentences here.
 
 [01:53:58] Kevin Trenberth:  
-Well, that, that-
+Well, that, that may be, but I don't know this paper, and-
 
 [01:53:59] Caller 8 (Scott):  
-Okay Okay. They base- well. You know, they show that there is gain. You're not well read in the literature. He shows that there is gain using the ocean as a calorimeter.
+Okay, okay. They base- wait, well. You know, they show that there is gain. You're not well read in the literature. He shows that there is gain using the ocean as a calorimeter.
 
 [01:54:09] Art Bell:  
 All right. All right. Caller-

@@ -205,10 +205,10 @@ I want to know these things, Stan.
 I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I wouldn't want that to happen. This is it's difficult for me to figure out how to say it.
 
 [00:31:15] Art Bell:  
-All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon-Michael Scallion has said regarding Earth changes.
+All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon-Michael Scallion has said regarding Earth changes. That-
 
 [00:31:30] Stan Deyo:  
-You got Gordon on the program?
+Have you got Gordon on the program?
 
 [00:31:32] Art Bell:  
 Oh, I Gordon is also a very good friend of mine, and
@@ -670,7 +670,25 @@ I think we're discussing it, but go ahead and explain to the audience. Go ahead.
 Well, something I read that had your name on it as being the author of it. It was a booklet kind of a thing talking about the Masonic Order and those above the thirty third level. And I have talked with a world traveler who has told me that the thirty fourth and thirty fifth are the ones who will come out and will take charge of things.
 
 [01:10:11] Art Bell:  
-All right. Well, listen. Let's hold it there. I think we've got enough to know what she was the road she was going down is is.
+All right.
+
+[01:10:11] Caller 2 (Karen):  
+And-
+
+[01:10:12] Art Bell:  
+Well, listen. Let's hold it there. I think-
+
+[01:10:13] Stan Deyo:  
+Yeah, let-
+
+[01:10:14] Art Bell:  
+We've got enough to know what she was- the road-
+
+[01:10:16] Stan Deyo:  
+Yeah.
+
+[01:10:16] Art Bell:  
+She was going down is, is-
 
 [01:10:17] Stan Deyo:  
 Karen, to start with, I don't recognize the article that you're saying. I mean, certainly, if it has my name on it, it doesn't necessarily mean I wrote it. We have been finding a lot of stuff that people have been trying to write on my behalf, floating around. I am aware of the Masonic organizations around the planet, particularly the Grand Orient Lodge in Europe, and their relationship to the so-called Illuminati or the New World Order. Certainly, I still hold to that position. But the conflict I'm talking about is what in the Bible Belt we call the angelic conflict, or the conflict up in the heavens, out there amongst the beings that that created us back in the Garden of Eden type experiment or courtroom or whatever. That's that is where I would be coming from, Karen.
@@ -829,10 +847,10 @@ All right, east of the Rockies, you're on the air with Stan Deyo in Perth, Austr
 This is Ainie in Mississippi.
 
 [01:18:56] Art Bell:  
-Yeah,
+Yeah, in Mississippi, yes.
 
-[01:18:57] Caller 8 (Ainie):  
-In Mississippi, yes. Yes. Oh, you mentioned earthquake on the New Madrid Fault. Can you tell me how far south that goes?
+[01:18:58] Caller 8 (Ainie):  
+Yes. Oh, you mentioned earthquake on the New Madrid Fault. Can you tell me how far south that goes?
 
 [01:19:07] Stan Deyo:  
 I don't have the map in front of me, but I would say in Mississippi it would be from what I've seen on the USGS charts. You certainly can get it. It would be north of you, but the damage from the change of the course of the Mississippi may be the problem in the south. I again, I'm not a prophet. I'm just kind of estimating from where I see fault lines appearing up north of you, there, there's intense activity north of you, probably one state away, as I recall. I hesitate to tell people to start packing their bags and moving.
@@ -1315,22 +1333,34 @@ And I think the children.
 But I mean, there are a lot of what ifs. I mean, are you suggesting there is such a thing?
 
 [02:00:35] Caller 15 (Dave):  
-Yeah, I'd like to pass you some information.
+Yeah, I'd like to fax you some information.
 
 [02:00:37] Art Bell:  
 By all means.
 
 [02:00:37] Caller 15 (Dave):  
-Okay.
+Okay. I don't have-
 
 [02:00:38] Art Bell:  
-I don't. You know, I'm open to anything. Okay, I know. I get shot full of holes for it, but I'm open to anything. I'll listen to anything. So yeah, fax me, write me, whatever you want to do.
+I'm- you know, I'm open to anything.
+
+[02:00:41] Caller 15 (Dave):  
+Okay, I know.
+
+[02:00:42] Art Bell:  
+I get shot full of holes for it, but I'm open to anything. I'll listen to anything. So yeah, fax me, write me, whatever you want to do.
 
 [02:00:48] Caller 15 (Dave):  
 Okay, what's the fax?
 
 [02:00:50] Art Bell:  
-Area code 702-727-8499. Now you've got to limit it three pages, otherwise my fax machine will not spit it out. It goes in. It goes into memory first. So limit it to three pages.
+Area code 702.
+
+[02:00:51] Caller 15 (Dave):  
+Uh-huh.
+
+[02:00:52] Art Bell:  
+727-8499. Now you've got to limit it three pages, otherwise my fax machine will not spit it out. It goes in. It goes into memory first. So limit it to three pages.
 
 [02:01:06] Caller 15 (Dave):  
 Okay, thank you.
@@ -1532,10 +1562,10 @@ Well, I wouldn't know.
 Well, I wouldn't know for sure, but I mean, we know the main things that he did.
 
 [02:15:37] Art Bell:  
-All right, okay,
+All right. Well, what-
 
-[02:15:37] Caller 18 (Bob):  
-I'll get I'll get him all the way. Okay, the second thing about the alien things, you know, that's really, really intriguing.
+[02:15:38] Caller 18 (Bob):  
+Okay, I'll get him all the way. Okay, the second thing about the alien things, you know, that's really, really intriguing.
 
 [02:15:45] Art Bell:  
 Yes.
@@ -2003,7 +2033,13 @@ I want to ask you something else. Any kind of question, right?
 You go to a psychiatrist. You hold up a little thing. What is this? Oh, alien brain.
 
 [02:42:33] Caller 25:  
-Alien brain. It's a chicken. Favorite football team? Art.
+Alien brain.
+
+[02:42:34] Art Bell:  
+Yeah.
+
+[02:42:34] Caller 25:  
+It's a chicken. Favorite football team, Art?
 
 [02:42:38] Art Bell:  
 Well, you know, I wish you wouldn't ask that. I'm now torn. I have always favored the San Diego Chargers.
@@ -2066,10 +2102,19 @@ Yes.
 Does that mean that you add more commercials? How does that work?
 
 [02:43:43] Art Bell:  
-Well, no. Well, yes. No. The answer is the answer is yes and no. In other words, the more affiliates you have.
+Well, no. Well, yes. No.
+
+[02:43:47] Caller 26 (Italian Stallion):  
+Because-
+
+[02:43:47] Art Bell:  
+The answer is the answer is yes and no. In other words, the more affiliates you have-
+
+[02:43:51] Caller 26 (Italian Stallion):  
+Uh-huh.
 
 [02:43:52] Art Bell:  
-Huh. There's kind of a middle territory. The more more affiliates you have, then the greater a an ad rate you can charge for those people that advertise, right? Because you're reaching a bigger audience.
+There's kind of a middle territory. The more more affiliates you have, then the greater a an ad rate you can charge for those people that advertise, right? Because you're reaching a bigger audience.
 
 [02:44:04] Caller 26 (Italian Stallion):  
 I see. Because and I think you're really great. I've been listening to you many years, but you know, I mean, and I think you know you're doing really a great job and everything, but we have more commercials for one though, I think the commercials are just getting to the point where we're only hearing about 15 minutes of you, and the rest commercials. You know, I mean.
@@ -2114,13 +2159,19 @@ Because one thing, America consists with Russians, Italians, Chinese. We should 
 Okay, let me stop you. Now you say because we are diversified ethnically, we should police the world. That's what you're really saying, right?
 
 [02:45:26] Caller 26 (Italian Stallion):  
-Exactly because we have all.
+Exactly, because we have all the peo-
 
 [02:45:27] Art Bell:  
-Wait, stop, stop, stop, stop. Okay. Wait. Then how can you justify going over to what used to be Yugoslavia and enforcing an ethnic separation?
+Wait, stop, stop, stop, stop.
+
+[02:45:28] Caller 26 (Italian Stallion):  
+Okay.
+
+[02:45:28] Art Bell:  
+Wait. Then how can you justify going over to what used to be Yugoslavia and enforcing an ethnic separation?
 
 [02:45:41] Caller 26 (Italian Stallion):  
-Because it could spread to Europe, you and everywhere else because you know I have a lot of relatives in Europe and Italy. I would hate to-
+Because it could spread to Europe, Art, you know, and everywhere else because you know I have a lot of relatives in Europe and Italy. I would hate to-
 
 [02:45:50] Art Bell:  
 But you're saying-

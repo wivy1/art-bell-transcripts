@@ -6,7 +6,7 @@
 [00:00:19] Art Bell:  
 From the high deserts and the great American Southwest, I bid you all good evening, good morning, good afternoon. This is Midnight in the Desert, and I'm Art Bell. And it's a Friday night, Saturday morning, and I see trouble ahead. Oh, do I see trouble ahead? Great to be here. Great to be back, filling in for Heather, taking the night off, long weekend. So I'm going to be here for Open Lines. Anything goes, Open Lines. Rules of the show: no bad language, one call per show, drink minimum two. I know that's a maximum, right? Ah, it's good to be here. So those are the rules.
 
-I want to thank Telos, Joe Talbot, who made this kind of audio possible on the net. It's astounding. Evil Rowland, my webmaster Keith, Heather Wade, who was the producer, now is sort of it. LV.net. In the case of me, they get the internet here. Get me, you. TuneIn Radio. Whom am I forgetting? Airyn and Asia. At home. I'm going to get in trouble tonight. Sure as heck, I'm going to get in trouble. But you know, I don't care.
+I want to thank Telos, Joe Talbot, who made this kind of audio possible on the net. It's astounding. Evil Rowland, my webmaster Keith, Heather Wade, who was the producer, now is sort of it. LV.net. In the case of me, they get the internet here and get me you. TuneIn Radio. Whom am I forgetting? Airyn and Asia. At home. I'm going to get in trouble tonight. Sure as heck, I'm going to get in trouble. But you know, I don't care.
 
 When I first began doing talk radio, a long, long time ago, I did political talk radio. Now, I could not hope or even pray for a more interesting political time. It was interesting long ago, but this program began because I got bored as hell with politics. Way back when, just simply had enough, and that's that was the birth of the whole show. Way back when people don't know that about me, but it's true. Some of you know, right? So it's so interesting right now. You know, it's like I watch every day. We may say, oh, it's bad, interesting bad, but I think it's really interesting. Good. My God, so much has happened since we last talked. It's hard for me to know where to begin. I and before I do, and I'm gonna do it.
 
@@ -440,13 +440,7 @@ Hello.
 How have you been?
 
 [00:49:41] Art Bell:  
-Very well indeed.
-
-[00:49:42] Caller 6:  
-Thank you.
-
-[00:49:43] Art Bell:  
-How about yourself?
+Very well indeed, thank you. How about yourself?
 
 [00:49:44] Caller 6:  
 Oh, I've been good.
@@ -656,7 +650,7 @@ All right.
 Yeah, but you're not supposed to like kick him out and take the clothes in like nine-degree weather.
 
 [00:55:24] Art Bell:  
-I- Like I said. I mean, they really should have taken the shirt too.
+Oh, like I said, I mean, they really should have taken the shirt too.
 
 [00:55:28] Caller 8 (Heather):  
 Okay.
@@ -1267,10 +1261,10 @@ That's good to hear. I actually just happened to check in with you. My wife and 
 Right here, yeah.
 
 [01:24:51] Caller 15 (Brad):  
-I actually was calling and I'm hoping it's Open Lines in general. I know you're mainly talking about
+I actually was calling and I'm hoping it's Open Lines in general. I know you're mainly talking about Trump.
 
 [01:24:56] Art Bell:  
-Totally open, whatever.
+It is. Totally open, whatever.
 
 [01:24:59] Caller 15 (Brad):  
 I've been meaning to call and sort of ask a story when you had, I believe it was David Weatherly on, you know, back in the fall, and he was talking about shadow people. I had had an experience, or rather, two experiences in my life that Dr. Weatherly was talking about, and it kind of triggered something in me. I had felt years ago that I had a haunted mirror in my house.
@@ -1671,19 +1665,19 @@ There's going to be pain. But the voters have to look in the mirror and blame th
 Wait, wait, wait, wait, wait, wait, wait. Who is it that stole from the Social Security fund in the first place? It wasn't the people, was it?
 
 [01:50:45] Caller 22:  
-No, it is.
+No, it is the-
 
 [01:50:45] Art Bell:  
-It was our politicians.
+No, it was our politicians.
 
-[01:50:47] Caller 22:  
-Because
+[01:50:46] Caller 22:  
+Yes, it is the people, because-
 
 [01:50:47] Art Bell:  
 No, it's our politicians.
 
 [01:50:49] Caller 22:  
-The people, if Social Security was put on any kind of rational basis, you'd have a by the old folks because they'd say that they're being robbed of what they paid in, even though a lot of people are getting more than they ever paid in. So the fact is, Social Security really wasn't begun for the purpose that it has evolved into. And so now people would get mad if you try to cut back. I mean, you have to do something. You have to raise.
+The people, if Social Security was put on any kind of rational basis, you'd have a rev- by the old folks because they'd say that they're being robbed of what they paid in, even though a lot of people are getting more than they ever paid in. So the fact is, Social Security really wasn't begun for the purpose that it has evolved into. And so now people would get mad if you try to cut back. I mean, you have to do something. You have to raise.
 
 [01:51:11] Art Bell:  
 My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pay people from now for the next 30 or 40 years with no problem at all.
@@ -1758,10 +1752,16 @@ How do you think this is going to wind up? In other words, is he going to end up
 Well, I live in Ohio, Art.
 
 [01:54:12] Art Bell:  
-Oh, yeah,
+Oh!
 
-[01:54:14] Caller 23:  
-And so I don't. Kasich has this pipe dream; he's going to take Ohio. He's not. He's a good governor, and he was a good congressman.
+[01:54:12] Caller 23:  
+And, yeah. And so I don't- Kasich has this pipe dream; he's going to take Ohio. He's not. He's a good governor,
+
+[01:54:20] Art Bell:  
+Mm-hmm.
+
+[01:54:21] Caller 23:  
+And he was a good congressman.
 
 [01:54:23] Art Bell:  
 The latest polls show Kasich getting pretty close to Trump.
@@ -1843,7 +1843,13 @@ All right, all right. I appreciate your call, sir. But that was a Trump screw-up
 I don't think that Trump is racist. Okay, let me get that much out. I don't believe that Trump is racist, but I think for political strategic reasons he did not do what he had done every time previously, and that was to, he wanted to generate headlines. That's what the guy is doing. It's all about news cycles, owning news cycles, and oh baby, he owns them. No question about that. He really, really owns news cycles. But that was costly. You know, a lot of his stuff hasn't been that costly, but that was costly. I, in my heart, I don't think he's a racist at all. But I think that not answering that question in a timely manner made people wonder, and that was a goof. That was a big goof on his part, my opinion. Hello there, you're on the air.
 
 [01:59:07] Caller 24:  
-Hey there, Art. Hey, I want to transition from this. Here we are listening to your program, and you're coming back, and the one or two programs that are like it, and if we really listen to the guests that you've had on through the years, and others have had on, Jesse Ventura got it right. It's DemoCRIPS and ReBLOODlicans. It's a couple of gangs. They have nothing to do with the Constitution or the way our country runs. And here we are being laughed at. If we do have human hybrids, like one of your guests talked about this year, if we do have extraterrestrial races, some of whom may not have our best interest in mind, some who may want to enslave us. If we have all this going on, they're laughing at us for talking about men that won't really have enough power to do that much. What do you say to that? You know.
+Hey there, Art. Hey, I want to transition from this. Here we are listening to your program, and you're coming back, and the one or two programs that are like it, and if we really listen to the guests that you've had on through the years, and others have had on, Jesse Ventura got it right. It's DemoCRIPS and ReBLOODlicans. It's a couple of gangs. They have nothing to do with the Constitution or the way our country runs. And here we are being laughed at. If we do have human hybrids, like one of your guests talked about this year, if we do have extraterrestrial races, some of whom may not have our best interest in mind, some who may want to enslave us. If we have all this going on, they're laughing at us for talking about men that won't really have enough power to do that much.
+
+[01:59:59] Art Bell:  
+Hmm.
+
+[02:00:00] Caller 24:  
+What do you say to that? You know.
 
 [02:00:02] Art Bell:  
 Well, I say that if we have this human alien hybrid thing going on, then yeah, the rest of it doesn't matter much.
@@ -2174,10 +2180,10 @@ Kind of like the same need we'd have if we had a flying car.
 Yeah. Oh, that'd be great.
 
 [02:13:49] Art Bell:  
-Oh,
+Oh, I know.
 
 [02:13:49] Caller 28 (Camintosh):  
-I know. I'm just waiting for my Tesla 3D.
+I'm just waiting for my Tesla 3D.
 
 [02:13:52] Art Bell:  
 I know. Where's my flying car?

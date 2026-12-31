@@ -47,7 +47,13 @@ Then the Jet Propulsion Lab in California did a recalculation and said that XF11
 Linda, one question: that 48-hour was it lead time?
 
 [00:05:52] Linda Moulton Howe:  
-Yeah, well, that they yeah that they would like at least to put a 48-hour cushion now between when something's discovered and scientists saying that something may be headed this way.
+Yeah.
+
+[00:05:53] Art Bell:  
+Uh-huh.
+
+[00:05:53] Linda Moulton Howe:  
+Well, that they- yeah, that they would like at least to put a 48-hour cushion now between when something's discovered and scientists saying that something may be headed this way.
 
 [00:06:01] Art Bell:  
 Would that include something headed this way only 47 hours out?
@@ -152,7 +158,7 @@ Oh, and he said, Dr. Tagliaferri said he wouldn't even get in a plane between De
 Yeah, but is that an attitude or what? I mean, you're not even going to go to work on it until it arrives,
 
 [00:17:15] Linda Moulton Howe:  
-I don't know. We this we can really be in for some really strange.
+I don't know. We can really be in for some really strange computer problems.
 
 [00:17:21] Art Bell:  
 Yeah, they're going to wait and see what happens. Linda, give out your contact info.
@@ -476,7 +482,7 @@ Something unfolding that isn't pure ego and will. And Keith decided you should r
 Going back to my story, recalling that I was in a job which, oh, I had a great department. I had built this cable system and all the head end and microwave gear and all the rest of it. I had all these people working for me. I had benefits. You couldn't believe. I mean, it was the job, you know, for Times Mirror Corporation, as a matter of fact. And I threw it all away. I threw it all away on a synchronistic moment
 
 [00:46:28] Phil Cousineau:  
-Because the former life didn't move your soul, and so you see, I call my book Soul Moments precisely for that, because that's what we have to trust in life: that the encounter, the hunch, the intuition, the dream that moves us from the inauthentic to the authentic life. Let me give you another story in the book that is scary because of its implications. A friend of mine that I worked with on a documentary film many years ago is a doctor in San Diego, and he tells me that he at one time he remembered that he had delivered 1,000 babies. It was a very, very successful career in medicine before he went into film, but he had an encounter with a young child in which he almost lost the child on the operating table, and then he felt some tremendous sense of force that came into him and gave him a sense of clarity as a doctor, a surgeon, a healer that he had never felt before, and he saved the boy's little life on the operating table. Well, there's an uncanny moment like we've been talking about. Now the question is, what do you do with that moment? Right? You just throw it away and say, well, that was strange. I can't explain it, but ah, these things happen. Well, well, this doctor, a friend of mine, he felt that this power actually came from a certain place. So he got in his car outside of this hospital and he drove to a point near the famous Scripps Institute in San Diego, went up to the headlands overlooking the Pacific Ocean there, and he had some intuition that the power that he had just felt to save this boy came from this exact spot. Well, he made a vow at that moment to dedicate the rest of his life to helping save children, especially children that had deep economic problems in the family with deep problems economically. And yet, and yet, and yet, one thing led to another, and he was never able to do that. He had vowed to actually build a hospital up there on that hill. He couldn't do it. He led to one thing to another to another. Well, years later, who's the man who discovered the polio vaccine? Salk.
+Because the former life didn't move your soul, and so you see, I call my book Soul Moments precisely for that, because that's what we have to trust in life: that the encounter, the hunch, the intuition, the dream that moves us from the inauthentic to the authentic life. Let me give you another story in the book that is scary because of its implications. A friend of mine that I worked with on a documentary film many years ago is a doctor in San Diego, and he tells me that he at one time he remembered that he had delivered 1,000 babies. It was a very, very successful career in medicine before he went into film, but he had an encounter with a young child in which he almost lost the child on the operating table, and then he felt some tremendous sense of force that came into him and gave him a sense of clarity as a doctor, a surgeon, a healer that he had never felt before, and he saved the boy's little life on the operating table. Well, there's an uncanny moment like we've been talking about. Now the question is, what do you do with that moment? Right? You just throw it away and say, well, that was strange. I can't explain it, but ah, these things happen. Well, well, this doctor, a friend of mine, he felt that this power actually came from a certain place. So he got in his car outside of this hospital and he drove to a point near the famous Scripps Institute in San Diego, went up to the headlands overlooking the Pacific Ocean there, and he had some intuition that the power that he had just felt to save this boy came from this exact spot. Well, he made a vow at that moment to dedicate the rest of his life to helping save children, especially children that had deep economic problems in the family with deep problems economically. And yet, and yet, and yet, one thing led to another, and he was never able to do that. He had vowed to actually build a hospital up there on that hill. He couldn't do it. He led to one thing to another to another. Well, years later, who's the man who discovered the polio vaccine? Salk, right?
 
 [00:48:45] Art Bell:  
 Salk. Doctor Salk.
@@ -551,7 +557,7 @@ There is another category that I don't understand, and this would be people who 
 Well, you clicked on the word right there. That's why I call the synchronicities meaningful coincidences. If it's clever, if it's hip, if it's cosmic, so what? It doesn't mean too much. But meaning is the thing that transfigures our lives. And if you are worth a billion dollars, but you're miserable and you can't sleep at night, then it means less than zero, like the book title says. So the question is, where do you go for your meaning?
 
 [00:55:52] Art Bell:  
-You follow your bliss. But apparently some who don't still achieve, as Ted Turner, great material success, great material success, and that would seem to be the exception because those who don't follow their bliss rarely do. And yet here are a few who achieve it, and though even though they get to Somehow, I guess, in their heart, their soul really wasn't what they wanted, and they and so they're not having any fun with it.
+You follow your bliss. But apparently some who don't still achieve, as Ted Turner, great material success, great material success, and that would seem to be the exception because those who don't follow their bliss rarely do. And yet here are a few who achieve it, and even though they get to it, it somehow, I guess, in their heart, their soul really wasn't what they wanted, and so they're not having any fun with it.
 
 [00:56:24] Phil Cousineau:  
 I subscribe to Albert Schweitzer's maxim. Remember Schweitzer, the humanitarian doctor in Africa.
@@ -692,7 +698,13 @@ That's very poetic. That's beautiful.
 Well, maybe it's a fascinating, fascinating a topic, and I just how many other people write about this? How many other people are investigating synchronicity? As are you?
 
 [01:13:05] Phil Cousineau:  
-Well, coincidentally enough, and I actually expected this to happen when my book finally came out. There were another three or so that came out in the market about the same time, and I nobody really from my specific point of view where I concentrate on the stories. You know, there are physicists who are writing on this now, and they're talking about warps in time and space, which is one reason why this can happen, or space-time foam, or some friends of mine actually asked Stephen, the physicist Stephen Hawking, a question for me recently. They had dinner with him and they asked him, for me, about synchronicity, and he deliberated on it for a while, as you might imagine he would, and he finally said, "Well, it may be an example of what I am believing now is a power for human beings, and that is remembering the future." Isn't that a beautiful phrase?
+Well, coincidentally enough, and I actually expected this to happen when my book finally came out. There were another three or so that came out in the market about the same time, and I nobody really from my specific point of view where I concentrate on the stories. You know, there are physicists who are writing on this now, and they're talking about warps in time and space, which is one reason why this can happen, or space-time foam, or some friends of mine actually asked Stephen, the physicist Stephen Hawking, a question for me recently. They had dinner with him and they asked him, for me, about synchronicity, and he deliberated on it for a while, as you might imagine he would, and he finally said, "Well, it may be an example of what I am believing now is a power for human beings, and that is remembering the future."
+
+[01:13:59] Art Bell:  
+Mm-hmm.
+
+[01:14:00] Phil Cousineau:  
+Isn't that a beautiful phrase?
 
 [01:14:01] Art Bell:  
 Yes, of course.
@@ -959,7 +971,10 @@ All right, listen, ma'am, we're at the bottom of the hour. I've got to break it 
 Okay, well...
 
 [01:34:47] Art Bell:  
-I think that I've got the picture. Hold on, we'll pick it up after the break. This is Dreamland. Oh, Phil, do you think that the mere consideration of the concept of synchronicity in itself will cause an occurrence?
+I think that I've got the picture. Hold on, we'll pick it up after the break. This is Dreamland.
+
+[01:35:01] Art Bell:  
+Oh, Phil, do you think that the mere consideration of the concept of synchronicity in itself will cause an occurrence?
 
 [01:35:14] Phil Cousineau:  
 Not cause, because remember in the original definition these are coincidences that have no known cause. If you believe that God caused you to come together with the love of your life or brought about the new job change, or if you believe in literal angels, angels as messengers,
@@ -1088,7 +1103,13 @@ I'm calling you from Las Vegas, Nevada.
 All right.
 
 [01:42:31] Caller 5:  
-Great. I just wanted to share a couple of things. You just mentioned Doctor Zhivago, and one of the analogies I always use when I talk about synchronicity is James Bond. Now, if you take away all the special effects and things. What you have is a man with a mission, and he stays focused on the mission, and things just work out. But that's not why I called to tell you that. The reason that I called was that I've been on my own synchronicity research line for some time, and one of the things I do is collect watches. I bought the astrology watch that you were selling years ago, and one of the watches that I got was a fishing time watch, and I use that watch. Now, what that watch does is it maps the diurnal cycle of the moon. So every rotation of the moon around the earth, if you will, it stops. It doesn't stop, but it there are four quadrants: moonset, moon noon, moonrise, and I forget what the other one's called, but they're spaced apart four four hours and 50 minutes or whatever it is. Now I started setting that alarm just for the exercise of setting the alarm, and I noticed things would happen like within 10 minutes, 5 to 10 minutes of the alarm. Interesting things like the tension of the day would break. For example, I was in a conference room in a business meeting with a bunch of people in a very oppressive day, and people snapping at each other and so forth. And someone in that meeting said something funny, and then just a split second later, everyone started laughing, and the whole pressure of the day was lifted, and my alarm watch goes off at the same time. Now I started doing that daily. I did this for probably six months to a year, and I noticed that right about when that alarm went off, interesting synchronetic things would happen. Someone would just come up to me and say, "I've been looking for you all day," and I could stand literally stand on the street corner and watch the alarm go off, have those kinds of things happening.
+Great. I just wanted to share a couple of things. You just mentioned Doctor Zhivago.
+
+[01:42:36] Art Bell:  
+Mm-hmm.
+
+[01:42:36] Caller 5:  
+And one of the analogies I always use when I talk about synchronicity is James Bond. Now, if you take away all the special effects and things. What you have is a man with a mission, and he stays focused on the mission, and things just work out. But that's not why I called to tell you that. The reason that I called was that I've been on my own synchronicity research line for some time, and one of the things I do is collect watches. I bought the astrology watch that you were selling years ago, and one of the watches that I got was a fishing time watch, and I use that watch. Now, what that watch does is it maps the diurnal cycle of the moon. So every rotation of the moon around the earth, if you will, it stops. It doesn't stop, but it there are four quadrants: moonset, moon noon, moonrise, and I forget what the other one's called, but they're spaced apart four four hours and 50 minutes or whatever it is. Now I started setting that alarm just for the exercise of setting the alarm, and I noticed things would happen like within 10 minutes, 5 to 10 minutes of the alarm. Interesting things like the tension of the day would break. For example, I was in a conference room in a business meeting with a bunch of people in a very oppressive day, and people snapping at each other and so forth. And someone in that meeting said something funny, and then just a split second later, everyone started laughing, and the whole pressure of the day was lifted, and my alarm watch goes off at the same time. Now I started doing that daily. I did this for probably six months to a year, and I noticed that right about when that alarm went off, interesting synchronetic things would happen. Someone would just come up to me and say, "I've been looking for you all day," and I could stand literally stand on the street corner and watch the alarm go off, have those kinds of things happening.
 
 [01:44:35] Art Bell:  
 Wow!

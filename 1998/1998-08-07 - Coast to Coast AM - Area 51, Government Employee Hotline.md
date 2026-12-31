@@ -4,7 +4,7 @@
 **Topics:** Area 51, Government Employee Hotline  
 
 [00:00:27] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, perhaps, dependent on your time zone. And there are so many from the Tahitian and Hawaiian Islands out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, way to the bowl and worldwide on the internet. Thanks to `Broadcast.com`. This is Coast to Coast AM, and I'm Art Bell. And tonight, as promised, as waited for by many, we are going to discuss Area 51, and we're going to talk to government employees who wish to spill their guts. Should be an interesting night. Now, it has been quite some time since I have done this. In my last foray into government agents in Area 51, the satellite which transmits my voice to you supposedly lost Earth lock, which is an interesting way of suggesting that the satellite suddenly moved and no longer knew where Earth was, right in the middle of a critical call. Now, coincidence, synchronicity, perhaps? I've got a little bit of a lead for you. Most of you know Matt Drudge, who writes for the Internet and probably annoys most of the mainstream media. I'm going to read you something that is just about to break this weekend. Now, a lot of people thought that Area 51 might have moved away, or perhaps to Utah or some other location. Wrong. Secret military bases, now employed at Area 51, underground installations, ultra secure manufacturing plants, secret labs that America needs to wage the Cold War, are still intact despite federal downsizing policies that have gutted many other military and civilian programs. But oh, not Area 51, folks. The Scripps Howard News Service, according to Drudge, is set to move a pair of features on its circuits this weekend. It will say that more than 1,850 federal civilian workers are currently employed at Area 51 in the southern Nevada desert, just over the hill from me, most in well-compensated jobs at several ultra-high-security facilities in and near the range. This really is one of the last big secret military bases in the U.S. It used to be that the Air Force tried to pretend that Area 51 did not exist. Actually, they still do. So, who works there? Non-government military observers believe that hundreds, or perhaps thousands, of military and civilian workers are employed in the desert facilities, taking daily flights from Las Vegas airfields into the base. Computer records appear to confirm this. Now, whatever is done at Area 51, officially designated the Nellis Air Force Bombing and Gunnery Range on Nevada maps, is certainly still done in secret. But Scripps suggests that the base is the testing grounds for America's most secret military machines, everything from our favorite 117 stealth fighter to, get this folks, electromagnetic pulse weapons. Now, do you remember the fellow who called my show? Who was actually shot down over Area 51? That might resonate. He claimed in the last frantic moments that it was an electromagnetic pulse weapon that did his aircraft in. Remember, the wire also explores the super secret Cheyenne Air Force and Army complex in the Rocky Mountains of Colorado. There are 6,658 employees there. Now, how in the world can Matt Drudge, or Scripps, or anybody else know the exact number of employees in Cheyenne Mountain? What do they do? Cheyenne Mountain operates military communications and navigation satellites. Ostensibly, it watches for the launch of any high-altitude missile system anywhere in the world. The center also tracks more than 8,500 objects in Earth orbit to warn manned space flights of possible collisions and assists the Justice Department and U.S. Customs in illegal drug interdiction programs, trying to track aircraft suspected of carrying dope. Isn't that interesting? So tonight, what we are going to do is to cast away all the normal news, and we are going to open these lines this night for Area 51 employees. Many of them, by the way, live very close to me. Many live in Pahrump. Many live in Las Vegas. Many of you, I'm sure, well, no doubt, have things that you would like to get off your chest. Things that you have seen and done at Area 51. Many of you who have penetrated or tried to penetrate Area 51 and seen things, and then another category as well: government employees, people who work for the government at various secret installations around the country, and know things that you would like to get off your chest. So that is going to be the business of the night. Area 51 employees and government employees who wish to sing. All of that coming directly ahead. We'll be right back.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, perhaps, dependent on your time zone. And there are so many from the Tahitian and Hawaiian Islands out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the Pole, and worldwide on the internet. Thanks to `Broadcast.com`. This is Coast to Coast AM, and I'm Art Bell. And tonight, as promised, as waited for by many, we are going to discuss Area 51, and we're going to talk to government employees who wish to spill their guts. Should be an interesting night. Now, it has been quite some time since I have done this. In my last foray into government agents in Area 51, the satellite which transmits my voice to you supposedly lost Earth lock, which is an interesting way of suggesting that the satellite suddenly moved and no longer knew where Earth was, right in the middle of a critical call. Now, coincidence, synchronicity, perhaps? I've got a little bit of a lead for you. Most of you know Matt Drudge, who writes for the Internet and probably annoys most of the mainstream media. I'm going to read you something that is just about to break this weekend. Now, a lot of people thought that Area 51 might have moved away, or perhaps to Utah or some other location. Wrong. Secret military bases, now employed at Area 51, underground installations, ultra secure manufacturing plants, secret labs that America needs to wage the Cold War, are still intact despite federal downsizing policies that have gutted many other military and civilian programs. But oh, not Area 51, folks. The Scripps Howard News Service, according to Drudge, is set to move a pair of features on its circuits this weekend. It will say that more than 1,850 federal civilian workers are currently employed at Area 51 in the southern Nevada desert, just over the hill from me, most in well-compensated jobs at several ultra-high-security facilities in and near the range. This really is one of the last big secret military bases in the U.S. It used to be that the Air Force tried to pretend that Area 51 did not exist. Actually, they still do. So, who works there? Non-government military observers believe that hundreds, or perhaps thousands, of military and civilian workers are employed in the desert facilities, taking daily flights from Las Vegas airfields into the base. Computer records appear to confirm this. Now, whatever is done at Area 51, officially designated the Nellis Air Force Bombing and Gunnery Range on Nevada maps, is certainly still done in secret. But Scripps suggests that the base is the testing grounds for America's most secret military machines, everything from our favorite 117 stealth fighter to, get this folks, electromagnetic pulse weapons. Now, do you remember the fellow who called my show? Who was actually shot down over Area 51? That might resonate. He claimed in the last frantic moments that it was an electromagnetic pulse weapon that did his aircraft in. Remember, the wire also explores the super secret Cheyenne Air Force and Army complex in the Rocky Mountains of Colorado. There are 6,658 employees there. Now, how in the world can Matt Drudge, or Scripps, or anybody else know the exact number of employees in Cheyenne Mountain? What do they do? Cheyenne Mountain operates military communications and navigation satellites. Ostensibly, it watches for the launch of any high-altitude missile system anywhere in the world. The center also tracks more than 8,500 objects in Earth orbit to warn manned space flights of possible collisions and assists the Justice Department and U.S. Customs in illegal drug interdiction programs, trying to track aircraft suspected of carrying dope. Isn't that interesting? So tonight, what we are going to do is to cast away all the normal news, and we are going to open these lines this night for Area 51 employees. Many of them, by the way, live very close to me. Many live in Pahrump. Many live in Las Vegas. Many of you, I'm sure, well, no doubt, have things that you would like to get off your chest. Things that you have seen and done at Area 51. Many of you who have penetrated or tried to penetrate Area 51 and seen things, and then another category as well: government employees, people who work for the government at various secret installations around the country, and know things that you would like to get off your chest. So that is going to be the business of the night. Area 51 employees and government employees who wish to sing. All of that coming directly ahead. We'll be right back.
 
 [00:07:21] Art Bell:  
 All right, now I'm going to repeat this one more time because people are not listening tonight. For until I say otherwise, all of my lines are devoted to those of you who are either current government employees and wish to sing about whatever any song you would wish to sing. Those of you who have been or are currently employed by Area 51, that non-existent base over the hill from me, all of my lines are devoted to that. So everybody else, sit back and listen, and let those who do fit into one of those categories get through on any of the lines. Let us begin. On the first-time caller line, you are on the air. Good morning.
@@ -739,19 +739,25 @@ Yeah, I had the clearance. I mean, I was eligible to see it.
 How are you able to now safely talk about it without fear of, you know, men in black or whatever?
 
 [00:28:03] Caller 5:  
-I'll take my chances, but I'm pretty certain that your phone is secure tonight, and it is. It's and they can't do any tracing. And I'm pretty sure over the years my phone's been bugged because of all the projects that I worked on that were in the black world.
+I'll take my chances, but I'm pretty certain that your phone is secure tonight, and they-
+
+[00:28:07] Art Bell:  
+It is. It's secure.
+
+[00:28:08] Caller 5:  
+And they can't do any tracing. And I'm pretty sure over the years my phone's been bugged because of all the projects that I worked on that were in the black world.
 
 [00:28:18] Art Bell:  
 Why have you decided to talk about this? I mean, particularly about specific composites. You're saying things I've never heard before.
 
 [00:28:27] Caller 5:  
-Well, you're talking about Area 51, and knows what goes on over there, and in my world, Area 51 doesn't exist.
+Well, you're talking about Area 51, and everybody knows what goes on over there, and in my world, Area 51 doesn't exist, or never existed. And, uh-
 
-[00:28:35] Art Bell:  
-They never existed. And in my world, it's just over the mountain to the.
+[00:28:37] Art Bell:  
+In my world, it's just over the mountain to the-
 
 [00:28:38] Caller 5:  
-I know exactly where you are, and I know in relationship to Area 51 is.
+And I know exactly where you are, and I know in relationship to Area 51 is.
 
 [00:28:43] Art Bell:  
 Yes.
@@ -973,13 +979,19 @@ Well.
 You haven't said anything yet that they would care about. We'll be right back.
 
 [00:35:33] Art Bell:  
-This frequently, but let me read you yet another fax I have, and I will try making a call. All right, Art. I worked at Area 51 for 15 years, and would like to talk to you about what really went on there. I worked in base ops. I'm also involved in the class action suit against the government. I can be reached tonight at the phone. He gives me a number, which, by the way, is a Nevada number, a work number. Please, he says, don't give out my number, which I certainly will not do. But I am now going to try to place a call to this gentleman, and we'll see if there's anything to it. Nothing like radio on the fly, huh? Now let's see if we can get him. Hold on here. We'll try. Anything's worth a shot here. This may go nowhere at all. But his name is Fred, or he calls himself Fred. We'll see if he's really at the number. He suggests he's at ABC. Hello there.
+This frequently, but let me read you yet another fax I have, and I will try making a call. All right, Art. I worked at Area 51 for 15 years, and would like to talk to you about what really went on there. I worked in base ops. I'm also involved in the class action suit against the government. I can be reached tonight at the phone. He gives me a number, which, by the way, is a Nevada number, a work number. Please, he says, don't give out my number, which I certainly will not do. But I am now going to try to place a call to this gentleman, and we'll see if there's anything to it. Nothing like radio on the fly, huh? Now let's see if we can get him. Hold on here. We'll try. Anything's worth a shot here. This may go nowhere at all. But his name is Fred, or he calls himself Fred. We'll see if he's really at the number he suggests he's at.
+
+[00:36:40] Caller 7 (Fred):  
+ABC?
+
+[00:36:41] Art Bell:  
+Hello there.
 
 [00:36:42] Caller 7 (Fred):  
 Yeah.
 
 [00:36:43] Art Bell:  
-Hello, Fred.
+Hello, ABC. Uh, Fred?
 
 [00:36:45] Caller 7 (Fred):  
 Yep.
@@ -1141,7 +1153,13 @@ Yeah. Well, you know, I'm here to tell you one thing. I've never in my life seen
 Like a star.
 
 [00:43:02] Caller 7 (Fred):  
-Like a star, but it was that at sundown, and I figured, well, maybe this might be a satellite, for instance. But there were five of them, and there were sort of three of them were abreast, two of them were trailing, and they went from horizon to say mid horizon or mid vertical sky, yes, in about well maybe 15 to 20 seconds, and then we were looking at and saying, "Boy, this is really something. We've never seen anything quite like five satellites grouped like this." And then the two that were trailing did a 90 degree and went to the east.
+Like a star, but it was that at sundown, and I figured, well, maybe this might be a satellite, for instance. But there were five of them, and there were sort of three of them were abreast, two of them were trailing, and they went from horizon to say mid horizon or mid vertical sky.
+
+[00:43:23] Art Bell:  
+Yes.
+
+[00:43:24] Caller 7 (Fred):  
+In about, well, maybe 15 to 20 seconds, and then we were looking at and saying, "Boy, this is really something. We've never seen anything quite like five satellites grouped like this." And then the two that were trailing did a 90 degree and went to the east.
 
 [00:43:40] Art Bell:  
 Huh. Satellites don't do that.
@@ -1201,10 +1219,16 @@ I don't know. It's always difficult to say, you know, what might happen in a sit
 Well, as you know, for years and years, the government, and as far as I still know, as far as I know now, it is still true. The government says there is no such area as Area 51.
 
 [00:46:17] Caller 7 (Fred):  
-Yeah, that's a big chuckle, though, isn't it, Art? If you ever been, I guess that to the place they used to call Freedom Ridge, which became popular, you know, right at the end of there. You know, everyone knows it. There, you know. Yeah, it's in documents. It's on TV, things like that.
+Yeah, that's a big chuckle, though, isn't it, Art? If you ever been, I guess that to the place they used to call Freedom Ridge, which became popular, you know, right at the end of there. It was, you know, everyone knows it's there, you know. Yeah, it's in documents. It's on TV, things like that.
 
 [00:46:39] Art Bell:  
-Fred, thank you. All right, see you later. Stay out of trouble. West of the Rockies, you're on the air. Hello.
+Fred, thank you.
+
+[00:46:40] Caller 7 (Fred):  
+All right. See you later, Art.
+
+[00:46:42] Art Bell:  
+Stay out of trouble. West of the Rockies, you're on the air. Hello.
 
 [00:46:47] Caller 8:  
 Hi, Art.
@@ -1444,16 +1468,28 @@ I cast reason aside and I admit it, and but I'm not sorry I did it. I'm sorry I 
 Oh my!
 
 [00:53:00] Caller 9:  
-Now there's no known photograph, of course, of Papoose Lake except from taken from some Mount Stirling, I believe, 50 some miles away. Yes, there's computer-generated photographs.
+Now there's no known photograph, of course, of Papoose Lake except from taken from some Mount Stirling, I believe, 50 some miles away.
+
+[00:53:08] Art Bell:  
+Yes.
+
+[00:53:08] Caller 9:  
+There's computer-generated photographs, of course.
 
 [00:53:10] Art Bell:  
 Now, did you have a camera with you?
 
 [00:53:13] Caller 9:  
-Yes, I did, and I've got. I've got magnificent color photographs of this place, and I don't believe you know. I've been accused by people that I've done a disservice to my country. That I've what have you done? What security?
+Yes, I did, and I've got. I've got magnificent color photographs of this place, and I don't believe, you know, I've been accused by people that I've done a disservice to my country, that I've-
+
+[00:53:28] Art Bell:  
+What have you done? What-
+
+[00:53:28] Caller 9:  
+compromised national security.
 
 [00:53:30] Art Bell:  
-What have you done with these photographs?
+What have you done with these photographs, sir?
 
 [00:53:32] Caller 9:  
 I've done nothing with it. I intend, and I have a book proposal with, oh, the Jeff Herman Agency in New York. The book will be called Forbidden Journey, and I hope to include those photographs, but I will not do so, you know, until I am assured that they will not, and I don't believe they will show anything that would, you know, compromise national security.
@@ -1462,7 +1498,13 @@ I've done nothing with it. I intend, and I have a book proposal with, oh, the Je
 Now, well, Without describing specifically what's in the photographs,
 
 [00:54:05] Caller 9:  
-It's a magnificent, clear photograph of Papoose Lake taken in the daytime. Now, in the and in the daytime, and I had a powerful set of binoculars. Yes, it looked like a dry lake bed to me. Nothing else.
+It's a magnificent, clear photograph of Papoose Lake taken in the daytime. Now, in the and in the daytime, and I had a powerful set of binoculars.
+
+[00:54:15] Art Bell:  
+Yes.
+
+[00:54:15] Caller 9:  
+It looked like a dry lake bed to me. Nothing else.
 
 [00:54:18] Art Bell:  
 Well, that's what it is.
@@ -1528,7 +1570,13 @@ I was in there a week.
 Oh boy, talk about forbidden archaeology!
 
 [00:57:11] Caller 9:  
-Oh, I mean, I'll tell you right now, Art. I mean, I have good backcountry skills, but I was very, very lucky. I anyone who's contemplating storming the ramparts of Area 51, think again. Yup. These guys are in there with weapons of war, and they will and they can. They kill. They can kill you. And I felt just something about the way I saw many guards, and I saw them. Most of them, fortunately, from a distance. Although not always, something about the way they carried themselves. I think if they'd have caught me in there, that they'd lit me up like a Roman candle.
+Oh, I mean, I'll tell you right now, Art. I mean, I have good backcountry skills, but I was very, very lucky. I anyone who's contemplating storming the ramparts of Area 51, think again.
+
+[00:57:22] Art Bell:  
+Yup.
+
+[00:57:22] Caller 9:  
+These guys are in there with weapons of war, and they will and they can. They kill. They can kill you. And I felt just something about the way I saw many guards, and I saw them. Most of them, fortunately, from a distance. Although not always, something about the way they carried themselves. I think if they'd have caught me in there, that they'd lit me up like a Roman candle.
 
 [00:57:45] Art Bell:  
 I understand. Now, I want to try something out on you. You have these remarkably clear photographs.

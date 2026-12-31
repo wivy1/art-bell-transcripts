@@ -891,7 +891,13 @@ And something happened to me, Father. It's there was no humming, there was no fe
 No, no, that was an out-of-body experience in the technical sense of the word. Not that you left your body, but it does happen. It would be very interesting. Sometime you must scribble on a bit of paper the name of the place you were sleeping in. And what part of Paris?
 
 [01:32:39] Art Bell:  
-I didn't want to. I didn't. It was so amazing and so startling and so overwhelming that I wanted. I wanted to have it again right away. I didn't want to.
+I didn't want to. I didn't. It was so amazing and so startling and so overwhelming-
+
+[01:32:48] Malachi Martin:  
+And joyful.
+
+[01:32:48] Art Bell:  
+That I wanted. I wanted to have it again right away. I didn't want to-
 
 [01:32:51] Malachi Martin:  
 I know, lose it. But you can't. You can't recall it. You can't call it back. You can't make it rehappen all over again. No, it is genuine, and you it didn't. You weren't able to recall it. I must tell you, Art, if that does happen to you, it's a privilege, and because it is joy making, and exhilaration making, and ultimately peacemaking and confidence making, it is from God.

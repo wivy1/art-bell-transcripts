@@ -71,10 +71,10 @@ Well, it took us about a year, so don't feel bad.
 Let's call it Poco for my benefit. You were headed to Mount Poco or to the base of it, to set up an encampment, and it's a long story regarding UFOs in Mexico, and a lot of the audience out there has not heard it, so I guess we'll have to fill in the background. But anyway, you were there to look for some of these UFOs that seem attracted to the area volcanoes. Correct?
 
 [00:06:48] Lee Elders:  
-Absolutely. That has been a hot zone for five years, six years in that area. We first got wind of it when a police comandante of the Puebla task force set up a investigation one night. He thought there was some drug planes flying between the two volcanoes. Ah,
+Absolutely. That has been a hot zone for five years, six years in that area. We first got wind of it when a police comandante of the Puebla task force set up a investigation one night. He thought there was some drug planes flying between the two volcanoes up there.
 
 [00:07:11] Art Bell:  
-Drug planes.
+Ah, drug planes.
 
 [00:07:12] Lee Elders:  
 Yeah, he thought some DC run DC-3 runs were taking place. So they set up an elaborate camera system, hoping to get the number of the planes, the serial numbers, that type of thing. And instead, they filmed a very unusual disc-shaped object with portals or lights and an intense light source coming from it. So the area is quite popular for UFO watch. A lot of people in the area go out there, and they're very rarely disappointed. So that's why we went there to set up a base camp.
@@ -425,7 +425,7 @@ She described it as being roughly three and a half feet tall.
 Yeah,
 
 [00:42:41] Lee Elders:  
-Had a bat-like looking face, had fiery eyes, three or four claws. She couldn't remember on each hand, and it seemed to move very quickly. It seemed to be very clever. She kept saying it was very clever, and when she was fighting it off, she said that the body structure of it almost felt like jelly or yellow.
+Had a bat-like looking face, had fiery eyes, three or four claws. She couldn't remember on each hand, and it seemed to move very quickly. It seemed to be very clever. She kept saying it was very clever, and when she was fighting it off, she said that the body structure of it almost felt like jelly or Jell-O.
 
 [00:43:08] Art Bell:  
 Really?
@@ -538,8 +538,11 @@ Sure.
 [00:48:51] Lee Elders:  
 Number two, some people believe they're connected with UFOs, but when you go back to the early Sasquatch stories, that was prevalent then too. It was connected to UFO activity.
 
+[00:49:02] Art Bell:  
+Uh-huh.
+
 [00:49:02] Lee Elders:  
-Huh. I don't know if this is true or not. The third theory I've heard is it's come out of the earth, through a cave or something. It's probably been landlocked for many centuries.
+I don't know if this is true or not. The third theory I've heard is it's come out of the earth, through a cave or something. It's probably been landlocked for many centuries.
 
 [00:49:15] Art Bell:  
 In other words, something that came up out of the ground.
@@ -625,8 +628,11 @@ Oh, whoa! It's 24 million people packed into a valley surrounded by huge volcano
 [00:57:20] Lee Elders:  
 And also, you can't eat any vegetables within a 50-mile radius of Mexico City. There's tremendous eye irritation. I experienced that every time I went into the city. I might add, Jaime's house is in the forest overlooking the city.
 
+[00:57:38] Art Bell:  
+Uh-huh.
+
 [00:57:38] Lee Elders:  
-Huh. So we would leave every day, drop into the city from 8,500 feet down to 7,000, I guess it is, and it's just a choking, nauseous type situation. And the last three days we were there, there was an ozone alert. They canceled. They have an automobile program where each automobile has a different color. In other words, on one day, red tags cannot be driven in the city. So they thought this might help with the pollution. But the only problem is everybody buys two or three cars there among the wealthy people, so they can drive to the city.
+So we would leave every day, drop into the city from 8,500 feet down to 7,000, I guess it is, and it's just a choking, nauseous type situation. And the last three days we were there, there was an ozone alert. They canceled. They have an automobile program where each automobile has a different color. In other words, on one day, red tags cannot be driven in the city. So they thought this might help with the pollution. But the only problem is everybody buys two or three cars there among the wealthy people, so they can drive to the city.
 
 [00:58:16] Art Bell:  
 Right.
@@ -689,10 +695,16 @@ They appear there, they travel, they chart them on radar all the way into the vo
 All right, how good is the footage that you've got on your videotapes?
 
 [01:06:00] Lee Elders:  
-It's excellent. We have over, I guess, 200 video clips. We've called the best out of Mexico for the three video tapes we put out on Mexico, and some of it is just startling. We have formations, daylight footage of 24 ships in the air. I know,
+It's excellent. We have over, I guess, 200 video clips. We've culled the best out of Mexico for the three video tapes we put out on Mexico, and some of it is just startling. We have formations, daylight footage of 24 ships in the air.
 
 [01:06:19] Art Bell:  
-I know. I've seen it. It's absolutely mind-boggling. I mean, as one factor said, once you've seen this, it's hard not to believe. I mean, it's just simply hard not to believe. These are not faked photographs. This stuff is going on and has been seen by tens of thousands of people in Mexico. So no matter what your attitude about UFOs, this is really, really, really hard to ignore. As a matter of fact, it's so hard to ignore that I'm surprised that you have not been approached by Dr. Greer, or have you?
+I know.
+
+[01:06:20] Lee Elders:  
+Twenty-one.
+
+[01:06:20] Art Bell:  
+I know. I've seen it. It's absolutely mind-boggling. I mean, as one faxer said, once you've seen this, it's hard not to believe. I mean, it's just simply hard not to believe. These are not faked photographs. This stuff is going on and has been seen by tens of thousands of people in Mexico. So no matter what your attitude about UFOs, this is really, really, really hard to ignore. As a matter of fact, it's so hard to ignore that I'm surprised that you have not been approached by Dr. Greer, or have you?
 
 [01:06:52] Lee Elders:  
 We have been. In fact, Greer asked us if we would give him information about Mexico, which we did. We sent him one of our videotapes. I think two of our videotapes. He took an expedition to Mexico based on our findings and investigation. He camped out near the volcano when the volcano was dormant, and so they had a stakeout there one evening. But he spent time down there because of that activity going on.
@@ -830,7 +842,13 @@ Yes.
 And we rewound the tape just to the point before it flashed through, and step by step, you know, went into the desired frame, and my jaw hit the floor when I got what I consider a very clear picture of a stereotypical flying saucer. And I didn't necessarily believe in these things, but being the photographer, it's kind of hard to dismiss it.
 
 [01:18:21] Art Bell:  
-I hear you. And
+I hear you.
+
+[01:18:22] John Bro Wilkie:  
+And that wa-
+
+[01:18:22] Art Bell:  
+All-
 
 [01:18:22] John Bro Wilkie:  
 That was the beginning.
@@ -887,13 +905,19 @@ No.
 It's nothing that I've ever seen before.
 
 [01:20:32] Lee Elders:  
-I have a question, if I may, for John. John, when you were rewinding your video, did you do frame by frame analysis, especially off these two photographs that are on Art's web page? As did you examine the frames prior to that and after that? Do we have any disappearance occurring?
+I have a question, if I may, for John. John, when you were rewinding your video, did you do frame by frame analysis, especially off these two photographs that are on Art's web page? As did you examine the frames prior to that and after that? Do we
+
+[01:20:51] John Bro Wilkie:  
+Well-
+
+[01:20:51] Lee Elders:  
+Have any disappearance occurring?
 
 [01:20:54] John Bro Wilkie:  
-Oh, I could go on and on with that, Lee. I could tie some things together for you. Well,
+Oh, I could go on and on with that, Lee. I could tie some things together for you.
 
 [01:20:58] Art Bell:  
-That's a specific question.
+Well, that's a specific question.
 
 [01:20:59] John Bro Wilkie:  
 We I've gone through so many frames now. You said, do things blink in and out?

@@ -2045,7 +2045,13 @@ All right. Well, they have the ICC, Interstate Commerce Commission, that properl
 Well, yeah, basically that. And then also something else too. When you go up into the woodlands area up in the United States, yes. Have you ever seen any of these signs on these trees that say that you cannot stay here any longer in such and such a time? Like I think it's 14 days. I think it is. You have to move. You ever seen them?
 
 [02:21:27] Art Bell:  
-Yeah. Yeah. You know. I just you know. I mean, I I don't the things that you have named. I thank you for the call, but the things you have named, I don't consider to be a communist country or a fascist country because there are some rules and regulations about how long you can stay parked in one place, or the fact that you've got to go on some scales or something like that. I don't think you're describing a country so horrible that the people should take arms and overthrow their government and their constitution. I'll tell you. I think that more people should travel. That's what I think. That you should go to another country so that you understand that travel is not. See how can I put this so you can understand it? Travel. I mean, China, for example. You don't travel wherever you want to go in China. You're watched every inch of the way. The Chinese themselves cannot travel from place to place without permission. It's not just China; it's many, many nations in the world. We don't have absolute freedom here, and I guess that's what some people are talking about—absolute freedom. Well, I should be able to go anywhere I want to go and do anything I want to do. That sort of thing. Oh,
+Yeah.
+
+[02:21:28] Caller 35 (Ken):  
+Yeah. You know, I just, you know.
+
+[02:21:30] Art Bell:  
+I mean, I don't- The things that you have named. I thank you for the call, but the things you have named, I don't consider to be a communist country or a fascist country because there are some rules and regulations about how long you can stay parked in one place, or the fact that you've got to go on some scales or something like that. I don't think you're describing a country so horrible that the people should take arms and overthrow their government and their constitution. I'll tell you. I think that more people should travel. That's what I think. That you should go to another country so that you understand that travel is not. See how can I put this so you can understand it? Travel. I mean, China, for example. You don't travel wherever you want to go in China. You're watched every inch of the way. The Chinese themselves cannot travel from place to place without permission. It's not just China; it's many, many nations in the world. We don't have absolute freedom here, and I guess that's what some people are talking about—absolute freedom. Well, I should be able to go anywhere I want to go and do anything I want to do. That sort of thing. Oh,
 
 [02:22:59] Art Bell:  
 West of the Rockies, you're on the air. Good morning.
@@ -2234,22 +2240,28 @@ Huh.
 That's the best way I can describe it. And I remember standing there with somebody, which I would consider my soulmate. And then to me,
 
 [02:30:52] Art Bell:  
-That that was not cellmate, soulmate. Yeah,
+That was not cellmate, soulmate.
 
 [02:30:54] Caller 38 (Sierra):  
-Soulmate, soulmate. This is honest God's truth. And I remember a gentleman walking over to me, which in my eyes was God, and he told me I had to go back, and I didn't want to. And I I said, well, why? And the way I look at it, you're put here every lifetime we live. It's like a classroom, say kindergarten through college.
+Yeah, soulmate, soulmate. This is honest God's truth. And I remember a gentleman walking over to me, which in my eyes was God, and he told me I had to go back, and I didn't want to. And I I said, well, why? And the way I look at it, you're put here every lifetime we live. It's like a classroom, say kindergarten through college.
 
 [02:31:19] Art Bell:  
 Indeed.
 
 [02:31:19] Caller 38 (Sierra):  
-And we keep coming back until we learn all our lessons. And evidently there was a glitch, so I had to come back. And I remember my soulmate telling me that I would see him briefly,
+And we keep coming back until we learn all our lessons. And evidently there was a glitch, so I had to come back. And I remember my soulmate telling me that I would see him briefly-
 
 [02:31:29] Art Bell:  
-kind of like kind of like flunking in school.
+Kind of like-
+
+[02:31:29] Caller 38 (Sierra):  
+During this-
+
+[02:31:30] Art Bell:  
+Kind of like flunking in school.
 
 [02:31:32] Caller 38 (Sierra):  
-What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me.
+Yeah, that or almost like a computer glitch. I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me.
 
 [02:32:37] Art Bell:  
 It's amazing.

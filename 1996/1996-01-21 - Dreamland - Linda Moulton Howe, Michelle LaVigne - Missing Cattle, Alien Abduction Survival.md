@@ -32,10 +32,22 @@ I recall well, yes.
 I've had a lot of people who listen to our program write and say, "Whatever happened to those cows? Whatever happened to the mystery?"
 
 [00:01:50] Art Bell:  
-Good, you know, because, Linda, we talked about this, I think, last week. A lot of these stories break, and they're gigantic stories, and everybody's waiting with bated breath for some follow-up. Right, and there's nothing.
+Good, you know, because, Linda, we talked about this, I think, last week. A lot of these stories break, and they're gigantic stories, and everybody's waiting with bated breath for some follow-up. And-
+
+[00:01:59] Linda Moulton Howe:  
+Right.
+
+[00:02:00] Art Bell:  
+And there's nothing.
 
 [00:02:01] Linda Moulton Howe:  
-Right, it's sort of like keeping twelve plates going on those sticks in the carnival. That's what I always think that I'm trying to do, and one's wobbling down, and then I finally try to get to it. And tonight I talked with Mrs. Richardson, who, she's in her late 60s and she speaks very, very faintly on the phone. A very dear woman, and you would not be able to hear her. But I can report this first. The good news is that the insurance company finally settled their claim on the missing cattle. So that's good for the Richardsons. But they are as puzzled as the rest of us about what did happen to the cows. And it is a fact that law enforcement never did find any of the Richardson's cows or calves. And if it was a rustling operation, no one to date has been arrested and arraigned for the crime. Mrs. Richardson told me that she and her husband, who was born and raised in Waurika and who has ranched there since 1949, and that reinforces what the bank president told me that he had known Mr. Richardson all of his life, that they had their pastures next to each other, that he knew that Mr. Richardson had never done anything that would be suggestive of, like for example, getting some operation to take his cows so he could get insurance. It just doesn't add up into this story. And after talking with Mrs. Richardson, it's even, and I think, an impossible hypothesis. She and her husband came to the conclusion that the only thing they could figure out was that somebody came in the night with many semi trailers and took the cattle all at once, and that would suggest an organized something organized. Even though no one has ever been found guilty of this, and when I asked her if anyone had talked about the possibility of UFOs taking the cattle, she said very quietly, "I've never heard of such a thing." So it is still a mystery, but it went at least to the point of the Richardsons not being hurt as badly as it appeared that they were going to be. At one point, there was even discussion that they might have to declare bankruptcy because there were so many cows and so much money involved. And maybe we will never ever know what happened in Waurika in August of 1994.
+Right, it's sort of like keeping twelve plates going on those sticks in the carnival.
+
+[00:02:06] Art Bell:  
+Exactly.
+
+[00:02:07] Linda Moulton Howe:  
+That's what I always think that I'm trying to do, and one's wobbling down, and then I finally try to get to it. And tonight I talked with Mrs. Richardson, who, she's in her late 60s and she speaks very, very faintly on the phone. A very dear woman, and you would not be able to hear her. But I can report this first. The good news is that the insurance company finally settled their claim on the missing cattle. So that's good for the Richardsons. But they are as puzzled as the rest of us about what did happen to the cows. And it is a fact that law enforcement never did find any of the Richardson's cows or calves. And if it was a rustling operation, no one to date has been arrested and arraigned for the crime. Mrs. Richardson told me that she and her husband, who was born and raised in Waurika and who has ranched there since 1949, and that reinforces what the bank president told me that he had known Mr. Richardson all of his life, that they had their pastures next to each other, that he knew that Mr. Richardson had never done anything that would be suggestive of, like for example, getting some operation to take his cows so he could get insurance. It just doesn't add up into this story. And after talking with Mrs. Richardson, it's even, and I think, an impossible hypothesis. She and her husband came to the conclusion that the only thing they could figure out was that somebody came in the night with many semi trailers and took the cattle all at once, and that would suggest an organized something organized. Even though no one has ever been found guilty of this, and when I asked her if anyone had talked about the possibility of UFOs taking the cattle, she said very quietly, "I've never heard of such a thing." So it is still a mystery, but it went at least to the point of the Richardsons not being hurt as badly as it appeared that they were going to be. At one point, there was even discussion that they might have to declare bankruptcy because there were so many cows and so much money involved. And maybe we will never ever know what happened in Waurika in August of 1994.
 
 [00:04:30] Art Bell:  
 Well, that's sad. It's sad that it concludes that way. But well, I mean, you would think 1,700 cattle. I mean, absolutely, on this earth, couldn't disappear. I mean, they just couldn't.
@@ -59,10 +71,13 @@ Pulled off the highway, and when we pulled off the highway, we got out of the ca
 Yeah, like it sparkled?
 
 [00:07:32] Bill Block (recording):  
-Yeah. You could actually see like it was burning or something. You know, it was sparkling underneath, and they were just gliding along.
+Yeah. You could actually see like it was burning or something. You know, it was sparkling underneath, and they were just gliding along. And-
 
-[00:07:39] Mabel Block (recording):  
+[00:07:40] Mabel Block (recording):  
 No noise.
+
+[00:07:41] Bill Block (recording):  
+Nothing.
 
 [00:07:41] Mabel Block (recording):  
 It was kind of weird.
@@ -349,8 +364,11 @@ Closer in complexity, but not necessarily in form.
 [00:24:55] Art Bell:  
 All right.
 
+[00:24:56] Michelle LaVigne:  
+Um-
+
 [00:24:57] Art Bell:  
-Well, this is good. I asked for detail, and you're giving me exactly what I wanted-a lot of detail-and your your recollection recollection seem very sharp. Now, they so there you are. They get you on an examination table, or do you hop up there by yourself?
+Well, this is good. I asked for detail, and you're giving me exactly what I wanted-a lot of detail-and your recollections seem very sharp. Now, they- so there you are. They get you on an examination table, or do you hop up there by yourself?
 
 [00:25:12] Michelle LaVigne:  
 Well, it depends on what kind of a mood I'm in. Actually, usually, though, I know that if I just go along with it and get it over with, it's a lot easier than fighting it and ending up with a headache. So, generally, I'll walk into the room and I'll sit on the table. Lots of times, lots of times there's a memory lapse. I'll be in my bedroom. I'll know they're in the room. They'll wake me up. I'll see the light. Next thing you know, I'm on the table. So some so sometimes I'm not given the choice. Let me think. Let me see. So then when I'm put on the table, generally the taller being, the one that a lot of people have like a taller being in events. You know, instead of just the little grays, they have the taller gray also.
@@ -404,10 +422,16 @@ Silly. Now that's actually interesting.
 I know I'm going to get mail on this one.
 
 [00:27:24] Art Bell:  
-All right, wait, wait. This is very interesting. Describe their sense of humor. You said silly. Do you mean silly as in dry or just silly as in camp or? Well,
+All right, wait, wait. This is very interesting. Describe their sense of humor. You said silly. Do you mean silly as in dry or just silly as in camp, or- how-
 
 [00:27:36] Michelle LaVigne:  
-Let's just let's just put it this way. One of the favorite things that they like to do to people is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, "Sleep tight."
+Well, let's just put it this way. One of the favorite things that they like to do to people-
+
+[00:27:41] Art Bell:  
+Yeah.
+
+[00:27:41] Michelle LaVigne:  
+Is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, "Sleep tight."
 
 [00:28:05] Art Bell:  
 Now
@@ -635,10 +659,16 @@ Well, the first thing they have to realize is that they don't have to be a victi
 I know, but I've got to stop you already. I, you know, that sounds so touchy feely to say, I don't have to be a victim. But if you cannot stop the abductions, then you are going to be a continuing victim of abduction.
 
 [00:42:03] Michelle LaVigne:  
-Well, if you in one reality, okay, okay, granted that is that, okay, but you have to take the next step. The one step alone doesn't work, okay. And that's why if we're just at one step, I could have put out a pamphlet, not a book.
+Well, if you in one reality, okay, okay, granted that is that, okay, but you have to take the next step. The one step alone doesn't work, okay. And that's why-
+
+[00:42:13] Art Bell:  
+All right.
+
+[00:42:13] Michelle LaVigne:  
+If we're just at one step, I could have put out a pamphlet, not a book.
 
 [00:42:16] Art Bell:  
-Yeah. Okay. What is all right? So I am not a victim.
+Yeah. Okay. What is- all right, so I am not a victim.
 
 [00:42:18] Michelle LaVigne:  
 Okay. So and then the next thing you have to do is you have to first you have to start understanding that your emotions are going to run in cycles, okay. And you have to start understanding your cycles of emotions. You have. I'm trying to nutshell this for you very quickly.
@@ -857,10 +887,19 @@ Hi, Art. This is Bonnie from Clear Lake.
 Hello, Bonnie.
 
 [00:56:19] Caller 1 (Bonnie):  
-I like you guys.
+I like your guest.
+
+[00:56:20] Art Bell:  
+Uh, well-
 
 [00:56:20] Caller 1 (Bonnie):  
-I'd like to ask her when you ask her about her kids. I'd like to know why she doesn't definitively get some DNA tests and prove, you know, whether they belong to her and her husband. All right. Well. And if she has a particular type blood type, I'd like to know.
+I'd like to ask her when you ask her about her kids. I'd like to know why she doesn't definitively get some DNA tests and prove, you know, whether they belong to her and her husband.
+
+[00:56:34] Art Bell:  
+All right. Well, I-
+
+[00:56:34] Caller 1 (Bonnie):  
+And if she has a particular type blood type, I'd like to know.
 
 [00:56:38] Art Bell:  
 All right, all right. Well, I did ask definitively whether they were the children of yourself and your husband. You said yes. So, I don't feel inclined to probe beyond that. I don't care whether you've had blood tests or not. But I would like to know what I meant to ask some time ago, and that was whether you have ever seen a child that you believe may have been yours.
@@ -935,16 +974,22 @@ Not any longer. I was raised Catholic, and my family had several religious chang
 I know.
 
 [01:00:50] Michelle LaVigne:  
-And all right.
+And, um, I-
 
-[01:00:52] Art Bell:  
-With regard to your spirituality, then, would you say it has increased as a result of all this? Changed or what?
+[01:00:51] Art Bell:  
+All right. With regard to your spirituality, then, would you say it has increased as a result of all this? Changed or what?
 
 [01:00:59] Michelle LaVigne:  
-My spiritual life has grown in incredible dimensions as part of the ongoing experience that I'm having. Not only with ETs who I perceive as small and gray, but also with other ETs who seem very humanoid. And I think what happens is that when you when In this creation, it really kind of gives you a sense of awe, kind
+My spiritual life has grown in incredible dimensions as part of the ongoing experience that I'm having. Not only with ETs who I perceive as small and gray, but also with other ETs who seem very humanoid. And I think what happens is that when you-
+
+[01:01:37] Michelle LaVigne:  
+In this creation, it really kind of awes- gives you a sense of awe, kind of-
+
+[01:01:43] Art Bell:  
+Mm-hmm.
 
 [01:01:43] Michelle LaVigne:  
-Of you know, changes your perspective of things.
+You know, changes your perspective of things.
 
 [01:01:45] Art Bell:  
 Michelle, is it your view that the proof, if there ever is to be any, of aliens or beings, whatever they are, will come from the spiritual realm, or will it possibly ever come from the scientific community?
@@ -1100,7 +1145,7 @@ That's a very good point. Often the time isn't relevant to the time spent away. 
 All right, caller.
 
 [01:09:26] Caller 4:  
-Okay, would you do me? would you do me a favor?
+Okay, would you do me a favor?
 
 [01:09:29] Art Bell:  
 Yeah.
@@ -1682,7 +1727,19 @@ All right.
 Yes, Michelle, have you ever been in contact with anyone from the scientific or medical or military from the federal government of the United States?
 
 [01:33:49] Art Bell:  
-All right, Hall number one. All right, that's then Hall. There, have you? Has anybody from the government contacted you?
+All right, halt for a mo-
+
+[01:33:50] Caller 11 (Mitch, the Magic Christian):  
+That's number one.
+
+[01:33:51] Art Bell:  
+All right, that's- then halt there.
+
+[01:33:52] Caller 11 (Mitch, the Magic Christian):  
+Okay.
+
+[01:33:52] Art Bell:  
+Have you? Has anybody from the government contacted you?
 
 [01:33:55] Michelle LaVigne:  
 No, not that I know of. I mean, I have some friends who are very conspiracy-minded, and wonder if some of the friends I have may be military plants. But to my understanding, to my knowledge, no one from the government has contacted me.

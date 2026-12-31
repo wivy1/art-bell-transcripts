@@ -412,10 +412,13 @@ Like a what?
 Feminist.
 
 [01:00:39] Caller 7 (Crystal):  
-Well, like a contradiction in terms. In other words, I said I was 45, but I look like I'm 35, and I was attacking men for being attracted to form, and that's kind of like I was defending myself too for being the age that I am. But you know, men are you know exposed to you know thousands of pictures of beautiful women you know in the media all the time.
+Well, like a contradiction in terms. In other words, I said I was 45, but I look like I'm 35, and I was attacking men for being attracted to form, and that's kind of like I was defending myself too for being the age that I am. But you know, men are you know exposed to you know thousands of pictures of beautiful women you know in the media all the time. So-
+
+[01:00:58] Art Bell:  
+Yes.
 
 [01:00:59] Caller 7 (Crystal):  
-So no wonder they can.
+No wonder they get-
 
 [01:01:00] Art Bell:  
 You know, you know who I really like more than anybody else right now.
@@ -1235,10 +1238,10 @@ Actually, originally from Texas, but we're all the same to pretentious intellect
 I know.
 
 [01:36:53] Caller 15 (Radio Free Oklahoma):  
-I mean, you know, they're going to go after if Buchanan won the nomination. All right.
+I mean, you know, they're going to go after- if Buchanan won the nomination, they're going to go after him, yeah.
 
 [01:36:59] Art Bell:  
-Well, that that first of all, that's pretty big if.
+All right, all right, but that- first of all, that's a pretty big if.
 
 [01:37:02] Caller 15 (Radio Free Oklahoma):  
 Well, you know, they were importing people from all over the country into Iowa, so Pat held his own, in my opinion. Most of those people that
@@ -2535,7 +2538,7 @@ Good morning, Art.
 Morning, sir.
 
 [02:29:56] Caller 33:  
-Hey, Art. KHOW Radio over here in Denver is picking you up on the 28th.
+Say, Art. KHOW Radio over here in Denver is picking you up on the 28th.
 
 [02:30:04] Art Bell:  
 Yes, I know that.
@@ -2801,6 +2804,9 @@ And when I pet him, he sort of growls at me.
 [02:39:33] Caller 35:  
 He'll get even with you. Don't worry.
 
+[02:39:35] Art Bell:  
+Yeah, I know.
+
 [02:39:35] Caller 35:  
 Well, you have a good one.
 
@@ -2933,8 +2939,11 @@ Oh yes.
 [02:46:14] Caller 37:  
 I think he's all wet.
 
+[02:46:16] Art Bell:  
+Well.
+
 [02:46:16] Caller 37:  
-Well. Also, Charlie called about the Republicans having no good ideas. But you noticed the only ideas that he talked about were ideas that that involve an activist government.
+Also, Charlie called about the Republicans having no good ideas. But you noticed the only ideas that he talked about were ideas that that involve an activist government.
 
 [02:46:29] Art Bell:  
 The only people that have been having ideas, in my estimation, are the Republicans.

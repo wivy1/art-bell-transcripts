@@ -101,10 +101,10 @@ That's correct. In fact, the September 12th, 1994 edition of Time magazine actua
 So, medical science is somewhat still in the dark as to why it can flip-flop. For instance, a virus can become- a bacteria can become contaminated with a virus, and they can flip-flop back and forth between the two. So, medical science says one time they'll call it a virus, the next time they'll call it a bacteria, and then it might be a bacteria infected with a virus. And that's the reason for these mutations, as you stated a moment ago. They aren't really quite sure if this is one of the viruses, the Ebola viruses that they've ever seen before.
 
 [00:15:08] Art Bell:  
-Well, you would think, Lindsey. My observation was that they haven't said it's Ebola this or that, and they have named all of these viruses. So without they're using the name, even the CDC, to me that says it's a new strain. I don't know. I'm just a commoner here. Well,
+Well, you would think, Lindsey. My observation was that they haven't said it's Ebola this or that, and they have named all of these viruses. So without they're using the name, even the CDC, to me that says it's a new strain. I don't know. I'm just a commoner here.
 
 [00:15:24] Lindsey Williams:  
-Now, this morning, Thursday, May the 11th, 1995, USA Today, in that nice little box they're putting down in the right-hand corner, they say, quote, "The mysterious and deadly Ebola virus has been found in blood samples taken from desperately ill people in Kikwit, Zaire," and it goes on to say that the Center for Disease Control has officially, as of this morning, Mr. Ralph Henderson, World Health Organization, and the Center for Disease Control, actually confirmed this morning that it is Ebola.
+Well, now, this morning, Thursday, May the 11th, 1995, USA Today, in that nice little box they're putting down in the right-hand corner, they say, quote, "The mysterious and deadly Ebola virus has been found in blood samples taken from desperately ill people in Kikwit, Zaire," and it goes on to say that the Center for Disease Control has officially, as of this morning, Mr. Ralph Henderson, World Health Organization, and the Center for Disease Control, actually confirmed this morning that it is Ebola.
 
 Now that sends cold chills up and down my spine because there is no more lethal virus in the world known to medical science than Ebola, and it frightens me. I hope that this outbreak-I say again-I hope that this outbreak does not go any further than what it is. And for the sake of many Americans who might be on the fringe and might be prone to panic, I'm glad that the national media is not telling them what I found out when I was on radio station KFYI this morning
 
@@ -162,10 +162,10 @@ And it has been known for some time that it is airborne.
 Okay, Lindsey, let me stop you there. You heard me mention again in coverage that we've been getting from a lot of sources that the hospital in Kikwit was abandoned. They said the CDC team said it was one of the most eerie things they've ever seen. Doctors and nurses fleeing, and they have no idea where they've gone. By the way, even the patients gone. Now, if it was not airborne, what about it could scare them so much to do that? I've been thinking about that today.
 
 [00:19:13] Lindsey Williams:  
-Well, I don't think there was anything that would. Let me put it the best that I think I've ever seen it put, and that was in the New York Times. I never believed I would see it in this tabloid. Well,
+Well, I don't think there was anything that would. Let me put it the best that I think I've ever seen it put, and that was in the New York Times. I never believed I would see it in this tabloid.
 
 [00:19:26] Art Bell:  
-I'll tell you what. Hold on, hold on. That's a good hook, Lindsey. We're at the bottom of the hour here, so let me drive this big vehicle to the bottom of the hour, and we'll let that one hang in the air. The discussion this morning, Ebola. If you are frightened by this sort of programming, you probably ought to be tuning out very quickly. For the others, we'll be back.
+Oh, well, I'll tell you what. Hold on, hold on. That's a good hook, Lindsey. We're at the bottom of the hour here, so let me drive this big vehicle to the bottom of the hour, and we'll let that one hang in the air. The discussion this morning, Ebola. If you are frightened by this sort of programming, you probably ought to be tuning out very quickly. For the others, we'll be back.
 
 [00:21:29] Art Bell:  
 I'm Art Bell. My guest, author, researcher, lecturer, Lindsey Williams. He talks about new diseases, and we've got one. The Ebola breakout now in Zaire, and we're discussing what we know and what we don't know about it.
@@ -523,16 +523,16 @@ But we don't know whether this is one of the old varieties or whether it's somet
 I understand from USA Today, this morning's newspaper, that the Center for Disease Control officials have officially taken blood samples and are either on their way back to the U.S. or possibly had have arrived back here this afternoon, and will be attempting to determine what strain of the virus that they have in Ebola right now.
 
 [00:50:34] Art Bell:  
-Okay, and again, I've observed that if it was one of the previously known, you'd think that would be easy. They've got those plenty of those in refrigerators somewhere that they could compare it to, and without having named it yet, it may be something new.
+Okay, and again, I've observed that if it was one of the previously known, you'd think that would be easy. They've got those plenty of those in refrigerators somewhere that they could compare it to, and without having named it yet, it may be something new. You-
 
 [00:50:48] Lindsey Williams:  
 It may be a microbial mutation,
 
 [00:50:51] Art Bell:  
-And
+And-
 
 [00:50:51] Lindsey Williams:  
-If it is, that's what they fear.
+And if it is, that's what they fear.
 
 [00:50:54] Art Bell:  
 Uh huh. Here's a question from a listener: If the virus is so highly contagious and airborne, where and when did it first originate, and why didn't it infect the rest of humanity on its first outbreak? In other words, like brush fire, why didn't it go around? How long would it take to go around if it is airborne?
@@ -916,7 +916,7 @@ I'm not quite sure.
 I appreciate the honest answer. I'm not either. I don't know that anybody really knows. It's just a really good question, so I thought I would ask it. Quickly, to the phones. East of the Rockies, you're on the air with Lindsey Williams. Hi.
 
 [01:39:14] Caller 2:  
-Yes, sir.
+Yes, Art.
 
 [01:39:15] Art Bell:  
 Where are you, sir?
@@ -1124,10 +1124,10 @@ In Phoenix, and he handed me in the middle of the program, and I was looking bac
 The assistant director, Mr. Ralph Henderson, of the World Health Organization said there is no treatment or vaccine for Ebola, but that the spread could be stopped using the simplest of nursing procedures in the hospitals. Now, why are they sending spacesuit-clad individuals from the Center for Disease Control in Atlanta, Georgia, to Zaire to bring back specimens if it could be stopped by the simplest of nursing procedures in hospitals?
 
 [01:52:12] Art Bell:  
-I really do agree with that, Lindsey. I really agree with that. I mean, look at what they're doing more than what they're saying. I don't believe the CDC, and that's- I hate to keep covering it, but maybe the CDC should be lying to us. But the spacesuits, biohazard 4, they say why it's not airborne, but it seems to be airborne. I just- I don't like any of this, Lindsey. Well,
+I really do agree with that, Lindsey. I really agree with that. I mean, look at what they're doing more than what they're saying. I don't believe the CDC, and that's- I hate to keep covering it, but maybe the CDC should be lying to us. But the spacesuits, biohazard 4, they say why it's not airborne, but it seems to be airborne. I just- I don't like any of this, Lindsey.
 
 [01:52:38] Lindsey Williams:  
-Art, you see there are a number of us out here who have researched this over the past few years, like Richard Preston. I've written a book on similar matters. There are a number of us who have been alarmed over this for the past two or three years, and we saw it coming. We knew that it had to hit the human race at some point. We hoped that it wouldn't do it in our lifetime.
+Well, Art, you see there are a number of us out here who have researched this over the past few years, like Richard Preston. I've written a book on similar matters. There are a number of us who have been alarmed over this for the past two or three years, and we saw it coming. We knew that it had to hit the human race at some point. We hoped that it wouldn't do it in our lifetime.
 
 [01:52:58] Art Bell:  
 But each time I've seen Ebola trying to start up, I compared it yesterday to trying to- you know, a car engine that won't start, and you keep turning over the engine, you keep turning over the engine, you don't get an ignition, but then finally, oh, happy day, you turn the key and that engine starts to roar. And I've been afraid that that would be a good analogy with Ebola, that it kept trying to start and kept trying to start. One of these times, it was going to find the right mass of brush to make it spark in, and away we go.
@@ -1142,7 +1142,7 @@ We all better hope.
 I would like to be able to say Lindsey Williams was a prophet 2 years ago when I was one of the first ones to have a lecture on this across the nation in public, and I'd like to say that my videotape, which we did one year ago,
 
 [01:53:45] Art Bell:  
-Yeah. Go ahead, get it.
+Yeah, go ahead, get a plug in.
 
 [01:53:46] Lindsey Williams:  
 Where we prophesied this would happen,
@@ -1343,7 +1343,13 @@ I believe that is correct. I mean, they peeled the walls down. They, but but my 
 [02:12:49] Lindsey Williams:  
 And a very similar case took place with the new strain of tuberculosis that is drug resistant. And this, of course, was a story in Time magazine of twelve, September the 12th, '94. It talks about this upper-class community of Westminster, California, right outside of outskirts of LA. 16-year-old Vietnamese immigrant did not know that she had the new drug-resistant strain of TB. Entered the school, 400 young people, 30% of the student body. The whole story is right here in Time Magazine. 30% of the student body finally tested positive for TB, and twelve tested as having the new strain of drug-resistant TB.
 
-It's the same as flying on an airliner, and 80% of the air is recirculated. A person coughs that hasn't been diagnosed yet as being positive with this new strain of TB. It gets into the air handling system, and many people in the airplane are contaminated in a matter of a few hours' flight. This is the scenario of airborne that I think we're trying to interpret.
+It's the same as flying on an airliner, and 80% of the air is recirculated. A person coughs that hasn't been diagnosed yet as being positive with this new strain of TB.
+
+[02:13:48] Art Bell:  
+Mm.
+
+[02:13:49] Lindsey Williams:  
+It gets into the air handling system, and many people in the airplane are contaminated in a matter of a few hours' flight. This is the scenario of airborne that I think we're trying to interpret.
 
 [02:14:01] Art Bell:  
 All right, we'll be right back.

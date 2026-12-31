@@ -725,10 +725,10 @@ Well, the- when flares occur, if they're pointed at Earth, our concerns always a
 That's right.
 
 [00:53:48] Gordon-Michael Scallion:  
-So we're now in a stage where our- a good portion of our economy is dependent upon stable communication circuits. We lose those, and we're going to see an even greater decline, especially with our economy and the state it's in now. You know, we're really at a stress point. What else is happening?
+So we're now in a stage where our- a good portion of our economy is dependent upon stable communication circuits. We lose those, and we're going to see an even greater decline, especially with our economy and the state it's in now. You know, we're really at a stress point. What else is-
 
 [00:54:10] Art Bell:  
-Oh, we just lost him. We just lost Gordon. I have no idea. I could hear a number of clicks. I'm sure the rest of you were hearing those clicks as well. And we just suddenly lost Gordon. Now I have no idea why that's happening. We'll try and get him back. Isn't this interesting? Okay, we'll try and get him back. That's all we can do. Hey, Emily, you're calling. Yes, I'm sure it's late where I'm-
+Uh-oh. We just lost him. We just lost Gordon. I have no idea. I could hear a number of clicks. I'm sure the rest of you were hearing those clicks as well. And we just suddenly lost Gordon. Now I have no idea why that's happening. We'll try and get him back. Isn't this interesting? Okay, we'll try and get him back. That's all we can do. Hey, Emily, you're calling. Yes, I'm sure it's late where I'm-
 
 [00:54:42] Gordon-Michael Scallion:  
 Hello?
@@ -767,7 +767,25 @@ No, no. We, you know, we can replicate it in laboratories. You know, we can take
 They're theories.
 
 [00:58:11] Gordon-Michael Scallion:  
-Just like the tectonic plate system, you know, and the fact that the Earth and all the continents at one time were all together in a place called Pangaea, and then they broke up, and it was- the continents all moved, and it looks like puzzles now. But if they took all the continents and kind of moved them, they would kind of like go back together, thereby proving that they do, in fact, go together. They go together fairly closely. Yes, but it's a theory again. It's the current theory. And there were theories before that, and I believe there'll be a theory after this one. I do not believe it's a reality. And in time, I think we'll see. But all of these things takes us down paths where we tend to look at things over millions of years or changes over millions of years. And so, from the scientific point of view, we say that Earth changes do not happen quickly. Right. They happen over long time periods, and yet we're starting to find out now that indeed there have been events that have happened quickly. We know that, for example, about 11,500 years ago or so, that there was some very quick major event that caused cataclysms in the Earth, and there was certain things that we know transpired. We know that that was mass extinction. About 90% of all the species of the planet were gone. We know that the mammoths were frozen en masse by the perhaps millions. But we don't know for sure what the mechanism was. We just know it happened, and the word "cataclysm" does not fit well with science.
+Just like the tectonic plate system, you know, and the fact that the Earth and all the continents at one time were all together in a place called Pangaea, and then they broke up, and it was- the continents all moved, and it looks like puzzles now. But if they took all the continents and kind of moved them, they would kind of like go back together, thereby proving that-
+
+[00:58:33] Art Bell:  
+They do, in fact, go together.
+
+[00:58:35] Gordon-Michael Scallion:  
+They go together fairly closely.
+
+[00:58:36] Art Bell:  
+Yes.
+
+[00:58:37] Gordon-Michael Scallion:  
+But it's a theory again. It's the current theory. And there were theories before that, and I believe there'll be a theory after this one. I do not believe it's a reality. And in time, I think we'll see. But all of these things takes us down paths where we tend to look at things over millions of years or changes over millions of years. And so, from the scientific point of view, we say that Earth changes do not happen quickly.
+
+[00:59:07] Art Bell:  
+Right.
+
+[00:59:08] Gordon-Michael Scallion:  
+They happen over long time periods, and yet we're starting to find out now that indeed there have been events that have happened quickly. We know that, for example, about 11,500 years ago or so, that there was some very quick major event that caused cataclysms in the Earth, and there was certain things that we know transpired. We know that that was mass extinction. About 90% of all the species of the planet were gone. We know that the mammoths were frozen en masse by the perhaps millions. But we don't know for sure what the mechanism was. We just know it happened, and the word "cataclysm" does not fit well with science.
 
 [00:59:59] Art Bell:  
 Well, does cataclysm also equal evolutionary process?
@@ -815,7 +833,19 @@ And we were able to observe in real time a pole shift at the sun, a magnetic pol
 That was about a month ago.
 
 [01:08:01] Gordon-Michael Scallion:  
-Yes, a little more. Yes, in that time frame. And so here on the Earth, we have a similar situation where I believe that these layers are moving at different speeds, and occasionally they get stuck for long time periods, and in the process of these layers moving at different speeds, the- they tend to- when they do get stuck, we see something as a phenomenon, which is the decline of the magnetic field. We see the strength of the magnetic field as measured in a gauss, right? We see it declining, and if we look back and we do core samples of the past, looking back hundreds of thousands of years, we see a similar situation that has occurred in the past. So one of the scientific tools is you look to the past to study the present and the future.
+Yes, a little more. Yes, in that time frame. And so here on the Earth, we have a similar situation where I believe that these layers are moving at different speeds, and occasionally they get stuck for long time periods, and in the process of these layers moving at different speeds, the- they tend to- when they do get stuck, we see something as a phenomenon, which is the decline of the magnetic field.
+
+[01:08:32] Art Bell:  
+Hmm.
+
+[01:08:33] Gordon-Michael Scallion:  
+We see the strength of the magnetic field as measured in a gauss, right? We see it declining.
+
+[01:08:39] Art Bell:  
+Mm-hmm.
+
+[01:08:40] Gordon-Michael Scallion:  
+And if we look back and we do core samples of the past, looking back hundreds of thousands of years, we see a similar situation that has occurred in the past. So one of the scientific tools is you look to the past to study the present and the future.
 
 [01:08:55] Art Bell:  
 Sure.
@@ -839,7 +869,13 @@ Correct.
 I don't have a good understanding, Gordon, of what that would mean for us. A lot of people say absolutely nothing. A lot of people say really something substantial, and I don't know. You obviously see- I mean, we've titled tonight's program "Pole Shift," so you obviously see a pole shift a-coming, right?
 
 [01:10:04] Gordon-Michael Scallion:  
-I see it, and the new part that I've seen since January of this year - a new element to the constant repeating dreams and visions I've had of magnetic pole shifts - I've had a new element added to it that gave a greater detail of what goes on. Magnetic pole shifts - if the pole shifted a small amount, let's say 7 degrees. All right. One of my longstanding forecasts was that we would see three separate seven-degree westward movements. So pole shifts do not necessarily have to be 180 degrees.
+I see it, and the new part that I've seen since January of this year - a new element to the constant repeating dreams and visions I've had of magnetic pole shifts - I've had a new element added to it that gave a greater detail of what goes on. Magnetic pole shifts - if the pole shifted a small amount, let's say 7 degrees.
+
+[01:10:31] Art Bell:  
+All right.
+
+[01:10:31] Gordon-Michael Scallion:  
+One of my longstanding forecasts was that we would see three separate seven-degree westward movements. So pole shifts do not necessarily have to be 180 degrees.
 
 [01:10:45] Art Bell:  
 Right.
@@ -1127,16 +1163,34 @@ Past 5,000 years ago. But you know, with populations of 5 billion people, it's o
 Sure. And is there any way to guess how strong and sustained the winds would be, and why would there be winds? What in that process would create winds? Any idea?
 
 [01:41:00] Gordon-Michael Scallion:  
-The- as you alter the magnetic field and you alter the position of the landmass relative to, let's say, the current jet streams, you create wind. You got to remember that the Earth is spinning at 1,000 miles an hour. Right. It's centrifugally moving, and now all of a sudden you're altering that, so the Earth is going to shudder, literally shudder.
+The- as you alter the magnetic field and you alter the position of the landmass relative to, let's say, the current jet streams, you create wind. You got to remember that the Earth is spinning at 1,000 miles an hour.
+
+[01:41:19] Art Bell:  
+Right.
+
+[01:41:20] Gordon-Michael Scallion:  
+It's centrifugally moving, and now all of a sudden you're altering that, so the Earth is going to shudder, literally shudder.
 
 [01:41:28] Art Bell:  
 Right.
 
 [01:41:29] Gordon-Michael Scallion:  
-So wherever you were on the Earth, no matter where you were, you would not be able to stand for a period of time. You know, whether it's minutes or seconds, I don't know. But once that releases this, and you start releasing steam into the atmosphere because of volcanic activity, you now are pouring, you know, billions of cubic tons of moisture into the air, which is then picked up by various winds, trade winds, and you create a suction, is the only word I can describe. It's like if I put a lot of heat in one area, and 500 miles away a lot of cool area, I'm going to have that drawing, which creates our weather pattern.
+So wherever you were on the Earth, no matter where you were, you would not be able to stand for a period of time. You know, whether it's minutes or seconds, I don't know. But once that releases this, and you start releasing steam into the atmosphere because of volcanic activity, you now are pouring, you know, billions of cubic tons of moisture into the air, which is then picked up by various winds, trade winds, and you create a suction, is the only word I can describe. It's like if I put a lot of heat in one area, and 500 miles away a lot of cool area, I'm going to have that drawing, which creates our weather pattern. So-
 
 [01:42:12] Art Bell:  
-Which is what we've seen in the Midwest here recently. A lot of it, yeah, too much of it.
+Which is what we've seen in the Midwest here recently.
+
+[01:42:14] Gordon-Michael Scallion:  
+Yes.
+
+[01:42:14] Art Bell:  
+A lot of it.
+
+[01:42:15] Gordon-Michael Scallion:  
+Yeah.
+
+[01:42:15] Art Bell:  
+In fact, too much of it.
 
 [01:42:17] Gordon-Michael Scallion:  
 And then that in turn increases it. Now, here in New Hampshire, the highest sustained winds in the United States, maybe the world, I don't know, is at an observatory here at Mount Washington. We've had winds here clocking close to 300 miles an hour, not sustained, but they've measured that. I think it would be safe to assume that we would see, you know, those kind of winds on a global scale, at least until things kind of settle down, so it's kind of a thing. It rushes down, and you know it might take a period of 24 to 72 hours before things kind of settle down.
@@ -1472,13 +1526,13 @@ Yes, they can between 9 and 5 Eastern Standard Time, Monday through Friday. They
 They can order the newsletter, or they can get a trial subscription if they want to kind of try it out for a few months.
 
 [02:29:13] Art Bell:  
-Really? Huh. That's a pretty good deal, a trial, huh?
+Really?
 
-[02:29:17] Gordon-Michael Scallion:  
-All right.
+[02:29:14] Gordon-Michael Scallion:  
+Mm-hmm.
 
-[02:29:18] Art Bell:  
-All right. There you are, folks. Don't lose that number: 603-363-4164. Now, there's been, for a long time now, a really interesting controversy going on with respect to Mars, and scientists have thought, no, there would not, could not possibly be life on Mars. Just couldn't possibly be. However, Arthur, Sir Arthur C. Clarke, of recent days has been coming out and saying pretty incredible things based on some new things that he's seen on Mars. This big glass worm he's been pointing to, and some other things that have led him to say he believes there is large life on Mars. From Clarke, that's really an incredible statement to make. Now he didn't say whether he believes they're there now or were once there. All he says is large life on Mars. That's really something from Clarke, and indeed, some of the artifacts we're beginning to see now on Mars are really, really curious. And I've never talked with you about Mars at all, as far as I recall. But I'd like to. What have you seen about Mars?
+[02:29:15] Art Bell:  
+That's a pretty good deal, a trial, huh? All right. All right. There you are, folks. Don't lose that number: 603-363-4164. Now, there's been, for a long time now, a really interesting controversy going on with respect to Mars, and scientists have thought, no, there would not, could not possibly be life on Mars. Just couldn't possibly be. However, Arthur, Sir Arthur C. Clarke, of recent days has been coming out and saying pretty incredible things based on some new things that he's seen on Mars. This big glass worm he's been pointing to, and some other things that have led him to say he believes there is large life on Mars. From Clarke, that's really an incredible statement to make. Now he didn't say whether he believes they're there now or were once there. All he says is large life on Mars. That's really something from Clarke, and indeed, some of the artifacts we're beginning to see now on Mars are really, really curious. And I've never talked with you about Mars at all, as far as I recall. But I'd like to. What have you seen about Mars?
 
 [02:30:39] Gordon-Michael Scallion:  
 Mars was important enough that I included a whole chapter on it in my book.

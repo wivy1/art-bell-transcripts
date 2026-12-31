@@ -263,7 +263,7 @@ Okay, well, at any rate, on that same night, at just about eight minutes after m
 Wow,
 
 [00:22:31] Michael Curta:  
-And that's really unusual. He had to be fairly close to that thing if he experienced some turbulence.
+And that's really unusual. He had to be fairly close to that thing if he experienced some turbulence or wake turbulence.
 
 [00:22:37] Art Bell:  
 Way, way too close, I'm sure, in his opinion.
@@ -683,10 +683,10 @@ You wanted to pick up on something prior to the break?
 Oh well, I was going to say that during the writing of the McDaniel Report, I puzzled over and over again. I was trying very hard to avoid concluding that NASA was engaged in a conspiracy, but at the same time there was this behavior that I refer to as peculiar or hard to explain, and of course many people concluded from that behavior that there was a cover-up of some sort. Behavior such as saying that the face disappeared in pictures taken later, and there were no such pictures, and so on.
 
 [01:02:02] Art Bell:  
-Tricks of shadow and lighting,
+Tricks of shadow and lighting and so on.
 
 [01:02:05] Stanley V. McDaniel:  
-All of that, and then ignoring the work of people like Dr. Carlotto, who showed conclusively that it was not a trick of light and shadow. All of that,
+Yeah, all of that, and then ignoring the work of people like Dr. Carlotto, who showed conclusively that it was not a trick of light and shadow. All of that,
 
 [01:02:16] Art Bell:  
 And then repeatedly, Professor, NASA would make statements suggesting they were disinterested and would not image Cydonia. You remember those days, I'm sure.
@@ -2279,7 +2279,19 @@ Well, I suppose so. It also mentions here two of his frequent guests are Linda M
 Okay, well that information. I mean that's pretty stuff I got off the net from doing research.
 
 [02:39:30] Art Bell:  
-You know, I don't think the word indictment is too strong. I mean, you're not a federal jury, of course, but grand jury, but it is a kind of an indictment when you accuse somebody of being CIA and UFO disinformation artists.
+You know, I don't think the word indictment is too strong. I mean, you're not a federal jury, of course, but grand jury,
+
+[02:39:36] Caller 15 (Michael Hemmingson):  
+That's-
+
+[02:39:37] Art Bell:  
+But it is a kind of an indictment when you accuse somebody of being CIA
+
+[02:39:41] Caller 15 (Michael Hemmingson):  
+Yeah.
+
+[02:39:41] Art Bell:  
+And UFO disinformation artists.
 
 [02:39:43] Caller 15 (Michael Hemmingson):  
 Yeah, well that's probably bad scholarly work on my part. I should have did a reference to where I heard about that, which is on a couple of pages. The all-seeing eye. I don't know if you ever see that webpage.
@@ -2378,7 +2390,7 @@ Okay. So you're dressed in a black suit with dark glasses, right?
 Oh, it's more than that, Michael. I wear black a lot. My audience will tell you that. But I mean, this is far more serious, far more serious than that. Nevertheless, Michael, you've ruined my life.
 
 [02:43:03] Caller 15 (Michael Hemmingson):  
-I haven't ruined your life.
+I haven't ruined your life, Art.
 
 [02:43:04] Art Bell:  
 You have.

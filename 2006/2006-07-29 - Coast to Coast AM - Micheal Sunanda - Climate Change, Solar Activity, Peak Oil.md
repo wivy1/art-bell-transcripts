@@ -298,10 +298,19 @@ Good morning. This is James from London, Ontario.
 Hello, James.
 
 [00:38:02] Caller 7 (James):  
-Greetings to everybody around the world. I love everybody, and I'd like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now. So I'm down that road right now. So,
+Greetings to everybody around the world. I love everybody, and I'd like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now, of course.
+
+[00:38:41] Art Bell:  
+I see.
+
+[00:38:42] Caller 7 (James):  
+So I'm down that road right now. So-
+
+[00:38:45] Art Bell:  
+Okay.
 
 [00:38:46] Caller 7 (James):  
-What do you think of David Icke as well as the Star Wars?
+What do you think of David Icke as well as the- my whole theory of Star Wars?
 
 [00:38:49] Art Bell:  
 Well, okay, let's. Yeah, let me give you the first response first, if I can, and that is that no, I don't think there's a secret message in Mr. Lucas's work. I think that George Lucas does an absolutely classic job of portraying good and evil. You know that that's what the great stories in America and in the world, and America makes the best stories in all the world. Of course, our Hollywood is superb at what it does, but it's a classic good and evil story, right? Star Wars is absolutely classic in that regard. And I suppose some of you might make political connections. See if we have time for a call. Wildcard line, you're on the air. Hello.
@@ -473,19 +482,25 @@ No.
 Because all right. Let me try this then. Let's stay with the compass for a second. You observe the compass points up. What does that mean to you?
 
 [00:54:58] Micheal Sunanda:  
-Okay. Well, if you take the model of the Earth as a vortex and the magnetic wave is going out of the South Pole around the Earth, way out into space, hundreds, possibly thousands of miles out into space, and into the North Pole, and if you look like at that one of those graphics that I put up, you folks put up on the web for us, it shows the magnetic field of the Earth and how it doesn't show the direction, but other books and I've been actually, I took a lot of physics in high school and college, and so I know I was aviation major in high school, so I studied this, but it didn't. It wasn't holistic. So we're going into holistic now. So the waves go south to north. That means they go out of the south pole and into the north pole. Now this is literal out of the south and into the north. They have this big.
+Okay. Well, if you take the model of the Earth as a vortex and the magnetic wave is going out of the South Pole around the Earth, way out into space, hundreds, possibly thousands of miles out into space, and into the North Pole, and if you look like at that one of those graphics that I put up, you folks put up on the web for us, it shows the magnetic field of the Earth and how it doesn't show the direction, but other books and I've been actually, I took a lot of physics in high school and college, and so I know I was aviation major in high school, so I studied this, but it didn't. It wasn't holistic. So we're going into holistic now. So the waves go south to north. That means they go out of the south pole and into the north pole. Now this is literal out of the south and into the north.
+
+[00:55:49] Art Bell:  
+Mm-hmm.
+
+[00:55:50] Micheal Sunanda:  
+They have this big arc-
 
 [00:55:51] Art Bell:  
 So then obviously the compass should be pointing north and not up. My question is -
 
 [00:55:55] Micheal Sunanda:  
-Up and to the north.
+No, no, up and to the north.
 
 [00:55:58] Art Bell:  
 Up and to the north.
 
-[00:55:59] Micheal Sunanda:  
-And in the north, to the north, north of the equator or in the northern hemisphere, north and down.
+[00:55:58] Micheal Sunanda:  
+Up. And in the north, to the north, north of the equator or in the northern hemisphere, north and down.
 
 [00:56:06] Art Bell:  
 Okay, then are you suggesting that the magnetic energy is sort of curved, that it comes out and then up and then over and then to the north pole, that it's kind of curved? Is that the idea?
@@ -567,10 +582,16 @@ Well, I think that okay. There's battlefield planning, which is has all to do wi
 Oh, there's no question about it, Micheal. But I thought you were suggesting that.
 
 [01:10:00] Micheal Sunanda:  
-One more thing. One more thing. The food. The food supply. The food supply is absolutely critical to a military group, you know, that are fighting and the logistics, the local people. So
+One more thing. One more thing. The food. The food supply. The food supply is absolutely critical to a military group, you know, that are fighting, and the local-
+
+[01:10:11] Art Bell:  
+Logistics.
+
+[01:10:12] Micheal Sunanda:  
+The local people. So-
 
 [01:10:14] Art Bell:  
-Yeah, logistics. But I'm not clear about that.
+Yeah, logistics. But I- what I'm not clear on is, Micheal-
 
 [01:10:17] Micheal Sunanda:  
 No, I'm talking about the local people, the food supplies of the local people themselves, as well as the military who have to feed themselves.
@@ -744,7 +765,13 @@ That is possible. But Micheal, let's forget about the refining capacity for a mo
 Well, the information I'm getting from many sources is that there's a huge amount of supply of deposits of oil in the ground in many places in the world, in Alaska, in the United States and Canada, you know, just there's tremendous in the Middle East, and they're in Venezuela. I mean, there's undiscovered. There's a tremendous amount. I think there's way more oil than we could ever extract. And the Thomas Gold theory is that the Earth is actually making oil, and there's a really scientifically there's a strong case for that. The people who tell us that there's not enough, that there's a scarcity, and they whip up their scientists are the industry people, the same people that put out PR for the industry, and those people have been promoting their own self interest profits. Ralph Nader's been raving raging about this since the '60s. This is nothing new. The scarcity of almost any resource is part of the industrial profiting game.
 
 [01:30:05] Art Bell:  
-Well, I'm not sure I agree with that, Micheal. I say I'm not sure I agree with that. I've seen any number of stories that indicate that we either are at peak oil extraction now, or as you pointed out, might have been back in the '70s. Now we know roughly how much oil there is in the Middle East. I think we do anyway, and there have been some new discoveries. But I'm not one of those people who believes that. Kind of like, you know, the good and plenty horn that it just keeps flowing back in. We extract it, and it keeps flowing back in. Do you have any evidence to support that theory? You said you believe it.
+Well, I'm not sure I agree with that, Micheal.
+
+[01:30:07] Micheal Sunanda:  
+Pardon?
+
+[01:30:08] Art Bell:  
+I say I'm not sure I agree with that. I've seen any number of stories that indicate that we either are at peak oil extraction now, or as you pointed out, might have been back in the '70s. Now we know roughly how much oil there is in the Middle East. I think we do anyway, and there have been some new discoveries. But I'm not one of those people who believes that. Kind of like, you know, the good and plenty horn that it just keeps flowing back in. We extract it, and it keeps flowing back in. Do you have any evidence to support that theory? You said you believe it.
 
 [01:30:44] Micheal Sunanda:  
 Well, Thomas Gold published a book in '99 called "The Deep Hot Biosphere," and you said the kind of cornucopia cornucopians was Kunstler's The Long Emergency pointed that out that people just keep expecting more. And of course, if you are a dreamer and you think that there's an infinite supply, then, but I'm not in that dreaming thing. I had no opinion about this until, except for the scarcity, the false scarcity thing, and again, the resources in the cities are based on a false scarcity, the market supply and demand. So, I don't really know. I haven't got out in the oil fields and tested this, but I know, for example, they were burning millions of barrels of oil in Kuwait. They were burning it. Why? They never give the real reasons for these things. Well,
@@ -798,7 +825,19 @@ Well, it is very easy to do it, Micheal, because I'm in Southeast Asia. I'm abou
 Absolutely, it's true, and there are radical changes in China, but they're probably relatively small, like putting grass and having grass on top of buildings, you know, growing lots of rooftop growing things, and those.
 
 [01:36:50] Art Bell:  
-I can assure you, they're small, Micheal. Yeah, I know. If you were to take a quick trip over to Bangkok and walk down the street, every breath you take would hurt your lungs. There's so much pollution.
+I can assure you, they're small, Micheal.
+
+[01:36:52] Micheal Sunanda:  
+Yeah, yeah, I know.
+
+[01:36:53] Art Bell:  
+If you were to take a quick trip over to Bangkok and walk down the street, every breath you take would hurt your lungs.
+
+[01:37:00] Micheal Sunanda:  
+Yeah.
+
+[01:37:00] Art Bell:  
+There's so much pollution.
 
 [01:37:01] Micheal Sunanda:  
 I was in Bangkok. I know those cities are unlivable. Lima, Mexico City, there, there, and the toxic level. This gets into the health issue. This is something that's been ignored totally by the peak oil and the energy people. Is the toxic effect of all of these pollution is devastating our health, and that's why the health industry is exploding, and why the alternative health movement is exploding also because the pollution that we're heating up our environment with is making people sick from acids and we're talking all kinds of acids-hundreds, thousands of different kinds of acids. But particularly in the food, and the air, and the water, are making people sick. And people say, "Well, I'm getting sick. I don't know why." Well, if they would just look at the environment and look at it from a chemical or acid alkaline balance point of view, you could see that that's partly what's making people sick. Also, being indoors all the time. And
@@ -818,7 +857,13 @@ Uh huh. Well, there's three levels. One is to feel the effects in the environmen
 [01:40:22] Art Bell:  
 Conserving. All right, Micheal. Listen, hold tight. We're at the bottom of the hour. I think that we do have to do that. We do have to look at the efficiency of what we're doing, and then begin to cut back a little bit. But again, balance that statement against knowledge that in the rest of the world, they're progressing very rapidly toward consumption on a level that you don't even want to know about. I mean, it's just if you take a trip to China and see what's going on right now, it would scare you to death. And I'm really serious about that. I did, and it did scare me to death. And it's multiplied several times over now. All right, from Manila in the Philippines, Southeast Asia. I'm Art Bell with Micheal Sunanda. We'll be right back.
 
-Good, good morning, good afternoon, good evening. Whatever the case may be, from Manila in the Philippines, where the rain, thankfully, gently is falling today, and not in a typhoon manner, but just sort of gently. What we're going to do is change things up a little bit. I'm going to open the lines right now for Micheal Sunanda, and let you ask questions for the next half hour or so, because I'm very curious what you, the audience, would ask Micheal about all of this and what he's had to say so far. And then we'll go into open lines during the last hour of the program. One of the questions that follows up, I'm not sure, makes sense in the case of Micheal because he said one of the questions is how does natural energy? No correction. How and why is our century of cheap oil, gas, and coal doomed to run out? Now, if I was listening carefully to the last segment, and I think I was, He essentially said it. It isn't going to run out, unless he means the oil. The oil companies are sort of going to cause it to run out, which wouldn't make sense if they still have supplies. So, we will ask that question in a moment. And in the meantime, if you would like to line up and ask a question, Micheal is all yours. I'm Art Bell, and this is Coast to Coast AM. Micheal, I am curious. What's that, Micheal?
+Good, good morning, good afternoon, good evening. Whatever the case may be, from Manila in the Philippines, where the rain, thankfully, gently is falling today, and not in a typhoon manner, but just sort of gently. What we're going to do is change things up a little bit. I'm going to open the lines right now for Micheal Sunanda, and let you ask questions for the next half hour or so, because I'm very curious what you, the audience, would ask Micheal about all of this and what he's had to say so far. And then we'll go into open lines during the last hour of the program. One of the questions that follows up, I'm not sure, makes sense in the case of Micheal because he said one of the questions is how does natural energy? No correction. How and why is our century of cheap oil, gas, and coal doomed to run out? Now, if I was listening carefully to the last segment, and I think I was, He essentially said it. It isn't going to run out, unless he means the oil. The oil companies are sort of going to cause it to run out, which wouldn't make sense if they still have supplies. So, we will ask that question in a moment. And in the meantime, if you would like to line up and ask a question, Micheal is all yours. I'm Art Bell, and this is Coast to Coast AM. Micheal, I am curious.
+
+[01:42:42] Micheal Sunanda:  
+I can't talk to you now.
+
+[01:42:44] Art Bell:  
+Micheal?
 
 [01:42:45] Micheal Sunanda:  
 Yes, I'm sorry.
@@ -935,10 +980,22 @@ Yeah, that's kind of what I get from listening to you, Micheal. It seems as thou
 Well, I yes, but I didn't really get into Coast until Y2K came on, and I was thankful for Y2K because it brought sustainability and recycling and energy. You know, it was a little movement like we're seeing the beginning of again now. Back to the land, and it was the biggest back to land movement since the '70s. The Y2K thing. So I haven't really been into Coast to Coast in just in the last six years.
 
 [01:51:29] Art Bell:  
-You okay? Well, you did mention quite a number of guests that we've had on here.
+You-
+
+[01:51:29] Micheal Sunanda:  
+Yeah.
+
+[01:51:30] Art Bell:  
+Okay. Well, you did mention quite a number of guests that we've had on here.
 
 [01:51:32] Micheal Sunanda:  
-Because I like them and I trust them somewhat. But I've been doing that for 20 years, 25 years before I met Coast to Coast.
+Because I like them and I trust them somewhat.
+
+[01:51:36] Art Bell:  
+But you-
+
+[01:51:36] Micheal Sunanda:  
+But I've been doing that for 20 years, 25 years before I met Coast to Coast.
 
 [01:51:41] Art Bell:  
 Okay, Wildcard Line, you're on the air with Micheal Sunanda.

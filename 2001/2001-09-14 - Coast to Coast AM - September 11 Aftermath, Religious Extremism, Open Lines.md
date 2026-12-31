@@ -158,7 +158,13 @@ That is exactly my point. Yeah, they are purveyors of fear. Now, I will be hones
 It's his life we're about to change, right?
 
 [00:09:47] Caller 2:  
-And what we're going to find out is the non-is the alien people of Islam that are in this country. When they see the violence that is going to be pervade on some of these nations that support these terrorists, when they come forward and start crying about all the violence and everything, then you'll know their true colors. Indeed, I appreciate. They'll wave off the flag a little bit now, but when it really starts to fly, when they get on there, oh, please, you're just too much.
+And what we're going to find out is the non-is the alien people of Islam that are in this country. When they see the violence that is going to be pervade on some of these nations that support these terrorists, when they come forward and start crying about all the violence and everything, then you'll know their true colors.
+
+[00:10:09] Art Bell:  
+Indeed. I appreciate-
+
+[00:10:11] Caller 2:  
+They'll wave off the flag a little bit now, but when it really starts to fly, when they get on there, oh, please, you're just too much.
 
 [00:10:18] Art Bell:  
 I appreciate your call, sir.
@@ -1407,10 +1413,16 @@ Oh yeah, and if that could work, then I would be in support of that. But it seem
 Uh huh. Okay. I anything else?
 
 [01:29:06] Caller 21:  
-Well, yeah. Your question on the difference between the religious extremism between Falwell and Bin Laden, I would say one of the biggest differences is that the religious extremism of Falwell does not endorse suicide bombing like Bin Laden does. So I say there's a huge difference there. They're just citing some leaves.
+Well, yeah. Your question on the difference between the religious extremism between Falwell and Bin Laden, I would say one of the biggest differences is that the religious extremism of Falwell does not endorse suicide bombing like Bin Laden does. So I say there's a huge difference there. They're just citing some beliefs.
 
-[01:29:28] Art Bell:  
-Sir, does it give a wink and nod to people who bomb abortion clinics?
+[01:29:27] Art Bell:  
+Uh, sir? Sir?
+
+[01:29:29] Caller 21:  
+Uh-huh?
+
+[01:29:30] Art Bell:  
+Does it give a wink and nod to people who bomb abortion clinics?
 
 [01:29:34] Caller 21:  
 Oh, absolutely. And

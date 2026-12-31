@@ -200,7 +200,13 @@ Okay.
 You know, I'm a doctor. Do say take my word for it.
 
 [00:14:43] Art Bell:  
-Okay. I'm a doctor. Trust me.
+Okay. I'm a doctor.
+
+[00:14:45] Ronald Klatz:  
+Anyway, Art-
+
+[00:14:45] Art Bell:  
+Trust me.
 
 [00:14:46] Ronald Klatz:  
 Yeah, exactly. So you know, I'm paying about $1,000 a month for health care just for me, not for my family, just for me. Now, I had to go to see a doctor the other day, you know, a colleague, if you will, because I had a sore throat and I was very concerned because I had a little nodule in my throat. I said, "Well, it's not supposed to be there." I just wanted to take a look at it with a little scope he has. It takes them all of five minutes at most.
@@ -1239,7 +1245,13 @@ You know, if they're a grape, not grape, they're a raisin.
 Yeah, raisin.
 
 [01:18:04] Ronald Klatz:  
-You know, no nobody wants that. We're talking about you know seeing you know the oldest that I want to see myself or anyone else become is a great 65-year-old. Okay. And if you look at the people in Hollywood, I mean, just look at some of the you know the Hollywood actors
+You know, no nobody wants that.
+
+[01:18:06] Art Bell:  
+All right.
+
+[01:18:07] Ronald Klatz:  
+We're talking about you know seeing you know the oldest that I want to see myself or anyone else become is a great 65-year-old. Okay. And if you look at the people in Hollywood, I mean, just look at some of the you know the Hollywood actors
 
 [01:18:22] Art Bell:  
 Yes.
@@ -1637,14 +1649,17 @@ But I'm just saying that if you're going to smoke, you know, smoke the cleanest 
 [01:36:28] Art Bell:  
 Boy, I bet the tobacco companies wish they could put you on the air.
 
-[01:36:33] Ronald Klatz:  
-I could be like one of those Lucky Strike doctors from the AMA back in the 1950s.
+[01:36:34] Ronald Klatz:  
+I could be like one of those Lucky Strike doctors from the AMA
+
+[01:36:37] Art Bell:  
+That's right.
+
+[01:36:37] Ronald Klatz:  
+Back in the 1950s.
 
 [01:36:38] Art Bell:  
-They actually can't put anybody on the air.
-
-[01:36:41] Art Bell:  
-Let's go to Utah, I think, and you're on the air. Hi.
+They actually can't put anybody on the air. Let's go to Utah, I think, and you're on the air. Hi.
 
 [01:36:47] Ronald Klatz:  
 You know, Art. Harkening back to what we said before, the problem with the U.S. medical industry is not the doctors. I want to make that real clear. It's a lack of competition and lack of availability of new therapies. That it'd be competition with drugs that would drive the drug prices down and would make more medical care available to a larger number. It's a lack of competition, and the competition is held at the state that it is by the FDA, by the state licensing boards, by the entire system. So we need a system wide repair.
@@ -2185,10 +2200,16 @@ And it mitigates some of the pain pathways. It interrupts some of the pain pathw
 Well, that's no joke.
 
 [02:06:23] Ronald Klatz:  
-And they're using this right now. You know, dentists have been using this for tissue repair in the mouth for gums. Veterinarians are using it for wound repair in dogs and in horses.
+And they're using this right now. You know, dentists have been using this for tissue repair in the mouth for gums. Veterinarians are using it for wound repair in dogs
+
+[02:06:35] Art Bell:  
+Really?
+
+[02:06:35] Ronald Klatz:  
+And in horses.
 
 [02:06:36] Art Bell:  
-Really,
+Really?
 
 [02:06:37] Ronald Klatz:  
 And about the only person is not about the only people are not using it is again the physicians because it's not FDA approved for most doctors.

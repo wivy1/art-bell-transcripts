@@ -122,9 +122,15 @@ From that day when you wrote that to today, when we supposedly have love and lov
 Oh, sure. It's absolutely a very unstable situation in Russia, and the most of the Soviet of the old Soviet missile system is still operational in theory. Whether or not those big old liquid fuel rockets that they've got can go anywhere significant, no one knows. But it only takes one or two of them to make it to to really really create a tremendous disaster here, because some of them are mired and they carry quite a number of nuclear warheads. So, say if they fired off thirty or forty and two of them made it, our country would be devastated. I mean, we would really be hit hard. That's a highly unstable situation politically. I think it's more dangerous now than it was in 1980.
 
 [00:09:42] Art Bell:  
-Ah, so do I. 1980, frankly, so do
+Ah, so do I.
 
-[00:09:50] Whitley Strieber:  
+[00:09:43] Whitley Strieber:  
+In 1980, frankly.
+
+[00:09:44] Art Bell:  
+So do I.
+
+[00:09:46] Whitley Strieber:  
 I also feel that some things have emerged on our side that are extremely disturbing. In the fallout from the Aldrich Ames fiasco, it's become clear that the CIA was knowingly feeding feeding its various governmental clients tainted information information that it knew had been supplied to it by.
 
 [00:10:15] Art Bell:  
@@ -180,10 +186,7 @@ Mm-hmm.
 What I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
 
 [00:14:46] Art Bell:  
-Mm-hmm.
-
-[00:14:47] Art Bell:  
-However, having said all that, again, the present Russian government is incredibly unstable, and anything could happen any day.
+Mm-hmm. However, having said all that, again, the present Russian government is incredibly unstable, and anything could happen any day.
 
 [00:14:57] Whitley Strieber:  
 Yeah.
@@ -357,7 +360,13 @@ In other words, in other words, you knew you were coming.
 Yeah, sure. Yeah, I must have. My memory is changing, and it's beginning to feel like I have memories that are from the future. In other words, there's some kind of a link between myself then and myself now, and I'm beginning to pick things up. And I'll tell you what I think. Without, I can't unfortunately give you very exact predictions about earth changes and stuff because where I was standing, there weren't any. Obviously, I mean this place is still there, and I don't know yet. Maybe in a couple of months or six months' time, I'll have more. But it's like a channel's been opened up to the Whitley of that particular future.
 
 [00:31:55] Art Bell:  
-Oh, that's absolutely amazing! Yeah, of course, only one little tiny slice, but maybe next time.
+Oh, that's absolutely amazing! You-
+
+[00:31:57] Whitley Strieber:  
+Yeah. But-
+
+[00:31:57] Art Bell:  
+Of course, only one little tiny slice, but maybe next time.
 
 [00:32:00] Whitley Strieber:  
 But I'll tell you something. I want to tell you. I've really got a message about this from this already, and it's there's more to it than I said just now because I'll tell you, I know where we are in our history. Okay, and this is where we are. We're where the Roman Republic was, right before it ceased to be a republic, and Augustus became the first emperor. We're there. We are well on the way to ceasing to be a republic. It's definitely not a republic as we know it at that time, and that's all I know about it. I can't give you any specifics.
@@ -676,13 +685,25 @@ That's right.
 That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was hollowed out, they used a drill press with an 8-ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8-ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any kind of metal that could withstand an 8-ton press against granite.
 
 [00:53:08] Art Bell:  
-So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh
+So really, a lot of what he says underscores a lot of what you're saying, and vice versa.
 
 [00:53:13] Whitley Strieber:  
-Yeah, he's onto something. I'm sure of it.
+Oh yeah. He's onto something. I'm sure of it.
 
 [00:53:15] Art Bell:  
-Okay, he said, you know about Hale-Bopp, the comet out there. Yeah, beyond Jupiter. He said, yeah, he said he thought Hale-Bopp is not the twelfth planet, but it is a harbinger of its coming.
+Okay, he said, you know about Hale-Bopp, the comet out there?
+
+[00:53:19] Whitley Strieber:  
+Yeah.
+
+[00:53:20] Art Bell:  
+Beyond Jupiter. He said-
+
+[00:53:21] Whitley Strieber:  
+We talked about that.
+
+[00:53:22] Art Bell:  
+Yeah, he said he thought Hale-Bopp is not the twelfth planet, but it is a harbinger of its coming.
 
 [00:53:31] Whitley Strieber:  
 Well, it's an interesting phenomenon, Hale-Bopp, because it's going to be a major comet, apparently, and cometary passages are associated also with great change, especially when the comets are unknown, as this one indeed was. It came, it seems to have come out of nowhere. I do not view the universe as being as accident at all, I don't think this. I don't think that the Earth-Moon planetary system was even created by accident, simply because of the fact that. And I'm only speaking now from the standpoint of statistical analysis. The likelihood of a system like this coming about is so small that it's almost it's a vanishing point. 
@@ -702,7 +723,13 @@ Okay. Well, there is where I'm going now. Are you adding a case up that talks ab
 Well, I will tell you this: that what my experience has led me to is the realization that there is somebody out there who, for I would for one of a better word, I would call God, who is not only incredibly ancient and great, but also extremely personal, extremely personal, more personal than I can express.
 
 [00:55:38] Art Bell:  
-Most of us feel it. It's yeah. It's hard to express. You just feel that relationship.
+Most of us feel it. It's-
+
+[00:55:40] Whitley Strieber:  
+Yeah.
+
+[00:55:40] Art Bell:  
+It's hard to express. You just feel that relationship.
 
 [00:55:44] Whitley Strieber:  
 You sure do. And I mean, I think that this being has is is creating companions. I mean, it's alone, and it wants companionship, and that's what we're all about.
@@ -717,10 +744,10 @@ I think I think we're we we've just started to take off finally, and and and or 
 Almost the almost the premise of 2001. Almost,
 
 [00:56:25] Whitley Strieber:  
-But even less mythological than that. I think it's going to be incredibly personal. That this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
+But even less mythological than that. I think it's going to be incredibly personal. That this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist.
 
 [00:56:42] Art Bell:  
-On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC.
+All right. On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC.
 
 [00:57:20] Art Bell:  
 Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created."
@@ -738,10 +765,16 @@ Well, I think that in my own life, the evidence I see of that is that wherever I
 Well, whatever it is, stay away from my network. One other question. I have believed for many years that man is a transitional being, not final. This is another fact. The step from man to Superman, if you will, is the next approaching achievement in the Earth's evolution, and it's inevitable. Inevitable because it is at once the intention of the inner spirit and the logic of nature's process. Maybe we don't need any computers, mental aerobatics to prepare us for the next man. Maybe we don't need religions, spiritualism, or anything else. Maybe perhaps being is enough. Do you agree, or are those tools to take us up the steps?
 
 [00:59:10] Whitley Strieber:  
-Well, I think that what we need, and the reason we're not the main reason that we're not like that now is that there has to be the the we have to be at peace with ourselves internally. I mean, I'm not talking about peace in Bosnia necessarily, but enough people have to come to the point where they are in effect not afraid to see themselves as they are, which includes seeing the whole presence of their soul across all of time and everything that it has done and the whole significance of its life. That's being at peace with yourself. When you're at peace with yourself in that way, and you can see that clearly across what in some of the old esoteric traditions is called the long time. It's referred to in Ecclesiastes, not in the same, but not in the same words, but in the significance when they, when they, of of of that particular book of the Bible. Okay. Then you begin to ascend into this hyperdimensional mind that we've been talking about. But that's what you have to get to. It's really a matter of finding that kind of. That's why the visitor said to me. I mean, one of the few things ever said in clear language was "Have joy. Have joy. Find joy." It's really hard to do, and this, the world is like a test that is it is constantly pulling you down and pulling you down and pulling you down, so that when you do come to joy, it will be your joy. It will be something you have taken from the universe that has been brought into your heart forever. All right.
+Well, I think that what we need, and the reason we're not the main reason that we're not like that now is that there has to be the the we have to be at peace with ourselves internally. I mean, I'm not talking about peace in Bosnia necessarily, but enough people have to come to the point where they are in effect not afraid to see themselves as they are, which includes seeing the whole presence of their soul across all of time and everything that it has done and the whole significance of its life. That's being at peace with yourself. When you're at peace with yourself in that way, and you can see that clearly across what in some of the old esoteric traditions is called the long time. It's referred to in Ecclesiastes, not in the same, but not in the same words, but in the significance when they, when they, of of of that particular book of the Bible. Okay. Then you begin to ascend into this hyperdimensional mind that we've been talking about. But that's what you have to get to. It's really a matter of finding that kind of. That's why the visitor said to me. I mean, one of the few things ever said in clear language was "Have joy. Have joy. Find joy." It's really hard to do, and this, the world is like a test that is it is constantly pulling you down and pulling you down and pulling you down, so that when you do come to joy, it will be your joy. It will be something you have taken from the universe that has been brought into your heart forever.
 
-[01:00:53] Art Bell:  
-You said two things that set off alarm bells. You said hyperdimensional. Yeah. So obviously the name Richard Hoagland comes immediately to mind, and you mentioned Bosnia. And do you find it a little more than passing curious, as Mister Hoagland does and did recently, that the Bosnian peace talks of all places are being held at Wright-Patterson Air Force Base?
+[01:00:52] Art Bell:  
+All right. You said two things that set off alarm bells. You said hyperdimensional.
+
+[01:00:57] Whitley Strieber:  
+Yeah.
+
+[01:00:58] Art Bell:  
+So obviously the name Richard Hoagland comes immediately to mind, and you mentioned Bosnia. And do you find it a little more than passing curious, as Mister Hoagland does and did recently, that the Bosnian peace talks of all places are being held at Wright-Patterson Air Force Base?
 
 Very unlikely.
 

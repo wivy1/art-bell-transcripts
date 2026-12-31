@@ -233,7 +233,13 @@ No, no.
 Well, I'm out in the middle of the Mojave Desert, and
 
 [00:30:14] Art Bell:  
-Do you have hard to pick it up? Do you have C band?
+Do you have-
+
+[00:30:15] Caller 4:  
+Hard to pick you up.
+
+[00:30:16] Art Bell:  
+Do you have C band?
 
 [00:30:18] Caller 4:  
 No.
@@ -248,13 +254,13 @@ Well, I'm clear out by Death Valley. I'm on the other side. You know where Trona
 Yeah. You should be able to get several stations out there. I would say offhand, KDWN, Las Vegas, 720. I would say KFI, the Mighty 640 in Los Angeles. I would say 1000 from Seattle. I would. There's a whole bunch.
 
 [00:30:56] Caller 4:  
-Oh yeah, I know, but they fade in and out, and I've got.
+Oh yeah, I know, but they fade in and out, and I've got a CC Radio.
 
 [00:30:58] Art Bell:  
 Well, that's why you need. Well, you have a CC Radio.
 
-[00:31:02] Caller 4:  
-It's a hard reception area out here.
+[00:31:01] Caller 4:  
+I know. It's a hard reception area out here.
 
 [00:31:05] Art Bell:  
 God, I guess. I don't know what else to tell you. We're going to have a transponder on C-band. I should have information on that probably first of the week, where we're going to be on C-band. But it doesn't sound like you have that. And DirecTV doesn't do anything except play 100 channels of elevator music.
@@ -1067,10 +1073,10 @@ Absolutely, and here you have the most mainstream of all scientists and professo
 Now we have a link, I think, through Art's site tonight to this report, don't we?
 
 [01:36:29] David Livingston:  
-Well, I sent it to Keith, so I know there's a link to the Space Future website where this report can be found.
+Well, I sent it to Keith, so I know there's a link to the Space Future website where this report can be found. But-
 
 [01:36:37] Art Bell:  
-But I wonder if we have a link to actually.
+I wonder if we have a link to actually, to-
 
 [01:36:39] David Livingston:  
 But I sent the actual link to this report to Keith too, so hopefully it can get up there. If not, maybe I can resend it if it needs to be resent during the break. It's a long URL, so it wouldn't be feasible to give it over the phone. Oh, but this is an incredible report, and for mainstream people to come out and say there's a cover up going on here and to challenge Goldin and Lori Garver and to still not get any results, even they challenge them in front of two, three hundred, four hundred people, and it doesn't make a difference. They might as well be talking to my dog.
@@ -1625,13 +1631,19 @@ Well, one of the things that people really chuckled at that they should not have
 I think my answer would be yes.
 
 [02:14:01] David Livingston:  
-Well, keep in mind,
+Well, keep in mind, Art-
 
 [02:14:02] Richard C. Hoagland:  
-Even under a glass ceiling. And David, you can speak to that.
+Even under a glass ceiling. And David, you can speak to that, but-
 
 [02:14:05] David Livingston:  
-But go ahead. Keep in mind that they're also not being used on the overt military rockets as well that launch our spy satellites that use our ICBMs.
+Well-
+
+[02:14:06] Richard C. Hoagland:  
+Go ahead.
+
+[02:14:06] David Livingston:  
+Keep in mind that they're also not being used on the overt military rockets as well that launch our spy satellites that use our ICBMs.
 
 [02:14:16] Art Bell:  
 The true.
@@ -1898,10 +1910,10 @@ Sure,
 You would have the same kind of market forcing function that got the airline industry off the ground in the early part of the last century, the 1900s. And I keep thinking we're it's amazing to be able to say the last century for the 1900s. And you would have the same kind of revolutionary spur to develop cheap transportation that happened with the airline industry.
 
 [02:32:23] David Livingston:  
-Yeah,
+Yeah, with tran-
 
 [02:32:24] Richard C. Hoagland:  
-Which really are on this cusp where a lot of neat things can happen, provided people have examples, and that's why Dennis Tito is so incredibly important.
+So you really are on this cusp where a lot of neat things can happen, provided people have examples, and that's why Dennis Tito is so incredibly important.
 
 [02:32:33] Art Bell:  
 All right, would you please, David, get the URL of that NASA report to my webmaster?
@@ -1918,11 +1930,17 @@ All right. Can I give a little bit broader perspective because now it's not just
 [02:33:15] Richard C. Hoagland:  
 Now, an RLV is a reusable launch vehicle.
 
+[02:33:16] David Livingston:  
+Reusable launch vehicle.
+
 [02:33:17] Art Bell:  
 Right.
 
+[02:33:18] David Livingston:  
+Now, the government space-
+
 [02:33:18] Richard C. Hoagland:  
-Now, the government space is an expendable launch vehicle.
+ELV is an expendable launch vehicle.
 
 [02:33:21] David Livingston:  
 Right. And see, the government space agencies; these include NASA, the European Space Agency, and NASDA in Japan. They spend nothing, zero zilch, to bring this about. Yet the activities they spend money on don't have any economic value. So if you're looking at a private business spending the NASA budget of 14.5 billion or the worldwide budget of 25 billion, they have to create a sales revenue equal to that, roughly. They have to earn a profit and to repay their investment with interest, or they go out of business.
@@ -2147,10 +2165,10 @@ I'm in agreement with you.
 Which means somebody has to be in the loop to know where to point the camera.
 
 [02:48:36] Art Bell:  
-By the way,
+By the way, I've had-
 
 [02:48:37] Richard C. Hoagland:  
-I had to. That implies we have either access to that technology, or it is our technology, and the whole NASA program and David, the military program, is kind of like a sham. It's kind of like a fake. It's like one of those western towns where you go and look behind the general store and there's nothing there but a couple of boards holding it up.
+That implies we have either access to that technology, or it is our technology, and the whole NASA program and David, the military program, is kind of like a sham. It's kind of like a fake. It's like one of those western towns where you go and look behind the general store and there's nothing there but a couple of boards holding it up.
 
 [02:48:57] David Livingston:  
 The Hollywood front.
@@ -2522,7 +2540,13 @@ No, no, no. We have to be civil.
 Yes,
 
 [03:07:40] Richard C. Hoagland:  
-We have to point out the facts. I hope Hoag took notes tonight. I'm sure there's some way that you can reach David for follow-up if you have specific questions about studies or numbers or you know past performance. But the main resource is this NASA study because let's put it right in their face that NASA itself says there's gold in them thar hills. Right, and why aren't we taking advantage of it?
+We have to point out the facts. I hope Hoag took notes tonight. I'm sure there's some way that you can reach David for follow-up if you have specific questions about studies or numbers or you know past performance. But the main resource is this NASA study because let's put it right in their face that NASA itself says there's gold in them thar hills.
+
+[03:08:05] Art Bell:  
+Right.
+
+[03:08:06] Richard C. Hoagland:  
+And why aren't we taking advantage of it?
 
 [03:08:08] David Livingston:  
 I actually have a third person to contact too.

@@ -930,10 +930,16 @@ But I'm asking how successful they were. In other words, were they able to contr
 Not to the extent to prevent the disintegration of the Soviet Union. Otherwise, they would be able to.
 
 [01:43:25] Art Bell:  
-That's a good.
+That's a good point.
 
 [01:43:26] Paul Stonehill:  
-But there were plans to put such equipment aboard Soviet orbital stations, and to direct it at the populations below. But because there was confusion in 1980s and Gorbachev and Perestroika and everything, this has not worked out. But the people who wanted to do it have not gone away.
+But-
+
+[01:43:26] Art Bell:  
+Yes.
+
+[01:43:27] Paul Stonehill:  
+There were plans to put such equipment aboard Soviet orbital stations, and to direct it at the populations below. But because there was confusion in 1980s and Gorbachev and Perestroika and everything, this has not worked out. But the people who wanted to do it have not gone away.
 
 [01:43:47] Art Bell:  
 Okay, so you're telling me now. Let me get this one straight: that they had developed it to the point where they were ready or had plans to put it on Soviet spacecraft aimed at the world's population. Yes?
@@ -963,10 +969,16 @@ I think it's quite possible. It's beyond my doubts. Look at James Jones and what
 Well, that's frightening to just even contemplate something as massive as a space-based mind control weapon. That's incredible. I haven't even ever considered it before, and you're telling me not only did they consider it, but they had plans to be doing it.
 
 [01:45:46] Paul Stonehill:  
-Yeah, and it's good that they were not able to. You know, I, in my heart, I believe they were not able to only because of confusion, and there was there wasn't anybody like Stalin who would put his fist down and say, "Do it," and they would do it. And because Gorbachev was no Stalin, of course, nothing, you know. And people after him, Yeltsin was nothing. He might have had the secrets, but he was drinking too hard to, you know.
+Yeah, and it's good that they were not able to. You know, I, in my heart, I believe they were not able to only because of confusion, and there was there wasn't anybody like Stalin who would put his fist down and say, "Do it," and they would do it. And because Gorbachev was no Stalin, of course, nothing, you know. And people after him, Yeltsin was nothing. He might have had the secrets, but he was drinking too hard to, you know, imple-
 
 [01:46:16] Art Bell:  
-Yes, yes. Russia's been certainly through a very strange time recently, huh? Its political history, recent political history, is very, very strange. You know, and when I visited Russia, and I did, Paul, I found that many people there actually yearned for the way it used to be. They yearned to have the iron fist once again. They actually missed it.
+Yes, yes.
+
+[01:46:18] Paul Stonehill:  
+Putin is something else.
+
+[01:46:18] Art Bell:  
+Russia's been certainly through a very strange time recently, huh? Its political history, recent political history, is very, very strange. You know, and when I visited Russia, and I did, Paul, I found that many people there actually yearned for the way it used to be. They yearned to have the iron fist once again. They actually missed it.
 
 [01:46:51] Paul Stonehill:  
 It's not even so much the hard hand. You have to understand. In the last 20 years, almost 20 years, everything has changed in the lives of the Soviets.
@@ -1059,13 +1071,25 @@ This is one of the most interesting stories. It was, I think, in the 14th centur
 An ugly, then really an ugly child,
 
 [01:57:23] Paul Stonehill:  
-Small ugly being. You know, let's using the mind of middle, you know, somebody from that time, and you know it could be an alien life form, humanoid alien life form, maybe something that was found in the Ural Mountains in the United States. You understand how else people could relate with people of, you know, Russia, 700 years ago. But what's interesting is that reports like that came from different centuries of Russian history. Reports of strange things in the sky. Back in 1921, 1921, you know, A.D., an Arab traveler-I always mention it, this story-traveled to Russia to the Volga region. There was a kingdom.
+Small ugly being. You know, let's using the mind of middle, you know, somebody from that time, and you know it could be an alien life form, humanoid alien life form, maybe something that was found in the Ural Mountains in the '90s.
+
+[01:57:41] Art Bell:  
+Ah.
+
+[01:57:42] Paul Stonehill:  
+You understand how else people could relate to it, people of, you know, Russia, 700 years ago. But what's interesting is that reports like that came from different centuries of Russian history. Reports of strange things in the sky. Back in 1921, 1921, you know, A.D., an Arab traveler-I always mention it, this story-traveled to Russia to the Volga region. There was a kingdom.
 
 [01:58:16] Art Bell:  
 Yes.
 
 [01:58:16] Paul Stonehill:  
-And he saw again strange clouds. He and his fellow travelers, strange clouds and scenes of battles in the sky, and he was amazed. And local people were laughing and saying, "Don't be afraid." We see it all the time. And then you go into, let's say, 18th century, and a report of a spy, you know, some a Western spy who saw this over Saint Petersburg. Also, something that looked, you know, a huge cloud that came over the area. It was April 2, 1716, nine o'clock in the sky. The cloud was the sky was clear. All of a sudden, a strange, dense and dark cloud appears in the northeastern portion of the sky. It was its apex was sharp, very sharp, like its base was wide. It traversed the sky with great speed, and at the same time, from the north, another cloud similar to the first one appeared. It moved to the east and it came to the first cloud, and they collided. And there was some sort of bright pillar that appeared between them and lasted for several minutes. This was a good report. Listen to this. Then both clouds crashed into each other with terrible force and appeared to have shattered from the strong impact. There was something else. There were flames reported, rays of flame. Also, eyewitnesses described that there was a giant, shiny comet. You know, because they couldn't describe it any other way. It came. It was in the area. It appeared and rose to 12 degrees over the horizon. Very good report. Still kept in the Russian archives. Those who want to find it will give the name. But something like that was observed in 1921 A.D. and then you know 800 years go by, again clouds, and then we have reports of the clouds from all over the Soviet Union. KGB could not understand what they were. Soviet intelligence could not understand what they were. Russian scientists like Plaksin, whom I mentioned before, did not know what to do.
+And he saw again strange clouds. He and his fellow travelers, strange clouds and scenes of battles in the sky, and he was amazed. And local people were laughing and saying, "Don't be afraid." We see it all the time. And then you go into, let's say, 18th century, and a report of a spy, you know, some a Western spy who saw this over Saint Petersburg. Also, something that looked, you know, a huge cloud that came over the area. It was April 2, 1716, nine o'clock in the sky. The cloud was the sky was clear. All of a sudden, a strange, dense and dark cloud appears in the northeastern portion of the sky.
+
+[01:59:04] Art Bell:  
+Mm.
+
+[01:59:05] Paul Stonehill:  
+It was- its apex was sharp, very sharp, like its base was wide. It traversed the sky with great speed, and at the same time, from the north, another cloud similar to the first one appeared. It moved to the east and it came to the first cloud, and they collided. And there was some sort of bright pillar that appeared between them and lasted for several minutes. This was a good report. Listen to this. Then both clouds crashed into each other with terrible force and appeared to have shattered from the strong impact. There was something else. There were flames reported, rays of flame. Also, eyewitnesses described that there was a giant, shiny comet. You know, because they couldn't describe it any other way. It came. It was in the area. It appeared and rose to 12 degrees over the horizon. Very good report. Still kept in the Russian archives. Those who want to find it will give the name. But something like that was observed in 1921 A.D. and then you know 800 years go by, again clouds, and then we have reports of the clouds from all over the Soviet Union. KGB could not understand what they were. Soviet intelligence could not understand what they were. Russian scientists like Plaksin, whom I mentioned before, did not know what to do.
 
 There was a cloud in 1974 over one of the most secret aircraft testing sites in Borisoglebsk area. They could not. They had all the tools to study it, and they could not. Giant, immobile cloud over the area for a long time. They couldn't shoot it down. They had incidents when they tried to shoot down UFOs-
 
@@ -1169,10 +1193,10 @@ I think in my heart thousands upon thousands of kilometers. Because it's one thi
 Yes.
 
 [02:09:53] Paul Stonehill:  
-Another thing that what is not being said. Sometimes not to scare people, but I do know that the whole areas of Belarus, Belorussia, and areas in Ukraine, are people cannot live there safely. Kids die. I mean, horrible news. We heard just a few days ago we were told about young women in the area who died when they reach pregnancy, fourth month of pregnancy. As soon as they reach the fourth month of pregnancy, they die, and not one but a few. And you know what? When I heard it,
+Another thing that what is not being said. Sometimes not to scare people, but I do know that the whole areas of Belarus, Belorussia, and areas in Ukraine, are people cannot live there safely. Kids die. I mean, horrible news. We heard just a few days ago we were told about young women in the area who died when they reach pregnancy, fourth month of pregnancy. As soon as they reach the fourth month of pregnancy, they die, and not one but a few. And you know what? When I heard it-
 
 [02:10:27] Art Bell:  
-I have to tell you, Paul. We're at the top of the hour, Paul. Hold on. When we get back, we'll try and get some of you on the air with Paul Stonehill. So much to learn and so little time. From the high desert in the middle of the night, which is where we talk of things just like this. This is Coast to Coast AM. I'm Art Bell.
+All right, I have to tell you, Paul. We're at the top of the hour, Paul. Hold on. When we get back, we'll try and get some of you on the air with Paul Stonehill. So much to learn and so little time. From the high desert in the middle of the night, which is where we talk of things just like this. This is Coast to Coast AM. I'm Art Bell.
 
 [02:10:46] Ross Mitchell (recording):  
 The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505.
@@ -1658,10 +1682,10 @@ Yes.
 And I'd like to ask the guest if he's ever heard of the Silva Mind Control.
 
 [02:49:28] Art Bell:  
-Silva Mind Control.
+Silva Mind Control, I-
 
-[02:49:29] Caller 20 (Hippie Dave):  
-I have a question for Art. Art, when did you move from Las Vegas into your new studio?
+[02:49:28] Caller 20 (Hippie Dave):  
+And Art, I have a question for Art. Art, when did you move from Las Vegas into your new studio?
 
 [02:49:37] Art Bell:  
 Oh, over a decade ago, sir.

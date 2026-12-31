@@ -404,13 +404,15 @@ And then she says, "It needs to be white breast chunks in a light sauce."
 Okay, that sounds like him.
 
 [00:45:47] Amelia Kinkade:  
-And then she said, "I'm asking him his favorite place to sit." And he tells me that he likes to sit on the back of a peach-colored armchair in your den, that has a big bay window overlooking it. And across the street, through that bay window, what he can see is a wooden fence, and behind that wooden fence is a little white terrier. And he goes over there and makes that dog bark.
+And then she said, "I'm asking him his favorite place to sit." And he tells me that he likes to sit on the back of a peach-colored armchair in your den, that has a big bay window overlooking it.
 
-[00:46:13] Amelia Kinkade:  
-All right.
+[00:46:02] Art Bell:  
+Mm-hmm.
 
-[00:46:15] Amelia Kinkade:  
-At this point, my jaw hit the linoleum. I mean, I could have fainted. I had a peach-colored couch in the den, and across the street was a little white terrier. And I didn't know that he went over there and made that dog bark.
+[00:46:02] Amelia Kinkade:  
+And across the street, through that bay window, what he can see is a wooden fence, and behind that wooden fence is a little white terrier. And he goes over there and makes that dog bark.
+
+All right. At this point, my jaw hit the linoleum. I mean, I could have fainted. I had a peach-colored couch in the den, and across the street was a little white terrier. And I didn't know that he went over there and made that dog bark.
 
 [00:46:30] Art Bell:  
 Yeah, that would get your attention, all right.
@@ -1227,7 +1229,13 @@ Mine do it all the time.
 That's something very different. So sharing space, meaning they just sort of allow the other spirit to inhabit that body.
 
 [02:09:35] Amelia Kinkade:  
-My vet sees it so often; she calls it piggybacking. That the one that just died comes into the body of the one that you have, and these are the things that I hear all the time. That the new cat has never jumped into the bathtub and played with the water. The old cat used to do it every day. The old cat dies, and all of a sudden, the new cat jumps into the bathtub and plays with the water.
+My vet sees it so often; she calls it piggybacking. That the one that just died comes into the body of the one that you have, and these are the things that I hear all the time. That the new cat has never jumped into the bathtub and played with the water. The old cat used to do it every day.
+
+[02:09:54] Art Bell:  
+Yeah.
+
+[02:09:54] Amelia Kinkade:  
+The old cat dies, and all of a sudden, the new cat jumps into the bathtub and plays with the water.
 
 [02:10:01] Art Bell:  
 All right, Daniel in Houston, you're on with Amelia. Hi,
@@ -1246,6 +1254,9 @@ They don't like those very much.
 
 [02:10:17] Art Bell:  
 They hate them. Oh my God, they hate them.
+
+[02:10:19] Caller 11 (Daniel):  
+Well, mine-
 
 [02:10:20] Amelia Kinkade:  
 How's that working out for you?

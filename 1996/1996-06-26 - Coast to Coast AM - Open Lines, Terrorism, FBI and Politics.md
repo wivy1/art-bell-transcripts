@@ -843,7 +843,7 @@ Wait, but they had the laissez-faire trickle-down policies. They know they know 
 Right, you are. Listen, I've got to run, dear. I still maintain the racism today, such as it is, is more like a blind hatred. It's not at all what it was when it was mainly segregationist. We'll be right back.
 
 [01:03:11] Art Bell:  
-Well, from David, I have confirmation. David, thank you. He says, "Art, The Washington Times today reported the story of the Big Brother database?" I guess allegedly down in the basement of the White House, a giant mainframe, probably next-generation Cray, keeping track on all of us, exclusively available, probably by handprint and retinal print, only to the First Lady and to the President, selected people who need dirt. Big Brother, Big Brother database. Boy, would you like to hack your way into that? 
+Well, from David, I have confirmation. David, thank you. He says, "Art, The Washington Times today reported the story of the Big Brother database?" I guess allegedly down in the basement of the White House, a giant mainframe, probably next-generation Cray, keeping track on all of us, exclusively available, probably by handprint and retinal print, only to the First Lady and to the President, selected people who need dirt. Big Brother, Big Brother database. Boy, wouldn't you like to hack your way into that one? 
 
 Oh my, Art. How many times do I have to tell you, Clinton's got away with it because the bulls are running in the market. People are making money. They just don't care. James in Denver, Colorado. James, I suspect you're right. And if our interest in politics in America has been reduced to the pocketbook, and completely to the pocketbook. In other words, if I'm doing okay, I'm okay. You're okay. You can stay in the White House as long as people are making money. If that's what it's come to, then so be it. And that just reinforces my complete disconnection lately with politics. It's getting to where I hate it. I almost liked it yesterday because I thought, "Aha! You know, the truth will cometh, the people will seeeth, and Bill Clinton will goeth." But none of that has happened. 
 
@@ -2475,33 +2475,37 @@ However, I am a supporter of birth control, and that's choice. You know, you're 
 
 Otherwise, in the case of rape, incest, life of the mother, sure. Then you're talking about a life balancing a life. It's like a scale. We're talking about two lives here: the life of the mother and the life of the child. Or in the case of a woman who is raped, you're going to make her go through with a pregnancy that is going to put her in a mental institution or something? I don't think so. Incest? Where you're going to have a child, very likely physically defective, tortured, and you're going to make this little girl go through with something that was acceded by her brother or her father? No, I don't think so. So that's my attitude about abortion. West of the Rockies, you're on the air. Hello.
 
-[02:34:19] Caller 35:  
+[02:34:19] Caller 35 (Jack):  
 Hello.
 
 [02:34:19] Art Bell:  
 Yes, you're on the air.
 
-[02:34:22] Caller 35:  
-Well, this is the Art Bell show.
+[02:34:22] Caller 35 (Jack):  
+Well, is this the Art Bell show?
 
 [02:34:23] Art Bell:  
 What do you think?
 
-[02:34:26] Caller 35:  
-Well, my goodness. Hey, I've been listening to you for quite a while, Jack and Reddy.
+[02:34:26] Caller 35 (Jack):  
+Well, my goodness. Hey, I've been listening to you for quite a while. Jack in Redding.
 
-Yes, Jack. Curious, your son. How did he come out on your when he found the fellow breaking into your house? What was the final outcome of that?
+[02:34:32] Art Bell:  
+Yes, Jack.
+
+[02:34:32] Caller 35 (Jack):  
+And, curious, your son. How did he come out on your- when he found the fellow breaking into your house? What was the final outcome of that?
 
 [02:34:45] Art Bell:  
 He was given an award.
 
-[02:34:47] Caller 35:  
-Well, I got that. What about the other fella?
+[02:34:47] Caller 35 (Jack):  
+Well, I got that. What happened to the other fella?
 
 [02:34:49] Art Bell:  
 Well, that's winding its way through the juvenile court system, and I wouldn't have any comment on it.
 
-[02:34:55] Caller 35:  
+[02:34:55] Caller 35 (Jack):  
 Well, well, good. It sounded like a good deal. Thank you.
 
 [02:34:59] Art Bell:  

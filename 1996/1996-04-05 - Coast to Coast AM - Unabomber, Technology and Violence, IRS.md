@@ -1352,7 +1352,19 @@ Yes, I know about it.
 Oh, you've seen it then?
 
 [01:30:20] Art Bell:  
-Well, that's been public for a very long time. That's no secret. Okay. As a matter of fact, there have been lawsuits, sir, regarding that commission because it did its work in secret.
+Well, that's been public for a very long time. That's no secret.
+
+[01:30:23] Caller 21:  
+Okay.
+
+[01:30:24] Art Bell:  
+As a matter of fact-
+
+[01:30:24] Caller 21:  
+But did you know who was on that commission?
+
+[01:30:26] Art Bell:  
+There have been lawsuits, sir, regarding that commission because it did its work in secret.
 
 [01:30:33] Caller 21:  
 Right. And did you know who was part of that commission?
@@ -1918,7 +1930,7 @@ Well, I don't know. I'll be the judge of that.
 Okay. Well, I appreciate that.
 
 [01:57:30] Art Bell:  
-You've got you've got something going on in the background. The reason I leave the line early a lot with you is because for some reason you must have. I heard another phone hang up. Did you have two phones off the hook?
+You've got something going on in the background. The reason I leave the line early a lot with you is because for some reason you must have- I heard another phone hang up. Did you have two phones off the hook?
 
 [01:57:41] Caller 30:  
 Actually, I have somebody on conference.
@@ -2590,7 +2602,13 @@ Good morning.
 I have a question. I what do you what is your opinion of the upheaval of like new information about Roswell?
 
 [02:28:04] Art Bell:  
-Well, we don't know yet. As you know, the piece, the crash piece, Huh, is being investigated now. They're going to do more detailed testing on it.
+Well, we don't know yet. As you know, the piece, the crash piece-
+
+[02:28:12] Caller 42:  
+Uh-huh.
+
+[02:28:13] Art Bell:  
+Is being investigated now. They're going to do more detailed testing on it.
 
 [02:28:16] Caller 42:  
 Did you hear about? Someone told me about that they're going to release some statements more about it.
@@ -2836,7 +2854,7 @@ Well, I just want to say I loved your taste in movies, man. I loved The Usual Su
 Well, at least you liked Waterworld.
 
 [02:42:27] Caller 45:  
-Yeah, I did like that.
+Yeah, I did like that one.
 
 [02:42:28] Art Bell:  
 What do you think of my idea for Shanty World?
@@ -3684,10 +3702,10 @@ I'm calling from Columbia, South Carolina.
 All right.
 
 [03:14:43] Caller 57:  
-Did any of the listeners out there happen to watch the Oprah show yesterday? Oprah,
+Did any of the listeners out there happen to watch the Oprah show yesterday?
 
 [03:14:47] Art Bell:  
-No. I - well, I didn't see it. I'm sorry.
+Oprah? No. I - well, I didn't see it. I'm sorry.
 
 [03:14:49] Caller 57:  
 Okay, I seen something on there that I've never seen in my life.

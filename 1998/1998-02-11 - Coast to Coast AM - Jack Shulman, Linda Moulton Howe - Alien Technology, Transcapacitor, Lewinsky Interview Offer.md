@@ -215,10 +215,16 @@ Enjoyed it. And I got you a new fan. One of my cousins. I found out she's a very
 Oh yes.
 
 [00:27:57] Caller 3 (Gary):  
-And I explained about your program and about Dreamland. And I told her you need to listen to this. And she told me she's going to listen to it. Hopefully this weekend. She's one of these people that's retired. May bet Monica. She needs to sit there and tell them, show me the money when they show her the money, do the interview and leave. They've got the money.
+And I explained about your program and about Dreamland. And I told her you need to listen to this. And she told me she's going to listen to it. Hopefully this weekend. She's one of these people that's retired. May bet Monica. She needs to sit there and tell them, show me the money when they show her the money, do the interview and leave.
 
 [00:28:16] Art Bell:  
-They've got. I mean, this is not an issue. I mean, I know for sure this is one of my affiliates. I know the money is sitting there. The check is ready. The check is good. It's already cut. A third party's got it. All she has to do is come and do the interview. That's it.
+They've got the money.
+
+[00:28:17] Caller 3 (Gary):  
+They've got- I know.
+
+[00:28:17] Art Bell:  
+I mean, this is not an issue. I mean, I know for sure this is one of my affiliates. I know the money is sitting there. The check is ready. The check is good. It's already cut. A third party's got it. All she has to do is come and do the interview. That's it.
 
 [00:28:30] Caller 3 (Gary):  
 Hey, bet you know. I mean, if you gave me five million dollars, I'd let all of the gold out of my closet. I'm just hey. Oh, you were talking about the flu epidemic that's been going around. We're glad that you and Ramona are doing better from it.

@@ -212,7 +212,7 @@ Yeah, back then, whenever a lady got pregnant, she had to get out. At least that
 So that's how my mom got out. She had me.
 
 [00:30:51] Caller 3 (Kathy):  
-Yep. So she got pregnant with me, and after I was born in Camp Pendleton, six months later we moved to Oahu. I was born in 1963, so I was about two years old. And they sprayed us. And when you were speaking about Alaska, I thought, Oh, schwu! I'm safe. I was in Hawaii.
+Yep. So she got pregnant with me, and after I was born in Camp Pendleton, six months later we moved to Oahu. I was born in 1963, so I was about two years old when they sprayed us. And when you were speaking about Alaska, I thought, Oh, schwu! I'm safe. I was in Hawaii.
 
 [00:31:07] Art Bell:  
 You were on Oahu, no doubt, right?

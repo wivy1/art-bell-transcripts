@@ -136,8 +136,14 @@ All right. On my website and on others, there have been photographs of some meta
 [00:14:43] Steven Greer:  
 Well, I haven't seen the things on your website, so I don't want to go out on a limb. But I will say that some of the material that he described, what was interesting, the day of this congressional briefing, we gathered a lot of these witnesses for the first time to basically question them and have them recount their stories, and two of them ended up drawing the virtually the exact same symbols which they had seen. In fact, the one the older gentleman who had seen these back in the Eisenhower era almost fell out of his chair. I'm not overstating this. When a younger gentleman who was there, who had been in a facility where these things also had been stored, had seen some of the same sort of symbols, and the younger man wrote them out, and when the older gentleman looked at them, the man from the Eisenhower era in the military, he was you could see he was visibly shaken at the fact that they were the same, and so that's the sort of thing that is happening as we go and identify more and more of these sort of witnesses, and I want to say to your listeners that we are looking for more of these. We cannot have too many of them because you are going to have both within the UFO community and the civilian community and the disinformation covert community massive attempts to discredit this entire process.
 
-[00:16:08] Art Bell:  
-Well, but George, how did Phil Klass get there anyway?
+[00:16:07] Art Bell:  
+Well, uh-
+
+[00:16:07] Steven Greer:  
+And the more you have, the better.
+
+[00:16:07] Art Bell:  
+But George, how did Phil Klass get there anyway?
 
 [00:16:10] Steven Greer:  
 Well, he wasn't at that meeting. The following night on April 10th, we had a educational press background meeting. It was not a press conference. It's been misstated in the internet gossip on this. It was actually a background educational meeting for the press. He found out about it, I suppose, through some colleague or someone he knew in the media, and he showed up. But it was only for select, invited press members that we had some kind of connection to. For example, a reporter for American Reporter, which is an online magazine, was there. UPI was there. The Boston Globe was there. There were ABC and NBC personnel there. There were people there from you know a number of media, but we didn't invite the National Enquirer, and we didn't invite tabloid media and what have you. And I don't know how Phil found out about it. He showed up, and he was politely asked to leave because it was an invitation only event. It was not an open press conference.
@@ -259,8 +265,11 @@ And he stated that we already had the means to travel among the stars. And he sa
 [00:30:42] Art Bell:  
 The things you're saying are absolutely incredible. Incredible. Now, I would like to ask this. There was, there are actually now two examples of incredible video taken on the shuttle. One is STS-48. The other, the other is a late, a latter example that I've not yet seen, STS-80.
 
-[00:31:02] Art Bell:  
-Yes, I've seen all those. I'm sure you have. Now, my question to you is, are those, in your opinion, those video clips proof of the kind of technology that you just said we've got?
+[00:31:02] Steven Greer:  
+Yes, I've seen all those.
+
+[00:31:03] Art Bell:  
+I'm sure you have. Now, my question to you is, are those, in your opinion, those video clips proof of the kind of technology that you just said we've got?
 
 [00:31:17] Steven Greer:  
 Well, I would say that you can't judge from those clips whether, assuming that they are UFOs, they appear to be. You can't assume that they are ours or if they are extraterrestrial origin. The one, the STS-48 that 48, that shows one of these objects moving across the screen and then makes a sharp angled turn just before a what appears to be an object or a beam is shot at it, trying to intercept it. That I would guess would not be ours. It appears that we were trying to target one of these objects, and we do have witnesses, and these are some of the most sensitive ones we have, who have confirmed to us the fact that there are extraterrestrial devices which are being tracked, targeted, and fired upon, or attempted to be forced down. One of the witnesses who got up in front of these members of Congress and their staff stated that he was in a command center when one of these objects was picked up off the eastern seaboard, was tracked. Jets were scrambled. The order was given to force it down. It was photographed. The photograph was broad daylight. was shown on a screen. A K-11 satellite also picked this thing up, and it was picked up going out into space at a 66-degree angle and vanished. This thing would move, and when one sweep of the radar, this object would move from off the coast of Newfoundland and would appear off the coast of Norfolk, and then it would be back off the coast of Jacksonville, Florida, in one more sweep, and then all the way back up to Maine. It was extraordinary, and this person with a top secret FBI clearance stood there, basically laid it all out and named the admiral that he was working under when this happened, et cetera, and so on, and gave the date, the place, the situation, the whole thing. Those are the folks that we have who are ready to testify before Congress.
@@ -371,19 +380,19 @@ It is. I'm Art Bell. My guest is Dr. Steven M. Greer, head of CSETI, he is widel
 You're going to hear what they heard in part, and if it doesn't blow you away, then you had better check for your heartbeat. That's what I would say. Doctor Greer, back in a moment. U R E. All right, back now to Doctor Steven Greer, who's up late for us. Thank you, Doctor Greer, for doing that. Doctor, we're joined by new affiliates at this hour, and then generally straight on from there. We're okay. So I want to retrench a little bit because the American people just they just are going to be astounded by what you're saying. And you took you have available over 100 witnesses you in front of representatives of the U.S. government, congressmen, senators, committee members, those kinds of people, and you had people testify about, for example, you said, and I want to confirm this, that there have been 30 signals. For example, one signal received by Harvard, by the astronomy department, I guess, at Harvard, or is it that is unambiguous? That was something not generated from this planet, not from a satellite, but from probably somewhere else.
 
 [00:44:04] Steven Greer:  
-It was from out in space, and it did not appear to be a natural or a man-made signal of any type. And they was they were checked and triple checked and quadruple checked for that, and it was. I think there's been about three dozen of them now. Three dozen.
+It was from out in space, and it did not appear to be a natural or a man-made signal of any type. And they was they were checked and triple checked and quadruple checked for that, and it was. I think there's been about three dozen of them now that have come in.
 
 [00:44:20] Art Bell:  
-Three dozen.
+Three dozen. Three dozen.
 
 [00:44:21] Steven Greer:  
-Astronomer who was there, who has been one of the editors for Sky & Telescope and Astronomy Magazine, was present at the facility when one of these came in. And again, as I said, his testimony is the very tip of a very large iceberg of information that was presented to the people gathered there on April 9th in Washington.
+This astronomer who was there, who has been one of the editors for Sky & Telescope and Astronomy Magazine, was present at the facility when one of these came in. And again, as I said, his testimony is the very tip of a very large iceberg of information that was presented to the people gathered there on April 9th in Washington.
 
 [00:44:43] Art Bell:  
-Who handles this information, Doctor? When when when you talk about dozens of signals, it's incredible to me that we've got to hear this from Doctor Greer that we can't hear it from Tom Brokaw. Well,
+Who handles this information, Doctor? When when when you talk about dozens of signals, it's incredible to me that we've got to hear this from Doctor Greer that we can't hear it from Tom Brokaw.
 
 [00:44:56] Steven Greer:  
-You know, it's one of these things where the through a series of processing and review, but again, this man insisted that they never found an explanation for these signals, and that they could not explain them as being either natural or man-made. And yet you hear nothing about it. It's one of these things like so many things in the UFO world. You have these dome discs and huge triangles flying over Mexico City in broad daylight.
+Well, you know, it's one of these things where the- it goes through a series of processing and review, but again, this man insisted that they never found an explanation for these signals, and that they could not explain them as being either natural or man-made. And yet you hear nothing about it. It's one of these things like so many things in the UFO world. You have these dome discs and huge triangles flying over Mexico City in broad daylight.
 
 [00:45:26] Art Bell:  
 Oh yes.
@@ -410,10 +419,10 @@ All right, then you had somebody testify, a high-level person who was in a U.S. 
 Well, we had several of these who were in facilities like this, the one I gave an example of occurred in October of 1981 at the Atlantic Command Space Command Center in Norfolk, when a very large UFO came in off the eastern seaboard and for about an hour would go back and forth up and down the seaboard. We scrambled planes which were given the order to chase it and to force it down.
 
 [00:46:54] Art Bell:  
-We did, and
+We did!
 
-[00:46:56] Steven Greer:  
-We did chase them, and we got good photographs of it. And this object was would, for example, be off the coast of Maine, and in one sweep of the radar scope would be off the coast of Norfolk, and in one more sweep would be back up off Newfoundland, and another sweep would be down off the coast of Jacksonville.
+[00:46:55] Steven Greer:  
+And, uh, we did chase them, and we got good photographs of it. And this object was would, for example, be off the coast of Maine, and in one sweep of the radar scope would be off the coast of Norfolk, and in one more sweep would be back up off Newfoundland, and another sweep would be down off the coast of Jacksonville.
 
 [00:47:11] Art Bell:  
 Well, wait a minute now. I thought when Project Blue Book ended, they said, in essence, that whatever they are, they are not a threat to national security. So I would presume with a statement like that, we wouldn't be scrambling planes at all.
@@ -526,7 +535,13 @@ And President Carter was sitting there, sort of not looking up at people and jus
 Yep. Right.
 
 [00:58:51] Art Bell:  
-And when it came to be his turn, he pressed the issue and got President Carter to make eye contact with him and said, "President Carter, you promised to tell the American people when you were campaigning, whatever it is, you would find out about UFOs. What happened?" And President Carter, he said, stopped cold and actual tears formed in his eyes, and and I thought, what could they have told President Carter after he got in office that would have deterred him from such a strong promise that he would have made? Well, that he did make.
+And when it came to be his turn, he pressed the issue and got President Carter to make eye contact with him and said, "President Carter, you promised to tell the American people when you were campaigning, whatever it is, you would find out about UFOs. What happened?" And President Carter, he said, stopped cold and actual tears formed in his eyes, and and I thought, what could they have told President Carter after he got in office that would have deterred him from such a strong promise that he would have made?
+
+[00:59:30] Steven Greer:  
+Well-
+
+[00:59:31] Art Bell:  
+That he did make.
 
 [00:59:32] Steven Greer:  
 Yes, I know. It's I know the answer to that, and and but if I stated the answer, I'm afraid it would just be over the top for most people. What you have to understand is that the okay, the management of this thing is frankly, I think, been diabolical, and it has subverted the presidents and the Constitution. They have been told lies, they have been deceived, and they have been shown trump cards where it can be made very clear to them that if they don't play along, that the trump card can be played, and I mean it's a big trump card, and that that you know, and you have to ask yourself where will these people stop if they will kidnap a Secretary General of the United Nations, which has happened, and I have personal knowledge of it from a head of state who described it to me.
@@ -568,7 +583,25 @@ Well, I would say that they should write us at PO Box one five four zero one, As
 You better do that again. Should they address it to you or just CSETI?
 
 [01:04:09] Steven Greer:  
-The CSETI. CSETI PO Box one five four zero one, one five four zero one, and that's Asheville, North Carolina. Asheville, two eight eight one three. And I would ask that people who have information regarding military and intelligence or aerospace contractor witnesses to this subject who would like to join with the dozens of others that we have found that they call me, but that they use this number only for that purpose because we just don't have the staff to answer everyone's questions.
+To CSETI.
+
+[01:04:11] Art Bell:  
+CSETI, uh, PO Box.
+
+[01:04:13] Steven Greer:  
+One five four zero one.
+
+[01:04:16] Art Bell:  
+One five four zero one.
+
+[01:04:17] Steven Greer:  
+And that's Asheville, North Carolina.
+
+[01:04:20] Art Bell:  
+Asheville.
+
+[01:04:21] Steven Greer:  
+Two eight eight one three. And I would ask that people who have information regarding military and intelligence or aerospace contractor witnesses to this subject who would like to join with the dozens of others that we have found that they call me, but that they use this number only for that purpose because we just don't have the staff to answer everyone's questions.
 
 [01:04:44] Art Bell:  
 In other words, you are talking now about people of the type you've been describing that you've already got this morning that might be holding information that they might otherwise take to their graves.
@@ -670,7 +703,7 @@ And I think that there have been things done to try to contain our space operati
 What about what about contact? In other words, if you can't proceed as you want to proceed and open all of this up like a big can of worms, then what about contact outside of government channels?
 
 [01:15:36] Steven Greer:  
-Well, we are doing that. What's one of the projects that CSETI has is called the Close Encounters of the Fifth Kind initiative, where we train people to go out into areas and attempt to establish contact between a team of humans and one or more of these objects, and that's what we'll be doing, by the way, in Crestone between June 12th and 17th of this year in Colorado, is to take people and train them to have a few skills necessary to do that. CSETI now has literally dozens of teams of people all over the world who are going out to areas where these UFOs are being reported and are attempting to do real-time field research. But rather than just staying in a passive mode of watching these things, we're encouraging them to go out and actually try to initiate signaling to them to try to initiate, if they can, a landing situation, and we're using a number of protocols to effect that. And those are wildly controversial. I'll tell you, the UFO community hates the fact that we're doing that because they say it sounds so far out. But I'm telling people, look, if these things are real and they're under intelligent control, I agree. We're here and we're under intelligent control. Why the hell can't we do something to try to establish some kind of communication that bypasses the exclusive covert control of this? And this is one of the chief purposes of CSETI. I mean, this is really our actual main purpose. But we also recognize that you can't do that in a vacuum. That we've got to deal with this societal dysfunction on the subject, and so we're working basically on two intertwining paths. One is the attempt to go out and establish real-time contact. The other is this attempt to get a global disclosure that's high-level and credible. So those are the two main thrusts of the study.
+Well, we are doing that. What's one of the projects that CSETI has is called the Close Encounters of the Fifth Kind initiative, where we train people to go out into areas and attempt to establish contact between a team of humans and one or more of these objects, and that's what we'll be doing, by the way, in Crestone between June 12th and 17th of this year in Colorado, is to take people and train them to have a few skills necessary to do that. CSETI now has literally dozens of teams of people all over the world who are going out to areas where these UFOs are being reported and are attempting to do real-time field research. But rather than just staying in a passive mode of watching these things, we're encouraging them to go out and actually try to initiate signaling to them to try to initiate, if they can, a landing situation, and we're using a number of protocols to effect that. And those are wildly controversial. I'll tell you, the UFO community hates the fact that we're doing that because they say it sounds so far out. But I'm telling people, look, if these things are real and they're under intelligent control, I agree. We're here and we're under intelligent control. Why the hell can't we do something to try to establish some kind of communication that bypasses the exclusive covert control of this? And this is one of the chief purposes of CSETI. I mean, this is really our actual main purpose. But we also recognize that you can't do that in a vacuum. That we've got to deal with this societal dysfunction on the subject, and so we're working basically on two intertwining paths. One is the attempt to go out and establish real-time contact. The other is this attempt to get a global disclosure that's high-level and credible. So those are the two main thrusts of CSETI.
 
 [01:17:26] Art Bell:  
 All right, I want to ask you about something recent, Doctor. You, you and I both know, and our audience does, because we had a great update yesterday from Mexico City.

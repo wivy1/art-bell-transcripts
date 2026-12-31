@@ -2220,13 +2220,13 @@ Well, you know that's one way of looking at it, but I look at it like they were 
 And that the out-of-body experience is the reality.
 
 [01:59:49] Albert Taylor:  
-Yes, it clarified things. And
+Yes, it clarified things. And-
 
 [01:59:51] Art Bell:  
-Being stuck in the body and never knowing your spiritual self is not the reality.
+And being stuck in the body and never knowing your spiritual self is not the reality.
 
 [01:59:56] Albert Taylor:  
-Correct.
+Correct. Correct.
 
 [01:59:57] Art Bell:  
 The matrix.
@@ -3146,7 +3146,7 @@ Yep, yep, yep.
 That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very, very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
-All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.
+All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awake enough to do it.
 
 [02:46:53] Albert Taylor:  
 My pleasure.
@@ -3854,7 +3854,7 @@ Albert, I have had two partial out-of-body experiences. First time was during th
 Right,
 
 [03:21:46] Caller 17 (Leonard):  
-And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out-of-body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out-of-body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
+And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out-of-body experiences. Sylvan Muldoon, the whole, you know, everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out-of-body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
 
 [03:22:25] Albert Taylor:  
 Right, right.

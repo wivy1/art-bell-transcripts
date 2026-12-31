@@ -536,7 +536,7 @@ Well, look, if I am proposing a debate, shouldn't the debate include everything 
 Yes.
 
 [00:30:31] Richard C. Hoagland:  
-I mean, I can't say, oh, I want to debate you and show you're wrong about this, this, and this, but this stuff over here that you also discovered, I'm going to take off the board because God, you might be right about that, and I can't there talk about that. That's basically what his fact.
+I mean, I can't say, oh, I want to debate you and show you're wrong about this, this, and this, but this stuff over here that you also discovered, I'm going to take off the board because God, you might be right about that, and I can't dare talk about that. That's basically what his fact.
 
 [00:30:44] Art Bell:  
 So his only area of disagreement with you is not hyperdimensional physics. It's Cydonia. Is that correct?
@@ -1847,7 +1847,7 @@ I'm for openness, but I'm for openness that provides you know, realistic hope. T
 Yeah, I know. But my question was a rather pure one. It said, if that's what your everything you believe told you was going to happen, you wouldn't tell it.
 
 [01:44:46] Richard C. Hoagland:  
-Well, I wouldn't be telling it at this premature stage. All right. In other words, what I really need, what I should be doing is waiting, even my big mile shot, until I write the book and it's all documented. People can see all the papers and look at the literature and look at the enormous historical database and can see the observations. I mean, we actually have lab experiments going on, some of which we have inspired that are validating particular facets of this model in very exciting ways.
+Well, I wouldn't be telling it at this premature stage. All right. In other words, what I really need, what I should be doing is waiting, keeping my big mouth shut, until I write the book and it's all documented. People can see all the papers and look at the literature and look at the enormous historical database and can see the observations. I mean, we actually have lab experiments going on, some of which we have inspired that are validating particular facets of this model in very exciting ways.
 
 [01:45:12] Art Bell:  
 Yeah, but you and I have been down some interesting roads before, and you're arguing over the other side of the coin now. You know, you and I have talked about suppose everything we knew regarding our origins, even regarding God, regarding how we got here on Earth, all of it. If we suddenly found out that it was all wrong, I've argued. Look, the people couldn't take it. You couldn't give them that kind of information. You've argued. Oh, yes, you could. Is that true?

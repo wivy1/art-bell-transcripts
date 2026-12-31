@@ -761,7 +761,7 @@ Well, there's an additional strange thing about the whole Phoenix light situatio
 Well, who owned the original film? I better not go any further on this.
 
 [01:11:05] Art Bell:  
-Well, there actually there were several. There were several. So, as a matter of fact, I think there were four or five separate videotape tapes, at least good ones taken by individuals. So, anyway, there you are. How do we? How does anybody proceed to ever prove this now? Can they do so?
+Well, there actually there were several. There were several. So, as a matter of fact, I think there were four or five separate video takes, uh, tapes, at least good ones taken by individuals. So, anyway, there you are. How do we? How does anybody proceed to ever prove this now? Can they do so?
 
 [01:11:28] Edward A. Dames:  
 Well, we could name the company and do some other things, but we're not going to do that. I think there's a very real possibility that based upon tonight's broadcast, that they may come out and say that the company may come out and say this is how we did it.
@@ -2522,7 +2522,7 @@ No, that's a real New Agey type of I hear all the time, and that would be, for i
 Well, there are theoretical physicists who are beginning to suspect there are multi dimensions.
 
 [03:07:47] Edward A. Dames:  
-I know that. All I'm saying is down here where the river meets the road, and in my experience, in terms of the practical use of this, what we get if we're able to discern an event, then it's our it already exists and it's going to happen in our experience.
+I know that. All I'm saying is down here where the rubber meets the road, and in my experience, in terms of the practical use of this, what we get if we're able to discern an event, then it's our it already exists and it's going to happen in our experience.
 
 [03:08:09] Art Bell:  
 Well, as always, here we are through another show. It has been a real, real pleasure having you on, Ed, and I hope that you will tackle as a project. I really enjoyed the Phoenix Lights thing tonight, and I hope you will tackle what occurred with that satellite last week, which has many, many of us tremendously puzzled. Now, it seemed like too much of a coincidence that it occurred during that particular call, but even that call totally aside, the fact that they were able somehow to take our satellite away from us is a remarkable thing, and I would love to know the answer to it. So, if there's any way you can go after that, go after it.
