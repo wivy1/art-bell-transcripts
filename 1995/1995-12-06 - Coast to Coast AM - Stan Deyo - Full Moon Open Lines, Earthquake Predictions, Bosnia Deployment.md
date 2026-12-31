@@ -295,8 +295,11 @@ And here it is, December 6th, and I haven't hardly needed a jacket.
 [00:39:03] Art Bell:  
 Well, it is even strange here. Normally, I live. People think I'm in the arid desert, and I guess I am. But I have right in front of me an 11,900 foot mountains right outside my door, just about. And by September mid, there should be snow up there. There is no snow up there, and this is coming up on mid December.
 
-[00:39:29] Art Bell:  
-So
+[00:39:29] Caller 5:  
+Hmm.
+
+[00:39:30] Art Bell:  
+So-
 
 [00:39:30] Caller 5:  
 Definitely, something's going on, man.
@@ -817,7 +820,13 @@ I don't. I don't know why. I'll just be sitting there going, "What do I have thi
 That's like me subscribing to a knitting magazine or something.
 
 [01:11:50] Caller 13:  
-Huh. I have no idea what they're saying. That's really weird. Yes, it is. I like it when you talk about your wife the best.
+Uh-huh. I have no idea what they're saying. That's really weird.
+
+[01:11:54] Art Bell:  
+Yes, it is.
+
+[01:11:55] Caller 13:  
+I like it when you talk about your wife the best.
 
 [01:11:57] Art Bell:  
 Why?
@@ -1144,16 +1153,19 @@ Well, we're heading there. We shouldn't even go.
 Well, it's a little late for that. I mean, they're already arriving.
 
 [01:34:59] Caller 20:  
-Well, hope there's nothing like Vietnam or like they think it's going to be Kuwait. Our boys over
+Well, hope there's nothing like Vietnam or like they think it's going to be Kuwait. Our boys over there is what they're thinking. They think they're coming out of the holes with white flags.
 
-[01:35:05] Caller 20:  
-There is what they're thinking. They think they're coming out of the holes with white flags.
+[01:35:10] Art Bell:  
+Mm.
 
 [01:35:10] Caller 20:  
 Not going to happen.
 
 [01:35:11] Art Bell:  
-No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are 6 million mines buried in the ground. No, it's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
+No, it's not. We're walking into an entirely different situation in Bosnia. It's going to be cold. There's dense cover. It's mountainous. And it's not going to be good duty. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are 6 million mines buried in the ground. No, it's not. It's not going to be good at all.
+
+[01:35:56] Art Bell:  
+Wildcard line, you're on the air. Hi.
 
 [01:35:59] Caller 21 (Charlie Liberal):  
 Hey, this is Charlie, liberal in California.
@@ -1677,10 +1689,10 @@ Yeah.
 That's a wonderful lesson. Where are you going with this?
 
 [01:52:19] Caller 26:  
-Well, that how on earth can anyone criticize Mr. Roosevelt? They say he should have went in before the war, and then he they say he should have never gotten involved. Suppose, but but if that that was a just war. There any was any war on the face of the earth? If we didn't get involved,
+Well, that how on earth can anyone criticize Mr. Roosevelt? They say he should have went in before the war, and then he they say he should have never gotten involved. Suppose, God forbid, that was a just war, if there any- was any war on the face of the earth. If we didn't get involved,
 
 [01:52:34] Art Bell:  
-Ma'am. All right, thank you. Look, I don't know why you're trying to set up a debate about that. We've got a debate going on right now. I mean, we're dispatching American men and women by the tens of thousands, by the tens of thousands, to Bosnia. So we don't need to review and rehash, except as history serves us to remember all the wars of the past and whether or not Roosevelt knew the Japanese were coming and all the rest of all that baloney that people still talk about. We've got real flesh and blood headed over to Bosnia right now. Sorry to say, God, we're making such a mistake. This is really a mistake. You better believe I support our troops, but the policy-it's a big mistake. And to go over there and say we're going to spend one year and we're not going to arm the Bosnians, then we're going to leave. I don't know where this guy is coming from. Wildcard line, you're on the air. Hi.
+Ma'am, ma'am. All right, thank you. Look, I don't know why you're trying to set up a debate about that. We've got a debate going on right now. I mean, we're dispatching American men and women by the tens of thousands, by the tens of thousands, to Bosnia. So we don't need to review and rehash, except as history serves us to remember all the wars of the past and whether or not Roosevelt knew the Japanese were coming and all the rest of all that baloney that people still talk about. We've got real flesh and blood headed over to Bosnia right now. Sorry to say, God, we're making such a mistake. This is really a mistake. You better believe I support our troops, but the policy-it's a big mistake. And to go over there and say we're going to spend one year and we're not going to arm the Bosnians, then we're going to leave. I don't know where this guy is coming from. Wildcard line, you're on the air. Hi.
 
 [01:53:43] Caller 27:  
 Ah, good morning, Art. KEX. Great to get through. Got a comment on Bosnia.
@@ -2217,7 +2229,13 @@ I don't think so for a month.
 What do you think it was?
 
 [02:18:47] Caller 30 (Kathy):  
-I think it was heat. Heat. Yeah, steam, vapor.
+I think it was heat.
+
+[02:18:51] Art Bell:  
+Heat?
+
+[02:18:51] Caller 30 (Kathy):  
+Yeah, steam, vapor.
 
 [02:18:54] Art Bell:  
 Well, they should have been able to determine what it was.
@@ -2231,11 +2249,11 @@ Right.
 [02:19:03] Caller 30 (Kathy):  
 And I told him that I was, you know, really shaken up by the earthquake and how I felt about it. And I told him that I thought there was volcanic activity.
 
-[02:19:14] Caller 30 (Kathy):  
-You said, "Well,
+[02:19:14] Art Bell:  
+Yeah.
 
-[02:19:15] Caller 30 (Kathy):  
-What does your paper say?" And I said, "Nothing." And I said, "They won't tell us anything." Well, there's, you know, volcanic rock all around out here.
+[02:19:14] Caller 30 (Kathy):  
+You said, "Well, what does your paper say?" And I said, "Nothing." And I said, "They won't tell us anything." Well, there's, you know, volcanic rock all around out here.
 
 [02:19:24] Art Bell:  
 Yes.
@@ -2622,7 +2640,13 @@ Oh yeah, I caught part of that the last time I was back here in Reno.
 No, no, This last hour.
 
 [02:36:01] Caller 37:  
-Oh no, I didn't, sir. I just got in and I just came through the door.
+Oh no, I didn't, sir. I just-
+
+[02:36:02] Art Bell:  
+Oh-ho.
+
+[02:36:02] Caller 37:  
+I just got in and I just came through the door.
 
 [02:36:04] Art Bell:  
 I see. All right. Thank you very much for the call. And it is certainly true. You know, if you can wangle your way up into a cockpit and get to the radio, the moment you're up in the air and leaving Japan, particularly just prior to dawn, you would be able to hear West Coast signals. No doubt about it. Radio is really cool. If you get a good radio, like an eight one eight CS or something like that, and get a good antenna out there, you can hear radio from all over the world. East of the Rockies, you're on the air.
