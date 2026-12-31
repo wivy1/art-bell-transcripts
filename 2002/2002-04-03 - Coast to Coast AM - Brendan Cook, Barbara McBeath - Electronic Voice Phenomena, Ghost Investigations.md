@@ -335,10 +335,28 @@ Oh, you know, he put it up, calling it funny fish, and I guess that's what the p
 Yeah, it's a mutation of a northern pike. I live right on the Mississippi River. Been fishing it for ever since I've been 10 years old.
 
 [00:35:26] Art Bell:  
-Well, you know, if I caught something like that, you know, I'd probably throw my whole rod and reel back in the water.
+Well, you know, if I caught something like that-
+
+[00:35:27] Caller 3 (Patrick):  
+Yeah.
+
+[00:35:28] Art Bell:  
+I'd probably throw my whole rod and reel back in the water.
 
 [00:35:31] Caller 3 (Patrick):  
-Oh yeah, well you know there's plenty of those in the river. Yeah, well people get mad all the time and just chuck them right in.
+Oh yeah, well you know there's plenty of those in the river. Yeah.
+
+[00:35:34] Art Bell:  
+You know, I guess there-
+
+[00:35:35] Caller 3 (Patrick):  
+Well, people get mad all the time
+
+[00:35:36] Art Bell:  
+Yeah.
+
+[00:35:36] Caller 3 (Patrick):  
+and just chuck them right in.
 
 [00:35:37] Art Bell:  
 I'm sure. Well, it wouldn't be out of anger. I mean, let's say you caught what you're looking at there.
@@ -704,10 +722,10 @@ A lot of since you don't sell anything, and since you have never asked the audie
 Well, it's for me personally. I hope to be able to go to areas. I would love the opportunity to go to places that are known to be extremely haunted. I don't know if I'll ever be able to afford to do it, but that's my dream to conduct investigations at places. I'd love to see the GIS get to areas that.
 
 [00:58:11] Art Bell:  
-Well, that's a good dream, but I mean, just basically, why do you do the whole doggone thing? It costs you money. It costs you time. You haven't reaped any great rewards from this,
+Well, that's a good dream, but I mean, just basically, why do you do the whole doggone thing? It costs you money. It costs you time. You haven't reaped any great rewards from this, and so-
 
-[00:58:21] Barbara McBeath:  
-And it's an exciting thing. It's a new experience every time, and a it's almost like a personal reward to me too.
+[00:58:23] Barbara McBeath:  
+It's an exciting thing. It's a new experience every time, and a it's almost like a personal reward to me too.
 
 [00:58:36] Art Bell:  
 Why are graveyards better places to go?
@@ -743,10 +761,16 @@ No, actually, Jehovah's Witness believes that.
 Jehovah's Witness. Okay. Boy, do they really that the that you remain by your body for a period of time until you note that nothing is going I suppose going to happen, or are you required to remain there for some sort of purgatory period of time?
 
 [01:00:42] Brendan Cook:  
-Yeah, I really.
+Yeah, I really-
 
 [01:00:43] Art Bell:  
-I'm sure Jehovah's Witness will call and tell us. Yeah, hopefully they do. I just don't want to be in a position where I'm by my physical body, or even the ashes. I want to be gone into the great hereafter. But what you do would seem to argue with that to some fair degree. In other words, maybe you're proving what the Jehovah's Witnesses are saying. If that's what they say.
+Well, I'm sure a Jehovah's Witness will call and tell us. But I, I just, you know-
+
+[01:00:46] Brendan Cook:  
+Yeah, hopefully they do.
+
+[01:00:47] Art Bell:  
+I just don't want to be in a position where I'm by my physical body, or even the ashes. I want to be gone into the great hereafter. But what you do would seem to argue with that to some fair degree. In other words, maybe you're proving what the Jehovah's Witnesses are saying. If that's what they say.
 
 [01:01:10] Barbara McBeath:  
 There's another point too that's been brought up to us is be this area of land where we get these voices. It might not have anything to do with the cemetery, although I personally don't believe that. But it could have been something that took place 100 or 200 years ago on that property, could have been,
@@ -860,7 +884,13 @@ My friend came in here one time and said she saw a dog in here.
 Oh my God. Oh my God. Oh my God. Oh my God. Okay, you guys fooled me. You did four.
 
 [01:13:08] Brendan Cook:  
-Yes, we've had some people ask if we can do it four times. Okay. They said the three isn't enough to actually hear it clearly.
+Yes, we've had some people ask if we can do it four times.
+
+[01:13:12] Art Bell:  
+Okay.
+
+[01:13:12] Brendan Cook:  
+They said the three isn't enough to actually hear it clearly.
 
 [01:13:15] Art Bell:  
 No, that was clearly a child's voice. A child's voice. A small child. Did she have any small children in the house at the time?
@@ -1133,7 +1163,13 @@ There was a movie Robin Williams did.
 Which one you're talking about?
 
 [01:23:58] Art Bell:  
-Which one? Do you that I can't even remember the name. Huh. In which his wife, I think, if I recall correctly, committed suicide, and she had gone to hell, and he actually proceeded to hell to find her. And so, I'm not saying that's you know what this situation is, but if one of your loved ones is not in the light, not to be found, then I suppose that's one of the things one could speculate about, eh?
+Which one? Do you think-
+
+[01:23:59] Barbara McBeath:  
+That I can't even remember the name.
+
+[01:24:01] Art Bell:  
+Uh-huh. In which his wife, I think, if I recall correctly, committed suicide, and she had gone to hell, and he actually proceeded to hell to find her. And so, I'm not saying that's you know what this situation is, but if one of your loved ones is not in the light, not to be found, then I suppose that's one of the things one could speculate about, eh?
 
 [01:24:31] Barbara McBeath:  
 Yes, it's got to be mental. I think that's why it's so important to how you think and the kind of person you are to be the best and kindest person you can be here while you're alive.
@@ -1742,10 +1778,28 @@ Where other people, they get sworn at a lot. So maybe it's our attitude with the
 Yeah, maybe it is. All right, let's play this one more time, and you all can decide for yourselves. All right, now to me that sounds like a young woman's voice, even maybe a teenage voice, but a young woman's voice. What do you think?
 
 [02:06:06] Barbara McBeath:  
-That's what we thought. Young girl.
+That's what we thought.
+
+[02:06:09] Art Bell:  
+Huh.
+
+[02:06:09] Barbara McBeath:  
+Young girl.
 
 [02:06:11] Art Bell:  
-A young girl, yeah. Teenager. Yeah, and not in a real good mood either. Huh. But referring to the light, you know, referring directly back to light, God, that's incredible. How do you guys handle some of this when you get it? I mean, you know, we're discussing them tonight, and a lot of this has, to me, pretty apparently, had vibes to it. I don't know how else to put it. Go back to the '60s, really bad vibes to it, huh?
+A young girl, yeah.
+
+[02:06:12] Barbara McBeath:  
+Teenager.
+
+[02:06:13] Art Bell:  
+Yeah, and not in a real good mood either.
+
+[02:06:16] Barbara McBeath:  
+Uh-uh.
+
+[02:06:17] Art Bell:  
+But referring to the light, you know, referring directly back to light, God, that's incredible. How do you guys handle some of this when you get it? I mean, you know, we're discussing them tonight, and a lot of this has, to me, pretty apparently, had vibes to it. I don't know how else to put it. Go back to the '60s, really bad vibes to it, huh?
 
 [02:06:41] Barbara McBeath:  
 Well, some of them you have to just kind of laugh at. I mean, like with this young girl, she has an attitude. She must have had one when she was alive, and she still has it.
@@ -2168,10 +2222,22 @@ Butt face. Butt face. I think they're right. Either that, or either that, or you
 And it very well could be.
 
 [02:35:35] Art Bell:  
-Huh. All right. A lot of people want to talk to you, and I've got to get you on the lines. But we do have one more, don't we? Number twenty-one. What do we got?
+Huh. All right. A lot of people want to talk to you, and I've got to get you on the lines. But we do have one more, don't we?
+
+[02:35:41] Brendan Cook:  
+Yes.
+
+[02:35:41] Art Bell:  
+Number- number twenty-one. What do we got?
 
 [02:35:42] Brendan Cook:  
-This one really quick. Okay. This one. We were in the cemetery, and my friend actually happens to be buried in this cemetery. And I was walking over his grave at this time.
+This one really quick.
+
+[02:35:43] Art Bell:  
+Okay.
+
+[02:35:45] Brendan Cook:  
+This one, we were in the cemetery, and my friend actually happens to be buried in this cemetery. And I was walking over his grave at this time.
 
 [02:35:55] Art Bell:  
 Oh.
