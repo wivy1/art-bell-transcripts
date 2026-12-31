@@ -219,7 +219,7 @@ No, not at all. That's me.
 Howdy.
 
 [00:21:20] Caller 2 (Disconnected Seventy Six):  
-How are you doing, Art? Great to be back.
+How are you doing, Art? Great to hear you back.
 
 [00:21:21] Art Bell:  
 Very well. Oh, it's great to be back.
@@ -797,13 +797,25 @@ All right, fire away. What have you done?
 Well, well, here we go. It was about a year ago, wasn't it, Linda? Back in looks like last year in March, and she saw me on YouTube, and she reached out and said, "Is there something that you could do for me medically?" I said, "Well, I do take a few select cases from time to time." On- tell me about yours.
 
 [00:48:18] Art Bell:  
-Okay, well, when you keep saying Linda, you're not talking about our Linda Moulton Howe, right? You used the last name. I don't want you to do that. I'm sorry, I had to take it out. Linda is your friend.
+Okay, well, when you keep saying Linda, you're not talking about our Linda Moulton Howe, right? You used the last name. I don't want you to do that. I'm sorry, I had to take it out. Linda is your-
+
+[00:48:28] Caller 7:  
+Linda.
+
+[00:48:29] Art Bell:  
+Linda is your friend?
 
 [00:48:31] Caller 7:  
 Yeah, best friend.
 
 [00:48:33] Art Bell:  
-Best friend. Okay.
+Best friend.
+
+[00:48:34] Caller 7:  
+And-
+
+[00:48:34] Art Bell:  
+Okay.
 
 [00:48:35] Caller 7:  
 There you go. And so about a year ago, when she found me on the web, she reached out and asked me if I would help her in her medical condition.
@@ -812,7 +824,13 @@ There you go. And so about a year ago, when she found me on the web, she reached
 Okay.
 
 [00:48:43] Caller 7:  
-And so what we did. Linda here was pretty much shattered from nose to toe in a terrible drunken driving accident. Drunken driver hit her and well, it smashed her entire body. Her then pregnant son was born in a coma.
+And so what we did. Linda here was pretty much shattered from nose to toe in a terrible drunken driving accident. Drunken driver hit her and well, it smashed her entire body. Her then-
+
+[00:49:04] Art Bell:  
+Wow.
+
+[00:49:05] Caller 7:  
+Pregnant son was born in a coma.
 
 [00:49:09] Art Bell:  
 Oh my God!
@@ -893,7 +911,7 @@ Wow! So you're here to testify, Linda, that it really works.
 Oh, it really works. It's beyond works.
 
 [00:51:58] Caller 7:  
-There's about 1,800.
+Yeah, I- there's about 1,800.
 
 [00:51:59] Art Bell:  
 What does she mean beyond works?
@@ -923,7 +941,7 @@ Good morning.
 Good morning.
 
 [00:55:14] Caller 9 (Darkness Ninety Seven):  
-Yeah, I don't know if you remember your first test show, Art.
+Yeah, I don't know if you remember your first test show. Mark, me-
 
 [00:55:22] Art Bell:  
 Of course I do.
@@ -935,7 +953,13 @@ I.
 Why?
 
 [00:55:28] Caller 9 (Darkness Ninety Seven):  
-Because I was one of the first callers. Oh, I was giggling all the time.
+Because I was one of the first callers. Mark.
+
+[00:55:32] Art Bell:  
+Oh.
+
+[00:55:33] Caller 9 (Darkness Ninety Seven):  
+I was giggling all the time.
 
 [00:55:34] Art Bell:  
 I see. And you are in Australia.
@@ -1313,13 +1337,13 @@ I stood in front of the coffee table, and my brother and his wife were sitting o
 Right.
 
 [01:09:35] Caller 12 (Tony):  
-And I stopped and I stood there and I said, "I just saw gray." And my brother said, "What?" And I said, "I just saw a gray," and he said, "Where?" And it was right out-
+And I stopped and I stood there and I said, "I just saw gray." And my brother said, "What?" And I said, "I just saw a gray," and he said, "Where?" And it was right out- right outside the window.
 
 [01:09:50] Art Bell:  
-Right outside the window. Wait a moment. If the average person goes into a room and says I just saw a gray, they're going to say a gray what? Right.
+He- no, no. Wait a moment. If the average person goes into a room and says I just saw a gray, they're going to say a gray what? Right.
 
 [01:10:01] Caller 12 (Tony):  
-Well, he knows what it.
+Well, he knows what it- he knows what-
 
 [01:10:02] Art Bell:  
 He know- he knew your history with grays.
@@ -1604,7 +1628,10 @@ That's right. All right, thank you very much.
 All right, I love you, man. Take care.
 
 [01:19:32] Art Bell:  
-Keep your eye on the sky. What is y'all? It's your boy Art Bell. I'm chilling with the Crystal Crew. From the hot desert, great American Southwest. Anything you want to talk about? Fair game.
+Keep your eye on the sky.
+
+[01:19:46] Art Bell:  
+From the hot desert, great American Southwest. Anything you want to talk about? Fair game.
 
 [01:20:07] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A Texas man was wounded after he fired a gun at an armadillo in his yard, and the bullet ricocheted back to hit him in the face. Cass County, Texas Sheriff Larry Rowe said the man who was not identified went outside his home in Marietta, Texas, at around 3 a.m. local time Thursday morning. He spotted the armadillo on his property and opened fire. The animal's hard shell deflected at least one of three bullets, which then struck the man's jaw. The man was airlifted to a nearby hospital where his jaw was wired shut. The status of the animal is unknown. The sheriff said the armadillo could not be located.
@@ -2980,8 +3007,8 @@ Some people call those shadow people.
 [02:26:15] Caller 25 (Dave Carr):  
 Actually, yes, yeah, that's right. But I don't know what the origin of the apparition was. You know the true story. All I know is the plot. Down the road, there used to be a local dairy that used to produce the milk. Apparently, somebody died there.
 
-[02:26:34] Art Bell:  
-Well, we know that apparitions frequently come from people who've had like violent deaths.
+[02:26:32] Art Bell:  
+Mm-hmm. Well, we know that apparitions frequently come from people who've had like violent deaths.
 
 [02:26:40] Caller 25 (Dave Carr):  
 Uh huh. Well, there was a well on the site too, where we used to live. That's probably the other thing we can put to. I mean, you know, that's the only previous history I know of the place where I was living at the time in Dubbo, New South Wales.
